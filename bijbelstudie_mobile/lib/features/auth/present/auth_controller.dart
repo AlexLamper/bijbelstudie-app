@@ -29,6 +29,7 @@ import '../../music/present/music_player_controller.dart';
 import '../../notes/data/notes_repository.dart';
 import '../../premium/present/premium_controller.dart';
 import '../../profile/data/profile_repository.dart';
+import '../../premium/data/price_test.dart';
 
 // Provides shared access
 final authStorageProvider = Provider((ref) => AuthLocalStorage());
@@ -114,7 +115,16 @@ class AuthController extends AsyncNotifier<User?> {
       // user cannot escape. `Purchases.logIn` is a network identity switch and
       // carries no deadline of its own; on a stalled connection it is the
       // difference between a slow login and one that never finishes.
+      // The price test (price_test.dart): remember the guest id first, so the
+      // account keeps the price the guest was shown.
+      String? guest;
+      try {
+        if (await Purchases.isAnonymous) guest = await Purchases.appUserID;
+      } catch (_) {}
+      ref.read(priceTestSourceProvider).reset(guestSubject: guest);
       await Purchases.logIn(user.id).timeout(const Duration(seconds: 8));
+      // The account may already have an arm from the website.
+      unawaited(ref.read(premiumControllerProvider.notifier).loadPrices());
     } catch (_) {
       // Non-fatal: RC linking failure shouldn't block auth. The next launch
       // re-links in `restoreSession`.
@@ -577,6 +587,7 @@ class AuthController extends AsyncNotifier<User?> {
         await Purchases.logOut();
       } catch (_) {}
     }
+    ref.read(priceTestSourceProvider).reset();
     ref.invalidate(premiumControllerProvider);
 
     state = const AsyncValue.data(null);

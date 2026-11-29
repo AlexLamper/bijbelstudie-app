@@ -13,6 +13,7 @@ import '../../bible/present/bible_providers.dart';
 import '../../progress_tree/present/progress_tree_providers.dart';
 import '../../profile/data/profile_repository.dart';
 import '../../profile/present/profile_provider.dart';
+import '../data/price_test.dart';
 import '../data/purchase_service.dart';
 import '../domain/store_copy.dart';
 import '../../../core/api/store_pro_signal.dart';
@@ -241,8 +242,16 @@ class PremiumController extends Notifier<PremiumState> {
     var offeringRead = false;
 
     if (configured) {
+      // The price test picks the offering (price_test.dart). Any failure there
+      // is "no test", never "no prices".
+      String? testOffering;
       try {
-        final snapshot = await _svc.getOfferingSnapshot();
+        testOffering = (await ref.read(priceTestSourceProvider).current()).offering;
+      } catch (e) {
+        _log('Price test unavailable: $e');
+      }
+      try {
+        final snapshot = await _svc.getOfferingSnapshot(offeringId: testOffering);
         packages = snapshot.packages;
         offeringId = snapshot.currentOfferingId;
         offeringCount = snapshot.offeringCount;

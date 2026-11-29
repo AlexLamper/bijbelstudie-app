@@ -68,12 +68,19 @@ class PurchaseService {
 
   /// The current offering's packages plus what the call revealed about the
   /// dashboard configuration. See [OfferingSnapshot].
-  Future<OfferingSnapshot> getOfferingSnapshot() async {
+  ///
+  /// [offeringId] asks for another offering instead (the price test, see
+  /// `price_test.dart`); when RevenueCat does not have it, the current one.
+  Future<OfferingSnapshot> getOfferingSnapshot({String? offeringId}) async {
     if (kIsWeb) return OfferingSnapshot.empty;
     _log('Fetching offerings...');
     final offerings = await Purchases.getOfferings();
     final total = offerings.all.length;
-    final current = offerings.current;
+    final requested = offeringId == null ? null : offerings.all[offeringId];
+    if (offeringId != null && requested == null) {
+      _log('Offering "$offeringId" not found; using the current one.');
+    }
+    final current = requested ?? offerings.current;
     if (current == null) {
       _log('No current offering found ($total offering(s) configured).');
       return OfferingSnapshot(packages: const [], offeringCount: total);
@@ -93,9 +100,11 @@ class PurchaseService {
     // future opportunities to churn - so it leads rather than trails.
     packages.sort((a, b) {
       int rank(Package pkg) {
-        if (pkg.storeProduct.identifier == kRcYearlyProductId) return 0;
+        final id = subscriptionIdOf(pkg.storeProduct.identifier);
+        // Price-test products carry an arm suffix (`bijbelstudie_pro_yearly_lager`).
+        if (id == kRcYearlyProductId || id.startsWith('${kRcYearlyProductId}_')) return 0;
         if (pkg.packageType == PackageType.annual) return 1;
-        if (pkg.storeProduct.identifier == kRcMonthlyProductId) return 2;
+        if (id == kRcMonthlyProductId || id.startsWith('${kRcMonthlyProductId}_')) return 2;
         if (pkg.packageType == PackageType.monthly) return 3;
         return 99;
       }
