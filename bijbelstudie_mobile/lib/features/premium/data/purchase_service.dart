@@ -80,7 +80,13 @@ class PurchaseService {
     if (offeringId != null && requested == null) {
       _log('Offering "$offeringId" not found; using the current one.');
     }
-    final current = requested ?? offerings.current;
+    // Before Apple approves the test products the offering has no packages
+    // on iOS; show the control prices rather than an empty paywall.
+    final usable = requested != null && requested.availablePackages.isNotEmpty;
+    if (requested != null && !usable) {
+      _log('Offering "$offeringId" has no packages here; using the current one.');
+    }
+    final current = usable ? requested : offerings.current;
     if (current == null) {
       _log('No current offering found ($total offering(s) configured).');
       return OfferingSnapshot(packages: const [], offeringCount: total);
