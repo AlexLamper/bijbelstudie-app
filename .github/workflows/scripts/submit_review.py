@@ -101,6 +101,21 @@ def main():
     app_id = app["id"]
     log(f"App: {app['attributes']['name']} ({app_id})")
 
+    # Read-only: every recent review submission and what it holds.
+    for sub in call("GET", f"reviewSubmissions?filter[app]={app_id}&limit=10")["data"]:
+        a = sub["attributes"]
+        log(f"Submission {sub['id']}: {a.get('state')} platform={a.get('platform')} "
+            f"submitted={a.get('submittedDate')}")
+        try:
+            items = call("GET", f"reviewSubmissions/{sub['id']}/items")["data"]
+        except Exception:
+            items = []
+        for it in items:
+            rel = {k: (v.get("data") or {}) for k, v in it.get("relationships", {}).items()
+                   if isinstance(v, dict) and v.get("data")}
+            log(f"    item {it['attributes'].get('state')}: "
+                + ", ".join(f"{k}={d.get('type')}:{d.get('id')}" for k, d in rel.items()))
+
     versions = call("GET", f"apps/{app_id}/appStoreVersions?filter[platform]=IOS&limit=20")["data"]
     for v in versions:
         log(f"  App Store version {v['attributes']['versionString']}: {state_of(v)}")
