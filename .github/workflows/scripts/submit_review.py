@@ -106,15 +106,21 @@ def main():
         a = sub["attributes"]
         log(f"Submission {sub['id']}: {a.get('state')} platform={a.get('platform')} "
             f"submitted={a.get('submittedDate')}")
+        if a.get("state") == "COMPLETE" and a.get("submittedDate", "") < "2026-11-29":
+            continue
         try:
-            items = call("GET", f"reviewSubmissions/{sub['id']}/items")["data"]
+            resp = call("GET", f"reviewSubmissions/{sub['id']}/items"
+                        "?include=appStoreVersion,appStoreVersionExperiment,"
+                        "appCustomProductPageVersion,appEvent")
         except Exception:
-            items = []
-        for it in items:
-            rel = {k: (v.get("data") or {}) for k, v in it.get("relationships", {}).items()
-                   if isinstance(v, dict) and v.get("data")}
-            log(f"    item {it['attributes'].get('state')}: "
-                + ", ".join(f"{k}={d.get('type')}:{d.get('id')}" for k, d in rel.items()))
+            resp = {"data": []}
+        for it in resp.get("data", []):
+            log(f"    item {it['attributes'].get('state')}: {json.dumps(it.get('relationships', {}))[:400]}")
+        for inc in resp.get("included", []):
+            attrs = inc.get("attributes", {})
+            log(f"    included {inc['type']}:{inc['id']} "
+                + json.dumps({k: attrs.get(k) for k in ("versionString", "appVersionState",
+                              "name", "referenceName", "state", "eventState")})[:300])
 
     versions = call("GET", f"apps/{app_id}/appStoreVersions?filter[platform]=IOS&limit=20")["data"]
     for v in versions:
