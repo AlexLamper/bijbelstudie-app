@@ -23,10 +23,15 @@ jobs:
           BUNDLE_ID: com.bijbel-studie.app
           MODE: submit
           TARGET_VERSION: "1.1.9"
+          TARGET_BUILD: "167"
+          # Withdraw the review of an older 1.1.9 build and resubmit with 167.
+          REPLACE_BUILD: "1"
           WHATS_NEW_NL: |-
+            - Een rustigere startpagina: waar je gebleven was, je dagdoel en je niveau in één kaart
             - Verbeteringen aan de Premium-pagina
             - Verbeteringen en bugfixes
           WHATS_NEW_EN: |-
+            - A calmer home screen: where you left off, your daily goal and your level in one card
             - Improvements to the Premium page
             - Improvements and bug fixes
         run: python .github/workflows/scripts/submit_review.py

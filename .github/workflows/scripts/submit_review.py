@@ -15,6 +15,8 @@ Environment:
   MODE            - "check" (default, read-only) or "submit"
   WHATS_NEW_NL    - release notes for Dutch localizations
   WHATS_NEW_EN    - release notes for all other localizations
+  REPLACE_BUILD   - "1": if the target version is waiting for / in review with an
+                    older build, withdraw that review and resubmit with the newest
 """
 
 import base64
@@ -34,6 +36,8 @@ BUSY = {
     "PENDING_APPLE_RELEASE", "PROCESSING_FOR_APP_STORE", "PROCESSING_FOR_DISTRIBUTION",
     "WAITING_FOR_EXPORT_COMPLIANCE", "ACCEPTED", "PENDING_CONTRACT",
 }
+# A submitted version whose review can still be withdrawn (REPLACE_BUILD=1).
+CANCELABLE = {"WAITING_FOR_REVIEW", "IN_REVIEW"}
 EDITABLE = {
     "PREPARE_FOR_SUBMISSION", "DEVELOPER_REJECTED", "REJECTED",
     "METADATA_REJECTED", "INVALID_BINARY",
@@ -122,6 +126,12 @@ def main():
     log(f"Newest TestFlight build: {target} ({build_no}), "
         f"uploaded {build['attributes']['uploadedDate']}")
 
+    want_build = os.environ.get("TARGET_BUILD", "").strip()
+    if want_build and build_no != want_build:
+        log(f"::error::Newest processed build is {build_no}, not {want_build}. "
+            "Apple is probably still processing the upload; run again later.")
+        return 1
+
     want = os.environ.get("TARGET_VERSION", "").strip()
     if want and target != want:
         log(f"::error::Newest processed build is {target} ({build_no}), not {want}. "
@@ -129,6 +139,35 @@ def main():
         return 1
 
     same = [v for v in versions if v["attributes"]["versionString"] == target]
+    if (same and state_of(same[0]) in CANCELABLE and mode == "submit"
+            and os.environ.get("REPLACE_BUILD", "").strip() == "1"):
+        attached = (call("GET", f"appStoreVersions/{same[0]['id']}/build").get("data") or {})
+        attached_no = (attached.get("attributes") or {}).get("version")
+        if attached.get("id") and attached["id"] != build["id"]:
+            log(f"{target} is {state_of(same[0])} with build {attached_no}; "
+                f"replacing it with build {build_no}")
+            subs = call(
+                "GET",
+                f"reviewSubmissions?filter[app]={app_id}&filter[platform]=IOS"
+                f"&filter[state]=WAITING_FOR_REVIEW,IN_REVIEW",
+            )["data"]
+            for sub in subs:
+                log(f"Cancelling review submission {sub['id']} ({sub['attributes']['state']})")
+                call("PATCH", f"reviewSubmissions/{sub['id']}", {"data": {
+                    "type": "reviewSubmissions", "id": sub["id"],
+                    "attributes": {"canceled": True}}})
+            for _ in range(40):
+                time.sleep(15)
+                current = call("GET", f"appStoreVersions/{same[0]['id']}")["data"]
+                log(f"  {target}: {state_of(current)}")
+                if state_of(current) in EDITABLE:
+                    break
+            else:
+                log("::error::Version did not become editable after cancelling; run again later.")
+                return 1
+            versions = call("GET", f"apps/{app_id}/appStoreVersions?filter[platform]=IOS&limit=20")["data"]
+            same = [v for v in versions if v["attributes"]["versionString"] == target]
+
     if same and state_of(same[0]) in LIVE | BUSY:
         log(f"RESULT: {target} is already {state_of(same[0])} - nothing to do.")
         return 0
