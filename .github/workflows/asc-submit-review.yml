@@ -26,6 +26,9 @@ jobs:
           TARGET_BUILD: "167"
           # Withdraw the review of an older 1.1.9 build and resubmit with 167.
           REPLACE_BUILD: "1"
+          # The price-test subscriptions, back into review after the 30 Nov
+          # build swap pulled them out (approved by Alex).
+          RESUBMIT_SUBSCRIPTIONS: "bijbelstudie_pro_yearly_lager,bijbelstudie_pro_monthly_lager"
           WHATS_NEW_NL: |-
             - Een rustigere startpagina: waar je gebleven was, je dagdoel en je niveau in één kaart
             - Verbeteringen aan de Premium-pagina

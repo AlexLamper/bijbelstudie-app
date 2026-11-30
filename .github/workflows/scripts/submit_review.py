@@ -43,6 +43,11 @@ EDITABLE = {
     "METADATA_REJECTED", "INVALID_BINARY",
 }
 
+# Subscriptions to (re)submit for review when they sit at READY_TO_SUBMIT.
+RESUBMIT_SUBSCRIPTIONS = {
+    p.strip() for p in os.environ.get("RESUBMIT_SUBSCRIPTIONS", "").split(",") if p.strip()
+}
+
 _token = {"value": None, "at": 0}
 
 
@@ -130,6 +135,16 @@ def main():
                 at = sub["attributes"]
                 log(f"    subscription {at.get('productId')} '{at.get('name')}' "
                     f"state={at.get('state')} ({sub['id']})")
+                if (mode == "submit" and at.get("state") == "READY_TO_SUBMIT"
+                        and at.get("productId") in RESUBMIT_SUBSCRIPTIONS):
+                    try:
+                        call("POST", "subscriptionSubmissions", {"data": {
+                            "type": "subscriptionSubmissions",
+                            "relationships": {"subscription": {"data": {
+                                "type": "subscriptions", "id": sub["id"]}}}}})
+                        log(f"    -> submitted {at.get('productId')} for review")
+                    except Exception:
+                        log(f"::warning::could not submit {at.get('productId')}")
     except Exception as exc:
         log(f"(subscriptions not readable: {exc})")
     try:
