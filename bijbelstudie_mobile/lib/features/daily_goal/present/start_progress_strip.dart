@@ -14,8 +14,7 @@ import 'daily_goal_sheet.dart';
 
 /// Start's one card, at the top of the column: "Waar je gebleven was" on top
 /// (when there is something to resume), and under a thin divider today's goal
-/// as a ring on the left and the level with its XP bar on the right. Only while
-/// the tree droops does one line under the card say so.
+/// as a ring on the left and the level with its XP bar on the right.
 ///
 /// One card instead of three, compact and quiet on purpose (the tekst van de
 /// dag below it must stay in view), and the places a reader's progress becomes
@@ -95,7 +94,6 @@ class _StartProgressStripState extends ConsumerState<StartProgressStrip> {
     _maybeCelebrateLevel(ref.read(pendingLevelUpProvider));
 
     final p = goalState.progress;
-    final thirsty = tree != null && !tree.disabled && tree.wilting;
 
     final resume = widget.resume;
 
@@ -260,20 +258,10 @@ class _StartProgressStripState extends ConsumerState<StartProgressStrip> {
                   child: _Notice(
                     icon: Icons.emoji_events_outlined,
                     color: AppTheme.teal,
-                    text: 'Dagdoel gehaald. +10 XP voor je boom.',
+                    text: 'Dagdoel gehaald. +10 XP.',
                   ),
                 )
-              : thirsty
-                  ? Padding(
-                      padding: const EdgeInsets.only(top: 8),
-                      child: _Notice(
-                        icon: Icons.water_drop_outlined,
-                        color: AppTheme.teal,
-                        text: 'Je boom heeft dorst. Lees even, dan knapt hij op.',
-                        onTap: () => context.push('/profile/boom'),
-                      ),
-                    )
-                  : const SizedBox(width: double.infinity),
+              : const SizedBox(width: double.infinity),
         ),
       ],
     );
@@ -306,29 +294,24 @@ class _Half extends StatelessWidget {
 }
 
 class _Notice extends StatelessWidget {
-  const _Notice({required this.icon, required this.color, required this.text, this.onTap});
+  const _Notice({required this.icon, required this.color, required this.text});
 
   final IconData icon;
   final Color color;
   final String text;
-  final VoidCallback? onTap;
 
   @override
   Widget build(BuildContext context) {
-    return InkWell(
-      onTap: onTap,
-      borderRadius: BorderRadius.circular(AppTheme.radiusMd),
-      child: Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 2),
-        child: Row(
-          children: [
-            Icon(icon, size: 16, color: color),
-            const SizedBox(width: 6),
-            Expanded(
-              child: Text(text, style: AppTheme.caption.copyWith(color: AppTheme.inkSoft)),
-            ),
-          ],
-        ),
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 2),
+      child: Row(
+        children: [
+          Icon(icon, size: 16, color: color),
+          const SizedBox(width: 6),
+          Expanded(
+            child: Text(text, style: AppTheme.caption.copyWith(color: AppTheme.inkSoft)),
+          ),
+        ],
       ),
     );
   }

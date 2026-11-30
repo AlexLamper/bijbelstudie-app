@@ -36,7 +36,7 @@ class DailyGoalSetupStep extends ConsumerWidget {
           const SizedBox(height: 12),
           Text(
             'Een klein doel dat je echt haalt, werkt beter dan een groot doel. '
-            'Haal je het, dan groeit je boom een stukje extra. Je kunt dit altijd aanpassen.',
+            'Haal je het, dan krijg je 10 XP extra. Je kunt dit altijd aanpassen.',
             style: AppTheme.bodyLead,
           ),
           const SizedBox(height: 28),

@@ -53,8 +53,8 @@ class _DailyGoalSheet extends ConsumerWidget {
             const SizedBox(height: 6),
             Text(
               p.reached
-                  ? 'Je boom kreeg er 10 XP bij. Morgen weer?'
-                  : 'Elke minuut in de lezer of in een les telt mee. Haal je je doel, dan krijgt je boom 10 XP extra.',
+                  ? 'Je kreeg er 10 XP bij. Morgen weer?'
+                  : 'Elke minuut in de lezer of in een les telt mee. Haal je je doel, dan krijg je 10 XP extra.',
               style: AppTheme.bodyMuted,
               textAlign: TextAlign.center,
             ),
