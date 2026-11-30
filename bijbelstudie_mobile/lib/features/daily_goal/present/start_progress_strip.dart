@@ -6,26 +6,31 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../core/theme/app_theme.dart';
-import '../../progress_tree/present/progress_tree_avatar.dart' show kGoldLevelBadge;
 import '../../progress_tree/present/progress_tree_celebration.dart';
 import '../../progress_tree/present/progress_tree_providers.dart';
 import 'daily_goal_providers.dart';
 import 'daily_goal_ring.dart';
 import 'daily_goal_sheet.dart';
 
-/// Start's progress row, at the top of the column: today's goal as a ring on the
-/// left, the level with its XP bar on the right, and - only while the tree
-/// droops - one line that says so.
+/// Start's one card, at the top of the column: "Waar je gebleven was" on top
+/// (when there is something to resume), and under a thin divider today's goal
+/// as a ring on the left and the level with its XP bar on the right. Only while
+/// the tree droops does one line under the card say so.
 ///
-/// Compact on purpose (the tekst van de dag below it must stay in view), and
-/// the two places a reader's progress becomes visible every day:
+/// One card instead of three, compact and quiet on purpose (the tekst van de
+/// dag below it must stay in view), and the places a reader's progress becomes
+/// visible every day:
 ///
 /// - the ring fills as the reading clock counts (daily_goal_providers.dart),
-///   and turns gold with a short burst the first time Start sees it reached;
-/// - the level and XP were off screen until now; here they are, and an owed
-///   level-up is celebrated from here too (the same dialog as Profiel's).
+///   with a short burst the first time Start sees it reached;
+/// - the level and XP, in the app's teal, and an owed level-up is celebrated
+///   from here too (the same dialog as Profiel's).
 class StartProgressStrip extends ConsumerStatefulWidget {
-  const StartProgressStrip({super.key});
+  const StartProgressStrip({super.key, this.resume});
+
+  /// The "Waar je gebleven was" row (HomeMainCard with `flat: true`), or null
+  /// when there is nothing to resume - then the card is just the progress row.
+  final Widget? resume;
 
   @override
   ConsumerState<StartProgressStrip> createState() => _StartProgressStripState();
@@ -92,145 +97,157 @@ class _StartProgressStripState extends ConsumerState<StartProgressStrip> {
     final p = goalState.progress;
     final thirsty = tree != null && !tree.disabled && tree.wilting;
 
+    final resume = widget.resume;
+
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         Container(
+          clipBehavior: Clip.antiAlias,
           decoration: BoxDecoration(
             color: scheme.surface,
             borderRadius: BorderRadius.circular(AppTheme.radiusLg),
             border: Border.all(color: scheme.outline),
           ),
-          child: IntrinsicHeight(
-            child: Row(
-              children: [
-                // ── Today's goal ───────────────────────────────────────
-                Expanded(
-                  child: _Half(
-                    semantics: p.reached
-                        ? 'Dagdoel gehaald, ${p.minutes} minuten'
-                        : 'Dagdoel: ${p.minutesRead} van ${p.minutes} minuten gelezen',
-                    onTap: () => showDailyGoalSheet(context),
-                    child: Row(
-                      children: [
-                        SizedBox.square(
-                          dimension: 40,
-                          child: Stack(
-                            clipBehavior: Clip.none,
-                            alignment: Alignment.center,
-                            children: [
-                              DailyGoalRing(
-                                progress: p.progress,
-                                size: 40,
-                                stroke: 4.5,
-                                child: Text(
-                                  '${p.minutesRead}',
-                                  style: AppTheme.bodyStrong.copyWith(
-                                    fontSize: 13,
-                                    fontWeight: FontWeight.w700,
-                                    height: 1,
-                                  ),
-                                ),
-                              ),
-                              Positioned(
-                                left: -20,
-                                top: -20,
-                                child: GoalBurst(size: 80, play: _burst),
-                              ),
-                            ],
-                          ),
-                        ),
-                        const SizedBox(width: 10),
-                        Expanded(
-                          child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            mainAxisSize: MainAxisSize.min,
-                            children: [
-                              Text(
-                                p.reached ? 'Gehaald' : '${p.minutesRead} / ${p.minutes} min',
-                                style: AppTheme.bodyStrong.copyWith(fontWeight: FontWeight.w700),
-                                maxLines: 1,
-                                overflow: TextOverflow.ellipsis,
-                              ),
-                              Text(
-                                goalState.goal.chosen || p.reached ? 'Dagdoel' : 'Kies je dagdoel',
-                                style: AppTheme.caption,
-                                maxLines: 1,
-                                overflow: TextOverflow.ellipsis,
-                              ),
-                            ],
-                          ),
-                        ),
-                      ],
-                    ),
-                  ),
-                ),
-                VerticalDivider(width: 1, thickness: 1, indent: 10, endIndent: 10, color: scheme.outline),
-                // ── Level and XP ───────────────────────────────────────
-                Expanded(
-                  child: _Half(
-                    semantics: tree == null
-                        ? 'Niveau'
-                        : 'Niveau ${tree.level}, ${tree.xpIntoLevel} van ${tree.xpForNextLevel} XP',
-                    onTap: () => context.push('/profile/boom'),
-                    child: Row(
-                      children: [
-                        Container(
-                          width: 30,
-                          height: 30,
-                          alignment: Alignment.center,
-                          decoration: const BoxDecoration(color: kGoldLevelBadge, shape: BoxShape.circle),
-                          child: Text(
-                            tree == null ? '' : '${tree.level}',
-                            style: const TextStyle(
-                              fontSize: 13,
-                              fontWeight: FontWeight.w800,
-                              color: Color(0xFF2B1E02),
-                              height: 1,
-                            ),
-                          ),
-                        ),
-                        const SizedBox(width: 10),
-                        Expanded(
-                          child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            mainAxisSize: MainAxisSize.min,
-                            children: [
-                              Text(
-                                tree == null ? 'Niveau' : 'Niveau ${tree.level}',
-                                style: AppTheme.bodyStrong.copyWith(fontWeight: FontWeight.w700),
-                                maxLines: 1,
-                              ),
-                              const SizedBox(height: 4),
-                              ClipRRect(
-                                borderRadius: BorderRadius.circular(AppTheme.radiusPill),
-                                child: TweenAnimationBuilder<double>(
-                                  tween: Tween(end: (tree?.progress ?? 0).clamp(0.0, 1.0)),
-                                  duration: const Duration(milliseconds: 700),
-                                  curve: Curves.easeOutCubic,
-                                  builder: (context, v, _) => LinearProgressIndicator(
-                                    value: v,
-                                    minHeight: 4,
-                                    backgroundColor: scheme.outline,
-                                    color: AppTheme.teal,
-                                  ),
-                                ),
-                              ),
-                              const SizedBox(height: 3),
-                              Text(
-                                tree == null ? ' ' : '${tree.xpIntoLevel} / ${tree.xpForNextLevel} XP',
-                                style: AppTheme.caption.copyWith(fontSize: 11),
-                                maxLines: 1,
-                              ),
-                            ],
-                          ),
-                        ),
-                      ],
-                    ),
-                  ),
-                ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              if (resume != null) ...[
+                resume,
+                Divider(height: 1, thickness: 1, indent: 12, endIndent: 12, color: scheme.outline),
               ],
-            ),
+              IntrinsicHeight(
+                child: Row(
+                  children: [
+                    // ── Today's goal ───────────────────────────────────────
+                    Expanded(
+                      child: _Half(
+                        semantics: p.reached
+                            ? 'Dagdoel gehaald, ${p.minutes} minuten'
+                            : 'Dagdoel: ${p.minutesRead} van ${p.minutes} minuten gelezen',
+                        onTap: () => showDailyGoalSheet(context),
+                        child: Row(
+                          children: [
+                            SizedBox.square(
+                              dimension: 40,
+                              child: Stack(
+                                clipBehavior: Clip.none,
+                                alignment: Alignment.center,
+                                children: [
+                                  DailyGoalRing(
+                                    progress: p.progress,
+                                    size: 40,
+                                    stroke: 4.5,
+                                    child: Text(
+                                      '${p.minutesRead}',
+                                      style: AppTheme.bodyStrong.copyWith(
+                                        fontSize: 13,
+                                        fontWeight: FontWeight.w700,
+                                        height: 1,
+                                      ),
+                                    ),
+                                  ),
+                                  Positioned(
+                                    left: -20,
+                                    top: -20,
+                                    child: GoalBurst(size: 80, play: _burst),
+                                  ),
+                                ],
+                              ),
+                            ),
+                            const SizedBox(width: 10),
+                            Expanded(
+                              child: Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                mainAxisSize: MainAxisSize.min,
+                                children: [
+                                  Text(
+                                    p.reached ? 'Gehaald' : '${p.minutesRead} / ${p.minutes} min',
+                                    style: AppTheme.bodyStrong.copyWith(fontWeight: FontWeight.w700),
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                  ),
+                                  Text(
+                                    goalState.goal.chosen || p.reached ? 'Dagdoel' : 'Kies je dagdoel',
+                                    style: AppTheme.caption,
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                  ),
+                                ],
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                    ),
+                    VerticalDivider(width: 1, thickness: 1, indent: 10, endIndent: 10, color: scheme.outline),
+                    // ── Level and XP ───────────────────────────────────────
+                    Expanded(
+                      child: _Half(
+                        semantics: tree == null
+                            ? 'Niveau'
+                            : 'Niveau ${tree.level}, ${tree.xpIntoLevel} van ${tree.xpForNextLevel} XP',
+                        onTap: () => context.push('/profile/boom'),
+                        child: Row(
+                          children: [
+                            Container(
+                              width: 30,
+                              height: 30,
+                              alignment: Alignment.center,
+                              decoration: BoxDecoration(color: AppTheme.tealSoft, shape: BoxShape.circle),
+                              child: Text(
+                                tree == null ? '' : '${tree.level}',
+                                style: TextStyle(
+                                  fontSize: 13,
+                                  fontWeight: FontWeight.w800,
+                                  color: AppTheme.tealStrong,
+                                  height: 1,
+                                ),
+                              ),
+                            ),
+                            const SizedBox(width: 10),
+                            Expanded(
+                              child: Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                mainAxisSize: MainAxisSize.min,
+                                children: [
+                                  Text(
+                                    tree == null ? 'Niveau' : 'Niveau ${tree.level}',
+                                    style: AppTheme.bodyStrong.copyWith(fontWeight: FontWeight.w700),
+                                    maxLines: 1,
+                                  ),
+                                  const SizedBox(height: 4),
+                                  ClipRRect(
+                                    borderRadius: BorderRadius.circular(AppTheme.radiusPill),
+                                    child: TweenAnimationBuilder<double>(
+                                      tween: Tween(end: (tree?.progress ?? 0).clamp(0.0, 1.0)),
+                                      duration: const Duration(milliseconds: 700),
+                                      curve: Curves.easeOutCubic,
+                                      builder: (context, v, _) => LinearProgressIndicator(
+                                        value: v,
+                                        minHeight: 4,
+                                        backgroundColor: scheme.outline,
+                                        color: AppTheme.teal,
+                                      ),
+                                    ),
+                                  ),
+                                  const SizedBox(height: 3),
+                                  Text(
+                                    tree == null ? ' ' : '${tree.xpIntoLevel} / ${tree.xpForNextLevel} XP',
+                                    style: AppTheme.caption.copyWith(fontSize: 11),
+                                    maxLines: 1,
+                                  ),
+                                ],
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ],
           ),
         ),
         AnimatedSize(
@@ -242,7 +259,7 @@ class _StartProgressStripState extends ConsumerState<StartProgressStrip> {
                   padding: const EdgeInsets.only(top: 8),
                   child: _Notice(
                     icon: Icons.emoji_events_outlined,
-                    color: kGoldLevelBadge,
+                    color: AppTheme.teal,
                     text: 'Dagdoel gehaald. +10 XP voor je boom.',
                   ),
                 )

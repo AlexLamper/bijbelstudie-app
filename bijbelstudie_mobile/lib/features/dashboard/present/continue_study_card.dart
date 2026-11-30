@@ -28,6 +28,7 @@ class ContinueStudyCard extends ConsumerWidget {
     this.readChapters = const {},
     this.onOpen,
     this.compact = false,
+    this.flat = false,
   });
 
   /// The server's answer; null from an older server.
@@ -45,6 +46,10 @@ class ContinueStudyCard extends ConsumerWidget {
   /// The Start tab's one-row variant (design 28b), so the tekst van de dag
   /// stays in view. Elsewhere the card keeps its original two-part shape.
   final bool compact;
+
+  /// Compact without its own card: the row sits inside Start's one progress
+  /// card (start_progress_strip.dart), above the dagdoel and the niveau.
+  final bool flat;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -70,6 +75,7 @@ class ContinueStudyCard extends ConsumerWidget {
       resume: shown,
       cover: coverFor(shown.primary),
       compact: compact,
+      flat: flat,
       onOpen: onOpen ?? (href) => openResumeHref(context, ref, href),
     );
   }
@@ -90,6 +96,7 @@ class ResumeCardView extends StatelessWidget {
     required this.onOpen,
     this.cover,
     this.compact = false,
+    this.flat = false,
   });
 
   final DashboardResume resume;
@@ -100,6 +107,10 @@ class ResumeCardView extends StatelessWidget {
 
   /// See [ContinueStudyCard.compact]: one row, with "Verder" as a pill.
   final bool compact;
+
+  /// See [ContinueStudyCard.flat]: the compact row without a card around it
+  /// and with a chevron instead of the "Verder" pill.
+  final bool flat;
 
   /// Where the start state opens: the first chapter of the start book, as the
   /// card always did for a reader without progress.
@@ -187,64 +198,81 @@ class ResumeCardView extends StatelessWidget {
         ? 'Begin met lezen'
         : 'Waar je gebleven was';
 
+    final row = Row(
+      children: [
+        if (isStudy)
+          ClipRRect(
+            borderRadius: BorderRadius.circular(AppTheme.radiusSm),
+            child: SizedBox.square(dimension: 44, child: cover ?? const _PaintedCover()),
+          )
+        else
+          IconChip(
+            icon: item.kind == ResumeKind.start
+                ? Icons.auto_stories
+                : Icons.menu_book_outlined,
+            size: 44,
+            iconSize: 20,
+          ),
+        const SizedBox(width: 12),
+        Expanded(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(eyebrow, style: AppTheme.metaLabel.copyWith(color: AppTheme.teal)),
+              const SizedBox(height: 2),
+              Text(
+                title,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: AppTheme.bodyStrong.copyWith(fontSize: 14, color: scheme.onSurface),
+              ),
+              if (progress != null && progress.total > 0) ...[
+                const SizedBox(height: 6),
+                ClipRRect(
+                  borderRadius: BorderRadius.circular(999),
+                  child: LinearProgressIndicator(
+                    value: progress.fraction,
+                    minHeight: 4,
+                    backgroundColor: scheme.outline,
+                    valueColor: AlwaysStoppedAnimation(AppTheme.teal),
+                  ),
+                ),
+                const SizedBox(height: 4),
+              ],
+              if (line.isNotEmpty)
+                Text(
+                  line,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: AppTheme.bodyMuted.copyWith(fontSize: 12),
+                ),
+            ],
+          ),
+        ),
+        const SizedBox(width: 10),
+        if (flat)
+          Icon(Icons.chevron_right, color: AppTheme.inkMuted)
+        else
+          _VerderPill(onTap: () => onOpen(href)),
+      ],
+    );
+
+    if (flat) {
+      return Semantics(
+        button: true,
+        child: InkWell(
+          onTap: () => onOpen(href),
+          borderRadius: const BorderRadius.vertical(
+            top: Radius.circular(AppTheme.radiusLg),
+          ),
+          child: Padding(padding: const EdgeInsets.all(12), child: row),
+        ),
+      );
+    }
     return AppCard(
       padding: const EdgeInsets.all(12),
       onTap: () => onOpen(href),
-      child: Row(
-        children: [
-          if (isStudy)
-            ClipRRect(
-              borderRadius: BorderRadius.circular(AppTheme.radiusSm),
-              child: SizedBox.square(dimension: 44, child: cover ?? const _PaintedCover()),
-            )
-          else
-            IconChip(
-              icon: item.kind == ResumeKind.start
-                  ? Icons.auto_stories
-                  : Icons.menu_book_outlined,
-              size: 44,
-              iconSize: 20,
-            ),
-          const SizedBox(width: 12),
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(eyebrow, style: AppTheme.metaLabel.copyWith(color: AppTheme.teal)),
-                const SizedBox(height: 2),
-                Text(
-                  title,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: AppTheme.bodyStrong.copyWith(fontSize: 14, color: scheme.onSurface),
-                ),
-                if (progress != null && progress.total > 0) ...[
-                  const SizedBox(height: 6),
-                  ClipRRect(
-                    borderRadius: BorderRadius.circular(999),
-                    child: LinearProgressIndicator(
-                      value: progress.fraction,
-                      minHeight: 4,
-                      backgroundColor: scheme.outline,
-                      valueColor: AlwaysStoppedAnimation(AppTheme.teal),
-                    ),
-                  ),
-                  const SizedBox(height: 4),
-                ],
-                if (line.isNotEmpty)
-                  Text(
-                    line,
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: AppTheme.bodyMuted.copyWith(fontSize: 12),
-                  ),
-              ],
-            ),
-          ),
-          const SizedBox(width: 10),
-          _VerderPill(onTap: () => onOpen(href)),
-        ],
-      ),
+      child: row,
     );
   }
 

@@ -13,11 +13,13 @@ import '../../onboarding/present/tour_controller.dart';
 import '../../study/present/study_pane_controller.dart';
 import '../data/daily_verse_store.dart';
 import '../data/dashboard_models.dart';
+import '../data/resume_models.dart';
 import 'bible_progress_card.dart';
 import 'daily_verse_card.dart';
 import 'dashboard_providers.dart';
 import 'friends_section.dart';
 import 'home_main_card.dart';
+import 'resume_providers.dart';
 import 'widgets/home_header_actions.dart';
 import 'widgets/streak_ring.dart';
 
@@ -110,6 +112,13 @@ class _DashboardBody extends ConsumerWidget {
     final hasArchivedVerse =
         ref.watch(dailyVerseStoreProvider).history.isNotEmpty;
     final echo = ref.watch(streakEchoProvider);
+    final hasResume = watchResume(
+          ref,
+          server: data.resume,
+          lastRead: data.lastRead,
+          readChapters: data.readChapters,
+        ).primary.kind !=
+        ResumeKind.start;
 
     return ListView(
       padding: EdgeInsets.zero,
@@ -170,13 +179,10 @@ class _DashboardBody extends ConsumerWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              // Today's goal ring and the level with its XP bar. One compact
-              // row, so the verse below stays in view
+              // One card: "Waar je gebleven was" (when there is one), then
+              // today's goal ring and the level with its XP bar, so the verse
+              // below stays in view
               // (lib/features/daily_goal/present/start_progress_strip.dart).
-              const StartProgressStrip(),
-              const SizedBox(height: 12),
-
-              // One main card: "Waar je gebleven was", else nothing.
               // Together with the verse card it is "je startpunt",
               // which is what the tour's first step points at.
               TourAnchor(
@@ -184,7 +190,12 @@ class _DashboardBody extends ConsumerWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    HomeMainCard(data: data),
+                    StartProgressStrip(
+                      resume: hasResume
+                          ? HomeMainCard(data: data, bottomSpacing: 0, flat: true)
+                          : null,
+                    ),
+                    const SizedBox(height: 14),
 
                     // The tekst van de dag has to be fully in view without
                     // scrolling; everything above it is compact for its sake.
