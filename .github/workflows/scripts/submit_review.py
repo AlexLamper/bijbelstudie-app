@@ -122,6 +122,23 @@ def main():
                 + json.dumps({k: attrs.get(k) for k in ("versionString", "appVersionState",
                               "name", "referenceName", "state", "eventState")})[:300])
 
+    # Read-only: subscriptions and in-app purchases with their review state.
+    try:
+        for g in call("GET", f"apps/{app_id}/subscriptionGroups?limit=20")["data"]:
+            log(f"Subscription group {g['attributes'].get('referenceName')} ({g['id']})")
+            for sub in call("GET", f"subscriptionGroups/{g['id']}/subscriptions?limit=50")["data"]:
+                at = sub["attributes"]
+                log(f"    subscription {at.get('productId')} '{at.get('name')}' "
+                    f"state={at.get('state')} ({sub['id']})")
+    except Exception as exc:
+        log(f"(subscriptions not readable: {exc})")
+    try:
+        for iap in call("GET", f"apps/{app_id}/inAppPurchasesV2?limit=50")["data"]:
+            at = iap["attributes"]
+            log(f"    iap {at.get('productId')} '{at.get('name')}' state={at.get('state')} ({iap['id']})")
+    except Exception as exc:
+        log(f"(in-app purchases not readable: {exc})")
+
     versions = call("GET", f"apps/{app_id}/appStoreVersions?filter[platform]=IOS&limit=20")["data"]
     for v in versions:
         log(f"  App Store version {v['attributes']['versionString']}: {state_of(v)}")
