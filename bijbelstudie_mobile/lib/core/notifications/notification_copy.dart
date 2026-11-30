@@ -211,30 +211,28 @@ const Map<NotifType, List<VariantTemplate>> notificationCopy = {
     VariantTemplate('ms8', 'Nieuwe beloning verdiend',
         'Er staat een nieuwe mijlpaal op je profiel.'),
   ],
-  // Fired once, at exactly two days away - before the tree visibly wilts, never
-  // after. No variant says the tree could die, because it cannot: health floors
-  // at 0.3 server-side (lib/progressTree/health.ts) precisely so this copy never
-  // has to threaten. The server pool in `lib/notificationCopy.ts` overrides
+  // Fired once, at exactly two days away. The copy never mentions the progress
+  // tree: it is about the Bible and the reader's place in it. The server pool in `lib/notificationCopy.ts` overrides
   // these when `GET /notifications/copy?type=tree_wilting` has been fetched.
   NotifType.treeWilting: [
-    VariantTemplate('tw6', 'Je boom heeft dorst',
-        'Hij laat zijn blaadjes wat hangen. Even lezen en hij staat weer recht.'),
+    VariantTemplate('tw6', 'Even tijd voor de Bijbel?',
+        'Twee dagen zonder lezen. Een paar verzen is genoeg om weer te beginnen.'),
     // The name is spent only here, on milestones and on the win-back nudges
     // (D12): on a daily reminder it would wear out in a week.
-    VariantTemplate('tw5', '{name}, je boom mist wat licht',
-        'Twee dagen zonder lezen. Een paar verzen en hij staat er weer fris bij.'),
-    VariantTemplate('tw1', 'Je boom mist wat licht',
-        'Twee dagen zonder lezen. Een paar verzen en hij staat er weer fris bij.'),
-    VariantTemplate('tw2', 'Je boom wacht op je',
-        'Eén kort stuk laat hem weer opveren.'),
-    VariantTemplate('tw3', 'Even water geven',
-        'Je boom hangt wat slap. Tien minuten lezen is genoeg.'),
+    VariantTemplate('tw5', '{name}, een paar verzen vandaag?',
+        'Twee dagen niet gelezen. Even een rustig moment met het Woord.'),
+    VariantTemplate('tw1', 'Een paar verzen vandaag?',
+        'Twee dagen niet gelezen. Even een rustig moment met het Woord.'),
+    VariantTemplate('tw2', 'Gods Woord ligt klaar',
+        'Eén kort stuk is genoeg om de draad weer op te pakken.'),
+    VariantTemplate('tw3', 'Even tien minuten',
+        'Tien minuten lezen is genoeg. Geen haast.'),
     VariantTemplate('tw4', 'Terug naar {study}',
-        'Je boom veert op zodra je weer leest. Geen haast.'),
+        'Je pakt het op waar je was. Geen haast.'),
   ],
   NotifType.dormant: [
-    VariantTemplate('dm8', '{name}, je boom staat er nog',
-        'Een paar dagen stil. Eén hoofdstuk laat hem weer opveren.'),
+    VariantTemplate('dm8', '{name}, je plek is bewaard',
+        'Een paar dagen stil. Eén hoofdstuk is genoeg om er weer in te komen.'),
     VariantTemplate('dm1', 'Een paar dagen niet langs geweest',
         'Je {study} ligt klaar bij {lesson}. Kom gerust weer even.'),
     VariantTemplate('dm2', 'Het is een weekje stil',

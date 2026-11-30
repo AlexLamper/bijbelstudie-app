@@ -522,24 +522,24 @@ class NotificationScheduler {
     if (daysAway <= 2) {
       return const RenderedVariant(
         variantId: 'tt1',
-        title: 'Je boom heeft dorst',
-        body: 'Hij laat zijn blaadjes wat hangen. Even lezen en hij staat weer recht.',
+        title: 'Even tijd voor de Bijbel?',
+        body: 'Twee dagen zonder lezen. Een paar verzen is genoeg om weer te beginnen.',
       );
     }
     if (daysAway <= 4) {
       final s = study?.trim();
       return RenderedVariant(
         variantId: 'tt2',
-        title: 'Je boom mist je',
+        title: 'Even verder lezen?',
         body: s != null && s.isNotEmpty
-            ? 'Verder met $s? Een paar minuten en hij knapt meteen op.'
-            : 'Een paar minuten lezen en hij knapt meteen op.',
+            ? 'Verder met $s? Een paar minuten is genoeg.'
+            : 'Een paar minuten lezen is genoeg.',
       );
     }
     return const RenderedVariant(
       variantId: 'tt3',
-      title: 'Je boom wacht op je',
-      body: 'Hij is er nog. Eén hoofdstuk en hij leeft weer op.',
+      title: 'Gods Woord ligt klaar',
+      body: 'Eén hoofdstuk is genoeg om de draad weer op te pakken.',
     );
   }
 
@@ -1082,7 +1082,7 @@ class NotificationScheduler {
         candidates.add(Candidate(
           type: NotifType.treeWilting,
           when: fire,
-          deepLink: '/profile/boom',
+          deepLink: '/dashboard',
           variant: pickVariant(NotifType.treeWilting,
               rotation: now.day, tokens: tokens),
           // The picture is the nudge: the tree as it will look tomorrow, so the
