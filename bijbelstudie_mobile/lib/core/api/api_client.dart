@@ -1,4 +1,7 @@
 import 'dart:async';
+import 'dart:io' show Platform;
+
+import 'package:flutter/foundation.dart' show kIsWeb;
 
 import 'package:dio/dio.dart';
 import '../../features/auth/data/auth_local_storage.dart';
@@ -29,6 +32,13 @@ class ApiClient {
 
   static String get baseUrl => AppConfig.effectiveApiBaseUrl;
 
+  static String get _platform {
+    if (kIsWeb) return 'web';
+    if (Platform.isIOS) return 'ios';
+    if (Platform.isAndroid) return 'android';
+    return 'unknown';
+  }
+
   ApiClient(this._storage) {
     final options = BaseOptions(
       baseUrl: baseUrl,
@@ -44,6 +54,9 @@ class ApiClient {
         // website's lib/bibleCopyPolicy.ts. Drop this header and the licensed
         // translations disappear from the picker.
         capabilitiesHeader: copyGuardCapability,
+        // Which app this is, so "Laatst actief" in the admin is stamped on
+        // every request and not only on a token refresh (lib/clientPlatform.ts).
+        'X-Bs-Platform': _platform,
       },
     );
 

@@ -374,6 +374,10 @@ class _AdminUserSheetState extends ConsumerState<_AdminUserSheet> {
                       label: 'Aangemaakt op',
                       value: account.signupPlatform?.label ?? 'Onbekend',
                     ),
+                    AdminStatRow(
+                      label: 'Laatst actief',
+                      value: adminRelative(account.lastActiveAt),
+                    ),
                     // One row per client the account has been used on, the
                     // most recent first. None at all reads "nog niet gezien".
                     if (account.platformsSeenAt.isEmpty)

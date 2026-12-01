@@ -524,6 +524,7 @@ class AdminAccount {
     this.currentPeriodEnd,
     this.createdAt,
     this.lastStreakDate,
+    this.lastActiveAt,
     this.compedProUntil,
     this.signupPlatform,
     this.platformsSeenAt = const {},
@@ -567,6 +568,9 @@ class AdminAccount {
   final int noteCount;
   final DateTime? createdAt;
   final DateTime? lastStreakDate;
+
+  /// Newest sign of use on any client (server: lib/winback.ts lastActiveAt).
+  final DateTime? lastActiveAt;
 
   /// End of a time-limited Pro grant ("1 maand Pro cadeau"), or null. The
   /// server expires it with a daily sweep, so this is the promise made, not a
@@ -632,6 +636,7 @@ class AdminAccount {
       noteCount: _int(json['noteCount']) ?? 0,
       createdAt: _date(json['createdAt']),
       lastStreakDate: _date(json['lastStreakDate']),
+      lastActiveAt: _date(json['lastActiveAt']),
       compedProUntil: _date(json['compedProUntil']),
       signupPlatform: ClientPlatform.parse(json['signupPlatform']),
       platformsSeenAt: {
@@ -679,6 +684,7 @@ class AdminAccount {
       noteCount: noteCount,
       createdAt: createdAt,
       lastStreakDate: lastStreakDate,
+      lastActiveAt: lastActiveAt,
       compedProUntil: nextCompedUntil,
       signupPlatform: signupPlatform,
       platformsSeenAt: platformsSeenAt,
