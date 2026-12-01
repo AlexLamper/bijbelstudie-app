@@ -585,7 +585,6 @@ class _CohortCard extends StatelessWidget {
         children: [
           AdminStatRow(label: 'Betaald binnen 35 dagen', value: pct(cohorts.recentD35Percent)),
           AdminStatRow(label: 'Betaald binnen 7 dagen', value: pct(cohorts.recentD7Percent)),
-          AdminStatRow(label: 'Proefperiode gestart (7 d)', value: pct(cohorts.recentTrialD7Percent)),
           AdminStatRow(
             label: 'Omzet per aanmelding (60 d, schatting)',
             value: adminEuro(cohorts.recentRevenuePerSignupD60Eur),
