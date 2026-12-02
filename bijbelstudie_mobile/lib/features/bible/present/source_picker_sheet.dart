@@ -48,15 +48,13 @@ Future<void> showBookPickerSheet(BuildContext context, WidgetRef ref) {
 /// The heading used to be an [Eyebrow] - 12px uppercase in the faintest ink
 /// the palette has - which is the treatment for a label *inside* a screen, not
 /// for the name of the thing you just opened. It is a sheet title now, in the
-/// display face, with room under it for one line of context.
+/// display face. Its left edge is 16, the same inset the rows below use
+/// (book rows, translation cards and the search field), so title and content
+/// share one edge.
 class _SheetFrame extends StatelessWidget {
-  const _SheetFrame({required this.title, required this.child, this.subtitle});
+  const _SheetFrame({required this.title, required this.child});
 
   final String title;
-
-  /// One quiet line under the title - which translation is open, say. Null
-  /// leaves the title alone.
-  final String? subtitle;
 
   final Widget child;
 
@@ -75,21 +73,10 @@ class _SheetFrame extends StatelessWidget {
         children: [
           const _SheetGrabHandle(),
           Padding(
-            padding: const EdgeInsets.fromLTRB(20, 2, 20, 14),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(title, style: AppTheme.displaySmall),
-                if (subtitle != null) ...[
-                  const SizedBox(height: 3),
-                  Text(
-                    subtitle!,
-                    style: AppTheme.caption.copyWith(color: AppTheme.inkFaint),
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                  ),
-                ],
-              ],
+            padding: const EdgeInsets.fromLTRB(16, 2, 16, 14),
+            child: Align(
+              alignment: Alignment.centerLeft,
+              child: Text(title, style: AppTheme.displaySmall),
             ),
           ),
           const RuleLine(),
@@ -158,17 +145,6 @@ class _VersionPickerState extends ConsumerState<_VersionPicker> {
     return haystack.contains(needle);
   }
 
-  /// The name of the open translation, for the line under the sheet title.
-  /// Null until the catalog has loaded - the id on its own is not a name worth
-  /// showing a reader.
-  String? _openVersionName(List<BibleSource>? versions, String current) {
-    if (versions == null) return null;
-    for (final version in versions) {
-      if (version.id == current) return version.name;
-    }
-    return null;
-  }
-
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
@@ -182,18 +158,15 @@ class _VersionPickerState extends ConsumerState<_VersionPicker> {
     final offline = _offlineBookCounts(
       ref.watch(offlineBooksProvider).value ?? const <OfflineBook>[],
     );
-    final openName = _openVersionName(versionsAsync.value, current);
 
     return _SheetFrame(
       title: 'Vertaling',
-      subtitle: openName == null ? null : 'Nu geopend: $openName',
       child: Column(
         children: [
           _VersionSearchField(
             controller: _query,
             onChanged: (_) => setState(() {}),
           ),
-          const RuleLine(),
           Expanded(
             child: versionsAsync.when(
               loading: () => const SkeletonList(rows: 8),

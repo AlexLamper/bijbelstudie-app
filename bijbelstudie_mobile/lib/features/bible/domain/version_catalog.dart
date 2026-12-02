@@ -36,10 +36,16 @@ class VersionCatalog {
   /// Popularity rank inside a language group, low number first.
   static const Map<String, int> _rank = {
     // Nederlands
+    //
+    // The five reached for most, in the order the product wants them. Keyed
+    // on the stable version id, never the display name (the server may
+    // rename). Anything unlisted (`bgt`, `nbv`, ...) falls after these via
+    // [_unranked], keeping its by-name order.
     'statenvertaling': 0,
-    'nbg51': 1,
-    'canisiusbijbel': 2,
-    'heilige_schrift_1917': 3,
+    'hsv': 1,
+    'nbg51': 2,
+    'canisiusbijbel': 3,
+    'heilige_schrift_1917': 4,
     // English
     'kjv': 0,
     'asv': 1,

@@ -360,7 +360,9 @@ class _Header extends ConsumerWidget {
 
 /// "Verder waar je was", shrunk to a small pill in the header's top-right.
 ///
-/// Deliberately tiny: just "Verder" and a play glyph. The study and lesson live
+/// Deliberately tiny: just "Verder", styled as the idle [AppFilterPill] of the
+/// filter row below (hairline outline, no fill) so it reads as one of the
+/// screen's own controls rather than a teal accent. The study and lesson live
 /// in the tooltip and the screen-reader label.
 class _ResumeChip extends StatelessWidget {
   const _ResumeChip({required this.label, required this.onTap});
@@ -371,7 +373,6 @@ class _ResumeChip extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    AppTheme.dependOn(context);
     return Tooltip(
       message: label,
       excludeFromSemantics: true,
@@ -380,29 +381,7 @@ class _ResumeChip extends StatelessWidget {
         label: label,
         excludeSemantics: true,
         onTap: onTap,
-        child: GestureDetector(
-          behavior: HitTestBehavior.opaque,
-          onTap: onTap,
-          child: Container(
-            height: 30,
-            padding: const EdgeInsets.only(left: 12, right: 8),
-            decoration: BoxDecoration(
-              color: AppTheme.tealTint,
-              borderRadius: BorderRadius.circular(AppTheme.radiusPill),
-            ),
-            child: Row(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Text(
-                  'Verder',
-                  style: AppTheme.pillLabel.copyWith(color: AppTheme.teal),
-                ),
-                const SizedBox(width: 2),
-                Icon(Icons.play_arrow_rounded, size: 16, color: AppTheme.teal),
-              ],
-            ),
-          ),
-        ),
+        child: AppFilterPill(label: 'Verder', selected: false, onTap: onTap),
       ),
     );
   }

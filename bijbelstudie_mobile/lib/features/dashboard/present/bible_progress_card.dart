@@ -8,14 +8,13 @@ import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
 import '../../auth/present/auth_controller.dart';
 import '../../profile/domain/bible_progress.dart';
-import '../../profile/domain/bookcase.dart';
-import '../../profile/present/bible_book_groups.dart';
 import '../data/bible_progress_seen_store.dart';
 import '../domain/bible_milestones.dart';
 
 /// "Je Bijbel" on Start, under the tekst van de dag: the share of all 1189
-/// chapters read and a grid of the 66 books (one spine-shaped cell each, in
-/// canonical order, green in six shades by book group) with a legend. Built
+/// chapters read and a GitHub-style grid of the 66 books (one square cell
+/// each, in canonical order; the deeper the green, the more of that book is
+/// read) with a Minder-Meer scale. Built
 /// from the `readChapters` map `/dashboard` already returns; a tap opens the
 /// bookcase itself.
 ///
@@ -152,12 +151,11 @@ class _BibleProgressCardState extends ConsumerState<BibleProgressCard>
           ExcludeSemantics(
             child: LayoutBuilder(
               builder: (context, box) {
-                // Cell size follows the available width; height is 1.5x width.
+                // Square cells; the size follows the available width.
                 final cell = (box.maxWidth - _BookGridPainter.gap * (_BookGridPainter.columns - 1)) /
                     _BookGridPainter.columns;
                 final rows = (p.books.length / _BookGridPainter.columns).ceil();
-                final height = rows * cell * _BookGridPainter.aspect +
-                    (rows - 1) * _BookGridPainter.gap;
+                final height = rows * cell + (rows - 1) * _BookGridPainter.gap;
                 return CustomPaint(
                   size: Size(box.maxWidth, height),
                   painter: _BookGridPainter(
@@ -169,31 +167,22 @@ class _BibleProgressCardState extends ConsumerState<BibleProgressCard>
               },
             ),
           ),
-          const SizedBox(height: 9),
+          const SizedBox(height: 8),
           ExcludeSemantics(
-            child: Wrap(
-              spacing: 12,
-              runSpacing: 4,
+            child: Row(
+              mainAxisAlignment: MainAxisAlignment.end,
               children: [
-                for (var g = 0; g < shelfPlaques.length; g++)
-                  Row(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      Container(
-                        width: 7,
-                        height: 7,
-                        decoration: BoxDecoration(
-                          color: palette.groups[g],
-                          borderRadius: BorderRadius.circular(2),
-                        ),
-                      ),
-                      const SizedBox(width: 5),
-                      Text(
-                        shelfPlaques[g],
-                        style: AppTheme.caption.copyWith(fontSize: 10.5, height: 1.3),
-                      ),
-                    ],
+                Text('Minder', style: AppTheme.caption.copyWith(fontSize: 10.5, height: 1.2, color: AppTheme.inkFaint)),
+                const SizedBox(width: 4),
+                for (final c in palette.steps)
+                  Container(
+                    width: 10,
+                    height: 10,
+                    margin: const EdgeInsets.only(left: 2),
+                    decoration: BoxDecoration(color: c, borderRadius: BorderRadius.circular(2)),
                   ),
+                const SizedBox(width: 6),
+                Text('Meer', style: AppTheme.caption.copyWith(fontSize: 10.5, height: 1.2, color: AppTheme.inkFaint)),
               ],
             ),
           ),
@@ -203,30 +192,29 @@ class _BibleProgressCardState extends ConsumerState<BibleProgressCard>
   }
 }
 
-/// Greens for the six book groups (same order as [BibleBookGroup.all]),
-/// dark to light. Dark mode lifts every step one family step up, like
-/// darkTeal / darkTealStrong relate to lightTeal / lightTealStrong, so the
-/// deepest green still stands out from the dark card and the unread grey.
+/// Five greens from the teal family, light to dark: the more of a book is
+/// read, the deeper the step (like GitHub's contribution levels). Dark mode
+/// flips the direction, as GitHub does: more read is brighter against the dark
+/// card, built from the same family steps darkTeal / darkTealStrong use.
 class _BookGridPalette {
-  const _BookGridPalette(this.groups, this.unread);
+  const _BookGridPalette(this.steps, this.unread);
 
-  final List<Color> groups;
+  /// Index 0: up to 25%, 1: up to 50%, 2: up to 75%, 3: up to 99%, 4: fully read.
+  final List<Color> steps;
   final Color unread;
 
   static const _light = [
-    Color(0xFF0B3D36), // De Wet
-    Color(0xFF115E56), // Geschiedenis
-    Color(0xFF0F766E), // Poëzie
-    Color(0xFF0D9488), // Profeten
-    Color(0xFF2DB4A6), // Evangeliën
-    Color(0xFF5FCFC2), // Brieven
+    Color(0xFF99F6E4),
+    Color(0xFF2DB4A6),
+    Color(0xFF0D9488),
+    Color(0xFF0F766E),
+    Color(0xFF0B3D36),
   ];
   static const _dark = [
+    Color(0xFF134E48),
     Color(0xFF0F766E),
-    Color(0xFF0D9488),
     Color(0xFF14B8A6),
     Color(0xFF2DD4BF),
-    Color(0xFF5EEAD4),
     Color(0xFF99F6E4),
   ];
 
@@ -234,17 +222,26 @@ class _BookGridPalette {
         AppTheme.isDark ? _dark : _light,
         AppTheme.paperSunkenStrong,
       );
+
+  /// Maps a book's read fraction to its cell colour.
+  Color colorFor(BookProgress b) {
+    if (!b.started || b.chapters <= 0) return unread;
+    if (b.completed) return steps[4];
+    final f = b.readCount / b.chapters;
+    if (f <= 0.25) return steps[0];
+    if (f <= 0.5) return steps[1];
+    if (f <= 0.75) return steps[2];
+    return steps[3];
+  }
 }
 
-/// 66 spine-shaped cells in 22 columns. A read book is solid green; a partly
-/// read one is filled from the bottom in proportion to its chapters read
-/// (at least a fifth of the cell, so one chapter stays visible).
+/// 66 square cells in 22 columns (3 rows), each filled edge to edge in the
+/// step colour for how much of that book is read.
 class _BookGridPainter extends CustomPainter {
   _BookGridPainter({required this.books, required this.intro, required this.palette});
 
   static const columns = 22;
-  static const gap = 3.0;
-  static const aspect = 1.5;
+  static const gap = 2.0;
 
   final List<BookProgress> books;
   final double intro;
@@ -253,37 +250,23 @@ class _BookGridPainter extends CustomPainter {
   @override
   void paint(Canvas canvas, Size size) {
     final w = (size.width - gap * (columns - 1)) / columns;
-    final h = w * aspect;
-    final radius = Radius.circular(1.5);
+    final radius = Radius.circular((w * 0.18).clamp(1.5, 3.0));
     final paint = Paint();
-    final groupOf = <String, int>{
-      for (var g = 0; g < BibleBookGroup.all.length; g++)
-        for (final name in BibleBookGroup.all[g].books) name: g,
-    };
     for (var i = 0; i < books.length; i++) {
       final b = books[i];
       final x = (i % columns) * (w + gap);
-      final y = (i ~/ columns) * (h + gap);
-      final rect = RRect.fromRectAndRadius(Rect.fromLTWH(x, y, w, h), radius);
-      paint.color = palette.unread;
-      canvas.drawRRect(rect, paint);
-      if (!b.started) continue;
+      final y = (i ~/ columns) * (w + gap);
+      final rect = RRect.fromRectAndRadius(Rect.fromLTWH(x, y, w, w), radius);
 
-      // Reading-order stagger for the intro.
+      // Reading-order stagger for the intro: grey fades into the step colour.
       final local = ((intro - i / books.length * 0.6) / 0.4).clamp(0.0, 1.0);
-      final raw = b.chapters <= 0 ? 0.0 : b.readCount / b.chapters;
-      final fill = (b.completed ? 1.0 : raw.clamp(0.2, 0.95)) * local;
-      if (fill <= 0) continue;
-      paint.color = palette.groups[groupOf[b.name] ?? 0];
-      canvas.save();
-      canvas.clipRRect(rect);
-      canvas.drawRect(Rect.fromLTWH(x, y + h * (1 - fill), w, h * fill), paint);
-      canvas.restore();
+      paint.color = Color.lerp(palette.unread, palette.colorFor(b), local)!;
+      canvas.drawRRect(rect, paint);
     }
   }
 
   @override
   bool shouldRepaint(_BookGridPainter old) =>
       old.books != books || old.intro != intro || old.palette.unread != palette.unread ||
-      old.palette.groups.first != palette.groups.first;
+      old.palette.steps.first != palette.steps.first;
 }

@@ -96,13 +96,13 @@ class _StartProgressStripState extends ConsumerState<StartProgressStrip> {
     final p = goalState.progress;
 
     final resume = widget.resume;
-    final needsGoalHint = !goalState.goal.chosen && !p.reached;
+    final noGoalChosen = !goalState.goal.chosen && !p.reached;
 
     final ringTap = _Tap(
       semantics: p.reached
           ? 'Dagdoel gehaald, ${p.minutes} minuten'
-          : needsGoalHint
-          ? 'Kies je dagdoel'
+          : noGoalChosen
+          ? 'Dagdoel: nog geen doel ingesteld, ${p.minutesRead} minuten gelezen'
           : 'Dagdoel: ${p.minutesRead} van ${p.minutes} minuten gelezen',
       onTap: () => showDailyGoalSheet(context),
       padding: EdgeInsets.fromLTRB(resume == null ? 12 : 11, 20, resume == null ? 9 : 4, 20),
@@ -119,14 +119,13 @@ class _StartProgressStripState extends ConsumerState<StartProgressStrip> {
               alignment: Alignment.center,
               children: [
                 DailyGoalRing(
-                  // No goal chosen yet: an empty ring with a "+" (set it up).
-                  progress: needsGoalHint ? 0 : p.progress,
+                  progress: p.progress,
                   size: 32,
                   stroke: 4,
                   child: Text(
-                    needsGoalHint ? '+' : '${p.minutesRead}',
+                    '${p.minutesRead}',
                     style: AppTheme.bodyStrong.copyWith(
-                      fontSize: needsGoalHint ? 13 : 11,
+                      fontSize: 11,
                       fontWeight: FontWeight.w700,
                       height: 1,
                     ),
@@ -140,15 +139,6 @@ class _StartProgressStripState extends ConsumerState<StartProgressStrip> {
               ],
             ),
           ),
-          // No resume row means there is room: spell the hint out as well.
-          if (resume == null && needsGoalHint) ...[
-            const SizedBox(width: 9),
-            Text(
-              'Kies je dagdoel',
-              style: AppTheme.bodyStrong.copyWith(fontSize: 12, fontWeight: FontWeight.w700),
-              maxLines: 1,
-            ),
-          ],
         ],
       ),
     );
