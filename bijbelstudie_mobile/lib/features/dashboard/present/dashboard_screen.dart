@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import '../../../core/notifications/retention_store.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/page_header.dart';
 import '../../../core/ui/skeleton.dart';
 import '../../bible/present/bible_providers.dart';
 import '../../daily_goal/present/start_progress_strip.dart';
@@ -108,7 +109,6 @@ class _DashboardBody extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final scheme = Theme.of(context).colorScheme;
     final hasArchivedVerse =
         ref.watch(dailyVerseStoreProvider).history.isNotEmpty;
     final echo = ref.watch(streakEchoProvider);
@@ -127,50 +127,21 @@ class _DashboardBody extends ConsumerWidget {
         // Paints full-bleed under the status bar; the outer Scaffold has no
         // top SafeArea for this branch, so the status-bar inset is added here
         // instead of letting the scaffold background show through above it.
-        Container(
-          padding: EdgeInsets.fromLTRB(
-            20,
-            20 + MediaQuery.of(context).padding.top,
-            20,
-            18,
-          ),
-          decoration: BoxDecoration(
-            color: scheme.surface,
-            border: Border(bottom: BorderSide(color: scheme.outline)),
-          ),
-          child: Row(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      greetingFor(data.name, email: data.email),
-                      style: AppTheme.displaySmall.copyWith(
-                        color: scheme.onSurface,
-                      ),
-                    ),
-                    const SizedBox(height: 2),
-                    Text(dutchLongDate(), style: AppTheme.bodyMuted),
-                  ],
-                ),
-              ),
-              const SizedBox(width: 12),
-              Padding(
-                padding: const EdgeInsets.only(top: 2),
-                child: HomeHeaderActions(
-                  streak: HomeStreakIndicator(
-                    // The echo wins when there is one: a chapter read in this
-                    // session advanced the streak after this payload was built.
-                    serverStreak: echo?.streak ?? data.streak,
-                    freezes: echo?.freezes ?? data.freezes,
-                    freezeHolding: echo?.freezeHolding ?? data.freezeHolding,
-                    weekDays: data.weekDays,
-                  ),
-                ),
-              ),
-            ],
+        PageHeader(
+          title: greetingFor(data.name, email: data.email),
+          subtitle: dutchLongDate(),
+          topInset: MediaQuery.of(context).padding.top,
+          bottomPadding: 18,
+          titleMaxLines: 2,
+          trailing: HomeHeaderActions(
+            streak: HomeStreakIndicator(
+              // The echo wins when there is one: a chapter read in this
+              // session advanced the streak after this payload was built.
+              serverStreak: echo?.streak ?? data.streak,
+              freezes: echo?.freezes ?? data.freezes,
+              freezeHolding: echo?.freezeHolding ?? data.freezeHolding,
+              weekDays: data.weekDays,
+            ),
           ),
         ),
 

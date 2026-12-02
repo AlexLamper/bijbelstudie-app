@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/page_header.dart';
 import '../../../core/ui/skeleton.dart';
 import '../../dashboard/data/resume_models.dart';
 import '../../dashboard/present/dashboard_providers.dart';
@@ -62,7 +63,9 @@ class _StudiesScreenState extends ConsumerState<StudiesScreen> {
                 loading: () => const [
                   SliverPadding(
                     padding: EdgeInsets.fromLTRB(16, 16, 16, 40),
-                    sliver: SliverToBoxAdapter(child: SkeletonCardColumn(count: 4)),
+                    sliver: SliverToBoxAdapter(
+                      child: SkeletonCardColumn(count: 4),
+                    ),
                   ),
                 ],
                 error: (error, _) => [
@@ -77,7 +80,8 @@ class _StudiesScreenState extends ConsumerState<StudiesScreen> {
                         action: SiteButton(
                           label: 'Opnieuw proberen',
                           expand: false,
-                          onPressed: () => ref.invalidate(curatedStudiesProvider),
+                          onPressed: () =>
+                              ref.invalidate(curatedStudiesProvider),
                         ),
                       ),
                     ),
@@ -102,7 +106,9 @@ class _StudiesScreenState extends ConsumerState<StudiesScreen> {
     final filter = ref.watch(studiesFilterProvider);
 
     if (query.isNotEmpty) {
-      final hits = all.where((study) => _matches(study, query)).toList(growable: false);
+      final hits = all
+          .where((study) => _matches(study, query))
+          .toList(growable: false);
       return [
         SliverPadding(
           padding: const EdgeInsets.only(bottom: 40),
@@ -120,13 +126,16 @@ class _StudiesScreenState extends ConsumerState<StudiesScreen> {
                 )
               : SliverList.builder(
                   itemCount: hits.length,
-                  itemBuilder: (context, index) => _StudyRow(study: hits[index]),
+                  itemBuilder: (context, index) =>
+                      _StudyRow(study: hits[index]),
                 ),
         ),
       ];
     }
 
-    final filtered = all.where((study) => _inFilter(study, filter)).toList(growable: false);
+    final filtered = all
+        .where((study) => _inFilter(study, filter))
+        .toList(growable: false);
     final featured = _featured(all);
 
     return [
@@ -141,7 +150,10 @@ class _StudiesScreenState extends ConsumerState<StudiesScreen> {
             crossAxisAlignment: CrossAxisAlignment.end,
             children: [
               Expanded(
-                child: Text(_sectionTitle(filter), style: AppTheme.displayTitle),
+                child: Text(
+                  _sectionTitle(filter),
+                  style: AppTheme.displayTitle,
+                ),
               ),
               Semantics(
                 button: true,
@@ -153,7 +165,9 @@ class _StudiesScreenState extends ConsumerState<StudiesScreen> {
                     children: [
                       Text(
                         'Per bijbelboek',
-                        style: AppTheme.pillLabel.copyWith(color: AppTheme.teal),
+                        style: AppTheme.pillLabel.copyWith(
+                          color: AppTheme.teal,
+                        ),
                       ),
                       const SizedBox(width: 5),
                       Icon(Icons.chevron_right, size: 14, color: AppTheme.teal),
@@ -176,7 +190,8 @@ class _StudiesScreenState extends ConsumerState<StudiesScreen> {
               padding: const EdgeInsets.only(bottom: 40),
               sliver: SliverList.builder(
                 itemCount: filtered.length,
-                itemBuilder: (context, index) => _StudyRow(study: filtered[index]),
+                itemBuilder: (context, index) =>
+                    _StudyRow(study: filtered[index]),
               ),
             ),
     ];
@@ -192,14 +207,16 @@ class _StudiesScreenState extends ConsumerState<StudiesScreen> {
         action: SiteButton(
           label: 'Studies ontdekken',
           expand: false,
-          onPressed: () =>
-              ref.read(studiesFilterProvider.notifier).select(StudiesFilter.forYou),
+          onPressed: () => ref
+              .read(studiesFilterProvider.notifier)
+              .select(StudiesFilter.forYou),
         ),
       ),
       StudiesFilter.completed => const AppEmptyState(
         icon: Icons.emoji_events_outlined,
         title: 'Nog niets afgerond',
-        description: 'Zodra je alle lessen van een studie afrondt, staat die hier.',
+        description:
+            'Zodra je alle lessen van een studie afrondt, staat die hier.',
       ),
       _ => const AppEmptyState(
         icon: Icons.search_off,
@@ -287,73 +304,55 @@ class _Header extends ConsumerWidget {
     final catalogue = ref.watch(curatedStudiesProvider).value;
     final resume = catalogue == null ? null : _continueTarget(ref, catalogue);
 
-    return Container(
-      padding: const EdgeInsets.fromLTRB(16, 4, 16, 14),
-      decoration: BoxDecoration(
-        color: AppTheme.surface,
-        border: Border(bottom: BorderSide(color: AppTheme.rule)),
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Row(
-            crossAxisAlignment: CrossAxisAlignment.center,
+    return PageHeader(
+      title: 'Studies',
+      subtitle: '$total studies · $started begonnen',
+      trailing: resume == null
+          ? null
+          : _ResumeChip(
+              label: 'Verder met ${resume.study.title}, les ${resume.day}',
+              onTap: () => openResumeHref(context, ref, resume.href),
+            ),
+      below: Padding(
+        padding: const EdgeInsets.fromLTRB(
+          PageHeader.horizontalInset,
+          14,
+          PageHeader.horizontalInset,
+          14,
+        ),
+        child: Container(
+          height: 44,
+          padding: const EdgeInsets.symmetric(horizontal: 14),
+          decoration: BoxDecoration(
+            color: AppTheme.paperSunken,
+            borderRadius: BorderRadius.circular(AppTheme.radiusMd),
+          ),
+          child: Row(
             children: [
+              Icon(Icons.search, size: 17, color: AppTheme.inkMuted),
+              const SizedBox(width: 10),
               Expanded(
-                child: Semantics(
-                  header: true,
-                  child: Text('Studies', style: AppTheme.screenTitle),
+                child: TextField(
+                  controller: controller,
+                  textInputAction: TextInputAction.search,
+                  style: AppTheme.bodyMuted.copyWith(color: AppTheme.ink),
+                  decoration: InputDecoration(
+                    isDense: true,
+                    border: InputBorder.none,
+                    enabledBorder: InputBorder.none,
+                    focusedBorder: InputBorder.none,
+                    contentPadding: EdgeInsets.zero,
+                    filled: false,
+                    hintText: 'Bijbelboek, persoon of thema',
+                    hintStyle: AppTheme.bodyMuted,
+                  ),
+                  onChanged: (value) =>
+                      ref.read(studiesQueryProvider.notifier).set(value),
                 ),
               ),
-              if (resume != null) ...[
-                const SizedBox(width: 12),
-                _ResumeChip(
-                  label: 'Verder met ${resume.study.title}, les ${resume.day}',
-                  onTap: () => openResumeHref(context, ref, resume.href),
-                ),
-              ],
             ],
           ),
-          const SizedBox(height: 2),
-          Text(
-            '$total studies · $started begonnen',
-            style: AppTheme.caption.copyWith(fontSize: 12.5, color: AppTheme.inkFaint),
-          ),
-          const SizedBox(height: 14),
-          Container(
-            height: 44,
-            padding: const EdgeInsets.symmetric(horizontal: 14),
-            decoration: BoxDecoration(
-              color: AppTheme.paperSunken,
-              borderRadius: BorderRadius.circular(AppTheme.radiusMd),
-            ),
-            child: Row(
-              children: [
-                Icon(Icons.search, size: 17, color: AppTheme.inkMuted),
-                const SizedBox(width: 10),
-                Expanded(
-                  child: TextField(
-                    controller: controller,
-                    textInputAction: TextInputAction.search,
-                    style: AppTheme.bodyMuted.copyWith(color: AppTheme.ink),
-                    decoration: InputDecoration(
-                      isDense: true,
-                      border: InputBorder.none,
-                      enabledBorder: InputBorder.none,
-                      focusedBorder: InputBorder.none,
-                      contentPadding: EdgeInsets.zero,
-                      filled: false,
-                      hintText: 'Bijbelboek, persoon of thema',
-                      hintStyle: AppTheme.bodyMuted,
-                    ),
-                    onChanged: (value) =>
-                        ref.read(studiesQueryProvider.notifier).set(value),
-                  ),
-                ),
-              ],
-            ),
-          ),
-        ],
+        ),
       ),
     );
   }
@@ -394,7 +393,10 @@ class _ResumeChip extends StatelessWidget {
             child: Row(
               mainAxisSize: MainAxisSize.min,
               children: [
-                Text('Verder', style: AppTheme.pillLabel.copyWith(color: AppTheme.teal)),
+                Text(
+                  'Verder',
+                  style: AppTheme.pillLabel.copyWith(color: AppTheme.teal),
+                ),
                 const SizedBox(width: 2),
                 Icon(Icons.play_arrow_rounded, size: 16, color: AppTheme.teal),
               ],
@@ -426,11 +428,13 @@ class _FilterRow extends ConsumerWidget {
         child: Row(
           children: [
             for (final filter in StudiesFilter.values) ...[
-              if (filter != StudiesFilter.values.first) const SizedBox(width: 8),
+              if (filter != StudiesFilter.values.first)
+                const SizedBox(width: 8),
               AppFilterPill(
                 label: filter.label,
                 selected: filter == active,
-                onTap: () => ref.read(studiesFilterProvider.notifier).select(filter),
+                onTap: () =>
+                    ref.read(studiesFilterProvider.notifier).select(filter),
               ),
             ],
           ],
@@ -512,7 +516,9 @@ class _NewThisMonth extends StatelessWidget {
                             const SizedBox(height: 9),
                             Text(
                               study.title,
-                              style: AppTheme.displayBase.copyWith(fontSize: 14.5),
+                              style: AppTheme.displayBase.copyWith(
+                                fontSize: 14.5,
+                              ),
                               maxLines: 1,
                               overflow: TextOverflow.ellipsis,
                             ),
@@ -580,7 +586,9 @@ class _StudyRow extends ConsumerWidget {
             lessonLocation(
               study.id,
               day,
-              enrollment?.currentLessonDay == day ? enrollment?.resumeStep : null,
+              enrollment?.currentLessonDay == day
+                  ? enrollment?.resumeStep
+                  : null,
             ),
           );
         },
@@ -613,7 +621,9 @@ class _StudyRow extends ConsumerWidget {
                     const SizedBox(height: 2),
                     Text(
                       meta,
-                      style: AppTheme.caption.copyWith(color: AppTheme.inkFaint),
+                      style: AppTheme.caption.copyWith(
+                        color: AppTheme.inkFaint,
+                      ),
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                     ),
@@ -622,7 +632,10 @@ class _StudyRow extends ConsumerWidget {
                       FractionallySizedBox(
                         widthFactor: 0.78,
                         alignment: Alignment.centerLeft,
-                        child: SiteProgressBar(value: status.progress, height: 4),
+                        child: SiteProgressBar(
+                          value: status.progress,
+                          height: 4,
+                        ),
                       ),
                     ],
                   ],
@@ -692,10 +705,13 @@ class _ChapterPickerEntry extends StatelessWidget {
   WidgetRef ref,
   List<CuratedStudy> all,
 ) {
-  final DashboardResume? resume =
-      ref.exists(dashboardProvider) ? ref.watch(dashboardProvider).value?.resume : null;
+  final DashboardResume? resume = ref.exists(dashboardProvider)
+      ? ref.watch(dashboardProvider).value?.resume
+      : null;
   final primary = resume?.primary;
-  if (primary != null && primary.kind == ResumeKind.study && primary.lessonDay != null) {
+  if (primary != null &&
+      primary.kind == ResumeKind.study &&
+      primary.lessonDay != null) {
     for (final study in all) {
       if (study.id == primary.studyId) {
         return (study: study, day: primary.lessonDay!, href: primary.href);

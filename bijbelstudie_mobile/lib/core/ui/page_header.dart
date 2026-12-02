@@ -1,0 +1,151 @@
+import 'package:flutter/material.dart';
+
+import '../theme/app_theme.dart';
+
+/// The one header every main screen (Start, Studies, Notities, Profiel) shares,
+/// so the title size, the 20 inset, the subtitle and the hairline cannot drift
+/// apart again.
+///
+/// Layout, top to bottom: the title row (title, optional [titleSuffix], optional
+/// baseline-aligned [meta], optional [trailing] actions), the [subtitle], then
+/// whatever the screen hangs under it as [below]; a 1px hairline closes it.
+class PageHeader extends StatelessWidget {
+  const PageHeader({
+    super.key,
+    required this.title,
+    this.subtitle,
+    this.meta,
+    this.trailing,
+    this.titleSuffix,
+    this.below,
+    this.hairline = true,
+    this.topInset = 0,
+    this.bottomPadding = 14,
+    this.titleMaxLines = 1,
+  });
+
+  /// Top padding every screen uses, below any [topInset].
+  static const double topPadding = 16;
+
+  /// Left and right inset, shared by the title, the subtitle and [below].
+  static const double horizontalInset = 20;
+
+  /// The subtitle / meta size: a notch under `caption`, in `inkFaint`.
+  static const double metaFontSize = 12.5;
+
+  final String title;
+
+  /// A line directly under the title.
+  final String? subtitle;
+
+  /// Short text on the right of the title row, on the title's baseline.
+  final String? meta;
+
+  /// Actions on the right of the title row, centred on it.
+  final Widget? trailing;
+
+  /// Sits right after the title (a rename button, say).
+  final Widget? titleSuffix;
+
+  /// Full-width content under the subtitle. It brings its own horizontal inset
+  /// (tabs, say) or is wrapped by the caller.
+  final Widget? below;
+
+  /// The 1px rule under the header.
+  final bool hairline;
+
+  /// Extra top space, for a header that paints under the status bar.
+  final double topInset;
+
+  /// Space under the last line when there is no [below]; a [below] owns it.
+  final double bottomPadding;
+
+  final int titleMaxLines;
+
+  /// The subtitle / meta style, public so a screen can match it.
+  static TextStyle get metaStyle => AppTheme.caption.copyWith(
+        fontSize: metaFontSize,
+        color: AppTheme.inkFaint,
+      );
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    final scheme = Theme.of(context).colorScheme;
+
+    final titleText = Semantics(
+      header: true,
+      child: Text(
+        title,
+        style: AppTheme.displaySmall,
+        maxLines: titleMaxLines,
+        overflow: TextOverflow.ellipsis,
+      ),
+    );
+
+    final titleChildren = <Widget>[
+      Flexible(child: titleText),
+      if (titleSuffix != null) ...[
+        const SizedBox(width: 8),
+        titleSuffix!,
+      ],
+    ];
+
+    final Widget row;
+    if (meta != null) {
+      // Baseline alignment, not box-bottom: the sizes differ and the eye sees
+      // the drop.
+      row = Row(
+        crossAxisAlignment: CrossAxisAlignment.baseline,
+        textBaseline: TextBaseline.alphabetic,
+        children: [
+          Expanded(child: Row(children: titleChildren)),
+          const SizedBox(width: 12),
+          Text(meta!, style: metaStyle),
+          if (trailing != null) ...[const SizedBox(width: 12), trailing!],
+        ],
+      );
+    } else {
+      row = Row(
+        crossAxisAlignment: CrossAxisAlignment.center,
+        children: [
+          Expanded(child: Row(children: titleChildren)),
+          if (trailing != null) ...[const SizedBox(width: 12), trailing!],
+        ],
+      );
+    }
+
+    return Container(
+      decoration: BoxDecoration(
+        color: scheme.surface,
+        border: hairline
+            ? Border(bottom: BorderSide(color: scheme.outline))
+            : null,
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Padding(
+            padding: EdgeInsets.fromLTRB(
+              horizontalInset,
+              topPadding + topInset,
+              horizontalInset,
+              below == null ? bottomPadding : 0,
+            ),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                row,
+                if (subtitle != null) ...[
+                  const SizedBox(height: 2),
+                  Text(subtitle!, style: metaStyle),
+                ],
+              ],
+            ),
+          ),
+          if (below != null) below!,
+        ],
+      ),
+    );
+  }
+}

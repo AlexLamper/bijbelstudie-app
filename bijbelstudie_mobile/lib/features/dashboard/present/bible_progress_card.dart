@@ -8,20 +8,19 @@ import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
 import '../../auth/present/auth_controller.dart';
 import '../../profile/domain/bible_progress.dart';
-import '../../profile/present/bible_milestone_bar.dart';
-import '../../profile/present/bookcase_view.dart';
+import '../../profile/domain/bookcase.dart';
+import '../../profile/present/bible_book_groups.dart';
 import '../data/bible_progress_seen_store.dart';
 import '../domain/bible_milestones.dart';
 
 /// "Je Bijbel" on Start, under the tekst van de dag: the share of all 1189
-/// chapters read, the bookcase of `/profile/bijbel` in miniature, a milestone
-/// bar and what is left to the next milestone. Built from the `readChapters`
-/// map `/dashboard` already returns; a tap opens the bookcase itself.
+/// chapters read and a grid of the 66 books (one spine-shaped cell each, in
+/// canonical order, green in six shades by book group) with a legend. Built
+/// from the `readChapters` map `/dashboard` already returns; a tap opens the
+/// bookcase itself.
 ///
-/// The first time it shows in a session the number counts up, the little
-/// spines fill in reading order and the bar grows, all in about 1.4 s. A milestone crossed
-/// since the card last showed (remembered per account on the device) makes its
-/// tick glow and turns the footer into a short celebration.
+/// The first time it shows in a session the number counts up and the cells
+/// fill in reading order, all in about 1.4 s.
 class BibleProgressCard extends ConsumerStatefulWidget {
   const BibleProgressCard({super.key, required this.readChapters});
 
@@ -40,12 +39,7 @@ class _BibleProgressCardState extends ConsumerState<BibleProgressCard>
     vsync: this,
     duration: const Duration(milliseconds: 1400),
   );
-  late final AnimationController _glow = AnimationController(
-    vsync: this,
-    duration: const Duration(milliseconds: 1100),
-  );
   late BibleProgress _progress = BibleProgress.fromReadChapters(widget.readChapters);
-  BibleMilestone? _celebrating;
 
   @override
   void initState() {
@@ -68,12 +62,11 @@ class _BibleProgressCardState extends ConsumerState<BibleProgressCard>
   @override
   void dispose() {
     _intro.dispose();
-    _glow.dispose();
     super.dispose();
   }
 
-  /// Compares the shown share with the last one seen, remembers the new one
-  /// and starts whatever animation is due.
+  /// Remembers the shown share (the store is shared with other screens) and
+  /// starts the intro when it is due.
   Future<void> _sync({required bool playIntro}) async {
     final userId = ref.read(authControllerProvider).value?.id;
     final now = _progress.percent;
@@ -81,22 +74,11 @@ class _BibleProgressCardState extends ConsumerState<BibleProgressCard>
     if (!mounted) return;
     if (lastSeen != now) unawaited(BibleProgressSeenStore.write(userId, now));
 
-    final crossed = crossedBibleMilestone(lastSeen: lastSeen, now: now);
-    if (crossed != null) setState(() => _celebrating = crossed);
-
     if (MediaQuery.disableAnimationsOf(context)) {
       _intro.value = 1;
       return;
     }
-    void glow() {
-      if (mounted && crossed != null) _glow.forward(from: 0);
-    }
-
-    if (playIntro) {
-      _intro.forward(from: 0).whenCompleteOrCancel(glow);
-    } else {
-      glow();
-    }
+    if (playIntro) unawaited(_intro.forward(from: 0));
   }
 
   void _open() => context.push('/profile/bijbel');
@@ -104,17 +86,15 @@ class _BibleProgressCardState extends ConsumerState<BibleProgressCard>
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final scheme = Theme.of(context).colorScheme;
     final p = _progress;
-    final footer = _celebrating?.celebration ??
-        bibleMilestoneFooter(p.chaptersRead, p.chaptersTotal);
     final inProgress = p.booksStarted - p.booksCompleted;
 
+    // One screen-reader stop for the whole card; the 66 cells are decoration.
     return Semantics(
       button: true,
       label: 'Je Bijbel, ${formatBiblePercent(p.percent)} van alle hoofdstukken gelezen. '
           '${p.booksCompleted} van ${p.booksTotal} boeken gelezen'
-          '${inProgress > 0 ? ', $inProgress bezig' : ''}. $footer',
+          '${inProgress > 0 ? ', $inProgress bezig' : ''}.',
       onTap: _open,
       excludeSemantics: true,
       child: AppCard(
@@ -122,121 +102,188 @@ class _BibleProgressCardState extends ConsumerState<BibleProgressCard>
         clip: true,
         onTap: _open,
         child: AnimatedBuilder(
-          animation: Listenable.merge([_intro, _glow]),
-          builder: (context, _) => _content(context, scheme.surface, footer),
+          animation: _intro,
+          builder: (context, _) => _content(context),
         ),
       ),
     );
   }
 
-  Widget _content(BuildContext context, Color surface, String footer) {
+  Widget _content(BuildContext context) {
     final p = _progress;
     final v = _intro.value;
     final count = p.percent * Curves.easeOutCubic.transform(const Interval(0, 0.6).transform(v));
     final shown = v >= 1 ? p.percent : count;
     final percentText = shown < 0.1 && shown < p.percent ? '0%' : formatBiblePercent(shown);
-    final footerIn = Curves.easeOut.transform(const Interval(0.72, 1).transform(v));
-    final celebrating = _celebrating != null;
+    final palette = _BookGridPalette.current;
 
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        Padding(
-          padding: const EdgeInsets.fromLTRB(16, 14, 16, 12),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(16, 14, 16, 14),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Row(
+            crossAxisAlignment: CrossAxisAlignment.baseline,
+            textBaseline: TextBaseline.alphabetic,
             children: [
-              Row(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Expanded(
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Text(
-                          'Je Bijbel',
-                          style: AppTheme.caption.copyWith(
-                            fontSize: 13,
-                            fontWeight: FontWeight.w600,
-                          ),
-                        ),
-                        const SizedBox(height: 2),
-                        Text(
-                          percentText,
-                          style: AppTheme.statNumber.copyWith(
-                            fontSize: 32,
-                            height: 1.1,
-                            letterSpacing: -0.5,
-                            color: AppTheme.teal,
-                          ),
-                        ),
-                        const SizedBox(height: 4),
-                        Text(
-                          '${p.booksCompleted} van ${p.booksTotal} boeken gelezen',
-                          style: AppTheme.caption,
-                        ),
-                      ],
-                    ),
-                  ),
-                  const SizedBox(width: 12),
-                  Padding(
-                    padding: const EdgeInsets.only(top: 4),
-                    child: CustomPaint(
-                      size: MiniBookcasePainter.size,
-                      painter: MiniBookcasePainter(
-                        books: p.books,
-                        intro: v,
-                        palette: BookcasePalette.current,
-                      ),
-                    ),
-                  ),
-                ],
+              Expanded(
+                child: Text(
+                  'Je Bijbel',
+                  style: AppTheme.caption.copyWith(fontSize: 13, fontWeight: FontWeight.w600),
+                ),
               ),
-              const SizedBox(height: 16),
-              BibleMilestoneBar(
-                fraction: p.percent / 100,
-                intro: v,
-                glow: _glow.value,
-                glowAt: _celebrating?.fraction,
-                cut: surface,
+              Text(
+                '${p.booksCompleted} van ${p.booksTotal} boeken',
+                style: AppTheme.caption.copyWith(fontSize: 11.5, color: AppTheme.inkFaint),
               ),
             ],
           ),
-        ),
-        Container(
-          color: AppTheme.tealTint,
-          padding: const EdgeInsets.fromLTRB(16, 10, 12, 10),
-          child: Opacity(
-            opacity: footerIn,
-            child: Transform.translate(
-              offset: Offset(0, 6 * (1 - footerIn)),
-              child: Row(
-                children: [
-                  Icon(
-                    celebrating ? Icons.flag : Icons.flag_outlined,
-                    size: 16,
-                    color: AppTheme.teal,
-                  ),
-                  const SizedBox(width: 8),
-                  Expanded(
-                    child: Text(
-                      footer,
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                      style: AppTheme.caption.copyWith(
-                        fontSize: 13,
-                        fontWeight: celebrating ? FontWeight.w700 : FontWeight.w600,
-                        color: celebrating ? AppTheme.teal : AppTheme.inkSoft,
-                      ),
-                    ),
-                  ),
-                  Icon(Icons.chevron_right, size: 20, color: AppTheme.inkFaint),
-                ],
-              ),
+          const SizedBox(height: 2),
+          Text(
+            percentText,
+            style: AppTheme.statNumber.copyWith(
+              fontSize: 32,
+              height: 1.1,
+              letterSpacing: -0.5,
+              color: AppTheme.teal,
             ),
           ),
-        ),
-      ],
+          const SizedBox(height: 10),
+          ExcludeSemantics(
+            child: LayoutBuilder(
+              builder: (context, box) {
+                // Cell size follows the available width; height is 1.5x width.
+                final cell = (box.maxWidth - _BookGridPainter.gap * (_BookGridPainter.columns - 1)) /
+                    _BookGridPainter.columns;
+                final rows = (p.books.length / _BookGridPainter.columns).ceil();
+                final height = rows * cell * _BookGridPainter.aspect +
+                    (rows - 1) * _BookGridPainter.gap;
+                return CustomPaint(
+                  size: Size(box.maxWidth, height),
+                  painter: _BookGridPainter(
+                    books: p.books,
+                    intro: v,
+                    palette: palette,
+                  ),
+                );
+              },
+            ),
+          ),
+          const SizedBox(height: 9),
+          ExcludeSemantics(
+            child: Wrap(
+              spacing: 12,
+              runSpacing: 4,
+              children: [
+                for (var g = 0; g < shelfPlaques.length; g++)
+                  Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      Container(
+                        width: 7,
+                        height: 7,
+                        decoration: BoxDecoration(
+                          color: palette.groups[g],
+                          borderRadius: BorderRadius.circular(2),
+                        ),
+                      ),
+                      const SizedBox(width: 5),
+                      Text(
+                        shelfPlaques[g],
+                        style: AppTheme.caption.copyWith(fontSize: 10.5, height: 1.3),
+                      ),
+                    ],
+                  ),
+              ],
+            ),
+          ),
+        ],
+      ),
     );
   }
+}
+
+/// Greens for the six book groups (same order as [BibleBookGroup.all]),
+/// dark to light. Dark mode lifts every step one family step up, like
+/// darkTeal / darkTealStrong relate to lightTeal / lightTealStrong, so the
+/// deepest green still stands out from the dark card and the unread grey.
+class _BookGridPalette {
+  const _BookGridPalette(this.groups, this.unread);
+
+  final List<Color> groups;
+  final Color unread;
+
+  static const _light = [
+    Color(0xFF0B3D36), // De Wet
+    Color(0xFF115E56), // Geschiedenis
+    Color(0xFF0F766E), // Poëzie
+    Color(0xFF0D9488), // Profeten
+    Color(0xFF2DB4A6), // Evangeliën
+    Color(0xFF5FCFC2), // Brieven
+  ];
+  static const _dark = [
+    Color(0xFF0F766E),
+    Color(0xFF0D9488),
+    Color(0xFF14B8A6),
+    Color(0xFF2DD4BF),
+    Color(0xFF5EEAD4),
+    Color(0xFF99F6E4),
+  ];
+
+  static _BookGridPalette get current => _BookGridPalette(
+        AppTheme.isDark ? _dark : _light,
+        AppTheme.paperSunkenStrong,
+      );
+}
+
+/// 66 spine-shaped cells in 22 columns. A read book is solid green; a partly
+/// read one is filled from the bottom in proportion to its chapters read
+/// (at least a fifth of the cell, so one chapter stays visible).
+class _BookGridPainter extends CustomPainter {
+  _BookGridPainter({required this.books, required this.intro, required this.palette});
+
+  static const columns = 22;
+  static const gap = 3.0;
+  static const aspect = 1.5;
+
+  final List<BookProgress> books;
+  final double intro;
+  final _BookGridPalette palette;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final w = (size.width - gap * (columns - 1)) / columns;
+    final h = w * aspect;
+    final radius = Radius.circular(1.5);
+    final paint = Paint();
+    final groupOf = <String, int>{
+      for (var g = 0; g < BibleBookGroup.all.length; g++)
+        for (final name in BibleBookGroup.all[g].books) name: g,
+    };
+    for (var i = 0; i < books.length; i++) {
+      final b = books[i];
+      final x = (i % columns) * (w + gap);
+      final y = (i ~/ columns) * (h + gap);
+      final rect = RRect.fromRectAndRadius(Rect.fromLTWH(x, y, w, h), radius);
+      paint.color = palette.unread;
+      canvas.drawRRect(rect, paint);
+      if (!b.started) continue;
+
+      // Reading-order stagger for the intro.
+      final local = ((intro - i / books.length * 0.6) / 0.4).clamp(0.0, 1.0);
+      final raw = b.chapters <= 0 ? 0.0 : b.readCount / b.chapters;
+      final fill = (b.completed ? 1.0 : raw.clamp(0.2, 0.95)) * local;
+      if (fill <= 0) continue;
+      paint.color = palette.groups[groupOf[b.name] ?? 0];
+      canvas.save();
+      canvas.clipRRect(rect);
+      canvas.drawRect(Rect.fromLTWH(x, y + h * (1 - fill), w, h * fill), paint);
+      canvas.restore();
+    }
+  }
+
+  @override
+  bool shouldRepaint(_BookGridPainter old) =>
+      old.books != books || old.intro != intro || old.palette.unread != palette.unread ||
+      old.palette.groups.first != palette.groups.first;
 }

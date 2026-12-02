@@ -108,8 +108,8 @@ class ResumeCardView extends StatelessWidget {
   /// See [ContinueStudyCard.compact]: one row, with "Verder" as a pill.
   final bool compact;
 
-  /// See [ContinueStudyCard.flat]: the compact row without a card around it
-  /// and with a chevron instead of the "Verder" pill.
+  /// See [ContinueStudyCard.flat]: just the eyebrow and one title line, no
+  /// card, icon, sub-line or "Verder" pill; Start's strip supplies the rest.
   final bool flat;
 
   /// Where the start state opens: the first chapter of the start book, as the
@@ -198,6 +198,55 @@ class ResumeCardView extends StatelessWidget {
         ? 'Begin met lezen'
         : 'Waar je gebleven was';
 
+    if (flat) {
+      // The Start card's single row (start_progress_strip.dart): no leading
+      // visual, no sub-line, no chevron. Book and chapter share the title
+      // line ("Johannes 3"); the strip adds the ring and level beside it.
+      final flatTitle = switch (item.kind) {
+        ResumeKind.chapter when chapter is ResumeChapter =>
+          '${BibleBooks.toCanonical(chapter.book)} ${chapter.chapter}',
+        _ => title,
+      };
+      return Semantics(
+        button: true,
+        child: InkWell(
+          onTap: () => onOpen(href),
+          borderRadius: const BorderRadius.horizontal(
+            left: Radius.circular(AppTheme.radiusLg),
+          ),
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(12, 20, 11, 20),
+            child: Align(
+              alignment: Alignment.centerLeft,
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    eyebrow,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: AppTheme.metaLabel.copyWith(color: AppTheme.teal),
+                  ),
+                  const SizedBox(height: 1),
+                  Text(
+                    flatTitle,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: AppTheme.bodyStrong.copyWith(
+                      fontSize: 14,
+                      fontWeight: FontWeight.w600,
+                      color: scheme.onSurface,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ),
+      );
+    }
+
     final row = Row(
       children: [
         if (isStudy)
@@ -250,25 +299,10 @@ class ResumeCardView extends StatelessWidget {
           ),
         ),
         const SizedBox(width: 10),
-        if (flat)
-          Icon(Icons.chevron_right, color: AppTheme.inkMuted)
-        else
-          _VerderPill(onTap: () => onOpen(href)),
+        _VerderPill(onTap: () => onOpen(href)),
       ],
     );
 
-    if (flat) {
-      return Semantics(
-        button: true,
-        child: InkWell(
-          onTap: () => onOpen(href),
-          borderRadius: const BorderRadius.vertical(
-            top: Radius.circular(AppTheme.radiusLg),
-          ),
-          child: Padding(padding: const EdgeInsets.all(12), child: row),
-        ),
-      );
-    }
     return AppCard(
       padding: const EdgeInsets.all(12),
       onTap: () => onOpen(href),

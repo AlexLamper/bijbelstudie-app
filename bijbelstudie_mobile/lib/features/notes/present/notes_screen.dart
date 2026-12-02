@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/page_header.dart';
 import '../../../core/ui/skeleton.dart';
 import '../../../core/ui/timed_snack_bar.dart';
 import '../../bible/present/bible_providers.dart';
@@ -109,8 +110,8 @@ class _NotesScreenState extends ConsumerState<NotesScreen>
   }
 }
 
-/// No large title: the tab tells you what you are looking at, and the counts
-/// on the right are the only other thing worth the top of the screen.
+/// The shared [PageHeader] title row with the counts on the right, and the
+/// three tabs underneath.
 class _Header extends ConsumerWidget {
   const _Header({required this.controller});
 
@@ -122,65 +123,35 @@ class _Header extends ConsumerWidget {
     final notes = ref.watch(notesListProvider).value?.length ?? 0;
     final highlights = ref.watch(highlightsListProvider).value?.length ?? 0;
 
-    // No horizontal padding on the container: the rule under the tabs runs the
-    // full width of the screen while everything above it is inset 24.
-    return Container(
-      decoration: BoxDecoration(
-        color: AppTheme.surface,
-        border: Border(bottom: BorderSide(color: AppTheme.rule)),
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Padding(
-            padding: const EdgeInsets.fromLTRB(24, 22, 24, 20),
-            child: Row(
-              // The label and the counts sit on one baseline, not on one box
-              // bottom: the two sizes differ by 0.5 and the eye sees the drop.
-              crossAxisAlignment: CrossAxisAlignment.baseline,
-              textBaseline: TextBaseline.alphabetic,
-              children: [
-                Expanded(
-                  child: Text(
-                    'JOUW STUDIE',
-                    style: AppTheme.eyebrow.copyWith(
-                      fontSize: 12.5,
-                      letterSpacing: 2,
-                    ),
-                  ),
-                ),
-                Text(
-                  '${_plural(notes, 'notitie', 'notities')} · '
-                  '${_plural(highlights, 'markering', 'markeringen')}',
-                  style: AppTheme.caption.copyWith(
-                    fontSize: 13,
-                    color: AppTheme.inkFaint,
-                  ),
-                ),
-              ],
-            ),
-          ),
-          TourAnchor(
-            id: TourAnchorIds.notesTabs,
-            child: AnimatedBuilder(
-              // The controller only notifies once the index has settled; the
-              // animation tracks the swipe, so the mark hands over with it.
-              animation: controller.animation ?? controller,
-              builder: (context, _) => AppUnderlineTabs(
-                labels: const ['Notities', 'Markeringen', 'Bladwijzers'],
-                padding: const EdgeInsets.symmetric(horizontal: 24),
-                gap: 26,
-                bottomGap: 13,
-                underlineWidth: 2.5,
-                underlineRadius: 2,
-                // Onto the container's own border rather than above it.
-                underlineOffset: 1,
-                selectedIndex: _headerTab,
-                onChanged: controller.animateTo,
+    return PageHeader(
+      title: 'Notities',
+      meta: '${_plural(notes, 'notitie', 'notities')} · '
+          '${_plural(highlights, 'markering', 'markeringen')}',
+      bottomPadding: 20,
+      below: Padding(
+        padding: const EdgeInsets.only(top: 20),
+        child: TourAnchor(
+          id: TourAnchorIds.notesTabs,
+          child: AnimatedBuilder(
+            // The controller only notifies once the index has settled; the
+            // animation tracks the swipe, so the mark hands over with it.
+            animation: controller.animation ?? controller,
+            builder: (context, _) => AppUnderlineTabs(
+              labels: const ['Notities', 'Markeringen', 'Bladwijzers'],
+              padding: const EdgeInsets.symmetric(
+                horizontal: PageHeader.horizontalInset,
               ),
+              gap: 26,
+              bottomGap: 13,
+              underlineWidth: 2.5,
+              underlineRadius: 2,
+              // Onto the header's own hairline rather than above it.
+              underlineOffset: 1,
+              selectedIndex: _headerTab,
+              onChanged: controller.animateTo,
             ),
           ),
-        ],
+        ),
       ),
     );
   }

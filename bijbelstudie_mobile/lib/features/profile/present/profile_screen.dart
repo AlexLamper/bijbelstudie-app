@@ -7,6 +7,7 @@ import 'package:share_plus/share_plus.dart';
 import '../../../core/config/app_config.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/page_header.dart';
 import '../../../core/ui/skeleton.dart';
 import '../../auth/data/auth_repository.dart';
 import '../../auth/domain/display_name.dart';
@@ -121,26 +122,17 @@ class _ProfileBody extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    // The top bar and the identity row carry their own insets (24 left, 20
-     // right) so the name can start further from the edge than the cards do;
-    // everything below shares one 20 gutter.
+    // The header, like everything below it, shares the one 20 gutter.
     return ListView(
       padding: EdgeInsets.zero,
       // Always scrollable, so the pull-to-refresh around it works on a body
       // that happens to be shorter than the screen.
       physics: const AlwaysScrollableScrollPhysics(),
       children: [
-        Padding(
-          padding: const EdgeInsets.fromLTRB(24, 10, 20, 0),
-          child: _HeaderBar(profile: profile),
-        ),
+        _ProfileHeader(profile: profile),
         // The level-up celebration used to hang off the tree avatar in this
         // header; this invisible host keeps it firing from the Profiel tab.
         const LevelUpCelebrationHost(),
-        Padding(
-          padding: const EdgeInsets.fromLTRB(24, 14, 20, 0),
-          child: _ProfileHeader(profile: profile),
-        ),
 
         Padding(
           padding: const EdgeInsets.fromLTRB(20, 22, 20, 40),
@@ -167,11 +159,11 @@ class _ProfileBody extends ConsumerWidget {
               ProfileActivityFeed(profile: profile),
 
               const SizedBox(height: 20),
-        // Provenance, not decoration: App Store review checks it on scripture
-        // apps (guideline 5.2), so a blanket "publiek domein" that is no longer
-        // true of everything shipped is worse than saying nothing. Two sources
-        // are licensed rather than public domain - the NBG-vertaling 1951 and
-        // KingComments - and both are named here for that reason.
+              // Provenance, not decoration: App Store review checks it on scripture
+              // apps (guideline 5.2), so a blanket "publiek domein" that is no longer
+              // true of everything shipped is worse than saying nothing. Two sources
+              // are licensed rather than public domain - the NBG-vertaling 1951 and
+              // KingComments - and both are named here for that reason.
               Text(
                 'De meeste vertalingen en commentaren in deze app zijn publiek '
                 'domein. De NBG-vertaling 1951 en KingComments (Ger de Koning) '
@@ -191,8 +183,8 @@ class _ProfileBody extends ConsumerWidget {
                 },
               ),
               const SizedBox(height: 8),
-        // Guideline 5.1.1(v): deletion must be reachable without leaving the
-        // app, so it stays on the screen itself rather than in the menu sheet.
+              // Guideline 5.1.1(v): deletion must be reachable without leaving the
+              // app, so it stays on the screen itself rather than in the menu sheet.
               TextButton(
                 onPressed: () => _confirmDelete(context, ref),
                 style: TextButton.styleFrom(
@@ -248,9 +240,9 @@ class _ProfileBody extends ConsumerWidget {
       final message = body is Map
           ? AuthRepository.authErrorMessage(body, 'Verwijderen mislukt')
           : 'Verwijderen mislukt. Probeer het opnieuw.';
-      ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text(message)),
-      );
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(SnackBar(content: Text(message)));
       return;
     }
     // The account is gone. Signing out is best-effort from here: the server
@@ -290,14 +282,14 @@ class ProfileSectionHeading extends StatelessWidget {
   }
 }
 
-/// The top bar: the section label on the left, the three controls that lead
-/// somewhere real on the right - share the app, settings, the rest of the menu.
+/// The three controls that lead somewhere real, on the right of the page title
+/// - share the app, settings, the rest of the menu.
 ///
 /// A scan / QR button belongs here in the layout being followed, but this app
 /// has nothing to scan - no invite codes in the UI, no plan-sharing links - so
 /// it is left out rather than shipped as a dead control.
-class _HeaderBar extends ConsumerWidget {
-  const _HeaderBar({required this.profile});
+class _HeaderActions extends ConsumerWidget {
+  const _HeaderActions({required this.profile});
 
   final ProfileModel profile;
 
@@ -314,7 +306,9 @@ class _HeaderBar extends ConsumerWidget {
   /// instead of on a page that asks which phone they have.
   Future<void> _shareApp(BuildContext context) async {
     final box = context.findRenderObject() as RenderBox?;
-    final origin = box != null ? box.localToGlobal(Offset.zero) & box.size : null;
+    final origin = box != null
+        ? box.localToGlobal(Offset.zero) & box.size
+        : null;
     try {
       await Share.share(
         'Met BijbelStudie lees je de Bijbel met uitleg erbij, maak je '
@@ -324,41 +318,38 @@ class _HeaderBar extends ConsumerWidget {
       );
     } on Exception {
       if (context.mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(
-          const SnackBar(content: Text('Delen is niet gelukt.')),
-        );
+        ScaffoldMessenger.of(
+          context,
+        ).showSnackBar(const SnackBar(content: Text('Delen is niet gelukt.')));
       }
     }
   }
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    return SizedBox(
-      height: 44,
-      child: Row(
-        children: [
-          const Expanded(child: Eyebrow('Profiel')),
-          Builder(
-            builder: (shareContext) => _HeaderIcon(
-              tooltip: 'Deel de app',
-              icon: Icons.ios_share,
-              onPressed: () => _shareApp(shareContext),
-            ),
+    return Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        Builder(
+          builder: (shareContext) => _HeaderIcon(
+            tooltip: 'Deel de app',
+            icon: Icons.ios_share,
+            onPressed: () => _shareApp(shareContext),
           ),
-          const SizedBox(width: 4),
-          _HeaderIcon(
-            tooltip: 'Instellingen',
-            icon: Icons.settings_outlined,
-            onPressed: () => context.push('/settings'),
-          ),
-          const SizedBox(width: 4),
-          _HeaderIcon(
-            tooltip: 'Menu',
-            icon: Icons.menu,
-            onPressed: () => showProfileMenuSheet(context, ref, profile),
-          ),
-        ],
-      ),
+        ),
+        const SizedBox(width: 4),
+        _HeaderIcon(
+          tooltip: 'Instellingen',
+          icon: Icons.settings_outlined,
+          onPressed: () => context.push('/settings'),
+        ),
+        const SizedBox(width: 4),
+        _HeaderIcon(
+          tooltip: 'Menu',
+          icon: Icons.menu,
+          onPressed: () => showProfileMenuSheet(context, ref, profile),
+        ),
+      ],
     );
   }
 }
@@ -390,7 +381,8 @@ class _HeaderIcon extends StatelessWidget {
   }
 }
 
-/// Name and status chips on the left, the avatar on the right.
+/// The page header: the name as title with the rename button and the three
+/// controls, then the status chips on the left and the avatar on the right.
 ///
 /// No e-mail address: it is not something the reader needs to be told, it is
 /// the longest string on the screen, and for an Apple Hide-My-Email account it
@@ -408,127 +400,127 @@ class _ProfileHeader extends ConsumerWidget {
     final stats = ref.watch(profileStatsProvider).value;
     final isPro = profile.isPro || ref.watch(hasProProvider);
 
-    return Row(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Expanded(
-          // Up 4, so the name's cap height lines up with the top of the ring
-          // rather than its text box doing.
-          child: Transform.translate(
-            offset: const Offset(0, -4),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Row(
-                  children: [
-                    Flexible(
-                      child: Text(
-                        name,
-                        style: AppTheme.displayMedium.copyWith(
-                          fontSize: 29,
-                          letterSpacing: -0.6,
-                        ),
-                        maxLines: 2,
-                        overflow: TextOverflow.ellipsis,
-                      ),
-                    ),
-                    const SizedBox(width: 8),
-                    _RenameButton(profile: profile),
-                  ],
-                ),
-                const SizedBox(height: 5),
-                Wrap(
-                  spacing: 5,
-                  runSpacing: 5,
-                  children: [
-                    if (isPro)
-                      // Opens the subscriber's status and the manage-
-                      // subscription link; /premium never shows them prices.
-                      _StatusChip(
-                        onTap: () => context.push('/premium'),
-                        padding: const EdgeInsets.symmetric(horizontal: 7),
-                        children: [
-                          const _ChipWord(
-                            'PRO',
-                            bold: true,
-                            color: _ChipColor.pro,
-                          ),
-                          _ChipWord(
-                            profile.isProFromWeb
-                                ? 'via web'
-                                // The reverse trial: Pro for the first three
-                                // active days, nothing bought.
-                                : profile.isProFromTrial
-                                    ? 'proefdagen'
-                                    : 'actief',
-                          ),
-                        ],
-                      )
-                    else
-                      // Guideline 3.1.1: only a non-subscriber is offered the
-                      // purchase route. The tour anchor sits on this chip
-                      // alone - on the row it used to be on, the spotlight also
-                      // took in the streak chip beside it.
-                      TourAnchor(
-                        id: TourAnchorIds.profilePro,
-                        child: _StatusChip(
-                          onTap: () =>
-                              openPaywall(context, source: 'app_profile'),
+    return PageHeader(
+      title: name,
+      titleMaxLines: 2,
+      titleSuffix: _RenameButton(profile: profile),
+      trailing: _HeaderActions(profile: profile),
+      bottomPadding: 0,
+      below: Padding(
+        padding: const EdgeInsets.fromLTRB(
+          PageHeader.horizontalInset,
+          8,
+          PageHeader.horizontalInset,
+          16,
+        ),
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Wrap(
+                    spacing: 5,
+                    runSpacing: 5,
+                    children: [
+                      if (isPro)
+                        // Opens the subscriber's status and the manage-
+                        // subscription link; /premium never shows them prices.
+                        _StatusChip(
+                          onTap: () => context.push('/premium'),
                           padding: const EdgeInsets.symmetric(horizontal: 7),
-                          children: const [
-                            _ChipWord('PRO', bold: true, color: _ChipColor.pro),
-                            _ChipWord('bekijk'),
+                          children: [
+                            const _ChipWord(
+                              'PRO',
+                              bold: true,
+                              color: _ChipColor.pro,
+                            ),
+                            _ChipWord(
+                              profile.isProFromWeb
+                                  ? 'via web'
+                                  // The reverse trial: Pro for the first three
+                                  // active days, nothing bought.
+                                  : profile.isProFromTrial
+                                  ? 'proefdagen'
+                                  : 'actief',
+                            ),
+                          ],
+                        )
+                      else
+                        // Guideline 3.1.1: only a non-subscriber is offered the
+                        // purchase route. The tour anchor sits on this chip
+                        // alone - on the row it used to be on, the spotlight also
+                        // took in the streak chip beside it.
+                        TourAnchor(
+                          id: TourAnchorIds.profilePro,
+                          child: _StatusChip(
+                            onTap: () =>
+                                openPaywall(context, source: 'app_profile'),
+                            padding: const EdgeInsets.symmetric(horizontal: 7),
+                            children: const [
+                              _ChipWord(
+                                'PRO',
+                                bold: true,
+                                color: _ChipColor.pro,
+                              ),
+                              _ChipWord('bekijk'),
+                            ],
+                          ),
+                        ),
+                      if (stats != null)
+                        _StatusChip(
+                          onTap: () => context.go('/dashboard'),
+                          padding: const EdgeInsets.fromLTRB(5, 0, 7, 0),
+                          children: [
+                            Icon(
+                              Icons.local_fire_department,
+                              size: 11,
+                              color: AppTheme.flame,
+                            ),
+                            _ChipWord(
+                              '${stats.streak} '
+                              '${stats.streak == 1 ? 'dag' : 'dagen'}',
+                              bold: true,
+                              color: _ChipColor.ink,
+                            ),
+                            const _ChipWord('reeks'),
                           ],
                         ),
-                      ),
-                    if (stats != null)
-                      _StatusChip(
-                        onTap: () => context.go('/dashboard'),
-                        padding: const EdgeInsets.fromLTRB(5, 0, 7, 0),
-                        children: [
-                          Icon(
-                            Icons.local_fire_department,
-                            size: 11,
-                            color: AppTheme.flame,
-                          ),
-                          _ChipWord(
-                            '${stats.streak} '
-                            '${stats.streak == 1 ? 'dag' : 'dagen'}',
-                            bold: true,
-                            color: _ChipColor.ink,
-                          ),
-                          const _ChipWord('reeks'),
-                        ],
-                      ),
-                    // The vriesdagen, beside the reeks they protect. Without a
-                    // number here the bank was invisible until one was spent -
-                    // or until a reeks ended that one should have saved.
-                    if (stats != null && stats.freezes > 0)
-                      _StatusChip(
-                        onTap: () => context.go('/dashboard'),
-                        padding: const EdgeInsets.fromLTRB(5, 0, 7, 0),
-                        children: [
-                          Icon(Icons.ac_unit, size: 11, color: AppTheme.frost),
-                          _ChipWord(
-                            '${stats.freezes}',
-                            bold: true,
-                            color: _ChipColor.ink,
-                          ),
-                          _ChipWord(
-                            stats.freezes == 1 ? 'vriesdag' : 'vriesdagen',
-                          ),
-                        ],
-                      ),
-                  ],
-                ),
-              ],
+                      // The vriesdagen, beside the reeks they protect. Without a
+                      // number here the bank was invisible until one was spent -
+                      // or until a reeks ended that one should have saved.
+                      if (stats != null && stats.freezes > 0)
+                        _StatusChip(
+                          onTap: () => context.go('/dashboard'),
+                          padding: const EdgeInsets.fromLTRB(5, 0, 7, 0),
+                          children: [
+                            Icon(
+                              Icons.ac_unit,
+                              size: 11,
+                              color: AppTheme.frost,
+                            ),
+                            _ChipWord(
+                              '${stats.freezes}',
+                              bold: true,
+                              color: _ChipColor.ink,
+                            ),
+                            _ChipWord(
+                              stats.freezes == 1 ? 'vriesdag' : 'vriesdagen',
+                            ),
+                          ],
+                        ),
+                    ],
+                  ),
+                ],
+              ),
             ),
-          ),
+            const SizedBox(width: 12),
+            // The reader's own photo; tapping it opens the upload flow.
+            ProfileAvatarEditor(profile: profile, size: 96),
+          ],
         ),
-        const SizedBox(width: 12),
-        // The reader's own photo; tapping it opens the upload flow.
-        ProfileAvatarEditor(profile: profile, size: 96),
-      ],
+      ),
     );
   }
 }
@@ -540,7 +532,11 @@ enum _ChipColor { pro, ink, muted }
 /// only the weight and the colour change, so the chips stay 20 high whatever
 /// goes in them.
 class _ChipWord extends StatelessWidget {
-  const _ChipWord(this.text, {this.bold = false, this.color = _ChipColor.muted});
+  const _ChipWord(
+    this.text, {
+    this.bold = false,
+    this.color = _ChipColor.muted,
+  });
 
   final String text;
   final bool bold;
@@ -884,11 +880,7 @@ class _BadgesCard extends ConsumerWidget {
                   style: AppTheme.caption.copyWith(fontSize: 13),
                 ),
                 const SizedBox(width: 4),
-                Icon(
-                  Icons.chevron_right,
-                  size: 17,
-                  color: AppTheme.ruleStrong,
-                ),
+                Icon(Icons.chevron_right, size: 17, color: AppTheme.ruleStrong),
               ],
             ),
           ),
@@ -993,12 +985,7 @@ class _Disc extends StatelessWidget {
         shape: BoxShape.circle,
         color: fill,
         border: Border.all(color: border, width: 2),
-        boxShadow: [
-          BoxShadow(
-            color: AppTheme.paperRaised,
-            spreadRadius: 2.5,
-          ),
-        ],
+        boxShadow: [BoxShadow(color: AppTheme.paperRaised, spreadRadius: 2.5)],
       ),
       child: child,
     );
@@ -1067,17 +1054,11 @@ class _ProfileSkeleton extends StatelessWidget {
         const SizedBox(height: 22),
         const Row(
           children: [
-            Expanded(
-              child: SkeletonCard(height: 74, child: SizedBox.shrink()),
-            ),
+            Expanded(child: SkeletonCard(height: 74, child: SizedBox.shrink())),
             SizedBox(width: 10),
-            Expanded(
-              child: SkeletonCard(height: 74, child: SizedBox.shrink()),
-            ),
+            Expanded(child: SkeletonCard(height: 74, child: SizedBox.shrink())),
             SizedBox(width: 10),
-            Expanded(
-              child: SkeletonCard(height: 74, child: SizedBox.shrink()),
-            ),
+            Expanded(child: SkeletonCard(height: 74, child: SizedBox.shrink())),
           ],
         ),
         const SizedBox(height: 22),
