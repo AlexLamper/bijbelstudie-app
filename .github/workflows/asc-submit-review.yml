@@ -1,10 +1,39 @@
 name: App Store - check status / submit for review
 
-# Runs only on pushes to this side branch, never on main.
+# A push to this side branch runs the read-only checks, never main.
+# Submitting for review is deliberately manual: pick mode "submit" in the
+# Actions tab, so a stray push can never put a build in front of Apple.
 on:
   push:
     branches:
       - asc-submit-review
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'check (read-only) or submit (puts the build up for App Store review)'
+        type: choice
+        required: true
+        default: check
+        options:
+          - check
+          - submit
+      target_build:
+        description: 'Only act when the newest processed build has this number (e.g. 172). Blank = whatever is newest.'
+        required: false
+        default: ''
+      whats_new_nl:
+        description: "What's new, Dutch localizations"
+        required: false
+        default: ''
+      whats_new_en:
+        description: "What's new, other localizations (blank = reuse the Dutch text)"
+        required: false
+        default: ''
+      replace_build:
+        description: 'Withdraw an existing review of this version and resubmit with the newest build'
+        type: boolean
+        required: false
+        default: false
 
 jobs:
   review:
@@ -15,6 +44,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install --quiet pyjwt cryptography
+
       - name: Review status (read-only)
         env:
           APP_STORE_CONNECT_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
@@ -22,3 +52,27 @@ jobs:
           APP_STORE_CONNECT_API_KEY_P8: ${{ secrets.APP_STORE_CONNECT_API_KEY_P8 }}
           BUNDLE_ID: com.bijbel-studie.app
         run: python .github/workflows/scripts/review_status.py
+
+      # The privacy labels live in App Store Connect, not in this repo, so a
+      # feature that starts collecting something new cannot update them. Print
+      # them next to the status so the gap is visible before submitting.
+      - name: App Privacy declarations (read-only)
+        env:
+          APP_STORE_CONNECT_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
+          APP_STORE_CONNECT_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+          APP_STORE_CONNECT_API_KEY_P8: ${{ secrets.APP_STORE_CONNECT_API_KEY_P8 }}
+          BUNDLE_ID: com.bijbel-studie.app
+        run: python .github/workflows/scripts/privacy_status.py
+
+      - name: Check or submit
+        env:
+          APP_STORE_CONNECT_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
+          APP_STORE_CONNECT_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+          APP_STORE_CONNECT_API_KEY_P8: ${{ secrets.APP_STORE_CONNECT_API_KEY_P8 }}
+          BUNDLE_ID: com.bijbel-studie.app
+          MODE: ${{ github.event.inputs.mode || 'check' }}
+          TARGET_BUILD: ${{ github.event.inputs.target_build }}
+          WHATS_NEW_NL: ${{ github.event.inputs.whats_new_nl }}
+          WHATS_NEW_EN: ${{ github.event.inputs.whats_new_en }}
+          REPLACE_BUILD: ${{ github.event.inputs.replace_build == 'true' && '1' || '' }}
+        run: python .github/workflows/scripts/submit_review.py
