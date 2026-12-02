@@ -84,5 +84,9 @@
 	     without them (App Store Review 5.1.1(i) and 5.1.2). -->
 	<key>NSContactsUsageDescription</key>
 	<string>Zo zie je wie van je contacten BijbelStudie al gebruikt en kun je anderen uitnodigen. Namen blijven op je telefoon; naar onze server gaan alleen versleutelde codes.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>BijbelStudie gebruikt je foto's alleen om een profielfoto te kiezen. Er wordt alleen de foto geüpload die je zelf selecteert.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>BijbelStudie gebruikt je camera alleen om een profielfoto te maken.</string>
 	</dict>
 	</plist>

@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:share_plus/share_plus.dart';
 
 import '../../../core/theme/app_theme.dart';
+import '../../../core/config/app_config.dart';
 import '../../../core/ui/app_widgets.dart';
 import '../../referral/data/referral_repository.dart';
 import '../data/friend_models.dart';
@@ -19,12 +20,14 @@ import 'friend_rows.dart';
 import 'friend_suggestions_section.dart';
 import 'friends_entry_providers.dart';
 import 'friends_error_card.dart';
+import 'friends_people_tab.dart';
 import 'friends_providers.dart';
 
 /// `/vriendenkring` - one scrolling page, modelled on YouVersion: "Mensen die
 /// je misschien kent" at the top with "Verbind Contacten" in it, then any
 /// verzoeken waiting for an answer, then the feed. The kring itself (and the
-/// blocked list) is the second tab, "Je vrienden".
+/// blocked list) is the second tab, "Je vrienden"; the third, "Ontdek", is the
+/// people list with a name search ([FriendsPeopleTab]).
 ///
 /// While the contacts are not connected and there is no kring yet
 /// ([friendsContactsGateProvider]), the page is only the invitation to connect
@@ -74,6 +77,7 @@ class _FriendsScreenState extends ConsumerState<FriendsScreen> {
     ref.invalidate(friendsRequestsProvider);
     ref.invalidate(friendsSettingsProvider);
     ref.invalidate(friendSuggestionsProvider);
+    ref.invalidate(friendsPeopleProvider);
     ref.invalidate(contactsConnectedProvider);
   }
 
@@ -111,40 +115,43 @@ class _FriendsScreenState extends ConsumerState<FriendsScreen> {
     final gated = ref.watch(friendsContactsGateProvider);
     final requestsAsync = ref.watch(friendsRequestsProvider);
 
-    // Without contacts and without a kring there is nothing for a second tab to
-    // show yet, so the page is only the invitation.
-    final tab = gated ? 0 : _tab;
+    // Gated (no contacts, no kring) the Overzicht page is only the invitation,
+    // but the tabs stay: Ontdek is exactly what a reader with nobody yet needs.
+    final tab = _tab;
 
     return Scaffold(
       appBar: AppBar(
         title: const Text('Vriendenkring'),
-        bottom: gated
-            ? null
-            : PreferredSize(
-                preferredSize: const Size.fromHeight(52),
-                child: Padding(
-                  padding: const EdgeInsets.fromLTRB(16, 0, 16, 10),
-                  child: Align(
-                    alignment: Alignment.centerLeft,
-                    child: AppSegmentedControl(
-                      labels: const ['Overzicht', 'Je vrienden'],
-                      selectedIndex: tab,
-                      onChanged: (index) => setState(() => _tab = index),
-                    ),
-                  ),
-                ),
+        bottom: PreferredSize(
+          preferredSize: const Size.fromHeight(52),
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(16, 0, 16, 10),
+            child: Align(
+              alignment: Alignment.centerLeft,
+              child: AppSegmentedControl(
+                labels: const ['Overzicht', 'Je vrienden', 'Ontdek'],
+                selectedIndex: tab,
+                onChanged: (index) => setState(() => _tab = index),
               ),
+            ),
+          ),
+        ),
       ),
       body: RefreshIndicator(
         color: AppTheme.teal,
         onRefresh: _refresh,
-        child: tab == 1
+        child: tab == 2
+            ? const FriendsPeopleTab()
+            : tab == 1
             ? const _KringTab()
             : ListView(
                 padding: const EdgeInsets.fromLTRB(16, 16, 16, 40),
                 physics: const AlwaysScrollableScrollPhysics(),
                 children: [
-                  _PeopleYouMayKnow(onConnect: _connectContacts),
+                  _PeopleYouMayKnow(
+                    onConnect: _connectContacts,
+                    onDiscover: () => setState(() => _tab = 2),
+                  ),
                   _IncomingRequests(async: requestsAsync),
                   if (gated) ...[
                     Text(
@@ -172,31 +179,45 @@ class _FriendsScreenState extends ConsumerState<FriendsScreen> {
 /// screen opens. Once they are connected the rows take its place, with a quiet
 /// way to look through the address book again.
 class _PeopleYouMayKnow extends ConsumerWidget {
-  const _PeopleYouMayKnow({required this.onConnect});
+  const _PeopleYouMayKnow({required this.onConnect, required this.onDiscover});
 
   final VoidCallback onConnect;
+
+  /// Switches to the Ontdek tab.
+  final VoidCallback onDiscover;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     AppTheme.dependOn(context);
-    final offered = ref.watch(contactDiscoveryOfferedProvider).value == true;
+    final offeredAsync = ref.watch(contactDiscoveryOfferedProvider);
+    final offered = offeredAsync.value == true;
     final connected = ref.watch(contactsConnectedProvider).value;
 
     // Contact matching off (the build or the server), or not known yet: the
-    // friends-of-friends list as it always was, which draws nothing when empty.
+    // friends-of-friends list, with a real loading, empty and error state.
     if (!offered || connected == null) {
-      final people = ref.watch(friendSuggestionsProvider).value?.suggestions;
-      if (people == null || people.isEmpty) return const SizedBox.shrink();
-      return const Padding(
-        padding: EdgeInsets.only(bottom: 24),
+      // The build wants contact matching but the pepper endpoint did not hand
+      // one out (503 while `FRIENDS_CONTACT_PEPPER` is unset, or unreachable):
+      // say so instead of leaving the entry point out without a word.
+      final contactsDown = AppConfig.contactMatchingEnabled && offeredAsync.value == false;
+      return Padding(
+        padding: const EdgeInsets.only(bottom: 24),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            SectionHeader(
+            const SectionHeader(
               title: 'Mensen die je misschien kent',
               description: 'Vrienden van de mensen in je kring.',
             ),
-            FriendSuggestionsSection(showHeader: false),
+            if (contactsDown) ...[
+              const SizedBox(height: 12),
+              Text(
+                'Contacten zoeken is nu niet beschikbaar.',
+                style: AppTheme.caption.copyWith(fontSize: 13),
+              ),
+              const SizedBox(height: 10),
+            ],
+            FriendSuggestionsSection(showHeader: false, onDiscover: onDiscover),
           ],
         ),
       );
@@ -225,7 +246,7 @@ class _PeopleYouMayKnow extends ConsumerWidget {
           ),
           const SizedBox(height: 12),
           if (!connected) ConnectContactsButton(onPressed: onConnect),
-          const FriendSuggestionsSection(showHeader: false),
+          FriendSuggestionsSection(showHeader: false, onDiscover: onDiscover),
           if (connected) _RescanButton(onPressed: onConnect),
         ],
       ),

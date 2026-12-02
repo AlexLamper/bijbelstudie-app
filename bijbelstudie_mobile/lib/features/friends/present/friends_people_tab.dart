@@ -1,0 +1,469 @@
+import 'dart:async';
+
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+
+import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/skeleton.dart';
+import '../data/friend_models.dart';
+import '../data/friends_failure.dart';
+import '../data/friends_repository.dart';
+import 'friend_post_card.dart' show FriendAvatar;
+import 'friend_profile_screen.dart' show openFriendProfile;
+import 'friend_tap_target.dart';
+import 'friends_providers.dart';
+
+/// The "Ontdek" tab: a search box on top of a list of people the reader could
+/// add - `GET /friends/people`.
+///
+/// Empty box: the browse list under "Ontdek mensen". Typing: a name search,
+/// debounced by [friendsPeopleSearchDebounce] so a word is one request.
+///
+/// Every outcome has its own face: a skeleton while loading, a Dutch empty
+/// state, and an error card with a retry. A failure is never drawn as an empty
+/// list - the people list is never empty server-side, so "niemand" on a failed
+/// call would simply be a lie.
+///
+/// Paging is a "Meer laden" button, like the feed's: the first page comes from
+/// [friendsPeopleProvider], further pages are appended here with the cursor.
+class FriendsPeopleTab extends ConsumerStatefulWidget {
+  const FriendsPeopleTab({super.key});
+
+  @override
+  ConsumerState<FriendsPeopleTab> createState() => _FriendsPeopleTabState();
+}
+
+class _FriendsPeopleTabState extends ConsumerState<FriendsPeopleTab> {
+  final _controller = TextEditingController();
+  Timer? _debounce;
+
+  /// The text the list is currently built for - what the box said when it last
+  /// sat still, not what is in it now.
+  String _query = '';
+
+  // Pages after the first, appended under it.
+  List<PersonResult> _more = const [];
+  String? _moreCursor;
+  bool _pagedPast = false;
+  bool _loadingMore = false;
+  bool _moreFailed = false;
+
+  @override
+  void dispose() {
+    _debounce?.cancel();
+    _controller.dispose();
+    super.dispose();
+  }
+
+  void _resetPaging() {
+    _more = const [];
+    _moreCursor = null;
+    _pagedPast = false;
+    _loadingMore = false;
+    _moreFailed = false;
+  }
+
+  void _onChanged(String value) {
+    // Rebuild now for the clear button; the request waits for the pause.
+    setState(() {});
+    _debounce?.cancel();
+    _debounce = Timer(friendsPeopleSearchDebounce, () => _commit(value));
+  }
+
+  void _commit(String value) {
+    if (!mounted) return;
+    final next = value.trim();
+    if (next == _query) return;
+    setState(() {
+      _query = next;
+      _resetPaging();
+    });
+  }
+
+  void _clear() {
+    _debounce?.cancel();
+    _controller.clear();
+    setState(() {
+      _query = '';
+      _resetPaging();
+    });
+  }
+
+  Future<void> _retry() async {
+    ref.invalidate(friendsPeopleProvider(_query));
+    try {
+      await ref.read(friendsPeopleProvider(_query).future);
+    } catch (_) {}
+  }
+
+  Future<void> _loadMore(PeoplePage first) async {
+    final cursor = _pagedPast ? _moreCursor : first.nextCursor;
+    if (_loadingMore || cursor == null) return;
+    final forQuery = _query;
+    setState(() {
+      _loadingMore = true;
+      _moreFailed = false;
+    });
+    try {
+      final page = await ref
+          .read(friendsRepositoryProvider)
+          .getPeople(
+            q: forQuery.isEmpty ? null : forQuery,
+            limit: friendsPeoplePageSize,
+            cursor: cursor,
+          );
+      // The reader kept typing while it loaded: this page belongs to a list
+      // that is no longer on screen.
+      if (!mounted || forQuery != _query) return;
+      final seen = {for (final person in first.people) person.id, for (final p in _more) p.id};
+      setState(() {
+        _more = [
+          ..._more,
+          for (final person in page.people)
+            if (!seen.contains(person.id)) person,
+        ];
+        _moreCursor = page.nextCursor;
+        _pagedPast = true;
+        _loadingMore = false;
+      });
+    } catch (_) {
+      if (!mounted || forQuery != _query) return;
+      setState(() {
+        _loadingMore = false;
+        _moreFailed = true;
+      });
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    final async = ref.watch(friendsPeopleProvider(_query));
+    // A fresh first page (pull to refresh, retry) replaces what was appended.
+    ref.listen(friendsPeopleProvider(_query), (previous, next) {
+      if (next.hasValue && !next.isLoading && (previous?.isLoading ?? false) && _pagedPast) {
+        setState(_resetPaging);
+      }
+    });
+
+    final first = async.value;
+    final searching = _query.isNotEmpty;
+
+    return ListView(
+      padding: const EdgeInsets.fromLTRB(16, 16, 16, 40),
+      physics: const AlwaysScrollableScrollPhysics(),
+      keyboardDismissBehavior: ScrollViewKeyboardDismissBehavior.onDrag,
+      children: [
+        TextField(
+          controller: _controller,
+          textInputAction: TextInputAction.search,
+          onChanged: _onChanged,
+          onSubmitted: (value) {
+            // Enter skips the wait.
+            _debounce?.cancel();
+            _commit(value);
+          },
+          decoration: InputDecoration(
+            hintText: 'Zoek op naam',
+            prefixIcon: const Icon(Icons.search, size: 20),
+            suffixIcon: _controller.text.isEmpty
+                ? null
+                : IconButton(
+                    tooltip: 'Wissen',
+                    icon: const Icon(Icons.close, size: 18),
+                    onPressed: _clear,
+                  ),
+          ),
+        ),
+        const SizedBox(height: 20),
+        SectionHeader(
+          title: searching ? 'Resultaten' : 'Ontdek mensen',
+          description: searching ? null : 'Mensen uit de kring van je vrienden en andere lezers.',
+        ),
+        const SizedBox(height: 12),
+        if (first != null)
+          ..._results(first, searching)
+        else if (async.hasError)
+          _PeopleError(failure: async.error!, onRetry: _retry)
+        else
+          const PeopleListSkeleton(),
+      ],
+    );
+  }
+
+  List<Widget> _results(PeoplePage first, bool searching) {
+    final people = [...first.people, ..._more];
+    if (people.isEmpty) {
+      return [
+        AppCard(
+          padding: EdgeInsets.zero,
+          child: AppEmptyState(
+            icon: Icons.search_off_outlined,
+            title: searching ? 'Niemand gevonden' : 'Nog niemand om te laten zien',
+            description: searching
+                ? 'Er is niemand met die naam. Controleer de spelling of zoek op een andere naam.'
+                : 'Kom later nog eens terug, of nodig iemand uit met je link of code.',
+          ),
+        ),
+      ];
+    }
+    final hasMore = (_pagedPast ? _moreCursor : first.nextCursor) != null;
+    return [
+      AppCard(
+        padding: EdgeInsets.zero,
+        child: Column(
+          children: [
+            for (var i = 0; i < people.length; i++) ...[
+              if (i > 0) Divider(height: 1, thickness: 1, color: AppTheme.rule),
+              PersonResultRow(key: ValueKey(people[i].id), person: people[i]),
+            ],
+          ],
+        ),
+      ),
+      if (hasMore) ...[
+        const SizedBox(height: 14),
+        SiteOutlineButton(
+          label: _loadingMore
+              ? 'Laden...'
+              : _moreFailed
+              ? 'Opnieuw proberen'
+              : 'Meer laden',
+          icon: _moreFailed ? Icons.refresh : null,
+          height: 44,
+          onPressed: _loadingMore ? null : () => _loadMore(first),
+        ),
+        if (_moreFailed) ...[
+          const SizedBox(height: 8),
+          Text(
+            'Meer mensen laden lukte niet.',
+            textAlign: TextAlign.center,
+            style: AppTheme.caption.copyWith(fontSize: 12.5),
+          ),
+        ],
+      ],
+    ];
+  }
+}
+
+/// One person in the Ontdek list: a face, a name, what they share with the
+/// reader, and the one action their [PersonResult.relation] allows.
+///
+/// "Toevoegen" and "Accepteren" both go through `POST /friends/requests` with
+/// the user id - the server turns a request onto a waiting one into a
+/// friendship ("Jullie zijn nu vrienden."), which is also why no request id is
+/// needed here. The row keeps its own relation afterwards instead of vanishing,
+/// so the tap that landed is visibly answered.
+class PersonResultRow extends ConsumerStatefulWidget {
+  const PersonResultRow({super.key, required this.person});
+
+  final PersonResult person;
+
+  @override
+  ConsumerState<PersonResultRow> createState() => _PersonResultRowState();
+}
+
+class _PersonResultRowState extends ConsumerState<PersonResultRow> {
+  late PersonRelation _relation = widget.person.relation;
+  bool _busy = false;
+
+  Future<void> _act() async {
+    if (_busy) return;
+    final wasReceived = _relation == PersonRelation.requestReceived;
+    setState(() => _busy = true);
+    final result = await ref
+        .read(friendsRepositoryProvider)
+        .invite(userId: widget.person.id, source: 'suggestion');
+    if (!mounted) return;
+    setState(() {
+      _busy = false;
+      if (result.ok) {
+        _relation = wasReceived ? PersonRelation.friend : PersonRelation.requestSent;
+      }
+    });
+    if (!result.ok) {
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(result.message)));
+      return;
+    }
+    ref.invalidate(friendsRequestsProvider);
+    if (wasReceived) {
+      ref.invalidate(friendsKringProvider);
+      ref.invalidate(friendsFeedProvider);
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    final scheme = Theme.of(context).colorScheme;
+    final person = widget.person;
+    final mutual = person.mutualLabel;
+
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(14, 10, 14, 10),
+      child: Row(
+        children: [
+          Expanded(
+            child: FriendTapTarget(
+              onTap: () => openFriendProfile(context, person.id),
+              child: Row(
+                children: [
+                  FriendAvatar(name: person.name, image: person.image, size: 40),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          person.name.isEmpty ? 'Een lezer' : person.name,
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: AppTheme.bodyStrong.copyWith(
+                            fontSize: 14,
+                            color: scheme.onSurface,
+                          ),
+                        ),
+                        if (mutual != null) ...[
+                          const SizedBox(height: 2),
+                          Text(
+                            mutual,
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: AppTheme.caption.copyWith(fontSize: 12.5),
+                          ),
+                        ],
+                      ],
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+          const SizedBox(width: 8),
+          _action(),
+        ],
+      ),
+    );
+  }
+
+  Widget _action() {
+    switch (_relation) {
+      case PersonRelation.friend:
+        return Padding(
+          padding: const EdgeInsets.only(right: 6),
+          child: Text('Vriend', style: AppTheme.caption.copyWith(fontSize: 12.5)),
+        );
+      case PersonRelation.requestSent:
+        // Disabled on purpose: withdrawing lives under Je vrienden > Verstuurd.
+        return const SiteOutlineButton(label: 'Verzonden', expand: false, height: 40);
+      case PersonRelation.requestReceived:
+        return SiteButton(
+          label: _busy ? 'Bezig...' : 'Accepteren',
+          expand: false,
+          height: 40,
+          onPressed: _busy ? null : _act,
+        );
+      case PersonRelation.none:
+        return SiteButton(
+          label: _busy ? 'Versturen...' : 'Toevoegen',
+          expand: false,
+          height: 40,
+          onPressed: _busy ? null : _act,
+        );
+    }
+  }
+}
+
+/// Rows shaped like [PersonResultRow] while the first page is in flight.
+class PeopleListSkeleton extends StatelessWidget {
+  const PeopleListSkeleton({super.key, this.rows = 4});
+
+  /// How many placeholder rows to draw.
+  final int rows;
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    return AppCard(
+      padding: EdgeInsets.zero,
+      child: Column(
+        children: [
+          for (var i = 0; i < rows; i++) ...[
+            if (i > 0) Divider(height: 1, thickness: 1, color: AppTheme.rule),
+            const Padding(
+              padding: EdgeInsets.fromLTRB(14, 12, 14, 12),
+              child: Row(
+                children: [
+                  Skeleton.circle(40),
+                  SizedBox(width: 12),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Skeleton(height: 12, width: 130),
+                        SizedBox(height: 8),
+                        Skeleton(height: 10, width: 90),
+                      ],
+                    ),
+                  ),
+                  SizedBox(width: 8),
+                  Skeleton(height: 40, width: 92, radius: 10),
+                ],
+              ),
+            ),
+          ],
+        ],
+      ),
+    );
+  }
+}
+
+/// The people list could not be fetched: what went wrong, and a retry that is
+/// always offered here (a list that is "uit" may be back in a minute).
+class _PeopleError extends StatefulWidget {
+  const _PeopleError({required this.failure, required this.onRetry});
+
+  final Object failure;
+  final Future<void> Function() onRetry;
+
+  @override
+  State<_PeopleError> createState() => _PeopleErrorState();
+}
+
+class _PeopleErrorState extends State<_PeopleError> {
+  bool _busy = false;
+
+  Future<void> _retry() async {
+    if (_busy) return;
+    setState(() => _busy = true);
+    try {
+      await widget.onRetry();
+    } finally {
+      if (mounted) setState(() => _busy = false);
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final error = friendsFailureFrom(widget.failure);
+    return AppCard(
+      padding: EdgeInsets.zero,
+      child: AppEmptyState(
+        icon: error.kind == FriendsFailure.offline
+            ? Icons.wifi_off_outlined
+            : Icons.cloud_off_outlined,
+        title: error.title,
+        description: error.kind == FriendsFailure.unavailable
+            ? 'Mensen zoeken is nu niet beschikbaar. Probeer het later nog eens.'
+            : error.message,
+        action: SiteOutlineButton(
+          label: _busy ? 'Opnieuw proberen...' : 'Opnieuw proberen',
+          icon: Icons.refresh,
+          height: 44,
+          expand: false,
+          onPressed: _busy ? null : _retry,
+        ),
+      ),
+    );
+  }
+}

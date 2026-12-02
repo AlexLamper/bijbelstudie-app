@@ -12,7 +12,6 @@ import '../../auth/data/auth_repository.dart';
 import '../../auth/domain/display_name.dart';
 import '../../auth/present/auth_controller.dart';
 import '../../dashboard/present/dashboard_providers.dart';
-import '../../progress_tree/present/progress_tree_avatar.dart';
 import '../../progress_tree/present/progress_tree_providers.dart';
 import '../../notes/present/notes_providers.dart';
 import '../../onboarding/present/tour_controller.dart';
@@ -20,6 +19,7 @@ import '../data/profile_model.dart';
 import '../data/profile_repository.dart';
 import '../domain/profile_stats.dart';
 import 'profile_activity_feed.dart';
+import 'profile_avatar_editor.dart';
 import 'profile_menu_sheet.dart';
 import 'profile_provider.dart';
 import '../../premium/domain/store_copy.dart';
@@ -134,8 +134,9 @@ class _ProfileBody extends ConsumerWidget {
           padding: const EdgeInsets.fromLTRB(24, 10, 20, 0),
           child: _HeaderBar(profile: profile),
         ),
-        // The progress tree is the picture in this header - see [ProgressTreeAvatar],
-        // which also owns the level-up celebration.
+        // The level-up celebration used to hang off the tree avatar in this
+        // header; this invisible host keeps it firing from the Profiel tab.
+        const LevelUpCelebrationHost(),
         Padding(
           padding: const EdgeInsets.fromLTRB(24, 14, 20, 0),
           child: _ProfileHeader(profile: profile),
@@ -147,6 +148,11 @@ class _ProfileBody extends ConsumerWidget {
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               const _StatTiles(),
+
+              // The only way into /profile/boom now that the tree is no longer
+              // the avatar.
+              const SizedBox(height: 10),
+              const _ProgressRow(),
 
               const SizedBox(height: 22),
               const _BadgesCard(),
@@ -520,13 +526,8 @@ class _ProfileHeader extends ConsumerWidget {
           ),
         ),
         const SizedBox(width: 12),
-        // The picture is the progress tree, which falls back to the initials
-        // avatar while the tree loads or when the reader has switched it off.
-        // Nothing sits on top of it: the rename control is beside the name.
-        ProgressTreeAvatar(
-          size: 96,
-          fallback: ProfileAvatar(profile: profile, size: 96),
-        ),
+        // The reader's own photo; tapping it opens the upload flow.
+        ProfileAvatarEditor(profile: profile, size: 96),
       ],
     );
   }
@@ -611,11 +612,8 @@ class _StatusChip extends StatelessWidget {
 
 /// The rename control, beside the name it changes.
 ///
-/// A pencil rather than a camera, and next to the name rather than on the
-/// avatar, on purpose: `PATCH /me` takes a name and reading preferences and
-/// there is no image-upload endpoint anywhere in `/api/v1`, so the control
-/// opens the profile edit that really exists - and sits by the field it edits
-/// instead of over a picture it could never change.
+/// A pencil next to the name rather than on the avatar: the avatar carries its
+/// own camera badge for the photo (see [ProfileAvatarEditor]).
 class _RenameButton extends ConsumerWidget {
   const _RenameButton({required this.profile});
 
@@ -686,6 +684,49 @@ class _StatTiles extends ConsumerWidget {
               onTap: () => context.go('/dashboard'),
             ),
           ),
+        ],
+      ),
+    );
+  }
+}
+
+/// "Voortgang": the way to the progress tree (`/profile/boom`).
+class _ProgressRow extends ConsumerWidget {
+  const _ProgressRow();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    AppTheme.dependOn(context);
+    final level = ref.watch(treeStateProvider).value?.level;
+    return AppCard(
+      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+      onTap: () => context.push('/profile/boom'),
+      child: Row(
+        children: [
+          Icon(Icons.park_outlined, size: 20, color: AppTheme.tealStrong),
+          const SizedBox(width: 12),
+          Expanded(
+            child: Text(
+              'Voortgang',
+              style: TextStyle(
+                fontFamily: AppTheme.sansFontName,
+                fontSize: 15,
+                fontWeight: FontWeight.w600,
+                color: AppTheme.ink,
+              ),
+            ),
+          ),
+          if (level != null)
+            Text(
+              'Niveau $level',
+              style: TextStyle(
+                fontFamily: AppTheme.sansFontName,
+                fontSize: 13,
+                color: AppTheme.inkMuted,
+              ),
+            ),
+          const SizedBox(width: 6),
+          Icon(Icons.chevron_right, size: 18, color: AppTheme.inkMuted),
         ],
       ),
     );

@@ -4,6 +4,10 @@ import 'package:go_router/go_router.dart';
 
 import '../../../core/config/app_config.dart';
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/lucide_icon.dart';
+import '../../music/present/music_entry.dart';
+import '../../music/present/music_player_controller.dart';
+import '../../music/present/music_widgets.dart';
 import '../../notes/present/note_row.dart';
 import '../../notes/present/notes_providers.dart';
 import '../../premium/present/pro_access_provider.dart';
@@ -12,10 +16,10 @@ import 'book_download_button.dart';
 import 'offline_library_sheet.dart';
 import 'reader_settings_sheet.dart';
 
-enum _MoreAction { display, offlineLibrary, paywall, bookmarks, share }
+enum _MoreAction { music, display, offlineLibrary, paywall, bookmarks, share }
 
 /// "Meer" in the reader header: a small card right under the dots, in the
-/// app's plain [PopupMenuButton] style, with three 44px rows - offline,
+/// app's plain [PopupMenuButton] style, with 44px rows - music, offline,
 /// bookmarks, share.
 ///
 /// [child] is the header's own tool slot, so the dots line up with the other
@@ -39,6 +43,8 @@ class ReaderMoreButton extends ConsumerWidget {
 
   void _onSelected(BuildContext context, WidgetRef ref, _MoreAction action) {
     switch (action) {
+      case _MoreAction.music:
+        openMusic(context, ref);
       case _MoreAction.display:
         showReaderSettingsSheet(context, ref);
       case _MoreAction.offlineLibrary:
@@ -64,6 +70,11 @@ class ReaderMoreButton extends ConsumerWidget {
       position: PopupMenuPosition.under,
       onSelected: (action) => _onSelected(context, ref, action),
       itemBuilder: (_) => [
+        const PopupMenuItem(
+          value: _MoreAction.music,
+          height: rowHeight,
+          child: _MusicRow(),
+        ),
         if (planMode)
           const PopupMenuItem(
             value: _MoreAction.display,
@@ -183,12 +194,43 @@ class _DownloadRow extends ConsumerWidget {
   }
 }
 
+/// "Achtergrondmuziek": opens the music list, or the music menu while something
+/// plays - and wears the teal icon for as long as it does, as the note in the
+/// header's tool row used to.
+class _MusicRow extends ConsumerWidget {
+  const _MusicRow();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    AppTheme.dependOn(context);
+    final playing = ref.watch(musicPlayerProvider.select((s) => s.isPlaying));
+    return _MenuRow(
+      iconWidget: LucideIcon(
+        MusicIcons.note,
+        size: 19,
+        color: playing ? AppTheme.tealStrong : AppTheme.inkSoft,
+        strokeWidth: 1.9,
+      ),
+      label: 'Achtergrondmuziek',
+    );
+  }
+}
+
 /// Icon and label, in the menu's own text style. With [progress], a thin bar
 /// under the label, as the book picker's download shows it.
 class _MenuRow extends StatelessWidget {
-  const _MenuRow({required this.icon, required this.label, this.iconColor, this.progress});
+  const _MenuRow({
+    this.icon,
+    this.iconWidget,
+    required this.label,
+    this.iconColor,
+    this.progress,
+  }) : assert(icon != null || iconWidget != null);
 
-  final IconData icon;
+  final IconData? icon;
+
+  /// Replaces [icon] when the glyph is not an [IconData] (a [LucideIcon]).
+  final Widget? iconWidget;
   final String label;
   final Color? iconColor;
   final double? progress;
@@ -201,7 +243,7 @@ class _MenuRow extends StatelessWidget {
     return Row(
       mainAxisSize: MainAxisSize.min,
       children: [
-        Icon(icon, size: 19, color: iconColor ?? AppTheme.inkSoft),
+        iconWidget ?? Icon(icon, size: 19, color: iconColor ?? AppTheme.inkSoft),
         const SizedBox(width: 12),
         Flexible(
           child: progress == null

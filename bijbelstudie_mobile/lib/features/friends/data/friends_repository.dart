@@ -417,6 +417,70 @@ class FriendsRepository {
     }
   }
 
+  /// `GET /friends/people?q=&limit=&cursor=` - everybody the reader could add.
+  ///
+  /// With [q] it searches by name; without it, it browses (friends of friends
+  /// first, then other findable readers) and is never empty. [cursor] is the
+  /// previous page's `nextCursor`, passed back untouched.
+  ///
+  /// Unlike the other reads, a 404 or 503 is **not** an empty list: this list
+  /// is never empty server-side, so those statuses mean the route is not there
+  /// (an older server) and are thrown as [FriendsFailure.unavailable] for the
+  /// screen to say so, rather than showing "niemand gevonden".
+  ///
+  /// Throws [FriendsException].
+  Future<PeoplePage> getPeople({String? q, int? limit, String? cursor}) async {
+    if (PreviewConfig.enabled) return _samplePeople(q);
+    final query = q?.trim();
+    try {
+      final response = await _apiClient.dio.get(
+        '/friends/people',
+        queryParameters: {
+          if (query != null && query.isNotEmpty) 'q': query,
+          if (limit != null) 'limit': limit.clamp(1, 50),
+          if (cursor != null && cursor.isNotEmpty) 'cursor': cursor,
+        },
+      );
+      final data = response.data;
+      if (data is! Map<String, dynamic>) throw const FriendsException(FriendsFailure.unknown);
+      return PeoplePage.fromJson(data);
+    } on DioException catch (e) {
+      if (friendsStatusIsAbsent(e.response?.statusCode)) {
+        throw const FriendsException(FriendsFailure.unavailable);
+      }
+      throw friendsFailureFrom(e);
+    } catch (e) {
+      throw friendsFailureFrom(e);
+    }
+  }
+
+  /// `GET /friends/discover?limit=&before=&kind=` - public posts to browse and
+  /// what is shared most. [before] is the `createdAt` (UTC ISO 8601) of the oldest post shown;
+  /// [kind] is `verse`, `note`, `milestone` or `study`.
+  ///
+  /// Throws [FriendsException]; a 404 is an empty result.
+  Future<FriendsDiscover> getDiscover({int? limit, String? before, String? kind}) async {
+    if (PreviewConfig.enabled) return FriendsDiscover.empty;
+    try {
+      final response = await _apiClient.dio.get(
+        '/friends/discover',
+        queryParameters: {
+          if (limit != null) 'limit': limit.clamp(1, 50),
+          if (before != null && before.isNotEmpty) 'before': before,
+          if (kind != null && kind.isNotEmpty) 'kind': kind,
+        },
+      );
+      final data = response.data;
+      if (data is! Map<String, dynamic>) return FriendsDiscover.empty;
+      return FriendsDiscover.fromJson(data);
+    } on DioException catch (e) {
+      if (friendsStatusIsAbsent(e.response?.statusCode)) return FriendsDiscover.empty;
+      throw friendsFailureFrom(e);
+    } catch (e) {
+      throw friendsFailureFrom(e);
+    }
+  }
+
   /// `POST /friends/posts/:id/report` - melden, the post itself or, with
   /// [commentId], one reaction under it.
   ///
@@ -673,6 +737,22 @@ class FriendsRepository {
       FriendSummary(userId: 'u4', name: 'Bram', streak: 21),
     ],
   );
+
+  PeoplePage _samplePeople(String? q) {
+    const all = [
+      PersonResult(id: 'p1', name: 'Bram', mutualCount: 3),
+      PersonResult(id: 'p2', name: 'Lydia', mutualCount: 1, relation: PersonRelation.requestReceived),
+      PersonResult(id: 'p3', name: 'Daniel', relation: PersonRelation.requestSent),
+      PersonResult(id: 'p4', name: 'Ruth', mutualCount: 2, relation: PersonRelation.friend),
+    ];
+    final needle = q?.trim().toLowerCase() ?? '';
+    return PeoplePage(
+      people: [
+        for (final person in all)
+          if (needle.isEmpty || person.name.toLowerCase().contains(needle)) person,
+      ],
+    );
+  }
 
   FriendSuggestionsResponse _sampleSuggestions() => const FriendSuggestionsResponse(
     suggestions: [

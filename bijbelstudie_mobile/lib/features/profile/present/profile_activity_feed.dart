@@ -1,3 +1,4 @@
+import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -548,8 +549,10 @@ class _FeedSkeleton extends StatelessWidget {
 
 /// The reader's picture, or the first letter of their name when there is none.
 ///
-/// `GET /me` returns `image` for accounts that signed in with Google or Apple;
-/// there is no upload endpoint, so an account without one keeps the initial.
+/// `GET /me` returns `image`: the uploaded photo (`/api/v1/avatars/<id>?v=...`,
+/// whose URL changes on every upload, so caching by URL is safe) or the Google
+/// or Apple picture. Without either the initial is shown, and the initial also
+/// covers a photo that is still loading or fails to load.
 class ProfileAvatar extends StatelessWidget {
   const ProfileAvatar({super.key, required this.profile, this.size = 84});
 
@@ -563,6 +566,14 @@ class ProfileAvatar extends StatelessWidget {
     final initial = name.isEmpty ? '?' : name.characters.first.toUpperCase();
     final image = profile.image?.trim();
 
+    Widget initialLetter() => Text(
+          initial,
+          style: AppTheme.displayTitle.copyWith(
+            color: AppTheme.tealStrong,
+            fontSize: size * 0.4,
+          ),
+        );
+
     return Container(
       width: size,
       height: size,
@@ -574,25 +585,28 @@ class ProfileAvatar extends StatelessWidget {
         border: Border.all(color: AppTheme.rule),
       ),
       child: image == null || image.isEmpty
-          ? Text(
-              initial,
-              style: AppTheme.displayTitle.copyWith(
-                color: AppTheme.tealStrong,
-                fontSize: size * 0.4,
-              ),
-            )
-          : Image.network(
-              image,
+          ? initialLetter()
+          : CachedNetworkImage(
+              imageUrl: image,
               width: size,
               height: size,
               fit: BoxFit.cover,
-              errorBuilder: (context, _, __) => Text(
-                initial,
-                style: AppTheme.displayTitle.copyWith(
-                  color: AppTheme.tealStrong,
-                  fontSize: size * 0.4,
-                ),
+              fadeInDuration: const Duration(milliseconds: 150),
+              placeholder: (context, _) => Stack(
+                alignment: Alignment.center,
+                children: [
+                  initialLetter(),
+                  SizedBox(
+                    width: size * 0.3,
+                    height: size * 0.3,
+                    child: CircularProgressIndicator(
+                      strokeWidth: 2,
+                      color: AppTheme.tealStrong,
+                    ),
+                  ),
+                ],
               ),
+              errorWidget: (context, _, __) => initialLetter(),
             ),
     );
   }

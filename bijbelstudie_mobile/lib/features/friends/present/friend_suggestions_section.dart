@@ -8,6 +8,8 @@ import '../data/friends_repository.dart';
 import 'friend_post_card.dart' show FriendAvatar;
 import 'friend_profile_screen.dart' show openFriendProfile;
 import 'friend_tap_target.dart';
+import 'friends_error_card.dart';
+import 'friends_people_tab.dart' show PeopleListSkeleton;
 import 'friends_providers.dart';
 
 /// "Mensen die je misschien kent" - `GET /friends/suggestions`, under the
@@ -15,25 +17,76 @@ import 'friends_providers.dart';
 ///
 /// Friends of the people already in the kring, which is why it belongs here
 /// and nowhere that implies otherwise: a reader with no friends has no
-/// friends-of-friends, so for them this list is structurally empty, not
-/// broken. It therefore renders **nothing at all** when the list is empty and
-/// nothing at all on a failure - no skeleton, no "kon niet laden". A section
-/// that was never promised cannot disappoint.
+/// friends-of-friends, so for them the list is structurally empty, not broken.
+///
+/// Every state says what it is. A failure is an error card with a retry, never
+/// a section that quietly is not there - "we konden het niet laden" and "er is
+/// niemand" are different sentences. [onDiscover], when given, adds the way to
+/// the Ontdek tab under the empty state.
 class FriendSuggestionsSection extends ConsumerWidget {
-  const FriendSuggestionsSection({super.key, this.showHeader = true});
+  const FriendSuggestionsSection({super.key, this.showHeader = true, this.onDiscover});
+
+  /// Opens the Ontdek tab, offered under the empty state.
+  final VoidCallback? onDiscover;
 
   /// False when the caller already put "Mensen die je misschien kent" above
   /// it (the top of Vriendenkring, with "Verbind Contacten" under the title):
   /// then only the rows are drawn.
   final bool showHeader;
 
+  /// Loading, error and empty sit where the rows would, with the same gap
+  /// above them.
+  Widget _stateBox(Widget child) =>
+      Padding(padding: EdgeInsets.only(top: showHeader ? 24 : 12), child: child);
+
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     AppTheme.dependOn(context);
-    // `.value` on purpose: loading and error both read as "nothing to show".
-    final response = ref.watch(friendSuggestionsProvider).value;
+    final async = ref.watch(friendSuggestionsProvider);
+    final response = async.value;
     final people = response?.suggestions;
-    if (people == null || people.isEmpty) return const SizedBox.shrink();
+    if (people == null) {
+      // The error is checked before the loading flag: an `AsyncError` can
+      // still report `isLoading` while it retries.
+      if (async.hasError) {
+        return _stateBox(FriendsErrorCard(
+          compact: true,
+          failure: async.error!,
+          onRetry: () async {
+            ref.invalidate(friendSuggestionsProvider);
+            try {
+              await ref.read(friendSuggestionsProvider.future);
+            } catch (_) {}
+          },
+        ));
+      }
+      return _stateBox(const PeopleListSkeleton(rows: 3));
+    }
+    if (people.isEmpty) {
+      return _stateBox(AppCard(
+        padding: const EdgeInsets.all(20),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Text(
+              'Nog geen suggesties. Die komen er zodra je vrienden hebt of je contacten '
+              'verbindt.',
+              textAlign: TextAlign.center,
+              style: AppTheme.caption.copyWith(fontSize: 13.5),
+            ),
+            if (onDiscover != null) ...[
+              const SizedBox(height: 14),
+              SiteOutlineButton(
+                label: 'Ontdek mensen',
+                icon: Icons.search,
+                height: 44,
+                onPressed: onDiscover,
+              ),
+            ],
+          ],
+        ),
+      ));
+    }
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,

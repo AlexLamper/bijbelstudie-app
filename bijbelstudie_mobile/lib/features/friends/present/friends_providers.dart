@@ -157,7 +157,10 @@ final friendProfileProvider =
 /// had each other's number never met in this list at all, because the only
 /// place a contact match ever showed was the one-off result screen.
 ///
-/// Empty hides the section built on it rather than explaining itself.
+/// Empty and failed are different answers and the screen must say which: an
+/// empty list is a data value, a failure is an `AsyncError` here. The only
+/// failure swallowed is the server half failing while contact matches exist -
+/// there is something real to show then - and it is never swallowed otherwise.
 final friendSuggestionsProvider =
     FutureProvider.autoDispose<FriendSuggestionsResponse>((ref) async {
       final contacts = ref.watch(contactSuggestionsProvider).value ?? const <FriendSummary>[];
@@ -193,3 +196,32 @@ final friendPostCommentsProvider =
     FutureProvider.autoDispose.family<List<FriendPostComment>, String>((ref, postId) {
       return ref.watch(friendsRepositoryProvider).listComments(postId);
     });
+
+/// How many people one `GET /friends/people` page asks for.
+const int friendsPeoplePageSize = 20;
+
+/// How long the search box has to be still before it asks the server. The
+/// screen owns the timer; this is here so the number lives beside the provider.
+const Duration friendsPeopleSearchDebounce = Duration(milliseconds: 300);
+
+/// The first page of people for one search text - the Ontdek tab.
+///
+/// Keyed on the **committed** query, not on what is in the box: the screen
+/// debounces keystrokes ([friendsPeopleSearchDebounce]) and only then changes
+/// the key, so typing "Johannes" is one request, not eight. An empty query is
+/// the browse list (`q` omitted). Later pages are fetched by the screen with
+/// the page's `nextCursor`, because they only ever append to what is on show.
+///
+/// A failure stays an `AsyncError` - it is never turned into an empty page.
+final friendsPeopleProvider = FutureProvider.autoDispose.family<PeoplePage, String>((ref, query) {
+  final q = query.trim();
+  return ref
+      .watch(friendsRepositoryProvider)
+      .getPeople(q: q.isEmpty ? null : q, limit: friendsPeoplePageSize);
+});
+
+/// `GET /friends/discover`: public posts and what is shared most. Built for the
+/// Ontdek tab to grow into; nothing renders it yet.
+final friendsDiscoverProvider = FutureProvider.autoDispose<FriendsDiscover>((ref) {
+  return ref.watch(friendsRepositoryProvider).getDiscover(limit: 20);
+});

@@ -94,7 +94,7 @@ class _StudiesScreenState extends ConsumerState<StudiesScreen> {
 
   /// The body, once the catalogue is in hand.
   ///
-  /// Searching collapses the whole page to results: the resume row, the
+  /// Searching collapses the whole page to results: the chapter entry, the
   /// carousel and the sections are ways of browsing, and browsing aids are
   /// noise once the reader has told you what they want.
   List<Widget> _slivers(List<CuratedStudy> all) {
@@ -126,20 +126,11 @@ class _StudiesScreenState extends ConsumerState<StudiesScreen> {
       ];
     }
 
-    final continueTarget = _continueTarget(ref, all);
     final filtered = all.where((study) => _inFilter(study, filter)).toList(growable: false);
     final featured = _featured(all);
 
     return [
       const SliverToBoxAdapter(child: _FilterRow()),
-      if (continueTarget != null)
-        SliverToBoxAdapter(
-          child: _ContinueRow(
-            study: continueTarget.study,
-            day: continueTarget.day,
-            href: continueTarget.href,
-          ),
-        ),
       const SliverToBoxAdapter(child: _ChapterPickerEntry()),
       if (featured.isNotEmpty)
         SliverToBoxAdapter(child: _NewThisMonth(studies: featured)),
@@ -293,6 +284,8 @@ class _Header extends ConsumerWidget {
     AppTheme.dependOn(context);
     final total = ref.watch(curatedStudiesProvider).value?.length ?? 0;
     final started = ref.watch(startedStudyCountProvider);
+    final catalogue = ref.watch(curatedStudiesProvider).value;
+    final resume = catalogue == null ? null : _continueTarget(ref, catalogue);
 
     return Container(
       padding: const EdgeInsets.fromLTRB(16, 4, 16, 14),
@@ -303,9 +296,23 @@ class _Header extends ConsumerWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Semantics(
-            header: true,
-            child: Text('Studies', style: AppTheme.screenTitle),
+          Row(
+            crossAxisAlignment: CrossAxisAlignment.center,
+            children: [
+              Expanded(
+                child: Semantics(
+                  header: true,
+                  child: Text('Studies', style: AppTheme.screenTitle),
+                ),
+              ),
+              if (resume != null) ...[
+                const SizedBox(width: 12),
+                _ResumeChip(
+                  label: 'Verder met ${resume.study.title}, les ${resume.day}',
+                  onTap: () => openResumeHref(context, ref, resume.href),
+                ),
+              ],
+            ],
           ),
           const SizedBox(height: 2),
           Text(
@@ -352,6 +359,53 @@ class _Header extends ConsumerWidget {
   }
 }
 
+/// "Verder waar je was", shrunk to a small pill in the header's top-right.
+///
+/// Deliberately tiny: just "Verder" and a play glyph. The study and lesson live
+/// in the tooltip and the screen-reader label.
+class _ResumeChip extends StatelessWidget {
+  const _ResumeChip({required this.label, required this.onTap});
+
+  /// Names the study and lesson, for the tooltip and the semantics label.
+  final String label;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    return Tooltip(
+      message: label,
+      excludeFromSemantics: true,
+      child: Semantics(
+        button: true,
+        label: label,
+        excludeSemantics: true,
+        onTap: onTap,
+        child: GestureDetector(
+          behavior: HitTestBehavior.opaque,
+          onTap: onTap,
+          child: Container(
+            height: 30,
+            padding: const EdgeInsets.only(left: 12, right: 8),
+            decoration: BoxDecoration(
+              color: AppTheme.tealTint,
+              borderRadius: BorderRadius.circular(AppTheme.radiusPill),
+            ),
+            child: Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Text('Verder', style: AppTheme.pillLabel.copyWith(color: AppTheme.teal)),
+                const SizedBox(width: 2),
+                Icon(Icons.play_arrow_rounded, size: 16, color: AppTheme.teal),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
 /// The single chip row. One filter at a time; the list below refreshes in
 /// place rather than scrolling back to the top.
 class _FilterRow extends ConsumerWidget {
@@ -381,101 +435,6 @@ class _FilterRow extends ConsumerWidget {
             ],
           ],
         ),
-      ),
-    );
-  }
-}
-
-/// "Verder waar je was": the one primary action on the page.
-///
-/// The ring is the study's progress drawn around its own banner, so the row
-/// answers "how far am I" without a second line of text.
-class _ContinueRow extends ConsumerWidget {
-  const _ContinueRow({required this.study, required this.day, required this.href});
-
-  final CuratedStudy study;
-  final int day;
-
-  /// Where "Lezen" goes - the lesson, on its step when one is known.
-  final String href;
-
-  @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    AppTheme.dependOn(context);
-    final status = ref.watch(studyStatusProvider(study));
-
-    void open() => openResumeHref(context, ref, href);
-
-    return Container(
-      padding: const EdgeInsets.fromLTRB(16, 16, 16, 14),
-      decoration: BoxDecoration(
-        border: Border(bottom: BorderSide(color: AppTheme.rule)),
-      ),
-      child: Row(
-        children: [
-          SizedBox.square(
-            dimension: 46,
-            child: Stack(
-              alignment: Alignment.center,
-              children: [
-                SizedBox.square(
-                  dimension: 46,
-                  child: CircularProgressIndicator(
-                    value: status.progress,
-                    strokeWidth: 5,
-                    backgroundColor: AppTheme.rule,
-                    valueColor: AlwaysStoppedAnimation(AppTheme.teal),
-                  ),
-                ),
-                ClipOval(
-                  child: SizedBox.square(
-                    dimension: 36,
-                    child: StudyBanner(study: study),
-                  ),
-                ),
-              ],
-            ),
-          ),
-          const SizedBox(width: 14),
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Text('VERDER WAAR JE WAS', style: AppTheme.metaLabel),
-                const SizedBox(height: 3),
-                Text(
-                  '${study.title} · les $day',
-                  style: AppTheme.displayTitle,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                ),
-              ],
-            ),
-          ),
-          const SizedBox(width: 12),
-          Semantics(
-            button: true,
-            child: GestureDetector(
-              behavior: HitTestBehavior.opaque,
-              onTap: open,
-              child: Container(
-                padding: const EdgeInsets.symmetric(horizontal: 15, vertical: 9),
-                decoration: BoxDecoration(
-                  color: AppTheme.teal,
-                  borderRadius: BorderRadius.circular(AppTheme.radiusMd),
-                ),
-                child: Text(
-                  'Lezen',
-                  style: AppTheme.pillLabel.copyWith(
-                    fontSize: 13,
-                    color: Colors.white,
-                  ),
-                ),
-              ),
-            ),
-          ),
-        ],
       ),
     );
   }
@@ -725,9 +684,9 @@ class _ChapterPickerEntry extends StatelessWidget {
 /// The study "Verder waar je was" resumes, and where it lands.
 ///
 /// The Start tab's server answer (`resume` on `/dashboard`) wins when it names
-/// a study in the catalogue, so this row and the Start tab's card agree. It is
+/// a study in the catalogue, so the header's resume chip and the Start tab's card agree. It is
 /// only read when the Start tab has already loaded it - watching it here would
-/// otherwise cost a `/dashboard` request just for this row. Without it, the
+/// otherwise cost a `/dashboard` request just for this chip. Without it, the
 /// device's own pick (`continueStudyProvider`) and the enrollment's step.
 ({CuratedStudy study, int day, String href})? _continueTarget(
   WidgetRef ref,

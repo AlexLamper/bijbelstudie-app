@@ -995,3 +995,170 @@ String friendPostWhen(DateTime when, {DateTime? now}) {
   if (days < 7) return '$days dagen';
   return '${when.day} ${_months[when.month - 1]}';
 }
+
+/// How a person in [PersonResult] stands to the reader, as the server wrote it
+/// (`relation` in `GET /friends/people`).
+enum PersonRelation {
+  /// Nothing between them yet: the row offers "Toevoegen".
+  none,
+
+  /// Already in the kring.
+  friend,
+
+  /// The reader asked, and it is waiting on them.
+  requestSent,
+
+  /// They asked, and it is waiting on the reader.
+  requestReceived,
+}
+
+/// Reads a `relation` string. Anything unknown - a value a newer server
+/// invented, a null, a number - is [PersonRelation.none] rather than a throw,
+/// so an older build keeps rendering the list.
+PersonRelation personRelationFrom(Object? raw) => switch (raw) {
+  'friend' => PersonRelation.friend,
+  'requestSent' => PersonRelation.requestSent,
+  'requestReceived' => PersonRelation.requestReceived,
+  _ => PersonRelation.none,
+};
+
+/// One row of `GET /friends/people`: somebody the reader could add.
+///
+/// Not a [FriendSummary]: there is no streak or friendsSince here, but there is
+/// a [relation], which is what decides the button on the row.
+class PersonResult {
+  const PersonResult({
+    required this.id,
+    required this.name,
+    this.image,
+    this.mutualCount = 0,
+    this.relation = PersonRelation.none,
+  });
+
+  final String id;
+  final String name;
+  final String? image;
+
+  /// Friends in common. Always present on this route, so 0 is a known zero.
+  final int mutualCount;
+  final PersonRelation relation;
+
+  /// "3 gezamenlijke vrienden" (same wording as [FriendSummary.mutualLabel]),
+  /// or null for 0 - a row of nothing-in-common deserves no line.
+  String? get mutualLabel {
+    if (mutualCount <= 0) return null;
+    return mutualCount == 1 ? '1 gezamenlijke vriend' : '$mutualCount gezamenlijke vrienden';
+  }
+
+  PersonResult copyWith({PersonRelation? relation}) => PersonResult(
+    id: id,
+    name: name,
+    image: image,
+    mutualCount: mutualCount,
+    relation: relation ?? this.relation,
+  );
+
+  factory PersonResult.fromJson(Map<String, dynamic> json) {
+    final image = json['image'];
+    final trimmed = image is String ? image.trim() : '';
+    return PersonResult(
+      id: '${json['id'] ?? ''}',
+      name: (json['name'] is String ? json['name'] as String : '').trim(),
+      image: trimmed.isEmpty ? null : trimmed,
+      mutualCount: (json['mutualCount'] as num?)?.toInt() ?? 0,
+      relation: personRelationFrom(json['relation']),
+    );
+  }
+}
+
+/// `GET /friends/people`: one page of [people] and the cursor for the next, or
+/// null when this was the last page.
+class PeoplePage {
+  const PeoplePage({this.people = const [], this.nextCursor});
+
+  static const empty = PeoplePage();
+
+  final List<PersonResult> people;
+  final String? nextCursor;
+
+  bool get hasMore => nextCursor != null;
+
+  factory PeoplePage.fromJson(Map<String, dynamic> json) {
+    final raw = json['people'];
+    final cursor = json['nextCursor'];
+    return PeoplePage(
+      people: raw is List
+          ? [
+              for (final item in raw)
+                if (item is Map<String, dynamic>)
+                  if (PersonResult.fromJson(item) case final person when person.id.isNotEmpty)
+                    person,
+            ]
+          : const <PersonResult>[],
+      nextCursor: cursor is String && cursor.trim().isNotEmpty ? cursor : null,
+    );
+  }
+}
+
+/// A post in `GET /friends/discover`: the ordinary [FriendPost] plus whether
+/// the reader may invite its author (`FriendPost & { canInvite: boolean }`).
+class DiscoverPost {
+  const DiscoverPost({required this.post, this.canInvite = false});
+
+  final FriendPost post;
+  final bool canInvite;
+
+  factory DiscoverPost.fromJson(Map<String, dynamic> json) =>
+      DiscoverPost(post: FriendPost.fromJson(json), canInvite: json['canInvite'] == true);
+}
+
+/// One entry of `trending` in `GET /friends/discover`.
+///
+/// The website's `TrendingShare` shape was not available when this was
+/// written, so only the two fields every share has are read and the rest stays
+/// in [raw]. Tighten this when the screen that shows it is built.
+class TrendingShare {
+  const TrendingShare({this.reference, this.count = 0, this.raw = const {}});
+
+  final String? reference;
+  final int count;
+  final Map<String, dynamic> raw;
+
+  factory TrendingShare.fromJson(Map<String, dynamic> json) {
+    final reference = json['reference'];
+    return TrendingShare(
+      reference: reference is String && reference.trim().isNotEmpty ? reference.trim() : null,
+      count: ((json['count'] ?? json['shareCount']) as num?)?.toInt() ?? 0,
+      raw: json,
+    );
+  }
+}
+
+/// `GET /friends/discover`: public posts to browse, and what is shared most.
+class FriendsDiscover {
+  const FriendsDiscover({this.posts = const [], this.trending = const []});
+
+  static const empty = FriendsDiscover();
+
+  final List<DiscoverPost> posts;
+  final List<TrendingShare> trending;
+
+  factory FriendsDiscover.fromJson(Map<String, dynamic> json) {
+    final posts = json['posts'];
+    final trending = json['trending'];
+    return FriendsDiscover(
+      posts: posts is List
+          ? [
+              for (final item in posts)
+                if (item is Map<String, dynamic>) DiscoverPost.fromJson(item),
+            ]
+          : const <DiscoverPost>[],
+      trending: trending is List
+          ? [
+              for (final item in trending)
+                if (item is Map<String, dynamic>) TrendingShare.fromJson(item),
+            ]
+          : const <TrendingShare>[],
+    );
+  }
+}

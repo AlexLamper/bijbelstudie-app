@@ -267,12 +267,10 @@ class _MenuRow extends StatelessWidget {
   }
 }
 
-/// The avatar's edit button.
+/// The rename dialog, opened from the pencil beside the name.
 ///
-/// `PATCH /api/v1/me` accepts a name and reading preferences; it has no image
-/// upload, and neither does any other endpoint this app talks to. So the badge
-/// on the avatar edits the one thing that really can be changed from here
-/// rather than pretending a photo can be uploaded.
+/// The profile photo has its own flow (`profile_avatar_editor.dart`, backed by
+/// `POST /me/avatar`); this one edits the name via `PATCH /me`.
 Future<void> showProfileNameDialog(
   BuildContext context,
   WidgetRef ref,
