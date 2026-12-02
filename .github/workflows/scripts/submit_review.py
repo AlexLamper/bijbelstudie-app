@@ -41,6 +41,13 @@ CANCELABLE = {"WAITING_FOR_REVIEW", "IN_REVIEW"}
 EDITABLE = {
     "PREPARE_FOR_SUBMISSION", "DEVELOPER_REJECTED", "REJECTED",
     "METADATA_REJECTED", "INVALID_BINARY",
+    # Prepared but NOT handed to Apple yet: the build is attached and the
+    # metadata is set, and only the final `submitted` PATCH is missing. Apple
+    # answers that PATCH with "Version is not ready to be submitted yet" for a
+    # minute or so after the build is attached, so a rerun has to find this
+    # version and finish it. Without it here the rerun tried to create 1.2.0 a
+    # second time and got "version number has been previously used".
+    "READY_FOR_REVIEW",
 }
 
 # Subscriptions to (re)submit for review when they sit at READY_TO_SUBMIT.
