@@ -70,23 +70,17 @@ class LessonDepthStep extends ConsumerWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              // Eyebrow and title share a line: the step is short on vertical
-              // room and the label carries no weight of its own.
-              Row(
-                children: [
-                  Expanded(
-                    child: Text(
-                      'Uitleg bij ${passage.reference}',
-                      style: AppTheme.displaySmall.copyWith(fontSize: 18),
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                    ),
-                  ),
-                  const SizedBox(width: 12),
-                  const Eyebrow('Verdieping', compact: true),
-                ],
+              // The eyebrow sits above the title rather than beside it. On one
+              // line it read as a third control in a row that already had four.
+              const Eyebrow('Verdieping'),
+              const SizedBox(height: 4),
+              Text(
+                'Uitleg bij ${passage.reference}',
+                style: AppTheme.displaySmall.copyWith(fontSize: 19),
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
               ),
-              const SizedBox(height: 10),
+              const SizedBox(height: 12),
               _PaneTabs(
                 active: showOriginal ? _original : _commentary,
                 onChanged: onPanelChanged,
@@ -94,7 +88,7 @@ class LessonDepthStep extends ConsumerWidget {
             ],
           ),
         ),
-        const SizedBox(height: 10),
+        const SizedBox(height: 12),
         // Each pane scrolls on its own and fills the step, rather than being a
         // fixed-height box inside a longer page.
         Expanded(
@@ -111,69 +105,77 @@ class LessonDepthStep extends ConsumerWidget {
   }
 }
 
+/// Which half of Verdieping is on screen.
+///
+/// The house segmented control (`AppSegmentedControl`), stretched to the full
+/// width. It used to be two bordered boxes of its own design, which - with the
+/// commentary picker and the position chip under them, each drawn differently
+/// again - gave the step four controls in a row that looked like four
+/// unrelated buttons. One shape per job: this is the only switch on the step,
+/// so it is the only thing that looks like a switch.
 class _PaneTabs extends StatelessWidget {
   const _PaneTabs({required this.active, required this.onChanged});
 
   final String active;
   final ValueChanged<String> onChanged;
 
-  static const _panes = <(String, String, IconData)>[
-    (LessonDepthStep._commentary, 'Uitleg', Icons.chat_bubble_outline),
-    (LessonDepthStep._original, 'Grondtekst', Icons.translate),
+  static const _panes = <(String, String)>[
+    (LessonDepthStep._commentary, 'Uitleg'),
+    (LessonDepthStep._original, 'Grondtekst'),
   ];
 
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    return Row(
-      children: [
-        for (final pane in _panes) ...[
-          Expanded(
-            child: InkWell(
-              borderRadius: BorderRadius.circular(AppTheme.radiusSm),
-              onTap: () => onChanged(pane.$1),
-              child: Container(
-                height: 32,
-                alignment: Alignment.center,
-                decoration: BoxDecoration(
-                  color: pane.$1 == active
-                      ? AppTheme.tealTint
-                      : Colors.transparent,
-                  borderRadius: BorderRadius.circular(AppTheme.radiusSm),
-                  border: Border.all(
-                    color: pane.$1 == active ? AppTheme.teal : AppTheme.rule,
-                  ),
-                ),
-                child: Row(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    Icon(
-                      pane.$3,
-                      size: 14,
+    return Container(
+      padding: const EdgeInsets.all(3),
+      decoration: BoxDecoration(
+        color: AppTheme.paperSunken,
+        borderRadius: BorderRadius.circular(10),
+        border: Border.all(color: AppTheme.rule),
+      ),
+      child: Row(
+        children: [
+          for (final pane in _panes)
+            Expanded(
+              child: Semantics(
+                button: true,
+                selected: pane.$1 == active,
+                child: GestureDetector(
+                  behavior: HitTestBehavior.opaque,
+                  onTap: () {
+                    if (pane.$1 != active) AppHaptics.selection();
+                    onChanged(pane.$1);
+                  },
+                  child: Container(
+                    height: 34,
+                    alignment: Alignment.center,
+                    decoration: BoxDecoration(
                       color: pane.$1 == active
-                          ? AppTheme.tealStrong
-                          : AppTheme.inkMuted,
+                          ? AppTheme.tealFill
+                          : Colors.transparent,
+                      borderRadius: BorderRadius.circular(8),
                     ),
-                    const SizedBox(width: 6),
-                    Text(
+                    child: Text(
                       pane.$2,
-                      style: AppTheme.caption.copyWith(
-                        color: pane.$1 == active
-                            ? AppTheme.tealStrong
-                            : AppTheme.inkSoft,
+                      style: TextStyle(
+                        fontFamily: AppTheme.sansFontName,
+                        fontSize: 14,
+                        height: 1.2,
                         fontWeight: pane.$1 == active
                             ? FontWeight.w600
                             : FontWeight.w500,
+                        color: pane.$1 == active
+                            ? Colors.white
+                            : AppTheme.inkMuted,
                       ),
                     ),
-                  ],
+                  ),
                 ),
               ),
             ),
-          ),
-          if (pane != _panes.last) const SizedBox(width: 8),
         ],
-      ],
+      ),
     );
   }
 }

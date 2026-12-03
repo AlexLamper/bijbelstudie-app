@@ -189,13 +189,25 @@ class _Bar extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
     final radius = BorderRadius.circular(999);
+    // The track is the page's raised surface with the standard hairline round
+    // it, not a pale teal. `tealSoft` on `paper` is barely a shade apart, so
+    // the part of the bar still to fill faded into the background and the bar
+    // read as a short teal dash floating in grey rather than as progress
+    // through something. White against the grey says where the end is; the
+    // teal is the only colour on the screen and keeps all its weight.
     return Semantics(
       value: '${(progress * 100).round()}%',
       child: Container(
-        height: 4,
-        decoration: BoxDecoration(color: AppTheme.tealSoft, borderRadius: radius),
+        height: 6,
+        decoration: BoxDecoration(
+          color: AppTheme.paperRaised,
+          borderRadius: radius,
+          border: Border.all(color: AppTheme.rule),
+        ),
         alignment: Alignment.centerLeft,
+        clipBehavior: Clip.antiAlias,
         child: FractionallySizedBox(
           widthFactor: progress.clamp(0.0, 1.0),
           heightFactor: 1,

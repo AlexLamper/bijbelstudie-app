@@ -508,6 +508,14 @@ class _CommentaryPaneState extends ConsumerState<CommentaryPane> {
 ///
 /// Two tap targets share the line: the source on the left, the "Vers N" chip
 /// on the right.
+/// Which commentary is being read, and where in it.
+///
+/// Two controls of one shape. They used to be a text row with a "WISSEL"
+/// overline on the left and a bare chevron chip on the right, split by a
+/// vertical divider - on Verdieping, under a pane switch drawn differently
+/// again, that read as a row of mismatched buttons rather than as "this is
+/// what you are reading, and here is where you are". Both are now the same
+/// labelled field: what it sets, and what it is set to.
 class _SourceBar extends StatelessWidget {
   const _SourceBar({
     required this.sources,
@@ -536,111 +544,37 @@ class _SourceBar extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        ConstrainedBox(
-          constraints: const BoxConstraints(minHeight: 44),
-          child: IntrinsicHeight(
-            child: Row(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                Expanded(
-                  child: current == null
-                      ? const SizedBox.shrink()
-                      : Semantics(
-                          button: sources.length > 1,
-                          label: sources.length > 1
-                              ? 'Commentaar: ${current.name}. Kies een andere bron'
-                              : 'Commentaar: ${current.name}',
-                          // Excluding the row's own semantics drops the
-                          // InkWell's tap action too, so it is restated here.
-                          onTap: sources.length < 2
-                              ? null
-                              : () => _openSheet(context, current.id),
-                          excludeSemantics: true,
-                          child: InkWell(
-                            // One source is not a choice; the line then only
-                            // says whose commentary this is.
-                            onTap: sources.length < 2
-                                ? null
-                                : () => _openSheet(context, current.id),
-                            child: Padding(
-                              padding: const EdgeInsets.fromLTRB(16, 9, 8, 8),
-                              child: Row(
-                                children: [
-                                  Container(
-                                    width: 22,
-                                    height: 22,
-                                    alignment: Alignment.center,
-                                    decoration: BoxDecoration(
-                                      color: AppTheme.tealWash,
-                                      borderRadius: BorderRadius.circular(
-                                        AppTheme.radiusXs,
-                                      ),
-                                    ),
-                                    child: Icon(
-                                      Icons.menu_book_outlined,
-                                      size: 13,
-                                      color: AppTheme.teal,
-                                    ),
-                                  ),
-                                  const SizedBox(width: 8),
-                                  Flexible(
-                                    child: Text(
-                                      current.name,
-                                      maxLines: 1,
-                                      overflow: TextOverflow.ellipsis,
-                                      style: AppTheme.pillLabel,
-                                    ),
-                                  ),
-                                  if (sources.length > 1) ...[
-                                    const SizedBox(width: 8),
-                                    Text(
-                                      'WISSEL',
-                                      style: AppTheme.overline.copyWith(
-                                        fontSize: 10,
-                                      ),
-                                    ),
-                                    const SizedBox(width: 2),
-                                    Icon(
-                                      Icons.keyboard_arrow_down,
-                                      size: 14,
-                                      color: AppTheme.inkFaint,
-                                    ),
-                                  ],
-                                ],
-                              ),
-                            ),
-                          ),
-                        ),
-                ),
-                if (entry != null) ...[
-                  VerticalDivider(width: 1, thickness: 1, color: AppTheme.rule),
-                  Semantics(
-                    button: true,
-                    label: '${_entryLabel(entry)}. Ga naar een ander vers',
-                    onTap: onVerseChipTap,
-                    excludeSemantics: true,
-                    child: InkWell(
-                      onTap: onVerseChipTap,
-                      child: Padding(
-                        padding: const EdgeInsets.fromLTRB(12, 9, 16, 8),
-                        child: Row(
-                          mainAxisSize: MainAxisSize.min,
-                          children: [
-                            Text(_entryLabel(entry), style: AppTheme.pillLabel),
-                            const SizedBox(width: 2),
-                            Icon(
-                              Icons.keyboard_arrow_down,
-                              size: 14,
-                              color: AppTheme.inkFaint,
-                            ),
-                          ],
-                        ),
-                      ),
-                    ),
+        Padding(
+          padding: const EdgeInsets.fromLTRB(16, 8, 16, 10),
+          child: Row(
+            children: [
+              if (current != null)
+                Flexible(
+                  child: _PickerField(
+                    icon: Icons.menu_book_outlined,
+                    label: 'Commentaar',
+                    value: current.name,
+                    // One source is not a choice; the field then only says
+                    // whose commentary this is.
+                    onTap: sources.length < 2
+                        ? null
+                        : () => _openSheet(context, current.id),
+                    semanticsLabel: sources.length > 1
+                        ? 'Commentaar: ${current.name}. Kies een andere bron'
+                        : 'Commentaar: ${current.name}',
                   ),
-                ],
-              ],
-            ),
+                ),
+              if (current != null && entry != null) const SizedBox(width: 10),
+              if (entry != null)
+                _PickerField(
+                  icon: Icons.notes_outlined,
+                  label: 'Je leest',
+                  value: _entryLabel(entry),
+                  onTap: onVerseChipTap,
+                  semanticsLabel:
+                      '${_entryLabel(entry)}. Ga naar een ander vers',
+                ),
+            ],
           ),
         ),
         const RuleLine(),
@@ -664,6 +598,92 @@ class _SourceBar extends StatelessWidget {
           _SourceSheet(sources: sources, selectedId: currentId),
     );
     if (picked != null && picked != currentId) onSelected(picked);
+  }
+}
+
+/// A labelled value that opens a picker: the small caps say what the control
+/// is for, the line under it what it is set to, and the chevron that there is
+/// more than one answer.
+class _PickerField extends StatelessWidget {
+  const _PickerField({
+    required this.icon,
+    required this.label,
+    required this.value,
+    required this.semanticsLabel,
+    this.onTap,
+  });
+
+  final IconData icon;
+  final String label;
+  final String value;
+  final String semanticsLabel;
+
+  /// Null when there is nothing to choose between; the field then reads as a
+  /// label rather than as a control, and does not take a tap.
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    return Semantics(
+      button: onTap != null,
+      label: semanticsLabel,
+      onTap: onTap,
+      excludeSemantics: true,
+      child: Material(
+        color: AppTheme.paperRaised,
+        borderRadius: BorderRadius.circular(AppTheme.radiusMd),
+        child: InkWell(
+          onTap: onTap,
+          borderRadius: BorderRadius.circular(AppTheme.radiusMd),
+          child: Container(
+            height: 40,
+            padding: const EdgeInsets.symmetric(horizontal: 11),
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(AppTheme.radiusMd),
+              border: Border.all(color: AppTheme.rule),
+            ),
+            child: Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Icon(icon, size: 15, color: AppTheme.teal),
+                const SizedBox(width: 8),
+                Flexible(
+                  child: Column(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        label.toUpperCase(),
+                        style: AppTheme.overline.copyWith(
+                          fontSize: 8.5,
+                          height: 1.1,
+                        ),
+                      ),
+                      Text(
+                        value,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: AppTheme.caption.copyWith(
+                          fontSize: 13,
+                          height: 1.2,
+                          fontWeight: FontWeight.w600,
+                          color: AppTheme.ink,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+                if (onTap != null) ...[
+                  const SizedBox(width: 6),
+                  Icon(Icons.expand_more, size: 16, color: AppTheme.inkMuted),
+                ],
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
   }
 }
 

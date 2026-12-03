@@ -20,12 +20,14 @@ class PageHeader extends StatelessWidget {
     this.below,
     this.hairline = true,
     this.topInset = 0,
+    this.topPadding = defaultTopPadding,
     this.bottomPadding = 14,
     this.titleMaxLines = 1,
   });
 
-  /// Top padding every screen uses, below any [topInset].
-  static const double topPadding = 16;
+  /// Top padding every screen uses, below any [topInset], unless it asks for
+  /// its own [topPadding].
+  static const double defaultTopPadding = 16;
 
   /// Left and right inset, shared by the title, the subtitle and [below].
   static const double horizontalInset = 20;
@@ -56,6 +58,9 @@ class PageHeader extends StatelessWidget {
 
   /// Extra top space, for a header that paints under the status bar.
   final double topInset;
+
+  /// Space above the title, below any [topInset].
+  final double topPadding;
 
   /// Space under the last line when there is no [below]; a [below] owns it.
   final double bottomPadding;
@@ -91,6 +96,15 @@ class PageHeader extends StatelessWidget {
       ],
     ];
 
+    // With a subtitle under it, the actions belong beside the whole text
+    // block rather than on the title line alone. A 44 tall button centred on a
+    // 26 tall line hangs above it, which is what made the Start tab's
+    // vriendenkring button and streak pill read as sitting higher than the
+    // greeting they stand next to. Title + 2 + subtitle is 44 too, so centred
+    // on the block their top and bottom edges land on the greeting's top and
+    // the date's bottom.
+    final alongsideBlock = trailing != null && subtitle != null && meta == null;
+
     final Widget row;
     if (meta != null) {
       // Baseline alignment, not box-bottom: the sizes differ and the eye sees
@@ -110,7 +124,33 @@ class PageHeader extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.center,
         children: [
           Expanded(child: Row(children: titleChildren)),
-          if (trailing != null) ...[const SizedBox(width: 12), trailing!],
+          if (trailing != null && !alongsideBlock) ...[
+            const SizedBox(width: 12),
+            trailing!,
+          ],
+        ],
+      );
+    }
+
+    Widget textBlock = Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        row,
+        if (subtitle != null) ...[
+          const SizedBox(height: 2),
+          Text(subtitle!, style: metaStyle),
+        ],
+      ],
+    );
+
+    if (alongsideBlock) {
+      textBlock = Row(
+        crossAxisAlignment: CrossAxisAlignment.center,
+        children: [
+          Expanded(child: textBlock),
+          const SizedBox(width: 12),
+          trailing!,
         ],
       );
     }
@@ -132,16 +172,7 @@ class PageHeader extends StatelessWidget {
               horizontalInset,
               below == null ? bottomPadding : 0,
             ),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                row,
-                if (subtitle != null) ...[
-                  const SizedBox(height: 2),
-                  Text(subtitle!, style: metaStyle),
-                ],
-              ],
-            ),
+            child: textBlock,
           ),
           if (below != null) below!,
         ],
