@@ -89,7 +89,9 @@ class FriendPostCard extends StatelessWidget {
           ),
           Padding(
             padding: const EdgeInsets.only(left: 46, right: 6, top: 6),
-            child: Column(
+            child: post.kind == FriendPostKind.milestone
+                ? _MilestoneBlock(post: post)
+                : Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 if (post.reference != null && post.reference!.isNotEmpty) ...[
@@ -147,6 +149,87 @@ class FriendPostCard extends StatelessWidget {
     FriendPostKind.note => 'Notitie',
     FriendPostKind.other => 'Deelde iets',
   };
+}
+
+/// A badge, reeks or finished study: a teal-tinted plate with an icon tile,
+/// the same block the website's `FriendPostCard` draws.
+class _MilestoneBlock extends StatelessWidget {
+  const _MilestoneBlock({required this.post});
+
+  final FriendPost post;
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    final scheme = Theme.of(context).colorScheme;
+    final source = post.sourceId ?? '';
+    final reference = post.reference ?? '';
+    final body = post.body.isEmpty ? 'Een mijlpaal' : post.body;
+    final (IconData icon, String eyebrow, String title) = switch (source) {
+      _ when source.startsWith('badge:') && reference.isNotEmpty => (
+        Icons.workspace_premium_outlined,
+        'NIEUWE BADGE',
+        reference,
+      ),
+      _ when source.startsWith('streak:') => (
+        Icons.local_fire_department_outlined,
+        'REEKS',
+        body,
+      ),
+      _ when source.startsWith('study:') => (
+        Icons.menu_book_outlined,
+        'STUDIE AFGEROND',
+        reference.isEmpty ? body : reference,
+      ),
+      _ => (Icons.emoji_events_outlined, 'MIJLPAAL', body),
+    };
+
+    return Container(
+      width: double.infinity,
+      padding: const EdgeInsets.all(12),
+      decoration: BoxDecoration(
+        color: AppTheme.tealTint,
+        borderRadius: BorderRadius.circular(AppTheme.radiusMd),
+        border: Border.all(color: AppTheme.teal.withValues(alpha: 0.2)),
+      ),
+      child: Row(
+        children: [
+          Container(
+            width: 40,
+            height: 40,
+            decoration: BoxDecoration(
+              color: AppTheme.tealFill,
+              borderRadius: BorderRadius.circular(AppTheme.radiusSm),
+            ),
+            child: Icon(icon, size: 20, color: Colors.white),
+          ),
+          const SizedBox(width: 12),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  eyebrow,
+                  style: AppTheme.metaLabel.copyWith(
+                    color: AppTheme.isDark ? AppTheme.teal : AppTheme.tealStrong,
+                  ),
+                ),
+                const SizedBox(height: 2),
+                Text(
+                  title,
+                  style: AppTheme.bodyStrong.copyWith(
+                    fontSize: 14,
+                    height: 1.3,
+                    color: scheme.onSurface,
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
 }
 
 /// A friend's picture, or the first letter of their name on the brand tint -

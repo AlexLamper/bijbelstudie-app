@@ -52,6 +52,7 @@ class FriendPost {
     this.authorId = '',
     this.authorImage,
     this.reference,
+    this.sourceId,
     this.body = '',
     this.likeCount = 0,
     this.likedByMe = false,
@@ -67,6 +68,10 @@ class FriendPost {
 
   /// "Johannes 3:16" for a verse, null otherwise.
   final String? reference;
+
+  /// What a milestone was written for: `badge:<id>`, `streak:<days>` or
+  /// `study:<id>` (the website's `lib/friends/milestones.ts`). Picks the icon.
+  final String? sourceId;
 
   /// The verse text, the milestone line, or the shared note.
   final String body;
@@ -84,6 +89,7 @@ class FriendPost {
       kind: kind,
       createdAt: createdAt,
       reference: reference,
+      sourceId: sourceId,
       body: body,
       likeCount: likeCount ?? this.likeCount,
       likedByMe: likedByMe ?? this.likedByMe,
@@ -103,6 +109,7 @@ class FriendPost {
           ? (DateTime.tryParse(created)?.toLocal() ?? DateTime.now())
           : DateTime.now(),
       reference: (json['reference'] as String?)?.trim(),
+      sourceId: json['sourceId'] as String?,
       body: (json['body'] as String?)?.trim() ?? '',
       likeCount: (json['likeCount'] as num?)?.toInt() ?? 0,
       likedByMe: json['likedByMe'] == true,
