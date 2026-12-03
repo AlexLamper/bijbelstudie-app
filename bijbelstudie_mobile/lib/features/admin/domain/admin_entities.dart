@@ -756,3 +756,112 @@ class AdminCohortStats {
         recentRevenuePerSignupD60Eur: _double(json['recentRevenuePerSignupD60Eur']),
       );
 }
+
+/// Where a payment came in.
+enum PaymentSource { stripe, appStore, playStore, store }
+
+/// What happened to a payment. Everything but [paid] is money that did not
+/// (yet) arrive, and the list says so beside the amount.
+enum PaymentStatus { paid, refunded, failed, pending }
+
+/// One row of the payment log - `GET /api/v1/admin/payments`, the same list
+/// the website's `/beheer/betalingen` shows.
+///
+/// Website payments are read live from Stripe, including the failed and the
+/// refunded ones. App Store and Play payments are the ones RevenueCat's
+/// webhook has reported since that log was added, so the list reaches no
+/// further back than that for them.
+class AdminPayment {
+  const AdminPayment({
+    required this.id,
+    required this.paidAt,
+    required this.amountCents,
+    required this.currency,
+    required this.status,
+    required this.source,
+    required this.description,
+    required this.name,
+    required this.email,
+    required this.sandbox,
+  });
+
+  final String id;
+  final DateTime paidAt;
+
+  /// Minor units of [currency]. Null when the store reported no amount.
+  final int? amountCents;
+  final String currency;
+  final PaymentStatus status;
+  final PaymentSource source;
+
+  /// Dutch, one line: what this payment was for.
+  final String description;
+  final String name;
+  final String email;
+
+  /// A sandbox purchase (TestFlight, Play-test): no money changed hands.
+  final bool sandbox;
+
+  /// True only for money that actually arrived.
+  bool get counts => status == PaymentStatus.paid && !sandbox;
+
+  factory AdminPayment.fromJson(Map<String, dynamic> json) {
+    return AdminPayment(
+      id: json['id'] as String? ?? '',
+      paidAt:
+          DateTime.tryParse(json['paidAt'] as String? ?? '')?.toLocal() ??
+          DateTime.fromMillisecondsSinceEpoch(0),
+      amountCents: _int(json['amountCents']),
+      currency: (json['currency'] as String? ?? 'EUR').toUpperCase(),
+      status: switch (json['status']) {
+        'refunded' => PaymentStatus.refunded,
+        'failed' => PaymentStatus.failed,
+        'pending' => PaymentStatus.pending,
+        _ => PaymentStatus.paid,
+      },
+      source: switch (json['source']) {
+        'stripe' => PaymentSource.stripe,
+        'app_store' => PaymentSource.appStore,
+        'play_store' => PaymentSource.playStore,
+        _ => PaymentSource.store,
+      },
+      description: json['description'] as String? ?? 'Betaling',
+      name: json['name'] as String? ?? '',
+      email: json['email'] as String? ?? '',
+      sandbox: json['sandbox'] == true,
+    );
+  }
+}
+
+/// The payment log and what, if anything, could not be read for it.
+class AdminPaymentLog {
+  const AdminPaymentLog({
+    required this.payments,
+    this.degraded = const [],
+    this.storePaymentsSince,
+  });
+
+  final List<AdminPayment> payments;
+
+  /// Dutch names of the sources that failed. Empty when healthy.
+  final List<String> degraded;
+
+  /// The oldest store payment held, so the screen can say from when the app
+  /// half of the log is complete.
+  final DateTime? storePaymentsSince;
+
+  factory AdminPaymentLog.fromJson(Map<String, dynamic> json) {
+    return AdminPaymentLog(
+      payments: ((json['payments'] as List<dynamic>?) ?? const [])
+          .whereType<Map<String, dynamic>>()
+          .map(AdminPayment.fromJson)
+          .toList(growable: false),
+      degraded: ((json['degraded'] as List<dynamic>?) ?? const [])
+          .map((e) => e.toString())
+          .toList(growable: false),
+      storePaymentsSince: DateTime.tryParse(
+        json['storePaymentsSince'] as String? ?? '',
+      )?.toLocal(),
+    );
+  }
+}

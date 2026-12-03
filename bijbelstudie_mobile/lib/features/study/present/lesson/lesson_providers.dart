@@ -47,6 +47,58 @@ final lessonQuizProvider = FutureProvider.autoDispose
           .getQuiz(lesson.studyId, lesson.day);
     });
 
+/// Which translation the open lesson is being read in, and which one its
+/// enrollment is set to.
+///
+/// The settings sheet is a route of its own: its builder runs once, with the
+/// values the lesson had at the moment it opened. Keeping its own copies of
+/// them is what made switching translations feel broken - changing the
+/// study-wide pick left the per-lesson chips lit on the one before it, so the
+/// sheet looked like it had snapped back, and reopening it after the write
+/// showed the old translation again whenever the enrollment list was still
+/// being refetched. Every surface that shows or sets a translation mid-lesson
+/// reads this instead, so there is one answer to "what am I reading".
+///
+/// [view] is the lesson-scoped translation (the server's `viewTranslation`);
+/// [study] is the enrollment's own. Setting the study-wide one moves the view
+/// with it, exactly as the lesson shell does - a reader who has just corrected
+/// their translation expects to see that passage, not the old one.
+class OpenLessonTranslations extends Notifier<LessonTranslationChoice> {
+  @override
+  LessonTranslationChoice build() => const LessonTranslationChoice();
+
+  void seed({required String view, String? study}) =>
+      state = LessonTranslationChoice(view: view, study: study);
+
+  void setView(String id) =>
+      state = LessonTranslationChoice(view: id, study: state.study);
+
+  void setStudy(String id) =>
+      state = LessonTranslationChoice(view: id, study: id);
+}
+
+/// The pair [OpenLessonTranslations] holds. Null before a lesson has seeded it.
+class LessonTranslationChoice {
+  const LessonTranslationChoice({this.view, this.study});
+
+  final String? view;
+  final String? study;
+
+  @override
+  bool operator ==(Object other) =>
+      other is LessonTranslationChoice &&
+      other.view == view &&
+      other.study == study;
+
+  @override
+  int get hashCode => Object.hash(view, study);
+}
+
+final openLessonTranslationsProvider =
+    NotifierProvider<OpenLessonTranslations, LessonTranslationChoice>(
+      OpenLessonTranslations.new,
+    );
+
 /// Where the reader is inside the lesson, and what they have written so far.
 ///
 /// Held here rather than in the screen's State so the step body, the step rail

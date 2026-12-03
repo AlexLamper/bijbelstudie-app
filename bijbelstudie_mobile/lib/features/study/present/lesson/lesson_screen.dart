@@ -106,6 +106,16 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
     _cursor = cursor;
     _commentaryId = lesson.commentaryId;
 
+    // The translation every surface of this lesson reads from. Seeded in a
+    // microtask because [_seed] runs from build and a provider must not be
+    // written during one.
+    Future.microtask(() {
+      if (!mounted) return;
+      ref
+          .read(openLessonTranslationsProvider.notifier)
+          .seed(view: cursor.viewTranslation, study: _studyTranslation);
+    });
+
     // The website writes the cursor on open, not on first move, so "waar was
     // ik" is right even for a reader who opens a lesson and puts the phone
     // down. Fire and forget: a failed cursor write must not block the lesson.
@@ -167,6 +177,32 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
             onError: (_, _) {},
           ),
     );
+  }
+
+  /// What the study itself is set to read, as far as this screen knows: the
+  /// enrollment's translation, or - signed-out, or while the enrollment list
+  /// is being refetched after a write - the reader's last one.
+  String get _studyTranslation =>
+      ref.read(studyEnrollmentProvider(widget.studyId))?.translation ??
+      ref.read(readingSettingsProvider).lastVersionId;
+
+  /// The one way the translation changes mid-lesson, from the chips on Lezen
+  /// and from either picker in the settings sheet.
+  ///
+  /// [alsoStudy] carries the change into the enrollment as well; without it
+  /// the pick is this lesson's alone, which is the point of the two sections
+  /// in the sheet.
+  void _setTranslation(String id, {bool alsoStudy = false}) {
+    if (_cursor == null) return;
+    setState(() => _cursor = _cursor!.copyWith(viewTranslation: id));
+    final choices = ref.read(openLessonTranslationsProvider.notifier);
+    if (alsoStudy) {
+      choices.setStudy(id);
+      unawaited(_updateStudyTranslation(id));
+    } else {
+      choices.setView(id);
+    }
+    _bestEffort(viewTranslation: id);
   }
 
   void _goToStep(StudyStep step) {
@@ -560,12 +596,9 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
         return LessonWordStep(
           lesson: lesson,
           translation: cursor.viewTranslation,
-          onTranslationChanged: (id) {
-            setState(() => _cursor = cursor.copyWith(viewTranslation: id));
-            // A view preference for this lesson only - the enrollment's own
-            // translation is deliberately left alone.
-            _bestEffort(viewTranslation: id);
-          },
+          // A view preference for this lesson only - the enrollment's own
+          // translation is deliberately left alone.
+          onTranslationChanged: _setTranslation,
         );
       case StudyStep.depth:
         return LessonDepthStep(
@@ -612,28 +645,19 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
   /// and they are invisible from every other step. Both surfaces write the
   /// same lesson-scoped `viewTranslation`, so they cannot disagree.
   Future<void> _openSettings(LessonPayload lesson) {
-    final cursor = _cursor!;
-    final enrollment = ref.read(studyEnrollmentProvider(widget.studyId));
-    final studyTranslation =
-        enrollment?.translation ??
-        ref.read(readingSettingsProvider).lastVersionId;
+    // Refreshed from the enrollment on every open, so the sheet shows what the
+    // study is set to now rather than what it was when the lesson opened.
+    ref
+        .read(openLessonTranslationsProvider.notifier)
+        .seed(view: _cursor!.viewTranslation, study: _studyTranslation);
     return showLessonSettingsSheet(
       context,
       lesson: lesson,
-      translation: cursor.viewTranslation,
-      onTranslationChanged: (id) {
-        setState(() => _cursor = _cursor!.copyWith(viewTranslation: id));
-        _bestEffort(viewTranslation: id);
-      },
-      studyTranslation: studyTranslation,
-      onStudyTranslationChanged: (id) {
-        // Reflects immediately in the passage already on screen, exactly like
-        // the lesson-scoped chips - a reader who just fixed their translation
-        // should not have to leave and reopen the lesson to see it.
-        setState(() => _cursor = _cursor!.copyWith(viewTranslation: id));
-        _bestEffort(viewTranslation: id);
-        unawaited(_updateStudyTranslation(id));
-      },
+      onTranslationChanged: (id) => _setTranslation(id),
+      // Reflects immediately in the passage already on screen, exactly like
+      // the lesson-scoped chips - a reader who just fixed their translation
+      // should not have to leave and reopen the lesson to see it.
+      onStudyTranslationChanged: (id) => _setTranslation(id, alsoStudy: true),
     );
   }
 
@@ -648,7 +672,17 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
   /// not just this study's.
   Future<void> _updateStudyTranslation(String translationId) async {
     final enrollment = ref.read(studyEnrollmentProvider(widget.studyId));
-    if (enrollment == null || enrollment.translation == translationId) return;
+    // No enrollment in hand - signed out, or the list is being refetched after
+    // the write just before this one. The study-wide call needs the
+    // enrollment's other settings to carry them forward, so it is skipped;
+    // the reader's own last translation is still worth recording.
+    if (enrollment == null) {
+      await ref
+          .read(readingSettingsProvider.notifier)
+          .setLastVersion(translationId);
+      return;
+    }
+    if (enrollment.translation == translationId) return;
 
     try {
       await ref

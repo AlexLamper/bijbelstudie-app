@@ -32,7 +32,6 @@ import '../../features/bronnen/present/work_screen.dart';
 import '../../features/commentary/present/commentary_screen.dart';
 import '../../features/dashboard/present/dashboard_screen.dart';
 import '../../features/music/present/music_overlay.dart';
-import '../../features/progress_tree/present/progress_tree_tab_icon.dart';
 import '../../features/progress_tree/present/studio/progress_tree_studio_screen.dart';
 import '../../features/notes/present/notes_screen.dart';
 import '../../features/premium/present/premium_screen.dart';
@@ -44,6 +43,7 @@ import '../../features/profile/present/badges_screen.dart';
 import '../../features/profile/present/favorite_verses_screen.dart';
 import '../../features/profile/present/bible_progress_screen.dart';
 import '../../features/profile/present/profile_screen.dart';
+import '../../features/profile/present/profile_tab_icon.dart';
 import '../../features/search/present/search_screen.dart';
 import '../../features/settings/present/settings_screen.dart';
 import '../../features/studies/present/studies_screen.dart';
@@ -250,10 +250,12 @@ class _NavItem extends StatelessWidget {
               // highlighted mostly empty space and the neighbouring tabs' margins.
               TourAnchor(
                 id: item.tourAnchorId,
-                // The Profiel tab wears the reader's own tree - the same face as
-                // the dashboard header and the website's navbar.
+                // The Profiel tab wears the reader's own photo: the last tab
+                // in a row reads as "me", and "me" is a face. The tree is the
+                // account's object, not the account, and keeps its place on
+                // Profiel itself.
                 child: item.route == '/profile'
-                    ? ProgressTreeTabIcon(active: active)
+                    ? ProfileTabIcon(active: active)
                     : item.lucide != null
                     ? LucideIcon(
                         item.lucide!,

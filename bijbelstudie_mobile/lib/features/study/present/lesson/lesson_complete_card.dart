@@ -16,6 +16,9 @@ import '../../../progress_tree/present/progress_tree_providers.dart';
 import '../../../progress_tree/present/tree_analytics.dart';
 import '../../../progress_tree/present/tree_view.dart';
 import '../../../profile/domain/profile_stats.dart' show BadgeCatalog;
+import '../../../studies/data/study_models.dart';
+import '../../../studies/present/studies_providers.dart';
+import '../../../studies/present/study_banner.dart';
 import '../../domain/chapter_study_models.dart';
 import '../../domain/lesson_models.dart';
 
@@ -110,7 +113,27 @@ class LessonCompleteCard extends ConsumerWidget {
     final nextRoute = next == null ? null : '/studie/${lesson.studyId}/$next';
 
     final tree = ref.watch(treeStateProvider).value;
-    final hasTree = tree != null && !tree.disabled && tree.seed.isNotEmpty;
+
+    // A finished study leads with its own cover, not with the tree. The tree
+    // is what the reader's whole account looks like and it is the same picture
+    // after every lesson; the cover is the thing they just finished, and it is
+    // what they would point at. The level and XP it used to carry are still
+    // on the screen, in the figures row and in the line under the headline.
+    // The tree stays for every other ending, and for a study whose entry is
+    // not in the catalogue yet (a generated book study opened from a deep
+    // link), because a hero with nothing to show is worse than the tree.
+    final finishedStudy = studyDone && this.chapter == null
+        ? ref
+              .watch(curatedStudiesProvider)
+              .value
+              ?.where((study) => study.id == lesson.studyId)
+              .firstOrNull
+        : null;
+    final hasTree =
+        finishedStudy == null &&
+        tree != null &&
+        !tree.disabled &&
+        tree.seed.isNotEmpty;
     final still =
         tree?.reducedMotion == true ||
         MediaQuery.maybeDisableAnimationsOf(context) == true;
@@ -140,7 +163,10 @@ class LessonCompleteCard extends ConsumerWidget {
         : repeat
         ? 'Les ${lesson.day} van ${lesson.lessonsTotal} opnieuw gelezen'
         : 'Les ${lesson.day} van ${lesson.lessonsTotal} afgerond';
-    final accentText = studyDone ? AppTheme.flame : AppTheme.tealStrong;
+    // A finished study gets its own accent, but a green one. Orange is the
+    // flame's colour everywhere else in the app - a warning tier - and on the
+    // one screen that is purely a reward it read as an alert.
+    final accentText = studyDone ? AppTheme.positive : AppTheme.tealStrong;
 
     // Where the tree's level bar stands now, and where it stood before this
     // lesson's XP landed. Exact while the level held; after a level-up the new
@@ -367,7 +393,18 @@ class LessonCompleteCard extends ConsumerWidget {
           child: ListView(
             padding: EdgeInsets.zero,
             children: [
-              if (hasTree)
+              if (finishedStudy != null)
+                _Entrance(
+                  order: 0,
+                  animate: !still,
+                  scale: true,
+                  child: _StudyCoverHero(
+                    study: finishedStudy,
+                    onClose: onClose,
+                    onOpenAssistant: onOpenAssistant,
+                  ),
+                )
+              else if (hasTree)
                 _Entrance(
                   order: 0,
                   animate: !still,
@@ -384,7 +421,7 @@ class LessonCompleteCard extends ConsumerWidget {
                 ),
               for (var i = 0; i < sections.length; i++)
                 _Entrance(
-                  order: hasTree ? i + 1 : i,
+                  order: hasTree || finishedStudy != null ? i + 1 : i,
                   animate: !still,
                   child: sections[i],
                 ),
@@ -547,6 +584,105 @@ class _Figure extends StatelessWidget {
             ),
           ],
         ),
+      ),
+    );
+  }
+}
+
+/// The cover of the study that was just finished, in the tree's place.
+///
+/// Same shape and height as [_ProgressTreeHero] so the screen does not jump
+/// between the two endings: the banner full-bleed, a scrim under it so the
+/// title reads over any artwork, the study's name bottom-left, and the lesson's
+/// own close and assistant buttons floating on top. A tap opens the study.
+class _StudyCoverHero extends StatelessWidget {
+  const _StudyCoverHero({
+    required this.study,
+    required this.onClose,
+    required this.onOpenAssistant,
+  });
+
+  final CuratedStudy study;
+  final VoidCallback? onClose;
+  final VoidCallback? onOpenAssistant;
+
+  static const double _height = 300;
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+
+    return SizedBox(
+      height: _height,
+      child: Stack(
+        fit: StackFit.expand,
+        children: [
+          ColoredBox(color: AppTheme.tealSoft),
+          Semantics(
+            image: true,
+            label: 'Omslag van ${study.title}',
+            child: GestureDetector(
+              onTap: () => context.push('/studies/${study.id}'),
+              child: StudyBanner(study: study),
+            ),
+          ),
+          // The banner art is whatever the study ships; the scrim is what
+          // makes a white title safe on top of it.
+          const DecoratedBox(
+            decoration: BoxDecoration(
+              gradient: LinearGradient(
+                begin: Alignment.center,
+                end: Alignment.bottomCenter,
+                colors: [Color(0x00000000), Color(0xA6000000)],
+              ),
+            ),
+          ),
+          Positioned(
+            left: 16,
+            right: 16,
+            bottom: 16,
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                _Pill(text: 'Afgerond', background: AppTheme.positive),
+                const SizedBox(height: 8),
+                Text(
+                  study.title,
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                  style: AppTheme.screenTitle.copyWith(
+                    fontSize: 22,
+                    height: 1.2,
+                    color: Colors.white,
+                  ),
+                ),
+              ],
+            ),
+          ),
+          SafeArea(
+            bottom: false,
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(16, 10, 16, 0),
+              child: Row(
+                children: [
+                  if (onClose != null)
+                    _HeroButton(
+                      icon: Icons.close,
+                      label: 'Les sluiten',
+                      onTap: onClose!,
+                    ),
+                  const Spacer(),
+                  if (onOpenAssistant != null)
+                    _HeroButton(
+                      icon: Icons.smart_toy_outlined,
+                      label: 'AI-assistent',
+                      onTap: onOpenAssistant!,
+                    ),
+                ],
+              ),
+            ),
+          ),
+        ],
       ),
     );
   }

@@ -207,7 +207,7 @@ class _VerseText extends StatelessWidget {
   }
 }
 
-class _TranslationRow extends StatelessWidget {
+class _TranslationRow extends ConsumerWidget {
   const _TranslationRow({
     required this.translations,
     required this.selected,
@@ -219,7 +219,7 @@ class _TranslationRow extends StatelessWidget {
   final ValueChanged<String> onChanged;
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     if (translations.isEmpty) return const SizedBox.shrink();
 
     // Dutch first, as everywhere else in the app.
@@ -227,6 +227,24 @@ class _TranslationRow extends StatelessWidget {
       ...translations.where((t) => t.isDutch),
       ...translations.where((t) => !t.isDutch),
     ];
+
+    // The translation being read is always in the row. The study-wide picker
+    // in the settings sheet can land on one this lesson never listed, and a
+    // row where nothing is selected reads as a switch that did not take.
+    if (!ordered.any((t) => t.id == selected)) {
+      final named = ref
+          .watch(bibleVersionsProvider)
+          .value
+          ?.where((source) => source.id == selected)
+          .firstOrNull;
+      ordered.add(
+        LessonTranslation(
+          id: selected,
+          name: named?.name ?? selected,
+          language: named?.language ?? 'nl',
+        ),
+      );
+    }
 
     return SizedBox(
       height: 34,

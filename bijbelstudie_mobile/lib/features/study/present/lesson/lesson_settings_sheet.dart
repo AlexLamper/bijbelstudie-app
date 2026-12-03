@@ -7,6 +7,7 @@ import '../../../bible/present/bible_providers.dart';
 import '../../../bible/present/reader_settings_sheet.dart';
 import '../../../studies/present/study_settings_sheet.dart';
 import '../../domain/lesson_models.dart';
+import 'lesson_providers.dart';
 
 /// The settings a reader can change without leaving the lesson.
 ///
@@ -31,12 +32,15 @@ import '../../domain/lesson_models.dart';
 ///  * **Weergave** is global, exactly as it is everywhere else. The same
 ///    [ReaderTypographyControls] the reader bar shows, writing straight
 ///    through to [ReadingSettingsController].
+///
+/// Both pickers read [openLessonTranslationsProvider] rather than a copy taken
+/// when the sheet opened. A sheet is built once; copies went stale the moment
+/// the other picker wrote, which is what made a switch look like it had
+/// snapped back to the translation before it.
 Future<void> showLessonSettingsSheet(
   BuildContext context, {
   required LessonPayload lesson,
-  required String translation,
   required ValueChanged<String> onTranslationChanged,
-  required String studyTranslation,
   required ValueChanged<String> onStudyTranslationChanged,
 }) {
   return showModalBottomSheet<void>(
@@ -50,63 +54,57 @@ Future<void> showLessonSettingsSheet(
     ),
     builder: (_) => _LessonSettingsSheet(
       lesson: lesson,
-      translation: translation,
       onTranslationChanged: onTranslationChanged,
-      studyTranslation: studyTranslation,
       onStudyTranslationChanged: onStudyTranslationChanged,
     ),
   );
 }
 
-class _LessonSettingsSheet extends ConsumerStatefulWidget {
+class _LessonSettingsSheet extends ConsumerWidget {
   const _LessonSettingsSheet({
     required this.lesson,
-    required this.translation,
     required this.onTranslationChanged,
-    required this.studyTranslation,
     required this.onStudyTranslationChanged,
   });
 
   final LessonPayload lesson;
-  final String translation;
   final ValueChanged<String> onTranslationChanged;
-  final String studyTranslation;
   final ValueChanged<String> onStudyTranslationChanged;
 
   @override
-  ConsumerState<_LessonSettingsSheet> createState() =>
-      _LessonSettingsSheetState();
-}
+  Widget build(BuildContext context, WidgetRef ref) {
+    final choice = ref.watch(openLessonTranslationsProvider);
+    final selected = choice.view ?? lesson.translation;
+    final studySelected = choice.study ?? selected;
 
-class _LessonSettingsSheetState extends ConsumerState<_LessonSettingsSheet> {
-  /// Held locally so the chips answer the tap immediately. The lesson shell
-  /// owns the real value and rebuilds behind the sheet; without this the
-  /// selection would only move once that rebuild reached a sheet that is not
-  /// part of its subtree, which it never does.
-  late String _translation = widget.translation;
+    void select(String id) {
+      if (id == selected) return;
+      onTranslationChanged(id);
+    }
 
-  /// Same reasoning as [_translation], for the study-wide pick.
-  late String _studyTranslation = widget.studyTranslation;
+    void selectStudy(String id) {
+      if (id == studySelected && id == selected) return;
+      onStudyTranslationChanged(id);
+    }
 
-  void _select(String id) {
-    if (id == _translation) return;
-    setState(() => _translation = id);
-    widget.onTranslationChanged(id);
-  }
-
-  void _selectStudy(String id) {
-    if (id == _studyTranslation) return;
-    setState(() => _studyTranslation = id);
-    widget.onStudyTranslationChanged(id);
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    // Dutch first, as everywhere else in the app.
-    final translations = [
-      ...widget.lesson.translations.where((t) => t.isDutch),
-      ...widget.lesson.translations.where((t) => !t.isDutch),
+    // Dutch first, as everywhere else in the app. The one being read is always
+    // in the row, even when the lesson does not offer it - the study-wide
+    // picker can land on a translation this lesson never listed, and a row
+    // with nothing selected reads as "the switch did not take".
+    final offered = [
+      ...lesson.translations.where((t) => t.isDutch),
+      ...lesson.translations.where((t) => !t.isDutch),
     ];
+    final translations = offered.any((t) => t.id == selected)
+        ? offered
+        : [
+            ...offered,
+            LessonTranslation(
+              id: selected,
+              name: _nameFor(ref, selected),
+              language: 'nl',
+            ),
+          ];
 
     return SafeArea(
       top: false,
@@ -152,8 +150,8 @@ class _LessonSettingsSheetState extends ConsumerState<_LessonSettingsSheet> {
                         ),
                         data: (sources) => TranslationPicker(
                           sources: sources,
-                          selected: _studyTranslation,
-                          onChanged: _selectStudy,
+                          selected: studySelected,
+                          onChanged: selectStudy,
                         ),
                       );
                     },
@@ -177,8 +175,8 @@ class _LessonSettingsSheetState extends ConsumerState<_LessonSettingsSheet> {
                         for (final translation in translations)
                           ChoiceChip(
                             label: Text(translation.name),
-                            selected: translation.id == _translation,
-                            onSelected: (_) => _select(translation.id),
+                            selected: translation.id == selected,
+                            onSelected: (_) => select(translation.id),
                           ),
                       ],
                     ),
@@ -196,5 +194,14 @@ class _LessonSettingsSheetState extends ConsumerState<_LessonSettingsSheet> {
         ),
       ),
     );
+  }
+
+  /// The display name of a translation the lesson itself does not list, out of
+  /// the same catalogue the study-wide picker draws from. Falls back to the id
+  /// rather than to nothing: an unlabelled chip is still a selected chip.
+  static String _nameFor(WidgetRef ref, String id) {
+    final sources = ref.read(bibleVersionsProvider).value;
+    final match = sources?.where((source) => source.id == id).firstOrNull;
+    return match?.name ?? id;
   }
 }
