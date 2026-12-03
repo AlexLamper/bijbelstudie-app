@@ -30,3 +30,10 @@ final adminInsightsProvider = FutureProvider.autoDispose
 final adminUsersProvider = FutureProvider.autoDispose<List<AdminAccount>>((ref) {
   return ref.watch(adminRepositoryProvider).getUsers();
 });
+
+/// `GET /api/v1/admin/payments` - the payment log tab.
+final adminPaymentsProvider = FutureProvider.autoDispose<AdminPaymentLog>((
+  ref,
+) {
+  return ref.watch(adminRepositoryProvider).getPayments();
+});

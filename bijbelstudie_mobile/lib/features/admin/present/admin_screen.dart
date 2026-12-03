@@ -4,11 +4,12 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../core/ui/app_widgets.dart';
 import 'admin_insights_tab.dart';
 import 'admin_overview_tab.dart';
+import 'admin_payments_tab.dart';
 import 'admin_providers.dart';
 import 'admin_users_tab.dart';
 
-/// The beheer screen: the website's `/admin` overview, `/admin/insights` and
-/// `/admin/users` as three tabs.
+/// The beheer screen: the website's `/admin` overview, `/admin/insights`,
+/// `/admin/users` and the payment log as four tabs.
 ///
 /// [isAdminProvider] only decides whether this screen is *shown*. Every call it
 /// makes hits `/api/v1/admin/*`, which re-reads the account server-side and
@@ -33,20 +34,28 @@ class AdminScreen extends ConsumerWidget {
     }
 
     return DefaultTabController(
-      length: 3,
+      length: 4,
       child: Scaffold(
         appBar: AppBar(
           title: const Text('Beheer'),
           bottom: const TabBar(
+            isScrollable: true,
+            tabAlignment: TabAlignment.start,
             tabs: [
               Tab(text: 'Overzicht'),
+              Tab(text: 'Betalingen'),
               Tab(text: 'Inzichten'),
               Tab(text: 'Gebruikers'),
             ],
           ),
         ),
         body: const TabBarView(
-          children: [AdminOverviewTab(), AdminInsightsTab(), AdminUsersTab()],
+          children: [
+            AdminOverviewTab(),
+            AdminPaymentsTab(),
+            AdminInsightsTab(),
+            AdminUsersTab(),
+          ],
         ),
       ),
     );
