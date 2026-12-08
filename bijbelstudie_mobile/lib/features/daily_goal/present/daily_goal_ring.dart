@@ -3,11 +3,17 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 
 import '../../../core/theme/app_theme.dart';
-import '../../progress_tree/present/progress_tree_avatar.dart' show kGoldRing;
 
 /// Today's goal as a ring: a hairline track, a teal arc from twelve o'clock
-/// that fills clockwise, gold and a check once the goal is in. The website
-/// draws the same ring (`components/dailyGoal/GoalRing.tsx`).
+/// that fills clockwise, then [AppTheme.positive] and a check once the goal is
+/// in. The website draws the same ring (`components/dailyGoal/GoalRing.tsx`),
+/// in `--success-fill`, which is the same green.
+///
+/// The done colour is the app's success green, not the gold it used to be.
+/// Gold means Pro here - it is the colour of the Pro avatar ring
+/// (`kGoldRing`, `TreeRing.goud`) and of the Pro plate on the website - so a
+/// gold ring on Start read as something bought rather than something done.
+/// Finishing today's reading is not a tier.
 ///
 /// The arc animates to its new value, so the ring visibly moves when the
 /// reader comes back from reading.
@@ -45,11 +51,11 @@ class DailyGoalRing extends StatelessWidget {
             value: value,
             stroke: stroke,
             track: scheme.outline,
-            arc: done ? kGoldRing : AppTheme.teal,
+            arc: done ? AppTheme.positive : AppTheme.teal,
           ),
           child: Center(
             child: done
-                ? Icon(Icons.check_rounded, size: size * 0.5, color: kGoldRing)
+                ? Icon(Icons.check_rounded, size: size * 0.5, color: AppTheme.positive)
                 : child,
           ),
         ),
@@ -147,7 +153,7 @@ class _GoalBurstState extends State<GoalBurst> with SingleTickerProviderStateMix
         animation: _c,
         builder: (context, _) => CustomPaint(
           size: Size.square(widget.size),
-          painter: _BurstPainter(t: _c.value, colors: [kGoldRing, AppTheme.teal]),
+          painter: _BurstPainter(t: _c.value, colors: [AppTheme.positive, AppTheme.teal]),
         ),
       ),
     );
