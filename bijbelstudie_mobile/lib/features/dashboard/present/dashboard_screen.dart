@@ -20,12 +20,13 @@ import 'daily_verse_card.dart';
 import 'dashboard_providers.dart';
 import 'friends_section.dart';
 import 'home_main_card.dart';
+import 'library_card.dart';
 import 'resume_providers.dart';
 import 'widgets/home_header_actions.dart';
 import 'widgets/streak_ring.dart';
 
 /// `/dashboard`, folded into one column: header, one main card, the tekst van
-/// de dag, then "Bij je vrienden".
+/// de dag, then "Je Bijbel", de Bibliotheek en "Bij je vrienden".
 ///
 /// The verse card is the point of the screen and has to be fully in view
 /// without scrolling, so at most one card sits above it and that card is
@@ -195,8 +196,13 @@ class _DashboardBody extends ConsumerWidget {
               const SizedBox(height: 12),
               BibleProgressCard(readChapters: data.readChapters),
 
-              // Below the fold on purpose: the reader scrolls to their
-              // vriendenkring, never past the verse to reach it.
+              // The Bibliotheek, next to "Je Bijbel" because both are about
+              // what there is to read. Below the fold on purpose, like the
+              // vriendenkring under it: the reader scrolls to reach either,
+              // never past the verse.
+              const SizedBox(height: 12),
+              const LibraryCard(),
+
               const SizedBox(height: 28),
               const FriendsSection(),
             ],

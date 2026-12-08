@@ -55,8 +55,8 @@ import '../../features/study/present/study_screen.dart';
 /// Bottom tabs, mirroring the website's sidebar
 /// (`components/layout/app-sidebar.tsx`): Dashboard, Bijbelstudie, Studies,
 /// Notities, Profiel - the five that fit a phone bar. The Bibliotheek
-/// (`/bronnen`) has no tab of its own: it is entered from the Profiel menu,
-/// and it lights the Profiel tab while open.
+/// (`/bronnen`) has no tab of its own: it is entered from a card on Start
+/// (and from the Profiel menu), and it lights Start while open.
 /// Groepen is hidden for the MVP: no tab, no links, and `/groups`
 /// redirects to the dashboard so a stale deep link cannot strand anyone.
 class MainScaffold extends ConsumerWidget {
@@ -191,10 +191,11 @@ class MainScaffold extends ConsumerWidget {
     }
     // Sections without their own tab still highlight where they belong.
     if (location.startsWith('/read') || location.startsWith('/commentary')) return 1;
-    // The Bibliotheek has no tab of its own and is entered from the Profiel
-    // menu, so Profiel is what stays lit while the reader is in it. It used to
-    // light Start, which is not where it is entered from.
-    if (location.startsWith('/bronnen')) return 4;
+    // The Bibliotheek has no tab of its own. Its card sits on Start and the
+    // Profiel row is the second way in, so Start is what stays lit - it is far
+    // the busier of the two doors. (That is the `return 0` below; spelled out
+    // here because it is a decision, not a fall-through.)
+    if (location.startsWith('/bronnen')) return 0;
     if (location.startsWith('/search')) return 1;
     return 0;
   }
@@ -388,8 +389,9 @@ final routerProvider = Provider<GoRouter>((ref) {
             builder: (context, state) => const BibleProgressScreen(),
           ),
           // Bibliotheek: belijdenis, catechismus, formulieren en de kerkorde,
-          // read in the app. Entered from the Profiel menu. A work and its reader sit outside
-          // the shell (below) with a back arrow.
+          // read in the app. Entered from the card on Start, or the Profiel
+          // menu. A work and its reader sit outside the shell (below) with a
+          // back arrow.
           GoRoute(path: '/bronnen', builder: (context, state) => const BronnenScreen()),
           // Groepen is out for the MVP. The route stays as a redirect so any
           // persisted route or old deep link resolves instead of hitting the
