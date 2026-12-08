@@ -6,12 +6,13 @@
 /// one deliberate difference in shape, explained below.
 ///
 /// The corpus the app may show is `MOBILE_ALLOWED_COMMENTARIES` in the
-/// website's `lib/mobileLicensing.ts`, four sources:
+/// website's `lib/mobileLicensing.ts`, five sources:
 ///
-///   - Matthew Henry (d. 1714), Dachsel (d. 1893) and Calvijn - our own
-///     translation of the public-domain Calvin Translation Society edition -
-///     are public domain. There is no rights holder to ask and nothing here
-///     restricts them: they stay selectable and copyable exactly as before.
+///   - The kanttekeningen of the Statenvertaling (1637, text of the 1888
+///     printing), Matthew Henry (d. 1714), Dachsel (d. 1893) and Calvijn -
+///     our own translation of the public-domain Calvin Translation Society
+///     edition - are public domain. There is no rights holder to ask and
+///     nothing here restricts them: they stay selectable and copyable.
 ///   - KingComments (Ger de Koning), (c) Stichting Titus / Uitgeverij Daniel,
 ///     is not. It is licensed to us for free reading - the licence's own
 ///     condition is that it stays free for every reader - and for nothing
@@ -48,6 +49,7 @@ library;
 /// trimming, no aliases - as on the bible side. A near-miss spelling reads as
 /// unknown, and unknown is restricted.
 const Set<String> publicDomainCommentaryIds = {
+  'kanttekeningen',
   'matthew_henry_nl',
   'dachsel',
   'calvijn_nl',
@@ -65,10 +67,11 @@ bool isCommentaryCopyRestricted(String? commentaryId, {bool? serverRestricted}) 
   return !publicDomainCommentaryIds.contains(commentaryId);
 }
 
-/// Reader-facing names for the four commentaries, for the places that have an
+/// Reader-facing names for the commentaries, for the places that have an
 /// id but no `BibleSource` to read the name off - the notice below, and a note
 /// in the Notities list long after the chapter it was written in was closed.
 const Map<String, String> commentaryDisplayNames = {
+  'kanttekeningen': 'Kanttekeningen',
   'matthew_henry_nl': 'Matthew Henry',
   'dachsel': 'Dachsel',
   'calvijn_nl': 'Calvijn',
