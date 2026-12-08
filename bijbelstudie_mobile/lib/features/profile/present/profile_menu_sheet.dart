@@ -103,8 +103,8 @@ Future<void> showProfileMenuSheet(
                     onTap: () => go(() => context.push('/profile/favorieten')),
                   ),
                   _MenuRow(
-                    icon: Icons.menu_book_outlined,
-                    label: 'Bronnen',
+                    icon: Icons.local_library_outlined,
+                    label: 'Bibliotheek',
                     onTap: () => go(() => context.go('/bronnen')),
                   ),
                   _MenuRow(

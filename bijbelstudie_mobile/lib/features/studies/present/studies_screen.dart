@@ -141,6 +141,7 @@ class _StudiesScreenState extends ConsumerState<StudiesScreen> {
     return [
       const SliverToBoxAdapter(child: _FilterRow()),
       const SliverToBoxAdapter(child: _ChapterPickerEntry()),
+      const SliverToBoxAdapter(child: _LibraryEntry()),
       if (featured.isNotEmpty)
         SliverToBoxAdapter(child: _NewThisMonth(studies: featured)),
       SliverToBoxAdapter(
@@ -639,6 +640,54 @@ class _StudyRow extends ConsumerWidget {
 
 /// One chapter, without starting a whole study: opens the book and chapter
 /// picker, which goes straight into the single-chapter study.
+/// The way into the Bibliotheek (`/bronnen`): the belijdenissen, the
+/// catechismus, the formulieren, the gebeden and the kerkorde.
+///
+/// It used to be one row in the Profiel sheet, two taps deep behind an icon
+/// nobody opens looking for something to read, and the tab bar has room for
+/// five tabs and no more. This tab is where it belongs: Studies is already the
+/// catalogue of material to work through, and a catechismus read Sunday by
+/// Sunday is exactly that. Start was not an option - that tab is deliberately
+/// one compact card above the verse, and the recommendations and the book map
+/// were moved off it for the same reason.
+///
+/// Modelled on [_ChapterPickerEntry] down to the padding, so the two read as
+/// one pair of ways in rather than two designs. It names no count: the works
+/// live behind `bronnenIndexProvider`, and this page costs no request today.
+class _LibraryEntry extends StatelessWidget {
+  const _LibraryEntry();
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(16, 12, 16, 0),
+      child: AppCard(
+        padding: const EdgeInsets.fromLTRB(16, 14, 12, 14),
+        onTap: () => context.go('/bronnen'),
+        child: Row(
+          children: [
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text('Bibliotheek', style: AppTheme.bodyStrong),
+                  const SizedBox(height: 2),
+                  Text(
+                    'Belijdenis, catechismus, formulieren en de kerkorde.',
+                    style: AppTheme.caption,
+                  ),
+                ],
+              ),
+            ),
+            Icon(Icons.chevron_right, size: 20, color: AppTheme.inkFaint),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
 class _ChapterPickerEntry extends StatelessWidget {
   const _ChapterPickerEntry();
 

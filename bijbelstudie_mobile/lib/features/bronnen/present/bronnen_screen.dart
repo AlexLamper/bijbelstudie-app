@@ -52,8 +52,8 @@ class BronnenScreen extends ConsumerWidget {
                   const Padding(
                     padding: EdgeInsets.fromLTRB(20, 2, 20, 14),
                     child: GradientHeader(
-                      title: 'Bronnen',
-                      subtitle: 'Belijdenis, catechismus en formulieren',
+                      title: 'Bibliotheek',
+                      subtitle: 'Belijdenis, catechismus, formulieren en kerkorde',
                     ),
                   ),
                 ],
@@ -64,7 +64,7 @@ class BronnenScreen extends ConsumerWidget {
                 loading: () => const SkeletonList(rows: 6),
                 error: (error, _) => AppEmptyState(
                   icon: Icons.wifi_off_outlined,
-                  title: 'Bronnen niet geladen',
+                  title: 'Bibliotheek niet geladen',
                   description: '$error'.replaceFirst('Exception: ', ''),
                   action: SiteButton(
                     label: 'Opnieuw proberen',
@@ -77,7 +77,7 @@ class BronnenScreen extends ConsumerWidget {
                   if (groups.isEmpty) {
                     return const AppEmptyState(
                       icon: Icons.menu_book_outlined,
-                      title: 'Nog geen bronnen',
+                      title: 'Nog niets in de bibliotheek',
                       description: 'Er zijn nog geen teksten beschikbaar.',
                     );
                   }

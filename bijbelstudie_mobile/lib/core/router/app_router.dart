@@ -54,8 +54,10 @@ import '../../features/study/present/study_screen.dart';
 
 /// Bottom tabs, mirroring the website's sidebar
 /// (`components/layout/app-sidebar.tsx`): Dashboard, Bijbelstudie, Studies,
-/// Notities, Bronnen - trimmed to the five that fit a phone bar, with
-/// Bronnen reachable from the Profiel menu.
+/// Notities, Profiel - the five that fit a phone bar. The Bibliotheek
+/// (`/bronnen`) has no tab of its own: it is entered from a card on the
+/// Studies tab, and still from the Profiel menu, and it lights the Studies
+/// tab while open.
 /// Groepen is hidden for the MVP: no tab, no links, and `/groups`
 /// redirects to the dashboard so a stale deep link cannot strand anyone.
 class MainScaffold extends ConsumerWidget {
@@ -190,7 +192,10 @@ class MainScaffold extends ConsumerWidget {
     }
     // Sections without their own tab still highlight where they belong.
     if (location.startsWith('/read') || location.startsWith('/commentary')) return 1;
-    if (location.startsWith('/bronnen')) return 0;
+    // The Bibliotheek is entered from the Studies tab, so that is the tab that
+    // stays lit while the reader is in it. It used to light Start, which is
+    // neither where it is entered from nor where it lives.
+    if (location.startsWith('/bronnen')) return 2;
     if (location.startsWith('/search')) return 1;
     return 0;
   }
@@ -383,8 +388,8 @@ final routerProvider = Provider<GoRouter>((ref) {
             path: '/profile/bijbel',
             builder: (context, state) => const BibleProgressScreen(),
           ),
-          // Bronnen: belijdenis, catechismus en formulieren, read in the app.
-          // Reached from the Profiel menu. A work and its reader sit outside
+          // Bibliotheek: belijdenis, catechismus, formulieren en de kerkorde,
+          // read in the app. Entered from the Studies tab and the Profiel menu. A work and its reader sit outside
           // the shell (below) with a back arrow.
           GoRoute(path: '/bronnen', builder: (context, state) => const BronnenScreen()),
           // Groepen is out for the MVP. The route stays as a redirect so any
