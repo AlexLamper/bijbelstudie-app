@@ -5,7 +5,7 @@
 /// screen can never promise something the paywall did not.
 const List<(String, String)> kProBenefits = [
   ('Offline lezen', 'Bewaar hele bijbelboeken op je toestel en lees zonder verbinding.'),
-  ('Alle commentaren', 'Matthew Henry en Dachsel bij elk hoofdstuk.'),
+  ('Alle commentaren', 'Matthew Henry, Calvijn, Dachsel en de kanttekeningen van de Statenvertaling bij elk hoofdstuk.'),
   ('Grondtekst', 'De originele tekst in het Hebreeuws en Grieks, woord voor woord.'),
   ('Meer AI-vragen', 'Tot 200 vragen per dag in plaats van 3.'),
   // The free limit is real and server-side: `FREE_NOTE_LIMIT = 10` in the

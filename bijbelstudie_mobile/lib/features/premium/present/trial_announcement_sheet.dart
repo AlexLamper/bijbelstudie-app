@@ -5,7 +5,7 @@ import '../../../core/ui/app_widgets.dart';
 
 /// What there is to try, kept to four lines. Each one is Pro in the app.
 const _kTry = [
-  'Matthew Henry, Calvijn en Dachsel bij elk hoofdstuk',
+  'Alle vijf de commentaren bij elk hoofdstuk',
   'De grondtekst in het Hebreeuws en Grieks',
   'Tot 200 vragen per dag aan de AI-assistent',
   'Rustige muziek terwijl je leest',
