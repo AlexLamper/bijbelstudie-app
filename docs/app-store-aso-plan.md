@@ -423,6 +423,9 @@ speciale tekens. Die leveren niets op en kosten tekens.
 
 ### Concreet voorstel
 
+> Vervangen door de set in **Update 10 dec 2026** hieronder. Dit blok blijft
+> staan als geschiedenis.
+
 **Subtitle** (28 van 30 tekens):
 
 > Bijbel met uitleg en context
@@ -480,6 +483,158 @@ een groot ingrijpen voor een kleine winst. De creative assets `b-grondtekst` en
 `c-stille-tijd`: die zijn de tweede test, niet de eerste. En een vierde of
 vijfde custom product page: eerst moeten deze drie verkeer krijgen. Meer
 pagina's zonder links ernaartoe is werk zonder opbrengst.
+
+---
+
+## Update 10 dec 2026: #1 op "bijbelstudie"
+
+Doel: wie "bijbelstudie" intikt in de App Store of Google Play, ziet
+BijbelStudie bovenaan. Op beide stores weegt de **naam/titel** het zwaarst,
+dus "BijbelStudie" staat vooraan in beide. Daarnaast helpen downloads, recente
+installaties en beoordelingen mee; die kun je niet met tekst regelen, wel met
+links naar de store vanaf de website, posts en de vriendenkring.
+
+In de repo is de naam al overal gelijk: `CFBundleDisplayName` en
+`CFBundleName` in `ios/Runner/Info.plist`, `android:label` in
+`android/app/src/main/AndroidManifest.xml`, `title` in `lib/main.dart` en de
+web-manifest zijn allemaal `BijbelStudie`. Dit is dus alleen werk in App Store
+Connect en Play Console, er is geen nieuwe build voor nodig.
+
+Alle tellingen hieronder zijn met een script nagerekend.
+
+### App Store
+
+**Naam** (27 van 30 tekens), was "BijbelStudie - Lees & Leer":
+
+```text
+BijbelStudie - Bijbel lezen
+```
+
+"Lees & Leer" levert geen zoekwoord op. "Bijbel lezen" is precies wat mensen
+intikken, en "bijbel" en "lezen" hoeven daarna niet meer in het keywordveld.
+
+**Subtitle** (30 van 30 tekens):
+
+```text
+Uitleg, commentaar, grondtekst
+```
+
+**Keywords** (100 van 100 tekens):
+
+```text
+studie,statenvertaling,studiebijbel,dagtekst,stille,tijd,hebreeuws,grieks,geloof,gebed,jezus,kjv,nbg
+```
+
+Waarom zo:
+- Niets uit naam of subtitle herhaald: bijbelstudie, bijbel, lezen, uitleg,
+  commentaar en grondtekst zijn al doorzoekbaar.
+- `studie` los erbij vangt "bijbel studie" met spatie, want "BijbelStudie" in
+  de naam is een woord.
+- `stille,tijd` als twee woorden zonder spatie: Apple combineert woorden uit
+  het veld zelf, dus "stille tijd" wordt nog steeds gevonden.
+- Geen "app", geen meervouden, geen namen van andere apps.
+- Alleen vertalingen die de app nu toont (Statenvertaling, NBG 1951, KJV).
+
+**Promotional text** (146 van 170 tekens), kan direct, zonder nieuwe versie:
+
+```text
+Lees de Bijbel met de uitleg ernaast. Commentaar, de grondtekst en begeleide studies bij elk hoofdstuk, en je notities blijven bij de tekst staan.
+```
+
+**Beschrijving, eerste drie regels** (dit is wat zichtbaar is voor "meer"):
+
+```text
+BijbelStudie is de Nederlandse app voor bijbelstudie: lees een hoofdstuk en zie meteen de uitleg, het commentaar en de grondtekst ernaast.
+Volg een begeleide studie die je stap voor stap door een thema of bijbelboek leidt, of lees verder waar je gebleven was.
+Je notities, markeringen en bladwijzers blijven bij de tekst staan en gaan mee naar je account op www.bijbelstudie.io.
+```
+
+Vervang alleen de openingsalinea van het goedgekeurde blok in
+`docs/app-review-1.0.1-rejection.md` door deze drie regels en laat de rest
+staan: de blokken ABONNEMENTEN en GEBRUIKSVOORWAARDEN EN PRIVACY (met de
+EULA-link) zijn verplicht sinds de afwijzing van 1.0.1. Let op: dat blok noemt
+nog `www.bijbel-studie.com`; de app zelf gebruikt `www.bijbelstudie.io`
+(`AppConfig.siteUrl`, `privacyPolicyUrl`). Zet de URL's in de beschrijving op
+`https://www.bijbelstudie.io/...` en klik ze in de preview na.
+
+### Google Play
+
+Google Play heeft geen keywordveld: titel, korte beschrijving en volledige
+beschrijving tellen alle drie mee voor zoeken. Google straft herhaling af, dus
+"bijbelstudie" staat er een paar keer in gewone zinnen, niet in een lijst.
+
+**Titel** (27 van 30 tekens):
+
+```text
+BijbelStudie - Bijbel lezen
+```
+
+**Korte beschrijving** (71 van 80 tekens):
+
+```text
+Bijbel lezen en bijbelstudie met uitleg, commentaar en grondtekst erbij
+```
+
+**Volledige beschrijving** (ongeveer 2200 van 4000 tekens; "bijbelstudie" 4
+keer in de lopende tekst, plus het domein in de links):
+
+```text
+BijbelStudie is de Nederlandse app om de Bijbel te lezen en er echt in te duiken. Lees een hoofdstuk en zie meteen de uitleg, het commentaar en de grondtekst ernaast. Zo wordt elke leesbeurt een kleine bijbelstudie, ook als je maar een kwartier hebt.
+
+LEZEN
+- De Statenvertaling, de NBG-vertaling 1951 en de King James Version, hoofdstuk voor hoofdstuk.
+- Stel lettertype, lettergrootte en regelafstand in zoals jij prettig leest, met een donkere weergave voor 's avonds.
+- De app onthoudt waar je gebleven was en pakt de draad daar weer op.
+- Elke dag een tekst van de dag op je startscherm.
+- Zoek op woord of tekst door de hele Bijbel.
+
+VERDIEPEN
+- Bijbelcommentaren van onder meer Matthew Henry, Calvijn en Dachsel bij het hoofdstuk dat je leest.
+- De grondtekst in het Hebreeuws en Grieks, met transliteratie en Strong-nummers.
+- Begeleide studies die je stap voor stap door een thema of bijbelboek leiden.
+- Een AI-assistent voor je vragen bij het hoofdstuk dat je leest.
+
+ELKE DAG EEN MOMENT
+- Kies een dagdoel van 5, 10, 15 of 20 minuten en zie je voortgang groeien.
+- Zet een dagelijkse herinnering aan voor je stille tijd.
+- Zie in je vriendenkring wat je vrienden lezen.
+
+BEWAREN
+- Markeer verzen, schrijf notities en sla bladwijzers op.
+- Alles synchroniseert met je account op www.bijbelstudie.io, dus je leest verder op je telefoon en op je laptop.
+
+VOOR WIE?
+Voor wie net begint en niet weet waar te beginnen, voor wie al jaren leest en dieper wil, en voor iedereen die een vaste stille tijd wil opbouwen. Of je nu alleen leest, je voorbereidt op een kring of een preek wilt nalezen: met de uitleg naast de tekst wordt bijbelstudie iets wat je elke dag kunt doen.
+
+BIJBELSTUDIE PRO
+Lezen, zoeken en notities maken kan zonder abonnement. Met het optionele Pro-abonnement krijg je:
+- Hele bijbelboeken offline opslaan en lezen zonder verbinding.
+- Alle commentaren bij elk hoofdstuk.
+- De volledige grondtekst met transliteratie en Strong-nummers.
+- Onbeperkt notities, markeringen en bladwijzers.
+
+Je beheert of stopt je abonnement in Google Play onder Betalingen en abonnementen.
+
+Privacybeleid: https://www.bijbelstudie.io/privacybeleid
+Vragen of feedback? Mail naar info@bijbelstudie.io.
+```
+
+Groepen staan bewust niet in de tekst: die zijn verborgen in de MVP
+(`app_router.dart`). De vriendenkring wel.
+
+### Wat je klikt
+
+**App Store Connect.** Naam, subtitle en keywords horen bij de app-versie en
+gaan pas live met de volgende **ingediende versie**. Maak dus een nieuwe versie
+aan (of gebruik de versie die nu in voorbereiding staat), vul daar naam (via
+App Information, nl-NL), subtitle, keywords en beschrijving in, koppel de
+laatste TestFlight-build en dien in. Een nieuwe build is daarvoor niet nodig
+als er al een geschikte build klaarstaat; alleen een nieuwe versie-indiening.
+De promotional text kun je meteen aanpassen, zonder indiening.
+
+**Play Console.** Groeien, Winkelvermelding, Standaardwinkelvermelding: titel,
+korte en volledige beschrijving plakken, Opslaan, en via Publicatieoverzicht
+de wijzigingen ter beoordeling sturen. Geen nieuwe release of AAB nodig.
 
 ---
 
