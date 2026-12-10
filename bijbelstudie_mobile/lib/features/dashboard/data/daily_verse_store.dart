@@ -692,6 +692,8 @@ String versionAbbreviation(String versionId) {
   return switch (key) {
     'statenvertaling' || 'sv' => 'SV',
     'nbg51' || 'nbgvertaling1951' => 'NBG51',
+    'herzienestatenvertaling' || 'hsv' => 'HSV',
+    'openvertaling' || 'ov' => 'OV',
     'canisiusbijbel' || 'canisiusbijbel1939' => 'CANIS',
     'heiligeschrift1917' || 'deheiligeschrift1917' => 'HS1917',
     'kjv' || 'kingjamesversion' => 'KJV',

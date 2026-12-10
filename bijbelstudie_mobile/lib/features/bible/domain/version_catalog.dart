@@ -37,15 +37,16 @@ class VersionCatalog {
   static const Map<String, int> _rank = {
     // Nederlands
     //
-    // The five reached for most, in the order the product wants them. Keyed
+    // The six reached for most, in the order the product wants them. Keyed
     // on the stable version id, never the display name (the server may
     // rename). Anything unlisted (`bgt`, `nbv`, ...) falls after these via
     // [_unranked], keeping its by-name order.
     'statenvertaling': 0,
     'hsv': 1,
-    'nbg51': 2,
-    'canisiusbijbel': 3,
-    'heilige_schrift_1917': 4,
+    'openvertaling': 2,
+    'nbg51': 3,
+    'canisiusbijbel': 4,
+    'heilige_schrift_1917': 5,
     // English
     'kjv': 0,
     'asv': 1,
@@ -67,6 +68,7 @@ class VersionCatalog {
     'canisiusbijbel': 'CANIS',
     'heilige_schrift_1917': 'HS1917',
     'hsv': 'HSV',
+    'openvertaling': 'OV',
     'bgt': 'BGT',
     'nbv': 'NBV',
     // English
