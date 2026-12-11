@@ -290,10 +290,13 @@ class _DelayedRevealState extends State<_DelayedReveal> {
   }
 }
 
-/// The 210pt image: sky, two ridges, a band of mist and the verse over it.
+/// The 210pt image: a calm nature photograph with the verse over it.
 ///
-/// Drawn rather than shipped as a photograph, so it weighs nothing, needs no
-/// decoding before first paint and carries no licence.
+/// One of the daily-verse photographs (`assets/images/daytext/005.jpg`, misty
+/// mountain ridges - Pexels, see `CREDITS.md`), so it is already in the bundle
+/// and licensed. Alex, Dec 2026: the drawn ridges it replaces read as generated;
+/// a real photo is quieter and looks more finished. The scrim is the daily
+/// verse card's, so white text holds over it.
 class _VerseHeader extends StatelessWidget {
   const _VerseHeader({required this.onClose, required this.closeDelay});
 
@@ -301,28 +304,7 @@ class _VerseHeader extends StatelessWidget {
   final VoidCallback? onClose;
   final Duration closeDelay;
 
-  /// Silhouettes as fractions of their own band, from the design.
-  static const List<Offset> _backRidge = [
-    Offset(0, 0.70),
-    Offset(0.18, 0.40),
-    Offset(0.32, 0.60),
-    Offset(0.52, 0.20),
-    Offset(0.70, 0.52),
-    Offset(0.84, 0.30),
-    Offset(1, 0.55),
-    Offset(1, 1),
-    Offset(0, 1),
-  ];
-  static const List<Offset> _frontRidge = [
-    Offset(0, 0.60),
-    Offset(0.22, 0.25),
-    Offset(0.40, 0.60),
-    Offset(0.60, 0.30),
-    Offset(0.80, 0.65),
-    Offset(1, 0.35),
-    Offset(1, 1),
-    Offset(0, 1),
-  ];
+  static const String _photo = 'assets/images/daytext/005.jpg';
 
   @override
   Widget build(BuildContext context) {
@@ -332,48 +314,20 @@ class _VerseHeader extends StatelessWidget {
         child: Stack(
           fit: StackFit.expand,
           children: [
+            Image.asset(
+              _photo,
+              fit: BoxFit.cover,
+              alignment: const Alignment(0, 0.2),
+              errorBuilder: (_, _, _) => const ColoredBox(color: Color(0xFF3A5560)),
+            ),
             const DecoratedBox(
               decoration: BoxDecoration(
                 gradient: LinearGradient(
                   begin: Alignment.topCenter,
                   end: Alignment.bottomCenter,
-                  colors: [Color(0xFF3A5560), Color(0xFF6E8A86)],
+                  colors: [Color(0x80000000), Color(0x33000000), Color(0x66000000)],
+                  stops: [0, 0.5, 1],
                 ),
-              ),
-            ),
-            Positioned(
-              left: 0,
-              right: 0,
-              bottom: 0,
-              height: 110,
-              child: ClipPath(
-                clipper: const _RidgeClipper(_backRidge),
-                child: const ColoredBox(color: Color(0xFF4C6A6A)),
-              ),
-            ),
-            Positioned(
-              left: 0,
-              right: 0,
-              bottom: 30,
-              height: 36,
-              child: const DecoratedBox(
-                decoration: BoxDecoration(
-                  gradient: LinearGradient(
-                    begin: Alignment.topCenter,
-                    end: Alignment.bottomCenter,
-                    colors: [Color(0x00FFFFFF), Color(0x29FFFFFF)],
-                  ),
-                ),
-              ),
-            ),
-            Positioned(
-              left: 0,
-              right: 0,
-              bottom: 0,
-              height: 70,
-              child: ClipPath(
-                clipper: const _RidgeClipper(_frontRidge),
-                child: const ColoredBox(color: Color(0xFF2A4A3A)),
               ),
             ),
             // The status bar sits over the top of the hero, so the verse box is
@@ -460,32 +414,6 @@ class _CloseButton extends StatelessWidget {
   }
 }
 
-/// Clips a band to one of the ridge silhouettes.
-class _RidgeClipper extends CustomClipper<Path> {
-  const _RidgeClipper(this.points);
-
-  /// Fractions of the band's own width and height.
-  final List<Offset> points;
-
-  @override
-  Path getClip(Size size) {
-    final path = Path();
-    for (var i = 0; i < points.length; i++) {
-      final x = points[i].dx * size.width;
-      final y = points[i].dy * size.height;
-      if (i == 0) {
-        path.moveTo(x, y);
-      } else {
-        path.lineTo(x, y);
-      }
-    }
-    path.close();
-    return path;
-  }
-
-  @override
-  bool shouldReclip(_RidgeClipper oldClipper) => oldClipper.points != points;
-}
 
 /// One benefit: a green tick, then the line.
 class _BenefitRow extends StatelessWidget {
