@@ -17,11 +17,8 @@ import '../domain/catalog.dart';
 import '../domain/chime.dart';
 import '../domain/growth.dart';
 import '../domain/growth_copy.dart';
-import '../domain/palette.dart';
 import '../domain/stages.dart';
-import '../domain/traits.dart';
 import '../domain/tree_state.dart';
-import 'progress_tree_avatar.dart' show kGoldLevelBadge;
 import 'progress_tree_providers.dart';
 import 'tree_analytics.dart';
 import 'tree_view.dart';
@@ -92,7 +89,7 @@ Future<void> _showCelebration(
   if (!context.mounted) return;
   await showDialog<void>(
     context: context,
-    barrierColor: const Color(0xB8080B1A),
+    barrierColor: Colors.black54,
     builder: (_) => _CelebrationDialog(
       seed: seed,
       level: level,
@@ -143,6 +140,14 @@ Future<void> _playChime() async {
   }
 }
 
+/// The level-up card, in the app's own style: a plain raised card, the
+/// reader's tree small in its ring (the same picture as Start's avatar), the
+/// level, one line and a way on.
+///
+/// Alex, Dec 2026: the old night-sky card with the tree filling half the
+/// screen read as a promotion for the tree, which is not what the app is
+/// about. The tree stays - it is the reader's own - but as a small picture,
+/// and what the card says is the level, not the botany.
 class _CelebrationDialog extends StatelessWidget {
   const _CelebrationDialog({
     required this.seed,
@@ -165,192 +170,159 @@ class _CelebrationDialog extends StatelessWidget {
   final AvatarChoice avatar;
   final bool reducedMotion;
 
+  static const double _avatar = 96;
+
   @override
   Widget build(BuildContext context) {
     final still = reducedMotion || MediaQuery.maybeDisableAnimationsOf(context) == true;
-    final fruit = fruitAtLevel(level);
     // Everything the levels since the last card unlocked, not only the last one.
     final unlocked = [
       for (var at = fromLevel + 1; at <= level; at++) ...itemsUnlockedAtLevel(at),
     ];
-
-    // Night, always: the sequence dims to a night sky so the new growth reads
-    // against something quiet. The reader's own scene keeps its backdrop.
-    final palette = buildPalette(
-      seasonForMonth(DateTime.now().month),
-      DayPhase.night,
-      scene: avatar.scene,
-      species: avatar.species,
-    );
+    final stroke = 4.0;
+    final badge = _avatar * 0.3;
 
     return Dialog(
-      backgroundColor: const Color(0xFF0B1027),
-      insetPadding: const EdgeInsets.all(20),
+      backgroundColor: AppTheme.paperRaised,
+      surfaceTintColor: Colors.transparent,
+      insetPadding: const EdgeInsets.symmetric(horizontal: 28, vertical: 24),
       shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(AppTheme.radiusLg + 8),
+        borderRadius: BorderRadius.circular(AppTheme.radiusLg + 4),
       ),
       clipBehavior: Clip.antiAlias,
-      // The tree keeps a fixed share of the card and the words under it
-      // scroll: a fruit line, three unlocks and large text on a 640 dp phone
-      // are taller than the screen, and the card used to overflow it.
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          SizedBox(
-            height: math.min(240.0, MediaQuery.sizeOf(context).height * 0.34),
-            width: double.infinity,
-            child: ClipRect(
-              // The reader's own tree growing from where it stood to where it
-              // stands now: branches that were there lengthen, new wood grows
-              // out of their tips and the camera eases out with it (the growth
-              // tween, spec §12). That replaces the depth reveal and the camera
-              // push, which replayed a newly generated tree. One level: from
-              // the very end of the previous one, so what grows is this
-              // level's new wood. A jump: from where the reader last saw it.
-              child: TreeView(
-                seed: seed,
-                level: level,
-                frac: 0,
-                floor: floor,
-                from: TreeFrom(
-                  level: fromLevel,
-                  frac: fromLevel == level - 1 ? 0.999 : 0,
-                ),
-                species: avatar.species,
-                scene: avatar.scene,
-                animal: avatar.animal,
-                reducedMotion: still,
-                palette: palette,
-                celebration: !still,
-                // The newest fruit is the last on the tree, and the scene
-                // lists them in unlock order.
-                bloomFruit: fruit == null ? null : fruitCount(level) - 1,
-              ),
-            ),
-          ),
-          Flexible(
-            child: SingleChildScrollView(
-              padding: const EdgeInsets.fromLTRB(24, 22, 24, 22),
-              child: Column(
+      child: SingleChildScrollView(
+        padding: const EdgeInsets.fromLTRB(24, 28, 24, 20),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            SizedBox(
+              width: _avatar,
+              height: _avatar,
+              child: Stack(
+                clipBehavior: Clip.none,
                 children: [
-                  // XP and levels are on screen now (Start's strip): the
-                  // moment names the level it reached, in the badge's gold.
-                  Container(
-                    padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 5),
-                    decoration: BoxDecoration(
-                      color: kGoldLevelBadge,
-                      borderRadius: BorderRadius.circular(AppTheme.radiusPill),
-                    ),
-                    child: Text(
-                      'Niveau $level bereikt',
-                      style: AppTheme.bodyStrong.copyWith(
-                        color: const Color(0xFF2B1E02),
-                        fontWeight: FontWeight.w700,
-                        fontSize: 13,
+                  // The XP ring filling up once: the level is complete.
+                  Positioned.fill(
+                    child: TweenAnimationBuilder<double>(
+                      tween: Tween(begin: still ? 1 : 0, end: 1),
+                      duration: const Duration(milliseconds: 900),
+                      curve: Curves.easeOutCubic,
+                      builder: (_, v, _) => CircularProgressIndicator(
+                        value: v,
+                        strokeWidth: stroke,
+                        strokeCap: StrokeCap.round,
+                        backgroundColor: AppTheme.rule,
+                        color: AppTheme.teal,
                       ),
                     ),
                   ),
-                  const SizedBox(height: 12),
-                  Text(
-                    copy.title,
-                    textAlign: TextAlign.center,
-                    style: AppTheme.displayMedium.copyWith(color: Colors.white),
-                  ),
-                  const SizedBox(height: 8),
-                  Text(
-                    copy.subtitle,
-                    textAlign: TextAlign.center,
-                    style: AppTheme.bodyStrong.copyWith(
-                      color: const Color(0xFF8FD694),
-                      fontWeight: FontWeight.w700,
+                  Positioned.fill(
+                    child: Padding(
+                      padding: EdgeInsets.all(stroke + 3),
+                      child: ClipOval(
+                        child: TreeView(
+                          seed: seed,
+                          level: level,
+                          frac: 0,
+                          floor: floor,
+                          from: TreeFrom(
+                            level: fromLevel,
+                            frac: fromLevel == level - 1 ? 0.999 : 0,
+                          ),
+                          species: avatar.species,
+                          scene: avatar.scene,
+                          animal: avatar.animal,
+                          framing: TreeFraming.portrait,
+                          reducedMotion: still,
+                        ),
+                      ),
                     ),
                   ),
-                  if (copy.line != null) ...[
-                    const SizedBox(height: 10),
-                    Text(
-                      copy.line!,
-                      textAlign: TextAlign.center,
-                      style: AppTheme.bodyMuted.copyWith(color: Colors.white70),
-                    ),
-                  ],
-                  if (unlocked.isNotEmpty) ...[
-                    const SizedBox(height: 14),
-                    Container(
-                      width: double.infinity,
-                      padding: const EdgeInsets.all(12),
+                  Positioned(
+                    right: -4,
+                    bottom: 0,
+                    child: Container(
+                      constraints: BoxConstraints(minWidth: badge),
+                      height: badge,
+                      padding: EdgeInsets.symmetric(horizontal: '$level'.length > 2 ? 6 : 0),
+                      alignment: Alignment.center,
                       decoration: BoxDecoration(
-                        color: Colors.white.withValues(alpha: 0.05),
-                        borderRadius: BorderRadius.circular(AppTheme.radiusLg),
+                        color: AppTheme.tealStrong,
+                        borderRadius: BorderRadius.circular(AppTheme.radiusPill),
+                        border: Border.all(color: AppTheme.paperRaised, width: 3),
                       ),
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(
-                            'NIEUW VOOR JE BOOM',
-                            style: AppTheme.caption.copyWith(
-                              color: Colors.white54,
-                              fontWeight: FontWeight.w700,
-                              letterSpacing: 1.2,
-                              fontSize: 10.5,
-                            ),
-                          ),
-                          const SizedBox(height: 6),
-                          for (final item in unlocked)
-                            Padding(
-                              padding: const EdgeInsets.symmetric(vertical: 2),
-                              // The name gets at most 60 % of the row, so at
-                              // large text a long one wraps instead of pushing
-                              // the row past the card.
-                              child: LayoutBuilder(
-                                builder: (context, box) => Row(
-                                  crossAxisAlignment: CrossAxisAlignment.baseline,
-                                  textBaseline: TextBaseline.alphabetic,
-                                  children: [
-                                    ConstrainedBox(
-                                      constraints: BoxConstraints(maxWidth: box.maxWidth * 0.6),
-                                      child: Text(
-                                        item.name,
-                                        style: AppTheme.bodyStrong.copyWith(color: Colors.white),
-                                      ),
-                                    ),
-                                    const SizedBox(width: 10),
-                                    Expanded(
-                                      child: Text(
-                                        item.blurb,
-                                        textAlign: TextAlign.end,
-                                        style: AppTheme.caption.copyWith(color: Colors.white60),
-                                      ),
-                                    ),
-                                  ],
-                                ),
-                              ),
-                            ),
-                          TextButton(
-                            style: TextButton.styleFrom(
-                              padding: EdgeInsets.zero,
-                              minimumSize: const Size(0, 32),
-                              foregroundColor: const Color(0xFF8FD694),
-                            ),
-                            onPressed: () {
-                              Navigator.of(context).pop();
-                              context.push('/profile/boom');
-                            },
-                            child: const Text('Bekijk je voortgang →'),
-                          ),
-                        ],
+                      child: Text(
+                        '$level',
+                        style: AppTheme.bodyStrong.copyWith(
+                          color: Colors.white,
+                          fontSize: badge * 0.46,
+                          fontWeight: FontWeight.w700,
+                          height: 1,
+                        ),
                       ),
                     ),
-                  ],
-                  const SizedBox(height: 22),
-                  SiteButton(
-                    label: 'Verder',
-                    onPressed: () => Navigator.of(context).pop(),
                   ),
                 ],
               ),
             ),
-          ),
-        ],
+            const SizedBox(height: 20),
+            Text(
+              'NIEUW NIVEAU',
+              style: AppTheme.caption.copyWith(
+                color: AppTheme.tealStrong,
+                fontWeight: FontWeight.w700,
+                letterSpacing: 1.2,
+                fontSize: 11,
+              ),
+            ),
+            const SizedBox(height: 6),
+            Text(
+              'Niveau $level',
+              textAlign: TextAlign.center,
+              style: AppTheme.displayMedium.copyWith(color: AppTheme.ink),
+            ),
+            const SizedBox(height: 8),
+            Text(
+              'Mooi zo. Je bent weer een stap verder in je bijbelstudie.',
+              textAlign: TextAlign.center,
+              style: AppTheme.bodyMuted,
+            ),
+            if (unlocked.isNotEmpty) ...[
+              const SizedBox(height: 16),
+              // One quiet line, not a showcase: what is new, and where to see it.
+              Material(
+                color: AppTheme.tealTint,
+                borderRadius: BorderRadius.circular(AppTheme.radiusMd),
+                child: InkWell(
+                  borderRadius: BorderRadius.circular(AppTheme.radiusMd),
+                  onTap: () {
+                    Navigator.of(context).pop();
+                    context.push('/profile/boom');
+                  },
+                  child: Padding(
+                    padding: const EdgeInsets.fromLTRB(14, 10, 10, 10),
+                    child: Row(
+                      children: [
+                        Expanded(
+                          child: Text(
+                            'Nieuw voor je boom: ${unlocked.map((i) => i.name).join(', ')}',
+                            style: AppTheme.caption.copyWith(color: AppTheme.ink),
+                          ),
+                        ),
+                        Icon(Icons.chevron_right, size: 20, color: AppTheme.inkMuted),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+            ],
+            const SizedBox(height: 22),
+            SiteButton(
+              label: 'Verder',
+              onPressed: () => Navigator.of(context).pop(),
+            ),
+          ],
+        ),
       ),
     );
   }
