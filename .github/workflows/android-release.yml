@@ -1,8 +1,13 @@
 name: Android Build (signed AAB for Google Play)
 
-# Builds a release AAB signed with the upload key and attaches it to the run as
-# an artifact. Uploading to Play Console stays manual: open the run, download
-# the artifact, unzip, and drop the .aab into a release in Play Console.
+# Builds a release AAB signed with the upload key, attaches it to the run as an
+# artifact and uploads it to Play's INTERNAL testing track. Production stays a
+# manual step in Play Console (promote the internal release).
+#
+# Play upload is keyless: GitHub's OIDC token is exchanged for the service
+# account bijbelstudie-play-upload@bijbelstudie-496620 through the Workload
+# Identity pool `github` (provider `bijbelstudie-app`, only this repo). That
+# account may only release BijbelStudie to testing tracks.
 on:
   push:
     branches:
@@ -24,6 +29,7 @@ on:
 
 permissions:
   contents: read
+  id-token: write # keyless Google auth for the Play upload
 
 jobs:
   build-android:
@@ -41,8 +47,9 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      # Pinned to the version the Android build is verified with locally
-      # (AGP 8.7.3 / Kotlin 2.1.0). Bump together with the Gradle plugins.
+      # 3.47: the oldest Flutter the packages accept (home_widget needs Dart
+      # 3.10+). 3.50 needs AGP 9 / Gradle 9.3.1 / Kotlin 2.4.10 - bump together
+      # with android/settings.gradle.kts (now AGP 8.11.1, Kotlin 2.2.20).
       - name: Set up Flutter
         uses: subosito/flutter-action@v2
         with:
@@ -137,14 +144,30 @@ jobs:
           if-no-files-found: error
           retention-days: 30
 
+      - name: Authenticate to Google (keyless)
+        id: gauth
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/1005113136089/locations/global/workloadIdentityPools/github/providers/bijbelstudie-app
+          service_account: bijbelstudie-play-upload@bijbelstudie-496620.iam.gserviceaccount.com
+
+      - name: Upload to Play (internal testing)
+        uses: r0adkll/upload-google-play@v1
+        with:
+          serviceAccountJson: ${{ steps.gauth.outputs.credentials_file_path }}
+          packageName: com.bijbelstudie.app
+          releaseFiles: ${{ runner.temp }}/out/*.aab
+          track: internal
+          status: completed
+          releaseName: ${{ env.BUILD_NAME }} (${{ env.BUILD_NUMBER }})
+
       - name: Summary
         run: |
           {
-            echo "### Android AAB ready: $BUILD_NAME ($BUILD_NUMBER)"
+            echo "### Android $BUILD_NAME ($BUILD_NUMBER) is on Play's internal testing track"
             echo ""
-            echo "1. Scroll down to **Artifacts** and download \`bijbelstudie-$BUILD_NAME-$BUILD_NUMBER-aab\`, then unzip it."
-            echo "2. Play Console → BijbelStudie → Testen en releasen → pick a track → Nieuwe release maken."
-            echo "3. Drag \`bijbelstudie-$BUILD_NAME-$BUILD_NUMBER.aab\` into App-bundles."
+            echo "To ship it: Play Console → BijbelStudie → Testen en releasen → Interne tests → promote the release to Productie."
+            echo "The AAB is also under **Artifacts** below."
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Remove keystore
