@@ -83,7 +83,7 @@ class PriceFraming {
   }
 
   /// How much cheaper annual is than 52 weeks of the weekly plan, as a whole
-  /// percent (€ 49,99 against 52 x € 4,99 = 81%). Null across currencies.
+  /// percent (€ 79,99 against 52 x € 4,99 = 69%). Null across currencies.
   static int? annualDiscountVsWeekly(StoreProduct weekly, StoreProduct annual) {
     if (weekly.currencyCode != annual.currencyCode) return null;
     final atWeeklyRate = weekly.price * _weeksPerYear;

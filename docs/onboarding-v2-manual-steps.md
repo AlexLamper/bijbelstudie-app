@@ -12,13 +12,18 @@ longer shown.
 | Plan | Product id | Price | Trial |
 |---|---|---|---|
 | Weekly | `bijbelstudie_pro_weekly` (new) | € 4,99 / week | 7 days free (introductory offer) |
-| Yearly | `bijbelstudie_pro_yearly` (existing) | € 49,99 / year | none (remove the current offer) |
+| Yearly | `bijbelstudie_pro_yearly` (existing) | € 79,99 / year | none (remove the current offer) |
 
-### App Store Connect
+### App Store Connect (done by Claude on 11 Dec 2026)
+Status: weekly created with a free 1-week intro offer, Dutch name, review
+screenshot and notes (Prepare for Submission, goes along with the next app
+version). Yearly had no trial; its price change to € 79,99 starts 12 Dec 2026
+(existing subscribers also renew at the lower price). Still to do: the plan order.
+
 1. In the existing subscription group, create an auto-renewable subscription
    `bijbelstudie_pro_weekly`, duration 1 week, price € 4,99.
 2. Add an introductory offer to it: free, 1 week.
-3. On `bijbelstudie_pro_yearly`: change the price to € 49,99 and remove its free
+3. On `bijbelstudie_pro_yearly`: change the price to € 79,99 and remove its free
    trial.
 4. Rank the plans in the group (yearly above weekly, so switching up is an
    upgrade).
@@ -26,7 +31,7 @@ longer shown.
 ### Play Console
 1. Create subscription `bijbelstudie_pro_weekly` with a base plan "weekly",
    auto-renewing, € 4,99, and an offer "free trial 7 days" for new customers.
-2. On `bijbelstudie_pro_yearly`: set € 49,99 and end the trial offer.
+2. On `bijbelstudie_pro_yearly`: set € 79,99 and end the trial offer.
 
 ### RevenueCat
 1. Import `bijbelstudie_pro_weekly` (both stores) and attach it to the `pro`
