@@ -71,6 +71,15 @@ class _UpgradePromptState extends ConsumerState<UpgradePrompt> {
     ref.read(analyticsProvider).track(AnalyticsEvents.paywallHit, {
       'surface': widget.surface,
     });
+    // Same as `PremiumScreen`: anything not `ready` gets a fresh attempt, so
+    // the price shown here is the store's current one rather than nothing or
+    // whatever an earlier load left behind. The controller de-duplicates.
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      if (ref.read(premiumControllerProvider).priceStatus != PriceStatus.ready) {
+        ref.read(premiumControllerProvider.notifier).loadPrices();
+      }
+    });
   }
 
   /// The gate this prompt's [UpgradePrompt.surface] stands for, so a reader
@@ -151,6 +160,14 @@ class _UpgradePromptState extends ConsumerState<UpgradePrompt> {
               if (yearlyProduct != null) ...[
                 _PriceBlock(yearlyProduct: yearlyProduct, weeklyProduct: weeklyProduct),
                 const SizedBox(height: 14),
+              ] else if (weeklyProduct != null) ...[
+                // No yearly product from the store: the weekly offer, also
+                // the store's own price, rather than no price or a guess.
+                _WeeklyPriceLine(
+                  weeklyProduct: weeklyProduct,
+                  trialLabel: premiumState.weeklyTrial?.label,
+                ),
+                const SizedBox(height: 14),
               ],
               SiteButton(
                 label: widget.cta,
@@ -167,9 +184,10 @@ class _UpgradePromptState extends ConsumerState<UpgradePrompt> {
 }
 
 /// Mirrors the yearly plan tile on `PremiumScreen`: the real billed amount
-/// ("€ 99,99 per jaar") as the headline, the `PriceFraming.yearlyPerWeek`
+/// ("€ 79,99 per jaar") as the headline, the `PriceFraming.yearlyPerWeek`
 /// figure (yearly store price / 52) smaller underneath, and the same
-/// `SiteBadge.lapis` savings badge (`PriceFraming.annualDiscountPercent`).
+/// `SiteBadge.lapis` savings badge (`PriceFraming.annualDiscountVsWeekly`, the
+/// same figure as the paywall's badge - the weekly plan is not a monthly one).
 ///
 /// Guideline 3.1.2(c): the amount actually billed is the most clear and
 /// conspicuous price wherever a derived figure appears beside it. This block
@@ -194,7 +212,7 @@ class _PriceBlock extends StatelessWidget {
         '${PriceFraming.yearlyPerWeek(yearlyProduct)} per week, in één keer per jaar gefactureerd';
     final weekly = weeklyProduct;
     final discountPercent =
-        weekly != null ? PriceFraming.annualDiscountPercent(weekly, yearlyProduct) : null;
+        weekly != null ? PriceFraming.annualDiscountVsWeekly(weekly, yearlyProduct) : null;
 
     return Column(
       children: [
@@ -214,6 +232,27 @@ class _PriceBlock extends StatelessWidget {
           style: AppTheme.caption.copyWith(fontSize: 10, color: AppTheme.inkFaint),
         ),
       ],
+    );
+  }
+}
+
+/// The weekly plan as the store prices it, for when the yearly product did not
+/// load: "7 dagen gratis, daarna € 4,99 per week", or just the weekly price
+/// when this reader has no trial.
+class _WeeklyPriceLine extends StatelessWidget {
+  const _WeeklyPriceLine({required this.weeklyProduct, this.trialLabel});
+
+  final StoreProduct weeklyProduct;
+  final String? trialLabel;
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    final price = '${weeklyProduct.priceString} per week';
+    return Text(
+      trialLabel != null ? '$trialLabel gratis, daarna $price' : price,
+      textAlign: TextAlign.center,
+      style: AppTheme.bodyStrong.copyWith(fontSize: 15, color: AppTheme.ink),
     );
   }
 }

@@ -8,12 +8,11 @@ import '../domain/profile_stats.dart';
 /// The profile's headline numbers.
 ///
 /// Gates on `/dashboard`, which is the only source for the reading history.
-/// The streak, the freezes and the awarded badge ids come from
-/// `/gamification` instead - it is the endpoint that owns the XP system, it
-/// returns the badge ids the server actually granted, and it is what the
-/// ProgressTree already reads, so the two cannot disagree about the same account.
-/// While that request is in flight the dashboard's own figures stand in, so the
-/// card never renders empty.
+/// The streak and the freezes come from [currentStreakProvider], the one source
+/// the Start header reads too, so the two can never disagree. The awarded badge
+/// ids come from the progress tree payload (it returns the badge ids the server
+/// actually granted); while that request is in flight the dashboard's own list
+/// stands in, so the card never renders empty.
 ///
 /// The notes and highlight lists are read opportunistically: they are separate
 /// requests, and a slow one must not hold up the streak card.
@@ -22,6 +21,7 @@ final profileStatsProvider = Provider.autoDispose<AsyncValue<ProfileStats>>((
 ) {
   final dashboard = ref.watch(dashboardProvider);
   final tree = ref.watch(treeStateProvider).value;
+  final current = ref.watch(currentStreakProvider);
   final notes = ref.watch(notesListProvider).value;
   final highlights = ref.watch(highlightsListProvider).value;
 
@@ -31,8 +31,11 @@ final profileStatsProvider = Provider.autoDispose<AsyncValue<ProfileStats>>((
       (sum, list) => sum + list.length,
     );
     return ProfileStats(
-      streak: tree?.streak ?? data.streak,
-      freezes: tree?.freezes ?? data.freezes,
+      // The same number the Start header shows ([currentStreakProvider]).
+      // It used to be the progress tree's: that payload is fetched once and
+      // cached, so after a first chapter Start said "1" and this said "0".
+      streak: current?.streak ?? data.streak,
+      freezes: current?.freezes ?? data.freezes,
       booksRead: data.booksStarted,
       chaptersRead: chapters,
       // The Start tab no longer carries a notes section, so the count is taken

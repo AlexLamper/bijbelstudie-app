@@ -253,10 +253,22 @@ class AuthController extends AsyncNotifier<User?> {
   /// anonymous RevenueCat id and the store webhook can't attach premium to
   /// their account.
   Future<void> restoreSession() async {
-    final token = await ref.read(authStorageProvider).getToken();
-    if (token == null || token.isEmpty) {
-      state = const AsyncValue.data(null);
-      return;
+    final storage = ref.read(authStorageProvider);
+    final token = await storage.getToken();
+    if ((token == null || token.isEmpty) && !storage.lastReadFailed) {
+      // No access token, but a refresh token still means a session: the
+      // profile request below 401s and the client refreshes. Only with
+      // neither is the reader signed out.
+      String? refresh;
+      try {
+        refresh = await storage.getRefreshToken();
+      } on SecureStorageUnavailable {
+        refresh = 'unreadable';
+      }
+      if (refresh == null || refresh.isEmpty) {
+        state = const AsyncValue.data(null);
+        return;
+      }
     }
     try {
       final profile = await ref.read(profileRepositoryProvider).getProfile();

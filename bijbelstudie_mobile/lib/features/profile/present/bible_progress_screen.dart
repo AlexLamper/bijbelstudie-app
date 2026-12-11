@@ -321,7 +321,7 @@ class _BibleProgressScreenState extends ConsumerState<BibleProgressScreen>
       chaptersRead: p.chaptersRead,
       chaptersTotal: p.chaptersTotal,
       booksStarted: p.booksStarted,
-      streak: data?.streak ?? 0,
+      streak: ref.watch(currentStreakProvider)?.streak ?? data?.streak ?? 0,
     );
     final page = _pageColor;
     final allRead = next == null && p.chaptersRead >= p.chaptersTotal;

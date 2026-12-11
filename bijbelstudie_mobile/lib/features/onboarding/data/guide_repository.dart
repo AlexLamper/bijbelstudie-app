@@ -28,8 +28,8 @@ class GuideReward {
 ///
 /// Idempotent per account on the server (`lib/onboardingGuide.ts`), so a retry
 /// after a dropped response can never pay twice. The grant goes to the tree
-/// through the usual [XpSink], so the tree on the reward card - and on
-/// Profiel - grows without a second request.
+/// through the usual [XpSink], so the tree on Profiel grows without a second
+/// request.
 class GuideRepository {
   GuideRepository(this._apiClient, {XpSink? onXp}) : _onXp = onXp;
 

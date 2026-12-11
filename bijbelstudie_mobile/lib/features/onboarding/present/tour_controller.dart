@@ -6,7 +6,6 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../core/analytics/analytics.dart';
 import '../../ai/present/ai_suggested_question.dart';
 import '../../auth/present/auth_controller.dart';
-import '../../progress_tree/present/progress_tree_providers.dart';
 import '../../study/present/study_pane_controller.dart';
 import '../data/guide_repository.dart';
 import '../data/onboarding_storage.dart';
@@ -104,11 +103,7 @@ class TourController extends Notifier<GuideState> {
   /// from Profiel rather than straight after setup.
   void start({bool replay = false}) {
     if (state.active) return;
-    int? startXp;
-    try {
-      startXp = ref.read(treeStateProvider).value?.xp;
-    } catch (_) {}
-    state = GuideMachine.start(replay: replay, startXp: startXp);
+    state = GuideMachine.start(replay: replay);
     ref.read(guideTipsProvider.notifier).guideStarted();
     _track(AnalyticsEvents.guideStarted, {'replay': '$replay'});
     _syncSuggestion();
@@ -152,14 +147,10 @@ class TourController extends Notifier<GuideState> {
   }
 
   /// The close button: stops the guide where it is. This step and every one
-  /// not reached yet come back as tips. On the reward card it simply closes.
+  /// not reached yet come back as tips.
   void close() {
     final before = state;
     if (!before.active) return;
-    if (before.finishing) {
-      state = GuideMachine.end(before);
-      return;
-    }
     final step = before.step;
     if (step != null) {
       _track(AnalyticsEvents.guideStepSkipped, {'step': step.id.id, 'how': 'close'});
@@ -191,7 +182,12 @@ class TourController extends Notifier<GuideState> {
       'skipped': '${after.skippedCount}',
     });
     _ended(after.unfinished);
-    if (after.finishing) unawaited(_claimReward());
+    // The guide's XP is still paid, but quietly: no card at the end any more
+    // (the tree grows through the usual animation bus). Ends the guide now.
+    if (after.finishing) {
+      state = GuideMachine.end(after);
+      unawaited(_claimReward());
+    }
   }
 
   /// Records that the guide is behind this account, here and on the server,
@@ -215,21 +211,14 @@ class TourController extends Notifier<GuideState> {
   Future<void> _claimReward() async {
     final accountId = _accountId;
     final storage = ref.read(guideStorageProvider);
-    state = state.copyWith(rewardLoading: true);
     // Pending until the server answers, so an offline finish is paid on a
     // later launch (GuideTips retries it). The server pays once either way.
     await storage.setRewardPending(accountId, true);
     try {
-      final reward = await ref.read(guideRepositoryProvider).claimReward();
+      await ref.read(guideRepositoryProvider).claimReward();
       await storage.setRewardPending(accountId, false);
-      if (!ref.mounted) return;
-      final paid = reward.rewarded ? reward.grant?.awarded : null;
-      if (state.finishing) {
-        state = state.copyWith(rewardLoading: false, rewardXp: paid);
-      }
     } catch (_) {
-      if (!ref.mounted) return;
-      if (state.finishing) state = state.copyWith(rewardLoading: false);
+      // Offline: stays pending for the retry on a later launch.
     }
   }
 

@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:convert';
 import 'dart:io' show Platform;
 
 import 'package:flutter/foundation.dart' show kIsWeb;
@@ -93,6 +94,17 @@ class ApiClient {
           if (e.response?.statusCode != 401 || _isPublicAuthCall(e.requestOptions)) {
             return handler.next(e);
           }
+          // A request that already went round once: its 401 stands.
+          if (e.requestOptions.extra[_retriedKey] == true) return handler.next(e);
+
+          // Sent with a token that has since been replaced (another request's
+          // refresh landed while this one was in flight): retry with the
+          // current one instead of spending the refresh token again.
+          final sentWith = _bearerOf(e.requestOptions);
+          final current = await _storage.getToken();
+          if (current != null && current.isNotEmpty && sentWith != null && current != sentWith) {
+            return _retry(e, current, handler);
+          }
 
           RefreshResult result;
           try {
@@ -113,20 +125,82 @@ class ApiClient {
             onSessionExpired?.call();
             return handler.next(e);
           }
-          final token = result.accessToken!;
-
-          // Retry the original request exactly once with the new token.
-          try {
-            final retried = await dio.fetch(
-              e.requestOptions..headers['Authorization'] = 'Bearer $token',
-            );
-            return handler.resolve(retried);
-          } on DioException catch (retryError) {
-            return handler.next(retryError);
-          }
+          return _retry(e, result.accessToken!, handler);
         },
       ),
     );
+  }
+
+  static const _retriedKey = 'bs_auth_retried';
+
+  /// Retries the original request exactly once with [token].
+  Future<void> _retry(
+    DioException e,
+    String token,
+    ErrorInterceptorHandler handler,
+  ) async {
+    try {
+      final options = e.requestOptions
+        ..headers['Authorization'] = 'Bearer $token'
+        ..extra[_retriedKey] = true;
+      final retried = await dio.fetch(options);
+      return handler.resolve(retried);
+    } on DioException catch (retryError) {
+      return handler.next(retryError);
+    }
+  }
+
+  static String? _bearerOf(RequestOptions options) {
+    final header = options.headers['Authorization'];
+    if (header is! String || !header.startsWith('Bearer ')) return null;
+    return header.substring('Bearer '.length);
+  }
+
+  /// When the access token runs out, as a UTC instant read off its own `exp`
+  /// claim. Null when there is no token or it cannot be read (an opaque token,
+  /// a malformed one) - the caller then leaves it to the 401 path.
+  static DateTime? accessTokenExpiry(String? token) {
+    if (token == null) return null;
+    final parts = token.split('.');
+    if (parts.length != 3) return null;
+    try {
+      final payload = jsonDecode(
+        utf8.decode(base64Url.decode(base64Url.normalize(parts[1]))),
+      );
+      final exp = payload is Map ? payload['exp'] : null;
+      if (exp is! num) return null;
+      return DateTime.fromMillisecondsSinceEpoch(exp.toInt() * 1000, isUtc: true);
+    } catch (_) {
+      return null;
+    }
+  }
+
+  /// Refreshes ahead of time, on launch and whenever the app comes back to the
+  /// foreground: when the access token is gone, unreadable or within
+  /// [margin] of running out. Each refresh also renews the refresh token's own
+  /// lifetime server-side (it rotates into a fresh 400-day one), so a reader
+  /// who opens the app now and then is never asked to sign in again.
+  ///
+  /// Never signs anyone out for a transient failure; a definitive rejection
+  /// (401 from `/auth/refresh`) goes through [onSessionExpired] like any other.
+  Future<void> refreshIfStale({Duration margin = const Duration(minutes: 3)}) async {
+    try {
+      final access = await _storage.getToken();
+      if (_storage.lastReadFailed) return; // Try again on the next resume.
+      final expiry = accessTokenExpiry(access);
+      final stale = access == null ||
+          access.isEmpty ||
+          expiry == null ||
+          expiry.isBefore(DateTime.now().toUtc().add(margin));
+      if (!stale) return;
+      final result = await _refreshAccessToken();
+      if (result.accessToken == null && result.definitive) {
+        await _storage.clear();
+        onSessionExpired?.call();
+      }
+    } on _TransientRefreshFailure {
+      // Offline or the server is having a moment: the next request retries.
+    } catch (_) {}
   }
 
   /// The endpoints that *establish* a session rather than consume one.
@@ -167,11 +241,19 @@ class ApiClient {
   }
 
   Future<RefreshResult> _doRefresh() async {
-    final refreshToken = await _storage.getRefreshToken();
+    final String? refreshToken;
+    try {
+      refreshToken = await _storage.getRefreshToken();
+    } on SecureStorageUnavailable {
+      // The Keychain/KeyStore did not answer (a phone still locked after a
+      // reboot). The token is still there; try again later.
+      throw const _TransientRefreshFailure();
+    }
     if (refreshToken == null || refreshToken.isEmpty) {
       // Nothing to refresh with - this is a definitive "log in again", not a
-      // transient failure.
-      return const RefreshResult(null);
+      // transient failure. Not definitive enough to fire on a proactive
+      // refresh, though: a signed-out app has nothing to expire.
+      return const RefreshResult(null, definitive: false);
     }
 
     try {
@@ -189,10 +271,12 @@ class ApiClient {
         throw const _TransientRefreshFailure();
       }
 
-      await _storage.saveToken(access);
+      // The refresh token first: it is the one that cannot be recovered if the
+      // app dies between the two writes (the server has already rotated it).
       if (newRefresh != null && newRefresh.isNotEmpty) {
         await _storage.saveRefreshToken(newRefresh);
       }
+      await _storage.saveToken(access);
       return RefreshResult(access);
     } on DioException catch (e) {
       final status = e.response?.statusCode;
@@ -201,7 +285,12 @@ class ApiClient {
       // timeouts, no connection, DNS failure, 5xx - is transient: the device
       // may simply be offline, and logging the user out for that is the
       // exact bug this guards against.
-      if (status == 401 || status == 403) {
+      //
+      // Only 401: that is the one status `/auth/refresh` answers a dead or
+      // revoked token with. A 403 is not something it ever sends - it is a
+      // firewall or bot challenge in front of the server - and used to sign
+      // readers out for it.
+      if (status == 401) {
         return const RefreshResult(null);
       }
       throw const _TransientRefreshFailure();
@@ -220,7 +309,11 @@ class ApiClient {
 /// (an explicit 401/403 from `/auth/refresh`, or none was stored at all).
 class RefreshResult {
   final String? accessToken;
-  const RefreshResult(this.accessToken);
+
+  /// False for "no refresh token stored": a reason to fail the request at
+  /// hand, but not to announce an expired session from a proactive refresh.
+  final bool definitive;
+  const RefreshResult(this.accessToken, {this.definitive = true});
 }
 
 /// Thrown when refresh could not reach a definitive answer (network error,

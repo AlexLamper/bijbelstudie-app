@@ -148,12 +148,9 @@ class GuideState {
     this.sheetOpen = false,
     this.editorOpen = false,
     this.verse,
-    this.startXp,
-    this.rewardLoading = false,
-    this.rewardXp,
   });
 
-  /// True from the first step until the reward card is closed. Other
+  /// True from the first step until the guide ends. Other
   /// surfaces (the Pro promo, the rating prompt, the reader's auto-hiding
   /// bars) stand back while it is.
   final bool active;
@@ -179,7 +176,9 @@ class GuideState {
 
   final Map<GuideStepId, GuideOutcome> outcomes;
 
-  /// Past the last step: the reward card is up.
+  /// Past the last step with at least one step done: the guide's reward is
+  /// due. Transient - the controller claims it and ends the guide at once
+  /// (the "Klaar! Je boom groeit mee" card is gone, Dec 2026).
   final bool finishing;
 
   final bool sheetOpen;
@@ -188,15 +187,6 @@ class GuideState {
   /// The verse last long-pressed, so the assistant step can offer a question
   /// about that verse.
   final int? verse;
-
-  /// The account's XP when the guide started, so the reward card can grow the
-  /// tree from where it stood before the guide's own XP.
-  final int? startXp;
-
-  final bool rewardLoading;
-
-  /// XP the guide's reward actually paid, once the server confirmed it.
-  final int? rewardXp;
 
   GuideStep? get step =>
       active && !finishing && index >= 0 && index < kGuideSteps.length ? kGuideSteps[index] : null;
@@ -232,8 +222,6 @@ class GuideState {
     bool? sheetOpen,
     bool? editorOpen,
     int? verse,
-    bool? rewardLoading,
-    int? rewardXp,
   }) {
     return GuideState(
       active: active ?? this.active,
@@ -248,9 +236,6 @@ class GuideState {
       sheetOpen: sheetOpen ?? this.sheetOpen,
       editorOpen: editorOpen ?? this.editorOpen,
       verse: verse ?? this.verse,
-      startXp: startXp,
-      rewardLoading: rewardLoading ?? this.rewardLoading,
-      rewardXp: rewardXp ?? this.rewardXp,
     );
   }
 }
@@ -258,8 +243,8 @@ class GuideState {
 class GuideMachine {
   const GuideMachine._();
 
-  static GuideState start({bool replay = false, int? startXp}) =>
-      GuideState(active: true, replay: replay, startXp: startXp);
+  static GuideState start({bool replay = false}) =>
+      GuideState(active: true, replay: replay);
 
   /// Applies one signal. Only tasks of the current step can be completed, and
   /// a step that is already done stays done until Volgende.
@@ -304,7 +289,7 @@ class GuideMachine {
     return _advance(state, step.id, GuideOutcome.skipped);
   }
 
-  /// Stopped outright, or the reward card closed.
+  /// Stopped outright, or past the last step.
   static GuideState end(GuideState state) => GuideState(
     sheetOpen: state.sheetOpen,
     editorOpen: state.editorOpen,
@@ -321,7 +306,6 @@ class GuideMachine {
       sheetOpen: state.sheetOpen,
       editorOpen: state.editorOpen,
       verse: state.verse,
-      startXp: state.startXp,
     );
     if (index < kGuideSteps.length) return reset;
     // Past the last step. A reward is for doing something: a guide that was

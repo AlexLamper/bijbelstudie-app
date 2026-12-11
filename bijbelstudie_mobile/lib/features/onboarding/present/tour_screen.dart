@@ -1,10 +1,12 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
-import '../../progress_tree/present/progress_tree_providers.dart';
+import '../../dashboard/present/streak_popup.dart';
 import 'tour_controller.dart';
 
 /// `/tour` - the entry point to the onboarding guide.
@@ -30,10 +32,13 @@ class _TourScreenState extends ConsumerState<TourScreen> {
   @override
   void initState() {
     super.initState();
-    WidgetsBinding.instance.addPostFrameCallback((_) => _launch());
+    WidgetsBinding.instance.addPostFrameCallback((_) => unawaited(_launch()));
   }
 
-  void _launch() {
+  /// True while the streak popup is up, so no loader spins behind it.
+  bool _popup = false;
+
+  Future<void> _launch() async {
     if (!mounted) return;
 
     // Reached by push (a replay from Profiel) or by go (straight after setup,
@@ -41,18 +46,33 @@ class _TourScreenState extends ConsumerState<TourScreen> {
     // `go` replaces the whole stack, this route included: popping back to it
     // would land on a blank launcher.
     final replay = context.canPop();
+
+    // A new account sees its streak first ("Je leesreeks"), and the guide
+    // starts once that is closed - the guide runs on the Bijbel tab and Start
+    // stands back while it does, so this is the popup's only chance on day
+    // one. Once a day, shared with Start (`streak_popup.dart`).
+    if (!replay) {
+      setState(() => _popup = true);
+      try {
+        await showStreakPopupBeforeTour(context, ref);
+      } catch (_) {
+        // The popup is a nicety; it must never keep the guide from starting.
+      }
+      if (!mounted) return;
+    }
+
     startGuidedTour(ref, replay: replay);
     context.go('/study');
   }
 
   @override
   Widget build(BuildContext context) {
-    // Never seen for more than a frame. It exists so the route has something
-    // to build, and it is on brand rather than blank in case a slow frame
-    // makes it visible.
+    // Never seen for more than a frame (or behind the streak popup). It exists
+    // so the route has something to build, and it is on brand rather than
+    // blank in case a slow frame makes it visible.
     return Scaffold(
       backgroundColor: AppTheme.paper,
-      body: Center(child: AppLoader()),
+      body: _popup ? const SizedBox.expand() : Center(child: AppLoader()),
     );
   }
 }
@@ -62,8 +82,5 @@ class _TourScreenState extends ConsumerState<TourScreen> {
 /// Kept next to the route so both ways in agree about what "start the guide"
 /// means. The guide puts the app on its first step's screen itself.
 void startGuidedTour(WidgetRef ref, {bool replay = false}) {
-  // Warms the tree, so the guide can note where it stood and the reward
-  // card can grow it from there.
-  ref.read(treeStateProvider);
   ref.read(tourControllerProvider.notifier).start(replay: replay);
 }

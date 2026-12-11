@@ -111,6 +111,48 @@ final streakEchoProvider = NotifierProvider<StreakEchoNotifier, StreakEcho?>(
   StreakEchoNotifier.new,
 );
 
+/// The streak as every screen shows it.
+class StreakView {
+  const StreakView({
+    required this.streak,
+    required this.freezes,
+    required this.freezeHolding,
+  });
+
+  final int streak;
+  final int freezes;
+  final bool freezeHolding;
+}
+
+/// The one streak the app shows - the Start header, Profiel's "Leesreeks"
+/// tile, the streak popup and the bookcase ladder all read this.
+///
+/// It used to be two: Start read `/dashboard` (plus the [StreakEcho] of the
+/// last read), Profiel read the progress tree's `/levensboom` payload. The tree
+/// is fetched once and cached, and nothing moves its streak when a chapter is
+/// read, so a brand-new account that read its first chapter in the guide saw
+/// "1" on Start and "0 dagen" on Profiel. Both numbers are the server's own
+/// (`currentStreak` in the website's `lib/streak.ts`); this picks the freshest
+/// of them in one place: the echo of the last write when there is one, else
+/// the dashboard payload. Null until the dashboard has loaded.
+final currentStreakProvider = Provider.autoDispose<StreakView?>((ref) {
+  final echo = ref.watch(streakEchoProvider);
+  final data = ref.watch(dashboardProvider).value;
+  if (echo != null) {
+    return StreakView(
+      streak: echo.streak,
+      freezes: echo.freezes,
+      freezeHolding: echo.freezeHolding,
+    );
+  }
+  if (data == null) return null;
+  return StreakView(
+    streak: data.streak,
+    freezes: data.freezes,
+    freezeHolding: data.freezeHolding,
+  );
+});
+
 /// Today's verse in one translation, for when the reader's translation is not
 /// the one `/dashboard` answered in - switched in the reader since, or the
 /// setting still coming off disk when the tab loaded. One small request, cached

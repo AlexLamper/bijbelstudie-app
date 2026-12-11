@@ -8,6 +8,7 @@ import '../../../core/ui/app_widgets.dart';
 import '../../progress_tree/present/progress_tree_providers.dart';
 import '../../studies/present/studies_providers.dart';
 import '../data/dashboard_models.dart';
+import 'dashboard_providers.dart';
 
 /// The detail panel behind the header streak/week-goal ring
 /// (`HomeStreakIndicator`). Says, in plain Dutch and as briefly as it can,
@@ -44,6 +45,39 @@ Future<void> showStreakDetailSheet(
   );
 }
 
+/// The same sheet as the daily streak popup (`streak_popup.dart`): it opens on
+/// its own rather than from a tap, so it follows [currentStreakProvider] and
+/// the dashboard's week strip while it is up - the payload behind it may still
+/// be landing - and its one button only closes it ([dismissLabel]), because
+/// whatever comes next (the guide, Start) is the caller's to decide.
+Future<void> showStreakPopupSheet(
+  BuildContext context, {
+  required CadenceInfo cadence,
+  required int completionsThisWeek,
+  required String dismissLabel,
+}) {
+  return showModalBottomSheet<void>(
+    context: context,
+    isScrollControlled: true,
+    showDragHandle: true,
+    builder: (_) => Consumer(
+      builder: (context, ref, _) {
+        final current = ref.watch(currentStreakProvider);
+        final data = ref.watch(dashboardProvider).value;
+        return _StreakDetailSheet(
+          cadence: cadence,
+          streak: current?.streak ?? 0,
+          freezes: current?.freezes ?? 0,
+          freezeHolding: current?.freezeHolding ?? false,
+          completionsThisWeek: completionsThisWeek,
+          weekDays: data?.weekDays ?? const [],
+          dismissLabel: dismissLabel,
+        );
+      },
+    ),
+  );
+}
+
 const _kWeekdayLabels = ['Ma', 'Di', 'Wo', 'Do', 'Vr', 'Za', 'Zo'];
 
 /// The header mark is 48; the sheet shows the same icon, plain, at this size.
@@ -60,7 +94,11 @@ class _StreakDetailSheet extends ConsumerWidget {
     required this.freezeHolding,
     required this.completionsThisWeek,
     required this.weekDays,
+    this.dismissLabel,
   });
+
+  /// Set for the popup: the button only closes the sheet, with this label.
+  final String? dismissLabel;
 
   final CadenceInfo cadence;
   final int streak;
@@ -99,7 +137,10 @@ class _StreakDetailSheet extends ConsumerWidget {
     if (_isWeekGoal) {
       return '$completionsThisWeek van de ${cadence.weekGoalTarget} keer deze week';
     }
-    return streak > 0 ? '$streak ${_dayWord(streak)} op rij' : 'Nog geen reeks';
+    if (streak > 0) return '$streak ${_dayWord(streak)} op rij';
+    // The popup opens on its own, a brand-new account included: an invitation
+    // reads better there than a bare "nothing yet".
+    return dismissLabel != null ? 'Lees vandaag een hoofdstuk en je reeks begint' : 'Nog geen reeks';
   }
 
   /// What the vriesdag line says. Three states, because all three are worth
@@ -232,6 +273,13 @@ class _StreakDetailSheet extends ConsumerWidget {
               ),
             ],
             const SizedBox(height: 20),
+            if (dismissLabel != null)
+              SiteButton(
+                label: dismissLabel!,
+                trailingIcon: Icons.arrow_forward,
+                onPressed: () => Navigator.of(context).pop(),
+              )
+            else
             SiteButton(
               label: pick != null ? 'Verder met ${pick.study.title}' : 'Bekijk bijbelstudies',
               trailingIcon: Icons.arrow_forward,

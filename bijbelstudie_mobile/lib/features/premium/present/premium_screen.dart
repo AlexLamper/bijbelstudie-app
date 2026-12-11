@@ -47,13 +47,13 @@ class PremiumScreen extends ConsumerStatefulWidget {
   final PaywallGate? gate;
 
   /// The paywall step at the end of the setup wizard (`?onboarding=1`). It
-  /// opens with "Begin direct met je BijbelStudie", has no X - the way on is a
+  /// opens with "Begin direct met Bijbelstudie", has no X - the way on is a
   /// quiet "Ga verder met de gratis versie" link that appears after a few
   /// seconds - and leaving or buying goes on to the tour rather than back.
   final bool onboarding;
 
-  /// The onboarding headline (Alex, 29 Oct).
-  static const onboardingHeadline = 'Begin direct met je BijbelStudie';
+  /// The onboarding headline (Alex, 29 Oct; reworded Dec 2026).
+  static const onboardingHeadline = 'Begin direct met Bijbelstudie';
 
   @override
   ConsumerState<PremiumScreen> createState() => _PremiumScreenState();

@@ -4,10 +4,19 @@ import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 /// Token storage. On iOS this is the Keychain, which is what App Review
 /// expects for anything that grants account access.
 ///
-/// Two tokens, not one: a 15-minute access token that is sent with every
-/// request, and a 90-day opaque refresh token that is sent to exactly one
-/// endpoint. A single long-lived token would be a password that never expires
-/// and cannot be revoked from the server.
+/// Two tokens, not one: a short-lived access token that is sent with every
+/// request, and a long-lived opaque refresh token (400 days, renewed on every
+/// use, so an app that is opened now and then stays signed in for good) that
+/// is sent to exactly one endpoint. A single long-lived token would be a
+/// password that never expires and cannot be revoked from the server.
+///
+/// A read that FAILS is not a read that found nothing. The Keychain refuses
+/// reads while an iPhone is still locked after a reboot, and iOS "prewarms"
+/// apps in the background exactly then; Android's KeyStore can be briefly
+/// unavailable too. This class used to answer such a failure with null and
+/// then delete the entry - which signed the reader out for good, the most
+/// likely reason behind "my session keeps expiring". Now a failed read keeps
+/// the entry, says so ([lastReadFailed]), and the next read tries again.
 class AuthLocalStorage {
   final FlutterSecureStorage _storage;
 
@@ -38,12 +47,26 @@ class AuthLocalStorage {
     await _storage.write(key: _tokenKey, value: token);
   }
 
+  /// True when the last read of either token could not be completed (as
+  /// opposed to finding no token). A session is assumed to exist then: an
+  /// entry that is absent reads as null without an error, so only a stored
+  /// one can fail to read.
+  bool get lastReadFailed => _lastReadFailed;
+  bool _lastReadFailed = false;
+
+  /// The access token, or null when there is none - or when it could not be
+  /// read right now ([lastReadFailed]); that answer is not remembered, so the
+  /// next call reads again.
   Future<String?> getToken() async {
     if (_tokenLoaded) return _token;
-    final value = await _read(_tokenKey);
-    _token = value;
-    _tokenLoaded = true;
-    return value;
+    try {
+      final value = await _read(_tokenKey);
+      _token = value;
+      _tokenLoaded = true;
+      return value;
+    } on SecureStorageUnavailable {
+      return null;
+    }
   }
 
   Future<void> deleteToken() async {
@@ -56,35 +79,37 @@ class AuthLocalStorage {
     await _storage.write(key: _refreshKey, value: token);
   }
 
+  /// The refresh token, or null when none is stored.
+  ///
+  /// Throws [SecureStorageUnavailable] when it could not be read: the caller
+  /// must treat that as "try again later", never as "signed out".
   Future<String?> getRefreshToken() => _read(_refreshKey);
 
-  /// A read that can only answer "a token" or "no token", never hang and never
-  /// throw.
+  /// A read that answers "a token" or "no token", or throws
+  /// [SecureStorageUnavailable] - never hangs.
   ///
-  /// The Keychain/KeyStore is not a plain file. A restored Android backup, a
-  /// rotated or reset KeyStore, a device still locked after boot, or a missing
-  /// plugin all make `read` throw a `PlatformException` - and the splash screen
-  /// awaits this before it can route anywhere, so an unhandled throw here is
-  /// the whole app never getting past its loading bar. An entry we cannot
-  /// decrypt is worth exactly as much as no entry: the user signs in again.
-  ///
-  /// The deadline covers the other half of the same failure: a platform channel
-  /// that never answers is indistinguishable from one that answers slowly, and
-  /// only one of the two is survivable without a timeout.
+  /// The Keychain/KeyStore is not a plain file. A device still locked after
+  /// boot (iOS prewarming launches apps then), a KeyStore that is briefly
+  /// busy, or a platform channel that does not answer all make `read` throw or
+  /// stall. Each is retried a couple of times, and the entry is NEVER deleted
+  /// on failure: deleting it is what used to turn a locked phone into a
+  /// signed-out reader. The deadline keeps a channel that never answers from
+  /// holding up the splash screen.
   Future<String?> _read(String key) async {
-    try {
-      return await _storage
-          .read(key: key)
-          .timeout(const Duration(seconds: 5));
-    } catch (e) {
-      debugPrint('[AuthLocalStorage] read of $key failed: $e');
-      // Drop the unreadable entry so the next launch does not pay for it
-      // again. Best-effort: a keystore that cannot read may not delete either.
+    Object? lastError;
+    for (var attempt = 0; attempt < 3; attempt++) {
+      if (attempt > 0) await Future<void>.delayed(Duration(milliseconds: 250 * attempt));
       try {
-        await _storage.delete(key: key).timeout(const Duration(seconds: 5));
-      } catch (_) {}
-      return null;
+        final value = await _storage.read(key: key).timeout(const Duration(seconds: 4));
+        _lastReadFailed = false;
+        return value;
+      } catch (e) {
+        lastError = e;
+      }
     }
+    debugPrint('[AuthLocalStorage] read of $key failed: $lastError');
+    _lastReadFailed = true;
+    throw SecureStorageUnavailable(lastError);
   }
 
   Future<void> deleteRefreshToken() async {
@@ -95,4 +120,15 @@ class AuthLocalStorage {
     await deleteToken();
     await deleteRefreshToken();
   }
+}
+
+/// The secure store could not be read right now. Not the same as "no token":
+/// the caller keeps the session and tries again later.
+class SecureStorageUnavailable implements Exception {
+  const SecureStorageUnavailable(this.cause);
+
+  final Object? cause;
+
+  @override
+  String toString() => 'SecureStorageUnavailable($cause)';
 }

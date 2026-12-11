@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import 'package:flutter/cupertino.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -10,6 +11,7 @@ import '../../../core/analytics/analytics.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../auth/domain/display_name.dart';
 import '../../auth/present/auth_controller.dart';
+import '../../bible/domain/bible_models.dart';
 import '../../bible/present/bible_providers.dart';
 import '../../dashboard/present/dashboard_providers.dart';
 import '../../premium/data/paywall_goal.dart';
@@ -131,6 +133,7 @@ class _SetupFlowScreenState extends ConsumerState<SetupFlowScreen> {
 
   void _next() {
     if (_index == 2) unawaited(_persistName());
+    if (_index == 5) unawaited(_applyReminder());
     if (_index == _stepCount - 1) {
       _finish();
       return;
@@ -157,6 +160,26 @@ class _SetupFlowScreenState extends ConsumerState<SetupFlowScreen> {
         ),
       );
     }
+  }
+
+  /// Applies the "Wanneer wil je lezen?" answer: the exact time as the daily
+  /// reminder (`app.dailyReminderMinutes`) and the morning notification slot,
+  /// both in minutes past midnight. "Ik kies later" changes nothing: no
+  /// reminder is set, and none is switched off either.
+  Future<void> _applyReminder() async {
+    final minutes = ref.read(setupReminderProvider);
+    final hh = minutes == null ? '' : '${minutes ~/ 60}'.padLeft(2, '0');
+    final mm = minutes == null ? '' : '${minutes % 60}'.padLeft(2, '0');
+    ref.read(analyticsProvider).track(
+      AnalyticsEvents.onboardingAnswer,
+      {'step': 'reminder', 'answer': minutes == null ? 'later' : '$hh:$mm'},
+    );
+    if (minutes == null || kIsWeb) return;
+    await ref.read(readingSettingsProvider.notifier).setDailyReminder(minutes);
+    final prefs = ref.read(notificationPrefsProvider.notifier);
+    await prefs.setMorningMinutes(minutes);
+    await prefs.setMasterEnabled(true);
+    await prefs.setPendingPermissionRequest(true);
   }
 
   Future<void> _finish() async {
@@ -271,7 +294,7 @@ class _SetupFlowScreenState extends ConsumerState<SetupFlowScreen> {
       null,
       'experience',
       'translation',
-      'reminder',
+      null, // The reminder wheel always has a value (or "Ik kies later").
       null,
       null,
     ];
@@ -526,13 +549,26 @@ class _NameStepState extends ConsumerState<_NameStep> {
 class _TranslationStep extends ConsumerWidget {
   const _TranslationStep();
 
+  /// Every Dutch translation the reader serves this app, in the reader's own
+  /// order (`VersionCatalog`) and with the server's names. Shown as-is while
+  /// the version list loads; once it is in, anything the server does not serve
+  /// this client drops out and a Dutch translation added to the server later
+  /// is appended after these.
   static const _choices = [
     ('statenvertaling', 'Statenvertaling'),
     ('hsv', 'Herziene Statenvertaling'),
     ('openvertaling', 'OpenVertaling'),
-    ('nbg51', 'NBG 1951'),
-    (null, 'Weet ik nog niet'),
+    ('nbg51', 'NBG-vertaling 1951'),
+    ('canisiusbijbel', 'Canisiusbijbel 1939'),
+    ('heilige_schrift_1917', 'De Heilige Schrift 1917'),
   ];
+
+  /// Answer index for "Weet ik nog niet". Answers are stored as stable keys,
+  /// not list positions, so the list filling in after loading never moves a
+  /// pick: a known choice is its index in [_choices], a server-only extra is
+  /// [_extraBase] plus its position among the extras.
+  static const _unsure = -1;
+  static const _extraBase = 100;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -540,14 +576,21 @@ class _TranslationStep extends ConsumerWidget {
     // licensed ones depend on the copy-guard capability). While loading or on
     // error, show the full list - picking one that turns out to be missing
     // simply leaves the reader on its default.
-    final available = ref
-        .watch(bibleVersionsProvider)
-        .value
-        ?.map((v) => v.id)
-        .toSet();
-    final choices = [
-      for (final c in _choices)
-        if (c.$1 == null || available == null || available.contains(c.$1)) c,
+    final versions = ref.watch(bibleVersionsProvider).value;
+    final available = versions?.map((v) => v.id).toSet();
+    final known = {for (final c in _choices) c.$1};
+    final extras = [
+      for (final v in versions ?? const <BibleSource>[])
+        if (v.language == 'nl' && !known.contains(v.id)) (v.id, v.name),
+    ];
+    // (answer key, translation id or null for unsure, label)
+    final choices = <(int, String?, String)>[
+      for (var i = 0; i < _choices.length; i++)
+        if (available == null || available.contains(_choices[i].$1))
+          (i, _choices[i].$1, _choices[i].$2),
+      for (var i = 0; i < extras.length; i++)
+        (_extraBase + i, extras[i].$1, extras[i].$2),
+      (_unsure, null, 'Weet ik nog niet'),
     ];
     final picked = ref.watch(
       setupAnswersProvider.select((a) => a['translation']),
@@ -559,13 +602,15 @@ class _TranslationStep extends ConsumerWidget {
         const SizedBox(height: 10),
         Text('Je kunt later altijd wisselen.', style: onboardingSub),
         const SizedBox(height: 24),
-        for (var i = 0; i < choices.length; i++) ...[
+        for (final choice in choices) ...[
           OnboardingOption(
-            label: choices[i].$2,
-            selected: picked == i,
+            label: choice.$3,
+            selected: picked == choice.$1,
             onTap: () {
-              ref.read(setupAnswersProvider.notifier).set('translation', i);
-              final id = choices[i].$1;
+              ref
+                  .read(setupAnswersProvider.notifier)
+                  .set('translation', choice.$1);
+              final id = choice.$2;
               ref.read(analyticsProvider).track(
                 AnalyticsEvents.onboardingAnswer,
                 {'step': 'translation', 'answer': id ?? 'unsure'},
@@ -586,28 +631,43 @@ class _TranslationStep extends ConsumerWidget {
   }
 }
 
+/// The reading time picked on the "Wanneer wil je lezen?" step, in minutes
+/// past midnight, or null for "Ik kies later". Above the screen like the other
+/// answers, so a remount keeps the wheel where it was.
+class SetupReminderController extends Notifier<int?> {
+  @override
+  int? build() => kDefaultMorningMinutes;
+
+  void set(int? minutes) => state = minutes;
+}
+
+final setupReminderProvider = NotifierProvider<SetupReminderController, int?>(
+  SetupReminderController.new,
+);
+
 /// Only collects the time and the intent; the OS permission is asked later,
 /// after the first lesson (`RETENTION_PLAN.md` §4.6).
-class _ReminderStep extends ConsumerWidget {
+///
+/// A 24-hour wheel (hours and minutes) instead of fixed presets. The time is
+/// applied when the reader taps "Doorgaan" (see [_SetupFlowScreenState._next]),
+/// not on every tick of the wheel.
+class _ReminderStep extends ConsumerStatefulWidget {
   const _ReminderStep();
 
-  static const _presets = [
-    ('Bij het opstaan - 07:00', 7 * 60),
-    ('Na het ontbijt - 08:00', 8 * 60),
-    ('In de avond - 20:00', 20 * 60),
-  ];
+  @override
+  ConsumerState<_ReminderStep> createState() => _ReminderStepState();
+}
 
-  Future<void> _set(WidgetRef ref, int minutes) async {
-    await ref.read(readingSettingsProvider.notifier).setDailyReminder(minutes);
-    final prefs = ref.read(notificationPrefsProvider.notifier);
-    await prefs.setMorningMinutes(minutes);
-    await prefs.setMasterEnabled(true);
-    await prefs.setPendingPermissionRequest(true);
-  }
+class _ReminderStepState extends ConsumerState<_ReminderStep> {
+  /// Where the wheel stands, kept while "Ik kies later" is on so turning it
+  /// off again brings back the same time.
+  late int _wheelMinutes =
+      ref.read(setupReminderProvider) ?? kDefaultMorningMinutes;
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final picked = ref.watch(setupAnswersProvider.select((a) => a['reminder']));
+  Widget build(BuildContext context) {
+    final later = ref.watch(setupReminderProvider) == null;
+    final initial = DateTime(2000, 1, 1, _wheelMinutes ~/ 60, _wheelMinutes % 60);
     return _StepScroll(
       children: [
         Text('Wanneer wil je lezen?', style: onboardingHeading()),
@@ -617,20 +677,51 @@ class _ReminderStep extends ConsumerWidget {
           style: onboardingSub,
         ),
         const SizedBox(height: 24),
-        for (var i = 0; i <= _presets.length; i++) ...[
-          OnboardingOption(
-            label: i < _presets.length ? _presets[i].$1 : 'Ik kies later',
-            selected: picked == i,
-            onTap: () {
-              ref.read(setupAnswersProvider.notifier).set('reminder', i);
-              // "Ik kies later" changes nothing: no reminder is set, and none
-              // is switched off either.
-              if (i < _presets.length && !kIsWeb)
-                unawaited(_set(ref, _presets[i].$2));
-            },
+        AnimatedOpacity(
+          duration: const Duration(milliseconds: 160),
+          opacity: later ? 0.45 : 1,
+          child: Container(
+            height: 200,
+            decoration: BoxDecoration(
+              color: AppTheme.paperRaised,
+              borderRadius: BorderRadius.circular(10),
+              border: Border.all(color: AppTheme.rule),
+            ),
+            clipBehavior: Clip.antiAlias,
+            child: CupertinoTheme(
+              data: CupertinoThemeData(
+                brightness: Theme.of(context).brightness,
+                textTheme: CupertinoTextThemeData(
+                  dateTimePickerTextStyle: TextStyle(
+                    fontFamily: AppTheme.sansFontName,
+                    fontSize: 24,
+                    fontWeight: FontWeight.w600,
+                    color: AppTheme.ink,
+                  ),
+                ),
+              ),
+              child: CupertinoDatePicker(
+                mode: CupertinoDatePickerMode.time,
+                use24hFormat: true,
+                initialDateTime: initial,
+                onDateTimeChanged: (t) {
+                  _wheelMinutes = t.hour * 60 + t.minute;
+                  // Scrolling the wheel is a choice for a time, so it also
+                  // switches "Ik kies later" off again.
+                  ref.read(setupReminderProvider.notifier).set(_wheelMinutes);
+                },
+              ),
+            ),
           ),
-          const SizedBox(height: 10),
-        ],
+        ),
+        const SizedBox(height: 12),
+        OnboardingOption(
+          label: 'Ik kies later',
+          selected: later,
+          onTap: () => ref
+              .read(setupReminderProvider.notifier)
+              .set(later ? _wheelMinutes : null),
+        ),
       ],
     );
   }

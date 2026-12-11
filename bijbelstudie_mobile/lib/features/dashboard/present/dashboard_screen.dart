@@ -113,7 +113,8 @@ class _DashboardBody extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final hasArchivedVerse =
         ref.watch(dailyVerseStoreProvider).history.isNotEmpty;
-    final echo = ref.watch(streakEchoProvider);
+    // The one streak every screen shows - see [currentStreakProvider].
+    final streak = ref.watch(currentStreakProvider);
     final hasResume = watchResume(
           ref,
           server: data.resume,
@@ -141,11 +142,11 @@ class _DashboardBody extends ConsumerWidget {
           titleMaxLines: 2,
           trailing: HomeHeaderActions(
             streak: HomeStreakIndicator(
-              // The echo wins when there is one: a chapter read in this
-              // session advanced the streak after this payload was built.
-              serverStreak: echo?.streak ?? data.streak,
-              freezes: echo?.freezes ?? data.freezes,
-              freezeHolding: echo?.freezeHolding ?? data.freezeHolding,
+              // The echo of a write in this session wins over this payload
+              // inside [currentStreakProvider], for Profiel as much as here.
+              serverStreak: streak?.streak ?? data.streak,
+              freezes: streak?.freezes ?? data.freezes,
+              freezeHolding: streak?.freezeHolding ?? data.freezeHolding,
               weekDays: data.weekDays,
             ),
           ),

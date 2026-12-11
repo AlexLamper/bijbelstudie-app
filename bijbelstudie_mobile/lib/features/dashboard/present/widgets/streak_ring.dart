@@ -53,7 +53,11 @@ class HomeStreakIndicator extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final cadence = _resolveCadence(ref);
+    // Watched here so the pill follows a study starting or ending; the
+    // resolver itself only reads, so the popup can call it from a callback.
+    ref.watch(studyEnrollmentsProvider);
+    ref.watch(studyPlansProvider);
+    final cadence = resolveStreakCadence(ref);
 
     if (cadence.model == RetentionModel.weekGoal) {
       final store = ref.watch(retentionStoreProvider);
@@ -108,29 +112,32 @@ class HomeStreakIndicator extends ConsumerWidget {
       ),
     );
   }
+}
 
-  CadenceInfo _resolveCadence(WidgetRef ref) {
-    final enrollments = ref.watch(studyEnrollmentsProvider).value ?? const {};
-    final plans = ref.watch(studyPlansProvider);
+/// Whether this reader is on a daily streak or a week goal - their running
+/// study's rhythm, else a started plan's cadence, else the daily streak. Shared
+/// by the header pill and the daily streak popup so both explain the same thing.
+CadenceInfo resolveStreakCadence(WidgetRef ref) {
+  final enrollments = ref.read(studyEnrollmentsProvider).value ?? const {};
+  final plans = ref.read(studyPlansProvider);
 
-    for (final e in enrollments.values) {
-      if (e.isActive && !e.isCompleted) {
-        return cadenceFrom(
-          rhythm: e.rhythm,
-          reminderDays: e.reminderDays,
-          startedAt: e.startedAt,
-        );
-      }
+  for (final e in enrollments.values) {
+    if (e.isActive && !e.isCompleted) {
+      return cadenceFrom(
+        rhythm: e.rhythm,
+        reminderDays: e.reminderDays,
+        startedAt: e.startedAt,
+      );
     }
-    StudyPlan? plan;
-    for (final p in plans.values) {
-      if (p.started) plan = p;
-    }
-    if (plan != null) {
-      return cadenceFrom(localCadence: plan.cadence, startedAt: plan.startedAt);
-    }
-    return const CadenceInfo(model: RetentionModel.dailyStreak, remind: false);
   }
+  StudyPlan? plan;
+  for (final p in plans.values) {
+    if (p.started) plan = p;
+  }
+  if (plan != null) {
+    return cadenceFrom(localCadence: plan.cadence, startedAt: plan.startedAt);
+  }
+  return const CadenceInfo(model: RetentionModel.dailyStreak, remind: false);
 }
 
 /// The ripple, tooltip and semantics that make [HomeStreakIndicator] read as

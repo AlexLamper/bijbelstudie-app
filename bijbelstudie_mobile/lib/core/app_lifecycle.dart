@@ -1,7 +1,10 @@
+import 'dart:async';
+
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../features/auth/present/auth_controller.dart';
 import '../features/daily_goal/data/reading_clock.dart';
 import '../features/daily_goal/present/daily_goal_providers.dart';
 import '../features/progress_tree/present/progress_tree_providers.dart';
@@ -27,6 +30,7 @@ class _AppLifecycleObserver with WidgetsBindingObserver {
     if (kIsWeb) return;
     switch (state) {
       case AppLifecycleState.resumed:
+        _refreshSession(_ref);
         _onForeground(_ref);
         // The tree wilts with time, not with what the app did, so a session
         // resumed the next morning has to re-read it or the reader sees
@@ -73,6 +77,18 @@ final appLifecycleProvider = Provider<void>((ref) {
 
   if (isForegroundState(binding.lifecycleState)) _onForeground(ref);
 });
+
+/// Renews the session ahead of the first request on every foreground, so a
+/// phone that was away for days comes back signed in with a fresh access token
+/// and a refresh token whose lifetime starts over - see
+/// [ApiClient.refreshIfStale]. Never signs out for a network hiccup.
+void _refreshSession(Ref ref) {
+  try {
+    unawaited(ref.read(apiClientProvider).refreshIfStale());
+  } catch (e) {
+    debugPrint('[Lifecycle] session refresh failed: $e');
+  }
+}
 
 /// Only `resumed` is the reader looking at the app; `null` (not reported
 /// yet), `inactive`, `hidden` and `paused` are not.

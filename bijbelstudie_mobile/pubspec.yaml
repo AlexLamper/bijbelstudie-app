@@ -103,6 +103,11 @@ flutter:
     # Background music (Pro): six public-domain / CC0 loops, ~9 MB. Sources
     # and licences in lib/features/music/data/music_tracks.dart.
     - assets/music/
+    # Widget tutorial: the iOS clip as silent H.264 for native Picture-in-
+    # Picture (AppDelegate.swift), and both platforms as animated WebP for the
+    # in-app sheet (Image.asset, so no video_player - whose iOS side needs
+    # iOS 15 while this app targets 13). Rendered by a script, no footage.
+    - assets/videos/
   fonts:
     # Body / UI face used on www.bijbelstudie.io (--font-sans).
     - family: Inter

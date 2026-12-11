@@ -7,7 +7,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../../onboarding/present/tour_controller.dart';
 import 'daily_goal_providers.dart';
 import '../../../core/theme/app_theme.dart';
-import '../../onboarding/present/onboarding_ui.dart';
+import '../../../core/ui/primary_button.dart';
 import 'daily_goal_setup_step.dart';
 
 /// Asks the daily goal once, on Start, instead of in the onboarding (Alex,
@@ -60,8 +60,8 @@ class _DailyGoalFirstAskState extends ConsumerState<DailyGoalFirstAsk> {
               const Flexible(child: DailyGoalSetupStep()),
               Padding(
                 padding: const EdgeInsets.fromLTRB(24, 0, 24, 16),
-                child: OnboardingCta(
-                  label: 'Klaar',
+                child: PrimaryButton(
+                  text: 'Klaar',
                   onPressed: () => Navigator.of(context).pop(),
                 ),
               ),

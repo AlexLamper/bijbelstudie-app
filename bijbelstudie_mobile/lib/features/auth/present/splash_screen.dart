@@ -9,6 +9,7 @@ import '../../../core/theme/app_theme.dart';
 import '../../bible/present/bible_providers.dart';
 import '../../onboarding/data/onboarding_gate.dart';
 import '../../onboarding/data/onboarding_storage.dart';
+import '../data/auth_local_storage.dart';
 import '../present/auth_controller.dart';
 
 class SplashScreen extends ConsumerStatefulWidget {
@@ -155,7 +156,23 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
 
     final storage = ref.read(authStorageProvider);
     final token = await _step('token read', storage.getToken, null);
-    final hasSession = token != null && token.isNotEmpty;
+    // A store that could not be read (an iPhone still locked after a reboot,
+    // a prewarmed launch) holds a session: an absent entry reads as null
+    // without failing. Going to /login there signed readers out who were not;
+    // the requests that follow read the token again once the store answers.
+    var hasSession = (token != null && token.isNotEmpty) || storage.lastReadFailed;
+    if (!hasSession) {
+      // No access token but a refresh token is still a session: the first
+      // request refreshes it. Unreadable counts as present, as above.
+      final refresh = await _step('refresh token read', () async {
+        try {
+          return await storage.getRefreshToken();
+        } on SecureStorageUnavailable {
+          return 'unreadable';
+        }
+      }, null);
+      hasSession = refresh != null && refresh.isNotEmpty;
+    }
     if (hasSession) _fallbackRoute = '/dashboard';
 
     if (hasSession) {
@@ -182,7 +199,18 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
       // is what tells the two failure modes apart: a generic offline hiccup
       // in restoreSession leaves the token alone and must still reach the
       // dashboard for offline reading, same as before.
-      final stillHasToken = await _step('token recheck', storage.getToken, token);
+      final stillHasToken = await _step('token recheck', () async {
+        final access = await storage.getToken();
+        if (access != null && access.isNotEmpty) return access;
+        if (storage.lastReadFailed) return 'unreadable';
+        // A refresh that failed for a transient reason (offline) leaves the
+        // refresh token in place - still a session, still the dashboard.
+        try {
+          return await storage.getRefreshToken();
+        } on SecureStorageUnavailable {
+          return 'unreadable';
+        }
+      }, token);
       if (stillHasToken == null || stillHasToken.isEmpty) {
         // Leave the watchdog armed rather than returning into nothing: this
         // branch hands the navigation to someone else, and if that redirect

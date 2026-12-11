@@ -79,11 +79,11 @@ class ProPaywallView extends StatelessWidget {
   /// A trial is on offer *and* the weekly plan (the one that has it) is selected.
   bool get _trialSelected => trial != null && !yearlySelected;
 
-  /// The billed amounts, localized by the store ("€ 99,99").
+  /// The billed amounts, localized by the store ("€ 79,99").
   final String yearlyPrice;
   final String weeklyPrice;
 
-  /// The subordinate per-week figures ("€ 1,92 per week"), or null while the
+  /// The subordinate per-week figures ("€ 1,54 per week"), or null while the
   /// store has not answered - no claim is made then.
   final String? yearlyPerWeek;
   final String? weeklyPerWeek;
@@ -225,7 +225,8 @@ class ProPaywallView extends StatelessWidget {
   }
 }
 
-/// The heading with "Studie" in the logo green wherever "BijbelStudie" appears.
+/// The heading, in the normal text colour throughout (Alex, Dec 2026: no
+/// green "Studie" in the paywall title any more).
 class _Headline extends StatelessWidget {
   const _Headline(this.text);
 
@@ -234,19 +235,7 @@ class _Headline extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final style = AppTheme.displaySmall.copyWith(fontSize: 26, height: 1.2, letterSpacing: -0.4);
-    final at = text.indexOf('BijbelStudie');
-    if (at < 0) return Text(text, style: style);
-    final split = at + 'Bijbel'.length;
-    return Text.rich(
-      TextSpan(
-        style: style,
-        children: [
-          TextSpan(text: text.substring(0, split)),
-          TextSpan(text: 'Studie', style: TextStyle(color: AppTheme.logoGreen)),
-          TextSpan(text: text.substring(split + 'Studie'.length)),
-        ],
-      ),
-    );
+    return Text(text, style: style);
   }
 }
 

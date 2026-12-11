@@ -11,7 +11,6 @@ import '../../../core/ui/app_widgets.dart';
 import '../../study/present/study_pane_controller.dart';
 import 'guide_cues.dart';
 import 'guide_hand.dart';
-import 'guide_reward_card.dart';
 import 'tour_controller.dart';
 
 /// Wraps the whole app so the guide can paint over every route, the bottom
@@ -259,14 +258,6 @@ class _GuideOverlayState extends ConsumerState<_GuideOverlay> with _Following {
     final media = MediaQuery.of(context);
     final reduced = media.disableAnimations;
 
-    if (guide.finishing) {
-      return _RewardLayer(
-        guide: guide,
-        reducedMotion: reduced,
-        onDone: controller.close,
-      );
-    }
-
     final step = guide.step;
     if (step == null) return const SizedBox.shrink();
 
@@ -346,52 +337,6 @@ class _GuideOverlayState extends ConsumerState<_GuideOverlay> with _Following {
       if (a[i] != b[i]) return false;
     }
     return true;
-  }
-}
-
-class _RewardLayer extends StatelessWidget {
-  const _RewardLayer({required this.guide, required this.reducedMotion, required this.onDone});
-
-  final GuideState guide;
-  final bool reducedMotion;
-  final VoidCallback onDone;
-
-  @override
-  Widget build(BuildContext context) {
-    final media = MediaQuery.of(context);
-    return Material(
-      type: MaterialType.transparency,
-      child: Stack(
-        children: [
-          // The one moment the guide holds the screen: it is the end, and the
-          // only thing left to do is the button on the card.
-          Positioned.fill(
-            child: GestureDetector(
-              behavior: HitTestBehavior.opaque,
-              onTap: () {},
-              child: const ColoredBox(color: Color(0xA80F172A)),
-            ),
-          ),
-          Positioned.fill(
-            child: SafeArea(
-              child: Center(
-                child: SingleChildScrollView(
-                  padding: const EdgeInsets.all(20),
-                  child: ConstrainedBox(
-                    constraints: BoxConstraints(maxWidth: 420, maxHeight: media.size.height),
-                    child: GuideRewardCard(
-                      guide: guide,
-                      onDone: onDone,
-                      reducedMotion: reducedMotion,
-                    ),
-                  ),
-                ),
-              ),
-            ),
-          ),
-        ],
-      ),
-    );
   }
 }
 

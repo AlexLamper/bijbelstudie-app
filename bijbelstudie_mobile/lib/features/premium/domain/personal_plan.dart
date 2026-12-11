@@ -181,7 +181,7 @@ class AccountLimits {
   /// Mirrors `FREE_LIMITS` in the website's lib/entitlements.ts.
   static const free = AccountLimits(
     aiDaily: 3,
-    notes: 10,
+    notes: 5,
     crossRefs: 2,
     studyChaptersPerDay: null,
     audioPerDay: 0,

@@ -3,8 +3,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/theme/app_theme.dart';
-import '../../onboarding/present/onboarding_ui.dart';
 import '../data/verse_widget_sync.dart';
+import 'widget_tutorial_sheet.dart';
 
 /// The home-screen widget as Flutter draws it: the daily verse card's look
 /// (`daily_verse_card.dart`) - the day's photo, a flat dark layer plus a
@@ -296,74 +296,19 @@ class WidgetPhonePreview extends StatelessWidget {
   }
 }
 
-/// "Stel mijn widget in". Android can pin the widget straight onto the home
-/// screen; iOS cannot, so it shows the three steps to add it by hand.
+/// "Stel mijn widget in".
+///
+/// - Android: the launcher's own "add widget" dialog
+///   (`AppWidgetManager.requestPinAppWidget`, through home_widget).
+/// - Everywhere else, and where pinning is not supported: the in-app sheet
+///   with the tutorial clip on a loop and the steps.
 Future<void> showWidgetSetup(BuildContext context, WidgetRef ref) async {
-  // Refresh what the widget shows before it is added.
-  await ref.read(verseWidgetSyncProvider).syncNow();
+  final widgetSync = ref.read(verseWidgetSyncProvider);
+  await widgetSync.syncNow();
   if (!kIsWeb && defaultTargetPlatform == TargetPlatform.android) {
-    final pinned = await ref.read(verseWidgetSyncProvider).requestPin();
+    final pinned = await widgetSync.requestPin();
     if (pinned) return;
   }
   if (!context.mounted) return;
-  await showModalBottomSheet<void>(
-    context: context,
-    backgroundColor: AppTheme.paperRaised,
-    shape: const RoundedRectangleBorder(
-      borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
-    ),
-    builder: (context) {
-      final ios = defaultTargetPlatform == TargetPlatform.iOS;
-      final steps = ios
-          ? const [
-              'Ga naar je beginscherm en houd een lege plek ingedrukt tot de apps gaan wiebelen.',
-              'Tik linksboven op Wijzig en dan op Voeg widget toe.',
-              'Zoek BijbelStudie, kies een formaat en tik op Voeg widget toe.',
-            ]
-          : const [
-              'Houd een lege plek op je beginscherm ingedrukt.',
-              'Tik op Widgets.',
-              'Zoek BijbelStudie en sleep de widget naar je beginscherm.',
-            ];
-      return SafeArea(
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(24, 24, 24, 16),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              Text('Zo zet je de widget neer', style: onboardingHeading()),
-              const SizedBox(height: 20),
-              for (var i = 0; i < steps.length; i++) ...[
-                Row(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Container(
-                      width: 28,
-                      height: 28,
-                      alignment: Alignment.center,
-                      decoration: BoxDecoration(color: AppTheme.tealTint, shape: BoxShape.circle),
-                      child: Text(
-                        '${i + 1}',
-                        style: TextStyle(
-                          fontFamily: AppTheme.sansFontName,
-                          fontWeight: FontWeight.w700,
-                          color: AppTheme.tealStrong,
-                        ),
-                      ),
-                    ),
-                    const SizedBox(width: 12),
-                    Expanded(child: Text(steps[i], style: onboardingSub)),
-                  ],
-                ),
-                const SizedBox(height: 14),
-              ],
-              const SizedBox(height: 10),
-              OnboardingCta(label: 'Begrepen', onPressed: () => Navigator.of(context).pop()),
-            ],
-          ),
-        ),
-      );
-    },
-  );
+  await showWidgetTutorialSheet(context);
 }

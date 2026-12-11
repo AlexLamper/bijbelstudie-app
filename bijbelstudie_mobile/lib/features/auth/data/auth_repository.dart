@@ -85,7 +85,13 @@ class AuthRepository {
   /// leaves a usable token on the device is worse than an orphaned row on the
   /// server, which expires on its own.
   Future<void> logout() async {
-    final refreshToken = await _localStorage.getRefreshToken();
+    String? refreshToken;
+    try {
+      refreshToken = await _localStorage.getRefreshToken();
+    } catch (_) {
+      // Unreadable right now: the local clear below still signs this device
+      // out; the server row expires on its own.
+    }
     if (refreshToken != null && refreshToken.isNotEmpty) {
       try {
         await _apiClient.dio.post('/auth/logout', data: {'refreshToken': refreshToken});
@@ -146,7 +152,7 @@ class AuthRepository {
   Future<User?> _post(String path, Map<String, dynamic> data, String fallbackMessage) async {
     try {
       final response = await _apiClient.dio.post(path, data: data);
-      return _processAuthResponse(response.data as Map<String, dynamic>);
+      return await _processAuthResponse(response.data as Map<String, dynamic>);
     } on DioException catch (e) {
       final body = e.response?.data;
       if (body is Map) {

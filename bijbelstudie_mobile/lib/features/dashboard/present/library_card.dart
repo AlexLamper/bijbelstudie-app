@@ -34,14 +34,15 @@ class LibraryCard extends StatelessWidget {
           Container(
             width: 38,
             height: 38,
+            // Neutral grey, not the brand green (Alex, Dec 2026).
             decoration: BoxDecoration(
-              color: AppTheme.tealSoft,
+              color: AppTheme.paperSunken,
               borderRadius: BorderRadius.circular(AppTheme.radiusMd),
             ),
             child: Icon(
               Icons.local_library_outlined,
               size: 20,
-              color: AppTheme.teal,
+              color: AppTheme.inkMuted,
             ),
           ),
           const SizedBox(width: 12),
