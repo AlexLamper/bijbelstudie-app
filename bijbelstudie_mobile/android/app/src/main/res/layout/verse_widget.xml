@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/verse_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/verse_widget_background"
+    android:clipToOutline="true">
+
+    <!-- The card the app drew (VerseWidgetCard). -->
+    <ImageView
+        android:id="@+id/verse_image"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:contentDescription="Tekst van de dag" />
+
+    <!-- Until the app has synced once. -->
+    <TextView
+        android:id="@+id/verse_placeholder"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:padding="16dp"
+        android:text="Open BijbelStudie om de tekst van de dag te laden"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:visibility="gone" />
+</FrameLayout>

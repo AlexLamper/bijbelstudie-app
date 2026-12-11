@@ -33,7 +33,7 @@ class VerseWidgetSync {
 
   /// Shared with the iOS widget extension; must match both targets'
   /// App Groups entitlement.
-  static const appGroupId = 'group.io.bijbelstudie.app';
+  static const appGroupId = 'group.com.bijbel-studie.app';
   static const iOSKind = 'VerseWidget';
   static const androidProvider = 'VerseWidgetProvider';
 
