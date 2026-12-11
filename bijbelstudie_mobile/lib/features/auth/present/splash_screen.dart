@@ -293,7 +293,7 @@ class _LoadingBar extends StatelessWidget {
 }
 
 /// `<span class="font-display text-xl font-semibold tracking-[-0.02em]
-///   text-ink">Bijbel<span class="text-teal">Studie</span></span>`
+///   text-ink">Bijbel<span style="color: var(--logo-green)">Studie</span></span>`
 class BijbelStudieWordmark extends StatelessWidget {
   const BijbelStudieWordmark({super.key, this.fontSize = 20});
 
@@ -323,7 +323,7 @@ class BijbelStudieWordmark extends StatelessWidget {
           TextSpan(text: 'Bijbel'),
           TextSpan(
             text: 'Studie',
-            style: TextStyle(color: AppTheme.lapis),
+            style: TextStyle(color: AppTheme.logoGreen),
           ),
         ],
       ),

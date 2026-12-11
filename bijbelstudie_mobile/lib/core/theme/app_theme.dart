@@ -295,6 +295,10 @@ class AppTheme {
   static Color get readerInk => _c(lightReaderInk, darkReaderInk);
 
   /// Legacy aliases kept so older call sites keep compiling.
+  /// "Studie" in the wordmark - the website's `--logo-green` (globals.css):
+  /// #0d7a66 on light, #5EEAD4 on dark. Darker than [teal] on purpose.
+  static Color get logoGreen => _c(const Color(0xFF0D7A66), const Color(0xFF5EEAD4));
+
   static Color get lapis => teal;
   static Color get lapisStrong => tealStrong;
   static Color get lapisTint => tealTint;
