@@ -6,17 +6,17 @@ import '../domain/trial_offer.dart';
 
 // ─── RevenueCat identifiers ──────────────────────────────────────────────────
 // Product IDs must match App Store Connect / Play exactly.
-const kRcMonthlyProductId = 'bijbelstudie_pro_monthly';
+const kRcWeeklyProductId = 'bijbelstudie_pro_weekly';
 const kRcYearlyProductId = 'bijbelstudie_pro_yearly';
 // RevenueCat package IDs are the standard ones for a subscription group.
-const kRcMonthlyPackageId = '\$rc_monthly';
+const kRcWeeklyPackageId = '\$rc_weekly';
 const kRcYearlyPackageId = '\$rc_annual';
 
 // RevenueCat entitlement identifier (configured in the RC dashboard).
 const kRcProEntitlement = 'pro';
 
 /// The two ids asked of the store directly, annual first.
-const kRcProductIds = <String>[kRcYearlyProductId, kRcMonthlyProductId];
+const kRcProductIds = <String>[kRcYearlyProductId, kRcWeeklyProductId];
 
 /// What one call to `getOfferings` actually answered.
 ///
@@ -101,7 +101,7 @@ class PurchaseService {
       );
     }
 
-    // Stable order in the UI: yearly first, then monthly. Annual is the plan
+    // Stable order in the UI: yearly first, then weekly. Annual is the plan
     // worth selling - it collects a year of cash up front and removes eleven
     // future opportunities to churn - so it leads rather than trails.
     packages.sort((a, b) {
@@ -110,8 +110,8 @@ class PurchaseService {
         // Price-test products carry an arm suffix (`bijbelstudie_pro_yearly_lager`).
         if (id == kRcYearlyProductId || id.startsWith('${kRcYearlyProductId}_')) return 0;
         if (pkg.packageType == PackageType.annual) return 1;
-        if (id == kRcMonthlyProductId || id.startsWith('${kRcMonthlyProductId}_')) return 2;
-        if (pkg.packageType == PackageType.monthly) return 3;
+        if (id == kRcWeeklyProductId || id.startsWith('${kRcWeeklyProductId}_')) return 2;
+        if (pkg.packageType == PackageType.weekly) return 3;
         return 99;
       }
 
@@ -146,17 +146,17 @@ class PurchaseService {
   }
 
   /// The store-independent product id. Google Play reports subscriptions as
-  /// `subscriptionId:basePlanId` (`bijbelstudie_pro_monthly:monthly`); the App
+  /// `subscriptionId:basePlanId` (`bijbelstudie_pro_monthly:weekly`); the App
   /// Store reports the bare id. Comparing raw identifiers made every Android
-  /// lookup by [kRcMonthlyProductId] or [kRcYearlyProductId] miss.
+  /// lookup by [kRcWeeklyProductId] or [kRcYearlyProductId] miss.
   static String subscriptionIdOf(String identifier) => identifier.split(':').first;
 
-  Package? findMonthlyPackage(List<Package> packages) {
+  Package? findWeeklyPackage(List<Package> packages) {
     return _findPackage(
       packages,
-      packageId: kRcMonthlyPackageId,
-      productId: kRcMonthlyProductId,
-      packageType: PackageType.monthly,
+      packageId: kRcWeeklyPackageId,
+      productId: kRcWeeklyProductId,
+      packageType: PackageType.weekly,
       annual: false,
     );
   }
@@ -171,7 +171,7 @@ class PurchaseService {
     );
   }
 
-  /// Find the annual or monthly package, in order of how sure the match is.
+  /// Find the annual or weekly package, in order of how sure the match is.
   ///
   /// Matching only on the two hardcoded ids was too strict: an offering built
   /// in the RevenueCat dashboard with custom package identifiers - or with the
@@ -200,7 +200,7 @@ class PurchaseService {
   }
 
   /// Whether an ISO-8601 billing period is a year (`P1Y`, `P12M`) or a month
-  /// (`P1M`). Anything else - weekly, six-monthly, lifetime - matches neither,
+  /// (`P1M`). Anything else - weekly, six-weekly, lifetime - matches neither,
   /// so an unrelated package is never mistaken for one of these two.
   static bool _isPeriod(String? period, {required bool annual}) {
     if (period == null) return false;

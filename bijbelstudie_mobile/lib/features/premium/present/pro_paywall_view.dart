@@ -6,7 +6,6 @@ import 'package:flutter/services.dart';
 import '../../../core/theme/app_theme.dart';
 import '../domain/paywall_copy.dart';
 import '../domain/price_framing.dart';
-import '../domain/store_copy.dart';
 import '../domain/trial_offer.dart';
 
 /// The Pro paywall, design 35c.
@@ -25,13 +24,13 @@ class ProPaywallView extends StatelessWidget {
   const ProPaywallView({
     super.key,
     required this.yearlyPrice,
-    required this.monthlyPrice,
+    required this.weeklyPrice,
     required this.yearlyPerWeek,
-    required this.monthlyPerWeek,
+    required this.weeklyPerWeek,
     required this.discountPercent,
     required this.yearlySelected,
     required this.onSelectYearly,
-    required this.onSelectMonthly,
+    required this.onSelectWeekly,
     required this.onContinue,
     required this.onClose,
     required this.onTerms,
@@ -49,7 +48,7 @@ class ProPaywallView extends StatelessWidget {
     this.annualDeal,
   });
 
-  /// The yearly plan against twelve monthly payments, from the live store
+  /// The yearly plan against twelve weekly payments, from the live store
   /// prices ([PriceFraming.annualDeal]); null shows no comparison at all.
   final AnnualDealText? annualDeal;
 
@@ -72,30 +71,30 @@ class ProPaywallView extends StatelessWidget {
   /// The benefit lines, with the one this reader came for first.
   final List<String> benefits;
 
-  /// The free trial the annual plan starts with for this reader, or null. Only
-  /// set from what the store returned (`PremiumState.yearlyTrial`), so the
+  /// The free trial the weekly plan starts with for this reader, or null. Only
+  /// set from what the store returned (`PremiumState.weeklyTrial`), so the
   /// word "gratis" never appears on a paywall that will charge today.
   final TrialOffer? trial;
 
-  /// A trial is on offer *and* it is the plan selected. Monthly has none.
-  bool get _trialSelected => trial != null && yearlySelected;
+  /// A trial is on offer *and* the weekly plan (the one that has it) is selected.
+  bool get _trialSelected => trial != null && !yearlySelected;
 
   /// The billed amounts, localized by the store ("€ 99,99").
   final String yearlyPrice;
-  final String monthlyPrice;
+  final String weeklyPrice;
 
   /// The subordinate per-week figures ("€ 1,92 per week"), or null while the
   /// store has not answered - no claim is made then.
   final String? yearlyPerWeek;
-  final String? monthlyPerWeek;
+  final String? weeklyPerWeek;
 
-  /// What the annual plan saves over twelve monthly payments, computed from the
+  /// What the annual plan saves over twelve weekly payments, computed from the
   /// live prices. Null hides the badge rather than quoting a made-up number.
   final int? discountPercent;
 
   final bool yearlySelected;
   final VoidCallback onSelectYearly;
-  final VoidCallback onSelectMonthly;
+  final VoidCallback onSelectWeekly;
 
   /// Null disables the button (prices still loading, or no product to buy).
   final VoidCallback? onContinue;
@@ -124,7 +123,7 @@ class ProPaywallView extends StatelessWidget {
   ];
 
   /// The spacing the design uses between the blocks of the content area.
-  static const double _block = 18;
+  static const double _block = 22;
 
   @override
   Widget build(BuildContext context) {
@@ -140,27 +139,23 @@ class ProPaywallView extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    _VerseHeader(onClose: skipLabel == null ? onClose : null, closeDelay: closeDelay),
+                    // Always an X, fading in after [closeDelay] (3 s). The
+                    // onboarding's "Ga verder met de gratis versie" link is
+                    // gone (Alex, Dec 2026).
+                    _VerseHeader(onClose: onClose, closeDelay: closeDelay),
                     Padding(
                       padding: const EdgeInsets.fromLTRB(22, 20, 22, 0),
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          Text(
-                            headline,
-                            style: AppTheme.displaySmall.copyWith(
-                              fontSize: 26,
-                              height: 1.2,
-                              letterSpacing: -0.4,
-                            ),
-                          ),
+                          _Headline(headline),
                           if (gateReason case final reason?) ...[
                             const SizedBox(height: _block),
                             reason,
                           ],
                           // 18 between the blocks plus the 6 the design adds
                           // above the list.
-                          const SizedBox(height: _block + 6),
+                          const SizedBox(height: _block),
                           for (var i = 0; i < benefits.length; i++) ...[
                             if (i > 0) const SizedBox(height: 11),
                             _BenefitRow(benefits[i]),
@@ -169,45 +164,33 @@ class ProPaywallView extends StatelessWidget {
                             const SizedBox(height: _block),
                             notice,
                           ],
-                          // 18 plus the 14 the design adds above the cards.
-                          const SizedBox(height: _block + 14),
+                          const SizedBox(height: _block + 8),
+                          // Weekly first: it carries the 7-day trial and is
+                          // the default (BibleChat-style pricing, Dec 2026).
                           ProPlanCard(
-                            title: 'Jaarlijks',
+                            title: 'Wekelijks',
                             // The trial is named on the card it belongs to,
                             // as a subordinate line: the billed amount stays
-                            // the most prominent figure (3.1.2(c)) and the
-                            // trial is never the loudest thing on the page
-                            // (Play's subscription policy).
+                            // the most prominent figure (3.1.2(c)).
                             perWeek: trial != null
-                                ? [
-                                    '${trial!.label} gratis',
-                                    if (yearlyPerWeek != null) 'daarna $yearlyPerWeek',
-                                  ].join(', ')
-                                : yearlyPerWeek,
+                                ? '${trial!.label} gratis, daarna $weeklyPrice per week'
+                                : null,
+                            price: weeklyPrice,
+                            period: 'per week',
+                            selected: !yearlySelected,
+                            onTap: onSelectWeekly,
+                          ),
+                          const SizedBox(height: 12),
+                          ProPlanCard(
+                            title: 'Jaarlijks',
+                            perWeek: yearlyPerWeek,
                             price: yearlyPrice,
                             period: 'per jaar',
                             selected: yearlySelected,
                             badge: discountPercent != null ? 'BESPAAR $discountPercent%' : null,
-                            // The weekly price is what makes the year an easy
-                            // yes (Alex, 29 Oct), so it is coloured and bold -
-                            // still smaller than the billed amount (3.1.2(c)).
                             highlightPerWeek: true,
-                            footnote: annualDeal == null ? null : AnnualDealLine(deal: annualDeal!),
                             onTap: onSelectYearly,
                           ),
-                          const SizedBox(height: 10),
-                          ProPlanCard(
-                            title: 'Maandelijks',
-                            perWeek: monthlyPerWeek,
-                            price: monthlyPrice,
-                            period: 'per maand',
-                            selected: !yearlySelected,
-                            onTap: onSelectMonthly,
-                          ),
-                          if (_trialSelected) ...[
-                            const SizedBox(height: _block + 4),
-                            TrialTimeline(trial: trial!, yearlyPrice: yearlyPrice),
-                          ],
                           const SizedBox(height: 4),
                         ],
                       ),
@@ -222,19 +205,46 @@ class ProPaywallView extends StatelessWidget {
               // No bold "Daarna ... per jaar" line under the button (Alex, 29 Oct:
               // keep it simple). The price after the trial is still on the yearly
               // card and in the renewal notice right under the button.
+              // One short line (Alex, Dec 2026: the long notice took too much
+              // room). Still says price, period and auto-renewal (3.1.2).
               renewalNotice: _trialSelected
-                  ? StoreCopy.trialRenewalNotice(trial!.days, yearlyPrice)
-                  : StoreCopy.renewalNotice,
+                  ? 'Na ${trial!.days} dagen $weeklyPrice per week, automatisch verlengd. Altijd opzegbaar.'
+                  : 'Verlengt automatisch. Altijd opzegbaar.',
               onContinue: onContinue,
               onTerms: onTerms,
               onPrivacy: onPrivacy,
               onRestore: onRestore,
-              skipLabel: skipLabel,
+              skipLabel: null,
               onSkip: onClose,
               skipDelay: closeDelay,
             ),
           ],
         ),
+      ),
+    );
+  }
+}
+
+/// The heading with "Studie" in the logo green wherever "BijbelStudie" appears.
+class _Headline extends StatelessWidget {
+  const _Headline(this.text);
+
+  final String text;
+
+  @override
+  Widget build(BuildContext context) {
+    final style = AppTheme.displaySmall.copyWith(fontSize: 26, height: 1.2, letterSpacing: -0.4);
+    final at = text.indexOf('BijbelStudie');
+    if (at < 0) return Text(text, style: style);
+    final split = at + 'Bijbel'.length;
+    return Text.rich(
+      TextSpan(
+        style: style,
+        children: [
+          TextSpan(text: text.substring(0, split)),
+          TextSpan(text: 'Studie', style: TextStyle(color: AppTheme.logoGreen)),
+          TextSpan(text: text.substring(split + 'Studie'.length)),
+        ],
       ),
     );
   }
@@ -463,7 +473,7 @@ class ProPlanCard extends StatelessWidget {
     this.footnote,
   });
 
-  /// A line under the card's own text: the yearly-vs-monthly comparison.
+  /// A line under the card's own text: the yearly-vs-weekly comparison.
   final Widget? footnote;
 
   final String title;
@@ -667,12 +677,25 @@ class _BottomBlock extends StatelessWidget {
                         dimension: 20,
                         child: CircularProgressIndicator(strokeWidth: 2, color: Colors.white),
                       )
-                    : Text(
-                        ctaLabel,
-                        style: AppTheme.displayTitle.copyWith(
-                          fontSize: 16,
-                          color: Colors.white,
-                        ),
+                    : Stack(
+                        fit: StackFit.expand,
+                        alignment: Alignment.center,
+                        children: [
+                          Center(
+                            child: Text(
+                              ctaLabel,
+                              style: AppTheme.displayTitle.copyWith(
+                                fontSize: 16,
+                                color: Colors.white,
+                              ),
+                            ),
+                          ),
+                          // The same simple chevron as every onboarding button.
+                          const Positioned(
+                            right: 16,
+                            child: Icon(Icons.chevron_right_rounded, size: 24, color: Colors.white),
+                          ),
+                        ],
                       ),
               ),
             ),
@@ -861,7 +884,7 @@ class _TimelineRow extends StatelessWidget {
 
 /// "€ 155,88 bij 12 x maandprijs - bespaar 35%", under the yearly plan whose
 /// card already shows the yearly price and, in its accent line, the price per
-/// month. The struck-through amount is twelve monthly payments at today's
+/// month. The struck-through amount is twelve weekly payments at today's
 /// price, labelled as such - never a former price ([PriceFraming.annualDeal]).
 class AnnualDealLine extends StatelessWidget {
   const AnnualDealLine({super.key, required this.deal});

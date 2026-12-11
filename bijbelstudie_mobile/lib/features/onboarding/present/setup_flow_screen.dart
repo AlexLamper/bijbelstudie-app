@@ -104,7 +104,9 @@ class _SetupFlowScreenState extends ConsumerState<SetupFlowScreen> {
     // (Hide-My-Email relay addresses - see display_name.dart).
     final user = ref.read(authControllerProvider).value;
     final draft = ref.read(setupNameDraftProvider);
-    if (draft.isEmpty && user != null && !isPlaceholderName(user.name, user.email)) {
+    if (draft.isEmpty &&
+        user != null &&
+        !isPlaceholderName(user.name, user.email)) {
       final first = user.name.trim().split(RegExp(r'\s+')).first;
       WidgetsBinding.instance.addPostFrameCallback(
         (_) => ref.read(setupNameDraftProvider.notifier).set(first),
@@ -149,7 +151,9 @@ class _SetupFlowScreenState extends ConsumerState<SetupFlowScreen> {
       if (!mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(
         const SnackBar(
-          content: Text('Naam opslaan mislukt. Je kunt dit later bij je profiel doen.'),
+          content: Text(
+            'Naam opslaan mislukt. Je kunt dit later bij je profiel doen.',
+          ),
         ),
       );
     }
@@ -180,14 +184,19 @@ class _SetupFlowScreenState extends ConsumerState<SetupFlowScreen> {
     // The tree step is gone; plant the default species so the tree exists
     // from the first chapter on. Changeable later in the studio.
     try {
-      await ref.read(treeStateProvider.notifier).plant(ref.read(plantChoiceProvider));
+      await ref
+          .read(treeStateProvider.notifier)
+          .plant(ref.read(plantChoiceProvider));
     } catch (_) {}
 
     if (!mounted) return;
     // A real subscriber skips the paywall. Anyone else - including the
     // reverse trial - sees it; closing or buying goes on to the tour.
-    final subscribed = ref.read(hasProProvider) && !ref.read(isTrialProProvider);
-    context.go(subscribed ? '/tour' : '/premium?onboarding=1&source=onboarding');
+    final subscribed =
+        ref.read(hasProProvider) && !ref.read(isTrialProProvider);
+    context.go(
+      subscribed ? '/tour' : '/premium?onboarding=1&source=onboarding',
+    );
   }
 
   @override
@@ -256,7 +265,16 @@ class _SetupFlowScreenState extends ConsumerState<SetupFlowScreen> {
     ];
 
     // Which steps need an answer before "Doorgaan" works.
-    const answerKeys = ['reason', 'change', null, 'experience', 'translation', 'reminder', null, null];
+    const answerKeys = [
+      'reason',
+      'change',
+      null,
+      'experience',
+      'translation',
+      'reminder',
+      null,
+      null,
+    ];
     final key = answerKeys[_index];
     final ready = key == null || answers.containsKey(key);
 
@@ -280,34 +298,43 @@ class _SetupFlowScreenState extends ConsumerState<SetupFlowScreen> {
                 AnimatedOpacity(
                   duration: const Duration(milliseconds: 200),
                   opacity: isTrialStep ? 0 : 1,
-                  child: Row(
-                    children: [
-                      AnimatedSize(
-                        duration: const Duration(milliseconds: 200),
-                        child: _index == 0
-                            ? const SizedBox.shrink()
-                            : Padding(
-                                padding: const EdgeInsets.only(right: 8),
-                                child: SizedBox(
-                                  width: 32,
-                                  height: 32,
-                                  child: IconButton(
-                                    padding: EdgeInsets.zero,
-                                    tooltip: 'Vorige',
-                                    onPressed: _finishing ? null : () => _goTo(_index - 1),
-                                    icon: Icon(
-                                      Icons.chevron_left_rounded,
-                                      color: AppTheme.inkMuted,
-                                      size: 26,
+                  // Fixed height, so the bar does not shift when the back
+                  // chevron appears after the first question.
+                  child: SizedBox(
+                    height: 32,
+                    child: Row(
+                      children: [
+                        AnimatedSize(
+                          duration: const Duration(milliseconds: 200),
+                          child: _index == 0
+                              ? const SizedBox.shrink()
+                              : Padding(
+                                  padding: const EdgeInsets.only(right: 8),
+                                  child: SizedBox(
+                                    width: 32,
+                                    height: 32,
+                                    child: IconButton(
+                                      padding: EdgeInsets.zero,
+                                      tooltip: 'Vorige',
+                                      onPressed: _finishing
+                                          ? null
+                                          : () => _goTo(_index - 1),
+                                      icon: Icon(
+                                        Icons.chevron_left_rounded,
+                                        color: AppTheme.inkMuted,
+                                        size: 26,
+                                      ),
                                     ),
                                   ),
                                 ),
-                              ),
-                      ),
-                      Expanded(
-                        child: OnboardingProgress(value: (_index + 1) / _stepCount),
-                      ),
-                    ],
+                        ),
+                        Expanded(
+                          child: OnboardingProgress(
+                            value: (_index + 1) / _stepCount,
+                          ),
+                        ),
+                      ],
+                    ),
                   ),
                 ),
                 Expanded(
@@ -470,18 +497,26 @@ class _NameStepState extends ConsumerState<_NameStep> {
           textCapitalization: TextCapitalization.words,
           autofillHints: const [AutofillHints.givenName],
           textInputAction: TextInputAction.done,
-          style: TextStyle(fontFamily: AppTheme.sansFontName, fontSize: 17, color: AppTheme.ink),
+          style: TextStyle(
+            fontFamily: AppTheme.sansFontName,
+            fontSize: 17,
+            color: AppTheme.ink,
+          ),
           decoration: InputDecoration(
             filled: true,
             fillColor: AppTheme.paperRaised,
-            contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 17),
+            contentPadding: const EdgeInsets.symmetric(
+              horizontal: 16,
+              vertical: 17,
+            ),
             enabledBorder: border,
             border: border,
             focusedBorder: border.copyWith(
               borderSide: BorderSide(color: AppTheme.teal, width: 1.5),
             ),
           ),
-          onChanged: (value) => ref.read(setupNameDraftProvider.notifier).set(value),
+          onChanged: (value) =>
+              ref.read(setupNameDraftProvider.notifier).set(value),
         ),
       ],
     );
@@ -505,12 +540,18 @@ class _TranslationStep extends ConsumerWidget {
     // licensed ones depend on the copy-guard capability). While loading or on
     // error, show the full list - picking one that turns out to be missing
     // simply leaves the reader on its default.
-    final available = ref.watch(bibleVersionsProvider).value?.map((v) => v.id).toSet();
+    final available = ref
+        .watch(bibleVersionsProvider)
+        .value
+        ?.map((v) => v.id)
+        .toSet();
     final choices = [
       for (final c in _choices)
         if (c.$1 == null || available == null || available.contains(c.$1)) c,
     ];
-    final picked = ref.watch(setupAnswersProvider.select((a) => a['translation']));
+    final picked = ref.watch(
+      setupAnswersProvider.select((a) => a['translation']),
+    );
 
     return _StepScroll(
       children: [
@@ -532,7 +573,9 @@ class _TranslationStep extends ConsumerWidget {
               // Applied to the reader as well as the stored preference - the
               // reader has already hydrated by now (see the old wizard's note).
               if (id != null) {
-                ref.read(readerLocationProvider.notifier).applyPreferredVersion(id);
+                ref
+                    .read(readerLocationProvider.notifier)
+                    .applyPreferredVersion(id);
               }
             },
           ),
@@ -582,7 +625,8 @@ class _ReminderStep extends ConsumerWidget {
               ref.read(setupAnswersProvider.notifier).set('reminder', i);
               // "Ik kies later" changes nothing: no reminder is set, and none
               // is switched off either.
-              if (i < _presets.length && !kIsWeb) unawaited(_set(ref, _presets[i].$2));
+              if (i < _presets.length && !kIsWeb)
+                unawaited(_set(ref, _presets[i].$2));
             },
           ),
           const SizedBox(height: 10),
@@ -650,19 +694,30 @@ class _TrialStep extends StatelessWidget {
                   decoration: BoxDecoration(
                     borderRadius: BorderRadius.circular(15),
                     boxShadow: const [
-                      BoxShadow(color: Color(0x40111827), blurRadius: 24, spreadRadius: -10, offset: Offset(0, 10)),
+                      BoxShadow(
+                        color: Color(0x40111827),
+                        blurRadius: 24,
+                        spreadRadius: -10,
+                        offset: Offset(0, 10),
+                      ),
                     ],
                   ),
                   child: ClipRRect(
                     borderRadius: BorderRadius.circular(15),
-                    child: Image.asset('assets/images/app_icon.png', fit: BoxFit.cover),
+                    child: Image.asset(
+                      'assets/images/app_icon.png',
+                      fit: BoxFit.cover,
+                    ),
                   ),
                 ),
                 Positioned(
                   left: 64 - 30,
                   top: 64 - 14,
                   child: Container(
-                    padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 8,
+                      vertical: 3,
+                    ),
                     decoration: BoxDecoration(
                       color: AppTheme.tealStrong,
                       borderRadius: BorderRadius.circular(999),
@@ -690,9 +745,14 @@ class _TrialStep extends StatelessWidget {
                 const TextSpan(text: 'Je plan is klaar.\nOntgrendel het '),
                 TextSpan(
                   text: '7 dagen gratis',
-                  style: TextStyle(color: AppTheme.logoGreen, fontWeight: FontWeight.w600),
+                  style: TextStyle(
+                    color: AppTheme.logoGreen,
+                    fontWeight: FontWeight.w600,
+                  ),
                 ),
-                const TextSpan(text: ', omdat je eerst moet zien dat het werkt.'),
+                const TextSpan(
+                  text: ', omdat je eerst moet zien dat het werkt.',
+                ),
               ],
             ),
             textAlign: TextAlign.center,
@@ -716,19 +776,22 @@ class _TrialStep extends StatelessWidget {
                 _TimelineRow(
                   icon: Icons.lock_open_rounded,
                   title: 'Vandaag',
-                  text: 'Alles van Pro open: alle commentaren, de grondtekst en meer vragen aan de assistent.',
+                  text:
+                      'Alles van Pro open: alle commentaren, de grondtekst en meer vragen aan de assistent.',
                   style: muted,
                 ),
                 _TimelineRow(
                   icon: Icons.notifications_none_rounded,
                   title: 'Dag 5',
-                  text: 'We sturen je een herinnering dat je proef bijna voorbij is.',
+                  text:
+                      'We sturen je een herinnering dat je proef bijna voorbij is.',
                   style: muted,
                 ),
                 _TimelineRow(
                   icon: Icons.event_available_rounded,
                   title: 'Dag 7',
-                  text: 'Pro start voor € 4,99 per week. Zeg je daarvoor op, dan betaal je niets.',
+                  text:
+                      'Pro start voor € 4,99 per week. Zeg je daarvoor op, dan betaal je niets.',
                   style: muted,
                   last: true,
                 ),

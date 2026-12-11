@@ -207,11 +207,18 @@ class WidgetPhonePreview extends StatelessWidget {
                         left: 17,
                         right: 17,
                         height: 117,
-                        child: VerseWidgetCard(
-                          photoAsset: 'assets/images/daytext/120.jpg',
-                          reference: 'Psalmen 119:105 SV',
-                          text: 'Uw woord is een lamp voor mijn voet, en een licht voor mijn pad.',
-                          radius: 17,
+                        // The real medium widget (338 x 158), scaled to the
+                        // drawn phone - as the home screen shows it.
+                        child: FittedBox(
+                          child: SizedBox(
+                            width: 338,
+                            height: 158,
+                            child: VerseWidgetCard(
+                              photoAsset: 'assets/images/daytext/120.jpg',
+                              reference: 'Psalmen 119:105 SV',
+                              text: 'Uw woord is een lamp voor mijn voet, en een licht voor mijn pad.',
+                            ),
+                          ),
                         ),
                       ),
                       const Positioned(

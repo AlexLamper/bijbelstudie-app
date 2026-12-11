@@ -21,7 +21,7 @@ import 'pro_paywall_view.dart';
 import 'pro_access_provider.dart';
 import '../domain/store_copy.dart';
 
-enum _ProPlan { monthly, yearly }
+enum _ProPlan { weekly, yearly }
 
 /// The paywall.
 ///
@@ -60,7 +60,8 @@ class PremiumScreen extends ConsumerStatefulWidget {
 }
 
 class _PremiumScreenState extends ConsumerState<PremiumScreen> {
-  _ProPlan _selectedPlan = _ProPlan.yearly;
+  // Weekly is the default: it is the plan with the 7-day trial.
+  _ProPlan _selectedPlan = _ProPlan.weekly;
 
   /// Set once the purchase is confirmed and the celebration is on its way in,
   /// so the paywall underneath does not swap to the "Je hebt Pro" state
@@ -108,7 +109,7 @@ class _PremiumScreenState extends ConsumerState<PremiumScreen> {
   void _selectPlan(_ProPlan plan) {
     setState(() => _selectedPlan = plan);
     ref.read(analyticsProvider).track(AnalyticsEvents.planSelected, {
-      'interval': plan == _ProPlan.yearly ? 'annual' : 'monthly',
+      'interval': plan == _ProPlan.yearly ? 'annual' : 'weekly',
       'logged_in': 'yes',
     });
   }
@@ -160,25 +161,24 @@ class _PremiumScreenState extends ConsumerState<PremiumScreen> {
 
     // Resolved by the controller from the current offering, or by a direct
     // product lookup when the offering could not supply them.
-    final monthlyProduct = premiumState.monthlyProduct;
+    final weeklyProduct = premiumState.weeklyProduct;
     final yearlyProduct = premiumState.yearlyProduct;
     final pricesLoading = premiumState.priceStatus == PriceStatus.loading;
     // A dash is honest while the store is still answering; it is not an
     // acceptable resting state, which is what `_PriceNotice` below is for.
     final placeholder = pricesLoading ? '...' : '-';
-    final monthlyPrice = monthlyProduct?.priceString ?? placeholder;
+    final weeklyPrice = weeklyProduct?.priceString ?? placeholder;
     final yearlyPrice = yearlyProduct?.priceString ?? placeholder;
 
     // Derived from the live App Store prices, so the storefront's own currency
     // and tier are always what the customer is shown. Null when either product
     // is missing or the currencies differ - in that case no claim is made, and
     // the badge stays off the card.
-    final deal = (monthlyProduct != null && yearlyProduct != null)
-        ? PriceFraming.annualDeal(monthlyProduct, yearlyProduct)
+    final discountPercent = (weeklyProduct != null && yearlyProduct != null)
+        ? PriceFraming.annualDiscountVsWeekly(weeklyProduct, yearlyProduct)
         : null;
-    final discountPercent = deal?.savePercent;
-    final selectedMissing = _selectedPlan == _ProPlan.monthly
-        ? monthlyProduct == null
+    final selectedMissing = _selectedPlan == _ProPlan.weekly
+        ? weeklyProduct == null
         : yearlyProduct == null;
 
     if (!showActive) {
@@ -189,8 +189,8 @@ class _PremiumScreenState extends ConsumerState<PremiumScreen> {
             : pitch?.headline != null
                 ? '${pitch!.headline}.'
                 : PaywallCopy.headline(gateId: widget.gate?.id, goal: goal, source: widget.source),
-        // Onboarding: no X, the free road is a quiet link under the button.
-        skipLabel: widget.onboarding ? 'Ga verder met de gratis versie' : null,
+        // No skip link any more: everyone gets the X after 3 seconds.
+        skipLabel: null,
         ctaLabelNoTrial: widget.onboarding ? 'Begin direct' : 'Word Pro',
         // Onboarding: three lines, so both plans - and the weekly prices side by
         // side - fit above the button with the two-line headline.
@@ -199,24 +199,21 @@ class _PremiumScreenState extends ConsumerState<PremiumScreen> {
                 : PaywallCopy.benefits(gateBenefit: widget.gate?.benefit, goal: goal))
             .take(widget.onboarding ? 3 : PaywallCopy.shown)
             .toList(),
-        trial: premiumState.yearlyTrial,
+        trial: premiumState.weeklyTrial,
         yearlyPrice: yearlyPrice,
-        monthlyPrice: monthlyPrice,
-        // With both live prices the yearly plan is framed per month, beside
-        // the comparison with paying monthly (`annualDeal`).
-        yearlyPerWeek: deal != null
-            ? '${deal.perMonth} per maand'
-            : yearlyProduct != null
-                ? '${PriceFraming.yearlyPerWeek(yearlyProduct)} per week'
-                : null,
-        annualDeal: deal,
-        monthlyPerWeek: monthlyProduct != null
-            ? '${PriceFraming.perWeek(monthlyProduct, isAnnual: false)} per week'
+        weeklyPrice: weeklyPrice,
+        // The yearly plan framed per week, next to the weekly plan.
+        yearlyPerWeek: yearlyProduct != null
+            ? '${PriceFraming.yearlyPerWeek(yearlyProduct)} per week'
+            : null,
+        annualDeal: null,
+        weeklyPerWeek: weeklyProduct != null
+            ? '${PriceFraming.perWeek(weeklyProduct, isAnnual: false)} per week'
             : null,
         discountPercent: discountPercent,
         yearlySelected: _selectedPlan == _ProPlan.yearly,
         onSelectYearly: () => _selectPlan(_ProPlan.yearly),
-        onSelectMonthly: () => _selectPlan(_ProPlan.monthly),
+        onSelectWeekly: () => _selectPlan(_ProPlan.weekly),
         busy: isLoading || pricesLoading,
         // Without a price for the selected plan there is no product to buy, so
         // the tap could only end in an error dialog.
@@ -224,8 +221,8 @@ class _PremiumScreenState extends ConsumerState<PremiumScreen> {
             ? null
             : () {
                 final notifier = ref.read(premiumControllerProvider.notifier);
-                if (_selectedPlan == _ProPlan.monthly) {
-                  notifier.purchaseMonthly();
+                if (_selectedPlan == _ProPlan.weekly) {
+                  notifier.purchaseWeekly();
                 } else {
                   notifier.purchaseYearly();
                 }
@@ -316,7 +313,7 @@ class _PremiumScreenState extends ConsumerState<PremiumScreen> {
     // unknowable.
     ref.read(analyticsProvider).track(AnalyticsEvents.paywallDismissed, {
       'source': widget.source ?? 'direct',
-      'trial': ref.read(premiumControllerProvider).yearlyTrial != null ? 'yes' : 'no',
+      'trial': ref.read(premiumControllerProvider).weeklyTrial != null ? 'yes' : 'no',
     });
     if (widget.onboarding) {
       context.go('/tour');

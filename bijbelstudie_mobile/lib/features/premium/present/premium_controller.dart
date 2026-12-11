@@ -39,10 +39,10 @@ class PremiumState {
     this.errorMessage,
     this.priceStatus = PriceStatus.loading,
     this.priceError,
-    this.monthlyProduct,
+    this.weeklyProduct,
     this.yearlyProduct,
     this.priceDiagnostics,
-    this.yearlyTrial,
+    this.weeklyTrial,
   });
 
   final PurchaseStatus status;
@@ -58,7 +58,7 @@ class PremiumState {
 
   /// The two products the paywall renders, resolved from the current offering
   /// or, failing that, looked up by product id.
-  final StoreProduct? monthlyProduct;
+  final StoreProduct? weeklyProduct;
   final StoreProduct? yearlyProduct;
 
   /// What the store actually answered, in plain technical terms.
@@ -71,11 +71,11 @@ class PremiumState {
   /// attached to a TestFlight build.
   final String? priceDiagnostics;
 
-  /// The free trial the annual plan will start with for *this* reader, or null:
+  /// The free trial the weekly plan will start with for *this* reader, or null:
   /// no trial configured in the store, or the account already used it. The
-  /// paywall only says "gratis" when this is set. Monthly never has one - the
-  /// trial is what makes annual the obvious default.
-  final TrialOffer? yearlyTrial;
+  /// paywall only says "gratis" when this is set. Since Dec 2026 the trial
+  /// sits on the weekly plan (7 days, then € 4,99 a week); yearly has none.
+  final TrialOffer? weeklyTrial;
 
   bool get isPro =>
       customerInfo?.entitlements.active.containsKey(kRcProEntitlement) ??
@@ -94,10 +94,10 @@ class PremiumState {
       errorMessage: errorMessage ?? this.errorMessage,
       priceStatus: priceStatus,
       priceError: priceError,
-      monthlyProduct: monthlyProduct,
+      weeklyProduct: weeklyProduct,
       yearlyProduct: yearlyProduct,
       priceDiagnostics: priceDiagnostics,
-      yearlyTrial: yearlyTrial,
+      weeklyTrial: weeklyTrial,
     );
   }
 
@@ -108,11 +108,11 @@ class PremiumState {
     required PriceStatus priceStatus,
     String? priceError,
     List<Package> packages = const [],
-    StoreProduct? monthlyProduct,
+    StoreProduct? weeklyProduct,
     StoreProduct? yearlyProduct,
     CustomerInfo? customerInfo,
     String? priceDiagnostics,
-    TrialOffer? yearlyTrial,
+    TrialOffer? weeklyTrial,
   }) {
     return PremiumState(
       status: status,
@@ -121,10 +121,10 @@ class PremiumState {
       customerInfo: customerInfo ?? this.customerInfo,
       priceStatus: priceStatus,
       priceError: priceError,
-      monthlyProduct: monthlyProduct,
+      weeklyProduct: weeklyProduct,
       yearlyProduct: yearlyProduct,
       priceDiagnostics: priceDiagnostics,
-      yearlyTrial: yearlyTrial,
+      weeklyTrial: weeklyTrial,
     );
   }
 }
@@ -224,7 +224,7 @@ class PremiumController extends Notifier<PremiumState> {
     state = state.withPrices(
       priceStatus: PriceStatus.loading,
       packages: state.packages,
-      monthlyProduct: state.monthlyProduct,
+      weeklyProduct: state.weeklyProduct,
       yearlyProduct: state.yearlyProduct,
     );
 
@@ -264,20 +264,20 @@ class PremiumController extends Notifier<PremiumState> {
       _log('RevenueCat SDK is not configured; skipping store calls.');
     }
 
-    var monthly = _svc.findMonthlyPackage(packages)?.storeProduct;
+    var weekly = _svc.findWeeklyPackage(packages)?.storeProduct;
     var yearly = _svc.findYearlyPackage(packages)?.storeProduct;
 
     // The offering is the usual source, but it is also the usual thing to be
     // misconfigured. Falling back to a direct product lookup means a missing
     // or empty "current" offering costs the packaging, not the prices.
     int? productsReturned;
-    if (configured && (monthly == null || yearly == null)) {
-      _log('Offering incomplete (monthly=${monthly != null}, yearly=${yearly != null}); '
+    if (configured && (weekly == null || yearly == null)) {
+      _log('Offering incomplete (weekly=${weekly != null}, yearly=${yearly != null}); '
           'falling back to a direct product lookup.');
       try {
         final direct = await _svc.getProductsById(kRcProductIds);
         productsReturned = direct.length;
-        monthly ??= direct[kRcMonthlyProductId];
+        weekly ??= direct[kRcWeeklyProductId];
         yearly ??= direct[kRcYearlyProductId];
       } catch (e) {
         rawError ??= '$e';
@@ -299,7 +299,7 @@ class PremiumController extends Notifier<PremiumState> {
 
     // Both, not either. "Ready" with one product missing rendered a silent
     // "-" on the other tile with no notice and nothing to retry.
-    final ready = monthly != null && yearly != null;
+    final ready = weekly != null && yearly != null;
     final diagnostics = _diagnostics(
       keySource: keySource,
       configured: configured,
@@ -308,7 +308,7 @@ class PremiumController extends Notifier<PremiumState> {
       offeringCount: offeringCount,
       packages: packages,
       productsReturned: productsReturned,
-      monthly: monthly,
+      weekly: weekly,
       yearly: yearly,
       rawError: rawError,
     );
@@ -316,7 +316,7 @@ class PremiumController extends Notifier<PremiumState> {
     // The CustomerInfo from this load, else the one already known: with
     // neither, an iOS "unknown" eligibility (a fresh install has no receipt
     // yet) counted as "bought before" and the 7-day trial never showed.
-    final yearlyTrial = yearly == null ? null : await _svc.trialFor(yearly, info ?? state.customerInfo);
+    final weeklyTrial = weekly == null ? null : await _svc.trialFor(weekly, info ?? state.customerInfo);
 
     if (!ref.mounted) return;
     state = state.withPrices(
@@ -325,18 +325,18 @@ class PremiumController extends Notifier<PremiumState> {
           ? null
           : _priceError(
               configured: configured,
-              partial: monthly != null || yearly != null,
+              partial: weekly != null || yearly != null,
               failed: rawError != null,
             ),
       packages: packages,
-      monthlyProduct: monthly,
+      weeklyProduct: weekly,
       yearlyProduct: yearly,
       customerInfo: info,
       priceDiagnostics: diagnostics,
-      yearlyTrial: yearlyTrial,
+      weeklyTrial: weeklyTrial,
     );
     _log(
-      'Prices: monthly=${monthly?.priceString ?? '(none)'} '
+      'Prices: weekly=${weekly?.priceString ?? '(none)'} '
       'yearly=${yearly?.priceString ?? '(none)'} '
       'from ${packages.length} package(s); configured=$configured',
     );
@@ -382,7 +382,7 @@ class PremiumController extends Notifier<PremiumState> {
     int offeringCount = 0,
     List<Package> packages = const [],
     int? productsReturned,
-    StoreProduct? monthly,
+    StoreProduct? weekly,
     StoreProduct? yearly,
     String? rawError,
     String? extra,
@@ -415,31 +415,31 @@ class PremiumController extends Notifier<PremiumState> {
     );
     lines.add(
       'Prijzen: jaar=${yearly?.priceString ?? '(geen)'} · '
-      'maand=${monthly?.priceString ?? '(geen)'}',
+      'week=${weekly?.priceString ?? '(geen)'}',
     );
     lines.add('Fout: ${rawError ?? 'geen'}');
     if (extra != null) lines.add(extra);
     return lines.join('\n');
   }
 
-  Future<void> purchaseMonthly() => _purchase(kRcMonthlyProductId);
+  Future<void> purchaseWeekly() => _purchase(kRcWeeklyProductId);
   Future<void> purchaseYearly() => _purchase(kRcYearlyProductId);
 
   /// Reported on every purchase event so the App Store funnel can be read
   /// separately from the web one.
   String _intervalOf(String productId) =>
-      productId == kRcYearlyProductId ? 'annual' : 'monthly';
+      productId == kRcYearlyProductId ? 'annual' : 'weekly';
 
   Future<void> _purchase(String productId) async {
     _log('Purchase requested for product="$productId"');
     final interval = _intervalOf(productId);
     final analytics = ref.read(analyticsProvider);
-    // Only the annual plan carries the trial; see PremiumState.yearlyTrial.
-    final trial = productId == kRcYearlyProductId ? state.yearlyTrial : null;
+    // Only the weekly plan carries the trial; see PremiumState.weeklyTrial.
+    final trial = productId == kRcWeeklyProductId ? state.weeklyTrial : null;
     final trialFlag = trial != null ? 'yes' : 'no';
     analytics.track(AnalyticsEvents.checkoutStarted, {'interval': interval, 'trial': trialFlag});
-    final package = productId == kRcMonthlyProductId
-        ? _svc.findMonthlyPackage(state.packages)
+    final package = productId == kRcWeeklyProductId
+        ? _svc.findWeeklyPackage(state.packages)
         : _svc.findYearlyPackage(state.packages);
     state = state.copyWith(status: PurchaseStatus.loading);
     try {

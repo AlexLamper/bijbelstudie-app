@@ -102,7 +102,7 @@ class _UpgradePromptState extends ConsumerState<UpgradePrompt> {
     if (ref.watch(hasProProvider)) return const SizedBox.shrink();
     final premiumState = ref.watch(premiumControllerProvider);
     final yearlyProduct = premiumState.yearlyProduct;
-    final monthlyProduct = premiumState.monthlyProduct;
+    final weeklyProduct = premiumState.weeklyProduct;
 
     return Center(
       child: ConstrainedBox(
@@ -149,7 +149,7 @@ class _UpgradePromptState extends ConsumerState<UpgradePrompt> {
               ),
               const SizedBox(height: 12),
               if (yearlyProduct != null) ...[
-                _PriceBlock(yearlyProduct: yearlyProduct, monthlyProduct: monthlyProduct),
+                _PriceBlock(yearlyProduct: yearlyProduct, weeklyProduct: weeklyProduct),
                 const SizedBox(height: 14),
               ],
               SiteButton(
@@ -177,14 +177,14 @@ class _UpgradePromptState extends ConsumerState<UpgradePrompt> {
 /// caption; it no longer does.
 ///
 /// Never rendered with placeholder digits - the parent only builds this when
-/// a real annual `StoreProduct` was found. The monthly product is optional:
+/// a real annual `StoreProduct` was found. The weekly product is optional:
 /// without it there is nothing to compare against, so the badge is omitted
 /// rather than guessed at.
 class _PriceBlock extends StatelessWidget {
-  const _PriceBlock({required this.yearlyProduct, this.monthlyProduct});
+  const _PriceBlock({required this.yearlyProduct, this.weeklyProduct});
 
   final StoreProduct yearlyProduct;
-  final StoreProduct? monthlyProduct;
+  final StoreProduct? weeklyProduct;
 
   @override
   Widget build(BuildContext context) {
@@ -192,9 +192,9 @@ class _PriceBlock extends StatelessWidget {
     final billedLabel = '${yearlyProduct.priceString} per jaar';
     final perWeekLabel =
         '${PriceFraming.yearlyPerWeek(yearlyProduct)} per week, in één keer per jaar gefactureerd';
-    final monthly = monthlyProduct;
+    final weekly = weeklyProduct;
     final discountPercent =
-        monthly != null ? PriceFraming.annualDiscountPercent(monthly, yearlyProduct) : null;
+        weekly != null ? PriceFraming.annualDiscountPercent(weekly, yearlyProduct) : null;
 
     return Column(
       children: [
