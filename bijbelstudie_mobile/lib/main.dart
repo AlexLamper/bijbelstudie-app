@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'features/widget/data/verse_widget_sync.dart';
 import 'package:purchases_flutter/purchases_flutter.dart';
 import 'core/app_lifecycle.dart';
 import 'core/notifications/notification_service.dart';
@@ -142,6 +143,10 @@ class BijbelStudieApp extends ConsumerWidget {
     // Registers the lifecycle observer: re-runs the notification scheduler on
     // launch and on every foreground.
     ref.watch(appLifecycleProvider);
+
+    // Home-screen widget: keep its verse current, and open the chapter on tap.
+    ref.watch(verseWidgetAutoSyncProvider);
+    ref.watch(verseWidgetClicksProvider);
 
     final routerConfig = ref.watch(routerProvider);
 

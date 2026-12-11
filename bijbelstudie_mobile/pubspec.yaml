@@ -82,6 +82,7 @@ dependencies:
   # HMAC-SHA256 for the on-device contact hashes. Already in the lock file as a
   # transitive dependency; made direct because `lib/` now imports it.
   crypto: ^3.0.7
+  home_widget: ^0.10.0
 
 dev_dependencies:
   flutter_test:

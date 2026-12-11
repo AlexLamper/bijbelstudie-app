@@ -12,6 +12,7 @@ import '../../daily_goal/present/start_progress_strip.dart';
 import '../../friends/present/friends_providers.dart';
 import '../../onboarding/present/tour_controller.dart';
 import '../../study/present/study_pane_controller.dart';
+import '../../daily_goal/present/daily_goal_first_ask.dart';
 import '../data/daily_verse_store.dart';
 import '../data/dashboard_models.dart';
 import '../data/resume_models.dart';
@@ -178,6 +179,7 @@ class _DashboardBody extends ConsumerWidget {
                     // The card renders today's verse, or - offline - the
                     // newest one in its local archive, which is why the
                     // archive is consulted here too.
+                    const DailyGoalFirstAsk(),
                     if (data.dailyVerse != null || hasArchivedVerse)
                       DailyVerseCard(
                         verse: data.dailyVerse,

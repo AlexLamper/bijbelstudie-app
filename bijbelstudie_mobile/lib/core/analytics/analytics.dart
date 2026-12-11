@@ -43,6 +43,10 @@ class AnalyticsEvents {
   /// The study goal picked in setup or the pitch. `goal` is a [StudyGoal] id.
   static const onboardingGoalSelected = 'onboarding_goal_selected';
 
+  /// An answer in the onboarding questions. `step` (reason, change,
+  /// experience, translation), `answer` (option index or translation id).
+  static const onboardingAnswer = 'onboarding_answer';
+
   /// A store purchase that started a free trial. `interval`.
   static const trialStarted = 'trial_started';
 
