@@ -37,3 +37,11 @@ final adminPaymentsProvider = FutureProvider.autoDispose<AdminPaymentLog>((
 ) {
   return ref.watch(adminRepositoryProvider).getPayments();
 });
+
+/// One of the website's account lists (`paying` or `trial`). Watches the full
+/// list so that every place that refreshes the accounts refreshes these too.
+final adminSegmentProvider = FutureProvider.autoDispose
+    .family<List<AdminAccount>, String>((ref, segment) {
+      ref.watch(adminUsersProvider);
+      return ref.watch(adminRepositoryProvider).getUsers(segment: segment);
+    });

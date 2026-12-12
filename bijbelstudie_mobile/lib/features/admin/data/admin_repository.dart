@@ -60,7 +60,7 @@ class AdminRepository {
 
   /// Every payment that came in, newest first - the website's
   /// `/beheer/betalingen` list, read through the app's own route.
-  Future<AdminPaymentLog> getPayments({int limit = 100}) async {
+  Future<AdminPaymentLog> getPayments({int limit = 250}) async {
     try {
       final response = await _apiClient.dio.get(
         '/admin/payments',
@@ -74,12 +74,20 @@ class AdminRepository {
 
   /// [search] filters on name and email server-side; the screen also filters
   /// the loaded page locally so typing stays instant.
-  Future<List<AdminAccount>> getUsers({String? search, int limit = 500}) async {
+  ///
+  /// [segment] is one of the website's lists (`paying`, `trial`), so the app
+  /// selects exactly the accounts /beheer does.
+  Future<List<AdminAccount>> getUsers({
+    String? search,
+    String? segment,
+    int limit = 500,
+  }) async {
     try {
       final response = await _apiClient.dio.get(
         '/admin/users',
         queryParameters: {
           'limit': limit,
+          if (segment != null) 'segment': segment,
           if (search != null && search.trim().isNotEmpty) 'q': search.trim(),
         },
       );

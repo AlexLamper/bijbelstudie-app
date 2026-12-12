@@ -55,15 +55,27 @@ class AdminPaymentsTab extends ConsumerWidget {
   }
 }
 
-class _List extends StatelessWidget {
+class _List extends StatefulWidget {
   const _List({required this.log});
 
   final AdminPaymentLog log;
 
   @override
+  State<_List> createState() => _ListState();
+}
+
+class _ListState extends State<_List> {
+  /// Null shows every channel.
+  PaymentSource? _source;
+
+  @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final payments = log.payments;
+    final log = widget.log;
+    final all = log.payments;
+    final payments = _source == null
+        ? all
+        : all.where((p) => p.source == _source).toList(growable: false);
 
     // Only money that actually arrived is totalled, per currency: a refund, a
     // failed debit and a sandbox purchase are all in the list but none of
@@ -109,6 +121,29 @@ class _List extends StatelessWidget {
                   'daarom niet compleet.',
                   style: AppTheme.caption.copyWith(color: AppTheme.destructive),
                 ),
+              ],
+            ],
+          ),
+        ),
+        const SizedBox(height: 12),
+        SingleChildScrollView(
+          scrollDirection: Axis.horizontal,
+          child: Row(
+            children: [
+              for (final (source, label) in const [
+                (null, 'Alles'),
+                (PaymentSource.stripe, 'Stripe (web)'),
+                (PaymentSource.appStore, 'App Store'),
+                (PaymentSource.playStore, 'Google Play'),
+              ]) ...[
+                ChoiceChip(
+                  label: Text(
+                    '$label (${source == null ? all.length : all.where((p) => p.source == source).length})',
+                  ),
+                  selected: _source == source,
+                  onSelected: (_) => setState(() => _source = source),
+                ),
+                const SizedBox(width: 8),
               ],
             ],
           ),

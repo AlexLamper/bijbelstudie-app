@@ -29,6 +29,8 @@ class AdminUserStats {
     this.paying,
     this.stripeSubscribers,
     this.storeSubscribers,
+    this.trials,
+    this.trialsCancelled,
     this.comped,
     this.admins,
     this.newLast24h,
@@ -49,6 +51,10 @@ class AdminUserStats {
   final int? stripeSubscribers;
   final int? storeSubscribers;
 
+  /// Running free trials (Stripe and stores), and how many already cancelled.
+  final int? trials;
+  final int? trialsCancelled;
+
   /// Access granted without payment: the App Store review account, admin
   /// grants. Never folded into revenue.
   final int? comped;
@@ -67,6 +73,8 @@ class AdminUserStats {
       paying: _int(json['paying']),
       stripeSubscribers: _int(json['stripeSubscribers']),
       storeSubscribers: _int(json['storeSubscribers']),
+      trials: _int(json['trials']),
+      trialsCancelled: _int(json['trialsCancelled']),
       comped: _int(json['comped']),
       admins: _int(json['admins']),
       newLast24h: _int(json['newLast24h']),
@@ -519,6 +527,10 @@ class AdminAccount {
     required this.noteCount,
     this.image,
     this.storePremiumPlatform,
+    this.storePremiumInterval,
+    this.storePremiumExpiresAt,
+    this.storeTrial = false,
+    this.storeCancelled = false,
     this.subscriptionStatus,
     this.subscriptionInterval,
     this.currentPeriodEnd,
@@ -549,6 +561,12 @@ class AdminAccount {
 
   /// `apple`, `google`, or null.
   final String? storePremiumPlatform;
+
+  /// `weekly`, `monthly`, `annual`, or null.
+  final String? storePremiumInterval;
+  final DateTime? storePremiumExpiresAt;
+  final bool storeTrial;
+  final bool storeCancelled;
 
   final String? subscriptionStatus;
 
@@ -624,6 +642,10 @@ class AdminAccount {
       isComped: json['isComped'] as bool? ?? false,
       storePremium: json['storePremium'] as bool? ?? false,
       storePremiumPlatform: json['storePremiumPlatform'] as String?,
+      storePremiumInterval: json['storePremiumInterval'] as String?,
+      storePremiumExpiresAt: _date(json['storePremiumExpiresAt']),
+      storeTrial: json['storeTrial'] as bool? ?? false,
+      storeCancelled: json['storeCancelled'] as bool? ?? false,
       subscriptionStatus: json['subscriptionStatus'] as String?,
       subscriptionInterval: json['subscriptionInterval'] as String?,
       currentPeriodEnd: _date(json['currentPeriodEnd']),
