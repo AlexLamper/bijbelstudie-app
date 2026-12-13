@@ -34,9 +34,8 @@ class LessonException implements Exception {
 
   final bool isUnauthorized;
 
-  /// A NEW lesson refused by the reader's personal studies limit after the
-  /// reverse trial (one a day; a lesson already begun always opens). The
-  /// message is the server's; the way on is the paywall, not a retry.
+  /// A NEW lesson refused because the reader's energy is used up (a lesson
+  /// already begun always opens). The way on is the energy screen, not a retry.
   final bool personalLimit;
 
   @override
@@ -52,7 +51,7 @@ LessonException? personalLimitRefusal(DioException e) {
   return LessonException(
     message is String && message.isNotEmpty
         ? message
-        : 'Je nieuwe les voor vandaag ben je al begonnen. Morgen kun je weer een nieuwe les beginnen.',
+        : 'Je energie voor vandaag is op. Morgen is die weer vol.',
     personalLimit: true,
   );
 }

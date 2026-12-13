@@ -1,0 +1,346 @@
+import 'dart:math' as math;
+
+import 'package:flutter/material.dart';
+
+import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/lucide_icon.dart';
+import '../../../core/ui/pressable.dart';
+import '../data/learn_models.dart';
+import 'learn_ui.dart';
+
+/// The zigzag, relative to the middle. Repeats every eight nodes.
+const _wave = <double>[0, -48, -70, -40, 12, 56, 62, 30];
+const _step = 86.0;
+
+/// Room the open card takes under its node.
+const _cardSpace = 150.0;
+const _cardWidth = 300.0;
+
+/// The path: the current node carries the ring, the START tag and its card; a
+/// finished node opens its card on a tap, a locked one does nothing.
+class PathView extends StatefulWidget {
+  const PathView({
+    super.key,
+    required this.nodes,
+    required this.currentId,
+    required this.busy,
+    required this.onStart,
+    required this.currentKey,
+  });
+
+  final List<LearnNode> nodes;
+  final String? currentId;
+  final bool busy;
+  final ValueChanged<LearnNode> onStart;
+
+  /// Put on the current node, so the screen can scroll to it.
+  final GlobalKey currentKey;
+
+  @override
+  State<PathView> createState() => _PathViewState();
+}
+
+class _PathViewState extends State<PathView> {
+  late String? _openId = widget.currentId;
+
+  @override
+  void didUpdateWidget(PathView old) {
+    super.didUpdateWidget(old);
+    if (old.currentId != widget.currentId) _openId = widget.currentId;
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    final nodes = widget.nodes;
+    final currentIndex = nodes.indexWhere((n) => n.id == widget.currentId);
+    // The wave is shifted so the current node sits in the middle.
+    final base = currentIndex < 0 ? 0.0 : _wave[currentIndex % _wave.length];
+    final openIndex = nodes.indexWhere((n) => n.id == _openId);
+
+    var y = 60.0;
+    final placed = <(LearnNode, double, double)>[];
+    for (var i = 0; i < nodes.length; i++) {
+      if (i == currentIndex) y += 30;
+      placed.add((nodes[i], _wave[i % _wave.length] - base, y));
+      y += _step + (i == openIndex && !nodes[i].locked ? _cardSpace : 0);
+    }
+
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final middle = constraints.maxWidth / 2;
+        final children = <Widget>[];
+        Widget? card;
+
+        for (final (node, x, top) in placed) {
+          final size = node.kind == 'lesson' ? 60.0 : 52.0;
+          final current = node.id == widget.currentId;
+          final centre = middle + x;
+
+          if (current) {
+            children.add(
+              Positioned(
+                left: centre - (size + 22) / 2,
+                top: top - (size + 22) / 2 + 1,
+                child: CustomPaint(
+                  key: widget.currentKey,
+                  size: Size.square(size + 22),
+                  painter: _RingPainter(
+                    track: AppTheme.rule,
+                    arc: AppTheme.teal,
+                  ),
+                ),
+              ),
+            );
+            children.add(
+              Positioned(
+                left: centre - 60,
+                width: 120,
+                top: top - 84,
+                child: Center(
+                  child: Container(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 14,
+                      vertical: 6,
+                    ),
+                    decoration: BoxDecoration(
+                      color: AppTheme.surface,
+                      borderRadius: BorderRadius.circular(10),
+                      border: Border.all(color: AppTheme.rule),
+                      boxShadow: const [
+                        BoxShadow(
+                          color: Color(0x1A111827),
+                          blurRadius: 8,
+                          offset: Offset(0, 2),
+                        ),
+                      ],
+                    ),
+                    child: Text(
+                      'START',
+                      style: AppTheme.bodyStrong.copyWith(
+                        fontWeight: FontWeight.w700,
+                        color: AppTheme.tealStrong,
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            );
+          }
+
+          children.add(
+            Positioned(
+              left: centre - size / 2,
+              top: top - size / 2,
+              child: _Node(
+                node: node,
+                size: size,
+                onTap: node.locked
+                    ? null
+                    : () => setState(
+                        () => _openId = _openId == node.id && !current
+                            ? widget.currentId
+                            : node.id,
+                      ),
+              ),
+            ),
+          );
+
+          if (node.id == _openId && !node.locked) {
+            final width = math.min(_cardWidth, constraints.maxWidth - 24);
+            final left = (centre - width / 2).clamp(
+              12.0,
+              constraints.maxWidth - width - 12,
+            );
+            card = Positioned(
+              left: left,
+              width: width,
+              top: top + 45,
+              child: _NodeCard(
+                node: node,
+                caret: centre - left,
+                busy: widget.busy,
+                onStart: () => widget.onStart(node),
+              ),
+            );
+          }
+        }
+        // Last, so nothing paints over it.
+        if (card != null) children.add(card);
+
+        return SizedBox(
+          width: constraints.maxWidth,
+          height: y + 20,
+          child: Stack(clipBehavior: Clip.none, children: children),
+        );
+      },
+    );
+  }
+}
+
+class _Node extends StatelessWidget {
+  const _Node({required this.node, required this.size, required this.onTap});
+
+  final LearnNode node;
+  final double size;
+  final VoidCallback? onTap;
+
+  Widget _icon(Color color) {
+    final s = (size * 0.45).roundToDouble();
+    final path = switch (node.kind) {
+      'practice' => LucideIcons.brain,
+      'chest' => LucideIcons.chest,
+      'test' => LucideIcons.crown,
+      _ =>
+        node.done ? null : (node.locked ? LucideIcons.lock : LucideIcons.play),
+    };
+    if (path == null) return Icon(Icons.check, size: s + 2, color: color);
+    return LucideIcon(path, size: s, color: color);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final locked = node.locked;
+    final fill = locked ? AppTheme.rule : AppTheme.teal;
+    final edge = locked ? AppTheme.ruleStrong : AppTheme.tealStrong;
+    return Semantics(
+      button: !locked,
+      label:
+          '${node.title}${locked ? ', op slot' : (node.done ? ', klaar' : '')}',
+      excludeSemantics: true,
+      child: Pressable(
+        enabled: onTap != null,
+        child: GestureDetector(
+          onTap: AppHaptics.tap(onTap),
+          child: Container(
+            width: size,
+            height: size - 5,
+            alignment: Alignment.center,
+            decoration: BoxDecoration(
+              color: fill,
+              borderRadius: BorderRadius.all(
+                Radius.elliptical(size / 2, (size - 5) / 2),
+              ),
+              boxShadow: [BoxShadow(color: edge, offset: const Offset(0, 6))],
+            ),
+            child: _icon(locked ? AppTheme.inkFaint : Colors.white),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _NodeCard extends StatelessWidget {
+  const _NodeCard({
+    required this.node,
+    required this.caret,
+    required this.busy,
+    required this.onStart,
+  });
+
+  final LearnNode node;
+  final double caret;
+  final bool busy;
+  final VoidCallback onStart;
+
+  @override
+  Widget build(BuildContext context) {
+    return Stack(
+      clipBehavior: Clip.none,
+      children: [
+        Container(
+          width: double.infinity,
+          padding: const EdgeInsets.fromLTRB(16, 14, 16, 18),
+          decoration: BoxDecoration(
+            color: AppTheme.surface,
+            borderRadius: BorderRadius.circular(16),
+            border: Border.all(color: AppTheme.rule),
+            boxShadow: const [
+              BoxShadow(
+                color: Color(0x1F111827),
+                blurRadius: 24,
+                offset: Offset(0, 8),
+              ),
+            ],
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                node.title,
+                style: AppTheme.bodyStrong.copyWith(
+                  fontSize: 16,
+                  fontWeight: FontWeight.w700,
+                ),
+              ),
+              const SizedBox(height: 2),
+              Text(
+                node.subtitle,
+                style: AppTheme.caption.copyWith(
+                  fontSize: 13,
+                  color: AppTheme.inkMuted,
+                ),
+              ),
+              const SizedBox(height: 12),
+              LearnButton(
+                label: node.button,
+                kind: node.done ? LearnBtnKind.secondary : LearnBtnKind.primary,
+                onPressed: busy || (node.kind == 'chest' && node.done)
+                    ? null
+                    : onStart,
+              ),
+            ],
+          ),
+        ),
+        Positioned(
+          left: caret - 6,
+          top: -6,
+          child: Transform.rotate(
+            angle: math.pi / 4,
+            child: Container(
+              width: 12,
+              height: 12,
+              decoration: BoxDecoration(
+                color: AppTheme.surface,
+                border: Border(
+                  left: BorderSide(color: AppTheme.rule),
+                  top: BorderSide(color: AppTheme.rule),
+                ),
+              ),
+            ),
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+class _RingPainter extends CustomPainter {
+  const _RingPainter({required this.track, required this.arc});
+
+  final Color track;
+  final Color arc;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final rect = Offset.zero & size;
+    final paint = Paint()
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = size.width * 0.07
+      ..color = track;
+    canvas.drawOval(rect.deflate(size.width * 0.05), paint);
+    canvas.drawArc(
+      rect.deflate(size.width * 0.05),
+      -math.pi / 2,
+      math.pi * 0.8,
+      false,
+      paint
+        ..color = arc
+        ..strokeCap = StrokeCap.round,
+    );
+  }
+
+  @override
+  bool shouldRepaint(_RingPainter old) => old.track != track || old.arc != arc;
+}

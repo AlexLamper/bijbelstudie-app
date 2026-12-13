@@ -43,7 +43,7 @@ class PaywallCopy {
     'muziek': 'Lees met rustige muziek met Pro',
     'crossrefs': 'Zie alle verwante teksten met Pro',
     'levensboom': 'Laat je boom groeien in elke stijl',
-    'lessen': 'Doe elke dag zoveel lessen als je wilt',
+    'lessen': 'Onbeperkte energie met Pro',
   };
 
   /// The benefit a stated goal makes most relevant, lifted to the top.
@@ -96,7 +96,7 @@ class PaywallCopy {
   }
 
   /// The first line for a reader whose personal limit is studies.
-  static const studiesLine = 'Zoveel nieuwe lessen per dag als je wilt';
+  static const studiesLine = 'Onbeperkte energie voor lessen en oefenen';
 
   /// The lines for a reader after the reverse trial: their feature first.
   static List<String> benefitsFor(ProFeature feature, {StudyGoal? goal}) {

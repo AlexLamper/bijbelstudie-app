@@ -45,8 +45,9 @@ import '../../features/profile/present/bible_progress_screen.dart';
 import '../../features/profile/present/profile_screen.dart';
 import '../../features/profile/present/profile_tab_icon.dart';
 import '../../features/search/present/search_screen.dart';
+import '../../features/learn/present/learn_screen.dart';
+import '../../features/learn/present/round_screen.dart';
 import '../../features/settings/present/settings_screen.dart';
-import '../../features/studies/present/studies_screen.dart';
 import '../../features/studies/present/book_overview_screen.dart';
 import '../../features/studies/present/study_detail_screen.dart';
 import '../../features/study/present/study_pane_controller.dart';
@@ -359,7 +360,7 @@ final routerProvider = Provider<GoRouter>((ref) {
             pageBuilder: (context, state) => _diveInPage(state, const DashboardScreen()),
           ),
           GoRoute(path: '/study', builder: (context, state) => const StudyScreen()),
-          GoRoute(path: '/studies', builder: (context, state) => const StudiesScreen()),
+          GoRoute(path: '/studies', builder: (context, state) => const LearnScreen()),
           GoRoute(path: '/notes', builder: (context, state) => const NotesScreen()),
           GoRoute(path: '/profile', builder: (context, state) => const ProfileScreen()),
           // ProgressTree. Nested under Profiel rather than given a tab of its
@@ -551,6 +552,18 @@ final routerProvider = Provider<GoRouter>((ref) {
           ),
           initialStep: state.uri.queryParameters['stap'],
         ),
+      ),
+      // A practice round, a part test or the herhaling (features/learn).
+      GoRoute(
+        path: '/studie/ronde',
+        builder: (context, state) {
+          final query = state.uri.queryParameters;
+          return RoundScreen(
+            kind: query['kind'] ?? 'review',
+            studyId: query['studie'],
+            reference: int.tryParse(query['ref'] ?? ''),
+          );
+        },
       ),
       GoRoute(
         path: '/studie/:studyId/:day',

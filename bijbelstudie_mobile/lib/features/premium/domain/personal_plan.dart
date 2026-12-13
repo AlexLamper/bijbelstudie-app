@@ -222,7 +222,7 @@ class PersonalPlanCopy {
   static const tinyStudyChapters = 1;
   static const tinyCrossRefs = 1;
   static const tinyAudioDaily = 1;
-  static const tinyLessonsDaily = 1;
+  static const dailyEnergy = 30;
 
   static String _plural(int n, String one, String many) => '$n ${n == 1 ? one : many}';
 
@@ -261,7 +261,7 @@ class PersonalPlanCopy {
           'en ${_plural(tinyCrossRefs, 'kruisverwijzing', 'kruisverwijzingen')} per vers',
     ProFeature.audio => '$tinyAudioDaily muzieknummer of voorgelezen hoofdstuk per dag',
     ProFeature.studies =>
-      '${_plural(tinyLessonsDaily, 'nieuwe les', 'nieuwe lessen')} per dag; een les waar je al aan begonnen bent, maak je altijd af',
+      '$dailyEnergy energie per dag voor oefenen en nieuwe lessen; een les waar je al aan begonnen bent, maak je altijd af',
   };
 
   /// The refusal at the personal limit.
@@ -274,7 +274,7 @@ class PersonalPlanCopy {
     ProFeature.audio =>
       'Je gratis muzieknummer of voorgelezen hoofdstuk is voor vandaag gebruikt. Morgen kun je er weer $tinyAudioDaily kiezen.',
     ProFeature.studies =>
-      'Je nieuwe les voor vandaag ben je al begonnen. Morgen kun je weer $tinyLessonsDaily nieuwe les beginnen; een les waar je al in zit, maak je gewoon af.',
+      'Je energie voor vandaag is op. Morgen is die weer vol; een les waar je al in zit, maak je gewoon af.',
   };
 
   /// What Pro gives back, said under the refusal on the paywall.
@@ -283,7 +283,7 @@ class PersonalPlanCopy {
     ProFeature.notes => 'Met Pro schrijf je weer onbeperkt notities.',
     ProFeature.study => 'Met Pro open je alle commentaren en de grondtekst bij elk hoofdstuk.',
     ProFeature.audio => 'Met Pro speelt alle muziek door en lees je ook offline.',
-    ProFeature.studies => 'Met Pro begin je elke dag zoveel lessen als je wilt.',
+    ProFeature.studies => 'Met Pro heb je onbeperkte energie.',
   };
 
   /// What stays free for an account with [limited] as its personal limit.
@@ -291,7 +291,7 @@ class PersonalPlanCopy {
     return [
       'de Bijbel lezen in alle vertalingen',
       if (limited == ProFeature.studies)
-        '${_plural(tinyLessonsDaily, 'nieuwe les', 'nieuwe lessen')} per dag in de begeleide studies'
+        '$dailyEnergy energie per dag voor de begeleide studies'
       else
         'alle begeleide studies',
       'het KingComments-commentaar',

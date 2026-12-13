@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../../premium/present/pro_access_provider.dart';
 import '../../../../core/theme/app_theme.dart';
 import '../../../../core/ui/app_widgets.dart';
 import '../../../bible/present/bible_providers.dart';
@@ -113,7 +114,7 @@ class LessonDepthStep extends ConsumerWidget {
 /// again - gave the step four controls in a row that looked like four
 /// unrelated buttons. One shape per job: this is the only switch on the step,
 /// so it is the only thing that looks like a switch.
-class _PaneTabs extends StatelessWidget {
+class _PaneTabs extends ConsumerWidget {
   const _PaneTabs({required this.active, required this.onChanged});
 
   final String active;
@@ -125,8 +126,10 @@ class _PaneTabs extends StatelessWidget {
   ];
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     AppTheme.dependOn(context);
+    // Said on the tab, so a free reader knows before tapping.
+    final pro = ref.watch(hasProProvider);
     return Container(
       padding: const EdgeInsets.all(3),
       decoration: BoxDecoration(
@@ -156,7 +159,10 @@ class _PaneTabs extends StatelessWidget {
                           : Colors.transparent,
                       borderRadius: BorderRadius.circular(8),
                     ),
-                    child: Text(
+                    child: Row(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Text(
                       pane.$2,
                       style: TextStyle(
                         fontFamily: AppTheme.sansFontName,
@@ -169,6 +175,12 @@ class _PaneTabs extends StatelessWidget {
                             ? Colors.white
                             : AppTheme.inkMuted,
                       ),
+                    ),
+                        if (!pro && pane.$1 == LessonDepthStep._original) ...[
+                          const SizedBox(width: 6),
+                          SiteBadge.teal('PRO'),
+                        ],
+                      ],
                     ),
                   ),
                 ),

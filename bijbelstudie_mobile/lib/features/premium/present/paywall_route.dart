@@ -86,13 +86,12 @@ enum PaywallGate {
     reason: 'Achtergrondmuziek hoort bij Pro.',
     benefit: 'Achtergrondmuziek',
   ),
-  // A NEW lesson refused by the personal studies limit after the reverse
-  // trial (one a day; a begun lesson always opens). Only that reader ever
-  // meets this gate - lessons are free for everyone else.
+  // Out of energy: a free account cannot start anything new until tomorrow.
+  // A lesson already begun always opens.
   lessons(
     id: 'lessen',
     source: 'app_lessons',
-    reason: 'Je nieuwe les voor vandaag ben je al begonnen.',
+    reason: 'Je energie voor vandaag is op.',
   );
 
   const PaywallGate({

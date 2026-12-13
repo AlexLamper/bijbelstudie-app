@@ -8,6 +8,8 @@ import '../../../../core/analytics/analytics.dart';
 import '../../../../core/notifications/retention_store.dart';
 import '../../../../core/theme/app_theme.dart';
 import '../../../../core/ui/app_widgets.dart';
+import '../../../learn/present/learn_sheets.dart';
+import '../../../learn/present/learn_ui.dart';
 import '../../../progress_tree/domain/catalog.dart';
 import '../../../progress_tree/domain/growth.dart' show levelForXp, positionForXp, taper;
 import '../../../progress_tree/domain/tree_state.dart';
@@ -16,9 +18,6 @@ import '../../../progress_tree/present/progress_tree_providers.dart';
 import '../../../progress_tree/present/tree_analytics.dart';
 import '../../../progress_tree/present/tree_view.dart';
 import '../../../profile/domain/profile_stats.dart' show BadgeCatalog;
-import '../../../studies/data/study_models.dart';
-import '../../../studies/present/studies_providers.dart';
-import '../../../studies/present/study_banner.dart';
 import '../../domain/chapter_study_models.dart';
 import '../../domain/lesson_models.dart';
 
@@ -83,8 +82,6 @@ class LessonCompleteCard extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     AppTheme.dependOn(context);
-    final studyDone = summary.studyCompleted;
-
     // False when the ledger already held this lesson: read again, or finished
     // once before with the response lost. Nothing was earned this time either
     // way, and the card must not pretend otherwise.
@@ -98,39 +95,9 @@ class LessonCompleteCard extends ConsumerWidget {
     final done =
         lesson.outline.where((entry) => entry.completed).length +
         (alreadyCounted ? 0 : 1);
-    final remaining = (lesson.lessonsTotal - done).clamp(
-      0,
-      lesson.lessonsTotal,
-    );
-    final total = lesson.lessonsTotal;
-    final progressAfter = total == 0 ? 0.0 : (done / total).clamp(0.0, 1.0);
-
-    final next = summary.nextLessonDay ?? lesson.nextLessonDay;
-    final nextEntry = next == null
-        ? null
-        : lesson.outline.where((entry) => entry.day == next).firstOrNull;
-    final studyRoute = '/studies/${lesson.studyId}';
-    final nextRoute = next == null ? null : '/studie/${lesson.studyId}/$next';
-
     final tree = ref.watch(treeStateProvider).value;
 
-    // A finished study leads with its own cover, not with the tree. The tree
-    // is what the reader's whole account looks like and it is the same picture
-    // after every lesson; the cover is the thing they just finished, and it is
-    // what they would point at. The level and XP it used to carry are still
-    // on the screen, in the figures row and in the line under the headline.
-    // The tree stays for every other ending, and for a study whose entry is
-    // not in the catalogue yet (a generated book study opened from a deep
-    // link), because a hero with nothing to show is worse than the tree.
-    final finishedStudy = studyDone && this.chapter == null
-        ? ref
-              .watch(curatedStudiesProvider)
-              .value
-              ?.where((study) => study.id == lesson.studyId)
-              .firstOrNull
-        : null;
     final hasTree =
-        finishedStudy == null &&
         tree != null &&
         !tree.disabled &&
         tree.seed.isNotEmpty;
@@ -149,24 +116,27 @@ class LessonCompleteCard extends ConsumerWidget {
     );
 
     final chapter = this.chapter;
+    // A lesson of a study ends here; only a single chapter goes on below.
+    if (chapter == null) {
+      return _LessonDone(
+        lesson: lesson,
+        summary: summary,
+        quizScore: quizScore,
+        quizTotal: quizTotal,
+        done: done,
+        streak: streak,
+        onClose: onClose,
+      );
+    }
     // The chapter after this one: what the server says, else what the chapter
     // study already knew when it opened.
     final nextChapterRoute =
         summary.chapterNextBook != null && summary.chapterNextChapter != null
         ? chapterStudyRoute(summary.chapterNextBook!, summary.chapterNextChapter!)
-        : chapter?.next?.route;
+        : chapter.next?.route;
 
-    final eyebrow = chapter != null
-        ? (repeat ? 'Hoofdstuk opnieuw bestudeerd' : 'Hoofdstuk bestudeerd')
-        : studyDone
-        ? 'Studie afgerond'
-        : repeat
-        ? 'Les ${lesson.day} van ${lesson.lessonsTotal} opnieuw gelezen'
-        : 'Les ${lesson.day} van ${lesson.lessonsTotal} afgerond';
-    // A finished study gets its own accent, but a green one. Orange is the
-    // flame's colour everywhere else in the app - a warning tier - and on the
-    // one screen that is purely a reward it read as an alert.
-    final accentText = studyDone ? AppTheme.positive : AppTheme.tealStrong;
+    final eyebrow = repeat ? 'Hoofdstuk opnieuw bestudeerd' : 'Hoofdstuk bestudeerd';
+    final accentText = AppTheme.tealStrong;
 
     // Where the tree's level bar stands now, and where it stood before this
     // lesson's XP landed. Exact while the level held; after a level-up the new
@@ -181,14 +151,10 @@ class LessonCompleteCard extends ConsumerWidget {
     final headline = _headline(
       tree: tree,
       hasTree: hasTree,
-      // In chapter mode the book study is not what was finished, even when
-      // this chapter happened to close it; the line says so below instead.
-      studyDone: chapter == null && studyDone,
       repeat: repeat,
       levelledUp: levelledUp,
       grew: grew,
-      studyTitle: lesson.studyTitle,
-      lessonTitle: chapter?.ref.label ?? lesson.title,
+      lessonTitle: chapter.ref.label,
     );
 
     final detail = StringBuffer(
@@ -205,13 +171,11 @@ class LessonCompleteCard extends ConsumerWidget {
         ' Nieuw ontgrendeld: ${unlocked.map((i) => i.name).join(', ')}.',
       );
     }
-    if (chapter != null) {
-      detail.write(
-        chapter.isWholeBook
-            ? ' ${chapter.ref.bookName} heeft één hoofdstuk, dus je hebt het hele boek bestudeerd.'
-            : ' Telt mee voor de studie ${chapter.ref.bookName}.',
-      );
-    }
+    detail.write(
+      chapter.isWholeBook
+          ? ' ${chapter.ref.bookName} heeft één hoofdstuk, dus je hebt het hele boek bestudeerd.'
+          : ' Telt mee voor de studie ${chapter.ref.bookName}.',
+    );
 
     final sections = <Widget>[
       Padding(
@@ -274,12 +238,6 @@ class LessonCompleteCard extends ConsumerWidget {
                     label: streak == 1 ? 'dag op rij' : 'dagen op rij',
                     divided: true,
                   ),
-                if (chapter == null)
-                  _Figure(
-                    value: '${(progressAfter * 100).round()}%',
-                    label: 'van ${lesson.studyTitle}',
-                    divided: true,
-                  ),
               ],
             ),
           ),
@@ -301,18 +259,6 @@ class LessonCompleteCard extends ConsumerWidget {
               for (final badge in summary.newBadges)
                 SiteBadge.teal(_newBadgeLabel(badge)),
             ],
-          ),
-        ),
-
-      if (chapter == null && remaining > 0)
-        Padding(
-          padding: const EdgeInsets.fromLTRB(20, 14, 20, 0),
-          child: Text(
-            remaining == 1
-                ? 'Nog één les te gaan'
-                : 'Nog $remaining lessen te gaan',
-            textAlign: TextAlign.center,
-            style: AppTheme.caption.copyWith(color: AppTheme.inkFaint),
           ),
         ),
 
@@ -360,31 +306,6 @@ class LessonCompleteCard extends ConsumerWidget {
           ),
         ),
 
-      if (chapter == null && nextEntry != null && nextRoute != null)
-        Padding(
-          padding: const EdgeInsets.fromLTRB(16, 18, 16, 0),
-          child: AppCard(
-            padding: const EdgeInsets.fromLTRB(16, 14, 12, 14),
-            onTap: () => context.replace(nextRoute),
-            child: Row(
-              children: [
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text('Hierna · les $next', style: AppTheme.metaLabel),
-                      const SizedBox(height: 4),
-                      Text(nextEntry.title, style: AppTheme.bodyStrong),
-                      Text(nextEntry.reference, style: AppTheme.caption),
-                    ],
-                  ),
-                ),
-                const SizedBox(width: 8),
-                Icon(Icons.chevron_right, size: 20, color: AppTheme.inkFaint),
-              ],
-            ),
-          ),
-        ),
     ];
 
     return Column(
@@ -393,18 +314,7 @@ class LessonCompleteCard extends ConsumerWidget {
           child: ListView(
             padding: EdgeInsets.zero,
             children: [
-              if (finishedStudy != null)
-                _Entrance(
-                  order: 0,
-                  animate: !still,
-                  scale: true,
-                  child: _StudyCoverHero(
-                    study: finishedStudy,
-                    onClose: onClose,
-                    onOpenAssistant: onOpenAssistant,
-                  ),
-                )
-              else if (hasTree)
+              if (hasTree)
                 _Entrance(
                   order: 0,
                   animate: !still,
@@ -421,7 +331,7 @@ class LessonCompleteCard extends ConsumerWidget {
                 ),
               for (var i = 0; i < sections.length; i++)
                 _Entrance(
-                  order: hasTree || finishedStudy != null ? i + 1 : i,
+                  order: hasTree ? i + 1 : i,
                   animate: !still,
                   child: sections[i],
                 ),
@@ -436,7 +346,7 @@ class LessonCompleteCard extends ConsumerWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                if (chapter != null) ...[
+                ...[
                   if (nextChapterRoute != null)
                     SiteButton(
                       label: 'Volgend hoofdstuk bestuderen',
@@ -471,37 +381,6 @@ class LessonCompleteCard extends ConsumerWidget {
                       ),
                     ),
                   ),
-                ] else ...[
-                if (nextRoute != null)
-                  SiteButton(
-                    label: 'Verder met les $next',
-                    height: 50,
-                    onPressed: () => context.replace(nextRoute),
-                  )
-                else
-                  SiteButton(
-                    label: 'Terug naar de studie',
-                    height: 50,
-                    onPressed: () => context.go(studyRoute),
-                  ),
-                const SizedBox(height: 10),
-                Semantics(
-                  button: true,
-                  child: GestureDetector(
-                    behavior: HitTestBehavior.opaque,
-                    onTap: () => context.go(studyRoute),
-                    child: Padding(
-                      padding: const EdgeInsets.symmetric(vertical: 8),
-                      child: Text(
-                        'Voor nu genoeg',
-                        textAlign: TextAlign.center,
-                        style: AppTheme.bodyStrong.copyWith(
-                          color: AppTheme.inkMuted,
-                        ),
-                      ),
-                    ),
-                  ),
-                ),
                 ],
               ],
             ),
@@ -516,21 +395,142 @@ class LessonCompleteCard extends ConsumerWidget {
   static String _headline({
     required TreeState? tree,
     required bool hasTree,
-    required bool studyDone,
     required bool repeat,
     required bool levelledUp,
     required bool grew,
-    required String studyTitle,
     required String lessonTitle,
   }) {
-    // The eyebrow above already says "Studie afgerond", so the headline is
-    // the thing that was finished.
-    if (studyDone) return studyTitle;
     if (!hasTree) return lessonTitle;
     if (repeat) return 'Deze les telde al mee';
     if (levelledUp) return 'Je boom groeide naar niveau ${tree!.level}';
     if (grew) return 'Je boom groeide';
     return 'Je voortgang';
+  }
+}
+
+/// "Les 1 van 8 afgerond": the whole screen, four figures and the way back to
+/// the path. "Verder" shows the leesreeks first.
+class _LessonDone extends ConsumerWidget {
+  const _LessonDone({
+    required this.lesson,
+    required this.summary,
+    required this.quizScore,
+    required this.quizTotal,
+    required this.done,
+    required this.streak,
+    required this.onClose,
+  });
+
+  final LessonPayload lesson;
+  final CompletionSummary summary;
+  final int? quizScore;
+  final int? quizTotal;
+  final int done;
+  final int streak;
+  final VoidCallback? onClose;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    AppTheme.dependOn(context);
+    final total = lesson.lessonsTotal;
+    final lessons = done.clamp(0, total);
+    final percent = total == 0 ? 0 : (lessons / total * 100).round();
+    final minutes = summary.minutesSpent;
+    final hasQuiz = quizScore != null && quizTotal != null && quizTotal! > 0;
+    final halo = Theme.of(context).brightness == Brightness.dark
+        ? AppTheme.teal.withValues(alpha: 0.18)
+        : const Color(0xFFCCFBF1);
+
+    return SafeArea(
+      child: LearnCentered(
+        foot: [
+          LearnButton(
+            label: 'Verder',
+            trailing: Icons.arrow_forward,
+            onPressed: () async {
+              if (streak > 0) await showReeksSheet(context, ref);
+              onClose?.call();
+            },
+          ),
+          LearnButton(label: 'Terug naar mijn pad', kind: LearnBtnKind.text, onPressed: onClose),
+        ],
+        children: [
+          Center(
+            child: Container(
+              margin: const EdgeInsets.all(12),
+              width: 92,
+              height: 92,
+              decoration: BoxDecoration(
+                color: AppTheme.teal,
+                shape: BoxShape.circle,
+                boxShadow: [BoxShadow(color: halo, spreadRadius: 12)],
+              ),
+              child: const Icon(Icons.check_rounded, size: 52, color: Colors.white),
+            ),
+          ),
+          const SizedBox(height: 4),
+          LearnEyebrow(
+            summary.studyCompleted ? 'Studie afgerond' : 'Les ${lesson.day} van $total afgerond',
+            center: true,
+          ),
+          Text(
+            lesson.title,
+            textAlign: TextAlign.center,
+            style: AppTheme.screenTitle.copyWith(fontSize: 30, height: 1.2),
+          ),
+          Text(
+            '${lesson.passage.reference} gelezen'
+            '${minutes != null && minutes > 0 ? ' in $minutes ${minutes == 1 ? 'minuut' : 'minuten'}' : ''}.',
+            textAlign: TextAlign.center,
+            style: AppTheme.bodyMuted,
+          ),
+          if (summary.levelledUp || summary.newBadges.isNotEmpty)
+            Wrap(
+              alignment: WrapAlignment.center,
+              spacing: 8,
+              runSpacing: 8,
+              children: [
+                if (summary.levelledUp) SiteBadge.vermilion('Nieuw niveau'),
+                for (final badge in summary.newBadges) SiteBadge.teal(_newBadgeLabel(badge)),
+              ],
+            ),
+          const SizedBox(height: 4),
+          LearnTiles([
+            LearnTile(
+              big: true,
+              value: summary.xpAwarded > 0 ? '+${summary.xpAwarded}' : '0',
+              label: 'XP verdiend',
+            ),
+            hasQuiz
+                ? LearnTile(big: true, value: '$quizScore/$quizTotal', label: 'goed beantwoord')
+                : LearnTile(big: true, value: '$lessons/$total', label: 'lessen af'),
+          ]),
+          LearnTiles([
+            LearnTile(big: true, value: '$streak', label: streak == 1 ? 'dag op rij' : 'dagen op rij'),
+            LearnTile(big: true, value: '$percent%', label: 'van de studie'),
+          ]),
+          Column(
+            children: [
+              Row(
+                children: [
+                  Expanded(child: Text(lesson.studyTitle, style: AppTheme.bodyStrong)),
+                  const SizedBox(width: 8),
+                  Text('$lessons van $total lessen', style: AppTheme.caption.copyWith(color: AppTheme.inkMuted)),
+                ],
+              ),
+              const SizedBox(height: 8),
+              SiteProgressBar(value: total == 0 ? 0 : lessons / total),
+            ],
+          ),
+          if (summary.noteId != null)
+            TextButton.icon(
+              onPressed: () => context.go('/notes'),
+              icon: const Icon(Icons.edit_note_outlined, size: 18),
+              label: const Text('Je antwoord staat bij je notities'),
+            ),
+        ],
+      ),
+    );
   }
 }
 
@@ -584,105 +584,6 @@ class _Figure extends StatelessWidget {
             ),
           ],
         ),
-      ),
-    );
-  }
-}
-
-/// The cover of the study that was just finished, in the tree's place.
-///
-/// Same shape and height as [_ProgressTreeHero] so the screen does not jump
-/// between the two endings: the banner full-bleed, a scrim under it so the
-/// title reads over any artwork, the study's name bottom-left, and the lesson's
-/// own close and assistant buttons floating on top. A tap opens the study.
-class _StudyCoverHero extends StatelessWidget {
-  const _StudyCoverHero({
-    required this.study,
-    required this.onClose,
-    required this.onOpenAssistant,
-  });
-
-  final CuratedStudy study;
-  final VoidCallback? onClose;
-  final VoidCallback? onOpenAssistant;
-
-  static const double _height = 300;
-
-  @override
-  Widget build(BuildContext context) {
-    AppTheme.dependOn(context);
-
-    return SizedBox(
-      height: _height,
-      child: Stack(
-        fit: StackFit.expand,
-        children: [
-          ColoredBox(color: AppTheme.tealSoft),
-          Semantics(
-            image: true,
-            label: 'Omslag van ${study.title}',
-            child: GestureDetector(
-              onTap: () => context.push('/studies/${study.id}'),
-              child: StudyBanner(study: study),
-            ),
-          ),
-          // The banner art is whatever the study ships; the scrim is what
-          // makes a white title safe on top of it.
-          const DecoratedBox(
-            decoration: BoxDecoration(
-              gradient: LinearGradient(
-                begin: Alignment.center,
-                end: Alignment.bottomCenter,
-                colors: [Color(0x00000000), Color(0xA6000000)],
-              ),
-            ),
-          ),
-          Positioned(
-            left: 16,
-            right: 16,
-            bottom: 16,
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                _Pill(text: 'Afgerond', background: AppTheme.positive),
-                const SizedBox(height: 8),
-                Text(
-                  study.title,
-                  maxLines: 2,
-                  overflow: TextOverflow.ellipsis,
-                  style: AppTheme.screenTitle.copyWith(
-                    fontSize: 22,
-                    height: 1.2,
-                    color: Colors.white,
-                  ),
-                ),
-              ],
-            ),
-          ),
-          SafeArea(
-            bottom: false,
-            child: Padding(
-              padding: const EdgeInsets.fromLTRB(16, 10, 16, 0),
-              child: Row(
-                children: [
-                  if (onClose != null)
-                    _HeroButton(
-                      icon: Icons.close,
-                      label: 'Les sluiten',
-                      onTap: onClose!,
-                    ),
-                  const Spacer(),
-                  if (onOpenAssistant != null)
-                    _HeroButton(
-                      icon: Icons.smart_toy_outlined,
-                      label: 'AI-assistent',
-                      onTap: onOpenAssistant!,
-                    ),
-                ],
-              ),
-            ),
-          ),
-        ],
       ),
     );
   }

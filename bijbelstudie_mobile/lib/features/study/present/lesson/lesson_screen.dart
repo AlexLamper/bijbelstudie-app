@@ -4,7 +4,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
-import '../../../../core/analytics/analytics.dart';
+import '../../../learn/data/learn_repository.dart';
+import '../../../learn/present/energy_screen.dart';
 import '../../../../core/notifications/notification_scheduler.dart';
 import '../../../../core/notifications/permission_moment.dart';
 import '../../../../core/notifications/retention_store.dart';
@@ -15,7 +16,6 @@ import '../../../ai/present/ai_assistant_pane.dart';
 import '../../../dashboard/data/dashboard_repository.dart';
 import '../../../dashboard/present/dashboard_providers.dart';
 import '../../../feedback/data/review_prompt.dart';
-import '../../../premium/present/paywall_route.dart';
 import '../../../progress_tree/present/progress_tree_celebration.dart';
 import '../../../progress_tree/present/progress_tree_providers.dart';
 import '../../../settings/data/reading_settings.dart';
@@ -265,6 +265,8 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
       // The catalogue, the detail screen and the dashboard all read these.
       ref.invalidate(serverStudyLessonsProvider);
       ref.invalidate(studyEnrollmentsProvider);
+      // Moves the path on, also when it is waiting underneath this screen.
+      ref.invalidate(learnStateProvider);
       if (_chapterMode) ref.invalidate(chapterStudyProvider);
 
       // Retention: mirror the completion locally, advance the server streak
@@ -409,6 +411,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
     }
 
     if (!mounted) return;
+    ref.invalidate(learnStateProvider);
     if (_chapterMode) {
       // Back to wherever the chapter was chosen: the reader, a study, the
       // picker. Opened from a deep link there is nothing to pop to, and the
@@ -420,7 +423,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
       }
       return;
     }
-    context.go('/studies/${widget.studyId}');
+    context.go('/studies');
   }
 
   @override
@@ -480,7 +483,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
             onOpenAssistant: null,
             onOpenSettings: null,
           ),
-          Expanded(child: LessonLimitState(message: error.message)),
+          const Expanded(child: LessonLimitState()),
         ],
       );
     }
@@ -1211,7 +1214,7 @@ class _ChapterError extends StatelessWidget {
             onOpenSettings: null,
           ),
           if (personalLimit)
-            Expanded(child: LessonLimitState(message: message))
+            const Expanded(child: LessonLimitState())
           else
             Expanded(
             child: AppEmptyState(
@@ -1231,41 +1234,22 @@ class _ChapterError extends StatelessWidget {
   }
 }
 
-/// In place of a lesson the reader may not START today: their personal limit
-/// after the reverse trial is studies - one new lesson a day, decided by the
-/// server (`lib/lessonAllowance.ts`). A lesson already begun always opens, so
-/// this only ever stands in for a new one. The way on is the paywall, which
-/// leads with the reader's own numbers ("Je deed 6 lessen in 3 dagen").
-class LessonLimitState extends ConsumerStatefulWidget {
-  const LessonLimitState({super.key, required this.message});
-
-  final String message;
-
-  @override
-  ConsumerState<LessonLimitState> createState() => _LessonLimitStateState();
-}
-
-class _LessonLimitStateState extends ConsumerState<LessonLimitState> {
-  @override
-  void initState() {
-    super.initState();
-    ref.read(analyticsProvider).track(AnalyticsEvents.paywallHit, {'surface': 'lessons'});
-  }
+/// In place of a lesson the reader has no energy left to start: the server
+/// decides (`lib/lessonAllowance.ts`). A lesson already begun always opens, so
+/// this only ever stands in for a new one.
+class LessonLimitState extends StatelessWidget {
+  const LessonLimitState({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return AppEmptyState(
-      icon: Icons.lock_outline,
-      title: 'Je nieuwe les voor vandaag',
-      description: widget.message,
-      action: SiteButton(
-        label: 'Meer lessen met Pro',
-        expand: false,
-        onPressed: () {
-          ref.read(analyticsProvider).track(AnalyticsEvents.paywallCtaClicked, {'surface': 'lessons'});
-          openPaywall(context, gate: PaywallGate.lessons);
-        },
-      ),
+    return EnergyView(
+      onClose: () {
+        if (context.canPop()) {
+          context.pop();
+        } else {
+          context.go('/studies');
+        }
+      },
     );
   }
 }

@@ -588,6 +588,7 @@ class CompletionSummary {
     this.nextLessonDay,
     this.chapterNextBook,
     this.chapterNextChapter,
+    this.minutesSpent,
   });
 
   /// False when this lesson was already in the ledger, in which case no XP was
@@ -611,6 +612,9 @@ class CompletionSummary {
   final String? chapterNextBook;
   final int? chapterNextChapter;
 
+  /// Minutes the reader spent on the lesson, when the server can tell.
+  final int? minutesSpent;
+
   factory CompletionSummary.fromJson(Map<String, dynamic> json) {
     final xp = json['xp'];
     final chapterNext = json['chapterNext'];
@@ -626,6 +630,7 @@ class CompletionSummary {
           ? ((xp['newBadges'] ?? xp['badges']) as List? ?? const []).whereType<String>().toList(growable: false)
           : const [],
       noteId: json['noteId'] as String?,
+      minutesSpent: (json['minutesSpent'] as num?)?.round(),
       nextLessonDay: (json['nextLessonDay'] as num?)?.toInt(),
       chapterNextBook: chapterNext is Map<String, dynamic>
           ? chapterNext['book'] as String?
