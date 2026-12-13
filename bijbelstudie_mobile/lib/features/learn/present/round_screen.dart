@@ -818,7 +818,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
       foot: [LearnButton(label: 'Verder', onPressed: _leave)],
       children: [
         medal(test ? LucideIcons.crown : LucideIcons.brain),
-        _title(test ? 'Toets gehaald' : 'Goed geoefend'),
+        _title(test ? 'Deel ${widget.reference} gehaald' : 'Goed geoefend'),
         LearnTiles([
           if (test) ...[
             LearnTile(
