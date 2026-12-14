@@ -24,8 +24,8 @@ import 'friends_people_tab.dart';
 import 'friends_providers.dart';
 
 /// `/vriendenkring` - one scrolling page, modelled on YouVersion: "Mensen die
-/// je misschien kent" at the top with "Verbind Contacten" in it, then any
-/// verzoeken waiting for an answer, then the feed. The kring itself (and the
+/// je misschien kent" with "Verbind Contacten" in it, then the feed. Any
+/// verzoeken waiting for an answer go above all of it. The kring itself (and the
 /// blocked list) is the second tab, "Je vrienden"; the third, "Ontdek", is the
 /// people list with a name search ([FriendsPeopleTab]).
 ///
@@ -148,11 +148,13 @@ class _FriendsScreenState extends ConsumerState<FriendsScreen> {
                 padding: const EdgeInsets.fromLTRB(16, 16, 16, 40),
                 physics: const AlwaysScrollableScrollPhysics(),
                 children: [
+                  // Waiting requests first: under the suggestions they were
+                  // off screen and easy to miss.
+                  _IncomingRequests(async: requestsAsync),
                   _PeopleYouMayKnow(
                     onConnect: _connectContacts,
                     onDiscover: () => setState(() => _tab = 2),
                   ),
-                  _IncomingRequests(async: requestsAsync),
                   if (gated) ...[
                     Text(
                       'Liever zonder je contacten? Nodig iemand uit met je link of code.',
@@ -172,7 +174,7 @@ class _FriendsScreenState extends ConsumerState<FriendsScreen> {
   }
 }
 
-/// "Mensen die je misschien kent", the top of the page.
+/// "Mensen die je misschien kent", the top of the page when no request waits.
 ///
 /// With contact matching on and the contacts not connected, "Verbind
 /// Contacten" sits right under the title, so it is in view the moment the

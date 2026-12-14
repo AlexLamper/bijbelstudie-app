@@ -11,6 +11,7 @@ import '../../bible/present/bible_providers.dart';
 import '../../onboarding/present/tour_controller.dart';
 import '../data/ai_repository.dart';
 import 'ai_conversation_store.dart';
+import 'ai_disclaimer.dart';
 import 'ai_report_sheet.dart';
 import 'ai_suggested_question.dart';
 
@@ -20,7 +21,13 @@ import 'ai_suggested_question.dart';
 /// context with every question, the free tier is capped at five questions a
 /// day, and the cap is reported by the server rather than guessed here.
 class AiAssistantPane extends ConsumerStatefulWidget {
-  const AiAssistantPane({super.key, this.surface = 'study_ai'});
+  const AiAssistantPane({super.key, this.surface = 'study_ai', this.tabs, this.tabIndex = 0});
+
+  /// When the pane is one tab of a `TabBarView`: the controller and this pane's
+  /// place in it. A swipe builds the pane before the reader has arrived, so the
+  /// disclaimer waits until the tab has actually settled.
+  final TabController? tabs;
+  final int tabIndex;
 
   /// Which screen hosts the pane, attached to AI-answer reports:
   /// `study_ai` (split reader) or `lesson_ai` (lesson screen).
@@ -59,10 +66,27 @@ class _AiAssistantPaneState extends ConsumerState<AiAssistantPane> {
     // Returning to a conversation that is still there should land on the
     // newest answer rather than the top of the transcript.
     _scrollToEnd(animate: false);
+    widget.tabs?.animation?.addListener(_showDisclaimerWhenVisible);
+    widget.tabs?.addListener(_showDisclaimerWhenVisible);
+    WidgetsBinding.instance.addPostFrameCallback((_) => _showDisclaimerWhenVisible());
+  }
+
+  void _showDisclaimerWhenVisible() {
+    if (!mounted) return;
+    final tabs = widget.tabs;
+    if (tabs != null &&
+        (tabs.indexIsChanging ||
+            tabs.index != widget.tabIndex ||
+            (tabs.animation!.value - widget.tabIndex).abs() > 0.01)) {
+      return;
+    }
+    ensureAiDisclaimer(context);
   }
 
   @override
   void dispose() {
+    widget.tabs?.animation?.removeListener(_showDisclaimerWhenVisible);
+    widget.tabs?.removeListener(_showDisclaimerWhenVisible);
     _controller.dispose();
     _scrollController.dispose();
     super.dispose();
@@ -84,6 +108,8 @@ class _AiAssistantPaneState extends ConsumerState<AiAssistantPane> {
   Future<void> _send(String raw) async {
     final message = raw.trim();
     if (message.isEmpty) return;
+    // No question leaves before the disclaimer has been acknowledged.
+    if (!await ensureAiDisclaimer(context) || !mounted) return;
 
     final key = _contextKey();
     final store = ref.read(aiConversationStoreProvider);

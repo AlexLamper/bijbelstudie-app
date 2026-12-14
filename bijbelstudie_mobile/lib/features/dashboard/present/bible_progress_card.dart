@@ -204,7 +204,7 @@ class _BookGridPalette {
   final Color unread;
 
   static const _light = [
-    Color(0xFF99F6E4),
+    Color(0xFFA9DCCB),
     Color(0xFF2DB4A6),
     Color(0xFF0D9488),
     Color(0xFF0F766E),
@@ -215,7 +215,7 @@ class _BookGridPalette {
     Color(0xFF0F766E),
     Color(0xFF14B8A6),
     Color(0xFF2DD4BF),
-    Color(0xFF99F6E4),
+    Color(0xFFA9DCCB),
   ];
 
   static _BookGridPalette get current => _BookGridPalette(
