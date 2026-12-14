@@ -66,8 +66,8 @@ The `VerseWidget` extension target is in the Xcode project (bundle id
 on 14 Dec 2026. CI fetches both profiles by name from App Store Connect.
 
 ### How it works
-The app draws the widget itself (`VerseWidgetCard`, the same photo, layers and
-type as the daily verse card on Start). It saves a small and a medium picture
-through `home_widget`. The native side only shows the picture, so app and widget
-always match. The picture is refreshed whenever the app syncs the daily verse.
-On a day the app is not opened, the widget keeps showing the last verse.
+Both widgets fetch the verse themselves from
+`www.bijbelstudie.io/api/bible/daytext` and draw it like the card on Start, with
+the app's own photos and fonts. The app only stores the reader's translation.
+iOS decides the exact moment of the daily refresh (shortly after midnight);
+Android checks every three hours.

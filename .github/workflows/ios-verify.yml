@@ -47,9 +47,41 @@ jobs:
           APPEX=build/ios/iphoneos/Runner.app/PlugIns/VerseWidget.appex
           test -d "$APPEX" || { echo "VerseWidget.appex is missing"; exit 1; }
           /usr/libexec/PlistBuddy -c "Print" "$APPEX/Info.plist"
+          # The widget reads these from the containing app.
+          ASSETS=build/ios/iphoneos/Runner.app/Frameworks/App.framework/flutter_assets/assets
+          for F in images/daytext/001.jpg images/daytext/365.jpg fonts/Lora-Variable.ttf fonts/Inter-Bold.ttf; do
+            test -f "$ASSETS/$F" || { echo "Missing $F"; exit 1; }
+          done
+
+      - name: Analyze
+        working-directory: bijbelstudie_mobile
+        run: flutter analyze --no-fatal-infos --no-fatal-warnings
 
       - name: Report native iOS plugin registrations
         working-directory: bijbelstudie_mobile
         run: |
           echo "Plugins registered on iOS:"
           grep -E "registerWithRegistrar|import " ios/Runner/GeneratedPluginRegistrant.m || true
+
+  verify-android-build:
+    name: Build Flutter Android debug APK
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Build debug APK
+        working-directory: bijbelstudie_mobile
+        run: flutter build apk --debug
