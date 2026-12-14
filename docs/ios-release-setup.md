@@ -168,6 +168,10 @@ On a Mac signed into your Apple Developer account:
 
 ---
 
+CI no longer reads the profile from a secret: it fetches "BijbelStudie App Store
+CI" and "BijbelStudie Widget App Store CI" by name with the API key from Step 3
+(`.github/scripts/fetch-profile.rb`).
+
 ## Step 5 — Add GitHub Secrets and Variables
 
 GitHub repository → **Settings → Secrets and variables → Actions**.
@@ -178,7 +182,6 @@ GitHub repository → **Settings → Secrets and variables → Actions**.
 |---|---|
 | `BUILD_CERTIFICATE_BASE64` | base64 of `distribution.p12` |
 | `P12_PASSWORD` | password chosen when exporting the .p12 |
-| `BUILD_PROVISION_PROFILE_BASE64` | base64 of the `.mobileprovision` |
 | `KEYCHAIN_PASSWORD` | any random string; used only for the temp CI keychain |
 | `APPLE_TEAM_ID` | 10-character Apple Developer Team ID |
 | `APP_STORE_CONNECT_KEY_ID` | Key ID from Step 3 |

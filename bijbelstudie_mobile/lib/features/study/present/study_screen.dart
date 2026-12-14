@@ -413,7 +413,7 @@ class _StudyMaterialsPaneState extends ConsumerState<StudyMaterialsPane>
                   chapter: location.chapter,
                   versionId: location.versionId,
                 ),
-                const AiAssistantPane(),
+                AiAssistantPane(tabs: _tabController, tabIndex: 4),
               ],
             ),
           ),
