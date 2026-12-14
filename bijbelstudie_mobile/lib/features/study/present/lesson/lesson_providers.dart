@@ -110,19 +110,18 @@ class LessonCursor {
     this.summary,
   });
 
-  /// Where a lesson opens, seeded from what the server saved about it.
+  /// Where a lesson opens: ALWAYS on its first step.
   ///
-  /// A lesson still in progress resumes where it was left: on the step `?stap=`
-  /// names, else on the saved cursor, else on the first step - with the steps
-  /// the server has as done lit in the rail.
+  /// The saved server cursor (`currentStep`) and the `?stap=` deep link used to
+  /// decide the start, which dropped readers onto a later step (Toepassing)
+  /// when a stale cursor from an earlier sitting was still on record. A fresh
+  /// open now ignores both; resuming only exists inside one open session, where
+  /// the screen's own cursor survives rebuilds. [initialStep] stays in the
+  /// signature for the routes that still pass it, and is deliberately unused.
   ///
-  /// A lesson the server has on record as *finished* opens as a new run: from
-  /// the first step (or the one asked for), with nothing lit. Its saved
-  /// `stepsCompleted` describe the previous run, and painting them over a rail
-  /// whose reader is on step 1 says "you are starting" and "you are done" at
-  /// once. The rail then shows this run only; [previouslyCompleted] keeps every
-  /// step open to jump to, because the reading is not being skipped, it was
-  /// done.
+  /// The steps the server has as done are still lit in the rail. A lesson the
+  /// server has on record as *finished* opens as a new run with nothing lit;
+  /// [previouslyCompleted] keeps every step open to jump to.
   factory LessonCursor.seed({
     required LessonPayload lesson,
     required LessonState state,
@@ -130,15 +129,7 @@ class LessonCursor {
   }) {
     final steps = lesson.steps;
     final redo = state.isCompleted;
-    final fromUrl = StudyStep.tryFromId(initialStep);
-    final saved = state.currentStep;
-    final start =
-        [
-          if (fromUrl != null && steps.contains(fromUrl)) fromUrl,
-          if (!redo && saved != null && steps.contains(saved)) saved,
-          if (steps.isNotEmpty) steps.first,
-        ].firstOrNull ??
-        StudyStep.word;
+    final start = steps.isNotEmpty ? steps.first : StudyStep.intro;
 
     return LessonCursor(
       step: start,

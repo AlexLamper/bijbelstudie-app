@@ -251,3 +251,71 @@ class LearnCentered extends StatelessWidget {
     );
   }
 }
+
+/// A pulsing placeholder in the shape of a question, shown the moment a round
+/// opens while the server still collects the questions. It replaces a spinner
+/// so the screen already looks like the round it is about to become.
+class LearnQuestionSkeleton extends StatefulWidget {
+  const LearnQuestionSkeleton({super.key});
+
+  @override
+  State<LearnQuestionSkeleton> createState() => _LearnQuestionSkeletonState();
+}
+
+class _LearnQuestionSkeletonState extends State<LearnQuestionSkeleton>
+    with SingleTickerProviderStateMixin {
+  late final AnimationController _pulse = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 900),
+  )..repeat(reverse: true);
+
+  @override
+  void dispose() {
+    _pulse.dispose();
+    super.dispose();
+  }
+
+  Widget _block(double height, {double? width, double radius = 12}) {
+    return Container(
+      height: height,
+      width: width,
+      decoration: BoxDecoration(
+        color: AppTheme.rule,
+        borderRadius: BorderRadius.circular(radius),
+      ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Semantics(
+      label: 'Vragen klaarzetten',
+      liveRegion: true,
+      child: ExcludeSemantics(
+        child: FadeTransition(
+          opacity: Tween<double>(begin: 0.45, end: 1).animate(_pulse),
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(20, 4, 20, 16),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                _block(8, radius: 99),
+                const SizedBox(height: 20),
+                _block(12, width: 110, radius: 6),
+                const SizedBox(height: 12),
+                _block(22),
+                const SizedBox(height: 8),
+                _block(22, width: 220),
+                const SizedBox(height: 22),
+                for (var i = 0; i < 4; i++) ...[
+                  _block(56, radius: 14),
+                  const SizedBox(height: 10),
+                ],
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}

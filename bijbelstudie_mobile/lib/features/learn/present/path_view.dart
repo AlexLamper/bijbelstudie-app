@@ -1,7 +1,10 @@
+import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 
+import '../../../core/sound/app_sound.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/lucide_icon.dart';
 import '../../../core/ui/pressable.dart';
@@ -17,7 +20,7 @@ const _cardSpace = 150.0;
 const _cardWidth = 300.0;
 
 /// The path: the current node carries the ring, the START tag and its card; a
-/// finished node opens its card on a tap, a locked one does nothing.
+/// finished node opens its card on a tap, a locked one shakes and says why.
 class PathView extends StatefulWidget {
   const PathView({
     super.key,
@@ -178,12 +181,94 @@ class _PathViewState extends State<PathView> {
   }
 }
 
-class _Node extends StatelessWidget {
+class _Node extends StatefulWidget {
   const _Node({required this.node, required this.size, required this.onTap});
 
   final LearnNode node;
   final double size;
   final VoidCallback? onTap;
+
+  @override
+  State<_Node> createState() => _NodeState();
+}
+
+class _NodeState extends State<_Node> with SingleTickerProviderStateMixin {
+  static const _lockedMessage = 'Rond eerst de vorige stappen af om deze te openen';
+
+  late final AnimationController _shake = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 400),
+  );
+  OverlayEntry? _toast;
+  Timer? _toastTimer;
+
+  LearnNode get node => widget.node;
+  double get size => widget.size;
+
+  @override
+  void dispose() {
+    _toastTimer?.cancel();
+    _toast?.remove();
+    _shake.dispose();
+    super.dispose();
+  }
+
+  void _onLockedTap() {
+    AppSound.play(AppSfx.locked);
+    unawaited(HapticFeedback.heavyImpact());
+    if (!MediaQuery.disableAnimationsOf(context)) _shake.forward(from: 0);
+    _showMessage();
+  }
+
+  void _showMessage() {
+    final messenger = ScaffoldMessenger.maybeOf(context);
+    if (messenger != null) {
+      messenger
+        ..clearSnackBars()
+        ..showSnackBar(
+          const SnackBar(
+            content: Text(_lockedMessage),
+            behavior: SnackBarBehavior.floating,
+            duration: Duration(seconds: 2),
+          ),
+        );
+      return;
+    }
+    final overlay = Overlay.maybeOf(context);
+    if (overlay == null) return;
+    _toastTimer?.cancel();
+    _toast?.remove();
+    final bottom = MediaQuery.paddingOf(context).bottom;
+    final entry = OverlayEntry(
+      builder: (_) => Positioned(
+        left: 24,
+        right: 24,
+        bottom: bottom + 24,
+        child: IgnorePointer(
+          child: Material(
+            color: const Color(0xFF111827),
+            borderRadius: BorderRadius.circular(10),
+            child: const Padding(
+              padding: EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+              child: Text(
+                _lockedMessage,
+                textAlign: TextAlign.center,
+                style: TextStyle(color: Colors.white, fontSize: 14),
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+    _toast = entry;
+    overlay.insert(entry);
+    _toastTimer = Timer(const Duration(seconds: 2), () {
+      if (_toast == entry) {
+        entry.remove();
+        _toast = null;
+      }
+    });
+  }
 
   Widget _icon(Color color) {
     final s = (size * 0.45).roundToDouble();
@@ -201,18 +286,27 @@ class _Node extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final locked = node.locked;
+    final onTap = locked ? _onLockedTap : widget.onTap;
     final fill = locked ? AppTheme.rule : AppTheme.teal;
     final edge = locked ? AppTheme.ruleStrong : AppTheme.tealStrong;
     return Semantics(
-      button: !locked,
+      button: true,
+      onTap: onTap,
       label:
           '${node.title}${locked ? ', op slot' : (node.done ? ', klaar' : '')}',
       excludeSemantics: true,
       child: Pressable(
-        enabled: onTap != null,
+        enabled: !locked,
         child: GestureDetector(
-          onTap: AppHaptics.tap(onTap),
-          child: Container(
+          onTap: locked ? onTap : AppHaptics.tap(onTap),
+          child: AnimatedBuilder(
+            animation: _shake,
+            builder: (context, child) {
+              final t = _shake.value;
+              final dx = math.sin(t * math.pi * 6) * 8 * (1 - t);
+              return Transform.translate(offset: Offset(dx, 0), child: child);
+            },
+            child: Container(
             width: size,
             height: size - 5,
             alignment: Alignment.center,
@@ -224,6 +318,7 @@ class _Node extends StatelessWidget {
               boxShadow: [BoxShadow(color: edge, offset: const Offset(0, 6))],
             ),
             child: _icon(locked ? AppTheme.inkFaint : Colors.white),
+          ),
           ),
         ),
       ),

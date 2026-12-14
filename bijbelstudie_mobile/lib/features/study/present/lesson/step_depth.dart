@@ -22,9 +22,11 @@ import '../../domain/lesson_models.dart';
 ///
 /// The payload's `commentaryId` - resolved server-side from the enrollment,
 /// then the account preference, then the default - is only the starting point.
-/// Once the reader picks a source in the pane it is their choice, not the
-/// payload's, for the rest of the lesson; the lesson screen holds that pick so
-/// it survives stepping away from Verdieping and back.
+/// Once the reader picks a source - in the lesson settings sheet, under
+/// "Commentaar" - it is their choice, not the payload's, for the rest of the
+/// lesson; the lesson screen holds that pick so it survives stepping away from
+/// Verdieping and back. The pane itself carries no source picker or position
+/// chip here, so the step is just the title, the switch and the text.
 class LessonDepthStep extends ConsumerWidget {
   const LessonDepthStep({
     super.key,
@@ -98,6 +100,10 @@ class LessonDepthStep extends ConsumerWidget {
               : CommentaryPane(
                   location: location,
                   settings: settings.copyWith(lastCommentaryId: commentaryId),
+                  // The source picker and the "Je leest" chip are not drawn
+                  // here: the source is chosen in the lesson settings sheet
+                  // (Instellingen > Commentaar), the position chip is gone.
+                  showSourceBar: false,
                   onSourceSelected: onCommentaryChanged,
                 ),
         ),
@@ -113,7 +119,8 @@ class LessonDepthStep extends ConsumerWidget {
 /// commentary picker and the position chip under them, each drawn differently
 /// again - gave the step four controls in a row that looked like four
 /// unrelated buttons. One shape per job: this is the only switch on the step,
-/// so it is the only thing that looks like a switch.
+/// so it is the only thing that looks like a switch. (The commentary picker and
+/// position chip have since left the step altogether.)
 class _PaneTabs extends ConsumerWidget {
   const _PaneTabs({required this.active, required this.onChanged});
 

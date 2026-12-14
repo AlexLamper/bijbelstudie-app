@@ -1,5 +1,7 @@
+import 'dart:async';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'core/sound/app_sound.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -127,6 +129,8 @@ void main() async {
       return true;
     }());
   }
+  // Warm the interface sounds so the first tap already has its effect.
+  unawaited(AppSound.init());
   runApp(const ProviderScope(child: BijbelStudieApp()));
 }
 

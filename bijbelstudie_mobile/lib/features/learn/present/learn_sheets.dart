@@ -83,71 +83,111 @@ Future<void> showHowSheet(BuildContext context) {
   return Navigator.of(context, rootNavigator: true).push<void>(
     MaterialPageRoute(
       fullscreenDialog: true,
-      builder: (context) => _Screen(
-        foot: [
-          LearnButton(
-            label: 'Begrepen',
-            onPressed: () => Navigator.of(context).pop(),
-          ),
-        ],
-        children: [
-          Text(
-            'Zo maak je vooruitgang',
-            style: AppTheme.screenTitle.copyWith(fontSize: 24),
-          ),
-          LearnCard(
+      builder: (context) {
+        AppTheme.dependOn(context);
+        return Scaffold(
+          backgroundColor: AppTheme.surface,
+          body: SafeArea(
             child: Column(
               children: [
-                for (final (icon, title, text) in _how)
-                  Padding(
-                    padding: const EdgeInsets.symmetric(vertical: 8),
-                    child: Row(
+                Align(
+                  alignment: Alignment.centerLeft,
+                  child: IconButton(
+                    onPressed: () => Navigator.of(context).pop(),
+                    icon: const Icon(Icons.close),
+                    tooltip: 'Sluiten',
+                  ),
+                ),
+                Expanded(
+                  child: SingleChildScrollView(
+                    padding: const EdgeInsets.fromLTRB(20, 4, 20, 16),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
                       children: [
-                        Container(
-                          width: 34,
-                          height: 34,
-                          alignment: Alignment.center,
-                          decoration: BoxDecoration(
-                            color: AppTheme.tealTint,
-                            borderRadius: BorderRadius.circular(10),
-                          ),
-                          child: LucideIcon(
-                            icon,
-                            size: 17,
-                            color: AppTheme.tealStrong,
+                        // The title sits higher, with air under it.
+                        const SizedBox(height: 4),
+                        Text(
+                          'Zo maak je vooruitgang',
+                          style: AppTheme.screenTitle.copyWith(fontSize: 24),
+                        ),
+                        const SizedBox(height: 28),
+                        LearnCard(
+                          child: Column(
+                            children: [
+                              for (final (icon, title, text) in _how)
+                                Padding(
+                                  padding: const EdgeInsets.symmetric(
+                                    vertical: 10,
+                                  ),
+                                  child: Row(
+                                    children: [
+                                      Container(
+                                        width: 34,
+                                        height: 34,
+                                        alignment: Alignment.center,
+                                        decoration: BoxDecoration(
+                                          color: AppTheme.paperSunken,
+                                          borderRadius: BorderRadius.circular(
+                                            10,
+                                          ),
+                                        ),
+                                        child: LucideIcon(
+                                          icon,
+                                          size: 17,
+                                          color: AppTheme.inkMuted,
+                                        ),
+                                      ),
+                                      const SizedBox(width: 12),
+                                      Expanded(
+                                        child: Column(
+                                          crossAxisAlignment:
+                                              CrossAxisAlignment.start,
+                                          children: [
+                                            Text(
+                                              title,
+                                              style: AppTheme.bodyStrong,
+                                            ),
+                                            Text(
+                                              text,
+                                              style: AppTheme.caption.copyWith(
+                                                fontSize: 13,
+                                                color: AppTheme.inkMuted,
+                                              ),
+                                            ),
+                                          ],
+                                        ),
+                                      ),
+                                    ],
+                                  ),
+                                ),
+                            ],
                           ),
                         ),
-                        const SizedBox(width: 12),
-                        Expanded(
-                          child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              Text(title, style: AppTheme.bodyStrong),
-                              Text(
-                                text,
-                                style: AppTheme.caption.copyWith(
-                                  fontSize: 13,
-                                  color: AppTheme.inkMuted,
-                                ),
-                              ),
-                            ],
+                        const SizedBox(height: 16),
+                        Text(
+                          'Geen hartjes en geen competitie: een fout is iets om te herhalen.',
+                          style: AppTheme.caption.copyWith(
+                            fontSize: 13,
+                            color: AppTheme.inkMuted,
                           ),
                         ),
                       ],
                     ),
                   ),
+                ),
+                // The button is pinned to the bottom, clear of the content.
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(20, 8, 20, 28),
+                  child: LearnButton(
+                    label: 'Begrepen',
+                    onPressed: () => Navigator.of(context).pop(),
+                  ),
+                ),
               ],
             ),
           ),
-          Text(
-            'Geen hartjes en geen competitie: een fout is iets om te herhalen.',
-            style: AppTheme.caption.copyWith(
-              fontSize: 13,
-              color: AppTheme.inkMuted,
-            ),
-          ),
-        ],
-      ),
+        );
+      },
     ),
   );
 }

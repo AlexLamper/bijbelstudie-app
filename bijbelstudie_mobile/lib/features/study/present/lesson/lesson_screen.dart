@@ -9,6 +9,7 @@ import '../../../learn/present/energy_screen.dart';
 import '../../../../core/notifications/notification_scheduler.dart';
 import '../../../../core/notifications/permission_moment.dart';
 import '../../../../core/notifications/retention_store.dart';
+import '../../../../core/sound/app_sound.dart';
 import '../../../../core/theme/app_theme.dart';
 import '../../../../core/ui/app_widgets.dart';
 import '../../../../core/ui/skeleton.dart';
@@ -239,6 +240,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
           completed: {...cursor.completed, cursor.step},
         ),
       );
+      AppSound.play(AppSfx.next);
       _bestEffort(completeStep: cursor.step, currentStep: next);
       return;
     }
@@ -298,6 +300,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
       );
 
       if (!mounted) return;
+      AppSound.play(AppSfx.complete);
       setState(() {
         _busy = false;
         _cursor = cursor.copyWith(
@@ -671,6 +674,8 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
       // the lesson-scoped chips - a reader who just fixed their translation
       // should not have to leave and reopen the lesson to see it.
       onStudyTranslationChanged: (id) => _setTranslation(id, alsoStudy: true),
+      commentaryId: _commentaryId ?? lesson.commentaryId,
+      onCommentaryChanged: (id) => setState(() => _commentaryId = id),
     );
   }
 

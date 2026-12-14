@@ -5,6 +5,7 @@ import '../../../../core/theme/app_theme.dart';
 import '../../../../core/ui/app_widgets.dart';
 import '../../../bible/present/bible_providers.dart';
 import '../../../bible/present/reader_settings_sheet.dart';
+import '../../../settings/data/reading_settings.dart';
 import '../../../studies/present/study_settings_sheet.dart';
 import '../../domain/lesson_models.dart';
 import 'lesson_providers.dart';
@@ -42,6 +43,8 @@ Future<void> showLessonSettingsSheet(
   required LessonPayload lesson,
   required ValueChanged<String> onTranslationChanged,
   required ValueChanged<String> onStudyTranslationChanged,
+  String? commentaryId,
+  ValueChanged<String>? onCommentaryChanged,
 }) {
   return showModalBottomSheet<void>(
     context: context,
@@ -56,6 +59,8 @@ Future<void> showLessonSettingsSheet(
       lesson: lesson,
       onTranslationChanged: onTranslationChanged,
       onStudyTranslationChanged: onStudyTranslationChanged,
+      commentaryId: commentaryId,
+      onCommentaryChanged: onCommentaryChanged,
     ),
   );
 }
@@ -65,11 +70,19 @@ class _LessonSettingsSheet extends ConsumerWidget {
     required this.lesson,
     required this.onTranslationChanged,
     required this.onStudyTranslationChanged,
+    this.commentaryId,
+    this.onCommentaryChanged,
   });
 
   final LessonPayload lesson;
   final ValueChanged<String> onTranslationChanged;
   final ValueChanged<String> onStudyTranslationChanged;
+
+  /// The commentary Verdieping shows right now, and how to change it. The
+  /// section is only offered when the lesson screen supplies the callback,
+  /// because the pick has to reach the screen to take effect on the step.
+  final String? commentaryId;
+  final ValueChanged<String>? onCommentaryChanged;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -184,6 +197,15 @@ class _LessonSettingsSheet extends ConsumerWidget {
                     const RuleLine(),
                     const SizedBox(height: 20),
                   ],
+                  if (onCommentaryChanged != null) ...[
+                    _CommentarySection(
+                      initialId: commentaryId ?? lesson.commentaryId,
+                      onChanged: onCommentaryChanged!,
+                    ),
+                    const SizedBox(height: 20),
+                    const RuleLine(),
+                    const SizedBox(height: 20),
+                  ],
                   Text('Weergave', style: AppTheme.bodyStrong),
                   const SizedBox(height: 12),
                   const ReaderTypographyControls(),
@@ -203,5 +225,64 @@ class _LessonSettingsSheet extends ConsumerWidget {
     final sources = ref.read(bibleVersionsProvider).value;
     final match = sources?.where((source) => source.id == id).firstOrNull;
     return match?.name ?? id;
+  }
+}
+
+/// Which commentary the Verdieping step shows. The choice is persisted like the
+/// pane's own picker used to ([ReadingSettingsController.setLastCommentary]) and
+/// handed to the lesson screen, which pins it over the payload's starting id.
+class _CommentarySection extends ConsumerStatefulWidget {
+  const _CommentarySection({required this.initialId, required this.onChanged});
+
+  final String initialId;
+  final ValueChanged<String> onChanged;
+
+  @override
+  ConsumerState<_CommentarySection> createState() => _CommentarySectionState();
+}
+
+class _CommentarySectionState extends ConsumerState<_CommentarySection> {
+  late String _selected = widget.initialId;
+
+  @override
+  Widget build(BuildContext context) {
+    final sources = ref.watch(commentarySourcesProvider).value;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text('Commentaar', style: AppTheme.bodyStrong),
+        const SizedBox(height: 4),
+        Text(
+          'De uitleg die je ziet bij Verdieping.',
+          style: AppTheme.caption,
+        ),
+        const SizedBox(height: 10),
+        if (sources == null)
+          const Padding(
+            padding: EdgeInsets.symmetric(vertical: 8),
+            child: AppLoader(size: 20),
+          )
+        else
+          Wrap(
+            spacing: 8,
+            runSpacing: 8,
+            children: [
+              for (final source in sources)
+                ChoiceChip(
+                  label: Text(source.name),
+                  selected: source.id == _selected,
+                  onSelected: (_) {
+                    if (source.id == _selected) return;
+                    setState(() => _selected = source.id);
+                    ref
+                        .read(readingSettingsProvider.notifier)
+                        .setLastCommentary(source.id);
+                    widget.onChanged(source.id);
+                  },
+                ),
+            ],
+          ),
+      ],
+    );
   }
 }

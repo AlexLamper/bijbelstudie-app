@@ -1,7 +1,11 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../../core/sound/app_sound.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
 import '../../../core/ui/lucide_icon.dart';
@@ -57,6 +61,10 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
   bool _outOfEnergy = false;
   String? _error;
 
+  /// The result of finish, already requested while the last verdict is on
+  /// screen. Consumed (and cleared) by [_finish].
+  Future<(LearnResult, int)>? _early;
+
   bool get _isReview => widget.kind == 'review';
   bool get _embedded => widget.onDone != null;
   _Turn? get _turn => _position < _queue.length ? _queue[_position] : null;
@@ -110,6 +118,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
   }
 
   Future<void> _start() => _run(() async {
+    _early = null;
     final repo = ref.read(learnRepositoryProvider);
     final session = await repo.start(
       widget.kind,
@@ -129,14 +138,24 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
     if (_queue.isEmpty) await _finish(session.id);
   });
 
-  Future<void> _finish(String id) async {
+  Future<(LearnResult, int)> _fetchEnd(String id) async {
     final repo = ref.read(learnRepositoryProvider);
     final result = await repo.finish(id);
     var due = 0;
     if (result.kind == 'review') {
       due = (await repo.state()).reviewCount;
     }
+    return (result, due);
+  }
+
+  Future<void> _finish(String id) async {
+    // Reuse the finish call that was started while the last verdict showed.
+    // A failed early call is dropped, so a retry asks the server afresh.
+    final pending = _early;
+    _early = null;
+    final (result, due) = await (pending ?? _fetchEnd(id));
     if (!mounted) return;
+    AppSound.play(AppSfx.complete);
     ref.invalidate(learnStateProvider);
     if (result.kind == 'lesson')
       widget.onDone?.call(result.score, result.total);
@@ -154,7 +173,9 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
         .read(learnRepositoryProvider)
         .answer(session.id, turn.exercise.id, value);
     if (!mounted) return;
-    AppHaptics.light();
+    // The verdict has its own sound; only the haptic tick stays.
+    AppSound.play(feedback.correct ? AppSfx.correct : AppSfx.wrong);
+    unawaited(HapticFeedback.lightImpact());
     setState(() {
       _feedback = feedback;
       // In a quiz or practice round a wrong one comes back once, at the end.
@@ -162,6 +183,14 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
         _queue.add(_Turn(turn.exercise, retry: true));
       }
     });
+    // Last question: ask the server to finish now, off the critical path, so
+    // "Verder" shows the result without another wait. Scoring is unchanged,
+    // the answer is already recorded.
+    if (_position + 1 >= _queue.length && _early == null) {
+      final early = _fetchEnd(session.id);
+      early.ignore();
+      _early = early;
+    }
   });
 
   static bool _requeues(LearnSession session) =>
@@ -215,6 +244,10 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
     final result = _result;
     if (result != null) return _end(result);
     final session = _session;
+    // Right after the tap the round is already on screen, as a skeleton.
+    if (session == null && _busy && _error == null) {
+      return const LearnQuestionSkeleton();
+    }
     if (session == null) return _intro();
     final turn = _turn;
     if (turn == null) {

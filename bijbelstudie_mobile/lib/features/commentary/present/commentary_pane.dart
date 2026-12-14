@@ -42,7 +42,11 @@ class CommentaryPane extends ConsumerStatefulWidget {
     this.onSourceSelected,
     this.followReader = false,
     this.followNoteAnchor = false,
+    this.showSourceBar = true,
   });
+
+  /// False where the source picker lives elsewhere (the lesson's settings).
+  final bool showSourceBar;
 
   final ReaderLocation location;
   final ReadingSettings settings;
@@ -175,7 +179,7 @@ class _CommentaryPaneState extends ConsumerState<CommentaryPane> {
 
     return Column(
       children: [
-        if (sources.isNotEmpty || topEntry != null)
+        if (widget.showSourceBar && (sources.isNotEmpty || topEntry != null))
           _SourceBar(
             sources: sources,
             selectedId: sources.any((s) => s.id == commentaryId)
