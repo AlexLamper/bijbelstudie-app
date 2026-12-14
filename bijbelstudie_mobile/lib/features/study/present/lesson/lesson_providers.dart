@@ -39,14 +39,6 @@ final lessonStateProvider = FutureProvider.autoDispose
           .getState(lesson.studyId, lesson.day);
     });
 
-/// The quiz for this lesson, or the reason there is none.
-final lessonQuizProvider = FutureProvider.autoDispose
-    .family<LessonQuiz, LessonRef>((ref, lesson) {
-      return ref
-          .watch(lessonRepositoryProvider)
-          .getQuiz(lesson.studyId, lesson.day);
-    });
-
 /// Which translation the open lesson is being read in, and which one its
 /// enrollment is set to.
 ///
@@ -112,7 +104,8 @@ class LessonCursor {
     required this.depthPanel,
     required this.reflectionText,
     this.practicesDone = const {},
-    this.quizAnswers = const {},
+    this.quizScore,
+    this.quizTotal,
     this.previouslyCompleted = false,
     this.summary,
   });
@@ -159,6 +152,8 @@ class LessonCursor {
       // Ticks survive a redo: they record what the reader did with the
       // passage, not how far they got through the lesson.
       practicesDone: state.practicesDone.toSet(),
+      quizScore: state.quizScore,
+      quizTotal: state.quizTotal,
     );
   }
 
@@ -186,12 +181,9 @@ class LessonCursor {
   /// than in the step so a tick survives walking away and back.
   final Set<String> practicesDone;
 
-  /// The quiz picks made in this session, question id → answer id. Toetsing
-  /// is rebuilt every time the reader walks away and back - typically to
-  /// re-read the passage mid-quiz - so its own state does not survive; this
-  /// does, and the step resumes on the question it was left on without
-  /// waiting for the server's copy.
-  final Map<String, String> quizAnswers;
+  /// The last score on this lesson's quiz, null while it has never been done.
+  final int? quizScore;
+  final int? quizTotal;
 
   /// Set once the lesson is finished; the shell then shows the summary card
   /// instead of a step.
@@ -206,7 +198,8 @@ class LessonCursor {
     String? depthPanel,
     String? reflectionText,
     Set<String>? practicesDone,
-    Map<String, String>? quizAnswers,
+    int? quizScore,
+    int? quizTotal,
     CompletionSummary? summary,
   }) {
     return LessonCursor(
@@ -217,7 +210,8 @@ class LessonCursor {
       depthPanel: depthPanel ?? this.depthPanel,
       reflectionText: reflectionText ?? this.reflectionText,
       practicesDone: practicesDone ?? this.practicesDone,
-      quizAnswers: quizAnswers ?? this.quizAnswers,
+      quizScore: quizScore ?? this.quizScore,
+      quizTotal: quizTotal ?? this.quizTotal,
       summary: summary ?? this.summary,
     );
   }

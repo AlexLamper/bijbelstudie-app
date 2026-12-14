@@ -26,14 +26,19 @@ class RoundScreen extends ConsumerStatefulWidget {
     required this.kind,
     this.studyId,
     this.reference,
+    this.onDone,
   });
 
-  /// practice | test | review
+  /// lesson | practice | test | review
   final String kind;
   final String? studyId;
 
   /// The lesson day for a practice round, the part for a test.
   final int? reference;
+
+  /// The quiz step inside a lesson: no screen of its own, it starts by itself,
+  /// and the lesson's foot moves on. Called with the score when it is done.
+  final void Function(int score, int total)? onDone;
 
   @override
   ConsumerState<RoundScreen> createState() => _RoundScreenState();
@@ -53,14 +58,16 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
   String? _error;
 
   bool get _isReview => widget.kind == 'review';
+  bool get _embedded => widget.onDone != null;
   _Turn? get _turn => _position < _queue.length ? _queue[_position] : null;
 
   @override
   void initState() {
     super.initState();
-    // A herhaling has no intro screen.
-    if (_isReview)
+    // A herhaling and a lesson's quiz have no intro screen.
+    if (_isReview || _embedded) {
       WidgetsBinding.instance.addPostFrameCallback((_) => _start());
+    }
   }
 
   void _leave() {
@@ -131,6 +138,8 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
     }
     if (!mounted) return;
     ref.invalidate(learnStateProvider);
+    if (result.kind == 'lesson')
+      widget.onDone?.call(result.score, result.total);
     setState(() {
       _result = result;
       _moreDue = due;
@@ -148,12 +157,15 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
     AppHaptics.light();
     setState(() {
       _feedback = feedback;
-      // In a practice round a wrong one comes back once, at the end.
-      if (!feedback.correct && !turn.retry && session.kind == 'practice') {
+      // In a quiz or practice round a wrong one comes back once, at the end.
+      if (!feedback.correct && !turn.retry && _requeues(session)) {
         _queue.add(_Turn(turn.exercise, retry: true));
       }
     });
   });
+
+  static bool _requeues(LearnSession session) =>
+      session.kind == 'practice' || session.kind == 'lesson';
 
   Future<void> _next() => _run(() async {
     if (_position + 1 < _queue.length) {
@@ -169,6 +181,9 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
+    if (_embedded) {
+      return ColoredBox(color: AppTheme.surface, child: _body());
+    }
     return Scaffold(
       backgroundColor: AppTheme.surface,
       body: SafeArea(
@@ -196,7 +211,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
   );
 
   Widget _body() {
-    if (_outOfEnergy) return EnergyView(onClose: _leave);
+    if (_outOfEnergy && !_embedded) return EnergyView(onClose: _leave);
     final result = _result;
     if (result != null) return _end(result);
     final session = _session;
@@ -205,7 +220,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
     if (turn == null) {
       return LearnCentered(
         foot: [
-          if (_error != null)
+          if (_error != null && !_embedded)
             LearnButton(label: 'Terug naar mijn pad', onPressed: _leave),
         ],
         children: [_error != null ? _errorLine : const AppLoader()],
@@ -215,11 +230,14 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
   }
 
   Widget _intro() {
-    if (_isReview) {
+    if (_isReview || _embedded) {
       return LearnCentered(
         foot: [
           if (_error != null)
-            LearnButton(label: 'Terug naar mijn pad', onPressed: _leave),
+            LearnButton(
+              label: _embedded ? 'Opnieuw proberen' : 'Terug naar mijn pad',
+              onPressed: _embedded ? _start : _leave,
+            ),
         ],
         children: [_error != null ? _errorLine : const AppLoader()],
       );
@@ -734,7 +752,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
                 ),
               if (!feedback.correct && session.kind != 'test')
                 Text(
-                  session.kind == 'practice' && !turn.retry
+                  _requeues(session) && !turn.retry
                       ? 'Deze vraag komt straks terug.'
                       : 'Deze vraag komt morgen terug.',
                   style: AppTheme.caption.copyWith(
@@ -763,6 +781,32 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
       child: Text(text, style: AppTheme.bodyMuted.copyWith(height: 1.5)),
     );
 
+    if (result.kind == 'lesson') {
+      return LearnCentered(
+        foot: [
+          LearnButton(
+            label: 'Nog een keer',
+            kind: LearnBtnKind.text,
+            onPressed: _start,
+          ),
+        ],
+        children: [
+          const LearnMedallion(Icon(Icons.check, size: 28)),
+          _title(wrong == 0 ? 'Alles goed!' : 'Quiz klaar'),
+          LearnTiles([
+            LearnTile(
+              value: '${result.score}/${result.total}',
+              label: 'goed',
+              accent: true,
+            ),
+          ]),
+          if (wrong > 0)
+            note(
+              '${wrong == 1 ? '1 vraag komt morgen terug' : '$wrong vragen komen morgen terug'} in je herhaling.',
+            ),
+        ],
+      );
+    }
     if (result.kind == 'review') {
       return LearnCentered(
         foot: [

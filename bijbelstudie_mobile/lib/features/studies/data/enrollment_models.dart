@@ -53,7 +53,7 @@ enum StudyStep {
   context('context', 'Bijbelse context'),
   word('word', 'Lezen'),
   depth('depth', 'Verdieping'),
-  quiz('quiz', 'Toetsing'),
+  quiz('quiz', 'Quiz'),
   // The label moved to Toepassing but the id stays `reflection`: it is the key
   // every stored `stepsCompleted` row is written with, and [tryFromId] drops
   // ids it does not know - so renaming it would silently delete the step from

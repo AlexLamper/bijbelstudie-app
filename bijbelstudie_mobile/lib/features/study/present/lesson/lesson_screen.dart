@@ -158,8 +158,9 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
     // A finished step moves the study's position, which is what tomorrow's
     // morning notification names; throttled, so a sitting costs a fetch or
     // two rather than one per step.
-    final rescheduler =
-        completeStep == null ? null : ref.read(notificationReschedulerProvider);
+    final rescheduler = completeStep == null
+        ? null
+        : ref.read(notificationReschedulerProvider);
     unawaited(
       ref
           .read(lessonRepositoryProvider)
@@ -315,12 +316,18 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
       // The permission prompt is earned here, once, after the first finished
       // lesson (RETENTION_PLAN §4.6).
       if (firstEver) {
-        await maybeAskForNotifications(context, ref, PermissionMoment.firstLesson);
+        await maybeAskForNotifications(
+          context,
+          ref,
+          PermissionMoment.firstLesson,
+        );
       }
       // A just-earned milestone is celebrated in-app rather than as a push.
       if (!mounted) return;
-      final milestone =
-          await NotificationScheduler.celebrateNextMilestone(ref, foregrounded: true);
+      final milestone = await NotificationScheduler.celebrateNextMilestone(
+        ref,
+        foregrounded: true,
+      );
       if (milestone != null && mounted) {
         await _celebrate(milestone.title, milestone.body);
       }
@@ -536,8 +543,8 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
       return LessonCompleteCard(
         lesson: lesson,
         summary: cursor.summary!,
-        quizScore: ref.watch(lessonQuizProvider(_ref)).value?.savedScore,
-        quizTotal: ref.watch(lessonQuizProvider(_ref)).value?.savedTotal,
+        quizScore: cursor.quizScore,
+        quizTotal: cursor.quizTotal,
         practicesDone: cursor.practicesDone.length,
         onClose: () => _close(lesson),
         onOpenAssistant: _openAssistant,
@@ -582,6 +589,8 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
           canGoBack: index > 0,
           isLast: isLast,
           busy: _busy,
+          // An unfinished quiz owns the teal button; the foot only skips.
+          skip: steps[index] == StudyStep.quiz && cursor.quizScore == null,
           onPrevious: () => _previous(steps),
           onNext: () => _next(lesson, steps),
         ),
@@ -629,12 +638,13 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
         );
       case StudyStep.quiz:
         return LessonQuizStep(
-          lesson: lesson,
           lessonRef: _ref,
-          answers: cursor.quizAnswers,
-          onAnswersChanged: (answers) =>
-              _cursor = _cursor!.copyWith(quizAnswers: answers),
-          onSkip: _busy ? null : () => _next(lesson, lesson.steps),
+          score: cursor.quizScore,
+          total: cursor.quizTotal,
+          onDone: (score, total) => setState(
+            () =>
+                _cursor = _cursor!.copyWith(quizScore: score, quizTotal: total),
+          ),
         );
       case StudyStep.done:
         return const SizedBox.shrink();
@@ -737,7 +747,11 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
                   padding: const EdgeInsets.fromLTRB(20, 0, 20, 10),
                   child: Row(
                     children: [
-                      Icon(Icons.smart_toy_outlined, size: 16, color: AppTheme.teal),
+                      Icon(
+                        Icons.smart_toy_outlined,
+                        size: 16,
+                        color: AppTheme.teal,
+                      ),
                       const SizedBox(width: 8),
                       Expanded(
                         child: Text('AI-assistent', style: AppTheme.bodyStrong),
@@ -787,7 +801,10 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
                   contentPadding: EdgeInsets.zero,
                   leading: const Icon(Icons.chevron_left),
                   title: Text('Vorig hoofdstuk', style: AppTheme.bodyStrong),
-                  subtitle: Text(chapter.previous!.label, style: AppTheme.caption),
+                  subtitle: Text(
+                    chapter.previous!.label,
+                    style: AppTheme.caption,
+                  ),
                   onTap: () => go(chapter.previous!.route),
                 ),
               if (chapter.next != null)
@@ -1021,6 +1038,7 @@ class _Footer extends StatelessWidget {
     required this.canGoBack,
     required this.isLast,
     required this.busy,
+    required this.skip,
     required this.onPrevious,
     required this.onNext,
   });
@@ -1029,6 +1047,7 @@ class _Footer extends StatelessWidget {
   final bool canGoBack;
   final bool isLast;
   final bool busy;
+  final bool skip;
   final VoidCallback onPrevious;
   final VoidCallback onNext;
 
@@ -1060,13 +1079,20 @@ class _Footer extends StatelessWidget {
               ),
               SizedBox(
                 width: 150,
-                child: SiteButton(
-                  label: isLast ? 'Les afronden' : 'Volgende',
-                  trailingIcon: isLast ? Icons.check : Icons.arrow_forward,
-                  height: 44,
-                  loading: busy,
-                  onPressed: busy ? null : onNext,
-                ),
+                child: skip
+                    ? OutlinedButton(
+                        onPressed: busy ? null : onNext,
+                        child: const Text('Overslaan'),
+                      )
+                    : SiteButton(
+                        label: isLast ? 'Les afronden' : 'Volgende',
+                        trailingIcon: isLast
+                            ? Icons.check
+                            : Icons.arrow_forward,
+                        height: 44,
+                        loading: busy,
+                        onPressed: busy ? null : onNext,
+                      ),
               ),
             ],
           ),
@@ -1151,38 +1177,47 @@ class ChapterLessonScreen extends ConsumerWidget {
     AppTheme.dependOn(context);
     final key = chapterKey;
     if (key == null) {
-      return _ChapterError(message: 'Dit hoofdstuk bestaat niet.', onRetry: null);
+      return _ChapterError(
+        message: 'Dit hoofdstuk bestaat niet.',
+        onRetry: null,
+      );
     }
-    return ref.watch(chapterStudyProvider(key)).when(
-      loading: () => Scaffold(
-        backgroundColor: AppTheme.paper,
-        body: const SafeArea(
-          child: Padding(
-            padding: EdgeInsets.all(16),
-            child: SkeletonCardColumn(count: 3),
+    return ref
+        .watch(chapterStudyProvider(key))
+        .when(
+          loading: () => Scaffold(
+            backgroundColor: AppTheme.paper,
+            body: const SafeArea(
+              child: Padding(
+                padding: EdgeInsets.all(16),
+                child: SkeletonCardColumn(count: 3),
+              ),
+            ),
           ),
-        ),
-      ),
-      error: (error, _) => _ChapterError(
-        message: error is LessonException
-            ? error.message
-            : 'Controleer je verbinding en probeer het opnieuw.',
-        onRetry: () => ref.invalidate(chapterStudyProvider(key)),
-        personalLimit: error is LessonException && error.personalLimit,
-      ),
-      data: (chapter) => LessonScreen(
-        key: ValueKey('chapter:${chapter.studyId}:${chapter.lessonDay}'),
-        studyId: chapter.studyId,
-        day: chapter.lessonDay,
-        initialStep: initialStep,
-        chapter: chapter,
-      ),
-    );
+          error: (error, _) => _ChapterError(
+            message: error is LessonException
+                ? error.message
+                : 'Controleer je verbinding en probeer het opnieuw.',
+            onRetry: () => ref.invalidate(chapterStudyProvider(key)),
+            personalLimit: error is LessonException && error.personalLimit,
+          ),
+          data: (chapter) => LessonScreen(
+            key: ValueKey('chapter:${chapter.studyId}:${chapter.lessonDay}'),
+            studyId: chapter.studyId,
+            day: chapter.lessonDay,
+            initialStep: initialStep,
+            chapter: chapter,
+          ),
+        );
   }
 }
 
 class _ChapterError extends StatelessWidget {
-  const _ChapterError({required this.message, required this.onRetry, this.personalLimit = false});
+  const _ChapterError({
+    required this.message,
+    required this.onRetry,
+    this.personalLimit = false,
+  });
 
   final String message;
   final VoidCallback? onRetry;
@@ -1217,17 +1252,17 @@ class _ChapterError extends StatelessWidget {
             const Expanded(child: LessonLimitState())
           else
             Expanded(
-            child: AppEmptyState(
-              icon: Icons.wifi_off_outlined,
-              title: 'Hoofdstuk niet geladen',
-              description: message,
-              action: SiteButton(
-                label: onRetry != null ? 'Opnieuw proberen' : 'Terug',
-                expand: false,
-                onPressed: onRetry ?? close,
+              child: AppEmptyState(
+                icon: Icons.wifi_off_outlined,
+                title: 'Hoofdstuk niet geladen',
+                description: message,
+                action: SiteButton(
+                  label: onRetry != null ? 'Opnieuw proberen' : 'Terug',
+                  expand: false,
+                  onPressed: onRetry ?? close,
+                ),
               ),
             ),
-          ),
         ],
       ),
     );
