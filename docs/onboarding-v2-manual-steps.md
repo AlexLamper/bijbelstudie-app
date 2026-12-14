@@ -60,14 +60,10 @@ check the widget picker. It could not be compiled here (no Android SDK).
 
 ### iOS
 The `VerseWidget` extension target is in the Xcode project (bundle id
-`com.bijbel-studie.app.VerseWidget`, iOS 14+). Signing needs, once, in the
-Apple Developer portal:
-
-1. App Group `group.com.bijbel-studie.app`, enabled on both App IDs.
-2. A new "BijbelStudie App Store CI" profile (secret
-   `BUILD_PROVISION_PROFILE_BASE64`).
-3. A profile "BijbelStudie Widget App Store CI" (secret
-   `BUILD_PROVISION_PROFILE_WIDGET_BASE64`).
+`com.bijbel-studie.app.VerseWidget`, iOS 14+). The App Group
+`group.com.bijbel-studie.app`, the widget App ID and the profiles
+"BijbelStudie App Store CI" and "BijbelStudie Widget App Store CI" were set up
+on 14 Dec 2026. CI fetches both profiles by name from App Store Connect.
 
 ### How it works
 The app draws the widget itself (`VerseWidgetCard`, the same photo, layers and

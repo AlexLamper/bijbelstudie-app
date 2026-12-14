@@ -65,10 +65,9 @@ jobs:
       # Secrets required (set in GitHub repo Settings → Secrets and variables → Actions):
       #   BUILD_CERTIFICATE_BASE64      — base64 of your Distribution .p12 certificate
       #   P12_PASSWORD                  — password for the .p12 file
-      #   BUILD_PROVISION_PROFILE_BASE64 — base64 of your App Store provisioning profile (.mobileprovision)
       #   KEYCHAIN_PASSWORD             — any random password; used only for the temp keychain
-      #   BUILD_PROVISION_PROFILE_WIDGET_BASE64 — base64 of the App Store profile
-      #     "BijbelStudie Widget App Store CI" (com.bijbel-studie.app.VerseWidget)
+      # Provisioning profiles are not secrets here: they are fetched by name with
+      # the App Store Connect API key (.github/scripts/fetch-profile.rb).
 
       - name: Import Distribution certificate
         env:
@@ -102,11 +101,13 @@ jobs:
 
       - name: Install provisioning profile
         env:
-          BUILD_PROVISION_PROFILE_BASE64: ${{ secrets.BUILD_PROVISION_PROFILE_BASE64 }}
+          APP_STORE_CONNECT_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
+          APP_STORE_CONNECT_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+          APP_STORE_CONNECT_API_KEY_P8: ${{ secrets.APP_STORE_CONNECT_API_KEY_P8 }}
         run: |
           PP_PATH=$RUNNER_TEMP/build_pp.mobileprovision
           PP_PLIST=$RUNNER_TEMP/build_pp.plist
-          echo -n "$BUILD_PROVISION_PROFILE_BASE64" | base64 --decode -o "$PP_PATH"
+          ruby .github/scripts/fetch-profile.rb "BijbelStudie App Store CI" "$PP_PATH"
           mkdir -p ~/Library/MobileDevice/Provisioning\ Profiles
           cp "$PP_PATH" ~/Library/MobileDevice/Provisioning\ Profiles/build_pp.mobileprovision
 
@@ -134,15 +135,13 @@ jobs:
       # Xcode finds it by the name set on the VerseWidget target.
       - name: Install widget provisioning profile
         env:
-          WIDGET_PROFILE_BASE64: ${{ secrets.BUILD_PROVISION_PROFILE_WIDGET_BASE64 }}
+          APP_STORE_CONNECT_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
+          APP_STORE_CONNECT_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+          APP_STORE_CONNECT_API_KEY_P8: ${{ secrets.APP_STORE_CONNECT_API_KEY_P8 }}
         run: |
-          if [ -z "${WIDGET_PROFILE_BASE64:-}" ]; then
-            echo "Missing required secret: BUILD_PROVISION_PROFILE_WIDGET_BASE64"
-            exit 1
-          fi
           PP_PATH=$RUNNER_TEMP/widget_pp.mobileprovision
           PP_PLIST=$RUNNER_TEMP/widget_pp.plist
-          echo -n "$WIDGET_PROFILE_BASE64" | base64 --decode -o "$PP_PATH"
+          ruby .github/scripts/fetch-profile.rb "BijbelStudie Widget App Store CI" "$PP_PATH"
           cp "$PP_PATH" ~/Library/MobileDevice/Provisioning\ Profiles/widget_pp.mobileprovision
           security cms -D -i "$PP_PATH" > "$PP_PLIST"
           WIDGET_PP_NAME=$(/usr/libexec/PlistBuddy -c 'Print Name' "$PP_PLIST")
