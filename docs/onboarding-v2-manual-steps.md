@@ -58,36 +58,16 @@ The code is complete (`VerseWidgetProvider.kt`, `res/layout/verse_widget.xml`,
 `res/xml/verse_widget_info.xml`, manifest receiver). Build the app once and
 check the widget picker. It could not be compiled here (no Android SDK).
 
-### iOS: add the extension target in Xcode (one time)
-The Swift code is in `ios/VerseWidget/`. Xcode has to create the target, which
-cannot be done by editing the project file by hand.
-
-1. Open `ios/Runner.xcworkspace`. Choose File > New > Target > Widget Extension.
-   Name it `VerseWidget`. Turn off "Include Configuration App Intent" and "Live
-   Activity". Bundle id: `com.bijbel-studie.app.VerseWidget`.
-2. Delete the Swift files Xcode generated. Add the existing files from
-   `ios/VerseWidget/` (`VerseWidget.swift`, `Info.plist`,
-   `VerseWidget.entitlements`) to the new target.
-3. Set the deployment target to iOS 14 or higher. Set the Info.plist path to
-   `VerseWidget/Info.plist` and the entitlements path to
-   `VerseWidget/VerseWidget.entitlements`.
-4. App Group `group.com.bijbel-studie.app`:
-   - Create the group in the Apple Developer portal.
-   - Enable it on the App IDs `com.bijbel-studie.app` and
-     `com.bijbel-studie.app.VerseWidget`.
-   - In Xcode, add the App Groups capability with this group to **Runner**
-     too. That adds it to `Runner.entitlements`.
-5. Signing (see `docs/ios-release-setup.md`): the extension needs its own App
-   Store provisioning profile. Regenerate the Runner profiles after adding the
-   App Group, then add both to the CI secrets. CI signs manually, so a build
-   without these profiles fails.
-
-Until step 4 is done, the app writes the pictures and nothing shows them. That
-is harmless.
+### iOS
+The `VerseWidget` extension target is in the Xcode project (bundle id
+`com.bijbel-studie.app.VerseWidget`, iOS 14+). The App Group
+`group.com.bijbel-studie.app`, the widget App ID and the profiles
+"BijbelStudie App Store CI" and "BijbelStudie Widget App Store CI" were set up
+on 14 Dec 2026. CI fetches both profiles by name from App Store Connect.
 
 ### How it works
-The app draws the widget itself (`VerseWidgetCard`, the same photo, layers and
-type as the daily verse card on Start). It saves a small and a medium picture
-through `home_widget`. The native side only shows the picture, so app and widget
-always match. The picture is refreshed whenever the app syncs the daily verse.
-On a day the app is not opened, the widget keeps showing the last verse.
+Both widgets fetch the verse themselves from
+`www.bijbelstudie.io/api/bible/daytext` and draw it like the card on Start, with
+the app's own photos and fonts. The app only stores the reader's translation.
+iOS decides the exact moment of the daily refresh (shortly after midnight);
+Android checks every three hours.

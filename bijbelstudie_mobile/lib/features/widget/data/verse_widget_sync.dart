@@ -1,31 +1,22 @@
 import 'dart:async';
 
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:home_widget/home_widget.dart';
 
 import '../../dashboard/data/daily_verse_store.dart';
-import '../../dashboard/present/widgets/daily_verse_photo.dart';
-import '../../progress_tree/domain/verse_scene.dart';
 import '../../../core/router/app_router.dart';
 import '../../bible/present/bible_providers.dart';
 import '../../settings/data/reading_settings.dart';
 import '../../study/present/study_pane_controller.dart';
-import '../present/widget_setup.dart';
 
 /// Keeps the home-screen widget ("Tekst van de dag") in step with the app.
 ///
-/// The app draws the widget itself with [VerseWidgetCard] - same photo, same
-/// layers, same type as the card on Start - and hands the native widget two
-/// finished pictures (small and medium). The native side (iOS WidgetKit in
-/// `ios/VerseWidget/`, Android `VerseWidgetProvider`) only shows the right one
-/// and opens the app on tap. So the widget can never drift from the app's look,
-/// and the licensed-text rules stay in Dart: only today's single verse with its
-/// reference is rendered, the same as the daily verse card shows.
-///
-/// The picture is refreshed whenever the app syncs (on open and whenever the
-/// daily verse changes), so it shows the newest verse the app has seen.
+/// The native widgets (iOS WidgetKit in `ios/VerseWidget/`, Android
+/// `VerseWidgetProvider`) fetch the verse of the day themselves, so they work
+/// and change daily without the app being opened. All the app hands them is the
+/// reader's translation, and a nudge to redraw when the verse or the
+/// translation changes.
 class VerseWidgetSync {
   VerseWidgetSync(this._ref);
 
@@ -37,70 +28,19 @@ class VerseWidgetSync {
   static const iOSKind = 'VerseWidget';
   static const androidProvider = 'VerseWidgetProvider';
 
-  static const _small = Size(158, 158);
-  static const _medium = Size(338, 158);
-
   bool get _supported =>
       !kIsWeb &&
       (defaultTargetPlatform == TargetPlatform.iOS ||
           defaultTargetPlatform == TargetPlatform.android);
 
-  Future<void>? _running;
-
-  Future<void> syncNow() {
-    if (!_supported) return Future.value();
-    return _running ??= _sync().whenComplete(() => _running = null);
-  }
-
-  Future<void> _sync() async {
+  Future<void> syncNow() async {
+    if (!_supported) return;
     try {
-      final memory = _ref.read(dailyVerseStoreProvider);
-      if (memory.history.isEmpty) return;
-      final today = dayKey(DateTime.now());
-      final entry = memory.history.firstWhere(
-        (e) => e.date == today,
-        orElse: () => memory.history.first,
-      );
-      final photo = dailyVersePhotoAsset(verseSceneKey(DateTime.now()));
-      final reference = entry.version.isEmpty
-          ? entry.reference
-          : '${entry.reference} ${entry.version}';
-
       await HomeWidget.setAppGroupId(appGroupId);
-      for (final (key, size, small) in [
-        ('verse_small', _small, true),
-        ('verse_medium', _medium, false),
-      ]) {
-        await HomeWidget.renderFlutterWidget(
-          MediaQuery(
-            data: const MediaQueryData(),
-            child: Directionality(
-              textDirection: TextDirection.ltr,
-              child: SizedBox.fromSize(
-                size: size,
-                child: VerseWidgetCard(
-                  photoAsset: photo,
-                  reference: small ? entry.reference : reference,
-                  text: entry.text,
-                  small: small,
-                  // The launcher clips the widget to its own shape.
-                  radius: 0,
-                ),
-              ),
-            ),
-          ),
-          key: key,
-          logicalSize: size,
-          appGroupId: appGroupId,
-        );
-      }
-      // Where a tap should land: the chapter of today's verse.
       await HomeWidget.saveWidgetData<String>(
-        'verse_link',
-        'bijbelstudie://read?book=${Uri.encodeComponent(entry.book)}'
-            '&chapter=${entry.chapter}&verse=${entry.verse}',
+        'verse_version',
+        _ref.read(readingSettingsProvider).lastVersionId,
       );
-      await HomeWidget.saveWidgetData<String>('verse_day', entry.date);
       await HomeWidget.updateWidget(iOSName: iOSKind, androidName: androidProvider);
     } catch (e) {
       // A widget that does not refresh is not worth a crash or a message.
@@ -125,18 +65,21 @@ class VerseWidgetSync {
 
 final verseWidgetSyncProvider = Provider<VerseWidgetSync>(VerseWidgetSync.new);
 
-/// Watches the daily verse memory and refreshes the widget when it changes.
+/// Redraws the widget when the daily verse or the reader's translation changes.
 /// Read once from the app shell so it lives for the whole session.
 final verseWidgetAutoSyncProvider = Provider<void>((ref) {
-  ref.listen<DailyVerseMemory>(dailyVerseStoreProvider, (prev, next) {
-    final changed = prev == null ||
-        prev.history.isEmpty != next.history.isEmpty ||
-        (next.history.isNotEmpty &&
-            prev.history.isNotEmpty &&
-            (prev.history.first.date != next.history.first.date ||
-                prev.history.first.text != next.history.first.text));
-    if (next.loaded && changed) unawaited(ref.read(verseWidgetSyncProvider).syncNow());
-  }, fireImmediately: true);
+  void sync() => unawaited(ref.read(verseWidgetSyncProvider).syncNow());
+  ref.listen<String>(
+    readingSettingsProvider.select((s) => s.lastVersionId),
+    (_, _) => sync(),
+    fireImmediately: true,
+  );
+  ref.listen<String?>(
+    dailyVerseStoreProvider.select(
+      (memory) => memory.history.isEmpty ? null : memory.history.first.text,
+    ),
+    (_, _) => sync(),
+  );
 });
 
 /// A tap on the widget while the app is running opens today's chapter in the

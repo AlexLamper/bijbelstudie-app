@@ -1,49 +1,190 @@
+import CoreText
+import ImageIO
 import SwiftUI
 import WidgetKit
 
 // "Tekst van de dag" on the home screen.
 //
-// The Flutter app draws the card itself (lib/features/widget, VerseWidgetCard:
-// the daily photo, the dark layers, the reference and the verse in Lora) and
-// writes two finished pictures into the shared App Group - `verse_small` and
-// `verse_medium` hold their file paths. This extension only shows the right
-// one and opens today's chapter on tap (`verse_link`). Same look as the app,
-// by construction.
+// The widget fetches the verse itself from the public feed the website uses, so
+// it is filled from the moment it is added and follows the day without the app
+// ever being opened. The app only tells it which translation the reader has
+// chosen (lib/features/widget). The look copies VerseWidgetCard: the day's
+// photo, two dark layers, the reference and the verse in Lora. Photos and fonts
+// are read from the app's own Flutter assets, so nothing is shipped twice.
 
 private let appGroupId = "group.com.bijbel-studie.app"
+private let feedURL = "https://www.bijbelstudie.io/api/bible/daytext"
+
+struct Verse: Codable {
+    let text: String
+    let reference: String
+    let book: String
+    let chapter: Int
+    let verse: Int
+    let versionId: String?
+    let attribution: String?
+
+    var versionLabel: String {
+        switch versionId ?? "" {
+        case "statenvertaling": return "SV"
+        case "hsv": return "HSV"
+        case "nbg51": return "NBG51"
+        case "openvertaling": return "OV"
+        default: return ""
+        }
+    }
+
+    var link: URL? {
+        var components = URLComponents()
+        components.scheme = "bijbelstudie"
+        components.host = "read"
+        components.queryItems = [
+            URLQueryItem(name: "book", value: book),
+            URLQueryItem(name: "chapter", value: String(chapter)),
+            URLQueryItem(name: "verse", value: String(verse)),
+            // home_widget recognises a widget tap by this item.
+            URLQueryItem(name: "homeWidget", value: nil),
+        ]
+        return components.url
+    }
+}
+
+// Only for a widget added without any connection: public-domain
+// Statenvertaling, replaced as soon as the feed answers.
+private let offlineVerses = [
+    Verse(text: "Uw woord is een lamp voor mijn voet, en een licht voor mijn pad.",
+          reference: "Psalmen 119:105", book: "Psalmen", chapter: 119, verse: 105,
+          versionId: "statenvertaling", attribution: nil),
+    Verse(text: "De HEERE is mijn Herder, mij zal niets ontbreken.",
+          reference: "Psalmen 23:1", book: "Psalmen", chapter: 23, verse: 1,
+          versionId: "statenvertaling", attribution: nil),
+]
+
+private func dayNumber(_ date: Date) -> Int {
+    let parts = Calendar(identifier: .gregorian).dateComponents([.year, .month, .day], from: date)
+    var utc = Calendar(identifier: .gregorian)
+    utc.timeZone = TimeZone(identifier: "UTC")!
+    let midnight = utc.date(from: parts) ?? date
+    return Int(midnight.timeIntervalSince1970 / 86_400)
+}
+
+/// The feed changes at midnight in Amsterdam, wherever the phone is.
+private var amsterdam: Calendar {
+    var calendar = Calendar(identifier: .gregorian)
+    calendar.timeZone = TimeZone(identifier: "Europe/Amsterdam") ?? .current
+    return calendar
+}
 
 struct VerseEntry: TimelineEntry {
     let date: Date
-    let smallPath: String?
-    let mediumPath: String?
-    let link: URL?
+    let verse: Verse
 }
 
 struct VerseProvider: TimelineProvider {
-    private func load() -> VerseEntry {
-        let defaults = UserDefaults(suiteName: appGroupId)
-        return VerseEntry(
-            date: Date(),
-            smallPath: defaults?.string(forKey: "verse_small"),
-            mediumPath: defaults?.string(forKey: "verse_medium"),
-            link: defaults?.string(forKey: "verse_link").flatMap { URL(string: $0) }
-        )
+    private var defaults: UserDefaults? { UserDefaults(suiteName: appGroupId) }
+
+    private var version: String {
+        defaults?.string(forKey: "verse_version") ?? "statenvertaling"
+    }
+
+    private func cached() -> Verse? {
+        guard let data = defaults?.data(forKey: "widget_verse") else { return nil }
+        return try? JSONDecoder().decode(Verse.self, from: data)
+    }
+
+    private func offline() -> Verse {
+        offlineVerses[dayNumber(Date()) % offlineVerses.count]
+    }
+
+    private func fetch(_ completion: @escaping (Verse?) -> Void) {
+        var components = URLComponents(string: feedURL)!
+        components.queryItems = [URLQueryItem(name: "version", value: version)]
+        let request = URLRequest(url: components.url!, timeoutInterval: 10)
+        URLSession.shared.dataTask(with: request) { data, response, _ in
+            guard let data, (response as? HTTPURLResponse)?.statusCode == 200,
+                  let verse = try? JSONDecoder().decode(Verse.self, from: data)
+            else { return completion(nil) }
+            defaults?.set(data, forKey: "widget_verse")
+            completion(verse)
+        }.resume()
     }
 
     func placeholder(in context: Context) -> VerseEntry {
-        VerseEntry(date: Date(), smallPath: nil, mediumPath: nil, link: nil)
+        VerseEntry(date: Date(), verse: cached() ?? offline())
     }
 
     func getSnapshot(in context: Context, completion: @escaping (VerseEntry) -> Void) {
-        completion(load())
+        fetch { verse in
+            completion(VerseEntry(date: Date(), verse: verse ?? cached() ?? offline()))
+        }
     }
 
     func getTimeline(in context: Context, completion: @escaping (Timeline<VerseEntry>) -> Void) {
-        // The app pushes a new picture whenever the verse changes
-        // (WidgetCenter reload via home_widget). Asking again after midnight
-        // picks up a picture the app may have prepared in the meantime.
-        let tomorrow = Calendar.current.startOfDay(for: Date().addingTimeInterval(86_400))
-        completion(Timeline(entries: [load()], policy: .after(tomorrow)))
+        fetch { verse in
+            let now = Date()
+            let midnight = amsterdam.startOfDay(for: amsterdam.date(byAdding: .day, value: 1, to: now)!)
+            // Just after midnight for the next verse; sooner when there was no
+            // connection.
+            let next = verse == nil ? now.addingTimeInterval(1800) : midnight.addingTimeInterval(300)
+            let entry = VerseEntry(date: now, verse: verse ?? cached() ?? offline())
+            completion(Timeline(entries: [entry], policy: .after(next)))
+        }
+    }
+}
+
+// The containing app: <Runner.app>/PlugIns/VerseWidget.appex
+private let flutterAssets = Bundle.main.bundleURL
+    .deletingLastPathComponent()
+    .deletingLastPathComponent()
+    .appendingPathComponent("Frameworks/App.framework/flutter_assets/assets")
+
+private let registerFonts: Void = {
+    for file in ["Lora-Variable.ttf", "Inter-Regular.ttf", "Inter-Bold.ttf"] {
+        let url = flutterAssets.appendingPathComponent("fonts/\(file)")
+        CTFontManagerRegisterFontsForURL(url as CFURL, .process, nil)
+    }
+}()
+
+/// The day's photo, downscaled: WidgetKit refuses oversized images.
+private func dayPhoto(_ date: Date) -> UIImage? {
+    let name = String(format: "%03d.jpg", dayNumber(date) % 365 + 1)
+    let url = flutterAssets.appendingPathComponent("images/daytext/\(name)")
+    let options: [CFString: Any] = [
+        kCGImageSourceCreateThumbnailFromImageAlways: true,
+        kCGImageSourceThumbnailMaxPixelSize: 1000,
+    ]
+    guard let source = CGImageSourceCreateWithURL(url as CFURL, nil),
+          let image = CGImageSourceCreateThumbnailAtIndex(source, 0, options as CFDictionary)
+    else { return nil }
+    return UIImage(cgImage: image)
+}
+
+private struct VerseBackground: View {
+    let date: Date
+
+    var body: some View {
+        ZStack {
+            Color(red: 0x3B / 255, green: 0x4A / 255, blue: 0x52 / 255)
+            if let photo = dayPhoto(date) {
+                GeometryReader { area in
+                    Image(uiImage: photo)
+                        .resizable()
+                        .scaledToFill()
+                        .frame(width: area.size.width, height: area.size.height)
+                        .clipped()
+                }
+            }
+            Color.black.opacity(0.32)
+            LinearGradient(
+                stops: [
+                    .init(color: .black.opacity(0.50), location: 0),
+                    .init(color: .black.opacity(0.28), location: 0.45),
+                    .init(color: .black.opacity(0.56), location: 1),
+                ],
+                startPoint: .top,
+                endPoint: .bottom
+            )
+        }
     }
 }
 
@@ -51,49 +192,58 @@ struct VerseWidgetView: View {
     @Environment(\.widgetFamily) private var family
     let entry: VerseEntry
 
-    private var image: UIImage? {
-        let path = family == .systemSmall ? entry.smallPath : entry.mediumPath
-        return path.flatMap { UIImage(contentsOfFile: $0) }
+    private var small: Bool { family == .systemSmall }
+
+    private var reference: String {
+        let label = entry.verse.versionLabel
+        return small || label.isEmpty ? entry.verse.reference : "\(entry.verse.reference) \(label)"
     }
 
     var body: some View {
-        Group {
-            if let image {
-                Image(uiImage: image)
-                    .resizable()
-                    .aspectRatio(contentMode: .fill)
-            } else {
-                Text("Open BijbelStudie om de tekst van de dag te laden")
-                    .font(.system(size: 14, weight: .medium))
-                    .foregroundColor(.white)
-                    .multilineTextAlignment(.center)
-                    .padding()
+        let _ = registerFonts
+        VStack(alignment: .leading, spacing: 3) {
+            Text("TEKST VAN DE DAG")
+                .font(.custom("Inter", fixedSize: 9.5).weight(.bold))
+                .kerning(1.4)
+                .foregroundColor(.white.opacity(0.72))
+            Text(reference)
+                .font(.custom("Inter", fixedSize: small ? 12 : 14).weight(.bold))
+                .foregroundColor(.white)
+                .lineLimit(1)
+                .minimumScaleFactor(0.8)
+            Spacer(minLength: 2)
+            Text(entry.verse.text)
+                .font(.custom("Lora", fixedSize: small ? 14 : 16).weight(.medium))
+                .foregroundColor(.white)
+                .lineSpacing(2)
+                .lineLimit(small ? 5 : 4)
+                .minimumScaleFactor(0.7)
+            Spacer(minLength: 0)
+            // Licensed translations carry their notice with the text.
+            if let attribution = entry.verse.attribution {
+                Text(attribution)
+                    .font(.custom("Inter", fixedSize: 6.5))
+                    .foregroundColor(.white.opacity(0.7))
+                    .lineLimit(2)
+                    .minimumScaleFactor(0.7)
             }
         }
-        .widgetURL(entry.link?.appendingHomeWidgetMarker())
-        .verseBackground()
-    }
-}
-
-private extension URL {
-    // home_widget recognises a widget tap by this query item.
-    func appendingHomeWidgetMarker() -> URL {
-        guard var components = URLComponents(url: self, resolvingAgainstBaseURL: false) else { return self }
-        var items = components.queryItems ?? []
-        items.append(URLQueryItem(name: "homeWidget", value: nil))
-        components.queryItems = items
-        return components.url ?? self
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
+        .padding(.horizontal, small ? 14 : 18)
+        .padding(.top, small ? 14 : 16)
+        .padding(.bottom, small ? 12 : 14)
+        .widgetURL(entry.verse.link)
+        .verseBackground(entry.date)
     }
 }
 
 private extension View {
     @ViewBuilder
-    func verseBackground() -> some View {
-        let fallback = Color(red: 0x3B / 255, green: 0x4A / 255, blue: 0x52 / 255)
+    func verseBackground(_ date: Date) -> some View {
         if #available(iOS 17.0, *) {
-            self.containerBackground(fallback, for: .widget)
+            self.containerBackground(for: .widget) { VerseBackground(date: date) }
         } else {
-            self.background(fallback)
+            self.background(VerseBackground(date: date))
         }
     }
 }
