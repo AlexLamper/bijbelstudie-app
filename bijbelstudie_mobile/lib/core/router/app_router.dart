@@ -158,7 +158,7 @@ class MainScaffold extends ConsumerWidget {
     _NavItemData(
       Icons.school_outlined,
       Icons.school_rounded,
-      'Studies',
+      'Studie',
       '/studies',
       TourAnchorIds.navStudies,
     ),
