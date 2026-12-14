@@ -110,8 +110,7 @@ class _ListState extends State<_List> {
               Text(
                 '${payments.length} betaling${payments.length == 1 ? '' : 'en'}, '
                 'nieuwste eerst. Website-betalingen komen rechtstreeks uit '
-                'Stripe; App Store en Play worden vastgelegd zodra RevenueCat '
-                'ze meldt${log.storePaymentsSince == null ? '' : ', vanaf ${adminDate(log.storePaymentsSince)}'}.',
+                'Stripe; App Store en Play uit RevenueCat.',
                 style: AppTheme.caption,
               ),
               if (log.degraded.isNotEmpty) ...[
