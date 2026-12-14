@@ -8,6 +8,9 @@ import '../../../../core/analytics/analytics.dart';
 import '../../../../core/notifications/retention_store.dart';
 import '../../../../core/theme/app_theme.dart';
 import '../../../../core/ui/app_widgets.dart';
+import '../../../../core/ui/lucide_icon.dart';
+import '../../../../core/ui/server_image.dart';
+import '../../../studies/present/studies_providers.dart';
 import '../../../learn/present/learn_sheets.dart';
 import '../../../learn/present/learn_ui.dart';
 import '../../../progress_tree/domain/catalog.dart';
@@ -434,102 +437,199 @@ class _LessonDone extends ConsumerWidget {
     AppTheme.dependOn(context);
     final total = lesson.lessonsTotal;
     final lessons = done.clamp(0, total);
-    final percent = total == 0 ? 0 : (lessons / total * 100).round();
     final minutes = summary.minutesSpent;
     final hasQuiz = quizScore != null && quizTotal != null && quizTotal! > 0;
-    final halo = Theme.of(context).brightness == Brightness.dark
-        ? AppTheme.teal.withValues(alpha: 0.18)
-        : const Color(0xFFCCFBF1);
 
-    return SafeArea(
-      child: LearnCentered(
-        foot: [
-          LearnButton(
-            label: 'Verder',
-            trailing: Icons.arrow_forward,
-            onPressed: () async {
-              if (streak > 0) await showReeksSheet(context, ref);
-              onClose?.call();
-            },
-          ),
-          LearnButton(label: 'Terug naar mijn pad', kind: LearnBtnKind.text, onPressed: onClose),
-        ],
-        children: [
-          Center(
-            child: Container(
-              margin: const EdgeInsets.all(12),
-              width: 92,
-              height: 92,
-              decoration: BoxDecoration(
-                color: AppTheme.teal,
-                shape: BoxShape.circle,
-                boxShadow: [BoxShadow(color: halo, spreadRadius: 12)],
-              ),
-              child: const Icon(Icons.check_rounded, size: 52, color: Colors.white),
+    final study = ref.watch(curatedStudyProvider(lesson.studyId)).value;
+    final cover = study?.image.trim() ?? '';
+    final width = MediaQuery.sizeOf(context).width;
+    final coverHeight = math.min(300.0, width * 0.72);
+
+    Widget tile(Widget top, String label) => Expanded(
+      child: LearnCard(
+        padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 16),
+        child: Column(
+          children: [
+            top,
+            const SizedBox(height: 4),
+            Text(
+              label,
+              textAlign: TextAlign.center,
+              style: AppTheme.caption.copyWith(fontSize: 12, color: AppTheme.inkMuted),
             ),
-          ),
-          const SizedBox(height: 4),
-          LearnEyebrow(
-            summary.studyCompleted ? 'Studie afgerond' : 'Les ${lesson.day} van $total afgerond',
-            center: true,
-          ),
-          Text(
-            lesson.title,
-            textAlign: TextAlign.center,
-            style: AppTheme.screenTitle.copyWith(fontSize: 30, height: 1.2),
-          ),
-          Text(
-            '${lesson.passage.reference} gelezen'
-            '${minutes != null && minutes > 0 ? ' in $minutes ${minutes == 1 ? 'minuut' : 'minuten'}' : ''}.',
-            textAlign: TextAlign.center,
-            style: AppTheme.bodyMuted,
-          ),
-          if (summary.levelledUp || summary.newBadges.isNotEmpty)
-            Wrap(
-              alignment: WrapAlignment.center,
-              spacing: 8,
-              runSpacing: 8,
+          ],
+        ),
+      ),
+    );
+    Widget number(String value) => Text(
+      value,
+      style: AppTheme.statNumber.copyWith(fontSize: 26, color: AppTheme.ink),
+    );
+
+    final cleanCover = Container(
+      decoration: BoxDecoration(
+        gradient: LinearGradient(
+          begin: Alignment.topCenter,
+          end: Alignment.bottomCenter,
+          colors: [AppTheme.tealStrong, AppTheme.teal],
+        ),
+      ),
+    );
+
+    return Column(
+      children: [
+        Expanded(
+          child: SingleChildScrollView(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                if (summary.levelledUp) SiteBadge.vermilion('Nieuw niveau'),
-                for (final badge in summary.newBadges) SiteBadge.teal(_newBadgeLabel(badge)),
+                // The study's own picture, edge to edge, with the check
+                // sitting small on its lower edge.
+                Stack(
+                  clipBehavior: Clip.none,
+                  children: [
+                    SizedBox(
+                      height: coverHeight,
+                      child: cover.isEmpty
+                          ? cleanCover
+                          : ServerImage(imagePath: cover, fallback: cleanCover),
+                    ),
+                    Positioned(
+                      left: 0,
+                      right: 0,
+                      bottom: -28,
+                      child: Center(
+                        child: Container(
+                          width: 56,
+                          height: 56,
+                          decoration: BoxDecoration(
+                            color: AppTheme.teal,
+                            shape: BoxShape.circle,
+                            border: Border.all(color: AppTheme.surface, width: 4),
+                          ),
+                          child: const Icon(Icons.check_rounded, size: 30, color: Colors.white),
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+                const SizedBox(height: 44),
+                Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 20),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      LearnEyebrow(
+                        summary.studyCompleted ? 'Studie afgerond' : 'Les ${lesson.day} van $total afgerond',
+                        center: true,
+                      ),
+                      const SizedBox(height: 6),
+                      Text(
+                        lesson.title,
+                        textAlign: TextAlign.center,
+                        style: AppTheme.screenTitle.copyWith(fontSize: 28, height: 1.2),
+                      ),
+                      const SizedBox(height: 6),
+                      Text(
+                        '${lesson.passage.reference} gelezen'
+                        '${minutes != null && minutes > 0 ? ' in $minutes ${minutes == 1 ? 'minuut' : 'minuten'}' : ''}.',
+                        textAlign: TextAlign.center,
+                        style: AppTheme.bodyMuted,
+                      ),
+                      if (summary.levelledUp || summary.newBadges.isNotEmpty) ...[
+                        const SizedBox(height: 12),
+                        Wrap(
+                          alignment: WrapAlignment.center,
+                          spacing: 8,
+                          runSpacing: 8,
+                          children: [
+                            if (summary.levelledUp) SiteBadge.vermilion('Nieuw niveau'),
+                            for (final badge in summary.newBadges) SiteBadge.teal(_newBadgeLabel(badge)),
+                          ],
+                        ),
+                      ],
+                      const SizedBox(height: 20),
+                      // Same plain tiles for all three: no colour per figure.
+                      Row(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
+                          tile(number(summary.xpAwarded > 0 ? '+${summary.xpAwarded}' : '0'), 'XP verdiend'),
+                          const SizedBox(width: 10),
+                          if (streak > 0) ...[
+                            tile(
+                              Row(
+                                mainAxisAlignment: MainAxisAlignment.center,
+                                children: [
+                                  LucideIcon(LucideIcons.flame, size: 24, color: AppTheme.flame),
+                                  const SizedBox(width: 4),
+                                  number('$streak'),
+                                ],
+                              ),
+                              streak == 1 ? 'dag op rij' : 'dagen op rij',
+                            ),
+                            const SizedBox(width: 10),
+                          ],
+                          tile(
+                            number(hasQuiz ? '$quizScore/$quizTotal' : '$lessons/$total'),
+                            hasQuiz ? 'goed' : 'lessen af',
+                          ),
+                        ],
+                      ),
+                      const SizedBox(height: 16),
+                      LearnCard(
+                        child: Column(
+                          children: [
+                            Row(
+                              children: [
+                                Expanded(child: Text(lesson.studyTitle, style: AppTheme.bodyStrong)),
+                                const SizedBox(width: 8),
+                                Text(
+                                  '$lessons van $total lessen',
+                                  style: AppTheme.caption.copyWith(color: AppTheme.inkMuted),
+                                ),
+                              ],
+                            ),
+                            const SizedBox(height: 8),
+                            SiteProgressBar(value: total == 0 ? 0 : lessons / total),
+                          ],
+                        ),
+                      ),
+                      if (summary.noteId != null)
+                        TextButton.icon(
+                          onPressed: () => context.go('/notes'),
+                          icon: const Icon(Icons.edit_note_outlined, size: 18),
+                          label: const Text('Je antwoord staat bij je notities'),
+                        ),
+                      const SizedBox(height: 12),
+                    ],
+                  ),
+                ),
               ],
             ),
-          const SizedBox(height: 4),
-          LearnTiles([
-            LearnTile(
-              big: true,
-              value: summary.xpAwarded > 0 ? '+${summary.xpAwarded}' : '0',
-              label: 'XP verdiend',
-            ),
-            hasQuiz
-                ? LearnTile(big: true, value: '$quizScore/$quizTotal', label: 'goed beantwoord')
-                : LearnTile(big: true, value: '$lessons/$total', label: 'lessen af'),
-          ]),
-          LearnTiles([
-            LearnTile(big: true, value: '$streak', label: streak == 1 ? 'dag op rij' : 'dagen op rij'),
-            LearnTile(big: true, value: '$percent%', label: 'van de studie'),
-          ]),
-          Column(
-            children: [
-              Row(
-                children: [
-                  Expanded(child: Text(lesson.studyTitle, style: AppTheme.bodyStrong)),
-                  const SizedBox(width: 8),
-                  Text('$lessons van $total lessen', style: AppTheme.caption.copyWith(color: AppTheme.inkMuted)),
-                ],
-              ),
-              const SizedBox(height: 8),
-              SiteProgressBar(value: total == 0 ? 0 : lessons / total),
-            ],
           ),
-          if (summary.noteId != null)
-            TextButton.icon(
-              onPressed: () => context.go('/notes'),
-              icon: const Icon(Icons.edit_note_outlined, size: 18),
-              label: const Text('Je antwoord staat bij je notities'),
+        ),
+        SafeArea(
+          top: false,
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(20, 8, 20, 12),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                LearnButton(
+                  label: 'Verder',
+                  trailing: Icons.arrow_forward,
+                  onPressed: () async {
+                    if (streak > 0) await showReeksSheet(context, ref);
+                    onClose?.call();
+                  },
+                ),
+                const SizedBox(height: 6),
+                LearnButton(label: 'Terug naar mijn pad', kind: LearnBtnKind.text, onPressed: onClose),
+              ],
             ),
-        ],
-      ),
+          ),
+        ),
+      ],
     );
   }
 }

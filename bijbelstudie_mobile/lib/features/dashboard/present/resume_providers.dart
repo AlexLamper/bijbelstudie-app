@@ -80,11 +80,9 @@ DashboardResume buildLocalResume({
             ? ResumeProgress(done: pick.completed.clamp(0, total), total: total)
             : null,
         // The website's wording (`lib/dashboardResume.ts`).
-        cta: step == null
-            ? 'Verder met de les'
-            : stepIndex <= 1
-            ? 'Begin les $day'
-            : 'Verder met stap $stepIndex',
+        // A lesson always opens at its first step in the app, so the label
+        // must not promise a later one.
+        cta: step == null ? 'Verder met de les' : 'Begin les $day',
         href: lessonLocation(study.id, day, cursorStep),
       ),
     );
