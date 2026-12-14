@@ -21,6 +21,10 @@ on:
         description: "Build number — MUST be higher than the last uploaded build (e.g. 36). Leave blank to use the run number."
         required: false
         default: ""
+      api_base_url:
+        description: "Only for a test build: API of a preview deployment (https://.../api/v1). Leave blank for the live site."
+        required: false
+        default: ""
 
 jobs:
   build-and-upload-ios:
@@ -172,6 +176,7 @@ jobs:
           # Setting them turns it on - see docs/ios-release-setup.md.
           GOOGLE_IOS_CLIENT_ID: ${{ vars.GOOGLE_IOS_CLIENT_ID }}
           GOOGLE_WEB_CLIENT_ID: ${{ vars.GOOGLE_WEB_CLIENT_ID }}
+          API_BASE_URL: ${{ github.event.inputs.api_base_url }}
         run: |
           # Version name: use the manual input, else the version from pubspec.yaml.
           BUILD_NAME="${{ github.event.inputs.build_name }}"
@@ -211,6 +216,7 @@ jobs:
             --build-name="$BUILD_NAME" \
             --build-number="$BUILD_NUMBER" \
             --dart-define=USE_PRODUCTION_API=true \
+            --dart-define=API_BASE_URL="${API_BASE_URL:-}" \
             --dart-define=REVENUECAT_APPLE_KEY="$REVENUECAT_APPLE_KEY" \
             --dart-define=APPLE_SERVICE_ID="$APPLE_SERVICE_ID" \
             --dart-define=APPLE_REDIRECT_URI="$APPLE_REDIRECT_URI" \
