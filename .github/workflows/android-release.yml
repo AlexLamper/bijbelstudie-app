@@ -159,8 +159,6 @@ jobs:
           releaseFiles: ${{ runner.temp }}/out/*.aab
           track: internal
           status: completed
-          # Play refuses this app's upload unless the review is sent by hand.
-          changesNotSentForReview: true
           releaseName: ${{ env.BUILD_NAME }} (${{ env.BUILD_NUMBER }})
 
       - name: Summary
