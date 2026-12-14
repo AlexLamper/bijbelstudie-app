@@ -46,6 +46,13 @@ jobs:
         working-directory: bijbelstudie_mobile
         run: flutter build ios --no-codesign
 
+      - name: Check the home-screen widget is embedded
+        working-directory: bijbelstudie_mobile
+        run: |
+          APPEX=build/ios/iphoneos/Runner.app/PlugIns/VerseWidget.appex
+          test -d "$APPEX" || { echo "VerseWidget.appex is missing"; exit 1; }
+          /usr/libexec/PlistBuddy -c "Print" "$APPEX/Info.plist"
+
       - name: Report native iOS plugin registrations
         working-directory: bijbelstudie_mobile
         run: |
