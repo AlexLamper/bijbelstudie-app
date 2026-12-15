@@ -170,44 +170,6 @@ class _LearnScreenState extends ConsumerState<LearnScreen> {
             ),
           ),
         ),
-        if (state.reviewCount > 0)
-          Padding(
-            padding: const EdgeInsets.fromLTRB(16, 8, 16, 0),
-            child: AppCard(
-              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
-              onTap: () => state.energy.empty
-                  ? showEnergyScreen(context)
-                  : _open('/studie/ronde?kind=review'),
-              child: Row(
-                children: [
-                  LucideIcon(
-                    LucideIcons.refreshCw,
-                    size: 22,
-                    color: AppTheme.tealStrong,
-                  ),
-                  const SizedBox(width: 12),
-                  Expanded(
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Text(
-                          '${state.reviewCount} ${state.reviewCount == 1 ? 'vraag' : 'vragen'} om te herhalen',
-                          style: AppTheme.bodyStrong,
-                        ),
-                        Text(
-                          'Van eerder${state.energy.unlimited ? '' : ' - ${state.reviewCost} energie'}',
-                          style: AppTheme.caption.copyWith(
-                            color: AppTheme.inkMuted,
-                          ),
-                        ),
-                      ],
-                    ),
-                  ),
-                  Icon(Icons.chevron_right, size: 18, color: AppTheme.inkMuted),
-                ],
-              ),
-            ),
-          ),
         Expanded(
           child: RefreshIndicator(
             color: AppTheme.teal,
