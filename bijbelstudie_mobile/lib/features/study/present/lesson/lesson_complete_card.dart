@@ -488,7 +488,11 @@ class _LessonDone extends ConsumerWidget {
                 Stack(
                   clipBehavior: Clip.none,
                   children: [
+                    // Explicit full width: inside a Stack the child gets loose
+                    // constraints, so without it the picture keeps its own
+                    // (narrower) size instead of spanning the screen.
                     SizedBox(
+                      width: double.infinity,
                       height: coverHeight,
                       child: cover.isEmpty
                           ? cleanCover
