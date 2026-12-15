@@ -61,9 +61,21 @@ class _PathViewState extends State<PathView> {
     final base = currentIndex < 0 ? 0.0 : _wave[currentIndex % _wave.length];
     final openIndex = nodes.indexWhere((n) => n.id == _openId);
 
+    final headers = _sectionLabels(nodes);
     var y = 60.0;
     final placed = <(LearnNode, double, double)>[];
+    final dividers = <(String, double)>[];
     for (var i = 0; i < nodes.length; i++) {
+      final header = headers[i];
+      if (header != null) {
+        if (i == 0) {
+          dividers.add((header, 22));
+          y += 40;
+        } else {
+          dividers.add((header, y - 22));
+          y += 44;
+        }
+      }
       if (i == currentIndex) y += 30;
       placed.add((nodes[i], _wave[i % _wave.length] - base, y));
       y += _step + (i == openIndex && !nodes[i].locked ? _cardSpace : 0);
@@ -74,6 +86,18 @@ class _PathViewState extends State<PathView> {
         final middle = constraints.maxWidth / 2;
         final children = <Widget>[];
         Widget? card;
+
+        for (final (label, centreY) in dividers) {
+          children.add(
+            Positioned(
+              left: 16,
+              right: 16,
+              top: centreY - 12,
+              height: 24,
+              child: _SectionDivider(label: label),
+            ),
+          );
+        }
 
         for (final (node, x, top) in placed) {
           final size = node.kind == 'lesson' ? 60.0 : 52.0;
@@ -177,6 +201,68 @@ class _PathViewState extends State<PathView> {
           child: Stack(clipBehavior: Clip.none, children: children),
         );
       },
+    );
+  }
+}
+
+/// Max lessons in one block before a long run gets a neutral split.
+const _maxBlock = 5;
+
+/// Section label per node index (null where no divider starts). A new `part`
+/// starts a section ("Deel N"); a run longer than [_maxBlock] inside one part
+/// is cut into even blocks labelled "Deel N · vervolg".
+Map<int, String> _sectionLabels(List<LearnNode> nodes) {
+  final labels = <int, String>{};
+  var group = 0;
+  var i = 0;
+  while (i < nodes.length) {
+    var end = i + 1;
+    while (end < nodes.length && nodes[end].part == nodes[i].part) {
+      end++;
+    }
+    group++;
+    final number = nodes[i].part > 0 ? nodes[i].part : group;
+    final count = end - i;
+    final blocks = (count / _maxBlock).ceil();
+    final size = (count / blocks).ceil();
+    for (var b = 0; b < blocks; b++) {
+      labels[i + b * size] = b == 0 ? 'Deel $number' : 'Deel $number · vervolg';
+    }
+    i = end;
+  }
+  return labels;
+}
+
+/// Duolingo-style separator: a rule, a short title, a rule.
+class _SectionDivider extends StatelessWidget {
+  const _SectionDivider({required this.label});
+
+  final String label;
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    final line = Expanded(child: Container(height: 2, color: AppTheme.rule));
+    return Row(
+      children: [
+        line,
+        Flexible(
+          flex: 0,
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 12),
+            child: Text(
+              label,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: AppTheme.caption.copyWith(
+                fontWeight: FontWeight.w700,
+                color: AppTheme.inkMuted,
+              ),
+            ),
+          ),
+        ),
+        line,
+      ],
     );
   }
 }
