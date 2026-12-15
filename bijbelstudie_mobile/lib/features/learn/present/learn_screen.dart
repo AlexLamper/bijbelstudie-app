@@ -195,7 +195,10 @@ class _LearnScreenState extends ConsumerState<LearnScreen> {
   Widget _head(LearnState state, LearnStudyCard study) {
     return Padding(
       padding: const EdgeInsets.fromLTRB(16, 8, 16, 10),
-      child: Row(
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Row(
         children: [
           // Takes what the chips leave, so the study's name keeps its room.
           Expanded(
@@ -257,24 +260,6 @@ class _LearnScreenState extends ConsumerState<LearnScreen> {
           ),
           const SizedBox(width: 6),
           _Chip(
-            label: 'Dagdoel: ${state.xpToday} van ${state.xpGoal} XP',
-            onTap: () => showHowSheet(context),
-            icon: SizedBox(
-              width: 16,
-              height: 16,
-              child: CircularProgressIndicator(
-                value: state.xpGoal == 0
-                    ? 0
-                    : (state.xpToday / state.xpGoal).clamp(0.0, 1.0),
-                strokeWidth: 2.5,
-                backgroundColor: AppTheme.rule,
-                color: AppTheme.teal,
-              ),
-            ),
-            text: '${state.xpToday}/${state.xpGoal}',
-          ),
-          const SizedBox(width: 6),
-          _Chip(
             label: state.energy.unlimited
                 ? 'Onbeperkte energie'
                 : 'Energie: ${state.energy.left} van ${state.energy.max}',
@@ -288,6 +273,14 @@ class _LearnScreenState extends ConsumerState<LearnScreen> {
               strokeWidth: 2.4,
             ),
             text: state.energy.unlimited ? '∞' : '${state.energy.left}',
+          ),
+        ],
+          ),
+          const SizedBox(height: 10),
+          _GoalBar(
+            xpToday: state.xpToday,
+            xpGoal: state.xpGoal,
+            onTap: () => showHowSheet(context),
           ),
         ],
       ),
@@ -359,6 +352,69 @@ class _LearnScreenState extends ConsumerState<LearnScreen> {
             ),
           ),
       ],
+    );
+  }
+}
+
+/// Daily XP goal as a labelled horizontal bar; turns green once reached.
+class _GoalBar extends StatelessWidget {
+  const _GoalBar({
+    required this.xpToday,
+    required this.xpGoal,
+    required this.onTap,
+  });
+
+  final int xpToday;
+  final int xpGoal;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final done = xpGoal > 0 && xpToday >= xpGoal;
+    final fraction = xpGoal <= 0 ? 0.0 : (xpToday / xpGoal).clamp(0.0, 1.0);
+    final color = done ? AppTheme.success : AppTheme.teal;
+    return Semantics(
+      button: true,
+      label: 'Dagelijks doel: $xpToday van $xpGoal XP',
+      excludeSemantics: true,
+      child: InkWell(
+        borderRadius: BorderRadius.circular(8),
+        onTap: onTap,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
+              children: [
+                Expanded(
+                  child: Text('Dagelijks doel', style: AppTheme.bodyStrong),
+                ),
+                Text(
+                  done ? 'Gehaald! $xpToday XP' : '$xpToday van $xpGoal XP',
+                  style: AppTheme.caption.copyWith(
+                    color: done ? AppTheme.success : AppTheme.inkMuted,
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
+              ],
+            ),
+            const SizedBox(height: 6),
+            ClipRRect(
+              borderRadius: BorderRadius.circular(4),
+              child: TweenAnimationBuilder<double>(
+                tween: Tween<double>(begin: 0, end: fraction),
+                duration: const Duration(milliseconds: 400),
+                curve: Curves.easeOut,
+                builder: (context, value, _) => LinearProgressIndicator(
+                  value: value,
+                  minHeight: 8,
+                  backgroundColor: AppTheme.rule,
+                  color: color,
+                ),
+              ),
+            ),
+          ],
+        ),
+      ),
     );
   }
 }
