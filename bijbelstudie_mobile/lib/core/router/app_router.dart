@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../features/leerpad/present/leerpad_screen.dart';
 import 'package:go_router/go_router.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -450,6 +451,10 @@ final routerProvider = Provider<GoRouter>((ref) {
       // Outside the shell: a study is configured and then left for the reader,
       // so it gets a back arrow rather than a tab bar.
       // Before `/studies/:id`, or go_router matches "boeken" as a study id.
+      GoRoute(
+        path: '/leerpad',
+        builder: (context, state) => const LeerpadScreen(),
+      ),
       GoRoute(
         path: '/studies/boeken',
         builder: (context, state) => const BookOverviewScreen(),

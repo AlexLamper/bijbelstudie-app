@@ -1,0 +1,916 @@
+{
+ "v": 1,
+ "id": "marcus",
+ "book": "Markus",
+ "title": "Markus",
+ "partTitle": "Deel 1 - Markus 1 t/m 3",
+ "lessons": {
+  "l1": {
+   "title": "Les 1 - Markus 1",
+   "chapter": 1,
+   "steps": [
+    {
+     "t": "info",
+     "stage": "Context",
+     "title": "Waar gaat Markus over?",
+     "body": "Markus gaat over Jezus Christus, de Zoon van God, die kwam om te dienen en zijn leven te geven. In korte, snelle scènes volgt het evangelie zijn optreden in Galilea, zijn weg naar Jeruzalem, zijn kruisdood en zijn opstanding.",
+     "source": "Bron: Algemene info over Markus in de app"
+    },
+    {
+     "t": "info",
+     "stage": "Context",
+     "title": "Wie schreef dit, en voor wie?",
+     "body": "Het evangelie noemt geen schrijver. De vroege kerk schrijft het toe aan Johannes Markus, die volgens de overlevering de prediking van Petrus op schrift stelde. De eerste lezers waren waarschijnlijk christenen uit de heidenen in Rome, ergens tussen 55 en 70 n.Chr. Daarom legt Markus Joodse gebruiken uit.",
+     "source": "Bron: Algemene info over Markus in de app"
+    },
+    {
+     "t": "info",
+     "stage": "Context",
+     "title": "Het boek in vier delen",
+     "body": "Markus 1 t/m 8 heet Wie is Hij? Daarna volgt Op weg (8-10), In Jeruzalem (11-13) en Lijden en opstanding (14-16). Hoofdstuk 1 zit helemaal in het eerste deel: de vraag wie Jezus is, wordt hier gesteld.",
+     "source": "Bron: Algemene info over Markus in de app"
+    },
+    {
+     "t": "mc",
+     "id": "q1_ctx",
+     "stage": "Context",
+     "kind": "Meerkeuze",
+     "q": "Wat valt op aan Markus?",
+     "options": [
+      "Het gaat snel van gebeurtenis naar gebeurtenis",
+      "Het begint met een lange stamboom",
+      "Het bestaat alleen uit toespraken"
+     ],
+     "answer": 0,
+     "exp": "Markus vertelt kort en met veel vaart. Hij blijft niet lang bij één scène hangen en begint zonder stamboom.",
+     "passage": {
+      "chapter": 1,
+      "from": 1,
+      "to": 13
+     }
+    },
+    {
+     "t": "map",
+     "stage": "Verhaallijn",
+     "title": "Waar speelt hoofdstuk 1?",
+     "focus": [
+      "Jordaan",
+      "Nazareth",
+      "Meer van Galilea",
+      "Kapernaum",
+      "Jeruzalem"
+     ],
+     "notes": {
+      "Jordaan": "Hier laat Jezus zich dopen door Johannes (1:9).",
+      "Nazareth": "Jezus komt uit Nazaret in Galilea (1:9).",
+      "Meer van Galilea": "Aan de oever van het meer roept Jezus de vissers (1:16).",
+      "Kapernaum": "Hier onderwijst Jezus in de synagoge en geneest Hij een man (1:21-28).",
+      "Jeruzalem": "Mensen uit Jeruzalem komen naar Johannes toe (1:5)."
+     }
+    },
+    {
+     "t": "story",
+     "stage": "Verhaallijn",
+     "n": 1,
+     "of": 6,
+     "title": "Johannes de Doper roept op tot bekering",
+     "ref": "Markus 1:1-8",
+     "body": "Voordat Jezus optreedt, bereidt Johannes de weg voor in de woestijn."
+    },
+    {
+     "t": "place",
+     "stage": "Verhaallijn",
+     "title": "De Jordaan",
+     "ref": "Markus 1:5, 1:9",
+     "place": "Jordaan",
+     "text": "Hier doopt Johannes de mensen. In deze rivier laat ook Jezus zich dopen."
+    },
+    {
+     "t": "story",
+     "stage": "Verhaallijn",
+     "n": 2,
+     "of": 6,
+     "title": "Jezus wordt gedoopt",
+     "ref": "Markus 1:9-11",
+     "body": "Een stem uit de hemel noemt Hem Gods geliefde Zoon."
+    },
+    {
+     "t": "story",
+     "stage": "Verhaallijn",
+     "n": 3,
+     "of": 6,
+     "title": "Veertig dagen in de woestijn",
+     "ref": "Markus 1:12-13",
+     "body": "Jezus wordt op de proef gesteld voordat zijn werk begint."
+    },
+    {
+     "t": "story",
+     "stage": "Verhaallijn",
+     "n": 4,
+     "of": 6,
+     "title": "Vier vissers volgen Hem",
+     "ref": "Markus 1:14-20",
+     "body": "Jezus roept Simon, Andreas, Jakobus en Johannes. Ze laten hun netten achter."
+    },
+    {
+     "t": "place",
+     "stage": "Verhaallijn",
+     "title": "Het meer van Galilea",
+     "ref": "Markus 1:16",
+     "place": "Meer van Galilea",
+     "text": "Aan dit meer werken Simon en Andreas als vissers. Hier laten zij hun netten achter."
+    },
+    {
+     "t": "story",
+     "stage": "Verhaallijn",
+     "n": 5,
+     "of": 6,
+     "title": "Genezingen in Kapernaüm",
+     "ref": "Markus 1:21-34",
+     "body": "Een man in de synagoge wordt genezen en veel zieken komen bij Hem."
+    },
+    {
+     "t": "place",
+     "stage": "Verhaallijn",
+     "title": "Kapernaüm",
+     "ref": "Markus 1:21",
+     "place": "Kapernaum",
+     "text": "Hier onderwijst Jezus in de synagoge en geneest Hij een man."
+    },
+    {
+     "t": "story",
+     "stage": "Verhaallijn",
+     "n": 6,
+     "of": 6,
+     "title": "Terugtrekken en een melaatse",
+     "ref": "Markus 1:35-45",
+     "body": "Jezus bidt in de eenzaamheid en reinigt daarna een melaatse."
+    },
+    {
+     "t": "order",
+     "id": "o1",
+     "stage": "Verhaallijn",
+     "q": "Zet de gebeurtenissen uit Markus 1 in de goede volgorde",
+     "items": [
+      "Jezus wordt gedoopt",
+      "Vissers worden geroepen",
+      "Genezing in de synagoge",
+      "Een melaatse wordt gereinigd"
+     ],
+     "exp": "Zo staat het in Markus 1: de doop (vers 9-11), de roeping van de vissers (16-20), de genezing in de synagoge (21-28) en de melaatse (40-45).",
+     "passage": {
+      "chapter": 1,
+      "from": 9,
+      "to": 45
+     }
+    },
+    {
+     "t": "read",
+     "stage": "Lezen",
+     "wise": "Lees rustig. Let op wat Jezus doet voordat Hij ook maar iets verteld heeft over wie Hij is.",
+     "passages": [
+      {
+       "chapter": 1,
+       "from": 9,
+       "to": 11
+      },
+      {
+       "chapter": 1,
+       "from": 40,
+       "to": 45
+      }
+     ]
+    },
+    {
+     "t": "mc",
+     "id": "q1_tf",
+     "stage": "Begrip",
+     "kind": "Waar of onwaar",
+     "q": "Jezus laat zich dopen door Johannes de Doper.",
+     "options": [
+      "Waar",
+      "Onwaar"
+     ],
+     "answer": 0,
+     "exp": "Markus 1:9 vertelt dat Jezus uit Nazaret komt en door Johannes in de Jordaan wordt gedoopt.",
+     "passage": {
+      "chapter": 1,
+      "from": 9,
+      "to": 11
+     }
+    },
+    {
+     "t": "mc",
+     "id": "q1_doop",
+     "stage": "Begrip",
+     "kind": "Meerkeuze",
+     "q": "Wat hoort Jezus bij zijn doop?",
+     "options": [
+      "Een stem uit de hemel die zegt dat Hij Gods geliefde Zoon is",
+      "Een stem die Hem naar Jeruzalem stuurt",
+      "Niets, het gebeurt in stilte"
+     ],
+     "answer": 0,
+     "exp": "Markus 1:11: een stem uit de hemel noemt Jezus zijn geliefde Zoon, in wie God behagen heeft.",
+     "passage": {
+      "chapter": 1,
+      "from": 11,
+      "to": 11
+     }
+    },
+    {
+     "t": "match",
+     "id": "q1_match",
+     "stage": "Begrip",
+     "pairs": [
+      [
+       "Johannes de Doper",
+       "bereidt de weg voor"
+      ],
+      [
+       "Simon en Andreas",
+       "laten hun netten achter"
+      ],
+      [
+       "De melaatse",
+       "wordt gereinigd"
+      ]
+     ],
+     "exp": "Johannes bereidt de weg voor (vers 2-8), Simon en Andreas laten hun netten achter (16-18) en de melaatse wordt gereinigd (40-45).",
+     "passage": {
+      "chapter": 1,
+      "from": 16,
+      "to": 18
+     }
+    },
+    {
+     "t": "mc",
+     "id": "q1_who",
+     "stage": "Begrip",
+     "kind": "Wie zei het tegen wie",
+     "q": "\"Indien Gij wilt, Gij kunt mij reinigen.\"",
+     "options": [
+      "De melaatse tegen Jezus",
+      "Jezus tegen de melaatse",
+      "Petrus tegen Jezus"
+     ],
+     "answer": 0,
+     "exp": "Markus 1:40: een melaatse knielt voor Jezus en zegt dit tegen Hem.",
+     "passage": {
+      "chapter": 1,
+      "from": 40,
+      "to": 40
+     }
+    },
+    {
+     "t": "mc",
+     "id": "q1_why",
+     "stage": "Begrip",
+     "kind": "Denkvraag",
+     "q": "Waarom raakt Jezus de melaatse aan?",
+     "options": [
+      "Hij ziet de man als mens, ook al gold hij als onrein",
+      "Aanraken hoort bij elke genezing",
+      "Hij wil de priester laten zien wat Hij kan"
+     ],
+     "answer": 0,
+     "exp": "Markus 1:41: Jezus is innerlijk bewogen en raakt hem aan. Een melaatse mocht normaal niet aangeraakt worden.",
+     "passage": {
+      "chapter": 1,
+      "from": 41,
+      "to": 41
+     }
+    },
+    {
+     "t": "info",
+     "stage": "Verdieping",
+     "title": "Begrip: melaats",
+     "body": "In die tijd werd een melaatse buiten het dorp gehouden en onrein verklaard. Daarom is het opvallend dat Jezus hem aanraakt."
+    },
+    {
+     "t": "info",
+     "stage": "Verdieping",
+     "title": "De lijn naar het geheel",
+     "body": "Macht en medelijden staan hier naast elkaar. Jezus geneest, en toch ziet Hij eerst de mens."
+    },
+    {
+     "t": "info",
+     "stage": "Verdieping",
+     "title": "Het Oude Testament in Markus",
+     "body": "Markus opent met een profetie. Hij verwijst naar de profeten Maleachi en Jesaja. Lees ze zelf, dan zie je waarom Johannes de Doper zo begint.",
+     "passages": [
+      {
+       "book": "Maleachi",
+       "chapter": 3,
+       "from": 1,
+       "to": 1
+      },
+      {
+       "book": "Jesaja",
+       "chapter": 40,
+       "from": 3,
+       "to": 3
+      }
+     ]
+    },
+    {
+     "t": "reflect",
+     "stage": "Verdieping",
+     "q": "Wie in jouw omgeving wordt aan de kant gezet, en wat kun jij daarmee doen?"
+    }
+   ],
+   "learned": [
+    "Markus schrijft kort en snel, volgens de overlevering naar Petrus.",
+    "Jezus begint in Galilea: doop, woestijn, vissers, genezingen.",
+    "Hij raakt de melaatse aan: macht en medelijden naast elkaar."
+   ]
+  },
+  "l2": {
+   "title": "Les 2 - Markus 2",
+   "chapter": 2,
+   "steps": [
+    {
+     "t": "info",
+     "stage": "Context",
+     "title": "Wat gebeurt er in hoofdstuk 2?",
+     "body": "Jezus is terug in Kapernaüm. Hier botst Hij voor het eerst openlijk met de schriftgeleerden en de farizeeën."
+    },
+    {
+     "t": "info",
+     "stage": "Context",
+     "title": "Waar gaat het conflict over?",
+     "body": "Over wie zonden mag vergeven, met wie Jezus eet en hoe je de sabbat houdt. Steeds gaat het om zijn gezag."
+    },
+    {
+     "t": "mc",
+     "id": "q2_ctx",
+     "stage": "Context",
+     "kind": "Meerkeuze",
+     "q": "Waar gaat hoofdstuk 2 vooral over?",
+     "options": [
+      "Over spanning met de leiders over het gezag van Jezus",
+      "Over de geboorte van Jezus",
+      "Over een grote storm op het meer"
+     ],
+     "answer": 0,
+     "exp": "In alle scènes van hoofdstuk 2 vragen mensen zich af met welk recht Jezus handelt.",
+     "passage": {
+      "chapter": 2,
+      "from": 1,
+      "to": 28
+     }
+    },
+    {
+     "t": "map",
+     "stage": "Verhaallijn",
+     "title": "Waar speelt hoofdstuk 2?",
+     "focus": [
+      "Kapernaum"
+     ],
+     "notes": {
+      "Kapernaum": "Jezus is thuis in Kapernaüm (2:1). Even verderop zit Levi in het tolhuis (2:14).",
+      "Meer van Galilea": "Jezus loopt langs het meer en leert de menigte (2:13)."
+     },
+     "also": [
+      "Meer van Galilea"
+     ]
+    },
+    {
+     "t": "story",
+     "stage": "Verhaallijn",
+     "n": 1,
+     "of": 4,
+     "title": "Een verlamde door het dak",
+     "ref": "Markus 2:1-12",
+     "body": "Vier mannen laten hun vriend door het dak zakken. Jezus vergeeft hem eerst zijn zonden en geneest hem dan."
+    },
+    {
+     "t": "place",
+     "stage": "Verhaallijn",
+     "title": "Kapernaüm",
+     "ref": "Markus 2:1",
+     "place": "Kapernaum",
+     "text": "Hier is Jezus thuis. In een huis als dit zakken vier mannen hun vriend door het dak."
+    },
+    {
+     "t": "story",
+     "stage": "Verhaallijn",
+     "n": 2,
+     "of": 4,
+     "title": "Levi wordt geroepen",
+     "ref": "Markus 2:13-17",
+     "body": "Jezus roept de tollenaar Levi en eet daarna met tollenaars en zondaars."
+    },
+    {
+     "t": "story",
+     "stage": "Verhaallijn",
+     "n": 3,
+     "of": 4,
+     "title": "Vragen over vasten",
+     "ref": "Markus 2:18-22",
+     "body": "Jezus zegt dat zijn leerlingen niet vasten zolang de bruidegom bij hen is."
+    },
+    {
+     "t": "story",
+     "stage": "Verhaallijn",
+     "n": 4,
+     "of": 4,
+     "title": "Aren plukken op sabbat",
+     "ref": "Markus 2:23-28",
+     "body": "De leerlingen plukken aren op sabbat. Jezus zegt dat de sabbat er is voor de mens."
+    },
+    {
+     "t": "order",
+     "id": "o2",
+     "stage": "Verhaallijn",
+     "q": "Zet de gebeurtenissen uit Markus 2 in de goede volgorde",
+     "items": [
+      "De verlamde door het dak",
+      "Levi wordt geroepen",
+      "De vraag over vasten",
+      "Aren plukken op sabbat"
+     ],
+     "exp": "Zo staat het in Markus 2: eerst de verlamde (1-12), dan Levi (13-17), de vraag over vasten (18-22) en tot slot de aren (23-28).",
+     "passage": {
+      "chapter": 2,
+      "from": 1,
+      "to": 28
+     }
+    },
+    {
+     "t": "read",
+     "stage": "Lezen",
+     "wise": "Let op wie er klagen, en wat Jezus daarop antwoordt.",
+     "passages": [
+      {
+       "chapter": 2,
+       "from": 3,
+       "to": 5
+      },
+      {
+       "chapter": 2,
+       "from": 14,
+       "to": 17
+      }
+     ]
+    },
+    {
+     "t": "mc",
+     "id": "q2_tf",
+     "stage": "Begrip",
+     "kind": "Waar of onwaar",
+     "q": "Jezus vergeeft de verlamde man zijn zonden voordat Hij hem geneest.",
+     "options": [
+      "Waar",
+      "Onwaar"
+     ],
+     "answer": 0,
+     "exp": "Markus 2:5 vertelt dat Jezus eerst zegt dat zijn zonden vergeven zijn. Pas daarna geneest Hij hem.",
+     "passage": {
+      "chapter": 2,
+      "from": 3,
+      "to": 5
+     }
+    },
+    {
+     "t": "mc",
+     "id": "q2_doc",
+     "stage": "Begrip",
+     "kind": "Meerkeuze",
+     "q": "Wat antwoordt Jezus als de farizeeën klagen dat Hij met tollenaars eet?",
+     "options": [
+      "Zieken hebben een dokter nodig, niet de gezonden",
+      "Tollenaars zijn betere mensen dan farizeeën",
+      "Hij zegt niets terug"
+     ],
+     "answer": 0,
+     "exp": "Markus 2:17: Jezus is gekomen voor zondaars, niet voor mensen die denken dat ze het niet nodig hebben.",
+     "passage": {
+      "chapter": 2,
+      "from": 17,
+      "to": 17
+     }
+    },
+    {
+     "t": "match",
+     "id": "q2_match",
+     "stage": "Begrip",
+     "pairs": [
+      [
+       "De vier vrienden",
+       "maken een gat in het dak"
+      ],
+      [
+       "Levi",
+       "is tollenaar en volgt Jezus"
+      ],
+      [
+       "De farizeeën",
+       "klagen over het eten met zondaars"
+      ]
+     ],
+     "exp": "De vrienden openen het dak (vers 4), Levi volgt Jezus (14) en de farizeeën klagen over het eten (16).",
+     "passage": {
+      "chapter": 2,
+      "from": 14,
+      "to": 17
+     }
+    },
+    {
+     "t": "mc",
+     "id": "q2_why",
+     "stage": "Begrip",
+     "kind": "Denkvraag",
+     "q": "Wat bedoelt Jezus met: de sabbat is er voor de mens?",
+     "options": [
+      "De sabbat is een gave om van te leven, geen last",
+      "Je hoeft de sabbat niet meer te houden",
+      "Alleen leerlingen mogen op sabbat werken"
+     ],
+     "answer": 0,
+     "exp": "Markus 2:27: de sabbat is gemaakt om de mens, en is geen doel op zich.",
+     "passage": {
+      "chapter": 2,
+      "from": 27,
+      "to": 28
+     }
+    },
+    {
+     "t": "info",
+     "stage": "Verdieping",
+     "title": "Begrip: tollenaar",
+     "body": "Tollenaars haalden belasting op voor de Romeinen en stonden bekend als oneerlijk. Dat Jezus bij hen aan tafel gaat, zegt veel over zijn missie."
+    },
+    {
+     "t": "info",
+     "stage": "Verdieping",
+     "title": "Zie ook in de andere evangeliën",
+     "body": "De verlamde man staat ook in Mattheüs 9:1-8 en Lukas 5:17-26. Levi, die in Mattheüs Mattheüs heet, staat in Mattheüs 9:9-13 en Lukas 5:27-32. Lees ze naast elkaar en let op wat verschilt."
+    },
+    {
+     "t": "reflect",
+     "stage": "Verdieping",
+     "q": "Met wie zou jij liever niet aan tafel zitten, en wat zou Jezus doen?"
+    }
+   ],
+   "learned": [
+    "In hoofdstuk 2 botst Jezus voor het eerst met de leiders over zijn gezag.",
+    "Hij vergeeft zonden, roept Levi en eet met zondaars.",
+    "De sabbat is er voor de mens, niet andersom."
+   ]
+  },
+  "l3": {
+   "title": "Les 3 - Markus 3",
+   "chapter": 3,
+   "steps": [
+    {
+     "t": "info",
+     "stage": "Context",
+     "title": "Hoe loopt de spanning op?",
+     "body": "Het conflict uit hoofdstuk 2 loopt op. Aan het begin van hoofdstuk 3 beramen de farizeeën al een plan tegen Jezus."
+    },
+    {
+     "t": "info",
+     "stage": "Context",
+     "title": "Wie staan er om Jezus heen?",
+     "body": "Grote menigten, een kleine groep die Hij uitkiest en zijn eigen familie. Wie bij Hem hoort, wordt in dit hoofdstuk een vraag."
+    },
+    {
+     "t": "mc",
+     "id": "q3_ctx",
+     "stage": "Context",
+     "kind": "Meerkeuze",
+     "q": "Wat verandert er in hoofdstuk 3?",
+     "options": [
+      "De tegenstand wordt gevaarlijk en Jezus kiest twaalf mensen",
+      "Jezus stopt met genezen",
+      "Jezus verlaat Galilea voorgoed"
+     ],
+     "answer": 0,
+     "exp": "Markus 3:6 laat zien dat ze Hem willen doden, en 3:13-19 vertelt hoe Hij twaalf mensen aanwijst.",
+     "passage": {
+      "chapter": 3,
+      "from": 6,
+      "to": 6
+     }
+    },
+    {
+     "t": "map",
+     "stage": "Verhaallijn",
+     "title": "Waar komen de mensen vandaan?",
+     "focus": [
+      "Galilea",
+      "Judea",
+      "Jeruzalem",
+      "Idumea",
+      "Jordaan",
+      "Tyrus",
+      "Sidon"
+     ],
+     "notes": {
+      "Galilea": "Een grote menigte uit Galilea volgt Jezus (3:7).",
+      "Judea": "Ook uit Judea komen mensen naar Hem toe (3:7-8).",
+      "Jeruzalem": "Mensen uit Jeruzalem komen (3:8). Later komen schriftgeleerden uit Jeruzalem (3:22).",
+      "Idumea": "Idumea ligt in het zuiden. Ook van daar komen mensen (3:8).",
+      "Jordaan": "Ook van over de Jordaan komen mensen (3:8).",
+      "Tyrus": "Ook rond Tyrus en Sidon horen mensen over Hem (3:8).",
+      "Sidon": "Ook rond Tyrus en Sidon horen mensen over Hem (3:8)."
+     },
+     "also": [
+      "Meer van Galilea"
+     ]
+    },
+    {
+     "t": "story",
+     "stage": "Verhaallijn",
+     "n": 1,
+     "of": 5,
+     "title": "De verschrompelde hand",
+     "ref": "Markus 3:1-6",
+     "body": "Jezus geneest op sabbat een man met een verschrompelde hand. De farizeeën beramen hoe ze Hem kunnen doden."
+    },
+    {
+     "t": "story",
+     "stage": "Verhaallijn",
+     "n": 2,
+     "of": 5,
+     "title": "Een grote menigte",
+     "ref": "Markus 3:7-12",
+     "body": "Mensen komen van heinde en verre naar Jezus toe aan het meer."
+    },
+    {
+     "t": "place",
+     "stage": "Verhaallijn",
+     "title": "Het meer van Galilea",
+     "ref": "Markus 3:7-9",
+     "place": "Meer van Galilea",
+     "text": "Zoveel mensen dringen op Jezus aan, dat Hij een bootje vraagt om niet verdrukt te worden."
+    },
+    {
+     "t": "story",
+     "stage": "Verhaallijn",
+     "n": 3,
+     "of": 5,
+     "title": "De twaalf",
+     "ref": "Markus 3:13-19",
+     "body": "Op de berg wijst Jezus twaalf mensen aan om bij Hem te zijn en te preken."
+    },
+    {
+     "t": "story",
+     "stage": "Verhaallijn",
+     "n": 4,
+     "of": 5,
+     "title": "Beëlzebul",
+     "ref": "Markus 3:20-30",
+     "body": "Schriftgeleerden zeggen dat Jezus duivels uitdrijft met hulp van de duivel. Jezus noemt dat onlogisch."
+    },
+    {
+     "t": "place",
+     "stage": "Verhaallijn",
+     "title": "Jeruzalem",
+     "ref": "Markus 3:22",
+     "place": "Jeruzalem",
+     "text": "De schriftgeleerden die Jezus beschuldigen, komen helemaal uit Jeruzalem."
+    },
+    {
+     "t": "story",
+     "stage": "Verhaallijn",
+     "n": 5,
+     "of": 5,
+     "title": "Zijn ware familie",
+     "ref": "Markus 3:31-35",
+     "body": "Zijn familie wacht buiten. Jezus wijst op wie om Hem heen zit."
+    },
+    {
+     "t": "order",
+     "id": "o3",
+     "stage": "Verhaallijn",
+     "q": "Zet de gebeurtenissen uit Markus 3 in de goede volgorde",
+     "items": [
+      "De verschrompelde hand",
+      "De menigte aan het meer",
+      "De twaalf worden aangewezen",
+      "Zijn ware familie"
+     ],
+     "exp": "Zo staat het in Markus 3: de hand (1-6), de menigte (7-12), de twaalf (13-19) en tot slot de familie (31-35).",
+     "passage": {
+      "chapter": 3,
+      "from": 1,
+      "to": 35
+     }
+    },
+    {
+     "t": "read",
+     "stage": "Lezen",
+     "wise": "Let op wie bij Jezus hoort en wie tegenover Hem staat.",
+     "passages": [
+      {
+       "chapter": 3,
+       "from": 13,
+       "to": 19
+      },
+      {
+       "chapter": 3,
+       "from": 31,
+       "to": 35
+      }
+     ]
+    },
+    {
+     "t": "mc",
+     "id": "q3_tf",
+     "stage": "Begrip",
+     "kind": "Waar of onwaar",
+     "q": "Jezus wijst twaalf mensen aan om bij Hem te zijn.",
+     "options": [
+      "Waar",
+      "Onwaar"
+     ],
+     "answer": 0,
+     "exp": "Markus 3:14: Hij stelt er twaalf, opdat zij met Hem zouden zijn en Hij hen kan uitzenden om te prediken.",
+     "passage": {
+      "chapter": 3,
+      "from": 14,
+      "to": 15
+     }
+    },
+    {
+     "t": "mc",
+     "id": "q3_reactie",
+     "stage": "Begrip",
+     "kind": "Meerkeuze",
+     "q": "Hoe reageren de farizeeën op de genezing van de hand?",
+     "options": [
+      "Ze beramen hoe ze Hem kunnen doden",
+      "Ze danken God en volgen Hem",
+      "Ze vragen Hem om nog meer te genezen"
+     ],
+     "answer": 0,
+     "exp": "Markus 3:6: de farizeeën beramen met de Herodianen hoe ze Jezus kunnen doden.",
+     "passage": {
+      "chapter": 3,
+      "from": 6,
+      "to": 6
+     }
+    },
+    {
+     "t": "match",
+     "id": "q3_match",
+     "stage": "Begrip",
+     "pairs": [
+      [
+       "De verschrompelde hand",
+       "wordt genezen op sabbat"
+      ],
+      [
+       "De twaalf",
+       "worden aangewezen op de berg"
+      ],
+      [
+       "De schriftgeleerden",
+       "zeggen dat Jezus door de duivel werkt"
+      ]
+     ],
+     "exp": "De hand wordt genezen (1-5), de twaalf worden aangewezen (13-19) en de schriftgeleerden beschuldigen Jezus (22).",
+     "passage": {
+      "chapter": 3,
+      "from": 22,
+      "to": 22
+     }
+    },
+    {
+     "t": "mc",
+     "id": "q3_who",
+     "stage": "Begrip",
+     "kind": "Wie zei het tegen wie",
+     "q": "\"Wie de wil van God doet, is mijn broer en zus.\"",
+     "options": [
+      "Jezus tegen de mensen om Hem heen",
+      "Zijn moeder tegen Jezus",
+      "Een schriftgeleerde tegen Jezus"
+     ],
+     "answer": 0,
+     "exp": "Markus 3:34-35: Jezus kijkt naar de mensen rond Hem heen en zegt dit over zijn familie.",
+     "passage": {
+      "chapter": 3,
+      "from": 34,
+      "to": 35
+     }
+    },
+    {
+     "t": "mc",
+     "id": "q3_why",
+     "stage": "Begrip",
+     "kind": "Denkvraag",
+     "q": "Waarom zegt Jezus dat een rijk dat tegen zichzelf strijdt niet standhoudt?",
+     "options": [
+      "Satan die Satan bestrijdt is onlogisch, dus de beschuldiging klopt niet",
+      "Hij wil laten zien dat Rome zwak is",
+      "Hij geeft toe dat Hij hulp van de duivel krijgt"
+     ],
+     "answer": 0,
+     "exp": "Markus 3:23-26: als Satan zichzelf zou bestrijden, zou zijn rijk al verdeeld en ten einde zijn.",
+     "passage": {
+      "chapter": 3,
+      "from": 23,
+      "to": 26
+     }
+    },
+    {
+     "t": "info",
+     "stage": "Verdieping",
+     "title": "Begrip: apostel",
+     "body": "Een apostel is iemand die gestuurd wordt. De twaalf zijn eerst bij Jezus en worden daarna uitgestuurd."
+    },
+    {
+     "t": "info",
+     "stage": "Verdieping",
+     "title": "Zie ook in de andere evangeliën",
+     "body": "De aanwijzing van de twaalf staat ook in Mattheüs 10:1-4 en Lukas 6:12-16. Lees ze naast elkaar en let op de namen."
+    },
+    {
+     "t": "reflect",
+     "stage": "Verdieping",
+     "q": "Wie hoort er volgens jou bij Jezus, en wie zou je daar nog bij willen halen?"
+    }
+   ],
+   "learned": [
+    "De tegenstand wordt gevaarlijk: de farizeeën beramen een plan.",
+    "Jezus wijst twaalf mensen aan om bij Hem te zijn.",
+    "Zijn ware familie zijn mensen die Gods wil doen."
+   ]
+  }
+ },
+ "nodes": [
+  {
+   "id": "l1",
+   "kind": "lesson",
+   "lesson": "l1",
+   "title": "Les 1 - Markus 1",
+   "sub": "Jezus begint in Galilea. Ongeveer 5 minuten.",
+   "xp": 10
+  },
+  {
+   "id": "p1",
+   "kind": "practice",
+   "title": "Oefenronde",
+   "sub": "3 vragen over Markus 1.",
+   "xp": 5,
+   "questions": [
+    "q1_tf",
+    "q1_who",
+    "q1_doop"
+   ]
+  },
+  {
+   "id": "l2",
+   "kind": "lesson",
+   "lesson": "l2",
+   "title": "Les 2 - Markus 2",
+   "sub": "Conflict met de leiders. Ongeveer 5 minuten.",
+   "xp": 10
+  },
+  {
+   "id": "p2",
+   "kind": "practice",
+   "title": "Oefenronde",
+   "sub": "3 vragen over Markus 2.",
+   "xp": 5,
+   "questions": [
+    "q2_tf",
+    "q2_doc",
+    "q2_why"
+   ]
+  },
+  {
+   "id": "l3",
+   "kind": "lesson",
+   "lesson": "l3",
+   "title": "Les 3 - Markus 3",
+   "sub": "De twaalf en de ware familie. Ongeveer 5 minuten.",
+   "xp": 10
+  },
+  {
+   "id": "c1",
+   "kind": "chest",
+   "title": "Kist",
+   "sub": "Je bonus na drie lessen.",
+   "xp": 20
+  },
+  {
+   "id": "t1",
+   "kind": "test",
+   "title": "Tussentoets deel 1",
+   "sub": "5 vragen - 4 goed om door te gaan",
+   "xp": 30,
+   "pass": 4,
+   "questions": [
+    "q1_ctx",
+    "q2_tf",
+    "q1_doop",
+    "q3_who",
+    "q3_why"
+   ]
+  }
+ ]
+}

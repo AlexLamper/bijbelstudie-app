@@ -83,6 +83,8 @@ dependencies:
   # transitive dependency; made direct because `lib/` now imports it.
   crypto: ^3.0.7
   home_widget: ^0.10.0
+  flutter_map: ^8.2.2
+  latlong2: ^0.9.1
 
 dev_dependencies:
   flutter_test:
@@ -100,6 +102,7 @@ flutter:
   assets:
     - assets/images/
     - assets/images/daytext/
+    - assets/leerpad/
     # Background music (Pro): six public-domain / CC0 loops, ~9 MB. Sources
     # and licences in lib/features/music/data/music_tracks.dart.
     - assets/music/
