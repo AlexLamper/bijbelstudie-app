@@ -7,6 +7,7 @@ import 'package:home_widget/home_widget.dart';
 import '../../dashboard/data/daily_verse_store.dart';
 import '../../../core/router/app_router.dart';
 import '../../bible/present/bible_providers.dart';
+import '../../bible/present/read_screen.dart' show pendingVerseAnchorProvider;
 import '../../settings/data/reading_settings.dart';
 import '../../study/present/study_pane_controller.dart';
 
@@ -83,7 +84,7 @@ final verseWidgetAutoSyncProvider = Provider<void>((ref) {
 });
 
 /// A tap on the widget while the app is running opens today's chapter in the
-/// reader, like the verse card's own link on Start. (A cold start from the
+/// reader, scrolled to the verse and briefly highlighted, like the verse card's own link on Start. (A cold start from the
 /// widget opens the app on Start, where the same verse card is.)
 final verseWidgetClicksProvider = Provider<void>((ref) {
   if (kIsWeb) return;
@@ -92,11 +93,17 @@ final verseWidgetClicksProvider = Provider<void>((ref) {
     final book = uri.queryParameters['book'];
     final chapter = int.tryParse(uri.queryParameters['chapter'] ?? '');
     if (book == null || chapter == null) return;
+    final verse = int.tryParse(uri.queryParameters['verse'] ?? '');
     final router = ref.read(routerProvider);
     final location = router.routeInformationProvider.value.uri.path;
     // Signed out or still onboarding: leave the user where they are.
     const outside = ['/', '/onboarding', '/login', '/register', '/setup', '/tour'];
     if (outside.contains(location)) return;
+    // The reader scrolls to this verse and pulses it for a moment once the
+    // chapter has rendered (same anchor search results and cross-references use).
+    if (verse != null && verse > 0) {
+      ref.read(pendingVerseAnchorProvider.notifier).set(verse);
+    }
     ref.read(readerLocationProvider.notifier).openChapter(
       versionId: ref.read(readingSettingsProvider).lastVersionId,
       book: book,
