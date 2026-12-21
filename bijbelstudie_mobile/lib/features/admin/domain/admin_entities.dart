@@ -136,25 +136,77 @@ class AdminBillingStats {
 }
 
 /// The `revenue` block. Euro amounts, already divided by 100 server-side.
+///
+/// [mrrEur]/[arrEur] are Stripe (web) alone. [totalMrrEur]/[totalArrEur] are
+/// Stripe + App Store/Play (RevenueCat) combined, exactly like the website's
+/// /beheer page; [store] is the RevenueCat half on its own.
 class AdminRevenueStats {
   const AdminRevenueStats({
     this.mrrEur,
     this.arrEur,
+    this.totalMrrEur,
+    this.totalArrEur,
     this.priceEur,
     this.annualPriceEur,
+    this.store = const AdminStoreRevenue(),
   });
 
   final double? mrrEur;
   final double? arrEur;
+  final double? totalMrrEur;
+  final double? totalArrEur;
   final double? priceEur;
   final double? annualPriceEur;
+  final AdminStoreRevenue store;
+
+  /// The headline MRR: all channels once RevenueCat is wired up, otherwise
+  /// Stripe alone (the server already falls back the same way).
+  double? get headlineMrrEur => totalMrrEur ?? (store.configured ? null : mrrEur);
+  double? get headlineArrEur => totalArrEur ?? (store.configured ? null : arrEur);
 
   factory AdminRevenueStats.fromJson(Map<String, dynamic> json) {
+    final storeJson = json['store'];
     return AdminRevenueStats(
       mrrEur: _double(json['mrrEur']),
       arrEur: _double(json['arrEur']),
+      totalMrrEur: _double(json['totalMrrEur']),
+      totalArrEur: _double(json['totalArrEur']),
       priceEur: _double(json['priceEur']),
       annualPriceEur: _double(json['annualPriceEur']),
+      store: storeJson is Map<String, dynamic>
+          ? AdminStoreRevenue.fromJson(storeJson)
+          : const AdminStoreRevenue(),
+    );
+  }
+}
+
+/// `revenue.store`: App Store + Play figures straight from RevenueCat. Gross,
+/// before Apple's and Google's commission. `configured` false means no keys.
+class AdminStoreRevenue {
+  const AdminStoreRevenue({
+    this.configured = false,
+    this.mrrEur,
+    this.revenueEur,
+    this.revenuePeriod,
+    this.activeSubscriptions,
+    this.activeTrials,
+  });
+
+  final bool configured;
+  final double? mrrEur;
+  final double? revenueEur;
+  final String? revenuePeriod;
+  final int? activeSubscriptions;
+  final int? activeTrials;
+
+  factory AdminStoreRevenue.fromJson(Map<String, dynamic> json) {
+    return AdminStoreRevenue(
+      configured: json['configured'] as bool? ?? false,
+      mrrEur: _double(json['mrrEur']),
+      revenueEur: _double(json['revenueEur']),
+      revenuePeriod: json['revenuePeriod'] as String?,
+      activeSubscriptions: _int(json['activeSubscriptions']),
+      activeTrials: _int(json['activeTrials']),
     );
   }
 }

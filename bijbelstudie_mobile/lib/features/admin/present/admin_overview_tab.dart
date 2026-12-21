@@ -109,9 +109,11 @@ class _Overview extends ConsumerWidget {
           children: [
             Expanded(
               child: AdminMetricTile(
-                label: 'MRR (geschat)',
-                value: adminEuro(revenue.mrrEur),
-                delta: '${adminEuro(revenue.arrEur)} ARR',
+                label: revenue.store.configured
+                    ? 'MRR (alle kanalen)'
+                    : 'MRR (geschat)',
+                value: adminEuro(revenue.headlineMrrEur),
+                delta: '${adminEuro(revenue.headlineArrEur)} ARR',
                 icon: Icons.euro_outlined,
                 tint: AppTheme.positive,
               ),
@@ -296,9 +298,11 @@ class _Overview extends ConsumerWidget {
         ],
 
         const SizedBox(height: 20),
-        const SectionHeader(
+        SectionHeader(
           title: 'Omzet',
-          description: 'Afgeleid van de actieve abonnementen',
+          description: revenue.store.configured
+              ? 'Stripe en RevenueCat samen, bruto vóór commissie van Apple en Google'
+              : 'Afgeleid van de actieve abonnementen',
           icon: Icons.payments_outlined,
         ),
         const SizedBox(height: 12),
@@ -307,8 +311,28 @@ class _Overview extends ConsumerWidget {
           padding: const EdgeInsets.fromLTRB(16, 4, 16, 4),
           child: Column(
             children: [
-              AdminStatRow(label: 'MRR', value: adminEuro(revenue.mrrEur)),
-              AdminStatRow(label: 'ARR', value: adminEuro(revenue.arrEur)),
+              AdminStatRow(
+                label: revenue.store.configured ? 'MRR (totaal)' : 'MRR',
+                value: adminEuro(revenue.headlineMrrEur),
+              ),
+              AdminStatRow(
+                label: revenue.store.configured ? 'ARR (totaal)' : 'ARR',
+                value: adminEuro(revenue.headlineArrEur),
+              ),
+              if (revenue.store.configured) ...[
+                AdminStatRow(
+                  label: 'MRR via Stripe (web)',
+                  value: adminEuro(revenue.mrrEur),
+                ),
+                AdminStatRow(
+                  label: 'MRR via de apps (RevenueCat)',
+                  value: adminEuro(revenue.store.mrrEur),
+                ),
+                AdminStatRow(
+                  label: 'Omzet apps (${revenue.store.revenuePeriod ?? 'recent'})',
+                  value: adminEuro(revenue.store.revenueEur),
+                ),
+              ],
               AdminStatRow(
                 label: 'Maandprijs',
                 value: adminEuro(revenue.priceEur),
