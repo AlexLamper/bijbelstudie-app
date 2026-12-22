@@ -202,34 +202,32 @@ class _BibleProgressScreenState extends ConsumerState<BibleProgressScreen> {
     }
 
     return Scaffold(
-      backgroundColor: AppTheme.surface,
-      body: SafeArea(
-        bottom: false,
-        child: Column(
-          children: [
-            const _Header(),
-            Expanded(
-              child: progress.when(
-                loading: () => const BibleProgressSkeleton(),
-                error: (_, __) => Center(
-                  child: SingleChildScrollView(
-                    child: AppEmptyState(
-                      icon: Icons.wifi_off_outlined,
-                      title: 'Leesvoortgang niet geladen',
-                      description: 'Controleer je verbinding en probeer het opnieuw.',
-                      action: SiteButton(
-                        label: 'Opnieuw proberen',
-                        expand: false,
-                        onPressed: () => ref.invalidate(dashboardProvider),
-                      ),
-                    ),
-                  ),
-                ),
-                data: _content,
+      backgroundColor: Theme.of(context).scaffoldBackgroundColor,
+      appBar: AppBar(
+        leading: IconButton(
+          tooltip: 'Terug',
+          onPressed: () => context.canPop() ? context.pop() : context.go('/dashboard'),
+          icon: const Icon(Icons.arrow_back),
+        ),
+        title: const Text('Je boekenkast'),
+      ),
+      body: progress.when(
+        loading: () => const BibleProgressSkeleton(),
+        error: (_, __) => Center(
+          child: SingleChildScrollView(
+            child: AppEmptyState(
+              icon: Icons.wifi_off_outlined,
+              title: 'Leesvoortgang niet geladen',
+              description: 'Controleer je verbinding en probeer het opnieuw.',
+              action: SiteButton(
+                label: 'Opnieuw proberen',
+                expand: false,
+                onPressed: () => ref.invalidate(dashboardProvider),
               ),
             ),
-          ],
+          ),
         ),
+        data: _content,
       ),
     );
   }
@@ -246,14 +244,14 @@ class _BibleProgressScreenState extends ConsumerState<BibleProgressScreen> {
     return LayoutBuilder(
       builder: (context, constraints) {
         // One column of at most 560, centred on a tablet.
-        final side = math.max(24.0, (constraints.maxWidth - 560) / 2);
+        final side = math.max(16.0, (constraints.maxWidth - 560) / 2);
 
         return RefreshIndicator(
           color: AppTheme.teal,
           onRefresh: _refresh,
           child: ListView(
             physics: const AlwaysScrollableScrollPhysics(),
-            padding: EdgeInsets.fromLTRB(side, 8, side, 40),
+            padding: EdgeInsets.fromLTRB(side, 14, side, 40),
             children: [
               ProgressSummary(
                 progress: p,
@@ -263,7 +261,7 @@ class _BibleProgressScreenState extends ConsumerState<BibleProgressScreen> {
                     : 'Lees ${next.reference}',
                 onRead: () => _openChapter(target),
               ),
-              const SizedBox(height: 32),
+              const SizedBox(height: 16),
               TestamentSwitch(
                 newTestament: newTestament,
                 onChanged: (value) {
@@ -273,48 +271,17 @@ class _BibleProgressScreenState extends ConsumerState<BibleProgressScreen> {
               ),
               for (final group in BibleBookGroup.forTestament(newTestament: newTestament)) ...[
                 BookGroupHeading(group.label),
-                for (final name in group.books)
-                  BookRow(book: byName[name]!, onTap: () => _showBook(byName[name]!, next)),
+                RuleGrid(
+                  children: [
+                    for (final name in group.books)
+                      BookRow(book: byName[name]!, onTap: () => _showBook(byName[name]!, next)),
+                  ],
+                ),
               ],
             ],
           ),
         );
       },
-    );
-  }
-}
-
-/// Back arrow and title, nothing else.
-class _Header extends StatelessWidget {
-  const _Header();
-
-  @override
-  Widget build(BuildContext context) {
-    AppTheme.dependOn(context);
-    return Padding(
-      padding: const EdgeInsets.fromLTRB(10, 8, 24, 8),
-      child: Row(
-        children: [
-          IconButton(
-            tooltip: 'Terug',
-            onPressed: () => context.canPop() ? context.pop() : context.go('/dashboard'),
-            icon: Icon(Icons.arrow_back, size: 22, color: AppTheme.ink),
-            constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
-          ),
-          const SizedBox(width: 4),
-          Expanded(
-            child: Semantics(
-              header: true,
-              child: Text(
-                'Je boekenkast',
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style: AppTheme.displayTitle.copyWith(fontSize: 18),
-              ),
-            ),
-          ),
-        ],
-      ),
     );
   }
 }
@@ -328,17 +295,13 @@ class BibleProgressSkeleton extends StatelessWidget {
     return Semantics(
       label: 'Leesvoortgang laden',
       child: ListView(
-        padding: const EdgeInsets.fromLTRB(24, 8, 24, 40),
-        children: [
-          const Align(alignment: Alignment.centerLeft, child: Skeleton(width: 120, height: 48)),
-          const SizedBox(height: 16),
-          const Skeleton(height: 6),
-          const SizedBox(height: 24),
-          const Skeleton(height: 48, radius: 12),
-          const SizedBox(height: 32),
-          const Skeleton(height: 44, radius: 12),
-          const SizedBox(height: 24),
-          for (var i = 0; i < 6; i++) ...const [Skeleton(height: 20), SizedBox(height: 28)],
+        padding: const EdgeInsets.fromLTRB(16, 14, 16, 40),
+        children: const [
+          Skeleton(height: 190, radius: AppTheme.radiusLg),
+          SizedBox(height: 16),
+          Skeleton(height: 48, radius: AppTheme.radiusMd),
+          SizedBox(height: 28),
+          Skeleton(height: 250, radius: AppTheme.radiusLg),
         ],
       ),
     );

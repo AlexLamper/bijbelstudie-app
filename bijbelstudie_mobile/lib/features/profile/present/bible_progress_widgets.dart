@@ -10,7 +10,7 @@ import '../domain/bible_progress.dart';
 import '../domain/bookcase.dart';
 
 /// The building blocks of the "Je boekenkast" page. Kept bare on purpose: one
-/// accent colour, white space instead of cards and borders.
+/// accent colour, and the same white cards as Start and Profiel.
 
 const _tabular = [FontFeature.tabularFigures()];
 
@@ -36,7 +36,8 @@ class ProgressSummary extends StatelessWidget {
     AppTheme.dependOn(context);
     final p = progress;
     final books = '${p.booksCompleted} ${p.booksCompleted == 1 ? 'boek' : 'boeken'} uit';
-    return Column(
+    return AppCard(
+      child: Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         Semantics(
@@ -70,9 +71,10 @@ class ProgressSummary extends StatelessWidget {
             ),
           ),
         ],
-        const SizedBox(height: 24),
+        const SizedBox(height: 20),
         LearnButton(label: actionLabel, raised: true, onPressed: onRead),
       ],
+      ),
     );
   }
 }
@@ -90,7 +92,7 @@ class TestamentSwitch extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.all(4),
       decoration: BoxDecoration(
-        color: AppTheme.paperSunken,
+        color: AppTheme.isDark ? AppTheme.paperSunken : AppTheme.paperSunkenStrong,
         borderRadius: BorderRadius.circular(12),
       ),
       child: IntrinsicHeight(
@@ -138,7 +140,7 @@ class TestamentSwitch extends StatelessWidget {
   }
 }
 
-/// The name of a group of the canon above its books.
+/// The name of a group of the canon above its card.
 class BookGroupHeading extends StatelessWidget {
   const BookGroupHeading(this.label, {super.key});
 
@@ -148,7 +150,7 @@ class BookGroupHeading extends StatelessWidget {
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     return Padding(
-      padding: const EdgeInsets.only(top: 28, bottom: 6),
+      padding: const EdgeInsets.fromLTRB(4, 24, 4, 8),
       child: Semantics(
         header: true,
         child: Text(label, style: AppTheme.caption.copyWith(fontSize: 13, fontWeight: FontWeight.w600)),
@@ -174,13 +176,15 @@ class BookRow extends StatelessWidget {
       label: '${book.name}, ${book.completed ? 'uit, ' : ''}'
           '${book.readCount} van ${book.chapters} hoofdstukken gelezen',
       onTap: onTap,
-      child: InkWell(
+      // Its own material, so the ripple shows on top of the card.
+      child: Material(
+        type: MaterialType.transparency,
+        child: InkWell(
         onTap: AppHaptics.tap(onTap),
-        borderRadius: BorderRadius.circular(8),
         child: ConstrainedBox(
           constraints: const BoxConstraints(minHeight: 48),
           child: Padding(
-            padding: const EdgeInsets.symmetric(vertical: 8),
+            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
             child: Row(
               children: [
                 Expanded(
@@ -204,6 +208,7 @@ class BookRow extends StatelessWidget {
             ),
           ),
         ),
+      ),
       ),
     );
   }

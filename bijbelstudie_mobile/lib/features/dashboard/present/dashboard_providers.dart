@@ -171,7 +171,7 @@ final dashboardProvider =
 /// three buttons and may not wrap.
 String greetingFor(String fullName, {String email = ''}) {
   final firstName = displayFirstName(fullName, email);
-  return firstName == null ? 'Hoi' : 'Hoi, $firstName';
+  return firstName == null ? 'Hallo!' : 'Hallo, $firstName!';
 }
 
 const _weekdays = [
