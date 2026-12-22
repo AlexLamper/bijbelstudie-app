@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- The logo mark's own ground, from public/images/logo.svg. -->
-    <color name="ic_launcher_background">#262626</color>
+    <color name="ic_launcher_background">#0D9488</color>
     <!-- Matches the paper background on www.bijbelstudie.io -->
     <color name="paper">#F3F4F6</color>
 </resources>

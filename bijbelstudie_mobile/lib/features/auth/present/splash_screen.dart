@@ -232,7 +232,7 @@ class _SplashScreenState extends ConsumerState<SplashScreen> {
   }
 }
 
-/// `<span class="font-display text-xl font-semibold tracking-[-0.02em]
+/// `<span class="font-display text-xl font-bold tracking-[-0.02em]
 ///   text-ink">Bijbel<span style="color: var(--logo-green)">Studie</span></span>`
 class BijbelStudieWordmark extends StatelessWidget {
   const BijbelStudieWordmark({super.key, this.fontSize = 20});
@@ -255,7 +255,7 @@ class BijbelStudieWordmark extends StatelessWidget {
         style: TextStyle(
           fontFamily: AppTheme.displayFontName,
           fontSize: fontSize,
-          fontWeight: FontWeight.w600,
+          fontWeight: FontWeight.w700,
           letterSpacing: fontSize * -0.02,
           color: ink,
         ),

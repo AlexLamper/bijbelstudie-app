@@ -178,10 +178,12 @@ flutter_launcher_icons:
   android: true
   ios: true
   image_path: "assets/images/app_icon.png"
-  # The mark's own ground, from public/images/logo.svg on www.bijbelstudie.io.
-  # A white background here would hide the white cross entirely.
-  adaptive_icon_background: "#262626"
-  adaptive_icon_foreground: "assets/images/app_icon.png"
+  # "Het pad" (assets/launcher/het-pad.svg). Android shows a moving 72 of
+  # 108 dp, so its foreground is the same picture with the ground drawn on past
+  # the edges, without an inset.
+  adaptive_icon_background: "#0D9488"
+  adaptive_icon_foreground: "assets/launcher/android_foreground.png"
+  adaptive_icon_foreground_inset: 0
   min_sdk_android: 21
   web:
     generate: true
