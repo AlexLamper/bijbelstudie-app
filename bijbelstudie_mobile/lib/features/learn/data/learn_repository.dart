@@ -80,6 +80,7 @@ class LearnRepository {
     return (data['studies'] as List? ?? const [])
         .whereType<Map>()
         .map((m) => LearnStudyCard.fromJson(Map<String, dynamic>.from(m)))
+        .where((s) => isBookStudy(s.id))
         .toList();
   }
 

@@ -9,7 +9,11 @@ import '../../../core/ui/server_image.dart';
 /// (Start), so the two are the same thing in both places. The edge is painted
 /// [edge] below the box; whoever places it leaves that room.
 class StudyBannerSurface extends StatelessWidget {
-  const StudyBannerSurface({super.key, required this.image, required this.child});
+  const StudyBannerSurface({
+    super.key,
+    required this.image,
+    required this.child,
+  });
 
   /// The study's photo; empty for plain teal.
   final String image;

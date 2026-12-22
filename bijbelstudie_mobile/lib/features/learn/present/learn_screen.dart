@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
 import '../../../core/ui/lucide_icon.dart';
+import '../../../core/ui/pressable.dart';
 import '../../../core/ui/server_image.dart';
 import '../../dashboard/present/dashboard_providers.dart';
 import '../data/learn_models.dart';
@@ -13,6 +14,7 @@ import 'choose_study_view.dart';
 import 'energy_screen.dart';
 import 'learn_sheets.dart';
 import 'learn_ui.dart';
+import 'lesson_guide.dart';
 import 'path_art/path_art_view.dart';
 import 'path_view.dart';
 import 'study_banner_surface.dart';
@@ -153,7 +155,6 @@ class _LearnScreenState extends ConsumerState<LearnScreen> {
       });
     }
 
-    final index = state.lessonsDone;
     return Column(
       children: [
         _head(state, study),
@@ -163,12 +164,15 @@ class _LearnScreenState extends ConsumerState<LearnScreen> {
             eyebrow: state.topEyebrow,
             title: state.topTitle,
             image: study.image,
-            done: index,
-            total: study.lessonCount,
-            onExplain: () => _open(
-              state.topDay == null
-                  ? '/studies/${study.id}'
-                  : '/studie/${study.id}/${state.topDay}?uitleg=1',
+            onGuide: () => showLessonGuide(
+              context,
+              state: state,
+              onStart: () {
+                final node = state.nodes
+                    .where((n) => n.id == state.currentId)
+                    .firstOrNull;
+                if (node != null) _start(state, node);
+              },
             ),
           ),
         ),
@@ -256,6 +260,12 @@ class _LearnScreenState extends ConsumerState<LearnScreen> {
                 ),
               ),
               const SizedBox(width: 8),
+              _GoalChip(
+                xpToday: state.xpToday,
+                xpGoal: state.xpGoal,
+                onTap: () => showHowSheet(context),
+              ),
+              const SizedBox(width: 6),
               _Chip(
                 label: 'Leesreeks: ${state.streak}',
                 onTap: () => showReeksSheet(context, ref),
@@ -283,12 +293,6 @@ class _LearnScreenState extends ConsumerState<LearnScreen> {
                 text: state.energy.unlimited ? '∞' : '${state.energy.left}',
               ),
             ],
-          ),
-          const SizedBox(height: 10),
-          _GoalBar(
-            xpToday: state.xpToday,
-            xpGoal: state.xpGoal,
-            onTap: () => showHowSheet(context),
           ),
         ],
       ),
@@ -365,9 +369,9 @@ class _LearnScreenState extends ConsumerState<LearnScreen> {
   }
 }
 
-/// Daily XP goal as a labelled horizontal bar; turns green once reached.
-class _GoalBar extends StatelessWidget {
-  const _GoalBar({
+/// The daily XP goal as a chip: a ring that fills, a green tick once reached.
+class _GoalChip extends StatelessWidget {
+  const _GoalChip({
     required this.xpToday,
     required this.xpGoal,
     required this.onTap,
@@ -381,49 +385,29 @@ class _GoalBar extends StatelessWidget {
   Widget build(BuildContext context) {
     final done = xpGoal > 0 && xpToday >= xpGoal;
     final fraction = xpGoal <= 0 ? 0.0 : (xpToday / xpGoal).clamp(0.0, 1.0);
-    final color = done ? AppTheme.success : AppTheme.teal;
-    return Semantics(
-      button: true,
-      label: 'Dagelijks doel: $xpToday van $xpGoal XP',
-      excludeSemantics: true,
-      child: InkWell(
-        borderRadius: BorderRadius.circular(8),
-        onTap: onTap,
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Row(
-              children: [
-                Expanded(
-                  child: Text('Dagelijks doel', style: AppTheme.bodyStrong),
-                ),
-                Text(
-                  done ? 'Gehaald! $xpToday XP' : '$xpToday van $xpGoal XP',
-                  style: AppTheme.caption.copyWith(
-                    color: done ? AppTheme.success : AppTheme.inkMuted,
-                    fontWeight: FontWeight.w700,
-                  ),
-                ),
-              ],
-            ),
-            const SizedBox(height: 6),
-            ClipRRect(
-              borderRadius: BorderRadius.circular(4),
-              child: TweenAnimationBuilder<double>(
-                tween: Tween<double>(begin: 0, end: fraction),
-                duration: const Duration(milliseconds: 400),
-                curve: Curves.easeOut,
-                builder: (context, value, _) => LinearProgressIndicator(
+    return _Chip(
+      label: done
+          ? 'Dagelijks doel gehaald: $xpToday XP'
+          : 'Dagelijks doel: $xpToday van $xpGoal XP',
+      onTap: onTap,
+      icon: done
+          ? Icon(Icons.check_circle_rounded, size: 17, color: AppTheme.success)
+          : TweenAnimationBuilder<double>(
+              tween: Tween<double>(begin: 0, end: fraction),
+              duration: const Duration(milliseconds: 400),
+              curve: Curves.easeOut,
+              builder: (context, value, _) => SizedBox.square(
+                dimension: 14,
+                child: CircularProgressIndicator(
                   value: value,
-                  minHeight: 8,
-                  backgroundColor: AppTheme.rule,
-                  color: color,
+                  strokeWidth: 3.2,
+                  strokeCap: StrokeCap.round,
+                  backgroundColor: AppTheme.ruleStrong,
+                  color: AppTheme.teal,
                 ),
               ),
             ),
-          ],
-        ),
-      ),
+      text: '$xpToday/$xpGoal',
     );
   }
 }
@@ -478,85 +462,76 @@ class _Chip extends StatelessWidget {
   }
 }
 
-/// The banner above the path: which lesson, over the study's own photo.
+/// The low banner above the path: which lesson, over the study's own photo,
+/// with a book on the right that opens the guide to it.
 class _TopCard extends StatelessWidget {
   const _TopCard({
     required this.eyebrow,
     required this.title,
     required this.image,
-    required this.done,
-    required this.total,
-    required this.onExplain,
+    required this.onGuide,
   });
 
   final String eyebrow;
   final String title;
   final String image;
-  final int done;
-  final int total;
-  final VoidCallback onExplain;
+  final VoidCallback onGuide;
 
   @override
   Widget build(BuildContext context) {
     return StudyBannerSurface(
       image: image,
-      child: Padding(
-        padding: const EdgeInsets.fromLTRB(16, 14, 16, 16),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            LearnEyebrow(eyebrow, color: const Color(0xE6FFFFFF)),
-            const SizedBox(height: 3),
-            Text(
-              title,
-              style: AppTheme.bodyStrong.copyWith(
-                fontSize: 19,
-                fontWeight: FontWeight.w700,
-                color: Colors.white,
-              ),
-            ),
-            const SizedBox(height: 12),
-            Row(
-              children: [
-                Expanded(
-                  child: StudyLessonBar(done: done, total: total),
-                ),
-                const SizedBox(width: 10),
-                Material(
-                  color: Colors.white,
-                  borderRadius: BorderRadius.circular(10),
-                  child: InkWell(
-                    borderRadius: BorderRadius.circular(10),
-                    onTap: onExplain,
-                    child: const Padding(
-                      padding: EdgeInsets.symmetric(
-                        horizontal: 12,
-                        vertical: 8,
-                      ),
-                      child: Row(
+      child: Material(
+        type: MaterialType.transparency,
+        child: InkWell(
+          onTap: AppHaptics.tap(onGuide),
+          child: Semantics(
+            button: true,
+            label: '$eyebrow, $title. Over deze les',
+            excludeSemantics: true,
+            child: IntrinsicHeight(
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  Expanded(
+                    child: Padding(
+                      padding: const EdgeInsets.fromLTRB(16, 10, 12, 10),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        mainAxisAlignment: MainAxisAlignment.center,
                         children: [
-                          LucideIcon(
-                            LucideIcons.bookOpen,
-                            size: 15,
-                            color: StudyBannerSurface.fill,
-                          ),
-                          SizedBox(width: 6),
+                          LearnEyebrow(eyebrow, color: const Color(0xE6FFFFFF)),
+                          const SizedBox(height: 1),
                           Text(
-                            'Uitleg',
-                            style: TextStyle(
-                              fontSize: 13,
+                            title,
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: AppTheme.bodyStrong.copyWith(
+                              fontSize: 17,
                               fontWeight: FontWeight.w700,
-                              color: StudyBannerSurface.fill,
+                              color: Colors.white,
                             ),
                           ),
                         ],
                       ),
                     ),
                   ),
-                ),
-              ],
+                  Container(width: 2, color: const Color(0x80083F3A)),
+                  const SizedBox(
+                    width: 58,
+                    child: Center(
+                      child: LucideIcon(
+                        LucideIcons.bookOpen,
+                        size: 23,
+                        color: Colors.white,
+                        strokeWidth: 2.2,
+                      ),
+                    ),
+                  ),
+                ],
+              ),
             ),
-          ],
+          ),
         ),
       ),
     );

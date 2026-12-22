@@ -366,7 +366,7 @@ class _FriendsRow extends ConsumerWidget {
   }
 }
 
-/// A face with a ring: flame-coloured with the number of days while there is a
+/// A face with a ring: green with the number of days while there is a
 /// leesreeks, grey without one.
 class _RingedFace extends StatelessWidget {
   const _RingedFace({required this.friend});
@@ -391,7 +391,7 @@ class _RingedFace extends StatelessWidget {
             decoration: BoxDecoration(
               shape: BoxShape.circle,
               border: Border.all(
-                color: days > 0 ? AppTheme.flame : AppTheme.rule,
+                color: days > 0 ? AppTheme.teal : AppTheme.rule,
                 width: 2.5,
               ),
             ),

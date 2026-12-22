@@ -30,12 +30,13 @@ Feature-first clean architecture under `bijbelstudie_mobile/lib/`:
   Three things keep the old word `levensboom` on purpose: the `levensboom` key in
   the payloads this app parses, the `/levensboom` endpoint, and the analytics ids
   (`levensboom`, `app_levensboom`). They are wire and history, not naming.
-- `features/leerpad/` holds the interactive lessons inside "Mijn pad". Content is JSON
-  per bible book in `assets/leerpad/` (one lesson per chapter, typed steps); a new book is a
-  file plus a line in `_bundled` (`data/leerpad_data.dart`). `/studie/:studyId/:day` opens it
-  when the chapter has one, else the classic lesson (`?uitleg=1` forces the classic one).
-  Path, energy, XP and completion stay the server's. Maps are drawn offline from
-  `basemap.json` (Natural Earth) with places from `places.json` (OpenBible.info, CC BY).
+- `features/leerpad/` holds the interactive lessons inside "Mijn pad": one JSON per study in
+  `assets/leerpad/<studyId>.json` plus `data/leerpad_index.g.dart`, both WRITTEN BY
+  `python3 lessen/bouw.py` - edit the lesson in `lessen/uit/<studyId>/<chapter>.json` and rebuild.
+  Only lessons with a report in `lessen/controle/` go in; `lessen/keur.py` checks them.
+  `/studie/:studyId/:day` opens the lesson, else the classic one. The app offers Bible books only
+  (`isBookStudy`), no theme studies. Path, energy, XP and completion stay the server's. Maps are
+  drawn offline from `basemap.json` (Natural Earth) with places from `places.json` (OpenBible.info).
 - `features/learn/present/path_art/` holds the moving drawings beside "Mijn pad" (Dart
   canvas code, no image files). `art_kit.dart` is the palette and motion, `art_for.dart` maps
   every bible chapter to a drawing, `art_layout.dart` places them. Never draw God or Jesus.

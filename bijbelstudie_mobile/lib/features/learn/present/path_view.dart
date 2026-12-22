@@ -7,7 +7,6 @@ import 'package:flutter/services.dart';
 import '../../../core/sound/app_sound.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/lucide_icon.dart';
-import '../../../core/ui/pressable.dart';
 import '../data/learn_models.dart';
 import 'learn_ui.dart';
 import 'path_art/art_layout.dart';
@@ -22,7 +21,8 @@ const _cardSpace = 150.0;
 const _cardWidth = 300.0;
 
 /// The path: the current node carries the ring, the START tag and its card; a
-/// finished node opens its card on a tap, a locked one shakes and says why.
+/// finished node opens its card on a tap, a locked one shakes and
+/// says why in a bubble of its own.
 class PathView extends StatefulWidget {
   const PathView({
     super.key,
@@ -47,6 +47,29 @@ class PathView extends StatefulWidget {
 
 class _PathViewState extends State<PathView> {
   late String? _openId = widget.currentId;
+
+  /// The locked node that is telling why it does not open.
+  String? _lockedId;
+  Timer? _lockedTimer;
+
+  @override
+  void dispose() {
+    _lockedTimer?.cancel();
+    super.dispose();
+  }
+
+  void _showLocked(String id) {
+    _lockedTimer?.cancel();
+    setState(() => _lockedId = _lockedId == id ? null : id);
+    if (_lockedId != null) {
+      _lockedTimer = Timer(const Duration(seconds: 4), _hideLocked);
+    }
+  }
+
+  void _hideLocked() {
+    _lockedTimer?.cancel();
+    if (mounted && _lockedId != null) setState(() => _lockedId = null);
+  }
 
   @override
   void didUpdateWidget(PathView old) {
@@ -204,12 +227,13 @@ class _PathViewState extends State<PathView> {
                 node: node,
                 size: size,
                 onTap: node.locked
-                    ? null
-                    : () => setState(
-                        () => _openId = _openId == node.id && !current
+                    ? () => _showLocked(node.id)
+                    : () => setState(() {
+                        _lockedId = null;
+                        _openId = _openId == node.id && !current
                             ? widget.currentId
-                            : node.id,
-                      ),
+                            : node.id;
+                      }),
               ),
             ),
           );
@@ -235,11 +259,37 @@ class _PathViewState extends State<PathView> {
         }
         // Last, so nothing paints over it.
         if (card != null) children.add(card);
+        for (final (node, x, top) in placed) {
+          if (node.id != _lockedId || !node.locked) continue;
+          final width = math.min(_cardWidth, constraints.maxWidth - 24);
+          final left = (middle + x - width / 2).clamp(
+            12.0,
+            constraints.maxWidth - width - 12,
+          );
+          children.add(
+            Positioned(
+              key: ValueKey('locked-${node.id}'),
+              left: left,
+              width: width,
+              top: top + 42,
+              child: _LockedBubble(
+                caret: middle + x - left,
+                onTap: _hideLocked,
+              ),
+            ),
+          );
+        }
 
         return SizedBox(
           width: constraints.maxWidth,
-          height: y + 20,
-          child: Stack(clipBehavior: Clip.none, children: children),
+          // Room for the bubble under a locked last node.
+          height: y + 60,
+          child: GestureDetector(
+            // A tap beside it closes the bubble.
+            behavior: HitTestBehavior.translucent,
+            onTap: _lockedId == null ? null : _hideLocked,
+            child: Stack(clipBehavior: Clip.none, children: children),
+          ),
         );
       },
     );
@@ -313,88 +363,38 @@ class _Node extends StatefulWidget {
 
   final LearnNode node;
   final double size;
-  final VoidCallback? onTap;
+  final VoidCallback onTap;
 
   @override
   State<_Node> createState() => _NodeState();
 }
 
 class _NodeState extends State<_Node> with SingleTickerProviderStateMixin {
-  static const _lockedMessage = 'Rond eerst de vorige stappen af om deze te openen';
-
   late final AnimationController _shake = AnimationController(
     vsync: this,
     duration: const Duration(milliseconds: 400),
   );
-  OverlayEntry? _toast;
-  Timer? _toastTimer;
 
   LearnNode get node => widget.node;
   double get size => widget.size;
 
   @override
   void dispose() {
-    _toastTimer?.cancel();
-    _toast?.remove();
     _shake.dispose();
     super.dispose();
   }
 
-  void _onLockedTap() {
-    AppSound.play(AppSfx.locked);
-    unawaited(HapticFeedback.heavyImpact());
-    if (!MediaQuery.disableAnimationsOf(context)) _shake.forward(from: 0);
-    _showMessage();
-  }
-
-  void _showMessage() {
-    final messenger = ScaffoldMessenger.maybeOf(context);
-    if (messenger != null) {
-      messenger
-        ..clearSnackBars()
-        ..showSnackBar(
-          const SnackBar(
-            content: Text(_lockedMessage),
-            behavior: SnackBarBehavior.floating,
-            duration: Duration(seconds: 2),
-          ),
-        );
-      return;
+  void _tap() {
+    // Firmer than a button: a tile should be felt.
+    if (node.locked) {
+      AppSound.play(AppSfx.locked);
+      unawaited(HapticFeedback.heavyImpact());
+      if (!MediaQuery.disableAnimationsOf(context)) _shake.forward(from: 0);
+    } else {
+      AppSound.play(AppSfx.tap);
+      unawaited(HapticFeedback.mediumImpact());
     }
-    final overlay = Overlay.maybeOf(context);
-    if (overlay == null) return;
-    _toastTimer?.cancel();
-    _toast?.remove();
-    final bottom = MediaQuery.paddingOf(context).bottom;
-    final entry = OverlayEntry(
-      builder: (_) => Positioned(
-        left: 24,
-        right: 24,
-        bottom: bottom + 24,
-        child: IgnorePointer(
-          child: Material(
-            color: const Color(0xFF111827),
-            borderRadius: BorderRadius.circular(10),
-            child: const Padding(
-              padding: EdgeInsets.symmetric(horizontal: 16, vertical: 12),
-              child: Text(
-                _lockedMessage,
-                textAlign: TextAlign.center,
-                style: TextStyle(color: Colors.white, fontSize: 14),
-              ),
-            ),
-          ),
-        ),
-      ),
-    );
-    _toast = entry;
-    overlay.insert(entry);
-    _toastTimer = Timer(const Duration(seconds: 2), () {
-      if (_toast == entry) {
-        entry.remove();
-        _toast = null;
-      }
-    });
+    widget.onTap();
   }
 
   Widget _icon(Color color) {
@@ -413,39 +413,141 @@ class _NodeState extends State<_Node> with SingleTickerProviderStateMixin {
   @override
   Widget build(BuildContext context) {
     final locked = node.locked;
-    final onTap = locked ? _onLockedTap : widget.onTap;
-    final fill = locked ? AppTheme.rule : AppTheme.teal;
-    final edge = locked ? AppTheme.ruleStrong : AppTheme.tealStrong;
+    // In the dark the locked face is a step lighter than a rule, so that its
+    // darker edge still stands out from the page.
+    final fill = !locked
+        ? AppTheme.teal
+        : AppTheme.isDark
+        ? const Color(0xFF454545)
+        : AppTheme.rule;
+    final shape = BorderRadius.all(Radius.elliptical(size / 2, (size - 5) / 2));
     return Semantics(
       button: true,
-      onTap: onTap,
+      onTap: _tap,
       label:
           '${node.title}${locked ? ', op slot' : (node.done ? ', klaar' : '')}',
       excludeSemantics: true,
-      child: Pressable(
-        enabled: !locked,
-        child: GestureDetector(
-          onTap: locked ? onTap : AppHaptics.tap(onTap),
-          child: AnimatedBuilder(
-            animation: _shake,
-            builder: (context, child) {
-              final t = _shake.value;
-              final dx = math.sin(t * math.pi * 6) * 8 * (1 - t);
-              return Transform.translate(offset: Offset(dx, 0), child: child);
-            },
-            child: Container(
+      child: AnimatedBuilder(
+        animation: _shake,
+        builder: (context, child) {
+          final t = _shake.value;
+          final dx = math.sin(t * math.pi * 6) * 8 * (1 - t);
+          return Transform.translate(offset: Offset(dx, 0), child: child);
+        },
+        child: PressDown(
+          edge: edgeOf(fill),
+          radius: shape,
+          onTap: _tap,
+          child: Container(
             width: size,
             height: size - 5,
             alignment: Alignment.center,
-            decoration: BoxDecoration(
-              color: fill,
-              borderRadius: BorderRadius.all(
-                Radius.elliptical(size / 2, (size - 5) / 2),
-              ),
-              boxShadow: [BoxShadow(color: edge, offset: const Offset(0, 6))],
-            ),
+            decoration: BoxDecoration(color: fill, borderRadius: shape),
             child: _icon(locked ? AppTheme.inkFaint : Colors.white),
           ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Drops down under a locked node and says what opens it.
+class _LockedBubble extends StatelessWidget {
+  const _LockedBubble({required this.caret, required this.onTap});
+
+  final double caret;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    final fill = AppTheme.isDark
+        ? AppTheme.paperSunkenStrong
+        : AppTheme.surface;
+    final still = MediaQuery.disableAnimationsOf(context);
+    return LayoutBuilder(
+      builder: (context, constraints) => TweenAnimationBuilder<double>(
+        tween: Tween(begin: still ? 1 : 0, end: 1),
+        duration: const Duration(milliseconds: 220),
+        curve: Curves.easeOutBack,
+        // Grows out of its own point.
+        builder: (context, v, child) => Opacity(
+          opacity: v.clamp(0, 1),
+          child: Transform.scale(
+            scale: .8 + .2 * v,
+            alignment: Alignment(caret / constraints.maxWidth * 2 - 1, -1),
+            child: child,
+          ),
+        ),
+        child: Semantics(
+          liveRegion: true,
+          child: GestureDetector(
+            onTap: onTap,
+            child: Stack(
+              clipBehavior: Clip.none,
+              children: [
+                Container(
+                  width: double.infinity,
+                  margin: const EdgeInsets.only(bottom: 4),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 22,
+                    vertical: 18,
+                  ),
+                  decoration: BoxDecoration(
+                    color: fill,
+                    borderRadius: BorderRadius.circular(16),
+                    border: Border.all(color: AppTheme.rule),
+                    boxShadow: [
+                      BoxShadow(
+                        color: AppTheme.isDark ? edgeOf(fill) : AppTheme.rule,
+                        offset: const Offset(0, 4),
+                      ),
+                    ],
+                  ),
+                  child: Text(
+                    'Rond eerst alle stappen hierboven af om deze te openen',
+                    textAlign: TextAlign.center,
+                    style: AppTheme.bodyStrong.copyWith(
+                      fontSize: 15,
+                      height: 1.35,
+                      fontWeight: FontWeight.w700,
+                      color: AppTheme.inkMuted,
+                    ),
+                  ),
+                ),
+                _Caret(at: caret, fill: fill),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// The point of a card, up towards its node.
+class _Caret extends StatelessWidget {
+  const _Caret({required this.at, required this.fill});
+
+  final double at;
+  final Color fill;
+
+  @override
+  Widget build(BuildContext context) {
+    return Positioned(
+      left: at - 6,
+      top: -6,
+      child: Transform.rotate(
+        angle: math.pi / 4,
+        child: Container(
+          width: 12,
+          height: 12,
+          decoration: BoxDecoration(
+            color: fill,
+            border: Border(
+              left: BorderSide(color: AppTheme.rule),
+              top: BorderSide(color: AppTheme.rule),
+            ),
           ),
         ),
       ),
@@ -515,6 +617,7 @@ class _NodeCard extends StatelessWidget {
               const SizedBox(height: 12),
               LearnButton(
                 label: node.button,
+                raised: true,
                 leading: _startIcon(node),
                 kind: node.done ? LearnBtnKind.secondary : LearnBtnKind.primary,
                 onPressed: busy || (node.kind == 'chest' && node.done)
@@ -524,24 +627,7 @@ class _NodeCard extends StatelessWidget {
             ],
           ),
         ),
-        Positioned(
-          left: caret - 6,
-          top: -6,
-          child: Transform.rotate(
-            angle: math.pi / 4,
-            child: Container(
-              width: 12,
-              height: 12,
-              decoration: BoxDecoration(
-                color: AppTheme.surface,
-                border: Border(
-                  left: BorderSide(color: AppTheme.rule),
-                  top: BorderSide(color: AppTheme.rule),
-                ),
-              ),
-            ),
-          ),
-        ),
+        _Caret(at: caret, fill: AppTheme.surface),
       ],
     );
   }

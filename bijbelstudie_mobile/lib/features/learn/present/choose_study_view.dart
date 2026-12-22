@@ -84,13 +84,13 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
                 ),
               Text(
                 widget.onBack == null
-                    ? 'Waarmee wil je beginnen?'
-                    : 'Kies een studie',
+                    ? 'Met welk bijbelboek wil je beginnen?'
+                    : 'Kies een bijbelboek',
                 style: AppTheme.screenTitle.copyWith(fontSize: 24, height: 1.2),
               ),
               const SizedBox(height: 4),
               Text(
-                'Kies 1 studie. Wisselen kan altijd.',
+                'Wisselen kan altijd. Je voortgang blijft bewaard.',
                 style: AppTheme.bodyMuted,
               ),
               const SizedBox(height: 16),
@@ -98,10 +98,8 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
                 _Option(
                   study: study,
                   on: picked?.id == study.id,
-                  tag: interactiveIds.contains(study.id)
-                      ? 'Nieuw: interactieve lessen'
-                      : study.id == widget.suggestions.firstOrNull?.id
-                      ? 'Past bij jou'
+                  tag: study.id == leerpadLeading.first
+                      ? 'Goed om mee te beginnen'
                       : null,
                   onTap: () => setState(() => _picked = study),
                 ),
@@ -119,8 +117,8 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
                     children: [
                       Text(
                         _expanded
-                            ? 'Verberg alle studies'
-                            : 'Laat alle studies zien',
+                            ? 'Verberg alle bijbelboeken'
+                            : 'Laat alle bijbelboeken zien',
                         style: AppTheme.bodyStrong.copyWith(
                           color: AppTheme.inkMuted,
                         ),
@@ -142,7 +140,7 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
                     _shown = _page;
                   }),
                   decoration: const InputDecoration(
-                    hintText: 'Bijbelboek, persoon of thema',
+                    hintText: 'Zoek een bijbelboek',
                     prefixIcon: Icon(Icons.search, size: 18),
                   ),
                 ),
@@ -165,7 +163,7 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
                   Padding(
                     padding: const EdgeInsets.all(20),
                     child: Text(
-                      'Niets gevonden. Probeer de naam van een bijbelboek, een persoon of een thema.',
+                      'Niets gevonden. Probeer de naam van een bijbelboek.',
                       textAlign: TextAlign.center,
                       style: AppTheme.bodyMuted,
                     ),

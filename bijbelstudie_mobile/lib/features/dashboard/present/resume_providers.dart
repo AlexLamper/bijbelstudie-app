@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../../core/data/bible_books.dart';
 import '../../bible/present/bible_providers.dart';
+import '../../learn/data/learn_models.dart';
 import '../../studies/data/enrollment_models.dart';
 import '../../studies/present/studies_providers.dart';
 import '../../study/present/study_pane_controller.dart';
@@ -135,8 +136,11 @@ DashboardResume watchResume(
   LastRead? lastRead,
   Map<String, List<int>> readChapters = const {},
 }) {
-  if (server != null) return server;
-  final pick = ref.watch(continueStudyProvider);
+  // A theme study that was dropped from the app is not offered to go on with.
+  final gone = server?.primary.studyId;
+  if (server != null && (gone == null || isBookStudy(gone))) return server;
+  var pick = ref.watch(continueStudyProvider);
+  if (pick != null && !isBookStudy(pick.study.id)) pick = null;
   final enrollment = pick == null ? null : ref.watch(studyEnrollmentProvider(pick.study.id));
   return buildLocalResume(
     pick: pick,

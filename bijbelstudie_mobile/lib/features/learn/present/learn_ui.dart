@@ -15,10 +15,14 @@ class LearnButton extends StatelessWidget {
     this.kind = LearnBtnKind.primary,
     this.leading,
     this.trailing,
+    this.raised = false,
   });
 
   final String label;
   final VoidCallback? onPressed;
+
+  /// Stands on a darker edge and goes down when pressed, like the path's tiles.
+  final bool raised;
   final LearnBtnKind kind;
 
   /// In front of the label: play for something that starts, replay for again.
@@ -43,6 +47,34 @@ class LearnButton extends StatelessWidget {
       LearnBtnKind.off => (AppTheme.rule, AppTheme.inkFaint, null),
     };
     final enabled = onPressed != null && kind != LearnBtnKind.off;
+    if (raised) {
+      return Opacity(
+        opacity: onPressed == null ? 0.6 : 1,
+        child: Semantics(
+          button: true,
+          enabled: enabled,
+          child: PressDown(
+            enabled: enabled,
+            depth: 4,
+            radius: BorderRadius.circular(12),
+            edge: border ?? edgeOf(bg),
+            onTap: AppHaptics.tap(onPressed),
+            child: Container(
+              constraints: const BoxConstraints(minHeight: 48),
+              width: double.infinity,
+              alignment: Alignment.center,
+              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+              decoration: BoxDecoration(
+                color: bg,
+                borderRadius: BorderRadius.circular(12),
+                border: border == null ? null : Border.all(color: border),
+              ),
+              child: _content(fg),
+            ),
+          ),
+        ),
+      );
+    }
     return Pressable(
       enabled: enabled,
       child: Opacity(
@@ -61,32 +93,100 @@ class LearnButton extends StatelessWidget {
               width: double.infinity,
               alignment: Alignment.center,
               padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
-              child: Row(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  if (leading != null) ...[
-                    Icon(leading, size: 20, color: fg),
-                    const SizedBox(width: 6),
-                  ],
-                  Flexible(
-                    child: Text(
-                      label,
-                      textAlign: TextAlign.center,
-                      style: AppTheme.bodyStrong.copyWith(
-                        fontSize: 15,
-                        fontWeight: FontWeight.w700,
-                        color: fg,
-                      ),
-                    ),
-                  ),
-                  if (trailing != null) ...[
-                    const SizedBox(width: 8),
-                    Icon(trailing, size: 18, color: fg),
-                  ],
-                ],
-              ),
+              child: _content(fg),
             ),
           ),
+        ),
+      ),
+    );
+  }
+
+  Widget _content(Color fg) => Row(
+    mainAxisSize: MainAxisSize.min,
+    children: [
+      if (leading != null) ...[
+        Icon(leading, size: 20, color: fg),
+        const SizedBox(width: 6),
+      ],
+      Flexible(
+        child: Text(
+          label,
+          textAlign: TextAlign.center,
+          style: AppTheme.bodyStrong.copyWith(
+            fontSize: 15,
+            fontWeight: FontWeight.w700,
+            color: fg,
+          ),
+        ),
+      ),
+      if (trailing != null) ...[
+        const SizedBox(width: 8),
+        Icon(trailing, size: 18, color: fg),
+      ],
+    ],
+  );
+}
+
+/// The darker side of a raised thing in [fill]: always darker than the face, in
+/// both themes, so it reads as a shadow.
+Color edgeOf(Color fill) =>
+    Color.lerp(fill, Colors.black, AppTheme.isDark ? .34 : .2)!;
+
+/// A face on an [edge] that sinks into it while a finger is on it.
+class PressDown extends StatefulWidget {
+  const PressDown({
+    super.key,
+    required this.child,
+    required this.edge,
+    required this.radius,
+    required this.onTap,
+    this.depth = 6,
+    this.enabled = true,
+  });
+
+  final Widget child;
+  final Color edge;
+  final BorderRadius radius;
+  final double depth;
+  final bool enabled;
+  final VoidCallback? onTap;
+
+  @override
+  State<PressDown> createState() => _PressDownState();
+}
+
+class _PressDownState extends State<PressDown> {
+  bool _down = false;
+
+  void _set(bool down) {
+    if (_down != down) setState(() => _down = down);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final down = _down && widget.enabled;
+    final depth = widget.depth;
+    return GestureDetector(
+      behavior: HitTestBehavior.opaque,
+      onTapDown: widget.enabled ? (_) => _set(true) : null,
+      onTapUp: (_) => _set(false),
+      onTapCancel: () => _set(false),
+      onTap: widget.enabled ? widget.onTap : null,
+      child: Padding(
+        padding: EdgeInsets.only(bottom: depth),
+        child: AnimatedContainer(
+          duration: const Duration(milliseconds: 70),
+          transform: Matrix4.translationValues(0, down ? depth - 1 : 0, 0),
+          decoration: BoxDecoration(
+            borderRadius: widget.radius,
+            boxShadow: [
+              BoxShadow(
+                color: widget.edge,
+                offset: Offset(0, down ? 1 : depth),
+              ),
+            ],
+          ),
+          child: widget.child,
         ),
       ),
     );

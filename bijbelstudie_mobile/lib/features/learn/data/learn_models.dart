@@ -10,6 +10,11 @@ List<Map<String, dynamic>> _list(Object? v) => (v as List? ?? const [])
     .map(Map<String, dynamic>.from)
     .toList(growable: false);
 
+/// The path follows whole Bible books. The older theme studies ("De opstanding
+/// van Jezus", "De Bergrede") are no longer offered; the server still sends
+/// them, for the website. Daniel is a book under a name of its own.
+bool isBookStudy(String id) => id.startsWith('boek-') || id == 'daniel';
+
 class LearnStudyCard {
   const LearnStudyCard({
     required this.id,
@@ -84,7 +89,10 @@ class LearnNode {
     day: j['day'] is num ? _int(j['day']) : null,
     part: _int(j['part']),
     title: _str(j['title']),
-    subtitle: _str(j['subtitle']),
+    // "Les 3 van 16 - Markus 3 - 13 min": the time is left out.
+    subtitle: _str(
+      j['subtitle'],
+    ).replaceFirst(RegExp(r'\s+-\s+[^-\d]*\d+\s*min\.?\s*$'), ''),
     button: _str(j['button']),
   );
 }
@@ -155,7 +163,9 @@ class LearnState {
   final int? percentCorrect;
 
   factory LearnState.fromJson(Map<String, dynamic> j) {
-    final study = _map(j['study']);
+    final study = isBookStudy(_str(_map(j['study'])?['id']))
+        ? _map(j['study'])
+        : null;
     final top = _map(j['top']);
     final finished = _map(j['finished']);
     final next = _map(finished?['next']);
@@ -163,7 +173,7 @@ class LearnState {
     return LearnState(
       suggestions: _list(
         j['suggestions'],
-      ).map(LearnStudyCard.fromJson).toList(),
+      ).map(LearnStudyCard.fromJson).where((s) => isBookStudy(s.id)).toList(),
       study: study == null ? null : LearnStudyCard.fromJson(study),
       totalMinutes: _int(study?['totalMinutes']),
       nodes: _list(j['nodes']).map(LearnNode.fromJson).toList(),
@@ -180,7 +190,9 @@ class LearnState {
       xpToday: _int(j['xpToday']),
       xpGoal: _int(j['xpGoal']),
       finished: finished != null,
-      nextStudy: next == null ? null : LearnStudyCard.fromJson(next),
+      nextStudy: next == null || !isBookStudy(_str(next['id']))
+          ? null
+          : LearnStudyCard.fromJson(next),
       percentCorrect: finished?['percentCorrect'] is num
           ? _int(finished?['percentCorrect'])
           : null,
