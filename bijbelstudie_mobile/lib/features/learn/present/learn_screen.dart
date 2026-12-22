@@ -13,6 +13,7 @@ import 'choose_study_view.dart';
 import 'energy_screen.dart';
 import 'learn_sheets.dart';
 import 'learn_ui.dart';
+import 'path_art/path_art_view.dart';
 import 'path_view.dart';
 import 'study_banner_surface.dart';
 
@@ -172,21 +173,27 @@ class _LearnScreenState extends ConsumerState<LearnScreen> {
           ),
         ),
         Expanded(
-          child: RefreshIndicator(
-            color: AppTheme.teal,
-            onRefresh: _refresh,
-            child: SingleChildScrollView(
-              controller: _scroll,
-              physics: const AlwaysScrollableScrollPhysics(),
-              padding: const EdgeInsets.only(top: 8, bottom: 40),
-              child: PathView(
-                nodes: state.nodes,
-                currentId: state.currentId,
-                busy: _busy,
-                currentKey: _currentKey,
-                onStart: (node) => _start(state, node),
+          child: Stack(
+            fit: StackFit.expand,
+            children: [
+              PathBackdrop(mood: PathMood.of(study.title), scroll: _scroll),
+              RefreshIndicator(
+                color: AppTheme.teal,
+                onRefresh: _refresh,
+                child: SingleChildScrollView(
+                  controller: _scroll,
+                  physics: const AlwaysScrollableScrollPhysics(),
+                  padding: const EdgeInsets.only(top: 8, bottom: 40),
+                  child: PathView(
+                    nodes: state.nodes,
+                    currentId: state.currentId,
+                    busy: _busy,
+                    currentKey: _currentKey,
+                    onStart: (node) => _start(state, node),
+                  ),
+                ),
               ),
-            ),
+            ],
           ),
         ),
       ],
@@ -200,82 +207,82 @@ class _LearnScreenState extends ConsumerState<LearnScreen> {
         mainAxisSize: MainAxisSize.min,
         children: [
           Row(
-        children: [
-          // Takes what the chips leave, so the study's name keeps its room.
-          Expanded(
-            child: Align(
-              alignment: Alignment.centerLeft,
-              child: Semantics(
-                button: true,
-                label: 'Studie: ${study.title}. Wissel van studie',
-                excludeSemantics: true,
-                child: AppCard(
-                  radius: 12,
-                  padding: const EdgeInsets.fromLTRB(5, 5, 10, 5),
-                  onTap: () => setState(() => _choosing = true),
-                  child: Row(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      ClipRRect(
-                        borderRadius: BorderRadius.circular(8),
-                        child: SizedBox(
-                          width: 30,
-                          height: 30,
-                          child: ServerImage(
-                            imagePath: study.image,
-                            fallback: ColoredBox(color: AppTheme.tealSoft),
+            children: [
+              // Takes what the chips leave, so the study's name keeps its room.
+              Expanded(
+                child: Align(
+                  alignment: Alignment.centerLeft,
+                  child: Semantics(
+                    button: true,
+                    label: 'Studie: ${study.title}. Wissel van studie',
+                    excludeSemantics: true,
+                    child: AppCard(
+                      radius: 12,
+                      padding: const EdgeInsets.fromLTRB(5, 5, 10, 5),
+                      onTap: () => setState(() => _choosing = true),
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          ClipRRect(
+                            borderRadius: BorderRadius.circular(8),
+                            child: SizedBox(
+                              width: 30,
+                              height: 30,
+                              child: ServerImage(
+                                imagePath: study.image,
+                                fallback: ColoredBox(color: AppTheme.tealSoft),
+                              ),
+                            ),
                           ),
-                        ),
+                          const SizedBox(width: 8),
+                          Flexible(
+                            child: Text(
+                              study.shortName,
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: AppTheme.bodyStrong,
+                            ),
+                          ),
+                          const SizedBox(width: 6),
+                          LucideIcon(
+                            LucideIcons.arrowLeftRight,
+                            size: 14,
+                            color: AppTheme.inkMuted,
+                          ),
+                        ],
                       ),
-                      const SizedBox(width: 8),
-                      Flexible(
-                        child: Text(
-                          study.shortName,
-                          maxLines: 1,
-                          overflow: TextOverflow.ellipsis,
-                          style: AppTheme.bodyStrong,
-                        ),
-                      ),
-                      const SizedBox(width: 6),
-                      LucideIcon(
-                        LucideIcons.arrowLeftRight,
-                        size: 14,
-                        color: AppTheme.inkMuted,
-                      ),
-                    ],
+                    ),
                   ),
                 ),
               ),
-            ),
-          ),
-          const SizedBox(width: 8),
-          _Chip(
-            label: 'Leesreeks: ${state.streak}',
-            onTap: () => showReeksSheet(context, ref),
-            icon: Icon(
-              Icons.local_fire_department,
-              size: 16,
-              color: state.streak > 0 ? AppTheme.flame : AppTheme.inkFaint,
-            ),
-            text: '${state.streak}',
-          ),
-          const SizedBox(width: 6),
-          _Chip(
-            label: state.energy.unlimited
-                ? 'Onbeperkte energie'
-                : 'Energie: ${state.energy.left} van ${state.energy.max}',
-            onTap: state.energy.unlimited
-                ? null
-                : () => showEnergyScreen(context),
-            icon: LucideIcon(
-              LucideIcons.zap,
-              size: 14,
-              color: AppTheme.teal,
-              strokeWidth: 2.4,
-            ),
-            text: state.energy.unlimited ? '∞' : '${state.energy.left}',
-          ),
-        ],
+              const SizedBox(width: 8),
+              _Chip(
+                label: 'Leesreeks: ${state.streak}',
+                onTap: () => showReeksSheet(context, ref),
+                icon: Icon(
+                  Icons.local_fire_department,
+                  size: 16,
+                  color: state.streak > 0 ? AppTheme.flame : AppTheme.inkFaint,
+                ),
+                text: '${state.streak}',
+              ),
+              const SizedBox(width: 6),
+              _Chip(
+                label: state.energy.unlimited
+                    ? 'Onbeperkte energie'
+                    : 'Energie: ${state.energy.left} van ${state.energy.max}',
+                onTap: state.energy.unlimited
+                    ? null
+                    : () => showEnergyScreen(context),
+                icon: LucideIcon(
+                  LucideIcons.zap,
+                  size: 14,
+                  color: AppTheme.teal,
+                  strokeWidth: 2.4,
+                ),
+                text: state.energy.unlimited ? '∞' : '${state.energy.left}',
+              ),
+            ],
           ),
           const SizedBox(height: 10),
           _GoalBar(
@@ -511,7 +518,9 @@ class _TopCard extends StatelessWidget {
             const SizedBox(height: 12),
             Row(
               children: [
-                Expanded(child: StudyLessonBar(done: done, total: total)),
+                Expanded(
+                  child: StudyLessonBar(done: done, total: total),
+                ),
                 const SizedBox(width: 10),
                 Material(
                   color: Colors.white,

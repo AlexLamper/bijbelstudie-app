@@ -36,6 +36,9 @@ Feature-first clean architecture under `bijbelstudie_mobile/lib/`:
   when the chapter has one, else the classic lesson (`?uitleg=1` forces the classic one).
   Path, energy, XP and completion stay the server's. Maps are drawn offline from
   `basemap.json` (Natural Earth) with places from `places.json` (OpenBible.info, CC BY).
+- `features/learn/present/path_art/` holds the moving drawings beside "Mijn pad" (Dart
+  canvas code, no image files). `art_kit.dart` is the palette and motion, `art_for.dart` maps
+  every bible chapter to a drawing, `art_layout.dart` places them. Never draw God or Jesus.
 - `test/` — test files plus `screenshot_fixtures.dart`. **Gitignored** (local-only,
   not on GitHub); keep writing tests there, they just are not committed.
 

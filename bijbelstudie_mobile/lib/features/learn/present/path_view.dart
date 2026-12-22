@@ -10,6 +10,8 @@ import '../../../core/ui/lucide_icon.dart';
 import '../../../core/ui/pressable.dart';
 import '../data/learn_models.dart';
 import 'learn_ui.dart';
+import 'path_art/art_layout.dart';
+import 'path_art/path_art_view.dart';
 
 /// The zigzag, relative to the middle. Repeats every eight nodes.
 const _wave = <double>[0, -48, -70, -40, 12, 56, 62, 30];
@@ -52,6 +54,27 @@ class _PathViewState extends State<PathView> {
     if (old.currentId != widget.currentId) _openId = widget.currentId;
   }
 
+  /// What the drawings have to stay clear of: buttons, the START tag, the open
+  /// card and the section titles.
+  List<Rect> _taken(
+    List<(LearnNode, double, double)> placed,
+    List<(String, double)> dividers,
+    double width,
+  ) => [
+    for (final (_, y) in dividers) Rect.fromLTWH(0, y - 10, width, 20),
+    for (final (node, x, y) in placed) ...[
+      Rect.fromCenter(
+        center: Offset(width / 2 + x, y + 2),
+        width: node.id == widget.currentId ? 92 : 68,
+        height: node.id == widget.currentId ? 92 : 68,
+      ),
+      if (node.id == widget.currentId)
+        Rect.fromLTWH(width / 2 + x - 48, y - 86, 96, 40),
+      if (node.id == _openId && !node.locked)
+        Rect.fromLTWH(0, y + 42, width, _cardSpace),
+    ],
+  ];
+
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
@@ -86,6 +109,24 @@ class _PathViewState extends State<PathView> {
         final middle = constraints.maxWidth / 2;
         final children = <Widget>[];
         Widget? card;
+
+        final arts = placeArt(
+          nodes: nodes,
+          centres: [for (final (_, x, top) in placed) Offset(middle + x, top)],
+          taken: _taken(placed, dividers, constraints.maxWidth),
+          width: constraints.maxWidth,
+          currentIndex: currentIndex,
+        );
+        // Under everything else.
+        for (final art in arts) {
+          children.add(
+            Positioned.fromRect(
+              key: ValueKey('art-${art.lesson}'),
+              rect: art.rect,
+              child: PathArtView(art: art),
+            ),
+          );
+        }
 
         for (final (label, centreY) in dividers) {
           children.add(
