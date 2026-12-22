@@ -1,4 +1,3 @@
-import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -14,11 +13,8 @@ import 'contacts/connect_contacts_button.dart';
 import 'contacts/contact_discovery_providers.dart';
 import 'contacts/contact_invite_section.dart';
 import 'friend_feed_timeline.dart';
-import 'friend_post_card.dart';
-import 'friend_profile_screen.dart';
 import 'friend_rows.dart';
 import 'friend_suggestions_section.dart';
-import 'friend_tap_target.dart';
 import 'friends_entry_providers.dart';
 import 'friends_error_card.dart';
 import 'friends_kring_tab.dart';
@@ -162,7 +158,6 @@ class _FriendsScreenState extends ConsumerState<FriendsScreen> {
                 padding: const EdgeInsets.only(bottom: 40),
                 physics: const AlwaysScrollableScrollPhysics(),
                 children: [
-                  _FriendsRow(onAdd: () => _show(2)),
                   Padding(
                     padding: const EdgeInsets.fromLTRB(16, 16, 16, 0),
                     child: Column(
@@ -264,196 +259,6 @@ class _UnderlinedTabs extends StatelessWidget implements PreferredSizeWidget {
       ),
     );
   }
-}
-
-/// The kring as a row of faces right under the tabs, ending in a way to add
-/// someone. Nothing while the kring is empty or not loaded: the sections below
-/// carry those states.
-class _FriendsRow extends ConsumerWidget {
-  const _FriendsRow({required this.onAdd});
-
-  final VoidCallback onAdd;
-
-  static const _itemWidth = 72.0;
-
-  @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    AppTheme.dependOn(context);
-    final friends = ref.watch(friendsKringProvider).value?.friends ?? const <FriendSummary>[];
-    if (friends.isEmpty) return const SizedBox.shrink();
-
-    return Container(
-      width: double.infinity,
-      decoration: BoxDecoration(
-        color: Theme.of(context).colorScheme.surface,
-        border: Border(bottom: BorderSide(color: AppTheme.rule)),
-      ),
-      child: SingleChildScrollView(
-        scrollDirection: Axis.horizontal,
-        physics: const BouncingScrollPhysics(),
-        padding: const EdgeInsets.fromLTRB(12, 16, 12, 14),
-        child: Row(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            for (final friend in friends)
-              _item(
-                context,
-                label: friend.name.trim().isEmpty
-                    ? 'Vriend'
-                    : friend.name.trim().split(RegExp(r'\s+')).first,
-                onTap: () => openFriendProfile(context, friend.userId),
-                face: _RingedFace(friend: friend),
-              ),
-            _item(
-              context,
-              label: 'Toevoegen',
-              accent: true,
-              onTap: onAdd,
-              face: CustomPaint(
-                foregroundPainter: _DashedCircle(AppTheme.teal),
-                child: Container(
-                  width: 60,
-                  height: 60,
-                  decoration: BoxDecoration(
-                    color: AppTheme.tealTint,
-                    shape: BoxShape.circle,
-                  ),
-                  child: Icon(
-                    Icons.add,
-                    size: 26,
-                    color: AppTheme.isDark ? AppTheme.teal : AppTheme.tealStrong,
-                  ),
-                ),
-              ),
-            ),
-          ],
-        ),
-      ),
-    );
-  }
-
-  Widget _item(
-    BuildContext context, {
-    required String label,
-    required Widget face,
-    required VoidCallback onTap,
-    bool accent = false,
-  }) {
-    return SizedBox(
-      width: _itemWidth,
-      child: FriendTapTarget(
-        onTap: onTap,
-        child: Column(
-          children: [
-            face,
-            const SizedBox(height: 12),
-            Text(
-              label,
-              maxLines: 1,
-              overflow: TextOverflow.ellipsis,
-              style: AppTheme.bodyStrong.copyWith(
-                fontSize: 13,
-                fontWeight: accent ? FontWeight.w600 : FontWeight.w500,
-                color: accent
-                    ? (AppTheme.isDark ? AppTheme.teal : AppTheme.tealStrong)
-                    : Theme.of(context).colorScheme.onSurface,
-              ),
-            ),
-          ],
-        ),
-      ),
-    );
-  }
-}
-
-/// A face with a ring: green with the number of days while there is a
-/// leesreeks, grey without one.
-class _RingedFace extends StatelessWidget {
-  const _RingedFace({required this.friend});
-
-  final FriendSummary friend;
-
-  @override
-  Widget build(BuildContext context) {
-    final scheme = Theme.of(context).colorScheme;
-    final days = friend.streak;
-    return Semantics(
-      label: days > 0 ? 'Leesreeks: $days' : null,
-      excludeSemantics: true,
-      child: Stack(
-        clipBehavior: Clip.none,
-        alignment: Alignment.bottomCenter,
-        children: [
-          Container(
-            width: 60,
-            height: 60,
-            alignment: Alignment.center,
-            decoration: BoxDecoration(
-              shape: BoxShape.circle,
-              border: Border.all(
-                color: days > 0 ? AppTheme.teal : AppTheme.rule,
-                width: 2.5,
-              ),
-            ),
-            child: FriendAvatar(name: friend.name, image: friend.image, size: 49),
-          ),
-          if (days > 0)
-            Positioned(
-              bottom: -9,
-              child: Container(
-                height: 20,
-                padding: const EdgeInsets.only(left: 4, right: 6),
-                decoration: BoxDecoration(
-                  color: scheme.surface,
-                  borderRadius: BorderRadius.circular(10),
-                  border: Border.all(color: AppTheme.rule),
-                ),
-                child: Row(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Icon(Icons.local_fire_department, size: 13, color: AppTheme.flame),
-                    const SizedBox(width: 2),
-                    Text(
-                      '$days',
-                      textScaler: TextScaler.noScaling,
-                      style: AppTheme.bodyStrong.copyWith(
-                        fontSize: 11.5,
-                        height: 1,
-                        fontWeight: FontWeight.w700,
-                        color: scheme.onSurface,
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-            ),
-        ],
-      ),
-    );
-  }
-}
-
-class _DashedCircle extends CustomPainter {
-  const _DashedCircle(this.color);
-
-  final Color color;
-
-  @override
-  void paint(Canvas canvas, Size size) {
-    final paint = Paint()
-      ..style = PaintingStyle.stroke
-      ..strokeWidth = 2
-      ..color = color;
-    final rect = (Offset.zero & size).deflate(1);
-    const dashes = 22;
-    const step = 2 * math.pi / dashes;
-    for (var i = 0; i < dashes; i++) {
-      canvas.drawArc(rect, i * step, step * 0.58, false, paint);
-    }
-  }
-
-  @override
-  bool shouldRepaint(_DashedCircle old) => old.color != color;
 }
 
 /// "Mensen die je misschien kent", the top of the page when no request waits.
