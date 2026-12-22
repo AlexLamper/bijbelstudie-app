@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import '../sound/app_sound.dart';
+import 'haptics.dart';
 
 /// Tap acknowledgement shared by every custom button, card and tab: a light
 /// haptic tick plus a small press-down scale, so a tap reads as "received"
@@ -13,13 +14,13 @@ abstract final class AppHaptics {
   /// For choosing between options: tabs, segments, filter pills.
   static void selection() {
     AppSound.play(AppSfx.select);
-    unawaited(HapticFeedback.selectionClick());
+    unawaited(Haptics.selectionClick());
   }
 
   /// For committing an action: buttons and tappable cards.
   static void light() {
     AppSound.play(AppSfx.tap);
-    unawaited(HapticFeedback.lightImpact());
+    unawaited(Haptics.lightImpact());
   }
 
   /// [onTap] with a [light] tick in front of it; `null` stays `null` so a

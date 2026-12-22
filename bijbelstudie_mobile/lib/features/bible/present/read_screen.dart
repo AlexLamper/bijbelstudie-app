@@ -34,6 +34,7 @@ import 'reader_header.dart';
 import 'reader_more_menu.dart';
 import 'reader_settings_sheet.dart';
 import 'source_picker_sheet.dart';
+import '../../../core/ui/haptics.dart';
 
 /// Set by [DailyVerseCard] immediately before it navigates here, naming the
 /// verse this screen should scroll to and briefly highlight once its chapter
@@ -504,7 +505,7 @@ class _ReadScreenState extends ConsumerState<ReadScreen> {
   }
 
   Future<void> _openVerseActions(ChapterContent chapter, Verse verse) async {
-    await HapticFeedback.selectionClick();
+    await Haptics.selectionClick();
     if (!mounted) return;
     await showVerseActionSheet(
       context: context,

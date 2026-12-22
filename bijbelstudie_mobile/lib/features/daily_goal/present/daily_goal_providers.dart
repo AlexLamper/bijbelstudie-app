@@ -1,12 +1,12 @@
 import 'dart:async';
 
 import 'package:flutter/foundation.dart';
-import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../progress_tree/present/progress_tree_providers.dart';
 import '../data/daily_goal_repository.dart';
 import '../domain/daily_goal.dart';
+import '../../../core/ui/haptics.dart';
 
 /// The daily goal on this device: the server's goal and minutes, plus the
 /// seconds the reading clock counted since the last report.
@@ -161,7 +161,7 @@ class DailyGoalController extends Notifier<DailyGoalState> {
         try {
           ref.read(treeAnimationEventProvider.notifier).push(report.xp);
         } catch (_) {}
-        unawaited(HapticFeedback.lightImpact().catchError((_) {}));
+        unawaited(Haptics.lightImpact().catchError((_) {}));
       }
     } catch (_) {
       // Kept in `pendingSeconds` (and on disk) for the next try.

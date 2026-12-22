@@ -21,6 +21,7 @@ import '../data/notes_repository.dart';
 import '../domain/note_models.dart';
 import 'notes_providers.dart';
 import 'sync_rejection_notice.dart';
+import '../../../core/ui/haptics.dart';
 
 /// What the sheet was dismissed with. Only the note needs one: everything else
 /// the sheet offers is done before it closes.
@@ -219,7 +220,7 @@ Future<void> showAddNoteDialog({
     );
     container.invalidate(notesListProvider);
     guide.signal(GuideSignal.noteSaved);
-    await HapticFeedback.lightImpact();
+    await Haptics.lightImpact();
     // Two notes left of the free ten: the moment to mention unlimited notes,
     // before the limit refuses one rather than after.
     unawaited(requestNoteMomentIfNear(container));
@@ -528,7 +529,7 @@ class _VerseActionSheet extends ConsumerWidget {
     HighlightColor color,
     HighlightColor? existing,
   ) async {
-    await HapticFeedback.lightImpact();
+    await Haptics.lightImpact();
     final repo = ref.read(notesRepositoryProvider);
     final guide = ref.read(tourControllerProvider.notifier);
 
@@ -626,7 +627,7 @@ class _VerseActionSheet extends ConsumerWidget {
             ),
           );
       ref.invalidate(bookmarksProvider);
-      await HapticFeedback.lightImpact();
+      await Haptics.lightImpact();
     } on SyncRejectedException catch (e) {
       if (context.mounted) {
         ScaffoldMessenger.of(

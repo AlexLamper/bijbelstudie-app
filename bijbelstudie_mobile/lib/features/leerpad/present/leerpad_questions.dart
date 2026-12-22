@@ -10,6 +10,7 @@ import '../../../core/ui/pressable.dart';
 import '../../learn/present/answer_feedback.dart';
 import '../../learn/present/learn_ui.dart';
 import '../domain/leerpad_models.dart';
+import '../../../core/ui/haptics.dart';
 
 /// The graded steps of a lesson: choose, put in order, connect. Each view owns
 /// its picks and reports once, on "Controleer"; after that the runner passes `locked: true`.
@@ -603,7 +604,7 @@ class _MatchViewState extends State<MatchView> with TickerProviderStateMixin {
       vsync: this,
       duration: _dur(context, const Duration(milliseconds: 340)),
     )..forward();
-    unawaited(HapticFeedback.lightImpact());
+    unawaited(Haptics.lightImpact());
   }
 
   bool _linkRight(int left) =>

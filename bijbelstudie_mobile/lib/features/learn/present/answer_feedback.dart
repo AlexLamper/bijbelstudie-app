@@ -7,6 +7,7 @@ import 'package:flutter/services.dart';
 import '../../../core/sound/app_sound.dart';
 import '../../../core/theme/app_theme.dart';
 import 'learn_ui.dart';
+import '../../../core/ui/haptics.dart';
 
 /// How an answer lands, the same in the interactive lessons, the practice
 /// rounds, the part tests and the herhaling: a sound, a vibration, and a panel
@@ -22,19 +23,19 @@ void answerFeel(bool correct, {int combo = 0}) {
   final hot = correct && combo >= answerComboFrom;
   AppSound.play(hot ? AppSfx.combo : (correct ? AppSfx.correct : AppSfx.wrong));
   if (correct) {
-    unawaited(HapticFeedback.mediumImpact());
+    unawaited(Haptics.mediumImpact());
     if (hot) {
       Timer(
         const Duration(milliseconds: 120),
-        () => unawaited(HapticFeedback.lightImpact()),
+        () => unawaited(Haptics.lightImpact()),
       );
     }
     return;
   }
-  unawaited(HapticFeedback.heavyImpact());
+  unawaited(Haptics.heavyImpact());
   Timer(
     const Duration(milliseconds: 110),
-    () => unawaited(HapticFeedback.heavyImpact()),
+    () => unawaited(Haptics.heavyImpact()),
   );
 }
 

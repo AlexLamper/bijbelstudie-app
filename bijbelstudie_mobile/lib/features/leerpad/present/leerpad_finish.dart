@@ -7,6 +7,7 @@ import 'package:flutter/services.dart';
 import '../../../core/sound/app_sound.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../learn/present/learn_ui.dart';
+import '../../../core/ui/haptics.dart';
 
 /// The end of a lesson, told in a picture: a ring that fills to the score, the
 /// XP counting up and confetti when the ring lands.
@@ -67,7 +68,7 @@ class _LessonFinishViewState extends State<LessonFinishView>
       _timers.add(
         Timer(
           Duration(milliseconds: ms),
-          () => unawaited(HapticFeedback.selectionClick()),
+          () => unawaited(Haptics.selectionClick()),
         ),
       );
     }
@@ -81,12 +82,12 @@ class _LessonFinishViewState extends State<LessonFinishView>
 
   void _celebrate() {
     AppSound.play(AppSfx.complete);
-    unawaited(HapticFeedback.heavyImpact());
+    unawaited(Haptics.heavyImpact());
     for (final ms in const [130, 260]) {
       _timers.add(
         Timer(
           Duration(milliseconds: ms),
-          () => unawaited(HapticFeedback.mediumImpact()),
+          () => unawaited(Haptics.mediumImpact()),
         ),
       );
     }

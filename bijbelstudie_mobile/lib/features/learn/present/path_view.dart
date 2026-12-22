@@ -11,6 +11,7 @@ import '../data/learn_models.dart';
 import 'learn_ui.dart';
 import 'path_art/art_layout.dart';
 import 'path_art/path_art_view.dart';
+import '../../../core/ui/haptics.dart';
 
 /// The zigzag, relative to the middle. Repeats every eight nodes.
 const _wave = <double>[0, -48, -70, -40, 12, 56, 62, 30];
@@ -388,11 +389,11 @@ class _NodeState extends State<_Node> with SingleTickerProviderStateMixin {
     // Firmer than a button: a tile should be felt.
     if (node.locked) {
       AppSound.play(AppSfx.locked);
-      unawaited(HapticFeedback.heavyImpact());
+      unawaited(Haptics.heavyImpact());
       if (!MediaQuery.disableAnimationsOf(context)) _shake.forward(from: 0);
     } else {
       AppSound.play(AppSfx.tap);
-      unawaited(HapticFeedback.mediumImpact());
+      unawaited(Haptics.mediumImpact());
     }
     widget.onTap();
   }

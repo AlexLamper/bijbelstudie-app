@@ -22,6 +22,7 @@ import '../domain/tree_state.dart';
 import 'progress_tree_providers.dart';
 import 'tree_analytics.dart';
 import 'tree_view.dart';
+import '../../../core/ui/haptics.dart';
 
 /// The level-up moment.
 ///
@@ -82,7 +83,7 @@ Future<void> _showCelebration(
   if (!reducedMotion) {
     // Gentle, once. `mediumImpact` is the heaviest thing this app does, and it
     // is reserved for exactly this.
-    await HapticFeedback.mediumImpact();
+    await Haptics.mediumImpact();
     await _playChime();
   }
 

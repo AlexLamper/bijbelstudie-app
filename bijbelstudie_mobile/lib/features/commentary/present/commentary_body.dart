@@ -5,6 +5,7 @@ import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
 import '../../settings/data/reading_settings.dart';
 import 'commentary_format.dart';
+import '../../../core/ui/haptics.dart';
 
 /// Paints one commentary entry.
 ///
@@ -161,7 +162,7 @@ class _CommentaryBodyState extends State<CommentaryBody> {
   void _quote(CommentaryBlock block) {
     final text = block.spans.map((span) => span.text).join().trim();
     if (text.isEmpty) return;
-    HapticFeedback.selectionClick();
+    Haptics.selectionClick();
     widget.onQuote?.call(text);
   }
 

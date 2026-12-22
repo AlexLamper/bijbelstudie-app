@@ -8,6 +8,7 @@ import 'package:go_router/go_router.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
 import '../domain/pro_benefits.dart';
+import '../../../core/ui/haptics.dart';
 
 /// `/pro-welkom` - the moment right after Pro is bought or restored.
 ///
@@ -73,11 +74,11 @@ class _ProCelebrationScreenState extends State<ProCelebrationScreen>
       // moment - haptics are not motion.
       _intro.value = 1;
       _burst.value = 1;
-      _haptic(HapticFeedback.mediumImpact);
+      _haptic(Haptics.mediumImpact);
       return;
     }
 
-    _haptic(HapticFeedback.heavyImpact);
+    _haptic(Haptics.heavyImpact);
     _intro
       ..addListener(_onIntroTick)
       ..forward();
@@ -90,7 +91,7 @@ class _ProCelebrationScreenState extends State<ProCelebrationScreen>
   void _onIntroTick() {
     if (_landed || _intro.value < 0.2) return;
     _landed = true;
-    _haptic(HapticFeedback.mediumImpact);
+    _haptic(Haptics.mediumImpact);
   }
 
   /// Haptics are decoration: a device or test host without the platform

@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
@@ -17,6 +16,7 @@ import 'note_row.dart';
 import 'notes_providers.dart';
 import 'sync_rejection_notice.dart';
 import 'verse_action_sheet.dart';
+import '../../../core/ui/haptics.dart';
 
 /// Everything the reader has written down, as a list they can scan.
 ///
@@ -349,7 +349,7 @@ class _BookmarksTab extends ConsumerWidget {
     try {
       await ref.read(notesRepositoryProvider).deleteBookmark(bookmark.id);
       ref.invalidate(bookmarksProvider);
-      await HapticFeedback.selectionClick();
+      await Haptics.selectionClick();
       showTimedSnackBar(
         messenger,
         SnackBar(

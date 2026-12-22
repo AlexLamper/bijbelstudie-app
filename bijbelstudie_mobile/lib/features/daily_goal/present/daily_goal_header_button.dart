@@ -1,7 +1,6 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/theme/app_theme.dart';
@@ -10,6 +9,7 @@ import '../../progress_tree/present/progress_tree_providers.dart';
 import 'daily_goal_providers.dart';
 import 'daily_goal_ring.dart';
 import 'daily_goal_sheet.dart';
+import '../../../core/ui/haptics.dart';
 
 /// Today's reading goal as the third round button in Start's header, beside
 /// vriendenkring and the streak: a ring that fills as the reading clock counts
@@ -40,7 +40,7 @@ class _DailyGoalHeaderButtonState extends ConsumerState<DailyGoalHeaderButton> {
       ScaffoldMessenger.maybeOf(context)?.showSnackBar(
         const SnackBar(content: Text('Dagdoel gehaald. +10 XP.')),
       );
-      unawaited(HapticFeedback.lightImpact().catchError((_) {}));
+      unawaited(Haptics.lightImpact().catchError((_) {}));
       unawaited(ref.read(dailyGoalProvider.notifier).markCelebrated());
     });
   }

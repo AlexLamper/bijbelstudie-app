@@ -23,6 +23,12 @@ import flutter_local_notifications
   /// handler to the callback, so it is held here and read back with `getToken`.
   private var lastDeviceToken: String?
 
+  /// Vibrations for Dart's `lib/core/ui/haptics.dart`. The generators are kept
+  /// and prepared: one that is made and dropped per tick can stay silent.
+  private var hapticsChannel: FlutterMethodChannel?
+  private var impactGenerators: [UIImpactFeedbackGenerator.FeedbackStyle: UIImpactFeedbackGenerator] = [:]
+  private var selectionGenerator: UISelectionFeedbackGenerator?
+
   override func application(
     _ application: UIApplication,
     didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?
@@ -39,7 +45,58 @@ import flutter_local_notifications
     // Opened here rather than on first use, so a push that arrives seconds
     // after launch already has somewhere to go.
     _ = ensureApnsChannel()
+    openHapticsChannel()
     return super.application(application, didFinishLaunchingWithOptions: launchOptions)
+  }
+
+  private func openHapticsChannel() {
+    guard let controller = window?.rootViewController as? FlutterViewController else {
+      return
+    }
+    let channel = FlutterMethodChannel(
+      name: "nl.bijbelstudie/haptics",
+      binaryMessenger: controller.binaryMessenger
+    )
+    channel.setMethodCallHandler { [weak self] call, result in
+      switch call.method {
+      case "selection":
+        self?.selectionTick()
+      case "light":
+        self?.impact(.light)
+      case "medium":
+        self?.impact(.medium)
+      case "heavy":
+        self?.impact(.heavy)
+      default:
+        result(FlutterMethodNotImplemented)
+        return
+      }
+      result(nil)
+    }
+    hapticsChannel = channel
+  }
+
+  private func impact(_ style: UIImpactFeedbackGenerator.FeedbackStyle) {
+    let generator: UIImpactFeedbackGenerator
+    if let existing = impactGenerators[style] {
+      generator = existing
+    } else {
+      if #available(iOS 17.5, *), let view = window?.rootViewController?.view {
+        generator = UIImpactFeedbackGenerator(style: style, view: view)
+      } else {
+        generator = UIImpactFeedbackGenerator(style: style)
+      }
+      impactGenerators[style] = generator
+    }
+    generator.impactOccurred()
+    generator.prepare()
+  }
+
+  private func selectionTick() {
+    let generator = selectionGenerator ?? UISelectionFeedbackGenerator()
+    selectionGenerator = generator
+    generator.selectionChanged()
+    generator.prepare()
   }
 
   /// The channel, created on the Flutter view controller the storyboard already

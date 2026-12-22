@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
@@ -11,6 +10,7 @@ import '../../bible/present/bible_providers.dart';
 import '../../dashboard/data/daily_verse_store.dart';
 import '../../dashboard/present/dashboard_providers.dart';
 import '../../notes/present/note_row.dart';
+import '../../../core/ui/haptics.dart';
 
 /// The hearted daily verses, newest like first.
 ///
@@ -194,7 +194,7 @@ class _FavoriteVerseRow extends ConsumerWidget {
     final removed = like;
 
     await ref.read(dailyVerseStoreProvider.notifier).removeLike(like.reference);
-    await HapticFeedback.selectionClick();
+    await Haptics.selectionClick();
     showTimedSnackBar(
       messenger,
       SnackBar(

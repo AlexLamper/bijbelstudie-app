@@ -17,6 +17,7 @@ import '../../settings/data/reading_settings.dart';
 import '../data/notes_repository.dart';
 import '../domain/note_models.dart';
 import 'notes_providers.dart';
+import '../../../core/ui/haptics.dart';
 
 /// One note: where it is from and when, the note itself, then the verse it
 /// hangs off at a light rule.
@@ -215,7 +216,7 @@ class NoteRow extends ConsumerWidget {
     try {
       await ref.read(notesRepositoryProvider).deleteNote(note);
       ref.invalidate(listProvider);
-      await HapticFeedback.selectionClick();
+      await Haptics.selectionClick();
       showTimedSnackBar(
         messenger,
         SnackBar(
