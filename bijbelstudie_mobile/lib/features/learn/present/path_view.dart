@@ -438,6 +438,8 @@ class _NodeState extends State<_Node> with SingleTickerProviderStateMixin {
         child: PressDown(
           edge: edgeOf(fill),
           radius: shape,
+          depth: 8,
+          pressedScale: 0.93,
           onTap: _tap,
           child: Container(
             width: size,
