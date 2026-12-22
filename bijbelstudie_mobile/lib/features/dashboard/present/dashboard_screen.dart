@@ -133,12 +133,12 @@ class _DashboardBody extends ConsumerWidget {
           title: greetingFor(data.name, email: data.email),
           subtitle: dutchLongDate(),
           topInset: MediaQuery.of(context).padding.top,
-          // Tighter than the shared default: the greeting block sits as close
-          // under the status bar as it can, which is what buys the verse card
-          // below its room.
+          // Tighter than the shared default: the header sits as close under the
+          // status bar as it can, which is what buys the verse card below its
+          // room.
           topPadding: 8,
           bottomPadding: 14,
-          titleMaxLines: 2,
+          titleOneLine: true,
           trailing: HomeHeaderActions(
             streak: HomeStreakIndicator(
               // The echo of a write in this session wins over this payload

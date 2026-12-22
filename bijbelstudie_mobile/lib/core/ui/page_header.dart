@@ -23,6 +23,7 @@ class PageHeader extends StatelessWidget {
     this.topPadding = defaultTopPadding,
     this.bottomPadding = 14,
     this.titleMaxLines = 1,
+    this.titleOneLine = false,
   });
 
   /// Top padding every screen uses, below any [topInset], unless it asks for
@@ -67,6 +68,10 @@ class PageHeader extends StatelessWidget {
 
   final int titleMaxLines;
 
+  /// Keeps the title on one line beside [trailing]: one too long for the room
+  /// (a long name, large text) shrinks instead of wrapping.
+  final bool titleOneLine;
+
   /// The subtitle / meta style, public so a screen can match it.
   static TextStyle get metaStyle => AppTheme.caption.copyWith(
         fontSize: metaFontSize,
@@ -80,12 +85,18 @@ class PageHeader extends StatelessWidget {
 
     final titleText = Semantics(
       header: true,
-      child: Text(
-        title,
-        style: AppTheme.displaySmall,
-        maxLines: titleMaxLines,
-        overflow: TextOverflow.ellipsis,
-      ),
+      child: titleOneLine
+          ? FittedBox(
+              fit: BoxFit.scaleDown,
+              alignment: Alignment.centerLeft,
+              child: Text(title, style: AppTheme.displaySmall, maxLines: 1, softWrap: false),
+            )
+          : Text(
+              title,
+              style: AppTheme.displaySmall,
+              maxLines: titleMaxLines,
+              overflow: TextOverflow.ellipsis,
+            ),
     );
 
     final titleChildren = <Widget>[
@@ -149,7 +160,7 @@ class PageHeader extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.center,
         children: [
           Expanded(child: textBlock),
-          const SizedBox(width: 12),
+          SizedBox(width: titleOneLine ? 8 : 12),
           trailing!,
         ],
       );
@@ -169,7 +180,7 @@ class PageHeader extends StatelessWidget {
             padding: EdgeInsets.fromLTRB(
               horizontalInset,
               topPadding + topInset,
-              horizontalInset,
+              titleOneLine ? 16 : horizontalInset,
               below == null ? bottomPadding : 0,
             ),
             child: textBlock,

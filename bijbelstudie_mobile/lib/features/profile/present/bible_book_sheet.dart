@@ -7,10 +7,9 @@ import '../../../core/ui/app_widgets.dart';
 import '../../learn/present/learn_ui.dart';
 import '../domain/bible_progress.dart';
 import '../domain/bookcase.dart';
-import 'bible_book_groups.dart';
 
 /// Opens the sheet for one book: how far along it is, a button to carry on
-/// reading, and every chapter as a tappable cell. [leeslint] is the chapter the
+/// reading, and every chapter as a tappable number. [leeslint] is the chapter the
 /// reading ribbon lies at when this is the current book. [onRead] gets the
 /// chapter to open after the sheet has closed itself.
 Future<void> showShelfBookSheet(
@@ -46,60 +45,47 @@ class _BookSheet extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final group = BibleBookGroup.all.firstWhere((g) => g.books.contains(book.name)).label;
-    final share = book.readCount / math.max(1, book.chapters);
     final next = leeslint ?? (book.completed ? 1 : firstUnreadChapter(book));
     final cta = book.completed ? 'Lees ${book.name} opnieuw' : 'Lees ${book.name} $next';
+    final chapters = '${book.chapters} ${book.chapters == 1 ? 'hoofdstuk' : 'hoofdstukken'}';
     final status = book.completed
-        ? 'Uit: alle ${book.chapters} hoofdstukken gelezen'
+        ? 'Uit, $chapters'
         : book.started
-            ? '${book.readCount} van ${book.chapters} hoofdstukken gelezen'
-            : 'Nog niet begonnen, ${book.chapters} ${book.chapters == 1 ? 'hoofdstuk' : 'hoofdstukken'}';
+            ? '${book.readCount} van $chapters gelezen'
+            : chapters;
     final media = MediaQuery.of(context);
     final scale = media.textScaler.scale(1).clamp(1.0, 1.8);
 
     return ConstrainedBox(
       constraints: BoxConstraints(maxHeight: media.size.height * 0.86),
       child: SingleChildScrollView(
-        padding: EdgeInsets.fromLTRB(20, 0, 20, 20 + media.padding.bottom),
+        padding: EdgeInsets.fromLTRB(24, 0, 24, 24 + media.padding.bottom),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            Text(group.toUpperCase(), style: AppTheme.groupLabel),
-            const SizedBox(height: 2),
             Semantics(
               header: true,
-              child: Text(book.name, style: AppTheme.screenTitle.copyWith(fontSize: 26)),
+              child: Text(book.name, style: AppTheme.displayMedium),
             ),
-            const SizedBox(height: 4),
-            Text(status, style: AppTheme.caption.copyWith(fontSize: 13)),
-            const SizedBox(height: 12),
-            SiteProgressBar(value: share, height: 8),
+            Text(status, style: AppTheme.bodyMuted),
+            const SizedBox(height: 20),
+            LearnButton(label: cta, raised: true, onPressed: () => onRead(next)),
             const SizedBox(height: 16),
-            LearnButton(
-              label: cta,
-              leading: Icons.play_arrow_rounded,
-              raised: true,
-              onPressed: () => onRead(next),
-            ),
-            const SizedBox(height: 18),
-            Semantics(header: true, child: Text('Hoofdstukken', style: AppTheme.displayTitle)),
-            const SizedBox(height: 10),
             LayoutBuilder(
               builder: (context, constraints) {
                 // As many cells as fit, then stretched to the edge.
-                const gap = 8.0;
+                const gap = 6.0;
                 final cols = math.max(1, ((constraints.maxWidth + gap) / (44 * scale + gap)).floor());
                 final cell = (constraints.maxWidth - gap * (cols - 1)) / cols;
                 return Wrap(
                   spacing: gap,
-                  runSpacing: 6,
+                  runSpacing: gap,
                   children: [
                     for (var n = 1; n <= book.chapters; n++)
                       _ChapterCell(
                         number: n,
                         width: cell,
-                        height: 40 * scale,
+                        height: 44 * scale,
                         read: book.isRead(n),
                         next: n == leeslint,
                         onTap: () => onRead(n),
@@ -138,14 +124,6 @@ class _ChapterCell extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    const readFill = Color(0xFF0F766E);
-    final face = read ? readFill : AppTheme.surface;
-    final line = next ? AppTheme.flame : (read ? readFill : AppTheme.rule);
-    final edge = next
-        ? edgeOf(AppTheme.flame)
-        : read
-            ? const Color(0xFF0A4F49)
-            : AppTheme.ruleStrong;
     final radius = BorderRadius.circular(10);
     return Semantics(
       button: true,
@@ -153,27 +131,26 @@ class _ChapterCell extends StatelessWidget {
       label: '$bookName $number, ${read ? 'gelezen' : 'nog niet gelezen'}'
           '${next ? ', hier ligt je leeslint' : ''}',
       onTap: onTap,
-      child: SizedBox(
-        width: width,
-        child: PressDown(
-          depth: 3,
-          radius: radius,
-          edge: edge,
+      child: Material(
+        color: read ? AppTheme.tealSoft : Colors.transparent,
+        shape: RoundedRectangleBorder(
+          borderRadius: radius,
+          side: next ? BorderSide(color: AppTheme.teal, width: 1.5) : BorderSide.none,
+        ),
+        child: InkWell(
+          borderRadius: radius,
           onTap: AppHaptics.tap(onTap),
-          child: Container(
+          child: SizedBox(
+            width: width,
             height: height,
-            alignment: Alignment.center,
-            decoration: BoxDecoration(
-              color: face,
-              borderRadius: radius,
-              border: Border.all(color: line, width: next ? 2 : 1),
-            ),
-            child: Text(
-              '$number',
-              style: AppTheme.bodyStrong.copyWith(
-                fontSize: 13.5,
-                color: read ? Colors.white : AppTheme.ink,
-                fontFeatures: const [FontFeature.tabularFigures()],
+            child: Center(
+              child: Text(
+                '$number',
+                style: AppTheme.bodyStrong.copyWith(
+                  fontWeight: read || next ? FontWeight.w600 : FontWeight.w400,
+                  color: AppTheme.ink,
+                  fontFeatures: const [FontFeature.tabularFigures()],
+                ),
               ),
             ),
           ),
