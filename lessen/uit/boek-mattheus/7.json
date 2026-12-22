@@ -1,0 +1,38 @@
+{"title":"Het huis op de rots","chapter":7,"book":"Mattheüs","steps":[
+ {"t":"info","stage":"Context","title":"Het slot van de Bergrede","body":"Jezus rondt zijn toespraak af. Hij spreekt over oordelen, vragen aan God en kiezen. Aan het eind staat de vraag: wat doe je met wat je gehoord hebt?","facts":[
+  {"icon":"search","label":"Oordelen","value":"Hier: hard over een ander vonnissen"},
+  {"icon":"scroll","label":"Profeet","value":"Iemand die namens God zegt te spreken"},
+  {"icon":"house","label":"Rots","value":"Een vaste ondergrond om op te bouwen"}]},
+ {"t":"mc","stage":"Context","id":"boek-mattheus_7_context","kind":"Meerkeuze","q":"Wat is een profeet?","options":["Iemand die belasting int","Iemand die huizen bouwt","Iemand die namens God spreekt"],"answer":2,"exp":"Jezus waarschuwt later voor mensen die dat alleen maar doen alsof.","passage":{"chapter":7,"from":15,"to":15}},
+ {"t":"journey","stage":"Verhaallijn","title":"Luister mee op de berg","scenes":[
+  {"title":"Balk en splinter","ref":"Mattheüs 7:1-6","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"verse","passage":{"chapter":7,"from":1,"to":2}},
+   {"k":"text","text":"Jezus gebruikt een overdreven beeld: je ziet een splinter bij een ander, maar niet de balk in je eigen oog."},
+   {"k":"text","text":"Kijk eerst naar jezelf. Daarna kun je een ander helpen."},
+   {"k":"text","text":"Toch hoor je ook te onderscheiden: wat heilig is, gooi je niet zomaar weg aan wie het vertrapt."},
+   {"k":"ask","q":"Wat moet je volgens Jezus eerst doen?","options":["De fout van de ander vertellen","Naar je eigen fouten kijken","Zwijgen over alles"],"answer":1,"reply":"Eerst de balk uit je eigen oog, dan zie je scherp genoeg om te helpen."}]},
+  {"title":"Vraag, zoek, klop","ref":"Mattheüs 7:7-12","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"verse","passage":{"chapter":7,"from":7,"to":7}},
+   {"k":"text","text":"Een vader geeft zijn kind geen steen als het om brood vraagt. Hoeveel te meer geeft de Vader in de hemel goede dingen."},
+   {"k":"text","text":"Dan volgt de bekende regel: doe voor anderen wat je wilt dat zij voor jou doen. Daarin komen de wet en de profeten samen."},
+   {"k":"ask","q":"Waarom noemt Jezus een vader en zijn kind?","options":["Om te laten zien hoe graag God goede dingen geeft","Om te zeggen dat kinderen niet mogen vragen","Om het werk van een bakker uit te leggen"],"answer":0,"reply":"Gewone ouders geven al goede dingen. God is nog veel beter."}]},
+  {"title":"Smalle weg, goede vrucht","ref":"Mattheüs 7:13-20","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Er is een brede weg die naar de ondergang leidt, en een smalle weg naar het leven. Jezus roept op de smalle poort te nemen."},
+   {"k":"text","text":"Pas op voor valse profeten: schapen van buiten, wolven van binnen."},
+   {"k":"verse","passage":{"chapter":7,"from":16,"to":17}}]},
+  {"title":"Niet alleen woorden","ref":"Mattheüs 7:21-23","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Alleen Heer zeggen is niet genoeg. Het gaat erom de wil van de Vader te doen."},
+   {"k":"text","text":"Zelfs wie grote daden in zijn naam deed, kan te horen krijgen: Ik heb u nooit gekend."}]},
+  {"title":"Twee bouwers","ref":"Mattheüs 7:24-29","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Wie de woorden van Jezus hoort en doet, is als een verstandige man die op een rots bouwt. Bij storm blijft het huis staan."},
+   {"k":"text","text":"Wie hoort maar niet doet, bouwt op zand. Dat huis stort in."},
+   {"k":"verse","passage":{"chapter":7,"from":28,"to":29}},
+   {"k":"text","text":"De mensen zijn verbaasd: Hij spreekt met eigen gezag."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-mattheus_7_volgorde","q":"Zet de beelden in de goede volgorde","items":["De balk en de splinter","Vragen, zoeken en kloppen","De smalle poort","Het huis op de rots"],"exp":"Oordelen (1-5), bidden (7-11), de twee wegen (13-14) en de bouwers (24-27).","passage":{"chapter":7,"from":1,"to":29}},
+ {"t":"read","stage":"Lezen","wise":"Lees het verhaal van de twee bouwers. Beide horen dezelfde woorden. Wat maakt het verschil?","passages":[{"chapter":7,"from":24,"to":29}]},
+ {"t":"mc","stage":"Begrip","id":"boek-mattheus_7_rots","kind":"Denkvraag","q":"Wat is het verschil tussen de twee bouwers?","options":["De een krijgt storm en de ander niet","De een doet wat hij hoort en de ander niet","De een is rijk en de ander arm"],"answer":1,"exp":"Beiden horen en beiden krijgen storm. Alleen doen geeft stevigheid (7:24-27).","passage":{"chapter":7,"from":24,"to":26}},
+ {"t":"mc","stage":"Begrip","id":"boek-mattheus_7_vrucht","kind":"Meerkeuze","q":"Waaraan kun je valse profeten herkennen?","options":["Aan hun vruchten: wat ze voortbrengen","Aan de kleur van hun kleding","Aan de lengte van hun toespraken"],"answer":0,"exp":"Een slechte boom geeft slechte vrucht (7:16-20).","passage":{"chapter":7,"from":16,"to":20}},
+ {"t":"mc","stage":"Begrip","id":"boek-mattheus_7_gezag","kind":"Meerkeuze","q":"Waarom verbazen de mensen zich aan het slot?","options":["Jezus spreekt heel zacht","Jezus leest alleen voor uit een boek","Jezus leert met eigen gezag"],"answer":2,"exp":"Hij spreekt anders dan hun schriftgeleerden (7:28-29).","passage":{"chapter":7,"from":28,"to":29}},
+ {"t":"match","stage":"Begrip","id":"boek-mattheus_7_koppel","pairs":[["Balk","de eigen fout"],["Wolf","een valse profeet"],["Zand","horen zonder doen"]],"exp":"Drie beelden uit het slot van de toespraak (3, 15, 26).","passage":{"chapter":7,"from":3,"to":26}},
+ {"t":"info","stage":"Verdieping","title":"Jakobus zegt het ook","body":"De brief van Jakobus klinkt op veel plekken als de Bergrede. Daar staat dat je het woord niet alleen moet horen, maar ook doen.","passages":[{"book":"Jakobus","chapter":1,"from":22,"to":22}]},
+ {"t":"reflect","stage":"Verdieping","q":"Welk woord uit de Bergrede zou jij deze week in praktijk kunnen brengen?"}]}

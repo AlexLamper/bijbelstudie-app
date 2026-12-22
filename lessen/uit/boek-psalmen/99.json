@@ -1,0 +1,33 @@
+{"title":"Heilig is Hij","chapter":99,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een heilige Koning","body":"Heilig betekent: helemaal anders en zuiver, ver boven mensen. Dat woord keert als een refrein terug. Toch is deze God ook aanspreekbaar.","facts":[
+  {"icon":"crown","label":"God","value":"Koning die recht liefheeft"},
+  {"icon":"house","label":"Cherubs","value":"Hemelse wezens, ook afgebeeld op de ark"},
+  {"icon":"people","label":"Voorbeelden","value":"Mozes, Aäron en Samuël"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_99_context","kind":"Meerkeuze","q":"Welk woord keert in deze psalm steeds terug over God?","options":["Hij is moe","Hij is heilig","Hij is ver vertrokken"],"answer":1,"exp":"Drie keer klinkt dat Hij heilig is (99:3, 5, 9).","passage":{"chapter":99,"from":5,"to":5}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 99","scenes":[
+  {"title":"Op zijn troon","ref":"Psalm 99:1-3","icon":"crown","place":"Zion","visual":"none","beats":[
+   {"k":"text","text":"De HEER regeert en zit boven de cherubs. De volken beven en de aarde schudt."},
+   {"k":"text","text":"Hij is groot in Sion en staat tegelijk boven alle volken."},
+   {"k":"verse","passage":{"chapter":99,"from":3,"to":3}}]},
+  {"title":"Een Koning die recht wil","ref":"Psalm 99:4-5","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Zijn kracht gaat samen met liefde voor recht. Hij heeft in zijn volk gezorgd voor wat eerlijk is."},
+   {"k":"text","text":"Daarom mag men voor zijn voetbank buigen, de plek aan zijn voeten."},
+   {"k":"verse","passage":{"chapter":99,"from":4,"to":4}},
+   {"k":"ask","q":"Waarvan houdt deze Koning?","options":["Van recht","Van oorlog","Van pracht en praal"],"answer":0,"reply":"Gods macht is geen willekeur. Hij wil dat er recht gedaan wordt."}]},
+  {"title":"Zij riepen, Hij antwoordde","ref":"Psalm 99:6-7","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu noemt de dichter drie mensen uit het verleden: Mozes, Aäron en Samuël. Zij riepen de HEER aan en Hij verhoorde hen."},
+   {"k":"text","text":"Hij sprak vanuit een wolkkolom, en zij hielden zich aan wat Hij had opgedragen."},
+   {"k":"verse","passage":{"chapter":99,"from":6,"to":6}},
+   {"k":"ask","q":"Waarom noemt de dichter Mozes, Aäron en Samuël?","options":["Zij waren de eerste koningen van Israël","Zij bouwden de tempel","Zij laten zien dat de heilige God gebeden hoort"],"answer":2,"reply":"De God voor wie de aarde beeft, luistert wanneer mensen Hem roepen."}]},
+  {"title":"Vergevend en eerlijk","ref":"Psalm 99:8-9","icon":"mountain","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"God vergaf hen, en toch liet Hij verkeerde daden niet zonder gevolg. Beide horen bij Hem."},
+   {"k":"verse","passage":{"chapter":99,"from":8,"to":8}},
+   {"k":"text","text":"Het slot roept op om bij zijn heilige berg te buigen, want de HEER is heilig."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_99_volgorde","q":"Zet de stukken van de psalm in de goede volgorde","items":["God regeert en de aarde beeft","De Koning heeft recht lief","Mozes, Aäron en Samuël baden","Buig bij zijn heilige berg"],"exp":"Van grootheid naar recht, naar gebed en aanbidding.","passage":{"chapter":99,"from":1,"to":9}},
+ {"t":"read","stage":"Lezen","wise":"Zoek de drie plekken waar de psalm Gods heiligheid noemt.","passages":[{"chapter":99,"from":1,"to":9}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_99_vergeven","kind":"Meerkeuze","q":"Hoe ging God om met de fouten van zijn dienaren?","options":["Hij zag ze niet","Hij vergaf, maar liet hun daden niet zomaar gaan","Hij wilde daarna nooit meer met hen spreken"],"answer":1,"exp":"Hij was een vergevende God en vergold toch hun daden (99:8).","passage":{"chapter":99,"from":8,"to":8}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_99_waar","kind":"Waar of onwaar","q":"Omdat God heilig is, luistert Hij volgens de psalm niet naar mensen.","options":["Waar","Onwaar"],"answer":1,"exp":"Mozes, Aäron en Samuël riepen en Hij verhoorde hen (99:6).","passage":{"chapter":99,"from":6,"to":7}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_99_buigen","kind":"Denkvraag","q":"Wat is volgens de psalm een passend antwoord op Gods heiligheid?","options":["Hem verheffen en voor Hem buigen","Proberen zelf net zo machtig te worden","Zo ver mogelijk wegvluchten"],"answer":0,"exp":"Twee keer klinkt de oproep om Hem te verheffen en te buigen (99:5, 9).","passage":{"chapter":99,"from":9,"to":9}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_99_koppel","pairs":[["Cherubs","Gods troon"],["Wolkkolom","God spreekt tot mensen"],["Voetbank","plek om te buigen"]],"exp":"Beelden van troon, nabijheid en eerbied.","passage":{"chapter":99,"from":1,"to":7}},
+ {"t":"info","stage":"Verdieping","title":"Tussen de cherubs","body":"Op het deksel van de ark staan twee cherubs van goud. God zegt tegen Mozes dat Hij hem daar zal ontmoeten en tussen die twee met hem zal spreken.","passages":[{"book":"Exodus","chapter":25,"from":22,"to":22}]},
+ {"t":"reflect","stage":"Verdieping","q":"Hoe ga je om met een God die zowel heel groot als aanspreekbaar is?"}]}

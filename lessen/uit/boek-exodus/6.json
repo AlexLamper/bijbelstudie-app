@@ -1,0 +1,284 @@
+{
+ "title": "Ik ben de HEER",
+ "chapter": 6,
+ "book": "Exodus",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Na de teleurstelling",
+   "body": "Het bezoek aan de farao is mislukt en Mozes heeft geklaagd. In dit hoofdstuk antwoordt God. Daarna volgt een korte lijst met familienamen.",
+   "facts": [
+    {
+     "icon": "book",
+     "label": "De HEER",
+     "value": "Zo geven veel vertalingen Gods eigen naam weer"
+    },
+    {
+     "icon": "hand",
+     "label": "Verbond",
+     "value": "Een plechtige afspraak; God had die met Abraham, Izak en Jakob"
+    },
+    {
+     "icon": "family",
+     "label": "Geslachtsregister",
+     "value": "Een lijst die laat zien wie van wie afstamt"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-exodus_6_context",
+   "kind": "Meerkeuze",
+   "q": "Hoe stond het ervoor aan het eind van hoofdstuk 5?",
+   "options": [
+    "Het volk was vrij en vierde feest",
+    "Het werk was zwaarder en Mozes klaagde",
+    "De farao had het volk weggestuurd"
+   ],
+   "answer": 1,
+   "exp": "Daarop geeft God nu antwoord.",
+   "passage": {
+    "chapter": 6,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Exodus 6",
+   "scenes": [
+    {
+     "title": "God herhaalt zijn belofte",
+     "ref": "Exodus 6:1-3",
+     "icon": "book",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God begint met wie Hij is: Ik ben de HEER. Aan Abraham, Izak en Jakob verscheen Hij als God de Almachtige."
+      },
+      {
+       "k": "text",
+       "text": "Met hen sloot Hij een verbond. Hij beloofde hun het land Kanaän, waar zij als vreemdelingen woonden."
+      },
+      {
+       "k": "text",
+       "text": "Nu heeft Hij het kreunen van Israël gehoord en denkt Hij aan die afspraak."
+      }
+     ]
+    },
+    {
+     "title": "Ik zal",
+     "ref": "Exodus 6:4-7",
+     "icon": "hand",
+     "place": "Kanaän",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan volgen beloften die bijna allemaal met Ik zal beginnen. God zal het volk bevrijden uit het zware werk en uit de slavernij."
+      },
+      {
+       "k": "text",
+       "text": "Hij zal hen aannemen als zijn volk en hun God zijn. En Hij zal hen in het beloofde land brengen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat belooft God meer dan alleen bevrijding?",
+       "options": [
+        "Dat zij zijn volk worden en Hij hun God",
+        "Dat Egypte hun eigen land wordt",
+        "Dat zij nooit meer hoeven te werken"
+       ],
+       "answer": 0,
+       "reply": "God haalt hen niet alleen ergens uit. Hij wil ook met hen verbonden zijn."
+      }
+     ]
+    },
+    {
+     "title": "Niemand luistert",
+     "ref": "Exodus 6:8-12",
+     "icon": "question",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes vertelt dit aan het volk. Maar ze luisteren niet. Ze zijn te moedeloos en het werk is te zwaar."
+      },
+      {
+       "k": "text",
+       "text": "Toch stuurt God hem weer naar de farao. Mozes werpt tegen: mijn eigen volk luistert niet eens, en ik spreek slecht."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom luistert het volk niet naar Mozes?",
+       "options": [
+        "Ze begrijpen zijn taal niet",
+        "Ze zijn moedeloos door de zware slavernij",
+        "Ze hebben een andere leider gekozen"
+       ],
+       "answer": 1,
+       "reply": "Wie zo uitgeput is, kan mooie beloften moeilijk geloven. God gaat toch verder."
+      }
+     ]
+    },
+    {
+     "title": "Wie zijn die twee?",
+     "ref": "Exodus 6:13-30",
+     "icon": "family",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Midden in het verhaal staat een familielijst. Ze begint bij Ruben en Simeon en blijft dan lang bij Levi."
+      },
+      {
+       "k": "text",
+       "text": "Zo zie je waar Mozes en Aäron vandaan komen. Hun ouders heten Amram en Jochebed. Ook Aärons zonen en kleinzoon Pinehas worden genoemd."
+      },
+      {
+       "k": "text",
+       "text": "De lijst zegt: dit zijn gewone mensen uit Israël, met een bekende familie. Daarna gaat het verhaal verder waar het was: bij de twijfel van Mozes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-exodus_6_volgorde",
+   "q": "Zet de stappen van dit hoofdstuk in de goede volgorde",
+   "items": [
+    "God belooft het volk te bevrijden",
+    "Het volk luistert niet naar Mozes",
+    "De familie van Mozes wordt genoemd",
+    "Mozes vraagt hoe de farao zal luisteren"
+   ],
+   "exp": "Eerst de beloften (5-7), dan het volk (8), de familielijst (13-26) en de vraag van Mozes (29).",
+   "passage": {
+    "chapter": 6,
+    "from": 1,
+    "to": 29
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Tel hoe vaak God in dit stuk zegt wat Hij zal doen.",
+   "passages": [
+    {
+     "chapter": 6,
+     "from": 1,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_6_verbond",
+   "kind": "Meerkeuze",
+   "q": "Waaraan denkt God als Hij het volk hoort kreunen?",
+   "options": [
+    "Aan de fouten van de farao",
+    "Aan zijn verbond met de voorouders",
+    "Aan de stenen die het volk maakte"
+   ],
+   "answer": 1,
+   "exp": "God had Abraham, Izak en Jakob een belofte gedaan (vers 3-4).",
+   "passage": {
+    "chapter": 6,
+    "from": 3,
+    "to": 4
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_6_tf",
+   "kind": "Waar of onwaar",
+   "q": "Het volk is meteen blij met de nieuwe beloften.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Ze luisteren niet, door moedeloosheid en zwaar werk (vers 8).",
+   "passage": {
+    "chapter": 6,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_6_lijst",
+   "kind": "Denkvraag",
+   "q": "Waarom staat de familielijst hier?",
+   "options": [
+    "Om te laten zien wie Mozes en Aäron zijn",
+    "Om te tellen hoeveel soldaten er zijn",
+    "Om de koningen van Egypte te noemen"
+   ],
+   "answer": 0,
+   "exp": "Na de lijst staat uitdrukkelijk dat dit de Aäron en Mozes zijn die God stuurde (vers 25-26).",
+   "passage": {
+    "chapter": 6,
+    "from": 25,
+    "to": 26
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-exodus_6_koppel",
+   "pairs": [
+    [
+     "Abraham, Izak en Jakob",
+     "kregen Gods belofte"
+    ],
+    [
+     "Amram en Jochebed",
+     "zijn de ouders van Mozes"
+    ],
+    [
+     "Pinehas",
+     "is een zoon van Eleazar"
+    ]
+   ],
+   "exp": "De belofte (2-3), de ouders (19) en Pinehas (24).",
+   "passage": {
+    "chapter": 6,
+    "from": 2,
+    "to": 24
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een uitgestrekte arm",
+   "body": "God zegt dat Hij het volk zal verlossen met een uitgestrekte arm. Dat is beeldtaal voor zijn grote kracht. Het woord verlossen betekent vrijmaken. Later in de Bijbel wordt vaak naar deze bevrijding teruggekeken.",
+   "passages": [
+    {
+     "book": "Deuteronomium",
+     "chapter": 26,
+     "from": 8,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Het volk was te moe om te hopen. Wat helpt jou als goede woorden even niet binnenkomen?"
+  }
+ ]
+}

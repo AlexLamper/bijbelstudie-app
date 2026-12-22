@@ -1,0 +1,28 @@
+{"title":"Reukwerk, water en olie","chapter":30,"book":"Exodus","steps":[
+{"t":"info","stage":"Context","title":"Wat je ruikt en voelt","body":"De dienst in de tent spreekt ook de zintuigen aan. Er is geur van reukwerk, water om te wassen en olie om te zalven. Daartussen staat een regel over geld bij een volkstelling.","facts":[{"icon":"star","label":"Reukwerk","value":"Geurige kruiden die op een altaar branden"},{"icon":"water","label":"Wasvat","value":"Een koperen bak met water"},{"icon":"hand","label":"Sikkel","value":"Een gewicht aan zilver, gebruikt als geld"}]},
+{"t":"mc","stage":"Context","id":"boek-exodus_30_context","kind":"Meerkeuze","q":"Wat is reukwerk?","options":["Water om mee te wassen","Geurige kruiden die verbrand worden","Geld voor de telling"],"answer":1,"exp":"Reukwerk geeft een geur als het brandt.","passage":{"chapter":30,"from":7,"to":8}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Exodus 30","scenes":[
+{"title":"Een klein gouden altaar","ref":"Exodus 30:1-10","icon":"star","place":null,"visual":"none","beats":[
+{"k":"text","text":"Voor de voorhang komt een tweede altaar, met goud bedekt. Er worden geen dieren op geofferd, alleen reukwerk."},
+{"k":"text","text":"Aaron brandt het in de morgen en in de avond, als hij de lampen verzorgt."},
+{"k":"text","text":"Eens per jaar doet hij met bloed verzoening over dit altaar."},
+{"k":"ask","q":"Wat komt er op dit altaar?","options":["Stieren en rammen","Reukwerk","Brood en wijn"],"answer":1,"reply":"Het grote koperen altaar buiten is voor de dieren. Dit is voor de geur."}]},
+{"title":"Ieder hetzelfde bedrag","ref":"Exodus 30:11-16","icon":"people","place":null,"visual":"none","beats":[
+{"k":"text","text":"Bij een telling geeft elke man van twintig jaar en ouder een halve sikkel, tot verzoening voor zijn leven."},
+{"k":"text","text":"Een rijke betaalt niet meer en een arme niet minder."},
+{"k":"verse","passage":{"chapter":30,"from":15,"to":15}},
+{"k":"ask","q":"Hoeveel betaalt een rijke vergeleken met een arme?","options":["Precies evenveel","Twee keer zoveel","Alleen de arme betaalt"],"answer":0,"reply":"Voor God is het leven van de een niet meer waard dan dat van de ander."}]},
+{"title":"Wassen voor de dienst","ref":"Exodus 30:17-21","icon":"water","place":null,"visual":"none","beats":[
+{"k":"text","text":"Tussen de tent en het grote altaar komt een koperen wasvat."},
+{"k":"text","text":"Voordat de priesters naar binnen gaan of bij het altaar dienen, wassen ze hun handen en voeten. Het is een ernstige zaak: hun leven hangt ervan af."}]},
+{"title":"Niet om na te maken","ref":"Exodus 30:22-38","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Mozes krijgt een recept voor zalfolie, met mirre, kaneel en andere kruiden. Daarmee worden de tent, de voorwerpen en de priesters gezalfd."},
+{"k":"text","text":"Ook het reukwerk heeft een eigen samenstelling."},
+{"k":"text","text":"Niemand mag die mengsels namaken voor zichzelf. Daarop staat een zware straf. Wat heilig is, is geen parfum voor thuis."}]}]},
+{"t":"read","stage":"Lezen","wise":"Let bij het geld op wat rijk en arm gemeen hebben, en bij het water op het moment van wassen.","passages":[{"chapter":30,"from":11,"to":21}]},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_30_gelijk","kind":"Denkvraag","q":"Wat zegt het gelijke bedrag bij de telling?","options":["Iedereen heeft evenveel verzoening nodig","Armen tellen niet mee","Rijkdom is verboden"],"answer":0,"exp":"Rijk en arm geven hetzelfde voor hun leven (30:15).","passage":{"chapter":30,"from":15,"to":15}},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_30_thuis","kind":"Waar of onwaar","q":"Een Israëliet mag de heilige zalfolie thuis namaken.","options":["Waar","Onwaar"],"answer":1,"exp":"De olie is alleen voor het heiligdom (30:32-33).","passage":{"chapter":30,"from":32,"to":33}},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_30_geld","kind":"Meerkeuze","q":"Waarvoor wordt het geld van de telling gebruikt?","options":["Voor een huis voor Mozes","Voor wapens","Voor de dienst van de tent"],"answer":2,"exp":"Het geld gaat naar de tent van samenkomst (30:16).","passage":{"chapter":30,"from":16,"to":16}},
+{"t":"match","stage":"Begrip","id":"boek-exodus_30_koppel","pairs":[["Reukaltaar","staat voor de voorhang"],["Wasvat","handen en voeten wassen"],["Zalfolie","tent en priesters zalven"]],"exp":"Drie dingen met elk een eigen doel (30:6, 19, 30).","passage":{"chapter":30,"from":6,"to":30}},
+{"t":"info","stage":"Verdieping","title":"Gebed als reukwerk","body":"Psalm 141 vergelijkt een gebed met reukwerk dat opstijgt. In Openbaring komt dat beeld terug bij de gebeden van de gelovigen.","passages":[{"book":"Psalmen","chapter":141,"from":2,"to":2},{"book":"Openbaring","chapter":5,"from":8,"to":8}]},
+{"t":"reflect","stage":"Verdieping","q":"Een geur kan je ergens aan herinneren. Wat helpt jou om stil te staan bij wat echt belangrijk is?"}]}

@@ -1,0 +1,33 @@
+{"title":"De laatste avond","chapter":22,"book":"Lukas","steps":[
+{"t":"info","stage":"Context","title":"Het paasfeest","body":"Het is bijna Pascha. De Joden denken dan terug aan de bevrijding uit Egypte. Zij eten een feestmaaltijd met onder meer lam, brood zonder gist en wijn.","facts":[{"icon":"food","label":"Pascha","value":"Feest van de uittocht uit Egypte"},{"icon":"warning","label":"Gevaar","value":"De leiders zoeken een manier om Jezus zonder oproer te pakken"}]},
+{"t":"mc","stage":"Context","id":"boek-lukas_22_context","kind":"Meerkeuze","q":"Waaraan denken de Joden bij het Pascha?","options":["Aan de bouw van de tempel","Aan de bevrijding uit Egypte","Aan de geboorte van David"],"answer":1,"exp":"Juist bij dit feest van bevrijding eet Jezus zijn laatste maaltijd met de twaalf.","passage":{"chapter":22,"from":1,"to":1}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Lukas 22","scenes":[
+{"title":"Verraad en voorbereiding","ref":"Lukas 22:1-13","icon":"house","place":"Jeruzalem","visual":"photo","beats":[
+{"k":"text","text":"Judas, een van de twaalf, gaat naar de priesters. Lukas zegt dat de satan in hem is gevaren. Voor geld wil hij Jezus uitleveren."},
+{"k":"text","text":"Petrus en Johannes maken het paasmaal klaar. Zij volgen een man met een waterkruik en vinden een grote bovenzaal, zoals Jezus had gezegd."}]},
+{"title":"Brood en beker","ref":"Lukas 22:14-30","icon":"food","place":null,"visual":"none","beats":[
+{"k":"text","text":"Jezus zegt dat Hij ernaar verlangd heeft dit maal met hen te eten voordat Hij lijdt."},
+{"k":"verse","passage":{"chapter":22,"from":19,"to":20}},
+{"k":"text","text":"Aan tafel is ook de verrader. En de leerlingen krijgen ruzie over wie van hen de belangrijkste is."},
+{"k":"text","text":"Jezus zegt: bij jullie is de grootste degene die zich als de minste gedraagt. Ik ben onder jullie als iemand die dient."},
+{"k":"ask","q":"Hoe ziet echte grootheid er volgens Jezus uit?","options":["Zoals koningen heersen","Dienen in plaats van de baas spelen","Zo dicht mogelijk bij Hem zitten"],"answer":1,"reply":"Hij wijst op zichzelf als voorbeeld."}]},
+{"title":"Bidden op de Olijfberg","ref":"Lukas 22:31-46","icon":"pray","place":"Olijfberg","visual":"map","beats":[
+{"k":"text","text":"Jezus zegt tegen Simon Petrus dat Hij voor zijn geloof gebeden heeft. Petrus zegt dat hij mee wil tot in de dood. Jezus zegt dat hij Hem drie keer zal verloochenen voor de haan kraait."},
+{"k":"text","text":"Op de Olijfberg knielt Jezus en bidt of deze beker, het lijden dat komt, van Hem weg mag. Toch wil Hij dat de wil van de Vader gebeurt."},
+{"k":"text","text":"Als Hij opstaat, slapen de leerlingen van verdriet. Hij roept hen op te bidden."},
+{"k":"ask","q":"Wat zegt Jezus in zijn gebed over de wil van de Vader?","options":["Niet mijn wil, maar de uwe moet gebeuren","Laat de leerlingen voor Mij strijden","Laat Judas van gedachten veranderen"],"answer":0,"reply":"Hij zegt eerlijk wat Hij vraagt en geeft zich toch over."}]},
+{"title":"Gevangen en verloochend","ref":"Lukas 22:47-62","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Judas komt met een groep en wil Jezus kussen. Een leerling slaat met een zwaard een oor af. Jezus stopt het geweld en geneest de man."},
+{"k":"text","text":"Jezus wordt naar het huis van de hogepriester gebracht. Petrus volgt op afstand en gaat bij het vuur zitten. Drie keer zegt hij dat hij niet bij Jezus hoort."},
+{"k":"verse","passage":{"chapter":22,"from":61,"to":62}}]},
+{"title":"Voor de Raad","ref":"Lukas 22:63-71","icon":"people","place":null,"visual":"none","beats":[
+{"k":"text","text":"De bewakers bespotten en slaan Jezus. Als het dag is, vraagt de Raad, het hoogste Joodse bestuur, of Hij de Christus is."},
+{"k":"text","text":"Jezus zegt dat de Zoon des mensen aan Gods rechterhand zal zitten. Zijn antwoord op de vraag of Hij Gods Zoon is, is voor hen genoeg om Hem aan te klagen."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-lukas_22_volgorde","q":"Zet de gebeurtenissen van die avond in volgorde","items":["De maaltijd met brood en beker","Het gebed op de Olijfberg","De kus van Judas","Petrus bij het vuur"],"exp":"Maaltijd (14-20), gebed (39-46), gevangenneming (47-54), verloochening (55-62).","passage":{"chapter":22,"from":14,"to":62}},
+{"t":"read","stage":"Lezen","wise":"Volg Petrus: wat belooft hij aan tafel, en wat zegt hij een paar uur later?","passages":[{"chapter":22,"from":31,"to":34},{"chapter":22,"from":54,"to":62}]},
+{"t":"mc","stage":"Begrip","id":"boek-lukas_22_brood","kind":"Meerkeuze","q":"Waarom moeten de leerlingen het brood breken en eten volgens Jezus?","options":["Om aan de uittocht van Jozef te denken","Om Hem te gedenken","Om te laten zien wie de grootste is"],"answer":1,"exp":"Jezus verbindt het brood met zijn lichaam en vraagt dit te doen om aan Hem te denken (22:19).","passage":{"chapter":22,"from":19,"to":19}},
+{"t":"mc","stage":"Begrip","id":"boek-lukas_22_petrus","kind":"Denkvraag","q":"Jezus weet dat Petrus zal falen. Wat zegt Hij daarbij dat hoop geeft?","options":["Dat Petrus later zijn broeders moet versterken","Dat Petrus beter thuis kan blijven","Dat niemand het ooit zal weten"],"answer":0,"exp":"Jezus bidt voor zijn geloof en ziet al verder dan de val (22:32).","passage":{"chapter":22,"from":31,"to":32}},
+{"t":"mc","stage":"Begrip","id":"boek-lukas_22_oor","kind":"Waar of onwaar","q":"Jezus moedigt zijn leerlingen aan om met het zwaard door te vechten.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij stopt het geweld en geneest het oor (22:51).","passage":{"chapter":22,"from":49,"to":51}},
+{"t":"match","stage":"Begrip","id":"boek-lukas_22_koppel","pairs":[["Judas","komt met een kus"],["Petrus","huilt bitter"],["De Raad","vraagt of Hij de Christus is"]],"exp":"Zie vers 47, vers 62 en vers 66-67.","passage":{"chapter":22,"from":47,"to":67}},
+{"t":"info","stage":"Verdieping","title":"Gerekend bij misdadigers","body":"Jezus zelf haalt de woorden aan over de knecht die bij de misdadigers wordt geteld. Die staan in Jesaja 53, over een dienaar die lijdt voor anderen. Over wat brood en beker precies zijn, denken kerken verschillend.","passages":[{"book":"Jesaja","chapter":53,"from":12,"to":12}]},
+{"t":"reflect","stage":"Verdieping","q":"Jezus keek Petrus aan. Wat denk je dat er in die blik voor Petrus te lezen was?"}]}

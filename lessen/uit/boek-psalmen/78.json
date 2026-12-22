@@ -1,0 +1,37 @@
+{"title":"Vertel het aan je kinderen","chapter":78,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een geschiedenisles in een lied","body":"Dit is een van de langste psalmen. Hij vertelt de geschiedenis van Israël, van Egypte tot David. Het doel is dat een nieuwe generatie leert van wat eerder gebeurde.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van Asaf"},
+  {"icon":"family","label":"Voor wie","value":"Voor kinderen en hun kinderen"},
+  {"icon":"scroll","label":"Soort lied","value":"Een onderwijzing over het verleden"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_78_context","kind":"Meerkeuze","q":"Waarom vertelt de dichter de geschiedenis?","options":["Om te bewijzen dat het volk nooit fout ging","Zodat de volgende generatie ervan leert","Om de grenzen van het land op te meten"],"answer":1,"exp":"De kinderen moeten op God hopen en zijn daden niet vergeten.","passage":{"chapter":78,"from":6,"to":7}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 78","scenes":[
+  {"title":"Niet verzwijgen","ref":"Psalm 78:1-8","icon":"family","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter vraagt het volk goed te luisteren. Wat de ouders vertelden, moet niet verborgen blijven."},
+   {"k":"text","text":"De kinderen moeten horen van Gods daden en geboden. Dan kunnen zij op Hem vertrouwen en niet koppig worden, zoals velen voor hen."},
+   {"k":"verse","passage":{"chapter":78,"from":6,"to":7}}]},
+  {"title":"Gered en toch vergeten","ref":"Psalm 78:9-20","icon":"water","place":"Egypte","visual":"none","beats":[
+   {"k":"text","text":"God deed wonderen in Egypte, spleet de zee en leidde het volk met een wolk en met vuur."},
+   {"k":"text","text":"Hij liet water uit een rots stromen. Toch vroeg het volk uitdagend of God ook brood en vlees kon geven."},
+   {"k":"ask","q":"Wat doet het volk nadat God water uit de rots gaf?","options":["Het twijfelt of God ook eten kan geven","Het bouwt meteen een huis voor God","Het keert zonder morren naar Egypte terug"],"answer":0,"reply":"Het ene wonder is nog niet voorbij, of het wantrouwen begint opnieuw."}]},
+  {"title":"Brood uit de hemel","ref":"Psalm 78:21-33","icon":"grain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God is boos om hun ongeloof. Toch geeft Hij eten: manna, als koren uit de hemel, en vogels in overvloed."},
+   {"k":"text","text":"Ze eten tot ze vol zijn, maar hun hart verandert niet. Dan treft Gods oordeel hen."},
+   {"k":"verse","passage":{"chapter":78,"from":24,"to":25}}]},
+  {"title":"Steeds weer genade","ref":"Psalm 78:34-55","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Als het misgaat, zoeken ze God weer. Maar vaak is het alleen met de mond, niet met het hart."},
+   {"k":"text","text":"Toch is God barmhartig. Hij vergeeft en houdt zijn boosheid telkens in. Hij weet dat mensen zwak en vergankelijk zijn."},
+   {"k":"verse","passage":{"chapter":78,"from":38,"to":39}},
+   {"k":"text","text":"Ze vergeten de plagen in Egypte en hoe Hij hen als een kudde naar het beloofde land bracht."},
+   {"k":"ask","q":"Waarom vernietigt God zijn volk niet helemaal?","options":["Omdat het volk altijd trouw bleef","Omdat Hij barmhartig is en vergeeft","Omdat de vijanden Hem tegenhielden"],"answer":1,"reply":"De redding komt niet door hun trouw. Gods ontferming is groter dan hun ontrouw."}]},
+  {"title":"Van Silo naar David","ref":"Psalm 78:56-72","icon":"crown","place":"Berg Sion","visual":"none","beats":[
+   {"k":"text","text":"In het land gaat het volk weer andere goden dienen. God verlaat zijn tent in Silo en het volk lijdt zware verliezen."},
+   {"k":"text","text":"Daarna komt God in actie. Hij kiest de stam Juda, de berg Sion en David."},
+   {"k":"verse","passage":{"chapter":78,"from":70,"to":72}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_78_volgorde","q":"Zet de geschiedenis in de goede volgorde","items":["Door de zee uit Egypte","Manna en vogels in de woestijn","God verlaat de tent in Silo","David wordt herder van het volk"],"exp":"Van de uittocht (13) via de woestijn (24) en Silo (60) naar David (70).","passage":{"chapter":78,"from":13,"to":72}},
+ {"t":"read","stage":"Lezen","wise":"Lees begin en slot: eerst het doel van het lied, dan waar het op uitloopt.","passages":[{"chapter":78,"from":1,"to":8},{"chapter":78,"from":70,"to":72}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_78_david","kind":"Meerkeuze","q":"Wat deed David voordat God hem koos?","options":["Hij zorgde voor schapen","Hij was priester in Silo","Hij voer als visser op zee"],"answer":0,"exp":"God haalde David bij de schaapskooien vandaan om zijn volk te weiden.","passage":{"chapter":78,"from":70,"to":71}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_78_waar","kind":"Waar of onwaar","q":"Elke keer dat het volk God weer zocht, meende het dat ook van harte.","options":["Waar","Onwaar"],"answer":1,"exp":"Hun hart was niet echt bij Hem, al zeiden zij mooie woorden (78:36-37).","passage":{"chapter":78,"from":36,"to":37}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_78_kern","kind":"Denkvraag","q":"Welk patroon zie je steeds terug in deze psalm?","options":["God helpt, het volk vergeet, God blijft geduldig","Het volk gehoorzaamt en God vergeet zijn belofte","Elke nieuwe generatie doet het meteen beter"],"answer":0,"exp":"Redding, vergeten en toch weer ontferming komen steeds terug.","passage":{"chapter":78,"from":11,"to":39}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_78_koppel","pairs":[["Rots","water in de woestijn"],["Manna","brood uit de hemel"],["Silo","de plek van Gods tent"]],"exp":"Deze namen en beelden horen bij belangrijke momenten in de geschiedenis.","passage":{"chapter":78,"from":15,"to":60}},
+ {"t":"info","stage":"Verdieping","title":"Jezus en het brood uit de hemel","body":"In het Evangelie van Johannes haalt de menigte de woorden over brood uit de hemel aan. Jezus antwoordt dat zijn Vader het echte brood geeft, en noemt later zichzelf het brood dat leven geeft.","passages":[{"book":"Johannes","chapter":6,"from":31,"to":35}]},
+ {"t":"reflect","stage":"Verdieping","q":"Welk verhaal uit vroeger tijd, uit je familie of uit de Bijbel, zou niet vergeten mogen worden?"}]}

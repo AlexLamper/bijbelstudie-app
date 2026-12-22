@@ -1,0 +1,36 @@
+{"title":"Helemaal gekend","chapter":139,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Niets is verborgen","body":"In deze psalm praat de dichter met God over hoe goed God hem kent. Doorgronden betekent: tot op de bodem begrijpen wat er in iemand omgaat.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van David"},
+  {"icon":"search","label":"Kernwoord","value":"Kennen: God weet wat de mens denkt, zegt en doet"},
+  {"icon":"heart","label":"Soort lied","value":"Een persoonlijk gebed vol verwondering"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_139_context","kind":"Meerkeuze","q":"Wat betekent 'doorgronden'?","options":["Iemand heel goed en diep kennen","Iemand van ver voorbij zien lopen","Een gat in de grond maken"],"answer":0,"exp":"God kijkt verder dan de buitenkant.","passage":{"chapter":139,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 139","scenes":[
+  {"title":"U weet alles","ref":"Psalm 139:1-6","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God weet wanneer de dichter zit en opstaat. Hij begrijpt zijn gedachten en kent een woord al voor het is uitgesproken."},
+   {"k":"text","text":"God is achter hem en voor hem. De dichter vindt dit zo wonderlijk dat hij er met zijn verstand niet bij kan."},
+   {"k":"verse","passage":{"chapter":139,"from":4,"to":5}}]},
+  {"title":"Nergens buiten bereik","ref":"Psalm 139:7-12","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Stel dat iemand weg wil. In de hemel is God, in het dodenrijk ook, en aan het verste eind van de zee zou zijn hand de dichter nog leiden."},
+   {"k":"text","text":"Ook het donker verbergt niets. Voor God is de nacht zo licht als de dag."},
+   {"k":"verse","passage":{"chapter":139,"from":9,"to":10}},
+   {"k":"ask","q":"Hoe klinkt Gods aanwezigheid in vers 10?","options":["Als een bewaker die straft","Als een hand die leidt en vasthoudt","Als een stem die hem wegstuurt"],"answer":1,"reply":"Waar hij ook komt, Gods hand is er om hem te leiden en vast te houden."}]},
+  {"title":"Wonderlijk gemaakt","ref":"Psalm 139:13-18","icon":"family","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God kende hem al in de buik van zijn moeder. Daar vormde Hij hem, als een kunstig weefsel."},
+   {"k":"text","text":"De dichter looft God omdat hij zo wonderlijk gemaakt is. Gods gedachten zijn voor hem kostbaar en niet te tellen."},
+   {"k":"verse","passage":{"chapter":139,"from":14,"to":14}},
+   {"k":"ask","q":"Waarom looft de dichter God in dit stuk?","options":["Omdat hij sterker is dan anderen","Omdat hij alles van God begrijpt","Omdat God hem wonderlijk gemaakt heeft"],"answer":2,"reply":"Zijn eigen bestaan is voor hem een reden tot verwondering."}]},
+  {"title":"Fel tegen het kwaad","ref":"Psalm 139:19-22","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De toon verandert plotseling. De dichter vraagt God de goddelozen te doden en wil niets met moordenaars te maken hebben."},
+   {"k":"text","text":"Hij kiest heftig partij: wie tegen God opstaat, ziet hij als zijn eigen vijand. Het oordeel zelf vraagt hij van God."}]},
+  {"title":"Toets mij","ref":"Psalm 139:23-24","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Aan het slot richt hij de blik op zichzelf. God, doorgrond mij en ken mijn hart."},
+   {"k":"text","text":"Als er bij hem een verkeerde weg is, wil hij dat God die laat zien en hem leidt op de weg die blijft."},
+   {"k":"verse","passage":{"chapter":139,"from":23,"to":24}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_139_volgorde","q":"Zet de stappen van de psalm in de goede volgorde","items":["God kent mijn gedachten","Nergens kan ik buiten zijn bereik","God heeft mij gevormd","Doorgrond mij en leid mij"],"exp":"Kennis (1-6), aanwezigheid (7-12), schepping (13-18) en het slotgebed (23-24).","passage":{"chapter":139,"from":1,"to":24}},
+ {"t":"read","stage":"Lezen","wise":"Vergelijk het eerste vers met de twee laatste. Wat eerst een vaststelling is, wordt een vraag.","passages":[{"chapter":139,"from":1,"to":18},{"chapter":139,"from":23,"to":24}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_139_donker","kind":"Waar of onwaar","q":"Volgens de psalm kan het donker iemand voor God verbergen.","options":["Waar","Onwaar"],"answer":1,"exp":"Voor God is de duisternis als het licht.","passage":{"chapter":139,"from":11,"to":12}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_139_slot","kind":"Denkvraag","q":"Waarom vraagt de dichter aan het eind om getoetst te worden?","options":["Hij weet dat hij zichzelf niet volledig kent en wil goed gaan","Hij wil bewijzen dat hij nooit fouten maakt","Hij twijfelt of God hem wel kent"],"answer":0,"exp":"Na zijn felle woorden vraagt hij God ook naar zijn eigen hart te kijken.","passage":{"chapter":139,"from":23,"to":24}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_139_kennen","kind":"Meerkeuze","q":"Wanneer kent God volgens de dichter een woord?","options":["Al voordat het is uitgesproken","Pas als anderen het herhalen","Alleen als het een gebed is"],"answer":0,"exp":"Nog voor het op de tong ligt, weet God het.","passage":{"chapter":139,"from":4,"to":4}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_139_koppel","pairs":[["Zitten en opstaan","God kent het dagelijks leven"],["Einde van de zee","God is overal"],["Moederschoot","God maakte mij"]],"exp":"Drie manieren waarop God de dichter nabij is.","passage":{"chapter":139,"from":2,"to":13}},
+ {"t":"info","stage":"Verdieping","title":"Hemel en aarde vervuld","body":"Bij de profeet Jeremia vraagt God of iemand zich zo kan verbergen dat Hij hem niet ziet, en Hij zegt dat Hij hemel en aarde vult. Daar is het een waarschuwing. In deze psalm is het ook een troost.","passages":[{"book":"Jeremia","chapter":23,"from":23,"to":24}]},
+ {"t":"reflect","stage":"Verdieping","q":"Voelt het voor jou als troost of als spanning dat God je helemaal kent?"}]}

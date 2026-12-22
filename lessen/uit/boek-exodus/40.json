@@ -1,0 +1,29 @@
+{"title":"God neemt Zijn intrek","chapter":40,"book":"Exodus","steps":[
+{"t":"info","stage":"Context","title":"De dag van opbouwen","body":"Alle onderdelen liggen klaar. Nu moet de tent worden opgezet. Het is ongeveer een jaar na het vertrek uit Egypte. Dit is het slot van het boek.","facts":[{"icon":"calendar","label":"Wanneer","value":"Op de eerste dag van het nieuwe jaar"},{"icon":"house","label":"Werk","value":"Mozes zet de tent op en richt haar in"},{"icon":"question","label":"Vraag","value":"Komt God er werkelijk wonen?"}]},
+{"t":"mc","stage":"Context","id":"boek-exodus_40_context","kind":"Meerkeuze","q":"Wat gebeurt er in dit slothoofdstuk?","options":["Het volk trekt het beloofde land in","De tent wordt opgezet en ingericht","Mozes hakt nieuwe stenen"],"answer":1,"exp":"Alles wat gemaakt is, krijgt nu zijn plaats.","passage":{"chapter":40,"from":2,"to":2}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Exodus 40","scenes":[
+{"title":"De opdracht","ref":"Exodus 40:1-15","icon":"scroll","place":null,"visual":"none","beats":[
+{"k":"text","text":"God zegt Mozes de tent op te richten en elk voorwerp op zijn plek te zetten."},
+{"k":"text","text":"Alles moet met olie gezalfd worden. Aaron en zijn zonen worden gewassen, gekleed en gezalfd."}]},
+{"title":"Van binnen naar buiten","ref":"Exodus 40:16-33","icon":"house","place":null,"visual":"none","beats":[
+{"k":"text","text":"Mozes doet precies wat God zegt. Eerst staat het geraamte met de kleden."},
+{"k":"text","text":"Hij legt de getuigenis in de ark en hangt de voorhang ervoor. Daarna komen tafel, lamp en reukaltaar."},
+{"k":"text","text":"Buiten zet hij het grote altaar en het wasvat neer en zet de voorhof eromheen."},
+{"k":"verse","passage":{"chapter":40,"from":33,"to":33}},
+{"k":"ask","q":"Wat zet Mozes als eerste in de ark?","options":["Het brood","De getuigenis","De zalfolie"],"answer":1,"reply":"De woorden van het verbond liggen in het hart van de tent."}]},
+{"title":"De wolk komt","ref":"Exodus 40:34-35","icon":"star","place":null,"visual":"none","beats":[
+{"k":"text","text":"Dan bedekt de wolk de tent. De heerlijkheid van de HEER vervult haar."},
+{"k":"verse","passage":{"chapter":40,"from":35,"to":35}},
+{"k":"text","text":"Zelfs Mozes kan niet naar binnen. God is werkelijk gekomen."},
+{"k":"ask","q":"Waarom kan Mozes niet naar binnen?","options":["De deur zit op slot","De heerlijkheid van de HEER vervult de tent","Aaron houdt hem tegen"],"answer":1,"reply":"Gods aanwezigheid is overweldigend."}]},
+{"title":"Op reis met de wolk","ref":"Exodus 40:36-38","icon":"road","place":null,"visual":"none","beats":[
+{"k":"text","text":"Gaat de wolk omhoog, dan breekt het volk op. Blijft ze, dan blijft het volk."},
+{"k":"text","text":"Overdag is er de wolk, 's nachts vuur erin. Heel Israël kan het zien, op al hun tochten."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-exodus_40_volgorde","q":"Zet het slot in de goede volgorde","items":["God geeft de opdracht om op te bouwen","Mozes zet de tent en voorwerpen neer","De wolk vult de tent","Het volk reist op het teken van de wolk"],"exp":"Eerst de opdracht (1-15), dan de bouw (16-33), de wolk (34-35) en de reis (36-38).","passage":{"chapter":40,"from":1,"to":38}},
+{"t":"read","stage":"Lezen","wise":"Dit zijn de laatste verzen van Exodus. Denk terug aan het begin: slaven in Egypte.","passages":[{"chapter":40,"from":33,"to":38}]},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_40_boog","kind":"Denkvraag","q":"Waarom is dit een passend einde van Exodus?","options":["Het volk dat slaaf was, heeft nu God in zijn midden","Het volk is weer veilig terug in Egypte","Mozes wordt koning van Israël"],"answer":0,"exp":"De weg loopt van slavernij naar Gods aanwezigheid (40:34, 38).","passage":{"chapter":40,"from":34,"to":38}},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_40_wolk","kind":"Meerkeuze","q":"Wat doet het volk als de wolk boven de tent blijft?","options":["Het breekt toch op","Het blijft waar het is","Het klimt de berg op"],"answer":1,"exp":"De wolk bepaalt wanneer er gereisd wordt (40:37).","passage":{"chapter":40,"from":36,"to":37}},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_40_nacht","kind":"Waar of onwaar","q":"Ook 's nachts kan Israël zien dat God bij de tent is.","options":["Waar","Onwaar"],"answer":0,"exp":"'s Nachts is er vuur in de wolk (40:38).","passage":{"chapter":40,"from":38,"to":38}},
+{"t":"match","stage":"Begrip","id":"boek-exodus_40_koppel","pairs":[["De voorhang","hangt voor de ark"],["Het wasvat","tussen tent en altaar"],["De wolk","teken om te gaan of te blijven"]],"exp":"Plaatsen en tekens in het afgebouwde heiligdom (40:21, 30, 36).","passage":{"chapter":40,"from":21,"to":36}},
+{"t":"info","stage":"Verdieping","title":"Nog niet het einde","body":"Mozes kan de tent niet in. Hoe kan een mens dan bij God komen? Het volgende boek, Leviticus, gaat daarop in en begint met God die Mozes vanuit de tent roept.","passages":[{"book":"Leviticus","chapter":1,"from":1,"to":2}]},
+{"t":"reflect","stage":"Verdieping","q":"Je hebt Exodus uit. Welk moment uit het boek blijft je het meest bij?"}]}

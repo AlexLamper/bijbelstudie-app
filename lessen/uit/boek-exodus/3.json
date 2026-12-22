@@ -1,0 +1,321 @@
+{
+ "title": "De brandende struik",
+ "chapter": 3,
+ "book": "Exodus",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een herder in de woestijn",
+   "body": "Mozes is uit Egypte gevlucht en hoedt nu in Midian de kudde van zijn schoonvader Jethro. Intussen heeft God het roepen van Israël gehoord.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Jethro",
+     "value": "Schoonvader van Mozes en priester in Midian"
+    },
+    {
+     "icon": "mountain",
+     "label": "Horeb",
+     "value": "Hier heet hij de berg van God"
+    },
+    {
+     "icon": "question",
+     "label": "Engel van de HEER",
+     "value": "Een boodschapper waarin God zelf verschijnt en spreekt"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-exodus_3_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is het werk van Mozes aan het begin van dit hoofdstuk?",
+   "options": [
+    "Hij bouwt steden voor de farao",
+    "Hij is priester in de tempel",
+    "Hij hoedt de kudde van zijn schoonvader"
+   ],
+   "answer": 2,
+   "exp": "Mozes is herder geworden in Midian (vers 1).",
+   "passage": {
+    "chapter": 3,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Exodus 3",
+   "scenes": [
+    {
+     "title": "Een vuur dat niet opbrandt",
+     "ref": "Exodus 3:1-6",
+     "icon": "search",
+     "place": "Berg Horeb",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes drijft de kudde ver de woestijn in, tot bij de berg Horeb. Daar ziet hij een struik die brandt, maar niet verbrandt."
+      },
+      {
+       "k": "text",
+       "text": "Hij gaat kijken. Dan roept God hem bij zijn naam. Mozes moet zijn sandalen uitdoen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 3,
+        "from": 5,
+        "to": 5
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waarom is de grond daar heilig?",
+       "options": [
+        "Omdat God daar is",
+        "Omdat het een oude weideplaats is",
+        "Omdat Mozes er bidt"
+       ],
+       "answer": 0,
+       "reply": "Heilig betekent: apart, van God. Niet de grond zelf is bijzonder, maar wie er aanwezig is."
+      },
+      {
+       "k": "text",
+       "text": "God noemt zich de God van Abraham, Izak en Jakob. Mozes verbergt zijn gezicht, want hij is bang om God aan te zien."
+      }
+     ]
+    },
+    {
+     "title": "God ziet en komt",
+     "ref": "Exodus 3:7-10",
+     "icon": "heart",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt dat Hij de ellende van zijn volk heeft gezien en hun roepen heeft gehoord. Hij kent hun verdriet."
+      },
+      {
+       "k": "text",
+       "text": "Hij komt om hen te redden en naar een goed en ruim land te brengen, een land van melk en honing."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 3,
+        "from": 10,
+        "to": 10
+       }
+      }
+     ]
+    },
+    {
+     "title": "Wie ben ik?",
+     "ref": "Exodus 3:11-12",
+     "icon": "question",
+     "place": "Berg Horeb",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes schrikt van de opdracht. Hij vraagt wie hij is om naar de farao te gaan."
+      },
+      {
+       "k": "text",
+       "text": "God somt geen talenten van Mozes op. Hij belooft: Ik zal met je zijn. En later zal het volk God dienen op deze berg."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is Gods antwoord op de twijfel van Mozes?",
+       "options": [
+        "Dat Mozes slim genoeg is",
+        "Dat Hij met hem zal zijn",
+        "Dat iemand anders mag gaan"
+       ],
+       "answer": 1,
+       "reply": "Het hangt niet af van wie Mozes is, maar van wie met hem meegaat."
+      }
+     ]
+    },
+    {
+     "title": "De naam van God",
+     "ref": "Exodus 3:13-15",
+     "icon": "book",
+     "place": "Berg Horeb",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes vraagt wat hij moet zeggen als het volk vraagt naar Gods naam."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 3,
+        "from": 14,
+        "to": 15
+       }
+      },
+      {
+       "k": "text",
+       "text": "De naam heeft te maken met zijn: God is er, Hij is wie Hij is. Vertalingen geven dit verschillend weer."
+      }
+     ]
+    },
+    {
+     "title": "Wat er gaat gebeuren",
+     "ref": "Exodus 3:16-22",
+     "icon": "road",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes moet de oudsten, de leiders van het volk, bij elkaar roepen. Daarna gaan ze samen naar de koning. Ze vragen om drie dagen de woestijn in te gaan om te offeren."
+      },
+      {
+       "k": "text",
+       "text": "God zegt vooraf dat de koning zal weigeren. God zal Egypte met wonderen treffen, en dan laat hij hen gaan. Ze gaan niet met lege handen: ze krijgen zilver, goud en kleding mee."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-exodus_3_volgorde",
+   "q": "Zet het gesprek in de goede volgorde",
+   "items": [
+    "Mozes ziet de brandende struik",
+    "God geeft Mozes een opdracht",
+    "Mozes vraagt wie hij is",
+    "Mozes vraagt naar Gods naam"
+   ],
+   "exp": "Eerst de struik (2), dan de opdracht (10), de vraag wie ben ik (11) en de vraag naar de naam (13).",
+   "passage": {
+    "chapter": 3,
+    "from": 2,
+    "to": 13
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Tel hoe vaak God zegt wat Hij zelf ziet, hoort en doet. Wie is vooral aan het woord?",
+   "passages": [
+    {
+     "chapter": 3,
+     "from": 1,
+     "to": 12
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_3_gezien",
+   "kind": "Meerkeuze",
+   "q": "Waarom stuurt God Mozes naar de farao?",
+   "options": [
+    "Hij heeft de ellende van zijn volk gezien",
+    "Mozes heeft daar zelf om gevraagd",
+    "De farao heeft om Mozes gevraagd"
+   ],
+   "answer": 0,
+   "exp": "God zag de onderdrukking en hoorde het roepen (vers 7-10).",
+   "passage": {
+    "chapter": 3,
+    "from": 7,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_3_tf",
+   "kind": "Waar of onwaar",
+   "q": "God zegt vooraf dat de koning het volk meteen zal laten gaan.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "God weet dat de koning eerst zal weigeren (vers 19-20).",
+   "passage": {
+    "chapter": 3,
+    "from": 19,
+    "to": 20
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_3_denk",
+   "kind": "Denkvraag",
+   "q": "Wat laat de naam die God noemt vooral zien?",
+   "options": [
+    "God is alleen de God van één berg",
+    "God is er en blijft wie Hij is",
+    "God is pas sinds Mozes bekend"
+   ],
+   "answer": 1,
+   "exp": "De naam heeft te maken met zijn, en God verbindt hem met Abraham, Izak en Jakob (vers 14-15).",
+   "passage": {
+    "chapter": 3,
+    "from": 14,
+    "to": 15
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-exodus_3_koppel",
+   "pairs": [
+    [
+     "De struik",
+     "brandt maar verbrandt niet"
+    ],
+    [
+     "Mozes",
+     "verbergt zijn gezicht"
+    ],
+    [
+     "De oudsten",
+     "gaan mee naar de koning"
+    ]
+   ],
+   "exp": "De struik (2), Mozes (6) en de oudsten (18).",
+   "passage": {
+    "chapter": 3,
+    "from": 2,
+    "to": 18
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Jezus en deze woorden",
+   "body": "Jezus haalt dit gesprek aan. God noemt zich de God van Abraham, Izak en Jakob, lang na hun dood. Volgens Jezus laat dat zien dat God een God van levenden is.",
+   "passages": [
+    {
+     "book": "Markus",
+     "chapter": 12,
+     "from": 26,
+     "to": 27
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Mozes vraagt: wie ben ik. Bij welke taak heb jij dat zelf weleens gedacht?"
+  }
+ ]
+}

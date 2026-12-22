@@ -8,7 +8,7 @@
   {"title":"De beloofde zoon","ref":"Genesis 21:1-7","icon":"heart","place":null,"visual":"none","beats":[
    {"k":"text","text":"De HEER doet wat Hij gezegd heeft. Sara krijgt een zoon, op de tijd die God noemde."},
    {"k":"text","text":"Abraham noemt hem Izak en besnijdt hem na acht dagen. Abraham is dan honderd jaar."},
-   {"k":"verse","passage":{"chapter":21,"from":6,"to":6}},
+   {"k":"verse","passage":{"chapter":21,"from":6,"to":7}},
    {"k":"ask","q":"Waarover verwondert Sara zich?","options":["Dat Izak al kan lopen","Dat zij op haar leeftijd nog een zoon kreeg","Dat Hagar is teruggekomen"],"answer":1,"reply":"Eerst lachte ze uit ongeloof. Nu is het een lach van vreugde."}]},
   {"title":"Weggestuurd","ref":"Genesis 21:8-14","icon":"road","place":"Berseba","visual":"none","beats":[
    {"k":"text","text":"Er is een feest als Izak niet meer gevoed wordt aan de borst. Sara ziet de zoon van Hagar spotten."},

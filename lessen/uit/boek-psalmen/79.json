@@ -1,0 +1,34 @@
+{"title":"Jeruzalem in puin","chapter":79,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Na een verschrikking","body":"Vijanden hebben Jeruzalem verwoest en veel mensen gedood. Veel uitleggers denken aan de verwoesting door de Babyloniërs. Het volk brengt zijn verdriet en woede bij God.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van Asaf"},
+  {"icon":"house","label":"Verwoest","value":"De tempel en de stad Jeruzalem"},
+  {"icon":"people","label":"Soort lied","value":"Een klacht en gebed van het volk"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_79_context","kind":"Meerkeuze","q":"Wat is er met Jeruzalem gebeurd?","options":["De stad is door vijanden verwoest","De stad is prachtig uitgebreid","De stad wacht op een bruiloft"],"answer":0,"exp":"De tempel is ontheiligd en de stad ligt in puinhopen.","passage":{"chapter":79,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 79","scenes":[
+  {"title":"Kijk wat er gebeurd is","ref":"Psalm 79:1-4","icon":"warning","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Het volk vertelt God wat er gebeurd is. Vreemde volken zijn in zijn land gekomen en hebben de tempel onrein gemaakt."},
+   {"k":"text","text":"Er zijn veel doden en niemand begraaft hen. De buurvolken lachen het volk uit."},
+   {"k":"verse","passage":{"chapter":79,"from":4,"to":4}},
+   {"k":"text","text":"Het volk noemt het Gods land, Gods tempel en Gods dienaren. Wat hen treft, raakt ook Hem."}]},
+  {"title":"Hoe lang nog?","ref":"Psalm 79:5-7","icon":"calendar","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Ze vragen: hoe lang nog, HEER? Zal uw boosheid altijd blijven branden?"},
+   {"k":"text","text":"Ze bidden dat zijn oordeel de volken treft die Hem niet kennen en die Israël verwoest hebben."},
+   {"k":"ask","q":"Waar komt de vraag 'hoe lang' uit voort?","options":["Uit verveling tijdens het wachten","Uit diep lijden dat niet lijkt te stoppen","Uit nieuwsgierigheid naar de kalender"],"answer":1,"reply":"Het volk gelooft dat God een einde kan maken aan de ellende en vraagt wanneer."}]},
+  {"title":"Vergeef ons","ref":"Psalm 79:8-10","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het volk kijkt ook naar zichzelf. Reken ons de fouten van vroeger niet aan, bidden ze."},
+   {"k":"text","text":"Ze vragen om hulp en verzoening, niet omdat zij het verdienen, maar om de eer van Gods naam."},
+   {"k":"verse","passage":{"chapter":79,"from":9,"to":9}},
+   {"k":"ask","q":"Op welke grond vraagt het volk om redding?","options":["Op de eer van Gods naam","Op hun eigen goede daden","Op de rijkdom van de stad"],"answer":0,"reply":"Zij hebben zelf niets om aan te bieden. Ze doen een beroep op wie God is."}]},
+  {"title":"Van klacht naar lof","ref":"Psalm 79:11-13","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God mag het zuchten van de gevangenen horen en redden wie ten dode gedoemd is."},
+   {"k":"text","text":"Ook klinkt de wens dat de spot op de buren terugkomt. Het volk legt dat bij God neer."},
+   {"k":"verse","passage":{"chapter":79,"from":13,"to":13}},
+   {"k":"text","text":"Als schapen van zijn weide willen zij Hem blijven prijzen, generatie na generatie."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_79_volgorde","q":"Zet de delen van het gebed in de goede volgorde","items":["Vertellen wat er gebeurd is","Vragen hoe lang nog","Om vergeving bidden","Beloven God te blijven prijzen"],"exp":"Van ramp (1) via vraag (5) en schuld (8) naar lof (13).","passage":{"chapter":79,"from":1,"to":13}},
+ {"t":"read","stage":"Lezen","wise":"Dit is een zware tekst. Let op waar het volk ook naar zijn eigen schuld kijkt.","passages":[{"chapter":79,"from":1,"to":13}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_79_schapen","kind":"Meerkeuze","q":"Hoe noemt het volk zichzelf aan het slot?","options":["Schapen van Gods weide","Soldaten van de koning","Kooplieden van de stad"],"answer":0,"exp":"Ze zijn zijn volk en de schapen van zijn weide (79:13).","passage":{"chapter":79,"from":13,"to":13}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_79_waar","kind":"Waar of onwaar","q":"Het volk zegt in deze psalm dat het zelf geen enkele schuld heeft.","options":["Waar","Onwaar"],"answer":1,"exp":"Het bidt om verzoening van zijn zonden (79:8-9).","passage":{"chapter":79,"from":8,"to":9}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_79_kern","kind":"Denkvraag","q":"Wat doet het volk met zijn woede over de vijanden?","options":["Het verzwijgt die woede voor God","Het brengt die woede bij God","Het bouwt direct een nieuw leger"],"answer":1,"exp":"Het vraagt God om recht te doen, in plaats van zelf op te treden.","passage":{"chapter":79,"from":10,"to":12}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_79_koppel","pairs":[["Puinhopen","de verwoeste stad"],["Spot","de reactie van de buren"],["Verzoening","vergeving van zonden"]],"exp":"De psalm noemt de ramp, de vernedering en het verlangen naar vergeving.","passage":{"chapter":79,"from":1,"to":9}},
+ {"t":"info","stage":"Verdieping","title":"Hetzelfde beeld bij Psalm 74","body":"Ook Psalm 74 klaagt over het verwoeste heiligdom. Daar ligt de nadruk op het gebouw, hier op de mensen die gestorven zijn en op de vraag om vergeving.","passages":[{"book":"Psalmen","chapter":74,"from":3,"to":7}]},
+ {"t":"reflect","stage":"Verdieping","q":"Mag je volgens jou boosheid en verdriet allebei in een gebed leggen? Waarom wel of niet?"}]}

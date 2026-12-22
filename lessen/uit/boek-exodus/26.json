@@ -1,0 +1,25 @@
+{"title":"Gordijnen en een voorhang","chapter":26,"book":"Exodus","steps":[
+{"t":"info","stage":"Context","title":"De bouwtekening van de tent","body":"Na de ark, de tafel en de lamp komt nu de ruimte eromheen. De tent moet stevig zijn, mooi van binnen en toch af te breken als het volk verder reist.","facts":[{"icon":"house","label":"Opbouw","value":"Kleden over een geraamte van planken"},{"icon":"hand","label":"El","value":"Een oude maat, ongeveer de lengte van een onderarm"},{"icon":"question","label":"Voorhang","value":"Een zwaar gordijn dat twee ruimtes scheidt"}]},
+{"t":"mc","stage":"Context","id":"boek-exodus_26_context","kind":"Meerkeuze","q":"Wat is een voorhang?","options":["Een zwaar gordijn dat ruimtes scheidt","Een gouden kroon op de ark","Een plank onder de tent"],"answer":0,"exp":"De voorhang hangt tussen twee delen van de tent.","passage":{"chapter":26,"from":31,"to":33}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Exodus 26","scenes":[
+{"title":"Laag over laag","ref":"Exodus 26:1-14","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"De binnenste laag is van fijn linnen met blauw, purper en rood. Er zijn cherubs in geweven."},
+{"k":"text","text":"Haakjes en lussen verbinden de banen, zodat het een geheel wordt."},
+{"k":"text","text":"Daaroverheen komt een tentkleed van geitenhaar, en daarop nog dekkleden van huiden."},
+{"k":"ask","q":"Waar is het mooiste weefwerk te vinden?","options":["Aan de buitenste laag van huiden","In de binnenste laag van de tent","Op de grond van het kamp"],"answer":1,"reply":"Van buiten is de tent sober. De kleuren en cherubs zitten binnen."}]},
+{"title":"Planken die overeind staan","ref":"Exodus 26:15-30","icon":"road","place":null,"visual":"none","beats":[
+{"k":"text","text":"Het geraamte bestaat uit rechtopstaande planken van acaciahout, met goud bedekt. Ze staan in zilveren voetstukken."},
+{"k":"text","text":"Dwarsbalken houden alles bij elkaar. De middelste loopt van het ene eind tot het andere."},
+{"k":"verse","passage":{"chapter":26,"from":30,"to":30}}]},
+{"title":"Heilig en allerheiligst","ref":"Exodus 26:31-37","icon":"crown","place":null,"visual":"none","beats":[
+{"k":"text","text":"Binnen komt de voorhang, met cherubs erin. Die maakt scheiding tussen het heilige en het heilige der heiligen."},
+{"k":"text","text":"Achter de voorhang, in het allerheiligste, staat de ark. Ervoor staan de tafel en de kandelaar."},
+{"k":"text","text":"Ook de ingang van de tent krijgt een geborduurd gordijn."},
+{"k":"ask","q":"Wat staat achter de voorhang?","options":["De tafel met brood","De kandelaar","De ark"],"answer":2,"reply":"De ark, met het verzoendeksel, staat in de binnenste ruimte."}]}]},
+{"t":"read","stage":"Lezen","wise":"Teken in gedachten een plattegrond: twee ruimtes, een gordijn ertussen, en zet elk voorwerp op zijn plek.","passages":[{"chapter":26,"from":31,"to":37}]},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_26_scheiding","kind":"Denkvraag","q":"Wat maakt de voorhang duidelijk?","options":["Dat de tent uit twee gezinnen bestaat","Dat je niet zomaar bij God binnenloopt","Dat de ark niet belangrijk is"],"answer":1,"exp":"Het binnenste deel is apart gezet. Gods nabijheid is heilig (26:33).","passage":{"chapter":26,"from":33,"to":33}},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_26_haak","kind":"Meerkeuze","q":"Waarvoor dienen de haakjes en lussen?","options":["Om de banen tot een geheel te verbinden","Om de ark op te hangen","Om dieren vast te binden"],"answer":0,"exp":"Zo worden losse banen een tent (26:6, 11).","passage":{"chapter":26,"from":4,"to":6}},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_26_plan","kind":"Waar of onwaar","q":"Mozes mag zelf bedenken hoe de tent eruit komt te zien.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij richt de tent op zoals hem op de berg getoond is (26:30).","passage":{"chapter":26,"from":30,"to":30}},
+{"t":"match","stage":"Begrip","id":"boek-exodus_26_koppel","pairs":[["Geitenhaar","het kleed over de tent heen"],["Acaciahout","de rechtopstaande planken"],["Cherubs","geweven in de voorhang"]],"exp":"Elk onderdeel heeft zijn eigen materiaal of versiering (26:7, 15, 31).","passage":{"chapter":26,"from":7,"to":31}},
+{"t":"info","stage":"Verdieping","title":"Het gordijn scheurt","body":"Later staat er in de tempel ook een voorhang. De evangeliën vertellen dat die scheurt als Jezus sterft. Christenen zien daarin dat de weg naar God open is.","passages":[{"book":"Mattheüs","chapter":27,"from":50,"to":51}]},
+{"t":"reflect","stage":"Verdieping","q":"Deze tent is van buiten eenvoudig en van binnen rijk. Waar let jij het eerst op bij iets of iemand?"}]}

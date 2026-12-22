@@ -1,0 +1,344 @@
+{
+ "title": "Het Pascha en de uittocht",
+ "chapter": 12,
+ "book": "Exodus",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "De grote nacht",
+   "body": "Voor de laatste plaag krijgt Israël aanwijzingen. Ze vieren een maaltijd die hun nakomelingen elk jaar moeten herhalen. In deze nacht vertrekken ze.",
+   "facts": [
+    {
+     "icon": "food",
+     "label": "Pascha",
+     "value": "Ook Pesach genoemd; het woord heeft te maken met voorbijgaan"
+    },
+    {
+     "icon": "grain",
+     "label": "Ongezuurd brood",
+     "value": "Plat brood zonder zuurdesem, het middel dat deeg laat rijzen"
+    },
+    {
+     "icon": "calendar",
+     "label": "Nieuw begin",
+     "value": "Deze maand wordt de eerste van hun jaar"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-exodus_12_context",
+   "kind": "Meerkeuze",
+   "q": "Welke plaag is aangekondigd?",
+   "options": [
+    "De dood van de eerstgeborenen",
+    "Een zwerm sprinkhanen",
+    "Een dikke duisternis"
+   ],
+   "answer": 0,
+   "exp": "Dat kondigde Mozes aan in hoofdstuk 11.",
+   "passage": {
+    "chapter": 12,
+    "from": 12,
+    "to": 12
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Exodus 12",
+   "scenes": [
+    {
+     "title": "Een lam per gezin",
+     "ref": "Exodus 12:1-11",
+     "icon": "food",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Elk gezin neemt een gaaf lam of geitje van een jaar oud. Kleine gezinnen delen met de buren."
+      },
+      {
+       "k": "text",
+       "text": "Ze slachten het en strijken wat bloed aan de deurposten en de balk boven de deur."
+      },
+      {
+       "k": "text",
+       "text": "Ze eten het geroosterde vlees met ongezuurd brood en bittere kruiden, reisklaar: schoenen aan en staf in de hand."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom eten ze op die manier?",
+       "options": [
+        "Ze vieren het einde van de oogst",
+        "Ze staan klaar om haastig te vertrekken",
+        "Ze verwachten bezoek van de farao"
+       ],
+       "answer": 1,
+       "reply": "Alles aan de maaltijd zegt: straks gaan we weg."
+      }
+     ]
+    },
+    {
+     "title": "Het bloed als teken",
+     "ref": "Exodus 12:12-28",
+     "icon": "house",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 12,
+        "from": 13,
+        "to": 13
+       }
+      },
+      {
+       "k": "text",
+       "text": "Daarom mag niemand die nacht de deur uit. Waar bloed aan de deur zit, gaat de HEER voorbij."
+      },
+      {
+       "k": "text",
+       "text": "Israël moet dit blijven vieren. Vragen kinderen later wat het betekent, dan vertellen de ouders over deze redding."
+      },
+      {
+       "k": "text",
+       "text": "Het volk buigt voor God en doet precies wat gezegd is."
+      }
+     ]
+    },
+    {
+     "title": "Middernacht",
+     "ref": "Exodus 12:29-33",
+     "icon": "warning",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Om middernacht sterven de eerstgeborenen in Egypte. Er is veel verdriet: geen huis zonder dode."
+      },
+      {
+       "k": "text",
+       "text": "De farao roept Mozes en Aäron nog in de nacht. Ga, zegt hij, met alles. En hij vraagt om een zegen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat vraagt de farao bij het afscheid nog?",
+       "options": [
+        "Dat Mozes hem zegent",
+        "Dat Israël snel terugkomt",
+        "Dat het vee achterblijft"
+       ],
+       "answer": 0,
+       "reply": "De man die de HEER niet wilde kennen, vraagt nu zelf om een zegen."
+      }
+     ]
+    },
+    {
+     "title": "Op weg",
+     "ref": "Exodus 12:34-42",
+     "icon": "road",
+     "place": "Rameses",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Er is geen tijd om het deeg te laten rijzen. Ze nemen het zo mee. De Egyptenaren geven hun zilver, goud en kleding."
+      },
+      {
+       "k": "text",
+       "text": "Een grote menigte trekt van Rameses naar Sukkoth, en veel andere mensen trekken mee."
+      },
+      {
+       "k": "text",
+       "text": "Na honderden jaren in Egypte is het volk op weg."
+      }
+     ]
+    },
+    {
+     "title": "Wie mag meevieren?",
+     "ref": "Exodus 12:43-51",
+     "icon": "people",
+     "place": "Succoth",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Er volgen regels voor het Pascha. Het wordt in één huis gegeten en van het lam mag geen bot gebroken worden."
+      },
+      {
+       "k": "text",
+       "text": "Ook een vreemdeling die bij Israël woont, kan meedoen. De mannen in zijn huis worden dan eerst besneden, als teken van het verbond."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "De eerste dagreis",
+   "focus": [
+    "Rameses",
+    "Succoth"
+   ],
+   "notes": {
+    "Rameses": "Hier begint de tocht. In hoofdstuk 1 moest Israël aan deze stad bouwen (12:37).",
+    "Succoth": "De eerste plaats waar het volk aankomt (12:37)."
+   },
+   "tasks": [
+    {
+     "q": "Vanuit welke stad vertrekt het volk?",
+     "place": "Rameses",
+     "exp": "Ze reizen van Rameses naar Sukkoth (12:37)."
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-exodus_12_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Elk gezin neemt een lam",
+    "Het bloed wordt aan de deur gestreken",
+    "De farao roept Mozes in de nacht",
+    "Het volk trekt naar Sukkoth"
+   ],
+   "exp": "Eerst het lam (3), dan het bloed (22), de roep van de farao (31) en het vertrek (37).",
+   "passage": {
+    "chapter": 12,
+    "from": 3,
+    "to": 37
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op de vraag van de kinderen en het antwoord dat de ouders moeten geven.",
+   "passages": [
+    {
+     "chapter": 12,
+     "from": 11,
+     "to": 14
+    },
+    {
+     "chapter": 12,
+     "from": 24,
+     "to": 27
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_12_bloed",
+   "kind": "Meerkeuze",
+   "q": "Waarvoor dient het bloed aan de deur?",
+   "options": [
+    "Het is een teken dat de HEER dat huis voorbijgaat",
+    "Het laat zien dat het gezin een lam te koop heeft",
+    "Het houdt de dieren buiten het huis"
+   ],
+   "answer": 0,
+   "exp": "Dat zegt God zelf (vers 13 en 23).",
+   "passage": {
+    "chapter": 12,
+    "from": 13,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_12_brood",
+   "kind": "Meerkeuze",
+   "q": "Waarom is het brood bij het vertrek niet gerezen?",
+   "options": [
+    "Er was in Egypte geen meel meer",
+    "Ze werden weggestuurd en konden niet wachten",
+    "De farao had hun ovens laten breken"
+   ],
+   "answer": 1,
+   "exp": "Door de haast hadden ze geen tijd (vers 39).",
+   "passage": {
+    "chapter": 12,
+    "from": 34,
+    "to": 39
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_12_tf",
+   "kind": "Waar of onwaar",
+   "q": "Het Pascha is bedoeld als een feest voor alleen die ene nacht.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Het moet elk jaar gevierd worden, ook door latere generaties (vers 14 en 24).",
+   "passage": {
+    "chapter": 12,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-exodus_12_koppel",
+   "pairs": [
+    [
+     "Het lam",
+     "wordt per gezin geslacht"
+    ],
+    [
+     "Ongezuurd brood",
+     "herinnert aan de haast"
+    ],
+    [
+     "De kinderen",
+     "vragen wat het feest betekent"
+    ]
+   ],
+   "exp": "Het lam (3), het brood (39) en de kinderen (26).",
+   "passage": {
+    "chapter": 12,
+    "from": 3,
+    "to": 39
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Christus, ons paaslam",
+   "body": "Paulus noemt Christus het paaslam dat voor ons is geslacht. Johannes schrijft bij de kruisiging dat geen bot van Jezus gebroken werd, zoals bij het lam.",
+   "passages": [
+    {
+     "book": "1 Korinthe",
+     "chapter": 5,
+     "from": 7,
+     "to": 7
+    },
+    {
+     "book": "Johannes",
+     "chapter": 19,
+     "from": 36,
+     "to": 36
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Israël moest deze nacht blijven gedenken. Welk moment wil jij niet vergeten, en hoe houd je het levend?"
+  }
+ ]
+}

@@ -1,0 +1,318 @@
+{
+ "title": "Door de zee",
+ "chapter": 14,
+ "book": "Exodus",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Klem",
+   "body": "Het volk is op weg, maar de farao krijgt spijt. Dit hoofdstuk is het hoogtepunt van de bevrijding.",
+   "facts": [
+    {
+     "icon": "road",
+     "label": "Waar",
+     "value": "Bij de zee, bij Pi-Hachiroth"
+    },
+    {
+     "icon": "water",
+     "label": "De zee",
+     "value": "Vertalingen noemen haar Schelfzee of Rietzee"
+    },
+    {
+     "icon": "star",
+     "label": "Gids",
+     "value": "De wolkzuil en vuurzuil gaan mee"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-exodus_14_context",
+   "kind": "Meerkeuze",
+   "q": "Hoe wees God het volk de weg?",
+   "options": [
+    "Met een wolkzuil en een vuurzuil",
+    "Met een kaart van de oudsten",
+    "Met boodschappers van de farao"
+   ],
+   "answer": 0,
+   "exp": "Overdag een wolk, 's nachts vuur.",
+   "passage": {
+    "chapter": 14,
+    "from": 19,
+    "to": 19
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Exodus 14",
+   "scenes": [
+    {
+     "title": "De achtervolging",
+     "ref": "Exodus 14:1-9",
+     "icon": "warning",
+     "place": "Pi-hahiroth",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God laat het volk kamperen bij de zee. De farao zal denken dat ze verdwaald en ingesloten zijn."
+      },
+      {
+       "k": "text",
+       "text": "De farao en zijn dienaren vragen zich af waarom ze hun slaven hebben laten gaan."
+      },
+      {
+       "k": "text",
+       "text": "Hij gaat met al zijn strijdwagens achter Israël aan en haalt hen bij de zee in."
+      }
+     ]
+    },
+    {
+     "title": "Paniek",
+     "ref": "Exodus 14:10-14",
+     "icon": "question",
+     "place": "Pi-hahiroth",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Als het volk de Egyptenaren ziet, wordt het doodsbang. Ze roepen tot God en verwijten Mozes dat hij hen uit Egypte haalde."
+      },
+      {
+       "k": "text",
+       "text": "Ze hadden liever slaaf gebleven dan hier te sterven."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 14,
+        "from": 13,
+        "to": 14
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat vraagt Mozes van het bange volk?",
+       "options": [
+        "Niet bang zijn en zien wat God doet",
+        "Snel wapens maken om te vechten",
+        "Teruggaan en om vergeving vragen"
+       ],
+       "answer": 0,
+       "reply": "Het volk kan zichzelf niet redden. De HEER zal voor hen strijden."
+      }
+     ]
+    },
+    {
+     "title": "De wolk ertussen",
+     "ref": "Exodus 14:15-20",
+     "icon": "star",
+     "place": "Pi-hahiroth",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt dat het volk verder moet trekken. Mozes moet zijn staf omhoogheffen en zijn hand uitstrekken over de zee."
+      },
+      {
+       "k": "text",
+       "text": "De engel van God en de wolkzuil gaan nu achter Israël staan, tussen de twee legers. Ze komen de hele nacht niet bij elkaar."
+      }
+     ]
+    },
+    {
+     "title": "Een weg door het water",
+     "ref": "Exodus 14:21-25",
+     "icon": "water",
+     "place": "Rode Zee",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De HEER laat de zee wijken door een sterke oostenwind. Israël gaat over droge grond, met water als een muur aan beide kanten."
+      },
+      {
+       "k": "text",
+       "text": "De Egyptenaren gaan erachteraan. Hun wagens lopen vast. Ze roepen dat de HEER voor Israël strijdt en willen vluchten."
+      }
+     ]
+    },
+    {
+     "title": "Gered",
+     "ref": "Exodus 14:26-31",
+     "icon": "heart",
+     "place": "Rode Zee",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes strekt opnieuw zijn hand uit. Tegen de ochtend komt het water terug en het leger van de farao komt om."
+      },
+      {
+       "k": "text",
+       "text": "Israël staat veilig aan de overkant en ziet wat er gebeurd is."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 14,
+        "from": 31,
+        "to": 31
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet deze redding met het volk?",
+       "options": [
+        "Het wil meteen terug naar Egypte",
+        "Het krijgt ontzag voor de HEER en vertrouwt Hem",
+        "Het kiest Aäron als nieuwe koning"
+       ],
+       "answer": 1,
+       "reply": "Ze geloven in de HEER en in Mozes, zijn dienaar. Kort daarvoor waren ze nog wanhopig."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-exodus_14_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "De farao zet de achtervolging in",
+    "Het volk schreeuwt van angst",
+    "Israël gaat door de zee",
+    "Het water keert terug"
+   ],
+   "exp": "Eerst de achtervolging (8), dan de angst (10), de doortocht (22) en de terugkeer van het water (27).",
+   "passage": {
+    "chapter": 14,
+    "from": 8,
+    "to": 28
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vergelijk wat het volk zegt met wat Mozes antwoordt.",
+   "passages": [
+    {
+     "chapter": 14,
+     "from": 10,
+     "to": 14
+    },
+    {
+     "chapter": 14,
+     "from": 29,
+     "to": 31
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_14_klacht",
+   "kind": "Meerkeuze",
+   "q": "Wat verwijt het volk aan Mozes?",
+   "options": [
+    "Dat hij te langzaam door de woestijn loopt",
+    "Dat hij hen uit Egypte haalde om hier te sterven",
+    "Dat hij het zilver en goud voor zichzelf houdt"
+   ],
+   "answer": 1,
+   "exp": "In hun angst lijkt de slavernij beter dan de dood (vers 11-12).",
+   "passage": {
+    "chapter": 14,
+    "from": 11,
+    "to": 12
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_14_tf",
+   "kind": "Waar of onwaar",
+   "q": "Israël wint door dapper tegen het leger van Egypte te vechten.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "De HEER strijdt voor hen; zij hoeven niet te vechten (vers 14).",
+   "passage": {
+    "chapter": 14,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_14_denk",
+   "kind": "Denkvraag",
+   "q": "Wat is de kern van dit hoofdstuk?",
+   "options": [
+    "Een volk dat zelf sterk genoeg blijkt",
+    "God redt waar mensen geen uitweg zien",
+    "Een leider die nooit kritiek krijgt"
+   ],
+   "answer": 1,
+   "exp": "Met de zee voor zich en het leger achter zich kon het volk niets. De HEER verloste hen (vers 30).",
+   "passage": {
+    "chapter": 14,
+    "from": 30,
+    "to": 31
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-exodus_14_koppel",
+   "pairs": [
+    [
+     "De oostenwind",
+     "maakt de zee droog"
+    ],
+    [
+     "De wolkzuil",
+     "gaat tussen de legers staan"
+    ],
+    [
+     "De strijdwagens",
+     "lopen vast in de zee"
+    ]
+   ],
+   "exp": "De wind (21), de wolk (19-20) en de wagens (25).",
+   "passage": {
+    "chapter": 14,
+    "from": 19,
+    "to": 25
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een soort doop",
+   "body": "Paulus kijkt terug op deze tocht. Hij zegt dat het volk door de wolk en de zee als het ware gedoopt werd met Mozes als leider.",
+   "passages": [
+    {
+     "book": "1 Korinthe",
+     "chapter": 10,
+     "from": 1,
+     "to": 2
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Het volk zag alleen water en soldaten. Wanneer zag jij geen uitweg, en hoe ging het verder?"
+  }
+ ]
+}

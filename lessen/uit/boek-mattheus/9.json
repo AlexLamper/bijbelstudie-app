@@ -1,0 +1,39 @@
+{"title":"Barmhartigheid voor wie het nodig heeft","chapter":9,"book":"Mattheüs","steps":[
+ {"t":"info","stage":"Context","title":"Bewondering en weerstand","body":"Jezus gaat door met genezen. Nu komen er ook vragen en verwijten van godsdienstige leiders.","facts":[
+  {"icon":"scroll","label":"Lasteren","value":"God beledigen, bijvoorbeeld door te doen wat alleen God past"},
+  {"icon":"people","label":"Tollenaar","value":"Inner van tol en belasting, met een slechte naam"},
+  {"icon":"heart","label":"Barmhartigheid","value":"Met medelijden goed doen aan iemand"}]},
+ {"t":"mc","stage":"Context","id":"boek-mattheus_9_context","kind":"Meerkeuze","q":"Wat is barmhartigheid?","options":["Streng oordelen over fouten","Met medelijden goed doen aan iemand","Vaak vasten om gezien te worden"],"answer":1,"exp":"Het gaat om een hart dat geraakt wordt en dan helpt.","passage":{"chapter":9,"from":13,"to":13}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Mattheüs 9","scenes":[
+  {"title":"Zonden vergeven","ref":"Mattheüs 9:1-8","icon":"bed","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Jezus komt terug in zijn eigen stad. Mensen brengen een verlamde man op een bed."},
+   {"k":"verse","passage":{"chapter":9,"from":2,"to":2}},
+   {"k":"text","text":"Enkele schriftgeleerden vinden dit godslastering. Jezus weet wat ze denken. Om zijn macht te laten zien, zegt Hij de man op te staan."},
+   {"k":"text","text":"De man gaat naar huis en de mensen eren God."}]},
+  {"title":"Mattheüs aan tafel","ref":"Mattheüs 9:9-13","icon":"food","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Bij het tolhuis zit een man die Mattheüs heet. Jezus zegt: volg Mij. Hij staat op en gaat mee."},
+   {"k":"text","text":"Aan tafel zitten veel tollenaars en zondaars. De farizeeën vragen waarom Jezus met zulke mensen eet."},
+   {"k":"verse","passage":{"chapter":9,"from":12,"to":13}},
+   {"k":"ask","q":"Met wie vergelijkt Jezus zichzelf hier?","options":["Met een dokter voor zieken","Met een rechter over misdaden","Met een koopman op de markt"],"answer":0,"reply":"Een dokter gaat naar zieken. Zo zoekt Jezus mensen die hulp nodig hebben."}]},
+  {"title":"Iets nieuws","ref":"Mattheüs 9:14-17","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Leerlingen van Johannes vragen waarom de leerlingen van Jezus niet vasten."},
+   {"k":"text","text":"Op een bruiloft treur je niet zolang de bruidegom er is. Later zal Hij weggenomen worden."},
+   {"k":"verse","passage":{"chapter":9,"from":17,"to":17}}]},
+  {"title":"Een meisje en een vrouw","ref":"Mattheüs 9:18-26","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Een leider knielt: zijn dochter is net gestorven, maar Jezus kan haar laten leven."},
+   {"k":"text","text":"Onderweg raakt een vrouw, al twaalf jaar ziek door bloedverlies, de zoom van zijn kleed aan."},
+   {"k":"verse","passage":{"chapter":9,"from":22,"to":22}},
+   {"k":"text","text":"In het huis pakt Jezus het meisje bij de hand, en ze staat op."},
+   {"k":"ask","q":"Wat zegt Jezus dat de vrouw behouden heeft?","options":["Haar geld","Haar geloof","Haar geduld"],"answer":1,"reply":"Zij vertrouwde erop dat aanraken genoeg was."}]},
+  {"title":"Schapen zonder herder","ref":"Mattheüs 9:27-38","icon":"crowd","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Jezus geneest twee blinden en een man die niet kan spreken. De farizeeën zeggen dat Hij dit door de leider van de boze geesten doet."},
+   {"k":"text","text":"Jezus gaat verder door steden en dorpen. De menigten zijn uitgeput, als schapen zonder herder."},
+   {"k":"verse","passage":{"chapter":9,"from":37,"to":38}}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-mattheus_9_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Een verlamde krijgt vergeving","Mattheüs gaat Jezus volgen","Een meisje staat op","Jezus vraagt om arbeiders"],"exp":"Verlamde (2), Mattheüs (9), het meisje (25) en de oogst (37-38).","passage":{"chapter":9,"from":1,"to":38}},
+ {"t":"read","stage":"Lezen","wise":"Let bij het lezen op wie bij Jezus komt en wie kritiek heeft.","passages":[{"chapter":9,"from":9,"to":13},{"chapter":9,"from":35,"to":38}]},
+ {"t":"mc","stage":"Begrip","id":"boek-mattheus_9_herder","kind":"Meerkeuze","q":"Wat voelt Jezus als Hij de menigten ziet?","options":["Boosheid omdat ze Hem storen","Medelijden omdat ze moe en zonder leiding zijn","Trots omdat zoveel mensen komen"],"answer":1,"exp":"Hij ziet ze als schapen zonder herder en is met hen begaan (9:36).","passage":{"chapter":9,"from":36,"to":36}},
+ {"t":"mc","stage":"Begrip","id":"boek-mattheus_9_oogst","kind":"Denkvraag","q":"Wat bedoelt Jezus met de oogst en de arbeiders?","options":["Veel mensen hebben hulp nodig, en er zijn helpers nodig","De boeren moeten harder werken op het land","De leerlingen moeten graan gaan verkopen"],"answer":0,"exp":"Het is een beeld: God wil mensen uitsturen naar al die anderen (9:37-38).","passage":{"chapter":9,"from":37,"to":38}},
+ {"t":"mc","stage":"Begrip","id":"boek-mattheus_9_vergeef","kind":"Meerkeuze","q":"Wat zegt Jezus eerst tegen de verlamde man?","options":["Dat hij naar de priester moet gaan","Dat zijn zonden vergeven zijn","Dat hij de volgende dag terug moet komen"],"answer":1,"exp":"Eerst spreekt Hij over vergeving, daarna mag de man opstaan (9:2, 6).","passage":{"chapter":9,"from":2,"to":2}},
+ {"t":"match","stage":"Begrip","id":"boek-mattheus_9_koppel","pairs":[["De verlamde","gaat met zijn bed naar huis"],["De vrouw","raakt het kleed aan"],["Twee blinden","roepen om ontferming"]],"exp":"Ieder komt op een eigen manier bij Jezus (6-7, 20, 27).","passage":{"chapter":9,"from":6,"to":27}},
+ {"t":"info","stage":"Verdieping","title":"Barmhartigheid boven offers","body":"Jezus haalt de profeet Hosea aan. Die verweet het volk dat het wel offers bracht, maar geen echte trouw en liefde toonde.","passages":[{"book":"Hosea","chapter":6,"from":6,"to":6}]},
+ {"t":"reflect","stage":"Verdieping","q":"Wie in jouw omgeving lijkt op dit moment moe of zonder houvast?"}]}

@@ -1,0 +1,28 @@
+{"title":"Nieuwe tafelen, stralend gezicht","chapter":34,"book":"Exodus","steps":[
+{"t":"info","stage":"Context","title":"Een nieuw begin","body":"De eerste tafelen liggen in stukken. God heeft beloofd toch met het volk mee te gaan. Nu roept Hij Mozes weer de berg op.","facts":[{"icon":"scroll","label":"Opnieuw","value":"Mozes hakt zelf twee nieuwe stenen platen"},{"icon":"mountain","label":"Alleen","value":"Niemand anders mag op de berg komen"},{"icon":"heart","label":"Vraag","value":"Wie is God voor mensen die gefaald hebben?"}]},
+{"t":"mc","stage":"Context","id":"boek-exodus_34_context","kind":"Meerkeuze","q":"Waarom zijn er nieuwe tafelen nodig?","options":["De eerste waren te klein","Mozes heeft de eerste stukgegooid","Het volk had ze meegenomen"],"answer":1,"exp":"Dat gebeurde bij het gouden kalf.","passage":{"chapter":34,"from":1,"to":1}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Exodus 34","scenes":[
+{"title":"God zegt wie Hij is","ref":"Exodus 34:1-9","icon":"mountain","place":"Berg Sinaï","visual":"none","beats":[
+{"k":"text","text":"Vroeg in de morgen klimt Mozes met de twee stenen de berg op. God daalt neer in een wolk en roept zijn Naam uit."},
+{"k":"verse","passage":{"chapter":34,"from":6,"to":7}},
+{"k":"text","text":"God is vol geduld en vergeeft. Tegelijk doet Hij niet alsof schuld niets is."},
+{"k":"text","text":"Mozes buigt en vraagt: ga toch met ons mee en vergeef ons."},
+{"k":"ask","q":"Hoe beschrijft God zichzelf hier?","options":["Als snel boos en moeilijk te bereiken","Als barmhartig, genadig en geduldig","Als iemand die schuld niet belangrijk vindt"],"answer":1,"reply":"Vergeving staat voorop, en toch blijft schuld ernstig."}]},
+{"title":"Het verbond hersteld","ref":"Exodus 34:10-28","icon":"scroll","place":"Berg Sinaï","visual":"none","beats":[
+{"k":"text","text":"God sluit opnieuw een verbond. Het volk mag geen verbond maken met de goden van het land en geen beelden gieten."},
+{"k":"text","text":"Ook klinken weer de regels over feesten, de eerstgeborenen en de rustdag, zelfs in de drukke tijd van ploegen en oogsten."},
+{"k":"text","text":"Mozes blijft veertig dagen en nachten, zonder eten en drinken. De tien woorden komen op de tafelen."},
+{"k":"ask","q":"Geldt de rustdag ook in de oogsttijd?","options":["Ja, ook dan wordt er gerust","Nee, dan is er te veel werk","Alleen voor de priesters"],"answer":0,"reply":"Juist als er veel te doen is, blijft de rust staan."}]},
+{"title":"Een glanzend gezicht","ref":"Exodus 34:29-35","icon":"star","place":null,"visual":"none","beats":[
+{"k":"text","text":"Als Mozes afdaalt, glanst zijn gezicht doordat God met hem gesproken heeft. Zelf weet hij het niet."},
+{"k":"text","text":"Aaron en het volk durven niet dichterbij te komen. Mozes roept hen en geeft door wat God gezegd heeft."},
+{"k":"text","text":"Daarna doet hij een doek voor zijn gezicht. Gaat hij weer met God spreken, dan doet hij die af."},
+{"k":"verse","passage":{"chapter":34,"from":29,"to":29}}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-exodus_34_volgorde","q":"Zet in de goede volgorde","items":["Mozes hakt nieuwe stenen","God roept zijn Naam uit","God sluit opnieuw een verbond","Mozes daalt af met glanzend gezicht"],"exp":"Eerst de stenen (4), dan de Naam (5-7), het verbond (10) en de afdaling (29).","passage":{"chapter":34,"from":4,"to":29}},
+{"t":"read","stage":"Lezen","wise":"Lees de woorden van God over zichzelf twee keer. Veel latere schrijvers in de Bijbel grijpen ernaar terug.","passages":[{"chapter":34,"from":5,"to":10}]},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_34_na","kind":"Denkvraag","q":"Wat is bijzonder aan het moment waarop God dit over zichzelf zegt?","options":["Het volk heeft net zwaar gefaald","Het volk is net heel trouw geweest","Het volk kent God nog niet"],"answer":0,"exp":"Na het gouden kalf laat God horen dat Hij vergeeft en het verbond herstelt (34:6-10).","passage":{"chapter":34,"from":6,"to":10}},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_34_glans","kind":"Waar of onwaar","q":"Mozes merkt zelf meteen dat zijn gezicht glanst.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij weet het niet als hij afdaalt (34:29).","passage":{"chapter":34,"from":29,"to":30}},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_34_doek","kind":"Meerkeuze","q":"Wanneer doet Mozes de doek af?","options":["Als hij gaat slapen","Als hij ruzie heeft met het volk","Als hij met God gaat spreken"],"answer":2,"exp":"Voor God is zijn gezicht onbedekt (34:34).","passage":{"chapter":34,"from":33,"to":35}},
+{"t":"match","stage":"Begrip","id":"boek-exodus_34_koppel","pairs":[["De wolk","God daalt erin neer"],["De tafelen","dragen de tien woorden"],["De doek","bedekt het gezicht van Mozes"]],"exp":"Drie dingen uit het herstel (34:5, 28, 33).","passage":{"chapter":34,"from":5,"to":33}},
+{"t":"info","stage":"Verdieping","title":"Zonder bedekking","body":"Paulus gebruikt de doek van Mozes als beeld. Hij schrijft dat in Christus de bedekking wordt weggenomen en dat gelovigen veranderen door naar de Heer te kijken.","passages":[{"book":"2 Korinthe","chapter":3,"from":13,"to":18}]},
+{"t":"reflect","stage":"Verdieping","q":"Welk woord uit Gods beschrijving van zichzelf raakt jou het meest, en waarom?"}]}

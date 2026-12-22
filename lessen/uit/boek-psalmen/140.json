@@ -1,0 +1,37 @@
+{"title":"Red mij van geweld","chapter":140,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een gebed onder bedreiging","body":"De dichter wordt belaagd door mensen die kwaad in de zin hebben, met woorden en met geweld. Hij brengt dat bij God en vraagt om bescherming.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van David"},
+  {"icon":"warning","label":"Soort lied","value":"Een klaaggebed van iemand die gevaar loopt"},
+  {"icon":"question","label":"Sela","value":"Een woord in sommige psalmen, waarschijnlijk een teken voor de muziek"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_140_context","kind":"Meerkeuze","q":"Wat voor lied is Psalm 140?","options":["Een feestlied bij de oogst","Een gebed om bescherming in gevaar","Een lied over de bouw van de tempel"],"answer":1,"exp":"De dichter vraagt God hem te redden.","passage":{"chapter":140,"from":2,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 140","scenes":[
+  {"title":"Gif op de tong","ref":"Psalm 140:2-4","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter roept: red mij van kwade en gewelddadige mensen. Ze bedenken onheil en zoeken steeds ruzie."},
+   {"k":"text","text":"Hun tong is scherp als die van een slang en onder hun lippen zit gif. Hun woorden doen dus echt kwaad."},
+   {"k":"verse","passage":{"chapter":140,"from":4,"to":4}},
+   {"k":"ask","q":"Waar doelt het beeld van het slangengif op?","options":["Op woorden die anderen schade doen","Op een ziekte onder het volk","Op dieren in het kamp van de dichter"],"answer":0,"reply":"Laster en leugen kunnen een mens vergiftigen."}]},
+  {"title":"Netten langs de weg","ref":"Psalm 140:5-6","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Opnieuw vraagt hij om bescherming. Trotse mensen willen hem laten struikelen."},
+   {"k":"text","text":"Als jagers spannen ze koorden en netten langs zijn pad. Het gevaar is verborgen, dus hij kan het niet zelf overzien."},
+   {"k":"verse","passage":{"chapter":140,"from":6,"to":6}}]},
+  {"title":"U bent mijn God","ref":"Psalm 140:7-8","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Midden in de dreiging zegt de dichter tegen de HEER: U bent mijn God, luister naar mijn smeken."},
+   {"k":"text","text":"God is zijn sterke redder, die zijn hoofd bedekt op de dag van de strijd, als een helm."},
+   {"k":"ask","q":"Wat betekent het dat God zijn hoofd bedekt?","options":["God verbergt de waarheid voor hem","God maakt hem koning over zijn vijanden","God beschermt hem als het erop aankomt"],"answer":2,"reply":"Het is als een helm: bescherming op het gevaarlijkste moment."},
+   {"k":"verse","passage":{"chapter":140,"from":8,"to":8}}]},
+  {"title":"Het kwaad keert terug","ref":"Psalm 140:9-12","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter vraagt God de plannen van de kwaden niet te laten slagen."},
+   {"k":"text","text":"Zijn woorden zijn fel: het onheil van hun lippen mag op henzelf vallen. Hij legt de straf in Gods hand."},
+   {"k":"verse","passage":{"chapter":140,"from":9,"to":9}}]},
+  {"title":"Recht voor de arme","ref":"Psalm 140:13-14","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het slot is rustig en zeker. De dichter weet dat de HEER opkomt voor het recht van ellendigen en armen."},
+   {"k":"text","text":"Goede en oprechte mensen zullen God danken en bij Hem mogen blijven."},
+   {"k":"verse","passage":{"chapter":140,"from":13,"to":14}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_140_volgorde","q":"Zet de stappen van de psalm in de goede volgorde","items":["Red mij van kwade mensen","Zij spannen netten voor mij","U bent mijn God","De HEER doet recht"],"exp":"Van nood (2-6) naar gebed (7-12) en vertrouwen (13-14).","passage":{"chapter":140,"from":2,"to":14}},
+ {"t":"read","stage":"Lezen","wise":"Let op de lichaamsdelen en beelden: hart, tong, handen, hoofd. Wat doet elk?","passages":[{"chapter":140,"from":2,"to":14}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_140_bij","kind":"Meerkeuze","q":"Wat doet de dichter met zijn angst en boosheid?","options":["Hij brengt ze in gebed bij God","Hij zet zelf netten voor zijn vijanden","Hij verzwijgt ze voor iedereen"],"answer":0,"exp":"Alles, ook de felle wensen, spreekt hij tegen God uit.","passage":{"chapter":140,"from":7,"to":9}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_140_einde","kind":"Denkvraag","q":"Waardoor kan de psalm rustig eindigen?","options":["Omdat de vijanden al vrienden zijn geworden","Omdat de dichter erop vertrouwt dat God recht zal doen","Omdat de dichter sterker blijkt dan allen"],"answer":1,"exp":"Hij zegt niet dat het gevaar voorbij is, maar het vertrouwen is er al.","passage":{"chapter":140,"from":13,"to":14}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_140_recht","kind":"Meerkeuze","q":"Voor wiens recht komt de HEER volgens het slot op?","options":["Voor wie het hardst roept","Voor ellendigen en armen","Voor trotse mensen"],"answer":1,"exp":"De dichter weet dat God de zwakke recht doet.","passage":{"chapter":140,"from":13,"to":13}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_140_koppel","pairs":[["Slangentong","schadelijke woorden"],["Verborgen net","een geheime val"],["Bedekt hoofd","Gods bescherming"]],"exp":"Beelden voor gevaar en redding.","passage":{"chapter":140,"from":4,"to":8}},
+ {"t":"info","stage":"Verdieping","title":"Aangehaald door Paulus","body":"Paulus gebruikt de woorden over het slangengif in zijn brief aan de Romeinen. Hij past ze niet alleen op anderen toe: hij laat ermee zien dat alle mensen onder de macht van de zonde zijn.","passages":[{"book":"Romeinen","chapter":3,"from":13,"to":13}]},
+ {"t":"reflect","stage":"Verdieping","q":"Welke woorden hebben jou ooit pijn gedaan, en welke woorden van jou kunnen een ander raken?"}]}

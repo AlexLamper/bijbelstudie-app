@@ -1,0 +1,26 @@
+{"title":"Kleren voor de priester","chapter":28,"book":"Exodus","steps":[
+{"t":"info","stage":"Context","title":"Wie mag dienen?","body":"Er komt een heiligdom, dus zijn er ook mensen nodig die daar dienen. God wijst Aaron, de broer van Mozes, en zijn zonen aan. Zij krijgen bijzondere kleren.","facts":[{"icon":"people","label":"Priester","value":"Iemand die namens het volk dient bij God"},{"icon":"hand","label":"Efod","value":"Een kunstig geweven deel van de priesterkleding"},{"icon":"heart","label":"Borstschild","value":"Een vierkant stuk met edelstenen op de borst"}]},
+{"t":"mc","stage":"Context","id":"boek-exodus_28_context","kind":"Wie is het?","q":"Wie wordt met zijn zonen aangewezen als priester?","options":["Jozua","Aaron","Hur"],"answer":1,"exp":"Aaron, de broer van Mozes, en zijn zonen krijgen deze taak.","passage":{"chapter":28,"from":1,"to":1}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Exodus 28","scenes":[
+{"title":"Heilige kleren","ref":"Exodus 28:1-5","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"De kleren zijn niet zomaar werkkleding. Ze geven eer en schoonheid aan de dienst."},
+{"k":"text","text":"Vakmensen aan wie God wijsheid heeft gegeven, maken ze, met goud, fijn linnen en kleuren."},
+{"k":"verse","passage":{"chapter":28,"from":2,"to":2}}]},
+{"title":"Namen op schouders en hart","ref":"Exodus 28:6-30","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"Op de schouders van de efod komen twee stenen. Daarin staan de namen van de zonen van Israël, zes op elke steen."},
+{"k":"text","text":"Op het borstschild zitten twaalf edelstenen, een voor elke stam, elk met een naam."},
+{"k":"verse","passage":{"chapter":28,"from":29,"to":29}},
+{"k":"text","text":"In het borstschild liggen ook de Urim en de Tummim. Veel uitleggers denken dat die dienden om Gods beslissing te vragen."},
+{"k":"ask","q":"Waarom draagt Aaron de namen op zijn hart?","options":["Om het volk voor God in herinnering te brengen","Om niet te vergeten waar hij woont","Om te laten zien dat hij de rijkste is"],"answer":0,"reply":"Als Aaron naar binnen gaat, gaat als het ware heel Israël mee."}]},
+{"title":"Mantel en gouden plaat","ref":"Exodus 28:31-43","icon":"crown","place":null,"visual":"none","beats":[
+{"k":"text","text":"Onder de efod draagt Aaron een blauwe mantel. Aan de zoom hangen gouden belletjes en granaatappels van stof. De belletjes hoor je als hij dient."},
+{"k":"text","text":"Voor op zijn hoofddoek komt een gouden plaat. Daarop staat dat hij heilig is voor de HEER."},
+{"k":"text","text":"De plaat hoort bij Aarons taak: wat er nog fout is aan de gaven van het volk, draagt hij, zodat zij welkom zijn bij God."},
+{"k":"ask","q":"Waar zit de gouden plaat?","options":["Aan de zoom van de mantel","Voor op het hoofd","Op de schouders"],"answer":1,"reply":"Zo draagt Aaron het woord heilig zichtbaar op zijn voorhoofd."}]}]},
+{"t":"read","stage":"Lezen","wise":"Tel niet de stenen, maar kijk waar de namen van het volk terechtkomen en waarom.","passages":[{"chapter":28,"from":9,"to":12},{"chapter":28,"from":29,"to":30}]},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_28_namen","kind":"Denkvraag","q":"Wat zegt het dat alle stammen op het borstschild staan?","options":["Alleen de grootste stam telt","Aaron dient namens het hele volk","Elke stam krijgt een eigen priester"],"answer":1,"exp":"Elke stam heeft een naam bij Aaron, die voor God verschijnt (28:21, 29).","passage":{"chapter":28,"from":21,"to":29}},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_28_vak","kind":"Meerkeuze","q":"Van wie hebben de kledingmakers hun wijsheid?","options":["Van de farao","Van de volken in het land","Van God"],"answer":2,"exp":"God zegt dat Hij hen met wijsheid heeft vervuld (28:3).","passage":{"chapter":28,"from":3,"to":3}},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_28_bel","kind":"Waar of onwaar","q":"De belletjes aan de mantel zijn te horen als Aaron in het heilige dient.","options":["Waar","Onwaar"],"answer":0,"exp":"Het geluid wordt gehoord als hij naar binnen en naar buiten gaat (28:35).","passage":{"chapter":28,"from":35,"to":35}},
+{"t":"match","stage":"Begrip","id":"boek-exodus_28_koppel","pairs":[["De schouderstenen","zes namen per steen"],["Het borstschild","twaalf edelstenen"],["De mantel","belletjes aan de zoom"]],"exp":"Drie onderdelen van de kleding van de priester (28:10, 21, 34).","passage":{"chapter":28,"from":10,"to":34}},
+{"t":"info","stage":"Verdieping","title":"Een priester die blijft","body":"De brief aan de Hebreeën noemt Jezus een grote hogepriester. Zoals Aaron namen voor God droeg, zo pleit Hij volgens die brief voor de mensen die door Hem tot God gaan.","passages":[{"book":"Hebreeën","chapter":4,"from":14,"to":16},{"book":"Hebreeën","chapter":7,"from":25,"to":25}]},
+{"t":"reflect","stage":"Verdieping","q":"Aaron draagt anderen op zijn hart. Wiens naam draag jij met je mee?"}]}

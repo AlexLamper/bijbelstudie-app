@@ -16,7 +16,7 @@
    {"k":"text","text":"Herodes stuurt de wijzen daarheen. Hij zegt dat hij het kind ook wil vereren. Later blijkt wat hij echt van plan is."}]},
   {"title":"Blij en op de knieën","ref":"Mattheüs 2:9-12","icon":"star","place":"Bethlehem","visual":"none","beats":[
    {"k":"text","text":"De ster gaat voor hen uit tot boven de plek waar het kind is. De wijzen zijn heel blij."},
-   {"k":"text","text":"In het huis zien ze het kind met Maria. Ze buigen voor Hem en geven goud, wierook en mirre, kostbare geurstoffen en goud."},
+   {"k":"text","text":"In het huis zien ze het kind met Maria. Ze buigen voor Hem en geven goud, wierook en mirre. Dat zijn kostbare geschenken."},
    {"k":"text","text":"In een droom worden ze gewaarschuwd. Ze gaan niet terug naar Herodes, maar nemen een andere weg."}]},
   {"title":"Vluchten","ref":"Mattheüs 2:13-18","icon":"road","place":"Egypte","visual":"map","beats":[
    {"k":"text","text":"Een engel zegt tegen Jozef: vlucht naar Egypte, want Herodes wil het kind doden. Jozef gaat nog in de nacht."},
@@ -31,6 +31,7 @@
  {"t":"read","stage":"Lezen","wise":"Let op het verschil: wat doen de wijzen, en wat doet Herodes als ze van de nieuwe koning horen?","passages":[{"chapter":2,"from":1,"to":12}]},
  {"t":"mc","stage":"Begrip","id":"boek-mattheus_2_buig","kind":"Denkvraag","q":"Wat valt op aan wie Jezus als eerste eren in dit hoofdstuk?","options":["Het zijn de leiders van Jeruzalem","Het zijn mensen van ver, niet uit Israël","Het zijn de soldaten van de koning"],"answer":1,"exp":"Vreemdelingen buigen voor Hem, terwijl de stad onrustig is (2:1-3, 11).","passage":{"chapter":2,"from":11,"to":11}},
  {"t":"mc","stage":"Begrip","id":"boek-mattheus_2_waar","kind":"Waar of onwaar","q":"Herodes wil het kind echt vereren.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij zegt dat wel, maar de engel onthult dat hij het kind wil doden (2:13).","passage":{"chapter":2,"from":13,"to":13}},
+ {"t":"mc","stage":"Begrip","id":"boek-mattheus_2_bron","kind":"Meerkeuze","q":"Hoe weten de priesters en schriftgeleerden waar de Christus geboren wordt?","options":["Ze hebben zelf de ster gevolgd","De wijzen hebben het hun verteld","Het staat bij een profeet geschreven"],"answer":2,"exp":"Ze halen de woorden van een profeet over Bethlehem aan (2:5-6).","passage":{"chapter":2,"from":5,"to":6}},
  {"t":"match","stage":"Begrip","id":"boek-mattheus_2_koppel","pairs":[["De wijzen","zien een ster"],["De schriftgeleerden","noemen Bethlehem"],["Jozef","krijgt dromen"]],"exp":"De wijzen volgen de ster (2), de geleerden weten de plaats (5) en Jozef wordt in dromen geleid (13, 19).","passage":{"chapter":2,"from":2,"to":19}},
  {"t":"info","stage":"Verdieping","title":"Uit Egypte geroepen","body":"De profeet Hosea sprak over het volk Israël, dat God als zijn zoon uit Egypte haalde. Mattheüs ziet dat in Jezus opnieuw en volledig gebeuren.","passages":[{"book":"Hosea","chapter":11,"from":1,"to":1}]},
  {"t":"reflect","stage":"Verdieping","q":"De wijzen reisden ver om te zoeken. Waar ben jij naar op zoek?"}]}

@@ -1,0 +1,26 @@
+{"title":"Meer dan genoeg","chapter":36,"book":"Exodus","steps":[
+{"t":"info","stage":"Context","title":"Het werk begint","body":"De gaven zijn binnen en de vakmensen gaan aan de slag. Dit hoofdstuk herhaalt veel uit de bouwtekening van eerder. Zo zie je dat het werk gedaan wordt zoals gezegd.","facts":[{"icon":"hand","label":"Wie","value":"Bezaleël, Aholiab en andere vaardige mensen"},{"icon":"house","label":"Eerst","value":"De gordijnen, planken en voorhang"},{"icon":"question","label":"Verrassing","value":"Een probleem dat je niet snel verwacht"}]},
+{"t":"mc","stage":"Context","id":"boek-exodus_36_context","kind":"Meerkeuze","q":"Waarom staat veel uit de bouwtekening hier opnieuw?","options":["Om te laten zien dat het zo is uitgevoerd","Omdat het volk een andere tent wil","Omdat Mozes de maten vergeten is"],"answer":0,"exp":"Wat eerst geboden werd, wordt nu gedaan.","passage":{"chapter":36,"from":1,"to":1}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Exodus 36","scenes":[
+{"title":"Het houdt niet op","ref":"Exodus 36:1-3","icon":"crowd","place":null,"visual":"none","beats":[
+{"k":"text","text":"Mozes geeft de vakmensen alle gaven die het volk gebracht heeft."},
+{"k":"text","text":"Ondertussen blijven de Israëlieten komen. Elke morgen brengen ze nog meer."}]},
+{"title":"Stop maar","ref":"Exodus 36:4-7","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"De vakmensen leggen hun werk neer en gaan naar Mozes. Er is veel meer dan nodig."},
+{"k":"verse","passage":{"chapter":36,"from":5,"to":5}},
+{"k":"text","text":"Mozes laat in het kamp omroepen dat niemand nog iets hoeft te maken of te brengen. Er is genoeg, en er blijft zelfs over."},
+{"k":"ask","q":"Wat is het probleem van de vakmensen?","options":["Er is te weinig goud","Het volk brengt te veel","Niemand wil helpen"],"answer":1,"reply":"Het volk moet zelfs tegengehouden worden."}]},
+{"title":"Kleden en haakjes","ref":"Exodus 36:8-19","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"Nu worden de binnenste kleden geweven, met cherubs erin."},
+{"k":"text","text":"Haakjes maken er een geheel van. Daaroverheen komen het geitenharen tentkleed en de huiden."}]},
+{"title":"Planken en voorhang","ref":"Exodus 36:20-38","icon":"house","place":null,"visual":"none","beats":[
+{"k":"text","text":"De planken van acaciahout krijgen zilveren voeten en een laag goud. Balken houden ze bij elkaar."},
+{"k":"text","text":"Dan volgen de voorhang met cherubs en het gordijn voor de ingang."},
+{"k":"ask","q":"Waaraan zie je dat het werk volgens plan gaat?","options":["De tent krijgt een andere vorm","De onderdelen komen overeen met wat eerder is geboden","Elke vakman doet wat hij zelf leuk vindt"],"answer":1,"reply":"De kleden, planken en voorhang komen terug zoals ze eerder beschreven waren."}]}]},
+{"t":"read","stage":"Lezen","wise":"Stel je de vakmensen voor die hun gereedschap neerleggen om dit nieuws te brengen.","passages":[{"chapter":36,"from":1,"to":8}]},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_36_genoeg","kind":"Denkvraag","q":"Wat vertelt dit over het volk op dit moment?","options":["Het is gierig geworden","Het geeft royaal en met plezier","Het wil de tent niet meer"],"answer":1,"exp":"Er moet een oproep komen om te stoppen (36:6).","passage":{"chapter":36,"from":5,"to":7}},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_36_morgen","kind":"Meerkeuze","q":"Wanneer brengen de mensen nog steeds gaven?","options":["Alleen op de sabbat","Een keer per jaar","Elke morgen"],"answer":2,"exp":"Morgen na morgen komt er meer (36:3).","passage":{"chapter":36,"from":3,"to":3}},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_36_wijs","kind":"Waar of onwaar","q":"De vakmensen hebben hun wijsheid en inzicht van de HEER gekregen.","options":["Waar","Onwaar"],"answer":0,"exp":"Het hoofdstuk begint daarmee (36:1-2).","passage":{"chapter":36,"from":1,"to":2}},
+{"t":"match","stage":"Begrip","id":"boek-exodus_36_koppel","pairs":[["Zilveren voeten","onder de planken"],["Cherubs","in de voorhang"],["Gouden haakjes","verbinden de kleden"]],"exp":"Onderdelen die nu echt gemaakt worden (36:13, 24, 35).","passage":{"chapter":36,"from":13,"to":35}},
+{"t":"info","stage":"Verdieping","title":"Geven met blijdschap","body":"Paulus schrijft later dat God houdt van wie blij geeft, niet uit dwang. Wat in de woestijn gebeurt, is daar een voorbeeld van.","passages":[{"book":"2 Korinthe","chapter":9,"from":7,"to":7}]},
+{"t":"reflect","stage":"Verdieping","q":"Wanneer gaf jij iets en voelde het als vreugde in plaats van plicht?"}]}

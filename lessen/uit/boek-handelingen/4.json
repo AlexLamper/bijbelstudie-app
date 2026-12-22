@@ -1,0 +1,30 @@
+{"title":"Zwijgen kunnen wij niet","chapter":4,"book":"Handelingen","steps":[
+{"t":"info","stage":"Context","title":"De eerste tegenstand","body":"Na de genezing van de verlamde man spreken Petrus en Johannes tot het volk. De leiders van de tempel horen dat en grijpen in.","facts":[{"icon":"people","label":"Sadduceeën","value":"Priesterlijke groep die niet in een opstanding geloofde"},{"icon":"crown","label":"De Raad","value":"Hoogste Joodse bestuur en rechtbank"}]},
+{"t":"mc","stage":"Context","id":"boek-handelingen_4_context","kind":"Meerkeuze","q":"Waarom ergert de boodschap juist de sadduceeën?","options":["Zij spreekt van een opstanding, en daarin geloofden zij niet","Zij wordt in een vreemde taal gebracht","Zij gaat over de belasting van de keizer"],"answer":0,"exp":"De apostelen verkondigen in Jezus de opstanding uit de doden (4:1-2).","passage":{"chapter":4,"from":1,"to":2}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Handelingen 4","scenes":[
+{"title":"Een nacht vast","ref":"Handelingen 4:1-4","icon":"warning","place":"Jeruzalem","visual":"photo","beats":[
+{"k":"text","text":"De priesters, de hoofdman van de tempel en de sadduceeën komen erop af. Petrus en Johannes worden tot de volgende dag opgesloten."},
+{"k":"text","text":"Toch geloven veel hoorders het woord. Het aantal mannen komt op ongeveer vijfduizend."}]},
+{"title":"Voor de Raad","ref":"Handelingen 4:5-14","icon":"people","place":null,"visual":"none","beats":[
+{"k":"text","text":"De leiders vragen: door welke kracht of naam hebben jullie dit gedaan? Petrus, vol van de Geest, noemt de naam van Jezus, die zij kruisigden en die God opwekte."},
+{"k":"verse","passage":{"chapter":4,"from":12,"to":12}},
+{"k":"text","text":"De leiders zien dat deze mannen geen opleiding hebben, maar vrijmoedig spreken, dat is: open en zonder angst. Zij merken dat zij bij Jezus zijn geweest."},
+{"k":"ask","q":"Waarom kunnen de leiders weinig tegen het verhaal inbrengen?","options":["Petrus spreekt te zacht","De genezen man staat er zelf bij","Er zijn geen getuigen"],"answer":1,"reply":"Het bewijs staat voor hun neus."}]},
+{"title":"Verboden te spreken","ref":"Handelingen 4:15-22","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"De Raad overlegt apart. Het wonder valt niet te ontkennen. Zij besluiten Petrus en Johannes te verbieden nog in de naam van Jezus te spreken."},
+{"k":"text","text":"De twee antwoorden: oordeel zelf of het voor God juist is om naar jullie te luisteren in plaats van naar Hem. Wij kunnen niet zwijgen over wat wij gezien en gehoord hebben."}]},
+{"title":"Bidden om moed","ref":"Handelingen 4:23-31","icon":"pray","place":null,"visual":"none","beats":[
+{"k":"text","text":"Terug bij de anderen vertellen zij alles. Samen bidden zij tot God, de Maker van hemel en aarde, met woorden uit Psalm 2."},
+{"k":"text","text":"Zij vragen niet om veiligheid, maar om vrijmoedig te kunnen spreken. De plaats beeft en zij worden vol van de Geest."},
+{"k":"ask","q":"Waar vragen de gelovigen vooral om?","options":["Om met vrijmoedigheid te spreken","Om de ondergang van de Raad","Om te mogen verhuizen"],"answer":0,"reply":"De dreiging is echt, maar hun vraag gaat over trouw blijven."}]},
+{"title":"Een hart en een ziel","ref":"Handelingen 4:32-37","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"De gelovigen zijn sterk verbonden. Niemand noemt iets alleen van zichzelf, en niemand onder hen lijdt gebrek."},
+{"k":"text","text":"Jozef uit Cyprus verkoopt een akker en brengt het geld bij de apostelen. Zij noemen hem Barnabas, zoon van de vertroosting."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-handelingen_4_volgorde","q":"Zet Handelingen 4 in volgorde","items":["Petrus en Johannes worden opgesloten","De Raad ondervraagt hen","Zij krijgen een spreekverbod","De gelovigen bidden samen"],"exp":"Opsluiting (3), verhoor (7), verbod (18), gebed (24-30).","passage":{"chapter":4,"from":1,"to":31}},
+{"t":"read","stage":"Lezen","wise":"Luister naar het gebed: waarmee begint het, en wat wordt pas daarna gevraagd?","passages":[{"chapter":4,"from":23,"to":31}]},
+{"t":"mc","stage":"Begrip","id":"boek-handelingen_4_waar","kind":"Waar of onwaar","q":"Petrus en Johannes beloven de Raad niet meer over Jezus te spreken.","options":["Waar","Onwaar"],"answer":1,"exp":"Zij zeggen dat zij niet kunnen zwijgen over wat zij zagen en hoorden (4:20).","passage":{"chapter":4,"from":19,"to":20}},
+{"t":"mc","stage":"Begrip","id":"boek-handelingen_4_barnabas","kind":"Wie is het?","q":"Ik kom uit Cyprus, verkocht een akker en kreeg een bijnaam. Wie ben ik?","options":["Johannes","Jozef, ook Barnabas genoemd","Kajafas"],"answer":1,"exp":"Onthoud deze naam: Barnabas komt later in het boek terug (4:36-37).","passage":{"chapter":4,"from":36,"to":37}},
+{"t":"mc","stage":"Begrip","id":"boek-handelingen_4_denk","kind":"Denkvraag","q":"Waarom laat de Raad hen uiteindelijk toch gaan?","options":["Zij vinden geen manier om te straffen, omdat het volk God eert","Zij zijn zelf gaan geloven","Petrus betaalt hun een bedrag"],"answer":0,"exp":"De leiders houden rekening met het volk (4:21).","passage":{"chapter":4,"from":21,"to":21}},
+{"t":"match","stage":"Begrip","id":"boek-handelingen_4_koppel","pairs":[["De leiders","verbieden het spreken"],["De genezen man","staat bij de apostelen"],["De gelovigen","delen wat zij hebben"]],"exp":"Zie vers 14, vers 18 en vers 32.","passage":{"chapter":4,"from":14,"to":32}},
+{"t":"info","stage":"Verdieping","title":"Psalm 2 in een nieuwe situatie","body":"De gelovigen bidden een psalm over koningen die opstaan tegen God en zijn gezalfde. Zij zien dat in wat Herodes en Pilatus deden. Ook dan blijft God regeren.","passages":[{"book":"Psalmen","chapter":2,"from":1,"to":2}]},
+{"t":"reflect","stage":"Verdieping","q":"Over welke ervaring zou jij moeilijk kunnen zwijgen, ook als anderen dat liever hadden?"}]}

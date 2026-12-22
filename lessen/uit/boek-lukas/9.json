@@ -1,0 +1,30 @@
+{"title":"Op weg naar Jeruzalem","chapter":9,"book":"Lukas","steps":[
+{"t":"info","stage":"Context","title":"Een keerpunt","body":"Jezus stuurt de twaalf zelf op pad. Daarna wordt duidelijk wie Hij is en welke weg Hij gaat: de weg naar Jeruzalem.","facts":[{"icon":"people","label":"De twaalf","value":"Zij mogen prediken en genezen"},{"icon":"crown","label":"Christus","value":"Grieks voor Messias, de gezalfde"},{"icon":"cross","label":"Kruis","value":"Een Romeins middel voor de doodstraf"}]},
+{"t":"outline","stage":"Context","title":"De reis begint","body":"Aan het slot van dit hoofdstuk start het lange middendeel van Lukas.","current":2,"parts":[{"icon":"star","title":"Geboorte","range":"1-2","desc":"Aankondigingen en de jonge Jezus."},{"icon":"water","title":"In Galilea","range":"3-9","desc":"Doop, wonderen en onderwijs."},{"icon":"road","title":"De reis","range":"9-19","desc":"Onderweg naar Jeruzalem."},{"icon":"cross","title":"Jeruzalem","range":"19-24","desc":"Kruis en opstanding."}]},
+{"t":"mc","stage":"Context","id":"boek-lukas_9_context","kind":"Meerkeuze","q":"Wat betekent de titel Christus?","options":["De gezalfde, de Messias","De man uit Nazareth","De leraar van de wet"],"answer":0,"exp":"Christus is het Griekse woord voor Messias: gezalfde.","passage":{"chapter":9,"from":20,"to":20}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Lukas 9","scenes":[
+{"title":"Uitzenden en eten geven","ref":"Lukas 9:1-17","icon":"food","place":"Bethsaida","visual":"none","beats":[
+{"k":"text","text":"De twaalf gaan zonder geld of voorraad op weg. Herodes hoort over Jezus en weet niet wat hij ervan moet denken."},
+{"k":"text","text":"Bij Bethsaida volgt een menigte. Jezus zegt: geven jullie hun te eten. Ze hebben vijf broden en twee vissen."},
+{"k":"text","text":"Jezus zegent het eten. Ongeveer vijfduizend mannen eten genoeg en er blijven twaalf manden over."}]},
+{"title":"Wie is Hij?","ref":"Lukas 9:18-36","icon":"mountain","place":null,"visual":"none","beats":[
+{"k":"text","text":"Na een gebed vraagt Jezus wie zij zeggen dat Hij is. Petrus antwoordt: de Christus van God."},
+{"k":"text","text":"Jezus zegt dat Hij moet lijden, sterven en opstaan. Wie Hem volgt, neemt elke dag zijn kruis op."},
+{"k":"text","text":"Op een berg verandert zijn gezicht en zijn kleren stralen. Mozes en Elia spreken met Hem over zijn heengaan in Jeruzalem."},
+{"k":"verse","passage":{"chapter":9,"from":35,"to":35}},
+{"k":"ask","q":"Waarover spreken Mozes en Elia met Jezus?","options":["Over wat Hij in Jeruzalem zal volbrengen","Over het bouwen van drie tenten","Over de broden van Bethsaida"],"answer":0,"reply":"Ook op de berg gaat het over de weg van lijden die komt."}]},
+{"title":"Wie is de grootste?","ref":"Lukas 9:37-50","icon":"family","place":null,"visual":"none","beats":[
+{"k":"text","text":"Beneden geneest Jezus een jongen die de leerlingen niet konden helpen. Weer spreekt Hij over wat Hem wacht, maar ze begrijpen het niet."},
+{"k":"text","text":"Ze denken na over wie de grootste is. Jezus zet een kind naast zich: wie de minste is, is groot."}]},
+{"title":"Vastbesloten","ref":"Lukas 9:51-62","icon":"road","place":"Jeruzalem","visual":"photo","beats":[
+{"k":"text","text":"Jezus gaat vastberaden op weg naar Jeruzalem. Een dorp van Samaritanen ontvangt Hem niet. Jakobus en Johannes denken aan vuur uit de hemel, maar Jezus wijst hen terecht."},
+{"k":"text","text":"Onderweg willen mensen Hem volgen. Jezus zegt eerlijk dat het veel vraagt: Hij heeft geen vaste plek, en wie ploegt, kijkt niet achterom."},
+{"k":"ask","q":"Hoe reageert Jezus op het idee van vuur uit de hemel?","options":["Hij wijst de twee leerlingen terecht","Hij laat hen hun gang gaan","Hij keert terug naar Galilea"],"answer":0,"reply":"Afwijzing beantwoordt Hij niet met straf."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-lukas_9_volgorde","q":"Zet de gebeurtenissen op volgorde","items":["De twaalf worden uitgezonden","Een menigte krijgt brood","Jezus verandert op de berg","Jezus gaat op weg naar Jeruzalem"],"exp":"Uitzending (2), brood (16), berg (29) en de reis (51).","passage":{"chapter":9,"from":1,"to":62}},
+{"t":"read","stage":"Lezen","wise":"Lees het antwoord van Petrus en wat Jezus er meteen na zegt. Wat voor Christus blijkt Hij te zijn?","passages":[{"chapter":9,"from":18,"to":26}]},
+{"t":"mc","stage":"Begrip","id":"boek-lukas_9_brood","kind":"Waar of onwaar","q":"Na de maaltijd is er eten over.","options":["Waar","Onwaar"],"answer":0,"exp":"Er worden twaalf manden met brokken opgehaald (9:17).","passage":{"chapter":9,"from":16,"to":17}},
+{"t":"mc","stage":"Begrip","id":"boek-lukas_9_kruis","kind":"Denkvraag","q":"Wat bedoelt Jezus met elke dag je kruis opnemen?","options":["Iedere dag jezelf opzij zetten om Hem te volgen","Altijd een houten kruisje bij je dragen","Elke dag op zoek gaan naar pijn"],"answer":0,"exp":"Hij noemt het samen met jezelf verloochenen en Hem volgen (9:23).","passage":{"chapter":9,"from":23,"to":24}},
+{"t":"mc","stage":"Begrip","id":"boek-lukas_9_groot","kind":"Meerkeuze","q":"Wie is volgens Jezus groot onder de leerlingen?","options":["Wie de meeste wonderen doet","Wie de minste van allen is","Wie het langst meeloopt"],"answer":1,"exp":"Hij keert de gewone rangorde om (9:48).","passage":{"chapter":9,"from":47,"to":48}},
+{"t":"match","stage":"Begrip","id":"boek-lukas_9_koppel","pairs":[["Herodes","vraagt zich af wie Jezus is"],["Petrus","wil drie tenten maken"],["Johannes","wilde een vreemde uitdrijver stoppen"]],"exp":"Drie reacties uit het hoofdstuk (vers 9, 33 en 49).","passage":{"chapter":9,"from":7,"to":50}},
+{"t":"info","stage":"Verdieping","title":"Een nieuwe uittocht","body":"Voor het heengaan van Jezus staat in het Grieks het woord exodus, uittocht. Veel uitleggers zien een verband met Mozes, die het volk uit Egypte leidde. Mozes staat hier zelf naast Jezus."},
+{"t":"reflect","stage":"Verdieping","q":"Jezus is eerlijk over wat volgen kost. Wat zou jij willen vragen voordat je ergens helemaal voor kiest?"}]}

@@ -1,0 +1,44 @@
+{"title":"Gezag over ziekte en storm","chapter":8,"book":"Mattheüs","steps":[
+ {"t":"info","stage":"Context","title":"Van woorden naar daden","body":"De mensen waren verbaasd over het gezag waarmee Jezus sprak. Nu laat Mattheüs dat gezag zien in wat Hij doet.","facts":[
+  {"icon":"heal","label":"Melaatsheid","value":"Een huidziekte die iemand onrein maakte en afzonderde"},
+  {"icon":"people","label":"Hoofdman","value":"Een Romeinse officier over ongeveer honderd soldaten"},
+  {"icon":"question","label":"Zoon des mensen","value":"Zo noemt Jezus zichzelf vaak"}]},
+ {"t":"outline","stage":"Context","title":"Waar ben je in het boek?","body":"Na de Bergrede begint een nieuw deel in Galilea.","current":2,"parts":[
+  {"icon":"star","title":"Geboorte en begin","range":"1-4","desc":"Afkomst, geboorte, doop en verzoeking."},
+  {"icon":"mountain","title":"De Bergrede","range":"5-7","desc":"Jezus leert hoe het leven in Gods Koninkrijk eruitziet."},
+  {"icon":"heal","title":"Optreden in Galilea","range":"8-16","desc":"Wonderen, gelijkenissen en de vraag wie Jezus is."},
+  {"icon":"road","title":"Naar Jeruzalem","range":"17-25","desc":"Onderweg en in de stad spreekt Jezus over wat komt."},
+  {"icon":"cross","title":"Lijden en opstanding","range":"26-28","desc":"Jezus sterft, staat op en stuurt zijn leerlingen uit."}]},
+ {"t":"mc","stage":"Context","id":"boek-mattheus_8_context","kind":"Meerkeuze","q":"Wat betekende melaatsheid voor iemand in die tijd?","options":["Hij kreeg een ereplaats in de stad","Hij gold als onrein en moest op afstand blijven","Hij mocht belasting innen"],"answer":1,"exp":"Een melaatse leefde apart. Aanraken deed men niet.","passage":{"chapter":8,"from":2,"to":2}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Mattheüs 8","scenes":[
+  {"title":"Een aanraking","ref":"Mattheüs 8:1-4","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Jezus komt van de berg. Een melaatse knielt voor Hem: als U wilt, kunt U mij rein maken."},
+   {"k":"verse","passage":{"chapter":8,"from":3,"to":3}},
+   {"k":"text","text":"Daarna stuurt Jezus hem naar de priester, zoals de wet van Mozes vraagt."},
+   {"k":"ask","q":"Wat is opvallend aan wat Jezus doet?","options":["Hij raakt de melaatse aan","Hij blijft op grote afstand","Hij stuurt hem eerst weg"],"answer":0,"reply":"Aanraken deed men niet. Jezus doet het wel, en de man wordt rein."}]},
+  {"title":"Een woord is genoeg","ref":"Mattheüs 8:5-13","icon":"road","place":"Kapernaum","visual":"map","beats":[
+   {"k":"text","text":"In Kapernaüm vraagt een Romeinse hoofdman hulp voor zijn knecht, die verlamd is en veel pijn heeft."},
+   {"k":"verse","passage":{"chapter":8,"from":8,"to":8}},
+   {"k":"text","text":"Jezus is verwonderd: zo'n groot geloof heeft Hij in Israël niet gevonden. Mensen uit oost en west zullen meedoen in Gods Koninkrijk."},
+   {"k":"text","text":"De knecht wordt op dat moment beter."}]},
+  {"title":"Velen beter","ref":"Mattheüs 8:14-17","icon":"bed","place":"Kapernaum","visual":"none","beats":[
+   {"k":"text","text":"Bij Petrus thuis ligt zijn schoonmoeder met koorts. Jezus raakt haar hand aan en zij staat op om voor hen te zorgen."},
+   {"k":"text","text":"'s Avonds brengen mensen veel zieken en bezetenen. Jezus geneest hen."},
+   {"k":"verse","passage":{"chapter":8,"from":17,"to":17}}]},
+  {"title":"Storm op het meer","ref":"Mattheüs 8:18-27","icon":"water","place":"Meer van Galilea","visual":"map","beats":[
+   {"k":"text","text":"Twee mensen willen volgen. Jezus zegt eerlijk dat Hij geen vaste slaapplaats heeft, en dat volgen voorrang vraagt."},
+   {"k":"text","text":"Op het meer steekt een zware storm op. Jezus slaapt. De leerlingen maken Hem wakker en roepen om redding."},
+   {"k":"verse","passage":{"chapter":8,"from":26,"to":26}},
+   {"k":"ask","q":"Wat vragen de leerlingen zich na de storm af?","options":["Waar de boot gebleven is","Wie dit is, dat zelfs wind en zee Hem gehoorzamen","Waarom het zo stil was in de haven"],"answer":1,"reply":"Die vraag wie Jezus is, loopt door het hele deel."}]},
+  {"title":"Aan de overkant","ref":"Mattheüs 8:28-34","icon":"warning","place":"Gadara","visual":"none","beats":[
+   {"k":"text","text":"Aan de overkant komen twee bezeten mannen uit de grafplaatsen. Niemand durfde daar langs."},
+   {"k":"text","text":"Jezus stuurt de boze geesten weg. Ze gaan in een kudde varkens, die de helling af het water in stort."},
+   {"k":"text","text":"De hele stad komt, en vraagt Jezus om hun gebied te verlaten."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-mattheus_8_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Een melaatse wordt rein","Een hoofdman vraagt om hulp","Jezus stilt de storm","Twee bezeten mannen worden bevrijd"],"exp":"Melaatse (2-3), hoofdman (5-13), storm (23-27) en de overkant (28-32).","passage":{"chapter":8,"from":1,"to":34}},
+ {"t":"read","stage":"Lezen","wise":"Lees over de hoofdman. Let op wat hij over een enkel woord van Jezus gelooft.","passages":[{"chapter":8,"from":5,"to":13}]},
+ {"t":"mc","stage":"Begrip","id":"boek-mattheus_8_geloof","kind":"Wie is het?","q":"Van wie zegt Jezus dat Hij zo'n groot geloof in Israël niet gevonden heeft?","options":["De schriftgeleerde","Petrus","De Romeinse hoofdman"],"answer":2,"exp":"Een buitenstaander vertrouwt erop dat een woord genoeg is (8:10).","passage":{"chapter":8,"from":10,"to":10}},
+ {"t":"mc","stage":"Begrip","id":"boek-mattheus_8_draad","kind":"Denkvraag","q":"Wat willen de verhalen in dit hoofdstuk samen laten zien?","options":["Dat Jezus gezag heeft over ziekte, storm en boze geesten","Dat reizen over het meer altijd gevaarlijk is","Dat alleen Israëlieten hulp krijgen"],"answer":0,"exp":"Telkens gebeurt wat Jezus zegt, zelfs bij wind en zee (8:3, 13, 26).","passage":{"chapter":8,"from":26,"to":27}},
+ {"t":"mc","stage":"Begrip","id":"boek-mattheus_8_priester","kind":"Meerkeuze","q":"Waarom stuurt Jezus de genezen man naar de priester?","options":["Om te doen wat de wet van Mozes vraagt","Om hem daar te laten werken","Om geld voor de genezing te halen"],"answer":0,"exp":"De man moet zich laten zien en de voorgeschreven gave brengen (8:4).","passage":{"chapter":8,"from":4,"to":4}},
+ {"t":"match","stage":"Begrip","id":"boek-mattheus_8_koppel","pairs":[["De melaatse","wordt aangeraakt"],["De knecht","wordt op afstand genezen"],["Petrus' schoonmoeder","had koorts"]],"exp":"Drie genezingen, elk anders (3, 13, 14).","passage":{"chapter":8,"from":3,"to":15}},
+ {"t":"info","stage":"Verdieping","title":"Onze ziekten gedragen","body":"Mattheüs haalt Jesaja 53 aan, een lied over een dienaar van God die lijdt voor anderen. Hij verbindt de genezingen van Jezus daarmee.","passages":[{"book":"Jesaja","chapter":53,"from":4,"to":4}]},
+ {"t":"reflect","stage":"Verdieping","q":"Met welke storm of zorg zou jij naar Jezus willen gaan, of juist niet?"}]}

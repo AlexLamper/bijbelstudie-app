@@ -1,0 +1,331 @@
+{
+ "title": "Geboren in Bethlehem",
+ "chapter": 2,
+ "book": "Lukas",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een keizer en een kind",
+   "body": "De Romeinse keizer wil dat iedereen wordt ingeschreven. Daarom reist Jozef met Maria naar de stad van zijn voorvader David.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Augustus",
+     "value": "De keizer van het Romeinse rijk"
+    },
+    {
+     "icon": "road",
+     "label": "De reis",
+     "value": "Van Nazareth naar Bethlehem"
+    },
+    {
+     "icon": "house",
+     "label": "Kribbe",
+     "value": "Een voerbak voor dieren"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-lukas_2_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom gaat Jozef naar Bethlehem?",
+   "options": [
+    "Hij moet zich laten inschrijven in de stad van David",
+    "Hij vlucht met zijn gezin voor de wrede koning Herodes",
+    "Hij gaat daar een nieuw huis voor zijn gezin bouwen"
+   ],
+   "answer": 0,
+   "exp": "Jozef komt uit het geslacht van David (2:4).",
+   "passage": {
+    "chapter": 2,
+    "from": 1,
+    "to": 5
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Lukas 2",
+   "scenes": [
+    {
+     "title": "Geen plaats",
+     "ref": "Lukas 2:1-7",
+     "icon": "bed",
+     "place": "Bethlehem",
+     "visual": "map",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jozef en Maria komen aan in Bethlehem. Daar wordt Maria's eerste zoon geboren."
+      },
+      {
+       "k": "text",
+       "text": "Ze wikkelt Hem in doeken en legt Hem in een kribbe, want in de herberg is geen plaats."
+      }
+     ]
+    },
+    {
+     "title": "Nieuws in de nacht",
+     "ref": "Lukas 2:8-20",
+     "icon": "star",
+     "place": "Bethlehem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Herders passen in de nacht op hun schapen. Een engel staat bij hen en zij worden heel bang."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 10,
+        "to": 11
+       }
+      },
+      {
+       "k": "text",
+       "text": "Dan loven veel engelen God en spreken over vrede op aarde. De herders gaan haastig kijken en vinden het kind, zoals gezegd."
+      },
+      {
+       "k": "text",
+       "text": "Ze vertellen het door. Maria bewaart alles en denkt erover na."
+      },
+      {
+       "k": "ask",
+       "q": "Wie horen als eersten het geboortebericht?",
+       "options": [
+        "Priesters in de tempel",
+        "Herders in het veld",
+        "De keizer in Rome"
+       ],
+       "answer": 1,
+       "reply": "Gewone mensen die in de nacht werken, krijgen het nieuws."
+      }
+     ]
+    },
+    {
+     "title": "Simeon en Anna",
+     "ref": "Lukas 2:21-40",
+     "icon": "hand",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Na acht dagen krijgt het kind de naam Jezus. Later brengen zijn ouders Hem naar de tempel, zoals de wet van Mozes vraagt."
+      },
+      {
+       "k": "text",
+       "text": "Simeon mocht niet sterven voordat hij de Christus had gezien. Hij neemt het kind in zijn armen en prijst God."
+      },
+      {
+       "k": "text",
+       "text": "Hij noemt Hem een licht voor de volken. Tegen Maria zegt hij dat ook pijn haar zal treffen. De oude profetes Anna dankt God."
+      }
+     ]
+    },
+    {
+     "title": "Twaalf jaar en in de tempel",
+     "ref": "Lukas 2:41-52",
+     "icon": "scroll",
+     "place": "Jeruzalem",
+     "visual": "photo",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Als Jezus twaalf is, blijft Hij na het paasfeest in Jeruzalem. Zijn ouders zoeken ongerust en vinden Hem na drie dagen bij de leraren."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 49,
+        "to": 49
+       }
+      },
+      {
+       "k": "text",
+       "text": "Zij begrijpen het niet. Toch gaat Jezus mee naar Nazareth en gehoorzaamt Hij hen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet Jezus in de tempel?",
+       "options": [
+        "Hij verkoopt offerdieren",
+        "Hij luistert en stelt vragen aan de leraren",
+        "Hij zit alleen te slapen"
+       ],
+       "answer": 1,
+       "reply": "Wie Hem hoort, staat verbaasd over zijn inzicht."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "De reis van het gezin",
+   "focus": [
+    "Nazareth",
+    "Bethlehem"
+   ],
+   "notes": {
+    "Nazareth": "Hier wonen Jozef en Maria, en later groeit Jezus er op (2:4, 39).",
+    "Bethlehem": "De stad van David, waar Jezus geboren wordt (2:4-7)."
+   },
+   "tasks": [
+    {
+     "q": "Waar werd Jezus geboren?",
+     "place": "Bethlehem",
+     "exp": "In de stad van David (2:4-7)."
+    },
+    {
+     "q": "Waarheen keerde het gezin terug?",
+     "place": "Nazareth",
+     "exp": "Naar hun eigen stad in Galilea (2:39)."
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-lukas_2_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Jezus wordt geboren",
+    "De herders gaan kijken",
+    "Simeon neemt Hem in zijn armen",
+    "Jezus praat met de leraren"
+   ],
+   "exp": "Geboorte (7), herders (16), Simeon (28) en de twaalfjarige (46).",
+   "passage": {
+    "chapter": 2,
+    "from": 1,
+    "to": 52
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op wie er haast heeft, wie er wacht en wie er nadenkt.",
+   "passages": [
+    {
+     "chapter": 2,
+     "from": 8,
+     "to": 20
+    },
+    {
+     "chapter": 2,
+     "from": 25,
+     "to": 32
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-lukas_2_simeon",
+   "kind": "Wie is het?",
+   "q": "Wie wachtte erop de Christus te zien en prijst God met het kind in zijn armen?",
+   "options": [
+    "Zacharias",
+    "Simeon",
+    "Augustus"
+   ],
+   "answer": 1,
+   "exp": "Simeon had deze belofte gekregen (2:26-28).",
+   "passage": {
+    "chapter": 2,
+    "from": 25,
+    "to": 28
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-lukas_2_licht",
+   "kind": "Waar of onwaar",
+   "q": "Volgens Simeon is Jezus alleen van betekenis voor Israël.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij noemt Hem een licht voor de volken en de eer van Israël (2:32).",
+   "passage": {
+    "chapter": 2,
+    "from": 31,
+    "to": 32
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-lukas_2_vader",
+   "kind": "Denkvraag",
+   "q": "Wat bedoelt de jonge Jezus met de dingen van zijn Vader?",
+   "options": [
+    "Dat Hij timmerman wil worden, net als Jozef",
+    "Dat Hij zijn ouders niet meer wil zien",
+    "Dat Hij bij God en zijn zaak hoort"
+   ],
+   "answer": 2,
+   "exp": "Hij was in het huis van God, en noemt God zijn Vader (2:49).",
+   "passage": {
+    "chapter": 2,
+    "from": 49,
+    "to": 49
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-lukas_2_koppel",
+   "pairs": [
+    [
+     "Herders",
+     "gaan haastig naar Bethlehem"
+    ],
+    [
+     "Maria",
+     "bewaart alles in haar hart"
+    ],
+    [
+     "Anna",
+     "dankt God in de tempel"
+    ]
+   ],
+   "exp": "Ieder reageert anders (vers 16, 19 en 38).",
+   "passage": {
+    "chapter": 2,
+    "from": 16,
+    "to": 38
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een eenvoudig offer",
+   "body": "Bij de tempel brengen de ouders twee vogels. In de wet van Mozes was dat het offer voor wie geen lam kon betalen. Jezus komt dus uit een gewoon, niet rijk gezin.",
+   "passages": [
+    {
+     "book": "Leviticus",
+     "chapter": 12,
+     "from": 8,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Maria dacht lang na over wat zij hoorde. Welk woord of moment zou jij de tijd willen geven?"
+  }
+ ]
+}

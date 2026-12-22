@@ -1,0 +1,303 @@
+{
+ "title": "Water wordt bloed",
+ "chapter": 7,
+ "book": "Exodus",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "De strijd begint",
+   "body": "Mozes en Aäron gaan weer naar de farao. Nu volgen de tekenen die God had aangekondigd. Deze rampen worden vaak de tien plagen genoemd; hier begint de eerste.",
+   "facts": [
+    {
+     "icon": "warning",
+     "label": "Plaag",
+     "value": "Een zware ramp die God over Egypte brengt"
+    },
+    {
+     "icon": "water",
+     "label": "De Nijl",
+     "value": "Het land leefde van het water van deze rivier"
+    },
+    {
+     "icon": "people",
+     "label": "Profeet",
+     "value": "Iemand die namens een ander spreekt, hier namens Mozes"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-exodus_7_context",
+   "kind": "Meerkeuze",
+   "q": "Wie spreekt er namens Mozes tot de farao?",
+   "options": [
+    "Jethro, zijn schoonvader",
+    "Aäron, zijn broer",
+    "Een van de voormannen"
+   ],
+   "answer": 1,
+   "exp": "God gaf Mozes zijn broer als woordvoerder.",
+   "passage": {
+    "chapter": 7,
+    "from": 1,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Exodus 7",
+   "scenes": [
+    {
+     "title": "De opdracht",
+     "ref": "Exodus 7:1-7",
+     "icon": "book",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt dat Mozes voor de farao als een god zal zijn, en Aäron als zijn profeet. Mozes krijgt de woorden, Aäron spreekt ze uit."
+      },
+      {
+       "k": "text",
+       "text": "God zegt ook vooraf dat de farao niet zal luisteren. Toch zal Egypte ontdekken wie de HEER is."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 7,
+        "from": 5,
+        "to": 5
+       }
+      },
+      {
+       "k": "text",
+       "text": "Mozes en Aäron doen precies wat hun gezegd is."
+      }
+     ]
+    },
+    {
+     "title": "Staf tegen staf",
+     "ref": "Exodus 7:8-13",
+     "icon": "hand",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De farao wil een wonder zien. Aäron gooit zijn staf neer en die wordt een slang."
+      },
+      {
+       "k": "text",
+       "text": "De farao roept zijn tovenaars. Ook hun staven worden slangen. Maar de staf van Aäron slokt die van hen op."
+      },
+      {
+       "k": "ask",
+       "q": "Wat laat het einde van deze krachtmeting zien?",
+       "options": [
+        "De macht achter Aäron is sterker",
+        "De tovenaars zijn net zo sterk",
+        "De farao kan zelf ook wonderen doen"
+       ],
+       "answer": 0,
+       "reply": "De tovenaars kunnen iets nadoen, maar hun staven verdwijnen in die van Aäron."
+      },
+      {
+       "k": "text",
+       "text": "Toch blijft het hart van de farao hard."
+      }
+     ]
+    },
+    {
+     "title": "Ontmoeting aan de rivier",
+     "ref": "Exodus 7:14-19",
+     "icon": "water",
+     "place": "Nijl",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God stuurt Mozes in de ochtend naar de oever van de Nijl, waar de farao komt. Weer klinkt de vraag: laat mijn volk gaan."
+      },
+      {
+       "k": "text",
+       "text": "Omdat de koning niet geluisterd heeft, zal het water in bloed veranderen. Daaraan zal hij weten wie de HEER is."
+      }
+     ]
+    },
+    {
+     "title": "De eerste plaag",
+     "ref": "Exodus 7:20-25",
+     "icon": "fish",
+     "place": "Nijl",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Voor de ogen van de farao slaat de staf op het water. De rivier verandert in bloed. De vissen sterven en het water stinkt."
+      },
+      {
+       "k": "text",
+       "text": "De tovenaars doen iets dergelijks. De farao haalt zijn schouders op en gaat naar huis."
+      },
+      {
+       "k": "text",
+       "text": "De gewone Egyptenaren zitten zonder drinkwater en graven langs de rivier om water te vinden. Zo gaan zeven dagen voorbij."
+      },
+      {
+       "k": "ask",
+       "q": "Wie merken de gevolgen van de plaag?",
+       "options": [
+        "Alleen de tovenaars",
+        "De Egyptenaren, die niet kunnen drinken",
+        "Niemand, het is snel over"
+       ],
+       "answer": 1,
+       "reply": "De farao trekt zich er niets van aan, maar zijn volk moet graven naar water."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "Aan de grote rivier",
+   "focus": [
+    "Egypte",
+    "Nijl"
+   ],
+   "notes": {
+    "Egypte": "Het land van de farao, waar de tekenen gebeuren (7:4-5).",
+    "Nijl": "Bij deze rivier spreekt Mozes de farao aan, en het water wordt bloed (7:15-21)."
+   },
+   "tasks": [
+    {
+     "q": "Waar wacht Mozes de farao in de ochtend op?",
+     "place": "Nijl",
+     "exp": "Mozes moet aan de oever van de rivier staan (7:15)."
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op de zinnen over wat de farao weet, hoort of doet met zijn hart.",
+   "passages": [
+    {
+     "chapter": 7,
+     "from": 14,
+     "to": 18
+    },
+    {
+     "chapter": 7,
+     "from": 20,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_7_doel",
+   "kind": "Meerkeuze",
+   "q": "Wat is volgens God het doel van de tekenen?",
+   "options": [
+    "Dat de Egyptenaren weten dat Hij de HEER is",
+    "Dat Mozes koning van Egypte wordt",
+    "Dat de tovenaars meer macht krijgen"
+   ],
+   "answer": 0,
+   "exp": "Dat antwoordt op de vraag van de farao wie de HEER is (vers 5 en 17).",
+   "passage": {
+    "chapter": 7,
+    "from": 5,
+    "to": 5
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_7_tf",
+   "kind": "Waar of onwaar",
+   "q": "De farao verandert van gedachten als het water bloed wordt.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij gaat naar huis en trekt zich er niets van aan (vers 22-23).",
+   "passage": {
+    "chapter": 7,
+    "from": 22,
+    "to": 23
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_7_staf",
+   "kind": "Meerkeuze",
+   "q": "Wat gebeurt er met de staven van de tovenaars?",
+   "options": [
+    "Ze blijven slangen en kruipen weg",
+    "De staf van Aäron verslindt ze",
+    "Mozes breekt ze in stukken"
+   ],
+   "answer": 1,
+   "exp": "Aärons staf slokt hun staven op (vers 12).",
+   "passage": {
+    "chapter": 7,
+    "from": 11,
+    "to": 12
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-exodus_7_koppel",
+   "pairs": [
+    [
+     "Aäron",
+     "werpt zijn staf neer"
+    ],
+    [
+     "De tovenaars",
+     "doen de tekenen na"
+    ],
+    [
+     "De Egyptenaren",
+     "graven naar drinkwater"
+    ]
+   ],
+   "exp": "Aäron (10), de tovenaars (11) en de Egyptenaren (24).",
+   "passage": {
+    "chapter": 7,
+    "from": 10,
+    "to": 24
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Meer dan een ramp",
+   "body": "De Egyptenaren vereerden veel goden, en de Nijl was voor hen bron van leven. Veel uitleggers zien de plagen daarom ook als een teken dat de HEER machtiger is dan die goden. Later in Exodus zegt God zelf dat Hij Egyptes goden zal oordelen.",
+   "passages": [
+    {
+     "book": "Exodus",
+     "chapter": 12,
+     "from": 12,
+     "to": 12
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "De farao liep weg en dacht er niet meer over na. Wanneer schuif jij iets weg waar je eigenlijk over na zou moeten denken?"
+  }
+ ]
+}

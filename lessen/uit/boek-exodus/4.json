@@ -1,0 +1,317 @@
+{
+ "title": "Mozes heeft bezwaren",
+ "chapter": 4,
+ "book": "Exodus",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het gesprek gaat door",
+   "body": "Mozes staat nog bij de brandende struik. God heeft hem zijn opdracht gegeven, maar Mozes is niet overtuigd. In dit hoofdstuk komen zijn bezwaren en gaat hij toch op weg.",
+   "facts": [
+    {
+     "icon": "hand",
+     "label": "Teken",
+     "value": "Een wonder dat laat zien dat God iemand stuurt"
+    },
+    {
+     "icon": "people",
+     "label": "Aäron",
+     "value": "De broer van Mozes, uit de stam Levi"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-exodus_4_context",
+   "kind": "Meerkeuze",
+   "q": "Waar zijn we in het verhaal?",
+   "options": [
+    "Mozes staat al voor de farao",
+    "Mozes praat nog met God over zijn opdracht",
+    "Het volk is al uit Egypte vertrokken"
+   ],
+   "answer": 1,
+   "exp": "Hoofdstuk 4 is het vervolg van het gesprek bij de struik.",
+   "passage": {
+    "chapter": 4,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Exodus 4",
+   "scenes": [
+    {
+     "title": "Drie tekenen",
+     "ref": "Exodus 4:1-9",
+     "icon": "hand",
+     "place": "Berg Horeb",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes is bang dat het volk hem niet gelooft. God vraagt wat hij in zijn hand heeft: een herdersstaf."
+      },
+      {
+       "k": "text",
+       "text": "Mozes gooit de staf op de grond en die wordt een slang. Als hij de slang bij de staart pakt, is het weer een staf."
+      },
+      {
+       "k": "text",
+       "text": "Dan wordt zijn hand ziek en wit, en weer gezond. Het derde teken: water uit de rivier wordt bloed op de droge grond."
+      },
+      {
+       "k": "ask",
+       "q": "Waarvoor dienen deze tekenen?",
+       "options": [
+        "Om de schapen te beschermen",
+        "Om te laten geloven dat God aan Mozes verscheen",
+        "Om Mozes rijk te maken"
+       ],
+       "answer": 1,
+       "reply": "Het volk moet kunnen zien dat Mozes dit niet zelf bedacht heeft."
+      }
+     ]
+    },
+    {
+     "title": "Ik kan niet goed praten",
+     "ref": "Exodus 4:10-17",
+     "icon": "people",
+     "place": "Berg Horeb",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes zegt dat hij moeilijk spreekt. God antwoordt dat Hij de mond van de mens gemaakt heeft. Hij zal Mozes helpen."
+      },
+      {
+       "k": "text",
+       "text": "Toch vraagt Mozes of God iemand anders wil sturen. Nu wordt God boos."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 4,
+        "from": 14,
+        "to": 15
+       }
+      },
+      {
+       "k": "text",
+       "text": "Aäron gaat voor hem spreken. God laat Mozes niet los, en Hij geeft hem hulp."
+      }
+     ]
+    },
+    {
+     "title": "Terug naar Egypte",
+     "ref": "Exodus 4:18-23",
+     "icon": "road",
+     "place": "Midian",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes neemt afscheid van Jethro. Hij gaat met zijn vrouw en zonen op weg, met de staf in zijn hand."
+      },
+      {
+       "k": "text",
+       "text": "God vertelt dat de farao niet zal luisteren: God zal zijn hart hard maken. Mozes moet zeggen dat Israël voor God als een oudste zoon is."
+      }
+     ]
+    },
+    {
+     "title": "Een vreemde nacht onderweg",
+     "ref": "Exodus 4:24-26",
+     "icon": "warning",
+     "place": "Midian",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "In een herberg komt er plotseling groot gevaar: de HEER wil hem doden. Zippora besnijdt haar zoon met een stenen mes. Daarna laat God hem gaan."
+      },
+      {
+       "k": "text",
+       "text": "Besnijden was het teken van Gods verbond met Abraham. Dit stuk is kort en moeilijk. Uitleggers verschillen over de details."
+      }
+     ]
+    },
+    {
+     "title": "Het volk gelooft",
+     "ref": "Exodus 4:27-31",
+     "icon": "pray",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Aäron komt Mozes tegemoet in de woestijn. Samen roepen ze de leiders van Israël bijeen."
+      },
+      {
+       "k": "text",
+       "text": "Aäron vertelt wat God gezegd heeft en de tekenen worden gedaan."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 4,
+        "from": 31,
+        "to": 31
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Hoe reageert het volk?",
+       "options": [
+        "Het stuurt de broers weg",
+        "Het vraagt om nog meer tekenen",
+        "Het gelooft en buigt voor God"
+       ],
+       "answer": 2,
+       "reply": "Waar Mozes bang voor was, gebeurt niet. Het volk hoort dat God hun ellende ziet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-exodus_4_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "De staf wordt een slang",
+    "Mozes zegt dat hij moeilijk spreekt",
+    "Mozes neemt afscheid van Jethro",
+    "Het volk gelooft"
+   ],
+   "exp": "Eerst het teken (3), dan het bezwaar (10), het afscheid (18) en het geloof van het volk (31).",
+   "passage": {
+    "chapter": 4,
+    "from": 3,
+    "to": 31
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Luister naar de bezwaren van Mozes. Welk antwoord geeft God steeds?",
+   "passages": [
+    {
+     "chapter": 4,
+     "from": 1,
+     "to": 5
+    },
+    {
+     "chapter": 4,
+     "from": 10,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_4_aaron",
+   "kind": "Meerkeuze",
+   "q": "Wat wordt de taak van Aäron?",
+   "options": [
+    "Namens Mozes tot het volk spreken",
+    "De kudde van Jethro hoeden",
+    "Het leger van Israël leiden"
+   ],
+   "answer": 0,
+   "exp": "Aäron wordt als het ware de mond van Mozes (vers 16).",
+   "passage": {
+    "chapter": 4,
+    "from": 14,
+    "to": 16
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_4_tf",
+   "kind": "Waar of onwaar",
+   "q": "Mozes is na de drie tekenen meteen klaar om te gaan.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij heeft nog bezwaren: hij spreekt moeilijk en vraagt of een ander mag gaan (vers 10-13).",
+   "passage": {
+    "chapter": 4,
+    "from": 10,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_4_zoon",
+   "kind": "Meerkeuze",
+   "q": "Hoe noemt God het volk Israël?",
+   "options": [
+    "Zijn leger",
+    "Zijn eerstgeboren zoon",
+    "Zijn kudde in de woestijn"
+   ],
+   "answer": 1,
+   "exp": "Daarmee zegt God hoe dicht dit volk bij Hem staat (vers 22).",
+   "passage": {
+    "chapter": 4,
+    "from": 22,
+    "to": 23
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-exodus_4_koppel",
+   "pairs": [
+    [
+     "De staf",
+     "verandert in een slang"
+    ],
+    [
+     "Zippora",
+     "gebruikt een stenen mes"
+    ],
+    [
+     "Aäron",
+     "ontmoet Mozes in de woestijn"
+    ]
+   ],
+   "exp": "De staf (3), Zippora (25) en Aäron (27).",
+   "passage": {
+    "chapter": 4,
+    "from": 3,
+    "to": 27
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een hard hart",
+   "body": "God zegt dat Hij het hart van de farao hard zal maken. In de volgende hoofdstukken staat ook dat de farao zelf zijn hart hard maakt. Een hard hart betekent: niet willen luisteren. Christenen denken verschillend over hoe die twee samengaan.",
+   "passages": [
+    {
+     "book": "Romeinen",
+     "chapter": 9,
+     "from": 17,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "God geeft Mozes hulp in de persoon van zijn broer. Wie helpt jou bij iets wat je alleen niet durft?"
+  }
+ ]
+}

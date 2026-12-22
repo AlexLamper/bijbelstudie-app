@@ -1,0 +1,25 @@
+{"title":"Bezaleël maakt de gouden stukken","chapter":37,"book":"Exodus","steps":[
+{"t":"info","stage":"Context","title":"Het werk binnen in de tent","body":"De tent zelf staat in onderdelen klaar. Nu komen de voorwerpen die erin horen. Bezaleël, de vakman die God met zijn Geest vervulde, maakt de ark.","facts":[{"icon":"crown","label":"Ark","value":"De vergulde kist met het verzoendeksel"},{"icon":"food","label":"Tafel","value":"Voor het brood voor God"},{"icon":"star","label":"Lamp en geur","value":"De kandelaar en het reukaltaar"}]},
+{"t":"mc","stage":"Context","id":"boek-exodus_37_context","kind":"Wie is het?","q":"Wie maakt de ark?","options":["Aaron","Jozua","Bezaleël"],"answer":2,"exp":"Bezaleël is de vakman die God heeft aangewezen.","passage":{"chapter":37,"from":1,"to":1}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Exodus 37","scenes":[
+{"title":"De kist en het deksel","ref":"Exodus 37:1-9","icon":"crown","place":null,"visual":"none","beats":[
+{"k":"text","text":"Bezaleël maakt de ark van acaciahout en bedekt haar van binnen en van buiten met goud. Ook de binnenkant, die je niet ziet."},
+{"k":"text","text":"Hij giet ringen en maakt draagstokken. Daarna het verzoendeksel van zuiver goud."},
+{"k":"text","text":"Twee cherubs komen uit het deksel zelf. Hun vleugels bedekken het en hun gezichten zijn naar elkaar gericht."},
+{"k":"ask","q":"Hoe zitten de cherubs aan het deksel?","options":["Ze zijn er los bovenop gelegd","Ze komen uit hetzelfde stuk voort","Ze hangen aan de voorhang"],"answer":1,"reply":"Deksel en cherubs vormen een geheel."}]},
+{"title":"Tafel met schalen","ref":"Exodus 37:10-16","icon":"food","place":null,"visual":"none","beats":[
+{"k":"text","text":"De tafel krijgt een laag goud, een gouden rand en ringen om haar te dragen."},
+{"k":"text","text":"Ook de schalen en kannen die erop horen, zijn van zuiver goud."}]},
+{"title":"Licht en geur","ref":"Exodus 37:17-29","icon":"star","place":null,"visual":"none","beats":[
+{"k":"text","text":"De kandelaar wordt uit een stuk goud gewerkt, met zes armen, bloemen als amandelbloesem en zeven lampen."},
+{"k":"text","text":"Dan komt het vierkante reukaltaar, met horens en draagstokken."},
+{"k":"text","text":"Ten slotte worden ook de zalfolie en het reukwerk bereid."},
+{"k":"ask","q":"Waaruit is de kandelaar gemaakt?","options":["Uit losse houten latten","Uit een stuk zuiver goud","Uit koper van spiegels"],"answer":1,"reply":"Armen, knoppen en bloemen horen allemaal bij dat ene werkstuk."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-exodus_37_volgorde","q":"In welke volgorde worden de voorwerpen gemaakt?","items":["De ark","De tafel","De kandelaar","Het reukaltaar"],"exp":"Eerst de ark (1), dan de tafel (10), de kandelaar (17) en het reukaltaar (25).","passage":{"chapter":37,"from":1,"to":29}},
+{"t":"read","stage":"Lezen","wise":"Lees langzaam en let op de werkwoorden: je ziet een vakman bezig.","passages":[{"chapter":37,"from":1,"to":9},{"chapter":37,"from":17,"to":24}]},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_37_binnen","kind":"Denkvraag","q":"Wat zegt het dat ook de binnenkant van de ark verguld is?","options":["De zorg geldt ook wat niemand ziet","Alleen de buitenkant telt","Er was te weinig hout"],"answer":0,"exp":"Van binnen en van buiten komt er goud op (37:2).","passage":{"chapter":37,"from":2,"to":2}},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_37_dragen","kind":"Waar of onwaar","q":"Ook het reukaltaar kan met stokken gedragen worden.","options":["Waar","Onwaar"],"answer":0,"exp":"Het heeft ringen en draagstokken (37:27-28).","passage":{"chapter":37,"from":27,"to":28}},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_37_vleugels","kind":"Meerkeuze","q":"Wat doen de vleugels van de cherubs?","options":["Ze dragen de tafel","Ze bedekken het verzoendeksel","Ze houden de lampen vast"],"answer":1,"exp":"De vleugels zijn uitgespreid boven het deksel (37:9).","passage":{"chapter":37,"from":9,"to":9}},
+{"t":"match","stage":"Begrip","id":"boek-exodus_37_koppel","pairs":[["De ark","ringen en draagstokken"],["De tafel","schalen en kannen"],["De kandelaar","zes armen en bloemen"]],"exp":"Elk voorwerp met zijn eigen kenmerken (37:3, 16, 18).","passage":{"chapter":37,"from":3,"to":19}},
+{"t":"info","stage":"Verdieping","title":"Trouw in herhaling","body":"Bijna alles staat al eerder in de opdracht aan Mozes. De herhaling is geen vergissing. Ze laat zien dat het volk, dat bij het kalf zijn eigen plan volgde, nu precies doet wat God zei.","passages":[{"book":"Exodus","chapter":25,"from":10,"to":11}]},
+{"t":"reflect","stage":"Verdieping","q":"Waar doe jij je best voor, ook als niemand het ziet?"}]}

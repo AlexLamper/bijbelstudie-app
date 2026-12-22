@@ -1,0 +1,29 @@
+{"title":"Vakmensen en een rustdag","chapter":31,"book":"Exodus","steps":[
+{"t":"info","stage":"Context","title":"Wie gaat dit maken?","body":"Mozes heeft lange bouwaanwijzingen gekregen. Een tekening is nog geen tent. God noemt nu de mensen die het werk kunnen doen. Daarna spreekt Hij over rust.","facts":[{"icon":"hand","label":"Vakwerk","value":"Goud, zilver, koper, stenen en hout bewerken"},{"icon":"calendar","label":"Sabbat","value":"De zevende dag, een dag om te rusten"},{"icon":"scroll","label":"Tafelen","value":"Stenen platen met Gods woorden"}]},
+{"t":"mc","stage":"Context","id":"boek-exodus_31_context","kind":"Meerkeuze","q":"Wat is de sabbat?","options":["De eerste dag van de oogst","De zevende dag om te rusten","De dag van de telling"],"answer":1,"exp":"De sabbat is de vaste rustdag.","passage":{"chapter":31,"from":15,"to":15}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Exodus 31","scenes":[
+{"title":"Bezaleël","ref":"Exodus 31:1-5","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"God roept Bezaleël, uit de stam Juda, bij zijn naam."},
+{"k":"verse","passage":{"chapter":31,"from":3,"to":3}},
+{"k":"text","text":"Hij kan ontwerpen en goud, zilver, koper, stenen en hout bewerken."},
+{"k":"ask","q":"Waar komt de vaardigheid van Bezaleël vandaan?","options":["God heeft hem met zijn Geest vervuld","Hij heeft een boek uit Egypte","Mozes heeft hem alles geleerd"],"answer":0,"reply":"Handwerk hoort hier ook bij wat Gods Geest geeft."}]},
+{"title":"Niet alleen","ref":"Exodus 31:6-11","icon":"people","place":null,"visual":"none","beats":[
+{"k":"text","text":"God geeft hem een helper: Aholiab, uit de stam Dan."},
+{"k":"text","text":"Ook andere vaardige mensen krijgen wijsheid van God."},
+{"k":"text","text":"Samen maken zij alles: de tent, de ark, de voorwerpen, de kleren, de olie en het reukwerk."}]},
+{"title":"Een teken van rust","ref":"Exodus 31:12-17","icon":"calendar","place":null,"visual":"none","beats":[
+{"k":"text","text":"Ook al is de bouw heilig werk, de sabbat blijft gelden. Zes dagen wordt er gewerkt, de zevende is rust."},
+{"k":"text","text":"De dag is een teken tussen God en Israël: zij mogen weten dat de HEER hen heilig maakt."},
+{"k":"text","text":"Wie de sabbat schendt, wacht de doodstraf. Zo ernstig is dit verbond."},
+{"k":"verse","passage":{"chapter":31,"from":17,"to":17}},
+{"k":"ask","q":"Waaraan herinnert de sabbat volgens vers 17?","options":["Aan de tien plagen","Aan Gods rust na de schepping","Aan de geboorte van Mozes"],"answer":1,"reply":"Het ritme van werken en rusten gaat terug op de schepping."}]},
+{"title":"Twee tafelen","ref":"Exodus 31:18","icon":"scroll","place":"Berg Sinaï","visual":"none","beats":[
+{"k":"text","text":"Als God uitgesproken is, geeft Hij Mozes twee stenen tafelen."},
+{"k":"text","text":"Er staat dat ze met de vinger van God beschreven zijn. Zo wordt gezegd dat de woorden van Hemzelf komen."}]}]},
+{"t":"read","stage":"Lezen","wise":"Tel wat God aan mensen geeft in de eerste verzen. Kijk daarna waarom Hij ze ook laat stoppen.","passages":[{"chapter":31,"from":1,"to":6},{"chapter":31,"from":15,"to":18}]},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_31_helper","kind":"Wie is het?","q":"Wie komt Bezaleël helpen?","options":["Aholiab","Aaron","Jozua"],"answer":0,"exp":"Aholiab uit de stam Dan wordt aan hem toegevoegd (31:6).","passage":{"chapter":31,"from":6,"to":6}},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_31_werk","kind":"Denkvraag","q":"Wat leert het dat de sabbatregel direct na de bouwopdracht komt?","options":["Voor heilig werk hoef je niet te rusten","De bouw mag pas na een jaar beginnen","Ook goed en heilig werk kent een rustdag"],"answer":2,"exp":"Zelfs de tent wordt niet op de zevende dag gebouwd (31:13-15).","passage":{"chapter":31,"from":12,"to":15}},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_31_geest","kind":"Waar of onwaar","q":"Volgens dit hoofdstuk geeft God alleen wijsheid aan priesters.","options":["Waar","Onwaar"],"answer":1,"exp":"Ook vakmensen krijgen wijsheid van Hem (31:3, 6).","passage":{"chapter":31,"from":3,"to":6}},
+{"t":"match","stage":"Begrip","id":"boek-exodus_31_koppel","pairs":[["Bezaleël","uit de stam Juda"],["Aholiab","uit de stam Dan"],["De tafelen","beschreven door Gods vinger"]],"exp":"Twee vakmensen en twee stenen platen (31:2, 6, 18).","passage":{"chapter":31,"from":2,"to":18}},
+{"t":"info","stage":"Verdieping","title":"De eerste met de Geest voor handwerk","body":"Van Bezaleël staat dat hij met Gods Geest is vervuld om dingen te maken. Niet alleen spreken of leiden is dus een gave. Ook goed kunnen timmeren, weven of smeden kan in Gods dienst staan.","passages":[{"book":"Exodus","chapter":31,"from":3,"to":5}]},
+{"t":"reflect","stage":"Verdieping","q":"Welke handigheid of talent van jou zou je als een gave kunnen zien?"}]}

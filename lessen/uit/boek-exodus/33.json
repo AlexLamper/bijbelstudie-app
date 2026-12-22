@@ -1,0 +1,31 @@
+{"title":"Ga met ons mee","chapter":33,"book":"Exodus","steps":[
+{"t":"info","stage":"Context","title":"Na de breuk","body":"Het volk heeft een kalf gemaakt en het verbond gebroken. Mag het nog verder? En gaat God dan mee? Daarover gaat dit hoofdstuk, in gesprekken tussen God en Mozes.","facts":[{"icon":"warning","label":"Gebeurd","value":"Het gouden kalf"},{"icon":"road","label":"Vooruit","value":"Het land dat aan Abraham, Izak en Jakob beloofd is"},{"icon":"question","label":"Spanning","value":"Een Engel gaat mee, maar God zelf?"}]},
+{"t":"mc","stage":"Context","id":"boek-exodus_33_context","kind":"Meerkeuze","q":"Wat is er kort hiervoor gebeurd?","options":["Het volk heeft een gouden kalf gemaakt","Het volk is het land binnengegaan","De tent is klaar"],"answer":0,"exp":"Die zonde werpt een schaduw over dit hoofdstuk.","passage":{"chapter":32,"from":35,"to":35}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Exodus 33","scenes":[
+{"title":"Slecht nieuws","ref":"Exodus 33:1-6","icon":"road","place":null,"visual":"none","beats":[
+{"k":"text","text":"God zegt dat het volk verder mag trekken, met een Engel voorop. Maar Hij gaat niet in hun midden mee, omdat het een koppig volk is."},
+{"k":"text","text":"Het volk treurt. Niemand draagt nog sieraden."},
+{"k":"ask","q":"Waarom is het volk verdrietig?","options":["God gaat niet in hun midden mee","Het land blijkt niet te bestaan","Mozes mag niet meer leiden"],"answer":0,"reply":"Een land zonder God erbij voelt als slecht nieuws."}]},
+{"title":"Een tent buiten het kamp","ref":"Exodus 33:7-11","icon":"house","place":null,"visual":"none","beats":[
+{"k":"text","text":"Mozes zet een tent op, een eind van het kamp. Wie de HEER zoekt, gaat daarheen."},
+{"k":"text","text":"Als Mozes naar binnen gaat, daalt de wolkkolom bij de ingang. Het volk staat op en buigt."},
+{"k":"verse","passage":{"chapter":33,"from":11,"to":11}},
+{"k":"text","text":"Jozua, de jonge dienaar van Mozes, blijft in de tent."}]},
+{"title":"Zonder U niet","ref":"Exodus 33:12-17","icon":"pray","place":null,"visual":"none","beats":[
+{"k":"text","text":"Mozes vraagt wie er met hem mee zal gaan. God belooft dat zijn aangezicht zal meegaan."},
+{"k":"text","text":"Mozes zegt: gaat U niet mee, laat ons dan niet vertrekken. Juist Gods nabijheid maakt dit volk anders dan andere volken."},
+{"k":"text","text":"God zegt dat Hij zal doen wat Mozes vraagt."},
+{"k":"ask","q":"Wat onderscheidt Israël volgens Mozes van andere volken?","options":["Dat het zo groot en sterk is","Dat God met hen meegaat","Dat het veel goud heeft"],"answer":1,"reply":"Niet hun eigen kwaliteit, maar Gods gezelschap."}]},
+{"title":"Laat mij Uw heerlijkheid zien","ref":"Exodus 33:18-23","icon":"mountain","place":null,"visual":"none","beats":[
+{"k":"text","text":"Mozes vraagt nog meer: hij wil Gods heerlijkheid zien. God zal zijn goedheid aan hem voorbij laten gaan."},
+{"k":"text","text":"Maar Gods gezicht kan een mens niet zien en in leven blijven."},
+{"k":"verse","passage":{"chapter":33,"from":22,"to":22}},
+{"k":"text","text":"Mozes mag God van achteren zien, als Hij voorbij is."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-exodus_33_volgorde","q":"In welke volgorde gaat het hoofdstuk?","items":["Het volk doet de sieraden af","Mozes zet een tent op","God belooft mee te gaan","Mozes vraagt Gods heerlijkheid te zien"],"exp":"Eerst de rouw (4-6), dan de tent (7), de belofte (14-17) en de vraag (18).","passage":{"chapter":33,"from":1,"to":23}},
+{"t":"read","stage":"Lezen","wise":"Luister hoe Mozes doorvraagt. Hij neemt niet meteen genoegen met het eerste antwoord.","passages":[{"chapter":33,"from":12,"to":23}]},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_33_vriend","kind":"Meerkeuze","q":"Waarmee wordt het spreken van God met Mozes vergeleken?","options":["Met een koning en zijn knecht","Met een man die met zijn vriend praat","Met een rechter en een getuige"],"answer":1,"exp":"Zo vertrouwd gaat het gesprek (33:11).","passage":{"chapter":33,"from":11,"to":11}},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_33_rots","kind":"Denkvraag","q":"Waarom schermt God Mozes af met zijn hand?","options":["Om hem te straffen","Om hem te verbergen voor de Egyptenaren","Om hem te beschermen als Hij voorbijgaat"],"answer":2,"exp":"Geen mens kan Gods gezicht zien en leven. De rots en de hand beschermen Mozes (33:20-22).","passage":{"chapter":33,"from":20,"to":22}},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_33_engel","kind":"Waar of onwaar","q":"Mozes is tevreden met het land, ook als God niet meegaat.","options":["Waar","Onwaar"],"answer":1,"exp":"Zonder Gods aangezicht wil hij niet verder (33:15).","passage":{"chapter":33,"from":15,"to":15}},
+{"t":"match","stage":"Begrip","id":"boek-exodus_33_koppel","pairs":[["De wolkkolom","staat bij de ingang van de tent"],["Jozua","blijft in de tent"],["De rotskloof","plek waar Mozes schuilt"]],"exp":"Drie details rond de ontmoetingen (33:9, 11, 22).","passage":{"chapter":33,"from":9,"to":22}},
+{"t":"info","stage":"Verdieping","title":"Genadig zijn is Gods keuze","body":"God zegt dat Hij Zich ontfermt over wie Hij wil. Paulus haalt die zin aan in Romeinen. Christenen denken verschillend over wat dat voor uitverkiezing betekent. In Exodus staat het naast Gods goedheid voor een volk dat die niet verdiend heeft.","passages":[{"book":"Romeinen","chapter":9,"from":15,"to":16}]},
+{"t":"reflect","stage":"Verdieping","q":"Mozes wil liever niet vertrekken dan zonder God gaan. Wat zou jij niet willen missen op weg naar iets nieuws?"}]}

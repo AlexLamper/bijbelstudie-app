@@ -1,0 +1,343 @@
+{
+ "title": "Van gasten tot slaven",
+ "chapter": 1,
+ "book": "Exodus",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een nieuw boek",
+   "body": "Exodus gaat verder waar Genesis stopt. Jakobs familie woont in Egypte. Het woord exodus betekent uittocht: een groot volk trekt weg.",
+   "facts": [
+    {
+     "icon": "pen",
+     "label": "Schrijver",
+     "value": "Niet genoemd; van oudsher Mozes"
+    },
+    {
+     "icon": "people",
+     "label": "Eerste lezers",
+     "value": "Het volk Israël"
+    },
+    {
+     "icon": "calendar",
+     "label": "Tijd van schrijven",
+     "value": "Vorm van waarschijnlijk 10e-5e eeuw v.Chr."
+    },
+    {
+     "icon": "book",
+     "label": "Stijl",
+     "value": "Verhalen, wetten en bouwplannen"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "De weg door Exodus",
+   "body": "Het boek begint in slavernij en eindigt met God die bij zijn volk woont.",
+   "current": 0,
+   "parts": [
+    {
+     "icon": "people",
+     "title": "Slavernij en bevrijding",
+     "range": "1-12",
+     "desc": "God haalt zijn volk uit Egypte."
+    },
+    {
+     "icon": "desert",
+     "title": "Naar de Sinaï",
+     "range": "13-18",
+     "desc": "Door de zee en door de woestijn."
+    },
+    {
+     "icon": "mountain",
+     "title": "Het verbond",
+     "range": "19-24",
+     "desc": "God sluit een verbond en geeft zijn geboden."
+    },
+    {
+     "icon": "house",
+     "title": "De tabernakel",
+     "range": "25-40",
+     "desc": "Een tent waar God bij zijn volk woont."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-exodus_1_context",
+   "kind": "Meerkeuze",
+   "q": "Waar gaat Exodus verder?",
+   "options": [
+    "Bij de schepping van de wereld",
+    "Bij de familie van Jakob in Egypte",
+    "Bij de eerste koning van Israël"
+   ],
+   "answer": 1,
+   "exp": "Jakob kwam met zijn zonen naar Egypte. Daar begint Exodus.",
+   "passage": {
+    "chapter": 1,
+    "from": 1,
+    "to": 5
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Exodus 1",
+   "scenes": [
+    {
+     "title": "Een familie wordt een volk",
+     "ref": "Exodus 1:1-7",
+     "icon": "people",
+     "place": "Egypte",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Eerst noemt het boek de zonen van Jakob. Samen met hun gezinnen waren ze met zeventig mensen. Jozef was al in Egypte."
+      },
+      {
+       "k": "text",
+       "text": "Jozef, zijn broers en die hele generatie sterven. Maar hun nakomelingen krijgen veel kinderen. Het land raakt vol met Israëlieten."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 7,
+        "to": 7
+       }
+      }
+     ]
+    },
+    {
+     "title": "Een koning die bang is",
+     "ref": "Exodus 1:8-14",
+     "icon": "crown",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Er komt een nieuwe koning, de farao. Hij kent Jozef niet. Wat Jozef voor Egypte deed, telt voor hem niet meer."
+      },
+      {
+       "k": "text",
+       "text": "De farao is bang. Het volk is groot. In een oorlog kan het de kant van de vijand kiezen en vertrekken."
+      },
+      {
+       "k": "text",
+       "text": "Hij zet opzichters over hen. Ze moeten zware arbeid doen en voorraadsteden bouwen: Pithom en Raämses."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 12,
+        "to": 12
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat gebeurt er als de Egyptenaren het volk zwaarder onderdrukken?",
+       "options": [
+        "Het volk groeit juist verder",
+        "Het volk vlucht meteen weg",
+        "Het volk wordt steeds kleiner"
+       ],
+       "answer": 0,
+       "reply": "De druk werkt niet. Het volk wordt groter, en de Egyptenaren worden steeds banger."
+      }
+     ]
+    },
+    {
+     "title": "Twee moedige vrouwen",
+     "ref": "Exodus 1:15-21",
+     "icon": "heal",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu geeft de koning een geheim bevel aan de vroedvrouwen Sifra en Pua. Een vroedvrouw helpt bij een geboorte. Zij moeten de Hebreeuwse jongens doden."
+      },
+      {
+       "k": "text",
+       "text": "De vrouwen hebben ontzag voor God. Ze doen het niet en laten de jongens leven."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom gehoorzamen Sifra en Pua de koning niet?",
+       "options": [
+        "Ze willen geld van het volk",
+        "Ze hebben ontzag voor God",
+        "Ze zijn familie van de koning"
+       ],
+       "answer": 1,
+       "reply": "Hun ontzag voor God weegt zwaarder dan het bevel van de machtigste man van het land."
+      },
+      {
+       "k": "text",
+       "text": "God doet goed aan de vroedvrouwen en geeft hun gezinnen. Het volk blijft groeien."
+      }
+     ]
+    },
+    {
+     "title": "Een bevel aan iedereen",
+     "ref": "Exodus 1:22",
+     "icon": "water",
+     "place": "Nijl",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De farao geeft niet op. Nu krijgt zijn hele volk een opdracht: elke pasgeboren jongen moet in de rivier worden gegooid."
+      },
+      {
+       "k": "text",
+       "text": "Meisjes mogen blijven leven. Hier stopt het hoofdstuk, op een heel donker moment."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-exodus_1_volgorde",
+   "q": "Zet de stappen van de farao in de goede volgorde",
+   "items": [
+    "Hij zet opzichters over het volk",
+    "Hij geeft de vroedvrouwen een bevel",
+    "Hij roept de vroedvrouwen ter verantwoording",
+    "Hij geeft zijn hele volk een bevel"
+   ],
+   "exp": "Eerst dwangarbeid (11), dan het bevel aan de vroedvrouwen (15-16), dan het verhoor (18) en als laatste het bevel aan iedereen (22).",
+   "passage": {
+    "chapter": 1,
+    "from": 11,
+    "to": 22
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek de namen in het tweede stuk. Van wie krijg je een naam te horen, en van wie niet?",
+   "passages": [
+    {
+     "chapter": 1,
+     "from": 8,
+     "to": 14
+    },
+    {
+     "chapter": 1,
+     "from": 15,
+     "to": 21
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_1_waarom",
+   "kind": "Meerkeuze",
+   "q": "Waarom wil de farao het volk klein houden?",
+   "options": [
+    "Ze weigeren zijn taal te leren",
+    "Hij wil hun vee hebben",
+    "Hij is bang dat ze bij een oorlog tegen hem kiezen"
+   ],
+   "answer": 2,
+   "exp": "De farao ziet het grote volk als een gevaar (vers 9-10).",
+   "passage": {
+    "chapter": 1,
+    "from": 9,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_1_wie",
+   "kind": "Wie is het?",
+   "q": "Wie zijn Sifra en Pua?",
+   "options": [
+    "Dochters van de farao",
+    "Vroedvrouwen van de Hebreeuwse vrouwen",
+    "Zussen van Jozef"
+   ],
+   "answer": 1,
+   "exp": "Zij helpen bij geboorten en krijgen het bevel van de koning (vers 15).",
+   "passage": {
+    "chapter": 1,
+    "from": 15,
+    "to": 16
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_1_tf",
+   "kind": "Waar of onwaar",
+   "q": "De zware arbeid zorgt ervoor dat Israël kleiner wordt.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Het tegendeel gebeurt: hoe meer druk, hoe meer het volk groeit (vers 12).",
+   "passage": {
+    "chapter": 1,
+    "from": 12,
+    "to": 12
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-exodus_1_koppel",
+   "pairs": [
+    [
+     "De nieuwe koning",
+     "kent Jozef niet"
+    ],
+    [
+     "De opzichters",
+     "dwingen tot zwaar werk"
+    ],
+    [
+     "De vroedvrouwen",
+     "laten de jongens leven"
+    ]
+   ],
+   "exp": "De koning (8), de opzichters (11) en de vroedvrouwen (17).",
+   "passage": {
+    "chapter": 1,
+    "from": 8,
+    "to": 17
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een belofte op de achtergrond",
+   "body": "In Genesis beloofde God aan Abraham veel nakomelingen. Die belofte zie je hier uitkomen, juist terwijl het volk het zwaar heeft. God had Abraham ook verteld dat zijn nakomelingen vreemdelingen en slaven zouden zijn.",
+   "passages": [
+    {
+     "book": "Genesis",
+     "chapter": 15,
+     "from": 13,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Sifra en Pua doen in stilte wat goed is, ook al is dat gevaarlijk. Wanneer vind jij het moeilijk om niet mee te doen?"
+  }
+ ]
+}

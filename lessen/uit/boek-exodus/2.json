@@ -1,0 +1,334 @@
+{
+ "title": "Mozes, gered uit het water",
+ "chapter": 2,
+ "book": "Exodus",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Na het bevel",
+   "body": "Alle Hebreeuwse jongens moeten in de rivier. Juist dan wordt er een jongen geboren. Dit hoofdstuk volgt hem van baby tot man met een eigen gezin.",
+   "facts": [
+    {
+     "icon": "family",
+     "label": "Zijn familie",
+     "value": "Uit de stam Levi"
+    },
+    {
+     "icon": "water",
+     "label": "De rivier",
+     "value": "De Nijl, de grote rivier van Egypte"
+    },
+    {
+     "icon": "desert",
+     "label": "Midian",
+     "value": "Een gebied ten oosten van Egypte, waar Mozes heen vlucht"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-exodus_2_context",
+   "kind": "Meerkeuze",
+   "q": "Welk gevaar loopt een Hebreeuwse jongen als hij geboren wordt?",
+   "options": [
+    "Hij moet in het leger van de farao",
+    "Hij moet volgens het bevel in de rivier",
+    "Hij moet naar een ander land verkocht worden"
+   ],
+   "answer": 1,
+   "exp": "Dat was het bevel aan het eind van hoofdstuk 1.",
+   "passage": {
+    "chapter": 2,
+    "from": 1,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Exodus 2",
+   "scenes": [
+    {
+     "title": "Een mandje in het riet",
+     "ref": "Exodus 2:1-4",
+     "icon": "water",
+     "place": "Nijl",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een man en een vrouw uit de stam Levi krijgen een zoon. Zijn moeder verbergt hem drie maanden."
+      },
+      {
+       "k": "text",
+       "text": "Dan gaat dat niet meer. Ze maakt een mandje van biezen, een soort riet, en maakt het waterdicht. Ze zet het tussen het riet aan de oever."
+      },
+      {
+       "k": "text",
+       "text": "Zijn zus blijft op een afstand staan. Ze wil weten wat er met hem gebeurt."
+      }
+     ]
+    },
+    {
+     "title": "De dochter van de farao",
+     "ref": "Exodus 2:5-10",
+     "icon": "crown",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De dochter van de farao komt baden. Ze ziet het mandje en laat het halen. De baby huilt. Ze heeft medelijden, al ziet ze dat het een Hebreeuws kind is."
+      },
+      {
+       "k": "text",
+       "text": "Dan stapt de zus naar voren. Ze biedt aan een Hebreeuwse vrouw te halen die het kind kan voeden."
+      },
+      {
+       "k": "ask",
+       "q": "Wie haalt de zus?",
+       "options": [
+        "De eigen moeder van het kind",
+        "Een van de vroedvrouwen",
+        "Een dienares van de prinses"
+       ],
+       "answer": 0,
+       "reply": "Zo mag de moeder haar eigen zoon voeden, en ze krijgt er nog loon voor ook."
+      },
+      {
+       "k": "text",
+       "text": "Als de jongen groot is, wordt hij de zoon van de prinses. Zij noemt hem Mozes, omdat ze hem uit het water haalde."
+      }
+     ]
+    },
+    {
+     "title": "Een daad met gevolgen",
+     "ref": "Exodus 2:11-15",
+     "icon": "warning",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes is volwassen. Hij ziet hoe een Egyptenaar een Hebreeër slaat. Hij kijkt om zich heen, doodt de Egyptenaar en verbergt hem in het zand."
+      },
+      {
+       "k": "text",
+       "text": "De volgende dag wil hij een ruzie tussen twee Hebreeërs oplossen. Een van hen vraagt wie hem tot rechter heeft gemaakt, en of hij hem ook wil doden."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom wordt Mozes bang?",
+       "options": [
+        "Zijn daad blijkt bekend te zijn",
+        "De twee mannen zijn gewapend",
+        "De prinses stuurt hem weg"
+       ],
+       "answer": 0,
+       "reply": "Wat hij verborgen dacht, weet men al. De farao hoort het en wil hem doden."
+      },
+      {
+       "k": "text",
+       "text": "Mozes vlucht naar Midian."
+      }
+     ]
+    },
+    {
+     "title": "Bij de put in Midian",
+     "ref": "Exodus 2:16-22",
+     "icon": "house",
+     "place": "Midian",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Bij een put komen zeven zussen water halen voor de kudde van hun vader, een priester. Herders jagen hen weg. Mozes helpt hen."
+      },
+      {
+       "k": "text",
+       "text": "Hun vader, Rehuël, nodigt hem uit. Mozes blijft en trouwt met Zippora. Ze krijgen een zoon, Gersom. De naam herinnert eraan dat Mozes een vreemdeling is."
+      }
+     ]
+    },
+    {
+     "title": "God hoort het",
+     "ref": "Exodus 2:23-25",
+     "icon": "pray",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Veel later sterft de koning van Egypte. Maar de slavernij gaat door. De Israëlieten zuchten en roepen om hulp."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 24,
+        "to": 25
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "Van Egypte naar Midian",
+   "focus": [
+    "Egypte",
+    "Midian"
+   ],
+   "notes": {
+    "Egypte": "Hier wordt Mozes geboren en groeit hij op (2:1-14).",
+    "Midian": "Hierheen vlucht Mozes. Hij trouwt er met Zippora (2:15-22)."
+   },
+   "tasks": [
+    {
+     "q": "Waar vindt Mozes een nieuw thuis?",
+     "place": "Midian",
+     "exp": "Hij woont in Midian na zijn vlucht (2:15)."
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-exodus_2_volgorde",
+   "q": "Zet het leven van Mozes in de goede volgorde",
+   "items": [
+    "Hij ligt in een mandje in het riet",
+    "De prinses neemt hem aan als zoon",
+    "Hij vlucht voor de farao",
+    "Hij trouwt met Zippora"
+   ],
+   "exp": "Eerst het mandje (3), dan de prinses (10), de vlucht (15) en het huwelijk (21).",
+   "passage": {
+    "chapter": 2,
+    "from": 3,
+    "to": 21
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let in het eerste stuk op de vrouwen. Wat doet ieder van hen om het kind te redden?",
+   "passages": [
+    {
+     "chapter": 2,
+     "from": 1,
+     "to": 10
+    },
+    {
+     "chapter": 2,
+     "from": 23,
+     "to": 25
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_2_naam",
+   "kind": "Meerkeuze",
+   "q": "Waarom noemt de prinses het kind Mozes?",
+   "options": [
+    "Omdat zijn moeder zo heette",
+    "Omdat ze hem uit het water haalde",
+    "Omdat hij in een vreemd land woont"
+   ],
+   "answer": 1,
+   "exp": "De naam hangt samen met zijn redding uit het water (vers 10).",
+   "passage": {
+    "chapter": 2,
+    "from": 10,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_2_tf",
+   "kind": "Waar of onwaar",
+   "q": "De dochter van de farao weet niet dat het een Hebreeuws kind is.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Ze zegt juist dat het een van de Hebreeuwse kinderen is (vers 6).",
+   "passage": {
+    "chapter": 2,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_2_god",
+   "kind": "Meerkeuze",
+   "q": "Wat doet God als het volk roept?",
+   "options": [
+    "Hij straft meteen de Egyptenaren",
+    "Hij blijft ver weg",
+    "Hij hoort hen en denkt aan zijn verbond"
+   ],
+   "answer": 2,
+   "exp": "God hoort, denkt aan Abraham, Izak en Jakob, en ziet hen (vers 24-25).",
+   "passage": {
+    "chapter": 2,
+    "from": 23,
+    "to": 25
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-exodus_2_koppel",
+   "pairs": [
+    [
+     "De zus van Mozes",
+     "houdt op afstand de wacht"
+    ],
+    [
+     "De prinses",
+     "heeft medelijden met het kind"
+    ],
+    [
+     "Rehuël",
+     "nodigt Mozes uit om te eten"
+    ]
+   ],
+   "exp": "De zus (4), de prinses (6) en Rehuël (20).",
+   "passage": {
+    "chapter": 2,
+    "from": 4,
+    "to": 20
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Veertig jaar in een paar zinnen",
+   "body": "Het boek Handelingen vertelt dit verhaal later na. Daar staat dat Mozes veertig jaar was toen hij naar zijn volk ging, en dat hij dacht dat zij zouden begrijpen dat God hen door hem wilde redden. Zij begrepen dat niet.",
+   "passages": [
+    {
+     "book": "Handelingen",
+     "chapter": 7,
+     "from": 23,
+     "to": 25
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Mozes wil onrecht stoppen, maar de manier waarop loopt uit de hand. Hoe reageer jij als je iets oneerlijks ziet?"
+  }
+ ]
+}

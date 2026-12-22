@@ -1,0 +1,29 @@
+{"title":"Geen geld, wel genezing","chapter":3,"book":"Handelingen","steps":[
+{"t":"info","stage":"Context","title":"Het uur van gebed","body":"De eerste gelovigen gaan nog gewoon naar de tempel. Op vaste tijden werd daar gebeden. Bij de poorten zaten mensen te bedelen, omdat er veel bezoekers langskwamen.","facts":[{"icon":"house","label":"Schone Poort","value":"Een toegang tot de tempel"},{"icon":"hand","label":"Aalmoes","value":"Een gift aan iemand die arm is"}]},
+{"t":"mc","stage":"Context","id":"boek-handelingen_3_context","kind":"Meerkeuze","q":"Wat is een aalmoes?","options":["Een offer van een dier","Een gift aan een arme","Een vast gebed"],"answer":1,"exp":"De man bij de poort vraagt daarom: hij kan zelf niet lopen (3:2).","passage":{"chapter":3,"from":2,"to":3}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Handelingen 3","scenes":[
+{"title":"Bij de Schone Poort","ref":"Handelingen 3:1-5","icon":"hand","place":"Schone Poort","visual":"none","beats":[
+{"k":"text","text":"Petrus en Johannes gaan om drie uur 's middags naar de tempel. Een man die vanaf zijn geboorte verlamd is, wordt daar elke dag neergezet."},
+{"k":"text","text":"Hij vraagt hun om een gift. Petrus kijkt hem aan en zegt: kijk naar ons. De man denkt dat hij iets zal krijgen."}]},
+{"title":"Sta op en loop","ref":"Handelingen 3:6-10","icon":"heal","place":null,"visual":"none","beats":[
+{"k":"verse","passage":{"chapter":3,"from":6,"to":6}},
+{"k":"text","text":"Petrus pakt zijn rechterhand en trekt hem overeind. Meteen worden zijn voeten en enkels sterk."},
+{"k":"text","text":"Hij springt op, loopt mee de tempel in en prijst God. De mensen herkennen hem als de bedelaar en zijn verbijsterd."},
+{"k":"ask","q":"Wat krijgt de man in plaats van geld?","options":["Hij kan weer lopen","Hij krijgt een huis","Hij mag bij de priesters werken"],"answer":0,"reply":"Hij ontvangt iets veel groters dan hij vroeg."}]},
+{"title":"Niet door onze kracht","ref":"Handelingen 3:11-16","icon":"crowd","place":"Solomon’s Portico","visual":"none","beats":[
+{"k":"text","text":"Het volk loopt samen in de zuilengang van Salomo. Petrus vraagt: waarom kijken jullie naar ons alsof wij dit zelf konden?"},
+{"k":"text","text":"De God van Abraham, Izak en Jakob heeft Jezus verheerlijkt. Zij hebben Hem afgewezen en gedood, maar God wekte Hem op."},
+{"k":"text","text":"Door het geloof in zijn naam is deze man gezond geworden."},
+{"k":"ask","q":"Aan wie geeft Petrus de eer voor de genezing?","options":["Aan zichzelf en Johannes","Aan Jezus, door het geloof in zijn naam","Aan de priesters van de tempel"],"answer":1,"reply":"Een getuige wijst van zich af, naar een ander."}]},
+{"title":"Keer terug","ref":"Handelingen 3:17-26","icon":"road","place":null,"visual":"none","beats":[
+{"k":"text","text":"Petrus zegt dat zij het in onwetendheid deden. God had door de profeten al gezegd dat de Christus zou lijden."},
+{"k":"text","text":"Zijn oproep: bekeer je, dan worden je zonden uitgewist. Mozes sprak al over een profeet naar wie zij moesten luisteren."},
+{"k":"text","text":"God beloofde Abraham dat alle volken gezegend zouden worden. Petrus zegt dat God zijn Dienaar eerst naar hen heeft gestuurd."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-handelingen_3_volgorde","q":"Wat gebeurt er na elkaar?","items":["De man vraagt om een gift","Petrus trekt hem overeind","Het volk loopt samen","Petrus roept op tot bekering"],"exp":"Vraag (3), genezing (7), toeloop (11), oproep (19).","passage":{"chapter":3,"from":3,"to":19}},
+{"t":"read","stage":"Lezen","wise":"Let op de ogen: wie kijkt er naar wie, en met welke verwachting?","passages":[{"chapter":3,"from":1,"to":12}]},
+{"t":"mc","stage":"Begrip","id":"boek-handelingen_3_waar","kind":"Waar of onwaar","q":"Petrus zegt dat hij en Johannes de man door hun eigen vroomheid lieten lopen.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij wijst dat juist af (3:12).","passage":{"chapter":3,"from":12,"to":12}},
+{"t":"mc","stage":"Begrip","id":"boek-handelingen_3_oproep","kind":"Meerkeuze","q":"Petrus verwijt het volk iets ernstigs. Wat biedt hij daarna aan?","options":["Vergeving voor wie zich bekeert","Een straf die niet te ontlopen is","Een nieuwe tempel om te bouwen"],"answer":0,"exp":"De aanklacht is niet het laatste woord: zonden kunnen worden uitgewist (3:19).","passage":{"chapter":3,"from":17,"to":19}},
+{"t":"mc","stage":"Begrip","id":"boek-handelingen_3_denk","kind":"Denkvraag","q":"Waarom is het springen van de man meer dan alleen blijdschap voor hemzelf?","options":["Het volk ziet het en Petrus kan over Jezus vertellen","Hij wint er een wedstrijd mee","Hij hoeft niemand meer te spreken"],"answer":0,"exp":"De genezing trekt mensen aan en opent de weg voor de toespraak (3:9-12).","passage":{"chapter":3,"from":9,"to":12}},
+{"t":"match","stage":"Begrip","id":"boek-handelingen_3_koppel","pairs":[["Mozes","sprak over een komende profeet"],["Abraham","kreeg een belofte voor alle volken"],["Pilatus","wilde Jezus loslaten"]],"exp":"Zie vers 13, vers 22 en vers 25.","passage":{"chapter":3,"from":13,"to":25}},
+{"t":"info","stage":"Verdieping","title":"Springen als een hert","body":"Jesaja beschreef een tijd waarin God komt redden: wie niet kan lopen, springt dan als een hert. Veel lezers horen dat terug in de man die opspringt in de tempel.","passages":[{"book":"Jesaja","chapter":35,"from":6,"to":6}]},
+{"t":"reflect","stage":"Verdieping","q":"Petrus had geen geld, maar gaf wat hij wel had. Wat heb jij dat je een ander kunt geven?"}]}

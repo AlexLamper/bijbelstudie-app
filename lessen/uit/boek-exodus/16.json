@@ -1,0 +1,310 @@
+{
+ "title": "Brood uit de hemel",
+ "chapter": 16,
+ "book": "Exodus",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Honger",
+   "body": "Het volk trekt van Elim naar de woestijn Sin. Ruim een maand na het vertrek is er zorg om eten.",
+   "facts": [
+    {
+     "icon": "desert",
+     "label": "Sin",
+     "value": "Een woestijn tussen Elim en de Sinaï; het is een naam"
+    },
+    {
+     "icon": "grain",
+     "label": "Manna",
+     "value": "Het onbekende voedsel dat God geeft"
+    },
+    {
+     "icon": "calendar",
+     "label": "Sabbat",
+     "value": "De rustdag, de zevende dag"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-exodus_16_context",
+   "kind": "Meerkeuze",
+   "q": "Welk probleem had het volk eerder bij Mara?",
+   "options": [
+    "Het water was niet te drinken",
+    "De weg was versperd",
+    "De vuurzuil was verdwenen"
+   ],
+   "answer": 0,
+   "exp": "God maakte het bittere water zoet. Nu gaat het om brood.",
+   "passage": {
+    "chapter": 16,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Exodus 16",
+   "scenes": [
+    {
+     "title": "Terug naar de vleespotten",
+     "ref": "Exodus 16:1-8",
+     "icon": "food",
+     "place": "Sin",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het hele volk moppert tegen Mozes en Aäron. In Egypte zaten ze bij pannen vol vlees, zeggen ze. Nu gaan ze hier dood van de honger."
+      },
+      {
+       "k": "text",
+       "text": "God zegt dat Hij brood uit de hemel zal laten regenen. Elke dag mag het volk halen wat het die dag nodig heeft."
+      },
+      {
+       "k": "text",
+       "text": "Mozes legt uit dat hun gemopper eigenlijk tegen de HEER gaat."
+      },
+      {
+       "k": "ask",
+       "q": "Tegen wie is het gemopper volgens Mozes gericht?",
+       "options": [
+        "Tegen de HEER",
+        "Tegen de oudsten",
+        "Tegen de Egyptenaren"
+       ],
+       "answer": 0,
+       "reply": "Mozes en Aäron hebben hen niet op eigen houtje uit Egypte gehaald."
+      }
+     ]
+    },
+    {
+     "title": "Kwartels en manna",
+     "ref": "Exodus 16:9-15",
+     "icon": "grain",
+     "place": "Sin",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God verschijnt in zijn glorie in de wolk. 's Avonds komen er kwartels, kleine vogels, die het kamp bedekken."
+      },
+      {
+       "k": "text",
+       "text": "'s Morgens ligt er na de dauw iets fijns en ronds op de grond. Niemand weet wat het is."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 16,
+        "from": 15,
+        "to": 15
+       }
+      }
+     ]
+    },
+    {
+     "title": "Genoeg voor vandaag",
+     "ref": "Exodus 16:16-21",
+     "icon": "hand",
+     "place": "Sin",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ieder raapt zoveel als zijn gezin nodig heeft. Wie veel haalt, houdt niets over. Wie weinig haalt, komt niets tekort."
+      },
+      {
+       "k": "text",
+       "text": "Niemand mag iets bewaren. Sommigen doen het toch, en het gaat stinken en zit vol wormen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat leert het volk door niets te mogen bewaren?",
+       "options": [
+        "Elke dag op God te vertrouwen",
+        "Zo veel mogelijk te verzamelen",
+        "Voedsel te ruilen met anderen"
+       ],
+       "answer": 0,
+       "reply": "Morgen zal er weer zijn. Ze hoeven niet te hamsteren."
+      }
+     ]
+    },
+    {
+     "title": "De rustdag",
+     "ref": "Exodus 16:22-30",
+     "icon": "calendar",
+     "place": "Sin",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Op de zesde dag halen ze het dubbele. Dat blijft goed tot de volgende dag."
+      },
+      {
+       "k": "text",
+       "text": "De zevende dag is sabbat: dan ligt er niets. Sommigen gaan toch zoeken. Daarna rust het volk."
+      }
+     ]
+    },
+    {
+     "title": "Een kruik als herinnering",
+     "ref": "Exodus 16:31-36",
+     "icon": "book",
+     "place": "Sin",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het volk noemt het eten manna. Het smaakt als iets zoets met honing."
+      },
+      {
+       "k": "text",
+       "text": "Een kruik vol wordt bewaard, zodat later levende mensen kunnen zien hoe God hen voedde. Israël eet manna totdat het bij Kanaän komt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-exodus_16_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Het volk moppert over eten",
+    "Kwartels bedekken het kamp",
+    "Er ligt manna op de grond",
+    "Op de zevende dag is er niets te vinden"
+   ],
+   "exp": "Eerst het gemopper (2), dan de kwartels (13), het manna (14) en de sabbat (27).",
+   "passage": {
+    "chapter": 16,
+    "from": 2,
+    "to": 27
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op wat mensen doen als ze het toch anders willen dan gezegd is.",
+   "passages": [
+    {
+     "chapter": 16,
+     "from": 13,
+     "to": 21
+    },
+    {
+     "chapter": 16,
+     "from": 27,
+     "to": 30
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_16_bewaar",
+   "kind": "Meerkeuze",
+   "q": "Wat gebeurt er als mensen manna tot de volgende dag bewaren, op een gewone dag?",
+   "options": [
+    "Het gaat stinken en er komen wormen in",
+    "Het wordt vanzelf twee keer zoveel",
+    "Het verandert in kwartels"
+   ],
+   "answer": 0,
+   "exp": "Alleen voor de sabbat blijft het goed (vers 20 en 24).",
+   "passage": {
+    "chapter": 16,
+    "from": 19,
+    "to": 20
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_16_tf",
+   "kind": "Waar of onwaar",
+   "q": "Op de sabbat ligt er gewoon manna om te rapen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Op de zevende dag is er niets; daarom halen ze de dag ervoor het dubbele (vers 25-26).",
+   "passage": {
+    "chapter": 16,
+    "from": 25,
+    "to": 26
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_16_kruik",
+   "kind": "Meerkeuze",
+   "q": "Waarom wordt er manna in een kruik bewaard?",
+   "options": [
+    "Om later te kunnen verkopen",
+    "Zodat volgende generaties zien hoe God hen voedde",
+    "Voor als de kwartels niet komen"
+   ],
+   "answer": 1,
+   "exp": "Het is een herinnering (vers 32).",
+   "passage": {
+    "chapter": 16,
+    "from": 32,
+    "to": 34
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-exodus_16_koppel",
+   "pairs": [
+    [
+     "De kwartels",
+     "komen in de avond"
+    ],
+    [
+     "Het manna",
+     "ligt er in de morgen"
+    ],
+    [
+     "De sabbat",
+     "is de dag van rust"
+    ]
+   ],
+   "exp": "Kwartels en manna (13-14) en de sabbat (25).",
+   "passage": {
+    "chapter": 16,
+    "from": 13,
+    "to": 25
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Het brood van het leven",
+   "body": "Jezus spreekt later over het manna. Hij zegt dat zijn Vader het echte brood uit de hemel geeft, en noemt zichzelf het brood van het leven.",
+   "passages": [
+    {
+     "book": "Johannes",
+     "chapter": 6,
+     "from": 31,
+     "to": 35
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Manna kon je niet opsparen. Waar zou jij per dag op willen vertrouwen in plaats van ver vooruit te piekeren?"
+  }
+ ]
+}

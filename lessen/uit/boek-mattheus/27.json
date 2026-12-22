@@ -1,0 +1,30 @@
+{"title":"Het kruis en het graf","chapter":27,"book":"Mattheüs","steps":[
+{"t":"info","stage":"Context","title":"Voor de Romeinen","body":"De Joodse raad wil dat Jezus sterft. Ze brengen Hem naar Pilatus, de Romeinse bestuurder van het land.","facts":[{"icon":"people","label":"Pilatus","value":"De stadhouder namens de Romeinse keizer"},{"icon":"cross","label":"Kruisiging","value":"Een zware en vernederende Romeinse doodstraf"},{"icon":"house","label":"Voorhangsel","value":"Het gordijn voor de heiligste ruimte van de tempel"}]},
+{"t":"mc","stage":"Context","id":"boek-mattheus_27_context","kind":"Wie is het?","q":"Wie bestuurt het land namens de Romeinen?","options":["Kajafas","Pilatus","Jozef van Arimathea"],"answer":1,"exp":"Pilatus is de stadhouder en beslist over de doodstraf.","passage":{"chapter":27,"from":2,"to":2}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Mattheüs 27","scenes":[
+{"title":"Spijt komt te laat","ref":"Mattheüs 27:1-10","icon":"grain","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"Judas ziet dat Jezus is veroordeeld en krijgt spijt. Hij brengt het geld terug en zegt dat Jezus onschuldig is. De priesters halen hun schouders op."},
+{"k":"text","text":"Judas maakt een einde aan zijn leven. Met het geld koopt men een stuk land om vreemdelingen te begraven."}]},
+{"title":"Jezus of Barabbas","ref":"Mattheüs 27:11-26","icon":"question","place":null,"visual":"none","beats":[
+{"k":"text","text":"Jezus antwoordt Pilatus nauwelijks. Op het feest mag het volk een gevangene vrij krijgen. Pilatus noemt Jezus en Barabbas."},
+{"k":"text","text":"Zijn vrouw waarschuwt hem dat Jezus rechtvaardig is. Maar de leiders zetten de menigte aan om Barabbas te kiezen."},
+{"k":"text","text":"Pilatus wast zijn handen voor de ogen van het volk. Toch geeft hij Jezus over om gekruisigd te worden."},
+{"k":"ask","q":"Wat wil Pilatus laten zien met het wassen van zijn handen?","options":["Dat hij zich niet schuldig wil voelen","Dat hij Jezus vrijlaat","Dat het tijd is om te eten"],"answer":0,"reply":"Hij schuift de schuld weg, maar hij neemt wel de beslissing."}]},
+{"title":"Bespot en gekruisigd","ref":"Mattheüs 27:27-44","icon":"crown","place":"Golgotha","visual":"map","mapPlaces":[],"beats":[
+{"k":"text","text":"Soldaten spotten met Jezus als koning: een mantel, een kroon van dorens en een stok. Een man uit Cyrene, Simon, moet het kruis dragen."},
+{"k":"text","text":"Op Golgotha wordt Jezus gekruisigd, tussen twee misdadigers. Voorbijgangers en leiders dagen Hem uit: red Uzelf."}]},
+{"title":"Duisternis en een nieuw begin","ref":"Mattheüs 27:45-66","icon":"cross","place":"Golgotha","visual":"none","beats":[
+{"k":"text","text":"Midden op de dag wordt het donker. Jezus roept uit waarom God Hem verlaten heeft. Die woorden komen uit Psalm 22. Daarna sterft Hij."},
+{"k":"text","text":"Het gordijn in de tempel scheurt van boven naar beneden en de aarde beeft. De Romeinse hoofdman en zijn mannen zijn diep onder de indruk."},
+{"k":"verse","passage":{"chapter":27,"from":54,"to":54}},
+{"k":"text","text":"Jozef uit Arimathea legt Jezus in zijn eigen nieuwe graf. Een grote steen sluit het af. Later wordt het graf verzegeld en bewaakt."},
+{"k":"ask","q":"Waarom laten de leiders het graf bewaken?","options":["Uit eerbied voor het lichaam van Jezus","Uit angst dat de leerlingen het lichaam meenemen","Omdat Jozef van Arimathea daar zelf om vraagt"],"answer":1,"reply":"Ze weten dat Jezus over opstaan heeft gesproken en willen dat verhaal voorkomen."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-mattheus_27_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["De menigte kiest Barabbas","De soldaten bespotten Jezus","Jezus sterft aan het kruis","Jozef legt Jezus in een graf"],"exp":"De keuze (21), de spot (27-31), het sterven (50) en de begrafenis (60).","passage":{"chapter":27,"from":15,"to":61}},
+{"t":"read","stage":"Lezen","wise":"Lees dit langzaam. Kijk wie er spot en wie aan het eind iets anders over Jezus zegt.","passages":[{"chapter":27,"from":39,"to":54}]},
+{"t":"mc","stage":"Begrip","id":"boek-mattheus_27_hoofdman","kind":"Meerkeuze","q":"Wie zegt na de aardbeving dat Jezus de Zoon van God was?","options":["De hogepriester","De hoofdman met zijn mannen","Pilatus"],"answer":1,"exp":"Juist Romeinse soldaten spreken dit uit (27:54).","passage":{"chapter":27,"from":54,"to":54}},
+{"t":"mc","stage":"Begrip","id":"boek-mattheus_27_vrouwen","kind":"Waar of onwaar","q":"Er zijn vrouwen die van een afstand toekijken als Jezus sterft.","options":["Waar","Onwaar"],"answer":0,"exp":"Veel vrouwen die Hem uit Galilea volgden, kijken toe (27:55).","passage":{"chapter":27,"from":55,"to":56}},
+{"t":"mc","stage":"Begrip","id":"boek-mattheus_27_spot","kind":"Denkvraag","q":"Wat maakt de spot 'red Uzelf' zo scherp?","options":["Jezus blijft hangen, terwijl men denkt dat dit zijn zwakte bewijst","Jezus had nooit anderen geholpen","Niemand had ooit gehoord over de tempel"],"answer":0,"exp":"De spotters zien zijn blijven als falen. Lezers van Mattheüs zien dat Hij de weg van het lijden gaat (26:39).","passage":{"chapter":27,"from":40,"to":42}},
+{"t":"match","stage":"Begrip","id":"boek-mattheus_27_koppel","pairs":[["Simon van Cyrene","draagt het kruis"],["Jozef van Arimathea","geeft zijn graf"],["De vrouw van Pilatus","waarschuwt haar man"]],"exp":"Ook mensen aan de rand van het verhaal doen iets (vers 32, 60 en 19).","passage":{"chapter":27,"from":19,"to":60}},
+{"t":"info","stage":"Verdieping","title":"De woorden van een psalm","body":"Jezus bidt met de eerste regel van Psalm 22. Die psalm begint in grote nood en eindigt met vertrouwen. Ook het loten om de kleren komt daar voor.","passages":[{"book":"Psalmen","chapter":22,"from":1,"to":2}]},
+{"t":"info","stage":"Verdieping","title":"Schuld zorgvuldig lezen","body":"De roep van de menigte in vers 25 is in de geschiedenis misbruikt tegen Joden. Dat is onterecht. Het gaat om een menigte op een bepaald moment, en Jezus spreekt bij de beker over vergeving voor velen."},
+{"t":"reflect","stage":"Verdieping","q":"Welk moment uit dit hoofdstuk blijft bij jou hangen, en waarom?"}]}

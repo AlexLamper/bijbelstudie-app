@@ -1,0 +1,351 @@
+{
+ "title": "De wolk en het vuur",
+ "chapter": 13,
+ "book": "Exodus",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Net vertrokken",
+   "body": "Israël is uit Egypte. Het eerste wat volgt, is hoe ze deze redding moeten onthouden. Daarna begint de reis door de woestijn.",
+   "facts": [
+    {
+     "icon": "family",
+     "label": "Eerstgeborene",
+     "value": "Het eerste jong of de eerste zoon hoort voortaan bij God"
+    },
+    {
+     "icon": "hand",
+     "label": "Lossen",
+     "value": "Vrijkopen: iets teruggeven in de plaats"
+    },
+    {
+     "icon": "desert",
+     "label": "De route",
+     "value": "Niet de kortste weg wordt gekozen"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Een nieuw deel",
+   "body": "De bevrijding is begonnen. Nu volgt de tocht naar de berg Sinaï.",
+   "current": 1,
+   "parts": [
+    {
+     "icon": "people",
+     "title": "Slavernij en bevrijding",
+     "range": "1-12",
+     "desc": "God haalt zijn volk uit Egypte."
+    },
+    {
+     "icon": "desert",
+     "title": "Naar de Sinaï",
+     "range": "13-18",
+     "desc": "Door de zee en door de woestijn."
+    },
+    {
+     "icon": "mountain",
+     "title": "Het verbond",
+     "range": "19-24",
+     "desc": "God sluit een verbond en geeft zijn geboden."
+    },
+    {
+     "icon": "house",
+     "title": "De tabernakel",
+     "range": "25-40",
+     "desc": "Een tent waar God bij zijn volk woont."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-exodus_13_context",
+   "kind": "Meerkeuze",
+   "q": "Wat at Israël toen het haastig vertrok?",
+   "options": [
+    "Brood dat niet gerezen was",
+    "Fruit uit de tuinen van de farao",
+    "Niets, ze moesten vasten"
+   ],
+   "answer": 0,
+   "exp": "Het deeg had geen tijd om te rijzen. Daar komt dit hoofdstuk op terug.",
+   "passage": {
+    "chapter": 13,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Exodus 13",
+   "scenes": [
+    {
+     "title": "Van God",
+     "ref": "Exodus 13:1-2",
+     "icon": "family",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt dat alle eerstgeborenen van Hem zijn, van mensen en van dieren."
+      },
+      {
+       "k": "text",
+       "text": "In Egypte stierven de eerstgeborenen, maar die van Israël bleven leven. Daarom horen zij op een bijzondere manier bij God."
+      }
+     ]
+    },
+    {
+     "title": "Onthouden",
+     "ref": "Exodus 13:3-10",
+     "icon": "calendar",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes zegt: vergeet deze dag niet. God heeft jullie met sterke hand uit het land van slavernij gehaald."
+      },
+      {
+       "k": "text",
+       "text": "Elk jaar eten ze zeven dagen ongezuurd brood. Ouders leggen hun zoon uit waarom."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 13,
+        "from": 8,
+        "to": 8
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat moet een vader aan zijn zoon vertellen?",
+       "options": [
+        "Wat de HEER voor hem gedaan heeft",
+        "Hoe je brood zonder zuurdesem bakt",
+        "Welke steden in Egypte het mooist waren"
+       ],
+       "answer": 0,
+       "reply": "Het feest is geen les over brood, maar over redding. En die vertelt hij als iets van hemzelf."
+      }
+     ]
+    },
+    {
+     "title": "Vrijgekocht",
+     "ref": "Exodus 13:11-16",
+     "icon": "hand",
+     "place": "Kanaän",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "In het beloofde land geven ze de eerstgeboren mannelijke dieren aan God. Een ezel wordt vrijgekocht met een lam."
+      },
+      {
+       "k": "text",
+       "text": "Een eerstgeboren zoon wordt altijd vrijgekocht. Zo blijft elk gezin eraan denken wat er in Egypte gebeurde."
+      }
+     ]
+    },
+    {
+     "title": "Een omweg",
+     "ref": "Exodus 13:17-19",
+     "icon": "road",
+     "place": "Rode Zee",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De kortste weg loopt door het land van de Filistijnen. God leidt hen daar niet langs."
+      },
+      {
+       "k": "text",
+       "text": "Als ze daar direct oorlog zien, zouden ze kunnen terugverlangen naar Egypte. Daarom gaan ze door de woestijn, richting de zee."
+      },
+      {
+       "k": "text",
+       "text": "Mozes neemt de beenderen van Jozef mee. Jozef had dat lang geleden laten beloven."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom neemt God niet de kortste weg?",
+       "options": [
+        "De kortste weg was nog niet aangelegd",
+        "Bij een gevecht zou het volk kunnen terugkeren",
+        "De Filistijnen waren vrienden van de farao"
+       ],
+       "answer": 1,
+       "reply": "God houdt rekening met hoe kwetsbaar het volk nog is."
+      }
+     ]
+    },
+    {
+     "title": "God gaat voorop",
+     "ref": "Exodus 13:20-22",
+     "icon": "star",
+     "place": "Etham",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Aan de rand van de woestijn, bij Etham, slaan ze hun kamp op."
+      },
+      {
+       "k": "text",
+       "text": "De HEER gaat voor hen uit: overdag in een wolkzuil, een hoge kolom van wolken, en 's nachts in een vuurzuil."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 13,
+        "from": 22,
+        "to": 22
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-exodus_13_volgorde",
+   "q": "Zet de stappen van dit hoofdstuk in de goede volgorde",
+   "items": [
+    "God vraagt de eerstgeborenen voor zich",
+    "Mozes leert het volk deze dag onthouden",
+    "God leidt het volk langs een omweg",
+    "Een wolkzuil en vuurzuil gaan voorop"
+   ],
+   "exp": "Eerst de eerstgeborenen (2), dan het onthouden (3), de omweg (18) en de zuilen (21).",
+   "passage": {
+    "chapter": 13,
+    "from": 2,
+    "to": 21
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek hoe vaak de sterke hand van God genoemd wordt.",
+   "passages": [
+    {
+     "chapter": 13,
+     "from": 3,
+     "to": 10
+    },
+    {
+     "chapter": 13,
+     "from": 17,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_13_jozef",
+   "kind": "Meerkeuze",
+   "q": "Waarom gaan de beenderen van Jozef mee?",
+   "options": [
+    "Jozef had dat met een eed laten beloven",
+    "De farao wilde ze niet in Egypte hebben",
+    "Het volk wilde ze onderweg vereren"
+   ],
+   "answer": 0,
+   "exp": "Jozef vertrouwde erop dat God zijn volk zou bezoeken (vers 19).",
+   "passage": {
+    "chapter": 13,
+    "from": 19,
+    "to": 19
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_13_tf",
+   "kind": "Waar of onwaar",
+   "q": "'s Nachts kan het volk niet verder omdat er geen licht is.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "De vuurzuil geeft licht, zodat ze dag en nacht kunnen gaan (vers 21).",
+   "passage": {
+    "chapter": 13,
+    "from": 21,
+    "to": 22
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_13_denk",
+   "kind": "Denkvraag",
+   "q": "Wat laat de omweg over God zien?",
+   "options": [
+    "Hij weet de weg in de woestijn niet goed",
+    "Hij kent de zwakheid van zijn volk",
+    "Hij wil het volk straffen voor het klagen"
+   ],
+   "answer": 1,
+   "exp": "Vers 17 noemt als reden dat het volk spijt zou kunnen krijgen en terugkeren.",
+   "passage": {
+    "chapter": 13,
+    "from": 17,
+    "to": 18
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-exodus_13_koppel",
+   "pairs": [
+    [
+     "Ongezuurd brood",
+     "hoort bij het jaarlijkse feest"
+    ],
+    [
+     "De ezel",
+     "wordt vrijgekocht met een lam"
+    ],
+    [
+     "De vuurzuil",
+     "geeft licht in de nacht"
+    ]
+   ],
+   "exp": "Het brood (6), de ezel (13) en het vuur (21).",
+   "passage": {
+    "chapter": 13,
+    "from": 6,
+    "to": 21
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Jezus als eerstgeborene",
+   "body": "Lukas vertelt dat Jozef en Maria het kind Jezus naar de tempel brengen. Daarbij haalt hij dit gebod aan over de eerstgeboren zoon.",
+   "passages": [
+    {
+     "book": "Lukas",
+     "chapter": 2,
+     "from": 22,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "God koos niet de kortste weg. Kijk je weleens anders terug op een omweg in je leven?"
+  }
+ ]
+}

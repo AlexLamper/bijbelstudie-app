@@ -1,0 +1,289 @@
+{
+ "title": "Het wordt eerst erger",
+ "chapter": 5,
+ "book": "Exodus",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Voor de koning",
+   "body": "Mozes en Aäron hebben het volk op hun kant. Nu gaan ze naar de farao. Wie hoopt op een snelle bevrijding, komt bedrogen uit.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "De farao",
+     "value": "De koning van Egypte, met alle macht"
+    },
+    {
+     "icon": "grain",
+     "label": "Stro",
+     "value": "Gehakt stro ging door de klei om stenen sterker te maken"
+    },
+    {
+     "icon": "people",
+     "label": "Voormannen",
+     "value": "Israëlieten die toezicht houden op hun eigen volk"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-exodus_5_context",
+   "kind": "Meerkeuze",
+   "q": "Wat gaan Mozes en Aäron aan de farao vragen?",
+   "options": [
+    "Dat hij het volk betaalt voor het werk",
+    "Dat hij het volk laat gaan",
+    "Dat hij Mozes tot opzichter maakt"
+   ],
+   "answer": 1,
+   "exp": "Dat was Gods opdracht aan Mozes: het volk moet Egypte uit om God te dienen.",
+   "passage": {
+    "chapter": 5,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Exodus 5",
+   "scenes": [
+    {
+     "title": "Wie is de HEER?",
+     "ref": "Exodus 5:1-5",
+     "icon": "crown",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes en Aäron zeggen dat de God van Israël zijn volk wil laten gaan om in de woestijn een feest voor Hem te vieren."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 5,
+        "from": 2,
+        "to": 2
+       }
+      },
+      {
+       "k": "text",
+       "text": "De farao stuurt hen terug aan het werk. Hij vindt dat ze het volk van de arbeid afhouden."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom zegt de farao nee?",
+       "options": [
+        "Hij kent de HEER niet en wil niet naar Hem luisteren",
+        "Hij vindt de woestijn te gevaarlijk",
+        "Hij wil zelf met het feest meedoen"
+       ],
+       "answer": 0,
+       "reply": "Voor hem is deze God niemand. Daar draaien de komende hoofdstukken om: wie is de HEER?"
+      }
+     ]
+    },
+    {
+     "title": "Stenen zonder stro",
+     "ref": "Exodus 5:6-13",
+     "icon": "warning",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nog dezelfde dag komt er een nieuw bevel. Het volk krijgt geen stro meer en moet het zelf gaan zoeken."
+      },
+      {
+       "k": "text",
+       "text": "Toch moeten ze precies evenveel stenen maken. De farao noemt hen lui: daarom hebben ze tijd om over offeren te praten."
+      },
+      {
+       "k": "text",
+       "text": "Het volk trekt door heel Egypte om stoppels te zoeken. Stoppels zijn de resten die na de oogst op het land staan."
+      }
+     ]
+    },
+    {
+     "title": "Klappen en verwijten",
+     "ref": "Exodus 5:14-21",
+     "icon": "people",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De voormannen worden geslagen omdat het werk niet af is. Ze klagen bij de farao, maar hij geeft niet toe."
+      },
+      {
+       "k": "text",
+       "text": "Als ze bij hem weggaan, wachten Mozes en Aäron hen op. De voormannen zijn woedend. Volgens hen hebben de broers alles erger gemaakt."
+      },
+      {
+       "k": "ask",
+       "q": "Wie geven de voormannen de schuld?",
+       "options": [
+        "De Egyptische opzichters",
+        "Mozes en Aäron",
+        "De oudsten van het volk"
+       ],
+       "answer": 1,
+       "reply": "Een dag eerder geloofde het volk nog. Nu lijkt het of het bezoek aan de farao alles kapot heeft gemaakt."
+      }
+     ]
+    },
+    {
+     "title": "Mozes klaagt bij God",
+     "ref": "Exodus 5:22-23",
+     "icon": "pray",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes gaat naar God en zegt eerlijk wat hem dwarszit. Waarom doet U dit volk kwaad? Waarom hebt U mij gestuurd?"
+      },
+      {
+       "k": "text",
+       "text": "Sinds hij bij de farao was, is het alleen slechter gegaan. En God heeft het volk nog niet gered."
+      },
+      {
+       "k": "text",
+       "text": "God antwoordt dat Mozes nu zal zien wat Hij met de farao gaat doen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-exodus_5_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Mozes vraagt de farao het volk te laten gaan",
+    "Het volk krijgt geen stro meer",
+    "De voormannen worden geslagen",
+    "Mozes klaagt bij God"
+   ],
+   "exp": "Eerst de vraag (1), dan het bevel over het stro (7), de slagen (14) en de klacht van Mozes (22).",
+   "passage": {
+    "chapter": 5,
+    "from": 1,
+    "to": 23
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vergelijk wat Mozes in het eerste stuk namens God zegt met wat hij in het laatste stuk zelf tegen God zegt.",
+   "passages": [
+    {
+     "chapter": 5,
+     "from": 1,
+     "to": 9
+    },
+    {
+     "chapter": 5,
+     "from": 20,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_5_stro",
+   "kind": "Meerkeuze",
+   "q": "Wat verandert er door het nieuwe bevel?",
+   "options": [
+    "Het volk hoeft minder stenen te maken",
+    "Het volk mag een paar dagen rusten",
+    "Het volk moet zelf stro zoeken en evenveel stenen maken"
+   ],
+   "answer": 2,
+   "exp": "Het werk wordt zwaarder, de eis blijft gelijk (vers 7-8).",
+   "passage": {
+    "chapter": 5,
+    "from": 7,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_5_tf",
+   "kind": "Waar of onwaar",
+   "q": "Na het eerste bezoek aan de farao wordt het leven van Israël beter.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Het wordt juist zwaarder: geen stro en toch evenveel stenen.",
+   "passage": {
+    "chapter": 5,
+    "from": 10,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_5_denk",
+   "kind": "Denkvraag",
+   "q": "Wat doet Mozes als alles misgaat?",
+   "options": [
+    "Hij keert terug naar Midian",
+    "Hij brengt zijn vragen bij God",
+    "Hij geeft de voormannen de schuld"
+   ],
+   "answer": 1,
+   "exp": "Mozes spreekt zijn teleurstelling uit, en hij doet dat bij God (vers 22-23).",
+   "passage": {
+    "chapter": 5,
+    "from": 22,
+    "to": 23
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-exodus_5_koppel",
+   "pairs": [
+    [
+     "De farao",
+     "zegt de HEER niet te kennen"
+    ],
+    [
+     "De voormannen",
+     "verwijten Mozes en Aäron"
+    ],
+    [
+     "Mozes",
+     "vraagt God waarom"
+    ]
+   ],
+   "exp": "De farao (2), de voormannen (21) en Mozes (22).",
+   "passage": {
+    "chapter": 5,
+    "from": 2,
+    "to": 22
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Eerlijk bidden",
+   "body": "Mozes verwoordt zijn vraag zonder mooie woorden. God stuurt hem niet weg, maar geeft antwoord. Ook in de Psalmen komen zulke vragen aan God vaak voor."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Soms wordt iets eerst moeilijker voordat het beter wordt. Wat zou jij God in zo'n tijd willen vragen?"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{"title":"Stil worden bij God","chapter":62,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Rust onder druk","body":"Mensen proberen de dichter ten val te brengen. Toch begint hij niet met paniek, maar met stilte: bij God komt hij tot rust.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Een psalm van David, volgens het opschrift"},
+  {"icon":"scroll","label":"Jeduthun","value":"Een naam uit het opschrift, bekend als tempelzanger"},
+  {"icon":"search","label":"Weegschaal","value":"Twee schalen waarmee je meet hoe zwaar iets is"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_62_context","kind":"Meerkeuze","q":"Waarmee begint deze psalm?","options":["Met een luid oorlogslied","Met stil vertrouwen op God","Met een lijst van vijanden"],"answer":1,"exp":"De dichter is stil voor God, want van Hem komt zijn redding.","passage":{"chapter":62,"from":2,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 62","scenes":[
+  {"title":"Alleen bij Hem","ref":"Psalm 62:2-3","icon":"mountain","place":null,"visual":"none","beats":[
+   {"k":"verse","passage":{"chapter":62,"from":2,"to":3}},
+   {"k":"text","text":"De dichter noemt God zijn rots, zijn redding en zijn veilige vesting."},
+   {"k":"text","text":"Daarom zal hij niet ernstig wankelen."}]},
+  {"title":"Een scheve muur","ref":"Psalm 62:4-5","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Zijn aanvallers vallen op hem aan als op een muur die al overhelt."},
+   {"k":"text","text":"Zij willen hem van zijn hoge plaats stoten. Met hun mond zegenen zij, van binnen vloeken zij."},
+   {"k":"ask","q":"Wat is er mis met de woorden van de aanvallers?","options":["Ze zeggen iets goeds, maar menen het kwade","Ze spreken in een vreemde taal","Ze zijn te zacht om te verstaan"],"answer":0,"reply":"Hun buitenkant en hun binnenkant kloppen niet."}]},
+  {"title":"Tegen zichzelf en het volk","ref":"Psalm 62:6-9","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter spreekt zichzelf toe: wees stil voor God. Aan het begin zei hij dat hij stil was, nu moedigt hij zich ertoe aan."},
+   {"k":"text","text":"Dan richt hij zich tot het volk: vertrouw altijd op God en stort je hart bij Hem uit."},
+   {"k":"verse","passage":{"chapter":62,"from":9,"to":9}},
+   {"k":"ask","q":"Past stil zijn voor God bij je hart uitstorten?","options":["Nee, stil zijn betekent niets mogen zeggen","Ja, je mag alles zeggen en op Hem wachten","Nee, je hart uitstorten is verboden"],"answer":1,"reply":"Stilte is hier vertrouwen, geen mond houden over je zorgen."}]},
+  {"title":"Lichter dan lucht","ref":"Psalm 62:10-11","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Mensen, gewoon of aanzienlijk, geven geen echte zekerheid. Op een weegschaal wegen zij samen minder dan een zucht."},
+   {"k":"text","text":"Ook geweld en roof zijn geen houvast. Groeit je bezit, hang er dan je hart niet aan."}]},
+  {"title":"Twee dingen","ref":"Psalm 62:12-13","icon":"scroll","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter heeft twee dingen van God gehoord. De kracht is van God."},
+   {"k":"text","text":"En de trouwe liefde is ook van Hem. Hij geeft ieder wat past bij zijn daden."},
+   {"k":"verse","passage":{"chapter":62,"from":12,"to":13}}]}]},
+ {"t":"read","stage":"Lezen","wise":"Vergelijk vers 2 en 3 met vers 6 en 7. Wat is er veranderd?","passages":[{"chapter":62,"from":2,"to":13}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_62_bezit","kind":"Meerkeuze","q":"Wat zegt de psalm over groeiend bezit?","options":["Dat je er veilig door bent","Dat je het meteen moet weggooien","Dat je je hart er niet aan moet hangen"],"answer":2,"exp":"Bezit mag groeien, maar het is geen houvast.","passage":{"chapter":62,"from":11,"to":11}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_62_waar","kind":"Waar of onwaar","q":"Volgens de psalm horen kracht en trouwe liefde allebei bij God.","options":["Waar","Onwaar"],"answer":0,"exp":"Dat zijn de twee dingen waarmee de psalm eindigt.","passage":{"chapter":62,"from":12,"to":13}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_62_twee","kind":"Denkvraag","q":"Waarom is het belangrijk dat God zowel sterk als trouw is?","options":["Hij kan helpen en Hij wil ook helpen","Hij hoeft dan niet meer te luisteren","Mensen worden daardoor vanzelf sterk"],"answer":0,"exp":"Kracht zonder liefde kan bang maken, liefde zonder kracht kan niet redden.","passage":{"chapter":62,"from":12,"to":13}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_62_koppel","pairs":[["Rots","God geeft vastheid"],["Overhellende muur","iemand die kwetsbaar is"],["Weegschaal","mensen wegen weinig"]],"exp":"De psalm weegt waar je op kunt bouwen.","passage":{"chapter":62,"from":3,"to":10}},
+ {"t":"info","stage":"Verdieping","title":"Ieder naar zijn daden","body":"Het slot zegt dat God ieder vergeldt naar zijn werk. Die woorden klinken terug bij Paulus, als hij schrijft over Gods rechtvaardige oordeel.","passages":[{"book":"Romeinen","chapter":2,"from":6,"to":6}]},
+ {"t":"reflect","stage":"Verdieping","q":"Wat maakt het voor jou moeilijk of makkelijk om stil te worden?"}]}

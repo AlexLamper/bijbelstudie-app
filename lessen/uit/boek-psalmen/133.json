@@ -1,7 +1,7 @@
 {"title":"Goed om samen te zijn","chapter":133,"book":"Psalmen","steps":[
  {"t":"info","stage":"Context","title":"Een lied over eenheid","body":"Deze psalm bezingt broeders die samen wonen. Denk aan familie, maar ook aan de mensen van Israël die bij elkaar komen.","facts":[
   {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van David"},
-  {"icon":"drop","label":"Zalfolie","value":"Geurige olie waarmee een priester voor God werd apart gezet"},
+  {"icon":"water","label":"Zalfolie","value":"Geurige olie waarmee een priester voor God werd apart gezet"},
   {"icon":"mountain","label":"Hermon","value":"Een hoge berg in het noorden, bekend om veel dauw"}]},
  {"t":"mc","stage":"Context","id":"boek-psalmen_133_context","kind":"Meerkeuze","q":"Waar is de zalfolie voor?","options":["Om lampen in huis te laten branden","Om een priester voor God apart te zetten","Om brood mee te bakken"],"answer":1,"exp":"De hogepriester Aäron werd met olie gezalfd.","passage":{"chapter":133,"from":2,"to":2}},
  {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 133","scenes":[
@@ -27,6 +27,7 @@
  {"t":"read","stage":"Lezen","wise":"Lees de psalm en let op de beweging van boven naar beneden.","passages":[{"chapter":133,"from":1,"to":3}]},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_133_kern","kind":"Meerkeuze","q":"Wat noemt de psalm goed en liefelijk?","options":["Alleen wonen in de bergen","Broeders die samen in vrede leven","Veel kostbare olie bezitten"],"answer":1,"exp":"Daar draait het hele lied om.","passage":{"chapter":133,"from":1,"to":1}},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_133_boven","kind":"Denkvraag","q":"Olie en dauw komen allebei van boven. Wat kan dat zeggen?","options":["Goede eenheid is ook een gave van God","Mensen moeten eenheid met geweld afdwingen","Alleen mensen in de bergen kennen vrede"],"answer":0,"exp":"Het slot noemt de HEER als gever van zegen.","passage":{"chapter":133,"from":2,"to":3}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_133_leven","kind":"Meerkeuze","q":"Wat geeft de HEER volgens het slot?","options":["Zegen en leven","Olie en kleding","Macht over het noorden"],"answer":0,"exp":"De psalm eindigt bij de zegen die God geeft.","passage":{"chapter":133,"from":3,"to":3}},
  {"t":"match","stage":"Begrip","id":"boek-psalmen_133_koppel","pairs":[["Olie","kostbaar en heilig"],["Dauw","verfrissing"],["Sion","plaats van zegen"]],"exp":"Drie dingen die de waarde van eenheid tekenen.","passage":{"chapter":133,"from":2,"to":3}},
  {"t":"info","stage":"Verdieping","title":"De zalving van Aäron","body":"In de wet krijgt Mozes de opdracht om Aäron en zijn zonen te zalven, zodat zij als priesters kunnen dienen. De psalm herinnert aan dat bijzondere moment.","passages":[{"book":"Exodus","chapter":30,"from":30,"to":30}]},
  {"t":"reflect","stage":"Verdieping","q":"Met wie zou jij de eenheid willen zoeken, en wat is een eerste stap?"}]}

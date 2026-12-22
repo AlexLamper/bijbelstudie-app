@@ -1,0 +1,28 @@
+{"title":"Lampen, talenten en schapen","chapter":25,"book":"Mattheüs","steps":[
+{"t":"info","stage":"Context","title":"Leven tot Hij komt","body":"Dit is het slot van de toespraak uit hoofdstuk 24. Jezus vertelt drie verhalen over wat klaar zijn betekent.","facts":[{"icon":"bed","label":"Bruiloft","value":"De gasten wachtten op de komst van de bruidegom"},{"icon":"grain","label":"Talent","value":"Hier een heel groot bedrag aan geld"},{"icon":"people","label":"Herder","value":"Hij zet schapen en bokken apart"}]},
+{"t":"mc","stage":"Context","id":"boek-mattheus_25_context","kind":"Meerkeuze","q":"Wat is een talent in het verhaal van Jezus?","options":["Een aangeboren gave","Een groot geldbedrag","Een soort olielamp"],"answer":1,"exp":"Een talent is in dit verhaal geld, en veel geld.","passage":{"chapter":25,"from":15,"to":15}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Mattheüs 25","scenes":[
+{"title":"Tien meisjes wachten","ref":"Mattheüs 25:1-13","icon":"bed","place":null,"visual":"none","beats":[
+{"k":"text","text":"Tien meisjes gaan met lampen de bruidegom tegemoet. Vijf nemen extra olie mee. Vijf doen dat niet. De bruidegom is laat en ze vallen allemaal in slaap."},
+{"k":"text","text":"Midden in de nacht klinkt geroep: daar is hij. De lampen zonder olie gaan uit. Terwijl die vijf olie gaan kopen, gaat de deur van het feest dicht."},
+{"k":"ask","q":"Wat onderscheidt de wijze meisjes van de dwaze?","options":["Zij blijven als enigen wakker","Zij hebben genoeg olie meegenomen","Zij kennen het huis beter"],"answer":1,"reply":"Alle tien slapen. Het verschil is of ze voorbereid zijn."}]},
+{"title":"Geld om mee te werken","ref":"Mattheüs 25:14-30","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"Een man gaat op reis en geeft zijn knechten geld in beheer: de een vijf talenten, een ander twee, een derde een. Ieder naar wat hij kan."},
+{"k":"text","text":"Twee knechten gaan ermee aan het werk en verdubbelen het. Zij horen dezelfde lof: trouw geweest, deel in de vreugde van je heer."},
+{"k":"text","text":"De derde was bang voor zijn heer en begroef het geld. Hij geeft het terug zoals het was. De heer noemt hem lui en neemt het talent af."},
+{"k":"ask","q":"Waarom deed de derde knecht niets met het geld?","options":["Hij was bang","Hij was ziek","Hij had het niet gekregen"],"answer":0,"reply":"Zijn angst en zijn beeld van de heer hielden hem tegen."}]},
+{"title":"Schapen en bokken","ref":"Mattheüs 25:31-46","icon":"people","place":null,"visual":"none","beats":[
+{"k":"text","text":"Jezus vertelt over de Mensenzoon die als Koning alle volken verzamelt. Hij scheidt ze, zoals een herder schapen en bokken scheidt."},
+{"k":"text","text":"Tegen de ene groep zegt Hij: Ik had honger en dorst, was vreemdeling, zonder kleren, ziek en gevangen, en jullie zorgden voor Mij."},
+{"k":"text","text":"Zij vragen verbaasd wanneer dat dan was."},
+{"k":"verse","passage":{"chapter":25,"from":40,"to":40}},
+{"k":"text","text":"De andere groep liet die zorg na. Jezus spreekt ernstig over een eeuwige scheiding."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-mattheus_25_volgorde","q":"Zet de gebeurtenissen uit de gelijkenis van het geld op volgorde","items":["De man verdeelt zijn geld","Twee knechten winnen er geld bij","De heer komt na lange tijd terug","De derde knecht raakt zijn talent kwijt"],"exp":"Verdelen (15), werken (16-17), terugkomst (19) en het afnemen (28).","passage":{"chapter":25,"from":14,"to":30}},
+{"t":"read","stage":"Lezen","wise":"Kijk bij het laatste verhaal hoe gewoon de daden zijn die genoemd worden. Niets ervan vraagt een bijzondere opleiding.","passages":[{"chapter":25,"from":31,"to":46}]},
+{"t":"mc","stage":"Begrip","id":"boek-mattheus_25_lof","kind":"Waar of onwaar","q":"De knecht met twee talenten krijgt dezelfde lof als de knecht met vijf.","options":["Waar","Onwaar"],"answer":0,"exp":"Beiden waren trouw met wat zij kregen (25:21 en 23).","passage":{"chapter":25,"from":21,"to":23}},
+{"t":"mc","stage":"Begrip","id":"boek-mattheus_25_minste","kind":"Meerkeuze","q":"Voor wie zorg je volgens Jezus eigenlijk als je iemand in nood helpt?","options":["Voor Hemzelf","Voor je eigen naam","Voor de machtigen"],"answer":0,"exp":"Wat je aan de minste doet, rekent Jezus als aan Hem gedaan (25:40).","passage":{"chapter":25,"from":40,"to":40}},
+{"t":"mc","stage":"Begrip","id":"boek-mattheus_25_samen","kind":"Denkvraag","q":"Wat hebben de drie verhalen gemeen?","options":["Wachten is hetzelfde als niets doen","Alleen wie veel heeft, telt mee","Hoe je nu leeft doet ertoe als Hij komt"],"answer":2,"exp":"Voorbereid zijn, werken met wat je kreeg en zorgen voor anderen horen bij het wachten.","passage":{"chapter":25,"from":13,"to":13}},
+{"t":"match","stage":"Begrip","id":"boek-mattheus_25_koppel","pairs":[["Extra olie","voorbereid zijn"],["Begraven geld","uit angst niets doen"],["Water geven","zorgen voor iemand in nood"]],"exp":"Elk verhaal heeft een eigen daad of nalatigheid (vers 4, 25 en 35).","passage":{"chapter":25,"from":4,"to":35}},
+{"t":"info","stage":"Verdieping","title":"Daden en geloof","body":"Christenen denken verschillend over wie 'de minste broeders' zijn: volgelingen van Jezus of ieder mens in nood. Veel christenen zien de zorg hier als vrucht van geloof, niet als manier om de redding te verdienen."},
+{"t":"info","stage":"Verdieping","title":"Waar het woord vandaan komt","body":"Ons woord talent, voor een gave, is uit deze gelijkenis ontstaan. In het verhaal zelf gaat het om geld dat van de heer blijft en waar de knechten voor zorgen."},
+{"t":"reflect","stage":"Verdieping","q":"Welke kleine zorg voor iemand zou jij deze week kunnen geven?"}]}

@@ -1,0 +1,292 @@
+{
+ "title": "Jethro geeft raad",
+ "chapter": 18,
+ "book": "Exodus",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Bezoek",
+   "body": "Voor het volk bij de berg is, komt er familie. Jethro, de schoonvader van Mozes, heeft gehoord wat God gedaan heeft. Hij brengt Zippora en de twee zonen mee.",
+   "facts": [
+    {
+     "icon": "family",
+     "label": "Gersom en Eliëzer",
+     "value": "De zonen van Mozes; de namen vertellen zijn verhaal"
+    },
+    {
+     "icon": "people",
+     "label": "Jethro",
+     "value": "Priester in Midian"
+    },
+    {
+     "icon": "book",
+     "label": "Rechtspreken",
+     "value": "Beslissen wie gelijk heeft bij een ruzie of vraag"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-exodus_18_context",
+   "kind": "Meerkeuze",
+   "q": "Wie is Jethro?",
+   "options": [
+    "De schoonvader van Mozes",
+    "Een legeraanvoerder van Amalek",
+    "De broer van Aäron"
+   ],
+   "answer": 0,
+   "exp": "In hoofdstuk 2 en 3 woonde Mozes bij hem in Midian.",
+   "passage": {
+    "chapter": 18,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Exodus 18",
+   "scenes": [
+    {
+     "title": "Een warm weerzien",
+     "ref": "Exodus 18:1-7",
+     "icon": "house",
+     "place": "Midian",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jethro komt met Zippora en de zonen naar de woestijn, bij de berg van God."
+      },
+      {
+       "k": "text",
+       "text": "Mozes gaat hem tegemoet, buigt en kust hem. Ze vragen hoe het gaat en gaan de tent in."
+      }
+     ]
+    },
+    {
+     "title": "Wat God gedaan heeft",
+     "ref": "Exodus 18:8-12",
+     "icon": "heart",
+     "place": "Midian",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes vertelt alles: de farao, de Egyptenaren, de moeite onderweg en de redding."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 18,
+        "from": 11,
+        "to": 11
+       }
+      },
+      {
+       "k": "text",
+       "text": "Jethro is blij en looft de HEER. Hij brengt offers, en Aäron en de leiders eten samen met hem."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe reageert Jethro op het verhaal?",
+       "options": [
+        "Hij is blij en eert de HEER",
+        "Hij vindt het moeilijk te geloven",
+        "Hij wil Zippora weer meenemen"
+       ],
+       "answer": 0,
+       "reply": "Een man van buiten Israël erkent dat de HEER groter is dan alle goden."
+      }
+     ]
+    },
+    {
+     "title": "Van de ochtend tot de avond",
+     "ref": "Exodus 18:13-18",
+     "icon": "people",
+     "place": "Midian",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De volgende dag zit Mozes recht te spreken. De mensen staan de hele dag om hem heen."
+      },
+      {
+       "k": "text",
+       "text": "Jethro vraagt waarom hij dit alleen doet. Mozes zegt dat het volk bij hem komt om God te raadplegen."
+      },
+      {
+       "k": "text",
+       "text": "Jethro is eerlijk: dit is niet goed. Jij en het volk raken uitgeput."
+      }
+     ]
+    },
+    {
+     "title": "Verdeel het werk",
+     "ref": "Exodus 18:19-27",
+     "icon": "hand",
+     "place": "Midian",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jethro raadt Mozes aan het volk de regels van God te leren, en goede mannen te kiezen als leiders over groepen."
+      },
+      {
+       "k": "text",
+       "text": "Ze moeten ontzag voor God hebben, betrouwbaar zijn en niet op oneerlijke winst uit zijn. Kleine zaken doen zij, moeilijke komen bij Mozes."
+      },
+      {
+       "k": "text",
+       "text": "Mozes luistert en doet het. Daarna gaat Jethro terug naar zijn land."
+      },
+      {
+       "k": "ask",
+       "q": "Welke zaken blijven voor Mozes?",
+       "options": [
+        "De moeilijke zaken",
+        "Alle zaken over geld",
+        "Alleen zaken van zijn familie"
+       ],
+       "answer": 0,
+       "reply": "Zo draagt iedereen een deel en blijft Mozes niet alles alleen doen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-exodus_18_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Jethro komt bij Mozes aan",
+    "Mozes vertelt over de redding",
+    "Jethro ziet Mozes rechtspreken",
+    "Mozes kiest leiders uit het volk"
+   ],
+   "exp": "Eerst de aankomst (5), dan het verhaal (8), het rechtspreken (13) en de leiders (25).",
+   "passage": {
+    "chapter": 18,
+    "from": 5,
+    "to": 25
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Welke eigenschappen moeten de nieuwe leiders hebben?",
+   "passages": [
+    {
+     "chapter": 18,
+     "from": 17,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_18_probleem",
+   "kind": "Meerkeuze",
+   "q": "Wat is volgens Jethro het probleem?",
+   "options": [
+    "De taak is te zwaar om alleen te doen",
+    "Mozes kent de wetten van God niet",
+    "Het volk heeft te weinig vragen"
+   ],
+   "answer": 0,
+   "exp": "Mozes en het volk zullen er moe van worden (vers 18).",
+   "passage": {
+    "chapter": 18,
+    "from": 17,
+    "to": 18
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_18_tf",
+   "kind": "Waar of onwaar",
+   "q": "Mozes wijst de raad van zijn schoonvader af.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij luistert en doet wat Jethro zegt (vers 24).",
+   "passage": {
+    "chapter": 18,
+    "from": 24,
+    "to": 24
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_18_eisen",
+   "kind": "Meerkeuze",
+   "q": "Welke mensen moet Mozes kiezen?",
+   "options": [
+    "Rijke mannen met veel vee",
+    "Betrouwbare mannen die ontzag voor God hebben",
+    "De sterkste mannen uit het leger"
+   ],
+   "answer": 1,
+   "exp": "Het gaat om karakter, niet om rijkdom of kracht (vers 21).",
+   "passage": {
+    "chapter": 18,
+    "from": 21,
+    "to": 21
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-exodus_18_koppel",
+   "pairs": [
+    [
+     "Zippora",
+     "komt met haar zonen aan"
+    ],
+    [
+     "Jethro",
+     "brengt offers aan God"
+    ],
+    [
+     "De nieuwe leiders",
+     "beslissen de kleine zaken"
+    ]
+   ],
+   "exp": "Zippora (2), Jethro (12) en de leiders (26).",
+   "passage": {
+    "chapter": 18,
+    "from": 2,
+    "to": 26
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Ook later verdeeld",
+   "body": "In de eerste kerk ontstaat iets vergelijkbaars: de apostelen kunnen niet alles doen en er worden mannen gekozen om te helpen.",
+   "passages": [
+    {
+     "book": "Handelingen",
+     "chapter": 6,
+     "from": 2,
+     "to": 4
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Mozes nam raad aan van iemand van buiten. Van wie vind jij raad aannemen lastig, en waarom?"
+  }
+ ]
+}

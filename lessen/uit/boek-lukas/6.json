@@ -1,0 +1,28 @@
+{"title":"Liefde die verder gaat","chapter":6,"book":"Lukas","steps":[
+{"t":"info","stage":"Context","title":"Spanning en onderwijs","body":"Farizeeën letten scherp op wat Jezus op de sabbat doet. Daarna kiest Hij twaalf apostelen en geeft Hij onderwijs op een vlakke plaats.","facts":[{"icon":"calendar","label":"Sabbat","value":"Rustdag waarop werken niet mocht"},{"icon":"people","label":"Apostel","value":"Iemand die uitgezonden wordt"},{"icon":"mountain","label":"Vlakke plaats","value":"Daarom heet dit wel de veldrede"}]},
+{"t":"mc","stage":"Context","id":"boek-lukas_6_context","kind":"Meerkeuze","q":"Wat betekent het woord apostel?","options":["Iemand die uitgezonden wordt","Iemand die de wet overschrijft","Iemand die offers brengt"],"answer":0,"exp":"Een apostel is een gezondene.","passage":{"chapter":6,"from":13,"to":13}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Lukas 6","scenes":[
+{"title":"Goeddoen op sabbat","ref":"Lukas 6:1-11","icon":"grain","place":null,"visual":"none","beats":[
+{"k":"text","text":"De leerlingen plukken aren op sabbat. Jezus herinnert aan David, en noemt de Mensenzoon Heer van de sabbat."},
+{"k":"text","text":"Op een andere sabbat is er een man met een verschrompelde hand. Jezus vraagt: mag je dan goeddoen of kwaaddoen?"},
+{"k":"text","text":"Hij geneest de hand. De schriftgeleerden en farizeeën worden woedend."}]},
+{"title":"Een nacht gebed","ref":"Lukas 6:12-19","icon":"pray","place":null,"visual":"none","beats":[
+{"k":"text","text":"Jezus bidt op een berg de hele nacht. 's Morgens kiest Hij twaalf leerlingen als apostelen, onder wie Simon Petrus en Judas Iskariot."},
+{"k":"text","text":"Daarna komen mensen van ver om Hem te horen en genezen te worden."}]},
+{"title":"Omgekeerde wereld","ref":"Lukas 6:20-38","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"Jezus noemt armen, hongerigen en huilenden gelukkig. Rijken en verzadigden krijgen een waarschuwing."},
+{"k":"verse","passage":{"chapter":6,"from":27,"to":28}},
+{"k":"text","text":"Liefhebben wie jou liefheeft, doet iedereen. God is goed, ook voor ondankbare mensen. Wees daarom barmhartig zoals Hij."},
+{"k":"ask","q":"Wie is volgens Jezus het voorbeeld van barmhartigheid?","options":["De rijke mensen","De Vader","De schriftgeleerden"],"answer":1,"reply":"Zoals God goed is, zo mogen zijn kinderen zijn."}]},
+{"title":"Balk, boom en huis","ref":"Lukas 6:39-49","icon":"house","place":null,"visual":"none","beats":[
+{"k":"text","text":"Haal eerst de balk uit je eigen oog, zegt Jezus, voor je over een splinter bij een ander begint. Aan de vrucht ken je de boom."},
+{"k":"text","text":"Wie zijn woorden doet, bouwt op rots. Wie alleen luistert, bouwt zonder fundament, en bij hoog water stort het huis in."},
+{"k":"ask","q":"Wat maakt het verschil tussen de twee bouwers?","options":["De een doet wat hij hoort, de ander niet","De een heeft meer geld voor stenen","De een woont ver van de rivier"],"answer":0,"reply":"Allebei horen ze. Het gaat om het doen."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-lukas_6_volgorde","q":"Zet de delen van het hoofdstuk op volgorde","items":["Vragen over de sabbat","Jezus kiest twaalf apostelen","Jezus spreekt over vijanden liefhebben","Jezus vertelt over twee bouwers"],"exp":"Sabbat (1-11), keuze (13), liefde (27) en de bouwers (47-49).","passage":{"chapter":6,"from":1,"to":49}},
+{"t":"read","stage":"Lezen","wise":"Kies een opdracht uit dit stuk die je niet vanzelf zou doen. Wat staat er als reden bij?","passages":[{"chapter":6,"from":27,"to":38}]},
+{"t":"mc","stage":"Begrip","id":"boek-lukas_6_nacht","kind":"Waar of onwaar","q":"Voordat Jezus de twaalf kiest, bidt Hij een nacht lang.","options":["Waar","Onwaar"],"answer":0,"exp":"Lukas vertelt dat Hij de nacht in gebed doorbrengt (6:12-13).","passage":{"chapter":6,"from":12,"to":13}},
+{"t":"mc","stage":"Begrip","id":"boek-lukas_6_splinter","kind":"Meerkeuze","q":"Wat wil Jezus zeggen met de balk en de splinter?","options":["Kijk eerst eerlijk naar je eigen fouten","Help nooit iemand met zijn fouten","Alleen timmerlieden mogen oordelen"],"answer":0,"exp":"Eerst de balk, dan pas de splinter van de ander (6:42).","passage":{"chapter":6,"from":41,"to":42}},
+{"t":"mc","stage":"Begrip","id":"boek-lukas_6_vijand","kind":"Denkvraag","q":"Waarom is alleen je vrienden liefhebben niet bijzonder?","options":["Vriendschap is volgens Jezus verkeerd","Dat doet bijna iedereen al","Vrienden hebben geen liefde nodig"],"answer":1,"exp":"Jezus vraagt een liefde die niet op iets terug rekent (6:32-35).","passage":{"chapter":6,"from":32,"to":35}},
+{"t":"match","stage":"Begrip","id":"boek-lukas_6_koppel","pairs":[["Vrucht","laat zien welke boom het is"],["Rots","horen en ook doen"],["Balk","de eigen fout die je niet ziet"]],"exp":"Beelden uit het slot van de rede (vers 44, 48 en 42).","passage":{"chapter":6,"from":41,"to":49}},
+{"t":"info","stage":"Verdieping","title":"Veldrede en Bergrede","body":"Deze toespraak lijkt sterk op de Bergrede in Mattheüs. Lukas is korter en zet naast 'gelukkig' ook 'wee'. Uitleggers denken verschillend over hoe de twee samenhangen.","passages":[{"book":"Mattheüs","chapter":5,"from":1,"to":12}]},
+{"t":"reflect","stage":"Verdieping","q":"Wie zou jij deze week iets goeds kunnen doen zonder er iets voor terug te verwachten?"}]}

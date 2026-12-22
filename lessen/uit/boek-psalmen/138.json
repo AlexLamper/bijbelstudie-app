@@ -1,0 +1,33 @@
+{"title":"Dank met heel mijn hart","chapter":138,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een danklied van een enkeling","body":"Hier dankt een mens voor verhoring. Verhoren betekent dat God luistert en antwoordt. De blik gaat van de dichter naar alle koningen en weer terug.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van David"},
+  {"icon":"heart","label":"Soort lied","value":"Een danklied met vertrouwen voor later"},
+  {"icon":"crown","label":"Koningen","value":"Ook de machtigen van de aarde komen in beeld"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_138_context","kind":"Meerkeuze","q":"Wat betekent dat God een gebed verhoort?","options":["Dat Hij het vergeet","Dat Hij luistert en antwoordt","Dat Hij het voor later opschrijft"],"answer":1,"exp":"De dichter heeft geroepen en antwoord gekregen.","passage":{"chapter":138,"from":3,"to":3}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 138","scenes":[
+  {"title":"Lof voor ieders ogen","ref":"Psalm 138:1-2","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter dankt met heel zijn hart. Zelfs voor de ogen van de goden zingt hij voor de HEER."},
+   {"k":"text","text":"Hij buigt zich in de richting van Gods heilige tempel en prijst zijn trouw en waarheid. God is zijn woord nagekomen op een grote manier."},
+   {"k":"verse","passage":{"chapter":138,"from":2,"to":2}}]},
+  {"title":"Kracht van binnen","ref":"Psalm 138:3","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan vertelt hij de reden. Op de dag dat hij riep, antwoordde God."},
+   {"k":"text","text":"God gaf hem kracht van binnen. De dichter noemt niet dat meteen alle problemen weg waren."},
+   {"k":"verse","passage":{"chapter":138,"from":3,"to":3}},
+   {"k":"ask","q":"Wat kreeg de dichter toen hij riep?","options":["Kracht om vol te houden","Een leger om te vechten","Rijkdom en een groot huis"],"answer":0,"reply":"God versterkte hem van binnen."}]},
+  {"title":"Alle koningen","ref":"Psalm 138:4-6","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dank wordt wijder: eens zullen alle koningen van de aarde de HEER loven, als zij zijn woorden horen."},
+   {"k":"text","text":"God is hoog verheven, en toch ziet Hij wie nederig is. De trotse kent Hij van een afstand."},
+   {"k":"verse","passage":{"chapter":138,"from":6,"to":6}},
+   {"k":"ask","q":"Wat is verrassend aan de grote God in deze psalm?","options":["Hij let alleen op koningen","Hij houdt trotse mensen dicht bij zich","Hij heeft oog voor wie klein en nederig is"],"answer":2,"reply":"Zijn hoogheid maakt Hem niet blind voor de kleine mens."}]},
+  {"title":"Door de nood heen","ref":"Psalm 138:7-8","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter kijkt vooruit. Ook als hij midden in de nood loopt, houdt God hem in leven en beschermt Hij hem tegen vijanden."},
+   {"k":"text","text":"Hij vertrouwt dat God zijn werk voor hem afmaakt. Toch bidt hij erbij: laat het werk van uw handen niet los."},
+   {"k":"verse","passage":{"chapter":138,"from":8,"to":8}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_138_volgorde","q":"Zet de gedachten van de psalm in de goede volgorde","items":["Danken met heel het hart","God gaf antwoord en kracht","Koningen zullen God loven","God maakt zijn werk af"],"exp":"Van persoonlijke dank (1-3) naar de wereld (4-6) en de toekomst (7-8).","passage":{"chapter":138,"from":1,"to":8}},
+ {"t":"read","stage":"Lezen","wise":"Let op wat al gebeurd is en wat de dichter nog verwacht.","passages":[{"chapter":138,"from":1,"to":8}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_138_waar","kind":"Waar of onwaar","q":"Na zijn verhoring verwacht de dichter nooit meer in nood te komen.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij spreekt over wandelen midden in benauwdheid, met God erbij.","passage":{"chapter":138,"from":7,"to":7}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_138_grond","kind":"Meerkeuze","q":"Waarop rust het vertrouwen voor de toekomst?","options":["Op de eigen slimheid van de dichter","Op Gods trouwe liefde die blijft","Op de steun van koningen"],"answer":1,"exp":"Wie God gisteren trouw vond, rekent daar morgen ook op.","passage":{"chapter":138,"from":8,"to":8}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_138_bidden","kind":"Denkvraag","q":"Waarom bidt de dichter nog, terwijl hij zeker is?","options":["Vertrouwen en bidden horen bij elkaar","Hij gelooft zijn eigen woorden niet","Hij wil God opdrachten geven"],"answer":0,"exp":"Juist wie vertrouwt, vraagt God om niet los te laten.","passage":{"chapter":138,"from":8,"to":8}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_138_koppel","pairs":[["De nederige","God ziet hem aan"],["De trotse","op afstand gekend"],["De dichter","kracht gekregen"]],"exp":"God kijkt anders dan mensen naar hoog en laag.","passage":{"chapter":138,"from":3,"to":6}},
+ {"t":"info","stage":"Verdieping","title":"Hoog en toch dichtbij","body":"Ook de profeet Jesaja zet deze twee naast elkaar. De Verhevene zegt dat Hij in de hoogte woont, en ook bij wie gebroken en nederig is van geest, om die nieuw leven te geven.","passages":[{"book":"Jesaja","chapter":57,"from":15,"to":15}]},
+ {"t":"reflect","stage":"Verdieping","q":"Waarvoor zou jij met heel je hart willen danken?"}]}

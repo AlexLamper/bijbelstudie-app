@@ -1,0 +1,30 @@
+{"title":"Eerlijk recht, rust en feesten","chapter":23,"book":"Exodus","steps":[
+{"t":"info","stage":"Context","title":"Van rechtbank tot feestkalender","body":"Dit hoofdstuk rondt de regels bij de Sinaï af. Het begint bij eerlijk rechtspreken, gaat over rust en feesten en eindigt met een belofte voor de reis.","facts":[{"icon":"warning","label":"Getuige","value":"Iemand die bij een rechtszaak vertelt wat er gebeurd is"},{"icon":"calendar","label":"Feesten","value":"Vaste momenten in het jaar om God te danken"},{"icon":"road","label":"Reis","value":"Het beloofde land ligt nog voor hen"}]},
+{"t":"mc","stage":"Context","id":"boek-exodus_23_context","kind":"Meerkeuze","q":"Wat doet een getuige?","options":["Hij spreekt het vonnis uit","Hij vertelt bij een zaak wat er gebeurd is","Hij brengt het offer"],"answer":1,"exp":"Een getuige vertelt wat hij weet. Daarom is eerlijkheid zo belangrijk.","passage":{"chapter":23,"from":1,"to":2}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Exodus 23","scenes":[
+{"title":"Niet met de massa mee","ref":"Exodus 23:1-9","icon":"crowd","place":null,"visual":"none","beats":[
+{"k":"text","text":"Verspreid geen vals gerucht. En buig het recht niet omdat de meeste mensen iets anders willen."},
+{"k":"text","text":"Je mag een arme niet voortrekken, maar hem ook geen recht onthouden. Geschenken aan een rechter zijn verboden, want die maken blind."},
+{"k":"ask","q":"Waarom mag een rechter geen geschenk aannemen?","options":["Het geschenk maakt hem partijdig","Geschenken zijn alleen voor priesters","Hij moet dan belasting betalen"],"answer":0,"reply":"Wie iets krijgt, ziet de zaak niet meer scherp."}]},
+{"title":"De ezel van je vijand","ref":"Exodus 23:4-5","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"Midden in de regels over recht staat iets opvallends. Zie je het verdwaalde dier van je vijand, breng het dan terug."},
+{"k":"verse","passage":{"chapter":23,"from":5,"to":5}},
+{"k":"text","text":"Ligt zijn ezel onder de last, dan help je mee. Ruzie is geen reden om weg te kijken."}]},
+{"title":"Rust en drie feesten","ref":"Exodus 23:10-19","icon":"calendar","place":null,"visual":"none","beats":[
+{"k":"text","text":"Zes jaar zaait Israël, het zevende jaar rust het land. Wat dan groeit, is voor de armen en de dieren."},
+{"k":"text","text":"Ook de zevende dag is rust, zodat dieren, knechten en vreemdelingen op adem komen."},
+{"k":"text","text":"Drie keer per jaar is er feest: bij de ongezuurde broden, bij de eerste oogst en bij de inzameling aan het eind van het jaar."},
+{"k":"ask","q":"Voor wie is de opbrengst in het zevende jaar?","options":["Voor de koning","Voor de armen en de dieren","Voor wie het hardst werkt"],"answer":1,"reply":"De rust van het land is goed nieuws voor wie zelf niets heeft."}]},
+{"title":"Een Engel gaat voorop","ref":"Exodus 23:20-33","icon":"road","place":null,"visual":"none","beats":[
+{"k":"text","text":"God belooft een Engel die het volk beschermt en naar de plaats brengt die Hij heeft klaargemaakt. Israël moet naar Zijn stem luisteren."},
+{"k":"verse","passage":{"chapter":23,"from":20,"to":20}},
+{"k":"text","text":"De volken in het land worden niet in een jaar verdreven. Anders zou het land leeg raken en kwamen er te veel wilde dieren."},
+{"k":"text","text":"Israël mag de goden van die volken niet dienen. Dat zou een valstrik voor hen worden."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-exodus_23_volgorde","q":"In welke volgorde komen de onderwerpen langs?","items":["Eerlijk rechtspreken","Rust voor land en mensen","Drie feesten per jaar","De belofte van de Engel"],"exp":"Eerst het recht (1-9), dan de rust (10-13), de feesten (14-19) en de Engel (20-33).","passage":{"chapter":23,"from":1,"to":33}},
+{"t":"read","stage":"Lezen","wise":"Kijk bij elke regel wie er beter van wordt: soms iemand van wie je het niet verwacht.","passages":[{"chapter":23,"from":1,"to":12}]},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_23_vijand","kind":"Denkvraag","q":"Wat leert de regel over de ezel van je vijand?","options":["Dieren zijn belangrijker dan mensen","Help ook iemand met wie je ruzie hebt","Een vijand mag je dier houden"],"answer":1,"exp":"De hulp mag niet afhangen van hoe je over de eigenaar denkt (23:4-5).","passage":{"chapter":23,"from":4,"to":5}},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_23_langzaam","kind":"Meerkeuze","q":"Waarom krijgt Israël het land niet in een keer?","options":["Het volk moet eerst een stad bouwen","Mozes wil eerst terug naar Egypte","Anders wordt het land woest en vol wild"],"answer":2,"exp":"God verdrijft de volken stap voor stap, tot Israël groot genoeg is (23:29-30).","passage":{"chapter":23,"from":29,"to":30}},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_23_recht","kind":"Waar of onwaar","q":"Als de meeste mensen iets onrechtvaardigs willen, mag een getuige daarin meegaan.","options":["Waar","Onwaar"],"answer":1,"exp":"Je mag de menigte niet volgen om het recht te buigen (23:2).","passage":{"chapter":23,"from":2,"to":2}},
+{"t":"match","stage":"Begrip","id":"boek-exodus_23_koppel","pairs":[["De zevende dag","dieren en knechten rusten"],["Het zevende jaar","het land blijft braak liggen"],["De Engel","beschermt het volk onderweg"]],"exp":"Rust voor dag en jaar, en bescherming voor de reis (23:11, 12, 20).","passage":{"chapter":23,"from":10,"to":20}},
+{"t":"info","stage":"Verdieping","title":"Weten hoe het voelt","body":"Ook hier klinkt het: onderdruk de vreemdeling niet. God voegt eraan toe dat Israël zelf weet wat een vreemdeling meemaakt. De eigen pijn van Egypte moet zachtheid opleveren, geen hardheid.","passages":[{"book":"Exodus","chapter":23,"from":9,"to":9}]},
+{"t":"reflect","stage":"Verdieping","q":"Wanneer vind jij het moeilijk om tegen de mening van de groep in te gaan?"}]}

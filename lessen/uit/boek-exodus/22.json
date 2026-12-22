@@ -1,0 +1,29 @@
+{"title":"Schade goedmaken, zwakken beschermen","chapter":22,"book":"Exodus","steps":[
+{"t":"info","stage":"Context","title":"Regels voor gewone dagen","body":"Na de Tien Geboden volgen regels voor het dagelijks leven. Ze gaan over vee, velden en geld. Een volk dat slaaf was, leert nu eerlijk samen te leven.","facts":[{"icon":"grain","label":"Bezit","value":"Vee en graan zijn voor veel gezinnen hun inkomen"},{"icon":"hand","label":"Vergoeden","value":"Wie schade doet, moet die goedmaken"},{"icon":"heart","label":"Ook","value":"Bijzondere aandacht voor mensen die weinig bescherming hebben"}]},
+{"t":"mc","stage":"Context","id":"boek-exodus_22_context","kind":"Meerkeuze","q":"Wat moet iemand doen die een ander schade toebrengt?","options":["Die schade goedmaken","Een jaar het land verlaten","Alleen zeggen dat het hem spijt"],"answer":0,"exp":"In deze regels staat vergoeden voorop: wie schade doet, geeft iets terug.","passage":{"chapter":22,"from":5,"to":6}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Exodus 22","scenes":[
+{"title":"Meer teruggeven dan je nam","ref":"Exodus 22:1-6","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"Wie een dier steelt en het slacht of verkoopt, moet veel meer teruggeven: vijf runderen voor een os, vier schapen voor een stuk klein vee."},
+{"k":"text","text":"Ook ongelukken tellen. Laat je dier grazen op het land van een ander, of steek je een brand aan die zijn koren verteert, dan vergoed je dat."},
+{"k":"ask","q":"Wat gebeurt er als jouw vuur het koren van een ander verbrandt?","options":["Niets, want het was een ongeluk","Je moet de schade volledig vergoeden","De ander mag jouw huis verbranden"],"answer":1,"reply":"Wie de brand aanstak, betaalt de schade. Ook zonder kwade bedoeling ben je verantwoordelijk."}]},
+{"title":"Passen op andermans spullen","ref":"Exodus 22:7-15","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"Soms bewaar je geld, spullen of een dier voor iemand anders. Raakt er iets weg, dan moet duidelijk worden of jij er zelf aan hebt gezeten."},
+{"k":"text","text":"Als niemand iets zag, legt de bewaarder een eed voor de HEER af. Is een dier gestolen bij hem, dan betaalt hij wel."},
+{"k":"text","text":"Leen je een dier en gaat het dood terwijl de eigenaar er niet bij is, dan vergoed je het. Was de eigenaar erbij, dan niet."}]},
+{"title":"Vreemdeling, weduwe en wees","ref":"Exodus 22:21-24","icon":"family","place":null,"visual":"none","beats":[
+{"k":"text","text":"De toon verandert. Israël mag een vreemdeling niet onderdrukken. De reden komt uit hun eigen verleden."},
+{"k":"verse","passage":{"chapter":22,"from":21,"to":21}},
+{"k":"text","text":"Ook een weduwe en een wees mag niemand slecht behandelen. Roepen zij tot God, dan hoort Hij hen en straft Hij zwaar."},
+{"k":"ask","q":"Waarom moet Israël goed zijn voor vreemdelingen?","options":["Vreemdelingen brengen veel rijkdom mee","Ze zijn zelf vreemdelingen geweest","De farao heeft daarom gevraagd"],"answer":1,"reply":"Israël weet uit Egypte hoe het voelt om buitenstaander te zijn."}]},
+{"title":"De mantel voor de nacht","ref":"Exodus 22:25-31","icon":"bed","place":null,"visual":"none","beats":[
+{"k":"text","text":"Leen je geld aan een arme, dan mag je geen woeker vragen. Woeker is rente die iemand uitperst."},
+{"k":"text","text":"Neem je een mantel als onderpand, geef die dan terug voor zonsondergang. Het is misschien het enige waar hij onder slaapt."},
+{"k":"verse","passage":{"chapter":22,"from":27,"to":27}},
+{"k":"text","text":"Tot slot: Israël geeft God wat Hem toekomt en is een heilig volk, apart voor Hem."}]}]},
+{"t":"read","stage":"Lezen","wise":"Let in deze verzen op de redenen die erbij staan. Sommige regels leggen uit waarom ze er zijn.","passages":[{"chapter":22,"from":21,"to":27}]},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_22_mantel","kind":"Meerkeuze","q":"Waarom moet de mantel voor de avond terug?","options":["De eigenaar heeft die 's nachts nodig","Een mantel in huis brengt ongeluk","De priester wil de mantel controleren"],"answer":0,"exp":"Voor een arme is de mantel ook zijn deken (22:27).","passage":{"chapter":22,"from":26,"to":27}},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_22_genadig","kind":"Denkvraag","q":"Wat laat het slot van de mantelregel over God zien?","options":["Hij let vooral op de rijken","Hij bemoeit zich niet met geldzaken","Hij hoort de arme, want Hij is genadig"],"answer":2,"exp":"God zegt dat Hij het roepen van de arme hoort, omdat Hij genadig is (22:27).","passage":{"chapter":22,"from":27,"to":27}},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_22_leen","kind":"Waar of onwaar","q":"Wie een geleend dier verliest terwijl de eigenaar erbij is, hoeft het niet te vergoeden.","options":["Waar","Onwaar"],"answer":0,"exp":"Is de eigenaar erbij, dan hoeft de lener niet te betalen (22:15).","passage":{"chapter":22,"from":14,"to":15}},
+{"t":"match","stage":"Begrip","id":"boek-exodus_22_koppel","pairs":[["Een dief die een os slacht","geeft vijf runderen terug"],["Een geldlener met een arme","vraagt geen woeker"],["Wie een brand aansteekt","vergoedt de schade"]],"exp":"Stelen, lenen en brand: steeds wordt de ander beschermd (22:1, 6, 25).","passage":{"chapter":22,"from":1,"to":25}},
+{"t":"info","stage":"Verdieping","title":"Recht met een hart","body":"Tussen regels over schade staat opeens God zelf: Hij luistert naar wie geen helper heeft. Voor Israël is eerlijk zijn dus meer dan de boete betalen. Het gaat ook om hoe je met kwetsbare mensen omgaat.","passages":[{"book":"Exodus","chapter":22,"from":22,"to":23}]},
+{"t":"reflect","stage":"Verdieping","q":"Welke mensen in jouw omgeving hebben weinig iemand die voor hen opkomt?"}]}

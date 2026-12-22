@@ -1,0 +1,297 @@
+{
+ "title": "Water en strijd bij Rafidim",
+ "chapter": 17,
+ "book": "Exodus",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Twee gevaren",
+   "body": "Het volk komt in Rafidim. Daar is geen water, en later wordt het ook nog aangevallen. In beide verhalen speelt de staf van Mozes een rol.",
+   "facts": [
+    {
+     "icon": "water",
+     "label": "Rafidim",
+     "value": "De plek waar het kamp staat"
+    },
+    {
+     "icon": "warning",
+     "label": "Amalek",
+     "value": "Een volk dat Israël aanvalt"
+    },
+    {
+     "icon": "people",
+     "label": "Jozua",
+     "value": "Voert het leger aan; hier komt hij voor het eerst voor"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-exodus_17_context",
+   "kind": "Meerkeuze",
+   "q": "Hoe zorgde God eerder voor eten?",
+   "options": [
+    "Met manna en kwartels",
+    "Met graan uit Egypte",
+    "Met vruchten uit Kanaän"
+   ],
+   "answer": 0,
+   "exp": "Voor de honger kwam er brood uit de hemel. Nu is er dorst.",
+   "passage": {
+    "chapter": 17,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Exodus 17",
+   "scenes": [
+    {
+     "title": "Geen water",
+     "ref": "Exodus 17:1-4",
+     "icon": "desert",
+     "place": "Rephidim",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het volk maakt ruzie met Mozes: geef ons water. Ze vragen waarom hij hen uit Egypte heeft gehaald om te sterven van de dorst."
+      },
+      {
+       "k": "text",
+       "text": "Mozes zegt dat ze God op de proef stellen. Hij roept tot God: straks stenigen ze mij."
+      }
+     ]
+    },
+    {
+     "title": "Water uit de rots",
+     "ref": "Exodus 17:5-7",
+     "icon": "water",
+     "place": "Berg Horeb",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt dat Mozes met enkele leiders vooruit moet gaan, met de staf in zijn hand."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 17,
+        "from": 6,
+        "to": 6
+       }
+      },
+      {
+       "k": "text",
+       "text": "De plaats krijgt de namen Massa en Meriba: proef en ruzie. Het volk had gevraagd of de HEER wel bij hen was."
+      },
+      {
+       "k": "ask",
+       "q": "Wat was de echte vraag achter de ruzie?",
+       "options": [
+        "Is de HEER bij ons of niet",
+        "Wie krijgt als eerste water",
+        "Wanneer komen we in Egypte"
+       ],
+       "answer": 0,
+       "reply": "Dat staat in vers 7. Na alle wonderen twijfelen ze daaraan."
+      }
+     ]
+    },
+    {
+     "title": "Amalek valt aan",
+     "ref": "Exodus 17:8-13",
+     "icon": "warning",
+     "place": "Rephidim",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes zegt tegen Jozua dat hij mannen moet kiezen om te vechten. Zelf gaat hij op een heuvel staan met de staf van God."
+      },
+      {
+       "k": "text",
+       "text": "Zolang Mozes zijn hand omhooghoudt, wint Israël. Laat hij die zakken, dan wint Amalek."
+      },
+      {
+       "k": "text",
+       "text": "Zijn armen worden moe. Aäron en Hur zetten hem op een steen en houden elk een hand omhoog tot de zon ondergaat."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doen Aäron en Hur voor Mozes?",
+       "options": [
+        "Ze ondersteunen zijn handen",
+        "Ze nemen de staf van hem over",
+        "Ze leiden het leger in het dal"
+       ],
+       "answer": 0,
+       "reply": "Mozes hoeft het niet alleen vol te houden."
+      }
+     ]
+    },
+    {
+     "title": "De HEER is mijn banier",
+     "ref": "Exodus 17:14-16",
+     "icon": "mountain",
+     "place": "Rephidim",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes moet de overwinning opschrijven en aan Jozua doorgeven."
+      },
+      {
+       "k": "text",
+       "text": "Hij bouwt een altaar en noemt het: de HEER is mijn banier. Een banier is een vaandel waar soldaten zich achter verzamelen."
+      },
+      {
+       "k": "text",
+       "text": "De strijd tegen Amalek is daarmee nog niet voorbij."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-exodus_17_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Het volk maakt ruzie over water",
+    "Mozes slaat op de rots",
+    "Amalek begint een strijd",
+    "Mozes bouwt een altaar"
+   ],
+   "exp": "Eerst de dorst (2), dan de rots (6), de aanval (8) en het altaar (15).",
+   "passage": {
+    "chapter": 17,
+    "from": 2,
+    "to": 15
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Wie helpt wie in het tweede stuk?",
+   "passages": [
+    {
+     "chapter": 17,
+     "from": 5,
+     "to": 7
+    },
+    {
+     "chapter": 17,
+     "from": 8,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_17_rots",
+   "kind": "Meerkeuze",
+   "q": "Hoe krijgt het volk water?",
+   "options": [
+    "Mozes slaat met zijn staf op de rots",
+    "Jozua graaft een put bij de heuvel",
+    "Er valt regen uit de wolkzuil"
+   ],
+   "answer": 0,
+   "exp": "God staat daar voor hem en er komt water uit de rots (vers 6).",
+   "passage": {
+    "chapter": 17,
+    "from": 5,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_17_tf",
+   "kind": "Waar of onwaar",
+   "q": "Israël wint steeds, ook als Mozes zijn hand laat zakken.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Met de hand omlaag krijgt Amalek de overhand (vers 11).",
+   "passage": {
+    "chapter": 17,
+    "from": 11,
+    "to": 11
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_17_denk",
+   "kind": "Denkvraag",
+   "q": "Wat wil de naam van het altaar zeggen?",
+   "options": [
+    "Dat Israël zijn overwinning aan de HEER dankt",
+    "Dat Jozua de beste strijder is",
+    "Dat Mozes een nieuw leger wil vormen"
+   ],
+   "answer": 0,
+   "exp": "Niet een mens krijgt de eer (vers 15).",
+   "passage": {
+    "chapter": 17,
+    "from": 15,
+    "to": 15
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-exodus_17_koppel",
+   "pairs": [
+    [
+     "Jozua",
+     "voert de strijd aan"
+    ],
+    [
+     "Hur",
+     "houdt een arm van Mozes omhoog"
+    ],
+    [
+     "Massa en Meriba",
+     "herinneren aan de ruzie"
+    ]
+   ],
+   "exp": "Jozua (10), Hur (12) en de plaatsnamen (7).",
+   "passage": {
+    "chapter": 17,
+    "from": 7,
+    "to": 12
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "De rots",
+   "body": "Paulus schrijft over deze reis dat het volk dronk uit een geestelijke rots, en zegt dat die rots Christus was.",
+   "passages": [
+    {
+     "book": "1 Korinthe",
+     "chapter": 10,
+     "from": 3,
+     "to": 4
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Mozes had Aäron en Hur nodig. Bij wie kun jij aankloppen als je armen moe worden?"
+  }
+ ]
+}

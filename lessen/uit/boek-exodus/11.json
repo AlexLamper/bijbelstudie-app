@@ -1,0 +1,266 @@
+{
+ "title": "De laatste plaag aangekondigd",
+ "chapter": 11,
+ "book": "Exodus",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Nog een keer",
+   "body": "Negen plagen zijn voorbij en de farao heeft Mozes weggestuurd. Dit korte hoofdstuk kondigt de laatste en zwaarste plaag aan. De uitvoering volgt in hoofdstuk 12.",
+   "facts": [
+    {
+     "icon": "family",
+     "label": "Eerstgeborene",
+     "value": "Het oudste kind; in die tijd heel belangrijk voor een gezin"
+    },
+    {
+     "icon": "calendar",
+     "label": "Tijdstip",
+     "value": "De ramp wordt aangekondigd voor middernacht"
+    },
+    {
+     "icon": "warning",
+     "label": "Ernst",
+     "value": "Dit treft elk Egyptisch huis"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-exodus_11_context",
+   "kind": "Meerkeuze",
+   "q": "Wat had de farao aan het eind van hoofdstuk 10 tegen Mozes gezegd?",
+   "options": [
+    "Dat Mozes zou sterven als hij weer voor hem verscheen",
+    "Dat het volk de volgende morgen mocht vertrekken",
+    "Dat Mozes voortaan zijn raadgever moest worden"
+   ],
+   "answer": 0,
+   "exp": "Voordat Mozes weggaat, heeft hij nog één boodschap.",
+   "passage": {
+    "chapter": 11,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Exodus 11",
+   "scenes": [
+    {
+     "title": "Nog één plaag",
+     "ref": "Exodus 11:1",
+     "icon": "warning",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt tegen Mozes dat er nog één plaag komt. Daarna zal de farao het volk laten gaan."
+      },
+      {
+       "k": "text",
+       "text": "Hij zal hen dan zelfs met haast wegjagen."
+      }
+     ]
+    },
+    {
+     "title": "Vragen aan de buren",
+     "ref": "Exodus 11:2-3",
+     "icon": "hand",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het volk moet bij de buren zilveren en gouden voorwerpen vragen."
+      },
+      {
+       "k": "text",
+       "text": "God zorgt dat de Egyptenaren goed over Israël denken. Ook Mozes staat hoog aangeschreven, bij de dienaren van de farao en bij de mensen."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe kijken veel Egyptenaren nu naar Mozes?",
+       "options": [
+        "Met groot ontzag",
+        "Alsof hij niets voorstelt",
+        "Ze kennen hem niet"
+       ],
+       "answer": 0,
+       "reply": "De farao blijft weigeren, maar om hem heen is de houding veranderd."
+      }
+     ]
+    },
+    {
+     "title": "De aankondiging",
+     "ref": "Exodus 11:4-6",
+     "icon": "crown",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes zegt tegen de farao dat de HEER rond middernacht door Egypte zal gaan."
+      },
+      {
+       "k": "text",
+       "text": "Elke eerstgeborene zal sterven, van de troonopvolger tot het kind van de armste slavin, en ook van het vee."
+      },
+      {
+       "k": "text",
+       "text": "Er zal een geschreeuw van verdriet zijn zoals nooit eerder."
+      }
+     ]
+    },
+    {
+     "title": "Een scheiding",
+     "ref": "Exodus 11:7-10",
+     "icon": "house",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Bij Israël zal het stil en veilig zijn: nog geen hond zal tegen hen grommen."
+      },
+      {
+       "k": "text",
+       "text": "Mozes zegt dat de dienaren van de farao zelf zullen komen vragen of het volk wil vertrekken. Dan gaat hij boos weg."
+      },
+      {
+       "k": "text",
+       "text": "Het hoofdstuk kijkt terug: ondanks alle wonderen liet de farao het volk niet gaan."
+      },
+      {
+       "k": "ask",
+       "q": "Wie zullen volgens Mozes om het vertrek gaan vragen?",
+       "options": [
+        "De oudsten van Israël",
+        "De dienaren van de farao",
+        "De tovenaars uit Midian"
+       ],
+       "answer": 1,
+       "reply": "Degenen die bij de koning horen, zullen voor Mozes buigen en vragen of hij weggaat."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op wie er allemaal door de aangekondigde plaag geraakt worden.",
+   "passages": [
+    {
+     "chapter": 11,
+     "from": 4,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_11_na",
+   "kind": "Meerkeuze",
+   "q": "Wat zal er volgens God na deze plaag gebeuren?",
+   "options": [
+    "De farao laat het volk gaan",
+    "De farao verzamelt nieuwe tovenaars",
+    "Het volk moet nog een jaar werken"
+   ],
+   "answer": 0,
+   "exp": "Hij zal hen zelfs wegsturen (vers 1).",
+   "passage": {
+    "chapter": 11,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_11_tf",
+   "kind": "Waar of onwaar",
+   "q": "De plaag treft alleen de familie van de farao.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Ze treft alle eerstgeborenen, van de hoogste tot de laagste, en ook het vee (vers 5).",
+   "passage": {
+    "chapter": 11,
+    "from": 4,
+    "to": 5
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_11_denk",
+   "kind": "Denkvraag",
+   "q": "Wat wil God met het verschil tussen Egypte en Israël laten weten?",
+   "options": [
+    "Dat Israël sterker is in de strijd",
+    "Dat Hij zelf onderscheid maakt tussen die twee",
+    "Dat de Egyptenaren slechte honden houden"
+   ],
+   "answer": 1,
+   "exp": "Vers 7 zegt dat zij zo zullen weten dat de HEER dit onderscheid maakt.",
+   "passage": {
+    "chapter": 11,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-exodus_11_koppel",
+   "pairs": [
+    [
+     "Mozes",
+     "gaat boos bij de farao weg"
+    ],
+    [
+     "Het volk",
+     "vraagt zilver en goud"
+    ],
+    [
+     "De farao",
+     "blijft weigeren"
+    ]
+   ],
+   "exp": "Mozes (8), het volk (2) en de farao (10).",
+   "passage": {
+    "chapter": 11,
+    "from": 2,
+    "to": 10
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een oud bevel komt terug",
+   "body": "Aan het begin van het boek liet een farao de zonen van Israël in de rivier gooien. En God noemde Israël zijn eerstgeboren zoon. Tegen die achtergrond had Mozes de farao al gewaarschuwd.",
+   "passages": [
+    {
+     "book": "Exodus",
+     "chapter": 4,
+     "from": 22,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Dit is een zwaar hoofdstuk over oordeel. Welke vraag roept het bij jou op?"
+  }
+ ]
+}

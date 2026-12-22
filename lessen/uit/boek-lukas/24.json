@@ -1,0 +1,30 @@
+{"title":"Onderweg gaan de ogen open","chapter":24,"book":"Lukas","steps":[
+{"t":"info","stage":"Context","title":"De eerste dag van de week","body":"Jezus is begraven en de sabbat is voorbij. Niemand verwacht wat er nu komt. De vrouwen gaan naar het graf om zijn lichaam te verzorgen.","facts":[{"icon":"calendar","label":"Eerste dag","value":"Voor christenen later de zondag"},{"icon":"road","label":"Emmaüs","value":"Een dorp niet ver van Jeruzalem"}]},
+{"t":"mc","stage":"Context","id":"boek-lukas_24_context","kind":"Meerkeuze","q":"Met welk doel gaan de vrouwen naar het graf?","options":["Om de steen te verzegelen","Om het dode lichaam te verzorgen","Om op de leerlingen te wachten"],"answer":1,"exp":"Zij nemen de kruiden mee die zij hebben klaargemaakt. Zij rekenen op een dode, niet op een levende.","passage":{"chapter":24,"from":1,"to":1}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Lukas 24","scenes":[
+{"title":"Een leeg graf","ref":"Lukas 24:1-12","icon":"search","place":"Jeruzalem","visual":"photo","beats":[
+{"k":"text","text":"De steen is weggerold en het lichaam is er niet. Twee mannen in stralende kleren staan bij de vrouwen."},
+{"k":"verse","passage":{"chapter":24,"from":5,"to":7}},
+{"k":"text","text":"De vrouwen herinneren zich de woorden van Jezus en vertellen alles. De apostelen vinden het onzin. Petrus rent toch naar het graf en ziet alleen de doeken."},
+{"k":"ask","q":"Hoe reageren de apostelen eerst op het bericht van de vrouwen?","options":["Zij geloven hen niet","Zij vieren meteen feest","Zij gaan naar Pilatus"],"answer":0,"reply":"Ook de eerste leerlingen waren niet snel overtuigd."}]},
+{"title":"Een vreemdeling loopt mee","ref":"Lukas 24:13-27","icon":"road","place":"Emmaüs","visual":"map","mapPlaces":["Jeruzalem"],"beats":[
+{"k":"text","text":"Twee leerlingen lopen naar Emmaüs. Jezus komt naast hen lopen, maar zij herkennen Hem niet."},
+{"k":"text","text":"Verdrietig vertellen zij wat er gebeurd is. Zij hadden gehoopt dat Hij Israël zou verlossen."},
+{"k":"text","text":"Jezus legt hun uit, te beginnen bij Mozes en alle profeten, dat de Christus moest lijden en zo in zijn heerlijkheid binnengaan."}]},
+{"title":"Bij het breken van het brood","ref":"Lukas 24:28-35","icon":"food","place":"Emmaüs","visual":"none","beats":[
+{"k":"text","text":"Het wordt avond en zij vragen Hem te blijven. Aan tafel neemt Hij het brood, dankt, breekt het en geeft het hun."},
+{"k":"verse","passage":{"chapter":24,"from":31,"to":32}},
+{"k":"text","text":"Nog op hetzelfde uur gaan zij terug naar Jeruzalem. Daar horen zij dat de Heer echt is opgestaan."},
+{"k":"ask","q":"Op welk moment herkennen de twee Jezus?","options":["Als Hij onderweg bij hen komt","Als Hij het brood breekt en geeft","Als zij weer in Jeruzalem zijn"],"answer":1,"reply":"Daarna kijken zij terug: onderweg brandde hun hart al."}]},
+{"title":"Vrede voor jullie","ref":"Lukas 24:36-53","icon":"heart","place":"Bethanië","visual":"none","beats":[
+{"k":"text","text":"Jezus staat plotseling in hun midden en wenst hun vrede. Zij denken dat zij een geest zien. Hij laat zijn handen en voeten zien en eet een stuk vis."},
+{"k":"text","text":"Hij opent hun verstand voor de Schriften. In zijn naam moet aan alle volken bekering en vergeving verkondigd worden. Zij zijn getuigen, maar moeten eerst wachten op kracht van boven."},
+{"k":"text","text":"Bij Bethanië zegent Hij hen en gaat van hen heen naar de hemel. Zij keren vol blijdschap terug en loven God in de tempel."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-lukas_24_volgorde","q":"Zet deze dag in de goede volgorde","items":["De vrouwen vinden het graf leeg","Twee leerlingen lopen naar Emmaüs","Jezus breekt het brood","Jezus verschijnt aan de groep"],"exp":"Graf (1-12), weg (13-27), maaltijd (28-32), verschijning (36-43).","passage":{"chapter":24,"from":1,"to":43}},
+{"t":"read","stage":"Lezen","wise":"Loop de weg naar Emmaüs mee. Let op hoe de stemming van de twee verandert.","passages":[{"chapter":24,"from":13,"to":35}]},
+{"t":"mc","stage":"Begrip","id":"boek-lukas_24_geest","kind":"Meerkeuze","q":"Waarom eet Jezus een stuk vis waar zij bij zijn?","options":["Omdat het Pascha weer begint","Om te laten zien dat Hij geen geest is","Omdat de leerlingen honger hebben"],"answer":1,"exp":"Hij wil laten zien dat Hij het echt zelf is, met een lichaam (24:39-43).","passage":{"chapter":24,"from":37,"to":43}},
+{"t":"mc","stage":"Begrip","id":"boek-lukas_24_waar","kind":"Waar of onwaar","q":"De twee op weg naar Emmaüs herkennen Jezus direct als Hij bij hen komt.","options":["Waar","Onwaar"],"answer":1,"exp":"Hun ogen werden gehouden, zodat zij Hem eerst niet herkenden (24:16).","passage":{"chapter":24,"from":15,"to":16}},
+{"t":"mc","stage":"Begrip","id":"boek-lukas_24_denk","kind":"Denkvraag","q":"Hoe helpt Jezus de leerlingen begrijpen waarom Hij moest lijden?","options":["Door hun de Schriften uit te leggen","Door Pilatus te laten spreken","Door het graf te sluiten"],"answer":0,"exp":"Onderweg en later in Jeruzalem wijst Hij naar Mozes, de profeten en de psalmen (24:27 en 44).","passage":{"chapter":24,"from":44,"to":46}},
+{"t":"match","stage":"Begrip","id":"boek-lukas_24_koppel","pairs":[["Petrus","ziet de linnen doeken"],["Kleopas","praat met de vreemdeling"],["De vrouwen","brengen het bericht"]],"exp":"Zie vers 9, vers 12 en vers 18.","passage":{"chapter":24,"from":9,"to":18}},
+{"t":"info","stage":"Verdieping","title":"Het vervolg","body":"Lukas schreef nog een tweede boek: Handelingen. Dat begint waar dit hoofdstuk stopt, bij het wachten in Jeruzalem op de beloofde kracht.","passages":[{"book":"Handelingen","chapter":1,"from":1,"to":4}]},
+{"t":"reflect","stage":"Verdieping","q":"Heb jij pas achteraf gemerkt dat iets belangrijks al gaande was, zoals de twee op de weg? Wanneer?"}]}

@@ -1,0 +1,337 @@
+{
+ "title": "Een lied en bitter water",
+ "chapter": 15,
+ "book": "Exodus",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Na de redding",
+   "body": "Israël is door de zee gegaan. Voor de reis verdergaat, wordt er gezongen. Drie dagen later is de vreugde alweer op de proef gesteld.",
+   "facts": [
+    {
+     "icon": "heart",
+     "label": "Loflied",
+     "value": "Een lied dat God eert om wat Hij deed"
+    },
+    {
+     "icon": "people",
+     "label": "Mirjam",
+     "value": "Profetes en zus van Aäron"
+    },
+    {
+     "icon": "desert",
+     "label": "Sur",
+     "value": "De woestijn waar ze na de zee in trekken"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-exodus_15_context",
+   "kind": "Meerkeuze",
+   "q": "Waarover is Israël zo blij?",
+   "options": [
+    "Over een goede oogst in de woestijn",
+    "Over de redding uit de hand van het Egyptische leger",
+    "Over de komst van een nieuwe koning"
+   ],
+   "answer": 1,
+   "exp": "Ze zijn net veilig door de zee gekomen.",
+   "passage": {
+    "chapter": 15,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Exodus 15",
+   "scenes": [
+    {
+     "title": "De HEER heeft gewonnen",
+     "ref": "Exodus 15:1-10",
+     "icon": "water",
+     "place": "Rode Zee",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes en het volk zingen voor de HEER. Het lied noemt Hem hun kracht en hun redder."
+      },
+      {
+       "k": "text",
+       "text": "Het beschrijft hoe paarden en wagens in de zee zonken. De vijand schepte op over buit, maar God blies en het water bedekte hen."
+      },
+      {
+       "k": "ask",
+       "q": "Aan wie geeft het lied de eer?",
+       "options": [
+        "Aan Mozes en zijn staf",
+        "Aan het leger van Israël",
+        "Aan de HEER zelf"
+       ],
+       "answer": 2,
+       "reply": "Niemand van het volk wordt geprezen. Zij hebben niet gevochten."
+      }
+     ]
+    },
+    {
+     "title": "Wie is als U?",
+     "ref": "Exodus 15:11-18",
+     "icon": "star",
+     "place": "Rode Zee",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 15,
+        "from": 11,
+        "to": 11
+       }
+      },
+      {
+       "k": "text",
+       "text": "Het lied kijkt nu vooruit. God leidt het volk dat Hij verlost heeft, naar de plek waar Hij woont."
+      },
+      {
+       "k": "text",
+       "text": "Volken als Edom, Moab en Kanaän zullen ervan horen en bang worden. Het slot: de HEER regeert voor altijd."
+      }
+     ]
+    },
+    {
+     "title": "Mirjam en de vrouwen",
+     "ref": "Exodus 15:19-21",
+     "icon": "people",
+     "place": "Rode Zee",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mirjam pakt een tamboerijn. De vrouwen volgen haar met muziek en dans."
+      },
+      {
+       "k": "text",
+       "text": "Ze zingt hun de eerste regels van het lied toe: zing voor de HEER, want Hij is hoog verheven."
+      }
+     ]
+    },
+    {
+     "title": "Bitter water",
+     "ref": "Exodus 15:22-26",
+     "icon": "water",
+     "place": "Marah",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Drie dagen loopt het volk zonder water te vinden. Dan is er water bij Mara, maar het is bitter. Mara betekent bitter."
+      },
+      {
+       "k": "text",
+       "text": "Het volk moppert. Mozes roept tot God, die hem een stuk hout wijst. Als dat in het water ligt, wordt het zoet."
+      },
+      {
+       "k": "text",
+       "text": "God zegt: luister naar mijn stem. Hij noemt zichzelf de HEER die geneest."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet Mozes als het volk moppert?",
+       "options": [
+        "Hij roept tot God",
+        "Hij keert terug naar de zee",
+        "Hij straft de klagers"
+       ],
+       "answer": 0,
+       "reply": "Het volk klaagt bij Mozes, Mozes brengt het bij God."
+      }
+     ]
+    },
+    {
+     "title": "Rust bij Elim",
+     "ref": "Exodus 15:27",
+     "icon": "house",
+     "place": "Elim",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Daarna komen ze bij Elim. Daar zijn veel bronnen en palmbomen."
+      },
+      {
+       "k": "text",
+       "text": "Na de dorst krijgt het volk een plek om te kamperen bij het water."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "Van de zee naar het water",
+   "focus": [
+    "Rode Zee",
+    "Marah",
+    "Elim"
+   ],
+   "notes": {
+    "Rode Zee": "Hier zingt Israël na de redding (15:1-21).",
+    "Marah": "Hier is het water bitter en maakt God het zoet (15:23-25).",
+    "Elim": "Een rustplaats met bronnen en palmen (15:27)."
+   },
+   "tasks": [
+    {
+     "q": "Waar is het water eerst niet te drinken?",
+     "place": "Marah",
+     "exp": "Bij Mara is het water bitter (15:23)."
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-exodus_15_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Mozes en het volk zingen",
+    "Mirjam gaat de vrouwen voor",
+    "Het water blijkt bitter",
+    "Het volk kampeert bij Elim"
+   ],
+   "exp": "Eerst het lied (1), dan Mirjam (20), Mara (23) en Elim (27).",
+   "passage": {
+    "chapter": 15,
+    "from": 1,
+    "to": 27
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op de woorden die het lied voor God gebruikt.",
+   "passages": [
+    {
+     "chapter": 15,
+     "from": 1,
+     "to": 3
+    },
+    {
+     "chapter": 15,
+     "from": 11,
+     "to": 13
+    },
+    {
+     "chapter": 15,
+     "from": 22,
+     "to": 26
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_15_mara",
+   "kind": "Meerkeuze",
+   "q": "Waarom heet de plaats Mara?",
+   "options": [
+    "Het water daar is bitter",
+    "Mirjam heeft daar gezongen",
+    "Er staan veel palmbomen"
+   ],
+   "answer": 0,
+   "exp": "De naam hoort bij het bittere water (vers 23).",
+   "passage": {
+    "chapter": 15,
+    "from": 23,
+    "to": 23
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_15_tf",
+   "kind": "Waar of onwaar",
+   "q": "Na het grote lied klaagt het volk nooit meer.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Al na drie dagen zonder goed water moppert het volk (vers 24).",
+   "passage": {
+    "chapter": 15,
+    "from": 22,
+    "to": 24
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_15_denk",
+   "kind": "Denkvraag",
+   "q": "Wat laat het verschil tussen het lied en Mara zien?",
+   "options": [
+    "Vertrouwen kan snel wankelen als het moeilijk wordt",
+    "Zingen is in de woestijn niet toegestaan",
+    "God zorgt alleen op de dag van de zee"
+   ],
+   "answer": 0,
+   "exp": "Vlak na de lofzang komt het gemopper. Toch zorgt God weer.",
+   "passage": {
+    "chapter": 15,
+    "from": 22,
+    "to": 25
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-exodus_15_koppel",
+   "pairs": [
+    [
+     "Mirjam",
+     "neemt een tamboerijn"
+    ],
+    [
+     "Het stuk hout",
+     "maakt het water zoet"
+    ],
+    [
+     "Elim",
+     "heeft bronnen en palmbomen"
+    ]
+   ],
+   "exp": "Mirjam (20), het hout (25) en Elim (27).",
+   "passage": {
+    "chapter": 15,
+    "from": 20,
+    "to": 27
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Het lied komt terug",
+   "body": "In Openbaring zingen mensen die overwonnen hebben bij een zee. Hun lied heet het lied van Mozes en van het Lam.",
+   "passages": [
+    {
+     "book": "Openbaring",
+     "chapter": 15,
+     "from": 2,
+     "to": 3
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Als jij een lied zou maken over iets goeds in je leven, wat zou er zeker in moeten?"
+  }
+ ]
+}

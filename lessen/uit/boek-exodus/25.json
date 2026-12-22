@@ -1,0 +1,26 @@
+{"title":"Een woning voor God","chapter":25,"book":"Exodus","steps":[
+{"t":"info","stage":"Context","title":"Mozes op de berg","body":"Mozes is op de berg in de wolk. Daar krijgt hij aanwijzingen voor een heiligdom: een tent die meereist met het volk. De beschrijving is heel precies.","facts":[{"icon":"house","label":"Tabernakel","value":"De tent waar God bij zijn volk wil wonen"},{"icon":"hand","label":"Hefoffer","value":"Een gave die je apart legt voor God"},{"icon":"scroll","label":"Voorbeeld","value":"Mozes krijgt op de berg te zien hoe het moet"}]},
+{"t":"outline","stage":"Context","title":"Een nieuw deel begint","body":"Na de bevrijding, de reis en het verbond gaat het nu over Gods woning.","current":3,"parts":[{"icon":"road","title":"Slavernij en bevrijding","range":"1-12","desc":"Mozes, de plagen en het Pascha."},{"icon":"desert","title":"Naar de Sinaï","range":"13-18","desc":"Door de zee en de woestijn."},{"icon":"mountain","title":"Het verbond","range":"19-24","desc":"De geboden en de bevestiging."},{"icon":"house","title":"De tabernakel","range":"25-40","desc":"Plannen, breuk, herstel en bouw."}]},
+{"t":"mc","stage":"Context","id":"boek-exodus_25_context","kind":"Meerkeuze","q":"Wat is de tabernakel?","options":["Een stenen paleis in Egypte","Een tent waar God bij zijn volk wil wonen","Een berg waar het volk woont"],"answer":1,"exp":"Het is een verplaatsbaar heiligdom voor onderweg.","passage":{"chapter":25,"from":8,"to":9}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Exodus 25","scenes":[
+{"title":"Geven uit eigen wil","ref":"Exodus 25:1-9","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"God vraagt om materiaal: goud, zilver, koper, gekleurde stoffen, hout, olie en edelstenen. Alleen wie van harte wil, geeft."},
+{"k":"text","text":"Dan klinkt het doel van alles wat volgt."},
+{"k":"verse","passage":{"chapter":25,"from":8,"to":8}},
+{"k":"ask","q":"Waarvoor is het heiligdom bedoeld?","options":["God wil midden onder zijn volk wonen","Mozes wil er zelf gaan wonen","Het volk wil er zijn goud verstoppen"],"answer":0,"reply":"Niet het goud is het doel, maar Gods nabijheid."}]},
+{"title":"De ark","ref":"Exodus 25:10-22","icon":"crown","place":null,"visual":"none","beats":[
+{"k":"text","text":"Eerst komt de ark: een houten kist, van binnen en buiten met goud bedekt. Draagstokken in ringen blijven er altijd in."},
+{"k":"text","text":"In de ark komt de getuigenis: wat God aan Mozes zal geven. Bovenop ligt het gouden verzoendeksel met twee cherubs, engelwezens met uitgespreide vleugels."},
+{"k":"verse","passage":{"chapter":25,"from":22,"to":22}},
+{"k":"ask","q":"Waar zal God met Mozes spreken?","options":["Bij de poort van het kamp","Boven het verzoendeksel, tussen de cherubs","Onder de tafel in de tent"],"answer":1,"reply":"De ark is de plek van ontmoeting."}]},
+{"title":"Tafel en lamp","ref":"Exodus 25:23-40","icon":"food","place":null,"visual":"none","beats":[
+{"k":"text","text":"Ook komt er een vergulde tafel. Daarop ligt altijd brood voor God, met schalen en kannen erbij."},
+{"k":"text","text":"Daarna een kandelaar uit een stuk zuiver goud, met zeven lampen. Hij is versierd met kelken als amandelbloemen."},
+{"k":"text","text":"Het hoofdstuk eindigt met de opdracht alles te maken naar het voorbeeld dat Mozes op de berg ziet."}]}]},
+{"t":"read","stage":"Lezen","wise":"Stel je de ark voor terwijl je leest: hout, goud, ringen, stokken en de twee vleugels erboven.","passages":[{"chapter":25,"from":8,"to":22}]},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_25_geven","kind":"Waar of onwaar","q":"Iedere Israëliet wordt gedwongen om goud te geven.","options":["Waar","Onwaar"],"answer":1,"exp":"God vraagt gaven van wie van harte wil (25:2).","passage":{"chapter":25,"from":2,"to":2}},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_25_stokken","kind":"Denkvraag","q":"Wat zeggen de draagstokken over de ark?","options":["De ark is klaar om mee te reizen","De ark mag nooit verplaatst worden","De ark is bedoeld als tafel"],"answer":0,"exp":"Met de stokken kan de ark gedragen worden. God trekt mee met een reizend volk (25:14-15).","passage":{"chapter":25,"from":14,"to":15}},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_25_lamp","kind":"Meerkeuze","q":"Van welk materiaal is de kandelaar?","options":["Van koper over hout","Van zuiver goud","Van zilver en steen"],"answer":1,"exp":"De kandelaar is uit zuiver goud gemaakt (25:31).","passage":{"chapter":25,"from":31,"to":31}},
+{"t":"match","stage":"Begrip","id":"boek-exodus_25_koppel","pairs":[["De ark","bewaart de getuigenis"],["De tafel","draagt het brood voor God"],["De kandelaar","heeft zeven lampen"]],"exp":"Drie voorwerpen, elk met een eigen taak (25:16, 30, 37).","passage":{"chapter":25,"from":16,"to":37}},
+{"t":"info","stage":"Verdieping","title":"God komt wonen","body":"Het Nieuwe Testament grijpt dit beeld op. Johannes schrijft dat het Woord, Jezus, onder ons gewoond heeft. Daarbij gebruikt hij een woord dat aan een tent doet denken.","passages":[{"book":"Johannes","chapter":1,"from":14,"to":14}]},
+{"t":"reflect","stage":"Verdieping","q":"Het volk mag geven wat het zelf wil. Wat geef jij met plezier, zonder dat iemand het eist?"}]}

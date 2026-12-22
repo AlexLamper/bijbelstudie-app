@@ -1,0 +1,32 @@
+{"title":"Een rots die hoger is","chapter":61,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Roepen van ver weg","body":"De dichter voelt zich ver van alles wat vertrouwd is. Zijn hart is zwaar. Hij zoekt een veilige plek die hij op eigen kracht niet kan bereiken.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Een psalm van David, volgens het opschrift"},
+  {"icon":"mountain","label":"Rots","value":"Een hoge plek waar je veilig bent voor gevaar"},
+  {"icon":"house","label":"Tent","value":"Hier een beeld van wonen dicht bij God"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_61_context","kind":"Meerkeuze","q":"Hoe voelt de dichter zich aan het begin?","options":["Vrolijk en zonder zorgen","Ver weg en overweldigd","Boos op zijn familie"],"answer":1,"exp":"Hij roept van het einde van de aarde, met een bezwijkend hart.","passage":{"chapter":61,"from":2,"to":3}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 61","scenes":[
+  {"title":"Van het einde van de aarde","ref":"Psalm 61:2-3","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter vraagt God zijn roepen te horen. Hij is ver weg, zijn hart kan het niet meer aan."},
+   {"k":"verse","passage":{"chapter":61,"from":3,"to":3}},
+   {"k":"text","text":"Hij vraagt God hem te leiden naar een rots die te hoog is om zelf te beklimmen."},
+   {"k":"ask","q":"Waarom vraagt de dichter of God hem leidt naar de rots?","options":["Hij kan er op eigen kracht niet komen","Hij wil daar stenen gaan halen","Hij wil vandaar zijn vijanden bespotten"],"answer":0,"reply":"De veilige plek is te hoog voor hem. Hij heeft hulp nodig."}]},
+  {"title":"Toren, tent en vleugels","ref":"Psalm 61:4-5","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter kijkt terug: God is al eerder zijn toevlucht geweest, een sterke toren tegen de vijand."},
+   {"k":"text","text":"Nu wil hij voor altijd in Gods tent verblijven en schuilen onder zijn vleugels."},
+   {"k":"verse","passage":{"chapter":61,"from":5,"to":5}}]},
+  {"title":"Gebed voor de koning","ref":"Psalm 61:6-8","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God heeft zijn geloften gehoord en hem een plaats gegeven bij wie zijn naam vereren."},
+   {"k":"text","text":"Dan volgt een gebed voor de koning: geef hem een lang leven."},
+   {"k":"text","text":"Laat Gods trouwe liefde en waarheid hem als wachters beschermen."},
+   {"k":"ask","q":"Wat moet de koning beschermen?","options":["Een dubbele muur om zijn paleis","Gods trouwe liefde en waarheid","Een leger van huurlingen"],"answer":1,"reply":"Zelfs een koning is niet veilig door zijn eigen macht."}]},
+  {"title":"Dag aan dag","ref":"Psalm 61:9","icon":"calendar","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het slot kijkt vooruit. De dichter wil Gods naam altijd blijven bezingen."},
+   {"k":"text","text":"Zijn beloften wil hij elke dag nakomen. Vertrouwen wordt zo iets van alledag."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_61_volgorde","q":"Zet de stappen van de psalm in de goede volgorde","items":["Roepen van ver","Schuilen in Gods tent","Bidden voor de koning","Elke dag beloften nakomen"],"exp":"Van nood naar rust, dan voorbede en trouw.","passage":{"chapter":61,"from":2,"to":9}},
+ {"t":"read","stage":"Lezen","wise":"Tel de beelden voor veiligheid: hoeveel vind je er?","passages":[{"chapter":61,"from":2,"to":9}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_61_eerder","kind":"Meerkeuze","q":"Wat geeft de dichter moed om nu te bidden?","options":["Dat hij nog nooit in nood is geweest","Dat de koning hem geld heeft beloofd","Dat God eerder al zijn toevlucht was"],"answer":2,"exp":"Zijn ervaring met God is de grond onder zijn gebed.","passage":{"chapter":61,"from":4,"to":4}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_61_waar","kind":"Waar of onwaar","q":"De dichter bidt in deze psalm alleen voor zichzelf.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij bidt ook voor de koning.","passage":{"chapter":61,"from":7,"to":8}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_61_beeld","kind":"Denkvraag","q":"Wat hebben rots, toren en vleugels met elkaar gemeen?","options":["Ze staan voor bescherming bij God","Ze staan voor rijkdom van de koning","Ze staan voor een lange reis"],"answer":0,"exp":"Met steeds een ander beeld zegt de dichter dat hij bij God veilig is.","passage":{"chapter":61,"from":3,"to":5}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_61_koppel","pairs":[["Rots","veilige hoge plek"],["Tent","wonen bij God"],["Gelofte","belofte aan God"]],"exp":"Drie woorden die de kern van de psalm vasthouden.","passage":{"chapter":61,"from":3,"to":9}},
+ {"t":"info","stage":"Verdieping","title":"Een koning die blijft","body":"De wens dat de koning heel lang bij God op de troon zit, gaat ver boven een gewoon mensenleven uit. Veel uitleggers zien hier ook een verlangen naar de beloofde koning uit Davids huis."},
+ {"t":"reflect","stage":"Verdieping","q":"Welk beeld voor veiligheid past het best bij jou: rots, toren, tent of vleugels?"}]}

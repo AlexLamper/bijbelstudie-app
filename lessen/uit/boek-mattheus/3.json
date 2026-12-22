@@ -25,7 +25,7 @@
   {"title":"Jezus wordt gedoopt","ref":"Mattheüs 3:13-17","icon":"dove","place":"Jordaan","visual":"none","beats":[
    {"k":"text","text":"Jezus komt van Galilea om door Johannes gedoopt te worden. Johannes wil eerst niet: eigenlijk zou hij door Jezus gedoopt moeten worden."},
    {"k":"text","text":"Jezus zegt dat het zo goed is, om alles te doen wat God wil. Dan stemt Johannes toe."},
-   {"k":"ask","q":"Waarom weigert Johannes eerst?","options":["Jezus is te laat gekomen","Hij vindt dat hij juist zelf de doop van Jezus nodig heeft","De rivier is te diep"],"answer":1,"reply":"Johannes weet wie de meerdere is. Toch kiest Jezus ervoor naast de mensen te gaan staan."},
+   {"k":"ask","q":"Waarom weigert Johannes eerst?","options":["Hij vindt dat Jezus eerst lang moet vasten","Hij vindt dat hij zelf door Jezus gedoopt moet worden","Hij vindt de rivier daar te diep en te wild"],"answer":1,"reply":"Johannes weet wie de meerdere is. Toch kiest Jezus ervoor naast de mensen te gaan staan."},
    {"k":"text","text":"Als Jezus uit het water komt, gaat de hemel open. De Geest van God daalt op Hem neer als een duif, en er klinkt een stem."},
    {"k":"verse","passage":{"chapter":3,"from":17,"to":17}}]}]},
  {"t":"order","stage":"Verhaallijn","id":"boek-mattheus_3_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Johannes roept op tot bekering","Hij waarschuwt de farizeeën","Jezus laat zich dopen","Een stem klinkt uit de hemel"],"exp":"Eerst de oproep (2), dan de waarschuwing (7), de doop (13-16) en de stem (17).","passage":{"chapter":3,"from":1,"to":17}},

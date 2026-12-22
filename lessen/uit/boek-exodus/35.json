@@ -1,0 +1,27 @@
+{"title":"Iedereen brengt iets","chapter":35,"book":"Exodus","steps":[
+{"t":"info","stage":"Context","title":"Van plan naar uitvoering","body":"Het verbond is hersteld. Nu kan gebeuren wat eerder alleen verteld was: de tent wordt gemaakt. Mozes roept het hele volk bij elkaar.","facts":[{"icon":"people","label":"Wie","value":"Mannen, vrouwen en leiders"},{"icon":"hand","label":"Wat","value":"Materiaal geven en vakwerk doen"},{"icon":"calendar","label":"Eerst","value":"De regel over de rustdag"}]},
+{"t":"mc","stage":"Context","id":"boek-exodus_35_context","kind":"Meerkeuze","q":"Wat gaat er nu gebeuren?","options":["Het volk keert terug naar Egypte","De tent wordt werkelijk gemaakt","Mozes klimt voor het eerst de berg op"],"answer":1,"exp":"De plannen worden nu uitgevoerd.","passage":{"chapter":35,"from":10,"to":11}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Exodus 35","scenes":[
+{"title":"Eerst rust","ref":"Exodus 35:1-3","icon":"calendar","place":null,"visual":"none","beats":[
+{"k":"text","text":"Voordat iemand een hamer pakt, herhaalt Mozes de sabbat. Zes dagen werken, de zevende dag rust voor de HEER."},
+{"k":"text","text":"Er mag die dag in de huizen geen vuur worden aangestoken. Wie werkt, wacht de doodstraf."}]},
+{"title":"Een oproep","ref":"Exodus 35:4-19","icon":"scroll","place":null,"visual":"none","beats":[
+{"k":"text","text":"Mozes vraagt om gaven: metaal, stoffen, huiden, hout, olie, kruiden en stenen. Alleen wie het van harte wil, brengt iets."},
+{"k":"text","text":"Ook vraagt hij vakmensen om te komen en alles te maken."},
+{"k":"ask","q":"Wie moet er volgens Mozes geven?","options":["Wie dat van harte wil","Alleen de leiders","Iedereen een vast bedrag"],"answer":0,"reply":"Hier telt de bereidheid van het hart."}]},
+{"title":"Het volk komt","ref":"Exodus 35:20-29","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"Ze gaan naar huis en komen terug met sieraden, stoffen, huiden en hout."},
+{"k":"text","text":"Vrouwen spinnen garen met hun eigen handen. Leiders brengen edelstenen, kruiden en olie."},
+{"k":"verse","passage":{"chapter":35,"from":29,"to":29}},
+{"k":"ask","q":"Hoe helpen de vaardige vrouwen mee?","options":["Ze gieten de koperen voeten","Ze spinnen garen voor de stoffen","Ze hakken de stenen tafelen"],"answer":1,"reply":"Hun handwerk komt in de tent terecht."}]},
+{"title":"Vakmensen en leraren","ref":"Exodus 35:30-35","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"Mozes wijst Bezaleël aan, die God met zijn Geest heeft vervuld. Aholiab werkt met hem samen."},
+{"k":"text","text":"God geeft hun niet alleen vakmanschap, maar ook het vermogen om anderen te leren."},
+{"k":"verse","passage":{"chapter":35,"from":34,"to":34}}]}]},
+{"t":"read","stage":"Lezen","wise":"Tel eens hoe vaak het hart of de bereidheid genoemd wordt in deze verzen.","passages":[{"chapter":35,"from":20,"to":29}]},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_35_gaven","kind":"Denkvraag","q":"Wat valt op aan de manier waarop het volk geeft?","options":["Alleen een kleine groep doet mee","Ze geven omdat soldaten hen dwingen","Veel mensen geven uit eigen wil, ieder op zijn manier"],"answer":2,"exp":"Mannen, vrouwen en leiders brengen elk wat zij hebben of kunnen (35:22-29).","passage":{"chapter":35,"from":22,"to":29}},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_35_leren","kind":"Meerkeuze","q":"Wat krijgen Bezaleël en Aholiab ook van God?","options":["Het vermogen om anderen te onderwijzen","Het recht om als koning te regeren","De taak om offers te brengen"],"answer":0,"exp":"Zij kunnen hun vak doorgeven (35:34).","passage":{"chapter":35,"from":34,"to":35}},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_35_vuur","kind":"Waar of onwaar","q":"Op de sabbat mag men thuis gewoon vuur aansteken.","options":["Waar","Onwaar"],"answer":1,"exp":"Mozes zegt dat er die dag geen vuur wordt aangestoken (35:3).","passage":{"chapter":35,"from":3,"to":3}},
+{"t":"match","stage":"Begrip","id":"boek-exodus_35_koppel","pairs":[["De vrouwen","spinnen garen"],["De leiders","brengen edelstenen"],["Bezaleël","leidt het vakwerk"]],"exp":"Ieder draagt op een eigen manier bij (35:25, 27, 30).","passage":{"chapter":35,"from":25,"to":31}},
+{"t":"info","stage":"Verdieping","title":"Dezelfde handen","body":"Kort geleden gaf het volk zijn gouden oorringen voor een kalf. Nu brengen ze opnieuw sieraden, maar voor Gods woning en op zijn verzoek. Wat je bezit, kan dus heel verschillende kanten op.","passages":[{"book":"Exodus","chapter":32,"from":3,"to":4}]},
+{"t":"reflect","stage":"Verdieping","q":"Je hoeft niet hetzelfde te kunnen als een ander. Wat heb jij in huis of in je handen om bij te dragen?"}]}

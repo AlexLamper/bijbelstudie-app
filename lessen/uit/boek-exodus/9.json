@@ -1,0 +1,310 @@
+{
+ "title": "Vee, zweren en hagel",
+ "chapter": 9,
+ "book": "Exodus",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het wordt zwaarder",
+   "body": "De plagen gaan door. Nu treffen ze de dieren, de lichamen van de mensen en het land. In dit hoofdstuk zegt God ook waarom Hij de farao nog laat bestaan.",
+   "facts": [
+    {
+     "icon": "warning",
+     "label": "Drie plagen",
+     "value": "Veeziekte, zweren en zware hagel"
+    },
+    {
+     "icon": "house",
+     "label": "Gosen",
+     "value": "Waar Israël woont, blijft gespaard"
+    },
+    {
+     "icon": "heart",
+     "label": "Een hard hart",
+     "value": "Niet willen luisteren of toegeven"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-exodus_9_context",
+   "kind": "Meerkeuze",
+   "q": "Waar woont het volk Israël in Egypte?",
+   "options": [
+    "In het paleis van de farao",
+    "In de woestijn van Midian",
+    "In het gebied Gosen"
+   ],
+   "answer": 2,
+   "exp": "Bij de vorige plaag bleef Gosen al vrij van ongedierte.",
+   "passage": {
+    "chapter": 9,
+    "from": 26,
+    "to": 26
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Exodus 9",
+   "scenes": [
+    {
+     "title": "Het vee sterft",
+     "ref": "Exodus 9:1-7",
+     "icon": "warning",
+     "place": "Egypte",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Weigert de farao weer, dan komt er een zware ziekte onder het vee in het veld: paarden, ezels, kamelen, koeien en schapen."
+      },
+      {
+       "k": "text",
+       "text": "God noemt van tevoren het moment: morgen. Van de dieren van Israël zal er geen sterven."
+      },
+      {
+       "k": "text",
+       "text": "Zo gebeurt het. De farao laat het controleren en hoort dat het klopt. Toch laat hij het volk niet gaan."
+      }
+     ]
+    },
+    {
+     "title": "Zweren bij mens en dier",
+     "ref": "Exodus 9:8-12",
+     "icon": "heal",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes gooit as uit een oven in de lucht. Overal krijgen mensen en dieren pijnlijke zweren met blaren."
+      },
+      {
+       "k": "text",
+       "text": "Ook de tovenaars zitten onder de zweren. Ze kunnen niet eens meer voor Mozes staan."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe staat het nu met de tovenaars?",
+       "options": [
+        "Ze genezen iedereen snel",
+        "Ze zijn zelf ziek en kunnen niet verschijnen",
+        "Ze sturen Mozes uit Egypte weg"
+       ],
+       "answer": 1,
+       "reply": "Eerst deden zij nog mee, toen haakten ze af, en nu zijn ze zelf getroffen."
+      }
+     ]
+    },
+    {
+     "title": "Waarom nog?",
+     "ref": "Exodus 9:13-21",
+     "icon": "question",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God laat zeggen dat Hij de farao en zijn volk al had kunnen wegvagen. Hij liet hem staan om zijn kracht te tonen en zijn naam bekend te maken."
+      },
+      {
+       "k": "text",
+       "text": "Dan kondigt Hij hagel aan, en geeft een waarschuwing: haal mensen en dieren naar binnen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 9,
+        "from": 20,
+        "to": 21
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat kon een Egyptenaar doen die de waarschuwing serieus nam?",
+       "options": [
+        "Zijn knechten en vee naar binnen halen",
+        "Naar Gosen gaan om daar te bidden",
+        "De farao van de troon stoten"
+       ],
+       "answer": 0,
+       "reply": "Zelfs onder de dienaren van de farao zijn er mensen die ontzag hebben voor wat de HEER zegt."
+      }
+     ]
+    },
+    {
+     "title": "De zwaarste hagel",
+     "ref": "Exodus 9:22-26",
+     "icon": "water",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes strekt zijn staf uit. Er komt donder, vuur en hagel, zoals Egypte nog nooit heeft meegemaakt."
+      },
+      {
+       "k": "text",
+       "text": "Alles wat buiten is, wordt geraakt: mensen, dieren, gewassen en bomen. Alleen in Gosen valt geen hagel."
+      }
+     ]
+    },
+    {
+     "title": "Spijt voor even",
+     "ref": "Exodus 9:27-35",
+     "icon": "crown",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De farao zegt dat hij gezondigd heeft en dat de HEER gelijk heeft. Hij vraagt Mozes te bidden."
+      },
+      {
+       "k": "text",
+       "text": "Mozes doet het, maar zegt dat hij weet dat de farao nog geen echt ontzag voor God heeft. Zodra de hagel stopt, wordt het hart van de koning weer hard."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-exodus_9_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Het vee in het veld sterft",
+    "Mensen en dieren krijgen zweren",
+    "De hagel slaat op het land",
+    "De farao zegt dat hij gezondigd heeft"
+   ],
+   "exp": "Eerst het vee (6), dan de zweren (10), de hagel (23) en de woorden van de farao (27).",
+   "passage": {
+    "chapter": 9,
+    "from": 6,
+    "to": 27
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vergelijk wat de farao zegt met wat hij daarna doet.",
+   "passages": [
+    {
+     "chapter": 9,
+     "from": 13,
+     "to": 17
+    },
+    {
+     "chapter": 9,
+     "from": 27,
+     "to": 35
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_9_waarom",
+   "kind": "Meerkeuze",
+   "q": "Waarom heeft God de farao nog laten bestaan?",
+   "options": [
+    "Omdat de farao om genade vroeg",
+    "Om zijn kracht te tonen en zijn naam bekend te maken",
+    "Omdat Egypte Israël goed behandelde"
+   ],
+   "answer": 1,
+   "exp": "Dat zegt God zelf in vers 16.",
+   "passage": {
+    "chapter": 9,
+    "from": 16,
+    "to": 16
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_9_tf",
+   "kind": "Waar of onwaar",
+   "q": "Alle dienaren van de farao negeren de waarschuwing voor de hagel.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Sommigen nemen het woord van de HEER serieus en halen knechten en vee binnen (vers 20).",
+   "passage": {
+    "chapter": 9,
+    "from": 20,
+    "to": 21
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_9_spijt",
+   "kind": "Meerkeuze",
+   "q": "Waarom gelooft Mozes de spijt van de farao niet helemaal?",
+   "options": [
+    "Hij weet dat de farao nog geen ontzag voor God heeft",
+    "De farao spreekt niet tegen hem maar tegen Aäron",
+    "De hagel was te licht om indruk te maken"
+   ],
+   "answer": 0,
+   "exp": "Mozes zegt dit eerlijk, en toch bidt hij (vers 29-30).",
+   "passage": {
+    "chapter": 9,
+    "from": 29,
+    "to": 30
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-exodus_9_koppel",
+   "pairs": [
+    [
+     "De as uit de oven",
+     "leidt tot zweren"
+    ],
+    [
+     "Het land Gosen",
+     "blijft vrij van hagel"
+    ],
+    [
+     "De farao",
+     "vraagt Mozes om te bidden"
+    ]
+   ],
+   "exp": "De zweren (10), Gosen (26) en het verzoek (28).",
+   "passage": {
+    "chapter": 9,
+    "from": 8,
+    "to": 28
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Paulus over dit vers",
+   "body": "Paulus haalt de woorden aan die God tot de farao richt over het tonen van zijn kracht. Hij gebruikt ze als hij nadenkt over hoe vrij God is in wat Hij doet. Christenen leggen dat gedeelte verschillend uit.",
+   "passages": [
+    {
+     "book": "Romeinen",
+     "chapter": 9,
+     "from": 17,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "De farao kan zeggen dat hij fout zat zonder echt te veranderen. Waaraan merk je bij iemand dat spijt echt is?"
+  }
+ ]
+}

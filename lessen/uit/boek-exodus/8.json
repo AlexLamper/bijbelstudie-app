@@ -1,0 +1,302 @@
+{
+ "title": "Kikkers, muggen en vliegen",
+ "chapter": 8,
+ "book": "Exodus",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Drie plagen op rij",
+   "body": "Na het water volgen kikkers, kleine stekende insecten en een zwerm ongedierte. Vertalingen noemen de insecten verschillend, en ook de versnummers lopen in dit hoofdstuk niet overal gelijk.",
+   "facts": [
+    {
+     "icon": "warning",
+     "label": "Plagen twee tot vier",
+     "value": "Elke ramp komt dicht bij huis"
+    },
+    {
+     "icon": "house",
+     "label": "Gosen",
+     "value": "Het gebied in Egypte waar de Israëlieten wonen"
+    },
+    {
+     "icon": "question",
+     "label": "Let op",
+     "value": "De farao begint te onderhandelen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-exodus_8_context",
+   "kind": "Meerkeuze",
+   "q": "Wat was de eerste plaag?",
+   "options": [
+    "Het water werd bloed",
+    "Het werd donker",
+    "Hagel sloeg de oogst neer"
+   ],
+   "answer": 0,
+   "exp": "In hoofdstuk 7 veranderde de Nijl in bloed.",
+   "passage": {
+    "chapter": 8,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Exodus 8",
+   "scenes": [
+    {
+     "title": "Overal kikkers",
+     "ref": "Exodus 8:1-11",
+     "icon": "water",
+     "place": "Nijl",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De farao weigert, en kikkers komen uit het water. Ze zitten in huizen, in bedden en in de baktroggen waarin deeg gemaakt wordt."
+      },
+      {
+       "k": "text",
+       "text": "Ook de tovenaars laten kikkers komen. Daarna vraagt de farao aan Mozes om te bidden dat de kikkers weggaan."
+      },
+      {
+       "k": "text",
+       "text": "Mozes laat de koning zelf kiezen wanneer de kikkers verdwijnen. Zo zal hij weten dat niemand is zoals de HEER."
+      }
+     ]
+    },
+    {
+     "title": "Zodra het rustig is",
+     "ref": "Exodus 8:12-15",
+     "icon": "warning",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes bidt en de kikkers sterven. Ze worden op hopen gegooid en het land stinkt."
+      },
+      {
+       "k": "text",
+       "text": "De farao had beloofd het volk te laten gaan. Maar nu hij weer lucht krijgt, maakt hij zijn hart hard."
+      },
+      {
+       "k": "ask",
+       "q": "Wanneer komt de farao op zijn belofte terug?",
+       "options": [
+        "Als de nood voorbij is",
+        "Als Mozes niet wil bidden",
+        "Als de tovenaars het hem vragen"
+       ],
+       "answer": 0,
+       "reply": "Zolang het benauwd is, belooft hij veel. Met de verlichting verdwijnt ook zijn belofte."
+      }
+     ]
+    },
+    {
+     "title": "De vinger van God",
+     "ref": "Exodus 8:16-19",
+     "icon": "desert",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Zonder waarschuwing slaat Aäron op het stof. Mensen en dieren zitten vol kleine insecten, muggen of luizen."
+      },
+      {
+       "k": "text",
+       "text": "De tovenaars proberen het ook, maar nu lukt het niet. Ze zeggen tegen de farao dat dit Gods vinger is."
+      },
+      {
+       "k": "ask",
+       "q": "Wat erkennen de tovenaars?",
+       "options": [
+        "Dat hier God zelf aan het werk is",
+        "Dat Mozes een betere tovenaar is",
+        "Dat het vanzelf overgaat"
+       ],
+       "answer": 0,
+       "reply": "Zij kunnen niet meer meekomen. Maar de farao luistert zelfs niet naar zijn eigen mensen."
+      }
+     ]
+    },
+    {
+     "title": "Verschil tussen twee volken",
+     "ref": "Exodus 8:20-24",
+     "icon": "house",
+     "place": "Gosen",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Bij de volgende plaag komt er ongedierte, vaak vertaald als steekvliegen, in de huizen van de Egyptenaren."
+      },
+      {
+       "k": "text",
+       "text": "Gosen blijft er vrij van. God maakt nu openlijk onderscheid tussen zijn volk en het volk van de farao."
+      }
+     ]
+    },
+    {
+     "title": "Onderhandelen",
+     "ref": "Exodus 8:25-32",
+     "icon": "crown",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De farao biedt aan: offer maar, hier in het land. Mozes weigert, want hun offers zouden de Egyptenaren tegen hen opzetten."
+      },
+      {
+       "k": "text",
+       "text": "Dan mag het volk de woestijn in, als ze niet te ver gaan. Mozes waarschuwt de koning niet weer te bedriegen. Toch houdt hij het volk vast."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-exodus_8_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Kikkers komen in de huizen",
+    "De tovenaars kunnen het niet nadoen",
+    "Gosen blijft vrij van ongedierte",
+    "De farao wil onderhandelen"
+   ],
+   "exp": "Eerst de kikkers, dan de insecten, daarna het ongedierte en het aanbod van de farao.",
+   "passage": {
+    "chapter": 8,
+    "from": 1,
+    "to": 28
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Volg de farao. Wat vraagt hij als het misgaat, en wat doet hij daarna?",
+   "passages": [
+    {
+     "chapter": 8,
+     "from": 8,
+     "to": 15
+    },
+    {
+     "chapter": 8,
+     "from": 28,
+     "to": 32
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_8_gosen",
+   "kind": "Meerkeuze",
+   "q": "Waaraan is te zien dat God onderscheid maakt?",
+   "options": [
+    "Israël krijgt meer eten dan Egypte",
+    "De farao blijft als enige gezond",
+    "Gosen heeft geen last van het ongedierte"
+   ],
+   "answer": 2,
+   "exp": "In het gebied waar Israël woont, komt het ongedierte niet (vers 22).",
+   "passage": {
+    "chapter": 8,
+    "from": 22,
+    "to": 23
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_8_tf",
+   "kind": "Waar of onwaar",
+   "q": "De tovenaars kunnen elke plaag in dit hoofdstuk nadoen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Bij de insecten lukt het hun niet meer (vers 18-19).",
+   "passage": {
+    "chapter": 8,
+    "from": 18,
+    "to": 19
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_8_aanbod",
+   "kind": "Meerkeuze",
+   "q": "Waarom wil Mozes niet in Egypte offeren?",
+   "options": [
+    "Er zijn in Egypte niet genoeg dieren",
+    "De Egyptenaren zouden hen dan kunnen stenigen",
+    "De farao eist een deel van elk offer"
+   ],
+   "answer": 1,
+   "exp": "Hun manier van offeren zou voor de Egyptenaren iets verschrikkelijks zijn (vers 26).",
+   "passage": {
+    "chapter": 8,
+    "from": 25,
+    "to": 27
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-exodus_8_koppel",
+   "pairs": [
+    [
+     "De kikkers",
+     "komen zelfs in de bedden"
+    ],
+    [
+     "De tovenaars",
+     "spreken over Gods vinger"
+    ],
+    [
+     "De farao",
+     "maakt zijn hart weer hard"
+    ]
+   ],
+   "exp": "De kikkers (3), de tovenaars (19) en de farao (32).",
+   "passage": {
+    "chapter": 8,
+    "from": 3,
+    "to": 32
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Ook Jezus spreekt zo",
+   "body": "De tovenaars spreken over de vinger van God. Jezus gebruikt dezelfde uitdrukking als Hij zegt dat Hij door Gods kracht boze geesten uitdrijft.",
+   "passages": [
+    {
+     "book": "Lukas",
+     "chapter": 11,
+     "from": 20,
+     "to": 20
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "De farao beloofde veel zolang het tegenzat. Herken je dat bij jezelf, en wat helpt om een belofte te houden?"
+  }
+ ]
+}
