@@ -157,15 +157,15 @@ class _ArtPainter extends CustomPainter {
       old.name != name || old.mirrored != mirrored || old.ground != ground;
 }
 
-/// What drifts behind the path, after the book that is being read.
+/// What lies at the foot of the path, after the book that is being read.
 enum PathMood {
-  /// Olive leaves over low hills.
+  /// Low green hills.
   leaves,
 
-  /// Small stars over dunes.
+  /// Sand dunes.
   stars,
 
-  /// Ripples over water.
+  /// Calm water.
   water;
 
   static PathMood of(String studyTitle) {
@@ -205,8 +205,8 @@ enum PathMood {
   }
 }
 
-/// The ground behind the path: two low hills and a few small shapes that sway
-/// and lag a little behind the scrolling. Faint on purpose.
+/// The ground behind the path: two low, faint hills at the bottom of the screen
+/// and nothing else, so the drawings keep the attention.
 class PathBackdrop extends StatefulWidget {
   const PathBackdrop({super.key, required this.mood, required this.scroll});
 
