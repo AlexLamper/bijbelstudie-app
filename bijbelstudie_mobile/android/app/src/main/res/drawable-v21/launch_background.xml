@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Launch background uses the paper colour (#faf9f6) from www.bijbelstudie.io -->
+<!-- The logo on the app's paper colour, the same picture StartupSplash
+     (lib/core/ui/startup_splash.dart) opens with, so the hand-over from the
+     system to Flutter does not show. -->
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
     <item android:drawable="@color/paper" />
-
-    <!-- You can insert your own image assets here -->
-    <!-- <item>
+    <item>
         <bitmap
             android:gravity="center"
-            android:src="@mipmap/launch_image" />
-    </item> -->
+            android:src="@drawable/launch_logo" />
+    </item>
 </layer-list>

@@ -6,6 +6,7 @@ import 'package:go_router/go_router.dart';
 import '../../../core/notifications/notification_service.dart';
 import '../../../core/router/deep_link_routes.dart';
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/startup_splash.dart';
 import '../../bible/present/bible_providers.dart';
 import '../../onboarding/data/onboarding_gate.dart';
 import '../../onboarding/data/onboarding_storage.dart';
@@ -19,25 +20,7 @@ class SplashScreen extends ConsumerStatefulWidget {
   ConsumerState<SplashScreen> createState() => _SplashScreenState();
 }
 
-class _SplashScreenState extends ConsumerState<SplashScreen>
-    with TickerProviderStateMixin {
-  /// Fills the loading bar. Runs once over ~1.6s and is what the reader
-  /// watches instead of a spinner. The real auth work usually finishes before
-  /// it does; [_leave] waits for the bar to land so the hand-off looks
-  /// deliberate rather than cut short.
-  late final AnimationController _progress = AnimationController(
-    vsync: this,
-    duration: const Duration(milliseconds: 1600),
-  )..forward();
-
-  /// The short "into the app" move: the wordmark scales up a touch and the
-  /// whole splash fades out, so the first real screen is dived into rather
-  /// than swapped in.
-  late final AnimationController _exit = AnimationController(
-    vsync: this,
-    duration: const Duration(milliseconds: 420),
-  );
-
+class _SplashScreenState extends ConsumerState<SplashScreen> {
   bool _leaving = false;
 
   /// Where the splash goes if [_checkAuth] cannot finish - either because it
@@ -53,8 +36,8 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
   /// Every individual step below is bounded, but "bounded" only holds for the
   /// failures we predicted. A platform channel that never answers, a plugin
   /// missing from a particular build, a future that is simply never completed -
-  /// each of those used to end the same way: the loading bar full, the splash
-  /// on screen, and no navigation ever. This is the backstop that turns any of
+  /// each of those used to end the same way: the splash on screen, and no
+  /// navigation ever. This is the backstop that turns any of
   /// them into "you are at the login screen" instead of "the app does not
   /// start".
   static const _launchBudget = Duration(seconds: 12);
@@ -76,26 +59,15 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
     // However the splash was left, taps from here on navigate directly.
     NotificationService.takeLaunchRoute();
     _watchdog?.cancel();
-    _progress.dispose();
-    _exit.dispose();
     super.dispose();
   }
 
-  /// Plays the exit animation, then routes on. Every navigation in
-  /// [_checkAuth] goes through here so the transition is never skipped.
+  /// Routes on and tells [StartupSplash] the first screen is there. Every
+  /// navigation in [_checkAuth] goes through here, so the logo always lifts.
   Future<void> _leave(String route) async {
     if (_leaving || !mounted) return;
     _leaving = true;
     _watchdog?.cancel();
-    // Let the bar finish if it has not yet, then dive in.
-    //
-    // Both waits are on a `TickerFuture`, which completes when the animation
-    // does - and an animation whose ticker is muted (the app was backgrounded
-    // across the launch, say) never does. Polish is not worth a screen you
-    // cannot leave, so a stalled animation is skipped rather than waited on.
-    if (_progress.value < 1) await _animate(_progress);
-    if (!mounted) return;
-    await _animate(_exit);
     // A cold start from a notification tap lands on the tapped route, but only
     // once the session is known good and setup is done ('/dashboard'); a
     // reader heading to login or the setup wizard goes there instead.
@@ -106,17 +78,8 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
     final link = DeepLinkRoutes.take();
     final pending = link ?? launch;
     final target = route == '/dashboard' && pending != null ? pending : route;
-    if (mounted) context.go(target);
-  }
-
-  Future<void> _animate(AnimationController controller) async {
-    try {
-      await controller.forward().timeout(
-        controller.duration! + const Duration(seconds: 1),
-      );
-    } catch (_) {
-      // Ticker muted or disposed mid-flight: go straight to the route.
-    }
+    context.go(target);
+    StartupSplash.appReady();
   }
 
   /// Runs a launch step that must never be the reason the app does not start.
@@ -151,9 +114,6 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
   }
 
   Future<void> _resolveRoute() async {
-    // Hold on the wordmark while the loading bar fills.
-    await Future.delayed(const Duration(milliseconds: 900));
-
     final storage = ref.read(authStorageProvider);
     final token = await _step('token read', storage.getToken, null);
     // A store that could not be read (an iPhone still locked after a reboot,
@@ -216,6 +176,7 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
         // branch hands the navigation to someone else, and if that redirect
         // never lands the splash is the screen the user is left on.
         _fallbackRoute = '/login';
+        StartupSplash.appReady();
         return;
       }
 
@@ -260,62 +221,13 @@ class _SplashScreenState extends ConsumerState<SplashScreen>
 
   @override
   Widget build(BuildContext context) {
-    // Paper background with the site wordmark - the site has no dark hero.
+    // [StartupSplash] draws the logo over this while the app starts; drawing
+    // it here as well would leave a second one behind the zoom.
     return Scaffold(
       backgroundColor: AppTheme.paper,
-      body: Center(
-        child: AnimatedBuilder(
-          animation: Listenable.merge([_progress, _exit]),
-          builder: (context, _) {
-            final exit = Curves.easeIn.transform(_exit.value);
-            return Opacity(
-              opacity: 1 - exit,
-              child: Transform.scale(
-                scale: 1 + exit * 0.12,
-                child: Column(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    const BijbelStudieWordmark(fontSize: 34),
-                    const SizedBox(height: 18),
-                    Text(
-                      'LEES EN BESTUDEER DE BIJBEL',
-                      style: AppTheme.overline,
-                    ),
-                    const SizedBox(height: 44),
-                    _LoadingBar(value: Curves.easeOut.transform(_progress.value)),
-                  ],
-                ),
-              ),
-            );
-          },
-        ),
-      ),
-    );
-  }
-}
-
-/// A slim determinate bar - the professional stand-in for the old spinner on
-/// the launch screen.
-class _LoadingBar extends StatelessWidget {
-  const _LoadingBar({required this.value});
-
-  final double value;
-
-  @override
-  Widget build(BuildContext context) {
-    AppTheme.dependOn(context);
-    return SizedBox(
-      width: 168,
-      child: ClipRRect(
-        borderRadius: BorderRadius.circular(AppTheme.radiusPill),
-        child: LinearProgressIndicator(
-          value: value.clamp(0.0, 1.0),
-          minHeight: 4,
-          backgroundColor: AppTheme.paperSunkenStrong,
-          valueColor: AlwaysStoppedAnimation<Color>(AppTheme.lapis),
-        ),
-      ),
+      body: StartupSplash.covering
+          ? null
+          : const Center(child: StartupLogo()),
     );
   }
 }

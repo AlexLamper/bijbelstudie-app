@@ -202,9 +202,9 @@ class BijbelStudieApp extends ConsumerWidget {
       // The environment badge wraps the lot, so it is visible over the tour
       // spotlight too - "which build is this?" is exactly the question you ask
       // while something else is on screen. Renders nothing on a live build.
-      // The startup animation is outermost: the app builds and loads
-      // underneath it and is revealed as it fades. Skipped in previews and
-      // under tests.
+      // The startup logo is outermost: the app builds and loads underneath it
+      // and is revealed as the logo zooms away. Skipped in previews and under
+      // tests.
       builder: (context, child) => StartupSplash(
         enabled: !PreviewConfig.enabled && !StartupSplash.runningInTest,
         child: EnvironmentBadge(
