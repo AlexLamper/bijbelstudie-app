@@ -167,20 +167,11 @@ final dashboardProvider =
       DashboardNotifier.new,
     );
 
-/// The website recomputes its greeting every minute so it stays correct as the
-/// clock rolls over; the app does the same on each build, which is cheaper and
-/// just as accurate because the tab rebuilds on focus.
-String greetingFor(String fullName, {String email = '', DateTime? now}) {
+/// Start's greeting. Short on purpose: it shares its line with the header's
+/// three buttons and may not wrap.
+String greetingFor(String fullName, {String email = ''}) {
   final firstName = displayFirstName(fullName, email);
-  final hour = (now ?? DateTime.now()).hour;
-
-  String greet(String base) => firstName == null ? base : '$base, $firstName';
-
-  if (hour < 6) return greet('Goedenacht');
-  if (hour < 12) return greet('Goedemorgen');
-  if (hour < 18) return greet('Goedemiddag');
-  if (hour < 22) return greet('Goedenavond');
-  return greet('Goedenacht');
+  return firstName == null ? 'Hoi' : 'Hoi, $firstName';
 }
 
 const _weekdays = [

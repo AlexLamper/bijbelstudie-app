@@ -160,7 +160,7 @@ class PageHeader extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.center,
         children: [
           Expanded(child: textBlock),
-          SizedBox(width: titleOneLine ? 8 : 12),
+          const SizedBox(width: 12),
           trailing!,
         ],
       );
@@ -180,7 +180,7 @@ class PageHeader extends StatelessWidget {
             padding: EdgeInsets.fromLTRB(
               horizontalInset,
               topPadding + topInset,
-              titleOneLine ? 16 : horizontalInset,
+              horizontalInset,
               below == null ? bottomPadding : 0,
             ),
             child: textBlock,

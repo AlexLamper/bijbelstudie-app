@@ -13,6 +13,7 @@ import '../../../friends/present/friends_providers.dart';
 /// as an avatar rather than as a streak. It is now a vriendenkring button, the
 /// dagdoel ring and a flame pill; the avatar lives in the tab bar, where it belongs.
 ///
+/// All are 44x44 at least, so each is a full tap target.
 class HomeHeaderActions extends StatelessWidget {
   const HomeHeaderActions({super.key, required this.streak});
 
@@ -21,19 +22,15 @@ class HomeHeaderActions extends StatelessWidget {
   /// neither.
   final Widget streak;
 
-  /// Diameter of the round buttons, and the height of the streak pill.
-  static const double buttonSize = 36;
-
   @override
   Widget build(BuildContext context) {
     return Row(
       mainAxisSize: MainAxisSize.min,
       children: [
-        // Small enough that the greeting beside them stays on one line.
-        const FriendsCircleButton(size: buttonSize),
-        const SizedBox(width: 6),
-        const DailyGoalHeaderButton(size: buttonSize),
-        const SizedBox(width: 6),
+        const FriendsCircleButton(),
+        const SizedBox(width: 8),
+        const DailyGoalHeaderButton(),
+        const SizedBox(width: 8),
         streak,
       ],
     );
@@ -147,7 +144,6 @@ class StreakFlamePill extends StatelessWidget {
     this.dormant = false,
     this.frozen = false,
     this.height = 44,
-    this.padding = 12,
   });
 
   /// "1", or "3/5" for a reader on a week goal.
@@ -169,9 +165,6 @@ class StreakFlamePill extends StatelessWidget {
 
   final double height;
 
-  /// Left and right inside the pill.
-  final double padding;
-
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
@@ -185,8 +178,8 @@ class StreakFlamePill extends StatelessWidget {
       label: semanticsLabel,
       child: Container(
         height: height,
-        constraints: BoxConstraints(minWidth: height),
-        padding: EdgeInsets.symmetric(horizontal: padding),
+        constraints: const BoxConstraints(minWidth: 44),
+        padding: const EdgeInsets.symmetric(horizontal: 12),
         decoration: BoxDecoration(
           color: scheme.surface,
           borderRadius: BorderRadius.circular(AppTheme.radiusPill),
@@ -195,8 +188,8 @@ class StreakFlamePill extends StatelessWidget {
         child: Row(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Icon(mark, size: 18, color: tint),
-            const SizedBox(width: 4),
+            Icon(mark, size: 20, color: tint),
+            const SizedBox(width: 5),
             Text(
               label,
               style: AppTheme.bodyStrong.copyWith(
