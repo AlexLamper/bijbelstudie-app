@@ -36,6 +36,10 @@ class PageHeader extends StatelessWidget {
   /// The subtitle / meta size: a notch under `caption`, in `inkFaint`.
   static const double metaFontSize = 12.5;
 
+  /// The smaller title and subtitle of a [titleOneLine] header.
+  static const double oneLineTitleSize = 18;
+  static const double oneLineSubtitleSize = 11.5;
+
   final String title;
 
   /// A line directly under the title.
@@ -68,8 +72,9 @@ class PageHeader extends StatelessWidget {
 
   final int titleMaxLines;
 
-  /// Keeps the title on one line beside [trailing]: one too long for the room
-  /// (a long name, large text) shrinks instead of wrapping.
+  /// The compact header beside [trailing]: a smaller title and subtitle, and a
+  /// title too long for the room (a long name, large text) shrinks instead of
+  /// wrapping.
   final bool titleOneLine;
 
   /// The subtitle / meta style, public so a screen can match it.
@@ -89,7 +94,12 @@ class PageHeader extends StatelessWidget {
           ? FittedBox(
               fit: BoxFit.scaleDown,
               alignment: Alignment.centerLeft,
-              child: Text(title, style: AppTheme.displaySmall, maxLines: 1, softWrap: false),
+              child: Text(
+                title,
+                style: AppTheme.displaySmall.copyWith(fontSize: oneLineTitleSize),
+                maxLines: 1,
+                softWrap: false,
+              ),
             )
           : Text(
               title,
@@ -150,7 +160,12 @@ class PageHeader extends StatelessWidget {
         row,
         if (subtitle != null) ...[
           const SizedBox(height: 2),
-          Text(subtitle!, style: metaStyle),
+          Text(
+            subtitle!,
+            style: titleOneLine
+                ? metaStyle.copyWith(fontSize: oneLineSubtitleSize)
+                : metaStyle,
+          ),
         ],
       ],
     );
@@ -160,7 +175,7 @@ class PageHeader extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.center,
         children: [
           Expanded(child: textBlock),
-          const SizedBox(width: 12),
+          SizedBox(width: titleOneLine ? 8 : 12),
           trailing!,
         ],
       );
@@ -180,7 +195,7 @@ class PageHeader extends StatelessWidget {
             padding: EdgeInsets.fromLTRB(
               horizontalInset,
               topPadding + topInset,
-              horizontalInset,
+              titleOneLine ? 16 : horizontalInset,
               below == null ? bottomPadding : 0,
             ),
             child: textBlock,
