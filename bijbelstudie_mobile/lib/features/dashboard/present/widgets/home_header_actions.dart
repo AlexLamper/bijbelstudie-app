@@ -3,16 +3,17 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../../core/theme/app_theme.dart';
+import '../../../daily_goal/present/daily_goal_header_button.dart';
 import '../../../friends/present/friends_entry_providers.dart';
 import '../../../friends/present/friends_providers.dart';
 
-/// The two round buttons on the right of the Start tab's header.
+/// The round buttons on the right of the Start tab's header.
 ///
 /// The header used to carry the account's tree with a number in it, which read
-/// as an avatar rather than as a streak. It is now a vriendenkring button and
-/// a flame pill; the avatar lives in the tab bar, where it belongs.
+/// as an avatar rather than as a streak. It is now a vriendenkring button, the
+/// dagdoel ring and a flame pill; the avatar lives in the tab bar, where it belongs.
 ///
-/// Both are 44x44 at least, so either is a full tap target.
+/// All are 44x44 at least, so each is a full tap target.
 class HomeHeaderActions extends StatelessWidget {
   const HomeHeaderActions({super.key, required this.streak});
 
@@ -27,6 +28,8 @@ class HomeHeaderActions extends StatelessWidget {
       mainAxisSize: MainAxisSize.min,
       children: [
         const FriendsCircleButton(),
+        const SizedBox(width: 8),
+        const DailyGoalHeaderButton(),
         const SizedBox(width: 8),
         streak,
       ],

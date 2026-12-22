@@ -3,12 +3,12 @@ import '../../dashboard/domain/bible_milestones.dart';
 import 'bible_progress.dart';
 import 'profile_stats.dart';
 
-/// The pure side of the "Je boekenkast" page: spine labels, the shelf
-/// summary, the reading table and the ladder steps. Everything here is built
+/// The pure side of the "Je boekenkast" page: short titles, the shelf
+/// summary, the books underway and the milestone steps. Everything here is built
 /// from numbers `/api/v1/dashboard` already returns. Mirrors `lib/bookcase.ts`
 /// on the website; keep the two in step.
 
-/// The short title printed on a spine, as the Dutch Bible abbreviates it.
+/// The short title on a book tile, as the Dutch Bible abbreviates it.
 const Map<String, String> spineLabels = {
   'Genesis': 'Gen', 'Exodus': 'Ex', 'Leviticus': 'Lev', 'Numeri': 'Num',
   'Deuteronomium': 'Deut', 'Jozua': 'Joz', 'Richteren': 'Richt', 'Ruth': 'Ruth',

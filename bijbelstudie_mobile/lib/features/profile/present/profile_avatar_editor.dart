@@ -253,7 +253,7 @@ enum _AvatarAction { camera, gallery, replace, remove }
 /// This used to live inside `ProgressTreeAvatar`, which the profile header
 /// dropped when the tree gave way to a photo. Without a host here a level-up
 /// earned on the website since the last open would never be celebrated. The
-/// Start tab (`StartProgressStrip`) and the lesson screen keep their own
+/// Start tab (`DailyGoalHeaderButton`) and the lesson screen keep their own
 /// listeners. Renders nothing.
 class LevelUpCelebrationHost extends ConsumerStatefulWidget {
   const LevelUpCelebrationHost({super.key});

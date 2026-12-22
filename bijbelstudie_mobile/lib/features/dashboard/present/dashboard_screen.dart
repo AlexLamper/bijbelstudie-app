@@ -8,8 +8,8 @@ import '../../../core/ui/app_widgets.dart';
 import '../../../core/ui/page_header.dart';
 import '../../../core/ui/skeleton.dart';
 import '../../bible/present/bible_providers.dart';
-import '../../daily_goal/present/start_progress_strip.dart';
 import '../../friends/present/friends_providers.dart';
+import '../../learn/present/study_banner_surface.dart';
 import '../../onboarding/present/tour_controller.dart';
 import '../../study/present/study_pane_controller.dart';
 import '../../daily_goal/present/daily_goal_first_ask.dart';
@@ -156,27 +156,26 @@ class _DashboardBody extends ConsumerWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              // One card: "Waar je gebleven was" (when there is one), then
-              // today's goal attached under it, so the verse below stays in
-              // view
-              // (lib/features/daily_goal/present/start_progress_strip.dart).
-              // Together with the verse card it is "je startpunt",
-              // which is what the tour's first step points at.
+              // "Waar je gebleven was" (when there is one) and the verse card:
+              // together "je startpunt", which is what the tour's first step
+              // points at. Today's goal lives in the header.
               TourAnchor(
                 id: TourAnchorIds.dashboardHero,
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    StartProgressStrip(
-                      resume: hasResume
-                          ? ContinueStudyCard(
-                              resume: data.resume,
-                              lastRead: data.lastRead,
-                              readChapters: data.readChapters,
-                            )
-                          : null,
-                    ),
-                    const SizedBox(height: 14),
+                    if (hasResume) ...[
+                      // Room for the banner's 3D edge below it.
+                      Padding(
+                        padding: const EdgeInsets.only(bottom: StudyBannerSurface.edge),
+                        child: ContinueStudyCard(
+                          resume: data.resume,
+                          lastRead: data.lastRead,
+                          readChapters: data.readChapters,
+                        ),
+                      ),
+                      const SizedBox(height: 14),
+                    ],
 
                     // The tekst van de dag has to be fully in view without
                     // scrolling; everything above it is compact for its sake.
