@@ -1,37 +1,333 @@
-{"title":"De twaalf worden uitgezonden","chapter":10,"book":"Mattheüs","steps":[
-{"t":"info","stage":"Context","title":"De tweede grote toespraak","body":"Mattheüs bundelt woorden van Jezus in vijf grote toespraken. Na de Bergrede is dit de tweede: instructies voor zijn leerlingen die op pad gaan.","facts":[
-{"icon":"people","label":"Apostelen","value":"Het woord betekent: mensen die worden uitgezonden"},
-{"icon":"road","label":"Opdracht","value":"Namens Jezus langs de dorpen en steden gaan"},
-{"icon":"warning","label":"Toon","value":"Jezus is eerlijk: niet iedereen zal hen welkom heten"}]},
-{"t":"mc","stage":"Context","id":"boek-mattheus_10_context","kind":"Meerkeuze","q":"Wat betekent het woord apostel?","options":["Iemand die de wet uitlegt","Iemand die wordt uitgezonden","Iemand die in de tempel dient"],"answer":1,"exp":"Een apostel is iemand die erop uit wordt gestuurd. In dit hoofdstuk stuurt Jezus de twaalf op pad.","passage":{"chapter":10,"from":2,"to":5}},
-{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Mattheüs 10","scenes":[
-{"title":"Twaalf namen","ref":"Mattheüs 10:1-4","icon":"people","place":null,"visual":"none","beats":[
-{"k":"text","text":"Jezus roept zijn twaalf leerlingen bij zich. Hij geeft hun macht om kwade geesten weg te sturen en zieken te genezen."},
-{"k":"text","text":"Het is een gemengde groep. Simon Petrus wordt als eerste genoemd. Mattheüs was tollenaar. Judas Iskariot zal Jezus later verraden."},
-{"k":"ask","q":"Wat krijgen de twaalf van Jezus mee?","options":["Geld voor de hele reis","Een brief van de priesters","Macht om te genezen en geesten weg te sturen"],"answer":2,"reply":"Ze gaan niet op eigen kracht. Wat ze gaan doen, hebben ze van Jezus gekregen."}]},
-{"title":"Waarheen en waarmee","ref":"Mattheüs 10:5-15","icon":"road","place":null,"visual":"none","beats":[
-{"k":"text","text":"Voor nu gaan ze niet naar andere volken of naar de Samaritanen, maar naar de mensen van Israël. Jezus noemt hen verloren schapen."},
-{"k":"text","text":"Hun boodschap is kort: het koninkrijk van de hemel is dichtbij. Ze hebben alles gratis gekregen en moeten het ook gratis geven."},
-{"k":"text","text":"Ze nemen geen geld of extra spullen mee. Ze slapen bij mensen die hen willen ontvangen. Waar niemand luistert, gaan ze weg en schudden het stof van hun voeten."},
-{"k":"ask","q":"Waarom hoeven ze geen voorraad mee te nemen?","options":["Wie werkt, mag ervan op aan dat hij te eten krijgt","De reis duurt maar een paar uur","Ze mogen onderweg niets eten"],"answer":0,"reply":"Jezus zegt dat een arbeider zijn eten waard is. Ze zijn afhankelijk van wat hun onderweg gegeven wordt."}]},
-{"title":"Schapen tussen wolven","ref":"Mattheüs 10:16-25","icon":"warning","place":null,"visual":"none","beats":[
-{"k":"text","text":"Jezus waarschuwt: Hij stuurt hen als schapen tussen wolven. Ze moeten slim zijn als slangen en zuiver als duiven."},
-{"k":"text","text":"Ze zullen voor rechters en koningen komen te staan. Zelfs families raken verdeeld. Wie tot het einde volhoudt, wordt gered."},
-{"k":"verse","passage":{"chapter":10,"from":19,"to":20}}]},
-{"title":"Wees niet bang","ref":"Mattheüs 10:26-33","icon":"dove","place":null,"visual":"none","beats":[
-{"k":"text","text":"Meerdere keren zegt Jezus dat ze niet bang hoeven te zijn. Wat Hij hun in stilte leert, mogen ze hardop vertellen."},
-{"k":"text","text":"Mensen kunnen het lichaam doden, maar niet de ziel. En God let zelfs op een musje, een vogeltje dat bijna niets kost."},
-{"k":"verse","passage":{"chapter":10,"from":29,"to":31}},
-{"k":"ask","q":"Waarom noemt Jezus de musjes?","options":["Om te zeggen dat ze op vogels moeten letten","Om te laten zien dat God voor hen zorgt, nog veel meer dan voor musjes","Om te zeggen dat ze niets mogen verkopen"],"answer":1,"reply":"Als God zelfs een goedkoop vogeltje niet vergeet, mogen de leerlingen erop vertrouwen dat Hij hen ziet."}]},
-{"title":"De prijs van volgen","ref":"Mattheüs 10:34-42","icon":"cross","place":null,"visual":"none","beats":[
-{"k":"text","text":"Jezus zegt dat zijn komst niet overal vrede geeft. De keuze voor Hem kan verdeeldheid brengen, zelfs thuis. Hij vraagt om de eerste plaats."},
-{"k":"text","text":"Volgen betekent je kruis opnemen: bereid zijn om iets te verliezen. Wie zijn leven om Jezus verliest, zal het juist vinden."},
-{"k":"text","text":"Hij sluit af met een belofte. Wie een leerling ontvangt, ontvangt Hem. Zelfs een beker koud water wordt niet vergeten."}]}]},
-{"t":"order","stage":"Verhaallijn","id":"boek-mattheus_10_volgorde","q":"Zet de toespraak in de goede volgorde","items":["De twaalf krijgen macht om te genezen","Ze horen waar ze heen gaan en wat ze zeggen","Jezus waarschuwt voor tegenstand","Hij belooft dat een beker water telt"],"exp":"Eerst de roeping (1-4), dan de opdracht (5-15), de waarschuwing (16-25) en aan het slot de belofte (40-42).","passage":{"chapter":10,"from":1,"to":42}},
-{"t":"read","stage":"Lezen","wise":"Let op hoe vaak Jezus zegt dat ze niet bang hoeven te zijn, en welke reden Hij daarbij geeft.","passages":[{"chapter":10,"from":5,"to":10},{"chapter":10,"from":26,"to":33}]},
-{"t":"mc","stage":"Begrip","id":"boek-mattheus_10_wo","kind":"Waar of onwaar","q":"Jezus belooft zijn leerlingen dat zij overal welkom zullen zijn.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij rekent op afwijzing: sommige huizen en steden zullen niet luisteren, en ze zullen worden opgepakt.","passage":{"chapter":10,"from":14,"to":18}},
-{"t":"mc","stage":"Begrip","id":"boek-mattheus_10_spreken","kind":"Meerkeuze","q":"Wat moeten de leerlingen doen als ze voor een rechter staan?","options":["Van tevoren een lange verdediging leren","Niet bezorgd zijn, want de Geest geeft hun woorden","Zwijgen totdat Jezus zelf komt"],"answer":1,"exp":"Jezus zegt dat de Geest van hun Vader door hen zal spreken (10:19-20).","passage":{"chapter":10,"from":19,"to":20}},
-{"t":"match","stage":"Begrip","id":"boek-mattheus_10_koppel","pairs":[["Schapen","de leerlingen die uitgaan"],["Wolven","mensen die hen kwaad willen doen"],["Musjes","laten zien dat God alles ziet"]],"exp":"Jezus gebruikt dieren om het gevaar en de zorg van God duidelijk te maken.","passage":{"chapter":10,"from":16,"to":31}},
-{"t":"mc","stage":"Begrip","id":"boek-mattheus_10_kruis","kind":"Denkvraag","q":"Wat bedoelt Jezus met het opnemen van je kruis?","options":["Altijd een houten kruisje bij je dragen","Elke dag een zwaar werk doen om beter te worden","Jezus volgen, ook als je dat veel kan kosten"],"answer":2,"exp":"Een kruis stond voor lijden en dood. Jezus zegt dat volgen verlies kan meebrengen, en dat wie zo verliest, het leven vindt (10:38-39).","passage":{"chapter":10,"from":38,"to":39}},
-{"t":"info","stage":"Verdieping","title":"Eerst Israël, later alle volken","body":"Hier stuurt Jezus de twaalf alleen naar Israël. Aan het einde van het boek, na de opstanding, stuurt Hij zijn leerlingen naar alle volken. De opdracht wordt dan veel breder.","passages":[{"book":"Mattheüs","chapter":28,"from":19,"to":20}]},
-{"t":"reflect","stage":"Verdieping","q":"Jezus noemt de kleine dingen, zoals een beker water. Welke kleine daad van iemand is jou bijgebleven?"}]}
+{
+ "title": "De twaalf worden uitgezonden",
+ "chapter": 10,
+ "book": "Mattheüs",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "De tweede grote toespraak",
+   "body": "Mattheüs bundelt woorden van Jezus in vijf grote toespraken. Na de Bergrede is dit de tweede: instructies voor zijn leerlingen die op pad gaan.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Apostelen",
+     "value": "Het woord betekent: mensen die worden uitgezonden"
+    },
+    {
+     "icon": "road",
+     "label": "Opdracht",
+     "value": "Namens Jezus langs de dorpen en steden gaan"
+    },
+    {
+     "icon": "warning",
+     "label": "Toon",
+     "value": "Jezus is eerlijk: niet iedereen zal hen welkom heten"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-mattheus_10_context",
+   "kind": "Meerkeuze",
+   "q": "Wat betekent het woord apostel?",
+   "options": [
+    "Iemand die de wet uitlegt",
+    "Iemand die wordt uitgezonden",
+    "Iemand die in de tempel dient"
+   ],
+   "answer": 1,
+   "exp": "Een apostel is iemand die erop uit wordt gestuurd. In dit hoofdstuk stuurt Jezus de twaalf op pad.",
+   "passage": {
+    "chapter": 10,
+    "from": 2,
+    "to": 5
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Mattheüs 10",
+   "scenes": [
+    {
+     "title": "Twaalf namen",
+     "ref": "Mattheüs 10:1-4",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus roept zijn twaalf leerlingen bij zich. Hij geeft hun macht om kwade geesten weg te sturen en zieken te genezen."
+      },
+      {
+       "k": "text",
+       "text": "Het is een gemengde groep. Simon Petrus wordt als eerste genoemd. Mattheüs was tollenaar. Judas Iskariot zal Jezus later verraden."
+      },
+      {
+       "k": "ask",
+       "q": "Wat krijgen de twaalf van Jezus mee?",
+       "options": [
+        "Geld voor de hele reis",
+        "Een brief van de priesters",
+        "Macht om te genezen en geesten weg te sturen"
+       ],
+       "answer": 2,
+       "reply": "Ze gaan niet op eigen kracht. Wat ze gaan doen, hebben ze van Jezus gekregen."
+      }
+     ]
+    },
+    {
+     "title": "Waarheen en waarmee",
+     "ref": "Mattheüs 10:5-15",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Voor nu gaan ze niet naar andere volken of naar de Samaritanen, maar naar de mensen van Israël. Jezus noemt hen verloren schapen."
+      },
+      {
+       "k": "text",
+       "text": "Hun boodschap is kort: het koninkrijk van de hemel is dichtbij. Ze hebben alles gratis gekregen en moeten het ook gratis geven."
+      },
+      {
+       "k": "text",
+       "text": "Ze nemen geen geld of extra spullen mee. Ze slapen bij mensen die hen willen ontvangen. Waar niemand luistert, gaan ze weg en schudden het stof van hun voeten."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom hoeven ze geen voorraad mee te nemen?",
+       "options": [
+        "Wie werkt, mag ervan op aan dat hij te eten krijgt",
+        "De reis duurt maar een paar uur",
+        "Ze mogen onderweg niets eten"
+       ],
+       "answer": 0,
+       "reply": "Jezus zegt dat een arbeider zijn eten waard is. Ze zijn afhankelijk van wat hun onderweg gegeven wordt."
+      }
+     ]
+    },
+    {
+     "title": "Schapen tussen wolven",
+     "ref": "Mattheüs 10:16-25",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus waarschuwt: Hij stuurt hen als schapen tussen wolven. Ze moeten slim zijn als slangen en zuiver als duiven."
+      },
+      {
+       "k": "text",
+       "text": "Ze zullen voor rechters en koningen komen te staan. Zelfs families raken verdeeld. Wie tot het einde volhoudt, wordt gered."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 10,
+        "from": 19,
+        "to": 20
+       }
+      }
+     ]
+    },
+    {
+     "title": "Wees niet bang",
+     "ref": "Mattheüs 10:26-33",
+     "icon": "dove",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Meerdere keren zegt Jezus dat ze niet bang hoeven te zijn. Wat Hij hun in stilte leert, mogen ze hardop vertellen."
+      },
+      {
+       "k": "text",
+       "text": "Mensen kunnen het lichaam doden, maar niet de ziel. En God let zelfs op een musje, een vogeltje dat bijna niets kost."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 10,
+        "from": 29,
+        "to": 31
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waarom noemt Jezus de musjes?",
+       "options": [
+        "Om te zeggen dat ze op vogels moeten letten",
+        "Om te laten zien dat God voor hen zorgt, nog veel meer dan voor musjes",
+        "Om te zeggen dat ze niets mogen verkopen"
+       ],
+       "answer": 1,
+       "reply": "Als God zelfs een goedkoop vogeltje niet vergeet, mogen de leerlingen erop vertrouwen dat Hij hen ziet."
+      }
+     ]
+    },
+    {
+     "title": "De prijs van volgen",
+     "ref": "Mattheüs 10:34-42",
+     "icon": "cross",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus zegt dat zijn komst niet overal vrede geeft. De keuze voor Hem kan verdeeldheid brengen, zelfs thuis. Hij vraagt om de eerste plaats."
+      },
+      {
+       "k": "text",
+       "text": "Volgen betekent je kruis opnemen: bereid zijn om iets te verliezen. Wie zijn leven om Jezus verliest, zal het juist vinden."
+      },
+      {
+       "k": "text",
+       "text": "Hij sluit af met een belofte. Wie een leerling ontvangt, ontvangt Hem. Zelfs een beker koud water wordt niet vergeten."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-mattheus_10_volgorde",
+   "q": "Zet de toespraak in de goede volgorde",
+   "items": [
+    "De twaalf krijgen macht om te genezen",
+    "Ze horen waar ze heen gaan en wat ze zeggen",
+    "Jezus waarschuwt voor tegenstand",
+    "Hij belooft dat een beker water telt"
+   ],
+   "exp": "Eerst de roeping (1-4), dan de opdracht (5-15), de waarschuwing (16-25) en aan het slot de belofte (40-42).",
+   "passage": {
+    "chapter": 10,
+    "from": 1,
+    "to": 42
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op hoe vaak Jezus zegt dat ze niet bang hoeven te zijn, en welke reden Hij daarbij geeft.",
+   "passages": [
+    {
+     "chapter": 10,
+     "from": 5,
+     "to": 10
+    },
+    {
+     "chapter": 10,
+     "from": 26,
+     "to": 33
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_10_wo",
+   "kind": "Waar of onwaar",
+   "q": "Jezus belooft zijn leerlingen dat zij overal welkom zullen zijn.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij rekent op afwijzing: sommige huizen en steden zullen niet luisteren, en ze zullen worden opgepakt.",
+   "passage": {
+    "chapter": 10,
+    "from": 14,
+    "to": 18
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_10_spreken",
+   "kind": "Meerkeuze",
+   "q": "Wat moeten de leerlingen doen als ze voor een rechter staan?",
+   "options": [
+    "Van tevoren een lange verdediging leren",
+    "Niet bezorgd zijn, want de Geest geeft hun woorden",
+    "Zwijgen totdat Jezus zelf komt"
+   ],
+   "answer": 1,
+   "exp": "Jezus zegt dat de Geest van hun Vader door hen zal spreken (10:19-20).",
+   "passage": {
+    "chapter": 10,
+    "from": 19,
+    "to": 20
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-mattheus_10_koppel",
+   "pairs": [
+    [
+     "Schapen",
+     "de leerlingen die uitgaan"
+    ],
+    [
+     "Wolven",
+     "mensen die hen kwaad willen doen"
+    ],
+    [
+     "Musjes",
+     "laten zien dat God alles ziet"
+    ]
+   ],
+   "exp": "Jezus gebruikt dieren om het gevaar en de zorg van God duidelijk te maken.",
+   "passage": {
+    "chapter": 10,
+    "from": 16,
+    "to": 31
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_10_kruis",
+   "kind": "Denkvraag",
+   "q": "Wat bedoelt Jezus met het opnemen van je kruis?",
+   "options": [
+    "Altijd een houten kruisje bij je dragen",
+    "Elke dag een zwaar werk doen om beter te worden",
+    "Jezus volgen, ook als je dat veel kan kosten"
+   ],
+   "answer": 2,
+   "exp": "Een kruis stond voor lijden en dood. Jezus zegt dat volgen verlies kan meebrengen, en dat wie zo verliest, het leven vindt (10:38-39).",
+   "passage": {
+    "chapter": 10,
+    "from": 38,
+    "to": 39
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Eerst Israël, later alle volken",
+   "body": "Hier stuurt Jezus de twaalf alleen naar Israël. Aan het einde van het boek, na de opstanding, stuurt Hij zijn leerlingen naar alle volken. De opdracht wordt dan veel breder.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 28,
+     "from": 19,
+     "to": 20
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Jezus noemt de kleine dingen, zoals een beker water. Welke kleine daad van iemand is jou bijgebleven?"
+  }
+ ]
+}

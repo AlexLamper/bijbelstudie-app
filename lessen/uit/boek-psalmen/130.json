@@ -1,0 +1,33 @@
+{"title":"Uit de diepte","chapter":130,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Roepen om vergeving","body":"Deze psalm begint diep. De dichter roept tot God en denkt aan schuld. Schuld is wat je verkeerd deed en wat tussen jou en God of een ander in staat.","facts":[
+  {"icon":"pray","label":"Soort lied","value":"Een boetpsalm: een gebed van iemand die zijn schuld voelt"},
+  {"icon":"water","label":"Diepten","value":"Een beeld van diep water, van grote nood"},
+  {"icon":"road","label":"Opschrift","value":"Een lied van de opgang"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_130_context","kind":"Meerkeuze","q":"Wat is een boetpsalm?","options":["Een lied bij de oogst","Een gebed van iemand die zijn schuld voelt","Een lied voor de kroning van een koning"],"answer":1,"exp":"De dichter weet dat hij vergeving nodig heeft.","passage":{"chapter":130,"from":3,"to":4}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 130","scenes":[
+  {"title":"Een roep van onderen","ref":"Psalm 130:1-2","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter roept uit de diepten. Het is alsof hij in diep water wegzakt."},
+   {"k":"text","text":"Hij vraagt de HEER om te luisteren naar zijn smeken. Ook van zo diep kun je God aanroepen."},
+   {"k":"verse","passage":{"chapter":130,"from":1,"to":2}}]},
+  {"title":"Wie kan blijven staan?","ref":"Psalm 130:3-4","icon":"question","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Als God alle fouten zou bijhouden, wie zou dan voor Hem kunnen staan? Niemand, is het antwoord."},
+   {"k":"text","text":"Maar bij God is vergeving. Dat leidt niet tot onverschilligheid, maar juist tot ontzag voor Hem."},
+   {"k":"verse","passage":{"chapter":130,"from":3,"to":4}},
+   {"k":"ask","q":"Wat geeft de dichter hoop, ondanks zijn schuld?","options":["Dat God graag vergeeft","Dat zijn fouten heel klein zijn","Dat God niet ziet wat mensen doen"],"answer":0,"reply":"Hij maakt zichzelf niet beter dan hij is. Zijn hoop ligt in Gods vergeving."}]},
+  {"title":"Wachten op de morgen","ref":"Psalm 130:5-6","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu wacht de dichter. Hij hoopt op de HEER en op zijn woord."},
+   {"k":"text","text":"Hij verlangt meer dan wachters naar de morgen. Een nachtwaker kijkt uit naar het eerste licht, en weet dat het komt."},
+   {"k":"verse","passage":{"chapter":130,"from":6,"to":6}},
+   {"k":"ask","q":"Waarom past de wachter goed als voorbeeld?","options":["Hij slaapt tot iemand hem wekt","Hij twijfelt of de zon nog opkomt","Hij verlangt en weet zeker dat de morgen komt"],"answer":2,"reply":"Het wachten is lang, maar niet zonder hoop."}]},
+  {"title":"Hoop voor heel Israël","ref":"Psalm 130:7-8","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Aan het eind spreekt de dichter het hele volk aan: Israël, hoop op de HEER."},
+   {"k":"text","text":"Bij Hem is trouwe liefde en volop verlossing. Verlossen is bevrijden. Hij zal Israël bevrijden van al zijn schuld."},
+   {"k":"verse","passage":{"chapter":130,"from":7,"to":8}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_130_volgorde","q":"Zet de gedachten van de psalm in de goede volgorde","items":["Roepen uit de diepte","Bij God is vergeving","Wachten als een wachter","Israël, hoop op de HEER"],"exp":"Van nood (1-2) naar vergeving (3-4), wachten (5-6) en hoop voor allen (7-8).","passage":{"chapter":130,"from":1,"to":8}},
+ {"t":"read","stage":"Lezen","wise":"Lees de psalm langzaam. Let op hoe de dichter steeds een stap hoger komt.","passages":[{"chapter":130,"from":1,"to":8}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_130_waar","kind":"Waar of onwaar","q":"De dichter vindt dat hij genoeg goeds deed om voor God te bestaan.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij zegt dat niemand kan bestaan als God de zonden telt.","passage":{"chapter":130,"from":3,"to":3}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_130_slot","kind":"Meerkeuze","q":"Wat doet de dichter aan het slot met zijn eigen hoop?","options":["Hij houdt die geheim voor anderen","Hij moedigt heel Israël aan om ook te hopen","Hij geeft die op omdat het te lang duurt"],"answer":1,"exp":"Wat hij zelf leerde, deelt hij met het volk.","passage":{"chapter":130,"from":7,"to":7}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_130_weg","kind":"Denkvraag","q":"Welke beweging zie je in de psalm?","options":["Van diepe nood naar hoop","Van vreugde naar wanhoop","Van een klacht over vijanden naar wraak"],"answer":0,"exp":"De psalm begint in de diepte en eindigt met verlossing.","passage":{"chapter":130,"from":1,"to":8}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_130_koppel","pairs":[["Diepten","grote nood"],["Wachter","verlangend uitzien"],["Verlossing","bevrijding van schuld"]],"exp":"Drie kernbeelden en woorden van de psalm.","passage":{"chapter":130,"from":1,"to":8}},
+ {"t":"info","stage":"Verdieping","title":"Een lied dat velen meebidden","body":"In de traditie van de kerk hoort Psalm 130 bij de zeven boetpsalmen. Christenen bidden hem al eeuwen, vaak onder de Latijnse naam 'De profundis': uit de diepten."},
+ {"t":"reflect","stage":"Verdieping","q":"Wat zou jij vanuit jouw diepte tegen God willen zeggen?"}]}

@@ -1,0 +1,36 @@
+{"title":"Ziek, schuldig en alleen","chapter":38,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een zwaar gebed","body":"De dichter is ernstig ziek en draagt schuld. Hij ziet zijn lijden als straf van God. Niet elke ziekte komt door zonde, maar de dichter beleeft het hier zo.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van David"},
+  {"icon":"heal","label":"Nood","value":"Ziekte in het hele lichaam"},
+  {"icon":"pray","label":"Soort lied","value":"Vaak gerekend tot de boetpsalmen: gebeden vol berouw"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_38_context","kind":"Meerkeuze","q":"Welke twee dingen drukken op de dichter?","options":["Armoede en honger","Ziekte en schuld","Een reis en heimwee"],"answer":1,"exp":"Hij noemt zijn kwalen en ook zijn zonde.","passage":{"chapter":38,"from":4,"to":5}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 38","scenes":[
+  {"title":"Niet in uw toorn","ref":"Psalm 38:2-5","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter vraagt God niet te straffen in Zijn boosheid. Het voelt alsof pijlen hem hebben geraakt."},
+   {"k":"verse","passage":{"chapter":38,"from":5,"to":5}},
+   {"k":"text","text":"Zijn schuld is als water dat over zijn hoofd komt en als een last die te zwaar is om te dragen."}]},
+  {"title":"Op van ellende","ref":"Psalm 38:6-11","icon":"heal","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Hij beschrijft zijn lichaam zonder iets te verbergen: wonden, koorts en zwakte. Hij loopt krom en gaat in het zwart."},
+   {"k":"verse","passage":{"chapter":38,"from":10,"to":10}},
+   {"k":"text","text":"Ook al komt er geen woord uit, God kent zijn verlangen en hoort zijn zuchten."},
+   {"k":"ask","q":"Wat troost de dichter in vers 10?","options":["Dat God zijn verlangen en zuchten kent","Dat de ziekte al bijna over is","Dat niemand van zijn ziekte weet"],"answer":0,"reply":"Hij hoeft het niet goed te kunnen uitleggen. God ziet het al."}]},
+  {"title":"Vrienden op afstand","ref":"Psalm 38:12-15","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Zijn vrienden en familie blijven op een afstand. Intussen leggen tegenstanders valstrikken."},
+   {"k":"verse","passage":{"chapter":38,"from":14,"to":15}},
+   {"k":"text","text":"Hij doet alsof hij doof en stom is en gaat niet in op wat ze zeggen."}]},
+  {"title":"Op U hoop ik","ref":"Psalm 38:16-19","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Zijn zwijgen heeft een reden: hij verwacht dat God zal antwoorden."},
+   {"k":"verse","passage":{"chapter":38,"from":16,"to":16}},
+   {"k":"text","text":"Hij staat op het punt te struikelen. Toch vertelt hij God eerlijk wat hij verkeerd deed."},
+   {"k":"ask","q":"Waarom verdedigt de dichter zich niet tegen zijn aanvallers?","options":["Hij vindt dat ze in alles gelijk hebben","Hij hoort echt niets meer","Hij hoopt dat God voor hem antwoordt"],"answer":2,"reply":"Hij legt het antwoord bij God neer."}]},
+  {"title":"Laat mij niet los","ref":"Psalm 38:20-23","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Zijn vijanden zijn sterk en haten hem zonder goede grond. Ze vergelden goed met kwaad."},
+   {"k":"verse","passage":{"chapter":38,"from":22,"to":23}},
+   {"k":"text","text":"De psalm eindigt zonder dat de nood voorbij is. Het laatste wat klinkt, is een roep om hulp aan de God die redt."}]}]},
+ {"t":"read","stage":"Lezen","wise":"Lees zonder haast. Let op hoe de dichter God blijft aanspreken, ook al is niets opgelost.","passages":[{"chapter":38,"from":2,"to":23}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_38_vrienden","kind":"Meerkeuze","q":"Hoe reageren vrienden en familie op zijn ziekte?","options":["Ze verzorgen hem dag en nacht","Ze houden afstand","Ze bidden samen met hem"],"answer":1,"exp":"Zij staan van verre (38:12).","passage":{"chapter":38,"from":12,"to":12}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_38_waar","kind":"Waar of onwaar","q":"Aan het einde van de psalm is de dichter weer helemaal beter.","options":["Waar","Onwaar"],"answer":1,"exp":"Het slot is nog steeds een roep om hulp (38:22-23).","passage":{"chapter":38,"from":22,"to":23}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_38_hoop","kind":"Denkvraag","q":"Waaraan zie je dat de dichter de hoop niet opgeeft?","options":["Hij blijft bidden en verwacht antwoord","Hij maakt plannen om weg te vluchten","Hij zegt dat het allemaal meevalt"],"answer":0,"exp":"Hij zegt dat hij op God hoopt en dat God zal verhoren (38:16).","passage":{"chapter":38,"from":16,"to":16}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_38_koppel","pairs":[["Zware last","schuld die hij niet kan dragen"],["Als een dove","niet ingaan op verwijten"],["Mijn Heil","God als redder"]],"exp":"Drie uitdrukkingen uit het gebed (38:5, 14, 23).","passage":{"chapter":38,"from":5,"to":23}},
+ {"t":"info","stage":"Verdieping","title":"Ziekte en schuld","body":"In het boek Job denken de vrienden dat lijden altijd een straf is. God geeft hun geen gelijk. Ook Jezus wijst die vaste koppeling af bij een man die blind geboren was.","passages":[{"book":"Johannes","chapter":9,"from":2,"to":3}]},
+ {"t":"reflect","stage":"Verdieping","q":"Hoe kun je dicht bij iemand blijven die ziek is, in plaats van op afstand te staan?"}]}

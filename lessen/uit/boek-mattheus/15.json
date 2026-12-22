@@ -1,36 +1,319 @@
-{"title":"Wat maakt een mens onrein?","chapter":15,"book":"Mattheüs","steps":[
-{"t":"info","stage":"Context","title":"Een vraag over handen wassen","body":"Uit Jeruzalem komen kenners van de wet naar Jezus. Het gaat niet om hygiëne, maar om een godsdienstig gebruik.","facts":[
-{"icon":"hand","label":"Handen wassen","value":"Een ritueel vóór het eten, om rein te zijn voor God"},
-{"icon":"scroll","label":"Overlevering","value":"Regels van eerdere leraren, naast de wet van Mozes"},
-{"icon":"heart","label":"Onrein","value":"Niet geschikt om dicht bij God te komen"}]},
-{"t":"mc","stage":"Context","id":"boek-mattheus_15_context","kind":"Meerkeuze","q":"Waarom wasten deze leiders hun handen voor het eten?","options":["Uit angst voor besmettelijke ziekten","Als godsdienstig gebruik om rein te zijn","Omdat de Romeinen dat eisten"],"answer":1,"exp":"Het was een ritueel uit de overlevering. De leerlingen van Jezus deden er niet aan mee (15:2).","passage":{"chapter":15,"from":1,"to":2}},
-{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Mattheüs 15","scenes":[
-{"title":"Gebod of gewoonte","ref":"Mattheüs 15:1-9","icon":"scroll","place":null,"visual":"none","beats":[
-{"k":"text","text":"Ze vragen waarom de leerlingen de oude gewoonte niet volgen. Jezus stelt een vraag terug: waarom breken jullie Gods gebod voor jullie gewoonte?"},
-{"k":"text","text":"Zijn voorbeeld: God zegt dat je voor je vader en moeder moet zorgen en hen moet eren. Maar wie zijn geld aan God belooft, hoeft hen volgens de leiders niet te helpen."},
-{"k":"text","text":"Jezus noemt hen huichelaars. Jesaja zei het al: ze eren God met hun mond, maar hun hart is ver weg."},
-{"k":"ask","q":"Wat verwijt Jezus de leiders?","options":["Hun eigen regel zet een gebod van God opzij","Zij wassen hun handen te weinig","Zij zorgen te goed voor hun ouders"],"answer":0,"reply":"Een vrome belofte werd een uitweg om je ouders niet te helpen."}]},
-{"title":"Van binnenuit","ref":"Mattheüs 15:10-20","icon":"heart","place":null,"visual":"none","beats":[
-{"k":"text","text":"Jezus roept de menigte. Niet wat je mond ingaat maakt je onrein, maar wat eruit komt."},
-{"k":"text","text":"De farizeeën ergeren zich. Jezus noemt hen blinde gidsen van blinden. Petrus vraagt om uitleg."},
-{"k":"verse","passage":{"chapter":15,"from":18,"to":20}},
-{"k":"ask","q":"Waar komt het kwaad volgens Jezus vandaan?","options":["Uit ongewassen handen","Uit verkeerd eten","Uit het hart van de mens"],"answer":2,"reply":"Slechte gedachten en daden beginnen van binnen. Water op de handen lost dat niet op."}]},
-{"title":"Een moeder houdt vol","ref":"Mattheüs 15:21-28","icon":"pray","place":"Tyrus","visual":"none","beats":[
-{"k":"text","text":"Jezus trekt naar de streek van Tyrus en Sidon. Een Kanaänitische vrouw, niet uit Israël, roept om hulp voor haar dochter."},
-{"k":"text","text":"Eerst zwijgt Jezus. Dan zegt Hij dat Hij naar Israël is gestuurd, en dat je het brood van de kinderen niet aan de honden geeft."},
-{"k":"text","text":"Zij antwoordt dat de hondjes toch de kruimels van tafel eten. Jezus prijst haar grote geloof. Haar dochter wordt genezen."},
-{"k":"ask","q":"Wat prijst Jezus in deze vrouw?","options":["Haar kennis van de wet","Haar geloof","Haar afkomst"],"answer":1,"reply":"Ze hoort niet bij Israël, maar blijft vertrouwen dat Hij kan en wil helpen."}]},
-{"title":"Weer brood voor velen","ref":"Mattheüs 15:29-39","icon":"bread","place":"Meer van Galilea","visual":"none","beats":[
-{"k":"text","text":"Bij het meer gaat Jezus op een berg zitten. Mensen brengen zieken bij Hem. Hij geneest hen en zij eren de God van Israël."},
-{"k":"text","text":"De menigte is al drie dagen bij Hem en heeft niets meer te eten. Jezus wil hen niet hongerig wegsturen."},
-{"k":"text","text":"Met zeven broden en een paar visjes krijgt iedereen genoeg. Er blijven zeven manden over. Daarna vaart Jezus naar de streek van Magadan."}]}]},
-{"t":"map","stage":"Verhaallijn","title":"Buiten de grens en terug","focus":["Tyrus","Meer van Galilea"],"notes":{"Tyrus":"In deze streek, buiten Israël, roept de Kanaänitische vrouw om hulp (15:21-22).","Meer van Galilea":"Bij het meer geneest Jezus velen en geeft Hij de menigte te eten (15:29)."},"tasks":[
-{"q":"In welke streek ontmoet Jezus de Kanaänitische vrouw?","place":"Tyrus","exp":"Hij was naar de streek van Tyrus en Sidon gegaan (15:21)."},
-{"q":"Bij welk water geeft Jezus de menigte te eten?","place":"Meer van Galilea","exp":"Jezus ging terug naar het meer van Galilea (15:29)."}]},
-{"t":"read","stage":"Lezen","wise":"Vergelijk de leiders uit Jeruzalem met de vrouw uit de streek van Tyrus. Wie komt hoe naar Jezus?","passages":[{"chapter":15,"from":1,"to":11},{"chapter":15,"from":21,"to":28}]},
-{"t":"mc","stage":"Begrip","id":"boek-mattheus_15_wo","kind":"Waar of onwaar","q":"Jezus zegt dat eten met ongewassen handen een mens onrein maakt.","options":["Waar","Onwaar"],"answer":1,"exp":"Jezus zegt juist dat dit niet onrein maakt. Wat uit het hart komt doet dat wel (15:20).","passage":{"chapter":15,"from":20,"to":20}},
-{"t":"mc","stage":"Begrip","id":"boek-mattheus_15_vrouw","kind":"Denkvraag","q":"Wat laat het antwoord van de vrouw over de kruimels zien?","options":["Dat zij boos wegloopt","Dat zij zelfs van een klein beetje hulp alles verwacht","Dat zij honger heeft en brood wil kopen"],"answer":1,"exp":"Zij laat zich niet afschrikken. Een kruimel van wat Jezus geeft, is voor haar genoeg (15:27).","passage":{"chapter":15,"from":27,"to":28}},
-{"t":"match","stage":"Begrip","id":"boek-mattheus_15_koppel","pairs":[["De leiders","houden vast aan hun overlevering"],["Petrus","vraagt om uitleg"],["De moeder","roept om hulp voor haar kind"]],"exp":"Drie heel verschillende manieren om met Jezus om te gaan.","passage":{"chapter":15,"from":1,"to":28}},
-{"t":"mc","stage":"Begrip","id":"boek-mattheus_15_brood","kind":"Meerkeuze","q":"Waarom wil Jezus de menigte niet zomaar wegsturen?","options":["Ze zouden onderweg van honger kunnen bezwijken","Ze hebben nog niet betaald","Hij wil dat ze drie dagen vasten"],"answer":0,"exp":"Jezus heeft medelijden: ze zijn al drie dagen bij Hem en hebben niets te eten (15:32).","passage":{"chapter":15,"from":32,"to":32}},
-{"t":"info","stage":"Verdieping","title":"Een moeilijk antwoord","body":"Jezus' woorden over de honden klinken hard. Uitleggers wijzen erop dat zijn zending toen eerst voor Israël was, en sommigen denken dat Hij haar geloof op de proef stelt. De tekst eindigt in elk geval met lof en genezing.","passages":[{"book":"Mattheüs","chapter":10,"from":5,"to":6}]},
-{"t":"reflect","stage":"Verdieping","q":"Welke gewoonte kan voor mensen belangrijker worden dan waar die eigenlijk voor bedoeld was?"}]}
+{
+ "title": "Wat maakt een mens onrein?",
+ "chapter": 15,
+ "book": "Mattheüs",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een vraag over handen wassen",
+   "body": "Uit Jeruzalem komen kenners van de wet naar Jezus. Het gaat niet om hygiëne, maar om een godsdienstig gebruik.",
+   "facts": [
+    {
+     "icon": "hand",
+     "label": "Handen wassen",
+     "value": "Een ritueel vóór het eten, om rein te zijn voor God"
+    },
+    {
+     "icon": "scroll",
+     "label": "Overlevering",
+     "value": "Regels van eerdere leraren, naast de wet van Mozes"
+    },
+    {
+     "icon": "heart",
+     "label": "Onrein",
+     "value": "Niet geschikt om dicht bij God te komen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-mattheus_15_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom wasten deze leiders hun handen voor het eten?",
+   "options": [
+    "Uit angst voor besmettelijke ziekten",
+    "Als godsdienstig gebruik om rein te zijn",
+    "Omdat de Romeinen dat eisten"
+   ],
+   "answer": 1,
+   "exp": "Het was een ritueel uit de overlevering. De leerlingen van Jezus deden er niet aan mee (15:2).",
+   "passage": {
+    "chapter": 15,
+    "from": 1,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Mattheüs 15",
+   "scenes": [
+    {
+     "title": "Gebod of gewoonte",
+     "ref": "Mattheüs 15:1-9",
+     "icon": "scroll",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ze vragen waarom de leerlingen de oude gewoonte niet volgen. Jezus stelt een vraag terug: waarom breken jullie Gods gebod voor jullie gewoonte?"
+      },
+      {
+       "k": "text",
+       "text": "Zijn voorbeeld: God zegt dat je voor je vader en moeder moet zorgen en hen moet eren. Maar wie zijn geld aan God belooft, hoeft hen volgens de leiders niet te helpen."
+      },
+      {
+       "k": "text",
+       "text": "Jezus noemt hen huichelaars. Jesaja zei het al: ze eren God met hun mond, maar hun hart is ver weg."
+      },
+      {
+       "k": "ask",
+       "q": "Wat verwijt Jezus de leiders?",
+       "options": [
+        "Hun eigen regel zet een gebod van God opzij",
+        "Zij wassen hun handen te weinig",
+        "Zij zorgen te goed voor hun ouders"
+       ],
+       "answer": 0,
+       "reply": "Een vrome belofte werd een uitweg om je ouders niet te helpen."
+      }
+     ]
+    },
+    {
+     "title": "Van binnenuit",
+     "ref": "Mattheüs 15:10-20",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus roept de menigte. Niet wat je mond ingaat maakt je onrein, maar wat eruit komt."
+      },
+      {
+       "k": "text",
+       "text": "De farizeeën ergeren zich. Jezus noemt hen blinde gidsen van blinden. Petrus vraagt om uitleg."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 15,
+        "from": 18,
+        "to": 20
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waar komt het kwaad volgens Jezus vandaan?",
+       "options": [
+        "Uit ongewassen handen",
+        "Uit verkeerd eten",
+        "Uit het hart van de mens"
+       ],
+       "answer": 2,
+       "reply": "Slechte gedachten en daden beginnen van binnen. Water op de handen lost dat niet op."
+      }
+     ]
+    },
+    {
+     "title": "Een moeder houdt vol",
+     "ref": "Mattheüs 15:21-28",
+     "icon": "pray",
+     "place": "Tyrus",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus trekt naar de streek van Tyrus en Sidon. Een Kanaänitische vrouw, niet uit Israël, roept om hulp voor haar dochter."
+      },
+      {
+       "k": "text",
+       "text": "Eerst zwijgt Jezus. Dan zegt Hij dat Hij naar Israël is gestuurd, en dat je het brood van de kinderen niet aan de honden geeft."
+      },
+      {
+       "k": "text",
+       "text": "Zij antwoordt dat de hondjes toch de kruimels van tafel eten. Jezus prijst haar grote geloof. Haar dochter wordt genezen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat prijst Jezus in deze vrouw?",
+       "options": [
+        "Haar kennis van de wet",
+        "Haar geloof",
+        "Haar afkomst"
+       ],
+       "answer": 1,
+       "reply": "Ze hoort niet bij Israël, maar blijft vertrouwen dat Hij kan en wil helpen."
+      }
+     ]
+    },
+    {
+     "title": "Weer brood voor velen",
+     "ref": "Mattheüs 15:29-39",
+     "icon": "food",
+     "place": "Meer van Galilea",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Bij het meer gaat Jezus op een berg zitten. Mensen brengen zieken bij Hem. Hij geneest hen en zij eren de God van Israël."
+      },
+      {
+       "k": "text",
+       "text": "De menigte is al drie dagen bij Hem en heeft niets meer te eten. Jezus wil hen niet hongerig wegsturen."
+      },
+      {
+       "k": "text",
+       "text": "Met zeven broden en een paar visjes krijgt iedereen genoeg. Er blijven zeven manden over. Daarna vaart Jezus naar de streek van Magadan."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "Buiten de grens en terug",
+   "focus": [
+    "Tyrus",
+    "Meer van Galilea"
+   ],
+   "notes": {
+    "Tyrus": "In deze streek, buiten Israël, roept de Kanaänitische vrouw om hulp (15:21-22).",
+    "Meer van Galilea": "Bij het meer geneest Jezus velen en geeft Hij de menigte te eten (15:29)."
+   },
+   "tasks": [
+    {
+     "q": "In welke streek ontmoet Jezus de Kanaänitische vrouw?",
+     "place": "Tyrus",
+     "exp": "Hij was naar de streek van Tyrus en Sidon gegaan (15:21)."
+    },
+    {
+     "q": "Bij welk water geeft Jezus de menigte te eten?",
+     "place": "Meer van Galilea",
+     "exp": "Jezus ging terug naar het meer van Galilea (15:29)."
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vergelijk de leiders uit Jeruzalem met de vrouw uit de streek van Tyrus. Wie komt hoe naar Jezus?",
+   "passages": [
+    {
+     "chapter": 15,
+     "from": 1,
+     "to": 11
+    },
+    {
+     "chapter": 15,
+     "from": 21,
+     "to": 28
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_15_wo",
+   "kind": "Waar of onwaar",
+   "q": "Jezus zegt dat eten met ongewassen handen een mens onrein maakt.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Jezus zegt juist dat dit niet onrein maakt. Wat uit het hart komt doet dat wel (15:20).",
+   "passage": {
+    "chapter": 15,
+    "from": 20,
+    "to": 20
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_15_vrouw",
+   "kind": "Denkvraag",
+   "q": "Wat laat het antwoord van de vrouw over de kruimels zien?",
+   "options": [
+    "Dat zij boos wegloopt",
+    "Dat zij zelfs van een klein beetje hulp alles verwacht",
+    "Dat zij honger heeft en brood wil kopen"
+   ],
+   "answer": 1,
+   "exp": "Zij laat zich niet afschrikken. Een kruimel van wat Jezus geeft, is voor haar genoeg (15:27).",
+   "passage": {
+    "chapter": 15,
+    "from": 27,
+    "to": 28
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-mattheus_15_koppel",
+   "pairs": [
+    [
+     "De leiders",
+     "houden vast aan hun overlevering"
+    ],
+    [
+     "Petrus",
+     "vraagt om uitleg"
+    ],
+    [
+     "De moeder",
+     "roept om hulp voor haar kind"
+    ]
+   ],
+   "exp": "Drie heel verschillende manieren om met Jezus om te gaan.",
+   "passage": {
+    "chapter": 15,
+    "from": 1,
+    "to": 28
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_15_brood",
+   "kind": "Meerkeuze",
+   "q": "Waarom wil Jezus de menigte niet zomaar wegsturen?",
+   "options": [
+    "Ze zouden onderweg van honger kunnen bezwijken",
+    "Ze hebben nog niet betaald",
+    "Hij wil dat ze drie dagen vasten"
+   ],
+   "answer": 0,
+   "exp": "Jezus heeft medelijden: ze zijn al drie dagen bij Hem en hebben niets te eten (15:32).",
+   "passage": {
+    "chapter": 15,
+    "from": 32,
+    "to": 32
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een moeilijk antwoord",
+   "body": "Jezus' woorden over de honden klinken hard. Uitleggers wijzen erop dat zijn zending toen eerst voor Israël was, en sommigen denken dat Hij haar geloof op de proef stelt. De tekst eindigt in elk geval met lof en genezing.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 10,
+     "from": 5,
+     "to": 6
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Welke gewoonte kan voor mensen belangrijker worden dan waar die eigenlijk voor bedoeld was?"
+  }
+ ]
+}

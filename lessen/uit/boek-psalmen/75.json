@@ -1,0 +1,33 @@
+{"title":"God is de rechter","chapter":75,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Wie mag zich groot maken?","body":"Deze psalm gaat over trotse mensen en over God die eerlijk oordeelt. Het volk dankt, en midden in het lied klinken woorden die van God zelf komen.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van Asaf"},
+  {"icon":"book","label":"Hoorn","value":"Beeld voor kracht en ook voor trots"},
+  {"icon":"heart","label":"Soort lied","value":"Een lied van dank en vertrouwen"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_75_context","kind":"Meerkeuze","q":"Waar staat de hoorn in deze psalm voor?","options":["Kracht en trots","Muziek en dans","Honger en dorst"],"answer":0,"exp":"Wie zijn hoorn omhoog steekt, laat zijn macht zien en doet trots.","passage":{"chapter":75,"from":5,"to":6}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 75","scenes":[
+  {"title":"Wij danken U","ref":"Psalm 75:1-2","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het lied begint met dank. God is dichtbij, en mensen vertellen over zijn wonderen."},
+   {"k":"verse","passage":{"chapter":75,"from":2,"to":2}},
+   {"k":"text","text":"Vanuit die dank klinkt daarna de boodschap over recht."}]},
+  {"title":"God spreekt","ref":"Psalm 75:3-6","icon":"scroll","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu spreekt God. Op de tijd die Hij kiest, zal Hij rechtvaardig oordelen."},
+   {"k":"text","text":"Ook als de aarde en haar bewoners wankelen, houdt Hij de pilaren vast. De wereld stort niet in."},
+   {"k":"text","text":"Hij waarschuwt wie zich dwaas en slecht gedragen: maak je niet groot en spreek niet hooghartig."},
+   {"k":"ask","q":"Wie bepaalt wanneer er recht gesproken wordt?","options":["De sterkste mens op dat moment","God, op de tijd die Hij kiest","De menigte door hard te roepen"],"answer":1,"reply":"Het kan lang lijken te duren. Toch zegt God dat Hij zijn tijd kiest en eerlijk oordeelt."}]},
+  {"title":"Waar eer vandaan komt","ref":"Psalm 75:7-9","icon":"mountain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Aanzien komt niet uit het oosten, het westen of de woestijn. God is de rechter: de een maakt Hij klein, de ander richt Hij op."},
+   {"k":"verse","passage":{"chapter":75,"from":8,"to":8}},
+   {"k":"text","text":"In zijn hand is een beker met sterke wijn. Dat is een beeld voor zijn oordeel. Wie kwaad doet, moet die tot de bodem leegdrinken."},
+   {"k":"ask","q":"Wat betekent de beker in Gods hand?","options":["Een feest voor alle gasten","Gods oordeel over het kwaad","Een geschenk voor de koning"],"answer":1,"reply":"De Bijbel gebruikt de beker vaker als beeld voor straf die niet te ontlopen is."}]},
+  {"title":"Blijven zingen","ref":"Psalm 75:10-11","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter wil dit altijd blijven vertellen en zingen voor de God van Jakob."},
+   {"k":"text","text":"Het slot vat samen: de macht van slechte mensen wordt gebroken, wie rechtvaardig leeft wordt opgericht."},
+   {"k":"verse","passage":{"chapter":75,"from":11,"to":11}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_75_volgorde","q":"Zet de gedachten van de psalm in de goede volgorde","items":["Dank voor Gods wonderen","God belooft eerlijk te oordelen","God vernedert en verhoogt","De dichter blijft zingen"],"exp":"De psalm gaat van dank (2) via Gods woord (3) en oordeel (8) naar zang (10).","passage":{"chapter":75,"from":2,"to":10}},
+ {"t":"read","stage":"Lezen","wise":"Probeer te horen wie er spreekt: het volk, God of de dichter.","passages":[{"chapter":75,"from":1,"to":11}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_75_windstreek","kind":"Meerkeuze","q":"Wat wil de dichter zeggen met oosten, westen en woestijn?","options":["Dat eer uiteindelijk niet van mensen of plaatsen komt","Dat je naar het oosten moet reizen voor succes","Dat de woestijn de beste plek is om te wonen"],"answer":0,"exp":"Niet een windstreek, maar God als rechter verhoogt en vernedert.","passage":{"chapter":75,"from":7,"to":8}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_75_waar","kind":"Waar of onwaar","q":"Volgens de psalm glipt de wereld God uit handen als alles wankelt.","options":["Waar","Onwaar"],"answer":1,"exp":"God zegt dat Hij de pilaren van de aarde vastzet (75:4).","passage":{"chapter":75,"from":4,"to":4}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_75_kern","kind":"Denkvraag","q":"Waarom hoeft iemand die onrecht lijdt niet te wanhopen volgens dit lied?","options":["Omdat hij zelf de macht zal grijpen","Omdat God rechter is en zal oordelen","Omdat trotse mensen nooit bestaan"],"answer":1,"exp":"God oordeelt op zijn tijd en keert de verhoudingen om.","passage":{"chapter":75,"from":3,"to":8}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_75_koppel","pairs":[["Pilaren","God houdt de aarde vast"],["Hoorn","kracht en trots"],["Beker","Gods oordeel"]],"exp":"Drie beelden dragen de boodschap van deze psalm.","passage":{"chapter":75,"from":4,"to":9}},
+ {"t":"info","stage":"Verdieping","title":"De omkering bij Hanna en Maria","body":"Dat God hoge mensen kan vernederen en lage mensen verhogen, komt vaker terug. Hanna zingt erover, en later ook Maria.","passages":[{"book":"1 Samuël","chapter":2,"from":7,"to":7},{"book":"Lukas","chapter":1,"from":52,"to":52}]},
+ {"t":"reflect","stage":"Verdieping","q":"Wanneer merk je bij jezelf de neiging om je groter te maken dan je bent?"}]}

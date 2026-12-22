@@ -1,0 +1,36 @@
+{"title":"De HEER boven alle goden","chapter":135,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een loflied met redenen","body":"Deze psalm roept op om God te prijzen en zegt ook waarom. Hij kijkt naar de natuur, naar de geschiedenis van Israël en naar de afgoden van andere volken.","facts":[
+  {"icon":"star","label":"Halleluja","value":"Hebreeuws voor: prijs de HEER"},
+  {"icon":"question","label":"Afgod","value":"Iets dat mensen als god vereren, maar geen god is"},
+  {"icon":"house","label":"Zangers","value":"Mensen die in de voorhoven van het huis van God staan"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_135_context","kind":"Meerkeuze","q":"Wat betekent halleluja?","options":["Tot ziens in vrede","Prijs de HEER","God, help mij"],"answer":1,"exp":"De psalm begint en eindigt met deze oproep.","passage":{"chapter":135,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 135","scenes":[
+  {"title":"Gekozen volk","ref":"Psalm 135:1-4","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dienaren van de HEER krijgen de oproep om zijn naam te prijzen, want Hij is goed."},
+   {"k":"text","text":"Een eerste reden: Hij heeft Jakob, dat is Israël, uitgekozen als zijn eigen volk."},
+   {"k":"verse","passage":{"chapter":135,"from":3,"to":4}}]},
+  {"title":"Heer over de natuur","ref":"Psalm 135:5-7","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God is groter dan alle goden. Hij doet wat Hij wil, in de hemel, op aarde en in de diepten van de zee."},
+   {"k":"text","text":"Wolken, bliksem, regen en wind komen van Hem. Dat was van belang: veel volken dachten dat een eigen weergod daarover ging."},
+   {"k":"verse","passage":{"chapter":135,"from":6,"to":7}},
+   {"k":"ask","q":"Waarom noemt de psalm regen en wind?","options":["Om te zeggen dat de HEER, en geen andere god, erover gaat","Om boeren te leren wanneer ze moeten zaaien","Om te waarschuwen dat onweer altijd straf is"],"answer":0,"reply":"Ook het weer valt onder de macht van de HEER."}]},
+  {"title":"Redder in de geschiedenis","ref":"Psalm 135:8-14","icon":"road","place":"Egypte","visual":"none","beats":[
+   {"k":"text","text":"Dan komt de geschiedenis. God strafte Egypte met tekenen en met de dood van de eerstgeborenen, en bevrijdde zo zijn volk."},
+   {"k":"text","text":"Koningen als Sihon en Og stonden Israël in de weg. Zij werden verslagen, en het volk kreeg land. God blijft voor zijn volk opkomen."},
+   {"k":"verse","passage":{"chapter":135,"from":13,"to":14}}]},
+  {"title":"Beelden zonder adem","ref":"Psalm 135:15-18","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu komt het contrast. De goden van andere volken zijn van zilver en goud, door mensen gemaakt."},
+   {"k":"text","text":"Ze hebben een mond, ogen en oren, maar spreken, zien en horen niet. Wie erop vertrouwt, wordt net zo leeg."},
+   {"k":"ask","q":"Wat is volgens de psalm het probleem met deze beelden?","options":["Ze zijn te klein om mee te nemen","Ze zijn van het verkeerde metaal gemaakt","Ze leven niet en kunnen niets doen"],"answer":2,"reply":"Mensen maakten ze. Er zit geen leven in, dus kunnen ze niet helpen."}]},
+  {"title":"Iedereen mee","ref":"Psalm 135:19-21","icon":"crowd","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Tot slot worden groepen een voor een opgeroepen: Israël, de priesters uit Aäron, de Levieten en ieder die ontzag heeft voor de HEER."},
+   {"k":"text","text":"Het lied sluit waar het begon: met halleluja."},
+   {"k":"verse","passage":{"chapter":135,"from":19,"to":20}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_135_volgorde","q":"Zet de stappen van de psalm in de goede volgorde","items":["God koos Israël","Hij gaat over wind en regen","Hij bevrijdde uit Egypte","Afgoden kunnen niets"],"exp":"Keuze (4), schepping (6-7), geschiedenis (8-12) en afgoden (15-18).","passage":{"chapter":135,"from":1,"to":21}},
+ {"t":"read","stage":"Lezen","wise":"Vergelijk wat de HEER doet met wat de beelden niet kunnen.","passages":[{"chapter":135,"from":5,"to":7},{"chapter":135,"from":13,"to":21}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_135_verschil","kind":"Meerkeuze","q":"Wat is het grote verschil tussen de HEER en de afgoden?","options":["De HEER is ouder dan de afgoden","De HEER handelt, de afgoden kunnen niets","De HEER is van kostbaarder materiaal"],"answer":1,"exp":"God doet wat Hij wil. De beelden hebben niet eens adem.","passage":{"chapter":135,"from":6,"to":17}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_135_waar","kind":"Waar of onwaar","q":"Volgens de psalm ga je lijken op waar je je vertrouwen op stelt.","options":["Waar","Onwaar"],"answer":0,"exp":"Makers en aanbidders van de beelden worden zoals die beelden.","passage":{"chapter":135,"from":18,"to":18}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_135_waarom","kind":"Denkvraag","q":"Waarom vertelt een loflied over gebeurtenissen van vroeger?","options":["Die laten zien wie God is en geven reden om Hem te prijzen","Om het volk te leren hoe men oorlog voert","Omdat de dichter niets over het heden wist"],"answer":0,"exp":"Lof in Israël rust op wat God gedaan heeft.","passage":{"chapter":135,"from":8,"to":13}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_135_koppel","pairs":[["Natuur","bliksem, regen en wind"],["Geschiedenis","bevrijding uit Egypte"],["Afgoden","mond zonder woorden"]],"exp":"Drie terreinen waarop de psalm God prijst.","passage":{"chapter":135,"from":7,"to":16}},
+ {"t":"info","stage":"Verdieping","title":"Een lied met bekende zinnen","body":"Psalm 135 gebruikt woorden die je ook elders vindt. Het stuk over de afgoden staat bijna zo in Psalm 115. Zo bouwde Israël nieuwe liederen met vertrouwde zinnen.","passages":[{"book":"Psalmen","chapter":115,"from":3,"to":8}]},
+ {"t":"reflect","stage":"Verdieping","q":"Waar stellen mensen vandaag hun vertrouwen op, en jij zelf?"}]}

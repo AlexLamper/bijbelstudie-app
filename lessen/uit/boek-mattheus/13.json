@@ -1,36 +1,316 @@
-{"title":"Verhalen over het koninkrijk","chapter":13,"book":"Mattheüs","steps":[
-{"t":"info","stage":"Context","title":"De derde grote toespraak","body":"Jezus vertelt een reeks gelijkenissen. Hij zit in een boot en de mensen staan op de oever van het meer.","facts":[
-{"icon":"book","label":"Gelijkenis","value":"Een verhaal uit het gewone leven dat iets over God duidelijk maakt"},
-{"icon":"crown","label":"Koninkrijk","value":"Het koningschap van God: waar Hij regeert"},
-{"icon":"grain","label":"Beelden","value":"Boeren, bakken, handel en vissen: dat kende iedereen"}]},
-{"t":"mc","stage":"Context","id":"boek-mattheus_13_context","kind":"Meerkeuze","q":"Wat is een gelijkenis?","options":["Een lijst met regels van de priesters","Een lied dat in de tempel wordt gezongen","Een verhaal uit het gewone leven met een diepere betekenis"],"answer":2,"exp":"Jezus gebruikt alledaagse dingen om te laten zien hoe het gaat met het koninkrijk van God.","passage":{"chapter":13,"from":3,"to":3}},
-{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Mattheüs 13","scenes":[
-{"title":"De zaaier","ref":"Mattheüs 13:1-9","icon":"grain","place":null,"visual":"none","beats":[
-{"k":"text","text":"Een boer strooit zaad. Een deel valt op de weg en wordt door vogels opgegeten."},
-{"k":"text","text":"Zaad op rotsgrond komt snel op, maar verdroogt omdat het geen wortel heeft. Zaad tussen doornen wordt verstikt."},
-{"k":"text","text":"Zaad in goede grond geeft wel vrucht, heel veel zelfs."}]},
-{"title":"Waarom in verhalen?","ref":"Mattheüs 13:10-23","icon":"question","place":null,"visual":"none","beats":[
-{"k":"text","text":"De leerlingen vragen waarom Jezus zo spreekt. Hij zegt dat zij de geheimen van het koninkrijk mogen kennen. Veel anderen kijken wel, maar zien het niet, zoals Jesaja al zei."},
-{"k":"text","text":"Dan legt Hij de zaaier uit. Het zaad is de boodschap over het koninkrijk. De grond laat zien hoe mensen die horen."},
-{"k":"text","text":"Sommigen begrijpen het niet, anderen houden niet vol bij moeite, of zorgen en rijkdom verstikken het. Wie hoort en begrijpt, draagt vrucht."},
-{"k":"ask","q":"Waar staat de verschillende grond voor?","options":["Voor verschillende manieren van luisteren","Voor verschillende landen","Voor de seizoenen van het jaar"],"answer":0,"reply":"Het zaad is steeds hetzelfde. Het verschil zit in wat er met het woord gebeurt bij wie het hoort."}]},
-{"title":"Onkruid, zaadje en gist","ref":"Mattheüs 13:24-43","icon":"food","place":null,"visual":"none","beats":[
-{"k":"text","text":"Een vijand zaait onkruid tussen de tarwe. De boer laat beide groeien tot de oogst, zodat de tarwe niet mee wordt uitgetrokken."},
-{"k":"text","text":"Het koninkrijk is ook als een mosterdzaadje dat een grote plant wordt, en als een beetje gist dat al het meel doortrekt."},
-{"k":"text","text":"Later legt Jezus het onkruid uit. Aan het einde van deze wereld scheidt Hij goed en kwaad. Dan zullen de rechtvaardigen stralen als de zon."},
-{"k":"ask","q":"Wat hebben het mosterdzaadje en de gist samen?","options":["Ze bederven snel","Iets kleins krijgt een groot gevolg","Ze zijn alleen voor rijke mensen"],"answer":1,"reply":"Het begin lijkt onbeduidend. Toch groeit het en werkt het door."}]},
-{"title":"Schat, parel en net","ref":"Mattheüs 13:44-52","icon":"search","place":null,"visual":"none","beats":[
-{"k":"text","text":"Een man vindt een schat in een akker. Vol blijdschap verkoopt hij alles om die akker te kopen."},
-{"k":"text","text":"Een koopman doet hetzelfde voor één heel kostbare parel. En een net vol vissen wordt op de oever gesorteerd in goed en slecht."},
-{"k":"verse","passage":{"chapter":13,"from":44,"to":44}}]},
-{"title":"Niet welkom in eigen stad","ref":"Mattheüs 13:53-58","icon":"house","place":"Nazareth","visual":"none","beats":[
-{"k":"text","text":"Jezus komt in de stad waar Hij opgroeide en onderwijst in de synagoge. De mensen staan versteld van zijn wijsheid."},
-{"k":"text","text":"Maar ze kennen zijn familie: is Hij niet de zoon van de timmerman? Ze ergeren zich aan Hem, en Hij doet daar niet veel wonderen."},
-{"k":"ask","q":"Waarom nemen ze Jezus daar niet aan?","options":["Ze denken Hem al te kennen","Ze kunnen Hem niet verstaan","Hij wil niet in de synagoge spreken"],"answer":0,"reply":"Zijn gewone afkomst staat hun in de weg. Mattheüs noemt het ongeloof."}]}]},
-{"t":"read","stage":"Lezen","wise":"Lees de zaaier en de uitleg erna. Vergelijk per soort grond het beeld met wat Jezus ermee bedoelt.","passages":[{"chapter":13,"from":3,"to":9},{"chapter":13,"from":18,"to":23},{"chapter":13,"from":44,"to":46}]},
-{"t":"mc","stage":"Begrip","id":"boek-mattheus_13_onkruid","kind":"Meerkeuze","q":"Waarom mag het onkruid nog niet worden uitgetrokken?","options":["Omdat onkruid goed is voor de grond","Omdat de knechten te moe zijn","Omdat dan ook de tarwe kan worden beschadigd"],"answer":2,"exp":"De boer wil geen tarwe verliezen. Pas bij de oogst wordt gescheiden (13:29-30).","passage":{"chapter":13,"from":29,"to":30}},
-{"t":"mc","stage":"Begrip","id":"boek-mattheus_13_schat","kind":"Denkvraag","q":"Waarom verkoopt de man alles voor de akker?","options":["Omdat hij schulden moet betalen","Omdat de schat hem veel meer waard is dan wat hij heeft","Omdat een boer hem daartoe dwingt"],"answer":1,"exp":"Hij doet het uit blijdschap, niet met tegenzin. Zo kostbaar is het koninkrijk (13:44).","passage":{"chapter":13,"from":44,"to":44}},
-{"t":"match","stage":"Begrip","id":"boek-mattheus_13_koppel","pairs":[["Zaad op de weg","door vogels opgegeten"],["Zaad op rotsgrond","verdroogt zonder wortel"],["Zaad tussen doornen","wordt verstikt"]],"exp":"Alleen het zaad in goede grond draagt vrucht.","passage":{"chapter":13,"from":4,"to":7}},
-{"t":"mc","stage":"Begrip","id":"boek-mattheus_13_wo","kind":"Waar of onwaar","q":"In zijn eigen stad is iedereen blij met Jezus en gelooft men in Hem.","options":["Waar","Onwaar"],"answer":1,"exp":"De mensen zijn verbaasd, maar ergeren zich aan Hem (13:57-58).","passage":{"chapter":13,"from":57,"to":58}},
-{"t":"info","stage":"Verdieping","title":"Beloofd door een psalm","body":"Mattheüs merkt op dat Jezus' spreken in gelijkenissen past bij oude woorden. Hij haalt een psalm aan waarin de dichter verborgen dingen vertelt door middel van spreuken en verhalen.","passages":[{"book":"Psalmen","chapter":78,"from":2,"to":2}]},
-{"t":"reflect","stage":"Verdieping","q":"Welke soort grond uit het verhaal zet jou het meest aan het denken, en waarom?"}]}
+{
+ "title": "Verhalen over het koninkrijk",
+ "chapter": 13,
+ "book": "Mattheüs",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "De derde grote toespraak",
+   "body": "Jezus vertelt een reeks gelijkenissen. Hij zit in een boot en de mensen staan op de oever van het meer.",
+   "facts": [
+    {
+     "icon": "book",
+     "label": "Gelijkenis",
+     "value": "Een verhaal uit het gewone leven dat iets over God duidelijk maakt"
+    },
+    {
+     "icon": "crown",
+     "label": "Koninkrijk",
+     "value": "Het koningschap van God: waar Hij regeert"
+    },
+    {
+     "icon": "grain",
+     "label": "Beelden",
+     "value": "Boeren, bakken, handel en vissen: dat kende iedereen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-mattheus_13_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is een gelijkenis?",
+   "options": [
+    "Een lijst met regels van de priesters",
+    "Een lied dat in de tempel wordt gezongen",
+    "Een verhaal uit het gewone leven met een diepere betekenis"
+   ],
+   "answer": 2,
+   "exp": "Jezus gebruikt alledaagse dingen om te laten zien hoe het gaat met het koninkrijk van God.",
+   "passage": {
+    "chapter": 13,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Mattheüs 13",
+   "scenes": [
+    {
+     "title": "De zaaier",
+     "ref": "Mattheüs 13:1-9",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een boer strooit zaad. Een deel valt op de weg en wordt door vogels opgegeten."
+      },
+      {
+       "k": "text",
+       "text": "Zaad op rotsgrond komt snel op, maar verdroogt omdat het geen wortel heeft. Zaad tussen doornen wordt verstikt."
+      },
+      {
+       "k": "text",
+       "text": "Zaad in goede grond geeft wel vrucht, heel veel zelfs."
+      }
+     ]
+    },
+    {
+     "title": "Waarom in verhalen?",
+     "ref": "Mattheüs 13:10-23",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De leerlingen vragen waarom Jezus zo spreekt. Hij zegt dat zij de geheimen van het koninkrijk mogen kennen. Veel anderen kijken wel, maar zien het niet, zoals Jesaja al zei."
+      },
+      {
+       "k": "text",
+       "text": "Dan legt Hij de zaaier uit. Het zaad is de boodschap over het koninkrijk. De grond laat zien hoe mensen die horen."
+      },
+      {
+       "k": "text",
+       "text": "Sommigen begrijpen het niet, anderen houden niet vol bij moeite, of zorgen en rijkdom verstikken het. Wie hoort en begrijpt, draagt vrucht."
+      },
+      {
+       "k": "ask",
+       "q": "Waar staat de verschillende grond voor?",
+       "options": [
+        "Voor verschillende manieren van luisteren",
+        "Voor verschillende landen",
+        "Voor de seizoenen van het jaar"
+       ],
+       "answer": 0,
+       "reply": "Het zaad is steeds hetzelfde. Het verschil zit in wat er met het woord gebeurt bij wie het hoort."
+      }
+     ]
+    },
+    {
+     "title": "Onkruid, zaadje en gist",
+     "ref": "Mattheüs 13:24-43",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een vijand zaait onkruid tussen de tarwe. De boer laat beide groeien tot de oogst, zodat de tarwe niet mee wordt uitgetrokken."
+      },
+      {
+       "k": "text",
+       "text": "Het koninkrijk is ook als een mosterdzaadje dat een grote plant wordt, en als een beetje gist dat al het meel doortrekt."
+      },
+      {
+       "k": "text",
+       "text": "Later legt Jezus het onkruid uit. Aan het einde van deze wereld scheidt Hij goed en kwaad. Dan zullen de rechtvaardigen stralen als de zon."
+      },
+      {
+       "k": "ask",
+       "q": "Wat hebben het mosterdzaadje en de gist samen?",
+       "options": [
+        "Ze bederven snel",
+        "Iets kleins krijgt een groot gevolg",
+        "Ze zijn alleen voor rijke mensen"
+       ],
+       "answer": 1,
+       "reply": "Het begin lijkt onbeduidend. Toch groeit het en werkt het door."
+      }
+     ]
+    },
+    {
+     "title": "Schat, parel en net",
+     "ref": "Mattheüs 13:44-52",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een man vindt een schat in een akker. Vol blijdschap verkoopt hij alles om die akker te kopen."
+      },
+      {
+       "k": "text",
+       "text": "Een koopman doet hetzelfde voor één heel kostbare parel. En een net vol vissen wordt op de oever gesorteerd in goed en slecht."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 13,
+        "from": 44,
+        "to": 44
+       }
+      }
+     ]
+    },
+    {
+     "title": "Niet welkom in eigen stad",
+     "ref": "Mattheüs 13:53-58",
+     "icon": "house",
+     "place": "Nazareth",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus komt in de stad waar Hij opgroeide en onderwijst in de synagoge. De mensen staan versteld van zijn wijsheid."
+      },
+      {
+       "k": "text",
+       "text": "Maar ze kennen zijn familie: is Hij niet de zoon van de timmerman? Ze ergeren zich aan Hem, en Hij doet daar niet veel wonderen."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom nemen ze Jezus daar niet aan?",
+       "options": [
+        "Ze denken Hem al te kennen",
+        "Ze kunnen Hem niet verstaan",
+        "Hij wil niet in de synagoge spreken"
+       ],
+       "answer": 0,
+       "reply": "Zijn gewone afkomst staat hun in de weg. Mattheüs noemt het ongeloof."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees de zaaier en de uitleg erna. Vergelijk per soort grond het beeld met wat Jezus ermee bedoelt.",
+   "passages": [
+    {
+     "chapter": 13,
+     "from": 3,
+     "to": 9
+    },
+    {
+     "chapter": 13,
+     "from": 18,
+     "to": 23
+    },
+    {
+     "chapter": 13,
+     "from": 44,
+     "to": 46
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_13_onkruid",
+   "kind": "Meerkeuze",
+   "q": "Waarom mag het onkruid nog niet worden uitgetrokken?",
+   "options": [
+    "Omdat onkruid goed is voor de grond",
+    "Omdat de knechten te moe zijn",
+    "Omdat dan ook de tarwe kan worden beschadigd"
+   ],
+   "answer": 2,
+   "exp": "De boer wil geen tarwe verliezen. Pas bij de oogst wordt gescheiden (13:29-30).",
+   "passage": {
+    "chapter": 13,
+    "from": 29,
+    "to": 30
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_13_schat",
+   "kind": "Denkvraag",
+   "q": "Waarom verkoopt de man alles voor de akker?",
+   "options": [
+    "Omdat hij schulden moet betalen",
+    "Omdat de schat hem veel meer waard is dan wat hij heeft",
+    "Omdat een boer hem daartoe dwingt"
+   ],
+   "answer": 1,
+   "exp": "Hij doet het uit blijdschap, niet met tegenzin. Zo kostbaar is het koninkrijk (13:44).",
+   "passage": {
+    "chapter": 13,
+    "from": 44,
+    "to": 44
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-mattheus_13_koppel",
+   "pairs": [
+    [
+     "Zaad op de weg",
+     "door vogels opgegeten"
+    ],
+    [
+     "Zaad op rotsgrond",
+     "verdroogt zonder wortel"
+    ],
+    [
+     "Zaad tussen doornen",
+     "wordt verstikt"
+    ]
+   ],
+   "exp": "Alleen het zaad in goede grond draagt vrucht.",
+   "passage": {
+    "chapter": 13,
+    "from": 4,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_13_wo",
+   "kind": "Waar of onwaar",
+   "q": "In zijn eigen stad is iedereen blij met Jezus en gelooft men in Hem.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "De mensen zijn verbaasd, maar ergeren zich aan Hem (13:57-58).",
+   "passage": {
+    "chapter": 13,
+    "from": 57,
+    "to": 58
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Beloofd door een psalm",
+   "body": "Mattheüs merkt op dat Jezus' spreken in gelijkenissen past bij oude woorden. Hij haalt een psalm aan waarin de dichter verborgen dingen vertelt door middel van spreuken en verhalen.",
+   "passages": [
+    {
+     "book": "Psalmen",
+     "chapter": 78,
+     "from": 2,
+     "to": 2
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Welke soort grond uit het verhaal zet jou het meest aan het denken, en waarom?"
+  }
+ ]
+}

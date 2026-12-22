@@ -1,0 +1,296 @@
+{
+ "title": "Trouw, kinderen en rijkdom",
+ "chapter": 19,
+ "book": "Mattheüs",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Naar het zuiden",
+   "body": "Jezus verlaat Galilea en komt in het gebied van Judea, aan de overkant van de Jordaan. Daar krijgt Hij moeilijke vragen.",
+   "facts": [
+    {
+     "icon": "road",
+     "label": "Route",
+     "value": "De weg loopt steeds meer richting Jeruzalem"
+    },
+    {
+     "icon": "scroll",
+     "label": "Scheidbrief",
+     "value": "Een verklaring waarmee een man zijn huwelijk beëindigde"
+    },
+    {
+     "icon": "question",
+     "label": "Strijdvraag",
+     "value": "Leraren waren het oneens over redenen voor scheiding"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-mattheus_19_context",
+   "kind": "Meerkeuze",
+   "q": "Wat was een scheidbrief?",
+   "options": [
+    "Een brief om belasting te betalen",
+    "Een verklaring dat een huwelijk voorbij is",
+    "Een uitnodiging voor een bruiloft"
+   ],
+   "answer": 1,
+   "exp": "De farizeeën noemen de scheidbrief uit de wet van Mozes (19:7).",
+   "passage": {
+    "chapter": 19,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Mattheüs 19",
+   "scenes": [
+    {
+     "title": "Vraag over scheiden",
+     "ref": "Mattheüs 19:1-9",
+     "icon": "family",
+     "place": "Judea",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Farizeeën stellen Jezus op de proef: mag een man om elke reden van zijn vrouw scheiden?"
+      },
+      {
+       "k": "text",
+       "text": "Jezus gaat terug naar het begin. God maakte de mens man en vrouw. In het huwelijk worden twee één, en wat God verbindt, mag een mens niet scheiden."
+      },
+      {
+       "k": "text",
+       "text": "Dat Mozes scheiden toestond, kwam door de hardheid van hun hart. Jezus noemt alleen ontucht, seksuele ontrouw, als uitzondering."
+      },
+      {
+       "k": "ask",
+       "q": "Waar begint Jezus zijn antwoord?",
+       "options": [
+        "Bij hoe God man en vrouw in het begin bedoelde",
+        "Bij de regels van de Romeinen",
+        "Bij de gewoonte in Galilea"
+       ],
+       "answer": 0,
+       "reply": "Hij kijkt niet eerst naar de uitzonderingen, maar naar Gods bedoeling."
+      }
+     ]
+    },
+    {
+     "title": "Niet iedereen trouwt",
+     "ref": "Mattheüs 19:10-15",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De leerlingen zeggen dat je dan beter niet kunt trouwen. Jezus zegt dat sommigen ongetrouwd blijven, ook omwille van het koninkrijk van God."
+      },
+      {
+       "k": "text",
+       "text": "Dan worden kinderen bij Hem gebracht. De leerlingen wijzen de mensen terecht."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 19,
+        "from": 14,
+        "to": 15
+       }
+      }
+     ]
+    },
+    {
+     "title": "De rijke jonge man",
+     "ref": "Mattheüs 19:16-22",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een man vraagt welk goed hij moet doen om eeuwig leven te krijgen. Jezus noemt geboden, zoals niet stelen en je naaste liefhebben."
+      },
+      {
+       "k": "text",
+       "text": "Hij zegt dat hij dit allemaal heeft gedaan. Wat ontbreekt er nog?"
+      },
+      {
+       "k": "text",
+       "text": "Jezus zegt: verkoop wat je hebt, geef het aan de armen en volg Mij. Bedroefd gaat de man weg, want hij bezit veel."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom gaat de man bedroefd weg?",
+       "options": [
+        "Jezus wil niet met hem praten",
+        "Hij kan zijn bezit niet loslaten",
+        "Hij kent de geboden niet"
+       ],
+       "answer": 1,
+       "reply": "Hij deed veel goed, maar zijn rijkdom stond het volgen in de weg."
+      }
+     ]
+    },
+    {
+     "title": "Wie kan dan gered worden?",
+     "ref": "Mattheüs 19:23-30",
+     "icon": "desert",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Voor een rijke is het moeilijk het koninkrijk binnen te gaan: een kameel gaat makkelijker door het oog van een naald."
+      },
+      {
+       "k": "text",
+       "text": "De leerlingen schrikken. Wie kan dan gered worden? Jezus zegt dat het voor mensen onmogelijk is, maar voor God niet."
+      },
+      {
+       "k": "text",
+       "text": "Petrus zegt dat zij alles hebben achtergelaten. Jezus belooft veel meer terug en eeuwig leven. Veel eersten worden laatsten."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-mattheus_19_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Vraag over echtscheiding",
+    "Kinderen worden bij Jezus gebracht",
+    "Een rijke man gaat bedroefd weg",
+    "Petrus vraagt wat zij zullen krijgen"
+   ],
+   "exp": "Scheiding (3-9), kinderen (13-15), de rijke man (16-22) en Petrus (27).",
+   "passage": {
+    "chapter": 19,
+    "from": 3,
+    "to": 30
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zet de kinderen en de rijke man naast elkaar. Wat brengen zij mee en hoe gaan zij weg?",
+   "passages": [
+    {
+     "chapter": 19,
+     "from": 13,
+     "to": 26
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_19_kinderen",
+   "kind": "Meerkeuze",
+   "q": "Hoe reageert Jezus als de leerlingen de kinderen willen tegenhouden?",
+   "options": [
+    "Hij stuurt de kinderen naar huis",
+    "Hij zegt dat ze bij Hem mogen komen",
+    "Hij vraagt eerst of ze de geboden kennen"
+   ],
+   "answer": 1,
+   "exp": "Jezus legt hun de handen op. Het koninkrijk is voor mensen als zij (19:14).",
+   "passage": {
+    "chapter": 19,
+    "from": 13,
+    "to": 15
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_19_naald",
+   "kind": "Denkvraag",
+   "q": "Wat is de les van de kameel en de naald samen met wat Jezus daarna zegt?",
+   "options": [
+    "Redding is iets wat God moet doen",
+    "Rijke mensen kunnen nooit gered worden",
+    "Wie hard genoeg werkt, komt er wel"
+   ],
+   "answer": 0,
+   "exp": "Voor mensen is het onmogelijk, maar bij God kan alles (19:26).",
+   "passage": {
+    "chapter": 19,
+    "from": 24,
+    "to": 26
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_19_wo",
+   "kind": "Waar of onwaar",
+   "q": "De jonge man verkoopt alles en gaat met Jezus mee.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij gaat bedroefd weg, omdat hij veel bezit (19:22).",
+   "passage": {
+    "chapter": 19,
+    "from": 22,
+    "to": 22
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-mattheus_19_koppel",
+   "pairs": [
+    [
+     "De farizeeën",
+     "stellen een strikvraag over trouw"
+    ],
+    [
+     "De jonge man",
+     "vraagt naar het eeuwige leven"
+    ],
+    [
+     "Petrus",
+     "zegt dat zij alles verlieten"
+    ]
+   ],
+   "exp": "Drie gesprekken, elk met een andere vraag.",
+   "passage": {
+    "chapter": 19,
+    "from": 3,
+    "to": 27
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Gevoelige woorden over scheiding",
+   "body": "Kerken en christenen passen deze woorden verschillend toe, vooral bij hertrouwen en bij nood in een huwelijk. Duidelijk is dat Jezus het huwelijk bedoelt als een blijvende band. Met het begin verwijst Hij naar Genesis.",
+   "passages": [
+    {
+     "book": "Genesis",
+     "chapter": 2,
+     "from": 24,
+     "to": 24
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "De man had moeite om één ding los te laten. Wat zou voor jou het moeilijkst zijn?"
+  }
+ ]
+}

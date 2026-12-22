@@ -1,0 +1,33 @@
+{"title":"Rechter, kom in actie","chapter":94,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een roep om recht","body":"Mensen met macht onderdrukken de zwakken. De dichter noemt God de God van de wraak. Dat betekent hier: de rechter die onrecht vergeldt, zodat mensen het niet zelf hoeven te doen.","facts":[
+  {"icon":"crown","label":"God","value":"Aangeroepen als rechter van de aarde"},
+  {"icon":"people","label":"Slachtoffers","value":"Weduwen, vreemdelingen en wezen"},
+  {"icon":"pray","label":"Soort lied","value":"Klacht die uitloopt op vertrouwen"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_94_context","kind":"Meerkeuze","q":"Waarom roept de dichter om God als rechter?","options":["Omdat machtige mensen de zwakken onderdrukken","Omdat hij een erfenis wil verdelen","Omdat de oogst mislukt is"],"answer":0,"exp":"De daders verdrukken Gods volk en doden weerloze mensen (94:5-6).","passage":{"chapter":94,"from":5,"to":6}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 94","scenes":[
+  {"title":"Hoe lang nog?","ref":"Psalm 94:1-7","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter vraagt God om te verschijnen. Hoe lang mogen de slechten nog juichen en opscheppen?"},
+   {"k":"text","text":"Zij doen weerloze mensen groot kwaad. En ze denken dat de HEER het niet ziet."},
+   {"k":"verse","passage":{"chapter":94,"from":7,"to":7}}]},
+  {"title":"Zou Hij niet horen?","ref":"Psalm 94:8-11","icon":"question","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu spreekt de dichter hen aan die zo dom redeneren."},
+   {"k":"verse","passage":{"chapter":94,"from":9,"to":9}},
+   {"k":"text","text":"Wie het oor en het oog heeft gemaakt, hoort en ziet zelf ook. God kent zelfs de gedachten van mensen."},
+   {"k":"ask","q":"Hoe laat de dichter zien dat God het onrecht wel ziet?","options":["Door getuigen voor de rechtbank te roepen","Door te zeggen dat de Maker van oog en oor zelf ziet en hoort","Door te wijzen op een profeet die het heeft verteld"],"answer":1,"reply":"Het is een logische stap: de gever van het zien kan niet blind zijn."}]},
+  {"title":"Geleerd en gedragen","ref":"Psalm 94:12-19","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Gelukkig is de mens die door God wordt opgevoed en uit zijn wet leert. Dat geeft rust in kwade dagen."},
+   {"k":"text","text":"God laat zijn volk niet in de steek. De dichter vertelt dat hij bijna bezweek, maar dat Gods liefde hem ondersteunde."},
+   {"k":"verse","passage":{"chapter":94,"from":18,"to":19}},
+   {"k":"ask","q":"Wat gebeurde er toen de dichter dacht dat hij zou vallen?","options":["Hij vluchtte naar een ander land","Zijn vijanden hielpen hem overeind","Gods trouwe liefde hield hem vast"],"answer":2,"reply":"Midden in zijn zorgen merkte hij dat God hem steunde en troostte."}]},
+  {"title":"Een rots om te schuilen","ref":"Psalm 94:20-23","icon":"mountain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Sommigen gebruiken zelfs wetten om onrecht te doen. Daar wil God niets mee te maken hebben."},
+   {"k":"text","text":"Voor de dichter is God een veilige burcht en een rots. Hij vertrouwt erop dat het kwaad de daders zelf zal treffen."},
+   {"k":"verse","passage":{"chapter":94,"from":22,"to":22}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_94_volgorde","q":"Zet de stappen van de psalm in de goede volgorde","items":["Vragen hoe lang het kwaad duurt","God hoort en ziet alles","God ondersteunt wie wankelt","God is een rots tegen onrecht"],"exp":"De klacht eindigt in vertrouwen.","passage":{"chapter":94,"from":1,"to":23}},
+ {"t":"read","stage":"Lezen","wise":"Let op het verschil tussen wat de daders denken en wat de dichter weet.","passages":[{"chapter":94,"from":1,"to":23}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_94_wraak","kind":"Denkvraag","q":"Wat doet de dichter met zijn verlangen naar vergelding?","options":["Hij brengt het bij God, de rechter","Hij verzamelt een eigen leger","Hij doet alsof het onrecht er niet is"],"answer":0,"exp":"Hij vraagt God om te oordelen (94:1-2).","passage":{"chapter":94,"from":1,"to":2}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_94_waar","kind":"Waar of onwaar","q":"Volgens de dichter verlaat de HEER zijn volk niet, ook al lijkt het kwaad te winnen.","options":["Waar","Onwaar"],"answer":0,"exp":"Dat zegt hij met zoveel woorden (94:14).","passage":{"chapter":94,"from":14,"to":14}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_94_troost","kind":"Meerkeuze","q":"Wat brengt de dichter rust als zijn gedachten hem overstelpen?","options":["Het succes van de slechten","Gods vertroostingen","Een lange reis"],"answer":1,"exp":"Gods troost verkwikt hem (94:19).","passage":{"chapter":94,"from":19,"to":19}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_94_koppel","pairs":[["Oog en oor","God merkt alles op"],["Wankelende voet","de dichter bezwijkt bijna"],["Steenrots","veiligheid bij God"]],"exp":"Beelden van zien, vallen en vasthouden.","passage":{"chapter":94,"from":9,"to":22}},
+ {"t":"info","stage":"Verdieping","title":"Wraak uit handen geven","body":"Paulus schrijft later dat christenen zich niet zelf moeten wreken, omdat vergelding Gods zaak is. Daarna zegt hij: help zelfs je vijand als die honger heeft.","passages":[{"book":"Romeinen","chapter":12,"from":19,"to":20}]},
+ {"t":"reflect","stage":"Verdieping","q":"Bij welk onrecht zou jij God om recht willen vragen?"}]}

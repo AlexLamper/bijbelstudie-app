@@ -1,0 +1,33 @@
+{"title":"De oorlog valt stil","chapter":76,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een lied na een redding","body":"Deze psalm bezingt hoe God in Jeruzalem de aanval van een machtig leger stopt. Welke gebeurtenis precies bedoeld is, staat er niet bij.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van Asaf"},
+  {"icon":"house","label":"Salem","value":"Een oude naam voor Jeruzalem"},
+  {"icon":"star","label":"Soort lied","value":"Een loflied over Gods overwinning"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_76_context","kind":"Meerkeuze","q":"Welke stad wordt met Salem bedoeld?","options":["Bethlehem","Jeruzalem","Damascus"],"answer":1,"exp":"Salem is een andere naam voor Jeruzalem. Sion hoort daar ook bij.","passage":{"chapter":76,"from":3,"to":3}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 76","scenes":[
+  {"title":"Bekend in Juda","ref":"Psalm 76:1-3","icon":"house","place":"Salem","visual":"none","beats":[
+   {"k":"text","text":"God is bekend in Juda en zijn naam is groot in Israël."},
+   {"k":"text","text":"Hij woont in Salem, op Sion. De dichter spreekt over een hut, alsof God daar zijn tent heeft."},
+   {"k":"verse","passage":{"chapter":76,"from":2,"to":3}}]},
+  {"title":"Gebroken wapens","ref":"Psalm 76:4-7","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Daar breekt God de pijlen, het schild en het zwaard. Hij maakt een einde aan de strijd."},
+   {"k":"text","text":"Dappere soldaten zakken in een diepe slaap en kunnen geen hand meer uitsteken. Wagen en paard vallen stil."},
+   {"k":"verse","passage":{"chapter":76,"from":7,"to":7}},
+   {"k":"ask","q":"Hoe verliezen de dappere soldaten hun kracht?","options":["Ze vallen door Gods dreigen in een diepe slaap","Ze worden verslagen door een groter leger","Ze gooien hun wapens weg om te gaan eten"],"answer":0,"reply":"Er wordt geen veldslag van mensen beschreven. God spreekt en het leger is machteloos."}]},
+  {"title":"De aarde zwijgt","ref":"Psalm 76:8-11","icon":"mountain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Niemand kan voor God overeind blijven. Als Hij vanuit de hemel oordeelt, wordt de aarde bang en stil."},
+   {"k":"text","text":"Zijn oordeel heeft een doel: Hij staat op om alle zachtmoedigen op aarde te redden."},
+   {"k":"verse","passage":{"chapter":76,"from":9,"to":10}},
+   {"k":"ask","q":"Voor wie staat God op om te oordelen?","options":["Om de soldaten te belonen","Om de zachtmoedigen te redden","Om de koningen rijker te maken"],"answer":1,"reply":"Zachtmoedigen zijn mensen die zich niet met geweld opdringen. Juist zij worden gered."}]},
+  {"title":"Geloof met daden","ref":"Psalm 76:12-13","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het slot roept op om beloften aan de HEER na te komen en Hem geschenken te brengen."},
+   {"k":"text","text":"Zelfs machtige leiders moeten ontzag voor Hem hebben. Hij breekt hun trots."},
+   {"k":"verse","passage":{"chapter":76,"from":12,"to":12}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_76_volgorde","q":"Zet de stappen van de psalm in de goede volgorde","items":["God woont in Salem","Hij breekt de wapens","De aarde wordt stil","Kom je beloften na"],"exp":"Van Gods woonplaats (3) via de redding (4) en de stilte (9) naar de oproep (12).","passage":{"chapter":76,"from":2,"to":13}},
+ {"t":"read","stage":"Lezen","wise":"Let op het contrast tussen lawaai van oorlog en de stilte daarna.","passages":[{"chapter":76,"from":1,"to":13}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_76_wapens","kind":"Meerkeuze","q":"Wat doet God met pijlen, schild en zwaard?","options":["Hij breekt ze","Hij deelt ze uit","Hij verbergt ze"],"answer":0,"exp":"In Sion breekt God de wapens en de oorlog (76:4).","passage":{"chapter":76,"from":4,"to":4}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_76_waar","kind":"Waar of onwaar","q":"In deze psalm wint Israël door de kracht van zijn eigen soldaten.","options":["Waar","Onwaar"],"answer":1,"exp":"God is degene die de wapens breekt en het leger tot stilstand brengt.","passage":{"chapter":76,"from":4,"to":7}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_76_kern","kind":"Denkvraag","q":"Welke reactie past volgens de dichter op Gods redding?","options":["Zwijgend doorgaan alsof er niets was","Ontzag tonen en beloften nakomen","Zelf meteen een nieuwe oorlog beginnen"],"answer":1,"exp":"De oproep is om geloften te doen en na te komen (76:12).","passage":{"chapter":76,"from":12,"to":13}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_76_koppel","pairs":[["Hut","Gods woonplaats"],["Diepe slaap","machteloze soldaten"],["Stille aarde","ontzag voor Gods oordeel"]],"exp":"De psalm schildert hoe Gods aanwezigheid de strijd beslist.","passage":{"chapter":76,"from":3,"to":9}},
+ {"t":"info","stage":"Verdieping","title":"Een herinnering aan Sanherib","body":"Sommige uitleggers denken aan de tijd van koning Hizkia, toen het Assyrische leger bij Jeruzalem plotseling werd verslagen. Zeker is dat niet, maar het verhaal past bij het beeld van deze psalm.","passages":[{"book":"2 Koningen","chapter":19,"from":35,"to":36}]},
+ {"t":"reflect","stage":"Verdieping","q":"Waar zou jij stilte of een einde aan strijd voor wensen?"}]}

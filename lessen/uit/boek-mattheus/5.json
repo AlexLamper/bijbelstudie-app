@@ -1,0 +1,41 @@
+{"title":"Gelukkig, zout en licht","chapter":5,"book":"Mattheüs","steps":[
+ {"t":"info","stage":"Context","title":"De Bergrede begint","body":"De menigten uit hoofdstuk 4 zijn er nog. Jezus gaat een berg op en zit neer, zoals een leraar dat doet. Hoofdstuk 5 tot 7 heet de Bergrede.","facts":[
+  {"icon":"mountain","label":"Waar","value":"Op een berg, met de leerlingen dichtbij"},
+  {"icon":"heart","label":"Zalig","value":"Echt gelukkig, door God gezegend"},
+  {"icon":"scroll","label":"Wet en profeten","value":"De Joodse Schriften, ons Oude Testament"}]},
+ {"t":"outline","stage":"Context","title":"Waar ben je in het boek?","body":"Na de geboorte en het begin volgt de eerste grote toespraak.","current":1,"parts":[
+  {"icon":"star","title":"Geboorte en begin","range":"1-4","desc":"Afkomst, geboorte, doop en verzoeking."},
+  {"icon":"mountain","title":"De Bergrede","range":"5-7","desc":"Jezus leert hoe het leven in Gods Koninkrijk eruitziet."},
+  {"icon":"heal","title":"Optreden in Galilea","range":"8-16","desc":"Wonderen, gelijkenissen en de vraag wie Jezus is."},
+  {"icon":"road","title":"Naar Jeruzalem","range":"17-25","desc":"Onderweg en in de stad spreekt Jezus over wat komt."},
+  {"icon":"cross","title":"Lijden en opstanding","range":"26-28","desc":"Jezus sterft, staat op en stuurt zijn leerlingen uit."}]},
+ {"t":"mc","stage":"Context","id":"boek-mattheus_5_context","kind":"Meerkeuze","q":"Wat betekent zalig?","options":["Rijk en beroemd","Echt gelukkig, door God gezegend","Moe van een lange dag"],"answer":1,"exp":"Jezus noemt mensen gelukkig om wat God hun geeft.","passage":{"chapter":5,"from":3,"to":3}},
+ {"t":"journey","stage":"Verhaallijn","title":"Luister mee op de berg","scenes":[
+  {"title":"Wie gelukkig is","ref":"Mattheüs 5:3-12","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Jezus begint met een reeks zinnen die steeds starten met zalig. De mensen die Hij noemt, lijken niet altijd gelukkig."},
+   {"k":"verse","passage":{"chapter":5,"from":3,"to":6}},
+   {"k":"text","text":"Arm van geest is wie weet dat hij God nodig heeft. Ook barmhartige mensen, vredestichters en vervolgden worden genoemd."},
+   {"k":"ask","q":"Wat is bijzonder aan wie Jezus gelukkig noemt?","options":["Het zijn vooral de machtigen","Het zijn vaak mensen die het moeilijk of nederig hebben","Het zijn alleen de leraren van de wet"],"answer":1,"reply":"Jezus draait het gewone beeld om. God kijkt anders dan wij vaak doen."}]},
+  {"title":"Zout en licht","ref":"Mattheüs 5:13-16","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Jullie zijn het zout van de aarde, zegt Jezus. Zout geeft smaak en houdt eten goed."},
+   {"k":"text","text":"Jullie zijn ook het licht van de wereld. Een lamp zet je niet onder een bak."},
+   {"k":"verse","passage":{"chapter":5,"from":16,"to":16}}]},
+  {"title":"De wet vervullen","ref":"Mattheüs 5:17-20","icon":"scroll","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Jezus schaft de wet en de profeten niet af. Hij komt om ze te vervullen, dat wil zeggen: tot hun volle doel te brengen."},
+   {"k":"text","text":"Het goede moet verder gaan dan bij schriftgeleerden en farizeeën, die bekend stonden om hun strenge leven."}]},
+  {"title":"Tot in het hart","ref":"Mattheüs 5:21-37","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Jezus noemt oude geboden en zegt dan: maar Ik zeg u. Niet alleen moord is kwaad, ook woede en schelden."},
+   {"k":"verse","passage":{"chapter":5,"from":23,"to":24}},
+   {"k":"text","text":"Hij spreekt ook over trouw in het huwelijk, begeerte, scheiding en zweren. Laat je ja gewoon ja zijn."},
+   {"k":"ask","q":"Wat doet Jezus met de oude geboden?","options":["Hij kijkt ook naar wat er in het hart gebeurt","Hij zegt dat ze niet meer tellen","Hij maakt ze alleen voor priesters"],"answer":0,"reply":"Het gaat niet alleen om de daad. Ook woede en begeerte van binnen doen ertoe."}]},
+  {"title":"Zelfs je vijand","ref":"Mattheüs 5:38-48","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Niet terugslaan, meer geven dan gevraagd en niemand wegsturen. Jezus kiest voorbeelden die opvallen."},
+   {"k":"verse","passage":{"chapter":5,"from":44,"to":45}},
+   {"k":"text","text":"God laat de zon opgaan over goede en kwade mensen. Zijn kinderen mogen op Hem lijken."}]}]},
+ {"t":"read","stage":"Lezen","wise":"Lees de zaligsprekingen langzaam. Bij welke blijf je het langst stilstaan?","passages":[{"chapter":5,"from":3,"to":16}]},
+ {"t":"mc","stage":"Begrip","id":"boek-mattheus_5_licht","kind":"Denkvraag","q":"Waarom moet het licht van de leerlingen schijnen?","options":["Zodat mensen hen bewonderen","Zodat mensen de goede daden zien en God eren","Zodat ze in het donker kunnen werken"],"answer":1,"exp":"Het doel is niet eigen eer, maar eer voor de Vader in de hemel (5:16).","passage":{"chapter":5,"from":16,"to":16}},
+ {"t":"mc","stage":"Begrip","id":"boek-mattheus_5_wet","kind":"Waar of onwaar","q":"Jezus zegt dat Hij gekomen is om de wet af te schaffen.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij komt juist om de wet en de profeten te vervullen (5:17).","passage":{"chapter":5,"from":17,"to":17}},
+ {"t":"mc","stage":"Begrip","id":"boek-mattheus_5_vijand","kind":"Meerkeuze","q":"Hoe moet je volgens Jezus met vijanden omgaan?","options":["Liefhebben en voor hen bidden","Zo veel mogelijk vermijden","Op dezelfde manier terugdoen"],"answer":0,"exp":"Zo lijk je op de Vader, die goed is voor iedereen (5:44-45).","passage":{"chapter":5,"from":44,"to":45}},
+ {"t":"match","stage":"Begrip","id":"boek-mattheus_5_koppel","pairs":[["Die treuren","zullen getroost worden"],["De barmhartigen","ontvangen barmhartigheid"],["De reinen van hart","zullen God zien"]],"exp":"Bij elke zaligspreking hoort een belofte (4, 7, 8).","passage":{"chapter":5,"from":4,"to":8}},
+ {"t":"info","stage":"Verdieping","title":"Volmaakt?","body":"Jezus vraagt om volmaakt te zijn zoals de Vader. In dit verband gaat het om liefde die niemand uitsluit. Christenen lezen de Bergrede als richting voor het leven, en ook als spiegel die laat zien hoe zij genade nodig hebben.","passages":[{"book":"Lukas","chapter":6,"from":36,"to":36}]},
+ {"t":"reflect","stage":"Verdieping","q":"Welke uitspraak van Jezus uit dit hoofdstuk vind jij het moeilijkst, en waarom?"}]}

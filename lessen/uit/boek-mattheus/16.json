@@ -1,36 +1,308 @@
-{"title":"Wie zeg jij dat Ik ben?","chapter":16,"book":"Mattheüs","steps":[
-{"t":"info","stage":"Context","title":"Een keerpunt","body":"Tot nu toe zagen mensen wat Jezus deed. In dit hoofdstuk vraagt Hij zijn leerlingen wie Hij volgens hen is. Daarna spreekt Hij over zijn lijden.","facts":[
-{"icon":"book","label":"Sadduceeën","value":"Een groep rond de priesters in Jeruzalem"},
-{"icon":"crown","label":"Christus","value":"Grieks voor Messias: de door God gezalfde koning"},
-{"icon":"road","label":"Plaats","value":"De streek van Caesarea Filippi, ver in het noorden"}]},
-{"t":"mc","stage":"Context","id":"boek-mattheus_16_context","kind":"Meerkeuze","q":"Wat betekent de titel Christus?","options":["Leraar van de wet","De door God gezalfde koning","Priester van de tempel"],"answer":1,"exp":"Christus is hetzelfde als Messias: de koning die God beloofd had.","passage":{"chapter":16,"from":16,"to":16}},
-{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Mattheüs 16","scenes":[
-{"title":"Weer een teken","ref":"Mattheüs 16:1-4","icon":"question","place":null,"visual":"none","beats":[
-{"k":"text","text":"Farizeeën en sadduceeën willen Jezus op de proef stellen. Ze vragen om een teken uit de hemel."},
-{"k":"text","text":"Jezus zegt: aan de lucht kunnen jullie het weer voorspellen, maar wat er nu gebeurt zien jullie niet. Ze krijgen alleen het teken van Jona."}]},
-{"title":"Niet over brood","ref":"Mattheüs 16:5-12","icon":"bread","place":null,"visual":"none","beats":[
-{"k":"text","text":"Aan de overkant merken de leerlingen dat ze geen brood bij zich hebben. Jezus waarschuwt voor het gist van de farizeeën en sadduceeën."},
-{"k":"text","text":"Zij denken dat het om hun vergeten brood gaat. Jezus herinnert hen aan de twee keren dat een menigte genoeg te eten kreeg."},
-{"k":"ask","q":"Waarvoor waarschuwt Jezus als Hij over gist spreekt?","options":["Voor de leer van die leiders","Voor bedorven brood","Voor honger onderweg"],"answer":0,"reply":"Gist werkt ongemerkt door in al het deeg. Zo kan ook een verkeerde leer doorwerken."}]},
-{"title":"De belijdenis van Petrus","ref":"Mattheüs 16:13-20","icon":"crown","place":"Caesarea Philippi","visual":"none","beats":[
-{"k":"text","text":"Jezus vraagt wie de mensen zeggen dat Hij is. De antwoorden: Johannes de Doper, Elia, Jeremia of een andere profeet."},
-{"k":"text","text":"Dan vraagt Hij het aan hen zelf. Simon Petrus antwoordt dat Hij de Christus is, de Zoon van de levende God."},
-{"k":"text","text":"Jezus zegt dat zijn Vader hem dit heeft laten zien. Op deze rots zal Hij zijn gemeente bouwen, en de dood zal haar niet overwinnen."},
-{"k":"verse","passage":{"chapter":16,"from":16,"to":18}}]},
-{"title":"De weg van het lijden","ref":"Mattheüs 16:21-23","icon":"cross","place":"Jeruzalem","visual":"none","beats":[
-{"k":"text","text":"Vanaf nu vertelt Jezus dat Hij naar Jeruzalem moet. Daar zal Hij lijden, gedood worden en op de derde dag opstaan."},
-{"k":"text","text":"Petrus neemt Hem apart en zegt dat dit nooit mag gebeuren. Jezus wijst hem scherp terug: hij denkt als een mens en niet als God."},
-{"k":"ask","q":"Waarom wijst Jezus Petrus terecht?","options":["Petrus wil niet mee op reis","Petrus wil Hem weghouden van de weg die Hij moet gaan","Petrus zegt dat Jezus een profeet is"],"answer":1,"reply":"Petrus bedoelt het misschien goed, maar staat Jezus zo in de weg. Vlak daarvoor werd hij nog geprezen."}]},
-{"title":"Wie wil volgen","ref":"Mattheüs 16:24-28","icon":"road","place":null,"visual":"none","beats":[
-{"k":"text","text":"Jezus zegt dat wie Hem wil volgen, niet zichzelf op de eerste plaats zet en zijn kruis opneemt."},
-{"k":"text","text":"Wie zijn leven wil redden, verliest het. En wat heeft iemand aan de hele wereld als hij zichzelf kwijtraakt?"},
-{"k":"text","text":"Eens komt de Zoon des mensen met de heerlijkheid van zijn Vader en beloont ieder naar zijn daden."}]}]},
-{"t":"map","stage":"Verhaallijn","title":"Van het noorden naar Jeruzalem","focus":["Caesarea Philippi","Jeruzalem"],"notes":{"Caesarea Philippi":"In deze streek noemt Petrus Jezus de Christus (16:13-16).","Jeruzalem":"Daar moet Jezus volgens zijn eigen woorden lijden (16:21)."},"tasks":[
-{"q":"Waar vraagt Jezus wie Hij volgens de leerlingen is?","place":"Caesarea Philippi","exp":"Het gesprek is in de streek van Caesarea Filippi (16:13)."},
-{"q":"Naar welke stad moet Jezus om te lijden?","place":"Jeruzalem","exp":"Jezus noemt Jeruzalem (16:21)."}]},
-{"t":"read","stage":"Lezen","wise":"Let op hoe snel het gaat bij Petrus: eerst een raak antwoord, kort daarna een misser.","passages":[{"chapter":16,"from":13,"to":26}]},
-{"t":"mc","stage":"Begrip","id":"boek-mattheus_16_wie","kind":"Wie zei het tegen wie","q":"Wie noemt Jezus de Zoon van de levende God?","options":["Petrus tegen Jezus","Een farizeeër tegen de menigte","Jeremia tegen de leerlingen"],"answer":0,"exp":"Simon Petrus antwoordt op de vraag van Jezus (16:16).","passage":{"chapter":16,"from":15,"to":16}},
-{"t":"mc","stage":"Begrip","id":"boek-mattheus_16_leven","kind":"Denkvraag","q":"Wat bedoelt Jezus met de vraag over de hele wereld winnen?","options":["Dat reizen gevaarlijk is","Dat alle bezit niet opweegt tegen het verlies van jezelf","Dat zijn leerlingen rijk zullen worden"],"answer":1,"exp":"Je kunt heel veel krijgen en toch het belangrijkste verliezen (16:26).","passage":{"chapter":16,"from":25,"to":26}},
-{"t":"match","stage":"Begrip","id":"boek-mattheus_16_koppel","pairs":[["De weerlucht","kunnen de leiders wel lezen"],["Gist","beeld voor de leer van de leiders"],["Rots","waarop Jezus zijn gemeente bouwt"]],"exp":"Jezus gebruikt drie beelden: de lucht (3), het gist (12) en de rots (18).","passage":{"chapter":16,"from":2,"to":18}},
-{"t":"info","stage":"Verdieping","title":"Wat is de rots?","body":"Christenen lezen de woorden over de rots verschillend. Sommigen denken aan Petrus zelf, anderen aan zijn belijdenis of aan Christus. Ze zijn het erover eens dat Jezus zelf zijn gemeente bouwt."},
-{"t":"reflect","stage":"Verdieping","q":"Stel dat Jezus jou vroeg wie Hij volgens jou is. Wat zou je nu eerlijk antwoorden?"}]}
+{
+ "title": "Wie zeg jij dat Ik ben?",
+ "chapter": 16,
+ "book": "Mattheüs",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een keerpunt",
+   "body": "Tot nu toe zagen mensen wat Jezus deed. In dit hoofdstuk vraagt Hij zijn leerlingen wie Hij volgens hen is. Daarna spreekt Hij over zijn lijden.",
+   "facts": [
+    {
+     "icon": "book",
+     "label": "Sadduceeën",
+     "value": "Een groep rond de priesters in Jeruzalem"
+    },
+    {
+     "icon": "crown",
+     "label": "Christus",
+     "value": "Grieks voor Messias: de door God gezalfde koning"
+    },
+    {
+     "icon": "road",
+     "label": "Plaats",
+     "value": "De streek van Caesarea Filippi, ver in het noorden"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-mattheus_16_context",
+   "kind": "Meerkeuze",
+   "q": "Wat betekent de titel Christus?",
+   "options": [
+    "Leraar van de wet",
+    "De door God gezalfde koning",
+    "Priester van de tempel"
+   ],
+   "answer": 1,
+   "exp": "Christus is hetzelfde als Messias: de koning die God beloofd had.",
+   "passage": {
+    "chapter": 16,
+    "from": 16,
+    "to": 16
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Mattheüs 16",
+   "scenes": [
+    {
+     "title": "Weer een teken",
+     "ref": "Mattheüs 16:1-4",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Farizeeën en sadduceeën willen Jezus op de proef stellen. Ze vragen om een teken uit de hemel."
+      },
+      {
+       "k": "text",
+       "text": "Jezus zegt: aan de lucht kunnen jullie het weer voorspellen, maar wat er nu gebeurt zien jullie niet. Ze krijgen alleen het teken van Jona."
+      }
+     ]
+    },
+    {
+     "title": "Niet over brood",
+     "ref": "Mattheüs 16:5-12",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Aan de overkant merken de leerlingen dat ze geen brood bij zich hebben. Jezus waarschuwt voor het gist van de farizeeën en sadduceeën."
+      },
+      {
+       "k": "text",
+       "text": "Zij denken dat het om hun vergeten brood gaat. Jezus herinnert hen aan de twee keren dat een menigte genoeg te eten kreeg."
+      },
+      {
+       "k": "ask",
+       "q": "Waarvoor waarschuwt Jezus als Hij over gist spreekt?",
+       "options": [
+        "Voor de leer van die leiders",
+        "Voor bedorven brood",
+        "Voor honger onderweg"
+       ],
+       "answer": 0,
+       "reply": "Gist werkt ongemerkt door in al het deeg. Zo kan ook een verkeerde leer doorwerken."
+      }
+     ]
+    },
+    {
+     "title": "De belijdenis van Petrus",
+     "ref": "Mattheüs 16:13-20",
+     "icon": "crown",
+     "place": "Caesarea Philippi",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus vraagt wie de mensen zeggen dat Hij is. De antwoorden: Johannes de Doper, Elia, Jeremia of een andere profeet."
+      },
+      {
+       "k": "text",
+       "text": "Dan vraagt Hij het aan hen zelf. Simon Petrus antwoordt dat Hij de Christus is, de Zoon van de levende God."
+      },
+      {
+       "k": "text",
+       "text": "Jezus zegt dat zijn Vader hem dit heeft laten zien. Op deze rots zal Hij zijn gemeente bouwen, en de dood zal haar niet overwinnen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 16,
+        "from": 16,
+        "to": 18
+       }
+      }
+     ]
+    },
+    {
+     "title": "De weg van het lijden",
+     "ref": "Mattheüs 16:21-23",
+     "icon": "cross",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Vanaf nu vertelt Jezus dat Hij naar Jeruzalem moet. Daar zal Hij lijden, gedood worden en op de derde dag opstaan."
+      },
+      {
+       "k": "text",
+       "text": "Petrus neemt Hem apart en zegt dat dit nooit mag gebeuren. Jezus wijst hem scherp terug: hij denkt als een mens en niet als God."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom wijst Jezus Petrus terecht?",
+       "options": [
+        "Petrus wil niet mee op reis",
+        "Petrus wil Hem weghouden van de weg die Hij moet gaan",
+        "Petrus zegt dat Jezus een profeet is"
+       ],
+       "answer": 1,
+       "reply": "Petrus bedoelt het misschien goed, maar staat Jezus zo in de weg. Vlak daarvoor werd hij nog geprezen."
+      }
+     ]
+    },
+    {
+     "title": "Wie wil volgen",
+     "ref": "Mattheüs 16:24-28",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus zegt dat wie Hem wil volgen, niet zichzelf op de eerste plaats zet en zijn kruis opneemt."
+      },
+      {
+       "k": "text",
+       "text": "Wie zijn leven wil redden, verliest het. En wat heeft iemand aan de hele wereld als hij zichzelf kwijtraakt?"
+      },
+      {
+       "k": "text",
+       "text": "Eens komt de Zoon des mensen met de heerlijkheid van zijn Vader en beloont ieder naar zijn daden."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "Van het noorden naar Jeruzalem",
+   "focus": [
+    "Caesarea Philippi",
+    "Jeruzalem"
+   ],
+   "notes": {
+    "Caesarea Philippi": "In deze streek noemt Petrus Jezus de Christus (16:13-16).",
+    "Jeruzalem": "Daar moet Jezus volgens zijn eigen woorden lijden (16:21)."
+   },
+   "tasks": [
+    {
+     "q": "Waar vraagt Jezus wie Hij volgens de leerlingen is?",
+     "place": "Caesarea Philippi",
+     "exp": "Het gesprek is in de streek van Caesarea Filippi (16:13)."
+    },
+    {
+     "q": "Naar welke stad moet Jezus om te lijden?",
+     "place": "Jeruzalem",
+     "exp": "Jezus noemt Jeruzalem (16:21)."
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op hoe snel het gaat bij Petrus: eerst een raak antwoord, kort daarna een misser.",
+   "passages": [
+    {
+     "chapter": 16,
+     "from": 13,
+     "to": 26
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_16_wie",
+   "kind": "Wie zei het tegen wie",
+   "q": "Wie noemt Jezus de Zoon van de levende God?",
+   "options": [
+    "Petrus tegen Jezus",
+    "Een farizeeër tegen de menigte",
+    "Jeremia tegen de leerlingen"
+   ],
+   "answer": 0,
+   "exp": "Simon Petrus antwoordt op de vraag van Jezus (16:16).",
+   "passage": {
+    "chapter": 16,
+    "from": 15,
+    "to": 16
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_16_leven",
+   "kind": "Denkvraag",
+   "q": "Wat bedoelt Jezus met de vraag over de hele wereld winnen?",
+   "options": [
+    "Dat reizen gevaarlijk is",
+    "Dat alle bezit niet opweegt tegen het verlies van jezelf",
+    "Dat zijn leerlingen rijk zullen worden"
+   ],
+   "answer": 1,
+   "exp": "Je kunt heel veel krijgen en toch het belangrijkste verliezen (16:26).",
+   "passage": {
+    "chapter": 16,
+    "from": 25,
+    "to": 26
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_16_wo",
+   "kind": "Waar of onwaar",
+   "q": "Petrus is het er meteen mee eens dat Jezus moet lijden.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Petrus zegt dat dit nooit mag gebeuren (16:22).",
+   "passage": {
+    "chapter": 16,
+    "from": 22,
+    "to": 22
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-mattheus_16_koppel",
+   "pairs": [
+    [
+     "De weerlucht",
+     "kunnen de leiders wel lezen"
+    ],
+    [
+     "Gist",
+     "beeld voor de leer van de leiders"
+    ],
+    [
+     "Rots",
+     "waarop Jezus zijn gemeente bouwt"
+    ]
+   ],
+   "exp": "Jezus gebruikt drie beelden: de lucht (3), het gist (12) en de rots (18).",
+   "passage": {
+    "chapter": 16,
+    "from": 2,
+    "to": 18
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Wat is de rots?",
+   "body": "Christenen lezen de woorden over de rots verschillend. Sommigen denken aan Petrus zelf, anderen aan zijn belijdenis of aan Christus. Ze zijn het erover eens dat Jezus zelf zijn gemeente bouwt."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Stel dat Jezus jou vroeg wie Hij volgens jou is. Wat zou je nu eerlijk antwoorden?"
+  }
+ ]
+}

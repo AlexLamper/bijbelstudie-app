@@ -1,0 +1,38 @@
+{"title":"Hoe kort is een mensenleven","chapter":39,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Zwijgen tot het niet meer gaat","body":"De dichter lijdt en probeert zijn mond te houden. Als hij toch spreekt, gaat het over de kortheid van het leven.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van David"},
+  {"icon":"people","label":"Jeduthun","value":"Een leider van zang en muziek, genoemd in het opschrift"},
+  {"icon":"question","label":"Thema","value":"Wat is een mens, als het leven zo snel voorbij is?"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_39_context","kind":"Meerkeuze","q":"Wat neemt de dichter zich aan het begin voor?","options":["Niet te zondigen met wat hij zegt","Elke dag een lied te maken","Ver weg te gaan wonen"],"answer":0,"exp":"Hij wil zijn mond in toom houden.","passage":{"chapter":39,"from":2,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 39","scenes":[
+  {"title":"Mond dicht","ref":"Psalm 39:2-4","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Zolang er een goddeloze bij is, wil de dichter niets verkeerds zeggen. Hij legt zijn mond als het ware een toom aan."},
+   {"k":"text","text":"Maar zwijgen lost niets op. Zijn pijn wordt erger."},
+   {"k":"verse","passage":{"chapter":39,"from":4,"to":4}}]},
+  {"title":"Een paar handbreedtes","ref":"Psalm 39:5-7","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Als hij spreekt, richt hij zich tot God. Hij wil weten hoe kort zijn leven is."},
+   {"k":"verse","passage":{"chapter":39,"from":6,"to":6}},
+   {"k":"text","text":"Een handbreed is een heel kleine maat. Mensen draven rond en verzamelen, zonder te weten wie het krijgt."},
+   {"k":"ask","q":"Waarom noemt de dichter het leven een handbreed?","options":["Omdat mensen met hun handen werken","Omdat God de mens in Zijn hand houdt","Omdat het heel kort is"],"answer":2,"reply":"Vergeleken met God is een mensenleven bijna niets."}]},
+  {"title":"Mijn hoop is op U","ref":"Psalm 39:8-10","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Als alles zo vluchtig is, waar kun je dan nog op rekenen?"},
+   {"k":"verse","passage":{"chapter":39,"from":8,"to":9}},
+   {"k":"text","text":"Hij vraagt verlossing van zijn overtredingen. En hij zwijgt nu anders: hij erkent dat God hierin de hand heeft."},
+   {"k":"ask","q":"Waarop stelt de dichter zijn hoop?","options":["Op alles wat hij verzameld heeft","Op de HEER","Op een lang leven zonder zorgen"],"answer":1,"reply":"Dit is het draaipunt van de psalm."}]},
+  {"title":"Neem de plaag weg","ref":"Psalm 39:11-12","icon":"heal","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Hij kan niet meer en vraagt God de slagen weg te nemen."},
+   {"k":"verse","passage":{"chapter":39,"from":12,"to":12}},
+   {"k":"text","text":"Wat mooi lijkt aan een mens, vergaat als een stof waar de mot in zit."}]},
+  {"title":"Te gast bij God","ref":"Psalm 39:13-14","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Hij smeekt God zijn tranen niet te negeren. Hij noemt zich een vreemdeling bij Hem, net als zijn voorouders."},
+   {"k":"text","text":"Een vreemdeling woont ergens zonder eigen grond en is afhankelijk van zijn gastheer."},
+   {"k":"verse","passage":{"chapter":39,"from":14,"to":14}},
+   {"k":"text","text":"Het slot is rauw: hij vraagt om even op adem te komen, voordat zijn leven voorbij is."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_39_volgorde","q":"Zet de stappen van de psalm in de goede volgorde","items":["De dichter houdt zijn mond","Het brandt van binnen en hij spreekt","Hij stelt zijn hoop op God","Hij vraagt om even adem te krijgen"],"exp":"Van zwijgen (2) naar spreken (4), hoop (8) en het slotgebed (14).","passage":{"chapter":39,"from":2,"to":14}},
+ {"t":"read","stage":"Lezen","wise":"Let op de vragen en beelden over hoe snel een leven voorbijgaat.","passages":[{"chapter":39,"from":2,"to":14}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_39_bezit","kind":"Denkvraag","q":"Wat zegt de psalm over mensen die druk bezig zijn met verzamelen?","options":["Ze weten niet wie het later krijgt","Ze leven daardoor langer","Ze doen het beste wat een mens kan doen"],"answer":0,"exp":"Men brengt bijeen en weet niet wie het zal nemen (39:7).","passage":{"chapter":39,"from":7,"to":7}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_39_waar","kind":"Waar of onwaar","q":"Door te zwijgen werd de pijn van de dichter minder.","options":["Waar","Onwaar"],"answer":1,"exp":"Zijn smart werd juist zwaarder (39:3).","passage":{"chapter":39,"from":3,"to":3}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_39_gast","kind":"Meerkeuze","q":"Hoe noemt de dichter zich tegenover God?","options":["Een eigenaar van het land","Een rechter over anderen","Een vreemdeling die bij Hem te gast is"],"answer":2,"exp":"Net als zijn vaderen is hij een vreemdeling en bijwoner (39:13).","passage":{"chapter":39,"from":13,"to":13}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_39_koppel","pairs":[["Toom op de mond","je woorden inhouden"],["Handbreed","een heel kort leven"],["Mot","schoonheid die vergaat"]],"exp":"Beelden uit de psalm (39:2, 6, 12).","passage":{"chapter":39,"from":2,"to":12}},
+ {"t":"info","stage":"Verdieping","title":"Vreemdeling in eigen land","body":"In de wet zegt God tegen Israël dat het land van Hem is en dat zij er als vreemdelingen bij Hem wonen. De dichter past dat toe op zijn hele leven: niets is blijvend zijn eigendom.","passages":[{"book":"Leviticus","chapter":25,"from":23,"to":23}]},
+ {"t":"reflect","stage":"Verdieping","q":"Wat zou je anders doen als je vaker bedacht dat het leven kort is?"}]}

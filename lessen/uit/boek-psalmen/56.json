@@ -1,0 +1,32 @@
+{"title":"Bang en toch vertrouwen","chapter":56,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"In handen van de Filistijnen","body":"Het opschrift plaatst dit lied in Gath, een stad van de Filistijnen, de vijanden van Israël. David wordt daar gegrepen en is in groot gevaar.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Een lied van David, volgens het opschrift"},
+  {"icon":"house","label":"Gath","value":"De stad waar ook de reus Goliath vandaan kwam"},
+  {"icon":"water","label":"Fles","value":"Een zak of kruik om iets kostbaars in te bewaren"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_56_context","kind":"Meerkeuze","q":"In welke situatie plaatst het opschrift deze psalm?","options":["David zit veilig thuis bij zijn vader","David is gegrepen door de Filistijnen","David wordt in de tempel gekroond"],"answer":1,"exp":"Hij is in Gath, in handen van de vijand.","passage":{"chapter":56,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 56","scenes":[
+  {"title":"De hele dag belaagd","ref":"Psalm 56:2-3","icon":"warning","place":"Gath","visual":"none","beats":[
+   {"k":"text","text":"David vraagt om genade. Mensen zitten hem op de huid en bestrijden hem de hele dag."},
+   {"k":"text","text":"Het zijn er veel. Hij voelt dat ze hem willen verslinden."},
+   {"k":"verse","passage":{"chapter":56,"from":2,"to":2}}]},
+  {"title":"Als ik bang ben","ref":"Psalm 56:4-5","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"David zegt niet dat hij nooit bang is. Hij zegt wat hij doet op de dag dat de angst komt."},
+   {"k":"verse","passage":{"chapter":56,"from":4,"to":5}},
+   {"k":"text","text":"Hij vertrouwt op God en prijst wat God heeft gezegd. Wat kan een mens hem dan uiteindelijk doen?"},
+   {"k":"ask","q":"Wat doet David als hij bang is?","options":["Hij vertrouwt op God","Hij verstopt zijn angst","Hij zoekt nieuwe wapens"],"answer":0,"reply":"Angst en vertrouwen kunnen op dezelfde dag bestaan."}]},
+  {"title":"Elke traan geteld","ref":"Psalm 56:6-10","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Zijn vijanden verdraaien zijn woorden en loeren op elke stap."},
+   {"k":"text","text":"God heeft zijn zwerftochten geteld. David vraagt Hem zijn tranen in een fles te bewaren en ze op te schrijven."},
+   {"k":"text","text":"Dit weet hij zeker: God is met hem."},
+   {"k":"ask","q":"Wat wil David zeggen met de tranen in de fles?","options":["Dat hij genoeg water heeft voor onderweg","Dat God zijn verdriet ziet en niet vergeet","Dat zijn vijanden ook moeten huilen"],"answer":1,"reply":"Geen traan gaat verloren. Zijn verdriet telt bij God."}]},
+  {"title":"Danken voor het leven","ref":"Psalm 56:11-14","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het refrein komt terug: ik vertrouw op God en zal niet bang zijn."},
+   {"k":"text","text":"David wil zijn beloften nakomen met dankoffers. God heeft hem van de dood gered."},
+   {"k":"text","text":"Zo kan hij voor God blijven leven, in het licht van de levenden."}]}]},
+ {"t":"read","stage":"Lezen","wise":"Let op de zin over vertrouwen die twee keer terugkomt.","passages":[{"chapter":56,"from":2,"to":14}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_56_woorden","kind":"Meerkeuze","q":"Wat doen de vijanden met de woorden van David?","options":["Zij leren ze uit hun hoofd","Zij zingen ze in de stad","Zij verdraaien ze"],"answer":2,"exp":"Wat hij zegt, wordt tegen hem gebruikt.","passage":{"chapter":56,"from":6,"to":6}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_56_waar","kind":"Waar of onwaar","q":"Volgens deze psalm is iemand die God vertrouwt nooit bang.","options":["Waar","Onwaar"],"answer":1,"exp":"David spreekt over de dag dat hij bang is, en vertrouwt dan.","passage":{"chapter":56,"from":4,"to":4}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_56_mens","kind":"Denkvraag","q":"Waarom vraagt David wat een mens hem kan doen?","options":["Naast God is de macht van mensen beperkt","Mensen hebben hem nog nooit kwaad gedaan","Hij is zelf de sterkste van allemaal"],"answer":0,"exp":"Het gevaar is echt, maar mensen hebben niet het laatste woord.","passage":{"chapter":56,"from":12,"to":12}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_56_koppel","pairs":[["Gath","stad van de vijand"],["Tranen in een fles","God ziet het verdriet"],["Dankoffer","belofte nakomen"]],"exp":"Van gevaar via troost naar dank.","passage":{"chapter":56,"from":1,"to":13}},
+ {"t":"info","stage":"Verdieping","title":"Een vreemde redding","body":"In 1 Samuël lees je dat David bang wordt voor de koning van Gath. Hij doet alsof hij gek is, en de koning stuurt hem weg.","passages":[{"book":"1 Samuël","chapter":21,"from":12,"to":15}]},
+ {"t":"reflect","stage":"Verdieping","q":"Wat doe jij het liefst op de dag dat je bang bent?"}]}

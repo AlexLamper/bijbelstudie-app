@@ -1,0 +1,37 @@
+{"title":"Op de proef en aan het werk","chapter":4,"book":"Mattheüs","steps":[
+ {"t":"info","stage":"Context","title":"Na de doop","body":"Net klonk de stem: dit is mijn Zoon. Nu volgt meteen een test. Daarna begint Jezus met zijn werk.","facts":[
+  {"icon":"desert","label":"Veertig dagen","value":"Doet denken aan de veertig jaar van Israël in de woestijn"},
+  {"icon":"warning","label":"Verzoeking","value":"Een poging om iemand tot het verkeerde te verleiden"},
+  {"icon":"bread","label":"Vasten","value":"Een tijd niet eten, om je op God te richten"}]},
+ {"t":"mc","stage":"Context","id":"boek-mattheus_4_context","kind":"Meerkeuze","q":"Wat is een verzoeking?","options":["Een feestmaaltijd met gasten","Een lange reis door het land","Een poging om iemand tot kwaad te verleiden"],"answer":2,"exp":"De duivel probeert Jezus van Gods weg af te brengen.","passage":{"chapter":4,"from":1,"to":1}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Mattheüs 4","scenes":[
+  {"title":"Honger","ref":"Mattheüs 4:1-4","icon":"desert","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De Geest leidt Jezus de woestijn in. Hij vast veertig dagen en krijgt honger."},
+   {"k":"text","text":"De duivel zegt: als U Gods Zoon bent, maak dan brood van deze stenen."},
+   {"k":"verse","passage":{"chapter":4,"from":4,"to":4}},
+   {"k":"ask","q":"Waarmee antwoordt Jezus?","options":["Met woorden uit de Schrift","Met een wonder","Met zwijgen"],"answer":0,"reply":"Elke keer zegt Jezus: er staat geschreven. Hij haalt woorden uit Deuteronomium aan."}]},
+  {"title":"Twee proeven meer","ref":"Mattheüs 4:5-11","icon":"mountain","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Op de rand van de tempel zegt de duivel: spring, engelen zullen U dragen. Jezus weigert God op de proef te stellen."},
+   {"k":"text","text":"Op een hoge berg biedt de duivel alle koninkrijken aan, als Jezus voor hem buigt."},
+   {"k":"verse","passage":{"chapter":4,"from":10,"to":10}},
+   {"k":"text","text":"Dan gaat de duivel weg, en engelen komen om Jezus te dienen."}]},
+  {"title":"Een licht in Galilea","ref":"Mattheüs 4:12-17","icon":"star","place":"Kapernaum","visual":"map","beats":[
+   {"k":"text","text":"Als Johannes gevangengezet is, gaat Jezus terug naar Galilea. Hij gaat wonen in Kapernaüm, aan het meer."},
+   {"k":"text","text":"Mattheüs ziet hier woorden van Jesaja uitkomen: mensen in het donker zien een groot licht."},
+   {"k":"verse","passage":{"chapter":4,"from":17,"to":17}}]},
+  {"title":"Volg Mij","ref":"Mattheüs 4:18-22","icon":"fish","place":"Meer van Galilea","visual":"map","beats":[
+   {"k":"text","text":"Langs het meer ziet Jezus twee broers vissen: Simon Petrus en Andreas. Hij roept hen om Hem te volgen."},
+   {"k":"verse","passage":{"chapter":4,"from":19,"to":19}},
+   {"k":"text","text":"Ze laten meteen hun netten liggen. Ook Jakobus en Johannes verlaten hun boot en hun vader en gaan mee."},
+   {"k":"ask","q":"Wat bedoelt Jezus met vissers van mensen?","options":["Ze gaan vis verkopen aan mensen","Ze gaan mensen bij Jezus en Gods Koninkrijk brengen","Ze gaan mensen leren zwemmen"],"answer":1,"reply":"Hij gebruikt hun eigen vak als beeld voor hun nieuwe taak."}]},
+  {"title":"Leren, vertellen, genezen","ref":"Mattheüs 4:23-25","icon":"heal","place":"Galilea","visual":"none","beats":[
+   {"k":"text","text":"Jezus trekt door heel Galilea. Hij leert in de synagogen, vertelt het goede nieuws van het Koninkrijk en geneest zieken."},
+   {"k":"text","text":"Het nieuws gaat ver rond en grote menigten volgen Hem."}]}]},
+ {"t":"map","stage":"Verhaallijn","title":"Waar begint Jezus","focus":["Nazareth","Kapernaum"],"notes":{"Nazareth":"Jezus vertrekt hier (4:13).","Kapernaum":"Hier gaat Hij wonen, aan het meer (4:13)."},"tasks":[{"q":"In welke plaats aan het meer gaat Jezus wonen?","place":"Kapernaum","exp":"Hij verlaat Nazareth en woont in Kapernaüm (4:13)."}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-mattheus_4_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Jezus vast in de woestijn","Hij gaat in Kapernaüm wonen","Hij roept vier vissers","Menigten volgen Hem"],"exp":"Woestijn (1-11), Kapernaüm (13), de roeping (18-22) en de menigten (25).","passage":{"chapter":4,"from":1,"to":25}},
+ {"t":"read","stage":"Lezen","wise":"Lees de drie proeven. Let op wat de duivel aanbiedt en wat Jezus steeds terugzegt.","passages":[{"chapter":4,"from":1,"to":11}]},
+ {"t":"mc","stage":"Begrip","id":"boek-mattheus_4_dienen","kind":"Meerkeuze","q":"Wie alleen moet je volgens Jezus aanbidden en dienen?","options":["De Heer, je God","De machtigste koning","De engelen"],"answer":0,"exp":"Jezus wijst het aanbod van de duivel af met deze woorden (4:10).","passage":{"chapter":4,"from":10,"to":10}},
+ {"t":"mc","stage":"Begrip","id":"boek-mattheus_4_vissers","kind":"Waar of onwaar","q":"De vissers willen eerst nog lang nadenken voor ze Jezus volgen.","options":["Waar","Onwaar"],"answer":1,"exp":"Ze laten meteen hun netten en boot achter (4:20, 22).","passage":{"chapter":4,"from":20,"to":22}},
+ {"t":"match","stage":"Begrip","id":"boek-mattheus_4_koppel","pairs":[["Stenen","brood maken"],["Tempel","naar beneden springen"],["Hoge berg","alle koninkrijken"]],"exp":"Drie plekken, drie verleidingen (3-9).","passage":{"chapter":4,"from":3,"to":9}},
+ {"t":"info","stage":"Verdieping","title":"Een nieuwe woestijnreis","body":"Jezus antwoordt met woorden uit Deuteronomium, gesproken tegen Israël in de woestijn. Waar het volk vaak faalde, blijft Hij trouw.","passages":[{"book":"Deuteronomium","chapter":8,"from":2,"to":3}]},
+ {"t":"reflect","stage":"Verdieping","q":"Welke woorden geven jou houvast als je in de verleiding komt om iets verkeerds te doen?"}]}

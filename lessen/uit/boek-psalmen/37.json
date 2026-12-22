@@ -1,0 +1,36 @@
+{"title":"Als het kwaad lijkt te winnen","chapter":37,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Wijze raad van een oude man","body":"Deze psalm is geen gebed maar een les. De vraag erachter: waarom gaat het slechte mensen soms zo goed? De verzen volgen grotendeels het Hebreeuwse alfabet.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van David"},
+  {"icon":"book","label":"Soort lied","value":"Een wijsheidspsalm"},
+  {"icon":"grain","label":"Belofte","value":"De aarde bezitten: veilig wonen in het land"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_37_context","kind":"Meerkeuze","q":"Wat voor soort lied is Psalm 37 vooral?","options":["Een feestlied voor een bruiloft","Een verslag van een veldslag","Een les vol wijze raad"],"answer":2,"exp":"De dichter spreekt de lezer aan met raad.","passage":{"chapter":37,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 37","scenes":[
+  {"title":"Wind je niet op","ref":"Psalm 37:1-2","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"verse","passage":{"chapter":37,"from":1,"to":2}},
+   {"k":"text","text":"De dichter kent de neiging om kwaad te worden of jaloers te zijn op wie met onrecht vooruitkomt."},
+   {"k":"text","text":"Zijn antwoord: hun succes is als jong gras. Het is er even en verdort dan."}]},
+  {"title":"Vertrouw en doe goed","ref":"Psalm 37:3-8","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan zegt hij wat je wel kunt doen: op de HEER vertrouwen, goeddoen en blij zijn in Hem."},
+   {"k":"verse","passage":{"chapter":37,"from":5,"to":6}},
+   {"k":"text","text":"Je weg op God wentelen is als een zware last van je af rollen. Wacht stil op Hem en laat boosheid los."},
+   {"k":"ask","q":"Wat raadt de dichter aan als je je ergert aan onrecht?","options":["Doe net zo mee, dan win je ook","Vertrouw op God en blijf goeddoen","Trek je van niemand iets aan"],"answer":1,"reply":"Boosheid kan je zelf tot kwaad brengen. Vertrouwen houdt je op de goede weg."}]},
+  {"title":"Wie blijft er over?","ref":"Psalm 37:9-22","icon":"grain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Steeds vergelijkt hij twee soorten mensen. De goddeloze smeedt plannen en trekt zijn zwaard, maar houdt geen stand."},
+   {"k":"verse","passage":{"chapter":37,"from":11,"to":11}},
+   {"k":"text","text":"Een rechtvaardige met weinig heeft het beter dan goddelozen met veel. Die lenen en betalen niet terug. De rechtvaardige deelt uit."},
+   {"k":"ask","q":"Wie zullen volgens de psalm de aarde bezitten?","options":["De zachtmoedigen, die niet met geweld grijpen","De mensen met de beste wapens","De mensen die het meeste lenen"],"answer":0,"reply":"Zachtmoedig is nederig en niet gewelddadig. Juist zij houden het land."}]},
+  {"title":"Vallen en opstaan","ref":"Psalm 37:23-31","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Ook een goed mens kan struikelen. Toch blijft hij niet liggen, omdat God zijn hand vasthoudt."},
+   {"k":"verse","passage":{"chapter":37,"from":23,"to":24}},
+   {"k":"text","text":"De dichter is oud geworden en deelt wat hij in zijn lange leven zag. Een rechtvaardige spreekt wijs en draagt Gods wet in zijn hart."}]},
+  {"title":"Let op het einde","ref":"Psalm 37:32-40","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Hij zag een geweldenaar die breed uitgroeide als een boom. Later was die verdwenen."},
+   {"k":"text","text":"Daarom: kijk niet alleen naar vandaag, maar naar hoe het afloopt."},
+   {"k":"verse","passage":{"chapter":37,"from":39,"to":40}}]}]},
+ {"t":"read","stage":"Lezen","wise":"Zet in gedachten twee kolommen: wat hoort bij de rechtvaardige en wat bij de goddeloze?","passages":[{"chapter":37,"from":1,"to":24}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_37_gras","kind":"Meerkeuze","q":"Waarom vergelijkt de dichter boosdoeners met gras?","options":["Omdat ze overal groeien en nooit verdwijnen","Omdat ze nuttig zijn voor de dieren","Omdat hun succes snel voorbij is"],"answer":2,"exp":"Gras wordt afgesneden en verdort (37:2).","passage":{"chapter":37,"from":2,"to":2}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_37_waar","kind":"Waar of onwaar","q":"Volgens de psalm kan een rechtvaardige nooit struikelen.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij kan vallen, maar God ondersteunt hem (37:24).","passage":{"chapter":37,"from":24,"to":24}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_37_wacht","kind":"Denkvraag","q":"Waarom vraagt de psalm om geduld?","options":["Omdat onrecht niet erg is","Omdat de afloop pas later zichtbaar wordt","Omdat God niet oplet"],"answer":1,"exp":"Wie alleen nu kijkt, ziet het kwaad winnen. God heeft het recht lief (37:28, 37-38).","passage":{"chapter":37,"from":34,"to":38}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_37_koppel","pairs":[["Jong gras","kort succes"],["Groene boom","macht die breed uitgroeit"],["Ondersteunde hand","niet verloren na een val"]],"exp":"Beelden uit de psalm (37:2, 24, 35).","passage":{"chapter":37,"from":2,"to":35}},
+ {"t":"info","stage":"Verdieping","title":"De zachtmoedigen","body":"Jezus gebruikt in de Bergrede woorden uit deze psalm: zachtmoedigen zullen de aarde beërven. De psalm belooft geen snel succes. Ook Psalm 73 worstelt met de voorspoed van slechte mensen.","passages":[{"book":"Mattheüs","chapter":5,"from":5,"to":5}]},
+ {"t":"reflect","stage":"Verdieping","q":"Op wie ben je weleens jaloers, en wat doet dat met je?"}]}

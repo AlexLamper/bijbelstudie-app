@@ -1,0 +1,37 @@
+{"title":"Proef en zie","chapter":34,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Dank na een benauwd moment","body":"Het opschrift verbindt de psalm met een gevaarlijk uur: David deed zich anders voor dan hij was en mocht vertrekken. In 1 Samuël 21 heet de koning Achis. Veel uitleggers denken dat Abimelech een koningstitel is.","facts":[
+  {"icon":"pen","label":"Van wie","value":"David"},
+  {"icon":"book","label":"Vorm","value":"Een lied langs de letters van het Hebreeuwse alfabet"},
+  {"icon":"heart","label":"Soort lied","value":"Dank, met een les over leven met God"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_34_context","kind":"Meerkeuze","q":"Met welk moment verbindt het opschrift dit lied?","options":["David wordt gekroond","David bouwt een altaar","David ontkomt bij een vreemde koning"],"answer":2,"exp":"Hij werd weggejaagd en kon gaan.","passage":{"chapter":34,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 34","scenes":[
+  {"title":"Altijd loven","ref":"Psalm 34:2-4","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"David wil God op elk moment prijzen, niet alleen als alles goed gaat."},
+   {"k":"text","text":"Hij wil dat anderen meedoen. Vooral nederige mensen zullen er blij van worden."},
+   {"k":"verse","passage":{"chapter":34,"from":4,"to":4}}]},
+  {"title":"Zijn verhaal","ref":"Psalm 34:5-8","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan vertelt hij waarom. Hij zocht God en kreeg antwoord. God haalde hem uit al zijn angsten."},
+   {"k":"verse","passage":{"chapter":34,"from":5,"to":5}},
+   {"k":"text","text":"De engel van de HEER staat als een leger rondom wie ontzag voor God hebben, en redt hen."},
+   {"k":"ask","q":"Wat deed God toen David Hem zocht?","options":["Hij gaf hem een koninkrijk","Hij antwoordde en redde hem uit zijn angsten","Hij bleef lange tijd zwijgen"],"answer":1,"reply":"Daarom is dit lied vol dank."}]},
+  {"title":"Proef het zelf","ref":"Psalm 34:9-11","icon":"food","place":null,"visual":"none","beats":[
+   {"k":"verse","passage":{"chapter":34,"from":9,"to":9}},
+   {"k":"text","text":"Proeven doe je niet op afstand. David nodigt uit om zelf te ervaren dat God goed is."},
+   {"k":"text","text":"Zelfs sterke jonge leeuwen lijden honger. Wie God zoekt, komt niets goeds tekort."}]},
+  {"title":"Een les voor kinderen","ref":"Psalm 34:12-15","icon":"family","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu spreekt David als een leraar. Wie van het leven houdt en het goede wil zien, moet goed luisteren."},
+   {"k":"verse","passage":{"chapter":34,"from":14,"to":15}},
+   {"k":"text","text":"Ontzag voor God merk je dus aan je mond en aan je daden."},
+   {"k":"ask","q":"Waar begint de les van David?","options":["Bij hoe je je tong gebruikt","Bij hoeveel je offert","Bij hoe sterk je bent"],"answer":0,"reply":"Geen kwaad en bedrog spreken. Daarna: goeddoen en vrede zoeken."}]},
+  {"title":"Dicht bij gebroken harten","ref":"Psalm 34:16-23","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God ziet de rechtvaardigen en hoort hun roepen. Hij keert zich tegen wie kwaad doet."},
+   {"k":"verse","passage":{"chapter":34,"from":19,"to":20}},
+   {"k":"text","text":"Ook een rechtvaardige heeft veel tegenslag. De belofte is dat God hem daaruit redt."},
+   {"k":"text","text":"Het slot zegt dat wie bij God schuilt, niet schuldig verklaard wordt."}]}]},
+ {"t":"read","stage":"Lezen","wise":"Kijk hoe het lied gaat van danken (vers 2-11) naar onderwijzen (vers 12-23).","passages":[{"chapter":34,"from":2,"to":23}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_34_nabij","kind":"Meerkeuze","q":"Bij wie is de HEER volgens de psalm dichtbij?","options":["Bij mensen die nooit huilen","Bij mensen met veel bezit","Bij mensen met een gebroken hart"],"answer":2,"exp":"Hij is nabij de gebrokenen van hart en redt wie terneergeslagen is (34:19).","passage":{"chapter":34,"from":19,"to":19}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_34_waar","kind":"Waar of onwaar","q":"Volgens de psalm krijgt een rechtvaardige nooit met tegenslag te maken.","options":["Waar","Onwaar"],"answer":1,"exp":"Er zijn veel tegenslagen, maar God redt eruit (34:20).","passage":{"chapter":34,"from":20,"to":20}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_34_proef","kind":"Denkvraag","q":"Wat betekent 'proeven' in dit lied?","options":["Eerst alles bewezen willen zien","Zelf ervaren hoe God is","Een offermaaltijd klaarmaken"],"answer":1,"exp":"Het is een uitnodiging om op God te vertrouwen en zo Zijn goedheid te leren kennen (34:9).","passage":{"chapter":34,"from":9,"to":9}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_34_koppel","pairs":[["Zoeken","antwoord krijgen"],["Roepen","gehoord worden"],["Schuilen","niet schuldig verklaard"]],"exp":"Wat mensen doen en wat God daarop doet (34:5, 18, 23).","passage":{"chapter":34,"from":5,"to":23}},
+ {"t":"info","stage":"Verdieping","title":"Niet een been gebroken","body":"Johannes vertelt dat de soldaten de benen van Jezus niet breken, en dat zo de Schrift vervuld wordt. Veel uitleggers zien daarin een verwijzing naar vers 21 van deze psalm en naar het paaslam.","passages":[{"book":"Johannes","chapter":19,"from":36,"to":36},{"book":"Exodus","chapter":12,"from":46,"to":46}]},
+ {"t":"reflect","stage":"Verdieping","q":"David zegt: proef en zie. Waar heb jij iets pas begrepen toen je het zelf meemaakte?"}]}

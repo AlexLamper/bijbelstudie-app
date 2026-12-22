@@ -1,0 +1,36 @@
+{"title":"Het heiligdom in puin","chapter":74,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een ramp voor het hele volk","body":"Vijanden hebben het heiligdom verwoest. Veel uitleggers denken aan de val van Jeruzalem door de Babyloniërs. Het volk begrijpt niet waarom God dit toelaat.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van Asaf"},
+  {"icon":"house","label":"Verwoest","value":"Het heiligdom, de plek van Gods naam"},
+  {"icon":"people","label":"Soort lied","value":"Een klaagpsalm van het hele volk"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_74_context","kind":"Meerkeuze","q":"Welke ramp staat in deze psalm centraal?","options":["Een lange hongersnood","De verwoesting van het heiligdom","De dood van een koning"],"answer":1,"exp":"Vijanden hebben het heiligdom kapotgemaakt en in brand gestoken.","passage":{"chapter":74,"from":3,"to":7}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 74","scenes":[
+  {"title":"Waarom, God?","ref":"Psalm 74:1-3","icon":"question","place":"Berg Sion","visual":"none","beats":[
+   {"k":"text","text":"Het volk vraagt waarom God het verstoten heeft. Zij zijn toch de schapen van zijn weide?"},
+   {"k":"text","text":"Ze herinneren Hem eraan dat Hij hen verlost heeft en op de berg Sion woonde. Kom kijken naar de puinhopen, vragen ze."},
+   {"k":"verse","passage":{"chapter":74,"from":1,"to":2}}]},
+  {"title":"Bijlen en vuur","ref":"Psalm 74:4-8","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Vijanden brulden in Gods huis. Zij hakten erop in als houthakkers in een dicht bos."},
+   {"k":"text","text":"Het houtsnijwerk ging kapot en het heiligdom werd in brand gestoken."},
+   {"k":"ask","q":"Waarmee worden de verwoesters vergeleken?","options":["Met houthakkers die in een bos inhakken","Met boeren die hun akker inzaaien","Met vissers die hun netten uitwerpen"],"answer":0,"reply":"Het beeld laat horen hoe ruw het ging. Wat met zorg gemaakt was, werd weggehakt."}]},
+  {"title":"Hoe lang nog?","ref":"Psalm 74:9-11","icon":"calendar","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Er zijn geen tekenen meer en geen profeet die weet hoe lang dit duurt."},
+   {"k":"text","text":"Daarom vragen ze God zelf: hoe lang mag de vijand U nog bespotten? Waarom houdt U uw hand terug?"},
+   {"k":"verse","passage":{"chapter":74,"from":10,"to":11}}]},
+  {"title":"Toch mijn Koning","ref":"Psalm 74:12-17","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan verandert de toon. God is van oudsher Koning. Hij heeft de zee gespleten en monsters in het water verslagen."},
+   {"k":"text","text":"Leviathan is een groot zeemonster, een beeld voor de machten van chaos."},
+   {"k":"text","text":"Ook dag en nacht, zon, zomer en winter zijn van God."},
+   {"k":"ask","q":"Waarom noemt het volk nu Gods grote daden?","options":["Om te zeggen dat alles vroeger zinloos was","Omdat de God van toen ook nu kan helpen","Omdat het heiligdom al weer gebouwd is"],"answer":1,"reply":"In de puinhopen zoeken zij houvast bij wat God eerder deed. Zo'n God is niet machteloos."}]},
+  {"title":"Sta op","ref":"Psalm 74:18-23","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het volk vraagt God om de spot niet te vergeten en zijn verbond te zien, zijn afspraak van trouw."},
+   {"k":"text","text":"Het noemt zichzelf een tortelduif, een kwetsbare vogel, die niet aan wilde dieren gegeven mag worden."},
+   {"k":"verse","passage":{"chapter":74,"from":22,"to":22}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_74_volgorde","q":"Zet de delen van de klacht in de goede volgorde","items":["De vraag waarom","De beschrijving van de verwoesting","De herinnering aan Gods macht","Het gebed: sta op"],"exp":"De psalm gaat van vraag (1) en puin (3) naar herinnering (12) en gebed (22).","passage":{"chapter":74,"from":1,"to":23}},
+ {"t":"read","stage":"Lezen","wise":"Let op het woord 'toch' of 'evenwel' halverwege. Daar kijkt de dichter ineens anders.","passages":[{"chapter":74,"from":1,"to":17}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_74_duif","kind":"Meerkeuze","q":"Waarom past het beeld van de tortelduif bij het volk?","options":["Het volk is kwetsbaar en heeft bescherming nodig","Het volk kan snel wegvliegen van elk gevaar","Het volk is sterker dan zijn vijanden"],"answer":0,"exp":"Een tortelduif is weerloos tegenover wilde dieren.","passage":{"chapter":74,"from":19,"to":19}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_74_profeet","kind":"Waar of onwaar","q":"Volgens de psalm vertelt een profeet precies wanneer de ellende stopt.","options":["Waar","Onwaar"],"answer":1,"exp":"Er is geen profeet meer en niemand weet hoe lang (74:9).","passage":{"chapter":74,"from":9,"to":9}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_74_kern","kind":"Denkvraag","q":"Waarop doet het volk een beroep om God tot handelen te bewegen?","options":["Op zijn eigen goede gedrag","Op Gods verbond en zijn eer","Op de sterkte van zijn leger"],"answer":1,"exp":"Het vraagt God zijn verbond te zien en op te komen voor zijn eigen zaak.","passage":{"chapter":74,"from":20,"to":22}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_74_koppel","pairs":[["Schapen","het volk dat van God is"],["Bijlen","de verwoesting"],["Leviathan","de macht van chaos"]],"exp":"De psalm gebruikt beelden voor het volk, de vijand en Gods overwinning.","passage":{"chapter":74,"from":1,"to":14}},
+ {"t":"info","stage":"Verdieping","title":"Klagen is ook geloven","body":"Het volk loopt niet bij God weg, maar brengt zijn verwijten bij Hem. Ook het boek Klaagliederen doet dat na de verwoesting van Jeruzalem.","passages":[{"book":"Klaagliederen","chapter":5,"from":20,"to":21}]},
+ {"t":"reflect","stage":"Verdieping","q":"Kun je iets met God bespreken wat je niet begrijpt, of vind je dat lastig? Waarom?"}]}

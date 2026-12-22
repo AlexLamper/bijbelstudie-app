@@ -1,0 +1,33 @@
+{"title":"Angst waar niets te vrezen was","chapter":53,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een lied dat je al kent","body":"Deze psalm lijkt sterk op Psalm 14. Toch zijn er verschillen. Zo gebruikt dit lied het woord 'God' waar Psalm 14 'de HEER' zegt, en is vers 6 anders.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Een lied van David, volgens het opschrift"},
+  {"icon":"question","label":"Dwaas","value":"Iemand die leeft alsof God er niet is"},
+  {"icon":"mountain","label":"Sion","value":"De berg in Jeruzalem, waar Gods huis stond"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_53_context","kind":"Meerkeuze","q":"Op welke andere psalm lijkt dit lied sterk?","options":["Psalm 23","Psalm 14","Psalm 46"],"answer":1,"exp":"Psalm 14 en 53 zijn bijna twee versies van hetzelfde lied.","passage":{"chapter":53,"from":2,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 53","scenes":[
+  {"title":"Geen God, denkt hij","ref":"Psalm 53:2","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"verse","passage":{"chapter":53,"from":2,"to":2}},
+   {"k":"text","text":"De dwaas zegt van binnen dat er geen God is. Dat blijkt uit wat hij doet: groot onrecht."},
+   {"k":"text","text":"Niemand doet goed, zegt de dichter."}]},
+  {"title":"God kijkt neer","ref":"Psalm 53:3-4","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God kijkt vanuit de hemel naar de mensen. Hij zoekt iemand die verstandig is en Hem zoekt."},
+   {"k":"text","text":"Wat Hij ziet is somber: allemaal zijn ze afgeweken, er is er zelfs niet een die goed doet."},
+   {"k":"ask","q":"Wat zoekt God als Hij naar de mensen kijkt?","options":["Iemand die Hem zoekt","Iemand met veel bezit","Iemand die goed kan vechten"],"answer":0,"reply":"God let op de richting van het hart."}]},
+  {"title":"Ze bidden niet","ref":"Psalm 53:5","icon":"food","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Mensen die onrecht doen, verslinden Gods volk alsof ze brood eten. Zo gewoon vinden zij het."},
+   {"k":"verse","passage":{"chapter":53,"from":5,"to":5}},
+   {"k":"text","text":"God aanroepen doen zij niet."}]},
+  {"title":"Plotselinge schrik","ref":"Psalm 53:6","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan worden zij overvallen door grote angst, op een moment dat er niets te vrezen leek."},
+   {"k":"text","text":"God heeft de belegeraars verslagen en hun botten verstrooid. Zij staan beschaamd, omdat God hen heeft verworpen."},
+   {"k":"ask","q":"Wat gebeurt er met de mensen die God niet tellen?","options":["Zij krijgen steeds meer macht","Zij worden plotseling doodsbang","Zij bouwen rustig een nieuwe stad"],"answer":1,"reply":"Hun zekerheid blijkt geen zekerheid."}]},
+  {"title":"Verlangen naar herstel","ref":"Psalm 53:7","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het lied eindigt met een wens: kwam de redding voor Israël toch uit Sion."},
+   {"k":"text","text":"Als God het lot van zijn volk keert, zal het volk juichen en blij zijn."}]}]},
+ {"t":"read","stage":"Lezen","wise":"Lees de psalm en let vooral op vers 6, waar hij het meest van Psalm 14 verschilt.","passages":[{"chapter":53,"from":2,"to":7}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_53_brood","kind":"Meerkeuze","q":"Waarmee vergelijkt de psalm het uitbuiten van Gods volk?","options":["Met het zaaien van een akker","Met het bouwen van een huis","Met het eten van brood"],"answer":2,"exp":"Onrecht doen is voor hen iets alledaags geworden.","passage":{"chapter":53,"from":5,"to":5}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_53_waar","kind":"Waar of onwaar","q":"Volgens de psalm hebben de onrechtplegers niets te vrezen van God.","options":["Waar","Onwaar"],"answer":1,"exp":"Zij worden juist door angst overvallen en staan beschaamd.","passage":{"chapter":53,"from":6,"to":6}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_53_twee","kind":"Denkvraag","q":"Waarom zou een lied twee keer in de Psalmen kunnen staan?","options":["Het werd in verschillende bundels en situaties gezongen","De eerste versie was per ongeluk zoekgeraakt","Elk lied moest precies twee keer voorkomen"],"answer":0,"exp":"De Psalmen zijn uit verschillende verzamelingen samengebracht. Een lied kon zo een eigen versie krijgen.","passage":{"chapter":53,"from":1,"to":7}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_53_koppel","pairs":[["Hemel","God kijkt naar de mensen"],["Brood","gewoon geworden onrecht"],["Sion","hoop op redding"]],"exp":"Van God die kijkt, via het onrecht, naar de hoop.","passage":{"chapter":53,"from":3,"to":7}},
+ {"t":"info","stage":"Verdieping","title":"Niemand uitgezonderd","body":"Paulus haalt woorden uit dit lied of uit Psalm 14 aan om te zeggen dat niemand uit zichzelf rechtvaardig is. Zo komt hij uit bij Gods genade.","passages":[{"book":"Romeinen","chapter":3,"from":10,"to":12}]},
+ {"t":"reflect","stage":"Verdieping","q":"Hoe zou je leven eruitzien als je echt rekent met God, ook als niemand kijkt?"}]}

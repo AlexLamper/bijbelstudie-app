@@ -1,0 +1,32 @@
+{"title":"Geslagen, niet verslagen","chapter":129,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een volk met littekens","body":"Israël spreekt in deze psalm als een enkele persoon die vanaf zijn jeugd is geplaagd. Met de jeugd is de begintijd van het volk bedoeld.","facts":[
+  {"icon":"people","label":"Wie spreekt","value":"Het volk Israël, als 'ik'"},
+  {"icon":"warning","label":"Soort lied","value":"Terugblik op onderdrukking en een bede tegen de haters"},
+  {"icon":"grain","label":"Beelden","value":"Ploegen, touwen en dor gras"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_129_context","kind":"Meerkeuze","q":"Wie is de 'ik' in deze psalm?","options":["Een boer die zijn land ploegt","Het volk Israël","Een jonge koning"],"answer":1,"exp":"Vers 1 vraagt Israël om het mee te zeggen.","passage":{"chapter":129,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 129","scenes":[
+  {"title":"Van jongs af benauwd","ref":"Psalm 129:1-2","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Israël zegt: vaak hebben ze mij in het nauw gebracht, al vanaf mijn jeugd."},
+   {"k":"text","text":"Maar er volgt meteen iets belangrijks: ze hebben mij niet overwonnen."},
+   {"k":"verse","passage":{"chapter":129,"from":2,"to":2}}]},
+  {"title":"Voren op de rug","ref":"Psalm 129:3-4","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De pijn wordt getekend als ploegen. Alsof vijanden met een ploeg lange voren over de rug van het volk trokken."},
+   {"k":"text","text":"Maar de HEER is rechtvaardig. Hij hakte de touwen van de kwaden door. Zonder touwen kan de ploeg niet verder."},
+   {"k":"verse","passage":{"chapter":129,"from":4,"to":4}},
+   {"k":"ask","q":"Wat betekent het dat God de touwen doorhakt?","options":["Hij maakt een einde aan de onderdrukking","Hij wil dat er niet meer geploegd wordt","Hij bindt het volk steviger vast"],"answer":0,"reply":"De macht van de onderdrukker wordt afgesneden. Het volk komt vrij."}]},
+  {"title":"Gras op het dak","ref":"Psalm 129:5-7","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter bidt dat de haters van Sion beschaamd worden en moeten terugwijken."},
+   {"k":"text","text":"Ze mogen worden als gras op een plat dak. Daar ligt maar een dun laagje aarde. Het gras komt op, verdort snel en levert niets op."},
+   {"k":"verse","passage":{"chapter":129,"from":6,"to":7}},
+   {"k":"ask","q":"Wat wenst de dichter met dit beeld?","options":["Dat de vijanden rijk en sterk worden","Dat de huizen beter gebouwd worden","Dat de plannen van de haters op niets uitlopen"],"answer":2,"reply":"Zulk gras geeft een maaier niets in handen. Zo mag het kwaad niets opleveren."}]},
+  {"title":"Geen zegengroet","ref":"Psalm 129:8","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Bij de oogst groeten voorbijgangers de maaiers met een zegenwens in de naam van de HEER."},
+   {"k":"text","text":"Bij dat dakgras klinkt zo'n groet niet, want er valt niets te oogsten."},
+   {"k":"verse","passage":{"chapter":129,"from":8,"to":8}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_129_volgorde","q":"Zet de gedachten van de psalm in de goede volgorde","items":["Vaak benauwd, niet overwonnen","Voren op de rug","God snijdt de touwen door","De haters als dor gras"],"exp":"Eerst de nood (1-3), dan de bevrijding (4), dan het gebed tegen de haters (5-8).","passage":{"chapter":129,"from":1,"to":8}},
+ {"t":"read","stage":"Lezen","wise":"Lees de psalm en let op het kleine woordje dat de nood laat omslaan in moed.","passages":[{"chapter":129,"from":1,"to":8}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_129_touw","kind":"Meerkeuze","q":"Waarom grijpt de HEER volgens de psalm in?","options":["Omdat het volk erom betaalt","Omdat Hij rechtvaardig is","Omdat de vijanden moe zijn"],"answer":1,"exp":"God doet recht en laat onderdrukking niet doorgaan.","passage":{"chapter":129,"from":4,"to":4}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_129_harde","kind":"Denkvraag","q":"De psalm bidt hard over de vijanden. Wat doet de dichter daarmee?","options":["Hij legt het oordeel bij God neer","Hij trekt zelf ten strijde","Hij doet alsof er niets is gebeurd"],"answer":0,"exp":"Het blijft een gebed. De dichter neemt niet zelf wraak.","passage":{"chapter":129,"from":5,"to":6}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_129_koppel","pairs":[["Ploegen","diepe pijn"],["Touwen doorsnijden","bevrijding"],["Gras op het dak","het loopt op niets uit"]],"exp":"Drie beelden uit het leven op het land.","passage":{"chapter":129,"from":3,"to":6}},
+ {"t":"info","stage":"Verdieping","title":"De jeugd in Egypte","body":"Al in het begin werd Israël onderdrukt, toen de Egyptenaren het zwaar lieten werken. Toch groeide het volk. Dat past bij de woorden: benauwd, maar niet overwonnen.","passages":[{"book":"Exodus","chapter":1,"from":12,"to":14}]},
+ {"t":"reflect","stage":"Verdieping","q":"Wat helpt jou om na tegenslag te zeggen: het heeft mij niet klein gekregen?"}]}

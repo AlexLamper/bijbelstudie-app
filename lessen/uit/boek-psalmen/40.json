@@ -1,0 +1,35 @@
+{"title":"Uit de modder gehaald","chapter":40,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Eerst dank, dan weer nood","body":"Deze psalm begint met een redding die al gebeurd is. Later komt er nieuwe ellende en bidt de dichter opnieuw. Het slot komt bijna gelijk terug in Psalm 70.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van David"},
+  {"icon":"star","label":"Nieuw lied","value":"Een lied dat past bij een nieuwe ervaring met God"},
+  {"icon":"scroll","label":"Offers","value":"Gaven die in Israël op het altaar werden gebracht"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_40_context","kind":"Meerkeuze","q":"Hoe begint deze psalm?","options":["Met een les over de koning","Met een lied over de schepping","Met dank voor een redding"],"answer":2,"exp":"De dichter wachtte en God hoorde hem.","passage":{"chapter":40,"from":2,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 40","scenes":[
+  {"title":"Vaste grond","ref":"Psalm 40:2-4","icon":"mountain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Lang heeft de dichter gewacht. Toen boog God zich naar hem toe."},
+   {"k":"verse","passage":{"chapter":40,"from":3,"to":3}},
+   {"k":"text","text":"Uit een kuil vol modder kwam hij op een rots. Hij kreeg een nieuw lied, en anderen die dat zien, gaan ook op God vertrouwen."}]},
+  {"title":"Niet te tellen","ref":"Psalm 40:5-6","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Gelukkig is wie op God vertrouwt en niet opkijkt tegen trotse mensen en leugens."},
+   {"k":"verse","passage":{"chapter":40,"from":6,"to":6}},
+   {"k":"ask","q":"Waarom kan de dichter niet alles van God opnoemen?","options":["Omdat hij het vergeten is","Omdat het er veel te veel zijn","Omdat hij erover moet zwijgen"],"answer":1,"reply":"Gods wonderen en plannen zijn ontelbaar."}]},
+  {"title":"Zie, ik kom","ref":"Psalm 40:7-9","icon":"scroll","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Hoe bedank je zo'n God? Niet in de eerste plaats met offers. God heeft zijn oren geopend, zodat hij kan luisteren."},
+   {"k":"text","text":"Zijn antwoord is zichzelf: hier ben ik."},
+   {"k":"verse","passage":{"chapter":40,"from":9,"to":9}},
+   {"k":"ask","q":"Wat zoekt God volgens deze verzen vooral?","options":["Een mens die graag doet wat Hij wil","Zo veel mogelijk offers","Een mooi gebouw"],"answer":0,"reply":"Gehoorzaamheid van binnenuit gaat boven een offer zonder hart."}]},
+  {"title":"Niet verzwijgen","ref":"Psalm 40:10-11","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter houdt zijn lippen niet dicht. Waar veel mensen samen zijn, vertelt hij over Gods redding en trouw."},
+   {"k":"verse","passage":{"chapter":40,"from":11,"to":11}}]},
+  {"title":"Opnieuw in nood","ref":"Psalm 40:12-18","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan blijkt dat de zorgen niet voorgoed voorbij zijn. Kwaad omringt hem, en ook eigen schuld haalt hem in."},
+   {"k":"text","text":"Hij vraagt God zich te haasten, en dat spotters te schande worden."},
+   {"k":"verse","passage":{"chapter":40,"from":18,"to":18}},
+   {"k":"text","text":"Hij is arm en hulpeloos, en toch: God denkt aan hem."}]}]},
+ {"t":"read","stage":"Lezen","wise":"Vergelijk het begin met het einde. Wat is er veranderd, en wat is gebleven?","passages":[{"chapter":40,"from":2,"to":18}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_40_nood","kind":"Denkvraag","q":"Wat laat het tweede deel van de psalm zien?","options":["Wie gered is, heeft nooit meer zorgen","God hoort alleen de eerste keer","Na een redding kan er opnieuw nood komen"],"answer":2,"exp":"De dichter bidt opnieuw om hulp (40:13-14).","passage":{"chapter":40,"from":13,"to":14}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_40_waar","kind":"Waar of onwaar","q":"De dichter houdt Gods redding het liefst voor zichzelf.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij vertelt ervan in de grote gemeente (40:10-11).","passage":{"chapter":40,"from":10,"to":11}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_40_slot","kind":"Meerkeuze","q":"Waar houdt de dichter zich aan het slot aan vast?","options":["Dat hij zelf sterk genoeg is","Dat God aan hem denkt","Dat zijn vijanden al weg zijn"],"answer":1,"exp":"Hij is ellendig, maar de HEER denkt aan hem (40:18).","passage":{"chapter":40,"from":18,"to":18}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_40_koppel","pairs":[["Modderige kuil","uitzichtloze nood"],["Rots","vaste grond"],["Nieuw lied","dank na de redding"]],"exp":"De beelden van het begin (40:3-4).","passage":{"chapter":40,"from":3,"to":4}},
+ {"t":"info","stage":"Verdieping","title":"In de Hebreeënbrief","body":"De schrijver van Hebreeën legt de woorden 'zie, ik kom' in de mond van Christus. Jezus doet Gods wil volkomen en geeft zichzelf, meer dan alle offers.","passages":[{"book":"Hebreeën","chapter":10,"from":5,"to":7}]},
+ {"t":"reflect","stage":"Verdieping","q":"Kun je een moment noemen waarop je weer vaste grond onder je voeten voelde?"}]}

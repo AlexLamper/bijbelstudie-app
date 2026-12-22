@@ -1,0 +1,340 @@
+{
+ "title": "De koning komt in Jeruzalem",
+ "chapter": 21,
+ "book": "Mattheüs",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Aankomst in de stad",
+   "body": "De lange reis is bijna voorbij. Jezus komt bij Jeruzalem, de stad van de tempel, waar Hij eerder over zijn lijden sprak.",
+   "facts": [
+    {
+     "icon": "house",
+     "label": "Tempel",
+     "value": "De plaats waar Israël God aanbad en offers bracht"
+    },
+    {
+     "icon": "mountain",
+     "label": "Olijfberg",
+     "value": "Een heuvel vlak ten oosten van Jeruzalem"
+    },
+    {
+     "icon": "crowd",
+     "label": "Hosanna",
+     "value": "Een juichkreet, oorspronkelijk een roep om redding"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-mattheus_21_context",
+   "kind": "Meerkeuze",
+   "q": "Wat was de tempel voor Israël?",
+   "options": [
+    "Het paleis van de Romeinse keizer",
+    "De plaats waar God werd aanbeden",
+    "Een markt voor de hele streek"
+   ],
+   "answer": 1,
+   "exp": "In de tempel werd gebeden en geofferd. Daarom is wat Jezus daar doet zo opvallend.",
+   "passage": {
+    "chapter": 21,
+    "from": 12,
+    "to": 13
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Mattheüs 21",
+   "scenes": [
+    {
+     "title": "Op een ezel",
+     "ref": "Mattheüs 21:1-11",
+     "icon": "crown",
+     "place": "Olijfberg",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Bij de Olijfberg laat Jezus twee leerlingen een ezelin met haar veulen halen. Mattheüs ziet hierin de belofte van een zachtmoedige koning."
+      },
+      {
+       "k": "text",
+       "text": "Mensen leggen kleren en takken op de weg. Ze juichen voor de Zoon van David."
+      },
+      {
+       "k": "text",
+       "text": "De hele stad raakt in beroering. Wie is dit? De menigte antwoordt: de profeet Jezus uit Nazareth."
+      },
+      {
+       "k": "ask",
+       "q": "Wat voor koning laat de rit op een ezel zien?",
+       "options": [
+        "Een zachtmoedige koning",
+        "Een koning die ten strijde trekt",
+        "Een rijke koning die wil pronken"
+       ],
+       "answer": 0,
+       "reply": "Geen strijdpaard en geen leger. De belofte spreekt over zachtmoedigheid."
+      }
+     ]
+    },
+    {
+     "title": "Opruiming in de tempel",
+     "ref": "Mattheüs 21:12-17",
+     "icon": "house",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus jaagt de handelaars weg en gooit de tafels van de geldwisselaars om. Gods huis hoort een huis van gebed te zijn, maar het is een rovershol geworden."
+      },
+      {
+       "k": "text",
+       "text": "Blinden en kreupelen komen bij Hem en Hij geneest hen. Kinderen juichen. De leiders nemen dat erg kwalijk."
+      },
+      {
+       "k": "ask",
+       "q": "Waarvoor is Gods huis volgens Jezus bedoeld?",
+       "options": [
+        "Voor handel",
+        "Voor gebed",
+        "Voor rechtspraak"
+       ],
+       "answer": 1,
+       "reply": "Hij haalt de profeten aan. Daarna overnacht Hij in Bethanië."
+      }
+     ]
+    },
+    {
+     "title": "Alleen bladeren",
+     "ref": "Mattheüs 21:18-27",
+     "icon": "question",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "'s Morgens heeft Jezus honger. Een vijgenboom heeft wel bladeren, maar geen vruchten. Op zijn woord verdort hij. Jezus spreekt dan over geloof en gebed."
+      },
+      {
+       "k": "text",
+       "text": "In de tempel vragen de leiders wie Hem het recht geeft. Jezus vraagt terug: kwam de doop van Johannes van God of van mensen?"
+      },
+      {
+       "k": "text",
+       "text": "Ze durven niet te kiezen en zeggen dat ze het niet weten. Dan geeft Jezus hun ook geen antwoord."
+      }
+     ]
+    },
+    {
+     "title": "Twee zonen",
+     "ref": "Mattheüs 21:28-32",
+     "icon": "family",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een vader vraagt zijn zonen in de wijngaard te werken. De eerste weigert, maar krijgt spijt en gaat toch."
+      },
+      {
+       "k": "text",
+       "text": "De tweede zegt ja, maar gaat niet. Wie deed wat de vader wilde? De eerste, zeggen de leiders."
+      },
+      {
+       "k": "text",
+       "text": "Jezus zegt dat tollenaars en hoeren hun voorgaan in Gods koninkrijk. Zij geloofden Johannes wel."
+      }
+     ]
+    },
+    {
+     "title": "De pachters",
+     "ref": "Mattheüs 21:33-46",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een heer verhuurt zijn wijngaard. De pachters mishandelen en doden de knechten die de opbrengst komen halen. Ten slotte doden ze zelfs zijn zoon."
+      },
+      {
+       "k": "text",
+       "text": "Jezus spreekt over een afgekeurde steen die de belangrijkste hoeksteen wordt."
+      },
+      {
+       "k": "text",
+       "text": "De leiders begrijpen dat het over hen gaat. Ze willen Hem grijpen, maar zijn bang voor de menigte."
+      },
+      {
+       "k": "ask",
+       "q": "Wie voelen zich door dit verhaal aangesproken?",
+       "options": [
+        "De leerlingen",
+        "De priesters en farizeeën",
+        "De handelaars uit andere landen"
+       ],
+       "answer": 1,
+       "reply": "Zij hoorden dat Jezus hen bedoelde met de pachters die de vrucht niet afstaan."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "Rond de stad",
+   "focus": [
+    "Olijfberg",
+    "Jeruzalem",
+    "Bethanië"
+   ],
+   "notes": {
+    "Olijfberg": "Hier stuurt Jezus twee leerlingen om de ezelin te halen (21:1-2).",
+    "Jeruzalem": "De stad die in beroering raakt, met de tempel (21:10-12).",
+    "Bethanië": "Hier brengt Jezus de nacht door (21:17)."
+   },
+   "tasks": [
+    {
+     "q": "Waar overnacht Jezus na de dag in de tempel?",
+     "place": "Bethanië",
+     "exp": "Hij verlaat de stad en gaat naar Bethanië (21:17)."
+    },
+    {
+     "q": "Bij welke berg begint de intocht?",
+     "place": "Olijfberg",
+     "exp": "Jezus is bij Bethfage aan de Olijfberg (21:1)."
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op het woord vrucht: bij de vijgenboom en bij de wijngaard. Wat wordt er gezocht?",
+   "passages": [
+    {
+     "chapter": 21,
+     "from": 6,
+     "to": 13
+    },
+    {
+     "chapter": 21,
+     "from": 28,
+     "to": 32
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_21_zonen",
+   "kind": "Denkvraag",
+   "q": "Wat is de les van de twee zonen?",
+   "options": [
+    "Wat je doet, telt meer dan alleen mooi ja zeggen",
+    "Je moet nooit van mening veranderen",
+    "De jongste zoon heeft altijd gelijk"
+   ],
+   "answer": 0,
+   "exp": "De eerste zei nee, maar kwam terug op dat woord en deed het wel (21:29-31).",
+   "passage": {
+    "chapter": 21,
+    "from": 28,
+    "to": 31
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_21_wo",
+   "kind": "Waar of onwaar",
+   "q": "De kinderen in de tempel juichen en de leiders zijn daar blij mee.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "De overpriesters en schriftgeleerden nemen het juist kwalijk (21:15).",
+   "passage": {
+    "chapter": 21,
+    "from": 15,
+    "to": 15
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-mattheus_21_koppel",
+   "pairs": [
+    [
+     "Vijgenboom",
+     "wel blad, geen vrucht"
+    ],
+    [
+     "Pachters",
+     "doden de zoon van de heer"
+    ],
+    [
+     "Kinderen",
+     "juichen in de tempel"
+    ]
+   ],
+   "exp": "Vijgenboom (19), pachters (38-39) en kinderen (15).",
+   "passage": {
+    "chapter": 21,
+    "from": 15,
+    "to": 39
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_21_johannes",
+   "kind": "Meerkeuze",
+   "q": "Waarom zeggen de leiders dat ze niet weten waar de doop van Johannes vandaan kwam?",
+   "options": [
+    "Ze hadden nooit van Johannes gehoord",
+    "Elk eerlijk antwoord zou hun problemen geven",
+    "Ze mochten in de tempel niet spreken"
+   ],
+   "answer": 1,
+   "exp": "Zeggen ze van God, dan hadden ze moeten geloven. Zeggen ze van mensen, dan vrezen ze de menigte (21:25-26).",
+   "passage": {
+    "chapter": 21,
+    "from": 25,
+    "to": 27
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "De koning uit Zacharia",
+   "body": "De belofte over de koning op een ezel komt van de profeet Zacharia. De steen die de bouwers afkeurden komt uit Psalm 118. Jezus en Mattheüs passen beide toe op wat nu gebeurt.",
+   "passages": [
+    {
+     "book": "Zacharia",
+     "chapter": 9,
+     "from": 9,
+     "to": 9
+    },
+    {
+     "book": "Psalmen",
+     "chapter": 118,
+     "from": 22,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Herken je jezelf in een van de twee zonen? Leg uit waarom."
+  }
+ ]
+}

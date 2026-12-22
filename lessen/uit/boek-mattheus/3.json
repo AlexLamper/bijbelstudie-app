@@ -1,0 +1,38 @@
+{"title":"De stem in de woestijn","chapter":3,"book":"Mattheüs","steps":[
+ {"t":"info","stage":"Context","title":"Jaren later","body":"Hoofdstuk 2 eindigde met het gezin in Nazareth. Nu zijn we vele jaren verder. Johannes treedt op in de woestijn en bereidt de mensen voor.","facts":[
+  {"icon":"desert","label":"Woestijn","value":"Een droog en verlaten gebied, hier in Judea"},
+  {"icon":"heart","label":"Bekeren","value":"Omkeren: anders gaan denken en leven, terug naar God"},
+  {"icon":"people","label":"Groepen","value":"Farizeeën en sadduceeën, twee invloedrijke Joodse groepen"}]},
+ {"t":"mc","stage":"Context","id":"boek-mattheus_3_context","kind":"Meerkeuze","q":"Wat betekent bekeren?","options":["Verhuizen naar een andere stad","Omkeren en terugkeren naar God","Een offer brengen in de tempel"],"answer":1,"exp":"Het gaat om een verandering van richting, van binnen en in je daden.","passage":{"chapter":3,"from":2,"to":2}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Mattheüs 3","scenes":[
+  {"title":"Een vreemde prediker","ref":"Mattheüs 3:1-4","icon":"desert","place":"Judea","visual":"none","beats":[
+   {"k":"verse","passage":{"chapter":3,"from":1,"to":2}},
+   {"k":"text","text":"Mattheüs zegt dat de profeet Jesaja al over deze stem sprak: iemand die de weg voor de Heer klaarmaakt."},
+   {"k":"text","text":"Johannes draagt een kleed van kameelhaar met een leren riem. Hij eet sprinkhanen en wilde honing."}]},
+  {"title":"Gedoopt in de Jordaan","ref":"Mattheüs 3:5-6","icon":"water","place":"Jordaan","visual":"map","beats":[
+   {"k":"text","text":"Veel mensen uit Jeruzalem, Judea en de streek van de Jordaan komen naar hem toe."},
+   {"k":"text","text":"Ze belijden hun zonden, dat wil zeggen: ze erkennen eerlijk wat fout was. Johannes doopt hen in de rivier."},
+   {"k":"ask","q":"Wat doen de mensen die gedoopt worden?","options":["Ze erkennen hun zonden","Ze brengen geld mee","Ze leggen een examen af"],"answer":0,"reply":"De doop van Johannes hoort bij omkeren en eerlijk zijn over je fouten."}]},
+  {"title":"Scherpe woorden","ref":"Mattheüs 3:7-10","icon":"warning","place":"Jordaan","visual":"none","beats":[
+   {"k":"text","text":"Ook farizeeën en sadduceeën komen. Johannes spreekt hen streng toe."},
+   {"k":"text","text":"Zeggen dat Abraham je voorvader is, is niet genoeg. Aan je leven moet te zien zijn dat je omgekeerd bent."},
+   {"k":"verse","passage":{"chapter":3,"from":8,"to":9}},
+   {"k":"text","text":"Hij vergelijkt het met een boom: draagt die geen goede vrucht, dan wordt hij omgehakt."}]},
+  {"title":"Er komt Iemand","ref":"Mattheüs 3:11-12","icon":"grain","place":"Jordaan","visual":"none","beats":[
+   {"k":"text","text":"Johannes wijst van zichzelf af. Na hem komt Iemand die sterker is. Johannes vindt zich niet waard Hem de schoenen na te dragen."},
+   {"k":"verse","passage":{"chapter":3,"from":11,"to":11}},
+   {"k":"text","text":"Die Iemand zal ook oordelen, zoals een boer het koren scheidt van het kaf, de lege velletjes."}]},
+  {"title":"Jezus wordt gedoopt","ref":"Mattheüs 3:13-17","icon":"dove","place":"Jordaan","visual":"none","beats":[
+   {"k":"text","text":"Jezus komt van Galilea om door Johannes gedoopt te worden. Johannes wil eerst niet: eigenlijk zou hij door Jezus gedoopt moeten worden."},
+   {"k":"text","text":"Jezus zegt dat het zo goed is, om alles te doen wat God wil. Dan stemt Johannes toe."},
+   {"k":"ask","q":"Waarom weigert Johannes eerst?","options":["Jezus is te laat gekomen","Hij vindt dat hij juist zelf de doop van Jezus nodig heeft","De rivier is te diep"],"answer":1,"reply":"Johannes weet wie de meerdere is. Toch kiest Jezus ervoor naast de mensen te gaan staan."},
+   {"k":"text","text":"Als Jezus uit het water komt, gaat de hemel open. De Geest van God daalt op Hem neer als een duif, en er klinkt een stem."},
+   {"k":"verse","passage":{"chapter":3,"from":17,"to":17}}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-mattheus_3_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Johannes roept op tot bekering","Hij waarschuwt de farizeeën","Jezus laat zich dopen","Een stem klinkt uit de hemel"],"exp":"Eerst de oproep (2), dan de waarschuwing (7), de doop (13-16) en de stem (17).","passage":{"chapter":3,"from":1,"to":17}},
+ {"t":"read","stage":"Lezen","wise":"Lees over de doop van Jezus. Let op wat er allemaal gebeurt als Hij uit het water komt.","passages":[{"chapter":3,"from":13,"to":17}]},
+ {"t":"mc","stage":"Begrip","id":"boek-mattheus_3_vrucht","kind":"Denkvraag","q":"Wat bedoelt Johannes met goede vrucht?","options":["Een rijke oogst op het land","Een leven waaraan de omkeer te zien is","Een goede afkomst van Abraham"],"answer":1,"exp":"Woorden of afkomst zijn niet genoeg. Het leven zelf moet veranderen (3:8-10).","passage":{"chapter":3,"from":8,"to":10}},
+ {"t":"mc","stage":"Begrip","id":"boek-mattheus_3_stem","kind":"Meerkeuze","q":"Wat zegt de stem uit de hemel over Jezus?","options":["Dat Hij zijn geliefde Zoon is","Dat Hij een leerling van Johannes is","Dat Hij moet teruggaan naar Nazareth"],"answer":0,"exp":"De stem noemt Jezus zijn geliefde Zoon, in wie Hij vreugde vindt (3:17).","passage":{"chapter":3,"from":17,"to":17}},
+ {"t":"mc","stage":"Begrip","id":"boek-mattheus_3_waar","kind":"Waar of onwaar","q":"Johannes ziet zichzelf als belangrijker dan Degene die na hem komt.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij noemt de ander sterker en zichzelf te gering (3:11).","passage":{"chapter":3,"from":11,"to":11}},
+ {"t":"match","stage":"Begrip","id":"boek-mattheus_3_koppel","pairs":[["Johannes","doopt met water"],["De Geest","daalt neer als een duif"],["De stem","noemt Jezus zijn Zoon"]],"exp":"Zo zie je de drie bij de Jordaan (11, 16, 17).","passage":{"chapter":3,"from":11,"to":17}},
+ {"t":"info","stage":"Verdieping","title":"Vader, Zoon en Geest","body":"Bij de doop klinkt de stem van de Vader, staat de Zoon in de Jordaan en daalt de Geest neer. Veel christenen zien hier de drie-eenheid. Aan het eind van het boek komen de drie namen samen terug.","passages":[{"book":"Mattheüs","chapter":28,"from":19,"to":19}]},
+ {"t":"reflect","stage":"Verdieping","q":"Waaraan zou iemand kunnen zien dat een ander echt veranderd is?"}]}

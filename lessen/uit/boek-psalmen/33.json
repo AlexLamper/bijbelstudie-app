@@ -3,7 +3,7 @@
   {"icon":"people","label":"Wie zingen","value":"De rechtvaardigen, mensen die oprecht met God leven"},
   {"icon":"star","label":"Instrumenten","value":"Harp, luit en een instrument met tien snaren"},
   {"icon":"heart","label":"Soort lied","value":"Een lofpsalm"}]},
- {"t":"mc","stage":"Context","id":"boek-psalmen_33_context","kind":"Meerkeuze","q":"Waarmee begint deze psalm?","options":["Met een klacht over vijanden","Met een oproep om te zingen en te spelen","Met een verhaal over een koning"],"answer":1,"exp":"De eerste verzen vragen om lof met zang en muziek.","passage":{"chapter":33,"from":1,"to":3}},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_33_context","kind":"Meerkeuze","q":"Waarmee begint deze psalm?","options":["Met een oproep om te zingen en te spelen","Met een klacht over vijanden","Met een verhaal over een koning"],"answer":0,"exp":"De eerste verzen vragen om lof met zang en muziek.","passage":{"chapter":33,"from":1,"to":3}},
  {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 33","scenes":[
   {"title":"Speel en zing","ref":"Psalm 33:1-5","icon":"people","place":null,"visual":"none","beats":[
    {"k":"verse","passage":{"chapter":33,"from":1,"to":3}},
@@ -13,7 +13,7 @@
    {"k":"text","text":"Het lied gaat terug naar het begin. De hemel en alles wat daar is, zijn gemaakt door Gods woord."},
    {"k":"text","text":"Ook de zee luistert. God verzamelt het water alsof Hij het op voorraad legt."},
    {"k":"verse","passage":{"chapter":33,"from":9,"to":9}},
-   {"k":"ask","q":"Waardoor is volgens de psalm de hemel gemaakt?","options":["Door het woord van de HEER","Door een lange strijd","Door het werk van koningen"],"answer":0,"reply":"God hoeft alleen te spreken. Daarom past ontzag voor Hem."}]},
+   {"k":"ask","q":"Waardoor is volgens de psalm de hemel gemaakt?","options":["Door een lange strijd","Door het werk van koningen","Door het woord van de HEER"],"answer":2,"reply":"God hoeft alleen te spreken. Daarom past ontzag voor Hem."}]},
   {"title":"Plannen die blijven","ref":"Psalm 33:10-12","icon":"scroll","place":null,"visual":"none","beats":[
    {"k":"text","text":"Volken maken plannen. God kan die doorbreken."},
    {"k":"verse","passage":{"chapter":33,"from":10,"to":11}},
@@ -28,9 +28,9 @@
    {"k":"text","text":"Hij is hun hulp en schild. Daarom is hun hart blij."},
    {"k":"verse","passage":{"chapter":33,"from":22,"to":22}}]}]},
  {"t":"read","stage":"Lezen","wise":"Let op hoe vaak Gods woorden, werken en ogen genoemd worden.","passages":[{"chapter":33,"from":1,"to":22}]},
- {"t":"mc","stage":"Begrip","id":"boek-psalmen_33_leger","kind":"Denkvraag","q":"Waarom noemt de dichter legers en paarden?","options":["Om de koning te vragen er meer te kopen","Om te zeggen dat echte redding daar niet in ligt","Om te laten zien hoe mooi paarden zijn"],"answer":1,"exp":"Macht en kracht redden niet. Gods oog is op wie op Hem hoopt (33:16-18).","passage":{"chapter":33,"from":16,"to":18}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_33_leger","kind":"Denkvraag","q":"Waarom noemt de dichter legers en paarden?","options":["Om te zeggen dat echte redding daar niet in ligt","Om de koning te vragen er meer te kopen","Om te laten zien hoe mooi paarden zijn"],"answer":0,"exp":"Macht en kracht redden niet. Gods oog is op wie op Hem hoopt (33:16-18).","passage":{"chapter":33,"from":16,"to":18}},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_33_waar","kind":"Waar of onwaar","q":"Volgens de psalm kijkt God alleen naar Zijn eigen volk.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij ziet alle inwoners van de aarde (33:13-14).","passage":{"chapter":33,"from":13,"to":14}},
- {"t":"mc","stage":"Begrip","id":"boek-psalmen_33_slot","kind":"Meerkeuze","q":"Waar vragen de zangers aan het slot om?","options":["Om Gods trouwe liefde over hen","Om een groter leger","Om een nieuwe harp"],"answer":0,"exp":"Hun hoop en Gods goedheid horen bij elkaar (33:22).","passage":{"chapter":33,"from":22,"to":22}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_33_slot","kind":"Meerkeuze","q":"Waar vragen de zangers aan het slot om?","options":["Om een groter leger","Om een nieuwe harp","Om Gods trouwe liefde over hen"],"answer":2,"exp":"Hun hoop en Gods goedheid horen bij elkaar (33:22).","passage":{"chapter":33,"from":22,"to":22}},
  {"t":"match","stage":"Begrip","id":"boek-psalmen_33_koppel","pairs":[["Gods woord","maakte de hemel"],["Gods oog","rust op wie Hem vrezen"],["Gods raad","blijft voor altijd"]],"exp":"Drie dingen die het lied over God zingt (33:6, 11, 18).","passage":{"chapter":33,"from":6,"to":18}},
  {"t":"info","stage":"Verdieping","title":"Zingen na Psalm 32","body":"Psalm 32 eindigt met de oproep aan rechtvaardigen om vrolijk te zingen. Psalm 33 begint bijna hetzelfde. Zo lijkt dit lied het antwoord op die oproep.","passages":[{"book":"Psalmen","chapter":32,"from":11,"to":11}]},
  {"t":"reflect","stage":"Verdieping","q":"Waar vertrouwen mensen nu op, zoals toen op legers en paarden?"}]}

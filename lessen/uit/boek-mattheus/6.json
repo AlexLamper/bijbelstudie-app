@@ -1,0 +1,37 @@
+{"title":"Bidden en niet bezorgd zijn","chapter":6,"book":"Mattheüs","steps":[
+ {"t":"info","stage":"Context","title":"Het midden van de Bergrede","body":"In hoofdstuk 5 ging het om het hart tegenover andere mensen. Nu gaat het om het hart tegenover God: geven, bidden, vasten en vertrouwen.","facts":[
+  {"icon":"hand","label":"Aalmoes","value":"Een gave aan mensen die arm zijn"},
+  {"icon":"warning","label":"Huichelaar","value":"Iemand die vroom doet om gezien te worden"},
+  {"icon":"question","label":"Mammon","value":"Een woord voor geld en bezit dat de baas wordt"}]},
+ {"t":"mc","stage":"Context","id":"boek-mattheus_6_context","kind":"Meerkeuze","q":"Wat is een aalmoes?","options":["Een gebed voor de nacht","Een gave aan arme mensen","Een maaltijd na het vasten"],"answer":1,"exp":"Het is hulp aan wie weinig heeft.","passage":{"chapter":6,"from":2,"to":2}},
+ {"t":"journey","stage":"Verhaallijn","title":"Luister mee op de berg","scenes":[
+  {"title":"Geven zonder publiek","ref":"Mattheüs 6:1-4","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Doe het goede niet om gezien te worden. Wie bij het geven aandacht trekt, heeft zijn beloning al gehad."},
+   {"k":"verse","passage":{"chapter":6,"from":3,"to":3}},
+   {"k":"text","text":"Geef in stilte. De Vader ziet ook wat niemand anders ziet."}]},
+  {"title":"Het Onze Vader","ref":"Mattheüs 6:5-15","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Ook bidden is geen voorstelling. Ga naar je kamer. Veel woorden zijn niet nodig, want de Vader weet al wat je nodig hebt."},
+   {"k":"verse","passage":{"chapter":6,"from":9,"to":10}},
+   {"k":"text","text":"Eerst gaat het om Gods naam, Koninkrijk en wil. Daarna om brood, vergeving en bewaring voor het kwade."},
+   {"k":"text","text":"Jezus benadrukt het vergeven: wie vergeving vraagt, hoort ook anderen te vergeven."},
+   {"k":"ask","q":"Waar begint het gebed dat Jezus leert?","options":["Bij eigen wensen","Bij de vijanden","Bij God: zijn naam, Koninkrijk en wil"],"answer":2,"reply":"Pas daarna komen de eigen noden. God staat voorop."}]},
+  {"title":"Vasten met een gewoon gezicht","ref":"Mattheüs 6:16-18","icon":"bed","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Vast je, kijk dan niet somber om medelijden of bewondering te krijgen."},
+   {"k":"text","text":"Was je gezicht en verzorg je haar. Het is iets tussen jou en God."}]},
+  {"title":"Waar is je schat","ref":"Mattheüs 6:19-24","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Bezit op aarde kan vergaan door motten, roest en dieven. Verzamel liever schatten in de hemel."},
+   {"k":"verse","passage":{"chapter":6,"from":21,"to":21}},
+   {"k":"text","text":"Niemand kan twee heren dienen. God en het geld kunnen niet allebei de baas zijn."},
+   {"k":"ask","q":"Wat zegt Jezus over God en geld?","options":["Je kunt ze niet allebei als heer dienen","Geld is belangrijker voor het dagelijks leven","Wie God dient, mag niets bezitten"],"answer":0,"reply":"Het gaat erom wie de baas is over je hart."}]},
+  {"title":"Vogels en lelies","ref":"Mattheüs 6:25-34","icon":"dove","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Maak je geen zorgen over eten, drinken en kleding. Kijk naar de vogels: ze zaaien niet, en toch voedt de Vader ze."},
+   {"k":"text","text":"Kijk naar de bloemen in het veld. Zelfs koning Salomo was niet mooier gekleed."},
+   {"k":"verse","passage":{"chapter":6,"from":33,"to":33}},
+   {"k":"text","text":"Elke dag heeft genoeg aan zijn eigen moeite."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-mattheus_6_volgorde","q":"Zet de onderwerpen in de goede volgorde","items":["Geven aan de armen","Bidden","Schatten verzamelen","Niet bezorgd zijn"],"exp":"Geven (1-4), bidden (5-15), schatten (19-24) en zorgen (25-34).","passage":{"chapter":6,"from":1,"to":34}},
+ {"t":"read","stage":"Lezen","wise":"Lees het Onze Vader rustig, regel voor regel. Welke regel valt je het meest op?","passages":[{"chapter":6,"from":5,"to":15}]},
+ {"t":"mc","stage":"Begrip","id":"boek-mattheus_6_zien","kind":"Denkvraag","q":"Wat is de rode draad bij geven, bidden en vasten?","options":["Doe het voor God en niet om op te vallen","Doe het zo vaak mogelijk op straat","Doe het alleen als anderen meedoen"],"answer":0,"exp":"Drie keer wijst Jezus op de Vader die in het verborgen ziet (6:4, 6, 18).","passage":{"chapter":6,"from":1,"to":6}},
+ {"t":"mc","stage":"Begrip","id":"boek-mattheus_6_vogels","kind":"Meerkeuze","q":"Waarom wijst Jezus op de vogels?","options":["Om te zeggen dat werken niet hoeft","Om te laten zien dat de Vader voor zijn schepselen zorgt","Om te waarschuwen voor roofvogels"],"answer":1,"exp":"Als God vogels voedt, mag je ook op zijn zorg vertrouwen (6:26).","passage":{"chapter":6,"from":26,"to":26}},
+ {"t":"match","stage":"Begrip","id":"boek-mattheus_6_koppel","pairs":[["Geven","zonder ophef"],["Bidden","in je kamer"],["Vasten","met een verzorgd gezicht"]],"exp":"Telkens kiest Jezus voor het verborgene (3, 6, 17).","passage":{"chapter":6,"from":3,"to":18}},
+ {"t":"info","stage":"Verdieping","title":"Vader zeggen","body":"Jezus leert zijn leerlingen God aan te spreken als Vader. Het woordje onze laat zien dat je niet alleen bidt. Paulus schrijft later dat de Geest mensen zo leert roepen tot God.","passages":[{"book":"Romeinen","chapter":8,"from":15,"to":15}]},
+ {"t":"reflect","stage":"Verdieping","q":"Waar maak jij je het vaakst zorgen over, en wat zou vertrouwen daarin betekenen?"}]}

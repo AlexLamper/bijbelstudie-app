@@ -1,0 +1,34 @@
+{"title":"Zijn trouw duurt eeuwig","chapter":136,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een lied met een refrein","body":"Elk vers van deze psalm eindigt met dezelfde zin over Gods trouwe liefde. Waarschijnlijk zong een voorzanger de eerste helft en antwoordde het volk met het refrein.","facts":[
+  {"icon":"people","label":"Vorm","value":"Een beurtzang: om de beurt zingen"},
+  {"icon":"heart","label":"Goedertierenheid","value":"Gods trouwe, goede liefde die niet loslaat"},
+  {"icon":"star","label":"Soort lied","value":"Een loflied en danklied"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_136_context","kind":"Meerkeuze","q":"Wat is een refrein?","options":["Een zin die steeds terugkomt","Een vraag aan het eind van een lied","Een naam voor de dichter"],"answer":0,"exp":"In deze psalm komt de zin over Gods liefde in elk vers terug.","passage":{"chapter":136,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 136","scenes":[
+  {"title":"Dank de HEER","ref":"Psalm 136:1-4","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het lied opent met de oproep om de HEER te danken, want Hij is goed."},
+   {"k":"text","text":"Hij is de God boven alle goden en de Heer boven alle heren. Alleen Hij doet grote wonderen."},
+   {"k":"verse","passage":{"chapter":136,"from":1,"to":1}}]},
+  {"title":"De schepping","ref":"Psalm 136:5-9","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De eerste daden: God maakte met wijsheid de hemel en spreidde de aarde uit over het water."},
+   {"k":"text","text":"Hij maakte de grote lichten: de zon voor de dag, maan en sterren voor de nacht. Ook dat is een teken van zijn liefde."},
+   {"k":"ask","q":"Hoe kijkt deze psalm naar de schepping?","options":["Als iets dat uit zichzelf is ontstaan","Als een daad van Gods trouwe liefde","Als een gevaar voor de mensen"],"answer":1,"reply":"Ook bij zon en sterren zingt het volk het refrein over Gods liefde."}]},
+  {"title":"Uittocht en woestijn","ref":"Psalm 136:10-16","icon":"water","place":"Rode Zee","visual":"none","beats":[
+   {"k":"text","text":"God bevrijdde Israël uit Egypte met een sterke hand. Hij deelde de Schelfzee en liet zijn volk erdoorheen gaan."},
+   {"k":"text","text":"De farao en zijn leger kwamen in de zee om. Daarna leidde God het volk door de woestijn."},
+   {"k":"verse","passage":{"chapter":136,"from":13,"to":14}}]},
+  {"title":"Land als erfdeel","ref":"Psalm 136:17-22","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Koningen die Israël tegenhielden, zoals Sihon en Og, werden verslagen."},
+   {"k":"text","text":"Hun land gaf God als erfdeel aan Israël. Een erfdeel is iets wat je ontvangt en doorgeeft."},
+   {"k":"verse","passage":{"chapter":136,"from":21,"to":22}}]},
+  {"title":"Ook nu, en voor alles","ref":"Psalm 136:23-26","icon":"grain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het lied komt dichtbij: God dacht aan ons toen wij klein en zwak waren, en redde ons van tegenstanders."},
+   {"k":"text","text":"Hij geeft ook eten aan alles wat leeft. Daarom: dank de God van de hemel."},
+   {"k":"ask","q":"Wat doet God volgens het slot voor alles wat leeft?","options":["Hij geeft het een eigen land","Hij houdt het ver van zich vandaan","Hij geeft het voedsel"],"answer":2,"reply":"Gods zorg reikt verder dan Israël: elk schepsel krijgt eten van Hem."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_136_volgorde","q":"Zet de daden van God in de volgorde van de psalm","items":["De hemel en de lichten maken","Israël door de zee leiden","Een land geven","Aan zijn zwakke volk denken"],"exp":"Schepping (5-9), uittocht (10-16), land (17-22) en redding in nood (23-24).","passage":{"chapter":136,"from":1,"to":26}},
+ {"t":"read","stage":"Lezen","wise":"Lees het refrein hardop mee, alsof jij het volk bent dat antwoordt.","passages":[{"chapter":136,"from":1,"to":9},{"chapter":136,"from":23,"to":26}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_136_refrein","kind":"Denkvraag","q":"Waarom zou elk vers met dezelfde zin eindigen?","options":["Zo wordt alles wat God doet met zijn trouwe liefde verbonden","Omdat de dichter geen andere woorden kende","Om de zangers wakker te houden bij het werk"],"answer":0,"exp":"Van sterren tot brood: overal klinkt dezelfde reden voor dank.","passage":{"chapter":136,"from":1,"to":9}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_136_waar","kind":"Waar of onwaar","q":"De psalm spreekt alleen over lang geleden en niet over de zangers zelf.","options":["Waar","Onwaar"],"answer":1,"exp":"In vers 23 en 24 zingt het volk over 'ons'.","passage":{"chapter":136,"from":23,"to":24}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_136_koppel","pairs":[["Zon en maan","schepping"],["Schelfzee","uittocht"],["Voedsel","zorg voor al wat leeft"]],"exp":"Zo loopt het lied van begin tot slot.","passage":{"chapter":136,"from":7,"to":25}},
+ {"t":"info","stage":"Verdieping","title":"Een refrein dat Israël kende","body":"Als de tempel van Salomo wordt ingewijd en het volk Gods heerlijkheid ziet, buigt het neer en looft Hem met bijna dezelfde woorden: Hij is goed, zijn trouwe liefde blijft.","passages":[{"book":"2 Kronieken","chapter":7,"from":3,"to":3}]},
+ {"t":"reflect","stage":"Verdieping","q":"Welke regels zou jij aan dit lied toevoegen over je eigen leven?"}]}

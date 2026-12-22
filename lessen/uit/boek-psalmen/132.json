@@ -1,0 +1,32 @@
+{"title":"Een woning voor God","chapter":132,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"David en de ark","body":"De ark is de kist die hoort bij Gods verbond met Israël. Zij staat voor Gods aanwezigheid. David wilde er een vaste plek voor.","facts":[
+  {"icon":"crown","label":"Onderwerp","value":"Davids belofte aan God en Gods belofte aan David"},
+  {"icon":"house","label":"Gezalfde","value":"De koning, met olie aangewezen voor zijn taak"},
+  {"icon":"scroll","label":"Verbond","value":"Een plechtige afspraak tussen God en mensen"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_132_context","kind":"Meerkeuze","q":"Waar staat de ark voor?","options":["Voor de rijkdom van de koning","Voor Gods aanwezigheid bij zijn volk","Voor de grens van het land"],"answer":1,"exp":"Daarom is het zo belangrijk waar de ark een plaats krijgt.","passage":{"chapter":132,"from":8,"to":8}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 132","scenes":[
+  {"title":"Davids belofte","ref":"Psalm 132:1-5","icon":"bed","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het volk vraagt God om aan David te denken en aan alle moeite die hij deed."},
+   {"k":"text","text":"David had gezworen niet te rusten voor hij een woonplaats voor de HEER had gevonden."},
+   {"k":"verse","passage":{"chapter":132,"from":4,"to":5}}]},
+  {"title":"Op zoek naar de ark","ref":"Psalm 132:6-10","icon":"search","place":"Jaar","visual":"map","mapPlaces":["Ephrathah","Jeruzalem"],"beats":[
+   {"k":"text","text":"De zangers vertellen: we hoorden ervan in Efrata en vonden de ark in de velden van Jaär."},
+   {"k":"text","text":"Dan gaan ze op weg om te buigen bij Gods woning. Ze roepen: sta op, HEER, en kom naar uw rustplaats."},
+   {"k":"verse","passage":{"chapter":132,"from":8,"to":9}},
+   {"k":"ask","q":"Wat vraagt het volk voor de priesters?","options":["Dat zij met gerechtigheid bekleed zijn","Dat zij de meeste grond krijgen","Dat zij over het leger mogen gaan"],"answer":0,"reply":"Wie dicht bij God dient, moet leven zoals het past. Gerechtigheid is als hun kleding."}]},
+  {"title":"Gods eed aan David","ref":"Psalm 132:11-12","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu is God aan het woord. Ook Hij heeft gezworen: een nakomeling van David zal op zijn troon zitten."},
+   {"k":"text","text":"Voor de latere zonen klinkt er een voorwaarde: als zij zich houden aan Gods verbond, blijven ook hun zonen regeren."},
+   {"k":"verse","passage":{"chapter":132,"from":11,"to":12}}]},
+  {"title":"Gods keuze voor Sion","ref":"Psalm 132:13-18","icon":"mountain","place":"Zion","visual":"none","beats":[
+   {"k":"text","text":"David zocht een plek voor God. Maar de psalm zegt: de HEER zelf heeft Sion gekozen om er te wonen."},
+   {"k":"text","text":"Hij belooft voedsel voor de armen, heil voor de priesters en een lamp voor zijn gezalfde. De lamp betekent: Davids huis dooft niet uit."},
+   {"k":"ask","q":"Wie kiest volgens het slot Sion als woonplaats?","options":["De priesters","De vijanden van David","De HEER zelf"],"answer":2,"reply":"David doet moeite, maar de beslissende keuze is die van God."}]}]},
+ {"t":"map","stage":"Gedachtegang","title":"Waar de ark vandaan komt","focus":["Jaar","Ephrathah","Zion"],"notes":{"Jaar":"Hier vindt men de ark","Ephrathah":"De streek van David","Zion":"De woonplaats die God kiest"},"tasks":[{"q":"Tik de plaats aan die God als woning kiest","place":"Zion","exp":"God zegt dat Hij in Sion wil wonen."}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_132_volgorde","q":"Zet de gedachten van de psalm in de goede volgorde","items":["David belooft een plek te zoeken","De ark wordt gevonden","God zweert David een troon","God kiest Sion"],"exp":"Eerst Davids moeite (1-5), dan de ark (6-10), dan Gods beloften (11-18).","passage":{"chapter":132,"from":1,"to":18}},
+ {"t":"read","stage":"Lezen","wise":"Vergelijk wat David zweert met wat God zweert.","passages":[{"chapter":132,"from":1,"to":18}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_132_antwoord","kind":"Denkvraag","q":"Hoe verhouden Davids belofte en Gods belofte zich?","options":["David wil iets voor God doen, en God belooft nog veel meer","God wijst alles af wat David wilde","David krijgt precies evenveel terug als hij gaf"],"answer":0,"exp":"God antwoordt met een troon, een woonplaats en zegen.","passage":{"chapter":132,"from":11,"to":18}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_132_arm","kind":"Meerkeuze","q":"Wat belooft God voor de armen in Sion?","options":["Een eigen paleis","Genoeg brood","Een plaats in het leger"],"answer":1,"exp":"Waar God woont, komen ook de armen niets tekort.","passage":{"chapter":132,"from":15,"to":15}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_132_koppel","pairs":[["Ark","Gods aanwezigheid"],["Lamp","een blijvend koningshuis"],["Sion","Gods woonplaats"]],"exp":"Zo hangen ark, koning en stad samen.","passage":{"chapter":132,"from":8,"to":17}},
+ {"t":"info","stage":"Verdieping","title":"Zoon van David","body":"Koning Salomo gebruikt woorden uit deze psalm bij de tempel. Later zegt Petrus dat David wist van Gods eed over zijn nakomeling, en hij verbindt die met de opstanding van Christus.","passages":[{"book":"2 Kronieken","chapter":6,"from":41,"to":42},{"book":"Handelingen","chapter":2,"from":30,"to":31}]},
+ {"t":"reflect","stage":"Verdieping","q":"Waar zou jij tijd en moeite voor over hebben omdat het bij God hoort?"}]}

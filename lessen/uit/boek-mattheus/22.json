@@ -1,0 +1,328 @@
+{
+ "title": "Strikvragen en het grote gebod",
+ "chapter": 22,
+ "book": "Mattheüs",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Debatten in de tempel",
+   "body": "Jezus is nog in de tempel. Na een verhaal over een bruiloft proberen verschillende groepen Hem om de beurt vast te zetten.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Herodianen",
+     "value": "Aanhangers van het huis van Herodes"
+    },
+    {
+     "icon": "book",
+     "label": "Sadduceeën",
+     "value": "Een groep die niet geloofde in een opstanding van de doden"
+    },
+    {
+     "icon": "scroll",
+     "label": "Keizer",
+     "value": "De heerser van Rome, aan wie belasting betaald moest worden"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-mattheus_22_context",
+   "kind": "Meerkeuze",
+   "q": "Waarin geloofden de sadduceeën niet?",
+   "options": [
+    "In de opstanding van de doden",
+    "In de wet van Mozes",
+    "In het bestaan van de tempel"
+   ],
+   "answer": 0,
+   "exp": "Mattheüs vertelt erbij dat zij zeggen dat er geen opstanding is (22:23).",
+   "passage": {
+    "chapter": 22,
+    "from": 23,
+    "to": 23
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Mattheüs 22",
+   "scenes": [
+    {
+     "title": "Het bruiloftsfeest",
+     "ref": "Mattheüs 22:1-14",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een koning geeft een feest voor de bruiloft van zijn zoon. De genodigden willen niet komen. Sommigen gaan gewoon aan het werk, anderen doden de boodschappers."
+      },
+      {
+       "k": "text",
+       "text": "De koning straft hen. Dan laat hij iedereen van de wegen uitnodigen, slechte en goede mensen. De zaal raakt vol."
+      },
+      {
+       "k": "text",
+       "text": "Een gast draagt geen bruiloftskleed en heeft niets te zeggen. Hij wordt weggestuurd. Velen worden geroepen, maar weinigen uitgekozen."
+      },
+      {
+       "k": "ask",
+       "q": "Wie komen er uiteindelijk op het feest?",
+       "options": [
+        "Alleen de eerste genodigden",
+        "Mensen die van de wegen zijn geroepen",
+        "Alleen familie van de koning"
+       ],
+       "answer": 1,
+       "reply": "De uitnodiging gaat heel wijd. Toch laat het slot zien dat ze niet vrijblijvend is."
+      }
+     ]
+    },
+    {
+     "title": "Belasting voor de keizer",
+     "ref": "Mattheüs 22:15-22",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Leerlingen van de farizeeën en herodianen vleien Jezus en vragen of je de keizer belasting mag betalen."
+      },
+      {
+       "k": "text",
+       "text": "Jezus doorziet hen en vraagt om een munt. Van wie zijn de afbeelding en het opschrift? Van de keizer."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 22,
+        "from": 21,
+        "to": 22
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waarom is dit een strikvraag?",
+       "options": [
+        "Ze willen Jezus op zijn woorden vangen",
+        "Ze willen weten hoeveel zij moeten betalen",
+        "Ze hebben zelf nooit een munt gezien"
+       ],
+       "answer": 0,
+       "reply": "Bij ja kon Hij mensen tegen zich krijgen, bij nee de Romeinen. Jezus ontwijkt de val."
+      }
+     ]
+    },
+    {
+     "title": "Leven na de dood",
+     "ref": "Mattheüs 22:23-33",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Sadduceeën vertellen over een vrouw die na elkaar met zeven broers trouwde. Van wie is zij in de opstanding?"
+      },
+      {
+       "k": "text",
+       "text": "Jezus zegt dat zij de Schriften en Gods kracht niet kennen. In de opstanding wordt niet getrouwd."
+      },
+      {
+       "k": "text",
+       "text": "God noemt zich de God van Abraham, Izak en Jakob. Hij is geen God van doden, maar van levenden."
+      }
+     ]
+    },
+    {
+     "title": "Het grote gebod",
+     "ref": "Mattheüs 22:34-40",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een kenner van de wet vraagt wat het grootste gebod is. Jezus noemt liefde tot God met heel je hart, ziel en verstand."
+      },
+      {
+       "k": "text",
+       "text": "Het tweede is daaraan gelijk: heb je naaste lief als jezelf."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 22,
+        "from": 40,
+        "to": 40
+       }
+      }
+     ]
+    },
+    {
+     "title": "Jezus vraagt terug",
+     "ref": "Mattheüs 22:41-46",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu stelt Jezus een vraag: wiens zoon is de Christus? De farizeeën zeggen: van David."
+      },
+      {
+       "k": "text",
+       "text": "Maar in een psalm noemt David hem zijn Heer. Hoe kan hij dan alleen zijn zoon zijn? Niemand kan antwoorden en niemand durft nog iets te vragen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-mattheus_22_volgorde",
+   "q": "Zet het hoofdstuk in de goede volgorde",
+   "items": [
+    "Het verhaal over de bruiloft",
+    "De vraag over belasting",
+    "De vraag over de opstanding",
+    "De vraag over het grootste gebod"
+   ],
+   "exp": "Bruiloft (1-14), belasting (15-22), opstanding (23-33) en het gebod (34-40).",
+   "passage": {
+    "chapter": 22,
+    "from": 1,
+    "to": 40
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let bij elke vraag op de bedoeling van de vraagsteller en op hoe Jezus verder kijkt dan de vraag.",
+   "passages": [
+    {
+     "chapter": 22,
+     "from": 15,
+     "to": 22
+    },
+    {
+     "chapter": 22,
+     "from": 34,
+     "to": 40
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_22_gebod",
+   "kind": "Meerkeuze",
+   "q": "Welke twee dingen vat Jezus samen als de kern van de wet?",
+   "options": [
+    "Offeren en vasten",
+    "Liefde tot God en tot je naaste",
+    "Belasting betalen en de sabbat houden"
+   ],
+   "answer": 1,
+   "exp": "Aan deze twee geboden hangt alles wat de wet en de profeten vragen (22:40).",
+   "passage": {
+    "chapter": 22,
+    "from": 37,
+    "to": 40
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_22_wo",
+   "kind": "Waar of onwaar",
+   "q": "Jezus zegt dat je de keizer niets mag betalen, omdat alles van God is.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "De keizer krijgt wat van de keizer is, en God wat van God is (22:21).",
+   "passage": {
+    "chapter": 22,
+    "from": 21,
+    "to": 21
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_22_levenden",
+   "kind": "Denkvraag",
+   "q": "Waarom noemt Jezus Abraham, Izak en Jakob?",
+   "options": [
+    "Om te laten zien dat God een God van levenden is",
+    "Om te zeggen dat zij zeven broers hadden",
+    "Om te bewijzen dat zij belasting betaalden"
+   ],
+   "answer": 0,
+   "exp": "God noemt zich hun God, en Hij is geen God van doden (22:32).",
+   "passage": {
+    "chapter": 22,
+    "from": 31,
+    "to": 32
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-mattheus_22_koppel",
+   "pairs": [
+    [
+     "De koning",
+     "nodigt uit voor een bruiloft"
+    ],
+    [
+     "De sadduceeën",
+     "vragen over zeven broers"
+    ],
+    [
+     "David",
+     "noemt de Christus zijn Heer"
+    ]
+   ],
+   "exp": "Bruiloft (2), zeven broers (25) en David (43-45).",
+   "passage": {
+    "chapter": 22,
+    "from": 2,
+    "to": 45
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Twee oude geboden",
+   "body": "Jezus haalt beide geboden uit de wet van Mozes. Het eerste staat in Deuteronomium, het tweede in Leviticus. Hij zet ze naast elkaar.",
+   "passages": [
+    {
+     "book": "Deuteronomium",
+     "chapter": 6,
+     "from": 5,
+     "to": 5
+    },
+    {
+     "book": "Leviticus",
+     "chapter": 19,
+     "from": 18,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Liefde tot God en tot de naaste: hoe zou je dat deze week in iets gewoons kunnen zien?"
+  }
+ ]
+}

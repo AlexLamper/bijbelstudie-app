@@ -1,0 +1,33 @@
+{"title":"Een nieuw lied voor heel de aarde","chapter":96,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Zending in een lied","body":"Israël zingt hier niet alleen voor zichzelf. Alle volken worden uitgenodigd, en zelfs de natuur doet mee, omdat God komt om recht te brengen.","facts":[
+  {"icon":"people","label":"Wie zingt","value":"De hele aarde wordt geroepen"},
+  {"icon":"crown","label":"Kern","value":"De HEER regeert"},
+  {"icon":"dove","label":"Natuur","value":"Hemel, zee, veld en bomen juichen mee"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_96_context","kind":"Meerkeuze","q":"Wie worden in deze psalm uitgenodigd om voor God te zingen?","options":["Alleen de priesters","De hele aarde","Alleen de familie van de koning"],"answer":1,"exp":"Het lied richt zich tot de hele aarde (96:1).","passage":{"chapter":96,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 96","scenes":[
+  {"title":"Zing en vertel","ref":"Psalm 96:1-3","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Drie keer klinkt de oproep om te zingen, en het moet een nieuw lied zijn."},
+   {"k":"text","text":"Zingen gaat samen met vertellen: dag na dag doorgeven dat God redt, ook aan andere volken."},
+   {"k":"verse","passage":{"chapter":96,"from":2,"to":3}},
+   {"k":"ask","q":"Wat moet er aan de andere volken verteld worden?","options":["Gods eer en zijn wonderen","De namen van alle steden","De prijzen op de markt"],"answer":0,"reply":"Wat God doet, is te goed om voor jezelf te houden."}]},
+  {"title":"Groter dan alle goden","ref":"Psalm 96:4-6","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Waarom deze lof? De HEER is groot."},
+   {"k":"text","text":"De goden van de volken noemt de dichter afgoden, goden van niets. De HEER heeft de hemel gemaakt."},
+   {"k":"verse","passage":{"chapter":96,"from":5,"to":6}}]},
+  {"title":"Geef Hem de eer","ref":"Psalm 96:7-10","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu worden de families van de volken zelf aangesproken. Zij mogen offers brengen en op Gods voorpleinen komen."},
+   {"k":"text","text":"En zij mogen rondvertellen dat de HEER Koning is en de volken eerlijk oordeelt."},
+   {"k":"verse","passage":{"chapter":96,"from":10,"to":10}}]},
+  {"title":"Juichende natuur","ref":"Psalm 96:11-13","icon":"grain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Aan het slot doet alles mee: de hemel is blij, de zee bruist, het veld springt op en de bomen juichen."},
+   {"k":"text","text":"De reden klinkt twee keer: Hij komt. Hij komt om recht te doen op aarde, in waarheid."},
+   {"k":"verse","passage":{"chapter":96,"from":13,"to":13}},
+   {"k":"ask","q":"Waarom is Gods komst als rechter reden tot blijdschap?","options":["Omdat Hij alle mensen gelijk rijk maakt","Omdat daarna niemand meer hoeft te werken","Omdat Hij eerlijk recht brengt"],"answer":2,"reply":"Een goede rechter maakt recht wat krom is. Daar zit de vreugde."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_96_volgorde","q":"Zet de stukken van de psalm in de goede volgorde","items":["Zingen en doorvertellen","De HEER is groter dan de afgoden","De volken brengen Hem eer","De natuur juicht omdat Hij komt"],"exp":"Het lied wordt steeds wijder, tot alles meedoet.","passage":{"chapter":96,"from":1,"to":13}},
+ {"t":"read","stage":"Lezen","wise":"Let op hoe vaak de woorden aarde en volken terugkomen.","passages":[{"chapter":96,"from":1,"to":13}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_96_goden","kind":"Meerkeuze","q":"Wat is volgens de psalm het verschil tussen de HEER en de goden van de volken?","options":["De HEER heeft de hemel gemaakt, zij zijn afgoden","De goden van de volken zijn ouder","De HEER woont alleen in de zee"],"answer":0,"exp":"Alleen de HEER is Schepper (96:5).","passage":{"chapter":96,"from":5,"to":5}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_96_waar","kind":"Waar of onwaar","q":"Volgens dit lied mogen andere volken niet in Gods voorpleinen komen.","options":["Waar","Onwaar"],"answer":1,"exp":"Zij worden juist uitgenodigd om te komen (96:7-8).","passage":{"chapter":96,"from":7,"to":8}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_96_natuur","kind":"Denkvraag","q":"Waarom laat de dichter bomen en zee meejuichen?","options":["Omdat de natuur volgens hem zelf een god is","Zo laat hij zien hoe groot en breed de vreugde is","Omdat er te weinig zangers zijn"],"answer":1,"exp":"Het is beeldtaal: de hele schepping heeft belang bij Gods recht.","passage":{"chapter":96,"from":11,"to":12}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_96_koppel","pairs":[["Nieuw lied","frisse lof voor God"],["Voorpleinen","plek om God te eren"],["Hij komt","God brengt recht"]],"exp":"Lied, eredienst en verwachting.","passage":{"chapter":96,"from":1,"to":13}},
+ {"t":"info","stage":"Verdieping","title":"Gezongen bij de ark","body":"Een lied dat bijna gelijk is aan deze psalm staat in 1 Kronieken. Het klinkt als David de ark, de heilige kist van het verbond, naar Jeruzalem heeft gebracht.","passages":[{"book":"1 Kronieken","chapter":16,"from":23,"to":24}]},
+ {"t":"reflect","stage":"Verdieping","q":"Is er iets goeds dat jij dit jaar in een nieuw lied zou willen zetten?"}]}

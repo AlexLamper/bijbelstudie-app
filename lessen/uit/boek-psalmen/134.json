@@ -1,0 +1,29 @@
+{"title":"Lof en zegen in de nacht","chapter":134,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Het slot van de reeks","body":"Dit is het laatste lied van de opgang. Het speelt bij de tempel, in de nacht. Er zijn mensen die daar dienst doen terwijl anderen slapen.","facts":[
+  {"icon":"house","label":"Heiligdom","value":"De heilige plaats van God: de tempel"},
+  {"icon":"people","label":"Knechten","value":"Zij die in het huis van de HEER dienen"},
+  {"icon":"hand","label":"Handen omhoog","value":"Een houding van gebed en lof"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_134_context","kind":"Meerkeuze","q":"Wat is het heiligdom?","options":["De heilige plaats van God","De markt van de stad","Het paleis van een vreemde koning"],"answer":0,"exp":"Hier gaat het om de tempel in Jeruzalem.","passage":{"chapter":134,"from":2,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 134","scenes":[
+  {"title":"Een oproep in het donker","ref":"Psalm 134:1","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Iemand roept de dienaren van de HEER toe die 's nachts in zijn huis staan."},
+   {"k":"text","text":"Zij moeten de HEER loven. Ook als de stad slaapt, gaat de eer aan God door."},
+   {"k":"verse","passage":{"chapter":134,"from":1,"to":1}},
+   {"k":"ask","q":"Wie worden hier aangesproken?","options":["De soldaten op de stadsmuur","Zij die 's nachts in het huis van de HEER dienen","De boeren die vroeg gaan zaaien"],"answer":1,"reply":"Het zijn de knechten van de HEER met nachtdienst in de tempel."}]},
+  {"title":"Handen omhoog","ref":"Psalm 134:2","icon":"hand","place":"Jeruzalem","visual":"photo","beats":[
+   {"k":"text","text":"Zij worden gevraagd hun handen op te heffen naar het heiligdom."},
+   {"k":"text","text":"Zo laat het lichaam zien wat het hart doet: zich naar God richten en Hem eren."},
+   {"k":"verse","passage":{"chapter":134,"from":2,"to":2}}]},
+  {"title":"Een zegen terug","ref":"Psalm 134:3","icon":"dove","place":"Zion","visual":"none","beats":[
+   {"k":"text","text":"Dan klinkt een zegenwens: de HEER zegene u uit Sion. Zegenen is iemand Gods goedheid toewensen."},
+   {"k":"text","text":"Hij die hemel en aarde gemaakt heeft, zegent vanaf die ene plek een mens persoonlijk."},
+   {"k":"verse","passage":{"chapter":134,"from":3,"to":3}},
+   {"k":"ask","q":"Waarom noemt de zegen God de maker van hemel en aarde?","options":["Om te zeggen dat Hij ver weg en onbereikbaar is","Om de tempelwachters aan het werk te zetten","Om te laten zien dat Hij echt kan geven wat gewenst wordt"],"answer":2,"reply":"De zegen is geen leeg woord: achter de wens staat de Schepper."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_134_volgorde","q":"Zet de stappen van de psalm in de goede volgorde","items":["De knechten moeten God loven","Zij heffen hun handen op","God wordt om zegen gevraagd"],"exp":"Eerst de lof naar God toe (1-2), dan de zegen van God uit (3).","passage":{"chapter":134,"from":1,"to":3}},
+ {"t":"read","stage":"Lezen","wise":"Lees de psalm en let op wie wie toespreekt. Het lijkt een gesprek.","passages":[{"chapter":134,"from":1,"to":3}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_134_twee","kind":"Denkvraag","q":"Welke twee richtingen zie je in deze psalm?","options":["Lof gaat naar God en zegen komt van God","Klacht gaat naar vijanden en straf komt terug","Gaven gaan naar de koning en land komt terug"],"answer":0,"exp":"Mensen prijzen de HEER, en de HEER zegent hen.","passage":{"chapter":134,"from":2,"to":3}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_134_waar","kind":"Waar of onwaar","q":"Volgens deze psalm mag God alleen overdag worden geprezen.","options":["Waar","Onwaar"],"answer":1,"exp":"De oproep geldt juist de mensen die in de nacht dienen.","passage":{"chapter":134,"from":1,"to":1}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_134_slot","kind":"Meerkeuze","q":"Waarom past dit lied goed als afsluiting van de reeks?","options":["Het eindigt met klagen over de reis","Het eindigt met lof in de tempel en een zegen","Het eindigt met de opdracht om te gaan bouwen"],"answer":1,"exp":"De reeks begon ver weg in onvrede en eindigt bij God met een zegen.","passage":{"chapter":134,"from":1,"to":3}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_134_koppel","pairs":[["Nacht","de tijd van de dienst"],["Handen omhoog","lof en gebed"],["Zegen","Gods goedheid toewensen"]],"exp":"Zo klinkt het slotlied.","passage":{"chapter":134,"from":1,"to":3}},
+ {"t":"info","stage":"Verdieping","title":"Dag en nacht dienst","body":"Het boek Kronieken vertelt dat er zangers uit de Levieten waren die in kamers bij de tempel woonden en dag en nacht met hun werk bezig waren. Levieten zijn de helpers bij de tempeldienst.","passages":[{"book":"1 Kronieken","chapter":9,"from":33,"to":33}]},
+ {"t":"reflect","stage":"Verdieping","q":"Wie zou jij vandaag een zegen willen toewensen?"}]}

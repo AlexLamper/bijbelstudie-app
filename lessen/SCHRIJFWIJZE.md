@@ -33,6 +33,15 @@ hoofdstuk **begrijpen**, niet uit het hoofd leren. De les legt eerst uit en vraa
 - Vertalingen verschillen soms (een bijzin die ontbreekt, een vers dat anders telt). Laat een vraag nooit hangen aan een
   woord of zin die in een moderne vertaling anders kan zijn.
 
+## Fouten die de controle het vaakst vond
+
+- Een vraag waarvan het antwoord nog niet verteld was. Loop aan het eind elke `ask`, `mc`, `order` en `match` na en wijs
+  voor jezelf de zin aan waar het antwoord al stond.
+- Een detail dat niet in de tekst staat ("met gebogen hoofd", "die nacht"). Schrap het.
+- Flauwe foute opties ("Hij wil boer worden"). Een foute optie is iets wat een beginner echt zou kunnen denken.
+- Lessen die op elkaar lijken: steeds dezelfde leestip ("Lees rustig. Let op"), dezelfde slotvraag, dezelfde facts.
+  Bekijk de titels, `wise` en `reflect` van de twee lessen ervoor en kies iets anders.
+
 ## Regels voor de taal
 
 - Korte zinnen in de tegenwoordige tijd, taalniveau B1. Leg een moeilijk woord meteen uit ("Vasten is een tijd niet eten").

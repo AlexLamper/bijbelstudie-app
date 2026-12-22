@@ -1,0 +1,44 @@
+{"title":"Zoon van David, God met ons","chapter":1,"book":"Mattheüs","steps":[
+ {"t":"info","stage":"Context","title":"Voor je begint","body":"Mattheüs is het eerste boek van het Nieuwe Testament. Het is een evangelie: een boek over het goede nieuws van Jezus. De schrijver haalt heel vaak het Oude Testament aan.","facts":[
+  {"icon":"pen","label":"Schrijver","value":"Niet genoemd in het boek. De traditie noemt de tollenaar Mattheüs"},
+  {"icon":"people","label":"Lezers","value":"Mensen die de Joodse Schriften kennen"},
+  {"icon":"calendar","label":"Tijd","value":"Waarschijnlijk tussen 70 en 90 na Christus"},
+  {"icon":"book","label":"Lijn","value":"Jezus is de beloofde Messias, de Redder die God zou sturen"}]},
+ {"t":"outline","stage":"Context","title":"Zo is het boek opgebouwd","body":"Het verhaal loopt van de geboorte tot de opstanding. Daartussen staan vijf grote toespraken van Jezus.","current":0,"parts":[
+  {"icon":"star","title":"Geboorte en begin","range":"1-4","desc":"Afkomst, geboorte, doop en verzoeking."},
+  {"icon":"mountain","title":"De Bergrede","range":"5-7","desc":"Jezus leert hoe het leven in Gods Koninkrijk eruitziet."},
+  {"icon":"heal","title":"Optreden in Galilea","range":"8-16","desc":"Wonderen, gelijkenissen en de vraag wie Jezus is."},
+  {"icon":"road","title":"Naar Jeruzalem","range":"17-25","desc":"Onderweg en in de stad spreekt Jezus over wat komt."},
+  {"icon":"cross","title":"Lijden en opstanding","range":"26-28","desc":"Jezus sterft, staat op en stuurt zijn leerlingen uit."}]},
+ {"t":"mc","stage":"Context","id":"boek-mattheus_1_context","kind":"Meerkeuze","q":"Wat bedoelen we met de Messias?","options":["Een Romeinse bestuurder","De beloofde Redder die God zou sturen","Een priester in de tempel"],"answer":1,"exp":"Israël verwachtte een Redder, door God gezalfd. Mattheüs laat zien dat Jezus die Redder is.","passage":{"chapter":1,"from":1,"to":1}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Mattheüs 1","scenes":[
+  {"title":"Een lijst met een boodschap","ref":"Mattheüs 1:1-6","icon":"scroll","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het boek begint met een geslachtsregister: een lijst van voorouders. Meteen noemt Mattheüs twee namen: David en Abraham."},
+   {"k":"verse","passage":{"chapter":1,"from":1,"to":1}},
+   {"k":"text","text":"Aan Abraham beloofde God zegen voor alle volken. Aan David beloofde Hij een zoon die koning zou blijven."},
+   {"k":"ask","q":"Waarom noemt Mattheüs juist David en Abraham?","options":["Jezus hoort bij de beloften die aan hen gedaan zijn","Zij waren de rijkste mensen van hun tijd","Zij woonden in dezelfde stad als Mattheüs"],"answer":0,"reply":"Mattheüs zegt zo: in Jezus gaat verder wat God lang geleden beloofde."}]},
+  {"title":"Verrassende namen","ref":"Mattheüs 1:3-17","icon":"family","place":null,"visual":"none","beats":[
+   {"k":"text","text":"In de lijst staan ook vrouwen: Tamar, Rachab, Ruth en de vrouw van Uria. Dat was niet gebruikelijk."},
+   {"k":"text","text":"Sommigen kwamen van buiten Israël, en bij enkele namen horen pijnlijke verhalen. Toch horen ze erbij."},
+   {"k":"text","text":"Mattheüs deelt de lijst in drie groepen van veertien: tot David, tot de ballingschap in Babel en tot Christus."},
+   {"k":"verse","passage":{"chapter":1,"from":16,"to":16}}]},
+  {"title":"Jozef twijfelt","ref":"Mattheüs 1:18-19","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Maria is verloofd met Jozef. Zo'n verloving was al bindend. Voordat ze samenwonen, blijkt Maria zwanger door de Heilige Geest."},
+   {"k":"text","text":"Jozef is een rechtvaardig man. Hij wil haar niet openlijk te schande maken en denkt eraan in stilte van haar te scheiden."}]},
+  {"title":"Een droom","ref":"Mattheüs 1:20-23","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Een engel van de Heer verschijnt Jozef in een droom. Hij hoeft niet bang te zijn om Maria als vrouw bij zich te nemen."},
+   {"k":"verse","passage":{"chapter":1,"from":21,"to":21}},
+   {"k":"text","text":"De naam Jezus betekent: de HEER redt. Mattheüs ziet hierin ook woorden van de profeet Jesaja vervuld."},
+   {"k":"verse","passage":{"chapter":1,"from":23,"to":23}},
+   {"k":"ask","q":"Wat betekent de naam Immanuël?","options":["Koning van Israël","God met ons","Zoon van Jozef"],"answer":1,"reply":"Met die naam zegt Mattheüs wie Jezus is: in Hem komt God bij de mensen."}]},
+  {"title":"Jozef doet het","ref":"Mattheüs 1:24-25","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Als Jozef wakker wordt, doet hij wat de engel gezegd heeft. Hij neemt Maria bij zich."},
+   {"k":"text","text":"Maria krijgt een zoon, en Jozef noemt Hem Jezus. Zo hoort het kind bij de familie van David."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-mattheus_1_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Maria blijkt zwanger","Jozef denkt aan scheiden","Een engel spreekt in een droom","Jozef neemt Maria bij zich"],"exp":"Eerst het nieuws (18), dan Jozefs plan (19), de droom (20) en zijn daad (24).","passage":{"chapter":1,"from":18,"to":25}},
+ {"t":"read","stage":"Lezen","wise":"Lees het geboorteverhaal. Let op de twee namen die het kind krijgt en wat ze betekenen.","passages":[{"chapter":1,"from":18,"to":25}]},
+ {"t":"mc","stage":"Begrip","id":"boek-mattheus_1_jozef","kind":"Wie is het?","q":"Wie wil Maria niet te schande maken?","options":["Koning Herodes","De engel","Jozef"],"answer":2,"exp":"Jozef wil haar beschermen tegen openlijke schande (1:19).","passage":{"chapter":1,"from":19,"to":19}},
+ {"t":"mc","stage":"Begrip","id":"boek-mattheus_1_redt","kind":"Meerkeuze","q":"Waarvan zal Jezus zijn volk redden?","options":["Van hun zonden","Van honger en droogte","Van lange reizen"],"answer":0,"exp":"De engel zegt dat Hij zijn volk zal redden van hun zonden (1:21).","passage":{"chapter":1,"from":21,"to":21}},
+ {"t":"mc","stage":"Begrip","id":"boek-mattheus_1_lijst","kind":"Denkvraag","q":"Wat kun je leren uit de bijzondere namen in de lijst?","options":["Alleen volmaakte mensen horen bij Gods plan","God schrijft zijn verhaal ook met onverwachte mensen","De lijst is alleen voor priesters bedoeld"],"answer":1,"exp":"Vreemdelingen en mensen met een moeilijk verleden staan in de lijn naar Jezus (1:3-6).","passage":{"chapter":1,"from":3,"to":6}},
+ {"t":"match","stage":"Begrip","id":"boek-mattheus_1_koppel","pairs":[["Abraham","het begin van de lijst"],["David","de koning"],["Immanuël","God met ons"]],"exp":"Abraham staat vooraan (2), David heet koning (6) en Immanuël wordt uitgelegd in vers 23.","passage":{"chapter":1,"from":2,"to":23}},
+ {"t":"info","stage":"Verdieping","title":"Een oud teken","body":"Jesaja sprak deze woorden in een tijd dat koning Achaz bang was voor vijanden. Het kind was een teken dat God er was. Mattheüs ziet die belofte ten volle uitkomen in Jezus.","passages":[{"book":"Jesaja","chapter":7,"from":14,"to":14}]},
+ {"t":"reflect","stage":"Verdieping","q":"Wat zegt de naam 'God met ons' jou?"}]}

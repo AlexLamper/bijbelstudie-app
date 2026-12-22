@@ -1,0 +1,37 @@
+{"title":"Kom voor mij op","chapter":35,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een aanklacht bij God","body":"De dichter is onterecht aangevallen door mensen die hij eerder goed behandelde. Hij gebruikt woorden van het slagveld en van de rechtbank, en vraagt God voor hem op te komen.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van David"},
+  {"icon":"warning","label":"Nood","value":"Valse getuigen en spot"},
+  {"icon":"pray","label":"Soort lied","value":"Een klaagpsalm met harde vragen om recht"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_35_context","kind":"Meerkeuze","q":"Aan wie vraagt de dichter om voor hem te strijden?","options":["Aan zijn vrienden","Aan God","Aan het leger"],"answer":1,"exp":"Hij vraagt de HEER om de strijd met zijn tegenstanders aan te gaan.","passage":{"chapter":35,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 35","scenes":[
+  {"title":"Neem het schild","ref":"Psalm 35:1-3","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter stelt God voor als een soldaat die een schild pakt en met een speer de weg verspert."},
+   {"k":"verse","passage":{"chapter":35,"from":3,"to":3}},
+   {"k":"text","text":"Boven alles wil hij van God zelf horen dat Hij zijn redding is."}]},
+  {"title":"Hun eigen net","ref":"Psalm 35:4-10","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Hij vraagt dat de aanvallers wegwaaien als kaf, de lege schillen van graan."},
+   {"k":"text","text":"Zij hebben zonder reden een kuil en een net voor hem verborgen. Laten zij er zelf in lopen."},
+   {"k":"verse","passage":{"chapter":35,"from":10,"to":10}},
+   {"k":"ask","q":"Hoe tekent de dichter God in vers 10?","options":["Als Redder van wie zwakker is","Als vriend van de sterkste","Als iemand die zich nergens mee bemoeit"],"answer":0,"reply":"God komt op voor wie niet tegen de ander op kan."}]},
+  {"title":"Kwaad voor goed","ref":"Psalm 35:11-16","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dit doet het meeste pijn. Toen zij ziek waren, droeg hij rouwkleding, vastte en bad voor hen."},
+   {"k":"text","text":"Vasten is een tijd niet eten. Hij treurde om hen als om een broer of moeder."},
+   {"k":"text","text":"Maar toen hij zelf struikelde, waren zij blij en spotten ze met hem."},
+   {"k":"verse","passage":{"chapter":35,"from":12,"to":14}},
+   {"k":"ask","q":"Hoe had de dichter zich gedragen toen zij ziek waren?","options":["Hij lachte hen uit","Hij bleef ver bij hen vandaan","Hij leefde mee, vastte en bad"],"answer":2,"reply":"Juist daarom is hun spot zo bitter."}]},
+  {"title":"Hoe lang nog?","ref":"Psalm 35:17-21","icon":"question","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter vraagt hoe lang God nog blijft toekijken."},
+   {"k":"verse","passage":{"chapter":35,"from":17,"to":18}},
+   {"k":"text","text":"Zijn haters bedenken bedrog tegen rustige mensen en roepen dat ze iets gezien hebben."}]},
+  {"title":"Word wakker","ref":"Psalm 35:22-28","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God heeft het ook gezien. Daarom vraagt de dichter Hem niet te zwijgen en als rechter op te staan."},
+   {"k":"verse","passage":{"chapter":35,"from":23,"to":24}},
+   {"k":"text","text":"Wie achter hem staan, mogen juichen. Zelf wil hij de hele dag over Gods gerechtigheid spreken."}]}]},
+ {"t":"read","stage":"Lezen","wise":"Let op de beloften om te danken die tussen de klachten door klinken.","passages":[{"chapter":35,"from":9,"to":28}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_35_wraak","kind":"Denkvraag","q":"Wat doet de dichter met zijn verlangen dat het kwaad gestraft wordt?","options":["Hij neemt zelf wraak","Hij legt het bij God neer als rechter","Hij doet alsof er niets is gebeurd"],"answer":1,"exp":"Hij vraagt God om hem recht te doen naar Zijn gerechtigheid (35:24).","passage":{"chapter":35,"from":23,"to":24}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_35_waar","kind":"Waar of onwaar","q":"De tegenstanders hadden volgens de dichter een goede reden voor hun haat.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij zegt dat zij hem zonder oorzaak haten (35:7, 19).","passage":{"chapter":35,"from":19,"to":19}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_35_dank","kind":"Meerkeuze","q":"Wat belooft de dichter te doen als God hem redt?","options":["God prijzen waar veel mensen bij zijn","Zijn vijanden een maaltijd geven","Voortaan zwijgen"],"answer":0,"exp":"In de grote gemeente wil hij God loven (35:18).","passage":{"chapter":35,"from":18,"to":18}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_35_koppel","pairs":[["Schild en speer","God als strijder"],["Kaf in de wind","snel weggeblazen"],["Rouwkleed","meeleven met zieken"]],"exp":"Beelden uit de psalm (35:2, 5, 13).","passage":{"chapter":35,"from":2,"to":13}},
+ {"t":"info","stage":"Verdieping","title":"Zonder reden gehaat","body":"Volgens Johannes zegt Jezus dat in Zijn leven waar wordt wat geschreven staat: zij hebben Mij zonder reden gehaat. Die woorden klinken in deze psalm en in Psalm 69.","passages":[{"book":"Johannes","chapter":15,"from":25,"to":25}]},
+ {"t":"reflect","stage":"Verdieping","q":"Wat doe jij met boosheid als iemand je onrecht aandoet?"}]}

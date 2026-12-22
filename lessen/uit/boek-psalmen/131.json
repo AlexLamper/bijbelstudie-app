@@ -1,0 +1,29 @@
+{"title":"Stil als een kind","chapter":131,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een klein lied over rust","body":"Dit is een van de kortste psalmen. De dichter vertelt God hoe hij van binnen rustig is geworden. Een gespeend kind drinkt niet meer bij de moeder.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van David"},
+  {"icon":"family","label":"Gespeend","value":"Van de borst af, dus geen baby meer"},
+  {"icon":"heart","label":"Soort lied","value":"Een psalm van vertrouwen"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_131_context","kind":"Meerkeuze","q":"Wat is een gespeend kind?","options":["Een kind dat niet meer aan de borst drinkt","Een kind dat zijn moeder kwijt is","Een kind dat net geboren is"],"answer":0,"exp":"Het kind hoeft niet meer te drinken en kan gewoon bij zijn moeder zijn.","passage":{"chapter":131,"from":2,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 131","scenes":[
+  {"title":"Niet hoog van zichzelf","ref":"Psalm 131:1","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter zegt tegen God dat zijn hart niet trots is en dat hij niet uit de hoogte kijkt."},
+   {"k":"text","text":"Hij jaagt ook niet achter dingen aan die te groot en te wonderlijk voor hem zijn."},
+   {"k":"verse","passage":{"chapter":131,"from":1,"to":1}},
+   {"k":"ask","q":"Wat laat de dichter los?","options":["Zijn geloof in God","De drang om alles te begrijpen en groot te zijn","Zijn zorg voor andere mensen"],"answer":1,"reply":"Hij erkent dat sommige dingen boven hem uitgaan, en kan daarmee leven."}]},
+  {"title":"Tot rust gekomen","ref":"Psalm 131:2","icon":"family","place":null,"visual":"none","beats":[
+   {"k":"text","text":"In plaats daarvan heeft hij zijn ziel tot stilte gebracht. Die rust kwam niet vanzelf."},
+   {"k":"text","text":"Hij is als een gespeend kind bij zijn moeder. Een baby huilt om melk. Een ouder kind kan rustig bij haar zitten, gewoon omdat zij er is."},
+   {"k":"verse","passage":{"chapter":131,"from":2,"to":2}},
+   {"k":"ask","q":"Wat maakt het beeld van dit kind bijzonder?","options":["Het kind roept luid om aandacht","Het kind wil zo snel mogelijk weg","Het is tevreden met de nabijheid zelf"],"answer":2,"reply":"Zo wil de dichter bij God zijn: niet om iets af te dwingen, maar om bij Hem te zijn."}]},
+  {"title":"Hoop voor het volk","ref":"Psalm 131:3","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Aan het slot richt de dichter zich tot Israël: hoop op de HEER."},
+   {"k":"text","text":"De rust die hij zelf vond, wenst hij het hele volk toe, nu en altijd."},
+   {"k":"verse","passage":{"chapter":131,"from":3,"to":3}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_131_volgorde","q":"Zet de gedachten van de psalm in de goede volgorde","items":["Mijn hart is niet trots","Ik ben stil geworden als een kind","Israël, hoop op de HEER"],"exp":"Eerst loslaten (1), dan rusten (2), dan de oproep (3).","passage":{"chapter":131,"from":1,"to":3}},
+ {"t":"read","stage":"Lezen","wise":"Lees deze psalm twee keer, heel rustig. Let op wat de dichter niet meer doet.","passages":[{"chapter":131,"from":1,"to":3}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_131_nederig","kind":"Meerkeuze","q":"Welke houding past bij deze psalm?","options":["Nederigheid: jezelf niet groter maken dan je bent","Onverschilligheid: niets meer belangrijk vinden","Strijdlust: opkomen voor je eigen plaats"],"answer":0,"exp":"De dichter maakt zich niet groot voor God.","passage":{"chapter":131,"from":1,"to":1}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_131_waar","kind":"Waar of onwaar","q":"Volgens de psalm kwam de rust vanzelf, zonder dat de dichter iets deed.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij zegt dat hij zijn ziel tot rust en stilte heeft gebracht.","passage":{"chapter":131,"from":2,"to":2}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_131_vragen","kind":"Denkvraag","q":"Wat kan deze psalm zeggen bij vragen waarop geen antwoord komt?","options":["Dat je niet rust voor je alles snapt","Dat je ook zonder alle antwoorden bij God kunt rusten","Dat vragen stellen altijd verkeerd is"],"answer":1,"exp":"De dichter hoeft niet alles te doorgronden om stil te zijn bij God.","passage":{"chapter":131,"from":1,"to":2}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_131_koppel","pairs":[["Hoge ogen","neerkijken en trots"],["Gespeend kind","tevreden en stil"],["Israël","het volk dat mag hopen"]],"exp":"Zo gaat de psalm van trots naar rust en hoop.","passage":{"chapter":131,"from":1,"to":3}},
+ {"t":"info","stage":"Verdieping","title":"Een feest bij het spenen","body":"Kinderen dronken in die tijd vaak een paar jaar bij hun moeder. Als Hanna haar zoon Samuël gespeend heeft, neemt zij hem mee naar het huis van de HEER. Zo'n kind kan al lopen en meegaan.","passages":[{"book":"1 Samuël","chapter":1,"from":24,"to":24}]},
+ {"t":"reflect","stage":"Verdieping","q":"Wat houdt jou van binnen onrustig, en wat zou je kunnen loslaten?"}]}

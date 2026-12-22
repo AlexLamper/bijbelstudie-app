@@ -1,0 +1,33 @@
+{"title":"Een lied voor de sabbat","chapter":92,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Danken op de rustdag","body":"De sabbat is de wekelijkse rustdag van Israël. Op die dag is er tijd om stil te staan bij wat God doet, en daarover te zingen.","facts":[
+  {"icon":"calendar","label":"Voor wanneer","value":"Boven de psalm staat: voor de sabbatdag"},
+  {"icon":"star","label":"Soort lied","value":"Een loflied met dank"},
+  {"icon":"mountain","label":"Libanon","value":"Gebergte bekend om zijn hoge ceders"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_92_context","kind":"Meerkeuze","q":"Voor welke dag is deze psalm bedoeld?","options":["Voor de dag van een veldslag","Voor de sabbat, de rustdag","Voor de kroning van een koning"],"answer":1,"exp":"Het opschrift noemt de sabbatdag (92:1).","passage":{"chapter":92,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 92","scenes":[
+  {"title":"Van morgen tot nacht","ref":"Psalm 92:2-5","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het is goed om God te danken, zegt de dichter. In de morgen over zijn liefde, in de nacht over zijn trouw."},
+   {"k":"text","text":"Daar hoort muziek bij van snaarinstrumenten. De dichter is blij om alles wat God gemaakt en gedaan heeft."},
+   {"k":"verse","passage":{"chapter":92,"from":2,"to":3}}]},
+  {"title":"Diepe gedachten","ref":"Psalm 92:6-10","icon":"question","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Gods werken zijn groot en zijn plannen diep. Wie dwaas is, ziet dat niet."},
+   {"k":"text","text":"Kwade mensen kunnen opschieten als gras en veel succes hebben. Toch houdt dat geen stand."},
+   {"k":"verse","passage":{"chapter":92,"from":8,"to":8}},
+   {"k":"ask","q":"Wat ziet een dwaas volgens de dichter niet in?","options":["Dat succes van kwaad doen niet blijft","Dat de sabbat elke week terugkomt","Dat een harp meerdere snaren heeft"],"answer":0,"reply":"Wie alleen naar nu kijkt, denkt dat het kwaad wint. God blijft, het kwaad niet."}]},
+  {"title":"Nieuwe kracht","ref":"Psalm 92:11-12","icon":"mountain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter ervaart dat God hem sterk maakt. Hij gebruikt het beeld van een hoorn, teken van kracht."},
+   {"k":"text","text":"Ook is hij met verse olie overgoten, een teken van vreugde en eer. Hij ziet hoe zijn tegenstanders het verliezen."},
+   {"k":"verse","passage":{"chapter":92,"from":11,"to":11}}]},
+  {"title":"Palm en ceder","ref":"Psalm 92:13-16","icon":"grain","place":"Libanon","visual":"none","beats":[
+   {"k":"text","text":"Wie goed leeft voor God, groeit als een palmboom en als een ceder op de Libanon."},
+   {"k":"text","text":"Zulke bomen staan als het ware geplant in Gods huis. Zelfs op hoge leeftijd dragen zij vrucht."},
+   {"k":"verse","passage":{"chapter":92,"from":15,"to":16}},
+   {"k":"ask","q":"Waarin verschilt de rechtvaardige als boom van het gras eerder in de psalm?","options":["Een boom is mooier van kleur","Het gras vraagt minder water","De boom blijft en draagt nog lang vrucht"],"answer":2,"reply":"Gras schiet snel op en verdwijnt. Een ceder wortelt diep en houdt lang stand."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_92_volgorde","q":"Zet de beelden van de psalm in de goede volgorde","items":["Muziek in de morgen en nacht","Kwaad dat opschiet als gras","Overgoten met verse olie","Groeien als palm en ceder"],"exp":"Van lofzang naar de vraag van het kwaad, en dan naar blijvende groei.","passage":{"chapter":92,"from":1,"to":16}},
+ {"t":"read","stage":"Lezen","wise":"Vergelijk het gras van vers 8 met de bomen aan het slot.","passages":[{"chapter":92,"from":2,"to":16}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_92_huis","kind":"Meerkeuze","q":"Waar zijn de bomen uit het slot van de psalm geplant?","options":["In het huis van de HEER","Langs de weg naar Egypte","In de tuin van een vijand"],"answer":0,"exp":"Zij staan in Gods huis en groeien in zijn voorhoven (92:14).","passage":{"chapter":92,"from":14,"to":14}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_92_waar","kind":"Waar of onwaar","q":"Volgens deze psalm heeft iemand op hoge leeftijd niets meer te geven.","options":["Waar","Onwaar"],"answer":1,"exp":"Ook in de grijze ouderdom dragen zij nog vrucht (92:15).","passage":{"chapter":92,"from":15,"to":15}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_92_kern","kind":"Denkvraag","q":"Waarom past dit lied goed bij een rustdag?","options":["Het geeft regels over welk werk mag","Het neemt de tijd om Gods werk te zien en te danken","Het roept op om een reis te maken"],"answer":1,"exp":"Rust geeft ruimte om te kijken naar wat God doet (92:5-6).","passage":{"chapter":92,"from":5,"to":6}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_92_koppel","pairs":[["Gras","snel voorbij"],["Ceder","sterk en blijvend"],["Verse olie","vreugde en eer"]],"exp":"De psalm gebruikt beelden uit de natuur en het feest.","passage":{"chapter":92,"from":8,"to":13}},
+ {"t":"info","stage":"Verdieping","title":"Waarom een sabbat?","body":"In de tien geboden hangt de rustdag samen met de schepping: God maakt alles en rust daarna. Rusten is dus ook gedenken wie de maker is.","passages":[{"book":"Exodus","chapter":20,"from":8,"to":11}]},
+ {"t":"reflect","stage":"Verdieping","q":"Hoe zou een vast rustmoment in jouw week eruit kunnen zien?"}]}

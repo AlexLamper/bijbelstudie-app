@@ -1,33 +1,312 @@
-{"title":"Brood en water","chapter":14,"book":"Mattheüs","steps":[
-{"t":"info","stage":"Context","title":"Na de afwijzing","body":"Net is Jezus in zijn eigen stad afgewezen. Nu hoort koning Herodes over Hem, en dat brengt een somber verhaal naar boven.","facts":[
-{"icon":"crown","label":"Herodes","value":"Vorst over Galilea, onder het gezag van Rome"},
-{"icon":"water","label":"Johannes","value":"De Doper, die Herodes had laten vastzetten"},
-{"icon":"water","label":"Het meer","value":"Meer van Galilea: daar kan het plotseling hard waaien"}]},
-{"t":"mc","stage":"Context","id":"boek-mattheus_14_context","kind":"Wie is het?","q":"Hij is vorst en heeft Johannes gevangen laten zetten. Wie is dat?","options":["Petrus","Herodes","Zebedeüs"],"answer":1,"exp":"Herodes had Johannes opgepakt, omdat Johannes zijn huwelijk afkeurde (14:3-4).","passage":{"chapter":14,"from":3,"to":4}},
-{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Mattheüs 14","scenes":[
-{"title":"De dood van Johannes","ref":"Mattheüs 14:1-12","icon":"crown","place":null,"visual":"none","beats":[
-{"k":"text","text":"Johannes had tegen Herodes gezegd dat hij de vrouw van zijn broer niet mocht hebben. Daarom zat hij gevangen."},
-{"k":"text","text":"Op zijn verjaardag belooft Herodes een dansende dochter alles wat ze vraagt. Op aandringen van haar moeder vraagt ze om het hoofd van Johannes."},
-{"k":"text","text":"Herodes wordt bedroefd, maar wil zijn eed voor de gasten niet breken. Johannes wordt gedood. Zijn leerlingen begraven hem en vertellen het Jezus."},
-{"k":"ask","q":"Waarom geeft Herodes toe, hoewel hij bedroefd is?","options":["Vanwege zijn eed en zijn gasten","Omdat het volk erom roept","Omdat Johannes het zelf vraagt"],"answer":0,"reply":"Hij kiest voor zijn gezicht bij de gasten, ten koste van een mensenleven."}]},
-{"title":"Een menigte heeft honger","ref":"Mattheüs 14:13-21","icon":"bread","place":null,"visual":"none","beats":[
-{"k":"text","text":"Jezus vaart naar een eenzame plek. De mensen volgen Hem te voet. Hij ziet hen, heeft medelijden en geneest hun zieken."},
-{"k":"text","text":"Tegen de avond willen de leerlingen de mensen wegsturen om eten te kopen. Jezus zegt dat zij zelf te eten moeten geven."},
-{"k":"text","text":"Ze hebben maar vijf broden en twee vissen. Jezus dankt God, breekt het brood en de leerlingen delen uit. Iedereen heeft genoeg en er blijft veel over."},
-{"k":"ask","q":"Wie delen het brood aan de mensen uit?","options":["De soldaten van Herodes","De leerlingen","De dorpelingen uit de buurt"],"answer":1,"reply":"Jezus geeft het brood aan zijn leerlingen, en zij geven het door."}]},
-{"title":"Lopen op het water","ref":"Mattheüs 14:22-27","icon":"water","place":"Meer van Galilea","visual":"none","beats":[
-{"k":"text","text":"Jezus stuurt de leerlingen vooruit met de boot. Zelf gaat Hij de berg op om alleen te bidden."},
-{"k":"text","text":"De boot heeft wind tegen en wordt door de golven gekweld. Diep in de nacht komt Jezus lopend over het water naar hen toe."},
-{"k":"text","text":"Ze denken aan een spook en schreeuwen van angst. Jezus zegt meteen dat Hij het is en dat ze niet bang hoeven te zijn."}]},
-{"title":"Petrus stapt uit","ref":"Mattheüs 14:28-36","icon":"hand","place":"Gennesaret","visual":"none","beats":[
-{"k":"text","text":"Petrus vraagt of hij naar Jezus toe mag komen. Jezus zegt: kom. Petrus loopt op het water."},
-{"k":"text","text":"Dan let hij op de harde wind, wordt bang en begint te zinken. Hij roept om hulp."},
-{"k":"verse","passage":{"chapter":14,"from":31,"to":33}},
-{"k":"ask","q":"Wanneer begint Petrus te zinken?","options":["Als de anderen hem terugroepen","Als hij de wind ziet en bang wordt","Als Jezus in de boot stapt"],"answer":1,"reply":"Jezus grijpt hem direct vast. Aan land in Gennesaret brengen de mensen daarna alle zieken bij Hem."}]}]},
-{"t":"order","stage":"Verhaallijn","id":"boek-mattheus_14_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Jezus hoort van de dood van Johannes","Een grote menigte krijgt te eten","Jezus bidt alleen op de berg","Petrus loopt op het water"],"exp":"Na het bericht (12) volgen de maaltijd (13-21), het gebed (23) en het water (28-31).","passage":{"chapter":14,"from":12,"to":33}},
-{"t":"read","stage":"Lezen","wise":"Kijk wat Jezus doet voor de menigte en voor Petrus, nog voordat alles is opgelost.","passages":[{"chapter":14,"from":14,"to":21},{"chapter":14,"from":25,"to":33}]},
-{"t":"mc","stage":"Begrip","id":"boek-mattheus_14_medelijden","kind":"Meerkeuze","q":"Hoe reageert Jezus als de menigte Hem toch gevonden heeft?","options":["Hij stuurt hen boos naar huis","Hij heeft medelijden en geneest hun zieken","Hij verbergt zich op de berg"],"answer":1,"exp":"Jezus zocht een stille plek, maar toen Hij de mensen zag, werd Hij met medelijden bewogen (14:14).","passage":{"chapter":14,"from":13,"to":14}},
-{"t":"match","stage":"Begrip","id":"boek-mattheus_14_koppel","pairs":[["Herodes","doet een roekeloze belofte"],["De leerlingen","willen de menigte wegsturen"],["Petrus","roept dat hij gered wil worden"]],"exp":"Herodes (14:7), de leerlingen (14:15) en Petrus (14:30).","passage":{"chapter":14,"from":7,"to":30}},
-{"t":"mc","stage":"Begrip","id":"boek-mattheus_14_zoon","kind":"Denkvraag","q":"Wat zeggen de mensen in de boot als de wind gaat liggen?","options":["Dat Jezus werkelijk de Zoon van God is","Dat Petrus de beste zeeman is","Dat de storm toeval was"],"answer":0,"exp":"Ze buigen voor Hem en noemen Hem de Zoon van God (14:33).","passage":{"chapter":14,"from":32,"to":33}},
-{"t":"info","stage":"Verdieping","title":"Brood op een eenzame plek","body":"Het volk Israël kreeg in de woestijn manna van God. En de profeet Elisa gaf met weinig brood een groep mannen te eten. Veel uitleggers zien die verhalen op de achtergrond, al noemt Mattheüs ze hier niet.","passages":[{"book":"2 Koningen","chapter":4,"from":42,"to":44}]},
-{"t":"reflect","stage":"Verdieping","q":"De leerlingen zagen vooral hoe weinig ze hadden. Wat lijkt bij jou te weinig om iets mee te doen?"}]}
+{
+ "title": "Brood en water",
+ "chapter": 14,
+ "book": "Mattheüs",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Na de afwijzing",
+   "body": "Net is Jezus in zijn eigen stad afgewezen. Nu hoort koning Herodes over Hem, en dat brengt een somber verhaal naar boven.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Herodes",
+     "value": "Vorst over Galilea, onder het gezag van Rome"
+    },
+    {
+     "icon": "water",
+     "label": "Johannes",
+     "value": "De Doper, die Herodes had laten vastzetten"
+    },
+    {
+     "icon": "water",
+     "label": "Het meer",
+     "value": "Meer van Galilea: daar kan het plotseling hard waaien"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-mattheus_14_context",
+   "kind": "Wie is het?",
+   "q": "Hij is vorst en heeft Johannes gevangen laten zetten. Wie is dat?",
+   "options": [
+    "Petrus",
+    "Herodes",
+    "Zebedeüs"
+   ],
+   "answer": 1,
+   "exp": "Herodes had Johannes opgepakt, omdat Johannes zijn huwelijk afkeurde (14:3-4).",
+   "passage": {
+    "chapter": 14,
+    "from": 3,
+    "to": 4
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Mattheüs 14",
+   "scenes": [
+    {
+     "title": "De dood van Johannes",
+     "ref": "Mattheüs 14:1-12",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Johannes had tegen Herodes gezegd dat hij de vrouw van zijn broer niet mocht hebben. Daarom zat hij gevangen."
+      },
+      {
+       "k": "text",
+       "text": "Op zijn verjaardag belooft Herodes een dansende dochter alles wat ze vraagt. Op aandringen van haar moeder vraagt ze om het hoofd van Johannes."
+      },
+      {
+       "k": "text",
+       "text": "Herodes wordt bedroefd, maar wil zijn eed voor de gasten niet breken. Johannes wordt gedood. Zijn leerlingen begraven hem en vertellen het Jezus."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom geeft Herodes toe, hoewel hij bedroefd is?",
+       "options": [
+        "Vanwege zijn eed en zijn gasten",
+        "Omdat het volk erom roept",
+        "Omdat Johannes het zelf vraagt"
+       ],
+       "answer": 0,
+       "reply": "Hij kiest voor zijn gezicht bij de gasten, ten koste van een mensenleven."
+      }
+     ]
+    },
+    {
+     "title": "Een menigte heeft honger",
+     "ref": "Mattheüs 14:13-21",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus vaart naar een eenzame plek. De mensen volgen Hem te voet. Hij ziet hen, heeft medelijden en geneest hun zieken."
+      },
+      {
+       "k": "text",
+       "text": "Tegen de avond willen de leerlingen de mensen wegsturen om eten te kopen. Jezus zegt dat zij zelf te eten moeten geven."
+      },
+      {
+       "k": "text",
+       "text": "Ze hebben maar vijf broden en twee vissen. Jezus dankt God, breekt het brood en de leerlingen delen uit. Iedereen heeft genoeg en er blijft veel over."
+      },
+      {
+       "k": "ask",
+       "q": "Wie delen het brood aan de mensen uit?",
+       "options": [
+        "De soldaten van Herodes",
+        "De leerlingen",
+        "De dorpelingen uit de buurt"
+       ],
+       "answer": 1,
+       "reply": "Jezus geeft het brood aan zijn leerlingen, en zij geven het door."
+      }
+     ]
+    },
+    {
+     "title": "Lopen op het water",
+     "ref": "Mattheüs 14:22-27",
+     "icon": "water",
+     "place": "Meer van Galilea",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus stuurt de leerlingen vooruit met de boot. Zelf gaat Hij de berg op om alleen te bidden."
+      },
+      {
+       "k": "text",
+       "text": "De boot heeft wind tegen en wordt door de golven gekweld. Diep in de nacht komt Jezus lopend over het water naar hen toe."
+      },
+      {
+       "k": "text",
+       "text": "Ze denken aan een spook en schreeuwen van angst. Jezus zegt meteen dat Hij het is en dat ze niet bang hoeven te zijn."
+      }
+     ]
+    },
+    {
+     "title": "Petrus stapt uit",
+     "ref": "Mattheüs 14:28-36",
+     "icon": "hand",
+     "place": "Gennesaret",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Petrus vraagt of hij naar Jezus toe mag komen. Jezus zegt: kom. Petrus loopt op het water."
+      },
+      {
+       "k": "text",
+       "text": "Dan let hij op de harde wind, wordt bang en begint te zinken. Hij roept om hulp."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 14,
+        "from": 31,
+        "to": 33
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wanneer begint Petrus te zinken?",
+       "options": [
+        "Als de anderen hem terugroepen",
+        "Als hij de wind ziet en bang wordt",
+        "Als Jezus in de boot stapt"
+       ],
+       "answer": 1,
+       "reply": "Jezus grijpt hem direct vast. Aan land in Gennesaret brengen de mensen daarna alle zieken bij Hem."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-mattheus_14_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Jezus hoort van de dood van Johannes",
+    "Een grote menigte krijgt te eten",
+    "Jezus bidt alleen op de berg",
+    "Petrus loopt op het water"
+   ],
+   "exp": "Na het bericht (12) volgen de maaltijd (13-21), het gebed (23) en het water (28-31).",
+   "passage": {
+    "chapter": 14,
+    "from": 12,
+    "to": 33
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk wat Jezus doet voor de menigte en voor Petrus, nog voordat alles is opgelost.",
+   "passages": [
+    {
+     "chapter": 14,
+     "from": 14,
+     "to": 21
+    },
+    {
+     "chapter": 14,
+     "from": 25,
+     "to": 33
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_14_medelijden",
+   "kind": "Meerkeuze",
+   "q": "Hoe reageert Jezus als de menigte Hem toch gevonden heeft?",
+   "options": [
+    "Hij stuurt hen boos naar huis",
+    "Hij heeft medelijden en geneest hun zieken",
+    "Hij verbergt zich op de berg"
+   ],
+   "answer": 1,
+   "exp": "Jezus zocht een stille plek, maar toen Hij de mensen zag, werd Hij met medelijden bewogen (14:14).",
+   "passage": {
+    "chapter": 14,
+    "from": 13,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_14_wo",
+   "kind": "Waar of onwaar",
+   "q": "Na de maaltijd blijft Jezus bij de menigte en gaan de leerlingen te voet naar huis.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "De leerlingen gaan met de boot vooruit, en Jezus gaat alleen de berg op om te bidden (14:22-23).",
+   "passage": {
+    "chapter": 14,
+    "from": 22,
+    "to": 23
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-mattheus_14_koppel",
+   "pairs": [
+    [
+     "Herodes",
+     "doet een roekeloze belofte"
+    ],
+    [
+     "De leerlingen",
+     "willen de menigte wegsturen"
+    ],
+    [
+     "Petrus",
+     "roept dat hij gered wil worden"
+    ]
+   ],
+   "exp": "Herodes (14:7), de leerlingen (14:15) en Petrus (14:30).",
+   "passage": {
+    "chapter": 14,
+    "from": 7,
+    "to": 30
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_14_zoon",
+   "kind": "Denkvraag",
+   "q": "Wat zeggen de mensen in de boot als de wind gaat liggen?",
+   "options": [
+    "Dat Jezus werkelijk de Zoon van God is",
+    "Dat Petrus de beste zeeman is",
+    "Dat de storm toeval was"
+   ],
+   "answer": 0,
+   "exp": "Ze buigen voor Hem en noemen Hem de Zoon van God (14:33).",
+   "passage": {
+    "chapter": 14,
+    "from": 32,
+    "to": 33
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Brood op een eenzame plek",
+   "body": "Het volk Israël kreeg in de woestijn manna van God. En de profeet Elisa gaf met weinig brood een groep mannen te eten. Veel uitleggers zien die verhalen op de achtergrond, al noemt Mattheüs ze hier niet.",
+   "passages": [
+    {
+     "book": "2 Koningen",
+     "chapter": 4,
+     "from": 42,
+     "to": 44
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "De leerlingen zagen vooral hoe weinig ze hadden. Wat lijkt bij jou te weinig om iets mee te doen?"
+  }
+ ]
+}

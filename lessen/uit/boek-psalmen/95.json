@@ -1,0 +1,33 @@
+{"title":"Zingen, knielen en luisteren","chapter":95,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een uitnodiging met een waarschuwing","body":"Het lied nodigt uit om samen God te eren. Daarna volgt ineens een ernstige waarschuwing, met een voorbeeld uit de reis door de woestijn.","facts":[
+  {"icon":"people","label":"Voor wie","value":"Het volk dat samen God komt eren"},
+  {"icon":"desert","label":"Massa en Meriba","value":"Plaatsen waar het volk God op de proef stelde"},
+  {"icon":"warning","label":"Toon","value":"Eerst vrolijk, dan ernstig"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_95_context","kind":"Meerkeuze","q":"Hoe begint de psalm?","options":["Met een klacht over ziekte","Met een uitnodiging om samen voor God te zingen","Met een lijst van koningen"],"answer":1,"exp":"Het begint met: kom, laten wij zingen en juichen (95:1).","passage":{"chapter":95,"from":1,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 95","scenes":[
+  {"title":"Kom en zing","ref":"Psalm 95:1-5","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Iedereen wordt geroepen om God, de rots van de redding, met dank en liederen te eren."},
+   {"k":"text","text":"De reden: Hij is een grote Koning. De diepten van de aarde, de toppen van de bergen, de zee en het land zijn van Hem."},
+   {"k":"verse","passage":{"chapter":95,"from":4,"to":5}},
+   {"k":"ask","q":"Waarom is alles van God, volgens deze verzen?","options":["Omdat Hij het heeft gemaakt","Omdat Hij het heeft gekocht","Omdat de volken het Hem hebben gegeven"],"answer":0,"reply":"Zee en land zijn van Hem, want zijn handen hebben ze gevormd."}]},
+  {"title":"Kniel neer","ref":"Psalm 95:6-7","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Na het juichen komt het buigen en knielen voor de Maker."},
+   {"k":"text","text":"Er is ook een band: Hij is onze God, en wij zijn als schapen die Hij weidt en leidt."},
+   {"k":"verse","passage":{"chapter":95,"from":6,"to":7}}]},
+  {"title":"Vandaag","ref":"Psalm 95:7-9","icon":"warning","place":"Meribah","visual":"none","beats":[
+   {"k":"text","text":"Dan verandert het: als u vandaag zijn stem hoort, maak uw hart niet hard."},
+   {"k":"text","text":"Een hard hart wil niet luisteren. Zo ging het bij Meriba en Massa, waar de voorouders God uitdaagden, al hadden zij zijn daden gezien."},
+   {"k":"verse","passage":{"chapter":95,"from":8,"to":9}},
+   {"k":"ask","q":"Wat betekent het om je hart te verharden?","options":["Dapper worden in de strijd","Niet willen luisteren naar Gods stem","Veel verdriet hebben gehad"],"answer":1,"reply":"Het gaat om onwil. Je hoort wel, maar laat het niet binnen."}]},
+  {"title":"Buiten de rust","ref":"Psalm 95:10-11","icon":"desert","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God vertelt dat Hij lange tijd verdriet had van die generatie. Hun hart dwaalde en zij kenden zijn wegen niet."},
+   {"k":"text","text":"Daarom mochten zij niet in zijn rust komen. Daarmee is eerst het beloofde land bedoeld."},
+   {"k":"verse","passage":{"chapter":95,"from":11,"to":11}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_95_volgorde","q":"Zet de gang van de psalm in de goede volgorde","items":["Samen juichen voor God","Knielen voor de Maker","Vandaag naar zijn stem luisteren","Het voorbeeld van de woestijn"],"exp":"Wie God eert met zang, wordt ook gevraagd te luisteren.","passage":{"chapter":95,"from":1,"to":11}},
+ {"t":"read","stage":"Lezen","wise":"Let op de plek waar het lied van zingen overgaat in luisteren.","passages":[{"chapter":95,"from":1,"to":11}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_95_schapen","kind":"Meerkeuze","q":"Met welk beeld beschrijft de psalm de band tussen God en zijn volk?","options":["Een koopman en zijn klanten","Een bouwer en zijn stenen","Een herder en zijn schapen"],"answer":2,"exp":"Het volk is de kudde die God weidt (95:7).","passage":{"chapter":95,"from":7,"to":7}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_95_waar","kind":"Waar of onwaar","q":"De voorouders in de woestijn hadden nog nooit iets van Gods daden gezien.","options":["Waar","Onwaar"],"answer":1,"exp":"Zij stelden God op de proef, hoewel zij zijn werk hadden gezien (95:9).","passage":{"chapter":95,"from":9,"to":9}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_95_kern","kind":"Denkvraag","q":"Waarom zet de psalm het woordje 'vandaag' erbij?","options":["De oproep geldt nu, niet alleen voor vroeger","Het lied mag maar op een dag gezongen worden","De woestijnreis is die dag begonnen"],"answer":0,"exp":"Het verhaal van toen wordt een vraag aan de zangers van nu (95:7-8).","passage":{"chapter":95,"from":7,"to":8}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_95_koppel","pairs":[["Rots","God als redder"],["Hard hart","niet willen luisteren"],["Rust","het doel van de reis"]],"exp":"Lof, waarschuwing en belofte in drie woorden.","passage":{"chapter":95,"from":1,"to":11}},
+ {"t":"info","stage":"Verdieping","title":"De brief aan de Hebreeën","body":"De schrijver van Hebreeën haalt deze woorden aan voor christenen. Hij zegt dat er nog steeds een rust van God openstaat, en dat 'vandaag' de tijd is om te vertrouwen.","passages":[{"book":"Hebreeën","chapter":3,"from":7,"to":8},{"book":"Hebreeën","chapter":4,"from":9,"to":11}]},
+ {"t":"reflect","stage":"Verdieping","q":"Wat zou luisteren met een open hart vandaag voor jou kunnen betekenen?"}]}

@@ -1,37 +1,332 @@
-{"title":"Op de berg en eronder","chapter":17,"book":"Mattheüs","steps":[
-{"t":"info","stage":"Context","title":"Na de eerste aankondiging","body":"Jezus heeft net verteld dat Hij zal lijden. Nu krijgen drie leerlingen iets te zien van zijn heerlijkheid, zijn hemelse glans.","facts":[
-{"icon":"people","label":"Drie getuigen","value":"Petrus, Jakobus en Johannes gaan mee"},
-{"icon":"scroll","label":"Mozes","value":"Door hem gaf God de wet aan Israël"},
-{"icon":"warning","label":"Elia","value":"Een grote profeet, die volgens de belofte terug zou komen"}]},
-{"t":"outline","stage":"Context","title":"Een nieuw deel begint","body":"Het optreden in Galilea loopt ten einde. De weg gaat nu richting Jeruzalem.","current":3,"parts":[
-{"icon":"star","title":"Geboorte en begin","range":"1-4","desc":"Geboorte, doop en verzoeking."},
-{"icon":"mountain","title":"De Bergrede","range":"5-7","desc":"Jezus' onderwijs op de berg."},
-{"icon":"water","title":"In Galilea","range":"8-16","desc":"Wonderen, gelijkenissen en de vraag wie Hij is."},
-{"icon":"road","title":"Naar Jeruzalem","range":"17-25","desc":"Onderweg en in de stad onderwijst Jezus."},
-{"icon":"cross","title":"Lijden en opstanding","range":"26-28","desc":"Het kruis, het lege graf en de opdracht."}]},
-{"t":"mc","stage":"Context","id":"boek-mattheus_17_context","kind":"Meerkeuze","q":"Welke drie leerlingen neemt Jezus mee de berg op?","options":["Mattheüs, Thomas en Filippus","Petrus, Jakobus en Johannes","Andreas, Judas en Simon"],"answer":1,"exp":"Alleen Petrus, Jakobus en Johannes gaan mee (17:1).","passage":{"chapter":17,"from":1,"to":1}},
-{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Mattheüs 17","scenes":[
-{"title":"Stralend als de zon","ref":"Mattheüs 17:1-4","icon":"mountain","place":null,"visual":"none","beats":[
-{"k":"text","text":"Op een hoge berg verandert Jezus voor hun ogen. Zijn gezicht straalt als de zon en zijn kleren worden wit als licht."},
-{"k":"text","text":"Mozes en Elia verschijnen en spreken met Hem. Petrus vindt het goed om daar te zijn en wil drie tenten maken."}]},
-{"title":"Een stem uit de wolk","ref":"Mattheüs 17:5-13","icon":"warning","place":null,"visual":"none","beats":[
-{"k":"text","text":"Een heldere wolk komt over hen. Een stem noemt Jezus zijn geliefde Zoon en zegt dat ze naar Hem moeten luisteren."},
-{"k":"text","text":"De leerlingen vallen van schrik op de grond. Jezus raakt hen aan en zegt dat ze niet bang hoeven te zijn. Dan zien ze alleen Jezus nog."},
-{"k":"ask","q":"Wat moeten de leerlingen volgens de stem doen?","options":["Naar Jezus luisteren","Drie tenten bouwen","Op de berg blijven wonen"],"answer":0,"reply":"Mozes en Elia verdwijnen uit beeld. De aandacht gaat naar de Zoon."},
-{"k":"text","text":"Onderweg naar beneden mogen ze er nog niets over vertellen. Jezus zegt dat Elia al gekomen is: ze begrijpen dat Hij Johannes de Doper bedoelt."}]},
-{"title":"Beneden aan de berg","ref":"Mattheüs 17:14-23","icon":"heal","place":null,"visual":"none","beats":[
-{"k":"text","text":"Een vader knielt voor Jezus. Zijn zoon lijdt aan zware aanvallen en de leerlingen konden hem niet genezen. Jezus geneest het kind."},
-{"k":"text","text":"De leerlingen vragen waarom het hun niet lukte. Jezus noemt hun te weinig geloof. Geloof zo klein als een mosterdzaadje kan al een berg verzetten."},
-{"k":"text","text":"In Galilea zegt Hij opnieuw dat Hij gedood zal worden en op de derde dag zal opstaan. De leerlingen worden heel verdrietig."},
-{"k":"ask","q":"Waarom konden de leerlingen de jongen niet helpen?","options":["De vader wilde dat niet","Hun geloof was te klein","Ze waren te laat"],"answer":1,"reply":"Jezus wijst niet op een techniek, maar op vertrouwen op God."}]},
-{"title":"De tempelbelasting","ref":"Mattheüs 17:24-27","icon":"fish","place":"Kapernaum","visual":"none","beats":[
-{"k":"text","text":"In Kapernaüm vragen ontvangers van de tempelbelasting aan Petrus of zijn Meester die betaalt."},
-{"k":"text","text":"Jezus vraagt hem: koningen laten toch niet hun eigen zonen betalen? De zonen zijn dus vrij."},
-{"k":"text","text":"Toch wil Hij niemand ergernis geven. Petrus moet vissen. In de bek van de eerste vis zal hij een munt vinden voor hen beiden."}]}]},
-{"t":"order","stage":"Verhaallijn","id":"boek-mattheus_17_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Jezus straalt op de berg","Een stem spreekt uit de wolk","Een vader vraagt hulp voor zijn zoon","Er wordt gevraagd om tempelbelasting"],"exp":"De berg (2), de stem (5), de zieke jongen (14-18) en de belasting (24-27).","passage":{"chapter":17,"from":1,"to":27}},
-{"t":"read","stage":"Lezen","wise":"Let op het verschil tussen het licht boven op de berg en de nood die beneden wacht.","passages":[{"chapter":17,"from":1,"to":8},{"chapter":17,"from":14,"to":18}]},
-{"t":"mc","stage":"Begrip","id":"boek-mattheus_17_wie","kind":"Wie is het?","q":"Over wie spreekt Jezus als Hij zegt dat Elia al gekomen is?","options":["Johannes de Doper","Petrus","De vader van de jongen"],"answer":0,"exp":"De leerlingen begrijpen dat Jezus Johannes de Doper bedoelt (17:13).","passage":{"chapter":17,"from":12,"to":13}},
-{"t":"mc","stage":"Begrip","id":"boek-mattheus_17_vrij","kind":"Denkvraag","q":"Waarom betaalt Jezus toch, hoewel de zonen vrij zijn?","options":["Hij is bang voor gevangenisstraf","Hij wil niet onnodig aanstoot geven","Hij is verplicht omdat Hij geen Zoon is"],"answer":1,"exp":"Hij ziet af van zijn vrijheid om anderen niet voor het hoofd te stoten (17:27).","passage":{"chapter":17,"from":26,"to":27}},
-{"t":"match","stage":"Begrip","id":"boek-mattheus_17_koppel","pairs":[["Petrus","wil tenten bouwen"],["De wolk","daaruit klinkt een stem"],["Mosterdzaad","beeld voor een klein geloof"]],"exp":"Petrus (4), de wolk (5) en het zaadje (20).","passage":{"chapter":17,"from":4,"to":20}},
-{"t":"info","stage":"Verdieping","title":"Luister naar Hem","body":"Mozes had beloofd dat God een profeet zou laten opstaan naar wie het volk moest luisteren. Veel uitleggers horen dat terug in de stem uit de wolk.","passages":[{"book":"Deuteronomium","chapter":18,"from":15,"to":15}]},
-{"t":"reflect","stage":"Verdieping","q":"Petrus wilde het mooie moment vasthouden. Welk moment zou jij graag hebben vastgehouden?"}]}
+{
+ "title": "Op de berg en eronder",
+ "chapter": 17,
+ "book": "Mattheüs",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Na de eerste aankondiging",
+   "body": "Jezus heeft net verteld dat Hij zal lijden. Nu krijgen drie leerlingen iets te zien van zijn heerlijkheid, zijn hemelse glans.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Drie getuigen",
+     "value": "Petrus, Jakobus en Johannes gaan mee"
+    },
+    {
+     "icon": "scroll",
+     "label": "Mozes",
+     "value": "Door hem gaf God de wet aan Israël"
+    },
+    {
+     "icon": "warning",
+     "label": "Elia",
+     "value": "Een grote profeet, die volgens de belofte terug zou komen"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Een nieuw deel begint",
+   "body": "Het optreden in Galilea loopt ten einde. De weg gaat nu richting Jeruzalem.",
+   "current": 3,
+   "parts": [
+    {
+     "icon": "star",
+     "title": "Geboorte en begin",
+     "range": "1-4",
+     "desc": "Geboorte, doop en verzoeking."
+    },
+    {
+     "icon": "mountain",
+     "title": "De Bergrede",
+     "range": "5-7",
+     "desc": "Jezus' onderwijs op de berg."
+    },
+    {
+     "icon": "water",
+     "title": "In Galilea",
+     "range": "8-16",
+     "desc": "Wonderen, gelijkenissen en de vraag wie Hij is."
+    },
+    {
+     "icon": "road",
+     "title": "Naar Jeruzalem",
+     "range": "17-25",
+     "desc": "Onderweg en in de stad onderwijst Jezus."
+    },
+    {
+     "icon": "cross",
+     "title": "Lijden en opstanding",
+     "range": "26-28",
+     "desc": "Het kruis, het lege graf en de opdracht."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-mattheus_17_context",
+   "kind": "Meerkeuze",
+   "q": "Welke drie leerlingen neemt Jezus mee de berg op?",
+   "options": [
+    "Mattheüs, Thomas en Filippus",
+    "Petrus, Jakobus en Johannes",
+    "Andreas, Judas en Simon"
+   ],
+   "answer": 1,
+   "exp": "Alleen Petrus, Jakobus en Johannes gaan mee (17:1).",
+   "passage": {
+    "chapter": 17,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Mattheüs 17",
+   "scenes": [
+    {
+     "title": "Stralend als de zon",
+     "ref": "Mattheüs 17:1-4",
+     "icon": "mountain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Op een hoge berg verandert Jezus voor hun ogen. Zijn gezicht straalt als de zon en zijn kleren worden wit als licht."
+      },
+      {
+       "k": "text",
+       "text": "Mozes en Elia verschijnen en spreken met Hem. Petrus vindt het goed om daar te zijn en wil drie tenten maken."
+      }
+     ]
+    },
+    {
+     "title": "Een stem uit de wolk",
+     "ref": "Mattheüs 17:5-13",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een heldere wolk komt over hen. Een stem noemt Jezus zijn geliefde Zoon en zegt dat ze naar Hem moeten luisteren."
+      },
+      {
+       "k": "text",
+       "text": "De leerlingen vallen van schrik op de grond. Jezus raakt hen aan en zegt dat ze niet bang hoeven te zijn. Dan zien ze alleen Jezus nog."
+      },
+      {
+       "k": "ask",
+       "q": "Wat moeten de leerlingen volgens de stem doen?",
+       "options": [
+        "Naar Jezus luisteren",
+        "Drie tenten bouwen",
+        "Op de berg blijven wonen"
+       ],
+       "answer": 0,
+       "reply": "Mozes en Elia verdwijnen uit beeld. De aandacht gaat naar de Zoon."
+      },
+      {
+       "k": "text",
+       "text": "Onderweg naar beneden mogen ze er nog niets over vertellen. Jezus zegt dat Elia al gekomen is: ze begrijpen dat Hij Johannes de Doper bedoelt."
+      }
+     ]
+    },
+    {
+     "title": "Beneden aan de berg",
+     "ref": "Mattheüs 17:14-23",
+     "icon": "heal",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een vader knielt voor Jezus. Zijn zoon lijdt aan zware aanvallen en de leerlingen konden hem niet genezen. Jezus geneest het kind."
+      },
+      {
+       "k": "text",
+       "text": "De leerlingen vragen waarom het hun niet lukte. Jezus noemt hun te weinig geloof. Geloof zo klein als een mosterdzaadje kan al een berg verzetten."
+      },
+      {
+       "k": "text",
+       "text": "In Galilea zegt Hij opnieuw dat Hij gedood zal worden en op de derde dag zal opstaan. De leerlingen worden heel verdrietig."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom konden de leerlingen de jongen niet helpen?",
+       "options": [
+        "De vader wilde dat niet",
+        "Hun geloof was te klein",
+        "Ze waren te laat"
+       ],
+       "answer": 1,
+       "reply": "Jezus wijst niet op een techniek, maar op vertrouwen op God."
+      }
+     ]
+    },
+    {
+     "title": "De tempelbelasting",
+     "ref": "Mattheüs 17:24-27",
+     "icon": "fish",
+     "place": "Kapernaum",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "In Kapernaüm vragen ontvangers van de tempelbelasting aan Petrus of zijn Meester die betaalt."
+      },
+      {
+       "k": "text",
+       "text": "Jezus vraagt hem: koningen laten toch niet hun eigen zonen betalen? De zonen zijn dus vrij."
+      },
+      {
+       "k": "text",
+       "text": "Toch wil Hij niemand ergernis geven. Petrus moet vissen. In de bek van de eerste vis zal hij een munt vinden voor hen beiden."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-mattheus_17_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Jezus straalt op de berg",
+    "Een stem spreekt uit de wolk",
+    "Een vader vraagt hulp voor zijn zoon",
+    "Er wordt gevraagd om tempelbelasting"
+   ],
+   "exp": "De berg (2), de stem (5), de zieke jongen (14-18) en de belasting (24-27).",
+   "passage": {
+    "chapter": 17,
+    "from": 1,
+    "to": 27
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op het verschil tussen het licht boven op de berg en de nood die beneden wacht.",
+   "passages": [
+    {
+     "chapter": 17,
+     "from": 1,
+     "to": 8
+    },
+    {
+     "chapter": 17,
+     "from": 14,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_17_wie",
+   "kind": "Wie is het?",
+   "q": "Over wie spreekt Jezus als Hij zegt dat Elia al gekomen is?",
+   "options": [
+    "Johannes de Doper",
+    "Petrus",
+    "De vader van de jongen"
+   ],
+   "answer": 0,
+   "exp": "De leerlingen begrijpen dat Jezus Johannes de Doper bedoelt (17:13).",
+   "passage": {
+    "chapter": 17,
+    "from": 12,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_17_vrij",
+   "kind": "Denkvraag",
+   "q": "Waarom betaalt Jezus toch, hoewel de zonen vrij zijn?",
+   "options": [
+    "Hij is bang voor gevangenisstraf",
+    "Hij wil niet onnodig aanstoot geven",
+    "Hij is verplicht omdat Hij geen Zoon is"
+   ],
+   "answer": 1,
+   "exp": "Hij ziet af van zijn vrijheid om anderen niet voor het hoofd te stoten (17:27).",
+   "passage": {
+    "chapter": 17,
+    "from": 26,
+    "to": 27
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_17_wo",
+   "kind": "Waar of onwaar",
+   "q": "Na de stem uit de wolk zien de leerlingen Mozes, Elia en Jezus nog bij elkaar.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Als zij opkijken, zien ze alleen Jezus (17:8).",
+   "passage": {
+    "chapter": 17,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-mattheus_17_koppel",
+   "pairs": [
+    [
+     "Petrus",
+     "wil tenten bouwen"
+    ],
+    [
+     "De wolk",
+     "daaruit klinkt een stem"
+    ],
+    [
+     "Mosterdzaad",
+     "beeld voor een klein geloof"
+    ]
+   ],
+   "exp": "Petrus (4), de wolk (5) en het zaadje (20).",
+   "passage": {
+    "chapter": 17,
+    "from": 4,
+    "to": 20
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Luister naar Hem",
+   "body": "Mozes had beloofd dat God een profeet zou laten opstaan naar wie het volk moest luisteren. Veel uitleggers horen dat terug in de stem uit de wolk.",
+   "passages": [
+    {
+     "book": "Deuteronomium",
+     "chapter": 18,
+     "from": 15,
+     "to": 15
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Petrus wilde het mooie moment vasthouden. Welk moment zou jij graag hebben vastgehouden?"
+  }
+ ]
+}

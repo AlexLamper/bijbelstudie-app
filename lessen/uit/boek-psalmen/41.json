@@ -1,0 +1,38 @@
+{"title":"Verraden door een vriend","chapter":41,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Het slot van het eerste boek","body":"De Psalmen zijn verdeeld in vijf boeken. Psalm 41 sluit het eerste af. De dichter is ziek en merkt wie hem echt trouw is.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van David"},
+  {"icon":"heal","label":"Nood","value":"Een ziekbed en kwaadsprekende mensen"},
+  {"icon":"book","label":"Slot","value":"Een lofprijzing met een dubbel amen"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_41_context","kind":"Meerkeuze","q":"Welke plaats heeft Psalm 41 in het boek Psalmen?","options":["Het is het begin van alle psalmen","Het is de afsluiting van het eerste boek","Het is het laatste lied van de bundel"],"answer":1,"exp":"De lofprijzing aan het slot markeert het einde van boek I.","passage":{"chapter":41,"from":14,"to":14}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 41","scenes":[
+  {"title":"Oog voor de zwakke","ref":"Psalm 41:2-4","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"verse","passage":{"chapter":41,"from":2,"to":2}},
+   {"k":"text","text":"Gelukkig is wie met aandacht omgaat met iemand die het moeilijk heeft."},
+   {"k":"text","text":"Zo iemand mag rekenen op Gods hulp, ook als hij zelf ziek op bed ligt."},
+   {"k":"ask","q":"Wie noemt de psalm aan het begin gelukkig?","options":["Wie omziet naar iemand in ellende","Wie nooit ziek wordt","Wie veel vrienden heeft met invloed"],"answer":0,"reply":"Zorg voor een zwakke telt bij God."}]},
+  {"title":"Genees mij","ref":"Psalm 41:5","icon":"heal","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu spreekt de dichter over zichzelf. Hij vraagt om genade en genezing."},
+   {"k":"verse","passage":{"chapter":41,"from":5,"to":5}},
+   {"k":"text","text":"Hij verbergt niet dat hij tegen God gezondigd heeft."}]},
+  {"title":"Gefluister rond het bed","ref":"Psalm 41:6-9","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Zijn vijanden vragen wanneer hij eindelijk zal sterven."},
+   {"k":"text","text":"Wie op bezoek komt, praat onoprecht, verzamelt slechte dingen en vertelt die buiten verder."},
+   {"k":"verse","passage":{"chapter":41,"from":8,"to":9}},
+   {"k":"ask","q":"Wat doet de bezoeker met wat hij bij het ziekbed ziet?","options":["Hij houdt het als een geheim voor zich","Hij gaat er een arts mee zoeken","Hij brengt het buiten rond als kwaadspreken"],"answer":2,"reply":"Zijn bezoek is geen troost. Het is nieuwsgierigheid met kwade bedoelingen."}]},
+  {"title":"Zelfs mijn vriend","ref":"Psalm 41:10","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan komt het ergste. Ook iemand die hij vertrouwde, keert zich tegen hem."},
+   {"k":"verse","passage":{"chapter":41,"from":10,"to":10}},
+   {"k":"text","text":"Samen eten was een teken van trouw en vriendschap. De hiel opheffen is een beeld van verraad."}]},
+  {"title":"Richt mij op","ref":"Psalm 41:11-14","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter vraagt God hem weer overeind te helpen, zodat hij het hun kan vergelden."},
+   {"k":"text","text":"Hij is er zeker van dat God hem vasthoudt en voor altijd bij zich laat staan."},
+   {"k":"verse","passage":{"chapter":41,"from":14,"to":14}},
+   {"k":"text","text":"Met dit amen, dat betekent 'zo is het', eindigt het eerste boek."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_41_volgorde","q":"Zet de stappen van de psalm in de goede volgorde","items":["Geluk voor wie omziet naar zwakken","Gebed om genezing","Verraad door een vertrouwde vriend","Lof aan de God van Israël"],"exp":"Van het begin (2) via gebed (5) en verraad (10) naar lof (14).","passage":{"chapter":41,"from":2,"to":14}},
+ {"t":"read","stage":"Lezen","wise":"Zet het begin naast de bezoekers: wie ziet echt om naar de zieke?","passages":[{"chapter":41,"from":2,"to":14}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_41_brood","kind":"Denkvraag","q":"Waarom is het verraad van die ene man zo pijnlijk?","options":["Omdat hij een onbekende was","Omdat hij een vertrouwde tafelgenoot was","Omdat hij een arts was"],"answer":1,"exp":"Het was een vriend die zijn brood at (41:10).","passage":{"chapter":41,"from":10,"to":10}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_41_waar","kind":"Waar of onwaar","q":"De dichter zegt dat hij nooit iets verkeerd heeft gedaan.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij belijdt dat hij tegen God gezondigd heeft (41:5).","passage":{"chapter":41,"from":5,"to":5}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_41_zeker","kind":"Meerkeuze","q":"Waaraan weet de dichter dat God hem goedgezind is?","options":["Zijn vijand zal niet over hem juichen","Hij zal nooit meer ziek worden","Iedereen wordt nu zijn vriend"],"answer":0,"exp":"God laat de vijand niet het laatste woord (41:12).","passage":{"chapter":41,"from":12,"to":12}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_41_koppel","pairs":[["Ellendige","iemand die het zwaar heeft"],["Brood eten","teken van vriendschap"],["Amen","zo is het"]],"exp":"Woorden die helpen om de psalm te begrijpen (41:2, 10, 14).","passage":{"chapter":41,"from":2,"to":14}},
+ {"t":"info","stage":"Verdieping","title":"Aan tafel met Jezus","body":"Volgens Johannes haalt Jezus bij de laatste maaltijd deze psalm aan: wie Zijn brood eet, keert zich tegen Hem. Daarmee wijst Hij op het verraad van Judas.","passages":[{"book":"Johannes","chapter":13,"from":18,"to":18}]},
+ {"t":"reflect","stage":"Verdieping","q":"Wie in jouw omgeving heeft nu aandacht nodig, en wat zou je kunnen doen?"}]}

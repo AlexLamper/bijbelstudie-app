@@ -1,0 +1,311 @@
+{
+ "title": "De laatsten en de eersten",
+ "chapter": 20,
+ "book": "Mattheüs",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Loon en aanzien",
+   "body": "Vlak hiervoor zei Jezus dat veel eersten laatsten worden. Nu legt Hij dat uit met een verhaal en met zijn eigen voorbeeld.",
+   "facts": [
+    {
+     "icon": "grain",
+     "label": "Dagloner",
+     "value": "Iemand die per dag werd ingehuurd en betaald"
+    },
+    {
+     "icon": "scroll",
+     "label": "Penning",
+     "value": "Een zilveren munt: het gewone loon voor een dag werk"
+    },
+    {
+     "icon": "road",
+     "label": "Onderweg",
+     "value": "Jezus en zijn leerlingen gaan naar Jeruzalem"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-mattheus_20_context",
+   "kind": "Meerkeuze",
+   "q": "Wat was een dagloner?",
+   "options": [
+    "Een priester die elke dag offert",
+    "Iemand die per dag werk zoekt en betaald krijgt",
+    "Een soldaat die de weg bewaakt"
+   ],
+   "answer": 1,
+   "exp": "Zulke arbeiders wachtten op de markt tot iemand hen huurde (20:3).",
+   "passage": {
+    "chapter": 20,
+    "from": 1,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Mattheüs 20",
+   "scenes": [
+    {
+     "title": "Werkers in de wijngaard",
+     "ref": "Mattheüs 20:1-16",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een heer huurt 's morgens vroeg werkers voor zijn wijngaard, voor een penning per dag. Later op de dag huurt hij er nog meer, tot vlak voor de avond."
+      },
+      {
+       "k": "text",
+       "text": "Bij het uitbetalen begint hij bij de laatsten. Zij krijgen een hele penning. De eersten denken dat zij meer zullen krijgen, maar ontvangen hetzelfde."
+      },
+      {
+       "k": "text",
+       "text": "Ze mopperen. De heer zegt dat hij hun niets tekortdoet: dit was de afspraak. Mag hij niet goed zijn voor anderen?"
+      },
+      {
+       "k": "ask",
+       "q": "Waarom mopperen de eerste werkers?",
+       "options": [
+        "De ander krijgt evenveel als zij",
+        "Zij krijgen minder dan was afgesproken",
+        "Zij worden niet betaald"
+       ],
+       "answer": 0,
+       "reply": "Zij krijgen precies wat beloofd was. Het steekt dat de heer zo ruim is voor anderen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 20,
+        "from": 15,
+        "to": 15
+       }
+      }
+     ]
+    },
+    {
+     "title": "Op weg naar Jeruzalem",
+     "ref": "Mattheüs 20:17-19",
+     "icon": "cross",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus neemt de twaalf apart. Hij zegt dat Hij in Jeruzalem ter dood veroordeeld zal worden."
+      },
+      {
+       "k": "text",
+       "text": "Ze zullen Hem aan de heidenen overleveren, die Hem bespotten, geselen en kruisigen. Op de derde dag zal Hij opstaan."
+      }
+     ]
+    },
+    {
+     "title": "De beste plaatsen",
+     "ref": "Mattheüs 20:20-28",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De moeder van Jakobus en Johannes vraagt of haar zonen naast Jezus mogen zitten in zijn koninkrijk."
+      },
+      {
+       "k": "text",
+       "text": "Jezus vraagt of zij zijn beker kunnen drinken, een beeld voor het lijden. Zij zeggen ja. De plaatsen naast Hem geeft de Vader."
+      },
+      {
+       "k": "text",
+       "text": "De andere tien zijn boos. Jezus zegt: heersers van de volken spelen de baas, maar zo mag het bij jullie niet zijn. Wie groot wil zijn, moet dienen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 20,
+        "from": 28,
+        "to": 28
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waarvoor is Jezus volgens zijn eigen woorden gekomen?",
+       "options": [
+        "Om over de volken te heersen",
+        "Om te dienen en zijn leven te geven",
+        "Om de beste plaatsen te verdelen"
+       ],
+       "answer": 1,
+       "reply": "Hij noemt zijn leven een losprijs: de prijs om velen vrij te maken."
+      }
+     ]
+    },
+    {
+     "title": "Twee blinden bij Jericho",
+     "ref": "Mattheüs 20:29-34",
+     "icon": "heal",
+     "place": "Jericho",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Als Jezus Jericho uitgaat, zitten er twee blinde mannen langs de weg. Ze roepen Hem om medelijden en noemen Hem Zoon van David."
+      },
+      {
+       "k": "text",
+       "text": "De menigte wil hen stil hebben, maar ze roepen nog harder. Jezus blijft staan en vraagt wat ze willen."
+      },
+      {
+       "k": "text",
+       "text": "Ze willen kunnen zien. Jezus is met hen begaan, raakt hun ogen aan en ze zien. Daarna volgen ze Hem."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "De laatste etappe",
+   "focus": [
+    "Jericho",
+    "Jeruzalem"
+   ],
+   "notes": {
+    "Jericho": "Bij deze stad geneest Jezus twee blinde mannen (20:29-34).",
+    "Jeruzalem": "Het doel van de reis, waar Jezus zal lijden (20:18)."
+   },
+   "tasks": [
+    {
+     "q": "Bij welke stad zitten de twee blinden langs de weg?",
+     "place": "Jericho",
+     "exp": "Het gebeurt als Jezus uit Jericho vertrekt (20:29-30)."
+    },
+    {
+     "q": "Waar zal Jezus ter dood veroordeeld worden?",
+     "place": "Jeruzalem",
+     "exp": "Jezus zegt dat ze daarvoor naar Jeruzalem gaan (20:18)."
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vergelijk wat de twee broers vragen met wat de twee blinden vragen. Jezus stelt beide keren bijna dezelfde vraag.",
+   "passages": [
+    {
+     "chapter": 20,
+     "from": 20,
+     "to": 34
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_20_heer",
+   "kind": "Denkvraag",
+   "q": "Wat laat de heer van de wijngaard vooral zien?",
+   "options": [
+    "Dat hij niet kan rekenen",
+    "Dat hij goed en ruimhartig wil zijn",
+    "Dat wie later komt, harder werkt"
+   ],
+   "answer": 1,
+   "exp": "Hij geeft de laatsten meer dan zij konden verwachten, zonder de eersten tekort te doen (20:13-15).",
+   "passage": {
+    "chapter": 20,
+    "from": 13,
+    "to": 15
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_20_groot",
+   "kind": "Meerkeuze",
+   "q": "Hoe word je volgens Jezus groot?",
+   "options": [
+    "Door anderen te dienen",
+    "Door als eerste om een plaats te vragen",
+    "Door de baas te spelen"
+   ],
+   "answer": 0,
+   "exp": "Bij zijn leerlingen gaat het andersom dan bij de heersers van de volken (20:26-27).",
+   "passage": {
+    "chapter": 20,
+    "from": 25,
+    "to": 27
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_20_wo",
+   "kind": "Waar of onwaar",
+   "q": "De werkers die het eerst begonnen, krijgen minder dan was afgesproken.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Zij krijgen de afgesproken penning (20:10, 13).",
+   "passage": {
+    "chapter": 20,
+    "from": 10,
+    "to": 13
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-mattheus_20_koppel",
+   "pairs": [
+    [
+     "De eerste werkers",
+     "mopperen over het loon"
+    ],
+    [
+     "De moeder",
+     "vraagt eer voor haar zonen"
+    ],
+    [
+     "De blinden",
+     "vragen om medelijden"
+    ]
+   ],
+   "exp": "Werkers (11), moeder (20-21) en blinden (30).",
+   "passage": {
+    "chapter": 20,
+    "from": 11,
+    "to": 30
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een losprijs voor velen",
+   "body": "Een losprijs werd betaald om een slaaf of gevangene vrij te krijgen. Jezus gebruikt dat beeld voor zijn dood. Veel christenen horen hier ook Jesaja over de dienaar die lijdt voor velen.",
+   "passages": [
+    {
+     "book": "Jesaja",
+     "chapter": 53,
+     "from": 11,
+     "to": 12
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wanneer vond jij het lastig dat iemand anders iets goeds kreeg? Wat speelde er toen?"
+  }
+ ]
+}

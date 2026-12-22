@@ -1,35 +1,291 @@
-{"title":"Klein zijn en vergeven","chapter":18,"book":"Mattheüs","steps":[
-{"t":"info","stage":"Context","title":"Hoe ga je met elkaar om?","body":"Dit is de vierde grote toespraak in Mattheüs. Jezus spreekt tot zijn leerlingen over hun onderlinge leven.","facts":[
-{"icon":"family","label":"Onderwerp","value":"Nederigheid, zorg voor elkaar en vergeving"},
-{"icon":"question","label":"Aanleiding","value":"De vraag wie het belangrijkst is"},
-{"icon":"people","label":"Gemeente","value":"De gemeenschap van mensen die bij Jezus horen"}]},
-{"t":"mc","stage":"Context","id":"boek-mattheus_18_context","kind":"Meerkeuze","q":"Met welke vraag van de leerlingen begint dit hoofdstuk?","options":["Wanneer de tempel wordt verwoest","Wie de meeste is in het koninkrijk","Hoe zij moeten bidden"],"answer":1,"exp":"De leerlingen willen weten wie het belangrijkst is (18:1).","passage":{"chapter":18,"from":1,"to":1}},
-{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Mattheüs 18","scenes":[
-{"title":"Een kind in het midden","ref":"Mattheüs 18:1-9","icon":"family","place":null,"visual":"none","beats":[
-{"k":"text","text":"Jezus zet een kind midden tussen hen. Wie niet verandert en wordt als een kind, komt het koninkrijk niet binnen."},
-{"k":"text","text":"Een kind had toen weinig aanzien. Wie zich klein maakt, is juist de grootste."},
-{"k":"text","text":"Jezus waarschuwt scherp tegen wie een eenvoudige gelovige ten val brengt. In sterke beelden zegt Hij: doe alles weg wat jou tot kwaad brengt."},
-{"k":"ask","q":"Wie is volgens Jezus de grootste?","options":["Wie zich klein maakt, zoals een kind","Wie het langst bij Hem is","Wie de meeste regels kent"],"answer":0,"reply":"Jezus draait de rangorde om. Het gaat niet om aanzien."}]},
-{"title":"Het afgedwaalde schaap","ref":"Mattheüs 18:10-14","icon":"search","place":null,"visual":"none","beats":[
-{"k":"text","text":"Niemand mag neerkijken op deze kleinen. Stel dat iemand honderd schapen heeft en er dwaalt er een weg."},
-{"k":"text","text":"Dan laat hij de andere achter en gaat zoeken. Vindt hij het, dan is hij er heel blij mee."},
-{"k":"verse","passage":{"chapter":18,"from":14,"to":14}}]},
-{"title":"Als iemand verkeerd doet","ref":"Mattheüs 18:15-20","icon":"people","place":null,"visual":"none","beats":[
-{"k":"text","text":"Doet een broeder of zuster je kwaad, spreek hem dan eerst onder vier ogen aan. Luistert hij, dan heb je hem teruggewonnen."},
-{"k":"text","text":"Lukt dat niet, neem dan een of twee anderen mee. Pas daarna komt de zaak bij de gemeente."},
-{"k":"text","text":"Jezus belooft: waar twee of drie in zijn naam bij elkaar zijn, is Hij in hun midden."},
-{"k":"ask","q":"Wat is de eerste stap als iemand jou kwaad doet?","options":["Het aan iedereen vertellen","Met hem alleen praten","Meteen naar de gemeente gaan"],"answer":1,"reply":"Zo krijgt de ander de kans om het goed te maken zonder voor schut te staan."}]},
-{"title":"De schuld van de knecht","ref":"Mattheüs 18:21-35","icon":"heart","place":null,"visual":"none","beats":[
-{"k":"text","text":"Petrus vraagt of zeven keer vergeven genoeg is. Jezus noemt een veel groter getal: tel dus niet. Dan vertelt Hij over een koning."},
-{"k":"text","text":"Een knecht heeft een schuld die hij nooit kan betalen. Hij smeekt om geduld. De koning krijgt medelijden en scheldt alles kwijt."},
-{"k":"text","text":"Buiten grijpt die knecht een collega om een klein bedrag en laat hem opsluiten. De koning hoort het, wordt boos en straft hem."},
-{"k":"text","text":"Jezus zegt dat zijn Vader zo zal doen met wie niet van harte vergeeft."}]}]},
-{"t":"read","stage":"Lezen","wise":"Vergelijk in het verhaal wat de knecht zelf krijgt met wat hij aan de ander geeft.","passages":[{"chapter":18,"from":1,"to":4},{"chapter":18,"from":23,"to":33}]},
-{"t":"mc","stage":"Begrip","id":"boek-mattheus_18_schaap","kind":"Meerkeuze","q":"Wat wil Jezus met het verhaal over het schaap zeggen?","options":["Dat herders goed moeten leren tellen","Dat God niet wil dat ook maar een van de kleinen verloren gaat","Dat een schaap meer waard is dan een mens"],"answer":1,"exp":"Elk van de kleinen telt voor de Vader (18:14).","passage":{"chapter":18,"from":12,"to":14}},
-{"t":"mc","stage":"Begrip","id":"boek-mattheus_18_knecht","kind":"Denkvraag","q":"Waarom is het gedrag van de knecht zo erg?","options":["Hij kreeg zelf veel kwijtgescholden en gunde een ander niets","Hij had nooit geld van de koning mogen lenen","Hij vroeg de koning om geduld"],"answer":0,"exp":"De koning had verwacht dat hij ook medelijden zou hebben (18:33).","passage":{"chapter":18,"from":32,"to":33}},
-{"t":"match","stage":"Begrip","id":"boek-mattheus_18_koppel","pairs":[["Een kind","voorbeeld van klein willen zijn"],["Honderd schapen","een wordt gezocht"],["De koning","scheldt een enorme schuld kwijt"]],"exp":"Met een kind, een herder en een koning maakt Jezus zijn les zichtbaar.","passage":{"chapter":18,"from":2,"to":27}},
-{"t":"mc","stage":"Begrip","id":"boek-mattheus_18_wo","kind":"Waar of onwaar","q":"Volgens Jezus is zeven keer vergeven de uiterste grens.","options":["Waar","Onwaar"],"answer":1,"exp":"Jezus noemt een veel hoger getal: vergeven houd je niet bij (18:22).","passage":{"chapter":18,"from":21,"to":22}},
-{"t":"info","stage":"Verdieping","title":"Een onbetaalbaar bedrag","body":"Een talent was een heel groot bedrag, en de knecht heeft er duizenden. Daarnaast zijn de honderd penningen van zijn collega klein, al was het nog wel maandenlang loon.","facts":[
-{"icon":"scroll","label":"Zijn schuld","value":"Zoveel dat terugbetalen onmogelijk is"},
-{"icon":"hand","label":"Schuld van de ander","value":"Ongeveer honderd dagen werk"}]},
-{"t":"reflect","stage":"Verdieping","q":"Vergeven is niet altijd snel of makkelijk. Wat maakt het voor jou moeilijk, en wat helpt?"}]}
+{
+ "title": "Klein zijn en vergeven",
+ "chapter": 18,
+ "book": "Mattheüs",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Hoe ga je met elkaar om?",
+   "body": "Dit is de vierde grote toespraak in Mattheüs. Jezus spreekt tot zijn leerlingen over hun onderlinge leven.",
+   "facts": [
+    {
+     "icon": "family",
+     "label": "Onderwerp",
+     "value": "Nederigheid, zorg voor elkaar en vergeving"
+    },
+    {
+     "icon": "question",
+     "label": "Aanleiding",
+     "value": "De vraag wie het belangrijkst is"
+    },
+    {
+     "icon": "people",
+     "label": "Gemeente",
+     "value": "De gemeenschap van mensen die bij Jezus horen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-mattheus_18_context",
+   "kind": "Meerkeuze",
+   "q": "Met welke vraag van de leerlingen begint dit hoofdstuk?",
+   "options": [
+    "Wanneer de tempel wordt verwoest",
+    "Wie de meeste is in het koninkrijk",
+    "Hoe zij moeten bidden"
+   ],
+   "answer": 1,
+   "exp": "De leerlingen willen weten wie het belangrijkst is (18:1).",
+   "passage": {
+    "chapter": 18,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Mattheüs 18",
+   "scenes": [
+    {
+     "title": "Een kind in het midden",
+     "ref": "Mattheüs 18:1-9",
+     "icon": "family",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus zet een kind midden tussen hen. Wie niet verandert en wordt als een kind, komt het koninkrijk niet binnen."
+      },
+      {
+       "k": "text",
+       "text": "Een kind had toen weinig aanzien. Wie zich klein maakt, is juist de grootste."
+      },
+      {
+       "k": "text",
+       "text": "Jezus waarschuwt scherp tegen wie een eenvoudige gelovige ten val brengt. In sterke beelden zegt Hij: doe alles weg wat jou tot kwaad brengt."
+      },
+      {
+       "k": "ask",
+       "q": "Wie is volgens Jezus de grootste?",
+       "options": [
+        "Wie zich klein maakt, zoals een kind",
+        "Wie het langst bij Hem is",
+        "Wie de meeste regels kent"
+       ],
+       "answer": 0,
+       "reply": "Jezus draait de rangorde om. Het gaat niet om aanzien."
+      }
+     ]
+    },
+    {
+     "title": "Het afgedwaalde schaap",
+     "ref": "Mattheüs 18:10-14",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Niemand mag neerkijken op deze kleinen. Stel dat iemand honderd schapen heeft en er dwaalt er een weg."
+      },
+      {
+       "k": "text",
+       "text": "Dan laat hij de andere achter en gaat zoeken. Vindt hij het, dan is hij er heel blij mee."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 18,
+        "from": 14,
+        "to": 14
+       }
+      }
+     ]
+    },
+    {
+     "title": "Als iemand verkeerd doet",
+     "ref": "Mattheüs 18:15-20",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Doet een broeder of zuster je kwaad, spreek hem dan eerst onder vier ogen aan. Luistert hij, dan heb je hem teruggewonnen."
+      },
+      {
+       "k": "text",
+       "text": "Lukt dat niet, neem dan een of twee anderen mee. Pas daarna komt de zaak bij de gemeente."
+      },
+      {
+       "k": "text",
+       "text": "Jezus belooft: waar twee of drie in zijn naam bij elkaar zijn, is Hij in hun midden."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is de eerste stap als iemand jou kwaad doet?",
+       "options": [
+        "Het aan iedereen vertellen",
+        "Met hem alleen praten",
+        "Meteen naar de gemeente gaan"
+       ],
+       "answer": 1,
+       "reply": "Zo krijgt de ander de kans om het goed te maken zonder voor schut te staan."
+      }
+     ]
+    },
+    {
+     "title": "De schuld van de knecht",
+     "ref": "Mattheüs 18:21-35",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Petrus vraagt of zeven keer vergeven genoeg is. Jezus noemt een veel groter getal: tel dus niet. Dan vertelt Hij over een koning."
+      },
+      {
+       "k": "text",
+       "text": "Een knecht heeft een schuld die hij nooit kan betalen. Hij smeekt om geduld. De koning krijgt medelijden en scheldt alles kwijt."
+      },
+      {
+       "k": "text",
+       "text": "Buiten grijpt die knecht een collega om een klein bedrag en laat hem opsluiten. De koning hoort het, wordt boos en straft hem."
+      },
+      {
+       "k": "text",
+       "text": "Jezus zegt dat zijn Vader zo zal doen met wie niet van harte vergeeft."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vergelijk in het verhaal wat de knecht zelf krijgt met wat hij aan de ander geeft.",
+   "passages": [
+    {
+     "chapter": 18,
+     "from": 1,
+     "to": 4
+    },
+    {
+     "chapter": 18,
+     "from": 23,
+     "to": 33
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_18_schaap",
+   "kind": "Meerkeuze",
+   "q": "Wat wil Jezus met het verhaal over het schaap zeggen?",
+   "options": [
+    "Dat herders goed moeten leren tellen",
+    "Dat God niet wil dat ook maar een van de kleinen verloren gaat",
+    "Dat een schaap meer waard is dan een mens"
+   ],
+   "answer": 1,
+   "exp": "Elk van de kleinen telt voor de Vader (18:14).",
+   "passage": {
+    "chapter": 18,
+    "from": 12,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_18_knecht",
+   "kind": "Denkvraag",
+   "q": "Waarom is het gedrag van de knecht zo erg?",
+   "options": [
+    "Hij kreeg zelf veel kwijtgescholden en gunde een ander niets",
+    "Hij had nooit geld van de koning mogen lenen",
+    "Hij vroeg de koning om geduld"
+   ],
+   "answer": 0,
+   "exp": "De koning had verwacht dat hij ook medelijden zou hebben (18:33).",
+   "passage": {
+    "chapter": 18,
+    "from": 32,
+    "to": 33
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-mattheus_18_koppel",
+   "pairs": [
+    [
+     "Een kind",
+     "voorbeeld van klein willen zijn"
+    ],
+    [
+     "Honderd schapen",
+     "een wordt gezocht"
+    ],
+    [
+     "De koning",
+     "scheldt een enorme schuld kwijt"
+    ]
+   ],
+   "exp": "Met een kind, een herder en een koning maakt Jezus zijn les zichtbaar.",
+   "passage": {
+    "chapter": 18,
+    "from": 2,
+    "to": 27
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_18_wo",
+   "kind": "Waar of onwaar",
+   "q": "Volgens Jezus is zeven keer vergeven de uiterste grens.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Jezus noemt een veel hoger getal: vergeven houd je niet bij (18:22).",
+   "passage": {
+    "chapter": 18,
+    "from": 21,
+    "to": 22
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een onbetaalbaar bedrag",
+   "body": "Een talent was een heel groot bedrag, en de knecht heeft er duizenden. Daarnaast zijn de honderd penningen van zijn collega klein, al was het nog wel maandenlang loon.",
+   "facts": [
+    {
+     "icon": "scroll",
+     "label": "Zijn schuld",
+     "value": "Zoveel dat terugbetalen onmogelijk is"
+    },
+    {
+     "icon": "hand",
+     "label": "Schuld van de ander",
+     "value": "Ongeveer honderd dagen werk"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Vergeven is niet altijd snel of makkelijk. Wat maakt het voor jou moeilijk, en wat helpt?"
+  }
+ ]
+}
