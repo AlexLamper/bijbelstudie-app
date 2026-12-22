@@ -12,7 +12,7 @@
   {"title":"Mensen zonder ontzag","ref":"Psalm 54:5","icon":"warning","place":null,"visual":"none","beats":[
    {"k":"text","text":"Vreemden keren zich tegen hem en gewelddadige mensen willen zijn leven."},
    {"k":"text","text":"David zegt wat er mis is: zij houden geen rekening met God."},
-   {"k":"ask","q":"Wat zegt David over de mensen die hem zoeken?","options":["Zij houden geen rekening met God","Zij zijn zijn beste vrienden","Zij willen hem tot koning maken"],"answer":0,"reply":"Voor hen telt God niet mee bij wat ze doen."}]},
+   {"k":"ask","q":"Wat zegt David over de mensen die hem zoeken?","options":["Zij houden geen rekening met God","Zij hebben hem vroeger geholpen","Zij bidden tot God tegen hem"],"answer":0,"reply":"Voor hen telt God niet mee bij wat ze doen."}]},
   {"title":"God is mijn helper","ref":"Psalm 54:6-7","icon":"hand","place":null,"visual":"none","beats":[
    {"k":"text","text":"Midden in het gebed verandert de toon. Kijk, zegt David, God helpt mij."},
    {"k":"verse","passage":{"chapter":54,"from":6,"to":6}},
@@ -25,7 +25,7 @@
  {"t":"read","stage":"Lezen","wise":"Zoek het vers waar de toon omslaat van vragen naar vertrouwen.","passages":[{"chapter":54,"from":3,"to":9}]},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_54_helper","kind":"Meerkeuze","q":"Wie noemt David zijn helper?","options":["Saul","De Zifieten","God"],"answer":2,"exp":"Tegenover al zijn belagers staat God.","passage":{"chapter":54,"from":6,"to":6}},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_54_waar","kind":"Waar of onwaar","q":"In dit gebed klinkt alleen angst en geen vertrouwen.","options":["Waar","Onwaar"],"answer":1,"exp":"David zegt dat God zijn helper is en wil Hem al danken.","passage":{"chapter":54,"from":6,"to":9}},
- {"t":"mc","stage":"Begrip","id":"boek-psalmen_54_naam","kind":"Denkvraag","q":"Waarom doet David een beroep op Gods naam?","options":["Hij rekent op wie God is en wat Hij kan","Hij denkt dat een woord alleen al toveren kan","Hij is de namen van zijn vijanden vergeten"],"answer":0,"exp":"Met de naam bedoelt de psalm God zelf, zoals Hij zich kennen laat.","passage":{"chapter":54,"from":3,"to":3}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_54_naam","kind":"Denkvraag","q":"Waarom doet David een beroep op Gods naam?","options":["Hij rekent op wie God is en wat Hij kan","Hij denkt dat de juiste woorden God kunnen dwingen","Hij wil dat Saul die naam niet meer gebruikt"],"answer":0,"exp":"Met de naam bedoelt de psalm God zelf, zoals Hij zich kennen laat.","passage":{"chapter":54,"from":3,"to":3}},
  {"t":"match","stage":"Begrip","id":"boek-psalmen_54_koppel","pairs":[["Zifieten","geven de schuilplaats door"],["Helper","God staat David bij"],["Vrijwillig offer","dank uit het hart"]],"exp":"Verraad, hulp en dank vormen de lijn van de psalm.","passage":{"chapter":54,"from":2,"to":9}},
  {"t":"info","stage":"Verdieping","title":"Op het nippertje","body":"In 1 Samuël zitten Saul en zijn mannen David al dicht op de hielen. Dan komt er bericht dat de Filistijnen het land zijn binnengevallen, en Saul moet terug.","passages":[{"book":"1 Samuël","chapter":23,"from":26,"to":28}]},
  {"t":"reflect","stage":"Verdieping","q":"Wanneer voelde jij je in de steek gelaten, en waar zocht je toen hulp?"}]}

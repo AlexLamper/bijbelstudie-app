@@ -3,7 +3,7 @@
   {"icon":"search","label":"Oordelen","value":"Hier: hard over een ander vonnissen"},
   {"icon":"scroll","label":"Profeet","value":"Iemand die namens God zegt te spreken"},
   {"icon":"house","label":"Rots","value":"Een vaste ondergrond om op te bouwen"}]},
- {"t":"mc","stage":"Context","id":"boek-mattheus_7_context","kind":"Meerkeuze","q":"Wat is een profeet?","options":["Iemand die belasting int","Iemand die huizen bouwt","Iemand die namens God spreekt"],"answer":2,"exp":"Jezus waarschuwt later voor mensen die dat alleen maar doen alsof.","passage":{"chapter":7,"from":15,"to":15}},
+ {"t":"mc","stage":"Context","id":"boek-mattheus_7_context","kind":"Meerkeuze","q":"Wat is een profeet?","options":["Iemand die belasting int","Iemand die huizen bouwt","Iemand die namens God spreekt"],"answer":2,"exp":"In dit hoofdstuk waarschuwt Jezus voor valse profeten.","passage":{"chapter":7,"from":15,"to":15}},
  {"t":"journey","stage":"Verhaallijn","title":"Luister mee op de berg","scenes":[
   {"title":"Balk en splinter","ref":"Mattheüs 7:1-6","icon":"search","place":null,"visual":"none","beats":[
    {"k":"verse","passage":{"chapter":7,"from":1,"to":2}},
@@ -15,7 +15,7 @@
    {"k":"verse","passage":{"chapter":7,"from":7,"to":7}},
    {"k":"text","text":"Een vader geeft zijn kind geen steen als het om brood vraagt. Hoeveel te meer geeft de Vader in de hemel goede dingen."},
    {"k":"text","text":"Dan volgt de bekende regel: doe voor anderen wat je wilt dat zij voor jou doen. Daarin komen de wet en de profeten samen."},
-   {"k":"ask","q":"Waarom noemt Jezus een vader en zijn kind?","options":["Om te laten zien hoe graag God goede dingen geeft","Om te zeggen dat kinderen niet mogen vragen","Om het werk van een bakker uit te leggen"],"answer":0,"reply":"Gewone ouders geven al goede dingen. God is nog veel beter."}]},
+   {"k":"ask","q":"Waarom noemt Jezus een vader en zijn kind?","options":["Om te laten zien hoe graag God goede dingen geeft","Om te zeggen dat kinderen niet mogen vragen","Om te zeggen dat ouders beter geven dan God"],"answer":0,"reply":"Gewone ouders geven al goede dingen. God is nog veel beter."}]},
   {"title":"Smalle weg, goede vrucht","ref":"Mattheüs 7:13-20","icon":"road","place":null,"visual":"none","beats":[
    {"k":"text","text":"Er is een brede weg die naar de ondergang leidt, en een smalle weg naar het leven. Jezus roept op de smalle poort te nemen."},
    {"k":"text","text":"Pas op voor valse profeten: schapen van buiten, wolven van binnen."},

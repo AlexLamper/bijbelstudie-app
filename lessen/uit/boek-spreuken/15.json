@@ -1,0 +1,338 @@
+{
+ "title": "Het zachte antwoord",
+ "chapter": 15,
+ "book": "Spreuken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Toon, gebed en tevredenheid",
+   "body": "Dit hoofdstuk gaat over hoe je iets zegt, over God die alles ziet, en over wat een huis echt goed maakt.",
+   "facts": [
+    {
+     "icon": "water",
+     "label": "Tong",
+     "value": "Beeld voor je manier van spreken"
+    },
+    {
+     "icon": "pray",
+     "label": "Offer en gebed",
+     "value": "God let op het hart van wie komt"
+    },
+    {
+     "icon": "food",
+     "label": "Groen moes",
+     "value": "Een eenvoudig gerecht van groente, zonder vlees"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-spreuken_15_context",
+   "kind": "Meerkeuze",
+   "q": "Wat was een maaltijd van groente vergeleken met een vette os?",
+   "options": [
+    "Een eenvoudige maaltijd van gewone mensen",
+    "Een feestmaal dat alleen koningen aten",
+    "Een offer dat bij de tempel hoorde"
+   ],
+   "answer": 0,
+   "exp": "Zo wordt de vergelijking in vers 17 scherp.",
+   "passage": {
+    "chapter": 15,
+    "from": 16,
+    "to": 17
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Spreuken 15",
+   "scenes": [
+    {
+     "title": "Olie of vuur",
+     "ref": "Spreuken 15:1-4",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De eerste regel is bekend geworden. Het gaat niet alleen om wat je zegt, maar om de toon."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 15,
+        "from": 1,
+        "to": 1
+       }
+      },
+      {
+       "k": "text",
+       "text": "Wijze mensen maken kennis aantrekkelijk; dwazen laten alles eruit stromen."
+      },
+      {
+       "k": "text",
+       "text": "Een genezende tong geeft leven, verdraaide woorden breken iemands moed."
+      }
+     ]
+    },
+    {
+     "title": "Ogen overal",
+     "ref": "Spreuken 15:3-11",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 15,
+        "from": 3,
+        "to": 3
+       }
+      },
+      {
+       "k": "text",
+       "text": "Niets blijft voor Hem verborgen, ook het hart van mensen niet."
+      },
+      {
+       "k": "text",
+       "text": "Daarom telt een offer van iemand die kwaad wil blijven doen niet mee. Een oprecht gebed hoort Hij graag."
+      },
+      {
+       "k": "ask",
+       "q": "Wat vindt de HEER welgevallig volgens vers 8?",
+       "options": [
+        "De lange woorden van een spotter",
+        "Het gebed van oprechte mensen",
+        "Het grootste offer van een dwaas"
+       ],
+       "answer": 1,
+       "reply": "Het gaat Hem om de gezindheid, niet om de grootte."
+      }
+     ]
+    },
+    {
+     "title": "Een vrolijk hart",
+     "ref": "Spreuken 15:13-15",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wat vanbinnen leeft, zie je aan iemands gezicht."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 15,
+        "from": 15,
+        "to": 15
+       }
+      },
+      {
+       "k": "text",
+       "text": "Voor wie bedrukt is, lijkt elke dag zwaar. Een blij hart maakt van het leven als het ware een doorgaand feest."
+      }
+     ]
+    },
+    {
+     "title": "Klein en met liefde",
+     "ref": "Spreuken 15:16-18",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu worden twee tafels vergeleken."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 15,
+        "from": 17,
+        "to": 17
+       }
+      },
+      {
+       "k": "text",
+       "text": "Liever weinig met ontzag voor de HEER dan veel met onrust. En een geduldig mens brengt ruzie tot bedaren."
+      },
+      {
+       "k": "ask",
+       "q": "Wat maakt de eenvoudige maaltijd beter?",
+       "options": [
+        "Groente is gezonder dan vlees",
+        "Er blijft meer geld over",
+        "Er is liefde aan tafel"
+       ],
+       "answer": 2,
+       "reply": "Sfeer en liefde wegen zwaarder dan wat er op het bord ligt."
+      }
+     ]
+    },
+    {
+     "title": "Plannen en raad",
+     "ref": "Spreuken 15:22-33",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Plannen mislukken zonder overleg; met veel raadgevers houden ze stand."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 15,
+        "from": 23,
+        "to": 23
+       }
+      },
+      {
+       "k": "text",
+       "text": "Een goed woord op het juiste moment geeft vreugde. Een goed mens denkt na voor hij antwoordt."
+      },
+      {
+       "k": "text",
+       "text": "Het slot zegt: nederigheid gaat aan eer vooraf."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees vers 1 en 28 samen. Wat doe je volgens deze verzen voor je antwoordt?",
+   "passages": [
+    {
+     "chapter": 15,
+     "from": 1,
+     "to": 4
+    },
+    {
+     "chapter": 15,
+     "from": 16,
+     "to": 18
+    },
+    {
+     "chapter": 15,
+     "from": 28,
+     "to": 33
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_15_zacht",
+   "kind": "Meerkeuze",
+   "q": "Wat doet een zacht antwoord met woede?",
+   "options": [
+    "Het laat de woede afnemen",
+    "Het stelt de ruzie alleen uit",
+    "Het laat de ander zich schamen"
+   ],
+   "answer": 0,
+   "exp": "Een kwetsend woord doet het omgekeerde.",
+   "passage": {
+    "chapter": 15,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_15_offer",
+   "kind": "Waar of onwaar",
+   "q": "Voor de HEER is elk offer goed, hoe iemand ook leeft.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Het offer van wie in kwaad wil blijven, wijst Hij af.",
+   "passage": {
+    "chapter": 15,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_15_denk",
+   "kind": "Denkvraag",
+   "q": "Je krijgt een boos appje en wilt fel terugschrijven. Welke raad uit dit hoofdstuk past?",
+   "options": [
+    "Snel reageren zodat je het niet vergeet",
+    "Eerst nadenken en dan rustig antwoorden",
+    "Niets leren en de ander belachelijk maken"
+   ],
+   "answer": 1,
+   "exp": "Vers 28: wie goed wil leven, overweegt zijn antwoord.",
+   "passage": {
+    "chapter": 15,
+    "from": 28,
+    "to": 28
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-spreuken_15_koppel",
+   "pairs": [
+    [
+     "Een scherp woord",
+     "wekt woede op"
+    ],
+    [
+     "Veel raadgevers",
+     "laten plannen slagen"
+    ],
+    [
+     "Nederigheid",
+     "gaat voor de eer"
+    ]
+   ],
+   "exp": "Vers 1, 22 en 33.",
+   "passage": {
+    "chapter": 15,
+    "from": 1,
+    "to": 33
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "De weduwe",
+   "body": "Vers 25 zegt dat de HEER de grens van de weduwe vastzet. Zij had vaak niemand die voor haar opkwam en kon land verliezen als een ander de grenssteen verplaatste. God neemt het voor haar op.",
+   "passages": [
+    {
+     "book": "Deuteronomium",
+     "chapter": 10,
+     "from": 18,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wanneer heeft een rustig antwoord bij jou iets heel anders teweeggebracht dan je verwachtte?"
+  }
+ ]
+}

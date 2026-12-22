@@ -3,7 +3,7 @@
   {"icon":"pen","label":"Van wie","value":"Een psalm van de zonen van Korach"},
   {"icon":"house","label":"Voorhoven","value":"De open pleinen rond het tempelgebouw"},
   {"icon":"road","label":"Onderweg","value":"Israëlieten reizen naar Sion voor de feesten"}]},
- {"t":"mc","stage":"Context","id":"boek-psalmen_84_context","kind":"Meerkeuze","q":"Waar verlangt de dichter zo sterk naar?","options":["Naar een eigen huis met een tuin","Naar een reis over zee","Naar de plek waar God woont, de tempel"],"answer":2,"exp":"Zijn hele wezen verlangt naar de voorhoven van de HEER (84:2-3).","passage":{"chapter":84,"from":2,"to":3}},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_84_context","kind":"Meerkeuze","q":"Waar verlangt de dichter zo sterk naar?","options":["Naar het paleis van de koning in de stad","Naar het huis waar hij als kind opgroeide","Naar de plek waar God woont, de tempel"],"answer":2,"exp":"Zijn hele wezen verlangt naar de voorhoven van de HEER (84:2-3).","passage":{"chapter":84,"from":2,"to":3}},
  {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 84","scenes":[
   {"title":"Zelfs de mus","ref":"Psalm 84:2-5","icon":"house","place":null,"visual":"none","beats":[
    {"k":"text","text":"De dichter vindt Gods woning prachtig. Hij verlangt er zo naar dat het hem bijna te veel wordt."},
@@ -25,7 +25,7 @@
    {"k":"text","text":"God is een zon en een schild: Hij geeft licht en bescherming, genade en eer."},
    {"k":"ask","q":"Wat zegt de dichter over de drempel van Gods huis?","options":["Daar is het te koud om te staan","Die plek is hem liever dan wonen bij wie God afwijzen","Alleen de koning mag daar komen"],"answer":1,"reply":"Zelfs de kleinste plek dicht bij God vindt hij beter dan een ruime plek zonder Hem."}]}]},
  {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_84_volgorde","q":"Zet de stukken van de psalm in de goede volgorde","items":["Verlangen naar Gods woning","De tocht door het dal","Gebed voor de gezalfde","Een dag bij God is het beste"],"exp":"Van verlangen via de reis en het gebed naar het geluk van vertrouwen.","passage":{"chapter":84,"from":1,"to":13}},
- {"t":"read","stage":"Lezen","wise":"Tel hoe vaak iemand gelukkig wordt genoemd, en kijk wie dat telkens is.","passages":[{"chapter":84,"from":2,"to":13}]},
+ {"t":"read","stage":"Lezen","wise":"Tel hoe vaak de psalm iemand gelukkig prijst, en kijk wie dat telkens is.","passages":[{"chapter":84,"from":2,"to":13}]},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_84_dal","kind":"Meerkeuze","q":"Wat gebeurt er met de reizigers in het dal?","options":["Zij raken de weg kwijt en keren om","Zij worden onderweg steeds sterker","Zij blijven daar voorgoed wonen"],"answer":1,"exp":"Zij gaan van kracht tot kracht en komen bij God in Sion (84:8).","passage":{"chapter":84,"from":7,"to":8}},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_84_waar","kind":"Waar of onwaar","q":"De dichter vindt rijkdom bij goddeloze mensen aantrekkelijker dan een plek aan Gods drempel.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij kiest juist voor de drempel van Gods huis (84:11).","passage":{"chapter":84,"from":11,"to":11}},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_84_kern","kind":"Denkvraag","q":"Waarom is het in Gods huis zo goed, volgens deze psalm?","options":["Omdat God zelf daar te ontmoeten is","Omdat het gebouw van goud is","Omdat daar niemand hoeft te reizen"],"answer":0,"exp":"Het verlangen gaat naar de levende God, niet alleen naar de stenen (84:3).","passage":{"chapter":84,"from":3,"to":3}},

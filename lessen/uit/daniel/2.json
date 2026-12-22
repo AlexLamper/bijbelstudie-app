@@ -1,0 +1,279 @@
+{
+ "title": "Het beeld en de steen",
+ "chapter": 2,
+ "book": "Daniël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een droom die niemand weet",
+   "body": "Nebukadnezar droomt en wordt onrustig. Koningen dachten in die tijd dat dromen een boodschap konden zijn. Hij vraagt zijn wijzen iets wat onmogelijk lijkt.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Nebukadnezar",
+     "value": "De koning van Babel"
+    },
+    {
+     "icon": "search",
+     "label": "Wijzen",
+     "value": "Geleerden die dromen uitlegden"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Wat eist de koning van zijn wijzen?",
+   "exp": "Ze moeten eerst zeggen wat hij droomde (vers 5-6).",
+   "options": [
+    "Dat ze alleen de droom opschrijven",
+    "Dat ze een nieuwe droom bedenken",
+    "Dat ze de droom én de uitleg noemen"
+   ],
+   "answer": 2,
+   "id": "daniel_2_mc1",
+   "passage": {
+    "chapter": 2,
+    "from": 5,
+    "to": 6
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Daniël 2",
+   "scenes": [
+    {
+     "title": "Onmogelijke eis",
+     "ref": "Daniël 2:1-13",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De wijzen vragen om eerst de droom te horen. De koning wil dat niet. Geen mens kan dit, zeggen ze."
+      },
+      {
+       "k": "text",
+       "text": "De koning wordt woedend en beveelt alle wijzen te doden. Ook Daniël en zijn vrienden worden gezocht."
+      }
+     ]
+    },
+    {
+     "title": "Samen bidden",
+     "ref": "Daniël 2:14-23",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Daniël vraagt uitstel en vertelt alles aan zijn vrienden. Ze vragen God om genade."
+      },
+      {
+       "k": "text",
+       "text": "In de nacht wordt het geheim aan Daniël bekendgemaakt. Dan dankt hij God."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 20,
+        "to": 21
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet Daniël zodra hij het antwoord heeft?",
+       "options": [
+        "Hij looft eerst God",
+        "Hij eist eerst een beloning",
+        "Hij vlucht met zijn vrienden"
+       ],
+       "answer": 0,
+       "reply": "Voor hij naar de koning gaat, dankt hij."
+      }
+     ]
+    },
+    {
+     "title": "Het grote beeld",
+     "ref": "Daniël 2:27-35",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Daniël zegt dat geen wijze dit kan, maar dat er een God in de hemel is die geheimen onthult."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 28,
+        "to": 28
+       }
+      },
+      {
+       "k": "text",
+       "text": "De koning zag een beeld: hoofd van goud, borst van zilver, buik van koper, benen van ijzer en voeten van ijzer en leem. Een steen, niet door mensenhanden losgemaakt, slaat het stuk en wordt een grote berg."
+      },
+      {
+       "k": "ask",
+       "q": "Wat gebeurt er met de steen?",
+       "options": [
+        "Hij breekt zelf in kleine stukken",
+        "Hij wordt een berg die de aarde vult",
+        "Hij wordt in het beeld ingebouwd"
+       ],
+       "answer": 1,
+       "reply": "Het beeld verdwijnt als kaf, de steen blijft."
+      }
+     ]
+    },
+    {
+     "title": "De uitleg",
+     "ref": "Daniël 2:36-49",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het gouden hoofd is Nebukadnezar. Daarna komen andere rijken. Welke rijken dat zijn, daarover denken uitleggers verschillend."
+      },
+      {
+       "k": "text",
+       "text": "Dan richt God een koninkrijk op dat nooit ten onder gaat. De koning erkent Daniëls God en geeft Daniël een hoge post."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 44,
+        "to": 44
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op wat Daniël over God zegt.",
+   "passages": [
+    {
+     "chapter": 2,
+     "from": 19,
+     "to": 23
+    },
+    {
+     "chapter": 2,
+     "from": 44,
+     "to": 45
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Waarom kan Daniël de droom wel noemen?",
+   "exp": "Daniël zegt zelf dat het niet door zijn eigen wijsheid komt (vers 30).",
+   "options": [
+    "Hij is slimmer dan alle anderen",
+    "Een dienaar had de koning afgeluisterd",
+    "God maakt het hem bekend"
+   ],
+   "answer": 2,
+   "id": "daniel_2_mc2",
+   "passage": {
+    "chapter": 2,
+    "from": 28,
+    "to": 30
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wie is volgens Daniël het gouden hoofd?",
+   "exp": "Vers 38 zegt: u bent dat gouden hoofd.",
+   "options": [
+    "Koning Nebukadnezar",
+    "De wijze Daniël",
+    "De bevelhebber Arioch"
+   ],
+   "answer": 0,
+   "id": "daniel_2_mc3",
+   "passage": {
+    "chapter": 2,
+    "from": 37,
+    "to": 38
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Denkvraag",
+   "q": "Wat is de kern van de droom?",
+   "exp": "Het koninkrijk dat God opricht blijft voor eeuwig (vers 44).",
+   "options": [
+    "Babel zal altijd het grootste rijk zijn",
+    "Rijken gaan voorbij, Gods rijk blijft",
+    "Goud is beter dan ijzer om mee te bouwen"
+   ],
+   "answer": 1,
+   "id": "daniel_2_mc4",
+   "passage": {
+    "chapter": 2,
+    "from": 44,
+    "to": 45
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "Goud",
+     "het hoofd"
+    ],
+    [
+     "Zilver",
+     "borst en armen"
+    ],
+    [
+     "IJzer en leem",
+     "de voeten"
+    ]
+   ],
+   "exp": "Zie de verzen 32 en 33.",
+   "id": "daniel_2_koppel1",
+   "passage": {
+    "chapter": 2,
+    "from": 32,
+    "to": 33
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "De steen zonder handen",
+   "body": "Dat geen mensenhand de steen losmaakt, wil zeggen: dit rijk komt niet door menselijke macht. Het is God zelf die het opricht."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Daniël zoekt steun bij zijn vrienden als het spannend wordt. Wie zoek jij op?"
+  }
+ ]
+}

@@ -1,0 +1,301 @@
+{
+ "title": "Moedig of op de vlucht",
+ "chapter": 28,
+ "book": "Spreuken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Tegenstellingen",
+   "body": "Bijna elke spreuk zet hier twee mensen tegenover elkaar. Ook gaat het vaak over leiders en over hoe je met geld en armen omgaat.",
+   "facts": [
+    {
+     "icon": "scroll",
+     "label": "Wet",
+     "value": "Hier: de onderwijzing van God"
+    },
+    {
+     "icon": "cross",
+     "label": "Schuld",
+     "value": "Iets verkeerds dat je hebt gedaan"
+    },
+    {
+     "icon": "crown",
+     "label": "Vorst",
+     "value": "Iemand die regeert"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Wat betekent de wet in dit hoofdstuk vooral?",
+   "exp": "De wet is Gods onderwijzing over hoe je leeft.",
+   "options": [
+    "De regels van een vreemde koning",
+    "De onderwijzing van God",
+    "De gewoontes van kooplieden"
+   ],
+   "answer": 1,
+   "id": "boek-spreuken_28_mc1",
+   "passage": {
+    "chapter": 28,
+    "from": 4,
+    "to": 9
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Spreuken 28",
+   "scenes": [
+    {
+     "title": "Zonder achtervolger",
+     "ref": "Spreuken 28:1",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 28,
+        "from": 1,
+        "to": 1
+       }
+      },
+      {
+       "k": "text",
+       "text": "Iemand met een slecht geweten schrikt van alles. Een rechtvaardige, iemand die goed leeft voor God, hoeft niet bang te zijn en is moedig als een jonge leeuw."
+      }
+     ]
+    },
+    {
+     "title": "Leiders en armen",
+     "ref": "Spreuken 28:3-16",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een slechte heerser over arme mensen is als een brullende leeuw of een zoekende beer."
+      },
+      {
+       "k": "text",
+       "text": "Een arme die eerlijk leeft, is beter dan een rijke die kromme wegen gaat."
+      },
+      {
+       "k": "text",
+       "text": "En een rijke kan zichzelf heel wijs vinden, maar een arme met inzicht kijkt door hem heen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 28,
+        "from": 6,
+        "to": 6
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat weegt hier het zwaarst?",
+       "options": [
+        "Hoeveel je bezit",
+        "Hoe hoog je staat",
+        "Hoe eerlijk je leeft"
+       ],
+       "answer": 2,
+       "reply": "Rijkdom maakt oneerlijkheid niet goed."
+      }
+     ]
+    },
+    {
+     "title": "Verbergen of bekennen",
+     "ref": "Spreuken 28:13",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dit is een bekend vers uit het hoofdstuk."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 28,
+        "from": 13,
+        "to": 13
+       }
+      },
+      {
+       "k": "text",
+       "text": "Er zijn twee stappen: eerlijk toegeven wat je fout deed en ermee ophouden. Wie dat doet, krijgt barmhartigheid, dus genade."
+      },
+      {
+       "k": "text",
+       "text": "Zo ook verder: wie op zijn eigen hart vertrouwt, is dwaas, maar wie op de HEER vertrouwt, zal het goed gaan."
+      },
+      {
+       "k": "ask",
+       "q": "Wat hoort volgens dit vers bij bekennen?",
+       "options": [
+        "Ook stoppen met het verkeerde",
+        "Het geheimhouden voor later",
+        "Er een offer van geld bij geven"
+       ],
+       "answer": 0,
+       "reply": "Bekennen en nalaten horen bij elkaar."
+      }
+     ]
+    },
+    {
+     "title": "Haast om rijk te worden",
+     "ref": "Spreuken 28:19-27",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wie zijn land bewerkt, heeft brood. Wie achter lege dingen aan loopt, wordt arm."
+      },
+      {
+       "k": "text",
+       "text": "Haast om rijk te worden brengt mensen op verkeerde wegen. Maar wie aan de arme geeft, komt niet tekort, zegt de spreuk als vuistregel."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op vers 9, 13 en 14: hoe sta je tegenover God?",
+   "passages": [
+    {
+     "chapter": 28,
+     "from": 9,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Denkvraag",
+   "q": "Waarom vlucht de goddeloze terwijl niemand hem achtervolgt?",
+   "exp": "Vers 1 zet zijn angst tegenover de moed van de rechtvaardige.",
+   "options": [
+    "Hij woont in een gevaarlijke streek",
+    "Hij is van binnen onrustig en bang",
+    "Hij wil sneller zijn dan een leeuw"
+   ],
+   "answer": 1,
+   "id": "boek-spreuken_28_mc2",
+   "passage": {
+    "chapter": 28,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wie krijgt volgens vers 13 barmhartigheid?",
+   "exp": "Verbergen helpt niet; bekennen en nalaten wel.",
+   "options": [
+    "Wie zijn fouten goed weet te verbergen",
+    "Wie nooit iets verkeerds heeft gedaan",
+    "Wie zijn schuld bekent en ermee breekt"
+   ],
+   "answer": 2,
+   "id": "boek-spreuken_28_mc3",
+   "passage": {
+    "chapter": 28,
+    "from": 13,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Een rijke vindt zichzelf heel wijs. Wat kan een verstandige arme volgens vers 11?",
+   "exp": "De arme met inzicht doorziet hem.",
+   "options": [
+    "Door hem heen kijken",
+    "Zijn geld van hem lenen",
+    "Hem als koning dienen"
+   ],
+   "answer": 0,
+   "id": "boek-spreuken_28_mc4",
+   "passage": {
+    "chapter": 28,
+    "from": 11,
+    "to": 11
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Waar of onwaar",
+   "q": "Volgens dit hoofdstuk is wie op zijn eigen hart vertrouwt verstandig.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Vers 26 noemt hem een dwaas.",
+   "id": "boek-spreuken_28_mc5",
+   "passage": {
+    "chapter": 28,
+    "from": 26,
+    "to": 26
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "De rechtvaardige",
+     "moedig als een jonge leeuw"
+    ],
+    [
+     "Slechte heerser",
+     "een brullende leeuw"
+    ],
+    [
+     "Wie op de HEER vertrouwt",
+     "zal het goed gaan"
+    ]
+   ],
+   "exp": "Zie vers 1, 15 en 25.",
+   "id": "boek-spreuken_28_koppel1",
+   "passage": {
+    "chapter": 28,
+    "from": 1,
+    "to": 25
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Het beeld van de leeuw",
+   "body": "De leeuw komt twee keer voor. Bij de rechtvaardige staat hij voor rustige moed, bij de slechte heerser voor gevaar. Hetzelfde dier kan dus twee kanten laten zien."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Iets toegeven kan moeilijk zijn. Wat zou het voor jou makkelijker maken om eerlijk te zijn over een fout?"
+  }
+ ]
+}

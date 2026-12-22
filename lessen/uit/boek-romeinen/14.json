@@ -1,0 +1,318 @@
+{
+ "title": "Sterk, zwak en oordelen",
+ "chapter": 14,
+ "book": "Romeinen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Ruzie aan tafel",
+   "body": "In de gemeente verschillen mensen van mening over eten en over bijzondere dagen. De een voelt zich vrij, de ander heeft bezwaren. Paulus zegt hoe je dan samen verdergaat.",
+   "facts": [
+    {
+     "icon": "food",
+     "label": "Eten",
+     "value": "Sommigen aten alleen groente, anderen alles"
+    },
+    {
+     "icon": "calendar",
+     "label": "Dagen",
+     "value": "Sommigen hielden bepaalde dagen apart"
+    },
+    {
+     "icon": "question",
+     "label": "Zwak in geloof",
+     "value": "Wie zich in zulke zaken nog niet vrij voelt"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-romeinen_14_context",
+   "kind": "Meerkeuze",
+   "q": "Waarover verschillen de gelovigen in dit hoofdstuk van mening?",
+   "options": [
+    "Over eten en over bijzondere dagen",
+    "Over wie de keizer mag opvolgen",
+    "Over de taal waarin Paulus schrijft"
+   ],
+   "answer": 0,
+   "exp": "Het gaat om gewoonten waarbij het geweten meespreekt.",
+   "passage": {
+    "chapter": 14,
+    "from": 1,
+    "to": 6
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Romeinen 14",
+   "scenes": [
+    {
+     "title": "Neem elkaar aan",
+     "ref": "Romeinen 14:1-4",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ontvang wie zwak is in het geloof, en niet om over meningen te ruziën."
+      },
+      {
+       "k": "text",
+       "text": "Wie alles eet, mag niet neerkijken. Wie niet alles eet, mag niet veroordelen. God heeft de ander aangenomen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 14,
+        "from": 4,
+        "to": 4
+       }
+      }
+     ]
+    },
+    {
+     "title": "Voor de Heer",
+     "ref": "Romeinen 14:5-9",
+     "icon": "calendar",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De een vindt een bepaalde dag bijzonder, de ander niet. Ieder moet in zijn eigen geweten overtuigd zijn."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 14,
+        "from": 7,
+        "to": 8
+       }
+      },
+      {
+       "k": "text",
+       "text": "Wat iemand ook kiest, hij doet het voor de Heer en dankt God."
+      },
+      {
+       "k": "ask",
+       "q": "Wat hebben de eter en de niet-eter gemeen?",
+       "options": [
+        "Beiden willen de ander overhalen",
+        "Beiden doen het voor de Heer en danken God",
+        "Beiden houden dezelfde feestdagen"
+       ],
+       "answer": 1,
+       "reply": "Daarom hoeft het verschil geen breuk te worden."
+      }
+     ]
+    },
+    {
+     "title": "Voor de rechterstoel",
+     "ref": "Romeinen 14:10-12",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Waarom veroordeel of veracht je je broeder? Allen komen voor de rechterstoel van Christus."
+      },
+      {
+       "k": "text",
+       "text": "Ieder geeft aan God verantwoording over zichzelf, niet over de ander."
+      }
+     ]
+    },
+    {
+     "title": "Geen struikelblok",
+     "ref": "Romeinen 14:13-21",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Paulus is overtuigd dat eten op zichzelf niet onrein is. Toch is er iets belangrijkers dan gelijk krijgen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 14,
+        "from": 17,
+        "to": 17
+       }
+      },
+      {
+       "k": "text",
+       "text": "Als jouw eten een ander in de war brengt en schaadt, handel je niet uit liefde. Dan kun je het beter laten."
+      },
+      {
+       "k": "ask",
+       "q": "Wanneer kan iemand die vrij is beter iets laten?",
+       "options": [
+        "Als een ander erdoor struikelt",
+        "Als het eten te duur is geworden",
+        "Als niemand het kan zien"
+       ],
+       "answer": 0,
+       "reply": "Vrijheid wordt begrensd door liefde."
+      }
+     ]
+    },
+    {
+     "title": "Met een gerust hart",
+     "ref": "Romeinen 14:22-23",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Houd je overtuiging voor God. Wie twijfelt en toch eet, handelt niet uit geloof."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-romeinen_14_volgorde",
+   "q": "Zet de raad van Paulus in de goede volgorde",
+   "items": [
+    "Neem de ander aan zonder te ruziën",
+    "Ieder doet wat hij doet voor de Heer",
+    "Ieder legt verantwoording af over zichzelf",
+    "Zoek wat vrede geeft en opbouwt"
+   ],
+   "exp": "Van aannemen gaat Paulus naar verantwoording en opbouwen.",
+   "passage": {
+    "chapter": 14,
+    "from": 1,
+    "to": 23
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vervang in gedachten het eten door een verschil van mening dat jij kent. Wat blijft staan?",
+   "passages": [
+    {
+     "chapter": 14,
+     "from": 1,
+     "to": 4
+    },
+    {
+     "chapter": 14,
+     "from": 13,
+     "to": 19
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_14_koninkrijk",
+   "kind": "Meerkeuze",
+   "q": "Waar gaat het Koninkrijk van God volgens Paulus om?",
+   "options": [
+    "Strenge regels over eten en drinken",
+    "Wie het meeste verstand van dagen heeft",
+    "Gerechtigheid, vrede en blijdschap"
+   ],
+   "answer": 2,
+   "exp": "Door de Heilige Geest.",
+   "passage": {
+    "chapter": 14,
+    "from": 17,
+    "to": 17
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_14_dwingen",
+   "kind": "Waar of onwaar",
+   "q": "Paulus wil dat de sterken de zwakken dwingen om alles te eten.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij vraagt juist om rekening te houden met de ander.",
+   "passage": {
+    "chapter": 14,
+    "from": 13,
+    "to": 21
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_14_rekening",
+   "kind": "Denkvraag",
+   "q": "Waarom past oordelen over de ander niet?",
+   "options": [
+    "God is de rechter en ieder staat zelf voor Hem",
+    "Niemand kan iets over goed en kwaad weten",
+    "De ander heeft in deze brief altijd gelijk"
+   ],
+   "answer": 0,
+   "exp": "De ander is de knecht van een andere Heer dan jij.",
+   "passage": {
+    "chapter": 14,
+    "from": 4,
+    "to": 12
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-romeinen_14_koppel",
+   "pairs": [
+    [
+     "Wie alles eet",
+     "moet niet neerkijken"
+    ],
+    [
+     "Wie niet alles eet",
+     "moet niet veroordelen"
+    ],
+    [
+     "Ieder",
+     "moet zelf overtuigd zijn"
+    ]
+   ],
+   "exp": "Zie de verzen 3 en 5.",
+   "passage": {
+    "chapter": 14,
+    "from": 3,
+    "to": 5
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Wat van buiten komt",
+   "body": "Jezus sprak ook over rein en onrein. Volgens Markus zei Hij dat niet wat een mens binnenkrijgt hem onrein maakt, maar wat uit zijn hart komt. Paulus is ervan overtuigd dat eten op zichzelf niet onrein is.",
+   "passages": [
+    {
+     "book": "Markus",
+     "chapter": 7,
+     "from": 18,
+     "to": 19
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Ken jij een verschil van mening onder mensen dat groter werd dan het waard was? Wat had daar kunnen helpen?"
+  }
+ ]
+}

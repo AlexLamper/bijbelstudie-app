@@ -23,9 +23,9 @@
    {"k":"verse","passage":{"chapter":45,"from":16,"to":16}},
    {"k":"ask","q":"Welke raad krijgt de bruid?","options":["Zo snel mogelijk terug naar huis te gaan","Haar volk en ouderlijk huis achter zich te laten","De koning niet te vertrouwen"],"answer":1,"reply":"Trouwen betekende voor haar: ergens anders gaan horen."}]},
   {"title":"Een naam die blijft","ref":"Psalm 45:17-18","icon":"family","place":null,"visual":"none","beats":[
-   {"k":"text","text":"Het lied kijkt vooruit. De koning krijgt zonen, die net als zijn voorouders een plaats krijgen in de geschiedenis."},
+   {"k":"text","text":"Het lied kijkt vooruit. De koning mag zonen verwachten die de plaats van zijn voorouders innemen en zelf als vorsten regeren."},
    {"k":"text","text":"De dichter wil dat de naam van de koning van geslacht op geslacht genoemd blijft, ook door andere volken."}]}]},
- {"t":"read","stage":"Lezen","wise":"Let op het moment waarop de dichter van de koning naar de bruid kijkt.","passages":[{"chapter":45,"from":2,"to":18}]},
+ {"t":"read","stage":"Lezen","wise":"Bij welk vers draait de dichter zich van de koning naar de bruid? Zoek het op.","passages":[{"chapter":45,"from":2,"to":18}]},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_45_pen","kind":"Meerkeuze","q":"Waarmee vergelijkt de dichter zijn tong?","options":["Met een scherp mes","Met een diepe bron","Met de pen van een vaardige schrijver"],"answer":2,"exp":"De woorden stromen zoals bij iemand die vlot schrijft.","passage":{"chapter":45,"from":2,"to":2}},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_45_waar","kind":"Waar of onwaar","q":"De psalm prijst de koning omdat hij van gerechtigheid houdt.","options":["Waar","Onwaar"],"answer":0,"exp":"Hij houdt van recht en haat het kwaad.","passage":{"chapter":45,"from":8,"to":8}},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_45_macht","kind":"Denkvraag","q":"Wat maakt volgens dit lied een goede koning?","options":["Macht die hij gebruikt voor recht en waarheid","Een paleis dat groter is dan alle andere","Veel strijd, ook als die niet nodig is"],"answer":0,"exp":"Pracht hoort erbij, maar de scepter moet recht zijn.","passage":{"chapter":45,"from":5,"to":8}},

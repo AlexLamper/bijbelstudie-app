@@ -1,0 +1,333 @@
+{
+ "title": "Plannen en leiding",
+ "chapter": 16,
+ "book": "Spreuken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "De mens denkt, God leidt",
+   "body": "Dit hoofdstuk noemt de HEER opvallend vaak. Daarna volgt raad over koningen, hoogmoed en zelfbeheersing.",
+   "facts": [
+    {
+     "icon": "road",
+     "label": "Vraag",
+     "value": "Wie bepaalt hoe je weg loopt?"
+    },
+    {
+     "icon": "crown",
+     "label": "Koning",
+     "value": "De hoogste rechter; hij hoorde recht te doen"
+    },
+    {
+     "icon": "question",
+     "label": "Het lot",
+     "value": "Loten om een keuze te maken, zoals met steentjes"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-spreuken_16_context",
+   "kind": "Meerkeuze",
+   "q": "Wat deed men met het lot?",
+   "options": [
+    "De oogst over de armen verdelen",
+    "Een beslissing laten vallen door te loten",
+    "Iemand een straf voor zijn leven geven"
+   ],
+   "answer": 1,
+   "exp": "In Israël legde men zo soms een keuze in Gods hand.",
+   "passage": {
+    "chapter": 16,
+    "from": 33,
+    "to": 33
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Spreuken 16",
+   "scenes": [
+    {
+     "title": "Plannen met open handen",
+     "ref": "Spreuken 16:1-9",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een mens maakt plannen, maar het laatste woord is aan de HEER."
+      },
+      {
+       "k": "text",
+       "text": "Wij vinden onze eigen wegen al snel zuiver. God kijkt dieper, naar de drijfveren."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 16,
+        "from": 3,
+        "to": 3
+       }
+      },
+      {
+       "k": "text",
+       "text": "Plannen mag dus. De raad is: leg je werk bij Hem neer."
+      },
+      {
+       "k": "ask",
+       "q": "Wat moet je volgens vers 3 met je werk doen?",
+       "options": [
+        "Het zo lang mogelijk uitstellen",
+        "Het geheim houden voor anderen",
+        "Het aan de HEER toevertrouwen"
+       ],
+       "answer": 2,
+       "reply": "Vertrouwen en werken gaan samen."
+      }
+     ]
+    },
+    {
+     "title": "Raad voor wie regeert",
+     "ref": "Spreuken 16:10-15",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een koning had veel macht. Zijn uitspraak gold."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 16,
+        "from": 12,
+        "to": 12
+       }
+      },
+      {
+       "k": "text",
+       "text": "Zijn troon staat alleen vast door recht. Ook eerlijke weegschalen horen bij God."
+      },
+      {
+       "k": "text",
+       "text": "De woede van een koning is levensgevaarlijk, zijn goedheid is als regen in het voorjaar."
+      }
+     ]
+    },
+    {
+     "title": "Voor de val",
+     "ref": "Spreuken 16:18-19",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Hier staat een spreuk die veel mensen kennen, ook zonder de Bijbel te kennen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 16,
+        "from": 18,
+        "to": 19
+       }
+      },
+      {
+       "k": "text",
+       "text": "Beter eenvoudig leven bij nederige mensen dan met trotse mensen de buit delen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat gaat volgens vers 18 aan de val vooraf?",
+       "options": [
+        "Trots",
+        "Ouderdom",
+        "Armoede"
+       ],
+       "answer": 0,
+       "reply": "Wie zichzelf hoog verheft, ziet gevaar slecht aankomen."
+      }
+     ]
+    },
+    {
+     "title": "Honing en vuur",
+     "ref": "Spreuken 16:21-30",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Vriendelijke woorden zijn als honing: zoet en goed voor het lichaam."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 16,
+        "from": 24,
+        "to": 24
+       }
+      },
+      {
+       "k": "text",
+       "text": "Daartegenover staat de man die kwaad stookt. Zijn lippen zijn als vuur, en een roddelaar drijft beste vrienden uit elkaar."
+      }
+     ]
+    },
+    {
+     "title": "Sterker dan een veroveraar",
+     "ref": "Spreuken 16:31-33",
+     "icon": "mountain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Grijs haar wordt een mooie kroon genoemd, als het bij een goed leven hoort."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 16,
+        "from": 32,
+        "to": 32
+       }
+      },
+      {
+       "k": "text",
+       "text": "Jezelf beheersen is moeilijker dan een stad innemen. En zelfs de uitkomst van het lot ligt bij de HEER."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Onderstreep in gedachten elke keer 'de HEER' in vers 1-9.",
+   "passages": [
+    {
+     "chapter": 16,
+     "from": 1,
+     "to": 9
+    },
+    {
+     "chapter": 16,
+     "from": 31,
+     "to": 33
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_16_plan",
+   "kind": "Meerkeuze",
+   "q": "Wat is de les van vers 9?",
+   "options": [
+    "Plannen maken is verkeerd voor gelovigen",
+    "Je denkt je weg uit, maar God leidt je stappen",
+    "Wie goed plant, heeft God niet nodig"
+   ],
+   "answer": 1,
+   "exp": "Menselijk overleg en Gods leiding staan naast elkaar.",
+   "passage": {
+    "chapter": 16,
+    "from": 9,
+    "to": 9
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_16_sterk",
+   "kind": "Waar of onwaar",
+   "q": "Volgens vers 32 is zelfbeheersing meer dan een stad veroveren.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Wie zijn eigen drift de baas is, is werkelijk sterk.",
+   "passage": {
+    "chapter": 16,
+    "from": 32,
+    "to": 32
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_16_denk",
+   "kind": "Denkvraag",
+   "q": "Je plan voor een opleiding loopt anders dan gehoopt. Welke houding past bij dit hoofdstuk?",
+   "options": [
+    "Besluiten dat eigen keuzes niets uitmaken",
+    "Nooit meer iets van tevoren bedenken",
+    "Blijven werken en God de richting toevertrouwen"
+   ],
+   "answer": 2,
+   "exp": "Vers 3 en 9 houden beide vast: jij plant, Hij leidt.",
+   "passage": {
+    "chapter": 16,
+    "from": 3,
+    "to": 9
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-spreuken_16_koppel",
+   "pairs": [
+    [
+     "Trots",
+     "komt voor de val"
+    ],
+    [
+     "Vriendelijke woorden",
+     "zijn als honing"
+    ],
+    [
+     "Grijs haar",
+     "is een mooie kroon"
+    ]
+   ],
+   "exp": "Vers 18, 24 en 31.",
+   "passage": {
+    "chapter": 16,
+    "from": 18,
+    "to": 31
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Als de Heere wil",
+   "body": "Jakobus schrijft aan mensen die vol zekerheid hun handelsreizen plannen. Zijn raad lijkt op dit hoofdstuk: maak plannen, maar besef dat je de dag van morgen niet in je hand hebt.",
+   "passages": [
+    {
+     "book": "Jakobus",
+     "chapter": 4,
+     "from": 13,
+     "to": 15
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Hoe ga jij om met plannen die anders uitpakken dan je dacht?"
+  }
+ ]
+}

@@ -7,7 +7,7 @@
    "t": "info",
    "stage": "Context",
    "title": "Na de afwijzing",
-   "body": "Net is Jezus in zijn eigen stad afgewezen. Nu hoort koning Herodes over Hem, en dat brengt een somber verhaal naar boven.",
+   "body": "Net is Jezus in zijn eigen stad afgewezen. Nu hoort vorst Herodes over Hem, en dat brengt een somber verhaal naar boven.",
    "facts": [
     {
      "icon": "crown",
@@ -59,11 +59,11 @@
      "beats": [
       {
        "k": "text",
-       "text": "Johannes had tegen Herodes gezegd dat hij de vrouw van zijn broer niet mocht hebben. Daarom zat hij gevangen."
+       "text": "Herodes denkt dat Jezus Johannes de Doper is, die weer levend is geworden. Want Johannes had tegen Herodes gezegd dat hij de vrouw van zijn broer niet mocht hebben. Daarom zat hij gevangen."
       },
       {
        "k": "text",
-       "text": "Op zijn verjaardag belooft Herodes een dansende dochter alles wat ze vraagt. Op aandringen van haar moeder vraagt ze om het hoofd van Johannes."
+       "text": "Op zijn verjaardag danst de dochter van Herodias, en Herodes belooft haar alles wat ze vraagt. Op aandringen van haar moeder vraagt ze om het hoofd van Johannes."
       },
       {
        "k": "text",
@@ -127,7 +127,7 @@
       },
       {
        "k": "text",
-       "text": "De boot heeft wind tegen en wordt door de golven gekweld. Diep in de nacht komt Jezus lopend over het water naar hen toe."
+       "text": "De boot heeft wind tegen en heeft het zwaar door de golven. Diep in de nacht komt Jezus lopend over het water naar hen toe."
       },
       {
        "k": "text",

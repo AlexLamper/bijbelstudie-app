@@ -1,0 +1,322 @@
+{
+ "title": "De Tien Geboden",
+ "chapter": 20,
+ "book": "Exodus",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "God spreekt",
+   "body": "Het volk staat bij de berg. Nu klinken de woorden die bekend zijn als de Tien Geboden. Christenen en Joden tellen ze niet allemaal op dezelfde manier.",
+   "facts": [
+    {
+     "icon": "book",
+     "label": "Tien Geboden",
+     "value": "Ook wel de tien woorden genoemd"
+    },
+    {
+     "icon": "hand",
+     "label": "Verbond",
+     "value": "Regels voor een volk dat al bevrijd is"
+    },
+    {
+     "icon": "heart",
+     "label": "Twee richtingen",
+     "value": "Over de omgang met God en met mensen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-exodus_20_context",
+   "kind": "Meerkeuze",
+   "q": "Wat gebeurde er net voor deze woorden?",
+   "options": [
+    "De berg rookte en het volk beefde",
+    "Het volk trok door de zee",
+    "Jethro nam afscheid van Mozes"
+   ],
+   "answer": 0,
+   "exp": "God kwam in vuur en wolk op de Sinaï.",
+   "passage": {
+    "chapter": 20,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Exodus 20",
+   "scenes": [
+    {
+     "title": "Eerst bevrijding",
+     "ref": "Exodus 20:1-2",
+     "icon": "heart",
+     "place": "Berg Sinaï",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God begint niet met een verbod. Hij zegt wie Hij is en wat Hij deed."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 20,
+        "from": 2,
+        "to": 2
+       }
+      },
+      {
+       "k": "text",
+       "text": "De geboden zijn dus voor mensen die Hij al uit de slavernij heeft gehaald."
+      }
+     ]
+    },
+    {
+     "title": "God en zijn naam",
+     "ref": "Exodus 20:3-7",
+     "icon": "crown",
+     "place": "Berg Sinaï",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Israël mag geen andere goden hebben. Ook mag het geen beeld maken om voor te buigen."
+      },
+      {
+       "k": "text",
+       "text": "God is ijverig: Hij wil het hart van zijn volk niet delen. Zijn goedheid reikt veel verder dan zijn straf."
+      },
+      {
+       "k": "text",
+       "text": "Zijn naam mag niet lichtvaardig of verkeerd gebruikt worden."
+      },
+      {
+       "k": "ask",
+       "q": "Wat vraagt God in deze eerste geboden vooral?",
+       "options": [
+        "Dat zijn volk Hem alleen dient",
+        "Dat zijn volk veel beelden maakt",
+        "Dat zijn volk in Egypte blijft wonen"
+       ],
+       "answer": 0,
+       "reply": "Geen andere goden en geen beelden: God wil alleen geëerd worden."
+      }
+     ]
+    },
+    {
+     "title": "Rust en ouders",
+     "ref": "Exodus 20:8-12",
+     "icon": "calendar",
+     "place": "Berg Sinaï",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Zes dagen wordt er gewerkt, de zevende is sabbat. Ook kinderen, knechten, dieren en vreemdelingen krijgen rust."
+      },
+      {
+       "k": "text",
+       "text": "Als reden wordt genoemd dat God in zes dagen alles maakte en de zevende dag rustte."
+      },
+      {
+       "k": "text",
+       "text": "Daarna: eer je vader en moeder. Daar hoort een belofte van lang leven in het land bij."
+      },
+      {
+       "k": "ask",
+       "q": "Voor wie is de rustdag bedoeld?",
+       "options": [
+        "Alleen voor de priesters",
+        "Voor het hele huis, ook knechten en dieren",
+        "Alleen voor de vaders van het gezin"
+       ],
+       "answer": 1,
+       "reply": "Ook wie weinig te zeggen heeft, krijgt rust. Dat is bijzonder voor een volk dat slaaf was."
+      }
+     ]
+    },
+    {
+     "title": "De naaste",
+     "ref": "Exodus 20:13-17",
+     "icon": "people",
+     "place": "Berg Sinaï",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan volgen korte woorden: niet doden, geen overspel, niet stelen, geen valse verklaring over een ander."
+      },
+      {
+       "k": "text",
+       "text": "Overspel is ontrouw in een huwelijk. Het laatste gebod gaat over verlangen: begeer niet wat van een ander is."
+      }
+     ]
+    },
+    {
+     "title": "Ontzag en een altaar",
+     "ref": "Exodus 20:18-26",
+     "icon": "pray",
+     "place": "Berg Sinaï",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het volk is bang en blijft op afstand. Ze vragen of Mozes met hen wil spreken in plaats van God."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 20,
+        "from": 20,
+        "to": 20
+       }
+      },
+      {
+       "k": "text",
+       "text": "God zegt: maak geen goden van zilver of goud. Een eenvoudig altaar van aarde of ongehouwen steen is genoeg."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-exodus_20_volgorde",
+   "q": "Zet de delen van dit hoofdstuk in de goede volgorde",
+   "items": [
+    "God noemt de bevrijding uit Egypte",
+    "Geboden over God en de rustdag",
+    "Geboden over de omgang met elkaar",
+    "Het volk blijft op afstand"
+   ],
+   "exp": "Eerst de bevrijding (2), dan God en de sabbat (3-11), de naaste (12-17) en de reactie (18).",
+   "passage": {
+    "chapter": 20,
+    "from": 2,
+    "to": 18
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Welke geboden gaan over God, en welke over mensen onder elkaar?",
+   "passages": [
+    {
+     "chapter": 20,
+     "from": 1,
+     "to": 11
+    },
+    {
+     "chapter": 20,
+     "from": 12,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_20_basis",
+   "kind": "Meerkeuze",
+   "q": "Waarmee begint God voordat Hij geboden geeft?",
+   "options": [
+    "Met wat Hij voor het volk gedaan heeft",
+    "Met de straf voor wie ongehoorzaam is",
+    "Met een lijst van offers die nodig zijn"
+   ],
+   "answer": 0,
+   "exp": "Hij heeft hen uit Egypte geleid (vers 2).",
+   "passage": {
+    "chapter": 20,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_20_begeren",
+   "kind": "Denkvraag",
+   "q": "Waarover gaat het laatste gebod vooral?",
+   "options": [
+    "Over het bouwen van altaren",
+    "Over wat er vanbinnen in je leeft",
+    "Over de tijd van de rustdag"
+   ],
+   "answer": 1,
+   "exp": "Begeren is verlangen naar wat van een ander is. Het gebod raakt ook het hart.",
+   "passage": {
+    "chapter": 20,
+    "from": 17,
+    "to": 17
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_20_tf",
+   "kind": "Waar of onwaar",
+   "q": "Het volk wil graag dat God rechtstreeks tegen hen blijft spreken.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Ze vragen juist of Mozes wil spreken, uit angst te sterven (vers 19).",
+   "passage": {
+    "chapter": 20,
+    "from": 18,
+    "to": 19
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-exodus_20_koppel",
+   "pairs": [
+    [
+     "De sabbat",
+     "rust na zes dagen werk"
+    ],
+    [
+     "Vader en moeder",
+     "moeten geëerd worden"
+    ],
+    [
+     "Het altaar",
+     "van aarde of ongehouwen steen"
+    ]
+   ],
+   "exp": "De sabbat (8-10), de ouders (12) en het altaar (24-25).",
+   "passage": {
+    "chapter": 20,
+    "from": 8,
+    "to": 25
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Jezus over de geboden",
+   "body": "Als iemand Jezus vraagt wat het grootste gebod is, noemt Hij twee dingen: God liefhebben met heel je hart en je naaste als jezelf. Daaraan hangt volgens Hem heel de wet.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 22,
+     "from": 37,
+     "to": 40
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Welk van deze woorden vind jij in deze tijd het meest nodig, en waarom?"
+  }
+ ]
+}

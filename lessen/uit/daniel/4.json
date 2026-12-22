@@ -1,0 +1,300 @@
+{
+ "title": "De hoogmoed van een koning",
+ "chapter": 4,
+ "book": "Daniël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een brief van de koning",
+   "body": "Dit hoofdstuk is geschreven als een bericht van Nebukadnezar aan alle volken. Hij vertelt zelf wat God met hem deed. In sommige vertalingen zijn de verzen anders genummerd.",
+   "facts": [
+    {
+     "icon": "pen",
+     "label": "Vorm",
+     "value": "De koning vertelt in de ik-vorm"
+    },
+    {
+     "icon": "warning",
+     "label": "Hoogmoed",
+     "value": "Jezelf te groot vinden"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Wie vertelt het grootste deel van dit hoofdstuk?",
+   "exp": "Het begint als een boodschap van koning Nebukadnezar aan alle volken.",
+   "options": [
+    "De moeder van Daniël",
+    "De koning zelf",
+    "Een van de drie vrienden"
+   ],
+   "answer": 1,
+   "id": "daniel_4_mc1",
+   "passage": {
+    "chapter": 4,
+    "from": 1,
+    "to": 4
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Daniël 4",
+   "scenes": [
+    {
+     "title": "De grote boom",
+     "ref": "Daniël 4:4-18",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De koning leeft rustig in zijn paleis, tot een droom hem bang maakt."
+      },
+      {
+       "k": "text",
+       "text": "Hij ziet een boom tot aan de hemel, met voedsel en schaduw voor alle dieren. Een hemelse wachter beveelt de boom om te hakken. De stronk blijft staan."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 4,
+        "from": 17,
+        "to": 17
+       }
+      }
+     ]
+    },
+    {
+     "title": "Daniël schrikt",
+     "ref": "Daniël 4:19-27",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Daniël is een tijd ontsteld. De koning zegt dat hij gerust mag spreken."
+      },
+      {
+       "k": "text",
+       "text": "De boom bent u, zegt Daniël. U zult van de mensen worden verjaagd en leven als een dier, tot u erkent dat God regeert."
+      },
+      {
+       "k": "text",
+       "text": "De stronk blijft, want de koning krijgt zijn rijk later terug."
+      },
+      {
+       "k": "text",
+       "text": "Daniël geeft ook raad: breek met uw zonden en wees goed voor arme mensen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat raadt Daniël de koning aan?",
+       "options": [
+        "Een grotere boom laten planten",
+        "De wijzen van Babel wegsturen",
+        "Recht doen en zorgen voor armen"
+       ],
+       "answer": 2,
+       "reply": "Hij hoopt dat de rust van de koning dan langer duurt."
+      }
+     ]
+    },
+    {
+     "title": "Op het paleisdak",
+     "ref": "Daniël 4:28-33",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een jaar later loopt de koning op zijn paleis en kijkt naar de stad."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 4,
+        "from": 30,
+        "to": 30
+       }
+      },
+      {
+       "k": "text",
+       "text": "Terwijl hij nog praat, klinkt een stem uit de hemel. Hij wordt verstoten en eet gras als een os."
+      },
+      {
+       "k": "ask",
+       "q": "Wanneer valt het oordeel?",
+       "options": [
+        "Terwijl hij zichzelf staat te prijzen",
+        "Terwijl hij met Daniël zit te eten",
+        "Terwijl hij in een veldslag vecht"
+       ],
+       "answer": 0,
+       "reply": "Hij noemt de stad het werk van zijn eigen macht."
+      }
+     ]
+    },
+    {
+     "title": "Omhoog kijken",
+     "ref": "Daniël 4:34-37",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Na de gestelde tijd kijkt Nebukadnezar op naar de hemel. Zijn verstand komt terug."
+      },
+      {
+       "k": "text",
+       "text": "Hij prijst God en krijgt zijn koningschap terug."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 4,
+        "from": 37,
+        "to": 37
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "q": "Zet in de goede volgorde",
+   "items": [
+    "De koning droomt van een boom",
+    "Daniël legt de droom uit",
+    "De koning leeft als een dier",
+    "Hij prijst de God van de hemel"
+   ],
+   "exp": "Zo loopt de geschiedenis.",
+   "stage": "Verhaallijn",
+   "id": "daniel_4_volgorde1",
+   "passage": {
+    "chapter": 4,
+    "from": 5,
+    "to": 34
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vergelijk wat de koning voor en na zijn val zegt.",
+   "passages": [
+    {
+     "chapter": 4,
+     "from": 29,
+     "to": 37
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wie stelt de boom in de droom voor?",
+   "exp": "Daniël zegt: dat bent u (vers 22).",
+   "options": [
+    "De stad Jeruzalem",
+    "De koning zelf",
+    "Het volk van Juda"
+   ],
+   "answer": 1,
+   "id": "daniel_4_mc2",
+   "passage": {
+    "chapter": 4,
+    "from": 20,
+    "to": 22
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Waarom blijft de stronk in de grond?",
+   "exp": "Vers 26: het koningschap blijft voor hem bewaard.",
+   "options": [
+    "De boom moet gebruikt worden als brandhout",
+    "De dieren moeten er altijd blijven wonen",
+    "De koning zal zijn rijk later terugkrijgen"
+   ],
+   "answer": 2,
+   "id": "daniel_4_mc3",
+   "passage": {
+    "chapter": 4,
+    "from": 26,
+    "to": 26
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Denkvraag",
+   "q": "Wat heeft Nebukadnezar aan het eind geleerd?",
+   "exp": "Zo eindigt hij zelf zijn verhaal (vers 37).",
+   "options": [
+    "God kan vernederen wie trots is",
+    "Een koning staat boven iedereen",
+    "Dromen hebben nooit betekenis"
+   ],
+   "answer": 0,
+   "id": "daniel_4_mc4",
+   "passage": {
+    "chapter": 4,
+    "from": 37,
+    "to": 37
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "Hoge boom",
+     "de machtige koning"
+    ],
+    [
+     "Omhakken",
+     "verstoten worden"
+    ],
+    [
+     "Stronk",
+     "het rijk blijft bewaard"
+    ]
+   ],
+   "exp": "Zie de uitleg in vers 22-26.",
+   "id": "daniel_4_koppel1",
+   "passage": {
+    "chapter": 4,
+    "from": 22,
+    "to": 26
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Genade na de val",
+   "body": "Het oordeel is niet het einde. Er staat steeds bij waartoe het dient: dat de koning erkent wie regeert. Als hij omhoog kijkt, krijgt hij zijn verstand terug."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Waar ben jij trots op, en aan wie dank je dat ook een beetje?"
+  }
+ ]
+}

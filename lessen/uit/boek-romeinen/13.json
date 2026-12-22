@@ -1,0 +1,311 @@
+{
+ "title": "Overheid, liefde en de dag",
+ "chapter": 13,
+ "book": "Romeinen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Christen in een keizerrijk",
+   "body": "De lezers wonen in Rome, het centrum van een groot rijk. Hoe ga je om met wie de macht heeft? En hoe met de mensen om je heen? Daarover gaat dit korte hoofdstuk.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Overheid",
+     "value": "Wie in stad of land het bestuur heeft"
+    },
+    {
+     "icon": "hand",
+     "label": "Belasting",
+     "value": "Geld dat je aan het bestuur betaalt"
+    },
+    {
+     "icon": "heart",
+     "label": "De wet",
+     "value": "Hier vooral de geboden over de omgang met anderen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-romeinen_13_context",
+   "kind": "Meerkeuze",
+   "q": "Over welke drie dingen gaat dit hoofdstuk?",
+   "options": [
+    "Tempel, offers en priesters",
+    "Overheid, naastenliefde en wakker leven",
+    "Zeereizen, stormen en havens"
+   ],
+   "answer": 1,
+   "exp": "Zo is het hoofdstuk opgebouwd.",
+   "passage": {
+    "chapter": 13,
+    "from": 1,
+    "to": 14
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Romeinen 13",
+   "scenes": [
+    {
+     "title": "Het gezag",
+     "ref": "Romeinen 13:1-5",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Paulus zegt dat ieder zich aan de overheid moet onderwerpen. Er is geen macht dan van God."
+      },
+      {
+       "k": "text",
+       "text": "De overheid is er om het kwade te straffen en staat in dienst van het goede. Het zwaard is het beeld voor haar recht om te straffen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 13,
+        "from": 5,
+        "to": 5
+       }
+      },
+      {
+       "k": "text",
+       "text": "Hoe ver deze gehoorzaamheid gaat bij een onrechtvaardig bestuur, is een vraag waarover christenen veel hebben nagedacht."
+      },
+      {
+       "k": "ask",
+       "q": "Welke twee redenen noemt Paulus om te gehoorzamen?",
+       "options": [
+        "De straf en ook het geweten",
+        "De beloning en ook de eer",
+        "De gewoonte en ook de vrees voor buren"
+       ],
+       "answer": 0,
+       "reply": "Niet alleen uit angst, maar ook omdat je weet dat het goed is."
+      }
+     ]
+    },
+    {
+     "title": "Geef wat je schuldig bent",
+     "ref": "Romeinen 13:6-7",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Daarom betaal je belasting. Geef ieder wat hem toekomt: belasting, tol, ontzag of eer."
+      }
+     ]
+    },
+    {
+     "title": "Een schuld die blijft",
+     "ref": "Romeinen 13:8-10",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Blijf niemand iets schuldig, behalve elkaar liefhebben. Wie dat doet, vervult de wet."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 13,
+        "from": 9,
+        "to": 9
+       }
+      },
+      {
+       "k": "text",
+       "text": "De liefde doet de naaste geen kwaad. Je naaste is de mens die op je weg komt."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe vat Paulus de geboden samen?",
+       "options": [
+        "Breng elke dag een offer",
+        "Heb je naaste lief als jezelf",
+        "Vermijd wie anders denkt dan jij"
+       ],
+       "answer": 1,
+       "reply": "Wie liefheeft, steelt niet, doodt niet en begeert niet wat van een ander is."
+      }
+     ]
+    },
+    {
+     "title": "Het wordt dag",
+     "ref": "Romeinen 13:11-14",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Paulus zegt dat het tijd is om wakker te worden. De redding is dichterbij dan toen zij gingen geloven."
+      },
+      {
+       "k": "text",
+       "text": "Leg de daden van het donker af, zoals dronkenschap en jaloersheid, en trek als het ware Jezus Christus aan, als nieuwe kleding."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-romeinen_13_volgorde",
+   "q": "Zet de onderwerpen in de volgorde van het hoofdstuk",
+   "items": [
+    "Onderwerp je aan de overheid",
+    "Geef ieder wat je hem schuldig bent",
+    "Heb je naaste lief",
+    "Word wakker, de dag is dichtbij"
+   ],
+   "exp": "Paulus gaat van het openbare leven naar de liefde en de tijd.",
+   "passage": {
+    "chapter": 13,
+    "from": 1,
+    "to": 14
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op het woord 'schuldig'. Welke schuld raakt volgens Paulus nooit op?",
+   "passages": [
+    {
+     "chapter": 13,
+     "from": 7,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_13_liefde",
+   "kind": "Meerkeuze",
+   "q": "Waarom is liefde de vervulling van de wet?",
+   "options": [
+    "Liefde maakt alle regels verboden",
+    "Liefde geldt alleen binnen de familie",
+    "Liefde doet de naaste geen kwaad"
+   ],
+   "answer": 2,
+   "exp": "De geboden beschermen de ander; dat doet de liefde ook.",
+   "passage": {
+    "chapter": 13,
+    "from": 8,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_13_overheid",
+   "kind": "Meerkeuze",
+   "q": "Wat is volgens dit hoofdstuk de taak van de overheid?",
+   "options": [
+    "Het goede dienen en het kwade straffen",
+    "De gelovigen leren hoe zij moeten bidden",
+    "Zorgen dat niemand belasting hoeft te betalen"
+   ],
+   "answer": 0,
+   "exp": "Paulus noemt haar een dienares van God.",
+   "passage": {
+    "chapter": 13,
+    "from": 3,
+    "to": 4
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_13_dag",
+   "kind": "Denkvraag",
+   "q": "Wat bedoelt Paulus met het afleggen van de werken van de duisternis?",
+   "options": [
+    "Alleen nog overdag werken en 's avonds rusten",
+    "Stoppen met gedrag dat het daglicht niet verdraagt",
+    "Lampen aansteken in de huizen van de gemeente"
+   ],
+   "answer": 1,
+   "exp": "Het is beeldtaal voor een ander leven.",
+   "passage": {
+    "chapter": 13,
+    "from": 12,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_13_belasting",
+   "kind": "Waar of onwaar",
+   "q": "Volgens Paulus hoeven gelovigen geen belasting te betalen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij zegt juist dat zij die moeten geven.",
+   "passage": {
+    "chapter": 13,
+    "from": 6,
+    "to": 7
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-romeinen_13_koppel",
+   "pairs": [
+    [
+     "Belasting",
+     "geef je aan wie die toekomt"
+    ],
+    [
+     "De naaste",
+     "heb je lief als jezelf"
+    ],
+    [
+     "De nacht",
+     "is bijna voorbij"
+    ]
+   ],
+   "exp": "Zie de verzen 7, 9 en 12.",
+   "passage": {
+    "chapter": 13,
+    "from": 7,
+    "to": 12
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "De grens in Handelingen",
+   "body": "Ook de apostelen kregen met gezag te maken. Toen de Joodse raad hun verbood over Jezus te spreken, antwoordden zij dat men God meer moet gehoorzamen dan mensen. Die tekst wordt vaak naast Romeinen 13 gelezen.",
+   "passages": [
+    {
+     "book": "Handelingen",
+     "chapter": 5,
+     "from": 29,
+     "to": 29
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Liefde noemt Paulus een schuld die nooit klaar is. Aan wie zou jij deze week iets van die schuld kunnen afbetalen?"
+  }
+ ]
+}

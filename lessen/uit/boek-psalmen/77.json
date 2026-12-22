@@ -1,35 +1,316 @@
-{"title":"Wakker met grote vragen","chapter":77,"book":"Psalmen","steps":[
- {"t":"info","stage":"Context","title":"Een slapeloze nacht","body":"Iemand roept in nood tot God en kan niet slapen. Hij vraagt zich af of God zijn volk vergeten is. Daarna gaat hij terugdenken aan wat God eerder deed.","facts":[
-  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van Asaf"},
-  {"icon":"bed","label":"Moment","value":"In de nacht, zonder slaap"},
-  {"icon":"question","label":"Soort lied","value":"Een klacht die overgaat in herinneren"}]},
- {"t":"mc","stage":"Context","id":"boek-psalmen_77_context","kind":"Meerkeuze","q":"Wanneer is de dichter aan het bidden en piekeren?","options":["Tijdens een feest op klaarlichte dag","In de nacht, als hij niet slaapt","Onder het werk op het land"],"answer":1,"exp":"Hij strekt 's nachts zijn hand uit en zijn ogen blijven open.","passage":{"chapter":77,"from":3,"to":5}},
- {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 77","scenes":[
-  {"title":"Niet te troosten","ref":"Psalm 77:1-7","icon":"bed","place":null,"visual":"none","beats":[
-   {"k":"text","text":"De dichter roept hardop tot God. In zijn nood zoekt hij de Heer, ook midden in de nacht."},
-   {"k":"text","text":"Niets troost hem. Als hij aan God denkt, wordt het eerst alleen maar zwaarder. Hij kan niet eens praten."},
-   {"k":"verse","passage":{"chapter":77,"from":3,"to":4}},
-   {"k":"text","text":"Hij denkt aan vroeger, toen hij nog kon zingen."}]},
-  {"title":"Vragen in het donker","ref":"Psalm 77:8-11","icon":"question","place":null,"visual":"none","beats":[
-   {"k":"text","text":"Dan komen de vragen. Zal God ons voor altijd wegduwen? Is zijn trouwe liefde op?"},
-   {"k":"text","text":"Is God vergeten genadig te zijn? Hij durft deze vragen hardop te stellen."},
-   {"k":"verse","passage":{"chapter":77,"from":8,"to":10}},
-   {"k":"ask","q":"Wat is de kern van deze vragen?","options":["Of God zijn trouw en genade heeft opgegeven","Of de dichter wel mooi genoeg kan zingen","Of het volk een nieuwe koning nodig heeft"],"answer":0,"reply":"Hij twijfelt niet of God bestaat, maar of God nog wel voor zijn volk is."}]},
-  {"title":"Ik zal gedenken","ref":"Psalm 77:12-16","icon":"scroll","place":null,"visual":"none","beats":[
-   {"k":"text","text":"Nu neemt hij een besluit. Hij gaat bewust terugdenken aan de daden en wonderen van de HEER."},
-   {"k":"verse","passage":{"chapter":77,"from":12,"to":13}},
-   {"k":"text","text":"Zijn toon verandert: wie is zo groot als God? Hij heeft zijn volk, de kinderen van Jakob en Jozef, bevrijd."},
-   {"k":"ask","q":"Wat gaat de dichter doen om uit zijn gepieker te komen?","options":["Proberen alles te vergeten en te slapen","Terugdenken aan wat God gedaan heeft","Vertrekken naar een ander land"],"answer":1,"reply":"Hij verschuift zijn blik van zijn eigen nood naar Gods daden van vroeger."}]},
-  {"title":"Een weg door de zee","ref":"Psalm 77:17-21","icon":"water","place":"Rode Zee","visual":"none","beats":[
-   {"k":"text","text":"Hij ziet het voor zich: het water beeft, de wolken gieten, de donder rolt en de bliksem licht de wereld op."},
-   {"k":"text","text":"Gods weg liep dwars door de zee, al waren zijn voetstappen niet te zien."},
-   {"k":"verse","passage":{"chapter":77,"from":20,"to":21}},
-   {"k":"text","text":"Hij leidde zijn volk als een kudde, door Mozes en Aäron. Daar eindigt de psalm."}]}]},
- {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_77_volgorde","q":"Zet de stappen van de dichter in de goede volgorde","items":["Roepen en geen troost vinden","Vragen of God vergeten is","Besluiten Gods daden te gedenken","De tocht door de zee voor zich zien"],"exp":"De psalm gaat van nood (2) naar vragen (8), het keerpunt (12) en de zee (17).","passage":{"chapter":77,"from":2,"to":21}},
- {"t":"read","stage":"Lezen","wise":"Let op hoe vaak 'ik' klinkt in het begin en 'U' aan het einde.","passages":[{"chapter":77,"from":2,"to":21}]},
- {"t":"mc","stage":"Begrip","id":"boek-psalmen_77_leiders","kind":"Meerkeuze","q":"Door wie leidde God zijn volk volgens het slot?","options":["Door Mozes en Aäron","Door David en Salomo","Door Abraham en Izak"],"answer":0,"exp":"God leidde het volk als een kudde door Mozes en Aäron (77:21).","passage":{"chapter":77,"from":21,"to":21}},
- {"t":"mc","stage":"Begrip","id":"boek-psalmen_77_waar","kind":"Waar of onwaar","q":"De dichter stelt zijn zware vragen over God niet uit.","options":["Waar","Onwaar"],"answer":0,"exp":"Hij spreekt ze openlijk uit: is God vergeten genadig te zijn (77:8-10).","passage":{"chapter":77,"from":8,"to":10}},
- {"t":"mc","stage":"Begrip","id":"boek-psalmen_77_kern","kind":"Denkvraag","q":"Waarom helpt het verhaal van de zee de dichter?","options":["Het toont dat God redde waar geen weg leek","Het bewijst dat zijn nood al voorbij is","Het laat zien dat hij zelf sterk genoeg is"],"answer":0,"exp":"God baande een weg door grote wateren. Dat geeft hoop in een uitzichtloze tijd.","passage":{"chapter":77,"from":17,"to":21}},
- {"t":"match","stage":"Begrip","id":"boek-psalmen_77_koppel","pairs":[["Open ogen","niet kunnen slapen"],["Weg in de zee","Gods redding"],["Kudde","het volk dat geleid wordt"]],"exp":"De psalm begint in een slapeloze nacht en eindigt bij de herder van het volk.","passage":{"chapter":77,"from":5,"to":21}},
- {"t":"info","stage":"Verdieping","title":"Een open einde","body":"De psalm sluit niet af met het bericht dat de nood voorbij is. Hij eindigt bij de herinnering aan de uittocht. De dichter heeft weer iets om zich aan vast te houden, ook al is niet alles beantwoord.","passages":[{"book":"Exodus","chapter":14,"from":21,"to":22}]},
- {"t":"reflect","stage":"Verdieping","q":"Welke goede herinnering kan jou houvast geven als je 's nachts ligt te piekeren?"}]}
+{
+ "title": "Wakker met grote vragen",
+ "chapter": 77,
+ "book": "Psalmen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een slapeloze nacht",
+   "body": "Iemand roept in nood tot God en kan niet slapen. Hij vraagt zich af of God zijn volk vergeten is. Daarna gaat hij terugdenken aan wat God eerder deed.",
+   "facts": [
+    {
+     "icon": "pen",
+     "label": "Van wie",
+     "value": "Boven de psalm staat de naam van Asaf"
+    },
+    {
+     "icon": "bed",
+     "label": "Moment",
+     "value": "In de nacht, zonder slaap"
+    },
+    {
+     "icon": "question",
+     "label": "Soort lied",
+     "value": "Een klacht die overgaat in herinneren"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-psalmen_77_context",
+   "kind": "Meerkeuze",
+   "q": "Wanneer is de dichter aan het bidden en piekeren?",
+   "options": [
+    "Tijdens een feest op klaarlichte dag",
+    "In de nacht, als hij niet slaapt",
+    "Onder het werk op het land"
+   ],
+   "answer": 1,
+   "exp": "Hij strekt 's nachts zijn hand uit en zijn ogen blijven open.",
+   "passage": {
+    "chapter": 77,
+    "from": 3,
+    "to": 5
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Psalm 77",
+   "scenes": [
+    {
+     "title": "Niet te troosten",
+     "ref": "Psalm 77:1-7",
+     "icon": "bed",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De dichter roept hardop tot God. In zijn nood zoekt hij de Heer, ook midden in de nacht."
+      },
+      {
+       "k": "text",
+       "text": "Niets troost hem. Als hij aan God denkt, wordt het eerst alleen maar zwaarder. Hij kan niet eens praten."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 77,
+        "from": 3,
+        "to": 4
+       }
+      },
+      {
+       "k": "text",
+       "text": "Hij denkt terug aan vroeger en aan zijn muziek."
+      }
+     ]
+    },
+    {
+     "title": "Vragen in het donker",
+     "ref": "Psalm 77:8-11",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan komen de vragen. Zal God ons voor altijd wegduwen? Is zijn trouwe liefde op?"
+      },
+      {
+       "k": "text",
+       "text": "Is God vergeten genadig te zijn? Hij durft deze vragen hardop te stellen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 77,
+        "from": 8,
+        "to": 10
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat is de kern van deze vragen?",
+       "options": [
+        "Of God zijn trouw en genade heeft opgegeven",
+        "Of de dichter wel mooi genoeg kan zingen",
+        "Of het volk een nieuwe koning nodig heeft"
+       ],
+       "answer": 0,
+       "reply": "Hij twijfelt niet of God bestaat, maar of God nog wel voor zijn volk is."
+      }
+     ]
+    },
+    {
+     "title": "Ik zal gedenken",
+     "ref": "Psalm 77:12-16",
+     "icon": "scroll",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu neemt hij een besluit. Hij gaat bewust terugdenken aan de daden en wonderen van de HEER."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 77,
+        "from": 12,
+        "to": 13
+       }
+      },
+      {
+       "k": "text",
+       "text": "Zijn toon verandert: wie is zo groot als God? Hij heeft zijn volk, de kinderen van Jakob en Jozef, bevrijd."
+      },
+      {
+       "k": "ask",
+       "q": "Wat gaat de dichter doen om uit zijn gepieker te komen?",
+       "options": [
+        "Proberen alles te vergeten en te slapen",
+        "Terugdenken aan wat God gedaan heeft",
+        "Vertrekken naar een ander land"
+       ],
+       "answer": 1,
+       "reply": "Hij verschuift zijn blik van zijn eigen nood naar Gods daden van vroeger."
+      }
+     ]
+    },
+    {
+     "title": "Een weg door de zee",
+     "ref": "Psalm 77:17-21",
+     "icon": "water",
+     "place": "Rode Zee",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Hij ziet het voor zich: het water beeft, de wolken gieten, de donder rolt en de bliksem licht de wereld op."
+      },
+      {
+       "k": "text",
+       "text": "Gods weg liep dwars door de zee, al waren zijn voetstappen niet te zien."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 77,
+        "from": 20,
+        "to": 21
+       }
+      },
+      {
+       "k": "text",
+       "text": "Hij leidde zijn volk als een kudde, door Mozes en Aäron. Daar eindigt de psalm."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-psalmen_77_volgorde",
+   "q": "Zet de stappen van de dichter in de goede volgorde",
+   "items": [
+    "Roepen en geen troost vinden",
+    "Vragen of God vergeten is",
+    "Besluiten Gods daden te gedenken",
+    "De tocht door de zee voor zich zien"
+   ],
+   "exp": "De psalm gaat van nood (2) naar vragen (8), het keerpunt (12) en de zee (17).",
+   "passage": {
+    "chapter": 77,
+    "from": 2,
+    "to": 21
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op hoe vaak 'ik' klinkt in het begin en 'U' aan het einde.",
+   "passages": [
+    {
+     "chapter": 77,
+     "from": 2,
+     "to": 21
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_77_leiders",
+   "kind": "Meerkeuze",
+   "q": "Door wie leidde God zijn volk volgens het slot?",
+   "options": [
+    "Door Mozes en Aäron",
+    "Door David en Salomo",
+    "Door Abraham en Izak"
+   ],
+   "answer": 0,
+   "exp": "God leidde het volk als een kudde door Mozes en Aäron (77:21).",
+   "passage": {
+    "chapter": 77,
+    "from": 21,
+    "to": 21
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_77_waar",
+   "kind": "Waar of onwaar",
+   "q": "De dichter durft zijn zware vragen over God niet uit te spreken.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij spreekt ze openlijk uit: is God vergeten genadig te zijn (77:8-10).",
+   "passage": {
+    "chapter": 77,
+    "from": 8,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_77_kern",
+   "kind": "Denkvraag",
+   "q": "Waarom helpt het verhaal van de zee de dichter?",
+   "options": [
+    "Het toont dat God redde waar geen weg leek",
+    "Het bewijst dat zijn nood al voorbij is",
+    "Het laat zien dat hij zelf sterk genoeg is"
+   ],
+   "answer": 0,
+   "exp": "God baande een weg door grote wateren. Dat geeft hoop in een uitzichtloze tijd.",
+   "passage": {
+    "chapter": 77,
+    "from": 17,
+    "to": 21
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-psalmen_77_koppel",
+   "pairs": [
+    [
+     "Open ogen",
+     "niet kunnen slapen"
+    ],
+    [
+     "Weg in de zee",
+     "Gods redding"
+    ],
+    [
+     "Kudde",
+     "het volk dat geleid wordt"
+    ]
+   ],
+   "exp": "De psalm begint in een slapeloze nacht en eindigt bij de herder van het volk.",
+   "passage": {
+    "chapter": 77,
+    "from": 5,
+    "to": 21
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een open einde",
+   "body": "De psalm sluit niet af met het bericht dat de nood voorbij is. Hij eindigt bij de herinnering aan de uittocht. De dichter heeft weer iets om zich aan vast te houden, ook al is niet alles beantwoord.",
+   "passages": [
+    {
+     "book": "Exodus",
+     "chapter": 14,
+     "from": 21,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Welke goede herinnering kan jou houvast geven als je 's nachts ligt te piekeren?"
+  }
+ ]
+}

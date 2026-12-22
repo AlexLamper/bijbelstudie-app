@@ -1,0 +1,331 @@
+{
+ "title": "Kijken door het raam",
+ "chapter": 7,
+ "book": "Spreuken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een les als verhaal",
+   "body": "Deze keer geeft de vader geen rij regels. Hij vertelt wat hij zelf zag toen hij uit zijn raam keek.",
+   "facts": [
+    {
+     "icon": "search",
+     "label": "Vorm",
+     "value": "Een kort verhaal met een les aan begin en eind"
+    },
+    {
+     "icon": "people",
+     "label": "Personen",
+     "value": "Een onnadenkende jongeman en een getrouwde vrouw"
+    },
+    {
+     "icon": "heart",
+     "label": "Oogappel",
+     "value": "Het tere midden van je oog, dat je vanzelf beschermt"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-spreuken_7_context",
+   "kind": "Meerkeuze",
+   "q": "Hoe brengt de vader zijn les in dit hoofdstuk vooral?",
+   "options": [
+    "Met een lijst van wetten en straffen",
+    "Met een verhaal over iets wat hij zag",
+    "Met een lied over de oogst"
+   ],
+   "answer": 1,
+   "exp": "Door een verhaal zie je stap voor stap hoe iemand erin loopt.",
+   "passage": {
+    "chapter": 7,
+    "from": 6,
+    "to": 8
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Spreuken 7",
+   "scenes": [
+    {
+     "title": "Bewaar het als je oog",
+     "ref": "Spreuken 7:1-5",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De vader begint met een opdracht. Bewaar mijn lessen zoals je de pupil van je oog beschermt."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 7,
+        "from": 4,
+        "to": 4
+       }
+      },
+      {
+       "k": "text",
+       "text": "Wie wijsheid als een vertrouwde zus heeft, is beter bestand tegen mooie praatjes."
+      }
+     ]
+    },
+    {
+     "title": "Een jongen op straat",
+     "ref": "Spreuken 7:6-9",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Door het venster ziet de vader een jongeman zonder veel inzicht."
+      },
+      {
+       "k": "text",
+       "text": "Hij loopt langs de hoek waar de vrouw woont en slaat de weg naar haar huis in. Het begint al te schemeren."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 7,
+        "from": 8,
+        "to": 9
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat is het eerste dat de jongen verkeerd doet?",
+       "options": [
+        "Hij vertelt leugens aan de vader",
+        "Hij breekt bij haar in",
+        "Hij gaat de kant van haar huis op"
+       ],
+       "answer": 2,
+       "reply": "Het begint met waar hij gaat lopen, nog voor er iets gebeurt."
+      }
+     ]
+    },
+    {
+     "title": "Haar woorden",
+     "ref": "Spreuken 7:10-20",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De vrouw komt hem tegemoet, brutaal en onrustig. Zij grijpt hem vast en kust hem."
+      },
+      {
+       "k": "text",
+       "text": "Zij klinkt zelfs vroom: ik heb vandaag mijn offers gebracht, er is eten genoeg. En ik zocht juist jou."
+      },
+      {
+       "k": "text",
+       "text": "Zij beschrijft haar geurende bed en stelt hem gerust: haar man is ver op reis en komt voorlopig niet terug."
+      },
+      {
+       "k": "ask",
+       "q": "Waarmee stelt de vrouw de jongen gerust?",
+       "options": [
+        "Haar man is lang van huis",
+        "Haar man vindt het goed",
+        "De buren zijn allemaal vrienden"
+       ],
+       "answer": 0,
+       "reply": "Zij wekt de indruk dat niemand het zal weten (7:19-20)."
+      }
+     ]
+    },
+    {
+     "title": "Als een dier naar de strik",
+     "ref": "Spreuken 7:21-23",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Haar gepraat haalt hem over. Ineens gaat hij achter haar aan."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 7,
+        "from": 22,
+        "to": 22
+       }
+      },
+      {
+       "k": "text",
+       "text": "De vader vergelijkt hem met een vogel die naar een net vliegt en niet weet dat het zijn leven kost."
+      }
+     ]
+    },
+    {
+     "title": "Daarom: luister",
+     "ref": "Spreuken 7:24-27",
+     "icon": "family",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu draait de vader zich van het raam naar zijn kinderen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 7,
+        "from": 25,
+        "to": 25
+       }
+      },
+      {
+       "k": "text",
+       "text": "Velen zijn zo al ten val gekomen. Niemand moet denken dat hij de enige uitzondering is."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-spreuken_7_volgorde",
+   "q": "Zet het verhaal in de goede volgorde.",
+   "items": [
+    "De jongen loopt richting haar huis",
+    "De vrouw komt hem tegemoet",
+    "Zij praat op hem in",
+    "Hij gaat achter haar aan"
+   ],
+   "exp": "Stap voor stap komt hij dichterbij, tot hij meegaat.",
+   "passage": {
+    "chapter": 7,
+    "from": 8,
+    "to": 22
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees vers 6-23 als een kort verhaal. Waar had de jongen nog kunnen omkeren?",
+   "passages": [
+    {
+     "chapter": 7,
+     "from": 6,
+     "to": 13
+    },
+    {
+     "chapter": 7,
+     "from": 21,
+     "to": 27
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_7_vroom",
+   "kind": "Meerkeuze",
+   "q": "Waarom klinken de woorden van de vrouw gevaarlijk onschuldig?",
+   "options": [
+    "Zij vraagt hem om geld te lenen",
+    "Zij mengt iets vrooms en gezelligs door haar verleiding",
+    "Zij dreigt hem als hij niet meekomt"
+   ],
+   "answer": 1,
+   "exp": "Offers en een maaltijd maken het verkeerde aantrekkelijk en gewoon.",
+   "passage": {
+    "chapter": 7,
+    "from": 14,
+    "to": 15
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_7_plots",
+   "kind": "Waar of onwaar",
+   "q": "In het verhaal weet de jongen precies hoe gevaarlijk het voor hem is.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij is als een vogel die niet weet dat de strik zijn leven kost.",
+   "passage": {
+    "chapter": 7,
+    "from": 22,
+    "to": 23
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_7_denk",
+   "kind": "Denkvraag",
+   "q": "Iemand weet dat een bepaalde plek hem steeds in de problemen brengt. Wat leert dit verhaal?",
+   "options": [
+    "Er langslopen om te bewijzen dat hij sterk is",
+    "Pas bij de deur nadenken over wat hij doet",
+    "Die kant niet op gaan, zeker niet in een zwak moment"
+   ],
+   "answer": 2,
+   "exp": "De jongen verloor al terrein toen hij die straat koos.",
+   "passage": {
+    "chapter": 7,
+    "from": 8,
+    "to": 25
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-spreuken_7_koppel",
+   "pairs": [
+    [
+     "De vader",
+     "kijkt door het venster"
+    ],
+    [
+     "De jongeman",
+     "loopt de verkeerde straat in"
+    ],
+    [
+     "De vrouw",
+     "vleit en haalt hem over"
+    ]
+   ],
+   "exp": "Zo zijn de rollen in het verhaal verdeeld.",
+   "passage": {
+    "chapter": 7,
+    "from": 6,
+    "to": 21
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Zuster en vriend",
+   "body": "Tegenover de vreemde vrouw zet de vader een andere vrouwelijke figuur: wijsheid, die je je zus mag noemen. Wie haar als vertrouwde naaste heeft, is minder snel te verleiden. In hoofdstuk 8 neemt zij zelf het woord."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Op welk moment is het volgens jou het makkelijkst om nog om te keren, en waarom?"
+  }
+ ]
+}

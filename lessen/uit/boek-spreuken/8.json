@@ -1,0 +1,324 @@
+{
+ "title": "Wijsheid stelt zich voor",
+ "chapter": 8,
+ "book": "Spreuken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Wijsheid aan het woord",
+   "body": "Na het verhaal over verleiding klinkt een heel andere stem. Wijsheid roept openlijk en vertelt wie zij is.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Plek",
+     "value": "Bij kruispunten en stadspoorten, waar iedereen langskomt"
+    },
+    {
+     "icon": "crown",
+     "label": "Poorten",
+     "value": "Daar werd in een stad recht gesproken en overlegd"
+    },
+    {
+     "icon": "star",
+     "label": "Stijl",
+     "value": "Een gedicht waarin wijsheid als persoon spreekt"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-spreuken_8_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom staat Wijsheid juist bij de stadspoorten?",
+   "options": [
+    "Daar mochten alleen leraren komen",
+    "Daar was het stil genoeg om te bidden",
+    "Daar kwamen veel mensen langs en werd er overlegd"
+   ],
+   "answer": 2,
+   "exp": "Zij zoekt de plek waar zij iedereen kan bereiken.",
+   "passage": {
+    "chapter": 8,
+    "from": 1,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Spreuken 8",
+   "scenes": [
+    {
+     "title": "Voor iedereen",
+     "ref": "Spreuken 8:1-11",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wijsheid verheft haar stem. Zij richt zich tot alle mensen, ook tot wie nog weinig inzicht heeft."
+      },
+      {
+       "k": "text",
+       "text": "Alles wat zij zegt, is waar en recht. Er zit niets verdraaids in."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 8,
+        "from": 10,
+        "to": 11
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat is volgens Wijsheid meer waard dan zilver en goud?",
+       "options": [
+        "Haar onderwijs en kennis",
+        "Een hoge plaats in de stad",
+        "Een groot en mooi huis"
+       ],
+       "answer": 0,
+       "reply": "Wat zij leert, gaat boven wat je kunt kopen."
+      }
+     ]
+    },
+    {
+     "title": "Wat bij haar hoort",
+     "ref": "Spreuken 8:12-21",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ontzag voor de HEER betekent ook: het kwaad haten, en hoogmoed en leugenpraat afwijzen."
+      },
+      {
+       "k": "text",
+       "text": "Koningen en rechters hebben haar nodig om rechtvaardig te regeren."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 8,
+        "from": 17,
+        "to": 17
+       }
+      },
+      {
+       "k": "text",
+       "text": "Zij is dus niet ver weg. Wie haar oprecht zoekt, mag haar vinden."
+      },
+      {
+       "k": "ask",
+       "q": "Wie hebben wijsheid nodig om goed te besturen?",
+       "options": [
+        "Alleen jonge kinderen",
+        "Koningen en rechters",
+        "Alleen de priesters"
+       ],
+       "answer": 1,
+       "reply": "Goed bestuur en eerlijk recht komen niet zonder wijsheid (8:15-16)."
+      }
+     ]
+    },
+    {
+     "title": "Vóór de bergen",
+     "ref": "Spreuken 8:22-31",
+     "icon": "mountain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu gaat Wijsheid ver terug. Zij was er al bij de HEER voordat de aarde er was."
+      },
+      {
+       "k": "text",
+       "text": "Er waren nog geen zeeën, bronnen of bergen. Toen God de hemel maakte en de zee haar grens gaf, was zij erbij."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 8,
+        "from": 30,
+        "to": 31
+       }
+      },
+      {
+       "k": "text",
+       "text": "Het beeld is vol vreugde: zij speelt voor Gods aangezicht en heeft plezier in de mensen."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom vertelt Wijsheid dat zij bij de schepping was?",
+       "options": [
+        "Om te zeggen dat alleen geleerden haar begrijpen",
+        "Om uit te leggen hoe bergen in jaren ontstonden",
+        "Om te laten zien hoe betrouwbaar en oud haar raad is"
+       ],
+       "answer": 2,
+       "reply": "Wie de wereld vanaf het begin kent, weet hoe je erin moet leven."
+      }
+     ]
+    },
+    {
+     "title": "Gelukkig wie luistert",
+     "ref": "Spreuken 8:32-36",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Daarom eindigt zij met een uitnodiging. Luister, word wijs en schuif mijn les niet weg."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 8,
+        "from": 35,
+        "to": 35
+       }
+      },
+      {
+       "k": "text",
+       "text": "Wie elke dag bij haar deur wacht, is gelukkig. Wie haar afwijst, doet vooral zichzelf kwaad."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees vers 22-31 hardop. Let op hoe vaak iets er nog niet was, terwijl Wijsheid er al was.",
+   "passages": [
+    {
+     "chapter": 8,
+     "from": 1,
+     "to": 6
+    },
+    {
+     "chapter": 8,
+     "from": 22,
+     "to": 35
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_8_elite",
+   "kind": "Waar of onwaar",
+   "q": "Wijsheid richt zich in dit hoofdstuk alleen tot mensen die al veel weten.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Zij roept alle mensen, ook wie nog onnadenkend is.",
+   "passage": {
+    "chapter": 8,
+    "from": 4,
+    "to": 5
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_8_haten",
+   "kind": "Meerkeuze",
+   "q": "Wat hoort volgens vers 13 bij ontzag voor de HEER?",
+   "options": [
+    "Het kwade en de hoogmoed haten",
+    "Zoveel mogelijk alleen blijven",
+    "Nooit een mening durven geven"
+   ],
+   "answer": 0,
+   "exp": "Eerbied voor God kiest ook tegen wat kwaad is.",
+   "passage": {
+    "chapter": 8,
+    "from": 13,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_8_denk",
+   "kind": "Denkvraag",
+   "q": "Iemand zegt: wijsheid zoeken heeft geen zin, je vindt haar toch niet. Wat antwoordt vers 17?",
+   "options": [
+    "Wijsheid komt alleen bij toeval",
+    "Wie haar zoekt, zal haar vinden",
+    "Je kunt beter rijkdom zoeken"
+   ],
+   "answer": 1,
+   "exp": "Wijsheid belooft dat zoeken niet vergeefs is.",
+   "passage": {
+    "chapter": 8,
+    "from": 17,
+    "to": 17
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-spreuken_8_koppel",
+   "pairs": [
+    [
+     "Bij de poorten",
+     "roept Wijsheid de mensen"
+    ],
+    [
+     "Bij de schepping",
+     "was zij bij de HEER"
+    ],
+    [
+     "Wie haar vindt",
+     "vindt het leven"
+    ]
+   ],
+   "exp": "Het hoofdstuk gaat van de straat naar het begin en terug naar de lezer.",
+   "passage": {
+    "chapter": 8,
+    "from": 3,
+    "to": 35
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Wijsheid en Christus",
+   "body": "Het Nieuwe Testament noemt Christus de wijsheid van God en zegt dat alles door Hem is gemaakt. Veel christenen lezen Spreuken 8 daarom ook met Hem in gedachten. Uitleggers verschillen over hoe ver die lijn gaat.",
+   "passages": [
+    {
+     "book": "1 Korinthe",
+     "chapter": 1,
+     "from": 24,
+     "to": 24
+    },
+    {
+     "book": "Johannes",
+     "chapter": 1,
+     "from": 1,
+     "to": 3
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wat doet het met je om te lezen dat wijsheid vreugde heeft in mensen?"
+  }
+ ]
+}

@@ -10,7 +10,7 @@
    {"k":"text","text":"Er wordt gevraagd om een nieuw lied, met vrolijke klanken."},
    {"k":"text","text":"De reden: wat God zegt is recht en wat Hij doet is betrouwbaar. Hij houdt van gerechtigheid, en de aarde is vol van Zijn goedheid."}]},
   {"title":"Hij spreekt en het is er","ref":"Psalm 33:6-9","icon":"star","place":null,"visual":"none","beats":[
-   {"k":"text","text":"Het lied gaat terug naar het begin. De hemel en alles wat daar is, zijn gemaakt door Gods woord."},
+   {"k":"text","text":"Het lied gaat terug naar het begin van alles. De hemel en alles wat daar is, zijn gemaakt door Gods woord."},
    {"k":"text","text":"Ook de zee luistert. God verzamelt het water alsof Hij het op voorraad legt."},
    {"k":"verse","passage":{"chapter":33,"from":9,"to":9}},
    {"k":"ask","q":"Waardoor is volgens de psalm de hemel gemaakt?","options":["Door een lange strijd","Door het werk van koningen","Door het woord van de HEER"],"answer":2,"reply":"God hoeft alleen te spreken. Daarom past ontzag voor Hem."}]},
@@ -27,7 +27,7 @@
    {"k":"text","text":"Aan het slot spreken de zangers over zichzelf: wij wachten op de HEER."},
    {"k":"text","text":"Hij is hun hulp en schild. Daarom is hun hart blij."},
    {"k":"verse","passage":{"chapter":33,"from":22,"to":22}}]}]},
- {"t":"read","stage":"Lezen","wise":"Let op hoe vaak Gods woorden, werken en ogen genoemd worden.","passages":[{"chapter":33,"from":1,"to":22}]},
+ {"t":"read","stage":"Lezen","wise":"Zoek de plekken waar het gaat over wat God zegt, doet en ziet.","passages":[{"chapter":33,"from":1,"to":22}]},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_33_leger","kind":"Denkvraag","q":"Waarom noemt de dichter legers en paarden?","options":["Om te zeggen dat echte redding daar niet in ligt","Om de koning te vragen er meer te kopen","Om te laten zien hoe mooi paarden zijn"],"answer":0,"exp":"Macht en kracht redden niet. Gods oog is op wie op Hem hoopt (33:16-18).","passage":{"chapter":33,"from":16,"to":18}},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_33_waar","kind":"Waar of onwaar","q":"Volgens de psalm kijkt God alleen naar Zijn eigen volk.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij ziet alle inwoners van de aarde (33:13-14).","passage":{"chapter":33,"from":13,"to":14}},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_33_slot","kind":"Meerkeuze","q":"Waar vragen de zangers aan het slot om?","options":["Om een groter leger","Om een nieuwe harp","Om Gods trouwe liefde over hen"],"answer":2,"exp":"Hun hoop en Gods goedheid horen bij elkaar (33:22).","passage":{"chapter":33,"from":22,"to":22}},

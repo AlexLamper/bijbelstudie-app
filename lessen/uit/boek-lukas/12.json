@@ -1,0 +1,292 @@
+{
+ "title": "Waar is je schat?",
+ "chapter": 12,
+ "book": "Lukas",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Temidden van duizenden",
+   "body": "Een grote menigte verdringt zich rond Jezus. Hij spreekt over angst, bezit, zorgen en waakzaam zijn.",
+   "facts": [
+    {
+     "icon": "warning",
+     "label": "Zuurdesem",
+     "value": "Gist, hier een beeld voor wat stil doorwerkt"
+    },
+    {
+     "icon": "grain",
+     "label": "Schuur",
+     "value": "Opslagplaats voor de oogst"
+    },
+    {
+     "icon": "heart",
+     "label": "Schat",
+     "value": "Wat je het meest waard vindt"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-lukas_12_context",
+   "kind": "Meerkeuze",
+   "q": "Waarvoor diende een schuur?",
+   "options": [
+    "Om de oogst in op te slaan",
+    "Om gasten te laten slapen",
+    "Om samen te bidden"
+   ],
+   "answer": 0,
+   "exp": "Wie veel oogstte, had veel opslagruimte nodig.",
+   "passage": {
+    "chapter": 12,
+    "from": 18,
+    "to": 18
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Lukas 12",
+   "scenes": [
+    {
+     "title": "Niet bang voor mensen",
+     "ref": "Lukas 12:1-12",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus waarschuwt voor huichelen: alles wat verborgen is, komt aan het licht."
+      },
+      {
+       "k": "text",
+       "text": "Vrees niet wie alleen het lichaam kan doden, zegt Hij. Heb ontzag voor God. Die vergeet geen enkele mus, en jullie zijn veel meer waard."
+      },
+      {
+       "k": "text",
+       "text": "Moeten zij zich voor machthebbers verantwoorden, dan zal de Heilige Geest hun leren wat te zeggen."
+      }
+     ]
+    },
+    {
+     "title": "De volle schuren",
+     "ref": "Lukas 12:13-21",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Iemand wil dat Jezus helpt bij een erfenis. Jezus waarschuwt voor hebzucht: je leven hangt niet af van wat je bezit."
+      },
+      {
+       "k": "text",
+       "text": "Een rijke man heeft een grote oogst. Hij wil grotere schuren bouwen en dan jarenlang genieten. God noemt hem dwaas: deze nacht sterft hij."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom is de rijke man dwaas?",
+       "options": [
+        "Hij kan geen goede schuren bouwen",
+        "Hij rekent alleen op bezit en leeft niet voor God",
+        "Hij heeft te weinig geoogst"
+       ],
+       "answer": 1,
+       "reply": "Hij verzamelt voor zichzelf en is niet rijk bij God."
+      }
+     ]
+    },
+    {
+     "title": "Zorgen en vertrouwen",
+     "ref": "Lukas 12:22-34",
+     "icon": "dove",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Tegen zijn leerlingen zegt Jezus: maak je geen zorgen over eten en kleding. Kijk naar de raven en de lelies, God zorgt voor hen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 12,
+        "from": 31,
+        "to": 32
+       }
+      },
+      {
+       "k": "text",
+       "text": "Hij roept op om te geven. Een schat in de hemel kan geen dief stelen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 12,
+        "from": 34,
+        "to": 34
+       }
+      }
+     ]
+    },
+    {
+     "title": "Wakker en trouw",
+     "ref": "Lukas 12:35-59",
+     "icon": "bed",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wees als knechten die met brandende lampen wachten. Vindt de heer hen wakker, dan gaat hij hen zelf bedienen."
+      },
+      {
+       "k": "text",
+       "text": "Aan wie veel is gegeven, wordt veel gevraagd. Jezus zegt ook dat zijn komst verdeeldheid brengt, zelfs in gezinnen."
+      },
+      {
+       "k": "text",
+       "text": "De mensen kunnen het weer voorspellen, maar herkennen deze tijd niet. Maak het dus goed voor het te laat is."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet de heer met knechten die hij wakker vindt?",
+       "options": [
+        "Hij laat hen aan tafel gaan en bedient hen",
+        "Hij stuurt hen meteen weer aan het werk",
+        "Hij geeft hun een dag vrij in de stad"
+       ],
+       "answer": 0,
+       "reply": "Een verrassende omkering: de heer dient zijn knechten."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-lukas_12_volgorde",
+   "q": "Zet de onderwerpen op volgorde",
+   "items": [
+    "Niet bang zijn voor mensen",
+    "Het verhaal van de rijke man",
+    "Kijk naar de raven en lelies",
+    "Wakker wachten op de heer"
+   ],
+   "exp": "Angst (4), de rijke (16), zorgen (24) en waken (35).",
+   "passage": {
+    "chapter": 12,
+    "from": 1,
+    "to": 48
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Tel hoe vaak de rijke man 'ik' en 'mijn' zegt. Vergelijk dat met wat Jezus daarna over de Vader zegt.",
+   "passages": [
+    {
+     "chapter": 12,
+     "from": 16,
+     "to": 34
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-lukas_12_mus",
+   "kind": "Meerkeuze",
+   "q": "Wat wil Jezus zeggen met de mussen?",
+   "options": [
+    "Vogels zijn belangrijker dan mensen",
+    "Je mag geen dieren verkopen",
+    "God vergeet zelfs het kleine niet, en jullie nog minder"
+   ],
+   "answer": 2,
+   "exp": "Daarom hoeven zijn vrienden niet bang te zijn (12:6-7).",
+   "passage": {
+    "chapter": 12,
+    "from": 6,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-lukas_12_veel",
+   "kind": "Waar of onwaar",
+   "q": "Volgens Jezus wordt van iemand die veel kreeg ook veel gevraagd.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Gaven brengen verantwoordelijkheid mee (12:48).",
+   "passage": {
+    "chapter": 12,
+    "from": 48,
+    "to": 48
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-lukas_12_schat",
+   "kind": "Denkvraag",
+   "q": "Waarom zegt Jezus iets over schat en hart?",
+   "options": [
+    "Je moet je geld dicht bij je bewaren",
+    "Wat je het meest waard vindt, trekt je aandacht en liefde",
+    "Alleen arme mensen hebben een hart"
+   ],
+   "answer": 1,
+   "exp": "Je hart gaat mee met wat voor jou een schat is (12:34).",
+   "passage": {
+    "chapter": 12,
+    "from": 33,
+    "to": 34
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-lukas_12_koppel",
+   "pairs": [
+    [
+     "Raven",
+     "God geeft voedsel"
+    ],
+    [
+     "Lelies",
+     "God geeft schoonheid als kleding"
+    ],
+    [
+     "Grotere schuren",
+     "zekerheid zoeken in bezit"
+    ]
+   ],
+   "exp": "Beelden over zorg en bezit (vers 24, 27 en 18).",
+   "passage": {
+    "chapter": 12,
+    "from": 18,
+    "to": 27
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Vrede en verdeeldheid",
+   "body": "Lukas vertelt ook dat engelen vrede aankondigen. Toch zegt Jezus hier dat Hij verdeeldheid brengt. Veel uitleggers lezen dit zo: de keuze voor of tegen Hem kan dwars door gezinnen lopen."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Welke zorg zou jij het liefst even uit handen geven, en wat houdt je tegen?"
+  }
+ ]
+}

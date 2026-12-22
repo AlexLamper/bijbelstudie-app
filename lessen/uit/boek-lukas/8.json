@@ -1,30 +1,301 @@
-{"title":"Horen en vertrouwen","chapter":8,"book":"Lukas","steps":[
-{"t":"info","stage":"Context","title":"Op reis met Jezus","body":"Jezus trekt langs steden en dorpen met de twaalf. Ook vrouwen reizen mee. Zij zorgen uit eigen bezit voor het gezelschap.","facts":[{"icon":"people","label":"Vrouwen","value":"Onder hen Maria Magdalena, Johanna en Susanna"},{"icon":"grain","label":"Zaaier","value":"Met de hand zaad uitstrooien over het land"},{"icon":"water","label":"Het meer","value":"Er kunnen plotseling zware stormen opsteken"}]},
-{"t":"mc","stage":"Context","id":"boek-lukas_8_context","kind":"Meerkeuze","q":"Wat doen de vrouwen die meereizen?","options":["Zij zorgen uit hun bezit voor Jezus en de twaalf","Zij blijven thuis en wachten op nieuws","Zij innen belasting in de dorpen"],"answer":0,"exp":"Lukas noemt hen met naam en zegt dat ze Hem dienden met wat ze bezaten.","passage":{"chapter":8,"from":2,"to":3}},
-{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Lukas 8","scenes":[
-{"title":"Vier soorten grond","ref":"Lukas 8:1-21","icon":"grain","place":null,"visual":"none","beats":[
-{"k":"text","text":"Jezus vertelt over zaad dat op de weg, op rots, tussen dorens en in goede aarde valt. Alleen in goede aarde komt een rijke oogst."},
-{"k":"text","text":"Het zaad is het woord van God. Bij sommigen verdwijnt het, bij anderen wordt het verstikt door zorgen en rijkdom. Goede aarde houdt het vast."},
-{"k":"text","text":"Als zijn moeder en broers komen, zegt Jezus dat zijn familie bestaat uit wie Gods woord hoort en doet."},
-{"k":"ask","q":"Wat stelt het zaad in de gelijkenis voor?","options":["Het woord van God","Het geld van de zaaier","De oogst van het jaar"],"answer":0,"reply":"Het verschil zit in de grond: hoe mensen luisteren."}]},
-{"title":"Storm op het meer","ref":"Lukas 8:22-25","icon":"water","place":null,"visual":"none","beats":[
-{"k":"text","text":"Jezus slaapt in de boot als er een storm losbarst. De leerlingen roepen dat ze vergaan."},
-{"k":"text","text":"Hij staat op en bestraft wind en golven. Het wordt stil. Hij vraagt waar hun geloof is."},
-{"k":"verse","passage":{"chapter":8,"from":25,"to":25}}]},
-{"title":"Vrij aan de overkant","ref":"Lukas 8:26-39","icon":"heal","place":null,"visual":"none","beats":[
-{"k":"text","text":"Aan de overkant leeft een man tussen de graven, door vele boze geesten gekweld. Jezus bevrijdt hem. De geesten gaan in een kudde varkens."},
-{"k":"text","text":"De man zit nu rustig en gekleed bij Jezus. De mensen zijn bang en vragen Jezus weg te gaan."},
-{"k":"text","text":"De man wil mee, maar Jezus stuurt hem naar huis om te vertellen wat God voor hem deed."}]},
-{"title":"Twee dochters","ref":"Lukas 8:40-56","icon":"family","place":null,"visual":"none","beats":[
-{"k":"text","text":"Jaïrus, leider van de synagoge, smeekt om hulp voor zijn dochter van twaalf. Onderweg raakt een vrouw, al twaalf jaar ziek, de zoom van Jezus' kleed aan."},
-{"k":"text","text":"Zij geneest meteen. Jezus noemt haar dochter en zegt dat haar geloof haar heeft gered."},
-{"k":"text","text":"Dan komt bericht dat het meisje gestorven is. Jezus zegt: niet bang zijn, alleen geloven. Hij pakt haar hand en ze staat op."},
-{"k":"ask","q":"Wat zegt Jezus tegen Jaïrus bij het slechte nieuws?","options":["Dat hij niet bang moet zijn, maar geloven","Dat hij te laat om hulp gevraagd heeft","Dat hij de vrouw niets moet verwijten"],"answer":0,"reply":"Ook als het te laat lijkt, vraagt Jezus om vertrouwen."}]}]},
-{"t":"order","stage":"Verhaallijn","id":"boek-lukas_8_volgorde","q":"Zet de gebeurtenissen op volgorde","items":["Jezus vertelt over de zaaier","Jezus stilt de storm","Een man wordt bevrijd","Het meisje staat op"],"exp":"Zaaier (5), storm (24), bevrijding (33) en het meisje (55).","passage":{"chapter":8,"from":4,"to":56}},
-{"t":"read","stage":"Lezen","wise":"Let in elk verhaal op het woord bang of geloof. Wie is er bang, en waarvoor?","passages":[{"chapter":8,"from":22,"to":25},{"chapter":8,"from":43,"to":56}]},
-{"t":"mc","stage":"Begrip","id":"boek-lukas_8_dorens","kind":"Meerkeuze","q":"Wat verstikt volgens Jezus het woord bij de grond met dorens?","options":["Zorgen, rijkdom en genot","Vogels en voetstappen","Een tekort aan water"],"answer":0,"exp":"De dorens staan voor wat het leven zo vol maakt dat er geen vrucht komt (8:14).","passage":{"chapter":8,"from":14,"to":14}},
-{"t":"mc","stage":"Begrip","id":"boek-lukas_8_man","kind":"Waar of onwaar","q":"De bevrijde man mag van Jezus met de boot mee.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij krijgt thuis een taak: vertellen wat God deed (8:38-39).","passage":{"chapter":8,"from":38,"to":39}},
-{"t":"mc","stage":"Begrip","id":"boek-lukas_8_vrouw","kind":"Denkvraag","q":"Waarom is het belangrijk dat de vrouw toch tevoorschijn komt?","options":["Zij hoort hardop dat zij erbij hoort en in vrede mag gaan","Zij moet betalen voor de genezing","Zij moet bewijzen dat Petrus gelijk had"],"answer":0,"exp":"Jezus spreekt haar persoonlijk aan als dochter, voor iedereen (8:48).","passage":{"chapter":8,"from":47,"to":48}},
-{"t":"match","stage":"Begrip","id":"boek-lukas_8_koppel","pairs":[["De leerlingen","vrezen in de storm te vergaan"],["De streekbewoners","vragen Jezus te vertrekken"],["Jaïrus","smeekt voor zijn dochter"]],"exp":"Ieder reageert anders op Jezus (vers 24, 37 en 41).","passage":{"chapter":8,"from":24,"to":42}},
-{"t":"info","stage":"Verdieping","title":"Onrein en toch aangeraakt","body":"Door haar bloedingen gold de vrouw volgens de wet als onrein, en wie haar aanraakte ook. Dat kan verklaren waarom ze van achteren komt en beeft als ze gezien wordt.","passages":[{"book":"Leviticus","chapter":15,"from":25,"to":27}]},
-{"t":"reflect","stage":"Verdieping","q":"Welke soort grond past bij hoe jij deze weken luistert?"}]}
+{
+ "title": "Horen en vertrouwen",
+ "chapter": 8,
+ "book": "Lukas",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Op reis met Jezus",
+   "body": "Jezus trekt langs steden en dorpen met de twaalf. Ook vrouwen reizen mee. Zij zorgen uit eigen bezit voor het gezelschap.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Vrouwen",
+     "value": "Onder hen Maria Magdalena, Johanna en Susanna"
+    },
+    {
+     "icon": "grain",
+     "label": "Zaaier",
+     "value": "Met de hand zaad uitstrooien over het land"
+    },
+    {
+     "icon": "water",
+     "label": "Het meer",
+     "value": "Er kunnen plotseling zware stormen opsteken"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-lukas_8_context",
+   "kind": "Meerkeuze",
+   "q": "Wat doen de vrouwen die meereizen?",
+   "options": [
+    "Zij zorgen uit hun bezit voor Jezus en de twaalf",
+    "Zij blijven thuis en wachten op nieuws",
+    "Zij innen belasting in de dorpen"
+   ],
+   "answer": 0,
+   "exp": "Lukas noemt hen met naam en zegt dat ze Hem dienden met wat ze bezaten.",
+   "passage": {
+    "chapter": 8,
+    "from": 2,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Lukas 8",
+   "scenes": [
+    {
+     "title": "Vier soorten grond",
+     "ref": "Lukas 8:1-21",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus vertelt over zaad dat op de weg, op rots, tussen dorens en in goede aarde valt. Alleen in goede aarde komt een rijke oogst."
+      },
+      {
+       "k": "text",
+       "text": "Het zaad is het woord van God. Bij sommigen verdwijnt het, bij anderen wordt het verstikt door zorgen en rijkdom. Goede aarde houdt het vast."
+      },
+      {
+       "k": "text",
+       "text": "Als zijn moeder en broers komen, zegt Jezus dat zijn familie bestaat uit wie Gods woord hoort en doet."
+      },
+      {
+       "k": "ask",
+       "q": "Wat stelt het zaad in de gelijkenis voor?",
+       "options": [
+        "Het geld van de zaaier",
+        "De oogst van het jaar",
+        "Het woord van God"
+       ],
+       "answer": 2,
+       "reply": "Het verschil zit in de grond: hoe mensen luisteren."
+      }
+     ]
+    },
+    {
+     "title": "Storm op het meer",
+     "ref": "Lukas 8:22-25",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus slaapt in de boot als er een storm losbarst. De leerlingen roepen dat ze vergaan."
+      },
+      {
+       "k": "text",
+       "text": "Hij staat op en bestraft wind en golven. Het wordt stil. Hij vraagt waar hun geloof is."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 8,
+        "from": 25,
+        "to": 25
+       }
+      }
+     ]
+    },
+    {
+     "title": "Vrij aan de overkant",
+     "ref": "Lukas 8:26-39",
+     "icon": "heal",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Aan de overkant leeft een man tussen de graven, door vele boze geesten gekweld. Jezus bevrijdt hem. De geesten gaan in een kudde varkens."
+      },
+      {
+       "k": "text",
+       "text": "De man zit nu rustig en gekleed bij Jezus. De mensen zijn bang en vragen Jezus weg te gaan."
+      },
+      {
+       "k": "text",
+       "text": "De man wil mee, maar Jezus stuurt hem naar huis om te vertellen wat God voor hem deed."
+      }
+     ]
+    },
+    {
+     "title": "Twee dochters",
+     "ref": "Lukas 8:40-56",
+     "icon": "family",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jaïrus, leider van de synagoge, smeekt om hulp voor zijn dochter van twaalf. Onderweg raakt een vrouw, al twaalf jaar ziek, de zoom van Jezus' kleed aan."
+      },
+      {
+       "k": "text",
+       "text": "Zij geneest meteen. Jezus noemt haar dochter en zegt dat haar geloof haar heeft gered."
+      },
+      {
+       "k": "text",
+       "text": "Dan komt bericht dat het meisje gestorven is. Jezus zegt: niet bang zijn, alleen geloven. Hij pakt haar hand en ze staat op."
+      },
+      {
+       "k": "ask",
+       "q": "Wat zegt Jezus tegen Jaïrus bij het slechte nieuws?",
+       "options": [
+        "Dat hij niet bang moet zijn, maar geloven",
+        "Dat hij te laat om hulp gevraagd heeft",
+        "Dat hij de vrouw niets moet verwijten"
+       ],
+       "answer": 0,
+       "reply": "Ook als het te laat lijkt, vraagt Jezus om vertrouwen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-lukas_8_volgorde",
+   "q": "Zet de gebeurtenissen op volgorde",
+   "items": [
+    "Jezus vertelt over de zaaier",
+    "Jezus stilt de storm",
+    "Een man wordt bevrijd",
+    "Het meisje staat op"
+   ],
+   "exp": "Zaaier (5), storm (24), bevrijding (33) en het meisje (55).",
+   "passage": {
+    "chapter": 8,
+    "from": 4,
+    "to": 56
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let in elk verhaal op het woord bang of geloof. Wie is er bang, en waarvoor?",
+   "passages": [
+    {
+     "chapter": 8,
+     "from": 22,
+     "to": 25
+    },
+    {
+     "chapter": 8,
+     "from": 43,
+     "to": 56
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-lukas_8_dorens",
+   "kind": "Meerkeuze",
+   "q": "Wat verstikt volgens Jezus het woord bij de grond met dorens?",
+   "options": [
+    "Vogels en voetstappen",
+    "Zorgen, rijkdom en genot",
+    "Een tekort aan water"
+   ],
+   "answer": 1,
+   "exp": "De dorens staan voor wat het leven zo vol maakt dat er geen vrucht komt (8:14).",
+   "passage": {
+    "chapter": 8,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-lukas_8_man",
+   "kind": "Waar of onwaar",
+   "q": "De bevrijde man mag van Jezus met de boot mee.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij krijgt thuis een taak: vertellen wat God deed (8:38-39).",
+   "passage": {
+    "chapter": 8,
+    "from": 38,
+    "to": 39
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-lukas_8_vrouw",
+   "kind": "Denkvraag",
+   "q": "Waarom is het belangrijk dat de vrouw toch tevoorschijn komt?",
+   "options": [
+    "Zij hoort hardop dat zij erbij hoort en in vrede mag gaan",
+    "Zij moet betalen voor de genezing",
+    "Zij moet bewijzen dat Petrus gelijk had"
+   ],
+   "answer": 0,
+   "exp": "Jezus spreekt haar persoonlijk aan als dochter, voor iedereen (8:48).",
+   "passage": {
+    "chapter": 8,
+    "from": 47,
+    "to": 48
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-lukas_8_koppel",
+   "pairs": [
+    [
+     "De leerlingen",
+     "vrezen in de storm te vergaan"
+    ],
+    [
+     "De streekbewoners",
+     "vragen Jezus te vertrekken"
+    ],
+    [
+     "Jaïrus",
+     "smeekt voor zijn dochter"
+    ]
+   ],
+   "exp": "Ieder reageert anders op Jezus (vers 24, 37 en 41).",
+   "passage": {
+    "chapter": 8,
+    "from": 24,
+    "to": 42
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Onrein en toch aangeraakt",
+   "body": "Door haar bloedingen gold de vrouw volgens de wet als onrein, en wie haar aanraakte ook. Dat kan verklaren waarom ze van achteren komt en beeft als ze gezien wordt.",
+   "passages": [
+    {
+     "book": "Leviticus",
+     "chapter": 15,
+     "from": 25,
+     "to": 27
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Welke soort grond past bij hoe jij deze weken luistert?"
+  }
+ ]
+}

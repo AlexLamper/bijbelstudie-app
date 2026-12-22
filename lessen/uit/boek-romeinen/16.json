@@ -1,0 +1,279 @@
+{
+ "title": "Namen aan het slot",
+ "chapter": 16,
+ "book": "Romeinen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Waarom al die groeten?",
+   "body": "De brief eindigt met een lange rij namen. Ze laten zien dat een gemeente uit echte mensen bestaat: mannen en vrouwen, die samenkwamen in huizen en hard werkten.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Febe",
+     "value": "Een vrouw uit Kenchreeën die Paulus aanbeveelt"
+    },
+    {
+     "icon": "house",
+     "label": "Huisgemeente",
+     "value": "Gelovigen die in iemands huis samenkwamen"
+    },
+    {
+     "icon": "pen",
+     "label": "Tertius",
+     "value": "De man die de brief opschreef"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-romeinen_16_context",
+   "kind": "Meerkeuze",
+   "q": "Wat kun je uit de rij groeten opmaken?",
+   "options": [
+    "Paulus had in Rome alleen maar vijanden",
+    "De gemeente bestond uit mensen die samen werkten",
+    "Er waren in Rome geen vrouwen in de gemeente"
+   ],
+   "answer": 1,
+   "exp": "Bij veel namen staat wat die persoon voor anderen deed.",
+   "passage": {
+    "chapter": 16,
+    "from": 1,
+    "to": 16
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Romeinen 16",
+   "scenes": [
+    {
+     "title": "Febe",
+     "ref": "Romeinen 16:1-2",
+     "icon": "people",
+     "place": "Cenchreae",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Paulus beveelt Febe aan. Zij dient de gemeente in Kenchreeën, een havenplaats bij Korinthe."
+      },
+      {
+       "k": "text",
+       "text": "Hij vraagt de lezers haar te helpen, want zij heeft velen bijgestaan, ook hem. Welk ambt haar dienst was, leggen christenen verschillend uit."
+      }
+     ]
+    },
+    {
+     "title": "Werkers en vrienden",
+     "ref": "Romeinen 16:3-16",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Priscilla en Aquila riskeerden hun leven voor Paulus, en er komt een gemeente samen in hun huis."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 16,
+        "from": 6,
+        "to": 6
+       }
+      },
+      {
+       "k": "text",
+       "text": "Hij noemt nog veel meer mensen, onder wie vrouwen als Tryfena, Tryfosa en Persis, die hard werkten voor de Heer. Ieder groet de ander."
+      },
+      {
+       "k": "ask",
+       "q": "Wat hebben Priscilla en Aquila voor Paulus gedaan?",
+       "options": [
+        "Zij waagden hun leven voor hem",
+        "Zij schreven zijn brief voor hem op",
+        "Zij bouwden een schip voor zijn reis"
+       ],
+       "answer": 0,
+       "reply": "Paulus en alle gemeenten uit de volken danken hen."
+      }
+     ]
+    },
+    {
+     "title": "Pas op voor verdeeldheid",
+     "ref": "Romeinen 16:17-20",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Tussen de groeten staat een waarschuwing. Let op wie ruzie en verwarring brengen tegen de leer die jullie leerden."
+      },
+      {
+       "k": "text",
+       "text": "Zulke mensen spreken mooi, maar dienen zichzelf. Wees wijs voor het goede en onschuldig tegenover het kwade."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 16,
+        "from": 20,
+        "to": 20
+       }
+      }
+     ]
+    },
+    {
+     "title": "Laatste woorden",
+     "ref": "Romeinen 16:21-27",
+     "icon": "pen",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ook Paulus' medewerkers groeten, onder wie Timotheüs. Tertius, die de brief opschreef, groet zelf ook."
+      },
+      {
+       "k": "text",
+       "text": "De brief eindigt met eer aan God, die alleen wijs is, door Jezus Christus."
+      },
+      {
+       "k": "ask",
+       "q": "Wie schreef de brief op voor Paulus?",
+       "options": [
+        "Timotheüs",
+        "Tertius",
+        "Febe"
+       ],
+       "answer": 1,
+       "reply": "Paulus dicteerde, Tertius schreef."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk bij de namen wat er over mensen verteld wordt. Wat zou je over iemand willen kunnen zeggen?",
+   "passages": [
+    {
+     "chapter": 16,
+     "from": 1,
+     "to": 7
+    },
+    {
+     "chapter": 16,
+     "from": 17,
+     "to": 20
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_16_namen",
+   "kind": "Meerkeuze",
+   "q": "Wat valt op aan hoe Paulus mensen groet?",
+   "options": [
+    "Hij noemt alleen mensen die rijk zijn",
+    "Hij noemt van ieder de leeftijd",
+    "Hij noemt vaak wat zij voor anderen deden"
+   ],
+   "answer": 2,
+   "exp": "Hun inzet en liefde krijgen aandacht.",
+   "passage": {
+    "chapter": 16,
+    "from": 1,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_16_waarschuwing",
+   "kind": "Meerkeuze",
+   "q": "Waarvoor waarschuwt Paulus kort voor het slot?",
+   "options": [
+    "Voor mensen die verdeeldheid zaaien",
+    "Voor het gevaar van reizen over zee",
+    "Voor het eten van brood in huizen"
+   ],
+   "answer": 0,
+   "exp": "Mooie woorden kunnen misleiden.",
+   "passage": {
+    "chapter": 16,
+    "from": 17,
+    "to": 18
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_16_slot",
+   "kind": "Waar of onwaar",
+   "q": "De brief eindigt met eer aan God.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Het slot is een lofprijzing.",
+   "passage": {
+    "chapter": 16,
+    "from": 25,
+    "to": 27
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-romeinen_16_koppel",
+   "pairs": [
+    [
+     "Febe",
+     "dient de gemeente in Kenchreeën"
+    ],
+    [
+     "Tertius",
+     "schreef de brief op"
+    ],
+    [
+     "Aquila",
+     "medewerker met een huisgemeente"
+    ]
+   ],
+   "exp": "Zie de verzen 1, 22 en 3 tot 5.",
+   "passage": {
+    "chapter": 16,
+    "from": 1,
+    "to": 22
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Priscilla en Aquila",
+   "body": "Dit echtpaar komt ook in Handelingen voor. Zij waren tentenmakers die Rome hadden moeten verlaten, en ontmoetten Paulus in Korinthe. Nu zijn zij kennelijk weer in Rome.",
+   "passages": [
+    {
+     "book": "Handelingen",
+     "chapter": 18,
+     "from": 2,
+     "to": 3
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Stel dat iemand aan het eind van een brief jou groet met één zin over wat je doet. Welke zin zou je hopen te lezen?"
+  }
+ ]
+}

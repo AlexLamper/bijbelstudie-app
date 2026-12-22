@@ -1,0 +1,339 @@
+{
+ "title": "Van oude baas naar nieuw leven",
+ "chapter": 6,
+ "book": "Romeinen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een logische tegenvraag",
+   "body": "Aan het eind van hoofdstuk 5 zei Paulus dat de genade groter is dan de zonde. Dan kan iemand zeggen: laten we rustig doorgaan met zondigen. Dit hoofdstuk geeft antwoord.",
+   "facts": [
+    {
+     "icon": "water",
+     "label": "Doop",
+     "value": "Met water gedoopt worden als teken dat je bij Christus hoort"
+    },
+    {
+     "icon": "crown",
+     "label": "Heersen",
+     "value": "Paulus spreekt over de zonde als over een baas die de macht heeft"
+    },
+    {
+     "icon": "people",
+     "label": "Slaaf",
+     "value": "In het Romeinse rijk gewoon: iemand die eigendom is van een meester"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Deel drie: leven door de Geest",
+   "body": "Hoofdstuk 6 tot en met 8 gaan over het leven na de vrijspraak.",
+   "current": 2,
+   "parts": [
+    {
+     "icon": "warning",
+     "title": "Allen schuldig",
+     "range": "1-3",
+     "desc": "Niemand gaat vrijuit, heiden noch Jood"
+    },
+    {
+     "icon": "heart",
+     "title": "Rechtvaardiging",
+     "range": "3-5",
+     "desc": "God spreekt vrij op grond van geloof"
+    },
+    {
+     "icon": "dove",
+     "title": "Leven door de Geest",
+     "range": "6-8",
+     "desc": "Een nieuw leven, met strijd en zekerheid"
+    },
+    {
+     "icon": "people",
+     "title": "Israël",
+     "range": "9-11",
+     "desc": "Wat betekent dit voor het volk Israël?"
+    },
+    {
+     "icon": "hand",
+     "title": "Het geleefde geloof",
+     "range": "12-16",
+     "desc": "Hoe je samen leeft als gemeente"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-romeinen_6_context",
+   "kind": "Meerkeuze",
+   "q": "Op welke gedachte reageert Paulus in dit hoofdstuk?",
+   "options": [
+    "Dat de doop alleen voor Joden bedoeld is",
+    "Dat je kunt blijven zondigen omdat er genade is",
+    "Dat niemand in Rome zijn brief zal lezen"
+   ],
+   "answer": 1,
+   "exp": "Hij wijst die gedachte beslist af.",
+   "passage": {
+    "chapter": 6,
+    "from": 1,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Romeinen 6",
+   "scenes": [
+    {
+     "title": "Met Hem begraven",
+     "ref": "Romeinen 6:1-5",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Paulus zegt: wij zijn voor de zonde gestorven, hoe zouden wij daar nog in leven?"
+      },
+      {
+       "k": "text",
+       "text": "Hij wijst op de doop. Wie in Christus gedoopt is, is verbonden met zijn dood en begrafenis. En zoals Christus opstond, mogen gelovigen in een nieuw leven wandelen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 6,
+        "from": 4,
+        "to": 4
+       }
+      },
+      {
+       "k": "text",
+       "text": "Over de betekenis en de manier van dopen denken christenen verschillend. Hier gaat het Paulus om de band met Christus."
+      },
+      {
+       "k": "ask",
+       "q": "Waaraan verbindt Paulus de doop in dit stuk?",
+       "options": [
+        "Aan de dood en opstanding van Christus",
+        "Aan de besnijdenis van Abraham",
+        "Aan de geboorte in het Joodse volk"
+       ],
+       "answer": 0,
+       "reply": "Wie bij Christus hoort, deelt in zijn dood en in zijn nieuwe leven."
+      }
+     ]
+    },
+    {
+     "title": "Reken jezelf zo",
+     "ref": "Romeinen 6:6-14",
+     "icon": "cross",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De oude mens is met Christus gekruisigd, zodat de zonde niet meer de baas hoeft te zijn."
+      },
+      {
+       "k": "text",
+       "text": "Christus sterft niet meer. Zo mogen gelovigen zichzelf zien: dood voor de zonde, levend voor God."
+      },
+      {
+       "k": "text",
+       "text": "Geef je handen, ogen en mond niet als wapens aan het kwaad, maar aan God."
+      }
+     ]
+    },
+    {
+     "title": "Wie dien je?",
+     "ref": "Romeinen 6:15-19",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mag het dan wel, omdat wij onder de genade zijn? Weer zegt Paulus: nee."
+      },
+      {
+       "k": "text",
+       "text": "Wie zich aan iemand geeft om te gehoorzamen, is diens slaaf. De lezers waren slaven van de zonde en dienen nu de gerechtigheid."
+      },
+      {
+       "k": "ask",
+       "q": "Welk beeld gebruikt Paulus voor de macht van de zonde?",
+       "options": [
+        "Een rivier die iemand meesleurt",
+        "Een meester die zijn slaaf beheerst",
+        "Een ziekte die vanzelf overgaat"
+       ],
+       "answer": 1,
+       "reply": "Volgens Paulus dient ieder iemand. De vraag is wie."
+      }
+     ]
+    },
+    {
+     "title": "Loon en gave",
+     "ref": "Romeinen 6:20-23",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wat leverde het oude leven op? Dingen waarvoor zij zich nu schamen, met de dood als einde."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 6,
+        "from": 23,
+        "to": 23
+       }
+      },
+      {
+       "k": "text",
+       "text": "Let op het verschil: het ene is loon, het andere een geschenk."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-romeinen_6_volgorde",
+   "q": "Zet de stappen van Paulus in de goede volgorde",
+   "items": [
+    "Zullen wij doorzondigen? Beslist niet",
+    "In de doop zijn wij met Christus verbonden",
+    "Zie jezelf als levend voor God",
+    "Het loon is de dood, de gave is het leven"
+   ],
+   "exp": "Paulus gaat van de vraag naar de doop, dan naar de houding en de uitkomst.",
+   "passage": {
+    "chapter": 6,
+    "from": 1,
+    "to": 23
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk welke woorden over 'dood' en 'leven' telkens tegenover elkaar staan.",
+   "passages": [
+    {
+     "chapter": 6,
+     "from": 1,
+     "to": 11
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_6_dienen",
+   "kind": "Meerkeuze",
+   "q": "Wat vraagt Paulus van wie vrij is gemaakt van de zonde?",
+   "options": [
+    "Zichzelf aan God geven, om het goede te doen",
+    "Niemand meer dienen en doen wat je wilt",
+    "Alle contact met andere mensen vermijden"
+   ],
+   "answer": 0,
+   "exp": "Vrij van de oude meester betekent in dienst van een nieuwe.",
+   "passage": {
+    "chapter": 6,
+    "from": 13,
+    "to": 19
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_6_gave",
+   "kind": "Denkvraag",
+   "q": "Waarom noemt Paulus het eeuwige leven een genadegave en geen loon?",
+   "options": [
+    "Omdat het pas na veel werk wordt uitbetaald",
+    "Omdat mensen het zelf kunnen regelen",
+    "Omdat God het schenkt door Jezus Christus"
+   ],
+   "answer": 2,
+   "exp": "Loon hoort bij de zonde, een gave bij God.",
+   "passage": {
+    "chapter": 6,
+    "from": 23,
+    "to": 23
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_6_genade",
+   "kind": "Waar of onwaar",
+   "q": "Volgens Paulus is de genade een reden om gerust te blijven zondigen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Twee keer stelt hij de vraag en twee keer zegt hij nee.",
+   "passage": {
+    "chapter": 6,
+    "from": 1,
+    "to": 15
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-romeinen_6_koppel",
+   "pairs": [
+    [
+     "De oude mens",
+     "is met Christus gekruisigd"
+    ],
+    [
+     "De zonde",
+     "betaalt als loon de dood"
+    ],
+    [
+     "God",
+     "geeft eeuwig leven"
+    ]
+   ],
+   "exp": "Zie vers 6 en vers 23.",
+   "passage": {
+    "chapter": 6,
+    "from": 6,
+    "to": 23
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Niet nog een keer",
+   "body": "Paulus zegt dat Christus eenmaal gestorven is en niet meer sterft. Ook de brief aan de Hebreeën legt de nadruk op dat ene keer: anders dan de offers die steeds terugkwamen, is zijn offer eens voor altijd.",
+   "passages": [
+    {
+     "book": "Hebreeën",
+     "chapter": 10,
+     "from": 10,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Paulus stelt de vraag wie je eigenlijk dient. Wat heeft bij jou soms meer te zeggen dan je zou willen?"
+  }
+ ]
+}

@@ -9,7 +9,7 @@
    {"k":"text","text":"De dichter vraagt God zijn roepen te horen. Hij is ver weg, zijn hart kan het niet meer aan."},
    {"k":"verse","passage":{"chapter":61,"from":3,"to":3}},
    {"k":"text","text":"Hij vraagt God hem te leiden naar een rots die te hoog is om zelf te beklimmen."},
-   {"k":"ask","q":"Waarom vraagt de dichter of God hem leidt naar de rots?","options":["Hij kan er op eigen kracht niet komen","Hij wil daar stenen gaan halen","Hij wil vandaar zijn vijanden bespotten"],"answer":0,"reply":"De veilige plek is te hoog voor hem. Hij heeft hulp nodig."}]},
+   {"k":"ask","q":"Waarom vraagt de dichter of God hem leidt naar de rots?","options":["Hij kan er op eigen kracht niet komen","Daar wil hij een altaar gaan bouwen","Daar kan hij zijn vijanden beter aanvallen"],"answer":0,"reply":"De veilige plek is te hoog voor hem. Hij heeft hulp nodig."}]},
   {"title":"Toren, tent en vleugels","ref":"Psalm 61:4-5","icon":"house","place":null,"visual":"none","beats":[
    {"k":"text","text":"De dichter kijkt terug: God is al eerder zijn toevlucht geweest, een sterke toren tegen de vijand."},
    {"k":"text","text":"Nu wil hij voor altijd in Gods tent verblijven en schuilen onder zijn vleugels."},

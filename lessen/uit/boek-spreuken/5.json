@@ -1,0 +1,321 @@
+{
+ "title": "Trouw in de liefde",
+ "chapter": 5,
+ "book": "Spreuken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een open gesprek over verleiding",
+   "body": "De vader praat met zijn zoon over vreemdgaan. Hij waarschuwt eerlijk, en hij laat ook zien wat mooi is: blijdschap binnen het huwelijk.",
+   "facts": [
+    {
+     "icon": "family",
+     "label": "Onderwerp",
+     "value": "Trouw blijven aan je man of vrouw"
+    },
+    {
+     "icon": "water",
+     "label": "Beeld",
+     "value": "Je eigen put: water dat bij jouw huis hoort"
+    },
+    {
+     "icon": "warning",
+     "label": "Alsem",
+     "value": "Een plant die heel bitter smaakt"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-spreuken_5_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is alsem?",
+   "options": [
+    "Een olie om de huid te verzorgen",
+    "Een plant die erg bitter smaakt",
+    "Een zoete drank voor feesten"
+   ],
+   "answer": 1,
+   "exp": "Het staat hier tegenover honing: eerst zoet, later bitter.",
+   "passage": {
+    "chapter": 5,
+    "from": 3,
+    "to": 4
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Spreuken 5",
+   "scenes": [
+    {
+     "title": "Eerst zoet, later bitter",
+     "ref": "Spreuken 5:1-6",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De vader vraagt aandacht. De woorden van de vrouw die verleidt, klinken zoet als honing en glad als olie."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 5,
+        "from": 4,
+        "to": 4
+       }
+      },
+      {
+       "k": "text",
+       "text": "Haar weg loopt naar de dood, en wie met haar meegaat, merkt vaak niet hoe het pad kronkelt."
+      }
+     ]
+    },
+    {
+     "title": "Houd afstand",
+     "ref": "Spreuken 5:7-10",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De raad is praktisch. Kom niet eens bij de deur van haar huis."
+      },
+      {
+       "k": "text",
+       "text": "Anders kun je veel verliezen: je goede naam, je jaren en wat je met moeite hebt verdiend."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is de eerste raad van de vader?",
+       "options": [
+        "Test hoe sterk je bent",
+        "Ga met haar in gesprek",
+        "Blijf ver uit de buurt"
+       ],
+       "answer": 2,
+       "reply": "Wie niet bij de deur komt, hoeft daar ook niet te vechten."
+      }
+     ]
+    },
+    {
+     "title": "Spijt achteraf",
+     "ref": "Spreuken 5:11-14",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De vader laat de zoon alvast horen wat hij later zou kunnen zeggen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 5,
+        "from": 12,
+        "to": 13
+       }
+      },
+      {
+       "k": "text",
+       "text": "Zo iemand staat bijna voor de ondergang, midden tussen de mensen die hem kennen."
+      },
+      {
+       "k": "text",
+       "text": "Door dit nu te horen, hoeft de zoon het niet zelf mee te maken."
+      }
+     ]
+    },
+    {
+     "title": "Uit je eigen bron",
+     "ref": "Spreuken 5:15-20",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan klinkt een heel ander geluid. Drink water uit je eigen put, zegt de vader."
+      },
+      {
+       "k": "text",
+       "text": "Daarmee bedoelt hij: zoek je liefde bij je eigen vrouw. Wees blij met de vrouw van je jeugd en geniet van haar liefde."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 5,
+        "from": 18,
+        "to": 18
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat bedoelt de vader met drinken uit je eigen put?",
+       "options": [
+        "Genieten van de liefde in je eigen huwelijk",
+        "Nooit iets van anderen aannemen",
+        "Zelf hard werken aan schoon drinkwater"
+       ],
+       "answer": 0,
+       "reply": "Water was kostbaar. Je eigen bron is een beeld voor je eigen vrouw."
+      }
+     ]
+    },
+    {
+     "title": "God ziet de weg",
+     "ref": "Spreuken 5:21-23",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het hoofdstuk eindigt niet bij wat mensen merken. De HEER ziet alle wegen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 5,
+        "from": 22,
+        "to": 22
+       }
+      },
+      {
+       "k": "text",
+       "text": "Kwaad werkt als touwen die iemand steeds vaster houden. Zonder zelfbeheersing raakt hij verdwaald."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op het contrast tussen de bittere alsem in het begin en het frisse water halverwege.",
+   "passages": [
+    {
+     "chapter": 5,
+     "from": 3,
+     "to": 8
+    },
+    {
+     "chapter": 5,
+     "from": 15,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_5_honing",
+   "kind": "Meerkeuze",
+   "q": "Waarom noemt de vader eerst honing en daarna alsem?",
+   "options": [
+    "De vrouw verkoopt honing en kruiden",
+    "De verleiding smaakt eerst zoet en later bitter",
+    "Zoet eten is ongezond en bitter eten gezond"
+   ],
+   "answer": 1,
+   "exp": "Het begin lijkt fijn, de afloop niet.",
+   "passage": {
+    "chapter": 5,
+    "from": 3,
+    "to": 4
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_5_alleen",
+   "kind": "Waar of onwaar",
+   "q": "Het hoofdstuk spreekt alleen afkeurend over lichamelijke liefde.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Vers 18-19 prijzen juist de vreugde tussen man en vrouw.",
+   "passage": {
+    "chapter": 5,
+    "from": 18,
+    "to": 19
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_5_denk",
+   "kind": "Denkvraag",
+   "q": "Een getrouwde man merkt dat hij steeds vaker een reden zoekt om een ander te zien. Wat past bij vers 8?",
+   "options": [
+    "Doorgaan zolang niemand het weet",
+    "Zien hoever hij veilig kan gaan",
+    "Die gelegenheden bewust vermijden"
+   ],
+   "answer": 2,
+   "exp": "Afstand houden begint vóór de deur.",
+   "passage": {
+    "chapter": 5,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-spreuken_5_koppel",
+   "pairs": [
+    [
+     "Honing en olie",
+     "de mooie woorden bij het begin"
+    ],
+    [
+     "Je eigen put",
+     "liefde binnen het huwelijk"
+    ],
+    [
+     "Touwen",
+     "kwaad dat iemand vasthoudt"
+    ]
+   ],
+   "exp": "Drie beelden uit vers 3, 15 en 22.",
+   "passage": {
+    "chapter": 5,
+    "from": 3,
+    "to": 22
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Voor zonen en dochters",
+   "body": "De vader spreekt tegen zijn zoon, daarom is de verleider een vrouw. De les geldt net zo goed andersom: trouw wordt van man en vrouw gevraagd. Het Nieuwe Testament zegt dat met zoveel woorden.",
+   "passages": [
+    {
+     "book": "Hebreeën",
+     "chapter": 13,
+     "from": 4,
+     "to": 4
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wat helpt mensen volgens jou om trouw te blijven aan wat zij beloofd hebben?"
+  }
+ ]
+}

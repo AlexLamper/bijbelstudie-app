@@ -1,0 +1,298 @@
+{
+ "title": "Goed bestuur en eigen drift",
+ "chapter": 29,
+ "book": "Spreuken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Laatste deel van Hizkia's verzameling",
+   "body": "Dit hoofdstuk sluit de reeks af die de mannen van Hizkia opschreven. Het gaat over regeren, opvoeden en de omgang met boosheid.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Koning",
+     "value": "Zijn recht houdt een land overeind"
+    },
+    {
+     "icon": "people",
+     "label": "Opvoeding",
+     "value": "Kinderen hebben leiding nodig"
+    },
+    {
+     "icon": "warning",
+     "label": "Toorn",
+     "value": "Grote boosheid"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Wat houdt volgens dit hoofdstuk een land overeind?",
+   "exp": "Vers 4: een koning houdt het land staande door het recht.",
+   "options": [
+    "Een leger met veel paarden",
+    "Handel met verre landen",
+    "Een koning die recht doet"
+   ],
+   "answer": 2,
+   "id": "boek-spreuken_29_mc1",
+   "passage": {
+    "chapter": 29,
+    "from": 4,
+    "to": 4
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Spreuken 29",
+   "scenes": [
+    {
+     "title": "Niet willen horen",
+     "ref": "Spreuken 29:1",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Sommige mensen worden vaak terechtgewezen, maar blijven koppig."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 29,
+        "from": 1,
+        "to": 1
+       }
+      },
+      {
+       "k": "text",
+       "text": "Het einde is dan plotseling en niet meer te herstellen. Luisteren op tijd is dus van groot belang."
+      }
+     ]
+    },
+    {
+     "title": "Als leiders goed of slecht zijn",
+     "ref": "Spreuken 29:2-14",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Hebben rechtvaardigen de leiding, dan is het volk blij. Regeert een slechte, dan zucht het."
+      },
+      {
+       "k": "text",
+       "text": "Een vleier spreidt een net uit, en spotters zetten een stad in brand, maar wijzen keren de boosheid af. Een heerser die naar leugens luistert, krijgt slechte dienaren. Wie armen eerlijk recht doet, krijgt een troon die blijft."
+      },
+      {
+       "k": "ask",
+       "q": "Wat gebeurt er als een heerser naar leugens luistert?",
+       "options": [
+        "Zijn dienaren gaan ook verkeerd doen",
+        "Zijn volk wordt vanzelf eerlijker",
+        "Zijn troon staat daardoor steviger"
+       ],
+       "answer": 0,
+       "reply": "Het voorbeeld van boven werkt door naar beneden (vers 12)."
+      }
+     ]
+    },
+    {
+     "title": "Opvoeden en zien",
+     "ref": "Spreuken 29:15-18",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een kind dat aan zichzelf wordt overgelaten, brengt zijn moeder verdriet. Corrigeren geeft wijsheid."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 29,
+        "from": 18,
+        "to": 18
+       }
+      },
+      {
+       "k": "text",
+       "text": "Profetie is hier: God die via zijn boodschappers richting geeft. Zonder die richting raakt een volk los, maar wie de wet bewaart, is gelukkig."
+      }
+     ]
+    },
+    {
+     "title": "Woorden en boosheid",
+     "ref": "Spreuken 29:11-23",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een dwaas gooit al zijn gevoelens eruit. Een wijze houdt zich in."
+      },
+      {
+       "k": "text",
+       "text": "Wie trots is, komt ten val. Wie nederig is, dus niet hoog van zichzelf denkt, krijgt eer."
+      },
+      {
+       "k": "ask",
+       "q": "Wie krijgt volgens dit stuk eer?",
+       "options": [
+        "Wie het hardst spreekt",
+        "Wie nederig is",
+        "Wie het snelst kwaad wordt"
+       ],
+       "answer": 1,
+       "reply": "Trots brengt omlaag, nederigheid brengt eer."
+      }
+     ]
+    },
+    {
+     "title": "Mensenvrees",
+     "ref": "Spreuken 29:25-27",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 29,
+        "from": 25,
+        "to": 25
+       }
+      },
+      {
+       "k": "text",
+       "text": "Bang zijn voor wat mensen doen, kan je vangen als een strik, een val. Wie op de HEER vertrouwt, staat veilig. Ook recht komt uiteindelijk van Hem, niet van de heerser."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vergelijk steeds de twee helften van een vers.",
+   "passages": [
+    {
+     "chapter": 29,
+     "from": 2,
+     "to": 8
+    },
+    {
+     "chapter": 29,
+     "from": 23,
+     "to": 26
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Denkvraag",
+   "q": "Waarom is angst voor mensen een valstrik?",
+   "exp": "Een strik houdt je vast. Vertrouwen op de HEER staat ertegenover (vers 25).",
+   "options": [
+    "Mensen zijn altijd op ruzie uit",
+    "Ze zorgt ervoor dat je nooit iets hoort",
+    "Ze kan je laten doen wat je niet wilt"
+   ],
+   "answer": 2,
+   "id": "boek-spreuken_29_mc2",
+   "passage": {
+    "chapter": 29,
+    "from": 25,
+    "to": 25
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wat doet de wijze met zijn boosheid en gevoelens?",
+   "exp": "Vers 11 zet de zot en de wijze tegenover elkaar.",
+   "options": [
+    "Hij weet zich in te houden",
+    "Hij uit alles meteen",
+    "Hij zoekt er een strijd mee"
+   ],
+   "answer": 0,
+   "id": "boek-spreuken_29_mc3",
+   "passage": {
+    "chapter": 29,
+    "from": 11,
+    "to": 11
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Bij wie moet je volgens vers 26 uiteindelijk zijn voor recht?",
+   "exp": "Velen zoeken de gunst van een heerser, maar recht komt van de HEER.",
+   "options": [
+    "Bij de machtigste heerser",
+    "Bij de HEER",
+    "Bij de rijkste burger"
+   ],
+   "answer": 1,
+   "id": "boek-spreuken_29_mc4",
+   "passage": {
+    "chapter": 29,
+    "from": 26,
+    "to": 26
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "Vleier",
+     "spreidt een net uit"
+    ],
+    [
+     "Spotters",
+     "zetten een stad in brand"
+    ],
+    [
+     "Wijzen",
+     "keren de boosheid af"
+    ]
+   ],
+   "exp": "Zie vers 5 en 8.",
+   "id": "boek-spreuken_29_koppel1",
+   "passage": {
+    "chapter": 29,
+    "from": 5,
+    "to": 8
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Snel praten",
+   "body": "Vers 20 gebruikt dezelfde wending als hoofdstuk 26: van een dwaas is nog meer te verwachten dan van iemand die haastig praat. Eerst denken, dan spreken."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Waar merk jij dat de mening van anderen je keuzes stuurt?"
+  }
+ ]
+}

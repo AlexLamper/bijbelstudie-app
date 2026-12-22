@@ -1,0 +1,318 @@
+{
+ "title": "Trouw in Babel",
+ "chapter": 1,
+ "book": "Daniël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Voor je begint",
+   "body": "Het boek Daniël speelt ver van huis, aan het hof van vreemde koningen. Het noemt geen schrijver. Over de datering verschillen uitleggers: de 6e of de 2e eeuw voor Christus.",
+   "facts": [
+    {
+     "icon": "scroll",
+     "label": "Stijl",
+     "value": "Eerst verhalen, daarna visioenen"
+    },
+    {
+     "icon": "crown",
+     "label": "Thema",
+     "value": "God regeert, ook over grote rijken"
+    },
+    {
+     "icon": "people",
+     "label": "Ballingschap",
+     "value": "Gedwongen wonen in een vreemd land"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Zo is het boek opgebouwd",
+   "body": "Je begint bij de verhalen.",
+   "current": 0,
+   "parts": [
+    {
+     "icon": "crown",
+     "title": "Verhalen aan het hof",
+     "range": "1-6",
+     "desc": "Daniël en zijn vrienden dienen vreemde koningen."
+    },
+    {
+     "icon": "warning",
+     "title": "De vier dieren",
+     "range": "7",
+     "desc": "Een visioen over rijken en over Gods heerschappij."
+    },
+    {
+     "icon": "scroll",
+     "title": "Ram, bok en zeventig weken",
+     "range": "8-9",
+     "desc": "Nog een visioen en een gebed van Daniël."
+    },
+    {
+     "icon": "star",
+     "title": "Het laatste visioen",
+     "range": "10-12",
+     "desc": "Strijdende koningen, nood en hoop op opstanding."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Wat is ballingschap?",
+   "exp": "Daniël en zijn vrienden zijn uit hun eigen land weggevoerd.",
+   "options": [
+    "Vrijwillig op handelsreis gaan",
+    "Gedwongen wonen in een vreemd land",
+    "Een feest aan het hof van een koning"
+   ],
+   "answer": 1,
+   "id": "daniel_1_mc1",
+   "passage": {
+    "chapter": 1,
+    "from": 3,
+    "to": 6
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Daniël 1",
+   "scenes": [
+    {
+     "title": "Weggevoerd",
+     "ref": "Daniël 1:1-7",
+     "icon": "road",
+     "place": "Babel",
+     "visual": "map",
+     "mapPlaces": [
+      "Jeruzalem",
+      "Babel"
+     ],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Koning Nebukadnezar van Babel belegert Jeruzalem. De Heer geeft de koning van Juda in zijn hand. Ook voorwerpen uit Gods huis gaan mee."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 1,
+        "to": 2
+       }
+      },
+      {
+       "k": "text",
+       "text": "Slimme jongens uit Juda moeten drie jaar leren aan het hof. Daniël, Hananja, Misaël en Azarja krijgen nieuwe namen: Beltsazar, Sadrach, Mesach en Abednego."
+      },
+      {
+       "k": "ask",
+       "q": "Wat wil de koning van deze jongens?",
+       "options": [
+        "Dat ze de tempel weer gaan opbouwen",
+        "Dat ze als soldaten voor Juda vechten",
+        "Dat ze worden opgeleid om hem te dienen"
+       ],
+       "answer": 2,
+       "reply": "Ze krijgen les in de taal en de boeken van de Chaldeeën."
+      }
+     ]
+    },
+    {
+     "title": "Het eten van de koning",
+     "ref": "Daniël 1:8-13",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Daniël neemt zich voor zich niet onrein te maken met het eten en de wijn van de koning."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 8,
+        "to": 8
+       }
+      },
+      {
+       "k": "text",
+       "text": "De overste is bang dat ze er slecht uit gaan zien. Daarom vraagt Daniël een proef van tien dagen: alleen plantaardig eten en water."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom aarzelt de overste?",
+       "options": [
+        "Hij vreest straf als de jongens er zwak uitzien",
+        "Hij heeft zelf niet genoeg eten in huis",
+        "Hij mag niet met vreemdelingen praten"
+       ],
+       "answer": 0,
+       "reply": "Zijn eigen leven staat op het spel bij de koning."
+      }
+     ]
+    },
+    {
+     "title": "Na tien dagen",
+     "ref": "Daniël 1:14-21",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Na de proef zien de vier er beter uit dan de anderen. Ze mogen bij hun eten blijven."
+      },
+      {
+       "k": "text",
+       "text": "God geeft hun kennis en wijsheid. Daniël krijgt ook inzicht in visioenen en dromen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 17,
+        "to": 17
+       }
+      },
+      {
+       "k": "text",
+       "text": "Aan het eind vindt de koning hen veel wijzer dan al zijn geleerden."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "q": "Zet in de goede volgorde",
+   "items": [
+    "Jongens uit Juda komen aan het hof",
+    "Daniël vraagt om ander eten",
+    "Na tien dagen zien ze er goed uit",
+    "De koning spreekt de vier"
+   ],
+   "exp": "Zo loopt het hoofdstuk.",
+   "stage": "Verhaallijn",
+   "id": "daniel_1_volgorde1",
+   "passage": {
+    "chapter": 1,
+    "from": 3,
+    "to": 19
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op hoe vaak staat dat God iets geeft.",
+   "passages": [
+    {
+     "chapter": 1,
+     "from": 8,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Hoe pakt Daniël zijn bezwaar aan?",
+   "exp": "Hij vraagt, en hij stelt een proef voor (vers 12-13).",
+   "options": [
+    "Met een luide opstand tegen de koning",
+    "Beleefd, met een voorstel om het te testen",
+    "Door in het geheim uit het paleis te vluchten"
+   ],
+   "answer": 1,
+   "id": "daniel_1_mc2",
+   "passage": {
+    "chapter": 1,
+    "from": 12,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Van wie krijgen de vier hun wijsheid?",
+   "exp": "Vers 17 zegt dat God hun kennis en verstand gaf.",
+   "options": [
+    "Van de koning",
+    "Van het plantaardige eten",
+    "Van God"
+   ],
+   "answer": 2,
+   "id": "daniel_1_mc3",
+   "passage": {
+    "chapter": 1,
+    "from": 17,
+    "to": 17
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Waar of onwaar",
+   "q": "Daniël weigert alles wat met Babel te maken heeft.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij volgt de opleiding en dient de koning, maar trekt bij het eten een grens.",
+   "id": "daniel_1_mc4",
+   "passage": {
+    "chapter": 1,
+    "from": 4,
+    "to": 8
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "Daniël",
+     "Beltsazar"
+    ],
+    [
+     "Hananja",
+     "Sadrach"
+    ],
+    [
+     "Azarja",
+     "Abednego"
+    ]
+   ],
+   "exp": "De nieuwe namen staan in vers 7.",
+   "id": "daniel_1_koppel1",
+   "passage": {
+    "chapter": 1,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een nieuwe naam",
+   "body": "Een nieuwe naam hoorde bij het leven aan een vreemd hof. De oude namen van de vier verwijzen naar de God van Israël. Toch blijft Daniël in het verhaal zichzelf."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Waar zou jij in een nieuwe omgeving meebewegen, en waar een grens trekken?"
+  }
+ ]
+}

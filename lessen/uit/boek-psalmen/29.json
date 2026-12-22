@@ -12,7 +12,7 @@
   {"title":"Boven het water","ref":"Psalm 29:3-4","icon":"water","place":null,"visual":"none","beats":[
    {"k":"text","text":"De storm begint boven de grote wateren. De donder rolt over de golven."},
    {"k":"verse","passage":{"chapter":29,"from":3,"to":4}},
-   {"k":"text","text":"Voor de dichter is dit geen toeval of toorn van vele goden. Hij hoort er de macht van de ene God in."},
+   {"k":"text","text":"De dichter hoort in het onweer niet de macht van een stormgod. Hij hoort er de macht van de HEER in."},
    {"k":"ask","q":"Hoe noemt de psalm de donder?","options":["De stem van de HEER","Het geluid van een leger","De roep van de zee"],"answer":0,"reply":"Die woorden komen steeds terug, als slagen van de donder."}]},
   {"title":"Over de bergen","ref":"Psalm 29:5-7","icon":"mountain","place":"Libanon","visual":"map","mapPlaces":["Libanon","Berg Hermon"],"beats":[
    {"k":"text","text":"Het onweer trekt aan land, naar de Libanon in het noorden. Daar groeiden ceders, bekend als grote en sterke bomen."},
@@ -29,7 +29,7 @@
    {"k":"text","text":"Het lied eindigt verrassend zacht. De God van de donder geeft Zijn volk kracht en vrede."},
    {"k":"verse","passage":{"chapter":29,"from":11,"to":11}}]}]},
  {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_29_volgorde","q":"Zet de weg van de storm in de goede volgorde","items":["Boven de grote wateren","Over de ceders van de Libanon","Door de woestijn van Kades","Vrede voor Gods volk"],"exp":"De storm gaat van zee (3) naar de bergen (5) en de woestijn (8), en het lied eindigt met vrede (11).","passage":{"chapter":29,"from":3,"to":11}},
- {"t":"read","stage":"Lezen","wise":"Lees hardop en tel hoe vaak je de stem hoort. Let dan op het laatste woord.","passages":[{"chapter":29,"from":1,"to":11}]},
+ {"t":"read","stage":"Lezen","wise":"Lees hardop en tel hoe vaak je de stem hoort. Let dan op hoe rustig het slot klinkt.","passages":[{"chapter":29,"from":1,"to":11}]},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_29_ceders","kind":"Denkvraag","q":"Waarom noemt de dichter juist de ceders van de Libanon?","options":["Omdat zelfs de sterkste bomen niet tegen God bestand zijn","Omdat David daar een huis had","Omdat ceders nooit kunnen breken"],"answer":0,"exp":"Ceders staan voor grootheid en kracht. De stem van de HEER breekt ze (29:5).","passage":{"chapter":29,"from":5,"to":5}},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_29_slot","kind":"Meerkeuze","q":"Wat geeft de HEER aan het slot aan Zijn volk?","options":["Nieuwe bossen en velden","Kracht en vrede","Een grote schat"],"answer":1,"exp":"Zijn macht is er ook om Zijn volk te sterken en te zegenen (29:11).","passage":{"chapter":29,"from":11,"to":11}},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_29_waar","kind":"Waar of onwaar","q":"In deze psalm is de storm sterker dan God.","options":["Waar","Onwaar"],"answer":1,"exp":"De HEER zit als Koning boven de vloed (29:10).","passage":{"chapter":29,"from":10,"to":10}},

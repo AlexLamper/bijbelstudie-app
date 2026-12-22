@@ -33,11 +33,11 @@
    "kind": "Meerkeuze",
    "q": "Waarom gaat Jozef naar Bethlehem?",
    "options": [
-    "Hij moet zich laten inschrijven in de stad van David",
     "Hij vlucht met zijn gezin voor de wrede koning Herodes",
+    "Hij moet zich laten inschrijven in de stad van David",
     "Hij gaat daar een nieuw huis voor zijn gezin bouwen"
    ],
-   "answer": 0,
+   "answer": 1,
    "exp": "Jozef komt uit het geslacht van David (2:4).",
    "passage": {
     "chapter": 2,
@@ -157,10 +157,10 @@
        "q": "Wat doet Jezus in de tempel?",
        "options": [
         "Hij verkoopt offerdieren",
-        "Hij luistert en stelt vragen aan de leraren",
-        "Hij zit alleen te slapen"
+        "Hij zit alleen te slapen",
+        "Hij luistert en stelt vragen aan de leraren"
        ],
-       "answer": 1,
+       "answer": 2,
        "reply": "Wie Hem hoort, staat verbaasd over zijn inzicht."
       }
      ]
@@ -234,11 +234,11 @@
    "kind": "Wie is het?",
    "q": "Wie wachtte erop de Christus te zien en prijst God met het kind in zijn armen?",
    "options": [
-    "Zacharias",
     "Simeon",
+    "Zacharias",
     "Augustus"
    ],
-   "answer": 1,
+   "answer": 0,
    "exp": "Simeon had deze belofte gekregen (2:26-28).",
    "passage": {
     "chapter": 2,

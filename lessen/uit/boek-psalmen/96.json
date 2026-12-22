@@ -9,7 +9,7 @@
    {"k":"text","text":"Drie keer klinkt de oproep om te zingen, en het moet een nieuw lied zijn."},
    {"k":"text","text":"Zingen gaat samen met vertellen: dag na dag doorgeven dat God redt, ook aan andere volken."},
    {"k":"verse","passage":{"chapter":96,"from":2,"to":3}},
-   {"k":"ask","q":"Wat moet er aan de andere volken verteld worden?","options":["Gods eer en zijn wonderen","De namen van alle steden","De prijzen op de markt"],"answer":0,"reply":"Wat God doet, is te goed om voor jezelf te houden."}]},
+   {"k":"ask","q":"Wat moet er aan de andere volken verteld worden?","options":["Gods eer en zijn wonderen","De regels voor de priesters","De grenzen van het land"],"answer":0,"reply":"Wat God doet, is te goed om voor jezelf te houden."}]},
   {"title":"Groter dan alle goden","ref":"Psalm 96:4-6","icon":"crown","place":null,"visual":"none","beats":[
    {"k":"text","text":"Waarom deze lof? De HEER is groot."},
    {"k":"text","text":"De goden van de volken noemt de dichter afgoden, goden van niets. De HEER heeft de hemel gemaakt."},
@@ -24,7 +24,7 @@
    {"k":"verse","passage":{"chapter":96,"from":13,"to":13}},
    {"k":"ask","q":"Waarom is Gods komst als rechter reden tot blijdschap?","options":["Omdat Hij alle mensen gelijk rijk maakt","Omdat daarna niemand meer hoeft te werken","Omdat Hij eerlijk recht brengt"],"answer":2,"reply":"Een goede rechter maakt recht wat krom is. Daar zit de vreugde."}]}]},
  {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_96_volgorde","q":"Zet de stukken van de psalm in de goede volgorde","items":["Zingen en doorvertellen","De HEER is groter dan de afgoden","De volken brengen Hem eer","De natuur juicht omdat Hij komt"],"exp":"Het lied wordt steeds wijder, tot alles meedoet.","passage":{"chapter":96,"from":1,"to":13}},
- {"t":"read","stage":"Lezen","wise":"Let op hoe vaak de woorden aarde en volken terugkomen.","passages":[{"chapter":96,"from":1,"to":13}]},
+ {"t":"read","stage":"Lezen","wise":"De woorden aarde en volken komen vaak terug. Wat zegt dat over dit lied?","passages":[{"chapter":96,"from":1,"to":13}]},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_96_goden","kind":"Meerkeuze","q":"Wat is volgens de psalm het verschil tussen de HEER en de goden van de volken?","options":["De HEER heeft de hemel gemaakt, zij zijn afgoden","De goden van de volken zijn ouder","De HEER woont alleen in de zee"],"answer":0,"exp":"Alleen de HEER is Schepper (96:5).","passage":{"chapter":96,"from":5,"to":5}},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_96_waar","kind":"Waar of onwaar","q":"Volgens dit lied mogen andere volken niet in Gods voorpleinen komen.","options":["Waar","Onwaar"],"answer":1,"exp":"Zij worden juist uitgenodigd om te komen (96:7-8).","passage":{"chapter":96,"from":7,"to":8}},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_96_natuur","kind":"Denkvraag","q":"Waarom laat de dichter bomen en zee meejuichen?","options":["Omdat de natuur volgens hem zelf een god is","Zo laat hij zien hoe groot en breed de vreugde is","Omdat er te weinig zangers zijn"],"answer":1,"exp":"Het is beeldtaal: de hele schepping heeft belang bij Gods recht.","passage":{"chapter":96,"from":11,"to":12}},

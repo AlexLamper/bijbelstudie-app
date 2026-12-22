@@ -120,7 +120,7 @@
       },
       {
        "k": "text",
-       "text": "Later legt Jezus het onkruid uit. Aan het einde van deze wereld scheidt Hij goed en kwaad. Dan zullen de rechtvaardigen stralen als de zon."
+       "text": "Later legt Jezus het onkruid uit. Aan het einde van deze wereld stuurt Hij zijn engelen om goed en kwaad te scheiden. Met wie kwaad doen, loopt het slecht af. Dan zullen de rechtvaardigen stralen als de zon."
       },
       {
        "k": "ask",
@@ -181,7 +181,7 @@
        "options": [
         "Ze denken Hem al te kennen",
         "Ze kunnen Hem niet verstaan",
-        "Hij wil niet in de synagoge spreken"
+        "Ze vinden zijn woorden te moeilijk"
        ],
        "answer": 0,
        "reply": "Zijn gewone afkomst staat hun in de weg. Mattheüs noemt het ongeloof."
@@ -220,7 +220,7 @@
    "q": "Waarom mag het onkruid nog niet worden uitgetrokken?",
    "options": [
     "Omdat onkruid goed is voor de grond",
-    "Omdat de knechten te moe zijn",
+    "Omdat het onkruid vanzelf verdwijnt",
     "Omdat dan ook de tarwe kan worden beschadigd"
    ],
    "answer": 2,
@@ -240,7 +240,7 @@
    "options": [
     "Omdat hij schulden moet betalen",
     "Omdat de schat hem veel meer waard is dan wat hij heeft",
-    "Omdat een boer hem daartoe dwingt"
+    "Omdat hij van de schat niet mag genieten"
    ],
    "answer": 1,
    "exp": "Hij doet het uit blijdschap, niet met tegenzin. Zo kostbaar is het koninkrijk (13:44).",

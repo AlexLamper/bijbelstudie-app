@@ -1,0 +1,333 @@
+{
+ "title": "Woorden die steken of helen",
+ "chapter": 12,
+ "book": "Spreuken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Tong, werk en karakter",
+   "body": "De spreuken in dit hoofdstuk draaien vaak om twee dingen: wat je zegt en hoe hard je werkt. Ze laten zien wat voor mens daarachter zit.",
+   "facts": [
+    {
+     "icon": "heart",
+     "label": "Medicijn",
+     "value": "Iets wat geneest; hier een beeld voor goede woorden"
+    },
+    {
+     "icon": "grain",
+     "label": "Vlijt",
+     "value": "IJverig en volhoudend werken"
+    },
+    {
+     "icon": "search",
+     "label": "Bestraffing",
+     "value": "Een eerlijke opmerking die je wil verbeteren"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-spreuken_12_context",
+   "kind": "Meerkeuze",
+   "q": "Wat wordt in Spreuken met vlijtig bedoeld?",
+   "options": [
+    "Iemand die snel rijk wil worden",
+    "Iemand die graag veel praat",
+    "Iemand die ijverig werkt en volhoudt"
+   ],
+   "answer": 2,
+   "exp": "Vlijt staat tegenover luiheid en bedrog.",
+   "passage": {
+    "chapter": 12,
+    "from": 24,
+    "to": 27
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Spreuken 12",
+   "scenes": [
+    {
+     "title": "Willen leren",
+     "ref": "Spreuken 12:1-3",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De opening is eerlijk: wie een opmerking niet kan verdragen, is onverstandig. Wie wil leren, houdt ook van correctie."
+      },
+      {
+       "k": "text",
+       "text": "Kwaad geeft geen stevige grond. De rechtvaardige is als een boom met diepe wortels."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 12,
+        "from": 15,
+        "to": 15
+       }
+      },
+      {
+       "k": "text",
+       "text": "Zelf denken dat je goed zit, is dus niet genoeg."
+      }
+     ]
+    },
+    {
+     "title": "Zorg voor het kleine",
+     "ref": "Spreuken 12:9-11",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Liever gewoon leven en iets te eten hebben dan je voornaam voordoen met een lege kast."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 12,
+        "from": 10,
+        "to": 10
+       }
+      },
+      {
+       "k": "text",
+       "text": "Een goed mens let zelfs op wat zijn dier nodig heeft. En wie zijn land bewerkt, heeft brood; wie luchtkastelen najaagt niet."
+      },
+      {
+       "k": "ask",
+       "q": "Waaraan zie je volgens vers 10 een rechtvaardige?",
+       "options": [
+        "Hij zorgt goed voor zijn dieren",
+        "Hij bezit de meeste dieren",
+        "Hij offert elke dag een dier"
+       ],
+       "answer": 0,
+       "reply": "Zijn goedheid gaat ook naar wie niets terug kan zeggen."
+      }
+     ]
+    },
+    {
+     "title": "Zwaard of medicijn",
+     "ref": "Spreuken 12:17-19",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een eerlijke getuige dient het recht; een valse getuige bedriegt."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 12,
+        "from": 18,
+        "to": 18
+       }
+      },
+      {
+       "k": "text",
+       "text": "Sommige woorden steken als een wapen, andere genezen. En een leugen houdt het maar kort vol."
+      },
+      {
+       "k": "ask",
+       "q": "Waarmee worden onnadenkende woorden vergeleken?",
+       "options": [
+        "Met een storm op zee",
+        "Met steken van een zwaard",
+        "Met een vuur in het bos"
+       ],
+       "answer": 1,
+       "reply": "Zij kunnen echt verwonden (12:18)."
+      }
+     ]
+    },
+    {
+     "title": "Een zwaar hart",
+     "ref": "Spreuken 12:22-25",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De HEER verafschuwt leugens en is blij met mensen die trouw handelen."
+      },
+      {
+       "k": "text",
+       "text": "Zorgen kunnen iemand helemaal neerdrukken."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 12,
+        "from": 25,
+        "to": 25
+       }
+      },
+      {
+       "k": "text",
+       "text": "Dat is een klein middel met groot effect: een bemoedigend woord."
+      }
+     ]
+    },
+    {
+     "title": "Jagen en braden",
+     "ref": "Spreuken 12:24-28",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wie ijverig is, krijgt verantwoordelijkheid; wie bedrieglijk traag is, komt onder anderen te staan."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 12,
+        "from": 27,
+        "to": 27
+       }
+      },
+      {
+       "k": "text",
+       "text": "Zo iemand maakt niet af wat hij begint. Het hoofdstuk eindigt hoopvol: op de weg van het goede is leven."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kies twee spreuken over praten en lees ze na elkaar. Wat vullen ze aan?",
+   "passages": [
+    {
+     "chapter": 12,
+     "from": 13,
+     "to": 19
+    },
+    {
+     "chapter": 12,
+     "from": 25,
+     "to": 28
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_12_zorg",
+   "kind": "Meerkeuze",
+   "q": "Iemand loopt gebukt onder zorgen. Wat helpt volgens vers 25?",
+   "options": [
+    "Zeggen dat zorgen dwaas zijn",
+    "Hem met rust laten tot het over is",
+    "Een goed en vriendelijk woord"
+   ],
+   "answer": 2,
+   "exp": "Een goed woord kan het hart weer blij maken.",
+   "passage": {
+    "chapter": 12,
+    "from": 25,
+    "to": 25
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_12_dwaas",
+   "kind": "Waar of onwaar",
+   "q": "Een dwaas vindt zijn eigen weg volgens Spreuken 12 goed.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Daarom heeft hij geen oor voor raad; de wijze wel.",
+   "passage": {
+    "chapter": 12,
+    "from": 15,
+    "to": 15
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_12_denk",
+   "kind": "Denkvraag",
+   "q": "Iemand beledigt je. Wat doet volgens vers 16 een verstandig mens?",
+   "options": [
+    "Niet meteen uitvallen, maar het laten rusten",
+    "De belediging overal gaan vertellen",
+    "Direct laten zien hoe boos hij is"
+   ],
+   "answer": 0,
+   "exp": "De dwaas toont zijn ergernis meteen; de verstandige beheerst zich.",
+   "passage": {
+    "chapter": 12,
+    "from": 16,
+    "to": 16
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-spreuken_12_koppel",
+   "pairs": [
+    [
+     "Harde woorden",
+     "steken als een zwaard"
+    ],
+    [
+     "Een wijze tong",
+     "brengt genezing"
+    ],
+    [
+     "Valse lippen",
+     "zijn een gruwel voor de HEER"
+    ]
+   ],
+   "exp": "Vers 18 en 22.",
+   "passage": {
+    "chapter": 12,
+    "from": 18,
+    "to": 22
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Van binnen naar buiten",
+   "body": "Jezus zegt later dat de mond spreekt over waar het hart vol van is. Spreuken laat hetzelfde zien: wie beter wil praten, moet ook kijken wat er vanbinnen leeft.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 12,
+     "from": 34,
+     "to": 34
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Welk woord van iemand anders heeft jou ooit echt opgebeurd?"
+  }
+ ]
+}

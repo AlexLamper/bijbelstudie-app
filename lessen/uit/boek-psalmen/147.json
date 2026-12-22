@@ -17,9 +17,9 @@
    {"k":"ask","q":"Wat zet de psalm vlak naast elkaar?","options":["Gods zorg voor verdrietigen en zijn macht over de sterren","De rijkdom van koningen en de armoede van herders","De oorlog op aarde en de oorlog in de hemel"],"answer":0,"reply":"Dezelfde God die de sterren kent, verbindt de wonden van mensen."}]},
   {"title":"Regen, gras en raven","ref":"Psalm 147:7-11","icon":"grain","place":null,"visual":"none","beats":[
    {"k":"text","text":"God dekt de lucht met wolken, geeft regen en laat gras groeien. Zo krijgen dieren te eten, ook jonge raven."},
-   {"k":"text","text":"Van de kracht van een paard of de benen van een soldaat is Hij niet onder de indruk."},
+   {"k":"text","text":"Van de kracht van een paard of de benen van een man is Hij niet onder de indruk."},
    {"k":"verse","passage":{"chapter":147,"from":10,"to":11}},
-   {"k":"ask","q":"Waar heeft God volgens de psalm plezier in?","options":["In sterke paarden","In mensen die op zijn trouw hopen","In snelle soldaten"],"answer":1,"reply":"Niet spierkracht telt, maar ontzag voor Hem en hoop op zijn trouwe liefde."}]},
+   {"k":"ask","q":"Waar heeft God volgens de psalm plezier in?","options":["In sterke paarden","In mensen die op zijn trouw hopen","In snelle benen"],"answer":1,"reply":"Niet spierkracht telt, maar ontzag voor Hem en hoop op zijn trouwe liefde."}]},
   {"title":"Veilig binnen de poorten","ref":"Psalm 147:12-14","icon":"people","place":"Zion","visual":"none","beats":[
    {"k":"text","text":"Nu spreekt de dichter de stad aan: Jeruzalem, prijs je God."},
    {"k":"text","text":"Hij maakt de grendels van de poorten sterk, zegent de kinderen, geeft vrede aan de grenzen en goed graan."}]},
@@ -30,7 +30,7 @@
    {"k":"text","text":"Aan Israël gaf Hij zijn woorden en regels. Dat noemt de dichter een heel bijzonder voorrecht."}]}]},
  {"t":"read","stage":"Lezen","wise":"Lees dit stuk en let op alles wat God doet. De werkwoorden volgen elkaar snel op.","passages":[{"chapter":147,"from":1,"to":11}]},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_147_woord","kind":"Meerkeuze","q":"Wat laat het voorbeeld van sneeuw en ijs zien?","options":["Dat God de winter niet kan stoppen","Dat het in Jeruzalem altijd koud is","Dat Gods woord doet wat Hij zegt"],"answer":2,"exp":"Hij zendt zijn woord en het ijs smelt (147:18).","passage":{"chapter":147,"from":15,"to":18}},
- {"t":"mc","stage":"Begrip","id":"boek-psalmen_147_denk","kind":"Denkvraag","q":"Waarom noemt de dichter het paard en de benen van een man?","options":["Om te zeggen dat eigen kracht niet het belangrijkste is","Om te zeggen dat rennen verboden is","Om te zeggen dat God geen dieren wil"],"answer":0,"exp":"God zoekt geen spierkracht, maar mensen die op Hem hopen (147:10-11).","passage":{"chapter":147,"from":10,"to":11}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_147_denk","kind":"Denkvraag","q":"Waarom noemt de dichter het paard en de benen van een man?","options":["Om te zeggen dat eigen kracht niet het belangrijkste is","Om te zeggen dat God vooral sterke mannen zoekt","Om te zeggen dat God niets om dieren geeft"],"answer":0,"exp":"God zoekt geen spierkracht, maar mensen die op Hem hopen (147:10-11).","passage":{"chapter":147,"from":10,"to":11}},
  {"t":"match","stage":"Begrip","id":"boek-psalmen_147_koppel","pairs":[["Sterren","God noemt ze bij naam"],["Jonge raven","krijgen voer"],["Poorten","hun grendels zijn sterk"]],"exp":"Van hemel tot stad: overal is Gods zorg te zien (4, 9, 13).","passage":{"chapter":147,"from":4,"to":13}},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_147_israel","kind":"Meerkeuze","q":"Wat heeft Israël volgens het slot van God ontvangen?","options":["De grootste paarden","Zijn woorden en zijn regels","Een land zonder winter"],"answer":1,"exp":"Dat God zelf tot hen sprak, is voor de dichter een reden tot lof (147:19-20).","passage":{"chapter":147,"from":19,"to":20}},
  {"t":"info","stage":"Verdieping","title":"Terug en weer opbouwen","body":"Het boek Nehemia vertelt hoe de muren en poorten van Jeruzalem na de ballingschap zijn hersteld. Dat past goed bij het beeld in deze psalm.","passages":[{"book":"Nehemia","chapter":12,"from":27,"to":27}]},

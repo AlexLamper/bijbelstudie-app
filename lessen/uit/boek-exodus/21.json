@@ -1,0 +1,288 @@
+{
+ "title": "Regels voor het samenleven",
+ "chapter": 21,
+ "book": "Exodus",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Na de Tien Geboden",
+   "body": "Nu volgen rechtsregels voor het dagelijks leven in het oude Israël. Sommige klinken voor ons hard of vreemd. Ze gaan uit van de samenleving van toen.",
+   "facts": [
+    {
+     "icon": "book",
+     "label": "Rechten",
+     "value": "Regels waarmee rechters een zaak beslissen"
+    },
+    {
+     "icon": "people",
+     "label": "Knecht",
+     "value": "Iemand kon uit armoede in dienst van een ander komen"
+    },
+    {
+     "icon": "warning",
+     "label": "Bescherming",
+     "value": "Veel regels stellen grenzen aan wat iemand mag doen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-exodus_21_context",
+   "kind": "Meerkeuze",
+   "q": "Wat ging aan deze regels vooraf?",
+   "options": [
+    "De Tien Geboden bij de Sinaï",
+    "De strijd tegen Amalek",
+    "De bouw van de tabernakel"
+   ],
+   "answer": 0,
+   "exp": "Nu worden de grote lijnen uitgewerkt voor concrete gevallen.",
+   "passage": {
+    "chapter": 21,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Exodus 21",
+   "scenes": [
+    {
+     "title": "Een knecht gaat vrij",
+     "ref": "Exodus 21:1-6",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een Hebreeuwse knecht dient zes jaar. In het zevende jaar gaat hij vrij, zonder te betalen."
+      },
+      {
+       "k": "text",
+       "text": "Wil hij uit liefde voor zijn heer en zijn gezin blijven, dan wordt zijn oor doorboord als teken dat hij voorgoed blijft."
+      },
+      {
+       "k": "ask",
+       "q": "Wat gebeurt er in het zevende jaar?",
+       "options": [
+        "De knecht mag als vrij man vertrekken",
+        "De knecht wordt aan een ander verkocht",
+        "De knecht krijgt het huis van zijn heer"
+       ],
+       "answer": 0,
+       "reply": "Voor een volk dat zelf slaaf was, is dat veelzeggend: deze dienst heeft een einde."
+      }
+     ]
+    },
+    {
+     "title": "Rechten van een meisje",
+     "ref": "Exodus 21:7-11",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een vader kon zijn dochter in dienst geven, vaak uit armoede. Zij kon dan de vrouw van de heer of zijn zoon worden."
+      },
+      {
+       "k": "text",
+       "text": "De heer mag haar niet aan vreemden verkopen. Onthoudt hij haar eten, kleding of huwelijksrechten, dan is ze vrij."
+      }
+     ]
+    },
+    {
+     "title": "Doden en geweld",
+     "ref": "Exodus 21:12-17",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wie een ander doodt, moet zelf sterven. Was het geen opzet, dan is er een plek om heen te vluchten."
+      },
+      {
+       "k": "text",
+       "text": "Ook op mensenroof en op het slaan of vervloeken van je ouders staat de doodstraf."
+      },
+      {
+       "k": "ask",
+       "q": "Welk verschil maakt de wet bij het doden van iemand?",
+       "options": [
+        "Of het met opzet gebeurde of niet",
+        "Of de dader rijk is of arm",
+        "Of het overdag of 's nachts was"
+       ],
+       "answer": 0,
+       "reply": "Bij een ongeluk is er bescherming; bij opzet niet (vers 13-14)."
+      }
+     ]
+    },
+    {
+     "title": "Schade vergoeden",
+     "ref": "Exodus 21:18-27",
+     "icon": "heal",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wie een ander verwondt, betaalt voor de verloren tijd en de genezing."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 21,
+        "from": 24,
+        "to": 24
+       }
+      },
+      {
+       "k": "text",
+       "text": "Die regel begrenst de straf: niet meer dan de schade. Slaat een heer een oog of tand van een knecht uit, dan gaat die vrij."
+      }
+     ]
+    },
+    {
+     "title": "De stotende os",
+     "ref": "Exodus 21:28-36",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Doodt een os iemand, dan wordt het dier gestenigd. Wist de eigenaar dat hij gevaarlijk was en deed hij niets, dan is hij schuldig."
+      },
+      {
+       "k": "text",
+       "text": "Ook een open kuil waarin een dier valt, moet vergoed worden. Je bent verantwoordelijk voor wat van jou is."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek bij elke regel wie er beschermd wordt.",
+   "passages": [
+    {
+     "chapter": 21,
+     "from": 1,
+     "to": 6
+    },
+    {
+     "chapter": 21,
+     "from": 28,
+     "to": 36
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_21_oog",
+   "kind": "Meerkeuze",
+   "q": "Wat is de bedoeling van oog voor oog?",
+   "options": [
+    "Iedereen mag zelf zo hard mogelijk wraak nemen",
+    "De straf mag niet zwaarder zijn dan de schade",
+    "Alleen wie zijn oog verliest, mag klagen"
+   ],
+   "answer": 1,
+   "exp": "Het is een grens voor de rechtspraak, geen vrijbrief voor wraak.",
+   "passage": {
+    "chapter": 21,
+    "from": 23,
+    "to": 25
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_21_tf",
+   "kind": "Waar of onwaar",
+   "q": "Een eigenaar die weet dat zijn os stoot en niets doet, draagt schuld.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Dan wordt ook hij aansprakelijk gehouden (vers 29).",
+   "passage": {
+    "chapter": 21,
+    "from": 29,
+    "to": 29
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_21_os",
+   "kind": "Denkvraag",
+   "q": "Wat leren de regels over de os en de kuil?",
+   "options": [
+    "Dieren zijn belangrijker dan mensen",
+    "Ongelukken zijn nooit iemands schuld",
+    "Je moet voorkomen dat jouw bezit anderen schaadt"
+   ],
+   "answer": 2,
+   "exp": "Wie nalatig is, moet de schade dragen (vers 33-36).",
+   "passage": {
+    "chapter": 21,
+    "from": 33,
+    "to": 36
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-exodus_21_koppel",
+   "pairs": [
+    [
+     "Zes jaar dienen",
+     "daarna vrij"
+    ],
+    [
+     "Doden zonder opzet",
+     "een plek om heen te vluchten"
+    ],
+    [
+     "Een tand van een knecht",
+     "de knecht gaat vrij"
+    ]
+   ],
+   "exp": "De knecht (2), de vluchtplaats (13) en de tand (27).",
+   "passage": {
+    "chapter": 21,
+    "from": 2,
+    "to": 27
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Jezus en oog voor oog",
+   "body": "Jezus haalt deze regel aan in de Bergrede. Hij vraagt zijn leerlingen om niet terug te slaan, en gaat zo verder dan het recht om vergoeding.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 5,
+     "from": 38,
+     "to": 39
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Deze wet zet een rem op wraak. Wat helpt jou om niet harder terug te doen dan je aangedaan is?"
+  }
+ ]
+}

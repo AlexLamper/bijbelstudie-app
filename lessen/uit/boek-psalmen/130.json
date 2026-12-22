@@ -30,4 +30,4 @@
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_130_weg","kind":"Denkvraag","q":"Welke beweging zie je in de psalm?","options":["Van diepe nood naar hoop","Van vreugde naar wanhoop","Van een klacht over vijanden naar wraak"],"answer":0,"exp":"De psalm begint in de diepte en eindigt met verlossing.","passage":{"chapter":130,"from":1,"to":8}},
  {"t":"match","stage":"Begrip","id":"boek-psalmen_130_koppel","pairs":[["Diepten","grote nood"],["Wachter","verlangend uitzien"],["Verlossing","bevrijding van schuld"]],"exp":"Drie kernbeelden en woorden van de psalm.","passage":{"chapter":130,"from":1,"to":8}},
  {"t":"info","stage":"Verdieping","title":"Een lied dat velen meebidden","body":"In de traditie van de kerk hoort Psalm 130 bij de zeven boetpsalmen. Christenen bidden hem al eeuwen, vaak onder de Latijnse naam 'De profundis': uit de diepten."},
- {"t":"reflect","stage":"Verdieping","q":"Wat zou jij vanuit jouw diepte tegen God willen zeggen?"}]}
+ {"t":"reflect","stage":"Verdieping","q":"Waar wacht jij op, zoals een wachter op de morgen wacht?"}]}

@@ -1,0 +1,296 @@
+{
+ "title": "Het schrift op de muur",
+ "chapter": 5,
+ "book": "Daniël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een andere koning",
+   "body": "Nu regeert Belsazar. Het hoofdstuk noemt Nebukadnezar zijn vader. Dat woord kan ook voorvader of voorganger betekenen.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Belsazar",
+     "value": "Koning van Babel"
+    },
+    {
+     "icon": "house",
+     "label": "Tempelvaten",
+     "value": "Bekers uit Gods huis in Jeruzalem"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Waar komen de gouden bekers op het feest vandaan?",
+   "exp": "Nebukadnezar had ze uit de tempel meegenomen (vers 2-3).",
+   "options": [
+    "Uit de schatkamer van Perzië",
+    "Van een geschenk van Daniël",
+    "Uit de tempel in Jeruzalem"
+   ],
+   "answer": 2,
+   "id": "daniel_5_mc1",
+   "passage": {
+    "chapter": 5,
+    "from": 2,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Daniël 5",
+   "scenes": [
+    {
+     "title": "Het feest",
+     "ref": "Daniël 5:1-4",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Belsazar geeft een groot feest en laat de tempelbekers halen."
+      },
+      {
+       "k": "text",
+       "text": "Ze drinken eruit en prijzen goden van goud, zilver, hout en steen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 5,
+        "from": 4,
+        "to": 4
+       }
+      }
+     ]
+    },
+    {
+     "title": "De hand",
+     "ref": "Daniël 5:5-12",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ineens verschijnen vingers van een hand die op de muur schrijven."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 5,
+        "from": 5,
+        "to": 6
+       }
+      },
+      {
+       "k": "text",
+       "text": "De wijzen kunnen het niet lezen. De koningin herinnert zich Daniël, een man met bijzondere wijsheid."
+      },
+      {
+       "k": "ask",
+       "q": "Wie noemt Daniël als helper?",
+       "options": [
+        "De koningin",
+        "De overste van de soldaten",
+        "Een van de feestgangers"
+       ],
+       "answer": 0,
+       "reply": "Zij weet wat hij onder Nebukadnezar deed."
+      }
+     ]
+    },
+    {
+     "title": "Daniël spreekt",
+     "ref": "Daniël 5:13-24",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Daniël hoeft de geschenken niet. Toch zal hij het schrift lezen."
+      },
+      {
+       "k": "text",
+       "text": "Hij herinnert aan Nebukadnezar, die trots was en vernederd werd. Belsazar wist dat, en toch verhief hij zich tegen de Heer van de hemel."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 5,
+        "from": 23,
+        "to": 23
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat verwijt Daniël de koning?",
+       "options": [
+        "Hij had de oude wijzen weggestuurd",
+        "Hij wist beter en bleef toch trots",
+        "Hij gaf te weinig geld aan zijn leger"
+       ],
+       "answer": 1,
+       "reply": "De koning kende het verhaal van zijn voorganger."
+      }
+     ]
+    },
+    {
+     "title": "Geteld, gewogen, verdeeld",
+     "ref": "Daniël 5:25-30",
+     "icon": "scroll",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mene: God heeft uw koningschap geteld en er een eind aan gemaakt. Tekel: u bent gewogen en te licht."
+      },
+      {
+       "k": "text",
+       "text": "Peres: uw rijk wordt verdeeld en aan Meden en Perzen gegeven."
+      },
+      {
+       "k": "text",
+       "text": "Daniël krijgt de beloofde eer. Diezelfde nacht wordt Belsazar gedood."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees wat Daniël de koning voorhoudt.",
+   "passages": [
+    {
+     "chapter": 5,
+     "from": 22,
+     "to": 28
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wat betekent het dat de koning te licht is?",
+   "exp": "Tekel is het beeld van een weegschaal (vers 27).",
+   "options": [
+    "Hij weegt minder dan zijn voorganger",
+    "Zijn gouden bekers zijn niet echt",
+    "Zijn leven houdt voor God geen stand"
+   ],
+   "answer": 2,
+   "id": "daniel_5_mc2",
+   "passage": {
+    "chapter": 5,
+    "from": 27,
+    "to": 27
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Waarom weegt het gebruik van de bekers zo zwaar?",
+   "exp": "Daniël noemt dit als teken van hoogmoed (vers 23).",
+   "options": [
+    "Ze horen bij Gods huis en dienen nu zijn afgoden te eren",
+    "Ze zijn te duur om op een feest te gebruiken",
+    "Ze waren het eigendom van Daniël zelf"
+   ],
+   "answer": 0,
+   "id": "daniel_5_mc3",
+   "passage": {
+    "chapter": 5,
+    "from": 23,
+    "to": 23
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Denkvraag",
+   "q": "Wat had Belsazar van Nebukadnezar kunnen leren?",
+   "exp": "Vers 22: u hebt uw hart niet vernederd, al wist u dit alles.",
+   "options": [
+    "Dat feesten het rijk sterk houden",
+    "Dat God hoogmoed kan vernederen",
+    "Dat wijzen niet te vertrouwen zijn"
+   ],
+   "answer": 1,
+   "id": "daniel_5_mc4",
+   "passage": {
+    "chapter": 5,
+    "from": 20,
+    "to": 22
+   }
+  },
+  {
+   "t": "order",
+   "q": "Zet in de goede volgorde",
+   "items": [
+    "Feest met de tempelbekers",
+    "Een hand schrijft op de muur",
+    "Daniël legt het uit",
+    "Belsazar komt om"
+   ],
+   "exp": "Zo gaat het in het verhaal.",
+   "stage": "Verhaallijn",
+   "id": "daniel_5_volgorde1",
+   "passage": {
+    "chapter": 5,
+    "from": 1,
+    "to": 30
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "Mene",
+     "geteld"
+    ],
+    [
+     "Tekel",
+     "gewogen"
+    ],
+    [
+     "Peres",
+     "verdeeld"
+    ]
+   ],
+   "exp": "Zie de verzen 26-28.",
+   "id": "daniel_5_koppel1",
+   "passage": {
+    "chapter": 5,
+    "from": 26,
+    "to": 28
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een bekende uitdrukking",
+   "body": "Wij zeggen nog: een teken aan de wand. Dat betekent een waarschuwing dat iets fout gaat. De uitdrukking komt uit dit verhaal."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Belsazar wist het en deed toch anders. Herken je dat verschil tussen weten en doen?"
+  }
+ ]
+}

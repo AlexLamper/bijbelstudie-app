@@ -1,0 +1,333 @@
+{
+ "title": "Wat er onder de buitenkant zit",
+ "chapter": 14,
+ "book": "Spreuken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Schijn en werkelijkheid",
+   "body": "Veel spreuken hier kijken onder de oppervlakte: wat lijkt goed, wat voelt iemand echt, en hoe ga je met een arme om.",
+   "facts": [
+    {
+     "icon": "search",
+     "label": "Vraag",
+     "value": "Klopt de buitenkant met wat er vanbinnen is?"
+    },
+    {
+     "icon": "people",
+     "label": "Armen",
+     "value": "Mensen zonder bezit of aanzien"
+    },
+    {
+     "icon": "crown",
+     "label": "Volk",
+     "value": "Ook een heel land wordt op zijn gedrag aangesproken"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-spreuken_14_context",
+   "kind": "Meerkeuze",
+   "q": "Waar let dit hoofdstuk vaak op?",
+   "options": [
+    "Op de namen van koningen van toen",
+    "Op wat achter de buitenkant schuilgaat",
+    "Op de juiste manier van offeren"
+   ],
+   "answer": 1,
+   "exp": "Lach, rijkdom en een rechte weg kunnen misleiden.",
+   "passage": {
+    "chapter": 14,
+    "from": 10,
+    "to": 13
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Spreuken 14",
+   "scenes": [
+    {
+     "title": "Een os maakt vuil",
+     "ref": "Spreuken 14:1-4",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een wijze vrouw bouwt haar huis op, een dwaze breekt het zelf af."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 14,
+        "from": 4,
+        "to": 4
+       }
+      },
+      {
+       "k": "text",
+       "text": "Zonder os blijft de stal schoon, maar is er ook weinig oogst. Wat iets oplevert, geeft ook rommel en werk."
+      }
+     ]
+    },
+    {
+     "title": "Verdriet achter een lach",
+     "ref": "Spreuken 14:10-13",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Niemand kan helemaal in een ander kijken. Jouw diepste verdriet en blijdschap ken jij alleen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 14,
+        "from": 13,
+        "to": 13
+       }
+      },
+      {
+       "k": "text",
+       "text": "Zelfs een weg die recht lijkt, kan bij de dood uitkomen. Gevoel alleen is geen goede gids."
+      },
+      {
+       "k": "ask",
+       "q": "Wat zegt dit stuk over iemand die lacht?",
+       "options": [
+        "Hij heeft zeker geen zorgen",
+        "Hij probeert altijd iemand te bedriegen",
+        "Diep vanbinnen kan hij toch pijn hebben"
+       ],
+       "answer": 2,
+       "reply": "Daarom past voorzichtigheid met oordelen over een ander."
+      }
+     ]
+    },
+    {
+     "title": "Niet alles geloven",
+     "ref": "Spreuken 14:15-18",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 14,
+        "from": 15,
+        "to": 15
+       }
+      },
+      {
+       "k": "text",
+       "text": "Wie onnadenkend is, neemt alles aan. Een verstandig mens kijkt waar hij zijn voeten zet."
+      },
+      {
+       "k": "text",
+       "text": "Ook drift speelt mee: wie snel kwaad wordt, doet domme dingen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet een verstandig mens met wat hij hoort?",
+       "options": [
+        "Hij kijkt eerst goed voor hij verdergaat",
+        "Hij gelooft nooit meer iemand",
+        "Hij gelooft het als velen het zeggen"
+       ],
+       "answer": 0,
+       "reply": "Geen wantrouwen tegen alles, wel nadenken."
+      }
+     ]
+    },
+    {
+     "title": "De arme en zijn Maker",
+     "ref": "Spreuken 14:20-31",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Eerlijk merkt de spreuk op: een rijke heeft veel vrienden, een arme wordt soms zelfs door zijn buur gemeden."
+      },
+      {
+       "k": "text",
+       "text": "Dat is niet hoe het hoort. Wie op zijn naaste neerkijkt, zondigt."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 14,
+        "from": 31,
+        "to": 31
+       }
+      },
+      {
+       "k": "text",
+       "text": "God heeft de arme gemaakt. Wie hem verdrukt, beledigt dus zijn Maker."
+      },
+      {
+       "k": "text",
+       "text": "Tegenover de onrust staat ontzag voor de HEER: een veilige schuilplaats, ook voor de kinderen."
+      }
+     ]
+    },
+    {
+     "title": "Rust of afgunst",
+     "ref": "Spreuken 14:29-35",
+     "icon": "mountain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Geduld is teken van veel inzicht."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 14,
+        "from": 30,
+        "to": 30
+       }
+      },
+      {
+       "k": "text",
+       "text": "Jaloezie vreet iemand van binnen op. En het hoofdstuk kijkt breder: recht maakt een volk groot, zonde brengt schande."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees vers 10-15 langzaam. Elke regel gaat over iets wat anders kan zijn dan het lijkt.",
+   "passages": [
+    {
+     "chapter": 14,
+     "from": 10,
+     "to": 15
+    },
+    {
+     "chapter": 14,
+     "from": 29,
+     "to": 34
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_14_maker",
+   "kind": "Meerkeuze",
+   "q": "Waarom is het verdrukken van een arme zo ernstig?",
+   "options": [
+    "Het maakt de handel in de stad moeilijk",
+    "Het beledigt God, die hem gemaakt heeft",
+    "Een arme kan later rijk en machtig worden"
+   ],
+   "answer": 1,
+   "exp": "Zijn waarde komt van zijn Maker.",
+   "passage": {
+    "chapter": 14,
+    "from": 31,
+    "to": 31
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_14_weg",
+   "kind": "Waar of onwaar",
+   "q": "Een weg die iemand goed lijkt, is volgens vers 12 altijd veilig.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Het eind kan de dood zijn. Daarom is raad en nadenken nodig.",
+   "passage": {
+    "chapter": 14,
+    "from": 12,
+    "to": 12
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_14_denk",
+   "kind": "Denkvraag",
+   "q": "Je ziet online een heftig bericht over iemand. Welke spreuk past het best?",
+   "options": [
+    "Die over de dienaar van de koning",
+    "Die over de schone stal",
+    "Die over wie alles gelooft"
+   ],
+   "answer": 2,
+   "exp": "Kijk eerst na voor je iets overneemt.",
+   "passage": {
+    "chapter": 14,
+    "from": 15,
+    "to": 15
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-spreuken_14_koppel",
+   "pairs": [
+    [
+     "Een gezond hart",
+     "geeft leven aan het lichaam"
+    ],
+    [
+     "Jaloezie",
+     "vreet je van binnen op"
+    ],
+    [
+     "Gerechtigheid",
+     "maakt een volk groot"
+    ]
+   ],
+   "exp": "Vers 30 en 34.",
+   "passage": {
+    "chapter": 14,
+    "from": 30,
+    "to": 34
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een volk aangesproken",
+   "body": "Vers 34 staat tussen spreuken over personen, maar gaat over hele landen. De profeten werken dat uit: een volk wordt ook beoordeeld op hoe het met recht en met zwakken omgaat.",
+   "passages": [
+    {
+     "book": "Amos",
+     "chapter": 5,
+     "from": 24,
+     "to": 24
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Bij wie vermoed jij dat er achter de buitenkant meer schuilgaat, en hoe kun je daar zacht mee omgaan?"
+  }
+ ]
+}

@@ -3,7 +3,7 @@
   {"icon":"scroll","label":"Soort lied","value":"Een lofzang met dank"},
   {"icon":"house","label":"Poorten","value":"De toegang tot de tempel en zijn voorpleinen"},
   {"icon":"people","label":"Voor wie","value":"De hele aarde wordt uitgenodigd"}]},
- {"t":"mc","stage":"Context","id":"boek-psalmen_100_context","kind":"Meerkeuze","q":"Met welke houding mag je volgens deze psalm tot God komen?","options":["Met blijdschap en gezang","Met tegenzin","Met een wapen in de hand"],"answer":0,"exp":"Dien de HEER met blijdschap en kom met vrolijk gezang (100:2).","passage":{"chapter":100,"from":2,"to":2}},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_100_context","kind":"Meerkeuze","q":"Met welke houding mag je volgens deze psalm tot God komen?","options":["Met blijdschap en gezang","Met stille angst","Met een lijst van eigen daden"],"answer":0,"exp":"Dien de HEER met blijdschap en kom met vrolijk gezang (100:2).","passage":{"chapter":100,"from":2,"to":2}},
  {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 100","scenes":[
   {"title":"Iedereen mag juichen","ref":"Psalm 100:1-2","icon":"star","place":null,"visual":"none","beats":[
    {"k":"text","text":"Het lied begint ruim: heel de aarde wordt geroepen, niet alleen Israël."},
@@ -18,16 +18,16 @@
    {"k":"text","text":"Nu gaan de zangers verder, door de poorten de voorpleinen op."},
    {"k":"text","text":"Wat zij meebrengen is lof en dank."},
    {"k":"verse","passage":{"chapter":100,"from":4,"to":4}},
-   {"k":"ask","q":"Waarmee gaan de mensen door Gods poorten naar binnen?","options":["Met klachten over elkaar","Met handelswaar om te verkopen","Met lof en dank"],"answer":2,"reply":"De toegang is geen plek om jezelf te laten zien, maar om God te prijzen."}]},
+   {"k":"ask","q":"Waarmee gaan de mensen door Gods poorten naar binnen?","options":["Met klachten over elkaar","Met geld voor de poortwachters","Met lof en dank"],"answer":2,"reply":"De toegang is geen plek om jezelf te laten zien, maar om God te prijzen."}]},
   {"title":"Goed en trouw","ref":"Psalm 100:5","icon":"heart","place":null,"visual":"none","beats":[
    {"k":"text","text":"Het slot geeft de diepste reden. De HEER is goed."},
    {"k":"text","text":"Zijn liefde houdt nooit op, en zijn trouw geldt voor elke nieuwe generatie."},
    {"k":"verse","passage":{"chapter":100,"from":5,"to":5}}]}]},
  {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_100_volgorde","q":"Zet de gang van de psalm in de goede volgorde","items":["De aarde juicht","Weet dat de HEER God is","Ga door zijn poorten","Want Hij is goed en trouw"],"exp":"Oproep, weten, binnengaan en de reden.","passage":{"chapter":100,"from":1,"to":5}},
- {"t":"read","stage":"Lezen","wise":"Let op alle woorden die je vertellen wat je kunt doen.","passages":[{"chapter":100,"from":1,"to":5}]},
+ {"t":"read","stage":"Lezen","wise":"Zoek de werkwoorden die zeggen wat je kunt doen, zoals juichen en komen.","passages":[{"chapter":100,"from":1,"to":5}]},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_100_reden","kind":"Meerkeuze","q":"Welke reden geeft het laatste vers voor de lof?","options":["De HEER is goed en zijn liefde blijft","Het feest is bijna voorbij","De poorten zijn pas vernieuwd"],"answer":0,"exp":"Zijn goedheid, liefde en trouw houden stand (100:5).","passage":{"chapter":100,"from":5,"to":5}},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_100_waar","kind":"Waar of onwaar","q":"Volgens de psalm geldt Gods trouw alleen voor de mensen van toen.","options":["Waar","Onwaar"],"answer":1,"exp":"Zijn trouw gaat van generatie op generatie (100:5).","passage":{"chapter":100,"from":5,"to":5}},
- {"t":"mc","stage":"Begrip","id":"boek-psalmen_100_kern","kind":"Denkvraag","q":"Waarom staat er midden in een juichlied: weet dit?","options":["De vreugde rust op wie God is, niet alleen op een stemming","Zingen mag pas na een examen","Het volk was de weg naar de tempel vergeten"],"answer":0,"exp":"Wie weet dat God maker en herder is, heeft reden om blij te zijn (100:3).","passage":{"chapter":100,"from":3,"to":3}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_100_kern","kind":"Denkvraag","q":"Waarom staat er midden in een juichlied: weet dit?","options":["De vreugde rust op wie God is, niet alleen op een stemming","Zingen mag pas als je alles begrijpt","Het volk was de weg naar de tempel vergeten"],"answer":0,"exp":"Wie weet dat God maker en herder is, heeft reden om blij te zijn (100:3).","passage":{"chapter":100,"from":3,"to":3}},
  {"t":"match","stage":"Begrip","id":"boek-psalmen_100_koppel","pairs":[["Schapen","God zorgt als een herder"],["Poorten","toegang tot Gods huis"],["Geslacht op geslacht","trouw die doorgaat"]],"exp":"Herder, huis en trouw.","passage":{"chapter":100,"from":3,"to":5}},
  {"t":"info","stage":"Verdieping","title":"Een refrein van Israël","body":"De woorden over Gods goedheid en blijvende liefde klinken vaker, ook als Salomo de tempel inwijdt. Het is een zin die Israël samen blijft zingen.","passages":[{"book":"2 Kronieken","chapter":5,"from":13,"to":13}]},
  {"t":"reflect","stage":"Verdieping","q":"Noem een ding waarvoor je vandaag met dank zou willen binnenkomen."}]}

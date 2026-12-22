@@ -1,0 +1,335 @@
+{
+ "title": "Vertrouwen en goeddoen",
+ "chapter": 3,
+ "book": "Spreuken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Vertrouwen dat je ziet",
+   "body": "Dit hoofdstuk verbindt twee dingen: op God vertrouwen en goed zijn voor je naaste. Daartussen staat een lofzang op wijsheid.",
+   "facts": [
+    {
+     "icon": "heart",
+     "label": "Kern",
+     "value": "Vertrouwen op de HEER met heel je hart"
+    },
+    {
+     "icon": "people",
+     "label": "Naaste",
+     "value": "De mensen om je heen, zoals je buren"
+    },
+    {
+     "icon": "grain",
+     "label": "Eerstelingen",
+     "value": "Het eerste en beste van de oogst, dat men aan God gaf"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-spreuken_3_context",
+   "kind": "Meerkeuze",
+   "q": "Wat zijn eerstelingen?",
+   "options": [
+    "De oudste kinderen die het land erfden",
+    "De eerste lessen die een kind leerde",
+    "Het eerste deel van de oogst, dat men aan God gaf"
+   ],
+   "answer": 2,
+   "exp": "Door het eerste te geven erkende men dat alles van God kwam.",
+   "passage": {
+    "chapter": 3,
+    "from": 9,
+    "to": 10
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Spreuken 3",
+   "scenes": [
+    {
+     "title": "Trouw om je hals",
+     "ref": "Spreuken 3:1-4",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De vader vraagt zijn zoon de lessen niet te vergeten. Ze brengen leven en vrede."
+      },
+      {
+       "k": "text",
+       "text": "Goedheid en trouw moeten zo dicht bij hem zijn als een ketting om zijn hals, en in zijn hart geschreven."
+      },
+      {
+       "k": "text",
+       "text": "Zo vindt hij waardering bij God en bij mensen."
+      }
+     ]
+    },
+    {
+     "title": "Niet op eigen inzicht leunen",
+     "ref": "Spreuken 3:5-10",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 3,
+        "from": 5,
+        "to": 6
+       }
+      },
+      {
+       "k": "text",
+       "text": "Nadenken mag, maar je eigen verstand is geen stok die alles kan dragen. Ken God bij alles wat je doet."
+      },
+      {
+       "k": "text",
+       "text": "Dat geldt ook voor je bezit: geef God de eer met het eerste van wat je verdient."
+      },
+      {
+       "k": "ask",
+       "q": "Wat bedoelt de vader met niet leunen op je eigen verstand?",
+       "options": [
+        "Niet doen alsof je zelf alles het beste weet",
+        "Alleen doen wat de meeste mensen doen",
+        "Nooit meer zelf over iets nadenken"
+       ],
+       "answer": 0,
+       "reply": "Vertrouwen op God sluit denken niet uit, wel eigenwijsheid."
+      }
+     ]
+    },
+    {
+     "title": "Als God je corrigeert",
+     "ref": "Spreuken 3:11-12",
+     "icon": "family",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Soms is het leven hard. De vader zegt: keer je niet boos af als de HEER je terechtwijst."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 3,
+        "from": 12,
+        "to": 12
+       }
+      },
+      {
+       "k": "text",
+       "text": "Hij vergelijkt het met een vader die zijn geliefde zoon iets wil leren. Niet elke moeite is straf; dat zegt de tekst niet."
+      }
+     ]
+    },
+    {
+     "title": "Een boom die leven geeft",
+     "ref": "Spreuken 3:13-26",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu klinkt een loflied. Wie wijsheid vindt, is gelukkig: zij is meer waard dan zilver, goud en edelstenen."
+      },
+      {
+       "k": "text",
+       "text": "Zij is als een boom van leven voor wie haar vasthoudt. God zelf heeft door wijsheid de aarde en de hemel gemaakt."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 3,
+        "from": 24,
+        "to": 24
+       }
+      },
+      {
+       "k": "text",
+       "text": "Wie haar bij zich houdt, kan dus rustig slapen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat deed God volgens dit stuk door wijsheid?",
+       "options": [
+        "Hij bouwde de stadsmuren",
+        "Hij maakte de aarde en de hemel",
+        "Hij koos de eerste koning"
+       ],
+       "answer": 1,
+       "reply": "Wijsheid zit als het ware in de schepping ingebouwd (3:19-20)."
+      }
+     ]
+    },
+    {
+     "title": "Wacht niet tot morgen",
+     "ref": "Spreuken 3:27-35",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Aan het eind wordt het heel gewoon. Als je iemand nu kunt helpen, doe het dan nu."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 3,
+        "from": 28,
+        "to": 28
+       }
+      },
+      {
+       "k": "text",
+       "text": "Smeed geen kwaad tegen je buur die je vertrouwt, zoek geen ruzie en wees niet jaloers op geweldenaars."
+      },
+      {
+       "k": "text",
+       "text": "God zegent het huis van wie goed leeft en geeft genade aan de nederigen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vergelijk het begin over God met het slot over je buren. Hoe horen die twee bij elkaar?",
+   "passages": [
+    {
+     "chapter": 3,
+     "from": 1,
+     "to": 8
+    },
+    {
+     "chapter": 3,
+     "from": 27,
+     "to": 31
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_3_boom",
+   "kind": "Meerkeuze",
+   "q": "Waarom heet wijsheid een boom van leven?",
+   "options": [
+    "Zij zorgt dat niemand ooit meer werkt",
+    "Zij groeit alleen in de tuin van de koning",
+    "Zij geeft goed leven aan wie haar vasthoudt"
+   ],
+   "answer": 2,
+   "exp": "Het beeld zegt dat wijsheid blijvend leven en vreugde voedt.",
+   "passage": {
+    "chapter": 3,
+    "from": 18,
+    "to": 18
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_3_denk",
+   "kind": "Denkvraag",
+   "q": "Je buurman vraagt iets te leen dat je nu in huis hebt. Wat past bij vers 28?",
+   "options": [
+    "Het meteen geven en niet uitstellen",
+    "Zeggen dat hij morgen terug moet komen",
+    "Doen alsof je het niet hebt"
+   ],
+   "answer": 0,
+   "exp": "Uitstellen terwijl je kunt helpen, wordt hier afgeraden.",
+   "passage": {
+    "chapter": 3,
+    "from": 27,
+    "to": 28
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_3_tucht",
+   "kind": "Waar of onwaar",
+   "q": "De vader zegt dat terechtwijzing van God bewijst dat Hij niet van je houdt.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Juist omgekeerd: Hij wijst terecht wie Hij liefheeft.",
+   "passage": {
+    "chapter": 3,
+    "from": 11,
+    "to": 12
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-spreuken_3_koppel",
+   "pairs": [
+    [
+     "Met heel je hart",
+     "vertrouwen op de HEER"
+    ],
+    [
+     "Van je bezit",
+     "God de eer geven"
+    ],
+    [
+     "Aan je naaste",
+     "niet uitstellen te helpen"
+    ]
+   ],
+   "exp": "Het hoofdstuk raakt je hart, je bezit en je buren.",
+   "passage": {
+    "chapter": 3,
+    "from": 5,
+    "to": 28
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Aangehaald in het Nieuwe Testament",
+   "body": "De schrijver van Hebreeën haalt vers 11 en 12 aan om christenen die het zwaar hebben te bemoedigen. Jakobus en Petrus halen vers 34 aan over de nederigen.",
+   "passages": [
+    {
+     "book": "Hebreeën",
+     "chapter": 12,
+     "from": 5,
+     "to": 6
+    },
+    {
+     "book": "Jakobus",
+     "chapter": 4,
+     "from": 6,
+     "to": 6
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Op welk terrein vind jij het het moeilijkst om niet alles zelf te willen uitrekenen?"
+  }
+ ]
+}

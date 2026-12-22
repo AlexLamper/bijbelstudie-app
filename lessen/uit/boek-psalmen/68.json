@@ -9,7 +9,7 @@
    {"k":"text","text":"Als God opstaat, vluchten zijn vijanden. Ze verdwijnen als rook en smelten als was. Wie rechtvaardig leeft, springt op van vreugde."},
    {"k":"text","text":"Dezelfde machtige God zorgt voor wie niemand hebben. Hij is als een vader voor wezen en komt op voor weduwen."},
    {"k":"verse","passage":{"chapter":68,"from":6,"to":7}},
-   {"k":"ask","q":"Voor wie komt God volgens dit begin op?","options":["Voor wezen, weduwen, eenzamen en gevangenen","Voor koningen die veel strijdwagens hebben","Voor mensen die hem uit de weg gaan"],"answer":0,"reply":"Gods grootheid blijkt niet alleen in strijd. Hij geeft eenzamen een thuis en bevrijdt gevangenen."}]},
+   {"k":"ask","q":"Voor wie komt God volgens dit begin op?","options":["Voor wezen, weduwen, eenzamen en gevangenen","Voor koningen die veel strijdwagens hebben","Voor mensen die Hem uit de weg gaan"],"answer":0,"reply":"Gods grootheid blijkt niet alleen in strijd. Hij geeft eenzamen een thuis en bevrijdt gevangenen."}]},
   {"title":"Door de woestijn","ref":"Psalm 68:8-15","icon":"desert","place":"Berg Sinaï","visual":"none","beats":[
    {"k":"text","text":"De dichter blikt terug. God ging voor zijn volk uit door de woestijn. De aarde beefde bij de Sinaï."},
    {"k":"text","text":"God gaf milde regen aan zijn uitgeputte land. Hij zorgde ook voor wie arm was."},

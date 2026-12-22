@@ -1,0 +1,300 @@
+{
+ "title": "In de leeuwenkuil",
+ "chapter": 6,
+ "book": "Daniël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Onder een nieuwe macht",
+   "body": "Na Babel krijgt Darius de Meder het koningschap. Daniël is dan waarschijnlijk al oud. Hij hoort weer bij de hoogste bestuurders.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Darius",
+     "value": "De nieuwe koning"
+    },
+    {
+     "icon": "scroll",
+     "label": "Wet van Meden en Perzen",
+     "value": "Een besluit dat niet terug kan"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Wat is bijzonder aan een wet van de Meden en Perzen?",
+   "exp": "Daarom kan de koning later niet terug (vers 9 en 16).",
+   "options": [
+    "Die kan niet worden ingetrokken",
+    "Die geldt maar één enkele dag",
+    "Die wordt door het volk gekozen"
+   ],
+   "answer": 0,
+   "id": "daniel_6_mc1",
+   "passage": {
+    "chapter": 6,
+    "from": 9,
+    "to": 9
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Daniël 6",
+   "scenes": [
+    {
+     "title": "Jaloezie",
+     "ref": "Daniël 6:2-10",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Daniël steekt boven de andere bestuurders uit. Ze zoeken een fout, maar vinden niets."
+      },
+      {
+       "k": "text",
+       "text": "Dan bedenken ze een wet: dertig dagen lang mag niemand iets vragen aan een god of mens, behalve aan de koning. De koning tekent."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 6,
+        "from": 6,
+        "to": 6
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waarom richten ze zich op zijn geloof?",
+       "options": [
+        "Zijn God was bij de koning verboden",
+        "In zijn werk vinden ze geen enkele fout",
+        "Daniël had daar zelf om gevraagd"
+       ],
+       "answer": 1,
+       "reply": "Hij is in alles betrouwbaar."
+      }
+     ]
+    },
+    {
+     "title": "Bidden als altijd",
+     "ref": "Daniël 6:11-14",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Daniël weet van de wet. Toch gaat hij naar huis en bidt bij open ramen richting Jeruzalem, drie keer per dag."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 6,
+        "from": 11,
+        "to": 11
+       }
+      },
+      {
+       "k": "text",
+       "text": "Hij doet precies wat hij eerder ook deed. De mannen betrappen hem."
+      },
+      {
+       "k": "ask",
+       "q": "Wat verandert Daniël aan zijn gewoonte?",
+       "options": [
+        "Hij bidt voortaan alleen in het donker",
+        "Hij stopt dertig dagen met bidden",
+        "Niets, hij bidt zoals eerder"
+       ],
+       "answer": 2,
+       "reply": "De wet verandert zijn ritme niet."
+      }
+     ]
+    },
+    {
+     "title": "De kuil",
+     "ref": "Daniël 6:15-19",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De koning wil Daniël redden, maar de wet houdt hem vast. Daniël gaat in de kuil."
+      },
+      {
+       "k": "text",
+       "text": "De koning wenst dat zijn God hem redt. Die nacht kan hij niet slapen en eet hij niet."
+      }
+     ]
+    },
+    {
+     "title": "In de morgen",
+     "ref": "Daniël 6:20-29",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Vroeg in de ochtend roept de koning bij de kuil."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 6,
+        "from": 23,
+        "to": 23
+       }
+      },
+      {
+       "k": "text",
+       "text": "Daniël is ongedeerd, omdat hij op God vertrouwde. Zijn aanklagers komen zelf in de kuil om. Darius schrijft aan alle volken over de levende God."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "q": "Zet in de goede volgorde",
+   "items": [
+    "De bestuurders bedenken een wet",
+    "Daniël bidt gewoon door",
+    "Hij gaat de leeuwenkuil in",
+    "De koning vindt hem levend"
+   ],
+   "exp": "Zo loopt het verhaal.",
+   "stage": "Verhaallijn",
+   "id": "daniel_6_volgorde1",
+   "passage": {
+    "chapter": 6,
+    "from": 8,
+    "to": 24
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op hoe de koning zich voelt.",
+   "passages": [
+    {
+     "chapter": 6,
+     "from": 15,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Hoe wordt Daniël gered?",
+   "exp": "Vers 23: de engel sloot de muil van de leeuwen.",
+   "options": [
+    "God stuurt een engel die de leeuwen tegenhoudt",
+    "De koning haalt hem er in de nacht uit",
+    "De leeuwen waren die dag al gevoerd"
+   ],
+   "answer": 0,
+   "id": "daniel_6_mc2",
+   "passage": {
+    "chapter": 6,
+    "from": 23,
+    "to": 23
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Hoe staat Darius tegenover Daniël?",
+   "exp": "Hij is bedroefd en doet zijn best tot de zon ondergaat (vers 15).",
+   "options": [
+    "Hij wil al lang van hem af",
+    "Hij mag hem en wil hem redden",
+    "Hij kent hem helemaal niet"
+   ],
+   "answer": 1,
+   "id": "daniel_6_mc3",
+   "passage": {
+    "chapter": 6,
+    "from": 15,
+    "to": 19
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Denkvraag",
+   "q": "Wat laat Daniëls bidden bij open ramen zien?",
+   "exp": "Hij deed dit ook al voor de wet er was (vers 11).",
+   "options": [
+    "Hij wil dat iedereen ziet hoe vroom hij is",
+    "Hij hoopt de koning zo te kunnen beledigen",
+    "Hij houdt zijn trouw aan God niet verborgen uit angst"
+   ],
+   "answer": 2,
+   "id": "daniel_6_mc4",
+   "passage": {
+    "chapter": 6,
+    "from": 11,
+    "to": 11
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "Bestuurders",
+     "zoeken een aanklacht"
+    ],
+    [
+     "Darius",
+     "ligt een nacht wakker"
+    ],
+    [
+     "Engel",
+     "sluit de muil van de leeuwen"
+    ]
+   ],
+   "exp": "Zie de verzen 5, 19 en 23.",
+   "id": "daniel_6_koppel1",
+   "passage": {
+    "chapter": 6,
+    "from": 5,
+    "to": 23
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Richting Jeruzalem",
+   "body": "Jeruzalem en de tempel lagen in puin of ver weg. Toch bidt Daniël die kant op. Bij de inwijding van de tempel had Salomo al over zulk bidden in een vreemd land gesproken.",
+   "passages": [
+    {
+     "book": "1 Koningen",
+     "chapter": 8,
+     "from": 48,
+     "to": 49
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Daniël had een vast moment om te bidden. Heb jij een gewoonte die je houvast geeft?"
+  }
+ ]
+}

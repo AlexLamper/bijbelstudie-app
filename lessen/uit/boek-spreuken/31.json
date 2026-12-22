@@ -1,0 +1,283 @@
+{
+ "title": "Een moeder en een sterke vrouw",
+ "chapter": 31,
+ "book": "Spreuken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het slot van Spreuken",
+   "body": "Het boek eindigt met twee delen. Eerst de raad die koning Lemuel van zijn moeder kreeg. Daarna een gedicht over een sterke, goede vrouw.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Lemuel",
+     "value": "Een koning over wie we weinig weten"
+    },
+    {
+     "icon": "people",
+     "label": "Zijn moeder",
+     "value": "Zij is zijn lerares"
+    },
+    {
+     "icon": "pen",
+     "label": "Lettergedicht",
+     "value": "Vanaf vers 10 begint elk vers met de volgende Hebreeuwse letter"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Van wie leerde koning Lemuel deze woorden?",
+   "exp": "Vers 1: zijn moeder onderwees hem hiermee.",
+   "options": [
+    "Van een profeet",
+    "Van zijn moeder",
+    "Van koning Salomo"
+   ],
+   "answer": 1,
+   "id": "boek-spreuken_31_mc1",
+   "passage": {
+    "chapter": 31,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Spreuken 31",
+   "scenes": [
+    {
+     "title": "Raad voor een koning",
+     "ref": "Spreuken 31:2-7",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Zijn moeder waarschuwt hem: verspil je kracht niet aan vrouwen, en houd je niet op met wijn en sterke drank."
+      },
+      {
+       "k": "text",
+       "text": "De reden: wie drinkt, kan de wet vergeten en onderdrukte mensen onrecht doen."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom moet een koning nuchter blijven?",
+       "options": [
+        "Om langer te kunnen feesten",
+        "Om zijn vijanden te laten schrikken",
+        "Om eerlijk recht te kunnen spreken"
+       ],
+       "answer": 2,
+       "reply": "Mensen die hulp nodig hebben, rekenen op zijn oordeel."
+      }
+     ]
+    },
+    {
+     "title": "Spreek voor wie niet kan",
+     "ref": "Spreuken 31:8-9",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 31,
+        "from": 8,
+        "to": 9
+       }
+      },
+      {
+       "k": "text",
+       "text": "De koning moet zijn mond opendoen voor wie zelf geen stem heeft, en arme en verdrukte mensen recht doen."
+      }
+     ]
+    },
+    {
+     "title": "Werken en zorgen",
+     "ref": "Spreuken 31:10-24",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De sterke vrouw is meer waard dan edelstenen. Haar man vertrouwt op haar."
+      },
+      {
+       "k": "text",
+       "text": "Ze werkt met wol en vlas, staat vroeg op, koopt een akker, plant een wijngaard en handelt met kooplieden."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 31,
+        "from": 20,
+        "to": 20
+       }
+      },
+      {
+       "k": "text",
+       "text": "Ze is dus ondernemend, en ze steekt haar hand uit naar arme mensen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet deze vrouw naast haar werk voor haar gezin?",
+       "options": [
+        "Zij helpt mensen die arm zijn",
+        "Zij blijft ver van alle handel",
+        "Zij regeert in de plaats van de koning"
+       ],
+       "answer": 0,
+       "reply": "Haar zorg stopt niet bij haar eigen huis."
+      }
+     ]
+    },
+    {
+     "title": "Kracht en lof",
+     "ref": "Spreuken 31:25-31",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ze is sterk en waardig, spreekt wijs en vriendelijk, en kijkt de toekomst rustig tegemoet."
+      },
+      {
+       "k": "text",
+       "text": "Haar kinderen en haar man prijzen haar."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 31,
+        "from": 30,
+        "to": 30
+       }
+      },
+      {
+       "k": "text",
+       "text": "Het geheim is dat zij de HEER vreest: ze heeft eerbied voor Hem. Daarmee komt het boek terug bij zijn begin."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op hoeveel verschillende dingen deze vrouw doet.",
+   "passages": [
+    {
+     "chapter": 31,
+     "from": 10,
+     "to": 31
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wat is volgens vers 30 belangrijker dan schoonheid?",
+   "exp": "Schoonheid gaat voorbij, een vrouw die de HEER vreest wordt geprezen.",
+   "options": [
+    "Rijk zijn aan bezit",
+    "Eerbied voor de HEER",
+    "Bekend zijn in de stad"
+   ],
+   "answer": 1,
+   "id": "boek-spreuken_31_mc2",
+   "passage": {
+    "chapter": 31,
+    "from": 30,
+    "to": 30
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Voor wie moet de koning zijn mond opendoen?",
+   "exp": "Zie de verzen 8 en 9.",
+   "options": [
+    "Voor wie het meeste belasting betaalt",
+    "Voor wie al een machtige vriend heeft",
+    "Voor wie zelf niet voor zich kan opkomen"
+   ],
+   "answer": 2,
+   "id": "boek-spreuken_31_mc3",
+   "passage": {
+    "chapter": 31,
+    "from": 8,
+    "to": 9
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Denkvraag",
+   "q": "Is dit gedicht een lijstje dat elke vrouw precies moet halen?",
+   "exp": "Het gedicht prijst een leven uit eerbied voor God. Veel lezers zien het als portret van wijsheid in praktijk.",
+   "options": [
+    "Nee, het is een lofzang op wijsheid in het dagelijks leven",
+    "Ja, wie één ding mist, is niet wijs",
+    "Nee, het gaat alleen over koninginnen"
+   ],
+   "answer": 0,
+   "id": "boek-spreuken_31_mc4",
+   "passage": {
+    "chapter": 31,
+    "from": 10,
+    "to": 31
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "Haar mond",
+     "spreekt met wijsheid"
+    ],
+    [
+     "Haar handen",
+     "reiken naar de arme"
+    ],
+    [
+     "Haar man",
+     "prijst haar"
+    ]
+   ],
+   "exp": "Zie de verzen 26, 20 en 28.",
+   "id": "boek-spreuken_31_koppel1",
+   "passage": {
+    "chapter": 31,
+    "from": 20,
+    "to": 28
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Vrouwe Wijsheid komt terug",
+   "body": "In de eerste hoofdstukken is de Wijsheid als een vrouw die roept op straat. Veel uitleggers zien in dit slotgedicht een tegenhanger: zo ziet wijsheid eruit als iemand haar dagelijks leeft."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Welke eigenschap uit dit gedicht zou jij in een mens het meest waarderen?"
+  }
+ ]
+}

@@ -1,0 +1,332 @@
+{
+ "title": "Goed nieuws voor iedereen",
+ "chapter": 1,
+ "book": "Romeinen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een brief aan onbekenden",
+   "body": "Paulus is een apostel: iemand die door Jezus is uitgezonden. Hij schrijft aan christenen in Rome, een gemeente die hij nog niet heeft bezocht. Daarom legt hij zorgvuldig uit wat hij verkondigt.",
+   "facts": [
+    {
+     "icon": "pen",
+     "label": "Schrijver",
+     "value": "Paulus; hij dicteerde de brief aan Tertius"
+    },
+    {
+     "icon": "people",
+     "label": "Eerste lezers",
+     "value": "Christenen in Rome, uit de Joden en uit andere volken"
+    },
+    {
+     "icon": "calendar",
+     "label": "Tijd",
+     "value": "Waarschijnlijk 56-58 n.Chr., vanuit Korinthe"
+    },
+    {
+     "icon": "scroll",
+     "label": "Stijl",
+     "value": "Een brief die stap voor stap redeneert"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "De weg door de brief",
+   "body": "Romeinen is in vijf delen te lezen. We beginnen bij het eerste.",
+   "current": 0,
+   "parts": [
+    {
+     "icon": "warning",
+     "title": "Allen schuldig",
+     "range": "1-3",
+     "desc": "Niemand gaat vrijuit, heiden noch Jood"
+    },
+    {
+     "icon": "heart",
+     "title": "Rechtvaardiging",
+     "range": "3-5",
+     "desc": "God spreekt vrij op grond van geloof"
+    },
+    {
+     "icon": "dove",
+     "title": "Leven door de Geest",
+     "range": "6-8",
+     "desc": "Een nieuw leven, met strijd en zekerheid"
+    },
+    {
+     "icon": "people",
+     "title": "Israël",
+     "range": "9-11",
+     "desc": "Wat betekent dit voor het volk Israël?"
+    },
+    {
+     "icon": "hand",
+     "title": "Het geleefde geloof",
+     "range": "12-16",
+     "desc": "Hoe je samen leeft als gemeente"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-romeinen_1_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is bijzonder aan de band tussen Paulus en de christenen in Rome?",
+   "options": [
+    "Hij heeft de gemeente zelf gesticht",
+    "Hij is nog niet bij hen geweest",
+    "Hij woont op dat moment bij hen"
+   ],
+   "answer": 1,
+   "exp": "Paulus wilde vaak komen, maar werd steeds verhinderd.",
+   "passage": {
+    "chapter": 1,
+    "from": 8,
+    "to": 15
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Romeinen 1",
+   "scenes": [
+    {
+     "title": "Een groet en een wens",
+     "ref": "Romeinen 1:1-15",
+     "icon": "pen",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Paulus stelt zich voor als dienaar van Jezus Christus. Het evangelie, het goede nieuws, gaat over Gods Zoon. God had dat al door zijn profeten beloofd."
+      },
+      {
+       "k": "text",
+       "text": "Hij dankt God voor de lezers: overal wordt over hun geloof gesproken. Hij verlangt ernaar hen te zien, om hen te versterken en zelf ook bemoedigd te worden."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom wil Paulus graag naar Rome komen?",
+       "options": [
+        "Om geld voor zichzelf te verzamelen",
+        "Om een ruzie met hen uit te praten",
+        "Om elkaar in het geloof te versterken"
+       ],
+       "answer": 2,
+       "reply": "Het gaat twee kanten op: hij wil geven, maar ook ontvangen."
+      }
+     ]
+    },
+    {
+     "title": "Kracht om te redden",
+     "ref": "Romeinen 1:16-17",
+     "icon": "cross",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan noemt Paulus waar de hele brief om draait. Hij schaamt zich niet voor het evangelie."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 16,
+        "to": 17
+       }
+      },
+      {
+       "k": "text",
+       "text": "Zaligheid betekent redding. Die is voor ieder die gelooft: eerst voor de Jood, en ook voor de Griek, dus voor de andere volken."
+      }
+     ]
+    },
+    {
+     "title": "God is te kennen",
+     "ref": "Romeinen 1:18-23",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Vanaf hier beschrijft Paulus het probleem. God is boos over kwaad dat de waarheid onderdrukt."
+      },
+      {
+       "k": "text",
+       "text": "Volgens Paulus is aan de schepping te zien dat God er is en machtig is. Toch eerden en dankten mensen Hem niet. Ze gingen beelden vereren van mensen en dieren."
+      },
+      {
+       "k": "ask",
+       "q": "Waaraan kunnen mensen volgens Paulus iets van God zien?",
+       "options": [
+        "Aan de dingen die Hij gemaakt heeft",
+        "Aan de macht van de keizer in Rome",
+        "Aan de rijkdom van vrome mensen"
+       ],
+       "answer": 0,
+       "reply": "De schepping wijst op Gods eeuwige kracht. Daarom heeft niemand een excuus."
+      }
+     ]
+    },
+    {
+     "title": "God geeft mensen over",
+     "ref": "Romeinen 1:24-32",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Drie keer zegt Paulus dat God mensen overgeeft: Hij laat hen hun eigen weg gaan."
+      },
+      {
+       "k": "text",
+       "text": "Hij noemt onder meer seksuele omgang van vrouwen met vrouwen en mannen met mannen. Over hoe deze verzen nu toegepast worden, denken christenen verschillend."
+      },
+      {
+       "k": "text",
+       "text": "Daarna volgt een lange rij kwaad: jaloezie, moord, ruzie, bedrog, roddel, trots en harteloosheid. Niet alleen één soort zonde komt in beeld."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-romeinen_1_volgorde",
+   "q": "Zet de gedachten van Paulus in de goede volgorde",
+   "items": [
+    "Paulus groet de christenen in Rome",
+    "Het evangelie is Gods kracht om te redden",
+    "God is te kennen uit wat Hij maakte",
+    "God geeft mensen over aan hun eigen weg"
+   ],
+   "exp": "Van de groet gaat Paulus naar het hoofdthema, en daarna naar het probleem van de mens.",
+   "passage": {
+    "chapter": 1,
+    "from": 1,
+    "to": 32
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek in het eerste stuk de twee groepen die Paulus noemt. Voor wie is het goede nieuws bedoeld?",
+   "passages": [
+    {
+     "chapter": 1,
+     "from": 14,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_1_evangelie",
+   "kind": "Meerkeuze",
+   "q": "Wat zegt Paulus over het evangelie?",
+   "options": [
+    "Het is Gods kracht om te redden wie gelooft",
+    "Het is een geheime leer voor geleerden",
+    "Het is alleen bedoeld voor het Joodse volk"
+   ],
+   "answer": 0,
+   "exp": "Het goede nieuws is voor Jood en Griek.",
+   "passage": {
+    "chapter": 1,
+    "from": 16,
+    "to": 16
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_1_probleem",
+   "kind": "Meerkeuze",
+   "q": "Wat is volgens Paulus fout gegaan met de mensen?",
+   "options": [
+    "Zij konden onmogelijk weten dat er een God bestaat",
+    "Zij waren vergeten hoe je een tempel moet bouwen",
+    "Zij eerden en dankten God niet, al konden zij Hem kennen"
+   ],
+   "answer": 2,
+   "exp": "Ze ruilden de Schepper in voor wat geschapen is.",
+   "passage": {
+    "chapter": 1,
+    "from": 21,
+    "to": 25
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_1_rij",
+   "kind": "Waar of onwaar",
+   "q": "Paulus noemt ook roddel en trots in zijn lijst van kwaad.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "De lijst is breed: ook zonden van woorden en houding staan erin.",
+   "passage": {
+    "chapter": 1,
+    "from": 29,
+    "to": 31
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-romeinen_1_koppel",
+   "pairs": [
+    [
+     "Het evangelie",
+     "gaat over Gods Zoon"
+    ],
+    [
+     "De schepping",
+     "laat Gods kracht zien"
+    ],
+    [
+     "Paulus",
+     "wil al lang naar Rome"
+    ]
+   ],
+   "exp": "Het evangelie (vers 3), de schepping (20) en het plan om te komen (13).",
+   "passage": {
+    "chapter": 1,
+    "from": 1,
+    "to": 20
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Leven uit geloof",
+   "body": "Paulus haalt de profeet Habakuk aan: de rechtvaardige zal door geloof leven. Rechtvaardig betekent hier: in orde voor God. Dit zinnetje werd later erg belangrijk, onder meer voor Luther in de Reformatie.",
+   "passages": [
+    {
+     "book": "Habakuk",
+     "chapter": 2,
+     "from": 4,
+     "to": 4
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Paulus zegt dat hij zich niet schaamt voor het goede nieuws. Waar durf jij wel of niet openlijk voor uit te komen, en waarom?"
+  }
+ ]
+}

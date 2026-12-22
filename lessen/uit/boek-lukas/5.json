@@ -1,28 +1,293 @@
-{"title":"Alles achterlaten","chapter":5,"book":"Lukas","steps":[
-{"t":"info","stage":"Context","title":"Wie mag bij Jezus horen?","body":"In dit hoofdstuk roept Jezus mensen: vissers die niets vingen en een belastinginner. Ook zoekt Hij mensen op die erbuiten stonden.","facts":[{"icon":"water","label":"Meer van Gennesaret","value":"Een andere naam voor het meer van Galilea"},{"icon":"warning","label":"Melaatsheid","value":"Een huidziekte die iemand onrein maakte"},{"icon":"hand","label":"Tollenaar","value":"Iemand die belasting int en vaak gehaat werd"}]},
-{"t":"mc","stage":"Context","id":"boek-lukas_5_context","kind":"Meerkeuze","q":"Wat betekende melaatsheid voor iemand?","options":["Hij gold als onrein en stond erbuiten","Hij mocht niet meer werken op zee","Hij kreeg een ereplaats in de synagoge"],"answer":0,"exp":"Een zieke met melaatsheid werd op afstand gehouden.","passage":{"chapter":5,"from":12,"to":12}},
-{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Lukas 5","scenes":[
-{"title":"Een vol net","ref":"Lukas 5:1-11","icon":"water","place":"Gennesaret","visual":"none","beats":[
-{"k":"text","text":"Jezus onderwijst vanuit de boot van Simon. Daarna zegt Hij: vaar naar diep water en werp de netten uit."},
-{"k":"text","text":"Simon heeft de hele nacht niets gevangen. Toch doet hij het, op het woord van Jezus. De netten scheuren bijna."},
-{"k":"text","text":"Simon valt op zijn knieën en voelt zich zondig. Jezus zegt dat hij niet bang hoeft te zijn: voortaan zal hij mensen vangen."},
-{"k":"ask","q":"Waarom werpt Simon de netten toch uit?","options":["Hij ziet de vissen al zwemmen","Omdat Jezus het zegt","Zijn vrienden dwingen hem"],"answer":1,"reply":"Hij volgt het woord van Jezus, ook al lijkt het zinloos."}]},
-{"title":"Aangeraakt","ref":"Lukas 5:12-16","icon":"heal","place":null,"visual":"none","beats":[
-{"k":"text","text":"Een man vol melaatsheid vraagt of Jezus hem wil reinigen. Jezus raakt hem aan en zegt dat Hij het wil."},
-{"k":"text","text":"De ziekte verdwijnt. Jezus stuurt hem naar de priester. Steeds meer mensen komen, en Jezus zoekt de stilte om te bidden."}]},
-{"title":"Door het dak","ref":"Lukas 5:17-26","icon":"bed","place":null,"visual":"none","beats":[
-{"k":"text","text":"Mannen laten een verlamde door het dak zakken. Jezus ziet hun geloof en zegt dat zijn zonden vergeven zijn."},
-{"k":"text","text":"Schriftgeleerden vinden dat Hij God beledigt. Om te tonen dat Hij mag vergeven, laat Jezus de man opstaan."}]},
-{"title":"Feest bij Levi","ref":"Lukas 5:27-39","icon":"food","place":null,"visual":"none","beats":[
-{"k":"text","text":"Jezus zegt tegen de tollenaar Levi: volg Mij. Levi laat alles achter en geeft een groot feestmaal."},
-{"k":"verse","passage":{"chapter":5,"from":31,"to":32}},
-{"k":"text","text":"Daarna gaat het over vasten. Jezus zegt: nieuwe wijn hoort in nieuwe zakken. Wat Hij brengt, past niet zomaar in het oude."},
-{"k":"ask","q":"Met wie vergelijkt Jezus zichzelf bij Levi?","options":["Met een dokter die voor zieken komt","Met een rechter die straft","Met een koopman die wijn verkoopt"],"answer":0,"reply":"Hij komt juist voor wie weet dat er iets niet goed is."}]}]},
-{"t":"order","stage":"Verhaallijn","id":"boek-lukas_5_volgorde","q":"Zet de gebeurtenissen op volgorde","items":["De netten raken vol","Een melaatse wordt gereinigd","Een verlamde komt door het dak","Levi geeft een feestmaal"],"exp":"Vangst (6), melaatse (13), verlamde (19) en het feest (29).","passage":{"chapter":5,"from":1,"to":39}},
-{"t":"read","stage":"Lezen","wise":"Twee keer laat iemand alles achter om Jezus te volgen. Wie, en wat was hun werk?","passages":[{"chapter":5,"from":1,"to":11},{"chapter":5,"from":27,"to":32}]},
-{"t":"mc","stage":"Begrip","id":"boek-lukas_5_simon","kind":"Waar of onwaar","q":"Na de grote vangst vindt Simon dat hij Jezus als goede visser wel verdient.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij noemt zichzelf juist een zondig mens (5:8).","passage":{"chapter":5,"from":8,"to":8}},
-{"t":"mc","stage":"Begrip","id":"boek-lukas_5_raak","kind":"Denkvraag","q":"Waarom is het bijzonder dat Jezus de melaatse aanraakt?","options":["Men hield zulke zieken juist op afstand","Alleen vissers mochten anderen aanraken","Aanraken was op alle dagen verboden"],"answer":0,"exp":"Onreine mensen meed men. Jezus komt juist dichtbij (5:13).","passage":{"chapter":5,"from":13,"to":13}},
-{"t":"mc","stage":"Begrip","id":"boek-lukas_5_bidden","kind":"Meerkeuze","q":"Wat doet Jezus als steeds meer mensen op Hem afkomen?","options":["Hij stuurt iedereen voorgoed weg","Hij trekt zich ook terug om te bidden","Hij gaat terug om te vissen"],"answer":1,"exp":"Naast genezen en leren zoekt Hij de stilte (5:16).","passage":{"chapter":5,"from":15,"to":16}},
-{"t":"match","stage":"Begrip","id":"boek-lukas_5_koppel","pairs":[["Simon","van vissen naar mensen vangen"],["De melaatse","van onrein naar schoon"],["Levi","van het tolhuis naar volgen"]],"exp":"Drie levens veranderen (vers 10, 13 en 28).","passage":{"chapter":5,"from":10,"to":28}},
-{"t":"info","stage":"Verdieping","title":"Mensen vangen","body":"Het beeld sluit aan bij het werk van Simon. Het gaat niet om mensen strikken, maar om ze bij God te brengen. In Handelingen, het tweede boek van Lukas, speelt Petrus daarin een grote rol.","passages":[{"book":"Handelingen","chapter":2,"from":41,"to":41}]},
-{"t":"reflect","stage":"Verdieping","q":"Simon zei eerst dat het niet gelukt was. Waar zou jij het nog een keer willen proberen?"}]}
+{
+ "title": "Alles achterlaten",
+ "chapter": 5,
+ "book": "Lukas",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Wie mag bij Jezus horen?",
+   "body": "In dit hoofdstuk roept Jezus mensen: vissers die niets vingen en een belastinginner. Ook zoekt Hij mensen op die erbuiten stonden.",
+   "facts": [
+    {
+     "icon": "water",
+     "label": "Meer van Gennesaret",
+     "value": "Een andere naam voor het meer van Galilea"
+    },
+    {
+     "icon": "warning",
+     "label": "Melaatsheid",
+     "value": "Een huidziekte die iemand onrein maakte"
+    },
+    {
+     "icon": "hand",
+     "label": "Tollenaar",
+     "value": "Iemand die belasting int en vaak gehaat werd"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-lukas_5_context",
+   "kind": "Meerkeuze",
+   "q": "Wat betekende melaatsheid voor iemand?",
+   "options": [
+    "Hij mocht niet meer werken op zee",
+    "Hij gold als onrein en stond erbuiten",
+    "Hij kreeg een ereplaats in de synagoge"
+   ],
+   "answer": 1,
+   "exp": "Een zieke met melaatsheid werd op afstand gehouden.",
+   "passage": {
+    "chapter": 5,
+    "from": 12,
+    "to": 12
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Lukas 5",
+   "scenes": [
+    {
+     "title": "Een vol net",
+     "ref": "Lukas 5:1-11",
+     "icon": "water",
+     "place": "Gennesaret",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus onderwijst vanuit de boot van Simon. Daarna zegt Hij: vaar naar diep water en werp de netten uit."
+      },
+      {
+       "k": "text",
+       "text": "Simon heeft de hele nacht niets gevangen. Toch doet hij het, op het woord van Jezus. De netten scheuren bijna."
+      },
+      {
+       "k": "text",
+       "text": "Simon valt op zijn knieën en voelt zich zondig. Jezus zegt dat hij niet bang hoeft te zijn: voortaan zal hij mensen vangen."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom werpt Simon de netten toch uit?",
+       "options": [
+        "Omdat Jezus het zegt",
+        "Hij ziet de vissen al zwemmen",
+        "Zijn vrienden dwingen hem"
+       ],
+       "answer": 0,
+       "reply": "Hij volgt het woord van Jezus, ook al lijkt het zinloos."
+      }
+     ]
+    },
+    {
+     "title": "Aangeraakt",
+     "ref": "Lukas 5:12-16",
+     "icon": "heal",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een man vol melaatsheid vraagt of Jezus hem wil reinigen. Jezus raakt hem aan en zegt dat Hij het wil."
+      },
+      {
+       "k": "text",
+       "text": "De ziekte verdwijnt. Jezus stuurt hem naar de priester. Steeds meer mensen komen, en Jezus zoekt de stilte om te bidden."
+      }
+     ]
+    },
+    {
+     "title": "Door het dak",
+     "ref": "Lukas 5:17-26",
+     "icon": "bed",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mannen laten een verlamde door het dak zakken. Jezus ziet hun geloof en zegt dat zijn zonden vergeven zijn."
+      },
+      {
+       "k": "text",
+       "text": "Schriftgeleerden vinden dat Hij God beledigt. Om te tonen dat Hij mag vergeven, laat Jezus de man opstaan."
+      }
+     ]
+    },
+    {
+     "title": "Feest bij Levi",
+     "ref": "Lukas 5:27-39",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus zegt tegen de tollenaar Levi: volg Mij. Levi laat alles achter en geeft een groot feestmaal."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 5,
+        "from": 31,
+        "to": 32
+       }
+      },
+      {
+       "k": "text",
+       "text": "Daarna gaat het over vasten. Jezus zegt: nieuwe wijn hoort in nieuwe zakken. Wat Hij brengt, past niet zomaar in het oude."
+      },
+      {
+       "k": "ask",
+       "q": "Met wie vergelijkt Jezus zichzelf bij Levi?",
+       "options": [
+        "Met een rechter die straft",
+        "Met een koopman die wijn verkoopt",
+        "Met een dokter die voor zieken komt"
+       ],
+       "answer": 2,
+       "reply": "Hij komt juist voor wie weet dat er iets niet goed is."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-lukas_5_volgorde",
+   "q": "Zet de gebeurtenissen op volgorde",
+   "items": [
+    "De netten raken vol",
+    "Een melaatse wordt gereinigd",
+    "Een verlamde komt door het dak",
+    "Levi geeft een feestmaal"
+   ],
+   "exp": "Vangst (6), melaatse (13), verlamde (19) en het feest (29).",
+   "passage": {
+    "chapter": 5,
+    "from": 1,
+    "to": 39
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Twee keer laat iemand alles achter om Jezus te volgen. Wie, en wat was hun werk?",
+   "passages": [
+    {
+     "chapter": 5,
+     "from": 1,
+     "to": 11
+    },
+    {
+     "chapter": 5,
+     "from": 27,
+     "to": 32
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-lukas_5_simon",
+   "kind": "Waar of onwaar",
+   "q": "Na de grote vangst vindt Simon dat hij Jezus als goede visser wel verdient.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij noemt zichzelf juist een zondig mens (5:8).",
+   "passage": {
+    "chapter": 5,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-lukas_5_raak",
+   "kind": "Denkvraag",
+   "q": "Waarom is het bijzonder dat Jezus de melaatse aanraakt?",
+   "options": [
+    "Alleen vissers mochten anderen aanraken",
+    "Men hield zulke zieken juist op afstand",
+    "Aanraken was op alle dagen verboden"
+   ],
+   "answer": 1,
+   "exp": "Onreine mensen meed men. Jezus komt juist dichtbij (5:13).",
+   "passage": {
+    "chapter": 5,
+    "from": 13,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-lukas_5_bidden",
+   "kind": "Meerkeuze",
+   "q": "Wat doet Jezus als steeds meer mensen op Hem afkomen?",
+   "options": [
+    "Hij stuurt iedereen voorgoed weg",
+    "Hij trekt zich ook terug om te bidden",
+    "Hij gaat terug om te vissen"
+   ],
+   "answer": 1,
+   "exp": "Naast genezen en leren zoekt Hij de stilte (5:16).",
+   "passage": {
+    "chapter": 5,
+    "from": 15,
+    "to": 16
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-lukas_5_koppel",
+   "pairs": [
+    [
+     "Simon",
+     "van vissen naar mensen vangen"
+    ],
+    [
+     "De melaatse",
+     "van onrein naar schoon"
+    ],
+    [
+     "Levi",
+     "van het tolhuis naar volgen"
+    ]
+   ],
+   "exp": "Drie levens veranderen (vers 10, 13 en 28).",
+   "passage": {
+    "chapter": 5,
+    "from": 10,
+    "to": 28
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Mensen vangen",
+   "body": "Het beeld sluit aan bij het werk van Simon. Het gaat niet om mensen strikken, maar om ze bij God te brengen. In Handelingen, het tweede boek van Lukas, speelt Petrus daarin een grote rol.",
+   "passages": [
+    {
+     "book": "Handelingen",
+     "chapter": 2,
+     "from": 41,
+     "to": 41
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Simon zei eerst dat het niet gelukt was. Waar zou jij het nog een keer willen proberen?"
+  }
+ ]
+}

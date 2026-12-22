@@ -23,7 +23,8 @@
    {"k":"text","text":"Langs het meer ziet Jezus twee broers vissen: Simon Petrus en Andreas. Hij roept hen om Hem te volgen."},
    {"k":"verse","passage":{"chapter":4,"from":19,"to":19}},
    {"k":"text","text":"Ze laten meteen hun netten liggen. Ook Jakobus en Johannes verlaten hun boot en hun vader en gaan mee."},
-   {"k":"ask","q":"Wat bedoelt Jezus met vissers van mensen?","options":["Ze gaan vis verkopen aan mensen","Ze gaan mensen bij Jezus en Gods Koninkrijk brengen","Ze gaan mensen leren zwemmen"],"answer":1,"reply":"Hij gebruikt hun eigen vak als beeld voor hun nieuwe taak."}]},
+   {"k":"text","text":"Zoals zij eerst vis binnenhaalden, zullen zij straks mensen bij Jezus en Gods Koninkrijk brengen."},
+   {"k":"ask","q":"Wat bedoelt Jezus met vissers van mensen?","options":["Ze gaan vis verkopen aan mensen","Ze gaan mensen bij Jezus en Gods Koninkrijk brengen","Ze gaan vis vangen voor arme mensen"],"answer":1,"reply":"Hij gebruikt hun eigen vak als beeld voor hun nieuwe taak."}]},
   {"title":"Leren, vertellen, genezen","ref":"Mattheüs 4:23-25","icon":"heal","place":"Galilea","visual":"none","beats":[
    {"k":"text","text":"Jezus trekt door heel Galilea. Hij leert in de synagogen, vertelt het goede nieuws van het Koninkrijk en geneest zieken."},
    {"k":"text","text":"Het nieuws gaat ver rond en grote menigten volgen Hem."}]}]},

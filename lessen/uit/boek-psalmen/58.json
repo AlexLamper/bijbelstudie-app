@@ -3,7 +3,7 @@
   {"icon":"pen","label":"Van wie","value":"Een lied van David, volgens het opschrift"},
   {"icon":"scroll","label":"Recht spreken","value":"Eerlijk beslissen wie gelijk heeft"},
   {"icon":"warning","label":"Stijl","value":"Sterke beelden, zoals slangen en leeuwen"}]},
- {"t":"mc","stage":"Context","id":"boek-psalmen_58_context","kind":"Meerkeuze","q":"Wat is de aanklacht in deze psalm?","options":["Dat het te weinig regent","Dat wie moet oordelen onrecht doet","Dat de tempel te klein is"],"answer":1,"exp":"De psalm begint met vragen over eerlijke rechtspraak.","passage":{"chapter":58,"from":2,"to":3}},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_58_context","kind":"Meerkeuze","q":"Wat is de aanklacht in deze psalm?","options":["Dat mensen niet meer bidden","Dat wie moet oordelen onrecht doet","Dat een vreemd leger het land binnenvalt"],"answer":1,"exp":"De psalm begint met vragen over eerlijke rechtspraak.","passage":{"chapter":58,"from":2,"to":3}},
  {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 58","scenes":[
   {"title":"Spreken jullie recht?","ref":"Psalm 58:2-3","icon":"question","place":null,"visual":"none","beats":[
    {"k":"text","text":"De dichter stelt een scherpe vraag aan de machthebbers: oordelen jullie wel eerlijk?"},
@@ -12,20 +12,20 @@
   {"title":"Als een dove slang","ref":"Psalm 58:4-6","icon":"warning","place":null,"visual":"none","beats":[
    {"k":"text","text":"Het kwaad zit diep, zegt de dichter, al vanaf de geboorte."},
    {"k":"text","text":"Zij zijn als een giftige slang die haar oren dichtstopt en niet luistert naar de slangenbezweerder."},
-   {"k":"ask","q":"Wat wil de vergelijking met de dove slang zeggen?","options":["Deze mensen willen niet luisteren","Deze mensen zijn heel stil en rustig","Deze mensen houden niet van muziek"],"answer":0,"reply":"Zij zijn gevaarlijk en laten zich door niemand corrigeren."}]},
+   {"k":"ask","q":"Wat wil de vergelijking met de dove slang zeggen?","options":["Deze mensen willen niet luisteren","Deze mensen begrijpen de taal niet","Deze mensen zijn oud en horen slecht"],"answer":0,"reply":"Zij zijn gevaarlijk en laten zich door niemand corrigeren."}]},
   {"title":"Breek hun macht","ref":"Psalm 58:7-10","icon":"pray","place":null,"visual":"none","beats":[
    {"k":"text","text":"De dichter vraagt God de tanden van deze leeuwen te breken, zodat zij niemand meer kunnen verscheuren."},
    {"k":"text","text":"Hij wil dat hun macht verdwijnt als water dat wegloopt, en dat God hen snel wegvaagt."},
    {"k":"text","text":"Zelf grijpt hij niet naar wapens. Hij vraagt God om in te grijpen."},
-   {"k":"ask","q":"Aan wie laat de dichter het ingrijpen over?","options":["Aan zijn eigen vrienden","Aan God","Aan de onrechtvaardige rechters"],"answer":1,"reply":"Zijn felle woorden zijn een gebed, geen eigen wraakactie."}]},
+   {"k":"ask","q":"Aan wie laat de dichter het ingrijpen over?","options":["Aan zijn eigen vrienden","Aan God","Aan de koning van het land"],"answer":1,"reply":"Zijn felle woorden zijn een gebed, geen eigen wraakactie."}]},
   {"title":"Er is een Rechter","ref":"Psalm 58:11-12","icon":"star","place":null,"visual":"none","beats":[
    {"k":"text","text":"De rechtvaardige zal blij zijn als hij ziet dat het onrecht wordt vergolden. Dat wordt in heftige oorlogstaal gezegd."},
    {"k":"text","text":"Dan zullen mensen erkennen dat goed doen niet voor niets is."},
    {"k":"verse","passage":{"chapter":58,"from":12,"to":12}}]}]},
  {"t":"read","stage":"Lezen","wise":"De taal is fel. Lees het als de roep van mensen die onder onrecht lijden.","passages":[{"chapter":58,"from":2,"to":12}]},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_58_einde","kind":"Meerkeuze","q":"Wat zeggen de mensen aan het slot?","options":["Dat onrecht altijd wint","Dat rechtspraak niet nodig is","Dat God op aarde recht doet"],"answer":2,"exp":"Het laatste woord is dat er een God is die oordeelt.","passage":{"chapter":58,"from":12,"to":12}},
- {"t":"mc","stage":"Begrip","id":"boek-psalmen_58_waar","kind":"Waar of onwaar","q":"De psalm vindt onrecht door machthebbers niet zo erg.","options":["Waar","Onwaar"],"answer":1,"exp":"De dichter klaagt het fel aan en roept God te hulp.","passage":{"chapter":58,"from":2,"to":7}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_58_waar","kind":"Waar of onwaar","q":"In deze psalm vraagt de dichter de lezer om zelf wraak te nemen.","options":["Waar","Onwaar"],"answer":1,"exp":"De dichter klaagt het onrecht fel aan en vraagt God om in te grijpen.","passage":{"chapter":58,"from":2,"to":7}},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_58_fel","kind":"Denkvraag","q":"Waarom is het van belang dat deze felle woorden tot God gericht zijn?","options":["Zo blijft het oordeel bij God en niet bij de bidder","Zo hoeft niemand te weten wat er gebeurd is","Zo wordt het onrecht vanzelf iets goeds"],"answer":0,"exp":"De woede wordt eerlijk uitgesproken en in Gods handen gelegd.","passage":{"chapter":58,"from":7,"to":7}},
  {"t":"match","stage":"Begrip","id":"boek-psalmen_58_koppel","pairs":[["Dove slang","niet willen luisteren"],["Tanden van leeuwen","macht om kwaad te doen"],["Rechter op aarde","God zelf"]],"exp":"De beelden laten het gevaar en de hoop zien.","passage":{"chapter":58,"from":5,"to":12}},
  {"t":"info","stage":"Verdieping","title":"Wraak aan God laten","body":"Christenen worstelen soms met zulke psalmen. Het Nieuwe Testament zegt dat je jezelf niet moet wreken, maar het oordeel aan God mag overlaten.","passages":[{"book":"Romeinen","chapter":12,"from":19,"to":19}]},
- {"t":"reflect","stage":"Verdieping","q":"Welk onrecht maakt jou boos, en wat doe je met die boosheid?"}]}
+ {"t":"reflect","stage":"Verdieping","q":"Voor wie die onrecht lijdt zou jij kunnen bidden of opkomen?"}]}

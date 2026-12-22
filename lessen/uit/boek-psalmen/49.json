@@ -12,7 +12,7 @@
   {"title":"Niet af te kopen","ref":"Psalm 49:8-11","icon":"warning","place":null,"visual":"none","beats":[
    {"k":"text","text":"Geen mens kan een ander vrijkopen van de dood. Er is geen bedrag dat God daarvoor aanneemt."},
    {"k":"text","text":"Het leven is te kostbaar. Wijze en dwaze mensen sterven allebei en laten hun bezit aan anderen na."},
-   {"k":"ask","q":"Wat kan rijkdom volgens de dichter niet doen?","options":["Iemand vrijkopen van de dood","Een huis bouwen","Een maaltijd betalen"],"answer":0,"reply":"Hier houdt de macht van geld op."}]},
+   {"k":"ask","q":"Wat kan rijkdom volgens de dichter niet doen?","options":["Iemand vrijkopen van de dood","Iemand aanzien bij anderen geven","Kinderen een erfenis nalaten"],"answer":0,"reply":"Hier houdt de macht van geld op."}]},
   {"title":"Land met je eigen naam","ref":"Psalm 49:12-15","icon":"house","place":null,"visual":"none","beats":[
    {"k":"text","text":"Sommige mensen denken dat hun huizen altijd blijven. Ze noemen zelfs land naar zichzelf."},
    {"k":"text","text":"Maar aanzien houdt niemand in leven. De dood hoedt hen als schapen, en al hun glans vergaat."},

@@ -1,31 +1,340 @@
-{"title":"Twee onverwachte kinderen","chapter":1,"book":"Lukas","steps":[
-{"t":"info","stage":"Context","title":"Een zorgvuldig verslag","body":"Lukas begint met een voorwoord. Hij heeft alles nauwkeurig nagegaan, zodat Theofilus zeker kan zijn van wat hij geleerd heeft.","facts":[{"icon":"pen","label":"Schrijver","value":"De traditie noemt Lukas, arts en metgezel van Paulus"},{"icon":"people","label":"Voor wie","value":"Voor Theofilus, en zo voor latere lezers"},{"icon":"calendar","label":"Tijd","value":"Waarschijnlijk tussen 70 en 90 na Christus"},{"icon":"book","label":"Tweeluik","value":"Handelingen is het tweede deel"}]},
-{"t":"outline","stage":"Context","title":"De weg door Lukas","body":"Het boek gaat van de geboorte tot de opstanding, met een lange reis in het midden.","current":0,"parts":[{"icon":"star","title":"Geboorte","range":"1-2","desc":"Aankondigingen, geboorte en de jonge Jezus."},{"icon":"water","title":"In Galilea","range":"3-9","desc":"Doop, wonderen en onderwijs."},{"icon":"road","title":"De reis","range":"9-19","desc":"Onderweg naar Jeruzalem, vol gelijkenissen."},{"icon":"cross","title":"Jeruzalem","range":"19-24","desc":"Kruis, opstanding en Emmaüs."}]},
-{"t":"mc","stage":"Context","id":"boek-lukas_1_context","kind":"Meerkeuze","q":"Waarom schrijft Lukas zijn verslag voor Theofilus?","options":["Om hem zekerheid te geven over wat hij geleerd heeft","Om hem te vragen mee te reizen","Om de geschiedenis van Rome te beschrijven"],"answer":0,"exp":"Lukas noemt zekerheid als zijn doel (1:4).","passage":{"chapter":1,"from":3,"to":4}},
-{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Lukas 1","scenes":[
-{"title":"Een engel in de tempel","ref":"Lukas 1:5-25","icon":"pray","place":"Heilige Plaats","visual":"none","beats":[
-{"k":"text","text":"Zacharias is priester. Hij en zijn vrouw Elisabet leven trouw met God. Ze zijn oud en hebben geen kinderen."},
-{"k":"text","text":"Als Zacharias in de tempel reukwerk offert, staat daar de engel Gabriël. Hun gebed is gehoord: ze krijgen een zoon, Johannes."},
-{"k":"text","text":"Johannes zal het volk klaarmaken voor de Heer. Maar Zacharias vraagt hoe hij dat zeker kan weten. Hij zal niet kunnen spreken tot het gebeurt."},
-{"k":"ask","q":"Waarom kan Zacharias niet meer spreken?","options":["Hij heeft de woorden van de engel niet geloofd","Hij is geschrokken van de menigte","Hij heeft een gelofte afgelegd"],"answer":0,"reply":"De engel zegt dat zijn woorden toch op hun tijd uitkomen."}]},
-{"title":"Maria in Nazareth","ref":"Lukas 1:26-38","icon":"dove","place":"Nazareth","visual":"map","mapPlaces":[],"beats":[
-{"k":"text","text":"Zes maanden later komt Gabriël bij Maria, een jonge vrouw in Nazareth. Zij is verloofd met Jozef, uit het huis van David."},
-{"k":"text","text":"Ze krijgt een zoon die Jezus moet heten. Hij wordt Zoon van de Allerhoogste genoemd en zijn koningschap heeft geen einde."},
-{"k":"text","text":"Maria vraagt hoe dat kan. De engel zegt dat de Heilige Geest over haar komt, en dat voor God niets onmogelijk is."},
-{"k":"verse","passage":{"chapter":1,"from":38,"to":38}}]},
-{"title":"Twee moeders, een lied","ref":"Lukas 1:39-56","icon":"heart","place":"Judea","visual":"none","beats":[
-{"k":"text","text":"Maria reist naar Elisabet. Bij haar groet springt het kind in Elisabets buik op. Elisabet noemt Maria gezegend."},
-{"k":"text","text":"Maria zingt over God. Hij ziet naar haar om, zet machtigen van hun troon, maakt kleine mensen groot en geeft hongerigen eten."},
-{"k":"ask","q":"Wat zingt Maria over God?","options":["Dat Hij vooral de rijken helpt","Dat Hij de verhoudingen omkeert ten gunste van de kleinen","Dat Hij alles laat zoals het was"],"answer":1,"reply":"Haar lied is een loflied op Gods barmhartigheid."}]},
-{"title":"Johannes is zijn naam","ref":"Lukas 1:57-80","icon":"family","place":"Judea","visual":"none","beats":[
-{"k":"text","text":"Elisabet krijgt een zoon. De buren willen hem naar zijn vader noemen, maar zij zegt: Johannes."},
-{"k":"text","text":"Zacharias schrijft het ook op. Meteen kan hij weer spreken en hij prijst God."},
-{"k":"text","text":"Hij zingt dat God naar zijn volk omziet en dat zijn zoon de weg voor de Heer zal klaarmaken."}]}]},
-{"t":"order","stage":"Verhaallijn","id":"boek-lukas_1_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Gabriël spreekt tot Zacharias","Gabriël bezoekt Maria","Maria gaat naar Elisabet","Johannes wordt geboren"],"exp":"Tempel (11), Nazareth (26), bezoek (39) en geboorte (57).","passage":{"chapter":1,"from":5,"to":66}},
-{"t":"read","stage":"Lezen","wise":"Vergelijk de vraag van Zacharias met die van Maria. Ze lijken op elkaar. Wat klinkt er verschillend?","passages":[{"chapter":1,"from":30,"to":38},{"chapter":1,"from":46,"to":55}]},
-{"t":"mc","stage":"Begrip","id":"boek-lukas_1_gabriel","kind":"Waar of onwaar","q":"Zacharias en Elisabet hadden al meerdere kinderen voordat Johannes kwam.","options":["Waar","Onwaar"],"answer":1,"exp":"Ze hadden geen kind en waren oud (1:7).","passage":{"chapter":1,"from":7,"to":7}},
-{"t":"mc","stage":"Begrip","id":"boek-lukas_1_maria","kind":"Meerkeuze","q":"Hoe reageert Maria aan het einde van het gesprek met de engel?","options":["Ze stelt zich beschikbaar voor wat God zegt","Ze vraagt om eerst een teken","Ze loopt weg van de engel"],"answer":0,"exp":"Ze noemt zichzelf dienares van de Heer (1:38).","passage":{"chapter":1,"from":38,"to":38}},
-{"t":"mc","stage":"Begrip","id":"boek-lukas_1_taak","kind":"Denkvraag","q":"Wat wordt de taak van Johannes?","options":["Als koning op de troon van David zitten","Het volk klaarmaken voor de Heer","Als priester het werk van zijn vader overnemen"],"answer":1,"exp":"Hij gaat voor de Heer uit om de weg te bereiden (1:17 en 76). De troon van David is voor Jezus.","passage":{"chapter":1,"from":76,"to":77}},
-{"t":"match","stage":"Begrip","id":"boek-lukas_1_koppel","pairs":[["Zacharias","zwijgt tot de geboorte"],["Elisabet","noemt de naam Johannes"],["Maria","zingt over machtigen en kleinen"]],"exp":"Drie mensen in het hoofdstuk (vers 20, 60 en 52).","passage":{"chapter":1,"from":20,"to":60}},
-{"t":"info","stage":"Verdieping","title":"Een lied met oude klanken","body":"Het lied van Maria lijkt op dat van Hanna, die na lang wachten een zoon kreeg. Christenen kennen het als het Magnificat, naar het eerste woord in het Latijn.","passages":[{"book":"1 Samuël","chapter":2,"from":1,"to":8}]},
-{"t":"reflect","stage":"Verdieping","q":"Maria zegt ja terwijl veel nog onduidelijk is. Wanneer heb jij iets aangedurfd zonder alles te overzien?"}]}
+{
+ "title": "Twee onverwachte kinderen",
+ "chapter": 1,
+ "book": "Lukas",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een zorgvuldig verslag",
+   "body": "Lukas begint met een voorwoord. Hij heeft alles nauwkeurig nagegaan, zodat Theofilus zeker kan zijn van wat hij geleerd heeft.",
+   "facts": [
+    {
+     "icon": "pen",
+     "label": "Schrijver",
+     "value": "De traditie noemt Lukas, arts en metgezel van Paulus"
+    },
+    {
+     "icon": "people",
+     "label": "Voor wie",
+     "value": "Voor Theofilus, en zo voor latere lezers"
+    },
+    {
+     "icon": "calendar",
+     "label": "Tijd",
+     "value": "Waarschijnlijk tussen 70 en 90 na Christus"
+    },
+    {
+     "icon": "book",
+     "label": "Tweeluik",
+     "value": "Handelingen is het tweede deel"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "De weg door Lukas",
+   "body": "Het boek gaat van de geboorte tot de opstanding, met een lange reis in het midden.",
+   "current": 0,
+   "parts": [
+    {
+     "icon": "star",
+     "title": "Geboorte",
+     "range": "1-2",
+     "desc": "Aankondigingen, geboorte en de jonge Jezus."
+    },
+    {
+     "icon": "water",
+     "title": "In Galilea",
+     "range": "3-9",
+     "desc": "Doop, wonderen en onderwijs."
+    },
+    {
+     "icon": "road",
+     "title": "De reis",
+     "range": "9-19",
+     "desc": "Onderweg naar Jeruzalem, vol gelijkenissen."
+    },
+    {
+     "icon": "cross",
+     "title": "Jeruzalem",
+     "range": "19-24",
+     "desc": "Kruis, opstanding en Emmaüs."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-lukas_1_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom schrijft Lukas zijn verslag voor Theofilus?",
+   "options": [
+    "Om hem te vragen mee te reizen",
+    "Om de geschiedenis van Rome te beschrijven",
+    "Om hem zekerheid te geven over wat hij geleerd heeft"
+   ],
+   "answer": 2,
+   "exp": "Lukas noemt zekerheid als zijn doel (1:4).",
+   "passage": {
+    "chapter": 1,
+    "from": 3,
+    "to": 4
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Lukas 1",
+   "scenes": [
+    {
+     "title": "Een engel in de tempel",
+     "ref": "Lukas 1:5-25",
+     "icon": "pray",
+     "place": "Heilige Plaats",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Zacharias is priester. Hij en zijn vrouw Elisabet leven trouw met God. Ze zijn oud en hebben geen kinderen."
+      },
+      {
+       "k": "text",
+       "text": "Als Zacharias in de tempel reukwerk offert, staat daar de engel Gabriël. Hun gebed is gehoord: ze krijgen een zoon, Johannes."
+      },
+      {
+       "k": "text",
+       "text": "Johannes zal het volk klaarmaken voor de Heer. Maar Zacharias vraagt hoe hij dat zeker kan weten. Hij zal niet kunnen spreken tot het gebeurt."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom kan Zacharias niet meer spreken?",
+       "options": [
+        "Hij heeft de woorden van de engel niet geloofd",
+        "Hij is geschrokken van de menigte",
+        "Hij heeft een gelofte afgelegd"
+       ],
+       "answer": 0,
+       "reply": "De engel zegt dat zijn woorden toch op hun tijd uitkomen."
+      }
+     ]
+    },
+    {
+     "title": "Maria in Nazareth",
+     "ref": "Lukas 1:26-38",
+     "icon": "dove",
+     "place": "Nazareth",
+     "visual": "map",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Zes maanden later komt Gabriël bij Maria, een jonge vrouw in Nazareth. Zij is verloofd met Jozef, uit het huis van David."
+      },
+      {
+       "k": "text",
+       "text": "Ze krijgt een zoon die Jezus moet heten. Hij wordt Zoon van de Allerhoogste genoemd en zijn koningschap heeft geen einde."
+      },
+      {
+       "k": "text",
+       "text": "Maria vraagt hoe dat kan. De engel zegt dat de Heilige Geest over haar komt, en dat voor God niets onmogelijk is."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 38,
+        "to": 38
+       }
+      }
+     ]
+    },
+    {
+     "title": "Twee moeders, een lied",
+     "ref": "Lukas 1:39-56",
+     "icon": "heart",
+     "place": "Judea",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Maria reist naar Elisabet. Bij haar groet springt het kind in Elisabets buik op. Elisabet noemt Maria gezegend."
+      },
+      {
+       "k": "text",
+       "text": "Maria zingt over God. Hij ziet naar haar om, zet machtigen van hun troon, maakt kleine mensen groot en geeft hongerigen eten."
+      },
+      {
+       "k": "ask",
+       "q": "Wat zingt Maria over God?",
+       "options": [
+        "Dat Hij vooral de rijken helpt",
+        "Dat Hij de verhoudingen omkeert ten gunste van de kleinen",
+        "Dat Hij alles laat zoals het was"
+       ],
+       "answer": 1,
+       "reply": "Haar lied is een loflied op Gods barmhartigheid."
+      }
+     ]
+    },
+    {
+     "title": "Johannes is zijn naam",
+     "ref": "Lukas 1:57-80",
+     "icon": "family",
+     "place": "Judea",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Elisabet krijgt een zoon. De buren willen hem naar zijn vader noemen, maar zij zegt: Johannes."
+      },
+      {
+       "k": "text",
+       "text": "Zacharias schrijft het ook op. Meteen kan hij weer spreken en hij prijst God."
+      },
+      {
+       "k": "text",
+       "text": "Hij zingt dat God naar zijn volk omziet en dat zijn zoon de weg voor de Heer zal klaarmaken."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-lukas_1_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Gabriël spreekt tot Zacharias",
+    "Gabriël bezoekt Maria",
+    "Maria gaat naar Elisabet",
+    "Johannes wordt geboren"
+   ],
+   "exp": "Tempel (11), Nazareth (26), bezoek (39) en geboorte (57).",
+   "passage": {
+    "chapter": 1,
+    "from": 5,
+    "to": 66
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vergelijk de vraag van Zacharias met die van Maria. Ze lijken op elkaar. Wat klinkt er verschillend?",
+   "passages": [
+    {
+     "chapter": 1,
+     "from": 30,
+     "to": 38
+    },
+    {
+     "chapter": 1,
+     "from": 46,
+     "to": 55
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-lukas_1_gabriel",
+   "kind": "Waar of onwaar",
+   "q": "Zacharias en Elisabet hadden al meerdere kinderen voordat Johannes kwam.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Ze hadden geen kind en waren oud (1:7).",
+   "passage": {
+    "chapter": 1,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-lukas_1_maria",
+   "kind": "Meerkeuze",
+   "q": "Hoe reageert Maria aan het einde van het gesprek met de engel?",
+   "options": [
+    "Ze stelt zich beschikbaar voor wat God zegt",
+    "Ze vraagt om eerst een teken",
+    "Ze loopt weg van de engel"
+   ],
+   "answer": 0,
+   "exp": "Ze noemt zichzelf dienares van de Heer (1:38).",
+   "passage": {
+    "chapter": 1,
+    "from": 38,
+    "to": 38
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-lukas_1_taak",
+   "kind": "Denkvraag",
+   "q": "Wat wordt de taak van Johannes?",
+   "options": [
+    "Als koning op de troon van David zitten",
+    "Als priester het werk van zijn vader overnemen",
+    "Het volk klaarmaken voor de Heer"
+   ],
+   "answer": 2,
+   "exp": "Hij gaat voor de Heer uit om de weg te bereiden (1:17 en 76). De troon van David is voor Jezus.",
+   "passage": {
+    "chapter": 1,
+    "from": 76,
+    "to": 77
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-lukas_1_koppel",
+   "pairs": [
+    [
+     "Zacharias",
+     "zwijgt tot de geboorte"
+    ],
+    [
+     "Elisabet",
+     "noemt de naam Johannes"
+    ],
+    [
+     "Maria",
+     "zingt over machtigen en kleinen"
+    ]
+   ],
+   "exp": "Drie mensen in het hoofdstuk (vers 20, 60 en 52).",
+   "passage": {
+    "chapter": 1,
+    "from": 20,
+    "to": 60
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een lied met oude klanken",
+   "body": "Het lied van Maria lijkt op dat van Hanna, die na lang wachten een zoon kreeg. Christenen kennen het als het Magnificat, naar het eerste woord in het Latijn.",
+   "passages": [
+    {
+     "book": "1 Samuël",
+     "chapter": 2,
+     "from": 1,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Maria zegt ja terwijl veel nog onduidelijk is. Wanneer heb jij iets aangedurfd zonder alles te overzien?"
+  }
+ ]
+}

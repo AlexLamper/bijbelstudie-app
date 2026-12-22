@@ -18,16 +18,16 @@
    {"k":"text","text":"Nu stelt hij scherpe vragen. Doet God nog wonderen voor de doden? Wordt zijn trouw in het graf verteld?"},
    {"k":"text","text":"Hij bedoelt: help mij nu, zolang ik nog leef en U kan prijzen."},
    {"k":"verse","passage":{"chapter":88,"from":11,"to":11}},
-   {"k":"ask","q":"Wat wil de dichter met zijn vragen over de doden zeggen?","options":["Dat hij graag wil sterven","Dat God niet bestaat","Dat God moet helpen zolang hij nog leeft"],"answer":2,"reply":"Het is een dringend beroep op God: wacht niet tot het te laat is."}]},
+   {"k":"ask","q":"Wat wil de dichter met zijn vragen over de doden zeggen?","options":["Dat hij niet meer wil bidden","Dat God niet bestaat","Dat God moet helpen zolang hij nog leeft"],"answer":2,"reply":"Het is een dringend beroep op God: wacht niet tot het te laat is."}]},
   {"title":"Toch blijven bidden","ref":"Psalm 88:14-19","icon":"star","place":null,"visual":"none","beats":[
    {"k":"text","text":"Ook in de morgen bidt hij weer. Hij vraagt waarom God zich voor hem verbergt."},
    {"k":"verse","passage":{"chapter":88,"from":14,"to":15}},
    {"k":"text","text":"Van jongs af aan kent hij ellende. Angst omringt hem als water, en het lied eindigt in het donker."}]}]},
  {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_88_volgorde","q":"Zet de stappen van de psalm in de goede volgorde","items":["Dag en nacht roepen tot God","Eenzaam in de diepte","Vragen of God de doden helpt","Vragen waarom God zich verbergt"],"exp":"De klacht wordt niet minder, maar het bidden houdt aan.","passage":{"chapter":88,"from":1,"to":19}},
- {"t":"read","stage":"Lezen","wise":"Let op de momenten waarop de dichter opnieuw zegt dat hij tot God roept.","passages":[{"chapter":88,"from":2,"to":19}]},
+ {"t":"read","stage":"Lezen","wise":"Hoe donker het ook wordt, de dichter blijft roepen. Zoek de momenten waarop hij dat zegt.","passages":[{"chapter":88,"from":2,"to":19}]},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_88_hoop","kind":"Denkvraag","q":"Waaraan zie je dat de dichter God niet heeft losgelaten?","options":["Hij blijft tot Hem bidden, steeds opnieuw","Hij zegt dat alles weer goed is","Hij zingt aan het eind een vrolijk lied"],"answer":0,"exp":"Hij roept bij dag, bij nacht en in de morgen (88:2, 14).","passage":{"chapter":88,"from":14,"to":14}},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_88_waar","kind":"Waar of onwaar","q":"In de Bijbel mag een gebed ook zonder goed einde blijven staan.","options":["Waar","Onwaar"],"answer":0,"exp":"Psalm 88 eindigt in het donker en staat toch in het liedboek van Israël.","passage":{"chapter":88,"from":19,"to":19}},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_88_vraag","kind":"Meerkeuze","q":"Wat vraagt de dichter over Gods houding tegenover hem?","options":["Waarom God hem zoveel rijkdom geeft","Waarom God zich voor hem verbergt","Waarom God zijn vijanden tot koning maakt"],"answer":1,"exp":"Hij ervaart dat God zijn gezicht verbergt (88:15).","passage":{"chapter":88,"from":15,"to":15}},
  {"t":"match","stage":"Begrip","id":"boek-psalmen_88_koppel","pairs":[["De kuil","dicht bij de dood"],["Golven","nood die hem overspoelt"],["Morgenstond","opnieuw bidden"]],"exp":"De beelden laten diepe nood zien, en toch een gebed dat doorgaat.","passage":{"chapter":88,"from":5,"to":14}},
  {"t":"info","stage":"Verdieping","title":"Niet alleen met je donker","body":"Psalm 88 geeft woorden aan wie weinig hoop voelt. Christenen lezen haar ook bij het lijden van Jezus, die eenzaam was en tot God riep. Wie zelf in diep donker zit, mag ook hulp van mensen zoeken."},
- {"t":"reflect","stage":"Verdieping","q":"Wat zou het betekenen dat je ook met een gebed zonder antwoord bij God mag komen?"}]}
+ {"t":"reflect","stage":"Verdieping","q":"Wat betekent het voor jou dat je mag blijven bidden, ook als er nog geen antwoord is?"}]}

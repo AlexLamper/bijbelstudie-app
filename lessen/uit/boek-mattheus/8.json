@@ -29,9 +29,10 @@
    {"k":"text","text":"Twee mensen willen volgen. Jezus zegt eerlijk dat Hij geen vaste slaapplaats heeft, en dat volgen voorrang vraagt."},
    {"k":"text","text":"Op het meer steekt een zware storm op. Jezus slaapt. De leerlingen maken Hem wakker en roepen om redding."},
    {"k":"verse","passage":{"chapter":8,"from":26,"to":26}},
-   {"k":"ask","q":"Wat vragen de leerlingen zich na de storm af?","options":["Waar de boot gebleven is","Wie dit is, dat zelfs wind en zee Hem gehoorzamen","Waarom het zo stil was in de haven"],"answer":1,"reply":"Die vraag wie Jezus is, loopt door het hele deel."}]},
+   {"k":"text","text":"De storm gaat liggen. Verbaasd vragen de mensen zich af wie dit is, dat zelfs wind en zee Hem gehoorzamen."},
+   {"k":"ask","q":"Welke vraag klinkt er na de storm?","options":["Waar de boot gebleven is","Wie dit is, dat zelfs wind en zee Hem gehoorzamen","Waarom Jezus naar de overkant wilde"],"answer":1,"reply":"Die vraag wie Jezus is, loopt door het hele deel."}]},
   {"title":"Aan de overkant","ref":"Mattheüs 8:28-34","icon":"warning","place":"Gadara","visual":"none","beats":[
-   {"k":"text","text":"Aan de overkant komen twee bezeten mannen uit de grafplaatsen. Niemand durfde daar langs."},
+   {"k":"text","text":"Aan de overkant komen twee bezeten mannen uit de grafplaatsen. Niemand kon daar veilig langs."},
    {"k":"text","text":"Jezus stuurt de boze geesten weg. Ze gaan in een kudde varkens, die de helling af het water in stort."},
    {"k":"text","text":"De hele stad komt, en vraagt Jezus om hun gebied te verlaten."}]}]},
  {"t":"order","stage":"Verhaallijn","id":"boek-mattheus_8_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Een melaatse wordt rein","Een hoofdman vraagt om hulp","Jezus stilt de storm","Twee bezeten mannen worden bevrijd"],"exp":"Melaatse (2-3), hoofdman (5-13), storm (23-27) en de overkant (28-32).","passage":{"chapter":8,"from":1,"to":34}},

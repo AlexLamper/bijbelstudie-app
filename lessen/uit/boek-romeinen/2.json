@@ -1,0 +1,314 @@
+{
+ "title": "Wie een ander oordeelt",
+ "chapter": 2,
+ "book": "Romeinen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Nu de kijker zelf",
+   "body": "In hoofdstuk 1 schreef Paulus over kwaad bij mensen die God niet eren. Een lezer kan dan knikken en denken: zo zijn die anderen. In hoofdstuk 2 draait Paulus zich naar die lezer toe.",
+   "facts": [
+    {
+     "icon": "question",
+     "label": "Werkwijze",
+     "value": "Paulus spreekt een denkbeeldige gesprekspartner aan"
+    },
+    {
+     "icon": "scroll",
+     "label": "De wet",
+     "value": "De regels die God aan Israël gaf, door Mozes"
+    },
+    {
+     "icon": "hand",
+     "label": "Besnijdenis",
+     "value": "Een teken aan het lichaam van Joodse jongens: je hoort bij Gods volk"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-romeinen_2_context",
+   "kind": "Meerkeuze",
+   "q": "Tot wie richt Paulus zich aan het begin van dit hoofdstuk?",
+   "options": [
+    "Tot iemand die anderen veroordeelt",
+    "Tot iemand die nog nooit van God hoorde",
+    "Tot de keizer en zijn rechters in Rome"
+   ],
+   "answer": 0,
+   "exp": "Paulus spreekt de mens aan die oordeelt en zelf hetzelfde doet.",
+   "passage": {
+    "chapter": 2,
+    "from": 1,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Romeinen 2",
+   "scenes": [
+    {
+     "title": "De vinger wijst terug",
+     "ref": "Romeinen 2:1-5",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wie een ander veroordeelt en zelf hetzelfde doet, veroordeelt zichzelf."
+      },
+      {
+       "k": "text",
+       "text": "Dat God geduldig is, betekent niet dat het niet uitmaakt. Zijn goedheid wil je juist tot bekering brengen, dat is: omkeren naar Hem."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 4,
+        "to": 4
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waarvoor is Gods geduld volgens Paulus bedoeld?",
+       "options": [
+        "Om te laten zien dat zonde niet erg is",
+        "Om mensen de tijd te geven om om te keren",
+        "Om sommige volken voor te trekken"
+       ],
+       "answer": 1,
+       "reply": "Geduld is een uitnodiging, geen goedkeuring."
+      }
+     ]
+    },
+    {
+     "title": "Geen voorkeur",
+     "ref": "Romeinen 2:6-11",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God vergeldt ieder naar zijn daden. Wie volhoudt in het goede, zoekt eeuwig leven. Wie het kwade doet, krijgt met Gods toorn te maken."
+      },
+      {
+       "k": "text",
+       "text": "Dat geldt voor de Jood en voor de Griek. God trekt niemand voor."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 11,
+        "to": 11
+       }
+      }
+     ]
+    },
+    {
+     "title": "Horen is niet genoeg",
+     "ref": "Romeinen 2:12-16",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De Joden hadden de wet gekregen. Maar alleen horen maakt niemand rechtvaardig: het gaat om doen."
+      },
+      {
+       "k": "text",
+       "text": "Ook mensen uit andere volken doen soms uit zichzelf wat de wet vraagt. Hun geweten klaagt hen aan of pleit hen vrij, als een stem van binnen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat laat volgens Paulus zien dat andere volken ook weet hebben van goed en kwaad?",
+       "options": [
+        "Hun geweten dat aanklaagt of vrijpleit",
+        "Hun eigen boek met de wetten van Mozes",
+        "Hun gewoonte om de sabbat te houden"
+       ],
+       "answer": 0,
+       "reply": "Zij hebben de wet niet, maar er is wel iets in hun hart geschreven."
+      }
+     ]
+    },
+    {
+     "title": "Leraar, en jijzelf?",
+     "ref": "Romeinen 2:17-24",
+     "icon": "book",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan noemt Paulus de Jood die op de wet vertrouwt en anderen wil leiden, als een gids voor blinden."
+      },
+      {
+       "k": "text",
+       "text": "Hij stelt scherpe vragen: je leert anderen, leer je jezelf ook? Je zegt dat stelen niet mag, steel je zelf? Zo krijgt Gods naam een slechte klank bij anderen."
+      }
+     ]
+    },
+    {
+     "title": "Van binnen",
+     "ref": "Romeinen 2:25-29",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De besnijdenis heeft waarde als iemand ook naar de wet leeft. Een teken aan de buitenkant is niet genoeg."
+      },
+      {
+       "k": "text",
+       "text": "Het gaat om de besnijdenis van het hart, door de Geest. Zo iemand zoekt geen lof van mensen, maar van God."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-romeinen_2_volgorde",
+   "q": "Zet de stappen van Paulus in de goede volgorde",
+   "items": [
+    "Wie oordeelt en hetzelfde doet, treft zichzelf",
+    "God oordeelt zonder iemand voor te trekken",
+    "De wet horen is niet genoeg, het gaat om doen",
+    "Het gaat om een hart dat van binnen veranderd is"
+   ],
+   "exp": "Paulus gaat van het oordelen, via Gods eerlijkheid en het doen, naar het hart.",
+   "passage": {
+    "chapter": 2,
+    "from": 1,
+    "to": 29
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Tel de vragen die Paulus in het tweede stuk stelt. Aan wie zou hij ze stellen?",
+   "passages": [
+    {
+     "chapter": 2,
+     "from": 1,
+     "to": 4
+    },
+    {
+     "chapter": 2,
+     "from": 21,
+     "to": 24
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_2_oordeel",
+   "kind": "Meerkeuze",
+   "q": "Waarom heeft de mens die oordeelt geen excuus?",
+   "options": [
+    "Omdat hij te weinig mensen veroordeelt",
+    "Omdat hij de anderen niet goed kent",
+    "Omdat hij zelf dezelfde dingen doet"
+   ],
+   "answer": 2,
+   "exp": "Met zijn oordeel over een ander velt hij het vonnis over zichzelf.",
+   "passage": {
+    "chapter": 2,
+    "from": 1,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_2_hart",
+   "kind": "Denkvraag",
+   "q": "Wat bedoelt Paulus met de besnijdenis van het hart?",
+   "options": [
+    "Een extra teken aan het lichaam",
+    "Een verandering van binnen door de Geest",
+    "Een nieuwe regel over eten en drinken"
+   ],
+   "answer": 1,
+   "exp": "Niet de buitenkant beslist, maar wat van binnen gebeurt.",
+   "passage": {
+    "chapter": 2,
+    "from": 28,
+    "to": 29
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_2_doen",
+   "kind": "Waar of onwaar",
+   "q": "Volgens Paulus is het horen van de wet genoeg om rechtvaardig te zijn.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "De daders van de wet tellen, niet alleen de hoorders.",
+   "passage": {
+    "chapter": 2,
+    "from": 13,
+    "to": 13
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-romeinen_2_koppel",
+   "pairs": [
+    [
+     "Gods goedheid",
+     "wil tot bekering leiden"
+    ],
+    [
+     "Het geweten",
+     "klaagt aan of pleit vrij"
+    ],
+    [
+     "De leraar",
+     "moet ook zichzelf leren"
+    ]
+   ],
+   "exp": "Zie vers 4, vers 15 en vers 21.",
+   "passage": {
+    "chapter": 2,
+    "from": 4,
+    "to": 21
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een hart dat besneden is",
+   "body": "Het beeld van de besnijdenis van het hart is niet nieuw. In Deuteronomium wordt al gesproken over een besneden hart, om God lief te hebben. Paulus sluit daarbij aan.",
+   "passages": [
+    {
+     "book": "Deuteronomium",
+     "chapter": 30,
+     "from": 6,
+     "to": 6
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Over welk gedrag van anderen oordeel jij het snelst? Wat ontdek je als je dezelfde vraag aan jezelf stelt?"
+  }
+ ]
+}

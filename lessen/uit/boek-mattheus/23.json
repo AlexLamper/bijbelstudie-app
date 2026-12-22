@@ -1,31 +1,315 @@
-{"title":"Van buiten mooi, van binnen leeg","chapter":23,"book":"Mattheüs","steps":[
-{"t":"info","stage":"Context","title":"Een scherpe toespraak","body":"In hoofdstuk 22 stelden leiders Jezus strikvragen. Nu spreekt Hij de menigte en zijn leerlingen toe over de schriftgeleerden en farizeeën.","facts":[{"icon":"scroll","label":"Schriftgeleerden","value":"Kenners van de wet van Mozes"},{"icon":"people","label":"Farizeeën","value":"Een groep die de wet heel precies wilde houden"},{"icon":"warning","label":"Wee","value":"Een uitroep van verdriet en waarschuwing"}]},
-{"t":"mc","stage":"Context","id":"boek-mattheus_23_context","kind":"Meerkeuze","q":"Wat betekent het woord 'wee' in deze toespraak?","options":["Een groet aan belangrijke mensen","Een uitroep van verdriet en waarschuwing","Een belofte van een beloning"],"answer":1,"exp":"Met 'wee' waarschuwt Jezus ernstig voor wat verkeerd gaat.","passage":{"chapter":23,"from":13,"to":13}},
-{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Mattheüs 23","scenes":[
-{"title":"Zeggen en niet doen","ref":"Mattheüs 23:1-7","icon":"scroll","place":"Jeruzalem","visual":"none","beats":[
-{"k":"text","text":"Jezus zegt dat de leiders uitleggen wat Mozes heeft geleerd. Luister daarnaar, zegt Hij, maar doe hen niet na. Want zij zeggen het wel, maar doen het zelf niet."},
-{"k":"text","text":"Ze leggen zware lasten op de schouders van anderen en helpen met geen vinger. En wat zij doen, doen ze om gezien te worden."},
-{"k":"text","text":"Ze zitten graag vooraan bij maaltijden en in de synagoge. Op de markt horen ze graag dat men hen Rabbi noemt. Dat betekent meester."},
-{"k":"ask","q":"Waarom moeten de mensen de leiders niet nadoen?","options":["Zij doen zelf niet wat zij zeggen","Zij kennen de wet van Mozes niet","Zij komen nooit in de synagoge"],"answer":0,"reply":"Hun woorden en hun daden passen niet bij elkaar."}]},
-{"title":"Dienen in plaats van schitteren","ref":"Mattheüs 23:8-12","icon":"heart","place":null,"visual":"none","beats":[
-{"k":"text","text":"Zijn leerlingen moeten het anders doen. Ze hoeven geen eretitels te zoeken, want ze zijn allemaal broeders van elkaar."},
-{"k":"verse","passage":{"chapter":23,"from":11,"to":12}}]},
-{"title":"Blinde gidsen","ref":"Mattheüs 23:13-28","icon":"warning","place":null,"visual":"none","beats":[
-{"k":"text","text":"Dan klinkt steeds opnieuw het woord wee. Jezus noemt de leiders huichelaars: mensen die zich mooier voordoen dan ze zijn."},
-{"k":"text","text":"Ze geven zelfs van kleine kruiden een tiende aan God. Maar recht, barmhartigheid en trouw, het belangrijkste uit de wet, laten ze liggen."},
-{"k":"verse","passage":{"chapter":23,"from":24,"to":24}},
-{"k":"text","text":"Ze zijn als een beker die alleen van buiten schoon is. Of als een wit graf: mooi om te zien, maar binnenin vol dode botten."},
-{"k":"ask","q":"Wat wil Jezus zeggen met het witte graf?","options":["Graven moeten beter onderhouden worden","Zij lijken goed, maar van binnen klopt het niet","Zij denken te weinig aan de doden"],"answer":1,"reply":"De buitenkant ziet er vroom uit, de binnenkant niet."}]},
-{"title":"Verdriet om Jeruzalem","ref":"Mattheüs 23:29-39","icon":"house","place":"Jeruzalem","visual":"photo","beats":[
-{"k":"text","text":"Jezus zegt dat de stad profeten heeft gedood die God stuurde. Hij kondigt aan dat dit gevolgen zal hebben."},
-{"k":"text","text":"Toch eindigt Hij niet met boosheid alleen. Hij vertelt hoe vaak Hij de mensen van Jeruzalem bij zich wilde brengen, maar zij wilden niet."},
-{"k":"verse","passage":{"chapter":23,"from":37,"to":37}}]}]},
-{"t":"order","stage":"Verhaallijn","id":"boek-mattheus_23_volgorde","q":"Zet de delen van de toespraak in de goede volgorde","items":["De leiders zeggen wel, maar doen niet","De leerlingen moeten elkaar dienen","Jezus spreekt het wee uit","Jezus klaagt over Jeruzalem"],"exp":"Eerst de waarschuwing (1-7), dan de les voor de leerlingen (8-12), het wee (13-36) en de klacht (37-39).","passage":{"chapter":23,"from":1,"to":39}},
-{"t":"read","stage":"Lezen","wise":"Zoek de beelden uit het dagelijks leven: een last, een beker, een graf, een hen. Wat maakt elk beeld duidelijk?","passages":[{"chapter":23,"from":1,"to":12},{"chapter":23,"from":23,"to":28}]},
-{"t":"mc","stage":"Begrip","id":"boek-mattheus_23_wee","kind":"Waar of onwaar","q":"Jezus zegt dat het geven van een tiende van kruiden belangrijker is dan barmhartig zijn.","options":["Waar","Onwaar"],"answer":1,"exp":"Recht, barmhartigheid en trouw noemt Jezus zwaarder. Het ene doen betekent niet het andere laten (23:23).","passage":{"chapter":23,"from":23,"to":23}},
-{"t":"mc","stage":"Begrip","id":"boek-mattheus_23_groot","kind":"Meerkeuze","q":"Wie is volgens Jezus de grootste onder zijn leerlingen?","options":["Wie de mooiste titel draagt","Wie vooraan mag zitten","Wie de anderen dient"],"answer":2,"exp":"Bij Jezus is groot zijn hetzelfde als dienen (23:11).","passage":{"chapter":23,"from":11,"to":12}},
-{"t":"mc","stage":"Begrip","id":"boek-mattheus_23_hen","kind":"Denkvraag","q":"Wat laat het beeld van de hen met haar kuikens zien?","options":["Jezus wilde de mensen beschermen en dicht bij zich hebben","Jezus wilde de stad zo snel mogelijk verlaten","Jezus vond dat de stad al veilig genoeg was"],"answer":0,"exp":"Een hen houdt haar kuikens onder haar vleugels. Zo wilde Jezus de mensen bij zich brengen (23:37).","passage":{"chapter":23,"from":37,"to":37}},
-{"t":"match","stage":"Begrip","id":"boek-mattheus_23_koppel","pairs":[["Zware lasten","anderen iets opleggen zonder te helpen"],["Schone beker","alleen de buitenkant verzorgen"],["Hen en kuikens","bescherming willen geven"]],"exp":"Met deze beelden maakt Jezus zijn woorden zichtbaar (vers 4, 25 en 37).","passage":{"chapter":23,"from":4,"to":37}},
-{"t":"info","stage":"Verdieping","title":"Niet tegen een heel volk","body":"Jezus richt zich hier tot bepaalde leiders, en Hij was zelf een Jood. Het verwijt van huichelarij kan elke gelovige treffen. Deze tekst is geen reden om slecht over Joden te denken."},
-{"t":"info","stage":"Verdieping","title":"De buitenkant en het hart","body":"In de Bergrede waarschuwde Jezus al: doe goede dingen niet om op te vallen. God kijkt ook naar wat niemand ziet.","passages":[{"book":"Mattheüs","chapter":6,"from":1,"to":1}]},
-{"t":"reflect","stage":"Verdieping","q":"Waar merk jij dat het verleidelijk is om beter te lijken dan je je voelt?"}]}
+{
+ "title": "Van buiten mooi, van binnen leeg",
+ "chapter": 23,
+ "book": "Mattheüs",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een scherpe toespraak",
+   "body": "In hoofdstuk 22 stelden leiders Jezus strikvragen. Nu spreekt Hij de menigte en zijn leerlingen toe over de schriftgeleerden en farizeeën.",
+   "facts": [
+    {
+     "icon": "scroll",
+     "label": "Schriftgeleerden",
+     "value": "Kenners van de wet van Mozes"
+    },
+    {
+     "icon": "people",
+     "label": "Farizeeën",
+     "value": "Een groep die de wet heel precies wilde houden"
+    },
+    {
+     "icon": "warning",
+     "label": "Wee",
+     "value": "Een uitroep van verdriet en waarschuwing"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-mattheus_23_context",
+   "kind": "Meerkeuze",
+   "q": "Wat betekent het woord 'wee' in deze toespraak?",
+   "options": [
+    "Een groet aan belangrijke mensen",
+    "Een uitroep van verdriet en waarschuwing",
+    "Een belofte van een beloning"
+   ],
+   "answer": 1,
+   "exp": "Met 'wee' waarschuwt Jezus ernstig voor wat verkeerd gaat.",
+   "passage": {
+    "chapter": 23,
+    "from": 13,
+    "to": 13
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Mattheüs 23",
+   "scenes": [
+    {
+     "title": "Zeggen en niet doen",
+     "ref": "Mattheüs 23:1-7",
+     "icon": "scroll",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus zegt dat de leiders uitleggen wat Mozes heeft geleerd. Luister daarnaar, zegt Hij, maar doe hen niet na. Want zij zeggen het wel, maar doen het zelf niet."
+      },
+      {
+       "k": "text",
+       "text": "Ze leggen zware lasten op de schouders van anderen en helpen met geen vinger. En wat zij doen, doen ze om gezien te worden."
+      },
+      {
+       "k": "text",
+       "text": "Ze zitten graag vooraan bij maaltijden en in de synagoge. Op de markt horen ze graag dat men hen Rabbi noemt. Dat betekent meester."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom moeten de mensen de leiders niet nadoen?",
+       "options": [
+        "Zij kennen de wet van Mozes niet",
+        "Zij komen nooit in de synagoge",
+        "Zij doen zelf niet wat zij zeggen"
+       ],
+       "answer": 2,
+       "reply": "Hun woorden en hun daden passen niet bij elkaar."
+      }
+     ]
+    },
+    {
+     "title": "Dienen in plaats van schitteren",
+     "ref": "Mattheüs 23:8-12",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Zijn leerlingen moeten het anders doen. Ze hoeven geen eretitels te zoeken, want ze zijn allemaal broeders van elkaar."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 23,
+        "from": 11,
+        "to": 12
+       }
+      }
+     ]
+    },
+    {
+     "title": "Blinde gidsen",
+     "ref": "Mattheüs 23:13-28",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan klinkt steeds opnieuw het woord wee. Jezus noemt de leiders huichelaars: mensen die zich mooier voordoen dan ze zijn."
+      },
+      {
+       "k": "text",
+       "text": "Ze geven zelfs van kleine kruiden een tiende aan God. Maar recht, barmhartigheid en trouw, het belangrijkste uit de wet, laten ze liggen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 23,
+        "from": 24,
+        "to": 24
+       }
+      },
+      {
+       "k": "text",
+       "text": "Ze zijn als een beker die alleen van buiten schoon is. Of als een wit graf: mooi om te zien, maar binnenin vol dode botten."
+      },
+      {
+       "k": "ask",
+       "q": "Wat wil Jezus zeggen met het witte graf?",
+       "options": [
+        "Zij lijken goed, maar van binnen klopt het niet",
+        "Graven moeten beter onderhouden worden",
+        "Zij denken te weinig aan de doden"
+       ],
+       "answer": 0,
+       "reply": "De buitenkant ziet er vroom uit, de binnenkant niet."
+      }
+     ]
+    },
+    {
+     "title": "Verdriet om Jeruzalem",
+     "ref": "Mattheüs 23:29-39",
+     "icon": "house",
+     "place": "Jeruzalem",
+     "visual": "photo",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus zegt dat de stad profeten heeft gedood die God stuurde. Hij kondigt aan dat dit gevolgen zal hebben."
+      },
+      {
+       "k": "text",
+       "text": "Toch eindigt Hij niet met boosheid alleen. Hij vertelt hoe vaak Hij de mensen van Jeruzalem bij zich wilde brengen, maar zij wilden niet."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 23,
+        "from": 37,
+        "to": 37
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-mattheus_23_volgorde",
+   "q": "Zet de delen van de toespraak in de goede volgorde",
+   "items": [
+    "De leiders zeggen wel, maar doen niet",
+    "De leerlingen moeten elkaar dienen",
+    "Jezus spreekt het wee uit",
+    "Jezus klaagt over Jeruzalem"
+   ],
+   "exp": "Eerst de waarschuwing (1-7), dan de les voor de leerlingen (8-12), het wee (13-36) en de klacht (37-39).",
+   "passage": {
+    "chapter": 23,
+    "from": 1,
+    "to": 39
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek de beelden uit het dagelijks leven: een last, een beker, een graf, een hen. Wat maakt elk beeld duidelijk?",
+   "passages": [
+    {
+     "chapter": 23,
+     "from": 1,
+     "to": 12
+    },
+    {
+     "chapter": 23,
+     "from": 23,
+     "to": 28
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_23_wee",
+   "kind": "Waar of onwaar",
+   "q": "Jezus zegt dat het geven van een tiende van kruiden belangrijker is dan barmhartig zijn.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Recht, barmhartigheid en trouw noemt Jezus zwaarder. Het ene doen betekent niet het andere laten (23:23).",
+   "passage": {
+    "chapter": 23,
+    "from": 23,
+    "to": 23
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_23_groot",
+   "kind": "Meerkeuze",
+   "q": "Wie is volgens Jezus de grootste onder zijn leerlingen?",
+   "options": [
+    "Wie de mooiste titel draagt",
+    "Wie vooraan mag zitten",
+    "Wie de anderen dient"
+   ],
+   "answer": 2,
+   "exp": "Bij Jezus is groot zijn hetzelfde als dienen (23:11).",
+   "passage": {
+    "chapter": 23,
+    "from": 11,
+    "to": 12
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_23_hen",
+   "kind": "Denkvraag",
+   "q": "Wat laat het beeld van de hen met haar kuikens zien?",
+   "options": [
+    "Jezus wilde de mensen beschermen en dicht bij zich hebben",
+    "Jezus wilde de stad zo snel mogelijk verlaten",
+    "Jezus vond dat de stad al veilig genoeg was"
+   ],
+   "answer": 0,
+   "exp": "Een hen houdt haar kuikens onder haar vleugels. Zo wilde Jezus de mensen bij zich brengen (23:37).",
+   "passage": {
+    "chapter": 23,
+    "from": 37,
+    "to": 37
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-mattheus_23_koppel",
+   "pairs": [
+    [
+     "Zware lasten",
+     "anderen iets opleggen zonder te helpen"
+    ],
+    [
+     "Schone beker",
+     "alleen de buitenkant verzorgen"
+    ],
+    [
+     "Hen en kuikens",
+     "bescherming willen geven"
+    ]
+   ],
+   "exp": "Met deze beelden maakt Jezus zijn woorden zichtbaar (vers 4, 25 en 37).",
+   "passage": {
+    "chapter": 23,
+    "from": 4,
+    "to": 37
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Niet tegen een heel volk",
+   "body": "Jezus richt zich hier tot bepaalde leiders, en Hij was zelf een Jood. Het verwijt van huichelarij kan elke gelovige treffen. Deze tekst is geen reden om slecht over Joden te denken."
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "De buitenkant en het hart",
+   "body": "In de Bergrede waarschuwde Jezus al: doe goede dingen niet om op te vallen. God kijkt ook naar wat niemand ziet.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 6,
+     "from": 1,
+     "to": 1
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Waar merk jij dat het verleidelijk is om beter te lijken dan je je voelt?"
+  }
+ ]
+}

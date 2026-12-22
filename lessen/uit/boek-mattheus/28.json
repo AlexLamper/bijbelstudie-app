@@ -1,28 +1,300 @@
-{"title":"Hij is opgestaan","chapter":28,"book":"Mattheüs","steps":[
-{"t":"info","stage":"Context","title":"Na de sabbat","body":"Jezus is begraven en het graf wordt bewaakt. Na de rustdag, vroeg op de eerste dag van de week, gaan twee vrouwen kijken.","facts":[{"icon":"people","label":"De vrouwen","value":"Maria Magdalena en de andere Maria"},{"icon":"calendar","label":"Eerste dag","value":"Onze zondag"},{"icon":"warning","label":"De wacht","value":"Zij moesten het graf dicht houden"}]},
-{"t":"mc","stage":"Context","id":"boek-mattheus_28_context","kind":"Meerkeuze","q":"Wie gaan op de eerste dag van de week naar het graf?","options":["Petrus en Johannes","Maria Magdalena en de andere Maria","Jozef en de soldaten"],"answer":1,"exp":"Twee vrouwen die ook bij het graf zaten, gaan weer kijken.","passage":{"chapter":28,"from":1,"to":1}},
-{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Mattheüs 28","scenes":[
-{"title":"Een open graf","ref":"Mattheüs 28:1-7","icon":"star","place":null,"visual":"none","beats":[
-{"k":"text","text":"De aarde beeft. Een engel rolt de steen weg en gaat erop zitten. De wachters worden zo bang dat ze als dood neervallen."},
-{"k":"text","text":"Tegen de vrouwen zegt de engel dat ze niet bang hoeven te zijn."},
-{"k":"verse","passage":{"chapter":28,"from":6,"to":7}},
-{"k":"ask","q":"Wat moeten de vrouwen van de engel doen?","options":["Bij het graf blijven wachten","Het aan de leerlingen vertellen","De wacht gaan helpen"],"answer":1,"reply":"Zij zijn de eersten die de boodschap mogen doorgeven."}]},
-{"title":"Onderweg ontmoeten ze Hem","ref":"Mattheüs 28:8-10","icon":"road","place":null,"visual":"none","beats":[
-{"k":"text","text":"Bang en heel blij rennen de vrouwen weg. Dan staat Jezus zelf voor hen. Ze grijpen zijn voeten en aanbidden Hem."},
-{"k":"text","text":"Hij noemt de leerlingen zijn broeders, ook al waren ze gevlucht. Ze moeten naar Galilea gaan, daar zullen ze Hem zien."}]},
-{"title":"Een gekocht verhaal","ref":"Mattheüs 28:11-15","icon":"hand","place":"Galilea","visual":"none","beats":[
-{"k":"text","text":"Sommige wachters vertellen de priesters wat er gebeurd is. Die geven de soldaten veel geld."},
-{"k":"text","text":"De soldaten moeten zeggen dat de leerlingen het lichaam stalen terwijl zij sliepen. Zo doen ze het."}]},
-{"title":"Op de berg","ref":"Mattheüs 28:16-20","icon":"mountain","place":"Galilea","visual":"map","mapPlaces":[],"beats":[
-{"k":"text","text":"De elf leerlingen gaan naar een berg in Galilea. Ze aanbidden Jezus, maar sommigen twijfelen. Toch geeft Hij hun een opdracht."},
-{"k":"verse","passage":{"chapter":28,"from":19,"to":20}},
-{"k":"ask","q":"Wat belooft Jezus aan het slot?","options":["Dat Hij altijd bij hen is","Dat het voortaan makkelijk wordt","Dat ze op de berg mogen blijven"],"answer":0,"reply":"Met deze belofte eindigt het hele evangelie."}]}]},
-{"t":"order","stage":"Verhaallijn","id":"boek-mattheus_28_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["De engel rolt de steen weg","Jezus komt de vrouwen tegemoet","De wachters krijgen geld","Jezus zendt de leerlingen uit"],"exp":"De engel (2), de ontmoeting (9), het geld (12) en de opdracht (19).","passage":{"chapter":28,"from":1,"to":20}},
-{"t":"read","stage":"Lezen","wise":"Tel hoe vaak het woordje 'al' of 'alle' terugkomt in de laatste verzen. Wat omvat het?","passages":[{"chapter":28,"from":1,"to":10},{"chapter":28,"from":16,"to":20}]},
-{"t":"mc","stage":"Begrip","id":"boek-mattheus_28_twijfel","kind":"Waar of onwaar","q":"Jezus geeft de opdracht alleen aan leerlingen die nooit getwijfeld hebben.","options":["Waar","Onwaar"],"answer":1,"exp":"Sommigen twijfelden, en toch spreekt Hij hen aan (28:17-18).","passage":{"chapter":28,"from":17,"to":18}},
-{"t":"mc","stage":"Begrip","id":"boek-mattheus_28_volken","kind":"Meerkeuze","q":"Voor wie is de boodschap volgens de opdracht van Jezus bedoeld?","options":["Alleen voor de mensen in Galilea","Voor alle volken","Alleen voor de priesters"],"answer":1,"exp":"De leerlingen moeten naar alle volken gaan (28:19).","passage":{"chapter":28,"from":19,"to":19}},
-{"t":"mc","stage":"Begrip","id":"boek-mattheus_28_broeders","kind":"Denkvraag","q":"Wat valt op als Jezus de gevluchte leerlingen 'broeders' noemt?","options":["Hij houdt de band met hen vast","Hij is hun vlucht niet te weten gekomen","Hij bedoelt alleen zijn familie"],"answer":0,"exp":"Ze lieten Hem in de steek (26:56), toch noemt Hij hen zo (28:10).","passage":{"chapter":28,"from":10,"to":10}},
-{"t":"match","stage":"Begrip","id":"boek-mattheus_28_koppel","pairs":[["De engel","zit op de weggerolde steen"],["De wachters","nemen geld aan"],["De leerlingen","gaan naar de berg"]],"exp":"Zo reageert ieder op zijn eigen manier (vers 2, 15 en 16).","passage":{"chapter":28,"from":2,"to":16}},
-{"t":"info","stage":"Verdieping","title":"Het begin en het slot","body":"In hoofdstuk 1 krijgt Jezus de naam God met ons. In het laatste vers zegt Hij zelf dat Hij altijd met zijn leerlingen is. Zo omarmt die gedachte het hele boek.","passages":[{"book":"Mattheüs","chapter":1,"from":23,"to":23}]},
-{"t":"info","stage":"Verdieping","title":"Het hart van het geloof","body":"Voor christenen is de opstanding de kern van hun geloof. Op Pasen vieren zij dat Jezus leeft. Ook de zondag als dag van samenkomen hangt daarmee samen."},
-{"t":"reflect","stage":"Verdieping","q":"De leerlingen aanbidden en twijfelen tegelijk. Herken jij iets van die mengeling?"}]}
+{
+ "title": "Hij is opgestaan",
+ "chapter": 28,
+ "book": "Mattheüs",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Na de sabbat",
+   "body": "Jezus is begraven en het graf wordt bewaakt. Na de rustdag, vroeg op de eerste dag van de week, gaan twee vrouwen kijken.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "De vrouwen",
+     "value": "Maria Magdalena en de andere Maria"
+    },
+    {
+     "icon": "calendar",
+     "label": "Eerste dag",
+     "value": "Onze zondag"
+    },
+    {
+     "icon": "warning",
+     "label": "De wacht",
+     "value": "Zij moesten het graf dicht houden"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-mattheus_28_context",
+   "kind": "Meerkeuze",
+   "q": "Wie gaan op de eerste dag van de week naar het graf?",
+   "options": [
+    "Petrus en Johannes",
+    "Jozef en de soldaten",
+    "Maria Magdalena en de andere Maria"
+   ],
+   "answer": 2,
+   "exp": "Twee vrouwen die ook bij het graf zaten, gaan weer kijken.",
+   "passage": {
+    "chapter": 28,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Mattheüs 28",
+   "scenes": [
+    {
+     "title": "Een open graf",
+     "ref": "Mattheüs 28:1-7",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De aarde beeft. Een engel rolt de steen weg en gaat erop zitten. De wachters worden zo bang dat ze als dood neervallen."
+      },
+      {
+       "k": "text",
+       "text": "Tegen de vrouwen zegt de engel dat ze niet bang hoeven te zijn."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 28,
+        "from": 6,
+        "to": 7
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat moeten de vrouwen van de engel doen?",
+       "options": [
+        "Bij het graf blijven wachten",
+        "Het aan de leerlingen vertellen",
+        "De wacht gaan helpen"
+       ],
+       "answer": 1,
+       "reply": "Zij zijn de eersten die de boodschap mogen doorgeven."
+      }
+     ]
+    },
+    {
+     "title": "Onderweg ontmoeten ze Hem",
+     "ref": "Mattheüs 28:8-10",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Bang en heel blij rennen de vrouwen weg. Dan staat Jezus zelf voor hen. Ze grijpen zijn voeten en aanbidden Hem."
+      },
+      {
+       "k": "text",
+       "text": "Hij noemt de leerlingen zijn broeders, ook al waren ze gevlucht. Ze moeten naar Galilea gaan, daar zullen ze Hem zien."
+      }
+     ]
+    },
+    {
+     "title": "Een gekocht verhaal",
+     "ref": "Mattheüs 28:11-15",
+     "icon": "hand",
+     "place": "Galilea",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Sommige wachters vertellen de priesters wat er gebeurd is. Die geven de soldaten veel geld."
+      },
+      {
+       "k": "text",
+       "text": "De soldaten moeten zeggen dat de leerlingen het lichaam stalen terwijl zij sliepen. Zo doen ze het."
+      }
+     ]
+    },
+    {
+     "title": "Op de berg",
+     "ref": "Mattheüs 28:16-20",
+     "icon": "mountain",
+     "place": "Galilea",
+     "visual": "map",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De elf leerlingen gaan naar een berg in Galilea. Ze aanbidden Jezus, maar sommigen twijfelen. Toch geeft Hij hun een opdracht."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 28,
+        "from": 19,
+        "to": 20
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat belooft Jezus aan het slot?",
+       "options": [
+        "Dat het voortaan makkelijk wordt",
+        "Dat Hij altijd bij hen is",
+        "Dat ze op de berg mogen blijven"
+       ],
+       "answer": 1,
+       "reply": "Met deze belofte eindigt het hele evangelie."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-mattheus_28_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "De engel rolt de steen weg",
+    "Jezus komt de vrouwen tegemoet",
+    "De wachters krijgen geld",
+    "Jezus zendt de leerlingen uit"
+   ],
+   "exp": "De engel (2), de ontmoeting (9), het geld (12) en de opdracht (19).",
+   "passage": {
+    "chapter": 28,
+    "from": 1,
+    "to": 20
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Tel hoe vaak het woordje 'al' of 'alle' terugkomt in de laatste verzen. Wat omvat het?",
+   "passages": [
+    {
+     "chapter": 28,
+     "from": 1,
+     "to": 10
+    },
+    {
+     "chapter": 28,
+     "from": 16,
+     "to": 20
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_28_twijfel",
+   "kind": "Waar of onwaar",
+   "q": "Jezus geeft de opdracht alleen aan leerlingen die nooit getwijfeld hebben.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Sommigen twijfelden, en toch spreekt Hij hen aan (28:17-18).",
+   "passage": {
+    "chapter": 28,
+    "from": 17,
+    "to": 18
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_28_volken",
+   "kind": "Meerkeuze",
+   "q": "Voor wie is de boodschap volgens de opdracht van Jezus bedoeld?",
+   "options": [
+    "Alleen voor de mensen in Galilea",
+    "Alleen voor de priesters",
+    "Voor alle volken"
+   ],
+   "answer": 2,
+   "exp": "De leerlingen moeten naar alle volken gaan (28:19).",
+   "passage": {
+    "chapter": 28,
+    "from": 19,
+    "to": 19
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-mattheus_28_broeders",
+   "kind": "Denkvraag",
+   "q": "Wat valt op als Jezus de gevluchte leerlingen 'broeders' noemt?",
+   "options": [
+    "Hij houdt de band met hen vast",
+    "Hij is hun vlucht niet te weten gekomen",
+    "Hij bedoelt alleen zijn familie"
+   ],
+   "answer": 0,
+   "exp": "Ze lieten Hem in de steek (26:56), toch noemt Hij hen zo (28:10).",
+   "passage": {
+    "chapter": 28,
+    "from": 10,
+    "to": 10
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-mattheus_28_koppel",
+   "pairs": [
+    [
+     "De engel",
+     "zit op de weggerolde steen"
+    ],
+    [
+     "De wachters",
+     "nemen geld aan"
+    ],
+    [
+     "De leerlingen",
+     "gaan naar de berg"
+    ]
+   ],
+   "exp": "Zo reageert ieder op zijn eigen manier (vers 2, 15 en 16).",
+   "passage": {
+    "chapter": 28,
+    "from": 2,
+    "to": 16
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Het begin en het slot",
+   "body": "In hoofdstuk 1 krijgt Jezus de naam God met ons. In het laatste vers zegt Hij zelf dat Hij altijd met zijn leerlingen is. Zo omarmt die gedachte het hele boek.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 1,
+     "from": 23,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Het hart van het geloof",
+   "body": "Voor christenen is de opstanding de kern van hun geloof. Op Pasen vieren zij dat Jezus leeft. Ook de zondag als dag van samenkomen hangt daarmee samen."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "De leerlingen aanbidden en twijfelen tegelijk. Herken jij iets van die mengeling?"
+  }
+ ]
+}

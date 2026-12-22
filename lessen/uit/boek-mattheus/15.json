@@ -131,7 +131,7 @@
       },
       {
        "k": "text",
-       "text": "Eerst zwijgt Jezus. Dan zegt Hij dat Hij naar Israël is gestuurd, en dat je het brood van de kinderen niet aan de honden geeft."
+       "text": "Eerst zwijgt Jezus. Dan zegt Hij dat Hij naar Israël is gestuurd, en dat je het brood van de kinderen niet aan de hondjes geeft."
       },
       {
        "k": "text",
@@ -167,7 +167,7 @@
       },
       {
        "k": "text",
-       "text": "Met zeven broden en een paar visjes krijgt iedereen genoeg. Er blijven zeven manden over. Daarna vaart Jezus naar de streek van Magadan."
+       "text": "Met zeven broden en een paar visjes krijgt iedereen genoeg. Er blijven zeven manden over. Daarna vaart Jezus naar de streek van Magadan, ook Magdala genoemd."
       }
      ]
     }
@@ -240,9 +240,9 @@
    "kind": "Denkvraag",
    "q": "Wat laat het antwoord van de vrouw over de kruimels zien?",
    "options": [
-    "Dat zij boos wegloopt",
+    "Dat zij vindt dat zij evenveel recht heeft als Israël",
     "Dat zij zelfs van een klein beetje hulp alles verwacht",
-    "Dat zij honger heeft en brood wil kopen"
+    "Dat zij het opgeeft en niets meer verwacht"
    ],
    "answer": 1,
    "exp": "Zij laat zich niet afschrikken. Een kruimel van wat Jezus geeft, is voor haar genoeg (15:27).",
@@ -285,7 +285,7 @@
    "q": "Waarom wil Jezus de menigte niet zomaar wegsturen?",
    "options": [
     "Ze zouden onderweg van honger kunnen bezwijken",
-    "Ze hebben nog niet betaald",
+    "Ze zouden boos op Hem kunnen worden",
     "Hij wil dat ze drie dagen vasten"
    ],
    "answer": 0,

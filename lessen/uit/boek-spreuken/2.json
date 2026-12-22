@@ -1,0 +1,338 @@
+{
+ "title": "Zoeken als naar een schat",
+ "chapter": 2,
+ "book": "Spreuken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een lange 'als ... dan'",
+   "body": "Hoofdstuk 2 is in de oude taal bijna een doorlopende redenering: als je wijsheid echt zoekt, dan zul je haar vinden, en dan beschermt zij je.",
+   "facts": [
+    {
+     "icon": "family",
+     "label": "Spreker",
+     "value": "Een vader tegen zijn zoon"
+    },
+    {
+     "icon": "search",
+     "label": "Sleutelbeeld",
+     "value": "Graven naar zilver en verborgen schatten"
+    },
+    {
+     "icon": "question",
+     "label": "Verschil met hoofdstuk 1",
+     "value": "Niet alleen Wijsheid roept: nu moet jij zelf gaan zoeken"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-spreuken_2_context",
+   "kind": "Meerkeuze",
+   "q": "Wat wordt in dit hoofdstuk van de zoon gevraagd?",
+   "options": [
+    "Zelf actief op zoek gaan naar wijsheid",
+    "Wijsheid aan anderen overlaten",
+    "Rustig wachten tot wijsheid vanzelf komt"
+   ],
+   "answer": 0,
+   "exp": "Het draait om zoeken, zoals je naar een schat zoekt.",
+   "passage": {
+    "chapter": 2,
+    "from": 1,
+    "to": 4
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Spreuken 2",
+   "scenes": [
+    {
+     "title": "Zoeken met heel je hart",
+     "ref": "Spreuken 2:1-4",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De vader begint met een voorwaarde. Neem mijn woorden aan, bewaar ze en spits je oren."
+      },
+      {
+       "k": "text",
+       "text": "Luisteren is niet genoeg. De zoon moet om inzicht roepen, als iemand die het echt nodig heeft."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 4,
+        "to": 5
+       }
+      },
+      {
+       "k": "text",
+       "text": "Wie zo graaft, vindt meer dan slimme ideeën: hij leert ontzag voor de HEER en leert God kennen."
+      }
+     ]
+    },
+    {
+     "title": "God geeft het",
+     "ref": "Spreuken 2:6-9",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan volgt iets opvallends. Je moet hard zoeken, maar je verdient wijsheid niet zelf."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 6,
+        "to": 6
+       }
+      },
+      {
+       "k": "text",
+       "text": "De HEER is ook een schild voor wie oprecht leeft. Hij bewaakt de weg van wie bij Hem horen."
+      },
+      {
+       "k": "ask",
+       "q": "Van wie komt wijsheid volgens vers 6?",
+       "options": [
+        "Van oude mensen",
+        "Van de HEER",
+        "Van lange ervaring"
+       ],
+       "answer": 1,
+       "reply": "Zoeken en ontvangen gaan hier samen: jij graaft, God geeft."
+      }
+     ]
+    },
+    {
+     "title": "Een wachter in je hart",
+     "ref": "Spreuken 2:10-15",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Als wijsheid in je hart komt, ga je er ook van genieten. Zij is dan geen last."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 11,
+        "to": 12
+       }
+      },
+      {
+       "k": "text",
+       "text": "Het eerste gevaar zijn mensen die alles verdraaien. Zij verlaten de rechte weg, lopen in het donker en zijn blij met kwaad."
+      },
+      {
+       "k": "ask",
+       "q": "Waarvoor beschermt wijsheid volgens deze verzen?",
+       "options": [
+        "Voor het werk dat veel moeite kost",
+        "Voor elke ziekte en ieder ongeluk",
+        "Voor de weg van mensen die blij zijn met kwaad"
+       ],
+       "answer": 2,
+       "reply": "Wijsheid helpt je zien met wie je beter niet kunt meelopen."
+      }
+     ]
+    },
+    {
+     "title": "Een tweede gevaar",
+     "ref": "Spreuken 2:16-19",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ook is er een vrouw die met vleiende woorden verleidt. Zij is haar man ontrouw en vergeet de belofte die zij voor God deed."
+      },
+      {
+       "k": "text",
+       "text": "De vader zegt het ernstig: die weg loopt niet naar het leven, maar naar de dood."
+      },
+      {
+       "k": "text",
+       "text": "Later in het boek komt hij hier uitgebreid op terug."
+      }
+     ]
+    },
+    {
+     "title": "Twee uitkomsten",
+     "ref": "Spreuken 2:20-22",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het doel is dat de zoon bij de goede mensen blijft lopen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 21,
+        "to": 22
+       }
+      },
+      {
+       "k": "text",
+       "text": "Voor Israël was wonen in het land een grote zegen. Wie God trouw bleef, mocht daar blijven; wie ontrouw was, niet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-spreuken_2_volgorde",
+   "q": "Zet de gedachte van dit hoofdstuk op volgorde.",
+   "items": [
+    "De zoon zoekt wijsheid als een schat",
+    "De HEER geeft kennis en verstand",
+    "Wijsheid komt in zijn hart",
+    "Hij blijft op de weg van goede mensen"
+   ],
+   "exp": "Eerst zoeken, dan ontvangen, dan bewaard worden en goed wandelen.",
+   "passage": {
+    "chapter": 2,
+    "from": 1,
+    "to": 20
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zet in gedachten een streepje bij elk 'dan' of 'zo'. Zo zie je wat er op het zoeken volgt.",
+   "passages": [
+    {
+     "chapter": 2,
+     "from": 1,
+     "to": 11
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_2_zilver",
+   "kind": "Meerkeuze",
+   "q": "Waarom vergelijkt de vader wijsheid met zilver en verborgen schatten?",
+   "options": [
+    "Omdat je er moeite voor doet en ze veel waard is",
+    "Omdat alleen rijke mensen haar kunnen kopen",
+    "Omdat je haar beter voor iedereen kunt verstoppen"
+   ],
+   "answer": 0,
+   "exp": "Naar een schat graaf je volhardend. Zo zoek je ook wijsheid.",
+   "passage": {
+    "chapter": 2,
+    "from": 3,
+    "to": 4
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_2_verdienen",
+   "kind": "Waar of onwaar",
+   "q": "Volgens Spreuken 2 maakt de mens zijn wijsheid helemaal zelf.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Je moet zoeken, maar de HEER is degene die wijsheid geeft.",
+   "passage": {
+    "chapter": 2,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_2_denk",
+   "kind": "Denkvraag",
+   "q": "Iemand prijst je met mooie woorden om je tot iets verkeerds te krijgen. Wat helpt volgens dit hoofdstuk?",
+   "options": [
+    "Zelf nog mooiere woorden terugzeggen",
+    "Inzicht dat achter de mooie woorden kijkt",
+    "Zo snel mogelijk ja zeggen uit beleefdheid"
+   ],
+   "answer": 1,
+   "exp": "Wijsheid houdt de wacht, ook als iets aantrekkelijk klinkt.",
+   "passage": {
+    "chapter": 2,
+    "from": 11,
+    "to": 16
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-spreuken_2_koppel",
+   "pairs": [
+    [
+     "Zoeken",
+     "zoals naar verborgen schatten"
+    ],
+    [
+     "De HEER",
+     "geeft kennis en verstand"
+    ],
+    [
+     "Wijsheid",
+     "houdt de wacht over je"
+    ]
+   ],
+   "exp": "Deze drie stappen staan in vers 4, 6 en 11.",
+   "passage": {
+    "chapter": 2,
+    "from": 4,
+    "to": 11
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Vragen en krijgen",
+   "body": "Jakobus schrijft later aan christenen dat wie wijsheid tekortkomt, God erom mag vragen. Dat past bij vers 6: wijsheid is iets wat God geeft.",
+   "passages": [
+    {
+     "book": "Jakobus",
+     "chapter": 1,
+     "from": 5,
+     "to": 5
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Waar heb jij ooit echt moeite voor gedaan om het te leren, en wat zou het betekenen om wijsheid zo te zoeken?"
+  }
+ ]
+}

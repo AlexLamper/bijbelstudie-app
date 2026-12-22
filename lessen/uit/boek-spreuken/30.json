@@ -1,0 +1,332 @@
+{
+ "title": "Agur en de kleine wijzen",
+ "chapter": 30,
+ "book": "Spreuken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een andere stem",
+   "body": "Nu spreekt niet Salomo, maar Agur, de zoon van Jake. Over hem is verder weinig bekend. Hij begint heel bescheiden en vertelt veel in rijtjes: drie dingen, ja vier.",
+   "facts": [
+    {
+     "icon": "pen",
+     "label": "Agur",
+     "value": "De schrijver van dit hoofdstuk"
+    },
+    {
+     "icon": "scroll",
+     "label": "Getalspreuk",
+     "value": "Een rijtje dat oploopt: drie, ja vier"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Waar ben je in het boek?",
+   "body": "Je bent bij het laatste deel.",
+   "current": 4,
+   "parts": [
+    {
+     "icon": "star",
+     "title": "Lof op de wijsheid",
+     "range": "1-9",
+     "desc": "Een vader spoort zijn zoon aan om wijsheid te zoeken."
+    },
+    {
+     "icon": "scroll",
+     "title": "Spreuken van Salomo",
+     "range": "10-22",
+     "desc": "Korte spreuken over allerlei kanten van het leven."
+    },
+    {
+     "icon": "people",
+     "title": "Woorden der wijzen",
+     "range": "22-24",
+     "desc": "Raad van wijze mensen."
+    },
+    {
+     "icon": "crown",
+     "title": "Verzameld door Hizkia's mannen",
+     "range": "25-29",
+     "desc": "Nog een reeks spreuken van Salomo."
+    },
+    {
+     "icon": "heart",
+     "title": "Agur en Lemuël",
+     "range": "30-31",
+     "desc": "Getalspreuken en een slotgedicht over een sterke vrouw."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Hoe begint Agur over zijn eigen wijsheid?",
+   "exp": "In de verzen 2 en 3 noemt hij zichzelf onwetend.",
+   "options": [
+    "Hij zegt dat hij weinig begrijpt",
+    "Hij zegt dat hij alles heeft onderzocht",
+    "Hij zegt dat hij wijzer is dan de koning"
+   ],
+   "answer": 0,
+   "id": "boek-spreuken_30_mc1",
+   "passage": {
+    "chapter": 30,
+    "from": 2,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Spreuken 30",
+   "scenes": [
+    {
+     "title": "Vragen over God",
+     "ref": "Spreuken 30:1-6",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Agur stelt grote vragen: wie verzamelt de wind, wie heeft de einden van de aarde vastgezet?"
+      },
+      {
+       "k": "text",
+       "text": "Een mens kan dat niet. Daarom wijst hij naar wat God zegt."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 30,
+        "from": 5,
+        "to": 5
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waar kan een mens volgens Agur op bouwen?",
+       "options": [
+        "Op zijn eigen verstand",
+        "Op het betrouwbare woord van God",
+        "Op de raad van vele vrienden"
+       ],
+       "answer": 1,
+       "reply": "Gods woorden zijn zuiver, en je moet er niets aan toevoegen."
+      }
+     ]
+    },
+    {
+     "title": "Een gebed om genoeg",
+     "ref": "Spreuken 30:7-9",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 30,
+        "from": 8,
+        "to": 9
+       }
+      },
+      {
+       "k": "text",
+       "text": "Agur vraagt twee dingen: houd leugen ver van mij, en geef mij geen armoede en geen rijkdom. Hij kent zichzelf: te veel of te weinig kan hem bij God vandaan trekken."
+      }
+     ]
+    },
+    {
+     "title": "Nooit genoeg",
+     "ref": "Spreuken 30:11-20",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Agur beschrijft mensen die hun ouders niet eren, trots zijn en armen uitbuiten."
+      },
+      {
+       "k": "text",
+       "text": "Daarna noemt hij dingen die nooit verzadigd raken, zoals het graf en het vuur. En dingen die hij niet kan doorgronden, zoals de weg van een arend in de lucht."
+      }
+     ]
+    },
+    {
+     "title": "Klein maar wijs",
+     "ref": "Spreuken 30:24-28",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Vier kleine dieren krijgen lof. De mieren verzamelen in de zomer voedsel. De klipdassen, in oude vertalingen konijnen, wonen veilig in de rotsen."
+      },
+      {
+       "k": "text",
+       "text": "De sprinkhanen trekken samen op zonder koning. En het vierde diertje, een spin of hagedis, komt zelfs in paleizen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat leren deze kleine dieren?",
+       "options": [
+        "Grote dieren zijn altijd slimmer",
+        "Wie klein is, kan weinig bereiken",
+        "Wijsheid is meer waard dan kracht"
+       ],
+       "answer": 2,
+       "reply": "Ze zijn zwak, maar handelen wijs."
+      }
+     ]
+    },
+    {
+     "title": "Hand op de mond",
+     "ref": "Spreuken 30:32-33",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Heb je hoog van jezelf opgegeven of kwaad bedacht, leg dan je hand op je mond: zwijg."
+      },
+      {
+       "k": "text",
+       "text": "Wie boosheid blijft opstoken, krijgt ruzie, net zo zeker als karnen boter geeft."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees het gebed van Agur en de vier dieren.",
+   "passages": [
+    {
+     "chapter": 30,
+     "from": 7,
+     "to": 9
+    },
+    {
+     "chapter": 30,
+     "from": 24,
+     "to": 28
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Waarom wil Agur niet rijk worden?",
+   "exp": "Vers 9: verzadigd zou hij God kunnen verloochenen, dus doen alsof hij Hem niet nodig heeft.",
+   "options": [
+    "Hij is bang dat hij God dan zal vergeten",
+    "Hij wil niet dat dieven bij hem komen",
+    "Hij vindt dat alleen koningen rijk mogen zijn"
+   ],
+   "answer": 0,
+   "id": "boek-spreuken_30_mc2",
+   "passage": {
+    "chapter": 30,
+    "from": 8,
+    "to": 9
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Waarom wil hij ook niet arm worden?",
+   "exp": "Verarmd zou hij kunnen stelen en zo Gods naam schaden (vers 9).",
+   "options": [
+    "Hij zou niet meer kunnen reizen",
+    "Hij zou kunnen gaan stelen",
+    "Hij zou zijn vrienden kwijtraken"
+   ],
+   "answer": 1,
+   "id": "boek-spreuken_30_mc3",
+   "passage": {
+    "chapter": 30,
+    "from": 9,
+    "to": 9
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wat laat de mier volgens dit hoofdstuk zien?",
+   "exp": "De mieren maken in de zomer hun voedsel klaar (vers 25).",
+   "options": [
+    "Een leider volgen die alles regelt",
+    "Rusten zodra het warm wordt",
+    "Op tijd zorgen voor wat later nodig is"
+   ],
+   "answer": 2,
+   "id": "boek-spreuken_30_mc4",
+   "passage": {
+    "chapter": 30,
+    "from": 25,
+    "to": 25
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "Mieren",
+     "zorgen in de zomer voor voedsel"
+    ],
+    [
+     "Klipdassen",
+     "wonen in de rotsen"
+    ],
+    [
+     "Sprinkhanen",
+     "trekken uit zonder koning"
+    ]
+   ],
+   "exp": "Zie de verzen 25-27.",
+   "id": "boek-spreuken_30_koppel1",
+   "passage": {
+    "chapter": 30,
+    "from": 25,
+    "to": 27
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Vragen die verder wijzen",
+   "body": "Wie ten hemel is geklommen, vraagt Agur. Jezus gebruikt later een vergelijkbare gedachte en zegt dat niemand naar de hemel is opgestegen dan Hij die eruit is neergedaald.",
+   "passages": [
+    {
+     "book": "Johannes",
+     "chapter": 3,
+     "from": 13,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Agur bidt om genoeg. Wat is voor jou genoeg?"
+  }
+ ]
+}

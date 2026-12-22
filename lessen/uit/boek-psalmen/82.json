@@ -1,34 +1,312 @@
-{"title":"God roept rechters ter verantwoording","chapter":82,"book":"Psalmen","steps":[
- {"t":"info","stage":"Context","title":"Een rechtszaak in een lied","body":"Deze korte psalm tekent God als rechter in een vergadering. Hij spreekt tot machtigen die het recht krom maken. De psalm noemt hen 'goden'.","facts":[
-  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van Asaf"},
-  {"icon":"question","label":"Wie zijn zij","value":"Uitleggers denken aan menselijke rechters of aan hemelse machten"},
-  {"icon":"scroll","label":"Onderwerp","value":"Recht voor wie zwak en arm is"}]},
- {"t":"mc","stage":"Context","id":"boek-psalmen_82_context","kind":"Meerkeuze","q":"Welke rol heeft God in het beeld van deze psalm?","options":["Hij is een herder bij zijn kudde","Hij is een rechter die anderen ter verantwoording roept","Hij is een gast aan een feestmaal"],"answer":1,"exp":"God staat in de vergadering en oordeelt (82:1).","passage":{"chapter":82,"from":1,"to":1}},
- {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 82","scenes":[
-  {"title":"Hoe lang nog?","ref":"Psalm 82:1-2","icon":"crown","place":null,"visual":"none","beats":[
-   {"k":"text","text":"God staat op in een vergadering van machtigen. Hij spreekt hen streng aan."},
-   {"k":"text","text":"Zij spreken oneerlijk recht en trekken partij voor slechte mensen. God vraagt hoe lang dat nog zo doorgaat."},
-   {"k":"verse","passage":{"chapter":82,"from":2,"to":2}},
-   {"k":"ask","q":"Wat verwijt God deze machtigen?","options":["Zij bidden te weinig","Zij werken niet hard genoeg","Zij spreken oneerlijk recht en helpen de slechten"],"answer":2,"reply":"Het gaat om recht. Wie macht heeft, gebruikt die hier voor de verkeerde mensen."}]},
-  {"title":"Dit is jullie taak","ref":"Psalm 82:3-4","icon":"hand","place":null,"visual":"none","beats":[
-   {"k":"text","text":"Nu zegt God wat zij wel moeten doen. Zij moeten opkomen voor de arme, de wees en wie verdrukt wordt."},
-   {"k":"verse","passage":{"chapter":82,"from":3,"to":4}},
-   {"k":"text","text":"Een wees is een kind zonder vader. In die tijd heeft zo'n kind weinig bescherming en kan het makkelijk misbruikt worden."}]},
-  {"title":"De aarde wankelt","ref":"Psalm 82:5","icon":"warning","place":null,"visual":"none","beats":[
-   {"k":"text","text":"De machtigen begrijpen het niet. Ze lopen als het ware in het donker."},
-   {"k":"text","text":"Daardoor wankelen de fundamenten van de aarde. Zonder eerlijk recht raakt alles los te staan."},
-   {"k":"verse","passage":{"chapter":82,"from":5,"to":5}}]},
-  {"title":"Vallen als ieder mens","ref":"Psalm 82:6-8","icon":"mountain","place":null,"visual":"none","beats":[
-   {"k":"text","text":"God zegt dat Hij hen 'goden' en kinderen van de Allerhoogste heeft genoemd. Toch zullen zij sterven als gewone mensen."},
-   {"k":"text","text":"Hun hoge positie beschermt hen niet. Ook zij moeten zich tegenover God verantwoorden."},
-   {"k":"text","text":"Het lied eindigt met een gebed: dat God zelf opstaat en de aarde rechtvaardig bestuurt, want alle volken zijn van Hem."},
-   {"k":"verse","passage":{"chapter":82,"from":8,"to":8}},
-   {"k":"ask","q":"Waar vraagt de dichter aan het eind om?","options":["Dat God zelf komt oordelen over de aarde","Dat de machtigen meer aanzien krijgen","Dat hij zelf rechter mag worden"],"answer":0,"reply":"Als menselijke macht faalt, richt de dichter zijn hoop op God als rechter van alle volken."}]}]},
- {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_82_volgorde","q":"Zet de stappen van de psalm in de goede volgorde","items":["God vraagt hoe lang het onrecht duurt","God zegt wie beschermd moet worden","De machtigen zullen vallen","De dichter bidt dat God opstaat"],"exp":"Eerst de aanklacht, dan de taak, dan het oordeel en tot slot het gebed.","passage":{"chapter":82,"from":1,"to":8}},
- {"t":"read","stage":"Lezen","wise":"Lees de hele psalm en let op wie er telkens beschermd moeten worden.","passages":[{"chapter":82,"from":1,"to":8}]},
- {"t":"mc","stage":"Begrip","id":"boek-psalmen_82_zwak","kind":"Meerkeuze","q":"Voor wie moeten de machtigen vooral opkomen?","options":["Voor de rijken die veel belasting betalen","Voor de armen, wezen en verdrukten","Voor hun eigen familie en vrienden"],"answer":1,"exp":"God noemt de arme, de wees, de verdrukte en de behoeftige (82:3-4).","passage":{"chapter":82,"from":3,"to":4}},
- {"t":"mc","stage":"Begrip","id":"boek-psalmen_82_waar","kind":"Waar of onwaar","q":"Wie hoog in aanzien staat, hoeft zich volgens de psalm niet te verantwoorden.","options":["Waar","Onwaar"],"answer":1,"exp":"Ook zij die 'goden' heten, zullen sterven en vallen (82:6-7).","passage":{"chapter":82,"from":6,"to":7}},
- {"t":"mc","stage":"Begrip","id":"boek-psalmen_82_kern","kind":"Denkvraag","q":"Waarom is eerlijk recht zo belangrijk in deze psalm?","options":["Zonder recht wankelt de hele samenleving, tot de fundamenten toe","Het levert de rechters een goede naam op","Het zorgt dat er minder feesten nodig zijn"],"answer":0,"exp":"Het onrecht laat de fundamenten van de aarde wankelen (82:5).","passage":{"chapter":82,"from":5,"to":5}},
- {"t":"match","stage":"Begrip","id":"boek-psalmen_82_koppel","pairs":[["Vergadering","God oordeelt de machtigen"],["Duisternis","geen begrip van wat goed is"],["Sta op, o God","gebed om Gods oordeel"]],"exp":"Drie beelden die samen de gang van de psalm vertellen.","passage":{"chapter":82,"from":1,"to":8}},
- {"t":"info","stage":"Verdieping","title":"Jezus haalt deze psalm aan","body":"Als tegenstanders Jezus verwijten dat Hij zich Gods Zoon noemt, verwijst Hij naar vers 6. Als de Schrift mensen al 'goden' noemt, waarom is zijn woord dan lastering? Daarbij wijst Hij op zijn werken.","passages":[{"book":"Johannes","chapter":10,"from":34,"to":36}]},
- {"t":"reflect","stage":"Verdieping","q":"Waar zie jij dat iemand die zwak staat, bescherming nodig heeft?"}]}
+{
+ "title": "God roept rechters ter verantwoording",
+ "chapter": 82,
+ "book": "Psalmen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een rechtszaak in een lied",
+   "body": "Deze korte psalm tekent God als rechter in een vergadering. Hij spreekt tot machtigen die het recht krom maken. De psalm noemt hen 'goden'.",
+   "facts": [
+    {
+     "icon": "pen",
+     "label": "Van wie",
+     "value": "Boven de psalm staat de naam van Asaf"
+    },
+    {
+     "icon": "question",
+     "label": "Wie zijn zij",
+     "value": "Uitleggers denken aan menselijke rechters of aan hemelse machten"
+    },
+    {
+     "icon": "scroll",
+     "label": "Onderwerp",
+     "value": "Recht voor wie zwak en arm is"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-psalmen_82_context",
+   "kind": "Meerkeuze",
+   "q": "Welke rol heeft God in het beeld van deze psalm?",
+   "options": [
+    "Hij is een herder bij zijn kudde",
+    "Hij is een rechter die anderen ter verantwoording roept",
+    "Hij is een gast aan een feestmaal"
+   ],
+   "answer": 1,
+   "exp": "God staat in de vergadering en oordeelt (82:1).",
+   "passage": {
+    "chapter": 82,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Psalm 82",
+   "scenes": [
+    {
+     "title": "Hoe lang nog?",
+     "ref": "Psalm 82:1-2",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God staat in een vergadering van machtigen. Hij spreekt hen streng aan."
+      },
+      {
+       "k": "text",
+       "text": "Zij spreken oneerlijk recht en trekken partij voor slechte mensen. God vraagt hoe lang dat nog zo doorgaat."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 82,
+        "from": 2,
+        "to": 2
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat verwijt God deze machtigen?",
+       "options": [
+        "Zij vergeten de feestdagen",
+        "Zij brengen te weinig offers",
+        "Zij spreken oneerlijk recht en helpen de slechten"
+       ],
+       "answer": 2,
+       "reply": "Het gaat om recht. Wie macht heeft, gebruikt die hier voor de verkeerde mensen."
+      }
+     ]
+    },
+    {
+     "title": "Dit is jullie taak",
+     "ref": "Psalm 82:3-4",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu zegt God wat zij wel moeten doen. Zij moeten opkomen voor de arme, de wees en wie verdrukt wordt."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 82,
+        "from": 3,
+        "to": 4
+       }
+      },
+      {
+       "k": "text",
+       "text": "Een wees is een kind zonder ouders of vaak vooral zonder vader. In die tijd heeft zo'n kind weinig bescherming en kan het makkelijk misbruikt worden."
+      }
+     ]
+    },
+    {
+     "title": "De aarde wankelt",
+     "ref": "Psalm 82:5",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De machtigen begrijpen het niet. Ze lopen als het ware in het donker."
+      },
+      {
+       "k": "text",
+       "text": "Daardoor wankelen de fundamenten van de aarde. Zonder eerlijk recht raakt alles los te staan."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 82,
+        "from": 5,
+        "to": 5
+       }
+      }
+     ]
+    },
+    {
+     "title": "Vallen als ieder mens",
+     "ref": "Psalm 82:6-8",
+     "icon": "mountain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt dat Hij hen 'goden' en kinderen van de Allerhoogste heeft genoemd. Toch zullen zij sterven als gewone mensen."
+      },
+      {
+       "k": "text",
+       "text": "Hun hoge positie beschermt hen niet. Ook zij moeten zich tegenover God verantwoorden."
+      },
+      {
+       "k": "text",
+       "text": "Het lied eindigt met een gebed: dat God zelf opstaat en de aarde rechtvaardig bestuurt, want alle volken zijn van Hem."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 82,
+        "from": 8,
+        "to": 8
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waar vraagt de dichter aan het eind om?",
+       "options": [
+        "Dat God zelf komt oordelen over de aarde",
+        "Dat de machtigen meer aanzien krijgen",
+        "Dat hij zelf rechter mag worden"
+       ],
+       "answer": 0,
+       "reply": "Als menselijke macht faalt, richt de dichter zijn hoop op God als rechter van alle volken."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-psalmen_82_volgorde",
+   "q": "Zet de stappen van de psalm in de goede volgorde",
+   "items": [
+    "God vraagt hoe lang het onrecht duurt",
+    "God zegt wie beschermd moet worden",
+    "De machtigen zullen vallen",
+    "De dichter bidt dat God opstaat"
+   ],
+   "exp": "Eerst de aanklacht, dan de taak, dan het oordeel en tot slot het gebed.",
+   "passage": {
+    "chapter": 82,
+    "from": 1,
+    "to": 8
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees de hele psalm en let op wie er telkens beschermd moeten worden.",
+   "passages": [
+    {
+     "chapter": 82,
+     "from": 1,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_82_zwak",
+   "kind": "Meerkeuze",
+   "q": "Voor wie moeten de machtigen vooral opkomen?",
+   "options": [
+    "Voor de rijken die veel belasting betalen",
+    "Voor de armen, wezen en verdrukten",
+    "Voor hun eigen familie en vrienden"
+   ],
+   "answer": 1,
+   "exp": "God noemt de arme, de wees, de verdrukte en de behoeftige (82:3-4).",
+   "passage": {
+    "chapter": 82,
+    "from": 3,
+    "to": 4
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_82_waar",
+   "kind": "Waar of onwaar",
+   "q": "Wie hoog in aanzien staat, hoeft zich volgens de psalm niet te verantwoorden.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Ook zij die 'goden' heten, zullen sterven en vallen (82:6-7).",
+   "passage": {
+    "chapter": 82,
+    "from": 6,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_82_kern",
+   "kind": "Denkvraag",
+   "q": "Waarom is eerlijk recht zo belangrijk in deze psalm?",
+   "options": [
+    "Zonder recht wankelt de hele samenleving, tot de fundamenten toe",
+    "Het levert de rechters een goede naam op",
+    "Het zorgt dat er minder feesten nodig zijn"
+   ],
+   "answer": 0,
+   "exp": "Het onrecht laat de fundamenten van de aarde wankelen (82:5).",
+   "passage": {
+    "chapter": 82,
+    "from": 5,
+    "to": 5
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-psalmen_82_koppel",
+   "pairs": [
+    [
+     "Vergadering",
+     "God oordeelt de machtigen"
+    ],
+    [
+     "Duisternis",
+     "geen begrip van wat goed is"
+    ],
+    [
+     "Het slotgebed",
+     "gebed om Gods oordeel"
+    ]
+   ],
+   "exp": "Drie beelden die samen de gang van de psalm vertellen.",
+   "passage": {
+    "chapter": 82,
+    "from": 1,
+    "to": 8
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Jezus haalt deze psalm aan",
+   "body": "Als tegenstanders Jezus verwijten dat Hij zich Gods Zoon noemt, verwijst Hij naar vers 6. Als de Schrift mensen al 'goden' noemt, waarom is zijn woord dan lastering? Daarbij wijst Hij op zijn werken.",
+   "passages": [
+    {
+     "book": "Johannes",
+     "chapter": 10,
+     "from": 34,
+     "to": 38
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Waar zie jij dat iemand die zwak staat, bescherming nodig heeft?"
+  }
+ ]
+}

@@ -200,11 +200,11 @@
    "kind": "Meerkeuze",
    "q": "Hoe krijgt het volk water?",
    "options": [
-    "Mozes slaat met zijn staf op de rots",
     "Jozua graaft een put bij de heuvel",
-    "Er valt regen uit de wolkzuil"
+    "Er valt regen uit de wolkzuil",
+    "Mozes slaat met zijn staf op de rots"
    ],
-   "answer": 0,
+   "answer": 2,
    "exp": "God staat daar voor hem en er komt water uit de rots (vers 6).",
    "passage": {
     "chapter": 17,
@@ -237,11 +237,11 @@
    "kind": "Denkvraag",
    "q": "Wat wil de naam van het altaar zeggen?",
    "options": [
-    "Dat Israël zijn overwinning aan de HEER dankt",
     "Dat Jozua de beste strijder is",
+    "Dat Israël zijn overwinning aan de HEER dankt",
     "Dat Mozes een nieuw leger wil vormen"
    ],
-   "answer": 0,
+   "answer": 1,
    "exp": "Niet een mens krijgt de eer (vers 15).",
    "passage": {
     "chapter": 17,

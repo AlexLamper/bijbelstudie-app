@@ -1,0 +1,356 @@
+{
+ "title": "Waar wijsheid begint",
+ "chapter": 1,
+ "book": "Spreuken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een boek over leven met verstand",
+   "body": "Spreuken leert hoe je verstandig leeft: thuis, op straat en met vrienden. Wijsheid is hier niet veel weten, maar goed kunnen kiezen.",
+   "facts": [
+    {
+     "icon": "pen",
+     "label": "Van wie",
+     "value": "Vooral Salomo, ook Agur, Lemuël en 'de wijzen'"
+    },
+    {
+     "icon": "calendar",
+     "label": "Wanneer",
+     "value": "Over eeuwen verzameld; vaak denkt men dat het in of na Hizkia's tijd klaar kwam"
+    },
+    {
+     "icon": "people",
+     "label": "Voor wie",
+     "value": "Jonge mensen, maar ook wie al wijs is kan nog leren"
+    },
+    {
+     "icon": "scroll",
+     "label": "Stijl",
+     "value": "Poëzie: eerst lange lessen, later korte spreuken"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Waar ben je in het boek?",
+   "body": "Je begint bij het eerste deel: de lessen van een vader.",
+   "current": 0,
+   "parts": [
+    {
+     "icon": "family",
+     "title": "Lessen van een vader",
+     "range": "1-9",
+     "desc": "Een vader spoort zijn zoon aan om wijs te zijn."
+    },
+    {
+     "icon": "scroll",
+     "title": "Spreuken van Salomo",
+     "range": "10-22",
+     "desc": "Korte spreuken over het dagelijks leven."
+    },
+    {
+     "icon": "book",
+     "title": "Woorden der wijzen",
+     "range": "22-24",
+     "desc": "Raad van wijze mensen."
+    },
+    {
+     "icon": "pen",
+     "title": "Nog meer van Salomo",
+     "range": "25-29",
+     "desc": "Verzameld door de mannen van koning Hizkia."
+    },
+    {
+     "icon": "people",
+     "title": "Agur en Lemuël",
+     "range": "30-31",
+     "desc": "Het slot van het boek."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-spreuken_1_context",
+   "kind": "Meerkeuze",
+   "q": "Wat bedoelt Spreuken vooral met wijsheid?",
+   "options": [
+    "Heel veel feiten uit je hoofd kennen",
+    "Moeilijke raadsels sneller oplossen dan anderen",
+    "Goed kunnen kiezen in het gewone leven"
+   ],
+   "answer": 2,
+   "exp": "Wijsheid is in dit boek heel praktisch: het gaat om hoe je leeft.",
+   "passage": {
+    "chapter": 1,
+    "from": 1,
+    "to": 6
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Spreuken 1",
+   "scenes": [
+    {
+     "title": "Waarom dit boek",
+     "ref": "Spreuken 1:1-7",
+     "icon": "book",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het boek begint met zijn doel. Wie het leest, kan wijsheid leren, eerlijk worden en beter nadenken."
+      },
+      {
+       "k": "text",
+       "text": "Het is er voor beginners, die nog weinig ervaring hebben. Ook een wijs mens kan er nog van groeien."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 7,
+        "to": 7
+       }
+      },
+      {
+       "k": "text",
+       "text": "Dit vers is de sleutel van het hele boek. De HEER vrezen is niet bang wegkruipen, maar diep ontzag voor Hem hebben en Hem serieus nemen."
+      },
+      {
+       "k": "ask",
+       "q": "Waar begint volgens dit hoofdstuk de kennis?",
+       "options": [
+        "Bij ontzag voor de HEER",
+        "Bij een goede opleiding",
+        "Bij een hoge leeftijd"
+       ],
+       "answer": 0,
+       "reply": "Ontzag voor God is het startpunt. Dwazen halen daar hun neus voor op."
+      }
+     ]
+    },
+    {
+     "title": "Verkeerde vrienden",
+     "ref": "Spreuken 1:8-19",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu spreekt een vader tegen zijn zoon. Luister naar wat je vader en moeder je leren, zegt hij."
+      },
+      {
+       "k": "text",
+       "text": "Dan waarschuwt hij voor een groep die lokt: ga met ons mee, we overvallen een onschuldige en delen de buit."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 15,
+        "to": 15
+       }
+      },
+      {
+       "k": "text",
+       "text": "De vader laat zien waar dit eindigt. Wie op anderen loert om rijk te worden, zet in feite een val voor zichzelf."
+      },
+      {
+       "k": "ask",
+       "q": "Wie loopt volgens de vader uiteindelijk gevaar?",
+       "options": [
+        "Alleen hun slachtoffer",
+        "De rovers zelf",
+        "De ouders van de rovers"
+       ],
+       "answer": 1,
+       "reply": "Hun hebzucht keert zich tegen hen (1:18-19)."
+      }
+     ]
+    },
+    {
+     "title": "Wijsheid roept op straat",
+     "ref": "Spreuken 1:20-23",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan verandert het beeld. Wijsheid wordt voorgesteld als een vrouw die hardop roept."
+      },
+      {
+       "k": "text",
+       "text": "Zij zit niet verstopt in een studeerkamer. Zij staat op straten, pleinen en bij de stadspoorten, waar het drukke leven is."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 22,
+        "to": 23
+       }
+      },
+      {
+       "k": "text",
+       "text": "Zij vraagt hoelang mensen nog onnadenkend willen blijven. Wie zich omdraait en luistert, wil zij veel leren."
+      }
+     ]
+    },
+    {
+     "title": "Niet luisteren heeft gevolgen",
+     "ref": "Spreuken 1:24-33",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wijsheid heeft geroepen en haar hand uitgestoken, maar niemand lette erop. Haar raad werd weggeschoven."
+      },
+      {
+       "k": "text",
+       "text": "Als de ellende dan komt, is het te laat om haar snel nog te hulp te roepen. Mensen eten de vruchten van hun eigen keuzes."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 33,
+        "to": 33
+       }
+      },
+      {
+       "k": "text",
+       "text": "Het hoofdstuk eindigt met rust: wie luistert, hoeft niet in angst te leven."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let bij het lezen op wie er steeds aan het woord is: eerst een vader, daarna Wijsheid zelf.",
+   "passages": [
+    {
+     "chapter": 1,
+     "from": 1,
+     "to": 9
+    },
+    {
+     "chapter": 1,
+     "from": 20,
+     "to": 23
+    },
+    {
+     "chapter": 1,
+     "from": 33,
+     "to": 33
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_1_vrees",
+   "kind": "Meerkeuze",
+   "q": "Wat past het best bij 'de HEER vrezen' in dit boek?",
+   "options": [
+    "Zo weinig mogelijk aan God denken",
+    "Altijd bang zijn dat er iets ergs gebeurt",
+    "Diep ontzag hebben en Hem serieus nemen"
+   ],
+   "answer": 2,
+   "exp": "Het gaat om eerbied die je leven richting geeft.",
+   "passage": {
+    "chapter": 1,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_1_straat",
+   "kind": "Waar of onwaar",
+   "q": "In dit hoofdstuk is Wijsheid alleen te vinden voor geleerden die zich afzonderen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Zij roept juist op straat en bij de poorten, voor iedereen.",
+   "passage": {
+    "chapter": 1,
+    "from": 20,
+    "to": 21
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_1_denk",
+   "kind": "Denkvraag",
+   "q": "Vrienden willen dat je meedoet aan iets oneerlijks dat geld oplevert. Wat raadt de vader?",
+   "options": [
+    "Niet meegaan en hun weg vermijden",
+    "Meegaan, maar niet alles aannemen",
+    "Eerst kijken hoeveel het oplevert"
+   ],
+   "answer": 0,
+   "exp": "De raad is kort: ga niet mee op hun pad.",
+   "passage": {
+    "chapter": 1,
+    "from": 10,
+    "to": 15
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-spreuken_1_koppel",
+   "pairs": [
+    [
+     "De dwazen",
+     "hebben geen zin in wijsheid"
+    ],
+    [
+     "De rovers",
+     "zetten een val voor zichzelf"
+    ],
+    [
+     "Wie luistert",
+     "woont veilig en rustig"
+    ]
+   ],
+   "exp": "Vers 7, 18 en 33 laten de drie zien.",
+   "passage": {
+    "chapter": 1,
+    "from": 7,
+    "to": 33
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een vrouw als beeld",
+   "body": "Wijsheid is geen echte persoon naast anderen. De dichter geeft haar een stem, zodat je merkt dat wijsheid je aanspreekt en een antwoord vraagt. In hoofdstuk 8 en 9 komt zij terug."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Welke stemmen roepen vandaag het hardst om jouw aandacht, en welke zou je beter willen horen?"
+  }
+ ]
+}

@@ -10,7 +10,7 @@
    {"k":"text","text":"Hij noemt God zijn rots en burcht. Een burcht is een sterke plek waar je veilig bent."},
    {"k":"verse","passage":{"chapter":71,"from":3,"to":3}}]},
   {"title":"Van jongs af aan","ref":"Psalm 71:5-8","icon":"family","place":null,"visual":"none","beats":[
-   {"k":"text","text":"Zijn vertrouwen is niet nieuw. Al als jongen verwachtte hij alles van God."},
+   {"k":"text","text":"Zijn vertrouwen is niet nieuw. Al in zijn jeugd verwachtte hij alles van God."},
    {"k":"text","text":"Zelfs vanaf zijn geboorte heeft God hem gedragen. Daarom is zijn mond vol lof."},
    {"k":"verse","passage":{"chapter":71,"from":5,"to":6}},
    {"k":"ask","q":"Sinds wanneer steunt de dichter op God?","options":["Sinds kort, door deze nieuwe vijanden","Vanaf het begin van zijn leven","Sinds hij grijs haar heeft gekregen"],"answer":1,"reply":"Hij kijkt ver terug. Wat God zijn hele leven deed, geeft hem nu houvast."}]},
@@ -27,7 +27,7 @@
    {"k":"text","text":"Hij wil God danken met harp en snarenspel. Zijn lippen, zijn hele wezen en zijn tong doen mee."},
    {"k":"verse","passage":{"chapter":71,"from":23,"to":23}}]}]},
  {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_71_volgorde","q":"Zet de gedachten van de psalm in de goede volgorde","items":["Schuilen bij God als een rots","Terugdenken aan zijn jeugd","Vragen om niet verlaten te worden","Zingen met de harp"],"exp":"Van schuilen (1-3) via herinnering (5-6) en gebed (9) naar lof (22).","passage":{"chapter":71,"from":1,"to":24}},
- {"t":"read","stage":"Lezen","wise":"Let op hoe vaak jeugd en ouderdom naast elkaar staan.","passages":[{"chapter":71,"from":5,"to":18}]},
+ {"t":"read","stage":"Lezen","wise":"Onderstreep in gedachten elke keer dat het over jeugd of ouderdom gaat.","passages":[{"chapter":71,"from":5,"to":18}]},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_71_doel","kind":"Meerkeuze","q":"Wat wil de oude dichter nog graag doen?","options":["Een groot huis voor zichzelf bouwen","Aan jongere mensen over Gods kracht vertellen","Wraak nemen op wie hem bespot"],"answer":1,"exp":"Hij wil het volgende geslacht over Gods macht vertellen (71:18).","passage":{"chapter":71,"from":18,"to":18}},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_71_waar","kind":"Waar of onwaar","q":"Volgens de dichter heeft hij in zijn leven nooit ellende meegemaakt.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij zegt dat hij veel benauwdheid en kwaad heeft gezien (71:20).","passage":{"chapter":71,"from":20,"to":20}},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_71_kern","kind":"Denkvraag","q":"Wat helpt de dichter om nu te blijven vertrouwen?","options":["Wat hij zijn leven lang met God heeft meegemaakt","De zekerheid dat zijn vijanden al weg zijn","De gedachte dat hij weer jong zal worden"],"answer":0,"exp":"Hij denkt terug aan Gods trouw vanaf zijn geboorte en jeugd.","passage":{"chapter":71,"from":5,"to":17}},

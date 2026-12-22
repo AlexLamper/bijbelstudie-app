@@ -112,7 +112,7 @@
       },
       {
        "k": "text",
-       "text": "Jezus zegt dat zijn Vader hem dit heeft laten zien. Op deze rots zal Hij zijn gemeente bouwen, en de dood zal haar niet overwinnen."
+       "text": "Jezus zegt dat zijn Vader hem dit heeft laten zien. Op deze rots zal Hij zijn gemeente bouwen, en de macht van de dood zal haar niet overwinnen."
       },
       {
        "k": "verse",
@@ -169,7 +169,7 @@
       },
       {
        "k": "text",
-       "text": "Eens komt de Zoon des mensen met de heerlijkheid van zijn Vader en beloont ieder naar zijn daden."
+       "text": "Eens komt de Zoon des mensen met de heerlijkheid van zijn Vader en geeft ieder wat past bij zijn daden."
       }
      ]
     }
@@ -221,7 +221,7 @@
    "options": [
     "Petrus tegen Jezus",
     "Een farizeeër tegen de menigte",
-    "Jeremia tegen de leerlingen"
+    "Johannes de Doper tegen Herodes"
    ],
    "answer": 0,
    "exp": "Simon Petrus antwoordt op de vraag van Jezus (16:16).",
@@ -238,7 +238,7 @@
    "kind": "Denkvraag",
    "q": "Wat bedoelt Jezus met de vraag over de hele wereld winnen?",
    "options": [
-    "Dat reizen gevaarlijk is",
+    "Dat de leerlingen alle volken moeten overwinnen",
     "Dat alle bezit niet opweegt tegen het verlies van jezelf",
     "Dat zijn leerlingen rijk zullen worden"
    ],

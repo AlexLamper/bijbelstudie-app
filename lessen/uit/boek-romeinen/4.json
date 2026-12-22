@@ -1,0 +1,293 @@
+{
+ "title": "Abraham geloofde God",
+ "chapter": 4,
+ "book": "Romeinen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een voorbeeld van vroeger",
+   "body": "Paulus zei dat een mens door geloof wordt vrijgesproken. Is dat iets nieuws? Hij wijst op Abraham, de voorvader van Israël, die veel eeuwen eerder leefde.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Abraham",
+     "value": "De stamvader aan wie God een groot nageslacht beloofde"
+    },
+    {
+     "icon": "crown",
+     "label": "David",
+     "value": "De koning van Israël, hier aangehaald als tweede getuige"
+    },
+    {
+     "icon": "scroll",
+     "label": "De Schrift",
+     "value": "Voor Paulus de heilige boeken van het Oude Testament"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-romeinen_4_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom haalt Paulus juist Abraham aan?",
+   "options": [
+    "Om te bewijzen dat alleen Joden gered kunnen worden",
+    "Om te laten zien dat vrijspraak door geloof niet nieuw is",
+    "Om uit te leggen hoe je een tempel moet bouwen"
+   ],
+   "answer": 1,
+   "exp": "Het voorbeeld komt uit de Schrift zelf.",
+   "passage": {
+    "chapter": 4,
+    "from": 1,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Romeinen 4",
+   "scenes": [
+    {
+     "title": "Loon of geschenk",
+     "ref": "Romeinen 4:1-8",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Abraham geloofde God, en dat werd hem tot rechtvaardigheid gerekend. Het werd op zijn rekening gezet."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 4,
+        "from": 4,
+        "to": 5
+       }
+      },
+      {
+       "k": "text",
+       "text": "Wie werkt, krijgt loon waar hij recht op heeft. Bij God gaat het anders: Hij rekent geloof toe. Ook David noemt de mens gelukkig van wie de zonden vergeven zijn."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is het verschil met loon dat Paulus uitlegt?",
+       "options": [
+        "Loon verdien je, maar dit wordt je toegerekend",
+        "Loon krijg je later, en dit nooit",
+        "Loon is voor armen, en dit voor rijken"
+       ],
+       "answer": 0,
+       "reply": "Geloof is geen arbeid waarmee je God iets laat betalen."
+      }
+     ]
+    },
+    {
+     "title": "Eerst geloof, dan teken",
+     "ref": "Romeinen 4:9-12",
+     "icon": "calendar",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wanneer werd Abraham als rechtvaardig gerekend: voor of na zijn besnijdenis? Ervoor."
+      },
+      {
+       "k": "text",
+       "text": "De besnijdenis kwam later, als zegel: een bevestiging. Zo is hij vader van alle gelovigen, besneden of niet."
+      }
+     ]
+    },
+    {
+     "title": "De belofte",
+     "ref": "Romeinen 4:13-17",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God beloofde Abraham dat hij erfgenaam van de wereld zou zijn. Die belofte hing niet aan de wet."
+      },
+      {
+       "k": "text",
+       "text": "Daarom rust zij op geloof en genade. Zo is zij zeker voor heel zijn nageslacht. God maakt doden levend en roept wat niet bestaat."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom laat God de belofte op geloof rusten?",
+       "options": [
+        "Zodat alleen sterke mensen haar halen",
+        "Zodat zij uit genade is en vast staat",
+        "Zodat de wet strenger kan worden"
+       ],
+       "answer": 1,
+       "reply": "Hing alles aan het houden van de wet, dan zou de belofte niets meer waard zijn."
+      }
+     ]
+    },
+    {
+     "title": "Hopen tegen alles in",
+     "ref": "Romeinen 4:18-25",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Abraham was ongeveer honderd jaar, en Sara kon geen kinderen krijgen. Toch vertrouwde hij dat God kon doen wat Hij beloofde."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 4,
+        "from": 20,
+        "to": 21
+       }
+      },
+      {
+       "k": "text",
+       "text": "Paulus zegt: dit is ook voor ons geschreven, die geloven in God die Jezus opwekte. Jezus werd overgeleverd om onze zonden en opgewekt tot onze vrijspraak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-romeinen_4_volgorde",
+   "q": "Zet de redenering in de goede volgorde",
+   "items": [
+    "Abraham geloofde, en dat werd hem gerekend",
+    "Dat gebeurde al vóór zijn besnijdenis",
+    "De belofte rust op geloof en niet op de wet",
+    "Dit is ook geschreven voor wie nu gelooft"
+   ],
+   "exp": "Paulus gaat van Abrahams geloof naar de lezers van zijn brief.",
+   "passage": {
+    "chapter": 4,
+    "from": 1,
+    "to": 25
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op wat Abraham wel onder ogen zag, en op wie hij toch bleef vertrouwen.",
+   "passages": [
+    {
+     "chapter": 4,
+     "from": 18,
+     "to": 25
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_4_teken",
+   "kind": "Meerkeuze",
+   "q": "Wat was de besnijdenis voor Abraham?",
+   "options": [
+    "De voorwaarde om te mogen geloven",
+    "Een straf omdat hij had getwijfeld",
+    "Een zegel op wat hij al door geloof had"
+   ],
+   "answer": 2,
+   "exp": "Het teken kwam na het geloof.",
+   "passage": {
+    "chapter": 4,
+    "from": 10,
+    "to": 11
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_4_vader",
+   "kind": "Meerkeuze",
+   "q": "Voor wie is Abraham volgens Paulus een vader?",
+   "options": [
+    "Alleen voor wie van hem afstamt",
+    "Voor allen die geloven, besneden of niet",
+    "Alleen voor de mensen in Rome"
+   ],
+   "answer": 1,
+   "exp": "Wie in zijn voetsporen gaat, hoort erbij.",
+   "passage": {
+    "chapter": 4,
+    "from": 11,
+    "to": 16
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_4_hoop",
+   "kind": "Denkvraag",
+   "q": "Waarop rustte het vertrouwen van Abraham?",
+   "options": [
+    "Dat God machtig is te doen wat Hij belooft",
+    "Dat hij zelf nog jong en sterk genoeg was",
+    "Dat zijn buren hem zouden helpen"
+   ],
+   "answer": 0,
+   "exp": "Zijn eigen lichaam gaf geen reden tot hoop. God wel.",
+   "passage": {
+    "chapter": 4,
+    "from": 19,
+    "to": 21
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-romeinen_4_koppel",
+   "pairs": [
+    [
+     "Abraham",
+     "geloofde de belofte"
+    ],
+    [
+     "David",
+     "spreekt over vergeven zonden"
+    ],
+    [
+     "Jezus",
+     "is opgewekt uit de doden"
+    ]
+   ],
+   "exp": "Zie vers 3, de verzen 6 tot 8 en vers 24.",
+   "passage": {
+    "chapter": 4,
+    "from": 3,
+    "to": 24
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Onder de sterrenhemel",
+   "body": "Het verhaal waar Paulus op wijst, staat in Genesis. God brengt Abram naar buiten en laat hem de sterren zien: zo talrijk zal zijn nageslacht zijn. Abram heeft dan nog geen kind, en toch gelooft hij God.",
+   "passages": [
+    {
+     "book": "Genesis",
+     "chapter": 15,
+     "from": 5,
+     "to": 6
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Abraham zag de moeilijkheid en vertrouwde toch. Wanneer heb jij iets vertrouwd terwijl de feiten tegen leken te zitten?"
+  }
+ ]
+}

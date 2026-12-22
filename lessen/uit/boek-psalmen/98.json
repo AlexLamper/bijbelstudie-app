@@ -1,33 +1,308 @@
-{"title":"Juichen met harp en hoorn","chapter":98,"book":"Psalmen","steps":[
- {"t":"info","stage":"Context","title":"Een feest van drie kringen","body":"Het lied begint bij Gods redding van Israël. Dan mag de hele aarde muziek maken, en ten slotte doen zee, rivieren en bergen mee.","facts":[
-  {"icon":"scroll","label":"Soort lied","value":"Een loflied zonder klacht"},
-  {"icon":"star","label":"Muziek","value":"Harp, trompetten, hoorn en zang"},
-  {"icon":"crown","label":"God","value":"Koning die komt om te oordelen"}]},
- {"t":"mc","stage":"Context","id":"boek-psalmen_98_context","kind":"Meerkeuze","q":"Waarom moet er volgens het begin een nieuw lied klinken?","options":["Omdat God wonderen heeft gedaan","Omdat de oude liederen verboden zijn","Omdat er een nieuwe zanger is"],"answer":0,"exp":"God heeft wonderen gedaan en redding gebracht (98:1).","passage":{"chapter":98,"from":1,"to":1}},
- {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 98","scenes":[
-  {"title":"Redding die gezien is","ref":"Psalm 98:1-3","icon":"hand","place":null,"visual":"none","beats":[
-   {"k":"text","text":"Gods sterke rechterarm, een beeld voor zijn kracht, heeft redding gebracht."},
-   {"k":"text","text":"Hij deed dat openlijk: de volken konden het zien. Hij is zijn liefde en trouw voor Israël niet vergeten."},
-   {"k":"verse","passage":{"chapter":98,"from":3,"to":3}},
-   {"k":"ask","q":"Wat heeft God niet vergeten?","options":["De fouten van de andere volken","Zijn liefde en trouw voor Israël","De namen van de muzikanten"],"answer":1,"reply":"Zijn redding komt voort uit trouw. En de hele aarde mag het zien."}]},
-  {"title":"Alle instrumenten","ref":"Psalm 98:4-6","icon":"star","place":null,"visual":"none","beats":[
-   {"k":"text","text":"Nu wordt de hele aarde dirigent en koor tegelijk. Juich, zing en speel."},
-   {"k":"verse","passage":{"chapter":98,"from":5,"to":6}},
-   {"k":"text","text":"Harp, trompetten en hoorn klinken voor de Koning, de HEER."}]},
-  {"title":"Klappende rivieren","ref":"Psalm 98:7-8","icon":"water","place":null,"visual":"none","beats":[
-   {"k":"text","text":"Ook de natuur krijgt een partij. De zee mag bulderen met alles wat erin leeft."},
-   {"k":"text","text":"De rivieren klappen in hun handen en de bergen juichen samen."},
-   {"k":"verse","passage":{"chapter":98,"from":8,"to":8}}]},
-  {"title":"De rechter komt","ref":"Psalm 98:9","icon":"crown","place":null,"visual":"none","beats":[
-   {"k":"text","text":"Al die vreugde heeft een reden: God komt om de aarde te richten, dat is: recht spreken en besturen."},
-   {"k":"text","text":"Hij doet dat rechtvaardig en eerlijk voor alle volken."},
-   {"k":"verse","passage":{"chapter":98,"from":9,"to":9}},
-   {"k":"ask","q":"Hoe zal God de volken oordelen?","options":["Met voorkeur voor de rijksten","Zonder naar hun daden te kijken","Rechtvaardig en eerlijk"],"answer":2,"reply":"Dat maakt zijn komst goed nieuws, vooral voor wie nu onrecht lijdt."}]}]},
- {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_98_volgorde","q":"Wie juicht wanneer? Zet in de volgorde van de psalm","items":["Gods redding wordt bekend","De aarde maakt muziek","Zee en rivieren doen mee","God komt als rechter"],"exp":"De kring van de vreugde wordt steeds groter.","passage":{"chapter":98,"from":1,"to":9}},
- {"t":"read","stage":"Lezen","wise":"Probeer bij het lezen de instrumenten en geluiden voor je te horen.","passages":[{"chapter":98,"from":1,"to":9}]},
- {"t":"mc","stage":"Begrip","id":"boek-psalmen_98_zien","kind":"Meerkeuze","q":"Wie hebben Gods redding gezien, volgens het lied?","options":["Alleen de zangers in de tempel","Alle einden van de aarde","Alleen de vijanden"],"answer":1,"exp":"Het heil is tot aan de einden van de aarde gezien (98:3).","passage":{"chapter":98,"from":2,"to":3}},
- {"t":"mc","stage":"Begrip","id":"boek-psalmen_98_waar","kind":"Waar of onwaar","q":"Als de psalm zegt dat rivieren klappen, is dat beeldtaal voor grote vreugde.","options":["Waar","Onwaar"],"answer":0,"exp":"Rivieren hebben geen handen. De dichter schildert hoe alles blij is (98:8).","passage":{"chapter":98,"from":8,"to":8}},
- {"t":"mc","stage":"Begrip","id":"boek-psalmen_98_kern","kind":"Denkvraag","q":"Waarom is dit een lied vol vreugde en niet vol angst, al komt er een rechter?","options":["Omdat de Rechter eerlijk is en zijn trouw toont","Omdat er toch geen oordeel zal komen","Omdat alleen de bergen beoordeeld worden"],"answer":0,"exp":"Zijn oordeel is rechtvaardig en komt van de God die redt (98:3, 9).","passage":{"chapter":98,"from":9,"to":9}},
- {"t":"match","stage":"Begrip","id":"boek-psalmen_98_koppel","pairs":[["Rechterhand","Gods kracht om te redden"],["Trompetten","eer voor de Koning"],["Richten","recht spreken en besturen"]],"exp":"Redding, lofzang en recht.","passage":{"chapter":98,"from":1,"to":9}},
- {"t":"info","stage":"Verdieping","title":"Maria zingt in dezelfde taal","body":"Als Maria de geboorte van Jezus verwacht, zingt zij dat God aan zijn barmhartigheid denkt en Israël helpt. Haar woorden lijken sterk op vers 3.","passages":[{"book":"Lukas","chapter":1,"from":54,"to":55}]},
- {"t":"reflect","stage":"Verdieping","q":"Welk geluid of welke muziek past voor jou bij echte blijdschap?"}]}
+{
+ "title": "Juichen met harp en hoorn",
+ "chapter": 98,
+ "book": "Psalmen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een feest van drie kringen",
+   "body": "Het lied begint bij Gods redding van Israël. Dan mag de hele aarde muziek maken, en ten slotte doen zee, rivieren en bergen mee.",
+   "facts": [
+    {
+     "icon": "scroll",
+     "label": "Soort lied",
+     "value": "Een loflied zonder klacht"
+    },
+    {
+     "icon": "star",
+     "label": "Muziek",
+     "value": "Harp, trompetten, hoorn en zang"
+    },
+    {
+     "icon": "crown",
+     "label": "God",
+     "value": "Koning die komt om te oordelen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-psalmen_98_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom moet er volgens het begin een nieuw lied klinken?",
+   "options": [
+    "Omdat God wonderen heeft gedaan",
+    "Omdat de oude liederen verboden zijn",
+    "Omdat er een nieuwe zanger is"
+   ],
+   "answer": 0,
+   "exp": "God heeft wonderen gedaan en redding gebracht (98:1).",
+   "passage": {
+    "chapter": 98,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Psalm 98",
+   "scenes": [
+    {
+     "title": "Redding die gezien is",
+     "ref": "Psalm 98:1-3",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Gods sterke rechterarm, een beeld voor zijn kracht, heeft redding gebracht."
+      },
+      {
+       "k": "text",
+       "text": "Hij deed dat openlijk: de volken konden het zien. Hij is zijn liefde en trouw voor Israël niet vergeten."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 98,
+        "from": 3,
+        "to": 3
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat heeft God niet vergeten?",
+       "options": [
+        "De fouten van de andere volken",
+        "Zijn liefde en trouw voor Israël",
+        "De offers van de priesters"
+       ],
+       "answer": 1,
+       "reply": "Zijn redding komt voort uit trouw. En de hele aarde mag het zien."
+      }
+     ]
+    },
+    {
+     "title": "Alle instrumenten",
+     "ref": "Psalm 98:4-6",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu mag de hele aarde meedoen. Juich, zing en speel."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 98,
+        "from": 5,
+        "to": 6
+       }
+      },
+      {
+       "k": "text",
+       "text": "Harp, trompetten en hoorn klinken voor de Koning, de HEER."
+      }
+     ]
+    },
+    {
+     "title": "Klappende rivieren",
+     "ref": "Psalm 98:7-8",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ook de natuur krijgt een partij. De zee mag bulderen met alles wat erin leeft."
+      },
+      {
+       "k": "text",
+       "text": "De rivieren klappen in hun handen en de bergen juichen samen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 98,
+        "from": 8,
+        "to": 8
+       }
+      }
+     ]
+    },
+    {
+     "title": "De rechter komt",
+     "ref": "Psalm 98:9",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Al die vreugde heeft een reden: God komt om de aarde te richten, dat is: recht spreken en besturen."
+      },
+      {
+       "k": "text",
+       "text": "Hij doet dat rechtvaardig en eerlijk voor alle volken."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 98,
+        "from": 9,
+        "to": 9
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Hoe zal God de volken oordelen?",
+       "options": [
+        "Met voorkeur voor de rijksten",
+        "Zonder naar hun daden te kijken",
+        "Rechtvaardig en eerlijk"
+       ],
+       "answer": 2,
+       "reply": "Dat maakt zijn komst goed nieuws, vooral voor wie nu onrecht lijdt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-psalmen_98_volgorde",
+   "q": "Wie juicht wanneer? Zet in de volgorde van de psalm",
+   "items": [
+    "Gods redding wordt bekend",
+    "De aarde maakt muziek",
+    "Zee en rivieren doen mee",
+    "God komt als rechter"
+   ],
+   "exp": "De kring van de vreugde wordt steeds groter.",
+   "passage": {
+    "chapter": 98,
+    "from": 1,
+    "to": 9
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Probeer bij het lezen de instrumenten en geluiden voor je te horen.",
+   "passages": [
+    {
+     "chapter": 98,
+     "from": 1,
+     "to": 9
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_98_zien",
+   "kind": "Meerkeuze",
+   "q": "Wie hebben Gods redding gezien, volgens het lied?",
+   "options": [
+    "Alleen de zangers in de tempel",
+    "Alle einden van de aarde",
+    "Alleen de vijanden"
+   ],
+   "answer": 1,
+   "exp": "Het heil is tot aan de einden van de aarde gezien (98:3).",
+   "passage": {
+    "chapter": 98,
+    "from": 2,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_98_waar",
+   "kind": "Waar of onwaar",
+   "q": "Als de psalm zegt dat rivieren klappen, is dat beeldtaal voor grote vreugde.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Rivieren hebben geen handen. De dichter schildert hoe alles blij is (98:8).",
+   "passage": {
+    "chapter": 98,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_98_kern",
+   "kind": "Denkvraag",
+   "q": "Wat laat de weg van Israël naar de hele aarde en de natuur zien?",
+   "options": [
+    "De vreugde om Gods redding wordt steeds groter",
+    "Israël mag aan het slot niet meer meedoen",
+    "Alleen de natuur kan God echt prijzen"
+   ],
+   "answer": 0,
+   "exp": "Het begint bij Israël, gaat naar de hele aarde en dan naar zee, rivieren en bergen (98:3-8).",
+   "passage": {
+    "chapter": 98,
+    "from": 3,
+    "to": 8
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-psalmen_98_koppel",
+   "pairs": [
+    [
+     "Rechterhand",
+     "Gods kracht om te redden"
+    ],
+    [
+     "Trompetten",
+     "eer voor de Koning"
+    ],
+    [
+     "Richten",
+     "recht spreken en besturen"
+    ]
+   ],
+   "exp": "Redding, lofzang en recht.",
+   "passage": {
+    "chapter": 98,
+    "from": 1,
+    "to": 9
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Maria zingt in dezelfde taal",
+   "body": "Als Maria de geboorte van Jezus verwacht, zingt zij dat God aan zijn barmhartigheid denkt en Israël helpt. Haar woorden lijken sterk op vers 3.",
+   "passages": [
+    {
+     "book": "Lukas",
+     "chapter": 1,
+     "from": 54,
+     "to": 55
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Welk geluid of welke muziek past voor jou bij echte blijdschap?"
+  }
+ ]
+}

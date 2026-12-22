@@ -1,0 +1,291 @@
+{
+ "title": "De dwaas, de luiaard en de tong",
+ "chapter": 26,
+ "book": "Spreuken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Drie figuren",
+   "body": "Dit hoofdstuk tekent drie soorten gedrag, vaak met humor in de beelden. De dwaas is in Spreuken niet dom: hij wil niet leren.",
+   "facts": [
+    {
+     "icon": "question",
+     "label": "Dwaas",
+     "value": "Iemand die niet naar raad wil luisteren"
+    },
+    {
+     "icon": "house",
+     "label": "Luiaard",
+     "value": "Iemand die werk uit de weg gaat"
+    },
+    {
+     "icon": "warning",
+     "label": "Roddelaar",
+     "value": "Iemand die kwaad over anderen rondvertelt"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Wat bedoelt Spreuken met een dwaas?",
+   "exp": "Een dwaas is iemand die niet naar raad luistert. Het gaat niet om verstand of opleiding.",
+   "options": [
+    "Iemand die niet naar school is geweest",
+    "Iemand die grapjes maakt",
+    "Iemand die niet wil leren"
+   ],
+   "answer": 2,
+   "id": "boek-spreuken_26_mc1",
+   "passage": {
+    "chapter": 26,
+    "from": 1,
+    "to": 12
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Spreuken 26",
+   "scenes": [
+    {
+     "title": "Eer past de dwaas niet",
+     "ref": "Spreuken 26:1-12",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Sneeuw in de zomer hoort niet. Zo past eer niet bij een dwaas."
+      },
+      {
+       "k": "text",
+       "text": "Een zweep is er voor het paard, een toom voor de ezel en een stok voor de rug van de dwaas."
+      },
+      {
+       "k": "text",
+       "text": "Dan komen twee spreuken die elkaar lijken tegen te spreken."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 26,
+        "from": 4,
+        "to": 5
+       }
+      },
+      {
+       "k": "text",
+       "text": "Soms moet je niet antwoorden, anders ga je net zo doen. Soms juist wel, anders denkt de dwaas dat hij gelijk heeft. Je moet per keer kiezen."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom staan deze twee adviezen naast elkaar?",
+       "options": [
+        "Wat wijs is, hangt af van de situatie",
+        "De schrijver weet niet wat hij vindt",
+        "Het eerste geldt alleen voor koningen"
+       ],
+       "answer": 0,
+       "reply": "Wijsheid is geen vast trucje. Je kijkt wat dit moment vraagt."
+      }
+     ]
+    },
+    {
+     "title": "Nog erger dan een dwaas",
+     "ref": "Spreuken 26:12",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Na al die harde woorden over dwazen volgt een verrassing."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 26,
+        "from": 12,
+        "to": 12
+       }
+      },
+      {
+       "k": "text",
+       "text": "Wie zichzelf heel wijs vindt, staat er nog slechter voor. Die persoon denkt dat hij niets meer hoeft te leren."
+      }
+     ]
+    },
+    {
+     "title": "De luiaard op zijn bed",
+     "ref": "Spreuken 26:13-16",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De luiaard zegt dat er een leeuw op straat loopt. Zo hoeft hij niet naar buiten."
+      },
+      {
+       "k": "text",
+       "text": "Hij draait in zijn bed zoals een deur om haar scharnier: veel beweging, maar hij komt niet vooruit."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is de leeuw op straat?",
+       "options": [
+        "Een echt gevaar waar hij voor vlucht",
+        "Een smoes om niet aan het werk te gaan",
+        "Een beeld voor een strenge koning"
+       ],
+       "answer": 1,
+       "reply": "Hij verzint een reden om binnen te blijven."
+      }
+     ]
+    },
+    {
+     "title": "Vuur en roddel",
+     "ref": "Spreuken 26:17-28",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Je met andermans ruzie bemoeien is als een hond bij de oren grijpen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 26,
+        "from": 20,
+        "to": 20
+       }
+      },
+      {
+       "k": "text",
+       "text": "Zonder hout gaat een vuur uit. Zonder roddelaar stopt de ruzie ook. En wie haat verbergt achter mooie woorden, wordt vroeg of laat ontdekt."
+      },
+      {
+       "k": "text",
+       "text": "Wie een kuil graaft voor een ander, valt er zelf in."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek bij elk beeld het gedrag dat erbij hoort.",
+   "passages": [
+    {
+     "chapter": 26,
+     "from": 13,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wat gebeurt er met ruzie als niemand meer roddelt?",
+   "exp": "Vers 20 vergelijkt de ruzie met een vuur dat geen hout meer krijgt.",
+   "options": [
+    "Ze gaat in het geheim gewoon door",
+    "Ze komt voor de koning te liggen",
+    "Ze dooft, als een vuur zonder hout"
+   ],
+   "answer": 2,
+   "id": "boek-spreuken_26_mc2",
+   "passage": {
+    "chapter": 26,
+    "from": 20,
+    "to": 21
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Denkvraag",
+   "q": "Iemand zegt na een gemene streek dat het maar een grap was. Hoe kijkt Spreuken daarnaar?",
+   "exp": "Wie zijn naaste bedriegt en dan zegt dat het een grapje was, is als iemand die met dodelijke pijlen schiet (vers 18-19).",
+   "options": [
+    "Dat maakt het bedrog niet onschuldig",
+    "Dan is er niets meer aan de hand",
+    "Dat mag als beiden erom kunnen lachen"
+   ],
+   "answer": 0,
+   "id": "boek-spreuken_26_mc3",
+   "passage": {
+    "chapter": 26,
+    "from": 18,
+    "to": 19
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wat gebeurt er met wie een kuil graaft voor een ander?",
+   "exp": "Vers 27: kwaad komt terug bij wie het bedenkt.",
+   "options": [
+    "Hij wordt door de koning geprezen",
+    "Hij valt er zelf in",
+    "Hij blijft altijd verborgen"
+   ],
+   "answer": 1,
+   "id": "boek-spreuken_26_mc4",
+   "passage": {
+    "chapter": 26,
+    "from": 27,
+    "to": 27
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "Zweep",
+     "voor het paard"
+    ],
+    [
+     "Toom",
+     "voor de ezel"
+    ],
+    [
+     "Stok",
+     "voor de rug van de dwaas"
+    ]
+   ],
+   "exp": "Vers 3 zet de drie naast elkaar.",
+   "id": "boek-spreuken_26_koppel1",
+   "passage": {
+    "chapter": 26,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Spreuken zijn geen rekensom",
+   "body": "De verzen 4 en 5 laten zien hoe je dit boek leest. Een spreuk is een vuistregel voor een bepaalde situatie. Wijs ben je als je weet welke regel nu past."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wanneer is zwijgen voor jou wijzer dan antwoorden, en wanneer juist niet?"
+  }
+ ]
+}

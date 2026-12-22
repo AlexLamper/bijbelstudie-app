@@ -33,11 +33,11 @@
    "kind": "Meerkeuze",
    "q": "Wie is Jethro?",
    "options": [
-    "De schoonvader van Mozes",
     "Een legeraanvoerder van Amalek",
+    "De schoonvader van Mozes",
     "De broer van Aäron"
    ],
-   "answer": 0,
+   "answer": 1,
    "exp": "In hoofdstuk 2 en 3 woonde Mozes bij hem in Midian.",
    "passage": {
     "chapter": 18,
@@ -195,11 +195,11 @@
    "kind": "Meerkeuze",
    "q": "Wat is volgens Jethro het probleem?",
    "options": [
-    "De taak is te zwaar om alleen te doen",
     "Mozes kent de wetten van God niet",
-    "Het volk heeft te weinig vragen"
+    "Het volk heeft te weinig vragen",
+    "De taak is te zwaar om alleen te doen"
    ],
-   "answer": 0,
+   "answer": 2,
    "exp": "Mozes en het volk zullen er moe van worden (vers 18).",
    "passage": {
     "chapter": 18,

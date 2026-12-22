@@ -213,11 +213,11 @@
    "kind": "Meerkeuze",
    "q": "Wat gebeurt er als mensen manna tot de volgende dag bewaren, op een gewone dag?",
    "options": [
-    "Het gaat stinken en er komen wormen in",
     "Het wordt vanzelf twee keer zoveel",
-    "Het verandert in kwartels"
+    "Het verandert in kleine vogels",
+    "Het gaat stinken en er komen wormen in"
    ],
-   "answer": 0,
+   "answer": 2,
    "exp": "Alleen voor de sabbat blijft het goed (vers 20 en 24).",
    "passage": {
     "chapter": 16,

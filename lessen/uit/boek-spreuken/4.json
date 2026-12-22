@@ -1,0 +1,314 @@
+{
+ "title": "Bewaak je hart",
+ "chapter": 4,
+ "book": "Spreuken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Van vader op zoon",
+   "body": "Hier vertelt de vader wat hij zelf als kind van zijn vader hoorde. Wijsheid wordt doorgegeven van generatie op generatie.",
+   "facts": [
+    {
+     "icon": "family",
+     "label": "Drie generaties",
+     "value": "Grootvader, vader en zoon"
+    },
+    {
+     "icon": "road",
+     "label": "Sleutelbeeld",
+     "value": "Een weg of pad: zo leef je van dag tot dag"
+    },
+    {
+     "icon": "heart",
+     "label": "Hart",
+     "value": "In de Bijbel ook de plek van denken en kiezen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-spreuken_4_context",
+   "kind": "Meerkeuze",
+   "q": "Wat bedoelt de Bijbel vaak met het hart?",
+   "options": [
+    "De plek van waaruit je denkt, voelt en kiest",
+    "Alleen de plek van verliefde gevoelens",
+    "Alleen de spier die je bloed rondpompt"
+   ],
+   "answer": 0,
+   "exp": "Het hart is het binnenste van de mens, ook het denken en willen.",
+   "passage": {
+    "chapter": 4,
+    "from": 21,
+    "to": 23
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Spreuken 4",
+   "scenes": [
+    {
+     "title": "Wat ik zelf hoorde",
+     "ref": "Spreuken 4:1-6",
+     "icon": "family",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De vader spreekt zijn kinderen aan. Ik was ook eens een zoon, zegt hij, jong en geliefd bij mijn moeder."
+      },
+      {
+       "k": "text",
+       "text": "Mijn vader leerde mij: houd mijn woorden vast en leef."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 4,
+        "from": 6,
+        "to": 6
+       }
+      },
+      {
+       "k": "text",
+       "text": "Wijsheid wordt voorgesteld als iemand die je beschermt, als je haar liefhebt."
+      }
+     ]
+    },
+    {
+     "title": "Het belangrijkste",
+     "ref": "Spreuken 4:7-9",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De grootvader zei iets verrassend eenvoudigs: begin ermee om wijsheid te verwerven, wat het ook kost."
+      },
+      {
+       "k": "text",
+       "text": "Wie haar hoog houdt, wordt door haar geëerd. Zij zet als het ware een mooie kroon op zijn hoofd."
+      },
+      {
+       "k": "ask",
+       "q": "Van wie had de vader deze les over wijsheid?",
+       "options": [
+        "Van een vreemde koning",
+        "Van zijn eigen vader",
+        "Van zijn jonge zoon"
+       ],
+       "answer": 1,
+       "reply": "De les komt uit zijn eigen opvoeding (4:3-4)."
+      }
+     ]
+    },
+    {
+     "title": "Licht en donker",
+     "ref": "Spreuken 4:10-19",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu zijn er twee paden. Op het pad van de wijsheid struikel je niet, ook niet als je hard loopt."
+      },
+      {
+       "k": "text",
+       "text": "Het andere pad moet je niet eens op gaan. Loop eromheen. De mensen daar kunnen niet slapen zonder kwaad te doen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 4,
+        "from": 18,
+        "to": 19
+       }
+      },
+      {
+       "k": "text",
+       "text": "Het goede pad is als de ochtend: het wordt steeds lichter. Op het andere pad weet je niet waarover je valt."
+      },
+      {
+       "k": "ask",
+       "q": "Waarmee wordt het pad van rechtvaardigen vergeleken?",
+       "options": [
+        "Met een berg die niemand kan beklimmen",
+        "Met een rivier die steeds dieper wordt",
+        "Met licht dat steeds helderder wordt"
+       ],
+       "answer": 2,
+       "reply": "Zoals de dageraad overgaat in volle dag (4:18)."
+      }
+     ]
+    },
+    {
+     "title": "Van hart tot voeten",
+     "ref": "Spreuken 4:20-27",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het slot gaat als het ware je lichaam langs: oren, ogen, hart, mond en voeten."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 4,
+        "from": 23,
+        "to": 23
+       }
+      },
+      {
+       "k": "text",
+       "text": "Alles in je leven stroomt daaruit voort, zoals water uit een bron."
+      },
+      {
+       "k": "text",
+       "text": "Spreek niet vals, kijk recht vooruit, denk na over waar je je voet zet en buig niet af naar het kwaad."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom moet je vooral je hart bewaken?",
+       "options": [
+        "Omdat daaruit je hele leven voortkomt",
+        "Omdat niemand anders het mag kennen",
+        "Omdat gevoelens altijd verkeerd zijn"
+       ],
+       "answer": 0,
+       "reply": "Wat vanbinnen leeft, bepaalt wat je zegt en doet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Tel bij vers 20-27 de lichaamsdelen. Elk heeft zijn eigen taak.",
+   "passages": [
+    {
+     "chapter": 4,
+     "from": 3,
+     "to": 9
+    },
+    {
+     "chapter": 4,
+     "from": 18,
+     "to": 27
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_4_paden",
+   "kind": "Meerkeuze",
+   "q": "Wat raadt de vader aan bij het pad van de bozen?",
+   "options": [
+    "Er lopen om de mensen te veranderen",
+    "Er niet op gaan, maar eromheen lopen",
+    "Er even kijken en dan beslissen"
+   ],
+   "answer": 1,
+   "exp": "De vader stapelt de woorden op: mijd het, ga voorbij.",
+   "passage": {
+    "chapter": 4,
+    "from": 14,
+    "to": 15
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_4_denk",
+   "kind": "Denkvraag",
+   "q": "Je merkt dat jaloezie in je groeit. Welke raad past daarbij?",
+   "options": [
+    "Alleen zorgen dat niemand het aan je ziet",
+    "Wachten tot het vanzelf in daden uitkomt",
+    "Aandacht geven aan wat er in je hart gebeurt"
+   ],
+   "answer": 2,
+   "exp": "Vers 23 begint bij de bron, niet bij de buitenkant.",
+   "passage": {
+    "chapter": 4,
+    "from": 23,
+    "to": 23
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_4_start",
+   "kind": "Waar of onwaar",
+   "q": "In dit hoofdstuk is wijsheid iets waar je pas op hoge leeftijd aan begint.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "De les is juist aan kinderen gericht: begin ermee en laat niet los.",
+   "passage": {
+    "chapter": 4,
+    "from": 1,
+    "to": 7
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-spreuken_4_koppel",
+   "pairs": [
+    [
+     "Je mond",
+     "geen verdraaide woorden spreken"
+    ],
+    [
+     "Je ogen",
+     "recht vooruit kijken"
+    ],
+    [
+     "Je voeten",
+     "niet afbuigen naar het kwaad"
+    ]
+   ],
+   "exp": "Het slot van het hoofdstuk loopt je hele lichaam langs.",
+   "passage": {
+    "chapter": 4,
+    "from": 24,
+    "to": 27
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Wat je doorgeeft",
+   "body": "De vader bedenkt niet alles zelf. Hij geeft door wat hij ontving. In Israël was het gezin de eerste plek waar kinderen over God en het goede leven leerden.",
+   "passages": [
+    {
+     "book": "Deuteronomium",
+     "chapter": 6,
+     "from": 6,
+     "to": 7
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Welke wijze raad heb jij van iemand ouder dan jij gekregen, en zou je die doorgeven?"
+  }
+ ]
+}

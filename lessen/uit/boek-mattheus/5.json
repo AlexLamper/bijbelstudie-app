@@ -22,7 +22,7 @@
    {"k":"verse","passage":{"chapter":5,"from":16,"to":16}}]},
   {"title":"De wet vervullen","ref":"Mattheüs 5:17-20","icon":"scroll","place":null,"visual":"none","beats":[
    {"k":"text","text":"Jezus schaft de wet en de profeten niet af. Hij komt om ze te vervullen, dat wil zeggen: tot hun volle doel te brengen."},
-   {"k":"text","text":"Het goede moet verder gaan dan bij schriftgeleerden en farizeeën, die bekend stonden om hun strenge leven."}]},
+   {"k":"text","text":"Het goede dat zijn leerlingen doen, moet verder gaan dan dat van schriftgeleerden en farizeeën, die bekend stonden om hun strenge leven."}]},
   {"title":"Tot in het hart","ref":"Mattheüs 5:21-37","icon":"search","place":null,"visual":"none","beats":[
    {"k":"text","text":"Jezus noemt oude geboden en zegt dan: maar Ik zeg u. Niet alleen moord is kwaad, ook woede en schelden."},
    {"k":"verse","passage":{"chapter":5,"from":23,"to":24}},
@@ -37,5 +37,5 @@
  {"t":"mc","stage":"Begrip","id":"boek-mattheus_5_wet","kind":"Waar of onwaar","q":"Jezus zegt dat Hij gekomen is om de wet af te schaffen.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij komt juist om de wet en de profeten te vervullen (5:17).","passage":{"chapter":5,"from":17,"to":17}},
  {"t":"mc","stage":"Begrip","id":"boek-mattheus_5_vijand","kind":"Meerkeuze","q":"Hoe moet je volgens Jezus met vijanden omgaan?","options":["Liefhebben en voor hen bidden","Zo veel mogelijk vermijden","Op dezelfde manier terugdoen"],"answer":0,"exp":"Zo lijk je op de Vader, die goed is voor iedereen (5:44-45).","passage":{"chapter":5,"from":44,"to":45}},
  {"t":"match","stage":"Begrip","id":"boek-mattheus_5_koppel","pairs":[["Die treuren","zullen getroost worden"],["De barmhartigen","ontvangen barmhartigheid"],["De reinen van hart","zullen God zien"]],"exp":"Bij elke zaligspreking hoort een belofte (4, 7, 8).","passage":{"chapter":5,"from":4,"to":8}},
- {"t":"info","stage":"Verdieping","title":"Volmaakt?","body":"Jezus vraagt om volmaakt te zijn zoals de Vader. In dit verband gaat het om liefde die niemand uitsluit. Christenen lezen de Bergrede als richting voor het leven, en ook als spiegel die laat zien hoe zij genade nodig hebben.","passages":[{"book":"Lukas","chapter":6,"from":36,"to":36}]},
+ {"t":"info","stage":"Verdieping","title":"Volmaakt?","body":"Jezus vraagt om volmaakt te zijn zoals de Vader. In dit verband gaat het om liefde die niemand uitsluit. Christenen lezen dit verschillend. Velen zien de Bergrede als richting voor het leven, en ook als spiegel die laat zien hoe zij genade nodig hebben.","passages":[{"book":"Lukas","chapter":6,"from":36,"to":36}]},
  {"t":"reflect","stage":"Verdieping","q":"Welke uitspraak van Jezus uit dit hoofdstuk vind jij het moeilijkst, en waarom?"}]}

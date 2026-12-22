@@ -1,0 +1,344 @@
+{
+ "title": "Een levend offer",
+ "chapter": 12,
+ "book": "Romeinen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Nu het dagelijks leven",
+   "body": "Elf hoofdstukken lang legde Paulus uit wat God deed. Met het woordje 'dan' begint het praktische deel: als dat waar is, hoe leef je dan?",
+   "facts": [
+    {
+     "icon": "cross",
+     "label": "Offer",
+     "value": "In de tempel werden dieren geofferd; Paulus bedoelt je hele leven"
+    },
+    {
+     "icon": "people",
+     "label": "Eén lichaam",
+     "value": "Zijn beeld voor de gemeente"
+    },
+    {
+     "icon": "hand",
+     "label": "Gaven",
+     "value": "Wat iemand van God kreeg om anderen mee te dienen"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Deel vijf: het geleefde geloof",
+   "body": "Van hoofdstuk 12 tot het einde gaat het over samen leven.",
+   "current": 4,
+   "parts": [
+    {
+     "icon": "warning",
+     "title": "Allen schuldig",
+     "range": "1-3",
+     "desc": "Niemand gaat vrijuit, heiden noch Jood"
+    },
+    {
+     "icon": "heart",
+     "title": "Rechtvaardiging",
+     "range": "3-5",
+     "desc": "God spreekt vrij op grond van geloof"
+    },
+    {
+     "icon": "dove",
+     "title": "Leven door de Geest",
+     "range": "6-8",
+     "desc": "Een nieuw leven, met strijd en zekerheid"
+    },
+    {
+     "icon": "people",
+     "title": "Israël",
+     "range": "9-11",
+     "desc": "Wat betekent dit voor het volk Israël?"
+    },
+    {
+     "icon": "hand",
+     "title": "Het geleefde geloof",
+     "range": "12-16",
+     "desc": "Hoe je samen leeft als gemeente"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-romeinen_12_context",
+   "kind": "Meerkeuze",
+   "q": "Wat voor offer vraagt Paulus?",
+   "options": [
+    "Jezelf, als een levend offer aan God",
+    "Een dier dat in Rome geslacht wordt",
+    "Een vast bedrag aan geld per maand"
+   ],
+   "answer": 0,
+   "exp": "Het gaat om het hele leven, niet om een los moment.",
+   "passage": {
+    "chapter": 12,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Romeinen 12",
+   "scenes": [
+    {
+     "title": "Anders gaan denken",
+     "ref": "Romeinen 12:1-2",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Paulus vraagt dit met een beroep op Gods barmhartigheid."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 12,
+        "from": 2,
+        "to": 2
+       }
+      },
+      {
+       "k": "text",
+       "text": "Veranderen begint van binnen, in hoe je denkt. Zo leer je ontdekken wat God wil."
+      },
+      {
+       "k": "ask",
+       "q": "Waar begint de verandering volgens Paulus?",
+       "options": [
+        "Bij vernieuwing van je denken",
+        "Bij het dragen van andere kleding",
+        "Bij verhuizen naar een andere stad"
+       ],
+       "answer": 0,
+       "reply": "Niet meegaan in alles wat gewoon is, maar anders leren kijken."
+      }
+     ]
+    },
+    {
+     "title": "Een lichaam, veel delen",
+     "ref": "Romeinen 12:3-8",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Niemand moet hoger van zichzelf denken dan past."
+      },
+      {
+       "k": "text",
+       "text": "Een lichaam heeft veel delen met elk een eigen taak. Zo zijn gelovigen samen één lichaam in Christus, en ze horen bij elkaar."
+      },
+      {
+       "k": "text",
+       "text": "De gaven verschillen: profetie, dienen, onderwijzen, bemoedigen, geven, leiding geven, helpen. Gebruik wat je hebt."
+      }
+     ]
+    },
+    {
+     "title": "Echte liefde",
+     "ref": "Romeinen 12:9-13",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De liefde moet echt zijn, niet gespeeld. Heb een afkeer van het kwade en houd vast aan het goede."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 12,
+        "from": 12,
+        "to": 12
+       }
+      },
+      {
+       "k": "text",
+       "text": "Deel met gelovigen die iets tekortkomen en wees gastvrij."
+      }
+     ]
+    },
+    {
+     "title": "Het kwade overwinnen",
+     "ref": "Romeinen 12:14-21",
+     "icon": "dove",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Zegen wie jou vervolgen. Wees blij met wie blij zijn en huil met wie huilen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 12,
+        "from": 17,
+        "to": 18
+       }
+      },
+      {
+       "k": "text",
+       "text": "Neem geen wraak: dat is aan God. Geef je vijand eten en drinken als hij honger of dorst heeft."
+      },
+      {
+       "k": "ask",
+       "q": "Wat moet je volgens Paulus doen met een vijand die honger heeft?",
+       "options": [
+        "Wachten tot hij erom smeekt",
+        "Hem te eten geven",
+        "Hem aan zijn lot overlaten"
+       ],
+       "answer": 1,
+       "reply": "Zo win je het van het kwaad in plaats van het te herhalen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kies terwijl je leest één korte opdracht uit die je deze week tegen zult komen.",
+   "passages": [
+    {
+     "chapter": 12,
+     "from": 9,
+     "to": 21
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_12_lichaam",
+   "kind": "Meerkeuze",
+   "q": "Wat wil Paulus met het beeld van het lichaam zeggen?",
+   "options": [
+    "Gelovigen moeten allemaal hetzelfde kunnen",
+    "Sterke gelovigen kunnen best zonder de anderen",
+    "Gelovigen verschillen, maar hebben elkaar nodig"
+   ],
+   "answer": 2,
+   "exp": "Verschil is geen probleem, het hoort erbij.",
+   "passage": {
+    "chapter": 12,
+    "from": 4,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_12_wraak",
+   "kind": "Meerkeuze",
+   "q": "Waarom hoef je geen wraak te nemen?",
+   "options": [
+    "Omdat het vergelden aan God toekomt",
+    "Omdat kwaad eigenlijk niet bestaat",
+    "Omdat de vijand altijd gelijk heeft"
+   ],
+   "answer": 0,
+   "exp": "Je mag het uit handen geven.",
+   "passage": {
+    "chapter": 12,
+    "from": 19,
+    "to": 19
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_12_vrede",
+   "kind": "Waar of onwaar",
+   "q": "Paulus vraagt om vrede met alle mensen, voor zover het van jou afhangt.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Hij weet dat vrede niet altijd alleen aan jou ligt.",
+   "passage": {
+    "chapter": 12,
+    "from": 18,
+    "to": 18
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_12_nederig",
+   "kind": "Meerkeuze",
+   "q": "Hoe moet iemand over zichzelf denken?",
+   "options": [
+    "Als de belangrijkste van de groep",
+    "Nuchter, niet hoger dan past",
+    "Als iemand zonder enige gave"
+   ],
+   "answer": 1,
+   "exp": "Ieder heeft iets ontvangen.",
+   "passage": {
+    "chapter": 12,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-romeinen_12_koppel",
+   "pairs": [
+    [
+     "Wie blij is",
+     "deel in de blijdschap"
+    ],
+    [
+     "Wie huilt",
+     "huil met hem mee"
+    ],
+    [
+     "Wie je vervolgt",
+     "zegen hem"
+    ]
+   ],
+   "exp": "Zie de verzen 14 en 15.",
+   "passage": {
+    "chapter": 12,
+    "from": 14,
+    "to": 15
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Lijnen met de Bergrede",
+   "body": "Wat Paulus schrijft over zegenen en niet terugslaan, lijkt sterk op woorden van Jezus. In de Bergrede leert Hij zijn leerlingen hun vijanden lief te hebben en voor vervolgers te bidden.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 5,
+     "from": 43,
+     "to": 45
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wat is voor jou moeilijker: blij zijn met wie blij is, of huilen met wie huilt? Waardoor komt dat?"
+  }
+ ]
+}

@@ -67,7 +67,7 @@
       },
       {
        "k": "text",
-       "text": "Een gast draagt geen bruiloftskleed en heeft niets te zeggen. Hij wordt weggestuurd. Velen worden geroepen, maar weinigen uitgekozen."
+       "text": "Een gast draagt geen bruiloftskleed en heeft niets te zeggen. Hij wordt vastgebonden en buiten in het donker gezet. Velen worden geroepen, maar weinigen uitgekozen."
       },
       {
        "k": "ask",
@@ -91,7 +91,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Leerlingen van de farizeeën en herodianen vleien Jezus en vragen of je de keizer belasting mag betalen."
+       "text": "De farizeeën willen Jezus op zijn woorden vangen. Hun leerlingen en de herodianen vleien Hem en vragen of je de keizer belasting mag betalen."
       },
       {
        "k": "text",
@@ -111,7 +111,7 @@
        "options": [
         "Ze willen Jezus op zijn woorden vangen",
         "Ze willen weten hoeveel zij moeten betalen",
-        "Ze hebben zelf nooit een munt gezien"
+        "Ze willen van Hem leren hoe je geld spaart"
        ],
        "answer": 0,
        "reply": "Bij ja kon Hij mensen tegen zich krijgen, bij nee de Romeinen. Jezus ontwijkt de val."
@@ -177,7 +177,7 @@
       },
       {
        "k": "text",
-       "text": "Maar in een psalm noemt David hem zijn Heer. Hoe kan hij dan alleen zijn zoon zijn? Niemand kan antwoorden en niemand durft nog iets te vragen."
+       "text": "Maar in een psalm noemt David Hem zijn Heer. Hoe kan de Christus dan alleen een zoon van David zijn? Niemand kan antwoorden en niemand durft nog iets te vragen."
       }
      ]
     }
@@ -263,8 +263,8 @@
    "q": "Waarom noemt Jezus Abraham, Izak en Jakob?",
    "options": [
     "Om te laten zien dat God een God van levenden is",
-    "Om te zeggen dat zij zeven broers hadden",
-    "Om te bewijzen dat zij belasting betaalden"
+    "Om te zeggen dat alleen zij zullen opstaan",
+    "Om te laten zien dat de wet ouder is dan Mozes"
    ],
    "answer": 0,
    "exp": "God noemt zich hun God, en Hij is geen God van doden (22:32).",

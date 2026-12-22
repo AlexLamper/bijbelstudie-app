@@ -1,0 +1,338 @@
+{
+ "title": "Eerlijk gewicht",
+ "chapter": 11,
+ "book": "Spreuken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Losse spreuken over eerlijkheid",
+   "body": "Ook hier zetten de meeste spreuken twee mensen naast elkaar. Opvallend veel gaat over handel, geven en wat je voor anderen betekent.",
+   "facts": [
+    {
+     "icon": "hand",
+     "label": "Weegschaal",
+     "value": "Handelaars wogen met stenen; valse stenen bedrogen de klant"
+    },
+    {
+     "icon": "house",
+     "label": "Stad",
+     "value": "Het gedrag van mensen raakt de hele gemeenschap"
+    },
+    {
+     "icon": "heart",
+     "label": "Ootmoed",
+     "value": "Bescheiden zijn, jezelf niet groot maken"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-spreuken_11_context",
+   "kind": "Meerkeuze",
+   "q": "Wat was een vals gewicht op de markt?",
+   "options": [
+    "Een middel om de klant ongemerkt te bedriegen",
+    "Een steen die men bij een offer gebruikte",
+    "Een maat die alleen de koning mocht gebruiken"
+   ],
+   "answer": 0,
+   "exp": "Met een te lichte of te zware steen kreeg de koper minder dan hij betaalde.",
+   "passage": {
+    "chapter": 11,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Spreuken 11",
+   "scenes": [
+    {
+     "title": "God kijkt mee op de markt",
+     "ref": "Spreuken 11:1-3",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het hoofdstuk begint bij de weegschaal. Bedrog met gewichten is voor de HEER iets afschuwelijks."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 11,
+        "from": 1,
+        "to": 1
+       }
+      },
+      {
+       "k": "text",
+       "text": "Daarna gaat het over hoogmoed: wie zich te groot maakt, eindigt in schande. Bij de bescheiden mens woont wijsheid."
+      }
+     ]
+    },
+    {
+     "title": "Goed voor de hele stad",
+     "ref": "Spreuken 11:10-14",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Eerlijkheid is niet alleen iets van jezelf. Een stad is blij als het goede mensen goed gaat."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 11,
+        "from": 11,
+        "to": 11
+       }
+      },
+      {
+       "k": "text",
+       "text": "Woorden doen ertoe: een roddelaar geeft geheimen door, een trouw mens houdt ze voor zich."
+      },
+      {
+       "k": "text",
+       "text": "En een volk zonder goede raad gaat onderuit. Veel raadgevers geven veiligheid."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet een trouw mens met een vertrouwelijke zaak?",
+       "options": [
+        "Hij gebruikt die tegen de ander",
+        "Hij houdt die voor zich",
+        "Hij bespreekt die met velen"
+       ],
+       "answer": 1,
+       "reply": "Daarin verschilt hij van de roddelaar (11:13)."
+      }
+     ]
+    },
+    {
+     "title": "Een ring in een varkenssnuit",
+     "ref": "Spreuken 11:16-22",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een barmhartig mens doet ook zichzelf goed; wie wreed is, schaadt zichzelf."
+      },
+      {
+       "k": "text",
+       "text": "Wie goed doet, is als iemand die zaait: de oogst komt later, maar hij komt."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 11,
+        "from": 22,
+        "to": 22
+       }
+      },
+      {
+       "k": "text",
+       "text": "Een scherp beeld: schoonheid zonder goed oordeel past niet bij elkaar, zoals een gouden sieraad bij een varken."
+      }
+     ]
+    },
+    {
+     "title": "Geven maakt niet armer",
+     "ref": "Spreuken 11:24-26",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu komt iets dat vreemd klinkt. De een deelt uit en krijgt er nog meer bij; de ander houdt vast en komt tekort."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 11,
+        "from": 25,
+        "to": 25
+       }
+      },
+      {
+       "k": "text",
+       "text": "Wie koren achterhoudt, bijvoorbeeld om op een hogere prijs te wachten, wordt door het volk vervloekt."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom is men boos op wie zijn koren achterhoudt?",
+       "options": [
+        "Hij verkoopt het buiten de stad",
+        "Hij heeft het van een ander gestolen",
+        "Mensen hebben het nodig en hij wacht"
+       ],
+       "answer": 2,
+       "reply": "Wie verkoopt, helpt anderen en krijgt zegen."
+      }
+     ]
+    },
+    {
+     "title": "Blad en boom",
+     "ref": "Spreuken 11:28-31",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wie op zijn rijkdom vertrouwt, valt. De rechtvaardige bloeit als jong groen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 11,
+        "from": 30,
+        "to": 30
+       }
+      },
+      {
+       "k": "text",
+       "text": "Zijn leven draagt vrucht waar anderen van leven. Het laatste vers zegt: daden hebben gevolgen, al hier op aarde."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek de spreuken die ook over anderen gaan: de klant, de buur, de stad.",
+   "passages": [
+    {
+     "chapter": 11,
+     "from": 1,
+     "to": 4
+    },
+    {
+     "chapter": 11,
+     "from": 10,
+     "to": 14
+    },
+    {
+     "chapter": 11,
+     "from": 24,
+     "to": 28
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_11_delen",
+   "kind": "Meerkeuze",
+   "q": "Wat bedoelt de spreuk met uitstrooien en toch meer krijgen?",
+   "options": [
+    "Vrijgevigheid brengt vaak zegen terug",
+    "Zaaien levert meer op dan handel",
+    "Wie alles weggeeft, wordt altijd rijk"
+   ],
+   "answer": 0,
+   "exp": "Het is een vuistregel: wie anderen verfrist, wordt zelf verfrist.",
+   "passage": {
+    "chapter": 11,
+    "from": 24,
+    "to": 25
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_11_stad",
+   "kind": "Waar of onwaar",
+   "q": "Volgens dit hoofdstuk merkt een stad niets van het gedrag van haar inwoners.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Goede mensen bouwen haar op, kwade woorden breken haar af.",
+   "passage": {
+    "chapter": 11,
+    "from": 10,
+    "to": 11
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_11_denk",
+   "kind": "Denkvraag",
+   "q": "Een verkoper verzwijgt een gebrek om meer te verdienen. Welk vers raakt dat het meest?",
+   "options": [
+    "Dat over veel raadgevers",
+    "Dat over de valse weegschaal",
+    "Dat over de ring in de varkenssnuit"
+   ],
+   "answer": 1,
+   "exp": "Beide keren krijgt de koper minder dan hij denkt.",
+   "passage": {
+    "chapter": 11,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-spreuken_11_koppel",
+   "pairs": [
+    [
+     "Hoogmoed",
+     "wordt gevolgd door schande"
+    ],
+    [
+     "Vertrouwen op geld",
+     "eindigt in een val"
+    ],
+    [
+     "Een vrijgevig mens",
+     "wordt zelf verkwikt"
+    ]
+   ],
+   "exp": "Vers 2, 25 en 28.",
+   "passage": {
+    "chapter": 11,
+    "from": 2,
+    "to": 28
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Meer dan vroomheid",
+   "body": "De Wet van Mozes verbood al valse gewichten. Spreuken neemt dat mee: geloof laat zich niet alleen zien bij het offer, maar ook achter de marktkraam.",
+   "passages": [
+    {
+     "book": "Leviticus",
+     "chapter": 19,
+     "from": 35,
+     "to": 36
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Waar in jouw week speelt eerlijk meten, ook al gaat het niet om een weegschaal?"
+  }
+ ]
+}

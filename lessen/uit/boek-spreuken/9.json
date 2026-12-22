@@ -1,0 +1,299 @@
+{
+ "title": "Twee uitnodigingen",
+ "chapter": 9,
+ "book": "Spreuken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Twee huizen, twee tafels",
+   "body": "Het eerste deel van Spreuken sluit af met twee vrouwen die allebei roepen: Wijsheid en Dwaasheid. Allebei nodigen zij je binnen.",
+   "facts": [
+    {
+     "icon": "house",
+     "label": "Wijsheid",
+     "value": "Zij bouwt een huis en zet een maaltijd klaar"
+    },
+    {
+     "icon": "warning",
+     "label": "Dwaasheid",
+     "value": "Zij zit bij haar deur en lokt voorbijgangers"
+    },
+    {
+     "icon": "search",
+     "label": "Spotter",
+     "value": "Iemand die alles belachelijk maakt en niet wil leren"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-spreuken_9_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is een spotter in dit boek?",
+   "options": [
+    "Iemand die graag grappen maakt op feesten",
+    "Iemand die lacht om raad en niet wil leren",
+    "Iemand die nog te jong is om te leren"
+   ],
+   "answer": 1,
+   "exp": "Het gaat niet om humor, maar om een houding die niets aanneemt.",
+   "passage": {
+    "chapter": 9,
+    "from": 7,
+    "to": 8
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Spreuken 9",
+   "scenes": [
+    {
+     "title": "Een gedekte tafel",
+     "ref": "Spreuken 9:1-6",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wijsheid heeft haar huis met zeven pilaren gebouwd. Alles is klaar: vlees, wijn en een tafel."
+      },
+      {
+       "k": "text",
+       "text": "Zij stuurt haar dienaressen uit en roept vanaf de hoogste plekken van de stad."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 9,
+        "from": 5,
+        "to": 6
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wie nodigt Wijsheid uit?",
+       "options": [
+        "Alleen de rijken van de stad",
+        "Alleen wie al wijs genoeg is",
+        "Wie nog weinig inzicht heeft"
+       ],
+       "answer": 2,
+       "reply": "Haar tafel is er juist voor wie nog veel te leren heeft (9:4)."
+      }
+     ]
+    },
+    {
+     "title": "Wie kun je verbeteren",
+     "ref": "Spreuken 9:7-9",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Midden tussen de twee uitnodigingen staat een les over kritiek."
+      },
+      {
+       "k": "text",
+       "text": "Wie een spotter terechtwijst, krijgt vaak alleen haat en schande terug."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 9,
+        "from": 8,
+        "to": 8
+       }
+      },
+      {
+       "k": "text",
+       "text": "Je herkent een wijs mens dus niet doordat hij niets fout doet, maar doordat hij van een opmerking beter wordt."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe reageert een wijs mens op terechtwijzing?",
+       "options": [
+        "Hij waardeert het en leert ervan",
+        "Hij wordt boos en loopt weg",
+        "Hij doet alsof hij niets hoort"
+       ],
+       "answer": 0,
+       "reply": "Zo wordt hij nog wijzer (9:8-9)."
+      }
+     ]
+    },
+    {
+     "title": "Waar het begint",
+     "ref": "Spreuken 9:10-12",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu klinkt weer de grondtoon van het boek."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 9,
+        "from": 10,
+        "to": 10
+       }
+      },
+      {
+       "k": "text",
+       "text": "Met heiligen wordt hier meestal God, de Heilige, bedoeld: Hem kennen geeft inzicht. Wie wijs is, heeft daar zelf het voordeel van."
+      }
+     ]
+    },
+    {
+     "title": "De andere stem",
+     "ref": "Spreuken 9:13-18",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dwaasheid is luidruchtig en weet eigenlijk niets. Zij zit op een stoel bij haar deur."
+      },
+      {
+       "k": "text",
+       "text": "Opvallend: zij roept bijna dezelfde woorden als Wijsheid. Ook zij wil wie nog weinig inzicht heeft."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 9,
+        "from": 17,
+        "to": 18
+       }
+      },
+      {
+       "k": "text",
+       "text": "Haar aanbod klinkt spannend, omdat het geheim en verboden is. Maar haar gasten komen bij de dood uit."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Leg vers 4-6 naast vers 16-18. Wat lijkt op elkaar en wat is heel anders?",
+   "passages": [
+    {
+     "chapter": 9,
+     "from": 1,
+     "to": 6
+    },
+    {
+     "chapter": 9,
+     "from": 13,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_9_gelijk",
+   "kind": "Meerkeuze",
+   "q": "Waarom is het moeilijk om de twee stemmen uit elkaar te houden?",
+   "options": [
+    "Zij beloven allebei lang leven",
+    "Zij roepen met bijna dezelfde woorden",
+    "Zij wonen samen in hetzelfde huis"
+   ],
+   "answer": 1,
+   "exp": "Daarom moet je kijken waar de weg uitkomt.",
+   "passage": {
+    "chapter": 9,
+    "from": 4,
+    "to": 16
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_9_spot",
+   "kind": "Waar of onwaar",
+   "q": "Volgens dit hoofdstuk heeft het altijd zin een spotter te berispen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij gaat je er juist om haten. Een wijze niet.",
+   "passage": {
+    "chapter": 9,
+    "from": 7,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_9_denk",
+   "kind": "Denkvraag",
+   "q": "Een collega zegt: juist omdat het niet mag, is het leuk. Welk beeld uit dit hoofdstuk past daarbij?",
+   "options": [
+    "Het huis met de zeven pilaren",
+    "De wijze die steeds meer leert",
+    "Het gestolen water dat zoet smaakt"
+   ],
+   "answer": 2,
+   "exp": "Dwaasheid verkoopt het verboden als iets lekkers, maar verzwijgt het einde.",
+   "passage": {
+    "chapter": 9,
+    "from": 17,
+    "to": 18
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-spreuken_9_koppel",
+   "pairs": [
+    [
+     "Wijsheid",
+     "bouwt een huis en dekt de tafel"
+    ],
+    [
+     "Dwaasheid",
+     "zit luidruchtig bij haar deur"
+    ],
+    [
+     "Een wijze",
+     "houdt van wie hem terechtwijst"
+    ]
+   ],
+   "exp": "Twee vrouwen, en een mens die kan kiezen.",
+   "passage": {
+    "chapter": 9,
+    "from": 1,
+    "to": 14
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een slot op deel een",
+   "body": "Vanaf hoofdstuk 10 komen de korte spreuken. Dit hoofdstuk zet eerst de keuze scherp neer: bij welke tafel ga je zitten? Elke latere spreuk werkt die keuze uit in het gewone leven."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Hoe merk jij bij jezelf of je openstaat voor een opmerking of er juist tegen in opstand komt?"
+  }
+ ]
+}

@@ -10,14 +10,14 @@
    {"k":"verse","passage":{"chapter":38,"from":5,"to":5}},
    {"k":"text","text":"Zijn schuld is als water dat over zijn hoofd komt en als een last die te zwaar is om te dragen."}]},
   {"title":"Op van ellende","ref":"Psalm 38:6-11","icon":"heal","place":null,"visual":"none","beats":[
-   {"k":"text","text":"Hij beschrijft zijn lichaam zonder iets te verbergen: wonden, koorts en zwakte. Hij loopt krom en gaat in het zwart."},
+   {"k":"text","text":"Hij beschrijft zijn lichaam zonder iets te verbergen: wonden, pijn en zwakte. Hij loopt krom en gaat in het zwart."},
    {"k":"verse","passage":{"chapter":38,"from":10,"to":10}},
-   {"k":"text","text":"Ook al komt er geen woord uit, God kent zijn verlangen en hoort zijn zuchten."},
+   {"k":"text","text":"Zijn verlangen en zijn zuchten blijven niet verborgen voor God. Dat zegt hij hardop."},
    {"k":"ask","q":"Wat troost de dichter in vers 10?","options":["Dat God zijn verlangen en zuchten kent","Dat de ziekte al bijna over is","Dat niemand van zijn ziekte weet"],"answer":0,"reply":"Hij hoeft het niet goed te kunnen uitleggen. God ziet het al."}]},
   {"title":"Vrienden op afstand","ref":"Psalm 38:12-15","icon":"people","place":null,"visual":"none","beats":[
    {"k":"text","text":"Zijn vrienden en familie blijven op een afstand. Intussen leggen tegenstanders valstrikken."},
    {"k":"verse","passage":{"chapter":38,"from":14,"to":15}},
-   {"k":"text","text":"Hij doet alsof hij doof en stom is en gaat niet in op wat ze zeggen."}]},
+   {"k":"text","text":"Hij houdt zich als iemand die niet hoort en niet praat: hij gaat niet in op wat ze zeggen."}]},
   {"title":"Op U hoop ik","ref":"Psalm 38:16-19","icon":"heart","place":null,"visual":"none","beats":[
    {"k":"text","text":"Zijn zwijgen heeft een reden: hij verwacht dat God zal antwoorden."},
    {"k":"verse","passage":{"chapter":38,"from":16,"to":16}},

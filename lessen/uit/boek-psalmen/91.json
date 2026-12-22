@@ -3,13 +3,13 @@
   {"icon":"pen","label":"Van wie","value":"Boven de psalm staat geen naam"},
   {"icon":"house","label":"Beeld","value":"God als schuilplaats en vesting"},
   {"icon":"warning","label":"Gevaren","value":"Valstrik, ziekte, pijlen en wilde dieren"}]},
- {"t":"mc","stage":"Context","id":"boek-psalmen_91_context","kind":"Meerkeuze","q":"Waarmee wordt God aan het begin vergeleken?","options":["Met een schuilplaats waar je veilig bent","Met een koopman op de markt","Met een reiziger die verdwaald is"],"answer":0,"exp":"God is schuilplaats, schaduw, toevlucht en vesting (91:1-2).","passage":{"chapter":91,"from":1,"to":2}},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_91_context","kind":"Meerkeuze","q":"Waarmee wordt God aan het begin vergeleken?","options":["Met een schuilplaats waar je veilig bent","Met een wachter die je wegstuurt","Met een boer die zijn land bewerkt"],"answer":0,"exp":"God is schuilplaats, schaduw, toevlucht en vesting (91:1-2).","passage":{"chapter":91,"from":1,"to":2}},
  {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 91","scenes":[
   {"title":"Schuilen","ref":"Psalm 91:1-4","icon":"house","place":null,"visual":"none","beats":[
    {"k":"verse","passage":{"chapter":91,"from":1,"to":2}},
    {"k":"text","text":"God redt uit de strik van een vogelvanger, een verborgen val, en van dodelijke ziekte."},
    {"k":"text","text":"Als een vogel die haar jongen onder haar vleugels neemt, zo beschermt God. Zijn trouw is als een schild."},
-   {"k":"ask","q":"Wat laat het beeld van de vleugels zien?","options":["God is ver weg in de lucht","God beschermt dichtbij en zorgzaam","God wil dat mensen leren vliegen"],"answer":1,"reply":"Een jonge vogel kruipt weg onder de vleugels. Zo mag een mens bij God schuilen."}]},
+   {"k":"ask","q":"Wat laat het beeld van de vleugels zien?","options":["God is ver weg in de lucht","God beschermt dichtbij en zorgzaam","God laat mensen ver weg vluchten"],"answer":1,"reply":"Een jonge vogel kruipt weg onder de vleugels. Zo mag een mens bij God schuilen."}]},
   {"title":"Niet bang","ref":"Psalm 91:5-8","icon":"star","place":null,"visual":"none","beats":[
    {"k":"text","text":"Er zijn gevaren in de nacht en op de dag: angst, pijlen, ziekte en verderf."},
    {"k":"text","text":"Al vallen er velen om je heen, het kwaad zal je niet bereiken. De dichter zegt ook dat onrecht niet zonder gevolgen blijft."},
@@ -24,7 +24,7 @@
    {"k":"verse","passage":{"chapter":91,"from":15,"to":15}},
    {"k":"ask","q":"Wat belooft God voor de tijd van nood?","options":["Er komt nooit meer nood","De mens moet het alleen oplossen","Hij is er dan zelf bij en helpt eruit"],"answer":2,"reply":"God spreekt juist over benauwdheid. De belofte is niet dat die nooit komt, maar dat Hij erbij is."}]}]},
  {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_91_volgorde","q":"Zet de stukken van de psalm in de goede volgorde","items":["God als schuilplaats","Geen angst voor nacht en dag","Engelen die bewaren","God zelf geeft zijn woord"],"exp":"Het lied loopt uit op Gods eigen belofte.","passage":{"chapter":91,"from":1,"to":16}},
- {"t":"read","stage":"Lezen","wise":"Let op het moment waarop 'ik' gaat spreken in plaats van over God.","passages":[{"chapter":91,"from":1,"to":16}]},
+ {"t":"read","stage":"Lezen","wise":"Let bij vers 14 op de wisseling: eerst wordt over God gesproken, dan spreekt God zelf.","passages":[{"chapter":91,"from":1,"to":16}]},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_91_stem","kind":"Wie is het?","q":"Wie zegt aan het eind van de psalm: Ik zal hem verhoren?","options":["God","Mozes","Een engel"],"answer":0,"exp":"In de laatste verzen spreekt God over wie Hem liefheeft (91:14-16).","passage":{"chapter":91,"from":14,"to":16}},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_91_waar","kind":"Waar of onwaar","q":"De psalm houdt er rekening mee dat een gelovige in benauwdheid kan komen.","options":["Waar","Onwaar"],"answer":0,"exp":"God zegt dat Hij in de benauwdheid bij hem zal zijn (91:15).","passage":{"chapter":91,"from":15,"to":15}},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_91_kern","kind":"Denkvraag","q":"Wat vraagt de psalm van de mens?","options":["Dat hij gevaar opzoekt om God te testen","Dat hij bij God schuilt en op Hem vertrouwt","Dat hij zichzelf met wapens beschermt"],"answer":1,"exp":"Vertrouwen, liefhebben en roepen: zo staat de mens tegenover God (91:2, 14-15).","passage":{"chapter":91,"from":2,"to":2}},

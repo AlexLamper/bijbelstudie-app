@@ -1,0 +1,299 @@
+{
+ "title": "Wie is mijn naaste?",
+ "chapter": 10,
+ "book": "Lukas",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Onderweg",
+   "body": "Jezus is op weg naar Jeruzalem. Hij stuurt een grote groep leerlingen twee aan twee vooruit. Daarna volgen twee bekende verhalen.",
+   "facts": [
+    {
+     "icon": "grain",
+     "label": "Oogst",
+     "value": "Beeld voor mensen die bij God gebracht worden"
+    },
+    {
+     "icon": "road",
+     "label": "Jericho",
+     "value": "De weg erheen uit Jeruzalem daalt steil af"
+    },
+    {
+     "icon": "people",
+     "label": "Samaritaan",
+     "value": "Joden en Samaritanen meden elkaar liever"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-lukas_10_context",
+   "kind": "Meerkeuze",
+   "q": "Hoe was de verhouding tussen Joden en Samaritanen?",
+   "options": [
+    "Ze werkten samen in de tempel",
+    "Ze hadden nooit van elkaar gehoord",
+    "Ze gingen elkaar liever uit de weg"
+   ],
+   "answer": 2,
+   "exp": "Er bestond oude vijandschap tussen beide groepen.",
+   "passage": {
+    "chapter": 10,
+    "from": 33,
+    "to": 33
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Lukas 10",
+   "scenes": [
+    {
+     "title": "Twee aan twee",
+     "ref": "Lukas 10:1-16",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus zegt: de oogst is groot, maar er zijn weinig arbeiders. Ze gaan als lammeren tussen wolven, zonder bagage."
+      },
+      {
+       "k": "text",
+       "text": "In elk huis wensen ze eerst vrede. Ze genezen zieken en zeggen dat Gods koninkrijk dichtbij is, ook waar men hen niet wil."
+      }
+     ]
+    },
+    {
+     "title": "Blij, maar waarover?",
+     "ref": "Lukas 10:17-24",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ze komen blij terug: zelfs boze geesten luisteren. Jezus zegt dat er iets is om nog blijer over te zijn."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 10,
+        "from": 20,
+        "to": 20
+       }
+      },
+      {
+       "k": "text",
+       "text": "Daarna dankt Hij de Vader, die deze dingen aan eenvoudige mensen laat zien."
+      }
+     ]
+    },
+    {
+     "title": "De weg naar Jericho",
+     "ref": "Lukas 10:25-37",
+     "icon": "road",
+     "place": "Jericho",
+     "visual": "map",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een wetgeleerde vraagt hoe hij eeuwig leven krijgt. Uit de wet noemt hij zelf: God liefhebben en je naaste als jezelf. Dan vraagt hij wie zijn naaste is."
+      },
+      {
+       "k": "text",
+       "text": "Jezus vertelt over een man die door rovers half dood blijft liggen. Een priester en een Leviet lopen voorbij."
+      },
+      {
+       "k": "text",
+       "text": "Een Samaritaan krijgt medelijden. Hij verbindt de wonden, brengt de man naar een herberg en betaalt voor zijn verzorging."
+      },
+      {
+       "k": "ask",
+       "q": "Wie helpt de gewonde man?",
+       "options": [
+        "De Samaritaan",
+        "De priester",
+        "De Leviet"
+       ],
+       "answer": 0,
+       "reply": "Juist degene van wie de toehoorder het niet verwachtte."
+      },
+      {
+       "k": "text",
+       "text": "Jezus draait de vraag om: wie is een naaste geweest? Ga en doe net zo."
+      }
+     ]
+    },
+    {
+     "title": "Martha en Maria",
+     "ref": "Lukas 10:38-42",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Martha ontvangt Jezus en is druk met zorgen voor de gast. Haar zus Maria zit aan zijn voeten en luistert."
+      },
+      {
+       "k": "text",
+       "text": "Martha vindt dat Maria moet helpen. Jezus zegt liefdevol dat Martha zich om veel dingen druk maakt, maar dat Maria het goede heeft gekozen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet Maria terwijl Martha werkt?",
+       "options": [
+        "Zij rust uit in een andere kamer",
+        "Zij luistert naar wat Jezus zegt",
+        "Zij gaat eten kopen in het dorp"
+       ],
+       "answer": 1,
+       "reply": "Luisteren naar Jezus noemt Hij het ene dat nodig is."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-lukas_10_volgorde",
+   "q": "Zet het verhaal van de Samaritaan op volgorde",
+   "items": [
+    "Een man wordt beroofd en geslagen",
+    "Een priester loopt voorbij",
+    "Een Samaritaan verbindt de wonden",
+    "De man wordt in een herberg verzorgd"
+   ],
+   "exp": "Overval (30), priester (31), hulp (34) en herberg (34-35).",
+   "passage": {
+    "chapter": 10,
+    "from": 30,
+    "to": 35
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees de twee verhalen na elkaar: eerst doen, dan luisteren. Waarom zouden ze naast elkaar staan?",
+   "passages": [
+    {
+     "chapter": 10,
+     "from": 30,
+     "to": 42
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-lukas_10_blij",
+   "kind": "Meerkeuze",
+   "q": "Waarover moeten de leerlingen volgens Jezus vooral blij zijn?",
+   "options": [
+    "Dat hun namen in de hemel staan opgeschreven",
+    "Dat geesten naar hen luisteren",
+    "Dat elk huis hen ontvangt"
+   ],
+   "answer": 0,
+   "exp": "Bij God horen is meer dan succes hebben (10:20).",
+   "passage": {
+    "chapter": 10,
+    "from": 20,
+    "to": 20
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-lukas_10_alleen",
+   "kind": "Waar of onwaar",
+   "q": "De priester helpt de man omdat hij dichtbij woont.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "De priester ziet hem en loopt aan de overkant voorbij (10:31).",
+   "passage": {
+    "chapter": 10,
+    "from": 31,
+    "to": 31
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-lukas_10_naaste",
+   "kind": "Denkvraag",
+   "q": "Wat verandert Jezus aan de vraag van de wetgeleerde?",
+   "options": [
+    "Van hoe je leeft naar hoe je offert",
+    "Van liefde voor God naar liefde voor jezelf",
+    "Van wie mijn naaste is naar voor wie ik een naaste ben"
+   ],
+   "answer": 2,
+   "exp": "Niet wie ik moet liefhebben staat centraal, maar of ik zelf help (10:36-37).",
+   "passage": {
+    "chapter": 10,
+    "from": 36,
+    "to": 37
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-lukas_10_koppel",
+   "pairs": [
+    [
+     "De Samaritaan",
+     "stopt en zorgt"
+    ],
+    [
+     "Martha",
+     "is druk met dienen"
+    ],
+    [
+     "Maria",
+     "zit te luisteren"
+    ]
+   ],
+   "exp": "Drie houdingen (vers 33, 40 en 39).",
+   "passage": {
+    "chapter": 10,
+    "from": 33,
+    "to": 40
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Twee geboden uit de wet",
+   "body": "De wetgeleerde haalt twee teksten uit de boeken van Mozes aan. Jezus stemt ermee in. De discussie gaat dus niet over de regel, maar over hoe ruim je die neemt.",
+   "passages": [
+    {
+     "book": "Deuteronomium",
+     "chapter": 6,
+     "from": 5,
+     "to": 5
+    },
+    {
+     "book": "Leviticus",
+     "chapter": 19,
+     "from": 18,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Lijk jij op een drukke dag meer op Martha of op Maria, en wat zou je willen veranderen?"
+  }
+ ]
+}

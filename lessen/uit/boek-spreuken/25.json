@@ -1,0 +1,378 @@
+{
+ "title": "Aan het hof van de koning",
+ "chapter": 25,
+ "book": "Spreuken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een nieuwe verzameling",
+   "body": "Hier begint een nieuw deel. Mannen van koning Hizkia van Juda hebben deze spreuken van Salomo opgeschreven. Veel spreuken gebruiken een vergelijking uit het dagelijks leven.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Hizkia",
+     "value": "Een latere koning van Juda"
+    },
+    {
+     "icon": "scroll",
+     "label": "Vergelijking",
+     "value": "Eerst een beeld, dan wat het over mensen zegt"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Waar ben je in het boek?",
+   "body": "Je begint aan het vierde deel.",
+   "current": 3,
+   "parts": [
+    {
+     "icon": "star",
+     "title": "Lof op de wijsheid",
+     "range": "1-9",
+     "desc": "Een vader spoort zijn zoon aan om wijsheid te zoeken."
+    },
+    {
+     "icon": "scroll",
+     "title": "Spreuken van Salomo",
+     "range": "10-22",
+     "desc": "Korte spreuken over allerlei kanten van het leven."
+    },
+    {
+     "icon": "people",
+     "title": "Woorden der wijzen",
+     "range": "22-24",
+     "desc": "Raad van wijze mensen."
+    },
+    {
+     "icon": "crown",
+     "title": "Verzameld door Hizkia's mannen",
+     "range": "25-29",
+     "desc": "Nog een reeks spreuken van Salomo."
+    },
+    {
+     "icon": "heart",
+     "title": "Agur en Lemuël",
+     "range": "30-31",
+     "desc": "Getalspreuken en een slotgedicht over een sterke vrouw."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Wie hebben deze spreuken van Salomo opgeschreven?",
+   "exp": "Vers 1 noemt de mannen van Hizkia, de koning van Juda.",
+   "options": [
+    "De zonen van Salomo",
+    "Mannen van koning Hizkia",
+    "De priesters in de tempel"
+   ],
+   "answer": 1,
+   "id": "boek-spreuken_25_mc1",
+   "passage": {
+    "chapter": 25,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Spreuken 25",
+   "scenes": [
+    {
+     "title": "De koning en zijn hof",
+     "ref": "Spreuken 25:2-7",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een zilversmid haalt eerst het vuil uit het zilver. Pas dan kan er een mooi vat van komen."
+      },
+      {
+       "k": "text",
+       "text": "Zo wordt een troon stevig als slechte mensen bij de koning weggaan."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 25,
+        "from": 4,
+        "to": 5
+       }
+      },
+      {
+       "k": "text",
+       "text": "Ook staat hier: dring jezelf niet naar voren. Het is beter dat iemand je vraagt hoger te komen zitten dan dat je wordt teruggezet."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is volgens deze spreuk beter?",
+       "options": [
+        "Meteen zelf de beste plek kiezen",
+        "Nooit bij belangrijke mensen komen",
+        "Wachten tot een ander je een betere plek geeft"
+       ],
+       "answer": 2,
+       "reply": "Eer die je krijgt is beter dan eer die je zelf grijpt."
+      }
+     ]
+    },
+    {
+     "title": "Ruzie en woorden",
+     "ref": "Spreuken 25:8-15",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Begin niet te snel een rechtszaak. Je kunt zelf voor schut komen te staan."
+      },
+      {
+       "k": "text",
+       "text": "Heb je een conflict, praat dan met die persoon zelf en vertel het geheim van een ander niet door."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 25,
+        "from": 11,
+        "to": 11
+       }
+      },
+      {
+       "k": "text",
+       "text": "Een goed woord op het juiste moment is zo mooi als gouden appels op een zilveren schaal. En een zachte tong, dus vriendelijk praten, kan veel hardheid breken."
+      },
+      {
+       "k": "text",
+       "text": "Verder: een trouwe boodschapper verfrist wie hem stuurt, als koelte bij de oogst. Maar wie vals getuigt tegen zijn naaste, is als een zwaard of een scherpe pijl."
+      }
+     ]
+    },
+    {
+     "title": "Maat houden",
+     "ref": "Spreuken 25:16-17",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Honing is lekker, maar wie te veel eet, wordt er ziek van."
+      },
+      {
+       "k": "text",
+       "text": "Zo is het ook met bezoek: kom niet te vaak bij je buur, anders krijgt die genoeg van je."
+      },
+      {
+       "k": "ask",
+       "q": "Waar waarschuwt het beeld van de honing voor?",
+       "options": [
+        "Te veel van iets goeds",
+        "Voedsel van vreemde mensen",
+        "Zuinig zijn met gasten"
+       ],
+       "answer": 0,
+       "reply": "Ook iets goeds gaat tegenstaan als je er geen maat in houdt."
+      }
+     ]
+    },
+    {
+     "title": "Goed voor je vijand",
+     "ref": "Spreuken 25:21-22",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Heeft iemand die je haat honger of dorst, geef hem dan eten en drinken."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 25,
+        "from": 21,
+        "to": 22
+       }
+      },
+      {
+       "k": "text",
+       "text": "De vurige kolen zijn een beeld. Veel uitleggers denken aan schaamte die de ander tot nadenken brengt. De HEER zal het je vergelden, dus belonen."
+      },
+      {
+       "k": "text",
+       "text": "Ook goed nieuws uit een ver land doet goed, als koud water voor wie moe is."
+      }
+     ]
+    },
+    {
+     "title": "Een stad zonder muur",
+     "ref": "Spreuken 25:28",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het hoofdstuk eindigt met zelfbeheersing: je gevoelens de baas zijn."
+      },
+      {
+       "k": "text",
+       "text": "Wie zich niet kan inhouden, is als een stad met een kapotte muur. Alles kan zomaar binnenkomen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op de beelden: welke zie je meteen voor je?",
+   "passages": [
+    {
+     "chapter": 25,
+     "from": 11,
+     "to": 15
+    },
+    {
+     "chapter": 25,
+     "from": 21,
+     "to": 28
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Waarom is iemand zonder zelfbeheersing als een stad zonder muur?",
+   "exp": "Een muur beschermt een stad. Zonder zelfbeheersing mis je die bescherming (vers 28).",
+   "options": [
+    "Hij wil niemand in zijn huis ontvangen",
+    "Hij is niet beschermd tegen wat op hem afkomt",
+    "Hij is te arm om iets te bouwen"
+   ],
+   "answer": 1,
+   "id": "boek-spreuken_25_mc2",
+   "passage": {
+    "chapter": 25,
+    "from": 28,
+    "to": 28
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Waar of onwaar",
+   "q": "Volgens Spreuken 25 mag je een vijand die honger heeft laten staan.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Vers 21 zegt juist dat je hem te eten geeft.",
+   "id": "boek-spreuken_25_mc3",
+   "passage": {
+    "chapter": 25,
+    "from": 21,
+    "to": 22
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wat moet je volgens vers 9 niet doen bij een conflict?",
+   "exp": "Je mag je zaak bespreken, maar een geheim onthul je niet (vers 9).",
+   "options": [
+    "Met de ander zelf in gesprek gaan",
+    "Voor je eigen zaak opkomen",
+    "Het geheim van een ander doorvertellen"
+   ],
+   "answer": 2,
+   "id": "boek-spreuken_25_mc4",
+   "passage": {
+    "chapter": 25,
+    "from": 9,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wat doet een trouwe boodschapper voor wie hem stuurt?",
+   "exp": "Vers 13 vergelijkt hem met koele sneeuw in de oogsttijd.",
+   "options": [
+    "Hij verfrist hem, als koelte bij de oogst",
+    "Hij brengt hem in een lastige rechtszaak",
+    "Hij maakt hem moe met veel bezoek"
+   ],
+   "answer": 0,
+   "id": "boek-spreuken_25_mc5",
+   "passage": {
+    "chapter": 25,
+    "from": 13,
+    "to": 13
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "Woord op het juiste moment",
+     "gouden appels in zilver"
+    ],
+    [
+     "Goed nieuws van ver",
+     "koud water voor wie moe is"
+    ],
+    [
+     "Valse getuige",
+     "zwaard en scherpe pijl"
+    ]
+   ],
+   "exp": "De beelden staan in vers 11, 25 en 18.",
+   "id": "boek-spreuken_25_koppel1",
+   "passage": {
+    "chapter": 25,
+    "from": 11,
+    "to": 25
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Paulus neemt dit over",
+   "body": "De apostel Paulus haalt de spreuk over de hongerige vijand letterlijk aan. Hij verbindt er een oproep aan: overwin het kwade door het goede.",
+   "passages": [
+    {
+     "book": "Romeinen",
+     "chapter": 12,
+     "from": 20,
+     "to": 21
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Een woord op het juiste moment is kostbaar. Welk woord van iemand kwam bij jou precies op tijd?"
+  }
+ ]
+}

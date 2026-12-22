@@ -1,0 +1,335 @@
+{
+ "title": "Allen schuldig, om niet vrij",
+ "chapter": 3,
+ "book": "Romeinen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het keerpunt",
+   "body": "Paulus heeft laten zien dat zowel heidenen als Joden tekortschieten. Nu komt eerst een vraag: heeft het dan nog zin om Jood te zijn? Daarna volgt de kern van de brief.",
+   "facts": [
+    {
+     "icon": "question",
+     "label": "Vraag",
+     "value": "Wat is het voordeel van het Joodse volk?"
+    },
+    {
+     "icon": "heart",
+     "label": "Gerechtvaardigd",
+     "value": "Door God als rechtvaardig aangenomen, vrijgesproken"
+    },
+    {
+     "icon": "cross",
+     "label": "Verzoening",
+     "value": "De weg waarlangs de breuk tussen God en mens wordt hersteld"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Een nieuw deel begint",
+   "body": "Halverwege dit hoofdstuk gaat Paulus van schuld over naar rechtvaardiging.",
+   "current": 1,
+   "parts": [
+    {
+     "icon": "warning",
+     "title": "Allen schuldig",
+     "range": "1-3",
+     "desc": "Niemand gaat vrijuit, heiden noch Jood"
+    },
+    {
+     "icon": "heart",
+     "title": "Rechtvaardiging",
+     "range": "3-5",
+     "desc": "God spreekt vrij op grond van geloof"
+    },
+    {
+     "icon": "dove",
+     "title": "Leven door de Geest",
+     "range": "6-8",
+     "desc": "Een nieuw leven, met strijd en zekerheid"
+    },
+    {
+     "icon": "people",
+     "title": "Israël",
+     "range": "9-11",
+     "desc": "Wat betekent dit voor het volk Israël?"
+    },
+    {
+     "icon": "hand",
+     "title": "Het geleefde geloof",
+     "range": "12-16",
+     "desc": "Hoe je samen leeft als gemeente"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-romeinen_3_context",
+   "kind": "Meerkeuze",
+   "q": "Wat betekent 'gerechtvaardigd worden'?",
+   "options": [
+    "Zelf je gelijk halen in een ruzie",
+    "Een straf uitzitten tot je klaar bent",
+    "Door God als rechtvaardig worden aangenomen"
+   ],
+   "answer": 2,
+   "exp": "Het is het tegenovergestelde van veroordeeld worden.",
+   "passage": {
+    "chapter": 3,
+    "from": 24,
+    "to": 28
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Romeinen 3",
+   "scenes": [
+    {
+     "title": "Heeft Israël een voordeel?",
+     "ref": "Romeinen 3:1-8",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ja, zegt Paulus, in veel opzichten. Allereerst zijn Gods woorden aan hen toevertrouwd."
+      },
+      {
+       "k": "text",
+       "text": "Als sommigen niet geloofden, blijft God toch trouw. Ons kwaad maakt Hem niet onrechtvaardig."
+      },
+      {
+       "k": "text",
+       "text": "Sommigen zeiden dat Paulus leerde: doe maar kwaad, dan komt er iets goeds uit. Dat wijst hij scherp af."
+      }
+     ]
+    },
+    {
+     "title": "Niemand uitgezonderd",
+     "ref": "Romeinen 3:9-20",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Joden en Grieken staan allemaal onder de macht van de zonde. Paulus rijgt daarvoor teksten uit het Oude Testament aan elkaar."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 3,
+        "from": 10,
+        "to": 12
+       }
+      },
+      {
+       "k": "text",
+       "text": "De wet maakt iedereen stil voor God. Door de wet leer je wat zonde is, maar je wordt er niet door vrijgesproken."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet de wet volgens Paulus?",
+       "options": [
+        "Zij laat zien wat zonde is",
+        "Zij neemt de zonde vanzelf weg",
+        "Zij geldt alleen voor slechte mensen"
+       ],
+       "answer": 0,
+       "reply": "De wet werkt als een spiegel: je ziet het probleem, maar de spiegel wast je niet."
+      }
+     ]
+    },
+    {
+     "title": "Maar nu",
+     "ref": "Romeinen 3:21-26",
+     "icon": "cross",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu komt de wending. God geeft gerechtigheid buiten de wet om, aan allen die in Jezus Christus geloven."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 3,
+        "from": 23,
+        "to": 24
+       }
+      },
+      {
+       "k": "text",
+       "text": "Om niet betekent: gratis. Genade is goedheid die je niet verdient. God gaf Jezus als verzoening, door zijn bloed. Zo blijft God rechtvaardig en spreekt Hij toch vrij."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe wordt een mens volgens dit stuk vrijgesproken?",
+       "options": [
+        "Door genoeg goede daden te verzamelen",
+        "Om niet, uit genade, door geloof",
+        "Door geboren te zijn in het juiste volk"
+       ],
+       "answer": 1,
+       "reply": "Niemand koopt of verdient het. God geeft het."
+      }
+     ]
+    },
+    {
+     "title": "Niemand kan opscheppen",
+     "ref": "Romeinen 3:27-31",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Als het een geschenk is, valt er niets te roemen, dat is: opscheppen."
+      },
+      {
+       "k": "text",
+       "text": "Er is maar één God, voor Joden en voor andere volken. Wordt de wet dan waardeloos door het geloof? Nee, zegt Paulus, wij bevestigen haar juist."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-romeinen_3_volgorde",
+   "q": "Zet de gedachtegang in de goede volgorde",
+   "items": [
+    "Het Joodse volk kreeg Gods woorden",
+    "Iedereen staat onder de macht van de zonde",
+    "God spreekt vrij door geloof in Jezus",
+    "Niemand heeft reden om op te scheppen"
+   ],
+   "exp": "Van het voordeel van Israël gaat Paulus via de schuld van allen naar de genade.",
+   "passage": {
+    "chapter": 3,
+    "from": 1,
+    "to": 31
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let in deze verzen op het woordje 'allen'. Het komt bij het probleem en bij de oplossing voor.",
+   "passages": [
+    {
+     "chapter": 3,
+     "from": 21,
+     "to": 28
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_3_allen",
+   "kind": "Meerkeuze",
+   "q": "Wie hebben volgens Paulus gezondigd?",
+   "options": [
+    "Alleen de volken die God niet kennen",
+    "Alleen wie de wet nooit gehoord heeft",
+    "Allen, zonder onderscheid"
+   ],
+   "answer": 2,
+   "exp": "Jood en Griek staan hierin gelijk.",
+   "passage": {
+    "chapter": 3,
+    "from": 22,
+    "to": 23
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_3_roem",
+   "kind": "Denkvraag",
+   "q": "Waarom is er geen ruimte om op te scheppen?",
+   "options": [
+    "Omdat de vrijspraak een geschenk is",
+    "Omdat opscheppen door de keizer verboden is",
+    "Omdat niemand ooit iets goeds probeert"
+   ],
+   "answer": 0,
+   "exp": "Wat je gratis krijgt, is geen eigen prestatie.",
+   "passage": {
+    "chapter": 3,
+    "from": 24,
+    "to": 28
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_3_wet",
+   "kind": "Waar of onwaar",
+   "q": "Paulus zegt dat de wet door het geloof waardeloos wordt.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij zegt het omgekeerde: wij bevestigen de wet.",
+   "passage": {
+    "chapter": 3,
+    "from": 31,
+    "to": 31
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-romeinen_3_koppel",
+   "pairs": [
+    [
+     "De wet",
+     "geeft kennis van zonde"
+    ],
+    [
+     "Genade",
+     "geeft vrijspraak om niet"
+    ],
+    [
+     "Het Joodse volk",
+     "kreeg Gods woorden"
+    ]
+   ],
+   "exp": "Zie vers 20, vers 24 en vers 2.",
+   "passage": {
+    "chapter": 3,
+    "from": 2,
+    "to": 24
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Verzoening",
+   "body": "Bij het woord verzoening denken veel uitleggers aan de tempeldienst van Israël. Eens per jaar, op de Grote Verzoendag, ging de hogepriester met bloed bij de ark, om verzoening te doen voor het volk.",
+   "passages": [
+    {
+     "book": "Leviticus",
+     "chapter": 16,
+     "from": 15,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Iets gratis krijgen kan fijn zijn en toch lastig. Wat vind jij moeilijk of juist mooi aan vrijspraak die je niet hoeft te verdienen?"
+  }
+ ]
+}

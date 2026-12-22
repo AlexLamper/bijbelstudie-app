@@ -1,0 +1,300 @@
+{
+ "title": "Dichtbij: geloven en belijden",
+ "chapter": 10,
+ "book": "Romeinen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Nog steeds over Israël",
+   "body": "In hoofdstuk 9 ging het over Gods vrijheid. Nu kijkt Paulus naar de kant van de mens: horen, geloven en zeggen wat je gelooft. Hij begint met een gebed voor zijn volk.",
+   "facts": [
+    {
+     "icon": "pray",
+     "label": "Gebed",
+     "value": "Paulus bidt dat Israël gered wordt"
+    },
+    {
+     "icon": "people",
+     "label": "Belijden",
+     "value": "Hardop zeggen wat je gelooft"
+    },
+    {
+     "icon": "scroll",
+     "label": "Mozes",
+     "value": "Zijn woorden haalt Paulus hier meer dan eens aan"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-romeinen_10_context",
+   "kind": "Meerkeuze",
+   "q": "Wat wenst en bidt Paulus aan het begin?",
+   "options": [
+    "Dat Israël gered zal worden",
+    "Dat Israël uit Rome zal vertrekken",
+    "Dat zijn tegenstanders gestraft worden"
+   ],
+   "answer": 0,
+   "exp": "Ondanks alles bidt hij voor hen.",
+   "passage": {
+    "chapter": 10,
+    "from": 1,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Romeinen 10",
+   "scenes": [
+    {
+     "title": "IJver zonder inzicht",
+     "ref": "Romeinen 10:1-4",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Paulus zegt dat zijn volk vol ijver is voor God, maar zonder goed inzicht."
+      },
+      {
+       "k": "text",
+       "text": "Zij wilden zelf rechtvaardig worden en onderwierpen zich niet aan Gods gerechtigheid. Christus is het einde van de wet. Dat woord kan einddoel en afsluiting betekenen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat ontbrak volgens Paulus bij zijn volk?",
+       "options": [
+        "Niet de ijver, maar het juiste inzicht",
+        "Niet het inzicht, maar elke vorm van ijver",
+        "Niet het geloof, maar kennis van talen"
+       ],
+       "answer": 0,
+       "reply": "Ze deden hun best, maar op een weg die niet tot het doel leidde."
+      }
+     ]
+    },
+    {
+     "title": "Niet ver weg",
+     "ref": "Romeinen 10:5-8",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Je hoeft niet naar de hemel te klimmen om Christus te halen, en niet in de diepte af te dalen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 10,
+        "from": 8,
+        "to": 8
+       }
+      },
+      {
+       "k": "text",
+       "text": "Het woord dat Paulus verkondigt is dichtbij: in je mond en in je hart."
+      }
+     ]
+    },
+    {
+     "title": "Hart en mond",
+     "ref": "Romeinen 10:9-13",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wie met de mond belijdt dat Jezus Heer is, en met het hart gelooft dat God Hem opwekte, wordt gered."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 10,
+        "from": 12,
+        "to": 13
+       }
+      },
+      {
+       "k": "text",
+       "text": "Ook hier geen verschil tussen Jood en Griek."
+      },
+      {
+       "k": "ask",
+       "q": "Voor wie geldt wat Paulus hier zegt?",
+       "options": [
+        "Voor wie in Israël geboren is",
+        "Voor ieder die de Heer aanroept",
+        "Voor wie de hele wet houdt"
+       ],
+       "answer": 1,
+       "reply": "Dezelfde Heer is er voor allen."
+      }
+     ]
+    },
+    {
+     "title": "Horen en gehoord worden",
+     "ref": "Romeinen 10:14-21",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Paulus zet een keten neer: hoe roepen mensen Hem aan zonder geloof, hoe geloven zonder te horen, hoe horen zonder prediker, en hoe preken zonder gezonden te zijn?"
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 10,
+        "from": 17,
+        "to": 17
+       }
+      },
+      {
+       "k": "text",
+       "text": "Niet ieder die hoort, gaat erop in. Toch zegt God dat Hij de hele dag zijn handen uitstrekt naar een volk dat tegenspreekt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-romeinen_10_volgorde",
+   "q": "Zet de keten in de goede volgorde",
+   "items": [
+    "Iemand wordt uitgezonden",
+    "Hij verkondigt het goede nieuws",
+    "Mensen horen het",
+    "Zij geloven en roepen de Heer aan"
+   ],
+   "exp": "Paulus vertelt de keten achterstevoren; zo loopt zij in de tijd.",
+   "passage": {
+    "chapter": 10,
+    "from": 14,
+    "to": 15
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek de twee dingen die samen horen in de verzen 9 en 10: een plek binnenin en een plek die je hoort.",
+   "passages": [
+    {
+     "chapter": 10,
+     "from": 8,
+     "to": 15
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_10_dichtbij",
+   "kind": "Denkvraag",
+   "q": "Wat bedoelt Paulus met het woord dat dichtbij is?",
+   "options": [
+    "Alleen wie dicht bij Jeruzalem woont, kan het horen",
+    "Het staat in een boek dat iedereen thuis heeft liggen",
+    "Je hoeft geen onmogelijke reis te maken om het te krijgen"
+   ],
+   "answer": 2,
+   "exp": "Niet klimmen en niet afdalen: geloof neemt aan wat gegeven is.",
+   "passage": {
+    "chapter": 10,
+    "from": 6,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_10_gehoor",
+   "kind": "Meerkeuze",
+   "q": "Waaruit komt het geloof volgens Paulus voort?",
+   "options": [
+    "Uit het horen van het woord",
+    "Uit het houden van feestdagen",
+    "Uit het behoren tot een volk"
+   ],
+   "answer": 0,
+   "exp": "Daarom zijn er mensen nodig die het vertellen.",
+   "passage": {
+    "chapter": 10,
+    "from": 14,
+    "to": 17
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_10_handen",
+   "kind": "Waar of onwaar",
+   "q": "God heeft zich volgens dit hoofdstuk van Israël afgewend en roept niet meer.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Het hoofdstuk eindigt met uitgestrekte handen.",
+   "passage": {
+    "chapter": 10,
+    "from": 21,
+    "to": 21
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-romeinen_10_koppel",
+   "pairs": [
+    [
+     "Het hart",
+     "gelooft"
+    ],
+    [
+     "De mond",
+     "belijdt"
+    ],
+    [
+     "De oren",
+     "horen de boodschap"
+    ]
+   ],
+   "exp": "Zie de verzen 10 en 14.",
+   "passage": {
+    "chapter": 10,
+    "from": 10,
+    "to": 17
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Uit Deuteronomium",
+   "body": "De woorden over de hemel en de diepte komen van Mozes. Hij zei tegen Israël dat Gods gebod niet te hoog of te ver weg was, maar dichtbij. Paulus past dat toe op de boodschap over Christus.",
+   "passages": [
+    {
+     "book": "Deuteronomium",
+     "chapter": 30,
+     "from": 11,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Iemand heeft ooit iets aan jou doorverteld dat je leven raakte. Wie was dat, en wat zou jij zelf willen doorgeven?"
+  }
+ ]
+}

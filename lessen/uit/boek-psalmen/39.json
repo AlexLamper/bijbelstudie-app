@@ -27,7 +27,7 @@
    {"k":"text","text":"Hij smeekt God zijn tranen niet te negeren. Hij noemt zich een vreemdeling bij Hem, net als zijn voorouders."},
    {"k":"text","text":"Een vreemdeling woont ergens zonder eigen grond en is afhankelijk van zijn gastheer."},
    {"k":"verse","passage":{"chapter":39,"from":14,"to":14}},
-   {"k":"text","text":"Het slot is rauw: hij vraagt om even op adem te komen, voordat zijn leven voorbij is."}]}]},
+   {"k":"text","text":"Het slot is rauw: hij vraagt God even de strenge blik van hem af te wenden, zodat hij op adem kan komen voor zijn leven voorbij is."}]}]},
  {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_39_volgorde","q":"Zet de stappen van de psalm in de goede volgorde","items":["De dichter houdt zijn mond","Het brandt van binnen en hij spreekt","Hij stelt zijn hoop op God","Hij vraagt om even adem te krijgen"],"exp":"Van zwijgen (2) naar spreken (4), hoop (8) en het slotgebed (14).","passage":{"chapter":39,"from":2,"to":14}},
  {"t":"read","stage":"Lezen","wise":"Let op de vragen en beelden over hoe snel een leven voorbijgaat.","passages":[{"chapter":39,"from":2,"to":14}]},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_39_bezit","kind":"Denkvraag","q":"Wat zegt de psalm over mensen die druk bezig zijn met verzamelen?","options":["Ze weten niet wie het later krijgt","Ze leven daardoor langer","Ze doen het beste wat een mens kan doen"],"answer":0,"exp":"Men brengt bijeen en weet niet wie het zal nemen (39:7).","passage":{"chapter":39,"from":7,"to":7}},

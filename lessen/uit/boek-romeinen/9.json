@@ -1,0 +1,332 @@
+{
+ "title": "Verdriet om Israël",
+ "chapter": 9,
+ "book": "Romeinen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Van juichen naar verdriet",
+   "body": "Hoofdstuk 8 eindigde hoog: niets kan scheiden van Gods liefde. Dan verandert de toon. Veel mensen uit Paulus' eigen volk geloven niet in Jezus. Heeft Gods belofte aan Israël dan gefaald?",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Israël",
+     "value": "Het volk dat van Jakob afstamt, Paulus hoort erbij"
+    },
+    {
+     "icon": "question",
+     "label": "Verkiezing",
+     "value": "Dat God kiest. Christenen lezen dit hoofdstuk verschillend"
+    },
+    {
+     "icon": "scroll",
+     "label": "Schriftbewijs",
+     "value": "Paulus haalt veel teksten uit het Oude Testament aan"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Deel vier: Israël",
+   "body": "Hoofdstuk 9, 10 en 11 horen bij elkaar. Lees ze als één lang betoog.",
+   "current": 3,
+   "parts": [
+    {
+     "icon": "warning",
+     "title": "Allen schuldig",
+     "range": "1-3",
+     "desc": "Niemand gaat vrijuit, heiden noch Jood"
+    },
+    {
+     "icon": "heart",
+     "title": "Rechtvaardiging",
+     "range": "3-5",
+     "desc": "God spreekt vrij op grond van geloof"
+    },
+    {
+     "icon": "dove",
+     "title": "Leven door de Geest",
+     "range": "6-8",
+     "desc": "Een nieuw leven, met strijd en zekerheid"
+    },
+    {
+     "icon": "people",
+     "title": "Israël",
+     "range": "9-11",
+     "desc": "Wat betekent dit voor het volk Israël?"
+    },
+    {
+     "icon": "hand",
+     "title": "Het geleefde geloof",
+     "range": "12-16",
+     "desc": "Hoe je samen leeft als gemeente"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-romeinen_9_context",
+   "kind": "Meerkeuze",
+   "q": "Welke vraag houdt Paulus in dit hoofdstuk bezig?",
+   "options": [
+    "Of hij zelf nog wel Israëliet mag zijn",
+    "Of Gods woord aan Israël gefaald heeft",
+    "Of de Romeinen een tempel moeten bouwen"
+   ],
+   "answer": 1,
+   "exp": "Zijn antwoord begint meteen: Gods woord is niet uitgevallen.",
+   "passage": {
+    "chapter": 9,
+    "from": 4,
+    "to": 6
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Romeinen 9",
+   "scenes": [
+    {
+     "title": "Pijn om zijn volk",
+     "ref": "Romeinen 9:1-5",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Paulus zegt dat hij groot verdriet heeft. Hij zou zelfs zelf van Christus gescheiden willen zijn als dat zijn volk kon helpen."
+      },
+      {
+       "k": "text",
+       "text": "Israël kreeg veel: de verbonden, de wet, de dienst aan God en de beloften. En uit dit volk komt de Christus voort."
+      }
+     ]
+    },
+    {
+     "title": "Kinderen van de belofte",
+     "ref": "Romeinen 9:6-13",
+     "icon": "family",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Niet ieder die van Abraham afstamt, telt vanzelf als kind van de belofte. De lijn liep via Izaäk."
+      },
+      {
+       "k": "text",
+       "text": "Bij de tweeling Jakob en Ezau zei God al vóór de geboorte dat de oudste de jongste zou dienen. Het hing niet af van wat zij gedaan hadden."
+      },
+      {
+       "k": "ask",
+       "q": "Wat wil Paulus met Jakob en Ezau laten zien?",
+       "options": [
+        "Gods plan hangt aan zijn roeping, niet aan daden",
+        "De oudste zoon krijgt altijd de zegen",
+        "Wie het hardst werkt, wordt uitgekozen"
+       ],
+       "answer": 0,
+       "reply": "De woorden werden gesproken toen de kinderen nog niets gedaan hadden."
+      }
+     ]
+    },
+    {
+     "title": "De pottenbakker",
+     "ref": "Romeinen 9:14-24",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Is God dan onrechtvaardig? Beslist niet, zegt Paulus. God ontfermt Zich over wie Hij wil, dat is: Hij is barmhartig."
+      },
+      {
+       "k": "text",
+       "text": "Wie ben jij, vraagt hij, om God tegen te spreken? Een pottenbakker heeft macht over de klei."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 9,
+        "from": 23,
+        "to": 24
+       }
+      },
+      {
+       "k": "text",
+       "text": "Sommigen lezen hier vooral Gods keuze van personen, anderen zijn weg met volken. Paulus zegt wel dat God met veel geduld verdraagt."
+      }
+     ]
+    },
+    {
+     "title": "Een rest en een steen",
+     "ref": "Romeinen 9:25-33",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Met de profeten Hosea en Jesaja laat Paulus zien: God noemt ook andere volken zijn volk, en van Israël wordt een rest behouden."
+      },
+      {
+       "k": "text",
+       "text": "Andere volken kregen de gerechtigheid door geloof. Israël zocht haar als iets wat je door werken bereikt, en struikelde over een steen."
+      },
+      {
+       "k": "ask",
+       "q": "Waarover struikelde Israël volgens Paulus?",
+       "options": [
+        "Zij deden geen enkele moeite om God te dienen",
+        "Zij zochten het in werken en niet in geloof",
+        "Zij hadden nooit een belofte ontvangen"
+       ],
+       "answer": 1,
+       "reply": "Aan ijver ontbrak het niet. Het ging om de weg die zij kozen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-romeinen_9_volgorde",
+   "q": "Zet de stappen van Paulus in de goede volgorde",
+   "items": [
+    "Paulus heeft diep verdriet om zijn volk",
+    "Gods belofte loopt niet alleen via afstamming",
+    "God is als een pottenbakker vrij in zijn werk",
+    "Israël struikelde door niet uit geloof te zoeken"
+   ],
+   "exp": "Van verdriet gaat Paulus naar Gods vrijheid en dan naar het geloof.",
+   "passage": {
+    "chapter": 9,
+    "from": 1,
+    "to": 33
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Begin bij het verdriet van Paulus. Met die toon in je oor lees je de rest anders.",
+   "passages": [
+    {
+     "chapter": 9,
+     "from": 1,
+     "to": 5
+    },
+    {
+     "chapter": 9,
+     "from": 30,
+     "to": 33
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_9_verdriet",
+   "kind": "Meerkeuze",
+   "q": "Hoe spreekt Paulus over mensen uit zijn volk die niet geloven?",
+   "options": [
+    "Met spot en tevredenheid",
+    "Zonder dat het hem raakt",
+    "Met groot verdriet en liefde"
+   ],
+   "answer": 2,
+   "exp": "Hij noemt hen zijn broeders.",
+   "passage": {
+    "chapter": 9,
+    "from": 1,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_9_gegeven",
+   "kind": "Meerkeuze",
+   "q": "Waarom is Israël volgens Paulus bijzonder?",
+   "options": [
+    "Zij kregen de beloften en uit hen komt de Christus",
+    "Zij waren het grootste en sterkste volk van de wereld",
+    "Zij hadden als enigen nooit iets verkeerds gedaan"
+   ],
+   "answer": 0,
+   "exp": "Het zijn gaven van God, geen eigen prestaties.",
+   "passage": {
+    "chapter": 9,
+    "from": 4,
+    "to": 5
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_9_andere",
+   "kind": "Waar of onwaar",
+   "q": "Volgens dit hoofdstuk roept God alleen mensen uit de Joden.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij roept ook uit de andere volken.",
+   "passage": {
+    "chapter": 9,
+    "from": 24,
+    "to": 26
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-romeinen_9_koppel",
+   "pairs": [
+    [
+     "Izaäk",
+     "de lijn van de belofte"
+    ],
+    [
+     "Hosea",
+     "niet-volk wordt Gods volk"
+    ],
+    [
+     "Jesaja",
+     "een rest wordt behouden"
+    ]
+   ],
+   "exp": "Zie vers 7, vers 25 en vers 27.",
+   "passage": {
+    "chapter": 9,
+    "from": 6,
+    "to": 29
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Bij de pottenbakker",
+   "body": "Het beeld van klei en pottenbakker komt uit de profeten. Jeremia ziet een pottenbakker die een mislukte pot opnieuw vormt. Daar zegt God dat Hij zo met een volk kan omgaan, en dat omkeren verschil maakt.",
+   "passages": [
+    {
+     "book": "Jeremia",
+     "chapter": 18,
+     "from": 5,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Paulus houdt vragen over God en verdriet om mensen bij elkaar. Welke vraag over God vind jij moeilijk, en met wie kun je die delen?"
+  }
+ ]
+}

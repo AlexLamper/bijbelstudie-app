@@ -1,0 +1,300 @@
+{
+ "title": "De olijfboom",
+ "chapter": 11,
+ "book": "Romeinen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Is het afgelopen met Israël?",
+   "body": "Na twee hoofdstukken over ongeloof komt de directe vraag: heeft God zijn volk weggestuurd? Paulus antwoordt met een verhaal over Elia en met het beeld van een boom.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Elia",
+     "value": "Een profeet die dacht dat hij alleen was overgebleven"
+    },
+    {
+     "icon": "grain",
+     "label": "Olijfboom",
+     "value": "Een bekende vruchtboom; hier een beeld voor Gods volk"
+    },
+    {
+     "icon": "hand",
+     "label": "Enten",
+     "value": "Een tak van de ene boom vastmaken aan een andere"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-romeinen_11_context",
+   "kind": "Meerkeuze",
+   "q": "Wat wordt bedoeld met enten?",
+   "options": [
+    "Een boom omhakken en het hout verbranden",
+    "Een tak op een andere boom zetten, zodat hij daar groeit",
+    "Olijven persen tot er olie uit komt"
+   ],
+   "answer": 1,
+   "exp": "Paulus gebruikt dit voor gelovigen uit andere volken.",
+   "passage": {
+    "chapter": 11,
+    "from": 17,
+    "to": 17
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Romeinen 11",
+   "scenes": [
+    {
+     "title": "Niet verstoten",
+     "ref": "Romeinen 11:1-10",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Heeft God zijn volk verstoten? Nee. Paulus is zelf een Israëliet."
+      },
+      {
+       "k": "text",
+       "text": "Elia klaagde dat hij alleen over was. God zei dat Hij er zeven duizend had overgehouden. Zo is er ook nu een rest, uit genade."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 11,
+        "from": 5,
+        "to": 5
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waarom noemt Paulus zichzelf als voorbeeld?",
+       "options": [
+        "Hij is een Israëliet die niet verstoten is",
+        "Hij is de enige Israëliet die nog leeft",
+        "Hij wil niet meer bij zijn volk horen"
+       ],
+       "answer": 0,
+       "reply": "Zijn eigen leven laat zien dat God zijn volk niet heeft afgeschreven."
+      }
+     ]
+    },
+    {
+     "title": "Struikelen, niet voorgoed",
+     "ref": "Romeinen 11:11-16",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Hun struikelen is niet het einde. Door dit alles kwam de redding bij de andere volken."
+      },
+      {
+       "k": "text",
+       "text": "Paulus hoopt dat zijn volk daardoor jaloers wordt, in de goede zin: dat zij ook willen ontvangen wat anderen kregen."
+      }
+     ]
+    },
+    {
+     "title": "Geen reden tot trots",
+     "ref": "Romeinen 11:17-24",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Sommige takken zijn afgebroken. Wilde takken, gelovigen uit de volken, zijn op de boom geënt."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 11,
+        "from": 18,
+        "to": 18
+       }
+      },
+      {
+       "k": "text",
+       "text": "Zij staan door geloof, dus niet hooghartig worden. En God kan de afgebroken takken weer terugzetten."
+      },
+      {
+       "k": "ask",
+       "q": "Welke waarschuwing krijgt de geënte tak?",
+       "options": [
+        "Niet meer groeien dan de andere takken",
+        "Niet opscheppen: de wortel draagt jou",
+        "Niet dicht bij de oude takken komen"
+       ],
+       "answer": 1,
+       "reply": "Wie later is toegevoegd, leeft van wat er al was."
+      }
+     ]
+    },
+    {
+     "title": "Een geheimenis en een lied",
+     "ref": "Romeinen 11:25-36",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Paulus noemt een verborgenheid: de verharding is gedeeltelijk en tijdelijk, en zo zal heel Israël gered worden. Over wie 'heel Israël' is, denken christenen verschillend."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 11,
+        "from": 29,
+        "to": 29
+       }
+      },
+      {
+       "k": "text",
+       "text": "Daarna houdt het redeneren op en begint Paulus te zingen over de diepte van Gods wijsheid."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-romeinen_11_volgorde",
+   "q": "Zet de gedachtegang in de goede volgorde",
+   "items": [
+    "God heeft zijn volk niet verstoten",
+    "Door het struikelen kwam redding bij de volken",
+    "Geënte takken mogen niet opscheppen",
+    "Paulus prijst Gods diepe wijsheid"
+   ],
+   "exp": "Van de vraag over Israël loopt het hoofdstuk uit in lofzang.",
+   "passage": {
+    "chapter": 11,
+    "from": 1,
+    "to": 36
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Stel je de boom voor terwijl je leest: wortel, oude takken en nieuwe takken.",
+   "passages": [
+    {
+     "chapter": 11,
+     "from": 17,
+     "to": 24
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_11_elia",
+   "kind": "Meerkeuze",
+   "q": "Wat leerde Elia in het verhaal dat Paulus noemt?",
+   "options": [
+    "Dat hij het volk moest verlaten en alleen leven",
+    "Dat alle profeten voortaan veilig zouden zijn",
+    "Dat hij niet de enige was die God trouw bleef"
+   ],
+   "answer": 2,
+   "exp": "God had meer mensen bewaard dan Elia zag.",
+   "passage": {
+    "chapter": 11,
+    "from": 2,
+    "to": 4
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_11_slot",
+   "kind": "Denkvraag",
+   "q": "Waarom eindigt Paulus met een lofzang?",
+   "options": [
+    "Gods wegen zijn groter dan wij kunnen doorgronden",
+    "Hij heeft nu op elke vraag een volledig antwoord",
+    "Hij wil dat de brief hier helemaal stopt"
+   ],
+   "answer": 0,
+   "exp": "Hij bewondert wat hij niet kan overzien.",
+   "passage": {
+    "chapter": 11,
+    "from": 33,
+    "to": 36
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_11_terug",
+   "kind": "Waar of onwaar",
+   "q": "Volgens Paulus kunnen afgebroken takken nooit meer terug op de boom.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "God is machtig hen weer te enten.",
+   "passage": {
+    "chapter": 11,
+    "from": 23,
+    "to": 24
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-romeinen_11_koppel",
+   "pairs": [
+    [
+     "De wortel",
+     "draagt de takken"
+    ],
+    [
+     "Geënte takken",
+     "staan door geloof"
+    ],
+    [
+     "De rest",
+     "is er uit genade"
+    ]
+   ],
+   "exp": "Zie de verzen 18, 20 en 5.",
+   "passage": {
+    "chapter": 11,
+    "from": 5,
+    "to": 20
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Het verhaal van Elia",
+   "body": "Elia was na een zware tijd gevlucht naar de berg Horeb. Daar klaagde hij dat hij alleen over was. God sprak met hem en vertelde dat er nog veel mensen waren die niet voor Baäl hadden gebogen.",
+   "passages": [
+    {
+     "book": "1 Koningen",
+     "chapter": 19,
+     "from": 18,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Paulus waarschuwt tegen neerkijken op anderen. Tegenover welke groep merk jij soms dat je je beter voelt?"
+  }
+ ]
+}

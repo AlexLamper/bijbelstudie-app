@@ -1,0 +1,296 @@
+{
+ "title": "Vrede, hoop en twee mensen",
+ "chapter": 5,
+ "book": "Romeinen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Wat volgt op de vrijspraak",
+   "body": "Na het voorbeeld van Abraham begint Paulus met 'dan': als gelovigen vrijgesproken zijn, wat betekent dat voor hun leven? Daarna vergelijkt hij twee mensen: Adam en Jezus Christus.",
+   "facts": [
+    {
+     "icon": "heart",
+     "label": "Vrede met God",
+     "value": "De vijandschap is voorbij"
+    },
+    {
+     "icon": "people",
+     "label": "Adam",
+     "value": "De eerste mens uit Genesis"
+    },
+    {
+     "icon": "warning",
+     "label": "Verdrukking",
+     "value": "Moeilijkheden en tegenstand"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-romeinen_5_context",
+   "kind": "Meerkeuze",
+   "q": "Waarmee begint dit hoofdstuk?",
+   "options": [
+    "Met wat de vrijspraak oplevert",
+    "Met nieuwe regels voor de tempel",
+    "Met een reisverslag over Spanje"
+   ],
+   "answer": 0,
+   "exp": "Het eerste gevolg dat Paulus noemt is vrede met God.",
+   "passage": {
+    "chapter": 5,
+    "from": 1,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Romeinen 5",
+   "scenes": [
+    {
+     "title": "Vrede en hoop",
+     "ref": "Romeinen 5:1-5",
+     "icon": "dove",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wie door geloof gerechtvaardigd is, heeft vrede bij God door Jezus Christus. Er is hoop op Gods heerlijkheid."
+      },
+      {
+       "k": "text",
+       "text": "Zelfs in moeilijkheden is er iets om over te roemen. Ze werken als een keten."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 5,
+        "from": 3,
+        "to": 4
+       }
+      },
+      {
+       "k": "text",
+       "text": "Die hoop stelt niet teleur, omdat Gods liefde door de Heilige Geest in de harten is uitgegoten."
+      },
+      {
+       "k": "ask",
+       "q": "Wat brengt verdrukking volgens Paulus op gang?",
+       "options": [
+        "Volhouden, beproefd karakter en hoop",
+        "Twijfel, boosheid en wegblijven",
+        "Rijkdom, rust en aanzien"
+       ],
+       "answer": 0,
+       "reply": "Hij noemt lijden niet fijn, maar zegt dat het niet zinloos hoeft te zijn."
+      }
+     ]
+    },
+    {
+     "title": "Liefde die eerst komt",
+     "ref": "Romeinen 5:6-11",
+     "icon": "cross",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Christus stierf toen mensen zwak en zonder God waren. Voor een goed mens zou iemand misschien willen sterven."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 5,
+        "from": 8,
+        "to": 8
+       }
+      },
+      {
+       "k": "text",
+       "text": "Verzoend betekent: van vijand weer vriend geworden. Wie door zijn dood verzoend is, zal zeker ook door zijn leven behouden worden."
+      },
+      {
+       "k": "ask",
+       "q": "Wanneer stierf Christus voor de mensen?",
+       "options": [
+        "Nadat zij hun leven hadden gebeterd",
+        "Toen zij nog zondaars waren",
+        "Toen zij Hem daarom hadden gevraagd"
+       ],
+       "answer": 1,
+       "reply": "De liefde wacht niet tot iemand haar verdient."
+      }
+     ]
+    },
+    {
+     "title": "Door één mens",
+     "ref": "Romeinen 5:12-14",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Door één mens, Adam, kwam de zonde in de wereld, en met de zonde de dood. De dood bereikte alle mensen."
+      },
+      {
+       "k": "text",
+       "text": "Adam is in één opzicht een voorbeeld van Wie komen zou: wat hij deed, raakte velen. Hoe de zonde van Adam precies doorwerkt, leggen christenen verschillend uit."
+      }
+     ]
+    },
+    {
+     "title": "Meer genade",
+     "ref": "Romeinen 5:15-21",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Toch zijn Adam en Christus niet gelijk. De gave van God is overvloediger dan de schade."
+      },
+      {
+       "k": "text",
+       "text": "Door de ongehoorzaamheid van de een werden velen zondaars. Door de gehoorzaamheid van de Ander worden velen rechtvaardig. Waar de zonde toenam, was de genade nog veel groter."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-romeinen_5_volgorde",
+   "q": "Zet de keten uit het begin in de goede volgorde",
+   "items": [
+    "Verdrukking",
+    "Volharding",
+    "Beproefd karakter",
+    "Hoop"
+   ],
+   "exp": "De ene stap bouwt op de andere, en de hoop stelt niet teleur.",
+   "passage": {
+    "chapter": 5,
+    "from": 3,
+    "to": 5
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek de woorden die vertellen hoe de mensen eraan toe waren toen Christus stierf.",
+   "passages": [
+    {
+     "chapter": 5,
+     "from": 1,
+     "to": 11
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_5_liefde",
+   "kind": "Meerkeuze",
+   "q": "Waaraan is volgens Paulus Gods liefde te zien?",
+   "options": [
+    "God geeft gelovigen een leven zonder problemen",
+    "God beloont wie het meest voor Hem doet",
+    "Christus stierf voor mensen die nog zondaars waren"
+   ],
+   "answer": 2,
+   "exp": "Dat is voor Paulus het bewijs.",
+   "passage": {
+    "chapter": 5,
+    "from": 6,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_5_adam",
+   "kind": "Denkvraag",
+   "q": "Waarom zet Paulus Adam naast Christus?",
+   "options": [
+    "Zij leefden in dezelfde tijd en kenden elkaar goed",
+    "Wat één doet, raakt velen, bij de een schade en bij de Ander redding",
+    "Zij gaven allebei de wet aan het volk Israël"
+   ],
+   "answer": 1,
+   "exp": "De vergelijking laat vooral zien dat de genade groter is.",
+   "passage": {
+    "chapter": 5,
+    "from": 15,
+    "to": 19
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_5_meer",
+   "kind": "Waar of onwaar",
+   "q": "Volgens Paulus is de genade kleiner dan de schade door de zonde.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij zegt juist dat de genade veel overvloediger is.",
+   "passage": {
+    "chapter": 5,
+    "from": 15,
+    "to": 20
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-romeinen_5_koppel",
+   "pairs": [
+    [
+     "Adam",
+     "door hem kwam de dood"
+    ],
+    [
+     "Christus",
+     "door Hem komt leven"
+    ],
+    [
+     "De Heilige Geest",
+     "door Hem komt Gods liefde in het hart"
+    ]
+   ],
+   "exp": "Zie vers 12, vers 17 en vers 5.",
+   "passage": {
+    "chapter": 5,
+    "from": 5,
+    "to": 21
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Terug naar de tuin",
+   "body": "Wat Paulus over Adam zegt, gaat terug op Genesis 3. Daar eten de eerste mensen van de verboden boom en horen zij dat zij tot stof zullen terugkeren. Paulus zet daar de gehoorzaamheid van Christus tegenover.",
+   "passages": [
+    {
+     "book": "Genesis",
+     "chapter": 3,
+     "from": 17,
+     "to": 19
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Paulus noemt een keten van moeilijkheid naar hoop. Herken je daar iets van uit je eigen leven, of loopt het bij jou anders?"
+  }
+ ]
+}

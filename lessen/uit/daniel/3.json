@@ -1,0 +1,300 @@
+{
+ "title": "Drie mannen in het vuur",
+ "chapter": 3,
+ "book": "Daniël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een gouden beeld",
+   "body": "Nebukadnezar richt een heel hoog beeld op in de vlakte Dura. Alle bestuurders van het rijk moeten bij de inwijding zijn.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Beeld",
+     "value": "Van goud, veel hoger dan een huis"
+    },
+    {
+     "icon": "warning",
+     "label": "Bevel",
+     "value": "Knielen als de muziek klinkt"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Wat moet iedereen doen als de muziek klinkt?",
+   "exp": "Wie niet knielt, gaat in de brandende oven (vers 5-6).",
+   "options": [
+    "Knielen en het beeld aanbidden",
+    "Een lied voor de koning zingen",
+    "Goud brengen naar het paleis"
+   ],
+   "answer": 0,
+   "id": "daniel_3_mc1",
+   "passage": {
+    "chapter": 3,
+    "from": 5,
+    "to": 6
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Daniël 3",
+   "scenes": [
+    {
+     "title": "De inwijding",
+     "ref": "Daniël 3:1-7",
+     "icon": "crowd",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De muziek klinkt en alle volken knielen voor het beeld."
+      },
+      {
+       "k": "text",
+       "text": "Wie weigert, wacht een brandende oven."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 3,
+        "from": 4,
+        "to": 6
+       }
+      }
+     ]
+    },
+    {
+     "title": "Aangeklaagd",
+     "ref": "Daniël 3:8-15",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Sommige Chaldeeën klagen Joodse mannen aan: Sadrach, Mesach en Abednego eren het beeld niet."
+      },
+      {
+       "k": "text",
+       "text": "De koning is woedend en geeft hun nog een kans. Welke god zou u uit mijn hand kunnen redden, vraagt hij."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom worden de drie aangeklaagd?",
+       "options": [
+        "Ze stalen goud uit het paleis",
+        "Ze knielen niet voor het beeld",
+        "Ze wilden de koning afzetten"
+       ],
+       "answer": 1,
+       "reply": "Ze eren de goden van de koning niet."
+      }
+     ]
+    },
+    {
+     "title": "Ook als God niet redt",
+     "ref": "Daniël 3:16-18",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het antwoord van de drie is rustig en duidelijk."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 3,
+        "from": 17,
+        "to": 18
+       }
+      },
+      {
+       "k": "text",
+       "text": "Ze geloven dat God kan redden. Maar ook als Hij het niet doet, buigen zij niet."
+      },
+      {
+       "k": "ask",
+       "q": "Wat zeggen ze over redding?",
+       "options": [
+        "God moet redden, anders knielen ze alsnog",
+        "Ze redden zichzelf met een slim plan",
+        "God kan redden, maar hun keus hangt er niet van af"
+       ],
+       "answer": 2,
+       "reply": "Hun trouw is geen ruil."
+      }
+     ]
+    },
+    {
+     "title": "Vier in de oven",
+     "ref": "Daniël 3:19-30",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De oven wordt veel heter gestookt. De soldaten die de drie erin gooien, komen om."
+      },
+      {
+       "k": "text",
+       "text": "Dan ziet de koning vier mannen vrij rondlopen. De drie komen eruit: geen haar verbrand, zelfs geen brandlucht."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 3,
+        "from": 25,
+        "to": 25
+       }
+      },
+      {
+       "k": "text",
+       "text": "Nebukadnezar prijst hun God, die zijn engel stuurde en hen redde."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "q": "Zet in de goede volgorde",
+   "items": [
+    "Iedereen moet voor het beeld knielen",
+    "De drie weigeren",
+    "Ze worden in de oven gegooid",
+    "De koning prijst hun God"
+   ],
+   "exp": "Zo verloopt het verhaal.",
+   "stage": "Verhaallijn",
+   "id": "daniel_3_volgorde1",
+   "passage": {
+    "chapter": 3,
+    "from": 4,
+    "to": 28
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees het antwoord van de drie twee keer.",
+   "passages": [
+    {
+     "chapter": 3,
+     "from": 14,
+     "to": 18
+    },
+    {
+     "chapter": 3,
+     "from": 24,
+     "to": 27
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wat ziet de koning in de oven?",
+   "exp": "Vers 25: vier mannen, zonder letsel.",
+   "options": [
+    "Vier mannen die vrij rondlopen",
+    "Drie mannen die nog gebonden zijn",
+    "Een leeg vuur zonder iemand erin"
+   ],
+   "answer": 0,
+   "id": "daniel_3_mc2",
+   "passage": {
+    "chapter": 3,
+    "from": 24,
+    "to": 25
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Waar of onwaar",
+   "q": "De drie weigeren alleen omdat ze zeker weten dat ze gered worden.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Ze zeggen: ook als God niet redt, aanbidden we het beeld niet (vers 18).",
+   "id": "daniel_3_mc3",
+   "passage": {
+    "chapter": 3,
+    "from": 17,
+    "to": 18
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Aan wie geeft Nebukadnezar de eer na de redding?",
+   "exp": "Vers 28 en 29: geen andere god kan zo redden.",
+   "options": [
+    "Aan zijn eigen gouden beeld",
+    "Aan de God van de drie mannen",
+    "Aan de sterkste soldaten"
+   ],
+   "answer": 1,
+   "id": "daniel_3_mc4",
+   "passage": {
+    "chapter": 3,
+    "from": 28,
+    "to": 29
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "Nebukadnezar",
+     "richt het beeld op"
+    ],
+    [
+     "Chaldeeën",
+     "klagen de Joden aan"
+    ],
+    [
+     "De drie vrienden",
+     "weigeren te knielen"
+    ]
+   ],
+   "exp": "Zie de verzen 1, 8 en 18.",
+   "id": "daniel_3_koppel1",
+   "passage": {
+    "chapter": 3,
+    "from": 1,
+    "to": 18
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Wie is de vierde?",
+   "body": "De koning zegt dat de vierde lijkt op een zoon van de goden. Later spreekt hij van een engel. Veel christenen denken bij deze gestalte aan Christus, anderen aan een engel. De tekst zelf noemt geen naam."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "De drie zeggen: ook als het anders loopt, blijven we trouw. Wat vind je daarvan?"
+  }
+ ]
+}

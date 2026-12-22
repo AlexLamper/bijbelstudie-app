@@ -1,0 +1,292 @@
+{
+ "title": "Willen en toch niet doen",
+ "chapter": 7,
+ "book": "Romeinen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Hoe zit het met de wet?",
+   "body": "Paulus zei dat gelovigen niet onder de wet zijn maar onder de genade. Dan rijst de vraag of de wet iets slechts is. Dit hoofdstuk gaat daarover, en eindigt in een eerlijke worsteling.",
+   "facts": [
+    {
+     "icon": "scroll",
+     "label": "De wet",
+     "value": "Gods geboden, zoals Israël die ontving"
+    },
+    {
+     "icon": "heart",
+     "label": "Huwelijk",
+     "value": "Het voorbeeld waarmee Paulus begint"
+    },
+    {
+     "icon": "question",
+     "label": "De ik-persoon",
+     "value": "Wie hier 'ik' zegt, leggen christenen verschillend uit"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-romeinen_7_context",
+   "kind": "Meerkeuze",
+   "q": "Welke vraag over de wet moet Paulus beantwoorden?",
+   "options": [
+    "Of de wet in het Latijn vertaald moet worden",
+    "Of Mozes de wet zelf heeft bedacht",
+    "Of de wet zelf iets slechts is"
+   ],
+   "answer": 2,
+   "exp": "Zijn antwoord: de wet is heilig en goed.",
+   "passage": {
+    "chapter": 7,
+    "from": 7,
+    "to": 12
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Romeinen 7",
+   "scenes": [
+    {
+     "title": "Vrij door een sterfgeval",
+     "ref": "Romeinen 7:1-6",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De wet geldt zolang iemand leeft. Een getrouwde vrouw is aan haar man gebonden, maar na zijn dood is zij vrij."
+      },
+      {
+       "k": "text",
+       "text": "Zo zijn gelovigen door Christus' lichaam dood voor de wet. Ze horen nu bij Hem die is opgestaan, om vrucht te dragen voor God: goede dingen die uit die band groeien."
+      }
+     ]
+    },
+    {
+     "title": "De wet is goed",
+     "ref": "Romeinen 7:7-13",
+     "icon": "scroll",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Is de wet dan zonde? Beslist niet. Door het gebod dat je niet mag begeren, leer je begeren herkennen."
+      },
+      {
+       "k": "text",
+       "text": "De zonde maakte misbruik van het gebod. Een verbodsbordje kan juist nieuwsgierig maken."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 7,
+        "from": 12,
+        "to": 12
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waar ligt volgens Paulus het probleem?",
+       "options": [
+        "Bij de zonde, die het goede gebod misbruikt",
+        "Bij de wet, die uit zichzelf slecht is",
+        "Bij Mozes, die de wet verkeerd doorgaf"
+       ],
+       "answer": 0,
+       "reply": "De wet blijft heilig. De zonde laat juist via het goede zien hoe erg zij is."
+      }
+     ]
+    },
+    {
+     "title": "Een strijd van binnen",
+     "ref": "Romeinen 7:14-20",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu spreekt Paulus over 'ik'. Deze mens wil het goede, maar doet het kwade dat hij haat."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 7,
+        "from": 19,
+        "to": 19
+       }
+      },
+      {
+       "k": "text",
+       "text": "Sommigen lezen dit als het leven van een gelovige, anderen als dat van iemand zonder Christus. Duidelijk is dat eigen wilskracht niet genoeg is."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is het pijnlijke voor de mens die hier spreekt?",
+       "options": [
+        "Hij weet niet wat goed of kwaad is",
+        "Willen en doen komen niet overeen",
+        "Hij mag van niemand het goede doen"
+       ],
+       "answer": 1,
+       "reply": "Het willen is er wel. Het volbrengen lukt niet."
+      }
+     ]
+    },
+    {
+     "title": "Wie verlost mij?",
+     "ref": "Romeinen 7:21-25",
+     "icon": "cross",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Van binnen heeft deze mens plezier in Gods wet. Toch is er iets in hem dat ertegen vecht en hem gevangen neemt."
+      },
+      {
+       "k": "text",
+       "text": "Hij roept het uit: wie zal mij verlossen? Meteen volgt dank aan God, door Jezus Christus."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-romeinen_7_volgorde",
+   "q": "Zet de gedachtegang in de goede volgorde",
+   "items": [
+    "Gelovigen zijn vrij van de oude band met de wet",
+    "De wet is goed, de zonde misbruikt haar",
+    "Ik wil het goede, maar doe het niet",
+    "Dank aan God, die verlost door Jezus"
+   ],
+   "exp": "Het hoofdstuk loopt uit van een uitleg over de wet in een roep om hulp.",
+   "passage": {
+    "chapter": 7,
+    "from": 1,
+    "to": 25
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees dit alsof iemand hardop nadenkt. Welke woorden komen steeds terug?",
+   "passages": [
+    {
+     "chapter": 7,
+     "from": 15,
+     "to": 25
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_7_wet",
+   "kind": "Meerkeuze",
+   "q": "Wat zegt Paulus over de wet?",
+   "options": [
+    "Zij is de oorzaak van al het kwaad",
+    "Zij was een vergissing van mensen",
+    "Zij is heilig, rechtvaardig en goed"
+   ],
+   "answer": 2,
+   "exp": "Hij verdedigt de wet uitdrukkelijk.",
+   "passage": {
+    "chapter": 7,
+    "from": 12,
+    "to": 12
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_7_roep",
+   "kind": "Meerkeuze",
+   "q": "Waar zoekt de mens aan het eind de uitweg?",
+   "options": [
+    "Bij God, door Jezus Christus",
+    "In nog strengere regels voor zichzelf",
+    "In het vergeten van Gods geboden"
+   ],
+   "answer": 0,
+   "exp": "De vraag naar wie verlost, krijgt een Naam als antwoord.",
+   "passage": {
+    "chapter": 7,
+    "from": 24,
+    "to": 25
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_7_wil",
+   "kind": "Waar of onwaar",
+   "q": "De mens die in vers 14 tot 25 spreekt, wil helemaal niet het goede doen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij wil het wel, maar het lukt hem niet.",
+   "passage": {
+    "chapter": 7,
+    "from": 15,
+    "to": 21
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-romeinen_7_koppel",
+   "pairs": [
+    [
+     "De wet",
+     "laat zonde herkennen"
+    ],
+    [
+     "De zonde",
+     "misbruikt het gebod"
+    ],
+    [
+     "Wie bij Christus hoort",
+     "dient op een nieuwe manier"
+    ]
+   ],
+   "exp": "Zie de verzen 7, 11 en 6.",
+   "passage": {
+    "chapter": 7,
+    "from": 4,
+    "to": 13
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Het tiende gebod",
+   "body": "Het gebod dat Paulus noemt, is het laatste van de Tien Geboden: niet begeren. Het gaat niet om een daad die anderen zien, maar om wat in iemand zelf leeft. Juist daar begint de strijd.",
+   "passages": [
+    {
+     "book": "Exodus",
+     "chapter": 20,
+     "from": 17,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Herken je het verschil tussen wat je wilt en wat je doet? Wat zou jou helpen om daar eerlijk over te zijn?"
+  }
+ ]
+}

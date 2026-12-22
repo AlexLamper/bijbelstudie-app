@@ -9,7 +9,7 @@
   {"icon":"warning","title":"Boek III","range":"73-89","desc":"Asaf en Korach, vaak donker van toon"},
   {"icon":"crown","title":"Boek IV","range":"90-106","desc":"De HEER is Koning"},
   {"icon":"heart","title":"Boek V","range":"107-150","desc":"Pelgrimsliederen en lof"}]},
- {"t":"mc","stage":"Context","id":"boek-psalmen_73_context","kind":"Meerkeuze","q":"Met welke vraag worstelt de dichter?","options":["Waarom slechte mensen het goed lijken te hebben","Hoe je een goed lied op muziek zet","Waar je de beste akkers kunt kopen"],"answer":0,"exp":"Hij was jaloers toen hij de voorspoed van slechte mensen zag.","passage":{"chapter":73,"from":3,"to":3}},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_73_context","kind":"Meerkeuze","q":"Met welke vraag worstelt de dichter?","options":["Waarom slechte mensen het goed lijken te hebben","Of God wel echt bestaat","Waarom een gelovige offers moet brengen"],"answer":0,"exp":"Hij was jaloers toen hij de voorspoed van slechte mensen zag.","passage":{"chapter":73,"from":3,"to":3}},
  {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 73","scenes":[
   {"title":"Bijna uitgegleden","ref":"Psalm 73:1-3","icon":"road","place":null,"visual":"none","beats":[
    {"k":"text","text":"De dichter begint met zijn conclusie: God is goed voor wie zuiver van hart is."},
@@ -26,7 +26,7 @@
    {"k":"verse","passage":{"chapter":73,"from":15,"to":16}}]},
   {"title":"In het heiligdom","ref":"Psalm 73:17-22","icon":"house","place":null,"visual":"none","beats":[
    {"k":"text","text":"Alles verandert als hij Gods heiligdom binnengaat. Daar gaat hij op het einde van die mensen letten."},
-   {"k":"text","text":"Hun voorspoed is glad terrein. Ze is zo voorbij als een droom na het wakker worden."},
+   {"k":"text","text":"Zij staan op glad terrein. Hun voorspoed is zo voorbij als een droom na het wakker worden."},
    {"k":"text","text":"Achteraf ziet hij dat zijn bitterheid hem dom maakte, als een dier."},
    {"k":"ask","q":"Waar krijgt de dichter een andere kijk op de zaak?","options":["Op de markt tussen de rijken","In Gods heiligdom","Op een lange reis door de woestijn"],"answer":1,"reply":"Bij God kijkt hij niet alleen naar nu, maar ook naar het einde. Dan verandert het plaatje."}]},
   {"title":"Dicht bij God","ref":"Psalm 73:23-28","icon":"hand","place":null,"visual":"none","beats":[
@@ -34,7 +34,7 @@
    {"k":"verse","passage":{"chapter":73,"from":25,"to":26}},
    {"k":"text","text":"Zijn conclusie: dicht bij God zijn is goed voor mij."}]}]},
  {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_73_volgorde","q":"Zet de weg van de dichter in de goede volgorde","items":["Jaloers op de voorspoed van anderen","Twijfelen of eerlijk leven zin heeft","Het heiligdom binnengaan","Zeggen dat bij God zijn goed is"],"exp":"Van jaloezie (3) via twijfel (13) en het keerpunt (17) naar vertrouwen (28).","passage":{"chapter":73,"from":2,"to":28}},
- {"t":"read","stage":"Lezen","wise":"Zoek het vers met 'totdat'. Daar draait de psalm om.","passages":[{"chapter":73,"from":12,"to":28}]},
+ {"t":"read","stage":"Lezen","wise":"Lees vers 17 extra langzaam. Daar draait de psalm om.","passages":[{"chapter":73,"from":12,"to":28}]},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_73_hand","kind":"Meerkeuze","q":"Wat ontdekt de dichter over de tijd dat hij verbitterd was?","options":["God had hem toen losgelaten","God hield hem toch vast","Zijn vrienden droegen hem alleen"],"answer":1,"exp":"God had zijn rechterhand gevat (73:23).","passage":{"chapter":73,"from":21,"to":23}},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_73_kern","kind":"Denkvraag","q":"Wat is uiteindelijk het grootste goed voor de dichter?","options":["Zelf net zo rijk worden als de anderen","Gelijk krijgen in een rechtszaak","Bij God zijn"],"answer":2,"exp":"Hij verlangt naast God niets anders en vindt het goed om dicht bij Hem te zijn.","passage":{"chapter":73,"from":25,"to":28}},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_73_waar","kind":"Waar of onwaar","q":"De dichter heeft nooit getwijfeld of het zin heeft om eerlijk te leven.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij vroeg zich af of hij zijn hart voor niets zuiver had gehouden (73:13).","passage":{"chapter":73,"from":13,"to":14}},

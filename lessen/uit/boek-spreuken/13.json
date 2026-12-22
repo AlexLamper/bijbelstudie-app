@@ -1,0 +1,334 @@
+{
+ "title": "Met wie ga je om",
+ "chapter": 13,
+ "book": "Spreuken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Leren, hopen en sparen",
+   "body": "Dit hoofdstuk kijkt naar wat iemand vormt: opvoeding, gezelschap en geduld. Veel dingen groeien langzaam.",
+   "facts": [
+    {
+     "icon": "family",
+     "label": "Vader en zoon",
+     "value": "Het begint weer met luisteren naar onderwijs"
+    },
+    {
+     "icon": "star",
+     "label": "Boom van leven",
+     "value": "Een beeld voor iets dat nieuwe kracht geeft"
+    },
+    {
+     "icon": "grain",
+     "label": "Roede",
+     "value": "Een stok; hier beeld voor straf en correctie"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-spreuken_13_context",
+   "kind": "Meerkeuze",
+   "q": "Wat betekent een boom van leven als beeld?",
+   "options": [
+    "Iets dat nieuwe kracht en vreugde geeft",
+    "Een boom die in de winter niet kaal wordt",
+    "Een stamboom van de familie"
+   ],
+   "answer": 0,
+   "exp": "Het beeld komt vaker in Spreuken voor.",
+   "passage": {
+    "chapter": 13,
+    "from": 12,
+    "to": 12
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Spreuken 13",
+   "scenes": [
+    {
+     "title": "Je mond bewaken",
+     "ref": "Spreuken 13:1-3",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een wijze zoon neemt onderwijs aan, een spotter niet."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 13,
+        "from": 3,
+        "to": 3
+       }
+      },
+      {
+       "k": "text",
+       "text": "Wie alles eruit gooit, komt in moeilijkheden. Wie let op zijn woorden, beschermt zijn eigen leven."
+      }
+     ]
+    },
+    {
+     "title": "Rijk en arm van buiten",
+     "ref": "Spreuken 13:7-11",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Schijn kan bedriegen. De een doet zich rijk voor en heeft niets; de ander doet zich arm voor en bezit veel."
+      },
+      {
+       "k": "text",
+       "text": "Een rijke kan met zijn geld zijn leven vrijkopen; een arme wordt niet eens bedreigd."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 13,
+        "from": 11,
+        "to": 11
+       }
+      },
+      {
+       "k": "text",
+       "text": "Geld dat vlug en leeg verkregen is, slinkt. Wat beetje bij beetje verzameld wordt, groeit."
+      },
+      {
+       "k": "ask",
+       "q": "Welk bezit groeit volgens vers 11?",
+       "options": [
+        "Wat iemand van een ander leent",
+        "Wat iemand stap voor stap verzamelt",
+        "Wat iemand in een klap wint"
+       ],
+       "answer": 1,
+       "reply": "Geduldig werk is beter dan snel gewin."
+      }
+     ]
+    },
+    {
+     "title": "Wachten dat lang duurt",
+     "ref": "Spreuken 13:12-19",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 13,
+        "from": 12,
+        "to": 12
+       }
+      },
+      {
+       "k": "text",
+       "text": "De spreuk ontkent niet dat wachten pijn kan doen. Een vervulde wens is zoet."
+      },
+      {
+       "k": "text",
+       "text": "Ook helpt het onderwijs van een wijze: het is als een bron die je weghoudt van dodelijke valstrikken."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet langdurig uitgestelde hoop volgens vers 12?",
+       "options": [
+        "Zij maakt iemand sterker",
+        "Zij verdwijnt vanzelf",
+        "Zij maakt het hart ziek"
+       ],
+       "answer": 2,
+       "reply": "Spreuken benoemt eerlijk hoe zwaar wachten kan zijn."
+      }
+     ]
+    },
+    {
+     "title": "Vrienden vormen je",
+     "ref": "Spreuken 13:20-22",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu misschien de bekendste spreuk van het hoofdstuk."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 13,
+        "from": 20,
+        "to": 20
+       }
+      },
+      {
+       "k": "text",
+       "text": "Met wie je optrekt, maakt uit: wijsheid en dwaasheid zijn allebei besmettelijk."
+      },
+      {
+       "k": "text",
+       "text": "En wat een goed mens nalaat, kan zelfs zijn kleinkinderen nog ten goede komen."
+      }
+     ]
+    },
+    {
+     "title": "Liefde die corrigeert",
+     "ref": "Spreuken 13:23-25",
+     "icon": "family",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een veld van een arme kan veel opbrengen, maar door onrecht gaat het soms verloren."
+      },
+      {
+       "k": "text",
+       "text": "Dan staat er dat een vader die zijn zoon nooit terechtwijst, niet echt liefheeft. Hij noemt de stok, het middel van die tijd."
+      },
+      {
+       "k": "text",
+       "text": "Christenen denken verschillend over lichamelijke straf. De kern is: liefde kijkt niet weg, maar wil een kind goed leren leven."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vers 20 is kort. Denk na welke mensen jou het meest hebben gevormd.",
+   "passages": [
+    {
+     "chapter": 13,
+     "from": 1,
+     "to": 4
+    },
+    {
+     "chapter": 13,
+     "from": 12,
+     "to": 14
+    },
+    {
+     "chapter": 13,
+     "from": 20,
+     "to": 21
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_13_omgang",
+   "kind": "Meerkeuze",
+   "q": "Wat gebeurt er met wie optrekt met wijze mensen?",
+   "options": [
+    "Hij wordt zelf ook wijzer",
+    "Hij hoeft zelf niet meer na te denken",
+    "Hij wordt door hen beschermd tegen armoede"
+   ],
+   "answer": 0,
+   "exp": "Gezelschap werkt door in wie je wordt.",
+   "passage": {
+    "chapter": 13,
+    "from": 20,
+    "to": 20
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_13_schijn",
+   "kind": "Waar of onwaar",
+   "q": "Aan iemands uiterlijk zie je volgens vers 7 altijd of hij rijk is.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Mensen kunnen zich rijker of armer voordoen dan ze zijn.",
+   "passage": {
+    "chapter": 13,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_13_denk",
+   "kind": "Denkvraag",
+   "q": "Iemand zet alles in op een snelle winst. Welke spreuk waarschuwt hem het meest?",
+   "options": [
+    "Die over de uitgestelde hoop",
+    "Die over verzamelen met je eigen hand",
+    "Die over de trouwe boodschapper"
+   ],
+   "answer": 1,
+   "exp": "Snel verkregen goed smelt vaak weer weg.",
+   "passage": {
+    "chapter": 13,
+    "from": 11,
+    "to": 11
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-spreuken_13_koppel",
+   "pairs": [
+    [
+     "Een trouwe gezant",
+     "is als een medicijn"
+    ],
+    [
+     "Onderwijs van een wijze",
+     "is als een bron van leven"
+    ],
+    [
+     "Hovaardigheid",
+     "brengt alleen ruzie"
+    ]
+   ],
+   "exp": "Vers 10, 14 en 17.",
+   "passage": {
+    "chapter": 13,
+    "from": 10,
+    "to": 17
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Hoop die niet teleurstelt",
+   "body": "Spreuken weet hoe wachten kan uitputten. Paulus schrijft later over een hoop die niet beschaamt, omdat God zijn liefde aan mensen geeft. Dat is een andere, diepere grond om te wachten.",
+   "passages": [
+    {
+     "book": "Romeinen",
+     "chapter": 5,
+     "from": 5,
+     "to": 5
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Waar wacht jij al lang op, en wat houdt je intussen gaande?"
+  }
+ ]
+}

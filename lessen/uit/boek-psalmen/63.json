@@ -3,7 +3,7 @@
   {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van David"},
   {"icon":"desert","label":"Waar","value":"In de woestijn van Juda"},
   {"icon":"heart","label":"Soort lied","value":"Een lied van verlangen en vertrouwen"}]},
- {"t":"mc","stage":"Context","id":"boek-psalmen_63_context","kind":"Meerkeuze","q":"Waar is David volgens het opschrift van de psalm?","options":["In zijn paleis in de stad","In de woestijn van Juda","Op een schip op zee"],"answer":1,"exp":"Het opschrift noemt de woestijn van Juda, een droog gebied.","passage":{"chapter":63,"from":1,"to":1}},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_63_context","kind":"Meerkeuze","q":"Waar is David volgens het opschrift van de psalm?","options":["In zijn paleis in de stad","In de woestijn van Juda","Op de vlucht in Egypte"],"answer":1,"exp":"Het opschrift noemt de woestijn van Juda, een droog gebied.","passage":{"chapter":63,"from":1,"to":1}},
  {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 63","scenes":[
   {"title":"Als droge grond","ref":"Psalm 63:1-2","icon":"desert","place":null,"visual":"none","beats":[
    {"k":"text","text":"David spreekt God direct aan als zijn God. Vroeg in de morgen zoekt hij Hem al."},

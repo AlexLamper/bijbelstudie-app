@@ -1,0 +1,308 @@
+{
+ "title": "Borg, mier en onrust",
+ "chapter": 6,
+ "book": "Spreuken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Vier waarschuwingen",
+   "body": "Dit hoofdstuk springt van geld naar luiheid, van onruststokers naar overspel. Steeds gaat het om keuzes die je vastzetten.",
+   "facts": [
+    {
+     "icon": "hand",
+     "label": "Borg staan",
+     "value": "Beloven de schuld van een ander te betalen als die het niet kan"
+    },
+    {
+     "icon": "grain",
+     "label": "De mier",
+     "value": "Een klein dier dat op tijd voedsel verzamelt"
+    },
+    {
+     "icon": "warning",
+     "label": "Gruwel",
+     "value": "Iets wat God verafschuwt"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-spreuken_6_context",
+   "kind": "Meerkeuze",
+   "q": "Wat betekent borg staan voor iemand?",
+   "options": [
+    "Zijn schuld betalen als hij dat zelf niet kan",
+    "Voor hem spreken in een vergadering",
+    "Zijn huis bewaken als hij op reis is"
+   ],
+   "answer": 0,
+   "exp": "Daarom is het riskant: het gaat om jouw eigen bezit.",
+   "passage": {
+    "chapter": 6,
+    "from": 1,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Spreuken 6",
+   "scenes": [
+    {
+     "title": "Vast aan je eigen woorden",
+     "ref": "Spreuken 6:1-5",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Stel dat de zoon zich met een handslag borg heeft gesteld. Dan zit hij vast door zijn eigen woorden."
+      },
+      {
+       "k": "text",
+       "text": "De vader zegt: regel dit direct. Ga nederig naar de ander toe en houd aan, nog voor je gaat slapen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 6,
+        "from": 5,
+        "to": 5
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat moet de zoon doen als hij onbezonnen borg staat?",
+       "options": [
+        "Rustig afwachten hoe het afloopt",
+        "Meteen proberen ervan af te komen",
+        "Nog voor iemand anders borg gaan staan"
+       ],
+       "answer": 1,
+       "reply": "Uitstel maakt het gevaar niet kleiner (6:3-5)."
+      }
+     ]
+    },
+    {
+     "title": "Kijk naar de mier",
+     "ref": "Spreuken 6:6-11",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Voor de luiaard heeft de vader een bijzondere leraar: de mier."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 6,
+        "from": 7,
+        "to": 8
+       }
+      },
+      {
+       "k": "text",
+       "text": "Niemand hoeft haar te controleren. Toch zorgt zij in de zomer alvast voor later."
+      },
+      {
+       "k": "text",
+       "text": "Nog even slapen, nog even de handen over elkaar, en ineens staat de armoede voor de deur."
+      },
+      {
+       "k": "ask",
+       "q": "Wat valt op aan de mier?",
+       "options": [
+        "Zij wacht op bevel van een leider",
+        "Zij rust het hele jaar door",
+        "Zij werkt uit zichzelf, zonder baas"
+       ],
+       "answer": 2,
+       "reply": "Dat maakt haar een voorbeeld voor wie alleen onder dwang werkt."
+      }
+     ]
+    },
+    {
+     "title": "Zeven dingen",
+     "ref": "Spreuken 6:12-19",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu schetst de vader een onruststoker. Hij knipoogt, geeft stiekeme tekens en zoekt steeds ruzie."
+      },
+      {
+       "k": "text",
+       "text": "Daarna volgt een lijst: trotse ogen, een leugentong, geweld tegen onschuldigen, kwade plannen, haast naar het kwaad, vals getuigen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 6,
+        "from": 19,
+        "to": 19
+       }
+      },
+      {
+       "k": "text",
+       "text": "De lijst eindigt bij ruzie zaaien tussen broers. Zo'n getalspreuk, zes en dan zeven, legt nadruk op het laatste."
+      }
+     ]
+    },
+    {
+     "title": "Spelen met vuur",
+     "ref": "Spreuken 6:20-35",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De lessen van vader en moeder zijn als een lamp. Ze gaan mee als je loopt, slaapt en wakker wordt."
+      },
+      {
+       "k": "text",
+       "text": "Zij bewaren ook voor overspel. Kun je vuur tegen je borst houden zonder dat je kleren branden?"
+      },
+      {
+       "k": "text",
+       "text": "Een dief die honger heeft, kan nog begrip krijgen en moet terugbetalen. Overspel doet schade die niet met geld goed te maken is."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek bij elk stuk het beeld: een vogel, een mier, een lijst en vuur.",
+   "passages": [
+    {
+     "chapter": 6,
+     "from": 6,
+     "to": 11
+    },
+    {
+     "chapter": 6,
+     "from": 16,
+     "to": 23
+    },
+    {
+     "chapter": 6,
+     "from": 27,
+     "to": 28
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_6_mier",
+   "kind": "Meerkeuze",
+   "q": "Wat wil de vader de luiaard leren met de mier?",
+   "options": [
+    "Op tijd werken, ook als niemand toekijkt",
+    "Alles samen met een grote groep doen",
+    "Zo veel mogelijk bezit verzamelen"
+   ],
+   "answer": 0,
+   "exp": "Zij heeft geen opzichter en doet toch op tijd haar werk.",
+   "passage": {
+    "chapter": 6,
+    "from": 6,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_6_denk",
+   "kind": "Denkvraag",
+   "q": "Iemand vertelt aan twee vrienden verschillende verhalen, zodat ze ruzie krijgen. Waar in het hoofdstuk hoort dat bij?",
+   "options": [
+    "Bij de les van de mier",
+    "Bij wat de HEER haat",
+    "Bij het borg staan"
+   ],
+   "answer": 1,
+   "exp": "Ruzie zaaien tussen broers sluit de lijst van zeven af.",
+   "passage": {
+    "chapter": 6,
+    "from": 16,
+    "to": 19
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_6_licht",
+   "kind": "Waar of onwaar",
+   "q": "Het onderwijs van de ouders wordt hier vergeleken met een lamp.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Gebod en onderwijs geven licht voor de weg (6:23).",
+   "passage": {
+    "chapter": 6,
+    "from": 23,
+    "to": 23
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-spreuken_6_koppel",
+   "pairs": [
+    [
+     "Borg staan",
+     "vastzitten aan je eigen woorden"
+    ],
+    [
+     "Luiheid",
+     "armoede die je overvalt"
+    ],
+    [
+     "Overspel",
+     "vuur dat je kleren verbrandt"
+    ]
+   ],
+   "exp": "Drie gevaren met hun gevolg.",
+   "passage": {
+    "chapter": 6,
+    "from": 1,
+    "to": 29
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Helpen zonder je te binden",
+   "body": "Spreuken is niet tegen helpen: elders prijst het boek wie armen iets geeft. De waarschuwing gaat over beloven wat je misschien niet kunt dragen, zodat je zelf alles kwijtraakt.",
+   "passages": [
+    {
+     "book": "Spreuken",
+     "chapter": 19,
+     "from": 17,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Welke van de zeven dingen uit de lijst zie jij als het schadelijkst voor mensen onderling?"
+  }
+ ]
+}

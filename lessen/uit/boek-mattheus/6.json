@@ -13,7 +13,7 @@
    {"k":"text","text":"Ook bidden is geen voorstelling. Ga naar je kamer. Veel woorden zijn niet nodig, want de Vader weet al wat je nodig hebt."},
    {"k":"verse","passage":{"chapter":6,"from":9,"to":10}},
    {"k":"text","text":"Eerst gaat het om Gods naam, Koninkrijk en wil. Daarna om brood, vergeving en bewaring voor het kwade."},
-   {"k":"text","text":"Jezus benadrukt het vergeven: wie vergeving vraagt, hoort ook anderen te vergeven."},
+   {"k":"text","text":"Jezus benadrukt het vergeven: wie anderen vergeeft, krijgt vergeving van de Vader. Wie dat niet wil, krijgt die niet."},
    {"k":"ask","q":"Waar begint het gebed dat Jezus leert?","options":["Bij eigen wensen","Bij de vijanden","Bij God: zijn naam, Koninkrijk en wil"],"answer":2,"reply":"Pas daarna komen de eigen noden. God staat voorop."}]},
   {"title":"Vasten met een gewoon gezicht","ref":"Mattheüs 6:16-18","icon":"bed","place":null,"visual":"none","beats":[
    {"k":"text","text":"Vast je, kijk dan niet somber om medelijden of bewondering te krijgen."},

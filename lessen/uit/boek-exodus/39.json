@@ -8,7 +8,7 @@
 {"title":"Borstschild en mantel","ref":"Exodus 39:8-31","icon":"heart","place":null,"visual":"none","beats":[
 {"k":"text","text":"Het borstschild krijgt twaalf stenen met de namen van de stammen. Het wordt stevig aan de efod vastgemaakt."},
 {"k":"text","text":"Dan volgen de blauwe mantel met belletjes en granaatappels, de linnen kleren en de gouden plaat."},
-{"k":"ask","q":"Hoeveel namen staan er op het borstschild te lezen, en van wie?","options":["Die van de twaalf stammen","Alleen die van Aaron","Die van de volken in het land"],"answer":0,"reply":"Heel Israël is op de kleding van de priester vertegenwoordigd."}]},
+{"k":"ask","q":"Van wie staan de namen op het borstschild?","options":["Die van de twaalf stammen","Alleen die van Aaron","Die van de volken in het land"],"answer":0,"reply":"Heel Israël is op de kleding van de priester vertegenwoordigd."}]},
 {"title":"Alles naar Mozes","ref":"Exodus 39:32-41","icon":"crowd","place":null,"visual":"none","beats":[
 {"k":"text","text":"Het werk is klaar. De Israëlieten brengen alle onderdelen naar Mozes: kleden, planken, voorwerpen en kleren."},
 {"k":"text","text":"De tent is nog niet opgebouwd. Alles ligt gereed."}]},

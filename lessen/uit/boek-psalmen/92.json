@@ -13,7 +13,7 @@
    {"k":"text","text":"Gods werken zijn groot en zijn plannen diep. Wie dwaas is, ziet dat niet."},
    {"k":"text","text":"Kwade mensen kunnen opschieten als gras en veel succes hebben. Toch houdt dat geen stand."},
    {"k":"verse","passage":{"chapter":92,"from":8,"to":8}},
-   {"k":"ask","q":"Wat ziet een dwaas volgens de dichter niet in?","options":["Dat succes van kwaad doen niet blijft","Dat de sabbat elke week terugkomt","Dat een harp meerdere snaren heeft"],"answer":0,"reply":"Wie alleen naar nu kijkt, denkt dat het kwaad wint. God blijft, het kwaad niet."}]},
+   {"k":"ask","q":"Wat ziet een dwaas volgens de dichter niet in?","options":["Dat succes van kwaad doen niet blijft","Dat de sabbat elke week terugkomt","Dat God liever stilte dan muziek wil"],"answer":0,"reply":"Wie alleen naar nu kijkt, denkt dat het kwaad wint. God blijft, het kwaad niet."}]},
   {"title":"Nieuwe kracht","ref":"Psalm 92:11-12","icon":"mountain","place":null,"visual":"none","beats":[
    {"k":"text","text":"De dichter ervaart dat God hem sterk maakt. Hij gebruikt het beeld van een hoorn, teken van kracht."},
    {"k":"text","text":"Ook is hij met verse olie overgoten, een teken van vreugde en eer. Hij ziet hoe zijn tegenstanders het verliezen."},
@@ -22,7 +22,7 @@
    {"k":"text","text":"Wie goed leeft voor God, groeit als een palmboom en als een ceder op de Libanon."},
    {"k":"text","text":"Zulke bomen staan als het ware geplant in Gods huis. Zelfs op hoge leeftijd dragen zij vrucht."},
    {"k":"verse","passage":{"chapter":92,"from":15,"to":16}},
-   {"k":"ask","q":"Waarin verschilt de rechtvaardige als boom van het gras eerder in de psalm?","options":["Een boom is mooier van kleur","Het gras vraagt minder water","De boom blijft en draagt nog lang vrucht"],"answer":2,"reply":"Gras schiet snel op en verdwijnt. Een ceder wortelt diep en houdt lang stand."}]}]},
+   {"k":"ask","q":"Waarin verschilt de rechtvaardige als boom van het gras eerder in de psalm?","options":["De boom groeit veel sneller dan het gras","De boom staat ver van het huis van God","De boom blijft en draagt nog lang vrucht"],"answer":2,"reply":"Gras schiet snel op en verdwijnt. Een ceder wortelt diep en houdt lang stand."}]}]},
  {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_92_volgorde","q":"Zet de beelden van de psalm in de goede volgorde","items":["Muziek in de morgen en nacht","Kwaad dat opschiet als gras","Overgoten met verse olie","Groeien als palm en ceder"],"exp":"Van lofzang naar de vraag van het kwaad, en dan naar blijvende groei.","passage":{"chapter":92,"from":1,"to":16}},
  {"t":"read","stage":"Lezen","wise":"Vergelijk het gras van vers 8 met de bomen aan het slot.","passages":[{"chapter":92,"from":2,"to":16}]},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_92_huis","kind":"Meerkeuze","q":"Waar zijn de bomen uit het slot van de psalm geplant?","options":["In het huis van de HEER","Langs de weg naar Egypte","In de tuin van een vijand"],"answer":0,"exp":"Zij staan in Gods huis en groeien in zijn voorhoven (92:14).","passage":{"chapter":92,"from":14,"to":14}},

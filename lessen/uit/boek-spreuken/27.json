@@ -1,0 +1,305 @@
+{
+ "title": "Echte vriendschap",
+ "chapter": 27,
+ "book": "Spreuken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Vrienden en morgen",
+   "body": "Veel spreuken in dit hoofdstuk gaan over mensen dicht bij je: vrienden, buren en huisgenoten. Aan het eind klinkt raad voor een herder.",
+   "facts": [
+    {
+     "icon": "calendar",
+     "label": "Morgen",
+     "value": "Je weet niet wat een dag brengt"
+    },
+    {
+     "icon": "people",
+     "label": "Vriend",
+     "value": "Iemand die ook eerlijk durft te zijn"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Waarmee begint dit hoofdstuk?",
+   "exp": "Vers 1: je weet niet wat de dag van morgen zal brengen.",
+   "options": [
+    "Schep niet op over morgen",
+    "Zoek snel nieuwe vrienden",
+    "Bouw eerst een eigen huis"
+   ],
+   "answer": 0,
+   "id": "boek-spreuken_27_mc1",
+   "passage": {
+    "chapter": 27,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Spreuken 27",
+   "scenes": [
+    {
+     "title": "Niet opscheppen",
+     "ref": "Spreuken 27:1-4",
+     "icon": "calendar",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Niemand weet hoe morgen wordt. Schep daar dus niet over op."
+      },
+      {
+       "k": "text",
+       "text": "En prijs jezelf niet. Laat een ander dat doen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 27,
+        "from": 2,
+        "to": 2
+       }
+      },
+      {
+       "k": "text",
+       "text": "Jaloezie wordt hier heel ernstig genoemd: nog moeilijker te weerstaan dan woede."
+      }
+     ]
+    },
+    {
+     "title": "Eerlijke vrienden",
+     "ref": "Spreuken 27:5-10",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 27,
+        "from": 5,
+        "to": 6
+       }
+      },
+      {
+       "k": "text",
+       "text": "Een vriend die je corrigeert, kan pijn doen. Toch is dat trouw. Iemand die je haat, kan juist heel aardig doen."
+      },
+      {
+       "k": "text",
+       "text": "En een buur dichtbij helpt je meer dan een broer ver weg."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom is de pijn van een vriend trouw?",
+       "options": [
+        "Vrienden mogen alles zeggen wat ze denken",
+        "Hij zegt het omdat hij het goed met je meent",
+        "Pijn maakt een vriendschap altijd korter"
+       ],
+       "answer": 1,
+       "reply": "Hij durft te zeggen wat je nodig hebt, niet alleen wat prettig klinkt."
+      }
+     ]
+    },
+    {
+     "title": "Elkaar scherpen",
+     "ref": "Spreuken 27:12-22",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wie verstandig is, ziet gevaar aankomen en zoekt bescherming."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 27,
+        "from": 17,
+        "to": 17
+       }
+      },
+      {
+       "k": "text",
+       "text": "IJzer slijpt ijzer. Zo maken mensen elkaar scherper. En hoe iemand met lof omgaat, laat zien wie hij is, zoals vuur zilver en goud test."
+      },
+      {
+       "k": "text",
+       "text": "En zoals water je gezicht weerspiegelt, zo herkent het ene mensenhart het andere."
+      },
+      {
+       "k": "ask",
+       "q": "Wat wordt bedoeld met ijzer dat ijzer scherpt?",
+       "options": [
+        "Sterke mensen moeten met elkaar vechten",
+        "Wie hard werkt, heeft goed gereedschap nodig",
+        "Mensen helpen elkaar beter te worden"
+       ],
+       "answer": 2,
+       "reply": "In de omgang met een ander groei je."
+      }
+     ]
+    },
+    {
+     "title": "Zorg voor je kudde",
+     "ref": "Spreuken 27:23-27",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Rijkdom blijft niet altijd, en een kroon ook niet."
+      },
+      {
+       "k": "text",
+       "text": "Ken daarom je schapen goed. De kudde geeft kleding, melk en geld voor het hele huis. Trouw dagelijks werk heeft waarde."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Denk bij elk vers aan iemand die je kent.",
+   "passages": [
+    {
+     "chapter": 27,
+     "from": 1,
+     "to": 10
+    },
+    {
+     "chapter": 27,
+     "from": 17,
+     "to": 19
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wat moet je volgens vers 2 aan een ander overlaten?",
+   "exp": "Lof hoort niet uit je eigen mond te komen.",
+   "options": [
+    "Jou prijzen",
+    "Voor jou werken",
+    "Jouw ruzies oplossen"
+   ],
+   "answer": 0,
+   "id": "boek-spreuken_27_mc2",
+   "passage": {
+    "chapter": 27,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Denkvraag",
+   "q": "Een vriend zegt dat je iets fout doet en dat doet pijn. Wat past bij dit hoofdstuk?",
+   "exp": "Vers 6 noemt de wonden van wie je liefheeft betrouwbaar.",
+   "options": [
+    "Dan was het nooit een echte vriend",
+    "Dat kan een teken van trouw zijn",
+    "Je kunt beter een vriend zoeken die vleit"
+   ],
+   "answer": 1,
+   "id": "boek-spreuken_27_mc3",
+   "passage": {
+    "chapter": 27,
+    "from": 5,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Waar of onwaar",
+   "q": "Een verre broer is in een moeilijke tijd altijd beter dan een buur.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Vers 10 zegt: een buur dichtbij is beter dan een broer ver weg.",
+   "id": "boek-spreuken_27_mc4",
+   "passage": {
+    "chapter": 27,
+    "from": 10,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Waarom moet de herder goed op zijn kudde letten?",
+   "exp": "Verzen 23-27: rijkdom is niet voor altijd, en de kudde geeft kleding en voedsel.",
+   "options": [
+    "De koning komt de schapen elk jaar tellen",
+    "Schapen zijn meer waard dan vrienden",
+    "Bezit blijft niet vanzelf, en de kudde voedt zijn huis"
+   ],
+   "answer": 2,
+   "id": "boek-spreuken_27_mc5",
+   "passage": {
+    "chapter": 27,
+    "from": 23,
+    "to": 27
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "IJzer",
+     "scherpt ijzer"
+    ],
+    [
+     "Water",
+     "weerspiegelt een gezicht"
+    ],
+    [
+     "Smeltoven",
+     "test zilver en goud"
+    ]
+   ],
+   "exp": "De drie beelden staan in vers 17, 19 en 21.",
+   "id": "boek-spreuken_27_koppel1",
+   "passage": {
+    "chapter": 27,
+    "from": 17,
+    "to": 21
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Ogen die niet vol raken",
+   "body": "Vers 20 zegt dat de dood nooit genoeg heeft, en dat de ogen van een mens ook zo zijn. Wie steeds meer wil zien en hebben, komt niet vanzelf tot rust."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wie maakt jou scherper, zoals ijzer ijzer slijpt?"
+  }
+ ]
+}

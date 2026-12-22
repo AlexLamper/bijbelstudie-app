@@ -9,21 +9,21 @@
    {"k":"verse","passage":{"chapter":57,"from":2,"to":2}},
    {"k":"text","text":"David vergelijkt God met een vogel die haar jongen beschermt. Daar blijft hij tot het onheil voorbij is."},
    {"k":"text","text":"Hij verwacht dat God vanuit de hemel hulp stuurt, met zijn trouwe liefde en waarheid."},
-   {"k":"ask","q":"Waar zoekt David zijn bescherming?","options":["Bij God, als onder vleugels","Bij de soldaten van Saul","In zijn eigen kracht"],"answer":0,"reply":"De grot verbergt hem, maar zijn vertrouwen ligt bij God."}]},
+   {"k":"ask","q":"Waar zoekt David zijn bescherming?","options":["Bij God, als onder vleugels","Bij de dikke wanden van de grot","In zijn eigen kracht"],"answer":0,"reply":"De grot verbergt hem, maar zijn vertrouwen ligt bij God."}]},
   {"title":"Tussen leeuwen","ref":"Psalm 57:5-7","icon":"warning","place":null,"visual":"none","beats":[
    {"k":"text","text":"Zijn tegenstanders zijn als leeuwen. Hun tanden zijn speren en pijlen, hun tong is een scherp zwaard."},
    {"k":"verse","passage":{"chapter":57,"from":6,"to":6}},
    {"k":"text","text":"Zij zetten een net en graven een kuil voor hem, maar vallen er zelf in."},
    {"k":"ask","q":"Wie valt er in de kuil?","options":["David zelf","Degenen die de kuil groeven","Niemand, de kuil blijft leeg"],"answer":1,"reply":"Het kwaad keert zich tegen de makers ervan."}]},
-  {"title":"De morgen wekken","ref":"Psalm 57:8-9","icon":"star","place":null,"visual":"none","beats":[
+  {"title":"Voor dag en dauw","ref":"Psalm 57:8-9","icon":"star","place":null,"visual":"none","beats":[
    {"k":"text","text":"Nu klinkt muziek. David zegt tot twee keer toe dat zijn hart vast en gereed is."},
-   {"k":"text","text":"Hij wekt zichzelf, de luit en de harp. Hij wil de dageraad wakker zingen."},
+   {"k":"text","text":"Hij wekt zichzelf, de luit en de harp. Hij wil al zingen als de morgen aanbreekt."},
    {"k":"verse","passage":{"chapter":57,"from":9,"to":9}}]},
   {"title":"Tot aan de wolken","ref":"Psalm 57:10-12","icon":"mountain","place":null,"visual":"none","beats":[
    {"k":"text","text":"Zijn lied moet onder de volken klinken, veel verder dan de grot."},
    {"k":"text","text":"Gods trouwe liefde reikt tot de hemel, zijn waarheid tot de wolken."},
    {"k":"text","text":"Het refrein vraagt: verhef U boven de hemelen, o God."}]}]},
- {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_57_volgorde","q":"Zet de gedachten van de psalm in de goede volgorde","items":["Schuilen onder Gods vleugels","Vijanden als leeuwen","De dageraad wakker zingen","Lof onder de volken"],"exp":"De psalm gaat van schuilen via gevaar naar zingen.","passage":{"chapter":57,"from":2,"to":10}},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_57_volgorde","q":"Zet de gedachten van de psalm in de goede volgorde","items":["Schuilen onder Gods vleugels","Vijanden als leeuwen","Zingen als de morgen komt","Lof onder de volken"],"exp":"De psalm gaat van schuilen via gevaar naar zingen.","passage":{"chapter":57,"from":2,"to":10}},
  {"t":"read","stage":"Lezen","wise":"Let op het refrein in vers 6 en vers 12.","passages":[{"chapter":57,"from":2,"to":12}]},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_57_instrument","kind":"Meerkeuze","q":"Wat wil David wekken om te zingen?","options":["De wachters van de stad","De soldaten van Saul","De luit en de harp"],"answer":2,"exp":"Hij wil met muziek de nieuwe dag beginnen.","passage":{"chapter":57,"from":9,"to":9}},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_57_waar","kind":"Waar of onwaar","q":"David wacht met zingen tot alle gevaar verdwenen is.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij zit volgens het opschrift in de grot en zingt al.","passage":{"chapter":57,"from":8,"to":9}},

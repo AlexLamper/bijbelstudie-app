@@ -3,7 +3,7 @@
   {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van David"},
   {"icon":"mountain","label":"De berg","value":"De berg van de HEER is de heilige plek waar God wordt vereerd"},
   {"icon":"crown","label":"Onderwerp","value":"God als eigenaar van de aarde en als Koning"}]},
- {"t":"mc","stage":"Context","id":"boek-psalmen_24_context","kind":"Meerkeuze","q":"Wat valt op aan de vorm van deze psalm?","options":["Het is een brief aan een koning","Er klinken vragen en antwoorden","Het is een lange lijst met namen"],"answer":1,"exp":"Twee keer wordt iets gevraagd en volgt er een antwoord. Dat past bij samen zingen.","passage":{"chapter":24,"from":8,"to":8}},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_24_context","kind":"Meerkeuze","q":"Wat valt op aan de vorm van deze psalm?","options":["Het is een brief aan een koning","Er klinken vragen en antwoorden","Het is een lange lijst met namen"],"answer":1,"exp":"Meer dan eens wordt iets gevraagd en volgt er een antwoord. Dat past bij samen zingen.","passage":{"chapter":24,"from":8,"to":8}},
  {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 24","scenes":[
   {"title":"Alles is van Hem","ref":"Psalm 24:1-2","icon":"water","place":null,"visual":"none","beats":[
    {"k":"verse","passage":{"chapter":24,"from":1,"to":1}},
@@ -34,5 +34,5 @@
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_24_waar","kind":"Waar of onwaar","q":"Volgens de psalm maakt het voor God niet uit of iemand bedrieglijk zweert.","options":["Waar","Onwaar"],"answer":1,"exp":"Wie dichtbij wil komen, zweert niet om te bedriegen (24:4).","passage":{"chapter":24,"from":4,"to":4}},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_24_koning","kind":"Meerkeuze","q":"Hoe wordt de Koning in het slot van de psalm getekend?","options":["Als sterk en machtig, Heer van de hemelse legers","Als een jonge vorst die nog veel moet leren","Als een gast die niemand kent"],"answer":0,"exp":"Het antwoord op de vraag is telkens: de HEER (24:8, 10).","passage":{"chapter":24,"from":8,"to":10}},
  {"t":"match","stage":"Begrip","id":"boek-psalmen_24_koppel","pairs":[["Reine handen","goed handelen"],["Zuiver hart","eerlijke bedoelingen"],["Aangezicht zoeken","dicht bij God willen zijn"]],"exp":"Zo tekent de psalm wie bij God wil komen (24:4-6).","passage":{"chapter":24,"from":4,"to":6}},
- {"t":"info","stage":"Verdieping","title":"Groot en toch dichtbij","body":"De psalm houdt twee dingen samen. God is Heer van de hele wereld. En diezelfde God komt binnen door de poorten van een stad, naar mensen toe. Daarom doet het ertoe hoe iemand Hem tegemoet gaat."},
+ {"t":"info","stage":"Verdieping","title":"Groot en toch dichtbij","body":"De psalm houdt twee dingen samen. God is Heer van de hele wereld. En diezelfde God komt door de poorten naar binnen, naar mensen toe. Daarom doet het ertoe hoe iemand Hem tegemoet gaat."},
  {"t":"reflect","stage":"Verdieping","q":"Wat betekent het voor jou dat volgens deze psalm de aarde niet van mensen is maar van God?"}]}

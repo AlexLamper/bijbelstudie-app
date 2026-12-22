@@ -1,0 +1,292 @@
+{
+ "title": "Leer ons bidden",
+ "chapter": 11,
+ "book": "Lukas",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een vraag van een leerling",
+   "body": "Als Jezus klaar is met bidden, vraagt een leerling of Hij het hun wil leren. Later in het hoofdstuk komt er flinke tegenstand.",
+   "facts": [
+    {
+     "icon": "pray",
+     "label": "Bidden",
+     "value": "Spreken met God"
+    },
+    {
+     "icon": "grain",
+     "label": "Dagelijks brood",
+     "value": "Wat je elke dag nodig hebt"
+    },
+    {
+     "icon": "question",
+     "label": "Teken",
+     "value": "Een wonder als bewijs, dat sommigen eisen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-lukas_11_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is bidden?",
+   "options": [
+    "Teksten overschrijven",
+    "Spreken met God",
+    "Geld geven aan armen"
+   ],
+   "answer": 1,
+   "exp": "In gebed spreek je met God, zoals Jezus zelf vaak doet.",
+   "passage": {
+    "chapter": 11,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Lukas 11",
+   "scenes": [
+    {
+     "title": "Zo mag je bidden",
+     "ref": "Lukas 11:1-13",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus geeft een kort gebed. Je spreekt God aan als Vader, je bidt dat zijn naam geëerd wordt en zijn koninkrijk komt, en om brood, vergeving en bescherming."
+      },
+      {
+       "k": "text",
+       "text": "Dan vertelt Hij over een man die midden in de nacht bij een vriend aanklopt om brood. Door zijn aanhouden krijgt hij het."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 11,
+        "from": 9,
+        "to": 10
+       }
+      },
+      {
+       "k": "text",
+       "text": "Een vader geeft zijn kind geen slang als het om vis vraagt. Hoeveel meer zal de Vader de Heilige Geest geven aan wie Hem bidt."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom noemt Jezus gewone vaders?",
+       "options": [
+        "Om vaders streng te waarschuwen",
+        "Om te laten zien dat God nog veel beter geeft",
+        "Om te zeggen dat kinderen niet mogen vragen"
+       ],
+       "answer": 1,
+       "reply": "Als mensen al goede dingen geven, hoeveel te meer God."
+      }
+     ]
+    },
+    {
+     "title": "Door wie doet Hij dit?",
+     "ref": "Lukas 11:14-28",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus verdrijft een geest die een man stom maakte. Sommigen zeggen dat Hij dat met hulp van de leider van de boze geesten doet."
+      },
+      {
+       "k": "text",
+       "text": "Jezus antwoordt: een rijk dat tegen zichzelf vecht, gaat ten onder. Het is door Gods kracht, dus zijn koninkrijk is bij u gekomen."
+      },
+      {
+       "k": "text",
+       "text": "Een vrouw prijst zijn moeder gelukkig. Jezus noemt gelukkig wie Gods woord hoort en bewaart."
+      }
+     ]
+    },
+    {
+     "title": "Teken en licht",
+     "ref": "Lukas 11:29-36",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mensen vragen een teken. Jezus wijst op Jona: de inwoners van Nineve keerden om na zijn prediking. En hier is meer dan Jona."
+      },
+      {
+       "k": "text",
+       "text": "Een lamp verstop je niet. Zorg dat je oog zuiver is, dan is er licht in je."
+      }
+     ]
+    },
+    {
+     "title": "Aan tafel wordt het scherp",
+     "ref": "Lukas 11:37-54",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een farizeeër verbaast zich dat Jezus zich niet wast voor het eten. Jezus zegt dat zij de buitenkant schoonmaken, maar van binnen vol hebzucht zijn."
+      },
+      {
+       "k": "text",
+       "text": "Ook de wetgeleerden krijgen verwijten: zij leggen zware lasten op anderen. Daarna zoeken de leiders iets om Hem te kunnen beschuldigen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat verwijt Jezus de farizeeërs aan tafel?",
+       "options": [
+        "Ze nodigen nooit gasten uit",
+        "Ze lezen de profeten niet",
+        "Ze letten op de buitenkant, niet op het hart"
+       ],
+       "answer": 2,
+       "reply": "Wassen is niet genoeg als het van binnen niet klopt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-lukas_11_volgorde",
+   "q": "Zet de delen van het hoofdstuk op volgorde",
+   "items": [
+    "Jezus leert zijn leerlingen bidden",
+    "Sommigen beschuldigen Hem",
+    "Jezus spreekt over het teken van Jona",
+    "Jezus eet bij een farizeeër"
+   ],
+   "exp": "Gebed (2), beschuldiging (15), Jona (29) en de maaltijd (37).",
+   "passage": {
+    "chapter": 11,
+    "from": 1,
+    "to": 54
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees het gebed en de twee voorbeelden erna. Wat leer je over degene tot wie je bidt?",
+   "passages": [
+    {
+     "chapter": 11,
+     "from": 1,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-lukas_11_vriend",
+   "kind": "Meerkeuze",
+   "q": "Wat leert het verhaal over de vriend in de nacht?",
+   "options": [
+    "Blijf vrijmoedig vragen",
+    "Vraag alleen overdag iets",
+    "Leen nooit iets uit"
+   ],
+   "answer": 0,
+   "exp": "Jezus sluit erop aan met bidden, zoeken en kloppen (11:8-9).",
+   "passage": {
+    "chapter": 11,
+    "from": 5,
+    "to": 9
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-lukas_11_geest",
+   "kind": "Waar of onwaar",
+   "q": "Volgens Jezus geeft de Vader de Heilige Geest aan wie Hem erom bidt.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Dat is het slot van zijn onderwijs over bidden (11:13).",
+   "passage": {
+    "chapter": 11,
+    "from": 13,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-lukas_11_nineve",
+   "kind": "Denkvraag",
+   "q": "Waarom noemt Jezus de mensen van Nineve als voorbeeld?",
+   "options": [
+    "Zij bouwden graven voor de profeten",
+    "Zij waren beroemd om hun rijkdom",
+    "Zij kwamen tot inkeer zonder verdere tekenen te eisen"
+   ],
+   "answer": 2,
+   "exp": "Ze bekeerden zich op de woorden van Jona, terwijl hier meer is dan Jona (11:32).",
+   "passage": {
+    "chapter": 11,
+    "from": 30,
+    "to": 32
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-lukas_11_koppel",
+   "pairs": [
+    [
+     "Lamp",
+     "zet je waar anderen licht zien"
+    ],
+    [
+     "Verdeeld huis",
+     "houdt geen stand"
+    ],
+    [
+     "Schone schotel",
+     "alleen de buitenkant verzorgd"
+    ]
+   ],
+   "exp": "Beelden uit het hoofdstuk (vers 33, 17 en 39).",
+   "passage": {
+    "chapter": 11,
+    "from": 17,
+    "to": 39
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Het Onze Vader",
+   "body": "Mattheüs geeft een langere vorm van dit gebed, in de Bergrede. Die langere vorm bidden veel christenen tot vandaag. Bij Lukas zie je hoe het begon met een vraag van een leerling.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 6,
+     "from": 9,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Als jij een gebed van drie zinnen zou bidden, wat zou er dan zeker in staan?"
+  }
+ ]
+}

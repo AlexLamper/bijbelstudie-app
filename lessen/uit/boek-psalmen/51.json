@@ -17,7 +17,7 @@
    {"k":"text","text":"David wil witter worden dan sneeuw. Hij vraagt ook om vreugde, want hij voelt zich gebroken."},
    {"k":"verse","passage":{"chapter":51,"from":12,"to":13}},
    {"k":"text","text":"Vergeving is voor hem niet genoeg. Hij vraagt om een nieuw, standvastig innerlijk."},
-   {"k":"ask","q":"Waar vraagt David naast vergeving om?","options":["Om een groter koninkrijk","Om een rein hart","Om wraak op Nathan"],"answer":1,"reply":"Hij wil niet alleen dat het verleden wordt weggedaan, hij wil zelf veranderen."}]},
+   {"k":"ask","q":"Waar vraagt David naast vergeving om?","options":["Om een groter koninkrijk","Om een rein hart","Om bescherming tegen vijanden"],"answer":1,"reply":"Hij wil niet alleen dat het verleden wordt weggedaan, hij wil zelf veranderen."}]},
   {"title":"Een gebroken hart","ref":"Psalm 51:15-19","icon":"heart","place":null,"visual":"none","beats":[
    {"k":"text","text":"Als God hem herstelt, wil David anderen de weg van God leren en zijn lof laten horen."},
    {"k":"text","text":"Met alleen een offer komt hij er niet. God kijkt naar een gebroken geest, een mens die niet meer hoog van zichzelf opgeeft."},

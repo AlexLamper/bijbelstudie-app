@@ -1,0 +1,347 @@
+{
+ "title": "Aan de voet van de berg",
+ "chapter": 19,
+ "book": "Exodus",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Aangekomen",
+   "body": "In de derde maand na het vertrek bereikt Israël de woestijn van de Sinaï. Hier blijft het een hele tijd. God wil met dit volk een verbond sluiten.",
+   "facts": [
+    {
+     "icon": "mountain",
+     "label": "Sinaï",
+     "value": "De berg waar God tot het volk spreekt"
+    },
+    {
+     "icon": "hand",
+     "label": "Verbond",
+     "value": "Een plechtige afspraak tussen God en zijn volk"
+    },
+    {
+     "icon": "pray",
+     "label": "Heiligen",
+     "value": "Zich klaarmaken om God te ontmoeten"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Het derde deel",
+   "body": "De reis door de woestijn brengt het volk bij de berg. Nu gaat het over de band tussen God en Israël.",
+   "current": 2,
+   "parts": [
+    {
+     "icon": "people",
+     "title": "Slavernij en bevrijding",
+     "range": "1-12",
+     "desc": "God haalt zijn volk uit Egypte."
+    },
+    {
+     "icon": "desert",
+     "title": "Naar de Sinaï",
+     "range": "13-18",
+     "desc": "Door de zee en door de woestijn."
+    },
+    {
+     "icon": "mountain",
+     "title": "Het verbond",
+     "range": "19-24",
+     "desc": "God sluit een verbond en geeft zijn geboden."
+    },
+    {
+     "icon": "house",
+     "title": "De tabernakel",
+     "range": "25-40",
+     "desc": "Een tent waar God bij zijn volk woont."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-exodus_19_context",
+   "kind": "Meerkeuze",
+   "q": "Wat had God aan Mozes beloofd bij de brandende struik?",
+   "options": [
+    "Dat het volk God op deze berg zou dienen",
+    "Dat Mozes koning van Egypte zou worden",
+    "Dat er geen woestijn meer zou zijn"
+   ],
+   "answer": 0,
+   "exp": "In Exodus 3 gaf God dat als teken. Nu zijn ze bij de berg.",
+   "passage": {
+    "chapter": 19,
+    "from": 1,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Exodus 19",
+   "scenes": [
+    {
+     "title": "Gedragen als op vleugels",
+     "ref": "Exodus 19:1-6",
+     "icon": "mountain",
+     "place": "Berg Sinaï",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Israël slaat zijn kamp op tegenover de berg. Mozes klimt omhoog en God spreekt tot hem."
+      },
+      {
+       "k": "text",
+       "text": "God herinnert aan de redding: Hij droeg hen als op de vleugels van een arend en bracht hen bij zich."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 19,
+        "from": 5,
+        "to": 6
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat komt eerst in Gods woorden?",
+       "options": [
+        "Dat Hij hen al gered heeft",
+        "Dat zij eerst alle regels moeten houden",
+        "Dat zij Hem iets moeten betalen"
+       ],
+       "answer": 0,
+       "reply": "Eerst de redding, dan de vraag om te luisteren. Die volgorde is belangrijk."
+      }
+     ]
+    },
+    {
+     "title": "Ja van het volk",
+     "ref": "Exodus 19:7-9",
+     "icon": "people",
+     "place": "Berg Sinaï",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes legt de woorden voor aan de leiders. Het volk antwoordt als één: alles wat de HEER zegt, zullen wij doen."
+      },
+      {
+       "k": "text",
+       "text": "God zegt dat Hij in een dikke wolk zal komen, zodat het volk Hem hoort spreken met Mozes."
+      }
+     ]
+    },
+    {
+     "title": "Klaarmaken",
+     "ref": "Exodus 19:10-15",
+     "icon": "water",
+     "place": "Berg Sinaï",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het volk heeft twee dagen om zich klaar te maken. Ze wassen hun kleren."
+      },
+      {
+       "k": "text",
+       "text": "Er komt een grens rond de berg. Niemand mag die berg aanraken, ook geen dier. Wie het doet, moet sterven."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom komt er een grens rond de berg?",
+       "options": [
+        "God is heilig en niet zomaar te benaderen",
+        "De berg is te steil voor kinderen",
+        "De vijand houdt zich daar verborgen"
+       ],
+       "answer": 0,
+       "reply": "De grens laat zien dat ontmoeten van God niet gewoon is."
+      }
+     ]
+    },
+    {
+     "title": "Donder en vuur",
+     "ref": "Exodus 19:16-19",
+     "icon": "warning",
+     "place": "Berg Sinaï",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Op de derde morgen zijn er donder, bliksem en een zware wolk. Een hoorn klinkt steeds harder."
+      },
+      {
+       "k": "text",
+       "text": "Het volk beeft. Mozes brengt hen uit het kamp, tot aan de voet van de berg."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 19,
+        "from": 18,
+        "to": 18
+       }
+      }
+     ]
+    },
+    {
+     "title": "Mozes omhoog",
+     "ref": "Exodus 19:20-25",
+     "icon": "road",
+     "place": "Berg Sinaï",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De HEER daalt neer op de top en roept Mozes naar boven."
+      },
+      {
+       "k": "text",
+       "text": "Mozes moet weer naar beneden om het volk te waarschuwen niet door de grens te breken. Daarna mag Aäron met hem omhoog."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-exodus_19_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Het volk komt bij de berg",
+    "Het volk zegt dat het zal gehoorzamen",
+    "Het volk wast zijn kleren",
+    "De berg rookt en beeft"
+   ],
+   "exp": "Eerst de aankomst (2), dan het antwoord (8), het wassen (14) en het vuur op de berg (18).",
+   "passage": {
+    "chapter": 19,
+    "from": 2,
+    "to": 18
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op de namen die God aan het volk geeft als het naar Hem luistert.",
+   "passages": [
+    {
+     "chapter": 19,
+     "from": 3,
+     "to": 8
+    },
+    {
+     "chapter": 19,
+     "from": 16,
+     "to": 19
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_19_naam",
+   "kind": "Meerkeuze",
+   "q": "Wat zal Israël voor God zijn als het luistert en het verbond houdt?",
+   "options": [
+    "Het grootste leger van de hele aarde",
+    "Een volk van kooplieden en zeelieden",
+    "Een rijk van priesters en een heilig volk"
+   ],
+   "answer": 2,
+   "exp": "God noemt hen ook zijn bijzondere eigendom (vers 5-6).",
+   "passage": {
+    "chapter": 19,
+    "from": 5,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_19_tf",
+   "kind": "Waar of onwaar",
+   "q": "Iedereen mag zomaar de berg beklimmen om God te zien.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Er komt juist een grens die niemand mag overschrijden (vers 12 en 21).",
+   "passage": {
+    "chapter": 19,
+    "from": 12,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-exodus_19_denk",
+   "kind": "Denkvraag",
+   "q": "Wat betekent een rijk van priesters?",
+   "options": [
+    "Niemand hoeft nog gewoon werk te doen",
+    "Het hele volk mag God dienen en Hem bekendmaken",
+    "Alleen Aäron mag nog met God te maken hebben"
+   ],
+   "answer": 1,
+   "exp": "Een priester staat dicht bij God en dient Hem. God geeft die roeping aan heel het volk.",
+   "passage": {
+    "chapter": 19,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-exodus_19_koppel",
+   "pairs": [
+    [
+     "De arend",
+     "beeld van hoe God hen droeg"
+    ],
+    [
+     "De wolk",
+     "daarin komt God tot hen"
+    ],
+    [
+     "De hoorn",
+     "klinkt steeds harder"
+    ]
+   ],
+   "exp": "De arend (4), de wolk (9) en de hoorn (19).",
+   "passage": {
+    "chapter": 19,
+    "from": 4,
+    "to": 19
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Voor christenen",
+   "body": "Petrus gebruikt woorden uit dit hoofdstuk voor de gelovigen: een koninklijk priesterschap en een heilig volk.",
+   "passages": [
+    {
+     "book": "1 Petrus",
+     "chapter": 2,
+     "from": 9,
+     "to": 9
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "God begint met wat Hij al gedaan heeft. Wat verandert het als een relatie niet begint met eisen?"
+  }
+ ]
+}

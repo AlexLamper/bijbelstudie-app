@@ -1,0 +1,31 @@
+{"title":"De rede van Stefanus","chapter":7,"book":"Handelingen","steps":[
+{"t":"info","stage":"Context","title":"Een lange verdediging","body":"Stefanus is beschuldigd van praten tegen de tempel en de wet. Als antwoord vertelt hij de geschiedenis van Israël. Let op waar God is en hoe het volk met zijn boodschappers omgaat.","facts":[{"icon":"scroll","label":"Vorm","value":"Een toespraak vol verhalen uit Genesis en Exodus"},{"icon":"question","label":"Aanklacht","value":"Spreken tegen de tempel en de wet van Mozes"}]},
+{"t":"mc","stage":"Context","id":"boek-handelingen_7_context","kind":"Meerkeuze","q":"Waarvan was Stefanus beschuldigd?","options":["Van praten tegen de tempel en de wet","Van het stelen van gemeentegeld","Van oproer tegen de keizer"],"answer":0,"exp":"Dat hoorde je in hoofdstuk 6. De toespraak is zijn antwoord.","passage":{"chapter":7,"from":1,"to":1}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Handelingen 7","scenes":[
+{"title":"Abraham en Jozef","ref":"Handelingen 7:1-16","icon":"road","place":"Mesopotamië","visual":"map","mapPlaces":["Haran","Egypte"],"beats":[
+{"k":"text","text":"God verscheen aan Abraham in Mesopotamië, nog voor hij in Haran woonde. Hij riep hem op weg naar een land dat hij nog niet kende."},
+{"k":"text","text":"Jozef werd door zijn broers uit jaloezie verkocht naar Egypte. Toch was God met hem. Later redde Jozef zijn familie van de honger."},
+{"k":"ask","q":"Wat blijkt al bij Abraham en Jozef?","options":["God is niet aan een gebouw of een land gebonden","God spreekt alleen in Jeruzalem","De broers van Jozef hadden gelijk"],"answer":0,"reply":"God is bij zijn mensen in Mesopotamië en in Egypte, ver van elke tempel."}]},
+{"title":"Mozes afgewezen","ref":"Handelingen 7:17-29","icon":"people","place":"Egypte","visual":"none","beats":[
+{"k":"text","text":"In Egypte wordt het volk onderdrukt. Mozes wordt geboren, groeit op aan het hof en krijgt veel kennis."},
+{"k":"text","text":"Als hij zijn volk wil helpen, duwt een man hem weg: wie heeft jou tot leider gemaakt? Mozes vlucht naar Midian."}]},
+{"title":"Teruggestuurd als redder","ref":"Handelingen 7:30-43","icon":"mountain","place":"Berg Sinaï","visual":"none","beats":[
+{"k":"text","text":"Bij de Sinaï spreekt God tot Mozes uit een brandende struik. Ook daar, in de woestijn, is de grond heilig."},
+{"k":"text","text":"Juist de afgewezen Mozes stuurt God als verlosser. Hij sprak over een profeet die God zou laten opstaan."},
+{"k":"text","text":"Toch gehoorzaamden de vaderen hem niet. Zij maakten een kalf en aanbaden het."},
+{"k":"ask","q":"Wie stuurt God als verlosser naar Egypte?","options":["De man die het volk eerst had afgewezen","De farao zelf","Een van de broers van Jozef"],"answer":0,"reply":"Juist Mozes, van wie zij niets wilden weten, wordt hun redder."}]},
+{"title":"Tent, tempel en verwijt","ref":"Handelingen 7:44-53","icon":"house","place":null,"visual":"none","beats":[
+{"k":"text","text":"Eerst was er de tent in de woestijn. Salomo bouwde later een huis voor God. Maar de Allerhoogste woont niet in wat mensen met handen maken."},
+{"k":"text","text":"Dan wordt Stefanus scherp: jullie verzetten je tegen de Heilige Geest, net als jullie voorouders. De Rechtvaardige die de profeten aankondigden, hebben jullie verraden en gedood."}]},
+{"title":"De eerste martelaar","ref":"Handelingen 7:54-60","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"De leiders zijn woedend. Stefanus ziet de hemel open en Jezus staan aan Gods rechterhand. Zij slepen hem de stad uit en stenigen hem."},
+{"k":"text","text":"De getuigen leggen hun kleren neer bij een jongeman die Saulus heet."},
+{"k":"verse","passage":{"chapter":7,"from":59,"to":60}}]}]},
+{"t":"map","stage":"Verhaallijn","title":"God gaat mee","focus":["Mesopotamië","Egypte","Berg Sinaï"],"notes":{"Mesopotamië":"Hier verschijnt God aan Abraham (7:2).","Egypte":"Hier is God met Jozef (7:9-10).","Berg Sinaï":"Hier spreekt God tot Mozes uit de struik (7:30-33)."},"tasks":[{"q":"Waar was Abraham toen God hem riep?","place":"Mesopotamië","exp":"God verscheen hem in Mesopotamië (7:2)."},{"q":"Waar was de grond heilig voor Mozes?","place":"Berg Sinaï","exp":"In de woestijn van de Sinaï (7:30-33)."}]},
+{"t":"read","stage":"Lezen","wise":"Vergelijk de laatste woorden van Stefanus met wat Jezus aan het kruis bad.","passages":[{"chapter":7,"from":51,"to":60}]},
+{"t":"mc","stage":"Begrip","id":"boek-handelingen_7_patroon","kind":"Denkvraag","q":"Welk patroon laat Stefanus zien bij Jozef en Mozes?","options":["Wie door God gebruikt wordt, wordt eerst door de eigen mensen afgewezen","Wie in Egypte woont, vergeet God altijd","Leiders worden altijd meteen geëerd"],"answer":0,"exp":"Zo komt hij uit bij Jezus, die ook afgewezen is (7:9, 35 en 52).","passage":{"chapter":7,"from":51,"to":53}},
+{"t":"mc","stage":"Begrip","id":"boek-handelingen_7_tempel","kind":"Meerkeuze","q":"Wat zegt Stefanus over God en gebouwen?","options":["God woont alleen in de tempel van Salomo","God woont niet in iets wat mensen maken","God wil dat niemand ooit iets bouwt"],"answer":1,"exp":"De hemel is zijn troon; een huis kan Hem niet insluiten (7:48-50).","passage":{"chapter":7,"from":48,"to":50}},
+{"t":"mc","stage":"Begrip","id":"boek-handelingen_7_wie","kind":"Wie is het?","q":"Bij mijn voeten worden kleren neergelegd terwijl Stefanus sterft. Wie ben ik?","options":["Filippus","Saulus","Gamaliël"],"answer":1,"exp":"Deze jongeman speelt in het vervolg van het boek een grote rol (7:58).","passage":{"chapter":7,"from":58,"to":58}},
+{"t":"match","stage":"Begrip","id":"boek-handelingen_7_koppel","pairs":[["Abraham","gaat op weg naar een onbekend land"],["Jozef","wordt door zijn broers verkocht"],["Salomo","bouwt een huis voor God"]],"exp":"Zie vers 3-4, vers 9 en vers 47.","passage":{"chapter":7,"from":3,"to":47}},
+{"t":"info","stage":"Verdieping","title":"Als zijn Heer","body":"Stefanus bidt of Jezus zijn geest wil ontvangen en vraagt vergeving voor zijn aanvallers. Lukas vertelde in zijn evangelie dat Jezus stervend zijn geest aan de Vader toevertrouwde.","passages":[{"book":"Lukas","chapter":23,"from":46,"to":46}]},
+{"t":"reflect","stage":"Verdieping","q":"Stefanus bidt voor mensen die hem kwaad doen. Wat roept dat bij je op?"}]}

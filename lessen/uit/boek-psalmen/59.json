@@ -3,7 +3,7 @@
   {"icon":"pen","label":"Van wie","value":"Een lied van David, volgens het opschrift"},
   {"icon":"house","label":"Hoge vesting","value":"Een veilige plek waar een vijand niet bij kan"},
   {"icon":"warning","label":"Honden","value":"Zwerfhonden die 's avonds door de stad lopen"}]},
- {"t":"mc","stage":"Context","id":"boek-psalmen_59_context","kind":"Meerkeuze","q":"Wat doen de mannen van Saul volgens het opschrift?","options":["Zij brengen David een geschenk","Zij bewaken zijn huis om hem te doden","Zij helpen David bij het bouwen"],"answer":1,"exp":"David zit opgesloten in zijn eigen huis.","passage":{"chapter":59,"from":1,"to":1}},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_59_context","kind":"Meerkeuze","q":"Wat doen de mannen van Saul volgens het opschrift?","options":["Zij brengen hem veilig naar het paleis","Zij bewaken zijn huis om hem te doden","Zij komen hem om hulp vragen"],"answer":1,"exp":"David zit opgesloten in zijn eigen huis.","passage":{"chapter":59,"from":1,"to":1}},
  {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 59","scenes":[
   {"title":"Red mij","ref":"Psalm 59:2-6","icon":"pray","place":null,"visual":"none","beats":[
    {"k":"text","text":"David vraagt God hem te redden en hem op een veilige hoogte te zetten."},
@@ -13,7 +13,7 @@
    {"k":"text","text":"Zijn belagers komen 's avonds terug. Zij janken als honden en sluipen door de stad."},
    {"k":"text","text":"Hun woorden zijn als zwaarden. Zij denken dat niemand het hoort."},
    {"k":"text","text":"Maar de HEER hoort het wel en lacht om hun grootspraak."},
-   {"k":"ask","q":"Waarmee vergelijkt David de mannen die hem zoeken?","options":["Met jankende honden","Met zingende vogels","Met grazende schapen"],"answer":0,"reply":"Het beeld laat hun dreiging en onrust horen."}]},
+   {"k":"ask","q":"Waarmee vergelijkt David de mannen die hem zoeken?","options":["Met jankende honden","Met brullende leeuwen","Met giftige slangen"],"answer":0,"reply":"Het beeld laat hun dreiging en onrust horen."}]},
   {"title":"Mijn vesting","ref":"Psalm 59:10-14","icon":"mountain","place":null,"visual":"none","beats":[
    {"k":"verse","passage":{"chapter":59,"from":10,"to":10}},
    {"k":"text","text":"David wacht op God, die hem met zijn trouwe liefde tegemoet komt."},
@@ -25,7 +25,7 @@
    {"k":"ask","q":"Wat klinkt er tegenover het janken van de avond?","options":["Het roepen van Saul om vrede","Het lied van David in de morgen","Het gelach van de wachters"],"answer":1,"reply":"Avond en morgen staan tegenover elkaar: dreiging en lof."}]}]},
  {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_59_volgorde","q":"Zet de gedachten van de psalm in de goede volgorde","items":["Vraag om redding","Honden in de avond","Wachten op God","Zingen in de morgen"],"exp":"De psalm beweegt van de dreigende nacht naar de morgen.","passage":{"chapter":59,"from":2,"to":17}},
  {"t":"read","stage":"Lezen","wise":"Vergelijk vers 7 met vers 15, en kijk wat er daarna komt.","passages":[{"chapter":59,"from":7,"to":18}]},
- {"t":"mc","stage":"Begrip","id":"boek-psalmen_59_naam","kind":"Meerkeuze","q":"Hoe noemt David God in het slot van de psalm?","options":["Zijn herder en waard","Zijn leraar en schrijver","Zijn kracht en vesting"],"answer":2,"exp":"Het slot bezingt God als sterkte en hoge vesting.","passage":{"chapter":59,"from":18,"to":18}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_59_naam","kind":"Meerkeuze","q":"Hoe noemt David God in het slot van de psalm?","options":["Zijn herder en gastheer","Zijn koning en leraar","Zijn kracht en vesting"],"answer":2,"exp":"Het slot bezingt God als sterkte en hoge vesting.","passage":{"chapter":59,"from":18,"to":18}},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_59_waar","kind":"Waar of onwaar","q":"David zegt dat hij de mannen eerst zelf kwaad heeft gedaan.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij zegt dat zij zonder schuld van zijn kant op hem loeren.","passage":{"chapter":59,"from":4,"to":5}},
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_59_vesting","kind":"Denkvraag","q":"Waarom past het beeld van een vesting bij deze situatie?","options":["David is in zijn huis niet veilig, bij God wel","David wil een groter huis laten bouwen","David bewaakt zelf de muren van de stad"],"answer":0,"exp":"Zijn eigen huis is omsingeld. Hij zoekt een veiligheid die niemand kan innemen.","passage":{"chapter":59,"from":17,"to":18}},
  {"t":"match","stage":"Begrip","id":"boek-psalmen_59_koppel","pairs":[["Avond","belagers sluipen rond"],["Morgen","David zingt"],["Vesting","veiligheid bij God"]],"exp":"De tijd van de dag laat de omslag in de psalm zien.","passage":{"chapter":59,"from":15,"to":17}},

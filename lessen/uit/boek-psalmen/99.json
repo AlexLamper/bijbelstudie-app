@@ -3,7 +3,7 @@
   {"icon":"crown","label":"God","value":"Koning die recht liefheeft"},
   {"icon":"house","label":"Cherubs","value":"Hemelse wezens, ook afgebeeld op de ark"},
   {"icon":"people","label":"Voorbeelden","value":"Mozes, Aäron en Samuël"}]},
- {"t":"mc","stage":"Context","id":"boek-psalmen_99_context","kind":"Meerkeuze","q":"Welk woord keert in deze psalm steeds terug over God?","options":["Hij is moe","Hij is heilig","Hij is ver vertrokken"],"answer":1,"exp":"Drie keer klinkt dat Hij heilig is (99:3, 5, 9).","passage":{"chapter":99,"from":5,"to":5}},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_99_context","kind":"Meerkeuze","q":"Welk woord keert in deze psalm steeds terug over God?","options":["Hij is verborgen","Hij is heilig","Hij is een herder"],"answer":1,"exp":"Drie keer klinkt dat Hij heilig is (99:3, 5, 9).","passage":{"chapter":99,"from":5,"to":5}},
  {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 99","scenes":[
   {"title":"Op zijn troon","ref":"Psalm 99:1-3","icon":"crown","place":"Zion","visual":"none","beats":[
    {"k":"text","text":"De HEER regeert en zit boven de cherubs. De volken beven en de aarde schudt."},

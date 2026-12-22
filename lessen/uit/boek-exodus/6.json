@@ -158,14 +158,14 @@
    "items": [
     "God belooft het volk te bevrijden",
     "Het volk luistert niet naar Mozes",
-    "De familie van Mozes wordt genoemd",
-    "Mozes vraagt hoe de farao zal luisteren"
+    "God stuurt Mozes weer naar de farao",
+    "De familie van Mozes wordt genoemd"
    ],
-   "exp": "Eerst de beloften (5-7), dan het volk (8), de familielijst (13-26) en de vraag van Mozes (29).",
+   "exp": "Eerst de beloften (5-7), dan het volk (8), de nieuwe opdracht (10) en de familielijst (13-26).",
    "passage": {
     "chapter": 6,
     "from": 1,
-    "to": 29
+    "to": 26
    }
   },
   {

@@ -1,9 +1,9 @@
-{"title":"Jeruzalem in puin","chapter":79,"book":"Psalmen","steps":[
+{"title":"Verdriet om Jeruzalem","chapter":79,"book":"Psalmen","steps":[
  {"t":"info","stage":"Context","title":"Na een verschrikking","body":"Vijanden hebben Jeruzalem verwoest en veel mensen gedood. Veel uitleggers denken aan de verwoesting door de Babyloniërs. Het volk brengt zijn verdriet en woede bij God.","facts":[
   {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van Asaf"},
   {"icon":"house","label":"Verwoest","value":"De tempel en de stad Jeruzalem"},
   {"icon":"people","label":"Soort lied","value":"Een klacht en gebed van het volk"}]},
- {"t":"mc","stage":"Context","id":"boek-psalmen_79_context","kind":"Meerkeuze","q":"Wat is er met Jeruzalem gebeurd?","options":["De stad is door vijanden verwoest","De stad is prachtig uitgebreid","De stad wacht op een bruiloft"],"answer":0,"exp":"De tempel is ontheiligd en de stad ligt in puinhopen.","passage":{"chapter":79,"from":1,"to":1}},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_79_context","kind":"Meerkeuze","q":"Wat is er met Jeruzalem gebeurd?","options":["De stad is door vijanden verwoest","De stad is door een aardbeving ingestort","De stad is door droogte leeggelopen"],"answer":0,"exp":"De tempel is ontheiligd en de stad ligt in puinhopen.","passage":{"chapter":79,"from":1,"to":1}},
  {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 79","scenes":[
   {"title":"Kijk wat er gebeurd is","ref":"Psalm 79:1-4","icon":"warning","place":"Jeruzalem","visual":"none","beats":[
    {"k":"text","text":"Het volk vertelt God wat er gebeurd is. Vreemde volken zijn in zijn land gekomen en hebben de tempel onrein gemaakt."},
@@ -31,4 +31,4 @@
  {"t":"mc","stage":"Begrip","id":"boek-psalmen_79_kern","kind":"Denkvraag","q":"Wat doet het volk met zijn woede over de vijanden?","options":["Het verzwijgt die woede voor God","Het brengt die woede bij God","Het bouwt direct een nieuw leger"],"answer":1,"exp":"Het vraagt God om recht te doen, in plaats van zelf op te treden.","passage":{"chapter":79,"from":10,"to":12}},
  {"t":"match","stage":"Begrip","id":"boek-psalmen_79_koppel","pairs":[["Puinhopen","de verwoeste stad"],["Spot","de reactie van de buren"],["Verzoening","vergeving van zonden"]],"exp":"De psalm noemt de ramp, de vernedering en het verlangen naar vergeving.","passage":{"chapter":79,"from":1,"to":9}},
  {"t":"info","stage":"Verdieping","title":"Hetzelfde beeld bij Psalm 74","body":"Ook Psalm 74 klaagt over het verwoeste heiligdom. Daar ligt de nadruk op het gebouw, hier op de mensen die gestorven zijn en op de vraag om vergeving.","passages":[{"book":"Psalmen","chapter":74,"from":3,"to":7}]},
- {"t":"reflect","stage":"Verdieping","q":"Mag je volgens jou boosheid en verdriet allebei in een gebed leggen? Waarom wel of niet?"}]}
+ {"t":"reflect","stage":"Verdieping","q":"Het volk vraagt midden in zijn verdriet ook om vergeving. Wat roept dat bij jou op?"}]}

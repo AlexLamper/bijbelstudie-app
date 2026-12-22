@@ -1,0 +1,306 @@
+{
+ "title": "Elkaar dragen en verder reizen",
+ "chapter": 15,
+ "book": "Romeinen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Afronden en vooruitkijken",
+   "body": "De eerste helft sluit de raad over sterken en zwakken af. Daarna vertelt Paulus over zijn werk en zijn reisplannen: eerst naar Jeruzalem, dan via Rome naar Spanje.",
+   "facts": [
+    {
+     "icon": "hand",
+     "label": "Dragen",
+     "value": "De last van een ander mee op je schouders nemen"
+    },
+    {
+     "icon": "road",
+     "label": "Zendingsreis",
+     "value": "Een tocht om het goede nieuws te brengen"
+    },
+    {
+     "icon": "grain",
+     "label": "Inzameling",
+     "value": "Geld dat gemeenten bijeenbrachten voor arme gelovigen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-romeinen_15_context",
+   "kind": "Meerkeuze",
+   "q": "Wat vertelt Paulus in de tweede helft van het hoofdstuk?",
+   "options": [
+    "Het verhaal van zijn geboorte",
+    "De wetten die Mozes ontving",
+    "Zijn werk en zijn reisplannen"
+   ],
+   "answer": 2,
+   "exp": "Daar noemt hij Jeruzalem, Rome en Spanje.",
+   "passage": {
+    "chapter": 15,
+    "from": 22,
+    "to": 28
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Romeinen 15",
+   "scenes": [
+    {
+     "title": "Niet voor jezelf",
+     "ref": "Romeinen 15:1-6",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De sterken moeten de zwakheden van anderen dragen en niet alleen zichzelf een plezier doen."
+      },
+      {
+       "k": "text",
+       "text": "Christus zocht zijn eigen voordeel niet. En wat vroeger geschreven is, is om van te leren en geeft hoop."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 15,
+        "from": 5,
+        "to": 6
+       }
+      }
+     ]
+    },
+    {
+     "title": "Aannemen",
+     "ref": "Romeinen 15:7-13",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Neem elkaar aan, zoals Christus jullie heeft aangenomen."
+      },
+      {
+       "k": "text",
+       "text": "Paulus haalt teksten aan die laten zien dat ook de andere volken God zouden prijzen, samen met zijn volk."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 15,
+        "from": 13,
+        "to": 13
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waarom moeten de gelovigen elkaar aannemen?",
+       "options": [
+        "Omdat Christus hen heeft aangenomen",
+        "Omdat de keizer dat heeft bevolen",
+        "Omdat zij allemaal hetzelfde denken"
+       ],
+       "answer": 0,
+       "reply": "Het voorbeeld van Christus gaat voorop."
+      }
+     ]
+    },
+    {
+     "title": "Waar nog niemand was",
+     "ref": "Romeinen 15:14-21",
+     "icon": "search",
+     "place": "Illyricum",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Paulus ziet zich als dienaar van Christus onder de volken. Van Jeruzalem tot Illyrië heeft hij het evangelie verkondigd."
+      },
+      {
+       "k": "text",
+       "text": "Hij wil vooral werken waar Christus nog niet bekend is, en niet bouwen op het fundament van een ander."
+      }
+     ]
+    },
+    {
+     "title": "Jeruzalem, Rome, Spanje",
+     "ref": "Romeinen 15:22-33",
+     "icon": "road",
+     "place": "Jeruzalem",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu reist hij naar Jeruzalem. Gelovigen uit Macedonië en Achaje hebben geld ingezameld voor de armen daar."
+      },
+      {
+       "k": "text",
+       "text": "Daarna wil hij via Rome naar Spanje. Hij vraagt om gebed, want hij verwacht tegenstand in Judea."
+      },
+      {
+       "k": "ask",
+       "q": "Wat vraagt Paulus aan de lezers voor zijn reis?",
+       "options": [
+        "Dat zij hem een schip sturen",
+        "Dat zij met hem bidden",
+        "Dat zij in Jeruzalem op hem wachten"
+       ],
+       "answer": 1,
+       "reply": "Hij weet dat de reis gevaarlijk kan zijn."
+      }
+     ],
+     "mapPlaces": [
+      "Jeruzalem",
+      "Rome",
+      "Spain"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Gedachtegang",
+   "title": "De plannen van Paulus",
+   "focus": [
+    "Jeruzalem",
+    "Rome",
+    "Spain"
+   ],
+   "notes": {
+    "Jeruzalem": "Hier brengt Paulus het ingezamelde geld",
+    "Rome": "Hier wil hij de lezers bezoeken",
+    "Spain": "Spanje: het verre doel van de reis"
+   },
+   "tasks": [
+    {
+     "q": "Waar gaat Paulus eerst heen?",
+     "place": "Jeruzalem",
+     "exp": "Eerst brengt hij de gift naar de arme gelovigen daar."
+    },
+    {
+     "q": "Wat is het verre reisdoel na Rome?",
+     "place": "Spain",
+     "exp": "Hij hoopt dat de lezers hem op weg naar Spanje helpen."
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Volg de reisroute terwijl je leest. Wat hoopt Paulus, en wat vreest hij?",
+   "passages": [
+    {
+     "chapter": 15,
+     "from": 22,
+     "to": 33
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_15_sterk",
+   "kind": "Meerkeuze",
+   "q": "Wat vraagt Paulus van wie sterk is?",
+   "options": [
+    "De zwakheid van anderen mee dragen",
+    "Zich los maken van wie zwak is",
+    "Altijd het eigen gelijk verdedigen"
+   ],
+   "answer": 0,
+   "exp": "Kracht is er om een ander te helpen.",
+   "passage": {
+    "chapter": 15,
+    "from": 1,
+    "to": 2
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_15_gift",
+   "kind": "Denkvraag",
+   "q": "Waarom vindt Paulus het passend dat andere volken Jeruzalem helpen?",
+   "options": [
+    "Zij moesten een boete betalen aan de tempel",
+    "Zij wilden een huis in Jeruzalem kopen",
+    "Zij kregen geestelijk veel van de Joden"
+   ],
+   "answer": 2,
+   "exp": "Wie iets ontving, deelt op zijn beurt.",
+   "passage": {
+    "chapter": 15,
+    "from": 26,
+    "to": 27
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-romeinen_15_bouwen",
+   "kind": "Waar of onwaar",
+   "q": "Paulus wilde het liefst werken waar anderen al gemeenten hadden gesticht.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij zocht juist plaatsen waar Christus nog niet genoemd was.",
+   "passage": {
+    "chapter": 15,
+    "from": 20,
+    "to": 21
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-romeinen_15_koppel",
+   "pairs": [
+    [
+     "Jeruzalem",
+     "hulp aan arme gelovigen"
+    ],
+    [
+     "Rome",
+     "een bezoek onderweg"
+    ],
+    [
+     "Spanje",
+     "nieuw gebied"
+    ]
+   ],
+   "exp": "Zie de verzen 24 tot 26.",
+   "passage": {
+    "chapter": 15,
+    "from": 23,
+    "to": 28
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Hoe het afliep",
+   "body": "Handelingen vertelt dat Paulus in Jeruzalem werd gevangengenomen. Later kwam hij wel in Rome, maar als gevangene. Of hij ooit in Spanje is geweest, weten we niet zeker.",
+   "passages": [
+    {
+     "book": "Handelingen",
+     "chapter": 28,
+     "from": 16,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Paulus maakt plannen en vraagt erbij om gebed. Welk plan van jou zou je met iemand willen delen?"
+  }
+ ]
+}
