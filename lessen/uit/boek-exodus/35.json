@@ -10,7 +10,7 @@
 {"k":"text","text":"Ook vraagt hij vakmensen om te komen en alles te maken."},
 {"k":"ask","q":"Wie moet er volgens Mozes geven?","options":["Wie dat van harte wil","Alleen de leiders","Iedereen een vast bedrag"],"answer":0,"reply":"Hier telt de bereidheid van het hart."}]},
 {"title":"Het volk komt","ref":"Exodus 35:20-29","icon":"heart","place":null,"visual":"none","beats":[
-{"k":"text","text":"Ze gaan naar huis en komen terug met sieraden, stoffen, huiden en hout."},
+{"k":"text","text":"Ze gaan weg en komen terug met sieraden, stoffen, huiden en hout."},
 {"k":"text","text":"Vrouwen spinnen garen met hun eigen handen. Leiders brengen edelstenen, kruiden en olie."},
 {"k":"verse","passage":{"chapter":35,"from":29,"to":29}},
 {"k":"ask","q":"Hoe helpen de vaardige vrouwen mee?","options":["Ze gieten de koperen voeten","Ze spinnen garen voor de stoffen","Ze hakken de stenen tafelen"],"answer":1,"reply":"Hun handwerk komt in de tent terecht."}]},

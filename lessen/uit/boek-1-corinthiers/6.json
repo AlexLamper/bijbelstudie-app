@@ -95,7 +95,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Paulus noemt een rij van gedrag dat niet past bij Gods Koninkrijk, onder meer diefstal, hebzucht, dronkenschap, laster en seksuele zonden. Over sommige woorden wordt nu verschillend gedacht."
+       "text": "Wie zo leeft, erft Gods Koninkrijk niet, schrijft Paulus. Hij noemt onder meer afgoderij, overspel, seks tussen mannen, diefstal, hebzucht, dronkenschap en laster. Over de uitleg van sommige woorden denken christenen verschillend."
       },
       {
        "k": "verse",
@@ -124,7 +124,7 @@
       },
       {
        "k": "text",
-       "text": "Sommigen vonden seks met een prostituee net zo gewoon als eten. Paulus zegt nee: je lichaam hoort bij Christus."
+       "text": "Eten en buik gaan voorbij, maar het lichaam is er voor de Heer. Naar een prostituee gaan kan daarom niet, zegt Paulus: je lichaam hoort bij Christus."
       },
       {
        "k": "ask",
@@ -220,7 +220,7 @@
    "stage": "Begrip",
    "id": "boek-1-corinthiers_6_rechter",
    "kind": "Meerkeuze",
-   "q": "Waarom schaamt Paulus zich voor de rechtszaken?",
+   "q": "Waarom vindt Paulus de rechtszaken een schande?",
    "options": [
     "De gemeente verliest elke zaak die zij begint",
     "De rechters zijn zelf leden van de gemeente",

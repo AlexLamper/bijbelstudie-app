@@ -4,18 +4,18 @@
 {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Exodus 40","scenes":[
 {"title":"De opdracht","ref":"Exodus 40:1-15","icon":"scroll","place":null,"visual":"none","beats":[
 {"k":"text","text":"God zegt Mozes de tent op te richten en elk voorwerp op zijn plek te zetten."},
-{"k":"text","text":"Alles moet met olie gezalfd worden. Aaron en zijn zonen worden gewassen, gekleed en gezalfd."}]},
+{"k":"text","text":"Alles moet met olie gezalfd worden. Aäron en zijn zonen worden gewassen, gekleed en gezalfd."}]},
 {"title":"Van binnen naar buiten","ref":"Exodus 40:16-33","icon":"house","place":null,"visual":"none","beats":[
 {"k":"text","text":"Mozes doet precies wat God zegt. Eerst staat het geraamte met de kleden."},
 {"k":"text","text":"Hij legt de getuigenis in de ark en hangt de voorhang ervoor. Daarna komen tafel, lamp en reukaltaar."},
 {"k":"text","text":"Buiten zet hij het grote altaar en het wasvat neer en zet de voorhof eromheen."},
 {"k":"verse","passage":{"chapter":40,"from":33,"to":33}},
-{"k":"ask","q":"Wat zet Mozes als eerste in de ark?","options":["Het brood","De getuigenis","De zalfolie"],"answer":1,"reply":"De woorden van het verbond liggen in het hart van de tent."}]},
+{"k":"ask","q":"Wat legt Mozes in de ark?","options":["Het brood","De getuigenis","De zalfolie"],"answer":1,"reply":"De woorden van het verbond liggen in het hart van de tent."}]},
 {"title":"De wolk komt","ref":"Exodus 40:34-35","icon":"star","place":null,"visual":"none","beats":[
 {"k":"text","text":"Dan bedekt de wolk de tent. De heerlijkheid van de HEER vervult haar."},
 {"k":"verse","passage":{"chapter":40,"from":35,"to":35}},
 {"k":"text","text":"Zelfs Mozes kan niet naar binnen. God is werkelijk gekomen."},
-{"k":"ask","q":"Waarom kan Mozes niet naar binnen?","options":["De ingang van de tent is stevig afgesloten","Gods heerlijkheid vult de hele tent","Aaron en zijn zonen houden hem tegen"],"answer":1,"reply":"Gods aanwezigheid is overweldigend."}]},
+{"k":"ask","q":"Waarom kan Mozes niet naar binnen?","options":["De ingang van de tent is stevig afgesloten","Gods heerlijkheid vult de hele tent","Aäron en zijn zonen houden hem tegen"],"answer":1,"reply":"Gods aanwezigheid is overweldigend."}]},
 {"title":"Op reis met de wolk","ref":"Exodus 40:36-38","icon":"road","place":null,"visual":"none","beats":[
 {"k":"text","text":"Gaat de wolk omhoog, dan breekt het volk op. Blijft ze, dan blijft het volk."},
 {"k":"text","text":"Overdag is er de wolk, 's nachts vuur erin. Heel Israël kan het zien, op al hun tochten."}]}]},

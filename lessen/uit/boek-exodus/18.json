@@ -7,7 +7,7 @@
    "t": "info",
    "stage": "Context",
    "title": "Bezoek",
-   "body": "Voor het volk bij de berg is, komt er familie. Jethro, de schoonvader van Mozes, heeft gehoord wat God gedaan heeft. Hij brengt Zippora en de twee zonen mee.",
+   "body": "Het kamp staat bij de berg van God. Daar komt familie op bezoek. Jethro, de schoonvader van Mozes, heeft gehoord wat God gedaan heeft. Hij brengt Zippora en de twee zonen mee.",
    "facts": [
     {
      "icon": "family",
@@ -54,7 +54,7 @@
      "title": "Een warm weerzien",
      "ref": "Exodus 18:1-7",
      "icon": "house",
-     "place": "Midian",
+     "place": "Berg Horeb",
      "visual": "map",
      "beats": [
       {
@@ -71,7 +71,7 @@
      "title": "Wat God gedaan heeft",
      "ref": "Exodus 18:8-12",
      "icon": "heart",
-     "place": "Midian",
+     "place": "Berg Horeb",
      "visual": "none",
      "beats": [
       {
@@ -107,7 +107,7 @@
      "title": "Van de ochtend tot de avond",
      "ref": "Exodus 18:13-18",
      "icon": "people",
-     "place": "Midian",
+     "place": "Berg Horeb",
      "visual": "none",
      "beats": [
       {
@@ -128,7 +128,7 @@
      "title": "Verdeel het werk",
      "ref": "Exodus 18:19-27",
      "icon": "hand",
-     "place": "Midian",
+     "place": "Berg Horeb",
      "visual": "none",
      "beats": [
       {

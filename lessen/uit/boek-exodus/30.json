@@ -4,7 +4,7 @@
 {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Exodus 30","scenes":[
 {"title":"Een klein gouden altaar","ref":"Exodus 30:1-10","icon":"star","place":null,"visual":"none","beats":[
 {"k":"text","text":"Voor de voorhang komt een tweede altaar, met goud bedekt. Er worden geen dieren op geofferd, alleen reukwerk."},
-{"k":"text","text":"Aaron brandt het in de morgen en in de avond, als hij de lampen verzorgt."},
+{"k":"text","text":"Aäron brandt het in de morgen en in de avond, als hij de lampen verzorgt."},
 {"k":"text","text":"Eens per jaar doet hij met bloed verzoening over dit altaar."},
 {"k":"ask","q":"Wat komt er op dit altaar?","options":["Stieren en rammen","Reukwerk","Brood en wijn"],"answer":1,"reply":"Het grote koperen altaar buiten is voor de dieren. Dit is voor de geur."}]},
 {"title":"Ieder hetzelfde bedrag","ref":"Exodus 30:11-16","icon":"people","place":null,"visual":"none","beats":[

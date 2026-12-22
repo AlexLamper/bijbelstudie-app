@@ -23,7 +23,7 @@
    {"k":"ask","q":"Wat komt er volgens Jakobus van God?","options":["Goede en volmaakte gaven","De verleiding om kwaad te doen"],"answer":0,"reply":"Van God komt het goede. Hij verandert niet."}]},
   {"title":"Snel horen, traag spreken","ref":"Jakobus 1:19-21","icon":"question","place":null,"visual":"none","beats":[
    {"k":"verse","passage":{"chapter":1,"from":19,"to":19}},
-   {"k":"text","text":"Een boze man doet niet wat God wil. Leg het kwade af en ontvang rustig het woord dat in je geplant is."}]},
+   {"k":"text","text":"Boosheid brengt niet tot stand wat God wil. Leg het kwade af en ontvang rustig het woord dat in je geplant is."}]},
   {"title":"De spiegel","ref":"Jakobus 1:22-27","icon":"search","place":null,"visual":"none","beats":[
    {"k":"text","text":"Alleen horen is jezelf voor de gek houden. Het is als even in de spiegel kijken, weglopen en vergeten hoe je eruitzag."},
    {"k":"verse","passage":{"chapter":1,"from":25,"to":25}},

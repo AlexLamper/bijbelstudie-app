@@ -1,0 +1,39 @@
+{"title":"De weg naar beneden","chapter":2,"book":"Filippenzen","steps":[
+ {"t":"info","stage":"Context","title":"Eén van hart","body":"In hoofdstuk 1 vroeg Paulus de gemeente om samen stand te houden tegen tegenstand. Nu gaat het over hoe zij met elkaar omgaan.","facts":[
+  {"icon":"hand","label":"Nederigheid","value":"Jezelf niet boven een ander zetten"},
+  {"icon":"scroll","label":"Een lied","value":"Vers 6-11 is volgens veel uitleggers een oud lied over Christus"}]},
+ {"t":"outline","stage":"Context","title":"Deel twee","body":"Na Paulus' eigen situatie volgt de houding van de gemeente.","current":1,"parts":[
+  {"icon":"heart","title":"Gevangen en blij","range":"1","desc":"Het goede nieuws gaat door, ook nu Paulus vastzit."},
+  {"icon":"hand","title":"Dezelfde houding","range":"2","desc":"Nederig zijn, met Christus als voorbeeld."},
+  {"icon":"road","title":"Alles verlies","range":"3","desc":"Wat Paulus vroeger belangrijk vond en wat nu."},
+  {"icon":"dove","title":"Vrede en tevredenheid","range":"4","desc":"Eensgezind, onbezorgd en tevreden leven."}]},
+ {"t":"mc","stage":"Context","id":"boek-filippenzen_2_context","kind":"Meerkeuze","q":"Wat betekent nederigheid?","options":["Vinden dat je niets kunt","Altijd zwijgen als anderen iets zeggen","Jezelf niet boven een ander zetten"],"answer":2,"exp":"Nederig zijn is niet hetzelfde als jezelf waardeloos vinden. Je zet de ander niet onder je.","passage":{"chapter":2,"from":3,"to":3}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Filippenzen 2","scenes":[
+  {"title":"Let op de ander","ref":"Filippenzen 2:1-4","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Paulus wordt helemaal blij als de Filippenzen eensgezind zijn: dezelfde liefde, hetzelfde doel."},
+   {"k":"text","text":"Dat lukt niet met ruzie of eerzucht. Acht de ander hoger dan jezelf, zegt hij. Kijk niet alleen naar je eigen belang, maar ook naar dat van anderen."}]},
+  {"title":"Christus daalt af","ref":"Filippenzen 2:5-8","icon":"cross","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Als voorbeeld wijst Paulus op Christus Jezus. Hij was in de gestalte van God. Toch dacht Hij niet aan zichzelf, maar koos de weg omlaag."},
+   {"k":"verse","passage":{"chapter":2,"from":7,"to":8}},
+   {"k":"text","text":"Stap voor stap gaat het omlaag: mens worden, dienaar zijn, gehoorzaam tot de dood. En niet zomaar een dood, maar die aan een kruis."},
+   {"k":"ask","q":"Welke richting heeft de weg van Christus in deze verzen?","options":["Steeds lager, tot in de dood aan het kruis","Steeds hoger, naar macht en aanzien op aarde"],"answer":0,"reply":"Hij neemt de plaats van een dienaar in. Dat is de houding die Paulus aan de gemeente voorhoudt."}]},
+  {"title":"God verhoogt Hem","ref":"Filippenzen 2:9-11","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Daar stopt het niet. God verhoogt Hem en geeft Hem de naam die boven alle namen staat."},
+   {"k":"verse","passage":{"chapter":2,"from":10,"to":11}},
+   {"k":"text","text":"Buigen en belijden horen bij eer voor een koning. Iedereen zal erkennen dat Jezus Christus Heer is, tot eer van God de Vader."}]},
+  {"title":"Lichten in de wereld","ref":"Filippenzen 2:12-18","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De Filippenzen moeten met ontzag werken aan hun redding. Tegelijk zegt Paulus dat God zelf in hen werkt, zowel het willen als het doen."},
+   {"k":"text","text":"Zonder mopperen en tegenspreken mogen zij schijnen als lichten in een wereld waarin veel scheefgegroeid is. Dat maakt Paulus blij, zelfs als hij zijn leven moet geven."},
+   {"k":"ask","q":"Wie werkt volgens Paulus in de gelovigen, zodat zij willen en doen?","options":["Paulus zelf, door zijn brieven","God zelf"],"answer":1,"reply":"Paulus noemt beide: zij moeten eraan werken, en God werkt in hen."}]},
+  {"title":"Twee voorbeelden","ref":"Filippenzen 2:19-30","icon":"family","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Paulus wil Timotheüs sturen. Die geeft echt om de gemeente en heeft met Paulus gewerkt zoals een kind met zijn vader."},
+   {"k":"text","text":"Ook Epafroditus gaat terug. Hij was namens de Filippenzen bij Paulus, werd ernstig ziek en stierf bijna. God had medelijden met hem."},
+   {"k":"text","text":"Ontvang hem met blijdschap, vraagt Paulus. Hij zette zijn leven op het spel voor het werk van Christus."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-filippenzen_2_volgorde","q":"Zet de weg van Christus in de goede volgorde","items":["Hij is in de gestalte van God","Hij wordt een mens en neemt de plaats van een dienaar in","Hij is gehoorzaam tot de dood aan het kruis","God verhoogt Hem boven alles"],"exp":"Het lied gaat van hoog naar laag, en daarna verhoogt God Hem.","passage":{"chapter":2,"from":6,"to":11}},
+ {"t":"read","stage":"Lezen","wise":"Lees het lied hardop. Merk op waar het onderwerp wisselt: eerst doet Christus iets, daarna God.","passages":[{"chapter":2,"from":1,"to":11}]},
+ {"t":"mc","stage":"Begrip","id":"boek-filippenzen_2_waarom","kind":"Denkvraag","q":"Waarom haalt Paulus juist hier het lied over Christus aan?","options":["Om de gemeente te leren hoe zij mooi kan zingen","Om de houding te laten zien die zij ook mogen hebben","Om te vertellen waar Jezus werd geboren"],"answer":1,"exp":"Vers 5 verbindt het lied met de oproep: heb onder elkaar dezelfde gezindheid als Christus.","passage":{"chapter":2,"from":3,"to":5}},
+ {"t":"mc","stage":"Begrip","id":"boek-filippenzen_2_epafroditus","kind":"Wie is het?","q":"Wie werd bij Paulus zo ziek dat hij bijna stierf?","options":["Timotheüs","Silas","Epafroditus"],"answer":2,"exp":"Epafroditus was door de gemeente gestuurd om Paulus te helpen. Hij herstelde en ging terug.","passage":{"chapter":2,"from":25,"to":27}},
+ {"t":"mc","stage":"Begrip","id":"boek-filippenzen_2_mopperen","kind":"Meerkeuze","q":"Hoe vallen de Filippenzen volgens Paulus op als lichten?","options":["Door zonder mopperen oprecht te leven","Door zich van andere mensen af te zonderen","Door elke discussie met anderen te winnen"],"answer":0,"exp":"Hun manier van leven steekt af tegen de wereld om hen heen.","passage":{"chapter":2,"from":14,"to":15}},
+ {"t":"match","stage":"Begrip","id":"boek-filippenzen_2_koppel","pairs":[["Timotheüs","geeft oprecht om de gemeente"],["Epafroditus","was ziek en gaat terug naar huis"],["Christus","het voorbeeld van nederigheid"]],"exp":"Alle drie laten zien wat het is om niet eerst aan jezelf te denken.","passage":{"chapter":2,"from":5,"to":30}},
+ {"t":"info","stage":"Verdieping","title":"Elke knie zal buigen","body":"Vers 10-11 gebruikt woorden uit Jesaja. Daar zegt God dat voor Hem elke knie zal buigen. Paulus past dat hier toe op Jezus. Dat laat zien hoe hoog Hij over Hem spreekt.","passages":[{"book":"Jesaja","chapter":45,"from":23,"to":23}]},
+ {"t":"reflect","stage":"Verdieping","q":"Vers 4 vraagt om ook op het belang van anderen te letten. Bij wie in jouw omgeving zou dat vandaag verschil maken?"}]}

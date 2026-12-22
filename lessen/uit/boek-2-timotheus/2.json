@@ -1,6 +1,6 @@
 {"title":"Soldaat, sporter en boer","chapter":2,"book":"2 Timotheüs","steps":[
  {"t":"info","stage":"Context","title":"Volhouden","body":"Na de oproep om je niet te schamen volgt de vraag hoe je het volhoudt. Paulus gebruikt beelden die zijn lezer kent: het leger, de sport, het land en een groot huis.","facts":[
-  {"icon":"grain","label":"Landman","value":"Een ander woord voor boer"},
+  {"icon":"grain","label":"Beeld","value":"Iets uit het gewone leven dat een les duidelijk maakt"},
   {"icon":"house","label":"Vaten","value":"Potten, kommen en bekers voor in huis"}]},
  {"t":"outline","stage":"Context","title":"Het tweede deel","body":"Nu gaat het over volhouden.","current":1,"parts":[
   {"icon":"heart","title":"Schaam je niet","range":"1","desc":"Geloof en moed"},
@@ -18,7 +18,7 @@
    {"k":"text","text":"Denk aan Jezus Christus: uit de dood opgewekt en uit het geslacht van David."},
    {"k":"verse","passage":{"chapter":2,"from":9,"to":9}},
    {"k":"text","text":"Paulus is geboeid als een misdadiger, maar de boodschap kan niemand boeien."},
-   {"k":"text","text":"Dan volgt een korte spreuk: wie met Christus sterft, zal met Hem leven. Wie volhoudt, zal met Hem regeren. Wie Hem verloochent, wordt verloochend. Toch blijft Hij trouw."}]},
+   {"k":"text","text":"Dan volgt een korte spreuk: wie met Christus sterft, zal met Hem leven. Wie volhoudt, zal met Hem regeren. Wie Hem verloochent, die zal Hij verloochenen. En als wij ontrouw zijn, blijft Hij trouw."}]},
   {"title":"Geen woordenstrijd","ref":"2 Timotheüs 2:14-19","icon":"warning","place":null,"visual":"none","beats":[
    {"k":"text","text":"Ruzie om woorden helpt niemand en schaadt de hoorders. Wees een arbeider die zorgvuldig met het woord van de waarheid omgaat."},
    {"k":"text","text":"Hymeneüs en Filetus zeggen dat de opstanding al geweest is, en brengen zo mensen in de war."},

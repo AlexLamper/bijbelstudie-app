@@ -10,7 +10,7 @@
    {"k":"verse","passage":{"chapter":10,"from":10,"to":10}},
    {"k":"ask","q":"Waaraan herinnerden de offers elk jaar opnieuw?","options":["Aan de schepping van de wereld","Aan de zonden die er nog waren"],"answer":1,"reply":"Juist de herhaling liet zien dat de zaak nog niet af was."}]},
   {"title":"Hij zit","ref":"Hebreeën 10:11-18","icon":"crown","place":null,"visual":"none","beats":[
-   {"k":"text","text":"Elke priester stond dag na dag te dienen. Christus bracht een offer en ging daarna zitten: het werk is gedaan."},
+   {"k":"text","text":"Elke priester stond dag na dag te dienen. Christus bracht maar één offer en ging daarna zitten: het werk is gedaan."},
    {"k":"text","text":"Weer klinkt het woord van Jeremia: Gods wetten in het hart, en zonden niet meer gedacht."},
    {"k":"verse","passage":{"chapter":10,"from":18,"to":18}}]},
   {"title":"Drie keer: laten we","ref":"Hebreeën 10:19-25","icon":"people","place":null,"visual":"none","beats":[
@@ -24,7 +24,7 @@
    {"k":"text","text":"Sommigen verloren hun bezit en droegen dat met blijdschap. Gooi dat vertrouwen nu niet weg."},
    {"k":"verse","passage":{"chapter":10,"from":39,"to":39}}]}]},
  {"t":"order","stage":"Gedachtegang","id":"boek-hebreeen_10_volgorde","q":"Zet de stappen van het hoofdstuk in de goede volgorde","items":["De offers moesten steeds herhaald worden","Na zijn ene offer gaat Christus zitten","Laten we naderen en op elkaar letten","Denk aan vroeger en houd vol"],"exp":"Eerst het slot van de uitleg, daarna de oproepen en de herinnering.","passage":{"chapter":10,"from":1,"to":39}},
- {"t":"read","stage":"Lezen","wise":"Zoek de drie oproepen die met laten beginnen, of met dezelfde bedoeling in jouw vertaling.","passages":[{"chapter":10,"from":19,"to":25},{"chapter":10,"from":32,"to":36}]},
+ {"t":"read","stage":"Lezen","wise":"Zoek de drie oproepen. In veel vertalingen beginnen ze met: laten wij.","passages":[{"chapter":10,"from":19,"to":25},{"chapter":10,"from":32,"to":36}]},
  {"t":"mc","stage":"Begrip","id":"boek-hebreeen_10_zitten","kind":"Denkvraag","q":"Waarom is het belangrijk dat Christus gaat zitten?","options":["Omdat Hij moe was van het werk","Omdat zijn offer klaar en genoeg is","Omdat priesters altijd zittend dienden"],"answer":1,"exp":"De priesters stonden en bleven bezig. Zijn zitten laat zien dat het volbracht is.","passage":{"chapter":10,"from":11,"to":12}},
  {"t":"mc","stage":"Begrip","id":"boek-hebreeen_10_verleden","kind":"Waar of onwaar","q":"De lezers hadden eerder nooit moeite vanwege hun geloof gehad.","options":["Waar","Onwaar"],"answer":1,"exp":"Ze hadden veel doorstaan: spot, druk en verlies van bezit.","passage":{"chapter":10,"from":32,"to":34}},
  {"t":"mc","stage":"Begrip","id":"boek-hebreeen_10_nodig","kind":"Meerkeuze","q":"Wat hebben de lezers volgens de schrijver nu nodig?","options":["Geduld om vol te houden","Nieuwe offers in de tempel","Meer bezit om te delen"],"answer":0,"exp":"Volharding: doorgaan tot ze ontvangen wat beloofd is.","passage":{"chapter":10,"from":36,"to":36}},

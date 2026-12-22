@@ -24,7 +24,7 @@
    {"k":"text","text":"Op dezelfde dag wordt de Heer geëerd door zijn mensen en bewonderd door allen die geloven."},
    {"k":"ask","q":"Wat brengt die dag voor mensen die nu verdrukt worden?","options":["Rust en verlichting","Nog meer vervolging"],"answer":0,"reply":"Voor hen is de komst van Jezus goed nieuws: aan de druk komt een einde."}]},
   {"title":"Bidden voor nu","ref":"2 Thessalonicenzen 1:11-12","icon":"pray","place":null,"visual":"none","beats":[
-   {"k":"text","text":"Paulus blijft niet bij de toekomst. Hij bidt dat God hen nu waardig maakt voor zijn roeping en hun goede voornemens met kracht vervult."},
+   {"k":"text","text":"Paulus blijft niet bij de toekomst. Hij bidt dat God hen nu waardig maakt voor zijn roeping en met kracht voltooit wat hun geloof doet."},
    {"k":"verse","passage":{"chapter":1,"from":12,"to":12}},
    {"k":"text","text":"Het doel is dat de naam van Jezus door hun leven eer krijgt, en dat alles uit genade."}]}]},
  {"t":"order","stage":"Gedachtegang","id":"boek-2-thessalonicenzen_1_volgorde","q":"Zet de gedachten in de goede volgorde","items":["Dank voor geloof en liefde","God zal rechtvaardig oordelen","Jezus wordt geëerd op zijn dag","Gebed voor hun leven nu"],"exp":"Van dank gaat het naar de toekomst, en daarna terug naar vandaag.","passage":{"chapter":1,"from":3,"to":12}},

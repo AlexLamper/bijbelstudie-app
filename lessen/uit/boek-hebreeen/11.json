@@ -16,7 +16,7 @@
    {"k":"text","text":"Noach kreeg een waarschuwing over iets wat nog niet te zien was. Hij bouwde een ark en redde zo zijn gezin."}]},
   {"title":"Onderweg zonder kaart","ref":"Hebreeën 11:8-19","icon":"road","place":null,"visual":"none","beats":[
    {"k":"text","text":"Abraham ging op reis zonder te weten waar hij uit zou komen. In het beloofde land woonde hij in tenten, als vreemdeling."},
-   {"k":"text","text":"Sara kreeg op hoge leeftijd een kind, omdat zij God betrouwbaar vond."},
+   {"k":"text","text":"En Sara kreeg op hoge leeftijd nog een kind: God hield zijn belofte."},
    {"k":"verse","passage":{"chapter":11,"from":13,"to":13}},
    {"k":"text","text":"Toen Abraham op de proef gesteld werd met Izak, rekende hij erop dat God uit de dood kan opwekken."},
    {"k":"ask","q":"Wat wist Abraham niet toen hij vertrok?","options":["Dat God hem geroepen had","Waar hij terecht zou komen"],"answer":1,"reply":"Hij had de roeping, niet de route. Toch ging hij."}]},
@@ -29,7 +29,7 @@
    {"k":"text","text":"Er is geen tijd voor iedereen. Sommigen overwonnen door geloof koninkrijken of ontkwamen aan gevaar."},
    {"k":"text","text":"Anderen werden juist bespot, gevangengezet of gedood. Ook zij hadden geloof."},
    {"k":"verse","passage":{"chapter":11,"from":39,"to":40}},
-   {"k":"text","text":"Ze ontvingen de grote belofte nog niet. God had iets beters op het oog, samen met ons."}]}]},
+   {"k":"text","text":"Ze ontvingen de grote belofte nog niet. God had iets beters op het oog: zij bereiken het doel niet zonder ons."}]}]},
  {"t":"map","stage":"Gedachtegang","title":"De weg uit Egypte","focus":["Egypte","Rode Zee","Jericho"],"notes":{"Egypte":"Mozes kiest voor zijn volk","Rode Zee":"Het volk gaat erdoor","Jericho":"De muren vallen"},"tasks":[{"q":"Tik op de plaats waar de muren vielen","place":"Jericho","exp":"Bij Jericho vielen de muren nadat het volk er zeven dagen omheen was getrokken."}]},
  {"t":"read","stage":"Lezen","wise":"Kies onderweg een persoon uit de rij. Wat zag die nog niet, en wat deed die toch?","passages":[{"chapter":11,"from":1,"to":3},{"chapter":11,"from":8,"to":16}]},
  {"t":"mc","stage":"Begrip","id":"boek-hebreeen_11_noach","kind":"Wie is het?","q":"Ik werd gewaarschuwd voor iets wat nog niet te zien was en bouwde een ark. Wie ben ik?","options":["Abel","Noach","Abraham"],"answer":1,"exp":"Noach handelde op Gods woord voordat er iets zichtbaar was.","passage":{"chapter":11,"from":7,"to":7}},

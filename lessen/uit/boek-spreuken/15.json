@@ -31,7 +31,7 @@
    "stage": "Context",
    "id": "boek-spreuken_15_context",
    "kind": "Meerkeuze",
-   "q": "Wat was een maaltijd van groente vergeleken met een vette os?",
+   "q": "Wat voor eten was een schotel groente, vergeleken met een vette os?",
    "options": [
     "Een eenvoudige maaltijd van gewone mensen",
     "Een feestmaal dat alleen koningen aten",
@@ -106,7 +106,7 @@
       },
       {
        "k": "ask",
-       "q": "Wat vindt de HEER welgevallig volgens vers 8?",
+       "q": "Waar is de HEER volgens vers 8 blij mee?",
        "options": [
         "De lange woorden van een spotter",
         "Het gebed van oprechte mensen",
@@ -280,7 +280,7 @@
    "options": [
     "Snel reageren zodat je het niet vergeet",
     "Eerst nadenken en dan rustig antwoorden",
-    "Niets leren en de ander belachelijk maken"
+    "Meteen de ander belachelijk maken"
    ],
    "answer": 1,
    "exp": "Vers 28: wie goed wil leven, overweegt zijn antwoord.",

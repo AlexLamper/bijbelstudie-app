@@ -84,11 +84,11 @@
       },
       {
        "k": "text",
-       "text": "Dan stapt de zus naar voren. Ze biedt aan een Hebreeuwse vrouw te halen die het kind kan voeden."
+       "text": "Dan stapt de zus naar voren. Ze biedt aan een Hebreeuwse vrouw te halen die het kind kan voeden. En ze haalt de eigen moeder van het kind."
       },
       {
        "k": "ask",
-       "q": "Wie haalt de zus?",
+       "q": "Wie haalt de zus erbij?",
        "options": [
         "De eigen moeder van het kind",
         "Een van de vroedvrouwen",

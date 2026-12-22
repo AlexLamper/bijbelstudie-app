@@ -2,7 +2,7 @@
  {"t":"info","stage":"Context","title":"De tent met twee ruimtes","body":"De tabernakel had een voorste ruimte, het heilige, en daarachter het heilige der heiligen. Een gordijn hing ertussen. De schrijver gebruikt die tent om uit te leggen wat Christus deed.","facts":[
   {"icon":"house","label":"Het heilige","value":"Hier deden de priesters steeds hun dienst"},
   {"icon":"crown","label":"Heilige der heiligen","value":"Alleen de hogepriester, eenmaal per jaar"},
-  {"icon":"scroll","label":"De ark","value":"Een kist met goud, met daarin de stenen van het verbond"}]},
+  {"icon":"scroll","label":"De ark","value":"Een kist met goud, met onder meer de stenen van het verbond"}]},
  {"t":"mc","stage":"Context","id":"boek-hebreeen_9_context","kind":"Meerkeuze","q":"Wie mocht in de achterste ruimte van de tent komen?","options":["Elke Israëliet die een offer bracht","Alle priesters, elke morgen en avond","Alleen de hogepriester, eenmaal per jaar"],"answer":2,"exp":"Die ruimte was heel bijzonder. De toegang was streng beperkt.","passage":{"chapter":9,"from":6,"to":7}},
  {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Hebreeën 9","scenes":[
   {"title":"De eerste tent","ref":"Hebreeën 9:1-10","icon":"house","place":null,"visual":"none","beats":[
@@ -17,7 +17,7 @@
    {"k":"text","text":"Niet met bloed van dieren, maar met zijn eigen bloed. Dat reinigt het geweten, zodat mensen de levende God kunnen dienen."}]},
   {"title":"Als een testament","ref":"Hebreeën 9:15-22","icon":"scroll","place":null,"visual":"none","beats":[
    {"k":"text","text":"Christus is middelaar van het nieuwe verbond. De schrijver gebruikt ook het beeld van een testament, een laatste wil."},
-   {"k":"text","text":"Een testament gaat pas in als de maker gestorven is. Zo krijgen de geroepenen door Christus' dood de beloofde erfenis."},
+   {"k":"text","text":"Een testament gaat pas in als de maker gestorven is. Zo krijgen de mensen die God roept, door de dood van Christus de beloofde erfenis."},
    {"k":"text","text":"Ook het eerste verbond begon met bloed: Mozes besprenkelde het boek en het volk. Zonder bloed is er geen vergeving."},
    {"k":"ask","q":"Waarom gebruikt de schrijver het beeld van een testament?","options":["Omdat een testament pas na een sterven ingaat","Omdat de wet van Mozes op papier geschreven is"],"answer":0,"reply":"De dood van Christus maakt dat de erfenis werkelijkheid wordt."}]},
   {"title":"In de hemel zelf","ref":"Hebreeën 9:23-28","icon":"star","place":null,"visual":"none","beats":[

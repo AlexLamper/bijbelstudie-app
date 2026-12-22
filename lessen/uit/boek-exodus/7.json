@@ -7,7 +7,7 @@
    "t": "info",
    "stage": "Context",
    "title": "De strijd begint",
-   "body": "Mozes en Aäron gaan weer naar de farao. Nu volgen de tekenen die God had aangekondigd. Deze rampen worden vaak de tien plagen genoemd; hier begint de eerste.",
+   "body": "Mozes en Aäron gaan weer naar de farao, en Aäron voert het woord. Nu volgen de tekenen die God had aangekondigd. Deze rampen worden vaak de tien plagen genoemd; hier begint de eerste.",
    "facts": [
     {
      "icon": "warning",
@@ -88,7 +88,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "De farao wil een wonder zien. Aäron gooit zijn staf neer en die wordt een slang."
+       "text": "God heeft gezegd wat ze moeten doen als de farao om een wonder vraagt. Voor de ogen van de koning gooit Aäron zijn staf neer, en die wordt een slang."
       },
       {
        "k": "text",
@@ -141,7 +141,7 @@
       },
       {
        "k": "text",
-       "text": "De tovenaars doen iets dergelijks. De farao haalt zijn schouders op en gaat naar huis."
+       "text": "De tovenaars doen iets dergelijks. Het hart van de farao blijft hard. Hij gaat naar huis en trekt zich er niets van aan."
       },
       {
        "k": "text",

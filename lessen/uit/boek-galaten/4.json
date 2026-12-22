@@ -19,7 +19,7 @@
 {"k":"verse","passage":{"chapter":4,"from":19,"to":19}},
 {"k":"text","text":"Hij voelt zich als een moeder die opnieuw weeën heeft, tot Christus in hen zichtbaar wordt."}]},
 {"title":"Twee moeders","ref":"Galaten 4:21-31","icon":"people","place":"Berg Sinaï","visual":"none","beats":[
-{"k":"text","text":"Abraham had twee zonen: een van de slavin Hagar en een van de vrije vrouw Sara, die de belofte had gekregen."},
+{"k":"text","text":"Abraham had twee zonen: een van de slavin Hagar en een van zijn vrije vrouw Sara. Die tweede zoon had God beloofd."},
 {"k":"text","text":"Paulus gebruikt hen als beeld voor twee verbonden. Hagar staat voor de berg Sinaï en slavernij. De andere lijn staat voor vrijheid."},
 {"k":"text","text":"Izak werd door een belofte geboren. Zo zijn ook de gelovigen kinderen van de belofte."},
 {"k":"ask","q":"Tot welke lijn horen de gelovigen volgens Paulus?","options":["Tot die van de slavin","Tot die van de vrije vrouw"],"answer":1,"reply":"Zij zijn kinderen van de belofte, en dus vrij."}]}]},
@@ -27,7 +27,7 @@
 {"t":"read","stage":"Lezen","wise":"In vers 12 tot 20 klinkt een ander soort Paulus. Let op de woorden die uit zorg en genegenheid komen.","passages":[{"chapter":4,"from":4,"to":7},{"chapter":4,"from":12,"to":20}]},
 {"t":"mc","stage":"Begrip","id":"boek-galaten_4_zoon","kind":"Meerkeuze","q":"Met welk doel stuurde God zijn Zoon, volgens dit hoofdstuk?","options":["Om nog meer regels te brengen","Om mensen als kinderen aan te nemen","Om de Galaten naar Jeruzalem te halen"],"answer":1,"exp":"Van knecht naar kind: dat is de beweging.","passage":{"chapter":4,"from":4,"to":5}},
 {"t":"mc","stage":"Begrip","id":"boek-galaten_4_vijand","kind":"Waar of onwaar","q":"De Galaten hadden Paulus bij zijn eerste bezoek met afkeer weggestuurd.","options":["Waar","Onwaar"],"answer":1,"exp":"Zij ontvingen hem juist heel hartelijk.","passage":{"chapter":4,"from":13,"to":15}},
-{"t":"mc","stage":"Begrip","id":"boek-galaten_4_beeld","kind":"Denkvraag","q":"Wat wil Paulus bereiken met het verhaal over de twee zonen?","options":["Dat de lezers kiezen voor de vrijheid","Dat de lezers minder kinderen krijgen","Dat de lezers op de berg Sinaï gaan wonen"],"answer":0,"exp":"Het is beeldspraak die uitloopt op: wij zijn kinderen van de vrije.","passage":{"chapter":4,"from":28,"to":31}},
+{"t":"mc","stage":"Begrip","id":"boek-galaten_4_beeld","kind":"Denkvraag","q":"Wat wil Paulus bereiken met het verhaal over de twee zonen?","options":["Dat de lezers kiezen voor de vrijheid","Dat de lezers de hele wet gaan houden","Dat de lezers hun afkomst gaan uitzoeken"],"answer":0,"exp":"Het is beeldspraak die uitloopt op: wij zijn kinderen van de vrije.","passage":{"chapter":4,"from":28,"to":31}},
 {"t":"match","stage":"Begrip","id":"boek-galaten_4_koppel","pairs":[["De slavin Hagar","beeld van slavernij"],["Izak","geboren door een belofte"],["De Geest van de Zoon","roept: Abba, Vader"]],"exp":"Zie vers 6, 24 en 28.","passage":{"chapter":4,"from":6,"to":28}},
 {"t":"info","stage":"Verdieping","title":"Sara en Hagar","body":"Het verhaal staat in Genesis. Sara kreeg lang geen kind, en Hagar, haar slavin, kreeg Ismaël. Later werd Izak geboren. Paulus leest dit verhaal als een beeld, naast wat er toen gebeurde.","passages":[{"book":"Genesis","chapter":21,"from":1,"to":3}]},
 {"t":"reflect","stage":"Verdieping","q":"Een knecht werkt om te mogen blijven, een kind hoort er al bij. Waar merk je dat verschil in je eigen leven?"}]}

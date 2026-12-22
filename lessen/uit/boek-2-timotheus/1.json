@@ -15,7 +15,7 @@
    {"k":"text","text":"Paulus noemt Timotheüs zijn geliefde kind. Hij bidt dag en nacht voor hem, denkt aan zijn tranen en verlangt hem te zien."},
    {"k":"verse","passage":{"chapter":1,"from":5,"to":5}},
    {"k":"text","text":"Het echte geloof van Timotheüs was eerst te zien bij zijn grootmoeder Loïs en zijn moeder Eunice."},
-   {"k":"ask","q":"Bij wie woonde dit geloof al voordat Paulus over Timotheüs schrijft?","options":["Bij zijn grootmoeder en zijn moeder","Bij zijn meester op het werk"],"answer":0,"reply":"Loïs en Eunice gingen hem voor."}]},
+   {"k":"ask","q":"Bij wie was dit geloof al eerder te zien?","options":["Bij zijn grootmoeder en zijn moeder","Bij zijn meester op het werk"],"answer":0,"reply":"Loïs en Eunice gingen hem voor."}]},
   {"title":"Geen geest van angst","ref":"2 Timotheüs 1:6-8","icon":"dove","place":null,"visual":"none","beats":[
    {"k":"text","text":"Timotheüs moet de gave die God hem gaf weer aanwakkeren, zoals je een vuur opstookt."},
    {"k":"verse","passage":{"chapter":1,"from":7,"to":7}},
@@ -26,7 +26,7 @@
    {"k":"text","text":"Timotheüs moet ook iets bewaren: de goede boodschap die hem is toevertrouwd, met hulp van de Heilige Geest."},
    {"k":"ask","q":"Waarom schaamt Paulus zich niet, ondanks zijn lijden?","options":["Hij weet op wie hij vertrouwt","Hij verwacht een beloning van de keizer"],"answer":0,"reply":"Zijn zekerheid ligt bij God, niet in zijn omstandigheden."}]},
   {"title":"Wie bleef en wie ging","ref":"2 Timotheüs 1:15-18","icon":"people","place":"Rome","visual":"none","beats":[
-   {"k":"text","text":"Velen in Klein-Azië hebben zich van Paulus afgekeerd."},
+   {"k":"text","text":"Paulus schrijft dat allen in Asia, in Klein-Azië, zich van hem hebben afgekeerd."},
    {"k":"text","text":"Onesiforus deed het anders. Hij kwam naar Rome, zocht tot hij Paulus vond en schaamde zich niet voor diens keten."},
    {"k":"verse","passage":{"chapter":1,"from":16,"to":16}}]}]},
  {"t":"order","stage":"Gedachtegang","id":"boek-2-timotheus_1_volgorde","q":"Zet de gedachten in de goede volgorde","items":["Herinnering aan het geloof in de familie","Wakker je gave aan en schaam je niet","Gods genade in Jezus","Wie Paulus verliet en wie hem zocht"],"exp":"Van herinnering naar opdracht, dan de reden en ten slotte voorbeelden.","passage":{"chapter":1,"from":3,"to":18}},

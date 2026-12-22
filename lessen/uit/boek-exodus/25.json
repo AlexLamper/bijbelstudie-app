@@ -9,7 +9,7 @@
 {"k":"verse","passage":{"chapter":25,"from":8,"to":8}},
 {"k":"ask","q":"Waarvoor is het heiligdom bedoeld?","options":["God wil midden onder zijn volk wonen","Mozes wil er zelf gaan wonen","Het volk wil er zijn goud verstoppen"],"answer":0,"reply":"Niet het goud is het doel, maar Gods nabijheid."}]},
 {"title":"De ark","ref":"Exodus 25:10-22","icon":"crown","place":null,"visual":"none","beats":[
-{"k":"text","text":"Eerst komt de ark: een houten kist, van binnen en buiten met goud bedekt. Draagstokken in ringen blijven er altijd in."},
+{"k":"text","text":"Eerst komt de ark: een houten kist, van binnen en buiten met goud bedekt. Met draagstokken in ringen kan hij mee op reis. De stokken blijven er altijd in."},
 {"k":"text","text":"In de ark komt de getuigenis: wat God aan Mozes zal geven. Bovenop ligt het gouden verzoendeksel met twee cherubs, engelwezens met uitgespreide vleugels."},
 {"k":"verse","passage":{"chapter":25,"from":22,"to":22}},
 {"k":"ask","q":"Waar zal God met Mozes spreken?","options":["Bij de poort van het kamp","Boven het verzoendeksel, tussen de cherubs","Onder de tafel in de tent"],"answer":1,"reply":"De ark is de plek van ontmoeting."}]},

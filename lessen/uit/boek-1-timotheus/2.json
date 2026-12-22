@@ -12,7 +12,7 @@
   {"title":"Gebed voor iedereen","ref":"1 Timotheüs 2:1-4","icon":"pray","place":null,"visual":"none","beats":[
    {"k":"text","text":"Allereerst: bid en dank voor alle mensen, ook voor koningen en wie macht hebben. Het doel is een rustig leven met eerbied voor God."},
    {"k":"verse","passage":{"chapter":2,"from":3,"to":4}},
-   {"k":"text","text":"Het gebed is zo wijd omdat God zelf wil dat mensen gered worden en de waarheid leren kennen."},
+   {"k":"text","text":"Het gebed is zo wijd omdat God, zo staat er, wil dat alle mensen gered worden en de waarheid leren kennen. Hoe je dat precies moet lezen, daarover denken christenen verschillend."},
    {"k":"ask","q":"Voor wie moet de gemeente volgens dit hoofdstuk bidden?","options":["Voor alle mensen, ook voor bestuurders","Alleen voor de eigen leden en leiders"],"answer":0,"reply":"Niemand valt buiten het gebed, ook machthebbers die niet geloven."}]},
   {"title":"Een God, een Middelaar","ref":"1 Timotheüs 2:5-7","icon":"cross","place":null,"visual":"none","beats":[
    {"k":"verse","passage":{"chapter":2,"from":5,"to":6}},
@@ -29,7 +29,7 @@
    {"k":"text","text":"Ook de zin dat de vrouw door kinderen te baren gered wordt, is moeilijk. Er zijn verschillende uitleggingen. Geloof, liefde en heiliging staan er direct bij."}]}]},
  {"t":"order","stage":"Gedachtegang","id":"boek-1-timotheus_2_volgorde","q":"Zet de onderwerpen in de goede volgorde","items":["Bidden voor alle mensen","Christus als de enige Middelaar","Raad aan mannen en vrouwen","Onderwijs en de verwijzing naar Adam"],"exp":"Van gebed en de reden daarvoor gaat het naar het gedrag in de gemeente.","passage":{"chapter":2,"from":1,"to":15}},
  {"t":"read","stage":"Lezen","wise":"Kijk in deze verzen hoe vaak het woord 'alle' of 'allen' klinkt. Wat zegt dat over de reden om te bidden?","passages":[{"chapter":2,"from":1,"to":7}]},
- {"t":"mc","stage":"Begrip","id":"boek-1-timotheus_2_wil","kind":"Meerkeuze","q":"Waarom past het gebed voor alle mensen bij God?","options":["Omdat Hij alleen koningen wil horen","Omdat gebed de belasting lager maakt","Omdat Hij wil dat mensen gered worden"],"answer":2,"exp":"God wil dat mensen de waarheid leren kennen en gered worden.","passage":{"chapter":2,"from":3,"to":4}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-timotheus_2_wil","kind":"Meerkeuze","q":"Waarom past het gebed voor alle mensen bij God?","options":["Omdat Hij alleen koningen wil horen","Omdat gebed de belasting lager maakt","Omdat Hij wil dat alle mensen gered worden"],"answer":2,"exp":"Vers 4 noemt de reden: God wil dat alle mensen gered worden en de waarheid leren kennen.","passage":{"chapter":2,"from":3,"to":4}},
  {"t":"mc","stage":"Begrip","id":"boek-1-timotheus_2_middelaar","kind":"Wie is het?","q":"Wie is de Middelaar tussen God en mensen?","options":["De apostel Paulus","Christus Jezus","Timotheüs"],"answer":1,"exp":"Paulus brengt de boodschap, maar de Middelaar is Christus alleen.","passage":{"chapter":2,"from":5,"to":7}},
  {"t":"mc","stage":"Begrip","id":"boek-1-timotheus_2_mannen","kind":"Waar of onwaar","q":"Het hoofdstuk zegt dat mannen mogen bidden terwijl zij ruzie maken.","options":["Waar","Onwaar"],"answer":1,"exp":"Zij moeten bidden zonder woede en onenigheid.","passage":{"chapter":2,"from":8,"to":8}},
  {"t":"match","stage":"Begrip","id":"boek-1-timotheus_2_koppel","pairs":[["Koningen","ook voor hen bidden"],["Losprijs","Christus gaf zichzelf"],["Goede daden","het ware sieraad"]],"exp":"Verzen 2, 6 en 10.","passage":{"chapter":2,"from":2,"to":10}},

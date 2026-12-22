@@ -6,7 +6,7 @@
  {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Hebreeën 2","scenes":[
   {"title":"Drijf niet af","ref":"Hebreeën 2:1-4","icon":"water","place":null,"visual":"none","beats":[
    {"k":"text","text":"Houd vast aan wat je gehoord hebt, zegt de schrijver, anders drijf je weg. Denk aan een bootje dat niet vastligt."},
-   {"k":"text","text":"Het woord dat door engelen kwam, was al heel ernstig. De redding die de Heer zelf verkondigde, is nog groter."},
+   {"k":"text","text":"Het woord dat door engelen kwam, gold al echt: wie het brak, kreeg straf. De redding die de Heer zelf verkondigde, is nog groter."},
    {"k":"verse","passage":{"chapter":2,"from":3,"to":3}},
    {"k":"text","text":"Wie de Heer hoorden, hebben het doorgegeven. God bevestigde dat met tekenen, wonderen en gaven van de Heilige Geest."},
    {"k":"ask","q":"Wat is het gevaar waar de schrijver voor waarschuwt?","options":["Dat de lezers te veel gaan bidden","Dat de lezers langzaam afdrijven"],"answer":1,"reply":"Afdrijven gaat vaak ongemerkt. Daarom vraagt hij om goed te letten op wat gehoord is."}]},
@@ -17,7 +17,7 @@
    {"k":"text","text":"Wij zien wel Jezus. Hij stond een tijd lager dan de engelen, ging de dood in voor allen en is nu gekroond."}]},
   {"title":"Hij noemt hen broeders","ref":"Hebreeën 2:10-13","icon":"family","place":null,"visual":"none","beats":[
    {"k":"text","text":"God brengt veel kinderen naar de heerlijkheid. Jezus is hun leidsman: Hij gaat voorop, door het lijden heen."},
-   {"k":"text","text":"Hij die heiligt en zij die geheiligd worden, komen uit één. Heiligen is hier: rein maken en bij God laten horen."},
+   {"k":"text","text":"Hij die heiligt en zij die geheiligd worden, hebben samen één oorsprong. Heiligen is hier: rein maken en bij God laten horen."},
    {"k":"verse","passage":{"chapter":2,"from":11,"to":11}},
    {"k":"ask","q":"Hoe noemt Jezus de mensen die Hij heiligt?","options":["Zijn broeders","Zijn knechten"],"answer":0,"reply":"Hij schaamt zich niet voor hen. Hij hoort bij dezelfde familie."}]},
   {"title":"Mens als wij","ref":"Hebreeën 2:14-18","icon":"hand","place":null,"visual":"none","beats":[

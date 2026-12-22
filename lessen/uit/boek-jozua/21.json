@@ -1,16 +1,283 @@
-{"title":"Steden voor Levi, woord gehouden","chapter":21,"book":"Jozua","steps":[
-{"t":"info","stage":"Context","title":"Wie nog geen huis had","body":"Alle stammen hebben hun gebied, behalve Levi. Zij zouden geen streek krijgen, wel steden. Nu komen ze die opeisen. Daarna volgt een terugblik op alles.","facts":[{"icon":"people","label":"Levieten","value":"De stam die zorgde voor de dienst aan God"},{"icon":"house","label":"Weidegrond","value":"Land rond een stad waar het vee kon grazen"},{"icon":"heart","label":"Slot","value":"De laatste verzen vatten het hele verhaal samen"}]},
-{"t":"mc","stage":"Context","id":"boek-jozua_21_context","kind":"Meerkeuze","q":"Wat krijgen de Levieten in plaats van een eigen streek?","options":["Steden met weidegrond in de andere stammen","Een eiland in de Grote Zee","Een deel van de buit van Jericho"],"answer":0,"exp":"Ze vragen om steden om in te wonen, met grond voor het vee (21:2-3).","passage":{"chapter":21,"from":2,"to":3}},
-{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Jozua 21","scenes":[
-{"title":"De vraag","ref":"Jozua 21:1-3","icon":"hand","place":"Silo","visual":"none","beats":[{"k":"text","text":"De familiehoofden van de Levieten komen in Silo bij Eleazar, Jozua en de stamhoofden."},{"k":"text","text":"Zij herinneren eraan dat de HEER via Mozes steden had toegezegd. De stammen geven die uit hun eigen deel."}]},
-{"title":"Verdeeld door het lot","ref":"Jozua 21:4-40","icon":"star","place":"Hebron","visual":"map","mapPlaces":["Sichem"],"beats":[{"k":"text","text":"Elke familie van Levi krijgt door het lot steden: de Kehatieten, de Gersonieten en de Merarieten."},{"k":"text","text":"De nakomelingen van Aäron, de priesters, krijgen onder meer Hebron. Kaleb houdt de akkers en dorpen daaromheen."},{"k":"text","text":"Ook de vrijsteden horen bij de steden van de Levieten."},{"k":"ask","q":"Waar komen de Levieten te wonen?","options":["Allemaal samen rond Silo","Alleen ten oosten van de Jordaan","Verspreid over de gebieden van de stammen"],"answer":2,"reply":"Zo woont overal in Israël een deel van de stam die God dient."}]},
-{"title":"Alles uitgekomen","ref":"Jozua 21:43-45","icon":"heart","place":null,"visual":"none","beats":[{"k":"text","text":"Dan kijkt de verteller terug op het hele boek tot nu toe."},{"k":"verse","passage":{"chapter":21,"from":43,"to":44}},{"k":"verse","passage":{"chapter":21,"from":45,"to":45}},{"k":"ask","q":"Wat is de kern van de terugblik?","options":["Wat God had toegezegd, is uitgekomen","Israël heeft het land zelf verdiend","De oorlog zal snel terugkomen"],"answer":0,"reply":"Land, rust en veiligheid: God heeft gedaan wat Hij zei."}]}]},
-{"t":"order","stage":"Verhaallijn","id":"boek-jozua_21_volgorde","q":"Zet Jozua 21 in de goede volgorde","items":["De Levieten vragen om steden","Het lot wordt geworpen","De steden worden genoemd","De verteller kijkt terug"],"exp":"De vraag (1-2), het lot (4-8), de steden (9-42) en de terugblik (43-45).","passage":{"chapter":21,"from":1,"to":45}},
-{"t":"read","stage":"Lezen","wise":"Lees de laatste drie verzen twee keer. Tel hoe vaak er staat dat iets van de HEER komt.","passages":[{"chapter":21,"from":1,"to":3},{"chapter":21,"from":43,"to":45}]},
-{"t":"mc","stage":"Begrip","id":"boek-jozua_21_aaron","kind":"Meerkeuze","q":"Welke stad krijgen de priesters, de nakomelingen van Aäron, onder meer?","options":["Jericho","Hebron","Ai"],"answer":1,"exp":"Hebron, ook een vrijstad, gaat naar hen. De akkers eromheen zijn van Kaleb (21:11-13).","passage":{"chapter":21,"from":11,"to":13}},
-{"t":"mc","stage":"Begrip","id":"boek-jozua_21_waar","kind":"Waar of onwaar","q":"Volgens de terugblik is een deel van Gods goede woorden niet uitgekomen.","options":["Waar","Onwaar"],"answer":1,"exp":"Er staat dat niet een woord is weggevallen (21:45).","passage":{"chapter":21,"from":45,"to":45}},
-{"t":"match","stage":"Begrip","id":"boek-jozua_21_koppel","pairs":[["De Levieten","ontvangen steden"],["Kaleb","houdt de akkers bij Hebron"],["De HEER","geeft rust rondom"]],"exp":"De Levieten (3), Kaleb (12) en de rust (44).","passage":{"chapter":21,"from":3,"to":44}},
-{"t":"mc","stage":"Begrip","id":"boek-jozua_21_denk","kind":"Denkvraag","q":"Hoe past de terugblik bij de eerdere zinnen over volken die bleven wonen?","options":["De schrijver wist niet dat er volken waren overgebleven","Gods kant is vervuld, terwijl Israël nog werk te doen heeft","Het land van de overgebleven volken telde niet meer mee"],"answer":1,"exp":"Veel uitleggers lezen het zo: God gaf wat Hij zei, maar het volk moet het nog ten volle in bezit nemen.","passage":{"chapter":21,"from":43,"to":45}},
-{"t":"info","stage":"Verdieping","title":"Geen woord weggevallen","body":"Later zegt koning Salomo bij de tempel bijna hetzelfde: van alles wat God door Mozes beloofde, is niet een woord onvervuld gebleven.","passages":[{"book":"1 Koningen","chapter":8,"from":56,"to":56}]},
-{"t":"reflect","stage":"Verdieping","q":"Kijk eens terug op een periode in jouw leven. Wat blijkt achteraf goed gekomen, ook al zag je het toen niet?"}
-]}
+{
+ "title": "Steden voor Levi, woord gehouden",
+ "chapter": 21,
+ "book": "Jozua",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Wie nog geen huis had",
+   "body": "Alle stammen hebben hun gebied, behalve Levi. Zij zouden geen streek krijgen, wel steden. Nu vragen ze daarom. Daarna volgt een terugblik op alles.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Levieten",
+     "value": "De stam die zorgde voor de dienst aan God"
+    },
+    {
+     "icon": "house",
+     "label": "Weidegrond",
+     "value": "Land rond een stad waar het vee kon grazen"
+    },
+    {
+     "icon": "heart",
+     "label": "Slot",
+     "value": "De laatste verzen vatten het hele verhaal samen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jozua_21_context",
+   "kind": "Meerkeuze",
+   "q": "Wat krijgen de Levieten in plaats van een eigen streek?",
+   "options": [
+    "Steden met weidegrond in de andere stammen",
+    "Een eiland in de Grote Zee",
+    "Een deel van de buit van Jericho"
+   ],
+   "answer": 0,
+   "exp": "Ze vragen om steden om in te wonen, met grond voor het vee (21:2-3).",
+   "passage": {
+    "chapter": 21,
+    "from": 2,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Jozua 21",
+   "scenes": [
+    {
+     "title": "De vraag",
+     "ref": "Jozua 21:1-3",
+     "icon": "hand",
+     "place": "Silo",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De familiehoofden van de Levieten komen in Silo bij Eleazar, Jozua en de stamhoofden."
+      },
+      {
+       "k": "text",
+       "text": "Zij herinneren eraan dat de HEER via Mozes steden had toegezegd. De stammen geven die uit hun eigen deel."
+      }
+     ]
+    },
+    {
+     "title": "Verdeeld door het lot",
+     "ref": "Jozua 21:4-40",
+     "icon": "star",
+     "place": "Hebron",
+     "visual": "map",
+     "mapPlaces": [
+      "Sichem"
+     ],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Elke familie van Levi krijgt door het lot steden: de Kehatieten, de Gersonieten en de Merarieten."
+      },
+      {
+       "k": "text",
+       "text": "De nakomelingen van Aäron, de priesters, krijgen onder meer Hebron. Kaleb houdt de akkers en dorpen daaromheen."
+      },
+      {
+       "k": "text",
+       "text": "Ook de vrijsteden horen bij de steden van de Levieten."
+      },
+      {
+       "k": "ask",
+       "q": "Waar komen de Levieten te wonen?",
+       "options": [
+        "Allemaal samen rond Silo",
+        "Alleen ten oosten van de Jordaan",
+        "Verspreid over de gebieden van de stammen"
+       ],
+       "answer": 2,
+       "reply": "Zo woont overal in Israël een deel van de stam die God dient."
+      }
+     ]
+    },
+    {
+     "title": "Alles uitgekomen",
+     "ref": "Jozua 21:43-45",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan kijkt de verteller terug op het hele boek tot nu toe."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 21,
+        "from": 43,
+        "to": 44
+       }
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 21,
+        "from": 45,
+        "to": 45
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat is de kern van de terugblik?",
+       "options": [
+        "Wat God had toegezegd, is uitgekomen",
+        "Israël heeft het land zelf verdiend",
+        "De oorlog zal snel terugkomen"
+       ],
+       "answer": 0,
+       "reply": "Land, rust en veiligheid: God heeft gedaan wat Hij zei."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-jozua_21_volgorde",
+   "q": "Zet Jozua 21 in de goede volgorde",
+   "items": [
+    "De Levieten vragen om steden",
+    "Het lot wordt geworpen",
+    "De steden worden genoemd",
+    "De verteller kijkt terug"
+   ],
+   "exp": "De vraag (1-2), het lot (4-8), de steden (9-42) en de terugblik (43-45).",
+   "passage": {
+    "chapter": 21,
+    "from": 1,
+    "to": 45
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees de laatste drie verzen twee keer. Kijk wat er allemaal aan de HEER te danken is.",
+   "passages": [
+    {
+     "chapter": 21,
+     "from": 1,
+     "to": 3
+    },
+    {
+     "chapter": 21,
+     "from": 43,
+     "to": 45
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jozua_21_aaron",
+   "kind": "Meerkeuze",
+   "q": "Welke stad krijgen de priesters, de nakomelingen van Aäron, onder meer?",
+   "options": [
+    "Jericho",
+    "Hebron",
+    "Ai"
+   ],
+   "answer": 1,
+   "exp": "Hebron, ook een vrijstad, gaat naar hen. De akkers eromheen zijn van Kaleb (21:11-13).",
+   "passage": {
+    "chapter": 21,
+    "from": 11,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jozua_21_waar",
+   "kind": "Waar of onwaar",
+   "q": "Volgens de terugblik is een deel van Gods goede woorden niet uitgekomen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Er staat dat niet een woord is weggevallen (21:45).",
+   "passage": {
+    "chapter": 21,
+    "from": 45,
+    "to": 45
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jozua_21_koppel",
+   "pairs": [
+    [
+     "De Levieten",
+     "ontvangen steden"
+    ],
+    [
+     "Kaleb",
+     "houdt de akkers bij Hebron"
+    ],
+    [
+     "De HEER",
+     "geeft rust rondom"
+    ]
+   ],
+   "exp": "De Levieten (3), Kaleb (12) en de rust (44).",
+   "passage": {
+    "chapter": 21,
+    "from": 3,
+    "to": 44
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jozua_21_denk",
+   "kind": "Meerkeuze",
+   "q": "Wat zegt de terugblik over de vijanden van Israël?",
+   "options": [
+    "Niemand van hen kon tegen Israël standhouden",
+    "Zij sloten allemaal vrede met Israël",
+    "Zij kregen een eigen deel van het land"
+   ],
+   "answer": 0,
+   "exp": "De verteller zegt dat de HEER hun vijanden in hun macht gaf (21:44).",
+   "passage": {
+    "chapter": 21,
+    "from": 43,
+    "to": 44
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Geen woord weggevallen",
+   "body": "Later zegt koning Salomo bij de tempel bijna hetzelfde: van alles wat God door Mozes beloofde, is niet een woord onvervuld gebleven.",
+   "passages": [
+    {
+     "book": "1 Koningen",
+     "chapter": 8,
+     "from": 56,
+     "to": 56
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Kijk eens terug op een periode in jouw leven. Wat blijkt achteraf goed gekomen, ook al zag je het toen niet?"
+  }
+ ]
+}

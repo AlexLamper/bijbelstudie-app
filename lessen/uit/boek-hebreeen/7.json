@@ -14,12 +14,12 @@
    {"k":"text","text":"Levi stamt van Abraham af. Je kunt dus zeggen, redeneert de schrijver, dat ook Levi via Abraham tienden gaf."},
    {"k":"ask","q":"Wat wil de schrijver met deze redenering aantonen?","options":["Melchizedek staat hoger dan Levi's priesters","Abraham was zelf een priester uit Levi"],"answer":0,"reply":"Is Melchizedek meer dan Abraham, dan ook meer dan diens nakomelingen."}]},
   {"title":"Een ander soort priester","ref":"Hebreeën 7:11-19","icon":"road","place":null,"visual":"none","beats":[
-   {"k":"text","text":"Had het oude priesterschap alles voltooid, waarom kondigt God dan nog een andere priester aan?"},
+   {"k":"text","text":"Had het oude priesterschap alles volmaakt gemaakt, waarom kondigt God dan nog een andere priester aan?"},
    {"k":"text","text":"Jezus komt uit Juda. Hij is geen priester door afkomst, maar door de kracht van een leven dat niet kapot kan."},
    {"k":"verse","passage":{"chapter":7,"from":19,"to":19}},
    {"k":"ask","q":"Waardoor is Jezus priester volgens dit stuk?","options":["Door zijn afkomst uit de stam Levi","Door zijn leven dat niet ophoudt"],"answer":1,"reply":"Niet een regel over afkomst, maar zijn blijvende leven is de grond."}]},
   {"title":"Hij blijft en bidt","ref":"Hebreeën 7:20-28","icon":"pray","place":null,"visual":"none","beats":[
-   {"k":"text","text":"God zette Hem in met een eed. Andere priesters waren met velen, omdat zij stierven en vervangen moesten worden."},
+   {"k":"text","text":"God zette Hem in met een eed. Van de andere priesters waren er veel na elkaar, omdat zij stierven en vervangen moesten worden."},
    {"k":"verse","passage":{"chapter":7,"from":24,"to":25}},
    {"k":"text","text":"Zij offerden steeds weer, eerst voor zichzelf. Jezus is zonder zonde en offerde eens en voor altijd: zichzelf."}]}]},
  {"t":"order","stage":"Gedachtegang","id":"boek-hebreeen_7_volgorde","q":"Zet de redenering in de goede volgorde","items":["Melchizedek zegent Abraham","Daaruit blijkt dat hij hoger staat dan Levi","God kondigt een andere priester aan","Jezus blijft priester en bidt voor mensen"],"exp":"De schrijver begint bij het oude verhaal en komt uit bij wat Jezus nu doet.","passage":{"chapter":7,"from":1,"to":25}},

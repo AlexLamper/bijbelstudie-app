@@ -1,0 +1,40 @@
+{"title":"Blij, ook in gevangenschap","chapter":1,"book":"Filippenzen","steps":[
+ {"t":"info","stage":"Context","title":"Een brief uit de gevangenis","body":"Paulus zit gevangen en schrijft aan de christenen in Filippi, een stad in Macedonië. Toch klinkt zijn brief opvallend blij.","facts":[
+  {"icon":"pen","label":"Schrijver","value":"Paulus; Timotheüs wordt aan het begin mee genoemd"},
+  {"icon":"people","label":"Eerste lezers","value":"De christenen in Filippi, met hun opzieners en diakenen"},
+  {"icon":"calendar","label":"Wanneer","value":"Waarschijnlijk rond 60-62 na Christus"},
+  {"icon":"scroll","label":"Soort tekst","value":"Een warme, persoonlijke brief, ook om te bedanken"}]},
+ {"t":"outline","stage":"Context","title":"Vier hoofdstukken","body":"De brief heeft vier delen. Je begint bij het eerste.","current":0,"parts":[
+  {"icon":"heart","title":"Gevangen en blij","range":"1","desc":"Het goede nieuws gaat door, ook nu Paulus vastzit."},
+  {"icon":"hand","title":"Dezelfde houding","range":"2","desc":"Nederig zijn, met Christus als voorbeeld."},
+  {"icon":"road","title":"Alles verlies","range":"3","desc":"Wat Paulus vroeger belangrijk vond en wat nu."},
+  {"icon":"dove","title":"Vrede en tevredenheid","range":"4","desc":"Eensgezind, onbezorgd en tevreden leven."}]},
+ {"t":"mc","stage":"Context","id":"boek-filippenzen_1_context","kind":"Meerkeuze","q":"In welke situatie zit Paulus als hij deze brief schrijft?","options":["Hij is op reis en bijna in Filippi","Hij zit gevangen","Hij woont rustig bij de gemeente in Filippi"],"answer":1,"exp":"Paulus noemt zijn boeien: hij zit vast en schrijft van daaruit aan de gemeente.","passage":{"chapter":1,"from":7,"to":7}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Filippenzen 1","scenes":[
+  {"title":"Dank en gebed","ref":"Filippenzen 1:1-11","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Paulus dankt God steeds als hij aan de Filippenzen denkt. Vanaf de eerste dag doen zij met hem mee in het werk voor het evangelie, het goede nieuws."},
+   {"k":"verse","passage":{"chapter":1,"from":6,"to":6}},
+   {"k":"text","text":"Hij vertrouwt dus dat God afmaakt wat Hij in hen begonnen is. Ook bidt hij dat hun liefde groeit, samen met inzicht: weten wat echt belangrijk is."},
+   {"k":"ask","q":"Op wie vertrouwt Paulus voor de toekomst van de Filippenzen?","options":["Op God, die het goede werk in hen afmaakt","Op de Filippenzen, die sterk genoeg zijn"],"answer":0,"reply":"Paulus is blij met hun inzet, maar zijn vertrouwen rust op God, die het werk begon."}]},
+  {"title":"Boeien die iets doen","ref":"Filippenzen 1:12-14","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Je zou denken dat gevangenschap het werk stopzet. Paulus zegt het tegendeel: het evangelie komt er juist verder door."},
+   {"k":"text","text":"Bij de bewakers en anderen is bekend dat hij om Christus vastzit. En veel gelovigen durven daardoor vrijer over God te spreken."}]},
+  {"title":"Goede en slechte motieven","ref":"Filippenzen 1:15-18","icon":"question","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Niet iedereen preekt met een zuiver hart. Sommigen doen het uit jaloersheid en ruzie, en willen het Paulus moeilijk maken. Anderen doen het uit liefde."},
+   {"k":"text","text":"Paulus reageert verrassend. Hoe de bedoeling ook is, Christus wordt bekendgemaakt. Daar is hij blij om."},
+   {"k":"ask","q":"Waarom is Paulus blij, ondanks de slechte motieven?","options":["Omdat zijn tegenstanders spijt hebben gekregen","Omdat Christus toch bekendgemaakt wordt"],"answer":1,"reply":"Paulus maakt zichzelf niet het middelpunt. Het gaat hem erom dat mensen over Christus horen."}]},
+  {"title":"Leven of sterven","ref":"Filippenzen 1:19-26","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Paulus weet niet hoe zijn zaak afloopt. Hij hoopt dat Christus geëerd wordt, door zijn leven of door zijn dood."},
+   {"k":"verse","passage":{"chapter":1,"from":21,"to":21}},
+   {"k":"text","text":"Sterven betekent voor hem: bij Christus zijn, en dat is het beste. Blijven leven is nodiger voor de Filippenzen. Daarom verwacht hij dat hij bij hen mag blijven."}]},
+  {"title":"Samen standhouden","ref":"Filippenzen 1:27-30","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu kijkt Paulus naar hen. Hij vraagt hun te leven op een manier die bij het evangelie past, of hij nu komt of niet."},
+   {"k":"text","text":"Dat betekent: eensgezind samen strijden voor het geloof en niet bang worden voor tegenstanders. Lijden om Christus kan daarbij horen."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-filippenzen_1_volgorde","q":"Zet de onderwerpen in de volgorde van de brief","items":["Danken en bidden voor de gemeente","Het evangelie gaat verder door zijn boeien","Twijfel tussen blijven leven en sterven","Oproep om samen stand te houden"],"exp":"Paulus begint bij de gemeente, vertelt over zichzelf en keert dan terug naar hen.","passage":{"chapter":1,"from":3,"to":30}},
+ {"t":"read","stage":"Lezen","wise":"Tel tijdens het lezen hoe vaak Paulus over Christus spreekt, ook als hij het over zijn eigen problemen heeft.","passages":[{"chapter":1,"from":12,"to":26}]},
+ {"t":"mc","stage":"Begrip","id":"boek-filippenzen_1_boeien","kind":"Meerkeuze","q":"Wat is het gevolg van Paulus' gevangenschap?","options":["Veel gelovigen durven juist vrijer te spreken","De meeste gelovigen houden voorlopig hun mond","De gemeente in Filippi stopt met haar werk"],"answer":0,"exp":"De gelovigen krijgen er moed van, en ook de bewakers horen waarom hij vastzit.","passage":{"chapter":1,"from":12,"to":14}},
+ {"t":"mc","stage":"Begrip","id":"boek-filippenzen_1_blijven","kind":"Denkvraag","q":"Waarom vindt Paulus het toch goed om te blijven leven?","options":["Omdat hij nog veel van de wereld wil zien","Omdat hij bang is voor wat na de dood komt","Omdat de Filippenzen hem nog nodig hebben"],"answer":2,"exp":"Zelf verlangt hij naar Christus, maar voor hun groei en blijdschap is blijven nodiger.","passage":{"chapter":1,"from":23,"to":25}},
+ {"t":"mc","stage":"Begrip","id":"boek-filippenzen_1_waar","kind":"Waar of onwaar","q":"Volgens Paulus preekt iedereen over Christus uit liefde.","options":["Waar","Onwaar"],"answer":1,"exp":"Sommigen doen het uit jaloersheid en ruzie, anderen uit liefde.","passage":{"chapter":1,"from":15,"to":17}},
+ {"t":"match","stage":"Begrip","id":"boek-filippenzen_1_koppel","pairs":[["Paulus' boeien","het evangelie komt verder"],["Paulus' gebed","dat hun liefde en inzicht groeien"],["Paulus' oproep","eensgezind en zonder angst leven"]],"exp":"Zijn boeien (vers 12), zijn gebed (9) en zijn oproep (27-28) zijn de drie lijnen van dit hoofdstuk.","passage":{"chapter":1,"from":9,"to":28}},
+ {"t":"info","stage":"Verdieping","title":"Hoe het in Filippi begon","body":"Handelingen vertelt over Paulus' eerste bezoek aan Filippi. Ook toen kwam hij in de gevangenis. 's Nachts zongen hij en Silas lofliederen. De lezers van deze brief konden dat verhaal kennen.","passages":[{"book":"Handelingen","chapter":16,"from":22,"to":34}]},
+ {"t":"reflect","stage":"Verdieping","q":"Paulus ziet in een tegenslag toch iets goeds gebeuren. Heb jij dat weleens pas achteraf gezien, of vind je dat moeilijk?"}]}

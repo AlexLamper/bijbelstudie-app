@@ -7,7 +7,7 @@
    "t": "info",
    "stage": "Context",
    "title": "Vertel het door",
-   "body": "Egypte is zwaar beschadigd door de hagel. Voor de volgende plaag zegt God dat Israël dit later aan kinderen en kleinkinderen moet vertellen.",
+   "body": "Egypte is zwaar beschadigd door de hagel. Toen die stopte, werd de farao weer hard en hield hij het volk vast. God zegt dat Israël later aan kinderen en kleinkinderen moet vertellen wat Hij deed, zodat ze weten dat Hij de HEER is.",
    "facts": [
     {
      "icon": "grain",
@@ -95,7 +95,7 @@
         "De kinderen zijn te ziek om te lopen"
        ],
        "answer": 0,
-       "reply": "Hij zegt dat ze kwaad van plan zijn. Blijven de gezinnen achter, dan komen de mannen terug."
+       "reply": "Hij zegt dat ze kwaad van plan zijn. Daarom mogen de gezinnen niet mee."
       }
      ]
     },
@@ -108,7 +108,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Een oostenwind brengt in de nacht de sprinkhanen. Het land wordt donker van de zwerm. Er blijft niets groens over."
+       "text": "Een oostenwind waait een dag en een nacht en brengt de sprinkhanen. Het land wordt donker van de zwerm. Er blijft niets groens over."
       },
       {
        "k": "text",

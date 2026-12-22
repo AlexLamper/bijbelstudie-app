@@ -1,13 +1,13 @@
-{"title":"Aaron wordt ingewijd","chapter":29,"book":"Exodus","steps":[
+{"title":"Aäron wordt ingewijd","chapter":29,"book":"Exodus","steps":[
 {"t":"info","stage":"Context","title":"Van gewone man tot priester","body":"De kleren zijn beschreven. Maar wie ze draagt, is nog niet klaar voor de dienst. Daarom volgt een plechtigheid van zeven dagen. Wijden is iets of iemand apart zetten voor God.","facts":[{"icon":"water","label":"Eerst","value":"Wassen, aankleden en zalven met olie"},{"icon":"star","label":"Offers","value":"Een stier en twee rammen, met ongezuurd brood"},{"icon":"calendar","label":"Duur","value":"Zeven dagen lang"}]},
-{"t":"mc","stage":"Context","id":"boek-exodus_29_context","kind":"Meerkeuze","q":"Wat betekent iemand wijden?","options":["Iemand apart zetten voor God","Iemand belasting laten betalen","Iemand op reis sturen"],"answer":0,"exp":"Aaron en zijn zonen worden apart gezet voor de dienst.","passage":{"chapter":29,"from":1,"to":1}},
+{"t":"mc","stage":"Context","id":"boek-exodus_29_context","kind":"Meerkeuze","q":"Wat betekent iemand wijden?","options":["Iemand apart zetten voor God","Iemand belasting laten betalen","Iemand op reis sturen"],"answer":0,"exp":"Aäron en zijn zonen worden apart gezet voor de dienst.","passage":{"chapter":29,"from":1,"to":1}},
 {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Exodus 29","scenes":[
 {"title":"Wassen, kleden, zalven","ref":"Exodus 29:1-9","icon":"water","place":null,"visual":"none","beats":[
-{"k":"text","text":"Bij de ingang van de tent moet Mozes Aaron en zijn zonen met water wassen."},
-{"k":"text","text":"Dan krijgen ze de priesterkleren aan. Op Aarons hoofd moet Mozes zalfolie gieten. Zalven is met olie overgieten als teken van een taak."},
+{"k":"text","text":"Bij de ingang van de tent moet Mozes Aäron en zijn zonen met water wassen."},
+{"k":"text","text":"Dan krijgen ze de priesterkleren aan. Op Aärons hoofd moet Mozes zalfolie gieten. Zalven is met olie overgieten als teken van een taak."},
 {"k":"ask","q":"Wat gebeurt er voordat ze de kleren krijgen?","options":["Ze eten het brood","Ze worden met water gewassen","Ze klimmen de berg op"],"answer":1,"reply":"Rein worden gaat aan het dienen vooraf."}]},
 {"title":"Offers bij de wijding","ref":"Exodus 29:10-25","icon":"star","place":null,"visual":"none","beats":[
-{"k":"text","text":"Aaron en zijn zonen leggen hun handen op de kop van het dier. Daarna wordt het geslacht."},
+{"k":"text","text":"Aäron en zijn zonen leggen hun handen op de kop van het dier. Daarna wordt het geslacht."},
 {"k":"text","text":"De stier is een zondoffer: een offer vanwege schuld. De eerste ram wordt helemaal verbrand voor de HEER."},
 {"k":"text","text":"Van de tweede ram komt bloed op hun rechteroor, rechterduim en rechtergrote teen. Ook priesters hebben dus eerst zelf verzoening nodig."},
 {"k":"ask","q":"Waarom brengen de priesters eerst een zondoffer?","options":["Ze hebben zelf ook verzoening nodig","Ze willen rijk worden","Het volk heeft geen dieren"],"answer":0,"reply":"Wie anderen gaat helpen bij God, staat niet boven hen."}]},
@@ -23,7 +23,7 @@
 {"t":"read","stage":"Lezen","wise":"Deze slotverzen geven de sleutel. Let op hoe vaak God zegt wat Hij zelf zal doen.","passages":[{"chapter":29,"from":42,"to":46}]},
 {"t":"mc","stage":"Begrip","id":"boek-exodus_29_doel","kind":"Denkvraag","q":"Waarom heeft God Israël volgens het slot uit Egypte geleid?","options":["Om hen rijk te maken","Om in hun midden te wonen","Om Egypte te veroveren"],"answer":1,"exp":"De bevrijding loopt uit op Gods aanwezigheid (29:46).","passage":{"chapter":29,"from":46,"to":46}},
 {"t":"mc","stage":"Begrip","id":"boek-exodus_29_dag","kind":"Meerkeuze","q":"Wanneer worden de dagelijkse lammeren geofferd?","options":["Alleen op het grote feest","Een keer per jaar","In de morgen en tegen de avond"],"answer":2,"exp":"Zo begint en eindigt elke dag met een offer (29:39).","passage":{"chapter":29,"from":38,"to":39}},
-{"t":"mc","stage":"Begrip","id":"boek-exodus_29_heilig","kind":"Waar of onwaar","q":"Alleen Aaron wordt geheiligd, de tent en het altaar niet.","options":["Waar","Onwaar"],"answer":1,"exp":"God zegt dat Hij ook de tent en het altaar heiligt (29:44).","passage":{"chapter":29,"from":44,"to":44}},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_29_heilig","kind":"Waar of onwaar","q":"Alleen Aäron wordt geheiligd, de tent en het altaar niet.","options":["Waar","Onwaar"],"answer":1,"exp":"God zegt dat Hij ook de tent en het altaar heiligt (29:44).","passage":{"chapter":29,"from":44,"to":44}},
 {"t":"match","stage":"Begrip","id":"boek-exodus_29_koppel","pairs":[["Water","wassen bij de ingang"],["Olie","gegoten op het hoofd"],["Twee lammeren","het offer van elke dag"]],"exp":"Elk heeft een eigen plaats in de dienst (29:4, 7, 38).","passage":{"chapter":29,"from":4,"to":38}},
 {"t":"info","stage":"Verdieping","title":"Een offer dat niet herhaald wordt","body":"De brief aan de Hebreeën wijst op priesters die elke dag opnieuw offers brengen. Daartegenover stelt de schrijver Jezus, die zichzelf een keer gaf.","passages":[{"book":"Hebreeën","chapter":10,"from":11,"to":12}]},
 {"t":"reflect","stage":"Verdieping","q":"Elke morgen en avond een vast moment. Welke gewoonte geeft jouw dag een begin en een einde?"}]}

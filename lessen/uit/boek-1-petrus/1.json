@@ -22,7 +22,7 @@
    {"k":"ask","q":"Waarmee vergelijkt Petrus het testen van het geloof?","options":["Met goud dat door vuur gaat","Met gras dat in de zon groeit"],"answer":0,"reply":"Goud is kostbaar, maar vergaat. Beproefd geloof is volgens Petrus nog veel meer waard."}]},
   {"title":"Waar profeten naar zochten","ref":"1 Petrus 1:10-12","icon":"search","place":null,"visual":"none","beats":[
    {"k":"text","text":"De profeten spraken al over het lijden van Christus en de heerlijkheid erna. Ze zochten naar de tijd ervan."},
-   {"k":"text","text":"Nu horen de lezers het goede nieuws. Zelfs engelen willen er graag in kijken."}]},
+   {"k":"text","text":"Nu horen de lezers het goede nieuws. Zelfs engelen zouden er graag meer van zien."}]},
   {"title":"Leef als kinderen","ref":"1 Petrus 1:13-25","icon":"family","place":null,"visual":"none","beats":[
    {"k":"text","text":"Houd je gedachten scherp en leef niet meer naar oude verlangens. God is heilig, leef ook zo."},
    {"k":"text","text":"Jullie zijn niet vrijgekocht met zilver of goud, maar met het kostbare bloed van Christus."},
@@ -35,5 +35,5 @@
  {"t":"mc","stage":"Begrip","id":"boek-1-petrus_1_zien","kind":"Waar of onwaar","q":"De lezers hebben Jezus zelf gezien en houden daarom van Hem.","options":["Waar","Onwaar"],"answer":1,"exp":"Petrus zegt dat zij Hem niet gezien hebben en Hem toch liefhebben.","passage":{"chapter":1,"from":8,"to":8}},
  {"t":"mc","stage":"Begrip","id":"boek-1-petrus_1_heilig","kind":"Denkvraag","q":"Welke reden geeft Petrus om heilig te leven?","options":["Dan houden de buren op met praten","God, die hen riep, is zelf heilig","Dan krijgen zij hier al een erfenis"],"answer":1,"exp":"Kinderen gaan op hun Vader lijken. Heilig is: apart voor God en zuiver.","passage":{"chapter":1,"from":15,"to":16}},
  {"t":"match","stage":"Begrip","id":"boek-1-petrus_1_koppel","pairs":[["De erfenis","wordt in de hemel bewaard"],["De profeten","zochten naar de tijd"],["Het gras","verdort en vergaat"]],"exp":"Blijvend en vergankelijk staan in dit hoofdstuk naast elkaar.","passage":{"chapter":1,"from":4,"to":24}},
- {"t":"info","stage":"Verdieping","title":"Gras en bloemen","body":"De woorden over gras en bloem komen uit Jesaja 40. Jesaja troostte daarmee een volk dat ver van huis was. Petrus geeft die troost aan nieuwe vreemdelingen.","passages":[{"book":"Jesaja","chapter":40,"from":6,"to":8}]},
+ {"t":"info","stage":"Verdieping","title":"Gras en bloemen","body":"De woorden over gras en bloem komen uit Jesaja 40. Het zijn daar woorden van troost voor een volk ver van huis. Petrus geeft die troost aan nieuwe vreemdelingen.","passages":[{"book":"Jesaja","chapter":40,"from":6,"to":8}]},
  {"t":"reflect","stage":"Verdieping","q":"Heb jij je ergens weleens een vreemdeling gevoeld? Wat gaf je toen houvast?"}]}

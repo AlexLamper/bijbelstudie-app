@@ -3,28 +3,28 @@
 {"t":"mc","stage":"Context","id":"boek-exodus_32_context","kind":"Meerkeuze","q":"Waarom wordt het volk onrustig?","options":["Mozes blijft lang weg op de berg","Het leger van Egypte komt eraan","Er is geen water meer"],"answer":0,"exp":"Ze weten niet wat er met Mozes is gebeurd.","passage":{"chapter":32,"from":1,"to":1}},
 {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Exodus 32","scenes":[
 {"title":"Een god die je kunt zien","ref":"Exodus 32:1-6","icon":"crowd","place":null,"visual":"none","beats":[
-{"k":"text","text":"Het volk vraagt Aaron om goden die voorop gaan. Aaron laat hen gouden oorringen brengen en maakt er een kalf van."},
-{"k":"text","text":"Ze zeggen dat dit hen uit Egypte heeft geleid. Aaron bouwt een altaar en kondigt een feest voor de HEER aan. Er wordt geofferd, gegeten en gedanst."},
-{"k":"ask","q":"Wat vraagt het volk aan Aaron?","options":["Brood voor de reis","Goden die voor hen uit gaan","Een weg terug naar de zee"],"answer":1,"reply":"Ze willen iets zichtbaars dat hen leidt."}]},
+{"k":"text","text":"Het volk vraagt Aäron om goden die voorop gaan. Aäron laat hen gouden oorringen brengen en maakt er een kalf van."},
+{"k":"text","text":"Ze zeggen dat dit hen uit Egypte heeft geleid. Aäron bouwt een altaar en kondigt een feest voor de HEER aan. Er wordt geofferd, gegeten en gedanst."},
+{"k":"ask","q":"Wat vraagt het volk aan Aäron?","options":["Brood voor de reis","Goden die voor hen uit gaan","Een weg terug naar de zee"],"answer":1,"reply":"Ze willen iets zichtbaars dat hen leidt."}]},
 {"title":"Mozes pleit","ref":"Exodus 32:7-14","icon":"pray","place":"Berg Sinaï","visual":"none","beats":[
 {"k":"text","text":"Op de berg vertelt God wat er beneden gebeurt. Zijn toorn is groot: Hij wil het volk wegdoen en met Mozes opnieuw beginnen."},
 {"k":"text","text":"Mozes grijpt die kans niet. Hij pleit: U hebt hen zelf bevrijd, en wat zullen de Egyptenaren zeggen? Denk aan Uw belofte aan Abraham, Izak en Israël."},
 {"k":"verse","passage":{"chapter":32,"from":14,"to":14}},
 {"k":"ask","q":"Waarop beroept Mozes zich?","options":["Op de goede daden van het volk","Op Gods belofte aan de voorvaders","Op zijn eigen kracht"],"answer":1,"reply":"Hij zegt niet dat het volk onschuldig is. Hij houdt God aan zijn woord."}]},
 {"title":"Gebroken tafelen","ref":"Exodus 32:15-24","icon":"warning","place":null,"visual":"none","beats":[
-{"k":"text","text":"Mozes daalt af met de twee tafelen. Als hij het kalf en het dansen ziet, gooit hij ze stuk. Het verbond is gebroken."},
+{"k":"text","text":"Mozes daalt af met de twee tafelen. Jozua hoort lawaai en denkt aan strijd, maar Mozes hoort zingen. Als hij het kalf en het dansen ziet, gooit hij ze stuk. Het verbond is gebroken."},
 {"k":"text","text":"Hij verbrandt het kalf, maalt het fijn, strooit het op water en laat de Israëlieten dat drinken."},
-{"k":"text","text":"Aaron geeft het volk de schuld. Over het kalf zegt hij dat hij het goud in het vuur gooide en dat het er zo uitkwam."},
+{"k":"text","text":"Aäron geeft het volk de schuld. Over het kalf zegt hij dat hij het goud in het vuur gooide en dat het er zo uitkwam."},
 {"k":"verse","passage":{"chapter":32,"from":24,"to":24}}]},
 {"title":"Oordeel en voorbede","ref":"Exodus 32:25-35","icon":"heart","place":null,"visual":"none","beats":[
 {"k":"text","text":"Mozes roept wie bij de HEER hoort. De Levieten komen. Op zijn bevel doden zij met het zwaard; ongeveer drieduizend mensen sterven."},
 {"k":"text","text":"De volgende dag gaat Mozes terug naar God. Hij vraagt om vergeving en is bereid zelf uit Gods boek te worden gewist."},
 {"k":"text","text":"God laat Mozes het volk verder leiden, maar de zonde blijft niet zonder gevolgen."}]}]},
-{"t":"order","stage":"Verhaallijn","id":"boek-exodus_32_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Aaron maakt het kalf","Mozes pleit op de berg","Mozes breekt de tafelen","Mozes vraagt opnieuw om vergeving"],"exp":"Eerst het kalf (4), dan de voorbede (11), de gebroken tafelen (19) en de tweede voorbede (30-32).","passage":{"chapter":32,"from":1,"to":35}},
-{"t":"read","stage":"Lezen","wise":"Vergelijk Mozes en Aaron: wat doet ieder als het volk fout gaat?","passages":[{"chapter":32,"from":7,"to":14},{"chapter":32,"from":30,"to":34}]},
-{"t":"mc","stage":"Begrip","id":"boek-exodus_32_aaron","kind":"Meerkeuze","q":"Hoe reageert Aaron als Mozes hem aanspreekt?","options":["Hij neemt alle schuld op zich","Hij wijst naar het volk","Hij zwijgt de hele tijd"],"answer":1,"exp":"Aaron zegt dat het volk tot kwaad geneigd is en hem erom vroeg (32:22-23).","passage":{"chapter":32,"from":22,"to":24}},
+{"t":"order","stage":"Verhaallijn","id":"boek-exodus_32_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Aäron maakt het kalf","Mozes pleit op de berg","Mozes breekt de tafelen","Mozes vraagt opnieuw om vergeving"],"exp":"Eerst het kalf (4), dan de voorbede (11), de gebroken tafelen (19) en de tweede voorbede (30-32).","passage":{"chapter":32,"from":1,"to":35}},
+{"t":"read","stage":"Lezen","wise":"Vergelijk Mozes en Aäron: wat doet ieder als het volk fout gaat?","passages":[{"chapter":32,"from":7,"to":14},{"chapter":32,"from":30,"to":34}]},
+{"t":"mc","stage":"Begrip","id":"boek-exodus_32_aaron","kind":"Meerkeuze","q":"Hoe reageert Aäron als Mozes hem aanspreekt?","options":["Hij neemt alle schuld op zich","Hij wijst naar het volk","Hij zwijgt de hele tijd"],"answer":1,"exp":"Aäron zegt dat het volk tot kwaad geneigd is en hem erom vroeg (32:22-23).","passage":{"chapter":32,"from":22,"to":24}},
 {"t":"mc","stage":"Begrip","id":"boek-exodus_32_boek","kind":"Denkvraag","q":"Wat laat het aanbod van Mozes in vers 32 zien?","options":["Hij wil niets meer met het volk te maken hebben","Hij wil zelf een beeld krijgen","Hij zet zichzelf in voor het schuldige volk"],"answer":2,"exp":"Mozes verbindt zijn eigen lot aan dat van het volk (32:32).","passage":{"chapter":32,"from":31,"to":32}},
 {"t":"mc","stage":"Begrip","id":"boek-exodus_32_tafel","kind":"Waar of onwaar","q":"Mozes gooit de tafelen stuk als hij het kalf en het dansen ziet.","options":["Waar","Onwaar"],"answer":0,"exp":"Zijn toorn ontsteekt en hij breekt ze onder aan de berg (32:19).","passage":{"chapter":32,"from":19,"to":19}},
-{"t":"match","stage":"Begrip","id":"boek-exodus_32_koppel","pairs":[["Aaron","maakt van goud een kalf"],["Jozua","denkt aan strijdrumoer"],["De Levieten","komen bij Mozes staan"]],"exp":"Drie rollen in dit verhaal (32:4, 17, 26).","passage":{"chapter":32,"from":4,"to":26}},
+{"t":"match","stage":"Begrip","id":"boek-exodus_32_koppel","pairs":[["Aäron","maakt van goud een kalf"],["Jozua","denkt aan strijdrumoer"],["De Levieten","komen bij Mozes staan"]],"exp":"Drie rollen in dit verhaal (32:4, 17, 26).","passage":{"chapter":32,"from":4,"to":26}},
 {"t":"info","stage":"Verdieping","title":"Een waarschuwing voor later","body":"Paulus haalt dit verhaal aan voor de christenen in Korinthe. Hij waarschuwt hen om geen afgodendienaars te worden, zoals sommigen toen.","passages":[{"book":"1 Korinthe","chapter":10,"from":7,"to":7}]},
 {"t":"reflect","stage":"Verdieping","q":"Als wachten lang duurt, waar grijp jij dan naar?"}]}

@@ -156,7 +156,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Vanaf hier beschrijft Paulus het probleem. God is boos over kwaad dat de waarheid onderdrukt."
+       "text": "Vanaf hier beschrijft Paulus het probleem. Gods toorn, zijn boosheid, komt over het kwaad van mensen die de waarheid tegenhouden."
       },
       {
        "k": "text",
@@ -188,7 +188,7 @@
       },
       {
        "k": "text",
-       "text": "Hij noemt onder meer seksuele omgang van vrouwen met vrouwen en mannen met mannen. Over hoe deze verzen nu toegepast worden, denken christenen verschillend."
+       "text": "Hij noemt seksuele omgang van vrouwen met vrouwen en mannen met mannen, en schrijft dat die tegen de natuur is. Over wat dit vandaag betekent, denken christenen verschillend."
       },
       {
        "k": "text",
@@ -219,7 +219,7 @@
   {
    "t": "read",
    "stage": "Lezen",
-   "wise": "Zoek in het eerste stuk de twee groepen die Paulus noemt. Voor wie is het goede nieuws bedoeld?",
+   "wise": "Let op de groepen mensen die Paulus noemt. Voor wie is het goede nieuws bedoeld?",
    "passages": [
     {
      "chapter": 1,

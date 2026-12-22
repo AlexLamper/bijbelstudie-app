@@ -1,6 +1,6 @@
 {"title":"Zoals de HEER geboden had","chapter":39,"book":"Exodus","steps":[
 {"t":"info","stage":"Context","title":"De laatste stukken","body":"Bijna alles is klaar. Alleen de priesterkleren ontbreken nog. Daarna wordt het hele werk aan Mozes gebracht. Let op een zin die steeds terugkomt.","facts":[{"icon":"hand","label":"Maken","value":"Efod, borstschild, mantel en gouden plaat"},{"icon":"search","label":"Keuren","value":"Mozes bekijkt alles"},{"icon":"question","label":"Refrein","value":"Een zin over wat God gebood"}]},
-{"t":"mc","stage":"Context","id":"boek-exodus_39_context","kind":"Meerkeuze","q":"Wat moet er nog gemaakt worden?","options":["De priesterkleren","De stenen tafelen","Een tweede ark"],"answer":0,"exp":"De kleding voor Aaron en zijn zonen is de laatste grote taak.","passage":{"chapter":39,"from":1,"to":1}},
+{"t":"mc","stage":"Context","id":"boek-exodus_39_context","kind":"Meerkeuze","q":"Wat moet er nog gemaakt worden?","options":["De priesterkleren","De stenen tafelen","Een tweede ark"],"answer":0,"exp":"De kleding voor Aäron en zijn zonen is de laatste grote taak.","passage":{"chapter":39,"from":1,"to":1}},
 {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Exodus 39","scenes":[
 {"title":"Draden van goud","ref":"Exodus 39:1-7","icon":"hand","place":null,"visual":"none","beats":[
 {"k":"text","text":"Voor de efod wordt goud tot dunne platen geslagen en in draden gesneden. Die worden door de stoffen heen verwerkt."},
@@ -8,12 +8,12 @@
 {"title":"Borstschild en mantel","ref":"Exodus 39:8-31","icon":"heart","place":null,"visual":"none","beats":[
 {"k":"text","text":"Het borstschild krijgt twaalf stenen met de namen van de stammen. Het wordt stevig aan de efod vastgemaakt."},
 {"k":"text","text":"Dan volgen de blauwe mantel met belletjes en granaatappels, de linnen kleren en de gouden plaat."},
-{"k":"ask","q":"Van wie staan de namen op het borstschild?","options":["Die van de twaalf stammen","Alleen die van Aaron","Die van de volken in het land"],"answer":0,"reply":"Heel Israël is op de kleding van de priester vertegenwoordigd."}]},
+{"k":"ask","q":"Van wie staan de namen op het borstschild?","options":["Die van de twaalf stammen","Alleen die van Aäron","Die van de volken in het land"],"answer":0,"reply":"Heel Israël is op de kleding van de priester vertegenwoordigd."}]},
 {"title":"Alles naar Mozes","ref":"Exodus 39:32-41","icon":"crowd","place":null,"visual":"none","beats":[
 {"k":"text","text":"Het werk is klaar. De Israëlieten brengen alle onderdelen naar Mozes: kleden, planken, voorwerpen en kleren."},
 {"k":"text","text":"De tent is nog niet opgebouwd. Alles ligt gereed."}]},
 {"title":"Gezien en gezegend","ref":"Exodus 39:42-43","icon":"pray","place":null,"visual":"none","beats":[
-{"k":"text","text":"Mozes bekijkt het hele werk. Het is gedaan zoals de HEER geboden had."},
+{"k":"text","text":"Mozes bekijkt het hele werk. Het is gedaan zoals de HEER geboden had. Bij het gouden kalf ging het volk zijn eigen weg, nu volgt het Gods woorden."},
 {"k":"verse","passage":{"chapter":39,"from":43,"to":43}},
 {"k":"ask","q":"Wat doet Mozes als hij het werk gezien heeft?","options":["Hij laat alles overdoen","Hij zegent de mensen","Hij breekt het af"],"answer":1,"reply":"Het werk eindigt met een zegen."}]}]},
 {"t":"order","stage":"Verhaallijn","id":"boek-exodus_39_volgorde","q":"Zet in de goede volgorde","items":["De efod wordt gemaakt","Het borstschild wordt gemaakt","Alles wordt bij Mozes gebracht","Mozes zegent de mensen"],"exp":"Eerst de efod (2), dan het borstschild (8), het brengen (33) en de zegen (43).","passage":{"chapter":39,"from":2,"to":43}},

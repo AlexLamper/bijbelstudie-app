@@ -95,7 +95,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "God vergeldt ieder naar zijn daden. Wie volhoudt in het goede, zoekt eeuwig leven. Wie het kwade doet, krijgt met Gods toorn te maken."
+       "text": "God vergeldt ieder naar zijn daden. Wie volhoudt in goed doen en Gods eer zoekt, krijgt eeuwig leven. Wie het kwade doet, krijgt met Gods toorn te maken."
       },
       {
        "k": "text",
@@ -124,13 +124,13 @@
       },
       {
        "k": "text",
-       "text": "Ook mensen uit andere volken doen soms uit zichzelf wat de wet vraagt. Hun geweten klaagt hen aan of pleit hen vrij, als een stem van binnen."
+       "text": "Ook mensen uit andere volken doen soms uit zichzelf wat de wet vraagt. Hun geweten getuigt mee: van binnen klagen hun gedachten hen aan of pleiten hen vrij."
       },
       {
        "k": "ask",
        "q": "Wat laat volgens Paulus zien dat andere volken ook weet hebben van goed en kwaad?",
        "options": [
-        "Hun geweten dat aanklaagt of vrijpleit",
+        "Hun geweten, dat van binnen meespreekt",
         "Hun eigen boek met de wetten van Mozes",
         "Hun gewoonte om de sabbat te houden"
        ],
@@ -277,7 +277,7 @@
     ],
     [
      "Het geweten",
-     "klaagt aan of pleit vrij"
+     "spreekt van binnen mee"
     ],
     [
      "De leraar",

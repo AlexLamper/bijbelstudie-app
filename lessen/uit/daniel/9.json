@@ -155,7 +155,7 @@
       },
       {
        "k": "text",
-       "text": "Er is sprake van herbouw, van een gezalfde die wordt weggenomen, en van verwoesting."
+       "text": "Er is sprake van herbouw, van een gezalfde (in veel vertalingen: de Messias) die wordt weggenomen, en van verwoesting."
       },
       {
        "k": "text",
@@ -204,7 +204,7 @@
    "t": "mc",
    "stage": "Begrip",
    "kind": "Meerkeuze",
-   "q": "Wat doet Daniël met de belofte die hij leest?",
+   "q": "Hoe reageert Daniël op de zeventig jaar waarover hij leest?",
    "exp": "Lezen leidt bij hem tot gebed (vers 2-3).",
    "options": [
     "Hij gaat erover bidden",

@@ -60,7 +60,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Stel dat je bij een heerser eet. Let goed op wie er tegenover je zit."
+       "text": "Stel dat je bij een heerser eet. Let dan goed op hoe je je gedraagt."
       },
       {
        "k": "verse",
@@ -131,11 +131,15 @@
       },
       {
        "k": "text",
-       "text": "Over kinderen zegt de leraar dat je correctie niet moet nalaten. Hij noemt de roede, de straf van die tijd."
+       "text": "Over kinderen zegt de leraar dat je correctie niet moet nalaten. Hij noemt de roede: een kind met een stok slaan was toen een gewone straf."
       },
       {
        "k": "text",
        "text": "Christenen denken daar verschillend over. Het doel dat de tekst noemt, is het kind redden."
+      },
+      {
+       "k": "text",
+       "text": "Daarna klinkt iets warms: als zijn leerling wijs wordt, is de leraar van harte blij."
       },
       {
        "k": "verse",

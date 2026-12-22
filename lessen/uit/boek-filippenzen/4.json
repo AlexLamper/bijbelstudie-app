@@ -1,0 +1,39 @@
+{"title":"Vrede die je bewaart","chapter":4,"book":"Filippenzen","steps":[
+ {"t":"info","stage":"Context","title":"Het slot van de brief","body":"Paulus eindigt heel praktisch: een ruzie, zorgen, gedachten en geld. En hij bedankt voor de gift die de gemeente hem stuurde.","facts":[
+  {"icon":"people","label":"Twee vrouwen","value":"Euodia en Syntyche, die met Paulus voor het evangelie werkten"},
+  {"icon":"hand","label":"De gift","value":"Gebracht door Epafroditus, die je kent uit hoofdstuk 2"}]},
+ {"t":"outline","stage":"Context","title":"Het laatste deel","body":"Na het jagen naar de prijs volgt de vraag: hoe sta je nu stevig?","current":3,"parts":[
+  {"icon":"heart","title":"Gevangen en blij","range":"1","desc":"Het goede nieuws gaat door, ook nu Paulus vastzit."},
+  {"icon":"hand","title":"Dezelfde houding","range":"2","desc":"Nederig zijn, met Christus als voorbeeld."},
+  {"icon":"road","title":"Alles verlies","range":"3","desc":"Wat Paulus vroeger belangrijk vond en wat nu."},
+  {"icon":"dove","title":"Vrede en tevredenheid","range":"4","desc":"Eensgezind, onbezorgd en tevreden leven."}]},
+ {"t":"mc","stage":"Context","id":"boek-filippenzen_4_context","kind":"Wie is het?","q":"Wie bracht de gift van de gemeente bij Paulus?","options":["Timotheüs","Clemens","Epafroditus"],"answer":2,"exp":"Paulus noemt Epafroditus bij name: door hem ontving hij wat de gemeente stuurde.","passage":{"chapter":4,"from":18,"to":18}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Filippenzen 4","scenes":[
+  {"title":"Weer op een lijn","ref":"Filippenzen 4:1-3","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Paulus noemt de Filippenzen zijn blijdschap en zijn kroon. Sta stevig in de Heer, vraagt hij."},
+   {"k":"text","text":"Euodia en Syntyche zijn het niet eens. Paulus spreekt beiden aan en vraagt een trouwe helper om hen te steunen. Waar de ruzie over gaat, staat er niet."}]},
+  {"title":"Niet bezorgd","ref":"Filippenzen 4:4-7","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Wees altijd blij in de Heer, zegt Paulus, en hij zegt het twee keer. De Heer is nabij."},
+   {"k":"verse","passage":{"chapter":4,"from":6,"to":7}},
+   {"k":"text","text":"Zorgen hoef je niet weg te stoppen: je mag ze bij God brengen, samen met dank. Zijn vrede waakt dan als een wachter over hart en gedachten."},
+   {"k":"ask","q":"Wat doe je volgens Paulus met wat je bezighoudt?","options":["Het voor jezelf houden tot het vanzelf overgaat","Het in gebed bij God brengen, met dank"],"answer":1,"reply":"Daarbij belooft Paulus vrede die verder gaat dan wat je kunt begrijpen."}]},
+  {"title":"Waar je aan denkt","ref":"Filippenzen 4:8-9","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Paulus noemt een rijtje: wat waar is, eerlijk, rechtvaardig, zuiver en mooi. Denk daaraan."},
+   {"k":"text","text":"En het blijft niet bij denken. Wat zij van hem geleerd en bij hem gezien hebben, mogen zij ook doen."}]},
+  {"title":"Geleerd tevreden te zijn","ref":"Filippenzen 4:10-13","icon":"bed","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Paulus is blij dat de gemeente weer iets voor hem kon doen. Toch klaagt hij niet over gebrek. Hij heeft geleerd tevreden te zijn."},
+   {"k":"text","text":"Hij kent honger en genoeg eten, weinig en veel. Dat moest hij leren. Zijn kracht daarvoor komt niet van hemzelf."},
+   {"k":"verse","passage":{"chapter":4,"from":13,"to":13}},
+   {"k":"ask","q":"Waarover gaat het in dit stuk als Paulus zegt dat hij alles kan door Christus?","options":["Over omgaan met zowel tekort als overvloed","Over winnen in alles wat hij maar wil"],"answer":0,"reply":"Let op de verzen ervoor: het gaat om tevreden blijven, wat de omstandigheden ook zijn."}]},
+  {"title":"Dank en groeten","ref":"Filippenzen 4:14-23","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Al vanaf het begin hielpen de Filippenzen Paulus, ook toen andere gemeenten dat niet deden. Ook toen hij in Thessalonica was, stuurden zij meer dan eens hulp."},
+   {"k":"text","text":"Het gaat Paulus niet om het geschenk zelf. Hij zoekt de vrucht: het goede dat hun geven voor henzelf oplevert."},
+   {"k":"text","text":"Hun gift is als een offer dat God graag aanneemt. Paulus zegt dat God ook in hun nood zal voorzien. Dan volgen de groeten."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-filippenzen_4_volgorde","q":"Zet de onderwerpen in de goede volgorde","items":["Twee vrouwen moeten weer eensgezind worden","Breng je zorgen in gebed bij God","Paulus heeft geleerd tevreden te zijn","Dank voor de gift en groeten"],"exp":"Van de onderlinge band gaat het naar het hart, en dan naar geld en groeten.","passage":{"chapter":4,"from":2,"to":23}},
+ {"t":"read","stage":"Lezen","wise":"Lees vers 4-9 langzaam en kies uit het rijtje van vers 8 een woord om vandaag te onthouden.","passages":[{"chapter":4,"from":4,"to":13}]},
+ {"t":"mc","stage":"Begrip","id":"boek-filippenzen_4_vrede","kind":"Meerkeuze","q":"Wat bewaart volgens vers 7 het hart en de gedachten?","options":["De vrede van God","De goede raad van vrienden","Een leven zonder problemen"],"answer":0,"exp":"Paulus belooft niet dat de problemen verdwijnen, wel dat Gods vrede bewaart.","passage":{"chapter":4,"from":7,"to":7}},
+ {"t":"mc","stage":"Begrip","id":"boek-filippenzen_4_tevreden","kind":"Waar of onwaar","q":"Paulus was altijd al vanzelf tevreden, dat hoefde hij niet te leren.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij zegt nadrukkelijk dat hij het geleerd heeft, in weinig en in veel.","passage":{"chapter":4,"from":11,"to":12}},
+ {"t":"mc","stage":"Begrip","id":"boek-filippenzen_4_gift","kind":"Denkvraag","q":"Waarom is Paulus vooral blij met de gift?","options":["Omdat hij zonder dat geld niet tevreden kan zijn","Omdat andere gemeenten hem ook al geld stuurden","Omdat hun geven ook voor henzelf vrucht oplevert"],"answer":2,"exp":"Hij zoekt niet de gift zelf, maar de vrucht die het voor de gevers zelf oplevert.","passage":{"chapter":4,"from":17,"to":18}},
+ {"t":"match","stage":"Begrip","id":"boek-filippenzen_4_koppel","pairs":[["Bij onenigheid","eensgezind zijn in de Heer"],["Bij zorgen","bidden en danken"],["Bij weinig of veel","tevreden zijn door Christus"]],"exp":"Voor elk van deze drie geeft Paulus in dit hoofdstuk een richting.","passage":{"chapter":4,"from":2,"to":13}},
+ {"t":"info","stage":"Verdieping","title":"Vanaf het begin","body":"In Filippi begon de gemeente onder meer bij Lydia, die Paulus gastvrij in haar huis ontving. Jaren later is de gemeente nog steeds vrijgevig, zo blijkt uit deze brief.","passages":[{"book":"Handelingen","chapter":16,"from":14,"to":15}]},
+ {"t":"reflect","stage":"Verdieping","q":"Welke zorg draag je op dit moment mee? En is er naast die zorg ook iets waarvoor je kunt danken?"}]}

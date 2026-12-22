@@ -31,14 +31,14 @@
    "stage": "Context",
    "id": "boek-romeinen_13_context",
    "kind": "Meerkeuze",
-   "q": "Over welke drie dingen gaat dit hoofdstuk?",
+   "q": "Wat past bij de situatie van de eerste lezers?",
    "options": [
-    "Tempel, offers en priesters",
-    "Overheid, naastenliefde en wakker leven",
-    "Zeereizen, stormen en havens"
+    "Zij woonden ver van elk bestuur in de woestijn",
+    "Zij woonden in Rome, het hart van een groot rijk",
+    "Zij bestuurden samen het Romeinse keizerrijk"
    ],
    "answer": 1,
-   "exp": "Zo is het hoofdstuk opgebouwd.",
+   "exp": "De vraag hoe je met het gezag omgaat, is voor hen dus heel dichtbij.",
    "passage": {
     "chapter": 13,
     "from": 1,
@@ -59,11 +59,11 @@
      "beats": [
       {
        "k": "text",
-       "text": "Paulus zegt dat ieder zich aan de overheid moet onderwerpen. Er is geen macht dan van God."
+       "text": "Paulus zegt dat ieder zich aan de overheid moet onderwerpen, want elke macht komt van God. Wie zich ertegen verzet, verzet zich tegen wat God heeft ingesteld."
       },
       {
        "k": "text",
-       "text": "De overheid is er om het kwade te straffen en staat in dienst van het goede. Het zwaard is het beeld voor haar recht om te straffen."
+       "text": "Paulus noemt de overheid een dienares van God: zij is er voor het goede en straft het kwade. Het zwaard is het beeld voor haar recht om te straffen."
       },
       {
        "k": "verse",
@@ -128,7 +128,7 @@
       },
       {
        "k": "text",
-       "text": "De liefde doet de naaste geen kwaad. Je naaste is de mens die op je weg komt."
+       "text": "De liefde doet de naaste geen kwaad."
       },
       {
        "k": "ask",

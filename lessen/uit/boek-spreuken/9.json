@@ -64,7 +64,7 @@
       },
       {
        "k": "text",
-       "text": "Zij stuurt haar dienaressen uit en roept vanaf de hoogste plekken van de stad."
+       "text": "Zij stuurt haar dienaressen uit en roept vanaf de hoogten van de stad: kom hierheen, wie nog weinig inzicht heeft."
       },
       {
        "k": "verse",
@@ -76,7 +76,7 @@
       },
       {
        "k": "ask",
-       "q": "Wie nodigt Wijsheid uit?",
+       "q": "Wie wordt door Wijsheid uitgenodigd?",
        "options": [
         "Alleen de rijken van de stad",
         "Alleen wie al wijs genoeg is",
@@ -150,7 +150,7 @@
       },
       {
        "k": "text",
-       "text": "Met heiligen wordt hier meestal God, de Heilige, bedoeld: Hem kennen geeft inzicht. Wie wijs is, heeft daar zelf het voordeel van."
+       "text": "Het gaat om het kennen van God, de Heilige: dat geeft inzicht. Wie wijs is, heeft daar zelf het voordeel van."
       }
      ]
     },

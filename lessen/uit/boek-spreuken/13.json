@@ -22,7 +22,7 @@
     {
      "icon": "grain",
      "label": "Roede",
-     "value": "Een stok; hier beeld voor straf en correctie"
+     "value": "Een stok, waarmee men toen strafte"
     }
    ]
   },
@@ -164,7 +164,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Nu misschien de bekendste spreuk van het hoofdstuk."
+       "text": "Nu volgt misschien de bekendste spreuk van het hoofdstuk."
       },
       {
        "k": "verse",
@@ -198,7 +198,7 @@
       },
       {
        "k": "text",
-       "text": "Dan staat er dat een vader die zijn zoon nooit terechtwijst, niet echt liefheeft. Hij noemt de stok, het middel van die tijd."
+       "text": "Dan staat er dat een vader die de stok nooit gebruikt, zijn zoon niet echt liefheeft. Zo strafte men in die tijd."
       },
       {
        "k": "text",

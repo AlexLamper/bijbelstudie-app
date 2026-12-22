@@ -6,7 +6,7 @@
  {"t":"mc","stage":"Context","id":"boek-jakobus_5_context","kind":"Meerkeuze","q":"Tegen wie spreekt Jakobus aan het begin zo streng?","options":["Tegen armen die om hulp vragen","Tegen rijken die arbeiders tekortdoen","Tegen kinderen die niet luisteren"],"answer":1,"exp":"Ze hebben loon achtergehouden en in luxe geleefd.","passage":{"chapter":5,"from":1,"to":5}},
  {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jakobus 5","scenes":[
   {"title":"Het loon roept","ref":"Jakobus 5:1-6","icon":"warning","place":null,"visual":"none","beats":[
-   {"k":"text","text":"Jullie rijkdom vergaat: kleren vol motten, goud en zilver dat roest."},
+   {"k":"text","text":"Tegen de rijken zegt Jakobus: jullie rijkdom vergaat. Motten eten de kleren op, goud en zilver roesten."},
    {"k":"verse","passage":{"chapter":5,"from":4,"to":4}},
    {"k":"text","text":"De maaiers kregen niet wat hun toekwam. God hoort hun roepen. Voor Hem is dat niet verborgen."}]},
   {"title":"Geduld","ref":"Jakobus 5:7-12","icon":"grain","place":null,"visual":"none","beats":[
@@ -21,7 +21,7 @@
    {"k":"verse","passage":{"chapter":5,"from":16,"to":16}},
    {"k":"ask","q":"Wat moet een blij mens volgens Jakobus doen?","options":["Een feestmaal geven","Een lofzang zingen"],"answer":1,"reply":"Verdriet en blijdschap mogen allebei naar God toe."}]},
   {"title":"Elia en de verdwaalde","ref":"Jakobus 5:17-20","icon":"search","place":null,"visual":"none","beats":[
-   {"k":"text","text":"Elia was een mens zoals wij. Hij bad dat het niet zou regenen, en later bad hij weer en kwam er regen."},
+   {"k":"text","text":"Om moed te geven noemt Jakobus Elia, een mens zoals wij. Hij bad dat het niet zou regenen, en later bad hij weer en kwam er regen."},
    {"k":"text","text":"Tot slot: dwaalt iemand af van de waarheid en haalt een ander hem terug, dan is dat van grote waarde. Zo wordt iemand van de dood gered."}]}]},
  {"t":"order","stage":"Gedachtegang","id":"boek-jakobus_5_volgorde","q":"Zet de onderwerpen in de goede volgorde","items":["Waarschuwing aan de rijken","Geduld tot de Heer komt","Bidden voor zieken en elkaar","Een afgedwaalde terughalen"],"exp":"Van onrecht, via wachten en bidden, naar zorg voor wie wegraakt.","passage":{"chapter":5,"from":1,"to":20}},
  {"t":"read","stage":"Lezen","wise":"Kijk bij elke situatie wat iemand kan doen: in verdriet, in blijdschap, bij ziekte.","passages":[{"chapter":5,"from":13,"to":20}]},
@@ -29,5 +29,5 @@
  {"t":"mc","stage":"Begrip","id":"boek-jakobus_5_job","kind":"Wie is het?","q":"Over mijn volharding hebben de lezers gehoord, en de Heer was mij barmhartig. Wie ben ik?","options":["Elia","Abraham","Job"],"answer":2,"exp":"Jakobus noemt Job als voorbeeld van volhouden.","passage":{"chapter":5,"from":11,"to":11}},
  {"t":"mc","stage":"Begrip","id":"boek-jakobus_5_terug","kind":"Waar of onwaar","q":"Wie van de waarheid afdwaalt, moet volgens Jakobus met rust gelaten worden.","options":["Waar","Onwaar"],"answer":1,"exp":"Het is juist goed om zo iemand terug te halen.","passage":{"chapter":5,"from":19,"to":20}},
  {"t":"match","stage":"Begrip","id":"boek-jakobus_5_koppel","pairs":[["Wie lijdt","laat die bidden"],["Wie blij is","laat die zingen"],["Wie ziek is","roept de ouderlingen"]],"exp":"Voor elke toestand noemt Jakobus een stap.","passage":{"chapter":5,"from":13,"to":14}},
- {"t":"info","stage":"Verdieping","title":"Droogte in Israël","body":"In 1 Koningen 17 zegt Elia tegen koning Achab dat er geen regen komt. In hoofdstuk 18 bidt hij op de Karmel en komt de regen terug.","passages":[{"book":"1 Koningen","chapter":17,"from":1,"to":1},{"book":"1 Koningen","chapter":18,"from":41,"to":45}]},
+ {"t":"info","stage":"Verdieping","title":"Droogte in Israël","body":"In 1 Koningen 17 zegt Elia tegen koning Achab dat er geen regen komt. In hoofdstuk 18 buigt hij diep neer op de Karmel en komt de regen terug.","passages":[{"book":"1 Koningen","chapter":17,"from":1,"to":1},{"book":"1 Koningen","chapter":18,"from":41,"to":45}]},
  {"t":"reflect","stage":"Verdieping","q":"Voor wie zou jij kunnen bidden, en wie zou je om hetzelfde durven vragen?"}]}

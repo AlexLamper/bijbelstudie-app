@@ -122,7 +122,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Er komt een nieuwe koning, de farao. Hij kent Jozef niet. Wat Jozef voor Egypte deed, telt voor hem niet meer."
+       "text": "Er komt een nieuwe koning, de farao. Hij kent Jozef niet. Voor deze koning betekent de naam Jozef niets."
       },
       {
        "k": "text",
@@ -162,11 +162,11 @@
      "beats": [
       {
        "k": "text",
-       "text": "Nu geeft de koning een geheim bevel aan de vroedvrouwen Sifra en Pua. Een vroedvrouw helpt bij een geboorte. Zij moeten de Hebreeuwse jongens doden."
+       "text": "Nu geeft de koning een bevel aan de vroedvrouwen Sifra en Pua. Een vroedvrouw helpt bij een geboorte. Zij moeten de Hebreeuwse jongens doden."
       },
       {
        "k": "text",
-       "text": "De vrouwen hebben ontzag voor God. Ze doen het niet en laten de jongens leven."
+       "text": "De vrouwen hebben ontzag voor God. Ze doen het niet en laten de jongens leven. De koning roept hen ter verantwoording. Zij zeggen dat de Hebreeuwse vrouwen al bevallen zijn voor zij er zijn."
       },
       {
        "k": "ask",
@@ -337,7 +337,7 @@
   {
    "t": "reflect",
    "stage": "Verdieping",
-   "q": "Sifra en Pua doen in stilte wat goed is, ook al is dat gevaarlijk. Wanneer vind jij het moeilijk om niet mee te doen?"
+   "q": "Sifra en Pua blijven doen wat goed is, ook al is dat gevaarlijk. Wanneer vind jij het moeilijk om niet mee te doen?"
   }
  ]
 }

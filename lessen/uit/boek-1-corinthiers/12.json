@@ -98,7 +98,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Niemand kan echt zeggen dat Jezus Heer is, dan door de Heilige Geest."
+       "text": "Alleen door de Heilige Geest kan iemand echt zeggen dat Jezus Heer is."
       },
       {
        "k": "text",
@@ -259,7 +259,7 @@
    "stage": "Begrip",
    "id": "boek-1-corinthiers_12_meer",
    "kind": "Meerkeuze",
-   "q": "En tegen wie zich belangrijker voelt?",
+   "q": "Wat zegt Paulus tegen wie zich belangrijker voelt?",
    "options": [
     "Je kunt de ander niet missen",
     "Je mag over de anderen beslissen",

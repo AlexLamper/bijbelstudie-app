@@ -2,7 +2,7 @@
  {"t":"info","stage":"Context","title":"Oud, jong en alleen","body":"Een gemeente bestaat uit heel verschillende mensen. Timotheüs krijgt raad over hoe hij hen aanspreekt, hoe weduwen geholpen worden en hoe men met leiders omgaat.","facts":[
   {"icon":"people","label":"Weduwe","value":"Vrouw van wie de man gestorven is; zonder familie vaak zonder inkomen"},
   {"icon":"crown","label":"Ouderlingen","value":"De oudsten die de gemeente leiden"}]},
- {"t":"mc","stage":"Context","id":"boek-1-timotheus_5_context","kind":"Meerkeuze","q":"Waarom was een weduwe zonder familie vaak kwetsbaar?","options":["Zij mocht de stad niet meer in","Zij mocht niet meer bidden","Zij had dikwijls geen inkomen"],"answer":2,"exp":"Zonder man en familie was er vaak niemand die voor haar zorgde.","passage":{"chapter":5,"from":3,"to":5}},
+ {"t":"mc","stage":"Context","id":"boek-1-timotheus_5_context","kind":"Meerkeuze","q":"Waarom was een weduwe zonder familie vaak kwetsbaar?","options":["Zij mocht nooit opnieuw trouwen","Zij mocht niet meer bidden","Zij had dikwijls geen inkomen"],"answer":2,"exp":"Zonder man en familie was er vaak niemand die voor haar zorgde.","passage":{"chapter":5,"from":3,"to":5}},
  {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 1 Timotheüs 5","scenes":[
   {"title":"Als een familie","ref":"1 Timotheüs 5:1-2","icon":"family","place":null,"visual":"none","beats":[
    {"k":"text","text":"Val een oudere man niet hard aan, maar spreek hem toe als een vader."},

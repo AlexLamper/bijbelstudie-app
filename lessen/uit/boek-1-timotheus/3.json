@@ -5,7 +5,7 @@
  {"t":"mc","stage":"Context","id":"boek-1-timotheus_3_context","kind":"Meerkeuze","q":"Wat doet een opziener?","options":["Hij houdt toezicht en geeft leiding","Hij int de belasting in de stad","Hij schrijft brieven namens de keizer"],"answer":0,"exp":"Het is een leidende taak in de gemeente.","passage":{"chapter":3,"from":1,"to":5}},
  {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 1 Timotheüs 3","scenes":[
   {"title":"Een mooi werk","ref":"1 Timotheüs 3:1-7","icon":"people","place":null,"visual":"none","beats":[
-   {"k":"text","text":"Wie opziener wil zijn, verlangt naar mooi werk. Zo iemand moet onbesproken zijn, trouw in het huwelijk, beheerst en gastvrij, en goed kunnen onderwijzen."},
+   {"k":"text","text":"Wie opziener wil zijn, verlangt naar mooi werk. Zo iemand moet onbesproken zijn, de man van één vrouw, beheerst, gastvrij en goed in onderwijzen. Die woorden over één vrouw lezen uitleggers verschillend."},
    {"k":"text","text":"Niet verslaafd aan drank, niet gewelddadig, niet uit op geld."},
    {"k":"verse","passage":{"chapter":3,"from":5,"to":5}},
    {"k":"text","text":"Het thuis is als een proefveld. Een pas bekeerde is nog niet geschikt, omdat hij trots kan worden. Ook buiten de gemeente moet men goed over hem spreken."},

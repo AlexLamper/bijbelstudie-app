@@ -13,5 +13,5 @@
 {"t":"match","stage":"Begrip","id":"boek-jozua_9_koppel","pairs":[["De koningen","gaan samen vechten"],["De mensen van Gibeon","zoeken vrede met een truc"],["De leiders van Israël","zweren zonder God te vragen"]],"exp":"De koningen (1-2), Gibeon (3-6) en de leiders (14-15).","passage":{"chapter":9,"from":1,"to":15}},
 {"t":"mc","stage":"Begrip","id":"boek-jozua_9_denk","kind":"Denkvraag","q":"Wat kun je van de leiders leren?","options":["Dat je vreemden nooit mag helpen","Dat wat je ziet niet genoeg is om te beslissen","Dat een belofte vervalt als je bent bedrogen"],"answer":1,"exp":"Ze vertrouwden op oud brood en oude schoenen, en vroegen niet verder bij God (9:14).","passage":{"chapter":9,"from":14,"to":14}},
 {"t":"info","stage":"Verdieping","title":"Buitenstaanders binnen","body":"Na Rachab is dit weer een groep uit het land die blijft leven. Zij kiezen de weg van bedrog, maar komen wel terecht bij de dienst aan het altaar van Israëls God."},
-{"t":"reflect","stage":"Verdieping","q":"Een afspraak houden die je achteraf spijt, is lastig. Wanneer vind jij dat je woord toch moet blijven staan?"}
+{"t":"reflect","stage":"Verdieping","q":"Je aan een afspraak houden waar je achteraf spijt van hebt, is lastig. Wanneer vind jij dat je woord toch moet blijven staan?"}
 ]}

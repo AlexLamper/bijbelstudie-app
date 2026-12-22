@@ -1,16 +1,290 @@
-{"title":"Klaar in Gilgal","chapter":5,"book":"Jozua","steps":[
-{"t":"info","stage":"Context","title":"Eerst het verbond","body":"Israël is in het land. Je zou verwachten dat de strijd nu begint. In plaats daarvan staat het volk eerst stil bij zijn band met God.","facts":[{"icon":"hand","label":"Besnijdenis","value":"Bij jongens en mannen wordt de voorhuid weggehaald, als teken van Gods verbond"},{"icon":"food","label":"Pascha","value":"Het feest dat herinnert aan de bevrijding uit Egypte"},{"icon":"grain","label":"Manna","value":"Het brood dat God in de woestijn gaf"}]},
-{"t":"mc","stage":"Context","id":"boek-jozua_5_context","kind":"Meerkeuze","q":"Waaraan denkt Israël bij het Pascha?","options":["Aan de bevrijding uit Egypte","Aan de oversteek van de Jordaan","Aan de geboorte van Jozua"],"answer":0,"exp":"Het Pascha is het feest van de uittocht. Israël viert het nu voor de vlakte van Jericho (5:10).","passage":{"chapter":5,"from":10,"to":10}},
-{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Jozua 5","scenes":[
-{"title":"Het teken van het verbond","ref":"Jozua 5:1-9","icon":"hand","place":"Gilgal","visual":"none","beats":[{"k":"text","text":"De koningen in het land horen dat God de Jordaan droog maakte. Ze verliezen alle moed."},{"k":"text","text":"Dan zegt de HEER dat de Israëlieten besneden moeten worden. De mannen die uit Egypte kwamen, waren besneden, maar zij stierven in de woestijn."},{"k":"text","text":"Zij hadden niet naar God geluisterd. Hun zonen, onderweg geboren, hadden het teken nog niet. Dat gebeurt nu, en het kamp wacht tot iedereen genezen is."},{"k":"verse","passage":{"chapter":5,"from":9,"to":9}},{"k":"ask","q":"Waarom wordt juist deze generatie nu besneden?","options":["Ze kwamen uit een ander volk","Ze waren onderweg niet besneden","Jozua wilde hen apart van hun ouders tellen"],"answer":1,"reply":"In de woestijn was dat niet gedaan. Nu krijgen zij het teken van Gods verbond."}]},
-{"title":"Feest en nieuw eten","ref":"Jozua 5:10-12","icon":"food","place":"Gilgal","visual":"map","mapPlaces":["Jericho"],"beats":[{"k":"text","text":"In Gilgal viert het volk het Pascha, op de vlakte bij Jericho."},{"k":"text","text":"De dag erna eten ze brood zonder gist en geroosterd graan van het land zelf."},{"k":"text","text":"Meteen daarna komt er geen manna meer. Vanaf nu leven ze van wat het land opbrengt."},{"k":"ask","q":"Waarom stopt het manna?","options":["Het volk klaagde te veel","De priesters vergaten het te verzamelen","Het volk kan nu eten van het land"],"answer":2,"reply":"De woestijntijd is voorbij. God zorgt nu op een andere manier."}]},
-{"title":"Een man met een zwaard","ref":"Jozua 5:13-15","icon":"warning","place":"Jericho","visual":"photo","beats":[{"k":"text","text":"Als Jozua bij Jericho is, staat er ineens een man voor hem met een getrokken zwaard. Jozua vraagt: hoor je bij ons of bij de vijand?"},{"k":"text","text":"Het antwoord is verrassend: nee. Hij is de aanvoerder van het leger van de HEER."},{"k":"text","text":"Jozua buigt diep en vraagt wat zijn heer wil zeggen."},{"k":"verse","passage":{"chapter":5,"from":15,"to":15}}]}]},
-{"t":"order","stage":"Verhaallijn","id":"boek-jozua_5_volgorde","q":"Zet Jozua 5 in de goede volgorde","items":["De koningen verliezen de moed","De mannen worden besneden","Het volk viert het Pascha","Jozua ontmoet de man met het zwaard"],"exp":"Eerst de angst van de koningen (1), dan de besnijdenis (2-8), het Pascha (10) en de ontmoeting (13-15).","passage":{"chapter":5,"from":1,"to":15}},
-{"t":"read","stage":"Lezen","wise":"Vergelijk de vraag van Jozua met het antwoord dat hij krijgt. Past het antwoord bij zijn vraag?","passages":[{"chapter":5,"from":9,"to":15}]},
-{"t":"mc","stage":"Begrip","id":"boek-jozua_5_antwoord","kind":"Denkvraag","q":"Wat leert Jozua van het antwoord van de man met het zwaard?","options":["Dat God eenvoudig aan de kant van Israël staat","Dat het niet gaat om wiens kant God kiest, maar of Jozua Hem volgt","Dat Israël beter niet kan vechten"],"answer":1,"exp":"De man kiest niet een van de twee kanten. Jozua buigt en vraagt wat hij moet doen (5:14).","passage":{"chapter":5,"from":13,"to":14}},
-{"t":"mc","stage":"Begrip","id":"boek-jozua_5_schoen","kind":"Meerkeuze","q":"Waarom moet Jozua zijn schoenen uittrekken?","options":["De plaats waar hij staat is heilig","Zijn schoenen zijn vuil van de rivier","Hij mag niet verder lopen naar Jericho"],"answer":0,"exp":"Blootsvoets staan is een teken van eerbied voor een heilige plaats (5:15).","passage":{"chapter":5,"from":15,"to":15}},
-{"t":"match","stage":"Begrip","id":"boek-jozua_5_koppel","pairs":[["Besnijdenis","teken van het verbond"],["Pascha","denken aan de uittocht"],["Manna","voedsel dat nu ophoudt"]],"exp":"De besnijdenis (2) en het Pascha (10) horen bij het verbond. Het manna houdt op (12).","passage":{"chapter":5,"from":2,"to":12}},
-{"t":"mc","stage":"Begrip","id":"boek-jozua_5_waar","kind":"Waar of onwaar","q":"De koningen in het land maken zich vol moed klaar om Israël tegen te houden.","options":["Waar","Onwaar"],"answer":1,"exp":"Het is andersom: hun moed smelt weg als ze van het wonder horen (5:1).","passage":{"chapter":5,"from":1,"to":1}},
-{"t":"info","stage":"Verdieping","title":"Heilige grond","body":"Mozes kreeg bij de brandende braamstruik bijna dezelfde opdracht. Jozua maakt nu iets vergelijkbaars mee. Wie de man met het zwaard precies is, een engel of God zelf die verschijnt, lezen christenen verschillend.","passages":[{"book":"Exodus","chapter":3,"from":5,"to":5}]},
-{"t":"reflect","stage":"Verdieping","q":"Vlak voor een grote klus neemt Israël de tijd voor feest en verbond. Waar zou jij eerst bij stil willen staan voordat je aan iets groots begint?"}
-]}
+{
+ "title": "Klaar in Gilgal",
+ "chapter": 5,
+ "book": "Jozua",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Eerst het verbond",
+   "body": "Israël is in het land. Je zou verwachten dat de strijd nu begint. In plaats daarvan staat het volk eerst stil bij zijn band met God.",
+   "facts": [
+    {
+     "icon": "hand",
+     "label": "Besnijdenis",
+     "value": "Bij jongens en mannen wordt de voorhuid weggehaald, als teken van Gods verbond"
+    },
+    {
+     "icon": "food",
+     "label": "Pascha",
+     "value": "Het feest dat herinnert aan de bevrijding uit Egypte"
+    },
+    {
+     "icon": "grain",
+     "label": "Manna",
+     "value": "Het brood dat God in de woestijn gaf"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jozua_5_context",
+   "kind": "Meerkeuze",
+   "q": "Waaraan denkt Israël bij het Pascha?",
+   "options": [
+    "Aan de bevrijding uit Egypte",
+    "Aan de oversteek van de Jordaan",
+    "Aan de geboorte van Jozua"
+   ],
+   "answer": 0,
+   "exp": "Het Pascha is het feest van de uittocht. Israël viert het nu voor de vlakte van Jericho (5:10).",
+   "passage": {
+    "chapter": 5,
+    "from": 10,
+    "to": 10
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Jozua 5",
+   "scenes": [
+    {
+     "title": "Het teken van het verbond",
+     "ref": "Jozua 5:1-9",
+     "icon": "hand",
+     "place": "Gilgal",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De koningen in het land horen dat God de Jordaan droog maakte. Ze verliezen alle moed."
+      },
+      {
+       "k": "text",
+       "text": "Dan zegt de HEER dat de Israëlieten besneden moeten worden. De mannen die uit Egypte kwamen, waren besneden, maar zij stierven in de woestijn."
+      },
+      {
+       "k": "text",
+       "text": "Zij hadden niet naar God geluisterd. Hun zonen, onderweg geboren, hadden het teken nog niet. Dat gebeurt nu, en het kamp wacht tot iedereen genezen is."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 5,
+        "from": 9,
+        "to": 9
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waarom wordt juist deze generatie nu besneden?",
+       "options": [
+        "Ze kwamen uit een ander volk",
+        "Ze waren onderweg niet besneden",
+        "Jozua wilde hen apart van hun ouders tellen"
+       ],
+       "answer": 1,
+       "reply": "In de woestijn was dat niet gedaan. Nu krijgen zij het teken van Gods verbond."
+      }
+     ]
+    },
+    {
+     "title": "Feest en nieuw eten",
+     "ref": "Jozua 5:10-12",
+     "icon": "food",
+     "place": "Gilgal",
+     "visual": "map",
+     "mapPlaces": [
+      "Jericho"
+     ],
+     "beats": [
+      {
+       "k": "text",
+       "text": "In Gilgal viert het volk het Pascha, op de vlakte bij Jericho."
+      },
+      {
+       "k": "text",
+       "text": "De dag erna eten ze brood zonder gist en geroosterd graan van het land zelf."
+      },
+      {
+       "k": "text",
+       "text": "Meteen daarna komt er geen manna meer. Vanaf nu leven ze van wat het land opbrengt."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom stopt het manna?",
+       "options": [
+        "Het volk klaagde te veel",
+        "De priesters vergaten het te verzamelen",
+        "Het volk kan nu eten van het land"
+       ],
+       "answer": 2,
+       "reply": "De woestijntijd is voorbij. God zorgt nu op een andere manier."
+      }
+     ]
+    },
+    {
+     "title": "Een man met een zwaard",
+     "ref": "Jozua 5:13-15",
+     "icon": "warning",
+     "place": "Jericho",
+     "visual": "photo",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Als Jozua bij Jericho is, staat er ineens een man voor hem met een getrokken zwaard. Jozua vraagt: hoor je bij ons of bij de vijand?"
+      },
+      {
+       "k": "text",
+       "text": "Het antwoord is verrassend: nee. Hij is de aanvoerder van het leger van de HEER."
+      },
+      {
+       "k": "text",
+       "text": "Jozua buigt diep en vraagt wat zijn heer wil zeggen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 5,
+        "from": 15,
+        "to": 15
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-jozua_5_volgorde",
+   "q": "Zet Jozua 5 in de goede volgorde",
+   "items": [
+    "De koningen verliezen de moed",
+    "De mannen worden besneden",
+    "Het volk viert het Pascha",
+    "Jozua ontmoet de man met het zwaard"
+   ],
+   "exp": "Eerst de angst van de koningen (1), dan de besnijdenis (2-8), het Pascha (10) en de ontmoeting (13-15).",
+   "passage": {
+    "chapter": 5,
+    "from": 1,
+    "to": 15
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vergelijk de vraag van Jozua met het antwoord dat hij krijgt. Past het antwoord bij zijn vraag?",
+   "passages": [
+    {
+     "chapter": 5,
+     "from": 9,
+     "to": 15
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jozua_5_antwoord",
+   "kind": "Meerkeuze",
+   "q": "Wat doet Jozua als hij hoort wie de man met het zwaard is?",
+   "options": [
+    "Hij trekt zelf ook zijn zwaard",
+    "Hij buigt diep en vraagt wat zijn heer wil zeggen",
+    "Hij gaat terug naar het kamp in Gilgal"
+   ],
+   "answer": 1,
+   "exp": "Jozua valt met zijn gezicht op de grond en is bereid te luisteren (5:14).",
+   "passage": {
+    "chapter": 5,
+    "from": 13,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jozua_5_schoen",
+   "kind": "Meerkeuze",
+   "q": "Waarom moet Jozua zijn schoenen uittrekken?",
+   "options": [
+    "De plaats waar hij staat is heilig",
+    "Zijn schoenen zijn vuil van de rivier",
+    "Hij mag niet verder lopen naar Jericho"
+   ],
+   "answer": 0,
+   "exp": "Blootsvoets staan is een teken van eerbied voor een heilige plaats (5:15).",
+   "passage": {
+    "chapter": 5,
+    "from": 15,
+    "to": 15
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jozua_5_koppel",
+   "pairs": [
+    [
+     "Besnijdenis",
+     "teken van het verbond"
+    ],
+    [
+     "Pascha",
+     "denken aan de uittocht"
+    ],
+    [
+     "Manna",
+     "voedsel dat nu ophoudt"
+    ]
+   ],
+   "exp": "De besnijdenis (2) en het Pascha (10) horen bij het verbond. Het manna houdt op (12).",
+   "passage": {
+    "chapter": 5,
+    "from": 2,
+    "to": 12
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jozua_5_waar",
+   "kind": "Waar of onwaar",
+   "q": "De koningen in het land maken zich vol moed klaar om Israël tegen te houden.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Het is andersom: hun moed smelt weg als ze van het wonder horen (5:1).",
+   "passage": {
+    "chapter": 5,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Heilige grond",
+   "body": "Mozes kreeg bij de brandende braamstruik bijna dezelfde opdracht. Jozua maakt nu iets vergelijkbaars mee. Wie de man met het zwaard precies is, een engel of God zelf die verschijnt, lezen christenen verschillend.",
+   "passages": [
+    {
+     "book": "Exodus",
+     "chapter": 3,
+     "from": 5,
+     "to": 5
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Vlak voor een grote klus neemt Israël de tijd voor feest en verbond. Waar zou jij eerst bij stil willen staan voordat je aan iets groots begint?"
+  }
+ ]
+}

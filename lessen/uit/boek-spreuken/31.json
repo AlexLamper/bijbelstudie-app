@@ -227,20 +227,19 @@
   {
    "t": "mc",
    "stage": "Begrip",
-   "kind": "Denkvraag",
-   "q": "Is dit gedicht een lijstje dat elke vrouw precies moet halen?",
-   "exp": "Het gedicht prijst een leven uit eerbied voor God. Veel lezers zien het als portret van wijsheid in praktijk.",
+   "kind": "Waar of onwaar",
+   "q": "De vrouw in dit gedicht is alleen binnenshuis bezig en doet niets met handel.",
+   "exp": "Zij koopt een akker, plant een wijngaard en verkoopt wat zij maakt.",
    "options": [
-    "Nee, het is een lofzang op wijsheid in het dagelijks leven",
-    "Ja, wie één ding mist, is niet wijs",
-    "Nee, het gaat alleen over koninginnen"
+    "Waar",
+    "Onwaar"
    ],
-   "answer": 0,
+   "answer": 1,
    "id": "boek-spreuken_31_mc4",
    "passage": {
     "chapter": 31,
-    "from": 10,
-    "to": 31
+    "from": 16,
+    "to": 24
    }
   },
   {

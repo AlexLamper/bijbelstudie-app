@@ -97,7 +97,7 @@
       },
       {
        "k": "ask",
-       "q": "Met welk beeld worden de verstandigen beschreven?",
+       "q": "Waarmee worden zij vergeleken die anderen de goede weg wijzen?",
        "options": [
         "Ze groeien als bomen",
         "Ze stralen als sterren",
@@ -142,7 +142,7 @@
        "options": [
         "Ja, hij legt het meteen uit",
         "Ja, hij had het al eerder geweten",
-        "Nee, hij vraagt om verder uitleg"
+        "Nee, hij vraagt om verdere uitleg"
        ],
        "answer": 2,
        "reply": "Zelfs de ziener houdt vragen."
@@ -253,20 +253,20 @@
   {
    "t": "mc",
    "stage": "Begrip",
-   "kind": "Denkvraag",
-   "q": "Hoe kan een gewone lezer met de getallen omgaan?",
-   "exp": "Daniël zelf begreep niet alles. Hij hoort: ga door tot het einde.",
+   "kind": "Meerkeuze",
+   "q": "Wat staat er over wie blijft wachten en volhoudt?",
+   "exp": "Vers 12 noemt gelukkig wie blijft wachten.",
    "options": [
-    "Door er de dag van het einde mee te berekenen",
-    "Door ze over te slaan omdat alles duidelijk is",
-    "Rustig, want de kern is volhouden en hopen"
+    "Die mag het verzegelde boek openen",
+    "Die hoeft nooit meer iets te lijden",
+    "Die wordt gelukkig geprezen"
    ],
    "answer": 2,
    "id": "daniel_12_mc5",
    "passage": {
     "chapter": 12,
-    "from": 8,
-    "to": 13
+    "from": 12,
+    "to": 12
    }
   },
   {
@@ -278,7 +278,7 @@
      "komt op voor het volk"
     ],
     [
-     "Verstandigen",
+     "Wijze leraren",
      "stralen als sterren"
     ],
     [

@@ -7,7 +7,7 @@
    "t": "info",
    "stage": "Context",
    "title": "Nog een keer",
-   "body": "Negen plagen zijn voorbij en de farao heeft Mozes weggestuurd. Dit korte hoofdstuk kondigt de laatste en zwaarste plaag aan. De uitvoering volgt in hoofdstuk 12.",
+   "body": "Negen plagen zijn voorbij. De farao heeft Mozes weggestuurd en gedreigd dat hij zal sterven als hij terugkomt. Dit korte hoofdstuk kondigt de laatste en zwaarste plaag aan. De uitvoering volgt in hoofdstuk 12.",
    "facts": [
     {
      "icon": "family",
@@ -17,7 +17,7 @@
     {
      "icon": "calendar",
      "label": "Tijdstip",
-     "value": "De ramp wordt aangekondigd voor middernacht"
+     "value": "De ramp zal rond middernacht komen"
     },
     {
      "icon": "warning",
@@ -208,7 +208,7 @@
    "options": [
     "Dat Israël sterker is in de strijd",
     "Dat Hij zelf onderscheid maakt tussen die twee",
-    "Dat de Egyptenaren slechte honden houden"
+    "Dat Israël zich beter weet te verbergen"
    ],
    "answer": 1,
    "exp": "Vers 7 zegt dat zij zo zullen weten dat de HEER dit onderscheid maakt.",
@@ -247,7 +247,7 @@
    "t": "info",
    "stage": "Verdieping",
    "title": "Een oud bevel komt terug",
-   "body": "Aan het begin van het boek liet een farao de zonen van Israël in de rivier gooien. En God noemde Israël zijn eerstgeboren zoon. Tegen die achtergrond had Mozes de farao al gewaarschuwd.",
+   "body": "Aan het begin van het boek liet een farao de zonen van Israël in de rivier gooien. En God noemde Israël zijn eerstgeboren zoon. Tegen die achtergrond had God Mozes deze waarschuwing al meegegeven.",
    "passages": [
     {
      "book": "Exodus",

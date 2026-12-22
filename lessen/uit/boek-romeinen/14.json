@@ -149,7 +149,7 @@
       },
       {
        "k": "text",
-       "text": "Als jouw eten een ander in de war brengt en schaadt, handel je niet uit liefde. Dan kun je het beter laten."
+       "text": "Als je broeder verdriet heeft door wat jij eet, handel je niet uit liefde. Dan kun je het beter laten."
       },
       {
        "k": "ask",
@@ -267,7 +267,7 @@
     "De ander heeft in deze brief altijd gelijk"
    ],
    "answer": 0,
-   "exp": "De ander is de knecht van een andere Heer dan jij.",
+   "exp": "De ander is niet jouw knecht. Het is aan de Heer om over hem te oordelen.",
    "passage": {
     "chapter": 14,
     "from": 4,

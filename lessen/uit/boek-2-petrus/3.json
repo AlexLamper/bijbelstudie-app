@@ -1,0 +1,37 @@
+{"title":"Waar blijft Hij?","chapter":3,"book":"2 Petrus","steps":[
+ {"t":"info","stage":"Context","title":"Wachten valt zwaar","body":"De eerste christenen verwachtten dat Jezus zou terugkomen. Er ging tijd voorbij en sommigen begonnen te spotten. Dit hoofdstuk geeft antwoord.","facts":[
+  {"icon":"question","label":"De spot","value":"Alles blijft zoals het was, dus er gebeurt niets"},
+  {"icon":"calendar","label":"Dag van de Heer","value":"De dag waarop God ingrijpt en oordeelt"}]},
+ {"t":"outline","stage":"Context","title":"Het slotdeel","body":"Na de valse leraars gaat het over de toekomst.","current":2,"parts":[
+  {"icon":"grain","title":"Alles gegeven","range":"1","desc":"Groeien in geloof, en waarop dat rust."},
+  {"icon":"warning","title":"Valse leraars","range":"2","desc":"Waarschuwing voor wie anderen misleiden."},
+  {"icon":"calendar","title":"De dag van de Heer","range":"3","desc":"Spotters, Gods geduld en een nieuwe aarde."}]},
+ {"t":"mc","stage":"Context","id":"boek-2-petrus_3_context","kind":"Meerkeuze","q":"Waar spotten sommigen mee?","options":["Met de manier waarop gelovigen samen eten","Met de reizen die de apostelen maken","Met de belofte dat de Heer terugkomt"],"answer":2,"exp":"Zij vragen waar die belofte blijft, omdat alles gewoon doorgaat.","passage":{"chapter":3,"from":3,"to":4}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 2 Petrus 3","scenes":[
+  {"title":"De spotters","ref":"2 Petrus 3:1-4","icon":"question","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dit is de tweede brief, staat er. De lezers moeten denken aan de woorden van de profeten en aan wat de Heer door de apostelen heeft opgedragen."},
+   {"k":"verse","passage":{"chapter":3,"from":4,"to":4}},
+   {"k":"text","text":"De spotters volgen hun eigen verlangens. Volgens hen is er sinds het begin van de schepping niets veranderd."}]},
+  {"title":"Toch al eens anders","ref":"2 Petrus 3:5-7","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dat klopt niet, zegt de brief. Door Gods woord ontstonden hemel en aarde. En de wereld van toen is in het water van de zondvloed vergaan."},
+   {"k":"text","text":"Door datzelfde woord blijven hemel en aarde nu bestaan, tot de dag van het oordeel, waarop zij met vuur te maken krijgen."},
+   {"k":"ask","q":"Welk voorbeeld laat zien dat niet altijd alles hetzelfde bleef?","options":["De zondvloed","De bouw van de tempel"],"answer":0,"reply":"God heeft eerder ingegrepen. Daarom is uitstel geen bewijs dat er niets komt."}]},
+  {"title":"Geduld, geen traagheid","ref":"2 Petrus 3:8-9","icon":"calendar","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God gaat anders met tijd om dan wij. Voor Hem is een dag als duizend jaar, en duizend jaar als een dag."},
+   {"k":"verse","passage":{"chapter":3,"from":9,"to":9}},
+   {"k":"text","text":"Wat mensen traag noemen, is geduld. God geeft tijd om je tot Hem te keren. Hoe wijd deze wens van God reikt, daarover denken christenen verschillend."},
+   {"k":"ask","q":"Hoe legt de brief het uitstel uit?","options":["God is de belofte vergeten","God is geduldig en geeft tijd voor bekering"],"answer":1,"reply":"Bekering is omkeren naar God. Het wachten is volgens de brief een vorm van genade."}]},
+  {"title":"Een nieuwe aarde","ref":"2 Petrus 3:10-13","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dag van de Heer komt onverwacht, als een dief. De hemel verdwijnt met groot lawaai en alles wordt door vuur getroffen. Uitleggers lezen die beelden verschillend."},
+   {"k":"text","text":"Daarna is er hoop: een nieuwe hemel en een nieuwe aarde, waar gerechtigheid woont. Wie dat verwacht, hoort nu al toegewijd aan God te leven."}]},
+  {"title":"Blijf groeien","ref":"2 Petrus 3:14-18","icon":"grain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De schrijver vraagt de lezers om zuiver en in vrede te leven tot die dag. Ook Paulus schreef hierover. In zijn brieven staan moeilijke dingen, die sommigen verdraaien."},
+   {"k":"text","text":"Daarom moeten zij zich niet laten meeslepen, maar groeien in de genade en in het kennen van Jezus Christus. Daarmee sluit de brief."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-2-petrus_3_volgorde","q":"Zet het antwoord van de brief in de goede volgorde","items":["Spotters vragen waar de belofte blijft","God greep eerder in bij de zondvloed","Het uitstel is geduld","Er komt een nieuwe hemel en aarde"],"exp":"Eerst de vraag, dan twee antwoorden, en daarna de verwachting.","passage":{"chapter":3,"from":3,"to":13}},
+ {"t":"read","stage":"Lezen","wise":"Let bij het lezen op wat de schrijver de lezers vraagt te doen terwijl zij op die dag wachten.","passages":[{"chapter":3,"from":8,"to":18}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-petrus_3_dief","kind":"Meerkeuze","q":"Wat bedoelt de brief met komen als een dief?","options":["Dat de Heer iets van mensen afpakt","Dat de dag onverwacht komt","Dat het alleen 's nachts kan gebeuren"],"answer":1,"exp":"Een dief kondigt zich niet aan. Het gaat om het onverwachte.","passage":{"chapter":3,"from":10,"to":10}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-petrus_3_leven","kind":"Denkvraag","q":"Wat vraagt de brief van wie naar die dag uitziet?","options":["Nu al goed en toegewijd leven","Stoppen met werken en alleen nog afwachten","Uitrekenen op welke datum die dag komt"],"answer":0,"exp":"De brief trekt uit de toekomst een les voor nu: leef heilig en in vrede.","passage":{"chapter":3,"from":11,"to":14}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-petrus_3_paulus","kind":"Waar of onwaar","q":"De brief zegt dat alles wat Paulus schreef heel eenvoudig te begrijpen is.","options":["Waar","Onwaar"],"answer":1,"exp":"Sommige dingen zijn moeilijk te begrijpen, en die kunnen verdraaid worden.","passage":{"chapter":3,"from":15,"to":16}},
+ {"t":"match","stage":"Begrip","id":"boek-2-petrus_3_koppel","pairs":[["Duizend jaar","voor de Heer als een dag"],["De zondvloed","God greep eerder in"],["De nieuwe aarde","daar woont gerechtigheid"]],"exp":"Met deze drie beantwoordt de brief de spot.","passage":{"chapter":3,"from":6,"to":13}},
+ {"t":"info","stage":"Verdieping","title":"Voor God is de tijd anders","body":"De vergelijking van duizend jaar met een dag komt ook voor in Psalm 90. Daar staat het korte leven van mensen tegenover God, die er altijd is.","passages":[{"book":"Psalmen","chapter":90,"from":4,"to":4}]},
+ {"t":"reflect","stage":"Verdieping","q":"Waar wacht jij al lang op? Verandert het iets als wachten niet hetzelfde is als vergeten worden?"}]}

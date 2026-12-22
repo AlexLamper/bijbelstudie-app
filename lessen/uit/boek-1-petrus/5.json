@@ -15,13 +15,13 @@
    {"k":"text","text":"Christus is de opperherder. Als Hij verschijnt, krijgen trouwe herders een kroon die niet verwelkt."},
    {"k":"ask","q":"Hoe moeten de leiders leiding geven?","options":["Als voorbeeld voor de kudde","Als heersers over de kudde"],"answer":0,"reply":"Voorgaan in plaats van de baas spelen."}]},
   {"title":"Klein worden","ref":"1 Petrus 5:5-7","icon":"hand","place":null,"visual":"none","beats":[
-   {"k":"text","text":"Jongeren moeten de ouderen erkennen, en allen mogen nederigheid aantrekken als kleding."},
+   {"k":"text","text":"Jongeren vraagt Petrus zich naar de ouderen te voegen. En iedereen moet nederigheid aantrekken als kleding."},
    {"k":"text","text":"Buig onder Gods sterke hand. Hij zal jullie op zijn tijd weer oprichten."},
    {"k":"verse","passage":{"chapter":5,"from":7,"to":7}}]},
   {"title":"Blijf wakker","ref":"1 Petrus 5:8-11","icon":"warning","place":null,"visual":"none","beats":[
    {"k":"text","text":"De duivel loopt rond als een brullende leeuw. Sta stevig in het geloof en bied weerstand."},
    {"k":"text","text":"Jullie staan niet alleen: gelovigen elders in de wereld lijden hetzelfde."},
-   {"k":"text","text":"Na een korte tijd van lijden zal God zelf hen herstellen, sterken en vastzetten."},
+   {"k":"text","text":"Na een korte tijd van lijden zal God zelf jullie herstellen, sterken en vastzetten."},
    {"k":"ask","q":"Welke troost geeft Petrus bij het lijden?","options":["Anderen in de wereld maken hetzelfde mee","De tegenstanders zijn al verdwenen"],"answer":0,"reply":"Weten dat je niet de enige bent, helpt om vol te houden."}]},
   {"title":"Groeten","ref":"1 Petrus 5:12-14","icon":"pen","place":null,"visual":"none","beats":[
    {"k":"text","text":"Silvanus helpt bij de brief. Er komt een groet uit Babylon en van Markus, die Petrus zijn zoon noemt."},

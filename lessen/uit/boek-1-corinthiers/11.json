@@ -63,7 +63,11 @@
       },
       {
        "k": "text",
-       "text": "Een man die bidt of profeteert, dekt zijn hoofd niet; een vrouw die dat doet, wel. Hij wijst op de schepping en op gewoonten."
+       "text": "Een man die bidt of profeteert, dekt zijn hoofd niet; een vrouw die dat doet, wel. Hij wijst op gewoonten, op het lange haar en op de engelen."
+      },
+      {
+       "k": "text",
+       "text": "Hij wijst ook op de schepping: de man noemt hij beeld en eer van God, de vrouw de eer van de man. De vrouw is uit de man gemaakt en om hem, schrijft hij."
       },
       {
        "k": "verse",
@@ -152,7 +156,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Wie op een onwaardige manier eet, maakt zich schuldig. Daarom moet ieder zichzelf onderzoeken. Kerken leggen dit verschillend toe."
+       "text": "Wie op een onwaardige manier eet, maakt zich schuldig. Daarom moet ieder zichzelf onderzoeken. Paulus schrijft dat hierom velen zwak en ziek zijn en sommigen gestorven. Kerken passen dit verschillend toe."
       },
       {
        "k": "verse",
@@ -173,7 +177,7 @@
   {
    "t": "read",
    "stage": "Lezen",
-   "wise": "Let in het tweede stuk op de woorden die kijken naar vroeger, naar nu en naar later.",
+   "wise": "Let in dit stuk op de woorden die kijken naar vroeger, naar nu en naar later.",
    "passages": [
     {
      "chapter": 11,
@@ -210,7 +214,7 @@
    "options": [
     "Om te laten zien waar de maaltijd om draait",
     "Om uit te leggen hoe brood gebakken wordt",
-    "Om de Romeinen de schuld te geven"
+    "Om de gemeente bang te maken voor straf"
    ],
    "answer": 0,
    "exp": "Jezus gaf Zichzelf; dat past niet bij ieder voor zich.",

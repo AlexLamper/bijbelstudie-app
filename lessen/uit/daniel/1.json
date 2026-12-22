@@ -7,7 +7,7 @@
    "t": "info",
    "stage": "Context",
    "title": "Voor je begint",
-   "body": "Het boek Daniël speelt ver van huis, aan het hof van vreemde koningen. Het noemt geen schrijver. Over de datering verschillen uitleggers: de 6e of de 2e eeuw voor Christus.",
+   "body": "Het boek Daniël speelt ver van huis, aan het hof van vreemde koningen. Er staat niet bij wie het boek schreef, al vertelt Daniël later zelf in de ik-vorm. Over de datering verschillen uitleggers: de 6e of de 2e eeuw voor Christus.",
    "facts": [
     {
      "icon": "scroll",
@@ -213,7 +213,7 @@
   {
    "t": "read",
    "stage": "Lezen",
-   "wise": "Let op hoe vaak staat dat God iets geeft.",
+   "wise": "Let op hoe vaak er staat dat God iets geeft.",
    "passages": [
     {
      "chapter": 1,

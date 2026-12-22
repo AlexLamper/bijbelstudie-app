@@ -1,5 +1,5 @@
 {"title":"De vrouw en de draak","chapter":12,"book":"Openbaring","steps":[
- {"t":"info","stage":"Context","title":"Kijken achter de schermen","body":"Johannes beschrijft wat hij in een visioen ziet, een soort droombeeld van God. Hij schrijft aan gemeenten die onder druk staan. De beelden willen niet allemaal letterlijk worden gelezen.","facts":[
+ {"t":"info","stage":"Context","title":"Kijken achter de schermen","body":"Johannes beschrijft wat hij in een visioen ziet, iets wat God hem laat zien. Hij schrijft aan gemeenten die onder druk staan. De beelden willen niet allemaal letterlijk worden gelezen.","facts":[
   {"icon":"pen","label":"Schrijver","value":"Johannes, op het eiland Patmos; over wie hij is, bestaat discussie"},
   {"icon":"scroll","label":"Soort tekst","value":"Apocalyptiek: beeldtaal met dieren, getallen en tekens aan de hemel"},
   {"icon":"warning","label":"Goed om te weten","value":"Christenen leggen de beelden van dit boek verschillend uit"}]},
@@ -35,7 +35,7 @@
   {"title":"De draak gaat achter haar aan","ref":"Openbaring 12:13-17","icon":"water","place":null,"visual":"none","beats":[
    {"k":"text","text":"Op aarde vervolgt de draak de vrouw. Zij krijgt twee vleugels van een grote arend en vliegt naar haar plek in de woestijn."},
    {"k":"text","text":"De slang spuwt water als een rivier om haar mee te sleuren. Maar de aarde helpt de vrouw en slokt de rivier op."},
-   {"k":"text","text":"Dan richt de draak zijn woede op haar andere kinderen: mensen die Gods geboden bewaren en vasthouden aan wat Jezus heeft getuigd."},
+   {"k":"text","text":"Dan richt de draak zijn woede op haar andere kinderen: mensen die Gods geboden bewaren en vasthouden aan het getuigenis van Jezus."},
    {"k":"verse","passage":{"chapter":12,"from":17,"to":17}}]}]},
  {"t":"order","stage":"Gedachtegang","id":"boek-openbaring_12_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["De draak staat klaar voor de zwangere vrouw","Het kind wordt weggenomen naar God","De draak wordt uit de hemel geworpen","De draak vervolgt de vrouw op aarde"],"exp":"Eerst dreigt de draak, dan is het kind veilig, daarna verliest de draak de strijd en jaagt hij op de vrouw.","passage":{"chapter":12,"from":1,"to":17}},
  {"t":"read","stage":"Lezen","wise":"Lees rustig en probeer de beelden voor je te zien. Let op wie steeds hulp krijgt, en wie verliest.","passages":[{"chapter":12,"from":1,"to":6},{"chapter":12,"from":7,"to":12}]},

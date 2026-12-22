@@ -51,7 +51,7 @@
    "title": "Stap voor stap door Spreuken 14",
    "scenes": [
     {
-     "title": "Een os maakt vuil",
+     "title": "Geen os, schone stal",
      "ref": "Spreuken 14:1-4",
      "icon": "grain",
      "place": null,
@@ -194,7 +194,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Geduld is teken van veel inzicht."
+       "text": "Geduld is een teken van veel inzicht."
       },
       {
        "k": "verse",

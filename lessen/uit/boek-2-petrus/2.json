@@ -1,0 +1,36 @@
+{"title":"Mooie woorden, lege bron","chapter":2,"book":"2 Petrus","steps":[
+ {"t":"info","stage":"Context","title":"Een felle waarschuwing","body":"Hoofdstuk 1 sprak over echte profeten. Maar er waren ook valse. Zo, zegt de brief, zullen er ook valse leraars komen. De toon is heel scherp.","facts":[
+  {"icon":"warning","label":"Valse leraars","value":"Mensen die iets leren wat van de waarheid wegleidt"},
+  {"icon":"scroll","label":"Judas","value":"Dit hoofdstuk lijkt op veel punten op de brief van Judas"}]},
+ {"t":"outline","stage":"Context","title":"Het middelste deel","body":"Na de aanmoediging komt de waarschuwing.","current":1,"parts":[
+  {"icon":"grain","title":"Alles gegeven","range":"1","desc":"Groeien in geloof, en waarop dat rust."},
+  {"icon":"warning","title":"Valse leraars","range":"2","desc":"Waarschuwing voor wie anderen misleiden."},
+  {"icon":"calendar","title":"De dag van de Heer","range":"3","desc":"Spotters, Gods geduld en een nieuwe aarde."}]},
+ {"t":"mc","stage":"Context","id":"boek-2-petrus_2_context","kind":"Meerkeuze","q":"Voor welk gevaar waarschuwt dit hoofdstuk?","options":["Voor soldaten die christenen oppakken","Voor leraars die mensen van de waarheid wegleiden","Voor handelaars die te veel geld vragen op de markt"],"answer":1,"exp":"Het gevaar komt van binnenuit: mensen die onder de gelovigen onderwijs geven.","passage":{"chapter":2,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 2 Petrus 2","scenes":[
+  {"title":"Van binnenuit","ref":"2 Petrus 2:1-3","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De valse leraars brengen hun ideeën ongemerkt binnen. Zij verloochenen de Heer, dat is: zij keren zich van Hem af."},
+   {"k":"text","text":"Velen zullen hen volgen. Uit hebzucht verdienen zij aan de gelovigen met verzonnen woorden. Toch ontlopen zij het oordeel niet."}]},
+  {"title":"Oordeel en redding","ref":"2 Petrus 2:4-9","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De brief geeft voorbeelden. Engelen die zondigden, werden niet gespaard. De oude wereld verging in de zondvloed, en de steden Sodom en Gomorra werden tot as."},
+   {"k":"text","text":"Maar er is ook redding. Noach werd bewaard, met zeven anderen. Lot, die leed onder het kwaad om hem heen, werd eruit gehaald."},
+   {"k":"verse","passage":{"chapter":2,"from":9,"to":9}},
+   {"k":"ask","q":"Wat willen deze voorbeelden samen laten zien?","options":["God straft het kwaad en weet de zijnen te redden","God maakt geen verschil tussen goed en kwaad"],"answer":0,"reply":"Het zijn twee kanten: waarschuwing voor de misleiders en troost voor wie trouw wil blijven."}]},
+  {"title":"Net als Bileam","ref":"2 Petrus 2:10-16","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Deze leraars volgen hun lusten, zijn brutaal en spotten met wat zij niet begrijpen. Zij lokken mensen die nog niet stevig staan."},
+   {"k":"text","text":"Zij lijken op Bileam, een profeet in het Oude Testament die zich door loon liet trekken. Een ezel sprak en hield hem tegen."},
+   {"k":"ask","q":"Waarin lijken de leraars op Bileam?","options":["Zij spreken alleen wat God hun opdraagt","Zij laten zich leiden door eigen voordeel"],"answer":1,"reply":"Bileam had oog voor de beloning. Ook deze leraars gaat het om wat het hun oplevert."}]},
+  {"title":"Beloven wat ze niet hebben","ref":"2 Petrus 2:17-19","icon":"desert","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Zij zijn als een bron zonder water en als wolken die de wind wegblaast: je verwacht iets, maar er komt niets."},
+   {"k":"text","text":"Zij beloven vrijheid, maar zijn zelf slaaf van het kwaad. Want wat jou overwint, daar ben je de slaaf van."}]},
+  {"title":"Terug is erger","ref":"2 Petrus 2:20-22","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Wie de Heer heeft leren kennen en daarna weer vastraakt in het kwaad, is er erger aan toe dan eerst, zegt de brief."},
+   {"k":"text","text":"Een spreekwoord over een hond en een varken maakt dat pijnlijk duidelijk. Hoe dit samengaat met het bewaard blijven van gelovigen, lezen christenen verschillend."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-2-petrus_2_volgorde","q":"Zet de redenering in de goede volgorde","items":["Er zullen valse leraars komen","God strafte vroeger het kwaad en redde de zijnen","Hun gedrag verraadt wie zij zijn","Wie terugvalt, is er erger aan toe dan eerst"],"exp":"Aankondiging, voorbeelden, beschrijving en een ernstig slot.","passage":{"chapter":2,"from":1,"to":22}},
+ {"t":"read","stage":"Lezen","wise":"Schrijf op waaraan je volgens deze verzen een misleider herkent: kijk naar geld, gedrag en beloften.","passages":[{"chapter":2,"from":1,"to":3},{"chapter":2,"from":17,"to":19}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-petrus_2_vrijheid","kind":"Denkvraag","q":"Waarom is de vrijheid die zij beloven niet echt?","options":["Omdat zij zelf vastzitten aan het kwaad","Omdat echte vrijheid pas na de dood bestaat","Omdat hun volgelingen niet genoeg hun best doen"],"answer":0,"exp":"Je kunt niet geven wat je zelf niet hebt. Zij zijn slaven van wat hen beheerst.","passage":{"chapter":2,"from":19,"to":19}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-petrus_2_noach","kind":"Waar of onwaar","q":"Volgens dit hoofdstuk bleef niemand over toen God de oude wereld strafte.","options":["Waar","Onwaar"],"answer":1,"exp":"Noach werd bewaard, met zeven anderen.","passage":{"chapter":2,"from":5,"to":5}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-petrus_2_bron","kind":"Meerkeuze","q":"Wat bedoelt de brief met het beeld van een bron zonder water?","options":["Dat de leraars maar kort zullen blijven","Dat zij veelbelovend lijken, maar niets geven","Dat hun leerlingen niet goed luisteren"],"answer":1,"exp":"Een reiziger hoopt op water en vindt niets. Zo teleurstellend zijn hun woorden.","passage":{"chapter":2,"from":17,"to":17}},
+ {"t":"match","stage":"Begrip","id":"boek-2-petrus_2_koppel","pairs":[["Noach","bewaard bij de zondvloed"],["Lot","gered uit een slechte omgeving"],["Bileam","tegengehouden door een ezel"]],"exp":"Drie namen uit Genesis en Numeri die de brief als voorbeeld gebruikt.","passage":{"chapter":2,"from":5,"to":16}},
+ {"t":"info","stage":"Verdieping","title":"Waakzaam en mild","body":"De brief van Judas waarschuwt met veel van dezelfde beelden. Aan het slot vraagt Judas ook om medelijden met mensen die twijfelen. Waarschuwen en helpen horen daar bij elkaar.","passages":[{"book":"Judas","chapter":1,"from":20,"to":23}]},
+ {"t":"reflect","stage":"Verdieping","q":"Hoe beoordeel jij of iemand die over geloof spreekt te vertrouwen is? Welk kenmerk uit dit hoofdstuk zou je daarbij meenemen?"}]}

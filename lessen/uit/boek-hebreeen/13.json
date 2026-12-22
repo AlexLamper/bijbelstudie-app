@@ -2,13 +2,13 @@
  {"t":"info","stage":"Context","title":"Na de hoge woorden heel gewoon","body":"Het laatste hoofdstuk staat vol korte opdrachten. Het gaat over gasten, gevangenen, huwelijk, geld en leiders. Daarna volgen een zegen en groeten.","facts":[
   {"icon":"house","label":"Gastvrijheid","value":"Reizigers opvangen in je huis"},
   {"icon":"people","label":"Voorgangers","value":"Mensen die leiding geven in de gemeente"}]},
- {"t":"mc","stage":"Context","id":"boek-hebreeen_13_context","kind":"Meerkeuze","q":"Waar gaat het laatste hoofdstuk vooral over?","options":["Over hoe de tent gebouwd moest worden","Over het dagelijks leven van gelovigen","Over de geboorte van Mozes"],"answer":1,"exp":"Na de uitleg komt de praktijk.","passage":{"chapter":13,"from":1,"to":5}},
+ {"t":"mc","stage":"Context","id":"boek-hebreeen_13_context","kind":"Meerkeuze","q":"Waar gaat het laatste hoofdstuk vooral over?","options":["Over de offers van de hogepriester","Over het dagelijks leven van gelovigen","Over voorbeelden uit het Oude Testament"],"answer":1,"exp":"Na de uitleg komt de praktijk.","passage":{"chapter":13,"from":1,"to":5}},
  {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Hebreeën 13","scenes":[
   {"title":"Deur open","ref":"Hebreeën 13:1-3","icon":"house","place":null,"visual":"none","beats":[
    {"k":"text","text":"Blijf elkaar liefhebben als broeders. Vergeet ook de gastvrijheid niet."},
    {"k":"verse","passage":{"chapter":13,"from":2,"to":2}},
    {"k":"text","text":"Denk aan gevangenen en mishandelden, alsof je zelf in hun plaats bent."},
-   {"k":"ask","q":"Hoe moeten de lezers aan gevangenen denken?","options":["Alsof zij zelf mee gevangen zijn","Als mensen die het zelf verdiend hebben"],"answer":0,"reply":"Meeleven begint met je in hun plaats te verplaatsen."}]},
+   {"k":"ask","q":"Hoe moeten de lezers aan gevangenen denken?","options":["Alsof zij zelf mee gevangen zijn","Als mensen die het zelf verdiend hebben"],"answer":0,"reply":"Meeleven begint met je voorstellen hoe het voor hen is."}]},
   {"title":"Trouw en tevreden","ref":"Hebreeën 13:4-8","icon":"heart","place":null,"visual":"none","beats":[
    {"k":"text","text":"Houd het huwelijk in ere en wees trouw. Laat liefde voor geld je leven niet sturen."},
    {"k":"verse","passage":{"chapter":13,"from":5,"to":6}},

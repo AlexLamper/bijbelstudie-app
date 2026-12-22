@@ -27,7 +27,7 @@
   {"title":"De goede strijd","ref":"1 Timotheüs 1:18-20","icon":"crown","place":null,"visual":"none","beats":[
    {"k":"text","text":"Timotheüs moet de goede strijd voeren en daarbij geloof en een goed geweten vasthouden."},
    {"k":"text","text":"Sommigen lieten dat los en leden schipbreuk in het geloof. Paulus noemt Hymeneüs en Alexander."},
-   {"k":"text","text":"Hij zette hen buiten, in zijn woorden: aan de satan overgegeven, met als doel dat zij leren niet meer te lasteren."}]}]},
+   {"k":"text","text":"Hij schrijft dat hij hen aan de satan heeft overgegeven, zodat zij leren niet meer te lasteren. Veel uitleggers denken dat zij buiten de gemeente zijn gezet."}]}]},
  {"t":"order","stage":"Gedachtegang","id":"boek-1-timotheus_1_volgorde","q":"Zet de stappen van het hoofdstuk in de goede volgorde","items":["De opdracht tegen een andere leer","Het goede gebruik van de wet","Het verhaal van Paulus zelf","De oproep tot de goede strijd"],"exp":"Van het probleem naar de wet, dan naar genade, en terug naar Timotheüs.","passage":{"chapter":1,"from":3,"to":19}},
  {"t":"read","stage":"Lezen","wise":"Lees hoe Paulus over zichzelf schrijft. Hij verzwijgt niets en eindigt toch met een loflied.","passages":[{"chapter":1,"from":12,"to":17}]},
  {"t":"mc","stage":"Begrip","id":"boek-1-timotheus_1_wet","kind":"Meerkeuze","q":"Wat zegt de brief over de wet?","options":["Zij is slecht en moet verdwijnen","Zij is goed als je haar juist gebruikt","Zij is alleen bedoeld voor leraren"],"answer":1,"exp":"Het probleem zit niet in de wet, maar in wie haar verkeerd gebruikt.","passage":{"chapter":1,"from":7,"to":9}},

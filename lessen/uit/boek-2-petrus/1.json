@@ -1,0 +1,39 @@
+{"title":"Groeien in wat je kreeg","chapter":1,"book":"2 Petrus","steps":[
+ {"t":"info","stage":"Context","title":"Een laatste herinnering","body":"Deze korte brief noemt Petrus als schrijver. Of hij hem zelf schreef, daarover denken uitleggers verschillend. De brief wil gelovigen vasthouden bij wat zij geleerd hebben.","facts":[
+  {"icon":"pen","label":"Afzender","value":"Simeon Petrus, dienaar en apostel van Jezus Christus"},
+  {"icon":"people","label":"Lezers","value":"Gelovigen die hetzelfde kostbare geloof hebben gekregen"},
+  {"icon":"calendar","label":"Wanneer","value":"Onzeker: laat in de eerste of vroeg in de tweede eeuw"},
+  {"icon":"scroll","label":"Soort tekst","value":"Een brief met aanmoediging en waarschuwing"}]},
+ {"t":"outline","stage":"Context","title":"Drie hoofdstukken","body":"De brief gaat van groeien, via waarschuwen, naar verwachten.","current":0,"parts":[
+  {"icon":"grain","title":"Alles gegeven","range":"1","desc":"Groeien in geloof, en waarop dat rust."},
+  {"icon":"warning","title":"Valse leraars","range":"2","desc":"Waarschuwing voor wie anderen misleiden."},
+  {"icon":"calendar","title":"De dag van de Heer","range":"3","desc":"Spotters, Gods geduld en een nieuwe aarde."}]},
+ {"t":"mc","stage":"Context","id":"boek-2-petrus_1_context","kind":"Meerkeuze","q":"Wat wil deze brief bij de lezers bereiken?","options":["Dat zij vasthouden aan wat zij geleerd hebben","Dat zij verhuizen naar de stad van Petrus","Dat zij geld inzamelen voor arme gemeenten"],"answer":0,"exp":"De schrijver wil hen blijven herinneren aan wat zij al weten.","passage":{"chapter":1,"from":12,"to":12}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 2 Petrus 1","scenes":[
+  {"title":"Eerst gekregen","ref":"2 Petrus 1:1-4","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De brief begint niet met wat je moet doen, maar met wat God geeft: alles wat nodig is om te leven en Hem te eren."},
+   {"k":"text","text":"Dat krijg je door Hem te leren kennen. Hij heeft grote beloften gegeven, zodat mensen deel krijgen aan zijn goddelijke natuur en ontkomen aan het bederf in de wereld."}]},
+  {"title":"Stap op stap","ref":"2 Petrus 1:5-11","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Juist daarom: doe je best. Voeg bij het geloof goed gedrag, kennis, zelfbeheersing, volharding en eerbied voor God."},
+   {"k":"verse","passage":{"chapter":1,"from":7,"to":7}},
+   {"k":"text","text":"De rij begint bij geloof en eindigt bij liefde. Wie zo groeit, is niet nutteloos. Wie dit mist, is als een blinde die vergeten is dat hij vergeven is."},
+   {"k":"ask","q":"Waar loopt de rij van eigenschappen op uit?","options":["Op kennis van moeilijke zaken","Op liefde"],"answer":1,"reply":"Geloof is het begin en liefde de top. Kennis staat er ook in, maar is niet het einddoel."}]},
+  {"title":"Zolang het nog kan","ref":"2 Petrus 1:12-15","icon":"pen","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De lezers weten dit al. Toch wil de schrijver het herhalen, want hij zal niet lang meer leven. Hij noemt zijn lichaam een tent die hij gaat afleggen."},
+   {"k":"text","text":"Na zijn dood moeten zij zich dit nog kunnen herinneren."},
+   {"k":"ask","q":"Waarom wil de schrijver dit nu nog eens zeggen?","options":["Omdat hij weet dat zijn leven bijna voorbij is","Omdat de lezers alles vergeten waren"],"answer":0,"reply":"Het klinkt als een afscheid. Wat hij zegt, moet na zijn dood blijven."}]},
+  {"title":"Met eigen ogen","ref":"2 Petrus 1:16-18","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dit zijn geen slim bedachte verhalen. Wij hebben zijn majesteit zelf gezien, staat er, op de heilige berg."},
+   {"k":"verse","passage":{"chapter":1,"from":17,"to":17}},
+   {"k":"text","text":"Die stem uit de hemel hoorden zij zelf, zegt de brief. Het gaat om het moment dat Jezus op een berg in heerlijkheid werd gezien."}]},
+  {"title":"Een lamp in het donker","ref":"2 Petrus 1:19-21","icon":"book","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Ook de woorden van de profeten zijn betrouwbaar. Let erop zoals op een lamp in een donkere kamer, tot het dag wordt."},
+   {"k":"text","text":"Profetie kwam niet voort uit de wil van een mens. Mensen spraken namens God, gedreven door de Heilige Geest."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-2-petrus_1_volgorde","q":"Zet de stappen van het hoofdstuk in de goede volgorde","items":["God geeft wat nodig is","Laat je geloof groeien tot liefde","Ik wil jullie dit blijven herinneren","Wij hebben het zelf gezien en gehoord"],"exp":"Eerst het geschenk, dan de groei, en daarna de redenen om eraan vast te houden.","passage":{"chapter":1,"from":3,"to":18}},
+ {"t":"read","stage":"Lezen","wise":"Lees de rij in vers 5-7 woord voor woord en sta stil bij de stap die jou het meest opvalt.","passages":[{"chapter":1,"from":3,"to":11}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-petrus_1_begin","kind":"Denkvraag","q":"Waarom staat het geschenk van God vóór de oproep om te groeien?","options":["Omdat mensen daarna niets meer hoeven te doen","Omdat de oproep alleen voor apostelen geldt","Omdat het groeien voortkomt uit wat God al gaf"],"answer":2,"exp":"Vers 5 sluit aan op wat ervoor staat: juist omdat God alles geeft, doe je je best.","passage":{"chapter":1,"from":3,"to":5}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-petrus_1_getuige","kind":"Meerkeuze","q":"Hoe weet de schrijver dat het geen verzinsels zijn?","options":["Hij hoorde het van mensen die erbij waren","Hij was er zelf bij en hoorde de stem","Hij zag het alleen in een droom"],"answer":1,"exp":"Hij beroept zich op wat hij zag en hoorde op de heilige berg.","passage":{"chapter":1,"from":16,"to":18}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-petrus_1_lamp","kind":"Waar of onwaar","q":"Volgens de brief komt profetie voort uit wat mensen zelf willen zeggen.","options":["Waar","Onwaar"],"answer":1,"exp":"Mensen spraken, maar gedreven door de Heilige Geest.","passage":{"chapter":1,"from":20,"to":21}},
+ {"t":"match","stage":"Begrip","id":"boek-2-petrus_1_koppel","pairs":[["Een tent","het lichaam dat je aflegt"],["Een lamp","het woord van de profeten"],["Een blinde","wie niet groeit en vergeving vergeet"]],"exp":"Met deze beelden maakt de brief duidelijk wat hij bedoelt.","passage":{"chapter":1,"from":9,"to":19}},
+ {"t":"info","stage":"Verdieping","title":"Op de berg","body":"De evangeliën vertellen hoe Jezus voor de ogen van Petrus, Jakobus en Johannes van gedaante veranderde. Daar klonk ook de stem die dit hoofdstuk aanhaalt.","passages":[{"book":"Mattheüs","chapter":17,"from":1,"to":5}]},
+ {"t":"reflect","stage":"Verdieping","q":"Stel dat je een vriend nog een ding wilt meegeven dat hij nooit mag vergeten. Wat zou dat zijn, en waarom juist dat?"}]}
