@@ -1,0 +1,38 @@
+{"title":"Dorst naar God","chapter":42,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Ver van Gods huis","body":"Hier begint het tweede deel van het psalmboek. De dichter is ver van de plek waar hij met anderen God eerde, en hij mist dat erg.","facts":[
+  {"icon":"people","label":"Van wie","value":"Een lied van de zonen van Korach, een familie van tempelzangers"},
+  {"icon":"water","label":"Hert","value":"Een dier dat hevig verlangt naar stromend water"},
+  {"icon":"heart","label":"Ziel","value":"De dichter zelf, met alles wat hij van binnen voelt"}]},
+ {"t":"outline","stage":"Context","title":"Het tweede boek begint","body":"Je komt nu in deel 2 van het psalmboek.","current":1,"parts":[
+  {"icon":"road","title":"Boek I","range":"1-41","desc":"Vooral liederen van David."},
+  {"icon":"crown","title":"Boek II","range":"42-72","desc":"Korach en David, met aan het eind een gebed voor de koning."},
+  {"icon":"question","title":"Boek III","range":"73-89","desc":"Donkere psalmen van Asaf en Korach."},
+  {"icon":"mountain","title":"Boek IV","range":"90-106","desc":"De HEER is Koning."},
+  {"icon":"star","title":"Boek V","range":"107-150","desc":"Liederen voor onderweg en veel lof."}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_42_context","kind":"Meerkeuze","q":"Wat mist de dichter van deze psalm?","options":["Zijn oude werk als herder","God eren met anderen in Gods huis","Een rijke oogst op zijn eigen land"],"answer":1,"exp":"Hij is ver weg en verlangt terug naar de plek waar hij met anderen God eerde.","passage":{"chapter":42,"from":2,"to":5}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 42","scenes":[
+  {"title":"Als een dorstig hert","ref":"Psalm 42:2-4","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"verse","passage":{"chapter":42,"from":2,"to":3}},
+   {"k":"text","text":"Zoals een hert niet zonder water kan, zo kan de dichter niet zonder God. Hij wil weer bij Hem verschijnen."},
+   {"k":"text","text":"In plaats van eten heeft hij tranen, dag en nacht. Mensen vragen hem steeds: waar is je God nu?"},
+   {"k":"ask","q":"Waarmee vergelijkt de dichter zijn verlangen naar God?","options":["Met de dorst van een hert","Met de honger van een leeuw","Met de vlucht van een vogel"],"answer":0,"reply":"Dorst is dringend. Zo sterk is het verlangen van de dichter."}]},
+  {"title":"Herinnering aan het feest","ref":"Psalm 42:5-6","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter denkt terug. Vroeger liep hij mee in een feestende menigte naar Gods huis, met gejuich en dankliederen."},
+   {"k":"text","text":"Dan spreekt hij zichzelf toe. Waarom ben je zo neergeslagen? Hoop op God, want ik zal Hem weer loven."},
+   {"k":"verse","passage":{"chapter":42,"from":6,"to":6}}]},
+  {"title":"Golven over mij heen","ref":"Psalm 42:7-9","icon":"mountain","place":"Berg Hermon","visual":"map","mapPlaces":["Jordaan"],"beats":[
+   {"k":"text","text":"De dichter denkt aan God vanuit het land van de Jordaan en de Hermon, een hoge berg in het noorden."},
+   {"k":"text","text":"Het water is nu geen verfrissing meer. Zijn ellende voelt als golven die over hem heen slaan."},
+   {"k":"text","text":"Toch blijft er houvast. Overdag geeft de HEER zijn trouwe liefde, en 's nachts is er een lied en een gebed."}]},
+  {"title":"Weer dat gesprek","ref":"Psalm 42:10-12","icon":"question","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter noemt God zijn rots en vraagt toch: waarom vergeet U mij? De spot van zijn vijanden doet diep pijn."},
+   {"k":"text","text":"Aan het slot klinkt dezelfde toespraak tot zichzelf als eerder: hoop op God."},
+   {"k":"ask","q":"Wat doet de dichter als hij neergeslagen is?","options":["Hij doet alsof er niets aan de hand is","Hij houdt op met bidden tot God","Hij spreekt zichzelf toe: hoop op God"],"answer":2,"reply":"Hij ontkent zijn verdriet niet, maar laat dat ook niet het laatste woord hebben."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_42_volgorde","q":"Zet de gedachten van de psalm in de goede volgorde","items":["Dorst naar God als een hert","Herinnering aan de feestende menigte","Golven die over hem heen slaan","De vraag: waarom vergeet U mij?"],"exp":"De psalm gaat van verlangen naar herinnering, dan naar nood en klacht.","passage":{"chapter":42,"from":2,"to":10}},
+ {"t":"read","stage":"Lezen","wise":"Let op de twee keer dat de dichter tegen zichzelf praat.","passages":[{"chapter":42,"from":2,"to":12}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_42_spot","kind":"Meerkeuze","q":"Welke vraag van anderen doet de dichter pijn?","options":["Waar is je God?","Waar is je geld?","Waar is je familie?"],"answer":0,"exp":"De vraag komt twee keer terug en raakt precies wat hij zelf mist.","passage":{"chapter":42,"from":11,"to":11}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_42_waar","kind":"Waar of onwaar","q":"De dichter vindt dat je God niet mag vragen waarom Hij je vergeet.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij stelt die vraag zelf, en noemt God in dezelfde adem zijn rots.","passage":{"chapter":42,"from":10,"to":10}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_42_hoop","kind":"Denkvraag","q":"Waarop hoopt de dichter?","options":["Dat hij nooit meer aan vroeger denkt","Dat zijn vijanden vrienden worden","Dat hij God weer zal loven"],"answer":2,"exp":"Zijn hoop richt zich op God: er komt weer een tijd van lof.","passage":{"chapter":42,"from":12,"to":12}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_42_koppel","pairs":[["Hert","verlangen naar God"],["Golven","overweldigende ellende"],["Rots","houvast bij God"]],"exp":"Met deze beelden laat de dichter horen wat hij voelt en waar hij zich aan vasthoudt.","passage":{"chapter":42,"from":2,"to":10}},
+ {"t":"info","stage":"Verdieping","title":"Een lied in twee delen","body":"De zin 'hoop op God' komt ook terug aan het eind van Psalm 43, en die psalm heeft geen eigen opschrift. Veel uitleggers denken daarom dat de twee eerst een lied waren."},
+ {"t":"reflect","stage":"Verdieping","q":"Wat zou jij tegen jezelf willen zeggen op een dag dat je neergeslagen bent?"}]}

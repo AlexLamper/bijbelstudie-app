@@ -4,15 +4,16 @@
 {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Markus 10","scenes":[
 {"title":"Man en vrouw","ref":"Markus 10:1-12","icon":"family","place":"Judea","visual":"none","beats":[
 {"k":"text","text":"Farizeeën willen Jezus op de proef stellen. Mag een man zijn vrouw wegsturen? Mozes stond een scheidbrief toe."},
-{"k":"text","text":"Jezus zegt dat dit kwam door de hardheid van hun hart. Hij gaat terug naar het begin: God maakte man en vrouw, en die twee worden een."},
-{"k":"verse","passage":{"chapter":10,"from":9,"to":9}}]},
+{"k":"text","text":"Jezus zegt dat dit kwam door de hardheid van hun hart. Hij gaat terug naar het begin: God maakte man en vrouw, en die twee worden samen één."},
+{"k":"verse","passage":{"chapter":10,"from":9,"to":9}},
+{"k":"text","text":"Thuis zegt Hij tegen de leerlingen: wie zijn man of vrouw wegstuurt en met een ander trouwt, pleegt overspel."}]},
 {"title":"Kinderen zijn welkom","ref":"Markus 10:13-16","icon":"people","place":null,"visual":"none","beats":[
-{"k":"text","text":"Mensen brengen kinderen bij Jezus. De leerlingen willen hen tegenhouden. Jezus neemt dat heel kwalijk."},
-{"k":"text","text":"Het Koninkrijk van God moet je ontvangen als een kind, zegt Hij. Hij omarmt de kinderen en zegent hen."}]},
+{"k":"text","text":"Mensen brengen kinderen bij Jezus. De leerlingen willen dat tegenhouden. Jezus is daar heel verontwaardigd over."},
+{"k":"text","text":"Het Koninkrijk van God moet je ontvangen als een kind, zegt Hij: een kind heeft niets verdiend en krijgt het gewoon. Hij omarmt de kinderen en zegent hen."}]},
 {"title":"De rijke man","ref":"Markus 10:17-31","icon":"heart","place":null,"visual":"none","beats":[
 {"k":"text","text":"Een man vraagt wat hij moet doen om eeuwig leven te krijgen. Hij zegt dat hij zich aan de geboden houdt."},
 {"k":"text","text":"Jezus kijkt hem aan en heeft hem lief. Hij vraagt hem alles te verkopen, het aan armen te geven en Hem te volgen. Bedroefd gaat de man weg."},
-{"k":"text","text":"De leerlingen vragen wie er dan gered kan worden."},
+{"k":"text","text":"Jezus zegt dat rijke mensen maar moeilijk het Koninkrijk van God binnengaan. Verbaasd vragen de leerlingen wie er dan gered kan worden."},
 {"k":"verse","passage":{"chapter":10,"from":27,"to":27}},
 {"k":"ask","q":"Waarom gaat de man bedroefd weg?","options":["Jezus wil niet met hem praten","Hij kende de geboden niet","Hij heeft veel bezit en kan het niet loslaten"],"answer":2,"reply":"Zijn bezit houdt hem vast. Jezus zegt dat redding voor mensen onmogelijk is, maar niet voor God."}]},
 {"title":"De beste plaatsen","ref":"Markus 10:32-45","icon":"crown","place":null,"visual":"none","beats":[

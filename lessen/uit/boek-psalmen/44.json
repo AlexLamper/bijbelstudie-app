@@ -1,0 +1,37 @@
+{"title":"Toen wel, en nu niet?","chapter":44,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een klacht van het hele volk","body":"Israël heeft een zware nederlaag geleden. Het volk legt God een moeilijke vraag voor: vroeger hielp U ons, waarom nu niet?","facts":[
+  {"icon":"people","label":"Wie spreekt","value":"Het volk samen, soms met een enkele stem ertussen"},
+  {"icon":"scroll","label":"Van wie","value":"Een lied van de zonen van Korach"},
+  {"icon":"question","label":"Verbond","value":"De vaste band tussen God en zijn volk, met beloften en regels"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_44_context","kind":"Meerkeuze","q":"Wat is de aanleiding voor deze psalm?","options":["Een rijke oogst","Een zware nederlaag van het volk","De bouw van een nieuwe stad"],"answer":1,"exp":"Het volk is verslagen en brengt dat bij God.","passage":{"chapter":44,"from":10,"to":11}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 44","scenes":[
+  {"title":"Wat de ouders vertelden","ref":"Psalm 44:2-4","icon":"family","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het volk begint met verhalen van vroeger. De ouders hebben verteld wat God in hun tijd deed."},
+   {"k":"text","text":"God gaf het land aan hen. Dat kwam niet door hun zwaard of hun sterke arm."},
+   {"k":"verse","passage":{"chapter":44,"from":4,"to":4}},
+   {"k":"ask","q":"Waardoor kregen de voorouders het land, volgens de psalm?","options":["Door Gods hand, omdat Hij hen liefhad","Door hun eigen grote leger","Door slimme afspraken met andere volken"],"answer":0,"reply":"De dichter benadrukt dat het een geschenk van God was."}]},
+  {"title":"U bent onze Koning","ref":"Psalm 44:5-9","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu spreekt iemand: God is mijn Koning. Niet de boog of het zwaard brengt redding, maar God."},
+   {"k":"verse","passage":{"chapter":44,"from":7,"to":8}},
+   {"k":"text","text":"Het volk was altijd trots op God en wilde zijn naam blijven prijzen."}]},
+  {"title":"Maar nu","ref":"Psalm 44:10-17","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan slaat de toon om. God trekt niet meer mee met het leger, en de vijand wint."},
+   {"k":"text","text":"Het volk voelt zich als schapen voor de slacht, verspreid onder andere volken. De buren lachen erom."},
+   {"k":"text","text":"Het volk zegt dit niet over God, maar tegen God: U hebt ons dit aangedaan."}]},
+  {"title":"Wij zijn U niet vergeten","ref":"Psalm 44:18-23","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Straf voor ontrouw? Het volk zegt van niet. Het heeft God niet vergeten en geen vreemde god gediend."},
+   {"k":"text","text":"God zou dat ook weten, want Hij kent de geheimen van het hart."},
+   {"k":"verse","passage":{"chapter":44,"from":23,"to":23}},
+   {"k":"ask","q":"Waarom is de nederlaag zo moeilijk te begrijpen voor het volk?","options":["Omdat de vijand heel klein was","Omdat het volk God trouw is gebleven","Omdat niemand van de strijd wist"],"answer":1,"reply":"Het volk ziet geen ontrouw bij zichzelf die dit verklaart. Dat maakt de vraag zo scherp."}]},
+  {"title":"Sta op en help","ref":"Psalm 44:24-27","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het slot is een dringend gebed. Word wakker, roept het volk, alsof God slaapt."},
+   {"k":"verse","passage":{"chapter":44,"from":27,"to":27}},
+   {"k":"text","text":"De laatste grond onder het gebed is Gods trouwe liefde, niet de prestatie van het volk."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_44_volgorde","q":"Zet de gedachten van de psalm in de goede volgorde","items":["Vroeger gaf God het land","Nu is het volk verslagen","Wij zijn U niet vergeten","Sta op en help ons"],"exp":"Van herinnering via klacht en verdediging naar gebed.","passage":{"chapter":44,"from":2,"to":27}},
+ {"t":"read","stage":"Lezen","wise":"Let op het woordje 'maar' dat de psalm in tweeën breekt.","passages":[{"chapter":44,"from":2,"to":17}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_44_boog","kind":"Meerkeuze","q":"Waarop vertrouwt de spreker niet?","options":["Op God als zijn Koning","Op de verhalen van de ouders","Op zijn eigen boog en zwaard"],"answer":2,"exp":"Redding komt van God, niet van wapens.","passage":{"chapter":44,"from":7,"to":8}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_44_waar","kind":"Waar of onwaar","q":"Volgens deze psalm is elk lijden een straf voor een eigen fout.","options":["Waar","Onwaar"],"answer":1,"exp":"Het volk lijdt terwijl het zegt trouw te zijn gebleven.","passage":{"chapter":44,"from":18,"to":19}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_44_slot","kind":"Denkvraag","q":"Waarom blijft het volk bidden, ook al begrijpt het God niet?","options":["Het rekent nog op Gods trouwe liefde","Het denkt dat God niets kan horen","Het wil vooral zijn buren laten schrikken"],"answer":0,"exp":"Het laatste woord van de psalm wijst naar Gods goedheid.","passage":{"chapter":44,"from":27,"to":27}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_44_koppel","pairs":[["Vroeger","God gaf het land"],["Nu","nederlaag en spot"],["Slot","gebed om opstaan en helpen"]],"exp":"De psalm zet toen en nu scherp naast elkaar.","passage":{"chapter":44,"from":2,"to":27}},
+ {"t":"info","stage":"Verdieping","title":"Paulus en de slachtschapen","body":"Paulus haalt het vers over de schapen voor de slacht aan. Hij schrijft aan christenen die lijden dat ook dit hen niet kan scheiden van de liefde van Christus.","passages":[{"book":"Romeinen","chapter":8,"from":36,"to":37}]},
+ {"t":"reflect","stage":"Verdieping","q":"Welke vraag zou jij God eerlijk willen stellen?"}]}

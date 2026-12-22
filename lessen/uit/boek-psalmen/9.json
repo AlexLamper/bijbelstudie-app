@@ -11,8 +11,8 @@
    "facts": [
     {
      "icon": "pen",
-     "label": "Van wie",
-     "value": "Boven de psalm staat de naam van David"
+     "label": "Opbouw",
+     "value": "Eerst vooral danken, daarna steeds meer vragen"
     },
     {
      "icon": "crown",
@@ -99,7 +99,7 @@
         "Voor mensen die niemand nodig hebben"
        ],
        "answer": 1,
-       "reply": "Een hoog vertrek is een plek waar een vijand niet bij kan."
+       "reply": "Een vesting is een sterke plek waar een vijand niet bij kan."
       }
      ]
     },
@@ -147,11 +147,11 @@
        "k": "ask",
        "q": "Waarin raken de volken gevangen?",
        "options": [
-        "In een net dat David maakte",
         "In de val die zij zelf zetten",
+        "In een val die David had bedacht",
         "In een storm op zee"
        ],
-       "answer": 1,
+       "answer": 0,
        "reply": "Hun eigen plan keert zich tegen hen."
       }
      ]
@@ -213,11 +213,11 @@
    "kind": "Denkvraag",
    "q": "Waarom staan dank en gebed hier naast elkaar?",
    "options": [
+    "David is vergeten dat hij al gedankt had",
     "Wat God deed, geeft moed om weer te vragen",
-    "David is vergeten wat hij eerst zong",
-    "Danken is alleen bedoeld als inleiding"
+    "Danken is alleen bedoeld als beleefde inleiding"
    ],
-   "answer": 0,
+   "answer": 1,
    "exp": "Omdat God eerder recht deed, durft David opnieuw om hulp te vragen.",
    "passage": {
     "chapter": 9,
@@ -253,8 +253,8 @@
      "God oordeelt eerlijk"
     ],
     [
-     "Hoog vertrek",
-     "veilige plaats"
+     "Vesting",
+     "schuilplaats voor wie verdrukt is"
     ],
     [
      "Net",

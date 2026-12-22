@@ -1,0 +1,29 @@
+{"title":"Ogen op God gericht","chapter":123,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een kort gebed om genade","body":"In deze psalm voelen de biddenden zich veracht. Ze richten hun ogen omhoog. Genade is goedheid die je niet kunt verdienen of afdwingen.","facts":[
+  {"icon":"pray","label":"Soort lied","value":"Een gezamenlijk klaaggebed"},
+  {"icon":"road","label":"Opschrift","value":"Een lied van de opgang"},
+  {"icon":"people","label":"Van ik naar wij","value":"Het begint met een stem en wordt een gebed van velen"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_123_context","kind":"Meerkeuze","q":"Wat is genade?","options":["Loon dat je na hard werk krijgt","Goedheid die je niet kunt verdienen","Een straf die precies past"],"answer":1,"exp":"Wie om genade vraagt, rekent op Gods goedheid.","passage":{"chapter":123,"from":3,"to":3}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 123","scenes":[
+  {"title":"Omhoog kijken","ref":"Psalm 123:1","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter slaat zijn ogen op naar God, die in de hemel woont en regeert."},
+   {"k":"text","text":"Hij kijkt dus niet naar de spotters, maar hoger. God staat boven hen allemaal."},
+   {"k":"verse","passage":{"chapter":123,"from":1,"to":1}}]},
+  {"title":"Als een knecht en een dienstmeid","ref":"Psalm 123:2","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Een knecht let op de hand van zijn heer. Een dienstmeid let op de hand van haar meesteres."},
+   {"k":"text","text":"Met een handgebaar geeft de baas een opdracht of iets om van te leven. Zo kijken deze mensen naar God, tot Hij genade geeft."},
+   {"k":"verse","passage":{"chapter":123,"from":2,"to":2}},
+   {"k":"ask","q":"Wat wil dit beeld zeggen?","options":["Zij wachten aandachtig en zijn van God afhankelijk","Zij zijn bang dat God hen zal slaan","Zij willen liever een andere heer dienen"],"answer":0,"reply":"Ze houden hun ogen op God en wachten tot Hij iets doet."}]},
+  {"title":"Genoeg van de spot","ref":"Psalm 123:3-4","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu komt het gebed zelf: wees ons genadig, HEER. Ze zeggen het meteen nog een keer."},
+   {"k":"text","text":"Ze zijn meer dan vol van verachting. Mensen die het goed hebben en trotse mensen kijken op hen neer."},
+   {"k":"ask","q":"Waarom vragen ze om genade?","options":["Omdat hun oogst mislukt is","Omdat ze verdwaald zijn onderweg","Omdat ze genoeg hebben van spot en verachting"],"answer":2,"reply":"De minachting van anderen is te veel geworden."},
+   {"k":"verse","passage":{"chapter":123,"from":3,"to":4}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_123_volgorde","q":"Zet de gedachten van de psalm in de goede volgorde","items":["Ik kijk op naar God in de hemel","Zoals een knecht op de hand let","Wees ons genadig","Wij hebben genoeg van de spot"],"exp":"Eerst kijken (1), dan wachten (2), dan bidden en de reden noemen (3-4).","passage":{"chapter":123,"from":1,"to":4}},
+ {"t":"read","stage":"Lezen","wise":"Lees de psalm en let op het moment waarop 'ik' verandert in 'wij'.","passages":[{"chapter":123,"from":1,"to":4}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_123_spot","kind":"Meerkeuze","q":"Wie maken het de biddenden moeilijk?","options":["Arme mensen die om brood vragen","Trotse mensen die op hen neerkijken","Priesters die hen uit de tempel sturen"],"answer":1,"exp":"De psalm noemt spot van wie het goed heeft en verachting van hoogmoedigen.","passage":{"chapter":123,"from":4,"to":4}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_123_waar","kind":"Waar of onwaar","q":"In deze psalm vragen de biddenden God om zelf wraak te mogen nemen.","options":["Waar","Onwaar"],"answer":1,"exp":"Ze vragen om genade en wachten op God.","passage":{"chapter":123,"from":2,"to":3}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_123_wachten","kind":"Denkvraag","q":"Hoelang blijven de biddenden naar God kijken?","options":["Totdat Hij hun genadig is","Totdat de spotters vriendelijk worden","Totdat de reis voorbij is"],"answer":0,"exp":"Zij houden vol tot God antwoordt.","passage":{"chapter":123,"from":2,"to":2}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_123_koppel","pairs":[["Ogen omhoog","hulp van God verwachten"],["Hand van de heer","aandachtig wachten"],["Spot","de nood van nu"]],"exp":"Zo bouwt de korte psalm zijn gebed op.","passage":{"chapter":123,"from":1,"to":4}},
+ {"t":"info","stage":"Verdieping","title":"Spot die pijn doet","body":"Na de ballingschap bouwen de Joden de muur van Jeruzalem weer op. Tegenstanders lachen hen uit. Nehemia bidt dan: hoor hoe wij veracht worden. Zulk bidden lijkt op deze psalm.","passages":[{"book":"Nehemia","chapter":4,"from":1,"to":4}]},
+ {"t":"reflect","stage":"Verdieping","q":"Waar richt jij je ogen op als anderen op je neerkijken?"}]}

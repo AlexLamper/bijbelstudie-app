@@ -17,7 +17,7 @@
     {
      "icon": "people",
      "label": "Stem",
-     "value": "Het volk, dat eerst tot God en dan over de toekomst zingt"
+     "value": "Zingende mensen, die terugkijken en daarna vooruit"
     },
     {
      "icon": "star",
@@ -33,11 +33,11 @@
    "kind": "Meerkeuze",
    "q": "Waarover is de koning blij?",
    "options": [
-    "Over een nieuw paleis",
     "Over Gods kracht en redding",
+    "Over een nieuw paleis",
     "Over de belasting van het volk"
    ],
-   "answer": 1,
+   "answer": 0,
    "exp": "Het eerste vers van het lied noemt Gods sterkte en heil.",
    "passage": {
     "chapter": 21,
@@ -144,7 +144,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Nu kijkt het lied vooruit. Wie kwaad beraamt tegen God, zal zijn plan niet zien slagen."
+       "text": "Nu kijkt het lied vooruit: vijanden met kwade plannen houden geen stand. Uitleggers verschillen of hier de koning of God wordt aangesproken."
       },
       {
        "k": "text",
@@ -194,11 +194,11 @@
    "kind": "Denkvraag",
    "q": "Wat laat het slotvers zien?",
    "options": [
-    "De eer komt uiteindelijk aan God toe",
     "Het volk wil een andere koning",
+    "De eer komt uiteindelijk aan God toe",
     "De koning staat boven God"
    ],
-   "answer": 0,
+   "answer": 1,
    "exp": "Het lied begint bij de koning en eindigt bij Gods macht.",
    "passage": {
     "chapter": 21,
@@ -211,14 +211,14 @@
    "stage": "Begrip",
    "id": "boek-psalmen_21_plan",
    "kind": "Meerkeuze",
-   "q": "Wat gebeurt er met de kwade plannen tegen God?",
+   "q": "Wat gebeurt er met de kwade plannen van de vijanden?",
    "options": [
     "Zij lukken na lang wachten",
-    "Zij worden door de koning overgenomen",
+    "Zij worden later toch uitgevoerd",
     "Zij hebben geen succes"
    ],
    "answer": 2,
-   "exp": "Zij bedachten iets, maar het lukt hun niet.",
+   "exp": "Zij bedenken iets, maar het lukt hun niet.",
    "passage": {
     "chapter": 21,
     "from": 12,
@@ -253,7 +253,7 @@
      "koningschap als gave"
     ],
     [
-     "Lengte van dagen",
+     "Lang leven",
      "leven dat God geeft"
     ],
     [

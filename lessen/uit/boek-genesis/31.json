@@ -7,17 +7,17 @@
  {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Genesis 31","scenes":[
   {"title":"Ga terug","ref":"Genesis 31:1-16","icon":"road","place":"Paddan-aram","visual":"none","beats":[
    {"k":"text","text":"De HEER zegt tegen Jakob dat hij naar het land van zijn vaders moet teruggaan, en dat Hij met hem zal zijn."},
-   {"k":"text","text":"Jakob roept Rachel en Lea naar het veld. Hij vertelt dat hun vader zijn loon steeds veranderde, maar dat God hem beschermde."},
+   {"k":"text","text":"Jakob roept Rachel en Lea naar het veld. Hij vertelt dat hun vader zijn loon steeds veranderde, maar dat God hem beschermde en hem het vee van hun vader gaf."},
    {"k":"text","text":"Zijn vrouwen staan achter hem. Ze vinden dat hun vader hen als vreemden behandelt."},
    {"k":"verse","passage":{"chapter":31,"from":16,"to":16}}]},
   {"title":"In stilte weg","ref":"Genesis 31:17-24","icon":"warning","place":"Gilead","visual":"none","beats":[
    {"k":"text","text":"Terwijl Laban zijn schapen scheert, vertrekt Jakob met gezin en vee. Hij zegt niets. Rachel neemt de huisgoden van haar vader mee."},
    {"k":"text","text":"Na drie dagen hoort Laban het. Hij jaagt Jakob achterna tot in het bergland van Gilead."},
    {"k":"text","text":"In de nacht komt God in een droom bij Laban. Hij moet oppassen wat hij tegen Jakob zegt."},
-   {"k":"ask","q":"Hoe beschermt God Jakob tegen Laban?","options":["Hij waarschuwt Laban in een droom","Hij laat een rivier overstromen","Hij stuurt Ezau om te helpen"],"answer":0,"reply":"Voor de twee elkaar ontmoeten, heeft God Laban al tot voorzichtigheid gemaand."}]},
+   {"k":"ask","q":"Hoe beschermt God Jakob tegen Laban?","options":["Hij waarschuwt Laban in een droom","Hij laat een rivier overstromen","Hij stuurt Ezau om te helpen"],"answer":0,"reply":"Nog voor de twee elkaar spreken, heeft God Laban gewaarschuwd."}]},
   {"title":"Zoeken in de tenten","ref":"Genesis 31:25-42","icon":"search","place":"Gilead","visual":"none","beats":[
-   {"k":"text","text":"Laban verwijt Jakob dat hij stiekem is gevlucht. En wie heeft zijn goden gestolen?"},
-   {"k":"text","text":"Jakob weet niet dat Rachel ze heeft. Zij zit erop en zegt dat ze niet kan opstaan. Laban vindt niets."},
+   {"k":"text","text":"Laban verwijt Jakob dat hij stiekem is gevlucht. En wie heeft zijn goden gestolen? Jakob zegt dat hij bang was dat Laban zijn dochters zou afpakken."},
+   {"k":"text","text":"Jakob weet niet dat Rachel ze heeft. Zij verstopt ze in een zadel van een kameel, gaat erop zitten en zegt dat ze niet kan opstaan. Laban vindt niets."},
    {"k":"text","text":"Dan wordt Jakob boos. Twintig jaar heeft hij hard gewerkt, in hitte en kou. Zonder God was hij met lege handen weggestuurd."},
    {"k":"ask","q":"Waar zijn de huisgoden?","options":["Bij Lea onder een kleed","Bij Rachel, die erop zit","Achtergelaten bij de schapen"],"answer":1,"reply":"Rachel had ze meegenomen en houdt ze verborgen. Jakob weet daar niets van."}]},
   {"title":"Een grens van stenen","ref":"Genesis 31:43-55","icon":"mountain","place":"Gilead","visual":"none","beats":[

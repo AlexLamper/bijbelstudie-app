@@ -22,7 +22,7 @@
     {
      "icon": "scroll",
      "label": "Vorm",
-     "value": "Het eerste en het laatste vers zijn gelijk"
+     "value": "De eerste regel komt aan het slot terug"
     }
    ]
   },
@@ -98,11 +98,11 @@
        "k": "ask",
        "q": "Waarom vraagt David wat de mens is?",
        "options": [
-        "Hij wil weten hoe zwaar een mens is",
         "De mens lijkt klein naast de hemel",
-        "Hij twijfelt of er wel mensen zijn"
+        "De mens is sterker dan alles om hem heen",
+        "David weet niet wie de mensen zijn"
        ],
-       "answer": 1,
+       "answer": 0,
        "reply": "Juist daarom is het zo verrassend dat God aan de mens denkt."
       }
      ]
@@ -173,11 +173,11 @@
    "kind": "Meerkeuze",
    "q": "Met welke gedachte begint en eindigt het lied?",
    "options": [
-    "Hoe heerlijk Gods naam is op aarde",
     "Hoe gevaarlijk de zee kan zijn",
-    "Hoe sterk de mens is geworden"
+    "Hoe sterk de mens is geworden",
+    "Hoe heerlijk Gods naam is op aarde"
    ],
-   "answer": 0,
+   "answer": 2,
    "exp": "Vers 2 en vers 10 omlijsten de hele psalm.",
    "passage": {
     "chapter": 8,
@@ -251,7 +251,7 @@
    "t": "info",
    "stage": "Verdieping",
    "title": "Jezus en deze psalm",
-   "body": "De brief aan de Hebreeën haalt de vraag over de mens aan. De schrijver zegt dat we nog niet alles aan de mens onderworpen zien, maar dat we Jezus wel gekroond zien. Jezus zelf noemt de woorden over kinderen in de tempel.",
+   "body": "De brief aan de Hebreeën haalt de vraag over de mens aan. De schrijver zegt dat we nog niet zien dat alles onderworpen is, maar wel dat Jezus gekroond is. Jezus haalt in de tempel de woorden over kinderen aan.",
    "passages": [
     {
      "book": "Hebreeën",

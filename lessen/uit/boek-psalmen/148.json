@@ -1,0 +1,36 @@
+{"title":"Een koor van hemel en aarde","chapter":148,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Iedereen wordt opgeroepen","body":"Deze psalm is als een dirigent die een heel groot koor roept. Niet alleen mensen, maar ook de sterren, de dieren en het weer.","facts":[
+  {"icon":"star","label":"Heirscharen","value":"Een oud woord voor grote legers, hier van de hemel"},
+  {"icon":"road","label":"Opbouw","value":"Eerst lof vanuit de hemel, dan vanaf de aarde"},
+  {"icon":"crown","label":"Hoorn","value":"Een beeld voor kracht en eer, zoals bij een sterk dier"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_148_context","kind":"Meerkeuze","q":"Waar staat de hoorn voor in de beeldtaal van de Bijbel?","options":["Voor ziekte en zwakte","Voor kracht en eer","Voor een lange reis"],"answer":1,"exp":"Een dier met hoorns is sterk. Daarom is de hoorn een beeld van kracht.","passage":{"chapter":148,"from":14,"to":14}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 148","scenes":[
+  {"title":"Van boven","ref":"Psalm 148:1-4","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De oproep begint in de hemel. Engelen en hemelse legers moeten God prijzen."},
+   {"k":"verse","passage":{"chapter":148,"from":3,"to":3}},
+   {"k":"text","text":"Ook zon, maan en sterren doen mee, en zelfs de wateren boven de hemel. Zo stelde men zich de wereld toen voor."}]},
+  {"title":"Gemaakt, niet goddelijk","ref":"Psalm 148:5-6","icon":"scroll","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Waarom moet de hemel God prijzen? Hij gaf een bevel en toen waren ze er."},
+   {"k":"text","text":"Hij gaf ze ook een vaste plek en een vaste orde."},
+   {"k":"verse","passage":{"chapter":148,"from":5,"to":6}},
+   {"k":"ask","q":"Wat zegt de psalm over zon, maan en sterren?","options":["Ze zijn door God gemaakt","Ze zijn zelf goden","Ze waren er altijd al"],"answer":0,"reply":"Sommige volken vereerden de hemellichamen. Hier horen ze bij het koor dat de Maker prijst."}]},
+  {"title":"Van beneden","ref":"Psalm 148:7-10","icon":"fish","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu klinkt de oproep op aarde. Grote zeedieren en diepe wateren worden geroepen."},
+   {"k":"text","text":"Dan vuur, hagel, sneeuw en storm, die doen wat God zegt."},
+   {"k":"text","text":"Bergen, bomen, wilde dieren, vee, kruipende dieren en vogels sluiten aan."}]},
+  {"title":"Alle mensen","ref":"Psalm 148:11-13","icon":"crowd","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Als laatste komen de mensen. Koningen en volken, leiders en rechters."},
+   {"k":"text","text":"Jonge mannen en vrouwen, oude mensen en kinderen. Niemand blijft buiten het koor."},
+   {"k":"verse","passage":{"chapter":148,"from":13,"to":13}},
+   {"k":"ask","q":"Wie mogen er meedoen aan de lof?","options":["Alleen de priesters","Alleen koningen en rechters","Mensen van elke rang en leeftijd"],"answer":2,"reply":"Van koning tot kind: allemaal prijzen zij dezelfde naam."}]},
+  {"title":"Een volk dichtbij","ref":"Psalm 148:14","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Na het wereldwijde koor kijkt de dichter naar Israël."},
+   {"k":"text","text":"God heeft zijn volk kracht en aanzien gegeven. Zij worden het volk genoemd dat dicht bij Hem is."},
+   {"k":"verse","passage":{"chapter":148,"from":14,"to":14}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_148_volgorde","q":"Zet de stemmen van het koor in de goede volgorde","items":["Engelen en sterren","Zeedieren en weer","Bergen, bomen en dieren","Koningen, jongeren en ouderen"],"exp":"De psalm begint in de hemel (1-4) en gaat dan over de aarde: zee en weer (7-8), land (9-10) en mensen (11-12).","passage":{"chapter":148,"from":1,"to":14}},
+ {"t":"read","stage":"Lezen","wise":"Lees het hele lied hardop als je kunt. Hoor hoe vaak de oproep terugkomt.","passages":[{"chapter":148,"from":1,"to":14}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_148_naam","kind":"Meerkeuze","q":"Waarom moet alles juist Gods naam prijzen?","options":["Omdat Hij alleen hoog verheven is","Omdat de koningen dat bevolen hebben","Omdat de dieren daarmee begonnen zijn"],"answer":0,"exp":"Zijn majesteit gaat boven aarde en hemel uit (148:13).","passage":{"chapter":148,"from":13,"to":13}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_148_denk","kind":"Denkvraag","q":"Hoe kan iets zonder stem, zoals een berg, God toch prijzen?","options":["De berg zingt in de nacht","Door te laten zien hoe groot zijn Maker is","Alleen als een priester erbovenop staat"],"answer":1,"exp":"Het is dichterlijke taal. Wat God gemaakt heeft, wijst naar Hem.","passage":{"chapter":148,"from":5,"to":9}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_148_koppel","pairs":[["Hemel","engelen en sterren"],["Zee","grote zeedieren"],["Land","vee en vogels"]],"exp":"Elk deel van de schepping levert zijn eigen stemmen (2-3, 7, 10).","passage":{"chapter":148,"from":2,"to":10}},
+ {"t":"info","stage":"Verdieping","title":"Net als bij het begin","body":"De psalm doet denken aan Genesis 1. Ook daar maakt God door te spreken de lichten, de zeedieren, de landdieren en de mens.","passages":[{"book":"Genesis","chapter":1,"from":14,"to":16}]},
+ {"t":"reflect","stage":"Verdieping","q":"Wanneer heb jij buiten iets gezien waar je stil of blij van werd?"}]}

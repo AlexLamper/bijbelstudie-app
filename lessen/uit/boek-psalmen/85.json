@@ -1,0 +1,34 @@
+{"title":"Herstel ons opnieuw","chapter":85,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Tussen vroeger en nu","body":"God heeft zijn volk eerder hersteld, maar nu is er weer nood. Veel uitleggers denken aan de tijd na de terugkeer uit de ballingschap, het gedwongen verblijf ver van huis.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Een psalm van de zonen van Korach"},
+  {"icon":"scroll","label":"Terugblik","value":"God heeft eerder zonden vergeven"},
+  {"icon":"pray","label":"Vraag","value":"Wil God zijn volk weer nieuw leven geven?"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_85_context","kind":"Meerkeuze","q":"Waarmee begint deze psalm?","options":["Met een klacht over een koning","Met terugdenken aan wat God eerder voor zijn volk deed","Met een lied voor een bruiloft"],"answer":1,"exp":"De dichter herinnert eraan dat God het lot van Jakob heeft gekeerd (85:2).","passage":{"chapter":85,"from":2,"to":4}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 85","scenes":[
+  {"title":"U was ons goed","ref":"Psalm 85:2-4","icon":"scroll","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Jakob is hier een naam voor heel het volk Israël. God is voor hun land goed geweest en heeft hun lot ten goede gekeerd."},
+   {"k":"text","text":"Hij heeft hun schuld weggenomen, hun zonden bedekt en zijn boosheid laten varen."},
+   {"k":"verse","passage":{"chapter":85,"from":3,"to":3}}]},
+  {"title":"Doe het weer","ref":"Psalm 85:5-8","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Toch is het nu niet goed. De dichter vraagt God om het volk opnieuw te herstellen."},
+   {"k":"text","text":"Hij vraagt of Gods boosheid altijd zal duren. En of God hen niet weer levend wil maken, zodat zij blij kunnen zijn."},
+   {"k":"verse","passage":{"chapter":85,"from":7,"to":8}},
+   {"k":"ask","q":"Waar vraagt het volk om?","options":["Om nieuw leven en redding van God","Om een groter leger dan dat van de buren","Om toestemming om te vertrekken"],"answer":0,"reply":"Zij vragen dat God zijn trouwe liefde laat zien en hen redt."}]},
+  {"title":"Ik wil horen","ref":"Psalm 85:9-10","icon":"question","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu spreekt een enkele stem. Die wil eerst luisteren naar wat God te zeggen heeft."},
+   {"k":"text","text":"God spreekt van vrede tot zijn volk, maar zij moeten niet terugvallen in dwaas gedrag."},
+   {"k":"verse","passage":{"chapter":85,"from":9,"to":9}},
+   {"k":"text","text":"Gods redding is dichtbij voor wie Hem eerbiedig dient."}]},
+  {"title":"Een kus van vrede","ref":"Psalm 85:11-14","icon":"grain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het slot schildert een mooie toekomst. Liefde en trouw komen elkaar tegen, recht en vrede kussen elkaar."},
+   {"k":"text","text":"Trouw groeit op uit de aarde en recht kijkt neer uit de hemel. God geeft het goede en het land geeft zijn oogst."},
+   {"k":"verse","passage":{"chapter":85,"from":11,"to":11}},
+   {"k":"ask","q":"Wat laat het beeld van recht en vrede die elkaar kussen zien?","options":["Dat er altijd ruzie blijft tussen die twee","Dat ze bij God samengaan","Dat vrede alleen zonder recht kan bestaan"],"answer":1,"reply":"Wat vaak botst, hoort in Gods toekomst bij elkaar: eerlijk recht en echte vrede."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_85_volgorde","q":"Zet de stappen van de psalm in de goede volgorde","items":["Terugdenken aan Gods goedheid","Bidden om nieuw herstel","Luisteren naar wat God zegt","Uitzien naar recht en vrede"],"exp":"De psalm kijkt eerst terug, dan naar nu en tenslotte vooruit.","passage":{"chapter":85,"from":1,"to":14}},
+ {"t":"read","stage":"Lezen","wise":"Let op de vier woorden aan het slot die als personen bij elkaar komen.","passages":[{"chapter":85,"from":2,"to":14}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_85_hoop","kind":"Meerkeuze","q":"Waarom durft het volk God opnieuw om herstel te vragen?","options":["Omdat zij zelf nooit iets fout doen","Omdat de buurvolken dat aanraden","Omdat God hen eerder heeft vergeven en hersteld"],"answer":2,"exp":"De herinnering aan vroeger is de grond onder het gebed (85:2-5).","passage":{"chapter":85,"from":2,"to":5}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_85_waar","kind":"Waar of onwaar","q":"Bij de vrede die God belooft, maakt het niet uit hoe het volk verder leeft.","options":["Waar","Onwaar"],"answer":1,"exp":"Zij moeten niet terugkeren tot dwaasheid (85:9).","passage":{"chapter":85,"from":9,"to":10}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_85_luister","kind":"Denkvraag","q":"Wat verandert er als de dichter zegt dat hij wil horen wat God spreekt?","options":["Na het vragen komt het wachten en luisteren","Het gebed stopt omdat er geen antwoord is","De dichter neemt zelf het bestuur over"],"answer":0,"exp":"Vragen en luisteren horen hier bij elkaar. Daarna klinkt vol vertrouwen de toekomst.","passage":{"chapter":85,"from":9,"to":9}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_85_koppel","pairs":[["Zonden bedekt","God heeft vergeven"],["Weer levend maken","nieuw herstel"],["Het land geeft vrucht","zegen en oogst"]],"exp":"Vergeving, herstel en zegen horen in deze psalm bij elkaar.","passage":{"chapter":85,"from":3,"to":13}},
+ {"t":"info","stage":"Verdieping","title":"Vrede is meer dan rust","body":"Het Hebreeuwse woord voor vrede is sjalom. Het betekent niet alleen dat er geen oorlog is, maar ook dat het leven heel en goed is. Daarom past het naast recht en oogst."},
+ {"t":"reflect","stage":"Verdieping","q":"Is er iets goeds van vroeger dat je hoop geeft voor nu?"}]}

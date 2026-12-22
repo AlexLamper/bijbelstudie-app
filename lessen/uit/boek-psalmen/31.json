@@ -1,0 +1,38 @@
+{"title":"Mijn tijden in uw hand","chapter":31,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Vertrouwen onder druk","body":"Psalm 31 gaat heen en weer tussen nood en vertrouwen. De dichter wordt belaagd en ook zijn omgeving mijdt hem.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van David"},
+  {"icon":"warning","label":"Nood","value":"Vijanden, roddel en eenzaamheid"},
+  {"icon":"hand","label":"Beeld","value":"Het leven veilig in Gods hand"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_31_context","kind":"Meerkeuze","q":"In wat voor situatie bidt de dichter?","options":["Hij viert een overwinning","Hij wordt belaagd en gemeden","Hij begint aan een nieuw huis"],"answer":1,"exp":"Hij vertelt over tegenstanders en over mensen die voor hem wegvluchten.","passage":{"chapter":31,"from":12,"to":12}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 31","scenes":[
+  {"title":"Een sterke burcht","ref":"Psalm 31:2-5","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter vraagt om snelle hulp. Hij noemt God een rots en een burcht, een vesting waar je veilig bent."},
+   {"k":"verse","passage":{"chapter":31,"from":3,"to":4}},
+   {"k":"text","text":"Zijn vijanden hebben een verborgen net gespannen. God kan hem eruit halen."}]},
+  {"title":"In uw hand","ref":"Psalm 31:6-9","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan vertrouwt hij zijn geest, zijn leven zelf, aan God toe."},
+   {"k":"verse","passage":{"chapter":31,"from":6,"to":6}},
+   {"k":"text","text":"God heeft zijn ellende gezien. Hij heeft hem niet aan de vijand gegeven, maar ruimte gegeven om te staan."},
+   {"k":"ask","q":"Wat doet de dichter als hij zijn geest in Gods hand legt?","options":["Hij geeft zijn leven aan Gods zorg over","Hij geeft de strijd voorgoed op","Hij belooft een offer te brengen"],"answer":0,"reply":"Het is geen opgeven. Het is zijn leven neerleggen op de veiligste plek."}]},
+  {"title":"Op en vergeten","ref":"Psalm 31:10-14","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu volgt de klacht. Door verdriet is hij uitgeput en zijn kracht is weg. Hij noemt ook eigen schuld."},
+   {"k":"text","text":"Buren en bekenden ontwijken hem. Hij voelt zich vergeten als een dode, waardeloos als een kapotte pot."},
+   {"k":"verse","passage":{"chapter":31,"from":13,"to":13}},
+   {"k":"text","text":"Achter zijn rug wordt gefluisterd en er wordt overlegd hoe men hem kan doden."}]},
+  {"title":"Toch: U bent mijn God","ref":"Psalm 31:15-19","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Midden in dit alles komt een klein woord: maar."},
+   {"k":"verse","passage":{"chapter":31,"from":15,"to":16}},
+   {"k":"text","text":"Niet zijn vijanden bepalen hoe zijn leven loopt. Hij vraagt om Gods licht en redding, en dat de leugenaars zwijgen."},
+   {"k":"ask","q":"Wie heeft volgens de dichter zijn tijden in handen?","options":["Zijn vervolgers","Hijzelf","God"],"answer":2,"reply":"Daarom durft hij te vragen om bevrijding van zijn vervolgers."}]},
+  {"title":"Houd moed","ref":"Psalm 31:20-25","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De toon wordt blij. God heeft veel goeds klaarliggen voor wie bij Hem schuilt."},
+   {"k":"text","text":"De dichter geeft toe dat hij in paniek dacht dat God hem niet meer zag. Toch had God hem gehoord."},
+   {"k":"verse","passage":{"chapter":31,"from":24,"to":25}},
+   {"k":"text","text":"Nu spreekt hij anderen aan: heb God lief en wees sterk."}]}]},
+ {"t":"read","stage":"Lezen","wise":"Volg hoe het lied wisselt tussen 'help mij' en 'ik vertrouw'.","passages":[{"chapter":31,"from":2,"to":17}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_31_paniek","kind":"Meerkeuze","q":"Wat dacht de dichter in zijn haast?","options":["Dat hij voor God was afgesneden","Dat hij zijn vijanden kon verslaan","Dat niemand hem kwaad wilde"],"answer":0,"exp":"Hij zei dat snel, maar God had zijn roepen gehoord (31:23).","passage":{"chapter":31,"from":23,"to":23}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_31_waar","kind":"Waar of onwaar","q":"De buren en bekenden van de dichter komen hem trouw helpen.","options":["Waar","Onwaar"],"answer":1,"exp":"Wie hem op straat ziet, vlucht weg (31:12).","passage":{"chapter":31,"from":12,"to":13}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_31_les","kind":"Denkvraag","q":"Wat geeft de dichter aan het slot aan anderen door?","options":["Vertrouw niemand meer","God bewaart trouwe mensen, houd daarom moed","Wie klaagt, wordt niet gehoord"],"answer":1,"exp":"Zijn eigen ervaring wordt een bemoediging voor wie op de HEER hoopt (31:24-25).","passage":{"chapter":31,"from":24,"to":25}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_31_koppel","pairs":[["Burcht","veilige vesting"],["Verborgen net","een val van vijanden"],["Kapotte pot","zich waardeloos voelen"]],"exp":"Beelden voor redding, gevaar en ellende (31:4, 5, 13).","passage":{"chapter":31,"from":4,"to":13}},
+ {"t":"info","stage":"Verdieping","title":"Woorden aan het kruis","body":"Volgens Lukas bidt Jezus vlak voor Zijn sterven met woorden uit deze psalm: Hij vertrouwt Zijn geest aan de Vader toe. Een oud gebed van vertrouwen krijgt daar een heel diepe klank.","passages":[{"book":"Lukas","chapter":23,"from":46,"to":46}]},
+ {"t":"reflect","stage":"Verdieping","q":"Wat zou het voor jou betekenen om te zeggen: mijn tijden zijn in uw hand?"}]}

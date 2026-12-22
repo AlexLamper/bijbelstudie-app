@@ -10,9 +10,9 @@
    "body": "David is zwak, angstig en uitgeput. Deze psalm laat zien dat je zo bij God mag komen.",
    "facts": [
     {
-     "icon": "pen",
-     "label": "Van wie",
-     "value": "Boven de psalm staat de naam van David"
+     "icon": "bed",
+     "label": "Beeld",
+     "value": "Een bed dat nat is van tranen"
     },
     {
      "icon": "heal",
@@ -33,11 +33,11 @@
    "kind": "Meerkeuze",
    "q": "In welke toestand bidt David deze psalm?",
    "options": [
-    "Zwak, bang en uitgeput",
     "Trots na een overwinning",
-    "Vrolijk na een groot feest"
+    "Rustig en zonder zorgen",
+    "Zwak, bang en uitgeput"
    ],
-   "answer": 0,
+   "answer": 2,
    "exp": "Hij zegt dat hij verzwakt is en dat zijn hele wezen geschrokken is.",
    "passage": {
     "chapter": 6,
@@ -71,7 +71,7 @@
        "options": [
         "Hij wil weten hoe oud hij zal worden",
         "Hij verlangt dat de nood eindelijk stopt",
-        "Hij meet de afstand naar Jeruzalem"
+        "Hij wil weten wanneer hij koning wordt"
        ],
        "answer": 1,
        "reply": "Het is een korte zin van iemand die bijna niet meer kan."
@@ -120,13 +120,13 @@
       },
       {
        "k": "ask",
-       "q": "Waarom noemt David zijn natte bed?",
+       "q": "Waarom vertelt David dat zijn bed nat is?",
        "options": [
-        "Het dak van zijn huis lekt",
-        "Hij huilt de hele nacht",
-        "Hij ligt buiten in de regen"
+        "Om te laten voelen hoeveel hij huilt",
+        "Om te zeggen dat hij ziek is van de regen",
+        "Om te klagen dat hij geen goed huis heeft"
        ],
-       "answer": 1,
+       "answer": 0,
        "reply": "Het is een dichterlijke overdrijving die laat voelen hoe diep het verdriet is."
       }
      ]
@@ -215,7 +215,7 @@
    "q": "Wat verandert er in het slot van de psalm?",
    "options": [
     "David besluit niet meer te bidden",
-    "David krijgt een nieuw bed",
+    "David gaat zelf zijn vijanden straffen",
     "David weet zich door God gehoord"
    ],
    "answer": 2,
@@ -273,7 +273,7 @@
    "t": "info",
    "stage": "Verdieping",
    "title": "Psalmen van berouw",
-   "body": "Al eeuwen leest de kerk zeven psalmen als boetpsalmen: 6, 32, 38, 51, 102, 130 en 143. Boete is spijt hebben en terugkeren naar God. In Psalm 6 klinkt vooral de vraag om genade."
+   "body": "Al eeuwen leest de kerk zeven psalmen als boetpsalmen: 6, 32, 38, 51, 102, 130 en 143. Boete is spijt hebben en terugkeren naar God. In Psalm 6 noemt David geen bepaalde zonde. Wel klinkt de vraag om genade."
   },
   {
    "t": "reflect",

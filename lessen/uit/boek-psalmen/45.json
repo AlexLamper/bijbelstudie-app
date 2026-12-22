@@ -1,0 +1,34 @@
+{"title":"Een lied voor een bruiloft","chapter":45,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Feest aan het hof","body":"Deze psalm is anders dan de meeste. Het is een liefdeslied bij het huwelijk van een koning. De dichter spreekt eerst de koning toe en daarna de bruid.","facts":[
+  {"icon":"pen","label":"Soort lied","value":"Een koningslied over liefde en trouwen"},
+  {"icon":"crown","label":"Scepter","value":"De staf van een koning, teken dat hij regeert"},
+  {"icon":"star","label":"Zalven","value":"Olie uitgieten over iemands hoofd, als eer of aanstelling"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_45_context","kind":"Meerkeuze","q":"Bij welke gebeurtenis hoort dit lied?","options":["De begrafenis van een profeet","De bruiloft van een koning","De oogst aan het eind van de zomer"],"answer":1,"exp":"Het opschrift noemt het een liefdeslied, en er komen een koning en een bruid in voor.","passage":{"chapter":45,"from":1,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 45","scenes":[
+  {"title":"Een volle pen","ref":"Psalm 45:2","icon":"pen","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter is zo vol van zijn onderwerp dat de woorden vanzelf komen. Hij maakt een gedicht voor de koning."},
+   {"k":"verse","passage":{"chapter":45,"from":2,"to":2}},
+   {"k":"text","text":"Zijn tong vergelijkt hij met de pen van een snelle schrijver."}]},
+  {"title":"De koning","ref":"Psalm 45:3-6","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De koning wordt geprezen om zijn schoonheid en zijn vriendelijke woorden. God heeft hem gezegend."},
+   {"k":"text","text":"Hij moet zijn zwaard omgorden en optrekken voor waarheid, zachtmoedigheid en recht."},
+   {"k":"ask","q":"Waarvoor moet de koning optrekken?","options":["Voor waarheid en recht","Voor meer goud en zilver","Voor een langere vakantie"],"answer":0,"reply":"Zijn macht is niet voor hemzelf. Hij moet opkomen voor wat goed is."}]},
+  {"title":"Een rechte scepter","ref":"Psalm 45:7-10","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"verse","passage":{"chapter":45,"from":7,"to":8}},
+   {"k":"text","text":"Zijn troon blijft altijd staan. Hij houdt van recht en haat het kwaad. Daarom zalft God hem met vreugde."},
+   {"k":"text","text":"Zijn kleren geuren, er klinkt muziek uit paleizen van ivoor, en de koningin staat in goud naast hem."}]},
+  {"title":"Woorden voor de bruid","ref":"Psalm 45:11-16","icon":"family","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu richt de dichter zich tot de bruid. Zij mag haar oude thuis loslaten, want er begint een nieuw leven."},
+   {"k":"text","text":"In prachtig geborduurde kleding wordt zij met haar vriendinnen naar de koning gebracht."},
+   {"k":"verse","passage":{"chapter":45,"from":16,"to":16}},
+   {"k":"ask","q":"Welke raad krijgt de bruid?","options":["Zo snel mogelijk terug naar huis te gaan","Haar volk en ouderlijk huis achter zich te laten","De koning niet te vertrouwen"],"answer":1,"reply":"Trouwen betekende voor haar: ergens anders gaan horen."}]},
+  {"title":"Een naam die blijft","ref":"Psalm 45:17-18","icon":"family","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het lied kijkt vooruit. De koning krijgt zonen, die net als zijn voorouders een plaats krijgen in de geschiedenis."},
+   {"k":"text","text":"De dichter wil dat de naam van de koning van geslacht op geslacht genoemd blijft, ook door andere volken."}]}]},
+ {"t":"read","stage":"Lezen","wise":"Let op het moment waarop de dichter van de koning naar de bruid kijkt.","passages":[{"chapter":45,"from":2,"to":18}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_45_pen","kind":"Meerkeuze","q":"Waarmee vergelijkt de dichter zijn tong?","options":["Met een scherp mes","Met een diepe bron","Met de pen van een vaardige schrijver"],"answer":2,"exp":"De woorden stromen zoals bij iemand die vlot schrijft.","passage":{"chapter":45,"from":2,"to":2}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_45_waar","kind":"Waar of onwaar","q":"De psalm prijst de koning omdat hij van gerechtigheid houdt.","options":["Waar","Onwaar"],"answer":0,"exp":"Hij houdt van recht en haat het kwaad.","passage":{"chapter":45,"from":8,"to":8}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_45_macht","kind":"Denkvraag","q":"Wat maakt volgens dit lied een goede koning?","options":["Macht die hij gebruikt voor recht en waarheid","Een paleis dat groter is dan alle andere","Veel strijd, ook als die niet nodig is"],"answer":0,"exp":"Pracht hoort erbij, maar de scepter moet recht zijn.","passage":{"chapter":45,"from":5,"to":8}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_45_koppel","pairs":[["Scepter","regeren met recht"],["Vreugdeolie","eer en blijdschap van God"],["Borduursel","kleding van de bruid"]],"exp":"De beelden tekenen een koninklijke bruiloft.","passage":{"chapter":45,"from":7,"to":14}},
+ {"t":"info","stage":"Verdieping","title":"Verder gelezen over de Zoon","body":"De brief aan de Hebreeën haalt de woorden over de eeuwige troon en de vreugdeolie aan en past ze toe op Jezus, de Zoon van God.","passages":[{"book":"Hebreeën","chapter":1,"from":8,"to":9}]},
+ {"t":"reflect","stage":"Verdieping","q":"Wat vind jij belangrijk in iemand die leiding geeft?"}]}

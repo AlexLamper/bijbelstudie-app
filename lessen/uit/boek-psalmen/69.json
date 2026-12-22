@@ -1,0 +1,37 @@
+{"title":"Wegzakken in de modder","chapter":69,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een noodkreet","body":"Dit is een lange klaagpsalm. De dichter is uitgeput, wordt gehaat en bespot, en roept tot God. Het Nieuwe Testament haalt deze psalm meer dan eens aan.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van David"},
+  {"icon":"water","label":"Beeld","value":"Verdrinken in diep water en modder"},
+  {"icon":"warning","label":"Soort lied","value":"Een klaagpsalm die eindigt met lof"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_69_context","kind":"Meerkeuze","q":"Wat voor soort lied is Psalm 69 vooral?","options":["Een klacht van iemand in diepe nood","Een feestlied voor een bruiloft","Een lied bij de oogst"],"answer":0,"exp":"De dichter roept om redding. Pas aan het slot gaat de klacht over in lof.","passage":{"chapter":69,"from":2,"to":4}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 69","scenes":[
+  {"title":"Het water staat hoog","ref":"Psalm 69:1-6","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter voelt zich als iemand die verdrinkt. Hij zakt weg in modder en vindt geen vaste grond."},
+   {"k":"text","text":"Zijn keel is schor van het roepen. Velen haten hem zonder reden. Hij moet teruggeven wat hij niet gestolen heeft."},
+   {"k":"verse","passage":{"chapter":69,"from":3,"to":4}},
+   {"k":"text","text":"Toch doet hij niet alsof hij foutloos is. God kent zijn domheid en schuld."}]},
+  {"title":"Schande om God","ref":"Psalm 69:7-13","icon":"crowd","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Zijn trouw aan God kost hem veel. Zelfs zijn eigen familie behandelt hem als een vreemde."},
+   {"k":"text","text":"Zijn inzet voor Gods huis neemt hem helemaal in beslag. Wie God bespot, bespot ook hem."},
+   {"k":"text","text":"Als hij rouwt en vast, lachen mensen erom. In de stadspoort en bij drinkers is hij het onderwerp van spot."},
+   {"k":"ask","q":"Waarom lijdt de dichter volgens dit stuk?","options":["Omdat hij te weinig werkt","Omdat hij voor God en zijn huis opkomt","Omdat hij veel geld heeft verloren"],"answer":1,"reply":"De spot die op God gericht is, komt op hem terecht. Zijn ijver maakt hem eenzaam."}]},
+  {"title":"Trek mij eruit","ref":"Psalm 69:14-22","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Hij keert zich tot de HEER en doet een beroep op zijn trouwe liefde. Laat de diepte mij niet opslokken, bidt hij."},
+   {"k":"verse","passage":{"chapter":69,"from":17,"to":18}},
+   {"k":"text","text":"De spot heeft zijn hart gebroken. Hij zocht troost, maar vond niemand. In zijn dorst gaven ze hem zure drank."},
+   {"k":"ask","q":"Wat zocht de dichter bij mensen, maar vond hij niet?","options":["Medelijden en troost","Land en bezit","Werk en loon"],"answer":0,"reply":"De eenzaamheid maakt zijn nood nog zwaarder. Daarom klemt hij zich aan God vast."}]},
+  {"title":"Harde woorden","ref":"Psalm 69:23-29","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan vraagt de dichter God om zijn vijanden te straffen. De woorden zijn fel."},
+   {"k":"text","text":"Hij neemt niet zelf wraak, maar legt het oordeel bij God neer. De Bijbel laat zulke heftige gevoelens eerlijk zien."}]},
+  {"title":"Toch zingen","ref":"Psalm 69:30-37","icon":"heart","place":"Zion","visual":"none","beats":[
+   {"k":"text","text":"Nog steeds is hij ellendig, maar hij wil God prijzen met een lied. Dat is God liever dan een offerdier."},
+   {"k":"verse","passage":{"chapter":69,"from":34,"to":34}},
+   {"k":"text","text":"Hemel, aarde en zee mogen meedoen. God zal Sion redden en de steden van Juda opbouwen."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_69_volgorde","q":"Zet de stappen van de psalm in de goede volgorde","items":["Verdrinken in diep water","Spot vanwege zijn ijver voor God","Gebed om gered te worden","Lof en hoop voor Sion"],"exp":"De psalm gaat van de nood (2) naar de spot (8), het gebed (14) en de lof (31).","passage":{"chapter":69,"from":2,"to":37}},
+ {"t":"read","stage":"Lezen","wise":"Let op hoe eerlijk de dichter is over zijn eenzaamheid, en waar de toon verandert.","passages":[{"chapter":69,"from":14,"to":22},{"chapter":69,"from":30,"to":37}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_69_lied","kind":"Meerkeuze","q":"Wat vindt God volgens de dichter beter dan een offerdier?","options":["Een loflied met dank","Een groter offer van zilver","Een lange reis naar de tempel"],"answer":0,"exp":"Zingen en danken zijn God aangenamer dan een rund (69:31-32).","passage":{"chapter":69,"from":31,"to":32}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_69_schuld","kind":"Waar of onwaar","q":"De dichter zegt dat hij nooit iets verkeerd gedaan heeft.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij erkent dat God zijn schuld kent, al is de haat tegen hem zonder reden.","passage":{"chapter":69,"from":5,"to":6}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_69_hoop","kind":"Denkvraag","q":"Waarop bouwt de dichter zijn hoop?","options":["Op zijn eigen kracht om te zwemmen","Op de steun van zijn familie","Op Gods trouwe liefde en ontferming"],"answer":2,"exp":"Hij vraagt God om te antwoorden omdat Gods liefde goed is (69:17).","passage":{"chapter":69,"from":14,"to":17}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_69_koppel","pairs":[["Diep water","overweldigende nood"],["Schorre keel","lang en vergeefs roepen"],["Zure drank","spot in plaats van troost"]],"exp":"De beelden laten voelen hoe zwaar en eenzaam het is.","passage":{"chapter":69,"from":2,"to":22}},
+ {"t":"info","stage":"Verdieping","title":"Deze psalm bij Jezus","body":"Als Jezus de tempel reinigt, denken zijn leerlingen aan de zin over de ijver voor Gods huis. En aan het kruis krijgt Hij zure wijn te drinken.","passages":[{"book":"Johannes","chapter":2,"from":17,"to":17},{"book":"Mattheüs","chapter":27,"from":48,"to":48}]},
+ {"t":"reflect","stage":"Verdieping","q":"Waar kun jij heen met gevoelens die te zwaar of te fel zijn om aan anderen te laten zien?"}]}

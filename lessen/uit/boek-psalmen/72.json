@@ -1,0 +1,36 @@
+{"title":"Gebed voor de koning","chapter":72,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Wat is een goede koning?","body":"Deze psalm is een gebed voor een koning. Hij schetst hoe een koning regeert zoals God wil. De psalm sluit ook het tweede deel van het psalmboek af.","facts":[
+  {"icon":"crown","label":"Opschrift","value":"Boven de psalm staat de naam van Salomo"},
+  {"icon":"pray","label":"Soort lied","value":"Een gebed voor de koning"},
+  {"icon":"people","label":"Zorg","value":"Vooral voor arme en hulpeloze mensen"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_72_context","kind":"Meerkeuze","q":"Voor wie wordt in deze psalm gebeden?","options":["Voor een profeet","Voor de koning","Voor een zieke"],"answer":1,"exp":"Het eerste vers vraagt God om de koning zijn recht te geven.","passage":{"chapter":72,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 72","scenes":[
+  {"title":"Recht voor de zwakke","ref":"Psalm 72:1-4","icon":"scroll","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter vraagt God om de koning zijn eigen gevoel voor recht te geven."},
+   {"k":"text","text":"Zo kan de koning eerlijk rechtspreken. Hij redt de kinderen van arme mensen en breekt de macht van wie onderdrukt."},
+   {"k":"verse","passage":{"chapter":72,"from":4,"to":4}},
+   {"k":"ask","q":"Waar moet de koning volgens dit begin vooral voor zorgen?","options":["Voor recht voor de arme","Voor een groot paleis","Voor veel paarden en wagens"],"answer":0,"reply":"Goed koningschap wordt hier niet gemeten aan rijkdom, maar aan hoe het de zwakste gaat."}]},
+  {"title":"Als regen op het gras","ref":"Psalm 72:5-7","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Zo'n koning doet goed aan het land, zoals zachte regen op gemaaid gras."},
+   {"k":"text","text":"In zijn tijd bloeit de rechtvaardige en is er volop vrede."},
+   {"k":"verse","passage":{"chapter":72,"from":6,"to":7}}]},
+  {"title":"Koningen uit verre landen","ref":"Psalm 72:8-11","icon":"crown","place":"Sheba","visual":"none","beats":[
+   {"k":"text","text":"Zijn rijk mag zich uitstrekken van zee tot zee. Zelfs koningen van verre kusten brengen geschenken."},
+   {"k":"text","text":"Tarsis ligt ver over zee, Sheba ver in het zuiden. De dichter bedoelt: tot in de verste hoeken."},
+   {"k":"verse","passage":{"chapter":72,"from":10,"to":11}}]},
+  {"title":"Waarom zij buigen","ref":"Psalm 72:12-17","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het woord 'want' geeft de reden: de koning redt wie roept en geen helper heeft."},
+   {"k":"text","text":"Hij redt hen van bedrog en geweld. Hun leven is kostbaar in zijn ogen."},
+   {"k":"text","text":"De dichter wenst overvloed van koren en dat de naam van de koning blijft. Door hem mogen alle volken gezegend worden."},
+   {"k":"ask","q":"Waarom is het leven van arme mensen voor deze koning belangrijk?","options":["Omdat zij hem veel goud betalen","Omdat hun leven kostbaar is in zijn ogen","Omdat zij zijn soldaten moeten zijn"],"answer":1,"reply":"De koning ziet hen niet als lastig. Hij komt voor hen op tegen bedrog en geweld."}]},
+  {"title":"Lof als slot","ref":"Psalm 72:18-20","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Aan het einde gaat de lof niet naar de koning, maar naar de HEER, die alleen wonderen doet."},
+   {"k":"verse","passage":{"chapter":72,"from":18,"to":19}},
+   {"k":"text","text":"Een slotregel zegt dat hier de gebeden van David eindigen."}]}]},
+ {"t":"map","stage":"Gedachtegang","title":"Zo ver reikt de wens","focus":["Tarsis","Sheba"],"notes":{"Tarsis":"Een ver land over zee, in het westen","Sheba":"Een rijk ver in het zuiden, bekend om goud"},"tasks":[{"q":"Tik het rijk in het zuiden aan dat bekend was om zijn goud","place":"Sheba","exp":"Sheba ligt ver in het zuiden. De psalm noemt het goud uit Sheba (72:15)."}]},
+ {"t":"read","stage":"Lezen","wise":"Tel hoe vaak arme en hulpeloze mensen voorkomen. Dat zegt veel over deze koning.","passages":[{"chapter":72,"from":1,"to":19}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_72_lof","kind":"Meerkeuze","q":"Wie doet volgens het slot alleen wonderen?","options":["De zoon van de koning","De koning van Sheba","De HEER, de God van Israël"],"answer":2,"exp":"Het slot prijst de HEER, die alleen wonderen doet (72:18).","passage":{"chapter":72,"from":18,"to":18}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_72_kern","kind":"Denkvraag","q":"Wat maakt de koning in dit gebed groot?","options":["Dat hij recht doet en de zwakke redt","Dat hij meer goud heeft dan wie ook","Dat hij nooit naar God hoeft te vragen"],"answer":0,"exp":"De buigende koningen worden verbonden met zijn zorg voor de hulpeloze (72:11-12).","passage":{"chapter":72,"from":11,"to":14}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_72_koppel","pairs":[["Regen op het gras","weldaad voor het land"],["Verre koningen","een groot rijk"],["Wie geen helper heeft","wie de koning redt"]],"exp":"De psalm beschrijft de goede koning met beelden van zegen, grootte en zorg.","passage":{"chapter":72,"from":6,"to":12}},
+ {"t":"info","stage":"Verdieping","title":"Een wens die verder reikt","body":"Geen koning van Israël heeft dit ideaal helemaal waargemaakt. Veel christenen lezen de psalm daarom ook als een verlangen dat in Jezus, de Messias, zijn volle vervulling krijgt."},
+ {"t":"reflect","stage":"Verdieping","q":"Wat zou jij vragen voor mensen die nu leiding geven, als je naar deze psalm kijkt?"}]}

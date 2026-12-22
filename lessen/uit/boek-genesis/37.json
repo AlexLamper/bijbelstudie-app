@@ -1,5 +1,5 @@
 {"title":"Jozef en zijn dromen","chapter":37,"book":"Genesis","steps":[
- {"t":"info","stage":"Context","title":"Een nieuw hoofdpersoon","body":"Jakob, ook Israël genoemd, woont in Kanaän. Nu komt zijn zoon Jozef naar voren, het eerste kind van Rachel. De spanning in het grote gezin loopt hoog op.","facts":[
+ {"t":"info","stage":"Context","title":"Een nieuwe hoofdpersoon","body":"Jakob, ook Israël genoemd, woont in Kanaän. Nu komt zijn zoon Jozef naar voren, het eerste kind van Rachel. De spanning in het grote gezin loopt hoog op.","facts":[
   {"icon":"people","label":"Jozef","value":"Een zoon van zeventien jaar die de schapen hoedt"},
   {"icon":"family","label":"De broers","value":"Zonen van Jakob bij verschillende moeders"},
   {"icon":"bed","label":"Dromen","value":"In Genesis kunnen dromen iets over de toekomst zeggen"}]},
@@ -22,10 +22,10 @@
    {"k":"text","text":"De broers hoeden de kudde ver van huis. Jakob stuurt Jozef om te kijken hoe het gaat. Jozef vindt hen bij Dothan."},
    {"k":"text","text":"Ze zien hem aankomen en willen hem doden. Ruben houdt dat tegen. Hij stelt voor Jozef in een put te gooien, om hem later te redden."},
    {"k":"text","text":"Ze trekken Jozef het mooie kleed uit en gooien hem in een lege put zonder water."},
-   {"k":"ask","q":"Wat wil Ruben eigenlijk?","options":["Jozef later redden en bij zijn vader brengen","Jozef zelf aan kooplieden verkopen","Het kleed voor zichzelf houden"],"answer":0,"reply":"Ruben durft niet openlijk tegen zijn broers in te gaan, maar wil Jozefs leven sparen."}]},
+   {"k":"ask","q":"Wat wil Ruben eigenlijk?","options":["Jozef later redden en bij zijn vader brengen","Jozef zelf aan kooplieden verkopen","Het kleed voor zichzelf houden"],"answer":0,"reply":"Ruben spreekt tegen het doden en heeft een plan om Jozefs leven te redden."}]},
   {"title":"Verkocht","ref":"Genesis 37:25-36","icon":"road","place":"Egypte","visual":"none","beats":[
    {"k":"text","text":"Terwijl de broers eten, komen er kooplieden langs op weg naar Egypte. Juda stelt voor Jozef te verkopen in plaats van te doden. Zo gebeurt het."},
-   {"k":"text","text":"De broers dopen het kleed in geitenbloed en laten het aan hun vader zien. Jakob denkt dat een wild dier Jozef heeft gedood."},
+   {"k":"text","text":"De broers dopen het kleed in geitenbloed en laten het aan hun vader zien. Jakob denkt dat een wild dier Jozef heeft gedood. Zoals hij zelf zijn vader misleidde met kleren en een geit, wordt hij nu misleid."},
    {"k":"verse","passage":{"chapter":37,"from":34,"to":35}},
    {"k":"text","text":"Ondertussen wordt Jozef in Egypte verkocht aan Potifar, een dienaar van de farao."}]}]},
  {"t":"map","stage":"Verhaallijn","title":"Van huis naar Egypte","focus":["Dal van Hebron","Sichem","Dothan","Egypte"],"notes":{"Dal van Hebron":"Hiervandaan stuurt Jakob zijn zoon op weg (37:14).","Sichem":"Daar zoekt Jozef eerst zijn broers (37:14).","Dothan":"Hier vindt hij hen en wordt hij in de put gegooid (37:17-24).","Egypte":"Hier wordt Jozef als slaaf verkocht (37:36)."},"tasks":[
@@ -37,5 +37,5 @@
  {"t":"mc","stage":"Begrip","id":"boek-genesis_37_kleed","kind":"Denkvraag","q":"Waarom doet het bedrog met het kleed aan Jakobs eigen leven denken?","options":["Ook hij misleidde zijn vader met kleren en een geit","Ook hij werd vroeger in een put gegooid","Ook hij droomde over korenbundels"],"answer":0,"exp":"In hoofdstuk 27 bedroog Jakob Izak met de kleren van Ezau en vellen van geiten. Nu wordt hijzelf misleid.","passage":{"chapter":37,"from":31,"to":33}},
  {"t":"mc","stage":"Begrip","id":"boek-genesis_37_waar","kind":"Waar of onwaar","q":"Jakob weet dat zijn zonen Jozef hebben verkocht.","options":["Waar","Onwaar"],"answer":1,"exp":"Jakob denkt dat een wild dier Jozef heeft verscheurd (37:33).","passage":{"chapter":37,"from":33,"to":33}},
  {"t":"match","stage":"Begrip","id":"boek-genesis_37_koppel","pairs":[["Ruben","wil Jozef redden"],["Juda","stelt voor hem te verkopen"],["Potifar","koopt Jozef in Egypte"]],"exp":"Dit staat in de verzen 22, 26-27 en 36.","passage":{"chapter":37,"from":22,"to":36}},
- {"t":"info","stage":"Verdieping","title":"Het verhaal is nog niet af","body":"God wordt in dit hoofdstuk niet genoemd als handelende. Later, in de toespraak van Stefanus, klinkt dat God met Jozef was, ook nadat zijn broers hem hadden verkocht.","passages":[{"book":"Handelingen","chapter":7,"from":9,"to":10}]},
+ {"t":"info","stage":"Verdieping","title":"Het verhaal is nog niet af","body":"In dit hoofdstuk wordt God niet genoemd. Later, in de toespraak van Stefanus, klinkt dat God met Jozef was, ook nadat zijn broers hem hadden verkocht.","passages":[{"book":"Handelingen","chapter":7,"from":9,"to":10}]},
  {"t":"reflect","stage":"Verdieping","q":"Voortrekken en jaloezie breken dit gezin open. Waar zie jij hoe jaloezie iets kapot kan maken?"}]}

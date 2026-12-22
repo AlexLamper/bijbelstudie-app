@@ -1,0 +1,37 @@
+{"title":"Goed voor allen","chapter":145,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een loflied op alfabet","body":"Deze psalm vraagt niets. Hij prijst God van begin tot eind. In het Hebreeuws beginnen de regels op volgorde met de letters van het alfabet.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Een lofzang van David, staat erboven"},
+  {"icon":"book","label":"Alfabet","value":"Een hulp om te onthouden, en een beeld van volledige lof"},
+  {"icon":"crown","label":"Onderwerp","value":"God als Koning"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_145_context","kind":"Meerkeuze","q":"Wat is bijzonder aan de opbouw van deze psalm?","options":["De regels volgen de letters van het alfabet","Elke regel begint met hetzelfde woord","De psalm bestaat alleen uit vragen"],"answer":0,"exp":"Zo'n lied gaat als het ware van A tot Z. Alles wordt gebruikt om God te prijzen.","passage":{"chapter":145,"from":1,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 145","scenes":[
+  {"title":"Elke dag opnieuw","ref":"Psalm 145:1-3","icon":"calendar","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter spreekt God aan als zijn Koning. Hij wil Hem elke dag prijzen, voor altijd."},
+   {"k":"verse","passage":{"chapter":145,"from":3,"to":3}},
+   {"k":"text","text":"Gods grootheid is niet te doorgronden. Dat wil zeggen: je raakt er nooit helemaal achter."}]},
+  {"title":"Doorvertellen","ref":"Psalm 145:4-7","icon":"family","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De lof blijft niet bij een mens. De ene generatie vertelt de volgende wat God gedaan heeft."},
+   {"k":"verse","passage":{"chapter":145,"from":4,"to":4}},
+   {"k":"text","text":"Ze spreken over zijn macht en zijn daden, en juichen over zijn goedheid."},
+   {"k":"ask","q":"Hoe blijft de kennis over God volgens de dichter bestaan?","options":["Door die goed te verbergen","Doordat ouderen en jongeren erover vertellen","Doordat alleen de koning ervan weet"],"answer":1,"reply":"Elke generatie geeft het door aan de volgende."}]},
+  {"title":"Genadig en geduldig","ref":"Psalm 145:8-9","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu noemt de dichter wie God is. Hij is genadig, vol medelijden, geduldig en rijk in trouwe liefde."},
+   {"k":"verse","passage":{"chapter":145,"from":8,"to":9}},
+   {"k":"text","text":"Zijn goedheid is er voor iedereen. Hij ontfermt zich over alles wat Hij gemaakt heeft."}]},
+  {"title":"Een Koning die bukt","ref":"Psalm 145:13-16","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Gods koningschap houdt nooit op. Maar deze Koning let juist op wie omvalt."},
+   {"k":"text","text":"Wie gebukt gaat onder zorgen, helpt Hij overeind."},
+   {"k":"verse","passage":{"chapter":145,"from":15,"to":16}},
+   {"k":"ask","q":"Welk beeld gebruikt de psalm voor Gods zorg voor wat leeft?","options":["Hij sluit zijn voorraad goed af","Hij stuurt ieder zelf op zoek","Hij opent zijn hand en geeft genoeg"],"answer":2,"reply":"Alle ogen zijn op Hem gericht, en Hij geeft voedsel op de juiste tijd."}]},
+  {"title":"Dichtbij wie roept","ref":"Psalm 145:17-21","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God is dichtbij ieder die Hem eerlijk aanroept. Hij hoort hun hulpgeroep en redt."},
+   {"k":"verse","passage":{"chapter":145,"from":18,"to":18}},
+   {"k":"text","text":"Hij bewaart wie Hem liefhebben. Wie kwaad blijft doen, houdt geen stand."},
+   {"k":"text","text":"De psalm eindigt zoals hij begon: met lof. Nu hoort alles wat leeft mee te doen."}]}]},
+ {"t":"read","stage":"Lezen","wise":"Lees deze verzen en let op het woord 'al' of 'allen'. Voor wie is God goed?","passages":[{"chapter":145,"from":8,"to":19}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_145_vraag","kind":"Waar of onwaar","q":"In Psalm 145 klaagt de dichter over vijanden en vraagt hij om redding.","options":["Waar","Onwaar"],"answer":1,"exp":"Het lied is een en al lof. Het vraagt niets en klaagt niet.","passage":{"chapter":145,"from":1,"to":3}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_145_nabij","kind":"Meerkeuze","q":"Voor wie is God dichtbij?","options":["Alleen voor koningen en priesters","Voor ieder die Hem oprecht aanroept","Voor wie nooit fouten maakt"],"answer":1,"exp":"Het gaat om aanroepen in waarheid, dus eerlijk en gemeend (145:18).","passage":{"chapter":145,"from":18,"to":18}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_145_koning","kind":"Denkvraag","q":"Wat valt op aan deze Koning?","options":["Hij kijkt alleen naar de sterken","Zijn macht duurt maar een mensenleven","Hij is groot en helpt toch wie gevallen is"],"answer":2,"exp":"Zijn rijk is eeuwig (13) en Hij richt op wie gebogen is (14).","passage":{"chapter":145,"from":13,"to":14}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_145_koppel","pairs":[["Genadig","geeft wat niet verdiend is"],["Lankmoedig","heeft veel geduld"],["Rechtvaardig","doet wat goed en eerlijk is"]],"exp":"Met deze woorden beschrijft de dichter wie God is (8 en 17).","passage":{"chapter":145,"from":8,"to":17}},
+ {"t":"info","stage":"Verdieping","title":"Woorden van ver terug","body":"Vers 8 lijkt sterk op wat God zelf tegen Mozes zei op de berg Sinaï. Israël heeft die woorden steeds opnieuw herhaald.","passages":[{"book":"Exodus","chapter":34,"from":6,"to":6}]},
+ {"t":"reflect","stage":"Verdieping","q":"Wat zou jij aan iemand van een andere generatie willen vertellen over iets goeds dat je hebt meegemaakt?"}]}

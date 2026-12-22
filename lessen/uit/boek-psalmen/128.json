@@ -1,0 +1,29 @@
+{"title":"Zegen aan tafel","chapter":128,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Geluk in het gewone leven","body":"Na Psalm 127 gaat het weer over werk en gezin. Deze psalm schildert hoe zegen er in het dagelijks leven uit kan zien. Het is een wens en een lied, geen rekensom.","facts":[
+  {"icon":"heart","label":"De HEER vrezen","value":"Ontzag voor God hebben en rekening met Hem houden"},
+  {"icon":"food","label":"Wijnstok en olijfboom","value":"Bekende planten in Israël, teken van overvloed"},
+  {"icon":"road","label":"Opschrift","value":"Een lied van de opgang"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_128_context","kind":"Meerkeuze","q":"Wat betekent 'de HEER vrezen'?","options":["Zo bang zijn dat je wegrent","Ontzag voor Hem hebben en met Hem rekenen","Twijfelen of God wel bestaat"],"answer":1,"exp":"Het is eerbied die je manier van leven bepaalt.","passage":{"chapter":128,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 128","scenes":[
+  {"title":"Wie gelukkig is","ref":"Psalm 128:1","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De psalm noemt ieder gelukkig die ontzag heeft voor de HEER."},
+   {"k":"text","text":"Dat ontzag blijft niet in het hoofd. Je ziet het aan de weg die iemand gaat: hij leeft zoals God wil."},
+   {"k":"verse","passage":{"chapter":128,"from":1,"to":1}}]},
+  {"title":"Werk en huis","ref":"Psalm 128:2-4","icon":"food","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Zo iemand mag eten van het werk van zijn handen. Dat was niet vanzelf: een vijand of droogte kon alles afnemen."},
+   {"k":"text","text":"Zijn vrouw is als een vruchtbare wijnstok in huis, zijn kinderen als jonge olijfbomen rond de tafel."},
+   {"k":"verse","passage":{"chapter":128,"from":3,"to":3}},
+   {"k":"ask","q":"Wat drukken de wijnstok en de olijfboompjes uit?","options":["Leven, groei en vreugde in het gezin","Dat het gezin van de akker moet leven","Dat de kinderen ver weg gaan wonen"],"answer":0,"reply":"Het zijn beelden van iets dat bloeit en toekomst heeft."}]},
+  {"title":"Zegen uit Sion","ref":"Psalm 128:5-6","icon":"mountain","place":"Zion","visual":"photo","beats":[
+   {"k":"text","text":"Dan wordt de wens ruimer. De HEER zegene je vanuit Sion, de plek waar zijn tempel staat."},
+   {"k":"text","text":"Het geluk van een gezin staat niet los van de stad en het volk. Wie gezegend is, hoopt ook Jeruzalem in voorspoed te zien."},
+   {"k":"ask","q":"Waar gaat de wens aan het eind ook over?","options":["Alleen over een volle voorraadschuur","Over roem bij de buurvolken","Over het goede voor Jeruzalem en vrede voor Israël"],"answer":2,"reply":"De zegen begint aan tafel en reikt tot het hele volk."},
+   {"k":"verse","passage":{"chapter":128,"from":5,"to":6}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_128_volgorde","q":"Zet de gedachten van de psalm in de goede volgorde","items":["Gelukkig wie de HEER vreest","Eten van eigen werk","Een gezin rond de tafel","Zegen voor stad en volk"],"exp":"De kring wordt steeds wijder: de mens, zijn werk, zijn huis en zijn volk.","passage":{"chapter":128,"from":1,"to":6}},
+ {"t":"read","stage":"Lezen","wise":"Lees de psalm en let op hoe de kring van zegen steeds groter wordt.","passages":[{"chapter":128,"from":1,"to":6}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_128_bron","kind":"Meerkeuze","q":"Van wie komt de zegen in deze psalm?","options":["Van de koning","Van de HEER","Van de voorouders"],"answer":1,"exp":"De psalm wenst dat de HEER zegent uit Sion.","passage":{"chapter":128,"from":4,"to":5}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_128_later","kind":"Meerkeuze","q":"Welke wens gaat over de toekomst?","options":["Dat je de kinderen van je kinderen mag zien","Dat je nooit meer hoeft te werken","Dat je in een ander land gaat wonen"],"answer":0,"exp":"Kleinkinderen zien betekent een lang en goed leven.","passage":{"chapter":128,"from":6,"to":6}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_128_breed","kind":"Denkvraag","q":"Waarom eindigt een lied over een gezin met heel Israël?","options":["Omdat persoonlijk geluk en het welzijn van het volk samenhangen","Omdat gezinnen er eigenlijk niet toe doen","Omdat de dichter van onderwerp is vergeten te wisselen"],"answer":0,"exp":"De zegen komt uit Sion en blijft niet binnen de muren van een huis.","passage":{"chapter":128,"from":5,"to":6}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_128_koppel","pairs":[["Werk van je handen","genoeg te eten"],["Wijnstok","de vrouw in huis"],["Olijfboompjes","de kinderen"]],"exp":"Zo tekent de psalm een gezegend huis.","passage":{"chapter":128,"from":2,"to":3}},
+ {"t":"info","stage":"Verdieping","title":"Niet ieders leven ziet er zo uit","body":"De psalm noemt goede gaven, maar belooft niet dat elke gelovige een gezin of voorspoed krijgt. Andere psalmen klagen juist dat het goede mensen slecht gaat. Die eerlijkheid hoort ook bij het psalmboek."},
+ {"t":"reflect","stage":"Verdieping","q":"Voor welke gewone, goede dingen in jouw leven kun je dankbaar zijn?"}]}

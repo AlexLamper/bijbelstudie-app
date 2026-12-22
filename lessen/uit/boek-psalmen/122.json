@@ -1,0 +1,31 @@
+{"title":"Vrede voor Jeruzalem","chapter":122,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Aankomen in de stad","body":"Jeruzalem is voor Israël de stad van de tempel en van de koningen uit Davids familie. Deze psalm bezingt de blijdschap om daar te zijn.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van David"},
+  {"icon":"house","label":"Huis van de HEER","value":"De plek waar Israël God ontmoet en aanbidt"},
+  {"icon":"people","label":"Stammen","value":"De familiegroepen waaruit het volk Israël bestaat"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_122_context","kind":"Meerkeuze","q":"Wat zijn de stammen van Israël?","options":["De poorten van de stad","De familiegroepen van het volk","De bomen rond de tempel"],"answer":1,"exp":"Het hele volk, verdeeld in stammen, komt in Jeruzalem samen.","passage":{"chapter":122,"from":4,"to":4}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 122","scenes":[
+  {"title":"Een blijde uitnodiging","ref":"Psalm 122:1-2","icon":"road","place":"Jeruzalem","visual":"photo","beats":[
+   {"k":"text","text":"De dichter is blij toen mensen tegen hem zeiden: we gaan naar het huis van de HEER."},
+   {"k":"text","text":"Nu is het zover. Hun voeten staan binnen de poorten van Jeruzalem."},
+   {"k":"verse","passage":{"chapter":122,"from":1,"to":2}}]},
+  {"title":"Een stad die verbindt","ref":"Psalm 122:3-5","icon":"crowd","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Jeruzalem is dicht en hecht gebouwd. De stammen komen er samen om de naam van de HEER te danken."},
+   {"k":"text","text":"Er staan ook tronen voor de rechtspraak, van het koningshuis van David. Hier wordt dus aanbeden en recht gedaan."},
+   {"k":"ask","q":"Wat gebeurt er volgens de psalm in Jeruzalem?","options":["Het volk dankt God en er wordt recht gesproken","De stammen houden er wedstrijden met elkaar","Vreemde koningen verdelen er het land"],"answer":0,"reply":"Aanbidding en eerlijk recht horen bij elkaar in deze stad."}]},
+  {"title":"Bid om vrede","ref":"Psalm 122:6-7","icon":"dove","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan roept de dichter op: bid om vrede voor Jeruzalem. Wie van de stad houdt, wens hij het goede."},
+   {"k":"text","text":"Vrede is in het Hebreeuws 'sjalom'. Dat is meer dan geen oorlog: het betekent dat het in alles goed gaat."},
+   {"k":"verse","passage":{"chapter":122,"from":6,"to":7}},
+   {"k":"ask","q":"Wat betekent vrede hier?","options":["Alleen dat er geen lawaai is","Dat ieder zich nergens meer om bekommert","Dat het in alle opzichten goed gaat"],"answer":2,"reply":"Het woord sjalom gaat over heelheid en welzijn."}]},
+  {"title":"Niet voor zichzelf alleen","ref":"Psalm 122:8-9","icon":"family","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter geeft twee redenen. Hij doet dit voor zijn broeders en vrienden."},
+   {"k":"text","text":"En hij doet het voor het huis van de HEER. Daarom zoekt hij het goede voor de stad."},
+   {"k":"verse","passage":{"chapter":122,"from":8,"to":9}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_122_volgorde","q":"Zet de gedachten van de psalm in de goede volgorde","items":["Blij om op weg te gaan","Staan in de poorten","Een oproep om vrede te bidden","Vrede wensen om vrienden en tempel"],"exp":"Van vertrek (1) en aankomst (2) gaat de psalm naar gebed (6) en de redenen ervoor (8-9).","passage":{"chapter":122,"from":1,"to":9}},
+ {"t":"read","stage":"Lezen","wise":"Lees de psalm en let op het verschil tussen wat de dichter ziet en wat hij wenst.","passages":[{"chapter":122,"from":1,"to":9}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_122_blij","kind":"Meerkeuze","q":"Waar is de dichter in het begin blij om?","options":["Om samen naar het huis van de HEER te gaan","Om een overwinning op zijn vijanden","Om een nieuw huis in de stad"],"answer":0,"exp":"De uitnodiging om mee te gaan maakt hem blij.","passage":{"chapter":122,"from":1,"to":1}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_122_samen","kind":"Denkvraag","q":"Wat leert deze psalm over geloven en anderen?","options":["Geloof is iets wat je alleen moet houden","De dichter deelt de vreugde en zoekt ook het goede voor anderen","Alleen de koning mag voor de stad bidden"],"answer":1,"exp":"Hij gaat samen op weg en bidt om zijn broeders en vrienden.","passage":{"chapter":122,"from":6,"to":9}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_122_koppel","pairs":[["Poorten","de stad binnenkomen"],["Tronen","rechtspraak"],["Huis van de HEER","God danken"]],"exp":"De psalm noemt wat de stad bijzonder maakt.","passage":{"chapter":122,"from":2,"to":5}},
+ {"t":"info","stage":"Verdieping","title":"Samen optrekken","body":"De wet van Mozes vraagt de mannen van Israël om bij drie grote feesten voor de HEER te verschijnen, op de plaats die Hij kiest. Later is dat Jeruzalem. Zo'n reis deed men vaak samen.","passages":[{"book":"Deuteronomium","chapter":16,"from":16,"to":16}]},
+ {"t":"reflect","stage":"Verdieping","q":"Voor welke plaats of groep mensen zou jij om vrede willen bidden?"}]}

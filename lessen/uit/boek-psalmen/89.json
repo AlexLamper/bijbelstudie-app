@@ -1,0 +1,34 @@
+{"title":"De belofte aan David, en de vraag","chapter":89,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een lange psalm met een breuk","body":"Eerst bezingt de dichter Gods trouw en de belofte aan koning David. Dan blijkt dat de koning verslagen is. Hoe past dat bij elkaar? Daarmee eindigt deel 3 van de Psalmen.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat Ethan, de Ezrahiet"},
+  {"icon":"crown","label":"Verbond","value":"Een vaste belofte van God aan David"},
+  {"icon":"question","label":"Spanning","value":"De werkelijkheid lijkt tegen de belofte in te gaan"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_89_context","kind":"Meerkeuze","q":"Wat had God volgens deze psalm aan David beloofd?","options":["Dat hij nooit een vijand zou zien","Dat zijn nageslacht en troon zouden blijven","Dat hij zelf de zee zou maken"],"answer":1,"exp":"God zweert dat Hij Davids nageslacht en troon bevestigt (89:4-5).","passage":{"chapter":89,"from":4,"to":5}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 89","scenes":[
+  {"title":"Zingen van trouw","ref":"Psalm 89:2-19","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter wil altijd zingen over Gods liefde en trouw. Niemand in de hemel is aan Hem gelijk."},
+   {"k":"text","text":"God heerst over de woeste zee en heeft hemel en aarde gemaakt. Recht is het fundament van zijn troon."},
+   {"k":"verse","passage":{"chapter":89,"from":15,"to":15}}]},
+  {"title":"De gekozen koning","ref":"Psalm 89:20-38","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan haalt de dichter Gods woorden aan. God heeft David uit het volk gekozen en met olie gezalfd als koning."},
+   {"k":"text","text":"David mag God zijn Vader noemen. Als zijn kinderen Gods wet verlaten, worden zij gestraft, maar het verbond blijft."},
+   {"k":"verse","passage":{"chapter":89,"from":34,"to":35}},
+   {"k":"ask","q":"Wat gebeurt er volgens de belofte als Davids nakomelingen ongehoorzaam zijn?","options":["God straft, maar neemt zijn trouw niet weg","God vergeet David voorgoed","Er gebeurt helemaal niets"],"answer":0,"reply":"Er zijn gevolgen, maar Gods belofte zelf trekt Hij niet in."}]},
+  {"title":"Maar nu","ref":"Psalm 89:39-46","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Plotseling slaat de toon om. De dichter zegt tegen God: U hebt uw gezalfde verworpen."},
+   {"k":"text","text":"De kroon ligt op de grond, de muren zijn doorbroken en de vijanden zijn blij. De koning is met schaamte bedekt."},
+   {"k":"verse","passage":{"chapter":89,"from":39,"to":40}},
+   {"k":"ask","q":"Waarom is de dichter zo in verwarring?","options":["Hij is de belofte helemaal vergeten","Wat hij ziet, lijkt niet te kloppen met Gods belofte","De koning is te machtig geworden"],"answer":1,"reply":"God beloofde een blijvende troon, maar de koning is verslagen. Die botsing legt hij aan God voor."}]},
+  {"title":"Hoe lang nog?","ref":"Psalm 89:47-53","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter vraagt hoe lang God zich nog verbergt. Het leven van een mens is kort en ieder moet sterven."},
+   {"k":"text","text":"Hij vraagt waar Gods liefde van vroeger is, en of God denkt aan de spot die zijn dienaren treft."},
+   {"k":"verse","passage":{"chapter":89,"from":53,"to":53}},
+   {"k":"text","text":"Die laatste lofprijzing sluit het derde deel van het psalmboek af."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_89_volgorde","q":"Zet de grote stukken in de goede volgorde","items":["Lof op Gods macht en trouw","De belofte aan David","De nederlaag van de koning","De vraag hoe lang nog"],"exp":"Eerst het grote vertrouwen, daarna de botsing met wat er gebeurt.","passage":{"chapter":89,"from":1,"to":53}},
+ {"t":"read","stage":"Lezen","wise":"Let op het woordje 'maar' bij vers 39: daar draait het lied.","passages":[{"chapter":89,"from":27,"to":46}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_89_trouw","kind":"Denkvraag","q":"Waarom begint de dichter zo uitvoerig over Gods trouw, voor hij klaagt?","options":["Zo kan hij God aanspreken op zijn eigen belofte","Zo vult hij de tijd tot de vijand weg is","Zo laat hij zien dat hij niets te klagen heeft"],"answer":0,"exp":"Omdat God trouw is en iets heeft beloofd, durft hij zijn vraag te stellen (89:50).","passage":{"chapter":89,"from":50,"to":50}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_89_waar","kind":"Waar of onwaar","q":"De psalm lost de vraag over de verslagen koning aan het eind helemaal op.","options":["Waar","Onwaar"],"answer":1,"exp":"De vraag blijft open. Wel eindigt het met lof (89:47-53).","passage":{"chapter":89,"from":47,"to":53}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_89_vader","kind":"Meerkeuze","q":"Hoe mag de gekozen koning God volgens de belofte noemen?","options":["Zijn vijand","Zijn knecht","Zijn Vader"],"answer":2,"exp":"De koning zal God zijn Vader en de rots van zijn redding noemen (89:27).","passage":{"chapter":89,"from":27,"to":27}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_89_koppel","pairs":[["Gezalfd met olie","David gekozen als koning"],["Kroon op de grond","de koning is vernederd"],["Als de zon","de troon zou blijven"]],"exp":"De beelden tonen de belofte en de breuk.","passage":{"chapter":89,"from":21,"to":40}},
+ {"t":"info","stage":"Verdieping","title":"Van David naar Jezus","body":"God doet de belofte aan David via de profeet Natan. Het Nieuwe Testament zegt dat Jezus de troon van David ontvangt. Zo lezen christenen een antwoord op de open vraag van deze psalm.","passages":[{"book":"2 Samuël","chapter":7,"from":16,"to":16},{"book":"Lukas","chapter":1,"from":32,"to":33}]},
+ {"t":"reflect","stage":"Verdieping","q":"Wat doe je als wat je ziet niet past bij wat je hoopte?"}]}

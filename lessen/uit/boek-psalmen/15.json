@@ -33,11 +33,11 @@
    "kind": "Meerkeuze",
    "q": "Met welke vraag begint deze psalm?",
    "options": [
-    "Wie mag bij God in zijn tent komen?",
     "Wie is de sterkste in het leger?",
-    "Wie heeft de tempel gebouwd?"
+    "Wie heeft de tempel gebouwd?",
+    "Wie mag bij God in zijn tent komen?"
    ],
-   "answer": 0,
+   "answer": 2,
    "exp": "David vraagt wie te gast mag zijn bij God.",
    "passage": {
     "chapter": 15,
@@ -140,7 +140,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Hij leent niet uit om rijk te worden van de nood van een ander. Woeker is veel te hoge rente."
+       "text": "Hij leent zijn geld niet uit om te verdienen aan de nood van een ander. De wet van Mozes verbiedt rente van een arme volksgenoot."
       },
       {
        "k": "text",
@@ -186,14 +186,14 @@
    "stage": "Begrip",
    "id": "boek-psalmen_15_woeker",
    "kind": "Meerkeuze",
-   "q": "Wat is woeker?",
+   "q": "Wat leert vers 5 over het uitlenen van geld?",
    "options": [
-    "Een lied voor de tempel",
-    "Veel te hoge rente vragen",
-    "Een offer van graan"
+    "Je mag alleen aan familie iets lenen",
+    "Je verdient niet aan de nood van een ander",
+    "Je moet al je geld aan de tempel geven"
    ],
    "answer": 1,
-   "exp": "Wie woeker vraagt, verdient aan de nood van een ander.",
+   "exp": "Wie rente vraagt aan iemand in nood, maakt die ander nog armer.",
    "passage": {
     "chapter": 15,
     "from": 5,
@@ -232,7 +232,7 @@
      "trouw, ook bij nadeel"
     ],
     [
-     "Geschenk",
+     "Steekpenningen",
      "omkoping die hij weigert"
     ]
    ],

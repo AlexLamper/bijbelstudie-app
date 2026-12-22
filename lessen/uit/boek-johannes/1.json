@@ -77,11 +77,7 @@
    ],
    "answer": 1,
    "exp": "Aan het eind van het boek zegt de schrijver dit zelf: hij wil dat lezers geloven en zo leven hebben.",
-   "passage": {
-    "chapter": 1,
-    "from": 12,
-    "to": 12
-   }
+   "passage": {"chapter":20,"from":31,"to":31}
   },
   {
    "t": "journey",
@@ -158,7 +154,7 @@
       },
       {
        "k": "text",
-       "text": "Hij zegt eerlijk dat hij niet de Christus is. Hij is een stem die de weg voor de Heer klaarmaakt, zoals Jesaja zei."
+       "text": "Hij zegt eerlijk dat hij niet de Christus is. Hij is een stem die roept: maak de weg voor de Heer klaar. Zo had Jesaja het gezegd."
       },
       {
        "k": "text",

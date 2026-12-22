@@ -1,0 +1,35 @@
+{"title":"Een veilige burcht","chapter":46,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Als alles schudt","body":"Dit lied tekent een wereld die wankelt: de aarde beeft, zeeën bruisen en volken voeren oorlog. Daartegenover staat God als veilige plek.","facts":[
+  {"icon":"house","label":"Toevlucht","value":"Een plek waar je heen vlucht om veilig te zijn"},
+  {"icon":"people","label":"Van wie","value":"Een lied van de zonen van Korach"},
+  {"icon":"crown","label":"HEER van de legermachten","value":"Een naam die Gods grote macht uitdrukt"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_46_context","kind":"Meerkeuze","q":"Wat is een toevlucht?","options":["Een lange reis naar een ver land","Een plek waar je veilig kunt schuilen","Een wapen om mee te vechten"],"answer":1,"exp":"Zo'n plek zoek je als er gevaar is. Zo noemt de psalm God.","passage":{"chapter":46,"from":2,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 46","scenes":[
+  {"title":"Niet bang, ook dan niet","ref":"Psalm 46:2-4","icon":"mountain","place":null,"visual":"none","beats":[
+   {"k":"verse","passage":{"chapter":46,"from":2,"to":2}},
+   {"k":"text","text":"Omdat God helpt, hoeven de zangers niet bang te zijn. Zelfs niet als de aarde verschuift en bergen in zee zakken."},
+   {"k":"text","text":"Het zijn beelden voor het ergste wat je kunt bedenken: niets staat meer vast."}]},
+  {"title":"Een stille rivier","ref":"Psalm 46:5-6","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Na de woeste zee komt heel ander water: een rivier met beken die de stad van God blij maken."},
+   {"k":"text","text":"God woont midden in die stad. Daarom wankelt zij niet, en Hij helpt haar bij het aanbreken van de morgen."},
+   {"k":"ask","q":"Waarom wankelt de stad niet?","options":["Omdat God in haar midden is","Omdat haar muren heel dik zijn","Omdat de zee ver weg is"],"answer":0,"reply":"De veiligheid zit niet in stenen, maar in Gods aanwezigheid."}]},
+  {"title":"Een stem die klinkt","ref":"Psalm 46:7-8","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Volken razen en koninkrijken wankelen. God hoeft alleen zijn stem te laten horen en de aarde smelt."},
+   {"k":"verse","passage":{"chapter":46,"from":8,"to":8}},
+   {"k":"text","text":"Deze zin is een refrein. Hij komt aan het eind nog een keer."}]},
+  {"title":"Einde aan de oorlog","ref":"Psalm 46:9-10","icon":"dove","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De zangers nodigen uit om te komen kijken naar wat de HEER doet."},
+   {"k":"text","text":"Hij laat oorlogen ophouden tot aan het einde van de aarde. Hij breekt bogen en speren en verbrandt wagens."},
+   {"k":"ask","q":"Wat doet God met de wapens?","options":["Hij deelt ze uit aan zijn volk","Hij maakt ze stuk","Hij bewaart ze in de tempel"],"answer":1,"reply":"Het doel van zijn optreden is dat de oorlog stopt."}]},
+  {"title":"Laat los","ref":"Psalm 46:11-12","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu spreekt God zelf. Hij zegt: houd op, en weet dat Ik God ben."},
+   {"k":"verse","passage":{"chapter":46,"from":11,"to":11}},
+   {"k":"text","text":"Daarna klinkt nog eens het refrein: de HEER is met ons."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_46_volgorde","q":"Zet de beelden in de goede volgorde","items":["Bergen die in zee zakken","Een rivier in de stad van God","Wapens die worden gebroken","God zegt: weet dat Ik God ben"],"exp":"Van chaos naar rust in de stad, dan vrede en Gods eigen woord.","passage":{"chapter":46,"from":3,"to":11}},
+ {"t":"read","stage":"Lezen","wise":"Zet het bruisende water van het begin naast de rivier in de stad.","passages":[{"chapter":46,"from":2,"to":12}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_46_spreekt","kind":"Meerkeuze","q":"Wie zegt in de psalm: weet dat Ik God ben?","options":["De koning van een vreemd volk","De zangers van de tempel","God zelf"],"answer":2,"exp":"Aan het slot neemt God het woord.","passage":{"chapter":46,"from":11,"to":11}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_46_waar","kind":"Waar of onwaar","q":"De psalm belooft dat er nooit iets schokkends zal gebeuren.","options":["Waar","Onwaar"],"answer":1,"exp":"De aarde beeft en volken razen. De troost is dat God dan bij zijn volk is.","passage":{"chapter":46,"from":3,"to":7}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_46_laataf","kind":"Denkvraag","q":"Wat vraagt 'laat af' of 'wees stil' van de hoorder?","options":["Ophouden met alles zelf willen beheersen","Nooit meer een woord zeggen","De stad verlaten en ergens anders wonen"],"answer":0,"exp":"Het is een oproep om te stoppen en te erkennen wie God is.","passage":{"chapter":46,"from":11,"to":11}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_46_koppel","pairs":[["Bruisende zee","chaos en gevaar"],["Rivier met beken","vreugde in Gods stad"],["Gebroken boog","einde van de oorlog"]],"exp":"De psalm stelt onrust en vrede tegenover elkaar.","passage":{"chapter":46,"from":4,"to":10}},
+ {"t":"info","stage":"Verdieping","title":"Een lied van Luther","body":"Maarten Luther, een kerkhervormer uit de 16e eeuw, schreef op grond van deze psalm het lied 'Een vaste burcht is onze God'. Het wordt nog in veel kerken gezongen."},
+ {"t":"reflect","stage":"Verdieping","q":"Wat zou jij willen loslaten als je even stil wordt?"}]}

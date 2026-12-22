@@ -33,11 +33,11 @@
    "kind": "Meerkeuze",
    "q": "Tegen wie spreekt David in deze psalm?",
    "options": [
-    "Alleen tegen de dieren in het veld",
-    "Alleen tegen een koning uit een ander land",
-    "Tegen God en tegen mensen om hem heen"
+    "Alleen tegen God, en tegen niemand anders",
+    "Tegen God en tegen mensen om hem heen",
+    "Alleen tegen de mensen die hem tegenwerken"
    ],
-   "answer": 2,
+   "answer": 1,
    "exp": "Hij begint tegen God, richt zich tot mensen en keert terug tot God.",
    "passage": {
     "chapter": 4,
@@ -112,7 +112,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "David geeft raad aan wie opgewonden is: zondig niet, denk na op je bed en wees stil."
+       "text": "Dan geeft David hun raad: doe geen kwaad, denk na als je op bed ligt en wees stil."
       },
       {
        "k": "text",
@@ -120,14 +120,14 @@
       },
       {
        "k": "ask",
-       "q": "Wat moet iemand die opgewonden is volgens David doen?",
+       "q": "Wat raadt David de mensen aan om op hun bed te doen?",
        "options": [
         "De hele nacht feestvieren",
-        "Stil worden en nadenken",
-        "Meteen terugslaan"
+        "Meteen terugslaan",
+        "Nadenken en stil worden"
        ],
-       "answer": 1,
-       "reply": "Eerst stil zijn helpt om niet in boosheid verkeerd te doen."
+       "answer": 2,
+       "reply": "Wie eerst stil wordt, doet minder snel iets verkeerds."
       }
      ]
     },
@@ -214,11 +214,11 @@
    "kind": "Meerkeuze",
    "q": "Waarom kan David veilig slapen?",
    "options": [
-    "De HEER laat hem veilig wonen",
     "Zijn tegenstanders zijn al vertrokken",
+    "De HEER laat hem veilig wonen",
     "Er staan wachters rond zijn bed"
    ],
-   "answer": 0,
+   "answer": 1,
    "exp": "Het slot noemt alleen de HEER als reden voor zijn veiligheid.",
    "passage": {
     "chapter": 4,
@@ -231,17 +231,17 @@
    "stage": "Begrip",
    "id": "boek-psalmen_4_waar",
    "kind": "Waar of onwaar",
-   "q": "Volgens David geeft God hem meer vreugde dan een grote oogst.",
+   "q": "David zegt dat de HEER hem niet hoort als hij roept.",
    "options": [
     "Waar",
     "Onwaar"
    ],
-   "answer": 0,
-   "exp": "Zijn vreugde in God is groter dan die over veel graan en wijn.",
+   "answer": 1,
+   "exp": "Hij zegt juist dat de HEER luistert als hij tot Hem roept.",
    "passage": {
     "chapter": 4,
-    "from": 8,
-    "to": 8
+    "from": 4,
+    "to": 4
    }
   },
   {
@@ -254,7 +254,7 @@
      "God geeft ruimte"
     ],
     [
-     "Onrust op bed",
+     "Op je bed",
      "stil worden en nadenken"
     ],
     [
@@ -286,7 +286,7 @@
   {
    "t": "reflect",
    "stage": "Verdieping",
-   "q": "Wat neem jij meestal mee naar bed, en wat zou je liever neerleggen?"
+   "q": "Wat geeft jou blijdschap die niet afhangt van hoe goed het met je gaat?"
   }
  ]
 }

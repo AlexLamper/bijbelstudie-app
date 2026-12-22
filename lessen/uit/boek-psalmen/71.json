@@ -1,0 +1,36 @@
+{"title":"Ook als ik oud ben","chapter":71,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Terugkijken op een heel leven","body":"In deze psalm spreekt iemand die ouder wordt. Zijn kracht neemt af en vijanden denken dat hij nu een makkelijke prooi is. Hij houdt zich vast aan God, op wie hij al zijn leven vertrouwt.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven deze psalm staat geen naam"},
+  {"icon":"people","label":"Levensfase","value":"De dichter spreekt over ouderdom en grijs haar"},
+  {"icon":"pray","label":"Soort lied","value":"Gebed om hulp, vol vertrouwen"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_71_context","kind":"Meerkeuze","q":"In welke levensfase spreekt de dichter?","options":["Als kind dat nog moet leren","Als iemand die oud wordt","Als jonge soldaat voor zijn eerste strijd"],"answer":1,"exp":"Hij noemt de ouderdom en zijn afnemende kracht.","passage":{"chapter":71,"from":9,"to":9}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 71","scenes":[
+  {"title":"Een rots om te wonen","ref":"Psalm 71:1-4","icon":"mountain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter zegt dat hij bij de HEER schuilt. Hij vraagt om gered te worden uit de hand van slechte mensen."},
+   {"k":"text","text":"Hij noemt God zijn rots en burcht. Een burcht is een sterke plek waar je veilig bent."},
+   {"k":"verse","passage":{"chapter":71,"from":3,"to":3}}]},
+  {"title":"Van jongs af aan","ref":"Psalm 71:5-8","icon":"family","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Zijn vertrouwen is niet nieuw. Al als jongen verwachtte hij alles van God."},
+   {"k":"text","text":"Zelfs vanaf zijn geboorte heeft God hem gedragen. Daarom is zijn mond vol lof."},
+   {"k":"verse","passage":{"chapter":71,"from":5,"to":6}},
+   {"k":"ask","q":"Sinds wanneer steunt de dichter op God?","options":["Sinds kort, door deze nieuwe vijanden","Vanaf het begin van zijn leven","Sinds hij grijs haar heeft gekregen"],"answer":1,"reply":"Hij kijkt ver terug. Wat God zijn hele leven deed, geeft hem nu houvast."}]},
+  {"title":"Laat mij niet vallen","ref":"Psalm 71:9-13","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu zijn kracht minder wordt, vraagt hij God om hem niet weg te doen of te verlaten."},
+   {"k":"text","text":"Zijn vijanden overleggen samen. Zij zeggen dat God hem verlaten heeft en dat niemand hem zal redden."},
+   {"k":"ask","q":"Wat beweren de vijanden over de dichter?","options":["Dat God hem verlaten heeft","Dat hij sterker is dan ooit","Dat hij naar een ander land gaat"],"answer":0,"reply":"Daar willen zij misbruik van maken. De dichter antwoordt door juist tot God te roepen."}]},
+  {"title":"Vertellen aan wie na komt","ref":"Psalm 71:14-18","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Toch blijft hij hopen. Hij wil de hele dag vertellen over Gods rechtvaardigheid en redding."},
+   {"k":"text","text":"Van jongs af heeft God hem geleerd. Nu hij oud is, wil hij de volgende generatie over Gods kracht vertellen."},
+   {"k":"verse","passage":{"chapter":71,"from":17,"to":18}}]},
+  {"title":"Weer omhoog","ref":"Psalm 71:19-24","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Niemand is zoals God. De dichter heeft veel ellende gezien, maar verwacht dat God hem weer nieuw leven geeft."},
+   {"k":"text","text":"Hij wil God danken met harp en snarenspel. Zijn lippen, zijn hele wezen en zijn tong doen mee."},
+   {"k":"verse","passage":{"chapter":71,"from":23,"to":23}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_71_volgorde","q":"Zet de gedachten van de psalm in de goede volgorde","items":["Schuilen bij God als een rots","Terugdenken aan zijn jeugd","Vragen om niet verlaten te worden","Zingen met de harp"],"exp":"Van schuilen (1-3) via herinnering (5-6) en gebed (9) naar lof (22).","passage":{"chapter":71,"from":1,"to":24}},
+ {"t":"read","stage":"Lezen","wise":"Let op hoe vaak jeugd en ouderdom naast elkaar staan.","passages":[{"chapter":71,"from":5,"to":18}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_71_doel","kind":"Meerkeuze","q":"Wat wil de oude dichter nog graag doen?","options":["Een groot huis voor zichzelf bouwen","Aan jongere mensen over Gods kracht vertellen","Wraak nemen op wie hem bespot"],"answer":1,"exp":"Hij wil het volgende geslacht over Gods macht vertellen (71:18).","passage":{"chapter":71,"from":18,"to":18}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_71_waar","kind":"Waar of onwaar","q":"Volgens de dichter heeft hij in zijn leven nooit ellende meegemaakt.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij zegt dat hij veel benauwdheid en kwaad heeft gezien (71:20).","passage":{"chapter":71,"from":20,"to":20}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_71_kern","kind":"Denkvraag","q":"Wat helpt de dichter om nu te blijven vertrouwen?","options":["Wat hij zijn leven lang met God heeft meegemaakt","De zekerheid dat zijn vijanden al weg zijn","De gedachte dat hij weer jong zal worden"],"answer":0,"exp":"Hij denkt terug aan Gods trouw vanaf zijn geboorte en jeugd.","passage":{"chapter":71,"from":5,"to":17}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_71_koppel","pairs":[["Rots en burcht","veiligheid bij God"],["Grijs haar","de ouderdom"],["Harp","dank en lof"]],"exp":"De psalm verbindt veiligheid, ouderdom en lof.","passage":{"chapter":71,"from":3,"to":22}},
+ {"t":"info","stage":"Verdieping","title":"Een gebed vol oude woorden","body":"De eerste regels lijken sterk op het begin van Psalm 31. De dichter bidt dus met woorden die al bekend waren. Een mens hoeft in nood niet alles zelf te bedenken.","passages":[{"book":"Psalmen","chapter":31,"from":2,"to":4}]},
+ {"t":"reflect","stage":"Verdieping","q":"Wat zou jij aan iemand van een jongere generatie willen doorgeven uit wat je zelf hebt meegemaakt?"}]}

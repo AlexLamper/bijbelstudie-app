@@ -164,11 +164,11 @@
        "k": "ask",
        "q": "Wat gebeurt er met de man die een kuil graaft?",
        "options": [
-        "Hij vangt er David mee",
         "Hij valt er zelf in",
+        "Hij vangt er David mee",
         "Hij vindt er een schat in"
        ],
-       "answer": 1,
+       "answer": 0,
        "reply": "Het kwaad dat hij voor een ander bedacht, treft hemzelf."
       }
      ]
@@ -194,11 +194,11 @@
    "kind": "Meerkeuze",
    "q": "Wat betekent het dat God harten en nieren toetst?",
    "options": [
-    "Hij kijkt wat iemand van binnen wil",
     "Hij telt hoeveel offers iemand brengt",
+    "Hij kijkt wat iemand van binnen wil",
     "Hij geneest elke ziekte meteen"
    ],
-   "answer": 0,
+   "answer": 1,
    "exp": "Hart en nieren staan voor gedachten en bedoelingen.",
    "passage": {
     "chapter": 7,

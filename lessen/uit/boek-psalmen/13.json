@@ -77,11 +77,11 @@
        "k": "ask",
        "q": "Wat betekent het verbergen van Gods gezicht voor David?",
        "options": [
+        "Dat het buiten te donker is om te bidden",
         "Dat God geen aandacht voor hem lijkt te hebben",
-        "Dat het buiten donker is geworden",
-        "Dat David zijn ogen dicht moet doen"
+        "Dat David niet meer naar God wil kijken"
        ],
-       "answer": 0,
+       "answer": 1,
        "reply": "Iemands gezicht zien betekent nabijheid. Die mist David."
       }
      ]
@@ -105,11 +105,11 @@
        "k": "ask",
        "q": "Waar is David bang voor?",
        "options": [
-        "Dat hij sterft en zijn vijand juicht",
         "Dat niemand zijn lied wil horen",
-        "Dat hij zijn vijand moet helpen"
+        "Dat hij zijn vijand moet helpen",
+        "Dat hij sterft en zijn vijand juicht"
        ],
-       "answer": 0,
+       "answer": 2,
        "reply": "Hij noemt de dood en de blijdschap van zijn tegenstander."
       }
      ]

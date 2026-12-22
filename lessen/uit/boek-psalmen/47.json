@@ -1,0 +1,33 @@
+{"title":"Klap in je handen","chapter":47,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een juichlied voor de Koning","body":"Deze psalm is luid en vrolijk. Niet alleen Israël, maar alle volken worden uitgenodigd om God als Koning toe te juichen.","facts":[
+  {"icon":"crown","label":"Thema","value":"God is Koning over de hele aarde"},
+  {"icon":"star","label":"Bazuin","value":"Een hoorn waarop geblazen werd bij feest en bij een koning"},
+  {"icon":"people","label":"Van wie","value":"Een lied van de zonen van Korach"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_47_context","kind":"Meerkeuze","q":"Welke toon heeft Psalm 47?","options":["Een stille klacht","Een vrolijk juichlied","Een strenge waarschuwing"],"answer":1,"exp":"Er wordt geklapt, gejuicht en gezongen.","passage":{"chapter":47,"from":2,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 47","scenes":[
+  {"title":"Alle volken, juich","ref":"Psalm 47:2-3","icon":"crowd","place":null,"visual":"none","beats":[
+   {"k":"verse","passage":{"chapter":47,"from":2,"to":2}},
+   {"k":"text","text":"De oproep gaat naar alle volken. De reden: de HEER is de Allerhoogste, een groot Koning over de hele aarde."},
+   {"k":"text","text":"Hij wekt diep ontzag. Dat is eerbied voor iemand die veel groter is dan jij."},
+   {"k":"ask","q":"Wie worden uitgenodigd om te juichen?","options":["Alle volken","Alleen de priesters","Alleen de koning en zijn hof"],"answer":0,"reply":"De psalm trekt de kring heel wijd."}]},
+  {"title":"Een erfdeel","ref":"Psalm 47:4-5","icon":"mountain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Israël denkt ook aan zijn eigen geschiedenis. God gaf het volk de overhand over andere volken."},
+   {"k":"text","text":"Hij koos voor hen een erfdeel: het land. Dat deed Hij uit liefde voor Jakob, de stamvader van Israël."},
+   {"k":"verse","passage":{"chapter":47,"from":5,"to":5}}]},
+  {"title":"God stijgt omhoog","ref":"Psalm 47:6-8","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God gaat omhoog onder gejuich en bazuingeschal, als een koning die zijn troon bestijgt."},
+   {"k":"text","text":"Steeds weer klinkt de oproep: zing voor God, zing voor onze Koning."},
+   {"k":"verse","passage":{"chapter":47,"from":7,"to":8}},
+   {"k":"ask","q":"Wat past volgens de psalm bij het koningschap van God?","options":["Fluisteren en wegkijken","Zingen en juichen","Vasten en zwijgen"],"answer":1,"reply":"De psalm vraagt om hoorbare vreugde."}]},
+  {"title":"Samen bij Abrahams God","ref":"Psalm 47:9-10","icon":"family","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God regeert over de volken en zit op zijn heilige troon."},
+   {"k":"text","text":"Aan het slot komen de leiders van de volken samen met het volk van de God van Abraham."},
+   {"k":"text","text":"Alle machthebbers, hier schilden van de aarde genoemd, horen bij God. Hij is hoog verheven."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_47_volgorde","q":"Zet de stappen van het lied in de goede volgorde","items":["Oproep aan de volken om te juichen","God geeft zijn volk een erfdeel","God gaat omhoog met bazuingeschal","Leiders van volken komen samen"],"exp":"Het lied begint breed en eindigt met volken die bijeenkomen.","passage":{"chapter":47,"from":2,"to":10}},
+ {"t":"read","stage":"Lezen","wise":"Tel hoe vaak de oproep om te zingen terugkomt, en let op wie er meedoen.","passages":[{"chapter":47,"from":2,"to":10}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_47_reden","kind":"Meerkeuze","q":"Waarom is er reden om te juichen?","options":["Omdat de oogst binnen is","Omdat een nieuwe tempel klaar is","Omdat God Koning is over de hele aarde"],"answer":2,"exp":"Die reden komt in de psalm steeds terug.","passage":{"chapter":47,"from":8,"to":8}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_47_waar","kind":"Waar of onwaar","q":"Volgens deze psalm regeert God alleen over Israël.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij regeert over de volken en is Koning van de hele aarde.","passage":{"chapter":47,"from":9,"to":9}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_47_slot","kind":"Denkvraag","q":"Wat laat het slotbeeld van de samengekomen leiders zien?","options":["Dat ook andere volken bij Gods volk mogen aansluiten","Dat de leiders voortaan boven God staan","Dat Israël geen eigen geschiedenis meer heeft"],"answer":0,"exp":"De psalm ziet een samenkomst rond de God van Abraham.","passage":{"chapter":47,"from":10,"to":10}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_47_koppel","pairs":[["Handen klappen","vreugde tonen"],["Erfdeel","het land voor Jakob"],["Troon","God regeert"]],"exp":"Juichen, gedenken en Gods koningschap horen hier bij elkaar.","passage":{"chapter":47,"from":2,"to":9}},
+ {"t":"info","stage":"Verdieping","title":"Zegen voor alle volken","body":"Niet toevallig noemt het slot Abraham. In Genesis belooft God hem dat alle families op aarde door hem gezegend zullen worden. Deze psalm zingt over volken die erbij komen.","passages":[{"book":"Genesis","chapter":12,"from":3,"to":3}]},
+ {"t":"reflect","stage":"Verdieping","q":"Hoe uit jij blijdschap, en waarvoor zou je willen juichen?"}]}

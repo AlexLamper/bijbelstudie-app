@@ -33,11 +33,11 @@
    "kind": "Meerkeuze",
    "q": "Bij welke gelegenheid zingt David dit lied volgens het opschrift?",
    "options": [
-    "Nadat God hem van zijn vijanden had gered",
     "Bij het leggen van de eerste steen",
+    "Nadat God hem van zijn vijanden had gered",
     "Toen hij als jongen schapen hoedde"
    ],
-   "answer": 0,
+   "answer": 1,
    "exp": "Het opschrift noemt de redding van alle vijanden en van Saul.",
    "passage": {
     "chapter": 18,
@@ -95,10 +95,10 @@
        "q": "Wat deed David toen hij bang was?",
        "options": [
         "Hij verstopte zich en zweeg",
-        "Hij riep God aan",
-        "Hij zocht hulp bij Saul"
+        "Hij zocht hulp bij Saul",
+        "Hij riep God aan"
        ],
-       "answer": 1,
+       "answer": 2,
        "reply": "Zijn redding begint met roepen."
       }
      ]
@@ -149,6 +149,10 @@
       {
        "k": "text",
        "text": "God bracht hem in de ruimte. David zegt ook dat hij Gods wegen gevolgd heeft."
+      },
+      {
+       "k": "text",
+       "text": "David zegt ook dat God zijn lamp laat branden: Hij maakt het donker om hem heen licht."
       },
       {
        "k": "text",
@@ -260,17 +264,17 @@
    "stage": "Begrip",
    "id": "boek-psalmen_18_waar",
    "kind": "Waar of onwaar",
-   "q": "David zingt dit lied nadat God hem gered heeft.",
+   "q": "Volgens David laat God een volk in nood aan zijn lot over.",
    "options": [
     "Waar",
     "Onwaar"
    ],
-   "answer": 0,
-   "exp": "Het is een danklied na de redding.",
+   "answer": 1,
+   "exp": "David zingt dat God het bedrukte volk juist redt.",
    "passage": {
     "chapter": 18,
-    "from": 1,
-    "to": 4
+    "from": 28,
+    "to": 28
    }
   },
   {

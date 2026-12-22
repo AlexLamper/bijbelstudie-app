@@ -33,11 +33,11 @@
    "kind": "Meerkeuze",
    "q": "Wat bedoelt de psalm met een dwaas?",
    "options": [
-    "Iemand die leeft alsof God er niet is",
-    "Iemand die niet goed kan rekenen",
-    "Iemand die te veel grapjes maakt"
+    "Iemand die weinig heeft kunnen leren",
+    "Iemand die zich vaak vergist",
+    "Iemand die leeft alsof God er niet is"
    ],
-   "answer": 0,
+   "answer": 2,
    "exp": "De dwaas zegt in zijn hart dat er geen God is, en dat zie je aan zijn daden.",
    "passage": {
     "chapter": 14,
@@ -69,11 +69,11 @@
        "k": "ask",
        "q": "Waaraan is de gedachte van de dwaas te zien?",
        "options": [
+        "Aan zijn mooie woorden",
         "Aan zijn daden",
-        "Aan zijn huis",
-        "Aan zijn kleding"
+        "Aan zijn offers"
        ],
-       "answer": 0,
+       "answer": 1,
        "reply": "Wat iemand van binnen aanneemt, komt naar buiten in wat hij doet."
       }
      ]
@@ -214,11 +214,11 @@
    "kind": "Denkvraag",
    "q": "Waarom eindigt de psalm met een verlangen naar redding?",
    "options": [
-    "Omdat David op vakantie wil gaan",
     "Omdat mensen het kwaad zelf niet oplossen",
+    "Omdat David terug wil naar zijn jeugd",
     "Omdat alles al helemaal goed is"
    ],
-   "answer": 1,
+   "answer": 0,
    "exp": "Als niemand goed doet, moet de redding van God komen.",
    "passage": {
     "chapter": 14,

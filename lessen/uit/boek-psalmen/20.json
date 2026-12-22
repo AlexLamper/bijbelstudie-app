@@ -124,7 +124,7 @@
       },
       {
        "k": "text",
-       "text": "Israël wil de naam van de HEER noemen. De anderen vallen, zij blijven staan."
+       "text": "Israël vertrouwt op de naam van de HEER. De anderen vallen, zij blijven staan."
       },
       {
        "k": "ask",
@@ -196,11 +196,11 @@
    "kind": "Meerkeuze",
    "q": "Wat gebeurt er met wie op de naam van de HEER vertrouwt?",
    "options": [
-    "Zij vallen als eersten",
     "Zij blijven overeind",
+    "Zij vallen als eersten",
     "Zij vluchten naar de bergen"
    ],
-   "answer": 1,
+   "answer": 0,
    "exp": "De anderen zakken neer, maar zij staan op en blijven staan.",
    "passage": {
     "chapter": 20,
@@ -213,17 +213,17 @@
    "stage": "Begrip",
    "id": "boek-psalmen_20_waar",
    "kind": "Waar of onwaar",
-   "q": "Het volk bidt in deze psalm voor zijn koning.",
+   "q": "Halverwege klinkt de zekerheid dat de HEER zijn gezalfde redt.",
    "options": [
     "Waar",
     "Onwaar"
    ],
    "answer": 0,
-   "exp": "Het volk wenst de koning Gods hulp toe.",
+   "exp": "In vers 7 zegt een stem dat nu zeker te weten.",
    "passage": {
     "chapter": 20,
-    "from": 2,
-    "to": 6
+    "from": 7,
+    "to": 7
    }
   },
   {

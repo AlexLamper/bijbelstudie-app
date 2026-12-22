@@ -1,0 +1,39 @@
+{"title":"Onderzoek mij","chapter":26,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een vraag om recht","body":"De dichter vraagt God om als rechter naar hem te kijken. Het lijkt erop dat hij op een lijn wordt gezet met mensen die kwaad doen.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van David"},
+  {"icon":"search","label":"Vraag","value":"Of God hem wil onderzoeken tot van binnen"},
+  {"icon":"house","label":"Plaats","value":"Het huis van God, met het altaar"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_26_context","kind":"Meerkeuze","q":"Als wat vraagt de dichter God om naar hem te kijken?","options":["Als een rechter","Als een herder","Als een bouwer"],"answer":0,"exp":"De psalm begint met de vraag om recht te doen.","passage":{"chapter":26,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 26","scenes":[
+  {"title":"Doe mij recht","ref":"Psalm 26:1","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter zegt dat hij eerlijk leeft en op de HEER vertrouwt."},
+   {"k":"verse","passage":{"chapter":26,"from":1,"to":1}},
+   {"k":"text","text":"Oprecht leven betekent niet dat hij nooit iets fout doet. Hij zegt vooral dat hij geen dubbel leven leidt."}]},
+  {"title":"Kijk tot van binnen","ref":"Psalm 26:2-3","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Hij durft iets spannends te vragen: toets mij. Toetsen is testen of iets echt is."},
+   {"k":"verse","passage":{"chapter":26,"from":2,"to":2}},
+   {"k":"text","text":"Nieren en hart staan in het Hebreeuws voor het diepste van een mens: gevoelens, wensen en gedachten."},
+   {"k":"text","text":"Hij houdt daarbij Gods trouwe liefde voor ogen. Die bepaalt hoe hij wil leven."},
+   {"k":"ask","q":"Wat bedoelt de dichter als hij vraagt om zijn nieren en hart te toetsen?","options":["Of God hem van een ziekte geneest","Of God hem meer kracht wil geven","Of God wil zien wat er diep in hem leeft"],"answer":2,"reply":"Hij verbergt niets. God mag ook zijn bedoelingen bekijken."}]},
+  {"title":"Niet aan die tafel","ref":"Psalm 26:4-5","icon":"crowd","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu vertelt hij bij wie hij niet wil horen: bij mensen die leeg en vals zijn of hun bedoelingen verstoppen."},
+   {"k":"text","text":"Zitten betekent hier meer dan op een stoel zitten. Het gaat om meedoen met hun plannen."},
+   {"k":"verse","passage":{"chapter":26,"from":5,"to":5}}]},
+  {"title":"Rond het altaar","ref":"Psalm 26:6-8","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Zijn plek is ergens anders. Hij wast zijn handen als teken van onschuld en loopt rond het altaar van God."},
+   {"k":"text","text":"Daar wil hij hardop danken en vertellen over Gods wonderen."},
+   {"k":"verse","passage":{"chapter":26,"from":8,"to":8}},
+   {"k":"ask","q":"Waar houdt de dichter van?","options":["Van een vergadering waar men plannen smeedt","Van het huis waar God woont","Van geschenken die hij kan krijgen"],"answer":1,"reply":"Het huis van God is de tegenpool van de kring van de boosdoeners."}]},
+  {"title":"Neem mij niet mee","ref":"Psalm 26:9-12","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Hij vraagt of God hem niet hetzelfde lot wil geven als mensen die bloed vergieten en zich laten omkopen."},
+   {"k":"text","text":"Zelf blijft hij eerlijk. Toch vraagt hij ook om genade en verlossing."},
+   {"k":"verse","passage":{"chapter":26,"from":11,"to":12}},
+   {"k":"text","text":"Het slot klinkt rustig: zijn voet staat op vlakke grond, en hij zal God prijzen waar de mensen samenkomen."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_26_volgorde","q":"Zet de stappen van de psalm in de goede volgorde","items":["Vraag om recht en onderzoek","Afstand van bedriegers","Danken rond het altaar","Vaste grond onder zijn voet"],"exp":"De psalm begint in spanning (1) en eindigt met lof (12).","passage":{"chapter":26,"from":1,"to":12}},
+ {"t":"read","stage":"Lezen","wise":"Let op de tegenstelling tussen waar de dichter niet wil zitten en waar hij wel graag is.","passages":[{"chapter":26,"from":1,"to":12}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_26_genade","kind":"Denkvraag","q":"De dichter noemt zich oprecht. Wat vraagt hij toch aan het slot?","options":["Om een hoge plaats boven anderen","Om verlossing en genade","Om geschenken in zijn hand"],"answer":1,"exp":"Hij rekent niet alleen op zijn eigen gedrag. Hij vraagt om genade (26:11).","passage":{"chapter":26,"from":11,"to":11}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_26_handen","kind":"Meerkeuze","q":"Waarvan is het wassen van de handen hier een teken?","options":["Van onschuld","Van rijkdom","Van verdriet"],"answer":0,"exp":"Hij wast zijn handen in onschuld en gaat naar het altaar (26:6).","passage":{"chapter":26,"from":6,"to":7}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_26_lof","kind":"Meerkeuze","q":"Wat wil de dichter bij het altaar doen?","options":["Plannen maken tegen zijn vijanden","Geschenken verzamelen","God danken en over Zijn wonderen vertellen"],"answer":2,"exp":"Hij wil zijn lof laten horen en de wonderen vertellen (26:7).","passage":{"chapter":26,"from":6,"to":7}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_26_koppel","pairs":[["Nieren en hart","het diepste van een mens"],["Bij kwaaddoeners zitten","meedoen met hun plannen"],["Effen baan","veilig en stevig staan"]],"exp":"Zo spreekt de psalm in beelden (26:2, 5, 12).","passage":{"chapter":26,"from":2,"to":12}},
+ {"t":"info","stage":"Verdieping","title":"Een eerlijk gebed","body":"Wie God vraagt om alles te onderzoeken, zegt ook: ik wil niet doen alsof. In andere psalmen belijdt David juist zijn schuld. Deze psalm gaat over een concrete zaak waarin hij niet bij de kwaaddoeners hoort."},
+ {"t":"reflect","stage":"Verdieping","q":"Hoe zou het zijn om aan God te vragen: kijk maar wat er in mij leeft?"}]}

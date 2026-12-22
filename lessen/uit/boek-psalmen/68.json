@@ -1,0 +1,38 @@
+{"title":"God trekt voorop","chapter":68,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een groot overwinningslied","body":"Dit is een lang en krachtig lied met veel beelden. Sommige regels zijn lastig te begrijpen, ook voor uitleggers. De hoofdlijn is wel helder: God trekt op voor zijn volk en gaat bij hen wonen.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van David"},
+  {"icon":"road","label":"Beeld","value":"God trekt als aanvoerder voor zijn volk uit"},
+  {"icon":"mountain","label":"Bergen","value":"Sinaï en de hoge bergen van Basan komen voor"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_68_context","kind":"Meerkeuze","q":"Wat is de hoofdlijn van deze psalm?","options":["Een koning klaagt over zijn ouderdom","God trekt op voor zijn volk en woont bij hen","Een boer bidt om regen voor zijn akker"],"answer":1,"exp":"Het lied bezingt hoe God voor zijn volk uitgaat en bij hen woont.","passage":{"chapter":68,"from":8,"to":9}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 68","scenes":[
+  {"title":"God staat op","ref":"Psalm 68:1-7","icon":"family","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Als God opstaat, vluchten zijn vijanden. Ze verdwijnen als rook en smelten als was. Wie rechtvaardig leeft, springt op van vreugde."},
+   {"k":"text","text":"Dezelfde machtige God zorgt voor wie niemand hebben. Hij is als een vader voor wezen en komt op voor weduwen."},
+   {"k":"verse","passage":{"chapter":68,"from":6,"to":7}},
+   {"k":"ask","q":"Voor wie komt God volgens dit begin op?","options":["Voor wezen, weduwen, eenzamen en gevangenen","Voor koningen die veel strijdwagens hebben","Voor mensen die hem uit de weg gaan"],"answer":0,"reply":"Gods grootheid blijkt niet alleen in strijd. Hij geeft eenzamen een thuis en bevrijdt gevangenen."}]},
+  {"title":"Door de woestijn","ref":"Psalm 68:8-15","icon":"desert","place":"Berg Sinaï","visual":"none","beats":[
+   {"k":"text","text":"De dichter blikt terug. God ging voor zijn volk uit door de woestijn. De aarde beefde bij de Sinaï."},
+   {"k":"text","text":"God gaf milde regen aan zijn uitgeputte land. Hij zorgde ook voor wie arm was."},
+   {"k":"verse","passage":{"chapter":68,"from":10,"to":11}},
+   {"k":"text","text":"Er komt goed nieuws van overwinning: vijandige koningen slaan op de vlucht."}]},
+  {"title":"De berg die God kiest","ref":"Psalm 68:16-19","icon":"mountain","place":"Berg Basan","visual":"none","beats":[
+   {"k":"text","text":"De bergen van Basan zijn hoog en indrukwekkend. Toch kiest God een andere berg om te wonen. Daar lijken de grote bergen jaloers op."},
+   {"k":"text","text":"God komt met ontelbaar veel wagens. Dan gaat Hij omhoog, als een overwinnaar met gevangenen achter zich."},
+   {"k":"verse","passage":{"chapter":68,"from":19,"to":19}},
+   {"k":"ask","q":"Wat valt op aan de berg die God kiest?","options":["Het is de hoogste berg van de aarde","Niet de hoogte telt, maar Gods keuze","Het is een berg waar niemand kan komen"],"answer":1,"reply":"De grote bergen van Basan worden gepasseerd. Een plek wordt bijzonder doordat God er wil wonen."}]},
+  {"title":"Elke dag gered","ref":"Psalm 68:20-28","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter prijst God die dag na dag voor zijn volk zorgt en zelfs uit de dood uitkomst geeft."},
+   {"k":"text","text":"In harde oorlogstaal zegt hij dat vijanden die in het kwaad volharden, verslagen worden."},
+   {"k":"text","text":"Dan komt een feestelijke optocht naar het heiligdom: zangers voorop, muzikanten erachter en meisjes met trommels."}]},
+  {"title":"Koninkrijken, zing","ref":"Psalm 68:29-36","icon":"crown","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Ook verre landen komen in beeld. Koningen brengen geschenken vanwege Gods tempel in Jeruzalem, en uit Egypte komen gezanten."},
+   {"k":"verse","passage":{"chapter":68,"from":33,"to":33}},
+   {"k":"text","text":"Alle koninkrijken worden geroepen om te zingen. De God van Israël geeft zijn volk kracht."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_68_volgorde","q":"Zet de delen van de psalm in de goede volgorde","items":["Vijanden vluchten als God opstaat","God gaat voor door de woestijn","God kiest een berg om te wonen","De koninkrijken mogen meezingen"],"exp":"Het lied gaat van het opstaan van God, via de woestijn en de berg, naar de volken.","passage":{"chapter":68,"from":2,"to":33}},
+ {"t":"read","stage":"Lezen","wise":"Lees deze twee stukken en let op hoe kracht en zorg samengaan.","passages":[{"chapter":68,"from":2,"to":11},{"chapter":68,"from":17,"to":21}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_68_vader","kind":"Meerkeuze","q":"Met wie wordt God voor de wezen vergeleken?","options":["Met een vader","Met een koopman","Met een wachter"],"answer":0,"exp":"God is een vader voor wezen en komt op voor weduwen (68:6).","passage":{"chapter":68,"from":6,"to":6}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_68_volken","kind":"Waar of onwaar","q":"Aan het einde gaat het alleen nog om Israël en niet om andere landen.","options":["Waar","Onwaar"],"answer":1,"exp":"Egypte en andere koninkrijken worden genoemd en geroepen om te zingen.","passage":{"chapter":68,"from":32,"to":33}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_68_kern","kind":"Denkvraag","q":"Welk beeld van God geeft deze psalm als geheel?","options":["Een verre God die zich nergens mee bemoeit","Een machtige God die ook voor zwakken zorgt","Een God die alleen de sterksten helpt"],"answer":1,"exp":"Hij verstrooit vijanden en is tegelijk een vader voor wie niemand heeft.","passage":{"chapter":68,"from":2,"to":7}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_68_koppel","pairs":[["Rook en was","vijanden die verdwijnen"],["Milde regen","zorg voor het moede land"],["Zangers en trommels","een feestelijke optocht"]],"exp":"De psalm schildert overwinning, zorg en feest.","passage":{"chapter":68,"from":3,"to":26}},
+ {"t":"info","stage":"Verdieping","title":"Paulus en het omhooggaan","body":"Paulus haalt vers 19 aan in zijn brief aan de Efeziërs. Hij past het toe op Christus, die omhooggegaan is en gaven geeft aan de gemeente.","passages":[{"book":"Efeziërs","chapter":4,"from":8,"to":8}]},
+ {"t":"reflect","stage":"Verdieping","q":"Deze psalm noemt God een vader voor wie niemand heeft. Wat roept dat beeld bij jou op?"}]}

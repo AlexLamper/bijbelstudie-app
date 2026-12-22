@@ -1,0 +1,32 @@
+{"title":"God kroont het jaar","chapter":65,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een loflied in Sion","body":"Deze psalm dankt God om drie dingen: Hij vergeeft, Hij heerst over de schepping en Hij laat het land vrucht dragen. Sion is de berg in Jeruzalem waar de tempel stond.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van David"},
+  {"icon":"house","label":"Sion","value":"De plek van Gods huis in Jeruzalem"},
+  {"icon":"grain","label":"Soort lied","value":"Een lofzang en danklied"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_65_context","kind":"Meerkeuze","q":"Wat is Sion in deze psalm?","options":["Een rivier in de woestijn","De plek van Gods huis in Jeruzalem","Een haven aan de zee"],"answer":1,"exp":"Sion hoort bij Jeruzalem en de tempel, waar mensen God komen loven.","passage":{"chapter":65,"from":2,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 65","scenes":[
+  {"title":"Welkom bij God","ref":"Psalm 65:1-5","icon":"house","place":"Zion","visual":"none","beats":[
+   {"k":"text","text":"In Sion wordt God geprezen en komen mensen hun beloften aan Hem na. Hij hoort het gebed, en iedereen mag tot Hem komen."},
+   {"k":"text","text":"De dichter erkent ook schuld. Zijn zonden waren sterker dan hij, maar God verzoent ze. Dat betekent dat Hij ze wegneemt en het weer goed maakt."},
+   {"k":"verse","passage":{"chapter":65,"from":4,"to":5}},
+   {"k":"text","text":"Gelukkig is wie dicht bij God mag wonen en mag genieten van wat in zijn huis te vinden is."},
+   {"k":"ask","q":"Wat doet God met de zonden die de dichter te sterk werden?","options":["Hij verzoent ze","Hij vergeet de dichter","Hij laat ze liggen"],"answer":0,"reply":"De lofzang begint niet bij een volmaakt mens, maar bij God die schuld wegneemt."}]},
+  {"title":"Sterker dan de zee","ref":"Psalm 65:6-9","icon":"mountain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God is de hoop van mensen tot ver over zee. Door zijn kracht staan de bergen vast."},
+   {"k":"text","text":"Hij brengt de bulderende zee tot rust, en ook het rumoer van de volken."},
+   {"k":"verse","passage":{"chapter":65,"from":7,"to":8}},
+   {"k":"text","text":"Overal op aarde zien mensen zijn daden. Van waar de zon opkomt tot waar zij ondergaat klinkt vreugde."},
+   {"k":"ask","q":"Welke twee soorten lawaai brengt God tot rust?","options":["Van kudden en van herders","Van de regen en van de wind","Van de zee en van de volken"],"answer":2,"reply":"Onrust in de natuur en onrust onder mensen staan naast elkaar. God is over beide de baas."}]},
+  {"title":"Regen en koren","ref":"Psalm 65:10-14","icon":"grain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu wordt God als een boer beschreven die voor het land zorgt. Hij geeft water in overvloed."},
+   {"k":"text","text":"De voren, de sporen van de ploeg, worden nat en de grond wordt zacht. Wat opkomt, zegent Hij."},
+   {"k":"verse","passage":{"chapter":65,"from":12,"to":12}},
+   {"k":"text","text":"Weiden vullen zich met schapen en dalen met koren. Het is alsof het hele landschap juicht en zingt."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_65_volgorde","q":"Zet de onderwerpen van de psalm in de goede volgorde","items":["God hoort gebed en vergeeft","God stilt de zee en de volken","God geeft water aan het land","De velden en dalen juichen"],"exp":"De lofzang gaat van Gods huis (2-5) naar de hele wereld (6-9) en dan naar de akker (10-14).","passage":{"chapter":65,"from":2,"to":14}},
+ {"t":"read","stage":"Lezen","wise":"Lees het slot langzaam en zie het voor je: regen, akkers, kuddes. Alles wat groeit is reden tot dank.","passages":[{"chapter":65,"from":1,"to":14}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_65_wie","kind":"Meerkeuze","q":"Wie mogen volgens deze psalm tot God komen?","options":["Alleen mensen zonder fouten","Alle mensen, want Hij hoort het gebed","Alleen de boeren met een goede oogst"],"answer":1,"exp":"God hoort het gebed en allerlei mensen mogen bij Hem komen (65:3).","passage":{"chapter":65,"from":3,"to":3}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_65_waar","kind":"Waar of onwaar","q":"Volgens de psalm komt een goede oogst los van God tot stand.","options":["Waar","Onwaar"],"answer":1,"exp":"De dichter zegt dat God het land bezoekt, water geeft en het gewas zegent (65:10-11).","passage":{"chapter":65,"from":10,"to":11}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_65_kern","kind":"Denkvraag","q":"Wat verbindt de drie delen van deze lofzang?","options":["Dezelfde God vergeeft, heerst en zorgt","Ze gaan alle drie over een oorlog","Ze klagen alle drie over droogte"],"answer":0,"exp":"De God die schuld verzoent, is ook de Heer over zee en bergen en de gever van de oogst.","passage":{"chapter":65,"from":2,"to":14}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_65_koppel","pairs":[["Gods huis","vergeving en nabijheid"],["Bergen en zee","Gods grote kracht"],["Akkers en weiden","Gods zorg en overvloed"]],"exp":"Elk deel van de psalm laat een andere kant van God zien.","passage":{"chapter":65,"from":4,"to":14}},
+ {"t":"info","stage":"Verdieping","title":"Water in een droog land","body":"In Israël hangt de oogst sterk af van regen op het juiste moment. Een nat en groen land is daar niet vanzelfsprekend. Daarom klinkt dit slot als diepe dankbaarheid."},
+ {"t":"reflect","stage":"Verdieping","q":"Voor welke gewone dingen zou jij dankbaar kunnen zijn die je al snel vanzelfsprekend vindt?"}]}

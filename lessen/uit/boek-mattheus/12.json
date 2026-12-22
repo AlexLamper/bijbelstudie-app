@@ -1,0 +1,36 @@
+{"title":"Heer van de sabbat","chapter":12,"book":"Mattheüs","steps":[
+{"t":"info","stage":"Context","title":"De spanning loopt op","body":"In dit hoofdstuk botsen Jezus en de farizeeën keer op keer. Het begint met een vraag over de rustdag.","facts":[
+{"icon":"calendar","label":"Sabbat","value":"De zevende dag, waarop Israël van God mocht rusten van het werk"},
+{"icon":"book","label":"Farizeeën","value":"Een groep die heel precies wilde leven volgens de wet"},
+{"icon":"question","label":"Strijdpunt","value":"Wat mag je wel en niet doen op de rustdag?"}]},
+{"t":"mc","stage":"Context","id":"boek-mattheus_12_context","kind":"Meerkeuze","q":"Wat was de sabbat?","options":["Een jaarlijks oogstfeest","Een wekelijkse rustdag","Een dag om belasting te betalen"],"answer":1,"exp":"De sabbat is de wekelijkse rustdag. Daarover gaat de eerste ruzie in dit hoofdstuk.","passage":{"chapter":12,"from":1,"to":2}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Mattheüs 12","scenes":[
+{"title":"Door het korenveld","ref":"Mattheüs 12:1-8","icon":"grain","place":null,"visual":"none","beats":[
+{"k":"text","text":"Op een sabbat lopen Jezus en zijn leerlingen door het koren. Ze hebben honger en plukken aren. Volgens de farizeeën mag dat niet."},
+{"k":"text","text":"Jezus noemt David, die met zijn mannen heilig brood at toen ze honger hadden. En priesters werken in de tempel op sabbat zonder schuld te krijgen."},
+{"k":"verse","passage":{"chapter":12,"from":6,"to":8}},
+{"k":"ask","q":"Wat hadden de farizeeën volgens Jezus niet begrepen?","options":["Dat God barmhartigheid wil, meer dan offers","Dat er geen rustdag meer is","Dat David nooit honger had"],"answer":0,"reply":"Barmhartigheid is goed zijn voor wie in nood is. Met die blik hadden ze de leerlingen niet veroordeeld."}]},
+{"title":"Een verschrompelde hand","ref":"Mattheüs 12:9-21","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"In de synagoge is een man met een verschrompelde hand. Ze vragen of genezen op sabbat mag, om Jezus te kunnen aanklagen."},
+{"k":"text","text":"Jezus zegt: je haalt op sabbat toch ook je schaap uit een kuil? Een mens is veel meer waard. Hij geneest de hand."},
+{"k":"text","text":"De farizeeën gaan overleggen hoe ze Hem kunnen doden. Jezus vertrekt en geneest velen. Mattheüs ziet hierin de stille dienaar over wie Jesaja sprak."},
+{"k":"ask","q":"Wat mag volgens Jezus op de sabbat?","options":["Alleen bidden","Goed doen","Handel drijven"],"answer":1,"reply":"De rustdag is geen reden om iemand in nood te laten zitten."}]},
+{"title":"Door wiens kracht?","ref":"Mattheüs 12:22-37","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Jezus geneest een man die blind en stom is door een kwade geest. De mensen vragen zich af of Hij de Zoon van David is."},
+{"k":"text","text":"De farizeeën zeggen dat Hij het doet door de vorst van de kwade geesten. Jezus antwoordt: een rijk dat tegen zichzelf vecht, houdt geen stand."},
+{"k":"text","text":"Hij waarschuwt ernstig tegen spreken tegen de Heilige Geest. En zoals je een boom kent aan zijn vruchten, zo laten woorden zien wat in het hart zit."}]},
+{"title":"Een teken gevraagd","ref":"Mattheüs 12:38-45","icon":"fish","place":null,"visual":"none","beats":[
+{"k":"text","text":"Sommige leiders willen een teken van Jezus zien. Zij krijgen alleen het teken van de profeet Jona."},
+{"k":"text","text":"Jona was drie dagen in de grote vis. Zo zal de Zoon des mensen drie dagen in de aarde zijn."},
+{"k":"text","text":"De mensen van Ninevé luisterden naar Jona, en een verre koningin kwam voor Salomo. Hier is meer dan zij."}]},
+{"title":"Wie horen bij Hem?","ref":"Mattheüs 12:46-50","icon":"family","place":null,"visual":"none","beats":[
+{"k":"text","text":"Terwijl Jezus spreekt, staan zijn moeder en broers buiten. Iemand zegt dat zij Hem willen spreken."},
+{"k":"text","text":"Jezus wijst naar zijn leerlingen. Wie de wil van zijn Vader doet, is zijn broer, zus en moeder."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-mattheus_12_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["De leerlingen plukken aren","Een hand wordt genezen","De leiders vragen om een teken","Jezus spreekt over zijn ware familie"],"exp":"Eerst het korenveld (1-8), dan de synagoge (9-14), het teken (38-42) en als laatste de familie (46-50).","passage":{"chapter":12,"from":1,"to":50}},
+{"t":"read","stage":"Lezen","wise":"Let bij beide sabbatverhalen op wat Jezus belangrijker vindt dan de regel.","passages":[{"chapter":12,"from":1,"to":13},{"chapter":12,"from":46,"to":50}]},
+{"t":"mc","stage":"Begrip","id":"boek-mattheus_12_david","kind":"Denkvraag","q":"Waarom begint Jezus over David?","options":["Om te zeggen dat David de sabbat heeft uitgevonden","Om te laten zien dat nood zwaarder kan wegen dan een regel","Om te zeggen dat alleen koningen aren mogen plukken"],"answer":1,"exp":"David at brood dat voor priesters bedoeld was, omdat hij honger had (12:3-4).","passage":{"chapter":12,"from":3,"to":4}},
+{"t":"mc","stage":"Begrip","id":"boek-mattheus_12_wo","kind":"Waar of onwaar","q":"Na de genezing in de synagoge zijn de farizeeën overtuigd en volgen zij Jezus.","options":["Waar","Onwaar"],"answer":1,"exp":"Het tegenovergestelde gebeurt: zij overleggen hoe ze Hem kunnen doden (12:14).","passage":{"chapter":12,"from":14,"to":14}},
+{"t":"match","stage":"Begrip","id":"boek-mattheus_12_koppel","pairs":[["David","at heilig brood toen hij honger had"],["Jona","is het teken dat de leiders krijgen"],["Salomo","stond bekend om zijn wijsheid"]],"exp":"Jezus gebruikt bekende verhalen. Hij zegt zelfs dat Hij meer is dan Jona en Salomo.","passage":{"chapter":12,"from":3,"to":42}},
+{"t":"mc","stage":"Begrip","id":"boek-mattheus_12_familie","kind":"Meerkeuze","q":"Wie noemt Jezus aan het slot zijn familie?","options":["Wie de wil van zijn Vader doet","Wie uit dezelfde stad komt","Wie de meeste wonderen heeft gezien"],"answer":0,"exp":"Jezus wijst op zijn leerlingen: wie de wil van de Vader doet, is zijn broer, zus en moeder (12:50).","passage":{"chapter":12,"from":49,"to":50}},
+{"t":"info","stage":"Verdieping","title":"Een geknakt riet","body":"Mattheüs haalt Jesaja aan over een dienaar die niet schreeuwt. Een geknakt riet breekt Hij niet en een walmende lampenpit dooft Hij niet. Zo past Mattheüs deze woorden toe op Jezus: Hij gaat voorzichtig om met wat zwak is.","passages":[{"book":"Jesaja","chapter":42,"from":1,"to":4}]},
+{"t":"reflect","stage":"Verdieping","q":"Wanneer kan een goede regel toch in de weg staan om iemand te helpen?"}]}

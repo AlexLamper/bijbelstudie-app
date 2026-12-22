@@ -7,7 +7,7 @@
    "t": "info",
    "stage": "Context",
    "title": "Een goedbedoelde raad?",
-   "body": "Iemand zegt tegen David dat hij moet wegvluchten als een vogel. David antwoordt dat hij al een schuilplaats heeft.",
+   "body": "David krijgt de raad om weg te vluchten als een vogel. David antwoordt dat hij al een schuilplaats heeft.",
    "facts": [
     {
      "icon": "mountain",
@@ -71,18 +71,18 @@
       },
       {
        "k": "text",
-       "text": "Men vraagt: als de fundamenten instorten, wat kan een rechtvaardige dan nog doen? Fundamenten zijn de basis waarop alles rust."
+       "text": "Men vraagt: als de fundamenten instorten, wat kan een rechtvaardige dan nog doen? Fundamenten zijn de stevige basis onder een gebouw."
       },
       {
        "k": "ask",
        "q": "Wat bedoelt men met fundamenten die instorten?",
        "options": [
-        "Het huis van David moet verbouwd worden",
-        "De grond onder de samenleving valt weg",
+        "Het paleis van de koning moet verbouwd worden",
+        "Recht en orde lijken weg te vallen",
         "De bergen worden door water bedekt"
        ],
        "answer": 1,
-       "reply": "Recht en orde lijken weg. Dan lijkt vluchten het enige."
+       "reply": "Fundamenten zijn hier de basis van het samenleven. Dan lijkt vluchten het enige."
       }
      ]
     },
@@ -140,7 +140,7 @@
      ]
     },
     {
-     "title": "Zijn gezicht zien",
+     "title": "God houdt van recht",
      "ref": "Psalm 11:7",
      "icon": "star",
      "place": null,
@@ -185,11 +185,11 @@
    "kind": "Meerkeuze",
    "q": "Waar zoekt David zijn veiligheid?",
    "options": [
-    "Bij de HEER",
     "In de bergen",
+    "Bij de HEER",
     "Achter zijn eigen boog"
    ],
-   "answer": 0,
+   "answer": 1,
    "exp": "Hij zegt meteen dat hij op de HEER vertrouwt.",
    "passage": {
     "chapter": 11,

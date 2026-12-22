@@ -33,7 +33,7 @@
    "kind": "Meerkeuze",
    "q": "Op welk moment van de dag bidt David hier?",
    "options": [
-    "Aan het eind van de maaltijd",
+    "Aan het begin van de avond",
     "In de morgen",
     "Midden in de nacht"
    ],
@@ -124,7 +124,7 @@
       },
       {
        "k": "text",
-       "text": "Daarbij vraagt hij om leiding: maak de weg recht voor mij, want er zijn mensen die op hem loeren."
+       "text": "Daarbij vraagt hij om leiding: wijs mij duidelijk de weg, want vijanden houden hem in het oog."
       }
      ]
     },
@@ -285,7 +285,7 @@
   {
    "t": "reflect",
    "stage": "Verdieping",
-   "q": "Hoe zou jouw dag beginnen als je eerst neerlegde wat je bezighoudt?"
+   "q": "Waar zou jij na een gebed naar willen uitkijken?"
   }
  ]
 }

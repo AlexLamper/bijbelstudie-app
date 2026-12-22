@@ -5,7 +5,7 @@
 {"title":"De man bij de graven","ref":"Markus 5:1-13","icon":"warning","place":null,"visual":"none","beats":[
 {"k":"text","text":"Aan de overkant van het meer komt een man op Jezus af. Hij leeft tussen de graven. Niemand kan hem in bedwang houden, en hij doet zichzelf pijn."},
 {"k":"text","text":"De geesten in hem noemen Jezus de Zoon van de allerhoogste God. Ze zeggen dat ze Legioen heten, omdat ze met velen zijn."},
-{"k":"text","text":"Jezus stuurt ze weg. Ze gaan in een grote kudde varkens, die van de helling in het meer stort."}]},
+{"k":"text","text":"De geesten vragen of ze in een grote kudde varkens mogen gaan. Jezus laat dat toe, en de kudde stort van de helling in het meer."}]},
 {"title":"Ga naar huis","ref":"Markus 5:14-20","icon":"house","place":"Dekapolis","visual":"none","beats":[
 {"k":"text","text":"Mensen komen kijken. De man zit daar rustig, aangekleed en bij zijn verstand. Ze worden bang en vragen Jezus om weg te gaan."},
 {"k":"text","text":"De man wil met Jezus mee. Maar Jezus geeft hem een andere taak."},
@@ -26,5 +26,5 @@
 {"t":"mc","stage":"Begrip","id":"boek-markus_5_weg","kind":"Waar of onwaar","q":"De mensen uit die streek vragen Jezus om bij hen te blijven.","options":["Waar","Onwaar"],"answer":1,"exp":"Ze zijn bang en vragen Hem juist om weg te gaan.","passage":{"chapter":5,"from":17,"to":17}},
 {"t":"mc","stage":"Begrip","id":"boek-markus_5_denk","kind":"Denkvraag","q":"Wat hebben de vrouw en Jairus met elkaar gemeen?","options":["Ze zijn allebei leider van de synagoge","Ze komen uit hetzelfde dorp als Jezus","Ze zoeken hulp bij Jezus als het hopeloos lijkt"],"answer":2,"exp":"Hij is een man met aanzien, zij een zieke vrouw. Allebei vertrouwen ze op Jezus.","passage":{"chapter":5,"from":22,"to":34}},
 {"t":"match","stage":"Begrip","id":"boek-markus_5_koppel","pairs":[["De man bij de graven","vertelt wat God deed"],["De vrouw","raakt Zijn kleren aan"],["Jairus","vraagt hulp voor zijn kind"]],"exp":"Drie mensen in nood, drie keer brengt Jezus verandering.","passage":{"chapter":5,"from":19,"to":28}},
-{"t":"info","stage":"Verdieping","title":"Twee dochters","body":"De twee verhalen zijn in elkaar gevlochten. Twaalf jaar is de vrouw ziek, twaalf jaar is het meisje oud. De vrouw noemt Jezus dochter, en Jairus smeekt voor zijn dochter. Niemand is voor Jezus te onbelangrijk."},
+{"t":"info","stage":"Verdieping","title":"Twee dochters","body":"De twee verhalen zijn in elkaar gevlochten. Twaalf jaar is de vrouw ziek, twaalf jaar is het meisje oud. Jezus noemt de vrouw dochter, en Jairus smeekt voor zijn dochter. Niemand is voor Jezus te onbelangrijk."},
 {"t":"reflect","stage":"Verdieping","q":"De man moest thuis vertellen wat er gebeurd was. Waarom is juist thuis vertellen soms moeilijk?"}]}

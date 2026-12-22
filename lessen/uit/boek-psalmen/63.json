@@ -1,0 +1,34 @@
+{"title":"Dorst naar God","chapter":63,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een lied uit de woestijn","body":"Boven deze psalm staat dat David in de woestijn van Juda is. Dat is een droog en ruig gebied, waar water heel kostbaar is. Het landschap komt terug in de woorden van het lied.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van David"},
+  {"icon":"desert","label":"Waar","value":"In de woestijn van Juda"},
+  {"icon":"heart","label":"Soort lied","value":"Een lied van verlangen en vertrouwen"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_63_context","kind":"Meerkeuze","q":"Waar is David volgens het opschrift van de psalm?","options":["In zijn paleis in de stad","In de woestijn van Juda","Op een schip op zee"],"answer":1,"exp":"Het opschrift noemt de woestijn van Juda, een droog gebied.","passage":{"chapter":63,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 63","scenes":[
+  {"title":"Als droge grond","ref":"Psalm 63:1-2","icon":"desert","place":null,"visual":"none","beats":[
+   {"k":"text","text":"David spreekt God direct aan als zijn God. Vroeg in de morgen zoekt hij Hem al."},
+   {"k":"text","text":"Hij verlangt naar God zoals iemand in een dor land naar water verlangt. Dat verlangen voelt hij met heel zijn wezen."},
+   {"k":"verse","passage":{"chapter":63,"from":2,"to":2}},
+   {"k":"ask","q":"Waarmee vergelijkt David zijn verlangen naar God?","options":["Met dorst in een land zonder water","Met honger na een slechte oogst","Met kou in een lange winternacht"],"answer":0,"reply":"De woestijn om hem heen wordt een beeld. Zoals een mens water nodig heeft, zo heeft David God nodig."}]},
+  {"title":"Beter dan het leven","ref":"Psalm 63:3-6","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"David denkt terug aan het heiligdom, de plek waar God vereerd wordt. Daar zag hij iets van Gods kracht en eer."},
+   {"k":"text","text":"Gods trouwe liefde is voor hem meer waard dan het leven zelf. Daarom wil hij God prijzen en zijn handen naar Hem opheffen."},
+   {"k":"verse","passage":{"chapter":63,"from":4,"to":5}},
+   {"k":"text","text":"Hij verwacht dat hij weer vol en tevreden zal zijn, als na een rijke maaltijd."}]},
+  {"title":"Wakker in de nacht","ref":"Psalm 63:7-9","icon":"bed","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Ook in de nacht, als hij op bed ligt en wakker is, denkt David aan God."},
+   {"k":"text","text":"Hij weet dat God hem eerder geholpen heeft. Hij voelt zich veilig, zoals een jong vogeltje onder de vleugels."},
+   {"k":"verse","passage":{"chapter":63,"from":8,"to":9}},
+   {"k":"ask","q":"Waarom durft David in de schaduw van Gods vleugels te zingen?","options":["Omdat de woestijn ineens vol water staat","Omdat zijn vijanden al verdwenen zijn","Omdat God hem eerder geholpen heeft"],"answer":2,"reply":"Wat God al gedaan heeft, geeft hem houvast. David houdt zich aan Hem vast en God ondersteunt hem."}]},
+  {"title":"Vijanden en de koning","ref":"Psalm 63:10-12","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Er zijn mensen die David willen vernietigen. Hij zegt dat juist zij ten onder zullen gaan."},
+   {"k":"text","text":"De koning zal blij zijn in God. Wie leugens spreekt, zal moeten zwijgen."},
+   {"k":"verse","passage":{"chapter":63,"from":12,"to":12}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_63_volgorde","q":"Zet de stappen van de psalm in de goede volgorde","items":["David verlangt naar God als naar water","Hij denkt terug aan het heiligdom","Hij denkt in de nacht aan Gods hulp","Hij kijkt naar het einde van zijn vijanden"],"exp":"De psalm begint bij de dorst (2), gaat via de herinnering (3) en de nacht (7) naar de vijanden (10).","passage":{"chapter":63,"from":2,"to":12}},
+ {"t":"read","stage":"Lezen","wise":"Let op de woorden voor het lichaam: dorst, lippen, handen, mond. David gelooft met zijn hele bestaan.","passages":[{"chapter":63,"from":1,"to":12}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_63_liefde","kind":"Meerkeuze","q":"Wat is voor David meer waard dan het leven?","options":["Gods trouwe liefde","Zijn koningschap","Een bron met fris water"],"answer":0,"exp":"David zegt dat Gods trouwe liefde het leven zelf overtreft (63:4).","passage":{"chapter":63,"from":4,"to":4}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_63_waar","kind":"Waar of onwaar","q":"David denkt alleen aan God als het goed met hem gaat.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij zingt dit in de woestijn, terwijl mensen hem kwaad willen doen (63:1,10).","passage":{"chapter":63,"from":7,"to":10}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_63_kern","kind":"Denkvraag","q":"Wat doet de droge woestijn in deze psalm?","options":["Ze laat zien dat God daar niet kan komen","Ze maakt duidelijk hoe hard David God nodig heeft","Ze is de straf die David zelf heeft gekozen"],"answer":1,"exp":"Het land zonder water wordt een beeld voor het verlangen van David naar God.","passage":{"chapter":63,"from":2,"to":2}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_63_koppel","pairs":[["Dor land","verlangen naar God"],["Vleugels","veiligheid bij God"],["Rijke maaltijd","tevreden zijn"]],"exp":"David gebruikt beelden die iedereen kent om zijn band met God te beschrijven.","passage":{"chapter":63,"from":2,"to":8}},
+ {"t":"info","stage":"Verdieping","title":"Vasthouden en vastgehouden worden","body":"In vers 9 staan twee bewegingen naast elkaar. David klampt zich aan God vast, en Gods rechterhand houdt hem overeind. Zijn geloof hangt dus niet alleen aan de kracht van zijn eigen greep."},
+ {"t":"reflect","stage":"Verdieping","q":"Is er een moment waarop jij iets van verlangen of dorst kent zoals David? Waar ging dat verlangen naar uit?"}]}

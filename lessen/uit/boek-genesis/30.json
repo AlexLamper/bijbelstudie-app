@@ -13,7 +13,7 @@
   {"title":"God denkt aan Rachel","ref":"Genesis 30:14-24","icon":"heart","place":null,"visual":"none","beats":[
    {"k":"text","text":"Ruben vindt liefdesappels, een vrucht waarvan men dacht dat die vruchtbaar maakte. Rachel wil ze hebben. In ruil slaapt Jakob die nacht bij Lea."},
    {"k":"text","text":"Lea krijgt nog twee zonen, Issaschar en Zebulon, en een dochter, Dina."},
-   {"k":"text","text":"Niet de vruchten maar God geeft de uitkomst: Hij denkt aan Rachel en verhoort haar."},
+   {"k":"text","text":"Dan denkt God aan Rachel. Hij verhoort haar, en zij krijgt een zoon: Jozef."},
    {"k":"verse","passage":{"chapter":30,"from":22,"to":24}}]},
   {"title":"Wat is mijn loon?","ref":"Genesis 30:25-36","icon":"hand","place":null,"visual":"none","beats":[
    {"k":"text","text":"Na de geboorte van Jozef wil Jakob naar huis. Laban wil hem niet kwijt: hij heeft gemerkt dat de HEER hem om Jakob zegent."},
@@ -27,7 +27,7 @@
  {"t":"order","stage":"Verhaallijn","id":"boek-genesis_30_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Rachel geeft Bilha aan Jakob","Jozef wordt geboren","Jakob vraagt om te mogen vertrekken","Jakob krijgt grote kudden"],"exp":"Eerst Bilha (4), dan Jozef (24), de vraag van Jakob (25) en de rijkdom (43).","passage":{"chapter":30,"from":1,"to":43}},
  {"t":"read","stage":"Lezen","wise":"Let op wat Rachel en Lea zeggen bij de namen van de kinderen.","passages":[{"chapter":30,"from":1,"to":24}]},
  {"t":"mc","stage":"Begrip","id":"boek-genesis_30_jozef","kind":"Meerkeuze","q":"Wat zegt het hoofdstuk over de geboorte van Jozef?","options":["God dacht aan Rachel en verhoorde haar","De liefdesappels deden het werk","Laban zorgde voor een wonder"],"answer":0,"exp":"God denkt aan Rachel en geeft haar een zoon (30:22-23).","passage":{"chapter":30,"from":22,"to":23}},
- {"t":"mc","stage":"Begrip","id":"boek-genesis_30_laban","kind":"Denkvraag","q":"Waarom wil Laban dat Jakob blijft?","options":["Hij kan Jakob niet missen als zijn zoon","Hij merkt dat de HEER hem om Jakob zegent","Hij is bang dat Ezau anders komt"],"answer":1,"exp":"Laban zegt dat de HEER hem vanwege Jakob heeft gezegend (30:27).","passage":{"chapter":30,"from":27,"to":27}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_30_laban","kind":"Denkvraag","q":"Waarom wil Laban dat Jakob blijft?","options":["Hij kan Jakob niet missen als zijn zoon","Hij merkt dat de HEER hem om Jakob zegent","Hij is bang voor wat Ezau zal doen"],"answer":1,"exp":"Laban zegt dat de HEER hem vanwege Jakob heeft gezegend (30:27).","passage":{"chapter":30,"from":27,"to":27}},
  {"t":"mc","stage":"Begrip","id":"boek-genesis_30_waar","kind":"Waar of onwaar","q":"Lea en Rachel leven in dit hoofdstuk in grote vrede.","options":["Waar","Onwaar"],"answer":1,"exp":"Er is jaloezie en wedijver tussen de zussen (30:1, 8, 15).","passage":{"chapter":30,"from":8,"to":15}},
  {"t":"match","stage":"Begrip","id":"boek-genesis_30_koppel","pairs":[["Ruben","vindt de liefdesappels"],["Rachel","wordt de moeder van Jozef"],["Laban","haalt gevlekte dieren weg"]],"exp":"Dit staat in de verzen 14, 23-24 en 35.","passage":{"chapter":30,"from":14,"to":35}},
  {"t":"info","stage":"Verdieping","title":"God werkt door een verdeeld gezin","body":"Jaloezie, ruil en slimme streken: het gaat er menselijk aan toe. Toch groeit juist hier het gezin waaruit het volk Israël komt. God houdt zijn belofte van veel nakomelingen.","passages":[{"book":"Genesis","chapter":28,"from":14,"to":14}]},

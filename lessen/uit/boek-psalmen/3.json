@@ -88,14 +88,14 @@
       },
       {
        "k": "text",
-       "text": "God is voor hem als een schild. Hij tilt zijn hoofd weer op, dat eerst gebogen was."
+       "text": "God is voor hem als een schild. En God tilt Davids hoofd op, zodat hij weer moed krijgt."
       },
       {
        "k": "ask",
        "q": "Wat bedoelt David als hij God een schild noemt?",
        "options": [
-        "God verbergt zijn kroon",
-        "God geeft hem wapens",
+        "God geeft hem een nieuw leger",
+        "God maakt hem onzichtbaar",
         "God beschermt hem"
        ],
        "answer": 2,

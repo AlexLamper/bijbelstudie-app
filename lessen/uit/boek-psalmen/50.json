@@ -1,0 +1,36 @@
+{"title":"God houdt rechtszitting","chapter":50,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Het volk voor de rechter","body":"In deze psalm roept God hemel en aarde op als getuigen. Hij spreekt niet eerst vreemde volken aan, maar zijn eigen volk.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Een psalm van Asaf, een zangleider uit de tijd van David"},
+  {"icon":"scroll","label":"Offer","value":"Een gave aan God, vaak een dier op het altaar"},
+  {"icon":"heart","label":"Gelofte","value":"Een belofte aan God die je moet nakomen"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_50_context","kind":"Meerkeuze","q":"Wie is in deze psalm de rechter?","options":["De koning van Israël","God zelf","Een groep priesters"],"answer":1,"exp":"God roept de aarde op en oordeelt zelf.","passage":{"chapter":50,"from":6,"to":6}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 50","scenes":[
+  {"title":"De zitting begint","ref":"Psalm 50:1-6","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God spreekt en roept de hele aarde. Hij verschijnt stralend uit Sion, met vuur en storm om zich heen."},
+   {"k":"text","text":"Hemel en aarde moeten getuige zijn. God laat zijn trouwe volgelingen bij elkaar komen, die met offers een verbond met Hem sloten."},
+   {"k":"verse","passage":{"chapter":50,"from":4,"to":4}}]},
+  {"title":"God heeft geen honger","ref":"Psalm 50:7-13","icon":"food","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God klaagt niet dat er te weinig geofferd wordt. De offers komen steeds."},
+   {"k":"text","text":"Maar Hij heeft geen stier of bok van hen nodig. Alle dieren in het bos en op de bergen zijn al van Hem."},
+   {"k":"verse","passage":{"chapter":50,"from":12,"to":12}},
+   {"k":"ask","q":"Waarom heeft God de dieren van het volk niet nodig?","options":["Alles op de wereld is al van Hem","De dieren zijn niet gezond genoeg","Hij wil alleen nog goud ontvangen"],"answer":0,"reply":"Een offer is geen voedsel voor God, alsof Hij iets tekortkomt."}]},
+  {"title":"Wat Hij wel zoekt","ref":"Psalm 50:14-15","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God vraagt om dank en om beloften die worden nagekomen."},
+   {"k":"text","text":"En Hij nodigt uit: roep Mij aan als je in nood bent. Ik zal je redden, en jij zult Mij eren."},
+   {"k":"verse","passage":{"chapter":50,"from":15,"to":15}}]},
+  {"title":"Mooie woorden, ander leven","ref":"Psalm 50:16-21","icon":"question","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan spreekt God iemand aan die zijn verbond wel op de lippen neemt, maar er niet naar leeft."},
+   {"k":"text","text":"Die persoon doet mee met dieven en mensen die overspel plegen, bedriegt en maakt zijn eigen broer zwart."},
+   {"k":"text","text":"God zweeg een tijd. Daaruit dacht die mens dat God net zo was als hij. Nu maakt God de aanklacht duidelijk."},
+   {"k":"ask","q":"Wat dacht de goddeloze toen God zweeg?","options":["Dat God niet meer bestond","Dat God net zo dacht als hij","Dat God hem wilde belonen"],"answer":1,"reply":"Zwijgen is geen instemming. Dat maakt God hier duidelijk."}]},
+  {"title":"Er is nog een weg","ref":"Psalm 50:22-23","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het slot is een ernstige waarschuwing: denk hierover na, jullie die God vergeten."},
+   {"k":"text","text":"Maar er is uitzicht. Wie dankt, eert God, en wie zijn weg goed richt, zal Gods redding zien."},
+   {"k":"verse","passage":{"chapter":50,"from":23,"to":23}}]}]},
+ {"t":"read","stage":"Lezen","wise":"Let op de twee groepen die God aanspreekt, vanaf vers 7 en vanaf vers 16.","passages":[{"chapter":50,"from":7,"to":23}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_50_vraagt","kind":"Meerkeuze","q":"Wat vraagt God van zijn volk?","options":["Zo veel mogelijk dieren brengen","Een nieuwe tempel bouwen","Dank brengen en Hem aanroepen in nood"],"answer":2,"exp":"Het gaat om een leven dat met God verbonden is.","passage":{"chapter":50,"from":14,"to":15}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_50_waar","kind":"Waar of onwaar","q":"Wie vroom praat, is volgens de psalm altijd in orde bij God.","options":["Waar","Onwaar"],"answer":1,"exp":"God verwijt iemand dat woorden en daden niet bij elkaar passen.","passage":{"chapter":50,"from":16,"to":20}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_50_kern","kind":"Denkvraag","q":"Welke fout verbindt de twee groepen in de psalm?","options":["Een verkeerd beeld van wie God is","Te weinig kennis van de sterren","Te weinig geld voor de offers"],"answer":0,"exp":"De een denkt dat God offers nodig heeft, de ander dat God is zoals hij.","passage":{"chapter":50,"from":12,"to":21}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_50_koppel","pairs":[["Dieren van het bos","al van God"],["Dag van nood","God aanroepen"],["Gods zwijgen","geen goedkeuring"]],"exp":"De psalm zet recht hoe het volk over God denkt.","passage":{"chapter":50,"from":10,"to":21}},
+ {"t":"info","stage":"Verdieping","title":"Offers en het hart","body":"De profeten zeggen vaker dat offers zonder gehoorzaamheid leeg zijn. Samuël zegt tegen koning Saul dat luisteren naar God beter is dan offeren.","passages":[{"book":"1 Samuël","chapter":15,"from":22,"to":22}]},
+ {"t":"reflect","stage":"Verdieping","q":"Waarvoor zou jij vandaag kunnen danken?"}]}

@@ -1,0 +1,33 @@
+{"title":"Geboren in Sion","chapter":87,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een lied over een bijzondere stad","body":"Sion is de berg in Jeruzalem waar Gods tempel staat, en ook een naam voor de stad zelf. Dit korte lied zegt iets verrassends: ook andere volken krijgen er burgerrecht.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Een lied van de zonen van Korach"},
+  {"icon":"crown","label":"Onderwerp","value":"Sion, de stad van God"},
+  {"icon":"scroll","label":"Rahab","value":"Hier een dichterlijke naam voor Egypte"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_87_context","kind":"Meerkeuze","q":"Wat is Sion in deze psalm?","options":["Een rivier in Egypte","Een koning van Babel","De stad van God, waar zijn tempel staat"],"answer":2,"exp":"De psalm noemt Sion de stad van God (87:2-3).","passage":{"chapter":87,"from":2,"to":3}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 87","scenes":[
+  {"title":"Gods geliefde stad","ref":"Psalm 87:1-3","icon":"mountain","place":"Zion","visual":"none","beats":[
+   {"k":"text","text":"God heeft de stad zelf gegrondvest, op de heilige bergen."},
+   {"k":"text","text":"Hij houdt van de poorten van Sion, meer dan van alle andere woonplaatsen in Israël."},
+   {"k":"verse","passage":{"chapter":87,"from":3,"to":3}}]},
+  {"title":"Volken die God kennen","ref":"Psalm 87:4","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan noemt God volken die ver weg wonen of vijanden waren: Egypte en Babel, de Filistijnen, Tyrus en Kus."},
+   {"k":"text","text":"Hij rekent ze tot de mensen die Hem kennen. Van hen wordt gezegd dat zij in Sion geboren zijn."},
+   {"k":"verse","passage":{"chapter":87,"from":4,"to":4}},
+   {"k":"ask","q":"Wat is verrassend aan de volken die God noemt?","options":["Ook vroegere vijanden mogen bij Sion horen","Alleen volken uit Israël worden genoemd","Zij moeten allemaal Sion verlaten"],"answer":0,"reply":"Volken als Egypte en Babel stonden tegenover Israël. Toch krijgen ze hier een plek bij God."}]},
+  {"title":"Ingeschreven door God","ref":"Psalm 87:5-6","icon":"book","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het beeld is dat van een burgerlijst. God schrijft zelf op wie er bij zijn stad hoort."},
+   {"k":"text","text":"Telkens klinkt het: deze is daar geboren. De Allerhoogste zelf houdt de stad stevig in stand."},
+   {"k":"verse","passage":{"chapter":87,"from":6,"to":6}},
+   {"k":"ask","q":"Wie maakt de lijst van de burgers op?","options":["De zangers van de tempel","God zelf","De koning van Babel"],"answer":1,"reply":"God telt en schrijft op. Het burgerschap is dus zijn geschenk."}]},
+  {"title":"Alle bronnen in u","ref":"Psalm 87:7","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het lied eindigt vrolijk, met zang en dans of muziek."},
+   {"k":"text","text":"Sion wordt de plek van alle bronnen genoemd: daar komt het leven en de vreugde vandaan."},
+   {"k":"verse","passage":{"chapter":87,"from":7,"to":7}}]}]},
+ {"t":"map","stage":"Gedachtegang","title":"Van ver weg naar Sion","focus":["Zion","Babel","Egypte","Tyrus"],"notes":{"Zion":"De berg in Jeruzalem","Babel":"Ver in het oosten","Egypte":"In het zuidwesten","Tyrus":"Havenstad in het noorden"},"tasks":[{"q":"Tik op het land dat de psalm Rahab noemt","place":"Egypte","exp":"Rahab is hier een dichterlijke naam voor Egypte."}]},
+ {"t":"read","stage":"Lezen","wise":"Let op het zinnetje over geboren worden dat steeds terugkomt.","passages":[{"chapter":87,"from":1,"to":7}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_87_geboren","kind":"Meerkeuze","q":"Wat betekent het dat iemand uit een ander volk 'in Sion geboren' heet?","options":["Hij is per ongeluk daar ter wereld gekomen","Hij moet belasting betalen aan de stad","Hij telt mee als volwaardige burger bij God"],"answer":2,"exp":"Wie daar geboren is, hoort er helemaal bij. God rekent ook vreemdelingen zo (87:5-6).","passage":{"chapter":87,"from":5,"to":6}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_87_waar","kind":"Waar of onwaar","q":"Volgens deze psalm is er bij God alleen plaats voor mensen uit Israël.","options":["Waar","Onwaar"],"answer":1,"exp":"Egypte, Babel, Filistea, Tyrus en Kus worden genoemd (87:4).","passage":{"chapter":87,"from":4,"to":4}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_87_kern","kind":"Denkvraag","q":"Waarom is Sion zo bijzonder in dit lied?","options":["Omdat God die stad liefheeft en er mensen samenbrengt","Omdat het de grootste stad van de wereld is","Omdat er de meeste soldaten wonen"],"answer":0,"exp":"De stad dankt haar eer aan Gods liefde, niet aan haar grootte (87:2).","passage":{"chapter":87,"from":2,"to":6}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_87_koppel","pairs":[["Poorten van Sion","God heeft ze lief"],["Burgerlijst","God schrijft de volken in"],["Bronnen","leven en vreugde"]],"exp":"Liefde, burgerrecht en vreugde vatten het lied samen.","passage":{"chapter":87,"from":2,"to":7}},
+ {"t":"info","stage":"Verdieping","title":"Een droom die de profeten delen","body":"Ook de profeet Jesaja ziet voor zich dat veel volken naar de berg van de HEER komen om van Hem te leren. Psalm 87 zingt over diezelfde hoop.","passages":[{"book":"Jesaja","chapter":2,"from":2,"to":3}]},
+ {"t":"reflect","stage":"Verdieping","q":"Wanneer had jij het gevoel er ergens echt bij te horen?"}]}

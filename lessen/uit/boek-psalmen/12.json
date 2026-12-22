@@ -11,8 +11,8 @@
    "facts": [
     {
      "icon": "warning",
-     "label": "Probleem",
-     "value": "Vleien: iets aardigs zeggen om er zelf beter van te worden"
+     "label": "Vleien",
+     "value": "Iets aardigs zeggen om er zelf beter van te worden"
     },
     {
      "icon": "people",
@@ -33,11 +33,11 @@
    "kind": "Meerkeuze",
    "q": "Waar gaat deze psalm vooral over?",
    "options": [
-    "Over woorden die wel of niet te vertrouwen zijn",
     "Over het bouwen van een nieuwe tempel",
+    "Over woorden die wel of niet te vertrouwen zijn",
     "Over een reis naar een ver land"
    ],
-   "answer": 0,
+   "answer": 1,
    "exp": "Valse lippen staan tegenover de zuivere woorden van God.",
    "passage": {
     "chapter": 12,
@@ -213,11 +213,11 @@
    "kind": "Denkvraag",
    "q": "Waarom is een dubbel hart zo schadelijk?",
    "options": [
-    "Je hoort de ander dan niet meer praten",
     "Je weet niet meer wat iemand echt bedoelt",
-    "Je moet alles twee keer zeggen"
+    "Je hoort niet meer wat iemand tegen je zegt",
+    "Je moet alles twee keer aan iemand vertellen"
    ],
-   "answer": 1,
+   "answer": 0,
    "exp": "Als woorden en bedoelingen uit elkaar lopen, verdwijnt het vertrouwen.",
    "passage": {
     "chapter": 12,

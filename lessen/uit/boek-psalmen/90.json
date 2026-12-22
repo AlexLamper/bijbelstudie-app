@@ -1,0 +1,38 @@
+{"title":"Leer ons onze dagen tellen","chapter":90,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Het gebed van Mozes","body":"Hier begint deel 4 van de Psalmen. Deze psalm zet de eeuwige God naast de mens, die maar kort leeft. Mozes zag een heel volk in de woestijn ouder worden.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van Mozes"},
+  {"icon":"calendar","label":"Thema","value":"Gods eeuwigheid en ons korte leven"},
+  {"icon":"pray","label":"Soort lied","value":"Een gebed van het volk"}]},
+ {"t":"outline","stage":"Context","title":"Een nieuw deel","body":"Na de donkere psalmen van deel 3 klinkt nu steeds: de HEER is Koning.","current":3,"parts":[
+  {"icon":"road","title":"Boek I","range":"1-41","desc":"Vooral liederen van David."},
+  {"icon":"crown","title":"Boek II","range":"42-72","desc":"Korach en David."},
+  {"icon":"question","title":"Boek III","range":"73-89","desc":"Donkere psalmen van Asaf en Korach."},
+  {"icon":"mountain","title":"Boek IV","range":"90-106","desc":"Begint bij Mozes; de HEER is Koning."},
+  {"icon":"star","title":"Boek V","range":"107-150","desc":"Reisliederen en slotpsalmen vol lof."}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_90_context","kind":"Meerkeuze","q":"Welke tegenstelling staat centraal in deze psalm?","options":["Rijke mensen tegenover arme mensen","Israël tegenover Egypte","De eeuwige God tegenover de sterfelijke mens"],"answer":2,"exp":"God is er altijd, de mens vergaat snel (90:2-6).","passage":{"chapter":90,"from":2,"to":6}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 90","scenes":[
+  {"title":"Een thuis door de tijd","ref":"Psalm 90:1-2","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het gebed begint met vertrouwen. God is voor elke generatie een veilige plek geweest."},
+   {"k":"text","text":"Al voordat de bergen er waren, was Hij God. Zonder begin en zonder einde."},
+   {"k":"verse","passage":{"chapter":90,"from":2,"to":2}}]},
+  {"title":"Als gras","ref":"Psalm 90:3-6","icon":"grain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De mens keert terug tot stof. Voor God is een heel lange tijd als de dag van gisteren, of als een deel van de nacht."},
+   {"k":"text","text":"Mensen zijn als gras dat in de morgen bloeit en in de avond verdort."},
+   {"k":"verse","passage":{"chapter":90,"from":6,"to":6}},
+   {"k":"ask","q":"Wat wil het beeld van het gras zeggen?","options":["Een mensenleven is kort en kwetsbaar","Mensen groeien altijd door","Het land heeft te weinig regen"],"answer":0,"reply":"Zoals gras in de hitte snel verdwijnt, zo snel gaat een leven voorbij."}]},
+  {"title":"Eerlijk over schuld","ref":"Psalm 90:7-11","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het volk voelt Gods boosheid. Ook de verborgen zonden liggen in het licht voor Hem."},
+   {"k":"text","text":"Het leven is vol moeite, zelfs als iemand oud wordt. Dan is het voorbij, alsof je wegvliegt."},
+   {"k":"verse","passage":{"chapter":90,"from":8,"to":8}}]},
+  {"title":"Wijs worden en blij","ref":"Psalm 90:12-17","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"verse","passage":{"chapter":90,"from":12,"to":12}},
+   {"k":"text","text":"Dagen tellen betekent beseffen dat de tijd beperkt is, en daarom verstandig leven."},
+   {"k":"text","text":"Dan volgt de bede: kom terug, vul ons in de morgen met uw liefde en geef blijdschap. En laat ons werk blijven."},
+   {"k":"ask","q":"Waar vraagt het gebed aan het eind om?","options":["Dat niemand ooit meer hoeft te werken","Dat God het werk van hun handen bevestigt","Dat de bergen voor altijd verdwijnen"],"answer":1,"reply":"Een kort leven is niet zinloos als God aan het werk van mensen blijvende waarde geeft."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_90_volgorde","q":"Zet de gang van het gebed in de goede volgorde","items":["God is er altijd","De mens vergaat als gras","Zonden staan in het licht","Gebed om wijsheid en blijdschap"],"exp":"Van Gods eeuwigheid naar onze kwetsbaarheid, en dan naar hoop.","passage":{"chapter":90,"from":1,"to":17}},
+ {"t":"read","stage":"Lezen","wise":"Let bij de laatste verzen op alles wat de bidder durft te vragen.","passages":[{"chapter":90,"from":1,"to":17}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_90_wijs","kind":"Meerkeuze","q":"Wat levert het op als een mens zijn dagen leert tellen?","options":["Hij gaat beter rekenen met geld","Hij krijgt een wijs hart","Hij hoeft niet meer te sterven"],"answer":1,"exp":"Wie beseft dat zijn tijd beperkt is, leert wijs te leven (90:12).","passage":{"chapter":90,"from":12,"to":12}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_90_waar","kind":"Waar of onwaar","q":"Omdat het leven kort is, vindt de bidder dat werk er niet toe doet.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij vraagt juist of God het werk van hun handen wil bevestigen (90:17).","passage":{"chapter":90,"from":17,"to":17}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_90_koppel","pairs":[["Voor de bergen","God was er al"],["Gras in de avond","het leven gaat voorbij"],["Morgen","nieuwe liefde en vreugde"]],"exp":"De psalm kijkt van eeuwigheid naar de dag van morgen.","passage":{"chapter":90,"from":2,"to":14}},
+ {"t":"info","stage":"Verdieping","title":"Een dag als duizend jaar","body":"Petrus gebruikt later de gedachte van vers 4. Hij schrijft aan mensen die vinden dat Gods belofte lang op zich laat wachten: God telt de tijd anders, en zijn geduld geeft ruimte.","passages":[{"book":"2 Petrus","chapter":3,"from":8,"to":9}]},
+ {"t":"reflect","stage":"Verdieping","q":"Als je jouw dagen telt, waar wil je dan meer tijd aan geven?"}]}

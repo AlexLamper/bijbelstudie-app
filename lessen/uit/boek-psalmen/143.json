@@ -1,0 +1,36 @@
+{"title":"Dorstig als droog land","chapter":143,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Klacht en schuldbesef","body":"Een vijand zit de dichter op de hielen. Toch doet hij niet alsof hij zelf zonder fouten is. De kerk telt dit lied vanouds bij de boetpsalmen.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van David"},
+  {"icon":"pray","label":"Boetpsalm","value":"Een gebed waarin iemand erkent dat hij schuldig is"},
+  {"icon":"scroll","label":"Sela","value":"Een woord in de psalmen, waarschijnlijk een teken voor de muziek"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_143_context","kind":"Meerkeuze","q":"Wat is een boetpsalm?","options":["Een lied voor een bruiloft","Een gebed waarin iemand zijn schuld erkent","Een lied over een overwinning"],"answer":1,"exp":"Boete heeft te maken met schuld. Zo'n gebed vraagt God om genade.","passage":{"chapter":143,"from":2,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 143","scenes":[
+  {"title":"Niet naar de rechtbank","ref":"Psalm 143:1-2","icon":"scroll","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter vraagt God te luisteren. Hij rekent erop dat God trouw en rechtvaardig is."},
+   {"k":"text","text":"Maar hij vraagt ook: maak er geen rechtszaak van met mij. Geen mens kan dan vrijuit gaan."},
+   {"k":"verse","passage":{"chapter":143,"from":2,"to":2}},
+   {"k":"ask","q":"Waarom wil de dichter geen rechtszaak met God?","options":["Omdat niemand voor God zonder schuld is","Omdat God niet luistert naar zijn volk","Omdat zijn vijand de rechter is"],"answer":0,"reply":"Hij noemt zichzelf niet beter dan anderen. Hij heeft Gods genade nodig."}]},
+  {"title":"Als in het donker","ref":"Psalm 143:3-4","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Een vijand vervolgt hem en drukt zijn leven tegen de grond."},
+   {"k":"text","text":"Het voelt alsof hij in het donker zit, bij mensen die allang dood zijn."},
+   {"k":"text","text":"Van binnen is hij de moed kwijt. Zijn hart is van streek."}]},
+  {"title":"Terugdenken en de handen uitstrekken","ref":"Psalm 143:5-6","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan denkt de dichter aan vroeger. Hij denkt na over wat God toen heeft gedaan."},
+   {"k":"text","text":"Hij strekt zijn handen naar God uit. Hij heeft Hem nodig zoals droog land regen nodig heeft."},
+   {"k":"verse","passage":{"chapter":143,"from":6,"to":6}},
+   {"k":"ask","q":"Wat helpt de dichter om weer naar God te kijken?","options":["Dat zijn vijand is weggegaan","Dat hij goed geslapen heeft","Dat hij terugdenkt aan Gods daden"],"answer":2,"reply":"Zijn geheugen geeft houvast. Wat God eerder deed, geeft moed om nu te bidden."}]},
+  {"title":"Wijs mij de weg","ref":"Psalm 143:7-10","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu komen de vragen snel achter elkaar. Antwoord gauw, verberg U niet, laat mij in de morgen merken dat U trouw bent."},
+   {"k":"text","text":"Hij wil niet alleen gered worden. Hij wil ook leren welke weg hij moet gaan."},
+   {"k":"verse","passage":{"chapter":143,"from":10,"to":10}}]},
+  {"title":"Om wie God is","ref":"Psalm 143:11-12","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter vraagt om nieuw leven en om uitkomst. Hij doet daarvoor een beroep op Gods naam en gerechtigheid."},
+   {"k":"text","text":"Ook vraagt hij God om zijn vijanden te vernietigen. Dat is een hard gebed. Hij laat de afrekening aan God."},
+   {"k":"text","text":"De laatste woorden zijn: ik ben uw knecht. Daarmee zegt hij bij wie hij hoort."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_143_volgorde","q":"Zet de gedachten van de dichter in de goede volgorde","items":["Niemand is voor God rechtvaardig","Een vijand drukt mij neer","Ik denk aan Gods vroegere daden","Leer mij te doen wat U wilt"],"exp":"Eerst de schuld (2), dan de nood (3), het terugdenken (5) en de vraag om leiding (10).","passage":{"chapter":143,"from":1,"to":12}},
+ {"t":"read","stage":"Lezen","wise":"Lees vooral de tweede helft. Tel eens hoeveel verschillende dingen de dichter aan God vraagt.","passages":[{"chapter":143,"from":5,"to":10}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_143_land","kind":"Meerkeuze","q":"Wat bedoelt de dichter met het dorstige land?","options":["Dat er droogte is in zijn streek","Dat hij God nodig heeft zoals droge grond water","Dat hij een akker wil kopen"],"answer":1,"exp":"Het is een beeld voor zijn verlangen naar God (143:6).","passage":{"chapter":143,"from":6,"to":6}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_143_vraag","kind":"Denkvraag","q":"Wat vraagt de dichter naast redding van zijn vijanden?","options":["Rijkdom en een lang leven voor zijn zoons","Een eigen paleis om in te wonen","Dat God hem leert Zijn wil te doen"],"answer":2,"exp":"Hij wil dat God hem de weg wijst en zijn goede Geest hem leidt (143:8, 10).","passage":{"chapter":143,"from":10,"to":10}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_143_koppel","pairs":[["De morgen","horen van Gods trouw"],["Dorstig land","verlangen naar God"],["Effen land","een veilige weg"]],"exp":"In de morgen wil hij Gods trouw horen (8), hij verlangt als droog land (6) en vraagt om een vlakke weg (10).","passage":{"chapter":143,"from":6,"to":10}},
+ {"t":"info","stage":"Verdieping","title":"Paulus sluit hierbij aan","body":"In de brief aan de Romeinen schrijft Paulus dat geen mens rechtvaardig wordt door de wet te houden. Zijn woorden klinken als vers 2 van deze psalm.","passages":[{"book":"Romeinen","chapter":3,"from":20,"to":20}]},
+ {"t":"reflect","stage":"Verdieping","q":"Welke goede herinnering helpt jou als het nu moeilijk is?"}]}

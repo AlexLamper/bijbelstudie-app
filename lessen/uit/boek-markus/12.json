@@ -4,13 +4,14 @@
 {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Markus 12","scenes":[
 {"title":"De wijnboeren","ref":"Markus 12:1-12","icon":"house","place":null,"visual":"none","beats":[
 {"k":"text","text":"Jezus vertelt over een man die een wijngaard aan boeren verhuurt. Hij stuurt knechten om zijn deel van de oogst. Ze worden geslagen en gedood."},
-{"k":"text","text":"Ten slotte stuurt hij zijn geliefde zoon. Ook die doden ze. De eigenaar zal de wijngaard aan anderen geven."},
+{"k":"text","text":"Ten slotte stuurt hij zijn geliefde zoon. Ook die doden ze. De eigenaar zal de boeren straffen en de wijngaard aan anderen geven."},
 {"k":"text","text":"Jezus noemt ook de steen die de bouwers afkeurden en die de hoeksteen werd. De leiders begrijpen dat het over hen gaat."},
 {"k":"ask","q":"Aan wie doet de zoon in het verhaal denken?","options":["Aan Jezus zelf","Aan een van de boeren","Aan de keizer"],"answer":0,"reply":"Bij de doop en op de berg noemde God Jezus zijn geliefde Zoon. Hier vertelt Jezus wat Hem te wachten staat."}]},
 {"title":"Belasting betalen","ref":"Markus 12:13-17","icon":"warning","place":null,"visual":"none","beats":[
 {"k":"text","text":"Farizeeën en herodianen vragen: mag je de keizer belasting betalen? Bij ja of nee zit Jezus in de problemen."},
 {"k":"text","text":"Jezus vraagt een munt. Daarop staat het beeld van de keizer."},
-{"k":"verse","passage":{"chapter":12,"from":17,"to":17}}]},
+{"k":"verse","passage":{"chapter":12,"from":17,"to":17}},
+{"k":"text","text":"Zo geeft Jezus de keizer zijn deel. Maar Hij herinnert ook aan God, en die heeft recht op veel meer."}]},
 {"title":"Leven na de dood","ref":"Markus 12:18-27","icon":"question","place":null,"visual":"none","beats":[
 {"k":"text","text":"De sadduceeën vertellen over een vrouw die na elkaar met zeven broers getrouwd was. Van wie is zij in de opstanding?"},
 {"k":"text","text":"Jezus zegt dat ze de Schrift en de kracht van God niet kennen. Na de opstanding trouwt men niet meer."},
@@ -30,5 +31,5 @@
 {"t":"mc","stage":"Begrip","id":"boek-markus_12_munt","kind":"Denkvraag","q":"Wat maakt het antwoord over de munt zo sterk?","options":["Jezus weigert iets over belasting te zeggen","Jezus geeft de keizer zijn deel en herinnert eraan dat God recht heeft op meer","Jezus verbiedt iedereen om nog met Romeins geld te betalen"],"answer":1,"exp":"De munt draagt het beeld van de keizer. Wat van God is, hoort bij God: daar valt veel meer onder.","passage":{"chapter":12,"from":15,"to":17}},
 {"t":"mc","stage":"Begrip","id":"boek-markus_12_leiders","kind":"Waar of onwaar","q":"De leiders merken niet dat het verhaal over de wijngaard over hen gaat.","options":["Waar","Onwaar"],"answer":1,"exp":"Ze begrijpen het goed en willen Hem grijpen, maar ze zijn bang voor de menigte.","passage":{"chapter":12,"from":12,"to":12}},
 {"t":"match","stage":"Begrip","id":"boek-markus_12_koppel","pairs":[["De herodianen","vragen naar belasting"],["De sadduceeën","vragen naar de opstanding"],["De schriftgeleerde","vraagt naar het eerste gebod"]],"exp":"Twee vragen zijn een valstrik. De derde man krijgt een bemoedigend woord.","passage":{"chapter":12,"from":13,"to":28}},
-{"t":"info","stage":"Verdieping","title":"Luister, Israël","body":"Jezus begint zijn antwoord met woorden uit Deuteronomium die Joden dagelijks uitspreken: de HEER is een. Het gebod over de naaste komt uit Leviticus. Jezus verbindt die twee.","passages":[{"book":"Deuteronomium","chapter":6,"from":4,"to":5},{"book":"Leviticus","chapter":19,"from":18,"to":18}]},
+{"t":"info","stage":"Verdieping","title":"Luister, Israël","body":"Jezus begint zijn antwoord met woorden uit Deuteronomium die Joden dagelijks uitspreken: de HEER is de enige. Het gebod over de naaste komt uit Leviticus. Jezus verbindt die twee.","passages":[{"book":"Deuteronomium","chapter":6,"from":4,"to":5},{"book":"Leviticus","chapter":19,"from":18,"to":18}]},
 {"t":"reflect","stage":"Verdieping","q":"De weduwe gaf iets kleins dat haar veel kostte. Wat is voor jou kostbaar om te geven?"}]}

@@ -1,0 +1,33 @@
+{"title":"Een gebed van een dienaar","chapter":86,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Vragen en prijzen door elkaar","body":"De dichter is in nood en heeft vijanden. Hij vraagt om hulp, maar vertelt tussendoor steeds wie God is. Zichzelf noemt hij Gods dienaar.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van David"},
+  {"icon":"pray","label":"Soort lied","value":"Een persoonlijk gebed"},
+  {"icon":"heart","label":"Kern","value":"God is goed en wil graag vergeven"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_86_context","kind":"Meerkeuze","q":"Hoe noemt de dichter zichzelf tegenover God?","options":["Als een koning die bevelen geeft","Als een dienaar die hulp nodig heeft","Als een vreemdeling die God niet kent"],"answer":1,"exp":"Hij noemt zich Gods knecht en zegt dat hij arm en hulpbehoevend is (86:1-2).","passage":{"chapter":86,"from":1,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 86","scenes":[
+  {"title":"Luister naar mij","ref":"Psalm 86:1-7","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter vraagt God om zich naar hem toe te buigen en te luisteren. Hij roept de hele dag."},
+   {"k":"text","text":"Hij doet dat met een reden: God is goed, vergeeft graag en is vol trouwe liefde voor wie Hem aanroept."},
+   {"k":"verse","passage":{"chapter":86,"from":5,"to":5}},
+   {"k":"ask","q":"Waarom verwacht de dichter dat God hem zal horen?","options":["Omdat God goed is en graag vergeeft","Omdat hij het zelf altijd goed doet","Omdat hij een groot offer heeft gebracht"],"answer":0,"reply":"Zijn hoop rust op wie God is, niet op zijn eigen prestaties."}]},
+  {"title":"Niemand is als U","ref":"Psalm 86:8-10","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Midden in het gebed gaat de dichter prijzen. Geen andere god is met de HEER te vergelijken."},
+   {"k":"text","text":"Hij verwacht zelfs dat alle volken, door God gemaakt, eens voor Hem zullen buigen."},
+   {"k":"verse","passage":{"chapter":86,"from":9,"to":10}}]},
+  {"title":"Een hart uit een stuk","ref":"Psalm 86:11-13","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu vraagt hij niet alleen om redding, maar ook om onderwijs. Hij wil de weg van God leren."},
+   {"k":"verse","passage":{"chapter":86,"from":11,"to":11}},
+   {"k":"text","text":"Hij wil dat zijn hart niet verdeeld is, maar helemaal op God gericht. Ook dankt hij omdat God hem van de dood heeft gered."},
+   {"k":"ask","q":"Wat vraagt de dichter over zijn hart?","options":["Dat het nooit meer verdriet voelt","Dat het sterker wordt dan dat van zijn vijanden","Dat het helemaal op God gericht is"],"answer":2,"reply":"Hij merkt dat een mens verscheurd kan zijn. Daarom vraagt hij om een ongedeeld hart."}]},
+  {"title":"Geef een teken","ref":"Psalm 86:14-17","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu noemt hij zijn nood: trotse en gewelddadige mensen staan hem naar het leven en houden geen rekening met God."},
+   {"k":"text","text":"Daartegenover zet hij Gods karakter: barmhartig, genadig, geduldig en vol trouw."},
+   {"k":"text","text":"Hij vraagt om kracht en om een teken dat God voor hem is, zodat zijn haters dat zien."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_86_volgorde","q":"Zet de stukken van het gebed in de goede volgorde","items":["Roepen om gehoor","Prijzen dat niemand als God is","Vragen om Gods weg te leren","Vragen om hulp tegen vijanden"],"exp":"Vragen en prijzen wisselen elkaar af.","passage":{"chapter":86,"from":1,"to":17}},
+ {"t":"read","stage":"Lezen","wise":"Let op alles wat de dichter over Gods karakter zegt.","passages":[{"chapter":86,"from":1,"to":17}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_86_volken","kind":"Meerkeuze","q":"Wat verwacht de dichter van de andere volken?","options":["Zij zullen God nooit leren kennen","Zij zullen eens voor God komen buigen","Zij zullen de dichter tot koning kiezen"],"answer":1,"exp":"God heeft alle volken gemaakt en zij zullen zijn naam eren (86:9).","passage":{"chapter":86,"from":9,"to":9}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_86_waar","kind":"Waar of onwaar","q":"De dichter vraagt alleen om redding en wil verder niets van God leren.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij vraagt juist om Gods weg te leren (86:11).","passage":{"chapter":86,"from":11,"to":11}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_86_kern","kind":"Denkvraag","q":"Waarom praat de dichter in zijn nood zoveel over wie God is?","options":["Dat geeft hem vertrouwen bij zijn vragen","Zo vergeet hij zijn vijanden helemaal","God weet anders niet meer wie Hij is"],"answer":0,"exp":"Gods goedheid en geduld zijn de grond van zijn gebed (86:5, 15).","passage":{"chapter":86,"from":15,"to":15}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_86_koppel","pairs":[["Dienaar","zo noemt de dichter zich"],["Ongedeeld hart","helemaal op God gericht"],["Teken ten goede","zichtbaar bewijs van hulp"]],"exp":"Drie dingen die de dichter in zijn gebed zegt.","passage":{"chapter":86,"from":2,"to":17}},
+ {"t":"info","stage":"Verdieping","title":"Woorden van de berg Sinaï","body":"Vers 15 lijkt sterk op wat God over zichzelf zegt tegen Mozes, na de zonde met het gouden kalf. De dichter houdt God als het ware zijn eigen woorden voor.","passages":[{"book":"Exodus","chapter":34,"from":6,"to":6}]},
+ {"t":"reflect","stage":"Verdieping","q":"Welke eigenschap van God uit deze psalm heb jij nu het meest nodig?"}]}

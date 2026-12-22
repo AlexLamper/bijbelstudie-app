@@ -10,9 +10,9 @@
    "body": "David vraagt om bewaring en vertelt daarna vooral wat hij in God gevonden heeft.",
    "facts": [
     {
-     "icon": "pen",
-     "label": "Van wie",
-     "value": "Boven de psalm staat de naam van David"
+     "icon": "heart",
+     "label": "Toon",
+     "value": "Rustig vertrouwen en blijdschap"
     },
     {
      "icon": "scroll",
@@ -151,11 +151,11 @@
        "k": "ask",
        "q": "Waar vindt David volgens het slot volle vreugde?",
        "options": [
-        "Dicht bij God",
         "In het bezit van veel land",
+        "Dicht bij God",
         "In een groot leger"
        ],
-       "answer": 0,
+       "answer": 1,
        "reply": "Vreugde is bij Gods aangezicht: in zijn nabijheid."
       }
      ]
@@ -181,11 +181,11 @@
    "kind": "Meerkeuze",
    "q": "Wat noemt David zijn deel?",
    "options": [
-    "Zijn paleis",
     "De HEER zelf",
+    "Zijn paleis",
     "Zijn kudde"
    ],
-   "answer": 1,
+   "answer": 0,
    "exp": "Niet een bezit, maar God is wat hem toevalt.",
    "passage": {
     "chapter": 16,
@@ -217,17 +217,17 @@
    "stage": "Begrip",
    "id": "boek-psalmen_16_waar",
    "kind": "Waar of onwaar",
-   "q": "David kijkt in deze psalm ook verder dan de dood.",
+   "q": "David kan juist in de nacht niet meer aan God denken.",
    "options": [
     "Waar",
     "Onwaar"
    ],
-   "answer": 0,
-   "exp": "Hij zegt dat God hem niet aan het graf overlaat en hem de weg van het leven toont.",
+   "answer": 1,
+   "exp": "Ook in de nacht denkt hij na over de raad die God hem geeft.",
    "passage": {
     "chapter": 16,
-    "from": 10,
-    "to": 11
+    "from": 7,
+    "to": 7
    }
   },
   {

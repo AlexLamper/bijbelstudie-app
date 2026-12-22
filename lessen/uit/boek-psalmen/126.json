@@ -1,0 +1,29 @@
+{"title":"Zaaien met tranen","chapter":126,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Vreugde en gemis","body":"Sion is een naam voor Jeruzalem en zijn volk. De psalm spreekt over een grote ommekeer. Veel uitleggers denken aan de terugkeer uit de ballingschap: de tijd dat het volk gedwongen ver van huis woonde.","facts":[
+  {"icon":"road","label":"Opschrift","value":"Een lied van de opgang"},
+  {"icon":"grain","label":"Beelden","value":"Water in droog land, zaaien en oogsten"},
+  {"icon":"heart","label":"Soort lied","value":"Dank voor wat God deed en gebed voor wat nog nodig is"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_126_context","kind":"Meerkeuze","q":"Wat is een ballingschap?","options":["Een feest na de oogst","Gedwongen ver van eigen land wonen","Een reis naar de tempel"],"answer":1,"exp":"Een balling is weggevoerd uit zijn eigen land.","passage":{"chapter":126,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 126","scenes":[
+  {"title":"Alsof we droomden","ref":"Psalm 126:1-3","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Toen de HEER het lot van Sion keerde, kon het volk het bijna niet geloven. Het was als een droom."},
+   {"k":"text","text":"Er werd gelachen en gejuicht. Zelfs andere volken zagen dat de HEER grote dingen voor Israël deed."},
+   {"k":"verse","passage":{"chapter":126,"from":2,"to":3}},
+   {"k":"ask","q":"Wie zien dat de HEER iets groots heeft gedaan?","options":["Zijn volk en ook de andere volken","Alleen de priesters in de tempel","Niemand, het bleef geheim"],"answer":0,"reply":"De redding valt op. Eerst spreken de volken erover, dan zegt het volk het zelf."}]},
+  {"title":"Doe het opnieuw","ref":"Psalm 126:4","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan volgt een gebed: keer ons lot. Het werk is blijkbaar nog niet af, of er is nieuwe nood."},
+   {"k":"text","text":"Ze vragen dit zoals beken in het zuiden. Daar, in de Negev, liggen beddingen droog tot de regen komt. Dan stroomt er ineens water."},
+   {"k":"verse","passage":{"chapter":126,"from":4,"to":4}},
+   {"k":"ask","q":"Waar verlangen ze naar met het beeld van de beken?","options":["Naar een rustig leven in de woestijn","Naar een einde aan alle regen","Naar een snelle en volle verandering door God"],"answer":2,"reply":"Droge grond kan in korte tijd vol water staan. Zo kan God alles veranderen."}]},
+  {"title":"Van zaad tot schoven","ref":"Psalm 126:5-6","icon":"grain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het slot is een belofte uit het boerenleven. Wie huilend zaait, zal juichend oogsten."},
+   {"k":"text","text":"Zaaien is spannend: je geeft koren weg aan de grond en ziet nog niets. Later komt de zaaier terug met volle schoven. Dat zijn bossen graan."},
+   {"k":"verse","passage":{"chapter":126,"from":5,"to":6}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_126_volgorde","q":"Zet de gedachten van de psalm in de goede volgorde","items":["Het voelde als een droom","Gebed: keer ons lot","Zaaien met tranen","Thuiskomen met schoven"],"exp":"Eerst herinnering (1-3), dan gebed (4), dan hoop (5-6).","passage":{"chapter":126,"from":1,"to":6}},
+ {"t":"read","stage":"Lezen","wise":"Lees de psalm en let op waar het over vroeger gaat en waar over wat nog komen moet.","passages":[{"chapter":126,"from":1,"to":6}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_126_hoop","kind":"Denkvraag","q":"Waarom denkt het volk eerst aan vroeger en bidt het daarna?","options":["Vroeger was alles beter en niets kan meer veranderen","Wat God eerder deed, geeft moed om Hem opnieuw te vragen","Ze willen God vertellen wat Hij vergeten is"],"answer":1,"exp":"De herinnering aan redding voedt het gebed.","passage":{"chapter":126,"from":3,"to":4}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_126_waar","kind":"Waar of onwaar","q":"Volgens de psalm kunnen tranen en hoop niet samengaan.","options":["Waar","Onwaar"],"answer":1,"exp":"De zaaier huilt en zaait toch, met oog op de oogst.","passage":{"chapter":126,"from":5,"to":6}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_126_oogst","kind":"Meerkeuze","q":"Wat staat in dit lied tegenover het huilen bij het zaaien?","options":["Het juichen bij de oogst","Het slapen na het werk","Het tellen van de oogst"],"answer":0,"exp":"Het verdriet van nu krijgt een vrolijk einde.","passage":{"chapter":126,"from":5,"to":5}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_126_koppel","pairs":[["Droom","bijna niet te geloven"],["Beken in het zuiden","plotselinge ommekeer"],["Schoven","vreugde van de oogst"]],"exp":"Elk beeld hoort bij een stuk van de psalm.","passage":{"chapter":126,"from":1,"to":6}},
+ {"t":"info","stage":"Verdieping","title":"Huilen en juichen door elkaar","body":"Als na de ballingschap het fundament van de nieuwe tempel ligt, juichen velen. Oude mensen die de eerste tempel kenden, huilen. Men kan de geluiden niet uit elkaar houden.","passages":[{"book":"Ezra","chapter":3,"from":11,"to":13}]},
+ {"t":"reflect","stage":"Verdieping","q":"Wat ben jij aan het zaaien waarvan je de oogst nog niet ziet?"}]}

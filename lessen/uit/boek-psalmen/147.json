@@ -1,0 +1,37 @@
+{"title":"Sterren en gebroken harten","chapter":147,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een lied voor een herbouwde stad","body":"De psalm spreekt over de opbouw van Jeruzalem en het verzamelen van weggevoerde mensen. Veel uitleggers denken daarom aan de tijd na de ballingschap.","facts":[
+  {"icon":"house","label":"Ballingschap","value":"De tijd dat veel mensen uit Juda in Babel moesten wonen"},
+  {"icon":"star","label":"Slotpsalm","value":"De tweede van de vijf Halleluja-psalmen aan het eind"},
+  {"icon":"road","label":"Opbouw","value":"Drie keer een oproep om God te prijzen"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_147_context","kind":"Meerkeuze","q":"Wat was de ballingschap?","options":["De tocht van Israël door de woestijn","De tijd dat velen uit Juda in Babel woonden","De bouw van de eerste tempel"],"answer":1,"exp":"Veel mensen waren weggevoerd. Later mochten zij terugkeren.","passage":{"chapter":147,"from":2,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 147","scenes":[
+  {"title":"Bouwen en genezen","ref":"Psalm 147:1-3","icon":"house","place":"Jeruzalem","visual":"photo","beats":[
+   {"k":"text","text":"Het is goed om voor God te zingen, zegt de dichter. Dan noemt hij waarom."},
+   {"k":"text","text":"De HEER bouwt Jeruzalem op en brengt verdreven mensen weer bij elkaar."},
+   {"k":"verse","passage":{"chapter":147,"from":2,"to":3}},
+   {"k":"text","text":"Hij herstelt dus niet alleen muren. Hij heeft ook aandacht voor mensen met verdriet."}]},
+  {"title":"Sterren bij naam","ref":"Psalm 147:4-6","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De blik gaat omhoog. God weet hoeveel sterren er zijn en noemt ze allemaal bij hun naam."},
+   {"k":"verse","passage":{"chapter":147,"from":4,"to":5}},
+   {"k":"text","text":"Zijn kracht en verstand zijn onbegrensd. Toch ondersteunt Hij juist de bescheiden mensen."},
+   {"k":"ask","q":"Wat zet de psalm vlak naast elkaar?","options":["Gods zorg voor verdrietigen en zijn macht over de sterren","De rijkdom van koningen en de armoede van herders","De oorlog op aarde en de oorlog in de hemel"],"answer":0,"reply":"Dezelfde God die de sterren kent, verbindt de wonden van mensen."}]},
+  {"title":"Regen, gras en raven","ref":"Psalm 147:7-11","icon":"grain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God dekt de lucht met wolken, geeft regen en laat gras groeien. Zo krijgen dieren te eten, ook jonge raven."},
+   {"k":"text","text":"Van de kracht van een paard of de benen van een soldaat is Hij niet onder de indruk."},
+   {"k":"verse","passage":{"chapter":147,"from":10,"to":11}},
+   {"k":"ask","q":"Waar heeft God volgens de psalm plezier in?","options":["In sterke paarden","In mensen die op zijn trouw hopen","In snelle soldaten"],"answer":1,"reply":"Niet spierkracht telt, maar ontzag voor Hem en hoop op zijn trouwe liefde."}]},
+  {"title":"Veilig binnen de poorten","ref":"Psalm 147:12-14","icon":"people","place":"Zion","visual":"none","beats":[
+   {"k":"text","text":"Nu spreekt de dichter de stad aan: Jeruzalem, prijs je God."},
+   {"k":"text","text":"Hij maakt de grendels van de poorten sterk, zegent de kinderen, geeft vrede aan de grenzen en goed graan."}]},
+  {"title":"Een woord dat werkt","ref":"Psalm 147:15-20","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God spreekt en het gebeurt. Hij stuurt sneeuw als wol en strooit rijp als as."},
+   {"k":"text","text":"Hij spreekt opnieuw: het ijs smelt en het water stroomt."},
+   {"k":"verse","passage":{"chapter":147,"from":19,"to":20}},
+   {"k":"text","text":"Aan Israël gaf Hij zijn woorden en regels. Dat noemt de dichter een heel bijzonder voorrecht."}]}]},
+ {"t":"read","stage":"Lezen","wise":"Lees dit stuk en let op alles wat God doet. De werkwoorden volgen elkaar snel op.","passages":[{"chapter":147,"from":1,"to":11}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_147_woord","kind":"Meerkeuze","q":"Wat laat het voorbeeld van sneeuw en ijs zien?","options":["Dat God de winter niet kan stoppen","Dat het in Jeruzalem altijd koud is","Dat Gods woord doet wat Hij zegt"],"answer":2,"exp":"Hij zendt zijn woord en het ijs smelt (147:18).","passage":{"chapter":147,"from":15,"to":18}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_147_denk","kind":"Denkvraag","q":"Waarom noemt de dichter het paard en de benen van een man?","options":["Om te zeggen dat eigen kracht niet het belangrijkste is","Om te zeggen dat rennen verboden is","Om te zeggen dat God geen dieren wil"],"answer":0,"exp":"God zoekt geen spierkracht, maar mensen die op Hem hopen (147:10-11).","passage":{"chapter":147,"from":10,"to":11}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_147_koppel","pairs":[["Sterren","God noemt ze bij naam"],["Jonge raven","krijgen voer"],["Poorten","hun grendels zijn sterk"]],"exp":"Van hemel tot stad: overal is Gods zorg te zien (4, 9, 13).","passage":{"chapter":147,"from":4,"to":13}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_147_israel","kind":"Meerkeuze","q":"Wat heeft Israël volgens het slot van God ontvangen?","options":["De grootste paarden","Zijn woorden en zijn regels","Een land zonder winter"],"answer":1,"exp":"Dat God zelf tot hen sprak, is voor de dichter een reden tot lof (147:19-20).","passage":{"chapter":147,"from":19,"to":20}},
+ {"t":"info","stage":"Verdieping","title":"Terug en weer opbouwen","body":"Het boek Nehemia vertelt hoe de muren en poorten van Jeruzalem na de ballingschap zijn hersteld. Dat past goed bij het beeld in deze psalm.","passages":[{"book":"Nehemia","chapter":12,"from":27,"to":27}]},
+ {"t":"reflect","stage":"Verdieping","q":"Wat doet het met je dat dezelfde God die de sterren kent, ook oog heeft voor verdriet?"}]}

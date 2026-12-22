@@ -1,0 +1,37 @@
+{"title":"Bent U degene die komen zou?","chapter":11,"book":"Mattheüs","steps":[
+{"t":"info","stage":"Context","title":"Een vraag uit de gevangenis","body":"Johannes de Doper kondigde eerder aan dat er iemand zou komen die groter is dan hij. Nu zit Johannes gevangen en heeft hij een vraag.","facts":[
+{"icon":"water","label":"Johannes de Doper","value":"Hij riep mensen op hun leven te veranderen en doopte hen"},
+{"icon":"crown","label":"De Christus","value":"De door God beloofde koning, ook Messias genoemd"},
+{"icon":"warning","label":"Reacties","value":"Veel mensen zien wat Jezus doet, maar veranderen niet"}]},
+{"t":"mc","stage":"Context","id":"boek-mattheus_11_context","kind":"Wie is het?","q":"Hij zit gevangen en laat Jezus een vraag stellen. Wie is dat?","options":["Johannes de Doper","Petrus","Andreas"],"answer":0,"exp":"Johannes hoort in de gevangenis wat Jezus doet en stuurt leerlingen naar Hem toe (11:2).","passage":{"chapter":11,"from":2,"to":3}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Mattheüs 11","scenes":[
+{"title":"Kijk wat er gebeurt","ref":"Mattheüs 11:1-6","icon":"question","place":null,"visual":"none","beats":[
+{"k":"text","text":"Johannes laat vragen of Jezus degene is die komen zou, of dat ze op een ander moeten wachten."},
+{"k":"text","text":"Jezus antwoordt niet met een kort ja. De boodschappers moeten Johannes vertellen wat ze zelf zien en horen."},
+{"k":"verse","passage":{"chapter":11,"from":5,"to":6}},
+{"k":"ask","q":"Hoe geeft Jezus antwoord?","options":["Hij wijst op wat er door Hem gebeurt","Hij zegt dat Johannes het al moet weten","Hij gaat zelf naar de gevangenis"],"answer":0,"reply":"Blinden zien, zieken genezen en armen horen goed nieuws. Zulke dingen hadden de profeten beloofd."}]},
+{"title":"Wie was Johannes?","ref":"Mattheüs 11:7-15","icon":"desert","place":null,"visual":"none","beats":[
+{"k":"text","text":"Daarna spreekt Jezus tot de menigte over Johannes. Hij was geen riet dat met elke wind meebuigt en geen man in dure kleren."},
+{"k":"text","text":"Hij was een profeet, en zelfs meer: de boodschapper die de weg klaarmaakt. Jezus zegt dat hij de Elia is die zou komen."},
+{"k":"text","text":"Niemand is groter dan Johannes, zegt Jezus. Toch is de kleinste in het koninkrijk van de hemel groter dan hij."}]},
+{"title":"Nooit tevreden","ref":"Mattheüs 11:16-19","icon":"people","place":null,"visual":"none","beats":[
+{"k":"text","text":"Jezus vergelijkt de mensen met kinderen op het marktplein. Ze willen niet meedoen met een vrolijk spel en ook niet met een verdrietig spel."},
+{"k":"text","text":"Johannes leefde sober, en ze zeiden dat hij een kwade geest had. Jezus eet en drinkt met mensen, en ze noemen Hem een veelvraat."},
+{"k":"ask","q":"Wat wil Jezus met het beeld van de kinderen zeggen?","options":["Dat kinderen te veel buiten spelen","Dat de mensen altijd wel iets vinden om niet mee te doen","Dat Johannes en Jezus ruzie hebben"],"answer":1,"reply":"Streng is niet goed en feestelijk ook niet. Het probleem ligt niet bij de boodschapper."}]},
+{"title":"Steden die niet veranderen","ref":"Mattheüs 11:20-24","icon":"warning","place":"Chorazin","visual":"none","beats":[
+{"k":"text","text":"In Chorazin, Bethsaïda en Kapernaüm gebeurden veel wonderen. Toch keerden de mensen daar niet om naar God."},
+{"k":"text","text":"Jezus zegt dat steden als Tyrus, Sidon en Sodom, berucht om hun kwaad, wel hadden geluisterd. Wie veel ziet, draagt ook meer verantwoording."}]},
+{"title":"Rust voor vermoeide mensen","ref":"Mattheüs 11:25-30","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"Dan dankt Jezus zijn Vader. Wat verborgen bleef voor wie zich wijs vond, heeft God laten zien aan eenvoudige mensen."},
+{"k":"text","text":"Hij nodigt iedereen uit die moe is en zware lasten draagt. Een juk is een houten stuk waarmee dieren samen een kar of ploeg trekken."},
+{"k":"verse","passage":{"chapter":11,"from":28,"to":30}},
+{"k":"ask","q":"Wat belooft Jezus aan wie bij Hem komt?","options":["Een leven zonder enig werk","Een hoge plaats boven anderen","Rust"],"answer":2,"reply":"Hij vraagt wel om zijn juk te dragen en van Hem te leren. Maar Hij is zachtmoedig, en bij Hem is rust te vinden."}]}]},
+{"t":"map","stage":"Verhaallijn","title":"Dichtbij en toch doof","focus":["Kapernaum","Chorazin","Tyrus"],"notes":{"Kapernaum":"Hier deed Jezus veel wonderen (11:23).","Chorazin":"Ook deze plaats zag veel van zijn wonderen (11:21).","Tyrus":"Een havenstad buiten Israël. Jezus zegt dat zij wel was veranderd (11:21)."},"tasks":[
+{"q":"Welke stad buiten Israël zou volgens Jezus wel zijn omgekeerd?","place":"Tyrus","exp":"Jezus noemt Tyrus samen met Sidon (11:21-22)."},
+{"q":"Welke stad vergelijkt Jezus met Sodom?","place":"Kapernaum","exp":"Tegen Kapernaüm zegt Hij dat Sodom met zulke wonderen nog had bestaan (11:23)."}]},
+{"t":"read","stage":"Lezen","wise":"Lees eerst de vraag van Johannes en het antwoord. Lees daarna de uitnodiging aan het slot.","passages":[{"chapter":11,"from":2,"to":11},{"chapter":11,"from":25,"to":30}]},
+{"t":"mc","stage":"Begrip","id":"boek-mattheus_11_groot","kind":"Meerkeuze","q":"Hoe spreekt Jezus over Johannes?","options":["Als iemand die te snel twijfelt","Als een profeet die de weg klaarmaakt","Als een man die rijk wil leven"],"answer":1,"exp":"Ondanks de vraag van Johannes prijst Jezus hem: hij is de boodschapper die vooruitgaat (11:9-10).","passage":{"chapter":11,"from":9,"to":10}},
+{"t":"mc","stage":"Begrip","id":"boek-mattheus_11_steden","kind":"Denkvraag","q":"Waarom is Jezus zo streng voor Chorazin, Bethsaïda en Kapernaüm?","options":["Zij zagen veel van Hem en veranderden toch niet","Zij hebben Johannes gevangengezet","Zij liggen te ver van Jeruzalem"],"answer":0,"exp":"Juist daar gebeurden de meeste wonderen. Jezus verwijt hun dat zij zich niet hebben bekeerd (11:20).","passage":{"chapter":11,"from":20,"to":24}},
+{"t":"match","stage":"Begrip","id":"boek-mattheus_11_koppel","pairs":[["Johannes","stelt een vraag vanuit de gevangenis"],["Kinderen op de markt","willen met geen spel meedoen"],["Vermoeide mensen","worden bij Jezus uitgenodigd"]],"exp":"Dit zijn de drie beelden van het hoofdstuk: de vraag, de onwil en de uitnodiging.","passage":{"chapter":11,"from":2,"to":30}},
+{"t":"info","stage":"Verdieping","title":"Woorden van Jesaja","body":"In zijn antwoord aan Johannes gebruikt Jezus beelden uit het boek Jesaja: blinden die zien, doven die horen en goed nieuws voor wie arm is. Zo laat Hij merken wie Hij is.","passages":[{"book":"Jesaja","chapter":35,"from":5,"to":6},{"book":"Jesaja","chapter":61,"from":1,"to":1}]},
+{"t":"reflect","stage":"Verdieping","q":"Zelfs Johannes had een vraag over Jezus. Welke vraag over het geloof zou jij willen stellen?"}]}

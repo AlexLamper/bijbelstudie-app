@@ -1,0 +1,35 @@
+{"title":"Wat geld niet kan kopen","chapter":49,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een les voor arm en rijk","body":"Deze psalm is geen gebed, maar een wijsheidsles. De dichter praat over iets waar iedereen mee te maken krijgt: rijkdom en de dood.","facts":[
+  {"icon":"people","label":"Voor wie","value":"Alle volken, rijk en arm"},
+  {"icon":"scroll","label":"Losgeld","value":"Geld dat je betaalt om iemand vrij te kopen"},
+  {"icon":"book","label":"Soort lied","value":"Wijsheid: nadenken over hoe het leven werkt"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_49_context","kind":"Meerkeuze","q":"Tot wie richt de dichter zich?","options":["Alleen tot de koning","Tot alle mensen, rijk en arm","Alleen tot de priesters"],"answer":1,"exp":"Wat hij te zeggen heeft, gaat iedereen aan.","passage":{"chapter":49,"from":2,"to":3}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 49","scenes":[
+  {"title":"Luister allemaal","ref":"Psalm 49:2-7","icon":"book","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter vraagt de hele wereld te luisteren. Hij wil wijze woorden spreken, met de harp erbij."},
+   {"k":"text","text":"Zijn vraag: waarom zou ik bang zijn voor mensen die mij in het nauw brengen en op hun rijkdom vertrouwen?"},
+   {"k":"verse","passage":{"chapter":49,"from":6,"to":7}}]},
+  {"title":"Niet af te kopen","ref":"Psalm 49:8-11","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Geen mens kan een ander vrijkopen van de dood. Er is geen bedrag dat God daarvoor aanneemt."},
+   {"k":"text","text":"Het leven is te kostbaar. Wijze en dwaze mensen sterven allebei en laten hun bezit aan anderen na."},
+   {"k":"ask","q":"Wat kan rijkdom volgens de dichter niet doen?","options":["Iemand vrijkopen van de dood","Een huis bouwen","Een maaltijd betalen"],"answer":0,"reply":"Hier houdt de macht van geld op."}]},
+  {"title":"Land met je eigen naam","ref":"Psalm 49:12-15","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Sommige mensen denken dat hun huizen altijd blijven. Ze noemen zelfs land naar zichzelf."},
+   {"k":"text","text":"Maar aanzien houdt niemand in leven. De dood hoedt hen als schapen, en al hun glans vergaat."},
+   {"k":"verse","passage":{"chapter":49,"from":13,"to":13}}]},
+  {"title":"Maar God","ref":"Psalm 49:16","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Midden in dit sombere beeld komt een ommekeer. Wat geen mens kan betalen, kan God wel doen."},
+   {"k":"verse","passage":{"chapter":49,"from":16,"to":16}},
+   {"k":"text","text":"De dichter vertrouwt dat God hem redt uit de macht van het graf en hem bij zich neemt."},
+   {"k":"ask","q":"Van wie verwacht de dichter redding uit de macht van het graf?","options":["Van zijn rijke vrienden","Van God","Van zijn eigen wijsheid"],"answer":1,"reply":"Dit is het keerpunt van de psalm."}]},
+  {"title":"Wees niet bang","ref":"Psalm 49:17-21","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Daarom hoef je niet te schrikken als iemand steeds rijker wordt. Bij zijn dood neemt hij niets mee."},
+   {"k":"text","text":"Tijdens zijn leven kan hij zichzelf gelukkig noemen en geprezen worden. Dat verandert het einde niet."},
+   {"k":"verse","passage":{"chapter":49,"from":21,"to":21}}]}]},
+ {"t":"read","stage":"Lezen","wise":"Zoek het vers dat met 'maar God' begint en kijk wat er vlak voor en na staat.","passages":[{"chapter":49,"from":6,"to":21}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_49_mee","kind":"Meerkeuze","q":"Wat neemt een rijke mee als hij sterft?","options":["Zijn huizen en land","Zijn eer en goede naam","Niets"],"answer":2,"exp":"Alles wat hij had, blijft achter.","passage":{"chapter":49,"from":18,"to":18}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_49_waar","kind":"Waar of onwaar","q":"Volgens de psalm sterven wijze mensen niet.","options":["Waar","Onwaar"],"answer":1,"exp":"Wijzen en dwazen sterven allebei.","passage":{"chapter":49,"from":11,"to":11}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_49_inzicht","kind":"Denkvraag","q":"Wat mist de mens die aanzien heeft maar op een dier lijkt?","options":["Inzicht in wat echt blijft","Genoeg geld om te kopen wat hij wil","Een groot huis voor zijn kinderen"],"answer":0,"exp":"Het slot zegt dat aanzien zonder verstand niets blijvends geeft.","passage":{"chapter":49,"from":21,"to":21}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_49_koppel","pairs":[["Losgeld","niemand kan het betalen"],["Huizen","blijven niet voor altijd"],["God","kan verlossen van het graf"]],"exp":"De psalm zet de grens van geld tegenover Gods redding.","passage":{"chapter":49,"from":8,"to":16}},
+ {"t":"info","stage":"Verdieping","title":"Een prijs die God betaalt","body":"De psalm zegt dat geen mens de prijs voor een leven kan opbrengen. Het Nieuwe Testament spreekt later over Jezus, die zijn leven geeft als losgeld voor veel mensen.","passages":[{"book":"Markus","chapter":10,"from":45,"to":45}]},
+ {"t":"reflect","stage":"Verdieping","q":"Waar zoek jij zekerheid, en hoe stevig is die?"}]}

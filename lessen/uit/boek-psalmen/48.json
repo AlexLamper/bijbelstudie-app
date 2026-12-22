@@ -1,0 +1,33 @@
+{"title":"De stad van de grote Koning","chapter":48,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een rondgang door Sion","body":"Deze psalm bezingt Jeruzalem. Het gaat niet in de eerste plaats om de gebouwen, maar om God die daar woont en de stad beschermt.","facts":[
+  {"icon":"mountain","label":"Sion","value":"De berg in Jeruzalem, vaak een naam voor de hele stad"},
+  {"icon":"water","label":"Schepen van Tarsis","value":"Grote zeeschepen voor verre reizen"},
+  {"icon":"people","label":"Van wie","value":"Een lied van de zonen van Korach"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_48_context","kind":"Meerkeuze","q":"Welke stad bezingt deze psalm?","options":["Babel","Jeruzalem","Nineve"],"answer":1,"exp":"Sion is een naam die bij Jeruzalem hoort.","passage":{"chapter":48,"from":2,"to":3}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 48","scenes":[
+  {"title":"Mooi gelegen","ref":"Psalm 48:2-4","icon":"mountain","place":"Jeruzalem","visual":"photo","beats":[
+   {"k":"text","text":"Het lied begint met lof voor de HEER, in de stad van God op zijn heilige berg."},
+   {"k":"text","text":"De berg Sion ligt mooi en is een vreugde voor de hele aarde. Het is de stad van de grote Koning."},
+   {"k":"text","text":"In haar paleizen is God bekend als een veilige burcht."}]},
+  {"title":"Koningen op de vlucht","ref":"Psalm 48:5-8","icon":"crowd","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Koningen trekken samen op tegen de stad. Maar zodra ze haar zien, schrikken ze en vluchten."},
+   {"k":"verse","passage":{"chapter":48,"from":5,"to":7}},
+   {"k":"text","text":"God breekt zulke macht zoals een oostenwind grote schepen stukslaat."},
+   {"k":"ask","q":"Wat doen de koningen als zij de stad zien?","options":["Zij schrikken en vluchten","Zij brengen feestelijk geschenken","Zij gaan er rustig wonen"],"answer":0,"reply":"Hun grote macht blijkt niets tegenover God."}]},
+  {"title":"Gehoord en gezien","ref":"Psalm 48:9-12","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De zangers zeggen: wat wij alleen gehoord hadden, hebben we nu zelf gezien in de stad van onze God."},
+   {"k":"text","text":"In de tempel denken zij na over Gods trouwe liefde. Zijn roem reikt tot de einden van de aarde."},
+   {"k":"verse","passage":{"chapter":48,"from":11,"to":11}}]},
+  {"title":"Tel de torens","ref":"Psalm 48:13-15","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan volgt een uitnodiging: loop om Sion heen, tel de torens, bekijk de muren en paleizen."},
+   {"k":"text","text":"Zo kun je het doorvertellen aan de volgende generatie."},
+   {"k":"verse","passage":{"chapter":48,"from":15,"to":15}},
+   {"k":"ask","q":"Waarom moet men de stad goed bekijken?","options":["Om te zien welke muur gesloopt kan worden","Om de volgende generatie erover te vertellen","Om de prijs van de huizen te bepalen"],"answer":1,"reply":"De stad die nog staat, is een verhaal over God dat je doorgeeft."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_48_volgorde","q":"Zet het verloop van het lied in de goede volgorde","items":["Lof voor de stad op Gods berg","Koningen vluchten","Nadenken in de tempel","Rondom Sion lopen"],"exp":"Van lof naar redding, dan stilstaan en doorgeven.","passage":{"chapter":48,"from":2,"to":15}},
+ {"t":"read","stage":"Lezen","wise":"Let op dat het laatste vers niet over de stad gaat, maar over God.","passages":[{"chapter":48,"from":2,"to":15}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_48_koning","kind":"Meerkeuze","q":"Wie is in deze psalm de grote Koning van de stad?","options":["De leider van de aanvallers","De kapitein van de schepen","De HEER"],"answer":2,"exp":"Het is Gods stad. Hij is daar als veilige burcht.","passage":{"chapter":48,"from":2,"to":4}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_48_waar","kind":"Waar of onwaar","q":"De zangers hebben alleen van Gods daden gehoord, maar niets zelf gezien.","options":["Waar","Onwaar"],"answer":1,"exp":"Zij zeggen dat zij wat ze hoorden ook gezien hebben.","passage":{"chapter":48,"from":9,"to":9}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_48_kern","kind":"Denkvraag","q":"Waar ligt volgens de psalm de echte veiligheid van de stad?","options":["Bij God, die haar beschermt en leidt","Bij het aantal torens dat je kunt tellen","Bij de schepen die uit Tarsis komen"],"answer":0,"exp":"De torens wijzen door naar de God die de stad bewaart.","passage":{"chapter":48,"from":15,"to":15}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_48_koppel","pairs":[["Koningen","schrikken en vluchten"],["Torens","tellen en doorvertellen"],["Tempel","nadenken over Gods trouw"]],"exp":"Elk onderdeel van het lied zegt iets over Gods bescherming.","passage":{"chapter":48,"from":5,"to":14}},
+ {"t":"info","stage":"Verdieping","title":"Jezus noemt deze woorden","body":"In de Bergrede noemt Jezus Jeruzalem de stad van de grote Koning, dezelfde naam als in deze psalm. Hij zegt daar dat je niet bij die stad hoeft te zweren.","passages":[{"book":"Mattheüs","chapter":5,"from":34,"to":35}]},
+ {"t":"reflect","stage":"Verdieping","q":"Welk verhaal over vertrouwen zou jij aan een volgende generatie willen doorgeven?"}]}

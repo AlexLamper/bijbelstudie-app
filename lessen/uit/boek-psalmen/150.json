@@ -1,0 +1,33 @@
+{"title":"Alles wat adem heeft","chapter":150,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"De laatste psalm","body":"Na klachten, gebeden en dankliederen eindigt het boek met zuivere lof. Deze korte psalm roept bijna in elke regel: prijs Hem.","facts":[
+  {"icon":"book","label":"Plaats","value":"Het slot van alle 150 psalmen"},
+  {"icon":"question","label":"Vier vragen","value":"Waar, waarom, waarmee en wie"},
+  {"icon":"star","label":"Uitspansel","value":"De hemel als een groot gewelf boven de aarde"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_150_context","kind":"Meerkeuze","q":"Welke plaats heeft Psalm 150 in het boek?","options":["Het is de eerste psalm","Het is de laatste psalm","Het is het midden van het boek"],"answer":1,"exp":"Het boek sluit af met een grote oproep tot lof.","passage":{"chapter":150,"from":1,"to":6}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 150","scenes":[
+  {"title":"Waar","ref":"Psalm 150:1","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"verse","passage":{"chapter":150,"from":1,"to":1}},
+   {"k":"text","text":"God wordt geprezen in zijn heiligdom, de plek waar men Hem dient."},
+   {"k":"text","text":"Ook de hemel boven ons hoort erbij. De lof klinkt dus beneden en boven."}]},
+  {"title":"Waarom","ref":"Psalm 150:2","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter geeft twee redenen. God doet machtige daden."},
+   {"k":"text","text":"En Hij is zelf onmetelijk groot."},
+   {"k":"verse","passage":{"chapter":150,"from":2,"to":2}},
+   {"k":"ask","q":"Welke twee redenen voor lof noemt de psalm?","options":["Onze rijkdom en onze gezondheid","Gods daden en Gods grootheid","De tempel en de muziek"],"answer":1,"reply":"Het gaat om wat God doet en om wie Hij is."}]},
+  {"title":"Waarmee","ref":"Psalm 150:3-5","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu komt een heel orkest voorbij. De bazuin is een hoorn waarop je blaast."},
+   {"k":"text","text":"Er klinken snaarinstrumenten, trommels en blaasinstrumenten, en er wordt ook gedanst of met de hand op de maat geslagen."},
+   {"k":"text","text":"Helemaal aan het eind komen de cimbalen: metalen schijven die je tegen elkaar slaat."},
+   {"k":"ask","q":"Hoe klinkt de lof in deze verzen?","options":["Zacht en alleen met woorden","Vol en met allerlei instrumenten","Zonder muziek"],"answer":1,"reply":"Blazen, tokkelen en slaan: alles wordt ingezet, tot de luide cimbalen toe."}]},
+  {"title":"Wie","ref":"Psalm 150:6","icon":"crowd","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Na de instrumenten volgt de grootste groep. Niet alleen musici mogen meedoen."},
+   {"k":"verse","passage":{"chapter":150,"from":6,"to":6}},
+   {"k":"text","text":"Wie ademt, kan prijzen. Met dat beeld en een laatste Halleluja sluit het boek."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_150_volgorde","q":"Zet de stappen van de psalm in de goede volgorde","items":["Waar God geprezen wordt","Waarom Hij geprezen wordt","Waarmee de lof klinkt","Wie er allemaal meedoen"],"exp":"Vers 1 noemt de plaats, vers 2 de reden, 3-5 de instrumenten en vers 6 de zangers.","passage":{"chapter":150,"from":1,"to":6}},
+ {"t":"read","stage":"Lezen","wise":"Lees de psalm in een adem. Let op hoe de lof steeds luider en breder wordt.","passages":[{"chapter":150,"from":1,"to":6}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_150_wie","kind":"Meerkeuze","q":"Wie wordt in het laatste vers opgeroepen God te prijzen?","options":["Alles wat adem heeft","Alleen wie een instrument speelt","Alleen de priesters van de tempel"],"answer":0,"exp":"De oproep wordt zo breed als maar kan (150:6).","passage":{"chapter":150,"from":6,"to":6}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_150_waar","kind":"Waar of onwaar","q":"In Psalm 150 vraagt de dichter God om hulp tegen zijn vijanden.","options":["Waar","Onwaar"],"answer":1,"exp":"Er staat geen enkele vraag om hulp in. Het is alleen lof.","passage":{"chapter":150,"from":1,"to":6}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_150_denk","kind":"Denkvraag","q":"Waarom past deze psalm goed als slot van het boek?","options":["Omdat hij het langste lied is","Omdat hij de geschiedenis van Israël vertelt","Omdat na alle nood de lof het laatste woord krijgt"],"answer":2,"exp":"Het boek kent veel klacht, maar de weg loopt uit op lof aan God.","passage":{"chapter":150,"from":1,"to":6}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_150_koppel","pairs":[["Bazuin","een hoorn om op te blazen"],["Harp","een instrument met snaren"],["Cimbalen","metaal dat op elkaar slaat"]],"exp":"Samen vormen ze het orkest van de psalm (3-5).","passage":{"chapter":150,"from":3,"to":5}},
+ {"t":"info","stage":"Verdieping","title":"Van twee wegen naar een lied","body":"Het boek begint in Psalm 1 met een keuze tussen twee wegen. Het eindigt met een oproep aan alles wat ademt om God te prijzen.","passages":[{"book":"Psalmen","chapter":1,"from":1,"to":3}]},
+ {"t":"reflect","stage":"Verdieping","q":"Op welke manier kun jij het beste uiten dat je ergens dankbaar voor bent?"}]}

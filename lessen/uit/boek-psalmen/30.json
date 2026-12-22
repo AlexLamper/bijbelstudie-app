@@ -1,0 +1,37 @@
+{"title":"'s Morgens weer gejuich","chapter":30,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Dank na een dal","body":"Deze psalm is een danklied. De dichter was er zo slecht aan toe dat hij de dood voor zich zag. God heeft hem genezen.","facts":[
+  {"icon":"pen","label":"Van wie","value":"David wordt in het opschrift genoemd"},
+  {"icon":"house","label":"Opschrift","value":"Een lied bij de inwijding van een huis"},
+  {"icon":"heart","label":"Soort lied","value":"Dank voor redding"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_30_context","kind":"Meerkeuze","q":"Waarvoor dankt de dichter?","options":["Voor een goede oogst","Voor redding en genezing","Voor een verre reis"],"answer":1,"exp":"Hij zegt dat God hem genas en bij het leven hield.","passage":{"chapter":30,"from":3,"to":4}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 30","scenes":[
+  {"title":"Omhoog getrokken","ref":"Psalm 30:2-4","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter wil God groot maken, want God heeft hem eruit getrokken. Zijn vijanden kunnen niet juichen."},
+   {"k":"verse","passage":{"chapter":30,"from":3,"to":4}},
+   {"k":"text","text":"Het is alsof hij al met een voet in het graf stond en werd teruggehaald."}]},
+  {"title":"Zing mee","ref":"Psalm 30:5-6","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Hij houdt zijn dank niet voor zichzelf. Anderen die God liefhebben, moeten meezingen."},
+   {"k":"text","text":"Zijn les: Gods toorn duurt kort, Zijn goedheid een heel leven."},
+   {"k":"verse","passage":{"chapter":30,"from":6,"to":6}},
+   {"k":"ask","q":"Wat wil de dichter zeggen met avond en morgen?","options":["Verdriet duurt niet altijd, blijdschap kan komen","Je kunt het beste 's avonds bidden","Na een feest komt altijd verdriet"],"answer":0,"reply":"Het huilen komt als een gast voor een nacht. In de morgen klinkt iets anders."}]},
+  {"title":"Te zeker van zichzelf","ref":"Psalm 30:7-8","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu kijkt hij terug. Toen het goed ging, dacht hij dat niets hem kon laten wankelen."},
+   {"k":"verse","passage":{"chapter":30,"from":7,"to":8}},
+   {"k":"text","text":"Zijn stevigheid was een gift van God. Toen God zich leek te verbergen, sloeg de schrik toe."},
+   {"k":"ask","q":"Wat ontdekte de dichter over zijn zekerheid?","options":["Dat hij die aan zijn eigen kracht dankte","Dat die van God kwam en niet van hemzelf","Dat die voor altijd vanzelf zou blijven"],"answer":1,"reply":"In voorspoed vergat hij dat makkelijk. In de nood zag hij het."}]},
+  {"title":"Zijn gebed van toen","ref":"Psalm 30:9-11","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Hij vertelt hoe hij smeekte. Hij stelde God vragen: wat levert mijn dood op?"},
+   {"k":"text","text":"Als hij tot stof wordt, kan hij God niet meer prijzen of over Zijn trouw vertellen."},
+   {"k":"verse","passage":{"chapter":30,"from":11,"to":11}}]},
+  {"title":"Van rouw naar dans","ref":"Psalm 30:12-13","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God keerde alles om. Klagen werd dansen. Het rouwkleed, een ruwe zak, ging uit, en blijdschap kwam ervoor in de plaats."},
+   {"k":"verse","passage":{"chapter":30,"from":12,"to":13}},
+   {"k":"text","text":"Het doel is dat hij niet zwijgt. Zijn leven lang wil hij God danken."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_30_volgorde","q":"Zet wat de dichter meemaakte in de goede volgorde","items":["Het gaat goed en hij voelt zich sterk","Hij schrikt als God zich verbergt","Hij smeekt om genade","Zijn rouw verandert in dans"],"exp":"Zo vertelt hij het in de verzen 7 tot 12.","passage":{"chapter":30,"from":7,"to":12}},
+ {"t":"read","stage":"Lezen","wise":"Let op de tegenstellingen: omlaag en omhoog, avond en morgen, klagen en dansen.","passages":[{"chapter":30,"from":1,"to":13}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_30_stof","kind":"Denkvraag","q":"Met welk argument pleit de dichter bij God?","options":["Dat hij nog veel wil bouwen","Dat zijn vijanden al genoeg hebben","Dat hij in het graf God niet meer kan loven"],"answer":2,"exp":"Stof prijst God niet (30:10). Hij wil leven om te danken.","passage":{"chapter":30,"from":10,"to":10}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_30_waar","kind":"Waar of onwaar","q":"De dichter zegt dat Gods toorn langer duurt dan Zijn goedheid.","options":["Waar","Onwaar"],"answer":1,"exp":"Het is andersom: de toorn duurt een ogenblik, de goedheid een leven (30:6).","passage":{"chapter":30,"from":6,"to":6}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_30_zeker","kind":"Meerkeuze","q":"Wie nodigt de dichter uit om mee te zingen?","options":["Zijn vijanden","Mensen die bij God horen","Alleen de priesters"],"answer":1,"exp":"Hij roept Gods gunstgenoten op, mensen die Zijn liefde kennen (30:5).","passage":{"chapter":30,"from":5,"to":5}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_30_koppel","pairs":[["De kuil","het graf, de dood"],["Een zak","kleding bij rouw"],["Een rei","een dans van vreugde"]],"exp":"Oude beelden voor nood en blijdschap (30:4, 12).","passage":{"chapter":30,"from":4,"to":12}},
+ {"t":"info","stage":"Verdieping","title":"Niet elke nacht is kort","body":"De dichter spreekt uit wat hij zelf heeft meegemaakt. De Psalmen kennen ook mensen bij wie de morgen lang uitblijft, zoals in Psalm 88. Dit lied geeft hoop, geen tijdschema.","passages":[{"book":"Psalmen","chapter":88,"from":14,"to":15}]},
+ {"t":"reflect","stage":"Verdieping","q":"Is er iets waarvoor jij achteraf dankbaar bent, na een moeilijke tijd?"}]}

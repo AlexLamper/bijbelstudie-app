@@ -1,0 +1,38 @@
+{"title":"Zwijg niet tegen mij","chapter":28,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Van roepen naar danken","body":"Deze korte psalm begint met een noodkreet. Halverwege slaat de toon om: de dichter dankt omdat hij gehoord is.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van David"},
+  {"icon":"hand","label":"Gebaar","value":"Bidden met opgeheven handen"},
+  {"icon":"mountain","label":"Beeld","value":"God als rots: stevig en betrouwbaar"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_28_context","kind":"Meerkeuze","q":"Welke beweging maakt deze psalm?","options":["Van roepen om hulp naar danken","Van feest naar rouw","Van rust naar ruzie"],"answer":0,"exp":"Eerst smeekt de dichter, daarna prijst hij God.","passage":{"chapter":28,"from":6,"to":6}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 28","scenes":[
+  {"title":"Als God stil blijft","ref":"Psalm 28:1","icon":"question","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter roept God aan en noemt Hem zijn rots."},
+   {"k":"verse","passage":{"chapter":28,"from":1,"to":1}},
+   {"k":"text","text":"Zijn grootste angst is dat God doet alsof Hij niet hoort. Dan voelt hij zich als iemand die in het graf zinkt."}]},
+  {"title":"Handen omhoog","ref":"Psalm 28:2","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Hij strekt zijn handen uit naar het heiligste deel van Gods huis."},
+   {"k":"text","text":"Die kamer was de plek die het sterkst aan Gods aanwezigheid herinnerde. Zo wijst zijn lichaam waar zijn hulp vandaan moet komen."},
+   {"k":"verse","passage":{"chapter":28,"from":2,"to":2}},
+   {"k":"ask","q":"Waarom heft de dichter zijn handen op?","options":["Om zijn vijanden weg te jagen","Om te laten zien dat hij sterk is","Om God te smeken om hem te horen"],"answer":2,"reply":"Het is een gebaar van bidden: open handen, gericht naar God."}]},
+  {"title":"Vrede op de lippen","ref":"Psalm 28:3-5","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Er zijn mensen die vriendelijk over vrede praten, maar van binnen kwaad willen."},
+   {"k":"text","text":"De dichter vraagt dat God hen niet samen met hem wegsleept. Hij vraagt ook dat hun daden op henzelf terugkomen."},
+   {"k":"verse","passage":{"chapter":28,"from":5,"to":5}},
+   {"k":"text","text":"Zij letten niet op wat God doet. Daarom zal Hij hen afbreken en niet opbouwen. De dichter neemt zelf geen wraak, hij legt het bij God."},
+   {"k":"ask","q":"Wat is er mis met de mensen over wie de dichter klaagt?","options":["Ze bidden te lang en te hard","Ze spreken van vrede maar willen kwaad","Ze bouwen te grote huizen"],"answer":1,"reply":"Hun woorden en hun hart kloppen niet met elkaar."}]},
+  {"title":"Gehoord","ref":"Psalm 28:6-7","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Plotseling klinkt dank. God heeft zijn smeken gehoord."},
+   {"k":"verse","passage":{"chapter":28,"from":7,"to":7}},
+   {"k":"text","text":"Sterkte en schild: God geeft kracht van binnen en bescherming van buiten. De blijdschap wordt een lied."}]},
+  {"title":"Voor het hele volk","ref":"Psalm 28:8-9","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter denkt nu aan anderen. God is ook de kracht van Zijn volk en redt de koning die Hij gezalfd heeft."},
+   {"k":"text","text":"Zalven is olie op iemands hoofd gieten als teken dat God hem aanwijst."},
+   {"k":"verse","passage":{"chapter":28,"from":9,"to":9}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_28_volgorde","q":"Zet de stappen van de psalm in de goede volgorde","items":["Een noodkreet naar God","Klacht over valse vrede","Dank omdat God hoorde","Gebed voor het volk"],"exp":"De psalm gaat van nood (1) via klacht (3) naar dank (6) en voorbede (9).","passage":{"chapter":28,"from":1,"to":9}},
+ {"t":"read","stage":"Lezen","wise":"Zoek het vers waar het gebed omslaat in dank.","passages":[{"chapter":28,"from":1,"to":9}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_28_stilte","kind":"Denkvraag","q":"Waarom is Gods stilte zo erg voor de dichter?","options":["Omdat hij zonder Gods antwoord geen uitweg ziet","Omdat hij niet van stilte houdt","Omdat zijn vijanden dan gaan zingen"],"answer":0,"exp":"Hij vergelijkt zich dan met mensen die in de kuil, het graf, neerdalen (28:1).","passage":{"chapter":28,"from":1,"to":1}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_28_herder","kind":"Meerkeuze","q":"Wat vraagt de dichter aan het slot voor Gods volk?","options":["Dat het volk een nieuwe stad bouwt","Dat God het redt, zegent en hoedt","Dat iedereen rijk wordt"],"answer":1,"exp":"Verlos, zegen en weid: God wordt als herder aangesproken (28:9).","passage":{"chapter":28,"from":9,"to":9}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_28_slot","kind":"Meerkeuze","q":"Waarom prijst de dichter God halverwege de psalm?","options":["Omdat God zijn smeken heeft gehoord","Omdat hij een veldslag heeft gewonnen","Omdat zijn huis af is"],"answer":0,"exp":"Geloofd zij de HEER, want Hij heeft gehoord: dat is de reden voor de dank (28:6).","passage":{"chapter":28,"from":6,"to":6}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_28_koppel","pairs":[["Rots","houvast dat niet wankelt"],["Schild","bescherming"],["Weiden","zorgen als een herder"]],"exp":"Drie beelden voor God uit deze psalm (28:1, 7, 9).","passage":{"chapter":28,"from":1,"to":9}},
+ {"t":"info","stage":"Verdieping","title":"Harde woorden bij God neerleggen","body":"Gebeden om vergelding komen vaker voor in de psalmen. Ze klinken scherp. De dichter vraagt God om recht te doen aan bedrog. Over hoe je zulke gebeden vandaag bidt, denken christenen niet allemaal hetzelfde."},
+ {"t":"reflect","stage":"Verdieping","q":"Heb je weleens gedacht dat God zweeg? Wat deed je toen?"}]}

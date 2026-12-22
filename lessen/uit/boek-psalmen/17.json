@@ -31,18 +31,18 @@
    "stage": "Context",
    "id": "boek-psalmen_17_context",
    "kind": "Meerkeuze",
-   "q": "Hoe wordt dit lied in het opschrift genoemd?",
+   "q": "Wat vraagt David in deze psalm aan God?",
    "options": [
-    "Een gebed van David",
-    "Een lied voor de oogst",
-    "Een bruiloftslied"
+    "Dat God hem een nieuw paleis laat bouwen",
+    "Dat God zijn hart onderzoekt en hem beschermt",
+    "Dat God het na lange droogte laat regenen"
    ],
-   "answer": 0,
-   "exp": "Het opschrift noemt het een gebed.",
+   "answer": 1,
+   "exp": "Hij wil eerst dat God naar zijn hart kijkt, en vraagt daarna om bescherming.",
    "passage": {
     "chapter": 17,
-    "from": 1,
-    "to": 1
+    "from": 3,
+    "to": 9
    }
   },
   {
@@ -63,7 +63,7 @@
       },
       {
        "k": "text",
-       "text": "God mag hem onderzoeken, ook 's nachts, als niemand anders kijkt. David zegt dat hij op Gods wegen is gebleven."
+       "text": "God mag hem onderzoeken, ook 's nachts. David zegt dat hij op Gods wegen is gebleven."
       },
       {
        "k": "ask",
@@ -105,11 +105,11 @@
        "k": "ask",
        "q": "Wat vraagt David met het beeld van de oogappel?",
        "options": [
-        "Dat God hem heel zorgvuldig bewaart",
-        "Dat God zijn vijanden mooie ogen geeft",
-        "Dat God hem beter laat zien"
+        "Dat God zijn vijanden laat slapen",
+        "Dat God hem scherper laat zien",
+        "Dat God hem heel zorgvuldig bewaart"
        ],
-       "answer": 0,
+       "answer": 2,
        "reply": "Je oog bescherm je direct. Zo wil David bewaard worden."
       }
      ]
@@ -207,11 +207,11 @@
    "kind": "Meerkeuze",
    "q": "Waar wil David schuilen?",
    "options": [
-    "Achter de muren van een stad",
     "Onder de schaduw van Gods vleugels",
+    "Achter de muren van een stad",
     "In een grot in de bergen"
    ],
-   "answer": 1,
+   "answer": 0,
    "exp": "Het is een beeld van nabije en veilige bescherming.",
    "passage": {
     "chapter": 17,
@@ -224,17 +224,17 @@
    "stage": "Begrip",
    "id": "boek-psalmen_17_waar",
    "kind": "Waar of onwaar",
-   "q": "David vraagt God om niet naar zijn hart te kijken.",
+   "q": "De vijanden van David spreken bescheiden en zacht.",
    "options": [
     "Waar",
     "Onwaar"
    ],
    "answer": 1,
-   "exp": "Hij zegt juist dat God hem getoetst heeft.",
+   "exp": "Zij spreken juist trots en sluiten hem in.",
    "passage": {
     "chapter": 17,
-    "from": 3,
-    "to": 3
+    "from": 10,
+    "to": 11
    }
   },
   {

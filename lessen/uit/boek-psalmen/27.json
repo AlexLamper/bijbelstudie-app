@@ -1,0 +1,38 @@
+{"title":"Voor wie zou ik bang zijn?","chapter":27,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Moed en smeken in een lied","body":"Deze psalm heeft twee kleuren. Eerst klinkt groot vertrouwen. Daarna volgt een dringend gebed. Aan het eind komt de moed terug.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van David"},
+  {"icon":"warning","label":"Dreiging","value":"Vijanden en valse getuigen"},
+  {"icon":"star","label":"Beeld","value":"De HEER is licht en redding"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_27_context","kind":"Meerkeuze","q":"Hoe is deze psalm opgebouwd?","options":["Van begin tot eind een klaagzang","Eerst vertrouwen, dan een dringend gebed","Een verhaal over een reis"],"answer":1,"exp":"Vanaf vers 7 verandert de toon: de dichter gaat God smeken.","passage":{"chapter":27,"from":7,"to":7}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 27","scenes":[
+  {"title":"Licht in het donker","ref":"Psalm 27:1-3","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"verse","passage":{"chapter":27,"from":1,"to":1}},
+   {"k":"text","text":"Licht helpt om te zien en verjaagt angst. Zo is God voor de dichter."},
+   {"k":"text","text":"Zelfs als een heel leger hem omsingelt, wil zijn hart rustig blijven."},
+   {"k":"ask","q":"Waarom zegt de dichter dat hij niet bang hoeft te zijn?","options":["Omdat de HEER zijn licht en redding is","Omdat hij zelf een groot leger heeft","Omdat hij geen vijanden kent"],"answer":0,"reply":"De gevaren zijn echt. Zijn moed komt van wie bij hem is."}]},
+  {"title":"Een wens","ref":"Psalm 27:4-6","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Als hij een ding mag kiezen, dan weet hij het. Geen overwinning of rijkdom staat bovenaan."},
+   {"k":"verse","passage":{"chapter":27,"from":4,"to":4}},
+   {"k":"text","text":"Hij wil bij God zijn en zien hoe goed Hij is."},
+   {"k":"text","text":"Daar is hij ook veilig. God verbergt hem als in een tent en zet hem hoog op een rots. Daarom wil hij zingen."}]},
+  {"title":"Verberg U niet","ref":"Psalm 27:7-10","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu klinkt een andere stem: hoor mij, wees mij genadig, antwoord mij."},
+   {"k":"text","text":"God heeft gezegd dat mensen Hem mogen zoeken. De dichter houdt Hem daaraan."},
+   {"k":"verse","passage":{"chapter":27,"from":8,"to":9}},
+   {"k":"text","text":"Zelfs als vader en moeder hem loslaten, zegt hij, neemt de HEER hem aan."},
+   {"k":"ask","q":"Wat vreest de dichter in dit gebed?","options":["Dat zijn huis te klein is","Dat hij niet meer kan zingen","Dat God hem verlaat of wegstuurt"],"answer":2,"reply":"Juist wie God kent, mist Hem als Hij ver lijkt."}]},
+  {"title":"Een vlak pad","ref":"Psalm 27:11-12","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Er zijn mensen die op hem loeren. Daarom vraagt hij om een recht pad."},
+   {"k":"text","text":"Valse getuigen staan tegen hem op. Zij vertellen leugens om hem kwaad te doen."},
+   {"k":"verse","passage":{"chapter":27,"from":11,"to":11}}]},
+  {"title":"Wacht op de HEER","ref":"Psalm 27:13-14","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter houdt vast aan een verwachting: hij zal Gods goedheid nog zien in dit leven."},
+   {"k":"text","text":"Het slot is een aanmoediging, aan zichzelf of aan wie meeluistert."},
+   {"k":"verse","passage":{"chapter":27,"from":14,"to":14}}]}]},
+ {"t":"read","stage":"Lezen","wise":"Lees eerst vers 1 tot 6 en dan 7 tot 14. Hoor je hoe de toon verandert?","passages":[{"chapter":27,"from":1,"to":14}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_27_wens","kind":"Meerkeuze","q":"Wat is de grootste wens van de dichter?","options":["Koning worden over zijn vijanden","Dicht bij God wonen en Zijn goedheid zien","Een lang en rijk leven zonder werk"],"answer":1,"exp":"Een ding vraagt hij: in het huis van de HEER wonen (27:4).","passage":{"chapter":27,"from":4,"to":4}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_27_waar","kind":"Waar of onwaar","q":"Wie vertrouwen heeft, hoeft volgens deze psalm niet meer om hulp te roepen.","options":["Waar","Onwaar"],"answer":1,"exp":"Na de woorden van vertrouwen smeekt de dichter toch om antwoord (27:7).","passage":{"chapter":27,"from":7,"to":9}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_27_slot","kind":"Denkvraag","q":"Wat vraagt het slot van de lezer en de dichter?","options":["Zelf meteen wraak nemen","Alle hoop opgeven","Op God wachten en sterk zijn"],"answer":2,"exp":"Wachten is hier niet niets doen, maar volhouden in vertrouwen (27:14).","passage":{"chapter":27,"from":14,"to":14}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_27_koppel","pairs":[["Licht","geen angst in het donker"],["Tent","schuilplaats bij gevaar"],["Rots","hoog en veilig staan"]],"exp":"Beelden voor de bescherming die God geeft (27:1, 5).","passage":{"chapter":27,"from":1,"to":5}},
+ {"t":"info","stage":"Verdieping","title":"Twee stemmen, een mens","body":"Sommige uitleggers denken dat hier twee liederen zijn samengevoegd. Anderen lezen het als een mens in wie moed en angst naast elkaar bestaan. Zoals de psalm er nu staat, mag beide voor God komen."},
+ {"t":"reflect","stage":"Verdieping","q":"Als jij een ding aan God mocht vragen, wat zou dat zijn?"}]}

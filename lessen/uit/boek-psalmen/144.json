@@ -1,0 +1,36 @@
+{"title":"Wat is een mens","chapter":144,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Het gebed van een koning","body":"In dit lied spreekt iemand die een volk leidt en oorlog kent. Veel regels lijken op andere psalmen, vooral op Psalm 18.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van David"},
+  {"icon":"mountain","label":"Rotssteen","value":"Een beeld voor God: stevig en betrouwbaar"},
+  {"icon":"crown","label":"Koningslied","value":"Een psalm rond de koning en zijn volk"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_144_context","kind":"Meerkeuze","q":"Wat betekent het als God een rotssteen genoemd wordt?","options":["Je kunt op Hem bouwen en bij Hem schuilen","Hij is hard en hoort niemand","Hij woont alleen in de bergen"],"answer":0,"exp":"Een rots blijft staan. Zo betrouwbaar is God voor de dichter.","passage":{"chapter":144,"from":1,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 144","scenes":[
+  {"title":"Alles van God","ref":"Psalm 144:1-2","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter begint met lof. God leert hem vechten en beschermt hem."},
+   {"k":"text","text":"Hij stapelt de namen op: rots, burcht, hoge schuilplaats, bevrijder en schild."},
+   {"k":"verse","passage":{"chapter":144,"from":2,"to":2}},
+   {"k":"ask","q":"Waaraan dankt de dichter zijn veiligheid?","options":["Aan zijn eigen wapens","Aan God","Aan bevriende volken"],"answer":1,"reply":"Al die namen wijzen naar God. Zelfs het vechten heeft hij van Hem geleerd."}]},
+  {"title":"Een schaduw","ref":"Psalm 144:3-4","icon":"question","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Plotseling stelt de dichter een vraag vol verbazing: wat is een mens, dat God aan hem denkt?"},
+   {"k":"verse","passage":{"chapter":144,"from":3,"to":4}},
+   {"k":"text","text":"Een mens is als een zucht. Zijn dagen gaan voorbij als een schaduw. Toch ziet God naar hem om."}]},
+  {"title":"Daal af en red","ref":"Psalm 144:5-8","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu vraagt de dichter om hulp in grote beelden: rokende bergen, bliksem en pijlen."},
+   {"k":"text","text":"Hij wil dat God hem uit diep water trekt. Dat water staat voor vreemde vijanden."},
+   {"k":"verse","passage":{"chapter":144,"from":7,"to":8}},
+   {"k":"ask","q":"Wat is er mis met deze vijanden?","options":["Ze bidden te veel","Ze wonen te ver weg","Ze liegen en zijn niet te vertrouwen"],"answer":2,"reply":"Hun woorden zijn leugens en zelfs hun rechterhand, waarmee men iets belooft, bedriegt."}]},
+  {"title":"Een nieuw lied","ref":"Psalm 144:9-11","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter belooft een nieuw lied te zingen, met snaarinstrumenten erbij."},
+   {"k":"text","text":"Hij zingt voor God, die koningen de overwinning geeft en David heeft gered."},
+   {"k":"text","text":"Daarna herhaalt hij zijn gebed om redding van de vreemdelingen die liegen."}]},
+  {"title":"Een gezegend volk","ref":"Psalm 144:12-15","icon":"family","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Tot slot schetst de dichter een goed leven. Zonen groeien op als sterke planten, dochters staan als mooie pilaren van een paleis."},
+   {"k":"text","text":"De voorraadschuren zijn vol, het vee vermeerdert en op straat klinkt geen noodkreet."},
+   {"k":"verse","passage":{"chapter":144,"from":15,"to":15}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_144_volgorde","q":"Zet de delen van het lied in de goede volgorde","items":["Lof aan God, de rots","De vraag wat een mens is","Een gebed om redding","Een beeld van vrede en overvloed"],"exp":"Eerst lof (1-2), dan de verwondering (3-4), het gebed (5-8) en de zegen (12-15).","passage":{"chapter":144,"from":1,"to":15}},
+ {"t":"read","stage":"Lezen","wise":"Lees het slot en let op welke beelden de dichter gebruikt voor een goed leven.","passages":[{"chapter":144,"from":1,"to":4},{"chapter":144,"from":12,"to":15}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_144_mens","kind":"Meerkeuze","q":"Waarom verbaast de dichter zich over God en de mens?","options":["Omdat de mens sterker is dan de bergen","Omdat God denkt aan iemand die zo kort leeft","Omdat God de mensen vergeten is"],"answer":1,"exp":"De mens gaat voorbij als een schaduw, en toch kent God hem (144:3-4).","passage":{"chapter":144,"from":3,"to":4}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_144_slot","kind":"Denkvraag","q":"Wat maakt een volk volgens het laatste vers echt gelukkig?","options":["Dat het de meeste dieren heeft","Dat het elke oorlog wint","Dat de HEER zijn God is"],"answer":2,"exp":"Welvaart wordt genoemd, maar het slot wijst naar God zelf (144:15).","passage":{"chapter":144,"from":15,"to":15}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_144_koppel","pairs":[["Schaduw","een kort leven"],["Grote wateren","dreigende vijanden"],["Planten","opgroeiende zonen"]],"exp":"De schaduw staat voor het korte leven (4), het water voor vijanden (7) en de planten voor de zonen (12).","passage":{"chapter":144,"from":4,"to":12}},
+ {"t":"info","stage":"Verdieping","title":"Dezelfde vraag, twee keer","body":"Ook Psalm 8 vraagt wat een mens is, dat God aan hem denkt. Daar gaat de vraag over de eer die God de mens geeft. Hier over hoe kort en kwetsbaar hij is.","passages":[{"book":"Psalmen","chapter":8,"from":5,"to":6}]},
+ {"t":"reflect","stage":"Verdieping","q":"Wat hoort voor jou bij een goed leven, en welke plek heeft God daarin?"}]}

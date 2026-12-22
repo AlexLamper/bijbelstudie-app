@@ -1,0 +1,39 @@
+{"title":"Kom en zie wat God doet","chapter":66,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Van heel de aarde naar een mens","body":"Deze psalm begint breed, met een oproep aan de hele aarde. Daarna gaat het over het volk, en tot slot vertelt een enkele persoon wat God voor hem gedaan heeft.","facts":[
+  {"icon":"book","label":"Soort lied","value":"Een lofzang en danklied"},
+  {"icon":"people","label":"Wie spreekt","value":"Eerst samen als 'wij', later als 'ik'"},
+  {"icon":"water","label":"Herinnering","value":"De tocht door de zee bij de uittocht"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_66_context","kind":"Meerkeuze","q":"Aan wie is de eerste oproep van de psalm gericht?","options":["Alleen aan de priesters","Aan heel de aarde","Aan de koning en zijn zonen"],"answer":1,"exp":"De psalm opent met een oproep aan de hele aarde om God toe te juichen.","passage":{"chapter":66,"from":1,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 66","scenes":[
+  {"title":"Juich, hele aarde","ref":"Psalm 66:1-4","icon":"crowd","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Iedereen op aarde wordt geroepen om voor God te zingen en zijn naam te eren."},
+   {"k":"text","text":"Zijn daden wekken diep ontzag. Zelfs tegenstanders buigen voor zijn kracht, al is dat niet altijd van harte."},
+   {"k":"verse","passage":{"chapter":66,"from":4,"to":4}}]},
+  {"title":"Door het water","ref":"Psalm 66:5-7","icon":"water","place":"Rode Zee","visual":"none","beats":[
+   {"k":"text","text":"Kom en zie, zegt de dichter. Hij herinnert aan het moment dat God van de zee droog land maakte."},
+   {"k":"text","text":"Het volk kon er te voet doorheen. Dat was bij de uittocht uit Egypte. God heerst nog altijd en houdt de volken in het oog."},
+   {"k":"verse","passage":{"chapter":66,"from":6,"to":6}},
+   {"k":"ask","q":"Waarom noemt de dichter de tocht door de zee?","options":["Om te laten zien wat God kan en gedaan heeft","Om uit te leggen hoe je een schip bouwt","Om te waarschuwen voor reizen over water"],"answer":0,"reply":"Een oud verhaal wordt een reden voor lof nu. De God van toen heerst nog steeds."}]},
+  {"title":"Gezuiverd als zilver","ref":"Psalm 66:8-12","icon":"mountain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Ook de volken mogen God loven. Hij heeft het volk in leven gehouden."},
+   {"k":"text","text":"Toch was het zwaar. Het volk werd beproefd, zoals zilver in het vuur gezuiverd wordt. Ze gingen door vuur en water."},
+   {"k":"verse","passage":{"chapter":66,"from":10,"to":10}},
+   {"k":"text","text":"Maar het einde was niet de ondergang. God bracht hen naar een plek van overvloed en verfrissing."},
+   {"k":"ask","q":"Wat bedoelt de dichter met het zuiveren van zilver?","options":["Het volk werd heel rijk aan zilver","Het volk moest zilver aan vijanden betalen","De moeilijke tijd beproefde en zuiverde het volk"],"answer":2,"reply":"Zilver wordt in hitte van vuil ontdaan. Zo kijkt de dichter terug op een zware tijd."}]},
+  {"title":"Beloften nakomen","ref":"Psalm 66:13-15","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu spreekt een enkele persoon. Hij gaat naar Gods huis met offers."},
+   {"k":"text","text":"In zijn nood had hij God iets beloofd. Nu het voorbij is, vergeet hij die belofte niet."},
+   {"k":"verse","passage":{"chapter":66,"from":13,"to":14}}]},
+  {"title":"God heeft gehoord","ref":"Psalm 66:16-20","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Wie God eerbiedig dient, mag komen luisteren. De dichter wil vertellen wat God voor hem gedaan heeft."},
+   {"k":"text","text":"Hij riep tot God. Als hij in zijn hart aan onrecht had willen vasthouden, had de Heer niet geluisterd."},
+   {"k":"text","text":"Maar God heeft wel geluisterd. Hij wees het gebed niet af en bleef trouw."},
+   {"k":"verse","passage":{"chapter":66,"from":19,"to":20}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_66_volgorde","q":"Zet de delen van de psalm in de goede volgorde","items":["De hele aarde wordt geroepen","De tocht door de zee","Het volk wordt beproefd","Een persoon vertelt van zijn gebed"],"exp":"De psalm begint bij alle mensen en wordt steeds persoonlijker.","passage":{"chapter":66,"from":1,"to":20}},
+ {"t":"read","stage":"Lezen","wise":"Let op het moment waarop 'wij' verandert in 'ik'.","passages":[{"chapter":66,"from":1,"to":20}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_66_offer","kind":"Meerkeuze","q":"Waarom gaat de dichter met offers naar Gods huis?","options":["Hij wil beloften nakomen die hij in nood deed","Hij wil er de beste plaats kopen","Hij wil de priester iets verwijten"],"answer":0,"exp":"Wat hij in zijn angst beloofde, komt hij nu na (66:13-14).","passage":{"chapter":66,"from":13,"to":14}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_66_waar","kind":"Waar of onwaar","q":"Volgens de psalm heeft het volk van God nooit moeilijke tijden gehad.","options":["Waar","Onwaar"],"answer":1,"exp":"De dichter spreekt over een net, zware lasten, vuur en water (66:11-12).","passage":{"chapter":66,"from":11,"to":12}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_66_kern","kind":"Denkvraag","q":"Waarom deelt de dichter zijn eigen verhaal met anderen?","options":["Om te tonen dat hij beter is dan zij","Om hen te laten horen dat God gebed verhoort","Om geld voor zijn offers te vragen"],"answer":1,"exp":"Hij nodigt anderen uit om te luisteren naar wat God voor hem gedaan heeft.","passage":{"chapter":66,"from":16,"to":19}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_66_koppel","pairs":[["Droge zee","Gods redding van toen"],["Gezuiverd zilver","een tijd van beproeving"],["Offers brengen","een belofte nakomen"]],"exp":"Terugblik, beproeving en dank horen in deze psalm bij elkaar.","passage":{"chapter":66,"from":6,"to":15}},
+ {"t":"info","stage":"Verdieping","title":"Verhalen die doorgaan","body":"De tocht door de zee wordt in Exodus verteld en komt in veel psalmen terug. Israël bleef het zingen, ook lang nadat de mensen van toen gestorven waren. Zo werd hun redding een lied voor later.","passages":[{"book":"Exodus","chapter":14,"from":21,"to":22}]},
+ {"t":"reflect","stage":"Verdieping","q":"Als je iemand zou zeggen 'kom en zie', welke goede ervaring zou je dan vertellen?"}]}

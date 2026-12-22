@@ -1,0 +1,29 @@
+{"title":"Zegen voor alle volken","chapter":67,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een kort lied met een wijde blik","body":"Deze psalm vraagt om Gods zegen. Het bijzondere is waarom: zodat ook andere volken God leren kennen.","facts":[
+  {"icon":"book","label":"Soort lied","value":"Een gebed om zegen en een loflied"},
+  {"icon":"people","label":"Volken","value":"Alle mensen buiten en binnen Israël"},
+  {"icon":"heart","label":"Zegen","value":"Het goede dat God geeft"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_67_context","kind":"Meerkeuze","q":"Wat betekent het dat God mensen zegent?","options":["Dat Hij hun iets goeds geeft","Dat Hij hen op de proef stelt","Dat Hij hen naar huis stuurt"],"answer":0,"exp":"Zegen is het goede dat God geeft.","passage":{"chapter":67,"from":2,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 67","scenes":[
+  {"title":"Laat uw gezicht stralen","ref":"Psalm 67:1-3","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het volk bidt om genade en zegen. Ze vragen dat God zijn gezicht over hen laat stralen: dat Hij hen vriendelijk aankijkt."},
+   {"k":"verse","passage":{"chapter":67,"from":2,"to":3}},
+   {"k":"text","text":"Het doel is groter dan het eigen geluk. Overal op aarde moeten mensen Gods weg en zijn redding leren kennen."},
+   {"k":"ask","q":"Waarom vraagt het volk om Gods zegen?","options":["Om rijker te worden dan andere volken","Zodat ook andere volken God leren kennen","Om van andere volken gescheiden te blijven"],"answer":1,"reply":"De zegen is niet om vast te houden. Wat Israël ontvangt, moet zichtbaar worden voor de wereld."}]},
+  {"title":"Alle volken zingen","ref":"Psalm 67:4-6","icon":"crowd","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter wenst dat alle volken God zullen loven. Die regel klinkt twee keer, als een refrein."},
+   {"k":"text","text":"Daartussen staat waarom de volken blij kunnen zijn: God oordeelt eerlijk en Hij leidt hen."},
+   {"k":"verse","passage":{"chapter":67,"from":5,"to":5}},
+   {"k":"ask","q":"Waarom hoeven de volken niet bang te zijn voor God als rechter?","options":["Omdat Hij alleen over Israël oordeelt","Omdat Hij nooit iets van mensen vraagt","Omdat Hij eerlijk oordeelt en hen leidt"],"answer":2,"reply":"Een eerlijke rechter is goed nieuws voor wie onrecht kent. Daarom is er reden om te juichen."}]},
+  {"title":"Het land geeft vrucht","ref":"Psalm 67:7-8","icon":"grain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De aarde heeft haar opbrengst gegeven. Dat is zegen die je kunt zien en eten."},
+   {"k":"text","text":"Het slot kijkt weer ver: God zegent zijn volk, en tot aan de einden van de aarde zal men ontzag voor Hem hebben."},
+   {"k":"verse","passage":{"chapter":67,"from":7,"to":8}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_67_volgorde","q":"Zet de gedachten van de psalm in de goede volgorde","items":["Gebed om zegen","Alle volken loven God","De aarde geeft haar opbrengst","Alle einden van de aarde hebben ontzag"],"exp":"De psalm begint bij een gebed en eindigt met de hele aarde.","passage":{"chapter":67,"from":2,"to":8}},
+ {"t":"read","stage":"Lezen","wise":"Zoek de regel die twee keer terugkomt. Die laat horen waar het de dichter om gaat.","passages":[{"chapter":67,"from":1,"to":8}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_67_wie","kind":"Meerkeuze","q":"Wie moeten volgens deze psalm God loven?","options":["Alle volken","Alleen de zangers","Alleen de boeren"],"answer":0,"exp":"De wens is dat alle volken, zonder uitzondering, God loven (67:4,6).","passage":{"chapter":67,"from":4,"to":6}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_67_waar","kind":"Waar of onwaar","q":"In deze psalm is Gods zegen alleen bedoeld voor wie haar ontvangt.","options":["Waar","Onwaar"],"answer":1,"exp":"De zegen heeft een doel: dat Gods weg op de hele aarde bekend wordt (67:3).","passage":{"chapter":67,"from":2,"to":3}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_67_kern","kind":"Denkvraag","q":"Hoe hangen zegen en lof in deze psalm samen?","options":["Lof is de prijs die je vooraf betaalt","Wat God geeft, leidt tot kennis en lof","Zegen komt pas als iedereen zwijgt"],"answer":1,"exp":"God zegent, mensen leren Hem kennen en gaan Hem loven.","passage":{"chapter":67,"from":2,"to":8}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_67_koppel","pairs":[["Stralend gezicht","Gods vriendelijkheid"],["Eerlijk oordeel","reden voor blijdschap"],["Gewas van de aarde","zichtbare zegen"]],"exp":"De psalm maakt zegen heel concreet: in Gods houding, zijn recht en de oogst.","passage":{"chapter":67,"from":2,"to":7}},
+ {"t":"info","stage":"Verdieping","title":"Woorden van de priesters","body":"Het begin van de psalm lijkt sterk op de zegen die de priesters over Israël uitspraken. Hier wordt die zegen een gebed met een wijder doel: ook de andere volken komen in beeld.","passages":[{"book":"Numeri","chapter":6,"from":24,"to":26}]},
+ {"t":"reflect","stage":"Verdieping","q":"Kun je iets goeds dat jij hebt gekregen zo gebruiken dat een ander er ook iets aan heeft?"}]}

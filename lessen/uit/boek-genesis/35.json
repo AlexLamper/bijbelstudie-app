@@ -8,7 +8,7 @@
   {"title":"Weg met de vreemde goden","ref":"Genesis 35:1-7","icon":"road","place":"Bethel","visual":"none","beats":[
    {"k":"text","text":"God zegt: ga naar Bethel en bouw daar een altaar. Jakob vraagt zijn gezin eerst de vreemde goden weg te doen en schone kleren aan te trekken."},
    {"k":"text","text":"Ze geven alles aan Jakob. Hij begraaft het onder een boom bij Sichem."},
-   {"k":"text","text":"Onderweg durven de steden rondom hen niet te achtervolgen. In Bethel bouwt Jakob het altaar."},
+   {"k":"text","text":"Onderweg zorgt God dat de steden rondom bang zijn, zodat niemand hen achtervolgt. In Bethel bouwt Jakob het altaar."},
    {"k":"ask","q":"Wat doet Jakob voor hij naar Bethel gaat?","options":["Hij laat de vreemde goden wegdoen","Hij vraagt Ezau om soldaten","Hij verkoopt al zijn vee"],"answer":0,"reply":"Wie God gaat ontmoeten, laat de andere goden achter."}]},
   {"title":"God bevestigt zijn belofte","ref":"Genesis 35:9-15","icon":"star","place":"Bethel","visual":"none","beats":[
    {"k":"text","text":"God verschijnt weer aan Jakob en zegent hem. Hij noemt hem opnieuw Israël."},

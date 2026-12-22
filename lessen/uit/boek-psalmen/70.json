@@ -1,0 +1,32 @@
+{"title":"Haast U om mij te helpen","chapter":70,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een kort noodgebed","body":"Dit is een van de korte psalmen. Er is geen lange uitleg van de nood. De dichter heeft haast: hij heeft nu hulp nodig.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van David"},
+  {"icon":"pray","label":"Soort lied","value":"Een dringend gebed om hulp"},
+  {"icon":"warning","label":"Nood","value":"Mensen zoeken zijn leven en bespotten hem"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_70_context","kind":"Meerkeuze","q":"Wat valt op aan de toon van deze psalm?","options":["Rustig en op zijn gemak","Dringend, er is haast","Vrolijk en zonder zorgen"],"answer":1,"exp":"De dichter vraagt God direct om snel te komen.","passage":{"chapter":70,"from":2,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 70","scenes":[
+  {"title":"Kom snel","ref":"Psalm 70:1-2","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het gebed begint zonder inleiding. God, kom snel om mij te redden, zegt de dichter."},
+   {"k":"verse","passage":{"chapter":70,"from":2,"to":2}},
+   {"k":"text","text":"Zulke korte woorden passen bij iemand die geen tijd heeft voor mooie zinnen."}]},
+  {"title":"Wie kwaad wil","ref":"Psalm 70:3-4","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Er zijn mensen die hem willen treffen en plezier hebben in zijn ongeluk."},
+   {"k":"text","text":"Zij roepen spottend 'ha, ha'. De dichter bidt dat zij zelf met schaamte moeten terugwijken."},
+   {"k":"ask","q":"Wat vraagt de dichter over de spotters?","options":["Dat zij zelf beschaamd moeten terugwijken","Dat zij zijn beste vrienden worden","Dat zij hem om raad komen vragen"],"answer":0,"reply":"Hij vraagt God om de rollen om te draaien. Zelf slaat hij niet terug."}]},
+  {"title":"Wie God zoekt","ref":"Psalm 70:5","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Midden in zijn eigen nood denkt de dichter ook aan anderen: aan allen die God zoeken."},
+   {"k":"text","text":"Hij wenst hun vreugde, en dat zij telkens blijven zeggen dat God groot is."},
+   {"k":"verse","passage":{"chapter":70,"from":5,"to":5}},
+   {"k":"ask","q":"Voor wie bidt de dichter naast zichzelf?","options":["Voor de mensen die hem uitlachen","Voor allen die God zoeken","Voor de koning van een ander land"],"answer":1,"reply":"Zijn blik wordt even ruimer. Ook in nood vergeet hij de anderen niet."}]},
+  {"title":"Arm, maar niet alleen","ref":"Psalm 70:6","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Over zichzelf zegt hij dat hij arm en hulpbehoevend is. Hij kan zich niet zelf redden."},
+   {"k":"text","text":"God is zijn hulp en bevrijder. Daarom klinkt de laatste regel weer dringend: wacht niet langer."},
+   {"k":"verse","passage":{"chapter":70,"from":6,"to":6}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_70_volgorde","q":"Zet het gebed in de goede volgorde","items":["Vraag om snelle redding","Gebed tegen de spotters","Wens voor wie God zoeken","Erkennen dat hij arm is"],"exp":"Het gebed begint en eindigt met haast (2 en 6).","passage":{"chapter":70,"from":2,"to":6}},
+ {"t":"read","stage":"Lezen","wise":"Lees het begin en het slot na elkaar. Je hoort dezelfde haast terugkomen.","passages":[{"chapter":70,"from":1,"to":6}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_70_arm","kind":"Meerkeuze","q":"Hoe ziet de dichter zichzelf?","options":["Als iemand die het wel alleen redt","Als iemand die hulp nodig heeft","Als een rechter over zijn vijanden"],"answer":1,"exp":"Hij noemt zich ellendig en nooddruftig, dus iemand die hulp nodig heeft (70:6).","passage":{"chapter":70,"from":6,"to":6}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_70_waar","kind":"Waar of onwaar","q":"De dichter denkt in deze psalm alleen aan zichzelf.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij bidt ook om vreugde voor allen die God zoeken (70:5).","passage":{"chapter":70,"from":5,"to":5}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_70_kern","kind":"Denkvraag","q":"Wat leert dit korte gebed over bidden in nood?","options":["Een gebed mag kort en dringend zijn","Een gebed telt pas als het lang is","Bidden kan alleen in de tempel"],"answer":0,"exp":"De dichter komt meteen ter zake en mag God vragen om zich te haasten.","passage":{"chapter":70,"from":2,"to":6}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_70_koppel","pairs":[["Ha, ha","de spot van vijanden"],["Wie God zoeken","mensen die blij mogen zijn"],["Hulp en bevrijder","wie God voor de dichter is"]],"exp":"In weinig regels komen vijanden, medegelovigen en God voorbij.","passage":{"chapter":70,"from":4,"to":6}},
+ {"t":"info","stage":"Verdieping","title":"Een lied dat twee keer voorkomt","body":"Bijna dezelfde woorden staan aan het einde van Psalm 40. Daar komen ze na een lang danklied. Hier staan ze los, als een kort gebed dat je zo kunt gebruiken.","passages":[{"book":"Psalmen","chapter":40,"from":14,"to":18}]},
+ {"t":"reflect","stage":"Verdieping","q":"Welk kort gebed of welke paar woorden zouden bij jou passen op een moment dat je haast hebt om hulp?"}]}

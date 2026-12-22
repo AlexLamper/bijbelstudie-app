@@ -1,0 +1,36 @@
+{"title":"Op wie kun je bouwen","chapter":146,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Het slot van het boek begint","body":"De laatste vijf psalmen vormen samen een groot slot. Ze beginnen en eindigen allemaal met Halleluja.","facts":[
+  {"icon":"scroll","label":"Halleluja","value":"Hebreeuws voor: prijs de HEER"},
+  {"icon":"book","label":"Waar","value":"De eerste van de vijf slotpsalmen"},
+  {"icon":"mountain","label":"Sion","value":"De berg van Jeruzalem, ook een naam voor de stad en haar volk"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_146_context","kind":"Meerkeuze","q":"Wat betekent Halleluja?","options":["Vrede voor iedereen","Red ons nu","Prijs de HEER"],"answer":2,"exp":"Het is een oproep om God te prijzen.","passage":{"chapter":146,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 146","scenes":[
+  {"title":"Zingen zolang ik leef","ref":"Psalm 146:1-2","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter begint met zichzelf toe te spreken: kom, prijs de HEER."},
+   {"k":"verse","passage":{"chapter":146,"from":2,"to":2}},
+   {"k":"text","text":"Zijn lof is niet voor een keer. Hij wil ermee doorgaan zolang hij leeft."}]},
+  {"title":"Niet op machtigen","ref":"Psalm 146:3-4","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan komt een waarschuwing. Zet je hoop niet op vorsten of andere mensen."},
+   {"k":"text","text":"Ook de machtigste mens sterft. Hij keert terug tot de aarde, en zijn plannen verdwijnen dezelfde dag."},
+   {"k":"verse","passage":{"chapter":146,"from":3,"to":4}},
+   {"k":"ask","q":"Waarom kun je niet volledig op een vorst vertrouwen?","options":["Hij is sterfelijk en zijn plannen houden op","Hij heeft altijd slechte bedoelingen","Hij woont te ver van het volk"],"answer":0,"reply":"De psalm zegt niet dat elke leider slecht is. Wel dat geen mens blijvend kan redden."}]},
+  {"title":"De Maker die trouw is","ref":"Psalm 146:5-6","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Gelukkig is wie zijn hulp zoekt bij de God van Jakob."},
+   {"k":"text","text":"Hij maakte hemel, aarde en zee. En anders dan een mens blijft Hij altijd trouw."},
+   {"k":"verse","passage":{"chapter":146,"from":5,"to":6}}]},
+  {"title":"Wat God doet","ref":"Psalm 146:7-9","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu volgt een lange rij daden. God doet recht aan wie onderdrukt wordt en geeft brood aan wie honger heeft."},
+   {"k":"text","text":"Hij bevrijdt gevangenen, opent blinde ogen en helpt wie gebogen gaat overeind."},
+   {"k":"text","text":"Hij beschermt vreemdelingen, wezen en weduwen. Dat waren mensen zonder veel bescherming."},
+   {"k":"ask","q":"Voor wie komt God in deze verzen vooral op?","options":["Voor wie al rijk en machtig is","Voor wie kwetsbaar is","Voor wie goed kan zingen"],"answer":1,"reply":"Hongerigen, gevangenen, vreemdelingen, wezen en weduwen: juist zij staan in de rij."}]},
+  {"title":"Koning voor altijd","ref":"Psalm 146:10","icon":"crown","place":"Zion","visual":"none","beats":[
+   {"k":"text","text":"Vorsten komen en gaan. De HEER regeert voor altijd."},
+   {"k":"text","text":"Dat zegt de dichter tegen Sion: dit is jullie God, voor elke nieuwe generatie."},
+   {"k":"verse","passage":{"chapter":146,"from":10,"to":10}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_146_volgorde","q":"Zet de gedachten van de psalm in de goede volgorde","items":["Ik wil God prijzen","Vertrouw niet op vorsten","God helpt wie in nood is","De HEER regeert altijd"],"exp":"Lof (1-2), waarschuwing (3-4), Gods daden (7-9) en zijn koningschap (10).","passage":{"chapter":146,"from":1,"to":10}},
+ {"t":"read","stage":"Lezen","wise":"Lees de verzen over wat God doet. Tel hoeveel groepen mensen genoemd worden.","passages":[{"chapter":146,"from":5,"to":10}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_146_verschil","kind":"Denkvraag","q":"Wat is het grote verschil tussen een vorst en God in dit lied?","options":["Een vorst heeft meer macht","God helpt alleen vorsten","Een mens vergaat, God blijft trouw"],"answer":2,"exp":"De plannen van een mens houden op (4), Gods trouw niet (6).","passage":{"chapter":146,"from":4,"to":6}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_146_waar","kind":"Waar of onwaar","q":"Volgens de psalm heeft God oog voor vreemdelingen, wezen en weduwen.","options":["Waar","Onwaar"],"answer":0,"exp":"Hij bewaart de vreemdelingen en houdt wees en weduwe staande (146:9).","passage":{"chapter":146,"from":9,"to":9}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_146_koppel","pairs":[["De hongerige","krijgt brood"],["De gevangene","wordt losgemaakt"],["De blinde","krijgt zicht"]],"exp":"Zo noemt de psalm wat God doet (7-8).","passage":{"chapter":146,"from":7,"to":8}},
+ {"t":"info","stage":"Verdieping","title":"Jezus en deze daden","body":"Als Jezus in Nazareth leest uit Jesaja, noemt Hij soortgelijke daden: goed nieuws voor armen, vrijheid voor gevangenen en zicht voor blinden.","passages":[{"book":"Lukas","chapter":4,"from":18,"to":19}]},
+ {"t":"reflect","stage":"Verdieping","q":"Waarop of op wie bouw jij het meest, en hoe stevig is dat?"}]}

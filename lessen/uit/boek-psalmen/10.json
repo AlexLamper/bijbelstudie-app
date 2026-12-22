@@ -194,11 +194,11 @@
    "kind": "Meerkeuze",
    "q": "Voor wie komt de dichter in deze psalm vooral op?",
    "options": [
-    "Voor de arme en de wees",
     "Voor de soldaten van de koning",
-    "Voor rijke handelaren"
+    "Voor rijke handelaren",
+    "Voor de arme en de wees"
    ],
-   "answer": 0,
+   "answer": 2,
    "exp": "Steeds gaat het om wie zich niet zelf kan verdedigen.",
    "passage": {
     "chapter": 10,
@@ -229,13 +229,13 @@
    "stage": "Begrip",
    "id": "boek-psalmen_10_keer",
    "kind": "Denkvraag",
-   "q": "Wat verandert er door het gebed, in de woorden van de psalm zelf?",
+   "q": "Hoe verandert de toon tussen het begin en het slot van de psalm?",
    "options": [
-    "Van lofzang naar boosheid op de wees",
-    "Van rust naar twijfel over Gods bestaan",
-    "Van vragen naar vertrouwen dat God hoort"
+    "Van zingen naar boosheid op de wees",
+    "Van vragen naar vertrouwen dat God hoort",
+    "Van rust naar twijfel of God bestaat"
    ],
-   "answer": 2,
+   "answer": 1,
    "exp": "Aan het slot zegt de dichter dat de HEER het verlangen gehoord heeft.",
    "passage": {
     "chapter": 10,
@@ -271,14 +271,14 @@
   {
    "t": "info",
    "stage": "Verdieping",
-   "title": "Woorden die Paulus aanhaalt",
-   "body": "Paulus gebruikt de woorden over een mond vol vloek. Hij verbindt ze met andere teksten om te zeggen dat alle mensen Gods genade nodig hebben.",
+   "title": "De helper van de wees",
+   "body": "Dat God opkomt voor wie geen beschermer heeft, staat ook in de wet van Mozes. Daar wordt gezegd dat Hij recht doet aan de wees en de weduwe.",
    "passages": [
     {
-     "book": "Romeinen",
-     "chapter": 3,
-     "from": 14,
-     "to": 14
+     "book": "Deuteronomium",
+     "chapter": 10,
+     "from": 18,
+     "to": 18
     }
    ]
   },

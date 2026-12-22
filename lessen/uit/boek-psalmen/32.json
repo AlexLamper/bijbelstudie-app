@@ -1,0 +1,38 @@
+{"title":"De last van zwijgen","chapter":32,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een les over vergeving","body":"Boven deze psalm staat dat het een onderwijzing is. David vertelt wat hij zelf leerde, zodat anderen er iets aan hebben.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van David"},
+  {"icon":"book","label":"Soort lied","value":"Een leerdicht, vaak gerekend tot de boetpsalmen"},
+  {"icon":"heart","label":"Belijden","value":"Eerlijk zeggen wat je verkeerd deed"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_32_context","kind":"Meerkeuze","q":"Wat betekent het om schuld te belijden?","options":["Schuld bij een ander leggen","Eerlijk zeggen wat je verkeerd deed","Doen alsof er niets gebeurd is"],"answer":1,"exp":"De dichter maakt zijn zonde aan God bekend en verbergt haar niet.","passage":{"chapter":32,"from":5,"to":5}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 32","scenes":[
+  {"title":"Gelukkig wie vergeven is","ref":"Psalm 32:1-2","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"verse","passage":{"chapter":32,"from":1,"to":2}},
+   {"k":"text","text":"Het lied begint niet bij iemand zonder fouten. Gelukkig is wie vergeven is."},
+   {"k":"text","text":"God rekent de schuld niet aan. En de mens zelf speelt geen spel meer: in zijn geest is geen bedrog."}]},
+  {"title":"Toen ik zweeg","ref":"Psalm 32:3-4","icon":"desert","place":null,"visual":"none","beats":[
+   {"k":"text","text":"David vertelt over de tijd dat hij zijn schuld voor zich hield."},
+   {"k":"verse","passage":{"chapter":32,"from":3,"to":4}},
+   {"k":"text","text":"Zijn lichaam leed eronder. Hij voelde Gods hand zwaar op zich en droogde uit als in de zomerhitte."},
+   {"k":"ask","q":"Hoe ging het met David zolang hij zweeg?","options":["Het drukte zwaar op hem","Hij voelde zich opgelucht","Hij merkte er niets van"],"answer":0,"reply":"Verbergen loste niets op. De last bleef dag en nacht."}]},
+  {"title":"De ommekeer","ref":"Psalm 32:5","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan neemt hij een besluit. Hij vertelt God wat hij deed en dekt niets meer toe."},
+   {"k":"text","text":"Meteen volgt het antwoord: God vergaf."},
+   {"k":"verse","passage":{"chapter":32,"from":5,"to":5}},
+   {"k":"ask","q":"Wat veranderde alles voor David?","options":["Hij deed lang zijn best om het te vergeten","Een ander nam zijn straf op zich","Hij bekende zijn zonde aan God"],"answer":2,"reply":"Eerst bedekte hij het zelf niet meer. Toen bedekte God het."}]},
+  {"title":"Een schuilplaats","ref":"Psalm 32:6-7","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"David raadt anderen aan om ook te bidden, zolang God te vinden is."},
+   {"k":"text","text":"Grote wateren, een beeld voor gevaar, zullen hen dan niet bereiken."},
+   {"k":"verse","passage":{"chapter":32,"from":7,"to":7}}]},
+  {"title":"Geen paard met een bit","ref":"Psalm 32:8-11","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu klinkt een stem die belooft te leren en raad te geven. Veel uitleggers horen hier God spreken, anderen de dichter als leraar."},
+   {"k":"verse","passage":{"chapter":32,"from":8,"to":9}},
+   {"k":"text","text":"Een paard of muilezel moet je met een bit sturen. Een mens mag uit zichzelf komen."},
+   {"k":"text","text":"Wie op de HEER vertrouwt, wordt omringd door trouwe liefde. Daarom eindigt het lied met blijdschap."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_32_volgorde","q":"Zet de ervaring van David in de goede volgorde","items":["Hij zwijgt over zijn schuld","Hij raakt uitgeput","Hij belijdt zijn zonde","God vergeeft hem"],"exp":"Zo staat het in de verzen 3 tot 5.","passage":{"chapter":32,"from":3,"to":5}},
+ {"t":"read","stage":"Lezen","wise":"Let op de woorden bedekken en niet bedekken in vers 1 en 5.","passages":[{"chapter":32,"from":1,"to":11}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_32_geluk","kind":"Meerkeuze","q":"Wie noemt de psalm gelukkig?","options":["Wie nooit iets verkeerd heeft gedaan","Wie zijn zonde vergeven is","Wie zijn fouten goed kan verbergen"],"answer":1,"exp":"Het geluk zit in de vergeving (32:1-2).","passage":{"chapter":32,"from":1,"to":2}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_32_paard","kind":"Denkvraag","q":"Waarom wordt een paard met een bit genoemd?","options":["Om niet pas te komen als je gedwongen wordt","Om te leren paardrijden","Om te laten zien dat dieren sneller zijn"],"answer":0,"exp":"Een dier zonder verstand moet getrokken worden. Een mens kan uit zichzelf luisteren (32:9).","passage":{"chapter":32,"from":9,"to":9}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_32_schuil","kind":"Meerkeuze","q":"Wat is God voor David nadat hij vergeven is?","options":["Een vreemde op afstand","Een strenge opzichter die alleen straft","Een schuilplaats in de nood"],"answer":2,"exp":"Hij noemt God zijn verberging, die hem omringt met liederen van bevrijding (32:7).","passage":{"chapter":32,"from":7,"to":7}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_32_koppel","pairs":[["Zwijgen","een zware last"],["Belijden","vergeving ontvangen"],["Vertrouwen","omringd door Gods liefde"]],"exp":"De lijn van het lied (32:3, 5, 10).","passage":{"chapter":32,"from":3,"to":10}},
+ {"t":"info","stage":"Verdieping","title":"Paulus haalt David aan","body":"In zijn brief aan de Romeinen citeert Paulus het begin van deze psalm. Hij laat ermee zien dat God een mens vrijspreekt zonder dat die dat met daden verdient.","passages":[{"book":"Romeinen","chapter":4,"from":6,"to":8}]},
+ {"t":"reflect","stage":"Verdieping","q":"Waarom is eerlijk zijn over een fout soms moeilijk, en wat levert het op?"}]}

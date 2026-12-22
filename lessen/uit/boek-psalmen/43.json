@@ -1,0 +1,32 @@
+{"title":"Licht voor de weg terug","chapter":43,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een vervolg op Psalm 42","body":"Deze korte psalm sluit nauw aan bij Psalm 42. De klacht is dezelfde, maar nu bidt de dichter om hulp om terug te komen bij God.","facts":[
+  {"icon":"scroll","label":"Recht doen","value":"Als een rechter opkomen voor wie onrecht lijdt"},
+  {"icon":"mountain","label":"Heilige berg","value":"De berg waar Gods woning stond"},
+  {"icon":"star","label":"Altaar","value":"De plek in Gods huis waar offers werden gebracht"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_43_context","kind":"Meerkeuze","q":"Wat betekent het als de dichter God vraagt hem recht te doen?","options":["Dat God hem rijk maakt","Dat God als rechter voor hem opkomt","Dat God hem een nieuw huis bouwt"],"answer":1,"exp":"Hij lijdt onrecht en legt zijn zaak bij God neer.","passage":{"chapter":43,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 43","scenes":[
+  {"title":"Neem mijn zaak op","ref":"Psalm 43:1-2","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter vraagt God zijn rechtszaak te voeren. Tegenover hem staan mensen die bedriegen en onrecht doen."},
+   {"k":"text","text":"God is zijn kracht. Juist daarom snapt hij niet waarom het voelt alsof God hem wegduwt."},
+   {"k":"verse","passage":{"chapter":43,"from":2,"to":2}}]},
+  {"title":"Twee gidsen","ref":"Psalm 43:3","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"verse","passage":{"chapter":43,"from":3,"to":3}},
+   {"k":"text","text":"Licht en waarheid zijn hier als twee gidsen die God stuurt. Zij moeten de dichter de weg wijzen."},
+   {"k":"text","text":"Het doel van de reis is Gods heilige berg en zijn woning."},
+   {"k":"ask","q":"Waar moeten Gods licht en waarheid de dichter brengen?","options":["Naar Gods berg en woning","Naar het huis van zijn vijanden","Naar een rustige plek in de woestijn"],"answer":0,"reply":"Hij wil niet alleen uit de problemen, hij wil naar God toe."}]},
+  {"title":"Bij het altaar","ref":"Psalm 43:4","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter ziet al voor zich hoe hij bij het altaar van God komt."},
+   {"k":"text","text":"Hij noemt God zijn grootste vreugde. Daar wil hij Hem loven met muziek op de harp."},
+   {"k":"verse","passage":{"chapter":43,"from":4,"to":4}}]},
+  {"title":"Hoop op God","ref":"Psalm 43:5","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Zo ver is het nog niet. De dichter voelt zich nog onrustig."},
+   {"k":"text","text":"Weer spreekt hij zichzelf toe: hoop op God, want ik zal Hem nog loven. Hij is mijn redding en mijn God."},
+   {"k":"ask","q":"Is de dichter aan het einde al thuisgekomen?","options":["Ja, hij staat al bij het altaar","Ja, zijn vijanden zijn verdwenen","Nee, hij hoopt er nog op"],"answer":2,"reply":"Hij zegt dat hij God nog zal loven. Zijn hoop kijkt vooruit."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_43_volgorde","q":"Zet de stappen van het gebed in de goede volgorde","items":["Vraag om recht","Vraag om licht en waarheid","Lof bij Gods altaar","Hoop op God"],"exp":"De dichter gaat van zijn nood naar de weg, het doel en dan de hoop.","passage":{"chapter":43,"from":1,"to":5}},
+ {"t":"read","stage":"Lezen","wise":"Lees de psalm en let op waar de dichter naartoe wil.","passages":[{"chapter":43,"from":1,"to":5}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_43_instrument","kind":"Meerkeuze","q":"Hoe wil de dichter God loven als hij bij Hem is?","options":["Met een lange reis te voet","Met muziek op de harp","Met het bouwen van een muur"],"answer":1,"exp":"Hij wil met de harp voor God spelen.","passage":{"chapter":43,"from":4,"to":4}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_43_waar","kind":"Waar of onwaar","q":"De dichter vertrouwt erop dat hij de weg zelf wel vindt.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij vraagt God om licht en waarheid te sturen die hem leiden.","passage":{"chapter":43,"from":3,"to":3}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_43_waarom","kind":"Denkvraag","q":"Waarom noemt de dichter God zowel zijn kracht als degene die hem wegduwt?","options":["Zo eerlijk zegt hij wat hij gelooft en wat hij voelt","Hij weet niet meer dat er een God is","Hij spreekt hier over twee verschillende goden"],"answer":0,"exp":"Geloof en verwarring staan in dit gebed naast elkaar.","passage":{"chapter":43,"from":2,"to":2}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_43_koppel","pairs":[["Licht en waarheid","gidsen op de weg"],["Altaar","doel van de reis"],["Harp","lof met muziek"]],"exp":"De psalm tekent een weg van nood naar lof.","passage":{"chapter":43,"from":3,"to":4}},
+ {"t":"info","stage":"Verdieping","title":"Drie keer dezelfde zin","body":"De toespraak tot de eigen ziel klinkt twee keer in Psalm 42 en hier voor de derde keer. Het refrein laat zien dat hoop soms herhaald moet worden. De omstandigheden zijn nog niet veranderd."},
+ {"t":"reflect","stage":"Verdieping","q":"Waar heb jij op dit moment licht voor nodig?"}]}

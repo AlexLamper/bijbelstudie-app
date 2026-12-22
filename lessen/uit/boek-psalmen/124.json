@@ -1,0 +1,31 @@
+{"title":"Als God niet bij ons was","chapter":124,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Terugkijken op een redding","body":"Dit lied is van een volk dat aan een groot gevaar ontkomen is. Welk gevaar het was, staat er niet. Israël zingt: zonder de HEER waren we verloren.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van David"},
+  {"icon":"people","label":"Zangers","value":"Heel Israël wordt gevraagd om mee te zeggen"},
+  {"icon":"heart","label":"Soort lied","value":"Een danklied na redding"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_124_context","kind":"Meerkeuze","q":"Wat voor lied is Psalm 124?","options":["Een klacht van iemand die ziek is","Een danklied van een volk dat gered is","Een les over het bouwen van een huis"],"answer":1,"exp":"Israël kijkt terug en dankt God voor redding.","passage":{"chapter":124,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 124","scenes":[
+  {"title":"Stel je voor","ref":"Psalm 124:1-2","icon":"question","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter begint met een gedachte: stel dat de HEER niet bij ons was geweest."},
+   {"k":"text","text":"Hij vraagt Israël om mee te zeggen. Mensen keerden zich tegen het volk."},
+   {"k":"verse","passage":{"chapter":124,"from":1,"to":2}}]},
+  {"title":"Verslonden en overspoeld","ref":"Psalm 124:3-5","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Wat was er dan gebeurd? De vijanden hadden hen in hun woede levend verslonden, als een wild dier."},
+   {"k":"text","text":"Of het was als een woeste stroom die over hen heen ging. In Israël kan een droge bedding na regen ineens een wilde rivier worden."},
+   {"k":"ask","q":"Waarom gebruikt de dichter het beeld van wild water?","options":["Het gevaar was te sterk om zelf tegen te houden","Het volk woonde toen aan de zee","De vijanden kwamen allemaal met schepen"],"answer":0,"reply":"Tegen zulk water kun je niet op. Zo machteloos was het volk."}]},
+  {"title":"Een gebroken strik","ref":"Psalm 124:6-7","icon":"dove","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu verandert de toon: geloofd zij de HEER. Hij gaf zijn volk niet als prooi aan de tanden van de vijand."},
+   {"k":"text","text":"Het volk is als een vogel die ontsnapt uit het net van de vogelvanger. De strik is kapot en de vogel is vrij."},
+   {"k":"verse","passage":{"chapter":124,"from":7,"to":7}},
+   {"k":"ask","q":"Wat laat het beeld van de vogel zien?","options":["Het volk vluchtte uit angst voor God","Het volk was zo sterk dat niemand het kon vangen","Het volk zat vast en werd bevrijd"],"answer":2,"reply":"Een gevangen vogel redt zich niet zelf. De strik werd gebroken."}]},
+  {"title":"Onze hulp","ref":"Psalm 124:8","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het lied eindigt met een belijdenis. Belijden is hardop zeggen wat je gelooft."},
+   {"k":"text","text":"De hulp van Israël is in de naam van de HEER, die hemel en aarde gemaakt heeft."},
+   {"k":"verse","passage":{"chapter":124,"from":8,"to":8}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_124_volgorde","q":"Zet de gedachten van de psalm in de goede volgorde","items":["Stel dat God niet bij ons was","Wild water had ons meegesleurd","De vogel is uit de strik ontkomen","Onze hulp is in de naam van de HEER"],"exp":"Van het gevaar (1-5) naar de redding (6-7) en de belijdenis (8).","passage":{"chapter":124,"from":1,"to":8}},
+ {"t":"read","stage":"Lezen","wise":"Lees de psalm en let op de beelden voor gevaar. Hoeveel soorten zie je?","passages":[{"chapter":124,"from":1,"to":8}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_124_oorzaak","kind":"Meerkeuze","q":"Waaraan dankt Israël volgens dit lied de redding?","options":["Aan de eigen dapperheid","Aan het feit dat de HEER bij hen was","Aan de hulp van een ander volk"],"answer":1,"exp":"Het hele lied draait om wat zonder God gebeurd zou zijn.","passage":{"chapter":124,"from":1,"to":6}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_124_terug","kind":"Denkvraag","q":"Wat helpt het om zo terug te kijken?","options":["Je gaat zien hoe groot de redding was en dankt ervoor","Je leert dat gevaar eigenlijk niet bestaat","Je kunt de vijanden opnieuw uitdagen"],"answer":0,"exp":"Door het gevaar te noemen, wordt de dank groter.","passage":{"chapter":124,"from":3,"to":7}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_124_koppel","pairs":[["Tanden","een roofdier"],["Stroom","meegesleurd worden"],["Strik","gevangen zitten"]],"exp":"Drie beelden voor hetzelfde grote gevaar.","passage":{"chapter":124,"from":3,"to":7}},
+ {"t":"info","stage":"Verdieping","title":"Door het water heen","body":"Water als beeld voor nood komt vaker voor in de Bijbel. Bij de profeet Jesaja belooft God zijn volk: als je door het water gaat, ben Ik bij je en de rivieren spoelen je niet weg.","passages":[{"book":"Jesaja","chapter":43,"from":2,"to":2}]},
+ {"t":"reflect","stage":"Verdieping","q":"Is er iets waar je achteraf dankbaar doorheen bent gekomen?"}]}

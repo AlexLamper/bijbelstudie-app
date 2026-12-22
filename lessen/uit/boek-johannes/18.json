@@ -27,5 +27,5 @@
  {"t":"mc","stage":"Begrip","id":"boek-johannes_18_tuin","kind":"Denkvraag","q":"Wat valt op aan Jezus bij zijn gevangenneming?","options":["Hij probeert stil weg te komen","Hij vraagt zijn leerlingen om te vechten","Hij stapt zelf naar voren en beschermt zijn leerlingen"],"answer":2,"exp":"Jezus gaat de soldaten tegemoet en vraagt de anderen te laten gaan (18:4, 8).","passage":{"chapter":18,"from":4,"to":8}},
  {"t":"match","stage":"Begrip","id":"boek-johannes_18_koppel","pairs":[["Malchus","verliest een oor"],["Kajafas","is hogepriester"],["Barabbas","wordt door het volk gekozen"]],"exp":"Drie personen uit dit hoofdstuk (18:10, 13 en 40).","passage":{"chapter":18,"from":10,"to":40}},
  {"t":"info","stage":"Verdieping","title":"Ik ben het","body":"Het antwoord van Jezus in de tuin is in het Grieks heel kort: ik ben. Veel uitleggers denken dat Johannes daarmee aan Gods naam wil herinneren. Dat zou verklaren waarom Johannes vertelt dat de mannen op de grond vallen.","passages":[{"book":"Exodus","chapter":3,"from":14,"to":14}]},
- {"t":"reflect","stage":"Verdieping","q":"Petrus wilde eerst vechten en zei later dat hij niet bij Jezus hoorde. Herken je dat moed soms snel verdwijnt?"}
+ {"t":"reflect","stage":"Verdieping","q":"Petrus wilde eerst vechten en zei later dat hij niet bij Jezus hoorde. Herken je dat moed soms snel kan verdwijnen?"}
 ]}

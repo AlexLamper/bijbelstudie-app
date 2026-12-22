@@ -71,7 +71,7 @@
       },
       {
        "k": "text",
-       "text": "Hij denkt aan de voorouders. Zij vertrouwden en werden gered."
+       "text": "Hij denkt aan de voorouders. Zij vertrouwden en werden gered, maar bij hem blijft die redding nog uit."
       },
       {
        "k": "ask",
@@ -124,7 +124,7 @@
       },
       {
        "k": "text",
-       "text": "Zijn kracht is weg, alsof hij uitgegoten is als water. Men verdeelt zelfs zijn kleren en werpt daarom het lot."
+       "text": "Zijn kracht is weg, alsof hij uitgegoten is als water. Men verdeelt zelfs zijn kleren en loot erom."
       },
       {
        "k": "ask",
@@ -244,11 +244,11 @@
    "kind": "Meerkeuze",
    "q": "Hoe eindigt de psalm?",
    "options": [
-    "Met een oorlog tegen de spotters",
     "Met lof die zich over volken uitbreidt",
+    "Met een oorlog tegen de spotters",
     "In stilte en donker"
    ],
-   "answer": 1,
+   "answer": 0,
    "exp": "Het slot spreekt over volken en komende geslachten.",
    "passage": {
     "chapter": 22,

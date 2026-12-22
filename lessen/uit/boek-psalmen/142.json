@@ -1,0 +1,36 @@
+{"title":"Alleen in de grot","chapter":142,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een gebed uit het donker","body":"Boven deze psalm staat dat het een gebed van David is, toen hij in een grot was. Iemand die daar zit, houdt zich meestal schuil.","facts":[
+  {"icon":"pen","label":"Opschrift","value":"Een onderwijzing van David, een gebed in de grot"},
+  {"icon":"mountain","label":"Spelonk","value":"Een oud woord voor een grot"},
+  {"icon":"heart","label":"Soort lied","value":"Een klaagpsalm van een enkel mens"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_142_context","kind":"Meerkeuze","q":"Waar was David volgens het opschrift?","options":["In de tempel","In een grot","Op een schip"],"answer":1,"exp":"Het opschrift noemt een spelonk, dat is een grot.","passage":{"chapter":142,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 142","scenes":[
+  {"title":"Hardop klagen","ref":"Psalm 142:2-3","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter bidt niet alleen in gedachten. Hij roept met zijn stem tot de HEER."},
+   {"k":"verse","passage":{"chapter":142,"from":3,"to":3}},
+   {"k":"text","text":"Hij giet zijn klacht uit, als water uit een kan. Niets houdt hij achter."},
+   {"k":"ask","q":"Wat doet de dichter met zijn nood?","options":["Hij vertelt alles aan God","Hij verbergt die voor God","Hij zet die uit zijn hoofd"],"answer":0,"reply":"Klagen mag in de psalmen. Hij legt alles voor God neer."}]},
+  {"title":"God kent de weg","ref":"Psalm 142:4","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De geest van de dichter is overweldigd. Hij weet zelf niet meer hoe het verder moet."},
+   {"k":"text","text":"Toch zegt hij tegen God dat Hij zijn pad kent. Op die weg hebben anderen in het geheim een val gezet."},
+   {"k":"verse","passage":{"chapter":142,"from":4,"to":4}}]},
+  {"title":"Niemand naast mij","ref":"Psalm 142:5","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Hij kijkt naar zijn rechterkant. Daar hoort een helper te staan, maar er is niemand."},
+   {"k":"text","text":"Vluchten kan niet en niemand bekommert zich om hem."},
+   {"k":"verse","passage":{"chapter":142,"from":5,"to":5}},
+   {"k":"ask","q":"Waarom kijkt de dichter naar zijn rechterkant?","options":["Daar is de uitgang van de grot","Daar komt de zon op","Daar zou een helper moeten staan"],"answer":2,"reply":"Rechts naast iemand staat wie hem bijstaat. Die plek is leeg."}]},
+  {"title":"U bent mijn schuilplaats","ref":"Psalm 142:6-7","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Juist nu niemand helpt, spreekt de dichter zijn vertrouwen uit. God is zijn toevlucht, de plek waar hij kan schuilen."},
+   {"k":"text","text":"God is ook zijn deel: het belangrijkste wat hij heeft, zolang hij leeft."},
+   {"k":"text","text":"Hij is uitgeput en zijn vervolgers zijn sterker dan hij. Daarom vraagt hij God om redding."}]},
+  {"title":"Straks niet meer alleen","ref":"Psalm 142:8","icon":"crowd","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter voelt zich als in een gevangenis. Hij vraagt God hem daaruit te halen, zodat hij Gods naam kan prijzen."},
+   {"k":"text","text":"En hij ziet al voor zich hoe goede mensen om hem heen komen staan, als God goed voor hem is geweest."},
+   {"k":"verse","passage":{"chapter":142,"from":8,"to":8}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_142_volgorde","q":"Zet de stappen van de psalm in de goede volgorde","items":["De klacht uitgieten voor God","Zien dat niemand helpt","God zijn toevlucht noemen","Uitzien naar mensen om zich heen"],"exp":"Van klacht (3) naar eenzaamheid (5), dan vertrouwen (6) en hoop (8).","passage":{"chapter":142,"from":2,"to":8}},
+ {"t":"read","stage":"Lezen","wise":"Lees de psalm in een keer. Let op het verschil tussen het begin en de laatste regel.","passages":[{"chapter":142,"from":1,"to":8}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_142_waar","kind":"Waar of onwaar","q":"Volgens de dichter staan er op dat moment veel vrienden klaar om hem te helpen.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij zegt juist dat niemand hem kent of voor hem zorgt (142:5).","passage":{"chapter":142,"from":5,"to":5}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_142_denk","kind":"Denkvraag","q":"Wat verandert er tussen het begin en het einde van de psalm?","options":["De vijanden worden vrienden","De dichter besluit te stoppen met bidden","Van eenzaamheid komt hoop op mensen om hem heen"],"answer":2,"exp":"Eerst is er niemand (5), aan het eind verwacht hij dat goede mensen hem omringen (8).","passage":{"chapter":142,"from":5,"to":8}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_142_koppel","pairs":[["Toevlucht","een plek om te schuilen"],["Strik","een verborgen val"],["Gevangenis","vastzitten in de nood"]],"exp":"God is de toevlucht (6), de vijand legt een strik (4) en de nood voelt als een gevangenis (8).","passage":{"chapter":142,"from":4,"to":8}},
+ {"t":"info","stage":"Verdieping","title":"David in een grot","body":"In het boek Samuël vlucht David voor koning Saul en schuilt hij in een grot. Daar komen later mensen naar hem toe. Het opschrift zegt niet welke grot bedoeld is.","passages":[{"book":"1 Samuël","chapter":22,"from":1,"to":2}]},
+ {"t":"reflect","stage":"Verdieping","q":"Aan wie vertel jij het als je het gevoel hebt dat je er alleen voor staat?"}]}

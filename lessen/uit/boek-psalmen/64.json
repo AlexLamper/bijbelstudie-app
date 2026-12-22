@@ -1,0 +1,33 @@
+{"title":"Woorden als pijlen","chapter":64,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Gevaar dat je niet ziet","body":"In deze psalm voelt David zich bedreigd door mensen die in het geheim plannen maken. Hun wapen is vooral wat zij zeggen.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van David"},
+  {"icon":"warning","label":"Soort lied","value":"Een klacht en een gebed om bescherming"},
+  {"icon":"book","label":"Beeld","value":"Tong en woorden als zwaard en pijlen"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_64_context","kind":"Meerkeuze","q":"Wat is in deze psalm vooral het wapen van de tegenstanders?","options":["Een groot leger","Hun woorden","Hun rijkdom"],"answer":1,"exp":"De psalm vergelijkt hun tong met een zwaard en hun woorden met pijlen.","passage":{"chapter":64,"from":4,"to":4}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 64","scenes":[
+  {"title":"Hoor mij","ref":"Psalm 64:1-3","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"David vraagt God om naar zijn klacht te luisteren. Hij is bang voor een vijand en vraagt om bescherming van zijn leven."},
+   {"k":"verse","passage":{"chapter":64,"from":2,"to":3}},
+   {"k":"text","text":"Het gevaar zit in het verborgene. Mensen die kwaad willen, overleggen samen in het geheim."}]},
+  {"title":"Schieten uit een schuilplaats","ref":"Psalm 64:4-7","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Zij maken hun tong scherp als een zwaard. Een gemeen woord richten zij als een pijl."},
+   {"k":"text","text":"Zij schieten vanuit een verborgen plek op iemand die eerlijk leeft. Ze doen het plotseling en zonder angst."},
+   {"k":"ask","q":"Wat bedoelt David met die pijlen uit een schuilplaats?","options":["Gemene woorden die onverwacht iemand raken","Jagers die per ongeluk op mensen mikken","Soldaten die de stadsmuur bewaken"],"answer":0,"reply":"Het is beeldtaal. Woorden die achter iemands rug klaargemaakt worden, kunnen diep verwonden."},
+   {"k":"text","text":"Zij denken dat niemand hun valstrikken ziet. Hun plannen zijn slim en tot in het diepst bedacht."}]},
+  {"title":"God schiet terug","ref":"Psalm 64:8-9","icon":"scroll","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan keert het beeld om. Nu is het God die een pijl schiet, en die komt onverwacht."},
+   {"k":"text","text":"Hun eigen tong laat hen struikelen. Het kwaad dat zij spraken, komt op henzelf terug."},
+   {"k":"verse","passage":{"chapter":64,"from":8,"to":9}},
+   {"k":"ask","q":"Wat gebeurt er met de mensen die in het geheim op anderen schieten?","options":["Zij krijgen van iedereen gelijk","Zij blijven voor altijd onzichtbaar","Zij worden door hun eigen woorden getroffen"],"answer":2,"reply":"Zij vroegen wie hen zou zien. God blijkt het te zien, en hun woorden keren zich tegen hen."}]},
+  {"title":"Vertrouwen en vreugde","ref":"Psalm 64:10-11","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Als mensen zien wat God doet, krijgen zij ontzag. Zij vertellen ervan en denken erover na."},
+   {"k":"text","text":"De rechtvaardige, iemand die leeft zoals God wil, zal blij zijn en op de HEER vertrouwen."},
+   {"k":"verse","passage":{"chapter":64,"from":11,"to":11}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_64_volgorde","q":"Zet de stappen van de psalm in de goede volgorde","items":["David vraagt om bescherming","Vijanden scherpen hun tong","God treft hen onverwacht","De rechtvaardige is blij"],"exp":"Van gebed (2) naar het gevaar (4), dan Gods ingrijpen (8) en tot slot vreugde (11).","passage":{"chapter":64,"from":2,"to":11}},
+ {"t":"read","stage":"Lezen","wise":"Let op de pijlen: eerst zijn ze van de mensen, later van God.","passages":[{"chapter":64,"from":1,"to":11}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_64_vraag","kind":"Meerkeuze","q":"Waarom voelen de boosdoeners zich veilig?","options":["Zij denken dat niemand hun plannen ziet","Zij hebben David om vergeving gevraagd","Zij doen alles openlijk op het plein"],"answer":0,"exp":"Zij vragen zich af wie hen zou zien (64:6).","passage":{"chapter":64,"from":6,"to":7}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_64_doen","kind":"Meerkeuze","q":"Wat doet David zelf tegen zijn vijanden in deze psalm?","options":["Hij schiet met pijlen terug","Hij legt zijn zorg bij God neer","Hij bedenkt zelf een valstrik"],"answer":1,"exp":"David bidt om bescherming en verwacht dat God ingrijpt.","passage":{"chapter":64,"from":2,"to":3}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_64_kern","kind":"Denkvraag","q":"Wat laat de omkering met de pijlen zien?","options":["Dat kwaad altijd ongestraft blijft","Dat de sterkste mens uiteindelijk wint","Dat verborgen kwaad niet verborgen is voor God"],"answer":2,"exp":"De mensen schieten in het geheim, maar God ziet het en antwoordt.","passage":{"chapter":64,"from":6,"to":9}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_64_koppel","pairs":[["Zwaard","de scherpe tong"],["Pijl","een bitter woord"],["Valstrik","een geheim plan"]],"exp":"De psalm beschrijft kwaadspreken en plannen smeden met beelden van strijd en jacht.","passage":{"chapter":64,"from":4,"to":6}},
+ {"t":"info","stage":"Verdieping","title":"De macht van de tong","body":"De Bijbel neemt woorden heel serieus. In de brief van Jakobus wordt de tong een klein lichaamsdeel genoemd dat veel kan aanrichten, zoals een klein vuur een groot bos kan aansteken.","passages":[{"book":"Jakobus","chapter":3,"from":5,"to":6}]},
+ {"t":"reflect","stage":"Verdieping","q":"Wanneer heb je gemerkt dat woorden iemand diep kunnen raken, ten kwade of ten goede?"}]}

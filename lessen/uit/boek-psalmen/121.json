@@ -1,0 +1,32 @@
+{"title":"De HEER bewaart je","chapter":121,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een lied voor de weg","body":"Reizen is in oude tijden gevaarlijk. Je loopt over bergpaden, in de brandende zon en soms in het donker. Deze psalm spreekt over hulp en bescherming onderweg.","facts":[
+  {"icon":"road","label":"Opschrift","value":"Een lied van de opgang"},
+  {"icon":"heart","label":"Soort lied","value":"Een psalm van vertrouwen"},
+  {"icon":"search","label":"Kernwoord","value":"Bewaren: goed op iemand letten en hem beschermen"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_121_context","kind":"Meerkeuze","q":"Wat betekent 'bewaren' in deze psalm?","options":["Iets in een kast opbergen","Op iemand letten en hem beschermen","Iemand thuis houden en niet laten gaan"],"answer":1,"exp":"Een bewaarder is als een wachter die goed oplet.","passage":{"chapter":121,"from":3,"to":5}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 121","scenes":[
+  {"title":"Omhoog kijken","ref":"Psalm 121:1-2","icon":"mountain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter kijkt op naar de bergen en denkt aan hulp. Waar komt die vandaan?"},
+   {"k":"text","text":"Zijn antwoord is duidelijk: niet van de bergen zelf, maar van de HEER, die hemel en aarde gemaakt heeft."},
+   {"k":"verse","passage":{"chapter":121,"from":2,"to":2}},
+   {"k":"ask","q":"Waarom noemt de dichter God de maker van hemel en aarde?","options":["Wie alles gemaakt heeft, is sterk genoeg om te helpen","Omdat hij de bergen wil beschrijven voor anderen","Omdat God alleen in de hemel te vinden is"],"answer":0,"reply":"De bergen zijn groot, maar hun Maker is groter."}]},
+  {"title":"Een wachter die niet slaapt","ref":"Psalm 121:3-4","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu klinkt er 'u': iemand spreekt de reiziger toe. God laat zijn voet niet uitglijden."},
+   {"k":"text","text":"Een menselijke wachter kan in slaap vallen. De Bewaarder van Israël sluimert niet en slaapt niet. Sluimeren is licht dommelen."},
+   {"k":"verse","passage":{"chapter":121,"from":4,"to":4}}]},
+  {"title":"Schaduw bij dag en nacht","ref":"Psalm 121:5-6","icon":"desert","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De HEER is als schaduw aan je rechterhand. In een heet land is schaduw geen luxe, maar bescherming."},
+   {"k":"text","text":"De zon zal overdag niet steken en de maan niet in de nacht. Dag en nacht zijn samen: elk moment is bedoeld."},
+   {"k":"ask","q":"Wat bedoelt de psalm met schaduw?","options":["God blijft op een afstand","Het leven wordt donker en somber","God is dichtbij en beschermt"],"answer":2,"reply":"Schaduw gaat met je mee en houdt de hitte tegen. Zo dichtbij is God."}]},
+  {"title":"Uitgaan en thuiskomen","ref":"Psalm 121:7-8","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het lied sluit af met een wijde belofte. De HEER beschermt tegen alle kwaad en bewaart je leven."},
+   {"k":"text","text":"Hij bewaart je bij het weggaan en bij het thuiskomen, nu en voor altijd."},
+   {"k":"verse","passage":{"chapter":121,"from":8,"to":8}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_121_volgorde","q":"Zet de gedachten van de psalm in de goede volgorde","items":["Ik kijk op naar de bergen","De Bewaarder slaapt niet","De HEER is je schaduw","Hij bewaart je gaan en komen"],"exp":"Van de vraag om hulp (1) gaat het naar de wakende God (3-4), de schaduw (5) en het hele leven (8).","passage":{"chapter":121,"from":1,"to":8}},
+ {"t":"read","stage":"Lezen","wise":"Lees de psalm en tel niet, maar let op hoe vaak het bewaren terugkomt.","passages":[{"chapter":121,"from":1,"to":8}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_121_hulp","kind":"Meerkeuze","q":"Van wie verwacht de dichter zijn hulp?","options":["Van de bergen en hun hoogte","Van de reizigers die met hem meegaan","Van de HEER"],"answer":2,"exp":"De hulp komt van de Maker van hemel en aarde.","passage":{"chapter":121,"from":1,"to":2}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_121_waar","kind":"Waar of onwaar","q":"Volgens de psalm let God alleen overdag op zijn volk.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij slaapt niet en beschermt bij dag en bij nacht.","passage":{"chapter":121,"from":4,"to":6}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_121_leven","kind":"Denkvraag","q":"Waarom past dit lied bij meer dan een reis?","options":["Het slot spreekt over uitgaan en ingaan, voor altijd","Het noemt alleen de gevaren van de woestijn","Het is bedoeld voor mensen die thuisblijven"],"answer":0,"exp":"Weggaan en thuiskomen omvat het gewone leven van elke dag.","passage":{"chapter":121,"from":7,"to":8}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_121_koppel","pairs":[["Geen wankele voet","veilig lopen"],["Niet slapen","altijd opletten"],["Schaduw","bescherming tegen hitte"]],"exp":"Elk beeld laat een kant van Gods zorg zien.","passage":{"chapter":121,"from":3,"to":5}},
+ {"t":"info","stage":"Verdieping","title":"Bewaren als zegen","body":"De priesters van Israël zegenen het volk met de wens dat de HEER hen behoedt. Psalm 121 werkt dat ene woord uit: behoeden onderweg, bij dag, bij nacht en altijd.","passages":[{"book":"Numeri","chapter":6,"from":24,"to":26}]},
+ {"t":"reflect","stage":"Verdieping","q":"Op welke weg in jouw leven zou je nu bewaring willen?"}]}
