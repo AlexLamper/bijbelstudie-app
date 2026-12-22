@@ -24,20 +24,26 @@ import 'friends_providers.dart';
 /// niemand" are different sentences. [onDiscover], when given, adds the way to
 /// the Ontdek tab under the empty state.
 class FriendSuggestionsSection extends ConsumerWidget {
-  const FriendSuggestionsSection({super.key, this.showHeader = true, this.onDiscover});
+  const FriendSuggestionsSection({super.key, this.onDiscover, this.footer});
 
-  /// Opens the Ontdek tab, offered under the empty state.
+  /// Opens the Ontdek tab: "Alles", and the button under the empty state.
   final VoidCallback? onDiscover;
 
-  /// False when the caller already put "Mensen die je misschien kent" above
-  /// it (the top of Vriendenkring, with "Verbind Contacten" under the title):
-  /// then only the rows are drawn.
-  final bool showHeader;
+  /// A quiet line under the people, inside the same card.
+  final Widget? footer;
 
-  /// Loading, error and empty sit where the rows would, with the same gap
-  /// above them.
-  Widget _stateBox(Widget child) =>
-      Padding(padding: EdgeInsets.only(top: showHeader ? 24 : 12), child: child);
+  static const _title = 'Mensen die je misschien kent';
+
+  /// Loading, error and empty are cards of their own, with the title above.
+  Widget _stateBox(Widget child) => Column(
+    crossAxisAlignment: CrossAxisAlignment.stretch,
+    children: [
+      const SectionHeader(title: _title),
+      const SizedBox(height: 12),
+      child,
+      ?footer,
+    ],
+  );
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -94,61 +100,79 @@ class FriendSuggestionsSection extends ConsumerWidget {
         if (!dismissed.contains(person.userId)) person,
     ];
 
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        if (showHeader) ...[
-          const SizedBox(height: 24),
-          const SectionHeader(title: 'Mensen die je misschien kent'),
-          const SizedBox(height: 4),
+    return AppCard(
+      padding: EdgeInsets.fromLTRB(0, 6, 0, footer == null ? 16 : 4),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
           Padding(
-            padding: const EdgeInsets.only(bottom: 10),
-            child: Text(
-              response!.hasContactMatches
-                  ? 'Uit je contacten en de kring van je vrienden.'
-                  : 'Vrienden van de mensen in je kring.',
-              style: AppTheme.caption.copyWith(fontSize: 12.5),
-            ),
-          ),
-        ] else
-          const SizedBox(height: 12),
-        if (visible.isEmpty)
-          AppCard(
-            padding: const EdgeInsets.fromLTRB(16, 14, 8, 14),
+            padding: const EdgeInsets.only(left: 16, right: 6),
             child: Row(
               children: [
-                Expanded(
-                  child: Text(
-                    'Je bent helemaal bij.',
-                    style: AppTheme.bodyStrong.copyWith(
-                      fontSize: 15,
-                      fontWeight: FontWeight.w500,
-                      color: AppTheme.inkSoft,
+                Expanded(child: Text(_title, style: AppTheme.displayBase)),
+                if (onDiscover != null)
+                  TextButton(
+                    onPressed: onDiscover,
+                    style: TextButton.styleFrom(
+                      minimumSize: const Size(44, 44),
+                      padding: const EdgeInsets.symmetric(horizontal: 10),
+                      foregroundColor: AppTheme.isDark
+                          ? AppTheme.teal
+                          : AppTheme.tealStrong,
+                      textStyle: AppTheme.bodyStrong.copyWith(fontSize: 14),
                     ),
-                  ),
-                ),
-                TextButton(
-                  onPressed: () => ref.read(dismissedSuggestionsProvider.notifier).reset(),
-                  child: const Text('Herstel'),
-                ),
+                    child: const Text('Alles'),
+                  )
+                else
+                  const SizedBox(height: 44),
               ],
             ),
-          )
-        else
-          SizedBox(
-            height: 190,
-            child: ListView.separated(
+          ),
+          const SizedBox(height: 6),
+          if (visible.isEmpty)
+            Padding(
+              padding: const EdgeInsets.only(left: 16, right: 6),
+              child: Row(
+                children: [
+                  Expanded(
+                    child: Text(
+                      'Je bent helemaal bij.',
+                      style: AppTheme.bodyMuted.copyWith(fontSize: 15),
+                    ),
+                  ),
+                  TextButton(
+                    onPressed: () =>
+                        ref.read(dismissedSuggestionsProvider.notifier).reset(),
+                    child: const Text('Herstel'),
+                  ),
+                ],
+              ),
+            )
+          else
+            // As tall as its people need, so there is no dead space between
+            // the name and the button, and larger text still fits.
+            SingleChildScrollView(
               scrollDirection: Axis.horizontal,
               physics: const BouncingScrollPhysics(),
-              itemCount: visible.length,
-              separatorBuilder: (_, __) => const SizedBox(width: 10),
-              itemBuilder: (context, i) => FriendSuggestionCard(
-                key: ValueKey(visible[i].userId),
-                person: visible[i],
+              padding: const EdgeInsets.symmetric(horizontal: 16),
+              child: IntrinsicHeight(
+                child: Row(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    for (final (i, person) in visible.indexed) ...[
+                      if (i > 0) const SizedBox(width: 10),
+                      FriendSuggestionCard(
+                        key: ValueKey(person.userId),
+                        person: person,
+                      ),
+                    ],
+                  ],
+                ),
               ),
             ),
-          ),
-      ],
+          ?footer,
+        ],
+      ),
     );
   }
 }
@@ -168,8 +192,8 @@ class DismissedSuggestions extends Notifier<Set<String>> {
 final dismissedSuggestionsProvider =
     NotifierProvider<DismissedSuggestions, Set<String>>(DismissedSuggestions.new);
 
-/// One card in the horizontal "Mensen die je misschien kent" row: face, name,
-/// why they are suggested, a dismiss X and the add button. Like the row, it
+/// One person in the "Mensen die je misschien kent" card: a large face with the
+/// dismiss X on it, name, why they are suggested and the add button. Like the row, it
 /// stays after the verzoek is sent and says so.
 class FriendSuggestionCard extends ConsumerStatefulWidget {
   const FriendSuggestionCard({super.key, required this.person});
@@ -211,72 +235,92 @@ class _FriendSuggestionCardState extends ConsumerState<FriendSuggestionCard> {
     final scheme = Theme.of(context).colorScheme;
     final person = widget.person;
     final name = person.name.trim().isEmpty ? 'Een lezer' : person.name.trim();
-    final why = person.suggestionLabel;
+    // Shorter than on a row: this column is narrow.
+    final why = person.suggestionLabel
+        ?.replaceFirst('gezamenlijke vrienden', 'vrienden samen')
+        .replaceFirst('gezamenlijke vriend', 'vriend samen');
 
-    return Container(
-      width: 168,
-      decoration: BoxDecoration(
-        color: scheme.surface,
-        borderRadius: BorderRadius.circular(AppTheme.radiusLg),
-        border: Border.all(color: scheme.outline),
-      ),
-      child: Stack(
+    return SizedBox(
+      width: 142,
+      child: Column(
         children: [
-          Padding(
-            padding: const EdgeInsets.fromLTRB(10, 18, 10, 12),
-            child: Column(
-              children: [
-                FriendTapTarget(
+          Stack(
+            clipBehavior: Clip.none,
+            children: [
+              Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 14),
+                child: FriendTapTarget(
                   circle: true,
                   onTap: () => openFriendProfile(context, person.userId),
-                  child: FriendAvatar(name: person.name, image: person.image, size: 56),
+                  child: FriendAvatar(name: person.name, image: person.image, size: 76),
                 ),
-                const SizedBox(height: 10),
-                Text(
-                  name,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: AppTheme.bodyStrong.copyWith(fontSize: 15, color: scheme.onSurface),
-                ),
-                const SizedBox(height: 2),
-                Text(
-                  why ?? ' ',
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: AppTheme.caption.copyWith(fontSize: 13),
-                ),
-                const Spacer(),
-                SizedBox(
-                  width: double.infinity,
-                  child: _sent
-                      ? SiteOutlineButton(
-                          label: 'Verstuurd',
-                          icon: Icons.check,
-                          height: 40,
-                          onPressed: null,
-                        )
-                      : SiteButton(
-                          label: _busy ? 'Versturen...' : 'Toevoegen',
-                icon: _busy ? null : Icons.add,
-                          height: 40,
-                          onPressed: _busy ? null : _invite,
+              ),
+              // The mark sits on the edge of the face; the tap area around it
+              // is a full 44.
+              Positioned(
+                top: -9,
+                right: -3,
+                child: Semantics(
+                  button: true,
+                  label: 'Verberg $name',
+                  excludeSemantics: true,
+                  child: GestureDetector(
+                    behavior: HitTestBehavior.opaque,
+                    onTap: () =>
+                        ref.read(dismissedSuggestionsProvider.notifier).dismiss(person.userId),
+                    child: SizedBox.square(
+                      dimension: 44,
+                      child: Center(
+                        child: Container(
+                          width: 24,
+                          height: 24,
+                          decoration: BoxDecoration(
+                            color: AppTheme.paperSunkenStrong,
+                            shape: BoxShape.circle,
+                            border: Border.all(color: scheme.surface, width: 2),
+                          ),
+                          child: Icon(Icons.close, size: 13, color: AppTheme.inkSoft),
                         ),
+                      ),
+                    ),
+                  ),
                 ),
-              ],
-            ),
+              ),
+            ],
           ),
-          Positioned(
-            top: 0,
-            right: 0,
-            child: IconButton(
-              tooltip: 'Verberg suggestie',
-              iconSize: 16,
-              constraints: const BoxConstraints(minWidth: 40, minHeight: 40),
-              color: AppTheme.inkFaint,
-              icon: const Icon(Icons.close),
-              onPressed: () =>
-                  ref.read(dismissedSuggestionsProvider.notifier).dismiss(person.userId),
+          const SizedBox(height: 10),
+          Text(
+            name,
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
+            style: AppTheme.bodyStrong.copyWith(fontSize: 15, color: scheme.onSurface),
+          ),
+          if (why != null) ...[
+            const SizedBox(height: 2),
+            Text(
+              why,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: AppTheme.caption.copyWith(fontSize: 12.5),
             ),
+          ],
+          const SizedBox(height: 12),
+          const Spacer(),
+          SizedBox(
+            width: double.infinity,
+            child: _sent
+                ? const SiteOutlineButton(
+                    label: 'Verstuurd',
+                    icon: Icons.check,
+                    height: 40,
+                    onPressed: null,
+                  )
+                : SiteButton(
+                    label: _busy ? 'Versturen...' : 'Toevoegen',
+                    icon: _busy ? null : Icons.add,
+                    height: 40,
+                    onPressed: _busy ? null : _invite,
+                  ),
           ),
         ],
       ),

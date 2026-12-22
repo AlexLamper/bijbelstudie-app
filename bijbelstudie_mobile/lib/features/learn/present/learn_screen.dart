@@ -14,6 +14,7 @@ import 'energy_screen.dart';
 import 'learn_sheets.dart';
 import 'learn_ui.dart';
 import 'path_view.dart';
+import 'study_banner_surface.dart';
 
 /// The Studies tab: "Mijn pad" for the chosen study, or the choice of one.
 class LearnScreen extends ConsumerStatefulWidget {
@@ -487,135 +488,66 @@ class _TopCard extends StatelessWidget {
   final int total;
   final VoidCallback onExplain;
 
-  static const _fill = Color(0xFF0F766E);
-
-  Widget _bar() {
-    const current = Color(0xFF99F6E4);
-    const rest = Color(0x4DFFFFFF);
-    // Long studies (a bible book): one bar, fifty segments say nothing.
-    if (total > 14) {
-      return ClipRRect(
-        borderRadius: BorderRadius.circular(99),
-        child: LinearProgressIndicator(
-          value: total == 0 ? 0 : done / total,
-          minHeight: 6,
-          color: Colors.white,
-          backgroundColor: rest,
-        ),
-      );
-    }
-    return Row(
-      children: [
-        for (var i = 0; i < total; i++) ...[
-          if (i > 0) const SizedBox(width: 4),
-          Expanded(
-            child: Container(
-              height: 6,
-              decoration: BoxDecoration(
-                color: i < done ? Colors.white : (i == done ? current : rest),
-                borderRadius: BorderRadius.circular(99),
-              ),
-            ),
-          ),
-        ],
-      ],
-    );
-  }
-
   @override
   Widget build(BuildContext context) {
-    return Container(
-      decoration: BoxDecoration(
-        color: _fill,
-        borderRadius: BorderRadius.circular(18),
-        boxShadow: const [
-          BoxShadow(color: Color(0xFF0A4F49), offset: Offset(0, 5)),
-        ],
-      ),
-      clipBehavior: Clip.antiAlias,
-      child: Stack(
-        children: [
-          Positioned.fill(
-            child: Align(
-              alignment: Alignment.centerRight,
-              child: FractionallySizedBox(
-                widthFactor: 0.6,
-                heightFactor: 1,
-                child: ServerImage(
-                  imagePath: image,
-                  fallback: const ColoredBox(color: _fill),
-                ),
+    return StudyBannerSurface(
+      image: image,
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(16, 14, 16, 16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            LearnEyebrow(eyebrow, color: const Color(0xE6FFFFFF)),
+            const SizedBox(height: 3),
+            Text(
+              title,
+              style: AppTheme.bodyStrong.copyWith(
+                fontSize: 19,
+                fontWeight: FontWeight.w700,
+                color: Colors.white,
               ),
             ),
-          ),
-          const Positioned.fill(
-            child: DecoratedBox(
-              decoration: BoxDecoration(
-                gradient: LinearGradient(
-                  stops: [0.42, 0.75, 1],
-                  colors: [_fill, Color(0x8C0F766E), Color(0x330F766E)],
-                ),
-              ),
-            ),
-          ),
-          Padding(
-            padding: const EdgeInsets.fromLTRB(16, 14, 16, 16),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
+            const SizedBox(height: 12),
+            Row(
               children: [
-                LearnEyebrow(eyebrow, color: const Color(0xE6FFFFFF)),
-                const SizedBox(height: 3),
-                Text(
-                  title,
-                  style: AppTheme.bodyStrong.copyWith(
-                    fontSize: 19,
-                    fontWeight: FontWeight.w700,
-                    color: Colors.white,
-                  ),
-                ),
-                const SizedBox(height: 12),
-                Row(
-                  children: [
-                    Expanded(child: _bar()),
-                    const SizedBox(width: 10),
-                    Material(
-                      color: Colors.white,
-                      borderRadius: BorderRadius.circular(10),
-                      child: InkWell(
-                        borderRadius: BorderRadius.circular(10),
-                        onTap: onExplain,
-                        child: const Padding(
-                          padding: EdgeInsets.symmetric(
-                            horizontal: 12,
-                            vertical: 8,
+                Expanded(child: StudyLessonBar(done: done, total: total)),
+                const SizedBox(width: 10),
+                Material(
+                  color: Colors.white,
+                  borderRadius: BorderRadius.circular(10),
+                  child: InkWell(
+                    borderRadius: BorderRadius.circular(10),
+                    onTap: onExplain,
+                    child: const Padding(
+                      padding: EdgeInsets.symmetric(
+                        horizontal: 12,
+                        vertical: 8,
+                      ),
+                      child: Row(
+                        children: [
+                          LucideIcon(
+                            LucideIcons.bookOpen,
+                            size: 15,
+                            color: StudyBannerSurface.fill,
                           ),
-                          child: Row(
-                            children: [
-                              LucideIcon(
-                                LucideIcons.bookOpen,
-                                size: 15,
-                                color: _fill,
-                              ),
-                              SizedBox(width: 6),
-                              Text(
-                                'Uitleg',
-                                style: TextStyle(
-                                  fontSize: 13,
-                                  fontWeight: FontWeight.w700,
-                                  color: _fill,
-                                ),
-                              ),
-                            ],
+                          SizedBox(width: 6),
+                          Text(
+                            'Uitleg',
+                            style: TextStyle(
+                              fontSize: 13,
+                              fontWeight: FontWeight.w700,
+                              color: StudyBannerSurface.fill,
+                            ),
                           ),
-                        ),
+                        ],
                       ),
                     ),
-                  ],
+                  ),
                 ),
               ],
             ),
-          ),
-        ],
+          ],
+        ),
       ),
     );
   }

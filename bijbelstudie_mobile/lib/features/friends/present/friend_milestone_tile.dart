@@ -2,15 +2,13 @@ import 'package:flutter/material.dart';
 
 import '../../../core/theme/app_theme.dart';
 import '../../profile/domain/profile_stats.dart';
-import '../../profile/present/badge_medallion.dart';
 import '../data/friend_models.dart';
 
-/// What a friend achieved: the app's own badge medallion, what it is called
-/// and what it took.
+/// What a friend achieved, as quietly as it can be said: a flat icon in the
+/// tone of the achievement, what it is called and what it took.
 ///
-/// One quiet shape for every achievement - a badge, a reeks, a finished study,
-/// Pro - so the feed does not change colour per row. Only the medallion
-/// carries the tone, exactly as it looks in the reader's own badge cabinet.
+/// One shape for every kind - a badge, a reeks, a finished study, Pro - so the
+/// feed stays calm however much there is to celebrate.
 class FriendMilestoneTile extends StatelessWidget {
   const FriendMilestoneTile({super.key, required this.post});
 
@@ -23,19 +21,24 @@ class FriendMilestoneTile extends StatelessWidget {
     return Container(
       width: double.infinity,
       margin: const EdgeInsets.only(top: 10),
-      padding: const EdgeInsets.fromLTRB(12, 10, 14, 10),
+      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
       decoration: BoxDecoration(
         color: AppTheme.paper,
-        borderRadius: BorderRadius.circular(AppTheme.radiusMd),
-        border: Border.all(color: AppTheme.rule),
+        borderRadius: BorderRadius.circular(14),
       ),
       child: Row(
         children: [
-          BadgeMedallion(
-            size: 48,
-            badge: BadgeProgress(definition: badge, value: 1, unlocked: true),
+          Container(
+            width: 40,
+            height: 40,
+            alignment: Alignment.center,
+            decoration: BoxDecoration(
+              color: Theme.of(context).colorScheme.surface,
+              shape: BoxShape.circle,
+            ),
+            child: Icon(badge.icon, size: 22, color: badge.tone.color),
           ),
-          const SizedBox(width: 14),
+          const SizedBox(width: 12),
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -46,19 +49,17 @@ class FriendMilestoneTile extends StatelessWidget {
                   overflow: TextOverflow.ellipsis,
                   style: AppTheme.bodyStrong.copyWith(
                     fontSize: 15,
-                    height: 1.3,
+                    height: 1.35,
                     color: Theme.of(context).colorScheme.onSurface,
                   ),
                 ),
-                if (badge.description.isNotEmpty) ...[
-                  const SizedBox(height: 2),
+                if (badge.description.isNotEmpty)
                   Text(
                     badge.description,
-                    maxLines: 2,
+                    maxLines: 1,
                     overflow: TextOverflow.ellipsis,
-                    style: AppTheme.caption.copyWith(fontSize: 13, height: 1.35),
+                    style: AppTheme.caption.copyWith(fontSize: 13, height: 1.4),
                   ),
-                ],
               ],
             ),
           ),

@@ -28,7 +28,10 @@ import 'friends_providers.dart';
 /// Paging is a "Meer laden" button, like the feed's: the first page comes from
 /// [friendsPeopleProvider], further pages are appended here with the cursor.
 class FriendsPeopleTab extends ConsumerStatefulWidget {
-  const FriendsPeopleTab({super.key});
+  const FriendsPeopleTab({super.key, this.autofocus = false});
+
+  /// Opened with the search icon: the box is ready to type in.
+  final bool autofocus;
 
   @override
   ConsumerState<FriendsPeopleTab> createState() => _FriendsPeopleTabState();
@@ -157,6 +160,7 @@ class _FriendsPeopleTabState extends ConsumerState<FriendsPeopleTab> {
       children: [
         TextField(
           controller: _controller,
+          autofocus: widget.autofocus,
           textInputAction: TextInputAction.search,
           onChanged: _onChanged,
           onSubmitted: (value) {

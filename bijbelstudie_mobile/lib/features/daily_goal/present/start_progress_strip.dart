@@ -7,29 +7,29 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../progress_tree/present/progress_tree_celebration.dart';
 import '../../progress_tree/present/progress_tree_providers.dart';
-import '../../dashboard/present/continue_study_card.dart';
+import '../../learn/present/study_banner_surface.dart';
+import '../domain/daily_goal.dart';
 import 'daily_goal_providers.dart';
 import 'daily_goal_ring.dart';
 import 'daily_goal_sheet.dart';
 
-/// Start's one card, at the top of the column: a single row with "Waar je
-/// gebleven was" (when there is something to resume), then today's goal as a
-/// ring with its "Dagdoel" label. The level is not shown here (it lives on
-/// Profiel); an owed level-up is still celebrated from here.
+/// Start's one card, at the top of the column: the "Waar je gebleven was"
+/// banner (when there is something to resume) with today's reading goal
+/// attached under it. The level is not shown here (it lives on Profiel); an
+/// owed level-up is still celebrated from here.
 ///
-/// One card instead of three, compact and quiet on purpose (the tekst van de
-/// dag below it must stay in view), and the places a reader's progress becomes
-/// visible every day:
+/// Compact on purpose (the tekst van de dag below it must stay in view), and
+/// the place a reader's progress becomes visible every day:
 ///
-/// - the ring fills as the reading clock counts (daily_goal_providers.dart),
-///   with a short burst the first time Start sees it reached;
+/// - the bar fills as the reading clock counts (daily_goal_providers.dart),
+///   with a short burst the first time Start sees the goal reached;
 /// - an owed level-up is celebrated from here too (the same dialog as
 ///   Profiel's).
 class StartProgressStrip extends ConsumerStatefulWidget {
   const StartProgressStrip({super.key, this.resume});
 
-  /// The "Waar je gebleven was" row (HomeMainCard with `flat: true`), or null
-  /// when there is nothing to resume - then the card is just the progress row.
+  /// The "Waar je gebleven was" banner (ContinueStudyCard), or null when there
+  /// is nothing to resume - then the card is just the goal.
   final Widget? resume;
 
   @override
@@ -98,103 +98,32 @@ class _StartProgressStripState extends ConsumerState<StartProgressStrip> {
     final resume = widget.resume;
     final noGoalChosen = !goalState.goal.chosen && !p.reached;
 
-    final ringTap = _Tap(
-      semantics: p.reached
-          ? 'Dagdoel gehaald, ${p.minutes} minuten'
-          : noGoalChosen
-          ? 'Dagdoel: nog geen doel ingesteld, ${p.minutesRead} minuten gelezen'
-          : 'Dagdoel: ${p.minutesRead} van ${p.minutes} minuten gelezen',
-      onTap: () => showDailyGoalSheet(context),
-      padding: EdgeInsets.fromLTRB(resume == null ? 16 : 4, 14, resume == null ? 16 : 4, 14),
-      borderRadius: BorderRadius.zero,
-      child: SizedBox(
-        width: 68,
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            SizedBox.square(
-              dimension: 54,
-              child: Stack(
-                clipBehavior: Clip.none,
-                alignment: Alignment.center,
-                children: [
-                  DailyGoalRing(
-                    progress: p.progress,
-                    size: 54,
-                    stroke: 5,
-                    // The timer says at a glance that this ring counts
-                    // reading time towards today's goal.
-                    child: Column(
-                      mainAxisSize: MainAxisSize.min,
-                      children: [
-                        Icon(
-                          Icons.timer_outlined,
-                          size: 15,
-                          color: AppTheme.teal,
-                        ),
-                        const SizedBox(height: 2),
-                        Text(
-                          '${p.minutesRead}',
-                          style: AppTheme.bodyStrong.copyWith(
-                            fontSize: 14,
-                            fontWeight: FontWeight.w700,
-                            height: 1,
-                          ),
-                        ),
-                      ],
-                    ),
-                  ),
-                  Positioned(
-                    left: -13,
-                    top: -13,
-                    child: GoalBurst(size: 80, play: _burst),
-                  ),
-                ],
-              ),
-            ),
-            const SizedBox(height: 6),
-            Text(
-              'Dagdoel',
-              maxLines: 1,
-              style: AppTheme.caption.copyWith(
-                fontSize: 12,
-                fontWeight: FontWeight.w600,
-                color: AppTheme.inkSoft,
-              ),
-            ),
-            const SizedBox(height: 1),
-            Text(
-              p.reached
-                  ? 'Gehaald'
-                  : noGoalChosen
-                  ? 'Stel in'
-                  : '${p.minutesRead} van ${p.minutes} min',
-              maxLines: 1,
-              overflow: TextOverflow.ellipsis,
-              style: AppTheme.caption.copyWith(fontSize: 11),
-            ),
-          ],
-        ),
-      ),
-    );
-
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Container(
-          clipBehavior: Clip.antiAlias,
+        // No padding for the border: the banner lies over it, edge to edge.
+        DecoratedBox(
           decoration: BoxDecoration(
             color: scheme.surface,
-            borderRadius: BorderRadius.circular(AppTheme.radiusLg),
+            borderRadius: BorderRadius.circular(StudyBannerSurface.radius),
             border: Border.all(color: scheme.outline),
           ),
-          // One row. With something to resume: text | dagdoel ring | chevron
-          // (the resume row lays itself out and takes the ring through
-          // FlatResumeTrailing). Without: just the ring and its label, which
-          // opens the daily-goal sheet.
-          child: resume != null
-              ? IntrinsicHeight(child: FlatResumeTrailing(trailing: ringTap, child: resume))
-              : Align(alignment: Alignment.centerLeft, child: ringTap),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              if (resume != null)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: StudyBannerSurface.edge),
+                  child: resume,
+                ),
+              _GoalRow(
+                progress: p,
+                chosen: !noGoalChosen,
+                burst: _burst,
+                onTap: () => showDailyGoalSheet(context),
+              ),
+            ],
+          ),
         ),
         AnimatedSize(
           duration: const Duration(milliseconds: 250),
@@ -216,33 +145,99 @@ class _StartProgressStripState extends ConsumerState<StartProgressStrip> {
   }
 }
 
-class _Tap extends StatelessWidget {
-  const _Tap({
-    required this.child,
+/// Today's reading time towards the goal: a timer, a bar and the minutes.
+class _GoalRow extends StatelessWidget {
+  const _GoalRow({
+    required this.progress,
+    required this.chosen,
+    required this.burst,
     required this.onTap,
-    required this.semantics,
-    required this.padding,
-    required this.borderRadius,
   });
 
-  final Widget child;
+  final DailyGoalProgress progress;
+  final bool chosen;
+  final bool burst;
   final VoidCallback onTap;
-  final String semantics;
-  final EdgeInsets padding;
-  final BorderRadius borderRadius;
 
   @override
   Widget build(BuildContext context) {
+    final p = progress;
+    final done = p.reached;
+    final accent = done ? AppTheme.positive : AppTheme.teal;
     return Semantics(
       button: true,
-      label: semantics,
+      label: done
+          ? 'Dagdoel gehaald, ${p.minutes} minuten'
+          : chosen
+          ? 'Dagdoel: ${p.minutesRead} van ${p.minutes} minuten gelezen'
+          : 'Dagdoel: nog geen doel ingesteld, ${p.minutesRead} minuten gelezen',
       excludeSemantics: true,
-      child: InkWell(
-        borderRadius: borderRadius,
-        onTap: onTap,
-        child: Padding(
-          padding: padding,
-          child: Center(child: child),
+      child: Material(
+        type: MaterialType.transparency,
+        child: InkWell(
+          borderRadius: BorderRadius.circular(StudyBannerSurface.radius),
+          onTap: onTap,
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(minHeight: 48),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
+              child: Row(
+                children: [
+                  Stack(
+                    clipBehavior: Clip.none,
+                    alignment: Alignment.center,
+                    children: [
+                      Icon(
+                        done ? Icons.check_circle_rounded : Icons.timer_outlined,
+                        size: 21,
+                        color: accent,
+                      ),
+                      Positioned(
+                        left: -20,
+                        top: -20,
+                        child: GoalBurst(size: 61, play: burst),
+                      ),
+                    ],
+                  ),
+                  const SizedBox(width: 10),
+                  Text('Dagdoel', style: AppTheme.bodyStrong.copyWith(fontSize: 14)),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: chosen
+                        ? ClipRRect(
+                            borderRadius: BorderRadius.circular(99),
+                            child: LinearProgressIndicator(
+                              value: done ? 1 : p.progress.clamp(0.0, 1.0),
+                              minHeight: 8,
+                              color: accent,
+                              backgroundColor: AppTheme.rule,
+                            ),
+                          )
+                        : const SizedBox.shrink(),
+                  ),
+                  const SizedBox(width: 12),
+                  Text(
+                    done
+                        ? 'Gehaald'
+                        : chosen
+                        ? '${p.minutesRead} van ${p.minutes} min'
+                        : 'Stel in',
+                    style: AppTheme.caption.copyWith(
+                      fontSize: 13,
+                      fontWeight: done || !chosen ? FontWeight.w700 : FontWeight.w500,
+                      color: done
+                          ? AppTheme.positive
+                          : chosen
+                          ? AppTheme.inkMuted
+                          : AppTheme.tealStrong,
+                    ),
+                  ),
+                  if (!chosen)
+                    Icon(Icons.chevron_right_rounded, size: 18, color: AppTheme.tealStrong),
+                ],
+              ),
+            ),
+          ),
         ),
       ),
     );

@@ -17,10 +17,10 @@ import '../data/daily_verse_store.dart';
 import '../data/dashboard_models.dart';
 import '../data/resume_models.dart';
 import 'bible_progress_card.dart';
+import 'continue_study_card.dart';
 import 'daily_verse_card.dart';
 import 'dashboard_providers.dart';
 import 'friends_section.dart';
-import 'home_main_card.dart';
 import 'resume_providers.dart';
 import 'widgets/home_header_actions.dart';
 import 'widgets/streak_ring.dart';
@@ -157,8 +157,8 @@ class _DashboardBody extends ConsumerWidget {
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               // One card: "Waar je gebleven was" (when there is one), then
-              // today's goal ring and the level with its XP bar, so the verse
-              // below stays in view
+              // today's goal attached under it, so the verse below stays in
+              // view
               // (lib/features/daily_goal/present/start_progress_strip.dart).
               // Together with the verse card it is "je startpunt",
               // which is what the tour's first step points at.
@@ -169,7 +169,11 @@ class _DashboardBody extends ConsumerWidget {
                   children: [
                     StartProgressStrip(
                       resume: hasResume
-                          ? HomeMainCard(data: data, bottomSpacing: 0, flat: true)
+                          ? ContinueStudyCard(
+                              resume: data.resume,
+                              lastRead: data.lastRead,
+                              readChapters: data.readChapters,
+                            )
                           : null,
                     ),
                     const SizedBox(height: 14),

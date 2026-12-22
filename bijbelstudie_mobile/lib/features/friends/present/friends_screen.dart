@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:share_plus/share_plus.dart';
@@ -23,8 +25,8 @@ import 'friends_kring_tab.dart';
 import 'friends_people_tab.dart';
 import 'friends_providers.dart';
 
-/// `/vriendenkring` - one scrolling page, modelled on YouVersion: "Mensen die
-/// je misschien kent" with "Verbind Contacten" in it, then the feed. Any
+/// `/vriendenkring` - one scrolling page: the faces of the kring, "Mensen die
+/// je misschien kent" with the way to connect the contacts, then the feed. Any
 /// verzoeken waiting for an answer go above all of it. The kring itself (and the
 /// blocked list) is the second tab, "Je vrienden"; the third, "Ontdek", is the
 /// people list with a name search ([FriendsPeopleTab]).
@@ -45,6 +47,14 @@ class FriendsScreen extends ConsumerStatefulWidget {
 class _FriendsScreenState extends ConsumerState<FriendsScreen> {
   AppLifecycleListener? _lifecycle;
   int _tab = 0;
+
+  /// Ontdek was opened with the search icon.
+  bool _searching = false;
+
+  void _show(int tab, {bool searching = false}) => setState(() {
+    _tab = tab;
+    _searching = searching;
+  });
 
   @override
   void initState() {
@@ -121,51 +131,62 @@ class _FriendsScreenState extends ConsumerState<FriendsScreen> {
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Vriendenkring'),
-        bottom: PreferredSize(
-          preferredSize: const Size.fromHeight(52),
-          child: Padding(
-            padding: const EdgeInsets.fromLTRB(16, 0, 16, 10),
-            child: Align(
-              alignment: Alignment.centerLeft,
-              child: AppSegmentedControl(
-                labels: const ['Overzicht', 'Je vrienden', 'Ontdek'],
-                selectedIndex: tab,
-                onChanged: (index) => setState(() => _tab = index),
-              ),
+        centerTitle: true,
+        title: Text(
+          'Vriendenkring',
+          style: AppTheme.screenTitle.copyWith(fontSize: 19),
+        ),
+        actions: [
+          if (tab != 2)
+            IconButton(
+              tooltip: 'Zoek mensen',
+              icon: const Icon(Icons.search, size: 24),
+              onPressed: () => _show(2, searching: true),
             ),
-          ),
+          const SizedBox(width: 4),
+        ],
+        bottom: _UnderlinedTabs(
+          labels: const ['Overzicht', 'Je vrienden', 'Ontdek'],
+          selected: tab,
+          onChanged: _show,
         ),
       ),
       body: RefreshIndicator(
         color: AppTheme.teal,
         onRefresh: _refresh,
         child: tab == 2
-            ? const FriendsPeopleTab()
+            ? FriendsPeopleTab(autofocus: _searching)
             : tab == 1
-            ? _KringTab(onDiscover: () => setState(() => _tab = 2))
+            ? _KringTab(onDiscover: () => _show(2))
             : ListView(
-                padding: const EdgeInsets.fromLTRB(16, 16, 16, 40),
+                padding: const EdgeInsets.only(bottom: 40),
                 physics: const AlwaysScrollableScrollPhysics(),
                 children: [
-                  // Waiting requests first: under the suggestions they were
-                  // off screen and easy to miss.
-                  _IncomingRequests(async: requestsAsync),
-                  _FriendsStrip(onAll: () => setState(() => _tab = 1)),
-                  _PeopleYouMayKnow(
-                    onConnect: _connectContacts,
-                    onDiscover: () => setState(() => _tab = 2),
-                  ),
-                  if (gated) ...[
-                    Text(
-                      'Liever zonder je contacten? Nodig iemand uit met je link of code.',
-                      style: AppTheme.caption.copyWith(fontSize: 13),
+                  _FriendsRow(onAdd: () => _show(2)),
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(16, 16, 16, 0),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        // Waiting requests first: under the suggestions they
+                        // were off screen and easy to miss.
+                        _IncomingRequests(async: requestsAsync),
+                        _PeopleYouMayKnow(
+                          onConnect: _connectContacts,
+                          onDiscover: () => _show(2),
+                        ),
+                        if (gated) ...[
+                          Text(
+                            'Liever zonder je contacten? Nodig iemand uit met je link of code.',
+                            style: AppTheme.caption.copyWith(fontSize: 13),
+                          ),
+                          const SizedBox(height: 10),
+                          const InviteFriendsCard(),
+                        ] else
+                          const _Feed(),
+                      ],
                     ),
-                    const SizedBox(height: 10),
-                    const InviteFriendsCard(),
-                  ] else ...[
-                    const _Feed(),
-                  ],
+                  ),
                 ],
               ),
       ),
@@ -173,85 +194,69 @@ class _FriendsScreenState extends ConsumerState<FriendsScreen> {
   }
 }
 
-/// "Je vrienden": the kring as one white card with a horizontal row of faces
-/// and an "Alles" link to the Je vrienden tab. Nothing while the kring is
-/// empty or not loaded (the sections below carry those states).
-class _FriendsStrip extends ConsumerWidget {
-  const _FriendsStrip({required this.onAll});
+/// Three equal tabs over the full width; the line glides to the open one.
+class _UnderlinedTabs extends StatelessWidget implements PreferredSizeWidget {
+  const _UnderlinedTabs({
+    required this.labels,
+    required this.selected,
+    required this.onChanged,
+  });
 
-  final VoidCallback onAll;
+  final List<String> labels;
+  final int selected;
+  final ValueChanged<int> onChanged;
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    AppTheme.dependOn(context);
-    final friends = ref.watch(friendsKringProvider).value?.friends ?? const <FriendSummary>[];
-    if (friends.isEmpty) return const SizedBox.shrink();
-    final scheme = Theme.of(context).colorScheme;
+  Size get preferredSize => const Size.fromHeight(48);
 
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 16),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    final active = AppTheme.isDark ? AppTheme.teal : AppTheme.tealStrong;
+    final still = MediaQuery.disableAnimationsOf(context);
+    return SizedBox(
+      height: 48,
+      child: Stack(
         children: [
           Row(
             children: [
-              Expanded(
-                child: Padding(
-                  padding: const EdgeInsets.only(left: 4),
-                  child: Text('Je vrienden', style: AppTheme.displayBase),
-                ),
-              ),
-              TextButton(
-                onPressed: onAll,
-                style: TextButton.styleFrom(
-                  minimumSize: const Size(44, 44),
-                  foregroundColor: AppTheme.isDark ? AppTheme.teal : AppTheme.tealStrong,
-                ),
-                child: const Row(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Text('Alles', style: TextStyle(fontWeight: FontWeight.w600)),
-                    Icon(Icons.chevron_right, size: 18),
-                  ],
-                ),
-              ),
-            ],
-          ),
-          AppCard(
-            padding: EdgeInsets.zero,
-            child: SizedBox(
-              height: 100,
-              child: ListView.separated(
-                scrollDirection: Axis.horizontal,
-                padding: const EdgeInsets.fromLTRB(16, 14, 16, 12),
-                itemCount: friends.length,
-                separatorBuilder: (_, __) => const SizedBox(width: 16),
-                itemBuilder: (context, i) {
-                  final friend = friends[i];
-                  final name = friend.name.trim().isEmpty ? 'Vriend' : friend.name.trim();
-                  return SizedBox(
-                    width: 56,
-                    child: FriendTapTarget(
-                      onTap: () => openFriendProfile(context, friend.userId),
-                      child: Column(
-                        children: [
-                          FriendAvatar(name: friend.name, image: friend.image, size: 56),
-                          const SizedBox(height: 8),
-                          Text(
-                            name.split(' ').first,
-                            maxLines: 1,
-                            overflow: TextOverflow.ellipsis,
-                            style: AppTheme.bodyStrong.copyWith(
-                              fontSize: 13,
-                              fontWeight: FontWeight.w500,
-                              color: scheme.onSurface,
-                            ),
+              for (final (i, label) in labels.indexed)
+                Expanded(
+                  child: Semantics(
+                    button: true,
+                    selected: i == selected,
+                    child: InkWell(
+                      onTap: i == selected
+                          ? null
+                          : () {
+                              AppHaptics.selection();
+                              onChanged(i);
+                            },
+                      child: Center(
+                        child: Text(
+                          label,
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: AppTheme.bodyStrong.copyWith(
+                            fontSize: 15,
+                            fontWeight: i == selected ? FontWeight.w700 : FontWeight.w500,
+                            color: i == selected ? active : AppTheme.inkMuted,
                           ),
-                        ],
+                        ),
                       ),
                     ),
-                  );
-                },
+                  ),
+                ),
+            ],
+          ),
+          IgnorePointer(
+            child: AnimatedAlign(
+              duration: still ? Duration.zero : const Duration(milliseconds: 260),
+              curve: Curves.easeOutCubic,
+              alignment: Alignment(-1 + 2 * selected / (labels.length - 1), 1),
+              child: FractionallySizedBox(
+                widthFactor: 1 / labels.length,
+                child: Container(height: 3, color: AppTheme.teal),
               ),
             ),
           ),
@@ -259,6 +264,196 @@ class _FriendsStrip extends ConsumerWidget {
       ),
     );
   }
+}
+
+/// The kring as a row of faces right under the tabs, ending in a way to add
+/// someone. Nothing while the kring is empty or not loaded: the sections below
+/// carry those states.
+class _FriendsRow extends ConsumerWidget {
+  const _FriendsRow({required this.onAdd});
+
+  final VoidCallback onAdd;
+
+  static const _itemWidth = 72.0;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    AppTheme.dependOn(context);
+    final friends = ref.watch(friendsKringProvider).value?.friends ?? const <FriendSummary>[];
+    if (friends.isEmpty) return const SizedBox.shrink();
+
+    return Container(
+      width: double.infinity,
+      decoration: BoxDecoration(
+        color: Theme.of(context).colorScheme.surface,
+        border: Border(bottom: BorderSide(color: AppTheme.rule)),
+      ),
+      child: SingleChildScrollView(
+        scrollDirection: Axis.horizontal,
+        physics: const BouncingScrollPhysics(),
+        padding: const EdgeInsets.fromLTRB(12, 16, 12, 14),
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            for (final friend in friends)
+              _item(
+                context,
+                label: friend.name.trim().isEmpty
+                    ? 'Vriend'
+                    : friend.name.trim().split(RegExp(r'\s+')).first,
+                onTap: () => openFriendProfile(context, friend.userId),
+                face: _RingedFace(friend: friend),
+              ),
+            _item(
+              context,
+              label: 'Toevoegen',
+              accent: true,
+              onTap: onAdd,
+              face: CustomPaint(
+                foregroundPainter: _DashedCircle(AppTheme.teal),
+                child: Container(
+                  width: 60,
+                  height: 60,
+                  decoration: BoxDecoration(
+                    color: AppTheme.tealTint,
+                    shape: BoxShape.circle,
+                  ),
+                  child: Icon(
+                    Icons.add,
+                    size: 26,
+                    color: AppTheme.isDark ? AppTheme.teal : AppTheme.tealStrong,
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _item(
+    BuildContext context, {
+    required String label,
+    required Widget face,
+    required VoidCallback onTap,
+    bool accent = false,
+  }) {
+    return SizedBox(
+      width: _itemWidth,
+      child: FriendTapTarget(
+        onTap: onTap,
+        child: Column(
+          children: [
+            face,
+            const SizedBox(height: 12),
+            Text(
+              label,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: AppTheme.bodyStrong.copyWith(
+                fontSize: 13,
+                fontWeight: accent ? FontWeight.w600 : FontWeight.w500,
+                color: accent
+                    ? (AppTheme.isDark ? AppTheme.teal : AppTheme.tealStrong)
+                    : Theme.of(context).colorScheme.onSurface,
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// A face with a ring: flame-coloured with the number of days while there is a
+/// leesreeks, grey without one.
+class _RingedFace extends StatelessWidget {
+  const _RingedFace({required this.friend});
+
+  final FriendSummary friend;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final days = friend.streak;
+    return Semantics(
+      label: days > 0 ? 'Leesreeks: $days' : null,
+      excludeSemantics: true,
+      child: Stack(
+        clipBehavior: Clip.none,
+        alignment: Alignment.bottomCenter,
+        children: [
+          Container(
+            width: 60,
+            height: 60,
+            alignment: Alignment.center,
+            decoration: BoxDecoration(
+              shape: BoxShape.circle,
+              border: Border.all(
+                color: days > 0 ? AppTheme.flame : AppTheme.rule,
+                width: 2.5,
+              ),
+            ),
+            child: FriendAvatar(name: friend.name, image: friend.image, size: 49),
+          ),
+          if (days > 0)
+            Positioned(
+              bottom: -9,
+              child: Container(
+                height: 20,
+                padding: const EdgeInsets.only(left: 4, right: 6),
+                decoration: BoxDecoration(
+                  color: scheme.surface,
+                  borderRadius: BorderRadius.circular(10),
+                  border: Border.all(color: AppTheme.rule),
+                ),
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Icon(Icons.local_fire_department, size: 13, color: AppTheme.flame),
+                    const SizedBox(width: 2),
+                    Text(
+                      '$days',
+                      textScaler: TextScaler.noScaling,
+                      style: AppTheme.bodyStrong.copyWith(
+                        fontSize: 11.5,
+                        height: 1,
+                        fontWeight: FontWeight.w700,
+                        color: scheme.onSurface,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+        ],
+      ),
+    );
+  }
+}
+
+class _DashedCircle extends CustomPainter {
+  const _DashedCircle(this.color);
+
+  final Color color;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final paint = Paint()
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 2
+      ..color = color;
+    final rect = (Offset.zero & size).deflate(1);
+    const dashes = 22;
+    const step = 2 * math.pi / dashes;
+    for (var i = 0; i < dashes; i++) {
+      canvas.drawArc(rect, i * step, step * 0.58, false, paint);
+    }
+  }
+
+  @override
+  bool shouldRepaint(_DashedCircle old) => old.color != color;
 }
 
 /// "Mensen die je misschien kent", the top of the page when no request waits.
@@ -294,19 +489,15 @@ class _PeopleYouMayKnow extends ConsumerWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            const SectionHeader(
-              title: 'Mensen die je misschien kent',
-              description: 'Vrienden van de mensen in je kring.',
-            ),
-            if (contactsDown) ...[
-              const SizedBox(height: 12),
-              Text(
-                'Contacten zoeken is nu niet beschikbaar.',
-                style: AppTheme.caption.copyWith(fontSize: 13),
+            FriendSuggestionsSection(onDiscover: onDiscover),
+            if (contactsDown)
+              Padding(
+                padding: const EdgeInsets.fromLTRB(4, 8, 4, 0),
+                child: Text(
+                  'Contacten zoeken is nu niet beschikbaar.',
+                  style: AppTheme.caption.copyWith(fontSize: 13),
+                ),
               ),
-              const SizedBox(height: 10),
-            ],
-            FriendSuggestionsSection(showHeader: false, onDiscover: onDiscover),
           ],
         ),
       );
@@ -325,18 +516,21 @@ class _PeopleYouMayKnow extends ConsumerWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          SectionHeader(
-            title: 'Mensen die je misschien kent',
-            // Short on purpose now that the card under it carries the
-            // disclosure: two paragraphs of explaining read as a warning.
-            description: connected
-                ? 'Uit je contacten en uit de kring van je vrienden.'
-                : 'Zie wie je al kent. Je kiest zelf wie je uitnodigt.',
+          if (!connected) ...[
+            const SectionHeader(
+              title: 'Vind je vrienden',
+              // Short on purpose now that the card under it carries the
+              // disclosure: two paragraphs of explaining read as a warning.
+              description: 'Zie wie je al kent. Je kiest zelf wie je uitnodigt.',
+            ),
+            const SizedBox(height: 12),
+            ConnectContactsButton(onPressed: onConnect),
+            const SizedBox(height: 16),
+          ],
+          FriendSuggestionsSection(
+            onDiscover: onDiscover,
+            footer: connected ? _RescanButton(onPressed: onConnect, quiet: true) : null,
           ),
-          const SizedBox(height: 12),
-          if (!connected) ConnectContactsButton(onPressed: onConnect),
-          FriendSuggestionsSection(showHeader: false, onDiscover: onDiscover),
-          if (connected) _RescanButton(onPressed: onConnect),
         ],
       ),
     );
@@ -347,19 +541,29 @@ class _PeopleYouMayKnow extends ConsumerWidget {
 /// build words it, so for a reader who connected under older wording the
 /// current lines are printed right under it.
 class _RescanButton extends ConsumerWidget {
-  const _RescanButton({required this.onPressed});
+  const _RescanButton({required this.onPressed, this.quiet = false});
 
   final VoidCallback onPressed;
+
+  /// Under the people in their card: smaller and grey, centred.
+  final bool quiet;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final current = ref.watch(contactsDisclosureCurrentProvider).value ?? true;
     return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
+      crossAxisAlignment: quiet ? CrossAxisAlignment.center : CrossAxisAlignment.start,
       children: [
+        if (quiet) const SizedBox(height: 4),
         TextButton.icon(
           onPressed: onPressed,
-          icon: const Icon(Icons.refresh, size: 18),
+          style: quiet
+              ? TextButton.styleFrom(
+                  foregroundColor: AppTheme.inkMuted,
+                  textStyle: AppTheme.caption.copyWith(fontSize: 13, fontWeight: FontWeight.w500),
+                )
+              : null,
+          icon: Icon(Icons.refresh, size: quiet ? 16 : 18),
           label: const Text('Contacten opnieuw doorzoeken'),
         ),
         if (!current)

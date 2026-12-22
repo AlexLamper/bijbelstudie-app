@@ -22,7 +22,7 @@ Future<void> showVersionPickerSheet(BuildContext context, WidgetRef ref) {
   return showModalBottomSheet<void>(
     context: context,
     isScrollControlled: true,
-    backgroundColor: Theme.of(context).scaffoldBackgroundColor,
+    backgroundColor: Theme.of(context).cardColor,
     shape: const RoundedRectangleBorder(
       borderRadius: BorderRadius.vertical(
         top: Radius.circular(AppTheme.radiusLg),
@@ -130,6 +130,10 @@ class _VersionPicker extends ConsumerStatefulWidget {
 
 class _VersionPickerState extends ConsumerState<_VersionPicker> {
   final TextEditingController _query = TextEditingController();
+  bool _searching = false;
+
+  /// The other languages, after "Meer vertalingen".
+  bool _all = false;
 
   @override
   void dispose() {
@@ -152,97 +156,154 @@ class _VersionPickerState extends ConsumerState<_VersionPicker> {
     return haystack.contains(needle);
   }
 
+  void _toggleSearch() => setState(() {
+    _searching = !_searching;
+    if (!_searching) _query.clear();
+  });
+
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final versionsAsync = ref.watch(bibleVersionsProvider);
-    final current = ref.watch(readerLocationProvider).versionId;
-    final needle = _query.text.trim().toLowerCase();
-
-    // What is already on the device, per translation, so a row can say so.
-    // Read off the loaded value only: the picker never waits on the cache, and
-    // no counts yet simply means no offline line yet.
-    final offline = _offlineBookCounts(
-      ref.watch(offlineBooksProvider).value ?? const <OfflineBook>[],
-    );
-
-    return _SheetFrame(
-      title: 'Vertaling',
-      child: Column(
+    final keyboard = MediaQuery.viewInsetsOf(context).bottom;
+    return DraggableScrollableSheet(
+      expand: false,
+      initialChildSize: 0.86,
+      maxChildSize: 0.94,
+      builder: (context, controller) => Column(
         children: [
-          _VersionSearchField(
-            controller: _query,
-            onChanged: (_) => setState(() {}),
+          const _SheetGrabHandle(),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(24, 4, 12, 6),
+            child: SizedBox(
+              height: 48,
+              child: Row(
+                children: [
+                  Expanded(
+                    child: _searching
+                        ? _VersionSearchField(
+                            controller: _query,
+                            onChanged: (_) => setState(() {}),
+                          )
+                        : Semantics(
+                            header: true,
+                            child: Text(
+                              'Vertalingen',
+                              style: AppTheme.displaySmall,
+                            ),
+                          ),
+                  ),
+                  IconButton(
+                    tooltip: _searching
+                        ? 'Zoeken sluiten'
+                        : 'Zoek een vertaling',
+                    icon: Icon(
+                      _searching ? Icons.close_rounded : Icons.search_rounded,
+                      color: AppTheme.inkSoft,
+                    ),
+                    onPressed: AppHaptics.tap(_toggleSearch),
+                  ),
+                ],
+              ),
+            ),
           ),
           Expanded(
-            child: versionsAsync.when(
-              loading: () => const SkeletonList(rows: 8),
-              error: (_, __) => const AppEmptyState(
-                icon: Icons.wifi_off_outlined,
-                title: 'Vertalingen niet geladen',
-                description: 'Controleer je verbinding en probeer het opnieuw.',
-              ),
-              // Grouped by language under a real section header. The catalog
-              // already orders Dutch before English; what was missing was a
-              // heading, so the English translations read as more Dutch ones
-              // that happened to have English names.
-              //
-              // The groups are built from the *filtered* list, so the counts
-              // follow the search and a language with no match drops out.
-              data: (versions) {
-                final groups = VersionCatalog.grouped(
-                  versions.where((v) => _matches(v, needle)),
-                );
-                if (groups.isEmpty) {
-                  return const AppEmptyState(
-                    icon: Icons.search_off_outlined,
-                    title: 'Geen vertalingen gevonden',
-                    description: 'Probeer een andere naam of afkorting.',
-                  );
-                }
-                return ListView(
-                  keyboardDismissBehavior:
-                      ScrollViewKeyboardDismissBehavior.onDrag,
-                  padding: const EdgeInsets.fromLTRB(16, 2, 16, 28),
-                  children: [
-                    for (final group in groups) ...[
-                      _LanguageHeading(label: group.label),
-                      _VersionGroup(
-                        children: [
-                          for (final version in group.versions)
-                            _VersionRow(
-                              version: version,
-                              selected: version.id == current,
-                              offlineBooks: offline[version.id] ?? 0,
-                              onTap: () {
-                                ref
-                                    .read(readerLocationProvider.notifier)
-                                    .openChapter(versionId: version.id);
-                                Navigator.of(context).pop();
-                              },
-                            ),
-                        ],
-                      ),
-                    ],
-                    _SourceNotes(
-                      versions: [
-                        for (final group in groups) ...group.versions,
-                      ],
-                    ),
-                  ],
-                );
-              },
+            child: Padding(
+              padding: EdgeInsets.only(bottom: keyboard),
+              child: _list(controller),
             ),
           ),
         ],
       ),
     );
   }
+
+  Widget _list(ScrollController controller) {
+    final current = ref.watch(readerLocationProvider).versionId;
+    final needle = _query.text.trim().toLowerCase();
+    // What is already on the device, per translation, so a row can say so.
+    // Read off the loaded value only: the picker never waits on the cache, and
+    // no counts yet simply means no offline mark yet.
+    final offline = _offlineBookCounts(
+      ref.watch(offlineBooksProvider).value ?? const <OfflineBook>[],
+    );
+    return ref
+        .watch(bibleVersionsProvider)
+        .when(
+          loading: () => const SkeletonList(rows: 8),
+          error: (_, _) => const AppEmptyState(
+            icon: Icons.wifi_off_outlined,
+            title: 'Vertalingen niet geladen',
+            description: 'Controleer je verbinding en probeer het opnieuw.',
+          ),
+          data: (versions) {
+            final found = [
+              for (final group in VersionCatalog.grouped(
+                versions.where((v) => _matches(v, needle)),
+              ))
+                ...group.versions,
+            ];
+            if (found.isEmpty) {
+              return const AppEmptyState(
+                icon: Icons.search_off_outlined,
+                title: 'Geen vertalingen gevonden',
+                description: 'Probeer een andere naam of afkorting.',
+              );
+            }
+            // The first language, plus the one being read. The rest waits
+            // behind "Meer vertalingen"; a search always looks through all.
+            final first = found.first.language;
+            final shown = needle.isNotEmpty || _all
+                ? found
+                : [
+                    for (final v in found)
+                      if (v.language == first || v.id == current) v,
+                  ];
+            return ListView(
+              controller: controller,
+              keyboardDismissBehavior: ScrollViewKeyboardDismissBehavior.onDrag,
+              padding: EdgeInsets.fromLTRB(
+                12,
+                4,
+                12,
+                24 + MediaQuery.paddingOf(context).bottom,
+              ),
+              children: [
+                for (final version in shown)
+                  _VersionRow(
+                    version: version,
+                    selected: version.id == current,
+                    offlineBooks: offline[version.id] ?? 0,
+                    onTap: () {
+                      ref
+                          .read(readerLocationProvider.notifier)
+                          .openChapter(versionId: version.id);
+                      Navigator.of(context).pop();
+                    },
+                    onMore: () => _showVersionInfo(
+                      context,
+                      version,
+                      offlineBooks: offline[version.id] ?? 0,
+                      selected: version.id == current,
+                    ),
+                  ),
+                if (shown.length < found.length)
+                  Padding(
+                    padding: const EdgeInsets.only(top: 18),
+                    child: Center(
+                      child: _QuietButton(
+                        label: 'Meer vertalingen',
+                        onTap: () => setState(() => _all = true),
+                      ),
+                    ),
+                  ),
+              ],
+            );
+          },
+        );
+  }
 }
 
-/// The picker's search box. Pinned above the list rather than scrolling with
-/// it, so it stays reachable once a reader has scrolled into the English
-/// block.
+/// The search box, in the place of the title while it is open.
 class _VersionSearchField extends StatelessWidget {
   const _VersionSearchField({
     required this.controller,
@@ -255,46 +316,24 @@ class _VersionSearchField extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    // A single raised fill - the app's own `inputDecorationTheme` fill - now
-    // that the sheet stands on the canvas colour. It used to be sunken, which
-    // was right against a raised sheet and invisible against this one: in
-    // light mode the canvas and the sunken fill are the same grey. The border,
-    // radius and focus ring still come from the shared theme. No wrapper
-    // Container: that used to stack a second themed fill and a themed outline
-    // border inside this box.
-    final hasText = controller.text.isNotEmpty;
-
-    return Padding(
-      padding: const EdgeInsets.fromLTRB(16, 12, 16, 12),
-      child: TextField(
-        controller: controller,
-        onChanged: onChanged,
-        textInputAction: TextInputAction.search,
-        autocorrect: false,
-        cursorColor: AppTheme.ink,
-        cursorWidth: 1.4,
-        style: TextStyle(
-          fontFamily: AppTheme.sansFontName,
-          fontSize: 15,
-          color: AppTheme.ink,
-        ),
-        decoration: InputDecoration(
-          isDense: true,
-          filled: true,
-          fillColor: AppTheme.paperRaised,
-          hintText: 'Zoek een vertaling',
-          prefixIcon: const Icon(Icons.search, size: 18),
-          suffixIcon: hasText
-              ? IconButton(
-                  icon: const Icon(Icons.close, size: 18),
-                  tooltip: 'Wissen',
-                  onPressed: () {
-                    controller.clear();
-                    onChanged('');
-                  },
-                )
-              : null,
-        ),
+    return TextField(
+      controller: controller,
+      autofocus: true,
+      onChanged: onChanged,
+      textInputAction: TextInputAction.search,
+      autocorrect: false,
+      cursorColor: AppTheme.ink,
+      cursorWidth: 1.4,
+      style: TextStyle(
+        fontFamily: AppTheme.sansFontName,
+        fontSize: 15,
+        color: AppTheme.ink,
+      ),
+      decoration: InputDecoration(
+        isDense: true,
+        filled: true,
+        fillColor: AppTheme.paperSunken,
+        hintText: 'Zoek een vertaling',
       ),
     );
   }
@@ -311,25 +350,57 @@ Map<String, int> _offlineBookCounts(List<OfflineBook> books) {
   return counts;
 }
 
-/// The language name above its list. Sentence case and muted: it orders the
-/// list, it is not one of the choices.
-class _LanguageHeading extends StatelessWidget {
-  const _LanguageHeading({required this.label});
+/// The one short line over a translation's name. Only what is certain; a
+/// translation this build does not know gets its language.
+String _versionLine(BibleSource version) => switch (version.id) {
+  'statenvertaling' => 'Uit 1637',
+  'hsv' => 'Uit 2010',
+  'openvertaling' => 'Vrij beschikbaar',
+  'nbg51' => 'Bijbelgenootschap',
+  'canisiusbijbel' => 'Katholieke vertaling',
+  'heilige_schrift_1917' => 'Uit 1917',
+  'nbv' => 'Uit 2004',
+  'bgt' => 'Uit 2014',
+  'kjv' => 'Engels, uit 1611',
+  'asv' => 'Engels, uit 1901',
+  'coverdale' => 'Engels, uit 1535',
+  _ => version.languageLabel,
+};
 
-  final String label;
+String _offlineLine(int books) =>
+    books == 1 ? '1 boek offline' : '$books boeken offline';
+
+/// The square with the short code, in the reader's serif.
+class _VersionTile extends StatelessWidget {
+  const _VersionTile({required this.version, required this.selected});
+
+  final BibleSource version;
+  final bool selected;
 
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    return Semantics(
-      header: true,
-      child: Padding(
-        padding: const EdgeInsets.fromLTRB(4, 14, 4, 8),
+    final code = VersionCatalog.shortCode(version);
+    return Container(
+      width: 60,
+      height: 60,
+      alignment: Alignment.center,
+      padding: const EdgeInsets.symmetric(horizontal: 5),
+      decoration: BoxDecoration(
+        color: selected ? AppTheme.tealWash : AppTheme.paperSunken,
+        borderRadius: BorderRadius.circular(12),
+      ),
+      child: FittedBox(
+        fit: BoxFit.scaleDown,
         child: Text(
-          label,
-          style: AppTheme.bodyStrong.copyWith(
-            fontSize: 13,
-            color: AppTheme.inkMuted,
+          code,
+          maxLines: 1,
+          textScaler: TextScaler.noScaling,
+          style: TextStyle(
+            fontFamily: AppTheme.serifFontName,
+            fontSize: code.length > 4 ? 15 : 18,
+            fontWeight: FontWeight.w600,
+            color: selected ? AppTheme.tealStrong : AppTheme.inkSoft,
           ),
         ),
       ),
@@ -337,53 +408,16 @@ class _LanguageHeading extends StatelessWidget {
   }
 }
 
-/// The translations of one language as a single list, so nine choices read as
-/// two lists instead of nine separate boxes.
-class _VersionGroup extends StatelessWidget {
-  const _VersionGroup({required this.children});
-
-  final List<Widget> children;
-
-  @override
-  Widget build(BuildContext context) {
-    AppTheme.dependOn(context);
-    return Container(
-      decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(AppTheme.radiusLg),
-        border: Border.all(color: AppTheme.rule),
-      ),
-      clipBehavior: Clip.antiAlias,
-      // Material, so the rows' ink shows above the fill.
-      child: Material(
-        color: AppTheme.paperRaised,
-        child: Column(
-          children: [
-            for (var i = 0; i < children.length; i++) ...[
-              if (i > 0)
-                Divider(
-                  height: 1,
-                  thickness: 1,
-                  indent: 16,
-                  color: AppTheme.rule,
-                ),
-              children[i],
-            ],
-          ],
-        ),
-      ),
-    );
-  }
-}
-
-/// One translation: its name, its short code in the same quiet line as what is
-/// downloaded, and a check when it is the one being read. Who holds the text
-/// and what may be copied is in [_SourceNotes], under the list.
+/// One translation: its tile, a short line, its name, whether it can be or is
+/// on this device, and what else there is to know behind the dots. The one
+/// being read has a teal tile and a check, nothing more.
 class _VersionRow extends StatelessWidget {
   const _VersionRow({
     required this.version,
     required this.selected,
     required this.offlineBooks,
     required this.onTap,
+    required this.onMore,
   });
 
   final BibleSource version;
@@ -395,164 +429,212 @@ class _VersionRow extends StatelessWidget {
   final int offlineBooks;
 
   final VoidCallback onTap;
+  final VoidCallback onMore;
 
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final code = VersionCatalog.shortCode(version);
-    final offline = switch (offlineBooks) {
-      0 => null,
-      1 => '1 boek offline',
-      _ => '$offlineBooks boeken offline',
-    };
+    final line = [
+      _versionLine(version),
+      if (offlineBooks > 0) _offlineLine(offlineBooks),
+    ].join(' · ');
 
-    return Semantics(
-      button: true,
-      selected: selected,
-      label: [
-        version.name,
-        'afkorting $code',
-        ?offline,
-        if (selected) 'nu geopend',
-      ].join(', '),
-      excludeSemantics: true,
-      child: InkWell(
-        onTap: AppHaptics.select(onTap),
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(minHeight: 60),
-          child: Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
-            child: Row(
-              children: [
-                Expanded(
-                  child: Column(
-                    mainAxisSize: MainAxisSize.min,
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        version.name,
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: AppTheme.bodyStrong.copyWith(
-                          fontSize: 15,
-                          fontWeight: selected
-                              ? FontWeight.w600
-                              : FontWeight.w500,
-                          color: AppTheme.ink,
-                        ),
+    return Row(
+      children: [
+        Expanded(
+          child: Semantics(
+            button: true,
+            selected: selected,
+            label: [
+              version.name,
+              'afkorting ${VersionCatalog.shortCode(version)}',
+              line,
+              if (selected) 'nu geopend',
+            ].join(', '),
+            excludeSemantics: true,
+            child: InkWell(
+              borderRadius: BorderRadius.circular(16),
+              onTap: AppHaptics.select(onTap),
+              child: Padding(
+                padding: const EdgeInsets.fromLTRB(12, 9, 4, 9),
+                child: Row(
+                  children: [
+                    _VersionTile(version: version, selected: selected),
+                    const SizedBox(width: 16),
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            line,
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: AppTheme.caption.copyWith(
+                              fontSize: 13,
+                              color: AppTheme.inkMuted,
+                            ),
+                          ),
+                          const SizedBox(height: 1),
+                          Text(
+                            version.name,
+                            maxLines: 2,
+                            overflow: TextOverflow.ellipsis,
+                            style: AppTheme.bodyStrong.copyWith(
+                              fontSize: 17,
+                              height: 1.3,
+                              fontWeight: FontWeight.w600,
+                              color: AppTheme.ink,
+                            ),
+                          ),
+                        ],
                       ),
-                      const SizedBox(height: 2),
-                      Text(
-                        offline == null ? code : '$code · $offline',
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: AppTheme.caption.copyWith(
-                          fontSize: 12,
+                    ),
+                    if (selected)
+                      Padding(
+                        padding: const EdgeInsets.only(left: 8),
+                        child: Icon(
+                          Icons.check_rounded,
+                          size: 22,
+                          color: AppTheme.teal,
+                        ),
+                      )
+                    else if (offlineBooks > 0)
+                      Padding(
+                        padding: const EdgeInsets.only(left: 8),
+                        child: Icon(
+                          Icons.cloud_done_outlined,
+                          size: 21,
                           color: AppTheme.inkMuted,
                         ),
                       ),
-                    ],
-                  ),
+                  ],
                 ),
-                if (selected) ...[
-                  const SizedBox(width: 12),
-                  Icon(Icons.check_rounded, size: 22, color: AppTheme.teal),
-                ],
-              ],
+              ),
             ),
           ),
         ),
-      ),
+        IconButton(
+          tooltip: 'Meer over ${version.name}',
+          icon: Icon(Icons.more_horiz_rounded, color: AppTheme.inkMuted),
+          onPressed: AppHaptics.tap(onMore),
+        ),
+      ],
     );
   }
 }
 
-/// Who holds each text and which ones only allow single verses to be copied.
-/// Folded away under the list: it matters, but not while choosing.
-class _SourceNotes extends StatefulWidget {
-  const _SourceNotes({required this.versions});
+class _QuietButton extends StatelessWidget {
+  const _QuietButton({required this.label, required this.onTap});
 
-  final List<BibleSource> versions;
-
-  @override
-  State<_SourceNotes> createState() => _SourceNotesState();
-}
-
-class _SourceNotesState extends State<_SourceNotes> {
-  bool _open = false;
+  final String label;
+  final VoidCallback onTap;
 
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final muted = AppTheme.caption.copyWith(
-      fontSize: 12,
-      height: 1.4,
-      color: AppTheme.inkMuted,
-    );
-    final notes = [
-      for (final version in widget.versions)
-        (
-          version.name,
-          [
-            if (version.attribution.isNotEmpty) version.attribution,
-            // The same policy the download button and the verse sheet follow.
-            if (isCopyRestricted(version.id)) 'Alleen losse verzen kopiëren.',
-          ].join('\n'),
-        ),
-    ].where((note) => note.$2.isNotEmpty).toList();
-    if (notes.isEmpty) return const SizedBox.shrink();
-
-    return Padding(
-      padding: const EdgeInsets.only(top: 12),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Semantics(
-            button: true,
-            expanded: _open,
-            child: InkWell(
-              borderRadius: BorderRadius.circular(AppTheme.radiusSm),
-              onTap: AppHaptics.select(() => setState(() => _open = !_open)),
-              child: Padding(
-                padding: const EdgeInsets.symmetric(
-                  horizontal: 4,
-                  vertical: 14,
-                ),
-                child: Row(
-                  children: [
-                    Expanded(child: Text('Bronnen en rechten', style: muted)),
-                    Icon(
-                      _open ? Icons.expand_less : Icons.expand_more,
-                      size: 18,
-                      color: AppTheme.inkFaint,
-                    ),
-                  ],
-                ),
-              ),
-            ),
+    return Pressable(
+      child: Material(
+        color: AppTheme.paperSunken,
+        shape: const StadiumBorder(),
+        child: InkWell(
+          customBorder: const StadiumBorder(),
+          onTap: AppHaptics.tap(onTap),
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 26, vertical: 14),
+            child: Text(label, style: AppTheme.bodyStrong.copyWith(fontSize: 15)),
           ),
-          if (_open)
-            for (final (name, note) in notes)
-              Padding(
-                padding: const EdgeInsets.fromLTRB(4, 0, 4, 12),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      name,
-                      style: muted.copyWith(
-                        fontWeight: FontWeight.w600,
-                        color: AppTheme.ink,
-                      ),
-                    ),
-                    Text(note, style: muted),
-                  ],
-                ),
-              ),
-        ],
+        ),
       ),
     );
   }
+}
+
+/// Behind the dots: who holds the text, what may be copied and what is on the
+/// device.
+void _showVersionInfo(
+  BuildContext context,
+  BibleSource version, {
+  required int offlineBooks,
+  required bool selected,
+}) {
+  final restricted = isCopyRestricted(version.id);
+  showModalBottomSheet<void>(
+    context: context,
+    isScrollControlled: true,
+    backgroundColor: Theme.of(context).cardColor,
+    shape: const RoundedRectangleBorder(
+      borderRadius: BorderRadius.vertical(
+        top: Radius.circular(AppTheme.radiusLg),
+      ),
+    ),
+    builder: (sheet) {
+      AppTheme.dependOn(sheet);
+      Widget fact(IconData icon, String text) => Padding(
+        padding: const EdgeInsets.only(top: 14),
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Icon(icon, size: 20, color: AppTheme.inkMuted),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Text(
+                text,
+                style: AppTheme.bodyMuted.copyWith(
+                  height: 1.45,
+                  color: AppTheme.inkSoft,
+                ),
+              ),
+            ),
+          ],
+        ),
+      );
+      return SafeArea(
+        top: false,
+        child: SingleChildScrollView(
+          padding: const EdgeInsets.fromLTRB(24, 0, 24, 20),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              const Center(child: _SheetGrabHandle()),
+              const SizedBox(height: 8),
+              Row(
+                children: [
+                  _VersionTile(version: version, selected: selected),
+                  const SizedBox(width: 16),
+                  Expanded(
+                    child: Text(
+                      version.name,
+                      style: AppTheme.displaySmall.copyWith(fontSize: 20),
+                    ),
+                  ),
+                ],
+              ),
+              const SizedBox(height: 6),
+              if (version.attribution.isNotEmpty)
+                fact(Icons.info_outline_rounded, version.attribution),
+              // The same policy the download button and the verse sheet follow.
+              fact(
+                Icons.content_copy_rounded,
+                restricted
+                    ? 'Je kunt losse verzen kopiëren, geen hele hoofdstukken.'
+                    : 'Verzen en hoofdstukken mag je kopiëren en delen.',
+              ),
+              fact(
+                offlineBooks > 0
+                    ? Icons.cloud_done_outlined
+                    : Icons.cloud_outlined,
+                restricted
+                    ? 'Alleen online te lezen.'
+                    : offlineBooks > 0
+                    ? _offlineLine(offlineBooks)
+                    : 'Boeken downloaden kan via het menu in de Bijbel.',
+              ),
+            ],
+          ),
+        ),
+      );
+    },
+  );
 }
 
 class _BookPicker extends ConsumerStatefulWidget {
