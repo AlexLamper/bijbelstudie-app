@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/pressable.dart';
+import '../../learn/present/answer_feedback.dart';
 import '../../learn/present/learn_ui.dart';
 import '../domain/leerpad_models.dart';
 import 'leerpad_map.dart';
@@ -206,7 +207,7 @@ class _JourneyViewState extends State<JourneyView> {
       beat: b,
       picked: _picked[key],
       onPick: (i) {
-        AppHaptics.selection();
+        answerFeel(i == b.answer);
         setState(() => _picked[key] = i);
         _toEnd();
       },
@@ -297,6 +298,31 @@ class _Ask extends StatelessWidget {
             ),
           if (picked != null) ...[
             const SizedBox(height: 4),
+            Row(
+              children: [
+                Icon(
+                  picked == beat.answer
+                      ? Icons.check_circle_rounded
+                      : Icons.cancel_rounded,
+                  size: 20,
+                  color: picked == beat.answer
+                      ? AppTheme.positive
+                      : AppTheme.destructive,
+                ),
+                const SizedBox(width: 8),
+                Text(
+                  picked == beat.answer ? 'Goed!' : 'Net niet',
+                  style: AppTheme.bodyStrong.copyWith(
+                    fontSize: 16,
+                    fontWeight: FontWeight.w700,
+                    color: picked == beat.answer
+                        ? AppTheme.positive
+                        : AppTheme.destructive,
+                  ),
+                ),
+              ],
+            ),
+            const SizedBox(height: 6),
             Text(
               beat.reply,
               style: AppTheme.bodyLead.copyWith(
@@ -325,12 +351,14 @@ class _Ask extends StatelessWidget {
           width: double.infinity,
           padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 13),
           decoration: BoxDecoration(
-            color: right ? AppTheme.tealSoft : AppTheme.surface,
+            color: right
+                ? AppTheme.positiveTint
+                : (done && mine ? AppTheme.destructiveTint : AppTheme.surface),
             borderRadius: BorderRadius.circular(12),
             border: Border.all(
               color: right
-                  ? AppTheme.teal
-                  : (mine ? AppTheme.inkFaint : AppTheme.ruleStrong),
+                  ? AppTheme.positive
+                  : (done && mine ? AppTheme.destructive : AppTheme.ruleStrong),
               width: right || mine ? 2 : 1,
             ),
           ),
@@ -348,7 +376,13 @@ class _Ask extends StatelessWidget {
                 ),
               ),
               if (right)
-                Icon(Icons.check_rounded, size: 18, color: AppTheme.tealStrong),
+                Icon(Icons.check_rounded, size: 18, color: AppTheme.positive)
+              else if (done && mine)
+                Icon(
+                  Icons.close_rounded,
+                  size: 18,
+                  color: AppTheme.destructive,
+                ),
             ],
           ),
         ),

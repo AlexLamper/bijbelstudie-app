@@ -1,7 +1,4 @@
-import 'dart:async';
-
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
@@ -13,6 +10,7 @@ import '../../bible/present/bible_providers.dart';
 import '../../bible/present/read_screen.dart';
 import '../data/learn_models.dart';
 import '../data/learn_repository.dart';
+import 'answer_feedback.dart';
 import 'energy_screen.dart';
 import 'learn_ui.dart';
 
@@ -58,6 +56,9 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
   LearnResult? _result;
   int _moreDue = 0;
   bool _busy = false;
+
+  /// Right answers in a row.
+  int _combo = 0;
   bool _outOfEnergy = false;
   String? _error;
 
@@ -130,6 +131,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
       _session = session;
       _result = null;
       _position = 0;
+      _combo = 0;
       _queue
         ..clear()
         ..addAll(session.open.map(_Turn.new));
@@ -173,9 +175,8 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
         .read(learnRepositoryProvider)
         .answer(session.id, turn.exercise.id, value);
     if (!mounted) return;
-    // The verdict has its own sound; only the haptic tick stays.
-    AppSound.play(feedback.correct ? AppSfx.correct : AppSfx.wrong);
-    unawaited(HapticFeedback.lightImpact());
+    _combo = feedback.correct ? _combo + 1 : 0;
+    answerFeel(feedback.correct, combo: _combo);
     setState(() {
       _feedback = feedback;
       // In a quiz or practice round a wrong one comes back once, at the end.
@@ -216,6 +217,8 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
     return Scaffold(
       backgroundColor: AppTheme.surface,
       body: SafeArea(
+        // The verdict panel brings its own room down there.
+        bottom: _feedback == null || _result != null,
         child: Column(
           children: [
             Align(
@@ -377,31 +380,30 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
                 ),
               ),
               const SizedBox(height: 16),
-              ..._exercise(ex),
-              if (feedback != null) ...[
-                const SizedBox(height: 6),
-                _verdict(session, turn, feedback),
-              ],
+              WrongShake(
+                key: ValueKey('shake$_position'),
+                wrong: feedback?.correct == false,
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: _exercise(ex),
+                ),
+              ),
               if (_error != null) ...[const SizedBox(height: 10), _errorLine],
             ],
           ),
         ),
-        Padding(
-          padding: const EdgeInsets.fromLTRB(20, 4, 20, 16),
-          child: _action(ex),
-        ),
+        if (feedback != null)
+          _verdict(session, turn, feedback)
+        else
+          Padding(
+            padding: const EdgeInsets.fromLTRB(20, 4, 20, 16),
+            child: _action(ex),
+          ),
       ],
     );
   }
 
   Widget _action(LearnExercise ex) {
-    final feedback = _feedback;
-    if (feedback != null) {
-      return LearnButton(
-        label: 'Verder',
-        onPressed: _busy ? null : _next,
-      );
-    }
     // Juist of onjuist answers on the tap itself.
     if (ex.type == 'tf') return const SizedBox.shrink();
     if (ex.type == 'order') {
@@ -709,7 +711,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
   }
 
   Widget _verdict(LearnSession session, _Turn turn, LearnFeedback feedback) {
-    final colour = feedback.correct ? AppTheme.positive : AppTheme.destructive;
+    final ex = turn.exercise;
     final text = [
       feedback.explanation,
       feedback.reference,
@@ -717,85 +719,50 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
     final match = RegExp(
       r'^(.+?)\s(\d+)(?::(\d+))?',
     ).firstMatch(feedback.reference ?? '');
-    return Semantics(
-      liveRegion: true,
-      child: Container(
-        decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(14),
-          border: Border.all(color: AppTheme.rule),
-        ),
-        clipBehavior: Clip.antiAlias,
-        child: Container(
-          width: double.infinity,
-          padding: const EdgeInsets.fromLTRB(14, 12, 16, 12),
-          decoration: BoxDecoration(
-            border: Border(left: BorderSide(color: colour, width: 4)),
-          ),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Row(
-                children: [
-                  if (feedback.correct) ...[
-                    Icon(Icons.check, size: 22, color: colour),
-                    const SizedBox(width: 8),
-                  ],
-                  Text(
-                    feedback.correct ? 'Goed!' : 'Nog niet goed',
-                    style: AppTheme.bodyStrong.copyWith(
-                      fontSize: 18,
-                      fontWeight: FontWeight.w700,
-                      color: colour,
-                    ),
-                  ),
-                ],
+    // An order question shows its answer in the list itself.
+    final right = ex.type == 'order'
+        ? null
+        : ex.options
+              .where((o) => feedback.answer.contains(o.id))
+              .firstOrNull
+              ?.text;
+    return AnswerPanel(
+      key: ValueKey('panel$_position'),
+      correct: feedback.correct,
+      seed: _position,
+      combo: _combo,
+      rightAnswer: right,
+      explanation: text,
+      link: feedback.correct || match == null
+          ? null
+          : TextButton.icon(
+              style: TextButton.styleFrom(padding: EdgeInsets.zero),
+              onPressed: () {
+                ref
+                    .read(pendingVerseAnchorProvider.notifier)
+                    .set(int.tryParse(match.group(3) ?? '') ?? 1);
+                ref
+                    .read(readerLocationProvider.notifier)
+                    .openChapter(
+                      book: match.group(1)!,
+                      chapter: int.parse(match.group(2)!),
+                    );
+                context.go('/read');
+              },
+              icon: LucideIcon(
+                LucideIcons.bookOpen,
+                size: 18,
+                color: AppTheme.tealStrong,
               ),
-              if (text.isNotEmpty) ...[
-                const SizedBox(height: 4),
-                Text(
-                  text,
-                  style: AppTheme.bodyMuted.copyWith(
-                    height: 1.5,
-                    color: AppTheme.ink,
-                  ),
-                ),
-              ],
-              if (!feedback.correct && match != null)
-                TextButton.icon(
-                  style: TextButton.styleFrom(padding: EdgeInsets.zero),
-                  onPressed: () {
-                    ref
-                        .read(pendingVerseAnchorProvider.notifier)
-                        .set(int.tryParse(match.group(3) ?? '') ?? 1);
-                    ref
-                        .read(readerLocationProvider.notifier)
-                        .openChapter(
-                          book: match.group(1)!,
-                          chapter: int.parse(match.group(2)!),
-                        );
-                    context.go('/read');
-                  },
-                  icon: LucideIcon(
-                    LucideIcons.bookOpen,
-                    size: 18,
-                    color: AppTheme.tealStrong,
-                  ),
-                  label: const Text('Lees het vers'),
-                ),
-              if (!feedback.correct && session.kind != 'test')
-                Text(
-                  _requeues(session) && !turn.retry
-                      ? 'Deze vraag komt straks terug.'
-                      : 'Deze vraag komt morgen terug.',
-                  style: AppTheme.caption.copyWith(
-                    fontSize: 13,
-                    color: AppTheme.inkMuted,
-                  ),
-                ),
-            ],
-          ),
-        ),
-      ),
+              label: const Text('Lees het vers'),
+            ),
+      note: feedback.correct || session.kind == 'test'
+          ? null
+          : _requeues(session) && !turn.retry
+          ? 'Deze vraag komt straks terug.'
+          : 'Deze vraag komt morgen terug.',
+      buttonLabel: 'Doorgaan',
+      onNext: _busy ? null : _next,
     );
   }
 

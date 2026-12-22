@@ -31,6 +31,9 @@ enum AppSfx {
   /// The right answer.
   correct,
 
+  /// The right answer, again: three or more in a row.
+  combo,
+
   /// The wrong answer.
   wrong,
 
@@ -125,6 +128,7 @@ abstract final class AppSound {
     AppSfx.tap: 0.5,
     AppSfx.select: 0.5,
     AppSfx.correct: 0.8,
+    AppSfx.combo: 0.8,
     AppSfx.wrong: 0.7,
     AppSfx.locked: 0.7,
     AppSfx.next: 0.6,
@@ -163,6 +167,12 @@ final _recipes = <AppSfx, List<_Note>>{
   AppSfx.correct: [
     _n(784, 0, 0.22, gain: 0.30),
     _n(1174.66, 0.09, 0.36, gain: 0.30),
+  ],
+  // The same two notes with a third on top: it keeps climbing.
+  AppSfx.combo: [
+    _n(784, 0, 0.20, gain: 0.28),
+    _n(1174.66, 0.08, 0.24, gain: 0.28),
+    _n(1567.98, 0.16, 0.42, gain: 0.28),
   ],
   // A low, short descending "bonk". Soft-edged so it is not harsh.
   AppSfx.wrong: [

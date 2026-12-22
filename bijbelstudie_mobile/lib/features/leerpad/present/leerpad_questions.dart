@@ -5,14 +5,13 @@ import 'dart:ui' show PathMetric;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
-import '../../../core/sound/app_sound.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/pressable.dart';
+import '../../learn/present/answer_feedback.dart';
 import '../../learn/present/learn_ui.dart';
 import '../domain/leerpad_models.dart';
 
-/// The graded steps of a lesson: choose, put in order, connect; and the panel
-/// that answers them. Each view owns its picks and reports once, on
+/// The graded steps of a lesson: choose, put in order, connect. Each view owns its picks and reports once, on
 /// "Controleer"; after that the runner passes `locked: true`.
 
 const _move = Duration(milliseconds: 320);
@@ -20,21 +19,6 @@ const _curve = Curves.easeOutCubic;
 
 Duration _dur(BuildContext context, Duration d) =>
     MediaQuery.disableAnimationsOf(context) ? Duration.zero : d;
-
-/// Sound and vibration for a checked answer: one firm tick for right, two
-/// short heavy ones for wrong, so the two can be told apart without looking.
-void _answerFeel(bool correct) {
-  AppSound.play(correct ? AppSfx.correct : AppSfx.wrong);
-  if (correct) {
-    unawaited(HapticFeedback.mediumImpact());
-    return;
-  }
-  unawaited(HapticFeedback.heavyImpact());
-  Timer(
-    const Duration(milliseconds: 110),
-    () => unawaited(HapticFeedback.heavyImpact()),
-  );
-}
 
 /// Indices `0..n-1` in a fixed, per-question order that is never the original.
 List<int> _shuffledIndices(int n, String seed) {
@@ -80,24 +64,33 @@ class _CheckButton extends StatelessWidget {
   final VoidCallback? onPressed;
 
   @override
-  Widget build(BuildContext context) => Padding(
-    padding: const EdgeInsets.only(top: 10),
-    child: LearnButton(
-      label: 'Controleer',
-      kind: onPressed == null ? LearnBtnKind.off : LearnBtnKind.primary,
-      onPressed: onPressed,
-    ),
-  );
+  Widget build(BuildContext context) {
+    final slot = CheckSlot.maybeOf(context);
+    if (slot != null) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (context.mounted) slot.value = onPressed;
+      });
+      return const SizedBox.shrink();
+    }
+    return Padding(
+      padding: const EdgeInsets.only(top: 10),
+      child: LearnButton(
+        label: 'Controleer',
+        kind: onPressed == null ? LearnBtnKind.off : LearnBtnKind.primary,
+        onPressed: onPressed,
+      ),
+    );
+  }
 }
 
 /// The small round mark that carries the verdict colour, so cards can stay
 /// quiet.
 class _Mark extends StatelessWidget {
-  const _Mark({required this.icon, required this.color, this.size = 24});
+  const _Mark({required this.icon, required this.color});
 
   final IconData icon;
   final Color color;
-  final double size;
+  static const size = 24.0;
 
   @override
   Widget build(BuildContext context) => Container(
@@ -181,7 +174,6 @@ class _ChoiceViewState extends State<ChoiceView> {
 
   void _check() {
     final ok = _picked == widget.step.answer;
-    _answerFeel(ok);
     widget.onChecked(ok);
   }
 
@@ -308,7 +300,6 @@ class _OrderViewState extends State<OrderView> {
     final ok = Iterable<int>.generate(
       _placed.length,
     ).every((i) => widget.step.items[_placed[i]] == widget.step.items[i]);
-    _answerFeel(ok);
     widget.onChecked(ok);
   }
 
@@ -638,7 +629,6 @@ class _MatchViewState extends State<MatchView> with TickerProviderStateMixin {
 
   void _check() {
     final ok = _links.keys.every(_linkRight);
-    _answerFeel(ok);
     if (MediaQuery.disableAnimationsOf(context)) {
       _answers.value = 1;
     } else {
@@ -867,100 +857,3 @@ class _LinkPainter extends CustomPainter {
 }
 
 // ── The answer ────────────────────────────────────────────────────────────
-
-/// What comes after "Controleer": an ordinary app card with the verdict in a
-/// small mark, the explanation in reading ink, and a way to the verse.
-class FeedbackPanel extends StatelessWidget {
-  const FeedbackPanel({
-    super.key,
-    required this.step,
-    required this.correct,
-    required this.willReturn,
-    this.passageLink,
-  });
-
-  final LeerpadStep step;
-  final bool correct;
-
-  /// The question comes back at the end of the lesson.
-  final bool willReturn;
-  final Widget? passageLink;
-
-  @override
-  Widget build(BuildContext context) {
-    AppTheme.dependOn(context);
-    final panel = LearnCard(
-      padding: const EdgeInsets.all(16),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Row(
-            children: [
-              _Mark(
-                icon: correct ? Icons.check_rounded : Icons.lightbulb_rounded,
-                color: correct ? AppTheme.positive : AppTheme.flame,
-                size: 32,
-              ),
-              const SizedBox(width: 12),
-              Expanded(
-                child: Text(
-                  correct ? 'Goed gezien' : 'Bijna, kijk even mee',
-                  style: AppTheme.bodyStrong.copyWith(
-                    fontSize: 17,
-                    fontWeight: FontWeight.w700,
-                  ),
-                ),
-              ),
-            ],
-          ),
-          const SizedBox(height: 10),
-          Text(
-            step.explanation ?? '',
-            style: AppTheme.bodyLead.copyWith(
-              fontSize: 15,
-              height: 1.5,
-              color: AppTheme.ink,
-            ),
-          ),
-          if (passageLink != null) ...[
-            const SizedBox(height: 12),
-            passageLink!,
-          ],
-          if (!correct && willReturn) ...[
-            const SizedBox(height: 14),
-            Container(height: 1, color: AppTheme.rule),
-            const SizedBox(height: 10),
-            Row(
-              children: [
-                Icon(Icons.replay_rounded, size: 16, color: AppTheme.inkMuted),
-                const SizedBox(width: 8),
-                Expanded(
-                  child: Text(
-                    'Aan het eind krijg je deze nog een keer.',
-                    style: AppTheme.caption.copyWith(color: AppTheme.inkMuted),
-                  ),
-                ),
-              ],
-            ),
-          ],
-        ],
-      ),
-    );
-    return Semantics(
-      liveRegion: true,
-      child: TweenAnimationBuilder<double>(
-        tween: Tween(begin: 0, end: 1),
-        duration: _dur(context, const Duration(milliseconds: 260)),
-        curve: _curve,
-        builder: (context, t, child) => Opacity(
-          opacity: t,
-          child: Transform.translate(
-            offset: Offset(0, 14 * (1 - t)),
-            child: child,
-          ),
-        ),
-        child: panel,
-      ),
-    );
-  }
-}

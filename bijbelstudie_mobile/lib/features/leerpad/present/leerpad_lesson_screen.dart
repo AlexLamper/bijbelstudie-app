@@ -6,6 +6,7 @@ import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
 import '../../bible/present/reader_settings_sheet.dart';
 import '../../learn/data/learn_repository.dart';
+import '../../learn/present/answer_feedback.dart';
 import '../../learn/present/learn_ui.dart';
 import '../../studies/data/enrollment_models.dart';
 import '../../study/data/lesson_repository.dart';
@@ -107,6 +108,10 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
   bool? _result;
   bool _willReturn = false;
   bool _stepDone = false;
+
+  /// Right answers in a row.
+  int _combo = 0;
+  final _check = ValueNotifier<VoidCallback?>(null);
   bool _saving = false;
   CompletionSummary? _summary;
   int? _streak;
@@ -117,24 +122,18 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
   void dispose() {
     _scroll.dispose();
     _reflection.dispose();
+    _check.dispose();
     super.dispose();
   }
 
   void _checked(bool correct) {
     final id = _step.questionId!;
+    _combo = correct ? _combo + 1 : 0;
+    answerFeel(correct, combo: _combo);
     setState(() {
       _result = correct;
       _willReturn = !correct && _missed.add(id);
       if (_willReturn) _queue.insert(_returnIndex(), _step);
-    });
-    // The feedback lands under the options; bring it into view.
-    WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (!_scroll.hasClients) return;
-      _scroll.animateTo(
-        _scroll.position.maxScrollExtent,
-        duration: const Duration(milliseconds: 350),
-        curve: Curves.easeOutCubic,
-      );
     });
   }
 
@@ -151,6 +150,7 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
       return;
     }
     AppSound.play(AppSfx.next);
+    _check.value = null;
     setState(() {
       _index++;
       _result = null;
@@ -256,6 +256,7 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
       child: Scaffold(
         backgroundColor: AppTheme.paper,
         body: SafeArea(
+          bottom: _result == null,
           child: Column(
             children: [
               _header(step),
@@ -291,7 +292,9 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
             child: ClipRRect(
               borderRadius: BorderRadius.circular(99),
               child: TweenAnimationBuilder<double>(
-                tween: Tween(end: (_index + 0.4) / _queue.length),
+                tween: Tween(
+                  end: (_index + (_result == null ? 0.4 : 1)) / _queue.length,
+                ),
                 duration: const Duration(milliseconds: 450),
                 curve: Curves.easeOutCubic,
                 builder: (_, value, _) => LinearProgressIndicator(
@@ -319,9 +322,11 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
     final isQuestion = step.questionId != null;
     final ready = switch (step) {
       MapStep s => _stepDone || s.tasks.isEmpty,
-      _ => !isQuestion || _result != null,
+      _ => true,
     };
-    final last = _index + 1 >= _queue.length;
+    final label = _saving
+        ? 'Opslaan...'
+        : (_index + 1 >= _queue.length ? 'Les afronden' : 'Doorgaan');
     return Column(
       children: [
         Expanded(
@@ -336,31 +341,45 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
                   LearnEyebrow(step.stage),
                   const SizedBox(height: 8),
                 ],
-                _body(step),
-                if (_result != null) ...[
-                  const SizedBox(height: 16),
-                  FeedbackPanel(
-                    step: step,
-                    correct: _result!,
-                    willReturn: _willReturn,
-                    passageLink: step.answerPassage == null
-                        ? null
-                        : PassageChip(passage: step.answerPassage!),
-                  ),
-                ],
+                WrongShake(
+                  wrong: _result == false,
+                  child: CheckSlot(action: _check, child: _body(step)),
+                ),
               ],
             ),
           ),
         ),
-        if (ready)
+        if (_result != null)
+          AnswerPanel(
+            key: ValueKey('panel$_index'),
+            correct: _result!,
+            seed: _index,
+            combo: _combo,
+            rightAnswer: step is ChoiceStep ? step.options[step.answer] : null,
+            explanation: step.explanation,
+            link: step.answerPassage == null
+                ? null
+                : PassageChip(passage: step.answerPassage!),
+            note: _willReturn ? 'Deze vraag komt straks terug.' : null,
+            buttonLabel: label,
+            onNext: _saving ? null : _next,
+          )
+        else if (isQuestion)
           Padding(
             padding: const EdgeInsets.fromLTRB(20, 8, 20, 16),
-            child: LearnButton(
-              label: _saving
-                  ? 'Opslaan...'
-                  : (last ? 'Les afronden' : 'Doorgaan'),
-              onPressed: _saving ? null : _next,
+            child: ValueListenableBuilder<VoidCallback?>(
+              valueListenable: _check,
+              builder: (_, check, _) => LearnButton(
+                label: 'Controleer',
+                kind: check == null ? LearnBtnKind.off : LearnBtnKind.primary,
+                onPressed: check,
+              ),
             ),
+          )
+        else if (ready)
+          Padding(
+            padding: const EdgeInsets.fromLTRB(20, 8, 20, 16),
+            child: LearnButton(label: label, onPressed: _saving ? null : _next),
           ),
       ],
     );

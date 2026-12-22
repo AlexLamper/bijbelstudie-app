@@ -1,14 +1,11 @@
-import 'dart:async';
-
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 import 'package:flutter_map/flutter_map.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:latlong2/latlong.dart';
 
-import '../../../core/sound/app_sound.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/pressable.dart';
+import '../../learn/present/answer_feedback.dart';
 import '../../learn/present/learn_ui.dart';
 import '../data/leerpad_data.dart';
 import '../domain/leerpad_models.dart';
@@ -253,10 +250,7 @@ class _MapStepViewState extends ConsumerState<MapStepView> {
       return;
     }
     final right = place.name == _tasks[_task].place;
-    AppSound.play(right ? AppSfx.correct : AppSfx.wrong);
-    unawaited(
-      right ? HapticFeedback.mediumImpact() : HapticFeedback.heavyImpact(),
-    );
+    answerFeel(right);
     setState(() {
       _tapped = place.name;
       _solved = right;
