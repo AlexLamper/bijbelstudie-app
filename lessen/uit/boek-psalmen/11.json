@@ -1,0 +1,282 @@
+{
+ "title": "Vluchten of blijven?",
+ "chapter": 11,
+ "book": "Psalmen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een goedbedoelde raad?",
+   "body": "Iemand zegt tegen David dat hij moet wegvluchten als een vogel. David antwoordt dat hij al een schuilplaats heeft.",
+   "facts": [
+    {
+     "icon": "mountain",
+     "label": "De raad",
+     "value": "Vlucht naar de bergen, daar ben je veilig"
+    },
+    {
+     "icon": "warning",
+     "label": "Het gevaar",
+     "value": "Schutters die in het donker mikken"
+    },
+    {
+     "icon": "heart",
+     "label": "Het antwoord",
+     "value": "David schuilt bij de HEER"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-psalmen_11_context",
+   "kind": "Meerkeuze",
+   "q": "Welke raad krijgt David in het begin?",
+   "options": [
+    "Weg te vluchten naar de bergen",
+    "Een groot feest te geven",
+    "Zijn vijanden geld te betalen"
+   ],
+   "answer": 0,
+   "exp": "Hem wordt gezegd: vlucht als een vogel naar het gebergte.",
+   "passage": {
+    "chapter": 11,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Psalm 11",
+   "scenes": [
+    {
+     "title": "Vlieg weg",
+     "ref": "Psalm 11:1-3",
+     "icon": "mountain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 11,
+        "from": 1,
+        "to": 1
+       }
+      },
+      {
+       "k": "text",
+       "text": "De raad klinkt verstandig: de boog is al gespannen en de pijlen liggen klaar."
+      },
+      {
+       "k": "text",
+       "text": "Men vraagt: als de fundamenten instorten, wat kan een rechtvaardige dan nog doen? Fundamenten zijn de basis waarop alles rust."
+      },
+      {
+       "k": "ask",
+       "q": "Wat bedoelt men met fundamenten die instorten?",
+       "options": [
+        "Het huis van David moet verbouwd worden",
+        "De grond onder de samenleving valt weg",
+        "De bergen worden door water bedekt"
+       ],
+       "answer": 1,
+       "reply": "Recht en orde lijken weg. Dan lijkt vluchten het enige."
+      }
+     ]
+    },
+    {
+     "title": "Kijk omhoog",
+     "ref": "Psalm 11:4",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David kijkt niet eerst naar de pijlen, maar naar God."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 11,
+        "from": 4,
+        "to": 4
+       }
+      },
+      {
+       "k": "text",
+       "text": "De HEER is in zijn heilige paleis en zijn troon staat in de hemel. Van daar ziet Hij de mensen."
+      }
+     ]
+    },
+    {
+     "title": "God toetst",
+     "ref": "Psalm 11:5-6",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God onderzoekt de rechtvaardige, maar heeft een afkeer van wie van geweld houdt."
+      },
+      {
+       "k": "text",
+       "text": "Voor de goddelozen wordt het oordeel getekend als een regen van vuur en een harde storm."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet God volgens de psalm met geweld?",
+       "options": [
+        "Hij kijkt ervan weg",
+        "Hij keurt het scherp af",
+        "Hij beloont de sterkste"
+       ],
+       "answer": 1,
+       "reply": "Wie van geweld houdt, staat tegenover God."
+      }
+     ]
+    },
+    {
+     "title": "Zijn gezicht zien",
+     "ref": "Psalm 11:7",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het laatste vers geeft de reden: de HEER is rechtvaardig en houdt van recht."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 11,
+        "from": 7,
+        "to": 7
+       }
+      },
+      {
+       "k": "text",
+       "text": "Er is een band tussen God en de oprechte. Dat is meer dan alleen veilig zijn."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees de psalm als een gesprek. Waar stopt de raad en begint het antwoord van David?",
+   "passages": [
+    {
+     "chapter": 11,
+     "from": 1,
+     "to": 7
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_11_keus",
+   "kind": "Meerkeuze",
+   "q": "Waar zoekt David zijn veiligheid?",
+   "options": [
+    "Bij de HEER",
+    "In de bergen",
+    "Achter zijn eigen boog"
+   ],
+   "answer": 0,
+   "exp": "Hij zegt meteen dat hij op de HEER vertrouwt.",
+   "passage": {
+    "chapter": 11,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_11_hemel",
+   "kind": "Denkvraag",
+   "q": "Waarom helpt het David dat Gods troon in de hemel is?",
+   "options": [
+    "David kan er zelf heen klimmen",
+    "God is daardoor te ver om iets te zien",
+    "God regeert, ook als op aarde alles wankelt"
+   ],
+   "answer": 2,
+   "exp": "De fundamenten beneden kunnen schudden, Gods troon niet.",
+   "passage": {
+    "chapter": 11,
+    "from": 3,
+    "to": 4
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_11_waar",
+   "kind": "Waar of onwaar",
+   "q": "Volgens David ziet God wat mensen doen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Zijn ogen kijken naar de mensen en toetsen hen.",
+   "passage": {
+    "chapter": 11,
+    "from": 4,
+    "to": 5
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-psalmen_11_koppel",
+   "pairs": [
+    [
+     "Vogel",
+     "het advies om te vluchten"
+    ],
+    [
+     "Pijl en boog",
+     "gevaar uit het donker"
+    ],
+    [
+     "Troon in de hemel",
+     "God regeert"
+    ]
+   ],
+   "exp": "De beelden staan in vers 1, 2 en 4.",
+   "passage": {
+    "chapter": 11,
+    "from": 1,
+    "to": 4
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Vuur en zwavel",
+   "body": "Regen van vuur en zwavel doet denken aan het oordeel over Sodom en Gomorra in Genesis. De dichter gebruikt dat bekende beeld om te zeggen dat God het kwaad ernstig neemt.",
+   "passages": [
+    {
+     "book": "Genesis",
+     "chapter": 19,
+     "from": 24,
+     "to": 24
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wanneer is weggaan wijs, en wanneer is blijven beter?"
+  }
+ ]
+}

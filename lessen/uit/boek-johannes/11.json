@@ -1,0 +1,342 @@
+{
+ "title": "Lazarus, kom naar buiten",
+ "chapter": 11,
+ "book": "Johannes",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Vrienden in Bethanië",
+   "body": "Jezus is aan de overkant van de Jordaan. Dan komt er bericht: zijn vriend Lazarus is ziek. Teruggaan naar Judea is gevaarlijk.",
+   "facts": [
+    {
+     "icon": "family",
+     "label": "Familie",
+     "value": "Lazarus en zijn zussen Martha en Maria"
+    },
+    {
+     "icon": "road",
+     "label": "Bethanië",
+     "value": "Een dorp vlak bij Jeruzalem"
+    },
+    {
+     "icon": "mountain",
+     "label": "Graf",
+     "value": "Hier een grot met een steen ervoor"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-johannes_11_context",
+   "kind": "Wie is het?",
+   "q": "Wie zijn Martha en Maria?",
+   "options": [
+    "Twee leerlingen uit Galilea",
+    "Familie van de hogepriester",
+    "De zussen van Lazarus"
+   ],
+   "answer": 2,
+   "exp": "Zij sturen Jezus bericht dat hun broer ziek is.",
+   "passage": {
+    "chapter": 11,
+    "from": 1,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Johannes 11",
+   "scenes": [
+    {
+     "title": "Twee dagen wachten",
+     "ref": "Johannes 11:1-16",
+     "icon": "calendar",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De zussen laten Jezus weten dat hun broer ziek is. Jezus houdt van het gezin, maar blijft nog twee dagen waar Hij is."
+      },
+      {
+       "k": "text",
+       "text": "Dan wil Hij naar Judea. De leerlingen waarschuwen: daar wilde men U stenigen."
+      },
+      {
+       "k": "text",
+       "text": "Jezus zegt dat Lazarus slaapt. Hij bedoelt dat hij gestorven is. Thomas zegt: laten wij ook gaan, om met Hem te sterven."
+      }
+     ]
+    },
+    {
+     "title": "Martha",
+     "ref": "Johannes 11:17-27",
+     "icon": "heart",
+     "place": "Bethanië",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Als Jezus aankomt, ligt Lazarus al vier dagen in het graf. Martha gaat Hem tegemoet."
+      },
+      {
+       "k": "text",
+       "text": "Ze zegt: als U hier was geweest, was mijn broer niet gestorven. Toch vertrouwt ze op Hem. Ze weet dat hij op de laatste dag zal opstaan."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 11,
+        "from": 25,
+        "to": 26
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat gelooft Martha over Jezus?",
+       "options": [
+        "Dat Hij Johannes de Doper is",
+        "Dat Hij de Christus, de Zoon van God is",
+        "Dat Hij alleen een goede dokter is"
+       ],
+       "answer": 1,
+       "reply": "Nog voor er iets bij het graf gebeurt, spreekt zij haar geloof uit."
+      }
+     ]
+    },
+    {
+     "title": "Jezus huilt",
+     "ref": "Johannes 11:28-37",
+     "icon": "water",
+     "place": "Bethanië",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ook Maria komt en valt aan zijn voeten. Ze huilt, en de mensen bij haar ook."
+      },
+      {
+       "k": "text",
+       "text": "Jezus is diep geraakt en vraagt waar het graf is."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 11,
+        "from": 35,
+        "to": 35
+       }
+      },
+      {
+       "k": "text",
+       "text": "Sommigen zien hoeveel Hij van Lazarus hield. Anderen vragen waarom Hij dit niet heeft voorkomen."
+      }
+     ]
+    },
+    {
+     "title": "Bij het graf",
+     "ref": "Johannes 11:38-44",
+     "icon": "star",
+     "place": "Bethanië",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus wil dat de steen weggaat. Martha waarschuwt voor de geur. Jezus herinnert haar eraan dat wie gelooft, Gods heerlijkheid zal zien."
+      },
+      {
+       "k": "text",
+       "text": "Hij dankt de Vader en roept hard: Lazarus, kom naar buiten."
+      },
+      {
+       "k": "text",
+       "text": "De dode komt naar buiten, nog met doeken om. Jezus zegt dat ze hem los moeten maken."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom bidt Jezus hardop bij het graf?",
+       "options": [
+        "Zodat de omstanders geloven dat de Vader Hem stuurde",
+        "Omdat de Vader Hem anders niet hoort",
+        "Zodat de priesters kunnen meebidden"
+       ],
+       "answer": 0,
+       "reply": "Hij weet dat de Vader Hem altijd hoort. Hij zegt het voor de mensen om Hem heen."
+      }
+     ]
+    },
+    {
+     "title": "Een besluit",
+     "ref": "Johannes 11:45-57",
+     "icon": "warning",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Veel mensen geloven. Anderen vertellen het aan de farizeeën. De raad vreest dat de Romeinen zullen ingrijpen."
+      },
+      {
+       "k": "text",
+       "text": "Kajafas, de hogepriester, zegt dat het beter is dat een mens sterft voor het volk. De schrijver ziet daarin een profetie."
+      },
+      {
+       "k": "text",
+       "text": "Vanaf die dag willen ze Jezus doden. Hij trekt zich terug naar Efraïm."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "Dichtbij Jeruzalem",
+   "focus": [
+    "Bethanië",
+    "Jeruzalem"
+   ],
+   "notes": {
+    "Bethanië": "Hier roept Jezus Lazarus uit het graf (11:17-44).",
+    "Jeruzalem": "De stad ligt vlakbij. Daar zijn de leiders die Hem willen doden (11:18)."
+   },
+   "tasks": [
+    {
+     "q": "Waar woonden Martha en Maria?",
+     "place": "Bethanië",
+     "exp": "Lazarus en zijn zussen kwamen uit Bethanië (11:1)."
+    },
+    {
+     "q": "Bij welke stad lag dat dorp?",
+     "place": "Jeruzalem",
+     "exp": "Bethanië lag dicht bij Jeruzalem (11:18)."
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-johannes_11_volgorde",
+   "q": "Zet Johannes 11 in de goede volgorde",
+   "items": [
+    "Jezus hoort dat Lazarus ziek is",
+    "Martha komt Jezus tegemoet",
+    "Lazarus komt uit het graf",
+    "De leiders besluiten Jezus te doden"
+   ],
+   "exp": "Het grootste teken leidt ook tot het zwaarste verzet.",
+   "passage": {
+    "chapter": 11,
+    "from": 3,
+    "to": 53
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op het verschil en de overeenkomst tussen Martha en Maria.",
+   "passages": [
+    {
+     "chapter": 11,
+     "from": 20,
+     "to": 35
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-johannes_11_huilt",
+   "kind": "Waar of onwaar",
+   "q": "Jezus blijft onbewogen als Hij Maria ziet huilen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij is diep geraakt en huilt zelf ook.",
+   "passage": {
+    "chapter": 11,
+    "from": 33,
+    "to": 35
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-johannes_11_raad",
+   "kind": "Meerkeuze",
+   "q": "Waar is de raad bang voor?",
+   "options": [
+    "Dat het Pascha niet doorgaat",
+    "Dat Lazarus weer ziek wordt",
+    "Dat de Romeinen zullen ingrijpen"
+   ],
+   "answer": 2,
+   "exp": "Als iedereen in Jezus gaat geloven, vrezen ze dat de Romeinen hun plaats en volk wegnemen.",
+   "passage": {
+    "chapter": 11,
+    "from": 48,
+    "to": 48
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-johannes_11_koppel",
+   "pairs": [
+    [
+     "Thomas",
+     "wil met Jezus meegaan"
+    ],
+    [
+     "Martha",
+     "gaat Jezus tegemoet"
+    ],
+    [
+     "Kajafas",
+     "is hogepriester"
+    ]
+   ],
+   "exp": "Drie mensen die ieder anders reageren.",
+   "passage": {
+    "chapter": 11,
+    "from": 16,
+    "to": 49
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-johannes_11_denk",
+   "kind": "Denkvraag",
+   "q": "Wat bedoelt Jezus als Hij zich de opstanding en het leven noemt?",
+   "options": [
+    "Dat niemand meer in een graf komt",
+    "Dat wie in Hem gelooft, leven heeft, ook al sterft hij",
+    "Dat alleen Lazarus blijft leven"
+   ],
+   "answer": 1,
+   "exp": "Sterven blijft bestaan, maar de dood heeft niet het laatste woord voor wie in Hem gelooft.",
+   "passage": {
+    "chapter": 11,
+    "from": 25,
+    "to": 26
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Het zevende teken",
+   "body": "Veel uitleggers zien dit als het laatste en grootste van de zeven tekenen. Lazarus krijgt zijn gewone leven terug. Het wijst vooruit naar Jezus zelf, die uit de dood opstaat."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Martha vertrouwt Jezus, ook met haar verdriet. Wat zou jij Hem in haar plaats hebben gezegd?"
+  }
+ ]
+}

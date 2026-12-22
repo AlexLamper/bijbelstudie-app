@@ -1,0 +1,32 @@
+{"title":"Verdriet wordt blijdschap","chapter":16,"book":"Johannes","steps":[
+ {"t":"info","stage":"Context","title":"Voorbereid op wat komt","body":"Jezus spreekt nog steeds met zijn leerlingen. Hij zegt eerlijk dat het moeilijk wordt, zodat zij later niet in de war raken.","facts":[{"icon":"house","label":"Synagoge","value":"Plaats waar Joden samenkomen om te bidden en te leren"},{"icon":"dove","label":"Trooster","value":"De Geest, die Jezus belooft te sturen"},{"icon":"calendar","label":"Moment","value":"Vlak voor de gevangenneming van Jezus"}]},
+ {"t":"mc","stage":"Context","id":"boek-johannes_16_context","kind":"Meerkeuze","q":"Wat is een synagoge?","options":["Een Romeinse rechtbank","Een Joodse plaats om te bidden en te leren","Een tuin buiten de stad"],"answer":1,"exp":"Uit de synagoge gezet worden betekende er niet meer bij horen (16:2).","passage":{"chapter":16,"from":1,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Johannes 16","scenes":[
+  {"title":"Een eerlijke waarschuwing","ref":"Johannes 16:1-6","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De leerlingen zullen uit de synagoge gezet worden. Sommigen zullen zelfs denken dat zij God dienen door hen te doden. Die mensen kennen de Vader niet."},
+   {"k":"text","text":"Jezus vertelt dit nu, omdat Hij weggaat. De leerlingen worden er erg verdrietig van."}]},
+  {"title":"Beter dat Ik ga","ref":"Johannes 16:7-15","icon":"dove","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Toch is zijn weggaan goed voor hen. Als Hij gaat, stuurt Hij de Trooster. Die zal de wereld overtuigen van zonde, gerechtigheid en oordeel."},
+   {"k":"text","text":"Er is nog veel te vertellen, maar dat kunnen zij nu niet dragen. De Geest zal hen in de waarheid leiden en Jezus eren."},
+   {"k":"verse","passage":{"chapter":16,"from":13,"to":13}},
+   {"k":"ask","q":"Waarom is het goed voor de leerlingen dat Jezus weggaat?","options":["Dan komt de Trooster naar hen toe","Dan kunnen zij weer gaan vissen","Dan stopt alle tegenstand meteen"],"answer":0,"reply":"Jezus zegt dat de Trooster komt als Hij gaat (16:7)."}]},
+  {"title":"Nog even","ref":"Johannes 16:16-22","icon":"question","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Jezus zegt dat zij Hem korte tijd niet zullen zien en daarna weer wel. De leerlingen vragen elkaar wat Hij bedoelt."},
+   {"k":"text","text":"Hij legt het uit met een vrouw die een kind krijgt. Eerst is er pijn. Als het kind geboren is, is er zo veel blijdschap dat de pijn niet meer telt."},
+   {"k":"verse","passage":{"chapter":16,"from":22,"to":22}},
+   {"k":"ask","q":"Wat wil Jezus met het beeld van de geboorte zeggen?","options":["Dat verdriet altijd blijft","Dat hun verdriet in blijdschap verandert","Dat zij een groot gezin krijgen"],"answer":1,"reply":"De pijn is echt, maar niet het einde. Niemand zal die blijdschap afnemen (16:20-22)."}]},
+  {"title":"Vragen aan de Vader","ref":"Johannes 16:23-28","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Zij mogen in Jezus' naam tot de Vader bidden. De Vader zelf heeft hen lief, omdat zij Jezus liefhebben en in Hem geloven."},
+   {"k":"text","text":"Jezus zegt het nu zonder beelden: Hij komt van de Vader, is in de wereld gekomen en gaat weer naar de Vader."}]},
+  {"title":"Houd moed","ref":"Johannes 16:29-33","icon":"mountain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De leerlingen zeggen dat zij het nu geloven. Jezus weet dat zij straks allemaal weg zullen vluchten en Hem alleen laten. Toch is Hij niet alleen: de Vader is bij Hem."},
+   {"k":"verse","passage":{"chapter":16,"from":33,"to":33}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-johannes_16_volgorde","q":"Zet de stappen in de goede volgorde","items":["Jezus waarschuwt voor tegenstand","Hij belooft de Trooster","Verdriet zal blijdschap worden","Hij zegt dat Hij de wereld overwonnen heeft"],"exp":"Waarschuwing (2), Trooster (7), blijdschap (20) en overwinning (33).","passage":{"chapter":16,"from":1,"to":33}},
+ {"t":"read","stage":"Lezen","wise":"Let op hoe Jezus verdriet en blijdschap naast elkaar zet.","passages":[{"chapter":16,"from":16,"to":24},{"chapter":16,"from":31,"to":33}]},
+ {"t":"mc","stage":"Begrip","id":"boek-johannes_16_geest","kind":"Meerkeuze","q":"Wat doet de Geest van de waarheid volgens Jezus?","options":["Hij spreekt alleen over zichzelf","Hij neemt alle vragen van de wereld weg","Hij leidt de leerlingen in de waarheid"],"answer":2,"exp":"De Geest leidt hen en eert Jezus (16:13-14).","passage":{"chapter":16,"from":13,"to":14}},
+ {"t":"mc","stage":"Begrip","id":"boek-johannes_16_alleen","kind":"Denkvraag","q":"Jezus zal door zijn vrienden alleen gelaten worden. Waarom zegt Hij dat Hij toch niet alleen is?","options":["Omdat de Vader bij Hem is","Omdat Pilatus Hem zal helpen","Omdat Petrus altijd bij Hem blijft"],"answer":0,"exp":"De leerlingen vluchten, maar de Vader blijft (16:32).","passage":{"chapter":16,"from":32,"to":32}},
+ {"t":"mc","stage":"Begrip","id":"boek-johannes_16_moed","kind":"Waar of onwaar","q":"Jezus zegt dat zijn leerlingen in de wereld geen moeite zullen hebben.","options":["Waar","Onwaar"],"answer":1,"exp":"Zij krijgen wel moeite, maar mogen moed houden (16:33).","passage":{"chapter":16,"from":33,"to":33}},
+ {"t":"match","stage":"Begrip","id":"boek-johannes_16_koppel","pairs":[["Synagoge","de leerlingen worden eruit gezet"],["Vrouw die baart","pijn wordt blijdschap"],["Trooster","komt als Jezus gaat"]],"exp":"Zo gebruikt Jezus ze in dit hoofdstuk (16:2, 7 en 21).","passage":{"chapter":16,"from":2,"to":21}},
+ {"t":"info","stage":"Verdieping","title":"Vrede midden in moeite","body":"Jezus belooft geen leven zonder problemen. De vrede die Hij geeft, zit in de band met Hem. Hij spreekt over zijn overwinning alsof die al behaald is, nog voordat Hij gekruisigd wordt."},
+ {"t":"reflect","stage":"Verdieping","q":"Jezus zegt eerlijk dat er moeite komt en geeft toch moed. Helpt die eerlijkheid jou? Waarom wel of niet?"}
+]}

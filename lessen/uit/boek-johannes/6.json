@@ -1,0 +1,322 @@
+{
+ "title": "Het brood dat leven geeft",
+ "chapter": 6,
+ "book": "Johannes",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Brood in Galilea",
+   "body": "Na de ruzie in Jeruzalem is Jezus bij het meer van Galilea. Een grote menigte volgt Hem, omdat ze zieken beter zagen worden.",
+   "facts": [
+    {
+     "icon": "calendar",
+     "label": "Pascha",
+     "value": "Het feest is dichtbij. Men denkt dan aan de uittocht uit Egypte"
+    },
+    {
+     "icon": "grain",
+     "label": "Manna",
+     "value": "Brood dat God in de woestijn aan Israël gaf"
+    },
+    {
+     "icon": "water",
+     "label": "Meer",
+     "value": "Het meer van Galilea, ook het meer van Tiberias genoemd"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-johannes_6_context",
+   "kind": "Meerkeuze",
+   "q": "Wat was het manna?",
+   "options": [
+    "Een offer in de tempel",
+    "Brood dat God in de woestijn gaf",
+    "Een soort vis uit het meer"
+   ],
+   "answer": 1,
+   "exp": "God voedde zijn volk in de woestijn met manna. Daarover gaat het straks.",
+   "passage": {
+    "chapter": 6,
+    "from": 31,
+    "to": 31
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Johannes 6",
+   "scenes": [
+    {
+     "title": "Vijf broden, twee vissen",
+     "ref": "Johannes 6:1-15",
+     "icon": "grain",
+     "place": "Meer van Galilea",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus zit met zijn leerlingen op een berg. Er komt een grote menigte aan. Filippus zegt dat er lang niet genoeg geld is voor brood."
+      },
+      {
+       "k": "text",
+       "text": "Andreas wijst een jongen aan met vijf gerstebroden en twee visjes. Jezus dankt en laat alles uitdelen. Ongeveer vijfduizend mannen eten genoeg."
+      },
+      {
+       "k": "text",
+       "text": "Er blijven twaalf manden over. De mensen willen Hem met geweld koning maken. Jezus trekt zich alleen terug op de berg."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet Jezus als men Hem koning wil maken?",
+       "options": [
+        "Hij gaat met hen naar Jeruzalem",
+        "Hij trekt zich alleen terug",
+        "Hij deelt nog meer brood uit"
+       ],
+       "answer": 1,
+       "reply": "Hij wil niet het soort koning worden dat zij in gedachten hebben."
+      }
+     ]
+    },
+    {
+     "title": "Over het water",
+     "ref": "Johannes 6:16-24",
+     "icon": "water",
+     "place": "Kapernaum",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "'s Avonds varen de leerlingen naar Kapernaüm. Het is donker en het stormt."
+      },
+      {
+       "k": "text",
+       "text": "Ze zien Jezus over het meer lopen en worden bang. Hij zegt: Ik ben het, wees niet bang. Snel zijn ze aan land."
+      },
+      {
+       "k": "text",
+       "text": "De volgende dag zoeken de mensen Hem en varen ook naar Kapernaüm."
+      }
+     ]
+    },
+    {
+     "title": "Het brood van het leven",
+     "ref": "Johannes 6:25-59",
+     "icon": "grain",
+     "place": "Kapernaum",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus zegt dat ze Hem zoeken omdat ze brood kregen. Zoek liever voedsel dat blijft en eeuwig leven geeft. Dat begint met geloven in Hem."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 6,
+        "from": 35,
+        "to": 35
+       }
+      },
+      {
+       "k": "text",
+       "text": "Ze mopperen: wij kennen zijn vader en moeder, hoe kan Hij uit de hemel komen? Jezus zegt dat de Vader mensen naar Hem toe trekt."
+      },
+      {
+       "k": "text",
+       "text": "Daarna zegt Hij dat je zijn vlees moet eten en zijn bloed drinken. Daarmee spreekt Hij over zijn leven dat Hij geeft voor de wereld. Christenen leggen dit verschillend uit."
+      },
+      {
+       "k": "ask",
+       "q": "Wat noemt Jezus het brood van het leven?",
+       "options": [
+        "Zichzelf",
+        "Het manna van Mozes",
+        "De broden van de jongen"
+       ],
+       "answer": 0,
+       "reply": "Het manna stilde de honger even. Jezus zegt dat Hij eeuwig leven geeft."
+      }
+     ]
+    },
+    {
+     "title": "Blijven of weggaan",
+     "ref": "Johannes 6:60-71",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Veel volgelingen vinden dit te moeilijk en gaan niet meer met Hem mee. Jezus vraagt de twaalf of zij ook willen gaan."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 6,
+        "from": 68,
+        "to": 69
+       }
+      },
+      {
+       "k": "text",
+       "text": "Jezus weet ook dat een van de twaalf Hem zal verraden. Dat is Judas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "Rond het meer",
+   "focus": [
+    "Meer van Galilea",
+    "Kapernaum"
+   ],
+   "notes": {
+    "Meer van Galilea": "Hier voedt Jezus de menigte en loopt Hij later over het water (6:1-19).",
+    "Kapernaum": "In de synagoge hier spreekt Jezus over het brood van het leven (6:59)."
+   },
+   "tasks": [
+    {
+     "q": "Waarover loopt Jezus in de nacht?",
+     "place": "Meer van Galilea",
+     "exp": "De leerlingen zien Hem over het meer komen (6:19)."
+    },
+    {
+     "q": "Waar spreekt Jezus over het brood van het leven?",
+     "place": "Kapernaum",
+     "exp": "Hij zegt dit in de synagoge van Kapernaüm (6:59)."
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-johannes_6_volgorde",
+   "q": "Zet Johannes 6 in de goede volgorde",
+   "items": [
+    "De menigte krijgt te eten",
+    "Jezus loopt over het meer",
+    "Jezus noemt zich het brood van het leven",
+    "Veel volgelingen haken af"
+   ],
+   "exp": "Eerst het teken, dan de nacht op het meer, daarna het gesprek en de keuze.",
+   "passage": {
+    "chapter": 6,
+    "from": 1,
+    "to": 66
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op wat de mensen willen, en wat Jezus hun wil geven.",
+   "passages": [
+    {
+     "chapter": 6,
+     "from": 26,
+     "to": 40
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-johannes_6_zoeken",
+   "kind": "Meerkeuze",
+   "q": "Waarom zoekt de menigte Jezus volgens Hem?",
+   "options": [
+    "Omdat ze de wet willen leren",
+    "Omdat ze brood hebben gekregen",
+    "Omdat ze Hem willen beschuldigen"
+   ],
+   "answer": 1,
+   "exp": "Ze denken vooral aan eten. Jezus wijst op voedsel dat blijft.",
+   "passage": {
+    "chapter": 6,
+    "from": 26,
+    "to": 27
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-johannes_6_petrus",
+   "kind": "Wie is het?",
+   "q": "Wie zegt namens de twaalf dat ze nergens anders heen kunnen?",
+   "options": [
+    "Filippus",
+    "Andreas",
+    "Simon Petrus"
+   ],
+   "answer": 2,
+   "exp": "Petrus zegt dat Jezus woorden heeft die eeuwig leven geven.",
+   "passage": {
+    "chapter": 6,
+    "from": 68,
+    "to": 68
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-johannes_6_koppel",
+   "pairs": [
+    [
+     "Filippus",
+     "denkt aan het geld voor brood"
+    ],
+    [
+     "Andreas",
+     "wijst de jongen aan"
+    ],
+    [
+     "Judas",
+     "zal Jezus verraden"
+    ]
+   ],
+   "exp": "Drie leerlingen die in dit hoofdstuk genoemd worden.",
+   "passage": {
+    "chapter": 6,
+    "from": 7,
+    "to": 71
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-johannes_6_geloof",
+   "kind": "Meerkeuze",
+   "q": "Wat is volgens Jezus het werk dat God vraagt?",
+   "options": [
+    "Elke dag offers brengen",
+    "Manna verzamelen",
+    "Geloven in Hem die Hij gestuurd heeft"
+   ],
+   "answer": 2,
+   "exp": "De mensen vragen wat ze moeten doen. Jezus wijst op geloven.",
+   "passage": {
+    "chapter": 6,
+    "from": 28,
+    "to": 29
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Ik ben",
+   "body": "Zeven keer zegt Jezus in dit boek wie Hij is met een beeld. Het brood van het leven is het eerste. Zoals je niet zonder eten kunt, zo geeft Hij wat een mens echt nodig heeft."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Petrus blijft, al is niet alles makkelijk te begrijpen. Wat helpt jou om door te zoeken als iets lastig is?"
+  }
+ ]
+}

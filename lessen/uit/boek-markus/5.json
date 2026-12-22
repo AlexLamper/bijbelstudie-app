@@ -1,0 +1,30 @@
+{"title":"Sterker dan alles","chapter":5,"book":"Markus","steps":[
+{"t":"info","stage":"Context","title":"Na de storm","body":"In hoofdstuk 4 gehoorzaamden wind en water aan Jezus. Nu zie je Zijn macht over kwade geesten, ziekte en zelfs de dood.","facts":[{"icon":"warning","label":"Onreine geest","value":"Een kwade macht die een mens in zijn greep heeft"},{"icon":"house","label":"Synagoge","value":"Het Joodse huis van gebed en onderwijs"},{"icon":"heal","label":"Onrein","value":"Door bloedverlies mocht een vrouw volgens de wet niet gewoon meedoen"}]},
+{"t":"mc","stage":"Context","id":"boek-markus_5_context","kind":"Meerkeuze","q":"Wat is een synagoge?","options":["Het paleis van de koning","De markt van een stad","Het Joodse huis van gebed en onderwijs"],"answer":2,"exp":"In de synagoge kwamen Joden samen om te bidden en uit de Schrift te horen. Jairus was daar een van de leiders.","passage":{"chapter":5,"from":22,"to":22}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Markus 5","scenes":[
+{"title":"De man bij de graven","ref":"Markus 5:1-13","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Aan de overkant van het meer komt een man op Jezus af. Hij leeft tussen de graven. Niemand kan hem in bedwang houden, en hij doet zichzelf pijn."},
+{"k":"text","text":"De geesten in hem noemen Jezus de Zoon van de allerhoogste God. Ze zeggen dat ze Legioen heten, omdat ze met velen zijn."},
+{"k":"text","text":"Jezus stuurt ze weg. Ze gaan in een grote kudde varkens, die van de helling in het meer stort."}]},
+{"title":"Ga naar huis","ref":"Markus 5:14-20","icon":"house","place":"Dekapolis","visual":"none","beats":[
+{"k":"text","text":"Mensen komen kijken. De man zit daar rustig, aangekleed en bij zijn verstand. Ze worden bang en vragen Jezus om weg te gaan."},
+{"k":"text","text":"De man wil met Jezus mee. Maar Jezus geeft hem een andere taak."},
+{"k":"verse","passage":{"chapter":5,"from":19,"to":19}},
+{"k":"ask","q":"Welke taak krijgt de man?","options":["Thuis vertellen wat God voor hem heeft gedaan","De varkens terugzoeken","Met de leerlingen op reis gaan"],"answer":0,"reply":"Hij gaat vertellen in het gebied Dekapolis, en de mensen verbazen zich."}]},
+{"title":"Een aanraking in de drukte","ref":"Markus 5:21-34","icon":"crowd","place":null,"visual":"none","beats":[
+{"k":"text","text":"Terug aan de andere kant smeekt Jairus, een leider van de synagoge, om hulp. Zijn dochtertje ligt op sterven. Jezus gaat mee."},
+{"k":"text","text":"Een vrouw is al twaalf jaar ziek door bloedverlies. Dokters konden niet helpen. Ze raakt van achteren de kleren van Jezus aan en is genezen."},
+{"k":"text","text":"Jezus vraagt wie Hem aanraakte. Bang komt ze naar voren en vertelt alles."},
+{"k":"verse","passage":{"chapter":5,"from":34,"to":34}}]},
+{"title":"Sta op","ref":"Markus 5:35-43","icon":"bed","place":null,"visual":"none","beats":[
+{"k":"text","text":"Dan komt het bericht dat het meisje gestorven is. Jezus zegt tegen Jairus: wees niet bang, geloof alleen."},
+{"k":"text","text":"In het huis pakt Jezus de hand van het kind en zegt dat ze moet opstaan. Meteen staat ze op en loopt. Ze is twaalf jaar oud."},
+{"k":"ask","q":"Wat vraagt Jezus aan Jairus als het slechte nieuws komt?","options":["Om dokters te halen","Niet bang zijn maar geloven","Om de menigte weg te sturen"],"answer":1,"reply":"Het lijkt te laat. Toch mag Jairus blijven vertrouwen."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-markus_5_volgorde","q":"Zet Markus 5 in de goede volgorde","items":["Een man komt uit de graven op Jezus af","Jairus vraagt Jezus om hulp","Een zieke vrouw raakt Jezus aan","Het dochtertje van Jairus staat op"],"exp":"Eerst de man bij de graven (1-20), dan Jairus (22-23), onderweg de vrouw (25-34) en daarna het meisje (35-42).","passage":{"chapter":5,"from":1,"to":43}},
+{"t":"read","stage":"Lezen","wise":"Kijk hoe Jezus stilstaat voor de vrouw, terwijl er haast is. Wat zegt Hij tegen haar?","passages":[{"chapter":5,"from":22,"to":34}]},
+{"t":"mc","stage":"Begrip","id":"boek-markus_5_vrouw","kind":"Meerkeuze","q":"Waarom raakt de vrouw de kleren van Jezus aan?","options":["Ze wil Hem tegenhouden","Ze gelooft dat ze zo beter wordt","Ze wil Hem iets vragen over de wet"],"answer":1,"exp":"Ze denkt: als ik alleen Zijn kleren aanraak, word ik genezen. Jezus noemt dat geloof.","passage":{"chapter":5,"from":28,"to":28}},
+{"t":"mc","stage":"Begrip","id":"boek-markus_5_weg","kind":"Waar of onwaar","q":"De mensen uit die streek vragen Jezus om bij hen te blijven.","options":["Waar","Onwaar"],"answer":1,"exp":"Ze zijn bang en vragen Hem juist om weg te gaan.","passage":{"chapter":5,"from":17,"to":17}},
+{"t":"mc","stage":"Begrip","id":"boek-markus_5_denk","kind":"Denkvraag","q":"Wat hebben de vrouw en Jairus met elkaar gemeen?","options":["Ze zijn allebei leider van de synagoge","Ze komen uit hetzelfde dorp als Jezus","Ze zoeken hulp bij Jezus als het hopeloos lijkt"],"answer":2,"exp":"Hij is een man met aanzien, zij een zieke vrouw. Allebei vertrouwen ze op Jezus.","passage":{"chapter":5,"from":22,"to":34}},
+{"t":"match","stage":"Begrip","id":"boek-markus_5_koppel","pairs":[["De man bij de graven","vertelt wat God deed"],["De vrouw","raakt Zijn kleren aan"],["Jairus","vraagt hulp voor zijn kind"]],"exp":"Drie mensen in nood, drie keer brengt Jezus verandering.","passage":{"chapter":5,"from":19,"to":28}},
+{"t":"info","stage":"Verdieping","title":"Twee dochters","body":"De twee verhalen zijn in elkaar gevlochten. Twaalf jaar is de vrouw ziek, twaalf jaar is het meisje oud. De vrouw noemt Jezus dochter, en Jairus smeekt voor zijn dochter. Niemand is voor Jezus te onbelangrijk."},
+{"t":"reflect","stage":"Verdieping","q":"De man moest thuis vertellen wat er gebeurd was. Waarom is juist thuis vertellen soms moeilijk?"}]}

@@ -1,0 +1,35 @@
+{"title":"Gekomen om te dienen","chapter":10,"book":"Markus","steps":[
+{"t":"info","stage":"Context","title":"Op weg naar Jeruzalem","body":"Jezus trekt naar het zuiden. Onderweg komen vragen over huwelijk, kinderen, geld en macht. Steeds draait Hij het gewone denken om.","facts":[{"icon":"road","label":"De reis","value":"Via Judea en Jericho omhoog naar Jeruzalem"},{"icon":"scroll","label":"Scheidbrief","value":"Een brief waarmee een man zijn vrouw wegstuurde"},{"icon":"crown","label":"Zoon van David","value":"Een naam voor de beloofde koning"}]},
+{"t":"mc","stage":"Context","id":"boek-markus_10_context","kind":"Meerkeuze","q":"Wat bedoelt iemand die Jezus Zoon van David noemt?","options":["Dat Jezus een herder is","Dat Jezus de beloofde koning is","Dat Jezus in het paleis woont"],"answer":1,"exp":"God had beloofd dat er een koning uit het huis van David zou komen.","passage":{"chapter":10,"from":47,"to":48}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Markus 10","scenes":[
+{"title":"Man en vrouw","ref":"Markus 10:1-12","icon":"family","place":"Judea","visual":"none","beats":[
+{"k":"text","text":"Farizeeën willen Jezus op de proef stellen. Mag een man zijn vrouw wegsturen? Mozes stond een scheidbrief toe."},
+{"k":"text","text":"Jezus zegt dat dit kwam door de hardheid van hun hart. Hij gaat terug naar het begin: God maakte man en vrouw, en die twee worden een."},
+{"k":"verse","passage":{"chapter":10,"from":9,"to":9}}]},
+{"title":"Kinderen zijn welkom","ref":"Markus 10:13-16","icon":"people","place":null,"visual":"none","beats":[
+{"k":"text","text":"Mensen brengen kinderen bij Jezus. De leerlingen willen hen tegenhouden. Jezus neemt dat heel kwalijk."},
+{"k":"text","text":"Het Koninkrijk van God moet je ontvangen als een kind, zegt Hij. Hij omarmt de kinderen en zegent hen."}]},
+{"title":"De rijke man","ref":"Markus 10:17-31","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"Een man vraagt wat hij moet doen om eeuwig leven te krijgen. Hij zegt dat hij zich aan de geboden houdt."},
+{"k":"text","text":"Jezus kijkt hem aan en heeft hem lief. Hij vraagt hem alles te verkopen, het aan armen te geven en Hem te volgen. Bedroefd gaat de man weg."},
+{"k":"text","text":"De leerlingen vragen wie er dan gered kan worden."},
+{"k":"verse","passage":{"chapter":10,"from":27,"to":27}},
+{"k":"ask","q":"Waarom gaat de man bedroefd weg?","options":["Jezus wil niet met hem praten","Hij kende de geboden niet","Hij heeft veel bezit en kan het niet loslaten"],"answer":2,"reply":"Zijn bezit houdt hem vast. Jezus zegt dat redding voor mensen onmogelijk is, maar niet voor God."}]},
+{"title":"De beste plaatsen","ref":"Markus 10:32-45","icon":"crown","place":null,"visual":"none","beats":[
+{"k":"text","text":"Voor de derde keer vertelt Jezus wat Hem wacht: veroordeling, spot, dood en opstanding."},
+{"k":"text","text":"Toch vragen Jakobus en Johannes om de ereplaatsen naast Hem. De andere tien worden boos."},
+{"k":"text","text":"Jezus zegt: heersers spelen de baas, maar zo gaat het bij jullie niet. Wie groot wil zijn, moet dienen."},
+{"k":"verse","passage":{"chapter":10,"from":45,"to":45}}]},
+{"title":"Bartimeüs","ref":"Markus 10:46-52","icon":"heal","place":"Jericho","visual":"map","beats":[
+{"k":"text","text":"Bij Jericho zit een blinde bedelaar, Bartimeüs. Hij roept om hulp. Mensen zeggen dat hij stil moet zijn, maar hij roept nog harder."},
+{"k":"text","text":"Jezus laat hem komen. Bartimeüs wil weer zien. Jezus zegt dat zijn geloof hem heeft gered. Hij ziet en volgt Jezus."},
+{"k":"ask","q":"Wat doet Bartimeüs als mensen zeggen dat hij stil moet zijn?","options":["Hij roept nog harder","Hij gaat naar huis","Hij wacht tot Jezus voorbij is"],"answer":0,"reply":"Hij laat zich niet tegenhouden. Jezus staat stil en roept hem."}]}]},
+{"t":"map","stage":"Verhaallijn","title":"Omhoog naar de stad","focus":["Jericho","Jeruzalem"],"notes":{"Jericho":"Een stad diep in het Jordaandal. Hier roept Bartimeüs om hulp (10:46).","Jeruzalem":"Het doel van de reis. Daar zal Jezus lijden, sterven en opstaan (10:33-34)."},"tasks":[{"q":"Bij welke stad zat Bartimeüs langs de weg?","place":"Jericho","exp":"Toen Jezus Jericho uitging, zat hij aan de weg (10:46)."}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-markus_10_volgorde","q":"Zet Markus 10 in de goede volgorde","items":["Jezus zegent de kinderen","Een rijke man gaat bedroefd weg","Jakobus en Johannes vragen om ereplaatsen","Bartimeüs gaat weer zien"],"exp":"Eerst de kinderen (13-16), dan de rijke man (17-22), de twee broers (35-40) en als laatste Bartimeüs (46-52).","passage":{"chapter":10,"from":13,"to":52}},
+{"t":"read","stage":"Lezen","wise":"Vergelijk de vraag van Jezus in vers 36 met die in vers 51. Wat vragen de mensen dan?","passages":[{"chapter":10,"from":35,"to":37},{"chapter":10,"from":42,"to":52}]},
+{"t":"mc","stage":"Begrip","id":"boek-markus_10_kind","kind":"Denkvraag","q":"Wat betekent het om Gods Koninkrijk te ontvangen als een kind?","options":["Nooit meer vragen stellen en alles al begrijpen","Het aannemen als een geschenk, zonder iets te kunnen eisen","Alleen geloven zolang je nog jong van jaren bent"],"answer":1,"exp":"Een kind heeft niets te bieden en laat zich geven. Zo mag je het Koninkrijk ontvangen.","passage":{"chapter":10,"from":14,"to":15}},
+{"t":"mc","stage":"Begrip","id":"boek-markus_10_dienen","kind":"Meerkeuze","q":"Waarvoor is de Zoon des mensen gekomen?","options":["Om gediend te worden door velen","Om de Romeinen te verjagen","Om te dienen en zijn leven te geven voor velen"],"answer":2,"exp":"Dit is een kernzin van Markus. Jezus dient, tot in zijn dood.","passage":{"chapter":10,"from":45,"to":45}},
+{"t":"mc","stage":"Begrip","id":"boek-markus_10_boos","kind":"Waar of onwaar","q":"De andere tien leerlingen vinden de vraag van Jakobus en Johannes prima.","options":["Waar","Onwaar"],"answer":1,"exp":"Ze nemen het de twee broers heel kwalijk. Jezus roept hen bij zich.","passage":{"chapter":10,"from":41,"to":41}},
+{"t":"match","stage":"Begrip","id":"boek-markus_10_koppel","pairs":[["De rijke man","gaat bedroefd weg"],["De zonen van Zebedeüs","vragen om een ereplaats"],["Bartimeüs","volgt Jezus op de weg"]],"exp":"Een man met veel gaat weg, een man met niets gaat mee.","passage":{"chapter":10,"from":22,"to":52}},
+{"t":"info","stage":"Verdieping","title":"Een losprijs","body":"Jezus zegt dat Hij zijn leven geeft als losprijs, de prijs om iemand vrij te kopen. Veel christenen horen hierin Jesaja 53, over de dienaar die voor velen lijdt.","passages":[{"book":"Jesaja","chapter":53,"from":11,"to":12}]},
+{"t":"reflect","stage":"Verdieping","q":"Jezus vraagt aan Bartimeüs: wat wil je dat Ik voor je doe? Wat zou jij antwoorden?"}]}

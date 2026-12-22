@@ -1,0 +1,31 @@
+{"title":"Zaad, licht en storm","chapter":4,"book":"Markus","steps":[
+{"t":"info","stage":"Context","title":"Jezus vertelt gelijkenissen","body":"In hoofdstuk 3 koos de een vóór Jezus en de ander tegen Hem. Nu legt Hij uit hoe mensen verschillend reageren. Dat doet Hij met gelijkenissen.","facts":[{"icon":"book","label":"Gelijkenis","value":"Een verhaal uit het gewone leven met een diepere betekenis"},{"icon":"grain","label":"Zaaien","value":"Een boer strooide het zaad met de hand over de akker"},{"icon":"water","label":"Plek","value":"Jezus zit in een boot, de mensen staan op de oever"}]},
+{"t":"mc","stage":"Context","id":"boek-markus_4_context","kind":"Meerkeuze","q":"Wat is een gelijkenis?","options":["Een lijst met regels uit de wet","Een verhaal uit het gewone leven met een diepere betekenis","Een lied dat in de tempel klinkt"],"answer":1,"exp":"Jezus gebruikt dingen die iedereen kent, zoals zaaien, om iets over God uit te leggen.","passage":{"chapter":4,"from":2,"to":2}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Markus 4","scenes":[
+{"title":"Een boer gaat zaaien","ref":"Markus 4:1-9","icon":"grain","place":null,"visual":"none","beats":[
+{"k":"text","text":"De menigte is zo groot dat Jezus in een boot gaat zitten. Vanaf het water vertelt Hij over een boer die zaait."},
+{"k":"text","text":"Zaad valt op de weg, en vogels eten het op. Zaad valt op rotsige grond, komt snel op en verdroogt. Zaad valt tussen distels en wordt verstikt."},
+{"k":"text","text":"Maar er valt ook zaad in goede grond. Dat geeft een grote oogst."},
+{"k":"verse","passage":{"chapter":4,"from":9,"to":9}}]},
+{"title":"Wat betekent het?","ref":"Markus 4:10-20","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"Later vragen de twaalf en anderen om uitleg. Jezus zegt: het zaad is het Woord, de boodschap van God."},
+{"k":"text","text":"De grondsoorten zijn mensen die het horen. Bij sommigen neemt de satan het meteen weg. Anderen zijn blij, maar haken af als het moeilijk wordt."},
+{"k":"text","text":"Bij weer anderen verstikken zorgen en rijkdom het Woord. De goede grond: mensen die het horen, aannemen en vrucht dragen."},
+{"k":"ask","q":"Waarom haken de mensen van de rotsige grond af?","options":["Ze hebben geen wortel en het wordt moeilijk","Ze hebben het Woord nooit gehoord","Ze zijn te rijk geworden"],"answer":0,"reply":"Ze beginnen blij. Maar zonder wortel houden ze niet vol als er tegenstand komt."}]},
+{"title":"Lamp en zaad","ref":"Markus 4:21-34","icon":"bed","place":null,"visual":"none","beats":[
+{"k":"text","text":"Een lamp zet je niet onder een bed, zegt Jezus, maar op een standaard. Wat nu verborgen is, komt aan het licht."},
+{"k":"text","text":"Het Koninkrijk van God is als zaad dat groeit terwijl de boer slaapt. Hij weet niet hoe het gebeurt."},
+{"k":"text","text":"En het is als een mosterdzaadje: heel klein, maar het wordt een grote plant waar vogels onder schuilen."},
+{"k":"ask","q":"Wat laat het mosterdzaad zien?","options":["Iets kleins kan heel groot worden","Alleen grote dingen tellen bij God","Vogels zijn slecht voor de oogst"],"answer":0,"reply":"Het begin van Gods Koninkrijk lijkt klein. Toch groeit het uit tot iets groots."}]},
+{"title":"De storm","ref":"Markus 4:35-41","icon":"water","place":null,"visual":"none","beats":[
+{"k":"text","text":"Die avond varen ze naar de overkant. Er komt een zware storm en de boot loopt vol. Jezus ligt achterin te slapen."},
+{"k":"text","text":"De leerlingen maken Hem wakker. Hij spreekt de wind en het water streng toe. Het wordt helemaal stil."},
+{"k":"verse","passage":{"chapter":4,"from":40,"to":41}}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-markus_4_volgorde","q":"Zet Markus 4 in de goede volgorde","items":["Jezus vertelt over een boer die zaait","Hij legt de gelijkenis uit","Hij vertelt over het mosterdzaad","Hij stilt de storm"],"exp":"Eerst de zaaier (1-9), dan de uitleg (10-20), het mosterdzaad (30-32) en als laatste de storm (35-41).","passage":{"chapter":4,"from":1,"to":41}},
+{"t":"read","stage":"Lezen","wise":"Let op de vier soorten grond, en daarna op de vraag die de leerlingen na de storm stellen.","passages":[{"chapter":4,"from":3,"to":8},{"chapter":4,"from":35,"to":41}]},
+{"t":"mc","stage":"Begrip","id":"boek-markus_4_zaad","kind":"Meerkeuze","q":"Wat is in de uitleg van Jezus het zaad?","options":["Het geld van rijke mensen","De leerlingen","Het Woord van God"],"answer":2,"exp":"De zaaier zaait het Woord. De grond laat zien hoe mensen het ontvangen.","passage":{"chapter":4,"from":14,"to":14}},
+{"t":"mc","stage":"Begrip","id":"boek-markus_4_storm","kind":"Waar of onwaar","q":"Als de storm begint, staat Jezus aan het roer.","options":["Waar","Onwaar"],"answer":1,"exp":"Jezus ligt achter in de boot te slapen. De leerlingen maken Hem wakker.","passage":{"chapter":4,"from":38,"to":38}},
+{"t":"mc","stage":"Begrip","id":"boek-markus_4_denk","kind":"Denkvraag","q":"Waarom zijn de leerlingen na de storm zo onder de indruk?","options":["Zelfs wind en water gehoorzamen Jezus","De boot blijkt niet beschadigd te zijn","Ze zijn sneller aan de overkant dan gedacht"],"answer":0,"exp":"Ze vragen zich af wie Hij toch is. Die vraag loopt door het hele eerste deel van Markus.","passage":{"chapter":4,"from":41,"to":41}},
+{"t":"match","stage":"Begrip","id":"boek-markus_4_koppel","pairs":[["Zaad op de weg","vogels eten het op"],["Zaad op rotsgrond","verdroogt door de zon"],["Zaad tussen distels","wordt verstikt"]],"exp":"Drie keer komt er geen vrucht. Alleen de goede grond geeft een oogst.","passage":{"chapter":4,"from":4,"to":7}},
+{"t":"info","stage":"Verdieping","title":"Een moeilijk woord van Jezus","body":"Jezus haalt woorden van Jesaja aan: mensen zien, maar begrijpen niet. Christenen leggen dit verschillend uit. Duidelijk is dat Jezus oproept om goed te luisteren.","passages":[{"book":"Jesaja","chapter":6,"from":9,"to":10}]},
+{"t":"reflect","stage":"Verdieping","q":"De goede grond hoort het Woord en neemt het aan. Wat helpt jou om echt te luisteren?"}]}

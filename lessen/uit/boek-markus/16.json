@@ -1,0 +1,27 @@
+{"title":"Het graf is leeg","chapter":16,"book":"Markus","steps":[
+{"t":"info","stage":"Context","title":"Na de sabbat","body":"Jezus is gestorven en begraven. De sabbat is voorbij. Drie vrouwen gaan naar het graf om zijn lichaam te verzorgen.","facts":[{"icon":"people","label":"De vrouwen","value":"Maria Magdalena, Maria de moeder van Jakobus, en Salome"},{"icon":"heart","label":"Specerijen","value":"Geurige middelen om een dode te eren"},{"icon":"mountain","label":"Het graf","value":"Uitgehouwen in de rots, met een grote steen ervoor"}]},
+{"t":"mc","stage":"Context","id":"boek-markus_16_context","kind":"Meerkeuze","q":"Waarom gaan de vrouwen naar het graf?","options":["Om het lichaam van Jezus te zalven","Om te kijken of Hij al is opgestaan","Om de soldaten eten te brengen"],"answer":0,"exp":"Ze verwachten een dode. Daarom nemen ze specerijen mee.","passage":{"chapter":16,"from":1,"to":1}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Markus 16","scenes":[
+{"title":"De steen is weg","ref":"Markus 16:1-5","icon":"mountain","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"Heel vroeg op de eerste dag van de week gaan de vrouwen op weg. Ze vragen zich af wie de zware steen zal wegrollen."},
+{"k":"text","text":"Dan zien ze dat de steen al weg is. In het graf zit een jongeman in een wit kleed. Ze schrikken."}]},
+{"title":"Hij is opgestaan","ref":"Markus 16:6-8","icon":"star","place":null,"visual":"none","beats":[
+{"k":"verse","passage":{"chapter":16,"from":6,"to":6}},
+{"k":"text","text":"Ze moeten de leerlingen en Petrus vertellen dat Jezus voor hen uit gaat naar Galilea. Daar zullen ze Hem zien."},
+{"k":"text","text":"De vrouwen vluchten, bevend en ontzet. Uit angst zeggen ze eerst niemand iets."},
+{"k":"ask","q":"Wie wordt apart genoemd in de boodschap voor de leerlingen?","options":["Petrus","Pilatus","Judas"],"answer":0,"reply":"Petrus had Jezus verloochend. Juist hij wordt genoemd: hij hoort er nog bij."}]},
+{"title":"Jezus verschijnt","ref":"Markus 16:9-14","icon":"people","place":null,"visual":"none","beats":[
+{"k":"text","text":"Jezus verschijnt eerst aan Maria Magdalena. Zij vertelt het, maar de anderen geloven het niet."},
+{"k":"text","text":"Ook twee die onderweg zijn, worden niet geloofd. Dan verschijnt Jezus aan de elf en verwijt hun hun ongeloof."},
+{"k":"ask","q":"Hoe reageren de anderen eerst op het bericht dat Jezus leeft?","options":["Ze vieren meteen feest","Ze geloven het niet","Ze vertellen het aan Pilatus"],"answer":1,"reply":"Het is zo onverwacht dat ze het niet kunnen aannemen."}]},
+{"title":"De wereld in","ref":"Markus 16:15-20","icon":"road","place":null,"visual":"none","beats":[
+{"k":"text","text":"Jezus stuurt hen de hele wereld in met het goede nieuws."},
+{"k":"text","text":"Hij wordt opgenomen in de hemel en zit aan de rechterhand van God. De leerlingen gaan op weg, en de Heer werkt met hen mee."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-markus_16_volgorde","q":"Zet Markus 16 in de goede volgorde","items":["De vrouwen gaan vroeg op weg","Ze zien dat de steen is weggerold","Ze horen dat Jezus is opgestaan","Ze vluchten bij het graf vandaan"],"exp":"Eerst de tocht (1-3), dan de steen (4), de boodschap (6) en daarna de vlucht (8).","passage":{"chapter":16,"from":1,"to":8}},
+{"t":"read","stage":"Lezen","wise":"Let op de angst van de vrouwen en op de boodschap die ze meekrijgen.","passages":[{"chapter":16,"from":1,"to":8}]},
+{"t":"mc","stage":"Begrip","id":"boek-markus_16_galilea","kind":"Meerkeuze","q":"Waar zullen de leerlingen Jezus zien, volgens de boodschap in het graf?","options":["In de tempel","In Galilea","Op de Olijfberg"],"answer":1,"exp":"Jezus had dit zelf al gezegd bij de laatste maaltijd: Hij gaat hen voor naar Galilea.","passage":{"chapter":16,"from":7,"to":7}},
+{"t":"mc","stage":"Begrip","id":"boek-markus_16_verwacht","kind":"Waar of onwaar","q":"De vrouwen verwachten bij het graf dat Jezus al leeft.","options":["Waar","Onwaar"],"answer":1,"exp":"Ze komen om een dode te zalven en schrikken van wat ze horen.","passage":{"chapter":16,"from":1,"to":6}},
+{"t":"mc","stage":"Begrip","id":"boek-markus_16_denk","kind":"Denkvraag","q":"Wat betekent de opstanding voor het verhaal van Markus?","options":["De dood is niet het einde, en de weg van Jezus gaat verder","De leerlingen kunnen weer gaan vissen alsof er niets gebeurd is","Het lijden van Jezus blijkt nooit echt gebeurd te zijn"],"answer":0,"exp":"De Gekruisigde leeft. Daarom wordt het goede nieuws verder verteld.","passage":{"chapter":16,"from":6,"to":7}},
+{"t":"match","stage":"Begrip","id":"boek-markus_16_koppel","pairs":[["De jongeman in het wit","zegt dat Jezus is opgestaan"],["De vrouwen","kopen specerijen"],["Petrus","wordt apart genoemd"]],"exp":"De vrouwen komen voor een dode, maar horen dat Jezus leeft. Ook voor Petrus is er een boodschap.","passage":{"chapter":16,"from":1,"to":7}},
+{"t":"info","stage":"Verdieping","title":"Het slot van Markus","body":"In enkele oude handschriften eindigt Markus bij vers 8. Over de herkomst van de verzen 9-20 denken uitleggers verschillend. Ze staan wel in de meeste Bijbels, soms met een opmerking erbij."},
+{"t":"reflect","stage":"Verdieping","q":"Je hebt heel Markus gelezen. Wie is Jezus volgens dit boek, als je het in je eigen woorden zegt?"}]}

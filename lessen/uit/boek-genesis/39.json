@@ -1,0 +1,311 @@
+{
+ "title": "Jozef bij Potifar",
+ "chapter": 39,
+ "book": "Genesis",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Slaaf in Egypte",
+   "body": "Na het verhaal over Juda gaan we terug naar Jozef. Zijn broers hebben hem verkocht. In Egypte koopt Potifar hem. Potifar werkt voor de farao en is de baas van zijn lijfwacht.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Potifar",
+     "value": "Een hoge dienaar van de farao"
+    },
+    {
+     "icon": "house",
+     "label": "Slaaf",
+     "value": "Iemand die eigendom is van een ander en voor hem moet werken"
+    },
+    {
+     "icon": "road",
+     "label": "Egypte",
+     "value": "Ver van huis en van zijn vader Jakob"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-genesis_39_context",
+   "kind": "Meerkeuze",
+   "q": "Hoe komt Jozef in het huis van Potifar?",
+   "options": [
+    "Potifar koopt hem van de Ismaëlieten",
+    "Jozef gaat er zelf werk zoeken",
+    "De farao geeft hem als cadeau"
+   ],
+   "answer": 0,
+   "exp": "De Ismaëlieten brengen Jozef naar Egypte en daar koopt Potifar hem (39:1).",
+   "passage": {
+    "chapter": 39,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Genesis 39",
+   "scenes": [
+    {
+     "title": "De HEER is met Jozef",
+     "ref": "Genesis 39:1-6",
+     "icon": "house",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jozef is ver van huis, maar de HEER is met hem. Wat hij doet, lukt. Potifar ziet dat ook."
+      },
+      {
+       "k": "text",
+       "text": "Potifar geeft Jozef de leiding over zijn hele huis en alles wat hij heeft."
+      },
+      {
+       "k": "text",
+       "text": "Vanaf dat moment zegent God het huis van de Egyptenaar, om Jozef."
+      },
+      {
+       "k": "ask",
+       "q": "Waaraan merkt Potifar dat de HEER met Jozef is?",
+       "options": [
+        "Jozef vertelt hem zijn dromen",
+        "Alles wat Jozef doet, gaat goed",
+        "Jozef weigert te werken op de rustdag"
+       ],
+       "answer": 1,
+       "reply": "Potifar ziet dat Jozefs werk slaagt en vertrouwt hem daarom alles toe."
+      }
+     ]
+    },
+    {
+     "title": "Jozef zegt nee",
+     "ref": "Genesis 39:7-10",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De vrouw van Potifar wil dat Jozef met haar naar bed gaat. Jozef weigert."
+      },
+      {
+       "k": "text",
+       "text": "Zijn heer heeft hem alles toevertrouwd, behalve haar, want zij is zijn vrouw."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 39,
+        "from": 9,
+        "to": 9
+       }
+      },
+      {
+       "k": "text",
+       "text": "Ze blijft het dag na dag vragen, maar Jozef luistert niet naar haar."
+      }
+     ]
+    },
+    {
+     "title": "Een valse beschuldiging",
+     "ref": "Genesis 39:11-18",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Op een dag is er niemand anders in huis. Ze grijpt Jozef bij zijn kleed. Hij laat het kleed in haar hand en vlucht naar buiten."
+      },
+      {
+       "k": "text",
+       "text": "Dan roept ze het personeel en zegt dat Jozef haar heeft lastiggevallen. Als bewijs bewaart ze zijn kleed. Aan haar man vertelt ze hetzelfde."
+      },
+      {
+       "k": "ask",
+       "q": "Wat gebruikt de vrouw als bewijs?",
+       "options": [
+        "Een brief van Jozef",
+        "Het woord van een knecht",
+        "Het kleed van Jozef"
+       ],
+       "answer": 2,
+       "reply": "Het kleed bleef in haar hand toen Jozef vluchtte. Nu gebruikt ze het tegen hem."
+      }
+     ]
+    },
+    {
+     "title": "In de gevangenis",
+     "ref": "Genesis 39:19-23",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Potifar wordt woedend en zet Jozef in de gevangenis waar de gevangenen van de koning zitten."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 39,
+        "from": 21,
+        "to": 21
+       }
+      },
+      {
+       "k": "text",
+       "text": "De leider van de gevangenis geeft Jozef de zorg over alle gevangenen. Ook daar lukt wat hij doet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-genesis_39_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Jozef krijgt de leiding in huis",
+    "Jozef weigert de vrouw van Potifar",
+    "Zij beschuldigt hem met zijn kleed",
+    "Jozef komt in de gevangenis"
+   ],
+   "exp": "Eerst de leiding (4), dan de weigering (8), de beschuldiging (16-18) en de gevangenis (20).",
+   "passage": {
+    "chapter": 39,
+    "from": 4,
+    "to": 20
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op hoe vaak er staat dat de HEER met Jozef is, in het huis en in de gevangenis.",
+   "passages": [
+    {
+     "chapter": 39,
+     "from": 2,
+     "to": 9
+    },
+    {
+     "chapter": 39,
+     "from": 19,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_39_waarom",
+   "kind": "Meerkeuze",
+   "q": "Waarom weigert Jozef?",
+   "options": [
+    "Het zou onrecht zijn tegen zijn heer en zonde tegen God",
+    "Hij is bang voor de andere knechten",
+    "Hij wil snel terug naar Kanaän"
+   ],
+   "answer": 0,
+   "exp": "Jozef noemt het vertrouwen van zijn heer en zegt dat het zonde tegen God is (39:8-9).",
+   "passage": {
+    "chapter": 39,
+    "from": 8,
+    "to": 9
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_39_waar",
+   "kind": "Waar of onwaar",
+   "q": "Omdat Jozef het goede doet, gaat alles voor hem meteen goed.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Jozef doet het goede en komt toch onschuldig in de gevangenis (39:20). God is daar wel met hem.",
+   "passage": {
+    "chapter": 39,
+    "from": 20,
+    "to": 21
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-genesis_39_koppel",
+   "pairs": [
+    [
+     "Potifar",
+     "geeft Jozef de leiding over zijn huis"
+    ],
+    [
+     "De vrouw van Potifar",
+     "beschuldigt Jozef valselijk"
+    ],
+    [
+     "De leider van de gevangenis",
+     "vertrouwt Jozef de gevangenen toe"
+    ]
+   ],
+   "exp": "Zie vers 4, vers 14-18 en vers 22.",
+   "passage": {
+    "chapter": 39,
+    "from": 4,
+    "to": 22
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_39_gevangenis",
+   "kind": "Denkvraag",
+   "q": "Wat blijft in de gevangenis hetzelfde als in het huis van Potifar?",
+   "options": [
+    "Jozef is daar de baas van de farao",
+    "De HEER is met Jozef en hij krijgt vertrouwen",
+    "Jozef mag naar huis wanneer hij wil"
+   ],
+   "answer": 1,
+   "exp": "Ook gevangen is Jozef niet alleen. De HEER is met hem en de leider vertrouwt hem veel toe (39:21-23).",
+   "passage": {
+    "chapter": 39,
+    "from": 21,
+    "to": 23
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Met hem, niet zonder moeite",
+   "body": "Vier keer klinkt in dit hoofdstuk dat de HEER met Jozef is: aan het begin in het huis en aan het eind in de gevangenis. Gods nabijheid betekent hier niet dat Jozef geen onrecht meemaakt. Het betekent dat hij er niet alleen voor staat."
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Stefanus vertelt over Jozef",
+   "body": "In het Nieuwe Testament kijkt Stefanus terug op Jozef. Ook hij zegt dat God met Jozef was, en dat God hem redde uit zijn moeilijkheden.",
+   "passages": [
+    {
+     "book": "Handelingen",
+     "chapter": 7,
+     "from": 9,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Jozef blijft trouw, ook als niemand het ziet en het hem veel kost. Waar zou jij eerlijk willen blijven, ook als dat iets kost?"
+  }
+ ]
+}

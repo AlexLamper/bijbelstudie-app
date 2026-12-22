@@ -1,0 +1,33 @@
+{"title":"Een nieuwe naam","chapter":17,"book":"Genesis","steps":[
+ {"t":"info","stage":"Context","title":"Dertien jaar later","body":"Ismaël is geboren uit Hagar. Daarna gaan er jaren voorbij. Abram is nu heel oud, en Sarai heeft nog steeds geen kind. Dan verschijnt de HEER opnieuw.","facts":[
+  {"icon":"hand","label":"Verbond","value":"De plechtige belofte van God, die al in hoofdstuk 15 begon"},
+  {"icon":"scroll","label":"Besnijdenis","value":"Het wegsnijden van de voorhuid bij mannen en jongens"}]},
+ {"t":"mc","stage":"Context","id":"boek-genesis_17_context","kind":"Meerkeuze","q":"Welk kind heeft Abram aan het begin van dit hoofdstuk?","options":["Izak, de zoon van Sarai","Ismaël, de zoon van Hagar","Nog helemaal geen kind"],"answer":1,"exp":"In hoofdstuk 16 is Ismaël geboren. Izak is er nog niet.","passage":{"chapter":16,"from":15,"to":15}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Genesis 17","scenes":[
+  {"title":"Vader van veel volken","ref":"Genesis 17:1-8","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De HEER verschijnt en noemt zich God, de Almachtige. Abram moet met Hem leven en oprecht zijn."},
+   {"k":"text","text":"Abram buigt diep neer. God belooft dat hij de vader van veel volken wordt."},
+   {"k":"verse","passage":{"chapter":17,"from":5,"to":5}},
+   {"k":"text","text":"Abram heet voortaan Abraham. God belooft hem en zijn nakomelingen het land Kanaän. Hij wil hun God zijn."},
+   {"k":"ask","q":"Waarom krijgt Abram een nieuwe naam?","options":["Omdat hij de vader van veel volken zal worden","Omdat hij naar een ander land verhuist","Omdat Ismaël dat graag wil"],"answer":0,"reply":"De nieuwe naam draagt de belofte. Iedere keer dat iemand hem noemt, klinkt die mee."}]},
+  {"title":"Het teken","ref":"Genesis 17:9-14","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Ook Abraham en zijn nakomelingen krijgen een opdracht. Alle mannen en jongens moeten besneden worden."},
+   {"k":"text","text":"Een jongetje wordt besneden als hij acht dagen oud is. Dat geldt ook voor de knechten in huis."},
+   {"k":"text","text":"Zo is aan hun lichaam te zien dat ze bij Gods verbond horen."}]},
+  {"title":"Sara en Izak","ref":"Genesis 17:15-22","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Ook Sarai krijgt een nieuwe naam: Sara. God zal haar zegenen en haar een zoon geven."},
+   {"k":"text","text":"Abraham valt neer en lacht. Kan een man van honderd en een vrouw van negentig nog een kind krijgen?"},
+   {"k":"text","text":"God houdt vol: Sara krijgt een zoon en hij moet Izak heten. Met hem gaat het verbond verder."},
+   {"k":"text","text":"God zegent ook Ismaël en belooft dat hij een groot volk wordt."},
+   {"k":"ask","q":"Met wie zal God zijn verbond voortzetten?","options":["Met Lot en zijn dochters","Met Izak, de zoon van Sara","Alleen met de knechten van Abraham"],"answer":1,"reply":"Izak is nog niet geboren. Toch noemt God al zijn naam en de tijd van zijn komst."}]},
+  {"title":"Abraham doet het","ref":"Genesis 17:23-27","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nog dezelfde dag doet Abraham wat God gezegd heeft."},
+   {"k":"text","text":"Hij, Ismaël en alle mannen van zijn huis worden besneden."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-genesis_17_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Abram krijgt de naam Abraham","God geeft de besnijdenis als teken","God belooft Sara een zoon","Abraham en zijn huis worden besneden"],"exp":"Eerst de naam (5), dan het teken (10), de belofte voor Sara (16) en de uitvoering (23).","passage":{"chapter":17,"from":5,"to":23}},
+ {"t":"read","stage":"Lezen","wise":"Let op hoe vaak God zegt wat Hij zal doen.","passages":[{"chapter":17,"from":1,"to":8},{"chapter":17,"from":15,"to":22}]},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_17_lach","kind":"Meerkeuze","q":"Waarom lacht Abraham?","options":["Een kind op zijn leeftijd lijkt onmogelijk","Hij vindt de naam Izak vreemd","Hij is blij dat Ismaël vertrekt"],"answer":0,"exp":"Abraham en Sara zijn heel oud. Menselijk gezien kan het niet meer.","passage":{"chapter":17,"from":17,"to":17}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_17_waar","kind":"Waar of onwaar","q":"Ismaël krijgt geen enkele zegen van God.","options":["Waar","Onwaar"],"answer":1,"exp":"God zegent Ismaël en zal hem tot een groot volk maken. Het verbond gaat wel met Izak verder.","passage":{"chapter":17,"from":20,"to":21}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_17_teken","kind":"Denkvraag","q":"Wat is het doel van de besnijdenis in dit hoofdstuk?","options":["Een straf voor het lachen van Abraham","Een teken dat iemand bij het verbond hoort","Een manier om sterker te worden"],"answer":1,"exp":"God noemt het zelf een teken van het verbond tussen Hem en Abrahams familie.","passage":{"chapter":17,"from":11,"to":11}},
+ {"t":"match","stage":"Begrip","id":"boek-genesis_17_koppel","pairs":[["Abraham","vader van veel volken"],["Sara","zal een zoon krijgen"],["Ismaël","zal een groot volk worden"]],"exp":"Abraham (5), Sara (16) en Ismaël (20).","passage":{"chapter":17,"from":5,"to":20}},
+ {"t":"info","stage":"Verdieping","title":"Teken van geloof","body":"Paulus komt hierop terug. Abraham gold al als rechtvaardig voordat hij besneden werd. Volgens Paulus is de besnijdenis een zegel dat dat bevestigt.","passages":[{"book":"Romeinen","chapter":4,"from":9,"to":12}]},
+ {"t":"reflect","stage":"Verdieping","q":"Abraham en Sara krijgen een naam die bij de belofte past. Wat betekent jouw naam voor jou?"}]}

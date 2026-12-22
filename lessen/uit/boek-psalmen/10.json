@@ -1,0 +1,291 @@
+{
+ "title": "Waarom zo ver weg?",
+ "chapter": 10,
+ "book": "Psalmen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Klagen over onrecht",
+   "body": "De dichter ziet hoe een slechte mens zwakken uitbuit, en God lijkt niets te doen. Hij zegt dat eerlijk tegen God.",
+   "facts": [
+    {
+     "icon": "question",
+     "label": "Kernvraag",
+     "value": "Waarom blijft God op afstand?"
+    },
+    {
+     "icon": "people",
+     "label": "Slachtoffers",
+     "value": "De arme, de wees en de verdrukte"
+    },
+    {
+     "icon": "warning",
+     "label": "Dader",
+     "value": "Iemand die trots is en doet alsof God niet telt"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-psalmen_10_context",
+   "kind": "Denkvraag",
+   "q": "Wat voor soort lied is Psalm 10 vooral?",
+   "options": [
+    "Een klacht over onrecht",
+    "Een lijst van regels",
+    "Een lied voor een bruiloft"
+   ],
+   "answer": 0,
+   "exp": "De psalm begint met waarom-vragen over onrecht.",
+   "passage": {
+    "chapter": 10,
+    "from": 1,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Psalm 10",
+   "scenes": [
+    {
+     "title": "Een open vraag",
+     "ref": "Psalm 10:1",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 10,
+        "from": 1,
+        "to": 1
+       }
+      },
+      {
+       "k": "text",
+       "text": "Zo begint het gebed, zonder inleiding. De dichter voelt dat God ver weg staat juist nu het nodig is."
+      },
+      {
+       "k": "text",
+       "text": "De Bijbel bewaart die vraag. Je mag haar aan God stellen."
+      }
+     ]
+    },
+    {
+     "title": "Het portret van de trotse",
+     "ref": "Psalm 10:2-7",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De dichter beschrijft de dader: hij schept op, steekt zijn neus omhoog en denkt dat er geen God is die hem ziet."
+      },
+      {
+       "k": "text",
+       "text": "Hij zegt bij zichzelf: mij kan niets gebeuren. Zijn mond zit vol vloek en bedrog."
+      },
+      {
+       "k": "ask",
+       "q": "Wat denkt de trotse man over zijn toekomst?",
+       "options": [
+        "Dat hij spoedig arm zal worden",
+        "Dat hem nooit iets zal overkomen",
+        "Dat hij God moet gehoorzamen"
+       ],
+       "answer": 1,
+       "reply": "Zijn zekerheid komt voort uit het idee dat niemand hem rekenschap vraagt."
+      }
+     ]
+    },
+    {
+     "title": "Op de loer",
+     "ref": "Psalm 10:8-11",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu volgt een angstig beeld: hij ligt op de loer als een leeuw in zijn schuilplaats."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 10,
+        "from": 9,
+        "to": 9
+       }
+      },
+      {
+       "k": "text",
+       "text": "Hij grijpt de zwakke en denkt: God is het vergeten, Hij kijkt niet."
+      }
+     ]
+    },
+    {
+     "title": "Sta op, HEER",
+     "ref": "Psalm 10:12-15",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De dichter antwoordt daarop: God, U ziet het wel."
+      },
+      {
+       "k": "text",
+       "text": "Hij vraagt God de macht van de boze te breken. De arme mag zich aan God toevertrouwen, en de wees heeft in Hem een helper."
+      },
+      {
+       "k": "ask",
+       "q": "Wat zegt de dichter tegenover de gedachte dat God niet kijkt?",
+       "options": [
+        "God heeft het te druk",
+        "God ziet het verdriet wel",
+        "God kijkt alleen naar koningen"
+       ],
+       "answer": 1,
+       "reply": "Dat is het keerpunt: U ziet het immers."
+      }
+     ]
+    },
+    {
+     "title": "Koning voor altijd",
+     "ref": "Psalm 10:16-18",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het slot kijkt verder dan de dader. De HEER is Koning voor altijd."
+      },
+      {
+       "k": "text",
+       "text": "Hij hoort het verlangen van de zachtmoedigen en doet recht aan de wees en de verdrukte."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees de psalm en let op wat de slechte man denkt en wat de dichter daartegenover zet.",
+   "passages": [
+    {
+     "chapter": 10,
+     "from": 1,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_10_wie",
+   "kind": "Meerkeuze",
+   "q": "Voor wie komt de dichter in deze psalm vooral op?",
+   "options": [
+    "Voor de arme en de wees",
+    "Voor de soldaten van de koning",
+    "Voor rijke handelaren"
+   ],
+   "answer": 0,
+   "exp": "Steeds gaat het om wie zich niet zelf kan verdedigen.",
+   "passage": {
+    "chapter": 10,
+    "from": 14,
+    "to": 18
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_10_waar",
+   "kind": "Waar of onwaar",
+   "q": "De dichter verzwijgt zijn vragen en doet alsof alles goed gaat.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij begint meteen met twee keer waarom.",
+   "passage": {
+    "chapter": 10,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_10_keer",
+   "kind": "Denkvraag",
+   "q": "Wat verandert er door het gebed, in de woorden van de psalm zelf?",
+   "options": [
+    "Van lofzang naar boosheid op de wees",
+    "Van rust naar twijfel over Gods bestaan",
+    "Van vragen naar vertrouwen dat God hoort"
+   ],
+   "answer": 2,
+   "exp": "Aan het slot zegt de dichter dat de HEER het verlangen gehoord heeft.",
+   "passage": {
+    "chapter": 10,
+    "from": 16,
+    "to": 18
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-psalmen_10_koppel",
+   "pairs": [
+    [
+     "Leeuw in zijn hol",
+     "de boze op de loer"
+    ],
+    [
+     "Wees",
+     "heeft God als helper"
+    ],
+    [
+     "Koning",
+     "de HEER regeert voor altijd"
+    ]
+   ],
+   "exp": "De woorden komen uit vers 9, 14 en 16.",
+   "passage": {
+    "chapter": 10,
+    "from": 9,
+    "to": 16
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Woorden die Paulus aanhaalt",
+   "body": "Paulus gebruikt de woorden over een mond vol vloek. Hij verbindt ze met andere teksten om te zeggen dat alle mensen Gods genade nodig hebben.",
+   "passages": [
+    {
+     "book": "Romeinen",
+     "chapter": 3,
+     "from": 14,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Welk onrecht zou jij eerlijk aan God willen voorleggen?"
+  }
+ ]
+}

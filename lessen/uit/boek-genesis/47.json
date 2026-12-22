@@ -1,0 +1,297 @@
+{
+ "title": "Wonen in Gosen",
+ "chapter": 47,
+ "book": "Genesis",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een nieuw thuis in de honger",
+   "body": "De familie van Jakob is in Egypte aangekomen. De honger is nog niet voorbij. Jozef moet voor zijn familie zorgen en ook voor heel Egypte.",
+   "facts": [
+    {
+     "icon": "house",
+     "label": "Gosen",
+     "value": "Goed gebied in Egypte, met weiden voor het vee"
+    },
+    {
+     "icon": "crown",
+     "label": "Farao",
+     "value": "De koning van Egypte"
+    },
+    {
+     "icon": "grain",
+     "label": "Zaad",
+     "value": "Korrels om te zaaien voor een nieuwe oogst"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-genesis_47_context",
+   "kind": "Meerkeuze",
+   "q": "Welk werk doen de broers van Jozef?",
+   "options": [
+    "Ze zijn bakker",
+    "Ze zijn soldaat",
+    "Ze zijn schaapherder"
+   ],
+   "answer": 2,
+   "exp": "Ze vertellen de farao dat ze schaapherders zijn, net als hun vaders (47:3).",
+   "passage": {
+    "chapter": 47,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Genesis 47",
+   "scenes": [
+    {
+     "title": "Bij de farao",
+     "ref": "Genesis 47:1-6",
+     "icon": "crown",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jozef meldt dat zijn familie in Gosen is. Vijf van zijn broers komen bij de farao."
+      },
+      {
+       "k": "text",
+       "text": "Ze zeggen dat ze schaapherders zijn en dat er in Kanaän geen weide meer is. Ze vragen of ze in Gosen mogen wonen."
+      },
+      {
+       "k": "text",
+       "text": "De farao vindt het goed. Ze krijgen het beste van het land."
+      }
+     ]
+    },
+    {
+     "title": "Jakob zegent de koning",
+     "ref": "Genesis 47:7-12",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jozef brengt ook zijn vader bij de farao. Jakob zegent de farao."
+      },
+      {
+       "k": "text",
+       "text": "De farao vraagt hoe oud hij is. Jakob zegt dat zijn leven moeilijk was en korter dan dat van zijn vaderen."
+      },
+      {
+       "k": "text",
+       "text": "Jozef geeft zijn familie een plek om te wonen en zorgt voor brood."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet de oude Jakob bij de machtige farao?",
+       "options": [
+        "Hij zegent hem",
+        "Hij vraagt hem om goud",
+        "Hij zwijgt de hele tijd"
+       ],
+       "answer": 0,
+       "reply": "Een arme vreemdeling zegent de koning. Jakob doet dat bij het komen en bij het weggaan."
+      }
+     ]
+    },
+    {
+     "title": "De honger houdt aan",
+     "ref": "Genesis 47:13-26",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het brood raakt op. De Egyptenaren betalen eerst met geld en daarna met hun vee."
+      },
+      {
+       "k": "text",
+       "text": "Ten slotte bieden ze hun land en zichzelf aan. Jozef koopt het land voor de farao, behalve dat van de priesters."
+      },
+      {
+       "k": "text",
+       "text": "Hij geeft hun zaad. Van elke oogst gaat voortaan een vijfde naar de farao."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 47,
+        "from": 25,
+        "to": 25
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat zeggen de mensen tegen Jozef?",
+       "options": [
+        "Dat ze naar Kanaän willen",
+        "Dat hij hun leven heeft gered",
+        "Dat hij geen zaad mag geven"
+       ],
+       "answer": 1,
+       "reply": "Zij zijn dankbaar, al hebben ze veel moeten afstaan."
+      }
+     ]
+    },
+    {
+     "title": "Begraaf mij bij mijn vaderen",
+     "ref": "Genesis 47:27-31",
+     "icon": "heart",
+     "place": "Gosen",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Israël woont in Gosen en de familie wordt groot."
+      },
+      {
+       "k": "text",
+       "text": "Als Jakob voelt dat hij gaat sterven, roept hij Jozef. Hij wil niet in Egypte begraven worden."
+      },
+      {
+       "k": "text",
+       "text": "Jozef zweert dat hij zijn vader bij de vaderen zal begraven."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-genesis_47_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "De broers spreken met de farao",
+    "Jakob zegent de farao",
+    "De mensen verkopen hun land",
+    "Jozef zweert aan zijn vader"
+   ],
+   "exp": "Eerst de broers (3-4), dan Jakob (7), het land (20) en de eed (31).",
+   "passage": {
+    "chapter": 47,
+    "from": 3,
+    "to": 31
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op wat Jakob doet bij de farao en wat hij aan Jozef vraagt.",
+   "passages": [
+    {
+     "chapter": 47,
+     "from": 7,
+     "to": 12
+    },
+    {
+     "chapter": 47,
+     "from": 27,
+     "to": 31
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_47_graf",
+   "kind": "Meerkeuze",
+   "q": "Waarom wil Jakob niet in Egypte begraven worden?",
+   "options": [
+    "Egypte heeft geen graven",
+    "De farao verbiedt het",
+    "Hij wil bij zijn vaderen liggen"
+   ],
+   "answer": 2,
+   "exp": "Zijn familie heeft een graf in Kanaän, het beloofde land (47:30).",
+   "passage": {
+    "chapter": 47,
+    "from": 29,
+    "to": 30
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_47_waar",
+   "kind": "Waar of onwaar",
+   "q": "De familie van Jakob sterft in Egypte bijna uit van de honger.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Jozef zorgt voor hen, en ze worden juist talrijk (47:12, 27).",
+   "passage": {
+    "chapter": 47,
+    "from": 12,
+    "to": 27
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-genesis_47_koppel",
+   "pairs": [
+    [
+     "Geld en vee",
+     "betaling voor brood"
+    ],
+    [
+     "Een vijfde van de oogst",
+     "deel voor de farao"
+    ],
+    [
+     "De priesters",
+     "houden hun eigen land"
+    ]
+   ],
+   "exp": "Zie vers 14-17, vers 24 en vers 22.",
+   "passage": {
+    "chapter": 47,
+    "from": 14,
+    "to": 24
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_47_denk",
+   "kind": "Denkvraag",
+   "q": "Wat laat de vraag van Jakob over zijn graf zien?",
+   "options": [
+    "Hij blijft uitzien naar het land van de belofte",
+    "Hij is zijn zonen vergeten",
+    "Hij wil Egypte voor zijn familie houden"
+   ],
+   "answer": 0,
+   "exp": "Ook in een goed land als Gosen blijft Kanaän voor Jakob de plek die bij zijn familie hoort.",
+   "passage": {
+    "chapter": 47,
+    "from": 29,
+    "to": 30
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Hard of wijs?",
+   "body": "Jozefs aanpak redt levens, maar geeft de farao ook veel macht. Lezers wegen dat verschillend. Het hoofdstuk zelf vertelt dat de mensen zeggen dat hij hun leven heeft gered."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Jakob zegt eerlijk dat zijn leven moeilijk was, en zegent toch een ander. Wat kun jij een ander toewensen, ook in een zware tijd?"
+  }
+ ]
+}

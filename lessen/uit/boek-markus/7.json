@@ -1,0 +1,33 @@
+{"title":"Wat van binnen komt","chapter":7,"book":"Markus","steps":[
+{"t":"info","stage":"Context","title":"Over schone handen","body":"Weer komen farizeeën en schriftgeleerden kritisch kijken, nu uit Jeruzalem. Het gaat over wassen voor het eten. Dat ging niet om hygiëne, maar om rein zijn voor God.","facts":[{"icon":"water","label":"Rein","value":"Geschikt om voor God te verschijnen"},{"icon":"scroll","label":"Overlevering","value":"Regels van eerdere leraren, naast de wet van Mozes"},{"icon":"people","label":"Niet-Joden","value":"Werden door veel Joden als onrein gezien"}]},
+{"t":"mc","stage":"Context","id":"boek-markus_7_context","kind":"Meerkeuze","q":"Waarom wasten de farizeeën hun handen voor het eten?","options":["Omdat de Romeinen dat verplichtten","Om rein te zijn volgens hun overlevering","Omdat water toen heilig was verklaard door Herodes"],"answer":1,"exp":"Ze hielden zich aan regels van eerdere leraren. Zo wilden ze rein blijven voor God.","passage":{"chapter":7,"from":3,"to":4}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Markus 7","scenes":[
+{"title":"Ongewassen handen","ref":"Markus 7:1-8","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"De leiders zien dat sommige leerlingen eten zonder eerst hun handen te wassen. Ze vragen Jezus waarom."},
+{"k":"text","text":"Jezus haalt de profeet Jesaja aan: dit volk eert God met woorden, maar hun hart is ver weg."},
+{"k":"text","text":"Hij zegt dat ze Gods gebod loslaten en vasthouden aan regels van mensen."}]},
+{"title":"Een slimme uitweg","ref":"Markus 7:9-13","icon":"family","place":null,"visual":"none","beats":[
+{"k":"text","text":"Jezus geeft een voorbeeld. God zegt: eer je vader en moeder."},
+{"k":"text","text":"Maar iemand kon zijn geld korban noemen, een gave aan God. Dan hoefde hij zijn ouders er niet meer mee te helpen."},
+{"k":"ask","q":"Wat vindt Jezus verkeerd aan die korban-regel?","options":["Een regel van mensen zet Gods gebod opzij","Er wordt te weinig geld aan de tempel gegeven","Ouders krijgen te veel van hun kinderen"],"answer":0,"reply":"Het klinkt vroom. Maar de ouders blijven zonder hulp, en dat wil God niet."}]},
+{"title":"Het hart","ref":"Markus 7:14-23","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"Jezus roept de mensen bij zich. Niet wat van buiten in je gaat maakt je onrein, maar wat uit je naar buiten komt."},
+{"k":"text","text":"Thuis legt Hij het uit: eten komt in je buik, niet in je hart."},
+{"k":"verse","passage":{"chapter":7,"from":20,"to":21}},
+{"k":"ask","q":"Waar komt volgens Jezus het kwaad vandaan?","options":["Uit verkeerd eten","Uit het hart van de mens","Uit ongewassen bekers"],"answer":1,"reply":"Slechte gedachten en daden beginnen van binnen. Water wast die niet weg."}]},
+{"title":"Een moeder houdt vol","ref":"Markus 7:24-30","icon":"pray","place":"Tyrus","visual":"map","beats":[
+{"k":"text","text":"Jezus gaat naar de streek van Tyrus. Een vrouw die niet Joods is, smeekt Hem haar dochter van een kwade geest te bevrijden."},
+{"k":"text","text":"Jezus zegt dat eerst de kinderen moeten eten, daarmee bedoelt Hij Israël. Zij antwoordt: ook de hondjes onder de tafel eten de kruimels."},
+{"k":"text","text":"Om dat antwoord zegt Jezus dat de geest uit haar dochter weg is. Thuis vindt ze het kind genezen."}]},
+{"title":"Ga open","ref":"Markus 7:31-37","icon":"heal","place":"Dekapolis","visual":"none","beats":[
+{"k":"text","text":"Bij het meer brengen mensen een man die doof is en moeilijk spreekt. Jezus neemt hem apart en raakt zijn oren en tong aan."},
+{"k":"text","text":"Hij kijkt naar de hemel, zucht en zegt: word geopend. De man hoort en praat gewoon. De mensen zijn diep verbaasd."}]}]},
+{"t":"map","stage":"Verhaallijn","title":"Jezus gaat de grens over","focus":["Tyrus","Dekapolis"],"notes":{"Tyrus":"Een havenstad buiten Israël. Hier smeekt de moeder om hulp (7:24-30).","Dekapolis":"Een gebied met vooral niet-Joodse steden. Jezus reist erdoor op weg naar het meer (7:31)."},"tasks":[{"q":"In welke streek vroeg de moeder om hulp voor haar dochter?","place":"Tyrus","exp":"Jezus was in de streek van Tyrus (7:24)."}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-markus_7_volgorde","q":"Zet Markus 7 in de goede volgorde","items":["De leiders vragen naar ongewassen handen","Jezus zegt dat het kwaad uit het hart komt","Een moeder vraagt hulp voor haar dochter","Een dove man kan weer horen"],"exp":"Eerst de vraag (1-5), dan het hart (14-23), de moeder (24-30) en de dove man (31-37).","passage":{"chapter":7,"from":1,"to":37}},
+{"t":"read","stage":"Lezen","wise":"Kijk hoe de vrouw doorgaat als het eerste antwoord geen ja lijkt. Wat zegt ze precies?","passages":[{"chapter":7,"from":14,"to":15},{"chapter":7,"from":24,"to":30}]},
+{"t":"mc","stage":"Begrip","id":"boek-markus_7_vrouw","kind":"Waar of onwaar","q":"De vrouw uit de streek van Tyrus is een Joodse vrouw.","options":["Waar","Onwaar"],"answer":1,"exp":"Ze is een Griekse vrouw, geboren in Syrofenicië. Toch helpt Jezus haar.","passage":{"chapter":7,"from":26,"to":26}},
+{"t":"mc","stage":"Begrip","id":"boek-markus_7_woorden","kind":"Meerkeuze","q":"Wat bedoelde Jesaja met een volk dat God met de lippen eert?","options":["Ze zingen te zacht","Ze bidden in een vreemde taal","Hun woorden zijn vroom, maar hun hart is ver weg"],"answer":2,"exp":"Het gaat God niet alleen om mooie woorden of goede vormen, maar om het hart.","passage":{"chapter":7,"from":6,"to":7}},
+{"t":"mc","stage":"Begrip","id":"boek-markus_7_denk","kind":"Denkvraag","q":"Wat laten de verhalen over de moeder en de dove man zien?","options":["Dat Jezus ook helpt buiten de grenzen van Israël","Dat Jezus niet meer in Galilea wil komen","Dat alleen Joden genezen worden"],"answer":0,"exp":"Na de vraag over rein en onrein gaat Jezus juist naar gebieden waar veel niet-Joden wonen.","passage":{"chapter":7,"from":24,"to":37}},
+{"t":"match","stage":"Begrip","id":"boek-markus_7_koppel","pairs":[["De farizeeën","vragen naar handen wassen"],["De Griekse vrouw","praat over kruimels"],["De dove man","gaat weer horen"]],"exp":"Van een strijdvraag over reinheid naar hulp aan mensen die daarbuiten vielen.","passage":{"chapter":7,"from":5,"to":35}},
+{"t":"info","stage":"Verdieping","title":"Alles goed gedaan","body":"De mensen zeggen dat Jezus doven laat horen en stommen laat spreken. Jesaja had beschreven dat zoiets gebeurt als God zijn volk komt redden. Veel uitleggers denken dat Markus daaraan wil herinneren.","passages":[{"book":"Jesaja","chapter":35,"from":5,"to":6}]},
+{"t":"reflect","stage":"Verdieping","q":"Jezus kijkt naar het hart en niet alleen naar de buitenkant. Waar let jij zelf het eerst op bij anderen?"}]}

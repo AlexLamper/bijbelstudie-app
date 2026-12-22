@@ -1,0 +1,41 @@
+{"title":"Jozef en zijn dromen","chapter":37,"book":"Genesis","steps":[
+ {"t":"info","stage":"Context","title":"Een nieuw hoofdpersoon","body":"Jakob, ook Israël genoemd, woont in Kanaän. Nu komt zijn zoon Jozef naar voren, het eerste kind van Rachel. De spanning in het grote gezin loopt hoog op.","facts":[
+  {"icon":"people","label":"Jozef","value":"Een zoon van zeventien jaar die de schapen hoedt"},
+  {"icon":"family","label":"De broers","value":"Zonen van Jakob bij verschillende moeders"},
+  {"icon":"bed","label":"Dromen","value":"In Genesis kunnen dromen iets over de toekomst zeggen"}]},
+ {"t":"outline","stage":"Context","title":"Waar ben je in het boek?","body":"Hier begint het laatste deel van Genesis. Het volgt vooral Jozef.","current":3,"parts":[
+  {"icon":"water","title":"Oergeschiedenis","range":"1-11","desc":"Schepping, zondvloed en de toren van Babel."},
+  {"icon":"star","title":"Abraham","range":"12-25","desc":"God roept Abraham en belooft hem land en nakomelingen."},
+  {"icon":"family","title":"Izak en Jakob","range":"25-36","desc":"Twee broers, een vlucht, een thuiskomst en twaalf zonen."},
+  {"icon":"crown","title":"Jozef","range":"37-50","desc":"Van slaaf tot onderkoning van Egypte."}]},
+ {"t":"mc","stage":"Context","id":"boek-genesis_37_context","kind":"Meerkeuze","q":"Wie is de moeder van Jozef?","options":["Lea","Rachel","Rebekka"],"answer":1,"exp":"Jozef is de eerste zoon van Rachel, de vrouw van wie Jakob veel hield.","passage":{"chapter":37,"from":3,"to":3}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Genesis 37","scenes":[
+  {"title":"De lieveling","ref":"Genesis 37:1-4","icon":"heart","place":"Dal van Hebron","visual":"none","beats":[
+   {"k":"text","text":"Jozef brengt zijn vader slechte berichten over zijn broers."},
+   {"k":"text","text":"Israël houdt meer van Jozef dan van zijn andere zonen. Hij geeft hem een bijzonder, mooi kleed."},
+   {"k":"text","text":"De broers zien dat. Ze gaan Jozef haten en kunnen niet meer vriendelijk met hem praten."}]},
+  {"title":"Twee dromen","ref":"Genesis 37:5-11","icon":"bed","place":"Dal van Hebron","visual":"none","beats":[
+   {"k":"text","text":"Jozef droomt dat de korenbundels van zijn broers buigen voor zijn bundel. Hij vertelt het hun."},
+   {"k":"text","text":"Dan droomt hij dat de zon, de maan en elf sterren voor hem buigen. Ook zijn vader bestraft hem, maar onthoudt het wel."},
+   {"k":"ask","q":"Wat hebben de twee dromen met elkaar gemeen?","options":["Anderen buigen voor Jozef","Jozef raakt zijn kleed kwijt","Er komt een grote overstroming"],"answer":0,"reply":"De broers begrijpen het goed: zou hij over hen gaan regeren? Hun haat wordt nog groter."}]},
+  {"title":"Daar komt de dromer","ref":"Genesis 37:12-24","icon":"warning","place":"Dothan","visual":"none","beats":[
+   {"k":"text","text":"De broers hoeden de kudde ver van huis. Jakob stuurt Jozef om te kijken hoe het gaat. Jozef vindt hen bij Dothan."},
+   {"k":"text","text":"Ze zien hem aankomen en willen hem doden. Ruben houdt dat tegen. Hij stelt voor Jozef in een put te gooien, om hem later te redden."},
+   {"k":"text","text":"Ze trekken Jozef het mooie kleed uit en gooien hem in een lege put zonder water."},
+   {"k":"ask","q":"Wat wil Ruben eigenlijk?","options":["Jozef later redden en bij zijn vader brengen","Jozef zelf aan kooplieden verkopen","Het kleed voor zichzelf houden"],"answer":0,"reply":"Ruben durft niet openlijk tegen zijn broers in te gaan, maar wil Jozefs leven sparen."}]},
+  {"title":"Verkocht","ref":"Genesis 37:25-36","icon":"road","place":"Egypte","visual":"none","beats":[
+   {"k":"text","text":"Terwijl de broers eten, komen er kooplieden langs op weg naar Egypte. Juda stelt voor Jozef te verkopen in plaats van te doden. Zo gebeurt het."},
+   {"k":"text","text":"De broers dopen het kleed in geitenbloed en laten het aan hun vader zien. Jakob denkt dat een wild dier Jozef heeft gedood."},
+   {"k":"verse","passage":{"chapter":37,"from":34,"to":35}},
+   {"k":"text","text":"Ondertussen wordt Jozef in Egypte verkocht aan Potifar, een dienaar van de farao."}]}]},
+ {"t":"map","stage":"Verhaallijn","title":"Van huis naar Egypte","focus":["Dal van Hebron","Sichem","Dothan","Egypte"],"notes":{"Dal van Hebron":"Hiervandaan stuurt Jakob zijn zoon op weg (37:14).","Sichem":"Daar zoekt Jozef eerst zijn broers (37:14).","Dothan":"Hier vindt hij hen en wordt hij in de put gegooid (37:17-24).","Egypte":"Hier wordt Jozef als slaaf verkocht (37:36)."},"tasks":[
+  {"q":"Waar vindt Jozef zijn broers?","place":"Dothan","exp":"Een man vertelt dat ze naar Dothan zijn gegaan, en daar vindt Jozef hen (37:17)."},
+  {"q":"Waar komt Jozef uiteindelijk terecht?","place":"Egypte","exp":"De kooplieden brengen Jozef naar Egypte (37:28, 36)."}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-genesis_37_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Jozef vertelt zijn dromen","Jakob stuurt Jozef naar zijn broers","Jozef wordt in een put gegooid","Jakob ziet het kleed met bloed"],"exp":"Eerst de dromen (5-9), dan de opdracht (13), de put (24) en het kleed (32-33).","passage":{"chapter":37,"from":5,"to":33}},
+ {"t":"read","stage":"Lezen","wise":"Let op wat de broers zeggen over de dromen, en wat ze denken daarmee te bereiken.","passages":[{"chapter":37,"from":3,"to":11},{"chapter":37,"from":18,"to":28}]},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_37_haat","kind":"Meerkeuze","q":"Waarom haten de broers Jozef?","options":["Hij werkt nooit mee met de kudde","Hun vader trekt hem voor en hij vertelt zijn dromen","Hij wil met zijn moeder naar Egypte"],"answer":1,"exp":"De voorkeur van hun vader en de dromen maken de haat steeds groter (37:4, 8).","passage":{"chapter":37,"from":4,"to":8}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_37_kleed","kind":"Denkvraag","q":"Waarom doet het bedrog met het kleed aan Jakobs eigen leven denken?","options":["Ook hij misleidde zijn vader met kleren en een geit","Ook hij werd vroeger in een put gegooid","Ook hij droomde over korenbundels"],"answer":0,"exp":"In hoofdstuk 27 bedroog Jakob Izak met de kleren van Ezau en vellen van geiten. Nu wordt hijzelf misleid.","passage":{"chapter":37,"from":31,"to":33}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_37_waar","kind":"Waar of onwaar","q":"Jakob weet dat zijn zonen Jozef hebben verkocht.","options":["Waar","Onwaar"],"answer":1,"exp":"Jakob denkt dat een wild dier Jozef heeft verscheurd (37:33).","passage":{"chapter":37,"from":33,"to":33}},
+ {"t":"match","stage":"Begrip","id":"boek-genesis_37_koppel","pairs":[["Ruben","wil Jozef redden"],["Juda","stelt voor hem te verkopen"],["Potifar","koopt Jozef in Egypte"]],"exp":"Dit staat in de verzen 22, 26-27 en 36.","passage":{"chapter":37,"from":22,"to":36}},
+ {"t":"info","stage":"Verdieping","title":"Het verhaal is nog niet af","body":"God wordt in dit hoofdstuk niet genoemd als handelende. Later, in de toespraak van Stefanus, klinkt dat God met Jozef was, ook nadat zijn broers hem hadden verkocht.","passages":[{"book":"Handelingen","chapter":7,"from":9,"to":10}]},
+ {"t":"reflect","stage":"Verdieping","q":"Voortrekken en jaloezie breken dit gezin open. Waar zie jij hoe jaloezie iets kapot kan maken?"}]}

@@ -1,0 +1,29 @@
+{"title":"De vloed komt","chapter":7,"book":"Genesis","steps":[
+ {"t":"info","stage":"Context","title":"De ark is klaar","body":"God heeft Noach laten weten dat er een vloed komt. Noach heeft gedaan wat God zei. Nu is het tijd om naar binnen te gaan.","facts":[{"icon":"house","label":"Ark","value":"Het grote schip dat Noach bouwde"},{"icon":"pray","label":"Reine dieren","value":"Dieren die onder meer voor offers gebruikt mochten worden"},{"icon":"warning","label":"Oordeel","value":"God straft het kwaad en het geweld"}]},
+ {"t":"mc","stage":"Context","id":"boek-genesis_7_context","kind":"Meerkeuze","q":"Waarom komt de vloed?","options":["Omdat de aarde vol kwaad en geweld is","Omdat er te weinig water is","Omdat Noach een reis wil maken"],"answer":0,"exp":"Dat vertelde het vorige hoofdstuk (6:11-13).","passage":{"chapter":7,"from":1,"to":1}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Genesis 7","scenes":[
+  {"title":"Ga in de ark","ref":"Genesis 7:1-5","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De HEER zegt dat Noach met zijn hele gezin de ark in moet gaan. Hij heeft gezien dat Noach rechtvaardig voor Hem is."},
+   {"k":"text","text":"Van de reine dieren en vogels gaan er meer mee dan van de andere dieren. Zo blijft het leven op aarde bewaard."},
+   {"k":"text","text":"Over een week begint de regen. Noach doet wat de HEER zegt."}]},
+  {"title":"Naar binnen","ref":"Genesis 7:6-16","icon":"family","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Noach gaat de ark in met zijn vrouw, zijn zonen en hun vrouwen. De dieren komen twee aan twee naar hem toe."},
+   {"k":"text","text":"Dan breekt het water van beneden los en de hemel gaat open. Het regent veertig dagen en nachten."},
+   {"k":"verse","passage":{"chapter":7,"from":16,"to":16}},
+   {"k":"ask","q":"Wie sluit de ark achter Noach?","options":["Noach zelf","De HEER","Zijn zoon Sem"],"answer":1,"reply":"God zelf doet de deur achter hem dicht (7:16)."}]},
+  {"title":"Het water stijgt","ref":"Genesis 7:17-20","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het water wordt steeds hoger en tilt de ark van de grond. De ark drijft."},
+   {"k":"text","text":"Ten slotte staan zelfs de hoge bergen onder water. Over de omvang van de vloed denken uitleggers verschillend."},
+   {"k":"ask","q":"Wat gebeurt er met de ark als het water stijgt?","options":["Zij komt los en drijft op het water","Zij zinkt meteen naar de bodem","Zij blijft vast op de grond staan"],"answer":0,"reply":"Wat voor anderen de ondergang is, draagt Noach en zijn gezin (7:17-18)."}]},
+  {"title":"Alleen de ark blijft","ref":"Genesis 7:21-24","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Alles wat op het droge leeft en ademt, sterft: mensen en dieren."},
+   {"k":"text","text":"Alleen Noach en wie bij hem in de ark zijn, blijven over. Het water staat nog lang hoog."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-genesis_7_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["God roept Noach de ark in","De dieren komen naar Noach","De deur gaat dicht","De bergen raken onder water"],"exp":"Opdracht (1), dieren (8-9), deur (16) en bergen (19-20).","passage":{"chapter":7,"from":1,"to":20}},
+ {"t":"read","stage":"Lezen","wise":"Let erop wie in dit hoofdstuk het initiatief neemt.","passages":[{"chapter":7,"from":1,"to":5},{"chapter":7,"from":11,"to":24}]},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_7_gehoor","kind":"Meerkeuze","q":"Hoe reageert Noach op Gods opdracht?","options":["Hij stelt het uit","Hij doet wat de HEER zegt","Hij stuurt zijn zonen alleen"],"answer":1,"exp":"Er staat dat hij alles deed zoals geboden (7:5).","passage":{"chapter":7,"from":5,"to":5}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_7_water","kind":"Meerkeuze","q":"Waar komt het water van de vloed vandaan?","options":["Van beneden en uit de hemel","Alleen uit een grote rivier","Uit de vaten die Noach vulde"],"answer":0,"exp":"De bronnen breken open en het regent (7:11-12).","passage":{"chapter":7,"from":11,"to":12}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_7_deur","kind":"Denkvraag","q":"Wat laat het sluiten van de deur door de HEER zien?","options":["God zorgt zelf voor de veiligheid van Noach","God vertrouwt Noach niet in de ark","God wil dat Noach snel weer naar buiten gaat"],"answer":0,"exp":"Noach is binnen veilig, en God is het die daarvoor zorgt (7:16).","passage":{"chapter":7,"from":16,"to":16}},
+ {"t":"match","stage":"Begrip","id":"boek-genesis_7_koppel","pairs":[["Noach","gaat met zijn gezin naar binnen"],["De dieren","komen twee aan twee"],["De ark","drijft op het water"]],"exp":"Zo verloopt de vloed (7:7, 9 en 18).","passage":{"chapter":7,"from":7,"to":18}},
+ {"t":"info","stage":"Verdieping","title":"Jezus noemt Noach","body":"Jezus spreekt over de dagen van Noach. De mensen leefden gewoon door en merkten niets tot de vloed kwam. Hij gebruikt dat om op te roepen waakzaam te zijn.","passages":[{"book":"Mattheüs","chapter":24,"from":37,"to":39}]},
+ {"t":"reflect","stage":"Verdieping","q":"Dit is een zwaar verhaal over oordeel en redding. Welke vraag roept het bij jou op?"}
+]}

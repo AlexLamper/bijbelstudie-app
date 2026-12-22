@@ -1,0 +1,322 @@
+{
+ "title": "Twee wegen",
+ "chapter": 1,
+ "book": "Psalmen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "De deur van het psalmboek",
+   "body": "Psalmen zijn liederen en gebeden van Israël. Psalm 1 begint niet met een gebed, maar met een les over twee manieren van leven.",
+   "facts": [
+    {
+     "icon": "pen",
+     "label": "Schrijvers",
+     "value": "Meerdere dichters, zoals David, Asaf en de zonen van Korach"
+    },
+    {
+     "icon": "people",
+     "label": "Voor wie",
+     "value": "Israël zong en bad ze, later ook de kerk"
+    },
+    {
+     "icon": "calendar",
+     "label": "Tijd",
+     "value": "Ontstaan over vele eeuwen en pas later verzameld"
+    },
+    {
+     "icon": "book",
+     "label": "Stijl",
+     "value": "Poëzie, met veel beelden en zinnen die elkaar aanvullen"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Vijf boeken in een boek",
+   "body": "Het psalmboek heeft vijf delen. Je staat aan het begin van deel 1.",
+   "current": 0,
+   "parts": [
+    {
+     "icon": "road",
+     "title": "Boek I",
+     "range": "1-41",
+     "desc": "Vooral liederen van David."
+    },
+    {
+     "icon": "crown",
+     "title": "Boek II",
+     "range": "42-72",
+     "desc": "Korach en David, met aan het eind een gebed voor de koning."
+    },
+    {
+     "icon": "question",
+     "title": "Boek III",
+     "range": "73-89",
+     "desc": "Donkere psalmen van Asaf en Korach."
+    },
+    {
+     "icon": "mountain",
+     "title": "Boek IV",
+     "range": "90-106",
+     "desc": "De HEER is Koning."
+    },
+    {
+     "icon": "star",
+     "title": "Boek V",
+     "range": "107-150",
+     "desc": "Liederen voor onderweg en veel lof."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-psalmen_1_context",
+   "kind": "Meerkeuze",
+   "q": "Waarmee begint het boek Psalmen?",
+   "options": [
+    "Met een les over twee manieren van leven",
+    "Met een lijst van alle dichters",
+    "Met een verslag van een grote veldslag"
+   ],
+   "answer": 0,
+   "exp": "Psalm 1 zet twee wegen naast elkaar, als een ingang tot het hele boek.",
+   "passage": {
+    "chapter": 1,
+    "from": 1,
+    "to": 6
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Psalm 1",
+   "scenes": [
+    {
+     "title": "Waar je niet bij gaat staan",
+     "ref": "Psalm 1:1",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De psalm noemt iemand gelukkig. Eerst hoor je wat deze mens niet doet."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 1,
+        "to": 1
+       }
+      },
+      {
+       "k": "text",
+       "text": "Let op de drie houdingen: meelopen, blijven staan en gaan zitten. Zo raak je steeds vaster bij mensen die niets van God willen weten."
+      }
+     ]
+    },
+    {
+     "title": "Vreugde in de wet",
+     "ref": "Psalm 1:2",
+     "icon": "book",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Daarna hoor je wat deze mens wel doet: hij is blij met de wet van de HEER."
+      },
+      {
+       "k": "text",
+       "text": "Met de wet is Gods onderwijs bedoeld. Hij denkt er dag en nacht over na."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet de gelukkige mens met de wet van de HEER?",
+       "options": [
+        "Hij gebruikt die om anderen te straffen",
+        "Hij bewaart die veilig in een kist",
+        "Hij is er blij mee en denkt erover na"
+       ],
+       "answer": 2,
+       "reply": "Het gaat niet om een plicht alleen. De dichter spreekt over vreugde."
+      }
+     ]
+    },
+    {
+     "title": "Een boom bij het water",
+     "ref": "Psalm 1:3",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 3,
+        "to": 3
+       }
+      },
+      {
+       "k": "text",
+       "text": "Een boom bij water heeft altijd te drinken. Daarom draagt hij vrucht op de goede tijd en blijft zijn blad groen."
+      },
+      {
+       "k": "text",
+       "text": "Vrucht komt niet elke dag. Het beeld gaat over een leven dat stevig staat en op zijn tijd iets oplevert."
+      }
+     ]
+    },
+    {
+     "title": "Kaf in de wind",
+     "ref": "Psalm 1:4-6",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De goddelozen, mensen die zonder God leven, zijn heel anders. Zij lijken op kaf."
+      },
+      {
+       "k": "text",
+       "text": "Kaf is het lege omhulsel van graan. Een beetje wind blaast het weg."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is het verschil tussen de boom en het kaf?",
+       "options": [
+        "De boom is oud, het kaf is nog jong",
+        "De boom is stevig, het kaf waait weg",
+        "De boom is van een boer, het kaf niet"
+       ],
+       "answer": 1,
+       "reply": "De boom heeft wortels en water. Kaf heeft niets dat het vasthoudt."
+      },
+      {
+       "k": "text",
+       "text": "Aan het slot staat dat de HEER de weg van de rechtvaardigen kent. De andere weg loopt dood."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees de psalm in zijn geheel. Let op het verschil tussen de twee beelden.",
+   "passages": [
+    {
+     "chapter": 1,
+     "from": 1,
+     "to": 6
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_1_boom",
+   "kind": "Meerkeuze",
+   "q": "Waarom blijft het blad van de boom groen?",
+   "options": [
+    "Omdat de boom bij water staat",
+    "Omdat de winter nooit komt",
+    "Omdat iemand hem elke dag snoeit"
+   ],
+   "answer": 0,
+   "exp": "De boom is geplant aan waterbeken. Daar haalt hij zijn kracht.",
+   "passage": {
+    "chapter": 1,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_1_waar",
+   "kind": "Waar of onwaar",
+   "q": "Volgens de psalm kent de HEER de weg van de rechtvaardigen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Dat staat in het slotvers. Kennen is hier meer dan weten: Hij zorgt ervoor.",
+   "passage": {
+    "chapter": 1,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_1_kern",
+   "kind": "Denkvraag",
+   "q": "Waarom zou dit lied vooraan in het psalmboek staan?",
+   "options": [
+    "Het is de oudste psalm die er bestaat",
+    "Het nodigt uit om eerst te luisteren naar God",
+    "Het is de kortste en dus het makkelijkst"
+   ],
+   "answer": 1,
+   "exp": "De psalm wijst op de vreugde van Gods onderwijs. Zo kun je ook de andere psalmen lezen.",
+   "passage": {
+    "chapter": 1,
+    "from": 1,
+    "to": 2
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-psalmen_1_koppel",
+   "pairs": [
+    [
+     "Boom bij water",
+     "stevig en vruchtbaar"
+    ],
+    [
+     "Kaf",
+     "licht en zonder houvast"
+    ],
+    [
+     "Wet van de HEER",
+     "onderwijs om over na te denken"
+    ]
+   ],
+   "exp": "De psalm werkt met tegenstellingen: de boom (3) en het kaf (4), met Gods wet als bron (2).",
+   "passage": {
+    "chapter": 1,
+    "from": 2,
+    "to": 4
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Dag en nacht",
+   "body": "Dezelfde woorden over dag en nacht nadenken over de wet klinken ook tegen Jozua, als hij Mozes opvolgt. Zo'n leven met Gods woorden was voor Israël heel belangrijk.",
+   "passages": [
+    {
+     "book": "Jozua",
+     "chapter": 1,
+     "from": 8,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Waar haal jij je voeding uit, zoals de boom zijn water?"
+  }
+ ]
+}

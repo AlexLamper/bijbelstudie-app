@@ -1,0 +1,31 @@
+{"title":"Ontbijt aan het meer","chapter":21,"book":"Johannes","steps":[
+ {"t":"info","stage":"Context","title":"Terug in Galilea","body":"Jezus is opgestaan en heeft zich al aan de leerlingen laten zien. Nu zijn enkelen weer in Galilea, bij het meer. Petrus heeft eerder drie keer gezegd dat hij niet bij Jezus hoorde.","facts":[{"icon":"water","label":"Zee van Tiberias","value":"Een andere naam voor het Meer van Galilea"},{"icon":"fish","label":"Vissen","value":"Vissers werkten vaak in de nacht"},{"icon":"people","label":"Petrus","value":"Een van de eerste leerlingen van Jezus"}]},
+ {"t":"mc","stage":"Context","id":"boek-johannes_21_context","kind":"Meerkeuze","q":"Wat had Petrus gedaan voordat Jezus stierf?","options":["Hij had gezegd dat hij niet bij Jezus hoorde","Hij had Jezus aan de soldaten verkocht","Hij had het opschrift op het kruis gezet"],"answer":0,"exp":"Dit is belangrijk voor het gesprek aan het eind van het boek (18:17-27).","passage":{"chapter":21,"from":15,"to":17}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Johannes 21","scenes":[
+  {"title":"Een nacht zonder vangst","ref":"Johannes 21:1-6","icon":"fish","place":"Meer van Galilea","visual":"map","mapPlaces":[],"beats":[
+   {"k":"text","text":"Petrus gaat vissen en zes anderen gaan mee. De hele nacht vangen zij niets."},
+   {"k":"text","text":"In de ochtend staat Jezus op de oever, maar zij herkennen Hem niet. Hij zegt dat zij het net aan de rechterkant moeten uitgooien."},
+   {"k":"text","text":"Dan zit er zo veel vis in dat zij het net niet omhoog krijgen."}]},
+  {"title":"Het is de Heer","ref":"Johannes 21:7-14","icon":"food","place":"Meer van Galilea","visual":"none","beats":[
+   {"k":"text","text":"De leerling die Jezus liefhad, herkent Hem. Petrus doet zijn bovenkleed aan en springt in het water. De anderen komen met de boot."},
+   {"k":"text","text":"Op het land brandt al een vuurtje met vis en brood. Het net is vol grote vissen, maar het scheurt niet."},
+   {"k":"text","text":"Jezus nodigt hen uit om te eten en geeft hun brood en vis. Het is de derde keer dat Hij na zijn opstanding aan de leerlingen verschijnt."},
+   {"k":"ask","q":"Wat vinden de leerlingen als zij aan land komen?","options":["Een leeg strand zonder iets","Een vuur met vis en brood","Soldaten die hen opwachten"],"answer":1,"reply":"Jezus heeft al voor een maaltijd gezorgd (21:9)."}]},
+  {"title":"Drie keer een vraag","ref":"Johannes 21:15-19","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Na het eten vraagt Jezus aan Petrus of hij Hem liefheeft. Hij vraagt dat drie keer. De derde keer wordt Petrus bedroefd."},
+   {"k":"text","text":"Elke keer krijgt Petrus een taak: zorgen voor de lammeren en schapen van Jezus. Daarmee bedoelt Jezus de mensen die bij Hem horen."},
+   {"k":"text","text":"Jezus zegt ook dat Petrus later geleid zal worden waar hij niet wil. Zo zal hij met zijn dood God eren. Dan zegt Jezus: volg Mij."},
+   {"k":"ask","q":"Wat krijgt Petrus na zijn antwoorden van Jezus?","options":["Een verbod om nog te vissen","Een nieuwe boot en een groter net","De taak om voor Jezus' mensen te zorgen"],"answer":2,"reply":"Jezus vertrouwt hem zijn schapen toe, ook na zijn falen (21:15-17)."}]},
+  {"title":"Volg jij Mij","ref":"Johannes 21:20-25","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Petrus ziet de andere leerling en vraagt hoe het met hem zal gaan. Jezus zegt dat dat niet Petrus' zaak is. Petrus moet zelf volgen."},
+   {"k":"text","text":"Later dacht men dat die leerling niet zou sterven. Het boek zegt dat Jezus dat niet gezegd had."},
+   {"k":"text","text":"Aan het slot staat dat deze leerling getuigt van wat hij zag, en dat Jezus nog veel meer gedaan heeft."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-johannes_21_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["De leerlingen vangen de hele nacht niets","Het net raakt vol met vis","Zij eten met Jezus","Jezus vraagt Petrus naar zijn liefde"],"exp":"Nacht (3), volle net (6), maaltijd (12-13) en gesprek (15).","passage":{"chapter":21,"from":1,"to":17}},
+ {"t":"read","stage":"Lezen","wise":"Let bij het gesprek op wat Jezus niet doet: Hij verwijt Petrus niets.","passages":[{"chapter":21,"from":4,"to":19}]},
+ {"t":"mc","stage":"Begrip","id":"boek-johannes_21_herken","kind":"Meerkeuze","q":"Wie herkent Jezus als eerste op de oever?","options":["Thomas","De leerling die Jezus liefhad","Nathanaël"],"answer":1,"exp":"Hij zegt het tegen Petrus (21:7).","passage":{"chapter":21,"from":7,"to":7}},
+ {"t":"mc","stage":"Begrip","id":"boek-johannes_21_drie","kind":"Denkvraag","q":"Veel lezers leggen een verband met de drie vragen. Waarmee?","options":["Met de drie keer dat Petrus Jezus ontkende","Met de drie talen op het bord bij het kruis","Met de drie dagen dat Petrus ging vissen"],"answer":0,"exp":"Drie keer ontkennen, drie keer liefde uitspreken. Zo krijgt Petrus een nieuwe start.","passage":{"chapter":21,"from":15,"to":17}},
+ {"t":"mc","stage":"Begrip","id":"boek-johannes_21_ander","kind":"Waar of onwaar","q":"Jezus zegt dat de andere leerling nooit zal sterven.","options":["Waar","Onwaar"],"answer":1,"exp":"Dat werd later gedacht, maar Jezus had het niet gezegd (21:23).","passage":{"chapter":21,"from":23,"to":23}},
+ {"t":"match","stage":"Begrip","id":"boek-johannes_21_koppel","pairs":[["Petrus","springt in het water"],["De geliefde leerling","zegt dat het de Heer is"],["Jezus","geeft brood en vis"]],"exp":"Zo gaat het aan het meer (21:7 en 13).","passage":{"chapter":21,"from":7,"to":13}},
+ {"t":"info","stage":"Verdieping","title":"Een nieuw begin","body":"Ook bij de roeping van Petrus vertelt Lukas over een nacht zonder vangst en daarna een vol net. Toen zei Jezus dat Petrus mensen zou vangen. Na zijn falen klinkt opnieuw een roep om te volgen.","passages":[{"book":"Lukas","chapter":5,"from":4,"to":11}]},
+ {"t":"reflect","stage":"Verdieping","q":"Petrus krijgt na zijn falen weer een taak. Wat zegt dat jou over opnieuw beginnen?"}
+]}

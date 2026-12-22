@@ -1,0 +1,341 @@
+{
+ "title": "De voetwassing",
+ "chapter": 13,
+ "book": "Johannes",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "De laatste avond",
+   "body": "Jezus spreekt niet meer tot de menigte, maar tot zijn eigen leerlingen. Ze eten samen, vlak voor het Pascha.",
+   "facts": [
+    {
+     "icon": "road",
+     "label": "Stoffige wegen",
+     "value": "Mensen liepen op sandalen, dus voeten werden vuil"
+    },
+    {
+     "icon": "water",
+     "label": "Voeten wassen",
+     "value": "Nederig werk, meestal voor een knecht of slaaf"
+    },
+    {
+     "icon": "food",
+     "label": "Aanliggen",
+     "value": "Men at vaak liggend rond een lage tafel"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Waar ben je in het boek?",
+   "body": "Hier begint het afscheid van Jezus, dat doorloopt tot en met hoofdstuk 17.",
+   "current": 2,
+   "parts": [
+    {
+     "icon": "star",
+     "title": "Proloog",
+     "range": "1",
+     "desc": "Het Woord dat mens wordt, en Johannes de Doper."
+    },
+    {
+     "icon": "water",
+     "title": "Boek der tekenen",
+     "range": "2-12",
+     "desc": "Zeven tekenen en de gesprekken eromheen."
+    },
+    {
+     "icon": "house",
+     "title": "Afscheid",
+     "range": "13-17",
+     "desc": "Jezus spreekt met zijn leerlingen en bidt."
+    },
+    {
+     "icon": "cross",
+     "title": "Lijden en opstanding",
+     "range": "18-21",
+     "desc": "Proces, kruis, het lege graf en daarna."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-johannes_13_context",
+   "kind": "Meerkeuze",
+   "q": "Wie waste gewoonlijk de voeten van gasten?",
+   "options": [
+    "De belangrijkste gast",
+    "Een knecht of slaaf",
+    "De hogepriester"
+   ],
+   "answer": 1,
+   "exp": "Het was nederig werk. Daarom is het zo opvallend wat Jezus doet.",
+   "passage": {
+    "chapter": 13,
+    "from": 4,
+    "to": 5
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Johannes 13",
+   "scenes": [
+    {
+     "title": "De Meester knielt",
+     "ref": "Johannes 13:1-11",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus weet dat zijn uur gekomen is. Hij heeft de zijnen lief tot het einde."
+      },
+      {
+       "k": "text",
+       "text": "Onder de maaltijd staat Hij op, doet een doek om en begint de voeten van de leerlingen te wassen."
+      },
+      {
+       "k": "text",
+       "text": "Petrus wil dat niet. Jezus zegt dat hij dan niet bij Hem hoort. Dan wil Petrus ook zijn handen en hoofd laten wassen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 13,
+        "from": 7,
+        "to": 7
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Hoe reageert Petrus eerst?",
+       "options": [
+        "Hij wil niet dat Jezus zijn voeten wast",
+        "Hij vraagt of hij mag beginnen",
+        "Hij loopt de kamer uit"
+       ],
+       "answer": 0,
+       "reply": "Het voelt voor hem verkeerd dat de Meester dit werk doet."
+      }
+     ]
+    },
+    {
+     "title": "Een voorbeeld",
+     "ref": "Johannes 13:12-20",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus vraagt of ze begrijpen wat Hij heeft gedaan. Zij noemen Hem Meester en Heer, en dat is Hij."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 13,
+        "from": 14,
+        "to": 15
+       }
+      },
+      {
+       "k": "text",
+       "text": "Een knecht is niet meer dan zijn heer. Gelukkig ben je niet door het alleen te weten, maar door het te doen."
+      }
+     ]
+    },
+    {
+     "title": "Het was nacht",
+     "ref": "Johannes 13:21-30",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus is ontroerd en zegt dat een van hen Hem zal verraden. De leerlingen kijken elkaar aan."
+      },
+      {
+       "k": "text",
+       "text": "De leerling die Jezus liefhad, vraagt wie het is. Jezus geeft een stuk brood aan Judas."
+      },
+      {
+       "k": "text",
+       "text": "Judas gaat meteen weg. Het is nacht. De anderen denken dat hij iets moet kopen of aan de armen geven."
+      },
+      {
+       "k": "ask",
+       "q": "Begrijpen de anderen waarom Judas weggaat?",
+       "options": [
+        "Nee, ze denken aan inkopen of een gift",
+        "Ja, en ze houden hem tegen",
+        "Ja, en ze gaan met hem mee"
+       ],
+       "answer": 0,
+       "reply": "Ze zien niet wat er werkelijk gebeurt. Jezus weet het wel."
+      }
+     ]
+    },
+    {
+     "title": "Een nieuw gebod",
+     "ref": "Johannes 13:31-38",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus zegt dat Hij nog maar kort bij hen is. Ze kunnen nu niet met Hem mee."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 13,
+        "from": 34,
+        "to": 35
+       }
+      },
+      {
+       "k": "text",
+       "text": "Petrus zegt dat hij zijn leven voor Hem wil geven. Jezus zegt dat Petrus Hem drie keer zal verloochenen, dat is doen alsof hij Hem niet kent, voor de haan kraait."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-johannes_13_volgorde",
+   "q": "Zet Johannes 13 in de goede volgorde",
+   "items": [
+    "Jezus wast de voeten",
+    "Hij legt zijn voorbeeld uit",
+    "Judas gaat de nacht in",
+    "Jezus geeft een nieuw gebod"
+   ],
+   "exp": "Eerst de daad, dan de uitleg, het vertrek van Judas en het gebod van de liefde.",
+   "passage": {
+    "chapter": 13,
+    "from": 4,
+    "to": 34
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op wat Jezus weet voordat Hij knielt, en wat Hij daarna van zijn leerlingen vraagt.",
+   "passages": [
+    {
+     "chapter": 13,
+     "from": 3,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-johannes_13_voorbeeld",
+   "kind": "Meerkeuze",
+   "q": "Wat wil Jezus met de voetwassing leren?",
+   "options": [
+    "Dat zij elkaar nederig moeten dienen",
+    "Dat alleen knechten schoon werk doen",
+    "Dat zij nooit meer samen mogen eten"
+   ],
+   "answer": 0,
+   "exp": "Hij noemt het zelf een voorbeeld: zoals Hij deed, moeten zij ook doen.",
+   "passage": {
+    "chapter": 13,
+    "from": 14,
+    "to": 15
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-johannes_13_herken",
+   "kind": "Meerkeuze",
+   "q": "Waaraan zal men zien dat iemand leerling van Jezus is?",
+   "options": [
+    "Aan lange gebeden",
+    "Aan liefde voor elkaar",
+    "Aan kennis van de wet"
+   ],
+   "answer": 1,
+   "exp": "Jezus noemt de onderlinge liefde als het herkenningsteken.",
+   "passage": {
+    "chapter": 13,
+    "from": 35,
+    "to": 35
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-johannes_13_petrus",
+   "kind": "Waar of onwaar",
+   "q": "Jezus verwacht dat Petrus hem die nacht trouw zal blijven verdedigen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Jezus zegt juist dat Petrus Hem drie keer zal verloochenen.",
+   "passage": {
+    "chapter": 13,
+    "from": 38,
+    "to": 38
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-johannes_13_koppel",
+   "pairs": [
+    [
+     "Petrus",
+     "wil eerst niet gewassen worden"
+    ],
+    [
+     "Judas",
+     "gaat de nacht in"
+    ],
+    [
+     "De geliefde leerling",
+     "vraagt wie de verrader is"
+    ]
+   ],
+   "exp": "Drie leerlingen aan dezelfde tafel.",
+   "passage": {
+    "chapter": 13,
+    "from": 6,
+    "to": 30
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Waarom nieuw?",
+   "body": "Liefhebben stond al in de wet van Mozes. Nieuw is de maat die Jezus geeft: heb elkaar lief zoals Ik jullie heb liefgehad.",
+   "passages": [
+    {
+     "book": "Leviticus",
+     "chapter": 19,
+     "from": 18,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Jezus doet het werk van een knecht. Waar zou jij deze week iemand op een eenvoudige manier kunnen dienen?"
+  }
+ ]
+}

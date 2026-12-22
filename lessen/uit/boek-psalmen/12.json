@@ -1,0 +1,291 @@
+{
+ "title": "Gladde woorden en zuiver zilver",
+ "chapter": 12,
+ "book": "Psalmen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Als je niemand meer kunt geloven",
+   "body": "David ziet overal mensen die mooi praten en iets anders bedoelen. Daartegenover zet hij de woorden van God.",
+   "facts": [
+    {
+     "icon": "warning",
+     "label": "Probleem",
+     "value": "Vleien: iets aardigs zeggen om er zelf beter van te worden"
+    },
+    {
+     "icon": "people",
+     "label": "Gemis",
+     "value": "Er zijn weinig trouwe mensen over"
+    },
+    {
+     "icon": "scroll",
+     "label": "Tegenbeeld",
+     "value": "Gods woorden zijn zo zuiver als gelouterd zilver"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-psalmen_12_context",
+   "kind": "Meerkeuze",
+   "q": "Waar gaat deze psalm vooral over?",
+   "options": [
+    "Over woorden die wel of niet te vertrouwen zijn",
+    "Over het bouwen van een nieuwe tempel",
+    "Over een reis naar een ver land"
+   ],
+   "answer": 0,
+   "exp": "Valse lippen staan tegenover de zuivere woorden van God.",
+   "passage": {
+    "chapter": 12,
+    "from": 3,
+    "to": 7
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Psalm 12",
+   "scenes": [
+    {
+     "title": "Waar zijn de trouwen?",
+     "ref": "Psalm 12:2-3",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David roept: red ons, HEER. Trouwe mensen lijken verdwenen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 12,
+        "from": 3,
+        "to": 3
+       }
+      },
+      {
+       "k": "text",
+       "text": "Een dubbel hart betekent: iets anders zeggen dan je denkt."
+      }
+     ]
+    },
+    {
+     "title": "Onze tong is de baas",
+     "ref": "Psalm 12:4-5",
+     "icon": "crowd",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De praters zijn zeker van zichzelf. Met hun tong zullen zij winnen."
+      },
+      {
+       "k": "text",
+       "text": "Zij vragen: wie heeft er iets over ons te zeggen? David vraagt God die grootspraak te stoppen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat zeggen de mensen met gladde woorden over zichzelf?",
+       "options": [
+        "Dat niemand de baas over hen is",
+        "Dat zij nooit meer zullen spreken",
+        "Dat zij de armen willen helpen"
+       ],
+       "answer": 0,
+       "reply": "Zij gebruiken woorden als macht en denken dat niemand hen kan corrigeren."
+      }
+     ]
+    },
+    {
+     "title": "God neemt het woord",
+     "ref": "Psalm 12:6",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan spreekt de HEER zelf."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 12,
+        "from": 6,
+        "to": 6
+       }
+      },
+      {
+       "k": "text",
+       "text": "Hij hoort het kermen van de zwakken en zegt dat Hij nu opstaat om hen in veiligheid te brengen."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom zegt God dat Hij opstaat?",
+       "options": [
+        "Vanwege de mooie praatjes van de rijken",
+        "Vanwege een feest in de stad",
+        "Vanwege de nood van de zwakken"
+       ],
+       "answer": 2,
+       "reply": "Het kermen van wie onderdrukt wordt, komt bij God aan."
+      }
+     ]
+    },
+    {
+     "title": "Zeven keer gezuiverd",
+     "ref": "Psalm 12:7",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "In een smeltkroes wordt zilver heet gemaakt, zodat het vuil eruit gaat."
+      },
+      {
+       "k": "text",
+       "text": "Zo zijn Gods woorden: er zit niets vals in. Zeven keer staat voor helemaal zuiver."
+      }
+     ]
+    },
+    {
+     "title": "Toch nog onrust",
+     "ref": "Psalm 12:8-9",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David vertrouwt dat God de zwakken zal bewaren."
+      },
+      {
+       "k": "text",
+       "text": "Toch eindigt de psalm eerlijk: de slechten lopen nog overal rond. Het probleem is niet ineens weg."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees de psalm en vergelijk de woorden van mensen met de woorden van God.",
+   "passages": [
+    {
+     "chapter": 12,
+     "from": 2,
+     "to": 9
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_12_zilver",
+   "kind": "Meerkeuze",
+   "q": "Wat zegt het beeld van gezuiverd zilver over Gods woorden?",
+   "options": [
+    "Ze blinken alleen aan de buitenkant",
+    "Er zit niets vals in",
+    "Ze zijn duur om te kopen"
+   ],
+   "answer": 1,
+   "exp": "Zilver dat gelouterd is, heeft geen vuil meer in zich.",
+   "passage": {
+    "chapter": 12,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_12_dubbel",
+   "kind": "Denkvraag",
+   "q": "Waarom is een dubbel hart zo schadelijk?",
+   "options": [
+    "Je hoort de ander dan niet meer praten",
+    "Je weet niet meer wat iemand echt bedoelt",
+    "Je moet alles twee keer zeggen"
+   ],
+   "answer": 1,
+   "exp": "Als woorden en bedoelingen uit elkaar lopen, verdwijnt het vertrouwen.",
+   "passage": {
+    "chapter": 12,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_12_waar",
+   "kind": "Waar of onwaar",
+   "q": "Aan het slot zijn alle slechte mensen verdwenen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Zij draven nog rond. David vertrouwt wel dat God de zijnen bewaart.",
+   "passage": {
+    "chapter": 12,
+    "from": 8,
+    "to": 9
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-psalmen_12_koppel",
+   "pairs": [
+    [
+     "Vleiende lippen",
+     "mooi praten, vals bedoelen"
+    ],
+    [
+     "Kermen",
+     "nood die God hoort"
+    ],
+    [
+     "Smeltkroes",
+     "zilver zuiver maken"
+    ]
+   ],
+   "exp": "Zo staan mensenwoorden (3) tegenover Gods woorden (7).",
+   "passage": {
+    "chapter": 12,
+    "from": 3,
+    "to": 7
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "De kracht van de tong",
+   "body": "Ook Jakobus waarschuwt voor wat woorden kunnen aanrichten. Hij vergelijkt de tong met een klein vuur dat een groot bos in brand zet.",
+   "passages": [
+    {
+     "book": "Jakobus",
+     "chapter": 3,
+     "from": 5,
+     "to": 6
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wiens woorden vertrouw jij, en waarom?"
+  }
+ ]
+}

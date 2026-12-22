@@ -1,0 +1,303 @@
+{
+ "title": "Dromen in de gevangenis",
+ "chapter": 40,
+ "book": "Genesis",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Twee nieuwe gevangenen",
+   "body": "Jozef zit onschuldig in de gevangenis. Dan komen er twee mannen bij die aan het hof van de farao werkten. Ze hebben iets gedaan waardoor de farao kwaad op hen is.",
+   "facts": [
+    {
+     "icon": "food",
+     "label": "Schenker",
+     "value": "Hij geeft de koning te drinken, een vertrouwde taak"
+    },
+    {
+     "icon": "grain",
+     "label": "Bakker",
+     "value": "Hij zorgt voor het brood en gebak van de koning"
+    },
+    {
+     "icon": "question",
+     "label": "Droom uitleggen",
+     "value": "Vertellen wat een droom betekent"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-genesis_40_context",
+   "kind": "Meerkeuze",
+   "q": "Wie komen er bij Jozef in de gevangenis?",
+   "options": [
+    "Potifar en zijn vrouw",
+    "De schenker en de bakker van de farao",
+    "Twee broers van Jozef"
+   ],
+   "answer": 1,
+   "exp": "De farao is kwaad op zijn schenker en zijn bakker en zet hen gevangen (40:1-3).",
+   "passage": {
+    "chapter": 40,
+    "from": 1,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Genesis 40",
+   "scenes": [
+    {
+     "title": "Sombere gezichten",
+     "ref": "Genesis 40:1-8",
+     "icon": "question",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jozef moet voor de twee mannen zorgen. In dezelfde nacht krijgen ze allebei een droom."
+      },
+      {
+       "k": "text",
+       "text": "'s Morgens ziet Jozef dat ze van streek zijn. Hij vraagt wat er is. Niemand kan hun dromen uitleggen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 40,
+        "from": 8,
+        "to": 8
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Van wie komt volgens Jozef de uitleg van dromen?",
+       "options": [
+        "Van de wijzen van Egypte",
+        "Van de farao",
+        "Van God"
+       ],
+       "answer": 2,
+       "reply": "Jozef wijst niet naar zichzelf, maar naar God. Daarna mogen ze hun droom vertellen."
+      }
+     ]
+    },
+    {
+     "title": "De droom van de schenker",
+     "ref": "Genesis 40:9-15",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De schenker zag een wijnstok met drie ranken vol druiven. Hij perste ze uit in de beker van de farao en gaf die aan hem."
+      },
+      {
+       "k": "text",
+       "text": "Jozef legt uit: de drie ranken zijn drie dagen. Dan krijgt de schenker zijn oude werk terug."
+      },
+      {
+       "k": "text",
+       "text": "Jozef vraagt: denk aan mij als het goed met je gaat en vertel de farao over mij. Ik ben weggeroofd uit mijn land en heb niets gedaan om hier te zitten."
+      },
+      {
+       "k": "ask",
+       "q": "Wat vraagt Jozef aan de schenker?",
+       "options": [
+        "Om bij de farao voor hem op te komen",
+        "Om hem geld te sturen",
+        "Om zijn vader te zoeken"
+       ],
+       "answer": 0,
+       "reply": "Jozef hoopt zo uit de gevangenis te komen. Hij vertelt eerlijk dat hij onschuldig is."
+      }
+     ]
+    },
+    {
+     "title": "De droom van de bakker",
+     "ref": "Genesis 40:16-19",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De bakker hoort de goede uitleg en vertelt ook zijn droom. Hij droeg drie manden op zijn hoofd. Vogels aten uit de bovenste mand."
+      },
+      {
+       "k": "text",
+       "text": "Jozef moet hem slecht nieuws geven. Binnen drie dagen zal de farao hem laten ophangen."
+      },
+      {
+       "k": "text",
+       "text": "Jozef maakt de boodschap niet mooier dan zij is."
+      }
+     ]
+    },
+    {
+     "title": "Vergeten",
+     "ref": "Genesis 40:20-23",
+     "icon": "calendar",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Op de derde dag viert de farao zijn verjaardag met een maaltijd."
+      },
+      {
+       "k": "text",
+       "text": "De schenker krijgt zijn werk terug. De bakker wordt opgehangen. Het gaat zoals Jozef had gezegd."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 40,
+        "from": 23,
+        "to": 23
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-genesis_40_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "De twee mannen dromen",
+    "Jozef legt de dromen uit",
+    "De farao viert zijn verjaardag",
+    "De schenker vergeet Jozef"
+   ],
+   "exp": "Eerst de dromen (5), dan de uitleg (12-19), de verjaardag (20) en daarna het vergeten (23).",
+   "passage": {
+    "chapter": 40,
+    "from": 5,
+    "to": 23
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op hoe Jozef ziet dat de mannen somber zijn, en wat hij over God zegt.",
+   "passages": [
+    {
+     "chapter": 40,
+     "from": 5,
+     "to": 15
+    },
+    {
+     "chapter": 40,
+     "from": 20,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_40_zorg",
+   "kind": "Meerkeuze",
+   "q": "Waarom begint Jozef een gesprek met de twee mannen?",
+   "options": [
+    "De farao heeft hem dat bevolen",
+    "Hij ziet dat ze van streek zijn",
+    "Hij wil hun eten hebben"
+   ],
+   "answer": 1,
+   "exp": "Jozef merkt hun gezichten op en vraagt wat er is (40:6-7).",
+   "passage": {
+    "chapter": 40,
+    "from": 6,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_40_waar",
+   "kind": "Waar of onwaar",
+   "q": "Jozef vertelt de bakker alleen goed nieuws.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "De droom van de bakker voorspelt zijn dood. Jozef zegt dat eerlijk (40:19).",
+   "passage": {
+    "chapter": 40,
+    "from": 18,
+    "to": 19
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-genesis_40_koppel",
+   "pairs": [
+    [
+     "Wijnstok met drie ranken",
+     "droom van de schenker"
+    ],
+    [
+     "Drie manden",
+     "droom van de bakker"
+    ],
+    [
+     "Verjaardag",
+     "feest van de farao"
+    ]
+   ],
+   "exp": "De schenker droomt over een wijnstok, de bakker over manden, en de farao viert zijn verjaardag.",
+   "passage": {
+    "chapter": 40,
+    "from": 9,
+    "to": 20
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_40_denk",
+   "kind": "Denkvraag",
+   "q": "Hoe staat Jozef er aan het eind van het hoofdstuk voor?",
+   "options": [
+    "Hij is vrij en werkt aan het hof",
+    "Hij is teruggegaan naar Kanaän",
+    "Hij zit nog vast, want de schenker vergeet hem"
+   ],
+   "answer": 2,
+   "exp": "Jozef hoopte op hulp, maar de schenker denkt niet meer aan hem. Het wachten gaat door.",
+   "passage": {
+    "chapter": 40,
+    "from": 23,
+    "to": 23
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Dromen in Egypte",
+   "body": "In Egypte hechtte men veel waarde aan dromen. Er waren mensen die ze probeerden uit te leggen. In de gevangenis hebben de twee mannen niemand. Jozef zegt dat alleen God de betekenis kan geven."
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Wachten",
+   "body": "Jozef heeft goed geholpen en wordt toch vergeten. Het verhaal is hier nog niet af. In het volgende hoofdstuk blijkt dat er twee volle jaren voorbijgaan voordat de schenker weer aan hem denkt."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Jozef ziet de zorgen van anderen, ook terwijl hij zelf vastzit. Wie in jouw omgeving kijkt de laatste tijd somber?"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{"title":"Abram redt Lot","chapter":14,"book":"Genesis","steps":[
+ {"t":"info","stage":"Context","title":"Oorlog in de streek","body":"Lot woont bij Sodom. Nu breekt er oorlog uit. Vier koningen strijden tegen vijf koningen uit de buurt, en Lot raakt erin verzeild.","facts":[
+  {"icon":"crown","label":"Kedor-Laomer","value":"Koning van Elam; de vijf koningen hadden hem gediend"},
+  {"icon":"house","label":"Sodom","value":"De stad waar Lot woont"},
+  {"icon":"grain","label":"Melchizedek","value":"Koning van Salem en priester van God"}]},
+ {"t":"mc","stage":"Context","id":"boek-genesis_14_context","kind":"Meerkeuze","q":"Waarom heeft deze oorlog met Abram te maken?","options":["Zijn neef Lot woont in Sodom","Abram is de koning van Sodom","De oorlog begint in zijn tent"],"answer":0,"exp":"Lot woont in Sodom. Daardoor wordt hij meegenomen als de stad verliest.","passage":{"chapter":14,"from":12,"to":12}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Genesis 14","scenes":[
+  {"title":"Koningen in oorlog","ref":"Genesis 14:1-12","icon":"warning","place":"Sodom","visual":"none","beats":[
+   {"k":"text","text":"De koningen van Sodom en andere steden hebben jarenlang een vreemde koning gediend. Nu komen ze in opstand."},
+   {"k":"text","text":"Kedor-Laomer en zijn bondgenoten slaan terug. In het dal Siddim verliezen de koningen van Sodom en Gomorra."},
+   {"k":"text","text":"De winnaars nemen de bezittingen en het eten mee. Ze nemen ook Lot gevangen."}]},
+  {"title":"Abram komt in actie","ref":"Genesis 14:13-16","icon":"road","place":"Dan","visual":"map","mapPlaces":["Damascus","Hebron"],"beats":[
+   {"k":"text","text":"Iemand die ontsnapt is, brengt het nieuws aan Abram. Abram roept de getrainde mannen van zijn huis bij elkaar."},
+   {"k":"text","text":"Hij achtervolgt het leger tot Dan. In de nacht valt hij aan en jaagt de vijand tot voorbij Damascus."},
+   {"k":"text","text":"Abram brengt Lot, de vrouwen, de andere mensen en de bezittingen terug."},
+   {"k":"ask","q":"Waarom gaat Abram het leger achterna?","options":["Omdat hij koning van het gebied wil worden","Omdat zijn neef gevangen is genomen","Omdat de koning van Sodom hem betaalt"],"answer":1,"reply":"Lot had een eigen weg gekozen. Toch laat Abram hem niet in de steek."}]},
+  {"title":"Brood, wijn en zegen","ref":"Genesis 14:17-20","icon":"grain","place":"Salem","visual":"none","beats":[
+   {"k":"text","text":"Onderweg terug komt Melchizedek Abram tegemoet. Hij is koning van Salem en priester van God, de Allerhoogste."},
+   {"k":"text","text":"Hij brengt brood en wijn en zegent Abram."},
+   {"k":"verse","passage":{"chapter":14,"from":19,"to":20}},
+   {"k":"ask","q":"Aan wie dankt Abram volgens Melchizedek de overwinning?","options":["Aan zijn goed getrainde knechten","Aan de koning van Sodom","Aan God, de Allerhoogste"],"answer":2,"reply":"God gaf de vijanden in Abrams hand. Abram geeft Melchizedek een tiende van alles."}]},
+  {"title":"Niets van Sodom","ref":"Genesis 14:21-24","icon":"hand","place":"Sodom","visual":"none","beats":[
+   {"k":"text","text":"De koning van Sodom doet een voorstel: Abram mag de spullen houden, als hij de mensen teruggeeft."},
+   {"k":"text","text":"Abram weigert. Hij heeft voor God beloofd niets te nemen, zelfs geen draad."},
+   {"k":"text","text":"De koning van Sodom mag niet kunnen zeggen dat hij Abram rijk heeft gemaakt. Wel mogen Abrams helpers hun deel krijgen."}]}]},
+ {"t":"map","stage":"Verhaallijn","title":"De achtervolging","focus":["Sodom","Dan","Damascus"],"notes":{"Sodom":"Hier woont Lot en hier wordt hij meegenomen (14:11-12).","Dan":"Tot hier achtervolgt Abram de vijand (14:14).","Damascus":"Ten noorden van deze stad stopt de achtervolging (14:15)."},"tasks":[
+  {"q":"Uit welke stad wordt Lot weggevoerd?","place":"Sodom","exp":"Lot woont in Sodom en wordt daar meegenomen (14:12)."}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-genesis_14_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Lot wordt gevangen meegenomen","Abram hoort het nieuws","Abram brengt Lot terug","Melchizedek zegent Abram"],"exp":"Eerst de gevangenneming (12), dan het bericht (13), de redding (16) en de zegen (19).","passage":{"chapter":14,"from":12,"to":19}},
+ {"t":"read","stage":"Lezen","wise":"Vergelijk de twee koningen die Abram tegemoet komen. Wat brengt of vraagt ieder van hen?","passages":[{"chapter":14,"from":13,"to":24}]},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_14_priester","kind":"Wie is het?","q":"Ik ben koning van Salem en priester. Ik breng brood en wijn. Wie ben ik?","options":["Melchizedek","Kedor-Laomer","Eskol"],"answer":0,"exp":"Melchizedek komt Abram tegemoet en zegent hem.","passage":{"chapter":14,"from":18,"to":19}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_14_nee","kind":"Denkvraag","q":"Waarom wil Abram de spullen van de koning van Sodom niet houden?","options":["De spullen zijn onderweg kapotgegaan","Die koning mag niet kunnen zeggen dat hij Abram rijk maakte","Abram mag van zijn knechten niets aannemen"],"answer":1,"exp":"Abram wil niet van Sodom afhankelijk zijn. Hij noemt God als eigenaar van hemel en aarde.","passage":{"chapter":14,"from":22,"to":23}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_14_redding","kind":"Waar of onwaar","q":"Abram haalt alleen Lot terug en laat de anderen achter.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij brengt Lot, de bezittingen, de vrouwen en de andere mensen terug.","passage":{"chapter":14,"from":16,"to":16}},
+ {"t":"match","stage":"Begrip","id":"boek-genesis_14_koppel","pairs":[["Melchizedek","brengt brood en wijn"],["De koning van Sodom","vraagt om de mensen"],["Abram","geeft een tiende"]],"exp":"Melchizedek (18), Abram (20) en de koning van Sodom (21).","passage":{"chapter":14,"from":18,"to":21}},
+ {"t":"info","stage":"Verdieping","title":"Melchizedek komt terug","body":"Melchizedek verschijnt hier maar kort. De brief aan de Hebreeën grijpt op hem terug. De schrijver gebruikt hem om uit te leggen wat voor priester Jezus is.","passages":[{"book":"Hebreeën","chapter":7,"from":1,"to":3}]},
+ {"t":"reflect","stage":"Verdieping","q":"Abram helpt Lot, ook al kost dat veel moeite en gevaar. Voor wie zou jij zoiets doen?"}]}

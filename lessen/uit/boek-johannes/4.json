@@ -1,0 +1,320 @@
+{
+ "title": "Levend water",
+ "chapter": 4,
+ "book": "Johannes",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Door Samaria",
+   "body": "Jezus gaat van Judea terug naar Galilea. De weg loopt door Samaria, waar veel Joden liever niet kwamen.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Samaritanen",
+     "value": "Een volk dat verwant was aan de Joden. Ze konden slecht met elkaar opschieten"
+    },
+    {
+     "icon": "mountain",
+     "label": "Aanbidden",
+     "value": "Samaritanen deden dat op hun berg, Joden in Jeruzalem"
+    },
+    {
+     "icon": "water",
+     "label": "Put",
+     "value": "Plek waar mensen hun water haalden"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-johannes_4_context",
+   "kind": "Meerkeuze",
+   "q": "Hoe gingen Joden en Samaritanen met elkaar om?",
+   "options": [
+    "Ze gingen liever niet met elkaar om",
+    "Ze vierden samen alle feesten",
+    "Ze hadden samen een tempel"
+   ],
+   "answer": 0,
+   "exp": "De vrouw bij de put zegt het zelf: Joden gaan niet met Samaritanen om.",
+   "passage": {
+    "chapter": 4,
+    "from": 9,
+    "to": 9
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Johannes 4",
+   "scenes": [
+    {
+     "title": "Bij de put",
+     "ref": "Johannes 4:1-15",
+     "icon": "water",
+     "place": "Sychar",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Moe van de reis gaat Jezus bij de put van Jakob zitten, bij de stad Sichar. Het is midden op de dag. Zijn leerlingen halen eten."
+      },
+      {
+       "k": "text",
+       "text": "Een Samaritaanse vrouw komt water halen. Jezus vraagt haar om te drinken. Zij is verbaasd dat een Jood dat aan haar vraagt."
+      },
+      {
+       "k": "text",
+       "text": "Jezus zegt dat Hij haar levend water kan geven. Wie dat drinkt, krijgt nooit meer dorst. Het wordt in hem een bron die eeuwig leven geeft."
+      },
+      {
+       "k": "ask",
+       "q": "Wat bedoelt Jezus met levend water?",
+       "options": [
+        "Water uit een diepere put",
+        "Een gave van Hem die eeuwig leven geeft",
+        "Water waarmee je je ritueel wast"
+       ],
+       "answer": 1,
+       "reply": "De vrouw denkt eerst aan gewoon water. Jezus bedoelt iets wat van binnen blijft stromen."
+      }
+     ]
+    },
+    {
+     "title": "Waar aanbid je?",
+     "ref": "Johannes 4:16-26",
+     "icon": "pray",
+     "place": "Berg Gerizim",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus vraagt haar man te halen. Hij blijkt te weten dat zij vijf mannen had en dat de man van nu niet haar man is."
+      },
+      {
+       "k": "text",
+       "text": "Zij ziet dat Hij een profeet is en vraagt waar je God moet aanbidden. Jezus zegt dat de plaats niet meer beslissend zal zijn."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 4,
+        "from": 23,
+        "to": 24
+       }
+      },
+      {
+       "k": "text",
+       "text": "De vrouw zegt dat de Messias zal komen. Jezus antwoordt dat Hij dat zelf is."
+      }
+     ]
+    },
+    {
+     "title": "De stad komt kijken",
+     "ref": "Johannes 4:27-42",
+     "icon": "crowd",
+     "place": "Sychar",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De leerlingen zijn verbaasd dat Hij met een vrouw praat. Zij laat haar kruik staan en vertelt het in de stad."
+      },
+      {
+       "k": "text",
+       "text": "Jezus zegt tegen zijn leerlingen dat zijn voedsel is: doen wat God wil. Hij spreekt over velden die klaar zijn om te oogsten."
+      },
+      {
+       "k": "text",
+       "text": "Veel Samaritanen geloven. Hij blijft twee dagen. Dan zeggen ze: nu hebben we Hem zelf gehoord, Hij is de Redder van de wereld."
+      },
+      {
+       "k": "ask",
+       "q": "Waardoor gaan nog meer mensen geloven?",
+       "options": [
+        "Doordat Jezus een nieuwe put graaft",
+        "Doordat de leerlingen eten uitdelen",
+        "Doordat ze Jezus zelf horen spreken"
+       ],
+       "answer": 2,
+       "reply": "Eerst luisteren ze naar de vrouw, daarna naar Jezus zelf."
+      }
+     ]
+    },
+    {
+     "title": "Uw zoon leeft",
+     "ref": "Johannes 4:43-54",
+     "icon": "heal",
+     "place": "Kana",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Weer in Kana komt een man die voor de koning werkt. Zijn zoon ligt in Kapernaüm doodziek."
+      },
+      {
+       "k": "text",
+       "text": "Jezus gaat niet mee. Hij zegt: ga maar, uw zoon leeft. De man gelooft dat en vertrekt."
+      },
+      {
+       "k": "text",
+       "text": "Onderweg hoort hij dat de koorts verdween op het uur dat Jezus sprak. Hij en zijn hele huis geloven."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "De reis van Jezus",
+   "focus": [
+    "Sychar",
+    "Kana",
+    "Kapernaum"
+   ],
+   "notes": {
+    "Sychar": "Bij de put van Jakob spreekt Jezus met een Samaritaanse vrouw (4:5-7).",
+    "Kana": "Hier spreekt Jezus met de vader van de zieke jongen (4:46-50).",
+    "Kapernaum": "Hier ligt de jongen ziek, en hier wordt hij beter (4:46)."
+   },
+   "tasks": [
+    {
+     "q": "Waar was de put van Jakob dichtbij?",
+     "place": "Sychar",
+     "exp": "De put lag bij de stad Sichar in Samaria (4:5-6)."
+    },
+    {
+     "q": "Waar lag de zieke jongen?",
+     "place": "Kapernaum",
+     "exp": "Jezus was in Kana, de jongen lag in Kapernaüm (4:46)."
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-johannes_4_volgorde",
+   "q": "Zet Johannes 4 in de goede volgorde",
+   "items": [
+    "Jezus vraagt een vrouw om water",
+    "Ze praten over de plaats van aanbidding",
+    "Mensen uit de stad komen naar Jezus",
+    "Een vader vraagt hulp voor zijn zoon"
+   ],
+   "exp": "Eerst Samaria, daarna Galilea.",
+   "passage": {
+    "chapter": 4,
+    "from": 7,
+    "to": 50
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk hoe de vrouw Jezus steeds anders noemt: een Jood, Heer, een profeet, de Christus.",
+   "passages": [
+    {
+     "chapter": 4,
+     "from": 7,
+     "to": 26
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-johannes_4_aanbidden",
+   "kind": "Meerkeuze",
+   "q": "Hoe wil de Vader aanbeden worden?",
+   "options": [
+    "Alleen op een heilige berg",
+    "In geest en waarheid",
+    "Vooral met veel offers"
+   ],
+   "answer": 1,
+   "exp": "Jezus maakt aanbidding los van een bepaalde plaats. Het gaat om geest en waarheid.",
+   "passage": {
+    "chapter": 4,
+    "from": 23,
+    "to": 24
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-johannes_4_vader",
+   "kind": "Denkvraag",
+   "q": "Wat maakt het geloof van de vader bijzonder?",
+   "options": [
+    "Hij gelooft Jezus voordat hij resultaat ziet",
+    "Hij gelooft pas als zijn zoon voor hem staat",
+    "Hij dwingt Jezus om mee te gaan"
+   ],
+   "answer": 0,
+   "exp": "Hij gaat op weg met alleen het woord van Jezus.",
+   "passage": {
+    "chapter": 4,
+    "from": 50,
+    "to": 50
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-johannes_4_koppel",
+   "pairs": [
+    [
+     "De vrouw",
+     "laat haar kruik staan"
+    ],
+    [
+     "De leerlingen",
+     "gaan eten kopen"
+    ],
+    [
+     "De vader",
+     "hoort dat de koorts weg is"
+    ]
+   ],
+   "exp": "Zo speelt ieder een eigen rol in dit hoofdstuk.",
+   "passage": {
+    "chapter": 4,
+    "from": 8,
+    "to": 52
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-johannes_4_redder",
+   "kind": "Meerkeuze",
+   "q": "Hoe noemen de Samaritanen Jezus aan het eind?",
+   "options": [
+    "De Redder van de wereld",
+    "Een leraar van de wet",
+    "De nieuwe Jakob"
+   ],
+   "answer": 0,
+   "exp": "Nadat ze Hem zelf hebben gehoord, noemen ze Hem de Redder van de wereld.",
+   "passage": {
+    "chapter": 4,
+    "from": 42,
+    "to": 42
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een verrassend gesprek",
+   "body": "Jezus praat met een vrouw, een Samaritaanse, met een moeilijk verleden. Juist aan haar vertelt Hij wie Hij is. Daarna horen veel mensen uit haar stad over Hem."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Jezus spreekt over dorst die dieper gaat dan water. Waar verlang jij echt naar?"
+  }
+ ]
+}

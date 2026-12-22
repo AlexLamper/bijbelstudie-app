@@ -1,0 +1,35 @@
+{"title":"Izak wordt geboren","chapter":21,"book":"Genesis","steps":[
+ {"t":"info","stage":"Context","title":"Eindelijk","body":"Abraham en Sara wachten al heel lang op de beloofde zoon. Ze hebben allebei gelachen omdat het onmogelijk leek. Nu gebeurt het.","facts":[
+  {"icon":"family","label":"Izak","value":"De zoon van Abraham en Sara"},
+  {"icon":"people","label":"Ismaël","value":"De oudere zoon van Abraham, uit Hagar"},
+  {"icon":"water","label":"Berseba","value":"Een plaats met een waterput in het zuiden"}]},
+ {"t":"mc","stage":"Context","id":"boek-genesis_21_context","kind":"Meerkeuze","q":"Wie is de moeder van Ismaël?","options":["Sara","Hagar","Rebekka"],"answer":1,"exp":"Hagar, de Egyptische slavin, kreeg Ismaël.","passage":{"chapter":16,"from":15,"to":15}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Genesis 21","scenes":[
+  {"title":"De beloofde zoon","ref":"Genesis 21:1-7","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De HEER doet wat Hij gezegd heeft. Sara krijgt een zoon, op de tijd die God noemde."},
+   {"k":"text","text":"Abraham noemt hem Izak en besnijdt hem na acht dagen. Abraham is dan honderd jaar."},
+   {"k":"verse","passage":{"chapter":21,"from":6,"to":6}},
+   {"k":"ask","q":"Waarover verwondert Sara zich?","options":["Dat Izak al kan lopen","Dat zij op haar leeftijd nog een zoon kreeg","Dat Hagar is teruggekomen"],"answer":1,"reply":"Eerst lachte ze uit ongeloof. Nu is het een lach van vreugde."}]},
+  {"title":"Weggestuurd","ref":"Genesis 21:8-14","icon":"road","place":"Berseba","visual":"none","beats":[
+   {"k":"text","text":"Er is een feest als Izak niet meer gevoed wordt aan de borst. Sara ziet de zoon van Hagar spotten."},
+   {"k":"text","text":"Ze wil dat Hagar en haar zoon worden weggestuurd. Abraham heeft daar veel moeite mee."},
+   {"k":"text","text":"God zegt dat hij naar Sara moet luisteren. Ook van Ismaël zal God een volk maken."},
+   {"k":"text","text":"Abraham geeft Hagar brood en water en stuurt haar met de jongen weg."}]},
+  {"title":"God hoort","ref":"Genesis 21:15-21","icon":"water","place":"Berseba","visual":"map","mapPlaces":["Paran","Egypte"],"beats":[
+   {"k":"text","text":"In de woestijn raakt het water op. Hagar legt de jongen onder een struik en huilt. Ze wil hem niet zien sterven."},
+   {"k":"text","text":"God hoort de stem van de jongen. De Engel van God roept haar: ze hoeft niet bang te zijn."},
+   {"k":"verse","passage":{"chapter":21,"from":19,"to":19}},
+   {"k":"text","text":"God is met de jongen. Hij groeit op in de woestijn en wordt boogschutter."},
+   {"k":"ask","q":"Hoe worden Hagar en haar zoon gered?","options":["Abraham komt hen met water achterna","Ze vinden de weg terug naar Sara","God laat Hagar een waterput zien"],"answer":2,"reply":"Weer ziet en hoort God Hagar, net als in hoofdstuk 16."}]},
+  {"title":"Vrede om een put","ref":"Genesis 21:22-34","icon":"hand","place":"Berseba","visual":"none","beats":[
+   {"k":"text","text":"Koning Abimelech ziet dat God met Abraham is. Hij wil een afspraak van trouw."},
+   {"k":"text","text":"Abraham noemt een probleem: knechten van de koning hebben een waterput afgepakt."},
+   {"k":"text","text":"Ze sluiten een verbond. Met zeven lammeren bevestigt Abraham dat hij de put groef. De plaats heet Berseba."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-genesis_21_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Izak wordt geboren","Hagar en haar zoon moeten weg","God wijst Hagar een waterput","Abraham en Abimelech sluiten vrede"],"exp":"Eerst de geboorte (2), dan het wegsturen (14), de put (19) en het verbond (27).","passage":{"chapter":21,"from":2,"to":27}},
+ {"t":"read","stage":"Lezen","wise":"Let op hoe God omziet naar Hagar en de jongen.","passages":[{"chapter":21,"from":1,"to":7},{"chapter":21,"from":14,"to":21}]},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_21_belofte","kind":"Meerkeuze","q":"Wat blijkt uit de geboorte van Izak?","options":["God doet wat Hij beloofd heeft","Sara had de belofte niet nodig","Abraham heeft het zelf geregeld"],"answer":0,"exp":"Het hoofdstuk begint ermee dat de HEER doet wat Hij gezegd heeft.","passage":{"chapter":21,"from":1,"to":2}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_21_waar","kind":"Waar of onwaar","q":"Abraham stuurt Hagar en zijn zoon zonder enige moeite weg.","options":["Waar","Onwaar"],"answer":1,"exp":"Het doet hem veel pijn, omdat het om zijn zoon gaat.","passage":{"chapter":21,"from":11,"to":11}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_21_hoort","kind":"Denkvraag","q":"Wat laat het verhaal in de woestijn over God zien?","options":["Hij zorgt ook voor wie weggestuurd is","Hij hoort alleen de mensen in Abrahams tent","Hij laat de jongen aan zijn lot over"],"answer":0,"exp":"God hoort de jongen en blijft met hem.","passage":{"chapter":21,"from":17,"to":20}},
+ {"t":"match","stage":"Begrip","id":"boek-genesis_21_koppel","pairs":[["Izak","de beloofde zoon"],["Ismaël","wordt een boogschutter"],["Abimelech","sluit een verbond"]],"exp":"Izak (3), Ismaël (20) en Abimelech (27).","passage":{"chapter":21,"from":3,"to":27}},
+ {"t":"info","stage":"Verdieping","title":"Kinderen van de belofte","body":"Paulus gebruikt dit verhaal in zijn brief aan de Romeinen. Hij haalt aan dat de lijn via Izak loopt. Daarmee laat hij zien dat het bij God om zijn belofte gaat.","passages":[{"book":"Romeinen","chapter":9,"from":7,"to":9}]},
+ {"t":"reflect","stage":"Verdieping","q":"Sara lacht eerst uit ongeloof en later van vreugde. Wanneer heeft iets jou onverwacht blij gemaakt?"}]}

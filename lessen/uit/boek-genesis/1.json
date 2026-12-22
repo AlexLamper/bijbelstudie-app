@@ -1,0 +1,31 @@
+{"title":"In het begin","chapter":1,"book":"Genesis","steps":[
+ {"t":"info","stage":"Context","title":"Het boek van het begin","body":"Genesis betekent oorsprong. Het vertelt hoe de wereld, de mens en later het volk Israël begonnen. Het eerste hoofdstuk is ordelijk opgebouwd, met zinnen die steeds terugkomen.","facts":[{"icon":"pen","label":"Schrijver","value":"Het boek noemt geen naam. De traditie noemt Mozes."},{"icon":"calendar","label":"Tijd","value":"De definitieve vorm is waarschijnlijk tussen de 10e en 5e eeuw v.Chr. ontstaan"},{"icon":"people","label":"Eerste lezers","value":"Het volk Israël"},{"icon":"scroll","label":"Stijl","value":"Eerste van de vijf boeken van de Wet, vol verhalen"}]},
+ {"t":"outline","stage":"Context","title":"Zo is Genesis opgebouwd","body":"Eerst gaat het over de hele wereld, daarna over een familie.","current":0,"parts":[{"icon":"star","title":"Het begin van de wereld","range":"1-11","desc":"Schepping, Eden, Kaïn en Abel, de vloed en Babel."},{"icon":"road","title":"Abraham","range":"12-25","desc":"God roept Abraham en geeft hem beloften."},{"icon":"family","title":"Izak en Jakob","range":"25-36","desc":"De belofte gaat verder in de volgende generaties."},{"icon":"crown","title":"Jozef","range":"37-50","desc":"Van slaaf tot bestuurder in Egypte."}]},
+ {"t":"mc","stage":"Context","id":"boek-genesis_1_context","kind":"Meerkeuze","q":"Wat betekent de naam Genesis?","options":["Uittocht","Oorsprong","Liederen"],"answer":1,"exp":"Het boek gaat over hoe alles begint.","passage":{"chapter":1,"from":1,"to":1}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Genesis 1","scenes":[
+  {"title":"Woest en leeg","ref":"Genesis 1:1-5","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"verse","passage":{"chapter":1,"from":1,"to":2}},
+   {"k":"text","text":"De aarde is eerst leeg en donker, en overal is water. God spreekt en er is licht. Hij scheidt licht en donker en noemt ze dag en nacht."},
+   {"k":"text","text":"Steeds gaat het zo: God spreekt en het gebeurt. Elke dag sluit af met avond en morgen."}]},
+  {"title":"Ruimte maken","ref":"Genesis 1:6-13","icon":"mountain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Op de tweede dag maakt God de hemel als scheiding tussen water boven en water beneden."},
+   {"k":"text","text":"Op de derde dag komt er droog land tevoorschijn, naast de zeeën. Op het land gaan planten en bomen groeien. God ziet dat het goed is."},
+   {"k":"ask","q":"Hoe laat God in dit hoofdstuk dingen ontstaan?","options":["Door met andere goden te strijden","Door te spreken","Door mensen om hulp te vragen"],"answer":1,"reply":"Telkens zegt God iets, en dan is het er."}]},
+  {"title":"Vullen met leven","ref":"Genesis 1:14-25","icon":"fish","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Op de vierde dag komen er lichten aan de hemel: een groot licht voor de dag, een klein voor de nacht, en de sterren. Zij geven ook de tijden aan."},
+   {"k":"text","text":"Op de vijfde dag komen de vissen en de vogels. God zegent ze."},
+   {"k":"text","text":"Op de zesde dag maakt God eerst de dieren van het land: vee, kruipende dieren en wilde dieren."}]},
+  {"title":"De mens","ref":"Genesis 1:26-31","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan maakt God de mens, als man en als vrouw. De mens lijkt op een bijzondere manier op Hem: hij is zijn beeld."},
+   {"k":"verse","passage":{"chapter":1,"from":27,"to":27}},
+   {"k":"text","text":"God zegent hen. Zij mogen kinderen krijgen, de aarde bewonen en over de dieren heersen. Planten zijn hun voedsel. Aan het eind is alles zeer goed."},
+   {"k":"ask","q":"Wat is bijzonder aan de mens in vergelijking met de dieren?","options":["De mens is naar Gods beeld gemaakt","De mens is als eerste gemaakt","De mens heeft geen voedsel nodig"],"answer":0,"reply":"Alleen van de mens staat dat hij naar Gods beeld gemaakt is (1:26-27)."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-genesis_1_volgorde","q":"Zet in de goede volgorde wat God maakt","items":["Licht","Droog land en planten","Zon, maan en sterren","De mens"],"exp":"Licht (3), land en planten (9-12), de lichten (14-16) en de mens (26-27).","passage":{"chapter":1,"from":3,"to":27}},
+ {"t":"read","stage":"Lezen","wise":"Let op de zinnen die steeds terugkomen.","passages":[{"chapter":1,"from":1,"to":13},{"chapter":1,"from":26,"to":31}]},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_1_goed","kind":"Meerkeuze","q":"Hoe kijkt God aan het eind naar wat Hij gemaakt heeft?","options":["Het is nog lang niet af","Het is zeer goed","Alleen de mens is goed"],"answer":1,"exp":"Na de zesde dag kijkt God naar alles samen (1:31).","passage":{"chapter":1,"from":31,"to":31}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_1_zon","kind":"Denkvraag","q":"Zon en maan krijgen in dit hoofdstuk een taak. Wat zegt dat over hen?","options":["Ze zijn gemaakt en dienen Gods doel","Ze zijn zelf goden die je moet eren","Ze bestonden al voordat God begon"],"answer":0,"exp":"Veel volken aanbaden zon en maan. Hier zijn het lichten die God maakt (1:16-18).","passage":{"chapter":1,"from":14,"to":18}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_1_vrouw","kind":"Waar of onwaar","q":"In Genesis 1 is alleen de man naar Gods beeld gemaakt.","options":["Waar","Onwaar"],"answer":1,"exp":"Man en vrouw worden allebei genoemd (1:27).","passage":{"chapter":1,"from":27,"to":27}},
+ {"t":"match","stage":"Begrip","id":"boek-genesis_1_koppel","pairs":[["Eerste dag","licht"],["Vijfde dag","vissen en vogels"],["Zesde dag","landdieren en mensen"]],"exp":"Zo verdeelt het hoofdstuk het werk (1:3-5 en 20-31).","passage":{"chapter":1,"from":3,"to":31}},
+ {"t":"info","stage":"Verdieping","title":"Zes dagen, hoe lees je dat?","body":"Christenen lezen de dagen verschillend: als gewone dagen, als lange tijden of als een ordelijke, dichterlijke beschrijving. Het hoofdstuk legt de nadruk op God als Maker en op een goede schepping."},
+ {"t":"reflect","stage":"Verdieping","q":"Het hoofdstuk noemt de schepping goed. Waar zie jij vandaag iets van dat goede?"}
+]}

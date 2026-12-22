@@ -1,0 +1,318 @@
+{
+ "title": "Jakob naar Egypte",
+ "chapter": 46,
+ "book": "Genesis",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een grote verhuizing",
+   "body": "Jakob weet nu dat Jozef leeft. Hij wil hem zien. Maar Kanaän is het land dat God aan zijn familie beloofd heeft. Daar weggaan is een grote stap.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Israël",
+     "value": "De andere naam van Jakob"
+    },
+    {
+     "icon": "road",
+     "label": "Berseba",
+     "value": "Een plaats in het zuiden van Kanaän"
+    },
+    {
+     "icon": "house",
+     "label": "Gosen",
+     "value": "Het deel van Egypte waar de familie gaat wonen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-genesis_46_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom wil Jakob naar Egypte?",
+   "options": [
+    "Hij wil koning van Egypte worden",
+    "Hij wil zijn zoon Jozef zien",
+    "Hij is boos op zijn zonen"
+   ],
+   "answer": 1,
+   "exp": "Aan het eind van hoofdstuk 45 zegt Jakob dat hij Jozef wil zien voordat hij sterft.",
+   "passage": {
+    "chapter": 46,
+    "from": 30,
+    "to": 30
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Genesis 46",
+   "scenes": [
+    {
+     "title": "God spreekt in de nacht",
+     "ref": "Genesis 46:1-4",
+     "icon": "star",
+     "place": "Berseba",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jakob vertrekt met alles wat hij heeft. In Berseba brengt hij offers aan de God van zijn vader Izak."
+      },
+      {
+       "k": "text",
+       "text": "'s Nachts spreekt God tot hem. Jakob zegt: hier ben ik."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 46,
+        "from": 3,
+        "to": 4
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat belooft God aan Jakob?",
+       "options": [
+        "Dat hij nooit meer honger zal hebben",
+        "Dat hij de farao zal opvolgen",
+        "Dat Hij met hem meegaat naar Egypte"
+       ],
+       "answer": 2,
+       "reply": "Jakob hoeft niet bang te zijn. God gaat mee en maakt van zijn familie daar een groot volk."
+      }
+     ]
+    },
+    {
+     "title": "Heel de familie",
+     "ref": "Genesis 46:5-27",
+     "icon": "family",
+     "place": "Kanaän",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De zonen brengen hun vader, de vrouwen en de kinderen op de wagens van de farao. Ook het vee gaat mee."
+      },
+      {
+       "k": "text",
+       "text": "Dan volgt een lange lijst met namen. Die laat zien wie er bij de familie horen: de kinderen en kleinkinderen van Jakob."
+      },
+      {
+       "k": "text",
+       "text": "Ruben, Juda, Jozef en Benjamin staan erin. Met een kleine groep begint het verblijf in Egypte."
+      }
+     ]
+    },
+    {
+     "title": "Het weerzien",
+     "ref": "Genesis 46:28-30",
+     "icon": "heart",
+     "place": "Gosen",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jakob stuurt Juda vooruit om de weg naar Gosen te wijzen."
+      },
+      {
+       "k": "text",
+       "text": "Jozef rijdt zijn vader in zijn wagen tegemoet. Hij valt hem om de hals en huilt lang."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 46,
+        "from": 30,
+        "to": 30
+       }
+      }
+     ]
+    },
+    {
+     "title": "Schaapherders",
+     "ref": "Genesis 46:31-34",
+     "icon": "people",
+     "place": "Gosen",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jozef bereidt zijn broers voor op de farao. Ze moeten zeggen dat ze altijd met vee hebben gewerkt."
+      },
+      {
+       "k": "text",
+       "text": "Zo kunnen ze in Gosen wonen. Egyptenaren hielden afstand van schaapherders."
+      },
+      {
+       "k": "ask",
+       "q": "Wat moeten de broers tegen de farao zeggen?",
+       "options": [
+        "Dat ze mannen zijn die met vee werken",
+        "Dat ze in het paleis willen dienen",
+        "Dat ze snel weer weggaan"
+       ],
+       "answer": 0,
+       "reply": "Jozef wil dat zijn familie een eigen plek krijgt, in Gosen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "De weg van Jakob",
+   "focus": [
+    "Berseba",
+    "Gosen"
+   ],
+   "notes": {
+    "Berseba": "Hier offert Jakob en spreekt God met hem (46:1-4).",
+    "Gosen": "Hier ontmoet Jozef zijn vader (46:28-29)."
+   },
+   "tasks": [
+    {
+     "q": "Waar spreekt God 's nachts met Jakob?",
+     "place": "Berseba",
+     "exp": "Jakob is in Berseba als God tot hem spreekt (46:1-2)."
+    },
+    {
+     "q": "Waar ziet Jakob zijn zoon terug?",
+     "place": "Gosen",
+     "exp": "Jozef komt zijn vader tegemoet in Gosen (46:29)."
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-genesis_46_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Jakob brengt offers in Berseba",
+    "God spreekt tot hem",
+    "De familie reist naar Egypte",
+    "Jozef omhelst zijn vader"
+   ],
+   "exp": "Eerst het offer (1), dan de stem van God (2-4), de reis (5-7) en het weerzien (29).",
+   "passage": {
+    "chapter": 46,
+    "from": 1,
+    "to": 29
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op wat God belooft, en hoe vader en zoon elkaar terugzien.",
+   "passages": [
+    {
+     "chapter": 46,
+     "from": 1,
+     "to": 7
+    },
+    {
+     "chapter": 46,
+     "from": 28,
+     "to": 30
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_46_bang",
+   "kind": "Meerkeuze",
+   "q": "Wat zegt God tegen Jakob over de reis?",
+   "options": [
+    "Dat hij beter thuis kan blijven",
+    "Dat hij niet bang hoeft te zijn",
+    "Dat alleen zijn zonen mogen gaan"
+   ],
+   "answer": 1,
+   "exp": "God zegt: vrees niet, want Ik ga met je mee (46:3-4).",
+   "passage": {
+    "chapter": 46,
+    "from": 3,
+    "to": 4
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_46_waar",
+   "kind": "Waar of onwaar",
+   "q": "Volgens God blijft de familie klein in Egypte.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "God belooft juist dat Hij hen daar tot een groot volk zal maken (46:3).",
+   "passage": {
+    "chapter": 46,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-genesis_46_koppel",
+   "pairs": [
+    [
+     "Berseba",
+     "plaats van offers"
+    ],
+    [
+     "Juda",
+     "gaat vooruit naar Jozef"
+    ],
+    [
+     "De farao",
+     "had de wagens gestuurd"
+    ]
+   ],
+   "exp": "Zie vers 1, vers 28 en vers 5.",
+   "passage": {
+    "chapter": 46,
+    "from": 1,
+    "to": 28
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_46_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom is Gods belofte hier zo belangrijk voor Jakob?",
+   "options": [
+    "Hij weet de weg naar Egypte niet",
+    "Hij wil geen geschenken meenemen",
+    "Hij verlaat het land dat God beloofd had"
+   ],
+   "answer": 2,
+   "exp": "Weggaan uit Kanaän kan voelen als de belofte loslaten. God zegt dat Hij meegaat en hen terugbrengt.",
+   "passage": {
+    "chapter": 46,
+    "from": 3,
+    "to": 4
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Weg en weer terug",
+   "body": "God zegt tegen Abraham in hoofdstuk 15 dat zijn nakomelingen als vreemdelingen in een ander land zullen wonen en later terugkomen. Hier begint dat verblijf. Het boek Exodus vertelt hoe het verder gaat."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "God zegt tegen Jakob: wees niet bang om te gaan. Bij welke stap zou jij die woorden graag horen?"
+  }
+ ]
+}

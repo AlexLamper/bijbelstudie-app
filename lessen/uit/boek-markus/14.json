@@ -1,0 +1,34 @@
+{"title":"De nacht van het verraad","chapter":14,"book":"Markus","steps":[
+{"t":"info","stage":"Context","title":"Het Pascha","body":"De leiders willen Jezus doden. Het is bijna Pascha. Nu gebeurt wat Jezus drie keer heeft aangekondigd.","facts":[{"icon":"calendar","label":"Pascha","value":"Het feest van de bevrijding uit Egypte"},{"icon":"food","label":"De maaltijd","value":"Met ongezuurd brood en wijn"},{"icon":"people","label":"De Raad","value":"Het hoogste Joodse bestuur, met de hogepriester voorop"}]},
+{"t":"outline","stage":"Context","title":"Het laatste deel","body":"Alles wat hiervoor gebeurde, loopt hierop uit.","current":3,"parts":[{"icon":"question","title":"Wie is Hij?","range":"1-8","desc":"Jezus trekt door Galilea en mensen vragen zich af wie Hij is."},{"icon":"road","title":"Op weg","range":"8-10","desc":"Jezus gaat naar Jeruzalem en vertelt dat Hij zal lijden."},{"icon":"house","title":"In Jeruzalem","range":"11-13","desc":"Jezus komt de stad binnen en spreekt in de tempel."},{"icon":"cross","title":"Lijden en opstanding","range":"14-16","desc":"Jezus sterft aan het kruis en staat op uit de dood."}]},
+{"t":"mc","stage":"Context","id":"boek-markus_14_context","kind":"Meerkeuze","q":"Wat werd met het Pascha herdacht?","options":["De bevrijding uit Egypte","De bouw van de eerste tempel","De kroning van koning David"],"answer":0,"exp":"Elk jaar vierde Israël dat God het volk uit Egypte had bevrijd.","passage":{"chapter":14,"from":12,"to":12}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Markus 14","scenes":[
+{"title":"Kostbare olie","ref":"Markus 14:1-11","icon":"heart","place":"Bethanië","visual":"none","beats":[
+{"k":"text","text":"In Bethanië giet een vrouw heel dure olie op het hoofd van Jezus. Sommigen noemen dat verspilling."},
+{"k":"text","text":"Jezus neemt het voor haar op. Zij heeft zijn lichaam al vast gezalfd voor zijn begrafenis."},
+{"k":"text","text":"Daarna gaat Judas, een van de twaalf, naar de overpriesters om Jezus uit te leveren."}]},
+{"title":"De laatste maaltijd","ref":"Markus 14:12-31","icon":"food","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"Aan tafel zegt Jezus dat een van de twaalf Hem zal verraden. Dan breekt Hij brood en geeft de beker rond."},
+{"k":"verse","passage":{"chapter":14,"from":22,"to":24}},
+{"k":"text","text":"Buiten zegt Hij dat ze Hem allemaal in de steek zullen laten. Petrus zegt: ik niet. Jezus zegt dat Petrus Hem die nacht drie keer zal verloochenen."}]},
+{"title":"Getsemane","ref":"Markus 14:32-52","icon":"pray","place":"Gethsémane","visual":"map","beats":[
+{"k":"text","text":"Jezus is zeer bedroefd en bang. Hij bidt of dit lijden voorbij mag gaan."},
+{"k":"verse","passage":{"chapter":14,"from":36,"to":36}},
+{"k":"text","text":"Drie keer vindt Hij zijn leerlingen slapend. Dan komt Judas met gewapende mensen. Hij wijst Jezus aan met een kus. De leerlingen vluchten."},
+{"k":"ask","q":"Wat bidt Jezus uiteindelijk?","options":["Dat zijn vijanden verslagen worden","Dat de wil van de Vader gebeurt","Dat de leerlingen Hem verdedigen"],"answer":1,"reply":"Hij zegt eerlijk wat Hij liever zou willen, en legt zich dan neer bij de wil van zijn Vader."}]},
+{"title":"Voor de Raad","ref":"Markus 14:53-65","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Bij de hogepriester zoekt men bewijs om Jezus te doden. Valse getuigen spreken elkaar tegen. Jezus zwijgt."},
+{"k":"text","text":"Dan vraagt de hogepriester of Hij de Christus is, de Zoon van God. Jezus zegt: Ik ben het."},
+{"k":"text","text":"Ze noemen dat godslastering en veroordelen Hem. Sommigen bespugen en slaan Hem."}]},
+{"title":"De haan kraait","ref":"Markus 14:66-72","icon":"question","place":null,"visual":"none","beats":[
+{"k":"text","text":"Petrus warmt zich bij het vuur. Mensen zeggen dat hij bij Jezus hoort. Drie keer ontkent hij het."},
+{"k":"text","text":"Dan kraait de haan. Petrus herinnert zich de woorden van Jezus en huilt."},
+{"k":"ask","q":"Wat doet Petrus als hij aan de woorden van Jezus denkt?","options":["Hij huilt","Hij trekt zijn zwaard","Hij gaat naar de hogepriester"],"answer":0,"reply":"Hij had zo zeker gesproken. Nu ziet hij wat er van zijn belofte over is."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-markus_14_volgorde","q":"Zet Markus 14 in de goede volgorde","items":["Een vrouw zalft Jezus","Jezus viert de maaltijd met de twaalf","Jezus bidt in Getsemane","Petrus ontkent dat hij Jezus kent"],"exp":"Eerst de zalving (3-9), dan de maaltijd (17-25), het gebed (32-42) en daarna Petrus (66-72).","passage":{"chapter":14,"from":3,"to":72}},
+{"t":"read","stage":"Lezen","wise":"Lees langzaam hoe Jezus bidt, en wat de leerlingen intussen doen.","passages":[{"chapter":14,"from":32,"to":42}]},
+{"t":"mc","stage":"Begrip","id":"boek-markus_14_brood","kind":"Meerkeuze","q":"Waarmee verbindt Jezus de beker?","options":["Met de olie van de vrouw","Met zijn bloed, dat voor velen vergoten wordt","Met het water van de doop in de Jordaan"],"answer":1,"exp":"Jezus geeft brood en beker een nieuwe betekenis: het wijst op zijn sterven voor velen.","passage":{"chapter":14,"from":24,"to":24}},
+{"t":"mc","stage":"Begrip","id":"boek-markus_14_vluchten","kind":"Waar of onwaar","q":"Als Jezus gevangen wordt genomen, blijven de leerlingen bij Hem.","options":["Waar","Onwaar"],"answer":1,"exp":"Ze verlaten Hem allemaal en vluchten.","passage":{"chapter":14,"from":50,"to":50}},
+{"t":"mc","stage":"Begrip","id":"boek-markus_14_denk","kind":"Denkvraag","q":"Eerder mochten mensen niet rondvertellen wie Jezus is. Wat valt nu op?","options":["Jezus blijft zwijgen over wie Hij is","Petrus vertelt het aan de hogepriester","Jezus zegt nu zelf openlijk dat Hij de Christus is"],"answer":2,"exp":"Nu Hij gevangen staat en niemand meer aan een machtige koning denkt, zegt Hij: Ik ben het.","passage":{"chapter":14,"from":61,"to":62}},
+{"t":"match","stage":"Begrip","id":"boek-markus_14_koppel","pairs":[["De vrouw","giet dure olie uit"],["Judas","verraadt met een kus"],["Petrus","zegt Jezus niet te kennen"]],"exp":"Een vrouw geeft veel voor Jezus, terwijl twee van de twaalf Hem laten vallen.","passage":{"chapter":14,"from":3,"to":71}},
+{"t":"info","stage":"Verdieping","title":"Abba","body":"Abba is een Aramees woord voor vader, vertrouwelijk en eerbiedig. Paulus schrijft later dat ook gelovigen door de Geest zo tot God mogen roepen.","passages":[{"book":"Romeinen","chapter":8,"from":15,"to":15}]},
+{"t":"reflect","stage":"Verdieping","q":"Petrus bedoelde het goed en ging toch onderuit. Wat doet het met je dat ook dit in de Bijbel staat?"}]}

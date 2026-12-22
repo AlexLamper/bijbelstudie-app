@@ -1,0 +1,301 @@
+{
+ "title": "Een blinde gaat zien",
+ "chapter": 9,
+ "book": "Johannes",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Blind vanaf de geboorte",
+   "body": "In hoofdstuk 8 noemde Jezus zich het licht van de wereld. Nu geeft Hij licht in de ogen van een man die nooit heeft gezien.",
+   "facts": [
+    {
+     "icon": "question",
+     "label": "Oude gedachte",
+     "value": "Veel mensen dachten dat ziekte een straf voor zonde was"
+    },
+    {
+     "icon": "water",
+     "label": "Siloam",
+     "value": "Een badwater in Jeruzalem. De naam betekent: uitgezonden"
+    },
+    {
+     "icon": "house",
+     "label": "Synagoge",
+     "value": "Plek voor gebed en onderwijs. Eruit gezet worden was heel zwaar"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-johannes_9_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is een synagoge?",
+   "options": [
+    "Een plek voor gebed en onderwijs",
+    "Een bad om zich te wassen",
+    "Het paleis van de hogepriester"
+   ],
+   "answer": 0,
+   "exp": "De synagoge was het middelpunt van het Joodse leven in dorp of stad.",
+   "passage": {
+    "chapter": 9,
+    "from": 22,
+    "to": 22
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Johannes 9",
+   "scenes": [
+    {
+     "title": "Modder en water",
+     "ref": "Johannes 9:1-12",
+     "icon": "water",
+     "place": "Siloam",
+     "visual": "photo",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus ziet een man die blind geboren is. De leerlingen vragen wie gezondigd heeft: hij of zijn ouders."
+      },
+      {
+       "k": "text",
+       "text": "Jezus zegt: geen van beiden. In deze man zal zichtbaar worden wat God doet."
+      },
+      {
+       "k": "text",
+       "text": "Hij maakt modder met speeksel, smeert die op de ogen en zegt dat de man zich in Siloam moet wassen. De man komt ziend terug. De buren kunnen het bijna niet geloven."
+      },
+      {
+       "k": "ask",
+       "q": "Wat zegt Jezus over de oorzaak van de blindheid?",
+       "options": [
+        "De ouders hebben iets verkeerd gedaan",
+        "Niet de zonde van hem of zijn ouders",
+        "De man heeft zelf gezondigd"
+       ],
+       "answer": 1,
+       "reply": "Jezus wijst niet naar schuld, maar naar wat God gaat doen."
+      }
+     ]
+    },
+    {
+     "title": "Een verhoor",
+     "ref": "Johannes 9:13-23",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het was sabbat. Sommige farizeeën zeggen dat Jezus daarom niet van God kan zijn. Anderen vragen hoe een zondaar zulke tekenen kan doen."
+      },
+      {
+       "k": "text",
+       "text": "Ze roepen de ouders. Die zeggen dat hij hun zoon is en blind geboren was. Vraag de rest maar aan hemzelf, zeggen ze."
+      },
+      {
+       "k": "text",
+       "text": "Ze zijn bang. Wie zegt dat Jezus de Christus is, wordt uit de synagoge gezet."
+      }
+     ]
+    },
+    {
+     "title": "Een ding weet ik",
+     "ref": "Johannes 9:24-34",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De man moet weer komen. Zij zeggen dat Jezus een zondaar is. Hij blijft bij wat hij zelf heeft meegemaakt."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 9,
+        "from": 25,
+        "to": 25
+       }
+      },
+      {
+       "k": "text",
+       "text": "Hij zegt dat Jezus niets had kunnen doen als Hij niet van God kwam. Dan zetten ze hem eruit."
+      },
+      {
+       "k": "ask",
+       "q": "Waar houdt de man aan vast?",
+       "options": [
+        "Dat hij blind was en nu kan zien",
+        "Dat de farizeeën altijd gelijk hebben",
+        "Dat zijn ouders hem genazen"
+       ],
+       "answer": 0,
+       "reply": "Hij weet nog niet alles, maar dit kan niemand hem afnemen."
+      }
+     ]
+    },
+    {
+     "title": "Wie ziet er echt?",
+     "ref": "Johannes 9:35-41",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus zoekt de man op en vraagt of hij in Hem gelooft. De man wil weten wie Hij bedoelt. Jezus zegt dat hij Hem nu ziet en hoort."
+      },
+      {
+       "k": "text",
+       "text": "De man zegt dat hij gelooft, en aanbidt Hem."
+      },
+      {
+       "k": "text",
+       "text": "Jezus zegt dat blinden zullen zien, en dat wie denkt te zien, blind kan zijn. Dat raakt de farizeeën."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-johannes_9_volgorde",
+   "q": "Zet Johannes 9 in de goede volgorde",
+   "items": [
+    "De man wast zich in Siloam",
+    "De ouders worden ondervraagd",
+    "De man wordt eruit gezet",
+    "Jezus zoekt hem op"
+   ],
+   "exp": "Eerst gaan zijn ogen open, daarna gaat hij steeds beter zien wie Jezus is.",
+   "passage": {
+    "chapter": 9,
+    "from": 7,
+    "to": 38
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op hoe de man Jezus noemt: een mens, een profeet, en aan het eind aanbidt hij Hem.",
+   "passages": [
+    {
+     "chapter": 9,
+     "from": 1,
+     "to": 12
+    },
+    {
+     "chapter": 9,
+     "from": 35,
+     "to": 38
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-johannes_9_ouders",
+   "kind": "Meerkeuze",
+   "q": "Waarom zeggen de ouders zo weinig?",
+   "options": [
+    "Ze zijn bang om uit de synagoge gezet te worden",
+    "Ze kennen hun zoon niet meer",
+    "Ze willen geld verdienen aan het verhaal"
+   ],
+   "answer": 0,
+   "exp": "De leiders hadden al besloten wie Jezus beleed, uit te sluiten.",
+   "passage": {
+    "chapter": 9,
+    "from": 22,
+    "to": 23
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-johannes_9_zien",
+   "kind": "Denkvraag",
+   "q": "Wat bedoelt Jezus met blind zijn aan het eind?",
+   "options": [
+    "Niet goed kunnen zien door ouderdom",
+    "Niet willen zien wie Hij is, en denken dat je het weet",
+    "Nooit in de tempel geweest zijn"
+   ],
+   "answer": 1,
+   "exp": "De farizeeën zeggen dat ze zien, en juist daarom blijft hun schuld.",
+   "passage": {
+    "chapter": 9,
+    "from": 39,
+    "to": 41
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-johannes_9_sabbat",
+   "kind": "Waar of onwaar",
+   "q": "Alle farizeeën zijn het met elkaar eens over Jezus.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Er ontstaat onenigheid: sommigen wijzen op de sabbat, anderen op de tekenen.",
+   "passage": {
+    "chapter": 9,
+    "from": 16,
+    "to": 16
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-johannes_9_koppel",
+   "pairs": [
+    [
+     "De leerlingen",
+     "vragen wie gezondigd heeft"
+    ],
+    [
+     "De buren",
+     "twijfelen of hij het is"
+    ],
+    [
+     "De ouders",
+     "durven weinig te zeggen"
+    ]
+   ],
+   "exp": "Iedereen om de man heen reageert anders.",
+   "passage": {
+    "chapter": 9,
+    "from": 2,
+    "to": 21
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Ogen die opengaan",
+   "body": "De profeet Jesaja sprak over een tijd waarin ogen van blinden opengaan. De man in dit hoofdstuk zegt zelf dat zoiets nog nooit is gehoord.",
+   "passages": [
+    {
+     "book": "Jesaja",
+     "chapter": 35,
+     "from": 5,
+     "to": 5
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "De man zegt eerlijk wat hij wel en niet weet. Wat weet jij zelf zeker, en waar zoek je nog?"
+  }
+ ]
+}

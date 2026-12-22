@@ -1,0 +1,305 @@
+{
+ "title": "De laatste woorden van Jakob",
+ "chapter": 49,
+ "book": "Genesis",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Alle zonen bij het bed",
+   "body": "Jakob roept zijn twaalf zonen bij zich. Hij spreekt over wat er later met hen zal gebeuren. Zijn woorden zijn als een gedicht, vol beelden van dieren en planten.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Twaalf stammen",
+     "value": "De nakomelingen van de zonen van Israël"
+    },
+    {
+     "icon": "book",
+     "label": "Dichterlijk",
+     "value": "Veel woorden zijn beelden en niet letterlijk"
+    },
+    {
+     "icon": "crown",
+     "label": "Scepter",
+     "value": "De staf van een koning, teken van macht"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-genesis_49_context",
+   "kind": "Meerkeuze",
+   "q": "Wie roept Jakob bij zich?",
+   "options": [
+    "De wijzen van Egypte",
+    "Zijn zonen",
+    "De farao en zijn dienaren"
+   ],
+   "answer": 1,
+   "exp": "Jakob roept zijn zonen samen om hen toe te spreken (49:1-2).",
+   "passage": {
+    "chapter": 49,
+    "from": 1,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Genesis 49",
+   "scenes": [
+    {
+     "title": "De drie oudsten",
+     "ref": "Genesis 49:1-7",
+     "icon": "warning",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jakob begint bij Ruben, de oudste. Ruben was sterk, maar zal niet de eerste zijn. Hij had met Bilha, de bijvrouw van zijn vader, geslapen (35:22)."
+      },
+      {
+       "k": "text",
+       "text": "Simeon en Levi worden samen genoemd. In hun woede hebben ze geweld gebruikt."
+      },
+      {
+       "k": "text",
+       "text": "Jakob keurt die woede af. Hun nakomelingen zullen verspreid wonen."
+      }
+     ]
+    },
+    {
+     "title": "Juda, de leeuw",
+     "ref": "Genesis 49:8-12",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Over Juda zegt Jakob dat zijn broers hem zullen prijzen en voor hem buigen. Hij vergelijkt hem met een jonge leeuw."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 49,
+        "from": 10,
+        "to": 10
+       }
+      },
+      {
+       "k": "text",
+       "text": "Juda krijgt dus een leidende plaats: bij hem hoort de koninklijke macht."
+      },
+      {
+       "k": "ask",
+       "q": "Met welk dier vergelijkt Jakob Juda?",
+       "options": [
+        "Met een slang",
+        "Met een wolf",
+        "Met een leeuw"
+       ],
+       "answer": 2,
+       "reply": "De leeuw is een beeld van kracht en gezag."
+      }
+     ]
+    },
+    {
+     "title": "Jozef en de anderen",
+     "ref": "Genesis 49:13-28",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Elke zoon krijgt eigen woorden. Benjamin is als een wolf, Nafthali als een hinde."
+      },
+      {
+       "k": "text",
+       "text": "Jozef is als een vruchtbare tak bij een bron. Hij werd aangevallen, maar bleef sterk door de God van Jakob."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 49,
+        "from": 25,
+        "to": 25
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Door wie bleef Jozef volgens Jakob sterk?",
+       "options": [
+        "Door God",
+        "Door de farao",
+        "Door zijn broers"
+       ],
+       "answer": 0,
+       "reply": "Jakob noemt God de Machtige van Jakob, die Jozef helpt en zegent."
+      }
+     ]
+    },
+    {
+     "title": "Het graf in Kanaän",
+     "ref": "Genesis 49:29-33",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jakob vraagt al zijn zonen om hem te begraven in de grot bij Mamre, in Kanaän."
+      },
+      {
+       "k": "text",
+       "text": "Daar liggen Abraham en Sara, Izak en Rebekka, en ook Lea."
+      },
+      {
+       "k": "text",
+       "text": "Dan sterft Jakob."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-genesis_49_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Jakob roept zijn zonen",
+    "Hij spreekt over Juda",
+    "Hij spreekt over Jozef",
+    "Hij vraagt om het graf bij zijn vaderen"
+   ],
+   "exp": "Eerst het samenroepen (1), dan Juda (8), Jozef (22) en het graf (29).",
+   "passage": {
+    "chapter": 49,
+    "from": 1,
+    "to": 29
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op de beelden. Wat zegt Jakob over Juda en over Jozef?",
+   "passages": [
+    {
+     "chapter": 49,
+     "from": 8,
+     "to": 12
+    },
+    {
+     "chapter": 49,
+     "from": 22,
+     "to": 26
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_49_geweld",
+   "kind": "Meerkeuze",
+   "q": "Wat keurt Jakob af bij Simeon en Levi?",
+   "options": [
+    "Hun werk met vee",
+    "Hun geweld in woede",
+    "Hun reis naar Egypte"
+   ],
+   "answer": 1,
+   "exp": "Hij vervloekt hun toorn, omdat die zo hard was (49:5-7).",
+   "passage": {
+    "chapter": 49,
+    "from": 5,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_49_waar",
+   "kind": "Waar of onwaar",
+   "q": "Jakob spreekt alleen maar mooie woorden over al zijn zonen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Ruben, Simeon en Levi horen ook ernstige woorden over wat ze deden (49:3-7).",
+   "passage": {
+    "chapter": 49,
+    "from": 3,
+    "to": 7
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-genesis_49_koppel",
+   "pairs": [
+    [
+     "Juda",
+     "een jonge leeuw"
+    ],
+    [
+     "Jozef",
+     "een vruchtbare tak"
+    ],
+    [
+     "Benjamin",
+     "een wolf"
+    ]
+   ],
+   "exp": "Zie vers 9, vers 22 en vers 27.",
+   "passage": {
+    "chapter": 49,
+    "from": 9,
+    "to": 27
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_49_denk",
+   "kind": "Denkvraag",
+   "q": "Welke zoon krijgt de belofte van leiderschap?",
+   "options": [
+    "Ruben, omdat hij de oudste is",
+    "Simeon, omdat hij sterk is",
+    "Juda, die zijn broers zullen prijzen"
+   ],
+   "answer": 2,
+   "exp": "Niet de oudste maar Juda krijgt de scepter (49:8-10). Uit zijn stam komt later koning David.",
+   "passage": {
+    "chapter": 49,
+    "from": 8,
+    "to": 10
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "De leeuw uit Juda",
+   "body": "Het laatste bijbelboek, Openbaring, noemt Jezus de Leeuw uit de stam van Juda. Dat sluit aan bij het beeld dat Jakob hier gebruikt. Veel christenen lezen Genesis 49:10 ook als een belofte over de Messias.",
+   "passages": [
+    {
+     "book": "Openbaring",
+     "chapter": 5,
+     "from": 5,
+     "to": 5
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Jakob noemt bij zijn zonen zowel wat goed is als wat misging. Wat zou jij hopen dat iemand later over jou zegt?"
+  }
+ ]
+}

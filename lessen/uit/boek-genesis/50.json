@@ -1,0 +1,330 @@
+{
+ "title": "God dacht het ten goede",
+ "chapter": 50,
+ "book": "Genesis",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het slot van Genesis",
+   "body": "Jakob is gestorven. Zijn zonen willen doen wat hij vroeg: hem in Kanaän begraven. En de broers vragen zich af wat er nu met hen gebeurt.",
+   "facts": [
+    {
+     "icon": "heart",
+     "label": "Rouw",
+     "value": "Verdriet om iemand die gestorven is"
+    },
+    {
+     "icon": "hand",
+     "label": "Balsemen",
+     "value": "Een lichaam bewerken zodat het lang bewaard blijft"
+    },
+    {
+     "icon": "house",
+     "label": "Grot van Machpela",
+     "value": "Het familiegraf in Kanaän"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-genesis_50_context",
+   "kind": "Meerkeuze",
+   "q": "Wat had Jakob aan zijn zonen gevraagd?",
+   "options": [
+    "Voorgoed in Egypte te blijven",
+    "De farao te gaan dienen",
+    "Hem in Kanaän te begraven"
+   ],
+   "answer": 2,
+   "exp": "Jakob wilde in het familiegraf bij Mamre liggen (49:29-30).",
+   "passage": {
+    "chapter": 50,
+    "from": 5,
+    "to": 5
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Genesis 50",
+   "scenes": [
+    {
+     "title": "Rouw om Jakob",
+     "ref": "Genesis 50:1-6",
+     "icon": "heart",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jozef huilt over zijn vader en kust hem. De artsen balsemen Jakob."
+      },
+      {
+       "k": "text",
+       "text": "De Egyptenaren rouwen lang om hem."
+      },
+      {
+       "k": "text",
+       "text": "Jozef vraagt of hij zijn vader mag begraven, zoals hij gezworen heeft. De farao vindt het goed."
+      }
+     ]
+    },
+    {
+     "title": "Naar Kanaän",
+     "ref": "Genesis 50:7-14",
+     "icon": "road",
+     "place": "Machpelah",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een grote stoet gaat mee: dienaren van de farao, oudsten van Egypte en de hele familie. De kleine kinderen en het vee blijven in Gosen."
+      },
+      {
+       "k": "text",
+       "text": "Bij de Jordaan houden ze zeven dagen rouw."
+      },
+      {
+       "k": "text",
+       "text": "De zonen begraven Jakob in de grot van Machpela. Daarna gaan ze terug naar Egypte."
+      }
+     ]
+    },
+    {
+     "title": "De angst van de broers",
+     "ref": "Genesis 50:15-18",
+     "icon": "warning",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu hun vader dood is, worden de broers bang. Misschien neemt Jozef toch nog wraak."
+      },
+      {
+       "k": "text",
+       "text": "Ze laten zeggen dat hun vader gevraagd heeft om hen te vergeven. Jozef huilt als hij dat hoort."
+      },
+      {
+       "k": "text",
+       "text": "Dan komen ze zelf, vallen voor hem neer en zeggen dat ze zijn dienaren zijn."
+      },
+      {
+       "k": "ask",
+       "q": "Waar zijn de broers bang voor?",
+       "options": [
+        "Dat Jozef hen nu gaat straffen",
+        "Dat de honger terugkomt",
+        "Dat ze Jakob niet mogen begraven"
+       ],
+       "answer": 0,
+       "reply": "Hun oude schuld zit nog in hen, ook na al die jaren."
+      }
+     ]
+    },
+    {
+     "title": "Wees niet bang",
+     "ref": "Genesis 50:19-21",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jozef wil niet op de plaats van God gaan zitten."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 50,
+        "from": 20,
+        "to": 20
+       }
+      },
+      {
+       "k": "text",
+       "text": "Hij belooft voor hen en hun kinderen te zorgen. Zo troost hij hen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat zegt Jozef over het kwaad van zijn broers?",
+       "options": [
+        "Het was eigenlijk niet zo erg",
+        "God heeft het ten goede gebruikt",
+        "Hij weet het niet meer"
+       ],
+       "answer": 1,
+       "reply": "Jozef noemt het kwaad, maar ziet dat God er levens door redde."
+      }
+     ]
+    },
+    {
+     "title": "Jozef sterft",
+     "ref": "Genesis 50:22-26",
+     "icon": "calendar",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jozef wordt oud en ziet zijn achterkleinkinderen."
+      },
+      {
+       "k": "text",
+       "text": "Hij zegt dat God zijn volk zeker zal opzoeken en terugbrengen naar het beloofde land. Dan moeten ze zijn botten meenemen."
+      },
+      {
+       "k": "text",
+       "text": "Jozef sterft en wordt in een kist gelegd in Egypte."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "De laatste reis van Jakob",
+   "focus": [
+    "Egypte",
+    "Machpelah"
+   ],
+   "notes": {
+    "Egypte": "Hier sterft Jakob en hier woont de familie (50:1-8).",
+    "Machpelah": "In deze grot wordt Jakob begraven (50:13)."
+   },
+   "tasks": [
+    {
+     "q": "Waar wordt Jakob begraven?",
+     "place": "Machpelah",
+     "exp": "Zijn zonen begraven hem in de grot van Machpela (50:13)."
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op waar de broers bang voor zijn en wat Jozef antwoordt.",
+   "passages": [
+    {
+     "chapter": 50,
+     "from": 15,
+     "to": 21
+    },
+    {
+     "chapter": 50,
+     "from": 24,
+     "to": 26
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_50_god",
+   "kind": "Meerkeuze",
+   "q": "Waarom neemt Jozef geen wraak?",
+   "options": [
+    "De farao heeft het verboden",
+    "Hij is zijn broers vergeten",
+    "Hij is niet in de plaats van God"
+   ],
+   "answer": 2,
+   "exp": "Oordelen laat hij aan God. En hij ziet dat God iets goeds deed (50:19-20).",
+   "passage": {
+    "chapter": 50,
+    "from": 19,
+    "to": 20
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_50_waar",
+   "kind": "Waar of onwaar",
+   "q": "Jozef verwacht dat zijn familie voor altijd in Egypte blijft.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij zegt juist dat God hen zal terugbrengen naar het beloofde land (50:24).",
+   "passage": {
+    "chapter": 50,
+    "from": 24,
+    "to": 25
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-genesis_50_koppel",
+   "pairs": [
+    [
+     "Grot van Machpela",
+     "graf van Jakob"
+    ],
+    [
+     "Kist in Egypte",
+     "hierin ligt Jozef"
+    ],
+    [
+     "Botten van Jozef",
+     "moeten later mee"
+    ]
+   ],
+   "exp": "Zie vers 13, vers 26 en vers 25.",
+   "passage": {
+    "chapter": 50,
+    "from": 13,
+    "to": 26
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_50_denk",
+   "kind": "Denkvraag",
+   "q": "Genesis eindigt met een kist in Egypte. Waarom is dat geen einde zonder hoop?",
+   "options": [
+    "Jozef wijst vooruit naar Gods belofte",
+    "De farao wordt de leider van het volk",
+    "De broers gaan alleen terug naar Kanaän"
+   ],
+   "answer": 0,
+   "exp": "Jozef vertrouwt erop dat God zijn volk zal opzoeken en thuisbrengen (50:24-25).",
+   "passage": {
+    "chapter": 50,
+    "from": 24,
+    "to": 26
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Van begin tot eind",
+   "body": "Genesis begint met een goede schepping en vertelt hoe het kwaad binnenkomt. Aan het slot zegt Jozef dat God zelfs kwade plannen ten goede kan gebruiken. Dat maakt het kwaad niet goed, maar God is er niet machteloos tegenover."
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "De botten van Jozef",
+   "body": "De brief aan de Hebreeën noemt Jozefs opdracht over zijn botten als een daad van geloof. Hij rekende op de uittocht voordat die gebeurde.",
+   "passages": [
+    {
+     "book": "Hebreeën",
+     "chapter": 11,
+     "from": 22,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Jozef kijkt terug op veel pijn en ziet toch dat God iets goeds deed. Hoe klinkt dat voor jou?"
+  }
+ ]
+}

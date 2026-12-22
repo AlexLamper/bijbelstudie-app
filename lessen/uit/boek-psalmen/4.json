@@ -1,0 +1,292 @@
+{
+ "title": "Rustig worden voor de nacht",
+ "chapter": 4,
+ "book": "Psalmen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een lied voor de avond",
+   "body": "David bidt in moeilijkheden en spreekt ook mensen om hem heen toe. Het lied eindigt met gaan slapen in vrede.",
+   "facts": [
+    {
+     "icon": "pen",
+     "label": "Van wie",
+     "value": "Boven de psalm staat de naam van David"
+    },
+    {
+     "icon": "people",
+     "label": "Opperzangmeester",
+     "value": "De leider van de zangers"
+    },
+    {
+     "icon": "bed",
+     "label": "Sfeer",
+     "value": "Van onrust naar rust aan het einde van de dag"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-psalmen_4_context",
+   "kind": "Meerkeuze",
+   "q": "Tegen wie spreekt David in deze psalm?",
+   "options": [
+    "Alleen tegen de dieren in het veld",
+    "Alleen tegen een koning uit een ander land",
+    "Tegen God en tegen mensen om hem heen"
+   ],
+   "answer": 2,
+   "exp": "Hij begint tegen God, richt zich tot mensen en keert terug tot God.",
+   "passage": {
+    "chapter": 4,
+    "from": 2,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Psalm 4",
+   "scenes": [
+    {
+     "title": "Ruimte in de benauwdheid",
+     "ref": "Psalm 4:2",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David vraagt God om te luisteren."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 4,
+        "from": 2,
+        "to": 2
+       }
+      },
+      {
+       "k": "text",
+       "text": "Benauwd betekent letterlijk dat het nauw is. God heeft hem eerder ruimte gegeven, en daar doet David nu een beroep op."
+      }
+     ]
+    },
+    {
+     "title": "Een woord tot de mannen",
+     "ref": "Psalm 4:3-4",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan spreekt hij mensen aan die zijn eer aanvallen. Zij houden van leegte en leugen."
+      },
+      {
+       "k": "text",
+       "text": "David zegt: de HEER heeft zijn trouwe dienaar apart gezet en hoort mij als ik roep."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom laat David zich niet van zijn stuk brengen?",
+       "options": [
+        "Hij is sneller dan zijn tegenstanders",
+        "Hij weet dat de HEER naar hem luistert",
+        "Hij heeft meer vrienden dan zij"
+       ],
+       "answer": 1,
+       "reply": "Wat anderen van hem zeggen, weegt niet op tegen Gods aandacht."
+      }
+     ]
+    },
+    {
+     "title": "Eerst stil worden",
+     "ref": "Psalm 4:5-6",
+     "icon": "bed",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David geeft raad aan wie opgewonden is: zondig niet, denk na op je bed en wees stil."
+      },
+      {
+       "k": "text",
+       "text": "Daarna volgt: breng offers op de goede manier en vertrouw op de HEER."
+      },
+      {
+       "k": "ask",
+       "q": "Wat moet iemand die opgewonden is volgens David doen?",
+       "options": [
+        "De hele nacht feestvieren",
+        "Stil worden en nadenken",
+        "Meteen terugslaan"
+       ],
+       "answer": 1,
+       "reply": "Eerst stil zijn helpt om niet in boosheid verkeerd te doen."
+      }
+     ]
+    },
+    {
+     "title": "Meer dan een goede oogst",
+     "ref": "Psalm 4:7-9",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Veel mensen vragen: wie laat ons iets goeds zien? David vraagt dat God hen vriendelijk aankijkt."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 4,
+        "from": 8,
+        "to": 8
+       }
+      },
+      {
+       "k": "text",
+       "text": "Zijn vreugde is groter dan die van mensen met volop graan en wijn. Daarom kan hij rustig gaan slapen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-psalmen_4_volgorde",
+   "q": "Zet het verloop van de psalm in de goede volgorde",
+   "items": [
+    "David vraagt God om te luisteren",
+    "Hij spreekt mensen om hem heen toe",
+    "Hij raadt aan stil te worden",
+    "Hij gaat in vrede slapen"
+   ],
+   "exp": "Van gebed (2) naar de mannen (3-4), de stilte (5) en de slaap (9).",
+   "passage": {
+    "chapter": 4,
+    "from": 2,
+    "to": 9
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees dit lied eens aan het eind van de dag. Let op de weg van roepen naar slapen.",
+   "passages": [
+    {
+     "chapter": 4,
+     "from": 2,
+     "to": 9
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_4_vreugde",
+   "kind": "Meerkeuze",
+   "q": "Waarmee vergelijkt David zijn vreugde?",
+   "options": [
+    "Met de vreugde over een rijke oogst",
+    "Met de vreugde over een gewonnen oorlog",
+    "Met de vreugde van een bruiloft"
+   ],
+   "answer": 0,
+   "exp": "Hij zegt dat God hem meer blijdschap geeft dan overvloed aan graan en wijn.",
+   "passage": {
+    "chapter": 4,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_4_veilig",
+   "kind": "Meerkeuze",
+   "q": "Waarom kan David veilig slapen?",
+   "options": [
+    "De HEER laat hem veilig wonen",
+    "Zijn tegenstanders zijn al vertrokken",
+    "Er staan wachters rond zijn bed"
+   ],
+   "answer": 0,
+   "exp": "Het slot noemt alleen de HEER als reden voor zijn veiligheid.",
+   "passage": {
+    "chapter": 4,
+    "from": 9,
+    "to": 9
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_4_waar",
+   "kind": "Waar of onwaar",
+   "q": "Volgens David geeft God hem meer vreugde dan een grote oogst.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Zijn vreugde in God is groter dan die over veel graan en wijn.",
+   "passage": {
+    "chapter": 4,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-psalmen_4_koppel",
+   "pairs": [
+    [
+     "Benauwdheid",
+     "God geeft ruimte"
+    ],
+    [
+     "Onrust op bed",
+     "stil worden en nadenken"
+    ],
+    [
+     "Nacht",
+     "in vrede slapen"
+    ]
+   ],
+   "exp": "Het lied gaat van benauwdheid (2) via stilte (5) naar slaap (9).",
+   "passage": {
+    "chapter": 4,
+    "from": 2,
+    "to": 9
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Boos, maar niet verkeerd",
+   "body": "De eerste vertaling van het Oude Testament in het Grieks geeft vers 5 weer als: word boos, maar zondig niet. Paulus gebruikt die woorden en zegt erbij dat je boosheid niet tot de nacht moet blijven hangen.",
+   "passages": [
+    {
+     "book": "Efeziërs",
+     "chapter": 4,
+     "from": 26,
+     "to": 27
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wat neem jij meestal mee naar bed, en wat zou je liever neerleggen?"
+  }
+ ]
+}

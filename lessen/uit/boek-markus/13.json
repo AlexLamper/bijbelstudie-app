@@ -1,0 +1,29 @@
+{"title":"Blijf wakker","chapter":13,"book":"Markus","steps":[
+{"t":"info","stage":"Context","title":"Over wat komen gaat","body":"Na de vragen in de tempel gaat Jezus naar buiten. Hij spreekt lang over wat komen gaat. Christenen leggen delen hiervan verschillend uit.","facts":[{"icon":"house","label":"De tempel","value":"Een enorm en prachtig gebouw"},{"icon":"calendar","label":"Jaar 70","value":"De Romeinen verwoestten toen de tempel"},{"icon":"crown","label":"Zoon des mensen","value":"Zo noemt Jezus zichzelf, ook als Hij over zijn komst spreekt"}]},
+{"t":"mc","stage":"Context","id":"boek-markus_13_context","kind":"Meerkeuze","q":"Wat gebeurde er in het jaar 70 met de tempel?","options":["De Romeinen verwoestten hem","Hij werd voor het eerst gebouwd","Hij werd aan de keizer verkocht"],"answer":0,"exp":"De tempel die de leerlingen bewonderden, is verwoest. Jezus had daarover gesproken.","passage":{"chapter":13,"from":2,"to":2}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Markus 13","scenes":[
+{"title":"Geen steen op de andere","ref":"Markus 13:1-4","icon":"house","place":"Olijfberg","visual":"map","beats":[
+{"k":"text","text":"Een leerling bewondert de grote stenen van de tempel. Jezus zegt dat alles afgebroken zal worden."},
+{"k":"text","text":"Op de Olijfberg vragen vier leerlingen wanneer dat gebeurt en waaraan ze dat kunnen zien."}]},
+{"title":"Laat je niet misleiden","ref":"Markus 13:5-13","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Jezus waarschuwt: velen zullen mensen misleiden. Er komen oorlogen, aardbevingen en honger, maar dat is nog niet het einde."},
+{"k":"text","text":"Zijn volgelingen worden voor rechters en koningen gebracht. Het goede nieuws moet eerst aan alle volken verteld worden."},
+{"k":"text","text":"Ze hoeven niet bang te zijn wat ze moeten zeggen: de Heilige Geest helpt hen. Wie volhoudt tot het einde, wordt gered."},
+{"k":"ask","q":"Wat belooft Jezus aan wie voor rechters moet verschijnen?","options":["Dat ze nooit gestraft worden","Dat de Heilige Geest geeft wat ze moeten zeggen","Dat koningen meteen gaan geloven"],"answer":1,"reply":"Jezus belooft geen makkelijke weg. Wel dat ze er niet alleen voor staan."}]},
+{"title":"Grote nood en zijn komst","ref":"Markus 13:14-27","icon":"star","place":null,"visual":"none","beats":[
+{"k":"text","text":"Jezus spreekt over een tijd van grote nood. Wie in Judea is, moet dan vluchten."},
+{"k":"text","text":"Daarna gebruikt Hij grote beelden: zon en maan worden donker. Dan zien mensen de Zoon des mensen komen op de wolken, met macht."},
+{"k":"text","text":"Hij verzamelt de mensen die bij Hem horen, van overal op aarde."}]},
+{"title":"Let op de vijgenboom","ref":"Markus 13:28-37","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"Als een vijgenboom blad krijgt, weet je dat de zomer komt. Let zo op de tekenen. Zijn woorden blijven voor altijd."},
+{"k":"verse","passage":{"chapter":13,"from":32,"to":32}},
+{"k":"text","text":"Het is als een heer die op reis gaat en elke knecht een taak geeft. Niemand weet wanneer hij terugkomt."},
+{"k":"ask","q":"Wie weet de dag en het uur?","options":["De leerlingen","De engelen","Alleen de Vader"],"answer":2,"reply":"Daarom gaat het niet om rekenen, maar om waakzaam blijven."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-markus_13_volgorde","q":"Zet de rede van Jezus in de goede volgorde","items":["De tempel zal afgebroken worden","Laat je niet misleiden","De Zoon des mensen komt op de wolken","Blijf wakker"],"exp":"Eerst de tempel (1-2), dan de waarschuwing (5), zijn komst (26) en aan het slot de oproep om te waken (37).","passage":{"chapter":13,"from":1,"to":37}},
+{"t":"read","stage":"Lezen","wise":"Let op hoe vaak Jezus zegt dat je moet oppassen of wakker blijven.","passages":[{"chapter":13,"from":9,"to":13},{"chapter":13,"from":32,"to":37}]},
+{"t":"mc","stage":"Begrip","id":"boek-markus_13_oorlog","kind":"Waar of onwaar","q":"Jezus zegt dat het einde er direct is zodra mensen over oorlogen horen.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij zegt juist: schrik niet, het is nog niet het einde.","passage":{"chapter":13,"from":7,"to":7}},
+{"t":"mc","stage":"Begrip","id":"boek-markus_13_waken","kind":"Meerkeuze","q":"Wat betekent waken in het verhaal van de heer op reis?","options":["Klaar zijn en je taak trouw doen","Nooit meer gaan slapen","De datum van zijn terugkomst uitrekenen"],"answer":0,"exp":"Elke knecht heeft een taak. Wie die doet, is klaar als de heer komt.","passage":{"chapter":13,"from":34,"to":35}},
+{"t":"mc","stage":"Begrip","id":"boek-markus_13_denk","kind":"Denkvraag","q":"Waarom vertelt Jezus dit aan zijn leerlingen?","options":["Zodat ze precies weten wanneer alles gebeurt","Zodat ze niet misleid of bang worden en volhouden","Zodat ze de tempel op tijd kunnen herstellen"],"answer":1,"exp":"Steeds klinkt: pas op, schrik niet, houd vol. Het doel is trouw blijven.","passage":{"chapter":13,"from":23,"to":23}},
+{"t":"match","stage":"Begrip","id":"boek-markus_13_koppel","pairs":[["De tempelstenen","zullen afgebroken worden"],["De vijgenboom","laat zien dat de zomer komt"],["De woorden van Jezus","gaan nooit voorbij"]],"exp":"Gebouwen verdwijnen, maar wat Jezus zegt blijft.","passage":{"chapter":13,"from":2,"to":31}},
+{"t":"info","stage":"Verdieping","title":"Een beeld uit Daniël","body":"De Zoon des mensen op de wolken komt uit een visioen van Daniël. Daar krijgt iemand die op een mens lijkt van God heerschappij die nooit eindigt. Jezus past dat beeld op zichzelf toe.","passages":[{"book":"Daniël","chapter":7,"from":13,"to":14}]},
+{"t":"reflect","stage":"Verdieping","q":"Niemand weet de dag. Hoe zou je rustig en toch waakzaam kunnen leven?"}]}

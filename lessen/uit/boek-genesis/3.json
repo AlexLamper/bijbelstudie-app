@@ -1,0 +1,31 @@
+{"title":"Van de boom gegeten","chapter":3,"book":"Genesis","steps":[
+ {"t":"info","stage":"Context","title":"Wat er op het spel staat","body":"De man en de vrouw leven in de hof. Zij mogen van alle bomen eten, behalve van een. In dit hoofdstuk komt er iemand die aan Gods woord laat twijfelen.","facts":[{"icon":"warning","label":"De grens","value":"Niet eten van de boom van de kennis van goed en kwaad"},{"icon":"question","label":"Slang","value":"Een listig dier dat begint te spreken"},{"icon":"scroll","label":"Zondeval","value":"Zo noemen veel christenen wat hier gebeurt"}]},
+ {"t":"mc","stage":"Context","id":"boek-genesis_3_context","kind":"Meerkeuze","q":"Welke grens had God de mens gegeven?","options":["Niet buiten de hof komen","Niet van een bepaalde boom eten","Geen namen aan dieren geven"],"answer":1,"exp":"Dat verbod stond in hoofdstuk 2.","passage":{"chapter":3,"from":2,"to":3}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Genesis 3","scenes":[
+  {"title":"De vraag van de slang","ref":"Genesis 3:1-5","icon":"question","place":"Eden","visual":"none","beats":[
+   {"k":"text","text":"De slang vraagt de vrouw of God echt iets over de bomen verboden heeft. Zij legt uit dat alleen de boom midden in de hof niet mag."},
+   {"k":"verse","passage":{"chapter":3,"from":4,"to":5}},
+   {"k":"text","text":"De slang spreekt God tegen. Hij doet alsof God iets goeds voor hen achterhoudt."},
+   {"k":"ask","q":"Wat probeert de slang te bereiken?","options":["Dat de vrouw aan Gods woord gaat twijfelen","Dat de vrouw de hof beter verzorgt","Dat de vrouw de dieren namen geeft"],"answer":0,"reply":"De slang zegt dat zij niet zullen sterven en juist als God zullen worden (3:4-5)."}]},
+  {"title":"De vrucht","ref":"Genesis 3:6-8","icon":"food","place":"Eden","visual":"none","beats":[
+   {"k":"text","text":"De vrouw ziet dat de boom er goed en mooi uitziet en wijsheid lijkt te geven. Zij eet en geeft ook haar man. Hij eet mee."},
+   {"k":"text","text":"Dan merken zij dat zij naakt zijn en maken kleding van vijgenbladeren. Als zij God horen, verstoppen zij zich."}]},
+  {"title":"Waar ben je?","ref":"Genesis 3:9-13","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"verse","passage":{"chapter":3,"from":9,"to":10}},
+   {"k":"text","text":"God vraagt of zij van de boom gegeten hebben. De man wijst naar de vrouw, die God hem gaf. De vrouw wijst naar de slang."},
+   {"k":"ask","q":"Wat doen de man en de vrouw als God vraagt wat er gebeurd is?","options":["Zij geven de schuld door aan een ander","Zij vragen meteen om vergeving","Zij zeggen dat zij niets gegeten hebben"],"answer":0,"reply":"Zij erkennen dat zij aten, maar wijzen eerst naar een ander (3:12-13)."}]},
+  {"title":"De gevolgen","ref":"Genesis 3:14-19","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De slang wordt vervloekt. Er komt strijd tussen zijn nageslacht en dat van de vrouw."},
+   {"k":"text","text":"Zwangerschap en bevalling worden zwaar en de verhouding tussen man en vrouw raakt scheef. De grond wordt vervloekt: werken wordt zwoegen, en de mens keert terug tot stof."}]},
+  {"title":"Buiten de hof","ref":"Genesis 3:20-24","icon":"road","place":"Eden","visual":"none","beats":[
+   {"k":"text","text":"De man noemt zijn vrouw Eva. God maakt kleren van huiden voor hen."},
+   {"k":"text","text":"Daarna stuurt Hij hen uit de hof. Engelen en een vlammend zwaard bewaken de weg naar de boom van het leven."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-genesis_3_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["De slang spreekt met de vrouw","Man en vrouw eten de vrucht","God vraagt waar zij zijn","Zij moeten de hof verlaten"],"exp":"Slang (1), eten (6), vraag (9) en wegsturen (23).","passage":{"chapter":3,"from":1,"to":24}},
+ {"t":"read","stage":"Lezen","wise":"Let op hoe God eerst vragen stelt voordat Hij de gevolgen noemt.","passages":[{"chapter":3,"from":1,"to":13},{"chapter":3,"from":20,"to":24}]},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_3_zorg","kind":"Meerkeuze","q":"Wat doet God voor de mensen voordat zij de hof uit moeten?","options":["Hij geeft hun een boot","Hij maakt kleren voor hen","Hij geeft hun goud mee"],"answer":1,"exp":"Ook na hun ongehoorzaamheid zorgt God voor hen (3:21).","passage":{"chapter":3,"from":21,"to":21}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_3_verbergen","kind":"Denkvraag","q":"Waarom verstoppen de man en de vrouw zich?","options":["Zij spelen een spel in de hof","Zij zijn bang en schamen zich","Zij willen de slang vangen"],"answer":1,"exp":"De man zegt dat hij bang was omdat hij naakt was (3:10).","passage":{"chapter":3,"from":8,"to":10}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_3_werk","kind":"Waar of onwaar","q":"Na de ongehoorzaamheid wordt het werk op het land zwaar.","options":["Waar","Onwaar"],"answer":0,"exp":"Er komen doorns en distels, en de mens eet door zweet (3:17-19).","passage":{"chapter":3,"from":17,"to":19}},
+ {"t":"match","stage":"Begrip","id":"boek-genesis_3_koppel","pairs":[["De slang","zegt dat zij niet zullen sterven"],["De man","wijst naar de vrouw"],["De vrouw","wijst naar de slang"]],"exp":"Zo verloopt het gesprek (3:4, 12 en 13).","passage":{"chapter":3,"from":4,"to":13}},
+ {"t":"info","stage":"Verdieping","title":"Adam en Christus","body":"Paulus vergelijkt Adam met Christus. Door de ene kwam de zonde en de dood in de wereld, door de Ander komt genade en leven. Christenen leggen de gevolgen van Adams daad verschillend uit.","passages":[{"book":"Romeinen","chapter":5,"from":18,"to":19}]},
+ {"t":"reflect","stage":"Verdieping","q":"God vraagt aan de mens waar die is. Wat zou jij antwoorden als die vraag aan jou gesteld werd?"}
+]}

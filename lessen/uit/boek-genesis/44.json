@@ -1,0 +1,296 @@
+{
+ "title": "De beker in de zak",
+ "chapter": 44,
+ "book": "Genesis",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een laatste proef",
+   "body": "De broers hebben met Jozef gegeten en gaan naar huis. Ze weten nog steeds niet wie hij is. Jozef bedenkt iets waardoor Benjamin in de problemen komt.",
+   "facts": [
+    {
+     "icon": "food",
+     "label": "Zilveren beker",
+     "value": "De beker waar Jozef uit drinkt"
+    },
+    {
+     "icon": "family",
+     "label": "Benjamin",
+     "value": "De jongste, van wie zijn vader veel houdt"
+    },
+    {
+     "icon": "hand",
+     "label": "Borg",
+     "value": "Juda heeft beloofd voor Benjamin in te staan"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-genesis_44_context",
+   "kind": "Meerkeuze",
+   "q": "Wat had Juda aan zijn vader beloofd?",
+   "options": [
+    "Dat hij Jozef zou zoeken",
+    "Dat hij in Egypte zou gaan wonen",
+    "Dat hij zou instaan voor Benjamin"
+   ],
+   "answer": 2,
+   "exp": "Juda is borg voor zijn jongste broer (44:32).",
+   "passage": {
+    "chapter": 44,
+    "from": 32,
+    "to": 32
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Genesis 44",
+   "scenes": [
+    {
+     "title": "De beker gaat mee",
+     "ref": "Genesis 44:1-5",
+     "icon": "food",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jozef zegt tegen de beheerder van zijn huis: vul hun zakken met eten en stop ieders geld erin."
+      },
+      {
+       "k": "text",
+       "text": "In de zak van de jongste moet ook mijn zilveren beker. 's Morgens vertrekken de broers."
+      },
+      {
+       "k": "text",
+       "text": "Ze zijn nog niet ver als Jozef de beheerder achter hen aan stuurt. Hij moet vragen waarom ze goed met kwaad beloond hebben."
+      }
+     ]
+    },
+    {
+     "title": "Gevonden bij Benjamin",
+     "ref": "Genesis 44:6-13",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De broers zeggen dat ze zoiets nooit zouden doen. Bij wie de beker gevonden wordt, die mag sterven, zeggen ze."
+      },
+      {
+       "k": "text",
+       "text": "De beheerder zegt dat alleen die ene zijn slaaf zal worden. Hij zoekt van de oudste tot de jongste."
+      },
+      {
+       "k": "text",
+       "text": "De beker zit in de zak van Benjamin. De broers scheuren hun kleren van verdriet en gaan allemaal terug naar de stad."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doen de broers als de beker gevonden is?",
+       "options": [
+        "Ze gaan samen terug naar de stad",
+        "Ze reizen zonder Benjamin verder",
+        "Ze verstoppen de beker"
+       ],
+       "answer": 0,
+       "reply": "Ze laten Benjamin niet alleen. Vroeger lieten ze een broer wel in de steek."
+      }
+     ]
+    },
+    {
+     "title": "Voor Jozef",
+     "ref": "Genesis 44:14-17",
+     "icon": "warning",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De broers vallen voor Jozef op de grond. Juda zegt dat God hun schuld aan het licht heeft gebracht."
+      },
+      {
+       "k": "text",
+       "text": "Ze willen allemaal zijn slaaf worden."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 44,
+        "from": 17,
+        "to": 17
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat stelt Jozef voor?",
+       "options": [
+        "Alle broers blijven als slaven",
+        "Alleen Benjamin blijft, de rest mag naar huis",
+        "Juda moet de beker betalen"
+       ],
+       "answer": 1,
+       "reply": "Nu kunnen de broers zonder Benjamin weg. Wat zullen ze doen?"
+      }
+     ]
+    },
+    {
+     "title": "Juda pleit",
+     "ref": "Genesis 44:18-34",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Juda komt dichterbij en vraagt of hij mag spreken. Hij vertelt over zijn oude vader, die veel van de jongste houdt."
+      },
+      {
+       "k": "text",
+       "text": "Zijn vader heeft al een zoon van die moeder verloren. Komt Benjamin niet terug, dan zal hij van verdriet sterven."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 44,
+        "from": 33,
+        "to": 33
+       }
+      },
+      {
+       "k": "text",
+       "text": "Juda biedt zichzelf aan in de plaats van zijn broer."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-genesis_44_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "De beker gaat in de zak van Benjamin",
+    "De beheerder haalt de broers in",
+    "De broers gaan terug naar de stad",
+    "Juda biedt zichzelf aan als slaaf"
+   ],
+   "exp": "Eerst de beker (2), dan de achtervolging (6), de terugkeer (13) en het aanbod van Juda (33).",
+   "passage": {
+    "chapter": 44,
+    "from": 2,
+    "to": 33
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Dit is de toespraak van Juda. Let op hoe vaak hij aan zijn vader denkt.",
+   "passages": [
+    {
+     "chapter": 44,
+     "from": 18,
+     "to": 34
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_44_waarom",
+   "kind": "Meerkeuze",
+   "q": "Waarom wil Juda in plaats van Benjamin blijven?",
+   "options": [
+    "Hij wil graag in Egypte wonen",
+    "Hij heeft de beker zelf gestolen",
+    "Hij wil zijn vader dat verdriet besparen"
+   ],
+   "answer": 2,
+   "exp": "Juda heeft borg gestaan en kan het verdriet van zijn vader niet aanzien (44:32-34).",
+   "passage": {
+    "chapter": 44,
+    "from": 32,
+    "to": 34
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_44_waar",
+   "kind": "Waar of onwaar",
+   "q": "Benjamin heeft de beker zelf in zijn zak gestopt.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "De beheerder stopt de beker erin, op bevel van Jozef (44:2).",
+   "passage": {
+    "chapter": 44,
+    "from": 1,
+    "to": 2
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-genesis_44_koppel",
+   "pairs": [
+    [
+     "De beheerder",
+     "zoekt in de zakken"
+    ],
+    [
+     "Juda",
+     "spreekt voor zijn broer"
+    ],
+    [
+     "Benjamin",
+     "bij hem wordt de beker gevonden"
+    ]
+   ],
+   "exp": "Zie vers 12 en vers 18.",
+   "passage": {
+    "chapter": 44,
+    "from": 12,
+    "to": 18
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_44_denk",
+   "kind": "Denkvraag",
+   "q": "Wat laat deze proef zien over de broers?",
+   "options": [
+    "Ze komen nu wel op voor hun broer",
+    "Ze denken alleen aan hun koren",
+    "Ze zijn niets veranderd"
+   ],
+   "answer": 0,
+   "exp": "Vroeger verkochten ze Jozef. Nu gaan ze mee terug en biedt Juda zichzelf aan.",
+   "passage": {
+    "chapter": 44,
+    "from": 13,
+    "to": 33
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Kleren scheuren",
+   "body": "Je kleren scheuren was in die tijd een teken van grote schrik en rouw. In hoofdstuk 37 scheurde Jakob zijn kleren om Jozef. Nu doen de broers het om Benjamin."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Juda wil de last van een ander dragen. Wanneer heeft iemand dat voor jou gedaan?"
+  }
+ ]
+}

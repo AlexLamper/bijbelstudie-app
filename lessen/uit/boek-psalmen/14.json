@@ -1,0 +1,274 @@
+{
+ "title": "Leven alsof God er niet is",
+ "chapter": 14,
+ "book": "Psalmen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een nuchtere blik op mensen",
+   "body": "David kijkt naar wat mensen doen als zij God opzij zetten. Aan het eind verlangt hij naar redding.",
+   "facts": [
+    {
+     "icon": "question",
+     "label": "Dwaas",
+     "value": "Niet dom, maar iemand die zonder God leeft"
+    },
+    {
+     "icon": "search",
+     "label": "Beeld",
+     "value": "God kijkt vanuit de hemel naar beneden"
+    },
+    {
+     "icon": "people",
+     "label": "Slachtoffers",
+     "value": "Gods volk en de arme"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-psalmen_14_context",
+   "kind": "Meerkeuze",
+   "q": "Wat bedoelt de psalm met een dwaas?",
+   "options": [
+    "Iemand die leeft alsof God er niet is",
+    "Iemand die niet goed kan rekenen",
+    "Iemand die te veel grapjes maakt"
+   ],
+   "answer": 0,
+   "exp": "De dwaas zegt in zijn hart dat er geen God is, en dat zie je aan zijn daden.",
+   "passage": {
+    "chapter": 14,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Psalm 14",
+   "scenes": [
+    {
+     "title": "In zijn hart",
+     "ref": "Psalm 14:1",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De dwaas zegt het niet altijd hardop. Hij denkt het van binnen: er is geen God."
+      },
+      {
+       "k": "text",
+       "text": "Daaraan koppelt de dichter meteen het gedrag: verderf, en niemand die goed doet."
+      },
+      {
+       "k": "ask",
+       "q": "Waaraan is de gedachte van de dwaas te zien?",
+       "options": [
+        "Aan zijn daden",
+        "Aan zijn huis",
+        "Aan zijn kleding"
+       ],
+       "answer": 0,
+       "reply": "Wat iemand van binnen aanneemt, komt naar buiten in wat hij doet."
+      }
+     ]
+    },
+    {
+     "title": "God kijkt rond",
+     "ref": "Psalm 14:2-3",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 14,
+        "from": 2,
+        "to": 2
+       }
+      },
+      {
+       "k": "text",
+       "text": "God zoekt of er iemand verstandig is, iemand die naar Hem vraagt."
+      },
+      {
+       "k": "text",
+       "text": "De uitkomst is hard: allen zijn afgedwaald. Er is niemand die goed doet, zelfs niet een."
+      }
+     ]
+    },
+    {
+     "title": "Mensen als brood",
+     "ref": "Psalm 14:4-6",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De boosdoeners eten Gods volk op alsof het brood is. Zo gewoon vinden zij het om anderen uit te buiten."
+      },
+      {
+       "k": "text",
+       "text": "Toch zullen zij schrikken, want God is bij de rechtvaardigen en de arme kan bij Hem schuilen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat betekent het dat zij het volk opeten als brood?",
+       "options": [
+        "Zij bakken brood voor de armen",
+        "Zij nodigen het volk aan tafel",
+        "Zij buiten mensen uit alsof het niets is"
+       ],
+       "answer": 2,
+       "reply": "Het beeld laat zien hoe gewetenloos zij zijn."
+      }
+     ]
+    },
+    {
+     "title": "Och, kwam de redding",
+     "ref": "Psalm 14:7",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het slot is een zucht van verlangen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 14,
+        "from": 7,
+        "to": 7
+       }
+      },
+      {
+       "k": "text",
+       "text": "David hoopt dat God het lot van zijn volk keert. Dan zal er vreugde zijn."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees de psalm en let op het verschil tussen wat de dwaas denkt en wat God ziet.",
+   "passages": [
+    {
+     "chapter": 14,
+     "from": 1,
+     "to": 7
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_14_zoekt",
+   "kind": "Meerkeuze",
+   "q": "Waarnaar zoekt God als Hij op de mensen neerkijkt?",
+   "options": [
+    "Naar de sterkste soldaat",
+    "Naar iemand die naar Hem vraagt",
+    "Naar de mensen met het meeste geld"
+   ],
+   "answer": 1,
+   "exp": "Hij kijkt of iemand verstandig is en God zoekt.",
+   "passage": {
+    "chapter": 14,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_14_allen",
+   "kind": "Waar of onwaar",
+   "q": "De psalm zegt dat alleen vreemde volken verkeerd doen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Er staat dat allen afgeweken zijn en niemand goed doet.",
+   "passage": {
+    "chapter": 14,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_14_slot",
+   "kind": "Denkvraag",
+   "q": "Waarom eindigt de psalm met een verlangen naar redding?",
+   "options": [
+    "Omdat David op vakantie wil gaan",
+    "Omdat mensen het kwaad zelf niet oplossen",
+    "Omdat alles al helemaal goed is"
+   ],
+   "answer": 1,
+   "exp": "Als niemand goed doet, moet de redding van God komen.",
+   "passage": {
+    "chapter": 14,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-psalmen_14_koppel",
+   "pairs": [
+    [
+     "Dwaas",
+     "leeft zonder God"
+    ],
+    [
+     "Brood eten",
+     "mensen uitbuiten"
+    ],
+    [
+     "Sion",
+     "daaruit hoopt men op redding"
+    ]
+   ],
+   "exp": "De woorden komen uit vers 1, 4 en 7.",
+   "passage": {
+    "chapter": 14,
+    "from": 1,
+    "to": 7
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Paulus en Psalm 14",
+   "body": "Paulus haalt de woorden aan dat niemand rechtvaardig is. Hij gebruikt ze om te zeggen dat Joden en andere volken allemaal Gods genade nodig hebben. Psalm 53 lijkt sterk op dit lied.",
+   "passages": [
+    {
+     "book": "Romeinen",
+     "chapter": 3,
+     "from": 10,
+     "to": 12
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Waaraan zou iemand aan jouw daden kunnen zien wat je van God denkt?"
+  }
+ ]
+}

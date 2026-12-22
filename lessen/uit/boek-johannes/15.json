@@ -1,0 +1,32 @@
+{"title":"De wijnstok en de ranken","chapter":15,"book":"Johannes","steps":[
+ {"t":"info","stage":"Context","title":"Jezus spreekt verder","body":"Het afscheidsgesprek gaat door. Jezus gebruikt nu een beeld uit de wijngaard. Een wijnstok is de stam van een druivenplant. De ranken zijn de takken waaraan de druiven groeien.","facts":[{"icon":"grain","label":"Beeld","value":"Een druivenplant die vrucht draagt"},{"icon":"hand","label":"Landman","value":"De boer die de plant verzorgt en snoeit"},{"icon":"book","label":"Oude Testament","value":"Het volk Israël wordt daar vaker met een wijnstok vergeleken"}]},
+ {"t":"mc","stage":"Context","id":"boek-johannes_15_context","kind":"Meerkeuze","q":"Wat zijn de ranken van een wijnstok?","options":["De wortels diep in de grond","De takken waaraan de druiven groeien","De muur rond de wijngaard"],"answer":1,"exp":"Aan de ranken groeit de vrucht. Zij krijgen hun sap van de stam.","passage":{"chapter":15,"from":4,"to":5}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Johannes 15","scenes":[
+  {"title":"Vader als wijnboer","ref":"Johannes 15:1-3","icon":"grain","place":null,"visual":"none","beats":[
+   {"k":"verse","passage":{"chapter":15,"from":1,"to":2}},
+   {"k":"text","text":"Jezus is de wijnstok en de Vader is de boer. Een tak zonder vrucht haalt Hij weg. Een tak die wel vrucht draagt, snoeit Hij, zodat er nog meer groeit."},
+   {"k":"text","text":"De leerlingen zijn al schoon door wat Jezus tegen hen gezegd heeft."}]},
+  {"title":"Blijf in Mij","ref":"Johannes 15:4-8","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Een rank kan niet op zichzelf vrucht dragen. Zo kunnen de leerlingen niets zonder Jezus. Zij moeten in Hem blijven: met Hem verbonden blijven."},
+   {"k":"text","text":"Een losse tak verdort en wordt verbrand. Wie verbonden blijft, mag bidden en draagt veel vrucht. Dat geeft de Vader eer."},
+   {"k":"ask","q":"Waarom kan een rank niet alleen vrucht dragen?","options":["Omdat hij te zwaar is voor de boer","Omdat hij zijn leven uit de wijnstok krijgt","Omdat hij alleen in de zomer groeit"],"answer":1,"reply":"Zonder de stam heeft een tak geen sap. Zo kan een leerling niets zonder Jezus (15:4-5)."}]},
+  {"title":"Liefde en blijdschap","ref":"Johannes 15:9-17","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Jezus heeft hen lief zoals de Vader Hem liefheeft. Blijven in die liefde betekent doen wat Hij vraagt. Dat brengt blijdschap."},
+   {"k":"text","text":"Zijn opdracht is: elkaar liefhebben zoals Hij hen heeft liefgehad. De grootste liefde is je leven geven voor je vrienden."},
+   {"k":"verse","passage":{"chapter":15,"from":15,"to":15}},
+   {"k":"ask","q":"Waarom noemt Jezus hen vrienden in plaats van knechten?","options":["Hij deelt met hen wat Hij van de Vader hoorde","Zij hebben Hem veel geld gegeven","Zij zijn familie van elkaar"],"answer":0,"reply":"Een knecht weet niet wat zijn heer doet. Jezus heeft hun dat juist verteld (15:15)."}]},
+  {"title":"Haat van de wereld","ref":"Johannes 15:18-25","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Jezus is eerlijk: de leerlingen zullen ook haat tegenkomen. De wereld heeft Hem eerst gehaat. Een knecht is niet groter dan zijn heer."},
+   {"k":"text","text":"De mensen hebben zijn woorden gehoord en zijn werken gezien. Daarom hebben zij geen excuus. Zo komt uit wat al geschreven stond."}]},
+  {"title":"De Geest getuigt","ref":"Johannes 15:26-27","icon":"dove","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De leerlingen staan er niet alleen voor. De Trooster, de Geest van de waarheid, zal over Jezus getuigen. Getuigen is vertellen wat waar is."},
+   {"k":"text","text":"Ook de leerlingen zullen getuigen, want zij zijn er vanaf het begin bij geweest."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-johannes_15_volgorde","q":"Zet de stappen van Jezus' woorden in de goede volgorde","items":["De Vader verzorgt de wijnstok","Blijf met Mij verbonden","Heb elkaar lief","De wereld zal jullie haten"],"exp":"Eerst het beeld (1-2), dan het blijven (4), de liefde (12) en de haat (18).","passage":{"chapter":15,"from":1,"to":19}},
+ {"t":"read","stage":"Lezen","wise":"Kijk hoe vaak Jezus spreekt over blijven en over liefhebben.","passages":[{"chapter":15,"from":1,"to":17}]},
+ {"t":"mc","stage":"Begrip","id":"boek-johannes_15_snoeien","kind":"Meerkeuze","q":"Waarom snoeit de Vader een rank die al vrucht draagt?","options":["Om de rank te straffen","Om plaats te maken voor een andere plant","Zodat de rank nog meer vrucht draagt"],"answer":2,"exp":"Snoeien lijkt pijnlijk, maar het doel is meer vrucht (15:2).","passage":{"chapter":15,"from":2,"to":2}},
+ {"t":"mc","stage":"Begrip","id":"boek-johannes_15_liefde","kind":"Denkvraag","q":"Wat noemt Jezus de grootste liefde?","options":["Je leven geven voor je vrienden","Nooit ruzie krijgen met iemand","Veel cadeaus geven"],"answer":0,"exp":"Jezus zegt dit vlak voor zijn eigen dood (15:13).","passage":{"chapter":15,"from":13,"to":13}},
+ {"t":"mc","stage":"Begrip","id":"boek-johannes_15_wereld","kind":"Waar of onwaar","q":"Jezus belooft zijn leerlingen dat iedereen hen aardig zal vinden.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij zegt juist dat zij haat en vervolging kunnen verwachten (15:18-20).","passage":{"chapter":15,"from":18,"to":20}},
+ {"t":"match","stage":"Begrip","id":"boek-johannes_15_koppel","pairs":[["De wijnstok","Jezus"],["De landman","de Vader"],["De ranken","de leerlingen"]],"exp":"Jezus legt het beeld zelf uit (15:1 en 5).","passage":{"chapter":15,"from":1,"to":5}},
+ {"t":"info","stage":"Verdieping","title":"Israël als wijnstok","body":"De profeet Jesaja vergelijkt Israël met een wijngaard die geen goede druiven geeft. Jezus noemt zichzelf de ware wijnstok. Veel uitleggers zien daarin dat bij Hem de vrucht komt waar God naar zocht.","passages":[{"book":"Jesaja","chapter":5,"from":1,"to":7}]},
+ {"t":"reflect","stage":"Verdieping","q":"Jezus verbindt vrucht dragen met liefde voor elkaar. Waar zou jij die liefde deze week kunnen laten zien?"}
+]}

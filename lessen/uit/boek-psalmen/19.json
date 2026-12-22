@@ -1,0 +1,287 @@
+{
+ "title": "De hemel spreekt, de wet ook",
+ "chapter": 19,
+ "book": "Psalmen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Twee manieren van spreken",
+   "body": "Deze psalm kijkt eerst naar de lucht en dan naar Gods wet. Aan het eind kijkt David naar zichzelf.",
+   "facts": [
+    {
+     "icon": "star",
+     "label": "Schepping",
+     "value": "De hemel vertelt zonder gewone woorden over God"
+    },
+    {
+     "icon": "book",
+     "label": "Wet",
+     "value": "Gods onderwijs aan zijn volk"
+    },
+    {
+     "icon": "heart",
+     "label": "Gebed",
+     "value": "Een vraag om een zuiver hart"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-psalmen_19_context",
+   "kind": "Meerkeuze",
+   "q": "Welke twee dingen vertellen in deze psalm over God?",
+   "options": [
+    "De zee en de schepen",
+    "De hemel en de wet van de HEER",
+    "De koning en zijn leger"
+   ],
+   "answer": 1,
+   "exp": "Eerst spreekt de schepping, daarna de wet.",
+   "passage": {
+    "chapter": 19,
+    "from": 2,
+    "to": 8
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Psalm 19",
+   "scenes": [
+    {
+     "title": "Een boodschap zonder woorden",
+     "ref": "Psalm 19:2-5",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 19,
+        "from": 2,
+        "to": 2
+       }
+      },
+      {
+       "k": "text",
+       "text": "Dag en nacht gaat het verhaal door. Er klinkt geen gewone stem, toch bereikt de boodschap de hele aarde."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe vertelt de hemel over God?",
+       "options": [
+        "Door wat hij laat zien",
+        "Door een boek dat uit de lucht valt",
+        "Door koningen die toespraken houden"
+       ],
+       "answer": 0,
+       "reply": "Wie omhoog kijkt, ziet het werk van Gods handen."
+      }
+     ]
+    },
+    {
+     "title": "De zon op weg",
+     "ref": "Psalm 19:5-7",
+     "icon": "calendar",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De zon krijgt een tent aan de hemel."
+      },
+      {
+       "k": "text",
+       "text": "Zij komt op als een vrolijke bruidegom en loopt haar baan als een held. Niets blijft voor haar warmte verborgen."
+      },
+      {
+       "k": "text",
+       "text": "In veel oude volken werd de zon als god vereerd. Hier is zij iets dat God een plaats heeft gegeven."
+      }
+     ]
+    },
+    {
+     "title": "Zoeter dan honing",
+     "ref": "Psalm 19:8-11",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu verandert het onderwerp: de wet van de HEER is volmaakt. Zij geeft nieuwe kracht, wijsheid en vreugde."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 19,
+        "from": 11,
+        "to": 11
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Met wat vergelijkt David Gods regels?",
+       "options": [
+        "Met scherpe pijlen",
+        "Met zware stenen",
+        "Met goud en honing"
+       ],
+       "answer": 2,
+       "reply": "Ze zijn kostbaar en goed, iets om naar te verlangen."
+      }
+     ]
+    },
+    {
+     "title": "En ik dan?",
+     "ref": "Psalm 19:12-15",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De wet waarschuwt David ook. Wie kent al zijn eigen fouten? Hij vraagt om vergeving van wat hij zelf niet ziet."
+      },
+      {
+       "k": "text",
+       "text": "Hij vraagt ook dat trots niet over hem zal heersen, en dat zijn woorden en gedachten God mogen bevallen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-psalmen_19_volgorde",
+   "q": "Zet de drie delen van de psalm in de goede volgorde",
+   "items": [
+    "De hemel vertelt over God",
+    "De wet van de HEER is goed",
+    "David vraagt om een zuiver hart"
+   ],
+   "exp": "Schepping (2-7), wet (8-11) en gebed (12-15).",
+   "passage": {
+    "chapter": 19,
+    "from": 2,
+    "to": 15
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees de psalm en let op de twee overgangen: van lucht naar wet, en van wet naar gebed.",
+   "passages": [
+    {
+     "chapter": 19,
+     "from": 2,
+     "to": 15
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_19_wet",
+   "kind": "Meerkeuze",
+   "q": "Wat doet de wet van de HEER volgens de psalm?",
+   "options": [
+    "Zij geeft wijsheid en vreugde",
+    "Zij maakt het leven somber",
+    "Zij is alleen voor priesters"
+   ],
+   "answer": 0,
+   "exp": "Zij maakt wijs, verblijdt het hart en verlicht de ogen.",
+   "passage": {
+    "chapter": 19,
+    "from": 8,
+    "to": 9
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_19_fout",
+   "kind": "Denkvraag",
+   "q": "Wat bedoelt David met verborgen fouten?",
+   "options": [
+    "Fouten die alleen vijanden maken",
+    "Fouten die hij zelf niet eens opmerkt",
+    "Geheimen die hij aan vrienden vertelde"
+   ],
+   "answer": 1,
+   "exp": "Een mens heeft niet al zijn eigen fouten in beeld. Daarom vraagt hij hulp.",
+   "passage": {
+    "chapter": 19,
+    "from": 13,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_19_waar",
+   "kind": "Waar of onwaar",
+   "q": "In deze psalm wordt de zon als een god aanbeden.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "De zon is deel van Gods schepping en loopt de baan die zij kreeg.",
+   "passage": {
+    "chapter": 19,
+    "from": 5,
+    "to": 7
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-psalmen_19_koppel",
+   "pairs": [
+    [
+     "Uitspansel",
+     "toont Gods werk"
+    ],
+    [
+     "Bruidegom",
+     "de zon die opkomt"
+    ],
+    [
+     "Honing",
+     "de zoetheid van Gods regels"
+    ]
+   ],
+   "exp": "De beelden komen uit vers 2, 6 en 11.",
+   "passage": {
+    "chapter": 19,
+    "from": 2,
+    "to": 11
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Paulus en de stem van de hemel",
+   "body": "Paulus haalt de woorden aan over een stem die over de hele aarde gaat. Hij past ze toe op het bericht over Christus dat overal gehoord wordt.",
+   "passages": [
+    {
+     "book": "Romeinen",
+     "chapter": 10,
+     "from": 18,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wat merk jij eerder op: iets in de natuur, of iets dat je leest?"
+  }
+ ]
+}

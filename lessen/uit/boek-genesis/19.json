@@ -1,0 +1,35 @@
+{"title":"Vlucht uit Sodom","chapter":19,"book":"Genesis","steps":[
+ {"t":"info","stage":"Context","title":"Een ernstig hoofdstuk","body":"Abraham heeft voor Sodom gepleit. Nu komen de twee boodschappers in de stad aan. Dit hoofdstuk gaat over zwaar kwaad, oordeel en redding.","facts":[
+  {"icon":"people","label":"Lot","value":"Abrahams neef; hij woont in Sodom"},
+  {"icon":"star","label":"Engelen","value":"Boodschappers van God"}]},
+ {"t":"mc","stage":"Context","id":"boek-genesis_19_context","kind":"Meerkeuze","q":"Waar had Abraham in het vorige hoofdstuk om gevraagd?","options":["Om Sodom te sparen als er rechtvaardigen zijn","Om Lot koning van Sodom te maken","Om zelf in Sodom te mogen wonen"],"answer":0,"exp":"Abraham pleitte bij God voor de stad, tot bij tien rechtvaardigen.","passage":{"chapter":18,"from":32,"to":32}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Genesis 19","scenes":[
+  {"title":"Twee gasten","ref":"Genesis 19:1-11","icon":"house","place":"Sodom","visual":"none","beats":[
+   {"k":"text","text":"Twee engelen komen 's avonds in Sodom. Lot nodigt hen dringend uit in zijn huis en geeft hun te eten."},
+   {"k":"text","text":"De mannen van de stad omsingelen het huis. Ze willen de gasten met geweld misbruiken."},
+   {"k":"text","text":"Lot probeert hen tegen te houden. Hij biedt zelfs zijn dochters aan, iets verschrikkelijks."},
+   {"k":"text","text":"De gasten trekken Lot naar binnen. Ze slaan de mannen buiten met blindheid."}]},
+  {"title":"Haast","ref":"Genesis 19:12-22","icon":"warning","place":"Zoar","visual":"none","beats":[
+   {"k":"text","text":"De engelen zeggen dat de stad verwoest zal worden. Lot moet zijn familie meenemen. Zijn aanstaande schoonzonen denken dat hij een grap maakt."},
+   {"k":"text","text":"Lot aarzelt. Dan pakken de mannen hem, zijn vrouw en zijn dochters bij de hand en brengen hen de stad uit."},
+   {"k":"verse","passage":{"chapter":19,"from":16,"to":16}},
+   {"k":"text","text":"Ze mogen niet omkijken. Lot mag naar een klein stadje vluchten: Zoar."},
+   {"k":"ask","q":"Hoe komt Lot de stad uit?","options":["Hij vertrekt meteen uit eigen beweging","Hij aarzelt en wordt bij de hand meegenomen","Hij koopt zich vrij bij de mannen van de stad"],"answer":1,"reply":"Lot treuzelt. Dat hij gered wordt, komt doordat de HEER medelijden met hem heeft."}]},
+  {"title":"Het oordeel","ref":"Genesis 19:23-29","icon":"mountain","place":"Sodom","visual":"map","mapPlaces":["Gomorrah","Zoar"],"beats":[
+   {"k":"text","text":"De HEER laat zwavel en vuur neerkomen op Sodom en Gomorra. De steden worden verwoest."},
+   {"k":"text","text":"De vrouw van Lot kijkt om en wordt een zoutpilaar."},
+   {"k":"text","text":"Abraham ziet in de morgen rook opstijgen."},
+   {"k":"verse","passage":{"chapter":19,"from":29,"to":29}},
+   {"k":"ask","q":"Aan wie denkt God als Hij Lot redt?","options":["Aan Abraham","Aan de schoonzonen","Aan de dochters van Lot"],"answer":0,"reply":"Het gebed en de band met Abraham tellen mee. God vergeet hem niet."}]},
+  {"title":"In de grot","ref":"Genesis 19:30-38","icon":"mountain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Lot durft niet in Zoar te blijven en woont met zijn dochters in een grot."},
+   {"k":"text","text":"De dochters denken dat er geen man voor hen is. Ze voeren hun vader dronken en raken zwanger van hem, zonder dat hij het merkt."},
+   {"k":"text","text":"Hun zonen worden de voorvaders van de Moabieten en de Ammonieten, twee buurvolken van Israël."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-genesis_19_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Lot ontvangt de twee engelen","Lot wordt de stad uit gebracht","Sodom en Gomorra worden verwoest","Lot gaat in een grot wonen"],"exp":"Eerst het bezoek (1-3), dan de vlucht (16), de verwoesting (24-25) en de grot (30).","passage":{"chapter":19,"from":1,"to":30}},
+ {"t":"read","stage":"Lezen","wise":"Let op wie het initiatief neemt bij de redding van Lot.","passages":[{"chapter":19,"from":12,"to":29}]},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_19_vrouw","kind":"Meerkeuze","q":"Wat gebeurt er met de vrouw van Lot?","options":["Ze blijft in de stad wonen","Ze kijkt om en wordt een zoutpilaar","Ze vlucht terug naar Haran"],"answer":1,"exp":"Er was gezegd niet om te kijken. Zij doet het toch.","passage":{"chapter":19,"from":26,"to":26}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_19_waar","kind":"Waar of onwaar","q":"De schoonzonen nemen de waarschuwing serieus en vluchten mee.","options":["Waar","Onwaar"],"answer":1,"exp":"Ze denken dat Lot een grap maakt.","passage":{"chapter":19,"from":14,"to":14}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_19_redding","kind":"Denkvraag","q":"Wat laat de redding van Lot zien?","options":["Dat Lot zichzelf door slimheid redt","Dat God genadig is, ook als iemand aarzelt","Dat de mannen van Sodom Lot helpen"],"answer":1,"exp":"Lot talmt, maar wordt bij de hand genomen omdat de HEER hem wil sparen.","passage":{"chapter":19,"from":16,"to":16}},
+ {"t":"match","stage":"Begrip","id":"boek-genesis_19_koppel","pairs":[["Zoar","stadje waar Lot heen vlucht"],["De zoutpilaar","de vrouw die omkeek"],["De rook","gezien door Abraham"]],"exp":"Zoar (22), de zoutpilaar (26) en de rook (28).","passage":{"chapter":19,"from":22,"to":28}},
+ {"t":"info","stage":"Verdieping","title":"Denk aan de vrouw van Lot","body":"Jezus noemt haar als waarschuwing. Hij spreekt dan over de dag dat Hij verschijnt. Wie aan het oude blijft vasthouden, loopt gevaar.","passages":[{"book":"Lukas","chapter":17,"from":28,"to":33}]},
+ {"t":"reflect","stage":"Verdieping","q":"Lot vindt het moeilijk om te vertrekken. Wat maakt loslaten voor mensen soms zo lastig?"}]}

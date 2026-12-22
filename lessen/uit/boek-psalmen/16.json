@@ -1,0 +1,284 @@
+{
+ "title": "Een goed deel gekregen",
+ "chapter": 16,
+ "book": "Psalmen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Tevreden met God",
+   "body": "David vraagt om bewaring en vertelt daarna vooral wat hij in God gevonden heeft.",
+   "facts": [
+    {
+     "icon": "pen",
+     "label": "Van wie",
+     "value": "Boven de psalm staat de naam van David"
+    },
+    {
+     "icon": "scroll",
+     "label": "Miktam",
+     "value": "Een woord in het opschrift waarvan de betekenis niet zeker is"
+    },
+    {
+     "icon": "mountain",
+     "label": "Erfdeel",
+     "value": "Het stuk land dat een familie krijgt om van te leven"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-psalmen_16_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is in Israël een erfdeel?",
+   "options": [
+    "Het stuk land dat een familie krijgt",
+    "Een lied dat je van je ouders leert",
+    "Een beker voor een feestmaal"
+   ],
+   "answer": 0,
+   "exp": "David gebruikt dit woord als beeld voor wat hij in God heeft.",
+   "passage": {
+    "chapter": 16,
+    "from": 5,
+    "to": 6
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Psalm 16",
+   "scenes": [
+    {
+     "title": "Bij U schuil ik",
+     "ref": "Psalm 16:1-4",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 16,
+        "from": 1,
+        "to": 1
+       }
+      },
+      {
+       "k": "text",
+       "text": "David kiest voor de HEER. Met andere goden wil hij niets te maken hebben."
+      },
+      {
+       "k": "text",
+       "text": "Wie achter een andere god aan gaat, haalt zich volgens hem veel verdriet op de hals."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet David niet?",
+       "options": [
+        "Vragen of God hem wil bewaren",
+        "Meedoen met de offers voor andere goden",
+        "Zijn vertrouwen uitspreken"
+       ],
+       "answer": 1,
+       "reply": "Hij wil hun offers niet brengen en hun namen niet noemen."
+      }
+     ]
+    },
+    {
+     "title": "Mijn stuk land",
+     "ref": "Psalm 16:5-6",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu komt een beeld van land verdelen. Met meetlijnen werden grenzen getrokken."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 16,
+        "from": 5,
+        "to": 6
+       }
+      },
+      {
+       "k": "text",
+       "text": "David zegt: de HEER zelf is mijn deel. Daarmee is hij goed bedeeld."
+      }
+     ]
+    },
+    {
+     "title": "Ook in de nacht",
+     "ref": "Psalm 16:7-8",
+     "icon": "bed",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David prijst God, die hem raad geeft. Zelfs 's nachts denkt hij daarover na."
+      },
+      {
+       "k": "text",
+       "text": "Hij houdt God steeds voor ogen. Omdat God naast hem staat, wankelt hij niet."
+      }
+     ]
+    },
+    {
+     "title": "De weg van het leven",
+     "ref": "Psalm 16:9-11",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Daarom is hij blij en kan hij veilig leven. God zal hem niet aan het graf overlaten."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 16,
+        "from": 11,
+        "to": 11
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waar vindt David volgens het slot volle vreugde?",
+       "options": [
+        "Dicht bij God",
+        "In het bezit van veel land",
+        "In een groot leger"
+       ],
+       "answer": 0,
+       "reply": "Vreugde is bij Gods aangezicht: in zijn nabijheid."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees de psalm en onderstreep in gedachten alles wat David van God krijgt.",
+   "passages": [
+    {
+     "chapter": 16,
+     "from": 1,
+     "to": 11
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_16_deel",
+   "kind": "Meerkeuze",
+   "q": "Wat noemt David zijn deel?",
+   "options": [
+    "Zijn paleis",
+    "De HEER zelf",
+    "Zijn kudde"
+   ],
+   "answer": 1,
+   "exp": "Niet een bezit, maar God is wat hem toevalt.",
+   "passage": {
+    "chapter": 16,
+    "from": 5,
+    "to": 5
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_16_vast",
+   "kind": "Meerkeuze",
+   "q": "Waarom zal David niet wankelen?",
+   "options": [
+    "Omdat hij nooit twijfelt aan zichzelf",
+    "Omdat hij hoge muren heeft",
+    "Omdat God aan zijn rechterhand is"
+   ],
+   "answer": 2,
+   "exp": "God staat naast hem. Daar komt zijn stevigheid vandaan.",
+   "passage": {
+    "chapter": 16,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_16_waar",
+   "kind": "Waar of onwaar",
+   "q": "David kijkt in deze psalm ook verder dan de dood.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Hij zegt dat God hem niet aan het graf overlaat en hem de weg van het leven toont.",
+   "passage": {
+    "chapter": 16,
+    "from": 10,
+    "to": 11
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-psalmen_16_koppel",
+   "pairs": [
+    [
+     "Erfdeel",
+     "God als grootste bezit"
+    ],
+    [
+     "Rechterhand",
+     "God staat naast hem"
+    ],
+    [
+     "Pad van het leven",
+     "vreugde bij God"
+    ]
+   ],
+   "exp": "De beelden komen uit vers 5, 8 en 11.",
+   "passage": {
+    "chapter": 16,
+    "from": 5,
+    "to": 11
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Petrus en Paulus lezen dit",
+   "body": "Op het Pinksterfeest haalt Petrus deze psalm aan. Hij zegt dat David gestorven en begraven is, en dat de woorden wijzen naar de opstanding van Christus. Paulus doet in een toespraak hetzelfde.",
+   "passages": [
+    {
+     "book": "Handelingen",
+     "chapter": 2,
+     "from": 25,
+     "to": 31
+    },
+    {
+     "book": "Handelingen",
+     "chapter": 13,
+     "from": 35,
+     "to": 37
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wat zie jij als het beste dat je gekregen hebt?"
+  }
+ ]
+}

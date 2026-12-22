@@ -1,0 +1,284 @@
+{
+ "title": "Een nacht vol tranen",
+ "chapter": 6,
+ "book": "Psalmen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Moe en bang",
+   "body": "David is zwak, angstig en uitgeput. Deze psalm laat zien dat je zo bij God mag komen.",
+   "facts": [
+    {
+     "icon": "pen",
+     "label": "Van wie",
+     "value": "Boven de psalm staat de naam van David"
+    },
+    {
+     "icon": "heal",
+     "label": "Toestand",
+     "value": "Zwak van lichaam en bang van binnen"
+    },
+    {
+     "icon": "book",
+     "label": "Boetpsalm",
+     "value": "De kerk rekent dit lied tot zeven psalmen van berouw"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-psalmen_6_context",
+   "kind": "Meerkeuze",
+   "q": "In welke toestand bidt David deze psalm?",
+   "options": [
+    "Zwak, bang en uitgeput",
+    "Trots na een overwinning",
+    "Vrolijk na een groot feest"
+   ],
+   "answer": 0,
+   "exp": "Hij zegt dat hij verzwakt is en dat zijn hele wezen geschrokken is.",
+   "passage": {
+    "chapter": 6,
+    "from": 3,
+    "to": 4
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Psalm 6",
+   "scenes": [
+    {
+     "title": "Niet in uw boosheid",
+     "ref": "Psalm 6:2-4",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David vraagt God hem niet in toorn te straffen. Toorn is boosheid."
+      },
+      {
+       "k": "text",
+       "text": "Hij vraagt om genade en genezing, en roept: HEER, hoe lang nog?"
+      },
+      {
+       "k": "ask",
+       "q": "Wat betekent de vraag 'hoe lang' van David?",
+       "options": [
+        "Hij wil weten hoe oud hij zal worden",
+        "Hij verlangt dat de nood eindelijk stopt",
+        "Hij meet de afstand naar Jeruzalem"
+       ],
+       "answer": 1,
+       "reply": "Het is een korte zin van iemand die bijna niet meer kan."
+      }
+     ]
+    },
+    {
+     "title": "Red mij toch",
+     "ref": "Psalm 6:5-6",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David vraagt God om terug te keren en hem te redden vanwege Gods trouwe liefde."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 6,
+        "from": 5,
+        "to": 6
+       }
+      },
+      {
+       "k": "text",
+       "text": "In het graf kan hij God niet meer loven, zegt hij. Hij wil blijven leven om dat te doen."
+      }
+     ]
+    },
+    {
+     "title": "Het natte bed",
+     "ref": "Psalm 6:7-8",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Hier wordt het heel persoonlijk. David is moe van het zuchten."
+      },
+      {
+       "k": "text",
+       "text": "Met sterke beelden vertelt hij dat zijn bed nat is van tranen en dat zijn ogen dof zijn van verdriet."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom noemt David zijn natte bed?",
+       "options": [
+        "Het dak van zijn huis lekt",
+        "Hij huilt de hele nacht",
+        "Hij ligt buiten in de regen"
+       ],
+       "answer": 1,
+       "reply": "Het is een dichterlijke overdrijving die laat voelen hoe diep het verdriet is."
+      }
+     ]
+    },
+    {
+     "title": "De HEER heeft gehoord",
+     "ref": "Psalm 6:9-11",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan slaat de toon plotseling om. David stuurt de boosdoeners weg."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 6,
+        "from": 9,
+        "to": 10
+       }
+      },
+      {
+       "k": "text",
+       "text": "Er staat niet dat alles al opgelost is. Wel is hij nu zeker dat God zijn gehuil heeft gehoord."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-psalmen_6_volgorde",
+   "q": "Zet de delen van de psalm in de goede volgorde",
+   "items": [
+    "David vraagt om genade",
+    "Hij vraagt God hem te redden",
+    "Hij vertelt over zijn tranen",
+    "Hij weet dat God hem hoort"
+   ],
+   "exp": "Genade (2-4), redding (5-6), tranen (7-8) en zekerheid (9-11).",
+   "passage": {
+    "chapter": 6,
+    "from": 2,
+    "to": 11
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees de psalm en zoek het vers waar de toon verandert.",
+   "passages": [
+    {
+     "chapter": 6,
+     "from": 2,
+     "to": 11
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_6_grond",
+   "kind": "Meerkeuze",
+   "q": "Op welke grond vraagt David om redding?",
+   "options": [
+    "Op Gods trouwe liefde",
+    "Op de rijkdom van zijn huis",
+    "Op zijn eigen goede daden"
+   ],
+   "answer": 0,
+   "exp": "Hij zegt: verlos mij omwille van uw goedheid.",
+   "passage": {
+    "chapter": 6,
+    "from": 5,
+    "to": 5
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_6_omslag",
+   "kind": "Denkvraag",
+   "q": "Wat verandert er in het slot van de psalm?",
+   "options": [
+    "David besluit niet meer te bidden",
+    "David krijgt een nieuw bed",
+    "David weet zich door God gehoord"
+   ],
+   "answer": 2,
+   "exp": "Drie keer klinkt dat de HEER hem hoort en zijn gebed aanneemt.",
+   "passage": {
+    "chapter": 6,
+    "from": 9,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_6_waar",
+   "kind": "Waar of onwaar",
+   "q": "David doet in zijn gebed alsof hij sterk is.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij zegt juist eerlijk dat hij zwak, moe en bang is.",
+   "passage": {
+    "chapter": 6,
+    "from": 3,
+    "to": 7
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-psalmen_6_koppel",
+   "pairs": [
+    [
+     "Hoe lang",
+     "verlangen dat het stopt"
+    ],
+    [
+     "Tranen op bed",
+     "diep verdriet in de nacht"
+    ],
+    [
+     "De HEER hoort",
+     "nieuwe zekerheid"
+    ]
+   ],
+   "exp": "Zo loopt de psalm van klacht (4, 7) naar zekerheid (10).",
+   "passage": {
+    "chapter": 6,
+    "from": 4,
+    "to": 10
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Psalmen van berouw",
+   "body": "Al eeuwen leest de kerk zeven psalmen als boetpsalmen: 6, 32, 38, 51, 102, 130 en 143. Boete is spijt hebben en terugkeren naar God. In Psalm 6 klinkt vooral de vraag om genade."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wat zou jij eerlijk tegen God zeggen als je niet sterk hoeft te doen?"
+  }
+ ]
+}

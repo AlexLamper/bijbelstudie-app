@@ -1,0 +1,347 @@
+{
+ "title": "Het Woord wordt mens",
+ "chapter": 1,
+ "book": "Johannes",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Voor je begint",
+   "body": "Johannes vertelt over Jezus op een eigen manier. Hij begint niet bij een geboorte, maar al voor het begin van de wereld.",
+   "facts": [
+    {
+     "icon": "pen",
+     "label": "Schrijver",
+     "value": "Niet genoemd. Van oudsher gezien als de apostel Johannes"
+    },
+    {
+     "icon": "calendar",
+     "label": "Tijd",
+     "value": "Waarschijnlijk tussen 90 en 100 na Christus"
+    },
+    {
+     "icon": "scroll",
+     "label": "Soort boek",
+     "value": "Evangelie: het verhaal over Jezus, met lange gesprekken"
+    },
+    {
+     "icon": "heart",
+     "label": "Doel",
+     "value": "Dat lezers geloven dat Jezus de Christus is en zo leven hebben"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Waar ben je in het boek?",
+   "body": "Je begint bij de proloog. Een proloog is een inleiding.",
+   "current": 0,
+   "parts": [
+    {
+     "icon": "star",
+     "title": "Proloog",
+     "range": "1",
+     "desc": "Het Woord dat mens wordt, en Johannes de Doper."
+    },
+    {
+     "icon": "water",
+     "title": "Boek der tekenen",
+     "range": "2-12",
+     "desc": "Zeven tekenen en de gesprekken eromheen."
+    },
+    {
+     "icon": "house",
+     "title": "Afscheid",
+     "range": "13-17",
+     "desc": "Jezus spreekt met zijn leerlingen en bidt."
+    },
+    {
+     "icon": "cross",
+     "title": "Lijden en opstanding",
+     "range": "18-21",
+     "desc": "Proces, kruis, het lege graf en daarna."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-johannes_1_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom schrijft Johannes zijn evangelie?",
+   "options": [
+    "Om alle regels van de wet uit te leggen",
+    "Om lezers tot geloof in Jezus te brengen",
+    "Om de reizen van de apostelen te beschrijven"
+   ],
+   "answer": 1,
+   "exp": "Aan het eind van het boek zegt de schrijver dit zelf: hij wil dat lezers geloven en zo leven hebben.",
+   "passage": {
+    "chapter": 1,
+    "from": 12,
+    "to": 12
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Johannes 1",
+   "scenes": [
+    {
+     "title": "In het begin",
+     "ref": "Johannes 1:1-13",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Johannes noemt Jezus eerst het Woord. Het Woord is er al in het begin. Het is bij God en het is God. Alles is door Hem gemaakt."
+      },
+      {
+       "k": "text",
+       "text": "In Hem is leven, en dat leven is licht voor mensen. Het licht schijnt in het donker."
+      },
+      {
+       "k": "text",
+       "text": "Hij komt in de wereld, maar veel mensen nemen Hem niet aan. Wie Hem wel aanneemt en in Hem gelooft, mag een kind van God worden."
+      },
+      {
+       "k": "ask",
+       "q": "Wat krijgt iemand die Hem aanneemt?",
+       "options": [
+        "Het recht om een kind van God te worden",
+        "Een belangrijke plaats in de tempel",
+        "Kennis van alle geheimen"
+       ],
+       "answer": 0,
+       "reply": "Aannemen en geloven horen hier bij elkaar. Zulke mensen worden kinderen van God."
+      }
+     ]
+    },
+    {
+     "title": "Het Woord wordt mens",
+     "ref": "Johannes 1:14-18",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 14,
+        "to": 14
+       }
+      },
+      {
+       "k": "text",
+       "text": "Het Woord is een echt mens geworden en woont bij de mensen. Niemand heeft God ooit gezien. De Zoon maakt bekend wie God is."
+      },
+      {
+       "k": "text",
+       "text": "Door Mozes kwam de wet. Door Jezus Christus komen genade en waarheid. Genade is goedheid die je krijgt zonder die te verdienen."
+      }
+     ]
+    },
+    {
+     "title": "Wie ben jij?",
+     "ref": "Johannes 1:19-34",
+     "icon": "water",
+     "place": "Jordaan",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Johannes de Doper doopt mensen bij de Jordaan. Leiders uit Jeruzalem sturen priesters en Levieten om te vragen wie hij is."
+      },
+      {
+       "k": "text",
+       "text": "Hij zegt eerlijk dat hij niet de Christus is. Hij is een stem die de weg voor de Heer klaarmaakt, zoals Jesaja zei."
+      },
+      {
+       "k": "text",
+       "text": "De volgende dag ziet hij Jezus komen. Hij noemt Hem het Lam van God. Hij heeft gezien dat de Geest op Jezus neerdaalde en op Hem bleef."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 29,
+        "to": 29
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Hoe ziet Johannes de Doper zijn eigen taak?",
+       "options": [
+        "Zelf de leider van het volk worden",
+        "De aandacht wijzen naar Jezus",
+        "De tempel in Jeruzalem herstellen"
+       ],
+       "answer": 1,
+       "reply": "Hij is niet het licht zelf. Hij vertelt anderen wie Jezus is."
+      }
+     ]
+    },
+    {
+     "title": "De eerste leerlingen",
+     "ref": "Johannes 1:35-51",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Twee leerlingen van Johannes horen dit en gaan Jezus volgen. Een van hen is Andreas. Hij haalt zijn broer Simon. Jezus geeft Simon de naam Petrus, ook Kefas."
+      },
+      {
+       "k": "text",
+       "text": "Daarna roept Jezus Filippus. Filippus vertelt het aan Nathanaël. Die twijfelt: kan er uit Nazareth iets goeds komen? Filippus zegt: kom en kijk."
+      },
+      {
+       "k": "text",
+       "text": "Jezus blijkt Nathanaël al te kennen. Nathanaël noemt Hem de Zoon van God en de Koning van Israël. Jezus zegt dat hij nog grotere dingen zal zien."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-johannes_1_volgorde",
+   "q": "Zet Johannes 1 in de goede volgorde",
+   "items": [
+    "Het Woord is bij God in het begin",
+    "Het Woord wordt mens",
+    "Johannes noemt Jezus het Lam van God",
+    "Filippus haalt Nathanaël"
+   ],
+   "exp": "Eerst de inleiding over het Woord, dan het getuigenis van Johannes en daarna de eerste leerlingen.",
+   "passage": {
+    "chapter": 1,
+    "from": 1,
+    "to": 51
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op de woorden die steeds terugkomen: woord, licht, leven en getuigen.",
+   "passages": [
+    {
+     "chapter": 1,
+     "from": 1,
+     "to": 14
+    },
+    {
+     "chapter": 1,
+     "from": 29,
+     "to": 34
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-johannes_1_licht",
+   "kind": "Waar of onwaar",
+   "q": "Johannes de Doper is zelf het licht.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij is niet het licht. Hij is gestuurd om over het licht te vertellen.",
+   "passage": {
+    "chapter": 1,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-johannes_1_woord",
+   "kind": "Wie is het?",
+   "q": "Wie bedoelt Johannes met 'het Woord'?",
+   "options": [
+    "Mozes",
+    "Johannes de Doper",
+    "Jezus"
+   ],
+   "answer": 2,
+   "exp": "Het Woord wordt mens. Even later noemt de tekst Hem bij naam: Jezus Christus.",
+   "passage": {
+    "chapter": 1,
+    "from": 14,
+    "to": 17
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-johannes_1_koppel",
+   "pairs": [
+    [
+     "Andreas",
+     "haalt zijn broer Simon"
+    ],
+    [
+     "Filippus",
+     "zegt: kom en kijk"
+    ],
+    [
+     "Nathanaël",
+     "twijfelt over Nazareth"
+    ]
+   ],
+   "exp": "Zo gaat het nieuws van de een naar de ander.",
+   "passage": {
+    "chapter": 1,
+    "from": 40,
+    "to": 48
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-johannes_1_denk",
+   "kind": "Denkvraag",
+   "q": "Wat laat het begin van Johannes over Jezus zien?",
+   "options": [
+    "Zijn leven begint pas bij zijn doop",
+    "Hij is er al vanaf het begin en maakt God bekend",
+    "Hij is een profeet net als Johannes de Doper"
+   ],
+   "answer": 1,
+   "exp": "Het Woord is er in het begin, alles is door Hem gemaakt en Hij laat zien wie God is.",
+   "passage": {
+    "chapter": 1,
+    "from": 1,
+    "to": 18
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "In het begin",
+   "body": "De eerste woorden lijken op het begin van de Bijbel. Daar schept God door te spreken, en het eerste is licht. Johannes gebruikt die beelden voor Jezus.",
+   "passages": [
+    {
+     "book": "Genesis",
+     "chapter": 1,
+     "from": 1,
+     "to": 3
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Nathanaël twijfelt eerst, en gaat toch kijken. Waar zou jij zelf eens beter naar willen kijken?"
+  }
+ ]
+}

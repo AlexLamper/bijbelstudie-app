@@ -1,0 +1,318 @@
+{
+ "title": "Benjamin gaat mee",
+ "chapter": 43,
+ "book": "Genesis",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het koren raakt op",
+   "body": "De honger blijft zwaar. Het koren uit Egypte is op. Maar de heer van Egypte, die Jozef is, heeft gezegd dat de broers alleen mogen terugkomen met Benjamin.",
+   "facts": [
+    {
+     "icon": "family",
+     "label": "Benjamin",
+     "value": "De jongste zoon van Jakob"
+    },
+    {
+     "icon": "people",
+     "label": "Israël",
+     "value": "De andere naam van Jakob"
+    },
+    {
+     "icon": "hand",
+     "label": "Borg staan",
+     "value": "Zelf verantwoordelijk zijn als het misgaat"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-genesis_43_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom moet Benjamin mee naar Egypte?",
+   "options": [
+    "Benjamin spreekt de taal van Egypte",
+    "De heer van Egypte heeft dat geëist",
+    "Jakob wil hem daar laten wonen"
+   ],
+   "answer": 1,
+   "exp": "Zonder hun jongste broer mogen ze niet meer bij hem komen (43:3-5).",
+   "passage": {
+    "chapter": 43,
+    "from": 3,
+    "to": 5
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Genesis 43",
+   "scenes": [
+    {
+     "title": "Juda staat borg",
+     "ref": "Genesis 43:1-10",
+     "icon": "hand",
+     "place": "Kanaän",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jakob vraagt zijn zonen weer eten te gaan kopen. Juda zegt dat dat alleen kan als Benjamin meegaat."
+      },
+      {
+       "k": "text",
+       "text": "Jakob klaagt dat ze over Benjamin verteld hebben. Zij zeggen dat de man zelf naar hun familie vroeg."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 43,
+        "from": 9,
+        "to": 9
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat belooft Juda aan zijn vader?",
+       "options": [
+        "Dat Benjamin thuis mag blijven",
+        "Dat hij het geld van Ruben leent",
+        "Dat hij zelf instaat voor Benjamin"
+       ],
+       "answer": 2,
+       "reply": "Juda neemt de verantwoordelijkheid op zich. Dat overtuigt zijn vader."
+      }
+     ]
+    },
+    {
+     "title": "Jakob laat los",
+     "ref": "Genesis 43:11-15",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jakob geeft toe. Ze nemen geschenken mee van het beste uit het land, en dubbel geld, ook om het teruggevonden geld terug te geven."
+      },
+      {
+       "k": "text",
+       "text": "Hij bidt dat God, de Almachtige, de man mild zal maken, zodat Simeon en Benjamin mee terug mogen."
+      },
+      {
+       "k": "text",
+       "text": "De broers vertrekken en komen weer voor Jozef te staan."
+      }
+     ]
+    },
+    {
+     "title": "In het huis van Jozef",
+     "ref": "Genesis 43:16-25",
+     "icon": "house",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Als Jozef Benjamin ziet, laat hij een maaltijd klaarmaken. De broers worden naar zijn huis gebracht."
+      },
+      {
+       "k": "text",
+       "text": "Ze zijn bang. Ze denken dat ze vanwege het geld tot slaven gemaakt zullen worden, en leggen alles uit aan de beheerder van het huis."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 43,
+        "from": 23,
+        "to": 23
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waar zijn de broers bang voor in het huis?",
+       "options": [
+        "Dat ze als slaven vastgehouden worden",
+        "Dat er te weinig eten is",
+        "Dat de farao hen wil zien"
+       ],
+       "answer": 0,
+       "reply": "Ze verwachten straf, maar ze horen vrede en krijgen Simeon terug."
+      }
+     ]
+    },
+    {
+     "title": "Jozef ziet zijn broer",
+     "ref": "Genesis 43:26-31",
+     "icon": "family",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De broers buigen weer voor Jozef. Hij vraagt of hun oude vader nog leeft."
+      },
+      {
+       "k": "text",
+       "text": "Dan ziet hij Benjamin, de zoon van zijn eigen moeder. Hij wenst hem Gods genade toe."
+      },
+      {
+       "k": "text",
+       "text": "Jozef wordt zo geraakt dat hij snel een kamer ingaat om te huilen. Daarna wast hij zijn gezicht en laat het eten opdienen."
+      }
+     ]
+    },
+    {
+     "title": "Aan tafel",
+     "ref": "Genesis 43:32-34",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jozef eet apart, de broers apart en de Egyptenaren apart, want Egyptenaren willen niet met Hebreeën eten."
+      },
+      {
+       "k": "text",
+       "text": "De broers zitten precies op volgorde van leeftijd. Ze kijken elkaar verbaasd aan."
+      },
+      {
+       "k": "text",
+       "text": "Benjamin krijgt vijf keer zoveel als de anderen. Samen eten en drinken ze en worden vrolijk."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-genesis_43_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Juda staat borg voor Benjamin",
+    "De broers reizen naar Egypte",
+    "Jozef huilt in een kamer",
+    "Ze eten samen aan tafel"
+   ],
+   "exp": "Eerst Juda (8-9), dan de reis (15), het huilen (30) en de maaltijd (32-34).",
+   "passage": {
+    "chapter": 43,
+    "from": 8,
+    "to": 34
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op wat Juda belooft en hoe Jozef reageert als hij Benjamin ziet.",
+   "passages": [
+    {
+     "chapter": 43,
+     "from": 8,
+     "to": 10
+    },
+    {
+     "chapter": 43,
+     "from": 26,
+     "to": 31
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_43_huil",
+   "kind": "Meerkeuze",
+   "q": "Waarom gaat Jozef de kamer uit?",
+   "options": [
+    "Hij is kwaad over het geld",
+    "Hij moet huilen als hij zijn broer ziet",
+    "Hij wil niet met Hebreeën eten"
+   ],
+   "answer": 1,
+   "exp": "De aanblik van Benjamin raakt hem diep (43:29-30).",
+   "passage": {
+    "chapter": 43,
+    "from": 29,
+    "to": 30
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_43_waar",
+   "kind": "Waar of onwaar",
+   "q": "De beheerder van het huis stelt de broers gerust.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Hij wenst hun vrede en zegt dat ze niet bang hoeven te zijn (43:23).",
+   "passage": {
+    "chapter": 43,
+    "from": 23,
+    "to": 23
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-genesis_43_koppel",
+   "pairs": [
+    [
+     "Juda",
+     "staat borg voor zijn jongste broer"
+    ],
+    [
+     "Simeon",
+     "wordt weer bij zijn broers gebracht"
+    ],
+    [
+     "Benjamin",
+     "krijgt een veel groter deel"
+    ]
+   ],
+   "exp": "Zie vers 9, vers 23 en vers 34.",
+   "passage": {
+    "chapter": 43,
+    "from": 9,
+    "to": 34
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_43_denk",
+   "kind": "Denkvraag",
+   "q": "Wat is er anders aan Juda vergeleken met vroeger?",
+   "options": [
+    "Hij wil zijn broer nu verkopen",
+    "Hij blijft liever alleen in Kanaän",
+    "Hij wil zelf verantwoordelijk zijn voor zijn broer"
+   ],
+   "answer": 2,
+   "exp": "Vroeger stelde Juda voor Jozef te verkopen. Nu staat hij in voor Benjamin (43:9).",
+   "passage": {
+    "chapter": 43,
+    "from": 9,
+    "to": 9
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Juda verandert",
+   "body": "In hoofdstuk 37 stelde Juda voor om Jozef te verkopen. In hoofdstuk 38 moest hij toegeven dat hij fout zat. Hier biedt hij zichzelf aan als borg voor Benjamin. Veel lezers zien hierin dat hij een ander mens wordt."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Juda durft te zeggen: reken mij er maar op aan. Voor wie zou jij verantwoordelijkheid willen nemen?"
+  }
+ ]
+}

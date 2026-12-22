@@ -1,0 +1,291 @@
+{
+ "title": "Vals beschuldigd",
+ "chapter": 7,
+ "book": "Psalmen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een zaak voor de Rechter",
+   "body": "David wordt achtervolgd en beschuldigd. Hij legt zijn zaak voor God, alsof hij in een rechtszaal staat.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Kusj",
+     "value": "Een man uit de stam Benjamin over wie verder niets verteld wordt"
+    },
+    {
+     "icon": "scroll",
+     "label": "Sjiggajon",
+     "value": "Een woord in het opschrift waarvan de betekenis niet zeker is"
+    },
+    {
+     "icon": "warning",
+     "label": "Gevaar",
+     "value": "Vervolgers die David als een leeuw bedreigen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-psalmen_7_context",
+   "kind": "Meerkeuze",
+   "q": "Als wie ziet David God in deze psalm?",
+   "options": [
+    "Als een rechter die eerlijk oordeelt",
+    "Als een koopman die goed rekent",
+    "Als een bouwer die muren maakt"
+   ],
+   "answer": 0,
+   "exp": "Hij vraagt God om recht te doen en noemt Hem een rechtvaardige Rechter.",
+   "passage": {
+    "chapter": 7,
+    "from": 9,
+    "to": 12
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Psalm 7",
+   "scenes": [
+    {
+     "title": "Schuilen voor de leeuw",
+     "ref": "Psalm 7:2-3",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David begint met: op U vertrouw ik, red mij."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 7,
+        "from": 2,
+        "to": 3
+       }
+      },
+      {
+       "k": "text",
+       "text": "Zijn vijand is als een leeuw die hem wil verscheuren. Zonder God is er niemand die hem redt."
+      }
+     ]
+    },
+    {
+     "title": "Als ik schuldig ben",
+     "ref": "Psalm 7:4-6",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu doet David iets opvallends. Hij zegt: als ik onrecht heb gedaan, laat de vijand mij dan maar inhalen."
+      },
+      {
+       "k": "text",
+       "text": "Hij durft zijn leven erop te zetten dat de beschuldiging niet klopt."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom zegt David dat de vijand hem dan maar mag inhalen?",
+       "options": [
+        "Hij is moe en wil het opgeven",
+        "Hij wil laten zien dat hij onschuldig is",
+        "Hij hoopt vrienden te worden met zijn vijand"
+       ],
+       "answer": 1,
+       "reply": "Het is een plechtige manier om te zeggen: dit heb ik niet gedaan."
+      }
+     ]
+    },
+    {
+     "title": "Sta op als Rechter",
+     "ref": "Psalm 7:7-10",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David vraagt God om op te staan en recht te spreken over de volken en over hemzelf."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 7,
+        "from": 10,
+        "to": 10
+       }
+      },
+      {
+       "k": "text",
+       "text": "God kent de binnenkant van mensen. Dat bedoelt de dichter met harten en nieren."
+      }
+     ]
+    },
+    {
+     "title": "Wapens van God",
+     "ref": "Psalm 7:11-14",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God is Davids schild. Voor wie niet wil omkeren, ligt het oordeel klaar."
+      },
+      {
+       "k": "text",
+       "text": "Dat wordt getekend met een zwaard, een boog en pijlen. Het zijn beelden: God laat het kwaad niet doorgaan."
+      }
+     ]
+    },
+    {
+     "title": "In de eigen kuil",
+     "ref": "Psalm 7:15-18",
+     "icon": "mountain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De kwaaddoener graaft een kuil en valt er zelf in. Zijn geweld komt op zijn eigen hoofd terug."
+      },
+      {
+       "k": "text",
+       "text": "Daarom eindigt David met loven: God is rechtvaardig."
+      },
+      {
+       "k": "ask",
+       "q": "Wat gebeurt er met de man die een kuil graaft?",
+       "options": [
+        "Hij vangt er David mee",
+        "Hij valt er zelf in",
+        "Hij vindt er een schat in"
+       ],
+       "answer": 1,
+       "reply": "Het kwaad dat hij voor een ander bedacht, treft hemzelf."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees de psalm als een pleidooi. Let op waar David over zichzelf spreekt en waar over God.",
+   "passages": [
+    {
+     "chapter": 7,
+     "from": 2,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_7_hart",
+   "kind": "Meerkeuze",
+   "q": "Wat betekent het dat God harten en nieren toetst?",
+   "options": [
+    "Hij kijkt wat iemand van binnen wil",
+    "Hij telt hoeveel offers iemand brengt",
+    "Hij geneest elke ziekte meteen"
+   ],
+   "answer": 0,
+   "exp": "Hart en nieren staan voor gedachten en bedoelingen.",
+   "passage": {
+    "chapter": 7,
+    "from": 10,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_7_vertrouw",
+   "kind": "Denkvraag",
+   "q": "Waarom legt David zijn zaak bij God neer?",
+   "options": [
+    "Omdat God altijd de sterkste koning kiest",
+    "Omdat er geen andere mensen meer bestaan",
+    "Omdat God eerlijk oordeelt en alles ziet"
+   ],
+   "answer": 2,
+   "exp": "Mensen kunnen zich vergissen. God kent de binnenkant.",
+   "passage": {
+    "chapter": 7,
+    "from": 9,
+    "to": 12
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_7_waar",
+   "kind": "Waar of onwaar",
+   "q": "Het slot van de psalm is een lofzang op Gods rechtvaardigheid.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "David wil de HEER loven en zijn naam bezingen.",
+   "passage": {
+    "chapter": 7,
+    "from": 18,
+    "to": 18
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-psalmen_7_koppel",
+   "pairs": [
+    [
+     "Leeuw",
+     "gevaarlijke vervolger"
+    ],
+    [
+     "Schild",
+     "bescherming van God"
+    ],
+    [
+     "Kuil",
+     "kwaad dat terugkeert"
+    ]
+   ],
+   "exp": "De beelden komen uit vers 3, 11 en 16.",
+   "passage": {
+    "chapter": 7,
+    "from": 3,
+    "to": 16
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een kuil voor een ander",
+   "body": "Het beeld van iemand die in zijn eigen kuil valt, komt ook in de wijsheid van Israël voor. Spreuken gebruikt het om te laten zien dat kwaad vaak terugslaat op de maker.",
+   "passages": [
+    {
+     "book": "Spreuken",
+     "chapter": 26,
+     "from": 27,
+     "to": 27
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wat doe jij als iemand iets over je zegt dat niet waar is?"
+  }
+ ]
+}

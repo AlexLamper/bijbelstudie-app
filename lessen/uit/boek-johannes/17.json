@@ -1,0 +1,30 @@
+{"title":"Jezus bidt voor de zijnen","chapter":17,"book":"Johannes","steps":[
+ {"t":"info","stage":"Context","title":"Een lang gebed","body":"Na het gesprek met zijn leerlingen bidt Jezus hardop tot zijn Vader. Dit gebed wordt vaak het hogepriesterlijk gebed genoemd: net als een priester bidt Jezus voor anderen.","facts":[{"icon":"pray","label":"Vorm","value":"Een gebed van Jezus tot de Vader"},{"icon":"crown","label":"Verheerlijken","value":"Iemands grootheid en eer laten zien"},{"icon":"cross","label":"Het uur","value":"Het moment van lijden, sterven en opstaan dat nu aanbreekt"}]},
+ {"t":"mc","stage":"Context","id":"boek-johannes_17_context","kind":"Meerkeuze","q":"Wat betekent verheerlijken?","options":["Iemands eer en grootheid laten zien","Iemand een geschenk geven","Iemand op reis sturen"],"answer":0,"exp":"Jezus vraagt dat de Zoon en de Vader geëerd worden (17:1).","passage":{"chapter":17,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Johannes 17","scenes":[
+  {"title":"Het uur is gekomen","ref":"Johannes 17:1-5","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Jezus kijkt omhoog en spreekt God aan als Vader. Hij vraagt de Vader om Hem te verheerlijken, zodat Hij de Vader kan verheerlijken."},
+   {"k":"verse","passage":{"chapter":17,"from":3,"to":3}},
+   {"k":"text","text":"Eeuwig leven is dus meer dan lang leven. Het is God kennen en Jezus, die Hij gestuurd heeft. Jezus heeft zijn werk op aarde gedaan."},
+   {"k":"ask","q":"Wat is volgens dit gebed het eeuwige leven?","options":["Nooit ziek worden op aarde","God kennen en Jezus, die Hij gezonden heeft","In Jeruzalem blijven wonen"],"answer":1,"reply":"Jezus verbindt eeuwig leven met het kennen van God (17:3)."}]},
+  {"title":"Bidden voor de leerlingen","ref":"Johannes 17:6-13","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Jezus noemt de leerlingen mensen die de Vader Hem gegeven heeft. Zij hebben geloofd dat de Vader Hem gestuurd heeft."},
+   {"k":"text","text":"Jezus gaat uit de wereld weg, zij blijven. Daarom vraagt Hij of de Vader hen wil bewaren, zodat zij een zijn."},
+   {"k":"text","text":"Alleen de man die verloren ging, is niet bewaard. Daarmee wordt Judas bedoeld."}]},
+  {"title":"In de wereld","ref":"Johannes 17:14-19","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De leerlingen horen niet bij de wereld, zoals Jezus er niet bij hoort. Toch bidt Hij niet dat zij eruit gehaald worden."},
+   {"k":"text","text":"Hij vraagt om bescherming tegen het kwaad en dat zij geheiligd worden door de waarheid. Heiligen is: apart zetten voor God."},
+   {"k":"ask","q":"Wat vraagt Jezus voor zijn leerlingen?","options":["Dat zij meteen uit de wereld gaan","Dat zij rijk en beroemd worden","Dat zij in de wereld bewaard worden voor het kwaad"],"answer":2,"reply":"Zij krijgen een taak in de wereld: Jezus stuurt hen erheen (17:15, 18)."}]},
+  {"title":"Ook voor later","ref":"Johannes 17:20-26","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Jezus bidt ook voor allen die door het woord van de leerlingen in Hem gaan geloven."},
+   {"k":"verse","passage":{"chapter":17,"from":21,"to":21}},
+   {"k":"text","text":"Hun eenheid moet de wereld laten zien dat God Jezus gestuurd heeft. Hij wil dat zij bij Hem zullen zijn en zijn heerlijkheid zien."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-johannes_17_volgorde","q":"Voor wie of wat bidt Jezus? Zet het in de goede volgorde","items":["Voor de verheerlijking van Zoon en Vader","Voor zijn leerlingen","Voor wie later gaan geloven"],"exp":"Eerst vers 1-5, dan vers 6-19 en daarna vers 20-26.","passage":{"chapter":17,"from":1,"to":26}},
+ {"t":"read","stage":"Lezen","wise":"Lees het als een gebed. Let op wat Jezus voor anderen vraagt.","passages":[{"chapter":17,"from":1,"to":5},{"chapter":17,"from":15,"to":23}]},
+ {"t":"mc","stage":"Begrip","id":"boek-johannes_17_later","kind":"Meerkeuze","q":"Voor wie bidt Jezus naast de leerlingen die bij Hem zijn?","options":["Alleen voor de priesters in de tempel","Voor wie door hun woord gaan geloven","Voor de Romeinse keizer"],"answer":1,"exp":"Jezus denkt ook aan latere gelovigen (17:20).","passage":{"chapter":17,"from":20,"to":20}},
+ {"t":"mc","stage":"Begrip","id":"boek-johannes_17_een","kind":"Denkvraag","q":"Waarom vindt Jezus eenheid onder gelovigen zo belangrijk?","options":["Dan is er minder werk te doen","Dan hoeven zij niet meer te bidden","Dan kan de wereld geloven dat God Hem gezonden heeft"],"answer":2,"exp":"Eenheid is een teken naar buiten (17:21, 23).","passage":{"chapter":17,"from":21,"to":23}},
+ {"t":"mc","stage":"Begrip","id":"boek-johannes_17_waarheid","kind":"Meerkeuze","q":"Wat noemt Jezus in dit gebed de waarheid?","options":["Het woord van God","De mening van de meeste mensen","Het opschrift van Pilatus"],"answer":0,"exp":"Jezus vraagt of zij door de waarheid geheiligd worden, en die is Gods woord (17:17).","passage":{"chapter":17,"from":17,"to":17}},
+ {"t":"match","stage":"Begrip","id":"boek-johannes_17_koppel","pairs":[["Eeuwig leven","God en Jezus kennen"],["Bewaren","beschermen tegen het kwaad"],["Heiligen","apart zetten voor God"]],"exp":"Zo komen deze woorden in het gebed voor (17:3, 15 en 17).","passage":{"chapter":17,"from":3,"to":17}},
+ {"t":"info","stage":"Verdieping","title":"Een priester die bidt","body":"In het Oude Testament bad de hogepriester voor het volk. De brief aan de Hebreeën noemt Jezus een hogepriester die altijd leeft om voor anderen te pleiten.","passages":[{"book":"Hebreeën","chapter":7,"from":24,"to":25}]},
+ {"t":"reflect","stage":"Verdieping","q":"Jezus bidt ook voor mensen die later zouden geloven. Wat doet het met je dat iemand zo vooruit voor anderen bidt?"}
+]}

@@ -1,0 +1,39 @@
+{"title":"Een tweeling en een bord soep","chapter":25,"book":"Genesis","steps":[
+ {"t":"info","stage":"Context","title":"Een nieuwe generatie","body":"Abraham is oud. Izak is getrouwd met Rebekka. In dit hoofdstuk sterft Abraham en gaat het verhaal verder met Izak en zijn twee zonen.","facts":[
+  {"icon":"family","label":"Izak","value":"De zoon van Abraham, met wie de belofte van God verder gaat"},
+  {"icon":"people","label":"Rebekka","value":"De vrouw van Izak"},
+  {"icon":"crown","label":"Eerstgeboorterecht","value":"Het recht van de oudste zoon, met een bijzondere plaats in de familie"}]},
+ {"t":"outline","stage":"Context","title":"Waar ben je in het boek?","body":"Hier begint een nieuw deel. Na Abraham volgt het verhaal Izak en vooral Jakob.","current":2,"parts":[
+  {"icon":"water","title":"Oergeschiedenis","range":"1-11","desc":"Schepping, zondvloed en de toren van Babel."},
+  {"icon":"star","title":"Abraham","range":"12-25","desc":"God roept Abraham en belooft hem land en nakomelingen."},
+  {"icon":"family","title":"Izak en Jakob","range":"25-36","desc":"Twee broers, een vlucht, een thuiskomst en twaalf zonen."},
+  {"icon":"crown","title":"Jozef","range":"37-50","desc":"Van slaaf tot onderkoning van Egypte."}]},
+ {"t":"mc","stage":"Context","id":"boek-genesis_25_context","kind":"Meerkeuze","q":"Wat is het eerstgeboorterecht?","options":["Het recht om als eerste te mogen eten","Het recht van de oudste zoon op een bijzondere plaats","Het recht om zelf een vrouw te kiezen"],"answer":1,"exp":"De oudste zoon had een bijzondere plaats in de familie. Dat recht speelt in dit hoofdstuk een grote rol.","passage":{"chapter":25,"from":31,"to":34}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Genesis 25","scenes":[
+  {"title":"Abraham sterft","ref":"Genesis 25:1-11","icon":"heart","place":"Machpelah","visual":"none","beats":[
+   {"k":"text","text":"Abraham krijgt met Ketura nog meer zonen. Hij geeft hun geschenken en laat hen naar het oosten gaan. Alles wat hij heeft, geeft hij aan Izak."},
+   {"k":"text","text":"Abraham sterft op hoge leeftijd. Izak en Ismaël begraven hem samen in de grot van Machpela, bij zijn vrouw Sara."},
+   {"k":"text","text":"Daarna zegent God Izak. Het hoofdstuk noemt ook kort de twaalf zonen van Ismaël. Ook uit hem komen volken voort."},
+   {"k":"ask","q":"Wie begraven Abraham?","options":["Zijn zonen Izak en Ismaël","Zijn kleinzonen Ezau en Jakob","De knechten van Abraham"],"answer":0,"reply":"De twee zonen staan hier naast elkaar bij het graf van hun vader."}]},
+  {"title":"Twee volken in een buik","ref":"Genesis 25:19-23","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Rebekka kan geen kinderen krijgen. Izak bidt voor haar tot de HEER. De HEER verhoort hem en Rebekka wordt zwanger."},
+   {"k":"text","text":"De kinderen botsen in haar buik tegen elkaar. Rebekka begrijpt het niet en gaat het aan de HEER vragen."},
+   {"k":"verse","passage":{"chapter":25,"from":23,"to":23}},
+   {"k":"ask","q":"Wat zegt de HEER over de twee kinderen?","options":["Ze zullen altijd goede vrienden blijven","De oudste zal de jongste dienen","Alleen de oudste zal blijven leven"],"answer":1,"reply":"Dat is ongewoon. Normaal staat de oudste zoon voorop."}]},
+  {"title":"Ezau en Jakob","ref":"Genesis 25:24-28","icon":"family","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Er wordt een tweeling geboren. De eerste is rossig en behaard: Ezau. De tweede houdt bij de geboorte de hiel van zijn broer vast: Jakob."},
+   {"k":"text","text":"Ezau wordt een jager die graag buiten is. Jakob is rustiger en blijft bij de tenten."},
+   {"k":"text","text":"Izak houdt vooral van Ezau, want hij eet graag wild. Rebekka houdt vooral van Jakob. Zo komt er verdeeldheid in het gezin."}]},
+  {"title":"Een bord linzen","ref":"Genesis 25:29-34","icon":"food","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Op een dag kookt Jakob een gerecht. Ezau komt doodmoe van het veld en wil meteen van dat rode eten hebben."},
+   {"k":"text","text":"Jakob ziet zijn kans. Hij wil het eten alleen geven in ruil voor het eerstgeboorterecht."},
+   {"k":"text","text":"Ezau vindt dat recht nu niet belangrijk en zweert dat Jakob het mag hebben. Hij eet, drinkt en loopt weg."},
+   {"k":"verse","passage":{"chapter":25,"from":34,"to":34}}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-genesis_25_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Abraham sterft en wordt begraven","Izak bidt voor Rebekka","De tweeling wordt geboren","Ezau verkoopt zijn eerstgeboorterecht"],"exp":"Eerst de dood van Abraham (8), dan het gebed (21), de geboorte (25-26) en de ruil (33).","passage":{"chapter":25,"from":7,"to":34}},
+ {"t":"read","stage":"Lezen","wise":"Let op wat de twee broers belangrijk vinden, en wie van wie houdt.","passages":[{"chapter":25,"from":19,"to":34}]},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_25_ruil","kind":"Denkvraag","q":"Wat laat de ruil zien over Ezau?","options":["Hij deelt graag alles met zijn broer","Hij denkt vooral aan wat hij nu nodig heeft","Hij wil het recht liever aan zijn vader geven"],"answer":1,"exp":"Voor een maaltijd geeft Ezau iets groots weg. Het hoofdstuk zegt dat hij het eerstgeboorterecht minachtte (25:34).","passage":{"chapter":25,"from":32,"to":34}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_25_waar","kind":"Waar of onwaar","q":"Izak en Rebekka houden allebei het meest van Jakob.","options":["Waar","Onwaar"],"answer":1,"exp":"Izak houdt vooral van Ezau en Rebekka van Jakob (25:28).","passage":{"chapter":25,"from":28,"to":28}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_25_gebed","kind":"Meerkeuze","q":"Hoe wordt Rebekka zwanger?","options":["De HEER verhoort het gebed van Izak","Rebekka brengt een offer in Egypte","Ketura geeft haar goede raad"],"answer":0,"exp":"Izak bidt tot de HEER voor zijn vrouw, en de HEER verhoort hem (25:21).","passage":{"chapter":25,"from":21,"to":21}},
+ {"t":"match","stage":"Begrip","id":"boek-genesis_25_koppel","pairs":[["Ezau","is graag buiten op jacht"],["Jakob","blijft bij de tenten"],["Ketura","krijgt zonen met Abraham"]],"exp":"Ezau is een jager en Jakob woont in tenten (27). Ketura is de vrouw die in vers 1 genoemd wordt.","passage":{"chapter":25,"from":1,"to":27}},
+ {"t":"info","stage":"Verdieping","title":"Gods keuze gaat vooraf","body":"Al voor de geboorte zegt God dat de oudste de jongste zal dienen. Paulus haalt dit aan in de brief aan de Romeinen, als hij over Gods roeping schrijft. Christenen lezen dat gedeelte op verschillende manieren.","passages":[{"book":"Romeinen","chapter":9,"from":10,"to":13}]},
+ {"t":"reflect","stage":"Verdieping","q":"Ezau ruilt iets kostbaars voor iets van even. Welke dingen vind jij te waardevol om zomaar in te ruilen?"}]}

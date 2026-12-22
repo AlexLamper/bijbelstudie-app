@@ -1,0 +1,274 @@
+{
+ "title": "Gebed voor de koning",
+ "chapter": 20,
+ "book": "Psalmen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Voor de strijd",
+   "body": "Het volk bidt voor zijn koning die een zware dag tegemoet gaat, waarschijnlijk een oorlog.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Voor wie",
+     "value": "De koning, die hier de gezalfde heet"
+    },
+    {
+     "icon": "crowd",
+     "label": "Wie zingt",
+     "value": "Het volk, met ook een enkele stem"
+    },
+    {
+     "icon": "house",
+     "label": "Heiligdom",
+     "value": "De plek van God op Sion"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-psalmen_20_context",
+   "kind": "Meerkeuze",
+   "q": "Voor wie wordt in deze psalm vooral gebeden?",
+   "options": [
+    "Voor een zieke priester",
+    "Voor de koning",
+    "Voor de oogst"
+   ],
+   "answer": 1,
+   "exp": "Het gaat om de gezalfde, de koning.",
+   "passage": {
+    "chapter": 20,
+    "from": 7,
+    "to": 10
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Psalm 20",
+   "scenes": [
+    {
+     "title": "Wensen van het volk",
+     "ref": "Psalm 20:2-6",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 20,
+        "from": 2,
+        "to": 2
+       }
+      },
+      {
+       "k": "text",
+       "text": "Het volk wenst de koning toe dat God hem hoort, helpt en aan zijn offers denkt."
+      },
+      {
+       "k": "text",
+       "text": "Gaat het goed, dan zullen zij juichen en vaandels opsteken in de naam van God."
+      },
+      {
+       "k": "ask",
+       "q": "Van waar hoopt het volk dat de hulp komt?",
+       "options": [
+        "Uit de schatkamer",
+        "Van een bevriende koning",
+        "Uit het heiligdom, van God"
+       ],
+       "answer": 2,
+       "reply": "Zij vragen hulp van de plaats waar God woont."
+      }
+     ]
+    },
+    {
+     "title": "Nu weet ik het",
+     "ref": "Psalm 20:7",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan verandert de stem: een enkeling zegt dat hij nu zeker weet dat de HEER zijn gezalfde redt."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 20,
+        "from": 7,
+        "to": 7
+       }
+      },
+      {
+       "k": "text",
+       "text": "Veel uitleggers denken dat hier een priester of profeet spreekt. De tekst zegt niet wie."
+      }
+     ]
+    },
+    {
+     "title": "Paarden of de Naam",
+     "ref": "Psalm 20:8-9",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Sommige legers vertrouwen op strijdwagens en paarden, de sterkste wapens van die tijd."
+      },
+      {
+       "k": "text",
+       "text": "Israël wil de naam van de HEER noemen. De anderen vallen, zij blijven staan."
+      },
+      {
+       "k": "ask",
+       "q": "Waarop vertrouwt Israël in deze psalm?",
+       "options": [
+        "Op de naam van de HEER",
+        "Op een groot aantal wagens",
+        "Op snelle paarden"
+       ],
+       "answer": 0,
+       "reply": "Zijn naam staat voor wie Hij is."
+      }
+     ]
+    },
+    {
+     "title": "Laatste roep",
+     "ref": "Psalm 20:10",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De psalm sluit kort af: HEER, red."
+      },
+      {
+       "k": "text",
+       "text": "Het begon met de wens dat God hoort, en het eindigt met dezelfde vraag."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees de psalm en probeer te horen waar een andere stem begint.",
+   "passages": [
+    {
+     "chapter": 20,
+     "from": 2,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_20_paard",
+   "kind": "Denkvraag",
+   "q": "Waarom noemt de psalm wagens en paarden?",
+   "options": [
+    "Zij stonden voor de grootste militaire kracht",
+    "Zij werden in de tempel geofferd",
+    "Zij waren het vervoer voor feestgangers"
+   ],
+   "answer": 0,
+   "exp": "Daartegenover zet het volk zijn vertrouwen op God.",
+   "passage": {
+    "chapter": 20,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_20_wij",
+   "kind": "Meerkeuze",
+   "q": "Wat gebeurt er met wie op de naam van de HEER vertrouwt?",
+   "options": [
+    "Zij vallen als eersten",
+    "Zij blijven overeind",
+    "Zij vluchten naar de bergen"
+   ],
+   "answer": 1,
+   "exp": "De anderen zakken neer, maar zij staan op en blijven staan.",
+   "passage": {
+    "chapter": 20,
+    "from": 9,
+    "to": 9
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_20_waar",
+   "kind": "Waar of onwaar",
+   "q": "Het volk bidt in deze psalm voor zijn koning.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Het volk wenst de koning Gods hulp toe.",
+   "passage": {
+    "chapter": 20,
+    "from": 2,
+    "to": 6
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-psalmen_20_koppel",
+   "pairs": [
+    [
+     "Heiligdom",
+     "hulp van God"
+    ],
+    [
+     "Vaandels",
+     "juichen na de redding"
+    ],
+    [
+     "Paarden",
+     "sterkte van een leger"
+    ]
+   ],
+   "exp": "De woorden komen uit vers 3, 6 en 8.",
+   "passage": {
+    "chapter": 20,
+    "from": 3,
+    "to": 8
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een koning zonder veel paarden",
+   "body": "In de wet van Mozes staat al dat een koning niet veel paarden moest verzamelen. Hij moest niet op militaire macht bouwen. Dat past bij wat dit lied zingt.",
+   "passages": [
+    {
+     "book": "Deuteronomium",
+     "chapter": 17,
+     "from": 16,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Voor wie met een zware dag zou jij zo'n wens willen uitspreken?"
+  }
+ ]
+}

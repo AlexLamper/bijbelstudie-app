@@ -1,0 +1,33 @@
+{"title":"Het kruis en het graf","chapter":19,"book":"Johannes","steps":[
+ {"t":"info","stage":"Context","title":"Het vonnis komt","body":"Pilatus heeft gezegd dat hij geen schuld in Jezus vindt. Toch blijft de druk groot. Kruisigen was een Romeinse doodstraf: iemand werd aan een houten kruis gehangen.","facts":[{"icon":"crown","label":"Keizer","value":"De hoogste heerser van het Romeinse rijk"},{"icon":"calendar","label":"Voorbereiding","value":"De dag waarop alles klaargemaakt wordt voor sabbat en feest"},{"icon":"scroll","label":"Schrift","value":"De boeken van het Oude Testament"}]},
+ {"t":"mc","stage":"Context","id":"boek-johannes_19_context","kind":"Meerkeuze","q":"Wat was kruisigen?","options":["Een Romeinse manier om iemand ter dood te brengen","Een Joods gebruik bij het paasfeest","Een geldboete aan de keizer"],"answer":0,"exp":"Het was een zware en vernederende straf (19:16-18).","passage":{"chapter":19,"from":16,"to":18}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Johannes 19","scenes":[
+  {"title":"Bespot als koning","ref":"Johannes 19:1-7","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Pilatus laat Jezus geselen. De soldaten zetten Hem een kroon van doorns op, doen Hem een paarse mantel om en bespotten Hem als koning."},
+   {"k":"text","text":"Pilatus brengt Hem naar buiten en zegt opnieuw dat hij geen schuld vindt. De overpriesters en dienaars roepen dat Hij gekruisigd moet worden, omdat Hij zich Gods Zoon noemt."}]},
+  {"title":"Pilatus geeft toe","ref":"Johannes 19:8-16","icon":"warning","place":"Gabbatha","visual":"none","beats":[
+   {"k":"text","text":"Pilatus wordt banger. Jezus zegt dat Pilatus alleen macht heeft omdat die hem van boven gegeven is. Pilatus wil Hem vrijlaten."},
+   {"k":"text","text":"Maar de Joodse leiders en hun mensen roepen dat hij dan geen vriend van de keizer is. Dan gaat Pilatus op de rechterstoel zitten."},
+   {"k":"text","text":"De overpriesters zeggen dat zij geen andere koning hebben dan de keizer. Pilatus levert Jezus uit om gekruisigd te worden."},
+   {"k":"ask","q":"Waardoor geeft Pilatus uiteindelijk toe?","options":["Hij vindt alsnog bewijs tegen Jezus","Hij is bang om als vijand van de keizer te gelden","Jezus vraagt hem om de straf"],"answer":1,"reply":"De dreiging over de keizer raakt Pilatus. Schuld heeft hij niet gevonden (19:12-16)."}]},
+  {"title":"Op Golgotha","ref":"Johannes 19:17-27","icon":"cross","place":"Golgotha","visual":"map","mapPlaces":[],"beats":[
+   {"k":"text","text":"Jezus draagt zijn kruis naar Golgotha, de Schedelplaats. Daar wordt Hij gekruisigd, tussen twee anderen. Boven Hem hangt een bord: Jezus uit Nazareth, koning van de Joden."},
+   {"k":"text","text":"De soldaten verdelen zijn kleren en loten om zijn onderkleed. Johannes zegt dat zo de Schrift uitkomt."},
+   {"k":"text","text":"Bij het kruis staan vrouwen, onder wie zijn moeder. Jezus vertrouwt haar toe aan de leerling die Hij liefhad."},
+   {"k":"ask","q":"Wat regelt Jezus aan het kruis voor zijn moeder?","options":["Zij gaat terug naar Nazareth om alleen te wonen","Zij krijgt zijn kleren","De leerling die Hij liefhad zorgt voor haar"],"answer":2,"reply":"Vanaf dat moment neemt die leerling haar in huis (19:26-27)."}]},
+  {"title":"Volbracht","ref":"Johannes 19:28-37","icon":"cross","place":"Golgotha","visual":"none","beats":[
+   {"k":"text","text":"Jezus zegt dat Hij dorst heeft en krijgt zure wijn. Dan spreekt Hij zijn laatste woorden en sterft."},
+   {"k":"verse","passage":{"chapter":19,"from":30,"to":30}},
+   {"k":"text","text":"Zijn benen worden niet gebroken. Een soldaat steekt een speer in zijn zij en er komt bloed en water uit. Een ooggetuige vertelt dit, zodat de lezer gelooft."}]},
+  {"title":"Een nieuw graf","ref":"Johannes 19:38-42","icon":"mountain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Jozef van Arimathea, een leerling in het geheim, vraagt om het lichaam. Nicodemus brengt veel kruiden mee."},
+   {"k":"text","text":"Zij wikkelen Jezus in linnen doeken en leggen Hem in een nieuw graf in een tuin dichtbij."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-johannes_19_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["De soldaten bespotten Jezus","Pilatus levert Hem uit","Jezus sterft aan het kruis","Jozef vraagt om het lichaam"],"exp":"Spot (2-3), uitlevering (16), sterven (30) en Jozef (38).","passage":{"chapter":19,"from":1,"to":42}},
+ {"t":"read","stage":"Lezen","wise":"Lees dit rustig. Let op de keren dat Johannes zegt dat de Schrift uitkomt.","passages":[{"chapter":19,"from":23,"to":37}]},
+ {"t":"mc","stage":"Begrip","id":"boek-johannes_19_bord","kind":"Meerkeuze","q":"Wat gebeurt er met het opschrift als de overpriesters bezwaar maken?","options":["Pilatus haalt het bord weg","Pilatus laat het staan zoals hij het schreef","Pilatus laat de soldaten erom loten"],"answer":1,"exp":"Zij willen een andere tekst, maar Pilatus verandert niets (19:21-22).","passage":{"chapter":19,"from":19,"to":22}},
+ {"t":"mc","stage":"Begrip","id":"boek-johannes_19_volbracht","kind":"Denkvraag","q":"Wat past bij de laatste woorden van Jezus in dit hoofdstuk?","options":["Zijn werk is helemaal gedaan","Hij geeft zijn opdracht halverwege op","Hij roept de soldaten om hulp"],"answer":0,"exp":"Jezus wist dat alles nu voltooid was (19:28-30).","passage":{"chapter":19,"from":28,"to":30}},
+ {"t":"mc","stage":"Begrip","id":"boek-johannes_19_graf","kind":"Waar of onwaar","q":"Jozef en Nicodemus begraven Jezus samen.","options":["Waar","Onwaar"],"answer":0,"exp":"Jozef haalt het lichaam, Nicodemus brengt kruiden en samen verzorgen zij het (19:38-40).","passage":{"chapter":19,"from":38,"to":40}},
+ {"t":"match","stage":"Begrip","id":"boek-johannes_19_koppel","pairs":[["Pilatus","schrijft het opschrift"],["Jozef van Arimathea","vraagt om het lichaam"],["Nicodemus","brengt kruiden mee"]],"exp":"Zo vertelt Johannes het (19:19, 38 en 39).","passage":{"chapter":19,"from":19,"to":39}},
+ {"t":"info","stage":"Verdieping","title":"Het paaslam","body":"Van het paaslam mocht geen bot gebroken worden. Johannes noemt dat bij Jezus, die eerder in dit evangelie het Lam van God wordt genoemd. Zo verbindt hij zijn dood met het Paasfeest.","passages":[{"book":"Exodus","chapter":12,"from":46,"to":46},{"book":"Johannes","chapter":1,"from":29,"to":29}]},
+ {"t":"reflect","stage":"Verdieping","q":"Jozef was eerst in het geheim een leerling en komt nu naar voren. Wat zou hem daartoe gebracht kunnen hebben?"}
+]}

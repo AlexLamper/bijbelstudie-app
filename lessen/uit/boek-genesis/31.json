@@ -1,0 +1,37 @@
+{"title":"Jakob vlucht voor Laban","chapter":31,"book":"Genesis","steps":[
+ {"t":"info","stage":"Context","title":"De sfeer slaat om","body":"Jakob is rijk geworden. De zonen van Laban vinden dat hij alles van hun vader heeft afgepakt, en ook Laban kijkt anders naar hem.","facts":[
+  {"icon":"family","label":"Laban","value":"De oom en schoonvader van Jakob"},
+  {"icon":"calendar","label":"Twintig jaar","value":"Zo lang heeft Jakob voor Laban gewerkt"},
+  {"icon":"house","label":"Huisgoden","value":"Kleine godenbeelden die bij een gezin in huis stonden"}]},
+ {"t":"mc","stage":"Context","id":"boek-genesis_31_context","kind":"Meerkeuze","q":"Wat zijn huisgoden?","options":["Priesters die bij een gezin wonen","Kleine godenbeelden in een huis","Offers die thuis gebracht worden"],"answer":1,"exp":"Het waren beeldjes. Ze spelen in dit hoofdstuk een opvallende rol.","passage":{"chapter":31,"from":19,"to":19}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Genesis 31","scenes":[
+  {"title":"Ga terug","ref":"Genesis 31:1-16","icon":"road","place":"Paddan-aram","visual":"none","beats":[
+   {"k":"text","text":"De HEER zegt tegen Jakob dat hij naar het land van zijn vaders moet teruggaan, en dat Hij met hem zal zijn."},
+   {"k":"text","text":"Jakob roept Rachel en Lea naar het veld. Hij vertelt dat hun vader zijn loon steeds veranderde, maar dat God hem beschermde."},
+   {"k":"text","text":"Zijn vrouwen staan achter hem. Ze vinden dat hun vader hen als vreemden behandelt."},
+   {"k":"verse","passage":{"chapter":31,"from":16,"to":16}}]},
+  {"title":"In stilte weg","ref":"Genesis 31:17-24","icon":"warning","place":"Gilead","visual":"none","beats":[
+   {"k":"text","text":"Terwijl Laban zijn schapen scheert, vertrekt Jakob met gezin en vee. Hij zegt niets. Rachel neemt de huisgoden van haar vader mee."},
+   {"k":"text","text":"Na drie dagen hoort Laban het. Hij jaagt Jakob achterna tot in het bergland van Gilead."},
+   {"k":"text","text":"In de nacht komt God in een droom bij Laban. Hij moet oppassen wat hij tegen Jakob zegt."},
+   {"k":"ask","q":"Hoe beschermt God Jakob tegen Laban?","options":["Hij waarschuwt Laban in een droom","Hij laat een rivier overstromen","Hij stuurt Ezau om te helpen"],"answer":0,"reply":"Voor de twee elkaar ontmoeten, heeft God Laban al tot voorzichtigheid gemaand."}]},
+  {"title":"Zoeken in de tenten","ref":"Genesis 31:25-42","icon":"search","place":"Gilead","visual":"none","beats":[
+   {"k":"text","text":"Laban verwijt Jakob dat hij stiekem is gevlucht. En wie heeft zijn goden gestolen?"},
+   {"k":"text","text":"Jakob weet niet dat Rachel ze heeft. Zij zit erop en zegt dat ze niet kan opstaan. Laban vindt niets."},
+   {"k":"text","text":"Dan wordt Jakob boos. Twintig jaar heeft hij hard gewerkt, in hitte en kou. Zonder God was hij met lege handen weggestuurd."},
+   {"k":"ask","q":"Waar zijn de huisgoden?","options":["Bij Lea onder een kleed","Bij Rachel, die erop zit","Achtergelaten bij de schapen"],"answer":1,"reply":"Rachel had ze meegenomen en houdt ze verborgen. Jakob weet daar niets van."}]},
+  {"title":"Een grens van stenen","ref":"Genesis 31:43-55","icon":"mountain","place":"Gilead","visual":"none","beats":[
+   {"k":"text","text":"Laban stelt een verbond voor, een plechtige afspraak. Ze maken een hoop stenen en zetten een steen rechtop."},
+   {"k":"text","text":"Ze spreken af dat ze elkaar niet met kwade bedoelingen voorbij die plek zullen komen. God is hun getuige."},
+   {"k":"text","text":"Ze eten samen. De volgende morgen kust Laban zijn kinderen en kleinkinderen, zegent hen en gaat naar huis."}]}]},
+ {"t":"map","stage":"Verhaallijn","title":"De weg terug","focus":["Paddan-aram","Gilead"],"notes":{"Paddan-aram":"Hier heeft Jakob bij Laban gewoond en gewerkt (31:18).","Gilead":"In dit bergland haalt Laban hem in en sluiten ze een verbond (31:21-55)."},"tasks":[
+  {"q":"Waar haalt Laban Jakob in?","place":"Gilead","exp":"Laban bereikt Jakob in het bergland van Gilead (31:23-25)."},
+  {"q":"Uit welk gebied vertrekt Jakob?","place":"Paddan-aram","exp":"Jakob neemt mee wat hij in Paddan-Aram heeft verworven (31:18)."}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-genesis_31_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["De HEER zegt Jakob terug te gaan","Jakob vertrekt zonder iets te zeggen","Laban zoekt in de tenten","Jakob en Laban sluiten een verbond"],"exp":"Eerst de opdracht (3), dan het vertrek (17-21), het zoeken (33-35) en het verbond (44).","passage":{"chapter":31,"from":3,"to":54}},
+ {"t":"read","stage":"Lezen","wise":"Let op hoe Jakob terugkijkt op twintig jaar, en welke rol God daarin speelt.","passages":[{"chapter":31,"from":36,"to":55}]},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_31_reden","kind":"Meerkeuze","q":"Waarom zegt Jakob niets als hij vertrekt?","options":["Hij wil Laban later verrassen","Hij is bang dat Laban zijn vrouwen afpakt","Hij heeft beloofd niet te spreken"],"answer":1,"exp":"Jakob was bang dat Laban zijn dochters met geweld zou terughalen (31:31).","passage":{"chapter":31,"from":31,"to":31}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_31_god","kind":"Denkvraag","q":"Hoe verklaart Jakob dat hij zoveel bezit heeft?","options":["God heeft zijn harde werk gezien en hem gegeven","Laban heeft alles vrijwillig weggeschonken","Zijn vader Izak heeft het hem opgestuurd"],"answer":0,"exp":"Jakob zegt dat God het vee van Laban aan hem heeft gegeven en zijn moeite heeft gezien (31:9, 42).","passage":{"chapter":31,"from":42,"to":42}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_31_waar","kind":"Waar of onwaar","q":"Jakob en Laban gaan vechtend uit elkaar.","options":["Waar","Onwaar"],"answer":1,"exp":"Ze sluiten een verbond, eten samen en Laban zegent zijn familie (31:54-55).","passage":{"chapter":31,"from":54,"to":55}},
+ {"t":"match","stage":"Begrip","id":"boek-genesis_31_koppel","pairs":[["Rachel","neemt de huisgoden mee"],["Laban","zet de achtervolging in"],["Jakob","werkte twintig jaar"]],"exp":"Dit staat in de verzen 19, 23 en 41.","passage":{"chapter":31,"from":19,"to":41}},
+ {"t":"info","stage":"Verdieping","title":"Goden die je kunt stelen","body":"De beelden van Laban kunnen worden meegenomen en verstopt. De God van Jakob daarentegen spreekt, ziet en beschermt. Later in Genesis laat Jakob de vreemde goden bij zijn mensen wegdoen.","passages":[{"book":"Genesis","chapter":35,"from":2,"to":4}]},
+ {"t":"reflect","stage":"Verdieping","q":"Na veel strijd spreken Jakob en Laban een grens af. Wanneer kan afstand houden helpen om vrede te bewaren?"}]}

@@ -1,0 +1,38 @@
+{"title":"Izak en de putten","chapter":26,"book":"Genesis","steps":[
+ {"t":"info","stage":"Context","title":"Honger in het land","body":"Na het verhaal over de tweeling staat Izak zelf centraal. Er is hongersnood, een tijd waarin er veel te weinig eten is.","facts":[
+  {"icon":"family","label":"Izak","value":"De zoon van Abraham en de vader van Ezau en Jakob"},
+  {"icon":"crown","label":"Abimelech","value":"De koning van de Filistijnen in Gerar"},
+  {"icon":"water","label":"Waterput","value":"Onmisbaar in een droog land, voor mensen en vee"}]},
+ {"t":"mc","stage":"Context","id":"boek-genesis_26_context","kind":"Meerkeuze","q":"Waarom is een waterput zo belangrijk?","options":["In een droog land hebben mensen en vee hem nodig","Een put was de plek waar koningen woonden","Zonder put mocht niemand een tent opzetten"],"answer":0,"exp":"Izak heeft veel vee. In een droog land kan hij niet zonder water.","passage":{"chapter":26,"from":19,"to":19}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Genesis 26","scenes":[
+  {"title":"Blijf in dit land","ref":"Genesis 26:1-5","icon":"star","place":"Gerar","visual":"none","beats":[
+   {"k":"text","text":"Door de honger gaat Izak naar Gerar. De HEER verschijnt aan hem en zegt dat hij niet naar Egypte moet gaan."},
+   {"k":"text","text":"God belooft bij hem te zijn en hem te zegenen. De belofte aan zijn vader Abraham gaat nu ook voor Izak gelden."},
+   {"k":"verse","passage":{"chapter":26,"from":3,"to":4}},
+   {"k":"ask","q":"Wat belooft God aan Izak?","options":["Dat hij snel koning van Egypte wordt","Dat Hij bij hem zal zijn en hem zal zegenen","Dat er nooit meer ruzie zal komen"],"answer":1,"reply":"Het is de belofte van Abraham: God is erbij, er komt land en er komen veel nakomelingen."}]},
+  {"title":"Een leugen uit angst","ref":"Genesis 26:6-11","icon":"warning","place":"Gerar","visual":"none","beats":[
+   {"k":"text","text":"De mannen van Gerar vragen naar Rebekka. Izak is bang dat ze hem om haar zullen doden. Hij zegt dat ze zijn zus is."},
+   {"k":"text","text":"Later ziet koning Abimelech uit het venster dat Izak en Rebekka met elkaar omgaan als man en vrouw."},
+   {"k":"text","text":"De koning verwijt Izak de leugen. Daarna verbiedt hij iedereen om Izak of Rebekka kwaad te doen."}]},
+  {"title":"Ruzie om water","ref":"Genesis 26:12-22","icon":"water","place":"Dal van Gerar","visual":"none","beats":[
+   {"k":"text","text":"De HEER zegent Izak. Hij wordt heel rijk. De Filistijnen worden jaloers en gooien de putten van Abraham dicht."},
+   {"k":"text","text":"Abimelech vraagt Izak te vertrekken. Izak gaat naar het dal van Gerar en graaft de oude putten weer open."},
+   {"k":"text","text":"Twee keer vinden zijn knechten water, en twee keer maken herders er ruzie over. Izak trekt dan verder."},
+   {"k":"text","text":"Bij de derde put is er geen ruzie. Izak noemt hem Rehoboth, wat met ruimte te maken heeft: de HEER heeft ruimte gegeven."},
+   {"k":"ask","q":"Wat doet Izak als er ruzie om een put komt?","options":["Hij begint een oorlog tegen de herders","Hij gaat verder en graaft een andere put","Hij keert terug naar Egypte"],"answer":1,"reply":"Izak vecht niet om het water. Hij zoekt een andere plek, tot er ruimte is."}]},
+  {"title":"Vrede in Berseba","ref":"Genesis 26:23-33","icon":"dove","place":"Berseba","visual":"none","beats":[
+   {"k":"text","text":"In Berseba verschijnt de HEER weer aan Izak: hij hoeft niet bang te zijn. Izak bouwt er een altaar."},
+   {"k":"text","text":"Dan komt Abimelech zelf. Hij heeft gezien dat de HEER met Izak is en wil een verbond, een plechtige afspraak van vrede."},
+   {"k":"text","text":"Ze eten samen en zweren elkaar trouw. Diezelfde dag vinden de knechten weer water."},
+   {"k":"text","text":"Het hoofdstuk eindigt met Ezau. Hij trouwt twee Hethitische vrouwen, en dat geeft Izak en Rebekka veel verdriet."}]}]},
+ {"t":"map","stage":"Verhaallijn","title":"Van Gerar naar Berseba","focus":["Gerar","Berseba"],"notes":{"Gerar":"Hier woont Izak als vreemdeling tijdens de hongersnood (26:6).","Berseba":"Hier verschijnt God weer en komt er vrede met Abimelech (26:23-31)."},"tasks":[
+  {"q":"Waar woont Izak tijdens de honger?","place":"Gerar","exp":"Izak gaat naar Abimelech in Gerar (26:1, 6)."},
+  {"q":"Waar sluit Izak vrede met Abimelech?","place":"Berseba","exp":"In Berseba zweren ze elkaar een eed (26:23-33)."}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-genesis_26_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Izak gaat naar Gerar","De Filistijnen worden jaloers","Izak graaft de put Rehoboth","Abimelech sluit een verbond met Izak"],"exp":"Eerst Gerar (1), dan de jaloezie (14), Rehoboth (22) en het verbond (28-31).","passage":{"chapter":26,"from":1,"to":31}},
+ {"t":"read","stage":"Lezen","wise":"Let op hoe vaak God of mensen zeggen dat de HEER met Izak is.","passages":[{"chapter":26,"from":12,"to":31}]},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_26_leugen","kind":"Meerkeuze","q":"Waarom zegt Izak dat Rebekka zijn zus is?","options":["Hij wil een grap uithalen met de koning","Hij is bang dat mannen hem om haar doden","De HEER heeft hem dat opgedragen"],"answer":1,"exp":"Izak vreest voor zijn leven omdat Rebekka mooi is (26:7).","passage":{"chapter":26,"from":7,"to":7}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_26_verbond","kind":"Denkvraag","q":"Waarom wil Abimelech later toch vrede met Izak?","options":["Hij ziet dat de HEER met Izak is","Izak heeft hem veel vee gegeven","De putten van de Filistijnen zijn droog"],"answer":0,"exp":"Abimelech en zijn mannen zeggen dat ze duidelijk gezien hebben dat de HEER met Izak is (26:28).","passage":{"chapter":26,"from":28,"to":29}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_26_waar","kind":"Waar of onwaar","q":"God zegt tegen Izak dat hij naar Egypte moet gaan.","options":["Waar","Onwaar"],"answer":1,"exp":"De HEER zegt juist dat Izak niet naar Egypte moet gaan (26:2).","passage":{"chapter":26,"from":2,"to":2}},
+ {"t":"match","stage":"Begrip","id":"boek-genesis_26_koppel","pairs":[["De Filistijnen","gooien putten dicht"],["Abimelech","ziet Izak uit het venster"],["Ezau","trouwt met Hethitische vrouwen"]],"exp":"Dit staat in de verzen 15, 8 en 34.","passage":{"chapter":26,"from":8,"to":34}},
+ {"t":"info","stage":"Verdieping","title":"Als vader, zo zoon","body":"Ook Abraham zei uit angst dat zijn vrouw zijn zus was, en ook hij kreeg te maken met een Abimelech. Het boek verbergt de zwakke kanten van deze families niet. God blijft toch bij zijn belofte.","passages":[{"book":"Genesis","chapter":20,"from":1,"to":2}]},
+ {"t":"reflect","stage":"Verdieping","q":"Izak zoekt liever een nieuwe put dan dat hij blijft ruziën. Wanneer is toegeven volgens jou wijs?"}]}

@@ -1,0 +1,36 @@
+{"title":"De gestolen zegen","chapter":27,"book":"Genesis","steps":[
+ {"t":"info","stage":"Context","title":"Een vader die afscheid wil nemen","body":"Izak is oud en bijna blind. Voor hij sterft, wil hij zijn oudste zoon zegenen. Zo'n zegen was plechtig en kon niet zomaar worden teruggenomen.","facts":[
+  {"icon":"heart","label":"Zegen","value":"Woorden waarin een vader goeds van God toespreekt over zijn kind"},
+  {"icon":"family","label":"Ezau","value":"De oudste, die eerder zijn eerstgeboorterecht aan Jakob verkocht"},
+  {"icon":"people","label":"Rebekka","value":"De moeder, die vooral van Jakob houdt"}]},
+ {"t":"mc","stage":"Context","id":"boek-genesis_27_context","kind":"Meerkeuze","q":"Van welke zoon houdt Rebekka het meest?","options":["Van Jakob","Van Ezau","Van Ismaël"],"answer":0,"exp":"In hoofdstuk 25 las je dat Rebekka van Jakob houdt. Dat speelt nu een grote rol.","passage":{"chapter":27,"from":5,"to":10}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Genesis 27","scenes":[
+  {"title":"Het plan van Rebekka","ref":"Genesis 27:1-17","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Izak vraagt Ezau om te gaan jagen en een lekkere maaltijd te maken. Daarna wil hij hem zegenen."},
+   {"k":"text","text":"Rebekka hoort het. Ze bedenkt een plan om de zegen voor Jakob te krijgen. Zij maakt zelf het eten klaar."},
+   {"k":"text","text":"Jakob is bang dat zijn vader hem betast, want Ezau is harig en hij niet. Dan zou hij een vloek krijgen in plaats van een zegen."},
+   {"k":"text","text":"Rebekka trekt Jakob de kleren van Ezau aan. Ze bedekt zijn handen en hals met geitenvellen."},
+   {"k":"ask","q":"Waarvoor dienen de geitenvellen?","options":["Om Jakob warm te houden in de nacht","Om Jakob harig te laten voelen, zoals Ezau","Om aan Izak als geschenk te geven"],"answer":1,"reply":"Izak kan niet goed zien. Als hij voelt, moet hij denken dat hij Ezau voor zich heeft."}]},
+  {"title":"Stem en handen","ref":"Genesis 27:18-29","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Jakob gaat naar zijn vader en zegt dat hij Ezau is. Hij noemt zelfs de HEER als reden dat hij zo snel terug is."},
+   {"k":"text","text":"Izak twijfelt. Hij betast zijn zoon."},
+   {"k":"verse","passage":{"chapter":27,"from":22,"to":22}},
+   {"k":"text","text":"Jakob houdt vol. Izak eet, drinkt en zegent hem: overvloed van het land, en heerschappij over volken en over zijn broers."}]},
+  {"title":"Te laat","ref":"Genesis 27:30-40","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Jakob is nog maar net weg als Ezau terugkomt. Izak schrikt hevig. Hij begrijpt dat hij bedrogen is, maar de zegen blijft gelden."},
+   {"k":"text","text":"Ezau schreeuwt het uit en huilt. Hij smeekt om ook een zegen."},
+   {"k":"verse","passage":{"chapter":27,"from":38,"to":38}},
+   {"k":"text","text":"Izak geeft hem woorden voor de toekomst: een leven met strijd, waarin hij zijn broer zal dienen, maar ooit zijn juk zal afschudden."},
+   {"k":"ask","q":"Hoe reageert Izak als hij het bedrog ontdekt?","options":["Hij schrikt, maar de zegen voor Jakob blijft","Hij neemt de zegen meteen terug","Hij merkt er helemaal niets van"],"answer":0,"reply":"Wat Izak heeft uitgesproken, kan hij niet meer ongedaan maken."}]},
+  {"title":"Jakob moet weg","ref":"Genesis 27:41-46","icon":"road","place":"Haran","visual":"none","beats":[
+   {"k":"text","text":"Ezau haat zijn broer nu. Hij neemt zich voor Jakob te doden als zijn vader gestorven is."},
+   {"k":"text","text":"Rebekka hoort ervan. Ze stuurt Jakob naar haar broer Laban in Haran, tot de woede van Ezau over is."},
+   {"k":"text","text":"Tegen Izak zegt ze iets anders: ze wil niet dat Jakob een vrouw uit dit land neemt."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-genesis_27_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Izak stuurt Ezau uit jagen","Jakob krijgt de zegen","Ezau komt terug van de jacht","Rebekka wil dat Jakob vlucht"],"exp":"Eerst de opdracht (3), dan de zegen (27), de terugkeer (30) en de vlucht (43).","passage":{"chapter":27,"from":1,"to":43}},
+ {"t":"read","stage":"Lezen","wise":"Let op wie wat verbergt voor wie, en wat dat voor elk van hen kost.","passages":[{"chapter":27,"from":18,"to":38}]},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_27_twijfel","kind":"Meerkeuze","q":"Waarom twijfelt Izak?","options":["Het eten smaakt naar niets","Zijn zoon wil hem niet kussen","De stem klinkt als die van Jakob"],"answer":2,"exp":"De stem lijkt op die van Jakob, maar de handen voelen als die van Ezau (27:22).","passage":{"chapter":27,"from":22,"to":23}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_27_waar","kind":"Waar of onwaar","q":"Jakob bedenkt het plan helemaal zelf.","options":["Waar","Onwaar"],"answer":1,"exp":"Rebekka bedenkt het plan. Jakob twijfelt eerst, maar doet wel mee (27:8-14).","passage":{"chapter":27,"from":8,"to":14}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_27_gevolg","kind":"Denkvraag","q":"Wat is het gevolg van het bedrog voor Jakob?","options":["Hij mag voor altijd bij zijn moeder blijven","Hij moet vluchten voor zijn broer","Hij wordt meteen heerser over Ezau"],"answer":1,"exp":"Jakob krijgt de zegen, maar moet van huis weg omdat Ezau hem wil doden (27:41-43).","passage":{"chapter":27,"from":41,"to":43}},
+ {"t":"match","stage":"Begrip","id":"boek-genesis_27_koppel","pairs":[["Izak","kan niet goed meer zien"],["Rebekka","maakt het eten klaar"],["Ezau","huilt om de verloren zegen"]],"exp":"Dit staat in de verzen 1, 14 en 38.","passage":{"chapter":27,"from":1,"to":38}},
+ {"t":"info","stage":"Verdieping","title":"Geen held zonder fouten","body":"Iedereen in dit gezin handelt krom: Jakob liegt, Rebekka stuurt, Izak volgt zijn voorkeur. Het verhaal praat dat niet goed. Toch gaat God met deze familie verder, zoals Hij al voor de geboorte had gezegd.","passages":[{"book":"Genesis","chapter":25,"from":23,"to":23}]},
+ {"t":"reflect","stage":"Verdieping","q":"Door het bedrog raakt het hele gezin beschadigd. Wat doet dit verhaal met jou als je nadenkt over eerlijkheid?"}]}

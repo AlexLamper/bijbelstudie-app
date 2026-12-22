@@ -1,0 +1,276 @@
+{
+ "title": "Wat is een mens?",
+ "chapter": 8,
+ "book": "Psalmen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Kijken naar de nachthemel",
+   "body": "David staat verwonderd stil bij Gods grootheid. Dan stelt hij de vraag waarom zo'n God aan kleine mensen denkt.",
+   "facts": [
+    {
+     "icon": "star",
+     "label": "Beeld",
+     "value": "De hemel met maan en sterren"
+    },
+    {
+     "icon": "people",
+     "label": "Vraag",
+     "value": "Wat is de plaats van de mens?"
+    },
+    {
+     "icon": "scroll",
+     "label": "Vorm",
+     "value": "Het eerste en het laatste vers zijn gelijk"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-psalmen_8_context",
+   "kind": "Meerkeuze",
+   "q": "Wat ziet David voor zich als hij deze psalm zingt?",
+   "options": [
+    "De hemel met maan en sterren",
+    "Een droge woestijn zonder water",
+    "Een stad die wordt aangevallen"
+   ],
+   "answer": 0,
+   "exp": "Hij noemt de hemel, de maan en de sterren.",
+   "passage": {
+    "chapter": 8,
+    "from": 4,
+    "to": 4
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Psalm 8",
+   "scenes": [
+    {
+     "title": "Een grote naam",
+     "ref": "Psalm 8:2-3",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 8,
+        "from": 2,
+        "to": 2
+       }
+      },
+      {
+       "k": "text",
+       "text": "David begint met verwondering: Gods naam is heerlijk op de hele aarde."
+      },
+      {
+       "k": "text",
+       "text": "Zelfs uit de mond van heel kleine kinderen komt kracht waarmee God zijn vijanden tot zwijgen brengt."
+      }
+     ]
+    },
+    {
+     "title": "Zo klein onder de sterren",
+     "ref": "Psalm 8:4-5",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David kijkt omhoog. De maan en de sterren zijn het werk van Gods vingers."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 8,
+        "from": 4,
+        "to": 5
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waarom vraagt David wat de mens is?",
+       "options": [
+        "Hij wil weten hoe zwaar een mens is",
+        "De mens lijkt klein naast de hemel",
+        "Hij twijfelt of er wel mensen zijn"
+       ],
+       "answer": 1,
+       "reply": "Juist daarom is het zo verrassend dat God aan de mens denkt."
+      }
+     ]
+    },
+    {
+     "title": "Toch gekroond",
+     "ref": "Psalm 8:6-7",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het antwoord is niet dat de mens niets is. God heeft hem eer gegeven, als een kroon."
+      },
+      {
+       "k": "text",
+       "text": "De mens mag heersen over wat God gemaakt heeft. Het is een taak die hij krijgt, niet iets dat hij zelf pakt."
+      },
+      {
+       "k": "ask",
+       "q": "Van wie heeft de mens zijn eer volgens de psalm?",
+       "options": [
+        "Van zijn eigen harde werk",
+        "Van de koningen van de aarde",
+        "Van God die hem gemaakt heeft"
+       ],
+       "answer": 2,
+       "reply": "God kroont de mens. De eer is gegeven."
+      }
+     ]
+    },
+    {
+     "title": "Dieren, vogels, vissen",
+     "ref": "Psalm 8:8-10",
+     "icon": "fish",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David noemt voorbeelden: schapen, runderen, wilde dieren, vogels en vissen."
+      },
+      {
+       "k": "text",
+       "text": "Het lied eindigt met dezelfde zin als waarmee het begon. Niet de mens staat in het midden, maar Gods naam."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees de psalm en let op de eerste en de laatste regel.",
+   "passages": [
+    {
+     "chapter": 8,
+     "from": 2,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_8_omlijst",
+   "kind": "Meerkeuze",
+   "q": "Met welke gedachte begint en eindigt het lied?",
+   "options": [
+    "Hoe heerlijk Gods naam is op aarde",
+    "Hoe gevaarlijk de zee kan zijn",
+    "Hoe sterk de mens is geworden"
+   ],
+   "answer": 0,
+   "exp": "Vers 2 en vers 10 omlijsten de hele psalm.",
+   "passage": {
+    "chapter": 8,
+    "from": 2,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_8_taak",
+   "kind": "Denkvraag",
+   "q": "Wat betekent het dat de mens mag heersen?",
+   "options": [
+    "Hij is de maker van de dieren",
+    "Hij krijgt een taak over Gods werk",
+    "Hij mag met alles doen wat hij wil"
+   ],
+   "answer": 1,
+   "exp": "Het blijft het werk van Gods handen. De mens beheert wat van God is.",
+   "passage": {
+    "chapter": 8,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_8_waar",
+   "kind": "Waar of onwaar",
+   "q": "Volgens David denkt God aan de mens, hoe klein die ook lijkt.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "God denkt aan de mens en geeft hem eer.",
+   "passage": {
+    "chapter": 8,
+    "from": 5,
+    "to": 6
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-psalmen_8_koppel",
+   "pairs": [
+    [
+     "Maan en sterren",
+     "werk van Gods vingers"
+    ],
+    [
+     "Kroon",
+     "eer voor de mens"
+    ],
+    [
+     "Vissen",
+     "horen bij de taak van de mens"
+    ]
+   ],
+   "exp": "De psalm gaat van de hemel (4) naar de mens (6) en de dieren (9).",
+   "passage": {
+    "chapter": 8,
+    "from": 4,
+    "to": 9
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Jezus en deze psalm",
+   "body": "De brief aan de Hebreeën haalt de vraag over de mens aan. De schrijver zegt dat we nog niet alles aan de mens onderworpen zien, maar dat we Jezus wel gekroond zien. Jezus zelf noemt de woorden over kinderen in de tempel.",
+   "passages": [
+    {
+     "book": "Hebreeën",
+     "chapter": 2,
+     "from": 6,
+     "to": 9
+    },
+    {
+     "book": "Mattheüs",
+     "chapter": 21,
+     "from": 16,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wanneer heb jij je voor het laatst klein gevoeld bij iets moois?"
+  }
+ ]
+}

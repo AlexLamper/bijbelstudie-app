@@ -1,0 +1,29 @@
+{"title":"Droog land","chapter":8,"book":"Genesis","steps":[
+ {"t":"info","stage":"Context","title":"Wachten in de ark","body":"Het water staat hoog en Noach drijft met zijn gezin en de dieren in de ark. Hoe lang het nog duurt, moet hij afwachten.","facts":[{"icon":"mountain","label":"Ararat","value":"Een bergland, in en rond het oosten van het huidige Turkije"},{"icon":"dove","label":"Duif","value":"Een vogel die terugkeert naar zijn rustplek"},{"icon":"pray","label":"Altaar","value":"Een verhoging waarop een offer gebracht wordt"}]},
+ {"t":"mc","stage":"Context","id":"boek-genesis_8_context","kind":"Meerkeuze","q":"Wat is een altaar?","options":["Een plek om een offer te brengen","Een kamer in de ark","Een mast op een schip"],"answer":0,"exp":"Aan het eind van het hoofdstuk bouwt Noach er een (8:20).","passage":{"chapter":8,"from":20,"to":20}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Genesis 8","scenes":[
+  {"title":"God denkt aan Noach","ref":"Genesis 8:1-5","icon":"water","place":"Ararat","visual":"map","mapPlaces":[],"beats":[
+   {"k":"text","text":"God denkt aan Noach en aan de dieren. Hij is hen niet vergeten en komt in actie."},
+   {"k":"text","text":"Hij laat een wind over de aarde waaien. De regen stopt en het water begint te zakken."},
+   {"k":"text","text":"De ark blijft liggen op de bergen van Ararat. Later komen ook de andere bergtoppen boven."}]},
+  {"title":"Raaf en duif","ref":"Genesis 8:6-12","icon":"dove","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Noach opent een venster en laat een raaf uit. Die vliegt heen en weer. Daarna stuurt hij een duif. Zij vindt geen plek en komt terug."},
+   {"k":"text","text":"Een week later komt de duif terug met een olijfblad. Zo weet Noach dat het water gezakt is. De keer daarna blijft zij weg."},
+   {"k":"ask","q":"Wat maakt Noach op uit het blad van de duif?","options":["Dat het water van het land gezakt is","Dat de vloed opnieuw begint","Dat de duif ziek is"],"answer":0,"reply":"Er groeit weer iets boven het water uit (8:11)."}]},
+  {"title":"Naar buiten","ref":"Genesis 8:13-19","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Noach haalt het dek van de ark en ziet droge grond. Toch gaat hij niet meteen weg."},
+   {"k":"text","text":"Pas als God het zegt, gaat hij naar buiten met zijn gezin en alle dieren. De dieren mogen zich weer over de aarde verspreiden."},
+   {"k":"ask","q":"Wanneer gaat Noach de ark uit?","options":["Zodra de raaf wegvliegt","Als God zegt dat hij mag gaan","Als het voedsel op is"],"answer":1,"reply":"Noach wacht op Gods woord, ook al ziet hij al droge grond (8:15-18)."}]},
+  {"title":"Offer en belofte","ref":"Genesis 8:20-22","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Noach bouwt een altaar en brengt een offer aan de HEER."},
+   {"k":"text","text":"De HEER neemt zich voor niet weer al het leven zo te treffen, ook al is het hart van de mens nog geneigd tot kwaad."},
+   {"k":"verse","passage":{"chapter":8,"from":22,"to":22}}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-genesis_8_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["De ark blijft op de bergen liggen","De duif brengt een olijfblad","Noach gaat de ark uit","Noach bouwt een altaar"],"exp":"Bergen (4), olijfblad (11), naar buiten (18) en altaar (20).","passage":{"chapter":8,"from":4,"to":20}},
+ {"t":"read","stage":"Lezen","wise":"Kijk hoe geduldig Noach is, en wat hij het eerst doet op droog land.","passages":[{"chapter":8,"from":6,"to":22}]},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_8_eerst","kind":"Meerkeuze","q":"Wat doet Noach als eerste dat verteld wordt, nadat allen uit de ark zijn?","options":["Hij plant een wijngaard","Hij bouwt een altaar voor de HEER","Hij breekt de ark af"],"answer":1,"exp":"Zijn eerste daad is een offer aan de HEER (8:20).","passage":{"chapter":8,"from":20,"to":20}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_8_gedacht","kind":"Denkvraag","q":"Wat betekent het hier dat God aan Noach denkt?","options":["Hij komt voor hem in actie","Hij was hem een tijd kwijtgeraakt","Hij denkt na of Noach schuldig is"],"answer":0,"exp":"Meteen daarna laat God de wind waaien en het water zakken (8:1).","passage":{"chapter":8,"from":1,"to":1}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_8_hart","kind":"Waar of onwaar","q":"Na de vloed staat er dat het hart van de mens helemaal goed geworden is.","options":["Waar","Onwaar"],"answer":1,"exp":"De HEER zegt juist dat de mens tot kwaad geneigd blijft. Toch geeft Hij zijn belofte (8:21).","passage":{"chapter":8,"from":21,"to":21}},
+ {"t":"match","stage":"Begrip","id":"boek-genesis_8_koppel","pairs":[["Wind","het water gaat zakken"],["Olijfblad","teken dat er weer land is"],["Altaar","plek van het offer"]],"exp":"Zo komt het in het hoofdstuk voor (8:1, 11 en 20).","passage":{"chapter":8,"from":1,"to":20}},
+ {"t":"info","stage":"Verdieping","title":"Een belofte ondanks alles","body":"De mens is na de vloed niet veranderd. Toch belooft de HEER dat de seizoenen en dag en nacht zullen doorgaan. In het volgende hoofdstuk sluit God een verbond met Noach, met de regenboog als teken.","passages":[{"book":"Genesis","chapter":9,"from":13,"to":15}]},
+ {"t":"reflect","stage":"Verdieping","q":"Noach moest lang wachten voordat hij weer naar buiten kon. Waar wacht jij op, en wat helpt je daarbij?"}
+]}

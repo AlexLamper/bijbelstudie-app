@@ -1,0 +1,334 @@
+{
+ "title": "Waarom hebt U mij verlaten?",
+ "chapter": 22,
+ "book": "Psalmen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Van diepe nood naar lof",
+   "body": "Dit gebed begint in verlatenheid en eindigt met lof die de hele aarde bereikt. Jezus haalt de eerste woorden aan het kruis aan.",
+   "facts": [
+    {
+     "icon": "pen",
+     "label": "Van wie",
+     "value": "Boven de psalm staat de naam van David"
+    },
+    {
+     "icon": "question",
+     "label": "Begin",
+     "value": "Een roep tot God, die lijkt te zwijgen"
+    },
+    {
+     "icon": "crowd",
+     "label": "Einde",
+     "value": "Een grote gemeente die God prijst"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-psalmen_22_context",
+   "kind": "Meerkeuze",
+   "q": "Hoe begint Psalm 22?",
+   "options": [
+    "Met een gebed voor de koning",
+    "Met de vraag waarom God hem verlaten heeft",
+    "Met dank voor een rijke oogst"
+   ],
+   "answer": 1,
+   "exp": "De dichter roept tot God die ver weg lijkt.",
+   "passage": {
+    "chapter": 22,
+    "from": 2,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Psalm 22",
+   "scenes": [
+    {
+     "title": "Geen antwoord",
+     "ref": "Psalm 22:2-6",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 22,
+        "from": 2,
+        "to": 2
+       }
+      },
+      {
+       "k": "text",
+       "text": "Dag en nacht roept de dichter, maar er komt geen antwoord. Toch blijft hij zeggen: mijn God."
+      },
+      {
+       "k": "text",
+       "text": "Hij denkt aan de voorouders. Zij vertrouwden en werden gered."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom maakt de herinnering aan de voorouders het ook moeilijk?",
+       "options": [
+        "Zij waren zijn vijanden",
+        "Zij hebben nooit tot God gebeden",
+        "Zij werden gered en hij nu nog niet"
+       ],
+       "answer": 2,
+       "reply": "Hun redding geeft hoop, maar maakt zijn eigen stilte schrijnend."
+      }
+     ]
+    },
+    {
+     "title": "Bespot",
+     "ref": "Psalm 22:7-12",
+     "icon": "crowd",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De dichter voelt zich minder dan een mens. Men lacht hem uit om zijn vertrouwen op God."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 22,
+        "from": 9,
+        "to": 9
+       }
+      },
+      {
+       "k": "text",
+       "text": "Toch houdt hij vast: vanaf zijn geboorte is God zijn God geweest. Blijf niet ver van mij, vraagt hij."
+      }
+     ]
+    },
+    {
+     "title": "Omsingeld en uitgeput",
+     "ref": "Psalm 22:13-19",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Zijn vijanden lijken op stieren, leeuwen en honden."
+      },
+      {
+       "k": "text",
+       "text": "Zijn kracht is weg, alsof hij uitgegoten is als water. Men verdeelt zelfs zijn kleren en werpt daarom het lot."
+      },
+      {
+       "k": "ask",
+       "q": "Wat gebeurt er met de kleren van de lijdende?",
+       "options": [
+        "Zij worden verdeeld en verloot",
+        "Zij worden voor hem gewassen",
+        "Zij worden in de tempel gelegd"
+       ],
+       "answer": 0,
+       "reply": "Men rekent hem al niet meer tot de levenden."
+      }
+     ]
+    },
+    {
+     "title": "De omslag",
+     "ref": "Psalm 22:20-25",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Na een laatste roep om hulp verandert de toon. De dichter wil Gods naam aan zijn broeders vertellen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 22,
+        "from": 25,
+        "to": 25
+       }
+      },
+      {
+       "k": "text",
+       "text": "God heeft de ellende van de verdrukte niet veracht. Hij heeft gehoord."
+      }
+     ]
+    },
+    {
+     "title": "Tot aan de einden der aarde",
+     "ref": "Psalm 22:26-32",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De lof wordt steeds breder: eerst de gemeente, dan de armen die verzadigd worden, dan alle volken."
+      },
+      {
+       "k": "text",
+       "text": "Zelfs een volk dat nog geboren moet worden, zal horen wat God gedaan heeft."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-psalmen_22_volgorde",
+   "q": "Zet de beweging van de psalm in de goede volgorde",
+   "items": [
+    "Roepen zonder antwoord",
+    "Spot en gevaar van vijanden",
+    "God heeft gehoord",
+    "Alle volken zullen aanbidden"
+   ],
+   "exp": "Klacht (2-6), nood (7-19), verhoring (25) en lof (28).",
+   "passage": {
+    "chapter": 22,
+    "from": 2,
+    "to": 32
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees rustig. Merk op waar de klacht overgaat in lof.",
+   "passages": [
+    {
+     "chapter": 22,
+     "from": 2,
+     "to": 12
+    },
+    {
+     "chapter": 22,
+     "from": 23,
+     "to": 32
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_22_mijn",
+   "kind": "Denkvraag",
+   "q": "Wat valt op aan de eerste woorden 'Mijn God'?",
+   "options": [
+    "Ook in zijn nood houdt hij aan God vast",
+    "Hij spreekt tegen een andere god",
+    "Hij weet niet tot wie hij roept"
+   ],
+   "answer": 0,
+   "exp": "Hij voelt zich verlaten, maar richt zich nog steeds tot zijn God.",
+   "passage": {
+    "chapter": 22,
+    "from": 2,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_22_einde",
+   "kind": "Meerkeuze",
+   "q": "Hoe eindigt de psalm?",
+   "options": [
+    "Met een oorlog tegen de spotters",
+    "Met lof die zich over volken uitbreidt",
+    "In stilte en donker"
+   ],
+   "answer": 1,
+   "exp": "Het slot spreekt over volken en komende geslachten.",
+   "passage": {
+    "chapter": 22,
+    "from": 28,
+    "to": 32
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_22_waar",
+   "kind": "Waar of onwaar",
+   "q": "Volgens de psalm heeft God de verdrukte gehoord toen hij riep.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Dat staat in vers 25: God verborg zijn gezicht niet en hoorde.",
+   "passage": {
+    "chapter": 22,
+    "from": 25,
+    "to": 25
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-psalmen_22_koppel",
+   "pairs": [
+    [
+     "Spot",
+     "lachen om zijn vertrouwen"
+    ],
+    [
+     "Uitgegoten water",
+     "alle kracht is weg"
+    ],
+    [
+     "Grote gemeente",
+     "samen God prijzen"
+    ]
+   ],
+   "exp": "Van spot (8) en zwakte (15) naar lof (26).",
+   "passage": {
+    "chapter": 22,
+    "from": 8,
+    "to": 26
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Psalm 22 en het kruis",
+   "body": "Jezus roept aan het kruis de eerste woorden van deze psalm. Johannes schrijft dat de soldaten om zijn kleding loten en haalt daarbij deze psalm aan. De brief aan de Hebreeën noemt ook het loven onder de broeders.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 27,
+     "from": 46,
+     "to": 46
+    },
+    {
+     "book": "Johannes",
+     "chapter": 19,
+     "from": 24,
+     "to": 24
+    },
+    {
+     "book": "Hebreeën",
+     "chapter": 2,
+     "from": 12,
+     "to": 12
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wat betekent het voor jou dat de Bijbel ook zulke woorden van verlatenheid bewaart?"
+  }
+ ]
+}

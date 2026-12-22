@@ -1,0 +1,274 @@
+{
+ "title": "Hoe lang nog?",
+ "chapter": 13,
+ "book": "Psalmen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Vier keer dezelfde vraag",
+   "body": "In zes korte verzen gaat David van wanhoop naar zingen. Dat maakt deze psalm kort en heel eerlijk.",
+   "facts": [
+    {
+     "icon": "question",
+     "label": "Herhaling",
+     "value": "Vier keer klinkt: hoe lang?"
+    },
+    {
+     "icon": "warning",
+     "label": "Angst",
+     "value": "David vreest te sterven en dat zijn vijand juicht"
+    },
+    {
+     "icon": "heart",
+     "label": "Einde",
+     "value": "Vertrouwen en een lied"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-psalmen_13_context",
+   "kind": "Meerkeuze",
+   "q": "Welke woorden herhaalt David in het begin?",
+   "options": [
+    "Kom mee",
+    "Wees stil",
+    "Hoe lang"
+   ],
+   "answer": 2,
+   "exp": "Vier keer vraagt hij hoe lang het nog zal duren.",
+   "passage": {
+    "chapter": 13,
+    "from": 2,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Psalm 13",
+   "scenes": [
+    {
+     "title": "Vergeten?",
+     "ref": "Psalm 13:2-3",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 13,
+        "from": 2,
+        "to": 2
+       }
+      },
+      {
+       "k": "text",
+       "text": "David voelt zich vergeten. Het is alsof God zijn gezicht van hem afwendt."
+      },
+      {
+       "k": "text",
+       "text": "Binnen in hem is er piekeren en verdriet, en buiten is er een vijand die boven hem staat."
+      },
+      {
+       "k": "ask",
+       "q": "Wat betekent het verbergen van Gods gezicht voor David?",
+       "options": [
+        "Dat God geen aandacht voor hem lijkt te hebben",
+        "Dat het buiten donker is geworden",
+        "Dat David zijn ogen dicht moet doen"
+       ],
+       "answer": 0,
+       "reply": "Iemands gezicht zien betekent nabijheid. Die mist David."
+      }
+     ]
+    },
+    {
+     "title": "Geef licht aan mijn ogen",
+     "ref": "Psalm 13:4-5",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu stopt het vragen en begint het bidden: kijk, antwoord mij, geef licht aan mijn ogen."
+      },
+      {
+       "k": "text",
+       "text": "Licht in de ogen betekent nieuwe levenskracht. David is bang dat hij anders sterft."
+      },
+      {
+       "k": "ask",
+       "q": "Waar is David bang voor?",
+       "options": [
+        "Dat hij sterft en zijn vijand juicht",
+        "Dat niemand zijn lied wil horen",
+        "Dat hij zijn vijand moet helpen"
+       ],
+       "answer": 0,
+       "reply": "Hij noemt de dood en de blijdschap van zijn tegenstander."
+      }
+     ]
+    },
+    {
+     "title": "Maar ik vertrouw",
+     "ref": "Psalm 13:6",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan komt een kort woord dat alles kantelt: maar."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 13,
+        "from": 6,
+        "to": 6
+       }
+      },
+      {
+       "k": "text",
+       "text": "Er staat niet dat de vijand weg is. David richt zijn hart op Gods goedheid en neemt zich voor te zingen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-psalmen_13_volgorde",
+   "q": "Zet de weg van David in de goede volgorde",
+   "items": [
+    "Hij vraagt hoe lang het nog duurt",
+    "Hij bidt om licht in zijn ogen",
+    "Hij vertrouwt op Gods goedheid"
+   ],
+   "exp": "Klacht (2-3), gebed (4-5) en vertrouwen (6).",
+   "passage": {
+    "chapter": 13,
+    "from": 2,
+    "to": 6
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees de psalm hardop en let op hoe de toon in de laatste regels verandert.",
+   "passages": [
+    {
+     "chapter": 13,
+     "from": 2,
+     "to": 6
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_13_maar",
+   "kind": "Meerkeuze",
+   "q": "Waarop vertrouwt David aan het slot?",
+   "options": [
+    "Op zijn eigen kracht",
+    "Op Gods goedheid",
+    "Op een verdrag met zijn vijand"
+   ],
+   "answer": 1,
+   "exp": "Hij zegt dat hij op Gods goedheid vertrouwt.",
+   "passage": {
+    "chapter": 13,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_13_weg",
+   "kind": "Denkvraag",
+   "q": "Wat laat de volgorde van deze psalm zien?",
+   "options": [
+    "Wie vragen stelt, kan niet meer vertrouwen",
+    "Vertrouwen kan naast nog niet opgeloste nood staan",
+    "Je mag pas bidden als je blij bent"
+   ],
+   "answer": 1,
+   "exp": "De klacht en het vertrouwen staan in een en hetzelfde gebed.",
+   "passage": {
+    "chapter": 13,
+    "from": 2,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_13_waar",
+   "kind": "Waar of onwaar",
+   "q": "David neemt zich aan het slot voor om voor de HEER te zingen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Na zijn vragen zegt hij dat hij voor de HEER wil zingen.",
+   "passage": {
+    "chapter": 13,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-psalmen_13_koppel",
+   "pairs": [
+    [
+     "Hoe lang",
+     "wachten dat zwaar valt"
+    ],
+    [
+     "Licht in de ogen",
+     "nieuwe levenskracht"
+    ],
+    [
+     "Zingen",
+     "vreugde over Gods goedheid"
+    ]
+   ],
+   "exp": "Van vragen (2-3) via bidden (4) naar zingen (6).",
+   "passage": {
+    "chapter": 13,
+    "from": 2,
+    "to": 6
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Niet de enige",
+   "body": "Ook de profeet Habakuk roept tegen God hoe lang het nog duurt. Zulke vragen horen in de Bijbel bij het geloof. Ze worden aan God gesteld, niet over Hem heen.",
+   "passages": [
+    {
+     "book": "Habakuk",
+     "chapter": 1,
+     "from": 2,
+     "to": 2
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Op welke vraag wacht jij al lang op antwoord?"
+  }
+ ]
+}

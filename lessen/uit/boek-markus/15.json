@@ -1,0 +1,32 @@
+{"title":"Aan het kruis","chapter":15,"book":"Markus","steps":[
+{"t":"info","stage":"Context","title":"Voor de Romeinen","body":"De Joodse Raad heeft Jezus veroordeeld. Voor een doodstraf brengen ze Hem naar de Romeinse bestuurder.","facts":[{"icon":"crown","label":"Pilatus","value":"De Romeinse bestuurder van Judea"},{"icon":"cross","label":"Kruisiging","value":"Een wrede en vernederende Romeinse doodstraf"},{"icon":"house","label":"Voorhangsel","value":"Het gordijn in de tempel voor de allerheiligste ruimte"}]},
+{"t":"mc","stage":"Context","id":"boek-markus_15_context","kind":"Meerkeuze","q":"Wie was Pilatus?","options":["De hogepriester","De Romeinse bestuurder","Een leerling van Jezus"],"answer":1,"exp":"Pilatus bestuurde Judea namens Rome. Hij besliste over de doodstraf.","passage":{"chapter":15,"from":1,"to":1}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Markus 15","scenes":[
+{"title":"Jezus of Barabbas","ref":"Markus 15:1-15","icon":"crowd","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"Pilatus vraagt of Jezus de koning van de Joden is. Op de vele beschuldigingen geeft Jezus geen antwoord."},
+{"k":"text","text":"Op het feest laat Pilatus een gevangene vrij. De overpriesters zetten de menigte aan om Barabbas te kiezen, die bij een opstand had gedood."},
+{"k":"text","text":"De mensen roepen om kruisiging. Pilatus wil hen tevreden stellen. Hij laat Barabbas vrij en levert Jezus uit."}]},
+{"title":"Bespot als koning","ref":"Markus 15:16-21","icon":"crown","place":null,"visual":"none","beats":[
+{"k":"text","text":"Soldaten doen Hem een paarse mantel aan en zetten een kroon van doorns op zijn hoofd. Ze buigen spottend en slaan Hem."},
+{"k":"text","text":"Onderweg dwingen ze een voorbijganger, Simon van Cyrene, om het kruis te dragen."}]},
+{"title":"Golgotha","ref":"Markus 15:22-32","icon":"cross","place":"Golgotha","visual":"map","beats":[
+{"k":"text","text":"Op Golgotha wordt Jezus gekruisigd, tussen twee misdadigers. Boven Hem staat: de koning van de Joden."},
+{"k":"text","text":"Voorbijgangers en leiders spotten: Hij heeft anderen gered, maar zichzelf kan Hij niet redden."},
+{"k":"ask","q":"Wat staat er boven het kruis als beschuldiging?","options":["De timmerman uit Nazareth","De koning van de Joden","De leraar uit Galilea"],"answer":1,"reply":"Het is bedoeld als aanklacht en spot. Markus laat zien dat er meer waarheid in zit dan men denkt."}]},
+{"title":"Zijn sterven","ref":"Markus 15:33-39","icon":"star","place":null,"visual":"none","beats":[
+{"k":"text","text":"Midden op de dag wordt het donker, drie uur lang."},
+{"k":"verse","passage":{"chapter":15,"from":34,"to":34}},
+{"k":"text","text":"Dan roept Jezus luid en sterft. Het gordijn in de tempel scheurt van boven tot beneden."},
+{"k":"verse","passage":{"chapter":15,"from":39,"to":39}}]},
+{"title":"Het graf","ref":"Markus 15:40-47","icon":"mountain","place":null,"visual":"none","beats":[
+{"k":"text","text":"Vrouwen die Jezus uit Galilea gevolgd waren, kijken van een afstand toe."},
+{"k":"text","text":"Jozef van Arimathea, een lid van de Raad, durft Pilatus om het lichaam te vragen. Hij legt Jezus in een graf in de rots en rolt er een steen voor."},
+{"k":"ask","q":"Wie zorgt ervoor dat Jezus begraven wordt?","options":["Jozef van Arimathea","Petrus","Barabbas"],"answer":0,"reply":"Terwijl de leerlingen weg zijn, komt iemand uit de Raad naar voren. Twee vrouwen zien waar Jezus ligt."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-markus_15_volgorde","q":"Zet Markus 15 in de goede volgorde","items":["Jezus staat voor Pilatus","Soldaten bespotten Hem","Jezus wordt gekruisigd","Jozef legt Hem in een graf"],"exp":"Eerst Pilatus (1-15), dan de spot (16-20), het kruis (22-37) en daarna de begrafenis (42-46).","passage":{"chapter":15,"from":1,"to":47}},
+{"t":"read","stage":"Lezen","wise":"Lees dit rustig. Let op wie Jezus aan het eind herkent.","passages":[{"chapter":15,"from":33,"to":39}]},
+{"t":"mc","stage":"Begrip","id":"boek-markus_15_hoofdman","kind":"Wie is het?","q":"Wie zegt bij het kruis dat Jezus werkelijk Gods Zoon was?","options":["Een van de overpriesters","Een Romeinse hoofdman","Simon van Cyrene"],"answer":1,"exp":"Juist een Romeinse officier zegt het, nadat hij Jezus heeft zien sterven.","passage":{"chapter":15,"from":39,"to":39}},
+{"t":"mc","stage":"Begrip","id":"boek-markus_15_zwijgen","kind":"Waar of onwaar","q":"Jezus verdedigt zich uitvoerig tegen alle beschuldigingen.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij antwoordt niet meer, en Pilatus verwondert zich daarover.","passage":{"chapter":15,"from":4,"to":5}},
+{"t":"mc","stage":"Begrip","id":"boek-markus_15_denk","kind":"Denkvraag","q":"Wat zit er vreemd genoeg waar in de spot van de soldaten?","options":["Ze eren Hem uit angst voor het volk","Ze weten dat Pilatus Hem wil vrijlaten","Ze spelen dat Hij koning is, terwijl Hij dat echt is"],"answer":2,"exp":"Mantel en kroon zijn bedoeld om te lachen. Markus laat de lezer zien dat deze koning lijdt en dient.","passage":{"chapter":15,"from":17,"to":19}},
+{"t":"match","stage":"Begrip","id":"boek-markus_15_koppel","pairs":[["Barabbas","wordt vrijgelaten"],["Simon van Cyrene","draagt het kruis"],["Jozef van Arimathea","vraagt om het lichaam"]],"exp":"Drie mensen die ieder op een eigen manier bij dit verhaal betrokken raken.","passage":{"chapter":15,"from":15,"to":43}},
+{"t":"info","stage":"Verdieping","title":"De woorden aan het kruis","body":"De roep van Jezus is het begin van Psalm 22, een lied van iemand in diepe nood. Die psalm eindigt met vertrouwen dat God heeft gehoord. Ook het verdelen van de kleren staat in deze psalm.","passages":[{"book":"Psalmen","chapter":22,"from":2,"to":2},{"book":"Psalmen","chapter":22,"from":19,"to":19}]},
+{"t":"reflect","stage":"Verdieping","q":"Welk moment uit dit hoofdstuk blijft je het meest bij, en waarom?"}]}

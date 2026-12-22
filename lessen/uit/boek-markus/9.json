@@ -1,0 +1,32 @@
+{"title":"Op de berg en beneden","chapter":9,"book":"Markus","steps":[
+{"t":"info","stage":"Context","title":"Na het keerpunt","body":"Petrus noemde Jezus de Christus, en Jezus sprak over lijden. Nu krijgen drie leerlingen iets van zijn heerlijkheid te zien.","facts":[{"icon":"scroll","label":"Mozes","value":"Door hem gaf God de wet aan Israël"},{"icon":"book","label":"Elia","value":"Een grote profeet, van wie men de terugkeer verwachtte"},{"icon":"mountain","label":"De berg","value":"Markus noemt geen naam"}]},
+{"t":"mc","stage":"Context","id":"boek-markus_9_context","kind":"Meerkeuze","q":"Wie was Elia?","options":["Een Romeinse hoofdman","Een grote profeet van Israël","Een leerling van Jezus"],"answer":1,"exp":"Elia was een profeet uit het Oude Testament. Veel Joden verwachtten dat hij terug zou komen.","passage":{"chapter":9,"from":11,"to":11}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Markus 9","scenes":[
+{"title":"Stralend wit","ref":"Markus 9:1-8","icon":"mountain","place":null,"visual":"none","beats":[
+{"k":"text","text":"Jezus neemt Petrus, Jakobus en Johannes mee een hoge berg op. Daar verandert Hij voor hun ogen. Zijn kleren worden stralend wit."},
+{"k":"text","text":"Elia en Mozes verschijnen en spreken met Jezus. Petrus wil drie tenten maken. Hij weet niet wat hij zegt, zo bang zijn ze."},
+{"k":"text","text":"Dan komt er een wolk, en er klinkt een stem."},
+{"k":"verse","passage":{"chapter":9,"from":7,"to":7}},
+{"k":"ask","q":"Wat zegt de stem dat de leerlingen moeten doen?","options":["Naar Jezus luisteren","Drie tenten bouwen","Op de berg blijven wonen"],"answer":0,"reply":"God noemt Jezus zijn geliefde Zoon. Naar Hem moeten ze luisteren, ook als Hij over lijden spreekt."}]},
+{"title":"Een vader in nood","ref":"Markus 9:14-29","icon":"pray","place":null,"visual":"none","beats":[
+{"k":"text","text":"Beneden is ruzie. Een man heeft zijn zoon gebracht, die door een kwade geest ernstig wordt gekweld. De leerlingen konden niet helpen."},
+{"k":"text","text":"De vader vraagt: als U iets kunt, help ons. Jezus zegt dat voor wie gelooft alles mogelijk is."},
+{"k":"verse","passage":{"chapter":9,"from":24,"to":24}},
+{"k":"text","text":"Jezus stuurt de geest weg en helpt de jongen overeind. Later zegt Hij tegen de leerlingen dat hier gebed voor nodig is."}]},
+{"title":"Wie is de grootste?","ref":"Markus 9:30-37","icon":"people","place":"Kapernaum","visual":"none","beats":[
+{"k":"text","text":"Jezus zegt opnieuw dat Hij gedood zal worden en zal opstaan. De leerlingen begrijpen het niet en durven niets te vragen."},
+{"k":"text","text":"Onderweg hadden ze ruzie wie de belangrijkste is. In Kapernaüm zegt Jezus: wie de eerste wil zijn, moet de dienaar van allen zijn."},
+{"k":"text","text":"Hij zet een kind in hun midden. Wie zo'n kind ontvangt in zijn naam, ontvangt Hem."},
+{"k":"ask","q":"Wie is volgens Jezus echt de eerste?","options":["Wie het langst bij Hem is","Wie de meeste wonderen doet","Wie de anderen dient"],"answer":2,"reply":"Jezus draait de volgorde om. Groot zijn is klaarstaan voor anderen, ook voor wie niet meetelt."}]},
+{"title":"Ernstige woorden","ref":"Markus 9:38-50","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Johannes heeft iemand verboden in de naam van Jezus te werken, omdat die niet bij hen hoort. Jezus zegt: houd hem niet tegen."},
+{"k":"text","text":"Daarna waarschuwt Hij streng. Breng geen kleine gelovige ten val. Doe alles weg wat jou tot zonde brengt, al is het zo dierbaar als een hand of oog."},
+{"k":"text","text":"Veel uitleggers lezen dit als sterke beeldtaal: zo ernstig is de zonde. Jezus eindigt met: houd vrede met elkaar."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-markus_9_volgorde","q":"Zet Markus 9 in de goede volgorde","items":["Jezus verandert op de berg","Een vader vraagt hulp voor zijn zoon","De leerlingen twisten over wie de grootste is","Johannes vertelt dat hij iemand iets verbood"],"exp":"Eerst de berg (2-8), dan de jongen (14-27), de vraag wie de grootste is (33-37) en daarna Johannes (38-40).","passage":{"chapter":9,"from":2,"to":40}},
+{"t":"read","stage":"Lezen","wise":"Luister naar de vader. Hij is eerlijk over zijn geloof en over zijn twijfel.","passages":[{"chapter":9,"from":17,"to":27}]},
+{"t":"mc","stage":"Begrip","id":"boek-markus_9_berg","kind":"Meerkeuze","q":"Wie verschijnen er op de berg en spreken met Jezus?","options":["Elia en Mozes","David en Abraham","Johannes en Andreas"],"answer":0,"exp":"Mozes en Elia worden gezien, terwijl ze met Jezus praten.","passage":{"chapter":9,"from":4,"to":4}},
+{"t":"mc","stage":"Begrip","id":"boek-markus_9_vader","kind":"Denkvraag","q":"Wat valt op aan het antwoord van de vader?","options":["Hij is helemaal zeker van zichzelf","Hij gelooft en vraagt tegelijk om hulp bij zijn ongeloof","Hij geeft de leerlingen de schuld en gaat weg"],"answer":1,"exp":"Geloof en twijfel zitten hier samen. Jezus stuurt hem niet weg, maar helpt.","passage":{"chapter":9,"from":23,"to":24}},
+{"t":"mc","stage":"Begrip","id":"boek-markus_9_kind","kind":"Waar of onwaar","q":"De leerlingen begrijpen meteen wat Jezus over zijn dood en opstanding zegt.","options":["Waar","Onwaar"],"answer":1,"exp":"Ze begrijpen het niet en durven Hem niets te vragen.","passage":{"chapter":9,"from":32,"to":32}},
+{"t":"match","stage":"Begrip","id":"boek-markus_9_koppel","pairs":[["Petrus","wil drie tenten maken"],["De vader","vraagt hulp bij zijn ongeloof"],["Johannes","wil een vreemde tegenhouden"]],"exp":"Ieder reageert op zijn eigen manier, en Jezus leert hun steeds iets.","passage":{"chapter":9,"from":5,"to":38}},
+{"t":"info","stage":"Verdieping","title":"Petrus denkt er later aan terug","body":"In de tweede brief van Petrus gaat het ook over de berg. Daar staat dat zij ooggetuigen waren van de heerlijkheid van Jezus en de stem uit de hemel hoorden.","passages":[{"book":"2 Petrus","chapter":1,"from":16,"to":18}]},
+{"t":"reflect","stage":"Verdieping","q":"De vader durfde zijn twijfel hardop te zeggen. Wat zou jij eerlijk willen vragen?"}]}

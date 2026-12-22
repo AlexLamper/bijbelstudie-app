@@ -1,0 +1,283 @@
+{
+ "title": "Hij vergeet de zwakken niet",
+ "chapter": 9,
+ "book": "Psalmen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Dank en gebed",
+   "body": "David dankt God voor wat Hij gedaan heeft. Tegelijk vraagt hij hulp, want de nood is nog niet voorbij.",
+   "facts": [
+    {
+     "icon": "pen",
+     "label": "Van wie",
+     "value": "Boven de psalm staat de naam van David"
+    },
+    {
+     "icon": "crown",
+     "label": "Beeld",
+     "value": "God op een troon als eerlijke rechter"
+    },
+    {
+     "icon": "mountain",
+     "label": "Sion",
+     "value": "De berg in Jeruzalem waar God woont, zegt de psalm"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-psalmen_9_context",
+   "kind": "Meerkeuze",
+   "q": "Hoe begint David deze psalm?",
+   "options": [
+    "Met het voornemen om God te loven",
+    "Met een klacht dat God zwijgt",
+    "Met een vraag om een nieuw huis"
+   ],
+   "answer": 0,
+   "exp": "Hij wil de HEER loven met heel zijn hart en zijn wonderen vertellen.",
+   "passage": {
+    "chapter": 9,
+    "from": 2,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Psalm 9",
+   "scenes": [
+    {
+     "title": "Met heel mijn hart",
+     "ref": "Psalm 9:2-7",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David neemt zich voor om te zingen en te vertellen wat God gedaan heeft."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 9,
+        "from": 2,
+        "to": 3
+       }
+      },
+      {
+       "k": "text",
+       "text": "Zijn vijanden zijn teruggedeinsd. Volken die machtig leken, zijn verdwenen, en zelfs hun naam is vergeten."
+      }
+     ]
+    },
+    {
+     "title": "Een troon die blijft",
+     "ref": "Psalm 9:8-11",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Tegenover wat verdwijnt, staat de HEER. Zijn troon blijft voor altijd."
+      },
+      {
+       "k": "text",
+       "text": "Hij oordeelt de wereld eerlijk en is een veilige vesting voor wie verdrukt wordt."
+      },
+      {
+       "k": "ask",
+       "q": "Voor wie is God een veilige plaats?",
+       "options": [
+        "Voor koningen met grote legers",
+        "Voor mensen die verdrukt worden",
+        "Voor mensen die niemand nodig hebben"
+       ],
+       "answer": 1,
+       "reply": "Een hoog vertrek is een plek waar een vijand niet bij kan."
+      }
+     ]
+    },
+    {
+     "title": "Zing en vertel",
+     "ref": "Psalm 9:12-15",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David roept anderen op om mee te zingen en Gods daden aan de volken te vertellen."
+      },
+      {
+       "k": "text",
+       "text": "Hij zegt dat God het roepen van arme en lijdende mensen niet vergeet. Daarom durft hij zelf te vragen: zie mijn ellende aan."
+      }
+     ]
+    },
+    {
+     "title": "Gevangen in eigen net",
+     "ref": "Psalm 9:16-19",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 9,
+        "from": 16,
+        "to": 16
+       }
+      },
+      {
+       "k": "text",
+       "text": "De volken zijn gevallen in de kuil en het net die zij voor anderen klaarlegden."
+      },
+      {
+       "k": "text",
+       "text": "De arme zal niet voor altijd vergeten zijn."
+      },
+      {
+       "k": "ask",
+       "q": "Waarin raken de volken gevangen?",
+       "options": [
+        "In een net dat David maakte",
+        "In de val die zij zelf zetten",
+        "In een storm op zee"
+       ],
+       "answer": 1,
+       "reply": "Hun eigen plan keert zich tegen hen."
+      }
+     ]
+    },
+    {
+     "title": "Maar mensen",
+     "ref": "Psalm 9:20-21",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het slot is een gebed: sta op, HEER, laat de mens niet de baas worden."
+      },
+      {
+       "k": "text",
+       "text": "Laat de volken weten dat zij maar mensen zijn."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees de psalm en let op de afwisseling van danken en vragen.",
+   "passages": [
+    {
+     "chapter": 9,
+     "from": 2,
+     "to": 21
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_9_troon",
+   "kind": "Meerkeuze",
+   "q": "Wat blijft volgens de psalm, terwijl vijanden verdwijnen?",
+   "options": [
+    "De namen van de vijanden",
+    "De muren van de steden",
+    "Gods troon"
+   ],
+   "answer": 2,
+   "exp": "De steden en namen verdwijnen, maar de HEER zit voor altijd op zijn troon.",
+   "passage": {
+    "chapter": 9,
+    "from": 7,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_9_beide",
+   "kind": "Denkvraag",
+   "q": "Waarom staan dank en gebed hier naast elkaar?",
+   "options": [
+    "Wat God deed, geeft moed om weer te vragen",
+    "David is vergeten wat hij eerst zong",
+    "Danken is alleen bedoeld als inleiding"
+   ],
+   "answer": 0,
+   "exp": "Omdat God eerder recht deed, durft David opnieuw om hulp te vragen.",
+   "passage": {
+    "chapter": 9,
+    "from": 12,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_9_waar",
+   "kind": "Waar of onwaar",
+   "q": "De psalm zegt dat de arme voor altijd vergeten zal worden.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Er staat het tegendeel: hij zal niet altijd vergeten worden.",
+   "passage": {
+    "chapter": 9,
+    "from": 19,
+    "to": 19
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-psalmen_9_koppel",
+   "pairs": [
+    [
+     "Troon",
+     "God oordeelt eerlijk"
+    ],
+    [
+     "Hoog vertrek",
+     "veilige plaats"
+    ],
+    [
+     "Net",
+     "eigen val van de volken"
+    ]
+   ],
+   "exp": "De beelden staan in vers 8, 10 en 16.",
+   "passage": {
+    "chapter": 9,
+    "from": 8,
+    "to": 16
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Samen met Psalm 10",
+   "body": "Veel uitleggers denken dat Psalm 9 en 10 eerst bij elkaar hoorden. Een oude Griekse vertaling telt ze als een lied. In Psalm 9 klinkt vooral dank, in Psalm 10 vooral klacht."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wat heb jij eerder meegemaakt dat je nu moed kan geven?"
+  }
+ ]
+}

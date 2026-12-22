@@ -1,0 +1,304 @@
+{
+ "title": "Gekruiste handen",
+ "chapter": 48,
+ "book": "Genesis",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Jakob is ziek",
+   "body": "Jakob is oud en ziek. Jozef komt hem opzoeken met zijn twee zonen, Manasse en Efraïm. Jakob wil hen zegenen.",
+   "facts": [
+    {
+     "icon": "hand",
+     "label": "Zegenen",
+     "value": "Iemand Gods goedheid toewensen en doorgeven"
+    },
+    {
+     "icon": "family",
+     "label": "Manasse",
+     "value": "De oudste zoon van Jozef"
+    },
+    {
+     "icon": "people",
+     "label": "Efraïm",
+     "value": "De jongste zoon van Jozef"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-genesis_48_context",
+   "kind": "Meerkeuze",
+   "q": "Wie neemt Jozef mee naar zijn vader?",
+   "options": [
+    "Zijn twee zonen",
+    "Zijn broer Benjamin",
+    "De farao"
+   ],
+   "answer": 0,
+   "exp": "Jozef neemt Manasse en Efraïm mee (48:1).",
+   "passage": {
+    "chapter": 48,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Genesis 48",
+   "scenes": [
+    {
+     "title": "De belofte herhaald",
+     "ref": "Genesis 48:1-4",
+     "icon": "bed",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Als Jozef komt, verzamelt Jakob zijn krachten en gaat op het bed zitten."
+      },
+      {
+       "k": "text",
+       "text": "Hij vertelt dat God de Almachtige hem in Luz verscheen en hem zegende."
+      },
+      {
+       "k": "text",
+       "text": "God beloofde hem veel nakomelingen en het land Kanaän."
+      }
+     ]
+    },
+    {
+     "title": "Twee zonen erbij",
+     "ref": "Genesis 48:5-12",
+     "icon": "family",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jakob zegt dat Efraïm en Manasse voortaan als zijn eigen zonen gelden, net als Ruben en Simeon."
+      },
+      {
+       "k": "text",
+       "text": "Hij denkt ook aan Rachel, de moeder van Jozef, die onderweg stierf."
+      },
+      {
+       "k": "text",
+       "text": "Jakob ziet slecht. Hij kust de jongens en zegt dat hij niet had verwacht Jozef nog te zien."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 48,
+        "from": 11,
+        "to": 11
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waarom is Jakob zo dankbaar?",
+       "options": [
+        "Hij krijgt weer goede ogen",
+        "Hij mag nu ook de kinderen van Jozef zien",
+        "Hij mag vandaag naar Kanaän"
+       ],
+       "answer": 1,
+       "reply": "Hij dacht Jozef nooit meer te zien. Nu ziet hij zelfs zijn kleinkinderen."
+      }
+     ]
+    },
+    {
+     "title": "De rechterhand",
+     "ref": "Genesis 48:13-16",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jozef zet de oudste, Manasse, bij de rechterhand van Jakob. Die hand was voor de eerste zegen."
+      },
+      {
+       "k": "text",
+       "text": "Maar Jakob kruist zijn armen. Zijn rechterhand komt op het hoofd van Efraïm, de jongste."
+      },
+      {
+       "k": "text",
+       "text": "Hij zegent hen in de naam van de God van Abraham en Izak, die hem zijn hele leven verzorgd heeft."
+      }
+     ]
+    },
+    {
+     "title": "Ik weet het",
+     "ref": "Genesis 48:17-22",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jozef denkt dat zijn vader zich vergist en wil de hand verleggen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 48,
+        "from": 19,
+        "to": 19
+       }
+      },
+      {
+       "k": "text",
+       "text": "Aan het eind zegt Jakob dat hij gaat sterven, maar dat God met hen zal zijn en hen terugbrengt naar het land van hun vaderen."
+      },
+      {
+       "k": "ask",
+       "q": "Heeft Jakob zich vergist met zijn handen?",
+       "options": [
+        "Ja, hij zag te slecht",
+        "Ja, Jozef had hem misleid",
+        "Nee, hij deed het bewust"
+       ],
+       "answer": 2,
+       "reply": "Jakob weet wie de oudste is. Toch zet hij de jongste voorop."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-genesis_48_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Jozef komt bij zijn zieke vader",
+    "Jakob neemt de jongens aan als zonen",
+    "Jakob kruist zijn armen",
+    "Jozef wil de hand verleggen"
+   ],
+   "exp": "Eerst het bezoek (1-2), dan de aanneming (5), de handen (14) en de reactie van Jozef (17).",
+   "passage": {
+    "chapter": 48,
+    "from": 1,
+    "to": 17
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op hoe Jakob over God spreekt als hij de jongens zegent.",
+   "passages": [
+    {
+     "chapter": 48,
+     "from": 8,
+     "to": 21
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_48_voor",
+   "kind": "Meerkeuze",
+   "q": "Wie zet Jakob voorop bij de zegen?",
+   "options": [
+    "Efraïm, de jongste",
+    "Manasse, de oudste",
+    "Jozef zelf"
+   ],
+   "answer": 0,
+   "exp": "Jakob legt zijn rechterhand op Efraïm en noemt hem voor Manasse (48:14, 20).",
+   "passage": {
+    "chapter": 48,
+    "from": 14,
+    "to": 20
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_48_waar",
+   "kind": "Waar of onwaar",
+   "q": "Jakob zegt dat God zijn familie zal terugbrengen naar het land van hun vaderen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Dat is een van zijn laatste woorden aan Jozef (48:21).",
+   "passage": {
+    "chapter": 48,
+    "from": 21,
+    "to": 21
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-genesis_48_koppel",
+   "pairs": [
+    [
+     "Manasse",
+     "de eerstgeboren zoon van Jozef"
+    ],
+    [
+     "Efraïm",
+     "krijgt de rechterhand"
+    ],
+    [
+     "Rachel",
+     "stierf onderweg"
+    ]
+   ],
+   "exp": "Zie vers 14 en vers 7.",
+   "passage": {
+    "chapter": 48,
+    "from": 7,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_48_denk",
+   "kind": "Denkvraag",
+   "q": "Waarin lijkt dit op eerdere verhalen in Genesis?",
+   "options": [
+    "Een broer wordt verkocht",
+    "De jongste krijgt de eerste plaats",
+    "Een vader weigert te zegenen"
+   ],
+   "answer": 1,
+   "exp": "Ook Jakob zelf kreeg de zegen voor zijn oudere broer Ezau.",
+   "passage": {
+    "chapter": 48,
+    "from": 19,
+    "to": 19
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Geloof aan het eind",
+   "body": "De brief aan de Hebreeën noemt deze zegen. Jakob wordt daar een voorbeeld van geloof: stervend zegende hij de zonen van Jozef.",
+   "passages": [
+    {
+     "book": "Hebreeën",
+     "chapter": 11,
+     "from": 21,
+     "to": 21
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Jakob kijkt terug en zegt dat God hem zijn hele leven verzorgd heeft. Waar zie jij achteraf dat er voor je gezorgd is?"
+  }
+ ]
+}

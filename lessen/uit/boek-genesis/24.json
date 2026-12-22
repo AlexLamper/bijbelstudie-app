@@ -1,0 +1,36 @@
+{"title":"Een vrouw voor Izak","chapter":24,"book":"Genesis","steps":[
+ {"t":"info","stage":"Context","title":"Hoe gaat de belofte verder?","body":"Sara is gestorven en Abraham is oud. De belofte loopt via Izak, maar hij heeft nog geen vrouw. Abraham stuurt zijn oudste knecht op pad. Het hoofdstuk is lang; we volgen de hoofdlijn.","facts":[
+  {"icon":"people","label":"De knecht","value":"De oudste van Abrahams huis, die alles beheert"},
+  {"icon":"family","label":"Rebekka","value":"Een kleindochter van Abrahams broer Nahor"},
+  {"icon":"road","label":"Stad van Nahor","value":"Waar Abrahams familie woont, ver van Kanaän"}]},
+ {"t":"mc","stage":"Context","id":"boek-genesis_24_context","kind":"Meerkeuze","q":"Waarom is een vrouw voor Izak zo belangrijk?","options":["Via Izak gaat de belofte van nakomelingen verder","Izak wil terug naar Egypte verhuizen","Abraham zoekt een knecht voor het vee"],"answer":0,"exp":"God heeft gezegd dat het verbond met Izak verdergaat.","passage":{"chapter":17,"from":21,"to":21}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Genesis 24","scenes":[
+  {"title":"De opdracht","ref":"Genesis 24:1-9","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Abraham laat zijn knecht zweren. Izak mag geen vrouw uit de Kanaänieten krijgen."},
+   {"k":"text","text":"De knecht moet naar Abrahams eigen familie gaan. Izak zelf mag niet terug naar dat land."},
+   {"k":"text","text":"Abraham vertrouwt erop dat God zijn Engel voor de knecht uit stuurt."}]},
+  {"title":"Gebed bij de put","ref":"Genesis 24:10-21","icon":"water","place":"Nahor","visual":"none","beats":[
+   {"k":"text","text":"De knecht reist met kamelen naar de stad van Nahor. Tegen de avond wacht hij bij een put."},
+   {"k":"text","text":"Hij bidt om een teken: het meisje dat ook zijn kamelen wil laten drinken, is de juiste."},
+   {"k":"text","text":"Nog voor hij is uitgesproken, komt Rebekka. Ze geeft hem te drinken en put ook water voor alle kamelen."},
+   {"k":"ask","q":"Waaraan hoopt de knecht de juiste vrouw te herkennen?","options":["Aan haar rijke kleren en sieraden","Aan haar hulp voor hem en zijn kamelen","Aan het grote huis van haar vader"],"answer":1,"reply":"Water geven aan kamelen is zwaar werk. Rebekka doet het uit zichzelf."}]},
+  {"title":"In het huis","ref":"Genesis 24:22-51","icon":"house","place":"Nahor","visual":"none","beats":[
+   {"k":"text","text":"De knecht geeft Rebekka gouden sieraden. Ze blijkt familie van Abraham te zijn. Hij buigt en dankt de HEER."},
+   {"k":"text","text":"Haar broer Laban nodigt hem binnen. Voor hij eet, vertelt de knecht eerst zijn hele verhaal."},
+   {"k":"verse","passage":{"chapter":24,"from":50,"to":51}},
+   {"k":"ask","q":"Wat zien Laban en Bethuel in wat er gebeurd is?","options":["Toeval dat niets te betekenen heeft","Een slimme list van de knecht","Dat de HEER dit zo geleid heeft"],"answer":2,"reply":"Na het verhaal van de knecht willen ze niet tegen Gods leiding ingaan."}]},
+  {"title":"Rebekka gaat mee","ref":"Genesis 24:52-67","icon":"heart","place":"Negev","visual":"map","mapPlaces":["Nahor","Beer-lahai-roi"],"beats":[
+   {"k":"text","text":"De volgende morgen wil de knecht terug. De familie wil Rebekka nog een tijdje bij zich houden."},
+   {"k":"text","text":"Ze vragen het haar zelf. Rebekka wil meteen meegaan."},
+   {"k":"text","text":"In het zuiden ziet Izak de kamelen aankomen. Rebekka bedekt zich met haar sluier."},
+   {"k":"text","text":"Izak brengt haar in de tent van zijn moeder. Ze wordt zijn vrouw. Hij heeft haar lief en vindt troost na de dood van Sara."}]}]},
+ {"t":"map","stage":"Verhaallijn","title":"Heen en terug","focus":["Nahor","Negev"],"notes":{"Nahor":"De stad waar de knecht Rebekka bij de put ontmoet (24:10).","Negev":"Het zuiderland, waar Izak woont (24:62)."},"tasks":[
+  {"q":"Waar ontmoet de knecht Rebekka?","place":"Nahor","exp":"Bij de put buiten de stad van Nahor (24:10-15)."}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-genesis_24_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["De knecht zweert aan Abraham","Hij bidt bij de waterput","De familie van Rebekka stemt toe","Izak trouwt met Rebekka"],"exp":"Eerst de eed (9), dan het gebed (12), de toestemming (51) en het huwelijk (67).","passage":{"chapter":24,"from":9,"to":67}},
+ {"t":"read","stage":"Lezen","wise":"Let op hoe vaak de knecht bidt of dankt.","passages":[{"chapter":24,"from":10,"to":27}]},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_24_dank","kind":"Meerkeuze","q":"Wat doet de knecht als hij hoort wie Rebekka is?","options":["Hij vertrekt meteen zonder haar","Hij buigt en dankt de HEER","Hij vraagt haar om geld"],"answer":1,"exp":"Hij ziet dat God hem naar de familie van Abraham geleid heeft.","passage":{"chapter":24,"from":26,"to":27}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_24_waar","kind":"Waar of onwaar","q":"Rebekka wordt niet gevraagd of ze mee wil.","options":["Waar","Onwaar"],"answer":1,"exp":"De familie roept haar en vraagt het. Ze antwoordt dat ze gaat.","passage":{"chapter":24,"from":57,"to":58}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_24_lijn","kind":"Denkvraag","q":"Wat is de rode draad in dit lange verhaal?","options":["God leidt de weg, zodat de belofte verdergaat","De knecht lost alles met slimheid op","Laban bepaalt hoe het verhaal afloopt"],"answer":0,"exp":"De knecht bidt, ziet antwoord en zegt dat de HEER hem geleid heeft.","passage":{"chapter":24,"from":48,"to":48}},
+ {"t":"match","stage":"Begrip","id":"boek-genesis_24_koppel","pairs":[["De knecht","bidt bij de put"],["Laban","nodigt de gast binnen"],["Izak","vindt troost bij Rebekka"]],"exp":"De knecht (12), Laban (31) en Izak (67).","passage":{"chapter":24,"from":12,"to":67}},
+ {"t":"info","stage":"Verdieping","title":"God werkt door gewone dingen","body":"In dit hoofdstuk klinkt geen stem uit de hemel. Er is een gebed, een put en een meisje dat helpt. Toch zien de mensen in het verhaal daarin de hand van de HEER."},
+ {"t":"reflect","stage":"Verdieping","q":"De knecht bidt voordat hij iets beslist. Hoe maak jij een belangrijke keuze?"}]}

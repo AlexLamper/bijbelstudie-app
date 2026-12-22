@@ -1,0 +1,31 @@
+{"title":"Volken op de aarde","chapter":10,"book":"Genesis","steps":[
+ {"t":"info","stage":"Context","title":"Een lijst met een doel","body":"Na de vloed krijgen de zonen van Noach zelf kinderen. Dit hoofdstuk is een geslachtsregister: een lijst van wie van wie afstamt. Zo laat Genesis zien waar de volken vandaan komen.","facts":[
+  {"icon":"family","label":"Drie takken","value":"De nakomelingen van Jafeth, Cham en Sem"},
+  {"icon":"people","label":"Volken","value":"Veel namen staan voor hele volken of gebieden"}]},
+ {"t":"mc","stage":"Context","id":"boek-genesis_10_context","kind":"Meerkeuze","q":"Wat wil deze lijst vooral laten zien?","options":["Hoe groot de ark van Noach was","Hoe de volken uit de familie van Noach komen","Welke koning de meeste oorlogen won"],"answer":1,"exp":"Het hoofdstuk eindigt ermee dat uit de zonen van Noach de volken op aarde komen (10:32).","passage":{"chapter":10,"from":32,"to":32}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Genesis 10","scenes":[
+  {"title":"De familie van Jafeth","ref":"Genesis 10:1-5","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De lijst begint met Jafeth. Zijn zonen en kleinzonen worden genoemd."},
+   {"k":"text","text":"Zij verspreiden zich over kustlanden en eilanden. Elke groep heeft een eigen gebied en een eigen taal."}]},
+  {"title":"De familie van Cham","ref":"Genesis 10:6-14","icon":"crown","place":"Babel","visual":"map","mapPlaces":["Nineve"],"beats":[
+   {"k":"text","text":"Dan volgt Cham. Bij zijn familie horen namen die je later in de Bijbel vaak tegenkomt, zoals Kanaän."},
+   {"k":"text","text":"Een man krijgt extra aandacht: Nimrod. Hij is machtig en staat bekend als een groot jager."},
+   {"k":"text","text":"Zijn rijk begint onder meer in Babel, in het land Sinear. Vandaaruit ontstaan ook grote steden zoals Nineve."},
+   {"k":"ask","q":"Waarom valt Nimrod op in de lijst?","options":["Hij bouwt na de vloed een tweede ark","Hij krijgt als enige geen kinderen","Hij is een machtige man met een eigen rijk"],"answer":2,"reply":"De lijst staat bij hem stil. Babel en Nineve spelen later in de Bijbel een grote rol."}]},
+  {"title":"Kanaän","ref":"Genesis 10:15-20","icon":"road","place":"Sidon","visual":"map","mapPlaces":["Gaza","Sodom"],"beats":[
+   {"k":"text","text":"Uit Kanaän komen verschillende volken. Hun gebied loopt van Sidon in het noorden tot bij Gaza en Sodom."},
+   {"k":"text","text":"Dat is belangrijk voor het vervolg. In dit land gaat een groot deel van het bijbelverhaal zich afspelen."}]},
+  {"title":"De familie van Sem","ref":"Genesis 10:21-32","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Sem komt als laatste. Een van zijn nakomelingen is Heber."},
+   {"k":"text","text":"Heber krijgt twee zonen. De een heet Peleg, want in zijn tijd wordt de aarde verdeeld."},
+   {"k":"text","text":"De lijst sluit af: uit deze families komen na de vloed alle volken."},
+   {"k":"ask","q":"Wat hebben alle volken in deze lijst gemeen?","options":["Ze stammen allemaal af van de zonen van Noach","Ze wonen allemaal in dezelfde stad","Ze hebben allemaal dezelfde koning"],"answer":0,"reply":"Hoe verschillend ze ook zijn, Genesis ziet de mensheid als een grote familie."}]}]},
+ {"t":"map","stage":"Verhaallijn","title":"Steden uit de lijst","focus":["Babel","Nineve","Sidon"],"notes":{"Babel":"Hoort bij het begin van het rijk van Nimrod (10:10).","Nineve":"Een grote stad die in dit hoofdstuk gebouwd wordt (10:11).","Sidon":"Genoemd bij de familie van Kanaän en als grens van hun gebied (10:15, 19)."},"tasks":[
+  {"q":"Welke stad hoort bij het begin van het rijk van Nimrod?","place":"Babel","exp":"Babel wordt als eerste genoemd bij het rijk van Nimrod (10:10)."}]},
+ {"t":"read","stage":"Lezen","wise":"Kijk welke namen je al kent, zoals Babel, Nineve en Kanaän.","passages":[{"chapter":10,"from":6,"to":12},{"chapter":10,"from":31,"to":32}]},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_10_zonen","kind":"Meerkeuze","q":"Uit welke drie zonen van Noach komen de volken?","options":["Kaïn, Abel en Set","Abram, Nahor en Haran","Sem, Cham en Jafeth"],"answer":2,"exp":"Het hoofdstuk is opgebouwd rond Jafeth, Cham en Sem.","passage":{"chapter":10,"from":1,"to":1}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_10_waar","kind":"Waar of onwaar","q":"Volgens dit hoofdstuk hebben de volken niets met elkaar te maken.","options":["Waar","Onwaar"],"answer":1,"exp":"Alle volken komen uit de familie van Noach (10:32). Ze zijn dus verwant.","passage":{"chapter":10,"from":32,"to":32}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_10_waarom","kind":"Denkvraag","q":"Waarom is het handig dat Kanaän en zijn gebied hier al genoemd worden?","options":["Dat land wordt later heel belangrijk in het verhaal","Omdat Noach daar de ark gebouwd heeft","Omdat daar geen mensen mogen wonen"],"answer":0,"exp":"Vanaf hoofdstuk 12 gaat het verhaal naar Kanaän. De lezer weet dan al wie daar wonen.","passage":{"chapter":10,"from":15,"to":19}},
+ {"t":"match","stage":"Begrip","id":"boek-genesis_10_koppel","pairs":[["Nimrod","machtige jager"],["Peleg","in zijn tijd wordt de aarde verdeeld"],["Sidon","eerste zoon van Kanaän"]],"exp":"Nimrod (8-9), Peleg (25) en Sidon (15) krijgen elk een korte toelichting.","passage":{"chapter":10,"from":8,"to":25}},
+ {"t":"info","stage":"Verdieping","title":"Verspreiden en verdelen","body":"In hoofdstuk 9 zegt God dat de mensen de aarde moeten vullen. Hier zie je ze over de aarde verspreid. Het volgende hoofdstuk vertelt hoe de ene taal verward raakt. De lijst kijkt dus al vooruit."},
+ {"t":"reflect","stage":"Verdieping","q":"Genesis ziet alle volken als een grote familie. Wat betekent dat voor hoe je naar mensen uit andere landen kijkt?"}]}

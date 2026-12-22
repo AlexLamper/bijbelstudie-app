@@ -1,0 +1,33 @@
+{"title":"De broers weer samen","chapter":33,"book":"Genesis","steps":[
+ {"t":"info","stage":"Context","title":"Het moment is daar","body":"Na de nacht bij de Jabbok komt Ezau eraan, met vierhonderd mannen. Jakob weet niet of zijn broer komt om te vechten of om vrede te sluiten.","facts":[
+  {"icon":"family","label":"Ezau","value":"De broer die Jakob vroeger wilde doden"},
+  {"icon":"hand","label":"Buigen","value":"Een manier om diep respect te tonen"},
+  {"icon":"heart","label":"Geschenk","value":"De dieren die Jakob vooruit heeft gestuurd"}]},
+ {"t":"mc","stage":"Context","id":"boek-genesis_33_context","kind":"Meerkeuze","q":"Waarom is deze ontmoeting zo spannend?","options":["De broers hebben elkaar nooit eerder gezien","Ezau wilde Jakob vroeger doden","Laban komt met Ezau mee"],"answer":1,"exp":"Na het bedrog met de zegen wilde Ezau zijn broer doden. Daarom is Jakob bang.","passage":{"chapter":33,"from":1,"to":1}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Genesis 33","scenes":[
+  {"title":"De omhelzing","ref":"Genesis 33:1-7","icon":"heart","place":"Penuel","visual":"none","beats":[
+   {"k":"text","text":"Jakob zet zijn vrouwen en kinderen in groepen achter elkaar. Zelf gaat hij voorop en buigt steeds opnieuw tot op de grond."},
+   {"k":"verse","passage":{"chapter":33,"from":4,"to":4}},
+   {"k":"text","text":"Daarna vraagt Ezau wie al die vrouwen en kinderen zijn. Jakob zegt dat God ze hem uit genade gegeven heeft."},
+   {"k":"ask","q":"Hoe ontvangt Ezau zijn broer?","options":["Hij omhelst en kust hem","Hij houdt hem gevangen","Hij draait zich om en vertrekt"],"answer":0,"reply":"Waar Jakob voor vreesde, gebeurt niet. De broers huilen samen."}]},
+  {"title":"Een geschenk","ref":"Genesis 33:8-11","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Ezau vraagt waarvoor al die dieren bedoeld waren. Jakob wil er zijn gunst mee winnen."},
+   {"k":"text","text":"Ezau zegt eerst dat hij zelf genoeg heeft."},
+   {"k":"text","text":"Jakob dringt aan. Het gezicht van zijn broer zien, zo vriendelijk, was voor hem als het gezicht van God zien."},
+   {"k":"text","text":"God is goed voor hem geweest, zegt Jakob. Dan neemt Ezau het geschenk aan."}]},
+  {"title":"Ieder zijn weg","ref":"Genesis 33:12-20","icon":"road","place":"Succoth","visual":"none","beats":[
+   {"k":"text","text":"Ezau wil samen verder reizen. Jakob zegt dat de kinderen en het vee niet zo snel kunnen en dat hij later komt."},
+   {"k":"text","text":"Ezau keert terug naar Seïr. Jakob gaat echter naar Sukkot en bouwt daar een huis en hutten voor het vee."},
+   {"k":"text","text":"Daarna komt hij veilig in Kanaän, bij de stad Sichem. Hij koopt er land en richt een altaar op voor de God van Israël."},
+   {"k":"ask","q":"Wat doet Jakob als hij bij Sichem is?","options":["Hij begint een strijd met de stad","Hij koopt land en richt een altaar op","Hij keert terug naar Laban"],"answer":1,"reply":"Jakob is terug in het land. Met het altaar eert hij God, die hem thuisbracht."}]}]},
+ {"t":"map","stage":"Verhaallijn","title":"Thuis in Kanaän","focus":["Succoth","Sichem"],"notes":{"Succoth":"Hier bouwt Jakob een huis en hutten voor het vee (33:17).","Sichem":"Hier koopt Jakob land en richt hij een altaar op (33:18-20)."},"tasks":[
+  {"q":"Waar maakt Jakob hutten voor zijn vee?","place":"Succoth","exp":"Daarom krijgt de plaats de naam Sukkot, wat hutten betekent (33:17)."},
+  {"q":"Waar koopt Jakob een stuk land?","place":"Sichem","exp":"Jakob komt bij de stad Sichem en koopt daar land (33:18-19)."}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-genesis_33_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Jakob buigt voor zijn broer","Ezau omhelst Jakob","Ezau neemt het geschenk aan","Jakob richt een altaar op"],"exp":"Eerst buigen (3), dan de omhelzing (4), het geschenk (11) en het altaar (20).","passage":{"chapter":33,"from":1,"to":20}},
+ {"t":"read","stage":"Lezen","wise":"Let op hoe vaak de twee broers elkaar met respect of genegenheid benaderen.","passages":[{"chapter":33,"from":1,"to":11}]},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_33_eerst","kind":"Meerkeuze","q":"Wat zegt Ezau eerst over het geschenk?","options":["Dat het veel te weinig is","Dat hij zelf genoeg heeft","Dat het van Laban is"],"answer":1,"exp":"Ezau zegt dat hij veel heeft en dat Jakob het zijne mag houden. Later neemt hij het toch aan (33:9-11).","passage":{"chapter":33,"from":9,"to":9}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_33_gezicht","kind":"Denkvraag","q":"Waarom vergelijkt Jakob het gezicht van Ezau met dat van God?","options":["Omdat hij vriendelijk ontvangen wordt, terwijl hij straf vreesde","Omdat Ezau nu priester van God is geworden","Omdat Ezau er heel anders uitziet dan vroeger"],"answer":0,"exp":"Jakob is genadig ontvangen (33:10). Kort daarvoor noemde hij Pniël, waar hij God zag en bleef leven (32:30).","passage":{"chapter":33,"from":10,"to":10}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_33_waar","kind":"Waar of onwaar","q":"Jakob reist meteen met Ezau mee naar Seïr.","options":["Waar","Onwaar"],"answer":1,"exp":"Ezau gaat naar Seïr, maar Jakob reist naar Sukkot en daarna naar Sichem (33:16-18).","passage":{"chapter":33,"from":16,"to":18}},
+ {"t":"match","stage":"Begrip","id":"boek-genesis_33_koppel","pairs":[["Ezau","loopt zijn broer tegemoet"],["Jakob","buigt tot op de grond"],["Sukkot","plaats van de hutten"]],"exp":"Dit staat in de verzen 4, 3 en 17.","passage":{"chapter":33,"from":3,"to":17}},
+ {"t":"info","stage":"Verdieping","title":"Van worsteling naar verzoening","body":"In de nacht vroeg Jakob om een zegen. Overdag geeft hij zijn broer iets terug en noemt het zelfs zijn zegen. Verzoening betekent dat een verbroken band weer wordt hersteld.","passages":[{"book":"Genesis","chapter":32,"from":26,"to":30}]},
+ {"t":"reflect","stage":"Verdieping","q":"Ezau komt zijn broer met open armen tegemoet. Wat maakt vergeven soms mooi en soms ook moeilijk?"}]}

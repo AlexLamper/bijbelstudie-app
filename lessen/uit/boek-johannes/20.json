@@ -1,0 +1,30 @@
+{"title":"Jezus leeft","chapter":20,"book":"Johannes","steps":[
+ {"t":"info","stage":"Context","title":"De derde dag","body":"Jezus is gestorven en begraven. Voor het graf ligt een steen. De leerlingen verwachten niet dat Hij zal opstaan.","facts":[{"icon":"calendar","label":"Eerste dag","value":"De zondag, de dag na de sabbat"},{"icon":"people","label":"Maria Magdalena","value":"Een volgeling die ook bij het kruis stond"},{"icon":"question","label":"Thomas","value":"Een van de twaalf leerlingen"}]},
+ {"t":"mc","stage":"Context","id":"boek-johannes_20_context","kind":"Meerkeuze","q":"Wie stond er bij het kruis en gaat nu naar het graf?","options":["Pilatus","Maria Magdalena","Barabbas"],"answer":1,"exp":"Maria Magdalena komt vroeg in de morgen bij het graf (20:1).","passage":{"chapter":20,"from":1,"to":1}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Johannes 20","scenes":[
+  {"title":"Het graf is open","ref":"Johannes 20:1-10","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Als het nog donker is, ziet Maria dat de steen weg is. Zij rent naar Petrus en de leerling die Jezus liefhad. Zij denkt dat iemand de Heer heeft meegenomen."},
+   {"k":"text","text":"De twee rennen naar het graf. De linnen doeken liggen er nog. De doek van het hoofd ligt apart, opgerold."},
+   {"k":"text","text":"De andere leerling gaat ook naar binnen, ziet het en gelooft. Toch begrijpen zij de Schrift nog niet. Daarna gaan zij naar huis."}]},
+  {"title":"Maria hoort haar naam","ref":"Johannes 20:11-18","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Maria blijft huilend staan. In het graf ziet zij twee engelen. Dan ziet zij Jezus, maar zij herkent Hem niet en denkt dat Hij de tuinman is."},
+   {"k":"verse","passage":{"chapter":20,"from":16,"to":16}},
+   {"k":"text","text":"Jezus stuurt haar naar zijn broeders met het bericht dat Hij naar zijn Vader gaat. Maria vertelt dat zij de Heer gezien heeft."},
+   {"k":"ask","q":"Wanneer herkent Maria Jezus?","options":["Als Hij haar naam noemt","Als zij de doeken ziet liggen","Als de engelen het haar vertellen"],"answer":0,"reply":"Eerst denkt zij dat het de tuinman is. Bij het horen van haar naam herkent zij Hem (20:16)."}]},
+  {"title":"Achter gesloten deuren","ref":"Johannes 20:19-23","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Die avond zitten de leerlingen achter gesloten deuren, uit angst. Jezus komt in hun midden en wenst hun vrede. Hij laat zijn handen en zijn zij zien."},
+   {"k":"text","text":"Zij zijn blij. Jezus zendt hen, zoals de Vader Hem gezonden heeft. Hij blaast op hen en zegt dat zij de Heilige Geest ontvangen."}]},
+  {"title":"Thomas","ref":"Johannes 20:24-31","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Thomas was er niet bij. Hij wil eerst zelf de wonden van de spijkers zien en aanraken. Anders gelooft hij het niet."},
+   {"k":"text","text":"Een week later komt Jezus opnieuw. Hij nodigt Thomas uit om te kijken en te voelen en niet ongelovig te zijn."},
+   {"k":"verse","passage":{"chapter":20,"from":28,"to":29}},
+   {"k":"ask","q":"Wie noemt Jezus in zijn antwoord aan Thomas gelukkig?","options":["Wie de wonden zelf aanraken","Wie geloven zonder Hem gezien te hebben","Wie het graf bezocht hebben"],"answer":1,"reply":"Daarbij horen ook lezers van later, die Jezus niet met eigen ogen zien (20:29)."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-johannes_20_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Maria ziet dat de steen weg is","Petrus gaat het graf in","Jezus noemt Maria bij haar naam","Thomas ziet Jezus"],"exp":"Steen (1), Petrus (6), Maria (16) en Thomas (26-28).","passage":{"chapter":20,"from":1,"to":28}},
+ {"t":"read","stage":"Lezen","wise":"Kijk hoe verschillend Maria, de leerlingen en Thomas tot geloof komen.","passages":[{"chapter":20,"from":11,"to":18},{"chapter":20,"from":24,"to":31}]},
+ {"t":"mc","stage":"Begrip","id":"boek-johannes_20_waarom","kind":"Meerkeuze","q":"Waarom schreef Johannes deze dingen op, volgens het slot van dit hoofdstuk?","options":["Om alles te vertellen wat Jezus ooit deed","Om de namen van de soldaten te bewaren","Zodat de lezer gelooft in Jezus en leven krijgt"],"answer":2,"exp":"Er zijn veel meer tekenen gedaan. Deze staan er met een doel (20:30-31).","passage":{"chapter":20,"from":30,"to":31}},
+ {"t":"mc","stage":"Begrip","id":"boek-johannes_20_thomas","kind":"Denkvraag","q":"Hoe reageert Jezus op de twijfel van Thomas?","options":["Hij komt naar hem toe en laat zijn wonden zien","Hij stuurt Thomas weg uit de groep","Hij doet alsof Thomas er niet is"],"answer":0,"exp":"Jezus gaat op Thomas in en roept hem op te geloven (20:27).","passage":{"chapter":20,"from":26,"to":27}},
+ {"t":"mc","stage":"Begrip","id":"boek-johannes_20_deur","kind":"Waar of onwaar","q":"De leerlingen zaten met gesloten deuren omdat zij bang waren.","options":["Waar","Onwaar"],"answer":0,"exp":"Zij waren bang voor de Joodse leiders (20:19).","passage":{"chapter":20,"from":19,"to":19}},
+ {"t":"match","stage":"Begrip","id":"boek-johannes_20_koppel","pairs":[["Maria Magdalena","denkt eerst aan de tuinman"],["Thomas","wil eerst de wonden zien"],["De andere leerling","komt als eerste bij het graf"]],"exp":"Zo vertelt Johannes het (20:4, 15 en 25).","passage":{"chapter":20,"from":4,"to":25}},
+ {"t":"info","stage":"Verdieping","title":"Adem van God","body":"Jezus blaast op zijn leerlingen als Hij over de Geest spreekt. Veel uitleggers denken daarbij aan het begin, toen God de eerste mens levensadem gaf. Zo past het bij een nieuw begin.","passages":[{"book":"Genesis","chapter":2,"from":7,"to":7}]},
+ {"t":"reflect","stage":"Verdieping","q":"Thomas had vragen en sprak die eerlijk uit. Welke vraag over dit hoofdstuk zou jij willen stellen?"}
+]}

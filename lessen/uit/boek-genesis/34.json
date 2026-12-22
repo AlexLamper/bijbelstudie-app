@@ -1,0 +1,31 @@
+{"title":"Onrecht en wraak","chapter":34,"book":"Genesis","steps":[
+ {"t":"info","stage":"Context","title":"Een zwaar hoofdstuk","body":"Jakob woont bij de stad Sichem. Dit hoofdstuk vertelt over seksueel geweld tegen zijn dochter Dina en over bloedige wraak door haar broers.","facts":[
+  {"icon":"people","label":"Dina","value":"De dochter van Jakob en Lea"},
+  {"icon":"crown","label":"Hemor en Sichem","value":"De vorst van het land en zijn zoon"},
+  {"icon":"scroll","label":"Besnijdenis","value":"Het teken van Gods verbond met Abraham, bij jongens en mannen"}]},
+ {"t":"mc","stage":"Context","id":"boek-genesis_34_context","kind":"Meerkeuze","q":"Wat is de besnijdenis voor Jakobs familie?","options":["Een teken van Gods verbond","Een feest na de oogst","Een straf voor een misdaad"],"answer":0,"exp":"God gaf de besnijdenis aan Abraham als teken van het verbond. In dit hoofdstuk wordt dat teken misbruikt.","passage":{"chapter":34,"from":15,"to":15}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Genesis 34","scenes":[
+  {"title":"Geweld tegen Dina","ref":"Genesis 34:1-7","icon":"warning","place":"Sichem","visual":"none","beats":[
+   {"k":"text","text":"Dina gaat de vrouwen van het land bezoeken. Sichem, de zoon van de vorst, ziet haar en verkracht haar."},
+   {"k":"text","text":"Daarna wil hij met haar trouwen. Jakob hoort wat er gebeurd is, maar zwijgt tot zijn zonen terug zijn."},
+   {"k":"text","text":"De broers zijn diep geraakt en woedend. Zoiets mag niet gebeuren."}]},
+  {"title":"Een voorstel met bedrog","ref":"Genesis 34:8-24","icon":"people","place":"Sichem","visual":"none","beats":[
+   {"k":"text","text":"Hemor stelt voor dat de twee volken met elkaar gaan trouwen en samen in het land wonen. Sichem wil elke bruidsprijs betalen."},
+   {"k":"text","text":"De zonen van Jakob antwoorden met bedrog. Alles kan, zeggen ze, als alle mannen zich laten besnijden."},
+   {"k":"text","text":"Hemor en Sichem overtuigen de mannen van de stad. Ze noemen ook het voordeel: dan komen de kudden van Jakob binnen bereik."},
+   {"k":"ask","q":"Hoe antwoorden de broers aan Hemor en Sichem?","options":["Eerlijk, met een duidelijk nee","Met bedrog, over de besnijdenis","Met een vraag om meer tijd"],"answer":1,"reply":"Ze doen alsof ze akkoord gaan, maar hebben iets anders in gedachten."}]},
+  {"title":"Bloedige wraak","ref":"Genesis 34:25-29","icon":"warning","place":"Sichem","visual":"none","beats":[
+   {"k":"text","text":"Als de mannen nog pijn hebben, vallen Simeon en Levi de stad aan. Ze doden alle mannen, ook Hemor en Sichem, en halen Dina weg."},
+   {"k":"text","text":"Daarna plunderen de zonen van Jakob de stad en voeren vrouwen, kinderen en bezit mee."}]},
+  {"title":"Woorden na afloop","ref":"Genesis 34:30-31","icon":"question","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Jakob verwijt Simeon en Levi dat ze hem in gevaar brengen. De volken om hen heen kunnen zich nu tegen zijn kleine groep keren."},
+   {"k":"text","text":"De broers antwoorden met een vraag: mocht Sichem hun zus dan zo behandelen? Daar eindigt het hoofdstuk, zonder antwoord."},
+   {"k":"ask","q":"Waar maakt Jakob zich in zijn reactie zorgen over?","options":["Dat de volken in het land hen zullen aanvallen","Dat Dina niet meer wil terugkeren","Dat zijn zonen te weinig hebben meegenomen"],"answer":0,"reply":"Jakob spreekt over het gevaar voor zijn gezin. Later veroordeelt hij ook het geweld zelf."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-genesis_34_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Sichem doet Dina geweld aan","Hemor komt met een voorstel","Simeon en Levi vallen de stad aan","Jakob verwijt zijn zonen"],"exp":"Eerst het onrecht (2), dan het voorstel (8), de aanval (25) en het verwijt (30).","passage":{"chapter":34,"from":1,"to":30}},
+ {"t":"read","stage":"Lezen","wise":"Dit is een aangrijpend gedeelte. Let op wie spreekt en wie in het verhaal zwijgt.","passages":[{"chapter":34,"from":1,"to":12},{"chapter":34,"from":25,"to":31}]},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_34_wie","kind":"Wie is het?","q":"Wie vallen als eersten met het zwaard de stad aan?","options":["Ruben en Juda","Simeon en Levi","Jakob en Hemor"],"answer":1,"exp":"Simeon en Levi, broers van Dina, gaan de stad binnen (34:25).","passage":{"chapter":34,"from":25,"to":26}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_34_teken","kind":"Denkvraag","q":"Wat maakt het plan van de broers extra ernstig?","options":["Ze gebruiken het verbondsteken om mensen te misleiden","Ze vragen te weinig geld als bruidsprijs","Ze wachten eerst tot Jakob weg is"],"answer":0,"exp":"De besnijdenis hoort bij Gods verbond. Hier dient het als list voor de aanval (34:13-25).","passage":{"chapter":34,"from":13,"to":15}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_34_waar","kind":"Waar of onwaar","q":"Jakob prijst zijn zonen voor wat ze hebben gedaan.","options":["Waar","Onwaar"],"answer":1,"exp":"Jakob verwijt Simeon en Levi wat ze hebben aangericht (34:30).","passage":{"chapter":34,"from":30,"to":30}},
+ {"t":"match","stage":"Begrip","id":"boek-genesis_34_koppel","pairs":[["Dina","dochter van Jakob en Lea"],["Hemor","vader van Sichem"],["Jakob","zwijgt tot zijn zonen komen"]],"exp":"Dit staat in de verzen 1, 2 en 5.","passage":{"chapter":34,"from":1,"to":5}},
+ {"t":"info","stage":"Verdieping","title":"Geen goedkeuring","body":"De tekst noemt het onrecht tegen Dina ernstig, maar maakt de wraak niet goed. Aan het eind van zijn leven spreekt Jakob hard over de woede en het geweld van Simeon en Levi.","passages":[{"book":"Genesis","chapter":49,"from":5,"to":7}]},
+ {"t":"reflect","stage":"Verdieping","q":"Onrecht vraagt om een antwoord, maar wraak maakt nieuwe slachtoffers. Wat is volgens jou het verschil tussen recht en wraak?"}]}

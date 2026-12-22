@@ -1,0 +1,325 @@
+{
+ "title": "De broers buigen",
+ "chapter": 42,
+ "book": "Genesis",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Honger in Kanaän",
+   "body": "De zeven jaren van honger zijn begonnen. Ook Jakob en zijn gezin in Kanaän hebben te weinig eten. In Egypte is wel koren, en daar heeft Jozef de leiding.",
+   "facts": [
+    {
+     "icon": "grain",
+     "label": "Koren",
+     "value": "Graan, waar brood van gemaakt wordt"
+    },
+    {
+     "icon": "people",
+     "label": "Jakob",
+     "value": "De vader van Jozef en zijn broers"
+    },
+    {
+     "icon": "family",
+     "label": "Benjamin",
+     "value": "De jongste, met dezelfde moeder als Jozef"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-genesis_42_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom gaan de broers naar Egypte?",
+   "options": [
+    "Om koren te kopen vanwege de honger",
+    "Om Jozef te gaan zoeken",
+    "Om voor de farao te gaan werken"
+   ],
+   "answer": 0,
+   "exp": "Jakob hoort dat er koren is en stuurt zijn zonen erheen (42:1-3).",
+   "passage": {
+    "chapter": 42,
+    "from": 1,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Genesis 42",
+   "scenes": [
+    {
+     "title": "Op reis zonder Benjamin",
+     "ref": "Genesis 42:1-5",
+     "icon": "road",
+     "place": "Kanaän",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jakob stuurt tien zonen naar Egypte om koren te kopen."
+      },
+      {
+       "k": "text",
+       "text": "Benjamin houdt hij thuis. Hij is bang dat hem iets ergs overkomt."
+      },
+      {
+       "k": "text",
+       "text": "Zo komen de broers in Egypte aan, samen met andere mensen die honger hebben."
+      }
+     ]
+    },
+    {
+     "title": "Jozef herkent hen",
+     "ref": "Genesis 42:6-17",
+     "icon": "search",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De broers buigen diep voor de man die het koren verkoopt. Het is Jozef. Hij herkent hen, maar zij herkennen hem niet."
+      },
+      {
+       "k": "text",
+       "text": "Jozef denkt aan zijn dromen van vroeger. Hij doet als een vreemde, spreekt streng en noemt hen spionnen."
+      },
+      {
+       "k": "text",
+       "text": "Zij zeggen dat ze twaalf broers waren. De jongste is thuis en een is er niet meer. Jozef zet hen drie dagen gevangen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat weten de broers niet?",
+       "options": [
+        "Dat er honger is in Kanaän",
+        "Dat de man voor hen Jozef is",
+        "Dat koren geld kost"
+       ],
+       "answer": 1,
+       "reply": "Jozef herkent zijn broers meteen. Zij hebben geen idee voor wie ze buigen."
+      }
+     ]
+    },
+    {
+     "title": "Schuld die bovenkomt",
+     "ref": "Genesis 42:18-24",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Op de derde dag zegt Jozef: een van jullie blijft hier. De anderen brengen koren naar huis en halen de jongste broer."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 42,
+        "from": 21,
+        "to": 21
+       }
+      },
+      {
+       "k": "text",
+       "text": "Ruben zegt dat hij hen nog gewaarschuwd had. Ze weten niet dat Jozef hen verstaat, want hij gebruikt een tolk."
+      },
+      {
+       "k": "text",
+       "text": "Jozef keert zich om en huilt. Daarna laat hij Simeon vastbinden."
+      }
+     ]
+    },
+    {
+     "title": "Geld in de zak",
+     "ref": "Genesis 42:25-28",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jozef laat hun zakken vullen en stopt stiekem hun geld er weer in."
+      },
+      {
+       "k": "text",
+       "text": "Onderweg ziet een van hen het geld in zijn zak. Ze schrikken."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 42,
+        "from": 28,
+        "to": 28
+       }
+      }
+     ]
+    },
+    {
+     "title": "Jakob weigert",
+     "ref": "Genesis 42:29-38",
+     "icon": "house",
+     "place": "Kanaän",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Thuis vertellen ze alles. Als ze de zakken leegmaken, zit bij iedereen het geld erin. Ze worden bang, hun vader ook."
+      },
+      {
+       "k": "text",
+       "text": "Jakob klaagt: Jozef is weg, Simeon is weg, en nu Benjamin ook nog. Ruben biedt zijn twee zonen als borg aan."
+      },
+      {
+       "k": "ask",
+       "q": "Wat besluit Jakob over Benjamin?",
+       "options": [
+        "Hij mag meteen met Ruben mee",
+        "Hij moet alleen op reis",
+        "Hij gaat niet met de broers mee"
+       ],
+       "answer": 2,
+       "reply": "Jakob is bang ook deze zoon te verliezen en laat hem niet gaan."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "Heen en weer voor brood",
+   "focus": [
+    "Kanaän",
+    "Egypte"
+   ],
+   "notes": {
+    "Kanaän": "Hier woont Jakob met zijn gezin en is er honger (42:5).",
+    "Egypte": "Hier is koren en heeft Jozef de leiding (42:6)."
+   },
+   "tasks": [
+    {
+     "q": "Waar blijft Benjamin bij zijn vader?",
+     "place": "Kanaän",
+     "exp": "Jakob houdt Benjamin thuis in Kanaän (42:4, 13)."
+    },
+    {
+     "q": "Waar blijft Simeon gevangen achter?",
+     "place": "Egypte",
+     "exp": "Jozef houdt Simeon in Egypte vast (42:24)."
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op wat de broers over vroeger zeggen, en wat Jozef doet als hij dat hoort.",
+   "passages": [
+    {
+     "chapter": 42,
+     "from": 6,
+     "to": 9
+    },
+    {
+     "chapter": 42,
+     "from": 21,
+     "to": 24
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_42_schuld",
+   "kind": "Meerkeuze",
+   "q": "Waar denken de broers aan als ze in de problemen zitten?",
+   "options": [
+    "Aan het onrecht dat ze hun broer hebben aangedaan",
+    "Aan de dromen van de farao",
+    "Aan het geld dat ze vergeten zijn te betalen"
+   ],
+   "answer": 0,
+   "exp": "Ze herinneren zich hoe Jozef smeekte en zij niet luisterden (42:21).",
+   "passage": {
+    "chapter": 42,
+    "from": 21,
+    "to": 21
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_42_waar",
+   "kind": "Waar of onwaar",
+   "q": "Jozef voelt niets als hij zijn broers hoort praten.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij wendt zich van hen af en huilt (42:24).",
+   "passage": {
+    "chapter": 42,
+    "from": 23,
+    "to": 24
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-genesis_42_koppel",
+   "pairs": [
+    [
+     "Ruben",
+     "zegt dat hij gewaarschuwd had"
+    ],
+    [
+     "Simeon",
+     "blijft gevangen in Egypte"
+    ],
+    [
+     "Benjamin",
+     "mag niet mee van zijn vader"
+    ]
+   ],
+   "exp": "Zie vers 22, vers 24 en vers 38.",
+   "passage": {
+    "chapter": 42,
+    "from": 22,
+    "to": 38
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_42_denk",
+   "kind": "Denkvraag",
+   "q": "Welke oude gebeurtenis komt hier uit zoals Jozef die droomde?",
+   "options": [
+    "Jozef komt vrij uit de put",
+    "Zijn broers buigen voor hem",
+    "Zijn vader geeft hem een mantel"
+   ],
+   "answer": 1,
+   "exp": "Jozef droomde dat zijn broers voor hem zouden buigen. Nu gebeurt dat (42:6, 9).",
+   "passage": {
+    "chapter": 42,
+    "from": 6,
+    "to": 9
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Toen en nu",
+   "body": "In hoofdstuk 37 roepen de dromen van Jozef haat op bij zijn broers. Nu buigen ze voor hem zonder het te weten. Ook Ruben komt terug: toen wilde hij Jozef redden, nu herinnert hij de anderen daaraan."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "De broers dragen hun schuld al jaren mee. Is er iets van vroeger waarover je nog eens eerlijk zou willen praten?"
+  }
+ ]
+}

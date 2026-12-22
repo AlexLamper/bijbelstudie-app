@@ -1,0 +1,291 @@
+{
+ "title": "Dank voor de koning",
+ "chapter": 21,
+ "book": "Psalmen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Na de hulp van God",
+   "body": "In Psalm 20 werd om hulp voor de koning gevraagd. Psalm 21 klinkt als dank en als vertrouwen voor wat nog komt.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Hoofdpersoon",
+     "value": "De koning die op God vertrouwt"
+    },
+    {
+     "icon": "people",
+     "label": "Stem",
+     "value": "Het volk, dat eerst tot God en dan over de toekomst zingt"
+    },
+    {
+     "icon": "star",
+     "label": "Toon",
+     "value": "Blijdschap om Gods kracht"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-psalmen_21_context",
+   "kind": "Meerkeuze",
+   "q": "Waarover is de koning blij?",
+   "options": [
+    "Over een nieuw paleis",
+    "Over Gods kracht en redding",
+    "Over de belasting van het volk"
+   ],
+   "answer": 1,
+   "exp": "Het eerste vers van het lied noemt Gods sterkte en heil.",
+   "passage": {
+    "chapter": 21,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Psalm 21",
+   "scenes": [
+    {
+     "title": "Gegeven wensen",
+     "ref": "Psalm 21:2-4",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 21,
+        "from": 2,
+        "to": 3
+       }
+      },
+      {
+       "k": "text",
+       "text": "God heeft de koning gegeven wat hij verlangde."
+      },
+      {
+       "k": "text",
+       "text": "Hij komt hem tegemoet met goede dingen en zet een gouden kroon op zijn hoofd."
+      },
+      {
+       "k": "ask",
+       "q": "Van wie krijgt de koning zijn kroon volgens de psalm?",
+       "options": [
+        "Van zijn leger",
+        "Van God",
+        "Van een vreemde vorst"
+       ],
+       "answer": 1,
+       "reply": "Het koningschap wordt hier als een gave gezien."
+      }
+     ]
+    },
+    {
+     "title": "Leven en eer",
+     "ref": "Psalm 21:5-7",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De koning vroeg om leven en kreeg lange dagen. Zijn eer is groot door Gods hulp."
+      },
+      {
+       "k": "text",
+       "text": "Zulke grote woorden over altijd leven passen bij de taal voor een koning. Zijn grootste vreugde is Gods nabijheid."
+      }
+     ]
+    },
+    {
+     "title": "De spil van het lied",
+     "ref": "Psalm 21:8",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 21,
+        "from": 8,
+        "to": 8
+       }
+      },
+      {
+       "k": "text",
+       "text": "Hier staat waarom het goed gaat: de koning vertrouwt, en Gods trouwe goedheid houdt hem staande."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom zal de koning niet wankelen?",
+       "options": [
+        "Door zijn vertrouwen en Gods goedheid",
+        "Door het goud van zijn kroon",
+        "Door de hoogte van zijn troon"
+       ],
+       "answer": 0,
+       "reply": "Vers 8 noemt die twee samen."
+      }
+     ]
+    },
+    {
+     "title": "Vijanden houden geen stand",
+     "ref": "Psalm 21:9-13",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu kijkt het lied vooruit. Wie kwaad beraamt tegen God, zal zijn plan niet zien slagen."
+      },
+      {
+       "k": "text",
+       "text": "Dat wordt in felle beelden van vuur en oorlog gezegd, passend bij die tijd."
+      }
+     ]
+    },
+    {
+     "title": "Zingen om Gods macht",
+     "ref": "Psalm 21:14",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het laatste woord is niet voor de koning, maar voor God."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 21,
+        "from": 14,
+        "to": 14
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees de psalm na Psalm 20 en let op wat er veranderd is.",
+   "passages": [
+    {
+     "chapter": 21,
+     "from": 2,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_21_laatste",
+   "kind": "Denkvraag",
+   "q": "Wat laat het slotvers zien?",
+   "options": [
+    "De eer komt uiteindelijk aan God toe",
+    "Het volk wil een andere koning",
+    "De koning staat boven God"
+   ],
+   "answer": 0,
+   "exp": "Het lied begint bij de koning en eindigt bij Gods macht.",
+   "passage": {
+    "chapter": 21,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_21_plan",
+   "kind": "Meerkeuze",
+   "q": "Wat gebeurt er met de kwade plannen tegen God?",
+   "options": [
+    "Zij lukken na lang wachten",
+    "Zij worden door de koning overgenomen",
+    "Zij hebben geen succes"
+   ],
+   "answer": 2,
+   "exp": "Zij bedachten iets, maar het lukt hun niet.",
+   "passage": {
+    "chapter": 21,
+    "from": 12,
+    "to": 12
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_21_waar",
+   "kind": "Waar of onwaar",
+   "q": "Volgens de psalm kreeg de koning alles zonder God.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Steeds staat er dat God het gaf.",
+   "passage": {
+    "chapter": 21,
+    "from": 3,
+    "to": 7
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-psalmen_21_koppel",
+   "pairs": [
+    [
+     "Gouden kroon",
+     "koningschap als gave"
+    ],
+    [
+     "Lengte van dagen",
+     "leven dat God geeft"
+    ],
+    [
+     "Niet wankelen",
+     "stevig door vertrouwen"
+    ]
+   ],
+   "exp": "De woorden komen uit vers 4, 5 en 8.",
+   "passage": {
+    "chapter": 21,
+    "from": 4,
+    "to": 8
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "De belofte aan Davids huis",
+   "body": "God had David beloofd dat zijn koningshuis zou blijven. Veel joodse en christelijke uitleggers lezen deze psalm daarom ook als verlangen naar een grote komende koning.",
+   "passages": [
+    {
+     "book": "2 Samuël",
+     "chapter": 7,
+     "from": 16,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wat heb jij gevraagd en gekregen, en heb je er weleens voor bedankt?"
+  }
+ ]
+}

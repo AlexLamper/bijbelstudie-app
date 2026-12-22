@@ -1,0 +1,333 @@
+{
+ "title": "Ik ben Jozef",
+ "chapter": 45,
+ "book": "Genesis",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Na de woorden van Juda",
+   "body": "Juda heeft aangeboden om in plaats van Benjamin slaaf te worden. De broers denken dat ze tegenover een strenge Egyptische heer staan. Dan verandert alles.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "De broers",
+     "value": "Zij weten nog niet wie voor hen staat"
+    },
+    {
+     "icon": "crown",
+     "label": "Jozef",
+     "value": "De man die over Egypte heerst"
+    },
+    {
+     "icon": "house",
+     "label": "Gosen",
+     "value": "Een gebied in Egypte"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-genesis_45_context",
+   "kind": "Meerkeuze",
+   "q": "Wat gebeurde er vlak hiervoor?",
+   "options": [
+    "Juda bood zich aan in plaats van Benjamin",
+    "Jakob kwam in Egypte aan",
+    "De farao droomde opnieuw"
+   ],
+   "answer": 0,
+   "exp": "Die toespraak van Juda raakt Jozef. Nu kan hij zich niet meer inhouden.",
+   "passage": {
+    "chapter": 45,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Genesis 45",
+   "scenes": [
+    {
+     "title": "Het geheim is eruit",
+     "ref": "Genesis 45:1-4",
+     "icon": "heart",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jozef kan zich niet meer inhouden. Iedereen moet weg, alleen zijn broers blijven."
+      },
+      {
+       "k": "text",
+       "text": "Hij huilt zo luid dat de Egyptenaren het horen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 45,
+        "from": 3,
+        "to": 3
+       }
+      },
+      {
+       "k": "text",
+       "text": "De broers kunnen niets terugzeggen van schrik. Jozef vraagt hen dichterbij te komen."
+      }
+     ]
+    },
+    {
+     "title": "God heeft mij gestuurd",
+     "ref": "Genesis 45:5-8",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jozef zegt niet dat er niets gebeurd is. Zij hebben hem verkocht."
+      },
+      {
+       "k": "text",
+       "text": "Toch moeten ze niet te veel verdriet hebben. De honger duurt nog vijf jaar."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 45,
+        "from": 7,
+        "to": 7
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Hoe kijkt Jozef nu naar zijn komst in Egypte?",
+       "options": [
+        "Het was alleen maar toeval",
+        "God stuurde hem vooruit om levens te redden",
+        "De farao had hem uitgekozen en laten halen"
+       ],
+       "answer": 1,
+       "reply": "Jozef ziet dat God door alles heen werkte, ook door het kwaad van zijn broers."
+      }
+     ]
+    },
+    {
+     "title": "Haal vader",
+     "ref": "Genesis 45:9-15",
+     "icon": "family",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jozef wil dat ze snel zijn vader halen. De familie mag in Gosen wonen, dicht bij hem. Hij zal voor hen zorgen."
+      },
+      {
+       "k": "text",
+       "text": "Dan omhelst hij Benjamin en ze huilen allebei."
+      },
+      {
+       "k": "text",
+       "text": "Jozef kust al zijn broers. Daarna durven ze met hem te praten."
+      },
+      {
+       "k": "ask",
+       "q": "Wat gebeurt er nadat Jozef zijn broers kust?",
+       "options": [
+        "Ze vluchten weg",
+        "Ze vragen om meer koren",
+        "Ze durven met hem te praten"
+       ],
+       "answer": 2,
+       "reply": "Eerst waren ze stom van schrik. Nu komt er weer een gesprek."
+      }
+     ]
+    },
+    {
+     "title": "Wagens voor Jakob",
+     "ref": "Genesis 45:16-24",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De farao hoort het en is blij. De familie mag het beste van Egypte krijgen."
+      },
+      {
+       "k": "text",
+       "text": "Jozef geeft wagens mee, kleren en ezels vol eten. Benjamin krijgt extra veel."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 45,
+        "from": 24,
+        "to": 24
+       }
+      }
+     ]
+    },
+    {
+     "title": "Jozef leeft",
+     "ref": "Genesis 45:25-28",
+     "icon": "house",
+     "place": "Kanaän",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Thuis zeggen de broers: Jozef leeft nog en regeert over Egypte. Jakob gelooft het niet."
+      },
+      {
+       "k": "text",
+       "text": "Als hij alles hoort en de wagens ziet, leeft hij weer op."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 45,
+        "from": 28,
+        "to": 28
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-genesis_45_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Jozef zegt wie hij is",
+    "Jozef omhelst Benjamin",
+    "De farao biedt het beste land aan",
+    "Jakob hoort dat Jozef leeft"
+   ],
+   "exp": "Eerst de bekendmaking (3), dan Benjamin (14), de farao (16-18) en Jakob (26).",
+   "passage": {
+    "chapter": 45,
+    "from": 3,
+    "to": 26
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op hoe vaak Jozef over God spreekt.",
+   "passages": [
+    {
+     "chapter": 45,
+     "from": 1,
+     "to": 11
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_45_schrik",
+   "kind": "Meerkeuze",
+   "q": "Waarom kunnen de broers eerst niets zeggen?",
+   "options": [
+    "Ze schrikken als ze horen wie hij is",
+    "Ze verstaan zijn taal niet",
+    "De farao verbiedt hun te spreken"
+   ],
+   "answer": 0,
+   "exp": "De man voor wie ze bang waren, is de broer die zij verkochten (45:3).",
+   "passage": {
+    "chapter": 45,
+    "from": 3,
+    "to": 4
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_45_waar",
+   "kind": "Waar of onwaar",
+   "q": "Jozef zegt dat zijn broers niets verkeerds hebben gedaan.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij noemt eerlijk dat zij hem verkochten, en zegt dat God dit gebruikte om te redden (45:4-5).",
+   "passage": {
+    "chapter": 45,
+    "from": 4,
+    "to": 5
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-genesis_45_koppel",
+   "pairs": [
+    [
+     "Jozef",
+     "maakt zich bekend"
+    ],
+    [
+     "De farao",
+     "biedt de familie het beste aan"
+    ],
+    [
+     "Jakob",
+     "gelooft het eerst niet"
+    ]
+   ],
+   "exp": "Zie vers 3, vers 18 en vers 26.",
+   "passage": {
+    "chapter": 45,
+    "from": 3,
+    "to": 26
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_45_denk",
+   "kind": "Denkvraag",
+   "q": "Wat overtuigt Jakob uiteindelijk?",
+   "options": [
+    "Een brief van de farao",
+    "De woorden van Jozef en de wagens",
+    "Een droom van Benjamin"
+   ],
+   "answer": 1,
+   "exp": "Hij hoort wat Jozef gezegd heeft en ziet de wagens (45:27).",
+   "passage": {
+    "chapter": 45,
+    "from": 27,
+    "to": 27
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Stefanus vertelt het na",
+   "body": "In Handelingen vertelt Stefanus dat Jozef zich bij de tweede reis aan zijn broers bekendmaakte, en dat daarna de hele familie naar Egypte kwam.",
+   "passages": [
+    {
+     "book": "Handelingen",
+     "chapter": 7,
+     "from": 13,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Jozef benoemt het kwaad eerlijk en zoekt toch het herstel. Wat vind jij daarin het moeilijkst?"
+  }
+ ]
+}

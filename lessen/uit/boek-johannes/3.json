@@ -1,0 +1,30 @@
+{"title":"Opnieuw geboren","chapter":3,"book":"Johannes","steps":[
+{"t":"info","stage":"Context","title":"Een gesprek in de nacht","body":"In Jeruzalem geloofden veel mensen in Jezus door de tekenen. Nu komt een van de leiders zelf met Hem praten.","facts":[{"icon":"people","label":"Nicodemus","value":"Een farizeeër en een leider van de Joden"},{"icon":"book","label":"Farizeeën","value":"Een Joodse groep die heel precies naar de wet wilde leven"},{"icon":"crown","label":"Koninkrijk van God","value":"De plaats en tijd waarin God als koning regeert"}]},
+{"t":"mc","stage":"Context","id":"boek-johannes_3_context","kind":"Wie is het?","q":"Wie is Nicodemus?","options":["Een leerling van Johannes de Doper","Een leider van de Joden en farizeeër","Een handelaar uit de tempel"],"answer":1,"exp":"Nicodemus hoort bij de farizeeën en heeft een leidende positie.","passage":{"chapter":3,"from":1,"to":1}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Johannes 3","scenes":[
+{"title":"Bezoek in de nacht","ref":"Johannes 3:1-8","icon":"star","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"Nicodemus komt 's nachts bij Jezus. Hij zegt dat Jezus van God moet komen, vanwege de tekenen."},
+{"k":"text","text":"Jezus zegt: alleen wie opnieuw geboren wordt, kan het Koninkrijk van God zien. Je kunt dat ook vertalen als: van boven geboren."},
+{"k":"text","text":"Nicodemus snapt het niet. Kan een oude man terug in de buik van zijn moeder? Jezus zegt dat het gaat om geboren worden uit water en Geest."},
+{"k":"verse","passage":{"chapter":3,"from":8,"to":8}},
+{"k":"ask","q":"Over wat voor geboorte spreekt Jezus?","options":["Een nieuw begin dat van Gods Geest komt","Een tweede keer als baby ter wereld komen","Geboren worden in een priesterfamilie"],"answer":0,"reply":"Zoals je de wind hoort maar niet stuurt, zo werkt ook de Geest."}]},
+{"title":"God geeft zijn Zoon","ref":"Johannes 3:9-21","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"Jezus herinnert aan Mozes, die in de woestijn een slang omhoog hield. Zo moet ook de Mensenzoon verhoogd worden, zodat wie gelooft eeuwig leven heeft."},
+{"k":"verse","passage":{"chapter":3,"from":16,"to":17}},
+{"k":"text","text":"Het licht is in de wereld gekomen. Wie kwaad doet, blijft liever in het donker. Wie de waarheid doet, komt naar het licht."},
+{"k":"ask","q":"Waarom stuurt God zijn Zoon in de wereld?","options":["Om de wereld te veroordelen","Om de wereld te redden","Om de tempel te vernieuwen"],"answer":1,"reply":"De tekst zegt het uitdrukkelijk: niet om te veroordelen, maar om te redden."}]},
+{"title":"Hij meer, ik minder","ref":"Johannes 3:22-30","icon":"water","place":"Aenon","visual":"none","beats":[
+{"k":"text","text":"Jezus en zijn leerlingen zijn in Judea en daar wordt gedoopt. Johannes de Doper doopt ook, in Enon, waar veel water is."},
+{"k":"text","text":"Leerlingen van Johannes melden dat iedereen nu naar Jezus gaat. Johannes is niet jaloers. Hij noemt zichzelf de vriend van de bruidegom, die blij is met diens stem."},
+{"k":"verse","passage":{"chapter":3,"from":30,"to":30}}]},
+{"title":"Hij die van boven komt","ref":"Johannes 3:31-36","icon":"crown","place":null,"visual":"none","beats":[
+{"k":"text","text":"Daarna lezen we dat Jezus, die uit de hemel komt, boven alles staat. Hij spreekt de woorden van God."},
+{"k":"text","text":"De Vader heeft de Zoon lief en heeft alles in zijn hand gegeven. Wie in de Zoon gelooft, heeft eeuwig leven. Wie Hem afwijst, blijft onder Gods toorn."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-johannes_3_volgorde","q":"Zet Johannes 3 in de goede volgorde","items":["Nicodemus komt 's nachts","Jezus spreekt over de Geest en de wind","Jezus noemt de slang van Mozes","Johannes noemt zich vriend van de bruidegom"],"exp":"Eerst het nachtelijke gesprek, daarna Johannes de Doper.","passage":{"chapter":3,"from":1,"to":30}},
+{"t":"read","stage":"Lezen","wise":"Let op de tegenstellingen: vlees en Geest, licht en donker, redden en veroordelen.","passages":[{"chapter":3,"from":1,"to":21}]},
+{"t":"mc","stage":"Begrip","id":"boek-johannes_3_geloof","kind":"Meerkeuze","q":"Wie krijgt volgens Jezus eeuwig leven?","options":["Wie de wet het beste kent","Wie in de Zoon gelooft","Wie uit een goede familie komt"],"answer":1,"exp":"Dat klinkt meer dan een keer: ieder die in Hem gelooft.","passage":{"chapter":3,"from":15,"to":16}},
+{"t":"mc","stage":"Begrip","id":"boek-johannes_3_waar","kind":"Waar of onwaar","q":"Johannes de Doper vindt het erg dat mensen naar Jezus gaan.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij is juist blij. Jezus moet belangrijker worden en hijzelf minder.","passage":{"chapter":3,"from":29,"to":30}},
+{"t":"match","stage":"Begrip","id":"boek-johannes_3_koppel","pairs":[["De wind","een beeld voor de Geest"],["De slang","herinnert aan Mozes"],["De bruidegom","een beeld voor Jezus"]],"exp":"Met beelden uit het gewone leven en uit de Bijbel wordt iets groots uitgelegd.","passage":{"chapter":3,"from":8,"to":29}},
+{"t":"mc","stage":"Begrip","id":"boek-johannes_3_denk","kind":"Denkvraag","q":"Waarom is Nicodemus' kennis niet genoeg?","options":["Het nieuwe leven moet je van God krijgen","Hij heeft de wet nooit gelezen","Hij komt op het verkeerde moment"],"answer":0,"exp":"Jezus spreekt over geboren worden uit de Geest. Dat kun je niet zelf maken.","passage":{"chapter":3,"from":5,"to":10}},
+{"t":"info","stage":"Verdieping","title":"De slang in de woestijn","body":"Het volk Israël werd in de woestijn door slangen gebeten. Mozes zette een koperen slang op een paal. Wie ernaar keek, bleef leven. Jezus vergelijkt zichzelf daarmee.","passages":[{"book":"Numeri","chapter":21,"from":8,"to":9}]},
+{"t":"reflect","stage":"Verdieping","q":"Nicodemus komt met vragen. Welke vraag zou jij Jezus willen stellen?"}]}

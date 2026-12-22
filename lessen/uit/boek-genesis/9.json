@@ -1,0 +1,35 @@
+{"title":"De boog in de wolken","chapter":9,"book":"Genesis","steps":[
+ {"t":"info","stage":"Context","title":"Een nieuw begin","body":"De grote vloed is voorbij. Noach en zijn gezin zijn uit de ark gekomen. De aarde is leeg en het leven begint opnieuw.","facts":[
+  {"icon":"people","label":"Noach","value":"De man die met zijn gezin en de dieren in de ark gered is"},
+  {"icon":"family","label":"Sem, Cham en Jafeth","value":"De drie zonen van Noach"},
+  {"icon":"hand","label":"Verbond","value":"Een plechtige afspraak; hier een belofte die God zelf geeft"}]},
+ {"t":"mc","stage":"Context","id":"boek-genesis_9_context","kind":"Meerkeuze","q":"Wat is een verbond in dit hoofdstuk?","options":["Een plechtige belofte die God geeft","Een muur rond een nieuwe stad","Een lijst met namen van dieren"],"answer":0,"exp":"God sluit een verbond: Hij verbindt zich met een belofte aan Noach, zijn nakomelingen en de dieren.","passage":{"chapter":9,"from":9,"to":11}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Genesis 9","scenes":[
+  {"title":"Zegen en regels","ref":"Genesis 9:1-7","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God zegent Noach en zijn zonen. Ze moeten kinderen krijgen en de aarde weer vullen. De dieren worden aan hen toevertrouwd."},
+   {"k":"text","text":"Mensen mogen nu ook vlees eten. Vlees met het bloed er nog in mogen ze niet eten. Bloed staat hier voor het leven."},
+   {"k":"text","text":"Het leven van een mens is heel kostbaar. Wie een mens doodt, moet daarvoor verantwoording afleggen."},
+   {"k":"verse","passage":{"chapter":9,"from":6,"to":6}},
+   {"k":"ask","q":"Waarom is het leven van een mens zo kostbaar?","options":["Omdat er na de vloed weinig mensen zijn","Omdat God de mens naar zijn beeld gemaakt heeft","Omdat de mens sterker is dan de dieren"],"answer":1,"reply":"De mens is gemaakt naar Gods beeld. Daarom mag niemand zomaar een mensenleven nemen."}]},
+  {"title":"Een belofte voor alles wat leeft","ref":"Genesis 9:8-17","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God sluit een verbond met Noach, met zijn nakomelingen en ook met alle dieren."},
+   {"k":"verse","passage":{"chapter":9,"from":11,"to":11}},
+   {"k":"text","text":"God geeft daar een teken bij: zijn boog in de wolken. Wij noemen dat de regenboog."},
+   {"k":"text","text":"Als de boog verschijnt, zal God aan zijn belofte denken. De wateren zullen niet opnieuw alles verwoesten."},
+   {"k":"ask","q":"Waar herinnert de boog in de wolken aan?","options":["Dat Noach een nieuwe ark moet bouwen","Dat het die dag niet meer gaat regenen","Dat God niet weer alles door een vloed verwoest"],"answer":2,"reply":"De boog is het teken van Gods belofte aan alles wat op aarde leeft."}]},
+  {"title":"Het gaat weer mis","ref":"Genesis 9:18-23","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Noach wordt boer en plant een wijngaard. Hij drinkt van de wijn, wordt dronken en ligt naakt in zijn tent."},
+   {"k":"text","text":"Cham ziet zijn vader zo liggen en vertelt het buiten aan zijn broers."},
+   {"k":"text","text":"Sem en Jafeth doen het anders. Ze lopen achteruit de tent in en leggen een kleed over hun vader, zonder te kijken."}]},
+  {"title":"Vloek en zegen","ref":"Genesis 9:24-29","icon":"scroll","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Als Noach wakker wordt, merkt hij wat er gebeurd is. Hij spreekt een vloek uit over Kanaän, de zoon van Cham."},
+   {"k":"text","text":"Over Sem en Jafeth spreekt hij goede woorden. Bij Sem noemt hij de HEER als zijn God."},
+   {"k":"text","text":"Daarna leeft Noach nog lang. Dan sterft hij."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-genesis_9_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["God zegent Noach en zijn zonen","God geeft de boog als teken","Noach plant een wijngaard","Sem en Jafeth bedekken hun vader"],"exp":"Eerst de zegen (1), dan het teken (13), daarna de wijngaard (20) en het kleed (23).","passage":{"chapter":9,"from":1,"to":23}},
+ {"t":"read","stage":"Lezen","wise":"Let op hoe vaak het woord verbond terugkomt en met wie God dat verbond sluit.","passages":[{"chapter":9,"from":8,"to":17}]},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_9_wie","kind":"Meerkeuze","q":"Met wie sluit God zijn verbond?","options":["Alleen met Noach zelf","Met Noach, zijn nakomelingen en de dieren","Alleen met de familie van Sem"],"answer":1,"exp":"De belofte is heel breed: ze geldt voor de mensen en voor alle levende wezens.","passage":{"chapter":9,"from":9,"to":10}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_9_waar","kind":"Waar of onwaar","q":"Na de vloed maakt Noach geen fouten meer.","options":["Waar","Onwaar"],"answer":1,"exp":"Noach wordt dronken en ligt naakt in zijn tent. Ook na de redding blijft de mens zwak.","passage":{"chapter":9,"from":20,"to":21}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_9_eer","kind":"Denkvraag","q":"Wat laten Sem en Jafeth zien door niet te kijken?","options":["Dat ze hun vader in zijn zwakheid met respect behandelen","Dat ze bang zijn om in de tent te komen","Dat ze niet weten wat er gebeurd is"],"answer":0,"exp":"Ze doen moeite om hun vader te bedekken zonder hem te zien. Zo sparen ze zijn eer.","passage":{"chapter":9,"from":23,"to":23}},
+ {"t":"match","stage":"Begrip","id":"boek-genesis_9_koppel","pairs":[["De boog","teken van het verbond"],["De wijngaard","geplant door Noach"],["Het kleed","gedragen door Sem en Jafeth"]],"exp":"De boog (13), de wijngaard (20) en het kleed (23) zijn de beelden van dit hoofdstuk.","passage":{"chapter":9,"from":13,"to":23}},
+ {"t":"info","stage":"Verdieping","title":"Een belofte die blijft","body":"Gods verbond hangt hier niet af van hoe goed Noach zich gedraagt. God geeft de belofte en zegt zelf dat Hij eraan zal denken. Meteen daarna blijkt dat de mens nog steeds de fout in gaat."},
+ {"t":"reflect","stage":"Verdieping","q":"God geeft een teken om aan zijn belofte te herinneren. Wat helpt jou om een belofte niet te vergeten?"}]}

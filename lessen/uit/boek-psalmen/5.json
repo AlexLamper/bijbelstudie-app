@@ -1,0 +1,291 @@
+{
+ "title": "Een gebed in de ochtend",
+ "chapter": 5,
+ "book": "Psalmen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Vroeg op de dag",
+   "body": "David richt zich 's morgens tot God. Hij legt zijn woorden voor en wacht dan op antwoord.",
+   "facts": [
+    {
+     "icon": "calendar",
+     "label": "Moment",
+     "value": "De morgen, nog voor de dag begint"
+    },
+    {
+     "icon": "crown",
+     "label": "Aanspreken",
+     "value": "David noemt God zijn Koning en zijn God"
+    },
+    {
+     "icon": "warning",
+     "label": "Probleem",
+     "value": "Mensen die liegen en bedriegen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-psalmen_5_context",
+   "kind": "Meerkeuze",
+   "q": "Op welk moment van de dag bidt David hier?",
+   "options": [
+    "Aan het eind van de maaltijd",
+    "In de morgen",
+    "Midden in de nacht"
+   ],
+   "answer": 1,
+   "exp": "David zegt twee keer dat het morgen is.",
+   "passage": {
+    "chapter": 5,
+    "from": 4,
+    "to": 4
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Psalm 5",
+   "scenes": [
+    {
+     "title": "Klaarleggen en uitkijken",
+     "ref": "Psalm 5:2-4",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David vraagt God om zijn woorden en ook zijn zuchten te horen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 5,
+        "from": 4,
+        "to": 4
+       }
+      },
+      {
+       "k": "text",
+       "text": "Hij legt zijn zaak voor God neer en wacht dan. Bidden is bij hem ook uitkijken naar wat God doet."
+      }
+     ]
+    },
+    {
+     "title": "Bij God past geen kwaad",
+     "ref": "Psalm 5:5-7",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David weet wie God is: Hij heeft geen plezier in het kwaad."
+      },
+      {
+       "k": "text",
+       "text": "Liegen, geweld en bedrog kunnen bij Hem niet blijven."
+      },
+      {
+       "k": "ask",
+       "q": "Wat zegt David over God en het kwaad?",
+       "options": [
+        "God heeft geen plezier in het kwaad",
+        "God vindt kleine leugens niet erg",
+        "God merkt het kwaad niet op"
+       ],
+       "answer": 0,
+       "reply": "Daarom durft David zijn klacht over bedriegers bij God te brengen."
+      }
+     ]
+    },
+    {
+     "title": "Binnenkomen door goedheid",
+     "ref": "Psalm 5:8-9",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David zegt dat hij wel in Gods huis mag komen. Dat is niet omdat hij zo goed is, maar door Gods grote goedheid."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 5,
+        "from": 8,
+        "to": 8
+       }
+      },
+      {
+       "k": "text",
+       "text": "Daarbij vraagt hij om leiding: maak de weg recht voor mij, want er zijn mensen die op hem loeren."
+      }
+     ]
+    },
+    {
+     "title": "Gevaarlijke woorden",
+     "ref": "Psalm 5:10-11",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De tegenstanders spreken mooi en vleiend, maar van binnen willen zij schade doen."
+      },
+      {
+       "k": "text",
+       "text": "David vergelijkt hun keel met een open graf. Hij vraagt God om hen te oordelen; hij neemt niet zelf wraak."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is er mis met de woorden van de tegenstanders?",
+       "options": [
+        "Zij spreken te zacht om te verstaan",
+        "Zij spreken een vreemde taal",
+        "Zij klinken mooi maar brengen schade"
+       ],
+       "answer": 2,
+       "reply": "Vleiende woorden verbergen wat iemand echt van plan is."
+      }
+     ]
+    },
+    {
+     "title": "Vreugde onder dak",
+     "ref": "Psalm 5:12-13",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het slot is licht: wie op God vertrouwt, mag juichen."
+      },
+      {
+       "k": "text",
+       "text": "God zegent de rechtvaardige en omringt hem met zijn goedheid, als met een groot schild."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees de psalm en let op de wisseling tussen David, de tegenstanders en de mensen die juichen.",
+   "passages": [
+    {
+     "chapter": 5,
+     "from": 2,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_5_binnen",
+   "kind": "Meerkeuze",
+   "q": "Waardoor mag David Gods huis binnengaan?",
+   "options": [
+    "Door zijn hoge rang als koning",
+    "Door Gods grote goedheid",
+    "Door het geld dat hij meebrengt"
+   ],
+   "answer": 1,
+   "exp": "Hij noemt Gods goedheid als reden en buigt met ontzag.",
+   "passage": {
+    "chapter": 5,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_5_wacht",
+   "kind": "Denkvraag",
+   "q": "Wat leert vers 4 over bidden?",
+   "options": [
+    "Na het vragen kijk je uit naar antwoord",
+    "Bidden werkt alleen met veel mensen",
+    "Je bidt alleen als alles goed gaat"
+   ],
+   "answer": 0,
+   "exp": "David brengt zijn zaak bij God en blijft wachten.",
+   "passage": {
+    "chapter": 5,
+    "from": 4,
+    "to": 4
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_5_wraak",
+   "kind": "Waar of onwaar",
+   "q": "David vraagt aan God om te oordelen over zijn tegenstanders.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Hij legt het oordeel bij God neer (vers 11).",
+   "passage": {
+    "chapter": 5,
+    "from": 11,
+    "to": 11
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-psalmen_5_koppel",
+   "pairs": [
+    [
+     "Morgen",
+     "bidden en uitkijken"
+    ],
+    [
+     "Open graf",
+     "gevaarlijke woorden"
+    ],
+    [
+     "Schild",
+     "Gods goedheid rondom"
+    ]
+   ],
+   "exp": "De beelden staan in vers 4, 10 en 13.",
+   "passage": {
+    "chapter": 5,
+    "from": 4,
+    "to": 13
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Paulus en de open keel",
+   "body": "Paulus haalt het beeld van de keel als een open graf aan. Hij zet meerdere teksten achter elkaar om te laten zien dat kwaad bij alle mensen voorkomt, niet alleen bij de tegenstander.",
+   "passages": [
+    {
+     "book": "Romeinen",
+     "chapter": 3,
+     "from": 13,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Hoe zou jouw dag beginnen als je eerst neerlegde wat je bezighoudt?"
+  }
+ ]
+}

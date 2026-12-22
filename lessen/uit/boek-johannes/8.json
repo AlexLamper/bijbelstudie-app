@@ -1,0 +1,320 @@
+{
+ "title": "Het licht van de wereld",
+ "chapter": 8,
+ "book": "Johannes",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Weer in de tempel",
+   "body": "Het meningsverschil over Jezus wordt groter. Het stuk over de vrouw (7:53-8:11) ontbreekt in de oudste handschriften. Veel bijbels zetten daar een opmerking bij.",
+   "facts": [
+    {
+     "icon": "scroll",
+     "label": "Handschrift",
+     "value": "Een met de hand geschreven kopie van de tekst"
+    },
+    {
+     "icon": "book",
+     "label": "Wet van Mozes",
+     "value": "Voor overspel, ontrouw in het huwelijk, stond daarin een zware straf"
+    },
+    {
+     "icon": "family",
+     "label": "Abraham",
+     "value": "De stamvader van het Joodse volk"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-johannes_8_context",
+   "kind": "Wie is het?",
+   "q": "Wie is Abraham voor het Joodse volk?",
+   "options": [
+    "De stamvader",
+    "De eerste koning",
+    "De bouwer van de tempel"
+   ],
+   "answer": 0,
+   "exp": "De mensen zijn er trots op dat ze van Abraham afstammen.",
+   "passage": {
+    "chapter": 8,
+    "from": 33,
+    "to": 33
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Johannes 8",
+   "scenes": [
+    {
+     "title": "Wie gooit de eerste steen?",
+     "ref": "Johannes 8:1-11",
+     "icon": "hand",
+     "place": "Olijfberg",
+     "visual": "photo",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus komt van de Olijfberg naar de tempel. Schriftgeleerden en farizeeën brengen een vrouw die op overspel betrapt is. Ze willen Hem op een fout betrappen."
+      },
+      {
+       "k": "text",
+       "text": "Jezus bukt en schrijft in het zand. Dan zegt Hij: wie zonder zonde is, mag de eerste steen gooien."
+      },
+      {
+       "k": "text",
+       "text": "Een voor een gaan ze weg. Jezus veroordeelt haar ook niet."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 8,
+        "from": 11,
+        "to": 11
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat zegt Jezus tegen de vrouw als iedereen weg is?",
+       "options": [
+        "Dat zij niets verkeerd heeft gedaan",
+        "Dat zij niet meer moet zondigen",
+        "Dat zij naar een priester moet"
+       ],
+       "answer": 1,
+       "reply": "Hij veroordeelt haar niet, en noemt het kwaad ook niet goed."
+      }
+     ]
+    },
+    {
+     "title": "Licht en getuigen",
+     "ref": "Johannes 8:12-30",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 8,
+        "from": 12,
+        "to": 12
+       }
+      },
+      {
+       "k": "text",
+       "text": "De farizeeën zeggen dat Hij alleen over zichzelf getuigt. Jezus zegt dat ook de Vader voor Hem getuigt."
+      },
+      {
+       "k": "text",
+       "text": "Hij zegt dat Hij van boven is. Als de Mensenzoon verhoogd is, zullen ze begrijpen wie Hij is. Veel mensen gaan in Hem geloven."
+      },
+      {
+       "k": "ask",
+       "q": "Wie getuigt er samen met Jezus?",
+       "options": [
+        "De Vader die Hem gestuurd heeft",
+        "De hogepriester",
+        "Zijn familie uit Galilea"
+       ],
+       "answer": 0,
+       "reply": "In de wet telt het getuigenis van twee. Jezus noemt zichzelf en de Vader."
+      }
+     ]
+    },
+    {
+     "title": "Echt vrij",
+     "ref": "Johannes 8:31-47",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus zegt: blijf bij mijn woorden, dan ben je echt mijn leerling."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 8,
+        "from": 31,
+        "to": 32
+       }
+      },
+      {
+       "k": "text",
+       "text": "Ze zeggen: wij stammen van Abraham af en zijn nooit slaaf geweest. Jezus zegt dat wie zondigt, slaaf van de zonde is. De Zoon kan echt vrij maken."
+      },
+      {
+       "k": "text",
+       "text": "Het gesprek wordt scherp. Jezus zegt dat hun daden niet passen bij Abraham of bij God, omdat ze Hem willen doden."
+      }
+     ]
+    },
+    {
+     "title": "Voor Abraham",
+     "ref": "Johannes 8:48-59",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ze beschuldigen Hem ervan dat een boze geest Hem leidt. Jezus zegt dat Hij zijn Vader eert."
+      },
+      {
+       "k": "text",
+       "text": "Ze vragen of Hij soms groter is dan Abraham."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 8,
+        "from": 58,
+        "to": 58
+       }
+      },
+      {
+       "k": "text",
+       "text": "Ze pakken stenen om naar Hem te gooien. Jezus verbergt zich en verlaat de tempel."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-johannes_8_volgorde",
+   "q": "Zet Johannes 8 in de goede volgorde",
+   "items": [
+    "Een vrouw wordt bij Jezus gebracht",
+    "Jezus noemt zich het licht van de wereld",
+    "Hij spreekt over waarheid en vrijheid",
+    "Ze pakken stenen"
+   ],
+   "exp": "Het begint met een valstrik en eindigt met geweld tegen Jezus.",
+   "passage": {
+    "chapter": 8,
+    "from": 1,
+    "to": 59
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op het woord vrij. Waarvan wil Jezus mensen vrij maken?",
+   "passages": [
+    {
+     "chapter": 8,
+     "from": 31,
+     "to": 36
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-johannes_8_licht",
+   "kind": "Meerkeuze",
+   "q": "Wat belooft Jezus aan wie Hem volgt?",
+   "options": [
+    "Een leven zonder problemen",
+    "Niet in het donker lopen",
+    "Een hoge plaats in de tempel"
+   ],
+   "answer": 1,
+   "exp": "Wie Hem volgt, heeft het licht dat leven geeft.",
+   "passage": {
+    "chapter": 8,
+    "from": 12,
+    "to": 12
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-johannes_8_vrij",
+   "kind": "Denkvraag",
+   "q": "Van welke slavernij spreekt Jezus?",
+   "options": [
+    "Van de macht van de zonde",
+    "Van de Romeinse belasting",
+    "Van het werk op het land"
+   ],
+   "answer": 0,
+   "exp": "Hij zegt dat wie zondigt een slaaf van de zonde is.",
+   "passage": {
+    "chapter": 8,
+    "from": 34,
+    "to": 36
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-johannes_8_waar",
+   "kind": "Waar of onwaar",
+   "q": "De beschuldigers gooien als eersten een steen naar de vrouw.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Na de woorden van Jezus gaan ze een voor een weg.",
+   "passage": {
+    "chapter": 8,
+    "from": 7,
+    "to": 9
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-johannes_8_koppel",
+   "pairs": [
+    [
+     "Het licht",
+     "volgen en niet in het donker zijn"
+    ],
+    [
+     "De waarheid",
+     "maakt vrij"
+    ],
+    [
+     "De zonde",
+     "maakt iemand tot slaaf"
+    ]
+   ],
+   "exp": "Drie beelden en gedachten uit het gesprek.",
+   "passage": {
+    "chapter": 8,
+    "from": 12,
+    "to": 34
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Ik ben",
+   "body": "Jezus zegt niet dat Hij voor Abraham al 'was', maar dat Hij 'is'. Veel uitleggers horen hierin de naam waarmee God zich aan Mozes bekendmaakt. Daarom pakken de mensen stenen.",
+   "passages": [
+    {
+     "book": "Exodus",
+     "chapter": 3,
+     "from": 14,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Jezus zegt dat de waarheid vrij maakt. Wat betekent vrij zijn voor jou?"
+  }
+ ]
+}

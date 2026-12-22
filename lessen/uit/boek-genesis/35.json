@@ -1,0 +1,36 @@
+{"title":"Terug naar Bethel","chapter":35,"book":"Genesis","steps":[
+ {"t":"info","stage":"Context","title":"Na het geweld bij Sichem","body":"Jakobs gezin kan niet rustig bij Sichem blijven. God roept Jakob naar Bethel, de plek waar Hij hem in een droom had aangesproken.","facts":[
+  {"icon":"house","label":"Bethel","value":"Huis van God, waar Jakob op zijn vlucht droomde"},
+  {"icon":"star","label":"Israël","value":"De nieuwe naam die Jakob bij Pniël kreeg"},
+  {"icon":"warning","label":"Vreemde goden","value":"Godenbeelden die niet horen bij de dienst aan God"}]},
+ {"t":"mc","stage":"Context","id":"boek-genesis_35_context","kind":"Meerkeuze","q":"Wat gebeurde er eerder bij Bethel?","options":["Jakob worstelde er de hele nacht","Jakob droomde er en God sprak tot hem","Jakob ontmoette er Rachel bij een put"],"answer":1,"exp":"Op zijn vlucht droomde Jakob daar van een ladder tot in de hemel (hoofdstuk 28).","passage":{"chapter":35,"from":1,"to":1}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Genesis 35","scenes":[
+  {"title":"Weg met de vreemde goden","ref":"Genesis 35:1-7","icon":"road","place":"Bethel","visual":"none","beats":[
+   {"k":"text","text":"God zegt: ga naar Bethel en bouw daar een altaar. Jakob vraagt zijn gezin eerst de vreemde goden weg te doen en schone kleren aan te trekken."},
+   {"k":"text","text":"Ze geven alles aan Jakob. Hij begraaft het onder een boom bij Sichem."},
+   {"k":"text","text":"Onderweg durven de steden rondom hen niet te achtervolgen. In Bethel bouwt Jakob het altaar."},
+   {"k":"ask","q":"Wat doet Jakob voor hij naar Bethel gaat?","options":["Hij laat de vreemde goden wegdoen","Hij vraagt Ezau om soldaten","Hij verkoopt al zijn vee"],"answer":0,"reply":"Wie God gaat ontmoeten, laat de andere goden achter."}]},
+  {"title":"God bevestigt zijn belofte","ref":"Genesis 35:9-15","icon":"star","place":"Bethel","visual":"none","beats":[
+   {"k":"text","text":"God verschijnt weer aan Jakob en zegent hem. Hij noemt hem opnieuw Israël."},
+   {"k":"verse","passage":{"chapter":35,"from":11,"to":12}},
+   {"k":"text","text":"Jakob zet een steen rechtop en giet er drank en olie over als offer. Hij noemt de plaats Bethel."}]},
+  {"title":"Vreugde en verdriet","ref":"Genesis 35:16-22","icon":"heart","place":"Bethlehem","visual":"none","beats":[
+   {"k":"text","text":"Onderweg naar Efrath krijgt Rachel een zware bevalling. Er wordt een zoon geboren, maar Rachel sterft."},
+   {"k":"text","text":"Ze noemt hem Ben-oni, zoon van mijn pijn. Jakob noemt hem Benjamin, wat klinkt als zoon van de rechterhand."},
+   {"k":"text","text":"Jakob zet een gedenkteken op haar graf, aan de weg naar Bethlehem."},
+   {"k":"text","text":"Er volgt nog meer verdriet: Ruben slaapt met Bilha, een bijvrouw van zijn vader. Jakob komt het te weten."},
+   {"k":"ask","q":"Welke naam geeft Jakob aan de pasgeboren zoon?","options":["Benjamin","Jozef","Ruben"],"answer":0,"reply":"Rachel koos een naam vol pijn. Jakob geeft een naam die beter klinkt voor de toekomst."}]},
+  {"title":"Twaalf zonen en een afscheid","ref":"Genesis 35:23-29","icon":"family","place":"Hebron","visual":"none","beats":[
+   {"k":"text","text":"Nu zijn er twaalf zonen. Het hoofdstuk noemt ze bij hun moeders: Lea, Rachel, Bilha en Zilpa."},
+   {"k":"text","text":"Jakob komt bij zijn vader Izak in Hebron. Izak sterft op hoge leeftijd. Ezau en Jakob begraven hem samen."}]}]},
+ {"t":"map","stage":"Verhaallijn","title":"Van Sichem naar Hebron","focus":["Sichem","Bethel","Bethlehem","Hebron"],"notes":{"Sichem":"Hier begraaft Jakob de vreemde goden (35:4).","Bethel":"Hier bouwt hij een altaar en bevestigt God zijn belofte (35:6-15).","Bethlehem":"Aan de weg hierheen ligt het graf van Rachel (35:19).","Hebron":"Hier woont Izak, en hier eindigt de reis (35:27)."},"tasks":[
+  {"q":"Waar bouwt Jakob een altaar voor God?","place":"Bethel","exp":"God stuurt Jakob naar Bethel om daar een altaar te maken (35:1, 7)."},
+  {"q":"Waar komt Jakob bij zijn vader Izak?","place":"Hebron","exp":"Izak woont in Mamre bij Hebron (35:27)."}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-genesis_35_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["De vreemde goden worden begraven","God zegent Jakob in Bethel","Rachel sterft","Izak sterft"],"exp":"Eerst de goden (4), dan de zegen (9), Rachel (19) en Izak (29).","passage":{"chapter":35,"from":1,"to":29}},
+ {"t":"read","stage":"Lezen","wise":"Let op de dingen die je al kent uit eerdere hoofdstukken: Bethel, de steen en de naam Israël.","passages":[{"chapter":35,"from":1,"to":15}]},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_35_belofte","kind":"Meerkeuze","q":"Wat belooft God aan Jakob in Bethel?","options":["Een groot volk en het land","Dat Rachel altijd bij hem blijft","Dat hij koning van Sichem wordt"],"answer":0,"exp":"God spreekt over een volk, koningen en het land van Abraham en Izak (35:11-12).","passage":{"chapter":35,"from":11,"to":12}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_35_samen","kind":"Denkvraag","q":"Wat valt op bij de begrafenis van Izak?","options":["Alleen Jakob wil erbij zijn","Ezau en Jakob doen het samen","Laban regelt de begrafenis"],"answer":1,"exp":"De broers die eens vijanden waren, begraven samen hun vader (35:29).","passage":{"chapter":35,"from":29,"to":29}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_35_waar","kind":"Waar of onwaar","q":"Rachel is de moeder van Jozef en Benjamin.","options":["Waar","Onwaar"],"answer":0,"exp":"De zonen van Rachel zijn Jozef en Benjamin (35:24).","passage":{"chapter":35,"from":24,"to":24}},
+ {"t":"match","stage":"Begrip","id":"boek-genesis_35_koppel","pairs":[["Bethel","plaats van het altaar"],["Benjamin","jongste zoon van Jakob"],["Izak","sterft in hoge ouderdom"]],"exp":"Dit staat in de verzen 7, 18 en 29.","passage":{"chapter":35,"from":7,"to":29}},
+ {"t":"info","stage":"Verdieping","title":"Een gelofte komt terug","body":"Jakob beloofde in Bethel dat de HEER zijn God zou zijn als Hij hem veilig thuisbracht. Nu keert hij naar die plek terug. God is trouw gebleven, ook door alle moeilijke jaren heen.","passages":[{"book":"Genesis","chapter":28,"from":20,"to":22}]},
+ {"t":"reflect","stage":"Verdieping","q":"Jakob gaat terug naar de plek van zijn eerste ontmoeting met God. Is er een plek of moment waar jij graag aan terugdenkt?"}]}

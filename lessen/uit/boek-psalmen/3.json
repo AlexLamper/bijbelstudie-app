@@ -1,0 +1,274 @@
+{
+ "title": "Slapen terwijl je vlucht",
+ "chapter": 3,
+ "book": "Psalmen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Op de vlucht voor zijn zoon",
+   "body": "Boven de psalm staat dat David vlucht voor Absalom, zijn eigen zoon. Absalom wil zelf koning worden.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Absalom",
+     "value": "Een zoon van David die tegen zijn vader opstond"
+    },
+    {
+     "icon": "road",
+     "label": "Situatie",
+     "value": "David verlaat Jeruzalem en vlucht"
+    },
+    {
+     "icon": "book",
+     "label": "Sela",
+     "value": "Waarschijnlijk een teken voor de muziek of een rustpunt"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-psalmen_3_context",
+   "kind": "Meerkeuze",
+   "q": "Voor wie vlucht David volgens het opschrift?",
+   "options": [
+    "Voor de farao van Egypte",
+    "Voor zijn zoon Absalom",
+    "Voor de reus Goliath"
+   ],
+   "answer": 1,
+   "exp": "Het opschrift noemt Absalom, de zoon van David.",
+   "passage": {
+    "chapter": 3,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Psalm 3",
+   "scenes": [
+    {
+     "title": "Velen tegen een",
+     "ref": "Psalm 3:2-3",
+     "icon": "crowd",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David begint met een klacht: zijn tegenstanders worden steeds meer."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 3,
+        "from": 2,
+        "to": 3
+       }
+      },
+      {
+       "k": "text",
+       "text": "Het ergste is wat zij zeggen: God zal hem niet meer helpen."
+      }
+     ]
+    },
+    {
+     "title": "Een schild rondom",
+     "ref": "Psalm 3:4-5",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan draait David zich naar God. Tegenover wat de mensen zeggen, zet hij wat hij zelf van God weet."
+      },
+      {
+       "k": "text",
+       "text": "God is voor hem als een schild. Hij tilt zijn hoofd weer op, dat eerst gebogen was."
+      },
+      {
+       "k": "ask",
+       "q": "Wat bedoelt David als hij God een schild noemt?",
+       "options": [
+        "God verbergt zijn kroon",
+        "God geeft hem wapens",
+        "God beschermt hem"
+       ],
+       "answer": 2,
+       "reply": "Een schild vangt de slagen op. Zo ziet David de bescherming van God."
+      }
+     ]
+    },
+    {
+     "title": "Een nacht slapen",
+     "ref": "Psalm 3:6-7",
+     "icon": "bed",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu vertelt David iets heel gewoons: hij ging liggen, sliep en werd weer wakker."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 3,
+        "from": 6,
+        "to": 6
+       }
+      },
+      {
+       "k": "text",
+       "text": "Wie achtervolgd wordt, doet vaak geen oog dicht. David kan slapen omdat de HEER hem draagt. Ook een enorme menigte maakt hem niet bang."
+      }
+     ]
+    },
+    {
+     "title": "Sta op, HEER",
+     "ref": "Psalm 3:8-9",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Vertrouwen betekent niet dat David niets meer vraagt. Hij roept: sta op en red mij."
+      },
+      {
+       "k": "text",
+       "text": "Aan het eind kijkt hij verder dan zichzelf. De redding komt van de HEER, en hij vraagt zegen voor het hele volk."
+      },
+      {
+       "k": "ask",
+       "q": "Voor wie vraagt David aan het slot zegen?",
+       "options": [
+        "Voor het volk van God",
+        "Voor zijn tegenstanders in de stad",
+        "Alleen voor zichzelf"
+       ],
+       "answer": 0,
+       "reply": "David is de koning. Zijn nood raakt ook zijn volk."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees de psalm als een avondgebed. Let op het vers over slapen en wakker worden.",
+   "passages": [
+    {
+     "chapter": 3,
+     "from": 1,
+     "to": 9
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_3_zeggen",
+   "kind": "Meerkeuze",
+   "q": "Wat zeggen de tegenstanders over David?",
+   "options": [
+    "Dat hij nooit meer kan slapen",
+    "Dat God hem niet zal redden",
+    "Dat hij een te zware kroon draagt"
+   ],
+   "answer": 1,
+   "exp": "Zij zeggen dat er voor hem geen redding bij God is.",
+   "passage": {
+    "chapter": 3,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_3_slaap",
+   "kind": "Denkvraag",
+   "q": "Waarom is zijn slaap in deze psalm zo bijzonder?",
+   "options": [
+    "Hij slaapt terwijl hij in groot gevaar is",
+    "Hij slaapt langer dan iemand ooit deed",
+    "Hij krijgt in zijn slaap een nieuw paleis"
+   ],
+   "answer": 0,
+   "exp": "De rust komt niet doordat het gevaar weg is, maar doordat God hem draagt.",
+   "passage": {
+    "chapter": 3,
+    "from": 6,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_3_waar",
+   "kind": "Waar of onwaar",
+   "q": "David denkt dat hij zichzelf wel kan redden.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij roept de HEER om hulp en zegt dat de redding van Hem komt.",
+   "passage": {
+    "chapter": 3,
+    "from": 8,
+    "to": 9
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-psalmen_3_koppel",
+   "pairs": [
+    [
+     "Schild",
+     "bescherming"
+    ],
+    [
+     "Hoofd opheffen",
+     "nieuwe moed"
+    ],
+    [
+     "Slapen en ontwaken",
+     "rust door vertrouwen"
+    ]
+   ],
+   "exp": "Zo laat David zien wat God voor hem is (4) en wat dat met hem doet (6).",
+   "passage": {
+    "chapter": 3,
+    "from": 4,
+    "to": 6
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Het verhaal erachter",
+   "body": "In 2 Samuël lees je hoe David hoort dat de mensen achter Absalom aan gaan. Hij vlucht met zijn dienaren uit Jeruzalem, om de stad een bloedbad te besparen.",
+   "passages": [
+    {
+     "book": "2 Samuël",
+     "chapter": 15,
+     "from": 13,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wat houdt jou weleens wakker, en wat zou je daarover tegen God willen zeggen?"
+  }
+ ]
+}

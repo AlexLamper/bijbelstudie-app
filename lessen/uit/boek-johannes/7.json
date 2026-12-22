@@ -1,0 +1,331 @@
+{
+ "title": "Wie is Hij toch?",
+ "chapter": 7,
+ "book": "Johannes",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het Loofhuttenfeest",
+   "body": "Jezus blijft eerst in Galilea, omdat men Hem in Judea wil doden. Dat begon na de genezing bij Bethesda.",
+   "facts": [
+    {
+     "icon": "house",
+     "label": "Loofhuttenfeest",
+     "value": "Feest waarbij men in hutten van takken woont"
+    },
+    {
+     "icon": "desert",
+     "label": "Herinnering",
+     "value": "Aan de reis van Israël door de woestijn"
+    },
+    {
+     "icon": "family",
+     "label": "Zijn broers",
+     "value": "Ze geloven op dit moment nog niet in Hem"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-johannes_7_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom blijft Jezus eerst uit Judea weg?",
+   "options": [
+    "Men wil Hem daar doden",
+    "De weg is afgesloten",
+    "Er is daar geen feest"
+   ],
+   "answer": 0,
+   "exp": "In Judea zoeken de leiders een manier om Hem te doden.",
+   "passage": {
+    "chapter": 7,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Johannes 7",
+   "scenes": [
+    {
+     "title": "Ga je niet?",
+     "ref": "Johannes 7:1-13",
+     "icon": "family",
+     "place": "Galilea",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Zijn broers zeggen dat Hij naar Judea moet gaan en zich aan de wereld moet laten zien. Zij geloven niet in Hem."
+      },
+      {
+       "k": "text",
+       "text": "Jezus zegt dat zijn tijd nog niet gekomen is. Later gaat Hij toch, zonder ophef."
+      },
+      {
+       "k": "text",
+       "text": "Op het feest zoekt men Hem. De een zegt dat Hij goed is, de ander dat Hij mensen misleidt. Niemand durft openlijk over Hem te praten."
+      }
+     ]
+    },
+    {
+     "title": "Les in de tempel",
+     "ref": "Johannes 7:14-31",
+     "icon": "book",
+     "place": "Jeruzalem",
+     "visual": "photo",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Halverwege het feest geeft Jezus les in de tempel. Men verbaast zich: Hij heeft niet gestudeerd en kent toch de Schriften."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 7,
+        "from": 16,
+        "to": 17
+       }
+      },
+      {
+       "k": "text",
+       "text": "Hij wijst erop dat zij ook op sabbat besnijden. Waarom zijn ze dan boos dat Hij op sabbat een mens helemaal gezond maakte? Oordeel niet op de buitenkant."
+      },
+      {
+       "k": "ask",
+       "q": "Van wie komt de leer van Jezus, zegt Hij?",
+       "options": [
+        "Van de schriftgeleerden",
+        "Van Hem die Hem gestuurd heeft",
+        "Van Johannes de Doper"
+       ],
+       "answer": 1,
+       "reply": "Jezus zoekt niet zijn eigen eer. Hij spreekt namens de Vader."
+      }
+     ]
+    },
+    {
+     "title": "Wie dorst heeft",
+     "ref": "Johannes 7:32-39",
+     "icon": "water",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De farizeeën en overpriesters sturen dienaren om Hem te arresteren. Jezus zegt dat Hij nog kort bij hen is."
+      },
+      {
+       "k": "text",
+       "text": "Op de laatste, grote dag van het feest roept Hij: wie dorst heeft, mag bij Mij komen drinken. Over wie gelooft spreekt Hij als over stromen levend water."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 7,
+        "from": 39,
+        "to": 39
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat wordt met het levende water bedoeld?",
+       "options": [
+        "De Geest die gelovigen zullen ontvangen",
+        "Het water van de tempel",
+        "De regen voor de oogst"
+       ],
+       "answer": 0,
+       "reply": "De schrijver legt het zelf uit: het gaat over de Geest."
+      }
+     ]
+    },
+    {
+     "title": "Verdeelde meningen",
+     "ref": "Johannes 7:40-53",
+     "icon": "crowd",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Sommigen noemen Hem de Profeet of de Christus. Anderen zeggen dat de Christus niet uit Galilea komt, maar uit Bethlehem."
+      },
+      {
+       "k": "text",
+       "text": "De dienaren komen zonder Hem terug. Nooit heeft iemand zo gesproken, zeggen ze."
+      },
+      {
+       "k": "text",
+       "text": "Nicodemus, die eerder 's nachts bij Jezus kwam, vraagt om Hem eerst te horen voor men oordeelt. De anderen wijzen dat fel af."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "Van Galilea naar het feest",
+   "focus": [
+    "Galilea",
+    "Jeruzalem"
+   ],
+   "notes": {
+    "Galilea": "Hier blijft Jezus eerst, terwijl zijn broers al willen vertrekken (7:1-9).",
+    "Jeruzalem": "Hier geeft Jezus tijdens het feest les in de tempel (7:14)."
+   },
+   "tasks": [
+    {
+     "q": "Waar is Jezus aan het begin van het hoofdstuk?",
+     "place": "Galilea",
+     "exp": "Hij wandelt in Galilea (7:1)."
+    },
+    {
+     "q": "In welke stad staat de tempel waar Hij lesgeeft?",
+     "place": "Jeruzalem",
+     "exp": "Halverwege het feest leert Hij in de tempel (7:14)."
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-johannes_7_volgorde",
+   "q": "Zet Johannes 7 in de goede volgorde",
+   "items": [
+    "Zijn broers dringen aan om te gaan",
+    "Jezus geeft les in de tempel",
+    "Jezus nodigt dorstige mensen uit",
+    "De dienaren komen zonder Hem terug"
+   ],
+   "exp": "Van Galilea naar het feest, en dan steeds meer spanning.",
+   "passage": {
+    "chapter": 7,
+    "from": 1,
+    "to": 46
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Tel eens hoeveel verschillende meningen over Jezus je hoort.",
+   "passages": [
+    {
+     "chapter": 7,
+     "from": 37,
+     "to": 52
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-johannes_7_dienaren",
+   "kind": "Meerkeuze",
+   "q": "Waarom brengen de dienaren Jezus niet mee?",
+   "options": [
+    "Ze konden Hem nergens vinden",
+    "Ze zijn onder de indruk van zijn woorden",
+    "Hij was al naar Galilea vertrokken"
+   ],
+   "answer": 1,
+   "exp": "Ze zeggen dat nog nooit iemand zo gesproken heeft.",
+   "passage": {
+    "chapter": 7,
+    "from": 45,
+    "to": 46
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-johannes_7_nico",
+   "kind": "Wie is het?",
+   "q": "Wie vraagt om eerlijk te luisteren voor men oordeelt?",
+   "options": [
+    "Petrus",
+    "Een van de broers",
+    "Nicodemus"
+   ],
+   "answer": 2,
+   "exp": "Nicodemus herinnert zijn collega's aan hun eigen wet.",
+   "passage": {
+    "chapter": 7,
+    "from": 50,
+    "to": 51
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-johannes_7_koppel",
+   "pairs": [
+    [
+     "De broers",
+     "willen dat Hij zich laat zien"
+    ],
+    [
+     "De farizeeën",
+     "willen Hem laten arresteren"
+    ],
+    [
+     "De menigte",
+     "is het onderling niet eens"
+    ]
+   ],
+   "exp": "Iedereen reageert anders op Jezus.",
+   "passage": {
+    "chapter": 7,
+    "from": 3,
+    "to": 43
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-johannes_7_broers",
+   "kind": "Waar of onwaar",
+   "q": "De broers van Jezus geloven op dat moment al in Hem.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "De tekst zegt dat ook zijn broers niet in Hem geloofden.",
+   "passage": {
+    "chapter": 7,
+    "from": 5,
+    "to": 5
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Geboren in Bethlehem",
+   "body": "Mensen wisten dat de Christus uit Bethlehem zou komen. Dat staat bij de profeet Micha. Mattheüs en Lukas vertellen dat Jezus daar geboren is. Deze mensen denken alleen aan Galilea.",
+   "passages": [
+    {
+     "book": "Micha",
+     "chapter": 5,
+     "from": 1,
+     "to": 1
+    },
+    {
+     "book": "Mattheüs",
+     "chapter": 2,
+     "from": 1,
+     "to": 6
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Nicodemus wil eerst luisteren en dan pas oordelen. Wanneer vind jij dat moeilijk?"
+  }
+ ]
+}

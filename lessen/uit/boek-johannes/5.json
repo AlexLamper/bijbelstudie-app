@@ -1,0 +1,31 @@
+{"title":"Genezing op sabbat","chapter":5,"book":"Johannes","steps":[
+{"t":"info","stage":"Context","title":"Terug in Jeruzalem","body":"Jezus is weer in Jeruzalem voor een feest. Na de tekenen in Kana komt er nu voor het eerst fel verzet.","facts":[{"icon":"water","label":"Bethesda","value":"Een bad bij de Schaapspoort met vijf zuilengangen"},{"icon":"calendar","label":"Sabbat","value":"De wekelijkse rustdag, waarop je niet werkt"},{"icon":"heal","label":"Zieken","value":"Ze wachtten bij het water en hoopten op genezing"}]},
+{"t":"mc","stage":"Context","id":"boek-johannes_5_context","kind":"Meerkeuze","q":"Wat is de sabbat?","options":["De wekelijkse rustdag","Een poort van Jeruzalem","Een jaarlijks oogstfeest"],"answer":0,"exp":"Op de sabbat rustte men van het werk. Daarover ontstaat in dit hoofdstuk ruzie.","passage":{"chapter":5,"from":9,"to":9}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Johannes 5","scenes":[
+{"title":"Aan het water","ref":"Johannes 5:1-9","icon":"heal","place":"Bethesda","visual":"photo","beats":[
+{"k":"text","text":"Bij het bad Bethesda liggen veel zieke mensen. Een man is al achtendertig jaar ziek."},
+{"k":"text","text":"Jezus vraagt of hij gezond wil worden. De man zegt dat niemand hem helpt om op tijd in het bewegende water te komen."},
+{"k":"verse","passage":{"chapter":5,"from":8,"to":9}},
+{"k":"ask","q":"Hoe wordt de man beter?","options":["Doordat hij als eerste in het water komt","Door wat Jezus tegen hem zegt","Door een medicijn van een priester"],"answer":1,"reply":"Hij hoeft het water niet in. Het woord van Jezus is genoeg."}]},
+{"title":"Dat mag vandaag niet","ref":"Johannes 5:9-18","icon":"warning","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"Het is sabbat. De leiders zeggen tegen de man dat hij zijn mat niet mag dragen. Hij weet eerst niet wie hem genezen heeft."},
+{"k":"text","text":"Later vindt Jezus hem in de tempel en zegt dat hij niet meer moet zondigen. Dan vertelt de man dat het Jezus was."},
+{"k":"text","text":"Jezus zegt: mijn Vader werkt, en Ik werk ook. Nu willen ze Hem doden. Hij brak volgens hen de sabbat en maakte zich gelijk aan God."},
+{"k":"ask","q":"Waarom worden de leiders zo boos op Jezus?","options":["Hij noemt God zijn Vader en stelt zich aan Hem gelijk","Hij weigert om naar de tempel te gaan","Hij vraagt geld voor de genezing"],"answer":0,"reply":"Het gaat al snel niet alleen om de sabbat, maar om wie Jezus is."}]},
+{"title":"De Vader en de Zoon","ref":"Johannes 5:19-30","icon":"crown","place":null,"visual":"none","beats":[
+{"k":"text","text":"Jezus legt uit: de Zoon doet niets los van de Vader. Wat de Vader doet, doet de Zoon ook."},
+{"k":"text","text":"De Vader geeft leven en de Zoon ook. De Vader heeft het oordeel aan de Zoon gegeven, zodat mensen de Zoon eren."},
+{"k":"verse","passage":{"chapter":5,"from":24,"to":24}},
+{"k":"text","text":"Hij zegt ook dat er een uur komt waarin de doden zijn stem horen en uit de graven komen."}]},
+{"title":"Wie getuigt voor Hem?","ref":"Johannes 5:31-47","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"Een getuige is iemand die zegt wat waar is. Jezus noemt er meer: Johannes de Doper, zijn eigen werken, de Vader en de Schriften."},
+{"k":"text","text":"De leiders bestuderen de Schriften om eeuwig leven te vinden. Juist die vertellen over Jezus, maar zij willen niet bij Hem komen."},
+{"k":"text","text":"Zelfs Mozes, op wie zij hopen, zal hen aanklagen. Want Mozes schreef over Jezus."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-johannes_5_volgorde","q":"Zet Johannes 5 in de goede volgorde","items":["Jezus ziet een man die lang ziek is","De man draagt zijn mat","De leiders willen Jezus doden","Jezus noemt wie voor Hem getuigen"],"exp":"Eerst de genezing, dan de ruzie, daarna de lange uitleg van Jezus.","passage":{"chapter":5,"from":1,"to":47}},
+{"t":"read","stage":"Lezen","wise":"Let op hoe vaak Jezus over de Vader spreekt, en wat de Zoon van Hem krijgt.","passages":[{"chapter":5,"from":1,"to":18}]},
+{"t":"mc","stage":"Begrip","id":"boek-johannes_5_werken","kind":"Meerkeuze","q":"Wat bewijzen de werken die Jezus doet, volgens Hem?","options":["Dat de Vader Hem gestuurd heeft","Dat de sabbat niet bestaat","Dat Johannes zich vergist"],"answer":0,"exp":"Zijn werken zijn een getuigenis: ze laten zien dat de Vader Hem stuurde.","passage":{"chapter":5,"from":36,"to":36}},
+{"t":"mc","stage":"Begrip","id":"boek-johannes_5_schrift","kind":"Waar of onwaar","q":"Volgens Jezus vertellen de Schriften over Hem.","options":["Waar","Onwaar"],"answer":0,"exp":"Hij zegt dat de Schriften over Hem getuigen en dat Mozes over Hem schreef.","passage":{"chapter":5,"from":39,"to":39}},
+{"t":"match","stage":"Begrip","id":"boek-johannes_5_koppel","pairs":[["De zieke man","wacht bij het water"],["De leiders","wijzen op de sabbat"],["Mozes","schreef over Jezus"]],"exp":"Dit zijn drie belangrijke spelers in het hoofdstuk.","passage":{"chapter":5,"from":3,"to":46}},
+{"t":"mc","stage":"Begrip","id":"boek-johannes_5_denk","kind":"Denkvraag","q":"Wat is het probleem van de leiders bij hun Bijbelstudie?","options":["Ze lezen te weinig in de Schriften","Ze zoeken leven maar komen niet bij Jezus","Ze kennen Mozes niet"],"answer":1,"exp":"Ze onderzoeken de Schriften, maar willen niet naar Degene over wie die vertellen.","passage":{"chapter":5,"from":39,"to":40}},
+{"t":"info","stage":"Verdieping","title":"Rust en werk","body":"De sabbat herinnert eraan dat God na de schepping rustte. Toch geeft God steeds leven. Jezus zegt dat de Vader blijft werken, en Hij ook.","passages":[{"book":"Genesis","chapter":2,"from":2,"to":3}]},
+{"t":"reflect","stage":"Verdieping","q":"Jezus vraagt de zieke man wat hij wil. Wat zou jij antwoorden als Hij jou dat vroeg?"}]}

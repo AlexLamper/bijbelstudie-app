@@ -1,0 +1,362 @@
+{
+ "title": "Bruiloft en tempel",
+ "chapter": 2,
+ "book": "Johannes",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het eerste teken",
+   "body": "In hoofdstuk 1 kreeg Jezus zijn eerste leerlingen. Nu laat Hij voor het eerst een teken zien. Een teken is een wonder dat iets vertelt over wie Hij is.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Bruiloft",
+     "value": "Een groot feest. Zonder wijn komen is een schande voor het bruidspaar"
+    },
+    {
+     "icon": "water",
+     "label": "Waterkruiken",
+     "value": "Voor de Joodse gewoonte om je ritueel te wassen"
+    },
+    {
+     "icon": "calendar",
+     "label": "Pascha",
+     "value": "Feest ter herinnering aan de uittocht uit Egypte"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Waar ben je in het boek?",
+   "body": "Na de proloog begint het boek der tekenen.",
+   "current": 1,
+   "parts": [
+    {
+     "icon": "star",
+     "title": "Proloog",
+     "range": "1",
+     "desc": "Het Woord dat mens wordt, en Johannes de Doper."
+    },
+    {
+     "icon": "water",
+     "title": "Boek der tekenen",
+     "range": "2-12",
+     "desc": "Zeven tekenen en de gesprekken eromheen."
+    },
+    {
+     "icon": "house",
+     "title": "Afscheid",
+     "range": "13-17",
+     "desc": "Jezus spreekt met zijn leerlingen en bidt."
+    },
+    {
+     "icon": "cross",
+     "title": "Lijden en opstanding",
+     "range": "18-21",
+     "desc": "Proces, kruis, het lege graf en daarna."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-johannes_2_context",
+   "kind": "Meerkeuze",
+   "q": "Wat wordt op het Pascha herdacht?",
+   "options": [
+    "De uittocht uit Egypte",
+    "De bouw van de tempel",
+    "De kroning van David"
+   ],
+   "answer": 0,
+   "exp": "Bij het Pascha denken Joden eraan dat God hun volk uit Egypte bevrijdde.",
+   "passage": {
+    "chapter": 2,
+    "from": 13,
+    "to": 13
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Johannes 2",
+   "scenes": [
+    {
+     "title": "De wijn is op",
+     "ref": "Johannes 2:1-5",
+     "icon": "food",
+     "place": "Kana",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Er is een bruiloft in Kana in Galilea. De moeder van Jezus is er. Jezus en zijn leerlingen zijn ook uitgenodigd."
+      },
+      {
+       "k": "text",
+       "text": "De wijn raakt op. Zijn moeder vertelt het Hem. Jezus zegt dat zijn uur nog niet gekomen is."
+      },
+      {
+       "k": "text",
+       "text": "Toch zegt zijn moeder tegen de bedienden dat ze moeten doen wat Hij zegt."
+      },
+      {
+       "k": "ask",
+       "q": "Wat zegt zijn moeder tegen de bedienden?",
+       "options": [
+        "Dat ze nieuwe wijn moeten kopen",
+        "Dat ze moeten doen wat Jezus zegt",
+        "Dat het feest voorbij is"
+       ],
+       "answer": 1,
+       "reply": "Ze weet niet wat Hij gaat doen, maar ze rekent op Hem."
+      }
+     ]
+    },
+    {
+     "title": "Water wordt wijn",
+     "ref": "Johannes 2:6-12",
+     "icon": "water",
+     "place": "Kana",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Er staan zes grote stenen kruiken. Jezus laat ze met water vullen, tot de rand. Daarna moeten de bedienden iets naar de leider van het feest brengen."
+      },
+      {
+       "k": "text",
+       "text": "Hij proeft: het is wijn, en heel goede wijn. Hij weet niet waar die vandaan komt. De bedienden weten het wel."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 11,
+        "to": 11
+       }
+      },
+      {
+       "k": "text",
+       "text": "Daarna gaat Jezus met zijn familie en leerlingen voor een paar dagen naar Kapernaüm."
+      }
+     ]
+    },
+    {
+     "title": "In de tempel",
+     "ref": "Johannes 2:13-17",
+     "icon": "house",
+     "place": "Jeruzalem",
+     "visual": "photo",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het Pascha is dichtbij en Jezus gaat naar Jeruzalem. In de tempel ziet Hij handelaars met dieren, en mensen die geld wisselen."
+      },
+      {
+       "k": "text",
+       "text": "Hij maakt een zweep van touw en jaagt ze de tempel uit. Hij gooit de tafels om."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 16,
+        "to": 16
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waarom treedt Jezus zo streng op?",
+       "options": [
+        "De dieren worden er te duur verkocht",
+        "Van het huis van zijn Vader is een markt gemaakt",
+        "Het is die dag sabbat"
+       ],
+       "answer": 1,
+       "reply": "De tempel is er om God te eren. Zijn leerlingen denken aan een psalm over ijver voor Gods huis."
+      }
+     ]
+    },
+    {
+     "title": "Welke tempel?",
+     "ref": "Johannes 2:18-25",
+     "icon": "question",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De leiders vragen om een teken dat Hij dit mag doen. Jezus zegt: breek deze tempel af, en in drie dagen bouw Ik hem weer op."
+      },
+      {
+       "k": "text",
+       "text": "Zij denken aan het gebouw, waaraan heel lang is gewerkt. Maar Jezus bedoelt zijn lichaam. Pas na zijn opstanding begrijpen de leerlingen dat."
+      },
+      {
+       "k": "text",
+       "text": "In Jeruzalem geloven veel mensen in Hem door de tekenen. Jezus vertrouwt zich niet zomaar aan hen toe. Hij weet wat in een mens omgaat."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "Waar was je net?",
+   "focus": [
+    "Kana",
+    "Jeruzalem"
+   ],
+   "notes": {
+    "Kana": "Hier verandert Jezus water in wijn (2:1-11).",
+    "Jeruzalem": "Hier staat de tempel waar Jezus de handelaars wegjaagt (2:13-16)."
+   },
+   "tasks": [
+    {
+     "q": "Waar was de bruiloft?",
+     "place": "Kana",
+     "exp": "De bruiloft was in Kana in Galilea (2:1)."
+    },
+    {
+     "q": "Waar stond de tempel?",
+     "place": "Jeruzalem",
+     "exp": "Jezus ging voor het Pascha naar Jeruzalem (2:13)."
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-johannes_2_volgorde",
+   "q": "Zet Johannes 2 in de goede volgorde",
+   "items": [
+    "De wijn raakt op",
+    "De kruiken worden met water gevuld",
+    "Jezus jaagt de handelaars weg",
+    "De leiders vragen om een teken"
+   ],
+   "exp": "Eerst het feest in Kana, daarna de tempel in Jeruzalem.",
+   "passage": {
+    "chapter": 2,
+    "from": 1,
+    "to": 22
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk wie er weet waar de wijn vandaan komt, en wie niet.",
+   "passages": [
+    {
+     "chapter": 2,
+     "from": 1,
+     "to": 11
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-johannes_2_teken",
+   "kind": "Meerkeuze",
+   "q": "Wat doet het eerste teken bij de leerlingen?",
+   "options": [
+    "Ze gaan terug naar huis",
+    "Ze willen Hem koning maken",
+    "Ze gaan in Hem geloven"
+   ],
+   "answer": 2,
+   "exp": "Jezus laat zijn heerlijkheid zien, en zijn leerlingen geloven in Hem.",
+   "passage": {
+    "chapter": 2,
+    "from": 11,
+    "to": 11
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-johannes_2_tempel",
+   "kind": "Meerkeuze",
+   "q": "Wat bedoelt Jezus met de tempel die Hij opbouwt?",
+   "options": [
+    "Zijn eigen lichaam",
+    "Een nieuw gebouw in Galilea",
+    "De synagoge van Kapernaüm"
+   ],
+   "answer": 0,
+   "exp": "De tekst legt het zelf uit: Hij sprak over zijn lichaam.",
+   "passage": {
+    "chapter": 2,
+    "from": 19,
+    "to": 21
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-johannes_2_koppel",
+   "pairs": [
+    [
+     "De bedienden",
+     "vullen de kruiken"
+    ],
+    [
+     "De leider van het feest",
+     "proeft de wijn"
+    ],
+    [
+     "De leiders in de tempel",
+     "vragen om een teken"
+    ]
+   ],
+   "exp": "Iedereen ziet een ander stukje van wat er gebeurt.",
+   "passage": {
+    "chapter": 2,
+    "from": 7,
+    "to": 18
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-johannes_2_kennen",
+   "kind": "Waar of onwaar",
+   "q": "Jezus weet wat er in mensen omgaat.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Daarom vertrouwt Hij zich niet zomaar aan iedereen toe.",
+   "passage": {
+    "chapter": 2,
+    "from": 24,
+    "to": 25
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "IJver voor Gods huis",
+   "body": "De leerlingen denken aan woorden uit Psalm 69. Daar zegt de dichter dat de ijver voor Gods huis hem verteert. IJver is een heel sterke inzet.",
+   "passages": [
+    {
+     "book": "Psalmen",
+     "chapter": 69,
+     "from": 10,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Jezus is bij een feest en komt op voor het huis van zijn Vader. Welke kant van Hem verrast je het meest?"
+  }
+ ]
+}

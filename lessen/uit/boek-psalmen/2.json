@@ -1,0 +1,298 @@
+{
+ "title": "Wie is de echte koning?",
+ "chapter": 2,
+ "book": "Psalmen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een lied over macht",
+   "body": "In deze psalm komen volken in opstand. Je hoort achter elkaar de rebellen, God, de koning en de dichter.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Gezalfde",
+     "value": "Iemand die met olie is aangewezen als koning"
+    },
+    {
+     "icon": "crowd",
+     "label": "Volken",
+     "value": "Andere landen met hun eigen koningen"
+    },
+    {
+     "icon": "mountain",
+     "label": "Sion",
+     "value": "De berg in Jeruzalem waar de koning regeert"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-psalmen_2_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is een gezalfde in deze psalm?",
+   "options": [
+    "Een koning die met olie is aangewezen",
+    "Een soldaat die gewond is geraakt",
+    "Een priester uit een vreemd land"
+   ],
+   "answer": 0,
+   "exp": "Zalven met olie hoorde bij het aanwijzen van een koning.",
+   "passage": {
+    "chapter": 2,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Psalm 2",
+   "scenes": [
+    {
+     "title": "De volken in opstand",
+     "ref": "Psalm 2:1-3",
+     "icon": "crowd",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De dichter begint verbaasd: waarom maken de volken zoveel lawaai? Hun plannen halen niets uit."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 2,
+        "to": 3
+       }
+      },
+      {
+       "k": "text",
+       "text": "De koningen willen loskomen van de HEER en zijn gezalfde. Zij zien dat gezag als boeien."
+      }
+     ]
+    },
+    {
+     "title": "God in de hemel",
+     "ref": "Psalm 2:4-6",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan verschuift het beeld naar boven. God zit in de hemel en raakt niet in paniek; Hij lacht om de opstand."
+      },
+      {
+       "k": "text",
+       "text": "Hij spreekt de koningen streng toe: Hij heeft zelf zijn koning aangesteld op Sion."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe reageert God op de plannen van de koningen?",
+       "options": [
+        "Hij is bang dat zij zullen winnen",
+        "Hij vraagt de koningen om hulp",
+        "Hij lacht erom en wijst zijn koning aan"
+       ],
+       "answer": 2,
+       "reply": "Wat op aarde groot lijkt, is voor God geen bedreiging."
+      }
+     ]
+    },
+    {
+     "title": "De koning vertelt",
+     "ref": "Psalm 2:7-9",
+     "icon": "scroll",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu neemt de koning zelf het woord. Hij vertelt wat de HEER tegen hem heeft gezegd."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 7,
+        "to": 8
+       }
+      },
+      {
+       "k": "text",
+       "text": "De koning krijgt macht tot aan de einden van de aarde. Met harde beelden staat er dat verzet wordt gebroken."
+      }
+     ]
+    },
+    {
+     "title": "Een waarschuwing",
+     "ref": "Psalm 2:10-12",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Tot slot spreekt de dichter de koningen aan: wees verstandig en dien de HEER met ontzag."
+      },
+      {
+       "k": "text",
+       "text": "Het lied eindigt niet met straf, maar met een uitnodiging. Gelukkig is wie bij Hem veiligheid zoekt."
+      },
+      {
+       "k": "ask",
+       "q": "Wat raadt de dichter de koningen aan?",
+       "options": [
+        "Een groter leger bij elkaar brengen",
+        "Verstandig worden en de HEER dienen",
+        "Ver weg vluchten naar een ander land"
+       ],
+       "answer": 1,
+       "reply": "Er is nog tijd om te veranderen. Daarom is het een waarschuwing."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-psalmen_2_volgorde",
+   "q": "Zet de stemmen van de psalm in de goede volgorde",
+   "items": [
+    "De volken komen in opstand",
+    "God spreekt vanuit de hemel",
+    "De koning vertelt Gods besluit",
+    "De koningen worden gewaarschuwd"
+   ],
+   "exp": "Van de opstand (1-3) naar de hemel (4-6), dan de koning (7-9) en de waarschuwing (10-12).",
+   "passage": {
+    "chapter": 2,
+    "from": 1,
+    "to": 12
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees de psalm en let steeds op wie er aan het woord is.",
+   "passages": [
+    {
+     "chapter": 2,
+     "from": 1,
+     "to": 12
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_2_boeien",
+   "kind": "Meerkeuze",
+   "q": "Waarom komen de koningen in opstand?",
+   "options": [
+    "Zij willen niet onder Gods gezag staan",
+    "Zij willen de tempel mooier maken",
+    "Zij hebben honger en zoeken graan"
+   ],
+   "answer": 0,
+   "exp": "Zij spreken over banden en touwen die zij willen afwerpen.",
+   "passage": {
+    "chapter": 2,
+    "from": 2,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_2_slot",
+   "kind": "Waar of onwaar",
+   "q": "De psalm laat de koningen geen enkele mogelijkheid meer om te veranderen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Zij krijgen juist de oproep om verstandig te zijn en de HEER te dienen.",
+   "passage": {
+    "chapter": 2,
+    "from": 10,
+    "to": 11
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_2_kern",
+   "kind": "Denkvraag",
+   "q": "Wat wil dit lied vooral zeggen?",
+   "options": [
+    "Wie ver weg woont, telt niet mee",
+    "Aardse macht staat niet boven God",
+    "Koningen moeten altijd met elkaar vechten"
+   ],
+   "answer": 1,
+   "exp": "Hoe groot het lawaai ook is, God en zijn koning houden stand.",
+   "passage": {
+    "chapter": 2,
+    "from": 4,
+    "to": 6
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-psalmen_2_koppel",
+   "pairs": [
+    [
+     "De volken",
+     "komen in opstand"
+    ],
+    [
+     "God in de hemel",
+     "lacht om hun plannen"
+    ],
+    [
+     "De koning",
+     "vertelt wat de HEER zei"
+    ]
+   ],
+   "exp": "Elke stem in het lied heeft een eigen rol.",
+   "passage": {
+    "chapter": 2,
+    "from": 1,
+    "to": 7
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Aangehaald in het Nieuwe Testament",
+   "body": "De eerste christenen bidden met woorden uit deze psalm. Zij zien de opstand van de machthebbers terug in wat er met Jezus gebeurde. Paulus haalt ook de woorden over de Zoon aan.",
+   "passages": [
+    {
+     "book": "Handelingen",
+     "chapter": 4,
+     "from": 25,
+     "to": 27
+    },
+    {
+     "book": "Handelingen",
+     "chapter": 13,
+     "from": 33,
+     "to": 33
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Welke macht lijkt in jouw ogen soms groter dan God?"
+  }
+ ]
+}

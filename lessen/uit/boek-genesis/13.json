@@ -1,0 +1,34 @@
+{"title":"Abram en Lot uit elkaar","chapter":13,"book":"Genesis","steps":[
+ {"t":"info","stage":"Context","title":"Terug uit Egypte","body":"Abram is uit Egypte vertrokken. Zijn neef Lot reist nog steeds met hem mee. Ze hebben allebei veel vee.","facts":[
+  {"icon":"people","label":"Lot","value":"De zoon van Abrams broer"},
+  {"icon":"grain","label":"Herders","value":"Zij zorgen voor het vee en zoeken gras en water"}]},
+ {"t":"mc","stage":"Context","id":"boek-genesis_13_context","kind":"Meerkeuze","q":"Wie is Lot?","options":["De zoon van Abram en Sarai","De zoon van Abrams broer","De koning van Egypte"],"answer":1,"exp":"Lot is de zoon van Haran, de broer van Abram. Hij reist met Abram mee.","passage":{"chapter":13,"from":1,"to":1}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Genesis 13","scenes":[
+  {"title":"Terug bij het altaar","ref":"Genesis 13:1-4","icon":"road","place":"Bethel","visual":"map","mapPlaces":["Ai","Egypte"],"beats":[
+   {"k":"text","text":"Abram is nu heel rijk, met vee, zilver en goud. Hij reist terug naar de streek bij Bethel."},
+   {"k":"text","text":"Daar staat het altaar dat hij eerder bouwde. Op die plek roept hij de HEER weer aan."}]},
+  {"title":"Ruzie","ref":"Genesis 13:5-9","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Abram en Lot hebben samen zoveel dieren dat het land te klein is. Hun herders krijgen ruzie."},
+   {"k":"text","text":"Abram wil geen ruzie in de familie. Hij stelt voor om uit elkaar te gaan."},
+   {"k":"verse","passage":{"chapter":13,"from":8,"to":9}},
+   {"k":"ask","q":"Wat biedt Abram aan Lot aan?","options":["Lot mag als eerste kiezen waar hij heen gaat","Lot moet terug naar Haran","Abram neemt al het beste land zelf"],"answer":0,"reply":"Abram is de oom, maar hij laat zijn neef voorgaan."}]},
+  {"title":"Lot kiest","ref":"Genesis 13:10-13","icon":"water","place":"Sodom","visual":"map","mapPlaces":["Jordaanvallei","Zoar"],"beats":[
+   {"k":"text","text":"Lot kijkt rond. De vlakte van de Jordaan heeft veel water en ziet er prachtig uit."},
+   {"k":"text","text":"Hij kiest die vlakte en trekt naar het oosten. Hij slaat zijn tenten op tot bij Sodom."},
+   {"k":"text","text":"De verteller voegt iets toe: de mensen van Sodom zijn slecht en zondigen zwaar tegen de HEER."},
+   {"k":"ask","q":"Wat ziet Lot niet als hij op het mooie land let?","options":["Dat er in de vlakte geen water is","Dat de mensen in Sodom slecht zijn","Dat Abram daar al woont"],"answer":1,"reply":"Het land ziet er goed uit, maar de buren zijn dat niet. De lezer krijgt alvast een waarschuwing."}]},
+  {"title":"De belofte opnieuw","ref":"Genesis 13:14-18","icon":"star","place":"Hebron","visual":"none","beats":[
+   {"k":"text","text":"Als Lot weg is, spreekt de HEER tegen Abram. Abram mag naar alle kanten kijken: al dat land zal voor hem en zijn nakomelingen zijn."},
+   {"k":"verse","passage":{"chapter":13,"from":16,"to":16}},
+   {"k":"text","text":"Abram gaat wonen bij de eiken van Mamre, bij Hebron. Ook daar bouwt hij een altaar voor de HEER."}]}]},
+ {"t":"map","stage":"Verhaallijn","title":"Twee richtingen","focus":["Bethel","Sodom","Hebron"],"notes":{"Bethel":"In deze streek gaan Abram en Lot uit elkaar (13:3).","Sodom":"Tot bij deze stad zet Lot zijn tenten op (13:12).","Hebron":"Hierbij gaat Abram wonen (13:18)."},"tasks":[
+  {"q":"Bij welke stad komt Lot terecht?","place":"Sodom","exp":"Lot zet zijn tenten op tot bij Sodom (13:12)."},
+  {"q":"Waar gaat Abram wonen?","place":"Hebron","exp":"Abram woont bij de eiken van Mamre, bij Hebron (13:18)."}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-genesis_13_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["De herders krijgen ruzie","Abram laat Lot kiezen","Lot trekt naar de Jordaanvlakte","God belooft Abram opnieuw het land"],"exp":"Eerst de ruzie (7), dan het voorstel (9), de keuze van Lot (11) en de belofte (14-15).","passage":{"chapter":13,"from":7,"to":15}},
+ {"t":"read","stage":"Lezen","wise":"Vergelijk hoe Lot kijkt met wat God daarna tegen Abram zegt over kijken.","passages":[{"chapter":13,"from":8,"to":18}]},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_13_ruzie","kind":"Meerkeuze","q":"Waardoor ontstaat de ruzie?","options":["Lot wil terug naar Egypte","Abram weigert een altaar te bouwen","Er is niet genoeg ruimte voor al het vee"],"answer":2,"exp":"Ze bezitten allebei zoveel dat ze niet samen kunnen wonen.","passage":{"chapter":13,"from":6,"to":7}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_13_kies","kind":"Denkvraag","q":"Waar let Lot vooral op bij zijn keuze?","options":["Op hoe goed en waterrijk het land eruitziet","Op waar God een altaar wil hebben","Op waar Abram het liefst wil wonen"],"answer":0,"exp":"De tekst vertelt wat Lot ziet: een vlakte met veel water.","passage":{"chapter":13,"from":10,"to":11}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_13_waar","kind":"Waar of onwaar","q":"Doordat Lot de vlakte kiest, raakt Abram Gods belofte kwijt.","options":["Waar","Onwaar"],"answer":1,"exp":"Juist na het vertrek van Lot herhaalt God de belofte van land en nakomelingen.","passage":{"chapter":13,"from":14,"to":15}},
+ {"t":"match","stage":"Begrip","id":"boek-genesis_13_koppel","pairs":[["Lot","kiest de vlakte van de Jordaan"],["Abram","woont bij Hebron"],["De herders","maken ruzie"]],"exp":"De herders (7), Lot (11) en Abram (18).","passage":{"chapter":13,"from":7,"to":18}},
+ {"t":"info","stage":"Verdieping","title":"Loslaten en ontvangen","body":"Abram hoeft niet te vechten om het beste stuk. Hij geeft Lot de eerste keus. Daarna zegt God dat Abram al het land mag zien als wat Hij hem zal geven."},
+ {"t":"reflect","stage":"Verdieping","q":"Abram laat de ander eerst kiezen om ruzie te stoppen. Wat vind jij daaraan mooi of lastig?"}]}

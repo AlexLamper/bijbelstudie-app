@@ -1,0 +1,329 @@
+{
+ "title": "Van gevangenis naar paleis",
+ "chapter": 41,
+ "book": "Genesis",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Twee jaar later",
+   "body": "Jozef zit nog steeds gevangen. De schenker is hem vergeten. Dan krijgt de farao, de koning van Egypte, twee dromen die niemand begrijpt.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Farao",
+     "value": "De koning van Egypte"
+    },
+    {
+     "icon": "water",
+     "label": "De rivier",
+     "value": "De Nijl, waar Egypte van leeft"
+    },
+    {
+     "icon": "grain",
+     "label": "Aar",
+     "value": "De top van een graanhalm, met de korrels"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-genesis_41_context",
+   "kind": "Meerkeuze",
+   "q": "Waar wachtte Jozef op na hoofdstuk 40?",
+   "options": [
+    "Dat zijn broers hem zouden kopen",
+    "Dat de bakker terug zou komen",
+    "Dat de schenker aan hem zou denken"
+   ],
+   "answer": 2,
+   "exp": "Jozef had de schenker gevraagd om over hem te vertellen, maar die vergat hem.",
+   "passage": {
+    "chapter": 41,
+    "from": 9,
+    "to": 13
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Genesis 41",
+   "scenes": [
+    {
+     "title": "De dromen van de farao",
+     "ref": "Genesis 41:1-8",
+     "icon": "question",
+     "place": "Nijl",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De farao droomt dat zeven vette koeien uit de rivier komen. Daarna komen zeven magere koeien. Die eten de vette op."
+      },
+      {
+       "k": "text",
+       "text": "Hij droomt ook dat zeven dunne aren zeven volle aren opslokken."
+      },
+      {
+       "k": "text",
+       "text": "De farao is onrustig. Hij roept alle tovenaars en wijzen, maar niemand kan de dromen uitleggen."
+      }
+     ]
+    },
+    {
+     "title": "De schenker weet het weer",
+     "ref": "Genesis 41:9-16",
+     "icon": "people",
+     "place": "Egypte",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu denkt de schenker aan Jozef, die in de gevangenis zijn droom goed uitlegde."
+      },
+      {
+       "k": "text",
+       "text": "Jozef wordt snel gehaald. Hij scheert zich, trekt andere kleren aan en komt bij de farao. Die heeft gehoord dat Jozef dromen kan uitleggen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 41,
+        "from": 16,
+        "to": 16
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat zegt Jozef als de farao hem om uitleg vraagt?",
+       "options": [
+        "Dat niet hij het kan, maar God antwoord zal geven",
+        "Dat hij eerst vrij wil komen",
+        "Dat de tovenaars het beter weten"
+       ],
+       "answer": 0,
+       "reply": "Jozef neemt de eer niet zelf. Hij wijst de machtige koning op God."
+      }
+     ]
+    },
+    {
+     "title": "Zeven en zeven",
+     "ref": "Genesis 41:25-36",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jozef zegt: de twee dromen betekenen hetzelfde. God laat de farao zien wat Hij gaat doen."
+      },
+      {
+       "k": "text",
+       "text": "Er komen zeven jaren met veel eten. Daarna komen zeven jaren met zware honger."
+      },
+      {
+       "k": "text",
+       "text": "Jozef geeft ook raad: kies een wijze man, en sla in de goede jaren een vijfde van de oogst op."
+      },
+      {
+       "k": "ask",
+       "q": "Waarvoor is het opgeslagen koren bedoeld?",
+       "options": [
+        "Om aan andere koningen te geven",
+        "Voor de jaren van honger",
+        "Voor een groot feest van de farao"
+       ],
+       "answer": 1,
+       "reply": "Door in de goede jaren te bewaren, gaat het land in de slechte jaren niet ten onder."
+      }
+     ]
+    },
+    {
+     "title": "Onderkoning",
+     "ref": "Genesis 41:37-46",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De farao ziet dat Gods Geest in Jozef is. Niemand is zo wijs als hij."
+      },
+      {
+       "k": "text",
+       "text": "Jozef krijgt de leiding over heel Egypte. Alleen de farao staat boven hem. Hij krijgt de ring van de farao, mooie kleren, een gouden ketting en een wagen."
+      },
+      {
+       "k": "text",
+       "text": "Hij krijgt een Egyptische naam en trouwt met Asnath. Jozef is dan dertig jaar."
+      }
+     ]
+    },
+    {
+     "title": "Overvloed en honger",
+     "ref": "Genesis 41:47-57",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "In de goede jaren slaat Jozef enorm veel koren op. Hij krijgt twee zonen: Manasse en Efraïm."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 41,
+        "from": 52,
+        "to": 52
+       }
+      },
+      {
+       "k": "text",
+       "text": "Dan begint de honger. Jozef opent de voorraden. Uit alle landen komen mensen naar Egypte om koren te kopen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-genesis_41_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "De farao droomt",
+    "De schenker noemt Jozef",
+    "Jozef legt de dromen uit",
+    "De hongersnood begint"
+   ],
+   "exp": "Eerst de dromen (1-7), dan de schenker (9-13), de uitleg (25-32) en later de honger (54).",
+   "passage": {
+    "chapter": 41,
+    "from": 1,
+    "to": 54
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op hoe Jozef en de farao over God spreken.",
+   "passages": [
+    {
+     "chapter": 41,
+     "from": 14,
+     "to": 16
+    },
+    {
+     "chapter": 41,
+     "from": 25,
+     "to": 32
+    },
+    {
+     "chapter": 41,
+     "from": 38,
+     "to": 40
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_41_twee",
+   "kind": "Meerkeuze",
+   "q": "Wat betekent het dat de farao twee keer droomt?",
+   "options": [
+    "Dat de eerste droom niet klopte",
+    "Dat er twee koningen komen",
+    "Dat God dit vast heeft besloten en het snel doet"
+   ],
+   "answer": 2,
+   "exp": "Jozef zegt dat de herhaling laat zien dat de zaak vaststaat (41:32).",
+   "passage": {
+    "chapter": 41,
+    "from": 32,
+    "to": 32
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-genesis_41_koppel",
+   "pairs": [
+    [
+     "Zeven vette koeien",
+     "jaren van overvloed"
+    ],
+    [
+     "Zeven magere koeien",
+     "jaren van honger"
+    ],
+    [
+     "De ring van de farao",
+     "macht voor Jozef"
+    ]
+   ],
+   "exp": "De koeien staan voor jaren (26-27). Met de ring krijgt Jozef gezag (42).",
+   "passage": {
+    "chapter": 41,
+    "from": 26,
+    "to": 42
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_41_waar",
+   "kind": "Waar of onwaar",
+   "q": "Jozef legt de dromen uit en geeft ook raad over wat de farao moet doen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Na de uitleg stelt Jozef voor om koren op te slaan (41:33-36).",
+   "passage": {
+    "chapter": 41,
+    "from": 33,
+    "to": 36
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_41_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom kiest de farao juist Jozef?",
+   "options": [
+    "De farao ziet dat God hem wijsheid geeft",
+    "Jozef is van koninklijke familie",
+    "De schenker eist dat als beloning"
+   ],
+   "answer": 0,
+   "exp": "De farao zegt dat Gods Geest in Jozef is en dat niemand zo verstandig is (41:38-39).",
+   "passage": {
+    "chapter": 41,
+    "from": 38,
+    "to": 39
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Namen die iets vertellen",
+   "body": "De namen van Jozefs zonen kijken terug. Bij Manasse zegt hij dat God hem zijn moeite heeft laten vergeten. Bij Efraïm zegt hij dat God hem vruchtbaar maakte in het land waar hij leed. Later worden hun nakomelingen twee stammen van Israël."
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Eten voor de volken",
+   "body": "God beloofde Abraham dat door zijn familie de volken gezegend zouden worden. Hier krijgen mensen uit veel landen brood, door een achterkleinzoon van Abraham. Sommige lezers zien daarin iets van die belofte."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Als Jozef ineens macht krijgt, gebruikt hij die om voor de slechte jaren te zorgen. Wat doe jij met wat je nu over hebt?"
+  }
+ ]
+}

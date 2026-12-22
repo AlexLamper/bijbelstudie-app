@@ -1,0 +1,310 @@
+{
+ "title": "De goede Herder",
+ "chapter": 10,
+ "book": "Johannes",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een beeld van het platteland",
+   "body": "Jezus spreekt na de genezing van de blinde door over herders en schapen. Zijn luisteraars kenden dat beeld goed.",
+   "facts": [
+    {
+     "icon": "house",
+     "label": "Stal",
+     "value": "Een ommuurde plek waar schapen 's nachts veilig waren"
+    },
+    {
+     "icon": "people",
+     "label": "Huurling",
+     "value": "Iemand die voor loon op schapen past die niet van hem zijn"
+    },
+    {
+     "icon": "calendar",
+     "label": "Winterfeest",
+     "value": "Feest om te vieren dat de tempel opnieuw werd ingewijd"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-johannes_10_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is een huurling?",
+   "options": [
+    "De eigenaar van de schapen",
+    "Iemand die voor loon op de schapen past",
+    "Een dief die schapen verkoopt"
+   ],
+   "answer": 1,
+   "exp": "Een huurling doet het werk voor geld. De schapen zijn niet van hem.",
+   "passage": {
+    "chapter": 10,
+    "from": 12,
+    "to": 13
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Johannes 10",
+   "scenes": [
+    {
+     "title": "De stem van de herder",
+     "ref": "Johannes 10:1-6",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus zegt: een dief klimt over de muur, maar de herder komt door de deur."
+      },
+      {
+       "k": "text",
+       "text": "De herder roept zijn schapen bij hun naam. Ze volgen hem, omdat ze zijn stem kennen. Een vreemde volgen ze niet."
+      },
+      {
+       "k": "text",
+       "text": "De luisteraars begrijpen het beeld niet. Daarom legt Jezus het uit."
+      }
+     ]
+    },
+    {
+     "title": "De deur en de herder",
+     "ref": "Johannes 10:7-21",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus noemt zichzelf de deur: wie door Hem binnengaat, wordt gered. Hij komt om leven te geven, en overvloed."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 10,
+        "from": 11,
+        "to": 11
+       }
+      },
+      {
+       "k": "text",
+       "text": "Een huurling vlucht als de wolf komt. Jezus kent de zijnen en geeft zijn leven voor hen. Niemand pakt het Hem af, Hij geeft het zelf."
+      },
+      {
+       "k": "ask",
+       "q": "Wat onderscheidt de goede herder van de huurling?",
+       "options": [
+        "Hij geeft zijn leven voor de schapen",
+        "Hij heeft de grootste kudde",
+        "Hij werkt alleen overdag"
+       ],
+       "answer": 0,
+       "reply": "De huurling denkt aan zichzelf. De herder blijft, ook als het gevaarlijk is."
+      },
+      {
+       "k": "text",
+       "text": "Hij spreekt ook over andere schapen. Samen worden ze een kudde met een herder. Weer zijn de meningen verdeeld."
+      }
+     ]
+    },
+    {
+     "title": "Bent U de Christus?",
+     "ref": "Johannes 10:22-30",
+     "icon": "question",
+     "place": "Jeruzalem",
+     "visual": "photo",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het is winter. In de tempel vragen de leiders of Jezus nu duidelijk wil zeggen of Hij de Christus is."
+      },
+      {
+       "k": "text",
+       "text": "Jezus zegt dat zijn werken dat al laten zien. Zijn schapen horen zijn stem. Hij geeft hun eeuwig leven en niemand rukt ze uit zijn hand."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 10,
+        "from": 30,
+        "to": 30
+       }
+      }
+     ]
+    },
+    {
+     "title": "Stenen en geloof",
+     "ref": "Johannes 10:31-42",
+     "icon": "warning",
+     "place": "Jordaan",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ze willen Hem stenigen voor godslastering, dat is God beledigen. Volgens hen maakt een mens zich tot God."
+      },
+      {
+       "k": "text",
+       "text": "Jezus zegt: geloof dan de werken die Ik doe. Zij willen Hem grijpen, maar Hij ontkomt."
+      },
+      {
+       "k": "text",
+       "text": "Hij gaat naar de overkant van de Jordaan. Daar komen veel mensen tot geloof."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom willen de leiders Hem stenigen?",
+       "options": [
+        "Omdat Hij een schaap gestolen heeft",
+        "Omdat Hij zich volgens hen tot God maakt",
+        "Omdat Hij het feest verstoort"
+       ],
+       "answer": 1,
+       "reply": "Ze noemen zelf de reden: niet om een goed werk, maar om wat Hij over zichzelf zegt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-johannes_10_volgorde",
+   "q": "Zet de stappen van Johannes 10 in de goede volgorde",
+   "items": [
+    "Een herder kent en roept zijn schapen",
+    "Jezus noemt zich de goede Herder",
+    "De leiders vragen of Hij de Christus is",
+    "Jezus gaat over de Jordaan"
+   ],
+   "exp": "Eerst het beeld, dan de uitleg, daarna het gesprek in de tempel.",
+   "passage": {
+    "chapter": 10,
+    "from": 1,
+    "to": 42
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op alles wat de herder voor de schapen doet.",
+   "passages": [
+    {
+     "chapter": 10,
+     "from": 7,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-johannes_10_stem",
+   "kind": "Meerkeuze",
+   "q": "Waarom volgen de schapen de herder?",
+   "options": [
+    "Ze kennen zijn stem",
+    "Hij jaagt hen op",
+    "Ze zoeken een nieuwe stal"
+   ],
+   "answer": 0,
+   "exp": "Ze herkennen hem. Een vreemde stem vertrouwen ze niet.",
+   "passage": {
+    "chapter": 10,
+    "from": 4,
+    "to": 5
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-johannes_10_leven",
+   "kind": "Waar of onwaar",
+   "q": "Jezus zegt dat zijn leven Hem tegen zijn wil wordt afgenomen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij zegt juist dat Hij het zelf geeft en weer kan nemen.",
+   "passage": {
+    "chapter": 10,
+    "from": 18,
+    "to": 18
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-johannes_10_denk",
+   "kind": "Denkvraag",
+   "q": "Wat wil het beeld van de herder vooral zeggen?",
+   "options": [
+    "Jezus kent de zijnen en zorgt voor hen",
+    "Iedereen moet schapen gaan houden",
+    "Men moet uit de stad weggaan"
+   ],
+   "answer": 0,
+   "exp": "De herder kent, leidt, beschermt en geeft zijn leven.",
+   "passage": {
+    "chapter": 10,
+    "from": 14,
+    "to": 15
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-johannes_10_koppel",
+   "pairs": [
+    [
+     "De dief",
+     "komt om te stelen"
+    ],
+    [
+     "De huurling",
+     "vlucht voor de wolf"
+    ],
+    [
+     "De goede herder",
+     "geeft zijn leven"
+    ]
+   ],
+   "exp": "Jezus zet deze drie tegenover elkaar.",
+   "passage": {
+    "chapter": 10,
+    "from": 10,
+    "to": 13
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "God als herder",
+   "body": "In het Oude Testament wordt God vaak de herder van zijn volk genoemd. Ezechiël klaagt over slechte herders en zegt dat God zelf zijn schapen zal zoeken. Veel lezers horen dat hier terug.",
+   "passages": [
+    {
+     "book": "Psalmen",
+     "chapter": 23,
+     "from": 1,
+     "to": 2
+    },
+    {
+     "book": "Ezechiël",
+     "chapter": 34,
+     "from": 11,
+     "to": 12
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Schapen herkennen de stem van hun herder. Naar welke stemmen luister jij het meest?"
+  }
+ ]
+}

@@ -1,0 +1,315 @@
+{
+ "title": "Juda en Tamar",
+ "chapter": 38,
+ "book": "Genesis",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Even weg van Jozef",
+   "body": "In hoofdstuk 37 is Jozef verkocht en naar Egypte gebracht. Het verhaal stopt nu even bij zijn broer Juda. Het is een moeilijk hoofdstuk, over dood, onrecht en seksualiteit.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Juda",
+     "value": "Een van de zonen van Jakob"
+    },
+    {
+     "icon": "family",
+     "label": "Tamar",
+     "value": "De schoondochter van Juda"
+    },
+    {
+     "icon": "warning",
+     "label": "Weduwe",
+     "value": "Een vrouw van wie de man is overleden"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-genesis_38_context",
+   "kind": "Meerkeuze",
+   "q": "Over wie gaat dit hoofdstuk vooral?",
+   "options": [
+    "Over Jozef en zijn heer in Egypte",
+    "Over Jakob en zijn broer Ezau",
+    "Over Juda en zijn schoondochter Tamar"
+   ],
+   "answer": 2,
+   "exp": "Het verhaal over Jozef pauzeert even. Nu staan Juda en Tamar in het midden.",
+   "passage": {
+    "chapter": 38,
+    "from": 1,
+    "to": 6
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Genesis 38",
+   "scenes": [
+    {
+     "title": "Juda gaat zijn eigen weg",
+     "ref": "Genesis 38:1-7",
+     "icon": "road",
+     "place": "Adullam",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Juda gaat bij zijn broers weg en komt bij een man uit Adullam, Hira. Hij trouwt met de dochter van de Kanaäniet Sua."
+      },
+      {
+       "k": "text",
+       "text": "Ze krijgen drie zonen: Er, Onan en Sela. Juda kiest voor Er een vrouw: Tamar."
+      },
+      {
+       "k": "text",
+       "text": "Er doet wat kwaad is in de ogen van de HEER, en de HEER laat hem sterven."
+      }
+     ]
+    },
+    {
+     "title": "Geen kind voor Tamar",
+     "ref": "Genesis 38:8-11",
+     "icon": "family",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Tamar blijft achter zonder kinderen. Onan moet met haar trouwen, zodat er toch een kind komt dat de naam van zijn broer voortzet."
+      },
+      {
+       "k": "text",
+       "text": "Onan wil dat niet: het kind zou niet als het zijne tellen. Hij zorgt ervoor dat Tamar niet zwanger wordt. Dat is kwaad in Gods ogen en ook hij sterft."
+      },
+      {
+       "k": "text",
+       "text": "Juda stuurt Tamar terug naar haar vader. Ze moet wachten tot Sela groot is. Maar Juda is bang dat Sela ook zal sterven."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom laat Juda Tamar wachten?",
+       "options": [
+        "Hij is bang dat ook Sela zal sterven",
+        "Haar vader wil haar niet laten gaan",
+        "Sela is al met een ander getrouwd"
+       ],
+       "answer": 0,
+       "reply": "Juda zegt dat ze moet wachten, maar uit angst houdt hij zijn jongste zoon bij haar weg."
+      }
+     ]
+    },
+    {
+     "title": "Het pand",
+     "ref": "Genesis 38:12-23",
+     "icon": "hand",
+     "place": "Timnah",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jaren later is de vrouw van Juda gestorven. Juda gaat naar Timna, waar zijn schapen geschoren worden. Tamar ziet dat Sela groot is, maar zij is niet aan hem gegeven."
+      },
+      {
+       "k": "text",
+       "text": "Ze doet haar weduwekleren uit, bedekt zich met een sluier en gaat langs de weg zitten. Juda herkent haar niet en denkt dat ze een prostituee is."
+      },
+      {
+       "k": "text",
+       "text": "Hij belooft haar een geitenbokje. Als pand, een borg tot hij betaalt, vraagt zij zijn zegelring, zijn snoer en zijn staf. Ze wordt zwanger van hem."
+      },
+      {
+       "k": "text",
+       "text": "Later stuurt Juda het bokje, maar de vrouw is nergens te vinden."
+      },
+      {
+       "k": "ask",
+       "q": "Wat houdt Tamar van Juda bij zich?",
+       "options": [
+        "Een geitenbokje uit zijn kudde",
+        "Zijn zegelring, snoer en staf",
+        "Een zak zilver"
+       ],
+       "answer": 1,
+       "reply": "Het bokje komt nooit bij haar aan. De ring, het snoer en de staf heeft ze nog."
+      }
+     ]
+    },
+    {
+     "title": "Wie is de vader?",
+     "ref": "Genesis 38:24-30",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Na drie maanden hoort Juda dat Tamar zwanger is. Hij wil dat ze verbrand wordt."
+      },
+      {
+       "k": "text",
+       "text": "Dan stuurt Tamar hem de ring, het snoer en de staf, met de vraag of hij ze herkent. De vader is de man van wie die dingen zijn."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 38,
+        "from": 26,
+        "to": 26
+       }
+      },
+      {
+       "k": "text",
+       "text": "Tamar krijgt een tweeling: Perez en Zera."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-genesis_38_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Er en Onan sterven",
+    "Tamar wacht bij haar vader",
+    "Juda geeft zijn ring als pand",
+    "Juda herkent zijn eigen spullen"
+   ],
+   "exp": "Eerst sterven de twee zonen (7-10), dan wacht Tamar (11), daarna het pand (18) en als laatste de herkenning (26).",
+   "passage": {
+    "chapter": 38,
+    "from": 6,
+    "to": 26
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op hoe Juda eerst oordeelt, en wat hij zegt als hij zijn eigen spullen ziet.",
+   "passages": [
+    {
+     "chapter": 38,
+     "from": 12,
+     "to": 18
+    },
+    {
+     "chapter": 38,
+     "from": 24,
+     "to": 26
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_38_recht",
+   "kind": "Meerkeuze",
+   "q": "Wat geeft Juda uiteindelijk toe?",
+   "options": [
+    "Dat Tamar gestraft moet worden",
+    "Dat hij de spullen nooit eerder zag",
+    "Dat zij meer in haar recht staat dan hij"
+   ],
+   "answer": 2,
+   "exp": "Juda had haar Sela niet gegeven. Hij erkent dat hij zelf fout zat (38:26).",
+   "passage": {
+    "chapter": 38,
+    "from": 26,
+    "to": 26
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_38_waar",
+   "kind": "Waar of onwaar",
+   "q": "Juda houdt zich aan zijn belofte en geeft Tamar aan Sela.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Sela wordt groot, maar Tamar wordt niet aan hem gegeven (38:14).",
+   "passage": {
+    "chapter": 38,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-genesis_38_koppel",
+   "pairs": [
+    [
+     "Hira",
+     "vriend van Juda uit Adullam"
+    ],
+    [
+     "Onan",
+     "wil zijn broer geen nageslacht geven"
+    ],
+    [
+     "Perez",
+     "een van de tweeling van Tamar"
+    ]
+   ],
+   "exp": "Hira is de vriend (1, 12), Onan weigert (9) en Perez is een van de tweeling (29).",
+   "passage": {
+    "chapter": 38,
+    "from": 1,
+    "to": 30
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-genesis_38_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom is het pand zo belangrijk in het verhaal?",
+   "options": [
+    "Het bewijst wie de vader van het kind is",
+    "Het betaalt de schapenscheerders",
+    "Het maakt Sela tot erfgenaam"
+   ],
+   "answer": 0,
+   "exp": "De ring, het snoer en de staf zijn van Juda. Zo kan hij niet ontkennen wat er gebeurd is (38:25-26).",
+   "passage": {
+    "chapter": 38,
+    "from": 25,
+    "to": 26
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Trouwen met de vrouw van je broer",
+   "body": "In die tijd kon een broer trouwen met de weduwe van zijn overleden broer. Een kind uit dat huwelijk hield de naam en het erfdeel van de overledene in stand. Voor de weduwe betekende het ook zorg en een toekomst."
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Tamar in de stamboom",
+   "body": "Het Nieuwe Testament begint met een stamboom van Jezus. Daarin staan Juda, Tamar en hun zoon Perez. Juist dit moeilijke verhaal hoort bij die familielijn.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 1,
+     "from": 3,
+     "to": 3
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Juda oordeelt snel over Tamar en ontdekt dan zijn eigen fout. Wanneer is het voor jou moeilijk om toe te geven dat je fout zat?"
+  }
+ ]
+}

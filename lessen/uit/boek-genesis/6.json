@@ -1,0 +1,30 @@
+{"title":"Noach bouwt een ark","chapter":6,"book":"Genesis","steps":[
+ {"t":"info","stage":"Context","title":"Het gaat mis","body":"Er komen steeds meer mensen. Tegelijk neemt het kwaad toe. Dit hoofdstuk begint het verhaal van de zondvloed: een grote overstroming.","facts":[{"icon":"water","label":"Zondvloed","value":"De grote watervloed uit het verhaal van Noach"},{"icon":"house","label":"Ark","value":"Een groot schip in de vorm van een kist"},{"icon":"hand","label":"Verbond","value":"Een plechtige afspraak met beloften"}]},
+ {"t":"mc","stage":"Context","id":"boek-genesis_6_context","kind":"Meerkeuze","q":"Wat is een verbond?","options":["Een plechtige afspraak met beloften","Een houten schip","Een lijst van namen"],"answer":0,"exp":"God noemt een verbond met Noach (6:18).","passage":{"chapter":6,"from":18,"to":18}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Genesis 6","scenes":[
+  {"title":"Het kwaad groeit","ref":"Genesis 6:1-7","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Zonen van God nemen dochters van mensen tot vrouw. Wie die zonen zijn, leggen uitleggers verschillend uit. Er zijn in die tijd ook reuzen."},
+   {"k":"text","text":"De HEER ziet dat het kwaad van de mensen groot is en dat hun gedachten steeds op het kwade gericht zijn."},
+   {"k":"verse","passage":{"chapter":6,"from":6,"to":6}},
+   {"k":"text","text":"Het doet Hem pijn. Hij zegt dat Hij de mensen van de aarde zal wegvagen, en ook de dieren."},
+   {"k":"ask","q":"Hoe reageert God op het kwaad van de mensen?","options":["Het laat Hem onverschillig","Het doet Hem pijn in zijn hart","Hij merkt het niet op"],"answer":1,"reply":"Er staat dat het Hem smartte. Het kwaad raakt God (6:6)."}]},
+  {"title":"Noach is anders","ref":"Genesis 6:8-12","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Een man vindt genade bij de HEER: Noach. Genade is goedheid die iemand krijgt."},
+   {"k":"verse","passage":{"chapter":6,"from":9,"to":9}},
+   {"k":"text","text":"Om hem heen is de aarde bedorven en vol geweld."}]},
+  {"title":"Bouw een ark","ref":"Genesis 6:13-17","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God vertelt Noach dat Hij een vloed zal brengen. Noach moet een ark van hout maken."},
+   {"k":"text","text":"God geeft de maten. Er komen kamers, drie verdiepingen, een deur en een opening voor licht. Met pek wordt de ark waterdicht gemaakt."}]},
+  {"title":"Wie gaan mee","ref":"Genesis 6:18-22","icon":"family","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God belooft een verbond met Noach. Hij mag in de ark met zijn vrouw, zijn zonen en hun vrouwen."},
+   {"k":"text","text":"Ook van de dieren komen er paren mee, mannetje en vrouwtje, om in leven te blijven. Noach moet voedsel verzamelen. Hij doet alles wat God zegt."},
+   {"k":"ask","q":"Waarom gaan de dieren mee in de ark?","options":["Om in leven te blijven","Om de ark te trekken","Om verkocht te worden"],"answer":0,"reply":"God wil het leven bewaren door de vloed heen (6:19-20)."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-genesis_6_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Het kwaad op aarde neemt toe","Noach vindt genade","God geeft opdracht voor de ark","Noach doet wat God zegt"],"exp":"Kwaad (5), genade (8), de ark (14) en gehoorzaamheid (22).","passage":{"chapter":6,"from":5,"to":22}},
+ {"t":"read","stage":"Lezen","wise":"Let op wat er over de aarde en wat er over Noach gezegd wordt.","passages":[{"chapter":6,"from":5,"to":22}]},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_6_noach","kind":"Meerkeuze","q":"Hoe wordt Noach beschreven?","options":["Als een sterke soldaat","Als rechtvaardig en levend met God","Als een rijke koopman"],"answer":1,"exp":"Hij was rechtvaardig en wandelde met God (6:9).","passage":{"chapter":6,"from":9,"to":9}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_6_doen","kind":"Denkvraag","q":"Wat laat het slot van dit hoofdstuk over Noach zien?","options":["Hij vertrouwt God en handelt ernaar","Hij wacht tot hij de vloed ziet","Hij laat het bouwen aan anderen over"],"answer":0,"exp":"Hij doet alles zoals God het zei, nog voor er water is (6:22).","passage":{"chapter":6,"from":22,"to":22}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_6_alleen","kind":"Waar of onwaar","q":"Alleen Noach gaat de ark in, zonder familie.","options":["Waar","Onwaar"],"answer":1,"exp":"Zijn vrouw, zonen en schoondochters gaan mee (6:18).","passage":{"chapter":6,"from":18,"to":18}},
+ {"t":"match","stage":"Begrip","id":"boek-genesis_6_koppel","pairs":[["De aarde","vol geweld"],["Noach","vindt genade"],["De ark","waterdicht gemaakt met pek"]],"exp":"Zo staat het in het hoofdstuk (6:8, 11 en 14).","passage":{"chapter":6,"from":8,"to":14}},
+ {"t":"info","stage":"Verdieping","title":"Geloof dat bouwt","body":"De brief aan de Hebreeën noemt Noach als voorbeeld van geloof. Hij werd gewaarschuwd voor iets wat nog niet te zien was en bouwde toch de ark.","passages":[{"book":"Hebreeën","chapter":11,"from":7,"to":7}]},
+ {"t":"reflect","stage":"Verdieping","q":"Noach leeft anders dan de mensen om hem heen. Wanneer vind jij het moeilijk om je eigen weg te gaan?"}
+]}

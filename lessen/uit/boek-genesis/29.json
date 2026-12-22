@@ -1,0 +1,32 @@
+{"title":"Lea en Rachel","chapter":29,"book":"Genesis","steps":[
+ {"t":"info","stage":"Context","title":"Aangekomen bij familie","body":"Na de droom in Bethel reist Jakob verder naar het oosten. Hij zoekt de familie van zijn moeder.","facts":[
+  {"icon":"family","label":"Laban","value":"De oom van Jakob, broer van Rebekka"},
+  {"icon":"people","label":"Lea en Rachel","value":"De twee dochters van Laban; Lea is de oudste"},
+  {"icon":"water","label":"De put","value":"De plek waar herders hun schapen laten drinken"}]},
+ {"t":"mc","stage":"Context","id":"boek-genesis_29_context","kind":"Meerkeuze","q":"Wie van de twee zussen is de oudste?","options":["Rachel","Lea","Ze zijn een tweeling"],"answer":1,"exp":"Lea is de oudste en Rachel de jongste. Dat wordt straks belangrijk.","passage":{"chapter":29,"from":16,"to":16}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Genesis 29","scenes":[
+  {"title":"Bij de put","ref":"Genesis 29:1-14","icon":"water","place":"Haran","visual":"none","beats":[
+   {"k":"text","text":"Jakob komt bij een put in het veld. Er ligt een grote steen op. De herders daar komen uit Haran en kennen Laban."},
+   {"k":"text","text":"Dan komt Rachel eraan met de schapen van haar vader. Jakob rolt de steen weg en geeft de dieren water."},
+   {"k":"text","text":"Hij vertelt wie hij is en huilt. Rachel rent naar huis. Laban haalt hem binnen als familie."}]},
+  {"title":"Zeven jaar werken","ref":"Genesis 29:15-20","icon":"calendar","place":"Haran","visual":"none","beats":[
+   {"k":"text","text":"Laban vraagt welk loon Jakob wil. Jakob houdt van Rachel. Hij biedt aan zeven jaar te werken om met haar te trouwen."},
+   {"k":"verse","passage":{"chapter":29,"from":20,"to":20}},
+   {"k":"ask","q":"Waarom lijken de jaren voor Jakob zo kort?","options":["Omdat hij veel van Rachel houdt","Omdat hij weinig hoeft te doen","Omdat Laban de tijd verkort"],"answer":0,"reply":"Zijn liefde maakt het lange wachten draaglijk."}]},
+  {"title":"De bedrieger bedrogen","ref":"Genesis 29:21-30","icon":"warning","place":"Haran","visual":"none","beats":[
+   {"k":"text","text":"Laban geeft een bruiloftsmaal. Maar in de avond brengt hij niet Rachel, maar Lea bij Jakob."},
+   {"k":"text","text":"Pas in de morgen ziet Jakob dat het Lea is. Hij verwijt Laban dat die hem bedrogen heeft."},
+   {"k":"text","text":"Laban zegt dat de jongste hier niet voor de oudste mag trouwen. Na de feestweek krijgt Jakob ook Rachel, en hij werkt nog eens zeven jaar."},
+   {"k":"ask","q":"Wat is de uitleg van Laban?","options":["Rachel wilde zelf niet trouwen","De jongste mag niet voor de oudste trouwen","Jakob had niet lang genoeg gewerkt"],"answer":1,"reply":"Jakob nam de plaats van zijn oudere broer in. Nu krijgt hij zelf een oudere zus in plaats van de jongste."}]},
+  {"title":"God ziet Lea","ref":"Genesis 29:31-35","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Jakob houdt meer van Rachel dan van Lea. De HEER ziet dat Lea minder geliefd is en geeft haar kinderen. Rachel krijgt er geen."},
+   {"k":"text","text":"Lea krijgt vier zonen: Ruben, Simeon, Levi en Juda. Bij de eerste drie hoopt ze dat haar man nu van haar zal houden."},
+   {"k":"text","text":"Bij de vierde, Juda, klinkt het anders: nu wil ze de HEER prijzen."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-genesis_29_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Jakob ontmoet Rachel bij de put","Jakob werkt zeven jaar om Rachel","Laban geeft Lea aan Jakob","Lea krijgt vier zonen"],"exp":"Eerst de put (9-10), dan het werk (20), het bedrog (23) en de zonen (32-35).","passage":{"chapter":29,"from":9,"to":35}},
+ {"t":"read","stage":"Lezen","wise":"Let op de namen die Lea haar zonen geeft, en wat ze daarbij zegt.","passages":[{"chapter":29,"from":15,"to":35}]},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_29_lea","kind":"Meerkeuze","q":"Wat doet de HEER voor Lea?","options":["Hij brengt haar terug naar haar vader","Hij ziet haar verdriet en geeft haar kinderen","Hij laat Jakob nog zeven jaar werken"],"answer":1,"exp":"De HEER ziet dat Lea minder geliefd is, en zij krijgt zonen (29:31-35).","passage":{"chapter":29,"from":31,"to":32}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_29_spiegel","kind":"Denkvraag","q":"Waarom doet het bedrog van Laban aan hoofdstuk 27 denken?","options":["Nu wordt Jakob zelf misleid over wie hij voor zich heeft","Nu verkoopt Jakob weer een maaltijd aan iemand","Nu krijgt Jakob weer een droom over een trap"],"answer":0,"exp":"Jakob deed zich voor als zijn oudere broer. Nu krijgt hij de oudere zus in plaats van de jongste.","passage":{"chapter":29,"from":25,"to":26}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_29_waar","kind":"Waar of onwaar","q":"Na het bedrog krijgt Jakob Rachel niet meer.","options":["Waar","Onwaar"],"answer":1,"exp":"Jakob krijgt Rachel toch, na de week van Lea, en werkt daarna nog zeven jaar (29:28-30).","passage":{"chapter":29,"from":28,"to":30}},
+ {"t":"match","stage":"Begrip","id":"boek-genesis_29_koppel","pairs":[["Rachel","komt met de schapen"],["Laban","geeft een bruiloftsmaal"],["Juda","vierde zoon van Lea"]],"exp":"Dit staat in de verzen 9, 22 en 35.","passage":{"chapter":29,"from":9,"to":35}},
+ {"t":"info","stage":"Verdieping","title":"Juda, zoon van Lea","body":"Uit Juda komt later koning David. Het Nieuwe Testament noemt Juda ook in de stamboom van Jezus. De vrouw die minder geliefd was, krijgt zo een belangrijke plaats in het verhaal.","passages":[{"book":"Mattheüs","chapter":1,"from":2,"to":3}]},
+ {"t":"reflect","stage":"Verdieping","q":"Lea verlangt ernaar geliefd te worden, en God ziet haar. Wat betekent het voor jou om gezien te worden?"}]}

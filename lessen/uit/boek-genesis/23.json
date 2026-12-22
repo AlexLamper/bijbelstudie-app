@@ -1,0 +1,31 @@
+{"title":"Een graf in Kanaän","chapter":23,"book":"Genesis","steps":[
+ {"t":"info","stage":"Context","title":"Na de berg","body":"Izak is op de berg gespaard en God heeft zijn belofte herhaald. Nu sterft Sara. Abraham heeft in Kanaän nog geen eigen stuk grond om haar te begraven.","facts":[
+  {"icon":"people","label":"Hethieten","value":"De mensen die daar wonen, ook de zonen van Heth genoemd"},
+  {"icon":"mountain","label":"Spelonk","value":"Een grot, die als graf gebruikt kan worden"},
+  {"icon":"scroll","label":"Sikkel","value":"Een gewicht; hiermee werd zilver afgewogen"}]},
+ {"t":"mc","stage":"Context","id":"boek-genesis_23_context","kind":"Meerkeuze","q":"Wat had God aan Abraham beloofd over Kanaän?","options":["Dat zijn nakomelingen dit land zouden krijgen","Dat hij er nooit zou wonen","Dat het van de Hethieten zou blijven"],"answer":0,"exp":"God beloofde het land aan Abraham en zijn nakomelingen.","passage":{"chapter":17,"from":8,"to":8}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Genesis 23","scenes":[
+  {"title":"Rouw om Sara","ref":"Genesis 23:1-2","icon":"heart","place":"Hebron","visual":"map","mapPlaces":[],"beats":[
+   {"k":"text","text":"Sara sterft in Hebron, in het land Kanaän."},
+   {"k":"text","text":"Abraham rouwt om haar en huilt."}]},
+  {"title":"Een vreemdeling vraagt","ref":"Genesis 23:3-9","icon":"question","place":"Hebron","visual":"none","beats":[
+   {"k":"text","text":"Abraham gaat naar de Hethieten. Hij woont bij hen als vreemdeling en vraagt om een eigen begraafplaats."},
+   {"k":"text","text":"Ze spreken met respect over hem. Hij mag Sara in hun beste graven leggen."},
+   {"k":"text","text":"Abraham buigt voor hen. Hij wil een bepaalde grot: die van Machpela, van een man die Efron heet. Hij wil er de volle prijs voor betalen."},
+   {"k":"ask","q":"Waarom heeft Abraham hulp nodig om Sara te begraven?","options":["Hij heeft daar geen eigen grond","Hij weet niet waar Sara is","Hij mag niet in de buurt van graven komen"],"answer":0,"reply":"Het land is hem beloofd, maar hij bezit er nog niets van."}]},
+  {"title":"Bij de stadspoort","ref":"Genesis 23:10-16","icon":"hand","place":"Hebron","visual":"none","beats":[
+   {"k":"text","text":"Efron antwoordt waar iedereen bij is. Hij zegt dat hij Abraham de akker en de grot wil geven."},
+   {"k":"text","text":"Abraham buigt opnieuw. Toch wil hij betalen."},
+   {"k":"text","text":"Efron noemt een prijs: vierhonderd sikkelen zilver. Abraham weegt het zilver voor hem af, met de mensen als getuigen."}]},
+  {"title":"Het eerste eigen stuk","ref":"Genesis 23:17-20","icon":"mountain","place":"Machpelah","visual":"none","beats":[
+   {"k":"text","text":"De akker, de grot en de bomen worden officieel van Abraham."},
+   {"k":"text","text":"Daarna begraaft hij Sara in de grot van Machpela, tegenover Mamre, bij Hebron."},
+   {"k":"ask","q":"Waarom is het belangrijk dat iedereen de koop ziet?","options":["Zo moeten ze Abraham als koning eren","Zo kan niemand later zeggen dat het niet van hem is","Zo krijgt Abraham zijn zilver terug"],"answer":1,"reply":"De koop is openbaar en duidelijk. De familie heeft nu een vaste plek in het land."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-genesis_23_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Sara sterft","Abraham vraagt om een begraafplaats","Abraham weegt het zilver af","Sara wordt in de grot begraven"],"exp":"Eerst het sterven (2), dan de vraag (4), de betaling (16) en de begrafenis (19).","passage":{"chapter":23,"from":2,"to":19}},
+ {"t":"read","stage":"Lezen","wise":"Let op de beleefde manier van onderhandelen tussen Abraham en de mensen van het land.","passages":[{"chapter":23,"from":1,"to":20}]},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_23_betaal","kind":"Meerkeuze","q":"Wat doet Abraham als Efron de grot wil geven?","options":["Hij neemt het geschenk meteen aan","Hij staat erop te betalen","Hij gaat terug naar Haran"],"answer":1,"exp":"Abraham wil de volle prijs geven, zodat de grond echt van hem is.","passage":{"chapter":23,"from":13,"to":13}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_23_waar","kind":"Waar of onwaar","q":"Abraham brengt Sara terug naar het land waar hij vandaan kwam.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij begraaft haar in Kanaän, het beloofde land.","passage":{"chapter":23,"from":19,"to":19}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_23_beteken","kind":"Denkvraag","q":"Waarom is dit graf meer dan alleen een graf?","options":["Het is het eerste eigen bezit in het beloofde land","Het is de plek waar Abraham een toren bouwt","Het is de nieuwe hoofdstad van de Hethieten"],"answer":0,"exp":"Met de akker en de grot krijgt de familie een klein begin in het land dat God beloofde.","passage":{"chapter":23,"from":20,"to":20}},
+ {"t":"match","stage":"Begrip","id":"boek-genesis_23_koppel","pairs":[["Efron","verkoopt de akker"],["Machpela","grot die een graf wordt"],["Abraham","weegt het zilver af"]],"exp":"Machpela (9), Efron (10) en Abraham (16).","passage":{"chapter":23,"from":9,"to":16}},
+ {"t":"info","stage":"Verdieping","title":"Vreemdeling met een belofte","body":"De brief aan de Hebreeën beschrijft Abraham als iemand die als vreemdeling in het beloofde land woonde, in tenten. Hij keek uit naar een stad die God zelf bouwt.","passages":[{"book":"Hebreeën","chapter":11,"from":9,"to":10}]},
+ {"t":"reflect","stage":"Verdieping","q":"Abraham neemt tijd om te rouwen en regelt daarna een goede plek. Wat helpt mensen om afscheid te nemen?"}]}

@@ -1,0 +1,321 @@
+{
+ "title": "Mijn rots en mijn redder",
+ "chapter": 18,
+ "book": "Psalmen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een groot danklied",
+   "body": "David zingt dit nadat God hem gered heeft van zijn vijanden en van Saul. Het is een lang lied; je volgt hier de hoofdlijn.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Saul",
+     "value": "De koning vóór David, die hem achtervolgde"
+    },
+    {
+     "icon": "mountain",
+     "label": "Rots",
+     "value": "Een vaste, hoge plek waar je veilig bent"
+    },
+    {
+     "icon": "book",
+     "label": "Dubbel",
+     "value": "Dit lied staat bijna gelijk in 2 Samuël 22"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-psalmen_18_context",
+   "kind": "Meerkeuze",
+   "q": "Bij welke gelegenheid zingt David dit lied volgens het opschrift?",
+   "options": [
+    "Nadat God hem van zijn vijanden had gered",
+    "Bij het leggen van de eerste steen",
+    "Toen hij als jongen schapen hoedde"
+   ],
+   "answer": 0,
+   "exp": "Het opschrift noemt de redding van alle vijanden en van Saul.",
+   "passage": {
+    "chapter": 18,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Psalm 18",
+   "scenes": [
+    {
+     "title": "Namen voor God",
+     "ref": "Psalm 18:2-4",
+     "icon": "mountain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 18,
+        "from": 2,
+        "to": 2
+       }
+      },
+      {
+       "k": "text",
+       "text": "David stapelt namen op: rots, burcht, redder, schild."
+      },
+      {
+       "k": "text",
+       "text": "Het zijn beelden van een soldaat op de vlucht die een veilige plek zoekt."
+      }
+     ]
+    },
+    {
+     "title": "Roepen in doodsnood",
+     "ref": "Psalm 18:5-7",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David vertelt hoe dicht de dood bij was, als touwen om hem heen en een woeste stroom."
+      },
+      {
+       "k": "text",
+       "text": "Hij riep, en God hoorde hem."
+      },
+      {
+       "k": "ask",
+       "q": "Wat deed David toen hij bang was?",
+       "options": [
+        "Hij verstopte zich en zweeg",
+        "Hij riep God aan",
+        "Hij zocht hulp bij Saul"
+       ],
+       "answer": 1,
+       "reply": "Zijn redding begint met roepen."
+      }
+     ]
+    },
+    {
+     "title": "Hemel en aarde beven",
+     "ref": "Psalm 18:8-18",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu volgt een geweldig beeld: de aarde beeft, er is rook, vuur, donker, hagel en donder. God komt te hulp."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 18,
+        "from": 17,
+        "to": 17
+       }
+      },
+      {
+       "k": "text",
+       "text": "Die taal tekent geen gewone dag. Zij laat voelen hoe groot Gods ingrijpen is: Hij trekt David uit het diepe water."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom beschrijft David storm, vuur en donder?",
+       "options": [
+        "Om te laten voelen hoe machtig God ingreep",
+        "Om te zeggen dat God ver weg bleef",
+        "Om een weerbericht van die dag te geven"
+       ],
+       "answer": 0,
+       "reply": "Het zijn dichterlijke beelden voor Gods kracht."
+      }
+     ]
+    },
+    {
+     "title": "Ruimte en trouw",
+     "ref": "Psalm 18:19-31",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God bracht hem in de ruimte. David zegt ook dat hij Gods wegen gevolgd heeft."
+      },
+      {
+       "k": "text",
+       "text": "Hij leert: God is trouw voor wie trouw is en vernedert wie hoogmoedig is."
+      }
+     ]
+    },
+    {
+     "title": "Sterk door God",
+     "ref": "Psalm 18:32-46",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David kreeg kracht voor de strijd, vaste voeten en overwinning. De psalm is daarover hard en eerlijk."
+      },
+      {
+       "k": "text",
+       "text": "Steeds zegt hij erbij dat God hem die kracht gaf."
+      }
+     ]
+    },
+    {
+     "title": "De HEER leeft",
+     "ref": "Psalm 18:47-51",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het lied eindigt met lof: de HEER leeft."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 18,
+        "from": 50,
+        "to": 50
+       }
+      },
+      {
+       "k": "text",
+       "text": "David wil God ook onder andere volken loven."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Het lied is lang. Lees het begin en het slot en let op de namen voor God.",
+   "passages": [
+    {
+     "chapter": 18,
+     "from": 2,
+     "to": 7
+    },
+    {
+     "chapter": 18,
+     "from": 47,
+     "to": 51
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_18_rots",
+   "kind": "Meerkeuze",
+   "q": "Wat bedoelt David als hij God zijn rots noemt?",
+   "options": [
+    "God woont in een berg van steen",
+    "God is hard en niet te bereiken",
+    "God is een vaste en veilige plek"
+   ],
+   "answer": 2,
+   "exp": "Op een rots kun je staan en schuilen.",
+   "passage": {
+    "chapter": 18,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_18_bron",
+   "kind": "Meerkeuze",
+   "q": "Aan wie dankt David zijn kracht?",
+   "options": [
+    "Aan zijn soldaten",
+    "Aan God",
+    "Aan zijn eigen oefening"
+   ],
+   "answer": 1,
+   "exp": "Hij zegt dat God hem met kracht omgordt.",
+   "passage": {
+    "chapter": 18,
+    "from": 33,
+    "to": 33
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_18_waar",
+   "kind": "Waar of onwaar",
+   "q": "David zingt dit lied nadat God hem gered heeft.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Het is een danklied na de redding.",
+   "passage": {
+    "chapter": 18,
+    "from": 1,
+    "to": 4
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-psalmen_18_koppel",
+   "pairs": [
+    [
+     "Rots",
+     "veiligheid"
+    ],
+    [
+     "Grote wateren",
+     "dodelijk gevaar"
+    ],
+    [
+     "Lamp",
+     "licht in het donker"
+    ]
+   ],
+   "exp": "De beelden staan in vers 3, 17 en 29.",
+   "passage": {
+    "chapter": 18,
+    "from": 3,
+    "to": 29
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Ook voor de volken",
+   "body": "Paulus haalt de regel over loven onder de volken aan. Hij ziet daarin dat ook niet-Joden God zullen prijzen vanwege zijn barmhartigheid. Het hele lied staat ook in 2 Samuël 22.",
+   "passages": [
+    {
+     "book": "Romeinen",
+     "chapter": 15,
+     "from": 9,
+     "to": 9
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Welke naam uit deze psalm zou jij aan God geven, en waarom?"
+  }
+ ]
+}

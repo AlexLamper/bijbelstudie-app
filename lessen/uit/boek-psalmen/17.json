@@ -1,0 +1,285 @@
+{
+ "title": "Bewaar mij als uw oogappel",
+ "chapter": 17,
+ "book": "Psalmen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Onderzoek mij maar",
+   "body": "David wordt omringd door vijanden. Hij vraagt God eerst naar zijn hart te kijken en dan te beschermen.",
+   "facts": [
+    {
+     "icon": "pen",
+     "label": "Soort",
+     "value": "Boven het lied staat: een gebed van David"
+    },
+    {
+     "icon": "warning",
+     "label": "Nood",
+     "value": "Vijanden die hem insluiten"
+    },
+    {
+     "icon": "heart",
+     "label": "Beelden",
+     "value": "Een oogappel, vleugels en een leeuw"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-psalmen_17_context",
+   "kind": "Meerkeuze",
+   "q": "Hoe wordt dit lied in het opschrift genoemd?",
+   "options": [
+    "Een gebed van David",
+    "Een lied voor de oogst",
+    "Een bruiloftslied"
+   ],
+   "answer": 0,
+   "exp": "Het opschrift noemt het een gebed.",
+   "passage": {
+    "chapter": 17,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Psalm 17",
+   "scenes": [
+    {
+     "title": "Hoor mijn recht",
+     "ref": "Psalm 17:1-5",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David vraagt God te luisteren. Hij zegt dat zijn lippen niet liegen."
+      },
+      {
+       "k": "text",
+       "text": "God mag hem onderzoeken, ook 's nachts, als niemand anders kijkt. David zegt dat hij op Gods wegen is gebleven."
+      },
+      {
+       "k": "ask",
+       "q": "Wat durft David aan God te vragen?",
+       "options": [
+        "Om niet naar zijn daden te kijken",
+        "Om hem een grotere troon te geven",
+        "Om zijn hart te onderzoeken"
+       ],
+       "answer": 2,
+       "reply": "Hij heeft in deze zaak niets te verbergen."
+      }
+     ]
+    },
+    {
+     "title": "Oogappel en vleugels",
+     "ref": "Psalm 17:6-9",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan vraagt hij om bescherming met twee zachte beelden."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 17,
+        "from": 8,
+        "to": 8
+       }
+      },
+      {
+       "k": "text",
+       "text": "De oogappel is het tere midden van je oog; dat bescherm je vanzelf. Onder vleugels schuilt een jong dier veilig."
+      },
+      {
+       "k": "ask",
+       "q": "Wat vraagt David met het beeld van de oogappel?",
+       "options": [
+        "Dat God hem heel zorgvuldig bewaart",
+        "Dat God zijn vijanden mooie ogen geeft",
+        "Dat God hem beter laat zien"
+       ],
+       "answer": 0,
+       "reply": "Je oog bescherm je direct. Zo wil David bewaard worden."
+      }
+     ]
+    },
+    {
+     "title": "Als een leeuw",
+     "ref": "Psalm 17:10-12",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De vijanden spreken trots en sluiten hem in."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 17,
+        "from": 12,
+        "to": 12
+       }
+      },
+      {
+       "k": "text",
+       "text": "Zij zijn als een jonge leeuw die verborgen wacht op een prooi."
+      }
+     ]
+    },
+    {
+     "title": "Twee soorten rijkdom",
+     "ref": "Psalm 17:13-15",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David vraagt God om op te staan. Hij noemt mensen die hun deel alleen in dit leven hebben."
+      },
+      {
+       "k": "text",
+       "text": "Zij hebben genoeg en laten hun kinderen veel na. David zoekt iets anders: God zien en daarmee verzadigd worden."
+      },
+      {
+       "k": "ask",
+       "q": "Waarmee wil David verzadigd worden?",
+       "options": [
+        "Met roem bij het volk",
+        "Met veel eten en bezit",
+        "Met het zien van God"
+       ],
+       "answer": 2,
+       "reply": "Dat zet hij tegenover wie alleen voor dit leven leeft."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees de psalm en let op de zachte en de harde beelden.",
+   "passages": [
+    {
+     "chapter": 17,
+     "from": 1,
+     "to": 15
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_17_verschil",
+   "kind": "Denkvraag",
+   "q": "Wat is het verschil tussen David en de mensen in vers 14?",
+   "options": [
+    "Zij hebben kinderen en hij heeft niets",
+    "Zij zoeken het in dit leven, hij bij God",
+    "Zij bidden vaker dan hij doet"
+   ],
+   "answer": 1,
+   "exp": "Hun deel is in dit leven. David verlangt naar God zelf.",
+   "passage": {
+    "chapter": 17,
+    "from": 14,
+    "to": 15
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_17_vleugel",
+   "kind": "Meerkeuze",
+   "q": "Waar wil David schuilen?",
+   "options": [
+    "Achter de muren van een stad",
+    "Onder de schaduw van Gods vleugels",
+    "In een grot in de bergen"
+   ],
+   "answer": 1,
+   "exp": "Het is een beeld van nabije en veilige bescherming.",
+   "passage": {
+    "chapter": 17,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-psalmen_17_waar",
+   "kind": "Waar of onwaar",
+   "q": "David vraagt God om niet naar zijn hart te kijken.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij zegt juist dat God hem getoetst heeft.",
+   "passage": {
+    "chapter": 17,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-psalmen_17_koppel",
+   "pairs": [
+    [
+     "Oogappel",
+     "zorgvuldig bewaren"
+    ],
+    [
+     "Vleugels",
+     "veilige schuilplaats"
+    ],
+    [
+     "Leeuw",
+     "vijand die loert"
+    ]
+   ],
+   "exp": "Bescherming (8) staat tegenover gevaar (12).",
+   "passage": {
+    "chapter": 17,
+    "from": 8,
+    "to": 12
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een oud beeld",
+   "body": "Ook Mozes zingt dat God zijn volk bewaarde als zijn oogappel, toen het door de woestijn trok. David gebruikt dat vertrouwde beeld nu voor zichzelf.",
+   "passages": [
+    {
+     "book": "Deuteronomium",
+     "chapter": 32,
+     "from": 10,
+     "to": 11
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Zou jij durven vragen: kijk maar in mijn hart? Wat maakt dat lastig?"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{"title":"Worstelen in de nacht","chapter":32,"book":"Genesis","steps":[
+ {"t":"info","stage":"Context","title":"Terug naar Ezau","body":"Laban is weg, maar voor Jakob ligt een nieuwe zorg. Hij moet zijn broer Ezau onder ogen komen, die hem twintig jaar eerder wilde doden.","facts":[
+  {"icon":"family","label":"Ezau","value":"De broer die Jakob heeft bedrogen"},
+  {"icon":"road","label":"Edom","value":"Het gebied waar Ezau nu woont, ook Seïr genoemd"},
+  {"icon":"water","label":"Jabbok","value":"Een beek die Jakob met zijn gezin oversteekt"}]},
+ {"t":"mc","stage":"Context","id":"boek-genesis_32_context","kind":"Meerkeuze","q":"Waarom ziet Jakob op tegen de ontmoeting met Ezau?","options":["Hij heeft zijn broer vroeger bedrogen","Ezau is een vreemde voor hem","Ezau is de baas van Laban"],"answer":0,"exp":"Jakob nam de zegen die voor Ezau bedoeld was. Ezau wilde hem daarom doden.","passage":{"chapter":32,"from":11,"to":11}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Genesis 32","scenes":[
+  {"title":"Slecht nieuws","ref":"Genesis 32:1-8","icon":"warning","place":"Mahanaim","visual":"none","beats":[
+   {"k":"text","text":"Onderweg komen engelen van God Jakob tegemoet. Daarna stuurt hij boden naar Ezau, met een beleefde boodschap."},
+   {"k":"text","text":"De boden komen terug: Ezau is al onderweg, met vierhonderd mannen."},
+   {"k":"text","text":"Jakob wordt heel bang. Hij verdeelt zijn mensen en dieren in twee groepen, zodat er misschien een kan ontkomen."}]},
+  {"title":"Een gebed","ref":"Genesis 32:9-12","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Jakob bidt. Hij erkent dat hij alle goedheid en trouw van God niet waard is. Hij vertrok met alleen een staf en is nu een grote groep."},
+   {"k":"text","text":"Hij vraagt om redding van zijn broer en herinnert God aan zijn belofte."},
+   {"k":"ask","q":"Wat zegt Jakob over zichzelf in zijn gebed?","options":["Dat hij alles zelf heeft verdiend","Dat hij de goedheid van God niet waard is","Dat hij nergens bang voor is"],"answer":1,"reply":"Jakob rekent niet op eigen kracht. Hij houdt zich vast aan wat God heeft beloofd."}]},
+  {"title":"Geschenken vooruit","ref":"Genesis 32:13-23","icon":"crowd","place":"Jabbok","visual":"none","beats":[
+   {"k":"text","text":"Jakob stuurt grote groepen dieren vooruit als geschenk, een voor een, met ruimte ertussen."},
+   {"k":"text","text":"Zo hoopt hij zijn broer gunstig te stemmen voordat ze elkaar zien."},
+   {"k":"text","text":"In de nacht brengt hij zijn gezin en zijn bezit over de Jabbok."}]},
+  {"title":"Een nieuwe naam","ref":"Genesis 32:24-32","icon":"hand","place":"Penuel","visual":"none","beats":[
+   {"k":"text","text":"Jakob blijft alleen achter. Een man worstelt met hem tot het licht wordt. Hij raakt de heup van Jakob aan, zodat die ontwricht raakt."},
+   {"k":"text","text":"Toch laat Jakob niet los. Hij wil eerst gezegend worden."},
+   {"k":"verse","passage":{"chapter":32,"from":28,"to":28}},
+   {"k":"text","text":"Jakob noemt de plek Pniël, want hij beseft dat hij God heeft gezien en toch in leven is. Als de zon opkomt, loopt hij mank."},
+   {"k":"ask","q":"Welke naam krijgt Jakob?","options":["Edom","Israël","Juda"],"answer":1,"reply":"Voortaan heet hij Israël. Zo zal later ook het volk heten."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-genesis_32_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["De boden melden dat Ezau komt","Jakob bidt om redding","Jakob stuurt geschenken vooruit","Jakob worstelt in de nacht"],"exp":"Eerst het bericht (6), dan het gebed (9-12), de geschenken (13-20) en de worsteling (24).","passage":{"chapter":32,"from":6,"to":30}},
+ {"t":"read","stage":"Lezen","wise":"Let op wat Jakob vraagt in zijn gebed en wat hij vraagt tijdens de worsteling.","passages":[{"chapter":32,"from":9,"to":12},{"chapter":32,"from":22,"to":31}]},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_32_los","kind":"Meerkeuze","q":"Waarom laat Jakob de man niet gaan?","options":["Hij wil eerst gezegend worden","Hij denkt dat het Ezau is","Hij wil de weg gewezen krijgen"],"answer":0,"exp":"Jakob zegt dat hij niet loslaat voordat hij gezegend is (32:26).","passage":{"chapter":32,"from":26,"to":26}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_32_mank","kind":"Denkvraag","q":"Hoe komt Jakob uit deze nacht?","options":["Sterker in zijn lichaam dan ooit","Gezegend, met een nieuwe naam en mank","Met de belofte dat Ezau niet komt"],"answer":1,"exp":"Hij krijgt een zegen en de naam Israël, en hij hinkt aan zijn heup (32:28-31).","passage":{"chapter":32,"from":28,"to":31}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_32_waar","kind":"Waar of onwaar","q":"Jakob doet niets en wacht rustig op Ezau.","options":["Waar","Onwaar"],"answer":1,"exp":"Jakob verdeelt zijn groep, bidt en stuurt geschenken vooruit (32:7-20).","passage":{"chapter":32,"from":7,"to":13}},
+ {"t":"match","stage":"Begrip","id":"boek-genesis_32_koppel","pairs":[["Mahanaïm","plek bij de engelen"],["Pniël","plek van de worsteling"],["Israël","de nieuwe naam van Jakob"]],"exp":"Dit staat in de verzen 2, 30 en 28.","passage":{"chapter":32,"from":2,"to":30}},
+ {"t":"info","stage":"Verdieping","title":"Wie was de man?","body":"De tekst spreekt over een man, en Jakob zegt daarna dat hij God heeft gezien. De profeet Hosea noemt later ook een engel. Uitleggers zoeken woorden voor dit geheim, maar de kern is duidelijk: Jakob ontmoet God.","passages":[{"book":"Hosea","chapter":12,"from":4,"to":5}]},
+ {"t":"reflect","stage":"Verdieping","q":"Jakob houdt vast, ook al doet het pijn. Waaraan houd jij vast als iets moeilijk is?"}]}

@@ -1,0 +1,28 @@
+{"title":"De familie van Ezau","chapter":36,"book":"Genesis","steps":[
+ {"t":"info","stage":"Context","title":"Een hoofdstuk vol namen","body":"Voor het verhaal verdergaat met de zonen van Jakob, vertelt Genesis hoe het met Ezau afloopt. Dat gebeurt in een geslachtsregister, een lijst van families.","facts":[
+  {"icon":"family","label":"Ezau","value":"De tweelingbroer van Jakob, ook Edom genoemd"},
+  {"icon":"mountain","label":"Seïr","value":"Het bergland waar Ezau gaat wonen"},
+  {"icon":"people","label":"Edomieten","value":"Het volk dat van Ezau afstamt"}]},
+ {"t":"mc","stage":"Context","id":"boek-genesis_36_context","kind":"Meerkeuze","q":"Wat is een geslachtsregister?","options":["Een lijst van families en nakomelingen","Een boek met wetten voor het volk","Een lied over een overwinning"],"answer":0,"exp":"Zo'n lijst laat zien wie van wie afstamt. Dit hoofdstuk is er een over Ezau.","passage":{"chapter":36,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Genesis 36","scenes":[
+  {"title":"Vrouwen en zonen","ref":"Genesis 36:1-5","icon":"family","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het begint met de vrouwen van Ezau en hun zonen, onder wie Elifaz en Rehuel. Deze zonen worden in Kanaän geboren."},
+   {"k":"text","text":"Meteen aan het begin staat: Ezau is Edom. Wie de lijst leest, moet aan dat latere volk denken."}]},
+  {"title":"Ruimte voor twee","ref":"Genesis 36:6-8","icon":"road","place":"Berg Seïr","visual":"none","beats":[
+   {"k":"text","text":"Ezau vertrekt met zijn gezin en bezit, weg van Jakob. De twee hebben zoveel vee dat het land hen samen niet kan dragen."},
+   {"k":"verse","passage":{"chapter":36,"from":7,"to":8}},
+   {"k":"ask","q":"Waarom gaan Ezau en Jakob uit elkaar wonen?","options":["Ze hebben opnieuw ruzie om een zegen","Ze hebben samen te veel bezit en vee","God verbiedt Ezau om te blijven praten"],"answer":1,"reply":"Het hoofdstuk noemt geen ruzie. Er is gewoon niet genoeg ruimte voor alle dieren."}]},
+  {"title":"Vorsten van Edom","ref":"Genesis 36:9-30","icon":"crown","place":"Edom","visual":"none","beats":[
+   {"k":"text","text":"Uit de zonen en kleinzonen van Ezau komen stamhoofden voort. Een bekende naam is Amalek: zijn nakomelingen worden later vijanden van Israël."},
+   {"k":"text","text":"Ook de families van Seïr staan erbij. Zij woonden al in het gebied."}]},
+  {"title":"Koningen","ref":"Genesis 36:31-43","icon":"scroll","place":"Edom","visual":"none","beats":[
+   {"k":"text","text":"Daarna volgt een rij koningen van Edom. De tekst merkt op dat Edom al koningen had voordat Israël er een had."},
+   {"k":"text","text":"God had Abraham en Jakob koningen als nakomelingen beloofd. Bij Ezau komen ze eerder, bij Israël moet dat nog komen."},
+   {"k":"ask","q":"Wat zegt de lijst over de koningen van Edom?","options":["Ze kwamen er eerder dan bij Israël","Ze woonden allemaal in Egypte","Ze waren zonen van Jakob"],"answer":0,"reply":"Edom wordt al vroeg een volk met vorsten en koningen."}]}]},
+ {"t":"read","stage":"Lezen","wise":"Je hoeft de namen niet te onthouden. Let op de zin die steeds terugkomt over wie Edom is.","passages":[{"chapter":36,"from":1,"to":8},{"chapter":36,"from":31,"to":39}]},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_36_edom","kind":"Meerkeuze","q":"Wie is de vader van de Edomieten?","options":["Jakob","Ezau","Ismaël"],"answer":1,"exp":"Het hoofdstuk zegt steeds dat Ezau Edom is, de vader van de Edomieten (36:9, 43).","passage":{"chapter":36,"from":9,"to":9}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_36_waarom","kind":"Denkvraag","q":"Waarom is deze lijst van belang voor het verhaal?","options":["Ze laat zien dat ook uit Ezau een volk groeit","Ze bewijst dat Jakob geen kinderen had","Ze vertelt hoe Izak opnieuw trouwde"],"answer":0,"exp":"De HEER zei tegen Rebekka dat er twee volken zouden komen (25:23). Hier zie je het tweede ontstaan.","passage":{"chapter":36,"from":1,"to":8}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_36_waar","kind":"Waar of onwaar","q":"Ezau blijft zijn hele leven naast Jakob wonen.","options":["Waar","Onwaar"],"answer":1,"exp":"Ezau vertrekt naar het bergland van Seïr (36:6-8).","passage":{"chapter":36,"from":6,"to":8}},
+ {"t":"match","stage":"Begrip","id":"boek-genesis_36_koppel","pairs":[["Edom","andere naam van Ezau"],["Seïr","bergland van Ezau"],["Amalek","kleinzoon van Ezau"]],"exp":"Dit staat in de verzen 1, 8 en 12.","passage":{"chapter":36,"from":1,"to":12}},
+ {"t":"info","stage":"Verdieping","title":"Broedervolken","body":"Israël en Edom zijn later vaak vijanden. Toch zegt de wet van Mozes dat Israël een Edomiet niet mag verafschuwen, omdat hij een broeder is. Het geslachtsregister herinnert aan die familieband.","passages":[{"book":"Deuteronomium","chapter":23,"from":7,"to":7}]},
+ {"t":"reflect","stage":"Verdieping","q":"Ezau verloor de zegen van de oudste, maar krijgt toch een grote familie. Wat zegt dat volgens jou?"}]}

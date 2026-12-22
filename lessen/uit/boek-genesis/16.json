@@ -1,0 +1,32 @@
+{"title":"God ziet Hagar","chapter":16,"book":"Genesis","steps":[
+ {"t":"info","stage":"Context","title":"Wachten duurt lang","body":"God heeft Abram een eigen zoon beloofd. Maar na tien jaar in Kanaän is er nog geen kind. Sarai bedenkt zelf een oplossing.","facts":[
+  {"icon":"people","label":"Hagar","value":"Een Egyptische slavin van Sarai"},
+  {"icon":"scroll","label":"Een gebruik van toen","value":"Een slavin kon een kind krijgen dat voor haar meesteres telde"}]},
+ {"t":"mc","stage":"Context","id":"boek-genesis_16_context","kind":"Meerkeuze","q":"Wie is Hagar?","options":["De zus van Abram","Een Egyptische slavin van Sarai","De dochter van Lot"],"answer":1,"exp":"Hagar komt uit Egypte en dient Sarai.","passage":{"chapter":16,"from":1,"to":1}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Genesis 16","scenes":[
+  {"title":"Het plan van Sarai","ref":"Genesis 16:1-3","icon":"question","place":"Kanaän","visual":"none","beats":[
+   {"k":"text","text":"Sarai zegt dat de HEER haar geen kinderen geeft. Ze stelt voor dat Abram een kind krijgt bij Hagar."},
+   {"k":"text","text":"Abram luistert naar Sarai. Sarai geeft Hagar aan hem als vrouw. Van Hagar zelf horen we op dat moment niets."}]},
+  {"title":"Spanning in huis","ref":"Genesis 16:4-6","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Hagar raakt zwanger. Nu kijkt ze neer op Sarai."},
+   {"k":"text","text":"Sarai voelt zich tekortgedaan en klaagt bij Abram. Abram zegt dat ze met Hagar mag doen wat ze wil."},
+   {"k":"text","text":"Sarai behandelt Hagar zo hard dat Hagar wegvlucht."},
+   {"k":"ask","q":"Waarom vlucht Hagar?","options":["Omdat Sarai haar hard behandelt","Omdat Abram terug wil naar Egypte","Omdat er hongersnood is"],"answer":0,"reply":"Het plan brengt geen rust, maar pijn voor alle drie. Hagar is er het ergst aan toe."}]},
+  {"title":"Bij de bron","ref":"Genesis 16:7-12","icon":"water","place":"Shur","visual":"map","mapPlaces":["Kanaän","Egypte"],"beats":[
+   {"k":"text","text":"De Engel van de HEER vindt Hagar bij een waterbron in de woestijn. Hij noemt haar bij haar naam."},
+   {"k":"text","text":"Hij vraagt waar ze vandaan komt en waar ze heen gaat. Ze moet terugkeren naar Sarai."},
+   {"k":"text","text":"Ze krijgt ook een belofte: veel nakomelingen, en een zoon die ze Ismaël moet noemen."},
+   {"k":"verse","passage":{"chapter":16,"from":11,"to":11}},
+   {"k":"ask","q":"Waarom krijgt de jongen de naam Ismaël?","options":["Omdat Abram die naam zelf bedacht","Omdat de HEER Hagar in haar ellende gehoord heeft","Omdat hij bij de zee geboren wordt"],"answer":1,"reply":"Ismaël betekent: God hoort. De naam herinnert haar daar steeds aan."}]},
+  {"title":"De God die ziet","ref":"Genesis 16:13-16","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Hagar geeft de HEER een naam: de God die naar haar omziet."},
+   {"k":"text","text":"De put krijgt een naam die daaraan herinnert."},
+   {"k":"text","text":"Hagar gaat terug. Ze krijgt een zoon, en Abram noemt hem Ismaël."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-genesis_16_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Sarai geeft Hagar aan Abram","Hagar vlucht voor Sarai","De Engel van de HEER vindt haar","Ismaël wordt geboren"],"exp":"Eerst het plan (3), dan de vlucht (6), de ontmoeting (7) en de geboorte (15).","passage":{"chapter":16,"from":3,"to":15}},
+ {"t":"read","stage":"Lezen","wise":"Let op wie Hagar bij haar naam noemt, en wie dat niet doet.","passages":[{"chapter":16,"from":6,"to":14}]},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_16_reden","kind":"Meerkeuze","q":"Wat wil Sarai met haar plan bereiken?","options":["Dat Hagar terug kan naar Egypte","Dat Abram een ander land zoekt","Dat er via Hagar toch een kind komt"],"answer":2,"exp":"Sarai hoopt via haar slavin nakomelingen te krijgen.","passage":{"chapter":16,"from":2,"to":2}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_16_waar","kind":"Waar of onwaar","q":"God merkt Hagar niet op, omdat zij niet bij de belofte hoort.","options":["Waar","Onwaar"],"answer":1,"exp":"De Engel van de HEER zoekt haar op, spreekt haar aan en geeft haar een belofte.","passage":{"chapter":16,"from":7,"to":11}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_16_naam","kind":"Denkvraag","q":"Wat zegt de naam die Hagar aan God geeft over haar ervaring?","options":["Ze is gezien toen niemand naar haar omkeek","Ze is bang dat God haar achtervolgt","Ze denkt dat God alleen Sarai helpt"],"answer":0,"exp":"In de woestijn ontdekt Hagar dat God haar ziet.","passage":{"chapter":16,"from":13,"to":13}},
+ {"t":"match","stage":"Begrip","id":"boek-genesis_16_koppel","pairs":[["Sarai","bedenkt het plan"],["Hagar","vlucht de woestijn in"],["Abram","geeft zijn zoon een naam"]],"exp":"Sarai (2), Hagar (6-7) en Abram (15).","passage":{"chapter":16,"from":2,"to":15}},
+ {"t":"info","stage":"Verdieping","title":"Zelf regelen","body":"Sarai en Abram proberen de belofte op hun eigen manier vooruit te helpen. Het hoofdstuk laat zien wat dat kost. Toch laat God de vrouw die eronder lijdt niet alleen."},
+ {"t":"reflect","stage":"Verdieping","q":"Hagar ontdekt dat God haar ziet. Wat betekent het voor jou om echt gezien te worden?"}]}
