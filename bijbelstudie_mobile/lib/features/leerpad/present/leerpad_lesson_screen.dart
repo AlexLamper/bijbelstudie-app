@@ -60,7 +60,7 @@ class LeerpadLessonScreen extends ConsumerWidget {
     return LeerpadRunner(
       studyId: studyId,
       day: day,
-      book: course.requireValue.book,
+      book: lesson.book,
       lesson: lesson,
       lastStep: opened.requireValue.steps.lastOrNull ?? StudyStep.reflection,
     );

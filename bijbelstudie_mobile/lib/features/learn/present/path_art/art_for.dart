@@ -49,6 +49,9 @@ String _plain(String s) => s
     .replaceAll(RegExp('[ëé]'), 'e')
     .replaceAll('ï', 'i')
     .replaceAll('ü', 'u')
+    // The server's spelling of three letters.
+    .replaceAll('corinthiers', 'korinthe')
+    .replaceAll('colossenzen', 'kolossenzen')
     .trim();
 
 const _law = ['tablets', 'tent', 'temple', 'shepherd'];

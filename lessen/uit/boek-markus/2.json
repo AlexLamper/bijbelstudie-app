@@ -1,0 +1,461 @@
+{
+ "title": "Met welk gezag?",
+ "chapter": 2,
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Er komt tegenstand",
+   "body": "In hoofdstuk 1 waren de mensen vooral verbaasd over Jezus. Nu komt er ook kritiek van de godsdienstige leiders.",
+   "facts": [
+    {
+     "icon": "scroll",
+     "label": "Schriftgeleerden",
+     "value": "Kenners van de wet van Mozes"
+    },
+    {
+     "icon": "book",
+     "label": "Farizeeën",
+     "value": "Een Joodse groep die zich heel precies aan de wet wilde houden"
+    },
+    {
+     "icon": "question",
+     "label": "De grote vraag",
+     "value": "Met welk gezag doet Jezus dit allemaal?"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Waar ben je in het boek?",
+   "body": "Je bent nog in deel 1. De vraag wie Jezus is, wordt steeds groter.",
+   "current": 0,
+   "parts": [
+    {
+     "icon": "question",
+     "title": "Wie is Hij?",
+     "range": "1-8",
+     "desc": "Jezus trekt door Galilea en mensen vragen zich af wie Hij is."
+    },
+    {
+     "icon": "road",
+     "title": "Op weg",
+     "range": "8-10",
+     "desc": "Jezus gaat naar Jeruzalem en vertelt dat Hij zal lijden."
+    },
+    {
+     "icon": "house",
+     "title": "In Jeruzalem",
+     "range": "11-13",
+     "desc": "Jezus komt de stad binnen en spreekt in de tempel."
+    },
+    {
+     "icon": "cross",
+     "title": "Lijden en opstanding",
+     "range": "14-16",
+     "desc": "Jezus sterft aan het kruis en staat op uit de dood."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "id": "boek-markus_2_q2_ctx",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Wie waren de farizeeën?",
+   "options": [
+    "Soldaten in dienst van de Romeinen",
+    "Een Joodse groep die de wet heel precies wilde houden",
+    "Vissers die rond het meer werkten"
+   ],
+   "answer": 1,
+   "exp": "De farizeeën namen de wet van Mozes heel serieus. Daarom letten ze scherp op wat Jezus deed.",
+   "passage": {
+    "chapter": 2,
+    "from": 16,
+    "to": 16
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Markus 2",
+   "scenes": [
+    {
+     "title": "Door het dak",
+     "ref": "Markus 2:1-5",
+     "icon": "bed",
+     "place": "Kapernaum",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus is terug in Kapernaüm. Het nieuws gaat rond en het huis loopt vol. Zelfs bij de deur is geen plek meer."
+      },
+      {
+       "k": "text",
+       "text": "Vier mannen dragen een vriend die verlamd is. Ze willen hem bij Jezus brengen, maar ze komen er niet door."
+      },
+      {
+       "k": "text",
+       "text": "Daarom breken ze het dak open. Ze laten hun vriend op zijn slaapmat naar beneden zakken, vlak bij Jezus. Jezus ziet hun geloof."
+      },
+      {
+       "k": "ask",
+       "q": "Waaraan kon Jezus hun geloof zien?",
+       "options": [
+        "Ze deden alles om hun vriend bij Hem te brengen",
+        "Ze stonden vooraan bij de deur",
+        "Ze kenden de wet goed"
+       ],
+       "answer": 0,
+       "reply": "Ze gaven niet op toen het huis vol was. Zo zeker waren ze dat Jezus kon helpen."
+      },
+      {
+       "k": "text",
+       "text": "Dan zegt Jezus iets wat niemand verwacht."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 5,
+        "to": 5
+       }
+      }
+     ]
+    },
+    {
+     "title": "Wie mag dat zeggen?",
+     "ref": "Markus 2:6-12",
+     "icon": "warning",
+     "place": "Kapernaum",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Er zitten ook schriftgeleerden in het huis. Zij denken: dit is godslastering. Alleen God kan zonden vergeven."
+      },
+      {
+       "k": "text",
+       "text": "Jezus weet wat ze denken. Hij wil laten zien dat Hij macht heeft om zonden te vergeven."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 10,
+        "to": 11
+       }
+      },
+      {
+       "k": "text",
+       "text": "De man staat op, pakt zijn mat en loopt naar buiten. Iedereen ziet het. De mensen zijn verbaasd en eren God."
+      }
+     ]
+    },
+    {
+     "title": "Aan tafel met Levi",
+     "ref": "Markus 2:13-17",
+     "icon": "food",
+     "place": "Meer van Galilea",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus loopt langs het meer. Bij het tolhuis zit Levi. Hij is tollenaar: hij int geld van mensen. Tollenaars hadden een slechte naam."
+      },
+      {
+       "k": "text",
+       "text": "Toch roept Jezus juist hem: volg Mij. Levi staat op en gaat met Jezus mee."
+      },
+      {
+       "k": "text",
+       "text": "Even later eet Jezus bij Levi thuis, met veel tollenaars en andere mensen met een slechte naam. De farizeeën en schriftgeleerden vinden dat vreemd."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom vinden zij dat vreemd?",
+       "options": [
+        "Levi woont te ver weg",
+        "Tollenaars hadden een slechte naam",
+        "Het is sabbat"
+       ],
+       "answer": 1,
+       "reply": "Met zulke mensen wilden zij niet aan tafel zitten. Jezus hoort hun kritiek en geeft antwoord."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 17,
+        "to": 17
+       }
+      }
+     ]
+    },
+    {
+     "title": "Waarom vasten jullie niet?",
+     "ref": "Markus 2:18-22",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Vasten is een tijd niet eten, om je op God te richten. De leerlingen van Johannes en de farizeeën vasten, maar de leerlingen van Jezus niet. Mensen vragen waarom."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 19,
+        "to": 19
+       }
+      },
+      {
+       "k": "text",
+       "text": "Jezus vergelijkt zichzelf met een bruidegom. Zolang Hij er is, is het feest. Er komt een dag dat Hij er niet meer is. Dan zullen ze vasten."
+      },
+      {
+       "k": "text",
+       "text": "Hij zegt ook: nieuwe wijn doe je niet in oude leren zakken, want dan scheuren ze. Wat Jezus brengt, is echt nieuw."
+      }
+     ]
+    },
+    {
+     "title": "Graan plukken op sabbat",
+     "ref": "Markus 2:23-28",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het is sabbat, de rustdag. Jezus loopt met zijn leerlingen door een korenveld. Onderweg plukken zij aren."
+      },
+      {
+       "k": "text",
+       "text": "De farizeeën zeggen dat dit op de sabbat niet mag."
+      },
+      {
+       "k": "text",
+       "text": "Jezus vertelt over koning David. Toen David en zijn mannen honger hadden, aten zij brood dat alleen voor de priesters was."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 27,
+        "to": 28
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "Waar was je net?",
+   "focus": [
+    "Kapernaum",
+    "Meer van Galilea"
+   ],
+   "notes": {
+    "Kapernaum": "Hier is het huis waar de verlamde man door het dak naar beneden komt (2:1-12).",
+    "Meer van Galilea": "Langs het meer geeft Jezus les aan de mensen (2:13). Daarna ziet Hij Levi zitten (2:14)."
+   },
+   "tasks": [
+    {
+     "q": "In welke stad ging het dak open?",
+     "place": "Kapernaum",
+     "exp": "Jezus was in een huis in Kapernaüm (2:1)."
+    },
+    {
+     "q": "Waar liep Jezus voordat Hij Levi zag?",
+     "place": "Meer van Galilea",
+     "exp": "Jezus liep langs het meer. Daarna zag Hij Levi bij het tolhuis (2:13-14)."
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "id": "boek-markus_2_o2",
+   "stage": "Verhaallijn",
+   "q": "Zet de gebeurtenissen uit Markus 2 in de goede volgorde",
+   "items": [
+    "Een verlamde man komt door het dak",
+    "Levi gaat met Jezus mee",
+    "Mensen stellen een vraag over vasten",
+    "De leerlingen plukken aren op sabbat"
+   ],
+   "exp": "Eerst de verlamde man (1-12), dan Levi (13-17), de vraag over vasten (18-22) en als laatste de aren (23-28).",
+   "passage": {
+    "chapter": 2,
+    "from": 1,
+    "to": 28
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees rustig. Let op wat Jezus als eerste zegt tegen de verlamde man, en bij wie Hij aan tafel zit.",
+   "passages": [
+    {
+     "chapter": 2,
+     "from": 3,
+     "to": 12
+    },
+    {
+     "chapter": 2,
+     "from": 14,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "id": "boek-markus_2_q2_tf",
+   "stage": "Begrip",
+   "kind": "Waar of onwaar",
+   "q": "Jezus vergeeft de verlamde man eerst zijn zonden en geneest hem daarna.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Eerst spreekt Jezus over vergeving (2:5). Pas daarna zegt Hij dat de man mag opstaan (2:11).",
+   "passage": {
+    "chapter": 2,
+    "from": 5,
+    "to": 5
+   }
+  },
+  {
+   "t": "mc",
+   "id": "boek-markus_2_q2_doc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Waarom eet Jezus met mensen met een slechte naam?",
+   "options": [
+    "Hij wil de farizeeën boos maken",
+    "Zij hebben Hem nodig, zoals zieken een dokter nodig hebben",
+    "Hij weet niet wie zij zijn"
+   ],
+   "answer": 1,
+   "exp": "Jezus vergelijkt zichzelf met een dokter. Hij komt juist voor mensen die hulp nodig hebben (2:17).",
+   "passage": {
+    "chapter": 2,
+    "from": 17,
+    "to": 17
+   }
+  },
+  {
+   "t": "match",
+   "id": "boek-markus_2_q2_match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "De vier mannen",
+     "maken het dak open"
+    ],
+    [
+     "Levi",
+     "zit bij het tolhuis"
+    ],
+    [
+     "De schriftgeleerden",
+     "denken aan godslastering"
+    ]
+   ],
+   "exp": "De vier mannen openen het dak (vers 4), Levi zit bij het tolhuis (14) en de schriftgeleerden vinden dat Jezus God beledigt (7).",
+   "passage": {
+    "chapter": 2,
+    "from": 4,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "id": "boek-markus_2_q2_who",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Met wie vergelijkt Jezus zichzelf als het over vasten gaat?",
+   "options": [
+    "Met een koning",
+    "Met een herder",
+    "Met een bruidegom"
+   ],
+   "answer": 2,
+   "exp": "Zolang de bruidegom er is, vier je feest en vast je niet (2:19).",
+   "passage": {
+    "chapter": 2,
+    "from": 19,
+    "to": 19
+   }
+  },
+  {
+   "t": "mc",
+   "id": "boek-markus_2_q2_why",
+   "stage": "Begrip",
+   "kind": "Denkvraag",
+   "q": "Wat leert Jezus over de sabbat?",
+   "options": [
+    "De sabbat is er voor de mens, niet andersom",
+    "De sabbat is afgeschaft",
+    "Alleen priesters mogen eten op de sabbat"
+   ],
+   "answer": 0,
+   "exp": "God gaf de sabbat voor het goed van de mens (2:27). Jezus schaft de dag niet af, Hij laat zien waar die voor bedoeld is.",
+   "passage": {
+    "chapter": 2,
+    "from": 27,
+    "to": 28
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Waarom waren tollenaars niet geliefd?",
+   "body": "Als Jezus bij Levi eet, laat Hij zien voor wie Hij komt. Dat was voor veel mensen een schok.",
+   "facts": [
+    {
+     "icon": "road",
+     "label": "Werk",
+     "value": "Ze inden tol en belasting, vaak in dienst van de machthebbers"
+    },
+    {
+     "icon": "warning",
+     "label": "Slechte naam",
+     "value": "Veel tollenaars vroegen te veel geld"
+    },
+    {
+     "icon": "food",
+     "label": "Samen eten",
+     "value": "Met iemand eten betekende: jij hoort erbij"
+    }
+   ]
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Levi of Mattheüs?",
+   "body": "In het evangelie van Mattheüs staat bijna hetzelfde verhaal. Daar heet de tollenaar Mattheüs, en veel lezers denken dat hij dezelfde man is.",
+   "passages": [
+    {
+     "chapter": 9,
+     "from": 9,
+     "to": 9,
+     "book": "Mattheüs"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "De vier vrienden deden veel moeite om iemand bij Jezus te brengen. Voor wie zou jij zoveel moeite willen doen?"
+  }
+ ]
+}

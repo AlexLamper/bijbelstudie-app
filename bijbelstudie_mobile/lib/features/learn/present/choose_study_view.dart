@@ -43,10 +43,10 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     final studies = ref.watch(learnStudiesProvider);
-    // The bible books with interactive lessons lead the list. Their cards come
-    // with the full list, so they join once that has answered.
+    // A few books to start with lead the list. Their cards come with the full
+    // list, so they join once that has answered.
     final interactive = [
-      for (final id in leerpadStudyIds)
+      for (final id in leerpadLeading)
         ?studies.value?.where((s) => s.id == id).firstOrNull,
     ];
     final interactiveIds = interactive.map((s) => s.id).toSet();

@@ -1,0 +1,454 @@
+{
+ "title": "Wie hoort bij Jezus?",
+ "chapter": 3,
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "De spanning loopt op",
+   "body": "In hoofdstuk 2 kreeg Jezus kritiek. In hoofdstuk 3 moet iedereen kiezen: hoor je bij Hem of ben je tegen Hem?",
+   "facts": [
+    {
+     "icon": "crowd",
+     "label": "De menigte",
+     "value": "Komt van alle kanten naar Jezus toe"
+    },
+    {
+     "icon": "warning",
+     "label": "De tegenstanders",
+     "value": "Farizeeën, schriftgeleerden en aanhangers van koning Herodes"
+    },
+    {
+     "icon": "family",
+     "label": "De familie",
+     "value": "Maakt zich zorgen over Hem"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "id": "boek-markus_3_q3_ctx",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Wat is er in hoofdstuk 3 anders dan in hoofdstuk 2?",
+   "options": [
+    "Er komt geen kritiek meer",
+    "Jezus gaat weg uit Galilea",
+    "De spanning rond Jezus wordt groter"
+   ],
+   "answer": 2,
+   "exp": "In hoofdstuk 2 kreeg Jezus kritiek. In hoofdstuk 3 loopt dat verder op.",
+   "passage": {
+    "chapter": 3,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Markus 3",
+   "scenes": [
+    {
+     "title": "Een hand op sabbat",
+     "ref": "Markus 3:1-6",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus komt weer in een synagoge. Daar is een man met een verlamde hand. Het is sabbat. Sommigen letten scherp op: als Jezus de man geneest, kunnen ze Hem beschuldigen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 3,
+        "from": 4,
+        "to": 4
+       }
+      },
+      {
+       "k": "text",
+       "text": "Niemand geeft antwoord. Jezus is boos en verdrietig, omdat hun hart zo hard is."
+      },
+      {
+       "k": "text",
+       "text": "Hij laat de man zijn hand uitsteken. De hand is weer gezond."
+      },
+      {
+       "k": "ask",
+       "q": "Wat laat Jezus hier zien over de sabbat?",
+       "options": [
+        "Op sabbat mag je iemand goed doen",
+        "Op sabbat moet je wachten met helpen",
+        "De sabbat is niet belangrijk"
+       ],
+       "answer": 0,
+       "reply": "In hoofdstuk 2 zei Jezus al dat de sabbat er is voor de mens. Daarom helpt Hij deze man, ook op de rustdag."
+      },
+      {
+       "k": "text",
+       "text": "De farizeeën lopen naar buiten. Samen met de aanhangers van Herodes maken ze een plan om Jezus te doden."
+      }
+     ]
+    },
+    {
+     "title": "Mensen van alle kanten",
+     "ref": "Markus 3:7-12",
+     "icon": "crowd",
+     "place": "Meer van Galilea",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus gaat met zijn leerlingen naar het meer. Een grote menigte volgt Hem."
+      },
+      {
+       "k": "text",
+       "text": "Ze komen niet alleen uit Galilea. Ze komen ook uit Jeruzalem, uit Idumea ver in het zuiden, en uit de buurt van Tyrus en Sidon in het noorden."
+      },
+      {
+       "k": "text",
+       "text": "Jezus heeft veel mensen genezen. Daarom wil iedereen die ziek is Hem aanraken. Het gedrang wordt steeds groter."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 3,
+        "from": 9,
+        "to": 10
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waarom moet er een bootje klaarliggen?",
+       "options": [
+        "Zodat Jezus kan gaan vissen",
+        "Zodat Jezus ruimte houdt als de mensen te hard duwen",
+        "Zodat de zieken naar huis kunnen varen"
+       ],
+       "answer": 1,
+       "reply": "Alle zieken willen bij Hem zijn. Met een bootje dichtbij komt Hij niet in de verdrukking."
+      }
+     ],
+     "mapPlaces": [
+      "Jeruzalem",
+      "Idumea",
+      "Tyrus",
+      "Sidon"
+     ]
+    },
+    {
+     "title": "Twaalf op de berg",
+     "ref": "Markus 3:13-19",
+     "icon": "mountain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus gaat een berg op. Hij roept de mensen die Hij zelf wil, en zij komen naar Hem toe."
+      },
+      {
+       "k": "text",
+       "text": "Hij kiest er twaalf uit. Wat gaan zij doen?"
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 3,
+        "from": 14,
+        "to": 15
+       }
+      },
+      {
+       "k": "text",
+       "text": "Simon krijgt een nieuwe naam: Petrus. De broers Jakobus en Johannes noemt Jezus de zonen van de donder."
+      },
+      {
+       "k": "text",
+       "text": "De laatste naam in de rij is Judas Iskariot. Markus vertelt er meteen bij dat hij Jezus later zal verraden."
+      }
+     ]
+    },
+    {
+     "title": "Een zware beschuldiging",
+     "ref": "Markus 3:20-30",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus is in een huis. Het is zo druk dat ze niet eens kunnen eten. Zijn familie hoort het en wil Hem meenemen. Zij denken dat Hij buiten zinnen is."
+      },
+      {
+       "k": "text",
+       "text": "Schriftgeleerden zijn helemaal uit Jeruzalem gekomen. Zij zeggen dat Jezus kwade geesten wegjaagt met hulp van de duivel."
+      },
+      {
+       "k": "text",
+       "text": "Jezus geeft antwoord met een voorbeeld: een koninkrijk dat tegen zichzelf vecht."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 3,
+        "from": 24,
+        "to": 26
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat wil Jezus met dit voorbeeld zeggen?",
+       "options": [
+        "Dat Hij een eigen koninkrijk wil beginnen",
+        "Dat de satan Hem af en toe helpt",
+        "Dat de satan niet tegen zichzelf gaat vechten"
+       ],
+       "answer": 2,
+       "reply": "Wie tegen zichzelf vecht, valt uit elkaar. Dus de beschuldiging klopt niet."
+      },
+      {
+       "k": "text",
+       "text": "Dan waarschuwt Hij hen ernstig. Zij noemen het werk van de Heilige Geest iets kwaads."
+      }
+     ]
+    },
+    {
+     "title": "Wie is mijn familie?",
+     "ref": "Markus 3:31-35",
+     "icon": "family",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De moeder en broers van Jezus staan buiten. Ze laten Hem roepen. Binnen zitten mensen in een kring om Hem heen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 3,
+        "from": 33,
+        "to": 33
+       }
+      },
+      {
+       "k": "text",
+       "text": "Jezus kijkt de kring rond naar de mensen die bij Hem zitten."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 3,
+        "from": 34,
+        "to": 35
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "Waar kwamen al die mensen vandaan?",
+   "focus": [
+    "Meer van Galilea",
+    "Jeruzalem",
+    "Idumea",
+    "Tyrus",
+    "Sidon"
+   ],
+   "notes": {
+    "Meer van Galilea": "Hier is Jezus als de grote menigte naar Hem toe komt (3:7).",
+    "Jeruzalem": "Uit Jeruzalem komen mensen naar Jezus (3:8), maar ook de schriftgeleerden die Hem beschuldigen (3:22).",
+    "Idumea": "Idumea ligt ver in het zuiden. Ook daar hebben ze over Jezus gehoord (3:8).",
+    "Tyrus": "Een havenstad in het noorden, aan de Middellandse Zee (3:8).",
+    "Sidon": "Nog iets noordelijker dan Tyrus (3:8)."
+   },
+   "tasks": [
+    {
+     "q": "Bij welk water kwam de grote menigte naar Jezus?",
+     "place": "Meer van Galilea",
+     "exp": "Jezus ging met zijn leerlingen naar het meer (3:7)."
+    },
+    {
+     "q": "Welke streek ligt ver in het zuiden?",
+     "place": "Idumea",
+     "exp": "Zelfs uit Idumea kwamen mensen naar Jezus toe (3:8)."
+    },
+    {
+     "q": "Uit welke stad kwamen de schriftgeleerden die Jezus beschuldigden?",
+     "place": "Jeruzalem",
+     "exp": "Zij waren uit Jeruzalem gekomen (3:22)."
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "id": "boek-markus_3_o3",
+   "stage": "Verhaallijn",
+   "q": "Zet de gebeurtenissen uit Markus 3 in de goede volgorde",
+   "items": [
+    "Jezus geneest een hand op sabbat",
+    "Een grote menigte komt naar het meer",
+    "Jezus kiest twaalf mensen uit",
+    "Jezus vertelt wie zijn familie is"
+   ],
+   "exp": "Eerst de hand (1-6), dan de menigte (7-12), de twaalf (13-19) en als laatste de familie (31-35).",
+   "passage": {
+    "chapter": 3,
+    "from": 1,
+    "to": 35
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees rustig. Let op wie er bij Jezus zijn en wie er buiten blijven staan.",
+   "passages": [
+    {
+     "chapter": 3,
+     "from": 13,
+     "to": 19
+    },
+    {
+     "chapter": 3,
+     "from": 31,
+     "to": 35
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "id": "boek-markus_3_q3_tf",
+   "stage": "Begrip",
+   "kind": "Waar of onwaar",
+   "q": "De twaalf moeten eerst bij Jezus zijn. Daarna stuurt Hij hen eropuit.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Jezus kiest de twaalf om bij Hem te zijn en om hen uit te sturen met het goede nieuws (3:14).",
+   "passage": {
+    "chapter": 3,
+    "from": 14,
+    "to": 15
+   }
+  },
+  {
+   "t": "mc",
+   "id": "boek-markus_3_q3_reactie",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wat doen de farizeeën nadat Jezus de hand heeft genezen?",
+   "options": [
+    "Ze maken een plan om Jezus te doden",
+    "Ze danken God",
+    "Ze vragen Jezus om uitleg"
+   ],
+   "answer": 0,
+   "exp": "Samen met de aanhangers van Herodes overleggen ze hoe ze Jezus kunnen doden (3:6).",
+   "passage": {
+    "chapter": 3,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "match",
+   "id": "boek-markus_3_q3_match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "Simon",
+     "krijgt de naam Petrus"
+    ],
+    [
+     "Judas Iskariot",
+     "zal Jezus verraden"
+    ],
+    [
+     "De schriftgeleerden",
+     "zeggen dat de duivel Jezus helpt"
+    ]
+   ],
+   "exp": "Simon krijgt de naam Petrus (vers 16), Judas zal Jezus verraden (19) en de schriftgeleerden beschuldigen Jezus (22).",
+   "passage": {
+    "chapter": 3,
+    "from": 16,
+    "to": 22
+   }
+  },
+  {
+   "t": "mc",
+   "id": "boek-markus_3_q3_who",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wie noemt Jezus zijn broer, zus en moeder?",
+   "options": [
+    "Alleen de twaalf",
+    "Iedereen die doet wat God wil",
+    "Alleen zijn eigen familie"
+   ],
+   "answer": 1,
+   "exp": "Wie de wil van God doet, hoort bij de familie van Jezus (3:35).",
+   "passage": {
+    "chapter": 3,
+    "from": 34,
+    "to": 35
+   }
+  },
+  {
+   "t": "mc",
+   "id": "boek-markus_3_q3_why",
+   "stage": "Begrip",
+   "kind": "Denkvraag",
+   "q": "Waarom klopt de beschuldiging van de schriftgeleerden niet, volgens Jezus?",
+   "options": [
+    "De satan bestaat niet",
+    "De schriftgeleerden waren er niet bij",
+    "De satan zou dan tegen zichzelf vechten"
+   ],
+   "answer": 2,
+   "exp": "Een koninkrijk dat tegen zichzelf vecht, valt uit elkaar. Zo zou de satan zijn eigen macht kapotmaken (3:23-26).",
+   "passage": {
+    "chapter": 3,
+    "from": 23,
+    "to": 26
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Waarom precies twaalf?",
+   "body": "Het volk Israël bestond uit twaalf stammen. Veel uitleggers zien in de twaalf leerlingen een teken dat God zijn volk opnieuw verzamelt.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Bij Hem zijn",
+     "value": "Eerst leren ze Jezus kennen"
+    },
+    {
+     "icon": "road",
+     "label": "Uitgestuurd",
+     "value": "Daarna gaan ze zelf op weg"
+    },
+    {
+     "icon": "scroll",
+     "label": "Apostel",
+     "value": "Dat woord betekent: iemand die gestuurd is"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Jezus noemt mensen die Gods wil doen zijn familie. Wat betekent het voor jou om bij die familie te horen?"
+  }
+ ]
+}

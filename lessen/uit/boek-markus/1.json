@@ -1,0 +1,529 @@
+{
+ "title": "Jezus begint",
+ "chapter": 1,
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het boek Markus",
+   "body": "Markus vertelt het verhaal van Jezus. Dit is goed om te weten voor je begint.",
+   "facts": [
+    {
+     "icon": "pen",
+     "label": "Schrijver",
+     "value": "Volgens de vroege kerk: Johannes Markus, die opschreef wat Petrus vertelde"
+    },
+    {
+     "icon": "people",
+     "label": "Eerste lezers",
+     "value": "Waarschijnlijk christenen in Rome die niet Joods waren"
+    },
+    {
+     "icon": "calendar",
+     "label": "Geschreven",
+     "value": "Ergens tussen 55 en 70 na Christus"
+    },
+    {
+     "icon": "road",
+     "label": "Stijl",
+     "value": "Kort en snel: het verhaal springt van gebeurtenis naar gebeurtenis"
+    }
+   ],
+   "source": "Bron: Algemene info over Markus in de app"
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Het boek in vier delen",
+   "body": "Zo is Markus opgebouwd. Jij begint in deel 1.",
+   "current": 0,
+   "parts": [
+    {
+     "icon": "question",
+     "title": "Wie is Hij?",
+     "range": "1-8",
+     "desc": "Jezus trekt door Galilea en mensen vragen zich af wie Hij is."
+    },
+    {
+     "icon": "road",
+     "title": "Op weg",
+     "range": "8-10",
+     "desc": "Jezus gaat naar Jeruzalem en vertelt dat Hij zal lijden."
+    },
+    {
+     "icon": "house",
+     "title": "In Jeruzalem",
+     "range": "11-13",
+     "desc": "Jezus komt de stad binnen en spreekt in de tempel."
+    },
+    {
+     "icon": "cross",
+     "title": "Lijden en opstanding",
+     "range": "14-16",
+     "desc": "Jezus sterft aan het kruis en staat op uit de dood."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "id": "boek-markus_1_q1_ctx",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Hoe vertelt Markus zijn verhaal?",
+   "options": [
+    "Met een lange stamboom vooraf",
+    "Kort en snel, van gebeurtenis naar gebeurtenis",
+    "Vooral met lange toespraken"
+   ],
+   "answer": 1,
+   "exp": "Markus schrijft kort en met vaart. Dat merk je zo meteen in hoofdstuk 1: er gebeurt heel veel achter elkaar.",
+   "passage": {
+    "chapter": 1,
+    "from": 1,
+    "to": 13
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Markus 1",
+   "scenes": [
+    {
+     "title": "Een stem in de woestijn",
+     "ref": "Markus 1:1-8",
+     "icon": "desert",
+     "place": "Jordaan",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het verhaal begint in de woestijn. Daar staat Johannes de Doper, in een mantel van kameelhaar. Hij eet sprinkhanen en wilde honing."
+      },
+      {
+       "k": "text",
+       "text": "Johannes roept mensen op om hun leven om te keren. Uit het hele land en uit Jeruzalem komen ze naar hem toe. Hij doopt hen in de rivier de Jordaan."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 7,
+        "to": 8
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat wil Johannes met deze woorden duidelijk maken?",
+       "options": [
+        "Dat hij zelf de belangrijkste is",
+        "Dat het niet om hem gaat, maar om degene die na hem komt"
+       ],
+       "answer": 1,
+       "reply": "Johannes noemt degene die na hem komt sterker dan zichzelf. Hij bereidt de weg voor iemand anders."
+      }
+     ]
+    },
+    {
+     "title": "Jezus in de Jordaan",
+     "ref": "Markus 1:9-13",
+     "icon": "dove",
+     "place": "Jordaan",
+     "visual": "photo",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan komt Jezus. Hij komt uit Nazareth, een plaats in Galilea. Ook Hij laat zich door Johannes dopen in de Jordaan."
+      },
+      {
+       "k": "text",
+       "text": "Als Jezus uit het water komt, gaat de hemel open. De Geest daalt op Hem neer als een duif. En er klinkt een stem."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 11,
+        "to": 11
+       }
+      },
+      {
+       "k": "text",
+       "text": "Meteen daarna gaat Jezus de woestijn in. Hij is er veertig dagen. De satan stelt Hem op de proef, en engelen zorgen voor Hem."
+      }
+     ]
+    },
+    {
+     "title": "Vissers aan het meer",
+     "ref": "Markus 1:14-20",
+     "icon": "fish",
+     "place": "Meer van Galilea",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Johannes wordt gevangengenomen. Jezus gaat naar Galilea en vertelt het goede nieuws van God."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 15,
+        "to": 15
+       }
+      },
+      {
+       "k": "text",
+       "text": "Langs het meer ziet Hij twee broers, Simon en Andreas. Ze gooien hun net uit, want ze zijn vissers. Jezus roept hen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 17,
+        "to": 18
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waaraan zie je dat Simon en Andreas echt met Jezus mee willen?",
+       "options": [
+        "Ze vragen eerst bedenktijd",
+        "Ze maken eerst hun werk af",
+        "Ze laten hun netten meteen achter"
+       ],
+       "answer": 2,
+       "reply": "Vissen was hun werk, en toch laten ze hun netten liggen. Even verderop gaan ook de broers Jakobus en Johannes direct mee."
+      }
+     ]
+    },
+    {
+     "title": "Een dag in Kapernaüm",
+     "ref": "Markus 1:21-34",
+     "icon": "heal",
+     "place": "Kapernaum",
+     "visual": "photo",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het is sabbat, de Joodse rustdag. In Kapernaüm geeft Jezus uitleg in de synagoge. De mensen zijn verbaasd: Hij spreekt met gezag."
+      },
+      {
+       "k": "text",
+       "text": "Dan begint een man te schreeuwen. Hij heeft een onreine geest. Die geest weet wie Jezus is."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 25,
+        "to": 26
+       }
+      },
+      {
+       "k": "text",
+       "text": "Daarna gaat Jezus naar het huis van Simon en Andreas. De schoonmoeder van Simon heeft koorts. Jezus pakt haar hand en de koorts verdwijnt."
+      },
+      {
+       "k": "text",
+       "text": "Als de zon onder is, staat de hele stad voor de deur. Jezus geneest veel zieken."
+      }
+     ]
+    },
+    {
+     "title": "Vroeg in de ochtend",
+     "ref": "Markus 1:35-39",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het is nog donker. Jezus staat op, gaat naar een stille plek en bidt daar."
+      },
+      {
+       "k": "text",
+       "text": "Simon en de anderen gaan Hem zoeken. Als ze Hem vinden, zeggen ze dat iedereen Hem zoekt."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 38,
+        "to": 38
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waarom gaat Jezus niet terug naar de mensen die Hem zoeken?",
+       "options": [
+        "Hij is boos op hen",
+        "Hij wil het goede nieuws ook in andere plaatsen vertellen"
+       ],
+       "answer": 1,
+       "reply": "Jezus zegt dat Hij daarvoor gekomen is. Daarna trekt Hij door heel Galilea."
+      }
+     ]
+    },
+    {
+     "title": "De man die niemand aanraakt",
+     "ref": "Markus 1:40-45",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een melaatse man komt naar Jezus toe en valt op zijn knieën. Melaatsheid is een huidziekte. Wie het had, was onrein en moest apart wonen. Niemand raakte zo iemand aan."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 40,
+        "to": 40
+       }
+      },
+      {
+       "k": "text",
+       "text": "Jezus krijgt medelijden met hem. Hij doet wat niemand anders doet."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 41,
+        "to": 42
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waarom helpt Jezus deze man?",
+       "options": [
+        "Hij wil de mensen laten schrikken",
+        "Hij heeft medelijden met hem",
+        "De man heeft Hem betaald"
+       ],
+       "answer": 1,
+       "reply": "Jezus ziet hoe de man eraan toe is en dat raakt Hem. Daarom steekt Hij zijn hand uit."
+      },
+      {
+       "k": "text",
+       "text": "Jezus zegt dat hij het aan niemand mag vertellen. Maar de man vertelt het overal. Daarna kan Jezus niet meer gewoon een stad in, zoveel mensen komen er op Hem af."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "Waar was je net?",
+   "focus": [
+    "Jordaan",
+    "Nazareth",
+    "Kapernaum",
+    "Jeruzalem"
+   ],
+   "notes": {
+    "Jordaan": "In deze rivier doopt Johannes de mensen, en ook Jezus (1:5, 1:9).",
+    "Nazareth": "Hier komt Jezus vandaan (1:9).",
+    "Kapernaum": "Hier spreekt Jezus in de synagoge en geneest Hij veel mensen (1:21-34). De stad ligt aan het Meer van Galilea.",
+    "Jeruzalem": "Ook uit deze stad komen mensen naar Johannes toe (1:5)."
+   },
+   "tasks": [
+    {
+     "q": "Waar werd Jezus gedoopt? Tik op de kaart.",
+     "place": "Jordaan",
+     "exp": "Johannes doopte Jezus in de rivier de Jordaan (1:9)."
+    },
+    {
+     "q": "Uit welke plaats kwam Jezus?",
+     "place": "Nazareth",
+     "exp": "Jezus kwam uit Nazareth in Galilea (1:9)."
+    },
+    {
+     "q": "In welke stad sprak Jezus in de synagoge?",
+     "place": "Kapernaum",
+     "exp": "Dat was op de sabbat in Kapernaüm (1:21)."
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "id": "boek-markus_1_o1",
+   "stage": "Verhaallijn",
+   "q": "Zet de gebeurtenissen uit Markus 1 in de goede volgorde",
+   "items": [
+    "Jezus wordt gedoopt",
+    "Vier vissers gaan met Jezus mee",
+    "Jezus geneest een man in de synagoge",
+    "Een melaatse man wordt genezen"
+   ],
+   "exp": "Eerst de doop (vers 9-11), dan de vissers (16-20), de man in de synagoge (21-28) en als laatste de melaatse man (40-45).",
+   "passage": {
+    "chapter": 1,
+    "from": 9,
+    "to": 45
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees deze twee stukken rustig zelf. Let op wat de stem zegt en op wat Jezus doet.",
+   "passages": [
+    {
+     "chapter": 1,
+     "from": 9,
+     "to": 11
+    },
+    {
+     "chapter": 1,
+     "from": 40,
+     "to": 45
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "id": "boek-markus_1_q1_tf",
+   "stage": "Begrip",
+   "kind": "Waar of onwaar",
+   "q": "Johannes de Doper noemt zichzelf sterker dan degene die na hem komt.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Het is andersom. Johannes zegt dat er iemand komt die sterker is dan hij (1:7).",
+   "passage": {
+    "chapter": 1,
+    "from": 7,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "id": "boek-markus_1_q1_doop",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wat zegt de stem uit de hemel als Jezus gedoopt is?",
+   "options": [
+    "Dat Jezus naar Jeruzalem moet gaan",
+    "Dat Johannes moet stoppen met dopen",
+    "Dat Jezus Gods geliefde Zoon is"
+   ],
+   "answer": 2,
+   "exp": "De stem noemt Jezus de geliefde Zoon, met wie God blij is (1:11).",
+   "passage": {
+    "chapter": 1,
+    "from": 11,
+    "to": 11
+   }
+  },
+  {
+   "t": "match",
+   "id": "boek-markus_1_q1_match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "Johannes de Doper",
+     "doopt mensen in de Jordaan"
+    ],
+    [
+     "Simon en Andreas",
+     "laten hun netten achter"
+    ],
+    [
+     "De melaatse man",
+     "vertelt overal wat er is gebeurd"
+    ]
+   ],
+   "exp": "Johannes doopt in de Jordaan (vers 5), Simon en Andreas laten hun netten achter (18) en de genezen man vertelt het overal (45).",
+   "passage": {
+    "chapter": 1,
+    "from": 16,
+    "to": 18
+   }
+  },
+  {
+   "t": "mc",
+   "id": "boek-markus_1_q1_who",
+   "stage": "Begrip",
+   "kind": "Wie zei het tegen wie",
+   "q": "Als U wilt, kunt U mij rein maken.",
+   "options": [
+    "Simon tegen Jezus",
+    "De melaatse man tegen Jezus",
+    "Jezus tegen Johannes de Doper"
+   ],
+   "answer": 1,
+   "exp": "De melaatse man valt op zijn knieën en zegt dit tegen Jezus (1:40).",
+   "passage": {
+    "chapter": 1,
+    "from": 40,
+    "to": 40
+   }
+  },
+  {
+   "t": "mc",
+   "id": "boek-markus_1_q1_why",
+   "stage": "Begrip",
+   "kind": "Denkvraag",
+   "q": "Waarom is het zo bijzonder dat Jezus de melaatse man aanraakt?",
+   "options": [
+    "Zo iemand was onrein en werd door niemand aangeraakt",
+    "Jezus had nog nooit iemand genezen",
+    "De man wilde niet geholpen worden"
+   ],
+   "answer": 0,
+   "exp": "Een melaatse moest apart wonen. Jezus heeft medelijden en raakt hem toch aan (1:41).",
+   "passage": {
+    "chapter": 1,
+    "from": 41,
+    "to": 41
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Het begin is een oude belofte",
+   "body": "Markus begint met woorden van de profeten. Eeuwen eerder schreven zij al over iemand die de weg zou klaarmaken.",
+   "facts": [
+    {
+     "icon": "scroll",
+     "label": "Maleachi",
+     "value": "God stuurt een bode vooruit"
+    },
+    {
+     "icon": "desert",
+     "label": "Jesaja",
+     "value": "Een stem roept om de weg klaar te maken"
+    },
+    {
+     "icon": "water",
+     "label": "Markus",
+     "value": "Die stem is Johannes de Doper"
+    }
+   ],
+   "passages": [
+    {
+     "chapter": 3,
+     "from": 1,
+     "to": 1,
+     "book": "Maleachi"
+    },
+    {
+     "chapter": 40,
+     "from": 3,
+     "to": 3,
+     "book": "Jesaja"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Jezus raakt iemand aan die door iedereen gemeden wordt. Wie wordt in jouw omgeving gemeden, en wat zou jij kunnen doen?"
+  }
+ ]
+}

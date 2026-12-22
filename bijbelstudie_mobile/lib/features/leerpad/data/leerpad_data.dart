@@ -6,27 +6,32 @@ import 'package:latlong2/latlong.dart';
 
 import '../../../core/data/bible_books.dart';
 import '../domain/leerpad_models.dart';
+import 'leerpad_index.g.dart';
 
-/// The books whose chapters have an interactive lesson in the app, by the
-/// server's study id. Another book is another JSON file here plus a line in
-/// this list; every chapter not listed keeps the classic lesson.
-const _bundled = <String, ({String asset, Set<int> chapters})>{
-  'boek-markus': (asset: 'assets/leerpad/markus.json', chapters: {1, 2, 3}),
-};
-
-/// The study ids above, for the study choice.
-Iterable<String> get leerpadStudyIds => _bundled.keys;
+/// The books that lead the study choice.
+const leerpadLeading = [
+  'boek-markus',
+  'boek-johannes',
+  'boek-genesis',
+  'boek-psalmen',
+];
 
 bool hasLeerpadLesson(String studyId, int day) =>
-    _bundled[studyId]?.chapters.contains(day) ?? false;
+    leerpadIndex[studyId]?.contains(day) ?? false;
 
+/// The lessons of one study: `assets/leerpad/<studyId>.json`, written by
+/// `lessen/bouw.py`.
 final leerpadCourseProvider = FutureProvider.family<LeerpadCourse, String>((
   ref,
   studyId,
 ) async {
-  final entry = _bundled[studyId];
-  if (entry == null) throw StateError('No leerpad lessons for $studyId');
-  final raw = await rootBundle.loadString(entry.asset);
+  if (!leerpadIndex.containsKey(studyId)) {
+    throw StateError('No leerpad lessons for $studyId');
+  }
+  final raw = await rootBundle.loadString(
+    'assets/leerpad/$studyId.json',
+    cache: false,
+  );
   return LeerpadCourse.fromJson(jsonDecode(raw) as Map<String, dynamic>);
 });
 

@@ -178,12 +178,13 @@ class AskBeat extends LeerpadBeat {
 
 class MapStep extends LeerpadStep {
   const MapStep({
+    String stage = 'Verhaallijn',
     required this.title,
     required this.focus,
     required this.notes,
     required this.also,
     this.tasks = const [],
-  }) : super('Verhaallijn');
+  }) : super(stage);
 
   final String title;
 
@@ -209,12 +210,13 @@ class MapTask {
 
 class OrderStep extends LeerpadStep {
   const OrderStep({
+    String stage = 'Verhaallijn',
     required this.id,
     required this.q,
     required this.items,
     required this.exp,
     required this.passage,
-  }) : super('Verhaallijn');
+  }) : super(stage);
 
   final String id;
   final String q;
@@ -299,17 +301,20 @@ extension LeerpadQuestion on LeerpadStep {
 
 class LeerpadLesson {
   const LeerpadLesson({
+    required this.book,
     required this.title,
     required this.chapter,
     required this.steps,
   });
 
+  /// A theme study moves between books, so the book belongs to the lesson.
+  final String book;
   final String title;
   final int chapter;
   final List<LeerpadStep> steps;
 }
 
-/// The lessons of one bible book, keyed by chapter.
+/// The lessons of one study, keyed by day (a book study: the chapter).
 class LeerpadCourse {
   const LeerpadCourse({
     required this.book,
@@ -333,11 +338,15 @@ class LeerpadCourse {
         for (final MapEntry(:key, :value)
             in (json['lessons'] as Map<String, dynamic>).entries)
           int.parse(key): LeerpadLesson(
-            title: (value as Map<String, dynamic>)['title'] as String,
+            book: (value as Map<String, dynamic>)['book'] as String? ?? book,
+            title: value['title'] as String,
             chapter: (value['chapter'] as num).toInt(),
             steps: [
               for (final step in value['steps'] as List)
-                _step(step as Map<String, dynamic>, book),
+                _step(
+                  step as Map<String, dynamic>,
+                  value['book'] as String? ?? book,
+                ),
             ],
           ),
       },
@@ -423,6 +432,7 @@ LeerpadStep _step(Map<String, dynamic> j, String book) {
       );
     case 'map':
       return MapStep(
+        stage: stage.isEmpty ? 'Verhaallijn' : stage,
         title: j['title'] as String,
         focus: (j['focus'] as List).cast<String>(),
         notes: (j['notes'] as Map<String, dynamic>).map(
@@ -441,6 +451,7 @@ LeerpadStep _step(Map<String, dynamic> j, String book) {
       );
     case 'order':
       return OrderStep(
+        stage: stage.isEmpty ? 'Verhaallijn' : stage,
         id: j['id'] as String,
         q: j['q'] as String,
         items: (j['items'] as List).cast<String>(),
