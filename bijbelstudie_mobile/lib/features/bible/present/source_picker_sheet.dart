@@ -11,13 +11,12 @@ import '../domain/copy_policy.dart';
 import '../domain/version_catalog.dart';
 import 'bible_providers.dart';
 import 'book_download_button.dart';
-import 'version_badge.dart';
 
 /// Translation picker. Only allowlisted versions ever reach the client, so
 /// there is nothing to filter here - the server already did it.
 ///
-/// Opens on the canvas colour rather than on card white: every translation is
-/// its own card, and a card needs something to sit on. The book picker below
+/// Opens on the canvas colour rather than on card white: each language is one
+/// raised list, and that needs something to sit on. The book picker below
 /// keeps the raised fill, because its rows are rows.
 Future<void> showVersionPickerSheet(BuildContext context, WidgetRef ref) {
   return showModalBottomSheet<void>(
@@ -54,7 +53,7 @@ Future<void> showBookPickerSheet(BuildContext context, WidgetRef ref) {
 /// the palette has - which is the treatment for a label *inside* a screen, not
 /// for the name of the thing you just opened. It is a sheet title now, in the
 /// display face. Its left edge is 16, the same inset the rows below use
-/// (book rows, translation cards and the search field), so title and content
+/// (book rows, translation lists and the search field), so title and content
 /// share one edge.
 class _SheetFrame extends StatelessWidget {
   const _SheetFrame({required this.title, required this.child});
@@ -160,7 +159,7 @@ class _VersionPickerState extends ConsumerState<_VersionPicker> {
     final current = ref.watch(readerLocationProvider).versionId;
     final needle = _query.text.trim().toLowerCase();
 
-    // What is already on the device, per translation, so a card can say so.
+    // What is already on the device, per translation, so a row can say so.
     // Read off the loaded value only: the picker never waits on the cache, and
     // no counts yet simply means no offline line yet.
     final offline = _offlineBookCounts(
@@ -207,26 +206,29 @@ class _VersionPickerState extends ConsumerState<_VersionPicker> {
                   padding: const EdgeInsets.fromLTRB(16, 2, 16, 28),
                   children: [
                     for (final group in groups) ...[
-                      LanguageSectionHeader(
-                        label: group.label,
-                        count: group.versions.length,
+                      _LanguageHeading(label: group.label),
+                      _VersionGroup(
+                        children: [
+                          for (final version in group.versions)
+                            _VersionRow(
+                              version: version,
+                              selected: version.id == current,
+                              offlineBooks: offline[version.id] ?? 0,
+                              onTap: () {
+                                ref
+                                    .read(readerLocationProvider.notifier)
+                                    .openChapter(versionId: version.id);
+                                Navigator.of(context).pop();
+                              },
+                            ),
+                        ],
                       ),
-                      for (final version in group.versions)
-                        Padding(
-                          padding: const EdgeInsets.only(bottom: 10),
-                          child: _VersionCard(
-                            version: version,
-                            selected: version.id == current,
-                            offlineBooks: offline[version.id] ?? 0,
-                            onTap: () {
-                              ref
-                                  .read(readerLocationProvider.notifier)
-                                  .openChapter(versionId: version.id);
-                              Navigator.of(context).pop();
-                            },
-                          ),
-                        ),
                     ],
+                    _SourceNotes(
+                      versions: [
+                        for (final group in groups) ...group.versions,
+                      ],
+                    ),
                   ],
                 );
               },
@@ -309,20 +311,75 @@ Map<String, int> _offlineBookCounts(List<OfflineBook> books) {
   return counts;
 }
 
-/// One translation, as a card.
-///
-/// Was a full-bleed row with a hairline under it, which put nine translations
-/// in a column of identical stripes and left the reader reading names to find
-/// the one they wanted. The card gives each translation an edge of its own and
-/// lets the chosen one be a different object rather than a tinted stripe.
-///
-/// Reading order is deliberate: the short code first, because that is the
-/// handle a reader already has for a translation (`SV`, `KJV`) and the same
-/// code the reader's badge shows; then the full Dutch name; then the quiet
-/// facts - who holds the text, what is downloaded, what the licence allows.
-/// Nothing here is an icon standing in for a word.
-class _VersionCard extends StatelessWidget {
-  const _VersionCard({
+/// The language name above its list. Sentence case and muted: it orders the
+/// list, it is not one of the choices.
+class _LanguageHeading extends StatelessWidget {
+  const _LanguageHeading({required this.label});
+
+  final String label;
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    return Semantics(
+      header: true,
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(4, 14, 4, 8),
+        child: Text(
+          label,
+          style: AppTheme.bodyStrong.copyWith(
+            fontSize: 13,
+            color: AppTheme.inkMuted,
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// The translations of one language as a single list, so nine choices read as
+/// two lists instead of nine separate boxes.
+class _VersionGroup extends StatelessWidget {
+  const _VersionGroup({required this.children});
+
+  final List<Widget> children;
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    return Container(
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(AppTheme.radiusLg),
+        border: Border.all(color: AppTheme.rule),
+      ),
+      clipBehavior: Clip.antiAlias,
+      // Material, so the rows' ink shows above the fill.
+      child: Material(
+        color: AppTheme.paperRaised,
+        child: Column(
+          children: [
+            for (var i = 0; i < children.length; i++) ...[
+              if (i > 0)
+                Divider(
+                  height: 1,
+                  thickness: 1,
+                  indent: 16,
+                  color: AppTheme.rule,
+                ),
+              children[i],
+            ],
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// One translation: its name, its short code in the same quiet line as what is
+/// downloaded, and a check when it is the one being read. Who holds the text
+/// and what may be copied is in [_SourceNotes], under the list.
+class _VersionRow extends StatelessWidget {
+  const _VersionRow({
     required this.version,
     required this.selected,
     required this.offlineBooks,
@@ -342,142 +399,158 @@ class _VersionCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    // Same answer the download button and the verse sheet get, from the same
-    // policy file - a translation may be read here either way, so this is a
-    // note about copying, not a lock on the row.
-    final restricted = isCopyRestricted(version.id);
+    final code = VersionCatalog.shortCode(version);
+    final offline = switch (offlineBooks) {
+      0 => null,
+      1 => '1 boek offline',
+      _ => '$offlineBooks boeken offline',
+    };
 
     return Semantics(
       button: true,
       selected: selected,
       label: [
         version.name,
-        'afkorting ${VersionCatalog.shortCode(version)}',
+        'afkorting $code',
+        ?offline,
         if (selected) 'nu geopend',
       ].join(', '),
       excludeSemantics: true,
-      child: AppCard(
-        onTap: onTap,
-        radius: AppTheme.radiusMd,
-        padding: const EdgeInsets.all(12),
-        color: selected ? AppTheme.tealTint : AppTheme.paperRaised,
-        borderColor: selected ? AppTheme.teal : AppTheme.rule,
-        child: Row(
-          children: [
-            VersionBadge.forVersion(version, selected: selected, size: 46),
-            const SizedBox(width: 12),
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    version.name,
-                    style: AppTheme.displayTitle.copyWith(
-                      fontSize: 15.5,
-                      height: 1.25,
-                    ),
-                    maxLines: 2,
-                    overflow: TextOverflow.ellipsis,
-                  ),
-                  if (version.attribution.isNotEmpty) ...[
-                    const SizedBox(height: 3),
-                    Text(
-                      version.attribution,
-                      style: AppTheme.caption.copyWith(
-                        fontSize: 11.5,
-                        height: 1.35,
-                        color: AppTheme.inkFaint,
+      child: InkWell(
+        onTap: AppHaptics.select(onTap),
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(minHeight: 60),
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
+            child: Row(
+              children: [
+                Expanded(
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        version.name,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: AppTheme.bodyStrong.copyWith(
+                          fontSize: 15,
+                          fontWeight: selected
+                              ? FontWeight.w600
+                              : FontWeight.w500,
+                          color: AppTheme.ink,
+                        ),
                       ),
-                      maxLines: 2,
-                      overflow: TextOverflow.ellipsis,
-                    ),
-                  ],
-                  if (offlineBooks > 0)
-                    _VersionFact(
-                      icon: Icons.offline_pin_outlined,
-                      label: offlineBooks == 1
-                          ? '1 boek offline beschikbaar'
-                          : '$offlineBooks boeken offline beschikbaar',
-                    ),
-                  if (restricted)
-                    const _VersionFact(
-                      icon: Icons.lock_outline,
-                      label: 'Alleen losse verzen kopiëren',
-                    ),
+                      const SizedBox(height: 2),
+                      Text(
+                        offline == null ? code : '$code · $offline',
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: AppTheme.caption.copyWith(
+                          fontSize: 12,
+                          color: AppTheme.inkMuted,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+                if (selected) ...[
+                  const SizedBox(width: 12),
+                  Icon(Icons.check_rounded, size: 22, color: AppTheme.teal),
                 ],
-              ),
-            ),
-            const SizedBox(width: 10),
-            _SelectionMark(selected: selected),
-          ],
-        ),
-      ),
-    );
-  }
-}
-
-/// One quiet fact under a translation's name - what is downloaded, what the
-/// licence allows. Small icon, small type, muted ink: a detail of the card,
-/// never competing with the name above it.
-class _VersionFact extends StatelessWidget {
-  const _VersionFact({required this.icon, required this.label});
-
-  final IconData icon;
-  final String label;
-
-  @override
-  Widget build(BuildContext context) {
-    AppTheme.dependOn(context);
-    return Padding(
-      padding: const EdgeInsets.only(top: 5),
-      child: Row(
-        children: [
-          Icon(icon, size: 13, color: AppTheme.inkMuted),
-          const SizedBox(width: 5),
-          Expanded(
-            child: Text(
-              label,
-              style: AppTheme.caption.copyWith(fontSize: 11.5, height: 1.2),
-              maxLines: 1,
-              overflow: TextOverflow.ellipsis,
+              ],
             ),
           ),
-        ],
+        ),
       ),
     );
   }
 }
 
-/// Filled when this is the open translation, an empty ring when it is not.
-///
-/// A tint on the card was doing this job alone, which is not enough: tints
-/// read as decoration, and the two Dutch cards nearest the top of the list
-/// looked much the same. A solid mark is unambiguous at a glance and in a
-/// screenshot.
-class _SelectionMark extends StatelessWidget {
-  const _SelectionMark({required this.selected});
+/// Who holds each text and which ones only allow single verses to be copied.
+/// Folded away under the list: it matters, but not while choosing.
+class _SourceNotes extends StatefulWidget {
+  const _SourceNotes({required this.versions});
 
-  final bool selected;
+  final List<BibleSource> versions;
+
+  @override
+  State<_SourceNotes> createState() => _SourceNotesState();
+}
+
+class _SourceNotesState extends State<_SourceNotes> {
+  bool _open = false;
 
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    if (!selected) {
-      return Container(
-        width: 22,
-        height: 22,
-        decoration: BoxDecoration(
-          shape: BoxShape.circle,
-          border: Border.all(color: AppTheme.ruleStrong, width: 1.5),
+    final muted = AppTheme.caption.copyWith(
+      fontSize: 12,
+      height: 1.4,
+      color: AppTheme.inkMuted,
+    );
+    final notes = [
+      for (final version in widget.versions)
+        (
+          version.name,
+          [
+            if (version.attribution.isNotEmpty) version.attribution,
+            // The same policy the download button and the verse sheet follow.
+            if (isCopyRestricted(version.id)) 'Alleen losse verzen kopiëren.',
+          ].join('\n'),
         ),
-      );
-    }
-    return Container(
-      width: 22,
-      height: 22,
-      alignment: Alignment.center,
-      decoration: BoxDecoration(color: AppTheme.teal, shape: BoxShape.circle),
-      child: const Icon(Icons.check, size: 14, color: Colors.white),
+    ].where((note) => note.$2.isNotEmpty).toList();
+    if (notes.isEmpty) return const SizedBox.shrink();
+
+    return Padding(
+      padding: const EdgeInsets.only(top: 12),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Semantics(
+            button: true,
+            expanded: _open,
+            child: InkWell(
+              borderRadius: BorderRadius.circular(AppTheme.radiusSm),
+              onTap: AppHaptics.select(() => setState(() => _open = !_open)),
+              child: Padding(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 4,
+                  vertical: 14,
+                ),
+                child: Row(
+                  children: [
+                    Expanded(child: Text('Bronnen en rechten', style: muted)),
+                    Icon(
+                      _open ? Icons.expand_less : Icons.expand_more,
+                      size: 18,
+                      color: AppTheme.inkFaint,
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ),
+          if (_open)
+            for (final (name, note) in notes)
+              Padding(
+                padding: const EdgeInsets.fromLTRB(4, 0, 4, 12),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      name,
+                      style: muted.copyWith(
+                        fontWeight: FontWeight.w600,
+                        color: AppTheme.ink,
+                      ),
+                    ),
+                    Text(note, style: muted),
+                  ],
+                ),
+              ),
+        ],
+      ),
     );
   }
 }

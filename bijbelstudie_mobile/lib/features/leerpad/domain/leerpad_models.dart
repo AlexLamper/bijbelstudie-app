@@ -1,10 +1,10 @@
-/// The learning path ("Leerpad"): a course is a book's worth of short lessons,
-/// each lesson a queue of steps (context, storyline, reading, understanding,
-/// depth).
+/// The interactive lessons inside "Mijn pad": per bible book one JSON document,
+/// per chapter one lesson, per lesson a list of typed steps (context,
+/// storyline, reading, understanding, depth).
 ///
-/// Everything here is plain data. A course is one JSON document and a lesson is
-/// a list of typed steps, so another book is more content, not more code - see
-/// `assets/leerpad/` and `docs/leerpad-content.md`.
+/// Everything here is plain data, so another book is more content, not more
+/// code. The path itself (which lesson is open, energy, XP, practice rounds,
+/// tests) stays the server's: see features/learn.
 library;
 
 /// A stretch of verses in one chapter. The book defaults to the course's book.
@@ -21,7 +21,10 @@ class LeerpadPassage {
   final int from;
   final int to;
 
-  factory LeerpadPassage.fromJson(Map<String, dynamic> json, String defaultBook) {
+  factory LeerpadPassage.fromJson(
+    Map<String, dynamic> json,
+    String defaultBook,
+  ) {
     final from = (json['from'] as num).toInt();
     return LeerpadPassage(
       book: json['book'] as String? ?? defaultBook,
@@ -31,9 +34,8 @@ class LeerpadPassage {
     );
   }
 
-  String get label => from == to
-      ? '$book $chapter:$from'
-      : '$book $chapter:$from-$to';
+  String get label =>
+      from == to ? '$book $chapter:$from' : '$book $chapter:$from-$to';
 }
 
 sealed class LeerpadStep {
@@ -51,6 +53,7 @@ class InfoStep extends LeerpadStep {
     required this.body,
     this.source,
     this.passages = const [],
+    this.facts = const [],
   }) : super(stage);
 
   final String title;
@@ -59,39 +62,108 @@ class InfoStep extends LeerpadStep {
 
   /// Verses shown below the text, in the reader's own translation.
   final List<LeerpadPassage> passages;
+
+  /// Short facts shown as a row of icons rather than as prose.
+  final List<LeerpadFact> facts;
 }
 
-class StoryStep extends LeerpadStep {
-  const StoryStep({
-    required this.n,
-    required this.of,
+class LeerpadFact {
+  const LeerpadFact(this.icon, this.label, this.value);
+
+  final String icon;
+  final String label;
+  final String value;
+}
+
+/// How a book is built up, drawn as connected parts with the reader's own
+/// chapter marked.
+class OutlineStep extends LeerpadStep {
+  const OutlineStep({
+    required String stage,
     required this.title,
-    required this.ref,
     required this.body,
-  }) : super('Verhaallijn');
+    required this.current,
+    required this.parts,
+  }) : super(stage);
 
-  final int n;
-  final int of;
   final String title;
-  final String ref;
   final String body;
+  final int current;
+  final List<LeerpadPart> parts;
 }
 
-class PlaceStep extends LeerpadStep {
-  const PlaceStep({
+class LeerpadPart {
+  const LeerpadPart({
+    required this.icon,
+    required this.title,
+    required this.range,
+    required this.desc,
+  });
+
+  final String icon;
+  final String title;
+  final String range;
+  final String desc;
+}
+
+/// The chapter as a walk: scene after scene, each opened beat by beat.
+class JourneyStep extends LeerpadStep {
+  const JourneyStep({
+    required String stage,
+    required this.title,
+    required this.scenes,
+  }) : super(stage);
+
+  final String title;
+  final List<LeerpadScene> scenes;
+}
+
+class LeerpadScene {
+  const LeerpadScene({
     required this.title,
     required this.ref,
+    required this.icon,
     required this.place,
-    required this.text,
-  }) : super('Verhaallijn');
+    required this.beats,
+  });
 
   final String title;
   final String ref;
+  final String icon;
 
-  /// The place name as the geo data spells it (Dutch), which is also how the
-  /// photograph is found.
-  final String place;
+  /// As the geo data spells it; null when the text names no place.
+  final String? place;
+  final List<LeerpadBeat> beats;
+}
+
+sealed class LeerpadBeat {
+  const LeerpadBeat();
+}
+
+class TextBeat extends LeerpadBeat {
+  const TextBeat(this.text);
   final String text;
+}
+
+/// Verses from the reader's own translation.
+class VerseBeat extends LeerpadBeat {
+  const VerseBeat(this.passage);
+  final LeerpadPassage passage;
+}
+
+/// A light question inside the story. Never graded.
+class AskBeat extends LeerpadBeat {
+  const AskBeat({
+    required this.q,
+    required this.options,
+    required this.answer,
+    required this.reply,
+  });
+
+  final String q;
+  final List<String> options;
+  final int answer;
+  final String reply;
 }
 
 class MapStep extends LeerpadStep {
@@ -100,6 +172,7 @@ class MapStep extends LeerpadStep {
     required this.focus,
     required this.notes,
     required this.also,
+    this.tasks = const [],
   }) : super('Verhaallijn');
 
   final String title;
@@ -111,6 +184,17 @@ class MapStep extends LeerpadStep {
 
   /// Extra places, by name, for context that the chapter's own place list lacks.
   final List<String> also;
+
+  /// "Waar gebeurde dit? Tik op de kaart."
+  final List<MapTask> tasks;
+}
+
+class MapTask {
+  const MapTask({required this.q, required this.place, required this.exp});
+
+  final String q;
+  final String place;
+  final String exp;
 }
 
 class OrderStep extends LeerpadStep {
@@ -182,138 +266,89 @@ class ReflectStep extends LeerpadStep {
 /// A step that is graded and can come back later.
 extension LeerpadQuestion on LeerpadStep {
   String? get questionId => switch (this) {
-        ChoiceStep s => s.id,
-        OrderStep s => s.id,
-        MatchStep s => s.id,
-        _ => null,
-      };
+    ChoiceStep s => s.id,
+    OrderStep s => s.id,
+    MatchStep s => s.id,
+    _ => null,
+  };
 
   LeerpadPassage? get answerPassage => switch (this) {
-        ChoiceStep s => s.passage,
-        OrderStep s => s.passage,
-        MatchStep s => s.passage,
-        _ => null,
-      };
+    ChoiceStep s => s.passage,
+    OrderStep s => s.passage,
+    MatchStep s => s.passage,
+    _ => null,
+  };
 
   String? get explanation => switch (this) {
-        ChoiceStep s => s.exp,
-        OrderStep s => s.exp,
-        MatchStep s => s.exp,
-        _ => null,
-      };
+    ChoiceStep s => s.exp,
+    OrderStep s => s.exp,
+    MatchStep s => s.exp,
+    _ => null,
+  };
 }
 
 class LeerpadLesson {
   const LeerpadLesson({
-    required this.id,
     required this.title,
     required this.chapter,
     required this.steps,
-    required this.learned,
   });
 
-  final String id;
   final String title;
   final int chapter;
   final List<LeerpadStep> steps;
-  final List<String> learned;
 }
 
-enum LeerpadNodeKind { lesson, practice, chest, test }
-
-class LeerpadNode {
-  const LeerpadNode({
-    required this.id,
-    required this.kind,
-    required this.title,
-    required this.sub,
-    required this.xp,
-    this.lessonId,
-    this.questions = const [],
-    this.pass = 0,
-  });
-
-  final String id;
-  final LeerpadNodeKind kind;
-  final String title;
-  final String sub;
-  final int xp;
-  final String? lessonId;
-  final List<String> questions;
-  final int pass;
-}
-
+/// The lessons of one bible book, keyed by chapter.
 class LeerpadCourse {
   const LeerpadCourse({
-    required this.id,
     required this.book,
-    required this.title,
-    required this.partTitle,
+    required this.studyId,
     required this.lessons,
-    required this.nodes,
   });
-
-  final String id;
 
   /// The app's book name ("Markus"): the key into the Bible and the places.
   final String book;
-  final String title;
-  final String partTitle;
-  final Map<String, LeerpadLesson> lessons;
-  final List<LeerpadNode> nodes;
 
-  /// Every graded step by id, for practice rounds and tests.
-  Map<String, LeerpadStep> get questions {
-    final out = <String, LeerpadStep>{};
-    for (final lesson in lessons.values) {
-      for (final step in lesson.steps) {
-        final id = step.questionId;
-        if (id != null) out[id] = step;
-      }
-    }
-    return out;
-  }
+  /// The server's study these lessons belong to ("boek-markus").
+  final String studyId;
+  final Map<int, LeerpadLesson> lessons;
 
   factory LeerpadCourse.fromJson(Map<String, dynamic> json) {
     final book = json['book'] as String;
-    final lessons = <String, LeerpadLesson>{};
-    (json['lessons'] as Map<String, dynamic>).forEach((id, raw) {
-      final m = raw as Map<String, dynamic>;
-      lessons[id] = LeerpadLesson(
-        id: id,
-        title: m['title'] as String,
-        chapter: (m['chapter'] as num).toInt(),
-        steps: (m['steps'] as List)
-            .map((s) => _step(s as Map<String, dynamic>, book))
-            .toList(growable: false),
-        learned: (m['learned'] as List? ?? const []).cast<String>(),
-      );
-    });
     return LeerpadCourse(
-      id: json['id'] as String,
       book: book,
-      title: json['title'] as String,
-      partTitle: json['partTitle'] as String? ?? json['title'] as String,
-      lessons: lessons,
-      nodes: (json['nodes'] as List).map((n) {
-        final m = n as Map<String, dynamic>;
-        return LeerpadNode(
-          id: m['id'] as String,
-          kind: LeerpadNodeKind.values.byName(m['kind'] as String),
-          title: m['title'] as String,
-          sub: m['sub'] as String? ?? '',
-          xp: (m['xp'] as num?)?.toInt() ?? 0,
-          lessonId: m['lesson'] as String?,
-          questions: (m['questions'] as List? ?? const []).cast<String>(),
-          pass: (m['pass'] as num?)?.toInt() ?? 0,
-        );
-      }).toList(growable: false),
+      studyId: json['studyId'] as String,
+      lessons: {
+        for (final MapEntry(:key, :value)
+            in (json['lessons'] as Map<String, dynamic>).entries)
+          int.parse(key): LeerpadLesson(
+            title: (value as Map<String, dynamic>)['title'] as String,
+            chapter: (value['chapter'] as num).toInt(),
+            steps: [
+              for (final step in value['steps'] as List)
+                _step(step as Map<String, dynamic>, book),
+            ],
+          ),
+      },
     );
   }
 }
 
 LeerpadPassage _passage(dynamic raw, String book) =>
     LeerpadPassage.fromJson(raw as Map<String, dynamic>, book);
+
+LeerpadBeat _beat(Map<String, dynamic> j, String book) => switch (j['k']) {
+  'text' => TextBeat(j['text'] as String),
+  'verse' => VerseBeat(_passage(j['passage'], book)),
+  'ask' => AskBeat(
+    q: j['q'] as String,
+    options: (j['options'] as List).cast<String>(),
+    answer: (j['answer'] as num).toInt(),
+    reply: j['reply'] as String? ?? '',
+  ),
+  _ => throw FormatException('Unknown leerpad beat: ${j['k']}'),
+};
 
 LeerpadStep _step(Map<String, dynamic> j, String book) {
   final stage = j['stage'] as String? ?? '';
@@ -322,33 +357,73 @@ LeerpadStep _step(Map<String, dynamic> j, String book) {
       return InfoStep(
         stage: stage,
         title: j['title'] as String,
-        body: j['body'] as String,
+        body: j['body'] as String? ?? '',
         source: j['source'] as String?,
         passages: (j['passages'] as List? ?? const [])
             .map((p) => _passage(p, book))
             .toList(growable: false),
+        facts: [
+          for (final f
+              in (j['facts'] as List? ?? const []).cast<Map<String, dynamic>>())
+            LeerpadFact(
+              f['icon'] as String? ?? 'book',
+              f['label'] as String,
+              f['value'] as String,
+            ),
+        ],
       );
-    case 'story':
-      return StoryStep(
-        n: (j['n'] as num).toInt(),
-        of: (j['of'] as num).toInt(),
+    case 'outline':
+      return OutlineStep(
+        stage: stage,
         title: j['title'] as String,
-        ref: j['ref'] as String,
-        body: j['body'] as String,
+        body: j['body'] as String? ?? '',
+        current: (j['current'] as num?)?.toInt() ?? 0,
+        parts: [
+          for (final p in (j['parts'] as List).cast<Map<String, dynamic>>())
+            LeerpadPart(
+              icon: p['icon'] as String? ?? 'book',
+              title: p['title'] as String,
+              range: p['range'] as String,
+              desc: p['desc'] as String? ?? '',
+            ),
+        ],
       );
-    case 'place':
-      return PlaceStep(
+    case 'journey':
+      return JourneyStep(
+        stage: stage,
         title: j['title'] as String,
-        ref: j['ref'] as String,
-        place: j['place'] as String,
-        text: j['text'] as String,
+        scenes: [
+          for (final s in (j['scenes'] as List).cast<Map<String, dynamic>>())
+            LeerpadScene(
+              title: s['title'] as String,
+              ref: s['ref'] as String,
+              icon: s['icon'] as String? ?? 'book',
+              place: s['place'] as String?,
+              beats: [
+                for (final b
+                    in (s['beats'] as List).cast<Map<String, dynamic>>())
+                  _beat(b, book),
+              ],
+            ),
+        ],
       );
     case 'map':
       return MapStep(
         title: j['title'] as String,
         focus: (j['focus'] as List).cast<String>(),
-        notes: (j['notes'] as Map<String, dynamic>).map((k, v) => MapEntry(k, v as String)),
+        notes: (j['notes'] as Map<String, dynamic>).map(
+          (k, v) => MapEntry(k, v as String),
+        ),
         also: (j['also'] as List? ?? const []).cast<String>(),
+        tasks: [
+          for (final t
+              in (j['tasks'] as List? ?? const []).cast<Map<String, dynamic>>())
+            MapTask(
+              q: t['q'] as String,
+              place: t['place'] as String,
+              exp: t['exp'] as String? ?? '',
+            ),
+        ],
       );
     case 'order':
       return OrderStep(
@@ -361,7 +436,9 @@ LeerpadStep _step(Map<String, dynamic> j, String book) {
     case 'read':
       return ReadStep(
         wise: j['wise'] as String,
-        passages: (j['passages'] as List).map((p) => _passage(p, book)).toList(growable: false),
+        passages: (j['passages'] as List)
+            .map((p) => _passage(p, book))
+            .toList(growable: false),
       );
     case 'mc':
       return ChoiceStep(

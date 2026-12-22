@@ -8,6 +8,7 @@ import '../../../core/notifications/permission_moment.dart'
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
 import '../../progress_tree/present/studio/progress_tree_studio_screen.dart' show publicProfileUrl;
+import '../../dashboard/present/widgets/home_header_actions.dart' show StreakFlamePill;
 import '../data/friend_models.dart';
 import '../data/friends_failure.dart';
 import '../data/friends_repository.dart';
@@ -404,15 +405,10 @@ class _ProfileBody extends StatelessWidget {
                               ),
                               if (person.streak > 0) ...[
                                 const SizedBox(width: 8),
-                                Icon(
-                                  Icons.local_fire_department,
-                                  size: 13,
-                                  color: AppTheme.flame,
-                                ),
-                                const SizedBox(width: 2),
-                                Text(
-                                  '${person.streak}',
-                                  style: AppTheme.caption.copyWith(fontSize: 12.5),
+                                StreakFlamePill(
+                                  label: '${person.streak}',
+                                  semanticsLabel: 'Reeks van ${person.streak} dagen',
+                                  height: 36,
                                 ),
                               ],
                             ],

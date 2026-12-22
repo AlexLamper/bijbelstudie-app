@@ -124,7 +124,7 @@ class _InviteCardState extends ConsumerState<_InviteCard> {
           // (`claimReferral` on the server). `youEarn` is false for a paying
           // member and for an inviter at the monthly cap, and then only the
           // friend's week is promised.
-          Text(
+          _HighlightWeek(
             overview.youEarn
                 ? 'Maakt een vriend via jouw link een account, dan krijgen jullie '
                       'allebei een week Pro.'
@@ -233,6 +233,38 @@ class _InviteCardState extends ConsumerState<_InviteCard> {
           ],
         ],
       ),
+    );
+  }
+}
+
+/// [text] with "een week Pro" in the app's green, so the gift is what the eye
+/// lands on.
+class _HighlightWeek extends StatelessWidget {
+  const _HighlightWeek(this.text, {required this.style});
+
+  final String text;
+  final TextStyle style;
+
+  static const _phrase = 'een week Pro';
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    final at = text.indexOf(_phrase);
+    if (at < 0) return Text(text, style: style);
+    return Text.rich(
+      TextSpan(
+        children: [
+          TextSpan(text: text.substring(0, at)),
+          TextSpan(
+            // Kept on one line: a split phrase would not stand out.
+            text: _phrase.replaceAll(' ', '\u00a0'),
+            style: TextStyle(color: AppTheme.tealStrong, fontWeight: FontWeight.w700),
+          ),
+          TextSpan(text: text.substring(at + _phrase.length)),
+        ],
+      ),
+      style: style,
     );
   }
 }

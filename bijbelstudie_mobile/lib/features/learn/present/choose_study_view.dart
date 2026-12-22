@@ -5,6 +5,7 @@ import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
 import '../../../core/ui/server_image.dart';
 import '../../studies/present/chapter_picker_sheet.dart';
+import '../../leerpad/data/leerpad_data.dart';
 import '../data/learn_models.dart';
 import '../data/learn_repository.dart';
 import 'learn_ui.dart';
@@ -41,9 +42,21 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final picked = _picked ?? widget.suggestions.firstOrNull;
-    final all = _expanded ? ref.watch(learnStudiesProvider) : null;
-    final suggested = widget.suggestions.map((s) => s.id).toSet();
+    final studies = ref.watch(learnStudiesProvider);
+    // The bible books with interactive lessons lead the list. Their cards come
+    // with the full list, so they join once that has answered.
+    final interactive = [
+      for (final id in leerpadStudyIds)
+        ?studies.value?.where((s) => s.id == id).firstOrNull,
+    ];
+    final interactiveIds = interactive.map((s) => s.id).toSet();
+    final suggestions = [
+      ...interactive,
+      ...widget.suggestions.where((s) => !interactiveIds.contains(s.id)),
+    ];
+    final picked = _picked ?? suggestions.firstOrNull;
+    final all = _expanded ? studies : null;
+    final suggested = suggestions.map((s) => s.id).toSet();
     final query = _query.trim().toLowerCase();
     final rest = (all?.value ?? const <LearnStudyCard>[])
         // While searching, a suggested study is found as well.
@@ -81,12 +94,16 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
                 style: AppTheme.bodyMuted,
               ),
               const SizedBox(height: 16),
-              for (var i = 0; i < widget.suggestions.length; i++)
+              for (final study in suggestions)
                 _Option(
-                  study: widget.suggestions[i],
-                  on: picked?.id == widget.suggestions[i].id,
-                  fits: i == 0,
-                  onTap: () => setState(() => _picked = widget.suggestions[i]),
+                  study: study,
+                  on: picked?.id == study.id,
+                  tag: interactiveIds.contains(study.id)
+                      ? 'Nieuw: interactieve lessen'
+                      : study.id == widget.suggestions.firstOrNull?.id
+                      ? 'Past bij jou'
+                      : null,
+                  onTap: () => setState(() => _picked = study),
                 ),
               InkWell(
                 borderRadius: BorderRadius.circular(12),
@@ -157,7 +174,6 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
                   _Option(
                     study: study,
                     on: picked?.id == study.id,
-                    fits: false,
                     onTap: () => setState(() => _picked = study),
                   ),
                 if (rest.length > _shown) ...[
@@ -196,13 +212,13 @@ class _Option extends StatelessWidget {
   const _Option({
     required this.study,
     required this.on,
-    required this.fits,
+    this.tag,
     required this.onTap,
   });
 
   final LearnStudyCard study;
   final bool on;
-  final bool fits;
+  final String? tag;
   final VoidCallback onTap;
 
   @override
@@ -245,9 +261,9 @@ class _Option extends StatelessWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        if (fits) ...[
+                        if (tag != null) ...[
                           Text(
-                            'Past bij jou',
+                            tag!,
                             style: AppTheme.caption.copyWith(
                               fontSize: 11,
                               fontWeight: FontWeight.w700,

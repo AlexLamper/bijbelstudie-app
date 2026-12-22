@@ -214,7 +214,7 @@ class _FriendSuggestionCardState extends ConsumerState<FriendSuggestionCard> {
     final why = person.suggestionLabel;
 
     return Container(
-      width: 140,
+      width: 168,
       decoration: BoxDecoration(
         color: scheme.surface,
         borderRadius: BorderRadius.circular(AppTheme.radiusLg),
@@ -223,7 +223,7 @@ class _FriendSuggestionCardState extends ConsumerState<FriendSuggestionCard> {
       child: Stack(
         children: [
           Padding(
-            padding: const EdgeInsets.fromLTRB(12, 18, 12, 12),
+            padding: const EdgeInsets.fromLTRB(10, 18, 10, 12),
             child: Column(
               children: [
                 FriendTapTarget(
@@ -257,6 +257,7 @@ class _FriendSuggestionCardState extends ConsumerState<FriendSuggestionCard> {
                         )
                       : SiteButton(
                           label: _busy ? 'Versturen...' : 'Toevoegen',
+                icon: _busy ? null : Icons.add,
                           height: 40,
                           onPressed: _busy ? null : _invite,
                         ),
@@ -335,7 +336,7 @@ class _FriendSuggestionRowState extends ConsumerState<FriendSuggestionRow> {
     return FriendTapTarget(
       onTap: () => openFriendProfile(context, person.userId),
       child: Padding(
-        padding: const EdgeInsets.fromLTRB(14, 10, 10, 10),
+        padding: const EdgeInsets.fromLTRB(14, 10, 14, 10),
         child: Row(
           children: [
             FriendAvatar(name: person.name, image: person.image, size: 40),
@@ -379,6 +380,7 @@ class _FriendSuggestionRowState extends ConsumerState<FriendSuggestionRow> {
                 // "Toevoegen", not "Uitnodigen": this person already uses the
                 // app, and "Uitnodigen" is what the contacts without it get.
                 label: _busy ? 'Versturen...' : 'Toevoegen',
+                icon: _busy ? null : Icons.add,
                 expand: false,
                 height: 40,
                 onPressed: _busy ? null : _invite,

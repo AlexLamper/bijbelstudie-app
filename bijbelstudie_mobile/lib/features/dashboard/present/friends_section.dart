@@ -6,6 +6,7 @@ import '../../../core/ui/app_widgets.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/skeleton.dart';
 import '../../friends/data/friend_models.dart';
+import '../../friends/present/friend_feed_timeline.dart';
 import '../../friends/present/friends_entry_providers.dart';
 import '../../friends/present/friends_error_card.dart';
 import '../../friends/present/friends_providers.dart';
@@ -13,8 +14,8 @@ import '../../friends/present/friends_screen.dart';
 import 'widgets/missing_friends_card.dart';
 
 /// "Bij je vrienden" on the Start tab, under the tekst van de dag: the two
-/// newest posts in the reader's vriendenkring, in the same card style the
-/// Vriendenkring screen uses, or the invitation when there is no kring yet.
+/// newest posts in the reader's vriendenkring, drawn by the very
+/// [FriendFeedTimeline] the Vriendenkring screen uses, or the invitation when there is no kring yet.
 ///
 /// Deliberately below the fold: the verse card has to be fully in view, so
 /// this is what the reader scrolls to.
@@ -67,7 +68,7 @@ class FriendsSection extends ConsumerWidget {
         else if (posts.isEmpty)
           const InviteFriendsCard()
         else
-          FriendPostList(posts: posts),
+          FriendFeedTimeline(posts: posts),
       ],
     );
   }

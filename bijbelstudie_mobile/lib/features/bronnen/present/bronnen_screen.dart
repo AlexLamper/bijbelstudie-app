@@ -401,9 +401,8 @@ class _Shelf extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final scheme = Theme.of(context).colorScheme;
     return Padding(
-      padding: const EdgeInsets.only(bottom: 28),
+      padding: const EdgeInsets.only(bottom: 20),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
@@ -421,35 +420,18 @@ class _Shelf extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 14),
-          Stack(
-            children: [
-              // The shelf board the covers stand on.
-              Positioned(
-                left: 0,
-                right: 0,
-                top: 170,
-                height: 8,
-                child: DecoratedBox(
-                  decoration: BoxDecoration(
-                    color: AppTheme.paperRaised,
-                    border: Border(top: BorderSide(color: scheme.outline)),
-                  ),
-                ),
+          SizedBox(
+            height: 168 + 10 + 18 + 8,
+            child: ListView.separated(
+              scrollDirection: Axis.horizontal,
+              padding: const EdgeInsets.symmetric(horizontal: 20),
+              itemCount: works.length,
+              separatorBuilder: (_, _) => const SizedBox(width: 14),
+              itemBuilder: (context, i) => SizedBox(
+                width: 120,
+                child: BronCover(work: works[i], large: false),
               ),
-              SizedBox(
-                height: 168 + 18 + 18,
-                child: ListView.separated(
-                  scrollDirection: Axis.horizontal,
-                  padding: const EdgeInsets.symmetric(horizontal: 20),
-                  itemCount: works.length,
-                  separatorBuilder: (_, _) => const SizedBox(width: 14),
-                  itemBuilder: (context, i) => SizedBox(
-                    width: 120,
-                    child: BronCover(work: works[i], large: false),
-                  ),
-                ),
-              ),
-            ],
+            ),
           ),
         ],
       ),
@@ -608,7 +590,7 @@ class BronCover extends ConsumerWidget {
                 ],
               ),
             ),
-            SizedBox(height: large ? 10 : 18),
+            const SizedBox(height: 10),
             Text(
               work.countLabel,
               maxLines: 1,

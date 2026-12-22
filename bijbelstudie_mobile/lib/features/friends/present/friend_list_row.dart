@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../../core/theme/app_theme.dart';
+import '../../dashboard/present/widgets/home_header_actions.dart' show StreakFlamePill;
 import '../data/friend_models.dart';
 import 'friend_post_card.dart' show FriendAvatar;
 import 'friend_profile_screen.dart' show openFriendProfile;
@@ -76,7 +77,10 @@ class FriendListRow extends StatelessWidget {
                 ),
                 if (friend.streak > 0) ...[
                   const SizedBox(width: 8),
-                  _StreakChip(days: friend.streak),
+                  StreakFlamePill(
+                    label: '${friend.streak}',
+                    semanticsLabel: 'Reeks van ${friend.streak} dagen',
+                  ),
                 ],
                 const SizedBox(width: 8),
                 Icon(Icons.chevron_right, size: 20, color: AppTheme.inkMuted),
@@ -84,39 +88,6 @@ class FriendListRow extends StatelessWidget {
             ),
           ),
         ),
-      ),
-    );
-  }
-}
-
-class _StreakChip extends StatelessWidget {
-  const _StreakChip({required this.days});
-
-  final int days;
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      height: 28,
-      padding: const EdgeInsets.fromLTRB(8, 0, 10, 0),
-      decoration: BoxDecoration(
-        color: AppTheme.flameTint,
-        borderRadius: BorderRadius.circular(999),
-      ),
-      child: Row(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          Icon(Icons.local_fire_department_outlined, size: 15, color: AppTheme.flame),
-          const SizedBox(width: 4),
-          Text(
-            '$days',
-            style: AppTheme.bodyStrong.copyWith(
-              fontSize: 13,
-              color: AppTheme.flame,
-              fontFeatures: const [FontFeature.tabularFigures()],
-            ),
-          ),
-        ],
       ),
     );
   }

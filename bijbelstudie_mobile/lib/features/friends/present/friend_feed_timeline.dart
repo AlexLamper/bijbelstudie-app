@@ -6,6 +6,7 @@ import '../../../core/ui/app_widgets.dart';
 import '../data/friend_models.dart';
 import 'friend_block_action.dart';
 import 'friend_comments_sheet.dart';
+import 'friend_milestone_tile.dart';
 import 'friend_post_card.dart';
 import 'friend_profile_screen.dart' show openFriendProfile;
 import 'friend_report_sheet.dart';
@@ -280,7 +281,8 @@ class _PostRow extends StatelessWidget {
         final ref = post.reference;
         return ref == null || ref.isEmpty ? 'deelde een notitie' : 'deelde een notitie bij $ref';
       case FriendPostKind.milestone:
-        if (source.startsWith('badge:')) return 'behaalde een nieuwe badge';
+        if (source == 'badge:premium') return 'is nu Pro-lid';
+        if (source.startsWith('badge:')) return 'verdiende een badge';
         if (source.startsWith('streak:')) return 'houdt de leesreeks vol';
         if (source.startsWith('study:')) return 'rondde een studie af';
         return 'bereikte een mijlpaal';
@@ -343,7 +345,7 @@ class _Content extends StatelessWidget {
           ),
         );
       case FriendPostKind.milestone:
-        return _MilestoneChip(post: post);
+        return FriendMilestoneTile(post: post);
       case FriendPostKind.note:
       case FriendPostKind.other:
         if (body.isEmpty) return const SizedBox.shrink();
@@ -362,98 +364,6 @@ class _Content extends StatelessWidget {
           ),
         );
     }
-  }
-}
-
-/// The inline milestone chip: a round icon and one bold line.
-class _MilestoneChip extends StatelessWidget {
-  const _MilestoneChip({required this.post});
-
-  final FriendPost post;
-
-  @override
-  Widget build(BuildContext context) {
-    AppTheme.dependOn(context);
-    final source = post.sourceId ?? '';
-    final reference = post.reference?.trim() ?? '';
-    final body = post.body.trim();
-    final dark = AppTheme.isDark;
-
-    final IconData icon;
-    final Color bg;
-    final Color border;
-    final Color disc;
-    final Color text;
-    final String title;
-    if (source.startsWith('badge:')) {
-      icon = Icons.workspace_premium;
-      bg = dark ? const Color(0xFF3A2E10) : const Color(0xFFFFFBEB);
-      border = dark ? const Color(0xFF5C4A1A) : const Color(0xFFFDE68A);
-      disc = const Color(0xFFF59E0B);
-      text = dark ? const Color(0xFFFCD34D) : const Color(0xFF78350F);
-      title = reference.isNotEmpty ? reference : body;
-    } else if (source.startsWith('streak:')) {
-      icon = Icons.local_fire_department;
-      bg = AppTheme.flameTint;
-      border = dark ? const Color(0xFF5A3A1E) : const Color(0xFFFED7AA);
-      disc = const Color(0xFFEA580C);
-      text = dark ? const Color(0xFFFDBA74) : const Color(0xFF7C2D12);
-      title = body;
-    } else if (source.startsWith('study:')) {
-      icon = Icons.school_outlined;
-      bg = AppTheme.tealTint;
-      border = AppTheme.tealSoft;
-      disc = AppTheme.tealFill;
-      text = dark ? AppTheme.teal : const Color(0xFF134E4A);
-      title = reference.isNotEmpty ? reference : body;
-    } else {
-      icon = Icons.emoji_events_outlined;
-      bg = AppTheme.tealTint;
-      border = AppTheme.tealSoft;
-      disc = AppTheme.tealFill;
-      text = dark ? AppTheme.teal : const Color(0xFF134E4A);
-      title = body.isEmpty ? 'Een mijlpaal' : body;
-    }
-    // A badge's line is the badge name; the sentence above already says what
-    // happened, so only the title (not the full body) goes in the chip.
-    return Padding(
-      padding: const EdgeInsets.only(top: 10),
-      child: Align(
-        alignment: Alignment.centerLeft,
-        child: Container(
-          padding: const EdgeInsets.fromLTRB(5, 5, 14, 5),
-          decoration: BoxDecoration(
-            color: bg,
-            borderRadius: BorderRadius.circular(AppTheme.radiusPill),
-            border: Border.all(color: border),
-          ),
-          child: Row(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              Container(
-                width: 32,
-                height: 32,
-                decoration: BoxDecoration(color: disc, shape: BoxShape.circle),
-                child: Icon(icon, size: 18, color: Colors.white),
-              ),
-              const SizedBox(width: 10),
-              Flexible(
-                child: Text(
-                  title,
-                  maxLines: 2,
-                  overflow: TextOverflow.ellipsis,
-                  style: AppTheme.bodyStrong.copyWith(
-                    fontSize: 14,
-                    fontWeight: FontWeight.w600,
-                    color: text,
-                  ),
-                ),
-              ),
-            ],
-          ),
-        ),
-      ),
-    );
   }
 }
 

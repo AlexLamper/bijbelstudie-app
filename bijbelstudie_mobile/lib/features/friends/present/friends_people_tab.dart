@@ -366,6 +366,7 @@ class _PersonResultRowState extends ConsumerState<PersonResultRow> {
       case PersonRelation.none:
         return SiteButton(
           label: _busy ? 'Versturen...' : 'Toevoegen',
+          icon: _busy ? null : Icons.add,
           expand: false,
           height: 40,
           onPressed: _busy ? null : _act,

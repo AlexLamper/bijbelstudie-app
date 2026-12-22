@@ -20,7 +20,7 @@ extension ProfileActivityFilterX on ProfileActivityFilter {
   };
 
   IconData get icon => switch (this) {
-    ProfileActivityFilter.all => Icons.auto_awesome_outlined,
+    ProfileActivityFilter.all => Icons.history_rounded,
     ProfileActivityFilter.highlights => Icons.brush_outlined,
     ProfileActivityFilter.notes => Icons.edit_note_outlined,
     ProfileActivityFilter.studies => Icons.auto_stories_outlined,

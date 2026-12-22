@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import '../../features/leerpad/present/leerpad_screen.dart';
+import '../../features/leerpad/data/leerpad_data.dart';
+import '../../features/leerpad/present/leerpad_lesson_screen.dart';
 import 'package:go_router/go_router.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -456,10 +457,6 @@ final routerProvider = Provider<GoRouter>((ref) {
       // so it gets a back arrow rather than a tab bar.
       // Before `/studies/:id`, or go_router matches "boeken" as a study id.
       GoRoute(
-        path: '/leerpad',
-        builder: (context, state) => const LeerpadScreen(),
-      ),
-      GoRoute(
         path: '/studies/boeken',
         builder: (context, state) => const BookOverviewScreen(),
       ),
@@ -579,6 +576,16 @@ final routerProvider = Provider<GoRouter>((ref) {
         builder: (context, state) {
           final studyId = state.pathParameters['studyId']!;
           final day = int.tryParse(state.pathParameters['day'] ?? '') ?? 1;
+          // A chapter with an interactive lesson opens that; "Uitleg" on the
+          // path asks for the classic one with its commentary.
+          if (hasLeerpadLesson(studyId, day) &&
+              state.uri.queryParameters['uitleg'] != '1') {
+            return LeerpadLessonScreen(
+              key: ValueKey('leerpad:$studyId:$day'),
+              studyId: studyId,
+              day: day,
+            );
+          }
           return LessonScreen(
             // Keyed by lesson because every lesson-to-lesson move - "Verder
             // met les N", the lesson navigator - is a `context.replace`, and

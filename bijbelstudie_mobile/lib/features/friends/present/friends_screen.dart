@@ -11,12 +11,9 @@ import '../data/friends_repository.dart';
 import 'contacts/connect_contacts_button.dart';
 import 'contacts/contact_discovery_providers.dart';
 import 'contacts/contact_invite_section.dart';
-import 'friend_block_action.dart';
-import 'friend_comments_sheet.dart';
 import 'friend_feed_timeline.dart';
 import 'friend_post_card.dart';
 import 'friend_profile_screen.dart';
-import 'friend_report_sheet.dart';
 import 'friend_rows.dart';
 import 'friend_suggestions_section.dart';
 import 'friend_tap_target.dart';
@@ -146,7 +143,7 @@ class _FriendsScreenState extends ConsumerState<FriendsScreen> {
         child: tab == 2
             ? const FriendsPeopleTab()
             : tab == 1
-            ? const _KringTab()
+            ? _KringTab(onDiscover: () => setState(() => _tab = 2))
             : ListView(
                 padding: const EdgeInsets.fromLTRB(16, 16, 16, 40),
                 physics: const AlwaysScrollableScrollPhysics(),
@@ -482,11 +479,14 @@ class _RequestGroup extends StatelessWidget {
 
 /// The "Je vrienden" tab; the list itself lives in [FriendsKringTab].
 class _KringTab extends StatelessWidget {
-  const _KringTab();
+  const _KringTab({required this.onDiscover});
+
+  final VoidCallback onDiscover;
 
   @override
   Widget build(BuildContext context) {
     return FriendsKringTab(
+      onDiscover: onDiscover,
       outgoing: (rows) => _RequestGroup(rows: rows, incoming: false),
       blocked: const _BlockedSection(),
     );
@@ -627,51 +627,6 @@ class _BlockedSection extends ConsumerWidget {
             ],
           ),
         ),
-      ],
-    );
-  }
-}
-
-/// The feed itself: [FriendPostCard]s wired to [friendsFeedProvider], so the
-/// Start tab's two newest posts and the whole Vriendenkring list behave the
-/// same under a heart or a reaction.
-class FriendPostList extends ConsumerWidget {
-  const FriendPostList({super.key, required this.posts, this.spacing = 12});
-
-  final List<FriendPost> posts;
-  final double spacing;
-
-  @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        for (var i = 0; i < posts.length; i++) ...[
-          if (i > 0) SizedBox(height: spacing),
-          FriendPostCard(
-            post: posts[i],
-            onAuthorTap: () => openFriendProfile(context, posts[i].authorId),
-            onLike: () => ref.read(friendsFeedProvider.notifier).toggleLike(posts[i].id),
-            onComment: () => showFriendCommentsSheet(context, post: posts[i]),
-            onMore: () => showFriendPostMoreSheet(
-              context,
-              post: posts[i],
-              // The real melding, with the post it is about: the generic
-              // feedback sheet this used to open sends no post id at all.
-              onReport: () => showFriendReportSheet(
-                context,
-                postId: posts[i].id,
-                authorName: posts[i].authorName,
-              ),
-              onBlock: () => confirmAndBlockFriend(
-                context,
-                ref,
-                userId: posts[i].authorId,
-                name: posts[i].authorName,
-              ),
-            ),
-          ),
-        ],
       ],
     );
   }

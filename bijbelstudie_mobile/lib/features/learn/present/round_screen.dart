@@ -399,7 +399,6 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
     if (feedback != null) {
       return LearnButton(
         label: 'Verder',
-        kind: feedback.correct ? LearnBtnKind.ok : LearnBtnKind.primary,
         onPressed: _busy ? null : _next,
       );
     }

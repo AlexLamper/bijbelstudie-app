@@ -6,6 +6,7 @@ import 'package:url_launcher/url_launcher.dart';
 import '../../../core/config/app_config.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/lucide_icon.dart';
 import '../../admin/present/admin_providers.dart';
 import '../../auth/domain/display_name.dart';
 import '../../auth/present/auth_controller.dart';
@@ -103,7 +104,7 @@ Future<void> showProfileMenuSheet(
                     onTap: () => go(() => context.push('/profile/favorieten')),
                   ),
                   _MenuRow(
-                    icon: Icons.local_library_outlined,
+                    lucide: LucideIcons.library,
                     label: 'Bibliotheek',
                     onTap: () => go(() => context.go('/bronnen')),
                   ),
@@ -224,14 +225,17 @@ Future<void> _open(String url) async {
 
 class _MenuRow extends StatelessWidget {
   const _MenuRow({
-    required this.icon,
+    this.icon,
+    this.lucide,
     required this.label,
     required this.onTap,
     this.showRule = true,
     this.isDestructive = false,
   });
 
-  final IconData icon;
+  /// One of [icon] or [lucide], a [LucideIcons] path.
+  final IconData? icon;
+  final String? lucide;
   final String label;
   final VoidCallback onTap;
   final bool showRule;
@@ -249,7 +253,10 @@ class _MenuRow extends StatelessWidget {
       showRule: showRule,
       child: Row(
         children: [
-          Icon(icon, size: 18, color: tint),
+          if (lucide case final path?)
+            LucideIcon(path, size: 18, color: tint)
+          else
+            Icon(icon, size: 18, color: tint),
           const SizedBox(width: 12),
           Expanded(
             child: Text(

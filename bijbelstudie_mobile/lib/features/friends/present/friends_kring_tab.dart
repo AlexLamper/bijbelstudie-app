@@ -9,6 +9,7 @@ import 'friend_post_card.dart' show FriendAvatar;
 import 'friend_rows.dart' show FriendRequestRow;
 import 'friend_tap_target.dart';
 import 'friends_error_card.dart';
+import 'people_to_add_section.dart';
 import 'friends_providers.dart';
 import 'friends_screen.dart' show InviteFriendsCard;
 
@@ -29,7 +30,15 @@ String foldForSearch(String input) {
 /// with the kring. [outgoing] draws the verzoeken the reader sent and
 /// [blocked] the blocked list; both stay owned by the screen.
 class FriendsKringTab extends ConsumerStatefulWidget {
-  const FriendsKringTab({super.key, required this.outgoing, required this.blocked});
+  const FriendsKringTab({
+    super.key,
+    required this.outgoing,
+    required this.blocked,
+    required this.onDiscover,
+  });
+
+  /// Opens the Ontdek tab, for the rest of the people.
+  final VoidCallback onDiscover;
 
   final Widget Function(List<FriendRequestView> rows) outgoing;
   final Widget blocked;
@@ -139,6 +148,9 @@ class _FriendsKringTabState extends ConsumerState<FriendsKringTab> {
               ),
             ),
         ],
+        // Not while filtering: then the reader is looking for one name.
+        if (needle.isEmpty)
+          PeopleToAddSection(gapAbove: friends.isNotEmpty, onDiscover: widget.onDiscover),
         if (outgoing.isNotEmpty) ...[
           const SizedBox(height: 24),
           const SectionHeader(title: 'Verstuurd'),

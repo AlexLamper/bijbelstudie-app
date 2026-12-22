@@ -33,6 +33,9 @@ abstract final class LucideIcons {
   static const flame = '<path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>';
   static const gripHorizontal = '<circle cx="12" cy="9" r="1"/><circle cx="19" cy="9" r="1"/><circle cx="5" cy="9" r="1"/><circle cx="12" cy="15" r="1"/><circle cx="19" cy="15" r="1"/><circle cx="5" cy="15" r="1"/>';
   static const chest = '<rect x="3" y="9" width="18" height="11" rx="2"/><path d="M3 13h18M5 9a7 5 0 0114 0M12 12v3"/>';
+  /// `LibraryBig`: books standing on a shelf, for the Bibliotheek.
+  static const library = '<rect width="8" height="18" x="3" y="3" rx="1"/><path d="M7 3v18"/>'
+      '<path d="M20.4 18.9c.2.5-.1 1.1-.6 1.3l-1.9.7c-.5.2-1.1-.1-1.3-.6L11.1 5.1c-.2-.5.1-1.1.6-1.3l1.9-.7c.5-.2 1.1.1 1.3.6Z"/>';
   static const crown = '<path d="M3 8l4 4 5-7 5 7 4-4-2 11H5z"/>';
 }
 

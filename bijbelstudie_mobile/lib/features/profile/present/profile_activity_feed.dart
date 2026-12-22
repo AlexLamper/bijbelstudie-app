@@ -1,10 +1,10 @@
-import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:share_plus/share_plus.dart';
 
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/user_avatar.dart';
 import '../../../core/ui/app_widgets.dart';
 import '../../../core/ui/skeleton.dart';
 import '../../auth/domain/display_name.dart';
@@ -560,54 +560,6 @@ class ProfileAvatar extends StatelessWidget {
   final double size;
 
   @override
-  Widget build(BuildContext context) {
-    AppTheme.dependOn(context);
-    final name = profile.name.trim();
-    final initial = name.isEmpty ? '?' : name.characters.first.toUpperCase();
-    final image = profile.image?.trim();
-
-    Widget initialLetter() => Text(
-          initial,
-          style: AppTheme.displayTitle.copyWith(
-            color: AppTheme.tealStrong,
-            fontSize: size * 0.4,
-          ),
-        );
-
-    return Container(
-      width: size,
-      height: size,
-      alignment: Alignment.center,
-      clipBehavior: Clip.antiAlias,
-      decoration: BoxDecoration(
-        color: AppTheme.tealTint,
-        shape: BoxShape.circle,
-        border: Border.all(color: AppTheme.rule),
-      ),
-      child: image == null || image.isEmpty
-          ? initialLetter()
-          : CachedNetworkImage(
-              imageUrl: image,
-              width: size,
-              height: size,
-              fit: BoxFit.cover,
-              fadeInDuration: const Duration(milliseconds: 150),
-              placeholder: (context, _) => Stack(
-                alignment: Alignment.center,
-                children: [
-                  initialLetter(),
-                  SizedBox(
-                    width: size * 0.3,
-                    height: size * 0.3,
-                    child: CircularProgressIndicator(
-                      strokeWidth: 2,
-                      color: AppTheme.tealStrong,
-                    ),
-                  ),
-                ],
-              ),
-              errorWidget: (context, _, __) => initialLetter(),
-            ),
-    );
-  }
+  Widget build(BuildContext context) =>
+      UserAvatar(name: profile.name, image: profile.image, size: size);
 }

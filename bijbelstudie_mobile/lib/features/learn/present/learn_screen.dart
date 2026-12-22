@@ -156,30 +156,6 @@ class _LearnScreenState extends ConsumerState<LearnScreen> {
       children: [
         _head(state, study),
         Padding(
-          padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
-          child: GestureDetector(
-            onTap: () => context.push('/leerpad'),
-            child: Container(
-              padding: const EdgeInsets.all(14),
-              decoration: BoxDecoration(
-                color: AppTheme.tealSoft,
-                borderRadius: BorderRadius.circular(14),
-              ),
-              child: Row(
-                children: [
-                  Icon(Icons.route, color: AppTheme.tealStrong),
-                  const SizedBox(width: 12),
-                  Expanded(
-                    child: Text('Nieuw: Leerpad Markus, kort en interactief',
-                        style: AppTheme.bodyStrong.copyWith(color: AppTheme.tealStrong)),
-                  ),
-                  Icon(Icons.chevron_right, color: AppTheme.tealStrong),
-                ],
-              ),
-            ),
-          ),
-        ),
-        Padding(
           padding: const EdgeInsets.fromLTRB(16, 0, 16, 5),
           child: _TopCard(
             eyebrow: state.topEyebrow,
@@ -190,7 +166,7 @@ class _LearnScreenState extends ConsumerState<LearnScreen> {
             onExplain: () => _open(
               state.topDay == null
                   ? '/studies/${study.id}'
-                  : '/studie/${study.id}/${state.topDay}',
+                  : '/studie/${study.id}/${state.topDay}?uitleg=1',
             ),
           ),
         ),

@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/lucide_icon.dart';
 
 /// The way into the Bibliotheek (`/bronnen`) from Start: the belijdenissen,
 /// the catechismus, the formulieren, de gebeden en de kerkorde.
@@ -39,10 +40,11 @@ class LibraryCard extends StatelessWidget {
               color: AppTheme.paperSunken,
               borderRadius: BorderRadius.circular(AppTheme.radiusMd),
             ),
-            child: Icon(
-              Icons.local_library_outlined,
+            alignment: Alignment.center,
+            child: LucideIcon(
+              LucideIcons.library,
               size: 20,
-              color: AppTheme.inkMuted,
+              color: AppTheme.inkSoft,
             ),
           ),
           const SizedBox(width: 12),

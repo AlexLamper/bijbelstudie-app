@@ -30,6 +30,12 @@ Feature-first clean architecture under `bijbelstudie_mobile/lib/`:
   Three things keep the old word `levensboom` on purpose: the `levensboom` key in
   the payloads this app parses, the `/levensboom` endpoint, and the analytics ids
   (`levensboom`, `app_levensboom`). They are wire and history, not naming.
+- `features/leerpad/` holds the interactive lessons inside "Mijn pad". Content is JSON
+  per bible book in `assets/leerpad/` (one lesson per chapter, typed steps); a new book is a
+  file plus a line in `_bundled` (`data/leerpad_data.dart`). `/studie/:studyId/:day` opens it
+  when the chapter has one, else the classic lesson (`?uitleg=1` forces the classic one).
+  Path, energy, XP and completion stay the server's. Maps are drawn offline from
+  `basemap.json` (Natural Earth) with places from `places.json` (OpenBible.info, CC BY).
 - `test/` — test files plus `screenshot_fixtures.dart`. **Gitignored** (local-only,
   not on GitHub); keep writing tests there, they just are not committed.
 

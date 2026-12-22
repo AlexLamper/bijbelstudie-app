@@ -108,32 +108,45 @@ class _StartProgressStripState extends ConsumerState<StartProgressStrip> {
       padding: EdgeInsets.fromLTRB(resume == null ? 16 : 4, 14, resume == null ? 16 : 4, 14),
       borderRadius: BorderRadius.zero,
       child: SizedBox(
-        width: 56,
+        width: 68,
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
             SizedBox.square(
-              dimension: 48,
+              dimension: 54,
               child: Stack(
                 clipBehavior: Clip.none,
                 alignment: Alignment.center,
                 children: [
                   DailyGoalRing(
                     progress: p.progress,
-                    size: 48,
+                    size: 54,
                     stroke: 5,
-                    child: Text(
-                      '${p.minutesRead}',
-                      style: AppTheme.bodyStrong.copyWith(
-                        fontSize: 15,
-                        fontWeight: FontWeight.w700,
-                        height: 1,
-                      ),
+                    // The timer says at a glance that this ring counts
+                    // reading time towards today's goal.
+                    child: Column(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        Icon(
+                          Icons.timer_outlined,
+                          size: 15,
+                          color: AppTheme.teal,
+                        ),
+                        const SizedBox(height: 2),
+                        Text(
+                          '${p.minutesRead}',
+                          style: AppTheme.bodyStrong.copyWith(
+                            fontSize: 14,
+                            fontWeight: FontWeight.w700,
+                            height: 1,
+                          ),
+                        ),
+                      ],
                     ),
                   ),
                   Positioned(
-                    left: -16,
-                    top: -16,
+                    left: -13,
+                    top: -13,
                     child: GoalBurst(size: 80, play: _burst),
                   ),
                 ],
@@ -148,6 +161,17 @@ class _StartProgressStripState extends ConsumerState<StartProgressStrip> {
                 fontWeight: FontWeight.w600,
                 color: AppTheme.inkSoft,
               ),
+            ),
+            const SizedBox(height: 1),
+            Text(
+              p.reached
+                  ? 'Gehaald'
+                  : noGoalChosen
+                  ? 'Stel in'
+                  : '${p.minutesRead} van ${p.minutes} min',
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: AppTheme.caption.copyWith(fontSize: 11),
             ),
           ],
         ),
