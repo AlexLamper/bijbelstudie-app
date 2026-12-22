@@ -495,19 +495,19 @@ class _TopCard extends StatelessWidget {
                 children: [
                   Expanded(
                     child: Padding(
-                      padding: const EdgeInsets.fromLTRB(16, 10, 12, 10),
+                      padding: const EdgeInsets.fromLTRB(16, 16, 12, 16),
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         mainAxisAlignment: MainAxisAlignment.center,
                         children: [
                           LearnEyebrow(eyebrow, color: const Color(0xE6FFFFFF)),
-                          const SizedBox(height: 1),
+                          const SizedBox(height: 3),
                           Text(
                             title,
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
                             style: AppTheme.bodyStrong.copyWith(
-                              fontSize: 17,
+                              fontSize: 18,
                               fontWeight: FontWeight.w700,
                               color: Colors.white,
                             ),
