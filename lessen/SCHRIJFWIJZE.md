@@ -30,6 +30,9 @@ hoofdstuk **begrijpen**, niet uit het hoofd leren. De les legt eerst uit en vraa
   die zelf legt, en dan in Verdieping met die tekst als passage.
 - Geweld, seksualiteit en straf: eerlijk, sober en kort. Geen details. Geen grappen.
 
+- Vertalingen verschillen soms (een bijzin die ontbreekt, een vers dat anders telt). Laat een vraag nooit hangen aan een
+  woord of zin die in een moderne vertaling anders kan zijn.
+
 ## Regels voor de taal
 
 - Korte zinnen in de tegenwoordige tijd, taalniveau B1. Leg een moeilijk woord meteen uit ("Vasten is een tijd niet eten").
