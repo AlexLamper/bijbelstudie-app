@@ -1,0 +1,42 @@
+{"title":"Abraham op de proef","chapter":22,"book":"Genesis","steps":[
+ {"t":"info","stage":"Context","title":"Een zoon van de belofte","body":"God heeft Abraham veel nakomelingen beloofd. Na lang wachten is zijn zoon Izak geboren. Juist nu komt er iets heel moeilijks.","facts":[
+  {"icon":"people","label":"Abraham","value":"De man aan wie God land, nakomelingen en zegen belooft"},
+  {"icon":"family","label":"Izak","value":"De zoon van Abraham, met wie de belofte verder gaat"},
+  {"icon":"heart","label":"Brandoffer","value":"Een offer voor God dat helemaal verbrand wordt"}]},
+ {"t":"mc","stage":"Context","id":"boek-genesis_22_context","kind":"Meerkeuze","q":"Waarom is Izak zo belangrijk voor Abraham?","options":["Hij moet later koning van Egypte worden","Met hem gaat de belofte van God verder","Hij is de broer van Abraham"],"answer":1,"exp":"God beloofde Abraham veel nakomelingen. Die belofte gaat verder met zijn zoon Izak.","passage":{"chapter":22,"from":2,"to":2}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Genesis 22","scenes":[
+  {"title":"Een zware opdracht","ref":"Genesis 22:1-4","icon":"warning","place":"Moriah","visual":"none","beats":[
+   {"k":"text","text":"God stelt Abraham op de proef. Dat betekent: nu moet blijken of Abraham God vertrouwt en gehoorzaamt. De lezer weet dat, maar in het verhaal hoort Abraham dat niet."},
+   {"k":"verse","passage":{"chapter":22,"from":2,"to":2}},
+   {"k":"text","text":"De volgende morgen staat Abraham vroeg op. Hij neemt Izak, twee knechten, een ezel en hout mee. Op de derde dag ziet hij de plek in de verte."}]},
+  {"title":"Waar is het lam?","ref":"Genesis 22:5-8","icon":"question","place":"Moriah","visual":"none","beats":[
+   {"k":"text","text":"De knechten blijven bij de ezel wachten. Abraham zegt tegen hen dat hij en de jongen gaan bidden en daarna bij hen terugkomen."},
+   {"k":"text","text":"Izak draagt het hout. Abraham draagt het vuur en het mes. Zo lopen ze samen verder."},
+   {"k":"text","text":"Dan merkt Izak dat er iets ontbreekt. Hij ziet vuur en hout, maar geen lam om te offeren."},
+   {"k":"verse","passage":{"chapter":22,"from":8,"to":8}},
+   {"k":"ask","q":"Wat antwoordt Abraham op de vraag van Izak?","options":["God zal zelf voor een lam zorgen","De knechten brengen later een lam","Vandaag is er geen lam nodig"],"answer":0,"reply":"Abraham legt het in Gods hand. Daarna lopen vader en zoon samen verder."}]},
+  {"title":"Op de berg","ref":"Genesis 22:9-12","icon":"mountain","place":"Moriah","visual":"none","beats":[
+   {"k":"text","text":"Op de plek die God heeft genoemd, bouwt Abraham een altaar. Dat is een verhoging om op te offeren. Hij bindt Izak en legt hem op het hout."},
+   {"k":"text","text":"Abraham neemt het mes. Op dat moment roept de Engel van de HEER hem vanuit de hemel."},
+   {"k":"verse","passage":{"chapter":22,"from":12,"to":12}},
+   {"k":"ask","q":"Wat blijkt nu uit wat Abraham doet?","options":["Dat hij niet veel om zijn zoon geeft","Dat hij ontzag heeft voor God en Hem niets weigert","Dat hij de opdracht verkeerd heeft gehoord"],"answer":1,"reply":"Izak mag niets overkomen. Abraham heeft laten zien dat hij zelfs zijn zoon niet voor God achterhoudt."}]},
+  {"title":"Een ram in plaats van Izak","ref":"Genesis 22:13-14","icon":"search","place":"Moriah","visual":"none","beats":[
+   {"k":"text","text":"Abraham kijkt om zich heen. Achter hem zit een ram, een mannelijk schaap, met zijn hoorns vast in de struiken."},
+   {"k":"text","text":"Abraham offert de ram in plaats van zijn zoon."},
+   {"k":"text","text":"Hij geeft de plek een naam die zegt: de HEER zal voorzien. Voorzien betekent hier: zorgen voor wat nodig is."}]},
+  {"title":"De belofte opnieuw","ref":"Genesis 22:15-24","icon":"star","place":"Berseba","visual":"none","beats":[
+   {"k":"text","text":"De Engel van de HEER roept een tweede keer. God zweert bij zichzelf dat Hij Abraham zal zegenen."},
+   {"k":"verse","passage":{"chapter":22,"from":17,"to":18}},
+   {"k":"text","text":"Daarna gaat Abraham terug naar zijn knechten. Samen reizen ze naar Berseba, waar Abraham woont."},
+   {"k":"text","text":"Dan hoort Abraham dat zijn broer Nahor kinderen heeft gekregen. Een naam valt op: Rebekka, een kleindochter van Nahor. Zij komt later in Genesis terug."}]}]},
+ {"t":"map","stage":"Verhaallijn","title":"De reis van Abraham","focus":["Moriah","Berseba"],"notes":{"Moriah":"Het land waar God Abraham naartoe stuurt, naar een van de bergen (22:2).","Berseba":"Hier gaat Abraham na de gebeurtenissen weer heen en blijft hij wonen (22:19)."},"tasks":[
+  {"q":"Waar moet Abraham van God naartoe?","place":"Moriah","exp":"God noemt het land Moria, en een berg die Hij zal aanwijzen (22:2)."},
+  {"q":"Waar gaat Abraham na afloop wonen?","place":"Berseba","exp":"Abraham reist met zijn knechten naar Berseba en woont daar (22:19)."}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-genesis_22_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Abraham gaat vroeg in de morgen op weg","Izak vraagt waar het lam is","De Engel van de HEER houdt Abraham tegen","Abraham offert een ram"],"exp":"Eerst de reis (3), dan de vraag van Izak (7), daarna de stem uit de hemel (11) en dan de ram (13).","passage":{"chapter":22,"from":1,"to":14}},
+ {"t":"read","stage":"Lezen","wise":"Let op hoe vaak Abraham zegt dat hij er is, en op de woorden tussen vader en zoon.","passages":[{"chapter":22,"from":1,"to":18}]},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_22_proef","kind":"Meerkeuze","q":"Wat wordt op de proef gesteld in dit verhaal?","options":["Of Abraham de weg door de bergen kan vinden","Of Izak sterk genoeg is om hout te dragen","Of Abraham God vertrouwt en gehoorzaamt"],"answer":2,"exp":"Het hoofdstuk begint ermee dat God Abraham op de proef stelt (22:1). Aan het eind noemt God zijn gehoorzaamheid (22:18).","passage":{"chapter":22,"from":1,"to":1}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_22_waar","kind":"Waar of onwaar","q":"Izak wordt op de berg geofferd.","options":["Waar","Onwaar"],"answer":1,"exp":"De Engel van de HEER houdt Abraham tegen. Een ram wordt in plaats van Izak geofferd (22:12-13).","passage":{"chapter":22,"from":12,"to":13}},
+ {"t":"mc","stage":"Begrip","id":"boek-genesis_22_naam","kind":"Denkvraag","q":"Waarom past de naam die Abraham aan de plek geeft?","options":["Omdat God daar zelf gaf wat voor het offer nodig was","Omdat Abraham daar een groot huis ging bouwen","Omdat de knechten daar op hem bleven wachten"],"answer":0,"exp":"Abraham zei dat God voor een lam zou zorgen (22:8). Op de berg is er een ram, en de naam herinnert daaraan (22:14).","passage":{"chapter":22,"from":13,"to":14}},
+ {"t":"match","stage":"Begrip","id":"boek-genesis_22_koppel","pairs":[["Izak","draagt het hout"],["De knechten","wachten bij de ezel"],["De Engel van de HEER","roept vanuit de hemel"]],"exp":"Izak draagt het hout (6), de knechten blijven bij de ezel (5) en de Engel roept (11).","passage":{"chapter":22,"from":5,"to":11}},
+ {"t":"info","stage":"Verdieping","title":"Hoe kijkt het Nieuwe Testament terug?","body":"De brief aan de Hebreeën noemt dit als voorbeeld van geloof. Abraham had de belofte over Izak gekregen. Volgens de brief rekende hij erop dat God zelfs doden kan laten opstaan.","passages":[{"book":"Hebreeën","chapter":11,"from":17,"to":19}]},
+ {"t":"reflect","stage":"Verdieping","q":"Abraham vertrouwt erop dat God zal zorgen, ook als hij nog niet ziet hoe. Wat roept dat bij jou op?"}]}

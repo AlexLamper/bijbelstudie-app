@@ -8,6 +8,9 @@ Alex heeft twee Claude-accounts. Het werk is verdeeld in twee helften die elkaar
 
 Alex zegt welk account jij bent. Zegt hij niets, dan ben je **account B**.
 
+**Staat de repo nog niet in je sessie?** Voeg `AlexLamper/bijbelstudie-app` toe (met schrijfrechten) en clone hem. Lukt dat niet, dan
+moet Alex GitHub koppelen aan dit Claude-account; meld hem dat en stop.
+
 ## Jouw rol
 
 Jij stuurt aan (Opus). Sonnet-agents schrijven en controleren, met `model: "sonnet"`. Lees `SCHRIJFWIJZE.md`, `CONTROLE.md` en

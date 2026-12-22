@@ -1,0 +1,40 @@
+{"title":"De HEER als herder","chapter":23,"book":"Psalmen","steps":[
+ {"t":"info","stage":"Context","title":"Een lied van vertrouwen","body":"Psalmen zijn liederen en gebeden van Israël. In deze psalm vertelt de dichter met beelden uit het dagelijks leven hoe God voor hem zorgt.","facts":[
+  {"icon":"pen","label":"Van wie","value":"Boven de psalm staat de naam van David"},
+  {"icon":"people","label":"Herder","value":"Iemand die schapen leidt, voedt en beschermt"},
+  {"icon":"heart","label":"Soort lied","value":"Een psalm van vertrouwen op God"}]},
+ {"t":"mc","stage":"Context","id":"boek-psalmen_23_context","kind":"Meerkeuze","q":"Wat doet een herder voor zijn schapen?","options":["Hij verkoopt ze zo snel mogelijk","Hij leidt, voedt en beschermt ze","Hij laat ze zelf de weg zoeken"],"answer":1,"exp":"Een herder zorgt voor zijn kudde. Dat beeld gebruikt de dichter voor God.","passage":{"chapter":23,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Psalm 23","scenes":[
+  {"title":"Genoeg bij de herder","ref":"Psalm 23:1-2","icon":"grain","place":null,"visual":"none","beats":[
+   {"k":"verse","passage":{"chapter":23,"from":1,"to":1}},
+   {"k":"text","text":"De dichter vergelijkt de HEER met een herder. Zichzelf ziet hij als een schaap. Wie zo'n herder heeft, komt niets tekort."},
+   {"k":"text","text":"De herder brengt hem naar groen gras en rustig water. Een schaap vindt daar eten, drinken en rust."},
+   {"k":"ask","q":"Wat bedoelt de dichter met het groene gras en het rustige water?","options":["God geeft hem wat hij nodig heeft, en rust","Hij wil graag boer worden","Hij zoekt een mooie plek voor een huis"],"answer":0,"reply":"Het is beeldtaal. De dichter zegt dat God goed voor hem zorgt."}]},
+  {"title":"Nieuwe kracht","ref":"Psalm 23:3","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De herder geeft de dichter nieuwe kracht van binnen. Hij leidt hem ook op de goede weg."},
+   {"k":"text","text":"Die goede weg is een leven dat klopt met wat God wil. De Bijbel noemt dat gerechtigheid."},
+   {"k":"verse","passage":{"chapter":23,"from":3,"to":3}},
+   {"k":"text","text":"God doet dit omwille van zijn naam. Dat wil zeggen: Hij doet het omdat het past bij wie Hij is."}]},
+  {"title":"Door het donkere dal","ref":"Psalm 23:4","icon":"mountain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu verandert het beeld. De weg gaat door een diep en donker dal, waar de dood dichtbij kan zijn."},
+   {"k":"verse","passage":{"chapter":23,"from":4,"to":4}},
+   {"k":"text","text":"Eerst sprak de dichter over God als 'Hij'. Hier spreekt hij God zelf aan. Hij is niet bang, omdat God bij hem is."},
+   {"k":"text","text":"Een herder heeft een stok en een staf bij zich om zijn schapen te beschermen en te leiden. Dat troost de dichter."},
+   {"k":"ask","q":"Waarom is de dichter in het donkere dal niet bang?","options":["Omdat het dal maar kort is","Omdat hij de weg zelf goed kent","Omdat God bij hem is"],"answer":2,"reply":"Het dal verdwijnt niet. Het verschil is dat hij er niet alleen doorheen gaat."}]},
+  {"title":"Een gedekte tafel","ref":"Psalm 23:5","icon":"food","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Weer komt er een nieuw beeld. God is nu als een gastheer die een maaltijd klaarzet."},
+   {"k":"text","text":"De vijanden van de dichter zien het, maar hij kan rustig aan tafel zitten."},
+   {"k":"text","text":"De gastheer giet olie op zijn hoofd, een teken van welkom en vreugde. En zijn beker is meer dan vol."},
+   {"k":"verse","passage":{"chapter":23,"from":5,"to":5}}]},
+  {"title":"Thuis bij de HEER","ref":"Psalm 23:6","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter kijkt vooruit. Hij is er zeker van dat Gods goedheid en trouwe liefde hem zijn hele leven volgen."},
+   {"k":"text","text":"Zijn wens en verwachting is om lang in het huis van de HEER te blijven, dicht bij God."},
+   {"k":"verse","passage":{"chapter":23,"from":6,"to":6}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-psalmen_23_volgorde","q":"Zet de beelden van de psalm in de goede volgorde","items":["Groen gras en rustig water","Een donker dal","Een gedekte tafel","Het huis van de HEER"],"exp":"De psalm gaat van de weide (2) naar het dal (4), dan naar de tafel (5) en eindigt in het huis van de HEER (6).","passage":{"chapter":23,"from":1,"to":6}},
+ {"t":"read","stage":"Lezen","wise":"Lees de psalm rustig. Let op het moment waarop de dichter niet meer over God praat, maar tegen God.","passages":[{"chapter":23,"from":1,"to":6}]},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_23_gastheer","kind":"Meerkeuze","q":"Met wie wordt God in het tweede deel van de psalm vergeleken?","options":["Met een gastheer die voor zijn gast zorgt","Met een soldaat die ten strijde trekt","Met een koopman die olie verkoopt"],"answer":0,"exp":"God zet een tafel klaar, giet olie op het hoofd en vult de beker (23:5).","passage":{"chapter":23,"from":5,"to":5}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_23_waar","kind":"Waar of onwaar","q":"Volgens de psalm komt wie bij God hoort nooit in moeilijke tijden.","options":["Waar","Onwaar"],"answer":1,"exp":"De dichter spreekt over een donker dal en over vijanden. Zijn vertrouwen is dat God er dan bij is (23:4-5).","passage":{"chapter":23,"from":4,"to":5}},
+ {"t":"mc","stage":"Begrip","id":"boek-psalmen_23_kern","kind":"Denkvraag","q":"Wat is de rode draad van Psalm 23?","options":["Wie hard werkt, krijgt een volle tafel","Vijanden zijn niet gevaarlijk","God zorgt voor de dichter en blijft bij hem"],"answer":2,"exp":"Als herder en als gastheer zorgt God. Dat geldt in rust, in het donker en voor de toekomst.","passage":{"chapter":23,"from":1,"to":6}},
+ {"t":"match","stage":"Begrip","id":"boek-psalmen_23_koppel","pairs":[["Rustig water","zorg en rust"],["Donker dal","gevaar en angst"],["Gedekte tafel","welkom en overvloed"]],"exp":"Elk beeld zegt iets over het leven met God: rust (2), gevaar (4) en overvloed (5).","passage":{"chapter":23,"from":2,"to":5}},
+ {"t":"info","stage":"Verdieping","title":"David kende het herderswerk","body":"Als jonge man past David op de schapen van zijn vader. Hij vertelt later dat hij een leeuw en een beer achternaging om een schaap te redden. Een herder zijn was dus niet altijd rustig werk.","passages":[{"book":"1 Samuël","chapter":17,"from":34,"to":35}]},
+ {"t":"reflect","stage":"Verdieping","q":"Welk beeld uit deze psalm spreekt jou het meest aan, en waarom?"}]}

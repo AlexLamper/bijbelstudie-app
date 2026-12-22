@@ -1,0 +1,44 @@
+{"title":"Niets kan ons scheiden","chapter":8,"book":"Romeinen","steps":[
+ {"t":"info","stage":"Context","title":"Na de strijd komt de Geest","body":"Paulus schrijft aan christenen in Rome. In hoofdstuk 7 beschrijft hij een worsteling: iemand wil het goede, maar doet het niet. Hoofdstuk 8 gaat over wat God daaraan doet.","facts":[
+  {"icon":"scroll","label":"Soort tekst","value":"Een brief van Paulus, waarin hij stap voor stap redeneert"},
+  {"icon":"dove","label":"De Geest","value":"De Geest van God, die volgens Paulus in gelovigen woont"},
+  {"icon":"warning","label":"Het vlees","value":"Hier vooral: de mens die leeft zonder zich door God te laten leiden"}]},
+ {"t":"mc","stage":"Context","id":"boek-romeinen_8_context","kind":"Meerkeuze","q":"Wat bedoelt Paulus in dit hoofdstuk vooral met 'het vlees'?","options":["Het eten van vlees bij feesten en offers","Leven zonder je door God te laten leiden","De pijn die iemand in zijn lichaam voelt"],"answer":1,"exp":"Paulus zet 'het vlees' tegenover de Geest. Het gaat om twee manieren van leven.","passage":{"chapter":8,"from":5,"to":8}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Romeinen 8","scenes":[
+  {"title":"Geen veroordeling","ref":"Romeinen 8:1-4","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Paulus begint met goed nieuws voor wie bij Christus Jezus hoort."},
+   {"k":"verse","passage":{"chapter":8,"from":1,"to":1}},
+   {"k":"text","text":"Veroordeling betekent: schuldig verklaard worden en straf krijgen. De wet kon mensen daar niet van bevrijden, omdat mensen te zwak zijn om eraan te voldoen."},
+   {"k":"text","text":"Daarom doet God het zelf. Hij stuurt zijn Zoon als mens, vanwege de zonde. Zo veroordeelt God de zonde."},
+   {"k":"ask","q":"Wie lost volgens Paulus het probleem van de zonde op?","options":["De mens, door beter zijn best te doen","God, door zijn Zoon te sturen"],"answer":1,"reply":"De wet kon dit niet. God neemt zelf het initiatief en stuurt zijn Zoon."}]},
+  {"title":"Twee manieren van leven","ref":"Romeinen 8:5-13","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Er zijn twee richtingen. Je kunt gericht zijn op jezelf, zonder God. Of je kunt gericht zijn op wat de Geest wil."},
+   {"k":"text","text":"Denk aan een kompas: waar het naar wijst, daar loop je heen. De ene weg loopt uit op de dood, de andere geeft leven en vrede."},
+   {"k":"verse","passage":{"chapter":8,"from":11,"to":11}},
+   {"k":"text","text":"De Geest die in gelovigen woont, is dus verbonden met nieuw leven. God wekte Jezus op uit de dood. Zo zal Hij ook hun sterfelijke lichaam levend maken."}]},
+  {"title":"Kinderen van God","ref":"Romeinen 8:14-17","icon":"family","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Wie door de Geest van God wordt geleid, is een kind van God. Dat is geen leven als slaaf, die steeds bang moet zijn."},
+   {"k":"verse","passage":{"chapter":8,"from":15,"to":16}},
+   {"k":"text","text":"Abba is een woord voor vader. Een kind is ook erfgenaam: het krijgt deel aan wat van de vader is. Paulus zegt erbij dat lijden met Christus daarbij hoort."},
+   {"k":"ask","q":"Welk beeld gebruikt Paulus voor de band met God?","options":["Een knecht die bang is voor zijn baas","Een kind dat zijn vader mag aanroepen"],"answer":1,"reply":"Geen angst zoals bij een slaaf. Gelovigen mogen God als Vader aanspreken."}]},
+  {"title":"Zuchten en hopen","ref":"Romeinen 8:18-27","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het leven is nog niet zonder pijn. Volgens Paulus is dat lijden klein vergeleken met de heerlijkheid die komt."},
+   {"k":"text","text":"De hele schepping zucht, als een vrouw die een kind krijgt. Dat doet pijn, maar er komt iets nieuws. Ook gelovigen zuchten en wachten."},
+   {"k":"text","text":"Hopen doe je op iets wat je nog niet ziet. Daar hoort geduldig wachten bij."},
+   {"k":"verse","passage":{"chapter":8,"from":26,"to":26}},
+   {"k":"ask","q":"Wat doet de Geest als gelovigen niet weten wat ze moeten bidden?","options":["Hij helpt en bidt voor hen","Hij wacht tot ze de goede woorden vinden"],"answer":0,"reply":"Gelovigen staan er niet alleen voor. De Geest helpt juist waar zij zwak zijn."}]},
+  {"title":"Niets kan scheiden","ref":"Romeinen 8:28-39","icon":"cross","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God werkt aan een doel met wie Hem liefhebben: zij gaan op zijn Zoon lijken. Over hoe Gods roeping en keuze precies werken, denken christenen verschillend."},
+   {"k":"text","text":"Dan stelt Paulus vragen. Als God voor ons is, wie kan dan tegen ons zijn? God gaf zelfs zijn eigen Zoon."},
+   {"k":"text","text":"Wie kan dan nog aanklagen of veroordelen? Christus is gestorven en opgestaan, en Hij bidt voor de gelovigen."},
+   {"k":"text","text":"Ellende, vervolging, honger en gevaar zijn echt. Toch breken ze de band met Christus niet."},
+   {"k":"verse","passage":{"chapter":8,"from":38,"to":39}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-romeinen_8_volgorde","q":"Zet de stappen van Paulus in de goede volgorde","items":["Er is geen veroordeling voor wie bij Christus hoort","Wie door de Geest wordt geleid, is een kind van God","De schepping en de gelovigen zuchten en hopen","Niets kan scheiden van de liefde van God"],"exp":"Paulus begint bij de vrijspraak, gaat via het kindschap en het wachten, en eindigt bij Gods liefde.","passage":{"chapter":8,"from":1,"to":39}},
+ {"t":"read","stage":"Lezen","wise":"Lees rustig. Let in het laatste stuk op de vragen die Paulus stelt, en op het antwoord dat hij geeft.","passages":[{"chapter":8,"from":14,"to":17},{"chapter":8,"from":31,"to":39}]},
+ {"t":"mc","stage":"Begrip","id":"boek-romeinen_8_wet","kind":"Meerkeuze","q":"Waarom kon de wet de mens niet bevrijden?","options":["Omdat de mens te zwak was om eraan te voldoen","Omdat de wet alleen voor mensen in Rome gold","Omdat niemand de regels van de wet meer kende"],"answer":0,"exp":"Het probleem zit bij de zwakheid van de mens. Daarom stuurt God zijn Zoon.","passage":{"chapter":8,"from":3,"to":4}},
+ {"t":"mc","stage":"Begrip","id":"boek-romeinen_8_lijden","kind":"Waar of onwaar","q":"Volgens Paulus merken kinderen van God niets meer van lijden.","options":["Waar","Onwaar"],"answer":1,"exp":"Ook gelovigen zuchten en wachten. Paulus noemt het lijden eerlijk, maar wijst op wat komt.","passage":{"chapter":8,"from":17,"to":23}},
+ {"t":"mc","stage":"Begrip","id":"boek-romeinen_8_schepping","kind":"Meerkeuze","q":"Waarom vergelijkt Paulus het zuchten met de pijn van een bevalling?","options":["Omdat de pijn nooit meer zal ophouden","Omdat alleen moeders dit kunnen begrijpen","Omdat er na de pijn iets nieuws verwacht wordt"],"answer":2,"exp":"Een bevalling doet pijn, maar loopt uit op nieuw leven. Zo hoopt de schepping op bevrijding.","passage":{"chapter":8,"from":19,"to":23}},
+ {"t":"mc","stage":"Begrip","id":"boek-romeinen_8_zeker","kind":"Denkvraag","q":"Waarop rust de zekerheid aan het einde van het hoofdstuk?","options":["Op de moed van gelovigen in moeilijke tijden","Op de liefde van God, die Christus gaf","Op de belofte dat er geen gevaar meer komt"],"answer":1,"exp":"Paulus wijst niet op eigen kracht. God gaf zijn Zoon, en van die liefde kan niets scheiden.","passage":{"chapter":8,"from":31,"to":39}},
+ {"t":"match","stage":"Begrip","id":"boek-romeinen_8_koppel","pairs":[["De Geest","helpt en bidt bij zwakheid"],["De schepping","zucht en wacht op bevrijding"],["Kinderen van God","zijn ook erfgenamen"]],"exp":"De Geest helpt (vers 26), de schepping zucht (22) en kinderen zijn erfgenamen (17).","passage":{"chapter":8,"from":17,"to":26}},
+ {"t":"info","stage":"Verdieping","title":"Abba, Vader","body":"Abba is Aramees, de taal die veel Joden toen spraken. Volgens het evangelie van Markus gebruikt Jezus dit woord als Hij in Gethsémané bidt. Paulus zegt dat gelovigen God ook zo mogen aanroepen.","passages":[{"book":"Markus","chapter":14,"from":36,"to":36}]},
+ {"t":"reflect","stage":"Verdieping","q":"Paulus noemt veel dingen die niet kunnen scheiden van Gods liefde. Wat zou jij in dat rijtje zetten, en wat doet dat met je?"}]}

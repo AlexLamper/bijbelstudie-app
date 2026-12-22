@@ -68,6 +68,19 @@ lijst er staat en kies 3-4 namen of punten die ertoe doen.
 Beelden: per scene hooguit een, en alleen als het iets toevoegt. `visual`: `map` (met `place`, als de plek ertoe doet),
 `photo` (een bekende plek die je vandaag nog kunt zien) of `none`. De meeste scenes hebben `none`.
 
+## Precieze grenzen (keur.py let hierop)
+
+- 4-6 keer `mc` in totaal, de Context-vraag meegeteld. `kind`: `Meerkeuze`, `Waar of onwaar`, `Denkvraag` of `Wie is het?`.
+- Lengte in tekens: `text` en `body` 330 (liever 120-220), `q` 150, optie 95, `reply` 230, `exp` 260, fact-`value` 130,
+  fact-`label` 32, order-item 60, match-tekst 45, `wise` 200.
+- `order` en `map` krijgen dezelfde `stage` als de journey. Een `verse`-beat is hooguit 4 verzen.
+- `ref` zoals een mens het leest: "Psalm 23:1-2", "Romeinen 8:5-13". In `book` staat altijd de boeknaam ("Psalmen").
+- Geen plek? `"place":null`. Wijkt de spelling van een plaats af (Moriah, Kapernaum), dan alleen in `place`, `focus` en
+  `notes`; in de lestekst schrijf je het gewone Nederlands (Moria, Kapernaüm).
+- `outline`: in les 1 en bij het hoofdstuk waar een nieuw deel van de `indeling` begint.
+- Hoofdlettergebruik: God en Jezus met Hij, Hem en Hij-vormen met hoofdletter, "zijn" klein ("bij zijn volk").
+- Nieuwe Testament aanhalen in Verdieping mag bij een letterlijke aanhaling of een duidelijke, algemeen erkende verwijzing.
+
 ## Vorm
 
 ```json

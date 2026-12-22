@@ -1,0 +1,411 @@
+{
+ "title": "Wijs en dwaas in het gewone leven",
+ "chapter": 10,
+ "book": "Spreuken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Hier beginnen de korte spreuken",
+   "body": "Na negen hoofdstukken met lange lessen komt nu een verzameling losse spreuken. Elke spreuk staat op zichzelf. Neem er de tijd voor.",
+   "facts": [
+    {
+     "icon": "pen",
+     "label": "Van wie",
+     "value": "Het hoofdstuk begint met: de spreuken van Salomo"
+    },
+    {
+     "icon": "scroll",
+     "label": "Vorm",
+     "value": "Vaak twee helften die elkaars tegendeel laten zien"
+    },
+    {
+     "icon": "people",
+     "label": "Rechtvaardige",
+     "value": "Iemand die goed leeft voor God en met mensen"
+    },
+    {
+     "icon": "warning",
+     "label": "Goddeloze",
+     "value": "Iemand die zich niets van God aantrekt"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Waar ben je in het boek?",
+   "body": "Je begint aan het tweede deel: de spreuken van Salomo.",
+   "current": 1,
+   "parts": [
+    {
+     "icon": "family",
+     "title": "Lessen van een vader",
+     "range": "1-9",
+     "desc": "Een vader spoort zijn zoon aan om wijs te zijn."
+    },
+    {
+     "icon": "scroll",
+     "title": "Spreuken van Salomo",
+     "range": "10-22",
+     "desc": "Korte spreuken over het dagelijks leven."
+    },
+    {
+     "icon": "book",
+     "title": "Woorden der wijzen",
+     "range": "22-24",
+     "desc": "Raad van wijze mensen."
+    },
+    {
+     "icon": "pen",
+     "title": "Nog meer van Salomo",
+     "range": "25-29",
+     "desc": "Verzameld door de mannen van koning Hizkia."
+    },
+    {
+     "icon": "people",
+     "title": "Agur en Lemuël",
+     "range": "30-31",
+     "desc": "Het slot van het boek."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-spreuken_10_context",
+   "kind": "Meerkeuze",
+   "q": "Hoe zijn veel spreuken in dit deel opgebouwd?",
+   "options": [
+    "Als een lang verhaal met een begin en een eind",
+    "Als een gebed dat iemand tot God richt",
+    "Als twee helften die elkaars tegendeel laten zien"
+   ],
+   "answer": 2,
+   "exp": "Vaak zet de spreuk twee manieren van leven naast elkaar. Het woordje 'maar' staat in het midden.",
+   "passage": {
+    "chapter": 10,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Spreuken 10",
+   "scenes": [
+    {
+     "title": "Werken op tijd",
+     "ref": "Spreuken 10:4-5",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het hoofdstuk begint thuis: een wijze zoon maakt zijn ouders blij, een dwaze zoon doet hun verdriet. Hoe zie je dat verschil? Onder meer aan het werk."
+      },
+      {
+       "k": "text",
+       "text": "Wie lui of slordig werkt, wordt arm. Wie hard werkt, komt vooruit."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 10,
+        "from": 5,
+        "to": 5
+       }
+      },
+      {
+       "k": "text",
+       "text": "Wijsheid is dus ook weten wanneer iets moet gebeuren. Bij de oogst kun je niet blijven slapen. Verderop staat dat een luie boodschapper een last is voor wie hem stuurt."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom is slapen in de oogsttijd dwaas?",
+       "options": [
+        "Dan laat je het moment voorbijgaan waarop het werk moet gebeuren",
+        "Dan is het te warm om goed te kunnen uitrusten",
+        "Dan mag niemand van de wet thuis blijven"
+       ],
+       "answer": 0,
+       "reply": "De oogst wacht niet. Een wijs mens ziet wat nu nodig is."
+      }
+     ]
+    },
+    {
+     "title": "Wat echt helpt",
+     "ref": "Spreuken 10:2-3, 15-16, 22",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Geld kan bescherming geven, en armoede maakt iemand kwetsbaar. Spreuken kijkt daar eerlijk naar."
+      },
+      {
+       "k": "text",
+       "text": "Toch is geld niet alles. Rijkdom die door kwaad is verkregen, helpt uiteindelijk niet. Goed leven redt van de dood."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 10,
+        "from": 22,
+        "to": 22
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat zegt dit hoofdstuk over rijkdom door kwaad?",
+       "options": [
+        "Die blijft altijd bij de kinderen",
+        "Die helpt uiteindelijk niet",
+        "Die is beter dan arm blijven"
+       ],
+       "answer": 1,
+       "reply": "Oneerlijk bezit lijkt sterk, maar het redt je niet (10:2)."
+      }
+     ]
+    },
+    {
+     "title": "De kracht van woorden",
+     "ref": "Spreuken 10:11, 19-21, 31-32",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Heel vaak gaat het over de mond, de lippen en de tong. Daarmee bedoelt Spreuken: wat je zegt."
+      },
+      {
+       "k": "text",
+       "text": "Goede woorden zijn als een bron die leven geeft. Ze helpen veel mensen verder."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 10,
+        "from": 11,
+        "to": 11
+       }
+      },
+      {
+       "k": "text",
+       "text": "Veel praten is een risico: dan gaat er snel iets mis. Wie zich kan inhouden, is verstandig."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 10,
+        "from": 19,
+        "to": 19
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat is volgens Spreuken verstandig bij het praten?",
+       "options": [
+        "Altijd als eerste je mening geven",
+        "Zoveel mogelijk vertellen",
+        "Je woorden kunnen inhouden"
+       ],
+       "answer": 2,
+       "reply": "Niet alles hoeft gezegd te worden. Zwijgen op het goede moment is wijs."
+      }
+     ]
+    },
+    {
+     "title": "Haat en liefde",
+     "ref": "Spreuken 10:12, 18",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Haat zoekt ruzie. Liefde doet iets anders met de fouten van een ander."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 10,
+        "from": 12,
+        "to": 12
+       }
+      },
+      {
+       "k": "text",
+       "text": "Toedekken betekent hier niet dat kwaad goed wordt genoemd. Liefde blaast een fout niet op en maakt er geen ruzie van."
+      },
+      {
+       "k": "text",
+       "text": "Ook waarschuwt het hoofdstuk voor verborgen haat achter mooie woorden, en voor roddel."
+      }
+     ]
+    },
+    {
+     "title": "Wat blijft staan",
+     "ref": "Spreuken 10:25, 28-30",
+     "icon": "mountain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Aan het eind kijkt het hoofdstuk verder vooruit. Wat houdt stand als het moeilijk wordt?"
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 10,
+        "from": 25,
+        "to": 25
+       }
+      },
+      {
+       "k": "text",
+       "text": "Kwaad kan sterk lijken, maar het gaat voorbij als een storm. Wie met God leeft, heeft een stevige grond onder zijn voeten."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees langzaam. Kies bij elk stuk een spreuk die je herkent uit je eigen leven.",
+   "passages": [
+    {
+     "chapter": 10,
+     "from": 1,
+     "to": 7
+    },
+    {
+     "chapter": 10,
+     "from": 11,
+     "to": 12
+    },
+    {
+     "chapter": 10,
+     "from": 19,
+     "to": 21
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_10_woorden",
+   "kind": "Meerkeuze",
+   "q": "Waarom noemt Spreuken goede woorden een bron van leven?",
+   "options": [
+    "Ze klinken mooi en worden lang onthouden",
+    "Ze doen anderen goed en helpen hen verder",
+    "Ze maken de spreker rijk en bekend"
+   ],
+   "answer": 1,
+   "exp": "Een bron geeft water aan wie dorst heeft. Zo helpen goede woorden andere mensen (10:11, 21).",
+   "passage": {
+    "chapter": 10,
+    "from": 11,
+    "to": 11
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_10_waar",
+   "kind": "Waar of onwaar",
+   "q": "Volgens Spreuken 10 geldt: hoe meer je praat, hoe wijzer je bent.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Bij veel woorden gaat er snel iets mis. Wie zich inhoudt, is verstandig (10:19).",
+   "passage": {
+    "chapter": 10,
+    "from": 19,
+    "to": 19
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_10_denk",
+   "kind": "Denkvraag",
+   "q": "Iemand maakt een fout tegenover jou. Wat past bij liefde in vers 12?",
+   "options": [
+    "Er geen ruzie van maken en de fout niet rondvertellen",
+    "Zeggen dat verkeerde dingen eigenlijk goed zijn",
+    "Wachten tot je het de ander betaald kunt zetten"
+   ],
+   "answer": 0,
+   "exp": "Liefde dekt toe: zij maakt een fout niet groter. Dat is iets anders dan kwaad goedpraten.",
+   "passage": {
+    "chapter": 10,
+    "from": 12,
+    "to": 12
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-spreuken_10_koppel",
+   "pairs": [
+    [
+     "Haat",
+     "zoekt ruzie"
+    ],
+    [
+     "Liefde",
+     "dekt fouten toe"
+    ],
+    [
+     "Luiheid",
+     "maakt arm"
+    ]
+   ],
+   "exp": "Haat en liefde staan in vers 12, werken en lui zijn in vers 4.",
+   "passage": {
+    "chapter": 10,
+    "from": 4,
+    "to": 12
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Vuistregels, geen garanties",
+   "body": "Een spreuk zegt hoe het meestal gaat. Niet elke harde werker wordt rijk, en goede mensen kunnen ook lijden. De boeken Job en Prediker gaan daar uitgebreid op in."
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Liefde bedekt",
+   "body": "In het Nieuwe Testament gebruikt Petrus bijna dezelfde woorden als vers 12. Hij roept christenen op elkaar vurig lief te hebben, want liefde bedekt veel zonden.",
+   "passages": [
+    {
+     "book": "1 Petrus",
+     "chapter": 4,
+     "from": 8,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Welke spreuk over praten zou jij deze week willen onthouden, en waarom?"
+  }
+ ]
+}

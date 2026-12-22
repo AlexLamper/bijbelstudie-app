@@ -61,7 +61,8 @@ def keur(studie, dag):
             vragen = 0
             for c in sc:
                 q = f'{w} "{c.get("title")}"'; ks = [b.get('k') for b in c['beats']]
-                if not c.get('ref', '').startswith(boek): f(f'{q}: ref begint met {boek}')
+                naam = 'Psalm ' if boek == 'Psalmen' else boek
+                if not c.get('ref', '').startswith(naam): f(f'{q}: ref begint met {naam}')
                 if not 2 <= len(ks) <= 7: f(f'{q}: 2-7 beats')
                 if ks.count('ask') > 1: f(f'{q}: max 1 ask'); 
                 if 'ask' in ks and ks.index('ask') < 2: f(f'{q}: ask pas na minstens 2 beats')
