@@ -399,10 +399,14 @@ class _MapStepViewState extends ConsumerState<MapStepView> {
 /// The strip on top of the story: the map travels along to where the scene
 /// plays, with the way already walked drawn behind it.
 class JourneyMap extends ConsumerStatefulWidget {
-  const JourneyMap({super.key, required this.walked});
+  const JourneyMap({super.key, required this.walked, this.others = const []});
 
   /// Place names in the order the story reached them; the last is "here".
   final List<String> walked;
+
+  /// Places the scene only mentions. With these the map shows them all at once
+  /// and draws no road.
+  final List<String> others;
 
   @override
   ConsumerState<JourneyMap> createState() => _JourneyMapState();
@@ -453,20 +457,23 @@ class _JourneyMapState extends ConsumerState<JourneyMap>
       return const ColoredBox(color: _sea);
     }
     final here = places.last;
-    if (_to != here.point) {
-      _from = _to;
+    final others = [for (final n in widget.others) ?index?.byName(n)];
+    final overview = others.isNotEmpty;
+    // A scene has its own map: it opens where the story came from and then
+    // travels to where it is now.
+    if (_to == null) {
       _to = here.point;
-      if (_from != null) {
-        if (MediaQuery.disableAnimationsOf(context)) {
-          WidgetsBinding.instance.addPostFrameCallback((_) {
-            if (mounted && _ready) _map.move(here.point, 8.7);
-          });
-        } else {
-          _travel.forward(from: 0);
-        }
-      }
+      _from = overview || MediaQuery.disableAnimationsOf(context)
+          ? null
+          : places.where((p) => p.point != here.point).lastOrNull?.point;
     }
-    final distinct = {for (final p in places) p.name: p}.values.toList();
+    final distinct = {
+      for (final p in [
+        ...(overview ? [here] : places),
+        ...others,
+      ])
+        p.name: p,
+    }.values.toList();
     final below = labelsBelow(distinct);
     return IgnorePointer(
       child: FlutterMap(
@@ -474,13 +481,22 @@ class _JourneyMapState extends ConsumerState<JourneyMap>
         options: MapOptions(
           backgroundColor: _sea,
           backgroundGridOptions: null,
-          initialCenter: here.point,
+          initialCenter: _from ?? here.point,
           initialZoom: 8.7,
-          onMapReady: () => _ready = true,
+          initialCameraFit: overview
+              ? CameraFit.coordinates(
+                  coordinates: [for (final p in distinct) p.point],
+                  padding: const EdgeInsets.fromLTRB(60, 40, 60, 40),
+                )
+              : null,
+          onMapReady: () {
+            _ready = true;
+            if (_from != null) _travel.forward(from: 0);
+          },
         ),
         children: [
           LeerpadLand(avoid: distinct),
-          if (places.length > 1)
+          if (places.length > 1 && !overview)
             PolylineLayer(
               polylines: [
                 Polyline(

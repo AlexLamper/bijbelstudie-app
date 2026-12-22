@@ -1,9 +1,9 @@
 import 'dart:async';
 import 'dart:io';
 import 'dart:math' as math;
-import 'dart:typed_data';
 
 import 'package:audioplayers/audioplayers.dart';
+import 'package:flutter/foundation.dart';
 import 'package:path/path.dart' as p;
 import 'package:path_provider/path_provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -11,8 +11,8 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../../features/music/data/music_audio.dart';
 
 /// The short interface sounds of the study path and the lessons: the same idea
-/// as Duolingo's "pop" on a tap, the two-note ding for a right answer and the
-/// low buzz for a wrong one.
+/// as Duolingo's "pop" on a tap, the two-note ding for a right answer and one
+/// short muted note for a wrong one.
 ///
 /// Like the level-up chime (`progress_tree/domain/chime.dart`) the sounds are
 /// synthesised, not shipped as audio files. They are written once to the temp
@@ -105,8 +105,18 @@ abstract final class AppSound {
   }
 
   /// Plays [sfx] now. Never throws, never awaits the sound.
+  ///
+  /// One press is one sound: a button ticks by itself, and what it does may
+  /// ask for a tick as well (a selection, the next step). The second of two
+  /// ticks that close together is dropped. Verdicts and fanfares always play.
   static void play(AppSfx sfx) {
     if (!enabled) return;
+    if (_ticks.contains(sfx)) {
+      if (_sinceTick.isRunning && _sinceTick.elapsedMilliseconds < 80) return;
+      _sinceTick
+        ..reset()
+        ..start();
+    }
     unawaited(_play(sfx));
   }
 
@@ -124,14 +134,17 @@ abstract final class AppSound {
     }
   }
 
+  static const _ticks = {AppSfx.tap, AppSfx.select, AppSfx.next};
+  static final _sinceTick = Stopwatch();
+
   static const _volume = <AppSfx, double>{
     AppSfx.tap: 0.5,
     AppSfx.select: 0.5,
     AppSfx.correct: 0.8,
     AppSfx.combo: 0.8,
-    AppSfx.wrong: 0.7,
+    AppSfx.wrong: 0.6,
     AppSfx.locked: 0.7,
-    AppSfx.next: 0.6,
+    AppSfx.next: 0.5,
     AppSfx.complete: 0.9,
   };
 }
@@ -160,9 +173,10 @@ _Note _n(
 }) => (freq: freq, at: at, len: len, gain: gain, slideTo: slideTo, soft: soft);
 
 final _recipes = <AppSfx, List<_Note>>{
-  // A soft rounded "pop": a quick downward blip.
-  AppSfx.tap: [_n(720, 0, 0.09, gain: 0.32, slideTo: 520)],
-  AppSfx.select: [_n(880, 0, 0.07, gain: 0.26, slideTo: 760)],
+  // One round, dry click for a button.
+  AppSfx.tap: [_n(480, 0, 0.055, gain: 0.26)],
+  // Shorter, higher and lighter: a tick for picking an option.
+  AppSfx.select: [_n(1150, 0, 0.03, gain: 0.28)],
   // Two bright rising notes, the Duolingo "ding-ding".
   AppSfx.correct: [
     _n(784, 0, 0.22, gain: 0.30),
@@ -174,17 +188,15 @@ final _recipes = <AppSfx, List<_Note>>{
     _n(1174.66, 0.08, 0.24, gain: 0.28),
     _n(1567.98, 0.16, 0.42, gain: 0.28),
   ],
-  // A low, short descending "bonk". Soft-edged so it is not harsh.
-  AppSfx.wrong: [
-    _n(220, 0, 0.26, gain: 0.34, slideTo: 150, soft: true),
-    _n(165, 0.11, 0.26, gain: 0.30, slideTo: 110, soft: true),
-  ],
+  // One short, low, muted note. It says "no" without making a point of it.
+  AppSfx.wrong: [_n(233, 0, 0.12, gain: 0.30, soft: true)],
   // A dull double knock: "this one is not open yet".
   AppSfx.locked: [
     _n(170, 0, 0.11, gain: 0.45, slideTo: 120, soft: true),
     _n(150, 0.10, 0.14, gain: 0.45, slideTo: 100, soft: true),
   ],
-  AppSfx.next: [_n(587.33, 0, 0.12, gain: 0.26), _n(880, 0.07, 0.18, gain: 0.26)],
+  // The same click as a button: moving on is a button press.
+  AppSfx.next: [_n(480, 0, 0.055, gain: 0.26)],
   // Brisk rising arpeggio: C5 E5 G5 C6.
   AppSfx.complete: [
     _n(523.25, 0.00, 0.30, gain: 0.26),
@@ -193,6 +205,10 @@ final _recipes = <AppSfx, List<_Note>>{
     _n(1046.5, 0.30, 0.70, gain: 0.30),
   ],
 };
+
+/// The WAV of [sfx], for measuring it in a test.
+@visibleForTesting
+Uint8List debugSfxWav(AppSfx sfx) => _wav(sfx);
 
 Uint8List _wav(AppSfx sfx) {
   final notes = _recipes[sfx]!;

@@ -379,7 +379,11 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
         else if (ready)
           Padding(
             padding: const EdgeInsets.fromLTRB(20, 8, 20, 16),
-            child: LearnButton(label: label, onPressed: _saving ? null : _next),
+            child: LearnButton(
+              label: label,
+              trailing: Icons.arrow_forward_rounded,
+              onPressed: _saving ? null : _next,
+            ),
           ),
       ],
     );
@@ -467,13 +471,13 @@ class _Info extends StatelessWidget {
                           height: 42,
                           alignment: Alignment.center,
                           decoration: BoxDecoration(
-                            color: AppTheme.tealSoft,
+                            color: AppTheme.paperSunken,
                             borderRadius: BorderRadius.circular(12),
                           ),
                           child: Icon(
                             leerpadIcon(fact.icon),
                             size: 21,
-                            color: AppTheme.tealStrong,
+                            color: AppTheme.inkMuted,
                           ),
                         ),
                         const SizedBox(width: 14),
@@ -537,13 +541,6 @@ class _Outline extends StatefulWidget {
 class _OutlineState extends State<_Outline> {
   late int _open = widget.step.current;
 
-  static const _tones = [
-    Color(0xFF0F766E),
-    Color(0xFFB45309),
-    Color(0xFF4F6D9A),
-    Color(0xFF9F4456),
-  ];
-
   static int _length(String range) {
     final n = RegExp(
       r'\d+',
@@ -586,9 +583,9 @@ class _OutlineState extends State<_Outline> {
                       duration: const Duration(milliseconds: 220),
                       alignment: Alignment.center,
                       decoration: BoxDecoration(
-                        color: _tones[i % _tones.length].withValues(
-                          alpha: i == _open ? 1 : 0.35,
-                        ),
+                        color: i == _open
+                            ? AppTheme.inkMuted
+                            : AppTheme.paperSunkenStrong,
                         borderRadius: BorderRadius.horizontal(
                           left: Radius.circular(i == 0 ? 14 : 5),
                           right: Radius.circular(
@@ -600,7 +597,9 @@ class _OutlineState extends State<_Outline> {
                         part.range,
                         maxLines: 1,
                         style: AppTheme.bodyStrong.copyWith(
-                          color: Colors.white,
+                          color: i == _open
+                              ? AppTheme.surface
+                              : AppTheme.inkMuted,
                           fontWeight: FontWeight.w700,
                         ),
                       ),
@@ -623,7 +622,6 @@ class _OutlineState extends State<_Outline> {
   }
 
   Widget _part(int i, LeerpadPart part, int count) {
-    final tone = _tones[i % _tones.length];
     final open = i == _open;
     final here = i == widget.step.current;
     return Semantics(
@@ -643,13 +641,15 @@ class _OutlineState extends State<_Outline> {
                     height: 44,
                     alignment: Alignment.center,
                     decoration: BoxDecoration(
-                      color: open ? tone : tone.withValues(alpha: 0.14),
+                      color: open
+                          ? AppTheme.inkMuted
+                          : AppTheme.paperSunkenStrong,
                       shape: BoxShape.circle,
                     ),
                     child: Icon(
                       leerpadIcon(part.icon),
                       size: 22,
-                      color: open ? Colors.white : tone,
+                      color: open ? AppTheme.surface : AppTheme.inkMuted,
                     ),
                   ),
                   Expanded(
@@ -689,7 +689,7 @@ class _OutlineState extends State<_Outline> {
                             Text(
                               'Je bent hier: hoofdstuk ${widget.chapter}',
                               style: AppTheme.caption.copyWith(
-                                color: tone,
+                                color: AppTheme.ink,
                                 fontWeight: FontWeight.w700,
                               ),
                             ),

@@ -94,29 +94,8 @@ class _JourneyViewState extends State<JourneyView> {
       for (var i = 0; i <= _scene; i++)
         if (_scenes[i].place != null) _scenes[i].place!,
     ];
-    final firstVisit =
-        _now.place != null && walked.indexOf(_now.place!) == walked.length - 1;
-    // Only as tall as leaves the story its room on a small phone.
-    final mapHeight = (MediaQuery.sizeOf(context).height * 0.22).clamp(
-      120.0,
-      200.0,
-    );
-
     return Column(
       children: [
-        if (walked.isNotEmpty)
-          Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 16),
-            child: Container(
-              height: mapHeight,
-              clipBehavior: Clip.antiAlias,
-              decoration: BoxDecoration(
-                borderRadius: BorderRadius.circular(18),
-                border: Border.all(color: AppTheme.rule),
-              ),
-              child: JourneyMap(walked: walked),
-            ),
-          ),
         _Trail(scenes: _scenes, current: _scene),
         Expanded(
           child: GestureDetector(
@@ -136,16 +115,7 @@ class _JourneyViewState extends State<JourneyView> {
                   ),
                 ),
                 const SizedBox(height: 14),
-                if (firstVisit)
-                  Padding(
-                    padding: const EdgeInsets.only(bottom: 4),
-                    child: PlacePhoto(
-                      key: ValueKey('photo$_scene'),
-                      book: widget.book,
-                      chapter: widget.chapter,
-                      place: _now.place!,
-                    ),
-                  ),
+                _picture(walked),
                 for (var i = 0; i < _beats; i++)
                   _Appear(
                     key: ValueKey('$_scene.$i'),
@@ -169,11 +139,50 @@ class _JourneyViewState extends State<JourneyView> {
                 ? 'Verhaal uit'
                 : 'Naar: ${_scenes[_scene + 1].title}',
             kind: _waiting ? LearnBtnKind.off : LearnBtnKind.primary,
-            trailing: sceneDone && !last ? Icons.arrow_forward_rounded : null,
+            trailing: _waiting ? null : Icons.arrow_forward_rounded,
             onPressed: _waiting ? null : _advance,
           ),
         ),
       ],
+    );
+  }
+
+  /// One picture per scene at most: the map when the story travels, the
+  /// photograph when seeing the place helps, or nothing.
+  Widget _picture(List<String> walked) {
+    final place = _now.place;
+    if (place == null || _now.visual == SceneVisual.none) {
+      return const SizedBox.shrink();
+    }
+    // Several places at once need the room to stay apart.
+    final many = _now.mapPlaces.length > 1;
+    final height = (MediaQuery.sizeOf(context).height * (many ? 0.42 : 0.27))
+        .clamp(many ? 300.0 : 170.0, many ? 370.0 : 240.0);
+    final map = Container(
+      height: height,
+      clipBehavior: Clip.antiAlias,
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(18),
+        border: Border.all(color: AppTheme.rule),
+      ),
+      child: JourneyMap(
+        key: ValueKey('map$_scene'),
+        walked: walked,
+        others: _now.mapPlaces,
+      ),
+    );
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 16),
+      child: _now.visual == SceneVisual.photo
+          ? PlacePhoto(
+              key: ValueKey('photo$_scene'),
+              book: widget.book,
+              chapter: widget.chapter,
+              place: place,
+              height: height,
+              orElse: map,
+            )
+          : map,
     );
   }
 
@@ -186,23 +195,7 @@ class _JourneyViewState extends State<JourneyView> {
         color: AppTheme.ink,
       ),
     ),
-    VerseBeat b => Container(
-      width: double.infinity,
-      padding: const EdgeInsets.fromLTRB(16, 12, 14, 14),
-      decoration: BoxDecoration(
-        color: AppTheme.tealSoft,
-        borderRadius: const BorderRadius.horizontal(right: Radius.circular(14)),
-        border: Border(left: BorderSide(color: AppTheme.teal, width: 3)),
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          LearnEyebrow(b.passage.label),
-          const SizedBox(height: 6),
-          PassageText(passage: b.passage),
-        ],
-      ),
-    ),
+    VerseBeat b => PassageCard(passage: b.passage),
     AskBeat b => _Ask(
       beat: b,
       picked: _picked[key],

@@ -295,6 +295,7 @@ class _LearnScreenState extends ConsumerState<LearnScreen> {
         if (next != null)
           LearnButton(
             label: 'Begin met ${next.shortName}',
+            trailing: Icons.arrow_forward_rounded,
             onPressed: _busy ? null : () => _choose(next.id),
           ),
         LearnButton(

@@ -11,8 +11,8 @@ import '../../learn/present/answer_feedback.dart';
 import '../../learn/present/learn_ui.dart';
 import '../domain/leerpad_models.dart';
 
-/// The graded steps of a lesson: choose, put in order, connect. Each view owns its picks and reports once, on
-/// "Controleer"; after that the runner passes `locked: true`.
+/// The graded steps of a lesson: choose, put in order, connect. Each view owns
+/// its picks and reports once, on "Controleer"; after that the runner passes `locked: true`.
 
 const _move = Duration(milliseconds: 320);
 const _curve = Curves.easeOutCubic;
@@ -31,11 +31,19 @@ List<int> _shuffledIndices(int n, String seed) {
 }
 
 class _Question extends StatelessWidget {
-  const _Question({required this.eyebrow, required this.title, this.hint});
+  const _Question({
+    required this.eyebrow,
+    required this.title,
+    this.hint,
+    this.compact = false,
+  });
 
   final String eyebrow;
   final String title;
   final String? hint;
+
+  /// Smaller type and gaps, for a question that needs the height itself.
+  final bool compact;
 
   @override
   Widget build(BuildContext context) {
@@ -43,16 +51,19 @@ class _Question extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         LearnEyebrow(eyebrow, color: AppTheme.inkMuted),
-        const SizedBox(height: 6),
+        SizedBox(height: compact ? 4 : 6),
         Text(
           title,
-          style: AppTheme.screenTitle.copyWith(fontSize: 22, height: 1.25),
+          style: AppTheme.screenTitle.copyWith(
+            fontSize: compact ? 19 : 22,
+            height: 1.25,
+          ),
         ),
         if (hint != null) ...[
-          const SizedBox(height: 6),
+          SizedBox(height: compact ? 4 : 6),
           Text(hint!, style: AppTheme.bodyMuted),
         ],
-        const SizedBox(height: 18),
+        SizedBox(height: compact ? 12 : 18),
       ],
     );
   }
@@ -263,8 +274,9 @@ class _ChoiceViewState extends State<ChoiceView> {
 
 // ── Put in order ──────────────────────────────────────────────────────────
 
-/// Big cards that glide into numbered places. Tapping a placed card sends it
-/// back; the ones after it close the gap.
+/// One list that sorts itself: a tapped card takes the next number and glides
+/// up behind the cards already numbered. Another tap lets it go again. No empty
+/// slots next to a pool, so the whole question fits one phone screen.
 class OrderView extends StatefulWidget {
   const OrderView({
     super.key,
@@ -282,9 +294,10 @@ class OrderView extends StatefulWidget {
 }
 
 class _OrderViewState extends State<OrderView> {
-  static const _gap = 10.0;
-  static const _inset = 40.0;
-  static const _poolGap = 26.0;
+  static const _side = 12.0;
+  static const _circle = 26.0;
+  static const _space = 12.0;
+  static const _tail = 24.0;
 
   late final List<int> _pool = _shuffledIndices(
     widget.step.items.length,
@@ -304,7 +317,12 @@ class _OrderViewState extends State<OrderView> {
   }
 
   TextStyle get _style =>
-      AppTheme.bodyStrong.copyWith(fontSize: 16, height: 1.3);
+      AppTheme.bodyStrong.copyWith(fontSize: 15, height: 1.25);
+
+  /// A checked answer on a small phone: the verdict panel takes half the
+  /// screen, so the question itself steps back and the four cards stay in view.
+  bool get _tight => widget.locked && MediaQuery.sizeOf(context).height < 740;
+  double get _gap => _tight ? 6 : 8;
 
   /// One height for every card, so a card can travel without reflowing.
   double _cardHeight(BuildContext context, double width) {
@@ -312,15 +330,22 @@ class _OrderViewState extends State<OrderView> {
     final style = DefaultTextStyle.of(context).style.merge(_style);
     var tallest = 0.0;
     for (final item in widget.step.items) {
-      final painter = TextPainter(
-        text: TextSpan(text: item, style: style),
-        textDirection: TextDirection.ltr,
-        textScaler: scaler,
-      )..layout(maxWidth: math.max(40, width - _inset - 16 * 2 - 24 - 14));
+      final painter =
+          TextPainter(
+            text: TextSpan(text: item, style: style),
+            textDirection: TextDirection.ltr,
+            textScaler: scaler,
+          )..layout(
+            maxWidth: math.max(
+              40,
+              // The card's border, padding, number and mark.
+              width - 4 - _side * 2 - _circle - _space - 8 - _tail,
+            ),
+          );
       tallest = math.max(tallest, painter.height);
       painter.dispose();
     }
-    return math.max(56, tallest + 30);
+    return math.max(_tight ? 44 : 46, tallest + (_tight ? 10 : 18));
   }
 
   @override
@@ -331,106 +356,46 @@ class _OrderViewState extends State<OrderView> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        _Question(
-          eyebrow: 'Volgorde',
-          title: widget.step.q,
-          hint: widget.locked ? null : 'Tik aan wat eerst komt, dan wat volgt.',
-        ),
+        if (!_tight)
+          _Question(
+            eyebrow: 'Volgorde',
+            title: widget.step.q,
+            hint: widget.locked
+                ? null
+                : 'Tik aan wat eerst komt, dan wat volgt.',
+            compact: true,
+          ),
         LayoutBuilder(
           builder: (context, box) {
             final h = _cardHeight(context, box.maxWidth);
-            final waiting = [
+            final rows = [
+              ..._placed,
               for (final i in _pool)
                 if (!_placed.contains(i)) i,
             ];
-            final slots = n * (h + _gap) - _gap;
-            final total = waiting.isEmpty
-                ? slots
-                : slots + _poolGap + waiting.length * (h + _gap) - _gap;
-            return AnimatedContainer(
-              duration: duration,
-              curve: _curve,
-              height: total,
+            return SizedBox(
+              height: n * (h + _gap) - _gap,
               child: Stack(
                 clipBehavior: Clip.none,
                 children: [
-                  for (var i = 0; i < n; i++)
-                    Positioned(
+                  for (final item in _pool)
+                    AnimatedPositioned(
+                      key: ValueKey(item),
+                      duration: duration,
+                      curve: _curve,
                       left: 0,
                       right: 0,
-                      top: i * (h + _gap),
+                      top: rows.indexOf(item) * (h + _gap),
                       height: h,
-                      child: _slot(i),
+                      child: _card(item),
                     ),
-                  for (final item in _pool)
-                    _positioned(item, waiting, h, slots, duration),
                 ],
               ),
             );
           },
         ),
         if (!widget.locked)
-          Padding(
-            padding: const EdgeInsets.only(top: 6),
-            child: _CheckButton(onPressed: _placed.length == n ? _check : null),
-          ),
-      ],
-    );
-  }
-
-  Widget _slot(int i) {
-    final filled = i < _placed.length;
-    final next = i == _placed.length && !widget.locked;
-    final right = widget.locked && filled && _isRight(i);
-    return Row(
-      children: [
-        SizedBox(
-          width: _inset,
-          child: Align(
-            alignment: Alignment.centerLeft,
-            child: AnimatedContainer(
-              duration: const Duration(milliseconds: 200),
-              width: 28,
-              height: 28,
-              alignment: Alignment.center,
-              decoration: BoxDecoration(
-                shape: BoxShape.circle,
-                color: right
-                    ? AppTheme.positive
-                    : filled && !widget.locked
-                    ? AppTheme.teal
-                    : next
-                    ? AppTheme.tealSoft
-                    : AppTheme.paperSunkenStrong,
-              ),
-              child: Text(
-                '${i + 1}',
-                style: AppTheme.bodyStrong.copyWith(
-                  fontSize: 13,
-                  fontWeight: FontWeight.w700,
-                  color: right || (filled && !widget.locked)
-                      ? Colors.white
-                      : next
-                      ? AppTheme.tealStrong
-                      : AppTheme.inkMuted,
-                ),
-              ),
-            ),
-          ),
-        ),
-        Expanded(
-          child: Container(
-            decoration: BoxDecoration(
-              color: next ? AppTheme.tealWash : Colors.transparent,
-              borderRadius: BorderRadius.circular(14),
-              border: Border.all(
-                color: next
-                    ? AppTheme.teal.withValues(alpha: 0.45)
-                    : AppTheme.ruleStrong,
-              ),
-            ),
-          ),
-        ),
+          _CheckButton(onPressed: _placed.length == n ? _check : null),
       ],
     );
   }
@@ -438,78 +403,95 @@ class _OrderViewState extends State<OrderView> {
   bool _isRight(int slot) =>
       widget.step.items[_placed[slot]] == widget.step.items[slot];
 
-  Widget _positioned(
-    int item,
-    List<int> waiting,
-    double h,
-    double slots,
-    Duration duration,
-  ) {
+  Widget _card(int item) {
     final slot = _placed.indexOf(item);
     final placed = slot >= 0;
-    final top = placed
-        ? slot * (h + _gap)
-        : slots + _poolGap + waiting.indexOf(item) * (h + _gap);
     final checked = widget.locked && placed;
     final right = checked && _isRight(slot);
-    return AnimatedPositioned(
-      key: ValueKey(item),
-      duration: duration,
-      curve: _curve,
-      left: placed ? _inset : 0,
-      right: 0,
-      top: top,
-      height: h,
-      child: Semantics(
-        button: true,
-        label: placed ? 'Plaats ${slot + 1}' : null,
-        child: _TapCard(
-          border: checked
-              ? (right
-                    ? AppTheme.positive
-                    : AppTheme.destructive.withValues(alpha: 0.55))
-              : placed
-              ? AppTheme.teal
-              : AppTheme.ruleStrong,
-          padding: const EdgeInsets.symmetric(horizontal: 16),
-          onTap: widget.locked ? null : () => _tap(item),
-          child: Row(
-            children: [
-              Expanded(child: Text(widget.step.items[item], style: _style)),
-              const SizedBox(width: 14),
-              if (checked)
-                right
-                    ? _Mark(icon: Icons.check_rounded, color: AppTheme.positive)
-                    // Where this one belongs.
-                    : Container(
-                        width: 24,
-                        height: 24,
-                        alignment: Alignment.center,
-                        decoration: BoxDecoration(
-                          color: AppTheme.destructiveTint,
-                          shape: BoxShape.circle,
+    return Semantics(
+      button: true,
+      selected: placed,
+      label: placed ? 'Plaats ${slot + 1}' : null,
+      child: _TapCard(
+        border: checked
+            ? (right
+                  ? AppTheme.positive
+                  : AppTheme.destructive.withValues(alpha: 0.55))
+            : placed
+            ? AppTheme.inkFaint
+            : AppTheme.rule,
+        padding: const EdgeInsets.symmetric(horizontal: _side),
+        onTap: widget.locked ? null : () => _tap(item),
+        child: Row(
+          children: [
+            _number(placed ? slot : null),
+            const SizedBox(width: _space),
+            Expanded(child: Text(widget.step.items[item], style: _style)),
+            const SizedBox(width: 8),
+            SizedBox(
+              width: _tail,
+              child: !checked
+                  ? (placed
+                        ? Icon(
+                            Icons.undo_rounded,
+                            size: 18,
+                            color: AppTheme.inkFaint,
+                          )
+                        : null)
+                  : right
+                  ? _Mark(icon: Icons.check_rounded, color: AppTheme.positive)
+                  // Where this one belongs.
+                  : Container(
+                      height: _tail,
+                      alignment: Alignment.center,
+                      decoration: BoxDecoration(
+                        color: AppTheme.destructiveTint,
+                        shape: BoxShape.circle,
+                      ),
+                      child: Text(
+                        '${item + 1}',
+                        textScaler: TextScaler.noScaling,
+                        style: AppTheme.caption.copyWith(
+                          fontSize: 12,
+                          fontWeight: FontWeight.w700,
+                          color: AppTheme.destructive,
                         ),
-                        child: Text(
-                          '${item + 1}',
-                          style: AppTheme.caption.copyWith(
-                            fontSize: 12,
-                            fontWeight: FontWeight.w700,
-                            color: AppTheme.destructive,
-                          ),
-                        ),
-                      )
-              else
-                Icon(
-                  placed ? Icons.undo_rounded : Icons.add_rounded,
-                  size: 20,
-                  color: placed ? AppTheme.inkFaint : AppTheme.teal,
-                ),
-            ],
-          ),
+                      ),
+                    ),
+            ),
+          ],
         ),
       ),
     );
   }
+
+  /// Always grey: the number only counts, the verdict is in the mark. An open
+  /// ring is a card still to be numbered.
+  Widget _number(int? slot) => AnimatedContainer(
+    duration: _dur(context, const Duration(milliseconds: 200)),
+    width: _circle,
+    height: _circle,
+    alignment: Alignment.center,
+    decoration: BoxDecoration(
+      shape: BoxShape.circle,
+      color: slot == null ? Colors.transparent : AppTheme.paperSunkenStrong,
+      border: Border.all(
+        color: slot == null ? AppTheme.ruleStrong : AppTheme.paperSunkenStrong,
+        width: 1.5,
+      ),
+    ),
+    child: slot == null
+        ? null
+        : Text(
+            '${slot + 1}',
+            textScaler: TextScaler.noScaling,
+            style: AppTheme.bodyStrong.copyWith(
+              fontSize: 13,
+              fontWeight: FontWeight.w700,
+              color: AppTheme.inkMuted,
+            ),
+          ),
+  );
 }
 
 // ── Connect ───────────────────────────────────────────────────────────────
@@ -855,5 +837,3 @@ class _LinkPainter extends CustomPainter {
   @override
   bool shouldRepaint(_LinkPainter old) => true;
 }
-
-// ── The answer ────────────────────────────────────────────────────────────

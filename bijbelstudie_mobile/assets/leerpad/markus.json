@@ -98,6 +98,7 @@
        "ref": "Markus 1:1-8",
        "icon": "desert",
        "place": "Jordaan",
+       "visual": "map",
        "beats": [
         {
          "k": "text",
@@ -108,22 +109,22 @@
          "text": "Johannes roept mensen op om hun leven om te keren. Uit het hele land en uit Jeruzalem komen ze naar hem toe. Hij doopt hen in de rivier de Jordaan."
         },
         {
-         "k": "ask",
-         "q": "Veel mensen komen naar Johannes. Wat zegt hij over zichzelf?",
-         "options": [
-          "Dat hij de belangrijkste is",
-          "Dat er iemand komt die sterker is dan hij"
-         ],
-         "answer": 1,
-         "reply": "Johannes wijst van zichzelf af. Hij bereidt de weg voor iemand anders."
-        },
-        {
          "k": "verse",
          "passage": {
           "chapter": 1,
           "from": 7,
           "to": 8
          }
+        },
+        {
+         "k": "ask",
+         "q": "Wat wil Johannes met deze woorden duidelijk maken?",
+         "options": [
+          "Dat hij zelf de belangrijkste is",
+          "Dat het niet om hem gaat, maar om degene die na hem komt"
+         ],
+         "answer": 1,
+         "reply": "Johannes noemt degene die na hem komt sterker dan zichzelf. Hij bereidt de weg voor iemand anders."
         }
        ]
       },
@@ -132,6 +133,7 @@
        "ref": "Markus 1:9-13",
        "icon": "dove",
        "place": "Jordaan",
+       "visual": "photo",
        "beats": [
         {
          "k": "text",
@@ -160,6 +162,7 @@
        "ref": "Markus 1:14-20",
        "icon": "fish",
        "place": "Meer van Galilea",
+       "visual": "map",
        "beats": [
         {
          "k": "text",
@@ -178,23 +181,23 @@
          "text": "Langs het meer ziet Hij twee broers, Simon en Andreas. Ze gooien hun net uit, want ze zijn vissers. Jezus roept hen."
         },
         {
-         "k": "ask",
-         "q": "Wat doen Simon en Andreas, denk je?",
-         "options": [
-          "Ze vragen bedenktijd",
-          "Ze maken eerst hun werk af",
-          "Ze laten hun netten meteen achter"
-         ],
-         "answer": 2,
-         "reply": "Ze gaan direct met Hem mee. Even verderop doen de broers Jakobus en Johannes hetzelfde."
-        },
-        {
          "k": "verse",
          "passage": {
           "chapter": 1,
           "from": 17,
           "to": 18
          }
+        },
+        {
+         "k": "ask",
+         "q": "Waaraan zie je dat Simon en Andreas echt met Jezus mee willen?",
+         "options": [
+          "Ze vragen eerst bedenktijd",
+          "Ze maken eerst hun werk af",
+          "Ze laten hun netten meteen achter"
+         ],
+         "answer": 2,
+         "reply": "Vissen was hun werk, en toch laten ze hun netten liggen. Even verderop gaan ook de broers Jakobus en Johannes direct mee."
         }
        ]
       },
@@ -203,6 +206,7 @@
        "ref": "Markus 1:21-34",
        "icon": "heal",
        "place": "Kapernaum",
+       "visual": "photo",
        "beats": [
         {
          "k": "text",
@@ -235,6 +239,7 @@
        "ref": "Markus 1:35-39",
        "icon": "pray",
        "place": null,
+       "visual": "none",
        "beats": [
         {
          "k": "text",
@@ -245,22 +250,22 @@
          "text": "Simon en de anderen gaan Hem zoeken. Als ze Hem vinden, zeggen ze dat iedereen Hem zoekt."
         },
         {
-         "k": "ask",
-         "q": "Gaat Jezus terug naar de mensen in Kapernaüm?",
-         "options": [
-          "Ja, daar zijn nog veel zieken",
-          "Nee, Hij wil ook naar andere plaatsen"
-         ],
-         "answer": 1,
-         "reply": "Jezus wil het goede nieuws ook in andere plaatsen vertellen. Daarvoor is Hij gekomen."
-        },
-        {
          "k": "verse",
          "passage": {
           "chapter": 1,
           "from": 38,
           "to": 38
          }
+        },
+        {
+         "k": "ask",
+         "q": "Waarom gaat Jezus niet terug naar de mensen die Hem zoeken?",
+         "options": [
+          "Hij is boos op hen",
+          "Hij wil het goede nieuws ook in andere plaatsen vertellen"
+         ],
+         "answer": 1,
+         "reply": "Jezus zegt dat Hij daarvoor gekomen is. Daarna trekt Hij door heel Galilea."
         }
        ]
       },
@@ -269,6 +274,7 @@
        "ref": "Markus 1:40-45",
        "icon": "hand",
        "place": null,
+       "visual": "none",
        "beats": [
         {
          "k": "text",
@@ -283,15 +289,8 @@
          }
         },
         {
-         "k": "ask",
-         "q": "Wat doet Jezus?",
-         "options": [
-          "Hij houdt afstand",
-          "Hij raakt de man aan",
-          "Hij stuurt hem weg"
-         ],
-         "answer": 1,
-         "reply": "Jezus voelt medelijden met de man en raakt hem aan."
+         "k": "text",
+         "text": "Jezus krijgt medelijden met hem. Hij doet wat niemand anders doet."
         },
         {
          "k": "verse",
@@ -300,6 +299,17 @@
           "from": 41,
           "to": 42
          }
+        },
+        {
+         "k": "ask",
+         "q": "Waarom helpt Jezus deze man?",
+         "options": [
+          "Hij wil de mensen laten schrikken",
+          "Hij heeft medelijden met hem",
+          "De man heeft Hem betaald"
+         ],
+         "answer": 1,
+         "reply": "Jezus ziet hoe de man eraan toe is en dat raakt Hem. Daarom steekt Hij zijn hand uit."
         },
         {
          "k": "text",
@@ -611,6 +621,7 @@
        "ref": "Markus 2:1-5",
        "icon": "bed",
        "place": "Kapernaum",
+       "visual": "map",
        "beats": [
         {
          "k": "text",
@@ -621,19 +632,23 @@
          "text": "Vier mannen dragen een vriend die verlamd is. Ze willen hem bij Jezus brengen, maar ze komen er niet door."
         },
         {
+         "k": "text",
+         "text": "Daarom breken ze het dak open. Ze laten hun vriend op zijn slaapmat naar beneden zakken, vlak bij Jezus. Jezus ziet hun geloof."
+        },
+        {
          "k": "ask",
-         "q": "Wat zouden de vier mannen doen?",
+         "q": "Waaraan kon Jezus hun geloof zien?",
          "options": [
-          "Ze wachten buiten",
-          "Ze gaan naar huis",
-          "Ze maken het dak open"
+          "Ze deden alles om hun vriend bij Hem te brengen",
+          "Ze stonden vooraan bij de deur",
+          "Ze kenden de wet goed"
          ],
-         "answer": 2,
-         "reply": "Ze breken het dak open en laten hun vriend op zijn slaapmat naar beneden zakken."
+         "answer": 0,
+         "reply": "Ze gaven niet op toen het huis vol was. Zo zeker waren ze dat Jezus kon helpen."
         },
         {
          "k": "text",
-         "text": "Jezus ziet hun geloof. Dan zegt Hij iets wat niemand verwacht."
+         "text": "Dan zegt Jezus iets wat niemand verwacht."
         },
         {
          "k": "verse",
@@ -650,6 +665,7 @@
        "ref": "Markus 2:6-12",
        "icon": "warning",
        "place": "Kapernaum",
+       "visual": "none",
        "beats": [
         {
          "k": "text",
@@ -678,25 +694,30 @@
        "ref": "Markus 2:13-17",
        "icon": "food",
        "place": "Meer van Galilea",
+       "visual": "none",
        "beats": [
         {
          "k": "text",
          "text": "Jezus loopt langs het meer. Bij het tolhuis zit Levi. Hij is tollenaar: hij int geld van mensen. Tollenaars hadden een slechte naam."
         },
         {
-         "k": "ask",
-         "q": "Wat zegt Jezus tegen Levi?",
-         "options": [
-          "Volg Mij",
-          "Geef het geld terug",
-          "Je hoort hier niet"
-         ],
-         "answer": 0,
-         "reply": "Levi staat op en gaat met Jezus mee."
+         "k": "text",
+         "text": "Toch roept Jezus juist hem: volg Mij. Levi staat op en gaat met Jezus mee."
         },
         {
          "k": "text",
          "text": "Even later eet Jezus bij Levi thuis, met veel tollenaars en andere mensen met een slechte naam. De farizeeën en schriftgeleerden vinden dat vreemd."
+        },
+        {
+         "k": "ask",
+         "q": "Waarom vinden zij dat vreemd?",
+         "options": [
+          "Levi woont te ver weg",
+          "Tollenaars hadden een slechte naam",
+          "Het is sabbat"
+         ],
+         "answer": 1,
+         "reply": "Met zulke mensen wilden zij niet aan tafel zitten. Jezus hoort hun kritiek en geeft antwoord."
         },
         {
          "k": "verse",
@@ -713,6 +734,7 @@
        "ref": "Markus 2:18-22",
        "icon": "question",
        "place": null,
+       "visual": "none",
        "beats": [
         {
          "k": "text",
@@ -741,6 +763,7 @@
        "ref": "Markus 2:23-28",
        "icon": "grain",
        "place": null,
+       "visual": "none",
        "beats": [
         {
          "k": "text",
@@ -1026,10 +1049,11 @@
        "ref": "Markus 3:1-6",
        "icon": "hand",
        "place": null,
+       "visual": "none",
        "beats": [
         {
          "k": "text",
-         "text": "Jezus komt weer in een synagoge. Daar is een man met een verlamde hand. Het is sabbat, en Jezus wordt scherp in de gaten gehouden."
+         "text": "Jezus komt weer in een synagoge. Daar is een man met een verlamde hand. Het is sabbat. Sommigen letten scherp op: als Jezus de man geneest, kunnen ze Hem beschuldigen."
         },
         {
          "k": "verse",
@@ -1040,19 +1064,23 @@
          }
         },
         {
-         "k": "ask",
-         "q": "Wat antwoorden ze op zijn vraag?",
-         "options": [
-          "Dat genezen wel mag",
-          "Niets, ze zwijgen",
-          "Dat genezen verboden is"
-         ],
-         "answer": 1,
-         "reply": "Ze zwijgen. Jezus is boos en verdrietig dat hun hart zo hard is."
+         "k": "text",
+         "text": "Niemand geeft antwoord. Jezus is boos en verdrietig, omdat hun hart zo hard is."
         },
         {
          "k": "text",
-         "text": "Jezus laat de man zijn hand uitsteken. De hand is weer gezond."
+         "text": "Hij laat de man zijn hand uitsteken. De hand is weer gezond."
+        },
+        {
+         "k": "ask",
+         "q": "Wat laat Jezus hier zien over de sabbat?",
+         "options": [
+          "Op sabbat mag je iemand goed doen",
+          "Op sabbat moet je wachten met helpen",
+          "De sabbat is niet belangrijk"
+         ],
+         "answer": 0,
+         "reply": "In hoofdstuk 2 zei Jezus al dat de sabbat er is voor de mens. Daarom helpt Hij deze man, ook op de rustdag."
         },
         {
          "k": "text",
@@ -1065,6 +1093,7 @@
        "ref": "Markus 3:7-12",
        "icon": "crowd",
        "place": "Meer van Galilea",
+       "visual": "map",
        "beats": [
         {
          "k": "text",
@@ -1075,14 +1104,8 @@
          "text": "Ze komen niet alleen uit Galilea. Ze komen ook uit Jeruzalem, uit Idumea ver in het zuiden, en uit de buurt van Tyrus en Sidon in het noorden."
         },
         {
-         "k": "ask",
-         "q": "Zoveel mensen willen Jezus aanraken. Wat vraagt Hij zijn leerlingen?",
-         "options": [
-          "Een bootje klaar te houden",
-          "De mensen weg te sturen"
-         ],
-         "answer": 0,
-         "reply": "Zo kan Hij het water op als de mensen te hard duwen."
+         "k": "text",
+         "text": "Jezus heeft veel mensen genezen. Daarom wil iedereen die ziek is Hem aanraken. Het gedrang wordt steeds groter."
         },
         {
          "k": "verse",
@@ -1091,7 +1114,24 @@
           "from": 9,
           "to": 10
          }
+        },
+        {
+         "k": "ask",
+         "q": "Waarom moet er een bootje klaarliggen?",
+         "options": [
+          "Zodat Jezus kan gaan vissen",
+          "Zodat Jezus ruimte houdt als de mensen te hard duwen",
+          "Zodat de zieken naar huis kunnen varen"
+         ],
+         "answer": 1,
+         "reply": "Alle zieken willen bij Hem zijn. Met een bootje dichtbij komt Hij niet in de verdrukking."
         }
+       ],
+       "mapPlaces": [
+        "Jeruzalem",
+        "Idumea",
+        "Tyrus",
+        "Sidon"
        ]
       },
       {
@@ -1099,6 +1139,7 @@
        "ref": "Markus 3:13-19",
        "icon": "mountain",
        "place": null,
+       "visual": "none",
        "beats": [
         {
          "k": "text",
@@ -1130,7 +1171,8 @@
        "title": "Een zware beschuldiging",
        "ref": "Markus 3:20-30",
        "icon": "warning",
-       "place": "Jeruzalem",
+       "place": null,
+       "visual": "none",
        "beats": [
         {
          "k": "text",
@@ -1141,14 +1183,8 @@
          "text": "Schriftgeleerden zijn helemaal uit Jeruzalem gekomen. Zij zeggen dat Jezus kwade geesten wegjaagt met hulp van de duivel."
         },
         {
-         "k": "ask",
-         "q": "Kan dat kloppen, volgens Jezus?",
-         "options": [
-          "Ja, soms",
-          "Nee, dan zou de satan tegen zichzelf vechten"
-         ],
-         "answer": 1,
-         "reply": "Jezus legt het uit met een voorbeeld."
+         "k": "text",
+         "text": "Jezus geeft antwoord met een voorbeeld: een koninkrijk dat tegen zichzelf vecht."
         },
         {
          "k": "verse",
@@ -1157,6 +1193,17 @@
           "from": 24,
           "to": 26
          }
+        },
+        {
+         "k": "ask",
+         "q": "Wat wil Jezus met dit voorbeeld zeggen?",
+         "options": [
+          "Dat Hij een eigen koninkrijk wil beginnen",
+          "Dat de satan Hem af en toe helpt",
+          "Dat de satan niet tegen zichzelf gaat vechten"
+         ],
+         "answer": 2,
+         "reply": "Wie tegen zichzelf vecht, valt uit elkaar. Dus de beschuldiging klopt niet."
         },
         {
          "k": "text",
@@ -1169,6 +1216,7 @@
        "ref": "Markus 3:31-35",
        "icon": "family",
        "place": null,
+       "visual": "none",
        "beats": [
         {
          "k": "text",

@@ -257,7 +257,11 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
       return LearnCentered(
         foot: [
           if (_error != null && !_embedded)
-            LearnButton(label: 'Terug naar mijn pad', onPressed: _leave),
+            LearnButton(
+              label: 'Terug naar mijn pad',
+              trailing: Icons.arrow_forward_rounded,
+              onPressed: _leave,
+            ),
         ],
         children: [_error != null ? _errorLine : const AppLoader()],
       );
@@ -272,6 +276,8 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
           if (_error != null)
             LearnButton(
               label: _embedded ? 'Opnieuw proberen' : 'Terug naar mijn pad',
+              leading: _embedded ? Icons.replay_rounded : null,
+              trailing: _embedded ? null : Icons.arrow_forward_rounded,
               onPressed: _embedded ? _start : _leave,
             ),
         ],
@@ -289,6 +295,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
           label: _busy
               ? 'Vragen klaarzetten...'
               : (test ? 'Start de toets' : 'Start  +10 XP'),
+          leading: _busy ? null : Icons.play_arrow_rounded,
           onPressed: _busy ? null : _start,
         ),
         LearnButton(
@@ -312,8 +319,8 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
         ),
         Text(
           test
-              ? '10 vragen over de lessen van dit deel. Bij 8 goed ga je door.'
-              : '8 korte vragen over wat je net las. Zo blijft het hangen.',
+              ? 'Vragen over de lessen van dit deel. Heb je er 8 van de 10 goed, dan ga je door.'
+              : 'Korte vragen over wat je net las. Zo blijft het hangen.',
           textAlign: TextAlign.center,
           style: AppTheme.bodyMuted.copyWith(height: 1.5),
         ),
@@ -635,11 +642,11 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
                     children: [
                       CircleAvatar(
                         radius: 14,
-                        backgroundColor: AppTheme.tealSoft,
+                        backgroundColor: AppTheme.paperSunkenStrong,
                         child: Text(
                           '${i + 1}',
                           style: AppTheme.bodyStrong.copyWith(
-                            color: AppTheme.tealStrong,
+                            color: AppTheme.inkMuted,
                           ),
                         ),
                       ),
@@ -785,6 +792,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
         foot: [
           LearnButton(
             label: 'Nog een keer',
+            leading: Icons.replay_rounded,
             kind: LearnBtnKind.text,
             onPressed: _start,
           ),
@@ -809,10 +817,15 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
     if (result.kind == 'review') {
       return LearnCentered(
         foot: [
-          LearnButton(label: 'Terug naar mijn pad', onPressed: _leave),
+          LearnButton(
+            label: 'Terug naar mijn pad',
+            trailing: Icons.arrow_forward_rounded,
+            onPressed: _leave,
+          ),
           if (_moreDue > 0)
             LearnButton(
               label: 'Nog een ronde',
+              leading: Icons.replay_rounded,
               kind: LearnBtnKind.secondary,
               onPressed: _start,
             ),
@@ -831,7 +844,11 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
     if (result.kind == 'test' && !result.passed) {
       return LearnCentered(
         foot: [
-          LearnButton(label: 'Opnieuw proberen', onPressed: _start),
+          LearnButton(
+            label: 'Opnieuw proberen',
+            leading: Icons.replay_rounded,
+            onPressed: _start,
+          ),
           LearnButton(
             label: 'Terug naar mijn pad',
             kind: LearnBtnKind.text,
@@ -858,7 +875,13 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
     }
     final test = result.kind == 'test';
     return LearnCentered(
-      foot: [LearnButton(label: 'Verder', onPressed: _leave)],
+      foot: [
+        LearnButton(
+          label: 'Verder',
+          trailing: Icons.arrow_forward_rounded,
+          onPressed: _leave,
+        ),
+      ],
       children: [
         medal(test ? LucideIcons.crown : LucideIcons.brain),
         _title(test ? 'Deel ${widget.reference} gehaald' : 'Goed geoefend'),

@@ -197,7 +197,7 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
           padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
           child: LearnButton(
             label: picked == null ? 'Begin' : 'Begin met ${picked.shortName}',
-            trailing: Icons.arrow_forward,
+            trailing: Icons.arrow_forward_rounded,
             onPressed: widget.busy || picked == null
                 ? null
                 : () => widget.onBegin(picked.id),

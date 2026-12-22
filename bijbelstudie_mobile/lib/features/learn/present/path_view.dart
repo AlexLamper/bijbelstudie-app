@@ -412,6 +412,14 @@ class _NodeState extends State<_Node> with SingleTickerProviderStateMixin {
   }
 }
 
+/// Play for what starts, replay for what is done already. A chest is opened,
+/// not played.
+IconData? _startIcon(LearnNode node) => node.kind == 'chest'
+    ? null
+    : node.done
+    ? Icons.replay_rounded
+    : Icons.play_arrow_rounded;
+
 class _NodeCard extends StatelessWidget {
   const _NodeCard({
     required this.node,
@@ -466,6 +474,7 @@ class _NodeCard extends StatelessWidget {
               const SizedBox(height: 12),
               LearnButton(
                 label: node.button,
+                leading: _startIcon(node),
                 kind: node.done ? LearnBtnKind.secondary : LearnBtnKind.primary,
                 onPressed: busy || (node.kind == 'chest' && node.done)
                     ? null

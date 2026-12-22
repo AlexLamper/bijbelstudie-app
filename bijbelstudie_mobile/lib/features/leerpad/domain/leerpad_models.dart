@@ -118,6 +118,9 @@ class JourneyStep extends LeerpadStep {
   final List<LeerpadScene> scenes;
 }
 
+/// What a scene shows besides its text: one thing, or nothing.
+enum SceneVisual { map, photo, none }
+
 class LeerpadScene {
   const LeerpadScene({
     required this.title,
@@ -125,11 +128,18 @@ class LeerpadScene {
     required this.icon,
     required this.place,
     required this.beats,
+    this.visual = SceneVisual.map,
+    this.mapPlaces = const [],
   });
 
   final String title;
   final String ref;
   final String icon;
+  final SceneVisual visual;
+
+  /// Other places the text names here: pins on the map, without a journey to
+  /// them.
+  final List<String> mapPlaces;
 
   /// As the geo data spells it; null when the text names no place.
   final String? place;
@@ -399,6 +409,10 @@ LeerpadStep _step(Map<String, dynamic> j, String book) {
               ref: s['ref'] as String,
               icon: s['icon'] as String? ?? 'book',
               place: s['place'] as String?,
+              visual:
+                  SceneVisual.values.asNameMap()[s['visual']] ??
+                  SceneVisual.map,
+              mapPlaces: (s['mapPlaces'] as List? ?? const []).cast<String>(),
               beats: [
                 for (final b
                     in (s['beats'] as List).cast<Map<String, dynamic>>())

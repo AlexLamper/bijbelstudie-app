@@ -192,6 +192,7 @@ class _LessonFinishViewState extends State<LessonFinishView>
                       ),
                       LearnButton(
                         label: widget.nextLabel,
+                        trailing: Icons.arrow_forward_rounded,
                         onPressed: widget.onDone,
                       ),
                     ],

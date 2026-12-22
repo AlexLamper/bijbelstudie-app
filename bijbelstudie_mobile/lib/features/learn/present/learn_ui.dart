@@ -13,12 +13,18 @@ class LearnButton extends StatelessWidget {
     required this.label,
     required this.onPressed,
     this.kind = LearnBtnKind.primary,
+    this.leading,
     this.trailing,
   });
 
   final String label;
   final VoidCallback? onPressed;
   final LearnBtnKind kind;
+
+  /// In front of the label: play for something that starts, replay for again.
+  final IconData? leading;
+
+  /// Behind the label: the arrow of a button that moves on.
   final IconData? trailing;
 
   @override
@@ -58,6 +64,10 @@ class LearnButton extends StatelessWidget {
               child: Row(
                 mainAxisSize: MainAxisSize.min,
                 children: [
+                  if (leading != null) ...[
+                    Icon(leading, size: 20, color: fg),
+                    const SizedBox(width: 6),
+                  ],
                   Flexible(
                     child: Text(
                       label,

@@ -118,8 +118,17 @@ class AnswerPanel extends StatelessWidget {
     final panel = Container(
       width: double.infinity,
       decoration: BoxDecoration(
-        color: correct ? AppTheme.positiveTint : AppTheme.destructiveTint,
+        // A wrong answer stays on the app's own white: a red ground is harsh
+        // and sits badly on the grey behind it. The mark says enough.
+        color: correct ? AppTheme.positiveTint : AppTheme.surface,
         borderRadius: const BorderRadius.vertical(top: Radius.circular(22)),
+        boxShadow: const [
+          BoxShadow(
+            color: Color(0x1F111827),
+            blurRadius: 24,
+            offset: Offset(0, -4),
+          ),
+        ],
       ),
       // The tint runs on under the home indicator; the button stays above it.
       padding: EdgeInsets.fromLTRB(
@@ -164,7 +173,7 @@ class AnswerPanel extends StatelessWidget {
                     Text(
                       'Goede antwoord',
                       style: AppTheme.caption.copyWith(
-                        color: ink,
+                        color: AppTheme.inkMuted,
                         fontWeight: FontWeight.w700,
                       ),
                     ),
@@ -208,7 +217,11 @@ class AnswerPanel extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 16),
-          LearnButton(label: buttonLabel, onPressed: onNext),
+          LearnButton(
+            label: buttonLabel,
+            trailing: Icons.arrow_forward_rounded,
+            onPressed: onNext,
+          ),
         ],
       ),
     );
@@ -221,12 +234,11 @@ class AnswerPanel extends StatelessWidget {
               tween: Tween(begin: 0, end: 1),
               duration: const Duration(milliseconds: 320),
               curve: Curves.easeOutCubic,
-              builder: (_, t, child) => ClipRect(
-                child: Align(
-                  alignment: Alignment.topCenter,
-                  heightFactor: t,
-                  child: child,
-                ),
+              // Not clipped: the shadow falls on the question above it.
+              builder: (_, t, child) => Align(
+                alignment: Alignment.topCenter,
+                heightFactor: t,
+                child: child,
               ),
               child: panel,
             ),

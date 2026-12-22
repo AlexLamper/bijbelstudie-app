@@ -255,8 +255,11 @@ class PassageChip extends StatelessWidget {
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     return Material(
-      color: AppTheme.tealSoft,
-      borderRadius: BorderRadius.circular(10),
+      color: AppTheme.surface,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(10),
+        side: BorderSide(color: AppTheme.ruleStrong),
+      ),
       child: InkWell(
         borderRadius: BorderRadius.circular(10),
         onTap: AppHaptics.tap(() => showPassageSheet(context, passage)),
@@ -265,18 +268,12 @@ class PassageChip extends StatelessWidget {
           child: Row(
             mainAxisSize: MainAxisSize.min,
             children: [
-              Icon(
-                Icons.menu_book_outlined,
-                size: 16,
-                color: AppTheme.tealStrong,
-              ),
+              Icon(Icons.menu_book_outlined, size: 16, color: AppTheme.ink),
               const SizedBox(width: 8),
               Flexible(
                 child: Text(
                   'Lees ${passage.label}',
-                  style: AppTheme.bodyStrong.copyWith(
-                    color: AppTheme.tealStrong,
-                  ),
+                  style: AppTheme.bodyStrong.copyWith(color: AppTheme.ink),
                 ),
               ),
             ],
@@ -353,11 +350,17 @@ class PlacePhoto extends ConsumerWidget {
     required this.book,
     required this.chapter,
     required this.place,
+    this.height = 170,
+    this.orElse = const SizedBox.shrink(),
   });
 
   final String book;
   final int chapter;
   final String place;
+  final double height;
+
+  /// Shown when there is no photograph of this place.
+  final Widget orElse;
 
   static String _fold(String s) => s
       .toLowerCase()
@@ -370,19 +373,23 @@ class PlacePhoto extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     AppTheme.dependOn(context);
-    final images = ref.watch(geoImagesProvider(GeoRef(book, chapter))).value;
+    final async = ref.watch(geoImagesProvider(GeoRef(book, chapter)));
+    if (async.isLoading && !async.hasValue) {
+      return Skeleton(height: height, radius: 16);
+    }
+    final images = async.value;
     final wanted = _fold(place);
     final image = images
         ?.where((i) => _fold(i.placeName) == wanted)
         .firstOrNull;
-    if (image == null) return const SizedBox.shrink();
+    if (image == null) return orElse;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         ClipRRect(
           borderRadius: BorderRadius.circular(16),
           child: SizedBox(
-            height: 170,
+            height: height,
             width: double.infinity,
             child: GeoImageView(image: image, width: 900),
           ),

@@ -42,6 +42,7 @@ class _EnergyViewState extends ConsumerState<EnergyView> {
       foot: [
         LearnButton(
           label: 'Neem Pro',
+          trailing: Icons.arrow_forward_rounded,
           onPressed: () {
             ref.read(analyticsProvider).track(
               AnalyticsEvents.paywallCtaClicked,
