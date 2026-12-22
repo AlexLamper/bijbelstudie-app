@@ -14,7 +14,7 @@ def les(studie, dag):
     for b in BOEKEN:
         if b['studie'] == studie:
             return b['boek'], dag, 1, max(map(int, BIJBEL[b['boek']][str(dag)])), None
-    for t in load('themas.json'):
+    for t in []:  # theme studies were dropped
         if t['study'] == studie:
             l = next(l for l in t['lessons'] if l['day'] == dag)
             alles = max(map(int, BIJBEL[l['book']][str(l['chapter'])]))

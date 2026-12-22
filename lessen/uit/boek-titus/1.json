@@ -1,0 +1,37 @@
+{"title":"Orde op Kreta","chapter":1,"book":"Titus","steps":[
+ {"t":"info","stage":"Context","title":"Een opdracht op een eiland","body":"Titus is achtergebleven op Kreta, een groot eiland in de Middellandse Zee. Daar moet nog veel geregeld worden. De gemeenten hebben leiders nodig en er klinken misleidende stemmen.","facts":[
+  {"icon":"pen","label":"Schrijver","value":"Paulus volgens de brief; sommigen betwijfelen dat"},
+  {"icon":"people","label":"Eerste lezer","value":"Titus, een medewerker van Paulus"},
+  {"icon":"calendar","label":"Tijd","value":"Waarschijnlijk 62-66 na Christus"},
+  {"icon":"scroll","label":"Soort tekst","value":"Een korte, zakelijke brief over leer en leven"}]},
+ {"t":"outline","stage":"Context","title":"De opbouw van de brief","body":"Drie korte hoofdstukken.","current":0,"parts":[
+  {"icon":"search","title":"Leiders en misleiders","range":"1","desc":"Oudsten aanstellen en tegenspraak beantwoorden"},
+  {"icon":"family","title":"Elke groep","range":"2","desc":"Ouderen, jongeren, slaven en de genade"},
+  {"icon":"hand","title":"Goede daden","range":"3","desc":"Omgaan met anderen en Gods goedheid"}]},
+ {"t":"mc","stage":"Context","id":"boek-titus_1_context","kind":"Meerkeuze","q":"Waarom is Titus op Kreta gebleven?","options":["Om te regelen wat nog ontbrak en oudsten aan te stellen","Om een schip te bouwen voor de volgende reis","Om belasting te innen voor de Romeinse keizer"],"answer":0,"exp":"Dat noemt de brief als zijn opdracht.","passage":{"chapter":1,"from":5,"to":5}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Titus 1","scenes":[
+  {"title":"Een God die niet liegt","ref":"Titus 1:1-5","icon":"heart","place":"Crete","visual":"map","mapPlaces":[],"beats":[
+   {"k":"text","text":"Al in de groet noemt Paulus zijn drijfveer: de hoop op eeuwig leven. God, die niet liegt, heeft dat lang geleden beloofd."},
+   {"k":"text","text":"Titus noemt hij zijn echte kind in het gemeenschappelijke geloof. Hij moet in elke stad oudsten aanstellen."},
+   {"k":"ask","q":"Waarop kan de hoop volgens Paulus rusten?","options":["Op God, die niet liegt","Op de leiders van Kreta"],"answer":0,"reply":"Gods belofte is betrouwbaar. Daarop bouwt de rest van de brief."}]},
+  {"title":"Wie is geschikt?","ref":"Titus 1:6-9","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Een oudste of opziener moet onbesproken zijn, trouw in zijn huwelijk. Hij beheert iets van God."},
+   {"k":"text","text":"Niet eigenzinnig, driftig, gewelddadig of hebzuchtig. Wel gastvrij, rechtvaardig en beheerst."},
+   {"k":"verse","passage":{"chapter":1,"from":9,"to":9}},
+   {"k":"text","text":"Hij moet dus twee dingen kunnen: anderen bemoedigen met gezonde leer en tegenspraak weerleggen."}]},
+  {"title":"Misleiders","ref":"Titus 1:10-14","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Sommigen, vooral uit Joodse kring, brengen hele gezinnen in de war met verkeerde leer, om er geld aan te verdienen."},
+   {"k":"text","text":"Paulus haalt een uitspraak van een Kretenzer zelf aan, die hard is over zijn eilandgenoten. Het doel van de terechtwijzing is dat zij gezond worden in het geloof."},
+   {"k":"ask","q":"Waarom moet Titus hen scherp terechtwijzen?","options":["Opdat zij gezond worden in het geloof","Opdat zij het eiland zullen verlaten"],"answer":0,"reply":"De strengheid heeft herstel als doel."}]},
+  {"title":"Woorden en daden","ref":"Titus 1:15-16","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Voor wie rein is, is alles rein. Bij anderen zijn verstand en geweten vervuild."},
+   {"k":"verse","passage":{"chapter":1,"from":16,"to":16}},
+   {"k":"text","text":"Hun mond zegt dat zij God kennen, hun daden zeggen iets anders."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-titus_1_volgorde","q":"Zet de onderdelen in de goede volgorde","items":["Groet en hoop op eeuwig leven","Eisen aan oudsten","Misleiders die gezinnen in de war brengen","Woorden die niet bij daden passen"],"exp":"Eerst de basis, dan de leiders, en daarna waarom die nodig zijn.","passage":{"chapter":1,"from":1,"to":16}},
+ {"t":"read","stage":"Lezen","wise":"Vergelijk de oudste uit vers 6-9 met de misleiders erna. Welke verschillen zie je?","passages":[{"chapter":1,"from":5,"to":16}]},
+ {"t":"mc","stage":"Begrip","id":"boek-titus_1_woord","kind":"Meerkeuze","q":"Waarom moet een oudste vasthouden aan het betrouwbare woord?","options":["Om meer te verdienen dan de andere leraars","Om te bemoedigen en tegenspraak te weerleggen","Om nooit met iemand te hoeven praten"],"answer":1,"exp":"Gezonde leer helpt de gemeente en antwoordt de tegenstanders.","passage":{"chapter":1,"from":9,"to":9}},
+ {"t":"mc","stage":"Begrip","id":"boek-titus_1_geld","kind":"Waar of onwaar","q":"De misleiders op Kreta werkten uit zuivere, onbaatzuchtige motieven.","options":["Waar","Onwaar"],"answer":1,"exp":"Zij leerden verkeerde dingen om oneerlijk geld te verdienen.","passage":{"chapter":1,"from":11,"to":11}},
+ {"t":"mc","stage":"Begrip","id":"boek-titus_1_daden","kind":"Denkvraag","q":"Waaraan kun je volgens het slot zien of iemand God echt kent?","options":["Aan hoe hard iemand spreekt","Aan uit welke stad iemand komt","Aan wat iemand doet"],"answer":2,"exp":"Zij belijden God, maar verloochenen Hem met hun daden.","passage":{"chapter":1,"from":16,"to":16}},
+ {"t":"match","stage":"Begrip","id":"boek-titus_1_koppel","pairs":[["Titus","moet oudsten aanstellen"],["Een opziener","moet gastvrij zijn"],["De misleiders","zoeken oneerlijk gewin"]],"exp":"Verzen 5, 8 en 11.","passage":{"chapter":1,"from":5,"to":11}},
+ {"t":"info","stage":"Verdieping","title":"Wie was Titus?","body":"Titus komt vaker voor in de brieven van Paulus. Hij was geen Jood en ging mee naar Jeruzalem, waar hij niet besneden hoefde te worden. Later hielp hij bij moeilijke zaken in Korinthe.","passages":[{"book":"Galaten","chapter":2,"from":1,"to":3}]},
+ {"t":"reflect","stage":"Verdieping","q":"Waar zie jij bij jezelf dat woorden en daden goed bij elkaar passen, en waar nog niet?"}]}

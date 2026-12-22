@@ -1,0 +1,39 @@
+{"title":"Schaam je niet","chapter":1,"book":"2 Timotheüs","steps":[
+ {"t":"info","stage":"Context","title":"Een brief uit de gevangenis","body":"Paulus zit vast in Rome en schrijft aan zijn jonge medewerker Timotheüs. De brief is heel persoonlijk. Veel mensen hebben Paulus in de steek gelaten, en hij wil dat Timotheüs volhoudt.","facts":[
+  {"icon":"pen","label":"Schrijver","value":"Paulus volgens de brief; sommigen betwijfelen dat"},
+  {"icon":"people","label":"Eerste lezer","value":"Timotheüs"},
+  {"icon":"calendar","label":"Tijd","value":"Waarschijnlijk 64-67 na Christus"},
+  {"icon":"scroll","label":"Soort tekst","value":"Een afscheidsbrief vol aansporingen"}]},
+ {"t":"outline","stage":"Context","title":"De opbouw van de brief","body":"Vier hoofdstukken, elk met een eigen nadruk.","current":0,"parts":[
+  {"icon":"heart","title":"Schaam je niet","range":"1","desc":"Het geloof van Timotheüs en wat hem is toevertrouwd"},
+  {"icon":"road","title":"Volhouden","range":"2","desc":"Soldaat, sporter en boer"},
+  {"icon":"warning","title":"Zware tijden","range":"3","desc":"Mensen zonder liefde en de Schrift"},
+  {"icon":"crown","title":"Laatste woorden","range":"4","desc":"De opdracht, het einde en persoonlijke vragen"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-timotheus_1_context","kind":"Meerkeuze","q":"Waar is Paulus als hij deze brief schrijft?","options":["In gevangenschap","Op een schip onderweg","Thuis bij Timotheüs"],"answer":0,"exp":"Hij noemt zich gevangene en spreekt over zijn keten.","passage":{"chapter":1,"from":8,"to":17}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 2 Timotheüs 1","scenes":[
+  {"title":"Een geloof in de familie","ref":"2 Timotheüs 1:1-5","icon":"family","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Paulus noemt Timotheüs zijn geliefde kind. Hij bidt dag en nacht voor hem, denkt aan zijn tranen en verlangt hem te zien."},
+   {"k":"verse","passage":{"chapter":1,"from":5,"to":5}},
+   {"k":"text","text":"Het echte geloof van Timotheüs was eerst te zien bij zijn grootmoeder Loïs en zijn moeder Eunice."},
+   {"k":"ask","q":"Bij wie woonde dit geloof al voordat Paulus over Timotheüs schrijft?","options":["Bij zijn grootmoeder en zijn moeder","Bij zijn meester op het werk"],"answer":0,"reply":"Loïs en Eunice gingen hem voor."}]},
+  {"title":"Geen geest van angst","ref":"2 Timotheüs 1:6-8","icon":"dove","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Timotheüs moet de gave die God hem gaf weer aanwakkeren, zoals je een vuur opstookt."},
+   {"k":"verse","passage":{"chapter":1,"from":7,"to":7}},
+   {"k":"text","text":"Daarom hoeft hij zich niet te schamen voor de Heer, en ook niet voor Paulus in de gevangenis."}]},
+  {"title":"Waarom het de moeite waard is","ref":"2 Timotheüs 1:9-14","icon":"cross","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God heeft gered en geroepen, niet om wat mensen deden, maar uit genade. Jezus heeft de dood zijn macht ontnomen."},
+   {"k":"text","text":"Paulus lijdt ervoor, maar schaamt zich niet. Hij weet op wie hij vertrouwt, en dat die kan bewaren wat bij Hem is neergelegd."},
+   {"k":"text","text":"Timotheüs moet ook iets bewaren: de goede boodschap die hem is toevertrouwd, met hulp van de Heilige Geest."},
+   {"k":"ask","q":"Waarom schaamt Paulus zich niet, ondanks zijn lijden?","options":["Hij weet op wie hij vertrouwt","Hij verwacht een beloning van de keizer"],"answer":0,"reply":"Zijn zekerheid ligt bij God, niet in zijn omstandigheden."}]},
+  {"title":"Wie bleef en wie ging","ref":"2 Timotheüs 1:15-18","icon":"people","place":"Rome","visual":"none","beats":[
+   {"k":"text","text":"Velen in Klein-Azië hebben zich van Paulus afgekeerd."},
+   {"k":"text","text":"Onesiforus deed het anders. Hij kwam naar Rome, zocht tot hij Paulus vond en schaamde zich niet voor diens keten."},
+   {"k":"verse","passage":{"chapter":1,"from":16,"to":16}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-2-timotheus_1_volgorde","q":"Zet de gedachten in de goede volgorde","items":["Herinnering aan het geloof in de familie","Wakker je gave aan en schaam je niet","Gods genade in Jezus","Wie Paulus verliet en wie hem zocht"],"exp":"Van herinnering naar opdracht, dan de reden en ten slotte voorbeelden.","passage":{"chapter":1,"from":3,"to":18}},
+ {"t":"read","stage":"Lezen","wise":"Lees vers voor vers wat Paulus zegt tegen iemand die misschien bang is. Welke zin zou moed geven?","passages":[{"chapter":1,"from":3,"to":14}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-timotheus_1_geest","kind":"Meerkeuze","q":"Welke geest heeft God volgens de brief gegeven?","options":["Een geest die nooit moeite of verdriet kent","Een geest van kracht, liefde en bezonnenheid","Een geest die alle tegenstanders wegjaagt"],"answer":1,"exp":"Tegenover angst staan kracht, liefde en een helder verstand.","passage":{"chapter":1,"from":7,"to":7}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-timotheus_1_genade","kind":"Waar of onwaar","q":"Volgens dit hoofdstuk redt God mensen om wat zij zelf gepresteerd hebben.","options":["Waar","Onwaar"],"answer":1,"exp":"Niet naar onze werken, maar naar zijn voornemen en genade.","passage":{"chapter":1,"from":9,"to":9}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-timotheus_1_onesiforus","kind":"Wie is het?","q":"Wie zocht Paulus in Rome op en schaamde zich niet voor zijn keten?","options":["Loïs","Hermogenes","Onesiforus"],"answer":2,"exp":"Onesiforus zocht net zo lang tot hij hem vond.","passage":{"chapter":1,"from":16,"to":17}},
+ {"t":"match","stage":"Begrip","id":"boek-2-timotheus_1_koppel","pairs":[["Loïs","de grootmoeder van Timotheüs"],["Eunice","de moeder van Timotheüs"],["Onesiforus","bemoedigde Paulus vaak"]],"exp":"Vers 5 en vers 16.","passage":{"chapter":1,"from":5,"to":16}},
+ {"t":"info","stage":"Verdieping","title":"Wat is toevertrouwd","body":"Paulus spreekt over een pand: iets kostbaars dat iemand bij een ander in bewaring geeft. De ander moet het ongeschonden teruggeven. Zo ziet hij de boodschap: Timotheüs is geen eigenaar, maar bewaarder."},
+ {"t":"reflect","stage":"Verdieping","q":"Timotheüs kreeg geloof mee van zijn moeder en grootmoeder. Wie heeft jou iets waardevols meegegeven, en wat was dat?"}]}

@@ -9,7 +9,7 @@ for s, d in alle():
     if keur(s, d)[0]: weg += 1; continue
     per[s][d] = json.load(open(f'{H}/uit/{s}/{d}.json'))
 boek = {b['studie']: b['boek'] for b in BOEKEN}
-volgorde = [b['studie'] for b in BOEKEN] + [t['study'] for t in load('themas.json')]
+volgorde = [b['studie'] for b in BOEKEN]
 regels = []
 for s in volgorde:
     if s not in per: continue

@@ -1,0 +1,38 @@
+{"title":"Gered uit barmhartigheid","chapter":3,"book":"Titus","steps":[
+ {"t":"info","stage":"Context","title":"De blik naar buiten","body":"In hoofdstuk 2 ging het over de gemeente en het huis. Nu gaat het over de omgang met overheid en buren. Daaronder ligt een korte samenvatting van wat God deed.","facts":[
+  {"icon":"crown","label":"Overheden","value":"De bestuurders, onder het gezag van de Romeinse keizer"},
+  {"icon":"water","label":"Wedergeboorte","value":"Opnieuw geboren worden: een nieuw begin dat God geeft"}]},
+ {"t":"outline","stage":"Context","title":"Het laatste deel","body":"Goede daden en hun bron.","current":2,"parts":[
+  {"icon":"search","title":"Leiders en misleiders","range":"1","desc":"Oudsten en tegenspraak"},
+  {"icon":"family","title":"Elke groep","range":"2","desc":"Raad en genade"},
+  {"icon":"hand","title":"Goede daden","range":"3","desc":"Gods goedheid en het leven"}]},
+ {"t":"mc","stage":"Context","id":"boek-titus_3_context","kind":"Meerkeuze","q":"Waar richt dit hoofdstuk eerst de blik op?","options":["Op de omgang met overheid en andere mensen","Op het aanstellen van oudsten in elke stad","Op de bouw van een huis voor de gemeente"],"answer":0,"exp":"Het begint met overheden en met zachtmoedigheid tegenover alle mensen.","passage":{"chapter":3,"from":1,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Titus 3","scenes":[
+  {"title":"Klaar om goed te doen","ref":"Titus 3:1-3","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Herinner de gemeente eraan: gehoorzaam de overheid, sta klaar voor goed werk, spreek geen kwaad en zoek geen ruzie."},
+   {"k":"verse","passage":{"chapter":3,"from":3,"to":3}},
+   {"k":"text","text":"Wij waren vroeger niet beter, zegt Paulus. Daarom past trots tegenover anderen niet."},
+   {"k":"ask","q":"Waarom past het gelovigen om zacht te zijn voor anderen?","options":["Zij hebben zelf nooit iets fout gedaan","Zij waren zelf ook eens dwaalwegen gegaan"],"answer":1,"reply":"Wie zijn eigen verleden kent, kijkt milder naar een ander."}]},
+  {"title":"Toen verscheen Gods goedheid","ref":"Titus 3:4-7","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Er kwam een keerpunt: de goedheid van God en zijn liefde voor mensen verschenen."},
+   {"k":"verse","passage":{"chapter":3,"from":5,"to":5}},
+   {"k":"text","text":"Redding kwam niet door goede daden, maar door barmhartigheid. Over het bad van de wedergeboorte en de doop denken kerken verschillend."},
+   {"k":"text","text":"Door zijn genade zijn gelovigen rechtvaardig verklaard en erfgenamen van het eeuwige leven."},
+   {"k":"ask","q":"Waarom heeft God volgens dit stuk gered?","options":["Uit barmhartigheid","Om wat mensen verdiend hadden"],"answer":0,"reply":"De oorzaak ligt bij God, niet bij de prestaties van mensen."}]},
+  {"title":"Wat nut heeft en wat niet","ref":"Titus 3:8-11","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Wie in God gelooft, moet zich toeleggen op goede daden. Daar hebben mensen iets aan."},
+   {"k":"verse","passage":{"chapter":3,"from":9,"to":9}},
+   {"k":"text","text":"Wie steeds verdeeldheid zaait, krijgt eerst een en dan een tweede waarschuwing. Daarna houdt men afstand."}]},
+  {"title":"Reisplannen","ref":"Titus 3:12-15","icon":"road","place":"Nicopolis","visual":"map","mapPlaces":["Crete"],"beats":[
+   {"k":"text","text":"Paulus wil in Nikopolis overwinteren. Titus moet daarheen komen zodra er vervanging is."},
+   {"k":"text","text":"Zenas en Apollos moeten goed op weg geholpen worden, zodat hun niets ontbreekt."},
+   {"k":"verse","passage":{"chapter":3,"from":14,"to":14}},
+   {"k":"text","text":"Zo wordt goed doen heel praktisch: helpen waar iets nodig is. Dan volgt de groet."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-titus_3_volgorde","q":"Zet de gedachten in de goede volgorde","items":["Wees zacht en bereid tot goed werk","God redde uit barmhartigheid","Vermijd nutteloze ruzies","Help reizigers en groet elkaar"],"exp":"Gedrag, de bron ervan, wat je beter laat en tot slot de praktijk.","passage":{"chapter":3,"from":1,"to":15}},
+ {"t":"read","stage":"Lezen","wise":"Lees vers 3 en vers 4 achter elkaar. Het woordje 'maar' of 'toen' markeert de omslag.","passages":[{"chapter":3,"from":1,"to":8}]},
+ {"t":"mc","stage":"Begrip","id":"boek-titus_3_volgorde_genade","kind":"Denkvraag","q":"Welke plaats hebben goede daden in dit hoofdstuk?","options":["Zij zijn de prijs waarmee je redding koopt","Zij volgen op de redding en helpen anderen","Zij zijn alleen de taak van de oudsten"],"answer":1,"exp":"Gered uit barmhartigheid, en daarna toegelegd op goed werk.","passage":{"chapter":3,"from":5,"to":8}},
+ {"t":"mc","stage":"Begrip","id":"boek-titus_3_ruzie","kind":"Waar of onwaar","q":"Titus moet uitgebreid meedoen aan elke strijd over geslachtslijsten.","options":["Waar","Onwaar"],"answer":1,"exp":"Die strijd moet hij vermijden, omdat zij nutteloos is.","passage":{"chapter":3,"from":9,"to":9}},
+ {"t":"mc","stage":"Begrip","id":"boek-titus_3_nikopolis","kind":"Meerkeuze","q":"Wat wil Paulus in Nikopolis doen?","options":["Daar de winter doorbrengen","Daar een nieuwe tempel bouwen","Daar voorgoed gaan wonen"],"answer":0,"exp":"Hij heeft besloten daar te overwinteren en vraagt Titus te komen.","passage":{"chapter":3,"from":12,"to":12}},
+ {"t":"match","stage":"Begrip","id":"boek-titus_3_koppel","pairs":[["De overheid","gehoorzamen"],["Gods Geest","vernieuwt een mens"],["Zenas en Apollos","goed op weg helpen"]],"exp":"Verzen 1, 5 en 13.","passage":{"chapter":3,"from":1,"to":13}},
+ {"t":"info","stage":"Verdieping","title":"Water en Geest","body":"Jezus spreekt met Nicodemus over opnieuw geboren worden uit water en Geest. Titus 3 gebruikt verwante taal. In beide is het nieuwe begin iets dat God geeft.","passages":[{"book":"Johannes","chapter":3,"from":5,"to":6}]},
+ {"t":"reflect","stage":"Verdieping","q":"Paulus herinnert aan hoe mensen zelf vroeger waren. Wat verandert dat aan hoe je naar een lastig persoon kijkt?"}]}

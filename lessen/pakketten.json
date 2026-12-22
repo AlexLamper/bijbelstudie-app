@@ -161,15 +161,5 @@
 {"id": "B078", "account": "B", "studie": "boek-zefanja", "boek": "Zefanja", "lessen": [1, 2, 3]},
 {"id": "B079", "account": "B", "studie": "boek-haggai", "boek": "Haggaï", "lessen": [1, 2]},
 {"id": "B080", "account": "B", "studie": "boek-zacharia", "boek": "Zacharia", "lessen": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]},
-{"id": "B081", "account": "B", "studie": "boek-maleachi", "boek": "Maleachi", "lessen": [1, 2, 3, 4]},
-{"id": "A083", "account": "A", "studie": "opstanding", "thema": "De opstanding van Jezus", "lessen": [1, 2, 3]},
-{"id": "A084", "account": "A", "studie": "abraham", "thema": "Het geloof van Abraham", "lessen": [1, 2, 3, 4, 5, 6, 7, 8]},
-{"id": "A085", "account": "A", "studie": "mozes", "thema": "Het leven van Mozes", "lessen": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]},
-{"id": "A086", "account": "A", "studie": "geloof-in-storm", "thema": "Geloof in de storm", "lessen": [1, 2, 3, 4]},
-{"id": "A087", "account": "A", "studie": "noach", "thema": "Noach - geloof en gehoorzaamheid", "lessen": [1, 2, 3, 4, 5]},
-{"id": "A088", "account": "A", "studie": "intocht", "thema": "De laatste week van Jezus", "lessen": [1, 2, 3, 4, 5, 6]},
-{"id": "A089", "account": "A", "studie": "david", "thema": "David - naar Gods hart", "lessen": [1, 2, 3, 4, 5, 6, 7]},
-{"id": "A090", "account": "A", "studie": "bergrede", "thema": "De Bergrede", "lessen": [1, 2, 3, 4, 5, 6]},
-{"id": "A091", "account": "A", "studie": "paulus", "thema": "Paulus - apostel van de volken", "lessen": [1, 2, 3, 4, 5, 6]},
-{"id": "A092", "account": "A", "studie": "psalmen", "thema": "Psalmen - bidden met woorden van God", "lessen": [1, 2, 3, 4, 5]}
+{"id": "B081", "account": "B", "studie": "boek-maleachi", "boek": "Maleachi", "lessen": [1, 2, 3, 4]}
 ]

@@ -3,7 +3,7 @@
   {"icon":"grain","label":"Dagloner","value":"Arbeider die zijn loon hard nodig heeft"},
   {"icon":"people","label":"Ouderlingen","value":"Leiders van de gemeente"},
   {"icon":"desert","label":"Elia","value":"Een profeet uit het Oude Testament"}]},
- {"t":"mc","stage":"Context","id":"boek-jakobus_5_context","kind":"Meerkeuze","q":"Tegen wie spreekt Jakobus aan het begin zo streng?","options":["Tegen rijken die arbeiders tekortdoen","Tegen armen die om hulp vragen","Tegen kinderen die niet luisteren"],"answer":0,"exp":"Ze hebben loon achtergehouden en in luxe geleefd.","passage":{"chapter":5,"from":1,"to":5}},
+ {"t":"mc","stage":"Context","id":"boek-jakobus_5_context","kind":"Meerkeuze","q":"Tegen wie spreekt Jakobus aan het begin zo streng?","options":["Tegen armen die om hulp vragen","Tegen rijken die arbeiders tekortdoen","Tegen kinderen die niet luisteren"],"answer":1,"exp":"Ze hebben loon achtergehouden en in luxe geleefd.","passage":{"chapter":5,"from":1,"to":5}},
  {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jakobus 5","scenes":[
   {"title":"Het loon roept","ref":"Jakobus 5:1-6","icon":"warning","place":null,"visual":"none","beats":[
    {"k":"text","text":"Jullie rijkdom vergaat: kleren vol motten, goud en zilver dat roest."},
@@ -19,7 +19,7 @@
    {"k":"text","text":"Is iemand ziek, laat die de ouderlingen roepen. Zij bidden en zalven met olie in de naam van de Heer."},
    {"k":"text","text":"Hoe dit vandaag toegepast wordt, daarin verschillen kerken."},
    {"k":"verse","passage":{"chapter":5,"from":16,"to":16}},
-   {"k":"ask","q":"Wat moet een blij mens volgens Jakobus doen?","options":["Een lofzang zingen","Een feestmaal geven"],"answer":0,"reply":"Verdriet en blijdschap mogen allebei naar God toe."}]},
+   {"k":"ask","q":"Wat moet een blij mens volgens Jakobus doen?","options":["Een feestmaal geven","Een lofzang zingen"],"answer":1,"reply":"Verdriet en blijdschap mogen allebei naar God toe."}]},
   {"title":"Elia en de verdwaalde","ref":"Jakobus 5:17-20","icon":"search","place":null,"visual":"none","beats":[
    {"k":"text","text":"Elia was een mens zoals wij. Hij bad dat het niet zou regenen, en later bad hij weer en kwam er regen."},
    {"k":"text","text":"Tot slot: dwaalt iemand af van de waarheid en haalt een ander hem terug, dan is dat van grote waarde. Zo wordt iemand van de dood gered."}]}]},

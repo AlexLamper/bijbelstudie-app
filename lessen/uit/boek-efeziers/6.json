@@ -1,0 +1,35 @@
+{"title":"Sta stevig","chapter":6,"book":"Efeziërs","steps":[
+{"t":"info","stage":"Context","title":"Thuis en daarbuiten","body":"Paulus gaat verder met het gezin, waar in die tijd ook slaven bij hoorden. Dan sluit hij af met een bekend beeld: een soldaat die zijn uitrusting aantrekt.","facts":[
+{"icon":"family","label":"Huisgezin","value":"Ouders, kinderen en vaak ook slaven"},
+{"icon":"warning","label":"Wapenrusting","value":"Alles wat een soldaat draagt om zich te beschermen"}]},
+{"t":"outline","stage":"Context","title":"Het laatste deel","body":"De brief eindigt met een strijd.","current":2,"parts":[
+{"icon":"star","title":"Wat God gedaan heeft","range":"1-3","desc":"Zegen, nieuw leven en een muur die valt"},
+{"icon":"road","title":"Hoe je dan leeft","range":"4-5","desc":"Eenheid, een nieuw leven en het gezin"},
+{"icon":"warning","title":"De strijd","range":"6","desc":"Thuis, werk en de wapenrusting van God"}]},
+{"t":"mc","stage":"Context","id":"boek-efeziers_6_context","kind":"Meerkeuze","q":"Wie hoorden in die tijd vaak ook bij een huisgezin?","options":["Soldaten","Slaven","Tempeldienaars"],"answer":1,"exp":"Daarom spreekt de brief ook hen en hun heren aan.","passage":{"chapter":6,"from":5,"to":9}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Efeziërs 6","scenes":[
+{"title":"Kinderen en ouders","ref":"Efeziërs 6:1-4","icon":"family","place":null,"visual":"none","beats":[
+{"k":"text","text":"Kinderen worden gevraagd te gehoorzamen. Paulus haalt het gebod aan om vader en moeder te eren, met een belofte erbij."},
+{"k":"text","text":"Ook vaders krijgen een opdracht: maak je kinderen niet boos of moedeloos, maar voed hen op zoals de Heer het wil."},
+{"k":"verse","passage":{"chapter":6,"from":4,"to":4}}]},
+{"title":"Slaven en heren","ref":"Efeziërs 6:5-9","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"Slaven moeten oprecht werken, alsof zij het voor Christus doen. Slavernij was toen heel gewoon; de brief spreekt mensen in die situatie aan."},
+{"k":"text","text":"Heren mogen niet dreigen. Zij hebben zelf een Heer in de hemel, en die trekt niemand voor."},
+{"k":"ask","q":"Waaraan herinnert Paulus de heren?","options":["Dat zij zelf ook een Heer hebben","Dat zij boven iedereen staan"],"answer":0,"reply":"Voor God telt hun hogere plaats niet."}]},
+{"title":"De wapenrusting","ref":"Efeziërs 6:10-17","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Wees sterk in de Heer. De strijd is niet tegen mensen, maar tegen kwade machten."},
+{"k":"verse","passage":{"chapter":6,"from":11,"to":11}},
+{"k":"text","text":"De gordel is de waarheid, het borststuk de gerechtigheid. Aan de voeten de bereidheid om het goede nieuws van vrede te brengen."},
+{"k":"text","text":"Dan het schild van het geloof, de helm van de redding en het zwaard van de Geest: het woord van God."},
+{"k":"ask","q":"Tegen wie is de strijd volgens Paulus niet gericht?","options":["Tegen mensen van vlees en bloed","Tegen de listen van de duivel"],"answer":0,"reply":"De tegenstander is niet de ander, maar het kwaad erachter."}]},
+{"title":"Bidden en groeten","ref":"Efeziërs 6:18-24","icon":"pray","place":null,"visual":"none","beats":[
+{"k":"text","text":"Bij alles hoort bidden, steeds weer, ook voor alle andere gelovigen."},
+{"k":"text","text":"Paulus vraagt gebed voor zichzelf: dat hij vrijmoedig mag spreken, ook al is hij een gezant in de boeien."},
+{"k":"text","text":"Tychikus brengt nieuws en bemoediging. De brief eindigt met vrede en genade."}]}]},
+{"t":"read","stage":"Lezen","wise":"Ga de uitrusting stuk voor stuk na en kijk wat bij verdedigen hoort en wat niet. Vergeet vers 18 niet.","passages":[{"chapter":6,"from":10,"to":20}]},
+{"t":"mc","stage":"Begrip","id":"boek-efeziers_6_staan","kind":"Meerkeuze","q":"Wat is volgens dit stuk het doel van de wapenrusting?","options":["Staande blijven","Steden veroveren","Aanzien krijgen"],"answer":0,"exp":"Het woord staan komt steeds terug.","passage":{"chapter":6,"from":11,"to":14}},
+{"t":"mc","stage":"Begrip","id":"boek-efeziers_6_vaders","kind":"Waar of onwaar","q":"Alleen de kinderen krijgen in dit hoofdstuk een opdracht, de vaders niet.","options":["Waar","Onwaar"],"answer":1,"exp":"Ook vaders worden aangesproken op hoe zij opvoeden.","passage":{"chapter":6,"from":4,"to":4}},
+{"t":"mc","stage":"Begrip","id":"boek-efeziers_6_gebed","kind":"Denkvraag","q":"Waarom vraagt Paulus gebed om vrijmoedigheid?","options":["Om weer rustig thuis te kunnen wonen","Om het goede nieuws open te kunnen vertellen","Om de soldaten te kunnen verslaan"],"answer":1,"exp":"Zelfs geboeid wil hij blijven spreken.","passage":{"chapter":6,"from":19,"to":20}},
+{"t":"match","stage":"Begrip","id":"boek-efeziers_6_koppel","pairs":[["Het schild","geloof"],["De helm","redding"],["Het zwaard","het woord van God"]],"exp":"Zie vers 16 en 17.","passage":{"chapter":6,"from":16,"to":17}},
+{"t":"info","stage":"Verdieping","title":"Gods eigen uitrusting","body":"Het beeld is ouder dan Paulus. Bij de profeet Jesaja trekt de HEER zelf gerechtigheid aan als een pantser en redding als een helm. In Efeziërs mogen gelovigen die uitrusting van God dragen.","passages":[{"book":"Jesaja","chapter":59,"from":17,"to":17}]},
+{"t":"reflect","stage":"Verdieping","q":"Welk onderdeel van de wapenrusting heb jij op dit moment het meest nodig, en waarom?"}]}

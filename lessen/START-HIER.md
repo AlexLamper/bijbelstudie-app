@@ -3,7 +3,7 @@
 Dit bestand is voor een Claude-sessie met toegang tot GitHub-repo `AlexLamper/bijbelstudie-app`, branch `lessen`.
 Alex heeft twee Claude-accounts. Het werk is verdeeld in twee helften die elkaar niet raken:
 
-- **Account A**: Nieuwe Testament, Genesis, Exodus, Jozua, Ruth, Psalmen, Spreuken, Daniël, Jona en de themastudies.
+- **Account A**: Nieuwe Testament, Genesis, Exodus, Jozua, Ruth, Psalmen, Spreuken, Daniël en Jona.
 - **Account B**: de rest van het Oude Testament.
 
 Alex zegt welk account jij bent. Zegt hij niets, dan ben je **account B**.

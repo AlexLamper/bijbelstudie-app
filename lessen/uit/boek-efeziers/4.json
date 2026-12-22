@@ -1,0 +1,35 @@
+{"title":"Een lichaam, nieuwe kleren","chapter":4,"book":"Efeziërs","steps":[
+{"t":"info","stage":"Context","title":"Het scharnier","body":"Drie hoofdstukken lang ging het over wat God deed. Met het woordje 'dan' draait de brief: leef zoals past bij wie je geworden bent.","facts":[
+{"icon":"road","label":"Wandelen","value":"In de brief een woord voor de manier waarop je leeft"},
+{"icon":"people","label":"Lichaam","value":"Beeld voor de gemeente, met Christus als hoofd"}]},
+{"t":"outline","stage":"Context","title":"Het tweede deel","body":"Nu volgt de praktijk.","current":1,"parts":[
+{"icon":"star","title":"Wat God gedaan heeft","range":"1-3","desc":"Zegen, nieuw leven en een muur die valt"},
+{"icon":"road","title":"Hoe je dan leeft","range":"4-5","desc":"Eenheid, een nieuw leven en het gezin"},
+{"icon":"warning","title":"De strijd","range":"6","desc":"Thuis, werk en de wapenrusting van God"}]},
+{"t":"mc","stage":"Context","id":"boek-efeziers_4_context","kind":"Meerkeuze","q":"Wat bedoelt de brief met wandelen?","options":["De manier waarop je leeft","Een lange reis te voet","Een dienst in de tempel"],"answer":0,"exp":"Het gaat om het dagelijks leven.","passage":{"chapter":4,"from":1,"to":1}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Efeziërs 4","scenes":[
+{"title":"Bewaar de eenheid","ref":"Efeziërs 4:1-6","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"Leef bescheiden, zacht en geduldig, en verdraag elkaar in liefde."},
+{"k":"text","text":"De eenheid hoef je niet te maken. De Geest geeft haar; jullie moeten haar bewaren."},
+{"k":"verse","passage":{"chapter":4,"from":4,"to":6}}]},
+{"title":"Gaven om te bouwen","ref":"Efeziërs 4:7-16","icon":"house","place":null,"visual":"none","beats":[
+{"k":"text","text":"Ieder kreeg genade van Christus. Hij gaf ook mensen met een taak: apostelen, profeten, evangelisten, herders en leraars."},
+{"k":"text","text":"Zij moeten de gelovigen toerusten, zodat het hele lichaam wordt opgebouwd. Dan waaien zij niet met elk idee mee."},
+{"k":"verse","passage":{"chapter":4,"from":15,"to":16}},
+{"k":"ask","q":"Waarvoor zijn de leiders volgens dit stuk gegeven?","options":["Om alles in hun eentje te doen","Om de anderen toe te rusten"],"answer":1,"reply":"Elk deel van het lichaam doet mee aan de groei."}]},
+{"title":"Oud uit, nieuw aan","ref":"Efeziërs 4:17-24","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"Leef niet meer zoals vroeger, zegt Paulus: met een verduisterd verstand en een hard hart."},
+{"k":"text","text":"Trek de oude mens uit, zoals vuile kleren. Word van binnen vernieuwd en trek de nieuwe mens aan."},
+{"k":"verse","passage":{"chapter":4,"from":24,"to":24}}]},
+{"title":"Heel gewoon","ref":"Efeziërs 4:25-32","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"Dan wordt het concreet. Lieg niet, maar spreek de waarheid. Word je boos, zondig dan niet en maak het voor de avond in orde."},
+{"k":"text","text":"Wie stal, gaat werken, zodat hij kan delen. Zeg woorden die opbouwen."},
+{"k":"text","text":"Doe bitterheid weg, en vergeef elkaar zoals God in Christus vergaf."},
+{"k":"ask","q":"Waarom moet iemand die stal nu gaan werken?","options":["Om iets te kunnen delen met wie tekortkomt","Om zo snel mogelijk rijk te worden"],"answer":0,"reply":"De omkeer is groot: van nemen naar geven."}]}]},
+{"t":"read","stage":"Lezen","wise":"Kijk bij elke opdracht in vers 25 tot 32 of er een reden bij staat. Vaak heeft die met de ander te maken.","passages":[{"chapter":4,"from":25,"to":32}]},
+{"t":"mc","stage":"Begrip","id":"boek-efeziers_4_eenheid","kind":"Meerkeuze","q":"Wat zegt Paulus over de eenheid van de gelovigen?","options":["Zij moet worden bewaard","Zij is alleen voor de leiders","Zij komt pas als iedereen hetzelfde doet"],"answer":0,"exp":"De Geest geeft haar. Aan de gelovigen de taak haar vast te houden.","passage":{"chapter":4,"from":3,"to":4}},
+{"t":"mc","stage":"Begrip","id":"boek-efeziers_4_boos","kind":"Waar of onwaar","q":"Volgens dit hoofdstuk mag boosheid rustig dagenlang blijven liggen.","options":["Waar","Onwaar"],"answer":1,"exp":"De zon mag er niet over ondergaan.","passage":{"chapter":4,"from":26,"to":27}},
+{"t":"mc","stage":"Begrip","id":"boek-efeziers_4_kleren","kind":"Denkvraag","q":"Waarom past het beeld van kleren uit- en aantrekken hier?","options":["Omdat gelovigen dure kleren moesten dragen","Omdat het gaat om afscheid nemen en iets nieuws aannemen","Omdat de brief over kleermakers gaat"],"answer":1,"exp":"Het oude gaat uit, het nieuwe gaat aan.","passage":{"chapter":4,"from":22,"to":24}},
+{"t":"match","stage":"Begrip","id":"boek-efeziers_4_koppel","pairs":[["Liegen","de waarheid spreken"],["Stelen","werken en delen"],["Bitterheid","vriendelijk zijn en vergeven"]],"exp":"Zie vers 25, 28, 31 en 32: telkens iets weg en iets ervoor terug.","passage":{"chapter":4,"from":25,"to":32}},
+{"t":"info","stage":"Verdieping","title":"Een lichaam met veel delen","body":"Paulus gebruikt het beeld van het lichaam ook in een andere brief. Daar legt hij uit dat een oog niet zonder hand kan. In Efeziërs ligt de nadruk op samen groeien naar het hoofd, Christus.","passages":[{"book":"1 Korinthe","chapter":12,"from":21,"to":21}]},
+{"t":"reflect","stage":"Verdieping","q":"Welk woord van jou bouwde deze week iemand op? En welk woord had je liever ingehouden?"}]}

@@ -1,0 +1,32 @@
+{"title":"Niet vreemd opkijken","chapter":4,"book":"1 Petrus","steps":[
+ {"t":"info","stage":"Context","title":"Oude vrienden snappen het niet","body":"Veel lezers leefden eerst mee met drinkfeesten en afgodendienst. Nu doen ze niet meer mee. Hun oude kennissen vinden dat vreemd en gaan kwaad spreken.","facts":[
+  {"icon":"people","label":"Vroeger","value":"Een leven van uitspattingen en afgoden"},
+  {"icon":"star","label":"Gaven","value":"Wat God iemand geeft om anderen te dienen"}]},
+ {"t":"mc","stage":"Context","id":"boek-1-petrus_4_context","kind":"Meerkeuze","q":"Waarom spreken oude kennissen kwaad over de lezers?","options":["Omdat ze niet meer meedoen met het oude leven","Omdat ze hun schulden niet meer betalen","Omdat ze naar een ander land willen"],"answer":0,"exp":"Anders leven valt op en roept reacties op.","passage":{"chapter":4,"from":3,"to":4}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 1 Petrus 4","scenes":[
+  {"title":"Een andere richting","ref":"1 Petrus 4:1-6","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Christus heeft geleden. Neem diezelfde houding aan, als een wapenrusting, en leef de rest van je tijd naar Gods wil."},
+   {"k":"text","text":"De lasteraars zullen verantwoording geven aan Hem die levenden en doden oordeelt."},
+   {"k":"text","text":"Er staat ook dat aan doden het goede nieuws verkondigd is. Over wat dat betekent, verschillen uitleggers."}]},
+  {"title":"Wakker en liefdevol","ref":"1 Petrus 4:7-9","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het einde van alles is dichtbij, schrijft Petrus. Blijf daarom nuchter en bid."},
+   {"k":"verse","passage":{"chapter":4,"from":8,"to":8}},
+   {"k":"text","text":"Ontvang elkaar in huis, zonder mopperen."},
+   {"k":"ask","q":"Wat noemt Petrus hier het allerbelangrijkst?","options":["Elkaar vurig liefhebben","Precies weten wanneer het einde komt"],"answer":0,"reply":"Liefde bedekt veel zonden: ze blijft niet wroeten in wat een ander fout deed."}]},
+  {"title":"Ieder een gave","ref":"1 Petrus 4:10-11","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Ieder heeft iets van God gekregen. Gebruik het voor elkaar, als een goede beheerder."},
+   {"k":"text","text":"Spreek je, doe dat als woorden van God. Dien je, doe het met de kracht die God geeft."},
+   {"k":"verse","passage":{"chapter":4,"from":11,"to":11}}]},
+  {"title":"Het vuur van verdrukking","ref":"1 Petrus 4:12-19","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Kijk niet vreemd op als het heet wordt. Jullie delen in het lijden van Christus en zullen ook blij zijn bij zijn heerlijkheid."},
+   {"k":"text","text":"Lijd niet omdat je steelt of je met andermans zaken bemoeit. Lijd je als christen, schaam je dan niet."},
+   {"k":"verse","passage":{"chapter":4,"from":19,"to":19}},
+   {"k":"ask","q":"Over welk lijden hoeft niemand zich te schamen?","options":["Lijden omdat je christen bent","Lijden omdat je iets gestolen hebt"],"answer":0,"reply":"Petrus maakt verschil tussen eigen schuld en lijden om Christus."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-1-petrus_4_volgorde","q":"Zet de stappen van Petrus in de goede volgorde","items":["Leef niet meer zoals vroeger","Heb elkaar vurig lief","Dien elkaar met je gave","Schaam je niet als je om Christus lijdt"],"exp":"Van de breuk met vroeger naar de gemeenschap, en dan de verdrukking.","passage":{"chapter":4,"from":1,"to":19}},
+ {"t":"read","stage":"Lezen","wise":"Let op het woordje elkaar. Wat moeten de lezers allemaal met en voor elkaar doen?","passages":[{"chapter":4,"from":7,"to":16}]},
+ {"t":"mc","stage":"Begrip","id":"boek-1-petrus_4_gave","kind":"Denkvraag","q":"Waarvoor zijn gaven volgens Petrus bedoeld?","options":["Om te laten zien wie het meeste kan","Om anderen ermee te dienen","Om zelf meer aanzien te krijgen"],"answer":1,"exp":"Een beheerder bezit het niet voor zichzelf. Hij geeft door.","passage":{"chapter":4,"from":10,"to":10}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-petrus_4_vreemd","kind":"Waar of onwaar","q":"Petrus zegt dat verdrukking iets heel vreemds is dat niet had mogen gebeuren.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij zegt juist: kijk er niet vreemd van op.","passage":{"chapter":4,"from":12,"to":12}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-petrus_4_toe","kind":"Meerkeuze","q":"Wat moeten lijdende gelovigen volgens het slot doen?","options":["Zich aan hun Schepper toevertrouwen en goeddoen","Zich verbergen tot de moeite voorbij is","Zelf de lasteraars gaan straffen"],"answer":0,"exp":"Vertrouwen en goed blijven doen gaan samen.","passage":{"chapter":4,"from":19,"to":19}},
+ {"t":"match","stage":"Begrip","id":"boek-1-petrus_4_koppel","pairs":[["Bidden","daarvoor blijf je nuchter"],["Gastvrij zijn","doe je zonder mopperen"],["Dienen","met kracht die God geeft"]],"exp":"Heel praktische opdrachten voor de gemeente.","passage":{"chapter":4,"from":7,"to":11}},
+ {"t":"info","stage":"Verdieping","title":"De naam christen","body":"Het woord christen komt maar een paar keer voor in het Nieuwe Testament. Volgens Handelingen werden de volgelingen van Jezus in Antiochië voor het eerst zo genoemd.","passages":[{"book":"Handelingen","chapter":11,"from":26,"to":26}]},
+ {"t":"reflect","stage":"Verdieping","q":"Welke gave of welk talent heb jij, en wie zou er iets aan hebben?"}]}

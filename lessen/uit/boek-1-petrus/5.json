@@ -1,0 +1,36 @@
+{"title":"Gooi je zorgen op Hem","chapter":5,"book":"1 Petrus","steps":[
+ {"t":"info","stage":"Context","title":"Leiden als een herder","body":"Aan het slot spreekt Petrus de leiders van de gemeente aan, daarna de jongeren en iedereen. Hij gebruikt het beeld van een kudde schapen met herders.","facts":[
+  {"icon":"people","label":"Ouderlingen","value":"Leiders van de gemeente; Petrus noemt zich medeouderling"},
+  {"icon":"warning","label":"De leeuw","value":"Beeld voor de duivel, die op zoek is naar prooi"}]},
+ {"t":"outline","stage":"Context","title":"Het slot van de brief","body":"Herders, kudde en de laatste groeten.","current":3,"parts":[
+  {"icon":"star","title":"Levende hoop","range":"1","desc":"Erfenis en heiligheid."},
+  {"icon":"house","title":"Het volk van God","range":"2","desc":"Levende stenen."},
+  {"icon":"road","title":"Leven onder druk","range":"3-4","desc":"Goed doen in moeite."},
+  {"icon":"people","title":"Herders en kudde","range":"5","desc":"Leiding, waakzaamheid en zegen."}]},
+ {"t":"mc","stage":"Context","id":"boek-1-petrus_5_context","kind":"Meerkeuze","q":"Met welk beeld beschrijft Petrus de gemeente en haar leiders?","options":["Een leger met zijn bevelhebbers","Een kudde met herders","Een schip met een stuurman"],"answer":1,"exp":"Leiders zorgen voor de kudde, die van God is.","passage":{"chapter":5,"from":2,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 1 Petrus 5","scenes":[
+  {"title":"Voor de herders","ref":"1 Petrus 5:1-4","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Zorg voor de kudde van God: niet omdat het moet, maar gewillig, en niet om er zelf beter van te worden."},
+   {"k":"verse","passage":{"chapter":5,"from":3,"to":3}},
+   {"k":"text","text":"Christus is de opperherder. Als Hij verschijnt, krijgen trouwe herders een kroon die niet verwelkt."},
+   {"k":"ask","q":"Hoe moeten de leiders leiding geven?","options":["Als voorbeeld voor de kudde","Als heersers over de kudde"],"answer":0,"reply":"Voorgaan in plaats van de baas spelen."}]},
+  {"title":"Klein worden","ref":"1 Petrus 5:5-7","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Jongeren moeten de ouderen erkennen, en allen mogen nederigheid aantrekken als kleding."},
+   {"k":"text","text":"Buig onder Gods sterke hand. Hij zal jullie op zijn tijd weer oprichten."},
+   {"k":"verse","passage":{"chapter":5,"from":7,"to":7}}]},
+  {"title":"Blijf wakker","ref":"1 Petrus 5:8-11","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De duivel loopt rond als een brullende leeuw. Sta stevig in het geloof en bied weerstand."},
+   {"k":"text","text":"Jullie staan niet alleen: gelovigen elders in de wereld lijden hetzelfde."},
+   {"k":"text","text":"Na een korte tijd van lijden zal God zelf hen herstellen, sterken en vastzetten."},
+   {"k":"ask","q":"Welke troost geeft Petrus bij het lijden?","options":["Anderen in de wereld maken hetzelfde mee","De tegenstanders zijn al verdwenen"],"answer":0,"reply":"Weten dat je niet de enige bent, helpt om vol te houden."}]},
+  {"title":"Groeten","ref":"1 Petrus 5:12-14","icon":"pen","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Silvanus helpt bij de brief. Er komt een groet uit Babylon en van Markus, die Petrus zijn zoon noemt."},
+   {"k":"text","text":"Veel uitleggers denken dat Babylon een schuilnaam voor Rome is."},
+   {"k":"verse","passage":{"chapter":5,"from":14,"to":14}}]}]},
+ {"t":"read","stage":"Lezen","wise":"Neem de tijd voor de zin over zorgen. Welke reden staat er direct achter?","passages":[{"chapter":5,"from":5,"to":11}]},
+ {"t":"mc","stage":"Begrip","id":"boek-1-petrus_5_zorg","kind":"Meerkeuze","q":"Waarom kunnen gelovigen hun zorgen op God werpen?","options":["Omdat Hij voor hen zorgt","Omdat zorgen dan nooit terugkomen","Omdat zij anders geen leiders mogen zijn"],"answer":0,"exp":"De reden ligt in Gods aandacht, niet in de eigen kracht.","passage":{"chapter":5,"from":7,"to":7}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-petrus_5_leeuw","kind":"Denkvraag","q":"Waarom past het beeld van een leeuw bij de oproep om wakker te blijven?","options":["Omdat een leeuw de hele dag slaapt","Omdat een leeuw de schapen beschermt","Omdat wie niet oplet een prooi kan worden"],"answer":2,"exp":"Een kudde moet alert zijn op gevaar. Weerstand bieden kan door vast te staan in het geloof.","passage":{"chapter":5,"from":8,"to":9}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-petrus_5_winst","kind":"Waar of onwaar","q":"Leiders mogen volgens Petrus leiding geven om er zelf aan te verdienen.","options":["Waar","Onwaar"],"answer":1,"exp":"Niet om oneerlijke winst, maar van harte.","passage":{"chapter":5,"from":2,"to":2}},
+ {"t":"match","stage":"Begrip","id":"boek-1-petrus_5_koppel","pairs":[["Opperherder","geeft de kroon die niet verwelkt"],["Silvanus","helpt de brief te schrijven"],["Markus","stuurt ook zijn groet"]],"exp":"Aan het slot komen verschillende personen langs.","passage":{"chapter":5,"from":4,"to":13}},
+ {"t":"info","stage":"Verdieping","title":"Hoed mijn schapen","body":"In het evangelie van Johannes krijgt Petrus van de opgestane Jezus de opdracht voor zijn schapen te zorgen. In deze brief geeft hij die taak door aan andere leiders.","passages":[{"book":"Johannes","chapter":21,"from":15,"to":17}]},
+ {"t":"reflect","stage":"Verdieping","q":"Welke zorg draag je op dit moment mee? Met wie zou je die kunnen delen, in gebed of in een gesprek?"}]}

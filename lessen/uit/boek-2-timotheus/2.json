@@ -1,0 +1,39 @@
+{"title":"Soldaat, sporter en boer","chapter":2,"book":"2 Timotheüs","steps":[
+ {"t":"info","stage":"Context","title":"Volhouden","body":"Na de oproep om je niet te schamen volgt de vraag hoe je het volhoudt. Paulus gebruikt beelden die zijn lezer kent: het leger, de sport, het land en een groot huis.","facts":[
+  {"icon":"grain","label":"Landman","value":"Een ander woord voor boer"},
+  {"icon":"house","label":"Vaten","value":"Potten, kommen en bekers voor in huis"}]},
+ {"t":"outline","stage":"Context","title":"Het tweede deel","body":"Nu gaat het over volhouden.","current":1,"parts":[
+  {"icon":"heart","title":"Schaam je niet","range":"1","desc":"Geloof en moed"},
+  {"icon":"road","title":"Volhouden","range":"2","desc":"Soldaat, sporter en boer"},
+  {"icon":"warning","title":"Zware tijden","range":"3","desc":"Mensen zonder liefde en de Schrift"},
+  {"icon":"crown","title":"Laatste woorden","range":"4","desc":"Het einde en persoonlijke vragen"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-timotheus_2_context","kind":"Meerkeuze","q":"Waarover gaat dit hoofdstuk vooral?","options":["Over het bouwen van een groot huis","Over het beheren van een boerderij","Over volhouden als dienaar van Christus"],"answer":2,"exp":"De beelden helpen om te zien wat volhouden vraagt.","passage":{"chapter":2,"from":1,"to":10}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 2 Timotheüs 2","scenes":[
+  {"title":"Drie beelden","ref":"2 Timotheüs 2:1-7","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Timotheüs moet doorgeven wat hij hoorde aan betrouwbare mensen, die het weer anderen leren."},
+   {"k":"text","text":"Een soldaat laat zich niet afleiden en richt zich op zijn bevelhebber. Een sporter wint alleen als hij zich aan de regels houdt."},
+   {"k":"text","text":"Een boer die hard werkt, mag als eerste van de oogst genieten."},
+   {"k":"ask","q":"Wat wil Paulus met het beeld van de soldaat zeggen?","options":["Richt je op je taak en laat je niet afleiden","Gebruik geweld tegen wie niet gelooft"],"answer":0,"reply":"Het gaat om toewijding en het dragen van moeite, niet om vechten tegen mensen."}]},
+  {"title":"Het woord zit niet vast","ref":"2 Timotheüs 2:8-13","icon":"cross","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Denk aan Jezus Christus: uit de dood opgewekt en uit het geslacht van David."},
+   {"k":"verse","passage":{"chapter":2,"from":9,"to":9}},
+   {"k":"text","text":"Paulus is geboeid als een misdadiger, maar de boodschap kan niemand boeien."},
+   {"k":"text","text":"Dan volgt een korte spreuk: wie met Christus sterft, zal met Hem leven. Wie volhoudt, zal met Hem regeren. Wie Hem verloochent, wordt verloochend. Toch blijft Hij trouw."}]},
+  {"title":"Geen woordenstrijd","ref":"2 Timotheüs 2:14-19","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Ruzie om woorden helpt niemand en schaadt de hoorders. Wees een arbeider die zorgvuldig met het woord van de waarheid omgaat."},
+   {"k":"text","text":"Hymeneüs en Filetus zeggen dat de opstanding al geweest is, en brengen zo mensen in de war."},
+   {"k":"verse","passage":{"chapter":2,"from":19,"to":19}},
+   {"k":"ask","q":"Wat beweerden Hymeneüs en Filetus?","options":["Dat Paulus allang uit de gevangenis was","Dat de opstanding al heeft plaatsgevonden"],"answer":1,"reply":"Zij weken van de waarheid af en ondergroeven het geloof van sommigen."}]},
+  {"title":"Vriendelijk blijven","ref":"2 Timotheüs 2:20-26","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"In een groot huis staan vaten van goud en zilver, maar ook van hout en klei. Wie zich rein houdt, is geschikt om door de Heer gebruikt te worden."},
+   {"k":"text","text":"Vlucht voor verkeerde verlangens en zoek recht, geloof, liefde en vrede, samen met anderen."},
+   {"k":"verse","passage":{"chapter":2,"from":24,"to":25}},
+   {"k":"text","text":"Ook tegenstanders worden zacht onderwezen, in de hoop dat God hen tot inkeer brengt."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-2-timotheus_2_volgorde","q":"Zet de onderdelen in de goede volgorde","items":["Soldaat, sporter en boer","Denk aan de opgestane Christus","Vermijd ruzie om woorden","Wees vriendelijk, ook voor tegenstanders"],"exp":"Van volhouden naar de bron ervan, en dan naar de manier van omgaan.","passage":{"chapter":2,"from":3,"to":25}},
+ {"t":"read","stage":"Lezen","wise":"Kies een van de beelden en denk erover na. Wat vraagt het van iemand, en wat levert het op?","passages":[{"chapter":2,"from":1,"to":13}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-timotheus_2_woord","kind":"Meerkeuze","q":"Paulus zit vast. Wat zit volgens hem niet vast?","options":["Zijn reismantel","De gemeente in Rome","Het woord van God"],"answer":2,"exp":"Zijn boeien houden de boodschap niet tegen.","passage":{"chapter":2,"from":9,"to":9}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-timotheus_2_twist","kind":"Waar of onwaar","q":"Een dienaar van de Heer moet volgens dit hoofdstuk elke ruzie winnen.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij moet niet twisten, maar vriendelijk zijn en geduldig onderwijzen.","passage":{"chapter":2,"from":23,"to":24}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-timotheus_2_trouw","kind":"Denkvraag","q":"Wat zegt de spreuk over de trouw van Christus?","options":["Hij is alleen trouw aan wie nooit faalt","Hij blijft trouw, ook als mensen ontrouw zijn","Hij verandert mee met wat mensen doen"],"answer":1,"exp":"Hij kan zichzelf niet verloochenen. De spreuk bevat ook een ernstige waarschuwing.","passage":{"chapter":2,"from":11,"to":13}},
+ {"t":"match","stage":"Begrip","id":"boek-2-timotheus_2_koppel","pairs":[["Soldaat","laat zich niet afleiden"],["Sporter","houdt zich aan de regels"],["Boer","werkt hard voor de oogst"]],"exp":"De drie beelden uit vers 3-6.","passage":{"chapter":2,"from":3,"to":6}},
+ {"t":"info","stage":"Verdieping","title":"Vier generaties","body":"In vers 2 staan vier schakels: Paulus, Timotheüs, betrouwbare mensen en weer anderen. Zo wordt de boodschap doorgegeven. Niet een persoon draagt alles, ieder geeft door wat ontvangen is."},
+ {"t":"reflect","stage":"Verdieping","q":"Vriendelijk blijven tegen iemand die je tegenspreekt is niet makkelijk. Wanneer lukt het jou, en wanneer niet?"}]}

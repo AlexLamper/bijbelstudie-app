@@ -1,0 +1,31 @@
+{"title":"Leven in het licht","chapter":5,"book":"Efeziërs","steps":[
+{"t":"info","stage":"Context","title":"Kinderen doen na","body":"Na de opdrachten van hoofdstuk 4 zegt Paulus: doe God na, zoals een geliefd kind zijn vader nadoet. Daarna volgen licht en donker, wijsheid en het huwelijk.","facts":[
+{"icon":"family","label":"Navolgen","value":"Kijken hoe een ander doet en dat ook gaan doen"},
+{"icon":"star","label":"Beeld","value":"Licht en duisternis als twee manieren van leven"}]},
+{"t":"mc","stage":"Context","id":"boek-efeziers_5_context","kind":"Meerkeuze","q":"Wat vroeg hoofdstuk 4 aan het eind, waar dit hoofdstuk op aansluit?","options":["Elkaar vergeven zoals God vergaf","Een nieuwe tempel te bouwen","Uit de stad Efeze te vertrekken"],"answer":0,"exp":"Daarom volgt nu: doe God na.","passage":{"chapter":4,"from":32,"to":32}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Efeziërs 5","scenes":[
+{"title":"Liefde als voorbeeld","ref":"Efeziërs 5:1-7","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"Leef in de liefde, zoals Christus liefhad en zich voor ons gaf."},
+{"k":"text","text":"Daar past geen seksueel wangedrag bij, geen hebzucht en geen grove praat. Dankbaarheid past er wel."},
+{"k":"text","text":"Laat je niet misleiden met lege woorden alsof dit niets uitmaakt."}]},
+{"title":"Licht","ref":"Efeziërs 5:8-14","icon":"star","place":null,"visual":"none","beats":[
+{"k":"text","text":"Vroeger waren jullie duisternis, zegt Paulus. Nu zijn jullie licht in de Heer."},
+{"k":"verse","passage":{"chapter":5,"from":8,"to":9}},
+{"k":"text","text":"Zoek uit wat de Heer blij maakt. Wat in het donker gebeurt, komt door het licht aan de dag."},
+{"k":"ask","q":"Hoe noemt Paulus de lezers nu?","options":["Licht in de Heer","Duisternis in de wereld"],"answer":0,"reply":"Hij zegt niet alleen dat zij in het licht zijn: zij zijn licht."}]},
+{"title":"Wijs omgaan met tijd","ref":"Efeziërs 5:15-21","icon":"calendar","place":null,"visual":"none","beats":[
+{"k":"text","text":"Let goed op hoe je leeft en gebruik de kansen die je krijgt."},
+{"k":"text","text":"Word niet dronken, maar laat de Geest je vervullen. Zing samen en dank God."},
+{"k":"verse","passage":{"chapter":5,"from":21,"to":21}}]},
+{"title":"Vrouwen en mannen","ref":"Efeziërs 5:22-33","icon":"family","place":null,"visual":"none","beats":[
+{"k":"text","text":"Aan vrouwen vraagt Paulus zich te voegen onder hun eigen man, zoals aan de Heer."},
+{"k":"text","text":"Aan mannen vraagt hij hun vrouw lief te hebben zoals Christus de gemeente, voor wie Hij zich gaf. Zij moeten voor haar zorgen als voor hun eigen lichaam."},
+{"k":"text","text":"Paulus ziet in het huwelijk ook een beeld van Christus en de gemeente. Hoe dit stuk vandaag toegepast wordt, zien christenen verschillend."},
+{"k":"ask","q":"Aan wie moeten mannen een voorbeeld nemen in hun liefde?","options":["Aan hun eigen ouders","Aan Christus, die zich gaf"],"answer":1,"reply":"De maat is zichzelf geven voor de ander."}]}]},
+{"t":"read","stage":"Lezen","wise":"Lees vanaf vers 21, waar over elkaar gesproken wordt. Kijk dan wat van ieder gevraagd wordt.","passages":[{"chapter":5,"from":21,"to":33}]},
+{"t":"mc","stage":"Begrip","id":"boek-efeziers_5_licht","kind":"Denkvraag","q":"Wat past bij het beeld van leven als kinderen van het licht?","options":["Goed en eerlijk leven dat gezien mag worden","Alleen overdag de straat op gaan","Je goede daden zorgvuldig verstoppen"],"answer":0,"exp":"De vrucht van het licht is goedheid, rechtvaardigheid en waarheid.","passage":{"chapter":5,"from":8,"to":9}},
+{"t":"mc","stage":"Begrip","id":"boek-efeziers_5_geest","kind":"Meerkeuze","q":"Waarmee moeten gelovigen vervuld worden?","options":["Met wijn","Met de Geest","Met grappen"],"answer":1,"exp":"Dat uit zich in zingen, danken en oog voor elkaar.","passage":{"chapter":5,"from":18,"to":20}},
+{"t":"mc","stage":"Begrip","id":"boek-efeziers_5_man","kind":"Waar of onwaar","q":"Paulus vraagt van mannen vooral dat zij de baas spelen over hun vrouw.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij vraagt hen lief te hebben en zich te geven, zoals Christus deed.","passage":{"chapter":5,"from":25,"to":29}},
+{"t":"match","stage":"Begrip","id":"boek-efeziers_5_koppel","pairs":[["Christus","gaf zich voor de gemeente"],["Grove praat","moet plaats maken voor dank"],["De tijd","goed gebruiken"]],"exp":"Zie vers 4, 16 en 25.","passage":{"chapter":5,"from":4,"to":25}},
+{"t":"info","stage":"Verdieping","title":"Een lied om wakker te worden","body":"Vers 14 roept een slaper op om op te staan, waarna Christus over hem zal schijnen. Veel uitleggers denken dat dit een stukje uit een oud christelijk lied is, misschien gezongen bij de doop."},
+{"t":"reflect","stage":"Verdieping","q":"Hoofdstuk 5 vraagt om dankbaarheid in plaats van loze praat. Waar zou jij vandaag hardop dank voor kunnen uitspreken?"}]}

@@ -1,0 +1,39 @@
+{"title":"Vertel van je hoop","chapter":3,"book":"1 Petrus","steps":[
+ {"t":"info","stage":"Context","title":"Geloven waar niet iedereen meedoet","body":"In veel huizen geloofde niet iedereen. Een vrouw volgde in die tijd meestal de godsdienst van haar man. Petrus denkt aan zulke gelovigen en aan allen die kwaad over zich horen.","facts":[
+  {"icon":"house","label":"Thuis","value":"Soms was alleen de vrouw christen"},
+  {"icon":"water","label":"Noach","value":"Met de ark werden acht mensen gered"}]},
+ {"t":"outline","stage":"Context","title":"Het derde deel begint","body":"Hoofdstuk 3 en 4 gaan over leven onder druk.","current":2,"parts":[
+  {"icon":"star","title":"Levende hoop","range":"1","desc":"Erfenis en heiligheid."},
+  {"icon":"house","title":"Het volk van God","range":"2","desc":"Levende stenen."},
+  {"icon":"road","title":"Leven onder druk","range":"3-4","desc":"Goed doen als het moeilijk is."},
+  {"icon":"people","title":"Herders en kudde","range":"5","desc":"Leiding en zegen."}]},
+ {"t":"mc","stage":"Context","id":"boek-1-petrus_3_context","kind":"Meerkeuze","q":"Aan welke situatie thuis denkt Petrus in het begin?","options":["Een vrouw van wie de man niet gelooft","Een kind dat niet naar school kan","Een gezin dat naar Rome verhuist"],"answer":0,"exp":"Hij hoopt dat zulke mannen door het gedrag van hun vrouw gewonnen worden.","passage":{"chapter":3,"from":1,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 1 Petrus 3","scenes":[
+  {"title":"Man en vrouw","ref":"1 Petrus 3:1-7","icon":"family","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Vrouwen vraagt Petrus hun man te erkennen. Zo kan hun leven spreken, zonder veel woorden."},
+   {"k":"text","text":"Mooi zijn zit volgens hem vooral vanbinnen, in een zachte en rustige geest."},
+   {"k":"text","text":"Mannen moeten met begrip met hun vrouw leven en haar eren. Zij erft net zo goed het leven."},
+   {"k":"text","text":"Christenen lezen verschillend hoe dit vandaag geldt voor man en vrouw."},
+   {"k":"ask","q":"Wat moeten mannen volgens dit stuk doen?","options":["Hun vrouw eren en met begrip leven","Hun vrouw het spreken verbieden"],"answer":0,"reply":"Doet een man dat niet, dan raakt dat zelfs zijn gebeden."}]},
+  {"title":"Zegen terug","ref":"1 Petrus 3:8-14","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Wees eensgezind, meelevend en vriendelijk."},
+   {"k":"verse","passage":{"chapter":3,"from":9,"to":9}},
+   {"k":"text","text":"Met woorden uit een psalm: houd je tong van het kwaad, zoek vrede en jaag die na."},
+   {"k":"text","text":"Lijd je toch om het goede, dan ben je gelukkig. Wees niet bang."}]},
+  {"title":"Klaar om te antwoorden","ref":"1 Petrus 3:15-17","icon":"question","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Geef Christus de ereplaats in je hart. En sta klaar als iemand vraagt waarom je hoopt."},
+   {"k":"verse","passage":{"chapter":3,"from":15,"to":15}},
+   {"k":"text","text":"Doe het zacht en met ontzag, met een schoon geweten. Dan staan lasteraars beschaamd."},
+   {"k":"ask","q":"Hoe moet het antwoord over de hoop klinken?","options":["Zachtmoedig en met eerbied","Fel, zodat niemand tegenspreekt"],"answer":0,"reply":"Het gaat niet om winnen. De toon hoort bij de boodschap."}]},
+  {"title":"Door lijden heen","ref":"1 Petrus 3:18-22","icon":"cross","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Ook Christus leed, een keer, voor de zonden: de rechtvaardige voor de onrechtvaardigen, om ons bij God te brengen."},
+   {"k":"text","text":"Dan volgt een lastig stuk over prediken aan geesten in gevangenschap, uit de tijd van Noach. Uitleggers begrijpen dit verschillend."},
+   {"k":"text","text":"Petrus verbindt het water van toen met de doop. Ook over de doop denken christenen niet gelijk."},
+   {"k":"text","text":"Zeker is zijn slot: Christus is in de hemel, aan Gods rechterhand, en alle machten zijn aan Hem onderworpen."}]}]},
+ {"t":"read","stage":"Lezen","wise":"Stel je voor dat iemand jou vraagt naar je hoop. Wat zegt Petrus over de manier van antwoorden?","passages":[{"chapter":3,"from":8,"to":18}]},
+ {"t":"mc","stage":"Begrip","id":"boek-1-petrus_3_vergelden","kind":"Meerkeuze","q":"Wat vraagt Petrus als iemand je kwaad doet?","options":["Precies hetzelfde terugdoen","Niet vergelden, maar zegenen","Nooit meer met die persoon praten"],"answer":1,"exp":"Hij zegt dat gelovigen daartoe geroepen zijn.","passage":{"chapter":3,"from":9,"to":9}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-petrus_3_sier","kind":"Waar of onwaar","q":"Petrus legt bij schoonheid de nadruk op haar en gouden sieraden.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij wijst juist op de binnenkant: een zachtmoedige geest.","passage":{"chapter":3,"from":3,"to":4}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-petrus_3_brengen","kind":"Denkvraag","q":"Met welk doel leed Christus volgens dit hoofdstuk?","options":["Om mensen bij God te brengen","Om te laten zien hoe sterk Hij was","Om de koning van zijn troon te stoten"],"answer":0,"exp":"De Rechtvaardige nam de plaats in van onrechtvaardigen, zodat de weg naar God open is.","passage":{"chapter":3,"from":18,"to":18}},
+ {"t":"match","stage":"Begrip","id":"boek-1-petrus_3_koppel","pairs":[["Tong","houd je ver van het kwaad"],["Vrede","zoek die en jaag die na"],["Hoop","leg er rekenschap van af"]],"exp":"Korte opdrachten voor het leven met anderen.","passage":{"chapter":3,"from":10,"to":15}},
+ {"t":"info","stage":"Verdieping","title":"Psalm 34","body":"De zinnen over tong, vrede en Gods ogen komen uit Psalm 34. Dat is een lied van iemand die uit angst gered is en anderen wil leren hoe je leeft met God.","passages":[{"book":"Psalmen","chapter":34,"from":13,"to":17}]},
+ {"t":"reflect","stage":"Verdieping","q":"Als iemand je morgen vraagt waar jij op hoopt, wat zou je dan zeggen?"}]}

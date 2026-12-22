@@ -1,0 +1,33 @@
+{"title":"Een geheim onthuld","chapter":3,"book":"Efeziërs","steps":[
+{"t":"info","stage":"Context","title":"Vanuit de gevangenis","body":"Paulus begint een gebed, maar onderbreekt zichzelf. Eerst legt hij uit waarom juist hij voor de niet-Joden werkt, en waarom hij vastzit.","facts":[
+{"icon":"warning","label":"Gevangene","value":"Paulus noemt zich gevangene van Christus Jezus"},
+{"icon":"search","label":"Geheim","value":"Iets dat verborgen was en nu door God bekend is"}]},
+{"t":"mc","stage":"Context","id":"boek-efeziers_3_context","kind":"Meerkeuze","q":"Wat bedoelt de brief hier met een geheim?","options":["Iets wat niemand ooit mag weten","Iets wat verborgen was en nu bekend is","Iets wat alleen Paulus mag houden"],"answer":1,"exp":"Het geheim wordt juist rondverteld.","passage":{"chapter":3,"from":4,"to":5}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Efeziërs 3","scenes":[
+{"title":"Wat het geheim is","ref":"Efeziërs 3:1-6","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"God maakte Paulus iets bekend wat vroegere generaties niet zo wisten."},
+{"k":"verse","passage":{"chapter":3,"from":6,"to":6}},
+{"k":"text","text":"Niet-Joden erven mee, horen bij hetzelfde lichaam en delen in dezelfde belofte. Niet als tweede rang."},
+{"k":"ask","q":"Wat is het geheim dat nu bekend is?","options":["Niet-Joden delen volledig mee","Paulus komt snel weer vrij"],"answer":0,"reply":"Hier draait het om: in Christus horen zij er net zo bij."}]},
+{"title":"De kleinste","ref":"Efeziërs 3:7-13","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"Paulus noemt zich de allerkleinste van de gelovigen. Juist hij mag de rijkdom van Christus aan de volken vertellen."},
+{"k":"text","text":"Door de gemeente wordt Gods veelkleurige wijsheid zelfs aan machten in de hemel getoond."},
+{"k":"verse","passage":{"chapter":3,"from":12,"to":12}},
+{"k":"text","text":"Daarom hoeven zij niet moedeloos te worden van zijn gevangenschap."}]},
+{"title":"Op de knieën","ref":"Efeziërs 3:14-19","icon":"pray","place":null,"visual":"none","beats":[
+{"k":"text","text":"Nu maakt hij zijn gebed af. Hij knielt voor de Vader."},
+{"k":"text","text":"Hij vraagt dat zij van binnen sterk worden door de Geest en dat Christus in hun hart woont."},
+{"k":"text","text":"Als een boom met diepe wortels mogen zij vaststaan in de liefde."},
+{"k":"verse","passage":{"chapter":3,"from":18,"to":19}},
+{"k":"ask","q":"Wat zegt Paulus over de liefde van Christus?","options":["Zij is precies uit te rekenen","Zij gaat ons begrip te boven"],"answer":1,"reply":"Je mag haar leren kennen, maar je krijgt haar nooit helemaal te pakken."}]},
+{"title":"Meer dan gevraagd","ref":"Efeziërs 3:20-21","icon":"star","place":null,"visual":"none","beats":[
+{"k":"text","text":"Het eerste deel van de brief eindigt met lof."},
+{"k":"text","text":"God kan veel meer doen dan mensen vragen of bedenken. Hem komt de eer toe, in de gemeente en door Christus."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-efeziers_3_volgorde","q":"Zet de stappen van dit hoofdstuk op volgorde","items":["Paulus noemt zich gevangene","Hij legt het geheim uit","Hij knielt en bidt om kracht","Hij eindigt met lof aan God"],"exp":"Een uitleg tussendoor, dan het gebed en de lofprijzing.","passage":{"chapter":3,"from":1,"to":21}},
+{"t":"read","stage":"Lezen","wise":"Lees het gebed langzaam, alsof het voor jou of voor een ander wordt uitgesproken. Wat wordt er gevraagd?","passages":[{"chapter":3,"from":14,"to":21}]},
+{"t":"mc","stage":"Begrip","id":"boek-efeziers_3_kleinste","kind":"Wie is het?","q":"Wie noemt zich de allerkleinste van de gelovigen?","options":["Tychikus","Paulus","Petrus"],"answer":1,"exp":"Zijn taak is groot, maar hij ziet haar als genade.","passage":{"chapter":3,"from":8,"to":8}},
+{"t":"mc","stage":"Begrip","id":"boek-efeziers_3_kracht","kind":"Meerkeuze","q":"Waar vraagt Paulus kracht voor?","options":["Voor de innerlijke mens van de lezers","Voor zijn eigen ontsnapping","Voor het leger in de stad"],"answer":0,"exp":"Het gaat om sterkte van binnen, door de Geest.","passage":{"chapter":3,"from":16,"to":17}},
+{"t":"mc","stage":"Begrip","id":"boek-efeziers_3_moed","kind":"Denkvraag","q":"Waarom hoeven de lezers niet moedeloos te zijn om zijn lijden?","options":["Omdat hij het voor hen doorstaat en het doel heeft","Omdat een gevangenis in die tijd heel prettig was","Omdat zij zelf nooit moeite zullen krijgen"],"answer":0,"exp":"Zijn gevangenschap hangt samen met zijn dienst aan hen.","passage":{"chapter":3,"from":13,"to":13}},
+{"t":"match","stage":"Begrip","id":"boek-efeziers_3_koppel","pairs":[["Geworteld","vast in de liefde"],["Door de Geest","sterk van binnen"],["Door het geloof","Christus woont in het hart"]],"exp":"Zie vers 16 en 17.","passage":{"chapter":3,"from":16,"to":17}},
+{"t":"info","stage":"Verdieping","title":"Een oude belofte","body":"Dat alle volken gezegend zouden worden, klonk al bij Abraham. Nieuw is volgens dit hoofdstuk hoe dat gebeurt: niet-Joden horen door Christus samen met Joden bij een en hetzelfde lichaam.","passages":[{"book":"Genesis","chapter":12,"from":3,"to":3}]},
+{"t":"reflect","stage":"Verdieping","q":"Voor wie zou jij dit gebed willen bidden of uitspreken, en welke zin past het beste bij die persoon?"}]}

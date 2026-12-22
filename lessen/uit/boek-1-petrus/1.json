@@ -1,0 +1,39 @@
+{"title":"Een hoop die leeft","chapter":1,"book":"1 Petrus","steps":[
+ {"t":"info","stage":"Context","title":"Post voor vreemdelingen","body":"Petrus schrijft aan gelovigen in Klein-Azië, nu Turkije. Hun omgeving wantrouwt hen en spreekt kwaad over hen. Petrus noemt hen vreemdelingen en geeft hun moed.","facts":[
+  {"icon":"pen","label":"Schrijver","value":"Petrus, met hulp van Silvanus"},
+  {"icon":"people","label":"Eerste lezers","value":"Verspreide gelovigen in vijf gebieden"},
+  {"icon":"calendar","label":"Wanneer","value":"Waarschijnlijk 62-64 na Christus"},
+  {"icon":"scroll","label":"Stijl","value":"Een bemoedigende brief met praktische raad"}]},
+ {"t":"outline","stage":"Context","title":"De opbouw van de brief","body":"Van hoop naar dagelijks leven onder druk.","current":0,"parts":[
+  {"icon":"star","title":"Levende hoop","range":"1","desc":"Een erfenis en een heilig leven."},
+  {"icon":"house","title":"Het volk van God","range":"2","desc":"Levende stenen en het voorbeeld van Christus."},
+  {"icon":"road","title":"Leven onder druk","range":"3-4","desc":"Goed doen, ook als het moeilijk is."},
+  {"icon":"people","title":"Herders en kudde","range":"5","desc":"Leiding, waakzaamheid en zegen."}]},
+ {"t":"mc","stage":"Context","id":"boek-1-petrus_1_context","kind":"Meerkeuze","q":"In welke situatie zitten de eerste lezers?","options":["Ze leven rustig en zijn overal geliefd","Ze staan onder druk door hun omgeving","Ze bouwen samen een nieuwe tempel"],"answer":1,"exp":"Ze worden gewantrouwd en belasterd. Daarop richt de brief zich.","passage":{"chapter":1,"from":6,"to":7}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 1 Petrus 1","scenes":[
+  {"title":"Gekozen vreemdelingen","ref":"1 Petrus 1:1-2","icon":"people","place":"Pontus","visual":"map","mapPlaces":["Galatië","Cappadocië","Bithynië"],"beats":[
+   {"k":"text","text":"De brief gaat naar Pontus, Galatië, Cappadocië, Asia en Bithynië. De lezers wonen daar verstrooid."},
+   {"k":"text","text":"Petrus noemt hen uitverkoren. Over wat die keuze van God precies inhoudt, denken christenen verschillend. Voor de lezers is het troost: ze tellen bij God mee."}]},
+  {"title":"Een veilige erfenis","ref":"1 Petrus 1:3-9","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Petrus begint met lof. Door de opstanding van Jezus hebben gelovigen nieuw leven en een levende hoop."},
+   {"k":"verse","passage":{"chapter":1,"from":4,"to":4}},
+   {"k":"text","text":"Nu is er nog verdriet door beproevingen. Geloof wordt getest, zoals goud in het vuur."},
+   {"k":"text","text":"Ze hebben Jezus niet gezien, en toch houden ze van Hem en zijn blij."},
+   {"k":"ask","q":"Waarmee vergelijkt Petrus het testen van het geloof?","options":["Met goud dat door vuur gaat","Met gras dat in de zon groeit"],"answer":0,"reply":"Goud is kostbaar, maar vergaat. Beproefd geloof is volgens Petrus nog veel meer waard."}]},
+  {"title":"Waar profeten naar zochten","ref":"1 Petrus 1:10-12","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De profeten spraken al over het lijden van Christus en de heerlijkheid erna. Ze zochten naar de tijd ervan."},
+   {"k":"text","text":"Nu horen de lezers het goede nieuws. Zelfs engelen willen er graag in kijken."}]},
+  {"title":"Leef als kinderen","ref":"1 Petrus 1:13-25","icon":"family","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Houd je gedachten scherp en leef niet meer naar oude verlangens. God is heilig, leef ook zo."},
+   {"k":"text","text":"Jullie zijn niet vrijgekocht met zilver of goud, maar met het kostbare bloed van Christus."},
+   {"k":"verse","passage":{"chapter":1,"from":22,"to":22}},
+   {"k":"text","text":"Mensen zijn als gras dat verdort. Het woord van de Heer blijft."},
+   {"k":"ask","q":"Waarmee zijn de lezers vrijgekocht?","options":["Met zilver en goud uit de tempel","Met het bloed van Christus"],"answer":1,"reply":"De prijs is niet in geld te meten. Daarom past er een ander leven bij."}]}]},
+ {"t":"map","stage":"Gedachtegang","title":"Waar de brief heen gaat","focus":["Pontus","Galatië","Cappadocië","Bithynië"],"notes":{"Pontus":"Aan de Zwarte Zee","Galatië":"Midden in Klein-Azië","Cappadocië":"In het oosten","Bithynië":"In het noordwesten"},"tasks":[{"q":"Tik op Cappadocië","place":"Cappadocië","exp":"Ook daar woonden gelovigen die Petrus aanschrijft."}]},
+ {"t":"read","stage":"Lezen","wise":"Kijk welke woorden Petrus gebruikt voor dingen die vergaan en dingen die blijven.","passages":[{"chapter":1,"from":3,"to":9},{"chapter":1,"from":23,"to":25}]},
+ {"t":"mc","stage":"Begrip","id":"boek-1-petrus_1_hoop","kind":"Meerkeuze","q":"Waarop rust de levende hoop?","options":["Op de opstanding van Jezus Christus","Op de vriendelijkheid van de buren","Op de rijkdom van de gemeente"],"answer":0,"exp":"Omdat Jezus uit de dood is opgestaan, is er hoop die niet doodgaat.","passage":{"chapter":1,"from":3,"to":3}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-petrus_1_zien","kind":"Waar of onwaar","q":"De lezers hebben Jezus zelf gezien en houden daarom van Hem.","options":["Waar","Onwaar"],"answer":1,"exp":"Petrus zegt dat zij Hem niet gezien hebben en Hem toch liefhebben.","passage":{"chapter":1,"from":8,"to":8}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-petrus_1_heilig","kind":"Denkvraag","q":"Welke reden geeft Petrus om heilig te leven?","options":["Dan houden de buren op met praten","God, die hen riep, is zelf heilig","Dan krijgen zij hier al een erfenis"],"answer":1,"exp":"Kinderen gaan op hun Vader lijken. Heilig is: apart voor God en zuiver.","passage":{"chapter":1,"from":15,"to":16}},
+ {"t":"match","stage":"Begrip","id":"boek-1-petrus_1_koppel","pairs":[["De erfenis","wordt in de hemel bewaard"],["De profeten","zochten naar de tijd"],["Het gras","verdort en vergaat"]],"exp":"Blijvend en vergankelijk staan in dit hoofdstuk naast elkaar.","passage":{"chapter":1,"from":4,"to":24}},
+ {"t":"info","stage":"Verdieping","title":"Gras en bloemen","body":"De woorden over gras en bloem komen uit Jesaja 40. Jesaja troostte daarmee een volk dat ver van huis was. Petrus geeft die troost aan nieuwe vreemdelingen.","passages":[{"book":"Jesaja","chapter":40,"from":6,"to":8}]},
+ {"t":"reflect","stage":"Verdieping","q":"Heb jij je ergens weleens een vreemdeling gevoeld? Wat gaf je toen houvast?"}]}

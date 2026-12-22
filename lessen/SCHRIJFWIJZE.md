@@ -115,4 +115,3 @@ Beelden: per scene hooguit een, en alleen als het iets toevoegt. `visual`: `map`
 - `id` = `<studie>_<les>_<woord>`, uniek. `place` en kaartplaatsen precies zoals in de lijst PLAATSEN van `tekst.py`.
 - Iconen: book pen people calendar water dove desert fish heal pray house road crown cross mountain food crowd warning
   question family hand scroll search heart grain bed star. (`dove` tekent een waterdruppel.)
-- Themastudies (bijv. `bergrede`): de les gaat alleen over het opgegeven stuk, `book` en `chapter` staan in de kop van `tekst.py`.

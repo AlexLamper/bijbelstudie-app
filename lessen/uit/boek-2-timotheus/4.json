@@ -1,0 +1,37 @@
+{"title":"De wedloop is gelopen","chapter":4,"book":"2 Timotheüs","steps":[
+ {"t":"info","stage":"Context","title":"Laatste woorden","body":"Paulus verwacht dat hij niet lang meer leeft. Hij geeft Timotheüs een plechtige opdracht, kijkt terug en vraagt heel gewone dingen: kom snel, en neem mijn mantel mee.","facts":[
+  {"icon":"water","label":"Drankoffer","value":"Wijn die bij een offer werd uitgegoten; beeld voor zijn naderende dood"},
+  {"icon":"scroll","label":"Perkamenten","value":"Beschreven dierenhuiden; wat erop stond, weten we niet"}]},
+ {"t":"outline","stage":"Context","title":"Het laatste deel","body":"Je bent bij het slot.","current":3,"parts":[
+  {"icon":"heart","title":"Schaam je niet","range":"1","desc":"Geloof en moed"},
+  {"icon":"road","title":"Volhouden","range":"2","desc":"Drie beelden"},
+  {"icon":"warning","title":"Zware tijden","range":"3","desc":"Blijf bij de Schrift"},
+  {"icon":"crown","title":"Laatste woorden","range":"4","desc":"Opdracht, afscheid en groeten"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-timotheus_4_context","kind":"Meerkeuze","q":"Wat verwacht Paulus voor zichzelf?","options":["Dat hij binnenkort koning wordt","Dat zijn dood dichtbij is","Dat hij weer op een lange reis gaat"],"answer":1,"exp":"Hij zegt dat de tijd van zijn heengaan nabij is.","passage":{"chapter":4,"from":6,"to":6}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 2 Timotheüs 4","scenes":[
+  {"title":"Verkondig het woord","ref":"2 Timotheüs 4:1-5","icon":"book","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Ten overstaan van God en Christus krijgt Timotheüs de opdracht: verkondig het woord, ook als het niet uitkomt, met veel geduld."},
+   {"k":"verse","passage":{"chapter":4,"from":3,"to":3}},
+   {"k":"text","text":"Mensen zullen liever horen wat hun bevalt. Timotheüs moet nuchter blijven en zijn taak helemaal doen."},
+   {"k":"ask","q":"Welk soort leraars zullen mensen volgens Paulus zoeken?","options":["Leraars die zeggen wat zij graag horen","Leraars die hen streng durven tegenspreken"],"answer":0,"reply":"Het oor wordt gestreeld, de waarheid raakt uit beeld."}]},
+  {"title":"Terugkijken en vooruitzien","ref":"2 Timotheüs 4:6-8","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"verse","passage":{"chapter":4,"from":7,"to":7}},
+   {"k":"text","text":"Als een sporter aan de eindstreep kijkt Paulus terug. Voor hem ligt een krans van gerechtigheid klaar, die de Heer geeft."},
+   {"k":"text","text":"Die is niet alleen voor hem, maar voor allen die naar de komst van Christus verlangen."}]},
+  {"title":"Alleen en toch niet alleen","ref":"2 Timotheüs 4:9-18","icon":"people","place":"Troas","visual":"none","beats":[
+   {"k":"text","text":"Demas is weggegaan, anderen zijn elders. Alleen Lukas is bij hem. Timotheüs moet Markus, de mantel uit Troas en de boeken meebrengen."},
+   {"k":"text","text":"Bij zijn eerste verdediging stond niemand naast hem. Hij hoopt dat het hun niet wordt aangerekend."},
+   {"k":"verse","passage":{"chapter":4,"from":17,"to":17}},
+   {"k":"ask","q":"Wie stond Paulus bij toen mensen hem in de steek lieten?","options":["De kopersmid Alexander","De Heer"],"answer":1,"reply":"De Heer gaf hem kracht. Alexander werkte hem juist tegen."}]},
+  {"title":"Kom voor de winter","ref":"2 Timotheüs 4:19-22","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Er volgen groeten en nieuws over vrienden. Trofimus is ziek achtergebleven in Milete."},
+   {"k":"verse","passage":{"chapter":4,"from":21,"to":21}},
+   {"k":"text","text":"Veel uitleggers wijzen erop dat de zeevaart in de winter stillag. Wie wachtte, kon pas maanden later komen."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-2-timotheus_4_volgorde","q":"Zet de onderdelen in de goede volgorde","items":["De opdracht om het woord te verkondigen","Terugblik op de goede strijd","Nieuws over wie wegging en wie bleef","Groeten en de vraag voor de winter te komen"],"exp":"Van opdracht naar terugblik, dan naar de mensen en het afscheid.","passage":{"chapter":4,"from":1,"to":22}},
+ {"t":"read","stage":"Lezen","wise":"Lees de grote woorden van vers 6-8 en daarna de gewone vragen. Beide horen bij dezelfde man.","passages":[{"chapter":4,"from":6,"to":18}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-timotheus_4_strijd","kind":"Meerkeuze","q":"Wat zegt Paulus als hij terugkijkt?","options":["Dat hij het geloof heeft behouden","Dat hij nooit moeite heeft gehad","Dat zijn werk voor niets is geweest"],"answer":0,"exp":"De strijd is gestreden, de loop voltooid, het geloof behouden.","passage":{"chapter":4,"from":7,"to":7}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-timotheus_4_krans","kind":"Waar of onwaar","q":"De krans waarover Paulus spreekt, is volgens hem alleen voor apostelen.","options":["Waar","Onwaar"],"answer":1,"exp":"Zij is voor allen die de verschijning van de Heer liefhebben.","passage":{"chapter":4,"from":8,"to":8}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-timotheus_4_mens","kind":"Denkvraag","q":"Wat laten de vragen om de mantel, de boeken en zijn vrienden zien?","options":["Paulus wil een winkel beginnen","Paulus heeft ook gewone behoeften","Paulus verwacht morgen vrij te zijn"],"answer":1,"exp":"Naast zijn grote vertrouwen heeft hij warmte, gezelschap en lezing nodig.","passage":{"chapter":4,"from":9,"to":13}},
+ {"t":"match","stage":"Begrip","id":"boek-2-timotheus_4_koppel","pairs":[["Demas","is weggegaan"],["Lukas","is nog bij Paulus"],["Trofimus","is ziek achtergebleven"]],"exp":"Verzen 10, 11 en 20.","passage":{"chapter":4,"from":10,"to":20}},
+ {"t":"info","stage":"Verdieping","title":"Markus weer welkom","body":"Vroeger was er ruzie over Markus: hij had Paulus en Barnabas halverwege verlaten, en Paulus wilde hem niet weer mee. Nu noemt Paulus hem van veel nut. Er is iets hersteld.","passages":[{"book":"Handelingen","chapter":15,"from":37,"to":39}]},
+ {"t":"reflect","stage":"Verdieping","q":"Als je later terugkijkt, wat zou je dan graag willen kunnen zeggen? Wat heeft dat met vandaag te maken?"}]}

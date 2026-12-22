@@ -1,0 +1,37 @@
+{"title":"Blijf bij wat je leerde","chapter":3,"book":"2 Timotheüs","steps":[
+ {"t":"info","stage":"Context","title":"Zware tijden","body":"Het hoofdstuk kijkt naar de laatste dagen. Christenen verschillen over wat die uitdrukking precies bedoelt. Duidelijk is dat Timotheüs er zelf al mee te maken heeft, want hij moet uit de weg gaan voor zulke mensen.","facts":[
+  {"icon":"book","label":"Heilige Schriften","value":"Voor Timotheüs als kind vooral wat wij het Oude Testament noemen"},
+  {"icon":"people","label":"Jannes en Jambres","value":"Namen uit Joodse overlevering voor tegenstanders van Mozes"}]},
+ {"t":"outline","stage":"Context","title":"Het derde deel","body":"Nu gaat het over zware tijden.","current":2,"parts":[
+  {"icon":"heart","title":"Schaam je niet","range":"1","desc":"Geloof en moed"},
+  {"icon":"road","title":"Volhouden","range":"2","desc":"Drie beelden"},
+  {"icon":"warning","title":"Zware tijden","range":"3","desc":"Mensen zonder liefde en de Schrift"},
+  {"icon":"crown","title":"Laatste woorden","range":"4","desc":"Het einde en persoonlijke vragen"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-timotheus_3_context","kind":"Meerkeuze","q":"Wat bedoelt men hier met de heilige Schriften die Timotheüs als kind kende?","options":["Vooral het Oude Testament","De brieven die Paulus later schreef","De wetten van de Romeinse keizer"],"answer":0,"exp":"In zijn jeugd waren dat de Schriften van het Joodse volk.","passage":{"chapter":3,"from":15,"to":15}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 2 Timotheüs 3","scenes":[
+  {"title":"Liefde op de verkeerde plek","ref":"2 Timotheüs 3:1-5","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Paulus beschrijft mensen die vooral van zichzelf, geld en plezier houden in plaats van God. Zij zijn trots, ondankbaar en onverzoenlijk."},
+   {"k":"verse","passage":{"chapter":3,"from":5,"to":5}},
+   {"k":"text","text":"Aan de buitenkant lijken zij vroom, maar de kracht van het geloof wijzen zij af."},
+   {"k":"ask","q":"Wat maakt deze mensen extra verraderlijk?","options":["Zij zeggen openlijk nooit iets over God","Zij lijken vroom, maar leven er niet naar"],"answer":1,"reply":"Er is een vorm van godsvrucht zonder de kracht ervan."}]},
+  {"title":"Misleiders","ref":"2 Timotheüs 3:6-9","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Sommigen dringen huizen binnen en krijgen vrouwen in hun macht die met schuld en verlangens worstelen en nooit tot de waarheid komen."},
+   {"k":"text","text":"Zij verzetten zich tegen de waarheid, zoals Jannes en Jambres tegen Mozes."},
+   {"k":"text","text":"Ver zullen zij niet komen: hun dwaasheid wordt voor iedereen zichtbaar."}]},
+  {"title":"Een ander voorbeeld","ref":"2 Timotheüs 3:10-13","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Timotheüs heeft iets heel anders gezien: het onderwijs, het leven, het geduld en de liefde van Paulus."},
+   {"k":"text","text":"Hij kent ook zijn vervolgingen in Antiochië, Ikonium en Lystra. De Heer redde hem daaruit."},
+   {"k":"verse","passage":{"chapter":3,"from":12,"to":12}}]},
+  {"title":"De Schrift","ref":"2 Timotheüs 3:14-17","icon":"book","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Daartegenover staat de opdracht: blijf bij wat je geleerd hebt. Je weet van wie je het leerde, en je kent de Schriften van jongs af."},
+   {"k":"verse","passage":{"chapter":3,"from":16,"to":17}},
+   {"k":"text","text":"De Schrift komt van God. Zij onderwijst, wijst terecht, verbetert en vormt, zodat iemand is toegerust voor goed werk."},
+   {"k":"ask","q":"Waartoe dient de Schrift volgens dit slot?","options":["Om iemand toe te rusten voor goed werk","Om alle geschillen met woorden te winnen"],"answer":0,"reply":"Het doel is niet alleen kennis, maar een leven dat klaar is om goed te doen."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-2-timotheus_3_volgorde","q":"Zet de stappen van het hoofdstuk in de goede volgorde","items":["Beschrijving van zware tijden","Misleiders die huizen binnendringen","Het voorbeeld van Paulus","Blijf bij de Schrift"],"exp":"Na de waarschuwing volgt wat Timotheüs houvast geeft.","passage":{"chapter":3,"from":1,"to":17}},
+ {"t":"read","stage":"Lezen","wise":"Let op de woorden aan het begin van vers 10 en 14. Paulus zet Timotheüs tegenover de anderen.","passages":[{"chapter":3,"from":10,"to":17}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-timotheus_3_vervolging","kind":"Waar of onwaar","q":"Paulus zegt dat wie met Christus wil leven nooit tegenstand zal krijgen.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij zegt juist dat zij vervolgd zullen worden.","passage":{"chapter":3,"from":12,"to":12}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-timotheus_3_bron","kind":"Meerkeuze","q":"Waarom kan Timotheüs vertrouwen op wat hij geleerd heeft?","options":["De meeste mensen in de stad vinden het ook","Hij kent zijn leermeesters en de Schriften","Het is nieuwer dan wat de anderen vertellen"],"answer":1,"exp":"Hij weet van wie hij het leerde en kent de Schriften van kind af.","passage":{"chapter":3,"from":14,"to":15}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-timotheus_3_liefde","kind":"Denkvraag","q":"Wat is de kern van wat er misgaat bij de mensen in vers 2-4?","options":["Zij houden vooral van zichzelf en niet van God","Zij hebben te weinig boeken om te lezen","Zij werken te hard om nog te kunnen rusten"],"answer":0,"exp":"De lijst begint en eindigt bij verkeerde liefde.","passage":{"chapter":3,"from":2,"to":4}},
+ {"t":"match","stage":"Begrip","id":"boek-2-timotheus_3_koppel","pairs":[["Jannes en Jambres","verzetten zich tegen Mozes"],["Lystra","een plaats van vervolging"],["De Schrift","door God ingegeven"]],"exp":"Verzen 8, 11 en 16.","passage":{"chapter":3,"from":8,"to":16}},
+ {"t":"info","stage":"Verdieping","title":"Gestenigd in Lystra","body":"Handelingen 14 vertelt wat er in Lystra gebeurde: Paulus werd gestenigd en voor dood de stad uit gesleept, en stond weer op. Timotheüs kwam uit die streek.","passages":[{"book":"Handelingen","chapter":14,"from":19,"to":20}]},
+ {"t":"reflect","stage":"Verdieping","q":"Waar haal jij houvast vandaan als veel stemmen om je heen iets anders zeggen?"}]}
