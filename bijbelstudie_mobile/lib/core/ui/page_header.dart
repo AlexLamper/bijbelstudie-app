@@ -37,8 +37,8 @@ class PageHeader extends StatelessWidget {
   static const double metaFontSize = 12.5;
 
   /// The smaller title and subtitle of a [titleOneLine] header.
-  static const double oneLineTitleSize = 16.5;
-  static const double oneLineSubtitleSize = 11;
+  static const double oneLineTitleSize = 17.5;
+  static const double oneLineSubtitleSize = 11.5;
 
   final String title;
 
