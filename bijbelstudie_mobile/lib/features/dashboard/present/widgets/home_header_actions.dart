@@ -10,8 +10,8 @@ import '../../../friends/present/friends_providers.dart';
 /// The round buttons on the right of the Start tab's header.
 ///
 /// The header used to carry the account's tree with a number in it, which read
-/// as an avatar rather than as a streak. It is now a vriendenkring button, the
-/// dagdoel ring and a flame pill; the avatar lives in the tab bar, where it belongs.
+/// as an avatar rather than as a streak. It is now the dagdoel ring, a
+/// vriendenkring button and a flame pill; the avatar lives in the tab bar, where it belongs.
 ///
 class HomeHeaderActions extends StatelessWidget {
   const HomeHeaderActions({super.key, required this.streak});
@@ -30,9 +30,9 @@ class HomeHeaderActions extends StatelessWidget {
       mainAxisSize: MainAxisSize.min,
       children: [
         // Small enough that the greeting beside them stays on one line.
-        const FriendsCircleButton(size: buttonSize),
-        const SizedBox(width: 6),
         const DailyGoalHeaderButton(size: buttonSize),
+        const SizedBox(width: 6),
+        const FriendsCircleButton(size: buttonSize),
         const SizedBox(width: 6),
         streak,
       ],
