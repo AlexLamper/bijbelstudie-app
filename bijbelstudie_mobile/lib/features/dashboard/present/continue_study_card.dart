@@ -81,6 +81,20 @@ class ContinueStudyCard extends ConsumerWidget {
   }
 }
 
+/// Hands the Start strip's dagdoel ring to the flat resume row, so the row can
+/// lay out text | ring | chevron with a tap region each.
+class FlatResumeTrailing extends InheritedWidget {
+  const FlatResumeTrailing({super.key, required this.trailing, required super.child});
+
+  final Widget trailing;
+
+  static Widget? maybeOf(BuildContext context) =>
+      context.getInheritedWidgetOfExactType<FlatResumeTrailing>()?.trailing;
+
+  @override
+  bool updateShouldNotify(FlatResumeTrailing old) => old.trailing != trailing;
+}
+
 /// The card itself, free of providers so it can be tested on fixed data.
 ///
 /// Deliberately the original compact card: a 56px cover (or icon chip), the
@@ -199,50 +213,80 @@ class ResumeCardView extends StatelessWidget {
         : 'Waar je gebleven was';
 
     if (flat) {
-      // The Start card's single row (start_progress_strip.dart): no leading
-      // visual, no sub-line, no chevron. Book and chapter share the title
-      // line ("Johannes 3"); the strip adds the ring and level beside it.
-      final flatTitle = switch (item.kind) {
-        ResumeKind.chapter when chapter is ResumeChapter =>
-          '${BibleBooks.toCanonical(chapter.book)} ${chapter.chapter}',
-        _ => title,
-      };
+      // The Start card's row (design Verder_1): eyebrow, title, "Les N van M"
+      // and a slim lesson bar on the left; the strip's dagdoel ring (handed
+      // in through [FlatResumeTrailing]) and a chevron on the right. The text
+      // block and the chevron both continue the study; the ring keeps its
+      // own tap (the daily-goal sheet).
+      final trailing = FlatResumeTrailing.maybeOf(context);
+      final hasBar = isStudy && progress != null && progress.total > 0;
       return Semantics(
         button: true,
-        child: InkWell(
-          onTap: () => onOpen(href),
-          borderRadius: const BorderRadius.horizontal(
-            left: Radius.circular(AppTheme.radiusLg),
-          ),
-          child: Padding(
-            padding: const EdgeInsets.fromLTRB(12, 20, 11, 20),
-            child: Align(
-              alignment: Alignment.centerLeft,
-              child: Column(
-                mainAxisSize: MainAxisSize.min,
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    eyebrow,
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: AppTheme.metaLabel.copyWith(color: AppTheme.teal),
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Expanded(
+              child: InkWell(
+                onTap: () => onOpen(href),
+                child: Padding(
+                  padding: const EdgeInsets.fromLTRB(16, 18, 6, 18),
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        eyebrow,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: AppTheme.metaLabel.copyWith(color: AppTheme.teal),
+                      ),
+                      const SizedBox(height: 4),
+                      Text(
+                        title,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: AppTheme.bodyStrong.copyWith(
+                          fontSize: 17,
+                          fontWeight: FontWeight.w600,
+                          color: scheme.onSurface,
+                        ),
+                      ),
+                      if (line.isNotEmpty) ...[
+                        const SizedBox(height: 2),
+                        Text(
+                          line,
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: AppTheme.bodyMuted.copyWith(fontSize: 13),
+                        ),
+                      ],
+                      if (hasBar) ...[
+                        const SizedBox(height: 12),
+                        ClipRRect(
+                          borderRadius: BorderRadius.circular(999),
+                          child: LinearProgressIndicator(
+                            value: progress.fraction,
+                            minHeight: 4,
+                            backgroundColor: scheme.outline,
+                            valueColor: AlwaysStoppedAnimation(AppTheme.teal),
+                          ),
+                        ),
+                      ],
+                    ],
                   ),
-                  const SizedBox(height: 1),
-                  Text(
-                    flatTitle,
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: AppTheme.bodyStrong.copyWith(
-                      fontSize: 14,
-                      fontWeight: FontWeight.w600,
-                      color: scheme.onSurface,
-                    ),
-                  ),
-                ],
+                ),
               ),
             ),
-          ),
+            ?trailing,
+            InkWell(
+              onTap: () => onOpen(href),
+              child: SizedBox(
+                width: 32,
+                child: Icon(Icons.chevron_right, size: 20, color: AppTheme.inkMuted),
+              ),
+            ),
+          ],
         ),
       );
     }

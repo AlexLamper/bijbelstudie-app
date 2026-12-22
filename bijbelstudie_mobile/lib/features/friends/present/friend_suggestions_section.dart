@@ -88,6 +88,12 @@ class FriendSuggestionsSection extends ConsumerWidget {
       ));
     }
 
+    final dismissed = ref.watch(dismissedSuggestionsProvider);
+    final visible = [
+      for (final person in people)
+        if (!dismissed.contains(person.userId)) person,
+    ];
+
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
@@ -106,18 +112,173 @@ class FriendSuggestionsSection extends ConsumerWidget {
           ),
         ] else
           const SizedBox(height: 12),
-        AppCard(
-          padding: EdgeInsets.zero,
-          child: Column(
-            children: [
-              for (var i = 0; i < people.length; i++) ...[
-                if (i > 0) Divider(height: 1, thickness: 1, color: AppTheme.rule),
-                FriendSuggestionRow(person: people[i]),
+        if (visible.isEmpty)
+          AppCard(
+            padding: const EdgeInsets.fromLTRB(16, 14, 8, 14),
+            child: Row(
+              children: [
+                Expanded(
+                  child: Text(
+                    'Je bent helemaal bij.',
+                    style: AppTheme.bodyStrong.copyWith(
+                      fontSize: 15,
+                      fontWeight: FontWeight.w500,
+                      color: AppTheme.inkSoft,
+                    ),
+                  ),
+                ),
+                TextButton(
+                  onPressed: () => ref.read(dismissedSuggestionsProvider.notifier).reset(),
+                  child: const Text('Herstel'),
+                ),
               ],
-            ],
+            ),
+          )
+        else
+          SizedBox(
+            height: 190,
+            child: ListView.separated(
+              scrollDirection: Axis.horizontal,
+              physics: const BouncingScrollPhysics(),
+              itemCount: visible.length,
+              separatorBuilder: (_, __) => const SizedBox(width: 10),
+              itemBuilder: (context, i) => FriendSuggestionCard(
+                key: ValueKey(visible[i].userId),
+                person: visible[i],
+              ),
+            ),
           ),
-        ),
       ],
+    );
+  }
+}
+
+/// Suggestions the reader swiped away with the X, for this session. There is no
+/// server call for it (the API has no "hide suggestion"), so they come back on
+/// the next app start; "Herstel" brings them back at once.
+class DismissedSuggestions extends Notifier<Set<String>> {
+  @override
+  Set<String> build() => const {};
+
+  void dismiss(String userId) => state = {...state, userId};
+
+  void reset() => state = const {};
+}
+
+final dismissedSuggestionsProvider =
+    NotifierProvider<DismissedSuggestions, Set<String>>(DismissedSuggestions.new);
+
+/// One card in the horizontal "Mensen die je misschien kent" row: face, name,
+/// why they are suggested, a dismiss X and the add button. Like the row, it
+/// stays after the verzoek is sent and says so.
+class FriendSuggestionCard extends ConsumerStatefulWidget {
+  const FriendSuggestionCard({super.key, required this.person});
+
+  final FriendSummary person;
+
+  @override
+  ConsumerState<FriendSuggestionCard> createState() => _FriendSuggestionCardState();
+}
+
+class _FriendSuggestionCardState extends ConsumerState<FriendSuggestionCard> {
+  bool _busy = false;
+  bool _sent = false;
+
+  Future<void> _invite() async {
+    if (_busy || _sent) return;
+    setState(() => _busy = true);
+    final result = await ref
+        .read(friendsRepositoryProvider)
+        .invite(
+          userId: widget.person.userId,
+          source: widget.person.inContacts ? 'contacts' : 'suggestion',
+        );
+    if (!mounted) return;
+    setState(() {
+      _busy = false;
+      _sent = result.ok;
+    });
+    if (result.ok) {
+      ref.invalidate(friendsRequestsProvider);
+    } else {
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(result.message)));
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    final scheme = Theme.of(context).colorScheme;
+    final person = widget.person;
+    final name = person.name.trim().isEmpty ? 'Een lezer' : person.name.trim();
+    final why = person.suggestionLabel;
+
+    return Container(
+      width: 140,
+      decoration: BoxDecoration(
+        color: scheme.surface,
+        borderRadius: BorderRadius.circular(AppTheme.radiusLg),
+        border: Border.all(color: scheme.outline),
+      ),
+      child: Stack(
+        children: [
+          Padding(
+            padding: const EdgeInsets.fromLTRB(12, 18, 12, 12),
+            child: Column(
+              children: [
+                FriendTapTarget(
+                  circle: true,
+                  onTap: () => openFriendProfile(context, person.userId),
+                  child: FriendAvatar(name: person.name, image: person.image, size: 56),
+                ),
+                const SizedBox(height: 10),
+                Text(
+                  name,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: AppTheme.bodyStrong.copyWith(fontSize: 15, color: scheme.onSurface),
+                ),
+                const SizedBox(height: 2),
+                Text(
+                  why ?? ' ',
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: AppTheme.caption.copyWith(fontSize: 13),
+                ),
+                const Spacer(),
+                SizedBox(
+                  width: double.infinity,
+                  child: _sent
+                      ? SiteOutlineButton(
+                          label: 'Verstuurd',
+                          icon: Icons.check,
+                          height: 40,
+                          onPressed: null,
+                        )
+                      : SiteButton(
+                          label: _busy ? 'Versturen...' : 'Toevoegen',
+                          height: 40,
+                          onPressed: _busy ? null : _invite,
+                        ),
+                ),
+              ],
+            ),
+          ),
+          Positioned(
+            top: 0,
+            right: 0,
+            child: IconButton(
+              tooltip: 'Verberg suggestie',
+              iconSize: 16,
+              constraints: const BoxConstraints(minWidth: 40, minHeight: 40),
+              color: AppTheme.inkFaint,
+              icon: const Icon(Icons.close),
+              onPressed: () =>
+                  ref.read(dismissedSuggestionsProvider.notifier).dismiss(person.userId),
+            ),
+          ),
+        ],
+      ),
     );
   }
 }

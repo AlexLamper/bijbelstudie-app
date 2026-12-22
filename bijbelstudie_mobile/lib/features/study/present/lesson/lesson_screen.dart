@@ -16,6 +16,7 @@ import '../../../../core/ui/skeleton.dart';
 import '../../../ai/present/ai_assistant_pane.dart';
 import '../../../dashboard/data/dashboard_repository.dart';
 import '../../../dashboard/present/dashboard_providers.dart';
+import '../../../profile/present/reward_celebration.dart';
 import '../../../feedback/data/review_prompt.dart';
 import '../../../progress_tree/present/progress_tree_celebration.dart';
 import '../../../progress_tree/present/progress_tree_providers.dart';
@@ -327,12 +328,20 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
       }
       // A just-earned milestone is celebrated in-app rather than as a push.
       if (!mounted) return;
+      // The id is the one `celebrateNextMilestone` takes next (it picks the
+      // first pending); read before it marks it celebrated.
+      final pending = await NotificationScheduler.pendingMilestones(ref);
+      if (!mounted) return;
       final milestone = await NotificationScheduler.celebrateNextMilestone(
         ref,
         foregrounded: true,
       );
       if (milestone != null && mounted) {
-        await _celebrate(milestone.title, milestone.body);
+        await _celebrate(
+          pending.isEmpty ? null : pending.first,
+          milestone.title,
+          milestone.body,
+        );
       }
     } on LessonException catch (e) {
       if (!mounted) return;
@@ -369,18 +378,17 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
     );
   }
 
-  Future<void> _celebrate(String title, String body) {
-    return showDialog<void>(
-      context: context,
-      builder: (dialogContext) => AlertDialog(
-        title: Text(title),
-        content: Text(body),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.of(dialogContext).pop(),
-            child: const Text('Mooi'),
-          ),
-        ],
+  /// The reward moment: a full-screen celebration whose medal flies into the
+  /// Profiel tab. [id] is `streak-<n>` or `badge-<id>`.
+  Future<void> _celebrate(String? id, String title, String body) {
+    final weekDays = ref.read(dashboardProvider).value?.weekDays ?? const [];
+    return showRewardCelebration(
+      context,
+      rewardDataForMilestone(
+        id,
+        fallbackTitle: title,
+        fallbackBody: body,
+        weekDays: weekDays,
       ),
     );
   }

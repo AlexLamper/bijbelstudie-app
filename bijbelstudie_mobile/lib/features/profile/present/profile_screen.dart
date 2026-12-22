@@ -12,6 +12,7 @@ import '../../auth/data/auth_repository.dart';
 import '../../auth/domain/display_name.dart';
 import '../../auth/present/auth_controller.dart';
 import '../../dashboard/present/dashboard_providers.dart';
+import '../../dashboard/present/library_card.dart';
 import '../../progress_tree/present/progress_tree_providers.dart';
 import '../../notes/present/notes_providers.dart';
 import '../../onboarding/present/tour_controller.dart';
@@ -149,13 +150,11 @@ class _ProfileBody extends ConsumerWidget {
             children: [
               const _StatTiles(),
 
-              // The only way into /profile/boom now that the tree is no longer
-              // the avatar.
-              const SizedBox(height: 10),
-              const _ProgressRow(),
-
               const SizedBox(height: 22),
               const _BadgesCard(),
+
+              const SizedBox(height: 12),
+              const LibraryCard(),
 
               // Brings its own header and spacing, and renders nothing when the
               // invite data is unavailable.
@@ -684,49 +683,6 @@ class _StatTiles extends ConsumerWidget {
               onTap: () => context.go('/dashboard'),
             ),
           ),
-        ],
-      ),
-    );
-  }
-}
-
-/// "Voortgang": the way to the progress tree (`/profile/boom`).
-class _ProgressRow extends ConsumerWidget {
-  const _ProgressRow();
-
-  @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    AppTheme.dependOn(context);
-    final level = ref.watch(treeStateProvider).value?.level;
-    return AppCard(
-      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
-      onTap: () => context.push('/profile/boom'),
-      child: Row(
-        children: [
-          Icon(Icons.park_outlined, size: 20, color: AppTheme.tealStrong),
-          const SizedBox(width: 12),
-          Expanded(
-            child: Text(
-              'Voortgang',
-              style: TextStyle(
-                fontFamily: AppTheme.sansFontName,
-                fontSize: 15,
-                fontWeight: FontWeight.w600,
-                color: AppTheme.ink,
-              ),
-            ),
-          ),
-          if (level != null)
-            Text(
-              'Niveau $level',
-              style: TextStyle(
-                fontFamily: AppTheme.sansFontName,
-                fontSize: 13,
-                color: AppTheme.inkMuted,
-              ),
-            ),
-          const SizedBox(width: 6),
-          Icon(Icons.chevron_right, size: 18, color: AppTheme.inkMuted),
         ],
       ),
     );

@@ -45,6 +45,7 @@ import '../../features/profile/present/favorite_verses_screen.dart';
 import '../../features/profile/present/bible_progress_screen.dart';
 import '../../features/profile/present/profile_screen.dart';
 import '../../features/profile/present/profile_tab_icon.dart';
+import '../../features/profile/present/profile_tab_beacon.dart';
 import '../../features/search/present/search_screen.dart';
 import '../../features/learn/present/learn_screen.dart';
 import '../../features/learn/present/round_screen.dart';
@@ -262,7 +263,10 @@ class _NavItem extends StatelessWidget {
                 // account's object, not the account, and keeps its place on
                 // Profiel itself.
                 child: item.route == '/profile'
-                    ? ProfileTabIcon(active: active)
+                    ? ProfileTabBeacon(
+                        active: active,
+                        child: ProfileTabIcon(active: active),
+                      )
                     : item.lucide != null
                     ? LucideIcon(
                         item.lucide!,

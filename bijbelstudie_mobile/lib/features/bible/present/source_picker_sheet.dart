@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../../core/data/bible_books.dart';
 import '../../../core/db/content_cache.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
@@ -24,7 +25,9 @@ Future<void> showVersionPickerSheet(BuildContext context, WidgetRef ref) {
     isScrollControlled: true,
     backgroundColor: Theme.of(context).scaffoldBackgroundColor,
     shape: const RoundedRectangleBorder(
-      borderRadius: BorderRadius.vertical(top: Radius.circular(AppTheme.radiusLg)),
+      borderRadius: BorderRadius.vertical(
+        top: Radius.circular(AppTheme.radiusLg),
+      ),
     ),
     builder: (_) => const _VersionPicker(),
   );
@@ -36,7 +39,9 @@ Future<void> showBookPickerSheet(BuildContext context, WidgetRef ref) {
     isScrollControlled: true,
     backgroundColor: Theme.of(context).cardColor,
     shape: const RoundedRectangleBorder(
-      borderRadius: BorderRadius.vertical(top: Radius.circular(AppTheme.radiusLg)),
+      borderRadius: BorderRadius.vertical(
+        top: Radius.circular(AppTheme.radiusLg),
+      ),
     ),
     builder: (_) => const _BookPicker(),
   );
@@ -83,7 +88,10 @@ class _SheetFrame extends StatelessWidget {
           Expanded(
             child: Padding(
               padding: EdgeInsets.only(bottom: keyboard),
-              child: PrimaryScrollController(controller: controller, child: child),
+              child: PrimaryScrollController(
+                controller: controller,
+                child: child,
+              ),
             ),
           ),
         ],
@@ -194,7 +202,8 @@ class _VersionPickerState extends ConsumerState<_VersionPicker> {
                   );
                 }
                 return ListView(
-                  keyboardDismissBehavior: ScrollViewKeyboardDismissBehavior.onDrag,
+                  keyboardDismissBehavior:
+                      ScrollViewKeyboardDismissBehavior.onDrag,
                   padding: const EdgeInsets.fromLTRB(16, 2, 16, 28),
                   children: [
                     for (final group in groups) ...[
@@ -233,7 +242,10 @@ class _VersionPickerState extends ConsumerState<_VersionPicker> {
 /// it, so it stays reachable once a reader has scrolled into the English
 /// block.
 class _VersionSearchField extends StatelessWidget {
-  const _VersionSearchField({required this.controller, required this.onChanged});
+  const _VersionSearchField({
+    required this.controller,
+    required this.onChanged,
+  });
 
   final TextEditingController controller;
   final ValueChanged<String> onChanged;
@@ -360,7 +372,10 @@ class _VersionCard extends StatelessWidget {
                 children: [
                   Text(
                     version.name,
-                    style: AppTheme.displayTitle.copyWith(fontSize: 15.5, height: 1.25),
+                    style: AppTheme.displayTitle.copyWith(
+                      fontSize: 15.5,
+                      height: 1.25,
+                    ),
                     maxLines: 2,
                     overflow: TextOverflow.ellipsis,
                   ),
@@ -497,39 +512,100 @@ class _BookPickerState extends ConsumerState<_BookPicker> {
               ? 'Deze vertaling mag alleen op de website worden aangeboden.'
               : 'Controleer je verbinding en probeer het opnieuw.',
         ),
-        data: (books) => ListView.builder(
-          itemCount: books.length,
-          itemBuilder: (context, index) {
-            final book = books[index];
-            final expanded = _expandedBook == book;
-            return Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                RuleListTile(
-                  showRule: !expanded,
-                  onTap: () => setState(() => _expandedBook = expanded ? null : book),
-                  child: Row(
-                    children: [
-                      Expanded(
-                        child: Text(book, style: Theme.of(context).textTheme.titleMedium),
-                      ),
-                      if (book == location.book)
-                        Padding(
-                          padding: const EdgeInsets.only(right: 8),
-                          child: SiteBadge.lapis('Nu'),
+        data: (books) {
+          final ntStart = _newTestamentStart(books);
+          return ListView.builder(
+            itemCount: books.length,
+            itemBuilder: (context, index) {
+              final book = books[index];
+              final expanded = _expandedBook == book;
+              return Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  if (index == ntStart)
+                    const _TestamentDivider(label: 'Nieuwe Testament'),
+                  RuleListTile(
+                    showRule: !expanded,
+                    onTap: () =>
+                        setState(() => _expandedBook = expanded ? null : book),
+                    child: Row(
+                      children: [
+                        Expanded(
+                          child: Text(
+                            book,
+                            style: Theme.of(context).textTheme.titleMedium,
+                          ),
                         ),
-                      Icon(
-                        expanded ? Icons.expand_less : Icons.expand_more,
-                        size: 18,
-                        color: AppTheme.inkMuted,
-                      ),
-                    ],
+                        if (book == location.book)
+                          Padding(
+                            padding: const EdgeInsets.only(right: 8),
+                            child: SiteBadge.lapis('Nu'),
+                          ),
+                        Icon(
+                          expanded ? Icons.expand_less : Icons.expand_more,
+                          size: 18,
+                          color: AppTheme.inkMuted,
+                        ),
+                      ],
+                    ),
                   ),
-                ),
-                if (expanded) _ChapterGrid(book: book, versionId: location.versionId),
-              ],
-            );
-          },
+                  if (expanded)
+                    _ChapterGrid(book: book, versionId: location.versionId),
+                ],
+              );
+            },
+          );
+        },
+      ),
+    );
+  }
+
+  /// Index of the first New Testament book in [books], or null when the divider
+  /// should not be drawn: the list has no NT book, or no OT book before it
+  /// (a translation that only ships the NT gets no divider).
+  static int? _newTestamentStart(List<String> books) {
+    final nt = BibleBooks.newTestament.map(_fold).toSet();
+    final first = books.indexWhere((b) => nt.contains(_fold(b)));
+    if (first <= 0) return null;
+    final ot = BibleBooks.oldTestament.map(_fold).toSet();
+    if (!books.take(first).any((b) => ot.contains(_fold(b)))) return null;
+    return first;
+  }
+
+  /// Tolerant key so translation spellings (Matteüs/Mattheüs, Efeziërs) match.
+  static String _fold(String name) => name
+      .toLowerCase()
+      .replaceAll(RegExp('[éèëê]'), 'e')
+      .replaceAll(RegExp('[üúù]'), 'u')
+      .replaceAll(RegExp('[ïíì]'), 'i')
+      .replaceAll(RegExp('[äá]'), 'a')
+      .replaceAll(RegExp('[^a-z0-9]'), '')
+      .replaceAll('h', '');
+}
+
+/// Centred small-caps label between two hairlines, with equal space above and
+/// below (18px). Sits in the flat list, between the last OT and first NT row.
+class _TestamentDivider extends StatelessWidget {
+  const _TestamentDivider({required this.label});
+
+  final String label;
+
+  @override
+  Widget build(BuildContext context) {
+    final line = Expanded(child: Container(height: 1, color: AppTheme.rule));
+    return Semantics(
+      header: true,
+      child: Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 18),
+        child: Row(
+          children: [
+            line,
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 12),
+              child: Text(label.toUpperCase(), style: AppTheme.eyebrow),
+            ),
+            line,
+          ],
         ),
       ),
     );
@@ -544,7 +620,9 @@ class _ChapterGrid extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final chaptersAsync = ref.watch(bibleChaptersProvider(BookRef(versionId, book)));
+    final chaptersAsync = ref.watch(
+      bibleChaptersProvider(BookRef(versionId, book)),
+    );
 
     return Container(
       width: double.infinity,
@@ -558,7 +636,8 @@ class _ChapterGrid extends ConsumerWidget {
           padding: EdgeInsets.symmetric(vertical: 16),
           child: SkeletonText(lines: 2, lineHeight: 12, gap: 12),
         ),
-        error: (_, __) => Text('Hoofdstukken niet geladen', style: AppTheme.bodyMuted),
+        error: (_, __) =>
+            Text('Hoofdstukken niet geladen', style: AppTheme.bodyMuted),
         data: (chapters) => Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
@@ -584,7 +663,9 @@ class _ChapterGrid extends ConsumerWidget {
                         decoration: BoxDecoration(
                           color: AppTheme.paperRaised,
                           border: Border.all(color: AppTheme.rule),
-                          borderRadius: BorderRadius.circular(AppTheme.radiusSm),
+                          borderRadius: BorderRadius.circular(
+                            AppTheme.radiusSm,
+                          ),
                         ),
                         child: Text('$chapter', style: AppTheme.caption),
                       ),
@@ -593,7 +674,11 @@ class _ChapterGrid extends ConsumerWidget {
               ],
             ),
             const SizedBox(height: 12),
-            BookDownloadButton(versionId: versionId, book: book, chapters: chapters),
+            BookDownloadButton(
+              versionId: versionId,
+              book: book,
+              chapters: chapters,
+            ),
           ],
         ),
       ),

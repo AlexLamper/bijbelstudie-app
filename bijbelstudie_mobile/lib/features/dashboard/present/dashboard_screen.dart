@@ -21,7 +21,6 @@ import 'daily_verse_card.dart';
 import 'dashboard_providers.dart';
 import 'friends_section.dart';
 import 'home_main_card.dart';
-import 'library_card.dart';
 import 'resume_providers.dart';
 import 'widgets/home_header_actions.dart';
 import 'widgets/streak_ring.dart';
@@ -199,12 +198,6 @@ class _DashboardBody extends ConsumerWidget {
               const SizedBox(height: 12),
               BibleProgressCard(readChapters: data.readChapters),
 
-              // The Bibliotheek, next to "Je Bijbel" because both are about
-              // what there is to read. Below the fold on purpose, like the
-              // vriendenkring under it: the reader scrolls to reach either,
-              // never past the verse.
-              const SizedBox(height: 12),
-              const LibraryCard(),
 
               const SizedBox(height: 28),
               const FriendsSection(),

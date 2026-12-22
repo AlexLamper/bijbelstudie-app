@@ -16,6 +16,7 @@ import 'core/config/preview_config.dart';
 import 'core/config/revenuecat_config.dart';
 import 'core/preview/preview_data.dart';
 import 'core/ui/environment_badge.dart';
+import 'core/ui/startup_splash.dart';
 import 'features/feedback/present/review_prompt_host.dart';
 import 'features/onboarding/present/tour_overlay.dart';
 import 'features/settings/present/theme_mode_provider.dart';
@@ -201,10 +202,16 @@ class BijbelStudieApp extends ConsumerWidget {
       // The environment badge wraps the lot, so it is visible over the tour
       // spotlight too - "which build is this?" is exactly the question you ask
       // while something else is on screen. Renders nothing on a live build.
-      builder: (context, child) => EnvironmentBadge(
-        child: ReviewPromptHost(
-          enabled: !PreviewConfig.enabled,
-          child: TourHost(child: child ?? const SizedBox.shrink()),
+      // The startup animation is outermost: the app builds and loads
+      // underneath it and is revealed as it fades. Skipped in previews and
+      // under tests.
+      builder: (context, child) => StartupSplash(
+        enabled: !PreviewConfig.enabled && !StartupSplash.runningInTest,
+        child: EnvironmentBadge(
+          child: ReviewPromptHost(
+            enabled: !PreviewConfig.enabled,
+            child: TourHost(child: child ?? const SizedBox.shrink()),
+          ),
         ),
       ),
     );

@@ -3,18 +3,19 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:go_router/go_router.dart';
 
 import '../../../core/theme/app_theme.dart';
 import '../../progress_tree/present/progress_tree_celebration.dart';
 import '../../progress_tree/present/progress_tree_providers.dart';
+import '../../dashboard/present/continue_study_card.dart';
 import 'daily_goal_providers.dart';
 import 'daily_goal_ring.dart';
 import 'daily_goal_sheet.dart';
 
 /// Start's one card, at the top of the column: a single row with "Waar je
 /// gebleven was" (when there is something to resume), then today's goal as a
-/// small ring and the level with its XP bar.
+/// ring with its "Dagdoel" label. The level is not shown here (it lives on
+/// Profiel); an owed level-up is still celebrated from here.
 ///
 /// One card instead of three, compact and quiet on purpose (the tekst van de
 /// dag below it must stay in view), and the places a reader's progress becomes
@@ -22,8 +23,8 @@ import 'daily_goal_sheet.dart';
 ///
 /// - the ring fills as the reading clock counts (daily_goal_providers.dart),
 ///   with a short burst the first time Start sees it reached;
-/// - the level and XP, in the app's teal, and an owed level-up is celebrated
-///   from here too (the same dialog as Profiel's).
+/// - an owed level-up is celebrated from here too (the same dialog as
+///   Profiel's).
 class StartProgressStrip extends ConsumerStatefulWidget {
   const StartProgressStrip({super.key, this.resume});
 
@@ -88,7 +89,6 @@ class _StartProgressStripState extends ConsumerState<StartProgressStrip> {
     AppTheme.dependOn(context);
     final scheme = Theme.of(context).colorScheme;
     final goalState = ref.watch(dailyGoalProvider);
-    final tree = ref.watch(treeStateProvider).value;
     _maybeCelebrateGoal(goalState);
     ref.listen(pendingLevelUpProvider, (_, next) => _maybeCelebrateLevel(next));
     _maybeCelebrateLevel(ref.read(pendingLevelUpProvider));
@@ -105,98 +105,53 @@ class _StartProgressStripState extends ConsumerState<StartProgressStrip> {
           ? 'Dagdoel: nog geen doel ingesteld, ${p.minutesRead} minuten gelezen'
           : 'Dagdoel: ${p.minutesRead} van ${p.minutes} minuten gelezen',
       onTap: () => showDailyGoalSheet(context),
-      padding: EdgeInsets.fromLTRB(resume == null ? 12 : 11, 20, resume == null ? 9 : 4, 20),
-      borderRadius: resume == null
-          ? const BorderRadius.horizontal(left: Radius.circular(AppTheme.radiusLg))
-          : BorderRadius.zero,
-      child: Row(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          SizedBox.square(
-            dimension: 32,
-            child: Stack(
-              clipBehavior: Clip.none,
-              alignment: Alignment.center,
-              children: [
-                DailyGoalRing(
-                  progress: p.progress,
-                  size: 32,
-                  stroke: 4,
-                  child: Text(
-                    '${p.minutesRead}',
-                    style: AppTheme.bodyStrong.copyWith(
-                      fontSize: 11,
-                      fontWeight: FontWeight.w700,
-                      height: 1,
+      padding: EdgeInsets.fromLTRB(resume == null ? 16 : 4, 14, resume == null ? 16 : 4, 14),
+      borderRadius: BorderRadius.zero,
+      child: SizedBox(
+        width: 56,
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            SizedBox.square(
+              dimension: 48,
+              child: Stack(
+                clipBehavior: Clip.none,
+                alignment: Alignment.center,
+                children: [
+                  DailyGoalRing(
+                    progress: p.progress,
+                    size: 48,
+                    stroke: 5,
+                    child: Text(
+                      '${p.minutesRead}',
+                      style: AppTheme.bodyStrong.copyWith(
+                        fontSize: 15,
+                        fontWeight: FontWeight.w700,
+                        height: 1,
+                      ),
                     ),
                   ),
-                ),
-                Positioned(
-                  left: -24,
-                  top: -24,
-                  child: GoalBurst(size: 80, play: _burst),
-                ),
-              ],
+                  Positioned(
+                    left: -16,
+                    top: -16,
+                    child: GoalBurst(size: 80, play: _burst),
+                  ),
+                ],
+              ),
             ),
-          ),
-        ],
+            const SizedBox(height: 6),
+            Text(
+              'Dagdoel',
+              maxLines: 1,
+              style: AppTheme.caption.copyWith(
+                fontSize: 12,
+                fontWeight: FontWeight.w600,
+                color: AppTheme.inkSoft,
+              ),
+            ),
+          ],
+        ),
       ),
-    );
-
-    final levelColumn = Column(
-      mainAxisSize: MainAxisSize.min,
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Text(
-          tree == null ? 'Niveau' : 'Niveau ${tree.level}',
-          style: AppTheme.bodyStrong.copyWith(
-            fontSize: 12,
-            fontWeight: FontWeight.w700,
-            color: scheme.onSurface,
-          ),
-          maxLines: 1,
-          overflow: TextOverflow.ellipsis,
-        ),
-        const SizedBox(height: 4),
-        ClipRRect(
-          borderRadius: BorderRadius.circular(AppTheme.radiusPill),
-          child: TweenAnimationBuilder<double>(
-            tween: Tween(end: (tree?.progress ?? 0).clamp(0.0, 1.0)),
-            duration: const Duration(milliseconds: 700),
-            curve: Curves.easeOutCubic,
-            builder: (context, v, _) => LinearProgressIndicator(
-              value: v,
-              minHeight: 4,
-              backgroundColor: scheme.outline,
-              color: AppTheme.teal,
-            ),
-          ),
-        ),
-        const SizedBox(height: 3),
-        FittedBox(
-          fit: BoxFit.scaleDown,
-          alignment: Alignment.centerLeft,
-          child: Text(
-            tree == null ? ' ' : '${tree.xpIntoLevel}/${tree.xpForNextLevel} XP',
-            style: AppTheme.caption.copyWith(fontSize: 10, color: AppTheme.inkFaint),
-            maxLines: 1,
-          ),
-        ),
-      ],
-    );
-
-    final levelTap = _Tap(
-      semantics: tree == null
-          ? 'Niveau'
-          : 'Niveau ${tree.level}, ${tree.xpIntoLevel} van ${tree.xpForNextLevel} XP',
-      onTap: () => context.push('/profile/boom'),
-      padding: const EdgeInsets.fromLTRB(5, 20, 12, 20),
-      borderRadius: const BorderRadius.horizontal(right: Radius.circular(AppTheme.radiusLg)),
-      child: SizedBox(width: 62, child: levelColumn),
-    );
-
-    final divider = Center(
-      child: Container(width: 1, height: 52, color: scheme.outline),
     );
 
     return Column(
@@ -209,20 +164,13 @@ class _StartProgressStripState extends ConsumerState<StartProgressStrip> {
             borderRadius: BorderRadius.circular(AppTheme.radiusLg),
             border: Border.all(color: scheme.outline),
           ),
-          // One row: resume block | ring | level. Each part is its own tap
-          // region and carries its own padding, so the touch areas fill the
-          // card's height. Without a resume block the row is just ring + level
-          // (no divider, no gap); the level column then takes the free width.
-          child: IntrinsicHeight(
-            child: Row(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                if (resume != null) ...[Expanded(child: resume), divider],
-                ringTap,
-                if (resume != null) levelTap else Expanded(child: Align(alignment: Alignment.centerRight, child: levelTap)),
-              ],
-            ),
-          ),
+          // One row. With something to resume: text | dagdoel ring | chevron
+          // (the resume row lays itself out and takes the ring through
+          // FlatResumeTrailing). Without: just the ring and its label, which
+          // opens the daily-goal sheet.
+          child: resume != null
+              ? IntrinsicHeight(child: FlatResumeTrailing(trailing: ringTap, child: resume))
+              : Align(alignment: Alignment.centerLeft, child: ringTap),
         ),
         AnimatedSize(
           duration: const Duration(milliseconds: 250),

@@ -13,13 +13,16 @@ import 'contacts/contact_discovery_providers.dart';
 import 'contacts/contact_invite_section.dart';
 import 'friend_block_action.dart';
 import 'friend_comments_sheet.dart';
+import 'friend_feed_timeline.dart';
 import 'friend_post_card.dart';
 import 'friend_profile_screen.dart';
 import 'friend_report_sheet.dart';
 import 'friend_rows.dart';
 import 'friend_suggestions_section.dart';
+import 'friend_tap_target.dart';
 import 'friends_entry_providers.dart';
 import 'friends_error_card.dart';
+import 'friends_kring_tab.dart';
 import 'friends_people_tab.dart';
 import 'friends_providers.dart';
 
@@ -151,6 +154,7 @@ class _FriendsScreenState extends ConsumerState<FriendsScreen> {
                   // Waiting requests first: under the suggestions they were
                   // off screen and easy to miss.
                   _IncomingRequests(async: requestsAsync),
+                  _FriendsStrip(onAll: () => setState(() => _tab = 1)),
                   _PeopleYouMayKnow(
                     onConnect: _connectContacts,
                     onDiscover: () => setState(() => _tab = 2),
@@ -163,12 +167,98 @@ class _FriendsScreenState extends ConsumerState<FriendsScreen> {
                     const SizedBox(height: 10),
                     const InviteFriendsCard(),
                   ] else ...[
-                    const SectionHeader(title: 'Feed'),
-                    const SizedBox(height: 12),
                     const _Feed(),
                   ],
                 ],
               ),
+      ),
+    );
+  }
+}
+
+/// "Je vrienden": the kring as one white card with a horizontal row of faces
+/// and an "Alles" link to the Je vrienden tab. Nothing while the kring is
+/// empty or not loaded (the sections below carry those states).
+class _FriendsStrip extends ConsumerWidget {
+  const _FriendsStrip({required this.onAll});
+
+  final VoidCallback onAll;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    AppTheme.dependOn(context);
+    final friends = ref.watch(friendsKringProvider).value?.friends ?? const <FriendSummary>[];
+    if (friends.isEmpty) return const SizedBox.shrink();
+    final scheme = Theme.of(context).colorScheme;
+
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 16),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Row(
+            children: [
+              Expanded(
+                child: Padding(
+                  padding: const EdgeInsets.only(left: 4),
+                  child: Text('Je vrienden', style: AppTheme.displayBase),
+                ),
+              ),
+              TextButton(
+                onPressed: onAll,
+                style: TextButton.styleFrom(
+                  minimumSize: const Size(44, 44),
+                  foregroundColor: AppTheme.isDark ? AppTheme.teal : AppTheme.tealStrong,
+                ),
+                child: const Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Text('Alles', style: TextStyle(fontWeight: FontWeight.w600)),
+                    Icon(Icons.chevron_right, size: 18),
+                  ],
+                ),
+              ),
+            ],
+          ),
+          AppCard(
+            padding: EdgeInsets.zero,
+            child: SizedBox(
+              height: 100,
+              child: ListView.separated(
+                scrollDirection: Axis.horizontal,
+                padding: const EdgeInsets.fromLTRB(16, 14, 16, 12),
+                itemCount: friends.length,
+                separatorBuilder: (_, __) => const SizedBox(width: 16),
+                itemBuilder: (context, i) {
+                  final friend = friends[i];
+                  final name = friend.name.trim().isEmpty ? 'Vriend' : friend.name.trim();
+                  return SizedBox(
+                    width: 56,
+                    child: FriendTapTarget(
+                      onTap: () => openFriendProfile(context, friend.userId),
+                      child: Column(
+                        children: [
+                          FriendAvatar(name: friend.name, image: friend.image, size: 56),
+                          const SizedBox(height: 8),
+                          Text(
+                            name.split(' ').first,
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: AppTheme.bodyStrong.copyWith(
+                              fontSize: 13,
+                              fontWeight: FontWeight.w500,
+                              color: scheme.onSurface,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  );
+                },
+              ),
+            ),
+          ),
+        ],
       ),
     );
   }
@@ -203,7 +293,7 @@ class _PeopleYouMayKnow extends ConsumerWidget {
       // say so instead of leaving the entry point out without a word.
       final contactsDown = AppConfig.contactMatchingEnabled && offeredAsync.value == false;
       return Padding(
-        padding: const EdgeInsets.only(bottom: 24),
+        padding: const EdgeInsets.only(bottom: 16),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
@@ -234,7 +324,7 @@ class _PeopleYouMayKnow extends ConsumerWidget {
     }
 
     return Padding(
-      padding: const EdgeInsets.only(bottom: 24),
+      padding: const EdgeInsets.only(bottom: 16),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
@@ -300,7 +390,7 @@ class _FirstFriends extends ConsumerWidget {
     final alertsOn = ref.watch(friendsSettingsProvider).value?.contactJoinAlerts ?? true;
 
     return Padding(
-      padding: const EdgeInsets.only(bottom: 24),
+      padding: const EdgeInsets.only(bottom: 16),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
@@ -355,7 +445,7 @@ class _IncomingRequests extends StatelessWidget {
     if (incoming.isEmpty) return const SizedBox.shrink();
 
     return Padding(
-      padding: const EdgeInsets.only(bottom: 24),
+      padding: const EdgeInsets.only(bottom: 16),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
@@ -390,57 +480,15 @@ class _RequestGroup extends StatelessWidget {
   }
 }
 
-/// The "Je vrienden" tab: the kring, the verzoeken sent and the blocked list.
-class _KringTab extends ConsumerWidget {
+/// The "Je vrienden" tab; the list itself lives in [FriendsKringTab].
+class _KringTab extends StatelessWidget {
   const _KringTab();
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final async = ref.watch(friendsKringProvider);
-    final kring = async.value;
-    final failed = kring == null && async.hasError;
-    final outgoing =
-        ref.watch(friendsRequestsProvider).value?.outgoing ?? const <FriendRequestView>[];
-    final friends = kring?.friends ?? const <FriendSummary>[];
-
-    return ListView(
-      padding: const EdgeInsets.fromLTRB(16, 16, 16, 40),
-      physics: const AlwaysScrollableScrollPhysics(),
-      children: [
-        if (failed && !FriendsErrorCard.isQuiet(async.error))
-          FriendsErrorCard(
-            failure: async.error!,
-            onRetry: () async {
-              ref.invalidate(friendsKringProvider);
-              try {
-                await ref.read(friendsKringProvider.future);
-              } catch (_) {}
-            },
-          )
-        else if (kring == null && !failed && async.isLoading)
-          const Padding(padding: EdgeInsets.all(32), child: AppLoader())
-        else if (friends.isNotEmpty)
-          AppCard(
-            padding: EdgeInsets.zero,
-            child: Column(
-              children: [
-                for (var i = 0; i < friends.length; i++) ...[
-                  if (i > 0) Divider(height: 1, thickness: 1, color: AppTheme.rule),
-                  FriendRow(friend: friends[i]),
-                ],
-              ],
-            ),
-          ),
-        if (outgoing.isNotEmpty) ...[
-          const SizedBox(height: 24),
-          const SectionHeader(title: 'Verstuurd'),
-          const SizedBox(height: 10),
-          _RequestGroup(rows: outgoing, incoming: false),
-        ],
-        const SizedBox(height: 24),
-        const InviteFriendsCard(),
-        const _BlockedSection(),
-      ],
+  Widget build(BuildContext context) {
+    return FriendsKringTab(
+      outgoing: (rows) => _RequestGroup(rows: rows, incoming: false),
+      blocked: const _BlockedSection(),
     );
   }
 }
@@ -476,7 +524,7 @@ class _Feed extends ConsumerWidget {
       return Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          FriendPostList(posts: posts),
+          FriendFeedTimeline(posts: posts),
           if (feed != null && feed.hasMore) ...[
             const SizedBox(height: 14),
             _LoadMoreButton(
