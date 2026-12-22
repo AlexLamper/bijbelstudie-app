@@ -22,7 +22,7 @@ class HomeHeaderActions extends StatelessWidget {
   final Widget streak;
 
   /// Diameter of the round buttons, and the height of the streak pill.
-  static const double buttonSize = 36;
+  static const double buttonSize = 33;
 
   @override
   Widget build(BuildContext context) {
@@ -195,12 +195,12 @@ class StreakFlamePill extends StatelessWidget {
         child: Row(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Icon(mark, size: 18, color: tint),
+            Icon(mark, size: 16, color: tint),
             const SizedBox(width: 4),
             Text(
               label,
               style: AppTheme.bodyStrong.copyWith(
-                fontSize: 15,
+                fontSize: 14,
                 fontWeight: FontWeight.w700,
                 height: 1,
                 color: dormant ? AppTheme.inkMuted : AppTheme.ink,
