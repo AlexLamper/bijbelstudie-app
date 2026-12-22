@@ -1,0 +1,326 @@
+{
+ "title": "Een gebed uit de diepte",
+ "chapter": 2,
+ "book": "Jona",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Midden in het verhaal een lied",
+   "body": "Jona bidt vanuit de vis. Zijn gebed lijkt op een psalm, een lied uit de Bijbel. Hij kijkt terug op het verdrinken: hij was al reddeloos, en toch leeft hij.",
+   "facts": [
+    {
+     "icon": "pray",
+     "label": "Gebed",
+     "value": "Dank voor redding"
+    },
+    {
+     "icon": "water",
+     "label": "Beelden",
+     "value": "Golven, wier en diepte"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Waar is Jona als hij dit bidt?",
+   "exp": "Vers 1: hij bidt uit het ingewand van de vis.",
+   "options": [
+    "Aan boord van het schip",
+    "In de straten van Ninevé",
+    "In de buik van de vis"
+   ],
+   "answer": 2,
+   "id": "boek-jona_2_mc1",
+   "passage": {
+    "chapter": 2,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Jona 2",
+   "scenes": [
+    {
+     "title": "Geroepen en gehoord",
+     "ref": "Jona 2:1-2",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jona roept in zijn nood tot de HEER."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 2,
+        "to": 2
+       }
+      },
+      {
+       "k": "text",
+       "text": "Hij zegt dat God hem heeft gehoord. Hij spreekt over de diepte alsof het het graf is."
+      }
+     ]
+    },
+    {
+     "title": "Zinken",
+     "ref": "Jona 2:3-6",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De golven gaan over hem heen en wier zit om zijn hoofd. Hij zakt naar de bodem, bij de voet van de bergen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 5,
+        "to": 6
+       }
+      },
+      {
+       "k": "text",
+       "text": "Daar lijkt alles dichtgegrendeld. Maar God haalt zijn leven omhoog."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is de ommekeer in deze verzen?",
+       "options": [
+        "God haalt hem uit de dood omhoog",
+        "Jona zwemt zelf naar boven",
+        "De zeelieden trekken hem aan boord"
+       ],
+       "answer": 0,
+       "reply": "Het keerpunt ligt bij God."
+      }
+     ]
+    },
+    {
+     "title": "Denken aan de HEER",
+     "ref": "Jona 2:4-7",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jona voelde zich ver van God weggestoten. Toch hoopte hij Gods tempel weer te zien."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 7,
+        "to": 7
+       }
+      },
+      {
+       "k": "text",
+       "text": "Toen zijn krachten op waren, dacht hij aan de HEER, en zijn gebed kwam bij Hem."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet Jona als zijn krachten op zijn?",
+       "options": [
+        "Hij geeft de zeelieden de schuld",
+        "Hij denkt aan de HEER",
+        "Hij houdt op met bidden"
+       ],
+       "answer": 1,
+       "reply": "Juist dan richt hij zich tot God."
+      }
+     ]
+    },
+    {
+     "title": "Redding is van de HEER",
+     "ref": "Jona 2:8-10",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jona belooft te offeren en te danken, en zijn geloften na te komen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 9,
+        "to": 9
+       }
+      },
+      {
+       "k": "text",
+       "text": "Dan spreekt de HEER tot de vis, en die spuwt Jona uit op het land."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "q": "Zet in de goede volgorde",
+   "items": [
+    "Jona roept in nood",
+    "Hij zinkt in de diepte",
+    "Hij denkt aan de HEER",
+    "De vis zet hem op het land"
+   ],
+   "exp": "Zo gaat het gebed en wat erop volgt.",
+   "stage": "Verhaallijn",
+   "id": "boek-jona_2_volgorde1",
+   "passage": {
+    "chapter": 2,
+    "from": 2,
+    "to": 10
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek alle woorden die met diepte en water te maken hebben.",
+   "passages": [
+    {
+     "chapter": 2,
+     "from": 3,
+     "to": 6
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wat voor gebed is dit vooral?",
+   "exp": "Jona kijkt terug op wat God deed en belooft dank te brengen.",
+   "options": [
+    "Een klacht over de zeelieden",
+    "Een gebed voor Ninevé",
+    "Dank voor redding uit nood"
+   ],
+   "answer": 2,
+   "id": "boek-jona_2_mc2",
+   "passage": {
+    "chapter": 2,
+    "from": 2,
+    "to": 9
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Met welke woorden vat Jona het samen?",
+   "exp": "Vers 9.",
+   "options": [
+    "Redding komt van de HEER",
+    "Wie vlucht, komt altijd weg",
+    "Een profeet redt zichzelf"
+   ],
+   "answer": 0,
+   "id": "boek-jona_2_mc3",
+   "passage": {
+    "chapter": 2,
+    "from": 9,
+    "to": 9
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Waar of onwaar",
+   "q": "Jona vraagt in dit gebed vergeving voor de mensen van Ninevé.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Over Ninevé zegt hij hier niets.",
+   "id": "boek-jona_2_mc4",
+   "passage": {
+    "chapter": 2,
+    "from": 1,
+    "to": 9
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Waarom spuwt de vis Jona uit?",
+   "exp": "Vers 10.",
+   "options": [
+    "De vis raakt verdwaald op het strand",
+    "De HEER spreekt tot de vis",
+    "De zeelieden vangen de vis"
+   ],
+   "answer": 1,
+   "id": "boek-jona_2_mc5",
+   "passage": {
+    "chapter": 2,
+    "from": 10,
+    "to": 10
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "Golven",
+     "gingen over hem heen"
+    ],
+    [
+     "Wier",
+     "zat om zijn hoofd"
+    ],
+    [
+     "Gebed",
+     "kwam tot de HEER"
+    ]
+   ],
+   "exp": "Zie de verzen 3, 5 en 7.",
+   "id": "boek-jona_2_koppel1",
+   "passage": {
+    "chapter": 2,
+    "from": 3,
+    "to": 7
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Het teken van Jona",
+   "body": "Jezus vergelijkt zijn eigen dood met de tijd van Jona in de vis: drie dagen en drie nachten. Daarna zal de Zoon des mensen opstaan.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 12,
+     "from": 39,
+     "to": 40
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Jona bidt terwijl hij nog in de vis zit. Kun jij danken voordat alles is opgelost?"
+  }
+ ]
+}

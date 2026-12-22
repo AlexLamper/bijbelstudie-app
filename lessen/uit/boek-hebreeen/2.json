@@ -1,0 +1,35 @@
+{"title":"Een broer die helpen kan","chapter":2,"book":"Hebreeën","steps":[
+ {"t":"info","stage":"Context","title":"Waarom werd Hij mens","body":"In hoofdstuk 1 staat de Zoon hoog boven de engelen. Maar Jezus heeft geleden en is gestorven. Past dat wel bij zo iemand? Hoofdstuk 2 geeft antwoord, na eerst een waarschuwing.","facts":[
+  {"icon":"warning","label":"Waarschuwing","value":"De eerste van meerdere in dit boek: drijf niet af"},
+  {"icon":"book","label":"Psalm 8","value":"Een lied over de mens, die veel eer van God krijgt"}]},
+ {"t":"mc","stage":"Context","id":"boek-hebreeen_2_context","kind":"Meerkeuze","q":"Welke vraag komt in dit hoofdstuk aan bod?","options":["Waarom de engelen niet meer spreken","Waarom de hoge Zoon mens werd en leed","Waarom de profeten zo vaak spraken"],"answer":1,"exp":"Na de hoge woorden van hoofdstuk 1 legt de schrijver uit waarom Jezus een tijd lager stond en leed.","passage":{"chapter":2,"from":9,"to":10}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Hebreeën 2","scenes":[
+  {"title":"Drijf niet af","ref":"Hebreeën 2:1-4","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Houd vast aan wat je gehoord hebt, zegt de schrijver, anders drijf je weg. Denk aan een bootje dat niet vastligt."},
+   {"k":"text","text":"Het woord dat door engelen kwam, was al heel ernstig. De redding die de Heer zelf verkondigde, is nog groter."},
+   {"k":"verse","passage":{"chapter":2,"from":3,"to":3}},
+   {"k":"text","text":"Wie de Heer hoorden, hebben het doorgegeven. God bevestigde dat met tekenen, wonderen en gaven van de Heilige Geest."},
+   {"k":"ask","q":"Wat is het gevaar waar de schrijver voor waarschuwt?","options":["Dat de lezers te veel gaan bidden","Dat de lezers langzaam afdrijven"],"answer":1,"reply":"Afdrijven gaat vaak ongemerkt. Daarom vraagt hij om goed te letten op wat gehoord is."}]},
+  {"title":"Gekroond na het lijden","ref":"Hebreeën 2:5-9","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Psalm 8 zegt dat de mens een beetje minder is dan de engelen, en toch gekroond wordt met eer. Alles is onder zijn voeten gelegd."},
+   {"k":"text","text":"Maar zo ziet de wereld er nog niet uit, erkent de schrijver eerlijk. De mens heeft niet alles in de hand."},
+   {"k":"verse","passage":{"chapter":2,"from":9,"to":9}},
+   {"k":"text","text":"Wij zien wel Jezus. Hij stond een tijd lager dan de engelen, ging de dood in voor allen en is nu gekroond."}]},
+  {"title":"Hij noemt hen broeders","ref":"Hebreeën 2:10-13","icon":"family","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God brengt veel kinderen naar de heerlijkheid. Jezus is hun leidsman: Hij gaat voorop, door het lijden heen."},
+   {"k":"text","text":"Hij die heiligt en zij die geheiligd worden, komen uit één. Heiligen is hier: rein maken en bij God laten horen."},
+   {"k":"verse","passage":{"chapter":2,"from":11,"to":11}},
+   {"k":"ask","q":"Hoe noemt Jezus de mensen die Hij heiligt?","options":["Zijn broeders","Zijn knechten"],"answer":0,"reply":"Hij schaamt zich niet voor hen. Hij hoort bij dezelfde familie."}]},
+  {"title":"Mens als wij","ref":"Hebreeën 2:14-18","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De kinderen hebben vlees en bloed, dus kreeg Jezus dat ook. Alleen zo kon Hij sterven."},
+   {"k":"text","text":"Door zijn dood breekt Hij de macht van de duivel. Mensen die hun hele leven bang waren voor de dood, maakt Hij vrij."},
+   {"k":"text","text":"Zo werd Hij een barmhartige en trouwe hogepriester: iemand die namens mensen bij God dient en voor vergeving zorgt."},
+   {"k":"verse","passage":{"chapter":2,"from":18,"to":18}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-hebreeen_2_volgorde","q":"Zet de redenering in de goede volgorde","items":["Let goed op, zodat je niet afdrijft","Jezus stond een tijd lager en is nu gekroond","Hij schaamt zich niet om mensen broeders te noemen","Als hogepriester helpt Hij wie beproefd worden"],"exp":"Van de waarschuwing gaat de schrijver naar het lijden van Jezus, en dan naar wat mensen daaraan hebben.","passage":{"chapter":2,"from":1,"to":18}},
+ {"t":"read","stage":"Lezen","wise":"Zoek in dit stuk de redenen waarom Jezus mens moest worden. Er zijn er meer dan één.","passages":[{"chapter":2,"from":9,"to":18}]},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_2_dood","kind":"Meerkeuze","q":"Waarvan maakt Jezus mensen volgens dit hoofdstuk vrij?","options":["Van de angst voor de dood","Van het werk dat zij moeten doen","Van de plicht om te luisteren"],"answer":0,"exp":"Door zelf te sterven overwint Hij de macht van de dood. Die angst hoeft niet meer te heersen.","passage":{"chapter":2,"from":14,"to":15}},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_2_helpen","kind":"Denkvraag","q":"Waarom kan Jezus helpen wie beproefd worden?","options":["Omdat Hij nooit iets moeilijks meemaakte","Omdat de engelen Hem het verteld hebben","Omdat Hij zelf beproefd is en geleden heeft"],"answer":2,"exp":"Hij kent het van binnenuit. Dat maakt zijn hulp dichtbij.","passage":{"chapter":2,"from":17,"to":18}},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_2_alles","kind":"Waar of onwaar","q":"De schrijver zegt dat nu al zichtbaar alles aan de mens onderworpen is.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij zegt juist dat we dat nog niet zien. Wel zien we Jezus, gekroond met eer.","passage":{"chapter":2,"from":8,"to":9}},
+ {"t":"match","stage":"Begrip","id":"boek-hebreeen_2_koppel","pairs":[["Leidsman","gaat voorop naar de heerlijkheid"],["Broer","deelt hetzelfde vlees en bloed"],["Hogepriester","brengt verzoening bij God"]],"exp":"Drie beelden uit dit hoofdstuk voor wat Jezus voor mensen is.","passage":{"chapter":2,"from":10,"to":17}},
+ {"t":"info","stage":"Verdieping","title":"Psalm 8","body":"De dichter van Psalm 8 kijkt naar de sterren en verbaast zich dat God aan een mens denkt. Hebreeën leest dat lied en ziet in Jezus de mens bij wie het helemaal uitkomt.","passages":[{"book":"Psalmen","chapter":8,"from":4,"to":7}]},
+ {"t":"reflect","stage":"Verdieping","q":"Het maakt uit of een helper zelf iets moeilijks heeft meegemaakt. Wanneer heb jij dat gemerkt?"}]}

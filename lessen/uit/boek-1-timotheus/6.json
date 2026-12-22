@@ -1,0 +1,37 @@
+{"title":"Rijk op een andere manier","chapter":6,"book":"1 Timotheüs","steps":[
+ {"t":"info","stage":"Context","title":"Slot: geld en houvast","body":"Het laatste hoofdstuk begint met slaven en waarschuwt dan voor mensen die aan het geloof willen verdienen. Daarna volgt raad over tevredenheid en rijkdom.","facts":[
+  {"icon":"hand","label":"Juk","value":"Het houten tuig van trekdieren; hier een beeld voor slavernij"},
+  {"icon":"heart","label":"Tevredenheid","value":"Genoeg hebben aan wat nodig is"}]},
+ {"t":"outline","stage":"Context","title":"Het laatste deel","body":"Geld en tevredenheid.","current":3,"parts":[
+  {"icon":"warning","title":"Tegen dwaalleer","range":"1","desc":"De opdracht aan Timotheüs"},
+  {"icon":"people","title":"In de gemeente","range":"2-3","desc":"Gebed en leiders"},
+  {"icon":"heart","title":"Timotheüs zelf","range":"4-5","desc":"Oefening en zorg"},
+  {"icon":"grain","title":"Geld en tevredenheid","range":"6","desc":"Rijk zijn in goede daden"}]},
+ {"t":"mc","stage":"Context","id":"boek-1-timotheus_6_context","kind":"Meerkeuze","q":"Wat betekent tevredenheid in dit hoofdstuk?","options":["Nooit meer hoeven te werken","Genoeg hebben aan wat nodig is","Altijd iets meer krijgen dan een ander"],"answer":1,"exp":"Wie voedsel en kleding heeft, mag daarmee tevreden zijn.","passage":{"chapter":6,"from":6,"to":8}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 1 Timotheüs 6","scenes":[
+  {"title":"Slaven en meesters","ref":"1 Timotheüs 6:1-2","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Slavernij hoorde bij de wereld van toen. De brief vraagt slaven hun meesters te respecteren, zodat niemand slecht spreekt over God en de leer."},
+   {"k":"text","text":"Ook een gelovige meester, die hun broeder is, moeten zij goed dienen. Later is in de kerk veel gestreden over slavernij."}]},
+  {"title":"Geloof als handel","ref":"1 Timotheüs 6:3-10","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Sommigen leren iets anders, zoeken ruzie over woorden en denken dat godsvrucht een manier is om geld te verdienen."},
+   {"k":"verse","passage":{"chapter":6,"from":6,"to":7}},
+   {"k":"text","text":"Je bracht niets mee en neemt niets mee. Wie rijk wil worden, loopt in een valstrik."},
+   {"k":"text","text":"De liefde voor geld is een wortel van allerlei kwaad. Let op: het gaat om de liefde voor geld."},
+   {"k":"ask","q":"Wat noemt de brief een wortel van allerlei kwaad?","options":["De liefde voor geld","Het bezit van een huis"],"answer":0,"reply":"Niet geld zelf, maar eraan verslingerd zijn drijft mensen van het geloof weg."}]},
+  {"title":"De goede strijd","ref":"1 Timotheüs 6:11-16","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Timotheüs moet daarvoor wegvluchten en iets anders najagen: recht, geloof, liefde, geduld en zachtheid."},
+   {"k":"verse","passage":{"chapter":6,"from":12,"to":12}},
+   {"k":"text","text":"Hij moet volhouden tot Jezus verschijnt. Dan volgt een lofzang op God: de Koning der koningen, die in een licht woont waar geen mens bij kan."}]},
+  {"title":"Aan de rijken","ref":"1 Timotheüs 6:17-21","icon":"grain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Rijken hoeven zich niet te schamen, maar moeten niet hoogmoedig zijn en niet op geld vertrouwen. Dat is onzeker. God geeft om van te genieten."},
+   {"k":"verse","passage":{"chapter":6,"from":18,"to":18}},
+   {"k":"text","text":"Tot slot: bewaar wat je is toevertrouwd en laat leeg gepraat liggen."},
+   {"k":"ask","q":"Wat moeten rijke gelovigen volgens dit slot doen?","options":["Al hun rijkdom verborgen houden","Vrijgevig zijn en goed doen"],"answer":1,"reply":"Echte rijkdom zit in goede daden en delen."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-1-timotheus_6_volgorde","q":"Zet de stappen in de goede volgorde","items":["Waarschuwing tegen verdienen aan geloof","Tevreden zijn met het nodige","Najagen wat goed is","Raad aan de rijken"],"exp":"Van het verkeerde motief naar tevredenheid, dan naar wat wel telt, en naar de rijken.","passage":{"chapter":6,"from":3,"to":19}},
+ {"t":"read","stage":"Lezen","wise":"Let op de twee werkwoorden voor Timotheüs: van iets wegvluchten en iets najagen. Wat hoort bij welk?","passages":[{"chapter":6,"from":6,"to":12},{"chapter":6,"from":17,"to":19}]},
+ {"t":"mc","stage":"Begrip","id":"boek-1-timotheus_6_geld","kind":"Waar of onwaar","q":"Volgens dit hoofdstuk is geld zelf het kwaad.","options":["Waar","Onwaar"],"answer":1,"exp":"De waarschuwing geldt de liefde voor geld. Rijken krijgen de raad om te delen.","passage":{"chapter":6,"from":10,"to":18}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-timotheus_6_hoop","kind":"Meerkeuze","q":"Waarom moeten rijken niet op hun rijkdom vertrouwen?","options":["Omdat rijkdom onzeker is","Omdat genieten altijd verkeerd is","Omdat armen er jaloers op worden"],"answer":0,"exp":"Geld kan verdwijnen. De hoop hoort bij de levende God.","passage":{"chapter":6,"from":17,"to":17}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-timotheus_6_handel","kind":"Denkvraag","q":"Wat gaat er mis bij de leraren die aan het geloof willen verdienen?","options":["Zij zijn te tevreden met wat zij al hebben","Zij praten te weinig over moeilijke woorden","Zij maken van godsvrucht een middel voor zichzelf"],"answer":2,"exp":"Het geloof wordt dan gebruikt voor eigen gewin.","passage":{"chapter":6,"from":4,"to":5}},
+ {"t":"match","stage":"Begrip","id":"boek-1-timotheus_6_koppel","pairs":[["Geldzucht","een valstrik"],["Tevredenheid","genoeg aan eten en kleding"],["Vrijgevigheid","een goed fundament voor later"]],"exp":"Verzen 9, 8 en 18-19.","passage":{"chapter":6,"from":8,"to":19}},
+ {"t":"info","stage":"Verdieping","title":"Schatten die blijven","body":"Jezus spreekt in de Bergrede over schatten op aarde, die vergaan, en schatten in de hemel. De raad aan de rijken klinkt daar sterk mee samen.","passages":[{"book":"Mattheüs","chapter":6,"from":19,"to":21}]},
+ {"t":"reflect","stage":"Verdieping","q":"Wanneer is voor jou genoeg ook echt genoeg? En wat maakt dat soms moeilijk?"}]}

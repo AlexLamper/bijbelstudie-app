@@ -59,7 +59,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Judas ziet dat Jezus is veroordeeld en krijgt spijt. Hij brengt het geld terug en zegt dat Jezus onschuldig is. De priesters halen hun schouders op."
+       "text": "Judas ziet dat Jezus is veroordeeld en krijgt spijt. Hij brengt het geld terug en zegt dat Jezus onschuldig is. De priesters zeggen dat het hen niet aangaat."
       },
       {
        "k": "text",
@@ -90,9 +90,9 @@
        "k": "ask",
        "q": "Wat wil Pilatus laten zien met het wassen van zijn handen?",
        "options": [
-        "Dat hij Jezus vrijlaat",
-        "Dat het tijd is om te eten",
-        "Dat hij zich niet schuldig wil voelen"
+        "Dat hij Jezus gaat vrijlaten",
+        "Dat hij het van harte met de leiders eens is",
+        "Dat hij niet verantwoordelijk wil zijn"
        ],
        "answer": 2,
        "reply": "Hij schuift de schuld weg, maar hij neemt wel de beslissing."
@@ -109,7 +109,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Soldaten spotten met Jezus als koning: een mantel, een kroon van dorens en een stok. Een man uit Cyrene, Simon, moet het kruis dragen."
+       "text": "Soldaten spotten met Jezus als koning: een mantel, een kroon van doornen en een stok. Een man uit Cyrene, Simon, moet het kruis dragen."
       },
       {
        "k": "text",
@@ -126,7 +126,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Midden op de dag wordt het donker. Jezus roept uit waarom God Hem verlaten heeft. Die woorden komen uit Psalm 22. Daarna sterft Hij."
+       "text": "Midden op de dag wordt het donker. Jezus roept luid en vraagt waarom God Hem verlaten heeft. Die woorden komen uit Psalm 22. Daarna sterft Hij."
       },
       {
        "k": "text",
@@ -142,7 +142,11 @@
       },
       {
        "k": "text",
-       "text": "Jozef uit Arimathea legt Jezus in zijn eigen nieuwe graf. Een grote steen sluit het af. Later wordt het graf verzegeld en bewaakt."
+       "text": "Veel vrouwen die Jezus vanuit Galilea zijn gevolgd, kijken van een afstand toe."
+      },
+      {
+       "k": "text",
+       "text": "Jozef uit Arimathea, een rijke leerling, legt Jezus in een nieuw graf dat van hemzelf is. Een grote steen sluit het af. Later wordt het graf verzegeld en bewaakt."
       },
       {
        "k": "ask",
@@ -233,9 +237,9 @@
    "kind": "Denkvraag",
    "q": "Wat maakt de spot 'red Uzelf' zo scherp?",
    "options": [
-    "Jezus blijft hangen, terwijl men denkt dat dit zijn zwakte bewijst",
+    "Jezus blijft aan het kruis, en de spotters zien dat als zwakte",
     "Jezus had nooit anderen geholpen",
-    "Niemand had ooit gehoord over de tempel"
+    "De spotters willen Hem eigenlijk helpen ontsnappen"
    ],
    "answer": 0,
    "exp": "De spotters zien zijn blijven als falen. Lezers van Mattheüs zien dat Hij de weg van het lijden gaat (26:39).",
@@ -274,7 +278,7 @@
    "t": "info",
    "stage": "Verdieping",
    "title": "De woorden van een psalm",
-   "body": "Jezus bidt met de eerste regel van Psalm 22. Die psalm begint in grote nood en eindigt met vertrouwen. Ook het loten om de kleren komt daar voor.",
+   "body": "Jezus bidt met de eerste regel van Psalm 22. Die psalm begint in grote nood en eindigt met vertrouwen. Ook het loten van de soldaten om zijn kleren (vers 35) komt daar voor.",
    "passages": [
     {
      "book": "Psalmen",
@@ -288,7 +292,7 @@
    "t": "info",
    "stage": "Verdieping",
    "title": "Schuld zorgvuldig lezen",
-   "body": "De roep van de menigte in vers 25 is in de geschiedenis misbruikt tegen Joden. Dat is onterecht. Het gaat om een menigte op een bepaald moment, en Jezus spreekt bij de beker over vergeving voor velen."
+   "body": "In vers 25 roept de menigte dat de schuld voor zijn dood op hen en hun kinderen mag komen. Dat is later misbruikt tegen Joden. Dat is onterecht. Het gaat om een menigte op een bepaald moment, en Jezus spreekt bij de beker over vergeving voor velen."
   },
   {
    "t": "reflect",

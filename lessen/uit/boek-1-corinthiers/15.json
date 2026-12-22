@@ -1,0 +1,377 @@
+{
+ "title": "Christus is opgewekt",
+ "chapter": 15,
+ "book": "1 Korinthe",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een grote vraag",
+   "body": "Sommigen in Korinthe zeiden dat er geen opstanding van doden is. Paulus antwoordt uitvoerig. Hij begint bij wat iedereen al had aangenomen.",
+   "facts": [
+    {
+     "icon": "cross",
+     "label": "Opstanding",
+     "value": "Opstaan uit de dood, met een nieuw leven"
+    },
+    {
+     "icon": "grain",
+     "label": "Eersteling",
+     "value": "De eerste opbrengst, die belooft dat er meer volgt"
+    },
+    {
+     "icon": "people",
+     "label": "Getuigen",
+     "value": "Mensen die de opgestane Jezus zagen"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Deel vijf: de opstanding",
+   "body": "Het laatste deel van de brief.",
+   "current": 4,
+   "parts": [
+    {
+     "icon": "warning",
+     "title": "Verdeeldheid",
+     "range": "1-4",
+     "desc": "Partijen in de gemeente en het woord van het kruis"
+    },
+    {
+     "icon": "house",
+     "title": "Moraal en huwelijk",
+     "range": "5-7",
+     "desc": "Grenzen, rechtszaken en het huwelijk"
+    },
+    {
+     "icon": "food",
+     "title": "Vrijheid en samenkomst",
+     "range": "8-11",
+     "desc": "Offervlees, rechten en het avondmaal"
+    },
+    {
+     "icon": "people",
+     "title": "De gaven",
+     "range": "12-14",
+     "desc": "Eén lichaam, liefde en orde"
+    },
+    {
+     "icon": "cross",
+     "title": "De opstanding",
+     "range": "15-16",
+     "desc": "De opstanding en de laatste zaken"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-corinthiers_15_context",
+   "kind": "Meerkeuze",
+   "q": "Op welke bewering reageert Paulus?",
+   "options": [
+    "Dat er geen opstanding van de doden is",
+    "Dat Jezus nooit in Jeruzalem is geweest",
+    "Dat de gemeente te veel geld inzamelt"
+   ],
+   "answer": 0,
+   "exp": "Hij laat zien wat dat zou betekenen.",
+   "passage": {
+    "chapter": 15,
+    "from": 12,
+    "to": 13
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door 1 Korinthe 15",
+   "scenes": [
+    {
+     "title": "Wat vaststaat",
+     "ref": "1 Korinthe 15:1-11",
+     "icon": "book",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Paulus geeft door wat hij ontving: Christus stierf voor onze zonden, werd begraven en op de derde dag opgewekt."
+      },
+      {
+       "k": "text",
+       "text": "Daarna verscheen Hij aan Petrus, de twaalf, meer dan vijfhonderd broeders, Jakobus en de apostelen. En als laatste aan Paulus, die de gemeente vervolgd had."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 15,
+        "from": 10,
+        "to": 10
+       }
+      }
+     ]
+    },
+    {
+     "title": "Als het niet waar is",
+     "ref": "1 Korinthe 15:12-19",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Stel dat doden niet opstaan. Dan is Christus ook niet opgewekt."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 15,
+        "from": 17,
+        "to": 17
+       }
+      },
+      {
+       "k": "text",
+       "text": "Dan is de preek leeg, en wie gestorven zijn, zijn verloren."
+      },
+      {
+       "k": "ask",
+       "q": "Wat staat er volgens Paulus op het spel?",
+       "options": [
+        "Zonder opstanding is het geloof zinloos",
+        "Alleen de datum van een feest verandert",
+        "Niets, het is een bijzaak van het geloof"
+       ],
+       "answer": 0,
+       "reply": "Het hele geloof hangt eraan."
+      }
+     ]
+    },
+    {
+     "title": "De eerste van velen",
+     "ref": "1 Korinthe 15:20-28",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Maar Christus is wél opgewekt, als eersteling. Door Adam kwam de dood, door Christus komt de opstanding."
+      },
+      {
+       "k": "text",
+       "text": "Hij heerst tot alle vijanden overwonnen zijn. De laatste vijand is de dood."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 15,
+        "from": 22,
+        "to": 22
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat betekent het dat Christus de eersteling is?",
+       "options": [
+        "Hij was de eerste mens op aarde",
+        "Na Hem zullen anderen ook opstaan",
+        "Hij was de eerste leraar in Korinthe"
+       ],
+       "answer": 1,
+       "reply": "De eerste oogst belooft de rest."
+      }
+     ]
+    },
+    {
+     "title": "Als een zaadje",
+     "ref": "1 Korinthe 15:29-49",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Zonder opstanding kun je net zo goed zeggen: laten we eten en drinken. En hoe zal dat lichaam zijn?"
+      },
+      {
+       "k": "text",
+       "text": "Een zaadje dat je zaait, ziet er heel anders uit dan de plant. God geeft het een lichaam."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 15,
+        "from": 42,
+        "to": 43
+       }
+      }
+     ]
+    },
+    {
+     "title": "De dood verslagen",
+     "ref": "1 Korinthe 15:50-58",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Paulus deelt een geheim: allen worden veranderd, in een ogenblik, bij de laatste bazuin, een soort trompet."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 15,
+        "from": 57,
+        "to": 57
+       }
+      },
+      {
+       "k": "text",
+       "text": "Daarom: wees standvastig. Je werk voor de Heer is niet tevergeefs."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-1-corinthiers_15_volgorde",
+   "q": "Zet de stappen van Paulus in de goede volgorde",
+   "items": [
+    "Christus stierf en is opgewekt",
+    "Zonder opstanding is het geloof leeg",
+    "Christus is de eerste van velen",
+    "De dood wordt overwonnen"
+   ],
+   "exp": "Van wat vaststaat gaat Paulus naar wat nog komt.",
+   "passage": {
+    "chapter": 15,
+    "from": 1,
+    "to": 58
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op het keerpunt bij vers 20. Welke twee woorden draaien alles om?",
+   "passages": [
+    {
+     "chapter": 15,
+     "from": 16,
+     "to": 22
+    },
+    {
+     "chapter": 15,
+     "from": 54,
+     "to": 58
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_15_getuigen",
+   "kind": "Meerkeuze",
+   "q": "Waarom noemt Paulus zoveel mensen die Jezus zagen?",
+   "options": [
+    "Om te tonen wie de beste leraar was",
+    "Om te bepalen wie geld moest geven",
+    "Om te laten zien dat er getuigen zijn"
+   ],
+   "answer": 2,
+   "exp": "Van de vijfhonderd leefden de meesten nog.",
+   "passage": {
+    "chapter": 15,
+    "from": 5,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_15_lichaam",
+   "kind": "Denkvraag",
+   "q": "Wat wil Paulus met het zaad duidelijk maken?",
+   "options": [
+    "Het nieuwe lichaam is anders, en toch verbonden met het oude",
+    "Het nieuwe leven is precies hetzelfde als het oude",
+    "Alleen boeren kunnen de opstanding begrijpen"
+   ],
+   "answer": 0,
+   "exp": "Uit zaad komt iets dat veel heerlijker is.",
+   "passage": {
+    "chapter": 15,
+    "from": 36,
+    "to": 44
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_15_vijand",
+   "kind": "Waar of onwaar",
+   "q": "Volgens Paulus is de dood de laatste vijand die wordt overwonnen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Dat noemt hij uitdrukkelijk.",
+   "passage": {
+    "chapter": 15,
+    "from": 26,
+    "to": 26
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_15_koppel",
+   "pairs": [
+    [
+     "Adam",
+     "in hem sterven allen"
+    ],
+    [
+     "Christus",
+     "in Hem levend gemaakt"
+    ],
+    [
+     "Paulus",
+     "vervolgde eerst de gemeente"
+    ]
+   ],
+   "exp": "Zie de verzen 22 en 9.",
+   "passage": {
+    "chapter": 15,
+    "from": 9,
+    "to": 22
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Woorden van de profeten",
+   "body": "Aan het slot haalt Paulus oude profetieën aan. Jesaja zegt dat God de dood voorgoed zal verslinden en de tranen van alle gezichten zal wissen.",
+   "passages": [
+    {
+     "book": "Jesaja",
+     "chapter": 25,
+     "from": 8,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Paulus zegt: je werk is niet tevergeefs. Wat doe jij dat niemand ziet, en wat zou deze gedachte daaraan veranderen?"
+  }
+ ]
+}

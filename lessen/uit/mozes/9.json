@@ -1,0 +1,27 @@
+{"title":"Zien, maar niet ingaan","chapter":34,"book":"Deuteronomium","steps":[
+{"t":"info","stage":"Context","title":"Het afscheid","body":"Je zag Mozes als baby, vluchteling, leider en leraar. Nu sluit zijn leven. Het land ligt voor hem, maar na wat in les 7 gebeurde, zal hij er niet in gaan.","facts":[{"icon":"mountain","label":"Nebo","value":"Een berg in Moab, tegenover Jericho"},{"icon":"people","label":"Jozua","value":"De opvolger van Mozes"}]},
+{"t":"mc","stage":"Context","id":"mozes_9_context","kind":"Meerkeuze","q":"Waarom gaat Mozes zelf het land niet binnen?","options":["Hij wil liever in Moab blijven wonen","God had dat gezegd na het gebeuren bij de rots","Jozua houdt hem bij de grens tegen"],"answer":1,"exp":"Dat hoorde je in de les over het water uit de rots.","passage":{"chapter":34,"from":4,"to":4}},
+{"t":"journey","stage":"Verhaallijn","title":"De laatste klim","scenes":[
+{"title":"Uitzicht","ref":"Deuteronomium 34:1-3","icon":"search","place":"Berg Nebo","visual":"map","mapPlaces":["Jericho"],"beats":[
+{"k":"text","text":"Mozes beklimt vanuit de vlakte van Moab de berg Nebo, tegenover Jericho."},
+{"k":"text","text":"Daar laat de HEER hem het hele land zien, van het noorden tot het zuiden."}]},
+{"title":"Beloofd land","ref":"Deuteronomium 34:4","icon":"star","place":null,"visual":"none","beats":[
+{"k":"text","text":"De HEER zegt: dit is het land dat Ik aan Abraham, Izak en Jakob beloofd heb."},
+{"k":"text","text":"Je mag het met je ogen zien, maar je zult er niet heen oversteken."},
+{"k":"ask","q":"Wat krijgt Mozes wel van het beloofde land?","options":["Hij mag het zien","Hij mag er een nacht wonen","Hij mag het verdelen"],"answer":0,"reply":"Hij ziet waar hij al die jaren naartoe op weg was."}]},
+{"title":"Dood en rouw","ref":"Deuteronomium 34:5-8","icon":"heart","place":"Moab","visual":"none","beats":[
+{"k":"text","text":"Mozes, de dienaar van de HEER, sterft in Moab. God begraaft hem in een dal, en niemand weet waar zijn graf is."},
+{"k":"text","text":"Zijn ogen waren nog goed en zijn kracht niet verdwenen. Het volk huilt dertig dagen om hem."}]},
+{"title":"Het werk gaat door","ref":"Deuteronomium 34:9-12","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"Jozua is vol van de geest van wijsheid, want Mozes had hem de handen opgelegd. Het volk luistert naar hem."},
+{"k":"text","text":"Het boek zegt: er stond geen profeet meer op als Mozes, die de HEER kende van aangezicht tot aangezicht."},
+{"k":"ask","q":"Wat maakt Mozes volgens het slot zo bijzonder?","options":["De HEER kende hem van heel dichtbij","Hij heeft het langst van allen geregeerd","Hij heeft de meeste steden gebouwd"],"answer":0,"reply":"Niet zijn foutloosheid wordt genoemd, maar zijn omgang met God."}]}]},
+{"t":"map","stage":"Verhaallijn","title":"Kijken vanaf de berg","focus":["Berg Nebo","Jericho"],"notes":{"Berg Nebo":"Hier staat Mozes en kijkt over het land (34:1).","Jericho":"De stad aan de overkant, waar Mozes niet komt (34:1-4)."},"tasks":[{"q":"Vanaf welke berg ziet Mozes het land?","place":"Berg Nebo","exp":"Hij ging op de berg Nebo (34:1)."}]},
+{"t":"read","stage":"Lezen","wise":"Lees het als een afscheid: wat wordt er over Mozes gezegd, en wat over God?","passages":[{"chapter":34,"from":1,"to":12}]},
+{"t":"mc","stage":"Begrip","id":"mozes_9_graf","kind":"Waar of onwaar","q":"Het graf van Mozes is een bekende plek geworden.","options":["Waar","Onwaar"],"answer":1,"exp":"Niemand weet waar het graf is.","passage":{"chapter":34,"from":6,"to":6}},
+{"t":"match","stage":"Begrip","id":"mozes_9_koppel","pairs":[["Nebo","de berg van het uitzicht"],["Dertig dagen","de tijd van rouw"],["Jozua","de nieuwe leider"]],"exp":"Vers 1, vers 8 en vers 9.","passage":{"chapter":34,"from":1,"to":9}},
+{"t":"mc","stage":"Begrip","id":"mozes_9_door","kind":"Denkvraag","q":"Wat laat de komst van Jozua zien?","options":["Gods plan hangt niet aan één mens","Mozes' werk is voor niets geweest","Het volk heeft geen leider meer nodig"],"answer":0,"exp":"Wat met Mozes begon, gaat verder met een ander.","passage":{"chapter":34,"from":9,"to":9}},
+{"t":"mc","stage":"Begrip","id":"mozes_9_titel","kind":"Meerkeuze","q":"Hoe wordt Mozes genoemd als hij sterft?","options":["De knecht van de HEER","De koning van Israël","De zoon van de farao"],"answer":0,"exp":"Knecht, of dienaar, is hier een eretitel.","passage":{"chapter":34,"from":5,"to":5}},
+{"t":"info","stage":"Verdieping","title":"Toch in het land","body":"In de evangeliën verschijnt Mozes samen met Elia bij Jezus op een berg in het land. Zij spreken met Hem. Veel christenen zien daarin een mooi slot: de man die van ver keek, staat er nu.","passages":[{"book":"Mattheüs","chapter":17,"from":1,"to":3}]},
+{"t":"reflect","stage":"Verdieping","q":"Mozes werkte aan iets wat anderen zouden afmaken. Kun jij je inzetten voor iets waarvan je het einde niet ziet?"}
+]}

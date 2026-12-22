@@ -1,0 +1,304 @@
+{
+ "title": "Gebed en zeventig weken",
+ "chapter": 9,
+ "book": "Daniël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Lezen en bidden",
+   "body": "Daniël leest in de boeken van de profeet Jeremia dat Jeruzalem zeventig jaar verwoest zou zijn. Dat brengt hem tot bidden.",
+   "facts": [
+    {
+     "icon": "book",
+     "label": "Jeremia",
+     "value": "Een profeet uit de tijd van de verwoesting"
+    },
+    {
+     "icon": "pray",
+     "label": "Schuld belijden",
+     "value": "Eerlijk zeggen wat verkeerd ging"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Wat zet Daniël aan tot bidden?",
+   "exp": "Hij merkt op dat de tijd van de verwoesting zeventig jaar zou duren.",
+   "options": [
+    "Wat hij leest bij Jeremia",
+    "Een bevel van koning Darius",
+    "Een droom van een groot beeld"
+   ],
+   "answer": 0,
+   "id": "daniel_9_mc1",
+   "passage": {
+    "chapter": 9,
+    "from": 2,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Daniël 9",
+   "scenes": [
+    {
+     "title": "Wij hebben gezondigd",
+     "ref": "Daniël 9:3-14",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Daniël vast en trekt rouwkleding aan. Hij prijst God, die trouw is aan zijn verbond, zijn afspraak met zijn volk."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 9,
+        "from": 5,
+        "to": 5
+       }
+      },
+      {
+       "k": "text",
+       "text": "Bij God, zegt hij, is gerechtigheid en vergeving. Bij het volk is schaamte."
+      },
+      {
+       "k": "text",
+       "text": "Hij zegt steeds wij. Hij zet zichzelf niet buiten de schuld van zijn volk."
+      },
+      {
+       "k": "ask",
+       "q": "Wat valt op in zijn gebed?",
+       "options": [
+        "Hij geeft alleen de koningen de schuld",
+        "Hij rekent zichzelf bij de schuldigen",
+        "Hij vindt dat het volk onschuldig is"
+       ],
+       "answer": 1,
+       "reply": "Hoewel hij trouw was, bidt hij als een van hen."
+      }
+     ]
+    },
+    {
+     "title": "Op uw barmhartigheid",
+     "ref": "Daniël 9:15-19",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Daniël herinnert aan de uittocht uit Egypte en vraagt om Jeruzalem."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 9,
+        "from": 18,
+        "to": 18
+       }
+      },
+      {
+       "k": "text",
+       "text": "Hij beroept zich niet op eigen goedheid, maar op Gods grote barmhartigheid."
+      },
+      {
+       "k": "ask",
+       "q": "Waarop baseert Daniël zijn vraag om hulp?",
+       "options": [
+        "Op zijn eigen goede daden",
+        "Op de trouw van zijn volk",
+        "Op de barmhartigheid van God"
+       ],
+       "answer": 2,
+       "reply": "Hij weet dat het volk niets kan opeisen."
+      }
+     ]
+    },
+    {
+     "title": "Gabriël komt",
+     "ref": "Daniël 9:20-23",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Terwijl Daniël nog bidt, komt de engel Gabriël snel naar hem toe."
+      },
+      {
+       "k": "text",
+       "text": "Hij zegt dat Daniël zeer geliefd is, en dat hij nu inzicht krijgt."
+      }
+     ]
+    },
+    {
+     "title": "Zeventig weken",
+     "ref": "Daniël 9:24-27",
+     "icon": "calendar",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Gabriël spreekt over zeventig weken voor volk en stad. Ze hebben als doel zonde weg te nemen en blijvende gerechtigheid te brengen."
+      },
+      {
+       "k": "text",
+       "text": "Er is sprake van herbouw, van een gezalfde die wordt weggenomen, en van verwoesting."
+      },
+      {
+       "k": "text",
+       "text": "Hoe je deze weken telt, lezen christenen verschillend. Veel uitleggers denken dat een week voor zeven jaar staat."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "q": "Zet in de goede volgorde",
+   "items": [
+    "Daniël leest bij Jeremia",
+    "Hij belijdt de schuld van het volk",
+    "Gabriël komt tijdens het gebed",
+    "Gabriël spreekt over zeventig weken"
+   ],
+   "exp": "Zo loopt het hoofdstuk.",
+   "stage": "Gedachtegang",
+   "id": "daniel_9_volgorde1",
+   "passage": {
+    "chapter": 9,
+    "from": 2,
+    "to": 24
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees het gebed. Kijk wat Daniël over God zegt en wat over het volk.",
+   "passages": [
+    {
+     "chapter": 9,
+     "from": 4,
+     "to": 9
+    },
+    {
+     "chapter": 9,
+     "from": 17,
+     "to": 19
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wat doet Daniël met de belofte die hij leest?",
+   "exp": "Lezen leidt bij hem tot gebed (vers 2-3).",
+   "options": [
+    "Hij gaat erover bidden",
+    "Hij wacht stil tot het vanzelf gebeurt",
+    "Hij houdt haar geheim voor God"
+   ],
+   "answer": 0,
+   "id": "daniel_9_mc2",
+   "passage": {
+    "chapter": 9,
+    "from": 2,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wat noemt Daniël bij God, tegenover de schaamte van het volk?",
+   "exp": "Zie de verzen 7-9.",
+   "options": [
+    "Ongeduld en vergetelheid",
+    "Gerechtigheid en vergeving",
+    "Macht zonder medelijden"
+   ],
+   "answer": 1,
+   "id": "daniel_9_mc3",
+   "passage": {
+    "chapter": 9,
+    "from": 7,
+    "to": 9
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Waar of onwaar",
+   "q": "Het antwoord komt pas weken nadat Daniël klaar is met bidden.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Gabriël komt terwijl hij nog bidt (vers 21).",
+   "id": "daniel_9_mc4",
+   "passage": {
+    "chapter": 9,
+    "from": 20,
+    "to": 21
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "Jeremia",
+     "zeventig jaar"
+    ],
+    [
+     "Gabriël",
+     "zeventig weken"
+    ],
+    [
+     "Daniël",
+     "vasten en bidden"
+    ]
+   ],
+   "exp": "Zie de verzen 2, 3 en 24.",
+   "id": "daniel_9_koppel1",
+   "passage": {
+    "chapter": 9,
+    "from": 2,
+    "to": 24
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Jezus en de profeet Daniël",
+   "body": "Daniël spreekt over een verwoester en iets afschuwelijks bij het heiligdom. Jezus verwijst naar die woorden als Hij over komende nood spreekt. Wat Hij precies bedoelt, lezen christenen verschillend.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 24,
+     "from": 15,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Daniël zegt wij, ook al was hij trouw. Wanneer voel jij je mede verantwoordelijk voor iets van een groep?"
+  }
+ ]
+}

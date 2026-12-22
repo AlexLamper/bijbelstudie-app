@@ -1,0 +1,322 @@
+{
+ "title": "Verstaanbaar en in orde",
+ "chapter": 14,
+ "book": "1 Korinthe",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Als iedereen tegelijk wil",
+   "body": "Na het lied over de liefde wordt Paulus praktisch. In de samenkomst klonken talen die niemand begreep, en velen wilden aan het woord komen. Wat bouwt de gemeente op?",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Spreken in talen",
+     "value": "Spreken in woorden die anderen zonder uitleg niet verstaan"
+    },
+    {
+     "icon": "book",
+     "label": "Profeteren",
+     "value": "Verstaanbaar namens God spreken, tot opbouw en troost"
+    },
+    {
+     "icon": "house",
+     "label": "Opbouwen",
+     "value": "Anderen sterker maken in geloof"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-corinthiers_14_context",
+   "kind": "Meerkeuze",
+   "q": "Wat betekent 'opbouwen' in dit hoofdstuk?",
+   "options": [
+    "Een nieuw gebouw voor de gemeente zetten",
+    "Anderen sterker maken in hun geloof",
+    "Zo hard mogelijk spreken in de dienst"
+   ],
+   "answer": 1,
+   "exp": "Daaraan toetst Paulus alles wat in de samenkomst gebeurt.",
+   "passage": {
+    "chapter": 14,
+    "from": 3,
+    "to": 4
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door 1 Korinthe 14",
+   "scenes": [
+    {
+     "title": "Profetie en talen",
+     "ref": "1 Korinthe 14:1-12",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wie in een vreemde taal spreekt, spreekt tot God; niemand verstaat het. Wie profeteert, bouwt, spoort aan en troost mensen."
+      },
+      {
+       "k": "text",
+       "text": "Denk aan een trompet die een onduidelijk signaal geeft: wie maakt zich dan klaar?"
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 14,
+        "from": 12,
+        "to": 12
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waarom stelt Paulus profetie hier boven talen?",
+       "options": [
+        "Anderen kunnen het verstaan en groeien ervan",
+        "Het klinkt indrukwekkender dan talen",
+        "Alleen mannen kunnen profeteren"
+       ],
+       "answer": 0,
+       "reply": "Verstaanbaarheid dient de gemeente."
+      }
+     ]
+    },
+    {
+     "title": "Met geest en verstand",
+     "ref": "1 Korinthe 14:13-19",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wie in talen spreekt, moet bidden om uitleg. Paulus wil bidden en zingen met geest én verstand."
+      },
+      {
+       "k": "text",
+       "text": "Hij spreekt zelf veel in talen, zegt hij. Toch zegt hij in de gemeente liever vijf woorden die anderen iets leren."
+      }
+     ]
+    },
+    {
+     "title": "Wat ziet een bezoeker?",
+     "ref": "1 Korinthe 14:20-25",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Stel dat een buitenstaander binnenkomt en iedereen spreekt in talen. Dan denkt hij dat jullie buiten zinnen zijn."
+      },
+      {
+       "k": "text",
+       "text": "Hoort hij verstaanbare profetie, dan wordt zijn hart geraakt."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 14,
+        "from": 25,
+        "to": 25
+       }
+      }
+     ]
+    },
+    {
+     "title": "Ieder op zijn beurt",
+     "ref": "1 Korinthe 14:26-33",
+     "icon": "calendar",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ieder heeft iets: een lied, onderwijs, een openbaring. Laat alles opbouwen."
+      },
+      {
+       "k": "text",
+       "text": "Hooguit drie spreken in talen, na elkaar en met uitleg. Ook profeten spreken om de beurt."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 14,
+        "from": 33,
+        "to": 33
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat moet iemand die in talen spreekt doen als er geen uitlegger is?",
+       "options": [
+        "Harder spreken dan de anderen",
+        "Zwijgen in de samenkomst",
+        "De dienst meteen beëindigen"
+       ],
+       "answer": 1,
+       "reply": "Hij kan dan voor zichzelf tot God spreken."
+      }
+     ]
+    },
+    {
+     "title": "Zwijgen en orde",
+     "ref": "1 Korinthe 14:34-40",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Paulus schrijft ook dat vrouwen in de samenkomsten moeten zwijgen. In hoofdstuk 11 noemde hij vrouwen die bidden en profeteren."
+      },
+      {
+       "k": "text",
+       "text": "Christenen leggen dit verschillend uit en toepassen het verschillend. Hij sluit af: alles moet netjes en in orde gebeuren."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-1-corinthiers_14_volgorde",
+   "q": "Zet de gedachtegang in de goede volgorde",
+   "items": [
+    "Verstaanbare woorden bouwen anderen op",
+    "Bid met geest en verstand",
+    "Een bezoeker moet het kunnen begrijpen",
+    "Laat ieder op zijn beurt spreken"
+   ],
+   "exp": "Van opbouwen gaat Paulus naar orde in de samenkomst.",
+   "passage": {
+    "chapter": 14,
+    "from": 1,
+    "to": 40
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek hoe vaak het om begrijpen en opbouwen gaat.",
+   "passages": [
+    {
+     "chapter": 14,
+     "from": 1,
+     "to": 5
+    },
+    {
+     "chapter": 14,
+     "from": 26,
+     "to": 33
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_14_doel",
+   "kind": "Meerkeuze",
+   "q": "Aan welke maat toetst Paulus alles in de samenkomst?",
+   "options": [
+    "Of het bijzonder en zeldzaam is",
+    "Of de spreker er beroemd van wordt",
+    "Of het de gemeente opbouwt"
+   ],
+   "answer": 2,
+   "exp": "Dat herhaalt hij steeds.",
+   "passage": {
+    "chapter": 14,
+    "from": 12,
+    "to": 26
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_14_god",
+   "kind": "Meerkeuze",
+   "q": "Waarom hoort er orde te zijn?",
+   "options": [
+    "God is een God van vrede, niet van verwarring",
+    "De overheid stond alleen korte diensten toe",
+    "Paulus hield niet van zingen in de dienst"
+   ],
+   "answer": 0,
+   "exp": "De samenkomst past bij wie God is.",
+   "passage": {
+    "chapter": 14,
+    "from": 32,
+    "to": 33
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_14_verbod",
+   "kind": "Waar of onwaar",
+   "q": "Paulus verbiedt in dit hoofdstuk het spreken in talen helemaal.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij zegt dat men het niet moet verhinderen, maar het moet in orde gaan.",
+   "passage": {
+    "chapter": 14,
+    "from": 39,
+    "to": 40
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_14_koppel",
+   "pairs": [
+    [
+     "Spreken in talen",
+     "vraagt om uitleg"
+    ],
+    [
+     "Profeteren",
+     "bouwt op en troost"
+    ],
+    [
+     "Onduidelijke trompet",
+     "niemand maakt zich klaar"
+    ]
+   ],
+   "exp": "Zie de verzen 5, 3 en 8.",
+   "passage": {
+    "chapter": 14,
+    "from": 3,
+    "to": 13
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Talen op Pinksteren",
+   "body": "In Handelingen 2 spreken de leerlingen in andere talen, en bezoekers uit veel landen horen hun eigen taal. In Korinthe is er juist uitleg nodig. Hoe die twee zich verhouden, wordt verschillend uitgelegd.",
+   "passages": [
+    {
+     "book": "Handelingen",
+     "chapter": 2,
+     "from": 6,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wanneer voelde jij je buitengesloten omdat mensen taal gebruikten die je niet begreep? Wat had geholpen?"
+  }
+ ]
+}

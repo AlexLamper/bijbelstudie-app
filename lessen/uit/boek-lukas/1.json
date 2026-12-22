@@ -105,7 +105,7 @@
       },
       {
        "k": "text",
-       "text": "Johannes zal het volk klaarmaken voor de Heer. Maar Zacharias vraagt hoe hij dat zeker kan weten. Hij zal niet kunnen spreken tot het gebeurt."
+       "text": "Johannes zal het volk klaarmaken voor de Heer. Maar Zacharias vraagt hoe hij dat zeker kan weten. De engel zegt dat hij niet zal kunnen spreken tot het gebeurt, omdat hij hem niet gelooft."
       },
       {
        "k": "ask",
@@ -130,11 +130,11 @@
      "beats": [
       {
        "k": "text",
-       "text": "Zes maanden later komt Gabriël bij Maria, een jonge vrouw in Nazareth. Zij is verloofd met Jozef, uit het huis van David."
+       "text": "Elisabet wordt zwanger. Als zij zes maanden ver is, komt Gabriël bij Maria, een jonge vrouw in Nazareth. Zij is verloofd met Jozef, uit het huis van David."
       },
       {
        "k": "text",
-       "text": "Ze krijgt een zoon die Jezus moet heten. Hij wordt Zoon van de Allerhoogste genoemd en zijn koningschap heeft geen einde."
+       "text": "Ze krijgt een zoon die Jezus moet heten. Hij wordt Zoon van de Allerhoogste genoemd. God geeft Hem de troon van zijn voorvader David, en zijn koningschap heeft geen einde."
       },
       {
        "k": "text",
@@ -170,7 +170,7 @@
        "q": "Wat zingt Maria over God?",
        "options": [
         "Dat Hij vooral de rijken helpt",
-        "Dat Hij de verhoudingen omkeert ten gunste van de kleinen",
+        "Dat Hij machtigen neerhaalt en kleine mensen verhoogt",
         "Dat Hij alles laat zoals het was"
        ],
        "answer": 1,
@@ -224,6 +224,11 @@
    "stage": "Lezen",
    "wise": "Vergelijk de vraag van Zacharias met die van Maria. Ze lijken op elkaar. Wat klinkt er verschillend?",
    "passages": [
+    {
+     "chapter": 1,
+     "from": 18,
+     "to": 20
+    },
     {
      "chapter": 1,
      "from": 30,
@@ -299,22 +304,22 @@
    "pairs": [
     [
      "Zacharias",
-     "zwijgt tot de geboorte"
+     "kan een tijd niet spreken"
     ],
     [
      "Elisabet",
-     "noemt de naam Johannes"
+     "noemt Maria gezegend"
     ],
     [
      "Maria",
      "zingt over machtigen en kleinen"
     ]
    ],
-   "exp": "Drie mensen in het hoofdstuk (vers 20, 60 en 52).",
+   "exp": "Drie mensen in het hoofdstuk (vers 20, 42 en 52).",
    "passage": {
     "chapter": 1,
     "from": 20,
-    "to": 60
+    "to": 55
    }
   },
   {

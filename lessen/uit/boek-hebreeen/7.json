@@ -1,0 +1,32 @@
+{"title":"Een priester voor altijd","chapter":7,"book":"Hebreeën","steps":[
+ {"t":"info","stage":"Context","title":"Wie was Melchizedek","body":"Melchizedek duikt in Genesis 14 even op. Hij is koning van Salem en priester van God. Hij zegent Abraham. In Israël kwamen priesters uit de stam Levi. Jezus komt uit de stam Juda.","facts":[
+  {"icon":"crown","label":"Melchizedek","value":"Koning en priester tegelijk"},
+  {"icon":"family","label":"Levi","value":"De stam waaruit de priesters kwamen"},
+  {"icon":"grain","label":"Tienden","value":"Een tiende deel dat iemand afstaat"}]},
+ {"t":"mc","stage":"Context","id":"boek-hebreeen_7_context","kind":"Meerkeuze","q":"Uit welke stam kwamen de priesters in Israël?","options":["Uit de stam Juda","Uit de stam Levi","Uit de stam Benjamin"],"answer":1,"exp":"Priesters kwamen uit Levi. Daarom moet de schrijver uitleggen hoe Jezus, uit Juda, priester kan zijn.","passage":{"chapter":7,"from":13,"to":14}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Hebreeën 7","scenes":[
+  {"title":"Koning van vrede","ref":"Hebreeën 7:1-3","icon":"crown","place":"Salem","visual":"none","beats":[
+   {"k":"text","text":"Melchizedek ging Abraham tegemoet na een strijd en zegende hem. Abraham gaf hem een tiende van alles."},
+   {"k":"text","text":"Zijn naam betekent koning van gerechtigheid. Koning van Salem betekent koning van vrede."},
+   {"k":"text","text":"Genesis noemt geen vader, moeder, geboorte of dood. Zo lijkt hij op de Zoon van God: een priester die blijft."}]},
+  {"title":"Groter dan Levi","ref":"Hebreeën 7:4-10","icon":"family","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Abraham gaf hem tienden en werd door hem gezegend. Wie zegent, staat hoger dan wie gezegend wordt."},
+   {"k":"text","text":"Levi stamt van Abraham af. Je kunt dus zeggen, redeneert de schrijver, dat ook Levi via Abraham tienden gaf."},
+   {"k":"ask","q":"Wat wil de schrijver met deze redenering aantonen?","options":["Melchizedek staat hoger dan Levi's priesters","Abraham was zelf een priester uit Levi"],"answer":0,"reply":"Is Melchizedek meer dan Abraham, dan ook meer dan diens nakomelingen."}]},
+  {"title":"Een ander soort priester","ref":"Hebreeën 7:11-19","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Had het oude priesterschap alles voltooid, waarom kondigt God dan nog een andere priester aan?"},
+   {"k":"text","text":"Jezus komt uit Juda. Hij is geen priester door afkomst, maar door de kracht van een leven dat niet kapot kan."},
+   {"k":"verse","passage":{"chapter":7,"from":19,"to":19}},
+   {"k":"ask","q":"Waardoor is Jezus priester volgens dit stuk?","options":["Door zijn afkomst uit de stam Levi","Door zijn leven dat niet ophoudt"],"answer":1,"reply":"Niet een regel over afkomst, maar zijn blijvende leven is de grond."}]},
+  {"title":"Hij blijft en bidt","ref":"Hebreeën 7:20-28","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God zette Hem in met een eed. Andere priesters waren met velen, omdat zij stierven en vervangen moesten worden."},
+   {"k":"verse","passage":{"chapter":7,"from":24,"to":25}},
+   {"k":"text","text":"Zij offerden steeds weer, eerst voor zichzelf. Jezus is zonder zonde en offerde eens en voor altijd: zichzelf."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-hebreeen_7_volgorde","q":"Zet de redenering in de goede volgorde","items":["Melchizedek zegent Abraham","Daaruit blijkt dat hij hoger staat dan Levi","God kondigt een andere priester aan","Jezus blijft priester en bidt voor mensen"],"exp":"De schrijver begint bij het oude verhaal en komt uit bij wat Jezus nu doet.","passage":{"chapter":7,"from":1,"to":25}},
+ {"t":"read","stage":"Lezen","wise":"Dit is een pittig hoofdstuk. Lees het slot en tel hoe Jezus van andere priesters verschilt.","passages":[{"chapter":7,"from":22,"to":28}]},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_7_velen","kind":"Meerkeuze","q":"Waarom waren er in Israël veel priesters na elkaar?","options":["Omdat elke stam een eigen priester koos","Omdat zij door de dood niet konden blijven","Omdat het volk vaak van gedachten veranderde"],"answer":1,"exp":"Sterven maakte opvolging nodig. Jezus blijft, dus zijn priesterschap gaat niet over.","passage":{"chapter":7,"from":23,"to":24}},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_7_offer","kind":"Denkvraag","q":"Waarom hoeft Jezus niet elke dag te offeren?","options":["Omdat Hij zichzelf eens en voor altijd offerde","Omdat de priesters uit Levi dat voor Hem doen","Omdat zonde in zijn tijd niet meer voorkomt"],"answer":0,"exp":"Zijn offer is volledig. Bovendien had Hij voor eigen zonden niets te offeren.","passage":{"chapter":7,"from":26,"to":27}},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_7_bidt","kind":"Waar of onwaar","q":"Volgens dit hoofdstuk leeft Jezus om voor mensen te bidden.","options":["Waar","Onwaar"],"answer":0,"exp":"Daarom kan Hij volkomen redden wie door Hem tot God gaan.","passage":{"chapter":7,"from":25,"to":25}},
+ {"t":"match","stage":"Begrip","id":"boek-hebreeen_7_koppel","pairs":[["Melchizedek","koning van Salem die zegent"],["Abraham","geeft een tiende deel"],["Juda","de stam van de Heer Jezus"]],"exp":"Met deze drie bouwt de schrijver zijn bewijs op.","passage":{"chapter":7,"from":1,"to":14}},
+ {"t":"info","stage":"Verdieping","title":"Het korte verhaal","body":"In Genesis komt Melchizedek naar Abraham met brood en wijn. Hij is priester van God, de Allerhoogste. Daarna horen we niets meer over zijn leven.","passages":[{"book":"Genesis","chapter":14,"from":18,"to":20}]},
+ {"t":"reflect","stage":"Verdieping","q":"De schrijver zegt dat Jezus voor mensen bidt. Wat betekent het voor jou als iemand voor je bidt of aan je denkt?"}]}

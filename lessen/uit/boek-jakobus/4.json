@@ -1,0 +1,37 @@
+{"title":"Waar ruzie vandaan komt","chapter":4,"book":"Jakobus","steps":[
+ {"t":"info","stage":"Context","title":"Van vrede naar strijd","body":"Hoofdstuk 3 eindigde met vrede. Maar bij de lezers is er ruzie. Jakobus zoekt de oorzaak niet bij de ander, maar bij wat er in mensen zelf speelt.","facts":[
+  {"icon":"heart","label":"Begeerte","value":"Iets zo graag willen dat het je beheerst"},
+  {"icon":"people","label":"Hoogmoed","value":"Denken dat je jezelf wel redt, boven anderen"}]},
+ {"t":"outline","stage":"Context","title":"Het laatste deel begint","body":"Hoofdstuk 4 en 5 horen bij elkaar.","current":3,"parts":[
+  {"icon":"mountain","title":"Beproeving en wijsheid","range":"1","desc":"Volhouden en doen."},
+  {"icon":"people","title":"Aanzien en werken","range":"2","desc":"Geloof en daden."},
+  {"icon":"warning","title":"De tong","range":"3","desc":"De macht van woorden."},
+  {"icon":"pray","title":"Ruzie, rijkdom, gebed","range":"4-5","desc":"Conflicten, geduld en gebed."}]},
+ {"t":"mc","stage":"Context","id":"boek-jakobus_4_context","kind":"Meerkeuze","q":"Waar zoekt Jakobus de oorzaak van ruzie?","options":["Bij mensen van buiten de gemeente","Bij de verlangens in mensen zelf","Bij een gebrek aan goede regels"],"answer":1,"exp":"De strijd begint van binnen.","passage":{"chapter":4,"from":1,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jakobus 4","scenes":[
+  {"title":"Willen en niet krijgen","ref":"Jakobus 4:1-5","icon":"question","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Jullie willen iets, krijgen het niet en gaan vechten. Jullie bidden niet, of bidden verkeerd: alleen voor je eigen genot."},
+   {"k":"text","text":"Vriend zijn van de wereld, leven alsof God er niet toe doet, noemt Jakobus vijandschap met God."},
+   {"k":"ask","q":"Wanneer bidt iemand volgens dit stuk verkeerd?","options":["Als hij alleen zijn eigen lusten wil vullen","Als hij te weinig woorden gebruikt"],"answer":0,"reply":"Het gaat niet om de lengte, maar om waar het om draait."}]},
+  {"title":"Kom dichterbij","ref":"Jakobus 4:6-10","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Toch is er hoop: God geeft nog meer genade. Hij staat hoogmoedigen tegen, maar nederigen geeft Hij genade."},
+   {"k":"verse","passage":{"chapter":4,"from":7,"to":8}},
+   {"k":"text","text":"Jakobus roept op tot echte spijt. Wie zich klein maakt voor de Heer, zal door Hem omhooggeholpen worden."}]},
+  {"title":"Wie ben jij als rechter","ref":"Jakobus 4:11-12","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Spreek geen kwaad van elkaar. Wie zijn broeder veroordeelt, gaat als rechter boven de wet staan."},
+   {"k":"text","text":"Er is maar een Wetgever, die kan redden en ten onder laten gaan."},
+   {"k":"verse","passage":{"chapter":4,"from":12,"to":12}}]},
+  {"title":"Morgen","ref":"Jakobus 4:13-17","icon":"calendar","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Sommigen plannen: we gaan naar die stad, blijven een jaar, doen zaken en maken winst."},
+   {"k":"text","text":"Maar je weet niet wat morgen brengt. Je leven is als damp, even zichtbaar en dan weg."},
+   {"k":"verse","passage":{"chapter":4,"from":15,"to":15}},
+   {"k":"text","text":"Plannen mag, maar niet alsof jij alles in de hand hebt. En wie weet wat goed is en het niet doet, zondigt."},
+   {"k":"ask","q":"Wat wil Jakobus dat de handelaren erbij bedenken?","options":["Dat alles afhangt van wat de Heer wil","Dat reizen en zaken doen verboden is"],"answer":0,"reply":"Hij verbiedt het werk niet. Hij wijst de zelfverzekerde toon aan."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-jakobus_4_volgorde","q":"Zet de stappen van Jakobus in de goede volgorde","items":["Ruzie komt voort uit verlangens","God geeft genade aan wie nederig is","Veroordeel elkaar niet","Reken niet zelfverzekerd op morgen"],"exp":"Eerst de oorzaak, dan de weg terug en twee vormen van hoogmoed.","passage":{"chapter":4,"from":1,"to":17}},
+ {"t":"read","stage":"Lezen","wise":"In dit stuk staan veel korte opdrachten. Welke gaan over afstand en welke over dichtbij komen?","passages":[{"chapter":4,"from":6,"to":10},{"chapter":4,"from":13,"to":17}]},
+ {"t":"mc","stage":"Begrip","id":"boek-jakobus_4_damp","kind":"Meerkeuze","q":"Waarom vergelijkt Jakobus het leven met damp?","options":["Omdat het onzeker is en snel voorbij","Omdat het geen enkele waarde heeft","Omdat je er niets van kunt zien"],"answer":0,"exp":"Het beeld maakt bescheiden: morgen heb je niet in bezit.","passage":{"chapter":4,"from":14,"to":14}},
+ {"t":"mc","stage":"Begrip","id":"boek-jakobus_4_nederig","kind":"Waar of onwaar","q":"God geeft volgens Jakobus genade aan de hoogmoedigen.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij geeft genade aan de nederigen.","passage":{"chapter":4,"from":6,"to":6}},
+ {"t":"mc","stage":"Begrip","id":"boek-jakobus_4_nalaten","kind":"Denkvraag","q":"Wat noemt Jakobus ook zonde, naast iets verkeerds doen?","options":["Plannen maken voor het komende jaar","Het goede weten en het niet doen","Een lange reis maken voor zaken"],"answer":1,"exp":"Ook wat je laat liggen telt mee.","passage":{"chapter":4,"from":17,"to":17}},
+ {"t":"match","stage":"Begrip","id":"boek-jakobus_4_koppel","pairs":[["De duivel","weersta hem en hij vlucht"],["God","nader tot Hem en Hij nadert tot jou"],["Je broeder","spreek geen kwaad over hem"]],"exp":"Drie houdingen die Jakobus vraagt.","passage":{"chapter":4,"from":7,"to":11}},
+ {"t":"info","stage":"Verdieping","title":"Een oude spreuk","body":"De zin over hoogmoedigen en nederigen komt uit Spreuken 3. Petrus haalt hem in zijn eerste brief ook aan.","passages":[{"book":"Spreuken","chapter":3,"from":34,"to":34},{"book":"1 Petrus","chapter":5,"from":5,"to":5}]},
+ {"t":"reflect","stage":"Verdieping","q":"Welke plannen heb je voor de komende tijd, en hoe houd je ruimte voor het onverwachte?"}]}

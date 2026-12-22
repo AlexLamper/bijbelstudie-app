@@ -1,0 +1,38 @@
+{"title":"Liefde als doel","chapter":1,"book":"1 Timotheüs","steps":[
+ {"t":"info","stage":"Context","title":"Post voor een jonge leider","body":"Timotheüs is in Efeze achtergebleven met een lastige taak: sommigen brengen daar een andere leer. De brief geeft hem raad, voor de gemeente en voor zichzelf.","facts":[
+  {"icon":"pen","label":"Schrijver","value":"Paulus volgens de brief; veel uitleggers betwijfelen dat en denken aan een latere leerling"},
+  {"icon":"people","label":"Eerste lezer","value":"Timotheüs, medewerker van Paulus"},
+  {"icon":"calendar","label":"Tijd","value":"Waarschijnlijk 62-65 na Christus, of later"},
+  {"icon":"scroll","label":"Soort tekst","value":"Een brief met onderwijs en praktische regels"}]},
+ {"t":"outline","stage":"Context","title":"De opbouw van de brief","body":"Vier delen, van leer tot geld.","current":0,"parts":[
+  {"icon":"warning","title":"Tegen dwaalleer","range":"1","desc":"De opdracht aan Timotheüs en het verhaal van Paulus"},
+  {"icon":"people","title":"In de gemeente","range":"2-3","desc":"Gebed, mannen en vrouwen, leiders"},
+  {"icon":"heart","title":"Timotheüs zelf","range":"4-5","desc":"Oefening en omgang met groepen"},
+  {"icon":"grain","title":"Geld en tevredenheid","range":"6","desc":"Rijk zijn in goede daden"}]},
+ {"t":"mc","stage":"Context","id":"boek-1-timotheus_1_context","kind":"Meerkeuze","q":"Waarom moest Timotheüs in Efeze blijven?","options":["Om sommigen te zeggen geen andere leer te brengen","Om daar een huis te bouwen voor Paulus","Om de stad te besturen namens de keizer"],"answer":0,"exp":"Dat is zijn opdracht aan het begin van de brief.","passage":{"chapter":1,"from":3,"to":4}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 1 Timotheüs 1","scenes":[
+  {"title":"Verhalen zonder einde","ref":"1 Timotheüs 1:1-7","icon":"question","place":"Efeze","visual":"map","mapPlaces":["Macedonië"],"beats":[
+   {"k":"text","text":"Sommigen houden zich bezig met verzinsels en eindeloze geslachtslijsten. Dat geeft vooral discussie en bouwt het geloof niet op."},
+   {"k":"verse","passage":{"chapter":1,"from":5,"to":5}},
+   {"k":"text","text":"Het doel van het onderwijs is dus liefde. Sommigen willen leraar van de wet zijn, maar snappen niet wat zij zelf beweren."},
+   {"k":"ask","q":"Wat is volgens de brief het doel van het onderwijs?","options":["Liefde uit een zuiver hart","Winnen van elke discussie"],"answer":0,"reply":"Goed onderwijs is te herkennen aan wat het voortbrengt: liefde, een goed geweten en echt geloof."}]},
+  {"title":"Waar de wet voor dient","ref":"1 Timotheüs 1:8-11","icon":"scroll","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De wet van God is goed, als je haar goed gebruikt. Zij is er om kwaad aan te wijzen en te begrenzen."},
+   {"k":"text","text":"Paulus noemt een lijst met kwaad, zoals moord, mensenroof, liegen en seksuele zonden. Dat gaat allemaal in tegen de gezonde leer."}]},
+  {"title":"Van vervolger tot dienaar","ref":"1 Timotheüs 1:12-17","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan wordt het persoonlijk. Paulus sprak vroeger kwaad en vervolgde gelovigen. Toch kreeg hij genade en een taak."},
+   {"k":"verse","passage":{"chapter":1,"from":15,"to":15}},
+   {"k":"text","text":"Hij noemt zichzelf de grootste zondaar. Zijn leven is een voorbeeld: als hij genade kreeg, kan een ander dat ook."},
+   {"k":"ask","q":"Waarom vertelt Paulus over zijn verleden?","options":["Om Gods geduld met zondaars te laten zien","Om te bewijzen dat hij beter is dan anderen"],"answer":0,"reply":"Zijn verhaal eindigt niet bij hemzelf, maar in lof aan God."}]},
+  {"title":"De goede strijd","ref":"1 Timotheüs 1:18-20","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Timotheüs moet de goede strijd voeren en daarbij geloof en een goed geweten vasthouden."},
+   {"k":"text","text":"Sommigen lieten dat los en leden schipbreuk in het geloof. Paulus noemt Hymeneüs en Alexander."},
+   {"k":"text","text":"Hij zette hen buiten, in zijn woorden: aan de satan overgegeven, met als doel dat zij leren niet meer te lasteren."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-1-timotheus_1_volgorde","q":"Zet de stappen van het hoofdstuk in de goede volgorde","items":["De opdracht tegen een andere leer","Het goede gebruik van de wet","Het verhaal van Paulus zelf","De oproep tot de goede strijd"],"exp":"Van het probleem naar de wet, dan naar genade, en terug naar Timotheüs.","passage":{"chapter":1,"from":3,"to":19}},
+ {"t":"read","stage":"Lezen","wise":"Lees hoe Paulus over zichzelf schrijft. Hij verzwijgt niets en eindigt toch met een loflied.","passages":[{"chapter":1,"from":12,"to":17}]},
+ {"t":"mc","stage":"Begrip","id":"boek-1-timotheus_1_wet","kind":"Meerkeuze","q":"Wat zegt de brief over de wet?","options":["Zij is slecht en moet verdwijnen","Zij is goed als je haar juist gebruikt","Zij is alleen bedoeld voor leraren"],"answer":1,"exp":"Het probleem zit niet in de wet, maar in wie haar verkeerd gebruikt.","passage":{"chapter":1,"from":7,"to":9}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-timotheus_1_genade","kind":"Waar of onwaar","q":"Paulus zegt dat hij genade kreeg omdat hij altijd al een goed mens was.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij was een vervolger. Wat hij kreeg, was barmhartigheid.","passage":{"chapter":1,"from":13,"to":14}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-timotheus_1_zondaars","kind":"Meerkeuze","q":"Waarvoor kwam Christus Jezus in de wereld, volgens dit hoofdstuk?","options":["Om goede mensen te belonen","Om lange geslachtslijsten uit te leggen","Om zondaars te redden"],"answer":2,"exp":"Paulus noemt dit een betrouwbaar woord dat ieder mag aannemen.","passage":{"chapter":1,"from":15,"to":15}},
+ {"t":"match","stage":"Begrip","id":"boek-1-timotheus_1_koppel","pairs":[["Verzinsels","geven vooral discussie"],["Het doel","liefde uit een zuiver hart"],["Schipbreuk","geloof en geweten loslaten"]],"exp":"Verzen 4, 5 en 19.","passage":{"chapter":1,"from":4,"to":19}},
+ {"t":"info","stage":"Verdieping","title":"Saulus","body":"Handelingen vertelt hoe Paulus, toen Saulus genoemd, gelovigen liet opsluiten, tot Jezus hem op de weg naar Damascus aansprak. Die geschiedenis ligt achter wat hij hier over genade schrijft.","passages":[{"book":"Handelingen","chapter":9,"from":1,"to":5}]},
+ {"t":"reflect","stage":"Verdieping","q":"Onderwijs is volgens dit hoofdstuk bedoeld om liefde te laten groeien. Aan welk gesprek of welke les heb jij dat gemerkt, of juist niet?"}]}

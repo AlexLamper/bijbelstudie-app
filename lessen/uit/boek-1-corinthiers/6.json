@@ -1,0 +1,300 @@
+{
+ "title": "Rechtszaken en je lichaam",
+ "chapter": 6,
+ "book": "1 Korinthe",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Twee nieuwe kwesties",
+   "body": "Gemeenteleden slepen elkaar voor de rechter. En sommigen denken dat het niet uitmaakt wat je met je lichaam doet. Paulus gaat op beide in.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Rechtbank",
+     "value": "De rechters van de stad, buiten de gemeente"
+    },
+    {
+     "icon": "heart",
+     "label": "Lichaam",
+     "value": "Bij Paulus geen bijzaak, het hoort bij de Heer"
+    },
+    {
+     "icon": "question",
+     "label": "Slogan",
+     "value": "'Alles mag mij': waarschijnlijk een leus uit Korinthe"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-corinthiers_6_context",
+   "kind": "Meerkeuze",
+   "q": "Wat bedoelen uitleggers met de 'slogan' in dit hoofdstuk?",
+   "options": [
+    "Een gebod dat Mozes aan het volk gaf",
+    "Een lied dat in de tempel gezongen werd",
+    "Een leus die sommigen in Korinthe gebruikten"
+   ],
+   "answer": 2,
+   "exp": "Paulus herhaalt de leus en zet er een grens naast.",
+   "passage": {
+    "chapter": 6,
+    "from": 12,
+    "to": 13
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door 1 Korinthe 6",
+   "scenes": [
+    {
+     "title": "Ruzie voor de rechter",
+     "ref": "1 Korinthe 6:1-8",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Heeft iemand iets tegen een broeder, dan gaat hij naar de rechter buiten de gemeente. Paulus noemt dat een schande."
+      },
+      {
+       "k": "text",
+       "text": "Is er dan niemand wijs genoeg om te bemiddelen? Gelovigen zullen zelfs oordelen over de wereld."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 6,
+        "from": 7,
+        "to": 7
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat vindt Paulus beter dan een rechtszaak tegen elkaar?",
+       "options": [
+        "Liever zelf onrecht verdragen",
+        "Net zo lang doorgaan tot je wint",
+        "De ander uit de stad laten jagen"
+       ],
+       "answer": 0,
+       "reply": "De ruzie zelf is al een nederlaag."
+      }
+     ]
+    },
+    {
+     "title": "Zo waren sommigen",
+     "ref": "1 Korinthe 6:9-11",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Paulus noemt een rij van gedrag dat niet past bij Gods Koninkrijk, onder meer diefstal, hebzucht, dronkenschap, laster en seksuele zonden. Over sommige woorden wordt nu verschillend gedacht."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 6,
+        "from": 11,
+        "to": 11
+       }
+      },
+      {
+       "k": "text",
+       "text": "Er is verandering: zij zijn gewassen, apart gezet en gerechtvaardigd."
+      }
+     ]
+    },
+    {
+     "title": "Mag alles?",
+     "ref": "1 Korinthe 6:12-17",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Alles mag mij, maar niet alles is nuttig. En ik wil door niets beheerst worden."
+      },
+      {
+       "k": "text",
+       "text": "Sommigen vonden seks met een prostituee net zo gewoon als eten. Paulus zegt nee: je lichaam hoort bij Christus."
+      },
+      {
+       "k": "ask",
+       "q": "Welke vraag stelt Paulus bij vrijheid?",
+       "options": [
+        "Doen de andere mensen in de stad het ook?",
+        "Is het nuttig en krijgt het geen macht over mij?",
+        "Kan ik het doen zonder dat iemand het ziet?"
+       ],
+       "answer": 1,
+       "reply": "Vrijheid die je tot slaaf maakt, is geen vrijheid."
+      }
+     ]
+    },
+    {
+     "title": "Een tempel",
+     "ref": "1 Korinthe 6:18-20",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Vlucht voor hoererij, seksuele omgang buiten de goede band."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 6,
+        "from": 19,
+        "to": 20
+       }
+      },
+      {
+       "k": "text",
+       "text": "Duur gekocht: Christus heeft een prijs betaald. Eer God daarom met je lichaam."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-1-corinthiers_6_volgorde",
+   "q": "Zet de gedachtegang in de goede volgorde",
+   "items": [
+    "Geen rechtszaken onder broeders",
+    "Jullie zijn gewassen en veranderd",
+    "Niet alles wat mag, is nuttig",
+    "Je lichaam is een tempel van de Geest"
+   ],
+   "exp": "Van de ruzie gaat Paulus naar het nieuwe leven en het lichaam.",
+   "passage": {
+    "chapter": 6,
+    "from": 1,
+    "to": 20
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op de vraag 'Weten jullie niet'. Hoe vaak kom je haar tegen?",
+   "passages": [
+    {
+     "chapter": 6,
+     "from": 12,
+     "to": 20
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_6_tempel",
+   "kind": "Meerkeuze",
+   "q": "Waarom maakt het volgens Paulus uit wat je met je lichaam doet?",
+   "options": [
+    "De Heilige Geest woont erin",
+    "Het lichaam bestaat alleen voor het eten",
+    "De rechters van de stad letten erop"
+   ],
+   "answer": 0,
+   "exp": "Daarom is je lichaam niet zomaar van jezelf.",
+   "passage": {
+    "chapter": 6,
+    "from": 19,
+    "to": 20
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_6_rechter",
+   "kind": "Meerkeuze",
+   "q": "Waarom schaamt Paulus zich voor de rechtszaken?",
+   "options": [
+    "De gemeente verliest elke zaak die zij begint",
+    "De rechters zijn zelf leden van de gemeente",
+    "Broeders vechten elkaar uit voor ongelovigen"
+   ],
+   "answer": 2,
+   "exp": "De gemeente zou dit zelf moeten kunnen oplossen.",
+   "passage": {
+    "chapter": 6,
+    "from": 5,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_6_veranderd",
+   "kind": "Waar of onwaar",
+   "q": "Paulus zegt dat mensen niet kunnen veranderen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Van sommige lezers zegt hij dat zij anders geworden zijn.",
+   "passage": {
+    "chapter": 6,
+    "from": 11,
+    "to": 11
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_6_koppel",
+   "pairs": [
+    [
+     "Rechtszaken",
+     "beter onrecht lijden"
+    ],
+    [
+     "Vrijheid",
+     "niet alles is nuttig"
+    ],
+    [
+     "Lichaam",
+     "tempel van de Geest"
+    ]
+   ],
+   "exp": "Zie de verzen 7, 12 en 19.",
+   "passage": {
+    "chapter": 6,
+    "from": 7,
+    "to": 19
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Gekocht",
+   "body": "Het beeld van gekocht worden kende iedereen in een stad met slavenmarkten. Petrus gebruikt een verwant beeld: gelovigen zijn vrijgekocht, niet met zilver of goud, maar met het bloed van Christus.",
+   "passages": [
+    {
+     "book": "1 Petrus",
+     "chapter": 1,
+     "from": 18,
+     "to": 19
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "'Het mag' is niet hetzelfde als 'het is goed voor mij'. Waar merk jij dat verschil in je eigen leven?"
+  }
+ ]
+}

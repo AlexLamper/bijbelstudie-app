@@ -1,0 +1,338 @@
+{
+ "title": "Vallen en weer opstaan",
+ "chapter": 24,
+ "book": "Spreuken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Slot van de woorden der wijzen",
+   "body": "Dit hoofdstuk gaat over bouwen met wijsheid, moed tonen voor anderen en niet leedvermakelijk zijn. Aan het eind volgt een wandeling langs een akker.",
+   "facts": [
+    {
+     "icon": "house",
+     "label": "Bouwen",
+     "value": "Beeld voor een leven opbouwen"
+    },
+    {
+     "icon": "cross",
+     "label": "Zevenmaal",
+     "value": "Een manier om te zeggen: steeds weer"
+    },
+    {
+     "icon": "grain",
+     "label": "Akker",
+     "value": "Een verwaarloosd veld levert geen eten op"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-spreuken_24_context",
+   "kind": "Meerkeuze",
+   "q": "Wat betekent zevenmaal vallen hier vooral?",
+   "options": [
+    "Telkens opnieuw in moeilijkheden komen",
+    "Elke zevende dag een fout maken",
+    "Precies zeven keer struikelen en niet vaker"
+   ],
+   "answer": 0,
+   "exp": "Het getal drukt herhaling en volheid uit.",
+   "passage": {
+    "chapter": 24,
+    "from": 16,
+    "to": 16
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Spreuken 24",
+   "scenes": [
+    {
+     "title": "Een huis van wijsheid",
+     "ref": "Spreuken 24:3-7",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 24,
+        "from": 3,
+        "to": 4
+       }
+      },
+      {
+       "k": "text",
+       "text": "Een leven bouw je niet met kracht alleen. Inzicht maakt iemand echt sterk, en goede raad helpt in de strijd."
+      }
+     ]
+    },
+    {
+     "title": "Niet wegkijken",
+     "ref": "Spreuken 24:10-12",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Als het spannend wordt, blijkt hoe sterk je bent."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 24,
+        "from": 11,
+        "to": 11
+       }
+      },
+      {
+       "k": "text",
+       "text": "Zien dat mensen naar de dood worden gebracht en niets doen, is niet goed."
+      },
+      {
+       "k": "text",
+       "text": "Zeggen dat je van niets wist, helpt niet: God kent het hart."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom helpt het niet te zeggen: wij wisten het niet?",
+       "options": [
+        "Buren kunnen het altijd bewijzen",
+        "God kijkt in het hart en weet het",
+        "De wet straft alleen wie wegloopt"
+       ],
+       "answer": 1,
+       "reply": "Hij beoordeelt ieder naar wat hij doet (24:12)."
+      }
+     ]
+    },
+    {
+     "title": "Opstaan",
+     "ref": "Spreuken 24:13-18",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Kennis van wijsheid is als honing: goed en zoet, met toekomst."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 24,
+        "from": 16,
+        "to": 16
+       }
+      },
+      {
+       "k": "text",
+       "text": "Vallen hoort er soms bij. Het verschil is dat de rechtvaardige weer overeind komt."
+      },
+      {
+       "k": "text",
+       "text": "Daarna: wees niet blij als je vijand onderuitgaat. God ziet dat met afkeuring."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet de rechtvaardige als hij valt?",
+       "options": [
+        "Hij geeft een ander de schuld",
+        "Hij blijft liggen wachten",
+        "Hij staat weer op"
+       ],
+       "answer": 2,
+       "reply": "Niet foutloos zijn, maar niet blijven liggen."
+      }
+     ]
+    },
+    {
+     "title": "Eerlijk oordelen",
+     "ref": "Spreuken 24:23-29",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Weer worden spreuken van wijzen toegevoegd. In een rechtszaak mag je niet partijdig zijn."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 24,
+        "from": 26,
+        "to": 26
+       }
+      },
+      {
+       "k": "text",
+       "text": "Een eerlijk antwoord is een teken van echte vriendschap."
+      },
+      {
+       "k": "text",
+       "text": "Zorg eerst dat je werk op het land klaar is, bouw dan je huis. En neem geen wraak."
+      }
+     ]
+    },
+    {
+     "title": "De akker van de luiaard",
+     "ref": "Spreuken 24:30-34",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De leraar vertelt wat hij zag toen hij langs een veld liep."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 24,
+        "from": 31,
+        "to": 31
+       }
+      },
+      {
+       "k": "text",
+       "text": "Hij keek niet alleen, hij trok er een les uit: steeds nog even slapen brengt armoede."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees vers 30-34 en stel je het veld voor. Wat had de eigenaar eerder kunnen doen?",
+   "passages": [
+    {
+     "chapter": 24,
+     "from": 3,
+     "to": 6
+    },
+    {
+     "chapter": 24,
+     "from": 10,
+     "to": 18
+    },
+    {
+     "chapter": 24,
+     "from": 30,
+     "to": 34
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_24_vijand",
+   "kind": "Meerkeuze",
+   "q": "Hoe moet je volgens vers 17 reageren als je vijand valt?",
+   "options": [
+    "Er niet blij om zijn",
+    "Het met vrienden vieren",
+    "Hem nog een duw geven"
+   ],
+   "answer": 0,
+   "exp": "Leedvermaak past niet bij wie God vreest.",
+   "passage": {
+    "chapter": 24,
+    "from": 17,
+    "to": 18
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_24_moed",
+   "kind": "Waar of onwaar",
+   "q": "Vers 11 roept op om mensen in doodsgevaar te helpen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Wegkijken is geen uitweg; God weet wat iemand weet.",
+   "passage": {
+    "chapter": 24,
+    "from": 11,
+    "to": 12
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_24_denk",
+   "kind": "Denkvraag",
+   "q": "Je bent opnieuw teruggevallen in een slechte gewoonte. Welke gedachte uit dit hoofdstuk geeft moed?",
+   "options": [
+    "Vallen is alleen iets van goddelozen",
+    "Na een val kun je weer opstaan",
+    "Wie eenmaal valt, is voorgoed verloren"
+   ],
+   "answer": 1,
+   "exp": "Vers 16 rekent met vallen en met weer opstaan.",
+   "passage": {
+    "chapter": 24,
+    "from": 16,
+    "to": 16
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-spreuken_24_koppel",
+   "pairs": [
+    [
+     "Met wijsheid",
+     "wordt een huis gebouwd"
+    ],
+    [
+     "Een eerlijk antwoord",
+     "is als een kus"
+    ],
+    [
+     "De akker van de luiaard",
+     "staat vol onkruid"
+    ]
+   ],
+   "exp": "Vers 3, 26 en 31.",
+   "passage": {
+    "chapter": 24,
+    "from": 3,
+    "to": 31
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Heb je vijand lief",
+   "body": "Niet juichen om de val van een vijand is al een grote stap. Jezus gaat nog verder: Hij vraagt zijn volgelingen hun vijanden lief te hebben en voor hen te bidden.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 5,
+     "from": 44,
+     "to": 44
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wat helpt jou om weer op te staan na een tegenslag?"
+  }
+ ]
+}

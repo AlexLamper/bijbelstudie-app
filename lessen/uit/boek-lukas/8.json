@@ -59,7 +59,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Jezus vertelt over zaad dat op de weg, op rots, tussen dorens en in goede aarde valt. Alleen in goede aarde komt een rijke oogst."
+       "text": "Jezus vertelt over zaad dat op de weg, op rots, tussen doornen en in goede aarde valt. Alleen in goede aarde komt een rijke oogst."
       },
       {
        "k": "text",
@@ -141,7 +141,7 @@
       },
       {
        "k": "text",
-       "text": "Zij geneest meteen. Jezus noemt haar dochter en zegt dat haar geloof haar heeft gered."
+       "text": "Zij geneest meteen. Jezus vraagt wie Hem heeft aangeraakt. Bevend komt ze naar voren en vertelt het voor alle mensen. Jezus noemt haar dochter, zegt dat haar geloof haar heeft gered en dat ze in vrede mag gaan."
       },
       {
        "k": "text",
@@ -183,7 +183,7 @@
   {
    "t": "read",
    "stage": "Lezen",
-   "wise": "Let in elk verhaal op het woord bang of geloof. Wie is er bang, en waarvoor?",
+   "wise": "Let in beide stukken op angst en geloof. Wie is er bang, en waarvoor?",
    "passages": [
     {
      "chapter": 8,
@@ -238,15 +238,15 @@
    "t": "mc",
    "stage": "Begrip",
    "id": "boek-lukas_8_vrouw",
-   "kind": "Denkvraag",
-   "q": "Waarom is het belangrijk dat de vrouw toch tevoorschijn komt?",
+   "kind": "Meerkeuze",
+   "q": "Wat krijgt de vrouw te horen als zij naar voren is gekomen?",
    "options": [
-    "Zij hoort hardop dat zij erbij hoort en in vrede mag gaan",
-    "Zij moet betalen voor de genezing",
-    "Zij moet bewijzen dat Petrus gelijk had"
+    "Dat haar geloof haar gered heeft en zij in vrede mag gaan",
+    "Dat zij niemand had mogen aanraken",
+    "Dat zij eerst naar een priester moet"
    ],
    "answer": 0,
-   "exp": "Jezus spreekt haar persoonlijk aan als dochter, voor iedereen (8:48).",
+   "exp": "Jezus noemt haar dochter en stuurt haar in vrede weg (8:48).",
    "passage": {
     "chapter": 8,
     "from": 47,

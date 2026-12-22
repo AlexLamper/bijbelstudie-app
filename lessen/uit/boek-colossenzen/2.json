@@ -1,0 +1,41 @@
+{"title":"In Hem ontbreekt niets","chapter":2,"book":"Kolossenzen","steps":[
+ {"t":"info","stage":"Context","title":"Mooie praatjes","body":"In hoofdstuk 1 zong de brief over de grootheid van Christus. Nu komt het gevaar in beeld. Sommigen zeggen dat je meer nodig hebt: regels over eten, speciale dagen en een bijzondere omgang met engelen.","facts":[
+  {"icon":"question","label":"Filosofie","value":"Hier: slim klinkende ideeën die op mensen rusten en niet op Christus"},
+  {"icon":"calendar","label":"Sabbat","value":"De wekelijkse rustdag van het Joodse volk"},
+  {"icon":"people","label":"Laodicea","value":"Een stad vlak bij Kolosse; ook voor haar gelovigen zet Paulus zich in"}]},
+ {"t":"outline","stage":"Context","title":"Het tweede deel","body":"Na het loflied volgt de waarschuwing.","current":1,"parts":[
+  {"icon":"crown","title":"De grootheid van Christus","range":"1","desc":"Wie Christus is"},
+  {"icon":"warning","title":"Tegen verkeerde leer","range":"2","desc":"In Christus ontbreekt er niets"},
+  {"icon":"heart","title":"Het nieuwe leven","range":"3","desc":"Afleggen en aantrekken"},
+  {"icon":"hand","title":"Slot","range":"4","desc":"Gebed en groeten"}]},
+ {"t":"mc","stage":"Context","id":"boek-colossenzen_2_context","kind":"Meerkeuze","q":"Welk gevaar ziet de schrijver voor de gemeente?","options":["Dat zij te arm wordt om anderen te helpen","Dat zij uit de stad Kolosse wordt weggejaagd","Dat mensen zeggen dat er meer nodig is dan Christus"],"answer":2,"exp":"Er klinken extra eisen en ideeën, naast Christus.","passage":{"chapter":2,"from":4,"to":8}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Kolossenzen 2","scenes":[
+  {"title":"Geworteld blijven","ref":"Kolossenzen 2:1-8","icon":"grain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Paulus zet zich in voor mensen die hij niet eens ontmoet heeft. Hij wil dat zij bemoedigd worden en in liefde bij elkaar blijven."},
+   {"k":"verse","passage":{"chapter":2,"from":6,"to":7}},
+   {"k":"text","text":"Denk aan een boom en aan een huis: wortels in de grond en een stevig fundament. Zo mogen de lezers vast in Christus staan."},
+   {"k":"text","text":"Daarom: pas op dat niemand je meesleept met ideeën die van mensen komen."},
+   {"k":"ask","q":"Waarmee vergelijkt Paulus het leven in Christus?","options":["Met iets dat wortels heeft en opgebouwd wordt","Met een wedstrijd die je alleen moet winnen"],"answer":0,"reply":"Geworteld en opgebouwd: het gaat om stevig staan en groeien."}]},
+  {"title":"Levend met Christus","ref":"Kolossenzen 2:9-15","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"text","text":"In Christus woont God in zijn volheid. Wie bij Hem hoort, komt dus niets tekort."},
+   {"k":"text","text":"Paulus spreekt over besnijdenis, het Joodse teken van het verbond. De lezers hebben een besnijdenis die niet met handen gedaan is. Hij noemt ook de doop: met Christus begraven en opgewekt."},
+   {"k":"text","text":"Er was een soort schuldbrief die tegen ons was. God heeft die weggedaan."},
+   {"k":"verse","passage":{"chapter":2,"from":14,"to":15}},
+   {"k":"ask","q":"Wat gebeurt er volgens Paulus met de schuld die tegen ons was?","options":["Die moet ieder zelf afbetalen","Die wordt aan het kruis genageld"],"answer":1,"reply":"God neemt haar weg. Ook de vijandige machten zijn overwonnen."}]},
+  {"title":"Laat je niet veroordelen","ref":"Kolossenzen 2:16-19","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Niemand mag hen veroordelen om eten, drinken, feesten of sabbat. Die dingen waren een schaduw; het echte is Christus."},
+   {"k":"text","text":"Een schaduw laat zien dat er iemand aankomt. Als die persoon voor je staat, kijk je niet meer naar de grond."},
+   {"k":"text","text":"Ook mensen die opscheppen over visioenen en engelen dienen, houden zich niet aan het hoofd: Christus."}]},
+  {"title":"Niet raken, niet proeven","ref":"Kolossenzen 2:20-23","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Tot slot de verboden: raak niet aan, proef niet. Het zijn regels van mensen over dingen die weer vergaan."},
+   {"k":"verse","passage":{"chapter":2,"from":23,"to":23}},
+   {"k":"text","text":"Het lijkt wijs en streng. Toch verandert het een mens van binnen niet."},
+   {"k":"ask","q":"Wat is volgens Paulus het probleem met die strenge regels?","options":["Ze lijken wijs, maar helpen niet echt","Ze zijn veel te makkelijk vol te houden"],"answer":0,"reply":"De buitenkant is indrukwekkend, maar het helpt niet tegen verkeerde verlangens."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-colossenzen_2_volgorde","q":"Zet de redenering in de goede volgorde","items":["Blijf geworteld in Christus","In Hem ben je compleet en vergeven","Laat niemand je veroordelen om eten of dagen","Regels van mensen veranderen je niet"],"exp":"Eerst de basis, dan wat je in Christus hebt, en daarna de gevolgen voor de extra regels.","passage":{"chapter":2,"from":6,"to":23}},
+ {"t":"read","stage":"Lezen","wise":"Let op de kleine woorden 'in Hem' en 'met Hem'. Zij laten zien waar Paulus alles op bouwt.","passages":[{"chapter":2,"from":6,"to":15}]},
+ {"t":"mc","stage":"Begrip","id":"boek-colossenzen_2_schaduw","kind":"Meerkeuze","q":"Waarom noemt Paulus feesten en spijsregels een schaduw?","options":["Omdat ze altijd in het donker gehouden werden","Omdat ze vooruitwezen naar Christus","Omdat ze door engelen waren bedacht"],"answer":1,"exp":"Een schaduw wijst naar iets echts. Dat echte is volgens Paulus Christus.","passage":{"chapter":2,"from":16,"to":17}},
+ {"t":"mc","stage":"Begrip","id":"boek-colossenzen_2_streng","kind":"Denkvraag","q":"Past dit bij het hoofdstuk: hoe strenger de regel, hoe dichter bij God?","options":["Nee, strengheid kan wijs lijken en toch niet helpen","Ja, want Paulus vraagt om steeds strengere regels","Ja, als de regels over eten en drinken gaan"],"answer":0,"exp":"Paulus zegt dat zulke strengheid indruk maakt, maar niet werkt.","passage":{"chapter":2,"from":20,"to":23}},
+ {"t":"mc","stage":"Begrip","id":"boek-colossenzen_2_vol","kind":"Waar of onwaar","q":"Volgens dit hoofdstuk missen gelovigen iets zolang ze geen engelen vereren.","options":["Waar","Onwaar"],"answer":1,"exp":"In Christus zijn zij compleet. Engelendienst wijst Paulus juist af.","passage":{"chapter":2,"from":9,"to":19}},
+ {"t":"match","stage":"Begrip","id":"boek-colossenzen_2_koppel","pairs":[["De doop","met Hem begraven en opgewekt"],["De schuldbrief","aan het kruis genageld"],["Het hoofd","laat het hele lichaam groeien"]],"exp":"De doop (vers 12), de schuldbrief (14) en het hoofd dat groei geeft (19).","passage":{"chapter":2,"from":12,"to":19}},
+ {"t":"info","stage":"Verdieping","title":"Een zegetocht","body":"Bij vers 15 denken veel uitleggers aan een Romeinse overwinningstocht. De winnende generaal liet de verslagen vijanden achter zich aan lopen, voor iedereen zichtbaar. Paulus zegt: zo zijn de machten door het kruis verslagen."},
+ {"t":"reflect","stage":"Verdieping","q":"Welke extra eis leggen mensen zichzelf of elkaar soms op om goed genoeg te zijn? Wat zegt dit hoofdstuk daarover?"}]}

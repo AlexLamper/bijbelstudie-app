@@ -1,0 +1,37 @@
+{"title":"Volhouden onder vervolging","chapter":1,"book":"2 Thessalonicenzen","steps":[
+ {"t":"info","stage":"Context","title":"Een tweede brief","body":"De christenen in Thessalonica hebben het nog altijd zwaar. Er is ook verwarring over de komst van de Heer. Paulus schrijft opnieuw en begint met wat goed gaat.","facts":[
+  {"icon":"pen","label":"Schrijvers","value":"Paulus, met Silvanus en Timotheüs; sommigen betwijfelen of de brief van Paulus zelf is"},
+  {"icon":"people","label":"Eerste lezers","value":"De gemeente in Thessalonica"},
+  {"icon":"calendar","label":"Tijd","value":"Waarschijnlijk kort na de eerste brief, rond 51 na Christus"},
+  {"icon":"scroll","label":"Soort tekst","value":"Een korte brief: bemoediging, uitleg en een duidelijke opdracht"}]},
+ {"t":"outline","stage":"Context","title":"De opbouw van de brief","body":"Drie hoofdstukken, drie onderwerpen.","current":0,"parts":[
+  {"icon":"heart","title":"Volhouden","range":"1","desc":"Dank voor hun geloof en Gods rechtvaardig oordeel"},
+  {"icon":"warning","title":"De dag van de Heer","range":"2","desc":"Wat er eerst gebeurt en waarom niet schrikken"},
+  {"icon":"hand","title":"Aan het werk","range":"3","desc":"Het voorbeeld van Paulus"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-thessalonicenzen_1_context","kind":"Meerkeuze","q":"In welke omstandigheden leven de eerste lezers?","options":["Zij worden vervolgd en hebben het zwaar","Zij zijn machtig en rijk in hun stad","Zij hebben nog nooit van Jezus gehoord"],"answer":0,"exp":"Paulus spreekt over vervolgingen en verdrukkingen die zij verdragen.","passage":{"chapter":1,"from":4,"to":4}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 2 Thessalonicenzen 1","scenes":[
+  {"title":"Groeiend geloof","ref":"2 Thessalonicenzen 1:1-4","icon":"grain","place":"Thessalonica","visual":"none","beats":[
+   {"k":"text","text":"Paulus vindt dat hij God wel moet danken. Hun geloof groeit sterk en de liefde voor elkaar neemt toe."},
+   {"k":"text","text":"Juist in de vervolging houden zij vol. Paulus vertelt daar met trots over in andere gemeenten."},
+   {"k":"ask","q":"Waar is Paulus trots op als hij over hen spreekt?","options":["Op hun geduld en geloof in de verdrukking","Op de grote gebouwen die zij bezitten"],"answer":0,"reply":"Onder druk wordt zichtbaar dat hun geloof echt is en groeit."}]},
+  {"title":"God is rechtvaardig","ref":"2 Thessalonicenzen 1:5-7","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Onrecht krijgt niet het laatste woord. God is rechtvaardig: wie anderen verdrukt, moet daar rekenschap voor geven."},
+   {"k":"verse","passage":{"chapter":1,"from":7,"to":7}},
+   {"k":"text","text":"Voor de verdrukten komt er rust, als de Heer Jezus uit de hemel zichtbaar wordt."}]},
+  {"title":"Een ernstig woord","ref":"2 Thessalonicenzen 1:8-10","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Paulus spreekt ook ernstig over oordeel. Wie God niet kent en het evangelie niet gehoorzaamt, wordt gestraft en is ver van de Heer."},
+   {"k":"text","text":"Over wat die eeuwige straf precies inhoudt, denken christenen verschillend."},
+   {"k":"text","text":"Op dezelfde dag wordt de Heer geëerd door zijn mensen en bewonderd door allen die geloven."},
+   {"k":"ask","q":"Wat brengt die dag voor mensen die nu verdrukt worden?","options":["Rust en verlichting","Nog meer vervolging"],"answer":0,"reply":"Voor hen is de komst van Jezus goed nieuws: aan de druk komt een einde."}]},
+  {"title":"Bidden voor nu","ref":"2 Thessalonicenzen 1:11-12","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Paulus blijft niet bij de toekomst. Hij bidt dat God hen nu waardig maakt voor zijn roeping en hun goede voornemens met kracht vervult."},
+   {"k":"verse","passage":{"chapter":1,"from":12,"to":12}},
+   {"k":"text","text":"Het doel is dat de naam van Jezus door hun leven eer krijgt, en dat alles uit genade."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-2-thessalonicenzen_1_volgorde","q":"Zet de gedachten in de goede volgorde","items":["Dank voor geloof en liefde","God zal rechtvaardig oordelen","Jezus wordt geëerd op zijn dag","Gebed voor hun leven nu"],"exp":"Van dank gaat het naar de toekomst, en daarna terug naar vandaag.","passage":{"chapter":1,"from":3,"to":12}},
+ {"t":"read","stage":"Lezen","wise":"Lees het als iemand die onrecht meemaakt. Wat geeft moed, en wat vind je moeilijk?","passages":[{"chapter":1,"from":3,"to":12}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-thessalonicenzen_1_recht","kind":"Meerkeuze","q":"Wie zorgt volgens dit hoofdstuk voor recht tegenover de vervolgers?","options":["De gemeente, door terug te vechten","God zelf, op zijn tijd","Paulus, door een klacht in de stad"],"answer":1,"exp":"Het oordeel is van God. De gemeente krijgt geen opdracht tot wraak.","passage":{"chapter":1,"from":5,"to":8}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-thessalonicenzen_1_groei","kind":"Waar of onwaar","q":"Door de vervolging is het geloof van de gemeente kleiner geworden.","options":["Waar","Onwaar"],"answer":1,"exp":"Hun geloof groeit juist sterk en de liefde neemt toe.","passage":{"chapter":1,"from":3,"to":4}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-thessalonicenzen_1_gebed","kind":"Denkvraag","q":"Waarom bidt Paulus voor hun leven nu, terwijl hij over de toekomst schrijft?","options":["Omdat hij denkt dat de toekomst niet zal komen","Omdat hij wil dat zij de stad snel verlaten","Omdat de toekomst invloed heeft op hoe je nu leeft"],"answer":2,"exp":"Na de blik vooruit vraagt hij om kracht voor geloof en daden vandaag.","passage":{"chapter":1,"from":10,"to":12}},
+ {"t":"match","stage":"Begrip","id":"boek-2-thessalonicenzen_1_koppel","pairs":[["Geloof","groeit sterk"],["Liefde","neemt onderling toe"],["De verdrukten","ontvangen rust"]],"exp":"Geloof en liefde (vers 3), rust (vers 7).","passage":{"chapter":1,"from":3,"to":7}},
+ {"t":"info","stage":"Verdieping","title":"Woorden van de profeten","body":"Het vuur, de straf en de eer op die dag klinken als woorden uit het Oude Testament. Jesaja beschrijft de komst van de HEER met vuur. Paulus past zulke taal toe op de komst van de Heer Jezus.","passages":[{"book":"Jesaja","chapter":66,"from":15,"to":15}]},
+ {"t":"reflect","stage":"Verdieping","q":"Paulus noemt eerst wat goed gaat, midden in de problemen. Wat zou hij bij iemand uit jouw omgeving kunnen noemen?"}]}

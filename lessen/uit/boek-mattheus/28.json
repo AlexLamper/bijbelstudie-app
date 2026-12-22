@@ -107,7 +107,7 @@
      "title": "Een gekocht verhaal",
      "ref": "Mattheüs 28:11-15",
      "icon": "hand",
-     "place": "Galilea",
+     "place": "Jeruzalem",
      "visual": "none",
      "beats": [
       {
@@ -176,7 +176,7 @@
   {
    "t": "read",
    "stage": "Lezen",
-   "wise": "Tel hoe vaak het woordje 'al' of 'alle' terugkomt in de laatste verzen. Wat omvat het?",
+   "wise": "Let in de laatste verzen op de opdracht en de belofte. Voor wie is de opdracht, en hoe lang geldt de belofte?",
    "passages": [
     {
      "chapter": 28,
@@ -232,10 +232,10 @@
    "stage": "Begrip",
    "id": "boek-mattheus_28_broeders",
    "kind": "Denkvraag",
-   "q": "Wat valt op als Jezus de gevluchte leerlingen 'broeders' noemt?",
+   "q": "Wat laat het zien dat Jezus de gevluchte leerlingen 'broeders' noemt?",
    "options": [
     "Hij houdt de band met hen vast",
-    "Hij is hun vlucht niet te weten gekomen",
+    "Hij weet niet dat ze zijn gevlucht",
     "Hij bedoelt alleen zijn familie"
    ],
    "answer": 0,
@@ -275,7 +275,7 @@
    "t": "info",
    "stage": "Verdieping",
    "title": "Het begin en het slot",
-   "body": "In hoofdstuk 1 krijgt Jezus de naam God met ons. In het laatste vers zegt Hij zelf dat Hij altijd met zijn leerlingen is. Zo omarmt die gedachte het hele boek.",
+   "body": "In hoofdstuk 1 krijgt Jezus de naam God met ons. In het laatste vers zegt Hij zelf dat Hij altijd met zijn leerlingen is. Zo staat die gedachte aan het begin en aan het eind van het boek.",
    "passages": [
     {
      "book": "Mattheüs",

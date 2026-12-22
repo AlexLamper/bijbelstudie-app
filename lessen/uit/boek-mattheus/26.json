@@ -7,7 +7,7 @@
    "t": "info",
    "stage": "Context",
    "title": "Het paasfeest nadert",
-   "body": "Met dit hoofdstuk begint het laatste deel. Joden vieren het Pascha, het feest van de bevrijding uit Egypte. Jezus zegt dat Hij zal worden overgeleverd.",
+   "body": "Met dit hoofdstuk begint het laatste deel. Joden vieren het Pascha, het feest van de bevrijding uit Egypte. Jezus zegt dat Hij zal worden overgeleverd om gekruisigd te worden.",
    "facts": [
     {
      "icon": "food",
@@ -132,7 +132,7 @@
       },
       {
        "k": "text",
-       "text": "Onderweg naar de Olijfberg zegt Hij dat ze Hem allemaal in de steek zullen laten. Petrus is zeker: ik nooit. Jezus zegt dat hij Hem drie keer zal verloochenen, nog voor de haan kraait."
+       "text": "Onderweg naar de Olijfberg zegt Hij dat ze Hem allemaal in de steek zullen laten. Petrus is zeker: ik nooit. Jezus zegt dat hij Hem drie keer zal verloochenen, nog voor de haan kraait. Verloochenen is doen alsof je iemand niet kent."
       },
       {
        "k": "ask",
@@ -160,7 +160,7 @@
       },
       {
        "k": "text",
-       "text": "Toch wil Hij dat niet zijn wil gebeurt, maar die van de Vader. De leerlingen vallen steeds in slaap."
+       "text": "Toch zegt Hij dat niet zijn wil moet gebeuren, maar die van de Vader. De leerlingen vallen steeds in slaap."
       },
       {
        "k": "text",
@@ -192,7 +192,7 @@
       },
       {
        "k": "text",
-       "text": "Zijn antwoord noemen zij godslastering: God beledigen. Ze vinden dat Hij moet sterven en mishandelen Hem."
+       "text": "Jezus zegt dat zij de Mensenzoon naast God zullen zien, komend op de wolken. Dat antwoord noemen zij godslastering: God beledigen. Ze vinden dat Hij moet sterven en mishandelen Hem."
       },
       {
        "k": "text",
@@ -248,7 +248,7 @@
   {
    "t": "read",
    "stage": "Lezen",
-   "wise": "Volg Petrus: wat belooft hij, waar slaapt hij, en wat doet hij als de haan kraait?",
+   "wise": "Volg Petrus: wat belooft hij, wat gebeurt er als Jezus bidt, en wat doet hij als de haan kraait?",
    "passages": [
     {
      "chapter": 26,
@@ -307,8 +307,8 @@
    "q": "Waarom is de daad van de vrouw volgens Jezus goed?",
    "options": [
     "Zij geeft het geld aan de armen",
-    "Zij laat zien dat ze rijk is",
-    "Zij eert Hem nu het nog kan, voor zijn begrafenis"
+    "Zij volgt een vaste gewoonte van het Pascha",
+    "Zij bereidt Hem voor op zijn begrafenis"
    ],
    "answer": 2,
    "exp": "Jezus noemt haar daad een voorbereiding op zijn begrafenis (26:12).",
@@ -347,7 +347,7 @@
    "t": "info",
    "stage": "Verdieping",
    "title": "Het avondmaal",
-   "body": "Christenen vieren tot vandaag het avondmaal of de eucharistie met brood en wijn. Over wat Jezus met 'dit is Mijn lichaam' precies bedoelt, denken kerken verschillend."
+   "body": "Christenen vieren tot vandaag het avondmaal of de eucharistie met brood en wijn. Over wat Jezus precies bedoelt met zijn woorden bij het brood, denken kerken verschillend."
   },
   {
    "t": "info",

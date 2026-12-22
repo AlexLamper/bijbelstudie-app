@@ -1,0 +1,28 @@
+{"title":"Goed nieuws van Timotheüs","chapter":3,"book":"1 Thessalonicenzen","steps":[
+ {"t":"info","stage":"Context","title":"Wachten op bericht","body":"Paulus kan zelf niet terug. Hij weet niet of de jonge gemeente het volhoudt. Er is geen telefoon of post zoals nu: wie iets wil weten, moet iemand sturen.","facts":[
+  {"icon":"people","label":"Timotheüs","value":"Een jonge medewerker van Paulus, hier zijn boodschapper"},
+  {"icon":"warning","label":"De verzoeker","value":"Een naam voor de satan, die mensen van het geloof wil aftrekken"}]},
+ {"t":"mc","stage":"Context","id":"boek-1-thessalonicenzen_3_context","kind":"Meerkeuze","q":"Waarom is het sturen van een boodschapper zo belangrijk?","options":["Paulus wil weten of de gemeente het volhoudt","Paulus wil geld ophalen voor zichzelf","Paulus wil dat de gemeente naar hem verhuist"],"answer":0,"exp":"Hij maakt zich zorgen en kan zelf niet komen.","passage":{"chapter":3,"from":1,"to":5}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 1 Thessalonicenzen 3","scenes":[
+  {"title":"Alleen in Athene","ref":"1 Thessalonicenzen 3:1-5","icon":"road","place":"Athene","visual":"map","mapPlaces":["Thessalonica"],"beats":[
+   {"k":"text","text":"Paulus houdt de onzekerheid niet meer uit. Hij blijft liever alleen achter in Athene en stuurt Timotheüs naar Thessalonica."},
+   {"k":"text","text":"Timotheüs moet hen sterken, zodat niemand door de verdrukking gaat wankelen."},
+   {"k":"text","text":"Paulus had al gezegd dat er moeilijkheden zouden komen. Die verrassen hem dus niet, maar zij doen wel zorgen ontstaan."},
+   {"k":"ask","q":"Waar was Paulus bang voor?","options":["Dat Timotheüs de weg niet zou vinden","Dat zijn werk bij hen voor niets was geweest"],"answer":1,"reply":"Hij vreesde dat de verzoeker hen van het geloof had afgetrokken."}]},
+  {"title":"Opgelucht","ref":"1 Thessalonicenzen 3:6-10","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Timotheüs komt terug met goed nieuws. Zij geloven nog, zij hebben lief, zij denken met warmte aan Paulus en willen hem graag zien."},
+   {"k":"verse","passage":{"chapter":3,"from":7,"to":8}},
+   {"k":"text","text":"Paulus leeft op. Hij weet niet hoe hij God genoeg kan danken, en bidt om hen te mogen zien en hun geloof aan te vullen."},
+   {"k":"ask","q":"Wat doet het goede nieuws met Paulus?","options":["Het troost hem midden in zijn eigen nood","Het maakt dat hij hen niet meer wil bezoeken"],"answer":0,"reply":"Zijn eigen problemen zijn niet weg, maar hun geloof geeft hem nieuwe moed."}]},
+  {"title":"Een gebed tot slot","ref":"1 Thessalonicenzen 3:11-13","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het hoofdstuk eindigt met een gebed. Paulus vraagt God de Vader en de Heer Jezus om de weg naar hen te openen."},
+   {"k":"verse","passage":{"chapter":3,"from":12,"to":12}},
+   {"k":"text","text":"Die liefde is voor elkaar en voor alle mensen. Hij bidt ook dat hun hart sterk en zuiver is als de Heer Jezus komt."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-1-thessalonicenzen_3_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Paulus maakt zich zorgen","Hij stuurt Timotheüs","Timotheüs brengt goed nieuws","Paulus dankt en bidt"],"exp":"De zorg leidt tot de zending, het nieuws tot dank en gebed.","passage":{"chapter":3,"from":1,"to":13}},
+ {"t":"read","stage":"Lezen","wise":"Lees hoe de toon verandert. Waar merk je dat Paulus opgelucht is?","passages":[{"chapter":3,"from":5,"to":13}]},
+ {"t":"mc","stage":"Begrip","id":"boek-1-thessalonicenzen_3_taak","kind":"Meerkeuze","q":"Wat was de taak van Timotheüs?","options":["De tegenstanders in de stad voor de rechter brengen","De gemeente sterken en aanmoedigen in het geloof","De gemeente vragen om de stad te verlaten"],"answer":1,"exp":"Hij moest hen sterken en zien hoe het met hun geloof ging.","passage":{"chapter":3,"from":2,"to":5}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-thessalonicenzen_3_druk","kind":"Waar of onwaar","q":"Paulus had beloofd dat gelovigen geen moeilijkheden zouden krijgen.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij had juist vooraf gezegd dat er verdrukking zou komen.","passage":{"chapter":3,"from":3,"to":4}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-thessalonicenzen_3_liefde","kind":"Denkvraag","q":"Wat valt op aan de liefde waar Paulus om bidt?","options":["Zij blijft niet binnen de eigen groep","Zij is vooral bedoeld voor de apostelen","Zij komt pas als alle moeite voorbij is"],"answer":0,"exp":"Hij bidt om liefde voor elkaar en voor allen, en dat midden in de verdrukking.","passage":{"chapter":3,"from":12,"to":12}},
+ {"t":"match","stage":"Begrip","id":"boek-1-thessalonicenzen_3_koppel","pairs":[["Athene","Paulus blijft daar achter"],["Timotheüs","brengt nieuws over hun geloof"],["Het slotgebed","vraagt om groeiende liefde"]],"exp":"Athene (vers 1), Timotheüs (6) en het gebed (12).","passage":{"chapter":3,"from":1,"to":12}},
+ {"t":"info","stage":"Verdieping","title":"Geloof dat nog groeit","body":"Paulus prijst hun geloof en wil toch aanvullen wat er nog aan ontbreekt. Dat is geen verwijt. Een beginnende gemeente heeft nog onderwijs nodig. In de volgende hoofdstukken gaat hij daarmee aan de slag."},
+ {"t":"reflect","stage":"Verdieping","q":"Paulus leefde op van goed nieuws over anderen. Wanneer heeft het bericht over iemand anders jou nieuwe moed gegeven?"}]}

@@ -1,0 +1,37 @@
+{"title":"Melk en vast voedsel","chapter":5,"book":"Hebreeën","steps":[
+ {"t":"info","stage":"Context","title":"Wat doet een hogepriester","body":"De hogepriester was in Israël de belangrijkste priester. Hij bracht offers voor het volk. Aäron, de broer van Mozes, was de eerste. De schrijver gaat nu uitleggen waarom Jezus hogepriester is.","facts":[
+  {"icon":"people","label":"Aäron","value":"De eerste hogepriester van Israël"},
+  {"icon":"crown","label":"Melchizedek","value":"Een priester uit de tijd van Abraham"},
+  {"icon":"hand","label":"Offer","value":"Een gave aan God, onder meer vanwege zonde"}]},
+ {"t":"outline","stage":"Context","title":"Een nieuw deel","body":"Na de rust en de waarschuwingen komt het hart van de uitleg.","current":1,"parts":[
+  {"icon":"star","title":"Beter dan engelen en Mozes","range":"1-4","desc":"God spreekt in de Zoon."},
+  {"icon":"pray","title":"De hogepriester","range":"5-7","desc":"Jezus en Melchizedek."},
+  {"icon":"hand","title":"Een beter verbond","range":"8-10","desc":"Het ene offer."},
+  {"icon":"road","title":"Het geloof","range":"11","desc":"Mensen die God vertrouwden."},
+  {"icon":"people","title":"Volhouden","range":"12-13","desc":"De laatste oproepen."}]},
+ {"t":"mc","stage":"Context","id":"boek-hebreeen_5_context","kind":"Meerkeuze","q":"Wat was de taak van een hogepriester?","options":["Het leger van Israël aanvoeren","Namens mensen bij God dienen en offers brengen","Als koning over het land regeren"],"answer":1,"exp":"Een hogepriester staat tussen God en mensen in, en brengt gaven en offers.","passage":{"chapter":5,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Hebreeën 5","scenes":[
+  {"title":"Uit de mensen genomen","ref":"Hebreeën 5:1-4","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Een hogepriester is zelf een mens. Daarom kan hij geduld hebben met mensen die dwalen: hij kent zwakheid."},
+   {"k":"text","text":"Hij moet ook voor zijn eigen zonden offeren. En niemand kiest zichzelf voor deze eer. God roept hem, zoals Aäron."},
+   {"k":"ask","q":"Wie bepaalt volgens dit stuk wie hogepriester wordt?","options":["God, die iemand roept","Het volk, dat iemand kiest"],"answer":0,"reply":"Het is geen baan die je zelf pakt. God wijst aan."}]},
+  {"title":"Door God aangesteld","ref":"Hebreeën 5:5-6","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Ook Christus gaf zichzelf die eer niet. God sprak tot Hem, in twee zinnen uit de Psalmen."},
+   {"k":"verse","passage":{"chapter":5,"from":5,"to":6}},
+   {"k":"text","text":"Hij is priester voor altijd, op de manier van Melchizedek. Wie dat was, komt in hoofdstuk 7."}]},
+  {"title":"Gebeden en tranen","ref":"Hebreeën 5:7-10","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"In zijn leven op aarde bad Jezus met luid roepen en tranen tot God, die Hem uit de dood kon redden. Hij werd verhoord."},
+   {"k":"verse","passage":{"chapter":5,"from":8,"to":8}},
+   {"k":"text","text":"Zo werd Hij de bron van eeuwige redding voor wie Hem gehoorzaam zijn."},
+   {"k":"ask","q":"Hoe laat dit stuk Jezus zien?","options":["Als iemand die nooit pijn of verdriet kende","Als iemand die bad, huilde en leed"],"answer":1,"reply":"De Zoon van God ging door echte nood heen. Daarom kan Hij mensen begrijpen."}]},
+  {"title":"Nog steeds melk","ref":"Hebreeën 5:11-14","icon":"grain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan stopt de schrijver even. Hij heeft veel te zeggen, maar zijn lezers zijn traag geworden in het luisteren."},
+   {"k":"verse","passage":{"chapter":5,"from":12,"to":12}},
+   {"k":"text","text":"Een baby drinkt melk, een volwassene eet vast voedsel. Wie groeit, leert door oefenen goed en kwaad te onderscheiden."}]}]},
+ {"t":"read","stage":"Lezen","wise":"Lees het slot als een eerlijk gesprek. Wat hadden de lezers volgens de schrijver al moeten kunnen?","passages":[{"chapter":5,"from":7,"to":14}]},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_5_zwak","kind":"Meerkeuze","q":"Waarom kan een gewone hogepriester meevoelen met dwalende mensen?","options":["Omdat hij zelf ook zwak is","Omdat hij alle wetten uit zijn hoofd kent","Omdat hij nooit een fout heeft gemaakt"],"answer":0,"exp":"Hij weet uit eigen ervaring wat zwakheid is, en offert ook voor zichzelf.","passage":{"chapter":5,"from":2,"to":3}},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_5_melk","kind":"Denkvraag","q":"Wat bedoelt de schrijver met melk?","options":["Voedsel dat priesters bij het offer aten","De eerste beginselen die je als beginner leert","Een beloning voor wie lang gelovig is"],"answer":1,"exp":"Melk hoort bij een begin. Hij had gehoopt dat ze al verder waren en anderen konden leren.","passage":{"chapter":5,"from":12,"to":13}},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_5_eer","kind":"Waar of onwaar","q":"Christus heeft zichzelf tot hogepriester uitgeroepen.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij nam die eer niet zelf. God stelde Hem aan.","passage":{"chapter":5,"from":5,"to":5}},
+ {"t":"match","stage":"Begrip","id":"boek-hebreeen_5_koppel","pairs":[["Aäron","door God tot priester geroepen"],["Melk","past bij wie nog een kind is"],["Vast voedsel","past bij wie volwassen is"]],"exp":"Roeping en groei zijn de twee lijnen van dit hoofdstuk.","passage":{"chapter":5,"from":4,"to":14}},
+ {"t":"info","stage":"Verdieping","title":"Een priester als Melchizedek","body":"Psalm 110 spreekt over een koning die ook priester is, voor altijd, zoals Melchizedek. De schrijver komt steeds op deze ene zin terug.","passages":[{"book":"Psalmen","chapter":110,"from":4,"to":4}]},
+ {"t":"reflect","stage":"Verdieping","q":"Ergens in groeien vraagt oefening. In wat over geloof of de Bijbel zou jij een stap verder willen komen?"}]}

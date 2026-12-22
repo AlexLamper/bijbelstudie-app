@@ -1,0 +1,33 @@
+{"title":"Geloof aan de keukentafel","chapter":13,"book":"Hebreeën","steps":[
+ {"t":"info","stage":"Context","title":"Na de hoge woorden heel gewoon","body":"Het laatste hoofdstuk staat vol korte opdrachten. Het gaat over gasten, gevangenen, huwelijk, geld en leiders. Daarna volgen een zegen en groeten.","facts":[
+  {"icon":"house","label":"Gastvrijheid","value":"Reizigers opvangen in je huis"},
+  {"icon":"people","label":"Voorgangers","value":"Mensen die leiding geven in de gemeente"}]},
+ {"t":"mc","stage":"Context","id":"boek-hebreeen_13_context","kind":"Meerkeuze","q":"Waar gaat het laatste hoofdstuk vooral over?","options":["Over hoe de tent gebouwd moest worden","Over het dagelijks leven van gelovigen","Over de geboorte van Mozes"],"answer":1,"exp":"Na de uitleg komt de praktijk.","passage":{"chapter":13,"from":1,"to":5}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Hebreeën 13","scenes":[
+  {"title":"Deur open","ref":"Hebreeën 13:1-3","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Blijf elkaar liefhebben als broeders. Vergeet ook de gastvrijheid niet."},
+   {"k":"verse","passage":{"chapter":13,"from":2,"to":2}},
+   {"k":"text","text":"Denk aan gevangenen en mishandelden, alsof je zelf in hun plaats bent."},
+   {"k":"ask","q":"Hoe moeten de lezers aan gevangenen denken?","options":["Alsof zij zelf mee gevangen zijn","Als mensen die het zelf verdiend hebben"],"answer":0,"reply":"Meeleven begint met je in hun plaats te verplaatsen."}]},
+  {"title":"Trouw en tevreden","ref":"Hebreeën 13:4-8","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Houd het huwelijk in ere en wees trouw. Laat liefde voor geld je leven niet sturen."},
+   {"k":"verse","passage":{"chapter":13,"from":5,"to":6}},
+   {"k":"text","text":"Denk aan de leiders die het woord van God brachten en volg hun geloof na."},
+   {"k":"text","text":"Mensen komen en gaan, maar Jezus Christus is gisteren, vandaag en altijd dezelfde."},
+   {"k":"ask","q":"Waarom hoeft geld niet het houvast te zijn?","options":["Omdat God belooft niet los te laten","Omdat gelovigen nooit iets tekortkomen"],"answer":0,"reply":"De tevredenheid rust op Gods trouw, niet op een volle beurs."}]},
+  {"title":"Buiten de poort","ref":"Hebreeën 13:9-16","icon":"cross","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Laat je niet meeslepen door vreemde leer. Genade maakt het hart sterk, niet regels over eten."},
+   {"k":"text","text":"Jezus leed buiten de poort van de stad. Laten we naar Hem uitgaan, ook als dat spot oplevert."},
+   {"k":"verse","passage":{"chapter":13,"from":15,"to":16}},
+   {"k":"text","text":"Er zijn nog wel offers die God graag ziet: danken, goeddoen en delen."}]},
+  {"title":"Zegen en groeten","ref":"Hebreeën 13:17-25","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Luister naar jullie leiders, want zij waken over jullie. Bid ook voor ons, vraagt de schrijver."},
+   {"k":"text","text":"Hij wenst hun toe dat de God van vrede, die de grote Herder uit de doden terugbracht, hen toerust om zijn wil te doen."},
+   {"k":"text","text":"Ten slotte: Timotheüs is vrijgelaten, en er komen groeten van mensen uit Italië."}]}]},
+ {"t":"read","stage":"Lezen","wise":"Kies een opdracht die je vandaag zou kunnen doen. Lees ook de reden die erbij staat.","passages":[{"chapter":13,"from":1,"to":8},{"chapter":13,"from":20,"to":21}]},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_13_gast","kind":"Meerkeuze","q":"Welke reden noemt de schrijver voor gastvrijheid?","options":["Sommigen ontvingen zo ongemerkt engelen","Gasten betalen later altijd iets terug","Wie gastvrij is, wordt vanzelf rijk"],"answer":0,"exp":"Je weet niet wie er voor de deur staat.","passage":{"chapter":13,"from":2,"to":2}},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_13_offer","kind":"Denkvraag","q":"Welke offers vraagt dit hoofdstuk nog van gelovigen?","options":["Dieren, maar alleen op feestdagen","Lof aan God en delen met anderen","Geld voor het herstel van de tempel"],"answer":1,"exp":"Het offer voor de zonde is gebracht. Wat overblijft is dank en goeddoen.","passage":{"chapter":13,"from":15,"to":16}},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_13_zelfde","kind":"Waar of onwaar","q":"De schrijver zegt dat Jezus Christus altijd dezelfde blijft.","options":["Waar","Onwaar"],"answer":0,"exp":"Dat geeft houvast, ook als leiders wegvallen.","passage":{"chapter":13,"from":8,"to":8}},
+ {"t":"match","stage":"Begrip","id":"boek-hebreeen_13_koppel","pairs":[["Vreemdelingen","gastvrij ontvangen"],["Gevangenen","aan hen denken en meeleven"],["Voorgangers","hun geloof navolgen"]],"exp":"Liefde krijgt bij elke groep een eigen vorm.","passage":{"chapter":13,"from":2,"to":7}},
+ {"t":"info","stage":"Verdieping","title":"Ik laat je niet los","body":"De belofte dat God niet verlaat, klinkt al bij Jozua, als hij na Mozes het volk moet leiden. De schrijver geeft die troost aan zijn lezers door.","passages":[{"book":"Jozua","chapter":1,"from":5,"to":5}]},
+ {"t":"reflect","stage":"Verdieping","q":"Voor wie zou jouw huis of tafel een plek kunnen zijn?"}]}

@@ -1,0 +1,35 @@
+{"title":"Oefen jezelf","chapter":4,"book":"1 Timotheüs","steps":[
+ {"t":"info","stage":"Context","title":"Gezond en ongezond geloof","body":"Na de regels voor de gemeente richt de brief zich op Timotheüs zelf. Er komen leraren die strenge verboden opleggen. Daartegenover staat oefening in een leven met God.","facts":[
+  {"icon":"heart","label":"Godsvrucht","value":"Leven met eerbied voor God, dat je aan iemands daden ziet"},
+  {"icon":"hand","label":"Handoplegging","value":"Handen op iemand leggen en zo een taak of zegen geven"}]},
+ {"t":"outline","stage":"Context","title":"Het derde deel","body":"Nu gaat het over Timotheüs zelf.","current":2,"parts":[
+  {"icon":"warning","title":"Tegen dwaalleer","range":"1","desc":"De opdracht aan Timotheüs"},
+  {"icon":"people","title":"In de gemeente","range":"2-3","desc":"Gebed en leiders"},
+  {"icon":"heart","title":"Timotheüs zelf","range":"4-5","desc":"Oefening en omgang met groepen"},
+  {"icon":"grain","title":"Geld en tevredenheid","range":"6","desc":"Rijk zijn in goede daden"}]},
+ {"t":"mc","stage":"Context","id":"boek-1-timotheus_4_context","kind":"Meerkeuze","q":"Op wie richt de brief zich in dit hoofdstuk vooral?","options":["Op de keizer van Rome","Op Timotheüs zelf","Op de tegenstanders van Paulus"],"answer":1,"exp":"Hij krijgt persoonlijke raad over zijn leven en zijn werk.","passage":{"chapter":4,"from":6,"to":16}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 1 Timotheüs 4","scenes":[
+  {"title":"Strenge verboden","ref":"1 Timotheüs 4:1-5","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De Geest waarschuwt dat sommigen het geloof zullen loslaten en misleidende leer zullen volgen."},
+   {"k":"text","text":"Die leraren verbieden te trouwen en zeggen dat je bepaald voedsel moet laten staan."},
+   {"k":"verse","passage":{"chapter":4,"from":4,"to":5}},
+   {"k":"text","text":"Wat God gemaakt heeft, is goed. Je mag het met dank ontvangen."},
+   {"k":"ask","q":"Hoe mag je volgens de brief omgaan met wat God geschapen heeft?","options":["Het dankbaar aannemen","Het zoveel mogelijk vermijden"],"answer":0,"reply":"Niet het verbod maakt heilig. Gods woord en gebed doen dat."}]},
+  {"title":"Trainen","ref":"1 Timotheüs 4:6-10","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Timotheüs moet zich niet met verzinsels bezighouden. Hij moet zich oefenen in godsvrucht, zoals een sporter traint."},
+   {"k":"verse","passage":{"chapter":4,"from":8,"to":8}},
+   {"k":"text","text":"Lichaamstraining heeft enig nut. Leven met God heeft nut voor alles, nu en later."},
+   {"k":"text","text":"Die inzet rust op hoop: de levende God is de Redder van alle mensen, in het bijzonder van wie gelooft."}]},
+  {"title":"Jong en toch een voorbeeld","ref":"1 Timotheüs 4:11-16","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Niemand mag op Timotheüs neerkijken omdat hij jong is. Hij kan dat het best voorkomen door een voorbeeld te zijn."},
+   {"k":"verse","passage":{"chapter":4,"from":12,"to":12}},
+   {"k":"text","text":"Verder: voorlezen, bemoedigen, onderwijzen en zijn gave niet verwaarlozen. Let op jezelf én op wat je leert, en houd vol."},
+   {"k":"ask","q":"Hoe moet Timotheüs omgaan met het feit dat hij jong is?","options":["Door te wachten tot hij ouder is geworden","Door met zijn leven een voorbeeld te zijn"],"answer":1,"reply":"Gezag komt hier niet van leeftijd, maar van woorden, gedrag, liefde, geloof en zuiverheid."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-1-timotheus_4_volgorde","q":"Zet de gedachten in de goede volgorde","items":["Waarschuwing voor misleidende leraren","Gods schepping is goed","Oefen jezelf in godsvrucht","Wees een voorbeeld en houd vol"],"exp":"Van het gevaar via het antwoord naar de persoonlijke opdracht.","passage":{"chapter":4,"from":1,"to":16}},
+ {"t":"read","stage":"Lezen","wise":"Lees de opdrachten aan Timotheüs en kijk welke over zijn eigen leven gaan en welke over zijn werk.","passages":[{"chapter":4,"from":7,"to":16}]},
+ {"t":"mc","stage":"Begrip","id":"boek-1-timotheus_4_sport","kind":"Meerkeuze","q":"Waarom gebruikt de brief het beeld van oefening?","options":["Godsvrucht vraagt volhouden en groeit door doen","Gelovigen moeten dagelijks hardlopen","Alleen sterke mensen kunnen geloven"],"answer":0,"exp":"Zoals een sporter traint, zo kun je je oefenen in leven met God.","passage":{"chapter":4,"from":7,"to":8}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-timotheus_4_lichaam","kind":"Waar of onwaar","q":"De brief zegt dat lichaamsbeweging helemaal geen nut heeft.","options":["Waar","Onwaar"],"answer":1,"exp":"Die heeft wel nut, maar beperkt. Godsvrucht reikt verder.","passage":{"chapter":4,"from":8,"to":8}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-timotheus_4_verbod","kind":"Denkvraag","q":"Wat is het probleem met de verboden van die leraren?","options":["Zij zijn te gemakkelijk voor de gemeente","Zij keuren af wat God als goed heeft gegeven","Zij gelden alleen voor mensen buiten de stad"],"answer":1,"exp":"Huwelijk en voedsel horen bij Gods goede schepping.","passage":{"chapter":4,"from":3,"to":4}},
+ {"t":"match","stage":"Begrip","id":"boek-1-timotheus_4_koppel","pairs":[["Schepping","met dank ontvangen"],["Jeugd","geen reden voor minachting"],["De gave","niet verwaarlozen"]],"exp":"Verzen 4, 12 en 14.","passage":{"chapter":4,"from":4,"to":14}},
+ {"t":"info","stage":"Verdieping","title":"Zeer goed","body":"De zin dat alles wat God schiep goed is, sluit aan bij het begin van de Bijbel. Genesis 1 herhaalt dat God zag dat zijn werk goed was, en aan het eind zelfs zeer goed.","passages":[{"book":"Genesis","chapter":1,"from":31,"to":31}]},
+ {"t":"reflect","stage":"Verdieping","q":"Als je jezelf zou trainen in een ding uit dit hoofdstuk, wat zou je kiezen, en hoe ziet een eerste kleine oefening eruit?"}]}

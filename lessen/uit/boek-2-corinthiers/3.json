@@ -1,0 +1,34 @@
+{"title":"Een brief in harten","chapter":3,"book":"2 Korinthe","steps":[
+{"t":"info","stage":"Context","title":"Wie beveelt Paulus aan?","body":"Reizende leraren namen vaak een aanbevelingsbrief mee, als een soort referentie. Paulus vraagt of hij die ook nodig heeft. Daarna vergelijkt hij zijn werk met dat van Mozes.","facts":[
+{"icon":"mountain","label":"De stenen platen","value":"Daarop stonden de geboden die Mozes van God kreeg"},
+{"icon":"scroll","label":"Verbond","value":"Een vaste band die God met mensen sluit"}]},
+{"t":"mc","stage":"Context","id":"boek-2-corinthiers_3_context","kind":"Meerkeuze","q":"Waarvoor diende een aanbevelingsbrief?","options":["Om te laten zien dat iemand te vertrouwen is","Om te betalen voor onderdak onderweg","Om de geboden van Mozes uit het hoofd te leren"],"answer":0,"exp":"Zo'n brief was een referentie van anderen. Paulus vraagt of hij die nodig heeft.","passage":{"chapter":3,"from":1,"to":1}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 2 Korinthe 3","scenes":[
+{"title":"Jullie zijn de brief","ref":"2 Korinthe 3:1-3","icon":"pen","place":null,"visual":"none","beats":[
+{"k":"text","text":"Paulus heeft geen papieren bewijs nodig. De gelovigen in Korinthe zijn zelf zijn brief: aan hun leven kan iedereen zien wat er gebeurd is."},
+{"k":"verse","passage":{"chapter":3,"from":3,"to":3}},
+{"k":"text","text":"Het is een brief van Christus. Niet met inkt geschreven, maar door de Geest van God, in harten."},
+{"k":"ask","q":"Wat is volgens Paulus zijn aanbevelingsbrief?","options":["Een papier met namen van leiders","De gelovigen in Korinthe zelf"],"answer":1,"reply":"Hun veranderde leven spreekt voor zich."}]},
+{"title":"Bekwaam door God","ref":"2 Korinthe 3:4-6","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"Paulus durft dit te zeggen, maar niet uit eigen kracht. Dat hij dit werk kan doen, komt van God."},
+{"k":"text","text":"God maakte hem dienaar van een nieuw verbond. Niet van de letter, maar van de Geest."},
+{"k":"verse","passage":{"chapter":3,"from":6,"to":6}},
+{"k":"text","text":"Met de letter bedoelt Paulus hier de geschreven wet die eist, maar zelf geen nieuw hart geeft. De Geest geeft leven."}]},
+{"title":"Een grotere glans","ref":"2 Korinthe 3:7-11","icon":"star","place":null,"visual":"none","beats":[
+{"k":"text","text":"Toen Mozes met de stenen platen kwam, straalde zijn gezicht zo dat het volk Israël er niet goed naar kon kijken."},
+{"k":"text","text":"Had die dienst al glans, dan heeft de dienst van de Geest nog veel meer. De eerste glans ging voorbij, wat nu gekomen is blijft."},
+{"k":"text","text":"Hoe het oude en het nieuwe verbond precies samenhangen, leggen christenen niet allemaal gelijk uit."}]},
+{"title":"De sluier weg","ref":"2 Korinthe 3:12-18","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"Mozes legde een doek voor zijn gezicht. Paulus gebruikt die sluier als beeld: wie de oude boeken leest zonder Christus, kijkt als door een doek."},
+{"k":"text","text":"Als iemand zich tot de Heer keert, gaat de sluier weg. Waar de Geest van de Heer is, is vrijheid."},
+{"k":"verse","passage":{"chapter":3,"from":18,"to":18}},
+{"k":"text","text":"Gelovigen mogen de heerlijkheid van de Heer zien, als in een spiegel. Daardoor gaan zij steeds meer op Hem lijken."},
+{"k":"ask","q":"Wanneer wordt de sluier volgens Paulus weggenomen?","options":["Als iemand zich tot de Heer keert","Als iemand alle regels uit het hoofd kent"],"answer":0,"reply":"Niet meer kennis haalt de sluier weg, maar het keren naar de Heer."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-2-corinthiers_3_volgorde","q":"Zet de redenering van Paulus in de goede volgorde","items":["De gemeente zelf is zijn aanbevelingsbrief","God maakt hem dienaar van een nieuw verbond","De dienst van de Geest heeft meer glans","Zonder sluier gaan gelovigen op de Heer lijken"],"exp":"Paulus begint bij de brief, komt bij het verbond, vergelijkt de glans en eindigt bij verandering.","passage":{"chapter":3,"from":1,"to":18}},
+{"t":"read","stage":"Lezen","wise":"Zoek in vers 12 tot 18 wie er iets doet: wie legt de sluier op, wie neemt hem weg, en wie verandert de gelovigen?","passages":[{"chapter":3,"from":12,"to":18}]},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_3_bekwaam","kind":"Meerkeuze","q":"Waar komt het vandaan dat Paulus dit werk kan doen?","options":["Van zijn jarenlange studie","Van God","Van de brieven die leiders hem meegaven"],"answer":1,"exp":"Paulus zegt dat zijn bekwaamheid niet uit hemzelf komt, maar uit God.","passage":{"chapter":3,"from":4,"to":6}},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_3_glans","kind":"Waar of onwaar","q":"Volgens Paulus had de dienst van Mozes helemaal geen heerlijkheid.","options":["Waar","Onwaar"],"answer":1,"exp":"Die dienst had wel glans. De dienst van de Geest overtreft hem.","passage":{"chapter":3,"from":7,"to":11}},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_3_verandering","kind":"Denkvraag","q":"Hoe verandert een mens volgens het slot van het hoofdstuk?","options":["Door streng voor zichzelf te zijn","Door te zien op de Heer, door zijn Geest","Door een aanbevelingsbrief te verdienen"],"answer":1,"exp":"De verandering gebeurt stap voor stap, en de Geest van de Heer werkt die.","passage":{"chapter":3,"from":17,"to":18}},
+{"t":"match","stage":"Begrip","id":"boek-2-corinthiers_3_koppel","pairs":[["De brief","geschreven door de Geest in harten"],["De sluier","verhindert het goed te zien"],["De Geest","geeft leven en vrijheid"]],"exp":"Zie vers 3 over de brief, vers 14-15 over de sluier en vers 6 en 17 over de Geest.","passage":{"chapter":3,"from":3,"to":17}},
+{"t":"info","stage":"Verdieping","title":"Het gezicht van Mozes","body":"Paulus grijpt terug op Exodus. Daar straalt het gezicht van Mozes nadat hij met God gesproken heeft, en daarom doet hij een doek voor. Paulus gebruikt dit verhaal om te laten zien wat er in Christus veranderd is.","passages":[{"book":"Exodus","chapter":34,"from":29,"to":35}]},
+{"t":"reflect","stage":"Verdieping","q":"Als jouw leven een brief is die mensen lezen, wat zou je hopen dat erin staat?"}]}

@@ -1,0 +1,292 @@
+{
+ "title": "Dienaars, niet helden",
+ "chapter": 4,
+ "book": "1 Korinthe",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Hoe zie je een leraar?",
+   "body": "De Korinthiërs beoordeelden leraren als sprekers in een wedstrijd. Paulus zegt hoe zij hen wel moeten zien, en hij schetst het zware leven van een apostel.",
+   "facts": [
+    {
+     "icon": "hand",
+     "label": "Beheerder",
+     "value": "Iemand die zorgt voor wat van een ander is"
+    },
+    {
+     "icon": "crown",
+     "label": "Apostel",
+     "value": "Door Jezus uitgezonden om het goede nieuws te brengen"
+    },
+    {
+     "icon": "family",
+     "label": "Vader",
+     "value": "Zo ziet Paulus zijn band met deze gemeente"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-corinthiers_4_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is de taak van een beheerder?",
+   "options": [
+    "Zelf de eigenaar van alles worden",
+    "Anderen vertellen wat zij waard zijn",
+    "Goed zorgen voor wat van een ander is"
+   ],
+   "answer": 2,
+   "exp": "Daarom telt vooral of hij trouw is.",
+   "passage": {
+    "chapter": 4,
+    "from": 1,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door 1 Korinthe 4",
+   "scenes": [
+    {
+     "title": "Trouw telt",
+     "ref": "1 Korinthe 4:1-5",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Zie ons als dienaars van Christus en beheerders van Gods verborgenheden, zegt Paulus."
+      },
+      {
+       "k": "text",
+       "text": "Van een beheerder wordt trouw gevraagd. Wat anderen van hem vinden, weegt voor Paulus niet zwaar. De Heer is zijn rechter."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 4,
+        "from": 5,
+        "to": 5
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wie oordeelt volgens Paulus uiteindelijk over zijn werk?",
+       "options": [
+        "De Heer",
+        "De gemeente",
+        "Paulus zelf"
+       ],
+       "answer": 0,
+       "reply": "Daarom moet niemand te vroeg oordelen."
+      }
+     ]
+    },
+    {
+     "title": "Alles gekregen",
+     "ref": "1 Korinthe 4:6-8",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Niemand moet zich opblazen voor de een en tegen de ander. Wat heb je dat je niet ontvangen hebt?"
+      },
+      {
+       "k": "text",
+       "text": "Dan zegt Paulus met scherpe spot: jullie zijn al rijk, jullie heersen al. Hij bedoelt dat zij te hoog over zichzelf denken."
+      }
+     ]
+    },
+    {
+     "title": "Het leven van een apostel",
+     "ref": "1 Korinthe 4:9-13",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De apostelen lijken op veroordeelden die aan iedereen getoond worden."
+      },
+      {
+       "k": "text",
+       "text": "Zij lijden honger en dorst, worden geslagen en werken met eigen handen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 4,
+        "from": 12,
+        "to": 12
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Hoe reageren de apostelen als zij uitgescholden worden?",
+       "options": [
+        "Zij schelden terug",
+        "Zij zegenen",
+        "Zij vluchten en zwijgen voorgoed"
+       ],
+       "answer": 1,
+       "reply": "Dat staat haaks op het zoeken van aanzien."
+      }
+     ]
+    },
+    {
+     "title": "Als een vader",
+     "ref": "1 Korinthe 4:14-21",
+     "icon": "family",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Paulus wil hen niet te schande maken, maar waarschuwt hen als zijn kinderen. Hij bracht hun immers het evangelie."
+      },
+      {
+       "k": "text",
+       "text": "Hij stuurt Timotheüs en wil zelf komen. Het Koninkrijk van God bestaat niet uit praatjes, maar uit kracht."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-1-corinthiers_4_volgorde",
+   "q": "Zet de gedachtegang in de goede volgorde",
+   "items": [
+    "Wij zijn dienaars en beheerders",
+    "Alles wat je hebt, heb je ontvangen",
+    "Het leven van een apostel is zwaar",
+    "Als een vader waarschuwt Paulus jullie"
+   ],
+   "exp": "Paulus gaat van zijn taak naar de trots van de lezers en eindigt persoonlijk.",
+   "passage": {
+    "chapter": 4,
+    "from": 1,
+    "to": 21
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zet de beschrijving van de Korinthiërs naast die van de apostelen. Wat is het verschil?",
+   "passages": [
+    {
+     "chapter": 4,
+     "from": 8,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_4_trots",
+   "kind": "Meerkeuze",
+   "q": "Waarom past opscheppen niet bij de gemeente?",
+   "options": [
+    "Zij hebben nog nooit iets gekregen",
+    "Alleen apostelen mogen trots zijn",
+    "Alles wat zij hebben, is gegeven"
+   ],
+   "answer": 2,
+   "exp": "Een gave is geen eigen verdienste.",
+   "passage": {
+    "chapter": 4,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_4_spot",
+   "kind": "Denkvraag",
+   "q": "Waarom noemt Paulus de lezers spottend rijk en sterk?",
+   "options": [
+    "Om hun hoge dunk van zichzelf te ontmaskeren",
+    "Om hen te prijzen voor hun vele geld",
+    "Om te vragen of zij hem willen betalen"
+   ],
+   "answer": 0,
+   "exp": "Tegenover hun gevoel zet hij het zware leven van de apostelen.",
+   "passage": {
+    "chapter": 4,
+    "from": 8,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_4_vader",
+   "kind": "Waar of onwaar",
+   "q": "Paulus schrijft dit vooral om de lezers te beschamen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij waarschuwt hen als zijn geliefde kinderen.",
+   "passage": {
+    "chapter": 4,
+    "from": 14,
+    "to": 15
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_4_koppel",
+   "pairs": [
+    [
+     "Een beheerder",
+     "moet trouw zijn"
+    ],
+    [
+     "Timotheüs",
+     "herinnert aan Paulus' wegen"
+    ],
+    [
+     "Het Koninkrijk van God",
+     "bestaat in kracht"
+    ]
+   ],
+   "exp": "Zie de verzen 2, 17 en 20.",
+   "passage": {
+    "chapter": 4,
+    "from": 2,
+    "to": 20
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Werken met eigen handen",
+   "body": "Paulus werkte voor zijn brood, ook al kon hij als apostel steun vragen. Handelingen vertelt dat hij tentenmaker was. In hoofdstuk 9 van deze brief legt hij uit waarom hij zo leefde.",
+   "passages": [
+    {
+     "book": "Handelingen",
+     "chapter": 18,
+     "from": 3,
+     "to": 3
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Paulus vraagt: wat heb je dat je niet ontvangen hebt? Noem eens iets waar je trots op bent. Wie of wat gaf het je?"
+  }
+ ]
+}

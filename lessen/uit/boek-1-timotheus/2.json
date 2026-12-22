@@ -1,0 +1,37 @@
+{"title":"Bidden voor alle mensen","chapter":2,"book":"1 Timotheüs","steps":[
+ {"t":"info","stage":"Context","title":"Als de gemeente samenkomt","body":"Na de opdracht aan Timotheüs gaat het over het leven van de gemeente. Eerst het gebed, daarna het gedrag van mannen en vrouwen. Over dat laatste stuk denken christenen heel verschillend.","facts":[
+  {"icon":"crown","label":"Koningen","value":"In die tijd vooral de Romeinse keizer en zijn bestuurders"},
+  {"icon":"hand","label":"Middelaar","value":"Iemand die tussen twee partijen staat en hen bij elkaar brengt"}]},
+ {"t":"outline","stage":"Context","title":"Het tweede deel","body":"Nu gaat het over de gemeente.","current":1,"parts":[
+  {"icon":"warning","title":"Tegen dwaalleer","range":"1","desc":"De opdracht aan Timotheüs"},
+  {"icon":"people","title":"In de gemeente","range":"2-3","desc":"Gebed, mannen en vrouwen, leiders"},
+  {"icon":"heart","title":"Timotheüs zelf","range":"4-5","desc":"Oefening en omgang met groepen"},
+  {"icon":"grain","title":"Geld en tevredenheid","range":"6","desc":"Rijk zijn in goede daden"}]},
+ {"t":"mc","stage":"Context","id":"boek-1-timotheus_2_context","kind":"Meerkeuze","q":"Wat is een middelaar?","options":["Iemand die belasting ophaalt voor de keizer","Iemand die de liederen in de dienst kiest","Iemand die tussen twee partijen staat"],"answer":2,"exp":"Een middelaar brengt twee partijen bij elkaar.","passage":{"chapter":2,"from":5,"to":5}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 1 Timotheüs 2","scenes":[
+  {"title":"Gebed voor iedereen","ref":"1 Timotheüs 2:1-4","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Allereerst: bid en dank voor alle mensen, ook voor koningen en wie macht hebben. Het doel is een rustig leven met eerbied voor God."},
+   {"k":"verse","passage":{"chapter":2,"from":3,"to":4}},
+   {"k":"text","text":"Het gebed is zo wijd omdat God zelf wil dat mensen gered worden en de waarheid leren kennen."},
+   {"k":"ask","q":"Voor wie moet de gemeente volgens dit hoofdstuk bidden?","options":["Voor alle mensen, ook voor bestuurders","Alleen voor de eigen leden en leiders"],"answer":0,"reply":"Niemand valt buiten het gebed, ook machthebbers die niet geloven."}]},
+  {"title":"Een God, een Middelaar","ref":"1 Timotheüs 2:5-7","icon":"cross","place":null,"visual":"none","beats":[
+   {"k":"verse","passage":{"chapter":2,"from":5,"to":6}},
+   {"k":"text","text":"Er is een God en een Middelaar: de mens Christus Jezus. Hij gaf zichzelf als losprijs, het bedrag waarmee iemand wordt vrijgekocht."},
+   {"k":"text","text":"Die boodschap moet Paulus als apostel aan de volken brengen."}]},
+  {"title":"Mannen en vrouwen","ref":"1 Timotheüs 2:8-10","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Mannen moeten bidden zonder woede en ruzie, met geheven handen."},
+   {"k":"text","text":"Vrouwen moeten zich eenvoudig en met zorg kleden. Niet dure kleding, goud of opvallende kapsels maken indruk, maar goede daden."},
+   {"k":"ask","q":"Waarmee moeten vrouwen volgens dit stuk vooral opvallen?","options":["Met kostbare sieraden","Met goede daden"],"answer":1,"reply":"De aandacht gaat van de buitenkant naar wat iemand doet."}]},
+  {"title":"Onderwijs en gezag","ref":"1 Timotheüs 2:11-15","icon":"book","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Er staat dat een vrouw in stilheid en onderdanig moet leren. Paulus staat niet toe dat zij onderwijst of over de man heerst."},
+   {"k":"text","text":"Als reden wijst hij naar Adam en Eva: Adam werd eerst gemaakt, en de vrouw liet zich verleiden."},
+   {"k":"text","text":"Sommige christenen zien dit als een regel voor alle tijden. Anderen denken dat het vooral om problemen in Efeze gaat."},
+   {"k":"text","text":"Ook de zin dat de vrouw door kinderen te baren gered wordt, is moeilijk. Er zijn verschillende uitleggingen. Geloof, liefde en heiliging staan er direct bij."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-1-timotheus_2_volgorde","q":"Zet de onderwerpen in de goede volgorde","items":["Bidden voor alle mensen","Christus als de enige Middelaar","Raad aan mannen en vrouwen","Onderwijs en de verwijzing naar Adam"],"exp":"Van gebed en de reden daarvoor gaat het naar het gedrag in de gemeente.","passage":{"chapter":2,"from":1,"to":15}},
+ {"t":"read","stage":"Lezen","wise":"Kijk in deze verzen hoe vaak het woord 'alle' of 'allen' klinkt. Wat zegt dat over de reden om te bidden?","passages":[{"chapter":2,"from":1,"to":7}]},
+ {"t":"mc","stage":"Begrip","id":"boek-1-timotheus_2_wil","kind":"Meerkeuze","q":"Waarom past het gebed voor alle mensen bij God?","options":["Omdat Hij alleen koningen wil horen","Omdat gebed de belasting lager maakt","Omdat Hij wil dat mensen gered worden"],"answer":2,"exp":"God wil dat mensen de waarheid leren kennen en gered worden.","passage":{"chapter":2,"from":3,"to":4}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-timotheus_2_middelaar","kind":"Wie is het?","q":"Wie is de Middelaar tussen God en mensen?","options":["De apostel Paulus","Christus Jezus","Timotheüs"],"answer":1,"exp":"Paulus brengt de boodschap, maar de Middelaar is Christus alleen.","passage":{"chapter":2,"from":5,"to":7}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-timotheus_2_mannen","kind":"Waar of onwaar","q":"Het hoofdstuk zegt dat mannen mogen bidden terwijl zij ruzie maken.","options":["Waar","Onwaar"],"answer":1,"exp":"Zij moeten bidden zonder woede en onenigheid.","passage":{"chapter":2,"from":8,"to":8}},
+ {"t":"match","stage":"Begrip","id":"boek-1-timotheus_2_koppel","pairs":[["Koningen","ook voor hen bidden"],["Losprijs","Christus gaf zichzelf"],["Goede daden","het ware sieraad"]],"exp":"Verzen 2, 6 en 10.","passage":{"chapter":2,"from":2,"to":10}},
+ {"t":"info","stage":"Verdieping","title":"Bidden voor de macht","body":"Ook Jeremia riep het volk in ballingschap op om te bidden voor de stad waar het woonde, al was dat de stad van de vijand. Gebed voor de overheid betekent in de Bijbel niet dat men het met alles eens is.","passages":[{"book":"Jeremia","chapter":29,"from":7,"to":7}]},
+ {"t":"reflect","stage":"Verdieping","q":"Voor welke mensen bid je niet snel, of denk je niet snel aan iets goeds? Wat verandert er als je hen onder 'alle mensen' rekent?"}]}

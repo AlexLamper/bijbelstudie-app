@@ -1,0 +1,286 @@
+{
+ "title": "Samenkomen en het avondmaal",
+ "chapter": 11,
+ "book": "1 Korinthe",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Als de gemeente bijeen is",
+   "body": "Paulus gaat over op de samenkomsten. Eerst over hoofdbedekking bij bidden en profeteren, dan over een misstand bij de gezamenlijke maaltijd.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Profeteren",
+     "value": "Spreken namens God tot opbouw van anderen"
+    },
+    {
+     "icon": "food",
+     "label": "Maaltijd",
+     "value": "De gemeente at samen en vierde daarbij het avondmaal"
+    },
+    {
+     "icon": "question",
+     "label": "Lastig stuk",
+     "value": "Over hoofdbedekking denken christenen verschillend"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-corinthiers_11_context",
+   "kind": "Meerkeuze",
+   "q": "Welke twee onderwerpen komen in dit hoofdstuk aan bod?",
+   "options": [
+    "Belasting en gehoorzaamheid aan de keizer",
+    "Hoofdbedekking en de maaltijd van de Heer",
+    "Reisplannen en het inzamelen van geld"
+   ],
+   "answer": 1,
+   "exp": "Beide gaan over hoe de gemeente samenkomt.",
+   "passage": {
+    "chapter": 11,
+    "from": 2,
+    "to": 23
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door 1 Korinthe 11",
+   "scenes": [
+    {
+     "title": "Man en vrouw in de dienst",
+     "ref": "1 Korinthe 11:3-16",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Paulus schrijft dat Christus het hoofd is van de man, de man het hoofd van de vrouw en God het hoofd van Christus."
+      },
+      {
+       "k": "text",
+       "text": "Een man die bidt of profeteert, dekt zijn hoofd niet; een vrouw die dat doet, wel. Hij wijst op de schepping en op gewoonten."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 11,
+        "from": 11,
+        "to": 12
+       }
+      },
+      {
+       "k": "text",
+       "text": "Sommigen zien hierin een blijvende regel, anderen een vorm die bij die tijd hoorde. Ook over het woord 'hoofd' verschillen zij."
+      },
+      {
+       "k": "ask",
+       "q": "Wat zegt Paulus over man en vrouw in de Heer?",
+       "options": [
+        "Geen van beiden kan zonder de ander",
+        "De man heeft de vrouw niet nodig",
+        "De vrouw bestaat zonder de man beter"
+       ],
+       "answer": 0,
+       "reply": "Hij sluit af met: alle dingen zijn uit God."
+      }
+     ]
+    },
+    {
+     "title": "Een maaltijd die verdeelt",
+     "ref": "1 Korinthe 11:17-22",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu heeft Paulus geen lof. Als zij samenkomen, is er verdeeldheid."
+      },
+      {
+       "k": "text",
+       "text": "Ieder begint met zijn eigen eten: de een blijft hongerig, de ander is dronken. Zo maken zij wie niets heeft te schande."
+      }
+     ]
+    },
+    {
+     "title": "Brood en beker",
+     "ref": "1 Korinthe 11:23-26",
+     "icon": "cross",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Paulus geeft door wat hij ontving. In de nacht van het verraad nam Jezus brood, dankte en brak het."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 11,
+        "from": 24,
+        "to": 24
+       }
+      },
+      {
+       "k": "text",
+       "text": "Ook de beker nam Hij: het nieuwe verbond in zijn bloed. Elke keer verkondigt de gemeente zo zijn dood, totdat Hij komt."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet de gemeente telkens als zij eet en drinkt?",
+       "options": [
+        "Zij herhaalt het feest van de oogst",
+        "Zij verkondigt de dood van de Heer",
+        "Zij betaalt haar leraren voor het werk"
+       ],
+       "answer": 1,
+       "reply": "En zij kijkt vooruit: totdat Hij komt."
+      }
+     ]
+    },
+    {
+     "title": "Onderzoek jezelf",
+     "ref": "1 Korinthe 11:27-34",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wie op een onwaardige manier eet, maakt zich schuldig. Daarom moet ieder zichzelf onderzoeken. Kerken leggen dit verschillend toe."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 11,
+        "from": 33,
+        "to": 33
+       }
+      },
+      {
+       "k": "text",
+       "text": "Wie erge honger heeft, kan thuis al eten."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let in het tweede stuk op de woorden die kijken naar vroeger, naar nu en naar later.",
+   "passages": [
+    {
+     "chapter": 11,
+     "from": 17,
+     "to": 29
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_11_misstand",
+   "kind": "Meerkeuze",
+   "q": "Wat ging er mis bij de maaltijd?",
+   "options": [
+    "Men kwam nooit meer bij elkaar om te eten",
+    "Men gaf al het eten aan de arme leden weg",
+    "Men wachtte niet en liet armen met honger zitten"
+   ],
+   "answer": 2,
+   "exp": "Juist het samenzijn liet de verschillen zien.",
+   "passage": {
+    "chapter": 11,
+    "from": 20,
+    "to": 22
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_11_gedachtenis",
+   "kind": "Denkvraag",
+   "q": "Waarom herinnert Paulus aan de nacht van het verraad?",
+   "options": [
+    "Om te laten zien waar de maaltijd om draait",
+    "Om uit te leggen hoe brood gebakken wordt",
+    "Om de Romeinen de schuld te geven"
+   ],
+   "answer": 0,
+   "exp": "Jezus gaf Zichzelf; dat past niet bij ieder voor zich.",
+   "passage": {
+    "chapter": 11,
+    "from": 23,
+    "to": 26
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_11_wachten",
+   "kind": "Waar of onwaar",
+   "q": "Paulus vraagt de gelovigen om bij de maaltijd op elkaar te wachten.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Zo zorgen zij dat niemand achterblijft.",
+   "passage": {
+    "chapter": 11,
+    "from": 33,
+    "to": 34
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_11_koppel",
+   "pairs": [
+    [
+     "Het brood",
+     "het lichaam van Christus"
+    ],
+    [
+     "De beker",
+     "het nieuwe verbond"
+    ],
+    [
+     "Ieder mens",
+     "moet zichzelf onderzoeken"
+    ]
+   ],
+   "exp": "Zie de verzen 24, 25 en 28.",
+   "passage": {
+    "chapter": 11,
+    "from": 24,
+    "to": 28
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Aan tafel met Jezus",
+   "body": "Lukas vertelt hoe Jezus op de avond voor zijn dood met zijn leerlingen aan tafel was. De woorden over brood en beker lijken sterk op wat Paulus doorgeeft.",
+   "passages": [
+    {
+     "book": "Lukas",
+     "chapter": 22,
+     "from": 19,
+     "to": 20
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "In Korinthe zat de een vol en de ander hongerig aan dezelfde tafel. Wie wordt bij jou weleens over het hoofd gezien als mensen samen zijn?"
+  }
+ ]
+}

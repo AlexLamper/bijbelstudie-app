@@ -1,0 +1,360 @@
+{
+ "title": "Een goede naam",
+ "chapter": 22,
+ "book": "Spreuken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Twee delen in een hoofdstuk",
+   "body": "De eerste helft hoort nog bij de spreuken van Salomo. Vanaf vers 17 beginnen de woorden der wijzen.",
+   "facts": [
+    {
+     "icon": "star",
+     "label": "Naam",
+     "value": "Hier: hoe mensen over je denken en spreken"
+    },
+    {
+     "icon": "road",
+     "label": "Oude palen",
+     "value": "Stenen die de grens van iemands land aangaven"
+    },
+    {
+     "icon": "book",
+     "label": "Nieuw deel",
+     "value": "Raad die je direct aanspreekt, vaak in langere stukjes"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Waar ben je in het boek?",
+   "body": "Halverwege dit hoofdstuk begint het derde deel: de woorden der wijzen.",
+   "current": 2,
+   "parts": [
+    {
+     "icon": "family",
+     "title": "Lessen van een vader",
+     "range": "1-9",
+     "desc": "Een vader spoort zijn zoon aan om wijs te zijn."
+    },
+    {
+     "icon": "scroll",
+     "title": "Spreuken van Salomo",
+     "range": "10-22",
+     "desc": "Korte spreuken over het dagelijks leven."
+    },
+    {
+     "icon": "book",
+     "title": "Woorden der wijzen",
+     "range": "22-24",
+     "desc": "Raad van wijze mensen."
+    },
+    {
+     "icon": "pen",
+     "title": "Nog meer van Salomo",
+     "range": "25-29",
+     "desc": "Verzameld door de mannen van koning Hizkia."
+    },
+    {
+     "icon": "people",
+     "title": "Agur en Lemuël",
+     "range": "30-31",
+     "desc": "Het slot van het boek."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-spreuken_22_context",
+   "kind": "Meerkeuze",
+   "q": "Waarvoor dienden de oude palen?",
+   "options": [
+    "Om de grens van iemands land aan te geven",
+    "Om tenten aan vast te binden",
+    "Om de weg naar de tempel te wijzen"
+   ],
+   "answer": 0,
+   "exp": "Verzetten was eigenlijk land stelen.",
+   "passage": {
+    "chapter": 22,
+    "from": 28,
+    "to": 28
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Spreuken 22",
+   "scenes": [
+    {
+     "title": "Meer dan geld",
+     "ref": "Spreuken 22:1-4",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een goede naam is meer waard dan grote rijkdom."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 22,
+        "from": 2,
+        "to": 2
+       }
+      },
+      {
+       "k": "text",
+       "text": "Rijk en arm hebben hetzelfde begin: God maakte hen beiden."
+      }
+     ]
+    },
+    {
+     "title": "Jong geleerd",
+     "ref": "Spreuken 22:6-9",
+     "icon": "family",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 22,
+        "from": 6,
+        "to": 6
+       }
+      },
+      {
+       "k": "text",
+       "text": "Wat je vroeg leert, gaat vaak een leven lang mee. Het is een vuistregel, geen garantie."
+      },
+      {
+       "k": "text",
+       "text": "Wie leent, hangt af van de geldschieter. En wie zijn brood met een arme deelt, wordt gezegend."
+      },
+      {
+       "k": "ask",
+       "q": "Wat zegt vers 9 over iemand die zijn brood deelt?",
+       "options": [
+        "Hij zal zelf arm worden",
+        "Hij zal gezegend worden",
+        "Hij moet het terugvragen"
+       ],
+       "answer": 1,
+       "reply": "Een mild oog ziet de ander en geeft."
+      }
+     ]
+    },
+    {
+     "title": "Woorden der wijzen",
+     "ref": "Spreuken 22:17-21",
+     "icon": "book",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Hier verandert de toon. Een leraar zegt: luister goed en bewaar mijn woorden."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 22,
+        "from": 19,
+        "to": 19
+       }
+      },
+      {
+       "k": "text",
+       "text": "Het doel is dus vertrouwen op God, en dat de leerling betrouwbaar kan antwoorden."
+      }
+     ]
+    },
+    {
+     "title": "Sta niet op de arme",
+     "ref": "Spreuken 22:22-23",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De eerste raad: beroof een arme niet, juist omdat hij zich niet kan verweren. Ook niet bij de poort, waar rechtgesproken werd."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 22,
+        "from": 23,
+        "to": 23
+       }
+      },
+      {
+       "k": "text",
+       "text": "De arme lijkt geen verdediger te hebben, maar God zelf neemt zijn zaak op."
+      },
+      {
+       "k": "ask",
+       "q": "Wie komt op voor de arme die beroofd wordt?",
+       "options": [
+        "Niemand in de stad",
+        "De rijkste man",
+        "De HEER zelf"
+       ],
+       "answer": 2,
+       "reply": "Daarom is zijn zwakheid geen vrijbrief."
+      }
+     ]
+    },
+    {
+     "title": "Besmettelijke drift",
+     "ref": "Spreuken 22:24-29",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ga niet om met iemand die snel woedend wordt."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 22,
+        "from": 25,
+        "to": 25
+       }
+      },
+      {
+       "k": "text",
+       "text": "Je neemt zijn manieren over. Verder: sta niet borg als je niet kunt betalen en verzet geen oude grens."
+      },
+      {
+       "k": "text",
+       "text": "Wie vakbekwaam werkt, komt ver: tot bij koningen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op de overgang bij vers 17: daar gaat de leraar 'jij' zeggen en legt hij zijn doel uit.",
+   "passages": [
+    {
+     "chapter": 22,
+     "from": 1,
+     "to": 6
+    },
+    {
+     "chapter": 22,
+     "from": 17,
+     "to": 25
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_22_naam",
+   "kind": "Meerkeuze",
+   "q": "Waarom is een goede naam meer waard dan rijkdom?",
+   "options": [
+    "Vertrouwen en waardering zijn niet te koop",
+    "Met een goede naam betaal je geen schuld",
+    "Rijke mensen krijgen nooit een goede naam"
+   ],
+   "answer": 0,
+   "exp": "Het hoofdstuk zet karakter boven bezit.",
+   "passage": {
+    "chapter": 22,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_22_gelijk",
+   "kind": "Waar of onwaar",
+   "q": "Volgens vers 2 heeft God alleen de rijken gemaakt.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Rijk en arm zijn allebei door Hem gemaakt.",
+   "passage": {
+    "chapter": 22,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_22_denk",
+   "kind": "Denkvraag",
+   "q": "Je merkt dat je sneller uitvalt sinds je veel optrekt met een driftige vriend. Welke raad past?",
+   "options": [
+    "Denken dat karakter nooit besmettelijk is",
+    "Voorzichtig zijn, omdat je zijn paden leert",
+    "Nog meer met hem omgaan om hem te veranderen"
+   ],
+   "answer": 1,
+   "exp": "Vers 24-25 waarschuwt daar precies voor.",
+   "passage": {
+    "chapter": 22,
+    "from": 24,
+    "to": 25
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-spreuken_22_koppel",
+   "pairs": [
+    [
+     "Wie onrecht zaait",
+     "oogst ellende"
+    ],
+    [
+     "Wie leent",
+     "is afhankelijk van de uitlener"
+    ],
+    [
+     "Wie vakwerk levert",
+     "komt bij koningen te staan"
+    ]
+   ],
+   "exp": "Vers 7, 8 en 29.",
+   "passage": {
+    "chapter": 22,
+    "from": 7,
+    "to": 29
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Egyptische verwantschap",
+   "body": "De woorden der wijzen lijken op een Egyptisch wijsheidsboek, het onderwijs van Amenemope. Veel geleerden zien een verband. Opvallend is dat hier het vertrouwen op de HEER voorop staat."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wat hoop je dat mensen over jou zeggen als jij niet in de kamer bent?"
+  }
+ ]
+}

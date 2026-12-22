@@ -1,0 +1,34 @@
+{"title":"Pronken met zwakheid","chapter":11,"book":"2 Korinthe","steps":[
+{"t":"info","stage":"Context","title":"Een dwaas verhaal","body":"In Korinthe zijn andere predikers die zichzelf aanprijzen. Paulus vindt opscheppen dwaas. Toch doet hij het even, met tegenzin, om de gemeente wakker te schudden.","facts":[
+{"icon":"people","label":"De andere predikers","value":"Paulus noemt hen schijnapostelen"},
+{"icon":"warning","label":"Toon","value":"Vol ironie: hij zegt soms iets met een scherpe ondertoon"}]},
+{"t":"mc","stage":"Context","id":"boek-2-corinthiers_11_context","kind":"Meerkeuze","q":"Hoe denkt Paulus zelf over opscheppen?","options":["Hij vindt het dwaas, maar doet het even","Hij vindt het de beste manier van preken","Hij vindt dat alleen leiders het mogen"],"answer":0,"exp":"Houd dat in gedachten: veel in dit hoofdstuk is met tegenzin gezegd.","passage":{"chapter":11,"from":16,"to":18}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 2 Korinthe 11","scenes":[
+{"title":"Bezorgd als een vader","ref":"2 Korinthe 11:1-6","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"Paulus vergelijkt de gemeente met een bruid die hij aan een man, Christus, heeft beloofd."},
+{"k":"text","text":"Hij is bang dat zij worden misleid, zoals de slang Eva misleidde. Zij luisteren wel erg makkelijk naar een andere Jezus en een ander evangelie."},
+{"k":"verse","passage":{"chapter":11,"from":3,"to":3}},
+{"k":"text","text":"Misschien is hij geen groot redenaar, maar hij weet waar hij over spreekt."}]},
+{"title":"Gratis gepreekt","ref":"2 Korinthe 11:7-15","icon":"hand","place":"Macedonië","visual":"none","beats":[
+{"k":"text","text":"Paulus vroeg de Korinthiërs geen geld. Gelovigen uit Macedonië vulden aan wat hij nodig had. Zo was hij niemand tot last."},
+{"k":"text","text":"Zijn tegenstanders doen zich voor als apostelen van Christus, maar misleiden mensen."},
+{"k":"verse","passage":{"chapter":11,"from":14,"to":14}},
+{"k":"text","text":"Een mooie buitenkant zegt dus niet alles."},
+{"k":"ask","q":"Waarom vroeg Paulus de Korinthiërs geen loon?","options":["Omdat hij zelf heel rijk was","Om hen niet tot last te zijn"],"answer":1,"reply":"Hij had wel eens gebrek, maar drukte niet op hen."}]},
+{"title":"Een lijst van ellende","ref":"2 Korinthe 11:16-29","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"De anderen beroepen zich op hun afkomst. Die heeft Paulus ook: Hebreeër, Israëliet, nageslacht van Abraham."},
+{"k":"text","text":"Dan komt geen lijst van successen. Hij noemt slagen, gevangenis, een steniging, schipbreuk, gevaar onderweg, honger en kou."},
+{"k":"verse","passage":{"chapter":11,"from":28,"to":29}},
+{"k":"ask","q":"Wat noemt Paulus om te laten zien dat hij Christus dient?","options":["Wat hij voor Hem heeft doorstaan","Hoeveel mensen hem bewonderen"],"answer":0,"reply":"En daarbovenop komt de dagelijkse zorg om alle gemeenten."}]},
+{"title":"In een mand","ref":"2 Korinthe 11:30-33","icon":"house","place":"Damascus","visual":"map","mapPlaces":["Korinthe"],"beats":[
+{"k":"text","text":"Als hij dan moet roemen, kiest hij zijn zwakheid."},
+{"k":"text","text":"In Damascus wilden ze hem oppakken. Via een raam in de muur liet men hem in een mand zakken, en zo ontkwam hij."},
+{"k":"text","text":"Geen heldenintocht dus, maar een vlucht."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-2-corinthiers_11_volgorde","q":"Zet de gedachte van het hoofdstuk op volgorde","items":["Paulus is bang dat de gemeente wordt misleid","Hij legt uit waarom hij geen loon vroeg","Hij noemt wat hij heeft doorstaan","Hij vertelt over zijn vlucht in een mand"],"exp":"Van zorg gaat het naar verdediging, naar lijden en tot slot naar een vlucht.","passage":{"chapter":11,"from":1,"to":33}},
+{"t":"read","stage":"Lezen","wise":"Lees de lijst hardop. Bedenk dat dit zijn antwoord is aan mensen die met zichzelf pronken.","passages":[{"chapter":11,"from":21,"to":33}]},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_11_zorg","kind":"Meerkeuze","q":"Waar is Paulus bij de gemeente vooral bang voor?","options":["Dat zij van Christus worden weggetrokken","Dat zij de stad moeten verlaten","Dat zij hem geen geld meer sturen"],"answer":0,"exp":"Hij wil dat zij Christus oprecht en zuiver toegewijd blijven.","passage":{"chapter":11,"from":2,"to":4}},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_11_schijn","kind":"Waar of onwaar","q":"Volgens Paulus herken je een verkeerde leraar altijd meteen aan zijn uiterlijk.","options":["Waar","Onwaar"],"answer":1,"exp":"Zij doen zich juist goed voor, als dienaars van gerechtigheid.","passage":{"chapter":11,"from":13,"to":15}},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_11_zwak","kind":"Denkvraag","q":"Waarom draait Paulus het opscheppen om en noemt hij zwakheid?","options":["Omdat hij medelijden en geld wil krijgen","Omdat hij niets goeds over zijn werk kan zeggen","Omdat zijn werk niet om zijn eigen grootheid draait"],"answer":2,"exp":"Wat anderen zouden verzwijgen, zet hij vooraan. Dat past bij een dienaar.","passage":{"chapter":11,"from":30,"to":33}},
+{"t":"match","stage":"Begrip","id":"boek-2-corinthiers_11_koppel","pairs":[["Eva","werd door de slang misleid"],["Broeders uit Macedonië","hielpen Paulus in zijn gebrek"],["Een mand","redde Paulus uit Damascus"]],"exp":"Zie vers 3, vers 9 en vers 33.","passage":{"chapter":11,"from":3,"to":33}},
+{"t":"info","stage":"Verdieping","title":"Damascus","body":"In Handelingen wordt dezelfde ontsnapping verteld. Kort nadat Paulus in Jezus was gaan geloven, wilden tegenstanders hem doden. Zijn leerlingen lieten hem 's nachts in een mand over de muur zakken.","passages":[{"book":"Handelingen","chapter":9,"from":23,"to":25}]},
+{"t":"reflect","stage":"Verdieping","q":"Wat zou jij normaal niet vertellen omdat het geen succes is, maar zegt het toch iets goeds over waar je voor staat?"}]}

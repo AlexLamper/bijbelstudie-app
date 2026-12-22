@@ -1,0 +1,37 @@
+{"title":"Wakker blijven","chapter":5,"book":"1 Thessalonicenzen","steps":[
+ {"t":"info","stage":"Context","title":"En wanneer dan?","body":"Na de troost van hoofdstuk 4 ligt een vraag voor de hand: wanneer gebeurt dit? Paulus geeft geen datum. Hij zegt hoe je kunt leven terwijl je wacht.","facts":[
+  {"icon":"calendar","label":"Dag van de Heer","value":"Een uitdrukking van de profeten voor de dag waarop God ingrijpt"},
+  {"icon":"search","label":"Nuchter","value":"Helder blijven, niet versuft of dronken"}]},
+ {"t":"outline","stage":"Context","title":"Het laatste deel","body":"Uitzien en samen leven.","current":2,"parts":[
+  {"icon":"heart","title":"Terugblik","range":"1-3","desc":"Geloof, werk en goed nieuws"},
+  {"icon":"hand","title":"Leven en sterven","range":"4","desc":"Gewoon leven en hoop"},
+  {"icon":"warning","title":"Waakzaam","range":"5","desc":"De dag van de Heer en korte opdrachten"}]},
+ {"t":"mc","stage":"Context","id":"boek-1-thessalonicenzen_5_context","kind":"Meerkeuze","q":"Wat doet Paulus met de vraag naar het wanneer?","options":["Hij noemt het jaar waarin het gebeurt","Hij zegt dat de vraag alleen voor leiders is","Hij geeft geen datum, maar raad voor het wachten"],"answer":2,"exp":"De tijd blijft onbekend. Het gaat om de manier van leven.","passage":{"chapter":5,"from":1,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 1 Thessalonicenzen 5","scenes":[
+  {"title":"Als een dief","ref":"1 Thessalonicenzen 5:1-5","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dag van de Heer komt als een dief in de nacht: onverwacht. Terwijl mensen zeggen dat alles veilig is, overvalt het hen."},
+   {"k":"verse","passage":{"chapter":5,"from":4,"to":5}},
+   {"k":"text","text":"De gelovigen horen bij het licht. Voor hen hoeft die dag niet te zijn als een inbraak in het donker."}]},
+  {"title":"Wapens voor de dag","ref":"1 Thessalonicenzen 5:6-11","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Daarom: niet slapen, maar waken en nuchter zijn. Paulus gebruikt het beeld van een soldaat."},
+   {"k":"text","text":"Geloof en liefde zijn als een borstplaat, de hoop op redding is als een helm."},
+   {"k":"text","text":"God heeft hen bestemd voor redding door Jezus, die voor hen stierf. Daarom moeten zij elkaar aanmoedigen en opbouwen."},
+   {"k":"ask","q":"Waarmee vergelijkt Paulus de hoop?","options":["Met een zwaard","Met een helm"],"answer":1,"reply":"De hoop beschermt het hoofd. Geloof en liefde beschermen de borst."}]},
+  {"title":"Samen in de gemeente","ref":"1 Thessalonicenzen 5:12-15","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Waardeer de mensen die zich voor de gemeente inzetten en leiding geven. Leef in vrede."},
+   {"k":"verse","passage":{"chapter":5,"from":14,"to":14}},
+   {"k":"text","text":"Ieder vraagt iets anders: wie lui of losgeslagen is vermaning, wie bang is troost, wie zwak is steun. En betaal kwaad niet met kwaad terug."},
+   {"k":"ask","q":"Wat hebben mensen die moedeloos zijn volgens Paulus nodig?","options":["Troost en bemoediging","Een strenge straf"],"answer":0,"reply":"Niet iedereen heeft hetzelfde nodig. Geduld hoort bij allemaal."}]},
+  {"title":"Korte regels, een grote belofte","ref":"1 Thessalonicenzen 5:16-28","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan volgen korte zinnen: wees altijd blij, bid steeds door, dank in alles."},
+   {"k":"text","text":"Doof de Geest niet. Veracht profetie niet, maar toets alles en houd het goede vast."},
+   {"k":"verse","passage":{"chapter":5,"from":23,"to":24}},
+   {"k":"text","text":"Het laatste woord is niet wat zij moeten doen, maar dat God trouw is. Paulus vraagt ook gebed en wil dat de brief aan allen wordt voorgelezen."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-1-thessalonicenzen_5_volgorde","q":"Zet de stappen van het hoofdstuk in de goede volgorde","items":["De dag van de Heer komt onverwacht","Blijf wakker en nuchter","Zorg voor elkaar in de gemeente","God is trouw en zal het doen"],"exp":"Van verwachting naar levenshouding, naar de gemeente en tot slot naar Gods trouw.","passage":{"chapter":5,"from":1,"to":24}},
+ {"t":"read","stage":"Lezen","wise":"Lees de korte opdrachten langzaam, een voor een. Sta stil bij de regel die jou het moeilijkst lijkt.","passages":[{"chapter":5,"from":12,"to":24}]},
+ {"t":"mc","stage":"Begrip","id":"boek-1-thessalonicenzen_5_dief","kind":"Meerkeuze","q":"Wat wil Paulus zeggen met het beeld van de dief?","options":["Dat gelovigen hun huis op slot moeten doen","Dat de dag onverwacht komt","Dat God mensen hun bezit wil afpakken"],"answer":1,"exp":"Een dief kondigt zich niet aan. Zo is het moment niet te voorspellen.","passage":{"chapter":5,"from":2,"to":3}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-thessalonicenzen_5_toets","kind":"Waar of onwaar","q":"Paulus zegt dat je alles wat als profetie klinkt zonder nadenken moet geloven.","options":["Waar","Onwaar"],"answer":1,"exp":"Niet verachten, wel toetsen en het goede vasthouden.","passage":{"chapter":5,"from":20,"to":21}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-thessalonicenzen_5_waken","kind":"Denkvraag","q":"Wat is waken volgens dit hoofdstuk?","options":["Bewust leven in geloof, liefde en hoop","Elke nacht opblijven en naar de lucht kijken","Alle contact met andere mensen vermijden"],"answer":0,"exp":"Het gaat niet om slaapgebrek, maar om een heldere manier van leven.","passage":{"chapter":5,"from":6,"to":8}},
+ {"t":"match","stage":"Begrip","id":"boek-1-thessalonicenzen_5_koppel","pairs":[["Wie losgeslagen is","vermanen"],["Wie moedeloos is","troosten"],["Wie zwak is","steunen"]],"exp":"Paulus noemt de drie in vers 14.","passage":{"chapter":5,"from":14,"to":14}},
+ {"t":"info","stage":"Verdieping","title":"Ook Jezus sprak zo","body":"Jezus gebruikt in het evangelie ook het beeld van een dief: de heer des huizes weet niet op welk uur hij komt. Daarom zegt Jezus dat zijn leerlingen klaar moeten zijn.","passages":[{"book":"Mattheüs","chapter":24,"from":42,"to":44}]},
+ {"t":"reflect","stage":"Verdieping","q":"Dank in alles, schrijft Paulus. Dat is niet hetzelfde als blij zijn met alles. Waar kun jij vandaag voor danken, ook als niet alles goed gaat?"}]}

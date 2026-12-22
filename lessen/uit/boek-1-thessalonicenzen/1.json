@@ -1,0 +1,35 @@
+{"title":"Een geloof dat rondgaat","chapter":1,"book":"1 Thessalonicenzen","steps":[
+ {"t":"info","stage":"Context","title":"Een jonge gemeente","body":"Thessalonica was een grote havenstad in Macedonië, in het noorden van Griekenland. Paulus was er maar kort en moest toen weg. Met deze brief zoekt hij de nieuwe christenen weer op.","facts":[
+  {"icon":"pen","label":"Schrijvers","value":"Paulus, met Silvanus en Timotheüs"},
+  {"icon":"people","label":"Eerste lezers","value":"Nieuwe christenen in Thessalonica"},
+  {"icon":"calendar","label":"Tijd","value":"Waarschijnlijk rond 50-51 na Christus; mogelijk de oudste brief van Paulus"},
+  {"icon":"scroll","label":"Soort tekst","value":"Een warme brief met veel dank, later ook onderwijs"}]},
+ {"t":"outline","stage":"Context","title":"De opbouw van de brief","body":"Eerst kijkt Paulus terug, daarna kijkt hij vooruit.","current":0,"parts":[
+  {"icon":"heart","title":"Terugblik","range":"1-3","desc":"Hun geloof, het optreden van Paulus en het goede nieuws"},
+  {"icon":"hand","title":"Leven en sterven","range":"4","desc":"Hoe je leeft, en hoe het zit met wie gestorven zijn"},
+  {"icon":"warning","title":"Waakzaam","range":"5","desc":"De dag van de Heer en korte opdrachten"}]},
+ {"t":"mc","stage":"Context","id":"boek-1-thessalonicenzen_1_context","kind":"Meerkeuze","q":"Wat weet je over het verblijf van Paulus in Thessalonica?","options":["Hij was er maar kort en moest weg","Hij woonde er jarenlang","Hij is er nooit geweest"],"answer":0,"exp":"Het was een kort bezoek. Daarom schrijft hij hun nu.","passage":{"chapter":1,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 1 Thessalonicenzen 1","scenes":[
+  {"title":"Geloof, liefde, hoop","ref":"1 Thessalonicenzen 1:1-3","icon":"heart","place":"Thessalonica","visual":"map","mapPlaces":[],"beats":[
+   {"k":"text","text":"Na de groet vertelt Paulus dat hij en zijn helpers altijd voor deze mensen danken als zij bidden."},
+   {"k":"verse","passage":{"chapter":1,"from":3,"to":3}},
+   {"k":"text","text":"Drie dingen vallen op. Geloof dat iets doet, liefde die moeite neemt, en hoop op de Heer Jezus die volhoudt."}]},
+  {"title":"Niet alleen woorden","ref":"1 Thessalonicenzen 1:4-6","icon":"dove","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Paulus weet dat God hen heeft uitgekozen. Over hoe die keuze van God precies werkt, denken christenen verschillend."},
+   {"k":"text","text":"Het goede nieuws kwam bij hen niet alleen als praten. Het kwam met kracht, met de Heilige Geest en met volle overtuiging."},
+   {"k":"text","text":"Zij namen het woord aan terwijl het moeilijk voor hen was, en toch met blijdschap."},
+   {"k":"ask","q":"Onder welke omstandigheden namen zij het woord aan?","options":["In veel verdrukking, en toch blij","In alle rust, zonder tegenstand"],"answer":0,"reply":"Tegenslag en blijdschap gaan hier samen. De blijdschap komt van de Heilige Geest."}]},
+  {"title":"Een voorbeeld voor anderen","ref":"1 Thessalonicenzen 1:7-10","icon":"road","place":"Macedonië","visual":"none","beats":[
+   {"k":"text","text":"Hun verhaal reist rond. Gelovigen in Macedonië en Achaje zien hen als voorbeeld, en ook verder weg praat men erover."},
+   {"k":"text","text":"Mensen vertellen wat er veranderde: zij lieten de afgoden los en dienen nu de levende God."},
+   {"k":"verse","passage":{"chapter":1,"from":9,"to":10}},
+   {"k":"text","text":"En zij verwachten Gods Zoon uit de hemel: Jezus, die Hij uit de dood opwekte."},
+   {"k":"ask","q":"Wat veranderde er bij de Thessalonicenzen?","options":["Zij keerden zich van afgoden naar de levende God","Zij verhuisden met elkaar naar een andere stad"],"answer":0,"reply":"Het is een omkeer: weg van de afgoden, naar God toe, en uitzien naar Jezus."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-1-thessalonicenzen_1_volgorde","q":"Zet de gedachten van het hoofdstuk in de goede volgorde","items":["Dank voor geloof, liefde en hoop","Het goede nieuws kwam met kracht","Zij namen het aan, ook bij tegenstand","Hun geloof werd overal bekend"],"exp":"Paulus gaat van danken naar het begin van hun geloof en dan naar het gevolg.","passage":{"chapter":1,"from":2,"to":10}},
+ {"t":"read","stage":"Lezen","wise":"Het hoofdstuk is kort. Lees het in een keer en tel hoe vaak Paulus iets goeds over de lezers zegt.","passages":[{"chapter":1,"from":1,"to":10}]},
+ {"t":"mc","stage":"Begrip","id":"boek-1-thessalonicenzen_1_voorbeeld","kind":"Meerkeuze","q":"Waarom zijn zij een voorbeeld voor andere gelovigen?","options":["Omdat zij de rijkste gemeente van het land zijn","Omdat zij bij tegenstand het woord met blijdschap aannamen","Omdat zij Paulus in hun stad wisten vast te houden"],"answer":1,"exp":"Hun houding onder druk werd verder verteld.","passage":{"chapter":1,"from":6,"to":7}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-thessalonicenzen_1_verwachten","kind":"Wie is het?","q":"Wie verwachten de Thessalonicenzen uit de hemel?","options":["De apostel Paulus","Timotheüs, met een brief","Jezus, de Zoon van God"],"answer":2,"exp":"Zij zien uit naar Gods Zoon, die uit de dood is opgewekt.","passage":{"chapter":1,"from":10,"to":10}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-thessalonicenzen_1_hoop","kind":"Waar of onwaar","q":"Voor Paulus is geloof vooral iets van binnen, dat je aan niets merkt.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij spreekt over werk, moeite en volhouden. Geloof, liefde en hoop zijn zichtbaar.","passage":{"chapter":1,"from":3,"to":8}},
+ {"t":"match","stage":"Begrip","id":"boek-1-thessalonicenzen_1_koppel","pairs":[["Geloof","laat zich zien in werk"],["Liefde","neemt moeite voor anderen"],["Hoop","houdt vol"]],"exp":"Paulus noemt de drie samen in vers 3.","passage":{"chapter":1,"from":3,"to":3}},
+ {"t":"info","stage":"Verdieping","title":"Hoe het begon","body":"Handelingen 17 vertelt over het bezoek aan Thessalonica. Paulus sprak er in de synagoge, sommigen geloofden, en er ontstond zo'n onrust dat hij en Silas 's nachts vertrokken. Dat verklaart waarom de brief over verdrukking spreekt.","passages":[{"book":"Handelingen","chapter":17,"from":1,"to":4},{"book":"Handelingen","chapter":17,"from":10,"to":10}]},
+ {"t":"reflect","stage":"Verdieping","q":"Over deze mensen werd verteld wat er bij hen veranderde. Wat zou je willen dat anderen over jou vertellen?"}]}

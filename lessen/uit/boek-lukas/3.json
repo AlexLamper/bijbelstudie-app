@@ -93,7 +93,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Johannes trekt langs de Jordaan en roept op tot een doop van bekering, om vergeving. Lukas verbindt dit met woorden van Jesaja: maak de weg voor de Heer klaar."
+       "text": "Johannes trekt langs de Jordaan en roept mensen op zich te bekeren en zich te laten dopen, tot vergeving van zonden. Lukas verbindt dit met woorden van Jesaja: maak de weg voor de Heer klaar."
       },
       {
        "k": "text",
@@ -110,7 +110,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Drie groepen stellen dezelfde vraag. Tegen de menigte zegt Johannes: heb je twee hemden of genoeg eten, deel dan."
+       "text": "Drie groepen stellen dezelfde vraag. Tegen de menigte zegt Johannes: wie twee hemden heeft of genoeg eten, moet delen."
       },
       {
        "k": "text",
@@ -138,7 +138,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Mensen vragen zich af of Johannes de Christus is. Hij zegt: na mij komt Iemand die sterker is. Ik doop met water, Hij met de Heilige Geest en vuur."
+       "text": "Mensen vragen zich af of Johannes de Christus is. Hij zegt: na mij komt Iemand die sterker is. Ik ben niet eens goed genoeg om zijn sandalen los te maken. Ik doop met water, Hij met de Heilige Geest en vuur."
       },
       {
        "k": "text",
@@ -263,7 +263,7 @@
     "Als zijn leermeester"
    ],
    "answer": 1,
-   "exp": "Hij vindt zich niet eens waard zijn schoenriem los te maken (3:16).",
+   "exp": "Hij vindt zich niet eens waard de riem van zijn sandalen los te maken (3:16).",
    "passage": {
     "chapter": 3,
     "from": 16,

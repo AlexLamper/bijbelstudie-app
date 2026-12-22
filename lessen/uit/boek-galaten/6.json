@@ -1,0 +1,31 @@
+{"title":"Elkaars lasten dragen","chapter":6,"book":"Galaten","steps":[
+{"t":"info","stage":"Context","title":"Zo ziet het eruit","body":"In hoofdstuk 5 ging het over de vrucht van de Geest. Nu laat Paulus zien hoe die eruitziet als het misgaat in de gemeente. Daarna sluit hij de brief af met zijn eigen hand.","facts":[
+{"icon":"hand","label":"Last","value":"Een gewicht dat te zwaar is om alleen te dragen"},
+{"icon":"pen","label":"Eigen hand","value":"Paulus schrijft het slot zelf, in grote letters"}]},
+{"t":"mc","stage":"Context","id":"boek-galaten_6_context","kind":"Meerkeuze","q":"Wat noemde Paulus in hoofdstuk 5 bij de vrucht van de Geest?","options":["Zachtmoedigheid","Rijkdom","Welsprekendheid"],"answer":0,"exp":"Die zachtheid komt in hoofdstuk 6 meteen van pas.","passage":{"chapter":5,"from":22,"to":23}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Galaten 6","scenes":[
+{"title":"Als iemand valt","ref":"Galaten 6:1-5","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"Stel dat iemand de fout in gaat. Help die persoon dan terug op de goede weg, met zachtheid. En let op jezelf, want jij kunt ook vallen."},
+{"k":"verse","passage":{"chapter":6,"from":2,"to":2}},
+{"k":"text","text":"Ieder moet ook eerlijk naar zijn eigen werk kijken, zonder zich boven een ander te zetten. Ieder heeft een eigen pak te dragen."},
+{"k":"ask","q":"Hoe moet iemand die fout ging geholpen worden?","options":["Door die persoon openlijk te schande te zetten","Met zachtheid, en met oog voor je eigen zwakheid"],"answer":1,"reply":"Herstel is het doel, niet vernedering."}]},
+{"title":"Zaaien en maaien","ref":"Galaten 6:6-10","icon":"grain","place":null,"visual":"none","beats":[
+{"k":"text","text":"Wie onderwijs krijgt, deelt met wie het geeft."},
+{"k":"text","text":"Wat een mens zaait, oogst hij ook. Zaaien voor jezelf loopt uit op verderf, zaaien voor de Geest op eeuwig leven."},
+{"k":"verse","passage":{"chapter":6,"from":9,"to":10}},
+{"k":"ask","q":"Aan wie moeten de gelovigen goed doen?","options":["Aan allen, en zeker aan medegelovigen","Alleen aan wie iets terug kan doen"],"answer":0,"reply":"De kring is wijd, met bijzondere zorg voor wie het geloof delen."}]},
+{"title":"Het echte motief","ref":"Galaten 6:11-13","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"Paulus neemt zelf de pen. Wie op besnijdenis aandringt, wil volgens hem goed voor de dag komen."},
+{"k":"text","text":"Zij willen vervolging om het kruis vermijden en kunnen roemen over hun volgelingen."}]},
+{"title":"Alleen het kruis","ref":"Galaten 6:14-18","icon":"cross","place":null,"visual":"none","beats":[
+{"k":"text","text":"Paulus wil nergens op pochen dan op het kruis van Jezus Christus."},
+{"k":"verse","passage":{"chapter":6,"from":15,"to":15}},
+{"k":"text","text":"Zelf draagt hij littekens die bij zijn dienst aan Jezus horen. De brief eindigt met genade."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-galaten_6_volgorde","q":"Zet het slot van de brief op volgorde","items":["Help wie gevallen is weer overeind","Houd niet op met goed doen","Paulus schrijft zelf over zijn tegenstanders","Hij roemt alleen in het kruis"],"exp":"Van het leven samen gaat het naar de kern van de brief.","passage":{"chapter":6,"from":1,"to":14}},
+{"t":"read","stage":"Lezen","wise":"Vers 2 gaat over lasten, vers 5 over een eigen pak. Denk na hoe die twee naast elkaar kunnen bestaan.","passages":[{"chapter":6,"from":1,"to":10}]},
+{"t":"mc","stage":"Begrip","id":"boek-galaten_6_last","kind":"Meerkeuze","q":"Wat vervullen gelovigen als zij elkaars lasten dragen?","options":["De wet van Christus","De regels van de tempel","De wensen van de leraren"],"answer":0,"exp":"Zo krijgt de liefde uit hoofdstuk 5 handen en voeten.","passage":{"chapter":6,"from":2,"to":2}},
+{"t":"mc","stage":"Begrip","id":"boek-galaten_6_oogst","kind":"Waar of onwaar","q":"Paulus belooft dat de oogst van goed doen altijd meteen te zien is.","options":["Waar","Onwaar"],"answer":1,"exp":"De oogst komt op zijn tijd. Daarom moet je niet opgeven.","passage":{"chapter":6,"from":9,"to":9}},
+{"t":"mc","stage":"Begrip","id":"boek-galaten_6_kruis","kind":"Denkvraag","q":"Waarom zet Paulus het kruis tegenover de besnijdenis?","options":["Omdat het kruis een nieuw uiterlijk teken moet worden","Omdat zijn hoop rust op wat Christus deed","Omdat besnijdenis in Galatië verboden was"],"answer":1,"exp":"Niet wat aan het lichaam gebeurt telt, maar een nieuwe schepping.","passage":{"chapter":6,"from":14,"to":15}},
+{"t":"match","stage":"Begrip","id":"boek-galaten_6_koppel","pairs":[["Zaaien voor jezelf","oogsten van verderf"],["Zaaien voor de Geest","oogsten van eeuwig leven"],["De littekens","horen bij zijn dienst aan Jezus"]],"exp":"Zie vers 8 en vers 17.","passage":{"chapter":6,"from":8,"to":17}},
+{"t":"info","stage":"Verdieping","title":"De brief in een zin","body":"Galaten begon met zorg over een ander evangelie en eindigt bij het kruis en een nieuwe schepping. Daartussen ligt een lijn: door geloof aangenomen, als kind vrij, en daarom vrij om lief te hebben."},
+{"t":"reflect","stage":"Verdieping","q":"Welke last draag jij nu alleen die je met iemand zou kunnen delen, of bij wie zou jij kunnen meedragen?"}]}

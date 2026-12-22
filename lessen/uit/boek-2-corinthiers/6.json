@@ -1,0 +1,31 @@
+{"title":"Arm en toch rijk","chapter":6,"book":"2 Korinthe","steps":[
+{"t":"info","stage":"Context","title":"Niet voor niets","body":"Paulus riep in hoofdstuk 5 op: laat je met God verzoenen. Nu vraagt hij de gemeente dat geschenk niet voor niets te ontvangen. Dan laat hij zien hoe zijn leven als dienaar eruitziet.","facts":[
+{"icon":"hand","label":"Genade","value":"Goedheid van God die je niet verdient"},
+{"icon":"road","label":"Juk","value":"Een houten balk waarmee twee dieren samen trekken"}]},
+{"t":"mc","stage":"Context","id":"boek-2-corinthiers_6_context","kind":"Meerkeuze","q":"Wat is een juk?","options":["Een balk waaraan twee dieren samen trekken","Een zak waarin je zaad meeneemt","Een kleed dat priesters dragen"],"answer":0,"exp":"Paulus gebruikt het als beeld verderop in het hoofdstuk.","passage":{"chapter":6,"from":14,"to":14}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 2 Korinthe 6","scenes":[
+{"title":"Nu is de tijd","ref":"2 Korinthe 6:1-2","icon":"calendar","place":null,"visual":"none","beats":[
+{"k":"text","text":"Paulus haalt woorden van de profeet Jesaja aan: op het goede moment heeft God gehoord en geholpen."},
+{"k":"text","text":"Dat moment is volgens hem nu. Uitstellen hoeft niet."},
+{"k":"verse","passage":{"chapter":6,"from":2,"to":2}}]},
+{"title":"Dienaar in alles","ref":"2 Korinthe 6:3-10","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Paulus wil niemand in de weg staan, zodat er geen kwaad over zijn werk gesproken wordt."},
+{"k":"text","text":"Hij noemt wat hij doorstaat: klappen, gevangenis, rellen, hard werk, slapeloze nachten en honger. Ook noemt hij hoe hij wil zijn: zuiver, geduldig, vriendelijk en liefdevol."},
+{"k":"verse","passage":{"chapter":6,"from":9,"to":10}},
+{"k":"text","text":"Van buiten lijkt het niets. Hij is arm, maar maakt velen rijk. Hij heeft verdriet, maar is toch blij."},
+{"k":"ask","q":"Hoe kan Paulus arm zijn en toch velen rijk maken?","options":["Hij deelt stiekem veel geld uit","Hij brengt iets wat meer waard is dan geld"],"answer":1,"reply":"Hij bezit weinig, maar wat hij brengt over God is een grote rijkdom."}]},
+{"title":"Een ruim hart","ref":"2 Korinthe 6:11-13","icon":"heart","place":"Korinthe","visual":"none","beats":[
+{"k":"text","text":"Dan spreekt hij de Korinthiërs direct aan. Zijn hart staat wijd open voor hen."},
+{"k":"text","text":"Zij houden wat afstand. Als een vader vraagt hij hun ook ruimte voor hem te maken."}]},
+{"title":"Niet samen onder een juk","ref":"2 Korinthe 6:14-18","icon":"house","place":null,"visual":"none","beats":[
+{"k":"text","text":"Paulus waarschuwt: vorm geen span met ongelovigen. Licht en duisternis gaan niet samen, en Gods tempel niet met afgoden."},
+{"k":"verse","passage":{"chapter":6,"from":16,"to":16}},
+{"k":"text","text":"De gemeente is zelf de tempel van de levende God. God wil bij hen wonen en hun Vader zijn. Waarop dit juk in het dagelijks leven allemaal slaat, leggen christenen verschillend uit."},
+{"k":"ask","q":"Wie is volgens dit stuk de tempel van God?","options":["De gelovigen zelf","Het gebouw in de stad Korinthe"],"answer":0,"reply":"Daarom past afgodendienst niet bij hen: God woont onder hen."}]}]},
+{"t":"read","stage":"Lezen","wise":"Vers 8 tot 10 bestaat uit tegenstellingen. Vraag bij elk paar: wat zien mensen, en hoe is het echt?","passages":[{"chapter":6,"from":3,"to":10}]},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_6_tijd","kind":"Meerkeuze","q":"Wat zegt Paulus over het moment om Gods genade aan te nemen?","options":["Dat is pas als iemand oud en wijs is","Dat was alleen in de tijd van Jesaja","Dat moment is nu"],"answer":2,"exp":"Hij leest de woorden van Jesaja als iets voor vandaag.","passage":{"chapter":6,"from":1,"to":2}},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_6_dienaar","kind":"Waar of onwaar","q":"Volgens Paulus blijkt een echte dienaar van God uit een leven zonder tegenslag.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij noemt juist klappen, gevangenis en gebrek, en hoe hij daarin volhoudt.","passage":{"chapter":6,"from":4,"to":10}},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_6_hart","kind":"Meerkeuze","q":"Wat vraagt Paulus van de Korinthiërs in vers 11 tot 13?","options":["Dat zij ook hun hart voor hem openen","Dat zij hem geld sturen voor de reis","Dat zij over zijn moeiten zwijgen"],"answer":0,"exp":"Zijn hart is wijd voor hen. Hij hoopt op hetzelfde terug.","passage":{"chapter":6,"from":11,"to":13}},
+{"t":"match","stage":"Begrip","id":"boek-2-corinthiers_6_koppel","pairs":[["Stervend","en toch in leven"],["Verdrietig","en toch altijd blij"],["Niets hebben","en toch alles bezitten"]],"exp":"Deze paren staan in vers 9 en 10.","passage":{"chapter":6,"from":9,"to":10}},
+{"t":"info","stage":"Verdieping","title":"Woorden van vroeger","body":"In vers 16 tot 18 rijgt Paulus beloften uit het Oude Testament aan elkaar. Een belangrijke is de belofte dat God onder zijn volk wil wonen. Paulus past die toe op de gemeente.","passages":[{"book":"Leviticus","chapter":26,"from":11,"to":12}]},
+{"t":"reflect","stage":"Verdieping","q":"Wat lijkt in jouw leven van buiten klein of arm, maar is voor jou van grote waarde?"}]}

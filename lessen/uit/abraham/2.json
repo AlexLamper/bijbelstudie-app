@@ -1,0 +1,28 @@
+{"title":"Vragen in het donker","chapter":15,"book":"Genesis","steps":[
+{"t":"info","stage":"Context","title":"Geloven en toch vragen","body":"In les 1 vertrok Abram met grote beloften. Nu is er tijd voorbij en heeft hij nog steeds geen kind. In deze les zie je dat vertrouwen en eerlijk vragen bij elkaar kunnen horen.","facts":[{"icon":"family","label":"Het probleem","value":"Zonder zoon lijkt een groot volk onmogelijk"},{"icon":"hand","label":"Verbond","value":"Een plechtige afspraak die bindt"}]},
+{"t":"mc","stage":"Context","id":"abraham_2_context","kind":"Meerkeuze","q":"Waarom is wachten voor Abram zo moeilijk?","options":["Hij is de weg naar huis kwijt","Hij heeft nog geen kind, terwijl God een volk beloofde","Hij mag geen dieren meer houden"],"answer":1,"exp":"De belofte van een groot volk begint met een kind, en dat is er niet.","passage":{"chapter":15,"from":2,"to":3}},
+{"t":"journey","stage":"Verhaallijn","title":"Een nacht met God","scenes":[
+{"title":"Eerlijk zeggen","ref":"Genesis 15:1-4","icon":"question","place":null,"visual":"none","beats":[
+{"k":"text","text":"God zegt: wees niet bang, Ik ben uw schild. Abram antwoordt niet met mooie woorden. Wat heeft hij eraan, zonder kinderen?"},
+{"k":"text","text":"Nu lijkt zijn knecht Eliëzer alles te erven. God zegt: nee, een eigen zoon van u zal uw erfgenaam zijn."},
+{"k":"ask","q":"Hoe reageert God op de klacht van Abram?","options":["Hij geeft antwoord en maakt de belofte duidelijker","Hij verbiedt Abram om te klagen","Hij neemt de belofte terug"],"answer":0,"reply":"God wijst de vraag niet af. Hij zegt nu uitdrukkelijk dat het een eigen zoon wordt."}]},
+{"title":"Kijk omhoog","ref":"Genesis 15:5-6","icon":"star","place":null,"visual":"none","beats":[
+{"k":"text","text":"God neemt Abram mee naar buiten. Hij moet naar de hemel kijken en de sterren tellen, als hij dat kan. Zo groot wordt zijn nageslacht."},
+{"k":"verse","passage":{"chapter":15,"from":6,"to":6}},
+{"k":"text","text":"Er is nog niets veranderd: geen baby, geen land. Toch gelooft Abram God. God rekent hem dat als gerechtigheid: Abram staat zo goed voor God."}]},
+{"title":"Een teken","ref":"Genesis 15:7-12","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"God belooft ook het land. Weer vraagt Abram iets: hoe kan ik dat zeker weten?"},
+{"k":"text","text":"Hij moet dieren halen, ze middendoor delen en de helften tegenover elkaar leggen. Bij zonsondergang valt hij in een diepe slaap."},
+{"k":"ask","q":"Wat vraagt Abram over het land?","options":["Hoe hij zeker kan weten dat het van hem zal zijn","Hoe groot de oogst er zal zijn","Of hij er nu al een stad mag bouwen"],"answer":0,"reply":"Abram geloofde, en zoekt toch houvast. God gaat daarop in."}]},
+{"title":"God bindt zich","ref":"Genesis 15:13-21","icon":"crown","place":null,"visual":"none","beats":[
+{"k":"text","text":"God zegt dat Abrams nakomelingen eerst vreemdelingen zullen zijn en onderdrukt worden. Daarna zullen ze vertrekken met veel bezit."},
+{"k":"text","text":"In het donker gaan een rokende oven en een brandende fakkel tussen de stukken door. Op die dag sluit de HEER een verbond met Abram."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"abraham_2_volgorde","q":"Zet deze nacht in de goede volgorde","items":["Abram zegt dat hij geen kind heeft","God wijst hem op de sterren","Abram deelt de dieren","Vuur gaat tussen de stukken door"],"exp":"Eerst de klacht (2), dan de sterren (5), de dieren (10) en het vuur (17).","passage":{"chapter":15,"from":1,"to":17}},
+{"t":"read","stage":"Lezen","wise":"Kijk wie in dit gedeelte iets vraagt en wie iets belooft. Let vooral op vers 6.","passages":[{"chapter":15,"from":1,"to":6},{"chapter":15,"from":12,"to":18}]},
+{"t":"mc","stage":"Begrip","id":"abraham_2_eerst","kind":"Denkvraag","q":"Waarop rust het vertrouwen van Abram in vers 6?","options":["Op een zoon die al geboren is","Op wat God zegt, terwijl er nog niets te zien is","Op het bezit dat hij verzameld heeft"],"answer":1,"exp":"Abram heeft alleen de belofte. Daarop vertrouwt hij.","passage":{"chapter":15,"from":5,"to":6}},
+{"t":"match","stage":"Begrip","id":"abraham_2_koppel","pairs":[["Sterren","een groot nageslacht"],["Eliëzer","de knecht die zou erven"],["Fakkel","gaat tussen de stukken door"]],"exp":"De sterren staan voor het nageslacht (5), Eliëzer voor de zorg van Abram (2) en de fakkel hoort bij het verbond (17).","passage":{"chapter":15,"from":2,"to":17}},
+{"t":"mc","stage":"Begrip","id":"abraham_2_moeite","kind":"Waar of onwaar","q":"God verzwijgt voor Abram dat zijn nakomelingen het moeilijk zullen krijgen.","options":["Waar","Onwaar"],"answer":1,"exp":"God vertelt eerlijk over de vreemdelingschap en verdrukking die komt.","passage":{"chapter":15,"from":13,"to":14}},
+{"t":"mc","stage":"Begrip","id":"abraham_2_verbond","kind":"Meerkeuze","q":"Wat doet God aan het eind van deze nacht?","options":["Hij sluit een verbond over het land","Hij geeft Abram meteen een zoon","Hij stuurt Abram terug naar zijn familie"],"answer":0,"exp":"God legt zijn belofte vast in een verbond.","passage":{"chapter":15,"from":18,"to":18}},
+{"t":"info","stage":"Verdieping","title":"Tussen de stukken door","body":"Veel uitleggers wijzen op een oud gebruik: wie een verbond sloot, liep tussen gedeelde dieren door, als teken dat hij zijn woord met zijn leven bewaakte. Hier gaat alleen het teken van God erdoor. Abram kijkt en ontvangt."},
+{"t":"reflect","stage":"Verdieping","q":"Abram durft zijn teleurstelling hardop te zeggen. Is dat iets wat jij bij God zou durven?"}
+]}

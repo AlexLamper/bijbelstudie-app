@@ -1,0 +1,32 @@
+{"title":"Vergeven na de pijn","chapter":2,"book":"2 Korinthe","steps":[
+{"t":"info","stage":"Context","title":"Een brief met tranen","body":"In hoofdstuk 1 vertelde Paulus waarom hij nog niet was gekomen: hij wilde de gemeente sparen. Nu gaat hij verder over verdriet dat er tussen hen is geweest, en over iemand die fout zat.","facts":[
+{"icon":"water","label":"Eerder","value":"Paulus schreef de gemeente een brief met veel tranen"},
+{"icon":"question","label":"De man","value":"Wie het was en wat hij precies deed, staat er niet"}]},
+{"t":"mc","stage":"Context","id":"boek-2-corinthiers_2_context","kind":"Meerkeuze","q":"Waarom was Paulus nog niet naar Korinthe gekomen, volgens hoofdstuk 1?","options":["Hij was de weg naar de stad vergeten","Hij wilde de gemeente sparen","De gemeente had hem de toegang geweigerd"],"answer":1,"exp":"Hij bleef weg om hen te sparen. Hoofdstuk 2 sluit daarop aan.","passage":{"chapter":1,"from":23,"to":24}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 2 Korinthe 2","scenes":[
+{"title":"Geen nieuw verdriet","ref":"2 Korinthe 2:1-4","icon":"water","place":null,"visual":"none","beats":[
+{"k":"text","text":"Paulus wil niet opnieuw komen als het alleen verdriet geeft. Als hij de gemeente verdrietig maakt, wie moet hem dan blij maken?"},
+{"k":"text","text":"Daarom schreef hij eerst. Dat viel hem zwaar."},
+{"k":"verse","passage":{"chapter":2,"from":4,"to":4}},
+{"k":"ask","q":"Wat wilde Paulus met zijn brief vol tranen vooral laten merken?","options":["Hoeveel hij van hen houdt","Dat hij het beter weet dan zij"],"answer":0,"reply":"Het ging hem niet om pijn doen. Zij moesten zijn liefde zien."}]},
+{"title":"Nu is het genoeg","ref":"2 Korinthe 2:5-11","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"Iemand had verdriet veroorzaakt, niet alleen aan Paulus maar aan de hele gemeente. De meesten hadden die persoon gestraft."},
+{"k":"text","text":"Paulus zegt: die straf is genoeg. Vergeef hem nu en troost hem, anders gaat hij onder in verdriet. Laat hem weten dat jullie van hem houden."},
+{"k":"verse","passage":{"chapter":2,"from":7,"to":8}},
+{"k":"text","text":"Ook Paulus zelf vergeeft. Zo krijgt de satan, de tegenstander van God, geen kans om de gemeente te schaden."}]},
+{"title":"Geen rust in Troas","ref":"2 Korinthe 2:12-13","icon":"road","place":"Troas","visual":"map","mapPlaces":["Macedonië"],"beats":[
+{"k":"text","text":"In de havenstad Troas kreeg Paulus een mooie kans om over Christus te vertellen."},
+{"k":"text","text":"Toch had hij geen rust, omdat zijn medewerker Titus er niet was. Hij nam afscheid en reisde naar Macedonië."}]},
+{"title":"Een geur die zich verspreidt","ref":"2 Korinthe 2:14-17","icon":"dove","place":null,"visual":"none","beats":[
+{"k":"text","text":"Dan dankt Paulus God. Hij vergelijkt het met een triomftocht, een feestelijke optocht na een overwinning. God verspreidt door hen de kennis van Christus, als een geur."},
+{"k":"text","text":"Niet iedereen reageert hetzelfde. Voor wie gered wordt is het een geur van leven, voor wie verloren gaat een geur van de dood."},
+{"k":"text","text":"Paulus zegt dat hij het woord van God niet verkoopt als handelswaar. Hij spreekt eerlijk, voor Gods ogen."},
+{"k":"ask","q":"Waarmee vergelijkt Paulus de kennis van Christus?","options":["Met een geur die overal komt","Met koopwaar die geld oplevert"],"answer":0,"reply":"Een geur blijft niet op een plek. Koopwaar is juist wat Paulus er niet van maakt."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-2-corinthiers_2_volgorde","q":"Zet de stukken van dit hoofdstuk in de goede volgorde","items":["Paulus legt uit waarom hij eerst schreef","Hij vraagt om de gestrafte persoon te vergeven","Hij vertelt over zijn onrust in Troas","Hij dankt God voor de geur van Christus"],"exp":"Van de tranenbrief gaat het naar vergeving, dan naar zijn reis en tot slot naar dank.","passage":{"chapter":2,"from":1,"to":17}},
+{"t":"read","stage":"Lezen","wise":"Kijk in het stuk over vergeving naar wat de gemeente concreet moet doen. Het zijn meer dingen dan alleen ophouden met straffen.","passages":[{"chapter":2,"from":5,"to":11}]},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_2_vergeven","kind":"Meerkeuze","q":"Waarom moet de gemeente de gestrafte persoon nu vergeven?","options":["Omdat het achteraf toch niet verkeerd was","Omdat Paulus de zaak liever wil vergeten","Omdat hij anders in zijn verdriet kan ondergaan"],"answer":2,"exp":"Straf is niet het einde. De persoon heeft vergeving, troost en liefde nodig.","passage":{"chapter":2,"from":6,"to":8}},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_2_troas","kind":"Waar of onwaar","q":"In Troas vond Paulus geen rust omdat niemand daar naar hem wilde luisteren.","options":["Waar","Onwaar"],"answer":1,"exp":"Er lag juist een open deur. Hij had geen rust omdat hij Titus niet vond.","passage":{"chapter":2,"from":12,"to":13}},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_2_geur","kind":"Denkvraag","q":"Wat wil Paulus zeggen met de twee soorten geur?","options":["Dat dezelfde boodschap verschillend ontvangen wordt","Dat hij voor elke groep een ander verhaal heeft","Dat de boodschap in sommige steden niet werkt"],"answer":0,"exp":"De geur is dezelfde, Christus. De uitwerking verschilt bij wie hem ruikt.","passage":{"chapter":2,"from":15,"to":16}},
+{"t":"match","stage":"Begrip","id":"boek-2-corinthiers_2_koppel","pairs":[["De brief met tranen","moest de liefde van Paulus tonen"],["Vergeving","houdt de satan buiten"],["Titus","werd door Paulus gemist in Troas"]],"exp":"Vers 4 gaat over de brief, vers 10-11 over vergeving en vers 13 over Titus.","passage":{"chapter":2,"from":4,"to":13}},
+{"t":"info","stage":"Verdieping","title":"De triomftocht","body":"Romeinse legeraanvoerders hielden na een grote overwinning een optocht door de stad. Daarbij werd vaak wierook gebrand, zodat je de overwinning ook kon ruiken. Paulus gebruikt dat bekende beeld voor het werk van God."},
+{"t":"reflect","stage":"Verdieping","q":"Paulus vraagt om na de straf ook weer liefde te tonen. Waarom is die tweede stap vaak moeilijker?"}]}

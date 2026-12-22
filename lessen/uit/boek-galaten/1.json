@@ -1,0 +1,40 @@
+{"title":"Geen ander goed nieuws","chapter":1,"book":"Galaten","steps":[
+{"t":"info","stage":"Context","title":"Een brief met haast","body":"Paulus schrijft aan gemeenten in Galatië, in het huidige Turkije. Er zijn leraren gekomen met een andere boodschap. Paulus is zo geschokt dat hij de gebruikelijke dank aan het begin overslaat.","facts":[
+{"icon":"pen","label":"Schrijver","value":"Paulus"},
+{"icon":"people","label":"Eerste lezers","value":"Gemeenten in Galatië, veel van hen niet-Joods"},
+{"icon":"calendar","label":"Tijd","value":"Waarschijnlijk tussen 48 en 55 na Christus"},
+{"icon":"warning","label":"De kwestie","value":"Moeten niet-Joden zich laten besnijden om erbij te horen?"}]},
+{"t":"outline","stage":"Context","title":"Drie stappen","body":"De brief loopt in drie delen. We beginnen bij Paulus zelf.","current":0,"parts":[
+{"icon":"people","title":"Geen ander evangelie","range":"1-2","desc":"Waar de boodschap van Paulus vandaan komt"},
+{"icon":"scroll","title":"Geloof en wet","range":"3-4","desc":"Abraham, de belofte en de taak van de wet"},
+{"icon":"dove","title":"Vrijheid","range":"5-6","desc":"Hoe een vrij mens leeft door de Geest"}]},
+{"t":"mc","stage":"Context","id":"boek-galaten_1_context","kind":"Meerkeuze","q":"Waarom schrijft Paulus deze brief met zoveel haast?","options":["De gemeenten gaan een andere boodschap volgen","De gemeenten hebben hem om geld gevraagd","De gemeenten willen hem als leider afzetten"],"answer":0,"exp":"Het evangelie betekent goed nieuws. Paulus ziet dat het verdraaid wordt.","passage":{"chapter":1,"from":6,"to":7}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Galaten 1","scenes":[
+{"title":"De groet","ref":"Galaten 1:1-5","icon":"pen","place":"Galatië","visual":"none","beats":[
+{"k":"text","text":"Meteen in de eerste zin zegt Paulus dat hij niet door mensen apostel is, maar door Jezus Christus en God de Vader. Een apostel is een gezondene met gezag."},
+{"k":"text","text":"Ook vat hij het goede nieuws al samen: Jezus gaf zichzelf voor onze zonden, om ons te bevrijden uit deze boze wereld."},
+{"k":"verse","passage":{"chapter":1,"from":4,"to":4}}]},
+{"title":"Scherpe woorden","ref":"Galaten 1:6-10","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Paulus is verbaasd dat zij zo snel overlopen. Een ander goed nieuws bestaat volgens hem niet. Er wordt alleen verdraaid."},
+{"k":"text","text":"Zelfs als hijzelf of een engel iets anders zou brengen, mag dat niet worden aangenomen."},
+{"k":"text","text":"Hij schrijft niet om mensen te plezieren. Wie dat wil, kan Christus niet dienen."},
+{"k":"ask","q":"Wat beslist volgens Paulus of een boodschap klopt?","options":["Hoe indrukwekkend de boodschapper is","Of het de boodschap is die zij ontvingen"],"answer":1,"reply":"Zelfs een engel of Paulus zelf mag die boodschap niet veranderen."}]},
+{"title":"Van vervolger tot prediker","ref":"Galaten 1:11-17","icon":"road","place":"Damascus","visual":"none","beats":[
+{"k":"text","text":"Paulus heeft zijn boodschap niet van mensen geleerd. Jezus Christus heeft zich aan hem bekendgemaakt."},
+{"k":"text","text":"Vroeger vervolgde hij de gemeente van God fel. Hij was een ijveraar voor de gebruiken van zijn voorouders."},
+{"k":"verse","passage":{"chapter":1,"from":15,"to":16}},
+{"k":"text","text":"Daarna ging hij niet eerst mensen om advies vragen. Hij ging naar Arabië en later terug naar Damascus."},
+{"k":"ask","q":"Wat deed Paulus voordat God hem riep?","options":["Hij vervolgde de gemeente","Hij leidde de gemeente in Galatië"],"answer":0,"reply":"Juist zijn omkeer laat zien dat hij dit niet zelf bedacht."}]},
+{"title":"Weinig contact met de leiders","ref":"Galaten 1:18-24","icon":"people","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"Pas na drie jaar ging hij naar Jeruzalem. Hij bleef kort bij Petrus en zag verder alleen Jakobus, de broer van de Heer."},
+{"k":"text","text":"De gemeenten in Judea kenden hem niet van gezicht. Zij hoorden alleen dat de vervolger nu het geloof verkondigde."},
+{"k":"text","text":"En zij eerden God om wat er met hem gebeurd was."}]}]},
+{"t":"map","stage":"Gedachtegang","title":"De weg van Paulus","focus":["Damascus","Jeruzalem","Galatië"],"notes":{"Damascus":"Hier keerde Paulus terug na zijn tijd in Arabië","Jeruzalem":"Pas na drie jaar ging hij hierheen","Galatië":"Hier zijn de gemeenten die de brief krijgen"},"tasks":[{"q":"Waar bezocht Paulus na drie jaar Petrus?","place":"Jeruzalem","exp":"Hij bleef daar maar kort. Zijn boodschap had hij al."}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-galaten_1_volgorde","q":"Zet het verhaal van Paulus in de goede volgorde","items":["Hij vervolgt de gemeente","God maakt zijn Zoon aan hem bekend","Hij gaat naar Arabië","Hij bezoekt Petrus in Jeruzalem"],"exp":"Die volgorde is zijn bewijs: de boodschap had hij niet van de leiders.","passage":{"chapter":1,"from":13,"to":18}},
+{"t":"read","stage":"Lezen","wise":"Kijk in vers 11 tot 16 wie het onderwerp is van de zinnen. Wat deed Paulus, en wat deed God?","passages":[{"chapter":1,"from":6,"to":16}]},
+{"t":"mc","stage":"Begrip","id":"boek-galaten_1_bron","kind":"Meerkeuze","q":"Van wie zegt Paulus zijn boodschap te hebben?","options":["Van Petrus en de andere apostelen","Van Jezus Christus zelf","Van zijn Joodse leermeesters"],"answer":1,"exp":"Hij kreeg haar door een openbaring: Jezus maakte zich aan hem bekend.","passage":{"chapter":1,"from":11,"to":12}},
+{"t":"mc","stage":"Begrip","id":"boek-galaten_1_behagen","kind":"Waar of onwaar","q":"Paulus past zijn boodschap aan om bij mensen in de smaak te vallen.","options":["Waar","Onwaar"],"answer":1,"exp":"Dat zou niet passen bij een dienaar van Christus.","passage":{"chapter":1,"from":10,"to":10}},
+{"t":"mc","stage":"Begrip","id":"boek-galaten_1_judea","kind":"Denkvraag","q":"Waarom vertelt Paulus zo uitgebreid over zijn eigen leven?","options":["Om te laten zien dat zijn boodschap van God komt","Om medelijden te krijgen voor zijn verleden","Om te tonen dat hij meer reisde dan anderen"],"answer":0,"exp":"Zijn levensverhaal is deel van zijn betoog.","passage":{"chapter":1,"from":11,"to":20}},
+{"t":"match","stage":"Begrip","id":"boek-galaten_1_koppel","pairs":[["Petrus","door Paulus na drie jaar bezocht"],["Jakobus","de broer van de Heer"],["Gemeenten in Judea","dankten God om de omkeer"]],"exp":"Zie vers 18 tot 24.","passage":{"chapter":1,"from":18,"to":24}},
+{"t":"info","stage":"Verdieping","title":"Zijn roeping in Handelingen","body":"Het boek Handelingen vertelt hoe Paulus op weg naar Damascus een licht zag en de stem van Jezus hoorde. In deze brief noemt hij dat heel kort: God maakte zijn Zoon aan hem bekend.","passages":[{"book":"Handelingen","chapter":9,"from":3,"to":6}]},
+{"t":"reflect","stage":"Verdieping","q":"Paulus wil niet schrijven om mensen te plezieren. Wanneer vind jij het lastig om iets te zeggen dat niet goed valt?"}]}

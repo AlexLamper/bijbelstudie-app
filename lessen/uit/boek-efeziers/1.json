@@ -1,0 +1,38 @@
+{"title":"Een lied vol zegen","chapter":1,"book":"Efeziërs","steps":[
+{"t":"info","stage":"Context","title":"Eerst danken, dan doen","body":"Deze brief is gericht aan gelovigen in Efeze, een grote havenstad in het huidige Turkije. Voordat er ook maar een opdracht komt, wordt uitgebreid verteld wat God heeft gedaan.","facts":[
+{"icon":"pen","label":"Schrijver","value":"Paulus; sommige uitleggers denken aan een latere leerling"},
+{"icon":"people","label":"Eerste lezers","value":"Gelovigen in Efeze"},
+{"icon":"calendar","label":"Tijd","value":"Waarschijnlijk rond 60-62, vanuit gevangenschap"},
+{"icon":"scroll","label":"Stijl","value":"Lange zinnen, als een loflied en een gebed"}]},
+{"t":"outline","stage":"Context","title":"De opbouw","body":"Eerst wat God deed, dan hoe je leeft, en tot slot de strijd.","current":0,"parts":[
+{"icon":"star","title":"Wat God gedaan heeft","range":"1-3","desc":"Zegen, nieuw leven en een muur die valt"},
+{"icon":"road","title":"Hoe je dan leeft","range":"4-5","desc":"Eenheid, een nieuw leven en het gezin"},
+{"icon":"warning","title":"De strijd","range":"6","desc":"Thuis, werk en de wapenrusting van God"}]},
+{"t":"mc","stage":"Context","id":"boek-efeziers_1_context","kind":"Meerkeuze","q":"Waarmee begint deze brief na de groet?","options":["Met een lange lof aan God","Met een lijst van regels","Met een klacht over de lezers"],"answer":0,"exp":"De eerste helft van de brief gaat vooral over wat God deed.","passage":{"chapter":1,"from":3,"to":14}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Efeziërs 1","scenes":[
+{"title":"Gekozen als kinderen","ref":"Efeziërs 1:1-6","icon":"family","place":"Efeze","visual":"none","beats":[
+{"k":"text","text":"Na de groet prijst Paulus God, die in Christus met alle geestelijke zegen heeft gezegend."},
+{"k":"verse","passage":{"chapter":1,"from":4,"to":5}},
+{"k":"text","text":"God koos al voor de schepping, met als doel dat mensen heilig voor Hem leven en als zijn kinderen worden aangenomen. Over hoe die keuze werkt, denken christenen verschillend."},
+{"k":"ask","q":"Als wat wil God mensen volgens dit stuk aannemen?","options":["Als knechten in zijn huis","Als zijn kinderen"],"answer":1,"reply":"Het beeld is dat van een gezin: God neemt aan als kind."}]},
+{"title":"Vrijgekocht","ref":"Efeziërs 1:7-12","icon":"cross","place":null,"visual":"none","beats":[
+{"k":"text","text":"In Christus is er verlossing door zijn bloed: de zonden worden vergeven. Dat komt voort uit Gods rijke genade, goedheid die niemand verdient."},
+{"k":"text","text":"God maakte ook zijn plan bekend, dat eerst verborgen was."},
+{"k":"verse","passage":{"chapter":1,"from":10,"to":10}},
+{"k":"text","text":"Het doel is groter dan een mens: alles in hemel en op aarde samenbrengen onder Christus."}]},
+{"title":"Een zegel","ref":"Efeziërs 1:13-14","icon":"dove","place":null,"visual":"none","beats":[
+{"k":"text","text":"De lezers hoorden het goede nieuws en geloofden. Toen kregen zij de Heilige Geest als zegel, een merk dat zegt: deze is van God."},
+{"k":"text","text":"De Geest is ook een onderpand: een eerste deel dat de hele erfenis belooft."},
+{"k":"ask","q":"Waar is het onderpand een teken van?","options":["Dat er later nog meer komt","Dat alles al volledig ontvangen is"],"answer":0,"reply":"Een onderpand is een begin met een belofte erbij."}]},
+{"title":"Een gebed om zicht","ref":"Efeziërs 1:15-23","icon":"pray","place":null,"visual":"none","beats":[
+{"k":"text","text":"Paulus hoorde van hun geloof en liefde en blijft voor hen danken."},
+{"k":"text","text":"Hij bidt dat de ogen van hun hart opengaan, zodat zij zien welke hoop zij hebben en hoe groot Gods kracht is."},
+{"k":"verse","passage":{"chapter":1,"from":20,"to":21}},
+{"k":"text","text":"Christus is het hoofd, en de gemeente is zijn lichaam."}]}]},
+{"t":"read","stage":"Lezen","wise":"Vers 3 tot 14 is in het Grieks één lange zin. Zoek hoe vaak er staat dat iets in Christus gebeurt.","passages":[{"chapter":1,"from":3,"to":14}]},
+{"t":"mc","stage":"Begrip","id":"boek-efeziers_1_vergeving","kind":"Meerkeuze","q":"Hoe komt volgens dit hoofdstuk de vergeving tot stand?","options":["Door goede daden van de gelovigen","Door het bloed van Christus","Door de tempel in Efeze"],"answer":1,"exp":"De vergeving is een gift uit Gods genade, door Christus.","passage":{"chapter":1,"from":7,"to":7}},
+{"t":"mc","stage":"Begrip","id":"boek-efeziers_1_gebed","kind":"Meerkeuze","q":"Wat bidt Paulus vooral voor de lezers?","options":["Dat zij rijk en gezond blijven","Dat zij God beter leren kennen","Dat zij naar Jeruzalem reizen"],"answer":1,"exp":"Hij vraagt om wijsheid en inzicht in wat God geeft.","passage":{"chapter":1,"from":17,"to":19}},
+{"t":"mc","stage":"Begrip","id":"boek-efeziers_1_hoofd","kind":"Waar of onwaar","q":"Volgens dit hoofdstuk staat Christus boven alle machten.","options":["Waar","Onwaar"],"answer":0,"exp":"God zette Hem aan zijn rechterhand, ver boven elke macht.","passage":{"chapter":1,"from":20,"to":22}},
+{"t":"match","stage":"Begrip","id":"boek-efeziers_1_koppel","pairs":[["De Geest","zegel en onderpand"],["De gemeente","het lichaam van Christus"],["Christus","hoofd boven alles"]],"exp":"Zie vers 13, 14, 22 en 23.","passage":{"chapter":1,"from":13,"to":23}},
+{"t":"info","stage":"Verdieping","title":"Paulus in Efeze","body":"Handelingen vertelt dat Paulus lange tijd in Efeze werkte. De stad stond bekend om de grote tempel van de godin Artemis. Toen veel mensen in Jezus gingen geloven, ontstond daar een oproer.","passages":[{"book":"Handelingen","chapter":19,"from":26,"to":28}]},
+{"t":"reflect","stage":"Verdieping","q":"Als jij een dankgebed zou beginnen zoals dit hoofdstuk, wat zou je dan als eerste noemen?"}]}

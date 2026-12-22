@@ -1,0 +1,339 @@
+{
+ "title": "Veel gaven, een lichaam",
+ "chapter": 12,
+ "book": "1 Korinthe",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Geestelijke gaven",
+   "body": "In Korinthe waren opvallende gaven, zoals spreken in talen. Sommigen leken daardoor belangrijker. Paulus begint een uitleg die drie hoofdstukken duurt.",
+   "facts": [
+    {
+     "icon": "dove",
+     "label": "Gave",
+     "value": "Iets wat de Geest iemand geeft om anderen te dienen"
+    },
+    {
+     "icon": "people",
+     "label": "Talen",
+     "value": "Spreken in een taal die uitleg nodig heeft"
+    },
+    {
+     "icon": "question",
+     "label": "Gaven nu",
+     "value": "Welke gaven er nu nog zijn, zien christenen verschillend"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Deel vier: de gaven",
+   "body": "Hoofdstuk 12, 13 en 14 horen bij elkaar.",
+   "current": 3,
+   "parts": [
+    {
+     "icon": "warning",
+     "title": "Verdeeldheid",
+     "range": "1-4",
+     "desc": "Partijen in de gemeente en het woord van het kruis"
+    },
+    {
+     "icon": "house",
+     "title": "Moraal en huwelijk",
+     "range": "5-7",
+     "desc": "Grenzen, rechtszaken en het huwelijk"
+    },
+    {
+     "icon": "food",
+     "title": "Vrijheid en samenkomst",
+     "range": "8-11",
+     "desc": "Offervlees, rechten en het avondmaal"
+    },
+    {
+     "icon": "people",
+     "title": "De gaven",
+     "range": "12-14",
+     "desc": "Eén lichaam, liefde en orde"
+    },
+    {
+     "icon": "cross",
+     "title": "De opstanding",
+     "range": "15-16",
+     "desc": "De opstanding en de laatste zaken"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-corinthiers_12_context",
+   "kind": "Meerkeuze",
+   "q": "Waarvoor geeft de Geest iemand een gave?",
+   "options": [
+    "Tot nut van de anderen",
+    "Om zelf meer aanzien te krijgen",
+    "Om niemand anders nodig te hebben"
+   ],
+   "answer": 0,
+   "exp": "Ieder krijgt iets waar het geheel wat aan heeft.",
+   "passage": {
+    "chapter": 12,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door 1 Korinthe 12",
+   "scenes": [
+    {
+     "title": "Eén Geest",
+     "ref": "1 Korinthe 12:1-11",
+     "icon": "dove",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Niemand kan echt zeggen dat Jezus Heer is, dan door de Heilige Geest."
+      },
+      {
+       "k": "text",
+       "text": "Er zijn verschillende gaven, diensten en werkingen, maar dezelfde Geest, Heer en God. Wijsheid, geloof, genezing, profetie, talen en meer."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 12,
+        "from": 11,
+        "to": 11
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wie bepaalt welke gave iemand krijgt?",
+       "options": [
+        "De Geest, zoals Hij wil",
+        "De gemeente, door te stemmen",
+        "De gelovige, naar eigen smaak"
+       ],
+       "answer": 0,
+       "reply": "Daarom is er niets om op te scheppen."
+      }
+     ]
+    },
+    {
+     "title": "Een lichaam",
+     "ref": "1 Korinthe 12:12-20",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De gemeente is als een lichaam met veel delen. Allen zijn door één Geest tot één lichaam gedoopt, wie ze ook zijn."
+      },
+      {
+       "k": "text",
+       "text": "Stel dat de voet zegt: ik ben geen hand, dus hoor ik er niet bij. Dat klopt niet."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 12,
+        "from": 17,
+        "to": 17
+       }
+      }
+     ]
+    },
+    {
+     "title": "Niemand is overbodig",
+     "ref": "1 Korinthe 12:21-27",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het oog kan niet tegen de hand zeggen: ik heb jou niet nodig. De zwakste delen zijn juist nodig."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 12,
+        "from": 26,
+        "to": 26
+       }
+      },
+      {
+       "k": "text",
+       "text": "Jullie zijn samen het lichaam van Christus."
+      },
+      {
+       "k": "ask",
+       "q": "Wat gebeurt er als een deel van het lichaam lijdt?",
+       "options": [
+        "De andere delen merken niets",
+        "Alle delen lijden mee",
+        "Het deel wordt zo snel mogelijk vergeten"
+       ],
+       "answer": 1,
+       "reply": "Zorg voor elkaar hoort bij het lichaam."
+      }
+     ]
+    },
+    {
+     "title": "Niet allen hetzelfde",
+     "ref": "1 Korinthe 12:28-31",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God gaf apostelen, profeten, leraars en anderen. Zijn allen apostel? Spreken allen in talen? Het antwoord is steeds nee."
+      },
+      {
+       "k": "text",
+       "text": "Streef naar de beste gaven. En Paulus wijst een nog betere weg."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-1-corinthiers_12_volgorde",
+   "q": "Zet de gedachtegang in de goede volgorde",
+   "items": [
+    "Verschillende gaven, dezelfde Geest",
+    "De gemeente is één lichaam",
+    "Elk deel is nodig",
+    "Niet allen hebben dezelfde gave"
+   ],
+   "exp": "Van de ene Geest gaat Paulus naar het ene lichaam met veel delen.",
+   "passage": {
+    "chapter": 12,
+    "from": 4,
+    "to": 31
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees het stuk over voet, oor en oog hardop. Welk deel zou jij zijn?",
+   "passages": [
+    {
+     "chapter": 12,
+     "from": 14,
+     "to": 27
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_12_minder",
+   "kind": "Meerkeuze",
+   "q": "Wat zegt Paulus tegen wie zich minder belangrijk voelt?",
+   "options": [
+    "Je moet eerst een grotere gave krijgen",
+    "Je kunt beter een andere gemeente zoeken",
+    "Je hoort er helemaal bij"
+   ],
+   "answer": 2,
+   "exp": "God zette elk deel zoals Hij wilde.",
+   "passage": {
+    "chapter": 12,
+    "from": 15,
+    "to": 18
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_12_meer",
+   "kind": "Meerkeuze",
+   "q": "En tegen wie zich belangrijker voelt?",
+   "options": [
+    "Je kunt de ander niet missen",
+    "Je mag over de anderen beslissen",
+    "Je hebt de rest niet meer nodig"
+   ],
+   "answer": 0,
+   "exp": "Oog en hand hebben elkaar nodig.",
+   "passage": {
+    "chapter": 12,
+    "from": 21,
+    "to": 22
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_12_talen",
+   "kind": "Waar of onwaar",
+   "q": "Volgens Paulus spreken alle gelovigen in talen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Zijn vraag verwacht het antwoord nee.",
+   "passage": {
+    "chapter": 12,
+    "from": 29,
+    "to": 30
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_12_koppel",
+   "pairs": [
+    [
+     "De voet",
+     "mag niet zeggen: ik hoor er niet bij"
+    ],
+    [
+     "Het oog",
+     "kan niet zeggen: ik heb je niet nodig"
+    ],
+    [
+     "Een lijdend lid",
+     "de anderen lijden mee"
+    ]
+   ],
+   "exp": "Zie de verzen 15, 21 en 26.",
+   "passage": {
+    "chapter": 12,
+    "from": 15,
+    "to": 26
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "De belofte van de Geest",
+   "body": "Petrus zegt op de Pinksterdag, met woorden van de profeet Joël, dat God zijn Geest uitgiet: op zonen en dochters, jong en oud, ook op dienaren en dienaressen.",
+   "passages": [
+    {
+     "book": "Handelingen",
+     "chapter": 2,
+     "from": 17,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Welke mensen merk je pas op als zij er niet zijn? Wat zegt dat over hoe nodig zij zijn?"
+  }
+ ]
+}

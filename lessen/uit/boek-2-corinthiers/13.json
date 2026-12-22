@@ -1,0 +1,32 @@
+{"title":"Onderzoek jezelf","chapter":13,"book":"2 Korinthe","steps":[
+{"t":"info","stage":"Context","title":"Voor hij komt","body":"Dit is het slot van de brief. Paulus kondigt zijn derde bezoek aan. Aan het eind van hoofdstuk 12 noemde hij zijn zorg: ruzie en mensen die niet waren omgekeerd.","facts":[
+{"icon":"road","label":"Bezoek","value":"Dit wordt de derde keer dat hij komt"},
+{"icon":"people","label":"Getuigen","value":"Een zaak staat vast met twee of drie getuigen"}]},
+{"t":"mc","stage":"Context","id":"boek-2-corinthiers_13_context","kind":"Meerkeuze","q":"Wat was de zorg van Paulus aan het eind van hoofdstuk 12?","options":["Dat hij de weg niet zou vinden","Dat hij ruzie en onbekeerde zonde zou aantreffen","Dat de inzameling te veel zou opleveren"],"answer":1,"exp":"Daarom waarschuwt hij nu voordat hij komt.","passage":{"chapter":12,"from":20,"to":21}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 2 Korinthe 13","scenes":[
+{"title":"Een duidelijke waarschuwing","ref":"2 Korinthe 13:1-4","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Paulus zegt vooraf: als ik kom, zal ik wie verkeerd blijft doen niet ontzien. Klachten worden eerlijk onderzocht, met getuigen."},
+{"k":"text","text":"Sommigen willen bewijs dat Christus door hem spreekt."},
+{"k":"text","text":"Christus werd in zwakheid gekruisigd, maar leeft door de kracht van God. Zo is het ook met zijn dienaars."},
+{"k":"verse","passage":{"chapter":13,"from":4,"to":4}}]},
+{"title":"Kijk naar jezelf","ref":"2 Korinthe 13:5-6","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"Zij wilden Paulus testen. Hij keert de vraag om: test jezelf."},
+{"k":"verse","passage":{"chapter":13,"from":5,"to":5}},
+{"k":"text","text":"Als Christus in hen is, dan zegt dat ook iets over de man die hun over Hem vertelde."},
+{"k":"ask","q":"Wie moeten de Korinthiërs volgens Paulus onderzoeken?","options":["Zichzelf","Alleen hun leiders"],"answer":0,"reply":"De toetsende blik gaat naar binnen."}]},
+{"title":"Liever opbouwen","ref":"2 Korinthe 13:7-10","icon":"house","place":null,"visual":"none","beats":[
+{"k":"text","text":"Paulus bidt dat zij geen kwaad doen. Het gaat hem niet om zijn eigen gelijk, maar om hun goede leven."},
+{"k":"text","text":"Hij schrijft nu alvast, zodat hij bij zijn bezoek niet streng hoeft te zijn. Zijn gezag is er om op te bouwen."},
+{"k":"ask","q":"Waarom schrijft Paulus dit vooraf?","options":["Zodat hij niet meer hoeft te komen","Zodat hij bij zijn bezoek niet streng hoeft te zijn"],"answer":1,"reply":"Een brief nu kan een hard gesprek straks voorkomen."}]},
+{"title":"Groet en zegen","ref":"2 Korinthe 13:11-13","icon":"dove","place":null,"visual":"none","beats":[
+{"k":"text","text":"Na alle scherpte eindigt Paulus warm. Hij vraagt hen blij te zijn, hun leven te herstellen, elkaar te bemoedigen en in vrede te leven."},
+{"k":"verse","passage":{"chapter":13,"from":11,"to":11}},
+{"k":"text","text":"Hij sluit af met een zegen waarin de Heer Jezus Christus, God en de Heilige Geest alle drie genoemd worden."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-2-corinthiers_13_volgorde","q":"Zet het slot van de brief op volgorde","items":["Paulus waarschuwt voor zijn komst","Hij vraagt hen zichzelf te onderzoeken","Hij bidt dat zij het goede doen","Hij groet en zegent hen"],"exp":"Van waarschuwing gaat het naar zelfonderzoek, gebed en zegen.","passage":{"chapter":13,"from":1,"to":13}},
+{"t":"read","stage":"Lezen","wise":"Tel de opdrachten in vers 11. Welke belofte staat erachter?","passages":[{"chapter":13,"from":5,"to":11}]},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_13_doel","kind":"Meerkeuze","q":"Wat wil Paulus het liefst bereiken?","options":["Dat iedereen toegeeft dat hij gelijk had","Dat de gemeente herstelt en het goede doet","Dat zijn tegenstanders de stad verlaten"],"answer":1,"exp":"Hij wil liever zelf zwak lijken dan dat zij kwaad doen.","passage":{"chapter":13,"from":7,"to":9}},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_13_streng","kind":"Waar of onwaar","q":"Paulus zegt dat hij zijn gezag kreeg om mensen af te breken.","options":["Waar","Onwaar"],"answer":1,"exp":"Het is bedoeld om op te bouwen.","passage":{"chapter":13,"from":10,"to":10}},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_13_kracht","kind":"Denkvraag","q":"Waarom noemt Paulus de kruisiging van Christus in dit slot?","options":["Om te laten zien dat zwakheid en Gods kracht samen kunnen gaan","Om te zeggen dat de gemeente gestraft zal worden","Om uit te leggen waarom hij niet meer kan reizen"],"answer":0,"exp":"Dat past bij de hele brief: kracht van God in wat zwak lijkt.","passage":{"chapter":13,"from":3,"to":4}},
+{"t":"match","stage":"Begrip","id":"boek-2-corinthiers_13_koppel","pairs":[["Twee of drie getuigen","nodig om een zaak vast te stellen"],["Zelfonderzoek","nagaan of je in het geloof staat"],["In vrede leven","dan zal de God van vrede er zijn"]],"exp":"Zie vers 1, vers 5 en vers 11.","passage":{"chapter":13,"from":1,"to":11}},
+{"t":"info","stage":"Verdieping","title":"Een bekende zegen","body":"De laatste woorden van deze brief klinken in veel kerken aan het einde van de dienst. Ze noemen de genade van de Heer Jezus Christus, de liefde van God en de gemeenschap van de Heilige Geest. Gemeenschap betekent: verbonden zijn en ergens samen deel aan hebben."},
+{"t":"reflect","stage":"Verdieping","q":"Deze brief begon met troost en eindigt met een zegen. Welke zin of welk beeld uit de brief neem je mee?"}]}

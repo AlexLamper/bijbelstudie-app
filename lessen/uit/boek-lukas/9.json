@@ -117,11 +117,15 @@
       },
       {
        "k": "text",
-       "text": "Jezus zegt dat Hij moet lijden, sterven en opstaan. Wie Hem volgt, neemt elke dag zijn kruis op."
+       "text": "Jezus zegt dat Hij moet lijden, sterven en opstaan. Wie Hem volgt, moet zichzelf opzij zetten en elke dag zijn kruis opnemen."
       },
       {
        "k": "text",
        "text": "Op een berg verandert zijn gezicht en zijn kleren stralen. Mozes en Elia spreken met Hem over zijn heengaan in Jeruzalem."
+      },
+      {
+       "k": "text",
+       "text": "Petrus stelt voor drie tenten te maken, voor Jezus, Mozes en Elia. Dan komt er een wolk, en daaruit klinkt een stem."
       },
       {
        "k": "verse",
@@ -157,7 +161,11 @@
       },
       {
        "k": "text",
-       "text": "Ze denken na over wie de grootste is. Jezus zet een kind naast zich: wie de minste is, is groot."
+       "text": "Ze hebben het erover wie van hen de grootste is. Jezus zet een kind naast zich: wie de minste is, is groot."
+      },
+      {
+       "k": "text",
+       "text": "Johannes heeft een man willen tegenhouden die niet met hen meeloopt, maar in de naam van Jezus boze geesten verdrijft. Jezus zegt dat ze hem niet moeten tegenhouden."
       }
      ]
     },
@@ -246,8 +254,8 @@
    "kind": "Denkvraag",
    "q": "Wat bedoelt Jezus met elke dag je kruis opnemen?",
    "options": [
-    "Altijd een houten kruisje bij je dragen",
-    "Elke dag op zoek gaan naar pijn",
+    "Elke dag expres iets pijnlijks opzoeken",
+    "Elke dag treuren over het lijden van Jezus",
     "Iedere dag jezelf opzij zetten om Hem te volgen"
    ],
    "answer": 2,
@@ -292,7 +300,7 @@
     ],
     [
      "Johannes",
-     "wilde een vreemde uitdrijver stoppen"
+     "wil iemand tegenhouden die niet meeloopt"
     ]
    ],
    "exp": "Drie reacties uit het hoofdstuk (vers 9, 33 en 49).",
@@ -306,7 +314,7 @@
    "t": "info",
    "stage": "Verdieping",
    "title": "Een nieuwe uittocht",
-   "body": "Voor het heengaan van Jezus staat in het Grieks het woord exodus, uittocht. Veel uitleggers zien een verband met Mozes, die het volk uit Egypte leidde. Mozes staat hier zelf naast Jezus."
+   "body": "Voor het heengaan van Jezus (vers 31) staat in het Grieks het woord exodus, uittocht. Veel uitleggers zien een verband met Mozes, die het volk uit Egypte leidde. Mozes staat hier zelf naast Jezus."
   },
   {
    "t": "reflect",

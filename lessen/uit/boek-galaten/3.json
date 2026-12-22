@@ -1,0 +1,40 @@
+{"title":"Abraham geloofde","chapter":3,"book":"Galaten","steps":[
+{"t":"info","stage":"Context","title":"Terug naar Abraham","body":"Aan het eind van hoofdstuk 2 zei Paulus dat een mens door geloof wordt aangenomen. Nu onderbouwt hij dat. Zijn getuige is Abraham, die leefde lang voordat Mozes de wet kreeg.","facts":[
+{"icon":"family","label":"Abraham","value":"Voorvader van het volk Israël"},
+{"icon":"scroll","label":"De wet","value":"De regels die God later via Mozes gaf"}]},
+{"t":"outline","stage":"Context","title":"Het tweede deel","body":"Na het persoonlijke verhaal volgt nu het betoog.","current":1,"parts":[
+{"icon":"people","title":"Geen ander evangelie","range":"1-2","desc":"Waar de boodschap van Paulus vandaan komt"},
+{"icon":"scroll","title":"Geloof en wet","range":"3-4","desc":"Abraham, de belofte en de taak van de wet"},
+{"icon":"dove","title":"Vrijheid","range":"5-6","desc":"Hoe een vrij mens leeft door de Geest"}]},
+{"t":"mc","stage":"Context","id":"boek-galaten_3_context","kind":"Meerkeuze","q":"Waarom kiest Paulus juist Abraham als voorbeeld?","options":["Hij leefde al voordat de wet werd gegeven","Hij was de eerste koning van Israël","Hij schreef de wet zelf op"],"answer":0,"exp":"Wat bij Abraham gold, kan dus niet van de wet afhangen.","passage":{"chapter":3,"from":17,"to":17}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Galaten 3","scenes":[
+{"title":"Hoe begon het bij jullie","ref":"Galaten 3:1-5","icon":"question","place":null,"visual":"none","beats":[
+{"k":"text","text":"Paulus is fel: wie heeft jullie betoverd? Hij had hun Christus, de gekruisigde, helder voor ogen gesteld."},
+{"k":"text","text":"Dan vraagt hij: kregen jullie de Geest door de wet te houden, of door te geloven wat je hoorde?"},
+{"k":"verse","passage":{"chapter":3,"from":3,"to":3}}]},
+{"title":"Kinderen van Abraham","ref":"Galaten 3:6-14","icon":"family","place":null,"visual":"none","beats":[
+{"k":"text","text":"Abraham geloofde God, en dat werd hem tot gerechtigheid gerekend. Wie gelooft, is zo een kind van Abraham."},
+{"k":"text","text":"God had hem al beloofd dat alle volken in hem gezegend zouden worden."},
+{"k":"text","text":"Wie het van de wet verwacht, moet alles doen. Lukt dat niet, dan rust er een vloek op, een oordeel. Christus nam die vloek op zich aan het kruis."},
+{"k":"ask","q":"Wie noemt Paulus hier kinderen van Abraham?","options":["Alleen wie van hem afstamt","Wie gelooft zoals hij"],"answer":1,"reply":"Daarmee kunnen ook mensen uit andere volken erbij horen."}]},
+{"title":"De belofte was er eerst","ref":"Galaten 3:15-18","icon":"calendar","place":null,"visual":"none","beats":[
+{"k":"text","text":"Denk aan een testament of verdrag tussen mensen. Als het vaststaat, verandert niemand het zomaar."},
+{"k":"text","text":"Zo is het met Gods belofte aan Abraham. De wet kwam 430 jaar later en maakt die belofte niet ongeldig."},
+{"k":"text","text":"Paulus wijst erop dat de belofte aan het nageslacht uiteindelijk op Christus uitloopt."},
+{"k":"ask","q":"Wat doet de wet met de eerdere belofte?","options":["Zij maakt haar niet ongeldig","Zij komt voor haar in de plaats"],"answer":0,"reply":"De belofte blijft staan. God gaf haar uit genade."}]},
+{"title":"Waarvoor dan de wet","ref":"Galaten 3:19-25","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"De wet kwam er vanwege de overtredingen, voor een bepaalde tijd. Zij kon geen leven geven."},
+{"k":"text","text":"Paulus noemt haar een tuchtmeester: een oppasser die een kind onder toezicht hield en begeleidde."},
+{"k":"verse","passage":{"chapter":3,"from":24,"to":25}},
+{"k":"text","text":"Over de plaats van de wet voor christenen vandaag denken kerken verschillend."}]},
+{"title":"Een in Christus","ref":"Galaten 3:26-29","icon":"people","place":null,"visual":"none","beats":[
+{"k":"text","text":"Door het geloof zijn zij allemaal kinderen van God. Bij de doop hebben zij Christus als het ware aangetrokken, als een kleed."},
+{"k":"verse","passage":{"chapter":3,"from":28,"to":28}},
+{"k":"text","text":"Wie van Christus is, hoort bij het nageslacht van Abraham en erft wat beloofd is."}]}]},
+{"t":"read","stage":"Lezen","wise":"Zet bij elk stukje een G van geloof of een W van wet. Zo zie je de twee lijnen die Paulus vergelijkt.","passages":[{"chapter":3,"from":6,"to":14},{"chapter":3,"from":23,"to":29}]},
+{"t":"mc","stage":"Begrip","id":"boek-galaten_3_geest","kind":"Meerkeuze","q":"Hoe hadden de Galaten de Geest ontvangen?","options":["Door zich te laten besnijden","Door te geloven wat zij hoorden","Door een reis naar Jeruzalem"],"answer":1,"exp":"Dat hadden zij zelf meegemaakt. Daarom begint Paulus daar.","passage":{"chapter":3,"from":2,"to":5}},
+{"t":"mc","stage":"Begrip","id":"boek-galaten_3_tucht","kind":"Denkvraag","q":"Wat wil het beeld van de tuchtmeester zeggen?","options":["De wet had een taak voor een bepaalde tijd","De wet was van begin af aan een vergissing","De wet is alleen voor kleine kinderen bedoeld"],"answer":0,"exp":"Een oppasser is nuttig, maar niet voor altijd in dezelfde rol.","passage":{"chapter":3,"from":23,"to":25}},
+{"t":"mc","stage":"Begrip","id":"boek-galaten_3_tegen","kind":"Waar of onwaar","q":"Paulus zegt dat de wet tegen de beloften van God ingaat.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij wijst dat krachtig af. De wet kon alleen geen leven geven.","passage":{"chapter":3,"from":21,"to":21}},
+{"t":"match","stage":"Begrip","id":"boek-galaten_3_koppel","pairs":[["De belofte","gegeven aan Abraham"],["De wet","kwam 430 jaar later"],["Christus","nam de vloek op zich"]],"exp":"Zie vers 13, 16 en 17.","passage":{"chapter":3,"from":13,"to":18}},
+{"t":"info","stage":"Verdieping","title":"Het geloof van Abraham","body":"Paulus haalt Genesis aan. God laat Abraham de sterren zien en belooft hem een groot nageslacht. Abraham gelooft het, al heeft hij dan nog geen kind.","passages":[{"book":"Genesis","chapter":15,"from":5,"to":6}]},
+{"t":"reflect","stage":"Verdieping","q":"Vers 28 noemt verschillen die mensen scheiden. Welke scheidslijn zie jij om je heen die hier veel zou veranderen?"}]}

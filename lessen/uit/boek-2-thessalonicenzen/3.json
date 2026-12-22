@@ -1,0 +1,38 @@
+{"title":"Gewoon aan het werk","chapter":3,"book":"2 Thessalonicenzen","steps":[
+ {"t":"info","stage":"Context","title":"Wie werkt er nog?","body":"Sommigen in de gemeente werken niet meer en leven op kosten van anderen. Veel uitleggers denken dat dit samenhangt met de gedachte dat het einde er al was. De tekst zelf noemt die reden niet.","facts":[
+  {"icon":"food","label":"Brood","value":"Hier: wat je nodig hebt om van te leven"},
+  {"icon":"people","label":"Broeder","value":"Een medegelovige, man of vrouw, die bij de gemeente hoort"}]},
+ {"t":"outline","stage":"Context","title":"Het laatste deel","body":"Nu wordt het heel praktisch.","current":2,"parts":[
+  {"icon":"heart","title":"Volhouden","range":"1","desc":"Geloof onder druk"},
+  {"icon":"warning","title":"De dag van de Heer","range":"2","desc":"Niet schrikken"},
+  {"icon":"hand","title":"Aan het werk","range":"3","desc":"Werken en elkaar helpen"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-thessalonicenzen_3_context","kind":"Meerkeuze","q":"Welk probleem pakt Paulus in dit hoofdstuk aan?","options":["Sommigen werken niet en leven ongeregeld","Sommigen werken zo hard dat zij nooit bidden","Sommigen willen de brief niet laten voorlezen"],"answer":0,"exp":"Hij hoort dat er mensen zijn die niet werken en nutteloze dingen doen.","passage":{"chapter":3,"from":11,"to":11}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 2 Thessalonicenzen 3","scenes":[
+  {"title":"Bid voor ons","ref":"2 Thessalonicenzen 3:1-5","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Paulus vraagt gebed: dat het woord van de Heer snel verder gaat en dat hij beschermd wordt tegen slechte mensen."},
+   {"k":"verse","passage":{"chapter":3,"from":3,"to":3}},
+   {"k":"text","text":"Niet iedereen gelooft, maar de Heer is trouw. Paulus vertrouwt erop dat zij zullen doen wat hij vraagt."},
+   {"k":"ask","q":"Waarop vertrouwt Paulus als hij aan gevaar denkt?","options":["Op de vrienden in de stad","Op de trouw van de Heer"],"answer":1,"reply":"De Heer zal hen sterken en bewaren."}]},
+  {"title":"Zijn eigen voorbeeld","ref":"2 Thessalonicenzen 3:6-9","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Houd afstand van wie ongeregeld leeft en zich niet houdt aan wat geleerd is."},
+   {"k":"text","text":"Zelf at Paulus bij niemand gratis. Hij werkte dag en nacht om niemand tot last te zijn."},
+   {"k":"verse","passage":{"chapter":3,"from":9,"to":9}},
+   {"k":"text","text":"Hij mocht wel steun vragen, maar wilde laten zien hoe het kan."}]},
+  {"title":"Werken en eten","ref":"2 Thessalonicenzen 3:10-13","icon":"food","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De regel was al gegeven: wie niet wil werken, moet ook niet eten. Let op het woord wil: het gaat niet om wie niet kan."},
+   {"k":"text","text":"De betrokkenen moeten rustig aan het werk gaan en hun eigen brood verdienen."},
+   {"k":"verse","passage":{"chapter":3,"from":13,"to":13}},
+   {"k":"text","text":"Voor de anderen geldt: word niet moe om goed te doen."},
+   {"k":"ask","q":"Over wie gaat de strenge regel over eten?","options":["Over wie niet wil werken","Over wie door ziekte niet kan werken"],"answer":0,"reply":"Het gaat om onwil. De oproep om goed te doen blijft gewoon staan."}]},
+  {"title":"Vermanen als een broeder","ref":"2 Thessalonicenzen 3:14-18","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Wie niet luistert, moet merken dat het ernst is: ga niet gewoon met hem om, zodat hij zich schaamt."},
+   {"k":"verse","passage":{"chapter":3,"from":15,"to":15}},
+   {"k":"text","text":"Paulus wenst hun vrede. De laatste groet schrijft hij met eigen hand, als teken dat de brief echt is."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-2-thessalonicenzen_3_volgorde","q":"Zet de onderdelen in de goede volgorde","items":["Vraag om gebed","Het voorbeeld van Paulus","De opdracht om te werken","Omgaan met wie niet luistert"],"exp":"Eerst gebed, dan het voorbeeld, de opdracht en ten slotte wat te doen bij onwil.","passage":{"chapter":3,"from":1,"to":15}},
+ {"t":"read","stage":"Lezen","wise":"Let op de balans: Paulus is duidelijk, maar hoe wil hij dat men met de ander blijft omgaan?","passages":[{"chapter":3,"from":6,"to":15}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-thessalonicenzen_3_voorbeeld","kind":"Meerkeuze","q":"Waarom werkte Paulus, ook al mocht hij steun vragen?","options":["Omdat niemand hem iets wilde geven","Om de lezers een voorbeeld te geven","Omdat apostelen geen geld mochten hebben"],"answer":1,"exp":"Hij zegt dat zij hem daarin mochten navolgen.","passage":{"chapter":3,"from":7,"to":9}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-thessalonicenzen_3_vijand","kind":"Waar of onwaar","q":"Wie niet wil luisteren, moet de gemeente als vijand behandelen.","options":["Waar","Onwaar"],"answer":1,"exp":"Niet als vijand, maar vermanen als een broeder.","passage":{"chapter":3,"from":14,"to":15}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-thessalonicenzen_3_afstand","kind":"Denkvraag","q":"Waarvoor is het afstand houden bedoeld?","options":["Om de ander tot inkeer te brengen","Om de ander voorgoed te vergeten","Om zelf beter over te komen"],"answer":0,"exp":"De ander moet zich schamen en veranderen; hij blijft een broeder.","passage":{"chapter":3,"from":14,"to":15}},
+ {"t":"match","stage":"Begrip","id":"boek-2-thessalonicenzen_3_koppel","pairs":[["De Heer","is trouw en bewaart"],["Paulus","werkte dag en nacht"],["De groet","geschreven met eigen hand"]],"exp":"Verzen 3, 8 en 17.","passage":{"chapter":3,"from":3,"to":17}},
+ {"t":"info","stage":"Verdieping","title":"Uitzien en doorwerken","body":"In deze twee brieven gaat veel over de komst van de Heer. Toch eindigt de tweede heel gewoon: werk, eet je eigen brood, blijf goed doen. Verwachting is hier geen reden om het dagelijkse leven los te laten."},
+ {"t":"reflect","stage":"Verdieping","q":"Word niet moe om goed te doen, schrijft Paulus. Waar dreig jij moe te worden, en wat zou je helpen om door te gaan?"}]}

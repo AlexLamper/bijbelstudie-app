@@ -1,0 +1,32 @@
+{"title":"Als een moeder en een vader","chapter":2,"book":"1 Thessalonicenzen","steps":[
+ {"t":"info","stage":"Context","title":"Geen praatjesmaker","body":"In die tijd trokken er sprekers rond die vooral geld of eer zochten. Veel uitleggers denken dat Paulus zich daarom verdedigt. Hij herinnert de lezers aan wat zij zelf gezien hebben.","facts":[
+  {"icon":"road","label":"Filippi","value":"De stad waar Paulus kort daarvoor was mishandeld"},
+  {"icon":"people","label":"Apostel","value":"Iemand die door Christus gezonden is met zijn boodschap"}]},
+ {"t":"mc","stage":"Context","id":"boek-1-thessalonicenzen_2_context","kind":"Meerkeuze","q":"Waar kijkt Paulus in dit hoofdstuk vooral op terug?","options":["Op zijn jeugd voordat hij apostel werd","Op een reis naar het land van Israël","Op de manier waarop hij bij hen werkte"],"answer":2,"exp":"Hij herinnert hen aan zijn optreden toen hij bij hen was.","passage":{"chapter":2,"from":1,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 1 Thessalonicenzen 2","scenes":[
+  {"title":"Moed na mishandeling","ref":"1 Thessalonicenzen 2:1-6","icon":"warning","place":"Filippi","visual":"map","mapPlaces":["Thessalonica"],"beats":[
+   {"k":"text","text":"In Filippi was Paulus slecht behandeld. Toch durfde hij daarna in Thessalonica opnieuw te spreken, ook al was er veel strijd."},
+   {"k":"text","text":"Hij wilde niet mensen naar de mond praten, maar God behagen, die het hart kent. Hij gebruikte geen vleierij en zocht geen geld of eer."},
+   {"k":"ask","q":"Wie wilde Paulus met zijn boodschap tevreden stellen?","options":["God, die het hart kent","De mensen die hem het meest gaven"],"answer":0,"reply":"Daarom praatte hij niet zoals mensen het graag wilden horen."}]},
+  {"title":"Zacht en hard werkend","ref":"1 Thessalonicenzen 2:7-12","icon":"family","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Paulus vergelijkt zich met een moeder die haar eigen kinderen koestert. Hij gaf niet alleen het evangelie, maar ook zichzelf."},
+   {"k":"verse","passage":{"chapter":2,"from":8,"to":8}},
+   {"k":"text","text":"Hij werkte dag en nacht om niemand tot last te zijn."},
+   {"k":"text","text":"Ook was hij als een vader: hij moedigde ieder aan om te leven zoals het past bij God, die hen roept."},
+   {"k":"ask","q":"Waarom werkte Paulus dag en nacht?","options":["Om een groot huis te kunnen kopen","Om niemand van hen tot last te zijn"],"answer":1,"reply":"Hij wilde niet op hun kosten leven, al had hij als apostel iets kunnen vragen."}]},
+  {"title":"Woord van God","ref":"1 Thessalonicenzen 2:13-16","icon":"book","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Paulus dankt dat zij zijn boodschap niet zagen als een mening van mensen, maar als Gods woord. Dat woord werkt in hen."},
+   {"k":"text","text":"Zij kregen te lijden van hun eigen stadgenoten, zoals de gemeenten in Judea van de hunne."},
+   {"k":"text","text":"Paulus oordeelt scherp over de mensen daar die Jezus lieten doden en het spreken tot andere volken tegenhielden. Het gaat om die tegenstanders. Paulus was zelf Jood."}]},
+  {"title":"Gemis","ref":"1 Thessalonicenzen 2:17-20","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Paulus was van hen gescheiden, maar niet met zijn hart. Hij wilde meer dan eens terugkomen, maar de satan hield hem tegen."},
+   {"k":"verse","passage":{"chapter":2,"from":19,"to":20}},
+   {"k":"text","text":"Als de Heer Jezus komt, zijn juist zij zijn blijdschap en erekroon."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-1-thessalonicenzen_2_volgorde","q":"Zet het verhaal van Paulus in de goede volgorde","items":["Hij wordt slecht behandeld in Filippi","Hij spreekt toch in Thessalonica","Hij raakt van de gemeente gescheiden","Hij wil terug, maar wordt tegengehouden"],"exp":"Eerst Filippi, dan het werk in Thessalonica, daarna het afscheid en het verlangen.","passage":{"chapter":2,"from":2,"to":18}},
+ {"t":"read","stage":"Lezen","wise":"Onderstreep in gedachten de woorden uit het gezin. Wat zegt dat over hoe Paulus met mensen omging?","passages":[{"chapter":2,"from":3,"to":12}]},
+ {"t":"mc","stage":"Begrip","id":"boek-1-thessalonicenzen_2_moeder","kind":"Meerkeuze","q":"Wat wil Paulus zeggen met het beeld van een moeder?","options":["Dat alleen vrouwen de gemeente mochten leiden","Dat de gemeente uit kleine kinderen bestond","Dat hij met zachtheid en liefde voor hen zorgde"],"answer":2,"exp":"Hij was vriendelijk en gaf zichzelf, zoals een moeder voor haar kinderen.","passage":{"chapter":2,"from":7,"to":8}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-thessalonicenzen_2_woord","kind":"Waar of onwaar","q":"De Thessalonicenzen zagen de boodschap als slechts een mening van Paulus.","options":["Waar","Onwaar"],"answer":1,"exp":"Zij namen haar aan als woord van God.","passage":{"chapter":2,"from":13,"to":13}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-thessalonicenzen_2_eer","kind":"Denkvraag","q":"Waaraan konden de lezers merken dat Paulus niet op eigen voordeel uit was?","options":["Hij sprak alleen waar niemand hem tegensprak","Hij werkte zelf en zocht geen eer bij mensen","Hij liet anderen het zware werk voor zich doen"],"answer":1,"exp":"Zijn gedrag liet het zien: geen vleierij, geen hebzucht, hard werken.","passage":{"chapter":2,"from":5,"to":10}},
+ {"t":"match","stage":"Begrip","id":"boek-1-thessalonicenzen_2_koppel","pairs":[["Als een moeder","zacht zorgen"],["Als een vader","aanmoedigen en vermanen"],["Als een kroon","de gemeente zelf"]],"exp":"Moeder (vers 7), vader (11) en kroon (19).","passage":{"chapter":2,"from":7,"to":19}},
+ {"t":"info","stage":"Verdieping","title":"Werken met eigen handen","body":"Volgens Handelingen 18 was Paulus tentenmaker van beroep en werkte hij in Korinthe samen met Aquila en Priscilla. Zo kon hij het evangelie brengen zonder er geld voor te vragen.","passages":[{"book":"Handelingen","chapter":18,"from":2,"to":3}]},
+ {"t":"reflect","stage":"Verdieping","q":"Paulus gaf niet alleen een boodschap, maar ook zichzelf. Wie heeft dat voor jou gedaan, en hoe merkte je dat?"}]}

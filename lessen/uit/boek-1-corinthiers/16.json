@@ -1,0 +1,311 @@
+{
+ "title": "Geld, plannen en groeten",
+ "chapter": 16,
+ "book": "1 Korinthe",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Van de hoogte naar de agenda",
+   "body": "Na de grote woorden over de opstanding volgen gewone zaken: een inzameling, reisplannen en groeten. Geloof heeft ook met geld en afspraken te maken.",
+   "facts": [
+    {
+     "icon": "hand",
+     "label": "Inzameling",
+     "value": "Geld voor de gelovigen in Jeruzalem"
+    },
+    {
+     "icon": "road",
+     "label": "Reisplan",
+     "value": "Paulus wil via Macedonië naar Korinthe"
+    },
+    {
+     "icon": "people",
+     "label": "Medewerkers",
+     "value": "Timotheüs, Apollos en anderen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-corinthiers_16_context",
+   "kind": "Meerkeuze",
+   "q": "Voor wie is de inzameling bedoeld?",
+   "options": [
+    "Voor de rechters in Korinthe",
+    "Voor de gelovigen in Jeruzalem",
+    "Voor een nieuwe tempel in Efeze"
+   ],
+   "answer": 1,
+   "exp": "De gave wordt later naar Jeruzalem gebracht.",
+   "passage": {
+    "chapter": 16,
+    "from": 1,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door 1 Korinthe 16",
+   "scenes": [
+    {
+     "title": "Elke week iets apart",
+     "ref": "1 Korinthe 16:1-4",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Paulus vraagt om op de eerste dag van de week iets opzij te leggen, naar wat ieder heeft verdiend."
+      },
+      {
+       "k": "text",
+       "text": "Zo hoeft er niet haastig verzameld te worden als hij komt. Mensen die zij zelf kiezen, brengen het naar Jeruzalem."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe moeten zij het geld bijeenbrengen?",
+       "options": [
+        "Geregeld, ieder naar zijn vermogen",
+        "In één keer, ieder hetzelfde bedrag",
+        "Alleen de rijken, als Paulus komt"
+       ],
+       "answer": 0,
+       "reply": "Zo wordt geven een gewoonte zonder druk."
+      }
+     ]
+    },
+    {
+     "title": "Een open deur",
+     "ref": "1 Korinthe 16:5-12",
+     "icon": "road",
+     "place": "Efeze",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Paulus wil via Macedonië komen en misschien de winter bij hen blijven. Nu blijft hij nog in Efeze."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 16,
+        "from": 9,
+        "to": 9
+       }
+      },
+      {
+       "k": "text",
+       "text": "Komt Timotheüs, laat hem dan niet klein behandeld worden. Apollos wilde nu nog niet komen."
+      }
+     ],
+     "mapPlaces": [
+      "Efeze",
+      "Macedonië",
+      "Korinthe"
+     ]
+    },
+    {
+     "title": "Vijf korte woorden",
+     "ref": "1 Korinthe 16:13-18",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wees waakzaam, sta vast in het geloof, wees moedig en sterk."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 16,
+        "from": 14,
+        "to": 14
+       }
+      },
+      {
+       "k": "text",
+       "text": "Hij prijst het huis van Stefanas, dat zich inzet voor de gelovigen."
+      }
+     ]
+    },
+    {
+     "title": "Met eigen hand",
+     "ref": "1 Korinthe 16:19-24",
+     "icon": "pen",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Gemeenten uit Asia groeten, en ook Aquila en Priscilla met de gemeente in hun huis."
+      },
+      {
+       "k": "text",
+       "text": "Dan schrijft Paulus zelf de laatste groet. Zijn liefde is met hen allen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is opvallend aan het slot?",
+       "options": [
+        "Paulus breekt elk contact met de gemeente af",
+        "Na alle kritiek verzekert Paulus hen van zijn liefde",
+        "Paulus noemt niemand meer bij naam"
+       ],
+       "answer": 1,
+       "reply": "De scherpe brief eindigt warm."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Gedachtegang",
+   "title": "Waar Paulus is en heen wil",
+   "focus": [
+    "Efeze",
+    "Macedonië",
+    "Korinthe"
+   ],
+   "notes": {
+    "Efeze": "Hier is Paulus als hij schrijft",
+    "Macedonië": "Hier wil hij doorheen reizen",
+    "Korinthe": "Hier wil hij een tijd blijven"
+   },
+   "tasks": [
+    {
+     "q": "Waar blijft Paulus voorlopig?",
+     "place": "Efeze",
+     "exp": "Hij ziet daar een grote kans, ondanks tegenstanders."
+    },
+    {
+     "q": "Waar wil hij na Macedonië heen?",
+     "place": "Korinthe",
+     "exp": "Hij wil niet alleen even langskomen."
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek tussen de praktische zaken de korte opdrachten. Welke zou jij onthouden?",
+   "passages": [
+    {
+     "chapter": 16,
+     "from": 1,
+     "to": 9
+    },
+    {
+     "chapter": 16,
+     "from": 13,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_16_deur",
+   "kind": "Meerkeuze",
+   "q": "Waarom blijft Paulus nog in Efeze?",
+   "options": [
+    "Hij is daar ziek en kan niet lopen",
+    "De gemeente in Korinthe wil hem niet zien",
+    "Er is een grote kans, ook al zijn er tegenstanders"
+   ],
+   "answer": 2,
+   "exp": "Kansen en tegenstand gaan samen.",
+   "passage": {
+    "chapter": 16,
+    "from": 8,
+    "to": 9
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_16_liefde",
+   "kind": "Meerkeuze",
+   "q": "Hoe moet volgens Paulus alles gebeuren?",
+   "options": [
+    "In liefde",
+    "In stilte",
+    "In haast"
+   ],
+   "answer": 0,
+   "exp": "Dat sluit aan bij hoofdstuk 13.",
+   "passage": {
+    "chapter": 16,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_16_apollos",
+   "kind": "Waar of onwaar",
+   "q": "Apollos kwam op dat moment met de brief mee naar Korinthe.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij wilde nu nog niet; later zou hij komen.",
+   "passage": {
+    "chapter": 16,
+    "from": 12,
+    "to": 12
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_16_koppel",
+   "pairs": [
+    [
+     "Timotheüs",
+     "moet in vrede ontvangen worden"
+    ],
+    [
+     "Stefanas",
+     "zet zich in voor de gelovigen"
+    ],
+    [
+     "Aquila",
+     "heeft een gemeente aan huis"
+    ]
+   ],
+   "exp": "Zie de verzen 10, 15 en 19.",
+   "passage": {
+    "chapter": 16,
+    "from": 10,
+    "to": 19
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "De gift en de gelijkheid",
+   "body": "Over deze inzameling schrijft Paulus later meer. In 2 Korinthe legt hij uit dat het niet de bedoeling is dat de een tekortkomt door de ander te helpen, maar dat er evenwicht ontstaat.",
+   "passages": [
+    {
+     "book": "2 Korinthe",
+     "chapter": 8,
+     "from": 13,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "De brief ging over veel problemen en eindigt met liefde. Wat uit deze brief wil jij meenemen?"
+  }
+ ]
+}

@@ -1,0 +1,334 @@
+{
+ "title": "Geduld en barmhartigheid",
+ "chapter": 19,
+ "book": "Spreuken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Arm, rijk en geduldig",
+   "body": "In dit hoofdstuk komt de arme vaak terug. Ook gaat het over woede, gezin en de plannen die mensen maken.",
+   "facts": [
+    {
+     "icon": "hand",
+     "label": "Lenen",
+     "value": "Wie leent, verwacht zijn bezit terug"
+    },
+    {
+     "icon": "family",
+     "label": "Gezin",
+     "value": "Ouders, kinderen en huwelijk"
+    },
+    {
+     "icon": "crown",
+     "label": "Koning",
+     "value": "Zijn boosheid of gunst had grote gevolgen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-spreuken_19_context",
+   "kind": "Meerkeuze",
+   "q": "Wat verwacht iemand die iets uitleent?",
+   "options": [
+    "Dat hij het voorgoed kwijt is",
+    "Dat de ander zijn knecht wordt",
+    "Dat hij het later terugkrijgt"
+   ],
+   "answer": 2,
+   "exp": "Dat gewone idee maakt het beeld in vers 17 zo sterk.",
+   "passage": {
+    "chapter": 19,
+    "from": 17,
+    "to": 17
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Spreuken 19",
+   "scenes": [
+    {
+     "title": "Liever arm en eerlijk",
+     "ref": "Spreuken 19:1-7",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een arme die oprecht leeft, is beter dan iemand die vals praat."
+      },
+      {
+       "k": "text",
+       "text": "Haast zonder kennis gaat mis. En wie zelf de fout in gaat, wordt soms boos op God."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 19,
+        "from": 4,
+        "to": 4
+       }
+      },
+      {
+       "k": "text",
+       "text": "De spreuk beschrijft hoe het vaak gaat: rijkdom trekt mensen, armoede maakt eenzaam. Zij zegt niet dat dat goed is."
+      }
+     ]
+    },
+    {
+     "title": "Een fout voorbijgaan",
+     "ref": "Spreuken 19:11-12",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 19,
+        "from": 11,
+        "to": 11
+       }
+      },
+      {
+       "k": "text",
+       "text": "Verstand remt de woede. Niet elke belediging hoeft beantwoord te worden."
+      },
+      {
+       "k": "text",
+       "text": "Het siert iemand als hij kan vergeven."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is volgens vers 11 een sieraad voor iemand?",
+       "options": [
+        "Een fout van een ander voorbijgaan",
+        "Zijn woede duidelijk laten zien",
+        "Altijd meteen zijn gelijk halen"
+       ],
+       "answer": 0,
+       "reply": "Dat is geen zwakte maar inzicht."
+      }
+     ]
+    },
+    {
+     "title": "Lenen aan God",
+     "ref": "Spreuken 19:17-17",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu komt een van de opvallendste spreuken van het boek."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 19,
+        "from": 17,
+        "to": 17
+       }
+      },
+      {
+       "k": "text",
+       "text": "Wie zich over een arme ontfermt, leent als het ware aan God zelf. Hij zal het vergoeden."
+      },
+      {
+       "k": "text",
+       "text": "De arme kan misschien niets teruggeven. God trekt zich dat aan."
+      },
+      {
+       "k": "ask",
+       "q": "Aan wie leent iemand die een arme helpt?",
+       "options": [
+        "Aan de koning",
+        "Aan de HEER",
+        "Aan zijn familie"
+       ],
+       "answer": 1,
+       "reply": "God rekent het als iets dat aan Hem gegeven is."
+      }
+     ]
+    },
+    {
+     "title": "Plannen en raad",
+     "ref": "Spreuken 19:20-23",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Luister naar raad en neem onderwijs aan, dan word je uiteindelijk wijs."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 19,
+        "from": 21,
+        "to": 21
+       }
+      },
+      {
+       "k": "text",
+       "text": "Een mens kan veel bedenken. Wat God besluit, blijft staan."
+      }
+     ]
+    },
+    {
+     "title": "Lui en ontrouw",
+     "ref": "Spreuken 19:24-29",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Met humor: de luiaard steekt zijn hand in de schaal en is te moe om haar naar zijn mond te brengen."
+      },
+      {
+       "k": "text",
+       "text": "Ernstiger is het als een kind zijn vader en moeder mishandelt of wegjaagt: dat brengt schande."
+      },
+      {
+       "k": "text",
+       "text": "Ook een valse getuige die met het recht spot, krijgt een scherpe waarschuwing."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek de spreuken over de arme: vers 1, 4, 7, 17 en 22. Wat is het verschil ertussen?",
+   "passages": [
+    {
+     "chapter": 19,
+     "from": 1,
+     "to": 7
+    },
+    {
+     "chapter": 19,
+     "from": 11,
+     "to": 12
+    },
+    {
+     "chapter": 19,
+     "from": 17,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_19_leen",
+   "kind": "Meerkeuze",
+   "q": "Wat wil vers 17 zeggen?",
+   "options": [
+    "Wie helpt, wordt altijd meteen rijk",
+    "Je moet armen alleen geld lenen met rente",
+    "God neemt hulp aan een arme heel persoonlijk"
+   ],
+   "answer": 2,
+   "exp": "Wat je aan hem doet, ziet God als aan Hem gedaan.",
+   "passage": {
+    "chapter": 19,
+    "from": 17,
+    "to": 17
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_19_haast",
+   "kind": "Waar of onwaar",
+   "q": "Volgens vers 2 is haast zonder kennis een goede eigenschap.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Wie overhaast te werk gaat, gaat de fout in.",
+   "passage": {
+    "chapter": 19,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_19_denk",
+   "kind": "Denkvraag",
+   "q": "Iemand verknoeit zelf een kans en geeft God daarvan de schuld. Welk vers raakt dat?",
+   "options": [
+    "Dat over dwaasheid die iemands weg bederft",
+    "Dat over de koning als brullende leeuw",
+    "Dat over huis en goed van de vaderen"
+   ],
+   "answer": 0,
+   "exp": "Vers 3 beschrijft precies die omkering.",
+   "passage": {
+    "chapter": 19,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-spreuken_19_koppel",
+   "pairs": [
+    [
+     "Verstand",
+     "houdt de woede tegen"
+    ],
+    [
+     "Een goede vrouw",
+     "is een gave van de HEER"
+    ],
+    [
+     "Gods raad",
+     "blijft bestaan"
+    ]
+   ],
+   "exp": "Vers 11, 14 en 21.",
+   "passage": {
+    "chapter": 19,
+    "from": 11,
+    "to": 21
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Wat je aan de minste doet",
+   "body": "Jezus vertelt later dat wat iemand voor een geringe broeder doet, voor Hem gedaan is. Dat ligt in het verlengde van vers 17.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 25,
+     "from": 40,
+     "to": 40
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wie in je omgeving kan jou niets teruggeven, maar zou wel je aandacht kunnen gebruiken?"
+  }
+ ]
+}

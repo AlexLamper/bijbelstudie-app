@@ -1,0 +1,338 @@
+{
+ "title": "Vrede in huis",
+ "chapter": 17,
+ "book": "Spreuken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Ruzie en vriendschap",
+   "body": "Veel spreuken hier gaan over mensen dicht bij elkaar: een huis, een vriend, een ruzie die begint. Ook over eerlijk rechtspreken.",
+   "facts": [
+    {
+     "icon": "house",
+     "label": "Huis",
+     "value": "De plek waar vrede of ruzie het meest voelbaar is"
+    },
+    {
+     "icon": "water",
+     "label": "Dijkbeeld",
+     "value": "Water dat door een klein gat begint te stromen"
+    },
+    {
+     "icon": "search",
+     "label": "Smeltkroes",
+     "value": "Een pot waarin men zilver zuiverde"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-spreuken_17_context",
+   "kind": "Meerkeuze",
+   "q": "Waarvoor diende een smeltkroes?",
+   "options": [
+    "Om water in huis te bewaren",
+    "Om brood op te bakken",
+    "Om zilver te verhitten en te zuiveren"
+   ],
+   "answer": 2,
+   "exp": "Zoals vuur metaal test, zo test de HEER harten.",
+   "passage": {
+    "chapter": 17,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Spreuken 17",
+   "scenes": [
+    {
+     "title": "Droog brood met rust",
+     "ref": "Spreuken 17:1-3",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Liever een droge hap in vrede dan een vol huis met vlees en ruzie."
+      },
+      {
+       "k": "text",
+       "text": "Ook hoort hierbij: wie een arme bespot, beledigt God, die hem gemaakt heeft."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 17,
+        "from": 3,
+        "to": 3
+       }
+      },
+      {
+       "k": "text",
+       "text": "Een mens kan veel verbergen achter een mooi huis of mooie woorden. God kijkt naar wat er vanbinnen zit."
+      }
+     ]
+    },
+    {
+     "title": "Stoppen voor het breekt",
+     "ref": "Spreuken 17:9-14",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wie een fout toedekt, zoekt liefde. Wie de zaak steeds weer ophaalt, kan goede vrienden scheiden."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 17,
+        "from": 14,
+        "to": 14
+       }
+      },
+      {
+       "k": "text",
+       "text": "Een ruzie is als water dat door een kleine opening komt: eerst weinig, daarna niet meer te stoppen."
+      },
+      {
+       "k": "ask",
+       "q": "Wanneer kun je volgens vers 14 het beste met ruzie ophouden?",
+       "options": [
+        "Voordat zij echt losbarst",
+        "Als de ander heeft verloren",
+        "Nadat alles is uitgesproken"
+       ],
+       "answer": 0,
+       "reply": "Later is het water niet meer terug te krijgen."
+      }
+     ]
+    },
+    {
+     "title": "Een vriend in nood",
+     "ref": "Spreuken 17:16-18",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een dwaas kan wijsheid niet kopen, ook al heeft hij geld in de hand."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 17,
+        "from": 17,
+        "to": 17
+       }
+      },
+      {
+       "k": "text",
+       "text": "Echte vriendschap blijkt als het moeilijk wordt. Maar liefde is niet hetzelfde als roekeloos borg staan."
+      },
+      {
+       "k": "ask",
+       "q": "Wanneer laat een echte vriend zich zien?",
+       "options": [
+        "Vooral als er iets te vieren is",
+        "Altijd, en zeker in moeilijke tijden",
+        "Alleen als je zelf ook helpt"
+       ],
+       "answer": 1,
+       "reply": "Trouw houdt niet op als het tegenzit (17:17)."
+      }
+     ]
+    },
+    {
+     "title": "Vrolijk en verslagen",
+     "ref": "Spreuken 17:22-25",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 17,
+        "from": 22,
+        "to": 22
+       }
+      },
+      {
+       "k": "text",
+       "text": "Hoe je er vanbinnen aan toe bent, werkt door in je lichaam. De spreuk kijkt eerlijk naar moedeloosheid."
+      },
+      {
+       "k": "text",
+       "text": "Ook het verdriet van ouders om een dwaas kind wordt niet verzwegen."
+      }
+     ]
+    },
+    {
+     "title": "Zwijgen kan wijs zijn",
+     "ref": "Spreuken 17:26-28",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het is niet goed een onschuldige te straffen: recht moet recht blijven."
+      },
+      {
+       "k": "text",
+       "text": "Een verstandig mens houdt zijn woorden in en blijft kalm."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 17,
+        "from": 28,
+        "to": 28
+       }
+      },
+      {
+       "k": "text",
+       "text": "Met een knipoog: zelfs een dwaas lijkt wijs zolang hij niets zegt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vergelijk vers 1 met je eigen huis of werkplek. Wat maakt de sfeer daar?",
+   "passages": [
+    {
+     "chapter": 17,
+     "from": 1,
+     "to": 6
+    },
+    {
+     "chapter": 17,
+     "from": 13,
+     "to": 17
+    },
+    {
+     "chapter": 17,
+     "from": 27,
+     "to": 28
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_17_toedek",
+   "kind": "Meerkeuze",
+   "q": "Wat doet iemand die een oude fout steeds opnieuw ophaalt?",
+   "options": [
+    "Hij maakt de vriendschap eerlijker",
+    "Hij zorgt dat de ander sneller leert",
+    "Hij kan goede vrienden uit elkaar drijven"
+   ],
+   "answer": 2,
+   "exp": "Vers 9 zet dat tegenover toedekken uit liefde.",
+   "passage": {
+    "chapter": 17,
+    "from": 9,
+    "to": 9
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_17_arme",
+   "kind": "Waar of onwaar",
+   "q": "Wie een arme bespot, raakt volgens vers 5 ook diens Maker.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "God heeft de arme gemaakt; spot treft Hem mee.",
+   "passage": {
+    "chapter": 17,
+    "from": 5,
+    "to": 5
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_17_denk",
+   "kind": "Denkvraag",
+   "q": "In een groepsgesprek begint een felle discussie. Wat raadt vers 14 aan?",
+   "options": [
+    "Er op tijd mee ophouden",
+    "Doorgaan tot iemand gelijk krijgt",
+    "Er nog meer mensen bij halen"
+   ],
+   "answer": 0,
+   "exp": "Het begin is het moment om te stoppen.",
+   "passage": {
+    "chapter": 17,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-spreuken_17_koppel",
+   "pairs": [
+    [
+     "Een blij hart",
+     "doet goed als een medicijn"
+    ],
+    [
+     "Het begin van ruzie",
+     "is als water dat doorbreekt"
+    ],
+    [
+     "De HEER",
+     "proeft de harten"
+    ]
+   ],
+   "exp": "Vers 3, 14 en 22.",
+   "passage": {
+    "chapter": 17,
+    "from": 3,
+    "to": 22
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Recht in twee richtingen",
+   "body": "Vers 15 keurt twee dingen even sterk af: een schuldige vrijpraten en een onschuldige veroordelen. Goedheid is in de Bijbel dus niet hetzelfde als alles door de vingers zien.",
+   "passages": [
+    {
+     "book": "Deuteronomium",
+     "chapter": 25,
+     "from": 1,
+     "to": 1
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Welke ruzie in je leven had klein kunnen blijven, en wat had daarbij geholpen?"
+  }
+ ]
+}

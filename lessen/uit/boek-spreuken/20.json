@@ -1,0 +1,342 @@
+{
+ "title": "Wijn, handel en eerlijkheid",
+ "chapter": 20,
+ "book": "Spreuken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Waar het misgaat",
+   "body": "De spreuken hier raken aan drank, koopjes, wraak en de vraag of iemand echt zuiver is.",
+   "facts": [
+    {
+     "icon": "food",
+     "label": "Sterke drank",
+     "value": "Drank die snel dronken maakt"
+    },
+    {
+     "icon": "hand",
+     "label": "Markt",
+     "value": "Kopen ging vaak met onderhandelen"
+    },
+    {
+     "icon": "search",
+     "label": "Lamp",
+     "value": "Licht om in donkere hoeken te zoeken"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-spreuken_20_context",
+   "kind": "Meerkeuze",
+   "q": "Hoe ging kopen op een markt toen vaak?",
+   "options": [
+    "Met onderhandelen over de prijs",
+    "Alleen door ruilen met de koning",
+    "Met een vaste prijs op elk ding"
+   ],
+   "answer": 0,
+   "exp": "Dat verklaart wat de koper in vers 14 doet.",
+   "passage": {
+    "chapter": 20,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Spreuken 20",
+   "scenes": [
+    {
+     "title": "De drank spot",
+     "ref": "Spreuken 20:1-3",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wijn en sterke drank worden voorgesteld als personen die je voor de gek houden."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 20,
+        "from": 1,
+        "to": 1
+       }
+      },
+      {
+       "k": "text",
+       "text": "Wie zich erdoor laat meeslepen, handelt niet wijs. Ook ruzie vermijden is een eer."
+      }
+     ]
+    },
+    {
+     "title": "Wie is betrouwbaar",
+     "ref": "Spreuken 20:5-9",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wat iemand echt van plan is, ligt diep, als water in een put. Een verstandige weet het naar boven te halen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 20,
+        "from": 6,
+        "to": 6
+       }
+      },
+      {
+       "k": "text",
+       "text": "Veel mensen noemen zichzelf goed. Echte trouw is zeldzaam."
+      },
+      {
+       "k": "text",
+       "text": "En wie kan zeggen dat zijn hart helemaal schoon is? De vraag blijft open staan."
+      },
+      {
+       "k": "ask",
+       "q": "Wat zegt vers 6 over trouw?",
+       "options": [
+        "Trouw vind je alleen bij koningen",
+        "Velen roemen zichzelf, echte trouw is zeldzaam",
+        "Iedereen die het zegt, is ook trouw"
+       ],
+       "answer": 1,
+       "reply": "Woorden over jezelf zijn nog geen bewijs."
+      }
+     ]
+    },
+    {
+     "title": "Het is niks, hoor",
+     "ref": "Spreuken 20:10-14",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Met twee maten meten verafschuwt de HEER."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 20,
+        "from": 14,
+        "to": 14
+       }
+      },
+      {
+       "k": "text",
+       "text": "Je ziet het voor je: eerst klagen dat het slecht is om de prijs te drukken, daarna opscheppen over het koopje."
+      },
+      {
+       "k": "text",
+       "text": "Ook staat hier: aan de daden van een kind zie je al wat voor karakter het heeft."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom zegt de koper dat het niet deugt?",
+       "options": [
+        "Omdat de verkoper hem helpt",
+        "Omdat hij het niet wil hebben",
+        "Om minder te hoeven betalen"
+       ],
+       "answer": 2,
+       "reply": "Daarna pocht hij over zijn koop (20:14)."
+      }
+     ]
+    },
+    {
+     "title": "Niet zelf terugslaan",
+     "ref": "Spreuken 20:19-22",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wie geheimen rondvertelt, kun je beter mijden. Wie zijn ouders vervloekt, wacht duisternis."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 20,
+        "from": 22,
+        "to": 22
+       }
+      },
+      {
+       "k": "text",
+       "text": "Kwaad vergelden is de eerste neiging. De spreuk zegt: wacht op de HEER, Hij zal helpen."
+      }
+     ]
+    },
+    {
+     "title": "Een lamp vanbinnen",
+     "ref": "Spreuken 20:24-30",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een mens begrijpt zijn eigen weg niet helemaal; zijn stappen komen van de HEER."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 20,
+        "from": 27,
+        "to": 27
+       }
+      },
+      {
+       "k": "text",
+       "text": "Wat God in de mens legde, laat hem als een lamp ook zijn eigen binnenkant zien."
+      },
+      {
+       "k": "text",
+       "text": "Jonge mensen hebben hun kracht, ouderen hun grijze haar: beide zijn een sieraad."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees vers 9 en 27 samen. Wat helpt een mens om eerlijk naar zichzelf te kijken?",
+   "passages": [
+    {
+     "chapter": 20,
+     "from": 5,
+     "to": 11
+    },
+    {
+     "chapter": 20,
+     "from": 22,
+     "to": 24
+    },
+    {
+     "chapter": 20,
+     "from": 27,
+     "to": 29
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_20_wraak",
+   "kind": "Meerkeuze",
+   "q": "Wat raadt vers 22 aan als iemand je kwaad doet?",
+   "options": [
+    "Niet terugpakken, maar op de HEER wachten",
+    "Meteen hetzelfde terugdoen",
+    "Doen alsof kwaad niet bestaat"
+   ],
+   "answer": 0,
+   "exp": "Het oordeel en de hulp bij Hem laten.",
+   "passage": {
+    "chapter": 20,
+    "from": 22,
+    "to": 22
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_20_wijn",
+   "kind": "Waar of onwaar",
+   "q": "Spreuken 20 stelt drank voor als iets dat je kan misleiden.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "De wijn heet een spotter: wie erin verdwaalt, is niet wijs.",
+   "passage": {
+    "chapter": 20,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_20_denk",
+   "kind": "Denkvraag",
+   "q": "Iemand hanteert voor vrienden een ander tarief dan voor onbekenden en zegt dat het hetzelfde is. Welk beeld past?",
+   "options": [
+    "De brullende jonge leeuw",
+    "Twee soorten weegstenen",
+    "De lamp in de binnenkamers"
+   ],
+   "answer": 1,
+   "exp": "Het gaat om meten met twee maten en doen alsof het eerlijk is.",
+   "passage": {
+    "chapter": 20,
+    "from": 10,
+    "to": 10
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-spreuken_20_koppel",
+   "pairs": [
+    [
+     "Een luiaard",
+     "ploegt niet en komt tekort"
+    ],
+    [
+     "Brood van leugen",
+     "wordt later als grind in de mond"
+    ],
+    [
+     "Grijs haar",
+     "is de eer van ouderen"
+    ]
+   ],
+   "exp": "Vers 4, 17 en 29.",
+   "passage": {
+    "chapter": 20,
+    "from": 4,
+    "to": 29
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een schoon hart",
+   "body": "Vers 9 vraagt wie zichzelf rein kan noemen. Het Nieuwe Testament sluit daarbij aan: wie zegt geen zonde te hebben, bedriegt zichzelf, maar God wil vergeven wie het belijdt.",
+   "passages": [
+    {
+     "book": "1 Johannes",
+     "chapter": 1,
+     "from": 8,
+     "to": 9
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wat vind jij lastig om eerlijk over te zijn, ook tegenover jezelf?"
+  }
+ ]
+}

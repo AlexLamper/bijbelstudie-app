@@ -4,8 +4,8 @@
 {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Handelingen 7","scenes":[
 {"title":"Abraham en Jozef","ref":"Handelingen 7:1-16","icon":"road","place":"Mesopotamië","visual":"map","mapPlaces":["Haran","Egypte"],"beats":[
 {"k":"text","text":"God verscheen aan Abraham in Mesopotamië, nog voor hij in Haran woonde. Hij riep hem op weg naar een land dat hij nog niet kende."},
-{"k":"text","text":"Jozef werd door zijn broers uit jaloezie verkocht naar Egypte. Toch was God met hem. Later redde Jozef zijn familie van de honger."},
-{"k":"ask","q":"Wat blijkt al bij Abraham en Jozef?","options":["God is niet aan een gebouw of een land gebonden","God spreekt alleen in Jeruzalem","De broers van Jozef hadden gelijk"],"answer":0,"reply":"God is bij zijn mensen in Mesopotamië en in Egypte, ver van elke tempel."}]},
+{"k":"text","text":"Jozef werd door zijn broers uit jaloezie verkocht naar Egypte. Toch was God met hem, ook daar in Egypte. Later redde Jozef zijn familie van de honger."},
+{"k":"ask","q":"Wat blijkt al bij Abraham en Jozef?","options":["God is niet aan een gebouw of een land gebonden","God spreekt alleen in Jeruzalem","God helpt alleen wie in Kanaän woont"],"answer":0,"reply":"God is bij zijn mensen in Mesopotamië en in Egypte, ver van elke tempel."}]},
 {"title":"Mozes afgewezen","ref":"Handelingen 7:17-29","icon":"people","place":"Egypte","visual":"none","beats":[
 {"k":"text","text":"In Egypte wordt het volk onderdrukt. Mozes wordt geboren, groeit op aan het hof en krijgt veel kennis."},
 {"k":"text","text":"Als hij zijn volk wil helpen, duwt een man hem weg: wie heeft jou tot leider gemaakt? Mozes vlucht naar Midian."}]},
@@ -13,7 +13,7 @@
 {"k":"text","text":"Bij de Sinaï spreekt God tot Mozes uit een brandende struik. Ook daar, in de woestijn, is de grond heilig."},
 {"k":"text","text":"Juist de afgewezen Mozes stuurt God als verlosser. Hij sprak over een profeet die God zou laten opstaan."},
 {"k":"text","text":"Toch gehoorzaamden de vaderen hem niet. Zij maakten een kalf en aanbaden het."},
-{"k":"ask","q":"Wie stuurt God als verlosser naar Egypte?","options":["De man die het volk eerst had afgewezen","De farao zelf","Een van de broers van Jozef"],"answer":0,"reply":"Juist Mozes, van wie zij niets wilden weten, wordt hun redder."}]},
+{"k":"ask","q":"Wie stuurt God als verlosser naar Egypte?","options":["De man die het volk eerst had afgewezen","Aäron, de broer van Mozes","Een engel in plaats van een mens"],"answer":0,"reply":"Juist Mozes, van wie zij niets wilden weten, wordt hun redder."}]},
 {"title":"Tent, tempel en verwijt","ref":"Handelingen 7:44-53","icon":"house","place":null,"visual":"none","beats":[
 {"k":"text","text":"Eerst was er de tent in de woestijn. Salomo bouwde later een huis voor God. Maar de Allerhoogste woont niet in wat mensen met handen maken."},
 {"k":"text","text":"Dan wordt Stefanus scherp: jullie verzetten je tegen de Heilige Geest, net als jullie voorouders. De Rechtvaardige die de profeten aankondigden, hebben jullie verraden en gedood."}]},

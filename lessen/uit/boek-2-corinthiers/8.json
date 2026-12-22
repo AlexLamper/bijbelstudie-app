@@ -1,0 +1,35 @@
+{"title":"Geven uit liefde","chapter":8,"book":"2 Korinthe","steps":[
+{"t":"info","stage":"Context","title":"Hulp voor Jeruzalem","body":"Nu het vertrouwen terug is, begint Paulus over een praktisch onderwerp. Hij zamelt geld in voor arme gelovigen in Jeruzalem. De Korinthiërs waren daar al eerder mee begonnen.","facts":[
+{"icon":"hand","label":"Collecte","value":"Een inzameling van geld voor een goed doel"},
+{"icon":"people","label":"Macedonië","value":"Gebied ten noorden van Korinthe, met eigen gemeenten"}]},
+{"t":"outline","stage":"Context","title":"Een nieuw deel","body":"Het eerste deel ging over dienst en verzoening. Nu volgt de inzameling.","current":1,"parts":[
+{"icon":"heart","title":"Dienst en verzoening","range":"1-7","desc":"Troost in moeiten en vrede met God"},
+{"icon":"hand","title":"De inzameling","range":"8-9","desc":"Geld geven voor gelovigen in nood"},
+{"icon":"warning","title":"Verdediging","range":"10-13","desc":"Paulus antwoordt op critici"}]},
+{"t":"mc","stage":"Context","id":"boek-2-corinthiers_8_context","kind":"Meerkeuze","q":"Waarvoor zamelt Paulus geld in?","options":["Voor zijn eigen reiskosten","Voor arme gelovigen in Jeruzalem","Voor een nieuw gebouw in Korinthe"],"answer":1,"exp":"Gemeenten ver weg helpen mee voor gelovigen in nood.","passage":{"chapter":8,"from":4,"to":4}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 2 Korinthe 8","scenes":[
+{"title":"Arm en vrijgevig","ref":"2 Korinthe 8:1-6","icon":"crowd","place":"Macedonië","visual":"map","mapPlaces":["Jeruzalem"],"beats":[
+{"k":"text","text":"Paulus vertelt over de gemeenten in Macedonië. Zij hadden het zwaar en waren heel arm. Toch gaven zij ruim en met blijdschap."},
+{"k":"text","text":"Ze gaven zelfs meer dan ze konden missen en vroegen zelf of ze mee mochten doen. Eerst gaven zij zichzelf aan de Heer."},
+{"k":"verse","passage":{"chapter":8,"from":5,"to":5}},
+{"k":"ask","q":"Wat gaven de Macedoniërs volgens Paulus het eerst?","options":["Zichzelf aan de Heer","Hun hele bezit aan Paulus"],"answer":0,"reply":"Het geven van geld kwam voort uit iets diepers."}]},
+{"title":"Het voorbeeld van Christus","ref":"2 Korinthe 8:7-9","icon":"crown","place":null,"visual":"none","beats":[
+{"k":"text","text":"De Korinthiërs zijn rijk in geloof, spreken en kennis. Laten zij ook hierin uitblinken. Paulus zegt erbij dat dit geen bevel is."},
+{"k":"verse","passage":{"chapter":8,"from":9,"to":9}},
+{"k":"text","text":"Hij wijst op Jezus. Die was rijk en werd voor hen arm, om hen rijk te maken."}]},
+{"title":"Naar wat je hebt","ref":"2 Korinthe 8:10-15","icon":"grain","place":null,"visual":"none","beats":[
+{"k":"text","text":"Vorig jaar wilden zij al geven. Nu is het tijd om het af te maken."},
+{"k":"text","text":"God kijkt naar wat iemand heeft, niet naar wat hij niet heeft. Niemand hoeft zelf in nood te komen."},
+{"k":"text","text":"Het doel is evenwicht: nu helpt jullie overvloed hun tekort, later kan het andersom zijn. Paulus herinnert aan het manna in de woestijn."},
+{"k":"ask","q":"Hoeveel vraagt Paulus van de gevers?","options":["Voor iedereen precies hetzelfde bedrag","Naar wat iemand zelf kan missen"],"answer":1,"reply":"De bereidheid telt, en wat iemand werkelijk heeft."}]},
+{"title":"Eerlijk beheer","ref":"2 Korinthe 8:16-24","icon":"search","place":"Korinthe","visual":"none","beats":[
+{"k":"text","text":"Titus gaat graag naar Korinthe om te helpen. Twee andere broeders gaan mee."},
+{"k":"text","text":"Zo kan niemand zeggen dat er iets mis is met het geld."},
+{"k":"verse","passage":{"chapter":8,"from":21,"to":21}}]}]},
+{"t":"read","stage":"Lezen","wise":"Zoek de redenen die Paulus geeft om te geven. Je vindt er geen dwang bij.","passages":[{"chapter":8,"from":7,"to":15}]},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_8_macedonie","kind":"Meerkeuze","q":"Wat is bijzonder aan het geven van de Macedoniërs?","options":["Zij gaven ruim terwijl zij zelf arm waren","Zij gaven omdat Paulus hen dwong","Zij gaven pas nadat Korinthe het deed"],"answer":0,"exp":"Armoede en blijdschap gingen bij hen samen met vrijgevigheid.","passage":{"chapter":8,"from":2,"to":3}},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_8_bevel","kind":"Waar of onwaar","q":"Paulus geeft de Korinthiërs het bevel om een vast deel van hun geld te geven.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij zegt dat hij het niet als bevel bedoelt en noemt geen vast deel.","passage":{"chapter":8,"from":8,"to":12}},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_8_broeders","kind":"Denkvraag","q":"Waarom reizen er meerdere mensen mee met de gave?","options":["Omdat het geld te zwaar is om te dragen","Zodat niemand aan de eerlijkheid hoeft te twijfelen","Omdat Titus de weg naar Korinthe niet kent"],"answer":1,"exp":"Paulus wil eerlijk handelen voor God en voor mensen.","passage":{"chapter":8,"from":19,"to":21}},
+{"t":"match","stage":"Begrip","id":"boek-2-corinthiers_8_koppel","pairs":[["De Macedoniërs","voorbeeld van blij geven"],["Christus","werd arm om anderen rijk te maken"],["Titus","gaat helpen de gave af te ronden"]],"exp":"Zie vers 2, vers 9 en vers 6.","passage":{"chapter":8,"from":1,"to":9}},
+{"t":"info","stage":"Verdieping","title":"Manna","body":"In de woestijn verzamelde het volk Israël manna, brood dat God gaf. Wie veel had verzameld, had niet over, en wie weinig had, kwam niet tekort. Paulus ziet daarin een beeld van delen.","passages":[{"book":"Exodus","chapter":16,"from":17,"to":18}]},
+{"t":"reflect","stage":"Verdieping","q":"Geven kan ook iets anders zijn dan geld. Wat heb jij op dit moment over dat een ander tekortkomt?"}]}

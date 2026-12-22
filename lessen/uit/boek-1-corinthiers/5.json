@@ -1,0 +1,300 @@
+{
+ "title": "Als zonde genegeerd wordt",
+ "chapter": 5,
+ "book": "1 Korinthe",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een ernstig geval",
+   "body": "Een man in de gemeente leeft samen met de vrouw van zijn vader, waarschijnlijk zijn stiefmoeder. Paulus is geschokt, vooral omdat de gemeente er niets aan doet.",
+   "facts": [
+    {
+     "icon": "warning",
+     "label": "Seksuele zonde",
+     "value": "Omgang die volgens Paulus niet bij Gods volk past"
+    },
+    {
+     "icon": "grain",
+     "label": "Zuurdeeg",
+     "value": "Deeg met gist, dat ander deeg doet rijzen"
+    },
+    {
+     "icon": "calendar",
+     "label": "Pascha",
+     "value": "Joods feest van de uittocht, met brood zonder gist"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-corinthiers_5_context",
+   "kind": "Meerkeuze",
+   "q": "Wat gebeurt er met een beetje zuurdeeg in vers deeg?",
+   "options": [
+    "Het blijft op een plek liggen",
+    "Het werkt door in het hele deeg",
+    "Het maakt het deeg hard als steen"
+   ],
+   "answer": 1,
+   "exp": "Zo kan iets kleins het geheel veranderen.",
+   "passage": {
+    "chapter": 5,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door 1 Korinthe 5",
+   "scenes": [
+    {
+     "title": "Trots in plaats van verdriet",
+     "ref": "1 Korinthe 5:1-2",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Paulus hoort van een verhouding die zelfs onder mensen buiten de gemeente niet voorkomt."
+      },
+      {
+       "k": "text",
+       "text": "De gemeente is nog steeds opgeblazen, vol van zichzelf. Zij had moeten treuren en de man uit haar midden weg moeten doen."
+      }
+     ]
+    },
+    {
+     "title": "Een zwaar besluit",
+     "ref": "1 Korinthe 5:3-5",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Paulus is er niet, maar heeft zijn oordeel al. Als zij bijeen zijn, moet de man buiten de gemeente geplaatst worden."
+      },
+      {
+       "k": "text",
+       "text": "Hij noemt dat: overgeven aan de satan. Het doel is niet ondergang, maar dat de man uiteindelijk behouden wordt."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 5,
+        "from": 5,
+        "to": 5
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Welk doel noemt Paulus bij deze harde maatregel?",
+       "options": [
+        "Dat de man toch behouden wordt",
+        "Dat de man de stad moet verlaten",
+        "Dat de gemeente zijn bezit krijgt"
+       ],
+       "answer": 0,
+       "reply": "Ook hier kijkt Paulus naar redding."
+      }
+     ]
+    },
+    {
+     "title": "Oud zuurdeeg weg",
+     "ref": "1 Korinthe 5:6-8",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Voor het Pascha haalden Joden alle zuurdeeg uit huis. Christus, zegt Paulus, is ons Paaslam, geslacht voor ons."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 5,
+        "from": 7,
+        "to": 7
+       }
+      },
+      {
+       "k": "text",
+       "text": "Leef daarom als vers brood: oprecht en waar, zonder kwaadheid."
+      }
+     ]
+    },
+    {
+     "title": "Binnen en buiten",
+     "ref": "1 Korinthe 5:9-13",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Paulus had al geschreven dat zij niet met zulke mensen moesten omgaan. Hij bedoelde niet alle mensen: dan moest je de wereld uit."
+      },
+      {
+       "k": "text",
+       "text": "Het gaat om iemand die zich broeder noemt en zo blijft leven. Wie buiten staat, oordeelt God."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 5,
+        "from": 12,
+        "to": 12
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Over wie moet de gemeente volgens Paulus wel oordelen?",
+       "options": [
+        "Over iedereen in de stad Korinthe",
+        "Over wie zelf bij de gemeente hoort",
+        "Over niemand, onder geen beding"
+       ],
+       "answer": 1,
+       "reply": "Buitenstaanders laat Paulus aan God over."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-1-corinthiers_5_volgorde",
+   "q": "Zet de gedachtegang in de goede volgorde",
+   "items": [
+    "Er is ernstige zonde, en de gemeente doet niets",
+    "De man moet buiten de gemeente geplaatst",
+    "Doe het oude zuurdeeg weg",
+    "Oordeel over binnen, God over buiten"
+   ],
+   "exp": "Van het geval gaat Paulus naar het beeld en de grens.",
+   "passage": {
+    "chapter": 5,
+    "from": 1,
+    "to": 13
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek wat Paulus de gemeente verwijt. Is dat alleen de daad van de man?",
+   "passages": [
+    {
+     "chapter": 5,
+     "from": 1,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_5_verwijt",
+   "kind": "Meerkeuze",
+   "q": "Wat verwijt Paulus de gemeente?",
+   "options": [
+    "Dat zij te snel mensen wegstuurt",
+    "Dat zij het Pascha niet meer viert",
+    "Dat zij trots blijft en niet ingrijpt"
+   ],
+   "answer": 2,
+   "exp": "Zij had moeten treuren.",
+   "passage": {
+    "chapter": 5,
+    "from": 2,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_5_pascha",
+   "kind": "Denkvraag",
+   "q": "Waarom noemt Paulus Christus het Pascha?",
+   "options": [
+    "Hij is geslacht, en dat vraagt om een nieuw leven",
+    "Hij is geboren op de dag van het feest",
+    "Hij verbood voortaan alle feesten"
+   ],
+   "answer": 0,
+   "exp": "Het beeld van lam en ongezuurd brood hoort bij de uittocht.",
+   "passage": {
+    "chapter": 5,
+    "from": 7,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_5_wereld",
+   "kind": "Waar of onwaar",
+   "q": "Paulus wil dat gelovigen geen enkel contact hebben met mensen buiten de gemeente.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Dan zouden zij uit de wereld moeten gaan.",
+   "passage": {
+    "chapter": 5,
+    "from": 9,
+    "to": 10
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_5_koppel",
+   "pairs": [
+    [
+     "Het zuurdeeg",
+     "werkt door in het geheel"
+    ],
+    [
+     "Christus",
+     "het Pascha, voor ons geslacht"
+    ],
+    [
+     "Wie buiten is",
+     "wordt door God geoordeeld"
+    ]
+   ],
+   "exp": "Zie de verzen 6, 7 en 13.",
+   "passage": {
+    "chapter": 5,
+    "from": 6,
+    "to": 13
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Brood zonder gist",
+   "body": "Bij de uittocht uit Egypte moest Israël brood zonder zuurdeeg eten. Elk jaar herinnerde het Pascha daaraan. Paulus gebruikt dat bekende gebruik als beeld voor de gemeente.",
+   "passages": [
+    {
+     "book": "Exodus",
+     "chapter": 12,
+     "from": 15,
+     "to": 15
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wegkijken kan vriendelijk lijken. Wanneer is iemand aanspreken juist een vorm van zorg, en hoe zou je dat doen?"
+  }
+ ]
+}

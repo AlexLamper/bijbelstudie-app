@@ -1,0 +1,31 @@
+{"title":"De doorn die bleef","chapter":12,"book":"2 Korinthe","steps":[
+{"t":"info","stage":"Context","title":"Hoog en laag","body":"Paulus is nog bezig met zijn gedwongen opschepperij. Na de lijst van ellende in hoofdstuk 11 komt nu iets heel anders: een bijzondere ervaring van lang geleden, en iets wat hem klein hield.","facts":[
+{"icon":"star","label":"Openbaring","value":"Iets wat God laat zien en wat je zelf niet kon weten"},
+{"icon":"question","label":"De doorn","value":"Wat het precies was, weten we niet"}]},
+{"t":"mc","stage":"Context","id":"boek-2-corinthiers_12_context","kind":"Meerkeuze","q":"Waarmee kwam Paulus in hoofdstuk 11 aan, toen hij moest roemen?","options":["Met zijn zwakheid en zijn lijden","Met het grote aantal van zijn leerlingen","Met zijn rijkdom en zijn aanzien"],"answer":0,"exp":"Die lijn loopt door en bereikt in dit hoofdstuk haar hoogtepunt.","passage":{"chapter":11,"from":30,"to":30}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 2 Korinthe 12","scenes":[
+{"title":"Tot in de hemel","ref":"2 Korinthe 12:1-6","icon":"star","place":null,"visual":"none","beats":[
+{"k":"text","text":"Paulus vertelt over een mens in Christus die veertien jaar eerder werd meegenomen tot in de derde hemel, het paradijs. Uit het vervolg blijkt dat hij over zichzelf spreekt."},
+{"k":"text","text":"Of het met of zonder lichaam was, weet hij niet. Wat hij hoorde, mag een mens niet doorvertellen."},
+{"k":"text","text":"Hij houdt het kort. Niemand moet hoger van hem denken dan wat men aan hem ziet en van hem hoort."}]},
+{"title":"Genoeg","ref":"2 Korinthe 12:7-10","icon":"cross","place":null,"visual":"none","beats":[
+{"k":"text","text":"Om niet hoogmoedig te worden kreeg hij een doorn in zijn vlees: iets wat pijn deed. Hij bad de Heer drie keer om het weg te nemen."},
+{"k":"verse","passage":{"chapter":12,"from":9,"to":9}},
+{"k":"text","text":"De doorn ging niet weg. Wel kreeg hij antwoord: de genade is genoeg."},
+{"k":"text","text":"Daarom kan Paulus zijn zwakte aanvaarden. Juist dan werkt de kracht van Christus."},
+{"k":"ask","q":"Wat gebeurde er na het gebed van Paulus?","options":["De doorn verdween direct","De doorn bleef, maar hij kreeg antwoord"],"answer":1,"reply":"Het antwoord was anders dan hij vroeg, en toch gaf het hem houvast."}]},
+{"title":"Niet jullie geld","ref":"2 Korinthe 12:11-18","icon":"family","place":null,"visual":"none","beats":[
+{"k":"text","text":"Eigenlijk had de gemeente hem moeten verdedigen. Zij hebben zelf gezien dat hij een apostel is."},
+{"k":"text","text":"Hij komt binnenkort voor de derde keer en zal weer niet tot last zijn. Het gaat hem om henzelf, niet om hun bezit."},
+{"k":"verse","passage":{"chapter":12,"from":15,"to":15}},
+{"k":"ask","q":"Waar gaat het Paulus bij de gemeente om?","options":["Om de mensen zelf","Om wat zij bezitten"],"answer":0,"reply":"Hij vergelijkt zich met ouders, die voor hun kinderen zorgen."}]},
+{"title":"Zorg voor het bezoek","ref":"2 Korinthe 12:19-21","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Alles wat hij schrijft, is bedoeld om hen op te bouwen."},
+{"k":"text","text":"Toch is hij bezorgd. Vindt hij straks ruzie, jaloezie en roddel? En mensen die niet zijn omgekeerd van hun zonden? Dat zou hem verdriet doen."}]}]},
+{"t":"read","stage":"Lezen","wise":"Vergelijk wat Paulus vroeg met wat hij kreeg. Kijk dan welke houding daaruit volgt.","passages":[{"chapter":12,"from":7,"to":10}]},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_12_doorn","kind":"Waar of onwaar","q":"Het hoofdstuk legt precies uit welke ziekte de doorn van Paulus was.","options":["Waar","Onwaar"],"answer":1,"exp":"Er staat niet wat het was. Uitleggers denken daar verschillend over.","passage":{"chapter":12,"from":7,"to":8}},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_12_reden","kind":"Meerkeuze","q":"Waarvoor diende de doorn volgens Paulus?","options":["Om hem te laten stoppen met zijn werk","Om te voorkomen dat hij hoogmoedig werd","Om de gemeente medelijden te geven"],"answer":1,"exp":"Na zulke bijzondere openbaringen hield de doorn hem klein.","passage":{"chapter":12,"from":7,"to":7}},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_12_sterk","kind":"Denkvraag","q":"Hoe kan Paulus zeggen dat hij sterk is als hij zwak is?","options":["Omdat hij dan op de kracht van Christus steunt","Omdat zwakheid alleen maar verbeelding is","Omdat hij dan extra hard zijn best doet"],"answer":0,"exp":"De sterkte komt niet uit hemzelf. In zijn zwakheid is er ruimte voor Christus.","passage":{"chapter":12,"from":9,"to":10}},
+{"t":"match","stage":"Begrip","id":"boek-2-corinthiers_12_koppel","pairs":[["Het paradijs","onuitsprekelijke woorden gehoord"],["De doorn","drie keer om weg gebeden"],["Het derde bezoek","opnieuw niet tot last willen zijn"]],"exp":"Zie vers 4, vers 8 en vers 14.","passage":{"chapter":12,"from":4,"to":14}},
+{"t":"info","stage":"Verdieping","title":"De derde hemel","body":"Het woord hemel kan de lucht betekenen, de sterrenwereld of de plaats waar God is. Met de derde hemel bedoelt Paulus waarschijnlijk die laatste. Hij noemt het ook het paradijs, en zegt er verder heel weinig over."},
+{"t":"reflect","stage":"Verdieping","q":"Heb je weleens iets gevraagd dat niet veranderde? Wat betekent het woord 'genoeg' dan voor jou?"}]}

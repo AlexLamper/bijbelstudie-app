@@ -1,0 +1,300 @@
+{
+ "title": "Wijsheid door de Geest",
+ "chapter": 2,
+ "book": "1 Korinthe",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Hoe Paulus sprak",
+   "body": "In Korinthe hield men van mooie redenaars. Paulus herinnert de lezers eraan hoe hij bij hen kwam. Daarna legt hij uit waar echte wijsheid vandaan komt.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Redenaars",
+     "value": "Sprekers die indruk maakten met stijl"
+    },
+    {
+     "icon": "dove",
+     "label": "De Geest",
+     "value": "De Geest van God, die Gods bedoelingen bekendmaakt"
+    },
+    {
+     "icon": "question",
+     "label": "Verborgenheid",
+     "value": "Iets wat eerst bedekt was en nu bekend wordt gemaakt"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-corinthiers_2_context",
+   "kind": "Meerkeuze",
+   "q": "Wat bedoelt Paulus met een verborgenheid?",
+   "options": [
+    "Iets van God dat eerst bedekt was",
+    "Een geheim dat niemand ooit mag horen",
+    "Een raadsel dat alleen geleerden oplossen"
+   ],
+   "answer": 0,
+   "exp": "God maakt het bekend door zijn Geest.",
+   "passage": {
+    "chapter": 2,
+    "from": 7,
+    "to": 10
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door 1 Korinthe 2",
+   "scenes": [
+    {
+     "title": "Zonder mooie praatjes",
+     "ref": "1 Korinthe 2:1-5",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Paulus kwam niet met indrukwekkende woorden. Hij had zich voorgenomen alleen over Jezus Christus te spreken, de gekruisigde."
+      },
+      {
+       "k": "text",
+       "text": "Hij was er zwak en bang. Zijn preek overtuigde niet door slimme taal, maar door de kracht van de Geest."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 5,
+        "to": 5
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waarom wilde Paulus niet indruk maken met woorden?",
+       "options": [
+        "Hun geloof moest op Gods kracht rusten",
+        "Hij kende de taal van de stad niet",
+        "Hij mocht van de overheid niet spreken"
+       ],
+       "answer": 0,
+       "reply": "Anders zou hun geloof aan een mooie spreker hangen."
+      }
+     ]
+    },
+    {
+     "title": "Een andere wijsheid",
+     "ref": "1 Korinthe 2:6-9",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Toch spreekt Paulus wijsheid, maar niet die van deze wereld of haar machthebbers."
+      },
+      {
+       "k": "text",
+       "text": "Had men Gods plan begrepen, dan hadden zij de Heer van de heerlijkheid niet gekruisigd."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 9,
+        "to": 9
+       }
+      }
+     ]
+    },
+    {
+     "title": "De Geest weet het",
+     "ref": "1 Korinthe 2:10-13",
+     "icon": "dove",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God heeft het bekendgemaakt door zijn Geest."
+      },
+      {
+       "k": "text",
+       "text": "Denk aan jezelf: wat in je omgaat, weet alleen jouw eigen geest. Zo weet de Geest van God wat in God is."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 12,
+        "to": 12
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Met welk voorbeeld legt Paulus uit dat de Geest Gods gedachten kent?",
+       "options": [
+        "Alleen een vader weet wat zijn kind wil eten",
+        "Alleen de geest van een mens weet wat in die mens omgaat",
+        "Alleen een bouwer weet hoe een huis staat"
+       ],
+       "answer": 1,
+       "reply": "Daarom is de Geest nodig om God te leren kennen."
+      }
+     ]
+    },
+    {
+     "title": "Wie begrijpt het?",
+     "ref": "1 Korinthe 2:14-16",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De natuurlijke mens, wie alleen op zichzelf vertrouwt, vindt de dingen van Gods Geest dwaas."
+      },
+      {
+       "k": "text",
+       "text": "Wie door de Geest leeft, leert onderscheiden. Paulus zegt: wij hebben de gezindheid van Christus, zijn manier van denken."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-1-corinthiers_2_volgorde",
+   "q": "Zet de stappen van Paulus in de goede volgorde",
+   "items": [
+    "Ik kwam zonder mooie woorden",
+    "Er is wel een wijsheid van God",
+    "De Geest maakt die bekend",
+    "Zonder de Geest lijkt het dwaas"
+   ],
+   "exp": "Paulus gaat van zijn eigen komst naar de rol van de Geest.",
+   "passage": {
+    "chapter": 2,
+    "from": 1,
+    "to": 16
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Onderstreep in gedachten elke keer dat de Geest genoemd wordt.",
+   "passages": [
+    {
+     "chapter": 2,
+     "from": 9,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_2_komst",
+   "kind": "Meerkeuze",
+   "q": "Hoe beschrijft Paulus zijn eigen optreden in Korinthe?",
+   "options": [
+    "Zelfverzekerd, met prachtige toespraken",
+    "Stil, zonder ooit iets over Jezus te zeggen",
+    "Zwak en bevend, gericht op de gekruisigde Christus"
+   ],
+   "answer": 2,
+   "exp": "Hij wilde niet zichzelf in het midden zetten.",
+   "passage": {
+    "chapter": 2,
+    "from": 1,
+    "to": 4
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_2_geschonken",
+   "kind": "Meerkeuze",
+   "q": "Waarvoor kregen gelovigen de Geest van God?",
+   "options": [
+    "Om te weten wat God hun geschonken heeft",
+    "Om beter te kunnen redeneren dan anderen",
+    "Om de toekomst van de stad te voorspellen"
+   ],
+   "answer": 0,
+   "exp": "Het gaat om begrijpen wat God geeft.",
+   "passage": {
+    "chapter": 2,
+    "from": 12,
+    "to": 12
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_2_wijs",
+   "kind": "Waar of onwaar",
+   "q": "Paulus zegt dat er helemaal geen wijsheid bestaat die hij wil spreken.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij spreekt wel wijsheid, maar een wijsheid van God.",
+   "passage": {
+    "chapter": 2,
+    "from": 6,
+    "to": 7
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_2_koppel",
+   "pairs": [
+    [
+     "De gekruisigde",
+     "het middelpunt van de preek"
+    ],
+    [
+     "De Geest",
+     "onderzoekt de diepten van God"
+    ],
+    [
+     "Machthebbers",
+     "begrepen het plan niet"
+    ]
+   ],
+   "exp": "Zie de verzen 2, 10 en 8.",
+   "passage": {
+    "chapter": 2,
+    "from": 2,
+    "to": 10
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Wat geen oog zag",
+   "body": "Paulus haalt woorden aan die dicht bij de profeet Jesaja liggen. Daar staat dat niemand ooit een God heeft gezien die zo handelt voor wie op Hem wacht.",
+   "passages": [
+    {
+     "book": "Jesaja",
+     "chapter": 64,
+     "from": 4,
+     "to": 4
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wanneer overtuigde iemand jou niet door mooie woorden, maar door iets anders? Wat was dat?"
+  }
+ ]
+}

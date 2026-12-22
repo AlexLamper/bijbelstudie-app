@@ -1,0 +1,32 @@
+{"title":"Een anker voor je leven","chapter":6,"book":"Hebreeën","steps":[
+ {"t":"info","stage":"Context","title":"Verder groeien","body":"Aan het eind van hoofdstuk 5 kregen de lezers te horen dat ze nog melk nodig hebben. Nu spoort de schrijver hen aan verder te gaan. Hij waarschuwt scherp en bemoedigt daarna warm.","facts":[
+  {"icon":"grain","label":"Vooruit","value":"Niet steeds opnieuw het fundament leggen"},
+  {"icon":"people","label":"Abraham","value":"De stamvader van Israël, die een belofte van God kreeg"}]},
+ {"t":"mc","stage":"Context","id":"boek-hebreeen_6_context","kind":"Meerkeuze","q":"Waartoe roept de schrijver op aan het begin?","options":["Om opnieuw bij het begin te beginnen","Om niet bij het begin te blijven, maar te groeien","Om te stoppen met het onderwijs aan anderen"],"answer":1,"exp":"Het fundament ligt er al. Daarop wordt verder gebouwd.","passage":{"chapter":6,"from":1,"to":3}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Hebreeën 6","scenes":[
+  {"title":"Verder bouwen","ref":"Hebreeën 6:1-3","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De schrijver noemt de eerste lessen: omkeren, geloven in God, dopen, handen opleggen, opstanding en oordeel."},
+   {"k":"text","text":"Die zijn als een fundament van een huis. Je legt het niet elke keer opnieuw. Je bouwt erop verder, als God het toelaat."}]},
+  {"title":"Een ernstige waarschuwing","ref":"Hebreeën 6:4-8","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Sommigen hebben veel ontvangen en vallen toch af. Hen opnieuw tot bekering brengen is volgens de schrijver onmogelijk."},
+   {"k":"text","text":"Over wie dit precies gaat, en of een echte gelovige kan afvallen, denken christenen verschillend."},
+   {"k":"text","text":"Hij geeft een beeld. Grond die regen drinkt en goede gewassen geeft, wordt gezegend. Grond met doorns en distels wordt afgekeurd en verbrand."},
+   {"k":"ask","q":"Welke twee dingen vergelijkt de schrijver in zijn beeld?","options":["Twee akkers die allebei regen krijgen","Twee huizen die in een storm staan"],"answer":0,"reply":"Allebei krijgen ze regen. Het verschil zit in wat eruit groeit."}]},
+  {"title":"Vertrouwen in jullie","ref":"Hebreeën 6:9-12","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Meteen wordt de toon zacht. Geliefden, zegt hij, van jullie verwacht ik betere dingen."},
+   {"k":"verse","passage":{"chapter":6,"from":10,"to":10}},
+   {"k":"text","text":"Houd vol tot het einde. Word niet traag, maar doe mensen na die door geloof en geduld ontvingen wat beloofd was."},
+   {"k":"ask","q":"Wat vergeet God volgens dit stuk niet?","options":["De fouten die ze vroeger maakten","Hun werk en liefde voor andere gelovigen"],"answer":1,"reply":"Ze hebben anderen gediend en doen dat nog. Dat ziet God."}]},
+  {"title":"Belofte met een eed","ref":"Hebreeën 6:13-20","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God beloofde Abraham zegen en zwoer daarbij bij zichzelf, want er is niemand groter. Abraham wachtte geduldig en ontving."},
+   {"k":"text","text":"Gods belofte en zijn eed staan vast. God kan niet liegen. Dat geeft sterke troost."},
+   {"k":"verse","passage":{"chapter":6,"from":19,"to":19}},
+   {"k":"text","text":"Het anker reikt achter het voorhang, het gordijn voor de heiligste plaats. Jezus is daar al voor ons binnengegaan."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-hebreeen_6_volgorde","q":"Zet de stappen van het hoofdstuk in de goede volgorde","items":["Bouw verder op het fundament","Een waarschuwing tegen afvallen","Van jullie verwacht ik betere dingen","Gods belofte is een anker"],"exp":"Na de oproep en de waarschuwing volgen bemoediging en zekerheid.","passage":{"chapter":6,"from":1,"to":20}},
+ {"t":"read","stage":"Lezen","wise":"Een anker zie je niet als het zijn werk doet. Lees waar dit anker volgens de schrijver vastligt.","passages":[{"chapter":6,"from":13,"to":20}]},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_6_eed","kind":"Meerkeuze","q":"Waarom zwoer God volgens dit hoofdstuk een eed?","options":["Om te laten zien dat zijn plan niet verandert","Omdat Abraham daar zelf om had gevraagd","Omdat een belofte van God anders niet geldt"],"answer":0,"exp":"God komt mensen tegemoet. De eed onderstreept hoe vast zijn belofte is.","passage":{"chapter":6,"from":17,"to":18}},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_6_anker","kind":"Denkvraag","q":"Waarom past het beeld van een anker bij de hoop?","options":["Omdat een anker een schip sneller laat varen","Omdat een anker vasthoudt als het onrustig is","Omdat een anker laat zien waar je vandaan komt"],"answer":1,"exp":"De lezers staan onder druk. Hoop houdt hen op hun plaats, zodat ze niet wegdrijven.","passage":{"chapter":6,"from":18,"to":19}},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_6_abraham","kind":"Waar of onwaar","q":"Abraham kreeg wat beloofd was na geduldig wachten.","options":["Waar","Onwaar"],"answer":0,"exp":"Daarom is hij een voorbeeld voor wie nu moet volhouden.","passage":{"chapter":6,"from":15,"to":15}},
+ {"t":"match","stage":"Begrip","id":"boek-hebreeen_6_koppel","pairs":[["Fundament","de eerste lessen van het geloof"],["Akker met distels","waarschuwing tegen afvallen"],["Anker","de vaste hoop op Gods belofte"]],"exp":"De schrijver werkt in dit hoofdstuk graag met beelden.","passage":{"chapter":6,"from":1,"to":19}},
+ {"t":"info","stage":"Verdieping","title":"De belofte aan Abraham","body":"De eed die de schrijver noemt, staat in Genesis 22. Daar belooft God Abraham te zegenen en zijn nageslacht heel groot te maken.","passages":[{"book":"Genesis","chapter":22,"from":16,"to":17}]},
+ {"t":"reflect","stage":"Verdieping","q":"Waar houd jij je aan vast als alles schuift?"}]}

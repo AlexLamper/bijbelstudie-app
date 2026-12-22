@@ -138,7 +138,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Als Jezus twaalf is, blijft Hij na het paasfeest in Jeruzalem. Zijn ouders zoeken ongerust en vinden Hem na drie dagen bij de leraren."
+       "text": "Als Jezus twaalf is, blijft Hij na het paasfeest in Jeruzalem. Zijn ouders zoeken ongerust en vinden Hem na drie dagen tussen de leraren. Hij luistert en stelt vragen, en iedereen verbaast zich over zijn inzicht."
       },
       {
        "k": "verse",
@@ -150,14 +150,14 @@
       },
       {
        "k": "text",
-       "text": "Zij begrijpen het niet. Toch gaat Jezus mee naar Nazareth en gehoorzaamt Hij hen."
+       "text": "Jezus noemt God zijn Vader, bij wie Hij hoort. Zijn ouders begrijpen het niet. Toch gaat Jezus mee naar Nazareth en gehoorzaamt Hij hen."
       },
       {
        "k": "ask",
        "q": "Wat doet Jezus in de tempel?",
        "options": [
-        "Hij verkoopt offerdieren",
-        "Hij zit alleen te slapen",
+        "Hij geeft de leraren opdrachten",
+        "Hij wacht stil tot zijn ouders komen",
         "Hij luistert en stelt vragen aan de leraren"
        ],
        "answer": 2,
@@ -269,11 +269,11 @@
    "stage": "Begrip",
    "id": "boek-lukas_2_vader",
    "kind": "Denkvraag",
-   "q": "Wat bedoelt de jonge Jezus met de dingen van zijn Vader?",
+   "q": "Wat laat het antwoord van de jonge Jezus aan zijn ouders zien?",
    "options": [
-    "Dat Hij timmerman wil worden, net als Jozef",
+    "Dat Hij liever bij een ander gezin wil wonen",
     "Dat Hij zijn ouders niet meer wil zien",
-    "Dat Hij bij God en zijn zaak hoort"
+    "Dat Hij bij God, zijn Vader, hoort"
    ],
    "answer": 2,
    "exp": "Hij was in het huis van God, en noemt God zijn Vader (2:49).",

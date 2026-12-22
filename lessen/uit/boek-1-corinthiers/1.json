@@ -1,0 +1,344 @@
+{
+ "title": "Verdeeld, en het kruis",
+ "chapter": 1,
+ "book": "1 Korinthe",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een brief naar een havenstad",
+   "body": "Korinthe was een rijke, drukke stad met twee havens. Paulus had er zelf de gemeente gesticht. Nu hoort hij dat er problemen zijn, en hij schrijft terug.",
+   "facts": [
+    {
+     "icon": "pen",
+     "label": "Schrijver",
+     "value": "Paulus, samen met Sosthenes"
+    },
+    {
+     "icon": "people",
+     "label": "Eerste lezers",
+     "value": "De gemeente van gelovigen in Korinthe"
+    },
+    {
+     "icon": "calendar",
+     "label": "Tijd",
+     "value": "Waarschijnlijk 54-55 n.Chr., vanuit Efeze"
+    },
+    {
+     "icon": "scroll",
+     "label": "Stijl",
+     "value": "Een brief die het ene probleem na het andere bespreekt"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "De weg door de brief",
+   "body": "De brief heeft vijf grote onderwerpen. We beginnen met de verdeeldheid.",
+   "current": 0,
+   "parts": [
+    {
+     "icon": "warning",
+     "title": "Verdeeldheid",
+     "range": "1-4",
+     "desc": "Partijen in de gemeente en het woord van het kruis"
+    },
+    {
+     "icon": "house",
+     "title": "Moraal en huwelijk",
+     "range": "5-7",
+     "desc": "Grenzen, rechtszaken en het huwelijk"
+    },
+    {
+     "icon": "food",
+     "title": "Vrijheid en samenkomst",
+     "range": "8-11",
+     "desc": "Offervlees, rechten en het avondmaal"
+    },
+    {
+     "icon": "people",
+     "title": "De gaven",
+     "range": "12-14",
+     "desc": "Eén lichaam, liefde en orde"
+    },
+    {
+     "icon": "cross",
+     "title": "De opstanding",
+     "range": "15-16",
+     "desc": "De opstanding en de laatste zaken"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-corinthiers_1_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom schrijft Paulus aan deze gemeente?",
+   "options": [
+    "Hij wil de gemeente voor het eerst leren kennen",
+    "Er zijn problemen, waaronder ruzie",
+    "Hij vraagt of zij een tempel willen bouwen"
+   ],
+   "answer": 1,
+   "exp": "Hij hoorde van de twisten via de huisgenoten van Chloë.",
+   "passage": {
+    "chapter": 1,
+    "from": 10,
+    "to": 11
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door 1 Korinthe 1",
+   "scenes": [
+    {
+     "title": "Eerst dankbaarheid",
+     "ref": "1 Korinthe 1:1-9",
+     "icon": "pray",
+     "place": "Korinthe",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Paulus noemt de lezers geheiligd in Christus: apart gezet voor God."
+      },
+      {
+       "k": "text",
+       "text": "Hij dankt God voor hen. Zij zijn rijk in spreken en kennis, en het ontbreekt hun aan geen gave."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 9,
+        "to": 9
+       }
+      }
+     ]
+    },
+    {
+     "title": "Ik ben van...",
+     "ref": "1 Korinthe 1:10-17",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan komt het probleem. Er zijn groepjes: de een zegt bij Paulus te horen, een ander bij Apollos of Cefas, dat is Petrus."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 13,
+        "to": 13
+       }
+      },
+      {
+       "k": "text",
+       "text": "Paulus is zelfs blij dat hij maar weinig mensen zelf gedoopt heeft. Zo kan niemand zeggen dat hij in Paulus' naam gedoopt is."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is er mis in de gemeente?",
+       "options": [
+        "Zij vormen groepjes rond verschillende leraren",
+        "Zij willen niet meer samen eten met Paulus",
+        "Zij zijn allemaal naar een andere stad verhuisd"
+       ],
+       "answer": 0,
+       "reply": "Paulus vraagt om eensgezindheid."
+      }
+     ]
+    },
+    {
+     "title": "Dwaasheid of kracht",
+     "ref": "1 Korinthe 1:18-25",
+     "icon": "cross",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het woord van het kruis lijkt voor sommigen dwaasheid. Voor wie gered worden is het Gods kracht."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 22,
+        "to": 23
+       }
+      },
+      {
+       "k": "text",
+       "text": "Een gekruisigde redder: dat paste niet bij wat mensen verwachtten. Maar Gods dwaasheid is wijzer dan mensen."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe kijken velen volgens Paulus naar een gekruisigde Christus?",
+       "options": [
+        "Als het beste wat de wijsheid bedacht",
+        "Als aanstoot of als dwaasheid",
+        "Als een gewoon bericht zonder belang"
+       ],
+       "answer": 1,
+       "reply": "Toch is Hij Gods kracht en wijsheid."
+      }
+     ]
+    },
+    {
+     "title": "Kijk naar jezelf",
+     "ref": "1 Korinthe 1:26-31",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Paulus zegt: kijk eens wie jullie zijn. Niet veel geleerden, machtigen of mensen van hoge afkomst."
+      },
+      {
+       "k": "text",
+       "text": "God koos wat in de wereld zwak en klein lijkt. Zo kan niemand bij Hem opscheppen. Wie wil roemen, moet roemen in de Heer."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-1-corinthiers_1_volgorde",
+   "q": "Zet de gedachtegang in de goede volgorde",
+   "items": [
+    "Paulus dankt God voor de gemeente",
+    "Hij spreekt de groepjes aan",
+    "Het kruis is Gods kracht en wijsheid",
+    "Niemand kan bij God opscheppen"
+   ],
+   "exp": "Van dank gaat Paulus naar het probleem en dan naar het kruis.",
+   "passage": {
+    "chapter": 1,
+    "from": 1,
+    "to": 31
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op de woorden 'wijs' en 'dwaas'. Wie noemt wat wijs?",
+   "passages": [
+    {
+     "chapter": 1,
+     "from": 18,
+     "to": 25
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_1_kruis",
+   "kind": "Denkvraag",
+   "q": "Waarom helpt het kruis tegen de ruzie in de gemeente?",
+   "options": [
+    "Het laat zien welke leraar de beste spreker is",
+    "Het geeft de rijke leden de leiding",
+    "Alle eer gaat naar God en niet naar een leraar"
+   ],
+   "answer": 2,
+   "exp": "Niemand van de leraren is voor hen gekruisigd.",
+   "passage": {
+    "chapter": 1,
+    "from": 12,
+    "to": 31
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_1_geroepen",
+   "kind": "Meerkeuze",
+   "q": "Wat valt Paulus op aan de mensen in de gemeente?",
+   "options": [
+    "De meesten hadden weinig aanzien",
+    "De meesten waren geleerde mannen",
+    "De meesten waren van hoge afkomst"
+   ],
+   "answer": 0,
+   "exp": "God koos juist wat klein leek.",
+   "passage": {
+    "chapter": 1,
+    "from": 26,
+    "to": 28
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_1_gave",
+   "kind": "Waar of onwaar",
+   "q": "Volgens Paulus ontbreekt het de gemeente aan gaven.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij dankt juist dat hun geen gave ontbreekt.",
+   "passage": {
+    "chapter": 1,
+    "from": 4,
+    "to": 7
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_1_koppel",
+   "pairs": [
+    [
+     "Chloë's huisgenoten",
+     "vertelden van de ruzies"
+    ],
+    [
+     "De Grieken",
+     "zochten wijsheid"
+    ],
+    [
+     "Sosthenes",
+     "schrijft mee"
+    ]
+   ],
+   "exp": "Zie de verzen 11, 22 en 1.",
+   "passage": {
+    "chapter": 1,
+    "from": 1,
+    "to": 22
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Hoe de gemeente begon",
+   "body": "Handelingen vertelt dat Paulus ongeveer anderhalf jaar in Korinthe bleef. Hij werkte er als tentenmaker en sprak elke sabbat in de synagoge. Zo ontstond de gemeente die hij nu schrijft.",
+   "passages": [
+    {
+     "book": "Handelingen",
+     "chapter": 18,
+     "from": 1,
+     "to": 11
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Mensen kiezen graag een kamp rond een spreker of voorbeeld. Waar merk jij dat, en wat doet het met de eenheid?"
+  }
+ ]
+}

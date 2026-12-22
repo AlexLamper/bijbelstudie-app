@@ -1,0 +1,36 @@
+{"title":"Bidden, spreken, groeten","chapter":4,"book":"Kolossenzen","steps":[
+ {"t":"info","stage":"Context","title":"Het slot van de brief","body":"De brief eindigt praktisch. Er komt nog een zin voor wie slaven bezit, dan enkele korte opdrachten en een lange rij namen. Paulus zit vast als hij dit schrijft: hij vraagt de lezers aan zijn boeien te denken.","facts":[
+  {"icon":"pray","label":"Waken","value":"Wakker en oplettend blijven, hier bij het bidden"},
+  {"icon":"scroll","label":"Zendbrief","value":"Een brief die aan een groep wordt voorgelezen"}]},
+ {"t":"outline","stage":"Context","title":"Het laatste deel","body":"Je bent bij het slot.","current":3,"parts":[
+  {"icon":"crown","title":"De grootheid van Christus","range":"1","desc":"Wie Christus is"},
+  {"icon":"warning","title":"Tegen verkeerde leer","range":"2","desc":"In Christus ontbreekt er niets"},
+  {"icon":"heart","title":"Het nieuwe leven","range":"3","desc":"Afleggen en aantrekken"},
+  {"icon":"hand","title":"Slot","range":"4","desc":"Gebed en groeten"}]},
+ {"t":"mc","stage":"Context","id":"boek-colossenzen_4_context","kind":"Meerkeuze","q":"In welke situatie is Paulus als hij dit schrijft?","options":["Hij is net in Kolosse aangekomen","Hij zit gevangen","Hij werkt rustig in zijn eigen huis"],"answer":1,"exp":"Hij spreekt over gebonden zijn en over zijn boeien.","passage":{"chapter":4,"from":3,"to":18}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Kolossenzen 4","scenes":[
+  {"title":"Ook heren hebben een Heer","ref":"Kolossenzen 4:1","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Aan het einde van hoofdstuk 3 kregen slaven een opdracht. Nu zijn hun eigenaars aan de beurt."},
+   {"k":"verse","passage":{"chapter":4,"from":1,"to":1}},
+   {"k":"text","text":"Zij moeten eerlijk zijn, want ook boven hen staat iemand: de Heer in de hemel."}]},
+  {"title":"Een open deur","ref":"Kolossenzen 4:2-4","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Paulus vraagt de gemeente om vol te houden in het bidden, wakker en dankbaar."},
+   {"k":"text","text":"Hij vraagt ook gebed voor zichzelf. Niet om vrij te komen, maar om een open deur voor het woord: een kans om over Christus te spreken."},
+   {"k":"ask","q":"Waar vraagt Paulus om te bidden?","options":["Dat God een deur opent om te spreken","Dat de gevangenisdeur snel opengaat"],"answer":0,"reply":"Zelfs vanuit gevangenschap denkt hij vooral aan de boodschap."}]},
+  {"title":"Woorden met zout","ref":"Kolossenzen 4:5-6","icon":"food","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan gaat het over mensen buiten de gemeente. Ga wijs met hen om en gebruik de kansen die er zijn."},
+   {"k":"verse","passage":{"chapter":4,"from":6,"to":6}},
+   {"k":"text","text":"Zout geeft smaak. Zo mogen woorden vriendelijk zijn en niet flauw, en passen bij de persoon die iets vraagt."}]},
+  {"title":"Mensen met een naam","ref":"Kolossenzen 4:7-18","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Tychikus brengt het nieuws over, samen met Onesimus, die zelf uit Kolosse komt. Er volgen groeten, onder andere van Markus en van de arts Lukas."},
+   {"k":"text","text":"Epafras komt ook uit Kolosse. Hij bidt met grote inzet voor de mensen thuis."},
+   {"k":"text","text":"De brief moet ook in Laodicea gelezen worden. In het huis van Nymfas komt een gemeente samen. Paulus sluit af met een groet in zijn eigen handschrift."},
+   {"k":"ask","q":"Wat doet Epafras voor de gelovigen uit zijn stad?","options":["Hij brengt de brief persoonlijk rond","Hij bidt met veel inzet voor hen"],"answer":1,"reply":"Hij is niet thuis, maar hij blijft in gebed bij hen betrokken."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-colossenzen_4_volgorde","q":"Zet de onderdelen van het slot in de goede volgorde","items":["Een woord aan de eigenaars van slaven","De vraag om gebed","Raad voor de omgang met buitenstaanders","Nieuws en groeten"],"exp":"Van het huishouden gaat het naar gebed, dan naar buiten en tot slot naar de mensen.","passage":{"chapter":4,"from":1,"to":18}},
+ {"t":"read","stage":"Lezen","wise":"Bij de namen: kijk wat er over iedereen gezegd wordt. Vaak staat er met één woord bij wat iemand waard is.","passages":[{"chapter":4,"from":2,"to":6},{"chapter":4,"from":12,"to":18}]},
+ {"t":"mc","stage":"Begrip","id":"boek-colossenzen_4_zout","kind":"Meerkeuze","q":"Wat bedoelt Paulus met woorden met zout?","options":["Goede, smaakvolle woorden die bij de ander passen","Scherpe woorden die de ander pijn doen","Zo min mogelijk woorden over het geloof"],"answer":0,"exp":"Hij verbindt het met aangenaam spreken en weten hoe je ieder antwoordt.","passage":{"chapter":4,"from":5,"to":6}},
+ {"t":"mc","stage":"Begrip","id":"boek-colossenzen_4_heren","kind":"Waar of onwaar","q":"Eigenaars van slaven mogen volgens Paulus doen wat ze willen.","options":["Waar","Onwaar"],"answer":1,"exp":"Zij moeten eerlijk handelen, want zij hebben zelf een Heer in de hemel.","passage":{"chapter":4,"from":1,"to":1}},
+ {"t":"mc","stage":"Begrip","id":"boek-colossenzen_4_namen","kind":"Denkvraag","q":"Wat laten al die namen aan het slot zien?","options":["Dat Paulus zijn werk helemaal alleen doet","Dat veel mensen samen het werk dragen","Dat alleen leiders in de brief genoemd worden"],"answer":1,"exp":"Boodschappers, medewerkers, bidders en gastheren: ieder heeft een plek.","passage":{"chapter":4,"from":7,"to":17}},
+ {"t":"match","stage":"Begrip","id":"boek-colossenzen_4_koppel","pairs":[["Tychikus","brengt nieuws over Paulus"],["Lukas","de arts die groet"],["Archippus","moet zijn taak afmaken"]],"exp":"Tychikus (vers 7), Lukas (14) en Archippus (17).","passage":{"chapter":4,"from":7,"to":17}},
+ {"t":"info","stage":"Verdieping","title":"Onesimus","body":"Onesimus komt ook voor in de brief aan Filémon. Daar is hij een slaaf voor wie Paulus opkomt, en die hij een geliefde broeder noemt. Veel uitleggers denken dat het om dezelfde man gaat.","passages":[{"book":"Filémon","chapter":1,"from":15,"to":16}]},
+ {"t":"reflect","stage":"Verdieping","q":"Epafras bad voor mensen die ver weg waren. Voor wie zou jij zo kunnen volhouden, of wie zou je een groet willen sturen?"}]}

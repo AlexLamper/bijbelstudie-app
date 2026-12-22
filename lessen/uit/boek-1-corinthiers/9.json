@@ -1,0 +1,299 @@
+{
+ "title": "Rechten die hij niet gebruikt",
+ "chapter": 9,
+ "book": "1 Korinthe",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Paulus als voorbeeld",
+   "body": "In hoofdstuk 8 vroeg Paulus om van een recht af te zien uit liefde. Nu laat hij zien dat hij dat zelf doet. Als apostel had hij recht op levensonderhoud.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Apostel",
+     "value": "Gezondene van Jezus, met bepaalde rechten"
+    },
+    {
+     "icon": "grain",
+     "label": "Onderhoud",
+     "value": "Eten en geld van de mensen die je dient"
+    },
+    {
+     "icon": "road",
+     "label": "Hardloopwedstrijd",
+     "value": "Bij Korinthe werden bekende sportspelen gehouden"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-corinthiers_9_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom vertelt Paulus nu over zichzelf?",
+   "options": [
+    "Hij wil dat zij hem als koning aanstellen",
+    "Hij laat zien dat hij zelf van rechten afziet",
+    "Hij gaat de brief met zijn jeugd afsluiten"
+   ],
+   "answer": 1,
+   "exp": "Zijn leven is een voorbeeld bij hoofdstuk 8.",
+   "passage": {
+    "chapter": 9,
+    "from": 12,
+    "to": 12
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door 1 Korinthe 9",
+   "scenes": [
+    {
+     "title": "Heeft hij geen recht?",
+     "ref": "1 Korinthe 9:1-7",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Paulus is een apostel, en de gemeente zelf is het bewijs van zijn werk."
+      },
+      {
+       "k": "text",
+       "text": "Mag hij dan niet eten en drinken op hun kosten, of een vrouw meenemen? Een soldaat, een wijnboer en een herder leven ook van hun werk."
+      }
+     ]
+    },
+    {
+     "title": "Ook de wet zegt het",
+     "ref": "1 Korinthe 9:8-14",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De wet zegt dat je een os die koren dorst niet de bek mag dichtbinden. Zo ook wie bij de tempel dient: die eet ervan."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 9,
+        "from": 14,
+        "to": 14
+       }
+      },
+      {
+       "k": "text",
+       "text": "Toch heeft Paulus dit recht niet gebruikt, om het evangelie niet in de weg te staan."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom maakte Paulus geen gebruik van zijn recht op onderhoud?",
+       "options": [
+        "Om het evangelie niet te hinderen",
+        "Omdat hij dat recht niet had",
+        "Omdat de gemeente niets bezat"
+       ],
+       "answer": 0,
+       "reply": "Het goede nieuws ging voor zijn eigen voordeel."
+      }
+     ]
+    },
+    {
+     "title": "Gratis verkondigen",
+     "ref": "1 Korinthe 9:15-18",
+     "icon": "book",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Preken is voor Paulus geen reden om op te scheppen. Het is hem opgelegd."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 9,
+        "from": 16,
+        "to": 16
+       }
+      },
+      {
+       "k": "text",
+       "text": "Zijn loon is juist dat hij het evangelie zonder kosten mag brengen."
+      }
+     ]
+    },
+    {
+     "title": "Alles voor allen",
+     "ref": "1 Korinthe 9:19-23",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Vrij als hij is, maakt hij zich tot dienaar van allen. Bij Joden leeft hij als een Jood, bij anderen past hij zich ook aan."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 9,
+        "from": 22,
+        "to": 22
+       }
+      },
+      {
+       "k": "text",
+       "text": "Hij bedoelt niet dat alles mag: hij leeft onder de wet van Christus."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom past Paulus zich aan verschillende mensen aan?",
+       "options": [
+        "Om door iedereen aardig gevonden te worden",
+        "Om zo mensen voor het evangelie te winnen",
+        "Om geen moeite meer te hoeven doen"
+       ],
+       "answer": 1,
+       "reply": "Het doel is redding, niet populair zijn."
+      }
+     ]
+    },
+    {
+     "title": "Rennen om te winnen",
+     "ref": "1 Korinthe 9:24-27",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Hardlopers trainen streng om een krans te winnen die verwelkt. Gelovigen zoeken een kroon die blijft."
+      },
+      {
+       "k": "text",
+       "text": "Daarom houdt Paulus zichzelf in toom, om niet zelf afgekeurd te worden na anderen gepreekt te hebben."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op het woord 'winnen'. Wat wil Paulus winnen?",
+   "passages": [
+    {
+     "chapter": 9,
+     "from": 19,
+     "to": 27
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_9_recht",
+   "kind": "Denkvraag",
+   "q": "Wat laat Paulus zien met zijn eigen voorbeeld?",
+   "options": [
+    "Je kunt een recht hebben en er toch van afzien",
+    "Wie een recht heeft, moet het altijd gebruiken",
+    "Een apostel heeft minder rechten dan anderen"
+   ],
+   "answer": 0,
+   "exp": "Dat vroeg hij ook van de kenners in hoofdstuk 8.",
+   "passage": {
+    "chapter": 9,
+    "from": 4,
+    "to": 15
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_9_sport",
+   "kind": "Meerkeuze",
+   "q": "Waarom vergelijkt Paulus zich met een sporter?",
+   "options": [
+    "Een sporter wint altijd zonder enige moeite",
+    "Een sporter krijgt een krans die nooit verwelkt",
+    "Een sporter houdt zich in om zijn doel te halen"
+   ],
+   "answer": 2,
+   "exp": "Zelfbeheersing hoort bij de wedloop.",
+   "passage": {
+    "chapter": 9,
+    "from": 24,
+    "to": 27
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_9_os",
+   "kind": "Waar of onwaar",
+   "q": "Paulus gebruikt een regel over een os om zijn recht op onderhoud te verdedigen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Hij past de regel toe op wie werkt aan het evangelie.",
+   "passage": {
+    "chapter": 9,
+    "from": 9,
+    "to": 11
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_9_koppel",
+   "pairs": [
+    [
+     "Een soldaat",
+     "dient niet op eigen kosten"
+    ],
+    [
+     "De tempeldienaar",
+     "eet van het heilige"
+    ],
+    [
+     "De hardloper",
+     "traint voor een krans"
+    ]
+   ],
+   "exp": "Zie de verzen 7, 13 en 25.",
+   "passage": {
+    "chapter": 9,
+    "from": 7,
+    "to": 25
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Het loon van een arbeider",
+   "body": "Paulus zegt dat de Heer dit zo heeft bepaald. In Lukas zegt Jezus tegen zijn uitgezonden leerlingen dat een arbeider zijn loon waard is.",
+   "passages": [
+    {
+     "book": "Lukas",
+     "chapter": 10,
+     "from": 7,
+     "to": 7
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Paulus liet een recht liggen voor iets groters. Is er iets waarop jij recht hebt, maar dat je voor een ander zou kunnen loslaten?"
+  }
+ ]
+}

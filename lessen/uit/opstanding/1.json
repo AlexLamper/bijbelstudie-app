@@ -1,0 +1,30 @@
+{"title":"Het lege graf","chapter":20,"book":"Johannes","steps":[
+{"t":"info","stage":"Context","title":"Het hart van het geloof","body":"Deze drie lessen gaan over de opstanding: Jezus is gestorven en daarna weer levend geworden. Voor christenen staat of valt alles daarmee.","facts":[{"icon":"cross","label":"Vooraf","value":"Jezus is aan het kruis gestorven en in een graf gelegd"},{"icon":"question","label":"Opstanding","value":"Opstaan uit de dood, om daarna te leven"},{"icon":"road","label":"Deze reeks","value":"Eerst het graf, dan de twijfel, dan de eerste toespraak"}]},
+{"t":"mc","stage":"Context","id":"opstanding_1_context","kind":"Meerkeuze","q":"Wat wordt bedoeld met de opstanding van Jezus?","options":["Dat Hij na zijn dood weer leeft","Dat mensen Hem nog lang blijven herinneren","Dat Hij net op tijd aan de dood ontkomt"],"answer":0,"exp":"Jezus is echt gestorven. Opstanding betekent dat Hij daarna weer leeft.","passage":{"chapter":20,"from":9,"to":9}},
+{"t":"journey","stage":"Verhaallijn","title":"Van leeg graf naar goed nieuws","scenes":[
+{"title":"Een steen die niet meer ligt","ref":"Johannes 20:1-2","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"Het is de eerste dag van de week, nog donker. Maria Magdalena komt bij het graf en ziet dat de steen weg is."},
+{"k":"text","text":"Zij denkt niet aan opstanding. Zij denkt dat iemand de Heer heeft weggehaald. Ze rent naar Petrus en naar de leerling van wie Jezus veel hield."},
+{"k":"ask","q":"Hoe verklaart Maria eerst het open graf?","options":["Iemand heeft het lichaam weggehaald","Jezus is opgestaan, zoals Hij zei","Zij is bij het verkeerde graf"],"answer":0,"reply":"Het lege graf maakt haar nog niet blij. Eerst ziet het eruit als een nieuw verlies."}]},
+{"title":"Wat de twee zien","ref":"Johannes 20:3-10","icon":"people","place":null,"visual":"none","beats":[
+{"k":"text","text":"De twee lopen hard. De andere leerling is er het eerst, kijkt naar binnen en ziet de doeken liggen. Petrus gaat het graf in."},
+{"k":"text","text":"De doek die op het hoofd van Jezus lag, ligt apart, samengerold. Daarna gaat ook de andere leerling naar binnen."},
+{"k":"verse","passage":{"chapter":20,"from":8,"to":9}},
+{"k":"text","text":"Hij gelooft, al begrijpen zij nog niet uit de Schrift dat Jezus moest opstaan. Daarna gaan de twee naar huis."}]},
+{"title":"Tranen bij het graf","ref":"Johannes 20:11-15","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"Maria blijft huilend buiten staan. In het graf ziet ze twee engelen in het wit. Zij vragen waarom ze huilt."},
+{"k":"text","text":"Ze draait zich om en ziet Jezus staan, maar ze weet niet dat Hij het is. Ze denkt dat het de tuinman is."},
+{"k":"ask","q":"Waarom vraagt Maria de man waar Hij het lichaam heeft gelegd?","options":["Zij wil weten wie het graf bewaakt","Zij denkt dat de tuinman het heeft verplaatst","Zij wil hem de engelen aanwijzen"],"answer":1,"reply":"Ze wil Jezus terughalen. Dat Hij levend voor haar staat, komt niet in haar op."}]},
+{"title":"Eén woord","ref":"Johannes 20:16-18","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"Dan noemt Jezus haar naam. Zij keert zich om en zegt: Rabboeni. Dat betekent meester."},
+{"k":"verse","passage":{"chapter":20,"from":17,"to":17}},
+{"k":"text","text":"Maria krijgt een opdracht. Ze gaat de leerlingen vertellen dat zij de Heer gezien heeft en wat Hij tegen haar zei."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"opstanding_1_volgorde","q":"Zet deze morgen in de goede volgorde","items":["Maria ziet dat de steen weg is","Twee leerlingen onderzoeken het graf","Maria ziet twee engelen","Jezus noemt Maria bij haar naam"],"exp":"Het begint met de open steen (1), dan de twee leerlingen (3-8), de engelen (12) en de stem van Jezus (16).","passage":{"chapter":20,"from":1,"to":18}},
+{"t":"read","stage":"Lezen","wise":"Volg Maria door het verhaal. Kijk bij elke stap wat zij op dat moment denkt dat er gebeurd is.","passages":[{"chapter":20,"from":1,"to":2},{"chapter":20,"from":11,"to":18}]},
+{"t":"mc","stage":"Begrip","id":"opstanding_1_leeg","kind":"Denkvraag","q":"Wat laat deze morgen zien over een leeg graf?","options":["Het overtuigt iedereen meteen van de opstanding","Het kan ook anders worden uitgelegd, zoals Maria eerst doet","Het zegt niets, want niemand gaat naar binnen"],"answer":1,"exp":"Maria denkt eerst aan weghalen. Pas als Jezus haar aanspreekt, weet zij wat er gebeurd is.","passage":{"chapter":20,"from":13,"to":16}},
+{"t":"mc","stage":"Begrip","id":"opstanding_1_doeken","kind":"Waar of onwaar","q":"Toen Petrus in het graf ging, was alles weg, ook de doeken.","options":["Waar","Onwaar"],"answer":1,"exp":"De doeken liggen er nog, en de hoofddoek ligt apart samengerold.","passage":{"chapter":20,"from":6,"to":7}},
+{"t":"match","stage":"Begrip","id":"opstanding_1_koppel","pairs":[["Maria Magdalena","hoort haar naam"],["Simon Petrus","gaat als eerste het graf in"],["De andere leerling","komt als eerste bij het graf"]],"exp":"De andere leerling is het snelst, Petrus stapt naar binnen en Maria herkent Jezus aan haar naam.","passage":{"chapter":20,"from":4,"to":16}},
+{"t":"mc","stage":"Begrip","id":"opstanding_1_opdracht","kind":"Meerkeuze","q":"Wat moet Maria gaan doen nadat zij Jezus heeft gezien?","options":["Bij het graf de wacht houden","De leerlingen het nieuws brengen","Wachten en er met niemand over praten"],"answer":1,"exp":"Jezus stuurt haar naar zijn broeders. Zij is de eerste die het nieuws doorgeeft.","passage":{"chapter":20,"from":17,"to":18}},
+{"t":"info","stage":"Verdieping","title":"Vrouwen als eerste getuigen","body":"Ook de andere evangeliën vertellen dat vrouwen vroeg bij het graf zijn. Markus noemt naast Maria Magdalena nog twee namen. In die tijd telde het woord van een vrouw vaak minder mee, en toch begint het nieuws bij hen.","passages":[{"book":"Markus","chapter":16,"from":1,"to":1}]},
+{"t":"reflect","stage":"Verdieping","q":"Maria herkent Jezus pas als zij haar naam hoort. Wat doet het met je als iemand jou bij je naam noemt?"}
+]}

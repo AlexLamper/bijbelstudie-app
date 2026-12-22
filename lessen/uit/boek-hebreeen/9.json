@@ -1,0 +1,35 @@
+{"title":"Eens en voor altijd","chapter":9,"book":"Hebreeën","steps":[
+ {"t":"info","stage":"Context","title":"De tent met twee ruimtes","body":"De tabernakel had een voorste ruimte, het heilige, en daarachter het heilige der heiligen. Een gordijn hing ertussen. De schrijver gebruikt die tent om uit te leggen wat Christus deed.","facts":[
+  {"icon":"house","label":"Het heilige","value":"Hier deden de priesters steeds hun dienst"},
+  {"icon":"crown","label":"Heilige der heiligen","value":"Alleen de hogepriester, eenmaal per jaar"},
+  {"icon":"scroll","label":"De ark","value":"Een kist met goud, met daarin de stenen van het verbond"}]},
+ {"t":"mc","stage":"Context","id":"boek-hebreeen_9_context","kind":"Meerkeuze","q":"Wie mocht in de achterste ruimte van de tent komen?","options":["Elke Israëliet die een offer bracht","Alle priesters, elke morgen en avond","Alleen de hogepriester, eenmaal per jaar"],"answer":2,"exp":"Die ruimte was heel bijzonder. De toegang was streng beperkt.","passage":{"chapter":9,"from":6,"to":7}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Hebreeën 9","scenes":[
+  {"title":"De eerste tent","ref":"Hebreeën 9:1-10","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"In de voorste ruimte stonden de kandelaar en de tafel met brood. Achter het tweede gordijn stond de ark."},
+   {"k":"text","text":"De hogepriester ging daar binnen met bloed, voor zijn eigen zonden en die van het volk."},
+   {"k":"verse","passage":{"chapter":9,"from":8,"to":8}},
+   {"k":"text","text":"Zolang dat zo was, lag de weg naar God niet open. De offers konden het geweten niet werkelijk schoon maken."},
+   {"k":"ask","q":"Wat liet de gesloten achterste ruimte volgens de schrijver zien?","options":["De weg naar God was nog niet open","De tent was te klein voor het volk"],"answer":0,"reply":"Het gordijn hield mensen op afstand. Dat moest nog veranderen."}]},
+  {"title":"Met zijn eigen bloed","ref":"Hebreeën 9:11-14","icon":"cross","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Christus kwam als hogepriester van een grotere tent, niet door mensenhanden gemaakt."},
+   {"k":"verse","passage":{"chapter":9,"from":12,"to":12}},
+   {"k":"text","text":"Niet met bloed van dieren, maar met zijn eigen bloed. Dat reinigt het geweten, zodat mensen de levende God kunnen dienen."}]},
+  {"title":"Als een testament","ref":"Hebreeën 9:15-22","icon":"scroll","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Christus is middelaar van het nieuwe verbond. De schrijver gebruikt ook het beeld van een testament, een laatste wil."},
+   {"k":"text","text":"Een testament gaat pas in als de maker gestorven is. Zo krijgen de geroepenen door Christus' dood de beloofde erfenis."},
+   {"k":"text","text":"Ook het eerste verbond begon met bloed: Mozes besprenkelde het boek en het volk. Zonder bloed is er geen vergeving."},
+   {"k":"ask","q":"Waarom gebruikt de schrijver het beeld van een testament?","options":["Omdat een testament pas na een sterven ingaat","Omdat de wet van Mozes op papier geschreven is"],"answer":0,"reply":"De dood van Christus maakt dat de erfenis werkelijkheid wordt."}]},
+  {"title":"In de hemel zelf","ref":"Hebreeën 9:23-28","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Christus ging niet een nagemaakt heiligdom binnen, maar de hemel zelf. Daar verschijnt Hij bij God voor ons."},
+   {"k":"text","text":"Hij hoeft zich niet telkens te offeren. Eens heeft Hij zich gegeven om de zonde weg te doen."},
+   {"k":"verse","passage":{"chapter":9,"from":27,"to":28}},
+   {"k":"text","text":"Mensen sterven eenmaal. Christus is eenmaal geofferd en zal nog eens verschijnen, voor wie Hem verwachten."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-hebreeen_9_volgorde","q":"Zet de redenering in de goede volgorde","items":["De oude tent had een afgesloten ruimte","Christus gaat binnen met zijn eigen bloed","Zijn dood maakt de erfenis werkelijk","Hij zal nog eens verschijnen"],"exp":"Van de tent via het offer en de erfenis naar de toekomst.","passage":{"chapter":9,"from":1,"to":28}},
+ {"t":"read","stage":"Lezen","wise":"Kijk hoe vaak het gaat om een keer of om steeds opnieuw. Dat verschil is de kern.","passages":[{"chapter":9,"from":11,"to":15},{"chapter":9,"from":24,"to":28}]},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_9_geweten","kind":"Meerkeuze","q":"Wat reinigt het offer van Christus volgens dit hoofdstuk?","options":["De voorwerpen in de tempel","Het geweten van mensen","De kleren van de priesters"],"answer":1,"exp":"Het gaat dieper dan uiterlijke wassingen: tot in het geweten.","passage":{"chapter":9,"from":14,"to":14}},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_9_eens","kind":"Denkvraag","q":"Waarom hoeft Christus niet ieder jaar opnieuw binnen te gaan?","options":["Omdat zijn ene offer genoeg is","Omdat het feest niet meer gevierd mag worden","Omdat anderen dat nu in zijn plaats doen"],"answer":0,"exp":"De jaarlijkse herhaling is voorbij. Hij heeft een eeuwige verlossing gebracht.","passage":{"chapter":9,"from":25,"to":26}},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_9_hemel","kind":"Waar of onwaar","q":"Christus ging een aardse tempel binnen die door mensen gebouwd was.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij ging de hemel zelf binnen, om bij God voor ons te verschijnen.","passage":{"chapter":9,"from":24,"to":24}},
+ {"t":"match","stage":"Begrip","id":"boek-hebreeen_9_koppel","pairs":[["Kandelaar","staat in de voorste ruimte"],["Ark","staat achter het gordijn"],["Testament","gaat in na een sterven"]],"exp":"Twee voorwerpen uit de tent en het beeld van de erfenis.","passage":{"chapter":9,"from":2,"to":17}},
+ {"t":"info","stage":"Verdieping","title":"Grote Verzoendag","body":"Leviticus 16 beschrijft de ene dag in het jaar waarop de hogepriester achter het gordijn ging. Zo kreeg het volk verzoening voor zijn zonden. Op die dag denkt de schrijver hier.","passages":[{"book":"Leviticus","chapter":16,"from":34,"to":34}]},
+ {"t":"reflect","stage":"Verdieping","q":"Een schoon geweten is iets anders dan schone handen. Wat maakt dat een mens zich van binnen vrij voelt?"}]}

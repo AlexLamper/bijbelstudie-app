@@ -1,0 +1,33 @@
+{"title":"Laten we dichterbij komen","chapter":10,"book":"Hebreeën","steps":[
+ {"t":"info","stage":"Context","title":"De uitleg wordt een oproep","body":"Hoofdstukken lang ging het over priester, offer en verbond. In hoofdstuk 10 rondt de schrijver dat af. Daarna vraagt hij: wat betekent dit voor hoe jullie leven?","facts":[
+  {"icon":"search","label":"Schaduw","value":"De wet liet al iets zien, maar was nog niet de zaak zelf"},
+  {"icon":"people","label":"Samenkomen","value":"Sommige lezers sloegen de bijeenkomsten over"}]},
+ {"t":"mc","stage":"Context","id":"boek-hebreeen_10_context","kind":"Meerkeuze","q":"Hoe noemt de schrijver de wet aan het begin van dit hoofdstuk?","options":["Een straf voor het volk Israël","Een uitvinding van de priesters","Een schaduw van wat komen zou"],"answer":2,"exp":"Een schaduw wijst op iets echts, maar is het zelf nog niet.","passage":{"chapter":10,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Hebreeën 10","scenes":[
+  {"title":"Elk jaar opnieuw","ref":"Hebreeën 10:1-10","icon":"calendar","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De offers kwamen elk jaar terug. Dat herinnerde steeds weer aan de zonden. Dierenbloed kan die niet wegnemen."},
+   {"k":"text","text":"Daarom laat de schrijver Christus met woorden uit een psalm zeggen dat Hij komt om Gods wil te doen."},
+   {"k":"verse","passage":{"chapter":10,"from":10,"to":10}},
+   {"k":"ask","q":"Waaraan herinnerden de offers elk jaar opnieuw?","options":["Aan de schepping van de wereld","Aan de zonden die er nog waren"],"answer":1,"reply":"Juist de herhaling liet zien dat de zaak nog niet af was."}]},
+  {"title":"Hij zit","ref":"Hebreeën 10:11-18","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Elke priester stond dag na dag te dienen. Christus bracht een offer en ging daarna zitten: het werk is gedaan."},
+   {"k":"text","text":"Weer klinkt het woord van Jeremia: Gods wetten in het hart, en zonden niet meer gedacht."},
+   {"k":"verse","passage":{"chapter":10,"from":18,"to":18}}]},
+  {"title":"Drie keer: laten we","ref":"Hebreeën 10:19-25","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De weg naar God is open, door het bloed van Jezus. Laten we dan naderen met een eerlijk hart."},
+   {"k":"text","text":"Laten we de hoop vasthouden, want God is trouw. En laten we op elkaar letten, om liefde en goede daden op te wekken."},
+   {"k":"verse","passage":{"chapter":10,"from":25,"to":25}},
+   {"k":"ask","q":"Wat vraagt de schrijver over de bijeenkomsten?","options":["Ze niet te verlaten, maar elkaar aan te moedigen","Alleen te komen als er een offer gebracht wordt"],"answer":0,"reply":"Geloof is hier niet iets voor jezelf alleen. Je hebt elkaar nodig."}]},
+  {"title":"Gooi het niet weg","ref":"Hebreeën 10:26-39","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan volgt een heel ernstige waarschuwing tegen het bewust afwijzen van de Zoon. Over wie dit precies gaat, denken christenen verschillend."},
+   {"k":"text","text":"Daarna zegt hij: denk aan vroeger. Toen hielden jullie vol onder spot en druk, en voelden mee met gevangenen."},
+   {"k":"text","text":"Sommigen verloren hun bezit en droegen dat met blijdschap. Gooi dat vertrouwen nu niet weg."},
+   {"k":"verse","passage":{"chapter":10,"from":39,"to":39}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-hebreeen_10_volgorde","q":"Zet de stappen van het hoofdstuk in de goede volgorde","items":["De offers moesten steeds herhaald worden","Na zijn ene offer gaat Christus zitten","Laten we naderen en op elkaar letten","Denk aan vroeger en houd vol"],"exp":"Eerst het slot van de uitleg, daarna de oproepen en de herinnering.","passage":{"chapter":10,"from":1,"to":39}},
+ {"t":"read","stage":"Lezen","wise":"Zoek de drie oproepen die met laten beginnen, of met dezelfde bedoeling in jouw vertaling.","passages":[{"chapter":10,"from":19,"to":25},{"chapter":10,"from":32,"to":36}]},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_10_zitten","kind":"Denkvraag","q":"Waarom is het belangrijk dat Christus gaat zitten?","options":["Omdat Hij moe was van het werk","Omdat zijn offer klaar en genoeg is","Omdat priesters altijd zittend dienden"],"answer":1,"exp":"De priesters stonden en bleven bezig. Zijn zitten laat zien dat het volbracht is.","passage":{"chapter":10,"from":11,"to":12}},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_10_verleden","kind":"Waar of onwaar","q":"De lezers hadden eerder nooit moeite vanwege hun geloof gehad.","options":["Waar","Onwaar"],"answer":1,"exp":"Ze hadden veel doorstaan: spot, druk en verlies van bezit.","passage":{"chapter":10,"from":32,"to":34}},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_10_nodig","kind":"Meerkeuze","q":"Wat hebben de lezers volgens de schrijver nu nodig?","options":["Geduld om vol te houden","Nieuwe offers in de tempel","Meer bezit om te delen"],"answer":0,"exp":"Volharding: doorgaan tot ze ontvangen wat beloofd is.","passage":{"chapter":10,"from":36,"to":36}},
+ {"t":"match","stage":"Begrip","id":"boek-hebreeen_10_koppel","pairs":[["Geloof","naderen met een eerlijk hart"],["Hoop","vasthouden, want God is trouw"],["Liefde","op elkaar letten en aansporen"]],"exp":"In de drie oproepen komen geloof, hoop en liefde terug.","passage":{"chapter":10,"from":22,"to":24}},
+ {"t":"info","stage":"Verdieping","title":"Geloof als brug","body":"Aan het eind staat een zin van de profeet Habakuk: de rechtvaardige leeft door geloof. Daarmee opent de schrijver de deur naar hoofdstuk 11.","passages":[{"book":"Habakuk","chapter":2,"from":4,"to":4}]},
+ {"t":"reflect","stage":"Verdieping","q":"Kun je een moment noemen waarop je iets volhield wat moeilijk was? Wat hielp je toen?"}]}

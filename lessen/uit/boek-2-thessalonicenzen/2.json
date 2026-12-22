@@ -1,0 +1,37 @@
+{"title":"Niet van slag raken","chapter":2,"book":"2 Thessalonicenzen","steps":[
+ {"t":"info","stage":"Context","title":"Een gerucht gaat rond","body":"Sommigen beweren dat de dag van de Heer al is aangebroken. Misschien is er zelfs een brief die zogenaamd van Paulus komt. Dit hoofdstuk wil rust brengen. Het is ook een van de lastigste stukken van zijn brieven.","facts":[
+  {"icon":"warning","label":"Afval","value":"Hier: mensen die God de rug toekeren"},
+  {"icon":"question","label":"Mens van de zonde","value":"Een tegenstander die zich boven God stelt; over wie dit is, verschillen de meningen"}]},
+ {"t":"outline","stage":"Context","title":"Het tweede deel","body":"Nu komt de kwestie die onrust geeft.","current":1,"parts":[
+  {"icon":"heart","title":"Volhouden","range":"1","desc":"Geloof onder druk"},
+  {"icon":"warning","title":"De dag van de Heer","range":"2","desc":"Niet schrikken, niet misleiden"},
+  {"icon":"hand","title":"Aan het werk","range":"3","desc":"Het voorbeeld van Paulus"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-thessalonicenzen_2_context","kind":"Meerkeuze","q":"Welk bericht brengt onrust in de gemeente?","options":["Dat Paulus niet meer in God gelooft","Dat de stad binnenkort wordt verwoest","Dat de dag van de Heer al zou zijn aangebroken"],"answer":2,"exp":"Sommigen schrikken omdat zij denken dat die dag er al is.","passage":{"chapter":2,"from":1,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 2 Thessalonicenzen 2","scenes":[
+  {"title":"Raak niet in paniek","ref":"2 Thessalonicenzen 2:1-4","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Laat je niet snel van de wijs brengen, schrijft Paulus, door een uitspraak, een boodschap of een brief die van ons zou komen."},
+   {"k":"text","text":"Eerst moet er iets anders gebeuren: een grote afval, en de mens van de zonde moet openbaar worden."},
+   {"k":"verse","passage":{"chapter":2,"from":4,"to":4}},
+   {"k":"ask","q":"Hoe weet de gemeente dat de dag nog niet is geweest?","options":["Er moeten eerst andere dingen gebeuren","Paulus heeft de juiste datum genoemd"],"answer":0,"reply":"De afval en de tegenstander gaan eraan vooraf. Een datum noemt Paulus niet."}]},
+  {"title":"Nog tegengehouden","ref":"2 Thessalonicenzen 2:5-8","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Paulus had dit al verteld toen hij bij hen was. Iets of iemand houdt de tegenstander nu nog tegen."},
+   {"k":"text","text":"De lezers wisten wat hij bedoelde. Wij weten het niet zeker; uitleggers geven verschillende antwoorden."},
+   {"k":"verse","passage":{"chapter":2,"from":8,"to":8}},
+   {"k":"text","text":"Een ding is wel duidelijk: de tegenstander wint niet. De Heer Jezus maakt een einde aan hem."}]},
+  {"title":"De leugen en de waarheid","ref":"2 Thessalonicenzen 2:9-12","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De tegenstander komt met kracht van de satan, met tekenen en wonderen die bedriegen."},
+   {"k":"text","text":"Wie niet van de waarheid wil houden, raakt in de ban van de leugen. God laat hen in die dwaling, en zij worden geoordeeld."},
+   {"k":"text","text":"Niet ieder wonder is dus een bewijs dat iets van God komt."}]},
+  {"title":"Sta vast","ref":"2 Thessalonicenzen 2:13-17","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan verandert de toon. Paulus dankt voor zijn lezers: God heeft hen lief en heeft hen geroepen om te delen in de heerlijkheid van Jezus."},
+   {"k":"verse","passage":{"chapter":2,"from":15,"to":15}},
+   {"k":"text","text":"Zij hoeven niet bang te zijn. Wel moeten zij vasthouden aan wat zij geleerd hebben. Paulus bidt om troost en kracht."},
+   {"k":"ask","q":"Wat vraagt Paulus van de lezers tegenover al die onrust?","options":["Zelf gaan uitrekenen wanneer het einde komt","Vast blijven staan bij wat zij geleerd hebben"],"answer":1,"reply":"Houvast zit in het onderwijs dat zij kregen en in God die hen liefheeft."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-2-thessalonicenzen_2_volgorde","q":"Zet de redenering in de goede volgorde","items":["Laat je niet bang maken","Eerst komt de afval en de tegenstander","De Heer Jezus overwint hem","Houd daarom vast aan wat je leerde"],"exp":"Van geruststelling via uitleg en Christus' overwinning naar de opdracht om te blijven staan.","passage":{"chapter":2,"from":1,"to":15}},
+ {"t":"read","stage":"Lezen","wise":"Begrijp je niet alles? Dat hoort bij dit hoofdstuk. Zoek naar wat wel duidelijk is, vooral aan het slot.","passages":[{"chapter":2,"from":1,"to":4},{"chapter":2,"from":13,"to":17}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-thessalonicenzen_2_einde","kind":"Meerkeuze","q":"Hoe loopt het af met de tegenstander?","options":["Hij regeert voor altijd in de tempel","De gemeente moet hem zelf verslaan","De Heer Jezus maakt een einde aan hem"],"answer":2,"exp":"Zijn macht is tijdelijk. De komst van de Heer maakt hem teniet.","passage":{"chapter":2,"from":8,"to":8}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-thessalonicenzen_2_wonder","kind":"Waar of onwaar","q":"Volgens Paulus komt elk wonder zeker van God.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij waarschuwt voor tekenen en wonderen die bij de leugen horen.","passage":{"chapter":2,"from":9,"to":10}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-thessalonicenzen_2_doel","kind":"Denkvraag","q":"Wat is het hoofddoel van dit hoofdstuk?","options":["De lezers bang maken zodat zij beter opletten","De lezers rust en houvast geven tegen misleiding","De lezers vertellen wie de tegenstander bij naam is"],"answer":1,"exp":"Het begint met: raak niet van de wijs, en eindigt met troost en kracht.","passage":{"chapter":2,"from":2,"to":17}},
+ {"t":"match","stage":"Begrip","id":"boek-2-thessalonicenzen_2_koppel","pairs":[["De tegenstander","verheft zich boven God"],["De satan","werkt achter de bedrieglijke tekenen"],["De Heer Jezus","overwint bij zijn komst"]],"exp":"Verzen 4, 9 en 8.","passage":{"chapter":2,"from":4,"to":9}},
+ {"t":"info","stage":"Verdieping","title":"Verschillende uitleg","body":"Door de eeuwen heen is de mens van de zonde op allerlei personen en machten betrokken. Sommigen denken aan iets uit de tijd van Paulus, anderen aan een toekomstige figuur of een macht die steeds terugkeert. De tekst noemt geen naam."},
+ {"t":"reflect","stage":"Verdieping","q":"Berichten kunnen je snel van slag brengen. Hoe ga jij na of iets klopt, voordat je erin meegaat?"}]}

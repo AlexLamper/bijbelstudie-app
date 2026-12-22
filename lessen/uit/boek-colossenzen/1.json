@@ -1,0 +1,41 @@
+{"title":"Christus boven alles","chapter":1,"book":"Kolossenzen","steps":[
+ {"t":"info","stage":"Context","title":"Een brief naar Kolosse","body":"Kolosse was een stad in wat nu Turkije is. De christenen daar horen ideeën die zeggen dat geloof in Christus niet genoeg is. De brief antwoordt: in Christus is alles te vinden wat nodig is.","facts":[
+  {"icon":"pen","label":"Schrijver","value":"Paulus, met Timotheüs; sommige uitleggers denken aan een leerling van Paulus"},
+  {"icon":"people","label":"Eerste lezers","value":"De christenen in Kolosse"},
+  {"icon":"calendar","label":"Tijd","value":"Waarschijnlijk rond 60-62 na Christus"},
+  {"icon":"scroll","label":"Soort tekst","value":"Een brief: eerst uitleg over Christus, daarna over het leven van elke dag"}]},
+ {"t":"outline","stage":"Context","title":"De opbouw van de brief","body":"De brief heeft vier delen. Je begint bij het eerste.","current":0,"parts":[
+  {"icon":"crown","title":"De grootheid van Christus","range":"1","desc":"Dank, een loflied op Christus en het werk van Paulus"},
+  {"icon":"warning","title":"Tegen verkeerde leer","range":"2","desc":"In Christus ontbreekt er niets"},
+  {"icon":"heart","title":"Het nieuwe leven","range":"3","desc":"Wat je aflegt en wat je aantrekt"},
+  {"icon":"hand","title":"Slot","range":"4","desc":"Gebed, omgang met anderen en groeten"}]},
+ {"t":"mc","stage":"Context","id":"boek-colossenzen_1_context","kind":"Meerkeuze","q":"Waarom is deze brief geschreven?","options":["Omdat er ideeën klinken dat Christus niet genoeg is","Om geld te vragen voor de reizen van Paulus","Om de gemeente in Kolosse een nieuwe leider te geven"],"answer":0,"exp":"De brief reageert op een leer die iets aan het geloof wil toevoegen.","passage":{"chapter":1,"from":1,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Kolossenzen 1","scenes":[
+  {"title":"Dank voor goed nieuws","ref":"Kolossenzen 1:1-8","icon":"heart","place":"Kolosse","visual":"map","mapPlaces":[],"beats":[
+   {"k":"text","text":"Paulus begint met danken. Hij heeft gehoord over het geloof van de Kolossenzen en over hun liefde voor andere gelovigen."},
+   {"k":"text","text":"Die twee groeien uit hoop: er ligt iets goeds voor hen klaar in de hemel. Daarover hoorden zij in het evangelie, het goede nieuws over Jezus."},
+   {"k":"text","text":"Zij leerden dit van Epafras, een trouwe medewerker. Hij bracht ook het nieuws over hun liefde terug."},
+   {"k":"ask","q":"Van wie hebben de Kolossenzen het evangelie geleerd?","options":["Van Epafras","Van Paulus zelf"],"answer":0,"reply":"Epafras onderwees hen. Daarna vertelde hij Paulus hoe het met de gemeente gaat."}]},
+  {"title":"Een gebed om inzicht","ref":"Kolossenzen 1:9-14","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Paulus bidt dat zij Gods wil leren kennen. Die kennis is niet alleen iets voor het hoofd: je ziet haar in goede daden en in geduld."},
+   {"k":"text","text":"Hij noemt ook wat God al deed. God haalde hen uit de macht van het donker en bracht hen in het koninkrijk van zijn Zoon."},
+   {"k":"verse","passage":{"chapter":1,"from":13,"to":14}}]},
+  {"title":"Het loflied op Christus","ref":"Kolossenzen 1:15-20","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu volgt een stuk dat klinkt als een lied. Christus is het beeld van de onzichtbare God: in Hem zie je wie God is."},
+   {"k":"text","text":"Alles is door Hem en voor Hem geschapen, ook alle machten. En door Hem blijft alles bestaan."},
+   {"k":"verse","passage":{"chapter":1,"from":18,"to":18}},
+   {"k":"text","text":"Hij is ook het hoofd van de kerk, die hier zijn lichaam heet. En door zijn dood aan het kruis brengt God vrede en verzoening, dat is: het weer goed maken."},
+   {"k":"ask","q":"Welk beeld gebruikt Paulus voor Christus en de kerk?","options":["Hoofd en lichaam","Herder en schapen"],"answer":0,"reply":"Christus is het hoofd, de kerk is het lichaam. Het lichaam kan niet zonder het hoofd."}]},
+  {"title":"Van vijand tot vriend","ref":"Kolossenzen 1:21-29","icon":"cross","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Paulus maakt het persoonlijk. De lezers stonden eerst ver van God. Nu zijn zij met Hem verzoend. Zij moeten wel vasthouden aan het geloof."},
+   {"k":"text","text":"Paulus lijdt voor de kerk, en toch is hij blij. Hij mag een geheim bekendmaken dat lang verborgen was."},
+   {"k":"verse","passage":{"chapter":1,"from":27,"to":27}},
+   {"k":"text","text":"Het geheim: Christus is ook bij mensen die geen Jood zijn. Daar werkt Paulus hard voor, met de kracht die Christus geeft."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-colossenzen_1_volgorde","q":"Zet de stappen van de brief in de goede volgorde","items":["Dank voor geloof, liefde en hoop","Gebed om kennis van Gods wil","Loflied op Christus","Het werk en lijden van Paulus"],"exp":"Van danken gaat Paulus naar bidden, dan naar wie Christus is, en dan naar zijn eigen taak.","passage":{"chapter":1,"from":3,"to":29}},
+ {"t":"read","stage":"Lezen","wise":"Lees het loflied langzaam. Kijk hoe vaak het woord 'alle' of 'alles' terugkomt, en waar het over gaat.","passages":[{"chapter":1,"from":15,"to":23}]},
+ {"t":"mc","stage":"Begrip","id":"boek-colossenzen_1_beeld","kind":"Meerkeuze","q":"Wat betekent het dat Christus het beeld van de onzichtbare God is?","options":["Er moet een standbeeld van Hem komen","In Hem wordt zichtbaar wie God is","Hij lijkt van buiten op andere mensen"],"answer":1,"exp":"God is niet te zien, maar in Christus leer je Hem kennen.","passage":{"chapter":1,"from":15,"to":15}},
+ {"t":"mc","stage":"Begrip","id":"boek-colossenzen_1_geheim","kind":"Meerkeuze","q":"Wat is het geheim dat nu bekendgemaakt is?","options":["Dat alleen Joden bij God kunnen horen","Dat de tijd van lijden voorgoed voorbij is","Dat Christus ook bij de andere volken is"],"answer":2,"exp":"Ook wie geen Jood is, deelt in de hoop. Dat noemt Paulus het geheim.","passage":{"chapter":1,"from":26,"to":27}},
+ {"t":"mc","stage":"Begrip","id":"boek-colossenzen_1_lijden","kind":"Waar of onwaar","q":"Paulus vindt zijn lijden een reden om met zijn werk te stoppen.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij is juist blij dat hij voor de kerk mag lijden, en werkt hard door.","passage":{"chapter":1,"from":24,"to":29}},
+ {"t":"match","stage":"Begrip","id":"boek-colossenzen_1_koppel","pairs":[["Epafras","bracht het evangelie in Kolosse"],["De kerk","is het lichaam van Christus"],["Het kruis","de weg waarlangs God vrede maakt"]],"exp":"Epafras onderwees hen (vers 7), de kerk is het lichaam (18) en het kruis brengt vrede (20).","passage":{"chapter":1,"from":7,"to":20}},
+ {"t":"info","stage":"Verdieping","title":"Eerstgeborene","body":"Christus heet de eerstgeborene van de schepping. In de Bijbel kan dat woord een ereplaats aangeven: de oudste zoon is de eerste in rang. Het vers erna zegt dat alles door Hem geschapen is. Zo leest de kerk het ook: Hij staat boven de schepping."},
+ {"t":"reflect","stage":"Verdieping","q":"Paulus dankt voor geloof, liefde en hoop. Bij wie zie jij een van die drie, en wat valt je daaraan op?"}]}

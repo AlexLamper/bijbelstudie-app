@@ -1,0 +1,39 @@
+{"title":"Troost om door te geven","chapter":1,"book":"2 Korinthe","steps":[
+{"t":"info","stage":"Context","title":"Een persoonlijke brief","body":"Paulus schrijft aan de gemeente in de stad Korinthe. De band tussen hem en de gemeente is beschadigd. In deze brief laat hij meer van zijn hart zien dan bijna ergens anders.","facts":[
+{"icon":"pen","label":"Schrijver","value":"Paulus, samen met Timotheüs"},
+{"icon":"people","label":"Eerste lezers","value":"De gemeente in Korinthe en gelovigen in heel Achaje"},
+{"icon":"calendar","label":"Tijd","value":"Waarschijnlijk 55-56 na Christus, vanuit Macedonië"},
+{"icon":"scroll","label":"Stijl","value":"Een brief, persoonlijk en soms scherp"}]},
+{"t":"outline","stage":"Context","title":"Zo is de brief opgebouwd","body":"De brief heeft drie grote delen. We beginnen bij het eerste.","current":0,"parts":[
+{"icon":"heart","title":"Dienst en verzoening","range":"1-7","desc":"Troost in moeiten en de taak om vrede met God bekend te maken"},
+{"icon":"hand","title":"De inzameling","range":"8-9","desc":"Geld geven voor gelovigen in nood"},
+{"icon":"warning","title":"Verdediging","range":"10-13","desc":"Paulus antwoordt op critici en spreekt over zijn zwakheid"}]},
+{"t":"mc","stage":"Context","id":"boek-2-corinthiers_1_context","kind":"Meerkeuze","q":"Hoe staat het tussen Paulus en de gemeente als hij deze brief schrijft?","options":["De band is beschadigd en vraagt om herstel","Hij kent de gemeente nog helemaal niet","Alles gaat goed en hij stuurt alleen groeten"],"answer":0,"exp":"Paulus kent de gemeente goed, maar er is spanning. Dat merk je door de hele brief heen.","passage":{"chapter":1,"from":12,"to":24}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 2 Korinthe 1","scenes":[
+{"title":"God die troost","ref":"2 Korinthe 1:1-7","icon":"heart","place":"Korinthe","visual":"none","beats":[
+{"k":"text","text":"Na de groet begint Paulus met lof aan God. Hij noemt Hem de Vader van barmhartigheid, dat is medelijden dat helpt, en de God van alle troost."},
+{"k":"verse","passage":{"chapter":1,"from":4,"to":4}},
+{"k":"text","text":"Troost stopt dus niet bij wie hem krijgt. Wie zelf door God is geholpen, kan een ander in nood helpen. Denk aan iemand die na een zware tijd juist goed kan luisteren."},
+{"k":"ask","q":"Waarvoor troost God mensen volgens dit stuk ook?","options":["Zodat zij anderen kunnen troosten","Zodat zij nooit meer moeite krijgen"],"answer":0,"reply":"De troost gaat door naar anderen. Paulus belooft niet dat de moeite stopt."}]},
+{"title":"Aan het eind van hun kracht","ref":"2 Korinthe 1:8-11","icon":"warning","place":"Klein-Azië","visual":"none","beats":[
+{"k":"text","text":"Paulus vertelt eerlijk over grote nood in Asia, een gebied in het westen van het huidige Turkije. Het was zo zwaar dat hij en zijn helpers niet meer op overleven rekenden."},
+{"k":"text","text":"Het voelde als een doodvonnis. Zij leerden daardoor niet op zichzelf te vertrouwen, maar op God, die doden opwekt."},
+{"k":"verse","passage":{"chapter":1,"from":10,"to":10}},
+{"k":"text","text":"Hij vraagt de lezers om mee te helpen door te bidden. Dan zullen ook veel mensen God danken."}]},
+{"title":"Waarom hij niet kwam","ref":"2 Korinthe 1:12-22","icon":"road","place":"Macedonië","visual":"none","beats":[
+{"k":"text","text":"Paulus wilde naar Korinthe komen, doorreizen naar Macedonië en daarna terugkomen. Dat ging anders. Was hij dan iemand die ja zegt en nee doet?"},
+{"k":"text","text":"Hij zegt van niet. De boodschap over Jezus is niet half ja en half nee. In Jezus zegt God ja op al zijn beloften."},
+{"k":"verse","passage":{"chapter":1,"from":20,"to":20}},
+{"k":"text","text":"God zelf geeft vastheid. Hij heeft de Geest in de harten gegeven als onderpand: een eerste deel dat zekerheid geeft over wat nog komt."}]},
+{"title":"Om jullie te sparen","ref":"2 Korinthe 1:23-24","icon":"hand","place":"Korinthe","visual":"none","beats":[
+{"k":"text","text":"Paulus noemt God als getuige: hij bleef weg om de gemeente te sparen."},
+{"k":"text","text":"Hij wil niet de baas spelen over hun geloof. Hij wil met hen samenwerken aan hun blijdschap."},
+{"k":"ask","q":"Hoe ziet Paulus zijn rol tegenover de gemeente?","options":["Als heerser over wat zij geloven","Als iemand die meewerkt aan hun blijdschap"],"answer":1,"reply":"Hij staat naast hen. Zij staan zelf door het geloof."}]}]},
+{"t":"map","stage":"Gedachtegang","title":"Het reisplan van Paulus","focus":["Korinthe","Macedonië","Judea"],"notes":{"Korinthe":"Hier woont de gemeente die de brief krijgt","Macedonië":"Hier wilde Paulus heen reizen","Judea":"Daarheen wilde hij daarna op weg geholpen worden"},"tasks":[{"q":"Waar woont de gemeente die Paulus te spreken wil?","place":"Korinthe","exp":"Korinthe was een grote havenstad in Achaje, in het zuiden van Griekenland."}]},
+{"t":"read","stage":"Lezen","wise":"Tel hoe vaak het over troost gaat in het eerste stuk. Wie troost er, en bij wie komt het terecht?","passages":[{"chapter":1,"from":3,"to":11}]},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_1_nood","kind":"Meerkeuze","q":"Wat leerde de grote nood in Asia aan Paulus?","options":["Dat hij beter niet meer op reis kon gaan","Dat hij niet op zichzelf, maar op God moest vertrouwen","Dat hij zulke moeiten voortaan alleen moest dragen"],"answer":1,"exp":"Toen zijn eigen kracht op was, bleef God over, die doden opwekt.","passage":{"chapter":1,"from":8,"to":10}},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_1_beloften","kind":"Meerkeuze","q":"Wat zegt Paulus over de beloften van God?","options":["Ze gelden alleen voor wie nooit twijfelt","Ze zijn onzeker, net als reisplannen","Ze krijgen in Jezus hun ja"],"answer":2,"exp":"Plannen kunnen veranderen, maar God zegt in Jezus ja op wat Hij beloofde.","passage":{"chapter":1,"from":19,"to":20}},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_1_weg","kind":"Waar of onwaar","q":"Paulus bleef weg uit Korinthe omdat de gemeente hem niets meer kon schelen.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij zegt dat hij nog niet kwam om hen te sparen.","passage":{"chapter":1,"from":23,"to":24}},
+{"t":"match","stage":"Begrip","id":"boek-2-corinthiers_1_koppel","pairs":[["De troost van God","is bedoeld om door te geven"],["Het gebed van de lezers","helpt Paulus en leidt tot dank"],["De Geest","is een onderpand in het hart"]],"exp":"Zie vers 4 over troost, vers 11 over gebed en vers 22 over de Geest.","passage":{"chapter":1,"from":4,"to":22}},
+{"t":"info","stage":"Verdieping","title":"Amen","body":"Amen is een Hebreeuws woord dat betekent: zo is het, het staat vast. Paulus zegt dat de beloften van God in Christus ja en amen zijn. Wie amen zegt, sluit zich daarbij aan."},
+{"t":"reflect","stage":"Verdieping","q":"Heeft iemand jou eens getroost omdat die zelf iets zwaars had meegemaakt? Wat maakte dat anders?"}]}

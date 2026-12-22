@@ -1,0 +1,34 @@
+{"title":"De muur is weg","chapter":2,"book":"Efeziërs","steps":[
+{"t":"info","stage":"Context","title":"Twee keer vroeger en nu","body":"Dit hoofdstuk vertelt twee keer hoe het was en hoe het geworden is. Eerst voor ieder mens persoonlijk, daarna voor twee groepen die ver uit elkaar stonden: Joden en niet-Joden.","facts":[
+{"icon":"people","label":"Heidenen","value":"Volken die niet bij Israël horen"},
+{"icon":"house","label":"Hoeksteen","value":"De steen waar de rest van het gebouw op wordt gericht"}]},
+{"t":"mc","stage":"Context","id":"boek-efeziers_2_context","kind":"Meerkeuze","q":"Wie worden hier met heidenen bedoeld?","options":["Mensen die niet bij het volk Israël horen","Mensen die de brief hebben geschreven","Mensen die in de tempel dienst doen"],"answer":0,"exp":"Veel lezers in Efeze hoorden bij die groep.","passage":{"chapter":2,"from":11,"to":12}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Efeziërs 2","scenes":[
+{"title":"Dood en weer levend","ref":"Efeziërs 2:1-7","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"Vroeger, zegt Paulus, waren jullie dood door je zonden. Je liep mee met de wereld en met het kwaad. Wij allemaal leefden zo."},
+{"k":"text","text":"Dan komt de omslag, met twee woorden: maar God."},
+{"k":"verse","passage":{"chapter":2,"from":4,"to":5}},
+{"k":"text","text":"Een dode kan zichzelf niet helpen. God maakte hen levend samen met Christus."}]},
+{"title":"Een geschenk","ref":"Efeziërs 2:8-10","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"Redding komt uit genade, door geloof. Het is een gave van God en geen loon. Daarom kan niemand opscheppen."},
+{"k":"verse","passage":{"chapter":2,"from":10,"to":10}},
+{"k":"text","text":"Goede daden verdienen de redding niet. Ze volgen erop: God maakte mensen om zo te leven."},
+{"k":"ask","q":"Welke plaats hebben goede werken in dit stuk?","options":["Zij zijn de prijs voor de redding","Zij zijn het doel van het nieuwe leven"],"answer":1,"reply":"Eerst het geschenk, dan het leven dat erbij past."}]},
+{"title":"Ver weg en dichtbij","ref":"Efeziërs 2:11-18","icon":"road","place":null,"visual":"none","beats":[
+{"k":"text","text":"Niet-Joden stonden er vroeger buiten: zonder Messias, zonder de verbonden, zonder hoop."},
+{"k":"text","text":"Nu zijn zij dichtbij gebracht door het bloed van Christus. Hij brak de scheidingsmuur tussen de twee groepen af."},
+{"k":"verse","passage":{"chapter":2,"from":14,"to":14}},
+{"k":"text","text":"Van twee maakte Hij een nieuwe mens. Door het kruis verzoende Hij beiden met God."},
+{"k":"ask","q":"Wat deed Christus met de twee groepen?","options":["Hij maakte er een geheel van","Hij hield ze netjes gescheiden"],"answer":0,"reply":"Vrede is hier meer dan geen ruzie: ze horen nu samen."}]},
+{"title":"Een huis in aanbouw","ref":"Efeziërs 2:19-22","icon":"house","place":null,"visual":"none","beats":[
+{"k":"text","text":"Jullie zijn geen vreemdelingen meer, maar medeburgers en huisgenoten van God."},
+{"k":"text","text":"Samen vormen zij een gebouw. Apostelen en profeten zijn het fundament, Jezus Christus is de hoeksteen."},
+{"k":"text","text":"Dat gebouw groeit tot een tempel waar God door zijn Geest woont."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-efeziers_2_volgorde","q":"Zet de gedachtegang op volgorde","items":["Dood door de zonden","Levend gemaakt uit genade","De muur tussen twee groepen valt","Samen opgebouwd tot een tempel"],"exp":"Van dood naar leven, van gescheiden naar samen.","passage":{"chapter":2,"from":1,"to":22}},
+{"t":"read","stage":"Lezen","wise":"Onderstreep in gedachten de woorden die over afstand gaan en de woorden die over samen zijn gaan.","passages":[{"chapter":2,"from":11,"to":22}]},
+{"t":"mc","stage":"Begrip","id":"boek-efeziers_2_genade","kind":"Meerkeuze","q":"Waarom kan niemand opscheppen over zijn redding?","options":["Omdat het een gave van God is","Omdat opscheppen in Efeze verboden was","Omdat alleen leiders gered worden"],"answer":0,"exp":"Wat je krijgt, heb je niet zelf verdiend.","passage":{"chapter":2,"from":8,"to":9}},
+{"t":"mc","stage":"Begrip","id":"boek-efeziers_2_muur","kind":"Denkvraag","q":"Wat wil het beeld van de afgebroken muur zeggen?","options":["Dat de stad Efeze geen muren meer nodig had","Dat wat twee groepen scheidde is weggenomen","Dat de tempel opnieuw gebouwd moest worden"],"answer":1,"exp":"Het gaat om vijandschap die voorbij is.","passage":{"chapter":2,"from":14,"to":16}},
+{"t":"mc","stage":"Begrip","id":"boek-efeziers_2_buiten","kind":"Waar of onwaar","q":"Niet-Joden blijven volgens dit hoofdstuk vreemdelingen bij God.","options":["Waar","Onwaar"],"answer":1,"exp":"Zij zijn nu medeburgers en huisgenoten.","passage":{"chapter":2,"from":19,"to":19}},
+{"t":"match","stage":"Begrip","id":"boek-efeziers_2_koppel","pairs":[["Het fundament","apostelen en profeten"],["De hoeksteen","Jezus Christus"],["De tempel","waar God door de Geest woont"]],"exp":"Zie vers 20 tot 22.","passage":{"chapter":2,"from":20,"to":22}},
+{"t":"info","stage":"Verdieping","title":"Een echte muur","body":"In de tempel in Jeruzalem stond een lage afscheiding. Niet-Joden mochten daar niet voorbij, op straffe van de dood. Veel uitleggers denken dat Paulus met zijn beeld ook hieraan herinnert."},
+{"t":"reflect","stage":"Verdieping","q":"Welke muur tussen mensen zie jij in je eigen omgeving? Wat zou een eerste opening kunnen zijn?"}]}

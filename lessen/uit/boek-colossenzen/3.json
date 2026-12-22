@@ -1,0 +1,38 @@
+{"title":"Oude kleren uit, nieuwe aan","chapter":3,"book":"Kolossenzen","steps":[
+ {"t":"info","stage":"Context","title":"Van uitleg naar leven","body":"Tot nu toe ging het over wie Christus is en wat gelovigen in Hem hebben. Nu volgt de vraag: hoe leef je dan? Paulus gebruikt daarvoor een beeld dat iedereen kent: kleren uittrekken en aantrekken.","facts":[
+  {"icon":"crown","label":"Rechterhand","value":"De ereplaats naast God, waar Christus volgens Paulus zit"},
+  {"icon":"house","label":"Huisregels","value":"Aan het einde spreekt Paulus mensen in een huishouden aan, ieder apart"}]},
+ {"t":"outline","stage":"Context","title":"Het derde deel","body":"Nu gaat het over het leven van elke dag.","current":2,"parts":[
+  {"icon":"crown","title":"De grootheid van Christus","range":"1","desc":"Wie Christus is"},
+  {"icon":"warning","title":"Tegen verkeerde leer","range":"2","desc":"In Christus ontbreekt er niets"},
+  {"icon":"heart","title":"Het nieuwe leven","range":"3","desc":"Afleggen en aantrekken"},
+  {"icon":"hand","title":"Slot","range":"4","desc":"Gebed en groeten"}]},
+ {"t":"mc","stage":"Context","id":"boek-colossenzen_3_context","kind":"Meerkeuze","q":"Welk beeld gebruikt Paulus voor het veranderen van je leven?","options":["Kleren uittrekken en andere aantrekken","Een huis afbreken en ergens anders bouwen","Een veld omploegen en opnieuw inzaaien"],"answer":0,"exp":"Het oude gaat uit, het nieuwe gaat aan.","passage":{"chapter":3,"from":8,"to":12}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Kolossenzen 3","scenes":[
+  {"title":"Kijk omhoog","ref":"Kolossenzen 3:1-4","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Wie met Christus is opgewekt, moet zijn aandacht richten op wat boven is, waar Christus is."},
+   {"k":"verse","passage":{"chapter":3,"from":3,"to":4}},
+   {"k":"text","text":"Het nieuwe leven is nu nog niet helemaal te zien. Als Christus verschijnt, wordt het zichtbaar."}]},
+  {"title":"Wat uit moet","ref":"Kolossenzen 3:5-11","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Paulus noemt dingen die bij het oude leven horen: seksuele zonde, hebzucht, woede, kwaadspreken, vuile taal en liegen."},
+   {"k":"text","text":"Hebzucht, altijd meer willen hebben, noemt hij afgodendienst: je bezit krijgt dan de plaats van God."},
+   {"k":"text","text":"In het nieuwe leven tellen verschillen in afkomst of stand niet als rang. Jood of Griek, slaaf of vrij: Christus is alles en in allen."},
+   {"k":"ask","q":"Waarom noemt Paulus hebzucht een soort afgodendienst?","options":["Omdat rijke mensen beelden van goud maken","Omdat bezit dan de plaats van God inneemt"],"answer":1,"reply":"Waar je alles van verwacht, dat wordt als een god."}]},
+  {"title":"Wat aan mag","ref":"Kolossenzen 3:12-17","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Als geliefde mensen van God trekken zij medelijden, goedheid, nederigheid, zachtheid en geduld aan."},
+   {"k":"verse","passage":{"chapter":3,"from":13,"to":14}},
+   {"k":"text","text":"Verder: vrede in het hart, dankbaarheid, samen zingen en elkaar onderwijzen. Alles mag gebeuren in de naam van de Heer Jezus."},
+   {"k":"ask","q":"Welke reden geeft Paulus om anderen te vergeven?","options":["Christus heeft hen zelf ook vergeven","Ruzie is slecht voor de goede naam"],"answer":0,"reply":"Vergeven begint bij wat je zelf ontvangen hebt."}]},
+  {"title":"Thuis en op het werk","ref":"Kolossenzen 3:18-25","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Vrouwen worden opgeroepen hun man onderdanig te zijn. Mannen moeten hun vrouw liefhebben en niet hard tegen haar zijn. Over wat dit nu vraagt, denken christenen verschillend."},
+   {"k":"text","text":"Kinderen gehoorzamen hun ouders. Vaders mogen hun kinderen niet zo prikkelen dat die de moed verliezen."},
+   {"k":"text","text":"Ook slaven worden aangesproken. Paulus schrijft in een wereld met slavernij. Hij zegt hun te werken als voor de Heer, die niemand voortrekt."},
+   {"k":"verse","passage":{"chapter":3,"from":23,"to":24}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-colossenzen_3_volgorde","q":"Zet de stappen van het hoofdstuk in de goede volgorde","items":["Richt je aandacht op wat boven is","Leg de oude gewoonten af","Trek goedheid en liefde aan","Leef zo ook thuis en bij het werk"],"exp":"Eerst de richting, dan uittrekken, dan aantrekken, en daarna het huishouden.","passage":{"chapter":3,"from":1,"to":25}},
+ {"t":"read","stage":"Lezen","wise":"Lees dit als een kledingkast. Welke van deze dingen valt je het meest op, en waarom staat de liefde bovenaan?","passages":[{"chapter":3,"from":12,"to":17}]},
+ {"t":"mc","stage":"Begrip","id":"boek-colossenzen_3_liefde","kind":"Meerkeuze","q":"Welke plaats krijgt de liefde in het rijtje dat je aantrekt?","options":["Zij is alleen bedoeld voor man en vrouw","Zij komt boven alles en bindt het samen","Zij vervangt het vergeven van elkaar"],"answer":1,"exp":"Paulus zet de liefde boven alles, als band die het geheel bijeenhoudt.","passage":{"chapter":3,"from":14,"to":14}},
+ {"t":"mc","stage":"Begrip","id":"boek-colossenzen_3_allen","kind":"Waar of onwaar","q":"Volgens Paulus staat een vrije in het nieuwe leven hoger dan een slaaf.","options":["Waar","Onwaar"],"answer":1,"exp":"Christus is alles en in allen. Bij God wordt niemand voorgetrokken.","passage":{"chapter":3,"from":11,"to":25}},
+ {"t":"mc","stage":"Begrip","id":"boek-colossenzen_3_volgorde_waarom","kind":"Denkvraag","q":"Waarom begint Paulus bij het opgewekt zijn met Christus, en pas dan met regels?","options":["Omdat het nieuwe gedrag voortkomt uit het nieuwe leven","Omdat de regels eigenlijk niet belangrijk zijn","Omdat je eerst alle regels moet houden om erbij te horen"],"answer":0,"exp":"Het woordje 'dan' laat het zien: wat je doet, volgt uit wat je ontvangen hebt.","passage":{"chapter":3,"from":1,"to":5}},
+ {"t":"match","stage":"Begrip","id":"boek-colossenzen_3_koppel","pairs":[["Mannen","hun vrouw liefhebben"],["Vaders","hun kinderen niet ontmoedigen"],["Slaven","werken als voor de Heer"]],"exp":"Ieder in het huishouden krijgt een eigen opdracht.","passage":{"chapter":3,"from":19,"to":23}},
+ {"t":"info","stage":"Verdieping","title":"Naar het beeld van de Schepper","body":"Het nieuwe leven wordt vernieuwd naar het beeld van Hem die het schiep. Dat doet denken aan Genesis 1, waar de mens naar Gods beeld wordt gemaakt. Paulus spreekt zo over herstel: een mens gaat weer op God lijken.","passages":[{"book":"Genesis","chapter":1,"from":27,"to":27}]},
+ {"t":"reflect","stage":"Verdieping","q":"Stel je voor dat je morgen een van de 'kleren' uit vers 12 bewust aantrekt. Welke kies je, en waar zou je die nodig hebben?"}]}

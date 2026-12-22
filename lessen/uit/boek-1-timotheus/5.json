@@ -1,0 +1,33 @@
+{"title":"Zorgen voor elkaar","chapter":5,"book":"1 Timotheüs","steps":[
+ {"t":"info","stage":"Context","title":"Oud, jong en alleen","body":"Een gemeente bestaat uit heel verschillende mensen. Timotheüs krijgt raad over hoe hij hen aanspreekt, hoe weduwen geholpen worden en hoe men met leiders omgaat.","facts":[
+  {"icon":"people","label":"Weduwe","value":"Vrouw van wie de man gestorven is; zonder familie vaak zonder inkomen"},
+  {"icon":"crown","label":"Ouderlingen","value":"De oudsten die de gemeente leiden"}]},
+ {"t":"mc","stage":"Context","id":"boek-1-timotheus_5_context","kind":"Meerkeuze","q":"Waarom was een weduwe zonder familie vaak kwetsbaar?","options":["Zij mocht de stad niet meer in","Zij mocht niet meer bidden","Zij had dikwijls geen inkomen"],"answer":2,"exp":"Zonder man en familie was er vaak niemand die voor haar zorgde.","passage":{"chapter":5,"from":3,"to":5}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 1 Timotheüs 5","scenes":[
+  {"title":"Als een familie","ref":"1 Timotheüs 5:1-2","icon":"family","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Val een oudere man niet hard aan, maar spreek hem toe als een vader."},
+   {"k":"verse","passage":{"chapter":5,"from":2,"to":2}},
+   {"k":"text","text":"Jonge mannen als broers, oudere vrouwen als moeders, jonge vrouwen als zussen, met zuivere bedoelingen."}]},
+  {"title":"Weduwen","ref":"1 Timotheüs 5:3-8","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Eer de weduwen die echt alleen staan. Heeft een weduwe kinderen of kleinkinderen, dan zorgen die eerst voor haar."},
+   {"k":"verse","passage":{"chapter":5,"from":8,"to":8}},
+   {"k":"text","text":"Die woorden zijn scherp: geloof dat niet voor de eigen familie zorgt, klopt niet."},
+   {"k":"ask","q":"Wie moet als eerste voor een weduwe met kinderen zorgen?","options":["De gemeente, en verder niemand","Haar eigen kinderen en kleinkinderen"],"answer":1,"reply":"Zo geven zij iets terug. De gemeente kan dan helpen wie niemand heeft."}]},
+  {"title":"Een lijst van weduwen","ref":"1 Timotheüs 5:9-16","icon":"scroll","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Er is blijkbaar een lijst van oudere weduwen. Daarop staan vrouwen vanaf zestig die bekend zijn om goede daden."},
+   {"k":"text","text":"Jonge weduwen raadt de brief aan opnieuw te trouwen. Er waren zorgen over rondhangen en roddelen."},
+   {"k":"text","text":"Zulke zinnen klinken nu streng. Zij zijn geschreven in een bepaalde situatie in Efeze."}]},
+  {"title":"Leiders","ref":"1 Timotheüs 5:17-25","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Ouderlingen die goed leiding geven, verdienen dubbele eer, en ook loon."},
+   {"k":"text","text":"Een klacht tegen een ouderling telt alleen met twee of drie getuigen. Wie zondigt, wordt openlijk terechtgewezen, zonder voorkeur."},
+   {"k":"verse","passage":{"chapter":5,"from":22,"to":22}},
+   {"k":"text","text":"Niet te snel dus iemand aanstellen. Zonden en goede daden komen vroeg of laat aan het licht. Tussendoor krijgt Timotheüs raad voor zijn maag: een beetje wijn."},
+   {"k":"ask","q":"Waarom moet je niet te snel iemand aanstellen?","options":["Iemands daden worden soms pas later zichtbaar","Er zijn altijd al te veel leiders in de gemeente"],"answer":0,"reply":"Goed en kwaad liggen niet altijd meteen aan de oppervlakte. Neem de tijd."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-1-timotheus_5_volgorde","q":"Zet de onderwerpen in de goede volgorde","items":["Hoe je ouderen en jongeren aanspreekt","Zorg voor weduwen","Loon en klachten rond ouderlingen","Niet te snel iemand aanstellen"],"exp":"Van omgangsvormen naar zorg en dan naar leiderschap.","passage":{"chapter":5,"from":1,"to":22}},
+ {"t":"read","stage":"Lezen","wise":"Let bij het stuk over leiders op de twee kanten: waardering aan de ene kant, eerlijk optreden aan de andere.","passages":[{"chapter":5,"from":1,"to":8},{"chapter":5,"from":17,"to":22}]},
+ {"t":"mc","stage":"Begrip","id":"boek-1-timotheus_5_vader","kind":"Meerkeuze","q":"Hoe moet Timotheüs een oudere man aanspreken die iets fout doet?","options":["Met harde woorden, voor de hele stad","Met respect, als een vader","Door hem voortaan te mijden"],"answer":1,"exp":"Vermanen mag, maar met het respect dat je een vader geeft.","passage":{"chapter":5,"from":1,"to":1}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-timotheus_5_klacht","kind":"Waar of onwaar","q":"Eén losse beschuldiging is genoeg om een ouderling te veroordelen.","options":["Waar","Onwaar"],"answer":1,"exp":"Er zijn twee of drie getuigen nodig.","passage":{"chapter":5,"from":19,"to":19}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-timotheus_5_voorkeur","kind":"Denkvraag","q":"Welk gevaar wil de brief voorkomen bij het oordelen over leiders?","options":["Dat men mensen voortrekt","Dat men te veel getuigen hoort","Dat men leiders eer geeft"],"answer":0,"exp":"Timotheüs moet handelen zonder vooroordeel en zonder voorkeur.","passage":{"chapter":5,"from":19,"to":21}},
+ {"t":"match","stage":"Begrip","id":"boek-1-timotheus_5_koppel","pairs":[["Oudere vrouwen","als moeders benaderen"],["Kinderen","zorgen voor hun moeder"],["Goede leiders","verdienen dubbele eer"]],"exp":"Verzen 2, 4 en 17.","passage":{"chapter":5,"from":2,"to":17}},
+ {"t":"info","stage":"Verdieping","title":"Eer je vader en moeder","body":"Zorg voor een oude moeder of grootmoeder is een praktische vorm van het gebod om je ouders te eren. Ook Jezus keerde zich tegen mensen die hun ouders met een vroom excuus niet hielpen.","passages":[{"book":"Markus","chapter":7,"from":9,"to":13}]},
+ {"t":"reflect","stage":"Verdieping","q":"Wie in jouw omgeving staat er grotendeels alleen voor? Wat is iets kleins dat jij zou kunnen doen?"}]}

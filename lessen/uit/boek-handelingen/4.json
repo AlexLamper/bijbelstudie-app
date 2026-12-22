@@ -19,7 +19,7 @@
 {"k":"ask","q":"Waar vragen de gelovigen vooral om?","options":["Om met vrijmoedigheid te spreken","Om de ondergang van de Raad","Om te mogen verhuizen"],"answer":0,"reply":"De dreiging is echt, maar hun vraag gaat over trouw blijven."}]},
 {"title":"Een hart en een ziel","ref":"Handelingen 4:32-37","icon":"heart","place":null,"visual":"none","beats":[
 {"k":"text","text":"De gelovigen zijn sterk verbonden. Niemand noemt iets alleen van zichzelf, en niemand onder hen lijdt gebrek."},
-{"k":"text","text":"Jozef uit Cyprus verkoopt een akker en brengt het geld bij de apostelen. Zij noemen hem Barnabas, zoon van de vertroosting."}]}]},
+{"k":"text","text":"Jozef uit Cyprus verkoopt een akker en brengt het geld bij de apostelen. De apostelen noemen hem Barnabas, zoon van de vertroosting."}]}]},
 {"t":"order","stage":"Verhaallijn","id":"boek-handelingen_4_volgorde","q":"Zet Handelingen 4 in volgorde","items":["Petrus en Johannes worden opgesloten","De Raad ondervraagt hen","Zij krijgen een spreekverbod","De gelovigen bidden samen"],"exp":"Opsluiting (3), verhoor (7), verbod (18), gebed (24-30).","passage":{"chapter":4,"from":1,"to":31}},
 {"t":"read","stage":"Lezen","wise":"Luister naar het gebed: waarmee begint het, en wat wordt pas daarna gevraagd?","passages":[{"chapter":4,"from":23,"to":31}]},
 {"t":"mc","stage":"Begrip","id":"boek-handelingen_4_waar","kind":"Waar of onwaar","q":"Petrus en Johannes beloven de Raad niet meer over Jezus te spreken.","options":["Waar","Onwaar"],"answer":1,"exp":"Zij zeggen dat zij niet kunnen zwijgen over wat zij zagen en hoorden (4:20).","passage":{"chapter":4,"from":19,"to":20}},

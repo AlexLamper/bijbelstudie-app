@@ -1,0 +1,318 @@
+{
+ "title": "Een koning op een ezel",
+ "chapter": 21,
+ "book": "Mattheüs",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "De week die alles verandert",
+   "body": "Deze studie volgt Jezus in zijn laatste week in Jeruzalem, van de intocht tot na de opstanding. Een vraag loopt steeds mee: wat voor koning is Hij?",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "De rode draad",
+     "value": "Jezus wordt als koning begroet, maar Hij is anders dan veel mensen verwachten"
+    },
+    {
+     "icon": "calendar",
+     "label": "Christelijke traditie",
+     "value": "De dag van de intocht heet Palmzondag"
+    },
+    {
+     "icon": "road",
+     "label": "Waar we beginnen",
+     "value": "Op de weg naar Jeruzalem, bij de Olijfberg"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "intocht_1_context",
+   "kind": "Meerkeuze",
+   "q": "Welke vraag loopt door deze hele studie mee?",
+   "options": [
+    "Wat voor koning is Jezus",
+    "Wie de tempel heeft gebouwd",
+    "Hoe oud de stad Jeruzalem is"
+   ],
+   "answer": 0,
+   "exp": "In elke les zie je een andere kant van Jezus als koning.",
+   "passage": {
+    "chapter": 21,
+    "from": 5,
+    "to": 5
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee de stad in",
+   "scenes": [
+    {
+     "title": "Een opdracht voor twee",
+     "ref": "Mattheüs 21:1-3",
+     "icon": "road",
+     "place": "Bethphage",
+     "visual": "map",
+     "mapPlaces": [
+      "Jeruzalem"
+     ],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jezus is bijna bij Jeruzalem. Bij Bethfage, aan de Olijfberg, stuurt Hij twee leerlingen vooruit naar een dorp."
+      },
+      {
+       "k": "text",
+       "text": "Daar zullen zij een ezelin vinden met haar veulen. Als iemand iets vraagt, moeten ze zeggen dat de Heer de dieren nodig heeft."
+      },
+      {
+       "k": "ask",
+       "q": "Wie bereidt deze binnenkomst voor?",
+       "options": [
+        "Het stadsbestuur van Jeruzalem",
+        "Jezus zelf",
+        "De mensen uit het dorp"
+       ],
+       "answer": 1,
+       "reply": "Jezus neemt zelf het initiatief. Hij weet hoe Hij de stad wil binnengaan."
+      }
+     ]
+    },
+    {
+     "title": "Zo had de profeet het gezegd",
+     "ref": "Mattheüs 21:4-7",
+     "icon": "scroll",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mattheüs legt uit dat hier oude woorden van een profeet uitkomen. Die woorden gaan over een koning die naar Jeruzalem komt."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 21,
+        "from": 5,
+        "to": 5
+       }
+      },
+      {
+       "k": "text",
+       "text": "Deze koning is zachtmoedig: Hij is niet hard of trots. Hij rijdt niet op een strijdpaard, maar op een lastdier."
+      },
+      {
+       "k": "text",
+       "text": "De leerlingen halen de dieren en leggen er hun kleren op. Jezus gaat erop zitten."
+      }
+     ]
+    },
+    {
+     "title": "Kleren en takken",
+     "ref": "Mattheüs 21:8-9",
+     "icon": "crowd",
+     "place": "Olijfberg",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een grote menigte spreidt kleren op de weg. Anderen hakken takken van de bomen en leggen die neer. Zo eer je een koning."
+      },
+      {
+       "k": "text",
+       "text": "De mensen voor en achter Jezus roepen Hosanna. Dat woord betekende eerst zoiets als: red ons toch. Het werd ook een juichroep."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 21,
+        "from": 9,
+        "to": 9
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Met welke naam begroet de menigte Jezus?",
+       "options": [
+        "Zoon van David",
+        "Zoon van de keizer",
+        "Zoon van de hogepriester"
+       ],
+       "answer": 0,
+       "reply": "David was de grote koning van vroeger. De mensen hopen op een nieuwe koning uit zijn familie."
+      }
+     ]
+    },
+    {
+     "title": "Wie is dit?",
+     "ref": "Mattheüs 21:10-11",
+     "icon": "question",
+     "place": "Jeruzalem",
+     "visual": "photo",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Als Jezus Jeruzalem binnengaat, raakt de hele stad in opschudding. Mensen vragen: wie is dit?"
+      },
+      {
+       "k": "text",
+       "text": "De menigte antwoordt: dit is de profeet Jezus, uit Nazareth in Galilea."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "De weg naar de stad",
+   "focus": [
+    "Bethphage",
+    "Jeruzalem"
+   ],
+   "notes": {
+    "Bethphage": "Hier, aan de Olijfberg, stuurt Jezus twee leerlingen eropuit (21:1).",
+    "Jeruzalem": "Als Jezus binnenkomt, is de hele stad in beroering (21:10)."
+   },
+   "tasks": [
+    {
+     "q": "Waar kwam Jezus aan voor de intocht?",
+     "place": "Bethphage",
+     "exp": "Jezus en zijn leerlingen kwamen bij Bethfage, aan de Olijfberg (21:1)."
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "intocht_1_volgorde",
+   "q": "Hoe verloopt de intocht?",
+   "items": [
+    "Twee leerlingen halen de dieren",
+    "Mensen leggen kleren en takken op de weg",
+    "De stad vraagt wie dit is"
+   ],
+   "exp": "Eerst de voorbereiding, dan het juichen onderweg, dan de opschudding in de stad.",
+   "passage": {
+    "chapter": 21,
+    "from": 1,
+    "to": 11
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op de twee groepen: de menigte die roept en de stad die vraagt. Wat weet de een dat de ander niet weet?",
+   "passages": [
+    {
+     "chapter": 21,
+     "from": 1,
+     "to": 11
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "intocht_1_ezel",
+   "kind": "Denkvraag",
+   "q": "Waarom past een ezel bij de koning uit de profetie?",
+   "options": [
+    "Omdat een ezel sneller is dan een paard",
+    "Omdat alleen priesters op paarden mochten",
+    "Omdat deze koning zachtmoedig komt"
+   ],
+   "answer": 2,
+   "exp": "De profetie noemt de koning zachtmoedig en zet hem op een ezelin (21:5).",
+   "passage": {
+    "chapter": 21,
+    "from": 5,
+    "to": 5
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "intocht_1_stad",
+   "kind": "Waar of onwaar",
+   "q": "De komst van Jezus gaat in Jeruzalem bijna ongemerkt voorbij.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "De hele stad raakt in beroering (21:10).",
+   "passage": {
+    "chapter": 21,
+    "from": 10,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "intocht_1_profeet",
+   "kind": "Meerkeuze",
+   "q": "Hoe noemt de menigte Jezus als de stad vraagt wie Hij is?",
+   "options": [
+    "De hogepriester uit Jeruzalem",
+    "De profeet uit Nazareth",
+    "De leraar uit Bethlehem"
+   ],
+   "answer": 1,
+   "exp": "Zij antwoorden dat dit de profeet Jezus is, uit Nazareth in Galilea (21:11).",
+   "passage": {
+    "chapter": 21,
+    "from": 11,
+    "to": 11
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "intocht_1_koppel",
+   "pairs": [
+    [
+     "De twee leerlingen",
+     "halen de ezelin en het veulen"
+    ],
+    [
+     "De menigte",
+     "roept Hosanna"
+    ],
+    [
+     "De stad",
+     "vraagt wie dit is"
+    ]
+   ],
+   "exp": "Ieder heeft een eigen rol in dit verhaal (vers 6-10).",
+   "passage": {
+    "chapter": 21,
+    "from": 6,
+    "to": 10
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "De koning uit Zacharia",
+   "body": "De woorden over de ezel komen uit het boek Zacharia. Daar komt een koning die vrede brengt en de wapens wegdoet. Mattheüs ziet dit in Jezus vervuld.",
+   "passages": [
+    {
+     "book": "Zacharia",
+     "chapter": 9,
+     "from": 9,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Welke verwachting zou jij van een koning hebben, en waarin is Jezus hier anders?"
+  }
+ ]
+}

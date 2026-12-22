@@ -1,0 +1,360 @@
+{
+ "title": "Vier dieren en de Mensenzoon",
+ "chapter": 7,
+ "book": "Daniël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Van verhalen naar visioenen",
+   "body": "Vanaf nu vertelt Daniël wat hij in visioenen ziet: beelden die God laat zien, als in een droom. Dit visioen speelt in het eerste jaar van Belsazar, dus voor het feest van hoofdstuk 5.",
+   "facts": [
+    {
+     "icon": "search",
+     "label": "Visioen",
+     "value": "Een beeld dat iets duidelijk wil maken"
+    },
+    {
+     "icon": "warning",
+     "label": "Beeldtaal",
+     "value": "Dieren en hoorns staan voor machten"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Waar ben je in het boek?",
+   "body": "Je komt bij de visioenen.",
+   "current": 1,
+   "parts": [
+    {
+     "icon": "crown",
+     "title": "Verhalen aan het hof",
+     "range": "1-6",
+     "desc": "Daniël en zijn vrienden dienen vreemde koningen."
+    },
+    {
+     "icon": "warning",
+     "title": "De vier dieren",
+     "range": "7",
+     "desc": "Een visioen over rijken en over Gods heerschappij."
+    },
+    {
+     "icon": "scroll",
+     "title": "Ram, bok en zeventig weken",
+     "range": "8-9",
+     "desc": "Nog een visioen en een gebed van Daniël."
+    },
+    {
+     "icon": "star",
+     "title": "Het laatste visioen",
+     "range": "10-12",
+     "desc": "Strijdende koningen, nood en hoop op opstanding."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Waarvoor staan de dieren in dit visioen?",
+   "exp": "De uitleg in het hoofdstuk zegt het zelf (vers 17 en 23).",
+   "options": [
+    "Voor de dieren van de tempeldienst",
+    "Voor machtige koningen en rijken",
+    "Voor de vrienden van Daniël"
+   ],
+   "answer": 1,
+   "id": "daniel_7_mc1",
+   "passage": {
+    "chapter": 7,
+    "from": 17,
+    "to": 23
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Daniël 7",
+   "scenes": [
+    {
+     "title": "Vier dieren uit zee",
+     "ref": "Daniël 7:1-8",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Uit een onrustige zee komen vier grote dieren: een als een leeuw met vleugels, een als een beer, een als een luipaard."
+      },
+      {
+       "k": "text",
+       "text": "Het vierde is het engste, met ijzeren tanden en tien hoorns. Dan komt er een kleine hoorn met ogen en een mond die hoogmoedig spreekt."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 7,
+        "from": 7,
+        "to": 7
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat valt op aan de kleine hoorn?",
+       "options": [
+        "Hij zwijgt de hele tijd",
+        "Hij beschermt de andere dieren",
+        "Hij praat hoogmoedig en groot"
+       ],
+       "answer": 2,
+       "reply": "Zijn grote woorden horen bij zijn macht."
+      }
+     ]
+    },
+    {
+     "title": "De Oude van dagen",
+     "ref": "Daniël 7:9-12",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan worden er tronen neergezet. De Oude van dagen, dat is God, gaat zitten om recht te spreken."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 7,
+        "from": 9,
+        "to": 10
+       }
+      },
+      {
+       "k": "text",
+       "text": "De boeken gaan open. Het dier wordt gedood en de andere dieren verliezen hun macht."
+      }
+     ]
+    },
+    {
+     "title": "Iemand als een mensenzoon",
+     "ref": "Daniël 7:13-14",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Na de dieren verschijnt Iemand die lijkt op een mens, met de wolken van de hemel."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 7,
+        "from": 13,
+        "to": 14
+       }
+      },
+      {
+       "k": "text",
+       "text": "Hij krijgt een koningschap over alle volken, dat nooit vergaat."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe verschilt dit koningschap van dat van de dieren?",
+       "options": [
+        "Het gaat nooit voorbij",
+        "Het duurt maar een korte tijd",
+        "Het geldt alleen voor Babel"
+       ],
+       "answer": 0,
+       "reply": "De rijken van de dieren eindigen, dit niet."
+      }
+     ]
+    },
+    {
+     "title": "De uitleg",
+     "ref": "Daniël 7:15-28",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Daniël is geschrokken en vraagt uitleg. De vier dieren zijn vier koningen. Welke rijken dat precies zijn, daarover verschillen uitleggers."
+      },
+      {
+       "k": "text",
+       "text": "De kleine hoorn vecht tegen de heiligen, de mensen die bij God horen. Dat duurt een beperkte tijd."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 7,
+        "from": 27,
+        "to": 27
+       }
+      },
+      {
+       "k": "text",
+       "text": "Daarna neemt het gericht zijn macht af, en het rijk wordt aan Gods volk gegeven."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe loopt de strijd af voor Gods volk?",
+       "options": [
+        "Zij worden voorgoed door de hoorn verslagen",
+        "God geeft hun uiteindelijk het koninkrijk",
+        "Zij sluiten vrede met het vierde dier"
+       ],
+       "answer": 1,
+       "reply": "De verdrukking is echt, maar niet het laatste."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "q": "Zet in de goede volgorde",
+   "items": [
+    "Vier dieren komen uit de zee",
+    "God gaat zitten om recht te spreken",
+    "De mensenzoon krijgt het koningschap",
+    "Daniël vraagt om uitleg"
+   ],
+   "exp": "Zo ziet Daniël het.",
+   "stage": "Gedachtegang",
+   "id": "daniel_7_volgorde1",
+   "passage": {
+    "chapter": 7,
+    "from": 3,
+    "to": 16
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op het verschil tussen de dieren en de mensenzoon.",
+   "passages": [
+    {
+     "chapter": 7,
+     "from": 9,
+     "to": 14
+    },
+    {
+     "chapter": 7,
+     "from": 26,
+     "to": 27
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Denkvraag",
+   "q": "Wat wil dit visioen mensen in nood vooral zeggen?",
+   "exp": "Het gericht neemt de macht van het dier weg (vers 26-27).",
+   "options": [
+    "Sterke rijken blijven altijd aan de macht",
+    "Je kunt uit de dromen de datum berekenen",
+    "God heeft het laatste woord over elke macht"
+   ],
+   "answer": 2,
+   "id": "daniel_7_mc2",
+   "passage": {
+    "chapter": 7,
+    "from": 26,
+    "to": 27
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wat doet de Oude van dagen?",
+   "exp": "Er staan tronen en de boeken gaan open (vers 9-10).",
+   "options": [
+    "Hij houdt gericht",
+    "Hij voert oorlog op zee",
+    "Hij bouwt een paleis"
+   ],
+   "answer": 0,
+   "id": "daniel_7_mc3",
+   "passage": {
+    "chapter": 7,
+    "from": 9,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Waar of onwaar",
+   "q": "Daniël begrijpt het visioen meteen en blijft heel rustig.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij is geschrokken en vraagt uitleg.",
+   "id": "daniel_7_mc4",
+   "passage": {
+    "chapter": 7,
+    "from": 15,
+    "to": 16
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "Eerste dier",
+     "als een leeuw"
+    ],
+    [
+     "Tweede dier",
+     "als een beer"
+    ],
+    [
+     "Derde dier",
+     "als een luipaard"
+    ]
+   ],
+   "exp": "Zie de verzen 4-6.",
+   "id": "daniel_7_koppel1",
+   "passage": {
+    "chapter": 7,
+    "from": 4,
+    "to": 6
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "De Zoon des mensen",
+   "body": "Jezus noemt zichzelf vaak de Zoon des mensen. Voor de hogepriester spreekt Hij over de Zoon des mensen die komt met de wolken van de hemel. Daarmee verwijst Hij naar dit visioen.",
+   "passages": [
+    {
+     "book": "Markus",
+     "chapter": 14,
+     "from": 61,
+     "to": 62
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Dit visioen is geschreven voor mensen onder druk. Wat in het hoofdstuk kan moed geven?"
+  }
+ ]
+}

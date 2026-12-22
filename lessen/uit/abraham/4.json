@@ -1,0 +1,28 @@
+{"title":"Is iets te wonderlijk?","chapter":18,"book":"Genesis","steps":[
+{"t":"info","stage":"Context","title":"Wanneer het onmogelijk lijkt","body":"In les 3 lachte Abraham om de belofte van een zoon. Nu hoort Sara die belofte. Deze les gaat over twijfel: wat doet God met iemand die het niet meer kan geloven?","facts":[{"icon":"house","label":"Gastvrijheid","value":"Reizigers ontvangen en eten geven was heel belangrijk"},{"icon":"family","label":"Sara","value":"Te oud om nog kinderen te krijgen"}]},
+{"t":"mc","stage":"Context","id":"abraham_4_context","kind":"Meerkeuze","q":"Waarom lijkt een zoon voor Sara onmogelijk?","options":["Zij woont te ver van haar familie","Zij is te oud om kinderen te krijgen","Abraham wil geen tweede zoon"],"answer":1,"exp":"Het verhaal zegt dat beiden oud zijn en dat het voor Sara niet meer kan.","passage":{"chapter":18,"from":11,"to":11}},
+{"t":"journey","stage":"Verhaallijn","title":"Een middag bij de tent","scenes":[
+{"title":"Drie mannen","ref":"Genesis 18:1-5","icon":"people","place":null,"visual":"none","beats":[
+{"k":"text","text":"Het is heet. Abraham zit bij de ingang van zijn tent bij Mamre en ziet drie mannen staan. Het verhaal zegt: de HEER verschijnt aan hem."},
+{"k":"text","text":"Abraham loopt hen tegemoet, buigt diep en biedt water, rust onder de boom en een stuk brood aan."}]},
+{"title":"Haast in de keuken","ref":"Genesis 18:6-8","icon":"food","place":null,"visual":"none","beats":[
+{"k":"text","text":"Dat stuk brood wordt een echt feestmaal. Sara bakt koeken en er wordt een kalf klaargemaakt, met boter en melk erbij."},
+{"k":"text","text":"Terwijl de gasten eten, staat Abraham bij hen onder de boom."},
+{"k":"ask","q":"Wat valt op aan de manier waarop Abraham zijn gasten ontvangt?","options":["Hij geeft veel meer dan hij eerst noemde","Hij vraagt eerst wie zij zijn voor hij iets geeft","Hij laat hen buiten wachten tot de avond"],"answer":0,"reply":"Hij belooft een beetje en brengt een maaltijd. Pas daarna komt de boodschap."}]},
+{"title":"Achter de tentdeur","ref":"Genesis 18:9-12","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"Waar is Sara? vragen de gasten. Dan klinkt het: over een jaar, rond deze tijd, heeft Sara een zoon."},
+{"k":"text","text":"Sara luistert bij de ingang van de tent. Ze lacht in zichzelf: ik ben oud, en mijn man ook."}]},
+{"title":"De vraag van de HEER","ref":"Genesis 18:13-15","icon":"question","place":null,"visual":"none","beats":[
+{"k":"text","text":"De HEER vraagt Abraham waarom Sara gelachen heeft, en stelt dan de vraag waar alles om draait."},
+{"k":"verse","passage":{"chapter":18,"from":14,"to":14}},
+{"k":"text","text":"Sara wordt bang en zegt dat ze niet gelachen heeft. Het antwoord is kort: je hebt wel gelachen. Toch blijft de belofte staan."},
+{"k":"ask","q":"Wat gebeurt er met de belofte nadat Sara getwijfeld heeft?","options":["Zij blijft staan en wordt herhaald","Zij wordt ingetrokken","Zij gaat over op een ander"],"answer":0,"reply":"God benoemt de lach eerlijk, maar neemt zijn woord niet terug."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"abraham_4_volgorde","q":"Zet het bezoek in de goede volgorde","items":["Abraham ziet drie mannen","De gasten eten onder de boom","Sara lacht in zichzelf","Sara zegt dat zij niet lachte"],"exp":"Eerst de komst (2), de maaltijd (8), de lach (12) en de ontkenning (15).","passage":{"chapter":18,"from":1,"to":15}},
+{"t":"read","stage":"Lezen","wise":"Lees het als een gesprek dat door een tentwand heen klinkt. Wie weet wat Sara denkt?","passages":[{"chapter":18,"from":9,"to":15}]},
+{"t":"mc","stage":"Begrip","id":"abraham_4_denkt","kind":"Denkvraag","q":"Waarom is het veelzeggend dat de HEER van de lach van Sara weet?","options":["Sara lachte in zichzelf, en toch is het bekend","Sara lachte zo hard dat ieder het hoorde","Abraham had het van tevoren verteld"],"answer":0,"exp":"Wat Sara van binnen denkt, is voor de HEER niet verborgen.","passage":{"chapter":18,"from":12,"to":13}},
+{"t":"mc","stage":"Begrip","id":"abraham_4_waar","kind":"Waar of onwaar","q":"Sara geeft meteen toe dat zij gelachen heeft.","options":["Waar","Onwaar"],"answer":1,"exp":"Ze ontkent het, omdat zij bang is.","passage":{"chapter":18,"from":15,"to":15}},
+{"t":"match","stage":"Begrip","id":"abraham_4_koppel","pairs":[["Abraham","haast zich voor de gasten"],["Sara","luistert bij de tentdeur"],["De HEER","belooft over een jaar een zoon"]],"exp":"Abraham zorgt voor het eten (6-7), Sara hoort mee (10) en de HEER belooft (14).","passage":{"chapter":18,"from":6,"to":14}},
+{"t":"mc","stage":"Begrip","id":"abraham_4_kern","kind":"Meerkeuze","q":"Waarop richt de vraag in vers 14 de aandacht?","options":["Op de leeftijd van Sara","Op wat God kan doen","Op het eten dat Abraham gaf"],"answer":1,"exp":"Sara kijkt naar haar lichaam. De HEER wijst naar zichzelf.","passage":{"chapter":18,"from":14,"to":14}},
+{"t":"info","stage":"Verdieping","title":"Dezelfde woorden voor Maria","body":"Veel later hoort Maria dat zij een kind zal krijgen. De engel zegt dan dat voor God niets onmogelijk is. Dat klinkt als een echo van de vraag bij de tent.","passages":[{"book":"Lukas","chapter":1,"from":36,"to":37}]},
+{"t":"reflect","stage":"Verdieping","q":"Sara was het wachten zo gewend dat hoop bijna pijn deed. Ken jij iets waarop je niet meer durft te hopen?"}
+]}

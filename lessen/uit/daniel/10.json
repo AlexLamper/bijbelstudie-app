@@ -1,0 +1,342 @@
+{
+ "title": "Wees sterk",
+ "chapter": 10,
+ "book": "Daniël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het begin van het laatste visioen",
+   "body": "Kores, de koning van Perzië, regeert. Daniël rouwt drie weken. Dit hoofdstuk is de inleiding: de boodschap zelf volgt in hoofdstuk 11 en 12.",
+   "facts": [
+    {
+     "icon": "calendar",
+     "label": "Drie weken",
+     "value": "Geen lekker eten, vlees of wijn"
+    },
+    {
+     "icon": "water",
+     "label": "Tigris",
+     "value": "De grote rivier waar hij staat"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Waar ben je in het boek?",
+   "body": "Hier begint het laatste deel.",
+   "current": 3,
+   "parts": [
+    {
+     "icon": "crown",
+     "title": "Verhalen aan het hof",
+     "range": "1-6",
+     "desc": "Daniël en zijn vrienden dienen vreemde koningen."
+    },
+    {
+     "icon": "warning",
+     "title": "De vier dieren",
+     "range": "7",
+     "desc": "Een visioen over rijken en over Gods heerschappij."
+    },
+    {
+     "icon": "scroll",
+     "title": "Ram, bok en zeventig weken",
+     "range": "8-9",
+     "desc": "Nog een visioen en een gebed van Daniël."
+    },
+    {
+     "icon": "star",
+     "title": "Het laatste visioen",
+     "range": "10-12",
+     "desc": "Strijdende koningen, nood en hoop op opstanding."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Hoe leeft Daniël in de drie weken voor het visioen?",
+   "exp": "Zie de verzen 2 en 3.",
+   "options": [
+    "Hij viert feest met de koning",
+    "Hij treurt en eet geen lekker eten",
+    "Hij reist terug naar Jeruzalem"
+   ],
+   "answer": 1,
+   "id": "daniel_10_mc1",
+   "passage": {
+    "chapter": 10,
+    "from": 2,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Daniël 10",
+   "scenes": [
+    {
+     "title": "Een indrukwekkende man",
+     "ref": "Daniël 10:4-9",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Aan de Tigris ziet Daniël een man in linnen, met een gezicht als bliksem en ogen als fakkels."
+      },
+      {
+       "k": "text",
+       "text": "Zijn metgezellen zien niets, maar worden bang en vluchten. Daniël verliest al zijn kracht."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 10,
+        "from": 8,
+        "to": 8
+       }
+      },
+      {
+       "k": "text",
+       "text": "Wie deze gestalte is, lezen uitleggers verschillend: een engel of de Zoon van God."
+      }
+     ]
+    },
+    {
+     "title": "Je woorden zijn gehoord",
+     "ref": "Daniël 10:10-14",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een hand raakt Daniël aan. Hij wordt een zeer geliefde man genoemd."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 10,
+        "from": 12,
+        "to": 12
+       }
+      },
+      {
+       "k": "text",
+       "text": "Vanaf de eerste dag was zijn gebed gehoord. De bode werd tegengehouden door de vorst van Perzië, tot Michaël hielp."
+      },
+      {
+       "k": "ask",
+       "q": "Vanaf wanneer werd Daniël gehoord?",
+       "options": [
+        "Pas na de volle drie weken",
+        "Pas toen de koning toestemming gaf",
+        "Vanaf de eerste dag dat hij zocht"
+       ],
+       "answer": 2,
+       "reply": "Het wachten betekende niet dat niemand luisterde."
+      }
+     ]
+    },
+    {
+     "title": "Een strijd die je niet ziet",
+     "ref": "Daniël 10:13-14",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Er is sprake van een strijd in de onzichtbare wereld, met vorsten achter rijken."
+      },
+      {
+       "k": "text",
+       "text": "De bode komt vertellen wat Daniëls volk later zal overkomen."
+      }
+     ]
+    },
+    {
+     "title": "Nieuwe kracht",
+     "ref": "Daniël 10:15-21",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Daniël kan niet meer praten of ademen. Een aanraking opent zijn mond en geeft kracht."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 10,
+        "from": 19,
+        "to": 19
+       }
+      },
+      {
+       "k": "text",
+       "text": "Vrees niet, klinkt het, wees sterk. De bode gaat daarna de strijd weer aan."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe krijgt Daniël weer kracht?",
+       "options": [
+        "Door aanraking en bemoedigende woorden",
+        "Door eerst een maaltijd te eten",
+        "Door het visioen weg te denken"
+       ],
+       "answer": 0,
+       "reply": "De woorden vrede en wees sterk doen hem goed."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "q": "Zet in de goede volgorde",
+   "items": [
+    "Daniël treurt drie weken",
+    "Hij ziet een man in linnen",
+    "Hij verliest zijn kracht",
+    "Hij wordt aangeraakt en gesterkt"
+   ],
+   "exp": "Zo verloopt het.",
+   "stage": "Gedachtegang",
+   "id": "daniel_10_volgorde1",
+   "passage": {
+    "chapter": 10,
+    "from": 2,
+    "to": 19
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op hoe vaak Daniël wordt aangeraakt.",
+   "passages": [
+    {
+     "chapter": 10,
+     "from": 10,
+     "to": 12
+    },
+    {
+     "chapter": 10,
+     "from": 16,
+     "to": 19
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wat zien de mannen die bij Daniël zijn?",
+   "exp": "Vers 7.",
+   "options": [
+    "Zij zien alles precies zoals Daniël",
+    "Zij zien het visioen niet, maar worden bang",
+    "Zij merken niets en lachen om hem"
+   ],
+   "answer": 1,
+   "id": "daniel_10_mc2",
+   "passage": {
+    "chapter": 10,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wie komt de bode helpen?",
+   "exp": "Vers 13 noemt Michaël, een van de voornaamste vorsten.",
+   "options": [
+    "Gabriël",
+    "Darius",
+    "Michaël"
+   ],
+   "answer": 2,
+   "id": "daniel_10_mc3",
+   "passage": {
+    "chapter": 10,
+    "from": 13,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Denkvraag",
+   "q": "Wat leert dit over wachten op antwoord?",
+   "exp": "Van de eerste dag waren zijn woorden gehoord (vers 12).",
+   "options": [
+    "Stilte betekent niet dat je niet gehoord bent",
+    "Wie niet snel antwoord krijgt, bidt verkeerd",
+    "Je moet precies drie weken vasten voor antwoord"
+   ],
+   "answer": 0,
+   "id": "daniel_10_mc4",
+   "passage": {
+    "chapter": 10,
+    "from": 12,
+    "to": 13
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "Man in linnen",
+     "gezicht als bliksem"
+    ],
+    [
+     "Metgezellen",
+     "vluchten uit angst"
+    ],
+    [
+     "Michaël",
+     "komt te hulp"
+    ]
+   ],
+   "exp": "Zie de verzen 6, 7 en 13.",
+   "id": "daniel_10_koppel1",
+   "passage": {
+    "chapter": 10,
+    "from": 5,
+    "to": 13
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een verwante verschijning",
+   "body": "In Openbaring ziet Johannes de verheerlijkte Jezus met ogen als vuur en voeten als brons. Ook Johannes valt neer en hoort: vrees niet. De beelden lijken sterk op elkaar.",
+   "passages": [
+    {
+     "book": "Openbaring",
+     "chapter": 1,
+     "from": 13,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Vrees niet, wees sterk. Wanneer had jij zulke woorden nodig?"
+  }
+ ]
+}

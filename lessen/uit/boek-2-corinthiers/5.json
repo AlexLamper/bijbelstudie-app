@@ -1,0 +1,34 @@
+{"title":"Alles nieuw en verzoend","chapter":5,"book":"2 Korinthe","steps":[
+{"t":"info","stage":"Context","title":"Van tent naar huis","body":"Paulus zei dat het onzichtbare blijft. Nu denkt hij door: wat gebeurt er als zijn lichaam het niet meer houdt? En wat betekent dat voor hoe hij nu leeft en werkt?","facts":[
+{"icon":"house","label":"De tent","value":"Beeld voor het lichaam op aarde, dat tijdelijk is"},
+{"icon":"heart","label":"Verzoenen","value":"Weer vrede sluiten tussen wie van elkaar gescheiden waren"}]},
+{"t":"mc","stage":"Context","id":"boek-2-corinthiers_5_context","kind":"Meerkeuze","q":"Wat betekent verzoenen?","options":["Een straf uitdelen aan wie fout zat","Weer vrede sluiten na een breuk","Een belofte doen voor later"],"answer":1,"exp":"Dit woord is belangrijk in het tweede deel van het hoofdstuk.","passage":{"chapter":5,"from":18,"to":19}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 2 Korinthe 5","scenes":[
+{"title":"Een huis dat blijft","ref":"2 Korinthe 5:1-5","icon":"house","place":null,"visual":"none","beats":[
+{"k":"text","text":"Een tent breek je af, een huis blijft staan. Paulus zegt: als onze aardse tent wordt afgebroken, heeft God voor ons een eeuwig huis in de hemel."},
+{"k":"verse","passage":{"chapter":5,"from":1,"to":1}},
+{"k":"text","text":"Nu zuchten gelovigen nog. Zij verlangen dat het sterfelijke wordt opgenomen in het leven. Christenen denken verschillend over hoe en wanneer dat precies gebeurt."},
+{"k":"text","text":"God heeft de Geest gegeven als onderpand, een begin dat de rest belooft."}]},
+{"title":"Door geloof","ref":"2 Korinthe 5:6-10","icon":"road","place":null,"visual":"none","beats":[
+{"k":"text","text":"Daarom houdt Paulus moed. Hij leeft door geloof, nog niet door te zien. Het liefst is hij bij de Heer."},
+{"k":"verse","passage":{"chapter":5,"from":9,"to":10}},
+{"k":"text","text":"Hier of daar, hij wil de Heer blij maken. Iedereen komt voor de rechterstoel van Christus."},
+{"k":"ask","q":"Wat wil Paulus, of hij nu in het lichaam leeft of niet?","options":["De Heer behagen","Zo lang mogelijk blijven leven"],"answer":0,"reply":"Zijn doel is hetzelfde, waar hij ook is."}]},
+{"title":"Niet meer voor jezelf","ref":"2 Korinthe 5:11-17","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"Paulus wil mensen overtuigen. Wat hem drijft, is de liefde van Christus."},
+{"k":"text","text":"Christus stierf voor allen, zodat wie leven niet langer voor zichzelf leven, maar voor Hem."},
+{"k":"text","text":"Daarom kijkt Paulus niet meer op de oude manier naar mensen, alleen naar de buitenkant."},
+{"k":"verse","passage":{"chapter":5,"from":17,"to":17}}]},
+{"title":"Gezanten","ref":"2 Korinthe 5:18-21","icon":"people","place":null,"visual":"none","beats":[
+{"k":"text","text":"Het begint bij God. Hij verzoende door Christus mensen met zichzelf en rekent hun de zonden niet toe."},
+{"k":"text","text":"Die boodschap geeft Hij aan mensen mee. Paulus noemt zich een gezant: iemand die namens een ander spreekt, zoals een ambassadeur."},
+{"k":"verse","passage":{"chapter":5,"from":20,"to":21}},
+{"k":"ask","q":"Wie neemt bij de verzoening het initiatief?","options":["De mens, die eerst zijn leven herstelt","God, door Christus"],"answer":1,"reply":"God verzoent. Mensen worden opgeroepen die vrede aan te nemen."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-2-corinthiers_5_volgorde","q":"Zet de lijn van het hoofdstuk in de goede volgorde","items":["Er wacht een eeuwig huis in de hemel","Daarom wil Paulus de Heer behagen","Wie in Christus is, is een nieuwe schepping","Als gezanten roepen zij op tot verzoening"],"exp":"Van de hoop gaat het naar het leven nu, dan naar de verandering en de opdracht.","passage":{"chapter":5,"from":1,"to":21}},
+{"t":"read","stage":"Lezen","wise":"Let in dit slot op het woord verzoenen. Kijk steeds wie iets doet en voor wie.","passages":[{"chapter":5,"from":14,"to":21}]},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_5_tent","kind":"Meerkeuze","q":"Waarom noemt Paulus het aardse lichaam een tent?","options":["Omdat hij zijn geld verdiende met tentdoek","Omdat het tijdelijk is en kan worden afgebroken","Omdat niemand er ooit in zou willen wonen"],"answer":1,"exp":"Tegenover de tent staat een huis dat eeuwig blijft.","passage":{"chapter":5,"from":1,"to":4}},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_5_nieuw","kind":"Meerkeuze","q":"Wat zegt Paulus over iemand die in Christus is?","options":["Die is een nieuwe schepping","Die hoeft niet meer te geloven","Die kent geen zuchten meer"],"answer":0,"exp":"Het oude is voorbij. Er is iets nieuws begonnen.","passage":{"chapter":5,"from":17,"to":17}},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_5_gezant","kind":"Denkvraag","q":"Waarom past het woord gezant bij wat Paulus doet?","options":["Omdat hij zijn eigen regels mag bedenken","Omdat hij een boodschap namens een ander brengt","Omdat hij alleen met koningen spreekt"],"answer":1,"exp":"Een gezant spreekt niet voor zichzelf. Paulus spreekt namens Christus.","passage":{"chapter":5,"from":20,"to":20}},
+{"t":"match","stage":"Begrip","id":"boek-2-corinthiers_5_koppel","pairs":[["De tent","het lichaam dat voorbijgaat"],["De Geest","onderpand van wat komt"],["De liefde van Christus","drijft Paulus aan"]],"exp":"Zie vers 1, vers 5 en vers 14.","passage":{"chapter":5,"from":1,"to":14}},
+{"t":"info","stage":"Verdieping","title":"Een ruil","body":"Vers 21 is kort en diep. Christus kende geen zonde, maar God maakte Hem om onze zonden tot zonde. Zo kunnen mensen in Hem rechtvaardig voor God zijn. Veel christenen zien dit als een kern van het evangelie."},
+{"t":"reflect","stage":"Verdieping","q":"Paulus zegt dat hij mensen niet meer alleen op de buitenkant beoordeelt. Bij wie zou jij nog eens anders willen kijken?"}]}

@@ -1,0 +1,300 @@
+{
+ "title": "Getrouwd of alleen",
+ "chapter": 7,
+ "book": "1 Korinthe",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Antwoord op een brief",
+   "body": "Vanaf nu beantwoordt Paulus ook vragen die de gemeente hem schreef. De eerste gaat over huwelijk en alleen blijven. Hij maakt verschil tussen wat de Heer zei en zijn eigen raad.",
+   "facts": [
+    {
+     "icon": "pen",
+     "label": "Hun brief",
+     "value": "De Korinthiërs hadden Paulus vragen gestuurd"
+    },
+    {
+     "icon": "family",
+     "label": "Huwelijk",
+     "value": "De band tussen man en vrouw"
+    },
+    {
+     "icon": "people",
+     "label": "Ongetrouwd",
+     "value": "Alleen blijven noemt Paulus ook een goede weg"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-corinthiers_7_context",
+   "kind": "Meerkeuze",
+   "q": "Waarmee begint Paulus dit nieuwe deel?",
+   "options": [
+    "Met een droom die hij 's nachts had",
+    "Met vragen die de gemeente hem schreef",
+    "Met een brief van de keizer in Rome"
+   ],
+   "answer": 1,
+   "exp": "Hij gaat in op wat zij hem voorlegden.",
+   "passage": {
+    "chapter": 7,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door 1 Korinthe 7",
+   "scenes": [
+    {
+     "title": "Binnen het huwelijk",
+     "ref": "1 Korinthe 7:1-7",
+     "icon": "family",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Man en vrouw horen elkaar te geven wat hun toekomt. Paulus zegt dat van beiden op dezelfde manier."
+      },
+      {
+       "k": "text",
+       "text": "Elkaar voor een tijd loslaten kan, om te bidden, maar alleen als beiden dat willen. Hij zelf is alleen, en ieder heeft een eigen gave van God."
+      }
+     ]
+    },
+    {
+     "title": "Trouwen en scheiden",
+     "ref": "1 Korinthe 7:8-16",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ongetrouwden en weduwen mogen blijven zoals zij zijn, en mogen ook trouwen. Aan getrouwden geeft Paulus door wat de Heer zei: niet scheiden."
+      },
+      {
+       "k": "text",
+       "text": "Is een man of vrouw getrouwd met iemand die niet gelooft en die wil blijven, dan hoeft de gelovige niet weg."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 7,
+        "from": 15,
+        "to": 15
+       }
+      },
+      {
+       "k": "text",
+       "text": "Hoe deze regels nu toegepast worden, daarover denken christenen verschillend."
+      },
+      {
+       "k": "ask",
+       "q": "Wat zegt Paulus als de ongelovige partner graag wil blijven?",
+       "options": [
+        "De gelovige moet die niet verlaten",
+        "De gelovige moet meteen vertrekken",
+        "De gemeente moet de partner wegsturen"
+       ],
+       "answer": 0,
+       "reply": "God heeft tot vrede geroepen."
+      }
+     ]
+    },
+    {
+     "title": "Blijf waar je geroepen bent",
+     "ref": "1 Korinthe 7:17-24",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Je hoeft niet eerst iemand anders te worden. Besneden of niet, het gaat om Gods geboden houden."
+      },
+      {
+       "k": "text",
+       "text": "Ook een slaaf hoort bij de Heer. Kan hij vrij worden, dan mag hij die kans grijpen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 7,
+        "from": 23,
+        "to": 23
+       }
+      }
+     ]
+    },
+    {
+     "title": "De tijd is kort",
+     "ref": "1 Korinthe 7:25-38",
+     "icon": "calendar",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Voor wie nog niet getrouwd is, geeft Paulus zijn mening: door de nood van die tijd kan alleen blijven goed zijn. Trouwen is geen zonde."
+      },
+      {
+       "k": "text",
+       "text": "Deze wereld gaat voorbij. Een ongetrouwde kan de Heer meer onverdeeld dienen."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom noemt Paulus alleen blijven goed?",
+       "options": [
+        "Omdat trouwen volgens hem een zonde is",
+        "Zo kun je de Heer met minder zorgen dienen",
+        "Omdat getrouwden niet bij God horen"
+       ],
+       "answer": 1,
+       "reply": "Hij wil niemand vastbinden, maar helpen."
+      }
+     ]
+    },
+    {
+     "title": "Na een sterfgeval",
+     "ref": "1 Korinthe 7:39-40",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een vrouw is aan haar man verbonden zolang hij leeft. Sterft hij, dan mag zij hertrouwen, in de Heer."
+      },
+      {
+       "k": "text",
+       "text": "Paulus denkt zelf dat zij gelukkiger is als zij alleen blijft."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op waar Paulus zegt dat iets een bevel is, en waar het zijn eigen mening is.",
+   "passages": [
+    {
+     "chapter": 7,
+     "from": 10,
+     "to": 16
+    },
+    {
+     "chapter": 7,
+     "from": 32,
+     "to": 35
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_7_gave",
+   "kind": "Meerkeuze",
+   "q": "Hoe kijkt Paulus naar getrouwd en ongetrouwd zijn?",
+   "options": [
+    "Alleen getrouwden kunnen God goed dienen",
+    "Iedereen moet op dezelfde manier leven",
+    "Ieder heeft daarin een eigen gave van God"
+   ],
+   "answer": 2,
+   "exp": "Zijn eigen keuze legt hij niet aan allen op.",
+   "passage": {
+    "chapter": 7,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_7_raad",
+   "kind": "Denkvraag",
+   "q": "Waarom zegt Paulus soms: dit is mijn mening?",
+   "options": [
+    "Om verschil te maken met een gebod van de Heer",
+    "Om te laten merken dat hij het niet meent",
+    "Om de lezers niet meer te laten antwoorden"
+   ],
+   "answer": 0,
+   "exp": "Hij is eerlijk over wat wat is.",
+   "passage": {
+    "chapter": 7,
+    "from": 10,
+    "to": 25
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_7_zonde",
+   "kind": "Waar of onwaar",
+   "q": "Volgens Paulus is trouwen een zonde.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij zegt uitdrukkelijk dat wie trouwt niet zondigt.",
+   "passage": {
+    "chapter": 7,
+    "from": 28,
+    "to": 28
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_7_koppel",
+   "pairs": [
+    [
+     "Getrouwden",
+     "niet scheiden"
+    ],
+    [
+     "Ongetrouwden",
+     "zorgen voor de dingen van de Heer"
+    ],
+    [
+     "Slaven",
+     "horen als vrijgelatenen bij de Heer"
+    ]
+   ],
+   "exp": "Zie de verzen 10, 22 en 32.",
+   "passage": {
+    "chapter": 7,
+    "from": 10,
+    "to": 32
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Wat Jezus zei",
+   "body": "Paulus verwijst bij het scheiden naar de Heer. In Markus zegt Jezus dat God man en vrouw heeft samengevoegd en dat een mens dat niet moet scheiden.",
+   "passages": [
+    {
+     "book": "Markus",
+     "chapter": 10,
+     "from": 7,
+     "to": 9
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Paulus waardeert zowel trouwen als alleen zijn. Hoe wordt daar in jouw omgeving over gedacht, en wat vind je daarvan?"
+  }
+ ]
+}

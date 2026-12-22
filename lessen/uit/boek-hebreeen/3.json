@@ -1,0 +1,35 @@
+{"title":"Vandaag, als je zijn stem hoort","chapter":3,"book":"Hebreeën","steps":[
+ {"t":"info","stage":"Context","title":"Mozes en de woestijn","body":"Voor Joden is Mozes heel groot. Hij leidde Israël uit Egypte. Onderweg in de woestijn kwam het volk vaak in opstand. De schrijver gebruikt die geschiedenis als spiegel.","facts":[
+  {"icon":"people","label":"Mozes","value":"Leider van Israël en trouwe dienaar van God"},
+  {"icon":"desert","label":"Woestijn","value":"Daar zwierf het volk veertig jaar rond"},
+  {"icon":"book","label":"Psalm 95","value":"Een lied dat waarschuwt: maak je hart niet hard"}]},
+ {"t":"mc","stage":"Context","id":"boek-hebreeen_3_context","kind":"Meerkeuze","q":"Waarom haalt de schrijver de tijd in de woestijn erbij?","options":["Om de weg naar Egypte te beschrijven","Als waarschuwing voor zijn eigen lezers","Om te bewijzen dat Mozes niet trouw was"],"answer":1,"exp":"Wat toen misging, mag niet opnieuw gebeuren. Mozes zelf wordt juist trouw genoemd.","passage":{"chapter":3,"from":12,"to":13}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Hebreeën 3","scenes":[
+  {"title":"Kijk naar Jezus","ref":"Hebreeën 3:1-2","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De schrijver vraagt zijn lezers goed naar Jezus te kijken. Hij noemt Hem apostel, dat is gezondene, en hogepriester."},
+   {"k":"verse","passage":{"chapter":3,"from":1,"to":2}},
+   {"k":"text","text":"Jezus is trouw aan God die Hem aanstelde. Ook Mozes was trouw. De schrijver maakt Mozes dus niet klein."}]},
+  {"title":"Dienaar en Zoon","ref":"Hebreeën 3:3-6","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Wie een huis bouwt, krijgt meer eer dan het huis. Zo krijgt Jezus meer eer dan Mozes."},
+   {"k":"text","text":"Mozes was trouw in het huis als dienaar. Christus is als Zoon over het huis gesteld."},
+   {"k":"verse","passage":{"chapter":3,"from":6,"to":6}},
+   {"k":"text","text":"Dat huis zijn de gelovigen zelf, als zij hun vertrouwen en hoop tot het einde vasthouden."},
+   {"k":"ask","q":"Wat is het verschil tussen Mozes en Christus hier?","options":["Mozes is dienaar, Christus is Zoon","Mozes is trouw, Christus niet"],"answer":0,"reply":"Beiden zijn trouw. Maar een zoon heeft een andere plaats in huis dan een knecht."}]},
+  {"title":"Maak je hart niet hard","ref":"Hebreeën 3:7-11","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu komt Psalm 95. Volgens de schrijver spreekt daarin de Heilige Geest."},
+   {"k":"verse","passage":{"chapter":3,"from":7,"to":8}},
+   {"k":"text","text":"De voorouders zagen wat God deed, veertig jaar lang, en toch daagden zij Hem uit. God werd boos en zwoer dat zij zijn rust niet zouden binnengaan."},
+   {"k":"ask","q":"Wat betekent een hard hart in dit stuk?","options":["Flink zijn als het moeilijk wordt","Niet meer willen luisteren naar God"],"answer":1,"reply":"Het volk hoorde en zag genoeg, maar gaf er geen gehoor aan."}]},
+  {"title":"Moedig elkaar aan","ref":"Hebreeën 3:12-19","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Let op, broeders, dat niemand van jullie in ongeloof van God wegloopt."},
+   {"k":"verse","passage":{"chapter":3,"from":13,"to":13}},
+   {"k":"text","text":"Je hoeft het dus niet alleen te doen. Elke dag die vandaag heet, kunnen gelovigen elkaar aansporen."},
+   {"k":"text","text":"Wie kwamen er niet binnen? Mensen die door Mozes uit Egypte waren gegaan. De schrijver besluit: het kwam door hun ongeloof."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-hebreeen_3_volgorde","q":"Zet de stappen in de goede volgorde","items":["Kijk naar Jezus, die trouw is","Hij is als Zoon meer dan de dienaar Mozes","Psalm 95: verhard je hart niet","Moedig elkaar elke dag aan"],"exp":"Eerst de vergelijking met Mozes, dan de les van de woestijn en wat de lezers nu kunnen doen.","passage":{"chapter":3,"from":1,"to":13}},
+ {"t":"read","stage":"Lezen","wise":"Let op het woordje vandaag. Kijk waar het terugkomt en wat erbij gevraagd wordt.","passages":[{"chapter":3,"from":7,"to":19}]},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_3_huis","kind":"Meerkeuze","q":"Wie vormen volgens de schrijver het huis van Christus?","options":["De engelen die God dienen","De gelovigen die blijven vasthouden","De priesters die in de tempel werken"],"answer":1,"exp":"Het huis is geen gebouw, maar mensen die hun hoop vasthouden.","passage":{"chapter":3,"from":6,"to":6}},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_3_elkaar","kind":"Denkvraag","q":"Wat helpt volgens dit hoofdstuk tegen een hard hart?","options":["Elkaar dagelijks aanmoedigen","Terugdenken aan het goede leven in Egypte","Wachten tot God opnieuw wonderen doet"],"answer":0,"exp":"De opdracht is gezamenlijk. Wie elkaar aanspoort, merkt eerder dat iemand afhaakt.","passage":{"chapter":3,"from":12,"to":13}},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_3_rust","kind":"Waar of onwaar","q":"Het volk in de woestijn kon niet binnengaan door ongeloof.","options":["Waar","Onwaar"],"answer":0,"exp":"Zo vat de schrijver het aan het slot van het hoofdstuk samen.","passage":{"chapter":3,"from":19,"to":19}},
+ {"t":"match","stage":"Begrip","id":"boek-hebreeen_3_koppel","pairs":[["Mozes","trouwe dienaar in Gods huis"],["Christus","Zoon die over het huis gaat"],["De voorouders","zagen Gods werken en daagden Hem uit"]],"exp":"Mozes en Christus zijn trouw. Het volk laat zien hoe het niet moet.","passage":{"chapter":3,"from":2,"to":9}},
+ {"t":"info","stage":"Verdieping","title":"De dag dat het volk niet durfde","body":"In Numeri 14 staat hoe Israël weigert het beloofde land in te gaan. God zegt dan dat die generatie het land niet zal zien. Daar denkt de psalm aan.","passages":[{"book":"Numeri","chapter":14,"from":22,"to":23}]},
+ {"t":"reflect","stage":"Verdieping","q":"Wie zou jij deze week een steuntje kunnen geven, en wie doet dat bij jou?"}]}

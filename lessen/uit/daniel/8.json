@@ -1,0 +1,336 @@
+{
+ "title": "De ram en de bok",
+ "chapter": 8,
+ "book": "Daniël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een tweede visioen",
+   "body": "Twee jaar later ziet Daniël weer iets. In het visioen is hij in Susa, bij de rivier de Ulai. Dit keer noemt de engel zelf namen van rijken.",
+   "facts": [
+    {
+     "icon": "house",
+     "label": "Susa",
+     "value": "Een stad in Elam, later Perzisch"
+    },
+    {
+     "icon": "people",
+     "label": "Gabriël",
+     "value": "Een engel die uitleg geeft"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Waar ben je in het boek?",
+   "body": "Dit is het tweede visioen.",
+   "current": 2,
+   "parts": [
+    {
+     "icon": "crown",
+     "title": "Verhalen aan het hof",
+     "range": "1-6",
+     "desc": "Daniël en zijn vrienden dienen vreemde koningen."
+    },
+    {
+     "icon": "warning",
+     "title": "De vier dieren",
+     "range": "7",
+     "desc": "Een visioen over rijken en over Gods heerschappij."
+    },
+    {
+     "icon": "scroll",
+     "title": "Ram, bok en zeventig weken",
+     "range": "8-9",
+     "desc": "Nog een visioen en een gebed van Daniël."
+    },
+    {
+     "icon": "star",
+     "title": "Het laatste visioen",
+     "range": "10-12",
+     "desc": "Strijdende koningen, nood en hoop op opstanding."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Wie legt Daniël dit visioen uit?",
+   "exp": "Een stem zegt: Gabriël, laat hem het begrijpen (vers 16).",
+   "options": [
+    "De koning Belsazar",
+    "De wijzen van Babel",
+    "De engel Gabriël"
+   ],
+   "answer": 2,
+   "id": "daniel_8_mc1",
+   "passage": {
+    "chapter": 8,
+    "from": 15,
+    "to": 17
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Daniël 8",
+   "scenes": [
+    {
+     "title": "De ram",
+     "ref": "Daniël 8:1-4",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Daniël ziet een ram met twee hoorns, de ene hoger dan de andere."
+      },
+      {
+       "k": "text",
+       "text": "De ram stoot naar het westen, noorden en zuiden. Niemand kan hem tegenhouden."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 8,
+        "from": 4,
+        "to": 4
+       }
+      }
+     ]
+    },
+    {
+     "title": "De geitenbok",
+     "ref": "Daniël 8:5-8",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Uit het westen komt een bok zo snel dat hij de grond niet raakt. Hij heeft een opvallende hoorn en verslaat de ram."
+      },
+      {
+       "k": "text",
+       "text": "Als de bok op zijn sterkst is, breekt de grote hoorn. Vier andere komen ervoor in de plaats."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 8,
+        "from": 8,
+        "to": 8
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wanneer breekt de grote hoorn?",
+       "options": [
+        "Juist als de bok heel sterk is",
+        "Voordat de bok de ram ontmoet",
+        "Als de ram weer terugkomt"
+       ],
+       "answer": 0,
+       "reply": "Macht kan op haar hoogtepunt breken."
+      }
+     ]
+    },
+    {
+     "title": "De kleine hoorn",
+     "ref": "Daniël 8:9-14",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Uit een van de vier groeit een kleine hoorn. Hij keert zich tegen het mooie land, het dagelijkse offer en het heiligdom."
+      },
+      {
+       "k": "text",
+       "text": "Iemand vraagt: hoe lang nog? Het antwoord: een afgemeten aantal avonden en morgens, daarna wordt het heiligdom hersteld."
+      },
+      {
+       "k": "ask",
+       "q": "Wat maakt het antwoord op hoe lang hoopvol?",
+       "options": [
+        "De hoorn wordt nog veel groter",
+        "Aan de ellende komt een einde",
+        "Het heiligdom is niet meer nodig"
+       ],
+       "answer": 1,
+       "reply": "Het heiligdom komt weer tot zijn recht."
+      }
+     ]
+    },
+    {
+     "title": "De uitleg",
+     "ref": "Daniël 8:15-27",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Gabriël zegt: de ram staat voor de koningen van Medië en Perzië, de bok voor Griekenland."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 8,
+        "from": 20,
+        "to": 21
+       }
+      },
+      {
+       "k": "text",
+       "text": "Later komt een harde, sluwe koning die het heilige volk kwaad doet. Hij zal gebroken worden, maar niet door mensenhand. Veel uitleggers denken aan koning Antiochus IV."
+      },
+      {
+       "k": "text",
+       "text": "Daniël is er dagen ziek van en snapt niet alles."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "title": "Van waar komen de dieren?",
+   "focus": [
+    "Perzië",
+    "Griekenland"
+   ],
+   "notes": {
+    "Perzië": "Hier hoort de ram bij, samen met Medië.",
+    "Griekenland": "Hier hoort de bok bij, uit het westen."
+   },
+   "tasks": [
+    {
+     "q": "Waar komt de bok in de uitleg vandaan?",
+     "place": "Griekenland",
+     "exp": "Vers 21: de bok is de koning van Griekenland."
+    }
+   ],
+   "stage": "Gedachtegang"
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees eerst het beeld, dan de uitleg.",
+   "passages": [
+    {
+     "chapter": 8,
+     "from": 3,
+     "to": 8
+    },
+    {
+     "chapter": 8,
+     "from": 19,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Waar staat de ram met twee hoorns voor?",
+   "exp": "Vers 20 zegt het.",
+   "options": [
+    "De koningen van Babel en Egypte",
+    "De koningen van Juda en Israël",
+    "De koningen van Medië en Perzië"
+   ],
+   "answer": 2,
+   "id": "daniel_8_mc2",
+   "passage": {
+    "chapter": 8,
+    "from": 20,
+    "to": 20
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Hoe komt er een eind aan de harde koning?",
+   "exp": "Vers 25.",
+   "options": [
+    "Niet door mensenhand wordt hij gebroken",
+    "Door een opstand van zijn eigen soldaten",
+    "Door een vredesverdrag met het volk"
+   ],
+   "answer": 0,
+   "id": "daniel_8_mc3",
+   "passage": {
+    "chapter": 8,
+    "from": 23,
+    "to": 25
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wat doet Daniël na het visioen?",
+   "exp": "Vers 27.",
+   "options": [
+    "Hij vertelt het meteen aan de koning",
+    "Hij is ziek en gaat daarna weer aan het werk",
+    "Hij vertrekt naar Jeruzalem"
+   ],
+   "answer": 1,
+   "id": "daniel_8_mc4",
+   "passage": {
+    "chapter": 8,
+    "from": 27,
+    "to": 27
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "Ram",
+     "Medië en Perzië"
+    ],
+    [
+     "Bok",
+     "Griekenland"
+    ],
+    [
+     "Vier hoorns",
+     "vier rijken daarna"
+    ]
+   ],
+   "exp": "Zie de verzen 20-22.",
+   "id": "daniel_8_koppel1",
+   "passage": {
+    "chapter": 8,
+    "from": 20,
+    "to": 22
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Wat hier gebeurt",
+   "body": "Het grote Griekse rijk van Alexander de Grote viel na zijn dood uiteen. Veel uitleggers zien dat in de gebroken hoorn en de vier die volgen."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Daniël begrijpt niet alles, en gaat toch weer aan zijn werk. Hoe ga jij om met vragen die open blijven?"
+  }
+ ]
+}

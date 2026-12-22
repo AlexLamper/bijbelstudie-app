@@ -1,0 +1,297 @@
+{
+ "title": "Lessen uit de woestijn",
+ "chapter": 10,
+ "book": "1 Korinthe",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een waarschuwing uit de geschiedenis",
+   "body": "Sommigen voelden zich zeker genoeg om in een afgodstempel aan tafel te gaan. Paulus herinnert hen aan Israël in de woestijn: ook zij hadden veel ontvangen.",
+   "facts": [
+    {
+     "icon": "desert",
+     "label": "Woestijn",
+     "value": "Daar trok Israël rond na de uittocht uit Egypte"
+    },
+    {
+     "icon": "grain",
+     "label": "Avondmaal",
+     "value": "Brood en beker ter gedachtenis aan Christus"
+    },
+    {
+     "icon": "food",
+     "label": "Vleesmarkt",
+     "value": "Hier werd ook vlees van offers verkocht"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-corinthiers_10_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom vertelt Paulus over Israël in de woestijn?",
+   "options": [
+    "Als verslag van een eigen reis",
+    "Als bewijs dat de woestijn mooi is",
+    "Als waarschuwing voor de lezers"
+   ],
+   "answer": 2,
+   "exp": "Hij zegt zelf dat het tot waarschuwing is opgeschreven.",
+   "passage": {
+    "chapter": 10,
+    "from": 6,
+    "to": 11
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door 1 Korinthe 10",
+   "scenes": [
+    {
+     "title": "Veel gekregen, toch gevallen",
+     "ref": "1 Korinthe 10:1-13",
+     "icon": "desert",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Israël trok allemaal door de zee en kreeg allemaal eten en drinken van God. Toch ging het met de meesten mis."
+      },
+      {
+       "k": "text",
+       "text": "Paulus noemt afgoderij, seksuele zonde, God uitdagen en mopperen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 10,
+        "from": 12,
+        "to": 13
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Welke belofte geeft Paulus bij verleiding?",
+       "options": [
+        "God geeft met de verzoeking ook een uitweg",
+        "Wie gelooft, wordt nooit meer verleid",
+        "Sterke mensen redden zich wel zelf"
+       ],
+       "answer": 0,
+       "reply": "God is trouw. Daarop rust de moed."
+      }
+     ]
+    },
+    {
+     "title": "Twee tafels",
+     "ref": "1 Korinthe 10:14-22",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Vlucht voor afgodendienst. De beker en het brood geven deel aan het bloed en lichaam van Christus. Hoe precies, daarover denken christenen verschillend."
+      },
+      {
+       "k": "text",
+       "text": "Omdat het één brood is, zijn velen één lichaam. Daarom kun je niet aan de tafel van de Heer en ook aan die van demonen zitten."
+      }
+     ]
+    },
+    {
+     "title": "Wat bouwt op?",
+     "ref": "1 Korinthe 10:23-30",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Weer klinkt: alles mag, maar niet alles is nuttig of bouwt op. Zoek niet alleen je eigen belang."
+      },
+      {
+       "k": "text",
+       "text": "Vlees van de markt mag je eten zonder navraag, en bij een gastheer ook. Zegt iemand dat het offervlees is, laat het dan voor zijn geweten."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 10,
+        "from": 24,
+        "to": 24
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet een gelovige als iemand aan tafel zegt: dit is offervlees?",
+       "options": [
+        "Dan juist eten om vrijheid te tonen",
+        "Dan niet eten, om het geweten van de ander",
+        "Dan de gastheer meteen de les lezen"
+       ],
+       "answer": 1,
+       "reply": "Het gaat om wat de ander erbij denkt."
+      }
+     ]
+    },
+    {
+     "title": "Tot eer van God",
+     "ref": "1 Korinthe 10:31-33",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Paulus vat samen: of je eet of drinkt of iets anders doet, doe alles tot eer van God."
+      },
+      {
+       "k": "text",
+       "text": "Geef niemand aanstoot, en zoek het voordeel van velen, zodat zij gered worden."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-1-corinthiers_10_volgorde",
+   "q": "Zet de gedachtegang in de goede volgorde",
+   "items": [
+    "Israël in de woestijn waarschuwt ons",
+    "Vlucht voor de afgodendienst",
+    "Zoek wat de ander opbouwt",
+    "Doe alles tot eer van God"
+   ],
+   "exp": "Van waarschuwing gaat Paulus naar een brede leefregel.",
+   "passage": {
+    "chapter": 10,
+    "from": 1,
+    "to": 33
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek één zin die ook buiten de vraag over vlees past.",
+   "passages": [
+    {
+     "chapter": 10,
+     "from": 12,
+     "to": 14
+    },
+    {
+     "chapter": 10,
+     "from": 23,
+     "to": 33
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_10_val",
+   "kind": "Meerkeuze",
+   "q": "Wat zegt Paulus tegen wie denkt dat hij stevig staat?",
+   "options": [
+    "Kijk uit dat je niet valt",
+    "Je hoeft nergens meer op te letten",
+    "Help niemand, zorg voor jezelf"
+   ],
+   "answer": 0,
+   "exp": "Zekerheid over jezelf kan je onvoorzichtig maken.",
+   "passage": {
+    "chapter": 10,
+    "from": 12,
+    "to": 12
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_10_eenheid",
+   "kind": "Meerkeuze",
+   "q": "Wat zegt het ene brood over de gemeente?",
+   "options": [
+    "Ieder moet een eigen brood meebrengen",
+    "Alleen de leraren mogen ervan eten",
+    "Zij die samen delen, zijn één lichaam"
+   ],
+   "answer": 2,
+   "exp": "Dat sluit aan bij de eenheid die Paulus zoekt.",
+   "passage": {
+    "chapter": 10,
+    "from": 16,
+    "to": 17
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_10_markt",
+   "kind": "Waar of onwaar",
+   "q": "Volgens Paulus moet je bij elk stuk vlees op de markt eerst navragen waar het vandaan komt.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Je mag het eten zonder navraag.",
+   "passage": {
+    "chapter": 10,
+    "from": 25,
+    "to": 27
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_10_koppel",
+   "pairs": [
+    [
+     "Woestijn",
+     "voorbeeld en waarschuwing"
+    ],
+    [
+     "Verzoeking",
+     "God geeft een uitweg"
+    ],
+    [
+     "Eten en drinken",
+     "tot eer van God"
+    ]
+   ],
+   "exp": "Zie de verzen 11, 13 en 31.",
+   "passage": {
+    "chapter": 10,
+    "from": 11,
+    "to": 31
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Water uit de rots",
+   "body": "Paulus denkt aan het verhaal waarin Israël dorst heeft en Mozes op een rots slaat, waarna er water komt. Paulus verbindt die rots met Christus.",
+   "passages": [
+    {
+     "book": "Exodus",
+     "chapter": 17,
+     "from": 6,
+     "to": 6
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Paulus vraagt of iets opbouwt, niet alleen of het mag. Welke keuze van jou zou je eens langs die vraag kunnen leggen?"
+  }
+ ]
+}

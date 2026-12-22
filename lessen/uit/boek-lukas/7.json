@@ -7,7 +7,7 @@
    "t": "info",
    "stage": "Context",
    "title": "Onverwachte mensen",
-   "body": "Na zijn toespraak komt Jezus mensen tegen van wie je het niet verwacht: een Romeinse officier, een weduwe en een vrouw met een slechte naam.",
+   "body": "Na zijn toespraak komt Jezus mensen tegen van wie je het niet verwacht: een officier die geen Jood is, een weduwe en een vrouw met een slechte naam.",
    "facts": [
     {
      "icon": "people",
@@ -17,7 +17,7 @@
     {
      "icon": "family",
      "label": "Weduwe",
-     "value": "Zonder man en zoon was een vrouw erg kwetsbaar"
+     "value": "Zonder man en zoon had een vrouw vaak niemand die voor haar zorgde"
     },
     {
      "icon": "food",
@@ -81,7 +81,7 @@
       },
       {
        "k": "text",
-       "text": "Hij raakt de draagbaar aan en zegt de jongen op te staan. Die gaat zitten en praat. Jezus geeft hem aan zijn moeder."
+       "text": "Hij raakt de draagbaar aan en zegt tegen de jongen dat hij moet opstaan. Die gaat zitten en praat. Jezus geeft hem aan zijn moeder."
       }
      ]
     },
@@ -135,6 +135,10 @@
         "from": 47,
         "to": 48
        }
+      },
+      {
+       "k": "text",
+       "text": "Jezus zegt ook tegen de vrouw dat haar geloof haar gered heeft. Ze mag in vrede gaan."
       },
       {
        "k": "ask",
@@ -225,7 +229,7 @@
    "kind": "Denkvraag",
    "q": "Wat krijgt de vrouw mee als zij weggaat?",
    "options": [
-    "Een opdracht om het geld terug te geven",
+    "Een opdracht om eerst een offer te brengen",
     "Een waarschuwing om niet terug te komen",
     "Vrede, omdat haar geloof haar gered heeft"
    ],
@@ -279,8 +283,8 @@
   {
    "t": "info",
    "stage": "Verdieping",
-   "title": "Liefde als gevolg",
-   "body": "Veel uitleggers lezen vers 47 zo: de liefde van de vrouw laat zien dat haar veel vergeven is. Het verhaaltje over de schulden wijst in die richting, en aan het slot noemt Jezus haar geloof."
+   "title": "Liefde en vergeving",
+   "body": "Vers 47 wordt niet overal hetzelfde gelezen. Veel uitleggers denken: haar liefde laat zien dat haar veel vergeven is, zoals in het verhaal over de schulden. Anderen zien haar liefde ook als reden van de vergeving. Aan het slot noemt Jezus haar geloof."
   },
   {
    "t": "reflect",

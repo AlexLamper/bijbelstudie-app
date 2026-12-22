@@ -1,0 +1,41 @@
+{"title":"God spreekt door zijn Zoon","chapter":1,"book":"Hebreeën","steps":[
+ {"t":"info","stage":"Context","title":"Een preek in briefvorm","body":"Hebreeën is geschreven voor gelovigen uit de Joden die het moeilijk hebben. Sommigen denken erover terug te gaan naar wat vertrouwd was. De schrijver laat zien dat Christus beter is.","facts":[
+  {"icon":"question","label":"Schrijver","value":"Onbekend, de tekst noemt geen naam"},
+  {"icon":"people","label":"Eerste lezers","value":"Waarschijnlijk Joodse christenen onder druk"},
+  {"icon":"calendar","label":"Wanneer","value":"Waarschijnlijk voor 70 na Christus"},
+  {"icon":"scroll","label":"Stijl","value":"Uitleg van het Oude Testament, afgewisseld met waarschuwingen"}]},
+ {"t":"outline","stage":"Context","title":"De weg door het boek","body":"Steeds vergelijkt de schrijver iets goeds met iets beters.","current":0,"parts":[
+  {"icon":"star","title":"Beter dan engelen en Mozes","range":"1-4","desc":"God spreekt in de Zoon; er blijft een rust over."},
+  {"icon":"pray","title":"De hogepriester","range":"5-7","desc":"Een priesterschap dat niet ophoudt."},
+  {"icon":"hand","title":"Een beter verbond","range":"8-10","desc":"Het nieuwe verbond en het ene offer."},
+  {"icon":"road","title":"Het geloof","range":"11","desc":"Mensen die God vertrouwden."},
+  {"icon":"people","title":"Volhouden","range":"12-13","desc":"Volhouden en goed samenleven."}]},
+ {"t":"mc","stage":"Context","id":"boek-hebreeen_1_context","kind":"Meerkeuze","q":"Wat wil de schrijver van Hebreeën vooral laten zien?","options":["Dat Christus beter is dan wat eerder was","Dat engelen de belangrijkste boodschappers zijn","Dat de oude gebruiken weer terug moeten komen"],"answer":0,"exp":"De lezers twijfelen of ze terug moeten. De schrijver wijst hun op Christus, die meer is.","passage":{"chapter":1,"from":1,"to":4}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Hebreeën 1","scenes":[
+  {"title":"Vroeger en nu","ref":"Hebreeën 1:1-2","icon":"book","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Er is geen groet of naam. De schrijver begint meteen: God heeft gesproken."},
+   {"k":"verse","passage":{"chapter":1,"from":1,"to":2}},
+   {"k":"text","text":"Vroeger sprak God vaak en op veel manieren, door profeten. Nu heeft Hij gesproken door zijn Zoon."},
+   {"k":"ask","q":"Door wie heeft God in deze laatste tijd gesproken?","options":["Door nieuwe profeten","Door zijn Zoon"],"answer":1,"reply":"De profeten horen bij wat God eerder zei. De Zoon is het nieuwe en grote woord."}]},
+  {"title":"Wie de Zoon is","ref":"Hebreeën 1:2-4","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"In een paar zinnen zegt de schrijver heel veel. De Zoon is erfgenaam van alles, en door Hem heeft God de wereld gemaakt."},
+   {"k":"text","text":"In Hem zie je de glans en het wezen van God. Hij draagt alles door zijn krachtige woord."},
+   {"k":"verse","passage":{"chapter":1,"from":3,"to":3}},
+   {"k":"text","text":"Hij maakte reiniging van de zonden en ging daarna zitten aan Gods rechterhand. Dat is de plaats van de hoogste eer."}]},
+  {"title":"Meer dan de engelen","ref":"Hebreeën 1:5-9","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Engelen zijn voor de lezers heel hoog. Daarom haalt de schrijver zinnen uit het Oude Testament aan, vooral uit de Psalmen."},
+   {"k":"text","text":"Tegen geen engel zei God: jij bent mijn Zoon. En de engelen krijgen de opdracht de Zoon te aanbidden."},
+   {"k":"verse","passage":{"chapter":1,"from":8,"to":8}},
+   {"k":"ask","q":"Wat moeten de engelen doen volgens dit stuk?","options":["De Zoon aanbidden","Naast de Zoon op de troon zitten"],"answer":0,"reply":"Wie aanbeden wordt, staat boven wie aanbidt. Zo maakt de schrijver zijn punt."}]},
+  {"title":"Hij blijft","ref":"Hebreeën 1:10-14","icon":"calendar","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Ook de hemel en de aarde worden oud, als een kledingstuk dat verslijt. God rolt ze op als een mantel."},
+   {"k":"verse","passage":{"chapter":1,"from":12,"to":12}},
+   {"k":"text","text":"De Zoon blijft dezelfde. En de engelen? Zij zijn dienende geesten, gestuurd om wie gered worden te helpen."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-hebreeen_1_volgorde","q":"Zet de stappen van het hoofdstuk in de goede volgorde","items":["God sprak eerst door profeten en nu door de Zoon","De Zoon draagt alles en zit aan Gods rechterhand","Engelen moeten de Zoon aanbidden","Hemel en aarde verslijten, maar de Zoon blijft"],"exp":"Eerst wordt de Zoon voorgesteld, daarna wordt Hij met de engelen en met de schepping vergeleken.","passage":{"chapter":1,"from":1,"to":12}},
+ {"t":"read","stage":"Lezen","wise":"Tel in gedachten wat de eerste verzen allemaal over de Zoon zeggen. Welke zin verrast je?","passages":[{"chapter":1,"from":1,"to":4},{"chapter":1,"from":10,"to":14}]},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_1_engelen","kind":"Meerkeuze","q":"Welke taak hebben de engelen aan het slot van het hoofdstuk?","options":["Zij regeren samen met God over alles","Zij spreken in plaats van de profeten","Zij dienen en helpen wie gered worden"],"answer":2,"exp":"Engelen zijn dienaren. De Zoon is de Heer.","passage":{"chapter":1,"from":13,"to":14}},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_1_profeten","kind":"Waar of onwaar","q":"Volgens de schrijver heeft God vroeger nooit echt gesproken.","options":["Waar","Onwaar"],"answer":1,"exp":"God sprak wel, door de profeten. De Zoon komt daar niet tegenover te staan, maar gaat erboven.","passage":{"chapter":1,"from":1,"to":1}},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_1_kleed","kind":"Denkvraag","q":"Waarom noemt de schrijver een kledingstuk dat verslijt?","options":["Om de kleding van priesters uit te leggen","Om te tonen dat alles vergaat, maar de Zoon blijft","Om te zeggen dat engelen geen lichaam hebben"],"answer":1,"exp":"Zelfs wat onwrikbaar lijkt, verandert. Daar tegenover staat de Zoon, die dezelfde blijft.","passage":{"chapter":1,"from":10,"to":12}},
+ {"t":"match","stage":"Begrip","id":"boek-hebreeen_1_koppel","pairs":[["De profeten","door hen sprak God vroeger"],["De Zoon","draagt alles door zijn woord"],["De engelen","worden gestuurd om te dienen"]],"exp":"Zo geeft het hoofdstuk ieder een eigen plaats.","passage":{"chapter":1,"from":1,"to":14}},
+ {"t":"info","stage":"Verdieping","title":"Een psalm over een koning","body":"De zin 'jij bent mijn Zoon' komt uit Psalm 2, een lied over de koning die God aanstelt. De schrijver van Hebreeën past hem op Jezus toe.","passages":[{"book":"Psalmen","chapter":2,"from":7,"to":7}]},
+ {"t":"reflect","stage":"Verdieping","q":"De schrijver noemt dingen die verslijten en Iemand die blijft. Wat in jouw leven voelt op dit moment vast, en wat niet?"}]}

@@ -1,0 +1,39 @@
+{"title":"De wedstrijd uitlopen","chapter":12,"book":"Hebreeën","steps":[
+ {"t":"info","stage":"Context","title":"Alsof je in een stadion staat","body":"Na de rij gelovigen uit hoofdstuk 11 volgt een beeld uit de sport. De lezers moeten een lange loop volhouden. Om hen heen staat als het ware een wolk van getuigen.","facts":[
+  {"icon":"road","label":"Wedloop","value":"Beeld voor een leven van volhouden"},
+  {"icon":"family","label":"Opvoeding","value":"God behandelt gelovigen als zijn kinderen"}]},
+ {"t":"outline","stage":"Context","title":"Het laatste deel","body":"Nu gaat het om doorzetten en samen leven.","current":4,"parts":[
+  {"icon":"star","title":"Beter dan engelen en Mozes","range":"1-4","desc":"God spreekt in de Zoon."},
+  {"icon":"pray","title":"De hogepriester","range":"5-7","desc":"Jezus en Melchizedek."},
+  {"icon":"hand","title":"Een beter verbond","range":"8-10","desc":"Het ene offer."},
+  {"icon":"road","title":"Het geloof","range":"11","desc":"Mensen die God vertrouwden."},
+  {"icon":"people","title":"Volhouden","range":"12-13","desc":"De laatste oproepen."}]},
+ {"t":"mc","stage":"Context","id":"boek-hebreeen_12_context","kind":"Meerkeuze","q":"Met welk beeld begint dit hoofdstuk?","options":["Met een boer die op de oogst wacht","Met een loop die je moet volhouden","Met een soldaat die de wacht houdt"],"answer":1,"exp":"Het gaat om doorgaan tot het einde, met het oog op Jezus.","passage":{"chapter":12,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Hebreeën 12","scenes":[
+  {"title":"Kijk naar Jezus","ref":"Hebreeën 12:1-4","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Een loper laat zware spullen achter. Zo moeten de lezers afleggen wat hen hindert, ook de zonde."},
+   {"k":"verse","passage":{"chapter":12,"from":2,"to":2}},
+   {"k":"text","text":"Jezus hield vol bij het kruis, met de vreugde die voor Hem lag. Denk aan Hem, dan geef je niet zo snel op."}]},
+  {"title":"Een vader die opvoedt","ref":"Hebreeën 12:5-13","icon":"family","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De schrijver noemt de moeilijkheden opvoeding. Een vader corrigeert zijn kind omdat het zijn kind is."},
+   {"k":"verse","passage":{"chapter":12,"from":11,"to":11}},
+   {"k":"text","text":"Op het moment zelf doet het verdriet. Later geeft het vrede en goede vrucht. Versterk daarom slappe handen en zwakke knieën."},
+   {"k":"ask","q":"Waarvoor dient de opvoeding van God volgens dit stuk?","options":["Om mensen te laten delen in zijn heiligheid","Om te laten zien dat zij niet bij Hem horen"],"answer":0,"reply":"Het is juist een teken van het kindschap, en het doel is goed."}]},
+  {"title":"Let op elkaar","ref":"Hebreeën 12:14-17","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Streef naar vrede met iedereen en naar een heilig leven. Let op dat niemand de genade van God mist."},
+   {"k":"text","text":"Bitterheid is als een wortel die opschiet en velen besmet."},
+   {"k":"text","text":"Esau is een waarschuwing: hij ruilde zijn rechten als oudste zoon voor een maaltijd."},
+   {"k":"ask","q":"Wat gaf Esau weg voor een maaltijd?","options":["Zijn recht als eerstgeboren zoon","Zijn plaats als priester van het volk"],"answer":0,"reply":"Iets groots voor iets van een ogenblik. Daar wil de schrijver zijn lezers voor bewaren."}]},
+  {"title":"Twee bergen","ref":"Hebreeën 12:18-29","icon":"mountain","place":"Berg Sion","visual":"none","beats":[
+   {"k":"text","text":"Bij de ene berg waren vuur, duisternis en een stem. Zelfs Mozes was bang."},
+   {"k":"text","text":"Maar de lezers zijn gekomen bij de berg Sion, het hemelse Jeruzalem, bij engelen, bij God en bij Jezus."},
+   {"k":"text","text":"Wijs Hem die spreekt niet af. Alles wat wankelt zal verdwijnen, maar Gods koninkrijk niet."},
+   {"k":"verse","passage":{"chapter":12,"from":28,"to":28}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-hebreeen_12_volgorde","q":"Zet de stappen van het hoofdstuk in de goede volgorde","items":["Loop vol en kijk naar Jezus","God voedt op als een vader","Zoek vrede en let op elkaar","Je ontvangt een rijk dat niet wankelt"],"exp":"Van volhouden naar opvoeding, samenleven en het vaste koninkrijk.","passage":{"chapter":12,"from":1,"to":29}},
+ {"t":"read","stage":"Lezen","wise":"Stel je het stadion voor. Wat moet een loper doen, en waar kijkt die naar?","passages":[{"chapter":12,"from":1,"to":6},{"chapter":12,"from":12,"to":15}]},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_12_jezus","kind":"Meerkeuze","q":"Waarom moeten de lezers aan Jezus denken?","options":["Zodat zij niet moe worden en opgeven","Zodat zij nooit meer iets moeilijks meemaken","Zodat zij anderen kunnen veroordelen"],"answer":0,"exp":"Hij verdroeg veel tegenstand. Dat geeft moed om door te gaan.","passage":{"chapter":12,"from":3,"to":3}},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_12_straf","kind":"Denkvraag","q":"Hoe wil de schrijver dat de lezers hun moeite zien?","options":["Als bewijs dat God hen is vergeten","Als vorming door een Vader die van hen houdt","Als toeval waar niemand iets aan heeft"],"answer":1,"exp":"Hij zegt dit tegen mensen onder druk. Het is geen uitleg van elk lijden, wel troost dat God hen niet loslaat.","passage":{"chapter":12,"from":6,"to":10}},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_12_rijk","kind":"Waar of onwaar","q":"Het koninkrijk dat gelovigen ontvangen, kan niet wankelen.","options":["Waar","Onwaar"],"answer":0,"exp":"Daarom past dankbaarheid en eerbied.","passage":{"chapter":12,"from":28,"to":28}},
+ {"t":"match","stage":"Begrip","id":"boek-hebreeen_12_koppel","pairs":[["Wolk van getuigen","gelovigen uit vroeger tijd"],["Wortel van bitterheid","kan velen besmetten"],["Berg Sion","de stad van de levende God"]],"exp":"Drie beelden uit dit hoofdstuk.","passage":{"chapter":12,"from":1,"to":22}},
+ {"t":"info","stage":"Verdieping","title":"De berg van toen","body":"De eerste berg doet denken aan de Sinaï, waar Israël de wet ontving. Er was donder en bazuingeschal, en het volk beefde.","passages":[{"book":"Exodus","chapter":19,"from":16,"to":18}]},
+ {"t":"reflect","stage":"Verdieping","q":"Welke ballast zou een loper in jouw leven het liefst achterlaten?"}]}

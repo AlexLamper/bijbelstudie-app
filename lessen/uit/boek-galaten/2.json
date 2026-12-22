@@ -1,0 +1,33 @@
+{"title":"Ruzie aan tafel","chapter":2,"book":"Galaten","steps":[
+{"t":"info","stage":"Context","title":"Samen eten","body":"Paulus vertelde dat zijn boodschap niet van mensen kwam. Nu laat hij zien dat de leiders in Jeruzalem haar wel erkenden. Daarna volgt een botsing met Petrus, over iets heel gewoons: met wie je eet.","facts":[
+{"icon":"food","label":"Tafel","value":"Veel Joden aten niet samen met niet-Joden"},
+{"icon":"cross","label":"Gerechtvaardigd","value":"Door God als rechtvaardig aangenomen"}]},
+{"t":"mc","stage":"Context","id":"boek-galaten_2_context","kind":"Meerkeuze","q":"Wat betekent het dat God iemand rechtvaardigt?","options":["God neemt die persoon als rechtvaardig aan","God geeft die persoon de baan van rechter","God laat die persoon alles opnieuw doen"],"answer":0,"exp":"Dit woord staat in het hart van het hoofdstuk.","passage":{"chapter":2,"from":16,"to":16}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Galaten 2","scenes":[
+{"title":"Overleg in Jeruzalem","ref":"Galaten 2:1-5","icon":"road","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"Na veertien jaar ging Paulus weer naar Jeruzalem, met Barnabas en Titus. Hij legde voor wat hij aan niet-Joden vertelde."},
+{"k":"text","text":"Titus was een Griek. Hij hoefde zich niet te laten besnijden, ook al drongen valse broeders daarop aan."},
+{"k":"verse","passage":{"chapter":2,"from":5,"to":5}}]},
+{"title":"Een hand erop","ref":"Galaten 2:6-10","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"De leiders voegden niets toe aan zijn boodschap. Zij zagen dat God Paulus naar de niet-Joden stuurde, zoals Petrus naar de Joden."},
+{"k":"text","text":"Jakobus, Petrus en Johannes gaven hem en Barnabas de hand, als teken van verbondenheid."},
+{"k":"text","text":"Eén verzoek hadden zij: blijf aan de armen denken. Dat wilde Paulus graag."},
+{"k":"ask","q":"Hoe reageerden de leiders in Jeruzalem op Paulus?","options":["Zij eisten dat hij zijn boodschap aanpaste","Zij erkenden zijn taak en gaven hem de hand"],"answer":1,"reply":"Twee werkterreinen, een zelfde boodschap."}]},
+{"title":"Petrus schuift op","ref":"Galaten 2:11-14","icon":"food","place":"Antiochië","visual":"map","mapPlaces":["Jeruzalem"],"beats":[
+{"k":"text","text":"In Antiochië at Petrus gewoon met niet-Joden. Toen er mensen van Jakobus kwamen, trok hij zich terug, uit angst voor de voorstanders van besnijdenis."},
+{"k":"text","text":"Andere Joden deden mee, zelfs Barnabas. Zij deden anders dan wat zij eigenlijk vonden."},
+{"k":"text","text":"Paulus sprak Petrus er openlijk op aan: je leeft zelf niet als een Jood, waarom dwing je dan anderen?"},
+{"k":"ask","q":"Waarom trok Petrus zich terug van de tafel?","options":["Uit angst voor bepaalde mensen","Omdat het eten niet goed was"],"answer":0,"reply":"Zijn gedrag zei iets wat niet bij het goede nieuws paste."}]},
+{"title":"Niet door de wet","ref":"Galaten 2:15-21","icon":"cross","place":null,"visual":"none","beats":[
+{"k":"text","text":"Ook Joden, zegt Paulus, weten dat een mens niet door het houden van de wet wordt aangenomen, maar door geloof in Jezus Christus."},
+{"k":"verse","passage":{"chapter":2,"from":20,"to":20}},
+{"k":"text","text":"Het oude leven is voorbij: Christus leeft in hem."},
+{"k":"text","text":"Als de wet genoeg was, had Christus niet hoeven sterven."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-galaten_2_volgorde","q":"Wat vertelt Paulus achtereenvolgens?","items":["Hij gaat met Barnabas en Titus naar Jeruzalem","De leiders geven hem de hand","Petrus trekt zich terug van de tafel","Paulus spreekt Petrus openlijk aan"],"exp":"Eerst erkenning, dan een botsing om dezelfde waarheid.","passage":{"chapter":2,"from":1,"to":14}},
+{"t":"read","stage":"Lezen","wise":"Lees het stuk over Antiochië als een scene: wie komt binnen, wie staat op, en wie zegt iets?","passages":[{"chapter":2,"from":11,"to":21}]},
+{"t":"mc","stage":"Begrip","id":"boek-galaten_2_titus","kind":"Meerkeuze","q":"Waarom is het belangrijk dat Titus niet besneden hoefde te worden?","options":["Het liet zien dat Titus geen leider mocht worden","Het liet zien dat niet-Joden zo mochten meedoen","Het liet zien dat Paulus de leiders niet vertrouwde"],"answer":1,"exp":"Titus was als het ware het levende voorbeeld.","passage":{"chapter":2,"from":3,"to":5}},
+{"t":"mc","stage":"Begrip","id":"boek-galaten_2_tafel","kind":"Denkvraag","q":"Waarom vond Paulus het wegschuiven van Petrus zo ernstig?","options":["Het ging tegen de waarheid van het goede nieuws in","Het was onbeleefd tegenover de gastheer","Het kostte de gemeente veel geld"],"answer":0,"exp":"Het leek alsof niet-Joden eerst Joods moesten gaan leven.","passage":{"chapter":2,"from":12,"to":14}},
+{"t":"mc","stage":"Begrip","id":"boek-galaten_2_wet","kind":"Waar of onwaar","q":"Volgens Paulus wordt een mens door God aangenomen door de wet precies te houden.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij zegt dat dit door geloof in Jezus Christus gaat.","passage":{"chapter":2,"from":16,"to":16}},
+{"t":"match","stage":"Begrip","id":"boek-galaten_2_koppel","pairs":[["Titus","een Griek, niet besneden"],["Petrus","gezonden naar de Joden"],["Barnabas","liet zich meeslepen aan tafel"]],"exp":"Zie vers 3, vers 7 en vers 13.","passage":{"chapter":2,"from":3,"to":13}},
+{"t":"info","stage":"Verdieping","title":"Met Christus gekruist","body":"Paulus is niet letterlijk gekruisigd. Hij bedoelt dat zijn oude manier om zelf voor God in orde te komen, voorbij is. Hij leeft nu door vertrouwen op de Zoon van God, die hem liefhad en zich voor hem gaf."},
+{"t":"reflect","stage":"Verdieping","q":"Met wie je eet, zegt iets over wie erbij hoort. Wie zit er bij jou niet zo snel aan tafel?"}]}

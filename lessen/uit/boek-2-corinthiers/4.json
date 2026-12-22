@@ -1,0 +1,32 @@
+{"title":"Een schat in kruiken van klei","chapter":4,"book":"2 Korinthe","steps":[
+{"t":"info","stage":"Context","title":"Niet de moed verliezen","body":"Na het beeld van de sluier gaat Paulus verder over zijn werk. Dat werk brengt veel tegenslag. Toch zegt hij aan het begin en aan het einde van dit hoofdstuk dat hij de moed niet opgeeft.","facts":[
+{"icon":"house","label":"Aarden vat","value":"Een gewone pot van klei, goedkoop en breekbaar"},
+{"icon":"star","label":"De schat","value":"Het goede nieuws over de heerlijkheid van Christus"}]},
+{"t":"mc","stage":"Context","id":"boek-2-corinthiers_4_context","kind":"Meerkeuze","q":"Wat voor soort voorwerp is een aarden vat?","options":["Een kostbare beker van goud","Een breekbare pot van klei","Een zware kist van hout"],"answer":1,"exp":"Het is iets heel gewoons. Juist dat maakt het beeld van Paulus sterk.","passage":{"chapter":4,"from":7,"to":7}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 2 Korinthe 4","scenes":[
+{"title":"Open en eerlijk","ref":"2 Korinthe 4:1-6","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"Paulus weigert slimme trucs. Hij verdraait het woord van God niet, maar zegt openlijk de waarheid."},
+{"k":"text","text":"Niet iedereen ziet het. Paulus zegt dat de god van deze wereld, een aanduiding voor de tegenstander, ongelovigen verblindt."},
+{"k":"text","text":"Hij preekt niet zichzelf, maar Jezus Christus als Heer. Zelf is hij hun dienaar."},
+{"k":"verse","passage":{"chapter":4,"from":6,"to":6}},
+{"k":"text","text":"Zoals God bij de schepping licht liet schijnen uit het donker, zo geeft Hij nu licht in harten."}]},
+{"title":"Kracht in iets breekbaars","ref":"2 Korinthe 4:7-12","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Die schat zit in potten van klei: in zwakke mensen. Zo is duidelijk dat de grote kracht van God komt en niet van hen."},
+{"k":"verse","passage":{"chapter":4,"from":8,"to":9}},
+{"k":"text","text":"Ze worden geraakt, maar niet vernietigd. In hun leven is iets van het sterven van Jezus te zien, en ook van zijn leven."},
+{"k":"ask","q":"Waarom zit de schat volgens Paulus in breekbare potten?","options":["Zodat de kracht duidelijk van God is","Zodat alleen sterke mensen hem dragen"],"answer":0,"reply":"De pot trekt geen aandacht. Wat overeind blijft, komt van God."}]},
+{"title":"Geloven en spreken","ref":"2 Korinthe 4:13-15","icon":"book","place":null,"visual":"none","beats":[
+{"k":"text","text":"Paulus haalt een psalm aan: de dichter geloofde en daarom sprak hij. Zo spreekt Paulus ook."},
+{"k":"text","text":"Hij weet dat God, die Jezus opwekte, ook hen zal opwekken, samen met de lezers."}]},
+{"title":"Wat blijft","ref":"2 Korinthe 4:16-18","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"Van buiten raakt de mens versleten. Van binnen wordt hij elke dag nieuw."},
+{"k":"text","text":"Paulus noemt de verdrukking licht, vergeleken met de eeuwige heerlijkheid die zwaar weegt."},
+{"k":"verse","passage":{"chapter":4,"from":18,"to":18}},
+{"k":"ask","q":"Waar richt Paulus zijn blik op?","options":["Op wat je nu kunt zien","Op wat je nog niet ziet"],"answer":1,"reply":"Wat je ziet gaat voorbij. Wat je niet ziet blijft voor altijd."}]}]},
+{"t":"read","stage":"Lezen","wise":"In vers 8 en 9 staan paren: telkens iets ergs en iets wat niet gebeurt. Zet ze voor jezelf naast elkaar.","passages":[{"chapter":4,"from":7,"to":18}]},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_4_prediken","kind":"Meerkeuze","q":"Wie staat in de boodschap van Paulus in het midden?","options":["Jezus Christus als Heer","Paulus als groot apostel","De gemeente als voorbeeld"],"answer":0,"exp":"Paulus zegt dat hij niet zichzelf preekt. Hij is de dienaar van de gemeente.","passage":{"chapter":4,"from":5,"to":5}},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_4_moeite","kind":"Waar of onwaar","q":"Paulus zegt dat wie gelooft niet meer in de verdrukking komt.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij wordt juist van alle kanten in het nauw gebracht. Hij gaat er alleen niet aan onderdoor.","passage":{"chapter":4,"from":8,"to":11}},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_4_licht","kind":"Denkvraag","q":"Waarom kan Paulus zijn zware verdrukking 'licht' noemen?","options":["Omdat hij er in werkelijkheid weinig van merkt","Omdat anderen het altijd nog zwaarder hebben","Omdat hij haar naast de eeuwige heerlijkheid legt"],"answer":2,"exp":"Het is een vergelijking. Tegenover wat eeuwig is, gaat het lijden snel voorbij.","passage":{"chapter":4,"from":16,"to":18}},
+{"t":"match","stage":"Begrip","id":"boek-2-corinthiers_4_koppel","pairs":[["In het nauw gebracht","maar niet verpletterd"],["Van buiten","raakt de mens versleten"],["Van binnen","wordt de mens dag na dag nieuw"]],"exp":"Paulus zet in vers 8 en vers 16 steeds twee kanten naast elkaar.","passage":{"chapter":4,"from":8,"to":16}},
+{"t":"info","stage":"Verdieping","title":"Licht uit het donker","body":"Vers 6 herinnert aan het begin van de Bijbel, waar God zegt dat er licht moet zijn. Paulus ziet een verband: de God die toen licht maakte, laat nu iemand zien wie Christus is.","passages":[{"book":"Genesis","chapter":1,"from":3,"to":3}]},
+{"t":"reflect","stage":"Verdieping","q":"Wat vind jij breekbaar aan jezelf? Verandert het iets als juist daarin kracht van God zichtbaar kan worden?"}]}

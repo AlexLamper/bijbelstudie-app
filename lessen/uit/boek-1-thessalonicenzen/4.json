@@ -1,0 +1,37 @@
+{"title":"Hoop voor wie gestorven zijn","chapter":4,"book":"1 Thessalonicenzen","steps":[
+ {"t":"info","stage":"Context","title":"Van terugblik naar onderwijs","body":"Nu gaat de brief vooruitkijken. Eerst over het gewone leven, dan over een vraag die verdriet geeft: sommige gelovigen zijn al gestorven. Missen zij de komst van de Heer?","facts":[
+  {"icon":"heart","label":"Heiliging","value":"Leven dat bij God hoort en steeds meer op zijn wil gaat lijken"},
+  {"icon":"bed","label":"Ontslapen","value":"Een zacht woord voor sterven"}]},
+ {"t":"outline","stage":"Context","title":"Het tweede deel","body":"Na de terugblik volgt onderwijs.","current":1,"parts":[
+  {"icon":"heart","title":"Terugblik","range":"1-3","desc":"Geloof, werk en goed nieuws"},
+  {"icon":"hand","title":"Leven en sterven","range":"4","desc":"Hoe je leeft, en hoop voor wie gestorven zijn"},
+  {"icon":"warning","title":"Waakzaam","range":"5","desc":"De dag van de Heer en korte opdrachten"}]},
+ {"t":"mc","stage":"Context","id":"boek-1-thessalonicenzen_4_context","kind":"Meerkeuze","q":"Welke zorg speelt er in de gemeente?","options":["Of er genoeg eten is voor de reis naar Athene","Of gestorven gelovigen de komst van de Heer missen","Of Paulus nog wel een apostel genoemd mag worden"],"answer":1,"exp":"Zij treuren over wie gestorven zijn en weten niet hoe het met hen gaat.","passage":{"chapter":4,"from":13,"to":13}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 1 Thessalonicenzen 4","scenes":[
+  {"title":"Leven dat God behaagt","ref":"1 Thessalonicenzen 4:1-8","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Zij leven al goed, zegt Paulus, maar mogen daarin verder groeien. God wil hun heiliging."},
+   {"k":"text","text":"Hij noemt seksualiteit: houd je ver van seksuele zonde, ga er eervol mee om en bedrieg of benadeel een ander niet."},
+   {"k":"verse","passage":{"chapter":4,"from":7,"to":8}},
+   {"k":"text","text":"Wie dit wegschuift, wijst dus niet alleen een mens af, maar God."}]},
+  {"title":"Liefde en een rustig leven","ref":"1 Thessalonicenzen 4:9-12","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Over liefde hoeft Paulus weinig te schrijven: God heeft hun dat al geleerd. Toch mag ook die liefde groeien."},
+   {"k":"text","text":"Verder: leef rustig, bemoei je met je eigen zaken en werk met je handen. Dat maakt indruk op mensen buiten de gemeente."},
+   {"k":"ask","q":"Waarom moeten zij met hun handen werken?","options":["Om eerlijk te leven en niet van anderen af te hangen","Om zo snel mogelijk rijker te worden dan de rest"],"answer":0,"reply":"Zo geven zij buitenstaanders geen reden tot kritiek en komen zij niets tekort."}]},
+  {"title":"Niet zonder hoop","ref":"1 Thessalonicenzen 4:13-15","icon":"cross","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Paulus verbiedt verdriet niet. Hij wil dat zij niet treuren als mensen die geen hoop hebben."},
+   {"k":"verse","passage":{"chapter":4,"from":14,"to":14}},
+   {"k":"text","text":"De hoop rust op Jezus: Hij stierf en stond op. Wie dan nog leeft, gaat de gestorvenen niet voor."},
+   {"k":"ask","q":"Waarop bouwt Paulus de hoop voor wie gestorven zijn?","options":["Op de goede daden die zij hebben gedaan","Op het sterven en opstaan van Jezus"],"answer":1,"reply":"Omdat Jezus opstond, mag de gemeente hopen voor wie in Hem gestorven zijn."}]},
+  {"title":"Altijd bij de Heer","ref":"1 Thessalonicenzen 4:16-18","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De Heer zelf komt uit de hemel, met een luide roep en de bazuin van God. Eerst staan de doden die bij Christus horen op."},
+   {"k":"text","text":"Daarna gaan de levenden samen met hen de Heer tegemoet. Hoe en wanneer dit alles gebeurt, lezen christenen verschillend."},
+   {"k":"verse","passage":{"chapter":4,"from":17,"to":18}},
+   {"k":"text","text":"Het doel van deze woorden is troost: samen, en altijd bij de Heer."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-1-thessalonicenzen_4_volgorde","q":"Wat gebeurt er volgens Paulus bij de komst van de Heer?","items":["De Heer daalt neer uit de hemel","De gestorven gelovigen staan op","De levenden gaan met hen de Heer tegemoet","Zij zijn altijd bij de Heer"],"exp":"De gestorvenen zijn niet achtergesteld: zij staan juist eerst op.","passage":{"chapter":4,"from":16,"to":17}},
+ {"t":"read","stage":"Lezen","wise":"Lees dit als troost voor iemand die verdriet heeft. Welke zin zou je het eerst voorlezen?","passages":[{"chapter":4,"from":13,"to":18}]},
+ {"t":"mc","stage":"Begrip","id":"boek-1-thessalonicenzen_4_verdriet","kind":"Waar of onwaar","q":"Paulus zegt dat gelovigen nooit verdrietig mogen zijn bij een sterfgeval.","options":["Waar","Onwaar"],"answer":1,"exp":"Het gaat om de manier van treuren: niet als mensen zonder hoop.","passage":{"chapter":4,"from":13,"to":13}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-thessalonicenzen_4_eerst","kind":"Meerkeuze","q":"Wat antwoordt Paulus op de zorg over de gestorvenen?","options":["Zij komen niet te kort: zij staan eerst op","Zij krijgen een aparte plek, ver van de levenden","Zij moeten wachten tot alle anderen geweest zijn"],"answer":0,"exp":"Wie in Christus gestorven zijn, staan eerst op. Daarna volgen de levenden.","passage":{"chapter":4,"from":15,"to":16}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-thessalonicenzen_4_doel","kind":"Denkvraag","q":"Waarvoor zijn de woorden over de komst vooral bedoeld?","options":["Om een datum uit te kunnen rekenen","Om elkaar ermee te troosten","Om te stoppen met het dagelijkse werk"],"answer":1,"exp":"Paulus sluit af met de opdracht elkaar te troosten. Kort ervoor vroeg hij juist om te blijven werken.","passage":{"chapter":4,"from":11,"to":18}},
+ {"t":"match","stage":"Begrip","id":"boek-1-thessalonicenzen_4_koppel","pairs":[["Heiliging","wat God van hen wil"],["Werken","met je eigen handen"],["Troost","altijd bij de Heer zijn"]],"exp":"Heiliging (vers 3), werken (11) en troost (17-18).","passage":{"chapter":4,"from":3,"to":18}},
+ {"t":"info","stage":"Verdieping","title":"Iemand tegemoet gaan","body":"Het woord voor tegemoet gaan werd ook gebruikt als burgers een hoge gast buiten de stad ophaalden. Veel uitleggers zien dat beeld hier. Over wat er na die ontmoeting precies gebeurt, verschillen christenen van mening."},
+ {"t":"reflect","stage":"Verdieping","q":"Paulus wil dat mensen elkaar troosten. Wat helpt jou bij verdriet, en wat kun je voor een ander zijn?"}]}

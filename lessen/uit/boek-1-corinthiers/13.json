@@ -1,0 +1,300 @@
+{
+ "title": "De weg van de liefde",
+ "chapter": 13,
+ "book": "1 Korinthe",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Midden in het betoog",
+   "body": "Dit bekende hoofdstuk klinkt vaak op bruiloften. Maar het staat tussen twee hoofdstukken over gaven, in een gemeente met ruzie en trots. Dat is de weg die Paulus beloofde te wijzen.",
+   "facts": [
+    {
+     "icon": "heart",
+     "label": "Liefde",
+     "value": "Niet vooral een gevoel, maar hoe je met een ander omgaat"
+    },
+    {
+     "icon": "people",
+     "label": "Verband",
+     "value": "Tussen de hoofdstukken over de gaven"
+    },
+    {
+     "icon": "search",
+     "label": "Spiegel",
+     "value": "Toen van metaal, met een vaag beeld"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-corinthiers_13_context",
+   "kind": "Meerkeuze",
+   "q": "Waar staat dit hoofdstuk in de brief?",
+   "options": [
+    "Aan het begin, bij de groeten",
+    "Tussen twee hoofdstukken over gaven",
+    "Aan het slot, na de reisplannen"
+   ],
+   "answer": 1,
+   "exp": "Liefde is de manier waarop gaven gebruikt moeten worden.",
+   "passage": {
+    "chapter": 13,
+    "from": 1,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door 1 Korinthe 13",
+   "scenes": [
+    {
+     "title": "Zonder liefde niets",
+     "ref": "1 Korinthe 13:1-3",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Stel dat iemand in de mooiste talen spreekt, maar zonder liefde. Dan is het lawaai, als een galmende schaal."
+      },
+      {
+       "k": "text",
+       "text": "Kennis, groot geloof, al je bezit weggeven: zonder liefde levert het niets op."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 13,
+        "from": 2,
+        "to": 2
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat is een grote gave zonder liefde volgens Paulus waard?",
+       "options": [
+        "Niets",
+        "Toch het meeste",
+        "De helft"
+       ],
+       "answer": 0,
+       "reply": "Het gaat niet om hoe indrukwekkend iets is."
+      }
+     ]
+    },
+    {
+     "title": "Wat liefde doet",
+     "ref": "1 Korinthe 13:4-7",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Liefde is geduldig en vriendelijk. Zij is niet jaloers en schept niet op."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 13,
+        "from": 5,
+        "to": 5
+       }
+      },
+      {
+       "k": "text",
+       "text": "Zij is blij met de waarheid, niet met onrecht. Zij verdraagt en blijft hopen."
+      },
+      {
+       "k": "ask",
+       "q": "Welk gedrag past niet bij liefde?",
+       "options": [
+        "Geduld hebben met een ander",
+        "Alleen je eigen belang zoeken",
+        "Blij zijn met wat waar is"
+       ],
+       "answer": 1,
+       "reply": "Liefde is naar de ander gericht."
+      }
+     ]
+    },
+    {
+     "title": "Wat blijft",
+     "ref": "1 Korinthe 13:8-12",
+     "icon": "calendar",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Profetie, talen en kennis houden eens op. Nu kennen wij maar een deel."
+      },
+      {
+       "k": "text",
+       "text": "Het is als kind zijn en volwassen worden, of als kijken in een vage spiegel. Straks zien we van aangezicht tot aangezicht. Wanneer de gaven ophouden, wordt verschillend uitgelegd."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 13,
+        "from": 12,
+        "to": 12
+       }
+      }
+     ]
+    },
+    {
+     "title": "De grootste",
+     "ref": "1 Korinthe 13:13-13",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Geloof, hoop en liefde blijven."
+      },
+      {
+       "k": "text",
+       "text": "Van deze drie is de liefde de grootste."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-1-corinthiers_13_volgorde",
+   "q": "Zet de delen van het hoofdstuk in de goede volgorde",
+   "items": [
+    "Gaven zonder liefde zijn niets waard",
+    "Liefde is geduldig en vriendelijk",
+    "Wat onvolledig is, houdt op",
+    "Liefde is de grootste van de drie"
+   ],
+   "exp": "Van nodig gaat Paulus naar hoe liefde doet en hoe lang zij blijft.",
+   "passage": {
+    "chapter": 13,
+    "from": 1,
+    "to": 13
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees de verzen 4 tot 7 en denk bij elke zin aan de ruzie in Korinthe.",
+   "passages": [
+    {
+     "chapter": 13,
+     "from": 1,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_13_jaloers",
+   "kind": "Denkvraag",
+   "q": "Waarom past de beschrijving van liefde bij deze gemeente?",
+   "options": [
+    "Daar was iedereen altijd heel geduldig",
+    "Daar sprak niemand meer met een ander",
+    "Daar speelden jaloezie en opscheppen"
+   ],
+   "answer": 2,
+   "exp": "Paulus had hen daar eerder op aangesproken.",
+   "passage": {
+    "chapter": 13,
+    "from": 4,
+    "to": 5
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_13_nu",
+   "kind": "Meerkeuze",
+   "q": "Hoe beschrijft Paulus onze kennis van nu?",
+   "options": [
+    "Onvolledig, als in een vage spiegel",
+    "Volledig, zonder enige vraag",
+    "Onbelangrijk, dus we zoeken niet"
+   ],
+   "answer": 0,
+   "exp": "Volledig kennen komt later.",
+   "passage": {
+    "chapter": 13,
+    "from": 9,
+    "to": 12
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_13_blijft",
+   "kind": "Waar of onwaar",
+   "q": "Volgens Paulus blijven profetie en talen altijd bestaan.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Zij houden op; de liefde niet.",
+   "passage": {
+    "chapter": 13,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_13_koppel",
+   "pairs": [
+    [
+     "Profetie",
+     "zal eens ophouden"
+    ],
+    [
+     "Liefde",
+     "vergaat nooit"
+    ],
+    [
+     "Een kind",
+     "laat later het kinderlijke achter"
+    ]
+   ],
+   "exp": "Zie de verzen 8 en 11.",
+   "passage": {
+    "chapter": 13,
+    "from": 8,
+    "to": 11
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Het grootste gebod",
+   "body": "Ook Jezus zette de liefde voorop. Gevraagd naar het belangrijkste gebod noemt Hij liefde tot God, en daarnaast liefde tot de naaste.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 22,
+     "from": 37,
+     "to": 39
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Zet je eigen naam op de plaats van 'liefde' in de verzen 4 en 5. Bij welk woord blijf je haken?"
+  }
+ ]
+}

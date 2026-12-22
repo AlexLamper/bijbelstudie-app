@@ -1,0 +1,35 @@
+{"title":"Andere wapens","chapter":10,"book":"2 Korinthe","steps":[
+{"t":"info","stage":"Context","title":"De toon verandert","body":"Na het hartelijke deel over geven wordt Paulus scherp. Sommigen in Korinthe halen hem onderuit. Zij zeggen: op papier is hij flink, maar als je hem ziet, valt hij tegen.","facts":[
+{"icon":"warning","label":"Verwijt","value":"Sterk in brieven, zwak als hij er is"},
+{"icon":"crown","label":"Roemen","value":"Hoog opgeven van iets, er trots op zijn"}]},
+{"t":"outline","stage":"Context","title":"Het laatste deel","body":"Vanaf nu verdedigt Paulus zijn werk tegenover critici.","current":2,"parts":[
+{"icon":"heart","title":"Dienst en verzoening","range":"1-7","desc":"Troost in moeiten en vrede met God"},
+{"icon":"hand","title":"De inzameling","range":"8-9","desc":"Geld geven voor gelovigen in nood"},
+{"icon":"warning","title":"Verdediging","range":"10-13","desc":"Paulus antwoordt op critici"}]},
+{"t":"mc","stage":"Context","id":"boek-2-corinthiers_10_context","kind":"Meerkeuze","q":"Wat verwijten critici Paulus?","options":["Dat hij nooit brieven schrijft","Dat hij op afstand flink is, maar dichtbij zwak","Dat hij alleen over geld wil praten"],"answer":1,"exp":"Dat verwijt komt in dit hoofdstuk letterlijk voorbij.","passage":{"chapter":10,"from":10,"to":10}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 2 Korinthe 10","scenes":[
+{"title":"Zacht, maar niet bang","ref":"2 Korinthe 10:1-2","icon":"hand","place":"Korinthe","visual":"none","beats":[
+{"k":"text","text":"Paulus begint met een beroep op de zachtheid en vriendelijkheid van Christus."},
+{"k":"text","text":"Hij hoopt dat hij bij zijn bezoek niet streng hoeft te zijn tegen de mensen die zeggen dat hij op een wereldse manier te werk gaat."}]},
+{"title":"Een strijd met gedachten","ref":"2 Korinthe 10:3-6","icon":"mountain","place":null,"visual":"none","beats":[
+{"k":"text","text":"Paulus gebruikt de taal van oorlog. Zijn wapens zijn niet die van mensen, maar krachtig door God."},
+{"k":"text","text":"Hij breekt geen muren af, maar redeneringen en hoogmoed die tegen de kennis van God ingaan."},
+{"k":"verse","passage":{"chapter":10,"from":5,"to":5}},
+{"k":"ask","q":"Waartegen strijdt Paulus in dit beeld?","options":["Tegen gedachten die God tegenstaan","Tegen de soldaten van de stad"],"answer":0,"reply":"Het is oorlogstaal, maar het gaat om denken en geloven."}]},
+{"title":"Om op te bouwen","ref":"2 Korinthe 10:7-11","icon":"house","place":null,"visual":"none","beats":[
+{"k":"text","text":"Ook Paulus hoort bij Christus, net zo goed als wie daar zelf zeker van is."},
+{"k":"text","text":"De Heer gaf hem gezag om de gemeente op te bouwen, niet om haar af te breken."},
+{"k":"text","text":"En wat hij in brieven zegt, zal hij ook doen als hij er is."},
+{"k":"ask","q":"Waarvoor kreeg Paulus zijn gezag?","options":["Om de gemeente bang te maken","Om de gemeente op te bouwen"],"answer":1,"reply":"Gezag is hier een middel om te bouwen."}]},
+{"title":"De juiste maat","ref":"2 Korinthe 10:12-18","icon":"search","place":"Achaje","visual":"none","beats":[
+{"k":"text","text":"Sommigen prijzen zichzelf en meten zich aan zichzelf. Dat vindt Paulus niet verstandig."},
+{"k":"text","text":"Hij blijft bij het werkterrein dat God hem gaf, en daar hoort Korinthe bij. Hij pronkt niet met werk van anderen."},
+{"k":"text","text":"Hij hoopt later verder te trekken, naar gebieden waar het goede nieuws nog niet is verteld."},
+{"k":"verse","passage":{"chapter":10,"from":17,"to":18}}]}]},
+{"t":"read","stage":"Lezen","wise":"Let bij vers 3 tot 6 op de oorlogswoorden. Bedenk steeds wat er eigenlijk bestreden wordt.","passages":[{"chapter":10,"from":1,"to":11}]},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_10_wapens","kind":"Waar of onwaar","q":"Paulus roept de gemeente in dit hoofdstuk op om wapens te dragen.","options":["Waar","Onwaar"],"answer":1,"exp":"De wapens zijn beeldspraak. De strijd gaat om gedachten en gehoorzaamheid aan Christus.","passage":{"chapter":10,"from":3,"to":5}},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_10_meten","kind":"Meerkeuze","q":"Wat is er volgens Paulus mis met wie zich aan zichzelf meet?","options":["Zo iemand is niet verstandig bezig","Zo iemand werkt veel te hard","Zo iemand reist te ver weg"],"answer":0,"exp":"Wie zijn eigen maatstaf is, keurt zichzelf altijd goed.","passage":{"chapter":10,"from":12,"to":12}},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_10_lof","kind":"Denkvraag","q":"Wiens oordeel telt volgens het slot?","options":["Dat van de beste spreker","Dat van iemand zelf","Dat van de Heer"],"answer":2,"exp":"Niet wie zichzelf aanbeveelt is betrouwbaar, maar wie de Heer aanbeveelt.","passage":{"chapter":10,"from":18,"to":18}},
+{"t":"match","stage":"Begrip","id":"boek-2-corinthiers_10_koppel","pairs":[["De wapens","zijn krachtig door God"],["Het gezag","is bedoeld om op te bouwen"],["Roemen","hoort te gaan over de Heer"]],"exp":"Zie vers 4, vers 8 en vers 17.","passage":{"chapter":10,"from":4,"to":17}},
+{"t":"info","stage":"Verdieping","title":"Roemen in de Heer","body":"Vers 17 komt uit de profeet Jeremia. Die zegt dat niemand hoog moet opgeven van wijsheid, kracht of rijkdom, maar alleen van het kennen van de HEER. Paulus zet dat tegenover het pronken van zijn critici.","passages":[{"book":"Jeremia","chapter":9,"from":23,"to":24}]},
+{"t":"reflect","stage":"Verdieping","q":"Met wie vergelijk jij jezelf het vaakst? Helpt die maatstaf je, of zit die je in de weg?"}]}

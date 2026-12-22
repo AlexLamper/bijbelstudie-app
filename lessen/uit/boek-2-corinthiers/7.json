@@ -1,0 +1,32 @@
+{"title":"Goed verdriet","chapter":7,"book":"2 Korinthe","steps":[
+{"t":"info","stage":"Context","title":"Het verhaal gaat verder","body":"In hoofdstuk 2 zocht Paulus zijn medewerker Titus en reisde naar Macedonië. Nu vertelt hij hoe het afliep. Titus kwam terug met nieuws uit Korinthe.","facts":[
+{"icon":"people","label":"Titus","value":"Medewerker van Paulus, die in Korinthe was geweest"},
+{"icon":"scroll","label":"De eerdere brief","value":"Een scherpe brief die de gemeente verdriet deed"}]},
+{"t":"mc","stage":"Context","id":"boek-2-corinthiers_7_context","kind":"Wie is het?","q":"Op wie wachtte Paulus, omdat die nieuws uit Korinthe kon brengen?","options":["Timotheüs","Titus","Silvanus"],"answer":1,"exp":"In hoofdstuk 2 miste Paulus Titus in Troas. Hier komt hij aan.","passage":{"chapter":2,"from":12,"to":13}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 2 Korinthe 7","scenes":[
+{"title":"Maak ruimte","ref":"2 Korinthe 7:1-4","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"Eerst sluit Paulus aan bij de beloften van hoofdstuk 6: laten we ons reinigen van wat lichaam en geest vuil maakt, uit ontzag voor God."},
+{"k":"text","text":"Dan vraagt hij: maak plaats voor ons. Wij hebben niemand onrecht gedaan en niemand uitgebuit."},
+{"k":"text","text":"Hij zegt dit niet om hen te veroordelen. Zij zitten diep in zijn hart, en hij is trots op hen."}]},
+{"title":"Troost door Titus","ref":"2 Korinthe 7:5-7","icon":"people","place":"Macedonië","visual":"none","beats":[
+{"k":"text","text":"In Macedonië had Paulus geen rust. Van buiten was er strijd, van binnen angst."},
+{"k":"verse","passage":{"chapter":7,"from":6,"to":6}},
+{"k":"text","text":"Titus vertelde dat de Korinthiërs naar Paulus verlangden, verdriet hadden en zich voor hem inzetten. Dat maakte Paulus nog blijer."},
+{"k":"ask","q":"Hoe troostte God Paulus volgens dit stuk?","options":["Door de komst van Titus","Door een droom in de nacht"],"answer":0,"reply":"Troost komt hier via een mens die goed nieuws brengt."}]},
+{"title":"Twee soorten verdriet","ref":"2 Korinthe 7:8-12","icon":"water","place":null,"visual":"none","beats":[
+{"k":"text","text":"Zijn brief deed pijn. Eerst had hij daar spijt van, nu niet meer. Niet het verdriet maakt hem blij, maar wat eruit kwam: zij keerden om."},
+{"k":"verse","passage":{"chapter":7,"from":10,"to":10}},
+{"k":"text","text":"Verdriet zoals God het wil, brengt een mens tot inkeer. Werelds verdriet loopt dood."},
+{"k":"text","text":"Bij hen zag je het: ze werden ijverig om de zaak recht te zetten."},
+{"k":"ask","q":"Waarom is Paulus nu blij over zijn scherpe brief?","options":["Omdat de gemeente eindelijk pijn had","Omdat het verdriet tot inkeer leidde"],"answer":1,"reply":"De pijn was geen doel. De verandering was het doel."}]},
+{"title":"Vertrouwen hersteld","ref":"2 Korinthe 7:13-16","icon":"hand","place":"Korinthe","visual":"none","beats":[
+{"k":"text","text":"Ook Titus is blij. Zij hebben hem met ontzag ontvangen en zijn hart is verfrist."},
+{"k":"text","text":"Paulus had tegenover Titus goed over hen gesproken. Dat bleek terecht. Hij heeft weer vol vertrouwen in hen."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-2-corinthiers_7_volgorde","q":"Wat gebeurde eerst en wat daarna?","items":["Paulus stuurt een scherpe brief","De gemeente heeft verdriet en keert om","Titus vertelt Paulus hoe het ging","Paulus schrijft dat hij blij is"],"exp":"Zo groeide uit een pijnlijke brief nieuw vertrouwen.","passage":{"chapter":7,"from":6,"to":16}},
+{"t":"read","stage":"Lezen","wise":"In vers 11 somt Paulus op wat het goede verdriet teweegbracht. Kijk hoe actief die woorden zijn.","passages":[{"chapter":7,"from":8,"to":13}]},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_7_verdriet","kind":"Meerkeuze","q":"Wat is het verschil tussen de twee soorten verdriet?","options":["Het ene is kort, het andere duurt jaren","Het ene brengt tot inkeer, het andere loopt dood","Het ene is voor leiders, het andere voor leden"],"answer":1,"exp":"Het gaat om wat het verdriet met een mens doet.","passage":{"chapter":7,"from":9,"to":10}},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_7_nederig","kind":"Meerkeuze","q":"Hoe was het met Paulus in Macedonië, voordat Titus kwam?","options":["Hij had strijd van buiten en angst van binnen","Hij had eindelijk een rustige tijd","Hij was de gemeente in Korinthe vergeten"],"answer":0,"exp":"Paulus doet zich niet sterker voor dan hij is.","passage":{"chapter":7,"from":5,"to":6}},
+{"t":"mc","stage":"Begrip","id":"boek-2-corinthiers_7_titus","kind":"Waar of onwaar","q":"Titus kwam teleurgesteld terug uit Korinthe.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij was blij en verfrist door hoe zij hem ontvingen.","passage":{"chapter":7,"from":13,"to":15}},
+{"t":"match","stage":"Begrip","id":"boek-2-corinthiers_7_koppel","pairs":[["Titus","bracht goed nieuws"],["De scherpe brief","deed de gemeente een tijd pijn"],["God","troost wie neerslachtig is"]],"exp":"Zie vers 6 tot 8.","passage":{"chapter":7,"from":6,"to":8}},
+{"t":"info","stage":"Verdieping","title":"Bekering","body":"Bekering betekent omkeren: anders gaan denken en daarom anders gaan doen. In dit hoofdstuk is het meer dan spijt. De gemeente zet ook werkelijk iets recht."},
+{"t":"reflect","stage":"Verdieping","q":"Denk aan een keer dat je ergens verdriet over had. Bracht het je verder, of bleef je erin hangen? Wat maakte het verschil?"}]}

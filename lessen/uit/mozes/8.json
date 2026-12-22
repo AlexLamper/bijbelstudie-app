@@ -1,0 +1,28 @@
+{"title":"Vergeet het niet","chapter":6,"book":"Deuteronomium","steps":[
+{"t":"info","stage":"Context","title":"Een oude man geeft door","body":"In les 7 hoorde Mozes dat hij het land niet in zal gaan. Aan het einde van de reis spreekt hij het volk toe. Wat hij zelf niet zal meemaken, wil hij goed aan hen meegeven.","facts":[{"icon":"people","label":"Nieuwe generatie","value":"Velen van hen hebben Egypte niet zelf meegemaakt"},{"icon":"road","label":"Plaats","value":"Aan de overkant van de Jordaan, vlak voor het land"}]},
+{"t":"mc","stage":"Context","id":"mozes_8_context","kind":"Meerkeuze","q":"Met welk doel spreekt Mozes hier?","options":["Zodat het volk in het land trouw aan God blijft","Zodat het volk terugkeert naar de woestijn","Zodat hij zelf tot koning wordt gekozen"],"answer":0,"exp":"De geboden zijn voor het leven in het land.","passage":{"chapter":6,"from":1,"to":1}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Deuteronomium 6","scenes":[
+{"title":"Hoor","ref":"Deuteronomium 6:4-6","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"Mozes begint met: hoor, Israël. De HEER is onze God, de HEER is één."},
+{"k":"verse","passage":{"chapter":6,"from":5,"to":5}},
+{"k":"text","text":"Het gaat om liefde met alles wat je bent, niet alleen om regels naleven. De woorden horen in het hart."}]},
+{"title":"De hele dag","ref":"Deuteronomium 6:7-9","icon":"house","place":null,"visual":"none","beats":[
+{"k":"text","text":"Ouders moeten deze woorden aan hun kinderen leren: thuis, onderweg, bij het slapen gaan en bij het opstaan."},
+{"k":"text","text":"Ook moeten ze zichtbaar zijn: aan de hand, voor het voorhoofd, op de deurposten en de poorten."},
+{"k":"ask","q":"Waar hoort het praten over God volgens Mozes thuis?","options":["In het gewone leven van elke dag","Alleen bij een priester in de tent","Alleen op de grote feestdagen"],"answer":0,"reply":"Zitten, lopen, liggen en opstaan: het hele leven."}]},
+{"title":"Als het goed gaat","ref":"Deuteronomium 6:10-15","icon":"grain","place":null,"visual":"none","beats":[
+{"k":"text","text":"Straks wonen ze in steden en huizen die ze niet zelf bouwden, en eten ze van wijngaarden die ze niet plantten."},
+{"k":"text","text":"Juist dan dreigt vergeten. Mozes waarschuwt: vergeet de HEER niet en loop geen andere goden na."},
+{"k":"ask","q":"Wanneer is het gevaar van vergeten volgens Mozes groot?","options":["Als je genoeg hebt en verzadigd bent","Als je honger lijdt in de woestijn","Als je kinderen vragen stellen"],"answer":0,"reply":"Overvloed kan doen denken dat je alles zelf hebt."}]},
+{"title":"Als je kind vraagt","ref":"Deuteronomium 6:20-25","icon":"question","place":null,"visual":"none","beats":[
+{"k":"text","text":"Een kind zal vragen waarom die geboden er zijn. Het antwoord is geen regel, maar een verhaal."},
+{"k":"text","text":"Wij waren slaven in Egypte, en de HEER heeft ons bevrijd. Zijn geboden zijn voor ons bestwil."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"mozes_8_volgorde","q":"Zet de toespraak in de goede volgorde","items":["Heb God lief met heel je hart","Leer het aan je kinderen","Vergeet Hem niet in overvloed","Vertel je kind over de bevrijding"],"exp":"Vers 5, 7, 12 en 21.","passage":{"chapter":6,"from":5,"to":21}},
+{"t":"read","stage":"Lezen","wise":"Stel je voor dat je kind of buurkind vraagt: waarom doe je dat? Zoek het antwoord van Mozes.","passages":[{"chapter":6,"from":4,"to":9},{"chapter":6,"from":20,"to":25}]},
+{"t":"mc","stage":"Begrip","id":"mozes_8_antwoord","kind":"Meerkeuze","q":"Waarmee begint het antwoord aan het vragende kind?","options":["Met wat God voor het volk deed","Met de straf voor ongehoorzaamheid","Met een lijst van alle wetten"],"answer":0,"exp":"Eerst het verhaal van de bevrijding, dan de geboden.","passage":{"chapter":6,"from":21,"to":23}},
+{"t":"match","stage":"Begrip","id":"mozes_8_koppel","pairs":[["Hart","daar horen de woorden"],["Deurposten","daarop schrijven"],["Kinderen","aan hen doorgeven"]],"exp":"Vers 6, vers 9 en vers 7.","passage":{"chapter":6,"from":6,"to":9}},
+{"t":"mc","stage":"Begrip","id":"mozes_8_denk","kind":"Denkvraag","q":"Waarom noemt Mozes de huizen en putten die zij niet maakten?","options":["Om te laten zien dat het land een gift is","Om te zeggen dat zij alles moeten afbreken","Om hen aan te sporen harder te bouwen"],"answer":0,"exp":"Wat je krijgt, moet je aan de Gever doen denken.","passage":{"chapter":6,"from":10,"to":12}},
+{"t":"mc","stage":"Begrip","id":"mozes_8_waar","kind":"Waar of onwaar","q":"Volgens Mozes hoeven alleen de priesters de geboden te kennen.","options":["Waar","Onwaar"],"answer":1,"exp":"Heel Israël moet horen, en ouders leren het hun kinderen.","passage":{"chapter":6,"from":7,"to":7}},
+{"t":"info","stage":"Verdieping","title":"Het Sjema","body":"De woorden vanaf vers 4 heten in het Jodendom het Sjema, naar het eerste woord: hoor. Veel Joden spreken het tot vandaag dagelijks uit. Jezus noemde de liefde tot God het eerste en grote gebod.","passages":[{"book":"Markus","chapter":12,"from":29,"to":30}]},
+{"t":"reflect","stage":"Verdieping","q":"Wat zou jij graag doorgeven aan iemand die na jou komt, en hoe doe je dat in het gewone leven?"}
+]}

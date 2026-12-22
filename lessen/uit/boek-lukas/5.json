@@ -67,15 +67,15 @@
       },
       {
        "k": "text",
-       "text": "Simon valt op zijn knieën en voelt zich zondig. Jezus zegt dat hij niet bang hoeft te zijn: voortaan zal hij mensen vangen."
+       "text": "Simon valt op zijn knieën en zegt dat hij een zondig mens is. Jezus zegt dat hij niet bang hoeft te zijn: voortaan zal hij mensen vangen. Dan laten de vissers alles achter en volgen Hem."
       },
       {
        "k": "ask",
        "q": "Waarom werpt Simon de netten toch uit?",
        "options": [
         "Omdat Jezus het zegt",
-        "Hij ziet de vissen al zwemmen",
-        "Zijn vrienden dwingen hem"
+        "Omdat het overdag beter vangen is",
+        "Omdat de andere vissers erom vragen"
        ],
        "answer": 0,
        "reply": "Hij volgt het woord van Jezus, ook al lijkt het zinloos."
@@ -108,7 +108,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Mannen laten een verlamde door het dak zakken. Jezus ziet hun geloof en zegt dat zijn zonden vergeven zijn."
+       "text": "Mannen laten een verlamde door het dak zakken. Jezus ziet hun geloof en zegt tegen de man dat zijn zonden vergeven zijn."
       },
       {
        "k": "text",
@@ -194,13 +194,13 @@
    "stage": "Begrip",
    "id": "boek-lukas_5_simon",
    "kind": "Waar of onwaar",
-   "q": "Na de grote vangst vindt Simon dat hij Jezus als goede visser wel verdient.",
+   "q": "Na de grote vangst vindt Simon dat hij het waard is om bij Jezus te zijn.",
    "options": [
     "Waar",
     "Onwaar"
    ],
    "answer": 1,
-   "exp": "Hij noemt zichzelf juist een zondig mens (5:8).",
+   "exp": "Hij noemt zichzelf juist een zondig mens en vraagt Jezus bij hem weg te gaan (5:8).",
    "passage": {
     "chapter": 5,
     "from": 8,
@@ -214,9 +214,9 @@
    "kind": "Denkvraag",
    "q": "Waarom is het bijzonder dat Jezus de melaatse aanraakt?",
    "options": [
-    "Alleen vissers mochten anderen aanraken",
+    "Alleen priesters mochten andere mensen aanraken",
     "Men hield zulke zieken juist op afstand",
-    "Aanraken was op alle dagen verboden"
+    "Aanraken was alleen op de sabbat verboden"
    ],
    "answer": 1,
    "exp": "Onreine mensen meed men. Jezus komt juist dichtbij (5:13).",
@@ -235,7 +235,7 @@
    "options": [
     "Hij stuurt iedereen voorgoed weg",
     "Hij trekt zich ook terug om te bidden",
-    "Hij gaat terug om te vissen"
+    "Hij kiest een vaste woonplaats"
    ],
    "answer": 1,
    "exp": "Naast genezen en leren zoekt Hij de stilte (5:16).",
@@ -260,7 +260,7 @@
     ],
     [
      "Levi",
-     "van het tolhuis naar volgen"
+     "van tollenaar tot volgeling"
     ]
    ],
    "exp": "Drie levens veranderen (vers 10, 13 en 28).",

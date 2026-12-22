@@ -1,0 +1,330 @@
+{
+ "title": "God weegt het hart",
+ "chapter": 21,
+ "book": "Spreuken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Wat God belangrijk vindt",
+   "body": "Het hoofdstuk begint en eindigt met de HEER: Hij stuurt zelfs een koning, en de overwinning is van Hem.",
+   "facts": [
+    {
+     "icon": "water",
+     "label": "Waterbeek",
+     "value": "Een boer leidde water via geulen waar hij wilde"
+    },
+    {
+     "icon": "pray",
+     "label": "Offer",
+     "value": "Een gave aan God bij het heiligdom"
+    },
+    {
+     "icon": "house",
+     "label": "Plat dak",
+     "value": "In die tijd een plek om te zitten of te slapen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-spreuken_21_context",
+   "kind": "Meerkeuze",
+   "q": "Wat kon een boer met een waterbeek of geul doen?",
+   "options": [
+    "Het water voor altijd tegenhouden",
+    "Er alleen uit drinken als het regende",
+    "Het water leiden naar de plek die hij koos"
+   ],
+   "answer": 2,
+   "exp": "Zo leidt God het hart van een koning (21:1).",
+   "passage": {
+    "chapter": 21,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Spreuken 21",
+   "scenes": [
+    {
+     "title": "Ook koningen",
+     "ref": "Spreuken 21:1-2",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De machtigste mens van het land lijkt zelf te beslissen. Toch staat er iets anders."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 21,
+        "from": 1,
+        "to": 1
+       }
+      },
+      {
+       "k": "text",
+       "text": "Ieder vindt zijn eigen weg al gauw goed, maar de HEER weegt wat er in het hart zit."
+      }
+     ]
+    },
+    {
+     "title": "Recht boven offer",
+     "ref": "Spreuken 21:3-4",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 21,
+        "from": 3,
+        "to": 3
+       }
+      },
+      {
+       "k": "text",
+       "text": "Offers waren door God zelf gegeven. Toch gaat eerlijk handelen Hem nog meer ter harte."
+      },
+      {
+       "k": "text",
+       "text": "Trotse ogen en een hoogmoedig hart worden zonde genoemd."
+      },
+      {
+       "k": "ask",
+       "q": "Wat heeft de HEER liever dan offer?",
+       "options": [
+        "Dat mensen rechtvaardig handelen",
+        "Dat mensen hun buren mijden",
+        "Dat mensen veel rijkdom verzamelen"
+       ],
+       "answer": 0,
+       "reply": "Godsdienst zonder recht is niet genoeg."
+      }
+     ]
+    },
+    {
+     "title": "Het geschrei van de arme",
+     "ref": "Spreuken 21:10-13",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een slecht mens gunt zijn naaste niets."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 21,
+        "from": 13,
+        "to": 13
+       }
+      },
+      {
+       "k": "text",
+       "text": "Wie doet alsof hij de arme niet hoort, zal later zelf roepen zonder antwoord."
+      },
+      {
+       "k": "ask",
+       "q": "Wat gebeurt er met wie zijn oren sluit voor een arme?",
+       "options": [
+        "Hij wordt rijker dan zijn buren",
+        "Hij wordt zelf niet gehoord als hij roept",
+        "Hij krijgt voortaan rust in huis"
+       ],
+       "answer": 1,
+       "reply": "Zoals hij doet, zal het hem gaan (21:13)."
+      }
+     ]
+    },
+    {
+     "title": "Vlijt en begeerte",
+     "ref": "Spreuken 21:17-26",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wie alleen voor plezier leeft, komt tekort. Plannen van een vlijtige leveren op, haast niet."
+      },
+      {
+       "k": "text",
+       "text": "Met een knipoog zegt de spreuk dat je beter op een hoek van het dak kunt wonen dan in huis met iemand die steeds ruzie zoekt."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 21,
+        "from": 25,
+        "to": 26
+       }
+      },
+      {
+       "k": "text",
+       "text": "De luiaard verlangt de hele dag, maar doet niets. De rechtvaardige geeft zonder vast te houden."
+      }
+     ]
+    },
+    {
+     "title": "Niets tegen de HEER",
+     "ref": "Spreuken 21:30-31",
+     "icon": "mountain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 21,
+        "from": 30,
+        "to": 31
+       }
+      },
+      {
+       "k": "text",
+       "text": "Een paard was toen een krachtig oorlogsmiddel. Voorbereiden mag, maar de overwinning hangt niet daarvan af."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk naar het begin en het slot. Wat hebben de koning en het paard met elkaar te maken?",
+   "passages": [
+    {
+     "chapter": 21,
+     "from": 1,
+     "to": 3
+    },
+    {
+     "chapter": 21,
+     "from": 13,
+     "to": 15
+    },
+    {
+     "chapter": 21,
+     "from": 30,
+     "to": 31
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_21_paard",
+   "kind": "Meerkeuze",
+   "q": "Wat bedoelt vers 31 met het paard en de overwinning?",
+   "options": [
+    "Met genoeg paarden wint men altijd",
+    "Paarden zijn voor gelovigen verboden",
+    "Je bereidt je voor, maar God geeft de uitkomst"
+   ],
+   "answer": 2,
+   "exp": "Eigen middelen zijn niet het laatste woord.",
+   "passage": {
+    "chapter": 21,
+    "from": 31,
+    "to": 31
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_21_eigen",
+   "kind": "Waar of onwaar",
+   "q": "Als iemand zijn weg zelf goed vindt, is daarmee volgens vers 2 alles gezegd.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "De HEER weegt de harten; Hij ziet meer dan de mens zelf.",
+   "passage": {
+    "chapter": 21,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_21_denk",
+   "kind": "Denkvraag",
+   "q": "Iemand gaat trouw naar de kerk maar behandelt personeel oneerlijk. Welk vers spreekt hem het meest aan?",
+   "options": [
+    "Dat over recht dat boven offer gaat",
+    "Dat over het paard voor de strijd",
+    "Dat over de schat in het huis van de wijze"
+   ],
+   "answer": 0,
+   "exp": "Eerlijk doen weegt voor God zwaarder dan uiterlijke gaven.",
+   "passage": {
+    "chapter": 21,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-spreuken_21_koppel",
+   "pairs": [
+    [
+     "Een koningshart",
+     "is als water in Gods hand"
+    ],
+    [
+     "Een luiaard",
+     "begeert maar werkt niet"
+    ],
+    [
+     "Mond en tong bewaren",
+     "behoedt voor narigheid"
+    ]
+   ],
+   "exp": "Vers 1, 23 en 25.",
+   "passage": {
+    "chapter": 21,
+    "from": 1,
+    "to": 25
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een lijn door de profeten",
+   "body": "Samuël zei tegen koning Saul al dat gehoorzamen beter is dan offeren. De profeten herhalen dat vaak: offers kunnen een leven vol onrecht niet bedekken.",
+   "passages": [
+    {
+     "book": "1 Samuël",
+     "chapter": 15,
+     "from": 22,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Waaraan zou jouw omgeving kunnen merken dat recht doen voor jou belangrijk is?"
+  }
+ ]
+}

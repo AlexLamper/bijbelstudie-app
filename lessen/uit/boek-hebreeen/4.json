@@ -1,0 +1,33 @@
+{"title":"Er blijft een rust over","chapter":4,"book":"Hebreeën","steps":[
+ {"t":"info","stage":"Context","title":"Meer dan een plek in een land","body":"In hoofdstuk 3 kwam het volk in de woestijn niet in Gods rust. Toen ging het om het beloofde land. De schrijver zegt nu dat die belofte nog openstaat, ook voor zijn lezers.","facts":[
+  {"icon":"bed","label":"Rust","value":"Bij God tot rust komen; denk aan Gods rust na de schepping"},
+  {"icon":"people","label":"Jozua","value":"De opvolger van Mozes, die Israël het land binnenbracht"}]},
+ {"t":"mc","stage":"Context","id":"boek-hebreeen_4_context","kind":"Meerkeuze","q":"Wie bracht Israël na Mozes het beloofde land binnen?","options":["Jozua","David","Aäron"],"answer":0,"exp":"Jozua leidde het volk het land in. Toch spreekt God later nog over een rust.","passage":{"chapter":4,"from":8,"to":9}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Hebreeën 4","scenes":[
+  {"title":"Horen en vertrouwen","ref":"Hebreeën 4:1-3","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De belofte om in Gods rust te komen geldt nog. Laat niemand achterblijven, zegt de schrijver."},
+   {"k":"verse","passage":{"chapter":4,"from":2,"to":2}},
+   {"k":"text","text":"Het volk in de woestijn hoorde goed nieuws, maar geloofde het niet. Horen alleen was niet genoeg."},
+   {"k":"ask","q":"Wat ontbrak er bij de mensen in de woestijn?","options":["Ze hadden de boodschap nooit gehoord","Ze hoorden wel, maar geloofden niet"],"answer":1,"reply":"Het woord deed hun geen goed, omdat er geen geloof bij kwam."}]},
+  {"title":"Een rust die wacht","ref":"Hebreeën 4:4-11","icon":"bed","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God rustte op de zevende dag van al zijn werk. Die rust bestaat dus al sinds de schepping."},
+   {"k":"text","text":"Lang na Jozua zegt een psalm nog: vandaag, maak je hart niet hard. Dan was met het land nog niet alles vervuld."},
+   {"k":"verse","passage":{"chapter":4,"from":9,"to":10}},
+   {"k":"text","text":"Christenen lezen verschillend wanneer die rust begint: nu al, later, of allebei. De oproep is helder: doe moeite om er binnen te komen."}]},
+  {"title":"Het woord dat doordringt","ref":"Hebreeën 4:12-13","icon":"book","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het woord van God is levend en krachtig. De schrijver vergelijkt het met een zwaard dat aan twee kanten snijdt."},
+   {"k":"verse","passage":{"chapter":4,"from":12,"to":12}},
+   {"k":"text","text":"Het komt tot diep van binnen en beoordeelt wat iemand denkt en wil. Voor God is niets verborgen."},
+   {"k":"ask","q":"Waarom vergelijkt de schrijver Gods woord met een zwaard?","options":["Omdat het tot diep in het hart doordringt","Omdat het volk ermee moet gaan vechten"],"answer":0,"reply":"Het gaat niet om een oorlog. Het woord raakt wat niemand anders ziet."}]},
+  {"title":"Kom dichterbij","ref":"Hebreeën 4:14-16","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Na die ernstige woorden volgt troost. Er is een grote hogepriester: Jezus, de Zoon van God."},
+   {"k":"text","text":"Hij begrijpt zwakheid. Hij is op elke manier beproefd zoals wij, maar zonder te zondigen."},
+   {"k":"verse","passage":{"chapter":4,"from":16,"to":16}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-hebreeen_4_volgorde","q":"Zet de redenering in de goede volgorde","items":["De belofte van rust staat nog open","Ook na Jozua spreekt God nog over vandaag","Gods woord ziet wat er in het hart leeft","Kom daarom vrijmoedig bij Gods troon"],"exp":"Belofte, bewijs, ernst en dan troost: zo bouwt de schrijver het op.","passage":{"chapter":4,"from":1,"to":16}},
+ {"t":"read","stage":"Lezen","wise":"Merk op hoe de toon verandert. Eerst is er een zwaard, daarna een troon van genade.","passages":[{"chapter":4,"from":9,"to":16}]},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_4_jozua","kind":"Denkvraag","q":"Hoe weet de schrijver dat het land niet de hele beloofde rust was?","options":["Omdat het land te klein was voor het volk","Omdat God later nog over vandaag spreekt","Omdat Mozes dat zelf in de woestijn zei"],"answer":1,"exp":"Was alles al vervuld, dan was een nieuwe uitnodiging niet nodig.","passage":{"chapter":4,"from":7,"to":8}},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_4_zonde","kind":"Waar of onwaar","q":"Jezus is beproefd zoals mensen, maar heeft niet gezondigd.","options":["Waar","Onwaar"],"answer":0,"exp":"Beide zijn belangrijk: Hij kent de beproeving en bleef zonder zonde.","passage":{"chapter":4,"from":15,"to":15}},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_4_troon","kind":"Meerkeuze","q":"Wat kunnen gelovigen bij de troon van genade vinden?","options":["Een beloning voor hun goede werk","Een lijst met nieuwe regels","Barmhartigheid en hulp op tijd"],"answer":2,"exp":"Wie komt, hoeft niet sterk te zijn. Er is genade en hulp als het nodig is.","passage":{"chapter":4,"from":16,"to":16}},
+ {"t":"match","stage":"Begrip","id":"boek-hebreeen_4_koppel","pairs":[["De zevende dag","God rust van zijn werk"],["Het woord","snijdt als een zwaard"],["De hogepriester","voelt mee met zwakheid"]],"exp":"Drie beelden die het hoofdstuk dragen.","passage":{"chapter":4,"from":4,"to":15}},
+ {"t":"info","stage":"Verdieping","title":"De zevende dag","body":"In Genesis staat dat God op de zevende dag rust van het werk dat Hij gemaakt heeft. Die dag zegent Hij. De schrijver ziet daarin een rust waar mensen in mogen delen.","passages":[{"book":"Genesis","chapter":2,"from":2,"to":3}]},
+ {"t":"reflect","stage":"Verdieping","q":"Wat maakt jou onrustig? En wat zou rust voor jou betekenen, meer dan vrij zijn?"}]}

@@ -12,7 +12,7 @@
 {"k":"text","text":"Een van hen keert om. Hij looft God luid en valt bij Jezus neer om Hem te danken. Hij is een Samaritaan."},
 {"k":"ask","q":"Wat is opvallend aan de man die terugkomt?","options":["Hij was de enige die niet genezen was","Hij was een vreemdeling, een Samaritaan","Hij was zelf priester"],"answer":1,"reply":"Jezus vraagt waar de andere negen zijn. Tegen deze man zegt Hij dat zijn geloof hem heeft gered."}]},
 {"title":"Waar is het Koninkrijk?","ref":"Lukas 17:20-25","icon":"question","place":null,"visual":"none","beats":[
-{"k":"text","text":"Farizeeën vragen wanneer het Koninkrijk van God komt. Jezus zegt dat je het niet kunt berekenen aan zichtbare tekenen. Het is al in hun midden."},
+{"k":"text","text":"Farizeeën vragen wanneer het Koninkrijk van God komt. Jezus zegt dat je het niet kunt berekenen aan zichtbare tekenen. Het is er al, vlak bij hen."},
 {"k":"text","text":"Tegen zijn leerlingen zegt Hij dat de Zoon des mensen, zo noemt Hij zichzelf, eens zal verschijnen als een bliksem die de hele hemel verlicht. Maar eerst moet Hij veel lijden."}]},
 {"title":"Niet omkijken","ref":"Lukas 17:26-37","icon":"warning","place":null,"visual":"none","beats":[
 {"k":"text","text":"In de dagen van Noach en van Lot leefden mensen gewoon door: eten, trouwen, kopen, bouwen. Toen kwam de ondergang onverwacht."},
@@ -25,4 +25,4 @@
 {"t":"mc","stage":"Begrip","id":"boek-lukas_17_denk","kind":"Denkvraag","q":"Wat zegt de knecht die alleen zijn taak doet over de houding van een leerling?","options":["God is hem niets extra verschuldigd voor gewoon gehoorzamen","Een leerling hoeft niets te doen","Werken is belangrijker dan geloven"],"answer":0,"exp":"Jezus leert bescheidenheid: doen wat gevraagd wordt is geen reden om eisen te stellen (17:10).","passage":{"chapter":17,"from":7,"to":10}},
 {"t":"match","stage":"Begrip","id":"boek-lukas_17_koppel","pairs":[["De apostelen","vragen om meer geloof"],["De farizeeën","vragen wanneer het Koninkrijk komt"],["De tien mannen","vragen om medelijden"]],"exp":"Zie vers 5, vers 20 en vers 13.","passage":{"chapter":17,"from":5,"to":20}},
 {"t":"info","stage":"Verdieping","title":"Lezen over de toekomst","body":"Over hoe en wanneer deze woorden uitkomen, denken christenen verschillend. Sommigen denken bij een deel aan de val van Jeruzalem, anderen vooral aan de wederkomst. Het verhaal van Lots vrouw staat in Genesis.","passages":[{"book":"Genesis","chapter":19,"from":26,"to":26}]},
-{"t":"reflect","stage":"Verdieping","q":"Waarvoor heb je de laatste tijd iets gekregen zonder nog terug te gaan om te bedanken?"}]}
+{"t":"reflect","stage":"Verdieping","q":"Waarvoor zou jij nog iemand willen bedanken, of God, na iets goeds dat je de laatste tijd kreeg?"}]}

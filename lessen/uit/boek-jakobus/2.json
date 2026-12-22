@@ -1,0 +1,38 @@
+{"title":"Geloof dat je kunt zien","chapter":2,"book":"Jakobus","steps":[
+ {"t":"info","stage":"Context","title":"Een bezoeker met een gouden ring","body":"Stel je een bijeenkomst voor. Er komt een rijk geklede man binnen en ook een arme in oude kleren. Waar mogen ze zitten? Zo begint Jakobus dit hoofdstuk.","facts":[
+  {"icon":"crown","label":"Koninklijke wet","value":"Heb je naaste lief als jezelf"},
+  {"icon":"people","label":"Voorbeelden","value":"Abraham en Rachab uit het Oude Testament"}]},
+ {"t":"outline","stage":"Context","title":"Het tweede deel","body":"Van luisteren en doen naar de omgang met mensen.","current":1,"parts":[
+  {"icon":"mountain","title":"Beproeving en wijsheid","range":"1","desc":"Volhouden en doen."},
+  {"icon":"people","title":"Aanzien en werken","range":"2","desc":"Arm en rijk, geloof en daden."},
+  {"icon":"warning","title":"De tong","range":"3","desc":"De macht van woorden."},
+  {"icon":"pray","title":"Ruzie, rijkdom, gebed","range":"4-5","desc":"Geduld en gebed."}]},
+ {"t":"mc","stage":"Context","id":"boek-jakobus_2_context","kind":"Meerkeuze","q":"Wat noemt Jakobus de koninklijke wet?","options":["Heb je naaste lief als jezelf","Geef de koning wat hem toekomt","Vier elk jaar de vaste feesten"],"answer":0,"exp":"Deze wet uit het Oude Testament staat bovenaan in zijn redenering.","passage":{"chapter":2,"from":8,"to":8}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jakobus 2","scenes":[
+  {"title":"De beste stoel","ref":"Jakobus 2:1-7","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De rijke krijgt een mooie plek. De arme moet blijven staan of op de grond zitten. Zo maak je jezelf tot rechter met verkeerde gedachten."},
+   {"k":"verse","passage":{"chapter":2,"from":5,"to":5}},
+   {"k":"text","text":"Jakobus vraagt: wie slepen jullie voor de rechter? Juist de rijken. Toch krijgen zij de eer."},
+   {"k":"ask","q":"Wat is er mis met de manier waarop de arme ontvangen wordt?","options":["Hij wordt minder behandeld om zijn kleren","Hij mag niet meedoen omdat hij te laat is"],"answer":0,"reply":"Het verschil zit alleen in hoe iemand eruitziet. Dat noemt Jakobus partijdig."}]},
+  {"title":"Barmhartig","ref":"Jakobus 2:8-13","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Wie de een voortrekt, breekt de wet van de liefde. Je kunt niet zeggen: ik houd me aan de rest."},
+   {"k":"text","text":"De wet is als een geheel. Wie op een punt struikelt, is overtreder."},
+   {"k":"verse","passage":{"chapter":2,"from":13,"to":13}}]},
+  {"title":"Warme woorden","ref":"Jakobus 2:14-19","icon":"food","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Iemand zegt dat hij gelooft, maar doet niets. Wat heb je daaraan?"},
+   {"k":"text","text":"Een broer of zus heeft geen kleren of eten. Jij zegt: ga in vrede en eet goed, maar je geeft niets. Dat helpt niet."},
+   {"k":"verse","passage":{"chapter":2,"from":17,"to":17}},
+   {"k":"text","text":"Alleen weten dat God bestaat is niet genoeg. Ook demonen geloven dat, en zij beven."},
+   {"k":"ask","q":"Waarom noemt Jakobus de demonen?","options":["Om te laten zien dat alleen weten niet genoeg is","Om te laten zien dat geloof niet belangrijk is"],"answer":0,"reply":"Je kunt iets voor waar houden zonder dat het je leven raakt."}]},
+  {"title":"Abraham en Rachab","ref":"Jakobus 2:20-26","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Abrahams geloof bleek toen hij Izak op het altaar legde. Geloof en daden werkten samen."},
+   {"k":"text","text":"Rachab ontving de boden en liet hen langs een andere weg gaan."},
+   {"k":"text","text":"Paulus legt de nadruk op geloof, Jakobus op daden. Hoe die twee precies samenhangen, leggen christenen verschillend uit."},
+   {"k":"verse","passage":{"chapter":2,"from":26,"to":26}}]}]},
+ {"t":"read","stage":"Lezen","wise":"Vervang in gedachten de man met de ring door iemand van nu. Wie krijgt vandaag snel de beste plek?","passages":[{"chapter":2,"from":1,"to":9},{"chapter":2,"from":14,"to":17}]},
+ {"t":"mc","stage":"Begrip","id":"boek-jakobus_2_dood","kind":"Meerkeuze","q":"Wat zegt Jakobus over geloof zonder daden?","options":["Het is nog jong en moet groeien","Het is dood, zoals een lichaam zonder geest","Het is het beste soort geloof"],"answer":1,"exp":"Hij zegt het scherp: zo'n geloof leeft niet.","passage":{"chapter":2,"from":26,"to":26}},
+ {"t":"mc","stage":"Begrip","id":"boek-jakobus_2_arm","kind":"Waar of onwaar","q":"Volgens Jakobus kunnen arme mensen rijk zijn in geloof.","options":["Waar","Onwaar"],"answer":0,"exp":"God ziet anders dan mensen die op kleding letten.","passage":{"chapter":2,"from":5,"to":5}},
+ {"t":"mc","stage":"Begrip","id":"boek-jakobus_2_hulp","kind":"Denkvraag","q":"Wat zou Jakobus willen dat je doet als iemand honger heeft?","options":["Hem vriendelijk het beste wensen","Uitleggen wat je zelf gelooft","Hem geven wat hij nodig heeft"],"answer":2,"exp":"Goede woorden zonder hulp vullen geen maag.","passage":{"chapter":2,"from":15,"to":16}},
+ {"t":"match","stage":"Begrip","id":"boek-jakobus_2_koppel","pairs":[["Man met gouden ring","krijgt een mooie plaats"],["Abraham","legt zijn zoon op het altaar"],["Rachab","helpt de boden ontkomen"]],"exp":"Een voorbeeld van hoe het niet moet en twee van geloof dat doet.","passage":{"chapter":2,"from":2,"to":25}},
+ {"t":"info","stage":"Verdieping","title":"Een oud gebod","body":"De wet van de naastenliefde staat in Leviticus 19. Een paar verzen eerder staat daar ook dat een rechter niet partijdig mag zijn, niet voor arm en niet voor rijk.","passages":[{"book":"Leviticus","chapter":19,"from":15,"to":18}]},
+ {"t":"reflect","stage":"Verdieping","q":"Waaraan zou iemand die jou goed kent kunnen zien wat je belangrijk vindt?"}]}

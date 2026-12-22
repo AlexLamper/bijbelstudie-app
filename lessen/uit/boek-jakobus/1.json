@@ -1,0 +1,37 @@
+{"title":"Horen en ook doen","chapter":1,"book":"Jakobus","steps":[
+ {"t":"info","stage":"Context","title":"Een brief vol raad","body":"Jakobus schrijft aan gelovigen die verspreid wonen. Zijn zinnen zijn kort en praktisch. Hij springt van onderwerp naar onderwerp, een beetje zoals in Spreuken.","facts":[
+  {"icon":"pen","label":"Schrijver","value":"Jakobus, volgens de traditie de broer van Jezus"},
+  {"icon":"people","label":"Eerste lezers","value":"De twaalf stammen in de verstrooiing"},
+  {"icon":"calendar","label":"Wanneer","value":"Onzeker, ergens in de eerste eeuw"},
+  {"icon":"scroll","label":"Stijl","value":"Korte, duidelijke raad over hoe je leeft"}]},
+ {"t":"outline","stage":"Context","title":"Zo is de brief opgebouwd","body":"Vier delen, elk met een eigen onderwerp.","current":0,"parts":[
+  {"icon":"mountain","title":"Beproeving en wijsheid","range":"1","desc":"Volhouden, bidden en doen."},
+  {"icon":"people","title":"Aanzien en werken","range":"2","desc":"Arm en rijk, geloof en daden."},
+  {"icon":"warning","title":"De tong","range":"3","desc":"De macht van woorden."},
+  {"icon":"pray","title":"Ruzie, rijkdom, gebed","range":"4-5","desc":"Conflicten, geduld en gebed."}]},
+ {"t":"mc","stage":"Context","id":"boek-jakobus_1_context","kind":"Meerkeuze","q":"Hoe schrijft Jakobus vooral?","options":["In lange verhalen over zijn reizen","In korte, praktische raad over het leven","In liederen om bij een feest te zingen"],"answer":1,"exp":"Jakobus gaat steeds over wat iemand doet en zegt.","passage":{"chapter":1,"from":19,"to":22}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jakobus 1","scenes":[
+  {"title":"Als het moeilijk is","ref":"Jakobus 1:1-8","icon":"mountain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Na een korte groet begint Jakobus verrassend: wees blij als je allerlei beproevingen meemaakt."},
+   {"k":"text","text":"Niet de pijn zelf is mooi. Beproefd geloof leert volhouden, en zo groeit een mens."},
+   {"k":"text","text":"Mis je wijsheid, vraag het God. Hij geeft gul en maakt geen verwijten. Vraag dan met vertrouwen, niet als een golf die heen en weer gaat."},
+   {"k":"ask","q":"Wat kun je volgens Jakobus doen als je wijsheid mist?","options":["Het aan God vragen","Wachten tot je ouder bent"],"answer":0,"reply":"God geeft graag. Niemand hoeft zich te schamen om te vragen."}]},
+  {"title":"Laag en hoog","ref":"Jakobus 1:9-18","icon":"grain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De arme mag trots zijn op zijn hoge plaats bij God. De rijke moet bedenken dat hij vergaat als een bloem in de hete zon."},
+   {"k":"text","text":"Geef God niet de schuld van verleiding. God verleidt niemand. Eigen verlangen trekt een mens mee, en dat loopt uit op zonde en dood."},
+   {"k":"verse","passage":{"chapter":1,"from":17,"to":17}},
+   {"k":"ask","q":"Wat komt er volgens Jakobus van God?","options":["Goede en volmaakte gaven","De verleiding om kwaad te doen"],"answer":0,"reply":"Van God komt het goede. Hij verandert niet."}]},
+  {"title":"Snel horen, traag spreken","ref":"Jakobus 1:19-21","icon":"question","place":null,"visual":"none","beats":[
+   {"k":"verse","passage":{"chapter":1,"from":19,"to":19}},
+   {"k":"text","text":"Een boze man doet niet wat God wil. Leg het kwade af en ontvang rustig het woord dat in je geplant is."}]},
+  {"title":"De spiegel","ref":"Jakobus 1:22-27","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Alleen horen is jezelf voor de gek houden. Het is als even in de spiegel kijken, weglopen en vergeten hoe je eruitzag."},
+   {"k":"verse","passage":{"chapter":1,"from":25,"to":25}},
+   {"k":"text","text":"Echte godsdienst zie je in daden: omzien naar wezen en weduwen in nood en niet meegaan in het kwaad van de wereld."}]}]},
+ {"t":"read","stage":"Lezen","wise":"Bij het stuk over de spiegel: wat doet de ene persoon wel en de andere niet?","passages":[{"chapter":1,"from":19,"to":27}]},
+ {"t":"mc","stage":"Begrip","id":"boek-jakobus_1_volhouden","kind":"Meerkeuze","q":"Waarom kan iemand in beproeving toch reden tot blijdschap hebben?","options":["Omdat het geloof daardoor leert volhouden","Omdat moeite altijd snel voorbij is","Omdat anderen dan medelijden krijgen"],"answer":0,"exp":"Jakobus kijkt naar wat er groeit, niet naar de moeite zelf.","passage":{"chapter":1,"from":2,"to":4}},
+ {"t":"mc","stage":"Begrip","id":"boek-jakobus_1_verleiding","kind":"Waar of onwaar","q":"Volgens Jakobus is het God die mensen tot kwaad verleidt.","options":["Waar","Onwaar"],"answer":1,"exp":"God verleidt niemand. Hij wijst op het eigen verlangen.","passage":{"chapter":1,"from":13,"to":14}},
+ {"t":"mc","stage":"Begrip","id":"boek-jakobus_1_spiegel","kind":"Denkvraag","q":"Wat wil Jakobus met het beeld van de spiegel zeggen?","options":["Dat je niet te veel met je uiterlijk bezig moet zijn","Dat je eerst jezelf moet kennen voor je leest","Dat horen weinig uithaalt als je er niets mee doet"],"answer":2,"exp":"Wie kijkt en meteen vergeet, verandert niet. Het gaat om doen.","passage":{"chapter":1,"from":22,"to":24}},
+ {"t":"match","stage":"Begrip","id":"boek-jakobus_1_koppel","pairs":[["Golf van de zee","iemand die twijfelt"],["Bloem van het gras","de rijke die voorbijgaat"],["Man voor de spiegel","hoort, maar doet niet"]],"exp":"Jakobus gebruikt beelden die je meteen voor je ziet.","passage":{"chapter":1,"from":6,"to":24}},
+ {"t":"info","stage":"Verdieping","title":"Weduwen en wezen","body":"Een vrouw zonder man en een kind zonder ouders hadden in die tijd weinig bescherming. Al in de wet van Mozes komt God voor hen op.","passages":[{"book":"Exodus","chapter":22,"from":22,"to":23}]},
+ {"t":"reflect","stage":"Verdieping","q":"Snel horen en traag spreken: in welk gesprek zou dat deze week verschil maken?"}]}

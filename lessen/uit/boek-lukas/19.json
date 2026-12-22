@@ -6,7 +6,7 @@
 {"title":"Een man in een boom","ref":"Lukas 19:1-10","icon":"search","place":"Jericho","visual":"photo","beats":[
 {"k":"text","text":"Zacheüs wil Jezus zien, maar hij is klein en er staat een menigte. Hij rent vooruit en klimt in een vijgenboom."},
 {"k":"text","text":"Jezus kijkt omhoog, noemt hem bij zijn naam en zegt dat Hij vandaag in zijn huis moet zijn. Zacheüs ontvangt Hem blij. De mensen mopperen."},
-{"k":"text","text":"Zacheüs belooft de helft van zijn bezit aan de armen te geven. Wie hij heeft opgelicht, krijgt vier keer zoveel terug. Jezus zegt dat er redding in dit huis is gekomen."},
+{"k":"text","text":"Zacheüs belooft de helft van zijn bezit aan de armen te geven. Heeft hij iemand te veel laten betalen, dan krijgt die het vier keer terug. Jezus zegt dat er redding in dit huis is gekomen."},
 {"k":"ask","q":"Waaraan zie je dat er bij Zacheüs iets verandert?","options":["Hij geeft weg en maakt onrecht goed","Hij klimt nog hoger in de boom","Hij verhuist naar Jeruzalem"],"answer":0,"reply":"Jezus is gekomen om te zoeken en te redden wat verloren is."}]},
 {"title":"Werken tot de heer terugkomt","ref":"Lukas 19:11-27","icon":"crown","place":null,"visual":"none","beats":[
 {"k":"text","text":"Mensen denken dat Gods Koninkrijk meteen zal verschijnen. Jezus vertelt over een edelman die ver weg gaat om koning te worden. Tien dienaren krijgen elk geld om mee te werken."},
@@ -18,7 +18,7 @@
 {"k":"text","text":"Enkele farizeeën willen dat Jezus hen laat zwijgen. Hij zegt: als zij zwijgen, zullen de stenen roepen."}]},
 {"title":"Tranen en tempel","ref":"Lukas 19:41-48","icon":"house","place":"Jeruzalem","visual":"photo","beats":[
 {"k":"text","text":"Als Jezus de stad ziet, huilt Hij. Zij ziet niet wat vrede brengt. Er zullen dagen komen dat vijanden haar omsingelen en verwoesten."},
-{"k":"text","text":"In de tempel jaagt Hij de handelaars weg: het is een huis van gebed. Daarna geeft Hij daar elke dag les. De leiders willen Hem doden, maar het volk luistert graag."}]}]},
+{"k":"text","text":"In de tempel jaagt Hij de handelaars weg, want het moet een huis van gebed zijn. Daarna geeft Hij daar elke dag les. De leiders willen Hem doden, maar het volk luistert graag."}]}]},
 {"t":"map","stage":"Verhaallijn","title":"De laatste kilometers","focus":["Jericho","Olijfberg","Jeruzalem"],"notes":{"Jericho":"Hier klimt Zacheüs in de boom (19:1-4).","Olijfberg":"Hier begint de tocht op het veulen (19:29-37).","Jeruzalem":"Hier huilt Jezus om de stad en leert Hij in de tempel (19:41-47)."},"tasks":[{"q":"Waar ontmoette Jezus Zacheüs?","place":"Jericho","exp":"Jezus trok door Jericho (19:1)."},{"q":"Bij welke berg haalden de leerlingen het veulen op?","place":"Olijfberg","exp":"Dat was bij de Olijfberg (19:29-30)."}]},
 {"t":"read","stage":"Lezen","wise":"Let op het verschil: wat roept de menigte, en wat doet Jezus als Hij de stad ziet?","passages":[{"chapter":19,"from":36,"to":44}]},
 {"t":"mc","stage":"Begrip","id":"boek-lukas_19_huil","kind":"Meerkeuze","q":"Waarom huilt Jezus over Jeruzalem?","options":["De weg was te zwaar","De leerlingen lieten Hem alleen","De stad ziet niet wat haar vrede brengt"],"answer":2,"exp":"Jezus ziet aankomen wat de stad te wachten staat (19:42-44).","passage":{"chapter":19,"from":41,"to":44}},
@@ -26,4 +26,4 @@
 {"t":"mc","stage":"Begrip","id":"boek-lukas_19_dienaar","kind":"Denkvraag","q":"Wat gaat er mis bij de dienaar die het geld in een doek bewaarde?","options":["Hij deed er uit angst niets mee","Hij gaf het aan de armen","Hij verloor het bij het handelen"],"answer":0,"exp":"Hij had de opdracht om ermee te werken, maar borg het op omdat hij bang was (19:20-23).","passage":{"chapter":19,"from":20,"to":23}},
 {"t":"match","stage":"Begrip","id":"boek-lukas_19_koppel","pairs":[["Zacheüs","klimt in een boom"],["De bange dienaar","bewaart het geld in een doek"],["De leiders","zoeken een manier om Jezus te doden"]],"exp":"Zie vers 4, vers 20 en vers 47.","passage":{"chapter":19,"from":4,"to":47}},
 {"t":"info","stage":"Verdieping","title":"Een koning op een veulen","body":"De profeet Zacharia sprak over een koning die nederig op een jonge ezel komt. Andere evangeliën halen die woorden aan bij deze intocht. Jezus komt niet op een strijdpaard.","passages":[{"book":"Zacharia","chapter":9,"from":9,"to":9},{"book":"Mattheüs","chapter":21,"from":4,"to":5}]},
-{"t":"reflect","stage":"Verdieping","q":"Jezus riep Zacheüs bij zijn naam. Hoe is het voor jou om gezien te worden terwijl je op afstand wilt blijven kijken?"}]}
+{"t":"reflect","stage":"Verdieping","q":"Jezus ziet Zacheüs in de boom en noemt hem bij zijn naam. Wat doet het met jou als iemand jou echt opmerkt?"}]}

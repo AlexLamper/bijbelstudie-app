@@ -1,0 +1,36 @@
+{"title":"Vrij om lief te hebben","chapter":5,"book":"Galaten","steps":[
+{"t":"info","stage":"Context","title":"Kinderen van de vrije","body":"Hoofdstuk 4 eindigde met: wij zijn vrij. Nu komt de vraag wat je met die vrijheid doet. Paulus waarschuwt twee kanten op: niet terug onder dwang, en niet zomaar je gang gaan.","facts":[
+{"icon":"road","label":"Juk","value":"Balk op de nek van een trekdier, beeld voor dwang"},
+{"icon":"grain","label":"Zuurdesem","value":"Een beetje oud deeg dat al het deeg laat rijzen"}]},
+{"t":"outline","stage":"Context","title":"Het derde deel","body":"Van leer naar leven.","current":2,"parts":[
+{"icon":"people","title":"Geen ander evangelie","range":"1-2","desc":"Waar de boodschap van Paulus vandaan komt"},
+{"icon":"scroll","title":"Geloof en wet","range":"3-4","desc":"Abraham, de belofte en de taak van de wet"},
+{"icon":"dove","title":"Vrijheid","range":"5-6","desc":"Hoe een vrij mens leeft door de Geest"}]},
+{"t":"mc","stage":"Context","id":"boek-galaten_5_context","kind":"Meerkeuze","q":"Wat doet een beetje zuurdesem?","options":["Het werkt door in het hele deeg","Het houdt het deeg lang vers","Het blijft apart liggen"],"answer":0,"exp":"Paulus gebruikt dat voor een idee dat zich verspreidt.","passage":{"chapter":5,"from":9,"to":9}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Galaten 5","scenes":[
+{"title":"Blijf staan","ref":"Galaten 5:1-12","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Christus heeft vrijgemaakt. Laat je dus niet weer een juk opleggen."},
+{"k":"text","text":"Wie zich laat besnijden om zo voor God in orde te zijn, moet dan ook de hele wet doen."},
+{"k":"verse","passage":{"chapter":5,"from":6,"to":6}},
+{"k":"text","text":"Ze liepen zo goed. Iemand heeft hen van de baan geduwd. Over die mensen is Paulus erg scherp."},
+{"k":"ask","q":"Wat telt volgens Paulus in Christus Jezus?","options":["Wel of niet besneden zijn","Geloof dat werkt door liefde"],"answer":1,"reply":"Het uiterlijke teken beslist niet."}]},
+{"title":"Dien elkaar","ref":"Galaten 5:13-15","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"Jullie zijn geroepen tot vrijheid. Maar gebruik die niet als smoes om aan jezelf toe te geven. Dien elkaar uit liefde."},
+{"k":"verse","passage":{"chapter":5,"from":14,"to":14}},
+{"k":"text","text":"Wie elkaar bijt als dieren, houdt aan het eind niets over."},
+{"k":"ask","q":"Waarvoor moet de vrijheid volgens Paulus gebruikt worden?","options":["Om elkaar uit liefde te dienen","Om je eigen zin te doen"],"answer":0,"reply":"Vrij zijn is hier: vrij om er voor een ander te zijn."}]},
+{"title":"Twee krachten","ref":"Galaten 5:16-21","icon":"road","place":null,"visual":"none","beats":[
+{"k":"text","text":"Paulus zet de Geest tegenover het vlees: de neiging van de mens om zonder God voor zichzelf te leven. Die twee trekken tegen elkaar in."},
+{"k":"text","text":"Hij noemt wat daaruit komt, zoals ontrouw in seks, afgoderij, ruzie, jaloezie, woede en dronkenschap."},
+{"k":"text","text":"Wie zo blijft leven, zegt hij, krijgt geen deel aan het Koninkrijk van God."}]},
+{"title":"De vrucht","ref":"Galaten 5:22-26","icon":"grain","place":null,"visual":"none","beats":[
+{"k":"text","text":"Daartegenover staat de vrucht van de Geest. Een vrucht groeit; je plakt haar er niet op."},
+{"k":"verse","passage":{"chapter":5,"from":22,"to":23}},
+{"k":"text","text":"Wie door de Geest leeft, mag ook in de pas van de Geest lopen. Niet opscheppen, uitdagen of jaloers zijn."}]}]},
+{"t":"read","stage":"Lezen","wise":"Vergelijk de twee rijtjes. In welk rijtje gaat het vooral om hoe mensen met elkaar omgaan?","passages":[{"chapter":5,"from":13,"to":26}]},
+{"t":"mc","stage":"Begrip","id":"boek-galaten_5_wet","kind":"Meerkeuze","q":"In welke opdracht wordt de hele wet vervuld?","options":["Je naaste liefhebben als jezelf","Alle feestdagen goed houden","Nooit meer met anderen eten"],"answer":0,"exp":"Paulus haalt een regel uit de wet zelf aan.","passage":{"chapter":5,"from":14,"to":14}},
+{"t":"mc","stage":"Begrip","id":"boek-galaten_5_vrij","kind":"Waar of onwaar","q":"Volgens Paulus betekent vrijheid dat het niet uitmaakt hoe je leeft.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij waarschuwt juist voor dat misverstand.","passage":{"chapter":5,"from":13,"to":21}},
+{"t":"mc","stage":"Begrip","id":"boek-galaten_5_vrucht","kind":"Denkvraag","q":"Waarom past het woord vrucht bij liefde, vrede en geduld?","options":["Omdat je ze kunt kopen op de markt","Omdat ze groeien vanuit de Geest","Omdat ze maar een seizoen goed blijven"],"answer":1,"exp":"Vrucht komt voort uit leven. Zo komen deze eigenschappen uit de Geest.","passage":{"chapter":5,"from":22,"to":25}},
+{"t":"match","stage":"Begrip","id":"boek-galaten_5_koppel","pairs":[["Juk","beeld voor slavernij"],["Zuurdesem","een klein begin werkt ver door"],["Bijten en verslinden","zo gaan ruziemakers ten onder"]],"exp":"Zie vers 1, 9 en 15.","passage":{"chapter":5,"from":1,"to":15}},
+{"t":"info","stage":"Verdieping","title":"Een oud gebod","body":"De zin over je naaste liefhebben staat al in de wet van Mozes. Jezus noemt het een van de twee grootste geboden. Paulus laat zien dat vrijheid en dit gebod bij elkaar horen.","passages":[{"book":"Mattheüs","chapter":22,"from":37,"to":40}]},
+{"t":"reflect","stage":"Verdieping","q":"Kies een deel van de vrucht van de Geest. Waar zou jij dat deze week graag zien groeien?"}]}

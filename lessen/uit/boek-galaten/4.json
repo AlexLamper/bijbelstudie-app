@@ -1,0 +1,33 @@
+{"title":"Van knecht tot kind","chapter":4,"book":"Galaten","steps":[
+{"t":"info","stage":"Context","title":"De erfgenaam","body":"Hoofdstuk 3 eindigde met erfgenamen. Paulus werkt dat beeld uit. Een klein kind bezit later alles, maar heeft nu nog niets te zeggen.","facts":[
+{"icon":"crown","label":"Erfgenaam","value":"Wie later het bezit van de vader krijgt"},
+{"icon":"people","label":"Voogd","value":"Iemand die voor een kind beslist tot het volwassen is"}]},
+{"t":"mc","stage":"Context","id":"boek-galaten_4_context","kind":"Meerkeuze","q":"Waarom lijkt een kleine erfgenaam volgens Paulus op een knecht?","options":["Hij moet zwaar werk op het land doen","Hij staat onder toezicht en beslist nog niets","Hij krijgt nooit iets van zijn vader"],"answer":1,"exp":"Alles is van hem, maar de tijd is nog niet aangebroken.","passage":{"chapter":4,"from":1,"to":2}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Galaten 4","scenes":[
+{"title":"Toen de tijd vol was","ref":"Galaten 4:1-7","icon":"family","place":null,"visual":"none","beats":[
+{"k":"text","text":"Zo waren ook wij eerst niet vrij. Toen het de juiste tijd was, stuurde God zijn Zoon, geboren uit een vrouw, onder de wet."},
+{"k":"text","text":"Hij kwam om mensen vrij te kopen, zodat zij als kinderen worden aangenomen."},
+{"k":"verse","passage":{"chapter":4,"from":6,"to":7}},
+{"k":"text","text":"Abba betekent vader. Een kind mag zo vertrouwd spreken."}]},
+{"title":"Waarom terug","ref":"Galaten 4:8-11","icon":"road","place":null,"visual":"none","beats":[
+{"k":"text","text":"Vroeger dienden de Galaten goden die geen goden zijn. Nu kennen zij God, of beter: God kent hen."},
+{"k":"text","text":"Toch willen zij terug naar zwakke regels, zoals het houden van speciale dagen en tijden. Paulus vreest dat zijn werk voor niets was."},
+{"k":"ask","q":"Wat maakt Paulus bezorgd?","options":["Dat zij zich weer laten binden","Dat zij te weinig feesten vieren"],"answer":0,"reply":"Een kind dat weer als knecht gaat leven, gaat achteruit."}]},
+{"title":"Vroeger zo warm","ref":"Galaten 4:12-20","icon":"heart","place":"Galatië","visual":"none","beats":[
+{"k":"text","text":"Paulus wordt persoonlijk. Toen hij ziek of zwak bij hen kwam, keken zij niet op hem neer. Ze hadden alles voor hem over."},
+{"k":"text","text":"Ben ik nu jullie vijand omdat ik de waarheid zeg?"},
+{"k":"verse","passage":{"chapter":4,"from":19,"to":19}},
+{"k":"text","text":"Hij voelt zich als een moeder die opnieuw weeën heeft, tot Christus in hen zichtbaar wordt."}]},
+{"title":"Twee moeders","ref":"Galaten 4:21-31","icon":"people","place":"Berg Sinaï","visual":"none","beats":[
+{"k":"text","text":"Abraham had twee zonen: een van de slavin Hagar en een van de vrije vrouw Sara, die de belofte had gekregen."},
+{"k":"text","text":"Paulus gebruikt hen als beeld voor twee verbonden. Hagar staat voor de berg Sinaï en slavernij. De andere lijn staat voor vrijheid."},
+{"k":"text","text":"Izak werd door een belofte geboren. Zo zijn ook de gelovigen kinderen van de belofte."},
+{"k":"ask","q":"Tot welke lijn horen de gelovigen volgens Paulus?","options":["Tot die van de slavin","Tot die van de vrije vrouw"],"answer":1,"reply":"Zij zijn kinderen van de belofte, en dus vrij."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-galaten_4_volgorde","q":"Zet het betoog in de goede volgorde","items":["Een kind staat nog onder voogden","God stuurt zijn Zoon en maakt kinderen","Waarom zou je weer knecht worden?","Twee zonen als beeld voor slaaf en vrij"],"exp":"Paulus gaat van het beeld van het kind naar vrijheid.","passage":{"chapter":4,"from":1,"to":31}},
+{"t":"read","stage":"Lezen","wise":"In vers 12 tot 20 klinkt een ander soort Paulus. Let op de woorden die uit zorg en genegenheid komen.","passages":[{"chapter":4,"from":4,"to":7},{"chapter":4,"from":12,"to":20}]},
+{"t":"mc","stage":"Begrip","id":"boek-galaten_4_zoon","kind":"Meerkeuze","q":"Met welk doel stuurde God zijn Zoon, volgens dit hoofdstuk?","options":["Om nog meer regels te brengen","Om mensen als kinderen aan te nemen","Om de Galaten naar Jeruzalem te halen"],"answer":1,"exp":"Van knecht naar kind: dat is de beweging.","passage":{"chapter":4,"from":4,"to":5}},
+{"t":"mc","stage":"Begrip","id":"boek-galaten_4_vijand","kind":"Waar of onwaar","q":"De Galaten hadden Paulus bij zijn eerste bezoek met afkeer weggestuurd.","options":["Waar","Onwaar"],"answer":1,"exp":"Zij ontvingen hem juist heel hartelijk.","passage":{"chapter":4,"from":13,"to":15}},
+{"t":"mc","stage":"Begrip","id":"boek-galaten_4_beeld","kind":"Denkvraag","q":"Wat wil Paulus bereiken met het verhaal over de twee zonen?","options":["Dat de lezers kiezen voor de vrijheid","Dat de lezers minder kinderen krijgen","Dat de lezers op de berg Sinaï gaan wonen"],"answer":0,"exp":"Het is beeldspraak die uitloopt op: wij zijn kinderen van de vrije.","passage":{"chapter":4,"from":28,"to":31}},
+{"t":"match","stage":"Begrip","id":"boek-galaten_4_koppel","pairs":[["De slavin Hagar","beeld van slavernij"],["Izak","geboren door een belofte"],["De Geest van de Zoon","roept: Abba, Vader"]],"exp":"Zie vers 6, 24 en 28.","passage":{"chapter":4,"from":6,"to":28}},
+{"t":"info","stage":"Verdieping","title":"Sara en Hagar","body":"Het verhaal staat in Genesis. Sara kreeg lang geen kind, en Hagar, haar slavin, kreeg Ismaël. Later werd Izak geboren. Paulus leest dit verhaal als een beeld, naast wat er toen gebeurde.","passages":[{"book":"Genesis","chapter":21,"from":1,"to":3}]},
+{"t":"reflect","stage":"Verdieping","q":"Een knecht werkt om te mogen blijven, een kind hoort er al bij. Waar merk je dat verschil in je eigen leven?"}]}

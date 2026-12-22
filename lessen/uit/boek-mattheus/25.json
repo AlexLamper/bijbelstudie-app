@@ -101,8 +101,8 @@
        "k": "ask",
        "q": "Waarom deed de derde knecht niets met het geld?",
        "options": [
-        "Hij was ziek",
-        "Hij had het niet gekregen",
+        "Hij vond het bedrag te klein",
+        "Hij wilde het zelf houden",
         "Hij was bang"
        ],
        "answer": 2,
@@ -139,7 +139,7 @@
       },
       {
        "k": "text",
-       "text": "De andere groep liet die zorg na. Jezus spreekt ernstig over een eeuwige scheiding."
+       "text": "De andere groep liet die zorg na. Voor hen loopt het ernstig af: Jezus spreekt over eeuwige straf, tegenover eeuwig leven voor de rechtvaardigen."
       }
      ]
     }
@@ -201,8 +201,8 @@
    "q": "Voor wie zorg je volgens Jezus eigenlijk als je iemand in nood helpt?",
    "options": [
     "Voor Hemzelf",
-    "Voor je eigen naam",
-    "Voor de machtigen"
+    "Voor de leiders in de tempel",
+    "Voor je eigen beloning"
    ],
    "answer": 0,
    "exp": "Wat je aan de minste doet, rekent Jezus als aan Hem gedaan (25:40).",
@@ -245,7 +245,7 @@
      "uit angst niets doen"
     ],
     [
-     "Water geven",
+     "Te drinken geven",
      "zorgen voor iemand in nood"
     ]
    ],

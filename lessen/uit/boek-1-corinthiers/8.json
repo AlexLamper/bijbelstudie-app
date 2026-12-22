@@ -1,0 +1,300 @@
+{
+ "title": "Kennis of liefde",
+ "chapter": 8,
+ "book": "1 Korinthe",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Vlees van het altaar",
+   "body": "In Korinthe werd in tempels vlees geofferd aan afgoden. Dat vlees kwam ook op tafel. Mag een christen het eten? De gemeente was het niet eens.",
+   "facts": [
+    {
+     "icon": "food",
+     "label": "Offervlees",
+     "value": "Vlees van een dier dat aan een afgod was geofferd"
+    },
+    {
+     "icon": "search",
+     "label": "Kennis",
+     "value": "Weten dat een afgod in werkelijkheid niets is"
+    },
+    {
+     "icon": "heart",
+     "label": "Geweten",
+     "value": "Het innerlijke besef van goed en kwaad"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-corinthiers_8_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom was offervlees een probleem?",
+   "options": [
+    "Het was eerst aan een afgod aangeboden",
+    "Het was in die stad streng verboden",
+    "Het was alleen voor soldaten bestemd"
+   ],
+   "answer": 0,
+   "exp": "Daarom vroegen sommigen zich af of eten meedoen was.",
+   "passage": {
+    "chapter": 8,
+    "from": 1,
+    "to": 7
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door 1 Korinthe 8",
+   "scenes": [
+    {
+     "title": "Kennis blaast op",
+     "ref": "1 Korinthe 8:1-3",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wij hebben allemaal kennis, schrijft Paulus, misschien als echo van de lezers. Maar kennis alleen maakt opgeblazen."
+      },
+      {
+       "k": "text",
+       "text": "Liefde bouwt op."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 8,
+        "from": 2,
+        "to": 3
+       }
+      }
+     ]
+    },
+    {
+     "title": "Eén God, één Heer",
+     "ref": "1 Korinthe 8:4-6",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een afgod is niets, en er is maar één God."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 8,
+        "from": 6,
+        "to": 6
+       }
+      },
+      {
+       "k": "text",
+       "text": "Er worden veel goden en heren genoemd, maar voor gelovigen is er één Vader en één Heer, Jezus Christus."
+      },
+      {
+       "k": "ask",
+       "q": "Wat weten de gelovigen over de afgoden?",
+       "options": [
+        "Er is in werkelijkheid maar één God",
+        "Zij zijn even machtig als God zelf",
+        "Zij wonen alleen in de stad Korinthe"
+       ],
+       "answer": 0,
+       "reply": "Op die kennis beriepen de vrije eters zich."
+      }
+     ]
+    },
+    {
+     "title": "Niet ieder voelt het zo",
+     "ref": "1 Korinthe 8:7-8",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Niet iedereen heeft die kennis. Sommigen waren aan afgoden gewend. Eten zij, dan voelt het voor hen als eredienst, en hun geweten raakt besmet."
+      },
+      {
+       "k": "text",
+       "text": "Eten brengt ons niet dichter bij God. Je wordt er niet beter of slechter van."
+      }
+     ]
+    },
+    {
+     "title": "Denk aan je broeder",
+     "ref": "1 Korinthe 8:9-13",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Pas op dat jouw vrijheid een ander niet laat struikelen. Ziet een zwakke jou aan tafel in een afgodstempel, dan durft hij misschien mee, tegen zijn geweten in."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 8,
+        "from": 11,
+        "to": 12
+       }
+      },
+      {
+       "k": "text",
+       "text": "Paulus zegt: dan eet ik liever nooit meer vlees."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet Paulus als zijn eten een broeder ten val brengt?",
+       "options": [
+        "Dan legt hij nog eens zijn gelijk uit",
+        "Dan laat hij het liever staan",
+        "Dan eet hij het alleen nog overdag"
+       ],
+       "answer": 1,
+       "reply": "De broeder is belangrijker dan zijn recht."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-1-corinthiers_8_volgorde",
+   "q": "Zet de stappen van Paulus in de goede volgorde",
+   "items": [
+    "Kennis alleen maakt opgeblazen",
+    "Er is maar één God",
+    "Niet ieder geweten ziet dat al zo",
+    "Vrijheid mag een ander niet laten vallen"
+   ],
+   "exp": "Paulus geeft de kenners gelijk over God, maar niet over hun houding.",
+   "passage": {
+    "chapter": 8,
+    "from": 1,
+    "to": 13
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek wie er risico loopt: degene die eet of degene die toekijkt?",
+   "passages": [
+    {
+     "chapter": 8,
+     "from": 7,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_8_liefde",
+   "kind": "Meerkeuze",
+   "q": "Wat ontbreekt er volgens Paulus als iemand alleen op kennis let?",
+   "options": [
+    "Geld om vlees te kunnen kopen",
+    "Toestemming van de overheid",
+    "Liefde die de ander opbouwt"
+   ],
+   "answer": 2,
+   "exp": "Kennis zonder liefde maakt trots.",
+   "passage": {
+    "chapter": 8,
+    "from": 1,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_8_zwak",
+   "kind": "Meerkeuze",
+   "q": "Waarom kan offervlees voor sommigen kwaad doen?",
+   "options": [
+    "Voor hen voelt het als meedoen met de afgod",
+    "Het vlees was vaak bedorven en ongezond",
+    "Zij mochten van Paulus niets meer eten"
+   ],
+   "answer": 0,
+   "exp": "Zij handelen dan tegen hun geweten in.",
+   "passage": {
+    "chapter": 8,
+    "from": 7,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_8_nader",
+   "kind": "Waar of onwaar",
+   "q": "Volgens Paulus brengt het eten van vlees een mens dichter bij God.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Eten maakt ons niet aangenamer voor God.",
+   "passage": {
+    "chapter": 8,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_8_koppel",
+   "pairs": [
+    [
+     "Kennis",
+     "maakt opgeblazen"
+    ],
+    [
+     "Liefde",
+     "bouwt op"
+    ],
+    [
+     "Een afgod",
+     "is niets in de wereld"
+    ]
+   ],
+   "exp": "Zie de verzen 1 en 4.",
+   "passage": {
+    "chapter": 8,
+    "from": 1,
+    "to": 4
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een oude belijdenis",
+   "body": "Dat er één God is, leerde Israël al. In Deuteronomium klinkt: de HEER onze God is één. Paulus noemt in dezelfde adem de Vader en de Heer Jezus Christus.",
+   "passages": [
+    {
+     "book": "Deuteronomium",
+     "chapter": 6,
+     "from": 4,
+     "to": 4
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Heb jij weleens gelijk gehad en toch iemand beschadigd? Wat zou je nu anders doen?"
+  }
+ ]
+}

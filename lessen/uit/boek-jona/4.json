@@ -1,0 +1,356 @@
+{
+ "title": "Boos om genade",
+ "chapter": 4,
+ "book": "Jona",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het slot met een vraag",
+   "body": "Je zou denken dat de profeet blij is. Maar Jona is woedend. Nu pas vertelt hij waarom hij in het begin vluchtte.",
+   "facts": [
+    {
+     "icon": "heart",
+     "label": "Genadig",
+     "value": "God wil graag vergeven"
+    },
+    {
+     "icon": "house",
+     "label": "Wonderboom",
+     "value": "Een plant die snel schaduw geeft"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Waar ben je in het boek?",
+   "body": "Dit is het laatste deel.",
+   "current": 3,
+   "parts": [
+    {
+     "icon": "road",
+     "title": "De vlucht",
+     "range": "1",
+     "desc": "Jona vlucht en komt in een storm terecht."
+    },
+    {
+     "icon": "pray",
+     "title": "Het gebed",
+     "range": "2",
+     "desc": "Jona bidt in de vis."
+    },
+    {
+     "icon": "crowd",
+     "title": "Ninevé",
+     "range": "3",
+     "desc": "Jona spreekt en de stad keert om."
+    },
+    {
+     "icon": "question",
+     "title": "De boze profeet",
+     "range": "4",
+     "desc": "Jona is boos en God stelt een vraag."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Hoe reageert Jona als de stad gespaard wordt?",
+   "exp": "Vers 1: het verdroot hem en zijn toorn ontstak.",
+   "options": [
+    "Hij is dankbaar en blij",
+    "Hij wordt erg boos",
+    "Hij gaat rustig naar huis"
+   ],
+   "answer": 1,
+   "id": "boek-jona_4_mc1",
+   "passage": {
+    "chapter": 4,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Jona 4",
+   "scenes": [
+    {
+     "title": "De echte reden",
+     "ref": "Jona 4:1-4",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jona klaagt tegen God. Daarom vluchtte hij naar Tarsis, zegt hij."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 4,
+        "from": 2,
+        "to": 2
+       }
+      },
+      {
+       "k": "text",
+       "text": "Hij wist dat God genadig is, geduldig en vol liefde. Jona wil liever sterven. God vraagt: is het terecht dat je zo boos bent?"
+      },
+      {
+       "k": "ask",
+       "q": "Waarom vluchtte Jona?",
+       "options": [
+        "Hij was bang voor de zee",
+        "Hij kende de weg niet",
+        "Hij wist dat God kon vergeven"
+       ],
+       "answer": 2,
+       "reply": "Hij gunde Ninevé die genade niet."
+      }
+     ]
+    },
+    {
+     "title": "Wachten buiten de stad",
+     "ref": "Jona 4:5-6",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jona gaat ten oosten van de stad zitten, onder een afdak, om te zien wat er gebeurt."
+      },
+      {
+       "k": "text",
+       "text": "God laat een wonderboom opschieten die hem schaduw geeft. Jona is er heel blij mee."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 4,
+        "from": 6,
+        "to": 6
+       }
+      }
+     ]
+    },
+    {
+     "title": "De worm en de wind",
+     "ref": "Jona 4:7-9",
+     "icon": "desert",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De volgende dag steekt een worm de plant, en hij verdort. Dan komt een hete oostenwind en de zon."
+      },
+      {
+       "k": "text",
+       "text": "Jona raakt uitgeput en wil weer sterven. Hij vindt zijn boosheid om de plant terecht."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 4,
+        "from": 9,
+        "to": 9
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waarover is Jona nu boos?",
+       "options": [
+        "Over de plant die verdord is",
+        "Over de koning van Ninevé",
+        "Over de zeelieden op het schip"
+       ],
+       "answer": 0,
+       "reply": "Een plant raakt hem diep."
+      }
+     ]
+    },
+    {
+     "title": "Gods vraag",
+     "ref": "Jona 4:10-11",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt: jij hebt medelijden met een plant waarvoor je niet werkte."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 4,
+        "from": 10,
+        "to": 11
+       }
+      },
+      {
+       "k": "text",
+       "text": "Zou Ik dan geen medelijden hebben met die grote stad, met veel mensen die niet weten wat links en rechts is, en veel dieren? Daar stopt het boek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "q": "Zet in de goede volgorde",
+   "items": [
+    "Jona is boos op God",
+    "Een plant geeft hem schaduw",
+    "Een worm laat de plant verdorren",
+    "God vraagt naar Ninevé"
+   ],
+   "exp": "Zo loopt het laatste hoofdstuk.",
+   "stage": "Verhaallijn",
+   "id": "boek-jona_4_volgorde1",
+   "passage": {
+    "chapter": 4,
+    "from": 1,
+    "to": 11
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op de vragen die God stelt.",
+   "passages": [
+    {
+     "chapter": 4,
+     "from": 1,
+     "to": 4
+    },
+    {
+     "chapter": 4,
+     "from": 9,
+     "to": 11
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Denkvraag",
+   "q": "Wat wil God Jona met de plant leren?",
+   "exp": "Zie de verzen 10 en 11.",
+   "options": [
+    "Een profeet moet altijd een eigen tuin hebben",
+    "Als Jona om een plant geeft, mag God om mensen geven",
+    "Planten zijn voor God belangrijker dan steden"
+   ],
+   "answer": 1,
+   "id": "boek-jona_4_mc2",
+   "passage": {
+    "chapter": 4,
+    "from": 10,
+    "to": 11
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wat zegt Jona over God in vers 2?",
+   "exp": "Jona weet dit, en toch stoort het hem hier.",
+   "options": [
+    "Hij vergeet zijn beloften",
+    "Hij straft altijd meteen",
+    "Hij is genadig en geduldig"
+   ],
+   "answer": 2,
+   "id": "boek-jona_4_mc3",
+   "passage": {
+    "chapter": 4,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Waar of onwaar",
+   "q": "Het boek vertelt dat Jona aan het eind zijn ongelijk toegeeft.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Het boek eindigt met de vraag van God. Een antwoord staat er niet.",
+   "id": "boek-jona_4_mc4",
+   "passage": {
+    "chapter": 4,
+    "from": 10,
+    "to": 11
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wie zorgt voor de plant, de worm en de wind?",
+   "exp": "Steeds staat er dat God het beschikte.",
+   "options": [
+    "God",
+    "Jona zelf",
+    "De mensen van Ninevé"
+   ],
+   "answer": 0,
+   "id": "boek-jona_4_mc5",
+   "passage": {
+    "chapter": 4,
+    "from": 6,
+    "to": 8
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "Plant",
+     "geeft schaduw"
+    ],
+    [
+     "Worm",
+     "laat de plant verdorren"
+    ],
+    [
+     "Oostenwind",
+     "maakt het heet"
+    ]
+   ],
+   "exp": "Zie de verzen 6-8.",
+   "id": "boek-jona_4_koppel1",
+   "passage": {
+    "chapter": 4,
+    "from": 6,
+    "to": 8
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een open einde",
+   "body": "De laatste vraag krijgt geen antwoord. Zo komt ze bij de lezer terecht: mag God ook goed zijn voor mensen die jij niet mag?"
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Is er iemand aan wie jij moeilijk iets goeds gunt? Wat doet Gods vraag aan Jona met je?"
+  }
+ ]
+}

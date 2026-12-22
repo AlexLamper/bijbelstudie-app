@@ -1,0 +1,30 @@
+{"title":"Wie kan leiding geven?","chapter":3,"book":"1 Timotheüs","steps":[
+ {"t":"info","stage":"Context","title":"Twee taken","body":"Een gemeente heeft mensen nodig die leiden en mensen die dienen. Het hoofdstuk beschrijft vooral wat voor mens zo iemand moet zijn. Over wie welke taak mag doen, denken kerken verschillend.","facts":[
+  {"icon":"search","label":"Opziener","value":"Iemand die toezicht houdt en leiding geeft aan de gemeente"},
+  {"icon":"hand","label":"Diaken","value":"Letterlijk: dienaar, met een dienende taak in de gemeente"}]},
+ {"t":"mc","stage":"Context","id":"boek-1-timotheus_3_context","kind":"Meerkeuze","q":"Wat doet een opziener?","options":["Hij houdt toezicht en geeft leiding","Hij int de belasting in de stad","Hij schrijft brieven namens de keizer"],"answer":0,"exp":"Het is een leidende taak in de gemeente.","passage":{"chapter":3,"from":1,"to":5}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 1 Timotheüs 3","scenes":[
+  {"title":"Een mooi werk","ref":"1 Timotheüs 3:1-7","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Wie opziener wil zijn, verlangt naar mooi werk. Zo iemand moet onbesproken zijn, trouw in het huwelijk, beheerst en gastvrij, en goed kunnen onderwijzen."},
+   {"k":"text","text":"Niet verslaafd aan drank, niet gewelddadig, niet uit op geld."},
+   {"k":"verse","passage":{"chapter":3,"from":5,"to":5}},
+   {"k":"text","text":"Het thuis is als een proefveld. Een pas bekeerde is nog niet geschikt, omdat hij trots kan worden. Ook buiten de gemeente moet men goed over hem spreken."},
+   {"k":"ask","q":"Waarom is een pas bekeerde nog niet geschikt als opziener?","options":["Hij kent nog niemand in de stad","Hij kan gemakkelijk hoogmoedig worden"],"answer":1,"reply":"Snel een hoge taak krijgen kan naar het hoofd stijgen."}]},
+  {"title":"Dienen","ref":"1 Timotheüs 3:8-13","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Ook diakenen moeten betrouwbaar zijn: eerlijk in hun woorden, matig met wijn en niet uit op oneerlijk gewin. Zij worden eerst beproefd."},
+   {"k":"text","text":"Dan worden vrouwen genoemd: eerbaar, geen roddel, trouw. Sommigen lezen dit als vrouwen van diakenen, anderen als vrouwen die zelf diaken zijn."},
+   {"k":"verse","passage":{"chapter":3,"from":13,"to":13}},
+   {"k":"text","text":"Goed dienen geeft aanzien en vrijmoedigheid in het geloof."},
+   {"k":"ask","q":"Wat moet er gebeuren voordat iemand als diaken gaat dienen?","options":["Hij wordt eerst beproefd","Hij moet eerst rijk worden"],"answer":0,"reply":"Eerst blijkt of iemand betrouwbaar is, daarna volgt de taak."}]},
+  {"title":"Het huis van God","ref":"1 Timotheüs 3:14-16","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Paulus hoopt snel te komen. Voor als het langer duurt, schrijft hij hoe men zich in Gods huis moet gedragen. Dat huis is de gemeente."},
+   {"k":"verse","passage":{"chapter":3,"from":15,"to":15}},
+   {"k":"text","text":"Dan volgt een soort lied over Christus: Hij verscheen als mens, werd verkondigd onder de volken, geloofd in de wereld en opgenomen in heerlijkheid."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-1-timotheus_3_volgorde","q":"Zet de onderdelen in de goede volgorde","items":["Eisen voor opzieners","Eisen voor diakenen","De gemeente als huis van God","Een lied over Christus"],"exp":"Van de taken gaat het naar de gemeente als geheel en dan naar haar middelpunt.","passage":{"chapter":3,"from":1,"to":16}},
+ {"t":"read","stage":"Lezen","wise":"Streep in gedachten weg wat over talent gaat. Wat blijft er veel over dat over karakter gaat?","passages":[{"chapter":3,"from":1,"to":10}]},
+ {"t":"mc","stage":"Begrip","id":"boek-1-timotheus_3_karakter","kind":"Denkvraag","q":"Wat valt op aan de lijst met eisen?","options":["Het gaat vooral om rijkdom en afkomst","Het gaat vooral om karakter en gedrag","Het gaat vooral om knap kunnen debatteren"],"answer":1,"exp":"Alleen onderwijzen is een vaardigheid; het meeste gaat over hoe iemand leeft.","passage":{"chapter":3,"from":2,"to":7}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-timotheus_3_thuis","kind":"Meerkeuze","q":"Waarom kijkt men naar hoe een opziener zijn gezin leidt?","options":["Het laat zien of hij voor de gemeente kan zorgen","Alleen grote gezinnen mogen meebeslissen","De gemeente komt altijd in zijn huis wonen"],"answer":0,"exp":"Wie thuis niet kan zorgen, hoe zou die het in de gemeente doen?","passage":{"chapter":3,"from":4,"to":5}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-timotheus_3_buiten","kind":"Waar of onwaar","q":"Wat mensen buiten de gemeente van een opziener vinden, doet er niet toe.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij moet ook bij buitenstaanders een goede naam hebben.","passage":{"chapter":3,"from":7,"to":7}},
+ {"t":"match","stage":"Begrip","id":"boek-1-timotheus_3_koppel","pairs":[["Opziener","moet kunnen onderwijzen"],["Diaken","wordt eerst beproefd"],["De gemeente","het huis van God"]],"exp":"Verzen 2, 10 en 15.","passage":{"chapter":3,"from":2,"to":15}},
+ {"t":"info","stage":"Verdieping","title":"Pilaar van de waarheid","body":"De gemeente heet een pilaar en fundament van de waarheid. In Efeze stond een beroemde tempel van de godin Artemis met heel veel zuilen. Sommige uitleggers denken dat lezers daaraan dachten. Een pilaar draagt iets en laat het zien."},
+ {"t":"reflect","stage":"Verdieping","q":"Welke eigenschap uit dit hoofdstuk vind jij het belangrijkst bij iemand die leiding geeft, en waarom juist die?"}]}

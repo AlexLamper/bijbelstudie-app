@@ -1,0 +1,370 @@
+{
+ "title": "Vluchten voor God",
+ "chapter": 1,
+ "book": "Jona",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Voor je begint",
+   "body": "Jona is een profeet: iemand die namens God spreekt. Dit profetenboek is bijna helemaal een verhaal over de profeet zelf. Wie het schreef, staat er niet. Vaak wordt het na de ballingschap gedateerd, maar zeker is dat niet.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Jona",
+     "value": "Zoon van Amitthai"
+    },
+    {
+     "icon": "crowd",
+     "label": "Ninevé",
+     "value": "Grote stad van de Assyriërs, machtige vijanden"
+    },
+    {
+     "icon": "water",
+     "label": "Tarsis",
+     "value": "Een verre haven, vaak in het westen gezocht"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Zo is Jona opgebouwd",
+   "body": "Vier hoofdstukken, vier stappen.",
+   "current": 0,
+   "parts": [
+    {
+     "icon": "road",
+     "title": "De vlucht",
+     "range": "1",
+     "desc": "Jona vlucht en komt in een storm terecht."
+    },
+    {
+     "icon": "pray",
+     "title": "Het gebed",
+     "range": "2",
+     "desc": "Jona bidt in de vis."
+    },
+    {
+     "icon": "crowd",
+     "title": "Ninevé",
+     "range": "3",
+     "desc": "Jona spreekt en de stad keert om."
+    },
+    {
+     "icon": "question",
+     "title": "De boze profeet",
+     "range": "4",
+     "desc": "Jona is boos en God stelt een vraag."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Wat is een profeet?",
+   "exp": "Jona krijgt de opdracht om Gods boodschap te brengen (vers 1-2).",
+   "options": [
+    "Iemand die schepen bestuurt",
+    "Iemand die namens God spreekt",
+    "Iemand die de tempel bouwt"
+   ],
+   "answer": 1,
+   "id": "boek-jona_1_mc1",
+   "passage": {
+    "chapter": 1,
+    "from": 1,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Jona 1",
+   "scenes": [
+    {
+     "title": "De andere kant op",
+     "ref": "Jona 1:1-3",
+     "icon": "road",
+     "place": "Joppe",
+     "visual": "map",
+     "mapPlaces": [
+      "Joppe",
+      "Nineve",
+      "Tarsis"
+     ],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt tegen Jona: ga naar Ninevé en spreek tegen die stad, want haar kwaad is groot."
+      },
+      {
+       "k": "text",
+       "text": "Jona staat op, maar vlucht. In Jafo, ook Joppe genoemd, neemt hij een schip naar Tarsis."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 3,
+        "to": 3
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet Jona met de opdracht?",
+       "options": [
+        "Hij gaat meteen naar Ninevé",
+        "Hij vraagt een ander te gaan",
+        "Hij gaat de andere kant op"
+       ],
+       "answer": 2,
+       "reply": "Hij wil weg bij de HEER vandaan."
+      }
+     ]
+    },
+    {
+     "title": "Storm op zee",
+     "ref": "Jona 1:4-6",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De HEER stuurt een zware wind. Het schip dreigt te breken."
+      },
+      {
+       "k": "text",
+       "text": "De zeelieden roepen elk tot hun god en gooien lading overboord. Jona slaapt diep onder in het schip."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 6,
+        "to": 6
+       }
+      }
+     ]
+    },
+    {
+     "title": "Het lot",
+     "ref": "Jona 1:7-10",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De mannen loten om te weten wie de oorzaak is. Het lot valt op Jona."
+      },
+      {
+       "k": "text",
+       "text": "Hij zegt: ik ben een Hebreeër en ik vrees de HEER, die zee en land gemaakt heeft."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 9,
+        "to": 9
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waarom is wat Jona zegt zo opvallend?",
+       "options": [
+        "Hij vlucht op zee voor wie de zee maakte",
+        "Hij zegt dat hij geen god kent",
+        "Hij zegt dat de zee vanzelf rustig wordt"
+       ],
+       "answer": 0,
+       "reply": "De zeelieden schrikken daar erg van."
+      }
+     ]
+    },
+    {
+     "title": "Overboord",
+     "ref": "Jona 1:11-17",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jona zegt: gooi mij in zee. De mannen proberen eerst toch nog aan land te roeien."
+      },
+      {
+       "k": "text",
+       "text": "Dan bidden ze tot de HEER en gooien Jona overboord. De zee wordt stil en zij vereren de HEER."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 16,
+        "to": 16
+       }
+      },
+      {
+       "k": "text",
+       "text": "De HEER laat een grote vis Jona opslokken. Hij zit er drie dagen en drie nachten in."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "title": "Twee richtingen",
+   "focus": [
+    "Nineve",
+    "Tarsis"
+   ],
+   "notes": {
+    "Nineve": "Hierheen moest Jona, ver in het oosten.",
+    "Tarsis": "Hierheen wilde hij, ver de andere kant op."
+   },
+   "tasks": [
+    {
+     "q": "Waar stuurde God Jona heen?",
+     "place": "Nineve",
+     "exp": "Vers 2: ga naar de grote stad Ninevé."
+    }
+   ],
+   "stage": "Verhaallijn"
+  },
+  {
+   "t": "order",
+   "q": "Zet in de goede volgorde",
+   "items": [
+    "Jona neemt een schip",
+    "Een storm steekt op",
+    "Het lot wijst Jona aan",
+    "Een vis slokt hem op"
+   ],
+   "exp": "Zo verloopt het hoofdstuk.",
+   "stage": "Verhaallijn",
+   "id": "boek-jona_1_volgorde1",
+   "passage": {
+    "chapter": 1,
+    "from": 3,
+    "to": 17
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vergelijk wat de zeelieden doen met wat Jona doet.",
+   "passages": [
+    {
+     "chapter": 1,
+     "from": 4,
+     "to": 6
+    },
+    {
+     "chapter": 1,
+     "from": 14,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wat doen de zeelieden als de zee stil is?",
+   "exp": "Vers 16.",
+   "options": [
+    "Zij zoeken Jona om hem te redden",
+    "Zij eren de HEER met offers en beloften",
+    "Zij varen lachend verder naar huis"
+   ],
+   "answer": 1,
+   "id": "boek-jona_1_mc2",
+   "passage": {
+    "chapter": 1,
+    "from": 15,
+    "to": 16
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Waar of onwaar",
+   "q": "De zeelieden gooien Jona meteen en zonder aarzelen in zee.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Ze roeien eerst om het schip aan land te krijgen (vers 13).",
+   "id": "boek-jona_1_mc3",
+   "passage": {
+    "chapter": 1,
+    "from": 13,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Denkvraag",
+   "q": "Wie doet in dit hoofdstuk het meeste moeite om mensen te sparen?",
+   "exp": "Zij kennen de HEER niet, maar willen geen mens laten omkomen (vers 13-14).",
+   "options": [
+    "De profeet Jona",
+    "De koning van Ninevé",
+    "De zeelieden"
+   ],
+   "answer": 2,
+   "id": "boek-jona_1_mc4",
+   "passage": {
+    "chapter": 1,
+    "from": 13,
+    "to": 14
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "De HEER",
+     "stuurt een grote wind"
+    ],
+    [
+     "De schipper",
+     "wekt Jona"
+    ],
+    [
+     "Het lot",
+     "valt op Jona"
+    ]
+   ],
+   "exp": "Zie de verzen 4, 6 en 7.",
+   "id": "boek-jona_1_koppel1",
+   "passage": {
+    "chapter": 1,
+    "from": 4,
+    "to": 7
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "De omgekeerde wereld",
+   "body": "Wie zou je bidden verwachten? De profeet. Toch slaapt hij, en bidden de vreemde zeelieden. Het boek speelt vaker met zulke verrassingen."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Jona loopt weg van iets wat hij niet wil. Waar loop jij soms voor weg?"
+  }
+ ]
+}

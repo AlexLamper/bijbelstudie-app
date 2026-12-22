@@ -1,0 +1,297 @@
+{
+ "title": "Koningen van noord en zuid",
+ "chapter": 11,
+ "book": "Daniël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een lang overzicht",
+   "body": "De bode vertelt over een reeks koningen die elkaar bestrijden. Je hoeft niet elke veldslag te volgen. Let op de grote lijn: macht wisselt steeds, en gelovigen komen in de knel.",
+   "facts": [
+    {
+     "icon": "road",
+     "label": "Zuiden en noorden",
+     "value": "Gezien vanuit Israël"
+    },
+    {
+     "icon": "crown",
+     "label": "Koningen",
+     "value": "Ze bouwen macht op en verliezen die weer"
+    },
+    {
+     "icon": "people",
+     "label": "Verstandigen",
+     "value": "Zij die anderen onderwijzen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Vanuit welk land zijn noord en zuid bedoeld?",
+   "exp": "Het sieraadland ligt tussen de twee machten in (vers 16).",
+   "options": [
+    "Vanuit Griekenland aan de zee",
+    "Vanuit Perzië in het oosten",
+    "Vanuit Israël, het land ertussen"
+   ],
+   "answer": 2,
+   "id": "daniel_11_mc1",
+   "passage": {
+    "chapter": 11,
+    "from": 5,
+    "to": 16
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Daniël 11",
+   "scenes": [
+    {
+     "title": "Van Perzië naar Griekenland",
+     "ref": "Daniël 11:2-4",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Er komen nog koningen in Perzië. Daarna staat een machtige koning op."
+      },
+      {
+       "k": "text",
+       "text": "Zijn rijk breekt in vier delen, en het gaat niet naar zijn nakomelingen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 11,
+        "from": 4,
+        "to": 4
+       }
+      }
+     ]
+    },
+    {
+     "title": "Strijd heen en weer",
+     "ref": "Daniël 11:5-20",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Koningen van het zuiden en het noorden sluiten een huwelijk om vrede te krijgen, en vechten toch weer."
+      },
+      {
+       "k": "text",
+       "text": "Veel uitleggers herkennen hierin de koningen van Egypte en Syrië na Alexander de Grote."
+      },
+      {
+       "k": "ask",
+       "q": "Wat brengt het huwelijk tussen de twee huizen?",
+       "options": [
+        "Geen blijvende vrede",
+        "Een eeuwig verbond",
+        "Het einde van alle oorlog"
+       ],
+       "answer": 0,
+       "reply": "De afspraak houdt geen stand."
+      }
+     ]
+    },
+    {
+     "title": "De verachte koning",
+     "ref": "Daniël 11:21-35",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan komt een koning die door vleierij en bedrog aan de macht komt. Hij keert zich tegen het heilige verbond."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 11,
+        "from": 31,
+        "to": 31
+       }
+      },
+      {
+       "k": "text",
+       "text": "Sommigen laten zich omkopen met mooie woorden. Wie God kent, houdt stand. Verstandige leraren onderwijzen velen, al kost het sommigen het leven. Zo worden zij gezuiverd."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doen de mensen die hun God kennen?",
+       "options": [
+        "Ze sluiten zich bij de koning aan",
+        "Ze houden stand",
+        "Ze trekken weg naar Egypte"
+       ],
+       "answer": 1,
+       "reply": "Kennen van God geeft stevigheid."
+      }
+     ]
+    },
+    {
+     "title": "Tot het einde toe",
+     "ref": "Daniël 11:36-45",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De koning verheft zich boven elke god. Over de verzen vanaf hier denken uitleggers verschillend: gaat het nog om dezelfde koning, of om een latere?"
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 11,
+        "from": 36,
+        "to": 36
+       }
+      },
+      {
+       "k": "text",
+       "text": "Hoe machtig hij ook lijkt, het slot is kort: hij komt aan zijn einde en niemand helpt hem."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek in deze verzen wie standhoudt en wie meegaat.",
+   "passages": [
+    {
+     "chapter": 11,
+     "from": 31,
+     "to": 35
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Denkvraag",
+   "q": "Wat is de grote lijn van dit hoofdstuk?",
+   "exp": "Zelfs de machtigste komt aan zijn einde (vers 45).",
+   "options": [
+    "Het noorden wint altijd van het zuiden",
+    "Huwelijken zorgen voor blijvende vrede",
+    "Menselijke macht is tijdelijk en loopt af"
+   ],
+   "answer": 2,
+   "id": "daniel_11_mc2",
+   "passage": {
+    "chapter": 11,
+    "from": 44,
+    "to": 45
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Waarvoor dient het lijden van de verstandigen volgens vers 35?",
+   "exp": "Vers 35: om hen te louteren en te reinigen, dus zuiver te maken.",
+   "options": [
+    "Om hen te zuiveren",
+    "Om de koning rijk te maken",
+    "Om het land te verdelen"
+   ],
+   "answer": 0,
+   "id": "daniel_11_mc3",
+   "passage": {
+    "chapter": 11,
+    "from": 35,
+    "to": 35
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Hoe komt de verachte koning aan de macht?",
+   "exp": "Zie de verzen 21 en 23.",
+   "options": [
+    "Door eerlijke verkiezing",
+    "Met vleierij en bedrog",
+    "Als wettige erfgenaam"
+   ],
+   "answer": 1,
+   "id": "daniel_11_mc4",
+   "passage": {
+    "chapter": 11,
+    "from": 21,
+    "to": 23
+   }
+  },
+  {
+   "t": "order",
+   "q": "Zet in de goede volgorde",
+   "items": [
+    "Een machtig rijk breekt in vieren",
+    "Noord en zuid strijden",
+    "Een koning keert zich tegen het verbond",
+    "Hij komt aan zijn einde"
+   ],
+   "exp": "Zo is het overzicht opgebouwd.",
+   "stage": "Gedachtegang",
+   "id": "daniel_11_volgorde1",
+   "passage": {
+    "chapter": 11,
+    "from": 4,
+    "to": 45
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "Verstandige leraren",
+     "onderwijzen velen"
+    ],
+    [
+     "Verachte koning",
+     "gebruikt vleierij"
+    ],
+    [
+     "Machtige koning",
+     "zijn rijk wordt verdeeld"
+    ]
+   ],
+   "exp": "Zie de verzen 3-4, 21 en 33.",
+   "id": "daniel_11_koppel1",
+   "passage": {
+    "chapter": 11,
+    "from": 3,
+    "to": 33
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Waarom zo uitvoerig?",
+   "body": "Voor lezers die midden in zulke oorlogen zaten, zei dit overzicht: wat jullie meemaken, ontglipt God niet. Er staat steeds bij dat er een bestemde tijd is."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "In dit hoofdstuk houden mensen vast aan God terwijl anderen meegaan. Wat helpt jou om bij je overtuiging te blijven?"
+  }
+ ]
+}

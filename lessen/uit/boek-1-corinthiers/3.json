@@ -1,0 +1,301 @@
+{
+ "title": "Akker, bouwwerk en tempel",
+ "chapter": 3,
+ "book": "1 Korinthe",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Terug naar de ruzie",
+   "body": "Na het stuk over wijsheid komt Paulus weer bij de groepjes. Hij gebruikt drie beelden voor de gemeente om te laten zien wie zij echt is.",
+   "facts": [
+    {
+     "icon": "food",
+     "label": "Melk",
+     "value": "Eenvoudige uitleg, zoals melk voor een baby"
+    },
+    {
+     "icon": "grain",
+     "label": "Akker",
+     "value": "Een stuk land waarop gezaaid en geplant wordt"
+    },
+    {
+     "icon": "house",
+     "label": "Fundament",
+     "value": "De onderlaag waarop een gebouw staat"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-corinthiers_3_context",
+   "kind": "Meerkeuze",
+   "q": "Waarmee vergelijkt Paulus eenvoudig onderwijs?",
+   "options": [
+    "Met vast voedsel voor volwassenen",
+    "Met melk voor jonge kinderen",
+    "Met water voor vermoeide reizigers"
+   ],
+   "answer": 1,
+   "exp": "De lezers waren nog niet toe aan zwaarder voedsel.",
+   "passage": {
+    "chapter": 3,
+    "from": 1,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door 1 Korinthe 3",
+   "scenes": [
+    {
+     "title": "Nog als kleine kinderen",
+     "ref": "1 Korinthe 3:1-4",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Paulus zegt dat hij de lezers melk gaf, geen vast voedsel. En zij zijn er nog niet aan toe."
+      },
+      {
+       "k": "text",
+       "text": "Waaraan ziet hij dat? Aan jaloersheid, ruzie en partijen. Zo gedraag je je als gewone mensen zonder de Geest."
+      }
+     ]
+    },
+    {
+     "title": "Planten en water geven",
+     "ref": "1 Korinthe 3:5-9",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wie zijn Paulus en Apollos dan? Dienaars, door wie de lezers gingen geloven."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 3,
+        "from": 6,
+        "to": 6
+       }
+      },
+      {
+       "k": "text",
+       "text": "Planter en gieter werken samen. God is degene die laat groeien."
+      },
+      {
+       "k": "ask",
+       "q": "Wie zorgt volgens Paulus voor de groei?",
+       "options": [
+        "Paulus",
+        "Apollos",
+        "God"
+       ],
+       "answer": 2,
+       "reply": "De leraren doen hun werk, maar de groei komt van God."
+      }
+     ]
+    },
+    {
+     "title": "Bouwen op het fundament",
+     "ref": "1 Korinthe 3:10-15",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Paulus legde als bouwmeester het fundament: Jezus Christus. Anderen bouwen verder."
+      },
+      {
+       "k": "text",
+       "text": "Je kunt bouwen met blijvend materiaal, zoals goud, of met hout en stro. Een dag zal door vuur laten zien wat standhoudt."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 3,
+        "from": 11,
+        "to": 11
+       }
+      },
+      {
+       "k": "text",
+       "text": "Verbrandt iemands werk, dan lijdt die schade, maar wordt zelf toch gered."
+      }
+     ]
+    },
+    {
+     "title": "Jullie zijn Gods tempel",
+     "ref": "1 Korinthe 3:16-23",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De gemeente samen is Gods tempel: Gods Geest woont in hen. Wie die tempel kapotmaakt, krijgt met God te maken."
+      },
+      {
+       "k": "text",
+       "text": "Niemand moet op mensen roemen. Alles is van jullie, en jullie zijn van Christus."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom is het zo ernstig om de gemeente kapot te maken?",
+       "options": [
+        "Zij is Gods tempel, waar zijn Geest woont",
+        "Zij is het eigendom van de leraren",
+        "Zij is het oudste gebouw van de stad"
+       ],
+       "answer": 0,
+       "reply": "Ruzie raakt dus iets heiligs."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-1-corinthiers_3_volgorde",
+   "q": "Zet de beelden in de volgorde van het hoofdstuk",
+   "items": [
+    "Melk voor kleine kinderen",
+    "Een akker die God laat groeien",
+    "Een gebouw op het fundament",
+    "Een tempel waar de Geest woont"
+   ],
+   "exp": "Paulus gaat van het kind naar de akker, het bouwwerk en de tempel.",
+   "passage": {
+    "chapter": 3,
+    "from": 1,
+    "to": 17
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Teken in gedachten de akker en het gebouw. Welke plek krijgen de leraren?",
+   "passages": [
+    {
+     "chapter": 3,
+     "from": 5,
+     "to": 11
+    },
+    {
+     "chapter": 3,
+     "from": 16,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_3_leraren",
+   "kind": "Meerkeuze",
+   "q": "Hoe moet de gemeente naar haar leraren kijken?",
+   "options": [
+    "Als dienaars die samen voor God werken",
+    "Als bazen van elk hun eigen groep",
+    "Als concurrenten die elkaar moeten verslaan"
+   ],
+   "answer": 0,
+   "exp": "Zij zijn medearbeiders van God.",
+   "passage": {
+    "chapter": 3,
+    "from": 5,
+    "to": 9
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_3_fundament",
+   "kind": "Meerkeuze",
+   "q": "Wat is volgens Paulus het fundament?",
+   "options": [
+    "De welsprekendheid van Apollos",
+    "De regels van de stad Korinthe",
+    "Jezus Christus"
+   ],
+   "answer": 2,
+   "exp": "Niemand kan een ander fundament leggen.",
+   "passage": {
+    "chapter": 3,
+    "from": 10,
+    "to": 11
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_3_tempel",
+   "kind": "Waar of onwaar",
+   "q": "Paulus zegt dat Gods Geest in de gemeente woont.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Daarom noemt hij hen Gods tempel.",
+   "passage": {
+    "chapter": 3,
+    "from": 16,
+    "to": 16
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-corinthiers_3_koppel",
+   "pairs": [
+    [
+     "Paulus",
+     "heeft geplant"
+    ],
+    [
+     "Apollos",
+     "heeft water gegeven"
+    ],
+    [
+     "God",
+     "laat groeien"
+    ]
+   ],
+   "exp": "Zie vers 6.",
+   "passage": {
+    "chapter": 3,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Levende stenen",
+   "body": "Het beeld van de gemeente als gebouw komt vaker voor. Petrus noemt gelovigen levende stenen, die samen een geestelijk huis vormen.",
+   "passages": [
+    {
+     "book": "1 Petrus",
+     "chapter": 2,
+     "from": 5,
+     "to": 5
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Paulus zegt dat ieder moet opletten hoe hij bouwt. Wat zou jij willen bijdragen dat blijft staan?"
+  }
+ ]
+}

@@ -1,0 +1,333 @@
+{
+ "title": "Eerst luisteren",
+ "chapter": 18,
+ "book": "Spreuken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "De kracht van de tong",
+   "body": "Dit hoofdstuk gaat over luisteren, oordelen en praten. Daartussen staat een beeld van een sterke toren.",
+   "facts": [
+    {
+     "icon": "search",
+     "label": "Rechtszaak",
+     "value": "Twee partijen leggen hun verhaal voor"
+    },
+    {
+     "icon": "house",
+     "label": "Toren",
+     "value": "Een vluchtplaats als de vijand kwam"
+    },
+    {
+     "icon": "people",
+     "label": "Oorblazer",
+     "value": "Iemand die kwaad over anderen fluistert"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-spreuken_18_context",
+   "kind": "Meerkeuze",
+   "q": "Waarvoor gebruikte men vroeger een sterke toren?",
+   "options": [
+    "Om recht in te spreken",
+    "Om in te schuilen bij gevaar",
+    "Om graan in te verkopen"
+   ],
+   "answer": 1,
+   "exp": "Zo'n plek gaf veiligheid als de vijand kwam.",
+   "passage": {
+    "chapter": 18,
+    "from": 10,
+    "to": 10
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Spreuken 18",
+   "scenes": [
+    {
+     "title": "Alleen je eigen mening",
+     "ref": "Spreuken 18:1-4",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wie zich afzondert en alleen zijn eigen wens volgt, botst met gezonde raad."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 18,
+        "from": 2,
+        "to": 2
+       }
+      },
+      {
+       "k": "text",
+       "text": "Daartegenover: woorden van wijsheid zijn als een beek die blijft stromen."
+      }
+     ]
+    },
+    {
+     "title": "Fluisteren",
+     "ref": "Spreuken 18:6-9",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De mond van een dwaas brengt hem in ruzie en wordt zijn eigen valstrik."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 18,
+        "from": 8,
+        "to": 8
+       }
+      },
+      {
+       "k": "text",
+       "text": "Roddel smaakt als een lekker hapje: je slikt het door en het blijft in je zitten."
+      },
+      {
+       "k": "text",
+       "text": "Ook slordig werk wordt genoemd: wie slap werkt, lijkt op iemand die verspilt."
+      }
+     ]
+    },
+    {
+     "title": "Twee vestingen",
+     "ref": "Spreuken 18:10-12",
+     "icon": "mountain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 18,
+        "from": 10,
+        "to": 11
+       }
+      },
+      {
+       "k": "text",
+       "text": "De rijke denkt dat zijn bezit een hoge muur is. Let op het woordje dat het een inbeelding is."
+      },
+      {
+       "k": "text",
+       "text": "De naam van de HEER is wel een echte schuilplaats. En hoogmoed gaat aan de ondergang vooraf."
+      },
+      {
+       "k": "ask",
+       "q": "Waar vlucht de rechtvaardige volgens vers 10 heen?",
+       "options": [
+        "Naar de muur van de rijke",
+        "Naar het huis van de koning",
+        "Naar de naam van de HEER"
+       ],
+       "answer": 2,
+       "reply": "De naam staat voor wie God is en wat Hij doet."
+      }
+     ]
+    },
+    {
+     "title": "Hoor ook de ander",
+     "ref": "Spreuken 18:13-19",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 18,
+        "from": 13,
+        "to": 13
+       }
+      },
+      {
+       "k": "text",
+       "text": "Antwoorden voor je alles gehoord hebt, is dwaas. En wie als eerste zijn zaak vertelt, lijkt gelijk te hebben."
+      },
+      {
+       "k": "text",
+       "text": "Tot de tegenpartij komt en doorvraagt."
+      },
+      {
+       "k": "text",
+       "text": "Een diep gekwetste broer is daarna moeilijk terug te winnen, zegt vers 19."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom moet je voorzichtig zijn met het eerste verhaal?",
+       "options": [
+        "De andere kant kan het heel anders laten zien",
+        "Het tweede verhaal is altijd beter",
+        "Wie eerst spreekt, liegt altijd"
+       ],
+       "answer": 0,
+       "reply": "Pas als beide gehoord zijn, kun je oordelen (18:17)."
+      }
+     ]
+    },
+    {
+     "title": "Leven en dood",
+     "ref": "Spreuken 18:20-24",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 18,
+        "from": 21,
+        "to": 21
+       }
+      },
+      {
+       "k": "text",
+       "text": "Woorden kunnen opbouwen of kapotmaken, en je leeft zelf met wat ze uitwerken."
+      },
+      {
+       "k": "text",
+       "text": "Het hoofdstuk noemt een goede vrouw een geschenk van God. En er bestaan vrienden die trouwer zijn dan een broer."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees vers 13, 15 en 17 achter elkaar. Ze leren samen een goede manier van luisteren.",
+   "passages": [
+    {
+     "chapter": 18,
+     "from": 10,
+     "to": 17
+    },
+    {
+     "chapter": 18,
+     "from": 20,
+     "to": 21
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_18_eerst",
+   "kind": "Meerkeuze",
+   "q": "Wat noemt vers 13 dwaas en beschamend?",
+   "options": [
+    "Een vraag stellen als je iets niet snapt",
+    "Antwoorden voordat je hebt geluisterd",
+    "Zwijgen als je niets te zeggen hebt"
+   ],
+   "answer": 1,
+   "exp": "Eerst horen, dan pas spreken.",
+   "passage": {
+    "chapter": 18,
+    "from": 13,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_18_rijk",
+   "kind": "Waar of onwaar",
+   "q": "Het bezit van de rijke is volgens vers 11 net zo veilig als hij denkt.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Het is een hoge muur in zijn verbeelding. De echte toevlucht is de HEER.",
+   "passage": {
+    "chapter": 18,
+    "from": 10,
+    "to": 11
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-spreuken_18_denk",
+   "kind": "Denkvraag",
+   "q": "Twee kinderen hebben ruzie en de eerste komt klagen. Wat leert vers 17?",
+   "options": [
+    "Geen van beiden meer geloven",
+    "Direct het andere kind straffen",
+    "Ook het andere kind laten vertellen"
+   ],
+   "answer": 2,
+   "exp": "Het eerste verhaal klinkt goed tot de ander gehoord is.",
+   "passage": {
+    "chapter": 18,
+    "from": 17,
+    "to": 17
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-spreuken_18_koppel",
+   "pairs": [
+    [
+     "De naam van de HEER",
+     "is een sterke toren"
+    ],
+    [
+     "Woorden van een roddelaar",
+     "gaan diep naar binnen"
+    ],
+    [
+     "De tong",
+     "heeft macht over leven en dood"
+    ]
+   ],
+   "exp": "Vers 8, 10 en 21.",
+   "passage": {
+    "chapter": 18,
+    "from": 8,
+    "to": 21
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Snel horen",
+   "body": "Jakobus geeft christenen dezelfde raad in een paar woorden: wees vlug om te luisteren en langzaam om te spreken. Hoofdstuk 18 laat zien waarom dat zo nodig is.",
+   "passages": [
+    {
+     "book": "Jakobus",
+     "chapter": 1,
+     "from": 19,
+     "to": 19
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wanneer had je al een oordeel klaar en veranderde dat toen je het andere verhaal hoorde?"
+  }
+ ]
+}

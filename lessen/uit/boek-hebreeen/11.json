@@ -1,0 +1,40 @@
+{"title":"Vertrouwen op wat je niet ziet","chapter":11,"book":"Hebreeën","steps":[
+ {"t":"info","stage":"Context","title":"Een rij getuigen","body":"Aan het eind van hoofdstuk 10 gaat het over geloof. Nu laat de schrijver zien hoe dat eruitziet, met mensen uit het Oude Testament. Steeds klinkt: door het geloof.","facts":[
+  {"icon":"search","label":"Geloof","value":"Vertrouwen op wat je hoopt en nog niet ziet"},
+  {"icon":"people","label":"De rij","value":"Van Abel en Noach tot Abraham, Mozes en de profeten"}]},
+ {"t":"outline","stage":"Context","title":"Het vierde deel","body":"Na de uitleg volgen voorbeelden van vertrouwen.","current":3,"parts":[
+  {"icon":"star","title":"Beter dan engelen en Mozes","range":"1-4","desc":"God spreekt in de Zoon."},
+  {"icon":"pray","title":"De hogepriester","range":"5-7","desc":"Jezus en Melchizedek."},
+  {"icon":"hand","title":"Een beter verbond","range":"8-10","desc":"Het ene offer."},
+  {"icon":"road","title":"Het geloof","range":"11","desc":"Mensen die God vertrouwden."},
+  {"icon":"people","title":"Volhouden","range":"12-13","desc":"De laatste oproepen."}]},
+ {"t":"mc","stage":"Context","id":"boek-hebreeen_11_context","kind":"Meerkeuze","q":"Hoe omschrijft de schrijver geloof aan het begin?","options":["Vertrouwen op wat je hoopt en niet ziet","Het kennen van alle regels van de wet","Zeker weten dat alles goed zal gaan"],"answer":0,"exp":"Geloof houdt vast aan wat nog niet zichtbaar is.","passage":{"chapter":11,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Hebreeën 11","scenes":[
+  {"title":"De eersten","ref":"Hebreeën 11:3-7","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Abel bracht een beter offer dan Kaïn. Henoch behaagde God en werd weggenomen."},
+   {"k":"verse","passage":{"chapter":11,"from":6,"to":6}},
+   {"k":"text","text":"Noach kreeg een waarschuwing over iets wat nog niet te zien was. Hij bouwde een ark en redde zo zijn gezin."}]},
+  {"title":"Onderweg zonder kaart","ref":"Hebreeën 11:8-19","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Abraham ging op reis zonder te weten waar hij uit zou komen. In het beloofde land woonde hij in tenten, als vreemdeling."},
+   {"k":"text","text":"Sara kreeg op hoge leeftijd een kind, omdat zij God betrouwbaar vond."},
+   {"k":"verse","passage":{"chapter":11,"from":13,"to":13}},
+   {"k":"text","text":"Toen Abraham op de proef gesteld werd met Izak, rekende hij erop dat God uit de dood kan opwekken."},
+   {"k":"ask","q":"Wat wist Abraham niet toen hij vertrok?","options":["Dat God hem geroepen had","Waar hij terecht zou komen"],"answer":1,"reply":"Hij had de roeping, niet de route. Toch ging hij."}]},
+  {"title":"Mozes en de uittocht","ref":"Hebreeën 11:23-31","icon":"desert","place":"Egypte","visual":"none","beats":[
+   {"k":"text","text":"De ouders van Mozes verborgen hem en waren niet bang voor het bevel van de koning."},
+   {"k":"text","text":"Mozes wilde liever met Gods volk lijden dan genieten aan het hof van de farao."},
+   {"k":"text","text":"Door geloof ging het volk door de Rode Zee en vielen de muren van Jericho. Ook Rachab werd gered."},
+   {"k":"ask","q":"Welke keuze maakte Mozes toen hij groot was?","options":["Bij Gods volk horen, ook als dat pijn deed","Aan het hof blijven om later koning te worden"],"answer":0,"reply":"Hij keek verder dan de schatten van Egypte."}]},
+  {"title":"Winst en verlies","ref":"Hebreeën 11:32-40","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Er is geen tijd voor iedereen. Sommigen overwonnen door geloof koninkrijken of ontkwamen aan gevaar."},
+   {"k":"text","text":"Anderen werden juist bespot, gevangengezet of gedood. Ook zij hadden geloof."},
+   {"k":"verse","passage":{"chapter":11,"from":39,"to":40}},
+   {"k":"text","text":"Ze ontvingen de grote belofte nog niet. God had iets beters op het oog, samen met ons."}]}]},
+ {"t":"map","stage":"Gedachtegang","title":"De weg uit Egypte","focus":["Egypte","Rode Zee","Jericho"],"notes":{"Egypte":"Mozes kiest voor zijn volk","Rode Zee":"Het volk gaat erdoor","Jericho":"De muren vallen"},"tasks":[{"q":"Tik op de plaats waar de muren vielen","place":"Jericho","exp":"Bij Jericho vielen de muren nadat het volk er zeven dagen omheen was getrokken."}]},
+ {"t":"read","stage":"Lezen","wise":"Kies onderweg een persoon uit de rij. Wat zag die nog niet, en wat deed die toch?","passages":[{"chapter":11,"from":1,"to":3},{"chapter":11,"from":8,"to":16}]},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_11_noach","kind":"Wie is het?","q":"Ik werd gewaarschuwd voor iets wat nog niet te zien was en bouwde een ark. Wie ben ik?","options":["Abel","Noach","Abraham"],"answer":1,"exp":"Noach handelde op Gods woord voordat er iets zichtbaar was.","passage":{"chapter":11,"from":7,"to":7}},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_11_lijden","kind":"Waar of onwaar","q":"Volgens dit hoofdstuk ging het gelovigen altijd goed.","options":["Waar","Onwaar"],"answer":1,"exp":"Sommigen wonnen, anderen leden zwaar. Allemaal worden ze gelovigen genoemd.","passage":{"chapter":11,"from":35,"to":38}},
+ {"t":"mc","stage":"Begrip","id":"boek-hebreeen_11_vreemd","kind":"Denkvraag","q":"Waarom noemden deze mensen zich vreemdelingen op aarde?","options":["Omdat zij de taal van hun buren niet spraken","Omdat zij terug wilden naar hun oude land","Omdat zij een beter, hemels vaderland zochten"],"answer":2,"exp":"Hadden ze terug gewild, dan had dat gekund. Ze keken vooruit.","passage":{"chapter":11,"from":13,"to":16}},
+ {"t":"match","stage":"Begrip","id":"boek-hebreeen_11_koppel","pairs":[["Abel","brengt een beter offer"],["Sara","krijgt een kind op hoge leeftijd"],["Rachab","ontvangt de verspieders in vrede"]],"exp":"Heel verschillende mensen, met hetzelfde vertrouwen.","passage":{"chapter":11,"from":4,"to":31}},
+ {"t":"info","stage":"Verdieping","title":"Abraham vertrekt","body":"In Genesis 12 roept God Abraham om zijn land en familie te verlaten, naar een land dat Hij hem zal wijzen. Abraham gaat.","passages":[{"book":"Genesis","chapter":12,"from":1,"to":4}]},
+ {"t":"reflect","stage":"Verdieping","q":"Vertrouwen zonder alles te weten: bij wie durf jij dat, en waarom juist bij die persoon?"}]}

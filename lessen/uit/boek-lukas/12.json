@@ -6,7 +6,7 @@
   {
    "t": "info",
    "stage": "Context",
-   "title": "Temidden van duizenden",
+   "title": "Te midden van duizenden",
    "body": "Een grote menigte verdringt zich rond Jezus. Hij spreekt over angst, bezit, zorgen en waakzaam zijn.",
    "facts": [
     {
@@ -59,11 +59,11 @@
      "beats": [
       {
        "k": "text",
-       "text": "Jezus waarschuwt voor huichelen: alles wat verborgen is, komt aan het licht."
+       "text": "Jezus waarschuwt voor de zuurdesem van de farizeeën: huichelen. Want alles wat verborgen is, komt aan het licht."
       },
       {
        "k": "text",
-       "text": "Vrees niet wie alleen het lichaam kan doden, zegt Hij. Heb ontzag voor God. Die vergeet geen enkele mus, en jullie zijn veel meer waard."
+       "text": "Vrees niet wie alleen het lichaam kan doden, zegt Hij. Heb wel ontzag voor God, die ook na de dood macht heeft. Hij vergeet geen enkele mus, en jullie zijn veel meer waard."
       },
       {
        "k": "text",
@@ -149,7 +149,7 @@
       },
       {
        "k": "text",
-       "text": "De mensen kunnen het weer voorspellen, maar herkennen deze tijd niet. Maak het dus goed voor het te laat is."
+       "text": "De mensen kunnen het weer voorspellen, maar herkennen deze tijd niet. En wie ruzie heeft, kan die beter bijleggen voordat het voor de rechter komt."
       },
       {
        "k": "ask",
@@ -157,7 +157,7 @@
        "options": [
         "Hij laat hen aan tafel gaan en bedient hen",
         "Hij stuurt hen meteen weer aan het werk",
-        "Hij geeft hun een dag vrij in de stad"
+        "Hij gaat zelf slapen en laat hen waken"
        ],
        "answer": 0,
        "reply": "Een verrassende omkering: de heer dient zijn knechten."
@@ -203,9 +203,9 @@
    "kind": "Meerkeuze",
    "q": "Wat wil Jezus zeggen met de mussen?",
    "options": [
-    "Vogels zijn belangrijker dan mensen",
-    "Je mag geen dieren verkopen",
-    "God vergeet zelfs het kleine niet, en jullie nog minder"
+    "God zorgt voor de vogels, maar minder voor mensen",
+    "Wie God vertrouwt, kan nooit iets ergs overkomen",
+    "God vergeet zelfs een mus niet, en jullie zijn meer waard"
    ],
    "answer": 2,
    "exp": "Daarom hoeven zijn vrienden niet bang te zijn (12:6-7).",
@@ -240,9 +240,9 @@
    "kind": "Denkvraag",
    "q": "Waarom zegt Jezus iets over schat en hart?",
    "options": [
-    "Je moet je geld dicht bij je bewaren",
+    "Wie weinig bezit, heeft vanzelf een goed hart",
     "Wat je het meest waard vindt, trekt je aandacht en liefde",
-    "Alleen arme mensen hebben een hart"
+    "Je gevoel bepaalt hoeveel iets werkelijk waard is"
    ],
    "answer": 1,
    "exp": "Je hart gaat mee met wat voor jou een schat is (12:34).",
@@ -281,7 +281,7 @@
    "t": "info",
    "stage": "Verdieping",
    "title": "Vrede en verdeeldheid",
-   "body": "Lukas vertelt ook dat engelen vrede aankondigen. Toch zegt Jezus hier dat Hij verdeeldheid brengt. Veel uitleggers lezen dit zo: de keuze voor of tegen Hem kan dwars door gezinnen lopen."
+   "body": "Bij de geboorte van Jezus spreken engelen over vrede (2:14). Toch zegt Jezus hier dat Hij verdeeldheid brengt. Veel uitleggers lezen dit zo: de keuze voor of tegen Hem kan dwars door gezinnen lopen."
   },
   {
    "t": "reflect",

@@ -63,7 +63,7 @@
       },
       {
        "k": "text",
-       "text": "Op een andere sabbat is er een man met een verschrompelde hand. Jezus vraagt: mag je dan goeddoen of kwaaddoen?"
+       "text": "Op een andere sabbat is er een man met een verschrompelde hand. Jezus vraagt: wat mag op sabbat, goed doen of kwaad doen?"
       },
       {
        "k": "text",
@@ -211,7 +211,7 @@
    "options": [
     "Kijk eerst eerlijk naar je eigen fouten",
     "Help nooit iemand met zijn fouten",
-    "Alleen timmerlieden mogen oordelen"
+    "De fouten van anderen zijn altijd groter"
    ],
    "answer": 0,
    "exp": "Eerst de balk, dan pas de splinter van de ander (6:42).",
@@ -233,7 +233,7 @@
     "Vrienden hebben geen liefde nodig"
    ],
    "answer": 1,
-   "exp": "Jezus vraagt een liefde die niet op iets terug rekent (6:32-35).",
+   "exp": "Jezus vraagt een liefde die niets terug verwacht (6:32-35).",
    "passage": {
     "chapter": 6,
     "from": 32,

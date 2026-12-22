@@ -115,11 +115,11 @@
        "q": "Waarom worden de mensen boos?",
        "options": [
         "Jezus wijst op Gods hulp aan mensen buiten Israël",
-        "Jezus weigert uit de rol te lezen",
-        "Jezus komt te laat in de synagoge"
+        "Jezus zegt dat Jesaja zich heeft vergist",
+        "Jezus geneest in de synagoge iemand op de sabbat"
        ],
        "answer": 0,
-       "reply": "Ze hadden gehoopt dat Hij vooral voor hen iets zou doen."
+       "reply": "Jezus laat zien dat Gods hulp niet alleen voor de eigen mensen is."
       }
      ]
     },
@@ -250,7 +250,7 @@
     "Niemand is er nog ziek"
    ],
    "answer": 0,
-   "exp": "Het goede nieuws van het koninkrijk is voor meer dan een stad (4:43).",
+   "exp": "Het goede nieuws van het koninkrijk is voor meer dan één stad (4:43).",
    "passage": {
     "chapter": 4,
     "from": 42,

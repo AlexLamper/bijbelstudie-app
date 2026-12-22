@@ -1,0 +1,37 @@
+{"title":"Klein roer, groot schip","chapter":3,"book":"Jakobus","steps":[
+ {"t":"info","stage":"Context","title":"Woorden doen iets","body":"Leraren gebruiken veel woorden. Jakobus zegt dat niet te veel mensen leraar moeten willen worden, want zij worden strenger beoordeeld. Dan gaat het over de tong, dus over wat mensen zeggen.","facts":[
+  {"icon":"warning","label":"De tong","value":"Een beeld voor ons spreken"},
+  {"icon":"star","label":"Wijsheid","value":"Zie je niet aan mooie praat, maar aan gedrag"}]},
+ {"t":"outline","stage":"Context","title":"Het derde deel","body":"Een heel hoofdstuk over spreken en wijsheid.","current":2,"parts":[
+  {"icon":"mountain","title":"Beproeving en wijsheid","range":"1","desc":"Volhouden en doen."},
+  {"icon":"people","title":"Aanzien en werken","range":"2","desc":"Geloof en daden."},
+  {"icon":"warning","title":"De tong","range":"3","desc":"De macht van woorden."},
+  {"icon":"pray","title":"Ruzie, rijkdom, gebed","range":"4-5","desc":"Geduld en gebed."}]},
+ {"t":"mc","stage":"Context","id":"boek-jakobus_3_context","kind":"Meerkeuze","q":"Waarom waarschuwt Jakobus wie leraar wil worden?","options":["Omdat leraren nooit betaald krijgen","Omdat leraren strenger beoordeeld worden","Omdat leraren niet mogen reizen"],"answer":1,"exp":"Wie anderen onderwijst, draagt extra verantwoordelijkheid. Jakobus rekent zichzelf erbij.","passage":{"chapter":3,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jakobus 3","scenes":[
+  {"title":"Teugel en roer","ref":"Jakobus 3:1-5","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Wij struikelen allemaal vaak. Wie nooit iets verkeerds zegt, kan zijn hele lichaam in toom houden."},
+   {"k":"text","text":"Een klein bit in de mond stuurt een heel paard. Een klein roer draait een groot schip in harde wind."},
+   {"k":"text","text":"Zo is de tong klein, maar met grote gevolgen."},
+   {"k":"ask","q":"Wat hebben het bit en het roer met elkaar gemeen?","options":["Iets kleins stuurt iets groots","Iets ouds vervangt iets nieuws"],"answer":0,"reply":"Daarom past de vergelijking met de tong."}]},
+  {"title":"Een vonk in het bos","ref":"Jakobus 3:5-8","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Een klein vuur kan een heel bos in brand zetten. De tong is ook zo'n vuur en kan het hele leven aantasten."},
+   {"k":"text","text":"Mensen temmen wilde dieren, vogels en zeedieren."},
+   {"k":"verse","passage":{"chapter":3,"from":8,"to":8}},
+   {"k":"text","text":"Dat klinkt streng. Jakobus wil dat niemand denkt: dit heb ik wel onder de knie."}]},
+  {"title":"Een bron, twee smaken","ref":"Jakobus 3:9-12","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Met dezelfde mond prijzen wij God en vervloeken wij mensen, die op God lijken. Zo moet het niet."},
+   {"k":"text","text":"Een bron geeft niet zoet en bitter water tegelijk. Een vijgenboom draagt geen olijven."},
+   {"k":"ask","q":"Waarom is vloeken tegen mensen zo ernstig volgens Jakobus?","options":["Omdat mensen naar Gods gelijkenis gemaakt zijn","Omdat mensen altijd terugvloeken"],"answer":0,"reply":"Wie een mens kleinmaakt, raakt iemand die op God lijkt."}]},
+  {"title":"Twee soorten wijsheid","ref":"Jakobus 3:13-18","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Wie wijs is, laat dat zien in een goed en zachtmoedig leven."},
+   {"k":"text","text":"Jaloezie en ruziezucht brengen onrust en allerlei kwaad. Dat is geen wijsheid van boven."},
+   {"k":"verse","passage":{"chapter":3,"from":17,"to":17}},
+   {"k":"text","text":"Wie vrede maakt, zaait iets goeds dat vrucht geeft."}]}]},
+ {"t":"read","stage":"Lezen","wise":"Schrijf in gedachten de beelden op die Jakobus gebruikt. Welke blijft bij je hangen?","passages":[{"chapter":3,"from":2,"to":12}]},
+ {"t":"mc","stage":"Begrip","id":"boek-jakobus_3_mond","kind":"Meerkeuze","q":"Wat vindt Jakobus niet kloppen aan onze mond?","options":["Dat hij God prijst en mensen vervloekt","Dat hij te weinig zegt in de bijeenkomst","Dat hij alleen over dieren en schepen praat"],"answer":0,"exp":"Uit een mond komt zegen en vloek. Dat hoort niet samen.","passage":{"chapter":3,"from":9,"to":10}},
+ {"t":"mc","stage":"Begrip","id":"boek-jakobus_3_wijs","kind":"Denkvraag","q":"Waaraan herken je volgens dit hoofdstuk echte wijsheid?","options":["Aan wie elke discussie wint","Aan vrede, mildheid en goede daden","Aan wie de meeste boeken kent"],"answer":1,"exp":"Wijsheid van boven is vreedzaam en vol barmhartigheid.","passage":{"chapter":3,"from":13,"to":17}},
+ {"t":"mc","stage":"Begrip","id":"boek-jakobus_3_temmen","kind":"Waar of onwaar","q":"Jakobus zegt dat de tong makkelijker te temmen is dan een dier.","options":["Waar","Onwaar"],"answer":1,"exp":"Dieren worden getemd, maar de tong kan geen mens temmen.","passage":{"chapter":3,"from":7,"to":8}},
+ {"t":"match","stage":"Begrip","id":"boek-jakobus_3_koppel","pairs":[["Bit","stuurt het hele paard"],["Roer","draait een groot schip"],["Klein vuur","zet veel hout in brand"]],"exp":"Drie kleine dingen met een groot effect.","passage":{"chapter":3,"from":3,"to":5}},
+ {"t":"info","stage":"Verdieping","title":"Vredestichters","body":"Het slot van dit hoofdstuk doet denken aan wat Jezus op de berg zegt: gelukkig zijn wie vrede stichten.","passages":[{"book":"Mattheüs","chapter":5,"from":9,"to":9}]},
+ {"t":"reflect","stage":"Verdieping","q":"Denk aan een zin die iemand ooit tegen je zei en die je nog weet. Wat deed die met je?"}]}

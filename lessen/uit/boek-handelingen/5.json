@@ -5,7 +5,7 @@
 {"title":"Ananias en Saffira","ref":"Handelingen 5:1-11","icon":"warning","place":null,"visual":"none","beats":[
 {"k":"text","text":"Ananias en Saffira verkopen grond. Samen houden zij een deel van het geld achter, maar Ananias brengt de rest alsof het alles is."},
 {"k":"text","text":"Petrus zegt: je had het mogen houden. Je hebt niet tegen mensen gelogen, maar tegen God. Ananias valt dood neer."},
-{"k":"text","text":"Ongeveer drie uur later komt Saffira. Zij houdt de leugen vol en sterft ook. Grote ontzag en vrees komt over de gemeente en over allen die het horen."},
+{"k":"text","text":"Ongeveer drie uur later komt Saffira. Zij houdt de leugen vol en sterft ook. De hele gemeente en ieder die het hoort, wordt erg bang."},
 {"k":"ask","q":"Wat was het kwaad van Ananias en Saffira?","options":["Zij verkochten hun grond te laat","Zij deden alsof zij alles gaven en logen erover","Zij gaven niet al hun bezit weg"],"answer":1,"reply":"Een deel houden mocht. Het ging om bedrog tegenover God."}]},
 {"title":"Velen worden genezen","ref":"Handelingen 5:12-16","icon":"heal","place":"Solomon’s Portico","visual":"none","beats":[
 {"k":"text","text":"De apostelen doen veel tekenen. De gelovigen komen samen in de zuilengang van Salomo. Er komen steeds meer mannen en vrouwen bij."},
@@ -16,11 +16,11 @@
 {"k":"ask","q":"Wat doen de apostelen na hun bevrijding?","options":["Zij vluchten de stad uit","Zij geven les in de tempel","Zij verstoppen zich bij vrienden"],"answer":1,"reply":"Zij gaan juist naar de plek waar iedereen hen kan zien."}]},
 {"title":"Het advies van Gamaliël","ref":"Handelingen 5:27-42","icon":"scroll","place":null,"visual":"none","beats":[
 {"k":"text","text":"Weer staan zij voor de Raad. Petrus en de apostelen zeggen dat zij God meer moeten gehoorzamen dan mensen. De leiders willen hen doden."},
-{"k":"text","text":"Gamaliël, een geacht leraar, raadt af. Komt dit werk van mensen, dan houdt het vanzelf op. Komt het van God, dan kun je het niet tegenhouden."},
+{"k":"text","text":"Gamaliël, een geacht leraar, raadt dat af. Komt dit werk van mensen, dan houdt het vanzelf op. Komt het van God, dan kun je het niet tegenhouden."},
 {"k":"text","text":"Zij worden gegeseld en gaan blij weg omdat zij voor de naam van Jezus mochten lijden. Zij blijven elke dag leren."}]}]},
 {"t":"order","stage":"Verhaallijn","id":"boek-handelingen_5_volgorde","q":"Zet deze gebeurtenissen in volgorde","items":["Ananias brengt een deel van het geld","De apostelen worden gevangen gezet","Een engel opent de deuren","Gamaliël geeft raad"],"exp":"Ananias (1-2), gevangenis (18), engel (19), Gamaliël (34-39).","passage":{"chapter":5,"from":1,"to":39}},
 {"t":"read","stage":"Lezen","wise":"Volg de redenering van Gamaliël. Welke twee mogelijkheden ziet hij?","passages":[{"chapter":5,"from":29,"to":42}]},
-{"t":"mc","stage":"Begrip","id":"boek-handelingen_5_gam","kind":"Wie is het?","q":"Ik ben een farizeeër en leraar, en ik raad de Raad aan deze mannen te laten gaan. Wie ben ik?","options":["Gamaliël","Theudas","De hogepriester"],"answer":0,"exp":"Hij was een wetgeleerde die door het volk werd gewaardeerd (5:34).","passage":{"chapter":5,"from":34,"to":35}},
+{"t":"mc","stage":"Begrip","id":"boek-handelingen_5_gam","kind":"Wie is het?","q":"Ik ben een farizeeër en leraar, en ik zeg tegen de Raad: laat deze mannen gaan. Wie ben ik?","options":["Gamaliël","Theudas","De hogepriester"],"answer":0,"exp":"Hij was een wetgeleerde die door het volk werd gewaardeerd (5:34).","passage":{"chapter":5,"from":34,"to":35}},
 {"t":"mc","stage":"Begrip","id":"boek-handelingen_5_waar","kind":"Waar of onwaar","q":"Na de geseling stoppen de apostelen met hun onderwijs.","options":["Waar","Onwaar"],"answer":1,"exp":"Zij gaan elke dag door, in de tempel en in de huizen (5:42).","passage":{"chapter":5,"from":40,"to":42}},
 {"t":"mc","stage":"Begrip","id":"boek-handelingen_5_denk","kind":"Denkvraag","q":"Wanneer zeggen de apostelen nee tegen de leiders?","options":["Als gehoorzamen aan hen ongehoorzaam zijn aan God betekent","Altijd als iemand hun iets vraagt","Alleen als het volk erom vraagt"],"answer":0,"exp":"Zij hadden een opdracht van God gekregen; een verbod kan die niet opheffen (5:20 en 29).","passage":{"chapter":5,"from":28,"to":29}},
 {"t":"match","stage":"Begrip","id":"boek-handelingen_5_koppel","pairs":[["Saffira","houdt de leugen vol"],["De engel","opent de deuren"],["De dienaars","vinden een lege kerker"]],"exp":"Zie vers 8, vers 19 en vers 22-23.","passage":{"chapter":5,"from":8,"to":23}},
