@@ -7,7 +7,6 @@ APP="$(cd "$(dirname "$0")/.." && pwd)"; WEB="$(cd "$1" && pwd)"; WAT="$2"
 [ "$(git -C "$APP" branch --show-current)" = lessen ] || { echo "Sta op branch lessen"; exit 1; }
 [ -z "$(git -C "$APP" status --porcelain)" ] || { echo "App-repo heeft losse wijzigingen, commit die eerst"; exit 1; }
 [ -z "$(git -C "$WEB" status --porcelain)" ] || { echo "Website-repo heeft losse wijzigingen"; exit 1; }
-[ -f "$WEB/lib/leerpad/server.ts" ] || { git -C "$WEB" fetch origin; git -C "$WEB" checkout main; git -C "$WEB" pull --ff-only origin main; }
 
 # App: het nieuwste main erbij, bouwen, controleren, en dan pas naar main.
 cd "$APP"
