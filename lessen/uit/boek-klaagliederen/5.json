@@ -1,8 +1,8 @@
 {"title":"Breng ons terug","chapter":5,"book":"Klaagliederen","steps":[
- {"t":"info","stage":"Context","title":"Een gebed van het volk","body":"Het laatste gedicht is een gebed. Mensen die zijn achtergebleven vertellen God hoe hun leven nu is. Zij spreken samen, als wij.","facts":[
+ {"t":"info","stage":"Context","title":"Een gebed van het volk","body":"Het laatste gedicht is een gebed. Mensen die de ramp hebben meegemaakt, vertellen God hoe hun leven nu is. Zij spreken samen, als wij.","facts":[
   {"icon":"pray","label":"Vorm","value":"Een gebed tot de HEER"},
   {"icon":"book","label":"Bijzonder","value":"Ook 22 verzen, maar niet op alfabet"}]},
- {"t":"outline","stage":"Context","title":"Het slot van het boek","body":"Na vier gedichten over de ramp richt het volk zich nu rechtstreeks tot God.","current":4,"parts":[
+ {"t":"outline","stage":"Context","title":"Het slot van het boek","body":"De eerste vier gedichten volgen het alfabet, dit laatste niet meer. Het hele gedicht is nu een gebed, rechtstreeks tot God.","current":4,"parts":[
   {"icon":"house","title":"De verlaten stad","range":"1","desc":"Jeruzalem is als een weduwe."},
   {"icon":"warning","title":"De dag van Gods toorn","range":"2","desc":"Wat er met de stad en de tempel gebeurt."},
   {"icon":"heart","title":"Ik ben de man","range":"3","desc":"Een persoonlijke klacht, met hoop in het midden."},
@@ -12,13 +12,13 @@
  {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Klaagliederen 5","scenes":[
   {"title":"Zie wat ons is gebeurd","ref":"Klaagliederen 5:1-10","icon":"house","place":null,"visual":"none","beats":[
    {"k":"text","text":"Het gebed begint met een vraag: HEER, denk aan wat ons is overkomen en kijk naar onze schande."},
-   {"k":"text","text":"Het land en de huizen zijn in handen van vreemden. Kinderen hebben geen vader meer. Zelfs voor water en hout moet worden betaald."},
-   {"k":"text","text":"Brood halen is levensgevaarlijk. De honger is zo erg dat de huid gloeit als een oven."},
+   {"k":"text","text":"Het land en de huizen zijn in handen van vreemden. Zij zijn als wezen zonder vader, en hun moeders zijn als weduwen. Zelfs voor water en hout moet worden betaald."},
+   {"k":"text","text":"Brood halen is levensgevaarlijk. De honger is zelfs aan hun huid te zien. En zij dragen de gevolgen van wat hun voorouders verkeerd deden."},
    {"k":"ask","q":"Wat vraagt het volk aan het begin van God?","options":["Dat Hij vergeet wat er vroeger is gebeurd","Dat Hij ziet en bedenkt wat er is gebeurd","Dat Hij hen naar een ander land laat verhuizen"],"answer":1,"reply":"Zij willen gezien worden. Daarom noemen zij hun nood stuk voor stuk."}]},
   {"title":"Niemand wordt gespaard","ref":"Klaagliederen 5:11-18","icon":"crowd","place":"Zion","visual":"none","beats":[
-   {"k":"text","text":"Vrouwen en meisjes worden verkracht. Leiders worden opgehangen en ouderen niet geëerd. Jonge mensen moeten zwaar werk doen."},
+   {"k":"text","text":"Vrouwen en meisjes worden verkracht. Leiders worden opgehangen en oude mensen krijgen geen respect. Jonge mensen moeten zwaar werk doen."},
    {"k":"text","text":"De vreugde is weg: geen muziek en geen dans meer. De berg Sion ligt verlaten, wilde dieren lopen er rond."},
-   {"k":"text","text":"Het volk zegt ook: wij hebben gezondigd. Eerder noemde het de zonden van de voorouders, maar het wijst niet alleen naar hen."},
+   {"k":"text","text":"Het volk zegt ook: wij hebben gezondigd. Het wijst dus niet alleen naar de voorouders."},
    {"k":"ask","q":"Hoe kijkt het volk naar de schuld?","options":["Alleen de vijand heeft iets verkeerd gedaan","Alleen de voorouders hebben gezondigd","De voorouders en ook zijzelf hebben gezondigd"],"answer":2,"reply":"Vers 7 spreekt over de vaders, vers 16 over wij."}]},
   {"title":"U blijft","ref":"Klaagliederen 5:19-22","icon":"crown","place":null,"visual":"none","beats":[
    {"k":"text","text":"Dan kijkt het gebed omhoog. Alles is ingestort, maar de HEER blijft voor altijd Koning."},
@@ -28,7 +28,7 @@
  {"t":"order","stage":"Gedachtegang","id":"boek-klaagliederen_5_volgorde","q":"Zet de stappen van het gebed in de goede volgorde","items":["Zie onze schande","Onze vreugde is verdwenen","U regeert voor altijd","Breng ons terug bij U"],"exp":"Het gebed gaat van de nood naar God zelf en eindigt met een vraag om herstel.","passage":{"chapter":5,"from":1,"to":22}},
  {"t":"read","stage":"Lezen","wise":"Lees de laatste verzen twee keer. Wat weten de bidders zeker over God, en wat weten zij niet?","passages":[{"chapter":5,"from":1,"to":5},{"chapter":5,"from":14,"to":22}]},
  {"t":"mc","stage":"Begrip","id":"boek-klaagliederen_5_troon","kind":"Denkvraag","q":"Waarom is het belangrijk dat Gods troon blijft?","options":["Dan hoeft het volk niet meer te bidden","Dan is de stad al weer opgebouwd","Dan is er nog Iemand bij wie zij terechtkunnen"],"answer":2,"exp":"Stad en tempel zijn gevallen, maar God regeert nog. Daarom heeft bidden zin.","passage":{"chapter":5,"from":19,"to":19}},
- {"t":"mc","stage":"Begrip","id":"boek-klaagliederen_5_terug","kind":"Meerkeuze","q":"Wat vraagt het volk in vers 21?","options":["Dat God hen bij Zich terugbrengt","Dat God de tijd van de koningen laat vergeten","Dat God de vijand hun vriend maakt"],"answer":0,"exp":"Zij vragen niet alleen om betere tijden, maar ook om herstel van de band met God.","passage":{"chapter":5,"from":21,"to":21}},
+ {"t":"mc","stage":"Begrip","id":"boek-klaagliederen_5_terug","kind":"Meerkeuze","q":"Wat vraagt het volk in vers 21?","options":["Dat God hen bij Zich terugbrengt","Dat God hen alles van vroeger laat vergeten","Dat God de vijand hun vriend maakt"],"answer":0,"exp":"Zij vragen niet alleen om betere tijden, maar ook om herstel van de band met God.","passage":{"chapter":5,"from":21,"to":21}},
  {"t":"mc","stage":"Begrip","id":"boek-klaagliederen_5_einde","kind":"Waar of onwaar","q":"Het boek eindigt ermee dat alle problemen zijn opgelost.","options":["Waar","Onwaar"],"answer":1,"exp":"Het slot blijft open. Het volk weet nog niet hoe het verder gaat (5:22).","passage":{"chapter":5,"from":20,"to":22}},
  {"t":"match","stage":"Begrip","id":"boek-klaagliederen_5_koppel","pairs":[["De huizen","zijn in handen van vreemden"],["De muziek","is verstomd"],["De troon van God","blijft van geslacht tot geslacht"]],"exp":"Wat mensen hadden gaat verloren, maar God blijft.","passage":{"chapter":5,"from":2,"to":19}},
  {"t":"info","stage":"Verdieping","title":"Dezelfde vraag bij Jeremia","body":"De bede om teruggebracht te worden klinkt ook in Jeremia. Daar vraagt Efraïm, een naam voor een deel van Israël, of God hem wil laten terugkeren.","passages":[{"book":"Jeremia","chapter":31,"from":18,"to":18}]},

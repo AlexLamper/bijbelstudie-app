@@ -2,7 +2,7 @@
  {"t":"info","stage":"Context","title":"Vroeger en nu","body":"Het vierde gedicht zet twee tijden naast elkaar. Vroeger had Jeruzalem glans en rijkdom. Tijdens en na de belegering, toen vijanden de stad insloten, is daar niets van over.","facts":[
   {"icon":"crown","label":"Vroeger","value":"Aanzien, mooi eten en dure kleren"},
   {"icon":"grain","label":"Nu","value":"Honger en dorst op straat"}]},
- {"t":"outline","stage":"Context","title":"Het vierde gedicht","body":"Na de hoop van hoofdstuk 3 kijkt de dichter opnieuw naar de stad.","current":3,"parts":[
+ {"t":"outline","stage":"Context","title":"Het vierde gedicht","body":"Na de hoop van hoofdstuk 3 kijkt de dichter weer naar de straten. De verzen volgen opnieuw het alfabet, maar zijn korter dan in de eerste twee gedichten.","current":3,"parts":[
   {"icon":"house","title":"De verlaten stad","range":"1","desc":"Jeruzalem is als een weduwe."},
   {"icon":"warning","title":"De dag van Gods toorn","range":"2","desc":"Wat er met de stad en de tempel gebeurt."},
   {"icon":"heart","title":"Ik ben de man","range":"3","desc":"Een persoonlijke klacht, met hoop in het midden."},
@@ -12,9 +12,9 @@
  {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Klaagliederen 4","scenes":[
   {"title":"Kostbaar als goud","ref":"Klaagliederen 4:1-10","icon":"crown","place":"Jeruzalem","visual":"none","beats":[
    {"k":"text","text":"Goud is dof geworden. Daarmee bedoelt de dichter de mensen van Sion. Zij waren zo kostbaar als goud, en worden nu behandeld als goedkope kruiken van klei."},
-   {"k":"text","text":"Kleine kinderen hebben dorst en vragen om brood, maar niemand geeft het. Mensen die eerst het beste aten, zwerven uitgehongerd over straat."},
-   {"k":"ask","q":"Wat bedoelt de dichter met het doffe goud?","options":["De munten die de vijand meeneemt","De versiering op de poorten van de stad","De mensen van Sion die hun waarde lijken te verliezen"],"answer":2,"reply":"Vers 2 legt het beeld uit: het gaat over de kinderen van Sion."},
-   {"k":"text","text":"De honger wordt zo erg dat zelfs liefdevolle moeders hun eigen kinderen eten. De dichter noemt het kort. Sneuvelen door het zwaard noemt hij minder erg dan verhongeren."}]},
+   {"k":"text","text":"Kleine kinderen hebben dorst en vragen om brood, maar niemand geeft het. Mensen die eerst het lekkerste aten, kwijnen nu weg op straat."},
+   {"k":"ask","q":"Wat bedoelt de dichter met het doffe goud?","options":["De munten die de vijand meeneemt","De versiering op de poorten van de stad","De mensen van Sion die hun waarde lijken te verliezen"],"answer":2,"reply":"Vers 2 legt het beeld uit: het gaat over de kinderen van Sion, dat zijn de inwoners."},
+   {"k":"text","text":"Wie door het zwaard viel, was volgens de dichter beter af dan wie honger leed. De nood is zo groot dat zelfs liefdevolle moeders hun eigen kinderen eten."}]},
   {"title":"Hoe kon dit gebeuren?","ref":"Klaagliederen 4:11-16","icon":"question","place":null,"visual":"none","beats":[
    {"k":"text","text":"De dichter zegt dat de HEER zijn toorn heeft uitgestort. Niemand op aarde had gedacht dat een vijand ooit de poorten van Jeruzalem zou binnenkomen."},
    {"k":"text","text":"Hij wijst op de zonden van profeten en priesters. Zij hebben midden in de stad onschuldig bloed vergoten."},
@@ -22,7 +22,7 @@
    {"k":"text","text":"Nu zwerven zij rond als blinden. Mensen roepen dat ze uit de buurt moeten blijven, omdat ze onrein zijn."}]},
   {"title":"Opgejaagd","ref":"Klaagliederen 4:17-20","icon":"road","place":null,"visual":"none","beats":[
    {"k":"text","text":"Nu zegt de dichter wij. Wij keken uit naar hulp van een ander volk, maar dat volk kon ons niet redden."},
-   {"k":"text","text":"De vervolgers waren sneller dan arenden. Zelfs de gezalfde van de HEER, de koning, werd gevangen. Van hem hadden zij bescherming verwacht."}]},
+   {"k":"text","text":"De vervolgers waren sneller dan arenden. Zelfs de gezalfde van de HEER werd gevangen, waarschijnlijk de koning. Van hem hadden zij bescherming verwacht."}]},
   {"title":"Edom en Sion","ref":"Klaagliederen 4:21-22","icon":"warning","place":"Edom","visual":"map","mapPlaces":["Jeruzalem"],"beats":[
    {"k":"text","text":"Aan het slot spreekt de dichter tegen Edom, een buurvolk. Edom kan nu nog blij zijn, maar de beker komt ook daar. Die beker is een beeld voor straf."},
    {"k":"text","text":"Voor Sion klinkt iets anders: de straf komt tot een einde. Zij zal niet opnieuw worden weggevoerd."},

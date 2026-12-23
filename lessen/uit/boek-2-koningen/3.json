@@ -11,7 +11,7 @@
 {"k":"text","text":"Elisa is scherp tegen Joram: ga maar naar de profeten van uw ouders. Alleen om Josafat wil hij helpen."},
 {"k":"text","text":"Hij laat een muzikant spelen. Dan komt de hand van de HEER op hem."},
 {"k":"text","text":"Elisa zegt: graaf veel kuilen in dit dal. Er komt geen wind en geen regen, en toch zal het vol water komen. Ook zal de HEER Moab in hun macht geven."},
-{"k":"ask","q":"Wat moeten de soldaten doen, nog voor er water is?","options":["Kuilen graven in het dal","Een muur om het kamp bouwen"],"answer":0,"reply":"Ze bereiden zich voor op water dat ze nog niet zien."}]},
+{"k":"ask","q":"Wat belooft Elisa nog meer, naast het water?","options":["De HEER zal Moab in hun macht geven","De koning van Moab zal zich vrijwillig overgeven"],"answer":0,"reply":"Het water is niet alles: Elisa spreekt ook over de strijd tegen Moab."}]},
 {"title":"Rood water","ref":"2 Koningen 3:20-25","icon":"water","place":"Moab","visual":"none","beats":[
 {"k":"text","text":"In de ochtend komt het water uit de richting van Edom en vult het land."},
 {"k":"text","text":"De Moabieten zien het in de zon rood glanzen. Ze denken dat het bloed is en dat de drie koningen elkaar hebben verslagen."},

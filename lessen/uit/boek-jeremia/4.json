@@ -94,7 +94,7 @@
       },
       {
        "k": "text",
-       "text": "Ook Jeremia heeft moeite: hij zegt tegen God dat het volk vrede verwachtte en nu het zwaard krijgt."
+       "text": "Ook Jeremia heeft moeite: hij zegt tegen God dat het volk misleid is. Het hoorde over vrede, en nu komt het zwaard."
       },
       {
        "k": "text",
@@ -134,7 +134,7 @@
        "options": [
         "Het doet hem diep pijn",
         "Hij is blij dat hij gelijk krijgt",
-        "Hij haalt zijn schouders op"
+        "Hij wordt woedend op de vijand"
        ],
        "answer": 0,
        "reply": "Jeremia brengt harde woorden, maar hij staat er niet koud bij."
@@ -171,7 +171,7 @@
   {
    "t": "read",
    "stage": "Lezen",
-   "wise": "Let op de vier keer dat Jeremia rondkijkt. Wat mist hij telkens in het land dat hij ziet?",
+   "wise": "Let op de vier keer dat Jeremia rondkijkt. Wat is er telkens veranderd of verdwenen?",
    "passages": [
     {
      "chapter": 4,
@@ -265,7 +265,7 @@
   {
    "t": "info",
    "stage": "Verdieping",
-   "title": "Terug naar voor de schepping",
+   "title": "Net als in het begin van Genesis",
    "body": "De woorden woest en leeg staan ook in Genesis 1, over de aarde voordat God haar ordende. Jeremia schildert het oordeel zo alsof de schepping wordt teruggedraaid.",
    "passages": [
     {

@@ -117,7 +117,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Hele gezinnen bakken koeken voor de zogenoemde koningin van de hemel en eren andere goden. Jeremia mag niet voor het volk bidden."
+       "text": "Jeremia mag niet voor het volk bidden. Hele gezinnen bakken koeken voor de zogenoemde koningin van de hemel en eren andere goden."
       },
       {
        "k": "text",
@@ -192,7 +192,7 @@
    "options": [
     "De tempelnaam vaak herhalen",
     "Weduwen en vreemdelingen niet onderdrukken",
-    "Koeken bakken voor de hemel"
+    "Koeken bakken voor de koningin van de hemel"
    ],
    "answer": 1,
    "exp": "God noemt recht doen en zorg voor wie kwetsbaar is (vers 5-6).",
@@ -210,8 +210,8 @@
    "q": "Waarom waarschuwt Jeremia voor het herhalen van de woorden over de tempel?",
    "options": [
     "Het volk gebruikt ze als een soort veiligheidsspreuk",
-    "Er staan drie tempels in Jeruzalem",
-    "Ze weten niet goed waar de tempel is"
+    "Alleen priesters mogen die woorden zeggen",
+    "Ze zijn die woorden bijna helemaal vergeten"
    ],
    "answer": 0,
    "exp": "Het volk vertrouwt op die woorden in plaats van anders te gaan leven (vers 4).",

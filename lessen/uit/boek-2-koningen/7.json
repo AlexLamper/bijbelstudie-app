@@ -5,7 +5,7 @@
 {"title":"Morgen is er eten","ref":"2 Koningen 7:1-2","icon":"grain","place":"Samaria","visual":"none","beats":[
 {"k":"text","text":"Elisa zegt namens de HEER: morgen om deze tijd is meel en gerst weer goedkoop te koop in de poort van Samaria."},
 {"k":"text","text":"Een officier op wie de koning steunt, gelooft het niet: zelfs met vensters in de hemel kan dat niet. Elisa antwoordt: je zult het zien, maar er niet van eten."},
-{"k":"ask","q":"Hoe reageert de officier op Elisa's woord?","options":["Hij houdt het voor onmogelijk","Hij gaat meteen voorraadschuren openen"],"answer":0,"reply":"Hij kan zich niet voorstellen waar het eten vandaan moet komen."}]},
+{"k":"ask","q":"Hoe reageert de officier op Elisa's woord?","options":["Hij houdt het voor onmogelijk","Hij laat meteen de voorraden openen"],"answer":0,"reply":"Hij kan zich niet voorstellen waar het eten vandaan moet komen."}]},
 {"title":"Vier melaatsen","ref":"2 Koningen 7:3-8","icon":"road","place":null,"visual":"none","beats":[
 {"k":"text","text":"Buiten de poort zitten vier melaatse mannen. In de stad en voor de poort wacht de dood. Ze besluiten naar het kamp van de Syriërs te gaan."},
 {"k":"text","text":"Het kamp is leeg. De HEER had de Syriërs het geluid van een groot leger laten horen. Ze waren gevlucht en hadden alles achtergelaten."},

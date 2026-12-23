@@ -10,9 +10,9 @@
    {"k":"text","text":"Josafat vraagt of er nog een profeet van de HEER is. Er is er een, Micha. Maar Achab haat hem, omdat hij nooit iets goeds voor hem voorspelt."},
    {"k":"ask","q":"Waarom heeft Achab een hekel aan Micha?","options":["Micha komt uit het zuidelijke rijk","Micha voorspelt hem geen goede dingen","Micha heeft geweigerd in het leger te gaan"],"answer":1,"reply":"Achab wil liever horen wat hem goed uitkomt."}]},
   {"title":"Het beeld van Micha","ref":"1 Koningen 22:13-28","icon":"scroll","place":"Samaria","visual":"none","beats":[
-   {"k":"text","text":"Micha belooft alleen te zeggen wat de HEER zegt. Hij ziet Israël verspreid, als schapen zonder herder."},
+   {"k":"text","text":"De bode die Micha haalt, vraagt hem ook goed nieuws te brengen. Micha antwoordt dat hij alleen zegt wat de HEER zegt. Later vertelt hij de koning dat hij Israël verspreid ziet, als schapen zonder herder."},
    {"k":"verse","passage":{"chapter":22,"from":17,"to":17}},
-   {"k":"text","text":"Ook ziet hij de HEER op zijn troon. Daar zegt een geest dat hij de profeten van Achab zal misleiden, en de HEER laat dat toe. Over zulke teksten denken christenen verschillend na."},
+   {"k":"text","text":"Ook ziet hij de HEER op zijn troon. Daar wil een geest de profeten van Achab misleiden, en de HEER zegt dat hij dat mag gaan doen. Over zulke teksten denken christenen verschillend na."},
    {"k":"text","text":"Micha krijgt een klap en moet de gevangenis in. Hij blijft bij zijn woorden: komt Achab veilig terug, dan heeft de HEER niet door hem gesproken."}]},
   {"title":"Vermomd in de strijd","ref":"1 Koningen 22:29-36","icon":"warning","place":"Ramoth-gilead","visual":"none","beats":[
    {"k":"text","text":"Toch trekken de koningen op. Achab vermomt zich, maar Josafat draagt zijn koningskleren."},

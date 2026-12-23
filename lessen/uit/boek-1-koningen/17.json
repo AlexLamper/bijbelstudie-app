@@ -18,7 +18,7 @@
   {"title":"Een arme weduwe","ref":"1 Koningen 17:8-16","icon":"bed","place":"Zarephath","visual":"map","mapPlaces":["Sidon"],"beats":[
    {"k":"text","text":"Nu moet Elia naar Zarfath, bij Sidon, buiten Israël. Bij de poort ziet hij een weduwe hout zoeken. Hij vraagt haar om water en brood."},
    {"k":"text","text":"Ze heeft alleen nog een handvol meel en een beetje olie. Ze wil er een laatste maaltijd van maken voor haar zoon en zichzelf."},
-   {"k":"text","text":"Elia zegt dat ze niet bang hoeft te zijn. Ze mag eerst iets voor hem bakken. De HEER belooft dat het meel en de olie niet opraken tot het weer regent."},
+   {"k":"text","text":"Elia zegt dat ze niet bang hoeft te zijn. Hij vraagt haar eerst iets voor hem te bakken. De HEER belooft dat het meel en de olie niet opraken tot het weer regent."},
    {"k":"text","text":"De vrouw doet wat Elia zegt. Lange tijd hebben zij allemaal te eten."},
    {"k":"ask","q":"Wat gebeurt er met het meel en de olie?","options":["Ze zijn na een dag op","Ze worden door buren gebracht","Ze raken niet op"],"answer":2,"reply":"Het gaat precies zoals de HEER door Elia had gezegd."}]},
   {"title":"De zoon wordt ziek","ref":"1 Koningen 17:17-24","icon":"pray","place":"Zarephath","visual":"none","beats":[

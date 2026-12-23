@@ -58,11 +58,11 @@
       },
       {
        "k": "text",
-       "text": "Toch zegt God verrassend: keer naar Mij terug."
+       "text": "Toch is dat niet Gods laatste woord. Verderop roept Hij zijn volk om terug te komen."
       },
       {
        "k": "text",
-       "text": "Het volk noemt God wel zijn Vader, maar gaat intussen gewoon door met kwaad doen. Ook blijft de regen uit."
+       "text": "De regen blijft uit, maar het volk schaamt zich niet. Het noemt God wel zijn Vader, maar gaat gewoon door met kwaad doen."
       },
       {
        "k": "ask",
@@ -251,7 +251,7 @@
    "q": "Wat belooft God aan wie terugkomt?",
    "options": [
     "Een nieuw land ver in het noorden",
-    "Een leven zonder ooit nog regen",
+    "Overwinningen op alle buurvolken",
     "Leiders die goed voor hen zorgen"
    ],
    "answer": 2,

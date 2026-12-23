@@ -19,7 +19,7 @@
 {"k":"ask","q":"Wat doet Elisa als hij bij het dode kind komt?","options":["Hij stuurt opnieuw Gehazi met de staf","Hij sluit de deur en bidt tot de HEER"],"answer":1,"reply":"De staf alleen hielp niet. Elisa zoekt de HEER."}]},
 {"title":"Eten genoeg","ref":"2 Koningen 4:38-44","icon":"food","place":null,"visual":"none","beats":[
 {"k":"text","text":"In een tijd van honger komt er giftig kruid in de soep van de profeten. Elisa doet er meel in, en de soep kan gegeten worden."},
-{"k":"text","text":"Een man brengt twintig broden en wat graan. Zijn dat niet veel te weinig voor honderd mannen? De HEER zegt dat er zal overblijven, en zo gebeurt het."}]}]},
+{"k":"text","text":"Een man brengt twintig broden en wat graan. Een dienaar vraagt hoe dat genoeg is voor honderd mannen. Elisa zegt dat de HEER belooft dat er zal overblijven. Zo gebeurt het."}]}]},
 {"t":"order","stage":"Verhaallijn","id":"boek-2-koningen_4_volgorde","q":"Zet de verhalen in de goede volgorde","items":["De weduwe giet de olie uit","De vrouw uit Sunem krijgt een zoon","De jongen wordt weer levend","Honderd mannen eten brood"],"exp":"Eerst de weduwe, dan de geboorte, daarna het herstel van de jongen en ten slotte het brood.","passage":{"chapter":4,"from":1,"to":44}},
 {"t":"read","stage":"Lezen","wise":"Volg de moeder. Wat zegt ze onderweg, en aan wie vertelt ze pas wat er werkelijk aan de hand is?","passages":[{"chapter":4,"from":18,"to":37}]},
 {"t":"mc","stage":"Begrip","id":"boek-2-koningen_4_olie","kind":"Waar of onwaar","q":"De olie houdt op als er geen lege vaten meer zijn.","options":["Waar","Onwaar"],"answer":0,"exp":"Als het laatste vat vol is, stopt de olie (4:6).","passage":{"chapter":4,"from":6,"to":6}},

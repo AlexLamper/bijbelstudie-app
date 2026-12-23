@@ -141,7 +141,7 @@
        "q": "Waarom is God niet blij met de offers?",
        "options": [
         "Ze verwerpen intussen wat Hij zegt",
-        "De wierook komt uit de verkeerde winkel",
+        "Offers horen helemaal niet bij zijn wet",
         "Er worden te weinig dieren gebracht"
        ],
        "answer": 0,
@@ -171,7 +171,7 @@
   {
    "t": "read",
    "stage": "Lezen",
-   "wise": "Zoek de drie werkwoorden bij het kruispunt: wat moet je doen voordat je gaat lopen?",
+   "wise": "Kijk in vers 16 wat het volk moet doen om de goede weg te vinden, en wat het antwoordt.",
    "passages": [
     {
      "chapter": 6,

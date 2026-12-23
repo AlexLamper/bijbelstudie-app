@@ -21,7 +21,7 @@
   {"title":"Toch niet met heel zijn hart","ref":"2 Koningen 10:29-36","icon":"heart","place":null,"visual":"none","beats":[
    {"k":"text","text":"Baäl verdwijnt uit Israël. Maar Jehu laat de gouden kalveren in Bethel en Dan staan. Die had koning Jerobeam daar ooit neergezet."},
    {"k":"text","text":"God prijst wat Jehu aan Achabs huis heeft gedaan: zijn nakomelingen mogen tot in het vierde geslacht koning zijn."},
-   {"k":"text","text":"Toch volgt Jehu Gods wet niet met heel zijn hart. In zijn tijd verliest Israël veel land aan Hazaël, de koning van Syrië."}]}]},
+   {"k":"text","text":"Toch volgt Jehu Gods wet niet met heel zijn hart. In zijn tijd verliest Israël veel land aan Hazaël, de koning van Syrië. Na Jehu wordt zijn zoon Joahaz koning."}]}]},
  {"t":"order","stage":"Verhaallijn","id":"boek-2-koningen_10_volgorde","q":"Zet de gebeurtenissen in de goede volgorde.","items":["Jehu schrijft aan de leiders van Samaria","Jehu ontmoet Jonadab","De dienaren van Baäl komen bij elkaar","Het huis van Baäl wordt afgebroken"],"exp":"Eerst rekent Jehu af met Achabs huis, daarna met de dienst aan Baäl.","passage":{"chapter":10,"from":1,"to":27}},
  {"t":"read","stage":"Lezen","wise":"Lees wat Jehu wel doet en wat hij laat staan. Vergelijk daarna wat er in vers 30 en in vers 31 over hem staat.","passages":[{"chapter":10,"from":28,"to":36}]},
  {"t":"mc","stage":"Begrip","id":"boek-2-koningen_10_kalveren","kind":"Meerkeuze","q":"Wat doet Jehu niet weg?","options":["Het huis van Baäl","De gouden kalveren in Bethel en Dan","De beelden van Baäl"],"answer":1,"exp":"Baäl verdwijnt, maar de gouden kalveren blijven staan.","passage":{"chapter":10,"from":28,"to":29}},

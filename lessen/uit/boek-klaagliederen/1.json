@@ -24,7 +24,7 @@
    {"k":"text","text":"Zij ziet wat er gebeurt niet als toeval. Het is de HEER die haar dit verdriet heeft aangedaan, zegt zij."}]},
   {"title":"De HEER is rechtvaardig","ref":"Klaagliederen 1:17-22","icon":"pray","place":null,"visual":"none","beats":[
    {"k":"text","text":"Sion steekt haar handen uit, maar niemand troost haar."},
-   {"k":"text","text":"Toch zegt de stad: de HEER is rechtvaardig. Dat betekent dat Hij eerlijk handelt. Zij heeft zich zelf tegen zijn woord verzet."},
+   {"k":"text","text":"Toch zegt de stad: de HEER is rechtvaardig. Dat betekent dat Hij eerlijk handelt. Zij zegt dat zij zelf niet naar zijn woord heeft willen luisteren."},
    {"k":"ask","q":"Wat erkent de stad over de HEER?","options":["Hij heeft zich vergist","Hij merkt niets van haar verdriet","Hij is rechtvaardig"],"answer":2,"reply":"Zij schuift de schuld niet van zich af. Toch blijft zij tot Hem roepen."},
    {"k":"text","text":"Aan het eind bidt zij dat God ook het kwaad van haar vijanden ziet. Die zijn blij met haar val."}]}]},
  {"t":"order","stage":"Gedachtegang","id":"boek-klaagliederen_1_volgorde","q":"Zet de gedachten van het gedicht in de goede volgorde","items":["De stad zit alleen als een weduwe","De stad vraagt of iemand zulk verdriet kent","De stad zegt dat de HEER rechtvaardig is","De stad bidt over haar vijanden"],"exp":"Het begint met een beeld van de stad. Daarna spreekt zij zelf en eindigt met een gebed.","passage":{"chapter":1,"from":1,"to":22}},

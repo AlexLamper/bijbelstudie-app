@@ -6,7 +6,7 @@
    {"k":"text","text":"Josia doet wat goed is in de ogen van de HEER en wijkt niet naar rechts of naar links."},
    {"k":"text","text":"In zijn achttiende regeringsjaar laat hij de schade aan de tempel herstellen. Timmerlieden en metselaars krijgen geld uit de tempel."},
    {"k":"text","text":"De opzichters hoeven niet precies te verantwoorden wat ze uitgeven, omdat ze eerlijk werken."},
-   {"k":"ask","q":"Waarom hoeven de opzichters geen rekening te geven?","options":["De koning is nog te jong om te rekenen","Zij handelen eerlijk","Het geld is van henzelf"],"answer":1,"reply":"Er is vertrouwen: zij gaan betrouwbaar met het geld om."}]},
+   {"k":"ask","q":"Waarom hoeven de opzichters geen rekening te geven?","options":["De koning telt het geld liever zelf na","Zij handelen eerlijk","Het geld is van henzelf"],"answer":1,"reply":"Er is vertrouwen: zij gaan betrouwbaar met het geld om."}]},
   {"title":"De vondst","ref":"2 Koningen 22:8-13","icon":"scroll","place":null,"visual":"none","beats":[
    {"k":"text","text":"Dan vertelt de hogepriester Hilkia: ik heb het wetboek in de tempel gevonden. Safan leest het en brengt het bij de koning."},
    {"k":"text","text":"Als Josia de woorden hoort, scheurt hij zijn kleren."},
@@ -23,5 +23,5 @@
  {"t":"mc","stage":"Begrip","id":"boek-2-koningen_22_hart","kind":"Denkvraag","q":"Wat waardeert de HEER aan de reactie van Josia?","options":["Dat hij snel een leger verzamelt","Dat hij de schuld bij de bouwlieden legt","Dat de woorden hem raken en hij zich klein maakt"],"answer":2,"exp":"Josia zoekt geen uitvluchten, maar neemt het woord ernstig en buigt voor God.","passage":{"chapter":22,"from":19,"to":19}},
  {"t":"mc","stage":"Begrip","id":"boek-2-koningen_22_waar","kind":"Waar of onwaar","q":"Hulda zegt dat het aangekondigde onheil helemaal niet meer komt.","options":["Waar","Onwaar"],"answer":1,"exp":"Onwaar. Het onheil komt wel, maar Josia zelf zal het niet zien.","passage":{"chapter":22,"from":16,"to":20}},
  {"t":"match","stage":"Begrip","id":"boek-2-koningen_22_koppel","pairs":[["Hilkia","vindt de boekrol"],["Safan","leest voor aan de koning"],["Hulda","spreekt namens de HEER"]],"exp":"Priester, schrijver en profetes hebben elk hun aandeel.","passage":{"chapter":22,"from":8,"to":15}},
- {"t":"info","stage":"Verdieping","title":"Welk boek was dit?","body":"Veel uitleggers denken dat het om Deuteronomium ging, of om een deel ervan. Het hoofdstuk zelf noemt geen naam. In Deuteronomium staat dat Mozes de wet liet bewaren bij de ark.","passages":[{"book":"Deuteronomium","chapter":31,"from":24,"to":26}]},
+ {"t":"info","stage":"Verdieping","title":"Welk boek was dit?","body":"Veel uitleggers denken dat het om Deuteronomium ging, of om een deel ervan. Anderen zijn daar niet zeker van, want het hoofdstuk noemt geen naam. In Deuteronomium staat dat Mozes de wet liet bewaren bij de ark.","passages":[{"book":"Deuteronomium","chapter":31,"from":24,"to":26}]},
  {"t":"reflect","stage":"Verdieping","q":"Het boek lag in de tempel, maar niemand kende het. Wat staat bij jou in huis of in je hoofd te verstoffen dat weer aandacht verdient?"}]}
