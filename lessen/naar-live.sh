@@ -10,6 +10,10 @@ APP="$(cd "$(dirname "$0")/.." && pwd)"; WEB="$(cd "$1" && pwd)"; WAT="$2"
 
 # App: het nieuwste main erbij, bouwen, controleren, en dan pas naar main.
 cd "$APP"
+# Een ondiepe kloon kent de gezamenlijke geschiedenis niet en kan dan niet samenvoegen.
+for r in "$APP" "$WEB"; do
+  if [ "$(git -C "$r" rev-parse --is-shallow-repository)" = true ]; then git -C "$r" fetch --unshallow origin; fi
+done
 git fetch origin
 git merge --no-edit origin/main
 python3 lessen/bouw.py
