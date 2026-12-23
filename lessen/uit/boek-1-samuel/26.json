@@ -8,11 +8,12 @@
   {"title":"De nacht in het kamp","ref":"1 Samuël 26:6-12","icon":"bed","place":"Ziph","visual":"none","mapPlaces":[],"beats":[
    {"k":"text","text":"David vraagt wie met hem het kamp in durft. Abisai gaat mee. In de nacht vinden ze Saul slapend. Zijn speer staat in de grond bij zijn hoofd."},
    {"k":"text","text":"Abisai wil Saul met de speer doden. David verbiedt het. Saul is de gezalfde van de HEER. God zelf zal bepalen hoe en wanneer Saul sterft."},
-   {"k":"ask","q":"Wat wil David dat Abisai meeneemt?","options":["De speer en de waterkruik","De kroon en de mantel","Het zwaard en het schild"],"answer":0,"reply":"Niemand wordt wakker. De HEER heeft een diepe slaap over het kamp laten komen."}]},
+   {"k":"text","text":"David wil alleen iets meenemen dat bij Sauls hoofd ligt: zijn speer en zijn waterkruik."},
+   {"k":"ask","q":"Wat nemen ze mee uit het kamp?","options":["De speer en de waterkruik","De kroon en de mantel","Het zwaard en het schild"],"answer":0,"reply":"Niemand wordt wakker. De HEER heeft een diepe slaap over het kamp laten komen."}]},
   {"title":"Roepen vanaf de berg","ref":"1 Samuël 26:13-20","icon":"mountain","place":"Ziph","visual":"none","mapPlaces":[],"beats":[
    {"k":"text","text":"David gaat op een berg aan de overkant staan, ver weg. Hij roept Abner: je hebt je koning niet bewaakt. Kijk maar waar de speer en de kruik zijn."},
    {"k":"text","text":"Saul herkent Davids stem. David vraagt wat hij toch misdaan heeft. Door de achtervolging moet hij weg uit het land van de HEER."},
-   {"k":"ask","q":"Wat maakt de achtervolging voor David extra zwaar?","options":["Hij mag zijn wapens niet houden","Hij wordt weggejaagd uit het erfdeel van de HEER","Hij moet voor Abner gaan werken"],"answer":1,"reply":"Het erfdeel is het land dat van God is en waar zijn volk woont. Daar wil David blijven horen."}]},
+   {"k":"ask","q":"Wat maakt de achtervolging voor David extra zwaar?","options":["Hij mag zijn wapens niet houden","Hij wordt weggejaagd uit het land van de HEER","Hij moet voor Abner gaan werken"],"answer":1,"reply":"Dat is het land dat God aan zijn volk gaf en waar het Hem dient. David wil daar blijven horen."}]},
   {"title":"Ieder zijn weg","ref":"1 Samuël 26:21-25","icon":"road","place":"Ziph","visual":"none","mapPlaces":[],"beats":[
    {"k":"text","text":"Saul zegt dat hij gezondigd heeft en dwaas is geweest. Hij vraagt David terug te komen."},
    {"k":"text","text":"David laat de speer ophalen. Hij zegt dat de HEER ieder beloont naar zijn trouw. Hij hoopt dat God zijn leven net zo waardevol vindt."},

@@ -130,7 +130,7 @@
       },
       {
        "k": "text",
-       "text": "Ook Mefiboseth, de kleinzoon van Saul, komt. Hij heeft zich al die tijd niet verzorgd. Hij zegt dat zijn knecht Ziba hem heeft bedrogen. David verdeelt het land tussen hen."
+       "text": "Ook Mefiboseth, de kleinzoon van Saul, komt. Hij heeft zich al die tijd niet verzorgd. Hij zegt dat hij wel mee wilde, maar dat zijn knecht Ziba hem heeft bedrogen. David verdeelt het land tussen hen."
       }
      ]
     },
@@ -211,7 +211,7 @@
   {
    "t": "read",
    "stage": "Lezen",
-   "wise": "Vergelijk de drie mensen bij de rivier: wat wil ieder van de koning, en wat wil een van hen juist niet?",
+   "wise": "Vergelijk Simeï en Barzillai: wat vraagt ieder aan de koning, en welk aanbod slaat een van hen af?",
    "passages": [
     {
      "chapter": 19,
@@ -309,7 +309,7 @@
   {
    "t": "info",
    "stage": "Verdieping",
-   "title": "Waarom was Simeï bang?",
+   "title": "Wat had Simeï gedaan?",
    "body": "Toen David moest vluchten, gooide Simeï stenen en schold hij hem uit. David liet dat toen gebeuren. Nu de koning terug is, kan Simeï daarvoor gestraft worden.",
    "passages": [
     {

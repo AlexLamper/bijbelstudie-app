@@ -5,7 +5,7 @@
   {"title":"Alles kwijt","ref":"1 Samuël 30:1-8","icon":"house","place":"Ziklag","visual":"map","mapPlaces":[],"beats":[
    {"k":"text","text":"De stad is verbrand. De vrouwen en kinderen zijn meegenomen, ook Davids twee vrouwen. De mannen huilen tot ze niet meer kunnen."},
    {"k":"text","text":"Ze zijn zo verbitterd dat ze David willen stenigen. David is bang. Maar hij zoekt zijn kracht bij de HEER, zijn God."},
-   {"k":"text","text":"Met de efod vraagt hij of hij de bende moet achtervolgen. De HEER zegt dat hij dat moet doen en iedereen zal redden."},
+   {"k":"text","text":"Hij laat de priester Abjathar de efod brengen en vraagt of hij de bende moet achtervolgen. De HEER zegt dat hij dat moet doen en iedereen zal redden."},
    {"k":"ask","q":"Waar zoekt David kracht als zijn mannen tegen hem zijn?","options":["Bij de HEER, zijn God","Bij koning Achis","Bij de oudsten van Juda"],"answer":0,"reply":"En voordat hij iets doet, vraagt hij God eerst om raad."}]},
   {"title":"Een zieke slaaf","ref":"1 Samuël 30:9-20","icon":"search","place":"Besor","visual":"none","mapPlaces":[],"beats":[
    {"k":"text","text":"Bij de beek Besor blijven tweehonderd uitgeputte mannen achter. David gaat met vierhonderd verder."},

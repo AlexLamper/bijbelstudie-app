@@ -2,7 +2,7 @@
  {"t":"info","stage":"Context","title":"Een nieuw boek begint","body":"2 Samuël vertelt over David als koning. Het gaat verder waar 1 Samuël stopt: koning Saul is in een strijd tegen de Filistijnen gestorven. Saul had David jarenlang achtervolgd.","facts":[
   {"icon":"pen","label":"Schrijver","value":"Onbekend. Het boek noemt geen naam."},
   {"icon":"calendar","label":"Tijd","value":"De definitieve vorm is waarschijnlijk uit de 7e of 6e eeuw voor Christus"},
-  {"icon":"people","label":"Eerste lezers","value":"Het volk Israël, lang na de tijd van David"},
+  {"icon":"people","label":"Eerste lezers","value":"Waarschijnlijk het volk Israël, lang na de tijd van David"},
   {"icon":"scroll","label":"Stijl","value":"Geschiedenis in verhalen, met ook liederen en gebeden"}]},
  {"t":"outline","stage":"Context","title":"Waar ben je in het boek?","body":"Je begint in deel 1. David moet nog koning worden.","current":0,"parts":[
   {"icon":"crown","title":"Opkomst","range":"1-10","desc":"David wordt koning, en God doet hem een grote belofte."},

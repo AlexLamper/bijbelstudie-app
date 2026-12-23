@@ -2,7 +2,7 @@
  {"t":"info","stage":"Context","title":"Na de dood van Samuël","body":"Samuël sterft en heel Israël rouwt om hem. David leeft nog steeds als vluchteling. Met zijn mannen is hij in de buurt geweest van de herders van een rijke man.","facts":[{"icon":"people","label":"Nabal","value":"Een rijke veehouder, hard en slecht in zijn doen"},{"icon":"heart","label":"Abigaïl","value":"Zijn vrouw, verstandig en mooi"},{"icon":"food","label":"Schapen scheren","value":"In dit verhaal een tijd van een groot feestmaal"}]},
  {"t":"mc","stage":"Context","id":"boek-1-samuel_25_context","kind":"Wie is het?","q":"Wie wordt in dit hoofdstuk verstandig genoemd?","options":["Nabal","Saul","Abigaïl"],"answer":2,"exp":"Abigaïl is goed van verstand. Haar man Nabal is hard en slecht in zijn doen (25:3).","passage":{"chapter":25,"from":3,"to":3}},
  {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 1 Samuël 25","scenes":[
-  {"title":"Een vraag om eten","ref":"1 Samuël 25:2-12","icon":"grain","place":"Carmel","visual":"map","mapPlaces":["Maon"],"beats":[
+  {"title":"Een vraag om eten","ref":"1 Samuël 25:2-12","icon":"grain","place":"Carmel","visual":"map","mapPlaces":[],"beats":[
    {"k":"text","text":"David hoort dat Nabal zijn schapen scheert. Hij stuurt tien jonge mannen met een vredegroet en een vraag: wil Nabal iets te eten geven?"},
    {"k":"text","text":"Davids mannen hebben de herders van Nabal nooit lastiggevallen. Niets van het vee is verdwenen."},
    {"k":"text","text":"Nabal antwoordt beledigend. Hij doet alsof David niemand is, een weggelopen knecht. Hij geeft niets."},
@@ -13,14 +13,14 @@
    {"k":"text","text":"Abigaïl handelt snel. Ze laadt brood, wijn, vlees, koren, rozijnen en vijgen op ezels. Aan Nabal vertelt ze niets."}]},
   {"title":"Abigaïl buigt en spreekt","ref":"1 Samuël 25:23-31","icon":"hand","place":"Carmel","visual":"none","mapPlaces":[],"beats":[
    {"k":"text","text":"Als Abigaïl David ontmoet, stapt ze van haar ezel en buigt tot op de grond. Ze neemt de schuld op zich en vraagt of ze mag spreken."},
-   {"k":"text","text":"Ze zegt dat Nabal dwaas is, net als zijn naam. Ze herinnert David eraan dat de HEER hem een blijvend koningshuis zal geven."},
+   {"k":"text","text":"Ze zegt dat Nabal dwaas is, en dat zijn naam dat al zegt: Nabal betekent dwaas. Ze herinnert David eraan dat de HEER hem een blijvend koningshuis zal geven."},
    {"k":"text","text":"Als David nu bloed vergiet en zelf wraak neemt, zal dat later op zijn hart drukken."},
    {"k":"ask","q":"Waarvoor wil Abigaïl David bewaren?","options":["Voor een nederlaag tegen Nabals leger","Voor schuld door bloed en eigen wraak","Voor een ruzie met zijn eigen mannen"],"answer":1,"reply":"Ze kijkt verder dan vandaag: David zal koning worden, en daar past geen wraak bij."}]},
   {"title":"Hoe het afloopt","ref":"1 Samuël 25:32-42","icon":"house","place":"Carmel","visual":"none","mapPlaces":[],"beats":[
    {"k":"text","text":"David prijst God, die Abigaïl op zijn pad bracht. Hij neemt haar gaven aan en stuurt haar in vrede naar huis."},
    {"k":"text","text":"Thuis houdt Nabal een feestmaal en is stomdronken. Pas de volgende morgen vertelt Abigaïl alles. Nabal verstijft als een steen."},
    {"k":"text","text":"Ongeveer tien dagen later slaat de HEER Nabal en hij sterft. Daarna vraagt David Abigaïl tot vrouw, en zij gaat met zijn boden mee."}]}]},
- {"t":"map","stage":"Verhaallijn","title":"Waar gebeurt het?","focus":["Maon","Carmel"],"notes":{"Maon":"Hier woont Nabal (25:2).","Carmel":"Hier heeft Nabal zijn bedrijf en scheert hij zijn schapen (25:2). Dit is een plaats in het zuiden, dicht bij Maon."},"tasks":[{"q":"Waar worden de schapen geschoren?","place":"Carmel","exp":"David hoort dat Nabal in Karmel zijn schapen scheert (25:2-4)."}]},
+ {"t":"map","stage":"Verhaallijn","title":"Waar gebeurt het?","focus":["Rama","Carmel"],"notes":{"Rama":"Hier wordt Samuël begraven (25:1).","Carmel":"Hier scheert Nabal zijn schapen (25:2). Dit is een plaats in het zuiden van Juda, niet de bekende berg Karmel."},"tasks":[{"q":"Waar worden de schapen geschoren?","place":"Carmel","exp":"David hoort dat Nabal in Karmel zijn schapen scheert (25:2-4)."}]},
  {"t":"order","stage":"Verhaallijn","id":"boek-1-samuel_25_volgorde","q":"Zet het verhaal in de goede volgorde","items":["Nabal weigert David te helpen","David gaat met gewapende mannen op weg","Abigaïl komt David tegemoet","Nabal sterft"],"exp":"Eerst de weigering (10-11), dan Davids tocht (13), de ontmoeting (20-23) en Nabals dood (38).","passage":{"chapter":25,"from":10,"to":38}},
  {"t":"read","stage":"Lezen","wise":"Let bij Abigaïls woorden op hoe vaak ze over de HEER spreekt en hoe ze David aan zijn toekomst herinnert.","passages":[{"chapter":25,"from":23,"to":35}]},
  {"t":"mc","stage":"Begrip","id":"boek-1-samuel_25_abigail","kind":"Meerkeuze","q":"Waarom is David dankbaar voor Abigaïl?","options":["Zij hield hem tegen om zelf bloed te vergieten","Zij hielp hem om Nabal te verslaan","Zij bracht hem een boodschap van Saul"],"answer":0,"exp":"David zegt dat zij hem ervan weerhield om zichzelf met geweld te helpen (25:33).","passage":{"chapter":25,"from":32,"to":33}},

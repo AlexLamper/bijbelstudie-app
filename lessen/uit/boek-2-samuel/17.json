@@ -13,7 +13,7 @@
   {"title":"Een boodschap in gevaar","ref":"2 Samuël 17:15-22","icon":"road","place":"Bahurim","visual":"none","beats":[
    {"k":"text","text":"Husai laat via de priesters David waarschuwen. Een dienstmeisje brengt het bericht aan Jonathan en Ahimaäz, die buiten de stad wachten."},
    {"k":"text","text":"Een jongen ziet hen en vertelt het Absalom. In Bahurim verstoppen ze zich in een put. Een vrouw legt er een kleed over en strooit er graan op."},
-   {"k":"text","text":"De zoekers vinden niets. Daarna waarschuwen de twee David, en nog voor het ochtendlicht is iedereen de Jordaan over."},
+   {"k":"text","text":"De zoekers vinden niets. Daarna waarschuwen de twee David, en als het licht wordt, is iedereen de Jordaan over."},
    {"k":"ask","q":"Hoe ontsnappen de twee boodschappers?","options":["Ze vechten zich een weg naar buiten","Een vrouw verbergt hen in een put","Absaloms knechten laten hen gaan"],"answer":1,"reply":"Een vrouw in Bahurim neemt een risico, en zo komt het bericht aan."}
   ]},
   {"title":"Hulp in de woestijn","ref":"2 Samuël 17:23-29","icon":"food","place":"Mahanaim","visual":"none","beats":[
@@ -30,5 +30,5 @@
  {"t":"mc","stage":"Begrip","id":"boek-2-samuel_17_hulp","kind":"Meerkeuze","q":"Waarom brengen Sobi, Machir en Barzillai eten?","options":["Omdat Absalom het hun beveelt","Omdat David het met zilver betaalt","Omdat Davids mensen moe en hongerig zijn"],"answer":2,"exp":"Ze zien de nood van de mensen in de woestijn en helpen (17:29).","passage":{"chapter":17,"from":27,"to":29}},
  {"t":"match","stage":"Begrip","id":"boek-2-samuel_17_koppel","pairs":[["Husai","raadt een groot leger aan"],["Ahimaäz","brengt de waarschuwing over"],["Barzillai","zorgt voor de vluchtelingen"]],"exp":"Verschillende mensen dragen bij aan Davids redding (17:11, 17:21 en 17:27-29).","passage":{"chapter":17,"from":11,"to":29}},
  {"t":"info","stage":"Verdieping","title":"Gebed en gewone mensen","body":"In hoofdstuk 15 bad David dat de raad van Achitofel dwaas zou blijken. Hier gebeurt dat, via Husai, een dienstmeisje en een vrouw met een put. God wordt maar kort genoemd, terwijl mensen volop handelen.","passages":[{"book":"2 Samuël","chapter":15,"from":31,"to":31}]},
- {"t":"reflect","stage":"Verdieping","q":"David krijgt hulp op het moment dat hij niets meer heeft. Wanneer heeft iemand jou geholpen toen je het nodig had?"}
+ {"t":"reflect","stage":"Verdieping","q":"David krijgt hulp als hij en zijn mensen moe en hongerig zijn. Wanneer heeft iemand jou geholpen toen je het nodig had?"}
 ]}

@@ -16,7 +16,7 @@
 {"k":"text","text":"De leiders bouwen met succes, geholpen door wat Haggai en Zacharia zeggen. Het werk komt af op bevel van de God van Israël en van de Perzische koningen."},
 {"k":"text","text":"Met blijdschap wijden zij de tempel in: ze nemen hem plechtig in gebruik. Er zijn offers, ook om vergeving te vragen voor heel Israël."},
 {"k":"text","text":"Priesters en Levieten krijgen hun taken, zoals in het boek van Mozes staat."},
-{"k":"ask","q":"Op wiens bevel wordt de tempel voltooid, als eerste genoemd?","options":["Van de landvoogd","Van de God van Israël","Van de familiehoofden"],"answer":1,"reply":"Koningen geven bevelen, maar eerst noemt de tekst God."}]},
+{"k":"ask","q":"Wiens bevel noemt de tekst als eerste bij het afbouwen van de tempel?","options":["Dat van de landvoogd","Dat van de God van Israël","Dat van de familiehoofden"],"answer":1,"reply":"Koningen geven bevelen, maar eerst noemt de tekst God."}]},
 {"title":"Pascha","ref":"Ezra 6:19-22","icon":"food","place":"Jeruzalem","visual":"none","beats":[
 {"k":"text","text":"De teruggekeerden vieren het Pascha. De priesters en Levieten hebben zich daarvoor gereinigd."},
 {"k":"text","text":"Ook mensen die zich hebben losgemaakt van de onreine gewoonten van het land, om de HEER te zoeken, eten mee."},

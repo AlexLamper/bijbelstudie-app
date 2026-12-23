@@ -5,7 +5,7 @@
   {"title":"Harten stelen","ref":"2 Samuël 15:1-6","icon":"people","place":"Jeruzalem","visual":"none","beats":[
    {"k":"text","text":"Absalom zorgt voor wagens, paarden en mannen die voor hem uit lopen. 's Morgens vroeg staat hij bij de weg naar de poort."},
    {"k":"text","text":"Wie met een ruzie of rechtszaak naar de koning gaat, hoort van Absalom dat hij gelijk heeft, maar dat niemand van de koning naar hem luistert."},
-   {"k":"text","text":"Was ik maar rechter, zegt hij, dan kreeg ieder recht. Als mensen voor hem buigen, pakt hij hun hand en kust hen."},
+   {"k":"text","text":"Was ik maar rechter, zegt hij, dan kreeg ieder recht. Als mensen voor hem buigen, pakt hij hun hand en kust hen. Zo wint hij de mensen voor zich."},
    {"k":"ask","q":"Wat wil Absalom met dit gedrag bereiken?","options":["Dat de mensen van hem gaan houden in plaats van David","Dat David minder werk hoeft te doen","Dat de rechtszaken eerlijker worden voor iedereen"],"answer":0,"reply":"Het verhaal zegt dat hij zo het hart van de mannen van Israël steelt."}
   ]},
   {"title":"De opstand begint","ref":"2 Samuël 15:7-18","icon":"warning","place":"Hebron","visual":"map","beats":[
@@ -17,7 +17,7 @@
    {"k":"text","text":"Ittai, een vreemdeling uit Gath, gaat mee. David zegt dat hij beter kan teruggaan, maar Ittai blijft bij de koning, in leven of dood."},
    {"k":"text","text":"Priester Zadok brengt de ark mee. David stuurt hem ermee terug. Als God hem goed gezind is, zal Hij David laten terugkeren."},
    {"k":"text","text":"En als God dat niet wil, mag Hij met David doen wat goed is in zijn ogen."},
-   {"k":"ask","q":"Hoe kijkt David naar zijn toekomst?","options":["Hij is zeker dat zijn leger snel wint","Hij legt die in Gods hand","Hij denkt dat de ark hem zal redden"],"answer":1,"reply":"David wil de ark niet als beschermmiddel meeslepen. Hij wacht af wat God doet."}
+   {"k":"ask","q":"Hoe kijkt David naar zijn toekomst?","options":["Hij is zeker dat zijn leger snel wint","Hij legt die in Gods hand","Hij denkt dat de ark hem zal redden"],"answer":1,"reply":"David gebruikt de ark niet om zichzelf te beschermen. Hij wacht af wat God doet."}
   ]},
   {"title":"Tranen en een gebed","ref":"2 Samuël 15:30-37","icon":"pray","place":"Olijfberg","visual":"photo","beats":[
    {"k":"text","text":"David klimt huilend de Olijfberg op, op blote voeten en met bedekt hoofd. Het volk huilt mee."},
@@ -32,5 +32,5 @@
  {"t":"mc","stage":"Begrip","id":"boek-2-samuel_15_vlucht","kind":"Denkvraag","q":"Waarom wil David snel uit Jeruzalem weg?","options":["Hij wil in Hebron opnieuw gezalfd worden","Hij wil de ark ergens anders neerzetten","Hij vreest dat Absalom hen en de stad aanvalt"],"answer":2,"exp":"David wil niet worden ingehaald en wil niet dat de stad door het zwaard getroffen wordt (15:14).","passage":{"chapter":15,"from":14,"to":14}},
  {"t":"match","stage":"Begrip","id":"boek-2-samuel_15_koppel","pairs":[["Zadok","brengt de ark terug de stad in"],["Achitofel","kiest de kant van Absalom"],["Husai","wordt Davids oog en oor in de stad"]],"exp":"In de crisis wordt zichtbaar wie aan wiens kant staat (15:12-37).","passage":{"chapter":15,"from":12,"to":37}},
  {"t":"info","stage":"Verdieping","title":"Een psalm op de vlucht","body":"Boven Psalm 3 staat dat David die maakte toen hij vluchtte voor zijn zoon Absalom. Hij noemt de vele tegenstanders, en noemt de HEER zijn schild.","passages":[{"book":"Psalmen","chapter":3,"from":1,"to":6}]},
- {"t":"reflect","stage":"Verdieping","q":"David doet wat hij kan, en laat de rest aan God over. Waar vind jij het lastig om iets niet zelf in de hand te hebben?"}
+ {"t":"reflect","stage":"Verdieping","q":"David doet wat hij kan, en laat de rest aan God over. Wanneer vind jij het lastig om iets niet zelf in de hand te hebben?"}
 ]}

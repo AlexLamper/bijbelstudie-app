@@ -18,7 +18,7 @@
   {"title":"Aan tafel bij de koning","ref":"2 Samuël 9:9-13","icon":"food","place":"Jeruzalem","visual":"none","beats":[
    {"k":"text","text":"David geeft alles wat van Saul was aan Mefiboseth. Ziba en zijn zonen en knechten moeten het land voor hem bewerken."},
    {"k":"text","text":"Ziba zegt dat hij het zal doen."},
-   {"k":"text","text":"Mefiboseth woont in Jeruzalem. Hij eet altijd aan de tafel van de koning, als een van zijn zonen. Zijn voeten blijven verlamd, maar zijn plaats is vast."}]}]},
+   {"k":"text","text":"Mefiboseth woont in Jeruzalem. Hij heeft een zoontje, Micha. Zelf eet hij altijd aan de tafel van de koning, als een van zijn zonen. Zijn voeten blijven verlamd, maar zijn plaats is vast."}]}]},
  {"t":"order","stage":"Verhaallijn","id":"boek-2-samuel_9_volgorde","q":"Zet het verhaal van Mefiboseth op volgorde.","items":["David vraagt naar de familie van Saul","Ziba vertelt over een zoon van Jonathan","Mefiboseth buigt voor David","Hij eet aan de tafel van de koning"],"exp":"David neemt zelf het initiatief en eindigt met een blijvende plaats voor Mefiboseth.","passage":{"chapter":9,"from":1,"to":13}},
  {"t":"read","stage":"Lezen","wise":"Kijk hoe vaak de tafel van de koning genoemd wordt. Waarom zou de schrijver dat herhalen?","passages":[{"chapter":9,"from":6,"to":13}]},
  {"t":"mc","stage":"Begrip","id":"boek-2-samuel_9_q1","kind":"Meerkeuze","q":"Wat krijgt Mefiboseth van David?","options":["Het land van Saul en een plaats aan tafel","Het bevel over het leger van de koning","Een huis in Lo-debar, ver van het hof"],"answer":0,"exp":"Hij krijgt de akkers van zijn familie terug en eet voortaan bij de koning.","passage":{"chapter":9,"from":7,"to":7}},

@@ -14,11 +14,11 @@
 {"title":"God zet een koning in beweging","ref":"Ezra 1:1","icon":"crown","place":"Perzië","visual":"map","mapPlaces":["Perzië","Jeruzalem"],"beats":[
 {"k":"text","text":"Het is het eerste jaar van koning Kores. God heeft eerder door de profeet Jeremia een belofte gegeven. Die gaat nu in vervulling."},
 {"k":"text","text":"De HEER zet de koning ertoe aan om in zijn hele rijk een boodschap te laten rondgaan, ook op schrift."},
-{"k":"ask","q":"Wie zet Kores aan tot dit bericht?","options":["De leiders van Juda","De HEER","De profeet Jeremia zelf"],"answer":1,"reply":"Kores neemt het besluit bekend, maar Ezra laat zien dat God erachter zit."}]},
+{"k":"ask","q":"Wie zet Kores aan tot dit bericht?","options":["De leiders van Juda","De HEER","De profeet Jeremia zelf"],"answer":1,"reply":"Kores maakt het besluit bekend, maar Ezra laat zien dat God erachter zit."}]},
 {"title":"Het bevel","ref":"Ezra 1:2-4","icon":"scroll","place":"Jeruzalem","visual":"none","beats":[
 {"k":"text","text":"Kores zegt dat de God van de hemel hem de opdracht geeft een huis voor Hem te bouwen in Jeruzalem. Dat huis is de tempel."},
 {"k":"verse","passage":{"chapter":1,"from":3,"to":3}},
-{"k":"text","text":"Wie achterblijft, mag ook helpen. De mensen in hun woonplaats moeten hen steunen met zilver, goud, spullen en dieren, naast vrijwillige gaven."}]},
+{"k":"text","text":"Wie mee wil, krijgt hulp. De mensen in zijn woonplaats moeten hem steunen met zilver, goud, spullen en dieren, en er is ook een vrijwillige gave voor Gods huis."}]},
 {"title":"Mensen staan op","ref":"Ezra 1:5-6","icon":"people","place":null,"visual":"none","beats":[
 {"k":"text","text":"Familiehoofden van Juda en Benjamin, priesters en Levieten maken zich klaar. Levieten zijn helpers bij de dienst aan God."},
 {"k":"text","text":"Zij gaan, samen met ieder die door God in beweging wordt gezet. De mensen om hen heen helpen met kostbare spullen en dieren."},
@@ -29,7 +29,7 @@
 {"k":"text","text":"Sesbazar neemt ze mee van Babel naar Jeruzalem."}]}]},
 {"t":"order","stage":"Verhaallijn","id":"boek-ezra_1_volgorde","q":"Wat gebeurt na elkaar?","items":["God zet koning Kores aan","Kores laat zijn bevel rondgaan","Mensen maken zich klaar om te gaan","De voorwerpen gaan mee naar Jeruzalem"],"exp":"Het begint bij God, dan volgt het bevel, dan de reis.","passage":{"chapter":1,"from":1,"to":11}},
 {"t":"read","stage":"Lezen","wise":"Kijk hoe vaak het in deze verzen over het huis van God gaat.","passages":[{"chapter":1,"from":1,"to":7}]},
-{"t":"mc","stage":"Begrip","id":"boek-ezra_1_achterblijven","kind":"Meerkeuze","q":"Wat kunnen mensen doen die niet meereizen?","options":["Met gaven en spullen helpen","Een eigen tempel bouwen","Soldaten meesturen voor onderweg"],"answer":0,"exp":"Het bevel vraagt om steun met zilver, goud, spullen en dieren (1:4).","passage":{"chapter":1,"from":4,"to":4}},
+{"t":"mc","stage":"Begrip","id":"boek-ezra_1_achterblijven","kind":"Meerkeuze","q":"Hoe helpen de mensen in de omgeving bij de terugkeer?","options":["Met gaven en spullen","Door zelf een tempel te bouwen","Door soldaten mee te sturen"],"answer":0,"exp":"Het bevel vraagt om steun, en de mensen rondom geven die ook (1:4, 6).","passage":{"chapter":1,"from":4,"to":6}},
 {"t":"mc","stage":"Begrip","id":"boek-ezra_1_vaten","kind":"Denkvraag","q":"Waarom is het bijzonder dat de voorwerpen teruggaan?","options":["Ze waren uit de tempel geroofd en horen nu weer bij Gods huis","Ze zijn een betaling van Juda aan de koning","Kores heeft ze zelf voor Juda laten maken"],"answer":0,"exp":"Nebukadnezar nam ze mee. Nu keren ze terug naar Jeruzalem (1:7-11).","passage":{"chapter":1,"from":7,"to":8}},
 {"t":"mc","stage":"Begrip","id":"boek-ezra_1_belofte","kind":"Waar of onwaar","q":"Kores neemt dit besluit zonder dat God er iets mee te maken heeft.","options":["Waar","Onwaar"],"answer":1,"exp":"De HEER zet de koning ertoe aan (1:1).","passage":{"chapter":1,"from":1,"to":1}},
 {"t":"match","stage":"Begrip","id":"boek-ezra_1_koppel","pairs":[["Kores","geeft het bevel"],["Nebukadnezar","nam de voorwerpen mee"],["Sesbazar","brengt ze naar Jeruzalem"]],"exp":"Drie namen rond de tempelvoorwerpen (1:2, 7-11).","passage":{"chapter":1,"from":7,"to":11}},

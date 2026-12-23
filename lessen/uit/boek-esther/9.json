@@ -71,7 +71,7 @@
       },
       {
        "k": "ask",
-       "q": "Wat doen de Joden niet, al mochten ze het wel?",
+       "q": "Wat doen de Joden niet?",
        "options": [
         "Zich in hun steden verzamelen",
         "Bezittingen van hun vijanden roven",
@@ -91,11 +91,11 @@
      "beats": [
       {
        "k": "text",
-       "text": "De koning vraagt Esther wat ze nog wil. Ze vraagt een extra dag voor de Joden in Susan. Ook wil ze dat de zonen van Haman aan de galg worden gehangen."
+       "text": "De koning vraagt Esther wat ze nog wil. Ze vraagt een extra dag voor de Joden in Susan. Ook vraagt ze dat de gedode zonen van Haman aan de galg worden gehangen."
       },
       {
        "k": "text",
-       "text": "Zo gebeurt het. Ook in de andere gebieden verdedigen de Joden hun leven, met veel doden. Weer nemen ze geen buit."
+       "text": "Zo gebeurt het. Ook in de andere gebieden verdedigen de Joden hun leven. Daar vallen vele duizenden doden. Weer nemen ze geen buit."
       },
       {
        "k": "text",
@@ -120,7 +120,7 @@
       },
       {
        "k": "text",
-       "text": "Het feest heet Purim, naar het woord Pur. De Joden beloven het aan hun kinderen en kleinkinderen door te geven."
+       "text": "Het feest heet Purim, naar het woord Pur. De Joden beloven het aan hun nakomelingen door te geven."
       },
       {
        "k": "ask",
@@ -229,15 +229,15 @@
    "pairs": [
     [
      "Maaltijden",
-     "samen blij zijn"
+     "samen aan tafel blij zijn"
     ],
     [
      "Eten sturen",
-     "delen met elkaar"
+     "iets lekkers bij elkaar bezorgen"
     ],
     [
      "Gaven",
-     "helpen van de armen"
+     "steun voor de armen"
     ]
    ],
    "exp": "Zo wordt Purim gevierd volgens 9:22.",
@@ -269,7 +269,7 @@
    "t": "info",
    "stage": "Verdieping",
    "title": "Purim vandaag",
-   "body": "Joden vieren Purim nog steeds. In de synagoge wordt het verhaal van Esther voorgelezen. Als de naam Haman klinkt, maken veel mensen lawaai. Kinderen verkleden zich vaak, en er worden gaven uitgedeeld."
+   "body": "Joden vieren Purim nog steeds. In de synagoge wordt het verhaal van Esther voorgelezen. Als de naam Haman klinkt, maken veel mensen lawaai. Kinderen verkleden zich vaak. Mensen sturen elkaar eten en geven aan de armen."
   },
   {
    "t": "reflect",

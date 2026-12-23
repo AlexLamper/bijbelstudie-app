@@ -6,16 +6,16 @@
 {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Ezra 10","scenes":[
 {"title":"Het volk huilt mee","ref":"Ezra 10:1-5","icon":"crowd","place":"Jeruzalem","visual":"none","beats":[
 {"k":"text","text":"Terwijl Ezra huilend bidt voor Gods huis, komen veel mannen, vrouwen en kinderen bij hem. Ook zij huilen."},
-{"k":"text","text":"Sechanja erkent de schuld en zegt dat er toch hoop is. Hij stelt een verbond met God voor: de vreemde vrouwen en hun kinderen wegsturen."},
+{"k":"text","text":"Sechanja erkent dat zij ontrouw zijn geweest aan God en zegt dat er toch hoop is. Hij stelt een verbond met God voor: de vreemde vrouwen en hun kinderen wegsturen."},
 {"k":"text","text":"Ezra staat op en laat de leiders en heel Israël zweren dit te doen."},
 {"k":"ask","q":"Wat zegt Sechanja naast het erkennen van de schuld?","options":["Dat er nog hoop is voor Israël","Dat niemand iets verkeerd deed","Dat Ezra beter kan vertrekken"],"answer":0,"reply":"Schuld heeft voor hem niet het laatste woord."}]},
 {"title":"Iedereen opgeroepen","ref":"Ezra 10:6-11","icon":"warning","place":"Jeruzalem","visual":"none","beats":[
-{"k":"text","text":"Ezra rouwt en eet en drinkt niet. De teruggekeerden moeten binnen drie dagen naar Jeruzalem komen, anders raken zij hun bezit kwijt."},
+{"k":"text","text":"Ezra rouwt en eet en drinkt niet. De teruggekeerden moeten binnen drie dagen naar Jeruzalem komen, anders raken zij hun bezit kwijt en horen ze er niet meer bij."},
 {"k":"text","text":"Ze zitten op het plein, bevend door de zaak en door de zware regen."},
 {"k":"text","text":"Ezra zegt: belijd je schuld aan de HEER, doe wat Hij wil, en maak je los van de volken en de vreemde vrouwen."}]},
 {"title":"Zorgvuldig onderzoek","ref":"Ezra 10:12-17","icon":"search","place":null,"visual":"none","beats":[
 {"k":"text","text":"Het volk stemt in. Maar het gaat om veel mensen, het regent en dit lukt niet in een of twee dagen."},
-{"k":"text","text":"Daarom komen de mensen per stad op afgesproken tijden, met hun oudsten en rechters. Ezra en familiehoofden onderzoeken de zaken maandenlang."},
+{"k":"text","text":"Daarom komen de mensen per stad op afgesproken tijden, met hun oudsten en rechters. Zo willen zij Gods boosheid afwenden. Ezra en familiehoofden onderzoeken de zaken maandenlang."},
 {"k":"ask","q":"Waarom wordt de zaak niet in een dag geregeld?","options":["Het zijn veel gevallen en het regent hard","Ezra is teruggegaan naar Babel","De koning heeft het verboden"],"answer":0,"reply":"Er komt tijd om geval voor geval te bekijken."}]},
 {"title":"De namen","ref":"Ezra 10:18-44","icon":"scroll","place":null,"visual":"none","beats":[
 {"k":"text","text":"Er volgt een lijst van de mannen die zulke vrouwen hadden. Priesters staan vooraan, daarna Levieten, zangers, poortwachters en anderen."},
@@ -25,8 +25,8 @@
 {"t":"read","stage":"Lezen","wise":"Lees dit niet te snel. Let op de tranen, de regen en het woord hoop.","passages":[{"chapter":10,"from":1,"to":4},{"chapter":10,"from":9,"to":14}]},
 {"t":"mc","stage":"Begrip","id":"boek-ezra_10_voorop","kind":"Meerkeuze","q":"Wie staan vooraan in de lijst met namen?","options":["De poortwachters","De priesters","Mensen van buiten Israël"],"answer":1,"exp":"Ook wie in de tempel dient, wordt niet gespaard (10:18).","passage":{"chapter":10,"from":18,"to":18}},
 {"t":"mc","stage":"Begrip","id":"boek-ezra_10_alleen","kind":"Waar of onwaar","q":"Ezra voert het besluit uit zonder dat het volk erbij betrokken is.","options":["Waar","Onwaar"],"answer":1,"exp":"Het volk stemt in en doet zelf een voorstel over de aanpak (10:12-14).","passage":{"chapter":10,"from":12,"to":14}},
-{"t":"mc","stage":"Begrip","id":"boek-ezra_10_denk","kind":"Denkvraag","q":"Waarom neemt het volk deze zaak zo zwaar?","options":["Het ziet het als ontrouw aan God die zijn toekomst bedreigt","De buren eisen dat de gezinnen verhuizen","De koning van Perzië heeft de huwelijken verboden"],"answer":0,"exp":"Ze willen Gods toorn afwenden en trouw zijn (10:2-3, 14).","passage":{"chapter":10,"from":2,"to":3}},
+{"t":"mc","stage":"Begrip","id":"boek-ezra_10_denk","kind":"Denkvraag","q":"Waarom neemt het volk deze zaak zo zwaar?","options":["Het ziet het als ontrouw aan God, waarover Hij boos is","De buren eisen dat de gezinnen verhuizen","De koning van Perzië heeft de huwelijken verboden"],"answer":0,"exp":"Ze noemen het ontrouw en willen Gods boosheid afwenden (10:2, 14).","passage":{"chapter":10,"from":2,"to":3}},
 {"t":"match","stage":"Begrip","id":"boek-ezra_10_koppel","pairs":[["Sechanja","spreekt over hoop"],["Ezra","roept op tot belijden"],["Oudsten en rechters","komen mee per stad"]],"exp":"Wie doet wat in dit hoofdstuk (10:2, 10-11, 14).","passage":{"chapter":10,"from":2,"to":14}},
-{"t":"info","stage":"Verdieping","title":"Een moeilijk slot","body":"Voor de vrouwen en kinderen moet dit zeer pijnlijk zijn geweest, al vertelt Ezra daar niets over. De zaak is ook niet voorgoed voorbij: in het boek Nehemia komt zij later opnieuw naar voren.","passages":[{"book":"Nehemia","chapter":13,"from":23,"to":24}]},
+{"t":"info","stage":"Verdieping","title":"Een moeilijk slot","body":"Voor de vrouwen en kinderen moet dit zeer pijnlijk zijn geweest, al vertelt Ezra daar niets over. Later speelt de zaak opnieuw. Nehemia wijst dan op Salomo, die door vrouwen uit andere volken tot zonde kwam: de zorg is trouw aan God.","passages":[{"book":"Nehemia","chapter":13,"from":23,"to":24},{"book":"Nehemia","chapter":13,"from":26,"to":26}]},
 {"t":"reflect","stage":"Verdieping","q":"Dit slot roept vragen op. Welke vraag houd jij eraan over?"}
 ]}

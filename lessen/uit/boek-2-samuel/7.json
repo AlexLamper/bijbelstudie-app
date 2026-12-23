@@ -1,12 +1,12 @@
 {"title":"Gods belofte aan David","chapter":7,"book":"2 Samuël","steps":[
- {"t":"info","stage":"Context","title":"Een kernhoofdstuk","body":"David woont in een mooi paleis en heeft rust van zijn vijanden. De ark van God staat nog in een tent. Dat zit hem dwars.","facts":[
+ {"t":"info","stage":"Context","title":"Een kernhoofdstuk","body":"David woont in een mooi paleis en heeft rust van zijn vijanden. Maar de ark van God staat nog in een tent. Daarover praat hij met de profeet Nathan.","facts":[
   {"icon":"book","label":"Profeet","value":"Iemand die namens God spreekt. Hier is dat Nathan."},
   {"icon":"house","label":"Huis","value":"Kan een gebouw zijn, maar ook een familie van koningen"},
   {"icon":"star","label":"Belang","value":"Deze belofte komt later in de Bijbel vaak terug"}]},
  {"t":"mc","stage":"Context","id":"boek-2-samuel_7_context","kind":"Meerkeuze","q":"Welke twee dingen kan het woord huis hier betekenen?","options":["Een tent en een legerkamp","Een gebouw en een koningsfamilie","Een stad en een heel land"],"answer":1,"exp":"In dit hoofdstuk wil David een huis bouwen, en God belooft David een huis: een familie van koningen.","passage":{"chapter":7,"from":11,"to":13}},
  {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Samuël 7","scenes":[
   {"title":"Davids plan","ref":"2 Samuël 7:1-3","icon":"house","place":null,"visual":"none","beats":[
-   {"k":"text","text":"David zegt tegen Nathan: ik woon in een huis van cederhout, maar de ark staat in een tent."},
+   {"k":"text","text":"David zegt tegen Nathan: ik woon in een huis van cederhout, maar de ark staat in een tent. Hij denkt aan een huis voor God."},
    {"k":"text","text":"Nathan vindt het plan goed. Ga je gang, zegt hij, want de HEER is met je."}]},
   {"title":"God denkt anders","ref":"2 Samuël 7:4-11","icon":"warning","place":null,"visual":"none","beats":[
    {"k":"text","text":"Die nacht spreekt de HEER tot Nathan. Moet David een huis voor Hem bouwen? God heeft daar nooit om gevraagd. Hij trok in een tent met zijn volk mee."},

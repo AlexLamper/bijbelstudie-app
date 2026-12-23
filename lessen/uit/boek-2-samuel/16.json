@@ -4,7 +4,7 @@
  {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Samuël 16","scenes":[
   {"title":"Ziba met ezels en brood","ref":"2 Samuël 16:1-4","icon":"food","place":"Olijfberg","visual":"none","beats":[
    {"k":"text","text":"Net voorbij de top van de berg komt Ziba met ezels, brood, fruit en wijn. Dat is welkom voor vermoeide mensen."},
-   {"k":"text","text":"David vraagt waar Mefiboseth is. Ziba zegt dat die in Jeruzalem blijft, in de hoop het koningschap van Saul terug te krijgen."},
+   {"k":"text","text":"David vraagt waar Mefiboseth is. Ziba zegt dat die in Jeruzalem blijft, in de hoop dat zijn familie het koningschap terugkrijgt."},
    {"k":"text","text":"David gelooft hem meteen. Hij geeft Ziba alles wat van Mefiboseth is."},
    {"k":"ask","q":"Wat doet David na het verhaal van Ziba?","options":["Hij laat eerst Mefiboseth roepen","Hij geeft Ziba de bezittingen van Mefiboseth","Hij stuurt de ezels terug"],"answer":1,"reply":"David beslist zonder de andere kant te horen. Later in het boek vertelt Mefiboseth een ander verhaal."}
   ]},
@@ -16,17 +16,17 @@
    {"k":"ask","q":"Waarom laat David Simei niet straffen?","options":["Hij is bang voor de familie van Saul","Hij hoort hem niet goed","Hij laat het oordeel aan de HEER"],"answer":2,"reply":"David hoopt dat de HEER zijn ellende ziet. Hij neemt geen wraak."}
   ]},
   {"title":"Absalom in Jeruzalem","ref":"2 Samuël 16:15-23","icon":"crown","place":"Jeruzalem","visual":"none","beats":[
-   {"k":"text","text":"Absalom trekt de stad binnen, met Achitofel. Ook Husai meldt zich en roept: leve de koning. Absalom is verbaasd, maar Husai zegt dat hij nu hem dient."},
+   {"k":"text","text":"Absalom trekt de stad binnen, met Achitofel. Ook Husai meldt zich en roept: leve de koning. Absalom is verbaasd, maar Husai zegt dat hij nu hem dient. In het geheim is hij door David gestuurd om Achitofel tegen te werken."},
    {"k":"text","text":"Achitofel raadt aan dat Absalom openlijk bij de bijvrouwen van zijn vader gaat liggen. Dan weet heel Israël dat er geen weg terug is."},
-   {"k":"text","text":"Absalom doet het, in een tent op het dak. De raad van Achitofel gold in die tijd bijna als een woord van God."}
+   {"k":"text","text":"Absalom doet het, in een tent op het dak. De vrouwen worden zo gebruikt in een strijd om de macht. De raad van Achitofel gold in die tijd bijna als een woord van God."}
   ]}
  ]},
  {"t":"order","stage":"Verhaallijn","id":"boek-2-samuel_16_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Ziba brengt eten","Simei vloekt en gooit stenen","Husai begroet Absalom","Achitofel geeft zijn raad"],"exp":"Eerst zie je David onderweg, daarna Absalom in de stad (16:1-21).","passage":{"chapter":16,"from":1,"to":23}},
  {"t":"read","stage":"Lezen","wise":"Vergelijk hoe Abisai en David op dezelfde belediging reageren.","passages":[{"chapter":16,"from":5,"to":14}]},
  {"t":"mc","stage":"Begrip","id":"boek-2-samuel_16_abisai","kind":"Wie is het?","q":"Wie wil Simei doden om wat hij roept?","options":["Husai","Abisai","Ziba"],"answer":1,"exp":"Abisai vraagt toestemming om naar hem toe te gaan en hem te doden (16:9).","passage":{"chapter":16,"from":9,"to":10}},
  {"t":"mc","stage":"Begrip","id":"boek-2-samuel_16_husai","kind":"Waar of onwaar","q":"Husai is echt overgelopen en is Davids vijand geworden.","options":["Waar","Onwaar"],"answer":1,"exp":"Husai speelt een rol. David heeft hem zelf naar de stad gestuurd, en het verhaal noemt hem Davids vriend (16:16).","passage":{"chapter":16,"from":16,"to":19}},
- {"t":"mc","stage":"Begrip","id":"boek-2-samuel_16_raad","kind":"Denkvraag","q":"Wat is het doel van de raad van Achitofel?","options":["De breuk met David definitief maken","David en Absalom weer verzoenen","De bijvrouwen beschermen tegen het volk"],"answer":0,"exp":"Wie dit doet, neemt openlijk de plaats van de koning in. Absaloms aanhangers weten dan dat hij niet meer terug kan (16:21).","passage":{"chapter":16,"from":21,"to":22}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_16_raad","kind":"Denkvraag","q":"Wat is het doel van de raad van Achitofel?","options":["De breuk met David definitief maken","David en Absalom weer verzoenen","Laten zien dat Absalom geen ruzie wil"],"answer":0,"exp":"Wie dit doet, neemt openlijk de plaats van de koning in. Absaloms aanhangers weten dan dat hij niet meer terug kan (16:21).","passage":{"chapter":16,"from":21,"to":22}},
  {"t":"match","stage":"Begrip","id":"boek-2-samuel_16_koppel","pairs":[["Ziba","komt met ezels en voedsel"],["Simei","noemt David een man van bloed"],["Achitofel","adviseert Absalom in Jeruzalem"]],"exp":"Drie mannen die elk op hun manier de crisis gebruiken (16:1-21).","passage":{"chapter":16,"from":1,"to":23}},
- {"t":"info","stage":"Verdieping","title":"Een echo van Nathan","body":"Nathan had David gewaarschuwd: iemand die dicht bij hem staat, zal in het volle daglicht bij zijn vrouwen liggen. Het gebeurt nu op een dak. Dat maakt Absaloms daad niet goed, maar de lezer herkent de woorden.","passages":[{"book":"2 Samuël","chapter":12,"from":11,"to":12}]},
+ {"t":"info","stage":"Verdieping","title":"Een echo van Nathan","body":"Nathan had David gewaarschuwd: iemand die dicht bij hem staat, zal in het volle daglicht bij zijn vrouwen liggen. Het gebeurt nu op een dak. De lezer herkent de woorden, maar dat maakt Absaloms daad niet goed. De vrouwen treft geen schuld.","passages":[{"book":"2 Samuël","chapter":12,"from":11,"to":12}]},
  {"t":"reflect","stage":"Verdieping","q":"David wordt uitgescholden en slaat niet terug. Wanneer is zwijgen volgens jou sterk, en wanneer moet je juist iets zeggen?"}
 ]}

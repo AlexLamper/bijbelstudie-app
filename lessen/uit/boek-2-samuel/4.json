@@ -14,10 +14,10 @@
    {"k":"text","text":"De twee broers doden hem in zijn slaapkamer en nemen zijn hoofd mee. Ze reizen de hele nacht door."}]},
   {"title":"Een verkeerde verwachting","ref":"2 Samuël 4:8","icon":"road","place":"Hebron","visual":"map","mapPlaces":[],"beats":[
    {"k":"text","text":"De broers brengen het hoofd naar David in Hebron. Ze zeggen dat de HEER hem zo wraak heeft gegeven op Saul en zijn familie."},
-   {"k":"text","text":"Ze verwachten dat David blij is en hen zal belonen."},
+   {"k":"text","text":"Ze denken dat David hier blij mee zal zijn."},
    {"k":"verse","passage":{"chapter":4,"from":8,"to":8}}]},
   {"title":"Davids antwoord","ref":"2 Samuël 4:9-12","icon":"crown","place":"Hebron","visual":"none","beats":[
-   {"k":"text","text":"David zegt dat de HEER hem uit alle nood heeft gered. Daar heeft hij geen moord voor nodig."},
+   {"k":"text","text":"David wijst hen op de HEER, die hem uit alle nood heeft gered. Hij heeft dus geen moord nodig om verder te komen."},
    {"k":"text","text":"Hij herinnert aan de man die kwam vertellen dat Saul dood was. Die dacht goed nieuws te brengen, maar David liet hem doden."},
    {"k":"text","text":"Isboseth was volgens David een onschuldig man, gedood op zijn eigen bed. David laat de broers doden. Het hoofd van Isboseth krijgt een graf."},
    {"k":"ask","q":"Wat vindt David van de daad van de broers?","options":["Het is moord op een onschuldige man","Het is een redding die God zelf stuurde","Het is een gewone daad in een oorlog"],"answer":0,"reply":"De broers gebruiken Gods naam, maar David gaat daar niet in mee."}]}]},
@@ -26,6 +26,6 @@
  {"t":"mc","stage":"Begrip","id":"boek-2-samuel_4_q1","kind":"Meerkeuze","q":"Wat hopen Rechab en Baëna te bereiken?","options":["Dat zij zelf koning van Israël worden","Dat David blij is met wat zij deden","Dat Mefiboseth op de troon komt"],"answer":1,"exp":"Ze brengen het hoofd als een soort geschenk en noemen Isboseth Davids vijand.","passage":{"chapter":4,"from":8,"to":8}},
  {"t":"mc","stage":"Begrip","id":"boek-2-samuel_4_q2","kind":"Waar of onwaar","q":"David noemt Isboseth een rechtvaardige, onschuldige man.","options":["Waar","Onwaar"],"answer":0,"exp":"Ook al was Isboseth zijn tegenstander, David vindt de moord een groot kwaad.","passage":{"chapter":4,"from":11,"to":11}},
  {"t":"match","stage":"Begrip","id":"boek-2-samuel_4_koppel","pairs":[["Mefiboseth","Zoon van Jonathan, kan slecht lopen"],["Rechab en Baëna","Doden de koning tijdens zijn rust"],["David","Wijst de moordenaars af"]],"exp":"Het hoofdstuk zet de daad van de broers tegenover het antwoord van David.","passage":{"chapter":4,"from":4,"to":12}},
- {"t":"mc","stage":"Begrip","id":"boek-2-samuel_4_q3","kind":"Denkvraag","q":"Waarom hoeft David niet blij te zijn met deze hulp?","options":["Hij wil eigenlijk geen koning meer worden","Hij had zelf al andere mannen gestuurd","Hij vertrouwt erop dat de HEER hem redt, zonder moord"],"answer":2,"exp":"David begint zijn antwoord met de HEER die hem uit alle nood heeft verlost.","passage":{"chapter":4,"from":9,"to":11}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_4_q3","kind":"Denkvraag","q":"Waarom heeft David deze hulp niet nodig?","options":["Hij wil eigenlijk geen koning meer worden","Hij had zelf al andere mannen gestuurd","Hij vertrouwt erop dat de HEER hem redt, zonder moord"],"answer":2,"exp":"David begint zijn antwoord met de HEER die hem uit alle nood heeft verlost.","passage":{"chapter":4,"from":9,"to":11}},
  {"t":"info","stage":"Verdieping","title":"Gods naam gebruiken","body":"De broers zeggen dat God door hen werkt. Maar een vroom woord maakt een verkeerde daad niet goed. David kijkt naar wat ze werkelijk deden."},
  {"t":"reflect","stage":"Verdieping","q":"Wanneer is het verleidelijk om te denken dat een goed doel ook een verkeerde weg goedmaakt?"}]}
