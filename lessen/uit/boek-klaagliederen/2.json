@@ -1,0 +1,37 @@
+{"title":"De dag van Gods toorn","chapter":2,"book":"Klaagliederen","steps":[
+ {"t":"info","stage":"Context","title":"Toen de stad viel","body":"Het tweede gedicht kijkt naar wat verwoest is: huizen, muren, de tempel. De dichter zegt steeds dat de HEER hierachter zit. Toorn betekent hier Gods boosheid over het kwaad.","facts":[
+  {"icon":"house","label":"Sion","value":"De berg in Jeruzalem, ook een naam voor de stad"},
+  {"icon":"crown","label":"Tempel","value":"Het huis van de HEER, met het altaar"}]},
+ {"t":"outline","stage":"Context","title":"Het tweede gedicht","body":"Na de eenzame stad volgt de dag waarop alles instort. Je ziet eerst wat er met de gebouwen gebeurt, en daarna wat het met de mensen doet.","current":1,"parts":[
+  {"icon":"house","title":"De verlaten stad","range":"1","desc":"Jeruzalem is als een weduwe."},
+  {"icon":"warning","title":"De dag van Gods toorn","range":"2","desc":"Wat er met de stad en de tempel gebeurt."},
+  {"icon":"heart","title":"Ik ben de man","range":"3","desc":"Een persoonlijke klacht, met hoop in het midden."},
+  {"icon":"crown","title":"Toen en nu","range":"4","desc":"De glans van vroeger en de honger van nu."},
+  {"icon":"pray","title":"Gebed","range":"5","desc":"Een gebed met een open einde."}]},
+ {"t":"mc","stage":"Context","id":"boek-klaagliederen_2_context","kind":"Meerkeuze","q":"Wat betekent Sion in dit gedicht?","options":["Een rivier in een ver land","De naam van de koning van de vijand","Een naam die bij Jeruzalem hoort"],"answer":2,"exp":"Sion is de berg in Jeruzalem en staat vaak voor de hele stad.","passage":{"chapter":2,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Klaagliederen 2","scenes":[
+  {"title":"De HEER als een vijand","ref":"Klaagliederen 2:1-9","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter gebruikt harde beelden. De HEER spant zijn boog en is als een vijand voor zijn eigen volk. Muren en paleizen worden afgebroken."},
+   {"k":"text","text":"Ook zijn eigen heiligdom spaart Hij niet. Vijanden schreeuwen in de tempel, alsof het een feestdag is. Feesten en sabbat worden vergeten."},
+   {"k":"ask","q":"Wat maakt dit voor de dichter zo schokkend?","options":["De HEER laat zelfs zijn eigen heiligdom verwoesten","Het volk bouwt een tempel in een ander land","De priesters vieren het feest gewoon verder"],"answer":0,"reply":"De tempel was de plek van God bij zijn volk. Juist die gaat verloren."},
+   {"k":"text","text":"De poorten zijn in de grond gezakt. De koning en de vorsten zijn onder vreemde volken. De profeten krijgen geen boodschap van de HEER."}]},
+  {"title":"Stilte en tranen","ref":"Klaagliederen 2:10-14","icon":"water","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"De oude leiders zitten zwijgend op de grond, met stof op hun hoofd. Dat is een teken van rouw."},
+   {"k":"text","text":"De dichter huilt tot zijn ogen niet meer kunnen. Kinderen bezwijken van de honger op straat, bij hun moeders."},
+   {"k":"text","text":"Hij weet niets om de stad mee te vergelijken. Haar wond is zo groot als de zee."},
+   {"k":"text","text":"Hij noemt ook de profeten van de stad. Zij hebben lege woorden gesproken. Zij hebben haar niet op haar schuld gewezen."},
+   {"k":"ask","q":"Wat deden die profeten verkeerd?","options":["Zij waarschuwden te streng en te vaak","Zij wezen het volk niet op zijn schuld","Zij zeiden helemaal niets tegen het volk"],"answer":1,"reply":"Eerlijke woorden hadden het volk kunnen wakker schudden. Die bleven uit."}]},
+  {"title":"Stort je hart uit","ref":"Klaagliederen 2:15-22","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Voorbijgangers en vijanden spotten: is dit nu die prachtige stad? Volgens de dichter doet de HEER wat Hij lang geleden had gezegd."},
+   {"k":"text","text":"Dan roept hij de stad op om te bidden, ook in de nacht. Zij moet haar hart voor de HEER uitstorten en smeken voor het leven van haar kinderen."},
+   {"k":"verse","passage":{"chapter":2,"from":19,"to":19}},
+   {"k":"text","text":"Het gebed dat volgt, is rauw. Het noemt wat honger en geweld hebben aangericht, tot bij moeders en hun kinderen en tot in het heiligdom. Zelfs het ergste wordt bij God neergelegd."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-klaagliederen_2_volgorde","q":"Zet de stappen van het gedicht in de goede volgorde","items":["Muren en tempel worden verwoest","De dichter huilt om de kinderen","Vijanden spotten met de stad","De stad wordt opgeroepen om te bidden"],"exp":"Eerst de verwoesting, dan het verdriet, daarna de spot en de oproep tot gebed.","passage":{"chapter":2,"from":1,"to":22}},
+ {"t":"read","stage":"Lezen","wise":"Kijk in het eerste stuk wat de oudsten en de jonge meisjes doen. In het tweede stuk: tot wie moet de stad roepen?","passages":[{"chapter":2,"from":10,"to":13},{"chapter":2,"from":17,"to":19}]},
+ {"t":"mc","stage":"Begrip","id":"boek-klaagliederen_2_zee","kind":"Denkvraag","q":"Waarom vergelijkt de dichter de wond van de stad met de zee?","options":["Omdat Jeruzalem vlak aan de zee ligt","Omdat de vijand over zee is gekomen","Omdat het verdriet te groot is om te overzien"],"answer":2,"exp":"De zee lijkt geen einde te hebben. Zo groot is de schade (2:13).","passage":{"chapter":2,"from":13,"to":13}},
+ {"t":"mc","stage":"Begrip","id":"boek-klaagliederen_2_bidden","kind":"Meerkeuze","q":"Welke raad geeft de dichter aan de stad?","options":["Stort je hart uit voor de HEER","Vergeet wat er is gebeurd","Zoek hulp bij de volken om je heen"],"answer":0,"exp":"De stad mag alles wat in haar hart is bij God brengen (2:19).","passage":{"chapter":2,"from":18,"to":19}},
+ {"t":"mc","stage":"Begrip","id":"boek-klaagliederen_2_woord","kind":"Waar of onwaar","q":"De dichter zegt dat de HEER door deze ramp verrast is.","options":["Waar","Onwaar"],"answer":1,"exp":"De HEER doet wat Hij zich had voorgenomen en lang geleden had gezegd (2:17).","passage":{"chapter":2,"from":17,"to":17}},
+ {"t":"match","stage":"Begrip","id":"boek-klaagliederen_2_koppel","pairs":[["De oudsten","zitten zwijgend op de grond"],["De profeten","spraken lege woorden"],["De vijanden","spotten met de stad"]],"exp":"Ieder speelt in dit gedicht een eigen rol.","passage":{"chapter":2,"from":10,"to":16}},
+ {"t":"info","stage":"Verdieping","title":"Lang geleden gezegd","body":"Vers 17 zegt dat God zijn oude woord uitvoert. Veel uitleggers denken hierbij aan Deuteronomium. Daar waarschuwt Mozes dat ontrouw kan leiden tot een belegering met verschrikkelijke honger.","passages":[{"book":"Deuteronomium","chapter":28,"from":52,"to":53}]},
+ {"t":"reflect","stage":"Verdieping","q":"De dichter roept de stad op om haar hart uit te storten als water. Wat zou jij eerlijk tegen God willen zeggen, ook als het niet netjes klinkt?"}
+]}

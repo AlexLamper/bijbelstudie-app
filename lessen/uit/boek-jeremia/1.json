@@ -1,0 +1,353 @@
+{
+ "title": "Geroepen, al voelt hij zich te jong",
+ "chapter": 1,
+ "book": "Jeremia",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een profeet in zware jaren",
+   "body": "Jeremia is een profeet: iemand die namens God spreekt. Hij werkt in Juda, in de laatste veertig jaar voor de val van Jeruzalem en kort daarna.",
+   "facts": [
+    {
+     "icon": "pen",
+     "label": "Schrijver",
+     "value": "Jeremia, met zijn schrijver Baruch"
+    },
+    {
+     "icon": "calendar",
+     "label": "Geschreven",
+     "value": "Late 7e en vroege 6e eeuw v.Chr."
+    },
+    {
+     "icon": "people",
+     "label": "Eerste lezers",
+     "value": "Het volk van Juda, voor en na de ramp met Jeruzalem"
+    },
+    {
+     "icon": "book",
+     "label": "Stijl",
+     "value": "Toespraken, verhalen en heel persoonlijke klachten"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Zo is het boek opgebouwd",
+   "body": "Je staat aan het begin. Eerst hoor je hoe Jeremia geroepen wordt.",
+   "current": 0,
+   "parts": [
+    {
+     "icon": "warning",
+     "title": "Roeping en aanklacht",
+     "range": "1-10",
+     "desc": "God roept Jeremia en klaagt zijn volk aan."
+    },
+    {
+     "icon": "heart",
+     "title": "De klachten",
+     "range": "11-20",
+     "desc": "Jeremia vertelt God hoe zwaar zijn taak is."
+    },
+    {
+     "icon": "crown",
+     "title": "Koningen en herstel",
+     "range": "21-33",
+     "desc": "Oordeel over koningen en de belofte van een nieuw verbond."
+    },
+    {
+     "icon": "scroll",
+     "title": "Belegering en val",
+     "range": "34-45",
+     "desc": "De stad valt en Jeremia komt in Egypte terecht."
+    },
+    {
+     "icon": "road",
+     "title": "Over de volken",
+     "range": "46-52",
+     "desc": "Woorden over andere landen en de val van Jeruzalem."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jeremia_1_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is een profeet?",
+   "options": [
+    "Iemand die namens God spreekt",
+    "Iemand die offers brengt in de tempel",
+    "Iemand die de koning beschermt"
+   ],
+   "answer": 0,
+   "exp": "Een profeet geeft door wat God zegt. Dat wordt de taak van Jeremia.",
+   "passage": {
+    "chapter": 1,
+    "from": 4,
+    "to": 5
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jeremia 1",
+   "scenes": [
+    {
+     "title": "Waar en wanneer",
+     "ref": "Jeremia 1:1-3",
+     "icon": "calendar",
+     "place": "Anathoth",
+     "visual": "map",
+     "mapPlaces": [
+      "Jeruzalem"
+     ],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jeremia komt uit een familie van priesters in Anathoth, in het gebied van de stam Benjamin."
+      },
+      {
+       "k": "text",
+       "text": "God begint tot hem te spreken als Josia koning is. Dat gaat door onder latere koningen, tot de inwoners van Jeruzalem als gevangenen worden weggevoerd."
+      }
+     ]
+    },
+    {
+     "title": "Al eerder gekend",
+     "ref": "Jeremia 1:4-8",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt dat Hij Jeremia al kende voor zijn geboorte. Toen had Hij hem al bestemd als profeet voor de volken."
+      },
+      {
+       "k": "text",
+       "text": "Jeremia schrikt. Hij zegt dat hij niet goed kan spreken, omdat hij nog jong is."
+      },
+      {
+       "k": "text",
+       "text": "God wijst dat bezwaar af. Jeremia moet gaan waar God hem stuurt. Hij hoeft niet bang te zijn, want God is bij hem om hem te redden."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom hoeft Jeremia niet bang te zijn?",
+       "options": [
+        "Hij is bij nader inzien oud genoeg",
+        "God is bij hem en zal hem redden",
+        "De mensen zullen graag luisteren"
+       ],
+       "answer": 1,
+       "reply": "De zekerheid ligt niet bij Jeremia zelf, maar bij God die met hem meegaat."
+      }
+     ]
+    },
+    {
+     "title": "Woorden in zijn mond",
+     "ref": "Jeremia 1:9-10",
+     "icon": "scroll",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God raakt de mond van Jeremia aan. Zo laat Hij zien: wat je gaat zeggen, komt van Mij."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 10,
+        "to": 10
+       }
+      },
+      {
+       "k": "text",
+       "text": "Zijn boodschap heeft twee kanten: er wordt iets afgebroken, en er wordt ook weer gebouwd en geplant."
+      }
+     ]
+    },
+    {
+     "title": "Een tak en een pot",
+     "ref": "Jeremia 1:11-16",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jeremia ziet een tak van een amandelboom. God zegt dat Hij erop let dat zijn woord ook echt gebeurt."
+      },
+      {
+       "k": "text",
+       "text": "Dan ziet hij een kokende pot aan de kant van het noorden. Uit het noorden komt onheil: koninkrijken trekken op tegen Jeruzalem en Juda."
+      },
+      {
+       "k": "text",
+       "text": "God noemt de reden. Het volk heeft Hem verlaten en buigt voor andere goden en voor dingen die het zelf gemaakt heeft."
+      },
+      {
+       "k": "ask",
+       "q": "Waar staat de kokende pot voor?",
+       "options": [
+        "Onheil dat uit het noorden komt",
+        "Een rijke oogst die eraan komt",
+        "Een feest in de tempel"
+       ],
+       "answer": 0,
+       "reply": "De pot kondigt vijanden uit het noorden aan."
+      }
+     ]
+    },
+    {
+     "title": "Sterk als een muur",
+     "ref": "Jeremia 1:17-19",
+     "icon": "mountain",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jeremia moet zich klaarmaken en alles zeggen. Er komt verzet van koningen, leiders, priesters en het gewone volk."
+      },
+      {
+       "k": "text",
+       "text": "God vergelijkt hem met een sterke stad, een ijzeren pilaar en koperen muren. Ze zullen tegen hem vechten, maar niet winnen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-jeremia_1_volgorde",
+   "q": "Zet de roeping in de goede volgorde",
+   "items": [
+    "God zegt dat Hij Jeremia al kende",
+    "Jeremia zegt dat hij te jong is",
+    "God raakt zijn mond aan",
+    "Jeremia ziet een amandeltak"
+   ],
+   "exp": "Eerst de roeping (vers 5), dan het bezwaar (6), de aanraking (9) en daarna wat Jeremia ziet (11).",
+   "passage": {
+    "chapter": 1,
+    "from": 4,
+    "to": 12
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Jeremia kijkt naar zichzelf. Let op hoe God dan steeds wijst op wat Hij zelf doet.",
+   "passages": [
+    {
+     "chapter": 1,
+     "from": 4,
+     "to": 10
+    },
+    {
+     "chapter": 1,
+     "from": 17,
+     "to": 19
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_1_reden",
+   "kind": "Meerkeuze",
+   "q": "Waarom komt er onheil over Juda?",
+   "options": [
+    "Het land is te klein geworden",
+    "Jeremia is te jong om te waarschuwen",
+    "Het volk heeft God verlaten voor andere goden"
+   ],
+   "answer": 2,
+   "exp": "Vers 16 noemt het: ze hebben God verlaten en andere goden vereerd.",
+   "passage": {
+    "chapter": 1,
+    "from": 16,
+    "to": 16
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_1_waar",
+   "kind": "Waar of onwaar",
+   "q": "God belooft Jeremia dat niemand tegen hem zal strijden.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Er komt juist strijd. God belooft dat de tegenstanders niet zullen winnen (vers 19).",
+   "passage": {
+    "chapter": 1,
+    "from": 19,
+    "to": 19
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_1_aanraak2",
+   "kind": "Meerkeuze",
+   "q": "Wat laat God zien door de mond van Jeremia aan te raken?",
+   "options": [
+    "De woorden die hij spreekt komen van God",
+    "Jeremia mag voorlopig niet praten",
+    "Jeremia wordt priester in de tempel"
+   ],
+   "answer": 0,
+   "exp": "God geeft zijn woorden in de mond van Jeremia (vers 9).",
+   "passage": {
+    "chapter": 1,
+    "from": 9,
+    "to": 9
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jeremia_1_koppel",
+   "pairs": [
+    [
+     "De aangeraakte mond",
+     "Gods woorden voor Jeremia"
+    ],
+    [
+     "De amandeltak",
+     "God let op zijn woord"
+    ],
+    [
+     "De ijzeren pilaar",
+     "Jeremia houdt stand"
+    ]
+   ],
+   "exp": "Elk beeld zegt iets over de taak van Jeremia of over God die hem helpt.",
+   "passage": {
+    "chapter": 1,
+    "from": 9,
+    "to": 19
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een woordspel met de amandel",
+   "body": "In het Hebreeuws lijken het woord voor amandel en het woord voor wakker zijn sterk op elkaar. De tak die Jeremia ziet, herinnert hem er zo aan dat God waakt over wat Hij zegt."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Jeremia vindt zichzelf te jong. Welk bezwaar over jezelf houdt jou weleens tegen?"
+  }
+ ]
+}

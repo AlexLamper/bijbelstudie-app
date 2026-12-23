@@ -1,0 +1,38 @@
+{"title":"Vuur op de Karmel","chapter":18,"book":"1 Koningen","steps":[
+ {"t":"info","stage":"Context","title":"Lang geen regen","body":"Het is al heel lang droog en in Samaria is grote honger. Nu zegt God tegen Elia dat hij naar Achab moet gaan, want er komt weer regen.","facts":[
+  {"icon":"people","label":"Obadja","value":"Werkt aan het hof van Achab en heeft diep ontzag voor de HEER"},
+  {"icon":"warning","label":"Izebel","value":"De koningin; zij liet profeten van de HEER doden"},
+  {"icon":"mountain","label":"De Karmel","value":"Een berg bij de zee"}]},
+ {"t":"mc","stage":"Context","id":"boek-1-koningen_18_context","kind":"Wie is het?","q":"Hij werkt voor Achab, maar heeft diep ontzag voor de HEER. Wie is het?","options":["Izebel","Obadja","Elia"],"answer":1,"exp":"Obadja is de baas over het paleis van Achab en dient de HEER (18:3).","passage":{"chapter":18,"from":3,"to":3}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 1 Koningen 18","scenes":[
+  {"title":"Obadja durft bijna niet","ref":"1 Koningen 18:1-16","icon":"road","place":"Samaria","visual":"none","beats":[
+   {"k":"text","text":"Obadja heeft eerder honderd profeten van de HEER in grotten verstopt en hun brood en water gegeven. Nu zoekt hij gras voor de dieren van de koning."},
+   {"k":"text","text":"Onderweg komt hij Elia tegen. Die vraagt hem om Achab te halen. Obadja is bang: als Elia weer verdwijnt, zal Achab hem doden."},
+   {"k":"text","text":"Elia belooft dat hij vandaag echt voor Achab zal verschijnen. Dan gaat Obadja het de koning vertellen."},
+   {"k":"ask","q":"Waar is Obadja bang voor?","options":["Dat Elia verdwijnt en Achab hem daarom doodt","Dat de dieren sterven en hij zijn werk verliest","Dat de profeten hem bij Izebel verraden"],"answer":0,"reply":"Achab had overal naar Elia laten zoeken. Een valse melding kon Obadja zijn leven kosten."}]},
+  {"title":"Twee gedachten","ref":"1 Koningen 18:17-24","icon":"crowd","place":"Berg Karmel","visual":"photo","beats":[
+   {"k":"text","text":"Achab noemt Elia de man die Israël in het ongeluk stort. Elia zegt dat Achab dat zelf doet: hij heeft Gods geboden losgelaten."},
+   {"k":"text","text":"Het volk en de profeten van Baäl komen naar de Karmel. Elia vraagt het volk te kiezen."},
+   {"k":"verse","passage":{"chapter":18,"from":21,"to":21}},
+   {"k":"text","text":"Elia stelt een proef voor. Beide partijen leggen een stier op hout, zonder vuur. De God die met vuur antwoordt, is de ware God."}]},
+  {"title":"Geen antwoord","ref":"1 Koningen 18:25-29","icon":"question","place":"Berg Karmel","visual":"none","beats":[
+   {"k":"text","text":"De profeten van Baäl roepen van de morgen tot de middag. Er komt geen stem en geen antwoord."},
+   {"k":"text","text":"Elia spot: roep harder, misschien slaapt hij. Ze roepen harder en verwonden zichzelf, zoals zij gewend waren. Het blijft stil."},
+   {"k":"ask","q":"Wat gebeurt er als de profeten van Baäl roepen?","options":["Er komt een klein vuur","Er komt geen enkel antwoord","Het begint meteen te regenen"],"answer":1,"reply":"Hoe hard zij ook roepen, er gebeurt niets."}]},
+  {"title":"Het altaar van de HEER","ref":"1 Koningen 18:30-40","icon":"pray","place":"Berg Karmel","visual":"none","beats":[
+   {"k":"text","text":"Elia herstelt het kapotte altaar van de HEER. Hij laat steeds weer water over het offer en het hout gieten. Nat hout brandt niet vanzelf: zo is duidelijk dat het vuur niet van mensen komt."},
+   {"k":"text","text":"Dan bidt hij. Hij vraagt de HEER te antwoorden, zodat het volk weet dat Hij God is."},
+   {"k":"verse","passage":{"chapter":18,"from":38,"to":39}},
+   {"k":"text","text":"Daarna laat Elia de profeten van Baäl grijpen. Bij de beek Kison worden zij gedood."}]},
+  {"title":"Een kleine wolk","ref":"1 Koningen 18:41-46","icon":"water","place":"Berg Karmel","visual":"none","beats":[
+   {"k":"text","text":"Elia buigt zich op de berg diep naar de grond. Zijn knecht kijkt steeds naar de zee. De zevende keer ziet hij een klein wolkje."},
+   {"k":"text","text":"Al snel wordt de lucht donker en valt er veel regen. Achab rijdt naar Jizreël en Elia rent voor hem uit."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-1-koningen_18_volgorde","q":"Zet de gebeurtenissen op een rij","items":["Elia ontmoet Obadja","De profeten van Baäl roepen","Vuur van de HEER verteert het offer","Het gaat hard regenen"],"exp":"Eerst Obadja, dan de proef op de Karmel en aan het eind de regen.","passage":{"chapter":18,"from":7,"to":45}},
+ {"t":"read","stage":"Lezen","wise":"Vergelijk het gebed van Elia met het roepen van de andere profeten. Wat vraagt Elia precies?","passages":[{"chapter":18,"from":30,"to":39}]},
+ {"t":"mc","stage":"Begrip","id":"boek-1-koningen_18_keuze","kind":"Meerkeuze","q":"Wat bedoelt Elia als hij zegt dat het volk op twee gedachten hinkt?","options":["Ze kiezen niet tussen de HEER en Baäl","Ze twijfelen of de regen nog zal komen","Ze weten niet wie de koning moet zijn"],"answer":0,"exp":"Elia zegt: als de HEER God is, volg Hem, en anders Baäl (18:21).","passage":{"chapter":18,"from":21,"to":21}},
+ {"t":"match","stage":"Begrip","id":"boek-1-koningen_18_koppel","pairs":[["Obadja","verborg profeten in grotten"],["Izebel","liet profeten van de HEER doden"],["De knecht van Elia","ziet een kleine wolk"]],"exp":"Obadja beschermde de profeten tegen Izebel (18:4). De knecht kijkt uit over de zee (18:43-44).","passage":{"chapter":18,"from":4,"to":44}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-koningen_18_denk","kind":"Denkvraag","q":"Waarom laat Elia water over het offer gieten?","options":["Om het offer schoon te wassen voor de maaltijd","Dan is duidelijk dat het vuur niet door mensen komt","Omdat het volk dorst heeft door de droogte"],"answer":1,"exp":"Nat hout brandt niet zomaar. Als het toch vlam vat, is dat het antwoord van de HEER (18:33-38).","passage":{"chapter":18,"from":33,"to":38}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-koningen_18_begin","kind":"Waar of onwaar","q":"De profeten van Baäl krijgen na lang roepen toch antwoord.","options":["Waar","Onwaar"],"answer":1,"exp":"Er is geen stem en niemand die antwoordt (18:29).","passage":{"chapter":18,"from":26,"to":29}},
+ {"t":"info","stage":"Verdieping","title":"Elia en het gebed","body":"De brief van Jakobus noemt Elia als voorbeeld van bidden. Hij was een mens zoals wij, en hij bad om droogte en later om regen.","passages":[{"book":"Jakobus","chapter":5,"from":17,"to":18}]},
+ {"t":"reflect","stage":"Verdieping","q":"Het volk blijft eerst stil als Elia vraagt te kiezen. Bij welke keuze vind jij het lastig om kleur te bekennen?"}
+]}

@@ -1,0 +1,40 @@
+{"title":"De verlaten stad","chapter":1,"book":"Klaagliederen","steps":[
+ {"t":"info","stage":"Context","title":"Liederen bij een verwoeste stad","body":"Klaagliederen is een bundel van vijf gedichten. Ze rouwen om Jeruzalem, dat rond 586 voor Christus is verwoest. Veel inwoners zijn weggevoerd.","facts":[
+  {"icon":"pen","label":"Schrijver","value":"Niet genoemd. Volgens de traditie is het Jeremia"},
+  {"icon":"calendar","label":"Tijd","value":"Kort na de val van Jeruzalem"},
+  {"icon":"people","label":"Voor wie","value":"Mensen die alles hebben zien instorten"},
+  {"icon":"scroll","label":"Stijl","value":"Gedichten om te rouwen en te bidden"}]},
+ {"t":"outline","stage":"Context","title":"Vijf gedichten","body":"Elk hoofdstuk is een eigen gedicht. Je begint bij het eerste.","current":0,"parts":[
+  {"icon":"house","title":"De verlaten stad","range":"1","desc":"Jeruzalem is als een weduwe."},
+  {"icon":"warning","title":"De dag van Gods toorn","range":"2","desc":"Wat er met de stad en de tempel gebeurt."},
+  {"icon":"heart","title":"Ik ben de man","range":"3","desc":"Een persoonlijke klacht, met hoop in het midden."},
+  {"icon":"crown","title":"Toen en nu","range":"4","desc":"De glans van vroeger en de honger van nu."},
+  {"icon":"pray","title":"Gebed","range":"5","desc":"Een gebed met een open einde."}]},
+ {"t":"mc","stage":"Context","id":"boek-klaagliederen_1_context","kind":"Meerkeuze","q":"Waarover gaan deze gedichten?","options":["Over de bouw van een nieuwe tempel","Over het verdriet om het verwoeste Jeruzalem","Over de uittocht van Israël uit Egypte"],"answer":1,"exp":"Het boek rouwt om Jeruzalem na de verwoesting.","passage":{"chapter":1,"from":1,"to":4}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Klaagliederen 1","scenes":[
+  {"title":"Alleen als een weduwe","ref":"Klaagliederen 1:1-7","icon":"house","place":"Jeruzalem","visual":"photo","beats":[
+   {"k":"text","text":"De dichter beschrijft Jeruzalem als een vrouw. Vroeger was de stad vol mensen en had zij aanzien. Nu zit zij alleen, als een weduwe."},
+   {"k":"text","text":"Zij huilt in de nacht. Niemand troost haar. Haar vrienden hebben haar in de steek gelaten en zijn vijanden geworden."},
+   {"k":"text","text":"Ook de wegen naar Sion, de berg van de stad, lijken te treuren. Er komt niemand meer voor de feesten."},
+   {"k":"ask","q":"Waarom zijn de wegen naar Sion zo stil?","options":["Niemand komt nog naar de feesten","De wegen zijn pas aangelegd","Iedereen is aan het werk op het land"],"answer":0,"reply":"De feesten bij de tempel trokken veel mensen. Die drukte is weg."}]},
+  {"title":"De stad neemt zelf het woord","ref":"Klaagliederen 1:8-16","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter zegt eerlijk dat Jeruzalem zwaar gezondigd heeft. Daarom is zij nu zo diep gevallen."},
+   {"k":"text","text":"Dan spreekt de stad zelf. Zij vraagt de HEER om haar ellende te zien. Zij vraagt ook de voorbijgangers om te kijken: is er verdriet zo groot als dit?"},
+   {"k":"verse","passage":{"chapter":1,"from":12,"to":12}},
+   {"k":"text","text":"Zij ziet wat er gebeurt niet als toeval. Het is de HEER die haar dit verdriet heeft aangedaan, zegt zij."}]},
+  {"title":"De HEER is rechtvaardig","ref":"Klaagliederen 1:17-22","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Sion steekt haar handen uit, maar niemand troost haar."},
+   {"k":"text","text":"Toch zegt de stad: de HEER is rechtvaardig. Dat betekent dat Hij eerlijk handelt. Zij zegt dat zij zelf niet naar zijn woord heeft willen luisteren."},
+   {"k":"ask","q":"Wat erkent de stad over de HEER?","options":["Hij heeft zich vergist","Hij merkt niets van haar verdriet","Hij is rechtvaardig"],"answer":2,"reply":"Zij schuift de schuld niet van zich af. Toch blijft zij tot Hem roepen."},
+   {"k":"text","text":"Aan het eind bidt zij dat God ook het kwaad van haar vijanden ziet. Die zijn blij met haar val."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-klaagliederen_1_volgorde","q":"Zet de gedachten van het gedicht in de goede volgorde","items":["De stad zit alleen als een weduwe","De stad vraagt of iemand zulk verdriet kent","De stad zegt dat de HEER rechtvaardig is","De stad bidt over haar vijanden"],"exp":"Het begint met een beeld van de stad. Daarna spreekt zij zelf en eindigt met een gebed.","passage":{"chapter":1,"from":1,"to":22}},
+ {"t":"read","stage":"Lezen","wise":"Tel hoe vaak je leest dat er niemand is die troost. Dat komt in dit gedicht steeds terug.","passages":[{"chapter":1,"from":1,"to":6},{"chapter":1,"from":16,"to":21}]},
+ {"t":"mc","stage":"Begrip","id":"boek-klaagliederen_1_beeld","kind":"Denkvraag","q":"Waarom past het beeld van een weduwe bij de stad?","options":["Zij is alleen achtergebleven en heeft niemand die voor haar zorgt","Zij is oud en wijs en geeft anderen raad","Zij heeft veel kinderen om zich heen die voor haar werken"],"answer":0,"exp":"Een weduwe had vaak geen bescherming. Zo verlaten is Jeruzalem nu.","passage":{"chapter":1,"from":1,"to":2}},
+ {"t":"mc","stage":"Begrip","id":"boek-klaagliederen_1_schuld","kind":"Waar of onwaar","q":"De dichter zegt dat Jeruzalem zelf niets verkeerd heeft gedaan.","options":["Waar","Onwaar"],"answer":1,"exp":"Het gedicht noemt meer dan eens de zonden van de stad (1:8 en 1:18).","passage":{"chapter":1,"from":8,"to":8}},
+ {"t":"mc","stage":"Begrip","id":"boek-klaagliederen_1_gebed","kind":"Meerkeuze","q":"Wat doet de stad met haar verdriet, ook al erkent zij schuld?","options":["Zij zwijgt en wil God niet meer aanspreken","Zij vraagt de HEER om haar ellende te zien","Zij zoekt troost bij haar vroegere vrienden en krijgt die"],"answer":1,"exp":"Schuld houdt haar niet weg van God. Zij roept Hem aan (1:9, 1:20).","passage":{"chapter":1,"from":20,"to":20}},
+ {"t":"match","stage":"Begrip","id":"boek-klaagliederen_1_koppel","pairs":[["De stad","zit alleen als een weduwe"],["De wegen naar Sion","treuren omdat niemand komt"],["De vrienden","zijn vijanden geworden"]],"exp":"Zo tekent het begin van het gedicht hoe verlaten Jeruzalem is.","passage":{"chapter":1,"from":1,"to":4}},
+ {"t":"info","stage":"Verdieping","title":"Verdriet van A tot Z","body":"In het Hebreeuws begint elk vers van dit gedicht met de volgende letter van het alfabet. Het verdriet krijgt zo een vaste vorm: van de eerste tot de laatste letter.","facts":[
+  {"icon":"book","label":"Aantal verzen","value":"Net zoveel als letters: 22"},
+  {"icon":"pen","label":"Vorm","value":"Een alfabetgedicht heet ook wel een acrostichon"}]},
+ {"t":"reflect","stage":"Verdieping","q":"De stad vraagt voorbijgangers om niet weg te kijken. Wanneer vind jij het moeilijk om bij iemands verdriet stil te staan?"}
+]}

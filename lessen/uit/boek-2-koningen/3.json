@@ -1,0 +1,29 @@
+{"title":"Water in een droog dal","chapter":3,"book":"2 Koningen","steps":[
+{"t":"info","stage":"Context","title":"Een oorlog tegen Moab","body":"Joram, ook een zoon van Achab, is nu koning van Israël. Hij doet een beeld van Baäl weg, maar blijft in de zonde van koning Jerobeam.","facts":[{"icon":"crown","label":"Mesa","value":"Koning van Moab; hij moest Israël veel schapenwol en lammeren betalen"},{"icon":"warning","label":"Opstand","value":"Na Achabs dood stopt Mesa daarmee"},{"icon":"people","label":"Bondgenoten","value":"Josafat van Juda en de koning van Edom"}]},
+{"t":"mc","stage":"Context","id":"boek-2-koningen_3_context","kind":"Meerkeuze","q":"Waarom trekt Joram tegen Moab op?","options":["Moab heeft zijn hoofdstad ingenomen","De koning van Moab is van Israël afgevallen","Moab heeft de profeet Elisa gevangen"],"answer":1,"exp":"Mesa komt na de dood van Achab in opstand (3:5).","passage":{"chapter":3,"from":4,"to":5}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Koningen 3","scenes":[
+{"title":"Drie koningen zonder water","ref":"2 Koningen 3:6-12","icon":"desert","place":"Edom","visual":"none","beats":[
+{"k":"text","text":"Joram vraagt Josafat om mee te vechten. Samen met de koning van Edom trekken ze door de woestijn van Edom."},
+{"k":"text","text":"Na zeven dagen is er geen water meer, niet voor het leger en niet voor de dieren. Joram denkt dat de HEER hen aan Moab wil uitleveren."},
+{"k":"text","text":"Josafat vraagt of er geen profeet van de HEER is. Een dienaar noemt Elisa, die Elia heeft gediend."},
+{"k":"ask","q":"Wat wil Josafat doen als het misgaat?","options":["De HEER raadplegen door een profeet","Zo snel mogelijk naar huis vluchten"],"answer":0,"reply":"Daarom gaan de drie koningen naar Elisa."}]},
+{"title":"Kuilen graven","ref":"2 Koningen 3:13-19","icon":"water","place":null,"visual":"none","beats":[
+{"k":"text","text":"Elisa is scherp tegen Joram: ga maar naar de profeten van uw ouders. Alleen om Josafat wil hij helpen."},
+{"k":"text","text":"Hij laat een muzikant spelen. Dan komt de hand van de HEER op hem."},
+{"k":"text","text":"Elisa zegt: graaf veel kuilen in dit dal. Er komt geen wind en geen regen, en toch zal het vol water komen. Ook zal de HEER Moab in hun macht geven."},
+{"k":"ask","q":"Wat belooft Elisa nog meer, naast het water?","options":["De HEER zal Moab in hun macht geven","De koning van Moab zal zich vrijwillig overgeven"],"answer":0,"reply":"Het water is niet alles: Elisa spreekt ook over de strijd tegen Moab."}]},
+{"title":"Rood water","ref":"2 Koningen 3:20-25","icon":"water","place":"Moab","visual":"none","beats":[
+{"k":"text","text":"In de ochtend komt het water uit de richting van Edom en vult het land."},
+{"k":"text","text":"De Moabieten zien het in de zon rood glanzen. Ze denken dat het bloed is en dat de drie koningen elkaar hebben verslagen."},
+{"k":"text","text":"Ze gaan op buit uit, maar de Israëlieten staan klaar en verslaan hen. Ze breken de steden af en maken het land onbruikbaar."}]},
+{"title":"Een verschrikkelijk einde","ref":"2 Koningen 3:26-27","icon":"warning","place":"Kir-hareseth","visual":"none","beats":[
+{"k":"text","text":"De koning van Moab kan niet door de linies breken. Op de stadsmuur offert hij zijn oudste zoon."},
+{"k":"text","text":"Dan komt er een grote toorn over Israël en het leger trekt naar huis. Van wie die toorn komt, zegt de tekst niet. Uitleggers lezen dit verschillend."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-2-koningen_3_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Het leger heeft geen water","Elisa laat een muzikant spelen","Het dal loopt vol water","De Moabieten denken bloed te zien"],"exp":"Eerst de dorst, dan het woord van Elisa, daarna het water en de vergissing van Moab.","passage":{"chapter":3,"from":9,"to":23}},
+{"t":"read","stage":"Lezen","wise":"Luister naar hoe Elisa de drie koningen aanspreekt. Om wie van hen wil hij iets doen?","passages":[{"chapter":3,"from":10,"to":20}]},
+{"t":"mc","stage":"Begrip","id":"boek-2-koningen_3_josafat","kind":"Wie is het?","q":"Om deze koning is Elisa bereid te helpen.","options":["Joram","De koning van Edom","Josafat"],"answer":2,"exp":"Elisa zegt dat hij naar Joram niet had omgekeken zonder Josafat (3:14).","passage":{"chapter":3,"from":14,"to":14}},
+{"t":"mc","stage":"Begrip","id":"boek-2-koningen_3_water","kind":"Meerkeuze","q":"Hoe komt het water er volgens Elisa?","options":["Zonder dat ze wind of regen zien","Na een zware storm met veel regen","Uit een put die Josafat kent"],"answer":0,"exp":"Het dal wordt gevuld zonder dat er regen te zien is (3:17).","passage":{"chapter":3,"from":17,"to":17}},
+{"t":"mc","stage":"Begrip","id":"boek-2-koningen_3_moab","kind":"Denkvraag","q":"Waardoor gaat het voor Moab mis in de ochtend?","options":["Ze trekken het water te snel over en verdrinken","Ze trekken een verkeerde conclusie uit wat ze zien","Hun koning stuurt hen te laat op weg"],"answer":1,"exp":"Ze houden het water voor bloed en komen onvoorbereid bij het kamp van Israël.","passage":{"chapter":3,"from":22,"to":24}},
+{"t":"match","stage":"Begrip","id":"boek-2-koningen_3_koppel","pairs":[["Joram","vreest een nederlaag"],["Josafat","vraagt naar een profeet"],["Mesa","komt in opstand"]],"exp":"Joram klaagt (vers 10), Josafat vraagt naar een profeet (11) en Mesa valt af (5).","passage":{"chapter":3,"from":5,"to":11}},
+{"t":"info","stage":"Verdieping","title":"Offers van kinderen","body":"Het offer van de koning van Moab wordt kort verteld, zonder lof. In de wet van Mozes zijn kinderoffers streng verboden. De schrijver laat zien hoe ver wanhoop en afgodendienst kunnen gaan."},
+{"t":"reflect","stage":"Verdieping","q":"Joram denkt meteen dat alles verloren is, Josafat gaat zoeken naar een woord van God. Wat doe jij als een plan vastloopt?"}]}

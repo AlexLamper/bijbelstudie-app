@@ -1,0 +1,296 @@
+{
+ "title": "Levend water of een lekke bak",
+ "chapter": 2,
+ "book": "Jeremia",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een aanklacht als in een rechtszaak",
+   "body": "Na zijn roeping brengt Jeremia zijn eerste grote boodschap. God klaagt zijn volk aan en gebruikt veel beelden. Een belangrijk beeld is dat van een huwelijk.",
+   "facts": [
+    {
+     "icon": "heart",
+     "label": "Het beeld",
+     "value": "Het volk is als een bruid; ontrouw betekent dat het God inruilt voor andere goden"
+    },
+    {
+     "icon": "warning",
+     "label": "Baäl",
+     "value": "Een god van de volken rondom, die veel Israëlieten vereerden"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jeremia_2_context",
+   "kind": "Meerkeuze",
+   "q": "Wat bedoelt Jeremia met ontrouw in het beeld van het huwelijk?",
+   "options": [
+    "Het volk ruilt God in voor andere goden",
+    "Het volk verhuist naar een ander land",
+    "Mannen en vrouwen breken hun eigen huwelijk"
+   ],
+   "answer": 0,
+   "exp": "Het huwelijk is een beeld voor de band tussen God en zijn volk.",
+   "passage": {
+    "chapter": 2,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jeremia 2",
+   "scenes": [
+    {
+     "title": "Hoe het begon",
+     "ref": "Jeremia 2:1-8",
+     "icon": "desert",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God denkt terug aan de begintijd. Toen volgde Israël Hem als een jonge bruid, door de woestijn waar niets groeit."
+      },
+      {
+       "k": "text",
+       "text": "Daarna bracht God hen in een vruchtbaar land. Maar daar gingen ze achter lege dingen aan."
+      },
+      {
+       "k": "text",
+       "text": "Ook de leiders deden mee. Priesters vroegen niet naar God en profeten spraken namens Baäl."
+      },
+      {
+       "k": "ask",
+       "q": "Wat maakt God duidelijk over de leiders?",
+       "options": [
+        "Zij waren de enigen die trouw bleven",
+        "Ook zij vroegen niet meer naar Hem",
+        "Zij waren in de woestijn achtergebleven"
+       ],
+       "answer": 1,
+       "reply": "Juist wie het volk de weg had moeten wijzen, was God zelf kwijt."
+      }
+     ]
+    },
+    {
+     "title": "Twee fouten tegelijk",
+     "ref": "Jeremia 2:9-13",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Kijk maar bij andere volken, zegt God: die ruilen hun goden niet in, terwijl het niet eens echte goden zijn. Israël doet dat wel met Hem."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 13,
+        "to": 13
+       }
+      },
+      {
+       "k": "text",
+       "text": "Een bron geeft steeds vers water. Een bak die je zelf uithakt om water te bewaren, is nutteloos als hij barsten heeft."
+      },
+      {
+       "k": "ask",
+       "q": "Wat zijn de twee fouten van het volk?",
+       "options": [
+        "Te weinig bidden en te weinig offeren",
+        "Water verspillen en bronnen dichtgooien",
+        "God verlaten en zelf iets zoeken dat niet werkt"
+       ],
+       "answer": 2,
+       "reply": "Ze lopen weg bij de bron en vertrouwen op iets dat leegloopt."
+      }
+     ]
+    },
+    {
+     "title": "Hulp zoeken bij grootmachten",
+     "ref": "Jeremia 2:14-19 en 36-37",
+     "icon": "road",
+     "place": "Egypte",
+     "visual": "map",
+     "mapPlaces": [
+      "Assyrië"
+     ],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het land is al hard getroffen. God zegt dat het volk dat zelf veroorzaakt door Hem te verlaten."
+      },
+      {
+       "k": "text",
+       "text": "Ze zoeken hun redding bij Egypte en Assur, grote en machtige landen. God zegt dat ze daar beschaamd uitkomen."
+      }
+     ]
+    },
+    {
+     "title": "Niet ik, zegt het volk",
+     "ref": "Jeremia 2:20-35",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God had het volk geplant als een goede wijnstok, maar de ranken zijn verwilderd. Wassen met zeep haalt de schuld niet weg."
+      },
+      {
+       "k": "text",
+       "text": "Het volk noemt hout en steen zijn vader. Toch roept het God om redding als het misgaat."
+      },
+      {
+       "k": "text",
+       "text": "En nog houdt het vol: wij zijn onschuldig, wij hebben niet gezondigd. Juist daarover wil God met hen in geding."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet het volk als het in de problemen komt?",
+       "options": [
+        "Het roept God om hulp",
+        "Het breekt de beelden af",
+        "Het geeft zijn schuld toe"
+       ],
+       "answer": 0,
+       "reply": "In nood weten ze God wel te vinden, maar ze keren niet echt terug."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Gedachtegang",
+   "title": "Tussen twee grootmachten",
+   "focus": [
+    "Egypte",
+    "Assyrië"
+   ],
+   "notes": {
+    "Egypte": "Het grote land in het zuidwesten, waar het volk hulp zoekt (2:18).",
+    "Assyrië": "Het machtige rijk in het noordoosten, hier Assur genoemd (2:18)."
+   },
+   "tasks": [
+    {
+     "q": "Bij welk land in het zuidwesten zoekt het volk hulp?",
+     "place": "Egypte",
+     "exp": "Vers 18 noemt Egypte; vers 36 zegt dat ook die hulp tegenvalt."
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op de vragen die God stelt. Welke klinkt als verdriet, en welke als een aanklacht?",
+   "passages": [
+    {
+     "chapter": 2,
+     "from": 2,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_2_bron",
+   "kind": "Meerkeuze",
+   "q": "Waarmee vergelijkt God zichzelf in het beeld van het water?",
+   "options": [
+    "Met een bak die goed dicht is",
+    "Met een bron van levend water",
+    "Met een rivier in een ver land"
+   ],
+   "answer": 1,
+   "exp": "God is de bron; de zelfgemaakte bakken lekken (vers 13).",
+   "passage": {
+    "chapter": 2,
+    "from": 13,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_2_leiders2",
+   "kind": "Meerkeuze",
+   "q": "Wat zegt God over het volk in de begintijd?",
+   "options": [
+    "Het bleef liever in Egypte wonen",
+    "Het volgde Hem als een jonge bruid",
+    "Het bouwde meteen een tempel"
+   ],
+   "answer": 1,
+   "exp": "God denkt terug aan de liefde van toen, in de woestijn (vers 2).",
+   "passage": {
+    "chapter": 2,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jeremia_2_koppel",
+   "pairs": [
+    [
+     "De bruid",
+     "de goede begintijd"
+    ],
+    [
+     "De lekke bak",
+     "iets dat niet helpt"
+    ],
+    [
+     "De wilde ranken",
+     "een volk dat veranderd is"
+    ]
+   ],
+   "exp": "Met elk beeld laat God zien hoe de band met zijn volk veranderd is.",
+   "passage": {
+    "chapter": 2,
+    "from": 2,
+    "to": 21
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_2_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom is het zo ernstig dat het volk zegt niet gezondigd te hebben?",
+   "options": [
+    "Wie niets verkeerd ziet, keert ook niet terug",
+    "Ze mogen helemaal niet met God praten",
+    "Ze weten niet waar Egypte en Assur liggen"
+   ],
+   "answer": 0,
+   "exp": "God noemt juist die ontkenning als reden om met hen in geding te gaan (vers 35).",
+   "passage": {
+    "chapter": 2,
+    "from": 35,
+    "to": 35
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Waarom een waterbak?",
+   "body": "Regen viel in Israël maar een deel van het jaar. Daarom hakten mensen bakken uit in de rots om water te bewaren. Een barst was rampzalig. Water uit een bron was veel beter dan water uit zo'n bak."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Waar ga jij naartoe als je leeg bent, en vult dat je echt?"
+  }
+ ]
+}

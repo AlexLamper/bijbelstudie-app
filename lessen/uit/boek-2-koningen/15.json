@@ -1,0 +1,29 @@
+{"title":"Tronen die wankelen","chapter":15,"book":"2 Koningen","steps":[
+ {"t":"info","stage":"Context","title":"Een lange lijst koningen","body":"Dit hoofdstuk noemt veel koningen. In Juda gaat het rustig van vader op zoon. In Israël grijpt de ene man na de andere met geweld de macht. Ondertussen komt het grote rijk Assyrië dichterbij.","facts":[
+  {"icon":"crown","label":"Azaria","value":"Koning van Juda, ook Uzzia genoemd"},
+  {"icon":"warning","label":"Samenzwering","value":"Een geheim plan om de koning uit de weg te ruimen"},
+  {"icon":"road","label":"Assyrië","value":"Een machtig rijk in het oosten"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-koningen_15_context","kind":"Meerkeuze","q":"Wat is een samenzwering?","options":["Een plechtig feest bij een nieuwe koning","Een geheim plan tegen de koning","Een verdrag tussen twee landen"],"answer":1,"exp":"In dit hoofdstuk komt zo'n geheim plan telkens terug.","passage":{"chapter":15,"from":10,"to":10}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Koningen 15","scenes":[
+  {"title":"Een zieke koning","ref":"2 Koningen 15:1-7","icon":"heal","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Azaria regeert heel lang in Juda en doet wat goed is. Toch blijven de offerplaatsen op de heuvels bestaan."},
+   {"k":"text","text":"De HEER treft hem met melaatsheid, een huidziekte. Hij woont apart, en zijn zoon Jotham bestuurt het paleis en het volk."},
+   {"k":"ask","q":"Wie bestuurt het volk als Azaria ziek is?","options":["Zijn zoon Jotham","De koning van Assyrië","De koning van Israël"],"answer":0,"reply":"Azaria blijft koning, maar Jotham neemt de dagelijkse taak over."}]},
+  {"title":"Moord na moord","ref":"2 Koningen 15:8-16","icon":"warning","place":"Samaria","visual":"none","beats":[
+   {"k":"text","text":"In Israël is Zacharia kort koning. Sallum doodt hem. Daarmee eindigt het huis van Jehu, na het vierde geslacht, zoals God had gezegd."},
+   {"k":"text","text":"Sallum regeert maar een maand. Dan doodt Menahem hem en neemt zijn plaats in. Menahem is heel wreed tegen een stad die hem niet binnenlaat."}]},
+  {"title":"Geld voor Assyrië","ref":"2 Koningen 15:17-26","icon":"grain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De koning van Assyrië komt het land binnen. Menahem betaalt hem veel zilver, in de hoop zo zelf stevig op de troon te blijven."},
+   {"k":"text","text":"Het geld haalt hij bij de rijke mensen van Israël. Zijn zoon Pekahia volgt hem op, maar zijn eigen officier Pekah vermoordt hem en wordt zelf koning."},
+   {"k":"ask","q":"Waarom geeft Menahem zilver aan Assyrië?","options":["Om de tempel te laten herstellen","Om zijn eigen macht veilig te stellen","Om gevangenen vrij te kopen"],"answer":1,"reply":"Hij koopt steun van buiten, omdat zijn troon van binnen onzeker is."}]},
+  {"title":"Land en mensen kwijt","ref":"2 Koningen 15:27-38","icon":"road","place":"Galilea","visual":"map","mapPlaces":["Samaria","Assyrië"],"beats":[
+   {"k":"text","text":"Onder koning Pekah verovert Assyrië grote delen van het noorden, onder meer Gilead en Galilea. De inwoners worden weggevoerd."},
+   {"k":"text","text":"Hosea doodt Pekah en wordt koning. In Juda regeert intussen Jotham. Hij doet wat goed is en bouwt een poort bij het huis van de HEER."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-2-koningen_15_volgorde","q":"Zet deze koningen van Israël in de goede volgorde.","items":["Zacharia","Sallum","Menahem","Pekah"],"exp":"Drie van hen komen met geweld aan de macht.","passage":{"chapter":15,"from":8,"to":27}},
+ {"t":"read","stage":"Lezen","wise":"Tel hoe vaak een koning door een opvolger wordt gedood. Kijk daarna welke zin over bijna elke koning van Israël terugkomt.","passages":[{"chapter":15,"from":8,"to":18}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-koningen_15_jehu","kind":"Meerkeuze","q":"Wat komt uit als Zacharia sterft?","options":["Dat Juda het noorden zal veroveren","Dat de tempel zal worden verbrand","Dat Jehu's nakomelingen tot het vierde geslacht regeren"],"answer":2,"exp":"Zacharia is het vierde geslacht na Jehu. Daarna houdt die lijn op.","passage":{"chapter":15,"from":12,"to":12}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-koningen_15_verschil","kind":"Denkvraag","q":"Welk verschil tussen Juda en Israël valt op in dit hoofdstuk?","options":["In Juda volgt zoon op vader, in Israël wisselt de macht met geweld","Juda heeft geen koning, Israël heeft er twee tegelijk","Alleen Juda krijgt met ziekte of tegenslag te maken"],"answer":0,"exp":"In Juda blijft de lijn van David bestaan. In Israël is bijna geen troon veilig.","passage":{"chapter":15,"from":7,"to":30}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-koningen_15_waar","kind":"Waar of onwaar","q":"Onder Pekah worden inwoners van Israël naar Assyrië weggevoerd.","options":["Waar","Onwaar"],"answer":0,"exp":"Dit is al een begin van wat in hoofdstuk 17 met het hele rijk gebeurt.","passage":{"chapter":15,"from":29,"to":29}},
+ {"t":"match","stage":"Begrip","id":"boek-2-koningen_15_koppel","pairs":[["Azaria","Wordt melaats"],["Menahem","Betaalt veel zilver"],["Jotham","Bouwt een poort bij de tempel"]],"exp":"Elke koning laat een eigen spoor na.","passage":{"chapter":15,"from":5,"to":35}},
+ {"t":"info","stage":"Verdieping","title":"Uzzia in andere boeken","body":"Kronieken vertelt waarom Azaria, daar Uzzia, ziek werd: toen hij sterk was, werd hij trots en wilde hij zelf in de tempel reukwerk branden. De profeet Jesaja ziet God op de troon in het jaar dat deze koning sterft.","passages":[{"book":"2 Kronieken","chapter":26,"from":16,"to":21},{"book":"Jesaja","chapter":6,"from":1,"to":1}]},
+ {"t":"reflect","stage":"Verdieping","q":"Menahem zoekt zijn veiligheid bij een machtige bondgenoot. Waar zoek jij houvast als iets onzeker wordt?"}]}

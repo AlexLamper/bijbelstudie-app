@@ -31,20 +31,4 @@ abstract final class Haptics {
       await fallback();
     }
   }
-
-  /// The admin test: runs one route ('testCore', 'testSystem', 'testVibrate')
-  /// and returns what the phone says about it. iOS only.
-  static Future<String> test(String route) async {
-    try {
-      final answer = await _channel.invokeMethod<String>(route);
-      final status = await _channel.invokeMapMethod<String, String>('status');
-      final lines = [
-        for (final e in (status ?? const <String, String>{}).entries)
-          '${e.key}: ${e.value}',
-      ]..sort();
-      return ['Resultaat: $answer', ...lines].join('\n');
-    } catch (e) {
-      return 'Geen verbinding met de iPhone-kant: $e';
-    }
-  }
 }

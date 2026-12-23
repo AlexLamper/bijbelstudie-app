@@ -1,0 +1,30 @@
+{"title":"Waarom Israël viel","chapter":17,"book":"2 Koningen","steps":[
+ {"t":"info","stage":"Context","title":"Het einde van een rijk","body":"Dit is een keerpunt. Het noordelijke rijk Israël houdt op te bestaan. De schrijver vertelt niet alleen wat er gebeurt, maar legt ook uitgebreid uit waarom.","facts":[
+  {"icon":"crown","label":"Hosea","value":"De laatste koning van Israël, niet de profeet Hosea"},
+  {"icon":"road","label":"Ballingschap","value":"Gedwongen wegtrekken naar een ander land"},
+  {"icon":"hand","label":"Verbond","value":"De plechtige band tussen God en zijn volk"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-koningen_17_context","kind":"Meerkeuze","q":"Wat is ballingschap?","options":["Gedwongen wegtrekken naar een ander land","Een vrijwillige reis om handel te drijven","Een jaarlijks feest in de hoofdstad"],"answer":0,"exp":"Het volk moet zijn eigen land verlaten.","passage":{"chapter":17,"from":6,"to":6}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Koningen 17","scenes":[
+  {"title":"Samaria valt","ref":"2 Koningen 17:1-6","icon":"warning","place":"Samaria","visual":"none","beats":[
+   {"k":"text","text":"Koning Hosea moet belasting betalen aan koning Salmaneser van Assyrië. In het geheim zoekt hij hulp bij So, de koning van Egypte, en stopt met betalen. Assyrië neemt hem gevangen."},
+   {"k":"text","text":"Daarna belegert Assyrië de stad Samaria drie jaar lang. De stad valt, en de Israëlieten worden weggevoerd."}]},
+  {"title":"De reden","ref":"2 Koningen 17:7-18","icon":"scroll","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De schrijver zegt: Israël zondigde tegen de HEER, die hen uit Egypte had gehaald. Ze dienden afgoden en leefden zoals de volken om hen heen."},
+   {"k":"text","text":"God waarschuwde steeds door profeten: keer terug en houd mijn geboden. Maar het volk luisterde niet."},
+   {"k":"verse","passage":{"chapter":17,"from":13,"to":14}},
+   {"k":"ask","q":"Wat had God gedaan voordat het oordeel kwam?","options":["Hij had nieuwe koningen uit Juda gestuurd","Hij had hen door profeten gewaarschuwd","Hij had de grenzen van het land gesloten"],"answer":1,"reply":"De ballingschap komt niet onverwacht. Er is lang en herhaald gewaarschuwd."}]},
+  {"title":"Ook Juda","ref":"2 Koningen 17:19-23","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De schrijver kijkt even opzij: ook Juda houdt Gods geboden niet. Het is een waarschuwing vooruit."},
+   {"k":"text","text":"Bij Israël begon het met Jerobeam, die het volk van de HEER wegleidde. Het volk bleef in zijn zonden, tot de HEER hen uit zijn nabijheid wegdeed."}]},
+  {"title":"Nieuwe bewoners","ref":"2 Koningen 17:24-41","icon":"crowd","place":"Samaria","visual":"none","beats":[
+   {"k":"text","text":"Assyrië laat mensen uit andere streken in de steden van Samaria wonen. Er komen leeuwen op hen af, die de HEER stuurt."},
+   {"k":"text","text":"Een priester uit Israël wordt teruggestuurd en gaat in Bethel wonen om hen te leren hoe zij de HEER moeten eren. Ze doen dat, maar houden ook hun eigen goden."},
+   {"k":"ask","q":"Hoe is het geloof van de nieuwe bewoners?","options":["Ze dienen alleen de HEER","Ze willen niets van de HEER weten","Ze eren de HEER en ook hun eigen goden"],"answer":2,"reply":"Het wordt een mengsel. Dat is precies wat God aan Israël had verboden."}]}]},
+ {"t":"map","stage":"Verhaallijn","title":"Weg uit het land","focus":["Samaria","Assyrië","Egypte"],"notes":{"Samaria":"De hoofdstad van Israël, die valt","Assyrië":"Het rijk dat de Israëlieten wegvoert","Egypte":"Daar zocht Hosea in het geheim hulp"},"tasks":[{"q":"Waarheen worden de Israëlieten weggevoerd? Tik erop.","place":"Assyrië","exp":"Ze moeten in gebieden van het Assyrische rijk gaan wonen."}]},
+ {"t":"read","stage":"Lezen","wise":"Dit is een soort terugblik van de schrijver. Zoek de werkwoorden die zeggen wat het volk deed met Gods geboden en verbond.","passages":[{"chapter":17,"from":13,"to":23}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-koningen_17_reden","kind":"Meerkeuze","q":"Wat is volgens de schrijver de diepste oorzaak van de val?","options":["Het leger van Israël was te klein","Het volk verliet de HEER en luisterde niet","Egypte kwam te laat met zijn soldaten"],"answer":1,"exp":"De politiek speelt mee, maar de schrijver wijst naar de ontrouw aan God.","passage":{"chapter":17,"from":7,"to":18}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-koningen_17_waar","kind":"Waar of onwaar","q":"Volgens de schrijver deed Juda het veel beter en hield het alle geboden.","options":["Waar","Onwaar"],"answer":1,"exp":"Ook Juda hield Gods geboden niet.","passage":{"chapter":17,"from":19,"to":19}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-koningen_17_denk","kind":"Denkvraag","q":"Waarom noemt de schrijver de uittocht uit Egypte?","options":["Om te laten zien hoeveel God voor dit volk had gedaan","Om uit te leggen waarom Egypte nu moest helpen","Om te zeggen dat het volk daar had moeten blijven"],"answer":0,"exp":"God had hen bevrijd. Juist daarom is het dienen van andere goden zo ernstig.","passage":{"chapter":17,"from":7,"to":7}},
+ {"t":"match","stage":"Begrip","id":"boek-2-koningen_17_koppel","pairs":[["Salmaneser","Koning van Assyrië"],["So","Koning van Egypte"],["Bethel","Woonplaats van de teruggestuurde priester"]],"exp":"Twee koningen en een plaats uit dit hoofdstuk.","passage":{"chapter":17,"from":3,"to":28}},
+ {"t":"info","stage":"Verdieping","title":"Samaritanen","body":"In het Nieuwe Testament is er grote afstand tussen Joden en Samaritanen. Veel uitleggers zien in dit hoofdstuk een deel van de achtergrond. Samaritanen vertellen zelf een ander verhaal over hun afkomst. Juist met een Samaritaanse vrouw spreekt Jezus over de ware aanbidding van de Vader.","passages":[{"book":"Johannes","chapter":4,"from":9,"to":9},{"book":"Johannes","chapter":4,"from":21,"to":24}]},
+ {"t":"reflect","stage":"Verdieping","q":"De nieuwe bewoners eren de HEER en houden alles erbij wat ze al hadden. Waarom is zo'n mengsel aantrekkelijk, denk je?"}]}

@@ -1,0 +1,35 @@
+{"title":"Micha durft de waarheid te zeggen","chapter":22,"book":"1 Koningen","steps":[
+ {"t":"info","stage":"Context","title":"Twee koningen samen","body":"Na een rustige tijd wil Achab de stad Ramoth in Gilead terugnemen van Syrië. Hij vraagt Josafat, de koning van Juda, om mee te vechten.","facts":[
+  {"icon":"crown","label":"Josafat","value":"Koning van Juda, het zuidelijke rijk"},
+  {"icon":"people","label":"Micha, zoon van Jimla","value":"Een profeet van de HEER, niet geliefd bij Achab"},
+  {"icon":"house","label":"Ramoth in Gilead","value":"Een stad ten oosten van de Jordaan"}]},
+ {"t":"mc","stage":"Context","id":"boek-1-koningen_22_context","kind":"Meerkeuze","q":"Wat wil Achab van Josafat?","options":["Dat hij meevecht om Ramoth terug te krijgen","Dat hij geld geeft voor een nieuw paleis","Dat hij zijn troon aan Achab afstaat"],"answer":0,"exp":"Achab vraagt of Josafat met hem ten strijde trekt (22:4).","passage":{"chapter":22,"from":3,"to":4}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 1 Koningen 22","scenes":[
+  {"title":"Allemaal hetzelfde","ref":"1 Koningen 22:1-12","icon":"crowd","place":"Samaria","visual":"none","beats":[
+   {"k":"text","text":"Josafat wil eerst weten wat de HEER zegt. Ongeveer vierhonderd profeten zeggen tegen Achab: trek op, u zult winnen."},
+   {"k":"text","text":"Josafat vraagt of er nog een profeet van de HEER is. Er is er een, Micha. Maar Achab haat hem, omdat hij nooit iets goeds voor hem voorspelt."},
+   {"k":"ask","q":"Waarom heeft Achab een hekel aan Micha?","options":["Micha komt uit het zuidelijke rijk","Micha voorspelt hem geen goede dingen","Micha heeft geweigerd in het leger te gaan"],"answer":1,"reply":"Achab wil liever horen wat hem goed uitkomt."}]},
+  {"title":"Het beeld van Micha","ref":"1 Koningen 22:13-28","icon":"scroll","place":"Samaria","visual":"none","beats":[
+   {"k":"text","text":"De bode die Micha haalt, vraagt hem ook goed nieuws te brengen. Micha antwoordt dat hij alleen zegt wat de HEER zegt. Later vertelt hij de koning dat hij Israël verspreid ziet, als schapen zonder herder."},
+   {"k":"verse","passage":{"chapter":22,"from":17,"to":17}},
+   {"k":"text","text":"Ook ziet hij de HEER op zijn troon. Daar wil een geest de profeten van Achab misleiden, en de HEER zegt dat hij dat mag gaan doen. Over zulke teksten denken christenen verschillend na."},
+   {"k":"text","text":"Micha krijgt een klap en moet de gevangenis in. Hij blijft bij zijn woorden: komt Achab veilig terug, dan heeft de HEER niet door hem gesproken."}]},
+  {"title":"Vermomd in de strijd","ref":"1 Koningen 22:29-36","icon":"warning","place":"Ramoth-gilead","visual":"none","beats":[
+   {"k":"text","text":"Toch trekken de koningen op. Achab vermomt zich, maar Josafat draagt zijn koningskleren."},
+   {"k":"text","text":"De Syriërs zoeken alleen de koning van Israël. Eerst denken zij dat Josafat dat is. Als hij schreeuwt, merken zij hun vergissing."},
+   {"k":"text","text":"Een soldaat schiet zomaar een pijl af en raakt Achab tussen zijn wapenrusting. 's Avonds sterft de koning."},
+   {"k":"ask","q":"Helpt de vermomming van Achab?","options":["Nee, een pijl raakt hem toch","Ja, hij keert gezond terug","Ja, maar Josafat sterft in zijn plaats"],"answer":0,"reply":"Achab kon zich verbergen voor mensen, maar het gebeurde zoals Micha had gezegd."}]},
+  {"title":"Na Achab","ref":"1 Koningen 22:37-54","icon":"crown","place":"Samaria","visual":"none","beats":[
+   {"k":"text","text":"Achab wordt in Samaria begraven. Ook wat de HEER had gezegd over de honden en zijn bloed komt uit."},
+   {"k":"text","text":"In Juda doet Josafat wat de HEER goed vindt. Toch blijven de offerplaatsen op de heuvels bestaan."},
+   {"k":"text","text":"In Israël wordt Achabs zoon Ahazia koning. Hij gaat de verkeerde weg van zijn ouders en dient Baäl."}]}]},
+ {"t":"map","stage":"Verhaallijn","title":"Van hoofdstad naar slagveld","focus":["Samaria","Ramoth-gilead"],"notes":{"Samaria":"De hoofdstad, waar de koningen de profeten horen (22:10).","Ramoth-gilead":"De stad die Achab wil terugnemen (22:3, 29)."},"tasks":[{"q":"Om welke stad wordt er gevochten?","place":"Ramoth-gilead","exp":"Achab en Josafat trekken op naar Ramoth in Gilead (22:29)."}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-1-koningen_22_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["De vierhonderd profeten beloven winst","Micha waarschuwt de koning","Achab vermomt zich","Ahazia wordt koning"],"exp":"Eerst de profeten, dan Micha, daarna de strijd en als laatste de opvolger.","passage":{"chapter":22,"from":6,"to":40}},
+ {"t":"read","stage":"Lezen","wise":"Let op de druk die de bode op Micha legt, en op het antwoord dat Micha hem geeft.","passages":[{"chapter":22,"from":8,"to":18}]},
+ {"t":"mc","stage":"Begrip","id":"boek-1-koningen_22_bode","kind":"Meerkeuze","q":"Wat vraagt de bode aan Micha?","options":["Om de stad stil te verlaten","Om hetzelfde goede nieuws te brengen als de anderen","Om voor de koning een offer te brengen"],"answer":1,"exp":"Micha antwoordt dat hij alleen zegt wat de HEER zegt (22:13-14).","passage":{"chapter":22,"from":13,"to":14}},
+ {"t":"match","stage":"Begrip","id":"boek-1-koningen_22_koppel","pairs":[["Micha","wordt opgesloten"],["Josafat","houdt zijn koningskleren aan"],["Ahazia","volgt zijn vader Achab op"]],"exp":"Micha gaat de gevangenis in (22:27), Josafat valt op (22:30) en Ahazia wordt koning (22:40).","passage":{"chapter":22,"from":27,"to":40}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-koningen_22_denk","kind":"Denkvraag","q":"Wat maakt Micha anders dan de andere profeten?","options":["Hij spreekt namens de koning van Juda","Hij zegt wat de HEER zegt, ook als het niet welkom is","Hij is de enige die mee ten strijde trekt"],"answer":1,"exp":"Micha past zijn boodschap niet aan, al kost het hem zijn vrijheid (22:14, 27).","passage":{"chapter":22,"from":14,"to":27}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-koningen_22_vermom","kind":"Waar of onwaar","q":"Achab gaat in zijn koningskleren de strijd in.","options":["Waar","Onwaar"],"answer":1,"exp":"Achab vermomt zich. Josafat houdt zijn koningskleren aan (22:30).","passage":{"chapter":22,"from":30,"to":30}},
+ {"t":"info","stage":"Verdieping","title":"Hoe herken je een profeet?","body":"De wet van Mozes geeft een toets: komt niet uit wat een profeet namens de HEER zegt, dan heeft de HEER het niet gesproken. Daar lijken Micha's laatste woorden op.","passages":[{"book":"Deuteronomium","chapter":18,"from":21,"to":22}]},
+ {"t":"reflect","stage":"Verdieping","q":"Achab wil vooral goed nieuws horen. Van wie durf jij ook eerlijke woorden aan te nemen die je liever niet hoort?"}
+]}

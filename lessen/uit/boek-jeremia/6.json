@@ -1,0 +1,285 @@
+{
+ "title": "Vrede, zeggen ze",
+ "chapter": 6,
+ "book": "Jeremia",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Vuur als waarschuwing",
+   "body": "De vijand uit het noorden komt nu heel dichtbij. Jeremia roept de mensen op te vluchten en beschrijft het beleg alsof het al begint.",
+   "facts": [
+    {
+     "icon": "warning",
+     "label": "Vuurteken",
+     "value": "Een vuur op een hoogte om ver weg te waarschuwen"
+    },
+    {
+     "icon": "crowd",
+     "label": "Beleg",
+     "value": "Een leger sluit een stad in en werpt er een wal tegen op"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jeremia_6_context",
+   "kind": "Meerkeuze",
+   "q": "Waarvoor dient een vuurteken?",
+   "options": [
+    "Om in de verte mensen te waarschuwen",
+    "Om een offer te brengen",
+    "Om zilver te smelten"
+   ],
+   "answer": 0,
+   "exp": "Met vuur op een hoogte zien mensen ver weg dat er gevaar is.",
+   "passage": {
+    "chapter": 6,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jeremia 6",
+   "scenes": [
+    {
+     "title": "De stad wordt ingesloten",
+     "ref": "Jeremia 6:1-8",
+     "icon": "warning",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De mensen van Benjamin moeten uit Jeruzalem vluchten. In Tekoa klinkt de bazuin."
+      },
+      {
+       "k": "text",
+       "text": "Vijanden zetten hun tenten rond de stad en willen haar aanvallen. In de stad zelf is geweld en onderdrukking."
+      },
+      {
+       "k": "text",
+       "text": "Toch waarschuwt God nog: laat je corrigeren, anders wordt dit een leeg land."
+      },
+      {
+       "k": "ask",
+       "q": "Wat wil God met deze waarschuwing?",
+       "options": [
+        "Dat de stad zich sneller overgeeft",
+        "Dat Jeruzalem zich laat corrigeren",
+        "Dat de vijand dichterbij komt"
+       ],
+       "answer": 1,
+       "reply": "Ook nu het leger al in zicht is, spreekt God nog om te redden."
+      }
+     ]
+    },
+    {
+     "title": "Dichte oren, valse rust",
+     "ref": "Jeremia 6:9-15",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jeremia vraagt tegen wie hij nog moet spreken. Hun oren zijn dicht en ze hebben geen zin in Gods woord."
+      },
+      {
+       "k": "text",
+       "text": "Van klein tot groot willen ze winst voor zichzelf. Profeten en priesters bedriegen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 6,
+        "from": 14,
+        "to": 14
+       }
+      },
+      {
+       "k": "text",
+       "text": "Het is alsof een dokter een diepe wond een schrammetje noemt. En niemand schaamt zich."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doen de profeten en priesters met de wond van het volk?",
+       "options": [
+        "Ze huilen er dag en nacht om",
+        "Ze sturen iedereen de stad uit",
+        "Ze doen alsof het niet erg is"
+       ],
+       "answer": 2,
+       "reply": "Ze beloven vrede, terwijl er geen vrede is. Zo geneest er niets."
+      }
+     ]
+    },
+    {
+     "title": "De oude paden",
+     "ref": "Jeremia 6:16-21",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God vraagt het volk stil te staan bij het kruispunt en te zoeken naar de oude, goede weg. Wie die loopt, vindt rust."
+      },
+      {
+       "k": "text",
+       "text": "Het volk weigert. Ook naar de wachters die alarm slaan, wil het niet luisteren."
+      },
+      {
+       "k": "text",
+       "text": "Ze brengen wel dure wierook en offers. Maar God heeft daar geen plezier in, want zijn wet schuiven ze opzij."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom is God niet blij met de offers?",
+       "options": [
+        "Ze verwerpen intussen wat Hij zegt",
+        "Offers horen helemaal niet bij zijn wet",
+        "Er worden te weinig dieren gebracht"
+       ],
+       "answer": 0,
+       "reply": "Een geschenk zonder gehoorzaamheid is voor God leeg."
+      }
+     ]
+    },
+    {
+     "title": "Zilver dat niet zuiver wordt",
+     "ref": "Jeremia 6:22-30",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een wreed leger komt uit het noorden. De mensen worden bang en moeten rouwen."
+      },
+      {
+       "k": "text",
+       "text": "Aan het slot klinkt het beeld van een smelter. Hij stookt het vuur om zilver te zuiveren, maar het vuil gaat er niet uit. Zulk zilver wordt afgekeurd."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk in vers 16 wat het volk moet doen om de goede weg te vinden, en wat het antwoordt.",
+   "passages": [
+    {
+     "chapter": 6,
+     "from": 13,
+     "to": 20
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_6_rust",
+   "kind": "Meerkeuze",
+   "q": "Waar is volgens God rust te vinden?",
+   "options": [
+    "In de belofte van de profeten",
+    "Op de goede, oude weg",
+    "Achter de muren van de stad"
+   ],
+   "answer": 1,
+   "exp": "God wijst naar de oude paden en de goede weg (vers 16).",
+   "passage": {
+    "chapter": 6,
+    "from": 16,
+    "to": 16
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_6_smelter2",
+   "kind": "Meerkeuze",
+   "q": "Wat wil het beeld van de smelter duidelijk maken?",
+   "options": [
+    "Het volk wordt straks heel rijk",
+    "Zilver is meer waard dan offers",
+    "Het kwaad gaat niet uit het volk weg"
+   ],
+   "answer": 2,
+   "exp": "De smelter werkt voor niets: het vuil blijft erin (vers 29).",
+   "passage": {
+    "chapter": 6,
+    "from": 29,
+    "to": 30
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jeremia_6_koppel",
+   "pairs": [
+    [
+     "De bazuin",
+     "alarm voor de vijand"
+    ],
+    [
+     "Vrede, vrede",
+     "een valse geruststelling"
+    ],
+    [
+     "Het afgekeurde zilver",
+     "een volk dat niet verandert"
+    ]
+   ],
+   "exp": "Alarm en valse rust staan in dit hoofdstuk tegenover elkaar.",
+   "passage": {
+    "chapter": 6,
+    "from": 1,
+    "to": 30
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_6_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom is valse geruststelling gevaarlijk?",
+   "options": [
+    "Je gaat dan te veel over het gevaar praten",
+    "Je wordt er onnodig bang van",
+    "Je doet niets, terwijl er echt iets mis is"
+   ],
+   "answer": 2,
+   "exp": "Wie hoort dat er vrede is, ziet geen reden om te veranderen (vers 14).",
+   "passage": {
+    "chapter": 6,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Rust voor je ziel",
+   "body": "Jezus gebruikt de woorden over rust voor je ziel ook. Hij nodigt vermoeide mensen uit om bij Hem te komen en van Hem te leren.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 11,
+     "from": 28,
+     "to": 29
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Van wie hoor jij liever dat het wel meevalt, en van wie durf jij de eerlijke waarheid te horen?"
+  }
+ ]
+}

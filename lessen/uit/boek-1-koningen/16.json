@@ -1,0 +1,37 @@
+{"title":"Van kwaad tot erger","chapter":16,"book":"1 Koningen","steps":[
+ {"t":"info","stage":"Context","title":"Onrust in het noorden","body":"Het rijk is in tweeën: Israël in het noorden en Juda in het zuiden. In dit hoofdstuk volgen de koningen van Israël elkaar snel op, vaak met geweld.","facts":[
+  {"icon":"crown","label":"Baësa","value":"De koning van Israël aan het begin van dit hoofdstuk"},
+  {"icon":"scroll","label":"Jehu, zoon van Hanani","value":"Een profeet: hij geeft Gods woorden door"},
+  {"icon":"warning","label":"De zonde van Jerobeam","value":"Hij liet Israël zondigen; latere koningen gaan daarmee door"}]},
+ {"t":"mc","stage":"Context","id":"boek-1-koningen_16_context","kind":"Meerkeuze","q":"Wat doet een profeet zoals Jehu?","options":["Hij geeft Gods woorden door","Hij leidt het leger van de koning","Hij brengt offers in de tempel"],"answer":0,"exp":"Jehu krijgt een boodschap van de HEER en brengt die aan koning Baësa (16:1).","passage":{"chapter":16,"from":1,"to":2}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 1 Koningen 16","scenes":[
+  {"title":"Een boodschap voor Baësa","ref":"1 Koningen 16:1-7","icon":"scroll","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De HEER heeft Baësa uit het stof omhoog gehaald en leider van zijn volk gemaakt. Maar Baësa doet net als Jerobeam en laat Israël zondigen."},
+   {"k":"text","text":"Daarom zegt de profeet Jehu dat de familie van Baësa zal verdwijnen, net als de familie van Jerobeam."},
+   {"k":"ask","q":"Waarom krijgt Baësa deze harde boodschap?","options":["Hij verliest een oorlog tegen Juda","Hij doet net als Jerobeam en laat het volk zondigen","Hij weigert een paleis te bouwen"],"answer":1,"reply":"Baësa kreeg veel van God, maar ging dezelfde verkeerde weg."}]},
+  {"title":"Ela en Zimri","ref":"1 Koningen 16:8-14","icon":"warning","place":"Tirzah","visual":"none","beats":[
+   {"k":"text","text":"Na Baësa wordt zijn zoon Ela koning. Hij woont in Tirza. Op een dag zit hij dronken in het huis van een hofbeambte."},
+   {"k":"text","text":"Zimri, die de baas is over de helft van de strijdwagens, komt binnen. Hij doodt Ela en wordt zelf koning."},
+   {"k":"text","text":"Zimri doodt ook de hele familie van Baësa. Zo gebeurt wat de profeet Jehu had gezegd."}]},
+  {"title":"Zeven dagen koning","ref":"1 Koningen 16:15-22","icon":"crowd","place":"Gibbethon","visual":"none","beats":[
+   {"k":"text","text":"Zimri is maar zeven dagen koning. Het leger hoort wat hij gedaan heeft en roept de legeraanvoerder Omri uit tot koning."},
+   {"k":"text","text":"Omri trekt op tegen Tirza. Als Zimri ziet dat de stad is ingenomen, komt hij om."},
+   {"k":"text","text":"Dan is het volk verdeeld: een deel wil Tibni als koning, een deel wil Omri. De aanhang van Omri is het sterkst."},
+   {"k":"ask","q":"Wie maakt Omri eerst koning?","options":["De profeet Jehu","Koning Asa van Juda","Het leger van Israël"],"answer":2,"reply":"Het leger kiest hem. Daarna moet hij nog strijden met de aanhang van Tibni."}]},
+  {"title":"Een nieuwe hoofdstad","ref":"1 Koningen 16:23-28","icon":"house","place":"Samaria","visual":"none","beats":[
+   {"k":"text","text":"Omri koopt een berg van een man die Semer heet. Hij bouwt daar een stad en noemt die Samaria."},
+   {"k":"text","text":"Toch is het oordeel over Omri streng. Hij doet wat de HEER slecht vindt, nog erger dan de koningen voor hem."}]},
+  {"title":"Achab en Izebel","ref":"1 Koningen 16:29-33","icon":"crown","place":"Samaria","visual":"none","beats":[
+   {"k":"text","text":"Omri's zoon Achab wordt koning. Hij is nog slechter dan zijn vader."},
+   {"k":"text","text":"Achab trouwt met Izebel, de dochter van de koning van de Sidoniërs. Hij gaat de afgod Baäl dienen en bouwt in Samaria een altaar voor hem."},
+   {"k":"verse","passage":{"chapter":16,"from":33,"to":33}}]}]},
+ {"t":"map","stage":"Verhaallijn","title":"Waar gebeurt het?","focus":["Tirzah","Samaria"],"notes":{"Tirzah":"Hier wonen Ela en Zimri als koning. Omri belegert de stad (16:17).","Samaria":"De nieuwe stad die Omri bouwt. Ook Achab regeert hier (16:24, 29)."},"tasks":[{"q":"Welke stad bouwt Omri op de berg van Semer?","place":"Samaria","exp":"Omri noemt de stad Samaria, naar Semer (16:24)."}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-1-koningen_16_volgorde","q":"Zet de koningen van Israël in de goede volgorde","items":["Ela","Zimri","Omri","Achab"],"exp":"Ela wordt gedood door Zimri. Na Zimri komt Omri, en na Omri zijn zoon Achab.","passage":{"chapter":16,"from":8,"to":29}},
+ {"t":"read","stage":"Lezen","wise":"Kijk hoe de schrijver Achab voorstelt. Welke dingen noemt hij, en met wie vergelijkt hij hem?","passages":[{"chapter":16,"from":23,"to":33}]},
+ {"t":"mc","stage":"Begrip","id":"boek-1-koningen_16_zimri","kind":"Waar of onwaar","q":"Zimri is jarenlang koning over Israël.","options":["Waar","Onwaar"],"answer":1,"exp":"Zimri regeert maar zeven dagen (16:15).","passage":{"chapter":16,"from":15,"to":15}},
+ {"t":"match","stage":"Begrip","id":"boek-1-koningen_16_koppel","pairs":[["Jehu","brengt een boodschap van de HEER"],["Omri","bouwt de stad Samaria"],["Achab","trouwt met Izebel"]],"exp":"Jehu is de profeet (16:1), Omri de bouwer (16:24) en Achab de man van Izebel (16:31).","passage":{"chapter":16,"from":1,"to":31}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-koningen_16_achab","kind":"Meerkeuze","q":"Wat doet Achab nadat hij met Izebel trouwt?","options":["Hij verhuist terug naar Tirza","Hij brengt Israël weer bij Juda","Hij gaat Baäl dienen"],"answer":2,"exp":"Achab dient Baäl en zet in Samaria een altaar voor hem neer (16:31-32).","passage":{"chapter":16,"from":31,"to":32}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-koningen_16_denk","kind":"Denkvraag","q":"Waaraan meet de schrijver deze koningen?","options":["Aan wat de HEER goed of slecht vindt","Aan de grootte van hun leger en hun steden","Aan het aantal jaren dat zij regeren"],"answer":0,"exp":"Omri bouwt een stad, maar het oordeel gaat over wat hij deed in de ogen van de HEER (16:25).","passage":{"chapter":16,"from":25,"to":26}},
+ {"t":"info","stage":"Verdieping","title":"Jericho wordt herbouwd","body":"Aan het eind staat een kort bericht: Hiël bouwt Jericho weer op. Het kost hem zijn oudste en zijn jongste zoon. Zo gebeurt wat de HEER lang daarvoor door Jozua had gezegd.","passages":[{"book":"Jozua","chapter":6,"from":26,"to":26}]},
+ {"t":"reflect","stage":"Verdieping","q":"In dit hoofdstuk nemen koningen de fouten van hun voorgangers over. Welke gewoonte heb jij van anderen overgenomen, goed of minder goed?"}
+]}

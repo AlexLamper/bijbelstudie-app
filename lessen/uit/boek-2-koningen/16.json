@@ -1,0 +1,31 @@
+{"title":"Een altaar uit Damascus","chapter":16,"book":"2 Koningen","steps":[
+ {"t":"info","stage":"Context","title":"Juda krijgt een andere koers","body":"De drie koningen vóór Achaz deden grotendeels wat goed was. Met Achaz verandert dat. Tegelijk wordt hij aangevallen door twee buurlanden: Syrië en Israël.","facts":[
+  {"icon":"crown","label":"Achaz","value":"Koning van Juda, zoon van Jotham"},
+  {"icon":"road","label":"Tiglath-Pilezer","value":"De koning van het machtige Assyrië"},
+  {"icon":"pray","label":"Uria","value":"Priester in Jeruzalem"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-koningen_16_context","kind":"Wie is het?","q":"Ik ben priester in Jeruzalem in de tijd van Achaz. Wie ben ik?","options":["Jotham","Rezin","Uria"],"answer":2,"exp":"Uria speelt een grote rol bij het nieuwe altaar.","passage":{"chapter":16,"from":10,"to":11}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Koningen 16","scenes":[
+  {"title":"Een andere weg","ref":"2 Koningen 16:1-4","icon":"warning","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Achaz doet niet wat goed is, anders dan zijn voorvader David. Hij volgt de weg van de koningen van Israël."},
+   {"k":"text","text":"Hij neemt gruwelijke gewoonten van andere volken over en laat zelfs zijn zoon door het vuur gaan. Ook offert hij op heuvels en onder bomen."}]},
+  {"title":"Hulp van Assyrië","ref":"2 Koningen 16:5-9","icon":"hand","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Koning Rezin van Syrië en koning Pekah van Israël belegeren Jeruzalem, maar kunnen Achaz niet overwinnen."},
+   {"k":"text","text":"Achaz zoekt hulp bij Assyrië. Hij noemt zich de knecht en zoon van die koning en stuurt hem zilver en goud uit de tempel en het paleis."},
+   {"k":"verse","passage":{"chapter":16,"from":7,"to":7}},
+   {"k":"text","text":"Assyrië verovert Damascus, de hoofdstad van Syrië, en doodt koning Rezin."},
+   {"k":"ask","q":"Bij wie zoekt Achaz zijn redding?","options":["Bij de koning van Assyrië","Bij de koning van Egypte","Bij de profeten van Juda"],"answer":0,"reply":"Hij maakt zich afhankelijk van een grootmacht. Dat krijgt gevolgen."}]},
+  {"title":"Een nieuw altaar","ref":"2 Koningen 16:10-16","icon":"house","place":"Damascus","visual":"none","beats":[
+   {"k":"text","text":"Achaz gaat naar Damascus om de koning van Assyrië te ontmoeten. Daar ziet hij een altaar. Hij stuurt een tekening ervan naar Uria."},
+   {"k":"text","text":"Uria bouwt het precies na. Het oude koperen altaar, dat voor de HEER stond, wordt opzij gezet. De offers gaan voortaan op het nieuwe."},
+   {"k":"ask","q":"Waar komt het voorbeeld voor het nieuwe altaar vandaan?","options":["Uit de wet van Mozes","Uit Damascus","Uit een ontwerp van David"],"answer":1,"reply":"De koning kopieert wat hij in het buitenland ziet, en de priester werkt mee."}]},
+  {"title":"Wat er uit de tempel verdwijnt","ref":"2 Koningen 16:17-20","icon":"search","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Achaz haalt ook onderdelen van de tempel weg of verandert ze, onder meer vanwege de koning van Assyrië."},
+   {"k":"text","text":"Als Achaz sterft, wordt zijn zoon Hizkia koning."}]}]},
+ {"t":"map","stage":"Verhaallijn","title":"Van Jeruzalem naar Damascus","focus":["Jeruzalem","Damascus"],"notes":{"Jeruzalem":"Hier regeert Achaz en staat de tempel","Damascus":"Hoofdstad van Syrië, waar Achaz het altaar ziet"},"tasks":[{"q":"Tik op de stad waar Achaz het altaar ziet.","place":"Damascus","exp":"In Damascus ontmoet hij de koning van Assyrië en ziet hij het altaar."}]},
+ {"t":"read","stage":"Lezen","wise":"Let op wie er opdrachten geeft en wie ze uitvoert. Wat krijgt een nieuwe plaats, en wat gebeurt er met het oude altaar?","passages":[{"chapter":16,"from":10,"to":16}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-koningen_16_maatstaf","kind":"Meerkeuze","q":"Met wie vergelijkt de schrijver Achaz om hem te beoordelen?","options":["Met David","Met Jerobeam de tweede","Met de koning van Syrië"],"answer":0,"exp":"David is de maatstaf voor de koningen van Juda.","passage":{"chapter":16,"from":2,"to":2}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-koningen_16_uria","kind":"Meerkeuze","q":"Hoe reageert Uria op het bevel van de koning?","options":["Hij weigert en verlaat de stad","Hij doet alles wat de koning beveelt","Hij vraagt eerst een profeet om raad"],"answer":1,"exp":"De priester, die de eredienst moest bewaken, gaat mee.","passage":{"chapter":16,"from":16,"to":16}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-koningen_16_denk","kind":"Denkvraag","q":"Wat maakt het nieuwe altaar zo veelzeggend?","options":["Het is te klein voor alle offers","Het wordt buiten Jeruzalem gebouwd","Het oude altaar voor de HEER moet ervoor wijken"],"answer":2,"exp":"Wat bij de HEER hoorde, schuift naar de zijkant.","passage":{"chapter":16,"from":14,"to":15}},
+ {"t":"match","stage":"Begrip","id":"boek-2-koningen_16_koppel","pairs":[["Rezin","Koning van Syrië"],["Pekah","Koning van Israël"],["Hizkia","Volgt Achaz op"]],"exp":"Twee aanvallers en een opvolger.","passage":{"chapter":16,"from":5,"to":20}},
+ {"t":"info","stage":"Verdieping","title":"Jesaja komt langs","body":"In dezelfde crisis gaat de profeet Jesaja naar Achaz met de boodschap niet bang te zijn. De koning mag om een teken vragen, maar doet het niet. Dan kondigt Jesaja het teken van Immanuël aan, dat Mattheüs op Jezus betrekt.","passages":[{"book":"Jesaja","chapter":7,"from":10,"to":14},{"book":"Mattheüs","chapter":1,"from":22,"to":23}]},
+ {"t":"reflect","stage":"Verdieping","q":"Achaz neemt over wat indruk op hem maakt. Welke invloeden van buiten veranderen ongemerkt wat jij belangrijk vindt?"}]}

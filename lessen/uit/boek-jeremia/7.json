@@ -1,0 +1,287 @@
+{
+ "title": "Een preek bij de tempelpoort",
+ "chapter": 7,
+ "book": "Jeremia",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Veilig door de tempel?",
+   "body": "Jeremia moet in de poort van de tempel gaan staan en de mensen toespreken die naar binnen gaan om God te aanbidden. Zij denken: waar Gods huis staat, kan ons niets gebeuren.",
+   "facts": [
+    {
+     "icon": "house",
+     "label": "Tempel",
+     "value": "Gods huis in Jeruzalem"
+    },
+    {
+     "icon": "road",
+     "label": "Silo",
+     "value": "Een plaats waar vroeger Gods heiligdom stond"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jeremia_7_context",
+   "kind": "Meerkeuze",
+   "q": "Tot wie spreekt Jeremia bij de poort?",
+   "options": [
+    "Tot mensen die God komen aanbidden",
+    "Tot soldaten van de vijand",
+    "Tot kooplieden uit een ver land"
+   ],
+   "answer": 0,
+   "exp": "Hij spreekt de mensen aan die de tempel binnengaan (vers 2).",
+   "passage": {
+    "chapter": 7,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jeremia 7",
+   "scenes": [
+    {
+     "title": "Woorden zonder daden",
+     "ref": "Jeremia 7:1-11",
+     "icon": "house",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jeremia zegt: verbeter je leven, dan mogen jullie hier blijven wonen. Vertrouw niet op het herhalen van: dit is de tempel van de HEER."
+      },
+      {
+       "k": "text",
+       "text": "Doe recht. Onderdruk geen vreemdeling, wees of weduwe. Dien geen andere goden."
+      },
+      {
+       "k": "text",
+       "text": "Nu stelen en doden ze, ze zijn ontrouw en liegen. Daarna komen ze in de tempel en voelen zich veilig. Is Gods huis dan een rovershol?"
+      },
+      {
+       "k": "ask",
+       "q": "Wat is er mis met hun vertrouwen op de tempel?",
+       "options": [
+        "Ze komen er veel te weinig",
+        "Ze leven verkeerd en denken toch veilig te zijn",
+        "De tempel staat op de verkeerde plek"
+       ],
+       "answer": 1,
+       "reply": "Een rovershol is een schuilplaats voor dieven. Zo gebruiken ze Gods huis."
+      }
+     ]
+    },
+    {
+     "title": "Kijk naar Silo",
+     "ref": "Jeremia 7:12-15",
+     "icon": "search",
+     "place": "Silo",
+     "visual": "map",
+     "mapPlaces": [
+      "Jeruzalem"
+     ],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God stuurt hen in gedachten naar Silo. Daar woonde Hij eerst, en zij kunnen zien wat er van die plek geworden is."
+      },
+      {
+       "k": "text",
+       "text": "God heeft steeds opnieuw geroepen, maar ze gaven geen antwoord. Daarom zal Hij met deze tempel hetzelfde doen als met Silo."
+      },
+      {
+       "k": "ask",
+       "q": "Wat leert Silo de mensen?",
+       "options": [
+        "Dat een heiligdom altijd blijft staan",
+        "Dat ze beter kunnen verhuizen",
+        "Dat een heiligdom geen garantie is"
+       ],
+       "answer": 2,
+       "reply": "Wat eerder gebeurde, kan ook hier gebeuren."
+      }
+     ]
+    },
+    {
+     "title": "Thuis en op straat",
+     "ref": "Jeremia 7:16-26",
+     "icon": "family",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jeremia mag niet voor het volk bidden. Hele gezinnen bakken koeken voor de zogenoemde koningin van de hemel en eren andere goden."
+      },
+      {
+       "k": "text",
+       "text": "God zegt: toen Ik jullie vaders uit Egypte haalde, ging het Mij niet eerst om offers."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 7,
+        "from": 23,
+        "to": 23
+       }
+      },
+      {
+       "k": "text",
+       "text": "Maar ze luisterden niet, ook niet naar de profeten die God steeds weer stuurde."
+      },
+      {
+       "k": "ask",
+       "q": "Waar ging het God bij de uittocht vooral om?",
+       "options": [
+        "Dat zijn volk naar Hem zou luisteren",
+        "Dat er zo veel mogelijk geofferd werd",
+        "Dat er snel een tempel zou komen"
+       ],
+       "answer": 0,
+       "reply": "God wil een band: Hij hun God, zij zijn volk."
+      }
+     ]
+    },
+    {
+     "title": "Het dal van Hinnom",
+     "ref": "Jeremia 7:27-34",
+     "icon": "warning",
+     "place": "Topheth",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt vooraf dat ze niet zullen luisteren. De waarheid is uit hun mond verdwenen. Jeruzalem moet rouwen."
+      },
+      {
+       "k": "text",
+       "text": "In het dal van Hinnom offeren ze zelfs hun eigen kinderen. God zegt dat Hij dat nooit gevraagd heeft en dat het niet in Hem is opgekomen."
+      },
+      {
+       "k": "text",
+       "text": "Die plek zal een dal van de dood worden. De blijde geluiden van bruid en bruidegom zullen verstommen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op de twee lijstjes: wat God wil dat ze doen, en wat ze in werkelijkheid doen.",
+   "passages": [
+    {
+     "chapter": 7,
+     "from": 3,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_7_recht",
+   "kind": "Meerkeuze",
+   "q": "Wat hoort bij het goede leven dat God vraagt?",
+   "options": [
+    "De tempelnaam vaak herhalen",
+    "Weduwen en vreemdelingen niet onderdrukken",
+    "Koeken bakken voor de koningin van de hemel"
+   ],
+   "answer": 1,
+   "exp": "God noemt recht doen en zorg voor wie kwetsbaar is (vers 5-6).",
+   "passage": {
+    "chapter": 7,
+    "from": 5,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_7_hart2",
+   "kind": "Denkvraag",
+   "q": "Waarom waarschuwt Jeremia voor het herhalen van de woorden over de tempel?",
+   "options": [
+    "Het volk gebruikt ze als een soort veiligheidsspreuk",
+    "Alleen priesters mogen die woorden zeggen",
+    "Ze zijn die woorden bijna helemaal vergeten"
+   ],
+   "answer": 0,
+   "exp": "Het volk vertrouwt op die woorden in plaats van anders te gaan leven (vers 4).",
+   "passage": {
+    "chapter": 7,
+    "from": 4,
+    "to": 4
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jeremia_7_koppel",
+   "pairs": [
+    [
+     "De tempelpoort",
+     "waar Jeremia spreekt"
+    ],
+    [
+     "Silo",
+     "het voorbeeld van vroeger"
+    ],
+    [
+     "Het dal van Hinnom",
+     "waar kinderen geofferd worden"
+    ]
+   ],
+   "exp": "Drie plaatsen die de boodschap van dit hoofdstuk dragen.",
+   "passage": {
+    "chapter": 7,
+    "from": 2,
+    "to": 31
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_7_waar",
+   "kind": "Waar of onwaar",
+   "q": "God zegt dat Hij de kinderoffers zelf heeft bevolen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "God zegt nadrukkelijk dat Hij dit niet geboden heeft (vers 31).",
+   "passage": {
+    "chapter": 7,
+    "from": 31,
+    "to": 31
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Jezus haalt deze woorden aan",
+   "body": "Als Jezus de handelaars uit de tempel jaagt, gebruikt Hij het beeld van het rovershol. Hij grijpt daarmee terug op deze toespraak van Jeremia.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 21,
+     "from": 12,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Hoe zorg je dat naar de kerk gaan of bidden niet losraakt van hoe je met mensen omgaat?"
+  }
+ ]
+}
