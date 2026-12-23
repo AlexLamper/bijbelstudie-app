@@ -141,7 +141,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Het volk diende God niet met blijdschap, terwijl het van alles genoeg had. Daarom zal het vijanden moeten dienen."
+       "text": "Stel dat het volk God niet met blijdschap dient, terwijl het van alles genoeg heeft. Dan zal het vijanden moeten dienen."
       },
       {
        "k": "verse",
@@ -153,14 +153,14 @@
       },
       {
        "k": "ask",
-       "q": "Wat verwijt Mozes het volk hier?",
+       "q": "Wat gaat er volgens Mozes mis?",
        "options": [
-        "Dat het God niet met blijdschap diende",
-        "Dat het te weinig steden bouwde",
-        "Dat het geen leger wilde hebben"
+        "Het volk dient God niet met blijdschap",
+        "Het volk bouwt te weinig steden",
+        "Het volk wil geen leger hebben"
        ],
        "answer": 0,
-       "reply": "Het volk had van alles genoeg, maar diende God niet van harte."
+       "reply": "Het gaat niet alleen om regels, maar ook om het hart waarmee het volk God dient."
       },
       {
        "k": "text",
@@ -231,20 +231,20 @@
   {
    "t": "mc",
    "stage": "Begrip",
-   "id": "boek-deuteronomium_28_blij",
+   "id": "boek-deuteronomium_28_omkeer",
    "kind": "Meerkeuze",
-   "q": "Welk verwijt klinkt in vers 47?",
+   "q": "Wat gebeurt er met de zegen als het volk niet luistert?",
    "options": [
-    "Het volk had te weinig om te offeren",
-    "Het volk vroeg te vaak om hulp",
-    "Het volk diende God niet met blijdschap, ondanks de overvloed"
+    "Die wordt een jaar uitgesteld",
+    "Alleen de koning raakt die kwijt",
+    "Alles keert om en wordt een vloek"
    ],
    "answer": 2,
-   "exp": "Het ging niet alleen om regels, maar ook om het hart waarmee men God dient.",
+   "exp": "Stad, veld, brood en gezin komen terug, nu onder de vloek (28:16-19).",
    "passage": {
     "chapter": 28,
-    "from": 47,
-    "to": 47
+    "from": 16,
+    "to": 19
    }
   },
   {
@@ -254,7 +254,7 @@
    "kind": "Denkvraag",
    "q": "Waarom beschrijft Mozes de gevolgen zo ernstig?",
    "options": [
-    "Om het volk te waarschuwen voordat het land binnengaat",
+    "Om het volk te waarschuwen voordat het het land binnengaat",
     "Om het volk te zeggen dat kiezen geen zin heeft",
     "Om de vijanden bang te maken"
    ],
@@ -295,7 +295,7 @@
    "t": "info",
    "stage": "Verdieping",
    "title": "Hoe lees je dit?",
-   "body": "Deze woorden zijn gericht aan Israël in zijn verbond met God. Ze zijn niet bedoeld als verklaring voor de ziekte of het verdriet van een mens nu. Verderop spreekt Mozes ook over terugkeer: wie zich tot God keert, vindt ontferming.",
+   "body": "Deze woorden zijn gericht aan Israël in zijn verbond met God. Ziekte of verdriet van iemand nu is geen straf, en dit hoofdstuk is niet bedoeld om dat zo uit te leggen. Verderop spreekt Mozes ook over terugkeer: wie zich tot God keert, vindt ontferming.",
    "passages": [
     {
      "book": "Deuteronomium",

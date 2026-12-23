@@ -1,0 +1,269 @@
+{
+ "title": "De laatste oorlogen",
+ "chapter": 20,
+ "book": "1 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een kort en hard hoofdstuk",
+   "body": "Hier staan de laatste gevechten met de Ammonieten en de Filistijnen. Het gaat over oorlog en geweld. De schrijver vertelt het kort, zonder lang verhaal eromheen.",
+   "facts": [
+    {
+     "icon": "house",
+     "label": "Rabba",
+     "value": "De hoofdstad van de Ammonieten"
+    },
+    {
+     "icon": "warning",
+     "label": "Rafa",
+     "value": "Voorvader van een familie van heel grote strijders"
+    },
+    {
+     "icon": "road",
+     "label": "Lente",
+     "value": "De tijd waarin koningen vaak ten strijde trokken"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-kronieken_20_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is Rabba?",
+   "options": [
+    "Een rivier in het land van de Filistijnen",
+    "De hoofdstad van de Ammonieten",
+    "Een berg vlak bij Jeruzalem"
+   ],
+   "answer": 1,
+   "exp": "Rabba is de stad waar de oorlog met Ammon eindigt.",
+   "passage": {
+    "chapter": 20,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 1 Kronieken 20",
+   "scenes": [
+    {
+     "title": "Rabba valt",
+     "ref": "1 Kronieken 20:1-3",
+     "icon": "warning",
+     "place": "Rabbah",
+     "visual": "map",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "In het voorjaar trekt Joab met het leger tegen Ammon en belegert Rabba. David blijft in Jeruzalem."
+      },
+      {
+       "k": "text",
+       "text": "De stad wordt verwoest. De zware gouden kroon van hun koning komt op Davids hoofd, en hij neemt veel buit mee."
+      },
+      {
+       "k": "text",
+       "text": "Ook de inwoners treft een hard lot, met zagen en bijlen. Vertalingen verschillen: sommige lezen dat zij zwaar moesten werken, andere dat zij werden gedood."
+      },
+      {
+       "k": "ask",
+       "q": "Wie voert de belegering van Rabba aan?",
+       "options": [
+        "Joab",
+        "David zelf",
+        "Salomo"
+       ],
+       "answer": 0,
+       "reply": "David is eerst in Jeruzalem. Joab leidt het leger."
+      }
+     ]
+    },
+    {
+     "title": "Grote strijders",
+     "ref": "1 Kronieken 20:4-7",
+     "icon": "people",
+     "place": "Gezer",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Daarna komt er weer strijd met de Filistijnen. Bij Gezer verslaat Sibchai een nakomeling van Rafa."
+      },
+      {
+       "k": "text",
+       "text": "Elhanan verslaat de broer van Goliath, de reus die David als jongen versloeg."
+      },
+      {
+       "k": "text",
+       "text": "In Gath daagt een heel lange man Israël uit, met extra vingers en tenen. Jonathan, een neef van David, verslaat hem."
+      }
+     ]
+    },
+    {
+     "title": "Door David en zijn mannen",
+     "ref": "1 Kronieken 20:8",
+     "icon": "hand",
+     "place": "Gath",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Aan het slot staat: deze strijders uit Gath vielen door de hand van David en door de hand van zijn dienaren."
+      },
+      {
+       "k": "text",
+       "text": "Het is dus niet alleen het verhaal van de koning. Ook de mannen om hem heen vochten mee en worden met naam genoemd."
+      },
+      {
+       "k": "ask",
+       "q": "Wat maakt het slot van het hoofdstuk duidelijk?",
+       "options": [
+        "David deed alles helemaal alleen",
+        "De Filistijnen wonnen de laatste strijd",
+        "David overwon samen met zijn mannen"
+       ],
+       "answer": 2,
+       "reply": "Namen als Sibchai en Elhanan krijgen ook een plek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-1-kronieken_20_volgorde",
+   "q": "Zet in de goede volgorde",
+   "items": [
+    "Joab belegert Rabba",
+    "David keert terug naar Jeruzalem",
+    "Er komt strijd bij Gezer",
+    "Er komt strijd bij Gath"
+   ],
+   "exp": "Eerst het einde van de oorlog met Ammon, daarna de gevechten met de Filistijnen.",
+   "passage": {
+    "chapter": 20,
+    "from": 1,
+    "to": 8
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Schrijf de namen op van wie een grote tegenstander verslaat. Niet elke held is de koning.",
+   "passages": [
+    {
+     "chapter": 20,
+     "from": 4,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_20_begrip1",
+   "kind": "Meerkeuze",
+   "q": "Wat gebeurt er met de kroon van de koning van Ammon?",
+   "options": [
+    "Zij komt op Davids hoofd",
+    "Joab houdt haar zelf",
+    "Zij wordt in de rivier gegooid"
+   ],
+   "answer": 0,
+   "exp": "De kroon laat zien dat de macht van Ammon nu bij David ligt.",
+   "passage": {
+    "chapter": 20,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_20_begrip2",
+   "kind": "Wie is het?",
+   "q": "Ik ben een neef van David en versloeg de man die Israël in Gath uitdaagde. Wie ben ik?",
+   "options": [
+    "Sibchai",
+    "Jonathan",
+    "Elhanan"
+   ],
+   "answer": 1,
+   "exp": "Jonathan was de zoon van Davids broer Simea.",
+   "passage": {
+    "chapter": 20,
+    "from": 6,
+    "to": 7
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_20_koppel",
+   "pairs": [
+    [
+     "Sibchai",
+     "Verslaat een strijder bij Gezer"
+    ],
+    [
+     "Elhanan",
+     "Verslaat de broer van Goliath"
+    ],
+    [
+     "Joab",
+     "Verwoest de stad Rabba"
+    ]
+   ],
+   "exp": "Drie mannen van David, ieder met een eigen overwinning.",
+   "passage": {
+    "chapter": 20,
+    "from": 1,
+    "to": 5
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_20_begrip3",
+   "kind": "Denkvraag",
+   "q": "Waarom is het voor de lezers van belang dat zelfs zeer grote strijders vallen?",
+   "options": [
+    "Grote vijanden hoeven niet het laatste woord te hebben",
+    "Lange mensen zijn altijd slechte mensen",
+    "Een klein volk kan beter nooit iets doen"
+   ],
+   "answer": 0,
+   "exp": "De lezers waren een klein volk. Deze verhalen herinnerden hen aan uitkomst tegenover sterke tegenstanders.",
+   "passage": {
+    "chapter": 20,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Wat hier niet staat",
+   "body": "2 Samuël vertelt dat juist in de tijd dat David in Jeruzalem bleef, de geschiedenis met Bathseba gebeurde. Kronieken laat die weg. Dat verhaal was bekend; dit boek richt zich vooral op wat met de tempel en de eredienst te maken heeft.",
+   "passages": [
+    {
+     "book": "2 Samuël",
+     "chapter": 11,
+     "from": 1,
+     "to": 1
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Oorlog wordt hier sober verteld, maar het blijft hard. Wat roept zo'n hoofdstuk bij je op, en met wie zou je erover willen praten?"
+  }
+ ]
+}

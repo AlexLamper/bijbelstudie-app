@@ -38,11 +38,11 @@
     "Een lijst met de namen van de stammen"
    ],
    "answer": 1,
-   "exp": "Een verbond is een band met beloften en plichten. Mozes spreekt in Moab over zo'n verbond (29:1).",
+   "exp": "Een verbond is een band met beloften en plichten. Mozes spreekt in Moab over zo'n verbond.",
    "passage": {
     "chapter": 29,
-    "from": 1,
-    "to": 1
+    "from": 8,
+    "to": 9
    }
   },
   {
@@ -103,7 +103,7 @@
        "k": "verse",
        "passage": {
         "chapter": 29,
-        "from": 14,
+        "from": 13,
         "to": 15
        }
       },
@@ -142,7 +142,7 @@
         "Dat hij te jong is om bij het verbond te horen"
        ],
        "answer": 0,
-       "reply": "Hij stelt zichzelf gerust en gaat toch zijn eigen weg (29:19)."
+       "reply": "Hij stelt zichzelf gerust en gaat toch zijn eigen weg."
       }
      ]
     },
@@ -181,7 +181,7 @@
     "Pas op voor wie stiekem afgoden kiest",
     "Later vragen mensen naar de verwoesting"
    ],
-   "exp": "Mozes gaat van het verleden (2-8) naar nu (10-15), dan naar een waarschuwing (18-21) en naar later (22-28).",
+   "exp": "Mozes gaat van vroeger naar nu, dan naar een waarschuwing en ten slotte naar later.",
    "passage": {
     "chapter": 29,
     "from": 2,
@@ -195,12 +195,12 @@
    "passages": [
     {
      "chapter": 29,
-     "from": 10,
+     "from": 9,
      "to": 15
     },
     {
      "chapter": 29,
-     "from": 29,
+     "from": 28,
      "to": 29
     }
    ]
@@ -212,12 +212,12 @@
    "kind": "Meerkeuze",
    "q": "Voor wie is het verbond bedoeld?",
    "options": [
-    "Voor de leiders en de oudsten van de stammen",
+    "Alleen voor de leiders en de oudsten",
     "Alleen voor de mannen die Egypte nog kennen",
     "Voor heel het volk, ook voor wie nog komt"
    ],
    "answer": 2,
-   "exp": "Jong en oud, vreemdeling en leider horen erbij, en ook wie er die dag niet is (29:10-15).",
+   "exp": "Jong en oud, vreemdeling en leider horen erbij, en ook wie er die dag niet is.",
    "passage": {
     "chapter": 29,
     "from": 10,
@@ -236,7 +236,7 @@
     "Doordat het volk te lang in de woestijn blijft"
    ],
    "answer": 0,
-   "exp": "Het antwoord op de vraag van de latere mensen staat in 29:25-26.",
+   "exp": "Het antwoord op de vraag van de latere mensen is: zij verlieten het verbond en dienden andere goden.",
    "passage": {
     "chapter": 29,
     "from": 25,
@@ -261,7 +261,7 @@
      "vragen waarom het land kaal is"
     ]
    ],
-   "exp": "Zie 29:7, 29:5 en 29:22-24.",
+   "exp": "Dit vertelt Mozes over de koningen, de woestijn en de latere tijd.",
    "passage": {
     "chapter": 29,
     "from": 5,
@@ -283,7 +283,7 @@
    "exp": "Verborgen dingen zijn voor God. Wat Hij bekendmaakte, is er om te doen (29:29).",
    "passage": {
     "chapter": 29,
-    "from": 29,
+    "from": 28,
     "to": 29
    }
   },

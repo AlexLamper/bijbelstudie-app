@@ -7,7 +7,7 @@
    "t": "info",
    "stage": "Context",
    "title": "Het laatste hoofdstuk",
-   "body": "Mozes heeft afscheid genomen. Nu gaat hij de berg op, zoals God hem vroeg. Veel uitleggers denken dat iemand anders dit na zijn dood opschreef.",
+   "body": "Mozes heeft afscheid genomen. Nu gaat hij de berg op, zoals God hem vroeg. Over wie dit slot opschreef, denken uitleggers verschillend.",
    "facts": [
     {
      "icon": "mountain",
@@ -31,7 +31,7 @@
    "stage": "Context",
    "id": "boek-deuteronomium_34_context",
    "kind": "Meerkeuze",
-   "q": "Waar ligt de berg Nebo volgens de inleiding?",
+   "q": "Waar ligt de berg Nebo?",
    "options": [
     "In Egypte, bij de grote rivier",
     "Midden in de stad Jeruzalem",
@@ -115,7 +115,7 @@
     },
     {
      "title": "Jozua gaat verder",
-     "ref": "Deuteronomium 34:9-9",
+     "ref": "Deuteronomium 34:9",
      "icon": "hand",
      "place": null,
      "visual": "none",
@@ -189,7 +189,7 @@
      "exp": "Hij klom de berg Nebo op (34:1)."
     },
     {
-     "q": "Welke stad lag tegenover die berg?",
+     "q": "Welke stad ligt tegenover die berg?",
      "place": "Jericho",
      "exp": "De berg ligt recht tegenover Jericho (34:1)."
     }
@@ -206,7 +206,7 @@
     "Het volk rouwt om hem",
     "Het volk luistert naar Jozua"
    ],
-   "exp": "Uitzicht (1-4), sterven (5-6), rouw (8) en dan Jozua (9).",
+   "exp": "Uitzicht (1-4), sterven (5), rouw (8) en dan Jozua (9).",
    "passage": {
     "chapter": 34,
     "from": 1,
@@ -228,20 +228,20 @@
   {
    "t": "mc",
    "stage": "Begrip",
-   "id": "boek-deuteronomium_34_graf",
+   "id": "boek-deuteronomium_34_kracht",
    "kind": "Meerkeuze",
-   "q": "Wat vertelt het hoofdstuk over het graf van Mozes?",
+   "q": "Hoe is Mozes eraan toe als hij sterft?",
    "options": [
-    "Het volk bouwt er een groot gedenkteken",
-    "Jozua neemt het lichaam mee over de Jordaan",
-    "Niemand weet waar het is"
+    "Hij is ziek en kan bijna niets meer zien",
+    "Hij is oud, maar nog helder van oog en sterk",
+    "Hij is nog jong en sterft heel onverwacht"
    ],
-   "answer": 2,
-   "exp": "De plek is onbekend gebleven (34:6).",
+   "answer": 1,
+   "exp": "Zijn ogen zijn niet zwak geworden en zijn kracht is niet weg (34:7).",
    "passage": {
     "chapter": 34,
-    "from": 6,
-    "to": 6
+    "from": 7,
+    "to": 7
    }
   },
   {
@@ -311,7 +311,7 @@
    "t": "info",
    "stage": "Verdieping",
    "title": "Mozes op een andere berg",
-   "body": "In het evangelie verschijnt Mozes samen met Elia, op een hoge berg waar Jezus straalt. Daar spreekt Mozes met Jezus.",
+   "body": "In het evangelie van Mattheüs verschijnt Mozes samen met Elia, op een hoge berg waar Jezus straalt. Daar spreekt Mozes met Jezus.",
    "passages": [
     {
      "book": "Mattheüs",
@@ -338,7 +338,7 @@
   {
    "t": "reflect",
    "stage": "Verdieping",
-   "q": "Mozes mocht het land zien, en anderen maakten de reis af. Van wie heb jij iets ontvangen waar die ander zelf aan begonnen was?"
+   "q": "Mozes begon de reis, anderen maken haar af. Wie is ergens aan begonnen waar jij nu iets aan hebt?"
   }
  ]
 }

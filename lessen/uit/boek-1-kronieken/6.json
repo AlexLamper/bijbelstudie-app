@@ -17,7 +17,7 @@
     {
      "icon": "pray",
      "label": "Priesters",
-     "value": "Nakomelingen van Aäron; zij brengen de offers"
+     "value": "Alleen nakomelingen van Aäron; zij brengen de offers"
     },
     {
      "icon": "book",
@@ -99,7 +99,7 @@
       },
       {
        "k": "text",
-       "text": "In zijn voorouders staat ook Korach. Die kwam in opstand tegen Mozes en kwam om. Maar Numeri 26 zegt dat zijn zonen niet stierven."
+       "text": "Onder zijn voorouders is ook Korach. Die kwam in opstand tegen Mozes en kwam om. Maar Numeri 26 zegt dat zijn zonen niet stierven."
       },
       {
        "k": "ask",

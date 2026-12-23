@@ -1,0 +1,31 @@
+{"title":"Twee legers, twee broers","chapter":19,"book":"1 Kronieken","steps":[
+{"t":"info","stage":"Context","title":"Van troost naar strijd","body":"Bij de Ammonieten, een buurvolk, sterft de koning. David wil zijn zoon troosten, omdat de vader goed voor hem was. Dat loopt heel anders dan hij bedoelt.","facts":[{"icon":"people","label":"Ammonieten","value":"Een volk aan de andere kant van de Jordaan"},{"icon":"warning","label":"Joab","value":"De aanvoerder van Davids leger"},{"icon":"hand","label":"Abisai","value":"De broer van Joab, ook een aanvoerder"}]},
+{"t":"mc","stage":"Context","id":"boek-1-kronieken_19_context","kind":"Meerkeuze","q":"Waarom wil David de nieuwe koning van de Ammonieten troosten?","options":["Zijn vader was goed voor David geweest","Hij wil het land van Ammon bekijken","Hij moet hem een schatting betalen"],"answer":0,"exp":"David wil met vriendelijkheid antwoorden op de vriendelijkheid van de vader.","passage":{"chapter":19,"from":2,"to":2}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door 1 Kronieken 19","scenes":[
+{"title":"Een belediging","ref":"1 Kronieken 19:1-5","icon":"warning","place":"Jericho","visual":"none","beats":[
+{"k":"text","text":"David stuurt boden naar Hanun. Maar de leiders van Ammon zeggen tegen Hanun dat het spionnen zijn."},
+{"k":"text","text":"Hanun vernedert de mannen: hij laat hen scheren en snijdt hun kleren half af."},
+{"k":"text","text":"De mannen schamen zich diep. David laat hen tegemoet komen. Ze mogen in Jericho blijven tot hun baard weer is aangegroeid."}]},
+{"title":"Een gehuurd leger","ref":"1 Kronieken 19:6-9","icon":"people","place":"Medeba","visual":"none","beats":[
+{"k":"text","text":"De Ammonieten merken dat ze David tegen zich hebben gekregen. Met heel veel zilver huren ze wagens en ruiters van andere volken."},
+{"k":"text","text":"David hoort het en stuurt Joab met het leger. De Ammonieten staan bij de stadspoort, de vreemde koningen apart in het veld."},
+{"k":"ask","q":"Wat doen de Ammonieten als ze merken dat David kwaad is?","options":["Ze sturen boden om vrede te vragen","Ze huren hulp van andere volken","Ze vluchten met hun gezinnen weg"],"answer":1,"reply":"Ze maken het conflict groter in plaats van het goed te maken."}]},
+{"title":"Samen staan","ref":"1 Kronieken 19:10-15","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"Joab ziet vijanden voor en achter zich. Hij verdeelt het leger: hij neemt de Syriërs, Abisai de Ammonieten."},
+{"k":"text","text":"De broers spreken af: wie het te zwaar krijgt, wordt door de ander geholpen."},
+{"k":"text","text":"Joab zegt: wees sterk, voor ons volk en de steden van onze God. En de HEER moge doen wat goed is in zijn ogen."},
+{"k":"text","text":"De Syriërs vluchten. Dan vluchten ook de Ammonieten de stad in."},
+{"k":"ask","q":"Hoe gaat Joab de strijd in?","options":["Hij is zeker dat zijn plan niet kan mislukken","Hij wacht tot David zelf is gekomen","Hij doet zijn best en laat de uitkomst aan God"],"answer":2,"reply":"Plannen maken en op God vertrouwen gaan hier samen."}]},
+{"title":"Het einde van de oorlog","ref":"1 Kronieken 19:16-19","icon":"crown","place":"Jordaan","visual":"none","beats":[
+{"k":"text","text":"De Syriërs halen nog meer troepen. Nu trekt David zelf met heel Israël over de Jordaan en wint."},
+{"k":"text","text":"De dienaren van Hadadezer maken vrede met David. De Syriërs willen de Ammonieten niet meer helpen."}]}]},
+{"t":"map","stage":"Verhaallijn","title":"Heen en weer over de Jordaan","focus":["Jericho","Medeba"],"notes":{"Jericho":"Hier wachten de vernederde mannen (19:5).","Medeba":"Hier slaat het gehuurde leger zijn kamp op (19:7)."},"tasks":[{"q":"Waar mochten de mannen wachten tot hun baard weer groeide?","place":"Jericho","exp":"David zei hun in Jericho te blijven (19:5)."}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-1-kronieken_19_volgorde","q":"Zet in de goede volgorde","items":["Davids boden komen om te troosten","Ammon huurt wagens en ruiters","Joab en Abisai verdelen het leger","David trekt zelf de Jordaan over"],"exp":"Een goede bedoeling wordt verkeerd uitgelegd, en de strijd wordt steeds groter.","passage":{"chapter":19,"from":1,"to":19}},
+{"t":"read","stage":"Lezen","wise":"Kijk hoe Joab een afspraak, een aanmoediging en een gebed in een paar zinnen samenbrengt.","passages":[{"chapter":19,"from":10,"to":15}]},
+{"t":"mc","stage":"Begrip","id":"boek-1-kronieken_19_begrip1","kind":"Meerkeuze","q":"Waar verdenken de leiders van Ammon de boden van?","options":["Van stelen uit de schatkamer","Van spionage in het land","Van het aanbidden van vreemde goden"],"answer":1,"exp":"Zij geloven niet dat David echt wil troosten. Volgens hen komen de mannen rondkijken.","passage":{"chapter":19,"from":3,"to":3}},
+{"t":"match","stage":"Begrip","id":"boek-1-kronieken_19_koppel","pairs":[["Hanun","Vernedert de boden"],["Joab","Neemt de Syriërs voor zijn rekening"],["Abisai","Staat tegenover de Ammonieten"]],"exp":"Hanun begint het conflict, de twee broers verdelen de strijd.","passage":{"chapter":19,"from":4,"to":11}},
+{"t":"mc","stage":"Begrip","id":"boek-1-kronieken_19_begrip2","kind":"Waar of onwaar","q":"Na de laatste nederlaag blijven de Syriërs de Ammonieten helpen.","options":["Waar","Onwaar"],"answer":1,"exp":"Zij maken vrede met David en willen Ammon niet meer te hulp komen.","passage":{"chapter":19,"from":19,"to":19}},
+{"t":"mc","stage":"Begrip","id":"boek-1-kronieken_19_begrip3","kind":"Denkvraag","q":"Wat maakt in dit hoofdstuk van een vriendelijk gebaar een oorlog?","options":["Wantrouwen: goede wil wordt als list gezien","Honger: beide volken hebben te weinig eten","Ruzie tussen Joab en zijn broer Abisai"],"answer":0,"exp":"De raad van de leiders en de belediging door Hanun zetten alles in gang.","passage":{"chapter":19,"from":3,"to":6}},
+{"t":"info","stage":"Verdieping","title":"Na de belofte","body":"In hoofdstuk 17 beloofde God dat Hij Davids vijanden zou vernederen. In deze oorlogen zien de lezers van Kronieken daar iets van. Tegelijk wint David rust voor het land, en die rust is later nodig om de tempel te bouwen.","passages":[{"book":"1 Kronieken","chapter":17,"from":10,"to":10}]},
+{"t":"reflect","stage":"Verdieping","q":"Joab en Abisai spreken af elkaar te helpen. Wie zou jij erbij roepen als iets te zwaar wordt, en wie mag jou roepen?"}
+]}

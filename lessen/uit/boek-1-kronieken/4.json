@@ -99,7 +99,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Er komen ook families van vakmensen voorbij. Otniël wordt genoemd; in Richteren 3 lees je dat God hem gebruikte om Israël te bevrijden."
+       "text": "Daarna komen er weer veel families voorbij. Ook Otniël wordt genoemd; in Richteren 3 lees je dat God hem gebruikte om Israël te bevrijden."
       },
       {
        "k": "text",
@@ -128,11 +128,11 @@
       },
       {
        "k": "ask",
-       "q": "Hoe groot was Simeon vergeleken met Juda?",
+       "q": "Wat doet de schrijver met Simeon, de stam die kleiner bleef?",
        "options": [
-        "Kleiner dan Juda",
-        "Veel groter dan Juda",
-        "Precies even groot"
+        "Hij noemt toch zorgvuldig hun steden en dorpen",
+        "Hij slaat hen over, omdat zij te klein zijn",
+        "Hij zegt dat hun dorpen altijd leeg bleven"
        ],
        "answer": 0,
        "reply": "Ook een kleine stam krijgt een plek in het register."
@@ -152,7 +152,7 @@
       },
       {
        "k": "text",
-       "text": "In de tijd van koning Hizkia vonden ze goed en rustig land. Ze verdreven met geweld de mensen die er woonden en bleven er zelf."
+       "text": "In de tijd van koning Hizkia vonden ze goed en rustig land. Ze versloegen de mensen die daar woonden en gingen er zelf wonen."
       },
       {
        "k": "text",
@@ -269,7 +269,7 @@
   {
    "t": "info",
    "stage": "Verdieping",
-   "title": "Niet een formule",
+   "title": "Geen vaste formule",
    "body": "Het gebed van Jabes is geliefd. Er staat dat God gaf wat hij vroeg. De tekst zegt niet dat iedereen die dezelfde woorden gebruikt hetzelfde krijgt. Het laat zien dat Jabes met zijn zorg naar God ging."
   },
   {

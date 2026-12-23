@@ -8,12 +8,12 @@
 {"title":"Niemand weet wie het deed","ref":"Deuteronomium 21:1-9","icon":"search","place":null,"visual":"none","beats":[
 {"k":"text","text":"Er ligt iemand dood in het veld en niemand weet wie het deed. Men meet welke stad het dichtst bij is."},
 {"k":"text","text":"De oudsten van die stad doden een jonge koe in een onbewerkt dal. Zij wassen hun handen en zeggen dat zij dit bloed niet vergoten hebben."},
-{"k":"text","text":"Ze vragen God om vergeving voor zijn volk. Een onschuldige dood mag niet zomaar voorbijgaan."},
+{"k":"text","text":"Ze vragen God om zijn volk deze dood niet aan te rekenen. Een onschuldige dood mag niet zomaar voorbijgaan."},
 {"k":"ask","q":"Wat laten de oudsten zien door hun handen te wassen?","options":["Dat zij de dader gevonden hebben","Dat zij het land willen verkopen","Dat zij geen schuld hebben aan deze dood"],"answer":2,"reply":"Zij spreken het ook uit: hun handen deden het niet en hun ogen zagen het niet (21:7)."}]},
 {"title":"Een gevangen vrouw","ref":"Deuteronomium 21:10-14","icon":"house","place":null,"visual":"none","beats":[
 {"k":"text","text":"Een soldaat wil een vrouw trouwen die in de oorlog gevangen is. Zij krijgt eerst een maand om over haar ouders te rouwen."},
 {"k":"text","text":"Wil hij haar later niet meer, dan gaat ze vrij weg. Hij mag haar niet verkopen."},
-{"k":"text","text":"Haar eigen wil wordt bij het huwelijk niet gevraagd. Dat is voor lezers van nu heel moeilijk. Het hoort bij die tijd."}]},
+{"k":"text","text":"De tekst vraagt bij dit huwelijk niet wat zij zelf wil. Dat is voor lezers van nu heel moeilijk. Het hoort bij die tijd."}]},
 {"title":"De oudste blijft de oudste","ref":"Deuteronomium 21:15-17","icon":"family","place":null,"visual":"none","beats":[
 {"k":"text","text":"Een man heeft twee vrouwen en houdt meer van de een. De oudste zoon is van de andere vrouw."},
 {"k":"text","text":"De vader mag zijn lievelingszoon dan niet voortrekken. De oudste houdt zijn dubbele deel."},

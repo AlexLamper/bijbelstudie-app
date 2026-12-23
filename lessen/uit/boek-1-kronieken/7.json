@@ -1,0 +1,33 @@
+{"title":"Verdriet en opbouw","chapter":7,"book":"1 Kronieken","steps":[
+{"t":"info","stage":"Context","title":"Meer dan namen","body":"Hoofdstuk 7 noemt nog een aantal stammen van Israël. Tussen de namen staan kleine stukjes over strijd, verlies en bouwen. Let vooral daarop.","facts":[{"icon":"people","label":"Stam","value":"Een grote familiegroep die afstamt van een van de zonen of kleinzonen van Jakob"},{"icon":"scroll","label":"In dit hoofdstuk","value":"Onder andere Issaschar, Benjamin, Naftali, Manasse, Efraïm en Aser"}]},
+{"t":"mc","stage":"Context","id":"boek-1-kronieken_7_context","kind":"Meerkeuze","q":"Wat is een stam in Israël?","options":["Een groep priesters die samen in de tempel werkt","Een grote familiegroep uit de nakomelingen van Jakob","Een leger dat de koning voor een oorlog huurt"],"answer":1,"exp":"De stammen zijn familiegroepen. Ze gaan terug op zonen en kleinzonen van Jakob.","passage":{"chapter":7,"from":1,"to":1}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 1 Kronieken 7","scenes":[
+{"title":"Sterke mannen","ref":"1 Kronieken 7:1-13","icon":"people","place":null,"visual":"none","beats":[
+{"k":"text","text":"De schrijver begint met Issaschar, Benjamin en Naftali. Bij Issaschar en Benjamin telt hij de strijders en noemt hij ze dappere helden."},
+{"k":"text","text":"Er staat ook dat de mannen in registers zijn opgeschreven. Een register is een officiële lijst van families."},
+{"k":"text","text":"Voor een klein volk na de ballingschap kan zo'n lijst iets zeggen: ooit waren deze stammen groot en sterk."}]},
+{"title":"Vrouwen in de lijst","ref":"1 Kronieken 7:14-19","icon":"family","place":null,"visual":"none","beats":[
+{"k":"text","text":"Bij Manasse vallen de vrouwen op. Er wordt een Syrische bijvrouw genoemd: een vrouw met een lagere plaats dan de echte echtgenote. Zij is de moeder van Machir."},
+{"k":"text","text":"Ook lees je over Selofchad, die dochters had. Numeri 27 vertelt dat die dochters de erfenis van hun vader krijgen."},
+{"k":"text","text":"In een geslachtsregister gaat het meestal om mannen. Hier krijgen moeders, zussen en dochters ook een plek."}]},
+{"title":"Rouw bij Efraïm","ref":"1 Kronieken 7:20-22","icon":"heart","place":"Gath","visual":"none","beats":[
+{"k":"text","text":"Dan stopt de rij namen. Twee zonen van Efraïm, Ezer en Elad, worden gedood door mannen uit Gat. Het gaat om vee."},
+{"k":"text","text":"Hun vader Efraïm rouwt lange tijd. Zijn broers komen om hem te troosten."},
+{"k":"ask","q":"Wat doen de broers van Efraïm?","options":["Ze komen hem troosten in zijn verdriet","Ze verdelen de erfenis van de twee zonen","Ze verhuizen samen naar een ander land"],"answer":0,"reply":"Midden in een lange lijst is er tijd voor verdriet en voor mensen die erbij blijven."}]},
+{"title":"Een nieuw begin","ref":"1 Kronieken 7:23-29","icon":"house","place":null,"visual":"none","beats":[
+{"k":"text","text":"Daarna krijgt Efraïm weer een zoon. Hij noemt hem Beria, een naam die herinnert aan de ellende in zijn huis."},
+{"k":"text","text":"Een dochter, Seëra, bouwt steden, onder andere Bet-Choron."},
+{"k":"text","text":"De lijn loopt door tot Jozua. Dat is de man die na Mozes het volk leidt."},
+{"k":"ask","q":"Wat laat dit stuk zien na het verlies van de twee zonen?","options":["De familie van Efraïm sterft daarna helemaal uit","De familie gaat verder en brengt later een leider voort","De familie geeft het wonen in het land op"],"answer":1,"reply":"Het verdriet is echt, maar het is niet het einde van de familie."}]},
+{"title":"De dappere mannen van Aser","ref":"1 Kronieken 7:30-40","icon":"road","place":null,"visual":"none","beats":[
+{"k":"text","text":"De lijst sluit af met Aser. Ook hier staat een zus tussen de broers: Sera."},
+{"k":"text","text":"Aan het eind noemt de schrijver de mannen van Aser uitgelezen helden en hoofden van families. Ze staan in het register voor de strijd."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-1-kronieken_7_volgorde","q":"Zet het verhaal over Efraïm in de goede volgorde","items":["Twee zonen van Efraïm worden gedood","Efraïm rouwt lange tijd","Zijn broers komen hem troosten","Er wordt een zoon geboren: Beria"],"exp":"Na de dood van de zonen komen de rouw en de troost, en daarna een nieuwe geboorte.","passage":{"chapter":7,"from":21,"to":23}},
+{"t":"read","stage":"Lezen","wise":"Kijk hoe de rij namen ineens een verhaal wordt, en waar de draad van de familie daarna weer verdergaat.","passages":[{"chapter":7,"from":20,"to":27}]},
+{"t":"mc","stage":"Begrip","id":"boek-1-kronieken_7_begrip1","kind":"Meerkeuze","q":"Waarom noemt Efraïm zijn zoon Beria?","options":["De naam herinnert aan een grote overwinning","De naam herinnert aan de stad waar hij woont","De naam herinnert aan de ellende in zijn huis"],"answer":2,"exp":"De geboorte komt na een zware tijd. De naam houdt die herinnering vast.","passage":{"chapter":7,"from":23,"to":23}},
+{"t":"mc","stage":"Begrip","id":"boek-1-kronieken_7_begrip2","kind":"Wie is het?","q":"Ik ben een dochter in de familie van Efraïm en ik bouwde steden. Wie ben ik?","options":["Seëra","Sera","Molechet"],"answer":0,"exp":"Seëra wordt genoemd als bouwster van onder andere Bet-Choron.","passage":{"chapter":7,"from":24,"to":24}},
+{"t":"match","stage":"Begrip","id":"boek-1-kronieken_7_koppel","pairs":[["Selofchad","had dochters"],["Seëra","bouwde steden"],["Jozua","later leider van het volk"]],"exp":"Selofchad staat bij Manasse, Seëra en Jozua bij Efraïm.","passage":{"chapter":7,"from":15,"to":27}},
+{"t":"mc","stage":"Begrip","id":"boek-1-kronieken_7_begrip3","kind":"Denkvraag","q":"Wat kan het verhaal over Efraïm zeggen tegen mensen die veel hebben verloren?","options":["Wie verlies meemaakt, hoort niet meer bij het volk","Na groot verdriet kan er toch weer een toekomst zijn","Verdriet kun je het beste zo snel mogelijk vergeten"],"answer":1,"exp":"De schrijver noemt de rouw eerlijk en laat daarna zien dat de lijn doorgaat.","passage":{"chapter":7,"from":22,"to":27}},
+{"t":"info","stage":"Verdieping","title":"Dochters die erven","body":"De dochters van Selofchad hadden geen broer. Ze vroegen Mozes om een deel van het land, zodat de naam van hun vader niet zou verdwijnen. God gaf hun gelijk.","passages":[{"book":"Numeri","chapter":27,"from":1,"to":7}]},
+{"t":"reflect","stage":"Verdieping","q":"De broers van Efraïm kwamen om hem te troosten. Wie heeft er bij jou gezeten toen het moeilijk was, of bij wie zou jij dat kunnen doen?"}
+]}

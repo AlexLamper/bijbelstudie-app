@@ -7,7 +7,7 @@
 {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Deuteronomium 16","scenes":[
 {"title":"Pascha","ref":"Deuteronomium 16:1-8","icon":"food","place":"Egypte","visual":"none","beats":[
 {"k":"text","text":"Israël slacht het Pascha op de plek die God kiest, niet in de eigen stad. Het gebeurt in de avond, als de zon ondergaat."},
-{"k":"text","text":"Zeven dagen eet men brood zonder zuurdeeg. Toen ging het vertrek uit Egypte in haast."},
+{"k":"text","text":"Zeven dagen eet men brood zonder zuurdeeg. Want Israël vertrok haastig uit Egypte."},
 {"k":"verse","passage":{"chapter":16,"from":3,"to":3}},
 {"k":"ask","q":"Waarom eet Israël dan ongerezen brood?","options":["Omdat er in het land geen graan groeit","Om te denken aan het haastige vertrek","Omdat gewoon brood onrein is"],"answer":1,"reply":"Het wordt brood van ellende genoemd. Zo blijft de uittocht in het geheugen, heel het leven."}]},
 {"title":"Wekenfeest","ref":"Deuteronomium 16:9-12","icon":"grain","place":null,"visual":"none","beats":[

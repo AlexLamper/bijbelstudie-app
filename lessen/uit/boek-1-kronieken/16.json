@@ -1,0 +1,281 @@
+{
+ "title": "Een lied bij de ark",
+ "chapter": 16,
+ "book": "1 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "De ark is aangekomen",
+   "body": "De ark, de kist van Gods verbond, staat nu in Jeruzalem. David viert dat met offers, eten en een lang danklied. Delen van dat lied staan ook in de Psalmen.",
+   "facts": [
+    {
+     "icon": "food",
+     "label": "Dankoffer",
+     "value": "Een offer om God te danken"
+    },
+    {
+     "icon": "people",
+     "label": "Asaf",
+     "value": "Leider van de Levieten die zingen en spelen"
+    },
+    {
+     "icon": "book",
+     "label": "Psalmen",
+     "value": "Stukken lijken op Psalm 105, 96 en 106"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-kronieken_16_context",
+   "kind": "Meerkeuze",
+   "q": "Waar vind je delen van Davids danklied ook terug?",
+   "options": [
+    "In het boek Ruth",
+    "In de Psalmen",
+    "In het boek Prediker"
+   ],
+   "answer": 1,
+   "exp": "Stukken van dit lied staan bijna zo in Psalm 105, 96 en 106.",
+   "passage": {
+    "chapter": 16,
+    "from": 8,
+    "to": 36
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 1 Kronieken 16",
+   "scenes": [
+    {
+     "title": "Offers en eten",
+     "ref": "1 Kronieken 16:1-7",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De ark krijgt een plek in de tent. Er worden offers gebracht en David zegent het volk in de naam van de HEER."
+      },
+      {
+       "k": "text",
+       "text": "Elke man en vrouw krijgt brood en iets lekkers mee. Het hele volk deelt in het feest."
+      },
+      {
+       "k": "text",
+       "text": "David geeft Levieten de taak om bij de ark God te loven. Asaf en zijn broeders zingen het danklied."
+      }
+     ]
+    },
+    {
+     "title": "Denk aan wat God deed",
+     "ref": "1 Kronieken 16:8-22",
+     "icon": "scroll",
+     "place": "Kanaän",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het lied begint met een oproep: dank de HEER, zing voor Hem en vertel de volken wat Hij doet."
+      },
+      {
+       "k": "text",
+       "text": "Israël moet denken aan Gods verbond, zijn vaste afspraak met Abraham, Izak en Jakob. Daarbij hoort de belofte van het land Kanaän."
+      },
+      {
+       "k": "text",
+       "text": "Ze waren met weinig mensen en woonden als vreemden. Toch liet God niemand hen onderdrukken."
+      },
+      {
+       "k": "ask",
+       "q": "Waaraan moet het volk volgens het lied blijven denken?",
+       "options": [
+        "Aan de fouten van andere volken",
+        "Aan de rijkdom van koning Hiram",
+        "Aan het verbond dat God met hen sloot"
+       ],
+       "answer": 2,
+       "reply": "Voor mensen die na de ballingschap weer klein waren, was dat een troost."
+      }
+     ]
+    },
+    {
+     "title": "Heel de aarde zingt",
+     "ref": "1 Kronieken 16:23-33",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu kijkt het lied verder dan Israël. De hele aarde moet zingen en alle volken moeten horen wat God doet."
+      },
+      {
+       "k": "text",
+       "text": "De goden van de volken zijn afgoden. De HEER heeft de hemel gemaakt."
+      },
+      {
+       "k": "text",
+       "text": "Zelfs de zee, het veld en de bomen juichen, want de HEER komt om de aarde te richten: recht te doen."
+      },
+      {
+       "k": "ask",
+       "q": "Wie worden in dit deel opgeroepen om God te eren?",
+       "options": [
+        "De hele aarde en alle volken",
+        "Alleen de priesters in de tent",
+        "Alleen de familie van koning David"
+       ],
+       "answer": 0,
+       "reply": "Het lied over Israël wordt een lied voor de hele wereld."
+      }
+     ]
+    },
+    {
+     "title": "Red ons",
+     "ref": "1 Kronieken 16:34-43",
+     "icon": "pray",
+     "place": "Gibeon",
+     "visual": "map",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het slot: God is goed en zijn trouw duurt voor altijd. Er klinkt ook een gebed: red ons en breng ons bij elkaar uit de volken."
+      },
+      {
+       "k": "text",
+       "text": "Het volk zegt amen. Asaf blijft dienen bij de ark. De priester Zadok brengt offers bij de tabernakel, de tent van God, in Gibeon."
+      },
+      {
+       "k": "text",
+       "text": "Dan gaat ieder naar huis. David gaat terug om ook zijn eigen gezin te zegenen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk bij elke oproep in dit stuk wie er moet zingen of juichen. De kring wordt steeds groter.",
+   "passages": [
+    {
+     "chapter": 16,
+     "from": 23,
+     "to": 34
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_16_begrip1",
+   "kind": "Meerkeuze",
+   "q": "Waarom zijn de goden van de volken anders dan de HEER?",
+   "options": [
+    "Zij wonen verder van Jeruzalem",
+    "Zij zijn afgoden, maar de HEER maakte de hemel",
+    "Zij krijgen minder offers van de mensen"
+   ],
+   "answer": 1,
+   "exp": "Het lied zet de Maker van de hemel tegenover goden die niets zijn.",
+   "passage": {
+    "chapter": 16,
+    "from": 25,
+    "to": 26
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_16_begrip2",
+   "kind": "Waar of onwaar",
+   "q": "Na de komst van de ark worden in Gibeon geen offers meer gebracht.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "De tabernakel staat nog in Gibeon. Zadok brengt daar elke dag offers.",
+   "passage": {
+    "chapter": 16,
+    "from": 39,
+    "to": 40
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_16_koppel",
+   "pairs": [
+    [
+     "Asaf",
+     "Dient en zingt bij de ark"
+    ],
+    [
+     "Zadok",
+     "Offert bij de tent in Gibeon"
+    ],
+    [
+     "David",
+     "Zegent het volk en zijn gezin"
+    ]
+   ],
+   "exp": "De dienst is nu op twee plaatsen geregeld.",
+   "passage": {
+    "chapter": 16,
+    "from": 37,
+    "to": 43
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_16_begrip3",
+   "kind": "Denkvraag",
+   "q": "Waarom kon het gebed 'breng ons bij elkaar' de eerste lezers raken?",
+   "options": [
+    "Zij hadden de ballingschap meegemaakt of ervan gehoord",
+    "Zij wilden allemaal naar Egypte verhuizen",
+    "Zij hadden ruzie over de muziek in de tempel"
+   ],
+   "answer": 0,
+   "exp": "Kronieken is geschreven na de ballingschap, toen veel Joden nog onder andere volken woonden.",
+   "passage": {
+    "chapter": 16,
+    "from": 35,
+    "to": 35
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Oude woorden, nieuw gebruik",
+   "body": "De schrijver laat bij de ark liederen klinken die ook in de Psalmen staan. Zo konden zijn lezers, met hun eigen tempel, dezelfde woorden meezingen. In 2 Samuël staat dit lied niet bij de komst van de ark.",
+   "passages": [
+    {
+     "book": "Psalmen",
+     "chapter": 105,
+     "from": 1,
+     "to": 2
+    },
+    {
+     "book": "Psalmen",
+     "chapter": 96,
+     "from": 1,
+     "to": 3
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Het lied vraagt om te blijven denken aan wat God deed. Wat helpt jou om iets goeds niet te vergeten?"
+  }
+ ]
+}

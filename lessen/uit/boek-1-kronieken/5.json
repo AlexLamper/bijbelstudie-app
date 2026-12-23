@@ -78,7 +78,7 @@
         "Doordat hij in Egypte was achtergebleven"
        ],
        "answer": 1,
-       "reply": "Een afkomst geeft voorrang, maar wat je doet heeft ook gevolgen."
+       "reply": "Als oudste geboren zijn geeft voorrang, maar wat iemand doet heeft ook gevolgen."
       }
      ]
     },
@@ -134,8 +134,8 @@
        "k": "ask",
        "q": "Wat ging er bij deze stammen mis?",
        "options": [
-        "Ze bouwden te weinig steden",
-        "Ze weigerden vee te houden",
+        "Ze trokken uit zichzelf naar Assyrië",
+        "Ze hadden te weinig sterke mannen",
         "Ze gingen andere goden dienen"
        ],
        "answer": 2,
@@ -211,7 +211,7 @@
     "Om te laten zien dat vertrouwen en ontrouw verschil maken"
    ],
    "answer": 2,
-   "exp": "De lijst werkt als een spiegel: de lezers kunnen leren van wat hun broeders overkwam.",
+   "exp": "De lijst werkt als een spiegel: de lezers kunnen leren van wat hun volksgenoten overkwam.",
    "passage": {
     "chapter": 5,
     "from": 25,
@@ -248,7 +248,7 @@
    "stage": "Begrip",
    "id": "boek-1-kronieken_5_begrip3",
    "kind": "Meerkeuze",
-   "q": "Wat wil vers 1 en 2 duidelijk maken over Ruben en Juda?",
+   "q": "Wat willen vers 1 en 2 duidelijk maken over Ruben en Juda?",
    "options": [
     "Ruben bleef de leider van alle stammen",
     "De oudste was niet degene uit wie de leider kwam",

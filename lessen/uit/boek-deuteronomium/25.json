@@ -187,7 +187,7 @@
   {
    "t": "read",
    "stage": "Lezen",
-   "wise": "Zoek in deze verzen naar het woord eerlijk, of naar wat daarop lijkt. Waar gaat het om maat houden?",
+   "wise": "Let op de grenzen: hoe ver mag een straf gaan, en welke gewichten en maten horen in huis?",
    "passages": [
     {
      "chapter": 25,
@@ -293,7 +293,7 @@
      "book": "1 Korinthe",
      "chapter": 9,
      "from": 9,
-     "to": 10
+     "to": 14
     }
    ]
   },

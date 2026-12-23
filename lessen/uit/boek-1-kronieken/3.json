@@ -71,14 +71,14 @@
       },
       {
        "k": "ask",
-       "q": "Welke zoon uit deze groep volgt later zijn vader op als koning?",
+       "q": "Wat maakt Salomo in deze rij zo belangrijk?",
        "options": [
-        "Ezau",
-        "Salomo",
-        "Boaz"
+        "Hij is Davids eerste zoon, geboren in Hebron",
+        "Hij wordt later koning en bouwt de tempel",
+        "Hij brengt later het volk terug uit Babel"
        ],
        "answer": 1,
-       "reply": "Salomo is de zoon bij wie de rij van koningen verdergaat."
+       "reply": "Bij hem gaat de rij van koningen verder."
       }
      ]
     },
