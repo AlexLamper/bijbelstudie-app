@@ -1,0 +1,249 @@
+{
+ "title": "Waar is mijn hoop?",
+ "chapter": 17,
+ "book": "Job",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Aan het eind van zijn krachten",
+   "body": "Job spreekt nog steeds. Dit hoofdstuk springt heen en weer: tot God, over zijn vrienden en over het graf. Zo klinkt iemand die uitgeput is.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Wie spreekt",
+     "value": "Job"
+    },
+    {
+     "icon": "hand",
+     "label": "Borg",
+     "value": "Iemand die garant staat voor een ander"
+    },
+    {
+     "icon": "crowd",
+     "label": "Spreekwoord",
+     "value": "Hier: iemand over wie iedereen praat"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-job_17_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is een borg?",
+   "options": [
+    "Iemand die een rechtszaak begint",
+    "Iemand die garant staat voor een ander",
+    "Iemand die bij een graf waakt"
+   ],
+   "answer": 1,
+   "exp": "Wie borg staat, neemt de verantwoordelijkheid voor een ander op zich.",
+   "passage": {
+    "chapter": 17,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Job 17",
+   "scenes": [
+    {
+     "title": "Sta voor mij in",
+     "ref": "Job 17:1-5",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Job voelt dat zijn krachten op zijn en dat het graf dichtbij is. Om hem heen hoort hij spot."
+      },
+      {
+       "k": "text",
+       "text": "Hij vraagt God zelf om borg voor hem te staan. Wie anders zou het doen? Zijn vrienden begrijpen het niet."
+      },
+      {
+       "k": "ask",
+       "q": "Aan wie vraagt Job om voor hem in te staan?",
+       "options": [
+        "Aan God",
+        "Aan Elifaz",
+        "Aan zijn knechten"
+       ],
+       "answer": 0,
+       "reply": "Opvallend: Job klaagt over God en zoekt tegelijk zijn hulp."
+      }
+     ]
+    },
+    {
+     "title": "Over wie iedereen praat",
+     "ref": "Job 17:6-10",
+     "icon": "crowd",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Job zegt dat God hem tot een spreekwoord onder de volken heeft gemaakt. Zijn ogen zijn dof van verdriet en zijn lichaam is als een schaduw."
+      },
+      {
+       "k": "text",
+       "text": "Toch zegt hij dat een rechtvaardige op zijn weg blijft en sterker wordt. Zijn vrienden mogen terugkomen, maar een wijze vindt hij niet onder hen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat zegt Job over een rechtvaardige?",
+       "options": [
+        "Die krijgt nooit verdriet",
+        "Die houdt vast aan zijn weg",
+        "Die geeft het snel op"
+       ],
+       "answer": 1,
+       "reply": "Ook in de put laat Job de goede weg niet los."
+      }
+     ]
+    },
+    {
+     "title": "Bed in het donker",
+     "ref": "Job 17:11-16",
+     "icon": "bed",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jobs plannen zijn stukgegaan. Zijn vrienden doen alsof de nacht bijna dag is, maar hij ziet alleen duisternis."
+      },
+      {
+       "k": "text",
+       "text": "Hij spreekt over het graf alsof het zijn huis en familie is. Het is een klacht van iemand die niet meer kan. Dan vraagt hij waar zijn hoop nog is."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 17,
+        "from": 15,
+        "to": 15
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek het ene vers waarin Job toch kracht ziet. Hoe verschilt de toon van de zinnen eromheen?",
+   "passages": [
+    {
+     "chapter": 17,
+     "from": 6,
+     "to": 12
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_17_vrienden",
+   "kind": "Meerkeuze",
+   "q": "Wat vindt Job niet bij zijn vrienden?",
+   "options": [
+    "Lange toespraken",
+    "Kritiek op zijn woorden",
+    "Een wijs mens"
+   ],
+   "answer": 2,
+   "exp": "Job zegt dat hij onder hen geen wijze vindt (17:10).",
+   "passage": {
+    "chapter": 17,
+    "from": 10,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_17_waar",
+   "kind": "Waar of onwaar",
+   "q": "Volgens Job klopt het dat het licht voor hem vlakbij is.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Dat is wat anderen hem voorhouden. Job ziet zelf vooral donker (17:12-13).",
+   "passage": {
+    "chapter": 17,
+    "from": 12,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_17_plannen",
+   "kind": "Meerkeuze",
+   "q": "Wat zegt Job over zijn plannen?",
+   "options": [
+    "Ze zijn allemaal uitgekomen",
+    "Ze zijn stukgegaan",
+    "Hij heeft ze aan zijn vrienden gegeven"
+   ],
+   "answer": 1,
+   "exp": "Job zegt dat zijn gedachten, alles wat hij in zijn hart had, zijn weggerukt (17:11).",
+   "passage": {
+    "chapter": 17,
+    "from": 11,
+    "to": 11
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-job_17_koppel",
+   "pairs": [
+    [
+     "Borg",
+     "iemand die garant staat"
+    ],
+    [
+     "Schaduw",
+     "Jobs verzwakte lichaam"
+    ],
+    [
+     "Spreekwoord",
+     "iedereen praat over Job"
+    ]
+   ],
+   "exp": "Met deze woorden tekent Job zijn zwakte, zijn schande en zijn vraag om hulp.",
+   "passage": {
+    "chapter": 17,
+    "from": 3,
+    "to": 7
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Het einde van Job bij Jakobus",
+   "body": "Job vraagt hier waar zijn hoop is en krijgt nog geen antwoord. Jakobus noemt Job later als voorbeeld van volhouden, en wijst erop dat de Heer barmhartig is.",
+   "passages": [
+    {
+     "book": "Jakobus",
+     "chapter": 5,
+     "from": 11,
+     "to": 11
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Sommige mensen zien een tijdlang geen uitweg. Wat kun je praktisch doen om zo iemand niet alleen te laten?"
+  }
+ ]
+}

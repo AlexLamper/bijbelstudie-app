@@ -1,0 +1,284 @@
+{
+ "title": "Waarom, God?",
+ "chapter": 10,
+ "book": "Job",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Job praat tot God",
+   "body": "Job heeft zijn bezit, zijn kinderen en zijn gezondheid verloren. In dit gedicht is Job de enige die spreekt. Na een zin over zichzelf richt hij zich rechtstreeks tot God.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Wie spreekt",
+     "value": "Job, in zijn antwoord aan zijn vriend Bildad"
+    },
+    {
+     "icon": "pray",
+     "label": "Tegen wie",
+     "value": "God zelf"
+    },
+    {
+     "icon": "heart",
+     "label": "Soort taal",
+     "value": "Een klacht: eerlijk uitspreken wat pijn doet"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-job_10_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is een klacht, zoals Job die hier uitspreekt?",
+   "options": [
+    "Een lied om God te bedanken voor redding",
+    "Eerlijk uitspreken wat pijn doet",
+    "Een verslag van wat er gebeurd is"
+   ],
+   "answer": 1,
+   "exp": "Job zegt dat hij in bitterheid gaat spreken. Hij verbergt zijn verdriet niet.",
+   "passage": {
+    "chapter": 10,
+    "from": 1,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Job 10",
+   "scenes": [
+    {
+     "title": "Laat mij weten waarom",
+     "ref": "Job 10:1-7",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Job zegt dat hij zijn verdriet niet meer inhoudt. Hij vraagt God om hem niet te veroordelen, maar te vertellen wat Hij tegen hem heeft."
+      },
+      {
+       "k": "text",
+       "text": "Dan stelt Job scherpe vragen. Kijkt God soms zoals een mens kijkt, die zich kan vergissen? God weet toch dat Job niet schuldig is?"
+      },
+      {
+       "k": "ask",
+       "q": "Wat wil Job van God weten?",
+       "options": [
+        "Waarom God tegen hem lijkt te zijn",
+        "Hoe hij weer rijk kan worden",
+        "Wanneer zijn vrienden vertrekken"
+       ],
+       "answer": 0,
+       "reply": "Job zoekt de reden. Hij gaat met zijn vraag naar God zelf."
+      }
+     ]
+    },
+    {
+     "title": "Door U gemaakt",
+     "ref": "Job 10:8-13",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Job herinnert God eraan dat Gods handen hem gemaakt hebben. Hij gebruikt beelden: klei die gevormd wordt, en een lichaam dat met botten en pezen in elkaar is gevlochten."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 10,
+        "from": 12,
+        "to": 12
+       }
+      },
+      {
+       "k": "text",
+       "text": "God gaf hem dus leven en zorg. Juist daarom begrijpt Job niet waarom diezelfde handen hem nu pijn doen."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom maakt de herinnering aan zijn schepping het voor Job zo moeilijk?",
+       "options": [
+        "Hij weet niet wie hem gemaakt heeft",
+        "Hij vindt dat God hem slecht gemaakt heeft",
+        "De God die voor hem zorgde, lijkt hem nu kapot te maken"
+       ],
+       "answer": 2,
+       "reply": "Vroeger zag Job zorg, nu ervaart hij het tegenovergestelde. Die twee krijgt hij niet bij elkaar."
+      }
+     ]
+    },
+    {
+     "title": "Opgejaagd",
+     "ref": "Job 10:14-17",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Job voelt zich in de gaten gehouden. Of hij nu schuldig is of niet, hij durft zijn hoofd niet op te heffen."
+      },
+      {
+       "k": "text",
+       "text": "Hij vergelijkt God met een felle leeuw die op hem jaagt. Zo ervaart Job het in zijn pijn."
+      }
+     ]
+    },
+    {
+     "title": "Geef mij even rust",
+     "ref": "Job 10:18-22",
+     "icon": "desert",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Job is zo moe dat hij God vraagt waarom hij geboren moest worden. Hij had liever niet geleefd. Dit is een klacht uit diepe nood, en hij brengt die bij God."
+      },
+      {
+       "k": "text",
+       "text": "Daarna vraagt hij om een beetje verlichting, voordat hij naar het donkere land van de dood gaat, waar je niet van terugkomt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-job_10_volgorde",
+   "q": "Zet de stappen van Jobs klacht in de goede volgorde",
+   "items": [
+    "Hij vraagt wat God tegen hem heeft",
+    "Hij zegt dat God hem gemaakt heeft",
+    "Hij voelt zich opgejaagd",
+    "Hij vraagt om een beetje rust"
+   ],
+   "exp": "De klacht begint met een vraag, gaat terug naar Jobs begin en eindigt met een verzoek.",
+   "passage": {
+    "chapter": 10,
+    "from": 1,
+    "to": 22
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk welke beelden Job gebruikt voor hoe God hem gemaakt heeft. Welk beeld vind jij het meest teder?",
+   "passages": [
+    {
+     "chapter": 10,
+     "from": 8,
+     "to": 12
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_10_beeld",
+   "kind": "Meerkeuze",
+   "q": "Met welk dier vergelijkt Job de manier waarop God achter hem aan zit?",
+   "options": [
+    "Een adelaar",
+    "Een leeuw",
+    "Een wolf"
+   ],
+   "answer": 1,
+   "exp": "Job voelt zich als een prooi van een felle leeuw (10:16).",
+   "passage": {
+    "chapter": 10,
+    "from": 16,
+    "to": 16
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_10_waar",
+   "kind": "Waar of onwaar",
+   "q": "Job praat in dit hoofdstuk alleen over God en niet tegen Hem.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Job spreekt God rechtstreeks aan. Hij stelt Hem vragen en vraagt Hem iets.",
+   "passage": {
+    "chapter": 10,
+    "from": 2,
+    "to": 9
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-job_10_koppel",
+   "pairs": [
+    [
+     "Gevormde klei",
+     "God heeft Job gemaakt"
+    ],
+    [
+     "Felle leeuw",
+     "Job voelt zich opgejaagd"
+    ],
+    [
+     "Klacht",
+     "Job spreekt zijn pijn uit"
+    ]
+   ],
+   "exp": "Job drukt uit wat hij over God en over zichzelf ervaart.",
+   "passage": {
+    "chapter": 10,
+    "from": 1,
+    "to": 16
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_10_denk",
+   "kind": "Denkvraag",
+   "q": "Wat laat dit hoofdstuk zien over bidden?",
+   "options": [
+    "Je mag alleen bidden als je rustig bent",
+    "Vragen aan God stellen hoort er niet bij",
+    "Ook verwarring en boosheid kunnen bij God gebracht worden"
+   ],
+   "answer": 2,
+   "exp": "Job verbergt niets. Zijn felle woorden zijn gericht tot God zelf.",
+   "passage": {
+    "chapter": 10,
+    "from": 1,
+    "to": 2
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Twee kanten van hetzelfde",
+   "body": "Ook Psalm 139 zegt dat God een mens al in de moederschoot vormt. Daar leidt die gedachte tot lofzang. Bij Job leidt zij tot een pijnlijke vraag. Beide staan in de Bijbel.",
+   "passages": [
+    {
+     "book": "Psalmen",
+     "chapter": 139,
+     "from": 13,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Iemand in je omgeving zit diep in de put. Wat zou die persoon helpen om te merken dat je er bent, zonder dat je alles moet oplossen?"
+  }
+ ]
+}

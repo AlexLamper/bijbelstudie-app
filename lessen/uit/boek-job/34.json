@@ -1,0 +1,288 @@
+{
+ "title": "Doet God onrecht?",
+ "chapter": 34,
+ "book": "Job",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een toespraak voor wijze mensen",
+   "body": "Elihu gaat verder. Nu vraagt hij verstandige mensen om mee te oordelen. Zijn onderwerp: Job zegt dat God hem geen recht geeft.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Wie spreekt",
+     "value": "Elihu, tot wijze mannen"
+    },
+    {
+     "icon": "warning",
+     "label": "Let op",
+     "value": "Dit is zijn oordeel over Job"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-job_34_context",
+   "kind": "Meerkeuze",
+   "q": "Welke uitspraak van Job wil Elihu bestrijden?",
+   "options": [
+    "Dat zijn vrienden heel wijs zijn",
+    "Dat God hem zijn recht heeft afgenomen",
+    "Dat hij nooit rijk is geweest"
+   ],
+   "answer": 1,
+   "exp": "Elihu haalt aan dat Job zich rechtvaardig noemt en zegt dat God zijn recht wegnam (34:5).",
+   "passage": {
+    "chapter": 34,
+    "from": 5,
+    "to": 5
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Job 34",
+   "scenes": [
+    {
+     "title": "Proef de woorden",
+     "ref": "Job 34:1-9",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Zoals je mond eten proeft, zo moet je oor woorden toetsen, zegt Elihu. Samen moeten ze zoeken wat goed is."
+      },
+      {
+       "k": "text",
+       "text": "Hij verwijt Job dat hij omgaat met mensen die kwaad doen. Want Job zou gezegd hebben dat het niets oplevert om God te dienen."
+      }
+     ]
+    },
+    {
+     "title": "God is niet oneerlijk",
+     "ref": "Job 34:10-20",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Elihu is stellig: God doet nooit kwaad. Hij geeft mensen wat past bij hun daden."
+      },
+      {
+       "k": "text",
+       "text": "Het leven van iedereen ligt in zijn hand. Zou Hij zijn adem terugnemen, dan keerde de mens terug tot stof."
+      },
+      {
+       "k": "text",
+       "text": "God trekt geen vorsten voor en helpt een rijke niet eerder dan een arme. Hij heeft hen allemaal gemaakt."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom maakt God volgens Elihu geen verschil tussen rijk en arm?",
+       "options": [
+        "Beiden zijn door zijn handen gemaakt",
+        "Beiden geven Hem even veel geschenken",
+        "Beiden hebben precies hetzelfde gedaan"
+       ],
+       "answer": 0,
+       "reply": "Voor de Maker telt rang of bezit niet."
+      }
+     ]
+    },
+    {
+     "title": "Niets blijft verborgen",
+     "ref": "Job 34:21-30",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God ziet elke stap. Geen donker is diep genoeg om je voor Hem te verstoppen."
+      },
+      {
+       "k": "text",
+       "text": "Hij zet machtige mensen af die van Hem weglopen. Zo hoort Hij het roepen van de armen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 34,
+        "from": 21,
+        "to": 22
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat gebeurt er volgens Elihu met het roepen van arme mensen?",
+       "options": [
+        "God hoort het",
+        "God laat het aan de vorsten over",
+        "God merkt het in het donker niet"
+       ],
+       "answer": 0,
+       "reply": "Elihu ziet het als een reden dat God onderdrukkers aanpakt."
+      }
+     ]
+    },
+    {
+     "title": "Het harde oordeel",
+     "ref": "Job 34:31-37",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Volgens Elihu zou een mens moeten vragen: leer mij wat ik niet zie. Job doet dat volgens hem niet."
+      },
+      {
+       "k": "text",
+       "text": "Elihu besluit dat Job zonder inzicht spreekt. Hij wil dat Job verder beproefd wordt, omdat hij zich volgens Elihu tegen God verzet."
+      },
+      {
+       "k": "text",
+       "text": "Let op: aan het begin van het boek noemde God Job juist oprecht. Wat Elihu hier zegt, is zijn eigen oordeel."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-job_34_volgorde",
+   "q": "In welke volgorde bouwt Elihu zijn toespraak op?",
+   "items": [
+    "Hij vraagt de wijzen te luisteren",
+    "Hij zegt dat God geen onrecht doet",
+    "Hij zegt dat God alles ziet",
+    "Hij zegt dat Job zonder inzicht spreekt"
+   ],
+   "exp": "Eerst de oproep (2), dan Gods recht (10-12), Gods ogen (21) en het oordeel (35).",
+   "passage": {
+    "chapter": 34,
+    "from": 2,
+    "to": 35
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Onderscheid twee dingen: wat Elihu over God zegt en wat hij over Job zegt. Klinkt het even overtuigend?",
+   "passages": [
+    {
+     "chapter": 34,
+     "from": 10,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_34_adem",
+   "kind": "Meerkeuze",
+   "q": "Wat wil Elihu zeggen met het beeld van de adem die God terugneemt?",
+   "options": [
+    "Ieder mens leeft alleen doordat God dat geeft",
+    "Ieder mens kan zichzelf in leven houden",
+    "Alleen slechte mensen keren terug tot stof"
+   ],
+   "answer": 0,
+   "exp": "Zonder Gods adem zou alle leven ophouden (34:14-15).",
+   "passage": {
+    "chapter": 34,
+    "from": 14,
+    "to": 15
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-job_34_koppel",
+   "pairs": [
+    [
+     "Vorsten",
+     "worden door God niet voorgetrokken"
+    ],
+    [
+     "Kwaaddoeners",
+     "kunnen zich niet verbergen"
+    ],
+    [
+     "Arme mensen",
+     "worden gehoord als zij roepen"
+    ]
+   ],
+   "exp": "Elihu noemt dit in 34:19, 22 en 28.",
+   "passage": {
+    "chapter": 34,
+    "from": 19,
+    "to": 28
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_34_denk",
+   "kind": "Denkvraag",
+   "q": "Waar zit de spanning tussen Elihu's oordeel en het begin van het boek?",
+   "options": [
+    "Elihu noemt Job arm, maar God noemde hem rijk",
+    "Elihu noemt Job jong, maar God noemde hem oud",
+    "Elihu noemt Job opstandig, maar God noemde Job oprecht"
+   ],
+   "answer": 2,
+   "exp": "In hoofdstuk 1 prijst God Job als oprecht. Dat Job slecht gezelschap houdt, is een bewering van Elihu.",
+   "passage": {
+    "chapter": 34,
+    "from": 7,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_34_oor",
+   "kind": "Meerkeuze",
+   "q": "Wat vraagt Elihu aan de wijze mensen aan het begin?",
+   "options": [
+    "Dat zij Job geld en eten brengen",
+    "Dat zij woorden toetsen en zoeken wat recht is",
+    "Dat zij zwijgen tot Job is weggegaan"
+   ],
+   "answer": 1,
+   "exp": "Zoals de mond eten proeft, moet het oor woorden keuren (34:3-4).",
+   "passage": {
+    "chapter": 34,
+    "from": 2,
+    "to": 4
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een juiste zin, verkeerd gebruikt?",
+   "body": "Dat God rechtvaardig is, gelooft Job ook op andere plaatsen. De strijd gaat over wat dat voor zijn lijden betekent. Uitleggers wegen Elihu's woorden verschillend. Vergelijk hoe God Job eerst beschreef.",
+   "passages": [
+    {
+     "book": "Job",
+     "chapter": 1,
+     "from": 8,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Elihu trekt snel een conclusie over Job. Wanneer heb jij te vlug over iemands verdriet geoordeeld, of iemand over dat van jou?"
+  }
+ ]
+}

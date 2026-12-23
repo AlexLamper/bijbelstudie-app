@@ -1,0 +1,279 @@
+{
+ "title": "Spreekt God wel?",
+ "chapter": 33,
+ "book": "Job",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Elihu richt zich tot Job",
+   "body": "Na zijn lange inleiding spreekt Elihu nu Job zelf aan. Hij reageert op Jobs klacht dat God hem als vijand behandelt. Wat volgt is de mening van Elihu.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Wie spreekt",
+     "value": "Elihu, tegen Job"
+    },
+    {
+     "icon": "question",
+     "label": "Twistpunt",
+     "value": "Geeft God antwoord aan mensen?"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-job_33_context",
+   "kind": "Meerkeuze",
+   "q": "Tegen wie spreekt Elihu in dit hoofdstuk?",
+   "options": [
+    "Tegen Job",
+    "Tegen God",
+    "Tegen zijn eigen familie"
+   ],
+   "answer": 0,
+   "exp": "Elihu noemt Job bij naam en vraagt hem te luisteren (33:1).",
+   "passage": {
+    "chapter": 33,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Job 33",
+   "scenes": [
+    {
+     "title": "Een mens als jij",
+     "ref": "Job 33:1-7",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Elihu zegt tegen Job dat hij eerlijk zal spreken. Ook hij is door God gemaakt, uit klei."
+      },
+      {
+       "k": "text",
+       "text": "Job hoeft dus niet bang voor hem te zijn. Hij mag gewoon antwoorden, als hij kan."
+      }
+     ]
+    },
+    {
+     "title": "Dit heb jij gezegd",
+     "ref": "Job 33:8-13",
+     "icon": "scroll",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Elihu vat Job samen: ik ben zuiver, en toch ziet God mij als vijand."
+      },
+      {
+       "k": "text",
+       "text": "Volgens Elihu heeft Job hier ongelijk. God is groter dan een mens en hoeft niet van al zijn daden rekenschap te geven."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom vindt Elihu dat Job ongelijk heeft?",
+       "options": [
+        "God is groter dan een mens",
+        "Job is te oud om te klagen",
+        "De vrienden waren met meer"
+       ],
+       "answer": 0,
+       "reply": "Elihu vindt dat een mens God niet ter verantwoording kan roepen."
+      }
+     ]
+    },
+    {
+     "title": "Dromen en pijn",
+     "ref": "Job 33:14-22",
+     "icon": "bed",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Toch zwijgt God niet, zegt Elihu. God spreekt op meer dan een manier, maar mensen merken het vaak niet op."
+      },
+      {
+       "k": "text",
+       "text": "Soms in een droom in de nacht. Zo wil Hij een mens van een verkeerde weg en van trots afhouden."
+      },
+      {
+       "k": "text",
+       "text": "Soms door pijn op het ziekbed, als iemand niet meer wil eten en heel mager wordt."
+      },
+      {
+       "k": "ask",
+       "q": "Wat wil God volgens Elihu met zo'n waarschuwende droom?",
+       "options": [
+        "Een mens bang maken voor de nacht",
+        "Een mens bewaren voor de ondergang",
+        "Een mens laten weten wanneer hij rijk wordt"
+       ],
+       "answer": 1,
+       "reply": "Elihu ziet er zorg in: God wil iemands leven redden."
+      }
+     ]
+    },
+    {
+     "title": "Een bemiddelaar en herstel",
+     "ref": "Job 33:23-33",
+     "icon": "heal",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Elihu noemt een gezant die uitlegt wat goed is. Een gezant is een boodschapper. Dan is God genadig en redt de zieke van het graf."
+      },
+      {
+       "k": "text",
+       "text": "De mens wordt weer gezond, bidt tot God en zegt eerlijk dat hij gezondigd heeft. God heeft hem gered."
+      },
+      {
+       "k": "text",
+       "text": "Elihu vraagt Job om te antwoorden of anders te luisteren. Hij zegt dat hij Job graag in het gelijk zou stellen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-job_33_volgorde",
+   "q": "Zet de stappen van Elihu's betoog op volgorde",
+   "items": [
+    "Ik ben een mens, net als jij",
+    "Jij zegt dat God je als vijand ziet",
+    "God spreekt door dromen en pijn",
+    "God kan een mens herstellen"
+   ],
+   "exp": "Van zijn begin (6) naar Jobs klacht (10), Gods spreken (14-22) en het herstel (23-30).",
+   "passage": {
+    "chapter": 33,
+    "from": 6,
+    "to": 30
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Volg de zieke man van zijn bed tot zijn lied van dank. Op welk punt komt de ommekeer?",
+   "passages": [
+    {
+     "chapter": 33,
+     "from": 19,
+     "to": 30
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_33_lijden",
+   "kind": "Meerkeuze",
+   "q": "Hoe kijkt Elihu naar ziekte en pijn?",
+   "options": [
+    "Als een manier waarop God een mens kan waarschuwen",
+    "Als bewijs dat God een mens voorgoed vergeten is",
+    "Als iets waar God niets mee te maken heeft"
+   ],
+   "answer": 0,
+   "exp": "Volgens Elihu kan pijn een mens tot inkeer brengen (33:19 en 29-30).",
+   "passage": {
+    "chapter": 33,
+    "from": 29,
+    "to": 30
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_33_tf",
+   "kind": "Waar of onwaar",
+   "q": "Elihu vindt dat God nooit tot mensen spreekt.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij zegt juist dat God spreekt, maar dat men er niet op let (33:14).",
+   "passage": {
+    "chapter": 33,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-job_33_koppel",
+   "pairs": [
+    [
+     "Droom",
+     "een waarschuwing in de nacht"
+    ],
+    [
+     "Ziekbed",
+     "pijn die een mens stilzet"
+    ],
+    [
+     "Gezant",
+     "iemand die uitlegt wat goed is"
+    ]
+   ],
+   "exp": "Dit zijn de wegen die Elihu noemt (33:15, 19 en 23).",
+   "passage": {
+    "chapter": 33,
+    "from": 15,
+    "to": 23
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_33_gelijk",
+   "kind": "Meerkeuze",
+   "q": "Waarom hoeft Job volgens Elihu niet bang voor hem te zijn?",
+   "options": [
+    "Elihu belooft dat hij Job niet zal tegenspreken",
+    "Elihu heeft ook al zijn bezit verloren",
+    "Elihu is net als Job een mens, uit klei gemaakt"
+   ],
+   "answer": 2,
+   "exp": "Elihu staat niet boven Job als schepsel (33:6-7).",
+   "passage": {
+    "chapter": 33,
+    "from": 6,
+    "to": 7
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Lijden als les",
+   "body": "Elihu legt een ander accent dan de vrienden: lijden kan een mens bewaren en vormen, niet alleen straffen. Uitleggers verschillen over hoe goed dat bij Job past. De lezer weet uit hoofdstuk 1 dat God Job oprecht noemt.",
+   "passages": [
+    {
+     "book": "Job",
+     "chapter": 1,
+     "from": 8,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Elihu zegt dat mensen vaak niet merken dat God spreekt. Wat maakt het voor jou moeilijk of juist makkelijk om stil te luisteren?"
+  }
+ ]
+}

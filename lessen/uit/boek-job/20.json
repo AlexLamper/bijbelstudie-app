@@ -1,0 +1,277 @@
+{
+ "title": "Zofar: kort geluk, hard einde",
+ "chapter": 20,
+ "book": "Job",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Zofar neemt het woord",
+   "body": "Zofar is een van de drie vrienden van Job. Hij is gekrenkt door wat hij heeft gehoord en reageert fel.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Wie spreekt",
+     "value": "Zofar uit Naäma"
+    },
+    {
+     "icon": "scroll",
+     "label": "Zijn onderwerp",
+     "value": "Wat er met slechte mensen gebeurt"
+    },
+    {
+     "icon": "warning",
+     "label": "Let op",
+     "value": "Dit is de mening van Zofar. Later zegt God dat de vrienden niet juist over Hem spraken (Job 42:7)."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-job_20_context",
+   "kind": "Meerkeuze",
+   "q": "Hoe moet je de woorden van Zofar lezen?",
+   "options": [
+    "Als een boodschap die God hem opdraagt",
+    "Als zijn mening, die niet zomaar waar is",
+    "Als het antwoord van Job zelf"
+   ],
+   "answer": 1,
+   "exp": "Zofar spreekt als vriend van Job. Aan het eind van het boek wijst God de vrienden terecht.",
+   "passage": {
+    "chapter": 20,
+    "from": 1,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Job 20",
+   "scenes": [
+    {
+     "title": "Zo is het altijd geweest",
+     "ref": "Job 20:1-9",
+     "icon": "calendar",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Zofar kan niet wachten met antwoorden. Volgens hem weet iedereen dit al sinds er mensen zijn: de blijdschap van slechte mensen duurt maar kort."
+      },
+      {
+       "k": "text",
+       "text": "Ook al klimt zo iemand hoog, tot aan de wolken, hij verdwijnt als een droom. Mensen die hem kenden, vragen waar hij gebleven is."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom vergelijkt Zofar de slechte mens met een droom?",
+       "options": [
+        "Omdat hij zomaar weg is",
+        "Omdat hij veel slaapt",
+        "Omdat hij grote plannen heeft"
+       ],
+       "answer": 0,
+       "reply": "Een droom is na het wakker worden niet meer te vinden. Zo verdwijnt volgens Zofar ook zijn geluk."
+      }
+     ]
+    },
+    {
+     "title": "Zoet dat gif wordt",
+     "ref": "Job 20:10-18",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Zofar zegt dat het kwaad lekker kan smaken, als iets zoets dat je onder je tong bewaart om er lang van te genieten."
+      },
+      {
+       "k": "text",
+       "text": "Maar in de buik verandert het in slangengif. Wat de slechte mens heeft ingeslikt, moet er weer uit. Hij moet zijn rijkdom teruggeven."
+      }
+     ]
+    },
+    {
+     "title": "De reden volgens Zofar",
+     "ref": "Job 20:19-23",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu noemt Zofar de oorzaak. De man heeft arme mensen onderdrukt en in de steek gelaten. Hij heeft een huis afgepakt dat hij niet zelf bouwde."
+      },
+      {
+       "k": "text",
+       "text": "Hij had nooit genoeg. Daarom blijft er niets over en treft God hem met Zijn toorn, dat is Zijn heilige boosheid."
+      },
+      {
+       "k": "ask",
+       "q": "Wat heeft deze man volgens Zofar verkeerd gedaan?",
+       "options": [
+        "Hij heeft te weinig gewerkt",
+        "Hij heeft armen onderdrukt en in de steek gelaten",
+        "Hij heeft zijn vrienden niet uitgenodigd"
+       ],
+       "answer": 1,
+       "reply": "Zofar noemt Job niet bij naam. Maar zijn woorden klinken wel als een beschuldiging aan hem."
+      }
+     ]
+    },
+    {
+     "title": "Geen ontkomen",
+     "ref": "Job 20:24-29",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Zofar tekent een somber einde: wie vlucht voor het ene wapen, wordt door een ander geraakt. Vuur verteert wat hij heeft."
+      },
+      {
+       "k": "text",
+       "text": "De hemel maakt zijn schuld bekend en de aarde keert zich tegen hem. Dit is volgens Zofar wat God aan slechte mensen geeft."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-job_20_volgorde",
+   "q": "Zet de stappen van Zofars betoog in de goede volgorde",
+   "items": [
+    "Het geluk van slechte mensen duurt kort",
+    "Het kwaad smaakt zoet maar wordt gif",
+    "Hij nam de armen hun bezit af",
+    "Hemel en aarde keren zich tegen hem"
+   ],
+   "exp": "Eerst de stelling (4-9), dan het beeld van het gif (12-16), de oorzaak (19) en het einde (27).",
+   "passage": {
+    "chapter": 20,
+    "from": 4,
+    "to": 29
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Stel jezelf de vraag: klopt dit beeld met wat je om je heen ziet? Job gaat er straks op in.",
+   "passages": [
+    {
+     "chapter": 20,
+     "from": 4,
+     "to": 15
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_20_beeld",
+   "kind": "Meerkeuze",
+   "q": "Wat wil Zofar zeggen met het zoete hapje dat gif wordt?",
+   "options": [
+    "Goed eten is gevaarlijk voor de gezondheid",
+    "Arme mensen krijgen nooit iets lekkers",
+    "Kwaad lijkt eerst fijn, maar loopt slecht af"
+   ],
+   "answer": 2,
+   "exp": "Eerst geniet de slechte mens, daarna keert het zich tegen hem.",
+   "passage": {
+    "chapter": 20,
+    "from": 12,
+    "to": 16
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_20_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom is Zofars verhaal pijnlijk voor Job?",
+   "options": [
+    "Job heeft alles verloren en hoort dat dit slechte mensen treft",
+    "Job houdt niet van beelden over eten en drinken",
+    "Job wilde zelf als eerste over dit onderwerp spreken"
+   ],
+   "answer": 0,
+   "exp": "Job is zijn bezit en kinderen kwijt. Zofars woorden wekken de indruk dat hij dat verdiend heeft.",
+   "passage": {
+    "chapter": 20,
+    "from": 19,
+    "to": 29
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_20_oorzaak2",
+   "kind": "Meerkeuze",
+   "q": "Waarom loopt het volgens Zofar slecht af met deze man?",
+   "options": [
+    "Hij heeft armen onderdrukt en had nooit genoeg",
+    "Hij is te hoog in de bergen gaan wonen",
+    "Hij heeft te veel aandacht aan dromen besteed"
+   ],
+   "answer": 0,
+   "exp": "Zofar noemt onderdrukking en hebzucht als oorzaak.",
+   "passage": {
+    "chapter": 20,
+    "from": 19,
+    "to": 21
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-job_20_koppel",
+   "pairs": [
+    [
+     "Een droom",
+     "plotseling niet meer te vinden"
+    ],
+    [
+     "Slangengif",
+     "wat het zoete kwaad wordt"
+    ],
+    [
+     "De hemel",
+     "maakt zijn schuld bekend"
+    ]
+   ],
+   "exp": "Zo gebruikt Zofar de droom (8), het gif (14) en de hemel (27).",
+   "passage": {
+    "chapter": 20,
+    "from": 8,
+    "to": 27
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een halve waarheid",
+   "body": "Dat God onrecht niet goedvindt, lees je op veel plaatsen in de Bijbel. Zofar gaat verder: volgens hem komt de straf altijd snel. En wie zwaar lijdt, lijkt dan wel schuldig. Die stap klopt bij Job niet. In hoofdstuk 1 noemt God hem oprecht.",
+   "passages": [
+    {
+     "book": "Job",
+     "chapter": 1,
+     "from": 8,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Heb je weleens gedacht dat iemands tegenslag wel een reden moest hebben? Wat maakt die gedachte zo verleidelijk?"
+  }
+ ]
+}

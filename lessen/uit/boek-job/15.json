@@ -1,0 +1,253 @@
+{
+ "title": "Elifaz wordt scherper",
+ "chapter": 15,
+ "book": "Job",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "De tweede ronde begint",
+   "body": "De drie vrienden hebben elk een keer gesproken. Nu komt Elifaz opnieuw. Hij is feller dan eerst. Ook dit is de mening van een vriend: God keurt die later af (Job 42:7).",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Wie spreekt",
+     "value": "Elifaz uit Teman"
+    },
+    {
+     "icon": "crowd",
+     "label": "Tegen wie",
+     "value": "Job"
+    },
+    {
+     "icon": "warning",
+     "label": "Toon",
+     "value": "Verwijtend en waarschuwend"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-job_15_context",
+   "kind": "Wie is het?",
+   "q": "Wie spreekt in dit hoofdstuk?",
+   "options": [
+    "Job",
+    "Zofar",
+    "Elifaz"
+   ],
+   "answer": 2,
+   "exp": "Het hoofdstuk begint met het antwoord van Elifaz (15:1).",
+   "passage": {
+    "chapter": 15,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Job 15",
+   "scenes": [
+    {
+     "title": "Lege wind",
+     "ref": "Job 15:1-6",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Elifaz noemt Jobs woorden lege wind. Een wijs mens praat zo niet, vindt hij."
+      },
+      {
+       "k": "text",
+       "text": "Volgens hem ondermijnt Job het ontzag voor God en het bidden. Jobs eigen mond veroordeelt hem."
+      },
+      {
+       "k": "ask",
+       "q": "Waar ziet Elifaz volgens hemzelf het bewijs van Jobs schuld?",
+       "options": [
+        "In Jobs eigen woorden",
+        "In een brief van een buurman",
+        "In wat Jobs kinderen vertelden"
+       ],
+       "answer": 0,
+       "reply": "Elifaz luistert niet naar de pijn achter de woorden. Hij gebruikt ze als bewijs."
+      }
+     ]
+    },
+    {
+     "title": "Weet jij meer dan wij?",
+     "ref": "Job 15:7-16",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Elifaz vraagt spottend: was jij de eerste mens? Heb jij meegeluisterd toen God plannen maakte? Bij de vrienden staan ook oude, grijze mannen."
+      },
+      {
+       "k": "text",
+       "text": "Hij zegt dat geen mens zuiver is voor God. Zelfs de hemel is in Gods ogen niet rein, laat staan een mens die onrecht drinkt als water."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom noemt Elifaz de oude, grijze mannen?",
+       "options": [
+        "Om Job te vragen voor hen te zorgen",
+        "Om te zeggen dat ouderen aan zijn kant staan",
+        "Om te klagen dat ouderen niets meer weten"
+       ],
+       "answer": 1,
+       "reply": "Voor Elifaz weegt de ervaring van ouderen zwaar. Job moet zich daar volgens hem bij neerleggen."
+      }
+     ]
+    },
+    {
+     "title": "Het lot van de slechte mens",
+     "ref": "Job 15:17-35",
+     "icon": "desert",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Elifaz vertelt wat wijze mensen al lang doorgeven. Een goddeloze, iemand die niet met God rekent, leeft in angst. Zelfs in vrede verwacht hij onheil."
+      },
+      {
+       "k": "text",
+       "text": "Zo iemand verzet zich tegen God. Hij blijft niet rijk. Hij is als een wijnstok die zijn druiven verliest voordat ze rijp zijn."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 15,
+        "from": 20,
+        "to": 21
+       }
+      },
+      {
+       "k": "text",
+       "text": "Elifaz noemt Job niet bij naam, maar de bedoeling is duidelijk. Wie zijn bezit verloren heeft, hoort zichzelf in dit plaatje."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Stel je voor dat je Job bent en net alles kwijt bent. Hoe komen deze zinnen dan binnen?",
+   "passages": [
+    {
+     "chapter": 15,
+     "from": 20,
+     "to": 30
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_15_slecht",
+   "kind": "Meerkeuze",
+   "q": "Hoe leeft een slecht mens volgens Elifaz?",
+   "options": [
+    "Vrolijk en zonder zorgen",
+    "Geëerd door iedereen",
+    "In voortdurende angst"
+   ],
+   "answer": 2,
+   "exp": "Elifaz zegt dat verschrikking en benauwdheid hem achtervolgen (15:21 en 24).",
+   "passage": {
+    "chapter": 15,
+    "from": 20,
+    "to": 24
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_15_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom is de toespraak van Elifaz zo pijnlijk voor Job?",
+   "options": [
+    "Hij beschrijft een slechte mens zo dat Job zich aangeklaagd moet voelen",
+    "Hij wil niet meer met Job over God spreken",
+    "Hij zegt dat Job te weinig geld had"
+   ],
+   "answer": 0,
+   "exp": "Verlies en ellende horen volgens Elifaz bij de goddeloze. Zo wordt Jobs verdriet een beschuldiging.",
+   "passage": {
+    "chapter": 15,
+    "from": 29,
+    "to": 34
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_15_woorden",
+   "kind": "Waar of onwaar",
+   "q": "Elifaz vindt dat Job met zijn woorden het ontzag voor God ondermijnt.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Elifaz zegt dat Job de vreze van God en het gebed aantast (15:4).",
+   "passage": {
+    "chapter": 15,
+    "from": 4,
+    "to": 4
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-job_15_koppel",
+   "pairs": [
+    [
+     "Lege wind",
+     "Jobs woorden, volgens Elifaz"
+    ],
+    [
+     "Grijze mannen",
+     "ervaring van ouderen"
+    ],
+    [
+     "Onrijpe druiven",
+     "verlies voor de goddeloze"
+    ]
+   ],
+   "exp": "Elifaz beroept zich op ouderen en tekent een somber beeld van wie God niet volgt.",
+   "passage": {
+    "chapter": 15,
+    "from": 2,
+    "to": 33
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Van zacht naar hard",
+   "body": "Elifaz begon zijn eerste toespraak in hoofdstuk 4 voorzichtiger. Toen al vroeg hij of een onschuldige ooit ten onder gaat. Nu trekt hij die gedachte veel harder door.",
+   "passages": [
+    {
+     "book": "Job",
+     "chapter": 4,
+     "from": 7,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wanneer een gesprek steeds feller wordt, wat kan jou helpen om toch te blijven luisteren?"
+  }
+ ]
+}

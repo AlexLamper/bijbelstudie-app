@@ -1,0 +1,259 @@
+{
+ "title": "Bildads strik en lamp",
+ "chapter": 18,
+ "book": "Job",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Bildad houdt vol",
+   "body": "Nu spreekt Bildad voor de tweede keer. Hij schildert hoe het met slechte mensen afloopt. Dat is zijn overtuiging. God zegt later dat de vrienden niet goed gesproken hebben (Job 42:7).",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Wie spreekt",
+     "value": "Bildad uit Suach"
+    },
+    {
+     "icon": "house",
+     "label": "Beeld",
+     "value": "De tent: je huis en je gezin"
+    },
+    {
+     "icon": "warning",
+     "label": "Strik",
+     "value": "Een val om een dier of mens te vangen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-job_18_context",
+   "kind": "Meerkeuze",
+   "q": "Wat bedoelt de dichter hier met iemands tent?",
+   "options": [
+    "Een plek om te bidden",
+    "Iemands huis en leven",
+    "Een uitrusting voor de oorlog"
+   ],
+   "answer": 1,
+   "exp": "In dit gedicht staat de tent voor het thuis van een mens en alles wat erbij hoort.",
+   "passage": {
+    "chapter": 18,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Job 18",
+   "scenes": [
+    {
+     "title": "Houd eens op",
+     "ref": "Job 18:1-4",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Bildad vraagt wanneer het praten ophoudt. Hij voelt zich behandeld als een dom dier."
+      },
+      {
+       "k": "text",
+       "text": "Volgens hem verscheurt Job zichzelf met zijn boosheid. Moet de aarde soms veranderen omdat Job dat wil?"
+      },
+      {
+       "k": "ask",
+       "q": "Wat bedoelt Bildad met zijn vraag over de aarde?",
+       "options": [
+        "Dat de orde van God niet voor Job gaat wijken",
+        "Dat Job beter kan verhuizen",
+        "Dat er een aardbeving op komst is"
+       ],
+       "answer": 0,
+       "reply": "Voor Bildad staat vast hoe de wereld werkt. Job moet zich daaraan aanpassen."
+      }
+     ]
+    },
+    {
+     "title": "Het licht gaat uit",
+     "ref": "Job 18:5-10",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Bildad zegt dat het licht van de goddeloze uitgaat. De lamp in zijn tent wordt donker."
+      },
+      {
+       "k": "text",
+       "text": "Zijn eigen plannen brengen hem ten val. Hij loopt in een net, een strik grijpt zijn hiel, en op zijn pad ligt een val verborgen."
+      }
+     ]
+    },
+    {
+     "title": "Niets blijft over",
+     "ref": "Job 18:11-21",
+     "icon": "desert",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Verschrikkingen, honger en ziekte achtervolgen zo iemand. Hij wordt uit zijn veilige tent weggerukt."
+      },
+      {
+       "k": "text",
+       "text": "Hij is als een boom met dorre wortels. Niemand denkt nog aan hem en hij heeft geen nakomelingen. Zo gaat het, zegt Bildad, met wie God niet kent."
+      },
+      {
+       "k": "ask",
+       "q": "Over wie zegt Bildad dat hij spreekt?",
+       "options": [
+        "Over een arme die God zoekt",
+        "Over iemand die God niet kent",
+        "Over zichzelf"
+       ],
+       "answer": 1,
+       "reply": "Bildad noemt Job niet, maar ziekte en het verlies van kinderen wijzen pijnlijk in zijn richting."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-job_18_volgorde",
+   "q": "Zet Bildads beelden in de volgorde van zijn toespraak",
+   "items": [
+    "De lamp gaat uit",
+    "Het net en de strik",
+    "De wortels verdorren",
+    "Zijn naam wordt vergeten"
+   ],
+   "exp": "Bildad gaat van donker naar vallen en eindigt met verdwijnen.",
+   "passage": {
+    "chapter": 18,
+    "from": 5,
+    "to": 17
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zet de woorden voor vangen op een rij. Hoeveel manieren noemt Bildad om vast te lopen?",
+   "passages": [
+    {
+     "chapter": 18,
+     "from": 5,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_18_waar",
+   "kind": "Waar of onwaar",
+   "q": "Volgens Bildad raakt de goddeloze verstrikt door zijn eigen weg.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Bildad zegt dat zijn eigen plannen en voeten hem in het net brengen (18:7-8).",
+   "passage": {
+    "chapter": 18,
+    "from": 7,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_18_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom kun je Bildads woorden niet zomaar op elke lijdende mens toepassen?",
+   "options": [
+    "Ze gaan alleen over mensen in tenten",
+    "God keurt de uitleg van de vrienden later af",
+    "Bildad zegt dat hij het zelf niet gelooft"
+   ],
+   "answer": 1,
+   "exp": "Lijden bewijst niet dat iemand God niet kent. Dat maakt het boek Job duidelijk (Job 42:7).",
+   "passage": {
+    "chapter": 18,
+    "from": 21,
+    "to": 21
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_18_licht",
+   "kind": "Meerkeuze",
+   "q": "Welk beeld gebruikt Bildad voor het einde van iemands geluk?",
+   "options": [
+    "Een schip dat vergaat",
+    "Een muur die omvalt",
+    "Een lamp die uitgaat"
+   ],
+   "answer": 2,
+   "exp": "Het licht in de tent van de goddeloze wordt donker (18:5-6).",
+   "passage": {
+    "chapter": 18,
+    "from": 5,
+    "to": 6
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-job_18_koppel",
+   "pairs": [
+    [
+     "Gedoofde lamp",
+     "het geluk houdt op"
+    ],
+    [
+     "Verborgen val",
+     "gevaar op de weg"
+    ],
+    [
+     "Dorre wortels",
+     "er groeit niets meer"
+    ]
+   ],
+   "exp": "Met deze beelden beschrijft Bildad de ondergang van de goddeloze.",
+   "passage": {
+    "chapter": 18,
+    "from": 6,
+    "to": 16
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Wat de lezer wel weet",
+   "body": "Bildad kent het begin van het verhaal niet. De lezer wel: Job wordt oprecht en vroom genoemd, en God zegt zelf dat Job zonder reden getroffen is.",
+   "passages": [
+    {
+     "book": "Job",
+     "chapter": 2,
+     "from": 3,
+     "to": 3
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Mensen zoeken bij tegenslag snel een schuldige. Hoe zou je iemand kunnen steunen zonder te oordelen over de oorzaak?"
+  }
+ ]
+}

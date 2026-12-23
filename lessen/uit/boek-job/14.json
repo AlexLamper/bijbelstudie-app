@@ -1,0 +1,27 @@
+{"title":"Als een afgehakte boom","chapter":14,"book":"Job","steps":[
+ {"t":"info","stage":"Context","title":"Kort en vol onrust","body":"Dit is het slot van Jobs antwoord. Hij kijkt nu verder dan zijn eigen ellende: hoe kwetsbaar is elk mensenleven? Hij spreekt vooral tot God.","facts":[{"icon":"people","label":"Wie spreekt","value":"Job"},{"icon":"calendar","label":"Onderwerp","value":"De korte tijd van een mens"},{"icon":"grain","label":"Beelden","value":"Bloem, schaduw, boom, water en rots"}]},
+ {"t":"mc","stage":"Context","id":"boek-job_14_context","kind":"Meerkeuze","q":"Waarover denkt Job in dit hoofdstuk vooral na?","options":["Hoe kort en kwetsbaar een mensenleven is","Hoe je een goede oogst krijgt","Waarom zijn vrienden zo ver reisden"],"answer":0,"exp":"Job begint met de mens in het algemeen: zijn leven is kort en onrustig.","passage":{"chapter":14,"from":1,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Job 14","scenes":[
+  {"title":"Bloem en schaduw","ref":"Job 14:1-6","icon":"calendar","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Een mens is als een bloem die opkomt en wordt afgesneden, of als een schaduw die voorbijgaat. God kent het getal van zijn maanden."},
+   {"k":"text","text":"Daarom vraagt Job: kijk niet zo streng naar zo'n zwak mens. Laat hem even rust, zoals een dagloner uitkijkt naar het eind van zijn werkdag."},
+   {"k":"ask","q":"Waarom vraagt Job God om de mens met rust te laten?","options":["De mens wil alles zelf regelen","Het leven van de mens is al zo kort en zwaar","De mens heeft het te druk om te bidden"],"answer":1,"reply":"Job vraagt om mildheid: een kwetsbaar mens kan niet veel dragen."}]},
+  {"title":"Hoop voor een boom","ref":"Job 14:7-12","icon":"grain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Voor een boom is er hoop. Ook al is hij omgehakt en oud, als hij water ruikt, loopt hij weer uit."},
+   {"k":"text","text":"Voor een mens ziet Job dat niet zo. Die gaat liggen en staat niet meer op, zolang de hemel er is."},
+   {"k":"ask","q":"Waarom noemt Job de boom?","options":["Om te zeggen dat bomen belangrijker zijn dan mensen","Om het verschil met een gestorven mens te laten zien","Omdat hij zelf weer wil gaan planten"],"answer":1,"reply":"De boom kan opnieuw uitlopen. Bij een mens ziet Job op dit moment geen nieuw begin."}]},
+  {"title":"Zal hij weer leven?","ref":"Job 14:13-17","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Toch komt er een wens. Kon God hem maar in het graf verbergen tot zijn toorn voorbij is, en dan weer aan hem denken."},
+   {"k":"verse","passage":{"chapter":14,"from":14,"to":15}},
+   {"k":"text","text":"Job droomt ervan dat God hem roept, omdat Hij verlangt naar wat Hij zelf gemaakt heeft. Het is een vraag en een verlangen, nog geen zekerheid."}]},
+  {"title":"Als water over steen","ref":"Job 14:18-22","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan zakt de hoop weer weg. Zelfs een berg brokkelt af en water slijt stenen uit. Zo ervaart Job dat God de hoop van een mens wegneemt."},
+   {"k":"text","text":"Een gestorven vader weet niet hoe het met zijn kinderen gaat. Job eindigt somber, met pijn en rouw."}]}]},
+ {"t":"read","stage":"Lezen","wise":"Volg de boom van omhakken tot uitlopen. Lees daarna wat Job over de mens zegt en merk het verschil.","passages":[{"chapter":14,"from":7,"to":15}]},
+ {"t":"mc","stage":"Begrip","id":"boek-job_14_boom","kind":"Meerkeuze","q":"Wat kan een omgehakte boom volgens Job?","options":["Opnieuw uitlopen als er water is","Alleen nog als brandhout dienen","Zich verplaatsen naar betere grond"],"answer":0,"exp":"Door water kan de boom weer takken krijgen (14:9).","passage":{"chapter":14,"from":7,"to":9}},
+ {"t":"mc","stage":"Begrip","id":"boek-job_14_waar","kind":"Waar of onwaar","q":"Job spreekt ook de wens uit dat God later weer aan hem zal denken.","options":["Waar","Onwaar"],"answer":0,"exp":"Midden in zijn somberheid verlangt Job ernaar dat God hem niet vergeet (14:13).","passage":{"chapter":14,"from":13,"to":13}},
+ {"t":"match","stage":"Begrip","id":"boek-job_14_koppel","pairs":[["Bloem","een kort leven"],["Boom","kan weer uitlopen"],["Water op steen","hoop die wegslijt"]],"exp":"De beelden laten zien hoe Job tussen hoop en somberheid heen en weer gaat.","passage":{"chapter":14,"from":2,"to":19}},
+ {"t":"mc","stage":"Begrip","id":"boek-job_14_denk","kind":"Denkvraag","q":"Hoe is de stemming van dit hoofdstuk het best te omschrijven?","options":["Vanaf het begin vol blijdschap","Somber, met even een sprankje verlangen","Rustig en zonder enige vraag"],"answer":1,"exp":"Job klaagt, hoopt even en zakt weer weg. Zo kan verdriet gaan.","passage":{"chapter":14,"from":13,"to":19}},
+ {"t":"info","stage":"Verdieping","title":"Gras en bloemen","body":"Vaker vergelijkt de Bijbel een mens met een bloem die snel verdwijnt. Psalm 103 zegt daarbij dat God weet hoe wij gemaakt zijn en eraan denkt dat wij stof zijn.","passages":[{"book":"Psalmen","chapter":103,"from":14,"to":16}]},
+ {"t":"reflect","stage":"Verdieping","q":"Verdriet gaat vaak op en neer: even hoop, dan weer donker. Hoe kun je naast iemand blijven staan in allebei?"}
+]}

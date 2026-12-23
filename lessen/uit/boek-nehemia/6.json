@@ -1,0 +1,32 @@
+{"title":"Valstrikken en een voltooide muur","chapter":6,"book":"Nehemia","steps":[
+ {"t":"info","stage":"Context","title":"Nu richt de aanval zich op een man","body":"De muur is bijna dicht, alleen de deuren moeten nog in de poorten. De tegenstanders proberen nu Nehemia zelf te raken.","facts":[{"icon":"people","label":"Tegenstanders","value":"Sanballat, Tobia en Gesem"},{"icon":"question","label":"Profeet","value":"Iemand die zegt namens God te spreken"}]},
+ {"t":"mc","stage":"Context","id":"boek-nehemia_6_context","kind":"Meerkeuze","q":"Hoe ver is de muur aan het begin van dit hoofdstuk?","options":["Het werk moet nog beginnen","Alleen de deuren in de poorten ontbreken nog","De muur is weer helemaal afgebroken"],"answer":1,"exp":"Er zitten geen gaten meer in de muur, maar de deuren staan er nog niet (6:1).","passage":{"chapter":6,"from":1,"to":1}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Nehemia 6","scenes":[
+  {"title":"Een uitnodiging","ref":"Nehemia 6:1-4","icon":"road","place":"Ono","visual":"map","mapPlaces":["Jeruzalem","Ono"],"beats":[
+   {"k":"text","text":"Sanballat en Gesem vragen Nehemia voor een ontmoeting in het dal van Ono, buiten Jeruzalem. Maar ze willen hem kwaad doen."},
+   {"k":"text","text":"Nehemia laat zeggen dat hij met een groot werk bezig is en niet kan komen. Waarom zou het werk moeten stilliggen?"},
+   {"k":"text","text":"Zij vragen het vier keer. Elke keer geeft hij hetzelfde antwoord."},
+   {"k":"ask","q":"Waarom gaat Nehemia niet naar de ontmoeting, volgens wat hij laat zeggen?","options":["Hij wil het werk niet laten stilliggen","Hij mag van de koning de stad niet uit"],"answer":0,"reply":"Nehemia houdt zijn aandacht bij zijn taak, ook als de vraag blijft terugkomen."}]},
+  {"title":"Een open brief","ref":"Nehemia 6:5-9","icon":"scroll","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"De vijfde keer komt er een open brief, dus anderen kunnen meelezen. Daarin staat een gerucht: Nehemia zou in opstand willen komen en koning worden."},
+   {"k":"text","text":"Nehemia antwoordt dat er niets van waar is en dat Sanballat het zelf verzint. Hij begrijpt dat ze de bouwers bang willen maken."},
+   {"k":"text","text":"Hij bidt kort om kracht: sterk mijn handen."},
+   {"k":"ask","q":"Wat zegt Nehemia over het gerucht?","options":["Het klopt voor een deel, hij geeft het toe","Het is verzonnen door Sanballat zelf"],"answer":1,"reply":"Hij spreekt de leugen duidelijk tegen en gaat verder."}]},
+  {"title":"Een gehuurde profeet","ref":"Nehemia 6:10-14","icon":"warning","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Semaja zegt dat mannen Nehemia 's nachts willen doden. Hij raadt aan samen in de tempel te schuilen, met de deuren dicht."},
+   {"k":"text","text":"Nehemia weigert te vluchten. Hij merkt dat God deze man niet heeft gestuurd: Tobia en Sanballat hebben hem betaald."},
+   {"k":"text","text":"Zij wilden dat Nehemia uit angst zou zondigen en zo een slechte naam zou krijgen. Nehemia legt ook deze zaak bij God neer."}]},
+  {"title":"De muur is af","ref":"Nehemia 6:15-19","icon":"house","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Na tweeënvijftig dagen is de muur klaar. De volken rondom schrikken, want zij merken dat dit werk van God komt."},
+   {"k":"verse","passage":{"chapter":6,"from":16,"to":16}},
+   {"k":"text","text":"Toch is niet alles rustig. Veel leiders in Juda schrijven met Tobia, die door huwelijken met hen verbonden is. Tobia blijft brieven sturen om Nehemia bang te maken."}]}]},
+ {"t":"map","stage":"Verhaallijn","title":"Weg van de muur","focus":["Jeruzalem","Ono"],"notes":{"Jeruzalem":"Hier is het werk aan de muur (6:3).","Ono":"In dit dal willen de tegenstanders afspreken (6:2)."},"tasks":[{"q":"Waar willen Sanballat en Gesem afspreken?","place":"Ono","exp":"Zij noemen het dal van Ono (6:2). Daarvoor zou Nehemia de stad moeten verlaten."},{"q":"Waar blijft Nehemia om te werken?","place":"Jeruzalem","exp":"Hij wil het werk in Jeruzalem niet laten stilliggen (6:3)."}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-nehemia_6_volgorde","q":"In welke volgorde gebeurt het?","items":["Uitnodiging naar Ono","Open brief met een gerucht","Semaja raadt aan te schuilen","De muur is klaar"],"exp":"Eerst een lokkende vraag, dan laster en bangmakerij. Toch komt de muur af.","passage":{"chapter":6,"from":1,"to":15}},
+ {"t":"read","stage":"Lezen","wise":"Let op woorden over bang maken. Hoe vaak keert dat terug, en wat doet Nehemia ermee?","passages":[{"chapter":6,"from":5,"to":16}]},
+ {"t":"mc","stage":"Begrip","id":"boek-nehemia_6_semaja","kind":"Wie is het?","q":"Wie is door Tobia en Sanballat betaald om Nehemia bang te maken?","options":["Hanani","Gesem","Semaja"],"answer":2,"exp":"Semaja spreekt alsof God hem stuurt, maar hij is gehuurd (6:12).","passage":{"chapter":6,"from":10,"to":12}},
+ {"t":"mc","stage":"Begrip","id":"boek-nehemia_6_volken","kind":"Meerkeuze","q":"Waarom schrikken de volken als de muur klaar is?","options":["Nehemia heeft een groot leger verzameld","Zij merken dat dit werk van God komt","De koning heeft hun land afgepakt"],"answer":1,"exp":"Zij zien dat het werk met hulp van God is gedaan (6:16).","passage":{"chapter":6,"from":16,"to":16}},
+ {"t":"match","stage":"Begrip","id":"boek-nehemia_6_koppel","pairs":[["De ontmoeting in Ono","bedoeld om kwaad te doen"],["De open brief","vol beschuldigingen"],["De voltooide muur","maakt de volken bang"]],"exp":"Zie vers 2, vers 6-7 en vers 16.","passage":{"chapter":6,"from":2,"to":16}},
+ {"t":"mc","stage":"Begrip","id":"boek-nehemia_6_denk","kind":"Denkvraag","q":"Wat hebben de drie pogingen van de tegenstanders gemeen?","options":["Ze willen Nehemia van zijn werk en zijn goede naam beroven","Ze willen Nehemia helpen om de muur sneller af te krijgen","Ze willen dat de koning zelf naar Jeruzalem komt"],"answer":0,"exp":"De uitnodiging, de brief en de valse raad moeten het werk stoppen of Nehemia beschadigen (6:2, 9, 13).","passage":{"chapter":6,"from":9,"to":13}},
+ {"t":"info","stage":"Verdieping","title":"Waarom niet de tempel in?","body":"Nehemia is geen priester. Volgens de wet mochten alleen de priesters dienst doen in het heilige deel van het heiligdom. Semaja's raad klinkt vroom en veilig, maar zou Nehemia juist tot iets verkeerds brengen.","passages":[{"book":"Numeri","chapter":18,"from":7,"to":7}]},
+ {"t":"reflect","stage":"Verdieping","q":"Niet elk advies dat vroom of veilig klinkt, is goed. Hoe probeer jij te onderscheiden wat je moet volgen?"}
+]}

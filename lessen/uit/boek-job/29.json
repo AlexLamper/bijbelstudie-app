@@ -1,0 +1,287 @@
+{
+ "title": "Heimwee naar vroeger",
+ "chapter": 29,
+ "book": "Job",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Job kijkt terug",
+   "body": "Job is zijn bezit, zijn kinderen en zijn gezondheid kwijt. Zijn vrienden zoeken de oorzaak in zijn zonde. Nu spreekt Job verder en denkt hij aan de tijd voor de rampen.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Wie spreekt",
+     "value": "Job"
+    },
+    {
+     "icon": "calendar",
+     "label": "Waarover",
+     "value": "Zijn leven van vroeger"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-job_29_context",
+   "kind": "Meerkeuze",
+   "q": "Over welke tijd spreekt Job in dit hoofdstuk?",
+   "options": [
+    "Over de tijd na zijn herstel",
+    "Over de tijd voor de rampen",
+    "Over de tijd van zijn voorouders"
+   ],
+   "answer": 1,
+   "exp": "Job wenst dat het weer is als in de maanden van vroeger (29:2).",
+   "passage": {
+    "chapter": 29,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Job 29",
+   "scenes": [
+    {
+     "title": "Toen God dichtbij was",
+     "ref": "Job 29:1-6",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Job verlangt terug naar de tijd dat God hem bewaarde. Het was alsof Gods lamp boven zijn hoofd scheen, ook als het donker was."
+      },
+      {
+       "k": "text",
+       "text": "Zijn kinderen waren om hem heen en hij had overvloed. Het beeld van boter en olie laat zien hoe goed hij het had."
+      },
+      {
+       "k": "ask",
+       "q": "Wat mist Job volgens deze verzen het eerst?",
+       "options": [
+        "De nabijheid van God",
+        "Een groter huis in de stad",
+        "De raad van zijn drie vrienden"
+       ],
+       "answer": 0,
+       "reply": "Zijn terugblik begint bij God die hem bewaarde en bij hem was."
+      }
+     ]
+    },
+    {
+     "title": "Een man met aanzien",
+     "ref": "Job 29:7-11",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Bij de stadspoort had Job een eigen zitplaats. Daar kwamen mensen samen om zaken te bespreken."
+      },
+      {
+       "k": "text",
+       "text": "Jongeren gingen opzij en oude mannen stonden op. Zelfs leiders zwegen als hij er was."
+      }
+     ]
+    },
+    {
+     "title": "Helper van zwakke mensen",
+     "ref": "Job 29:12-17",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Job vertelt waarom men goed over hem sprak. Hij hielp de arme die om hulp riep, de wees en de weduwe."
+      },
+      {
+       "k": "text",
+       "text": "Hij was als ogen voor een blinde en als voeten voor iemand die niet goed kon lopen. Ook zocht hij de zaak van een onbekende goed uit."
+      },
+      {
+       "k": "text",
+       "text": "Wie onrecht deed, pakte hij zijn buit weer af."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe gebruikte Job zijn aanzien?",
+       "options": [
+        "Om zichzelf nog rijker te maken",
+        "Om mensen zonder helper te beschermen",
+        "Om zijn vrienden voorrang te geven"
+       ],
+       "answer": 1,
+       "reply": "Armen, wezen en weduwen konden op hem rekenen."
+      }
+     ]
+    },
+    {
+     "title": "Woorden als regen",
+     "ref": "Job 29:18-25",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Job verwachtte een lang leven en een rustig einde in zijn eigen huis. Hij voelde zich als een boom met wortels bij het water."
+      },
+      {
+       "k": "text",
+       "text": "Mensen wachtten op zijn raad, zoals een droog land op regen wacht. Hij leidde hen en troostte wie verdriet had."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 29,
+        "from": 23,
+        "to": 23
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-job_29_volgorde",
+   "q": "In welke volgorde haalt Job zijn herinneringen op?",
+   "items": [
+    "God bewaarde hem",
+    "Mensen stonden voor hem op",
+    "Hij hielp armen en wezen",
+    "Men wachtte op zijn raad"
+   ],
+   "exp": "Eerst God (2-6), dan zijn aanzien (7-11), zijn hulp (12-17) en zijn raad (21-25).",
+   "passage": {
+    "chapter": 29,
+    "from": 2,
+    "to": 25
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Tel hoeveel soorten mensen in nood Job noemt. Welk beeld vind je het sterkst?",
+   "passages": [
+    {
+     "chapter": 29,
+     "from": 12,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-job_29_koppel",
+   "pairs": [
+    [
+     "De blinde",
+     "kreeg in Job zijn ogen"
+    ],
+    [
+     "De behoeftige",
+     "vond in Job een vader"
+    ],
+    [
+     "De man die onrecht doet",
+     "moest zijn buit loslaten"
+    ]
+   ],
+   "exp": "Job zegt dit in 29:15-17.",
+   "passage": {
+    "chapter": 29,
+    "from": 15,
+    "to": 17
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_29_regen",
+   "kind": "Meerkeuze",
+   "q": "Wat bedoelt Job als hij zegt dat men op hem wachtte als op regen?",
+   "options": [
+    "Mensen verlangden naar zijn woorden",
+    "Mensen vroegen hem om water voor hun land",
+    "Mensen dachten dat hij het weer kon sturen"
+   ],
+   "answer": 0,
+   "exp": "Zijn raad deed mensen goed, zoals regen goed doet aan droge grond (29:21-23).",
+   "passage": {
+    "chapter": 29,
+    "from": 21,
+    "to": 23
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_29_tf",
+   "kind": "Waar of onwaar",
+   "q": "Job had verwacht dat het goede leven zou blijven.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Hij dacht veel dagen te krijgen en in zijn eigen nest te sterven (29:18).",
+   "passage": {
+    "chapter": 29,
+    "from": 18,
+    "to": 18
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_29_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom vertelt Job zo uitgebreid over zijn hulp aan anderen?",
+   "options": [
+    "Hij wil dat zijn vrienden hem terugbetalen",
+    "Hij wil laten zien dat hij niet als een slecht mens heeft geleefd",
+    "Hij wil opnieuw als rechter gekozen worden"
+   ],
+   "answer": 1,
+   "exp": "Zijn vrienden zoeken de oorzaak van zijn lijden in zijn zonde. Job houdt vol dat hij recht deed (29:14).",
+   "passage": {
+    "chapter": 29,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "De poort van de stad",
+   "body": "In die tijd was de poort meer dan een ingang. Het was de plek waar men elkaar trof en waar over zaken en ruzies werd beslist.",
+   "facts": [
+    {
+     "icon": "road",
+     "label": "Plek",
+     "value": "Iedereen kwam er langs"
+    },
+    {
+     "icon": "people",
+     "label": "Gebruik",
+     "value": "Oudsten spraken er recht"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Job denkt met verlangen aan vroeger. Welke goede tijd uit jouw leven mis je weleens, en wat maakte die goed?"
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "title": "Elifaz beschuldigt Job",
+ "chapter": 22,
+ "book": "Job",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "De derde ronde begint",
+   "body": "Elifaz spreekt voor de derde keer. Eerder was hij nog voorzichtig. Nu noemt hij harde beschuldigingen.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Wie spreekt",
+     "value": "Elifaz uit Theman"
+    },
+    {
+     "icon": "warning",
+     "label": "Zijn mening",
+     "value": "Job lijdt omdat hij veel kwaad heeft gedaan. Dat is niet bewezen."
+    },
+    {
+     "icon": "book",
+     "label": "Het slot van het boek",
+     "value": "God zegt tegen Elifaz dat de vrienden niet juist over Hem spraken (42:7)."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-job_22_context",
+   "kind": "Wie is het?",
+   "q": "Wie is er in dit hoofdstuk aan het woord?",
+   "options": [
+    "Job",
+    "Elihu",
+    "Elifaz"
+   ],
+   "answer": 2,
+   "exp": "Vers 1 noemt Elifaz. Zijn woorden zijn de kijk van een vriend, niet het oordeel van God.",
+   "passage": {
+    "chapter": 22,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Job 22",
+   "scenes": [
+    {
+     "title": "Wat heeft God eraan?",
+     "ref": "Job 22:1-4",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Elifaz vraagt of God er voordeel van heeft als een mens goed leeft. Zijn antwoord is eigenlijk: nee, God heeft niets van ons nodig."
+      },
+      {
+       "k": "text",
+       "text": "Dan, redeneert hij, straft God Job vast niet omdat Job zo eerbiedig is. Er moet iets anders zijn."
+      }
+     ]
+    },
+    {
+     "title": "De aanklacht",
+     "ref": "Job 22:5-11",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu wordt Elifaz heel concreet. Job zou mensen hun kleren hebben afgenomen als onderpand. Dat is iets dat je houdt tot een schuld betaald is."
+      },
+      {
+       "k": "text",
+       "text": "Ook zou hij dorstigen geen water en hongerigen geen brood hebben gegeven, en weduwen en wezen slecht hebben behandeld. Daarom zit hij nu in het nauw."
+      },
+      {
+       "k": "ask",
+       "q": "Waar beschuldigt Elifaz Job van?",
+       "options": [
+        "Van hard zijn voor arme en zwakke mensen",
+        "Van het aanbidden van andere goden",
+        "Van liegen tegen zijn vrienden"
+       ],
+       "answer": 0,
+       "reply": "Elifaz noemt geen bewijs. Hij redeneert terug: zo veel ellende, dus veel schuld."
+      }
+     ]
+    },
+    {
+     "title": "God ziet het wel",
+     "ref": "Job 22:12-20",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God woont hoog, boven de sterren. Elifaz beweert dat Job denkt dat God daarom door de wolken niets ziet."
+      },
+      {
+       "k": "text",
+       "text": "Hij waarschuwt: loop niet op het oude pad van slechte mensen. Zij stuurden God weg en werden door een vloed getroffen."
+      }
+     ]
+    },
+    {
+     "title": "Keer terug",
+     "ref": "Job 22:21-30",
+     "icon": "pray",
+     "place": "Ophir",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Elifaz eindigt met een oproep: maak vrede met God, neem Zijn onderwijs ter harte en doe het onrecht weg uit je huis."
+      },
+      {
+       "k": "text",
+       "text": "Dan, belooft hij, wordt de Almachtige Jobs kostbaarste schat, meer waard dan goud uit Ofir. God zal zijn gebed horen en er zal licht zijn op zijn weg."
+      },
+      {
+       "k": "ask",
+       "q": "Wat moet Job volgens Elifaz doen?",
+       "options": [
+        "Naar een ander land verhuizen",
+        "Terugkeren tot God en het onrecht wegdoen",
+        "Wachten tot zijn vrienden voor hem bidden"
+       ],
+       "answer": 1,
+       "reply": "De oproep klinkt mooi. Maar Elifaz gaat ervan uit dat Job groot onrecht heeft gedaan."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-job_22_volgorde",
+   "q": "Zet de stappen van Elifaz in de goede volgorde",
+   "items": [
+    "Hij vraagt wat God aan een mens heeft",
+    "Hij noemt allerlei misdaden van Job",
+    "Hij wijst op het lot van slechte mensen",
+    "Hij roept Job op om terug te keren"
+   ],
+   "exp": "De lijn loopt van vraag (2) naar aanklacht (5-9), waarschuwing (15-16) en oproep (21-23).",
+   "passage": {
+    "chapter": 22,
+    "from": 2,
+    "to": 30
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk welke zinnen op zichzelf goed klinken, en waarom ze toch niet bij Job passen.",
+   "passages": [
+    {
+     "chapter": 22,
+     "from": 5,
+     "to": 9
+    },
+    {
+     "chapter": 22,
+     "from": 21,
+     "to": 28
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_22_waar",
+   "kind": "Waar of onwaar",
+   "q": "Elifaz laat in zijn toespraak getuigen aan het woord die Jobs misdaden hebben gezien.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij noemt misdaden, maar brengt er geen bewijs of getuigen voor.",
+   "passage": {
+    "chapter": 22,
+    "from": 5,
+    "to": 9
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_22_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom helpt de mooie oproep van Elifaz Job niet?",
+   "options": [
+    "Omdat bidden volgens Elifaz geen zin heeft",
+    "Omdat ze ervan uitgaat dat Job groot kwaad deed",
+    "Omdat Elifaz alleen over goud wil praten"
+   ],
+   "answer": 1,
+   "exp": "Goede raad past niet als het verwijt erachter niet klopt.",
+   "passage": {
+    "chapter": 22,
+    "from": 21,
+    "to": 23
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_22_oproep2",
+   "kind": "Meerkeuze",
+   "q": "Wat belooft Elifaz als Job terugkeert tot God?",
+   "options": [
+    "Dat zijn vrienden voortaan zullen zwijgen",
+    "Dat God zijn gebed zal horen",
+    "Dat hij nooit meer hoeft te bidden"
+   ],
+   "answer": 1,
+   "exp": "Elifaz zegt dat Job zal bidden en dat God hem zal verhoren.",
+   "passage": {
+    "chapter": 22,
+    "from": 23,
+    "to": 27
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-job_22_koppel",
+   "pairs": [
+    [
+     "Hongerigen",
+     "zouden geen brood gekregen hebben"
+    ],
+    [
+     "De sterren",
+     "laten zien hoe hoog God woont"
+    ],
+    [
+     "Goud uit Ofir",
+     "minder kostbaar dan de Almachtige"
+    ]
+   ],
+   "exp": "Zie de aanklacht (7), de hoogte van God (12) en de schat (24-25).",
+   "passage": {
+    "chapter": 22,
+    "from": 7,
+    "to": 25
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Wat Job zelf zegt",
+   "body": "Later in het boek vertelt Job juist dat hij armen, wezen en weduwen hielp. Hij zegt zelfs dat hij ogen was voor wie blind was. Dat staat lijnrecht tegenover de aanklacht van Elifaz.",
+   "passages": [
+    {
+     "book": "Job",
+     "chapter": 29,
+     "from": 12,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Goede woorden kunnen toch pijn doen. Wat heb je nodig om te weten voordat je iemand raad geeft?"
+  }
+ ]
+}

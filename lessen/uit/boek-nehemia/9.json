@@ -1,0 +1,340 @@
+{
+ "title": "Een lang gebed van schuld",
+ "chapter": 9,
+ "book": "Nehemia",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Van feest naar inkeer",
+   "body": "Kort na het feest komt het volk weer samen. Nu is de toon anders: ze willen eerlijk zeggen wat er mis is gegaan.",
+   "facts": [
+    {
+     "icon": "pray",
+     "label": "Schuld belijden",
+     "value": "Hardop toegeven wat je verkeerd hebt gedaan"
+    },
+    {
+     "icon": "water",
+     "label": "Vasten en rouwkleding",
+     "value": "Niet eten en ruwe zakken dragen, als teken van verdriet"
+    },
+    {
+     "icon": "scroll",
+     "label": "Het gebed",
+     "value": "Het vertelt de geschiedenis van Israël, van Abraham tot nu"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-nehemia_9_context",
+   "kind": "Meerkeuze",
+   "q": "Wat betekent schuld belijden?",
+   "options": [
+    "Eerlijk toegeven wat je verkeerd hebt gedaan",
+    "Een ander de schuld geven van je problemen",
+    "Een geldschuld in termijnen afbetalen"
+   ],
+   "answer": 0,
+   "exp": "Belijden is eerlijk zeggen wat er fout ging. Dat doet het volk hier voor God.",
+   "passage": {
+    "chapter": 9,
+    "from": 2,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Nehemia 9",
+   "scenes": [
+    {
+     "title": "Samen voor God",
+     "ref": "Nehemia 9:1-5",
+     "icon": "crowd",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het volk komt vastend en in rouwkleding bij elkaar. Ze staan op en belijden hun zonden en die van hun voorouders."
+      },
+      {
+       "k": "text",
+       "text": "Ze luisteren een deel van de dag naar de wet en een even groot deel belijden en aanbidden ze."
+      },
+      {
+       "k": "text",
+       "text": "Dan roepen de Levieten: sta op en prijs de HEER, uw God."
+      }
+     ]
+    },
+    {
+     "title": "God begint",
+     "ref": "Nehemia 9:6-15",
+     "icon": "star",
+     "place": "Berg Sinaï",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het gebed begint bij God zelf. Hij alleen is de HEER en Hij heeft hemel en aarde gemaakt."
+      },
+      {
+       "k": "text",
+       "text": "Hij koos Abraham en beloofde hem het land. Hij bevrijdde het volk uit Egypte en maakte een weg door de zee."
+      },
+      {
+       "k": "text",
+       "text": "Op de berg Sinaï gaf Hij goede wetten. Onderweg gaf Hij brood uit de hemel en water uit de rots."
+      },
+      {
+       "k": "ask",
+       "q": "Waarmee begint dit gebed?",
+       "options": [
+        "Met een klacht over de vijanden",
+        "Met wat God gedaan en gegeven heeft"
+       ],
+       "answer": 1,
+       "reply": "Eerst kijkt het gebed naar God. Daardoor valt straks op hoe ondankbaar het volk was."
+      }
+     ]
+    },
+    {
+     "title": "Koppig, en toch niet verlaten",
+     "ref": "Nehemia 9:16-25",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Maar de voorouders waren trots en koppig. Ze luisterden niet en wilden zelfs terug naar de slavernij. Ze maakten ook een gegoten kalf als god."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 9,
+        "from": 17,
+        "to": 17
+       }
+      },
+      {
+       "k": "text",
+       "text": "God liet hen niet alleen. Veertig jaar zorgde Hij voor hen in de woestijn, en daarna gaf Hij hun een rijk land."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe reageert God op de koppigheid van het volk?",
+       "options": [
+        "Hij blijft voor hen zorgen, omdat Hij genadig is",
+        "Hij stuurt hen voorgoed terug naar Egypte"
+       ],
+       "answer": 0,
+       "reply": "Zijn geduld is groter dan hun ontrouw. Dat is de rode draad van het gebed."
+      }
+     ]
+    },
+    {
+     "title": "Steeds hetzelfde patroon",
+     "ref": "Nehemia 9:26-31",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "In het land ging het opnieuw mis. Het volk zette Gods wet opzij en doodde profeten die hen waarschuwden."
+      },
+      {
+       "k": "text",
+       "text": "Dan kwamen ze in de macht van vijanden. Riepen ze tot God, dan gaf Hij redders. Kregen ze rust, dan begon het kwaad weer."
+      },
+      {
+       "k": "text",
+       "text": "Toch maakte God hen niet helemaal kapot, want Hij is genadig en barmhartig."
+      }
+     ]
+    },
+    {
+     "title": "En nu",
+     "ref": "Nehemia 9:32-38",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu vragen zij God om hun ellende niet klein te vinden. Ze zeggen erbij: U bent rechtvaardig, wij hebben verkeerd gedaan."
+      },
+      {
+       "k": "text",
+       "text": "Ze wonen in het land van hun vaderen, maar ze zijn er knechten. De opbrengst gaat naar vreemde koningen."
+      },
+      {
+       "k": "text",
+       "text": "Daarom maken ze een vaste afspraak met God. Die schrijven ze op, en de leiders zetten er hun zegel onder."
+      },
+      {
+       "k": "ask",
+       "q": "Wie krijgt in dit gebed de schuld van de ellende?",
+       "options": [
+        "God, omdat Hij Zijn volk vergeten is",
+        "Het volk zelf, met zijn leiders en voorouders"
+       ],
+       "answer": 1,
+       "reply": "Ze maken geen verwijten aan God. Ze noemen Hem rechtvaardig en kijken naar zichzelf."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-nehemia_9_volgorde",
+   "q": "Zet de stappen van het gebed in de goede volgorde.",
+   "items": [
+    "God maakt de wereld en kiest Abraham",
+    "God bevrijdt het volk en geeft Zijn wetten",
+    "Het volk is koppig, maar God blijft trouw",
+    "Het volk vraagt om hulp en maakt een afspraak"
+   ],
+   "exp": "Het gebed loopt door de geschiedenis heen en eindigt in het heden.",
+   "passage": {
+    "chapter": 9,
+    "from": 6,
+    "to": 38
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op de wisseling tussen 'Gij' of 'U' en 'zij'. Wat doet God telkens, en wat doet het volk?",
+   "passages": [
+    {
+     "chapter": 9,
+     "from": 16,
+     "to": 31
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-nehemia_9_nu",
+   "kind": "Meerkeuze",
+   "q": "Waarom is het volk nu in grote nood, al woont het in eigen land?",
+   "options": [
+    "Ze zijn knechten en de opbrengst gaat naar vreemde koningen",
+    "De muur is opnieuw door vijanden afgebroken",
+    "Er valt geen regen en er groeit niets"
+   ],
+   "answer": 0,
+   "exp": "Het land geeft vrucht, maar vreemde koningen profiteren ervan en heersen over hen.",
+   "passage": {
+    "chapter": 9,
+    "from": 36,
+    "to": 37
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-nehemia_9_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom vertelt het gebed eerst zoveel over Gods goedheid?",
+   "options": [
+    "Om te laten zien dat het volk geen schuld heeft",
+    "Om te bewijzen dat Israël beter is dan andere volken",
+    "Om Zijn trouw naast de ontrouw van het volk te zetten"
+   ],
+   "answer": 2,
+   "exp": "Door Gods goedheid ziet het volk zijn eigen fouten helder, en ook waarom het nog hoop heeft.",
+   "passage": {
+    "chapter": 9,
+    "from": 31,
+    "to": 33
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-nehemia_9_redders",
+   "kind": "Meerkeuze",
+   "q": "Wat gebeurde er als het volk in nood tot God riep?",
+   "options": [
+    "Hij wachtte tot ze zichzelf hadden gered",
+    "Hij gaf redders die hen van vijanden bevrijdden",
+    "Hij stuurde hen terug naar de woestijn"
+   ],
+   "answer": 1,
+   "exp": "God hoorde hen en gaf redders, telkens weer.",
+   "passage": {
+    "chapter": 9,
+    "from": 27,
+    "to": 28
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-nehemia_9_koppel",
+   "pairs": [
+    [
+     "Honger onderweg",
+     "Brood uit de hemel"
+    ],
+    [
+     "Dorst onderweg",
+     "Water uit de rots"
+    ],
+    [
+     "De weg in het donker",
+     "Een zuil van vuur"
+    ]
+   ],
+   "exp": "God gaf in de woestijn wat het volk nodig had.",
+   "passage": {
+    "chapter": 9,
+    "from": 12,
+    "to": 15
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een bekende omschrijving van God",
+   "body": "Genadig, barmhartig en geduldig: zo noemde de HEER zich al bij Mozes. Het gebed houdt zich daaraan vast, juist nu het volk niets goeds kan aanvoeren.",
+   "passages": [
+    {
+     "book": "Exodus",
+     "chapter": 34,
+     "from": 6,
+     "to": 7
+    }
+   ]
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Brood uit de hemel",
+   "body": "Het gebed noemt het brood dat God uit de hemel gaf. Jezus komt daar later op terug. Hij noemt zichzelf het Brood des levens, dat van de Vader komt.",
+   "passages": [
+    {
+     "book": "Johannes",
+     "chapter": 6,
+     "from": 31,
+     "to": 35
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Als jij jouw eigen levensverhaal als een gebed zou vertellen, welk goed moment zou je dan als eerste noemen?"
+  }
+ ]
+}

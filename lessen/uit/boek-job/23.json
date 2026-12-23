@@ -1,0 +1,281 @@
+{
+ "title": "Waar kan ik God vinden?",
+ "chapter": 23,
+ "book": "Job",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Job zoekt God",
+   "body": "Elifaz riep Job op om vrede met God te sluiten. Job verlangt juist naar God. Hij wil zijn zaak aan Hem voorleggen, als in een rechtszaak.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Wie spreekt",
+     "value": "Job"
+    },
+    {
+     "icon": "search",
+     "label": "Zijn verlangen",
+     "value": "God vinden en met Hem spreken"
+    },
+    {
+     "icon": "scroll",
+     "label": "Beeldtaal",
+     "value": "Job praat als iemand die voor een rechter wil staan"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-job_23_context",
+   "kind": "Meerkeuze",
+   "q": "Wat voor beeld gebruikt Job om over God te spreken?",
+   "options": [
+    "Een rechtszaak, met God als rechter",
+    "Een wedstrijd, met God als tegenstander",
+    "Een oogst, met God als landheer"
+   ],
+   "answer": 0,
+   "exp": "Job wil zijn zaak uitleggen aan God en Zijn antwoord horen.",
+   "passage": {
+    "chapter": 23,
+    "from": 3,
+    "to": 5
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Job 23",
+   "scenes": [
+    {
+     "title": "Mijn zaak uitleggen",
+     "ref": "Job 23:1-7",
+     "icon": "scroll",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ook vandaag klaagt Job bitter. Wist hij maar waar hij God kon vinden. Dan zou hij naar Zijn troon gaan en alles uitleggen."
+      },
+      {
+       "k": "text",
+       "text": "Zou God hem dan overweldigen met Zijn macht? Job denkt van niet. Hij verwacht dat God naar hem zou luisteren."
+      },
+      {
+       "k": "ask",
+       "q": "Wat verwacht Job als hij voor God zou staan?",
+       "options": [
+        "Dat God hem meteen wegstuurt",
+        "Dat God aandacht voor hem heeft",
+        "Dat God niets te zeggen heeft"
+       ],
+       "answer": 1,
+       "reply": "Ondanks zijn klacht gelooft Job dat God een eerlijke rechter is die hem hoort."
+      }
+     ]
+    },
+    {
+     "title": "Nergens te zien",
+     "ref": "Job 23:8-9",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Job zoekt in alle richtingen: voor zich, achter zich, links en rechts. Nergens kan hij God zien."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 23,
+        "from": 8,
+        "to": 9
+       }
+      }
+     ]
+    },
+    {
+     "title": "Als goud",
+     "ref": "Job 23:10-12",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Toch weet God welke weg Job gaat. Als God hem test, zal hij eruit komen als goud. Goud wordt in vuur gezuiverd en blijft over."
+      },
+      {
+       "k": "text",
+       "text": "Job zegt dat hij Gods weg is blijven volgen en Zijn geboden en woorden heeft bewaard."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom noemt Job het goud?",
+       "options": [
+        "Hij wil zijn verloren rijkdom terug",
+        "Hij verwacht dat een test zal laten zien dat hij echt is",
+        "Hij wil een geschenk aan God geven"
+       ],
+       "answer": 1,
+       "reply": "Vuur haalt bij goud het onzuivere weg. Zo verwacht Job dat hij de proef doorstaat."
+      }
+     ]
+    },
+    {
+     "title": "Ook bang",
+     "ref": "Job 23:13-17",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Maar niemand kan God tegenhouden. Wat Hij wil, doet Hij. Ook wat Hij over Job besloten heeft, voert Hij uit."
+      },
+      {
+       "k": "text",
+       "text": "Daarom schrikt Job als hij aan God denkt. Zijn hart wordt week. Verlangen en angst staan hier naast elkaar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-job_23_volgorde",
+   "q": "Zet de gedachten van Job in de goede volgorde",
+   "items": [
+    "Hij wil zijn zaak aan God voorleggen",
+    "Hij zoekt overal en ziet God niet",
+    "Hij vertrouwt dat God zijn weg kent",
+    "Hij schrikt van Gods grote macht"
+   ],
+   "exp": "Verlangen (3-5), zoeken (8-9), vertrouwen (10) en angst (15).",
+   "passage": {
+    "chapter": 23,
+    "from": 1,
+    "to": 17
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zet in gedachten een streepje bij elke zin die verlangen laat zien, en een kruisje bij elke zin die angst laat zien.",
+   "passages": [
+    {
+     "chapter": 23,
+     "from": 3,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_23_zoeken",
+   "kind": "Meerkeuze",
+   "q": "Wat is volgens dit hoofdstuk Jobs grote probleem?",
+   "options": [
+    "Hij wil God niet meer spreken",
+    "Hij weet niet meer wat Gods geboden zijn",
+    "Hij wil met God spreken maar kan Hem niet vinden"
+   ],
+   "answer": 2,
+   "exp": "Job zoekt God in alle richtingen en ziet Hem niet.",
+   "passage": {
+    "chapter": 23,
+    "from": 8,
+    "to": 9
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_23_denk",
+   "kind": "Denkvraag",
+   "q": "Hoe kun je Jobs houding tegenover God het best omschrijven?",
+   "options": [
+    "Hij vertrouwt en is tegelijk bang",
+    "Hij is alleen maar boos en gelooft niets meer",
+    "Hij is volkomen rustig en heeft geen vragen"
+   ],
+   "answer": 0,
+   "exp": "Job zegt dat God zijn weg kent (10) en ook dat hij voor God schrikt (15).",
+   "passage": {
+    "chapter": 23,
+    "from": 10,
+    "to": 16
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_23_geboden2",
+   "kind": "Meerkeuze",
+   "q": "Wat zegt Job over hoe hij geleefd heeft?",
+   "options": [
+    "Hij is Gods weg blijven volgen",
+    "Hij is al lang geleden van God afgedwaald",
+    "Hij heeft nooit van Gods geboden gehoord"
+   ],
+   "answer": 0,
+   "exp": "Job zegt dat hij niet is afgeweken en Gods woorden heeft bewaard.",
+   "passage": {
+    "chapter": 23,
+    "from": 11,
+    "to": 12
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-job_23_koppel",
+   "pairs": [
+    [
+     "De troon",
+     "waar Job zijn zaak wil brengen"
+    ],
+    [
+     "Goud",
+     "beeld voor wie de test doorstaat"
+    ],
+    [
+     "Gods geboden",
+     "door Job niet losgelaten"
+    ]
+   ],
+   "exp": "Zie vers 3, vers 10 en vers 12.",
+   "passage": {
+    "chapter": 23,
+    "from": 3,
+    "to": 12
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "God antwoordt later",
+   "body": "Job vraagt om een gesprek met God. Dat komt er, aan het eind van het boek. God spreekt dan uit een storm. Hij stelt vooral vragen aan Job, en legt niet uit waarom Job moest lijden.",
+   "passages": [
+    {
+     "book": "Job",
+     "chapter": 38,
+     "from": 1,
+     "to": 4
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Stel dat jij God één vraag mocht voorleggen. Welke zou dat zijn?"
+  }
+ ]
+}

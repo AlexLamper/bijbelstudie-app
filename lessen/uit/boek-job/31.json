@@ -1,0 +1,27 @@
+{"title":"Jobs eed van onschuld","chapter":31,"book":"Job","steps":[
+{"t":"info","stage":"Context","title":"Een laatste verdediging","body":"Dit is het slot van Jobs woorden. Hij zweert dat hij eerlijk heeft geleefd. Steeds zegt hij: als ik dit kwaad deed, dan mag mij straf treffen.","facts":[{"icon":"scroll","label":"Vorm","value":"Een eed: een plechtige belofte dat iets waar is"},{"icon":"people","label":"Wie spreekt","value":"Job"}]},
+{"t":"mc","stage":"Context","id":"boek-job_31_context","kind":"Meerkeuze","q":"Wat doet Job met zijn eed?","options":["Hij bekent een lange lijst zonden","Hij houdt plechtig vol dat hij onschuldig is","Hij belooft voortaan beter te leven"],"answer":1,"exp":"Job wil gewogen worden, zodat God zijn oprechtheid ziet (31:6).","passage":{"chapter":31,"from":5,"to":6}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Job 31","scenes":[
+{"title":"Van oog tot daad","ref":"Job 31:1-12","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"Job begint bij zijn ogen: hij sprak met zichzelf af niet begerig naar een meisje te kijken. God ziet al zijn stappen."},
+{"k":"text","text":"Ook bedrog en overspel wijst hij af. Overspel is vreemdgaan binnen een huwelijk. Hij noemt dat een vuur dat alles verteert."},
+{"k":"ask","q":"Waar begint trouw volgens Job al?","options":["Bij hoe je kijkt en wat je begeert","Pas bij wat anderen van je te weten komen","Alleen bij wat voor de rechter komt"],"answer":0,"reply":"Job kijkt naar zijn ogen en zijn hart, niet alleen naar zijn daden."}]},
+{"title":"Recht voor wie minder heeft","ref":"Job 31:13-23","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"Had een knecht of dienstmeisje een klacht tegen hem, dan nam Job die serieus. Dezelfde God heeft hen en hem gemaakt."},
+{"k":"text","text":"Hij deelde zijn eten met de wees en gaf kleding aan wie niets had. Hij misbruikte zijn invloed niet."},
+{"k":"ask","q":"Waarom hoorde Job ook zijn knechten aan?","options":["Omdat zij hem anders zouden verlaten","Omdat dezelfde God hen en hem had gemaakt","Omdat zijn vrienden dat van hem vroegen"],"answer":1,"reply":"Voor God is de knecht net zo goed zijn schepsel als de heer."}]},
+{"title":"Het hart en de vijand","ref":"Job 31:24-34","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"Job vertrouwde niet op zijn goud. Hij vereerde ook de zon en de maan niet. Dat zou ontrouw aan God zijn."},
+{"k":"text","text":"Hij was niet blij als het slecht ging met wie hem haatte. Zijn deur stond open voor reizigers. Hij verborg zijn fouten niet uit angst voor mensen."}]},
+{"title":"Laat God antwoorden","ref":"Job 31:35-40","icon":"scroll","place":null,"visual":"none","beats":[
+{"k":"text","text":"Job wil gehoord worden. Laat de Almachtige antwoorden, en laat zijn tegenpartij de aanklacht opschrijven."},
+{"k":"text","text":"Zo'n geschrift zou hij openlijk dragen, als een kroon. Ook zijn land heeft hij niet oneerlijk gebruikt. Dan eindigen Jobs woorden."},
+{"k":"verse","passage":{"chapter":31,"from":35,"to":37}}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-job_31_volgorde","q":"Zet de delen van Jobs eed in de goede volgorde","items":["Zijn ogen en zijn huwelijk","Knechten, armen en wezen","Goud, zon, maan en vijanden","De wens dat God antwoordt"],"exp":"Van het persoonlijke (1-12) naar anderen (13-23), naar wat hij vereert (24-34) en zijn wens (35-37).","passage":{"chapter":31,"from":1,"to":37}},
+{"t":"read","stage":"Lezen","wise":"Zet bij elk 'zo ik' of 'als ik' in gedachten een vinkje. Over welke terreinen van het leven gaat het?","passages":[{"chapter":31,"from":13,"to":28}]},
+{"t":"mc","stage":"Begrip","id":"boek-job_31_goud","kind":"Meerkeuze","q":"Wat wijst Job af als het om zijn goud gaat?","options":["Dat hij er zijn vertrouwen op zet","Dat hij ooit goud in huis heeft","Dat hij met goud handel drijft"],"answer":0,"exp":"Het gaat niet om bezit op zich, maar om waarop hij vertrouwt (31:24-25).","passage":{"chapter":31,"from":24,"to":25}},
+{"t":"match","stage":"Begrip","id":"boek-job_31_koppel","pairs":[["De wees","at mee van Jobs brood"],["De reiziger","hoefde niet op straat te slapen"],["De knecht","mocht zijn klacht laten horen"]],"exp":"Job noemt dit in 31:13, 17 en 32.","passage":{"chapter":31,"from":13,"to":32}},
+{"t":"mc","stage":"Begrip","id":"boek-job_31_vijand","kind":"Meerkeuze","q":"Hoe ging Job om met tegenslag van iemand die hem haatte?","options":["Hij zag het als een mooie beloning","Hij was er niet blij om","Hij vertelde het overal rond"],"answer":1,"exp":"Job wilde ook zijn vijand niet vervloeken (31:29-30).","passage":{"chapter":31,"from":29,"to":30}},
+{"t":"mc","stage":"Begrip","id":"boek-job_31_denk","kind":"Denkvraag","q":"Waarom wil Job de aanklacht zo graag op schrift zien?","options":["Hij wil haar in stilte verbranden","Hij wil weten waarvan hij beschuldigd wordt, en durft erop te antwoorden","Hij wil haar aan zijn vrienden verkopen"],"answer":1,"exp":"Hij zou zijn tegenpartij al zijn stappen uitleggen en rechtop naderen (31:35-37).","passage":{"chapter":31,"from":35,"to":37}},
+{"t":"info","stage":"Verdieping","title":"De lezer weet meer","body":"In het eerste hoofdstuk noemt God Job zelf oprecht. Dat heeft Job niet gehoord. De lezer wel: zijn rampen zijn geen straf voor een verborgen kwaad leven.","passages":[{"book":"Job","chapter":1,"from":8,"to":8}]},
+{"t":"reflect","stage":"Verdieping","q":"Job kijkt na hoe hij met mensen en bezit omging. Welk punt uit zijn lijst zet jou het meest aan het denken?"}]}

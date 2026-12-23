@@ -1,0 +1,259 @@
+{
+ "title": "Bildad: wat is een mens?",
+ "chapter": 25,
+ "book": "Job",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "De kortste toespraak",
+   "body": "Bildad spreekt nog een keer, maar heel kort: zes verzen. Hierna horen we de drie vrienden niet meer met een eigen toespraak.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Wie spreekt",
+     "value": "Bildad uit Suah"
+    },
+    {
+     "icon": "crown",
+     "label": "Onderwerp",
+     "value": "Gods grootheid en de kleinheid van de mens"
+    },
+    {
+     "icon": "warning",
+     "label": "Let op",
+     "value": "Het is de mening van Bildad. Niet alles wat hij zegt, is het hele verhaal."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-job_25_context",
+   "kind": "Meerkeuze",
+   "q": "Wat valt op aan deze toespraak van Bildad?",
+   "options": [
+    "Ze is heel kort",
+    "God spreekt erin zelf",
+    "Ze gaat over Jobs bezit"
+   ],
+   "answer": 0,
+   "exp": "Bildad heeft maar een paar verzen nodig. Daarna komen de vrienden niet meer met een nieuwe toespraak.",
+   "passage": {
+    "chapter": 25,
+    "from": 1,
+    "to": 6
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Job 25",
+   "scenes": [
+    {
+     "title": "God regeert",
+     "ref": "Job 25:1-3",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Bildad begint met God. Bij Hem horen macht en ontzag, dat is diepe eerbied. Hij brengt vrede in de hoge hemel."
+      },
+      {
+       "k": "text",
+       "text": "Zijn legers zijn niet te tellen en Zijn licht gaat over iedereen op."
+      }
+     ]
+    },
+    {
+     "title": "De grote vraag",
+     "ref": "Job 25:4",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan stelt Bildad een vraag: hoe kan een mens ooit rechtvaardig zijn bij God? Rechtvaardig betekent dat het goed zit tussen jou en God."
+      },
+      {
+       "k": "text",
+       "text": "Ieder mens is uit een vrouw geboren. Bildad bedoelt: niemand kan zichzelf zuiver noemen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat bedoelt Bildad met zijn vraag?",
+       "options": [
+        "Geen mens kan bij God volmaakt zuiver zijn",
+        "Sommige mensen zijn zuiverder dan God",
+        "Alleen kinderen kunnen nog rechtvaardig zijn"
+       ],
+       "answer": 0,
+       "reply": "Daarmee wijst hij ook Jobs beroep op zijn onschuld af."
+      }
+     ]
+    },
+    {
+     "title": "Maan, sterren en een worm",
+     "ref": "Job 25:5-6",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Bildad kijkt omhoog. Vergeleken met God is zelfs de maan niet helder en zijn de sterren niet zuiver."
+      },
+      {
+       "k": "text",
+       "text": "Dan is een mens nog veel minder. Bildad noemt hem een made en een worm."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom noemt Bildad eerst de maan en de sterren?",
+       "options": [
+        "Om te zeggen dat mensen hen moeten aanbidden",
+        "Om te laten zien hoe klein de mens dan wel is",
+        "Om uit te leggen hoe laat Job moet bidden"
+       ],
+       "answer": 1,
+       "reply": "Zijn redenering: als zelfs het helderste tekortschiet, dan de mens zeker."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-job_25_volgorde",
+   "q": "Zet de redenering van Bildad in de goede volgorde",
+   "items": [
+    "God heeft alle macht",
+    "Geen mens is zuiver voor Hem",
+    "Zelfs de maan en sterren schieten tekort",
+    "Dan is de mens helemaal klein"
+   ],
+   "exp": "Van Gods macht (2-3) naar de vraag (4), de maan en sterren (5) en de mens (6).",
+   "passage": {
+    "chapter": 25,
+    "from": 2,
+    "to": 6
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Het is zo kort dat je het twee keer kunt lezen. Vraag je de tweede keer af: wat ontbreekt hier?",
+   "passages": [
+    {
+     "chapter": 25,
+     "from": 1,
+     "to": 6
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_25_waar",
+   "kind": "Waar of onwaar",
+   "q": "Bildad troost Job door te zeggen dat God veel van hem houdt.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Bildad spreekt over macht en zuiverheid. Over liefde of troost voor Job zegt hij niets.",
+   "passage": {
+    "chapter": 25,
+    "from": 2,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_25_denk",
+   "kind": "Denkvraag",
+   "q": "Wat klopt aan Bildads woorden, en wat mist er?",
+   "options": [
+    "God is klein, maar de mens is groot",
+    "God is groot, maar Bildad ziet geen waarde in de mens",
+    "God is ver weg, en daarom is bidden verboden"
+   ],
+   "answer": 1,
+   "exp": "Gods grootheid is waar. Maar Bildad zet de mens alleen neer als worm en helpt Job zo niet.",
+   "passage": {
+    "chapter": 25,
+    "from": 2,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_25_vraag2",
+   "kind": "Meerkeuze",
+   "q": "Welke vraag stelt Bildad over de mens?",
+   "options": [
+    "Hoe een mens rijker kan worden",
+    "Hoe een mens de sterren kan tellen",
+    "Hoe een mens rechtvaardig kan zijn bij God"
+   ],
+   "answer": 2,
+   "exp": "Bildad vraagt hoe iemand die uit een vrouw geboren is zuiver kan zijn voor God.",
+   "passage": {
+    "chapter": 25,
+    "from": 4,
+    "to": 4
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-job_25_koppel",
+   "pairs": [
+    [
+     "Gods legers",
+     "niet te tellen"
+    ],
+    [
+     "De sterren",
+     "niet zuiver in Gods ogen"
+    ],
+    [
+     "De mens",
+     "vergeleken met een worm"
+    ]
+   ],
+   "exp": "Zie vers 3, vers 5 en vers 6.",
+   "passage": {
+    "chapter": 25,
+    "from": 3,
+    "to": 6
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Klein en toch gekroond",
+   "body": "Ook Psalm 8 kijkt naar de maan en de sterren en vraagt wat een mens is. Daar is het antwoord anders: God denkt aan de mens en kroont hem met eer. Klein zijn betekent dus niet waardeloos zijn.",
+   "passages": [
+    {
+     "book": "Psalmen",
+     "chapter": 8,
+     "from": 4,
+     "to": 6
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Als je naar de sterrenhemel kijkt, voel je je dan vooral klein, gezien, of allebei?"
+  }
+ ]
+}

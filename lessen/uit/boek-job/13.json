@@ -1,0 +1,272 @@
+{
+ "title": "Liever met God zelf praten",
+ "chapter": 13,
+ "book": "Job",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een rechtszaak in woorden",
+   "body": "Job is nog aan het woord. Hij praat als iemand in een rechtbank. Eerst wijst hij zijn vrienden af. Daarna wil hij zijn zaak aan God voorleggen.",
+   "facts": [
+    {
+     "icon": "search",
+     "label": "Verdedigen",
+     "value": "Uitleggen waarom je niet schuldig bent"
+    },
+    {
+     "icon": "people",
+     "label": "Eerste helft",
+     "value": "Job spreekt tot de vrienden"
+    },
+    {
+     "icon": "pray",
+     "label": "Tweede helft",
+     "value": "Job spreekt vooral tot God"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-job_13_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom klinkt dit hoofdstuk als een rechtszaak?",
+   "options": [
+    "Job staat voor een rechter in zijn stad",
+    "De vrienden hebben Job laten oppakken",
+    "Job wil zich verdedigen en zijn zaak uitleggen"
+   ],
+   "answer": 2,
+   "exp": "Job gebruikt de taal van een proces: verdediging, aanklacht en antwoord.",
+   "passage": {
+    "chapter": 13,
+    "from": 3,
+    "to": 6
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Job 13",
+   "scenes": [
+    {
+     "title": "Slechte dokters",
+     "ref": "Job 13:1-12",
+     "icon": "heal",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Job noemt zijn vrienden dokters die niets kunnen genezen. Als ze gewoon zouden zwijgen, zou dat pas wijs zijn."
+      },
+      {
+       "k": "text",
+       "text": "Ze denken dat ze God verdedigen. Maar Job vraagt: wil God soms verdedigd worden met oneerlijke woorden? God ziet ook partijdigheid die verborgen blijft."
+      },
+      {
+       "k": "ask",
+       "q": "Wat verwijt Job zijn vrienden?",
+       "options": [
+        "Ze spreken niet eerlijk, ook al kiezen ze Gods kant",
+        "Ze geloven niet dat God bestaat",
+        "Ze zijn te weinig bij hem geweest"
+       ],
+       "answer": 0,
+       "reply": "Voor God hoef je de werkelijkheid niet mooier of lelijker te maken dan ze is."
+      }
+     ]
+    },
+    {
+     "title": "Ik zal mijn zaak voorleggen",
+     "ref": "Job 13:13-19",
+     "icon": "scroll",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Job vraagt om stilte. Hij neemt een groot risico, maar hij wil zijn manier van leven voor God verdedigen."
+      },
+      {
+       "k": "text",
+       "text": "Hij vertrouwt erop dat hij gelijk zal krijgen. Een huichelaar, iemand die doet alsof, zou niet voor God durven komen."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom ziet Job het als iets goeds dat hij voor God wil verschijnen?",
+       "options": [
+        "Dan krijgt hij meteen zijn bezit terug",
+        "Een huichelaar zou dat niet durven",
+        "Dan hoeven zijn vrienden niet meer mee"
+       ],
+       "answer": 1,
+       "reply": "Job durft juist naar God toe, omdat hij niets voor Hem wil verbergen."
+      }
+     ]
+    },
+    {
+     "title": "Waarom verbergt U zich?",
+     "ref": "Job 13:20-28",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu spreekt Job God aan. Hij vraagt twee dingen: neem uw zware hand van mij weg, en maak mij niet bang."
+      },
+      {
+       "k": "text",
+       "text": "Dan wil hij horen welke zonden hij heeft. Waarom verbergt God zijn gezicht en behandelt Hij hem als een vijand?"
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 13,
+        "from": 23,
+        "to": 24
+       }
+      },
+      {
+       "k": "text",
+       "text": "Job voelt zich zo zwak als een blad in de wind, of als kleding die door motten wordt opgegeten."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-job_13_volgorde",
+   "q": "Zet Jobs stappen op volgorde",
+   "items": [
+    "Hij noemt de vrienden slechte dokters",
+    "Hij vraagt om stilte voor zijn verdediging",
+    "Hij doet God twee verzoeken",
+    "Hij vraagt welke zonden hij heeft"
+   ],
+   "exp": "Job keert zich van de vrienden af en richt zich steeds directer tot God.",
+   "passage": {
+    "chapter": 13,
+    "from": 4,
+    "to": 23
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Onderstreep in gedachten de vraagzinnen aan God. Welke raakt je het meest?",
+   "passages": [
+    {
+     "chapter": 13,
+     "from": 20,
+     "to": 28
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_13_verzoek",
+   "kind": "Meerkeuze",
+   "q": "Welk verzoek doet Job aan God?",
+   "options": [
+    "Dat God de vrienden wegstuurt",
+    "Dat God hem niet bang maakt",
+    "Dat God hem een nieuw huis geeft"
+   ],
+   "answer": 1,
+   "exp": "Job wil kunnen spreken zonder verlamd te zijn van angst (13:21).",
+   "passage": {
+    "chapter": 13,
+    "from": 20,
+    "to": 22
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_13_denk",
+   "kind": "Denkvraag",
+   "q": "Wat doet Job met zijn onbegrip over God?",
+   "options": [
+    "Hij stopt met geloven",
+    "Hij brengt het bij God zelf",
+    "Hij bespreekt het alleen nog met zijn vrienden"
+   ],
+   "answer": 1,
+   "exp": "Juist als God ver weg lijkt, blijft Job Hem aanspreken.",
+   "passage": {
+    "chapter": 13,
+    "from": 22,
+    "to": 24
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_13_dokters",
+   "kind": "Meerkeuze",
+   "q": "Wat zou volgens Job wijs zijn van zijn vrienden?",
+   "options": [
+    "Nog langer doorpraten",
+    "Naar huis gaan",
+    "Helemaal zwijgen"
+   ],
+   "answer": 2,
+   "exp": "Job zegt dat zwijgen voor hen wijsheid zou zijn (13:5).",
+   "passage": {
+    "chapter": 13,
+    "from": 4,
+    "to": 5
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-job_13_koppel",
+   "pairs": [
+    [
+     "Slechte dokters",
+     "de vrienden helpen niet"
+    ],
+    [
+     "Blad in de wind",
+     "Job voelt zich zwak"
+    ],
+    [
+     "Verborgen gezicht",
+     "God lijkt ver weg"
+    ]
+   ],
+   "exp": "Met deze beelden zegt Job wat hij van mensen en van God ervaart.",
+   "passage": {
+    "chapter": 13,
+    "from": 4,
+    "to": 25
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "God heeft geen leugens nodig",
+   "body": "Job zegt dat je God niet helpt door dingen te verdraaien. Aan het eind van het boek zegt God tegen de vrienden dat zij niet goed over Hem gesproken hebben, zoals Job wel deed.",
+   "passages": [
+    {
+     "book": "Job",
+     "chapter": 42,
+     "from": 7,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Is er een vraag die je tegen niemand durft te zeggen? Wat zou je nodig hebben om haar toch uit te spreken?"
+  }
+ ]
+}

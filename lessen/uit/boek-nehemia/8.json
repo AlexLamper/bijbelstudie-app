@@ -1,0 +1,333 @@
+{
+ "title": "Het volk hoort de wet",
+ "chapter": 8,
+ "book": "Nehemia",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Na de muur het boek",
+   "body": "De muur van Jeruzalem is klaar. Nu gaat het niet meer om stenen, maar om de mensen. Ze willen horen wat God tegen hen zegt.",
+   "facts": [
+    {
+     "icon": "book",
+     "label": "De wet van Mozes",
+     "value": "De regels en het onderwijs die God door Mozes aan Israël gaf"
+    },
+    {
+     "icon": "scroll",
+     "label": "Ezra",
+     "value": "Priester en schriftgeleerde: iemand die de wet goed kent"
+    },
+    {
+     "icon": "people",
+     "label": "Wie luisteren er",
+     "value": "Mannen, vrouwen en iedereen die het kan begrijpen"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Waar ben je in het boek?",
+   "body": "Hier begint een nieuw deel. Het boek draait nu om de wet en om wat het volk ermee doet.",
+   "current": 2,
+   "parts": [
+    {
+     "icon": "pray",
+     "title": "Het bericht en het plan",
+     "range": "1-2",
+     "desc": "Nehemia bidt, krijgt verlof en bekijkt de kapotte muur."
+    },
+    {
+     "icon": "house",
+     "title": "De bouw",
+     "range": "3-7",
+     "desc": "Het volk bouwt de muur, ondanks tegenstand."
+    },
+    {
+     "icon": "book",
+     "title": "De wet",
+     "range": "8-10",
+     "desc": "Ezra leest voor, het volk viert feest, belijdt en belooft."
+    },
+    {
+     "icon": "people",
+     "title": "Bewoning en terugval",
+     "range": "11-13",
+     "desc": "Mensen gaan in de stad wonen en de muur wordt ingewijd."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-nehemia_8_context",
+   "kind": "Wie is het?",
+   "q": "Wie is Ezra?",
+   "options": [
+    "De koning van Perzië die de muur betaalde",
+    "De leider van de vijanden van Jeruzalem",
+    "Een priester die de wet van Mozes goed kent"
+   ],
+   "answer": 2,
+   "exp": "Ezra is priester en schriftgeleerde. Hij is de man die het volk uit de wet voorleest.",
+   "passage": {
+    "chapter": 8,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Nehemia 8",
+   "scenes": [
+    {
+     "title": "Op het plein",
+     "ref": "Nehemia 8:1-4",
+     "icon": "crowd",
+     "place": "Waterpoort",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het hele volk komt samen op het plein voor de Waterpoort. Ze vragen Ezra zelf om het boek van de wet te halen."
+      },
+      {
+       "k": "text",
+       "text": "Ezra leest voor, van de vroege morgen tot de middag. En de mensen luisteren aandachtig."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom gaat Ezra uit de wet voorlezen?",
+       "options": [
+        "Omdat het volk zelf om het boek vraagt",
+        "Omdat de Perzische koning het beveelt"
+       ],
+       "answer": 0,
+       "reply": "Het verlangen komt van de mensen zelf. Zij willen de wet horen."
+      }
+     ]
+    },
+    {
+     "title": "Een houten verhoging",
+     "ref": "Nehemia 8:5-9",
+     "icon": "book",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ezra staat op een hoge houten verhoging. Als hij het boek opent, gaat iedereen staan."
+      },
+      {
+       "k": "text",
+       "text": "Ezra prijst de HEER. Het volk antwoordt met amen, steekt de handen omhoog en buigt diep voor God."
+      },
+      {
+       "k": "text",
+       "text": "De Levieten, helpers in de tempeldienst, leggen de wet uit. Zo begrijpen de mensen wat er wordt voorgelezen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doen de Levieten voor het volk?",
+       "options": [
+        "Ze bewaken de poorten tijdens het lezen",
+        "Ze leggen uit wat er staat, zodat men het begrijpt"
+       ],
+       "answer": 1,
+       "reply": "Horen alleen is niet genoeg. De Levieten zorgen dat de woorden ook begrepen worden."
+      }
+     ]
+    },
+    {
+     "title": "Tranen en blijdschap",
+     "ref": "Nehemia 8:10-13",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De mensen huilen als ze de woorden van de wet horen. Maar Nehemia, Ezra en de Levieten zeggen: deze dag is heilig voor de HEER, wees niet verdrietig."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 8,
+        "from": 11,
+        "to": 11
+       }
+      },
+      {
+       "k": "text",
+       "text": "Ze moeten lekker eten en ook iets sturen aan wie niets heeft. Het volk gaat heen en viert feest, omdat ze de woorden begrepen hebben."
+      }
+     ]
+    },
+    {
+     "title": "Wonen onder takken",
+     "ref": "Nehemia 8:14-19",
+     "icon": "house",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De volgende dag komen de familiehoofden, priesters en Levieten bij Ezra. Ze willen meer leren."
+      },
+      {
+       "k": "text",
+       "text": "Ze lezen dat Israël bij het feest in de zevende maand in loofhutten moet wonen: hutten van takken met bladeren."
+      },
+      {
+       "k": "text",
+       "text": "Het volk haalt takken en bouwt hutten, op daken, in hoven en op pleinen. Er is heel grote blijdschap, en elke dag wordt er uit de wet gelezen."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom gaan de mensen hutten bouwen?",
+       "options": [
+        "Omdat hun huizen zijn ingestort",
+        "Omdat ze het in de wet hebben gelezen"
+       ],
+       "answer": 1,
+       "reply": "Ze horen niet alleen, ze doen ook wat ze lezen. Zo wordt de wet zichtbaar in hun leven."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-nehemia_8_volgorde",
+   "q": "Zet in de goede volgorde wat er gebeurt.",
+   "items": [
+    "Het volk vraagt om het boek van de wet",
+    "Ezra leest voor en de Levieten leggen uit",
+    "De mensen huilen en worden getroost",
+    "Het volk bouwt hutten van takken"
+   ],
+   "exp": "Eerst horen en begrijpen, dan verdriet en troost, en daarna doen wat er staat.",
+   "passage": {
+    "chapter": 8,
+    "from": 1,
+    "to": 19
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk hoe vaak het gaat over begrijpen. Wie helpt daarbij, en wat verandert er als de mensen het snappen?",
+   "passages": [
+    {
+     "chapter": 8,
+     "from": 2,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-nehemia_8_waarheen",
+   "kind": "Meerkeuze",
+   "q": "Wat zeggen de leiders tegen het huilende volk?",
+   "options": [
+    "Dat ze de hele dag moeten vasten en rouwen",
+    "Dat de dag heilig is en ze niet verdrietig moeten zijn",
+    "Dat ze beter naar huis kunnen gaan en zwijgen"
+   ],
+   "answer": 1,
+   "exp": "De dag is van de HEER. Blijdschap die Hij geeft, maakt het volk sterk.",
+   "passage": {
+    "chapter": 8,
+    "from": 10,
+    "to": 11
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-nehemia_8_waar",
+   "kind": "Waar of onwaar",
+   "q": "Bij het feest denken de mensen alleen aan zichzelf.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Ze krijgen de opdracht om ook iets te sturen aan wie niets klaar heeft staan, en dat doen ze.",
+   "passage": {
+    "chapter": 8,
+    "from": 11,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-nehemia_8_denk",
+   "kind": "Denkvraag",
+   "q": "Wat laat dit hoofdstuk zien over luisteren naar Gods woord?",
+   "options": [
+    "Het gaat om begrijpen en er dan ook iets mee doen",
+    "Het is genoeg om de klanken te horen",
+    "Alleen priesters hoeven te weten wat er staat"
+   ],
+   "answer": 0,
+   "exp": "De wet wordt uitgelegd aan iedereen. Daarna gaat het volk handelen: delen, feestvieren en hutten bouwen.",
+   "passage": {
+    "chapter": 8,
+    "from": 8,
+    "to": 17
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-nehemia_8_koppel",
+   "pairs": [
+    [
+     "Ezra",
+     "leest uit het boek voor"
+    ],
+    [
+     "De Levieten",
+     "leggen de woorden uit"
+    ],
+    [
+     "Het volk",
+     "bouwt hutten van takken"
+    ]
+   ],
+   "exp": "Ieder heeft een eigen rol bij het horen van de wet.",
+   "passage": {
+    "chapter": 8,
+    "from": 4,
+    "to": 17
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Het Loofhuttenfeest",
+   "body": "In Leviticus staat waarom Israël in hutten woont: om te onthouden dat God hen uit Egypte leidde en hen in hutten liet wonen. Het is een feest van vreugde.",
+   "passages": [
+    {
+     "book": "Leviticus",
+     "chapter": 23,
+     "from": 40,
+     "to": 43
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wanneer heeft uitleg van iemand anders je geholpen om iets echt te begrijpen? Wat veranderde er toen voor jou?"
+  }
+ ]
+}

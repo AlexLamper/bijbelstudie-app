@@ -1,0 +1,275 @@
+{
+ "title": "Een getuige in de hemel",
+ "chapter": 16,
+ "book": "Job",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Troost die niet troost",
+   "body": "Job antwoordt op Elifaz. Zijn vrienden kwamen om hem te troosten, maar hun woorden doen juist pijn. Job spreekt tot hen en over God, en soms tot God.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Wie spreekt",
+     "value": "Job"
+    },
+    {
+     "icon": "heart",
+     "label": "Troosten",
+     "value": "Iemand in verdriet steunen en moed geven"
+    },
+    {
+     "icon": "search",
+     "label": "Getuige",
+     "value": "Iemand die voor de waarheid instaat"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-job_16_context",
+   "kind": "Meerkeuze",
+   "q": "Wat doet een getuige?",
+   "options": [
+    "Hij straft de schuldige",
+    "Hij staat in voor wat waar is",
+    "Hij verzamelt belasting"
+   ],
+   "answer": 1,
+   "exp": "Een getuige vertelt wat er echt gebeurd is. Zo iemand zoekt Job.",
+   "passage": {
+    "chapter": 16,
+    "from": 19,
+    "to": 19
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Job 16",
+   "scenes": [
+    {
+     "title": "Lastige troosters",
+     "ref": "Job 16:1-6",
+     "icon": "crowd",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Job heeft zulke praatjes al vaak gehoord. Hij noemt zijn vrienden troosters die het alleen maar zwaarder maken."
+      },
+      {
+       "k": "text",
+       "text": "Als zij in zijn plaats waren, zou hij ook mooie zinnen kunnen maken en zijn hoofd schudden. Maar hij zegt dat hij hen dan zou sterken met zijn woorden."
+      },
+      {
+       "k": "text",
+       "text": "Voor hemzelf helpt niets: of hij nu praat of zwijgt, de pijn blijft."
+      },
+      {
+       "k": "ask",
+       "q": "Wat zegt Job dat hij in hun plaats zou doen?",
+       "options": [
+        "Hen sterken met zijn woorden",
+        "Hen zo snel mogelijk verlaten",
+        "Hen om geld vragen"
+       ],
+       "answer": 0,
+       "reply": "Zo laat Job zien wat hij mist: woorden die kracht geven in plaats van verwijten."
+      }
+     ]
+    },
+    {
+     "title": "Alsof God mij aanvalt",
+     "ref": "Job 16:7-17",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Job ervaart dat God hem uitput. In felle beelden zegt hij dat hij is aangevallen en als doelwit neergezet, en dat spotters hem slaan."
+      },
+      {
+       "k": "text",
+       "text": "Hij draagt rouwkleding en zijn gezicht is vuil van het huilen. Toch is er geen geweld aan zijn handen en is zijn gebed zuiver."
+      },
+      {
+       "k": "ask",
+       "q": "Wat houdt Job vol, ondanks alles?",
+       "options": [
+        "Dat hij nergens last van heeft",
+        "Dat hij geen geweld heeft gedaan en oprecht bidt",
+        "Dat zijn vrienden gelijk hebben"
+       ],
+       "answer": 1,
+       "reply": "Job neemt de schuld niet op zich die anderen hem willen geven."
+      }
+     ]
+    },
+    {
+     "title": "Mijn getuige is boven",
+     "ref": "Job 16:18-22",
+     "icon": "dove",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Job roept de aarde aan: bedek mijn bloed niet. Hij wil dat het onrecht niet vergeten wordt."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 16,
+        "from": 19,
+        "to": 19
+       }
+      },
+      {
+       "k": "text",
+       "text": "Zijn vrienden spotten, maar met tranen kijkt hij naar God. Hij wenst dat iemand het voor een mens bij God opneemt, zoals je dat voor een vriend doet."
+      },
+      {
+       "k": "text",
+       "text": "Er is haast bij, want Job denkt dat hij niet lang meer heeft."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-job_16_volgorde",
+   "q": "Hoe verloopt Jobs antwoord?",
+   "items": [
+    "Hij noemt de vrienden slechte troosters",
+    "Hij beschrijft hoe hij zich aangevallen voelt",
+    "Hij zegt dat zijn gebed zuiver is",
+    "Hij spreekt over een getuige in de hemel"
+   ],
+   "exp": "Van de vrienden gaat het naar Jobs ellende en daarna naar omhoog.",
+   "passage": {
+    "chapter": 16,
+    "from": 1,
+    "to": 19
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op de omslag: waar kijkt Job heen als mensen hem in de steek laten?",
+   "passages": [
+    {
+     "chapter": 16,
+     "from": 15,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_16_getuige",
+   "kind": "Meerkeuze",
+   "q": "Waar is volgens Job zijn getuige?",
+   "options": [
+    "In zijn eigen familie",
+    "Bij de rechters van de stad",
+    "In de hemel"
+   ],
+   "answer": 2,
+   "exp": "Job zegt dat zijn getuige in de hoogte is (16:19).",
+   "passage": {
+    "chapter": 16,
+    "from": 19,
+    "to": 19
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_16_denk",
+   "kind": "Denkvraag",
+   "q": "Wat is opvallend aan Jobs hoop in dit hoofdstuk?",
+   "options": [
+    "Hij zoekt hulp boven, terwijl hij zich door God aangevallen voelt",
+    "Hij verwacht alles van zijn drie vrienden",
+    "Hij denkt dat de aarde hem zal genezen"
+   ],
+   "answer": 0,
+   "exp": "Job worstelt met God en zoekt tegelijk bij Hem recht. Beide staan naast elkaar.",
+   "passage": {
+    "chapter": 16,
+    "from": 9,
+    "to": 20
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_16_troost",
+   "kind": "Waar of onwaar",
+   "q": "Job vindt dat zijn vrienden hem goed troosten.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij noemt hen troosters die het hem moeilijk maken (16:2).",
+   "passage": {
+    "chapter": 16,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-job_16_koppel",
+   "pairs": [
+    [
+     "De vrienden",
+     "troosten die het erger maken"
+    ],
+    [
+     "Rouwkleding",
+     "teken van groot verdriet"
+    ],
+    [
+     "De getuige",
+     "neemt het voor de waarheid op"
+    ]
+   ],
+   "exp": "Job voelt zich door mensen verlaten en hoopt op iemand die voor hem instaat.",
+   "passage": {
+    "chapter": 16,
+    "from": 2,
+    "to": 19
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een verlangen dat al eerder klonk",
+   "body": "In hoofdstuk 9 zei Job dat er niemand is die tussen God en hem kan bemiddelen. Nu durft hij te zeggen dat hij in de hemel een getuige heeft. Uitleggers denken verschillend over wie hij bedoelt.",
+   "passages": [
+    {
+     "book": "Job",
+     "chapter": 9,
+     "from": 32,
+     "to": 33
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Denk aan iemand die zich niet begrepen voelt. Hoe kun jij laten merken dat je zijn of haar verhaal serieus neemt?"
+  }
+ ]
+}

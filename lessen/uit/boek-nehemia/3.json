@@ -1,0 +1,32 @@
+{"title":"Ieder zijn stuk muur","chapter":3,"book":"Nehemia","steps":[
+ {"t":"info","stage":"Context","title":"Een lange lijst met een doel","body":"Dit hoofdstuk noemt veel namen. Het laat zien wie welk stuk van de muur en welke poort herstelt. Zo zie je dat heel verschillende mensen samen werken.","facts":[{"icon":"house","label":"Waarom een muur","value":"Een muur met poorten maakt een stad veilig"},{"icon":"road","label":"De volgorde","value":"De lijst gaat de stad rond, van de Schaapspoort weer terug naar die poort"}]},
+ {"t":"outline","stage":"Context","title":"Nu begint de bouw","body":"Na het bericht en het plan komt het werk zelf.","current":1,"parts":[{"icon":"pray","title":"Bericht en plan","range":"1-2","desc":"Nehemia bidt, vraagt verlof en bekijkt de muur."},{"icon":"house","title":"De bouw","range":"3-7","desc":"Het volk bouwt, ondanks tegenstand."},{"icon":"scroll","title":"De wet","range":"8-10","desc":"Ezra leest voor en het volk belooft te gehoorzamen."},{"icon":"people","title":"Wonen en terugval","range":"11-13","desc":"Inwijding van de muur en laatste maatregelen."}]},
+ {"t":"mc","stage":"Context","id":"boek-nehemia_3_context","kind":"Meerkeuze","q":"Wat laat de lijst in dit hoofdstuk zien?","options":["Wie in de oorlog is gevallen","Wie welk stuk van de muur herstelt","Wie de nieuwe koningen zijn"],"answer":1,"exp":"De lijst noemt de bouwers en hun deel van de muur en de poorten.","passage":{"chapter":3,"from":1,"to":32}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee langs de muur","scenes":[
+  {"title":"De priesters beginnen","ref":"Nehemia 3:1-2","icon":"people","place":"Schaapspoort","visual":"none","beats":[
+   {"k":"text","text":"Eljasib, de hogepriester, gaat met de andere priesters aan het werk. Zij bouwen de Schaapspoort en zetten de deuren erin."},
+   {"k":"text","text":"Zij wijden die ook aan God. Wijden is iets apart zetten voor Hem."},
+   {"k":"text","text":"Naast hen bouwen mannen uit Jericho. Zo sluit elk stuk aan op het volgende."},
+   {"k":"ask","q":"Wie bouwen de Schaapspoort?","options":["De hogepriester en de priesters","De soldaten van de koning"],"answer":0,"reply":"De lijst begint bij de geestelijke leiders. Zij werken zelf mee."}]},
+  {"title":"Niet iedereen doet mee","ref":"Nehemia 3:5","icon":"warning","place":"Tekoa","visual":"none","beats":[
+   {"k":"text","text":"Ook mensen uit Tekoa herstellen een stuk. Maar hun vooraanstaande mannen willen niet meedoen aan het werk voor hun Heer."},
+   {"k":"text","text":"De gewone mensen van Tekoa werken wel. Later in de lijst herstellen zij zelfs nog een tweede stuk (3:27)."},
+   {"k":"ask","q":"Wie uit Tekoa weigeren mee te werken?","options":["De gewone mensen","De vooraanstaande mannen"],"answer":1,"reply":"Het boek vertelt eerlijk dat er ook mensen zijn die zich te goed voelen of niet willen."}]},
+  {"title":"Allerlei mensen","ref":"Nehemia 3:8-12","icon":"family","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Er bouwt een goudsmid mee, en iemand uit een familie van zalfmakers (zij maken geurige olie). Bouwen is niet hun gewone vak."},
+   {"k":"text","text":"Ook bestuurders werken mee. Sallum, die over een half deel van Jeruzalem gaat, herstelt samen met zijn dochters."}]},
+  {"title":"Dicht bij huis","ref":"Nehemia 3:20-30","icon":"house","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Veel mensen herstellen het stuk tegenover hun eigen huis. Wie daar woont, heeft er ook zelf belang bij."},
+   {"k":"text","text":"Van een man, Baruch, staat er dat hij heel vurig werkt aan zijn stuk."},
+   {"k":"verse","passage":{"chapter":3,"from":28,"to":29}}]},
+  {"title":"De cirkel is rond","ref":"Nehemia 3:31-32","icon":"road","place":"Schaapspoort","visual":"none","beats":[
+   {"k":"text","text":"Het laatste stuk loopt tot aan de Schaapspoort, waar de lijst begon. Daar werken goudsmeden en handelaars."},
+   {"k":"text","text":"Zo is de hele muur verdeeld. Niemand hoeft alles te doen, en ieder heeft een eigen deel."}]}]},
+ {"t":"read","stage":"Lezen","wise":"Tel hoe vaak je leest dat iemand naast of na een ander werkt. Kijk ook wie tegenover zijn eigen huis bouwt.","passages":[{"chapter":3,"from":1,"to":12},{"chapter":3,"from":28,"to":30}]},
+ {"t":"mc","stage":"Begrip","id":"boek-nehemia_3_dochters","kind":"Wie is het?","q":"Wie herstelt een stuk muur samen met zijn dochters?","options":["Sallum, een bestuurder","Eljasib, de hogepriester","Baruch, de zoon van Zabbai"],"answer":0,"exp":"Sallum gaat over een half deel van Jeruzalem en werkt met zijn dochters (3:12).","passage":{"chapter":3,"from":12,"to":12}},
+ {"t":"mc","stage":"Begrip","id":"boek-nehemia_3_thuis","kind":"Meerkeuze","q":"Welk stuk muur herstellen veel mensen volgens de lijst?","options":["Het stuk dat de koning voor hen aanwijst","Het stuk dat het verst van de stad ligt","Het stuk tegenover hun eigen huis"],"answer":2,"exp":"Meer dan eens staat er dat iemand tegenover zijn huis herstelt (3:10, 23, 28-29).","passage":{"chapter":3,"from":28,"to":29}},
+ {"t":"match","stage":"Begrip","id":"boek-nehemia_3_koppel","pairs":[["De priesters","bouwen de Schaapspoort"],["Mannen uit Jericho","bouwen naast de priesters"],["Edelen van Tekoa","doen niet mee"]],"exp":"Zie vers 1, vers 2 en vers 5.","passage":{"chapter":3,"from":1,"to":5}},
+ {"t":"mc","stage":"Begrip","id":"boek-nehemia_3_tf","kind":"Waar of onwaar","q":"Alleen mensen die van beroep bouwen, werken aan de muur.","options":["Waar","Onwaar"],"answer":1,"exp":"Ook priesters, goudsmeden, handelaars en bestuurders werken mee (3:1, 8, 12, 32).","passage":{"chapter":3,"from":8,"to":8}},
+ {"t":"info","stage":"Verdieping","title":"Waarom al die namen?","body":"Voor ons zijn het vreemde namen. Toch zegt de lijst iets: het werk van gewone mensen wordt onthouden. Ook wie niet wilde helpen, staat erin. De muur is niet het werk van een held, maar van velen naast elkaar."},
+ {"t":"reflect","stage":"Verdieping","q":"Als je jouw eigen stuk van de muur zou mogen kiezen: aan welke taak in jouw omgeving zou jij willen bouwen?"}
+]}

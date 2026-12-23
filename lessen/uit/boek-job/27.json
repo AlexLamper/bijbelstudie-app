@@ -1,0 +1,268 @@
+{
+ "title": "Job houdt vast aan zijn eerlijkheid",
+ "chapter": 27,
+ "book": "Job",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Job zweert een eed",
+   "body": "Job gaat verder met spreken. Hij zweert een eed: een plechtige belofte waarbij je God als getuige noemt.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Wie spreekt",
+     "value": "Job"
+    },
+    {
+     "icon": "hand",
+     "label": "Zijn belofte",
+     "value": "Niet liegen, ook niet om zijn vrienden gelijk te geven"
+    },
+    {
+     "icon": "search",
+     "label": "Opvallend",
+     "value": "Het slot klinkt bijna als de woorden van de vrienden"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-job_27_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is een eed?",
+   "options": [
+    "Een plechtige belofte met God als getuige",
+    "Een klaaglied bij een begrafenis",
+    "Een gift om iets goed te maken"
+   ],
+   "answer": 0,
+   "exp": "Job begint met de levende God en belooft dan de waarheid te spreken.",
+   "passage": {
+    "chapter": 27,
+    "from": 2,
+    "to": 4
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Job 27",
+   "scenes": [
+    {
+     "title": "Bij de levende God",
+     "ref": "Job 27:1-6",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Job zweert bij God, van wie hij zegt dat Hij hem zijn recht heeft afgenomen. Zolang hij ademt, wil hij niet liegen."
+      },
+      {
+       "k": "text",
+       "text": "Hij geeft zijn vrienden geen gelijk. Tot zijn dood houdt hij vast dat hij oprecht is."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom geeft Job zijn vrienden geen gelijk?",
+       "options": [
+        "Dan zou hij oneerlijk zijn over zichzelf",
+        "Dan zou hij zijn bezit kwijtraken",
+        "Dan mag hij niet meer bidden"
+       ],
+       "answer": 0,
+       "reply": "Schuld bekennen die hij niet ziet, zou voor Job liegen zijn."
+      }
+     ]
+    },
+    {
+     "title": "Zonder hoop",
+     "ref": "Job 27:7-10",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Job wil niets te maken hebben met goddeloosheid. Hij wenst zelfs dat zijn vijand zo behandeld wordt als een goddeloze."
+      },
+      {
+       "k": "text",
+       "text": "Want welke hoop heeft iemand die God niet eert, als het einde komt? Zo iemand roept God niet echt aan."
+      }
+     ]
+    },
+    {
+     "title": "Het deel van de goddeloze",
+     "ref": "Job 27:11-18",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Job wil zijn vrienden iets leren. Een slecht mens kan veel kinderen en geld krijgen, maar dat blijft niet."
+      },
+      {
+       "k": "text",
+       "text": "Zijn zilver komt bij eerlijke mensen terecht. Zijn huis is zo zwak als het huisje van een mot of de hut van een wachter."
+      },
+      {
+       "k": "ask",
+       "q": "Wat zegt Job hier over de rijkdom van de goddeloze?",
+       "options": [
+        "Ze groeit altijd door tot in eeuwigheid",
+        "Ze gaat uiteindelijk naar anderen",
+        "Ze wordt aan zijn vijanden verkocht"
+       ],
+       "answer": 1,
+       "reply": "Wat de slechte mens bij elkaar brengt, gebruiken later de rechtvaardigen."
+      }
+     ]
+    },
+    {
+     "title": "Weggeblazen",
+     "ref": "Job 27:19-23",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Hij gaat rijk slapen, en als hij zijn ogen opendoet, is alles voorbij. Angst overspoelt hem als water."
+      },
+      {
+       "k": "text",
+       "text": "De oostenwind, een harde woestijnwind, voert hem weg. Mensen klappen en fluiten om hem uit te lachen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-job_27_volgorde",
+   "q": "Zet de stappen van Job 27 in de goede volgorde",
+   "items": [
+    "Job zweert dat hij eerlijk zal spreken",
+    "Hij vraagt welke hoop een goddeloze heeft",
+    "Hij vertelt waar diens zilver blijft",
+    "Een storm voert de goddeloze weg"
+   ],
+   "exp": "De eed (2-6), de vraag (8), het zilver (16-17) en de wind (20-21).",
+   "passage": {
+    "chapter": 27,
+    "from": 2,
+    "to": 23
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Stop na vers 6 even. Merk je dat Job daarna van toon verandert?",
+   "passages": [
+    {
+     "chapter": 27,
+     "from": 2,
+     "to": 12
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_27_waar",
+   "kind": "Waar of onwaar",
+   "q": "Job geeft in dit hoofdstuk toe dat zijn vrienden gelijk hadden over zijn schuld.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Job weigert dat juist en houdt vast aan zijn oprechtheid.",
+   "passage": {
+    "chapter": 27,
+    "from": 5,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_27_denk",
+   "kind": "Denkvraag",
+   "q": "Wat laat dit hoofdstuk zien over Job en God?",
+   "options": [
+    "Job gelooft niet meer dat God leeft",
+    "Job voelt zich tekortgedaan en zweert toch bij God",
+    "Job vindt dat God niets meer met hem te maken heeft"
+   ],
+   "answer": 1,
+   "exp": "Job klaagt over wat God hem aandoet, maar noemt Hem de levende God.",
+   "passage": {
+    "chapter": 27,
+    "from": 2,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_27_hoop2",
+   "kind": "Meerkeuze",
+   "q": "Welke vraag stelt Job over iemand die God niet eert?",
+   "options": [
+    "Hoeveel vrienden zo iemand heeft",
+    "Waar zo iemand zijn huis moet bouwen",
+    "Welke hoop zo iemand heeft als het einde komt"
+   ],
+   "answer": 2,
+   "exp": "Job vraagt wat zo iemand kan verwachten als God zijn leven neemt.",
+   "passage": {
+    "chapter": 27,
+    "from": 8,
+    "to": 10
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-job_27_koppel",
+   "pairs": [
+    [
+     "De eed",
+     "niet liegen zolang Job ademt"
+    ],
+    [
+     "Het zilver",
+     "komt bij onschuldigen terecht"
+    ],
+    [
+     "De oostenwind",
+     "voert de goddeloze weg"
+    ]
+   ],
+   "exp": "Zie vers 3-4, vers 17 en vers 21.",
+   "passage": {
+    "chapter": 27,
+    "from": 3,
+    "to": 21
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Praat Job nu als zijn vrienden?",
+   "body": "Vers 13-23 lijkt veel op wat Zofar zei. Uitleggers denken hier verschillend over. Sommigen denken dat dit eigenlijk woorden van Zofar zijn. Anderen denken dat Job zegt: ook ik weet dat God kwaad oordeelt, maar dat maakt mij nog niet schuldig."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Job wil niet iets toegeven alleen om van het verwijt af te zijn. Wanneer is eerlijk blijven voor jou moeilijk?"
+  }
+ ]
+}

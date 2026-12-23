@@ -1,0 +1,282 @@
+{
+ "title": "Waarom gaat het slechte mensen goed?",
+ "chapter": 21,
+ "book": "Job",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Job kijkt naar de werkelijkheid",
+   "body": "Zofar zei dat het geluk van slechte mensen snel voorbij is. Job ziet om zich heen iets anders en zegt dat eerlijk.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Wie spreekt",
+     "value": "Job"
+    },
+    {
+     "icon": "question",
+     "label": "Zijn vraag",
+     "value": "Waarom mogen slechte mensen oud en machtig worden?"
+    },
+    {
+     "icon": "heart",
+     "label": "Zijn gevoel",
+     "value": "De vraag zelf maakt hem van streek"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-job_21_context",
+   "kind": "Meerkeuze",
+   "q": "Op welke bewering van de vrienden reageert Job hier?",
+   "options": [
+    "Dat slechte mensen snel gestraft worden",
+    "Dat arme mensen geen kinderen krijgen",
+    "Dat niemand ooit oud wordt"
+   ],
+   "answer": 0,
+   "exp": "Zofar stelde dat het geluk van slechte mensen kort duurt. Job zet daar vraagtekens bij.",
+   "passage": {
+    "chapter": 21,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Job 21",
+   "scenes": [
+    {
+     "title": "Eerst luisteren",
+     "ref": "Job 21:1-6",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Job vraagt zijn vrienden om goed te luisteren. Dat zou voor hem al een troost zijn. Daarna mogen ze weer spotten."
+      },
+      {
+       "k": "text",
+       "text": "Zijn klacht gaat niet alleen over mensen. Wat hij gaat zeggen is zo moeilijk, dat hij er zelf van huivert."
+      }
+     ]
+    },
+    {
+     "title": "Een goed leven zonder God",
+     "ref": "Job 21:7-16",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Job schetst het leven van slechte mensen. Hun kinderen groeien op, hun huizen zijn veilig, hun vee krijgt jongen. Er is muziek en plezier, en ze sterven rustig."
+      },
+      {
+       "k": "text",
+       "text": "Toch willen zij niets van God weten. Ze vragen wat het oplevert om Hem te dienen. Job zegt dat hij zelf niet zo wil denken."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe staan deze mensen tegenover God?",
+       "options": [
+        "Ze dienen Hem trouw en krijgen daarom voorspoed",
+        "Ze willen niets met Hem te maken hebben",
+        "Ze hebben nog nooit over Hem gehoord"
+       ],
+       "answer": 1,
+       "reply": "Ze wijzen God af en toch gaat het hen goed. Dat is juist wat Job niet begrijpt."
+      }
+     ]
+    },
+    {
+     "title": "Hoe vaak gaat het mis?",
+     "ref": "Job 21:17-26",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Job vraagt hoe vaak de ondergang nu echt komt. En als straf pas de kinderen treft, merkt de schuldige er zelf niets van."
+      },
+      {
+       "k": "text",
+       "text": "De een sterft sterk en tevreden, de ander verbitterd zonder iets goeds te hebben gehad. Daarna liggen ze allebei in het stof."
+      },
+      {
+       "k": "ask",
+       "q": "Wat wil Job met deze twee mensen laten zien?",
+       "options": [
+        "Dat iemands levensloop niet altijd past bij wie hij is",
+        "Dat rijke mensen altijd het beste terechtkomen",
+        "Dat het na de dood beter is om arm te zijn"
+       ],
+       "answer": 0,
+       "reply": "Aan voorspoed of ellende kun je niet zomaar zien of iemand goed of slecht leeft."
+      }
+     ]
+    },
+    {
+     "title": "Lege troost",
+     "ref": "Job 21:27-34",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Job weet wat zijn vrienden denken. Hij zegt: vraag maar eens aan reizigers die veel gezien hebben. De slechte mens wordt vaak gespaard."
+      },
+      {
+       "k": "text",
+       "text": "Zelfs bij zijn begrafenis lopen veel mensen mee. Daarom is de troost van de vrienden leeg: hun antwoorden kloppen niet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-job_21_volgorde",
+   "q": "Zet de stappen van Job in de goede volgorde",
+   "items": [
+    "Hij vraagt om te luisteren",
+    "Hij beschrijft de voorspoed van slechte mensen",
+    "Hij vergelijkt twee mensen die sterven",
+    "Hij noemt de troost van zijn vrienden leeg"
+   ],
+   "exp": "Job begint met een verzoek (2), beschrijft wat hij ziet (7-13), vergelijkt (23-26) en sluit af (34).",
+   "passage": {
+    "chapter": 21,
+    "from": 2,
+    "to": 34
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Tel de vragen die Job stelt. Hij beweert niet alleen iets, hij worstelt hardop.",
+   "passages": [
+    {
+     "chapter": 21,
+     "from": 7,
+     "to": 21
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_21_waar",
+   "kind": "Waar of onwaar",
+   "q": "Job wil zelf net zo gaan leven als de slechte mensen die hij beschrijft.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Job houdt afstand van hun manier van denken, ook al gaat het hun goed.",
+   "passage": {
+    "chapter": 21,
+    "from": 16,
+    "to": 16
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_21_troost",
+   "kind": "Meerkeuze",
+   "q": "Waarom vindt Job de troost van zijn vrienden leeg?",
+   "options": [
+    "Ze komen te laat op bezoek",
+    "Ze praten te zacht",
+    "Hun antwoorden kloppen niet met wat er gebeurt"
+   ],
+   "answer": 2,
+   "exp": "De vrienden houden vast aan hun regel, terwijl het leven vaak anders loopt.",
+   "passage": {
+    "chapter": 21,
+    "from": 34,
+    "to": 34
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_21_vraag2",
+   "kind": "Meerkeuze",
+   "q": "Wat begrijpt Job niet?",
+   "options": [
+    "Waarom zijn vrienden zo ver weg wonen",
+    "Waarom mensen muziek maken bij een feest",
+    "Waarom het mensen die God afwijzen goed kan gaan"
+   ],
+   "answer": 2,
+   "exp": "Job ziet voorspoed bij mensen die niets van God willen weten.",
+   "passage": {
+    "chapter": 21,
+    "from": 7,
+    "to": 15
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-job_21_koppel",
+   "pairs": [
+    [
+     "De kinderen",
+     "huppelen als een kudde"
+    ],
+    [
+     "De reizigers",
+     "hebben veel gezien"
+    ],
+    [
+     "De begrafenis",
+     "veel mensen lopen mee"
+    ]
+   ],
+   "exp": "Dit zijn beelden en voorbeelden die Job gebruikt (11, 29 en 32-33).",
+   "passage": {
+    "chapter": 21,
+    "from": 11,
+    "to": 33
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Niet alleen Job vraagt dit",
+   "body": "Ook de dichter van Psalm 73 worstelt met de voorspoed van mensen die niet om God geven. Hij was er bijna door onderuitgegaan. In het heiligdom leert hij naar hun einde te kijken.",
+   "passages": [
+    {
+     "book": "Psalmen",
+     "chapter": 73,
+     "from": 2,
+     "to": 3
+    },
+    {
+     "book": "Psalmen",
+     "chapter": 73,
+     "from": 16,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Welk onrecht vind jij moeilijk te begrijpen? Zou je daar net zo open over durven zijn als Job?"
+  }
+ ]
+}

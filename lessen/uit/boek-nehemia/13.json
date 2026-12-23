@@ -1,0 +1,298 @@
+{
+ "title": "Als Nehemia terugkomt",
+ "chapter": 13,
+ "book": "Nehemia",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een eerlijk slot",
+   "body": "Nehemia is een tijd terug geweest bij de koning. Als hij weer in Jeruzalem komt, blijkt veel van de belofte uit hoofdstuk 10 niet nageleefd.",
+   "facts": [
+    {
+     "icon": "warning",
+     "label": "Tobia",
+     "value": "Een Ammoniet die de bouw van de muur had tegengewerkt"
+    },
+    {
+     "icon": "calendar",
+     "label": "Sabbat",
+     "value": "De wekelijkse rustdag, apart voor God"
+    },
+    {
+     "icon": "pray",
+     "label": "Gedenk mij",
+     "value": "Een kort gebed van Nehemia dat steeds terugkomt"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-nehemia_13_context",
+   "kind": "Wie is het?",
+   "q": "Wie is Tobia?",
+   "options": [
+    "Een tegenstander van de bouw van de muur",
+    "De hogepriester die de muur inwijdde",
+    "Een zanger die bij de tempel woonde"
+   ],
+   "answer": 0,
+   "exp": "Tobia werkte eerder Nehemia tegen. Nu duikt hij op in de tempel zelf.",
+   "passage": {
+    "book": "Nehemia",
+    "chapter": 2,
+    "from": 19,
+    "to": 19
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Nehemia 13",
+   "scenes": [
+    {
+     "title": "Een kamer in de tempel",
+     "ref": "Nehemia 13:1-9",
+     "icon": "house",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Uit het boek van Mozes wordt gelezen dat Ammonieten en Moabieten niet bij de gemeente van God mogen horen. Het volk zondert de vreemden daarom af."
+      },
+      {
+       "k": "text",
+       "text": "Eerder had de priester Eljasib aan Tobia een grote kamer in de tempel gegeven. Die was eigenlijk voor offers en voorraden."
+      },
+      {
+       "k": "text",
+       "text": "Nehemia was toen niet in de stad. Als hij het hoort, gooit hij Tobia's spullen naar buiten en laat de kamers reinigen."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom is Nehemia zo boos over die kamer?",
+       "options": [
+        "Tobia betaalde er te weinig huur voor",
+        "Een tegenstander kreeg plek in Gods huis, waar de gaven horen"
+       ],
+       "answer": 1,
+       "reply": "De kamer was bedoeld voor wat bij de dienst van God hoort. Die plek krijgt Nehemia terug."
+      }
+     ]
+    },
+    {
+     "title": "Lege handen voor de Levieten",
+     "ref": "Nehemia 13:10-14",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De Levieten en zangers kregen hun deel niet. Daarom waren ze weggegaan om op hun eigen akkers te werken."
+      },
+      {
+       "k": "text",
+       "text": "Nehemia spreekt de leiders hard aan en vraagt waarom Gods huis in de steek is gelaten. Hij haalt de Levieten terug."
+      },
+      {
+       "k": "text",
+       "text": "Het volk brengt weer de tienden, en betrouwbare mannen gaan de voorraden verdelen."
+      }
+     ]
+    },
+    {
+     "title": "Handel op de rustdag",
+     "ref": "Nehemia 13:15-22",
+     "icon": "calendar",
+     "place": "Tyrus",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Op de sabbat wordt er gewerkt en verkocht. Handelaars uit Tyrus brengen vis en andere waren de stad in."
+      },
+      {
+       "k": "text",
+       "text": "Nehemia laat voor de sabbat de poorten sluiten en zet er wachters bij. De handelaars die buiten de muur wachten, stuurt hij met een waarschuwing weg."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe zorgt Nehemia dat er op de sabbat niet meer gehandeld wordt?",
+       "options": [
+        "Hij laat de poorten dicht en bewaken",
+        "Hij verbiedt het volk om vis te eten"
+       ],
+       "answer": 0,
+       "reply": "De muur die het volk beschermt, helpt nu ook om de rustdag te bewaren."
+      }
+     ]
+    },
+    {
+     "title": "Huwelijken en priesters",
+     "ref": "Nehemia 13:23-31",
+     "icon": "family",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Sommige mannen zijn getrouwd met vrouwen uit Asdod, Ammon en Moab. Veel van hun kinderen spreken de taal van de Joden niet."
+      },
+      {
+       "k": "text",
+       "text": "Nehemia is woedend. Hij vervloekt hen, slaat sommigen en laat hen zweren dat het niet meer gebeurt. Hij wijst op koning Salomo, die door vreemde vrouwen ging zondigen."
+      },
+      {
+       "k": "text",
+       "text": "Zelfs in de familie van de hogepriester is iemand getrouwd met een dochter van Sanballat, een tegenstander. Nehemia jaagt hem weg."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom noemt Nehemia koning Salomo?",
+       "options": [
+        "Als voorbeeld van een koning die de muur bouwde",
+        "Als waarschuwing: zelfs hij ging zo de fout in"
+       ],
+       "answer": 1,
+       "reply": "Als het zo'n grote koning overkwam, kan het ieder overkomen. Het gaat Nehemia om trouw aan God."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-nehemia_13_volgorde",
+   "q": "In welke volgorde pakt het hoofdstuk deze zaken aan?",
+   "items": [
+    "De kamer van Tobia wordt leeggemaakt",
+    "De Levieten krijgen weer hun deel",
+    "De poorten gaan dicht op de sabbat",
+    "Nehemia treedt op tegen de huwelijken"
+   ],
+   "exp": "Nehemia gaat punt voor punt de dingen langs die zijn misgegaan.",
+   "passage": {
+    "chapter": 13,
+    "from": 4,
+    "to": 28
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek de korte gebeden van Nehemia. Wat vraagt hij aan God, en op welke momenten doet hij dat?",
+   "passages": [
+    {
+     "chapter": 13,
+     "from": 10,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-nehemia_13_levieten",
+   "kind": "Meerkeuze",
+   "q": "Waarom waren de Levieten en zangers bij de tempel weggegaan?",
+   "options": [
+    "Ze kregen niet wat hun toekwam en moesten op het land werken",
+    "Nehemia had hen voor straf weggestuurd",
+    "De tempel was door vijanden in brand gestoken"
+   ],
+   "answer": 0,
+   "exp": "Zonder hun deel konden ze niet leven van hun werk in de tempel.",
+   "passage": {
+    "chapter": 13,
+    "from": 10,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-nehemia_13_denk",
+   "kind": "Denkvraag",
+   "q": "Wat leert dit slot over de belofte uit hoofdstuk 10?",
+   "options": [
+    "Het volk heeft zich er zonder moeite aan gehouden",
+    "Goede voornemens kunnen snel weer wegzakken",
+    "De belofte was alleen bedoeld voor Nehemia zelf"
+   ],
+   "answer": 1,
+   "exp": "Tempel, Levieten, sabbat en huwelijken: juist daarover waren afspraken gemaakt, en daar gaat het mis.",
+   "passage": {
+    "chapter": 13,
+    "from": 10,
+    "to": 18
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-nehemia_13_kinderen",
+   "kind": "Meerkeuze",
+   "q": "Wat valt Nehemia op aan veel kinderen uit de gemengde huwelijken?",
+   "options": [
+    "Ze mogen niet naar de stad komen",
+    "Ze werken op de rustdag in de wijnpers",
+    "Ze spreken de taal van de Joden niet"
+   ],
+   "answer": 2,
+   "exp": "Veel kinderen spreken half de taal van een ander volk. Dat is een van de dingen die Nehemia ziet.",
+   "passage": {
+    "chapter": 13,
+    "from": 23,
+    "to": 24
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-nehemia_13_koppel",
+   "pairs": [
+    [
+     "De tempelkamer",
+     "Tobia's spullen gaan eruit"
+    ],
+    [
+     "De sabbat",
+     "de poorten gaan op slot"
+    ],
+    [
+     "De voorraden",
+     "betrouwbare mannen verdelen ze"
+    ]
+   ],
+   "exp": "Bij elk probleem neemt Nehemia een duidelijke maatregel.",
+   "passage": {
+    "chapter": 13,
+    "from": 7,
+    "to": 19
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Wat er met Salomo gebeurde",
+   "body": "Koningen vertelt dat de vrouwen van Salomo zijn hart naar andere goden trokken. Daarom kijkt Nehemia met zoveel zorg naar deze huwelijken. Zijn harde optreden wordt verteld, niet als opdracht aan de lezer gegeven.",
+   "passages": [
+    {
+     "book": "1 Koningen",
+     "chapter": 11,
+     "from": 1,
+     "to": 6
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Het boek eindigt met een gebed om door God herinnerd te worden. Waarvan zou jij hopen dat Hij het onthoudt?"
+  }
+ ]
+}

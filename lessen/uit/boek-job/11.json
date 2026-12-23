@@ -1,0 +1,272 @@
+{
+ "title": "Zofar weet het zeker",
+ "chapter": 11,
+ "book": "Job",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "De derde vriend",
+   "body": "Nu spreekt Zofar, een van de drie vrienden. Wat hij zegt, is zijn eigen mening. Aan het einde van het boek zegt God dat de vrienden niet goed over Hem gesproken hebben (Job 42:7).",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Wie spreekt",
+     "value": "Zofar uit Naäma"
+    },
+    {
+     "icon": "search",
+     "label": "Zijn idee",
+     "value": "Job lijdt omdat hij iets verkeerd heeft gedaan"
+    },
+    {
+     "icon": "warning",
+     "label": "Let op",
+     "value": "Mooie woorden over God, maar verkeerd toegepast op Job"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-job_11_context",
+   "kind": "Meerkeuze",
+   "q": "Hoe moet je de woorden van Zofar lezen?",
+   "options": [
+    "Als de mening van een vriend, niet zomaar als waarheid",
+    "Als een boodschap die God hem heeft gegeven",
+    "Als het antwoord van God op Jobs vragen"
+   ],
+   "answer": 0,
+   "exp": "Zofar is een mens met een eigen kijk. God keurt de woorden van de vrienden later af (Job 42:7).",
+   "passage": {
+    "chapter": 11,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Job 11",
+   "scenes": [
+    {
+     "title": "Te veel woorden",
+     "ref": "Job 11:1-6",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Zofar begint hard. Volgens hem praat Job te veel en mag dat niet onbeantwoord blijven. Hij beschuldigt Job zelfs van leugens en spot."
+      },
+      {
+       "k": "text",
+       "text": "Job zegt dat hij rein is. Zofar wenst dat God zelf zou spreken. Dan zou blijken dat God nog niet eens alle schuld van Job straft."
+      },
+      {
+       "k": "ask",
+       "q": "Wat denkt Zofar over Jobs ellende?",
+       "options": [
+        "Job krijgt veel meer straf dan hij verdient",
+        "Job heeft eigenlijk nog minder straf dan hij verdient",
+        "Job heeft niets verkeerds gedaan en lijdt toch"
+       ],
+       "answer": 1,
+       "reply": "Dat is erg hard tegen iemand die zoveel verloren heeft. Het is Zofars idee, niet dat van de verteller."
+      }
+     ]
+    },
+    {
+     "title": "Hoger dan de hemel",
+     "ref": "Job 11:7-12",
+     "icon": "mountain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan spreekt Zofar over Gods grootheid. Een mens kan God niet doorgronden, dat betekent: helemaal begrijpen."
+      },
+      {
+       "k": "text",
+       "text": "Hij gebruikt vier maten: Gods wijsheid is hoger dan de hemel, dieper dan het dodenrijk, langer dan de aarde en breder dan de zee."
+      },
+      {
+       "k": "ask",
+       "q": "Wat wil Zofar met deze beelden zeggen?",
+       "options": [
+        "God woont ver weg en ziet Job niet",
+        "De aarde is groter dan mensen denken",
+        "God is te groot voor mensen om te doorgronden"
+       ],
+       "answer": 2,
+       "reply": "Dat klinkt mooi. Toch doet Zofar alsof hij zelf wel precies weet wat God van Job vindt."
+      },
+      {
+       "k": "text",
+       "text": "Hij voegt eraan toe dat God slechte mensen kent en hun kwaad ziet. Daarmee bedoelt hij ook Job."
+      }
+     ]
+    },
+    {
+     "title": "Doe het kwaad weg",
+     "ref": "Job 11:13-20",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Zofar geeft raad: richt je hart op God, strek je handen naar Hem uit en doe het onrecht uit je huis weg."
+      },
+      {
+       "k": "text",
+       "text": "Dan, belooft hij, wordt alles licht. Job zal zijn moeite vergeten en veilig slapen. Voor slechte mensen ziet hij geen uitweg."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 11,
+        "from": 17,
+        "to": 18
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-job_11_volgorde",
+   "q": "Hoe bouwt Zofar zijn toespraak op?",
+   "items": [
+    "Hij verwijt Job zijn vele woorden",
+    "Hij zegt dat God niet te doorgronden is",
+    "Hij roept Job op het kwaad weg te doen",
+    "Hij belooft een veilige toekomst"
+   ],
+   "exp": "Eerst het verwijt, dan Gods grootheid, dan de raad en de belofte.",
+   "passage": {
+    "chapter": 11,
+    "from": 1,
+    "to": 19
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vraag je bij elke zin af: klopt dit over God, en klopt het ook voor Job?",
+   "passages": [
+    {
+     "chapter": 11,
+     "from": 7,
+     "to": 15
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_11_raad",
+   "kind": "Meerkeuze",
+   "q": "Wat moet Job volgens Zofar doen?",
+   "options": [
+    "Zwijgen en rustig afwachten",
+    "Zijn vrienden om vergeving vragen",
+    "Zich tot God richten en het kwaad wegdoen"
+   ],
+   "answer": 2,
+   "exp": "Zofar gaat ervan uit dat er bij Job onrecht te vinden is (11:13-14).",
+   "passage": {
+    "chapter": 11,
+    "from": 13,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_11_denk",
+   "kind": "Denkvraag",
+   "q": "Waar gaat Zofar de fout in?",
+   "options": [
+    "Hij zegt dat God groter is dan een mens",
+    "Hij denkt dat Jobs lijden wel door zonde moet komen",
+    "Hij praat over wat er later kan gebeuren"
+   ],
+   "answer": 1,
+   "exp": "De lezer weet uit hoofdstuk 1 en 2 dat Jobs ellende geen straf voor zonde is.",
+   "passage": {
+    "chapter": 11,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_11_groot",
+   "kind": "Meerkeuze",
+   "q": "Wat zegt Zofar over Gods wijsheid?",
+   "options": [
+    "Een mens kan haar niet helemaal begrijpen",
+    "Een mens kan haar leren door lang te leven",
+    "Alleen Job heeft haar ontdekt"
+   ],
+   "answer": 0,
+   "exp": "Ze is hoger dan de hemel en breder dan de zee (11:7-9).",
+   "passage": {
+    "chapter": 11,
+    "from": 7,
+    "to": 9
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-job_11_koppel",
+   "pairs": [
+    [
+     "Het verwijt",
+     "Job praat te veel"
+    ],
+    [
+     "De raad",
+     "doe het onrecht weg"
+    ],
+    [
+     "De belofte",
+     "dan slaap je veilig"
+    ]
+   ],
+   "exp": "Verwijt, raad en belofte horen bij Zofars idee dat schuld de oorzaak is.",
+   "passage": {
+    "chapter": 11,
+    "from": 2,
+    "to": 19
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Waar woorden en daden verschillen",
+   "body": "De drie vrienden kwamen om Job te troosten. In het begin zaten zij zeven dagen zwijgend bij hem, omdat zij zagen hoe groot zijn verdriet was. Nu zij praten, wordt het troosten veel moeilijker.",
+   "passages": [
+    {
+     "book": "Job",
+     "chapter": 2,
+     "from": 11,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wanneer helpt zwijgen en luisteren meer dan een goed bedoelde verklaring?"
+  }
+ ]
+}

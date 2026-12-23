@@ -1,0 +1,304 @@
+{
+ "title": "Een jonge man neemt het woord",
+ "chapter": 32,
+ "book": "Job",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een nieuwe stem",
+   "body": "Jobs woorden zijn klaar en de drie vrienden antwoorden niet meer. Dan blijkt er nog iemand te luisteren: Elihu. Hij is jonger dan de anderen.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Nieuw",
+     "value": "Elihu, zoon van Baracheël"
+    },
+    {
+     "icon": "calendar",
+     "label": "Leeftijd",
+     "value": "Jonger dan Job en de vrienden"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Waar zijn we in Job?",
+   "body": "Hier begint een nieuw deel: de toespraken van Elihu.",
+   "current": 2,
+   "parts": [
+    {
+     "icon": "house",
+     "title": "Het begin",
+     "range": "1-2",
+     "desc": "Job verliest bijna alles."
+    },
+    {
+     "icon": "people",
+     "title": "De gesprekken",
+     "range": "3-31",
+     "desc": "Job en drie vrienden."
+    },
+    {
+     "icon": "question",
+     "title": "Elihu",
+     "range": "32-37",
+     "desc": "Een vierde stem."
+    },
+    {
+     "icon": "water",
+     "title": "God spreekt",
+     "range": "38-41",
+     "desc": "Vragen uit de storm."
+    },
+    {
+     "icon": "star",
+     "title": "Het slot",
+     "range": "42",
+     "desc": "Antwoord en herstel."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-job_32_context",
+   "kind": "Wie is het?",
+   "q": "Wie begint in dit deel te spreken?",
+   "options": [
+    "Zofar, een van de drie vrienden",
+    "Elihu, een jongere man",
+    "Een zoon van Job"
+   ],
+   "answer": 1,
+   "exp": "Elihu neemt het woord als de drie mannen zwijgen (32:5-6).",
+   "passage": {
+    "chapter": 32,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Job 32",
+   "scenes": [
+    {
+     "title": "Boos op beide kanten",
+     "ref": "Job 32:1-5",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De verteller legt uit wat er gebeurt. De drie mannen stoppen, omdat Job zichzelf rechtvaardig vindt. Elihu wordt kwaad."
+      },
+      {
+       "k": "text",
+       "text": "Hij is boos op Job, omdat Job vooral zichzelf gelijk geeft en niet God. Hij is ook boos op de vrienden: zij hadden geen antwoord en veroordeelden Job toch."
+      },
+      {
+       "k": "ask",
+       "q": "Wat verwijt Elihu de drie vrienden?",
+       "options": [
+        "Dat zij Job veroordelen zonder goed antwoord",
+        "Dat zij te snel weer naar huis zijn gegaan",
+        "Dat zij Job in alles gelijk hebben gegeven"
+       ],
+       "answer": 0,
+       "reply": "Elihu vindt dat zij Job schuldig noemden, maar hem niet konden weerleggen."
+      }
+     ]
+    },
+    {
+     "title": "Jong, maar niet dom",
+     "ref": "Job 32:6-10",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Elihu zegt dat hij eerst niet durfde. Hij dacht: wie oud is, heeft wijsheid."
+      },
+      {
+       "k": "text",
+       "text": "Maar volgens hem is het de geest in de mens, de adem van de Almachtige, die inzicht geeft. Oud zijn is niet genoeg."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 32,
+        "from": 8,
+        "to": 9
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waar komt inzicht volgens Elihu vandaan?",
+       "options": [
+        "Van een hoge plaats in de stad",
+        "Van de adem van de Almachtige",
+        "Van het aantal jaren dat je leeft"
+       ],
+       "answer": 1,
+       "reply": "Daarom vindt Elihu dat ook een jonge man mag meepraten."
+      }
+     ]
+    },
+    {
+     "title": "Vol van woorden",
+     "ref": "Job 32:11-22",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Elihu heeft goed geluisterd. Niemand van de drie heeft Job overtuigd. Hij wil het op zijn eigen manier proberen."
+      },
+      {
+       "k": "text",
+       "text": "Hij voelt zich als een volle wijnzak zonder opening, die bijna barst. Hij moet spreken om lucht te krijgen."
+      },
+      {
+       "k": "text",
+       "text": "Hij zegt dat hij niemand zal voortrekken of vleien. Vleien is mooi praten om iemand te plezieren."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-job_32_volgorde",
+   "q": "Wat gebeurt er achter elkaar in Job 32?",
+   "items": [
+    "De drie mannen stoppen met antwoorden",
+    "Elihu legt uit waarom hij wachtte",
+    "Hij zegt waar inzicht vandaan komt",
+    "Hij zegt dat hij niet zal vleien"
+   ],
+   "exp": "Van het zwijgen (1) naar het wachten (6-7), het inzicht (8) en de belofte eerlijk te zijn (21-22).",
+   "passage": {
+    "chapter": 32,
+    "from": 1,
+    "to": 22
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op hoe lang Elihu nodig heeft voor hij aan de zaak zelf begint. Wat zegt dat over hem, denk je?",
+   "passages": [
+    {
+     "chapter": 32,
+     "from": 6,
+     "to": 20
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_32_wacht",
+   "kind": "Meerkeuze",
+   "q": "Waarom heeft Elihu tot nu toe gezwegen?",
+   "options": [
+    "Hij was pas net aangekomen",
+    "De anderen waren ouder dan hij",
+    "Job had hem verboden te spreken"
+   ],
+   "answer": 1,
+   "exp": "Uit respect voor hun leeftijd wachtte hij (32:4 en 6).",
+   "passage": {
+    "chapter": 32,
+    "from": 4,
+    "to": 6
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-job_32_koppel",
+   "pairs": [
+    [
+     "Job",
+     "vindt zichzelf rechtvaardig"
+    ],
+    [
+     "De drie vrienden",
+     "hebben geen antwoord meer"
+    ],
+    [
+     "Elihu",
+     "kan niet langer zwijgen"
+    ]
+   ],
+   "exp": "Zo begint het nieuwe deel (32:1, 5 en 18-20).",
+   "passage": {
+    "chapter": 32,
+    "from": 1,
+    "to": 20
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_32_tf",
+   "kind": "Waar of onwaar",
+   "q": "Elihu kiest helemaal de kant van de drie vrienden.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij is boos op Job en ook op de vrienden (32:2-3).",
+   "passage": {
+    "chapter": 32,
+    "from": 2,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_32_zak",
+   "kind": "Denkvraag",
+   "q": "Wat laat het beeld van de volle wijnzak zien?",
+   "options": [
+    "Elihu heeft te veel wijn gedronken",
+    "Elihu wil liever weer naar huis gaan",
+    "Elihu kan zijn woorden niet langer binnenhouden"
+   ],
+   "answer": 2,
+   "exp": "Als een zak die bijna barst, moet hij zich uiten om lucht te krijgen (32:19-20).",
+   "passage": {
+    "chapter": 32,
+    "from": 19,
+    "to": 20
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Hoe moet je Elihu horen?",
+   "body": "Wat Elihu zegt, is zijn eigen mening. Sommige uitleggers zien hem als iemand die de weg bereidt voor Gods woorden. Anderen vinden dat hij vooral de vrienden herhaalt.",
+   "facts": [
+    {
+     "icon": "question",
+     "label": "Open vraag",
+     "value": "In het slot wordt Elihu niet genoemd"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Elihu wachtte lang voor hij iets zei. Wanneer is wachten voor jou goed, en wanneer moet je juist spreken?"
+  }
+ ]
+}

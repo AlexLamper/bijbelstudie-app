@@ -1,0 +1,32 @@
+{"title":"Naar Jeruzalem","chapter":2,"book":"Nehemia","steps":[
+ {"t":"info","stage":"Context","title":"Een riskant moment","body":"Nehemia heeft gehoord dat de muur van Jeruzalem kapot is, en hij heeft gebeden. Nu is het een paar maanden later.","facts":[{"icon":"crown","label":"De koning","value":"Arthahsasta, koning van Perzië"},{"icon":"water","label":"Zijn taak","value":"Als schenker geeft Nehemia de koning zijn wijn"},{"icon":"warning","label":"Spannend","value":"Hij was nog nooit verdrietig geweest waar de koning bij was"}]},
+ {"t":"mc","stage":"Context","id":"boek-nehemia_2_context","kind":"Meerkeuze","q":"Welk werk doet Nehemia aan het hof?","options":["Hij is schenker van de koning","Hij is aanvoerder van het leger","Hij is priester in het paleis"],"answer":0,"exp":"Nehemia brengt de koning zijn wijn en staat daardoor dicht bij hem (2:1).","passage":{"chapter":2,"from":1,"to":1}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Nehemia 2","scenes":[
+  {"title":"De koning merkt het","ref":"Nehemia 2:1-4","icon":"question","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Bij het schenken van de wijn ziet de koning dat Nehemia er verdrietig uitziet. Ziek is hij niet, dus moet er iets anders zijn."},
+   {"k":"text","text":"Nehemia wordt heel bang. Toch vertelt hij de waarheid: de stad waar zijn voorouders begraven zijn, ligt in puin."},
+   {"k":"text","text":"Dan vraagt de koning wat hij wil. Voordat Nehemia antwoordt, bidt hij tot de God van de hemel."},
+   {"k":"ask","q":"Wat doet Nehemia vlak voor hij de koning antwoordt?","options":["Hij bidt tot God","Hij vraagt raad aan Hanani"],"answer":0,"reply":"Midden in het gesprek richt Nehemia zich eerst tot God, en spreekt daarna."}]},
+  {"title":"Verlof en brieven","ref":"Nehemia 2:5-9","icon":"scroll","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nehemia vraagt of de koning hem naar Juda wil sturen om de stad te herbouwen. De koningin zit erbij. Ze spreken een tijd af en de koning stemt toe."},
+   {"k":"text","text":"Nehemia vraagt ook brieven voor de bestuurders onderweg, en hout voor poorten, muur en huis."},
+   {"k":"text","text":"Hij krijgt het. Volgens Nehemia komt dat doordat God hem goed gezind is. De koning stuurt ook officieren en ruiters mee."},
+   {"k":"ask","q":"Hoe verklaart Nehemia dat de koning alles geeft?","options":["Hij heeft de koning slim overgehaald","De goede hand van God was over hem"],"answer":1,"reply":"Nehemia had goed nagedacht over wat nodig was, maar hij geeft God de eer."}]},
+  {"title":"Een nachtelijke ronde","ref":"Nehemia 2:11-16","icon":"search","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Sanballat en Tobia zijn al boos: er komt iemand die iets goeds wil voor Israël. Intussen komt Nehemia in Jeruzalem aan."},
+   {"k":"text","text":"Na drie dagen gaat hij 's nachts op pad, met weinig mannen en een rijdier. Niemand weet nog wat God hem op het hart heeft gegeven."},
+   {"k":"text","text":"Hij bekijkt de kapotte muren en verbrande poorten. Op een plek kan zijn rijdier er niet eens meer door."}]},
+  {"title":"Laten we bouwen","ref":"Nehemia 2:17-20","icon":"hand","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Nu spreekt Nehemia de mensen toe. Hij zegt 'wij': kijk in welke ellende wij zijn. Laten we de muur herbouwen."},
+   {"k":"text","text":"Hij vertelt hoe God hem geholpen heeft en wat de koning zei. De mensen antwoorden dat ze gaan bouwen."},
+   {"k":"text","text":"Sanballat, Tobia en Gesem spotten en vragen of zij in opstand komen. Nehemia antwoordt dat de God van de hemel het zal laten lukken."},
+   {"k":"verse","passage":{"chapter":2,"from":20,"to":20}}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-nehemia_2_volgorde","q":"Zet Nehemia 2 in de goede volgorde","items":["De koning ziet Nehemia's verdriet","Nehemia krijgt brieven en reist","Hij bekijkt 's nachts de muur","Hij roept de mensen op te bouwen"],"exp":"Van het paleis gaat het naar de reis, de inspectie en de oproep.","passage":{"chapter":2,"from":1,"to":18}},
+ {"t":"read","stage":"Lezen","wise":"Let bij het gesprek met de koning op het moment tussen zijn vraag en Nehemia's antwoord.","passages":[{"chapter":2,"from":1,"to":8},{"chapter":2,"from":17,"to":18}]},
+ {"t":"mc","stage":"Begrip","id":"boek-nehemia_2_nacht","kind":"Meerkeuze","q":"Wat weten de leiders in Jeruzalem tijdens Nehemia's nachtelijke ronde?","options":["Ze hebben hem zelf om de ronde gevraagd","Ze weten nog niets van zijn plan","Ze hebben het plan al afgekeurd"],"answer":1,"exp":"Nehemia had nog aan niemand verteld wat hij wilde doen (2:16).","passage":{"chapter":2,"from":16,"to":16}},
+ {"t":"mc","stage":"Begrip","id":"boek-nehemia_2_spot","kind":"Meerkeuze","q":"Wat antwoordt Nehemia als de tegenstanders spotten?","options":["Dat God het werk zal laten lukken","Dat hij eerst toestemming aan hen vraagt","Dat hij het werk voorlopig uitstelt"],"answer":0,"exp":"Nehemia vertrouwt op de God van de hemel en zegt dat zij gaan bouwen (2:20).","passage":{"chapter":2,"from":20,"to":20}},
+ {"t":"match","stage":"Begrip","id":"boek-nehemia_2_koppel","pairs":[["Arthahsasta","geeft verlof en brieven"],["Sanballat","is ontevreden over Nehemia's komst"],["De mensen in Jeruzalem","besluiten te gaan bouwen"]],"exp":"De koning helpt (2:8), Sanballat is boos (2:10) en het volk zegt ja (2:18).","passage":{"chapter":2,"from":8,"to":18}},
+ {"t":"mc","stage":"Begrip","id":"boek-nehemia_2_denk","kind":"Denkvraag","q":"Waarom zijn de mensen bereid om te gaan bouwen?","options":["Omdat de koning hen dwingt om te werken","Omdat Sanballat belooft mee te helpen","Omdat Nehemia vertelt hoe God en de koning hem hielpen"],"answer":2,"exp":"Het verhaal over Gods goede hand en de woorden van de koning geeft hun moed (2:18).","passage":{"chapter":2,"from":18,"to":18}},
+ {"t":"info","stage":"Verdieping","title":"Bidden en plannen","body":"In dit hoofdstuk bidt Nehemia en denkt hij ook vooruit. Hij weet welke brieven en welk hout hij nodig heeft. Eerst kijkt hij zelf, pas daarna spreekt hij de mensen toe. Het boek zet vertrouwen op God en goed voorbereiden naast elkaar."},
+ {"t":"reflect","stage":"Verdieping","q":"Nehemia kijkt eerst in stilte en spreekt daarna. Wanneer zou dat voor jou verstandig zijn?"}
+]}

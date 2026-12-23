@@ -1,0 +1,269 @@
+{
+ "title": "Onrecht dat blijft liggen",
+ "chapter": 24,
+ "book": "Job",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Job kijkt naar de slachtoffers",
+   "body": "Job is nog aan het woord. Hij denkt nu niet alleen aan zichzelf, maar ook aan arme mensen die onrecht lijden.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Wie spreekt",
+     "value": "Job, als vervolg op hoofdstuk 23"
+    },
+    {
+     "icon": "calendar",
+     "label": "Zijn vraag",
+     "value": "Waarom zien we Gods dag van rechtspreken niet?"
+    },
+    {
+     "icon": "question",
+     "label": "Moeilijk stuk",
+     "value": "Vers 18-24 wordt verschillend uitgelegd"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-job_24_context",
+   "kind": "Meerkeuze",
+   "q": "Over wie maakt Job zich in dit hoofdstuk ook zorgen?",
+   "options": [
+    "Over rijke kooplieden",
+    "Over arme mensen die onrecht lijden",
+    "Over de priesters"
+   ],
+   "answer": 1,
+   "exp": "Job beschrijft hoe armen, wezen en weduwen worden uitgebuit.",
+   "passage": {
+    "chapter": 24,
+    "from": 2,
+    "to": 4
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Job 24",
+   "scenes": [
+    {
+     "title": "Wanneer komt het recht?",
+     "ref": "Job 24:1-4",
+     "icon": "calendar",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Job vraagt waarom God geen vaste tijden laat zien om recht te spreken. Wie Hem kent, ziet die dagen niet."
+      },
+      {
+       "k": "text",
+       "text": "Intussen verzetten mensen grenspalen, zodat ze land inpikken. Ze stelen kudden en nemen de ezel van een wees en het rund van een weduwe."
+      }
+     ]
+    },
+    {
+     "title": "Het leven van de armen",
+     "ref": "Job 24:5-12",
+     "icon": "desert",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De armen zoeken eten als wilde ezels in de woestijn. Ze hebben geen kleren tegen de kou, worden nat van de regen en schuilen tegen de rotsen."
+      },
+      {
+       "k": "text",
+       "text": "Ze dragen korenschoven en hebben honger. Ze persen druiven en hebben dorst. In de stad klinkt gekreun en er lijkt niets te gebeuren."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is zo wrang aan het werk van deze arme mensen?",
+       "options": [
+        "Ze werken met eten en drinken, maar lijden honger en dorst",
+        "Ze hoeven niet te werken, maar doen het toch",
+        "Ze krijgen te veel eten en moeten het weggooien"
+       ],
+       "answer": 0,
+       "reply": "Zij doen het zware werk, maar anderen genieten ervan."
+      }
+     ]
+    },
+    {
+     "title": "Werk in het donker",
+     "ref": "Job 24:13-17",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Er zijn mensen die het licht mijden. Een moordenaar treft de arme, en iemand die overspel pleegt, wacht tot het schemert. Een dief breekt in."
+      },
+      {
+       "k": "text",
+       "text": "Ze denken dat niemand hen ziet. De ochtend is voor hen juist iets om bang voor te zijn."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom houden deze mensen niet van het licht?",
+       "options": [
+        "In het licht is het te warm om te werken",
+        "In het licht kan hun kwaad ontdekt worden",
+        "In het licht kunnen ze slecht zien"
+       ],
+       "answer": 1,
+       "reply": "Het donker is voor hen een schuilplaats. Daarom is de ochtend een bedreiging."
+      }
+     ]
+    },
+    {
+     "title": "En hun einde?",
+     "ref": "Job 24:18-25",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Daarna gaat het over het einde van zulke mensen. God kan hun rust geven, maar Zijn ogen letten op wat zij doen."
+      },
+      {
+       "k": "text",
+       "text": "Ze staan een korte tijd hoog en worden dan afgesneden, als de top van een korenaar. Job sluit af: wie kan bewijzen dat ik lieg?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-job_24_volgorde",
+   "q": "Zet de stappen van Job 24 in de goede volgorde",
+   "items": [
+    "Een vraag over Gods tijd om recht te spreken",
+    "Een beschrijving van arme mensen",
+    "Mensen die kwaad doen in het donker",
+    "Het einde van wie hoog stond"
+   ],
+   "exp": "Vers 1, dan 5-12, dan 13-17 en tot slot 18-24.",
+   "passage": {
+    "chapter": 24,
+    "from": 1,
+    "to": 25
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees dit als door de ogen van iemand zonder jas en zonder eten. Wie doet hem dat aan?",
+   "passages": [
+    {
+     "chapter": 24,
+     "from": 2,
+     "to": 12
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_24_grens",
+   "kind": "Meerkeuze",
+   "q": "Waarom is het verzetten van een grenspaal zo erg?",
+   "options": [
+    "Je kunt dan de weg niet meer vinden",
+    "Je pakt daarmee land van een ander af",
+    "Je mag een paal nooit aanraken"
+   ],
+   "answer": 1,
+   "exp": "Een grenspaal geeft aan waar iemands land ophoudt. Wie hem verzet, steelt grond.",
+   "passage": {
+    "chapter": 24,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_24_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom past dit hoofdstuk niet bij de regel van de vrienden?",
+   "options": [
+    "Job beweert dat arme mensen altijd schuldig zijn",
+    "Job zegt dat God niets van mensen weet",
+    "Job ziet onschuldigen lijden en mist de snelle straf"
+   ],
+   "answer": 2,
+   "exp": "Als straf altijd direct kwam, zouden de armen niet zo lang lijden onder anderen.",
+   "passage": {
+    "chapter": 24,
+    "from": 1,
+    "to": 12
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_24_donker2",
+   "kind": "Meerkeuze",
+   "q": "Waar rekenen de mensen op die in het donker kwaad doen?",
+   "options": [
+    "Dat de armen hen zullen helpen",
+    "Dat niemand hen zal zien",
+    "Dat de ochtend hen beschermt"
+   ],
+   "answer": 1,
+   "exp": "Ze wachten op de schemering omdat ze denken dat geen oog hen ziet.",
+   "passage": {
+    "chapter": 24,
+    "from": 14,
+    "to": 17
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-job_24_koppel",
+   "pairs": [
+    [
+     "De wees",
+     "zijn ezel wordt weggedreven"
+    ],
+    [
+     "De moordenaar",
+     "treft de arme"
+    ],
+    [
+     "De korenaar",
+     "beeld voor een plotseling einde"
+    ]
+   ],
+   "exp": "Zie vers 3, vers 14 en vers 24.",
+   "passage": {
+    "chapter": 24,
+    "from": 3,
+    "to": 24
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Wie spreekt in vers 18-24?",
+   "body": "Deze verzen klinken anders dan de rest: ze lijken te zeggen dat het slecht afloopt met kwaaddoeners. Sommige uitleggers denken dat Job hier de vrienden aanhaalt of een wens uitspreekt. Anderen lezen het als Jobs eigen overtuiging dat God uiteindelijk oordeelt."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Job ziet mensen die anderen niet opmerken. Wie in jouw omgeving wordt gemakkelijk over het hoofd gezien?"
+  }
+ ]
+}

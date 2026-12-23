@@ -1,0 +1,27 @@
+{"title":"Bespot en alleen","chapter":30,"book":"Job","steps":[
+{"t":"info","stage":"Context","title":"Van eer naar schande","body":"In het vorige hoofdstuk vertelde Job hoe men hem vroeger eerde. Nu zet hij daar zijn leven van nu tegenover. Zijn woorden zijn bitter en eerlijk.","facts":[{"icon":"warning","label":"Toon","value":"Een klacht"},{"icon":"question","label":"Begin","value":"Maar nu - alles is omgekeerd"}]},
+{"t":"mc","stage":"Context","id":"boek-job_30_context","kind":"Meerkeuze","q":"Wat doet Job in dit hoofdstuk?","options":["Hij klaagt over zijn leven van nu","Hij dankt voor zijn nieuwe geluk","Hij geeft zijn vrienden gelijk"],"answer":0,"exp":"Job vertelt over spot, pijn en het zwijgen van God (30:1, 17 en 20).","passage":{"chapter":30,"from":1,"to":1}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Job 30","scenes":[
+{"title":"Uitgelachen","ref":"Job 30:1-10","icon":"crowd","place":null,"visual":"none","beats":[
+{"k":"text","text":"Jongere mannen lachen Job nu uit. Hun families stonden heel laag in aanzien. Job spreekt hard en met minachting over hen."},
+{"k":"text","text":"Deze mensen waren zelf verjaagd en leefden met honger in dorre streken. Nu maken zij liedjes over Job en spugen zelfs voor zijn gezicht."},
+{"k":"ask","q":"Waarom is deze spot voor Job extra pijnlijk?","options":["Zelfs mensen zonder enig aanzien kijken op hem neer","Zijn eigen leraren lachen hem nu openlijk uit","De koning heeft bevolen dat men hem bespot"],"answer":0,"reply":"Vroeger stonden oude mannen voor hem op. Nu spot iedereen, tot de laagsten toe."}]},
+{"title":"Aangevallen en ziek","ref":"Job 30:11-19","icon":"heal","place":null,"visual":"none","beats":[
+{"k":"text","text":"Job ziet hierin ook Gods hand: God heeft hem vernederd, en daarom houden die mensen zich niet meer in."},
+{"k":"text","text":"Angsten jagen hem op. 's Nachts doet zijn lichaam pijn en hij krijgt geen rust. Hij voelt zich in de modder gegooid, niet meer dan stof en as."}]},
+{"title":"Geen antwoord","ref":"Job 30:20-23","icon":"pray","place":null,"visual":"none","beats":[
+{"k":"text","text":"Dan spreekt Job niet meer over God, maar tegen God. Hij roept, maar krijgt geen antwoord."},
+{"k":"verse","passage":{"chapter":30,"from":20,"to":21}},
+{"k":"text","text":"Hij vindt dat God hard voor hem is geworden. Hij verwacht dat hij zal sterven."},
+{"k":"ask","q":"Tegen wie spreekt Job in dit stuk?","options":["Tegen de spotters","Tegen God zelf","Tegen Elifaz"],"answer":1,"reply":"Ook in zijn verwijt blijft Job zich tot God richten."}]},
+{"title":"De harp klaagt","ref":"Job 30:24-31","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"Job had zelf meegehuild met mensen die het zwaar hadden. Hij hoopte op het goede en op licht, maar er kwam kwaad en donker."},
+{"k":"text","text":"Zijn huid is donker en zijn lichaam gloeit. Zijn muziek is een klaaglied geworden."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-job_30_volgorde","q":"Hoe is de klacht van Job opgebouwd?","items":["Mensen lachen hem uit","Pijn houdt hem 's nachts wakker","Hij roept tot God","Zijn muziek wordt een klaaglied"],"exp":"Eerst de spot (1-10), dan de pijn (16-19), het roepen (20-23) en het slot (31).","passage":{"chapter":30,"from":1,"to":31}},
+{"t":"read","stage":"Lezen","wise":"Lees dit als een gebed dat schuurt. Waar verandert 'Hij' in 'Gij' of 'U', en wat doet dat met de toon?","passages":[{"chapter":30,"from":16,"to":26}]},
+{"t":"mc","stage":"Begrip","id":"boek-job_30_medelijden","kind":"Meerkeuze","q":"Wat zegt Job over zijn houding tegenover mensen met zware dagen?","options":["Hij liet hun zaken aan anderen over","Hij huilde om hen en leefde met hen mee","Hij zei hun dat ze zelf schuldig waren"],"answer":1,"exp":"Juist daarom valt het hem zo zwaar dat hem nu kwaad overkomt (30:25-26).","passage":{"chapter":30,"from":25,"to":26}},
+{"t":"match","stage":"Begrip","id":"boek-job_30_koppel","pairs":[["De spotters","maken liedjes over Job"],["De nacht","brengt pijn en geen rust"],["De harp","klinkt nu als rouw"]],"exp":"Job beschrijft dit in 30:9, 17 en 31.","passage":{"chapter":30,"from":9,"to":31}},
+{"t":"mc","stage":"Begrip","id":"boek-job_30_tf","kind":"Waar of onwaar","q":"Job doet alsof het goed met hem gaat als hij met God spreekt.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij zegt open dat God niet antwoordt en hard voor hem lijkt (30:20-21).","passage":{"chapter":30,"from":20,"to":21}},
+{"t":"mc","stage":"Begrip","id":"boek-job_30_denk","kind":"Denkvraag","q":"Wat maakt de klacht in vers 26 zo scherp?","options":["Job had goed verwacht en kreeg juist kwaad","Job had niets verwacht en kreeg toch iets","Job had kwaad gewild voor anderen"],"answer":0,"exp":"Zijn hoop op licht liep uit op donker.","passage":{"chapter":30,"from":26,"to":26}},
+{"t":"info","stage":"Verdieping","title":"Mag je zo tegen God praten?","body":"Job zegt harde dingen. Aan het einde van het boek zegt God tegen de vrienden dat zij niet juist over Hem spraken, zoals Job. Uitleggers denken verschillend over hoe ver dat oordeel reikt.","passages":[{"book":"Job","chapter":42,"from":7,"to":7}]},
+{"t":"reflect","stage":"Verdieping","q":"Job durft zijn teleurstelling uit te spreken. Wat helpt jou om eerlijk te zeggen dat het niet goed gaat?"}]}

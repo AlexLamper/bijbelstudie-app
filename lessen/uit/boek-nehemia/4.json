@@ -1,0 +1,32 @@
+{"title":"Bouwen onder dreiging","chapter":4,"book":"Nehemia","steps":[
+ {"t":"info","stage":"Context","title":"Van spot naar gevaar","body":"De muur wordt hersteld. Niet iedereen is daar blij mee. In sommige Bijbels telt dit hoofdstuk de verzen anders.","facts":[{"icon":"warning","label":"Tegenstanders","value":"Sanballat en Tobia, die al eerder spotten"},{"icon":"house","label":"Kwetsbaar","value":"Zolang de muur niet af is, is de stad slecht beschermd"}]},
+ {"t":"mc","stage":"Context","id":"boek-nehemia_4_context","kind":"Meerkeuze","q":"Wie zijn al eerder tegen Nehemia's plan?","options":["De priesters van Jeruzalem","Sanballat en Tobia","De koning van Perzië"],"answer":1,"exp":"Sanballat en Tobia waren al boos en spotten met het plan.","passage":{"chapter":4,"from":1,"to":3}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Nehemia 4","scenes":[
+  {"title":"Spot en een gebed","ref":"Nehemia 4:1-6","icon":"warning","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Sanballat wordt woedend en maakt de Joden belachelijk. Tobia zegt dat zelfs een vos hun stenen muur kapot zou maken."},
+   {"k":"text","text":"Nehemia keert zich tot God. Hij bidt: God, hoor hoe wij veracht worden. Hij vraagt God ook om de vijanden te straffen."},
+   {"k":"text","text":"Het volk bouwt door, want het wil graag werken. Al snel is de hele muur rondom tot de helft klaar."},
+   {"k":"ask","q":"Wat doet het volk na de spot?","options":["Het bouwt door","Het stopt en gaat naar huis"],"answer":0,"reply":"De spot houdt het werk niet tegen. De mensen zetten zich er met hart en ziel voor in."}]},
+  {"title":"Een plan om aan te vallen","ref":"Nehemia 4:7-9","icon":"people","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Als de gaten in de muur dichtgaan, worden de vijanden nog bozer. Zij spreken samen af om Jeruzalem aan te vallen en verwarring te zaaien."},
+   {"k":"text","text":"Nehemia en de zijnen doen twee dingen: zij bidden tot God en zij zetten wachters neer, dag en nacht."},
+   {"k":"ask","q":"Hoe reageren zij op het plan van de vijanden?","options":["Ze bidden en zetten wachters neer","Ze bidden en laten de wacht weg"],"answer":0,"reply":"Vertrouwen op God en zelf waakzaam zijn horen hier bij elkaar."}]},
+  {"title":"Moe en bang","ref":"Nehemia 4:10-15","icon":"heart","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Nu komt de moeheid. De dragers raken uitgeput en er ligt veel puin. Ook waarschuwen Joden uit de omgeving steeds weer voor een aanval."},
+   {"k":"text","text":"Nehemia zet de mensen per familie bij elkaar, met wapens. Hij zegt: wees niet bang, denk aan de grote Heer en strijd voor je familie."},
+   {"k":"verse","passage":{"chapter":4,"from":14,"to":14}},
+   {"k":"text","text":"De vijanden horen dat hun plan bekend is. God heeft het laten mislukken. Iedereen gaat weer aan het werk."}]},
+  {"title":"Een hand aan het werk","ref":"Nehemia 4:16-23","icon":"hand","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Vanaf nu werkt de helft van Nehemia's mannen, en de andere helft houdt de wapens vast. Ook de bouwers dragen een zwaard."},
+   {"k":"text","text":"De bouwers staan ver uit elkaar. Klinkt de bazuin (een hoorn), dan komen zij daar samen. Nehemia zegt: onze God zal voor ons strijden."},
+   {"k":"text","text":"Er wordt gewerkt van de vroege morgen tot de sterren verschijnen. 's Nachts blijven de mensen in de stad om te waken."},
+   {"k":"ask","q":"Waar is de bazuin voor?","options":["Om het einde van de werkdag te vieren","Om iedereen bij gevaar bij elkaar te roepen"],"answer":1,"reply":"Omdat de bouwers verspreid staan, is een duidelijk signaal nodig."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-nehemia_4_volgorde","q":"Hoe loopt de spanning in dit hoofdstuk op?","items":["De vijanden spotten","Zij plannen een aanval","Het volk krijgt wapens","Bouwen en waken gaan samen"],"exp":"De spot wordt een plan om aan te vallen. Daarna organiseert Nehemia de verdediging.","passage":{"chapter":4,"from":1,"to":23}},
+ {"t":"read","stage":"Lezen","wise":"Zoek de zinnen waarin God genoemd wordt en kijk wat de mensen op dat moment zelf doen.","passages":[{"chapter":4,"from":7,"to":23}]},
+ {"t":"mc","stage":"Begrip","id":"boek-nehemia_4_moe","kind":"Meerkeuze","q":"Wat maakt het werk zwaar, naast de dreiging van buiten?","options":["De koning neemt het hout weer terug","De priesters verbieden het werk","De dragers zijn moe en er ligt veel puin"],"answer":2,"exp":"De kracht van de dragers raakt op en er is veel puin (4:10).","passage":{"chapter":4,"from":10,"to":10}},
+ {"t":"mc","stage":"Begrip","id":"boek-nehemia_4_roep","kind":"Meerkeuze","q":"Wat zegt Nehemia tegen de mensen als zij in gevaar zijn?","options":["Vlucht snel naar de bergen rond de stad","Wees niet bang en denk aan de grote Heer","Wacht tot de koning soldaten stuurt"],"answer":1,"exp":"Hij wijst op God en roept op om voor hun familie te strijden (4:14).","passage":{"chapter":4,"from":14,"to":14}},
+ {"t":"match","stage":"Begrip","id":"boek-nehemia_4_koppel","pairs":[["Tobia","spot over een vos"],["De wachters","letten dag en nacht op"],["De man met de bazuin","staat bij Nehemia"]],"exp":"Zie vers 3, vers 9 en vers 18.","passage":{"chapter":4,"from":3,"to":18}},
+ {"t":"mc","stage":"Begrip","id":"boek-nehemia_4_denk","kind":"Denkvraag","q":"Welk beeld van vertrouwen geeft dit hoofdstuk?","options":["Wie op God vertrouwt, hoeft zelf niets te doen","Ze rekenen op God en blijven zelf ook waakzaam","Wapens en wachters maken bidden overbodig"],"answer":1,"exp":"Zij bidden en zetten wacht (4:9), en Nehemia zegt dat God voor hen strijdt terwijl zij klaarstaan (4:20).","passage":{"chapter":4,"from":9,"to":9}},
+ {"t":"info","stage":"Verdieping","title":"Een hard gebed","body":"Nehemia vraagt God om de spotters te straffen en hun zonde niet te bedekken. Zulke gebeden staan vaker in het Oude Testament, ook in de Psalmen. Opvallend is dat Nehemia het oordeel aan God voorlegt. In dit hoofdstuk gaan de Joden niet zelf in de aanval."},
+ {"t":"reflect","stage":"Verdieping","q":"De mensen zijn moe en bang, maar gaan samen verder. Wat helpt jou om vol te houden als iets zwaar wordt?"}
+]}

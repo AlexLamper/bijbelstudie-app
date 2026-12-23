@@ -1,0 +1,277 @@
+{
+ "title": "Alleen de randen van Gods werk",
+ "chapter": 26,
+ "book": "Job",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Job reageert fel en verwonderd",
+   "body": "Bildad sprak kort over Gods grootheid. Job begint met spot en gaat daarna zelf over Gods macht spreken, nog ruimer dan Bildad.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Wie spreekt",
+     "value": "Job"
+    },
+    {
+     "icon": "water",
+     "label": "Beelden",
+     "value": "Water, wolken, zee en hemel"
+    },
+    {
+     "icon": "book",
+     "label": "Stijl",
+     "value": "Dichtertaal: beelden, geen natuurkundeles"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-job_26_context",
+   "kind": "Meerkeuze",
+   "q": "Hoe moet je de beelden in dit hoofdstuk lezen?",
+   "options": [
+    "Als een lesboek over de natuur",
+    "Als dichtertaal over Gods macht",
+    "Als een verslag van een reis"
+   ],
+   "answer": 1,
+   "exp": "Job spreekt als dichter. Met beelden laat hij voelen hoe groot God is.",
+   "passage": {
+    "chapter": 26,
+    "from": 7,
+    "to": 13
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Job 26",
+   "scenes": [
+    {
+     "title": "Wat een hulp",
+     "ref": "Job 26:1-4",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Job vraagt Bildad spottend wat een geweldige hulp hij is geweest voor iemand zonder kracht en zonder wijsheid. Hij bedoelt het tegendeel."
+      },
+      {
+       "k": "text",
+       "text": "Ook vraagt hij: voor wie waren die woorden eigenlijk bedoeld, en uit welke bron komen ze?"
+      },
+      {
+       "k": "ask",
+       "q": "Wat bedoelt Job met zijn woorden over hulp?",
+       "options": [
+        "Bildad heeft hem juist niet geholpen",
+        "Bildad is de beste raadgever die hij kent",
+        "Bildad moet hem geld lenen"
+       ],
+       "answer": 0,
+       "reply": "Job gebruikt ironie: hij zegt iets moois en bedoelt het omgekeerde."
+      }
+     ]
+    },
+    {
+     "title": "Tot in het dodenrijk",
+     "ref": "Job 26:5-6",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu gaat Job zelf over God spreken. Hij begint heel diep: bij de doden onder het water."
+      },
+      {
+       "k": "text",
+       "text": "Zelfs het dodenrijk ligt open voor God. Niets is voor Hem bedekt."
+      }
+     ]
+    },
+    {
+     "title": "Hemel, water en zee",
+     "ref": "Job 26:7-13",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God hangt de aarde op aan niets. Hij bindt water in wolken, en toch scheuren die niet. Hij trekt een grens over het water, waar licht en donker elkaar raken."
+      },
+      {
+       "k": "text",
+       "text": "Door Zijn kracht overwint Hij de woeste zee. Door Zijn Geest wordt de hemel mooi, en Zijn hand treft of vormt de snelle slang."
+      },
+      {
+       "k": "ask",
+       "q": "Wat laat Job zien met de wolken en de zee?",
+       "options": [
+        "Dat de natuur sterker is dan God",
+        "Dat God macht heeft over alles wat Hij maakte",
+        "Dat mensen het weer kunnen sturen"
+       ],
+       "answer": 1,
+       "reply": "Van wolk tot zee: alles blijft binnen de grenzen die God stelt."
+      }
+     ]
+    },
+    {
+     "title": "Nog maar een fluistering",
+     "ref": "Job 26:14",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Na al deze grote beelden zegt Job dat dit nog maar de randen zijn van wat God doet."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 26,
+        "from": 14,
+        "to": 14
+       }
+      },
+      {
+       "k": "text",
+       "text": "Wij vangen dus maar een klein beetje op. Wie kan dan Zijn volle macht begrijpen?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-job_26_volgorde",
+   "q": "Zet de stappen van Job in de goede volgorde",
+   "items": [
+    "Spot over de hulp van Bildad",
+    "God ziet tot in het dodenrijk",
+    "God heerst over wolken en zee",
+    "Dit is nog maar een klein stukje"
+   ],
+   "exp": "Job gaat van Bildad (2-4) naar de diepte (5-6), de hemel en de zee (7-13) en zijn slot (14).",
+   "passage": {
+    "chapter": 26,
+    "from": 2,
+    "to": 14
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Volg de blik van Job: eerst omlaag, dan omhoog, dan over het water. Waar eindigt hij?",
+   "passages": [
+    {
+     "chapter": 26,
+     "from": 5,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_26_randen",
+   "kind": "Meerkeuze",
+   "q": "Wat zegt Job aan het slot over onze kennis van God?",
+   "options": [
+    "Wij begrijpen alles als we goed nadenken",
+    "Wij kennen maar een klein deel",
+    "Wij kunnen helemaal niets van Hem horen"
+   ],
+   "answer": 1,
+   "exp": "Er is iets van God te horen, maar het is maar een klein stukje van het geheel.",
+   "passage": {
+    "chapter": 26,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_26_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom is het opvallend dat juist Job zo over God spreekt?",
+   "options": [
+    "Omdat hij nooit eerder over God heeft gesproken",
+    "Omdat hij het met alles van Bildad eens is",
+    "Omdat hij lijdt en toch Gods grootheid ziet"
+   ],
+   "answer": 2,
+   "exp": "Job heeft veel vragen over Gods weg met hem. Toch bezingt hij Gods macht.",
+   "passage": {
+    "chapter": 26,
+    "from": 7,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_26_spot2",
+   "kind": "Meerkeuze",
+   "q": "Wat doet Job aan het begin van zijn antwoord?",
+   "options": [
+    "Hij bedankt Bildad voor zijn goede hulp",
+    "Hij spot met de hulp die Bildad gaf",
+    "Hij vraagt Bildad om nog meer raad"
+   ],
+   "answer": 1,
+   "exp": "Job zegt iets moois over Bildads hulp en bedoelt het omgekeerde.",
+   "passage": {
+    "chapter": 26,
+    "from": 2,
+    "to": 4
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-job_26_koppel",
+   "pairs": [
+    [
+     "De aarde",
+     "hangt aan niets"
+    ],
+    [
+     "De wolken",
+     "houden water vast"
+    ],
+    [
+     "Het dodenrijk",
+     "ligt open voor God"
+    ]
+   ],
+   "exp": "Zie vers 7, vers 8 en vers 6.",
+   "passage": {
+    "chapter": 26,
+    "from": 6,
+    "to": 8
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Het monster in de zee",
+   "body": "In oude dichtertaal staan een woeste zee en een slang vaak voor chaos: krachten die alles bedreigen. Sommige vertalingen noemen hier de naam Rahab, een zeemonster. Job zegt: zelfs die chaos kan niet tegen God op."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Waar merk jij in de natuur iets dat groter is dan je kunt begrijpen?"
+  }
+ ]
+}

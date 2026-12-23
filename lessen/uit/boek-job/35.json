@@ -1,0 +1,266 @@
+{
+ "title": "Kijk eens omhoog",
+ "chapter": 35,
+ "book": "Job",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Heeft goed leven zin?",
+   "body": "Elihu spreekt opnieuw. Hij hoort in Jobs woorden de vraag wat rechtvaardig leven oplevert. Daarop wil hij Job en de vrienden antwoorden.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Wie spreekt",
+     "value": "Elihu"
+    },
+    {
+     "icon": "question",
+     "label": "Vraag",
+     "value": "Wat heb je eraan om goed te leven?"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-job_35_context",
+   "kind": "Meerkeuze",
+   "q": "Op welke vraag gaat Elihu nu in?",
+   "options": [
+    "Of Job opnieuw moet trouwen",
+    "Of de vrienden mogen vertrekken",
+    "Of goed leven iets uitmaakt"
+   ],
+   "answer": 2,
+   "exp": "Elihu haalt Jobs vraag aan naar het voordeel van niet zondigen (35:3).",
+   "passage": {
+    "chapter": 35,
+    "from": 2,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Job 35",
+   "scenes": [
+    {
+     "title": "Hoger dan de wolken",
+     "ref": "Job 35:1-8",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Elihu zegt: kijk naar de hemel en de wolken. Ze zijn veel hoger dan jij. Zo ver staat God boven de mens."
+      },
+      {
+       "k": "text",
+       "text": "Als je zondigt, breng je God geen schade toe. Als je goed doet, maak je Hem niet rijker."
+      },
+      {
+       "k": "text",
+       "text": "Je daden raken wel mensen: je kwaad treft iemand zoals jij, en je goede daden komen bij mensen terecht."
+      },
+      {
+       "k": "ask",
+       "q": "Wie merkt volgens Elihu de gevolgen van wat je doet?",
+       "options": [
+        "Vooral de mensen om je heen",
+        "Vooral de wolken en de hemel",
+        "Helemaal niemand, ook geen mens"
+       ],
+       "answer": 0,
+       "reply": "God wordt er niet armer of rijker van, medemensen merken het wel."
+      }
+     ]
+    },
+    {
+     "title": "Roepen in de nood",
+     "ref": "Job 35:9-13",
+     "icon": "crowd",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Onderdrukte mensen schreeuwen om hulp. Maar niemand vraagt: waar is God, mijn Maker, die liederen geeft in de nacht?"
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 35,
+        "from": 10,
+        "to": 11
+       }
+      },
+      {
+       "k": "text",
+       "text": "Volgens Elihu blijft het antwoord uit door de trots van slechte mensen. God luistert niet naar leeg geroep."
+      },
+      {
+       "k": "ask",
+       "q": "Wat mist Elihu in het roepen van de mensen?",
+       "options": [
+        "Dat zij werkelijk naar God vragen",
+        "Dat zij hard genoeg schreeuwen",
+        "Dat zij eerst een offer brengen"
+       ],
+       "answer": 0,
+       "reply": "Zij willen van de druk af, maar zoeken hun Maker niet."
+      }
+     ]
+    },
+    {
+     "title": "Wacht op Hem",
+     "ref": "Job 35:14-16",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Job zegt dat hij God niet ziet. Elihu antwoordt: je zaak ligt voor Hem, wacht dus op Hem."
+      },
+      {
+       "k": "text",
+       "text": "Toch is Elihu scherp: hij vindt dat Job veel woorden gebruikt zonder inzicht."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-job_35_volgorde",
+   "q": "Wat zegt Elihu na elkaar?",
+   "items": [
+    "Kijk naar de hoge wolken",
+    "Jouw daden raken mensen",
+    "Zij roepen, maar vragen niet naar God",
+    "Je zaak ligt bij God, wacht op Hem"
+   ],
+   "exp": "Van de hemel (5) naar de mensen (8), het roepen (9-12) en het wachten (14).",
+   "passage": {
+    "chapter": 35,
+    "from": 5,
+    "to": 14
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vers 10 spreekt over liederen in de nacht. Lees het met de verzen eromheen en vraag je af wie daar zingt of zwijgt.",
+   "passages": [
+    {
+     "chapter": 35,
+     "from": 5,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_35_tf",
+   "kind": "Waar of onwaar",
+   "q": "Volgens Elihu heeft God de goede daden van mensen nodig om niet tekort te komen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij zegt juist dat een mens God niets geeft wat Hij mist (35:7).",
+   "passage": {
+    "chapter": 35,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_35_wacht",
+   "kind": "Meerkeuze",
+   "q": "Welk advies geeft Elihu aan Job, die God niet ziet?",
+   "options": [
+    "Zoek je recht bij de vrienden",
+    "Wacht op God",
+    "Stop met denken aan je zaak"
+   ],
+   "answer": 1,
+   "exp": "De zaak ligt voor Gods aangezicht, daarom moet Job wachten (35:14).",
+   "passage": {
+    "chapter": 35,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-job_35_koppel",
+   "pairs": [
+    [
+     "De wolken",
+     "zijn hoger dan de mens"
+    ],
+    [
+     "De onderdrukten",
+     "roepen om hulp"
+    ],
+    [
+     "De Maker",
+     "geeft liederen in de nacht"
+    ]
+   ],
+   "exp": "Deze beelden staan in 35:5, 9 en 10.",
+   "passage": {
+    "chapter": 35,
+    "from": 5,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_35_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom wijst Elihu Job op de wolken?",
+   "options": [
+    "Om te voorspellen dat er regen komt",
+    "Om te laten zien hoe hoog God boven de mens staat",
+    "Om te zeggen dat God te ver weg is om te bestaan"
+   ],
+   "answer": 1,
+   "exp": "Als de wolken al zo ver boven Job zijn, is God dat zeker (35:5).",
+   "passage": {
+    "chapter": 35,
+    "from": 5,
+    "to": 5
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Later komt God zelf",
+   "body": "Elihu wijst op de hemel en de wolken. Even later spreekt God uit een storm en stelt Hij Job zelf vragen. Hoe Elihu daarbij past, zien uitleggers verschillend.",
+   "passages": [
+    {
+     "book": "Job",
+     "chapter": 38,
+     "from": 1,
+     "to": 2
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Stel dat niemand het ziet en het je niets oplevert: welke goede gewoonte zou jij toch willen houden?"
+  }
+ ]
+}
