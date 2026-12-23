@@ -57,20 +57,9 @@ class AnalyticsEvents {
   static const crossRefOpened = 'crossref_opened';
   static const crossRefFollowed = 'crossref_followed';
 
-  /// The tree's own funnel (PROGRESS_TREE_GROWTH_PLAN.md §13). Numbers travel as
-  /// strings, which the server's number and boolean props accept.
-  ///
-  /// `level`, `step`, `phase` (the phase id) and `floored` ('true'/'false').
-  static const treeLevelupSeen = 'tree_levelup_seen';
-
-  /// `fromPos`, `toPos`: the tree's position before and after a lesson's XP.
-  static const treeGrowthMoment = 'tree_growth_moment';
-
-  /// `step`, `level`.
-  static const treeGroeiOpened = 'tree_groei_opened';
-
-  /// No props.
-  static const treeStudioOpened = 'tree_studio_opened';
+  /// The level-up card was shown. `level`, as a string. The wire name is the
+  /// one the server's allowlist knows.
+  static const levelUpSeen = 'tree_levelup_seen';
 
   /// The hands-on onboarding guide (`tour_controller.dart`). `step` is a
   /// [GuideStepId] id (mark/swipe/ask/study).

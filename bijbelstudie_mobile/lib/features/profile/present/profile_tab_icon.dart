@@ -7,10 +7,7 @@ import 'profile_provider.dart';
 
 /// The Profiel tab's icon: the reader's own profile photo at 24 px.
 ///
-/// It used to be the progressTree, which is the account's *object* rather than
-/// the account itself - in a row of tabs the eye reads the last one as "me",
-/// and "me" is a face. The tree keeps its own place on Profiel and in the
-/// Voortgang screens.
+/// In a row of tabs the eye reads the last one as "me", and "me" is a face.
 ///
 /// `GET /me` returns `image`: the uploaded photo, or the Google / Apple
 /// picture. Without one - and while the request is still out, or if the image

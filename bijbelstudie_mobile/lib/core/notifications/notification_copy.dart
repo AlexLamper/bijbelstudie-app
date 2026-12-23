@@ -211,8 +211,8 @@ const Map<NotifType, List<VariantTemplate>> notificationCopy = {
     VariantTemplate('ms8', 'Nieuwe beloning verdiend',
         'Er staat een nieuwe mijlpaal op je profiel.'),
   ],
-  // Fired once, at exactly two days away. The copy never mentions the progress
-  // tree: it is about the Bible and the reader's place in it. The server pool in `lib/notificationCopy.ts` overrides
+  // Fired once, at exactly two days away. The copy is
+  // about the Bible and the reader's place in it. The server pool in `lib/notificationCopy.ts` overrides
   // these when `GET /notifications/copy?type=tree_wilting` has been fetched.
   NotifType.treeWilting: [
     VariantTemplate('tw6', 'Even tijd voor de Bijbel?',

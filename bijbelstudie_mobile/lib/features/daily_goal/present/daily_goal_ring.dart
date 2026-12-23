@@ -10,8 +10,7 @@ import '../../../core/theme/app_theme.dart';
 /// in `--success-fill`, which is the same green.
 ///
 /// The done colour is the app's success green, not the gold it used to be.
-/// Gold means Pro here - it is the colour of the Pro avatar ring
-/// (`kGoldRing`, `TreeRing.goud`) and of the Pro plate on the website - so a
+/// Gold means Pro here - it is the colour of the Pro plate on the website - so a
 /// gold ring on Start read as something bought rather than something done.
 /// Finishing today's reading is not a tier.
 ///

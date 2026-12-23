@@ -1,4 +1,3 @@
-import AudioToolbox
 import CoreHaptics
 import Flutter
 import UIKit
@@ -71,14 +70,6 @@ import flutter_local_notifications
         result(haptics.play(.medium))
       case "heavy":
         result(haptics.play(.heavy))
-      case "testCore":
-        result(haptics.testCore())
-      case "testSystem":
-        result(haptics.testSystem())
-      case "testVibrate":
-        result(haptics.testVibrate())
-      case "status":
-        result(haptics.status())
       default:
         result(FlutterMethodNotImplemented)
       }
@@ -209,8 +200,6 @@ final class AppHapticsPlayer {
   }
 
   private var engine: CHHapticEngine?
-  private var lastError: String?
-  private var lastStop: String?
 
   /// The generators are kept: one that is made and dropped per tick can stay
   /// silent.
@@ -246,9 +235,6 @@ final class AppHapticsPlayer {
       // No sound of its own, so it stays out of the music's audio session.
       made.playsHapticsOnly = true
       made.isAutoShutdownEnabled = true
-      made.stoppedHandler = { [weak self] reason in
-        DispatchQueue.main.async { self?.lastStop = "\(reason.rawValue)" }
-      }
       // The haptic server restarted: this engine is done, the next tick makes
       // a new one.
       made.resetHandler = { [weak self] in
@@ -257,7 +243,6 @@ final class AppHapticsPlayer {
       engine = made
       return made
     } catch {
-      lastError = "maken: \(error.localizedDescription)"
       return nil
     }
   }
@@ -278,10 +263,8 @@ final class AppHapticsPlayer {
         )
         let pattern = try CHHapticPattern(events: [event], parameters: [])
         try engine.makePlayer(with: pattern).start(atTime: CHHapticTimeImmediate)
-        lastError = nil
         return true
       } catch {
-        lastError = "spelen: \(error.localizedDescription)"
         self.engine = nil
       }
     }
@@ -305,32 +288,5 @@ final class AppHapticsPlayer {
     impacts[style] = generator
     generator.impactOccurred()
     generator.prepare()
-  }
-
-  // MARK: The test in the admin screen
-
-  func testCore() -> String {
-    playCore(.heavy) ? "afgespeeld" : "niet gelukt"
-  }
-
-  func testSystem() -> String {
-    playSystem(.heavy)
-    return "gevraagd"
-  }
-
-  /// The long buzz of a phone call, to tell a silent motor from a silent app.
-  func testVibrate() -> String {
-    AudioServicesPlaySystemSound(kSystemSoundID_Vibrate)
-    return "gevraagd"
-  }
-
-  func status() -> [String: String] {
-    [
-      "Core Haptics": supported ? "ja" : "nee",
-      "Energiebesparing": ProcessInfo.processInfo.isLowPowerModeEnabled ? "aan" : "uit",
-      "Laatste fout": lastError ?? "geen",
-      "Laatste stop": lastStop ?? "geen",
-      "iOS": UIDevice.current.systemVersion,
-    ]
   }
 }

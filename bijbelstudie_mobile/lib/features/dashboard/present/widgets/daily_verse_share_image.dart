@@ -7,9 +7,6 @@ import 'package:http/http.dart' as http;
 import 'package:path_provider/path_provider.dart';
 
 import '../../../../core/theme/app_theme.dart';
-import '../../../progress_tree/domain/verse_scene.dart';
-import '../../data/daily_verse_background_store.dart';
-import 'daily_verse_background.dart';
 import 'daily_verse_photo.dart';
 import 'daily_verse_scrim.dart';
 
@@ -28,14 +25,11 @@ const String _logoAsset = 'assets/images/app_icon.png';
 /// parked well outside the visible area holds a [RepaintBoundary], which is
 /// captured with [RenderRepaintBoundary.toImage] once the frame it was painted
 /// in has finished. The day's photo and the logo are precached first so the
-/// capture never catches either mid-decode (the tree page falls back to the
-/// photo too); the tree is painted, with `still: true`, on its first frame.
-/// On the photo background the photo is fetched full size from Pexels first,
-/// so it is not the bundled 900x1200 copy blown up; offline it is that copy.
+/// capture never catches either mid-decode.
+/// The photo is fetched full size from Pexels first, so it is not the bundled 900x1200 copy blown up; offline it is that copy.
 Future<String> renderDailyVerseShareImage(
   BuildContext context, {
-  required DailyVerseBackground background,
-  required VerseScene scene,
+  required String dayKey,
   required String text,
   required String reference,
   required String version,
@@ -43,12 +37,10 @@ Future<String> renderDailyVerseShareImage(
 }) async {
   final overlay = Overlay.of(context, rootOverlay: true);
   final mediaQuery = MediaQuery.of(context);
-  final photo = background == DailyVerseBackground.photo
-      ? await _fullSizePhoto(context, scene.key)
-      : null;
+  final photo = await _fullSizePhoto(context, dayKey);
   if (!context.mounted) throw StateError('Share source is gone');
   await Future.wait([
-    precacheImage(AssetImage(dailyVersePhotoAsset(scene.key)), context),
+    precacheImage(AssetImage(dailyVersePhotoAsset(dayKey)), context),
     precacheImage(const AssetImage(_logoAsset), context),
   ]);
 
@@ -76,8 +68,7 @@ Future<String> renderDailyVerseShareImage(
             child: Material(
               type: MaterialType.transparency,
               child: DailyVerseShareCanvas(
-                background: background,
-                scene: scene,
+                dayKey: dayKey,
                 photo: photo,
                 text: text,
                 reference: reference,
@@ -147,14 +138,13 @@ Future<ImageProvider?> _fullSizePhoto(BuildContext context, String dayKey) async
 }
 
 /// The status image itself, at [_logicalSize], laid out like the card on the
-/// Start tab: the reader's background under the card's scrim, "Tekst van de
+/// Start tab: the day's photo under the card's scrim, "Tekst van de
 /// dag" and the reference at the top left, the verse left aligned in serif
 /// below it, the licence notice and a small wordmark at the foot.
 class DailyVerseShareCanvas extends StatelessWidget {
   const DailyVerseShareCanvas({
     super.key,
-    required this.background,
-    required this.scene,
+    required this.dayKey,
     this.photo,
     required this.text,
     required this.reference,
@@ -162,8 +152,8 @@ class DailyVerseShareCanvas extends StatelessWidget {
     this.attribution,
   });
 
-  final DailyVerseBackground background;
-  final VerseScene scene;
+  /// `yyyymmdd`, see [dailyVersePhotoAsset].
+  final String dayKey;
 
   /// The full-size photo, when it could be fetched; else the bundled asset.
   final ImageProvider? photo;
@@ -187,10 +177,7 @@ class DailyVerseShareCanvas extends StatelessWidget {
     return Stack(
       fit: StackFit.expand,
       children: [
-        if (background == DailyVerseBackground.photo)
-          DailyVersePhoto(dayKey: scene.key, image: photo)
-        else
-          DailyVerseBackgroundView(kind: background, scene: scene, still: true),
+        DailyVersePhoto(dayKey: dayKey, image: photo),
         const DailyVersePhotoScrim(),
         Padding(
           // Clear of the status viewer's progress bar and name at the top,

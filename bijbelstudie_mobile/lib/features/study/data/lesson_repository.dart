@@ -11,7 +11,7 @@ import '../domain/lesson_models.dart';
 final lessonRepositoryProvider = Provider((ref) {
   return LessonRepository(
     ref.watch(apiClientProvider),
-    // The XP a finished lesson earns grows the progress tree the moment the
+    // The XP a finished lesson earns moves the level the moment the
     // completing write returns - the same bus the streak and notes use.
     onXp: (xp) => ref.read(treeAnimationEventProvider.notifier).push(xp),
   );
@@ -66,8 +66,8 @@ class LessonRepository {
 
   final ApiClient _apiClient;
 
-  /// Forwards the `xp` object of a completing write to the progress tree. See
-  /// [XpSink]. Null in tests and wherever no tree is listening.
+  /// Forwards the `xp` object of a completing write to the XP bus. See
+  /// [XpSink]. Null in tests and wherever nothing is listening.
   final XpSink? _onXp;
 
   /// The lesson itself: steps, passage, translation, commentary and prose.
@@ -142,7 +142,7 @@ class LessonRepository {
       final completion = data['completion'];
 
       // Exactly what the website's `StudyFlowShell` does with `completion.xp`:
-      // hand it to the tree, which ignores a grant of nothing (a repeat).
+      // hand it to the bus, which ignores a grant of nothing (a repeat).
       if (completion is Map<String, dynamic>) _onXp?.call(completion['xp']);
 
       return LessonPatchResult(

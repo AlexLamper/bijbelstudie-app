@@ -32,10 +32,9 @@ class _AppLifecycleObserver with WidgetsBindingObserver {
       case AppLifecycleState.resumed:
         _refreshSession(_ref);
         _onForeground(_ref);
-        // The tree wilts with time, not with what the app did, so a session
-        // resumed the next morning has to re-read it or the reader sees
-        // yesterday's health until they navigate somewhere that refetches.
-        _refreshTree();
+        // Streak and freezes move with time, and XP may have been earned on
+        // the website, so a resumed session re-reads them.
+        _refreshLevel();
       // No recompute on pause: launch/resume and every completion already
       // re-arm the batch, and a cancel-then-schedule pass started while the OS
       // suspends the app can be cut off halfway, leaving the day unarmed.
@@ -47,12 +46,12 @@ class _AppLifecycleObserver with WidgetsBindingObserver {
     }
   }
 
-  void _refreshTree() {
+  void _refreshLevel() {
     // Only when something is already listening: waking a disposed provider on
     // every foreground would add a request for a screen nobody is looking at.
     if (!_ref.exists(treeStateProvider)) return;
     Future(() => _ref.read(treeStateProvider.notifier).refresh()).catchError(
-        (Object e) => debugPrint('[Lifecycle] tree refresh failed: $e'));
+        (Object e) => debugPrint('[Lifecycle] level refresh failed: $e'));
   }
 }
 

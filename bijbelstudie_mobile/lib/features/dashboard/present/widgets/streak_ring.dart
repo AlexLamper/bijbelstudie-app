@@ -14,11 +14,6 @@ import 'home_header_actions.dart';
 /// The header's streak button (`RETENTION_PLAN.md` §3.1): a pill with an
 /// orange flame and the number of days in a row.
 ///
-/// It replaces the miniature ProgressTree that used to sit here with a number in
-/// its corner - that read as a profile avatar, not as a streak, and the avatar
-/// is already in the tab bar. The tree itself is unchanged on Profiel and in
-/// the detail sheet.
-///
 /// A reader measured on a week goal instead of a daily streak gets the same
 /// pill with `done/target` and a check rather than a flame, since a flame
 /// would say something untrue about what is being counted.

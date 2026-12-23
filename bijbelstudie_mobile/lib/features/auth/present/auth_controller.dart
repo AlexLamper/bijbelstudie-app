@@ -178,7 +178,7 @@ class AuthController extends AsyncNotifier<User?> {
     // Publishing a different account id resets every session-scoped provider
     // (see [sessionAccountProvider]).
     state = AsyncValue.data(user);
-    // The tree is per account. Whatever was loaded before this sign-in
+    // Level, XP and streak are per account. Whatever was loaded before this sign-in
     // belonged to someone else (or to this address before it was deleted and
     // re-created), so it is fetched again rather than shown as if it were
     // this reader's.

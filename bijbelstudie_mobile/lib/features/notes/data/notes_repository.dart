@@ -152,7 +152,7 @@ class NotesRepository {
   final ApiClient _apiClient;
   final ContentCache? _cache;
 
-  /// Forwards the `xp` a new note earned to the progress tree. See [XpSink].
+  /// Forwards the `xp` a new note earned to the XP bus. See [XpSink].
   /// Private so the test fakes that `implements` this class need not declare it.
   final XpSink? _onXp;
 

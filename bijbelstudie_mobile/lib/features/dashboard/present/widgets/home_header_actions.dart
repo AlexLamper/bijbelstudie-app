@@ -9,9 +9,8 @@ import '../../../friends/present/friends_providers.dart';
 
 /// The round buttons on the right of the Start tab's header.
 ///
-/// The header used to carry the account's tree with a number in it, which read
-/// as an avatar rather than as a streak. It is now the dagdoel ring, a
-/// vriendenkring button and a flame pill; the avatar lives in the tab bar, where it belongs.
+/// The dagdoel ring, a vriendenkring button and a flame pill; the avatar lives
+/// in the tab bar.
 ///
 class HomeHeaderActions extends StatelessWidget {
   const HomeHeaderActions({super.key, required this.streak});

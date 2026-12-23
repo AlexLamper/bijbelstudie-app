@@ -109,7 +109,7 @@ class ProfileScreen extends ConsumerWidget {
       quiet(ref.refresh(highlightsListProvider.future)),
       quiet(ref.refresh(bookmarksProvider.future)),
       quiet(ref.refresh(referralOverviewProvider.future)),
-      // The tree's own refresh keeps what is on screen if the fetch fails.
+      // This refresh keeps what is on screen if the fetch fails.
       ref.read(treeStateProvider.notifier).refresh(),
     ]);
   }
@@ -135,8 +135,7 @@ class _ProfileBody extends ConsumerWidget {
           padding: const EdgeInsets.fromLTRB(24, 10, 20, 0),
           child: _HeaderBar(profile: profile),
         ),
-        // The level-up celebration used to hang off the tree avatar in this
-        // header; this invisible host keeps it firing from the Profiel tab.
+        // Invisible: fires an owed level-up celebration from the Profiel tab.
         const LevelUpCelebrationHost(),
         Padding(
           padding: const EdgeInsets.fromLTRB(24, 14, 20, 0),

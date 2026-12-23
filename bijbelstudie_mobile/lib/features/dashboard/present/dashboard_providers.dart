@@ -15,7 +15,7 @@ import '../data/dashboard_repository.dart';
 ///
 /// Now it opens on the last good `/dashboard` payload and swaps in the fresh
 /// one when it arrives - the same trick `TreeStateNotifier` already used for
-/// the Profiel tab's tree. Nothing about what is rendered changes; only when.
+/// the Profiel tab. Nothing about what is rendered changes; only when.
 class DashboardNotifier extends AsyncNotifier<DashboardData> {
   /// The `PayloadCache` key of the last good `/dashboard` payload. Public so
   /// the plan can read the reader's read map off it without a request
@@ -128,7 +128,7 @@ class StreakView {
 /// tile, the streak popup and the bookcase ladder all read this.
 ///
 /// It used to be two: Start read `/dashboard` (plus the [StreakEcho] of the
-/// last read), Profiel read the progress tree's `/levensboom` payload. The tree
+/// last read), Profiel read the `/gamification` payload. That one
 /// is fetched once and cached, and nothing moves its streak when a chapter is
 /// read, so a brand-new account that read its first chapter in the guide saw
 /// "1" on Start and "0 dagen" on Profiel. Both numbers are the server's own

@@ -183,7 +183,7 @@ class TourController extends Notifier<GuideState> {
     });
     _ended(after.unfinished);
     // The guide's XP is still paid, but quietly: no card at the end any more
-    // (the tree grows through the usual animation bus). Ends the guide now.
+    // (the XP arrives through the usual bus). Ends the guide now.
     if (after.finishing) {
       state = GuideMachine.end(after);
       unawaited(_claimReward());

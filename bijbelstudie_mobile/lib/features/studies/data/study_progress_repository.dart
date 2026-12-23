@@ -29,7 +29,7 @@ class StudyProgressRepository {
 
   final ApiClient _apiClient;
 
-  /// Forwards the `xp` a finished lesson earned to the progress tree. See [XpSink].
+  /// Forwards the `xp` a finished lesson earned to the XP bus. See [XpSink].
   /// Private so the test fakes that `implements` this class need not declare it.
   final XpSink? _onXp;
 

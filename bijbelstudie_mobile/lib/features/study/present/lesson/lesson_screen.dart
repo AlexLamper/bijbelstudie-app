@@ -19,7 +19,7 @@ import '../../../dashboard/data/dashboard_repository.dart';
 import '../../../dashboard/present/dashboard_providers.dart';
 import '../../../profile/present/reward_celebration.dart';
 import '../../../feedback/data/review_prompt.dart';
-import '../../../progress_tree/present/progress_tree_celebration.dart';
+import '../../../progress_tree/present/level_up_celebration.dart';
 import '../../../progress_tree/present/progress_tree_providers.dart';
 import '../../../settings/data/reading_settings.dart';
 import '../../../studies/data/enrollment_models.dart';
@@ -313,8 +313,8 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
         );
       });
 
-      // A level-up is celebrated here, over the tree that just grew, before
-      // anything else asks for attention.
+      // A level-up is celebrated here, before anything else asks for
+      // attention.
       await _celebrateLevelUp();
       if (!mounted) return;
 
@@ -356,26 +356,22 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
   /// The level-up moment, when this lesson's XP crossed a level.
   ///
   /// The same dialog the profile avatar fires - the app's one celebration for a
-  /// level-up - shown here because this is where the tree that grew is on
-  /// screen. It marks the level seen, so the avatar will not celebrate it again
+  /// level-up - shown here because this is where the XP was earned. It marks the level seen, so the avatar will not celebrate it again
   /// later; a level-up earned elsewhere and not yet seen is covered too. The
-  /// summary card underneath shows the resulting tree and stays quiet about it.
+  /// summary card underneath shows the resulting level.
   Future<void> _celebrateLevelUp() async {
-    // Let the summary paint first, so the dialog opens over the tree it is
-    // about rather than over the last step.
+    // Let the summary paint first, so the dialog opens over it rather than
+    // over the last step.
     await WidgetsBinding.instance.endOfFrame;
     if (!mounted) return;
     final tree = ref.read(treeStateProvider).value;
     final level = ref.read(pendingLevelUpProvider);
     if (tree == null || level == null) return;
-    await showProgressTreeCelebration(
+    await showLevelUpCelebration(
       context,
       ref,
-      seed: tree.seed,
       level: level,
-      avatar: tree.avatar,
       reducedMotion: tree.reducedMotion,
-      tree: tree,
     );
   }
 
@@ -536,8 +532,8 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
     final isLast = index >= steps.length - 1;
 
     if (cursor.isFinished) {
-      // No top bar on the finished state: the tree runs to the top of the
-      // screen and carries the close and the assistant itself.
+      // No top bar on the finished state: the card carries the
+      // close and the assistant itself.
       return LessonCompleteCard(
         lesson: lesson,
         summary: cursor.summary!,

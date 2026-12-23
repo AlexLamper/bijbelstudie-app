@@ -10,14 +10,13 @@ import '../../../core/ui/kring_share_action.dart';
 import '../../../core/ui/skeleton.dart';
 import '../../bible/present/read_screen.dart' show pendingVerseAnchorProvider;
 import '../../friends/data/friend_models.dart' show FriendPostKind;
-import '../../progress_tree/domain/verse_scene.dart';
 import '../../settings/data/reading_settings.dart';
-import '../data/daily_verse_background_store.dart';
 import '../data/daily_verse_store.dart';
 import '../data/dashboard_repository.dart';
 import '../data/dashboard_models.dart';
+import '../domain/verse_day.dart';
 import 'dashboard_providers.dart';
-import 'widgets/daily_verse_background.dart';
+import 'widgets/daily_verse_photo.dart';
 import 'widgets/daily_verse_scrim.dart';
 import 'widgets/daily_verse_share_image.dart';
 
@@ -26,9 +25,8 @@ import 'widgets/daily_verse_share_image.dart';
 /// Modelled on the verse-of-the-day card in the YouVersion app: a full-bleed
 /// background, an eyebrow and the reference at the top left, the verse
 /// itself set large and left-aligned in the middle, and a centred row of
-/// actions along the bottom. The background is the reader's own progress tree
-/// (see [DailyVerseBackdrop]) once it has loaded, and a painted landscape
-/// before then or when there is no tree to show.
+/// actions along the bottom. The background is the day's photo
+/// ([DailyVersePhoto]).
 ///
 /// Everything the card remembers is local. `GET /daytext` serves one verse and
 /// nothing else, so the heart and the archive behind "Bekijk voorgaande dagen"
@@ -51,8 +49,7 @@ class DailyVerseCard extends ConsumerStatefulWidget {
   ConsumerState<DailyVerseCard> createState() => _DailyVerseCardState();
 }
 
-class _DailyVerseCardState extends ConsumerState<DailyVerseCard>
-    with SingleTickerProviderStateMixin {
+class _DailyVerseCardState extends ConsumerState<DailyVerseCard> {
   /// The card sits at a fixed height so the dashboard does not reflow when a
   /// long verse lands where a short one was.
   static const double _cardHeight = 330;
@@ -62,24 +59,12 @@ class _DailyVerseCardState extends ConsumerState<DailyVerseCard>
   String? _rememberedKey;
   bool _syncedArchive = false;
 
-  /// The background pages (ProgressTree, photo), swiped sideways on the card.
-  late final DailyVersePaging _paging = DailyVersePaging(
-    this,
-    initial: ref.read(dailyVerseBackgroundProvider).index,
-  );
-
   /// True while the share image is being rendered, so a second tap waits.
   bool _sharing = false;
 
   /// The same guard for the kring share, which is a request rather than a
   /// render: one tap, one post.
   bool _kringSharing = false;
-
-  @override
-  void dispose() {
-    _paging.dispose();
-    super.dispose();
-  }
 
   @override
   void didChangeDependencies() {
@@ -208,28 +193,15 @@ class _DailyVerseCardState extends ConsumerState<DailyVerseCard>
         verse?.attribution ?? attributionForVersionLabel(version);
     final liked = memory.isLiked(reference);
     final verseNumber = verse?.verse ?? fallback?.verse;
-    final scene = verseSceneForDay(DateTime.now());
-    ref.listen(
-      dailyVerseBackgroundProvider,
-      (_, next) => _paging.sync(next.index),
-    );
+    final dayKey = verseDayKey(DateTime.now());
 
     // Tapping the photo opens the same card full screen. The action buttons on
     // top of it keep their own taps: a tap recognizer nested inside this one
     // is the deeper entry in the gesture arena and wins it.
     return GestureDetector(
       behavior: HitTestBehavior.opaque,
-      // Sideways swipes page between the two backgrounds; the one it settles
-      // on becomes the reader's default.
-      onHorizontalDragStart: (_) => _paging.dragStart(),
-      onHorizontalDragUpdate: (details) =>
-          _paging.dragUpdate(details, context.size?.width ?? 0),
-      onHorizontalDragEnd: (details) => ref
-          .read(dailyVerseBackgroundProvider.notifier)
-          .select(DailyVerseBackground.values[_paging.dragEnd(details)]),
-      onHorizontalDragCancel: _paging.dragCancel,
       onTap: () => _openExpanded(
-        scene: scene,
+        dayKey: dayKey,
         text: text,
         reference: reference,
         version: version,
@@ -246,8 +218,7 @@ class _DailyVerseCardState extends ConsumerState<DailyVerseCard>
           child: ClipRRect(
             borderRadius: BorderRadius.circular(AppTheme.radiusLg),
             child: _VerseFace(
-              scene: scene,
-              page: _paging.page,
+              dayKey: dayKey,
               text: text,
               reference: reference,
               version: version,
@@ -289,7 +260,7 @@ class _DailyVerseCardState extends ConsumerState<DailyVerseCard>
   /// never reach the corners, and it appears with a scale-and-fade of its own
   /// that has nothing to do with where the card was.
   Future<void> _openExpanded({
-    required VerseScene scene,
+    required String dayKey,
     required String text,
     required String reference,
     required String version,
@@ -310,7 +281,7 @@ class _DailyVerseCardState extends ConsumerState<DailyVerseCard>
         transitionDuration: const Duration(milliseconds: 340),
         reverseTransitionDuration: const Duration(milliseconds: 280),
         pageBuilder: (routeContext, _, _) => _ExpandedVerseScreen(
-          scene: scene,
+          dayKey: dayKey,
           text: text,
           reference: reference,
           version: version,
@@ -366,13 +337,12 @@ class _DailyVerseCardState extends ConsumerState<DailyVerseCard>
     final messenger = ScaffoldMessenger.maybeOf(buttonContext);
     final source = version.isEmpty ? reference : '$reference ($version)';
     try {
-      // A 9:16 status image on the reader's own background, the way
+      // A 9:16 status image on the day's photo, the way
       // YouVersion shares a verse; the text beside it is only where it came
       // from. The licence notice is printed in the image itself.
       final path = await renderDailyVerseShareImage(
         buttonContext,
-        background: ref.read(dailyVerseBackgroundProvider),
-        scene: verseSceneForDay(DateTime.now()),
+        dayKey: verseDayKey(DateTime.now()),
         text: text,
         reference: reference,
         version: version,
@@ -493,8 +463,7 @@ class _DailyVerseCardState extends ConsumerState<DailyVerseCard>
 /// scrolls in full, and in the extra actions the modal has room to spell out.
 class _VerseFace extends StatelessWidget {
   const _VerseFace({
-    required this.scene,
-    this.page,
+    required this.dayKey,
     required this.text,
     required this.reference,
     required this.version,
@@ -509,11 +478,8 @@ class _VerseFace extends StatelessWidget {
     this.onClose,
   });
 
-  final VerseScene scene;
-
-  /// Card only: the background pager's position, 0..1. Null in the modal,
-  /// which shows the chosen background without paging.
-  final Animation<double>? page;
+  /// `yyyymmdd`, picks the photo.
+  final String dayKey;
 
   final String text;
   final String reference;
@@ -543,10 +509,7 @@ class _VerseFace extends StatelessWidget {
     return Stack(
       fit: StackFit.expand,
       children: [
-        if (page case final page?)
-          DailyVerseBackgroundPager(scene: scene, page: page)
-        else
-          DailyVerseSelectedBackground(scene: scene),
+        DailyVersePhoto(dayKey: dayKey),
 
         // Colours from here down sit on top of a photograph, so they are
         // literal white/black rather than theme tokens: the scrim has to
@@ -673,14 +636,6 @@ class _VerseFace extends StatelessWidget {
             ],
           ),
         ),
-
-        // Which background is showing; level with the eyebrow.
-        if (page case final page?)
-          Positioned(
-            top: 20,
-            right: 20,
-            child: IgnorePointer(child: DailyVersePageDots(page: page)),
-          ),
       ],
     );
   }
@@ -819,7 +774,7 @@ Widget dailyVerseFlightShuttle(
 /// watches the store itself.
 class _ExpandedVerseScreen extends ConsumerStatefulWidget {
   const _ExpandedVerseScreen({
-    required this.scene,
+    required this.dayKey,
     required this.text,
     required this.reference,
     required this.version,
@@ -829,7 +784,7 @@ class _ExpandedVerseScreen extends ConsumerStatefulWidget {
     required this.onHistory,
   });
 
-  final VerseScene scene;
+  final String dayKey;
   final String text;
   final String reference;
   final String version;
@@ -886,7 +841,7 @@ class _ExpandedVerseScreenState extends ConsumerState<_ExpandedVerseScreen> {
             tag: dailyVerseHeroTag,
             flightShuttleBuilder: dailyVerseFlightShuttle,
             child: _VerseFace(
-              scene: widget.scene,
+              dayKey: widget.dayKey,
               text: widget.text,
               reference: widget.reference,
               version: widget.version,

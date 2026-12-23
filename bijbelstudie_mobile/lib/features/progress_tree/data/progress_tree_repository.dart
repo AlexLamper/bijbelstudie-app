@@ -8,33 +8,27 @@ import '../../../core/api/api_client.dart';
 import '../../auth/present/auth_controller.dart';
 import '../domain/tree_state.dart';
 
-/// What a studio write came back with.
+/// What a write to `/levensboom` came back with.
 class ProgressTreeWrite {
-  const ProgressTreeWrite.ok(this.tree) : error = null, label = null;
+  const ProgressTreeWrite.ok(this.tree) : error = null;
 
-  const ProgressTreeWrite.failed(this.error, this.label) : tree = null;
+  const ProgressTreeWrite.failed(this.error) : tree = null;
 
   /// The fresh `levensboom` block, on success.
   final Map<String, dynamic>? tree;
 
-  /// On failure: the server's code (`ITEM_LOCKED`, `INVALID_ITEM`, ...),
-  /// `HTTP_<status>` for an answer without a JSON error body, or `NETWORK`
+  /// On failure: the server's code, `HTTP_<status>` for an answer without a JSON error body, or `NETWORK`
   /// when the host was never reached at all.
   final String? error;
-
-  /// The rule, in Dutch ("Niveau 8"), when the server refused a locked pick.
-  final String? label;
 
   bool get isOk => tree != null;
 }
 
-/// Reads the tree, and writes what the server stores about it.
+/// Reads level, XP, streak and badges, and writes the few things the server
+/// stores beside them.
 ///
-/// The cache is not an optimisation - it is what makes the Profiel tab open
-/// with the reader's own tree already on screen instead of a skeleton, which is
-/// most of the point of putting it there. The cached copy renders immediately
-/// on a cold start or with no network, and is replaced as soon as the request
-/// lands. It carries the studio choice too, so the species is right offline.
+/// The cached copy renders immediately on a cold start or with no network, and
+/// is replaced as soon as the request lands.
 class ProgressTreeRepository {
   ProgressTreeRepository(this._apiClient);
 
@@ -68,9 +62,9 @@ class ProgressTreeRepository {
 
   Future<void> cache(TreeState state) => _cache(state);
 
-  /// Forgets the cached tree. Runs on sign-out, so whoever signs in next -
+  /// Forgets the cached copy. Runs on sign-out, so whoever signs in next -
   /// a different account, or the same address re-created after a deletion -
-  /// never opens on the previous reader's tree.
+  /// never opens on the previous reader's level and streak.
   static Future<void> clearCache() async {
     try {
       final prefs = await SharedPreferences.getInstance();
@@ -85,7 +79,7 @@ class ProgressTreeRepository {
       final prefs = await SharedPreferences.getInstance();
       await prefs.setString(_cacheKey, jsonEncode(state.toJson()));
     } catch (_) {
-      // A tree that cannot be cached still renders; nothing to report.
+      // State that cannot be cached still renders; nothing to report.
     }
   }
 
@@ -104,33 +98,30 @@ class ProgressTreeRepository {
     );
   }
 
-  /// The studio's write. The server checks every id against the catalog and
-  /// today's unlocks; a refused pick comes back as a failure carrying the rule
-  /// rather than as an exception, because "Niveau 8" is an answer, not an
-  /// error.
-  Future<ProgressTreeWrite> patchAvatar(Map<String, Object?> body) async {
+  /// Turns the public profile on or off. A refusal comes back as a failure
+  /// rather than as an exception.
+  Future<ProgressTreeWrite> patchPublicProfile(bool value) async {
     try {
-      final response = await _apiClient.dio.patch('/levensboom', data: body);
+      final response = await _apiClient.dio.patch('/levensboom', data: {'publicProfile': value});
       final data = response.data;
       if (data is Map && data['levensboom'] is Map) {
         return ProgressTreeWrite.ok((data['levensboom'] as Map).cast<String, dynamic>());
       }
-      return const ProgressTreeWrite.failed('MALFORMED', null);
+      return const ProgressTreeWrite.failed('MALFORMED');
     } on DioException catch (e) {
       final response = e.response;
       // No response at all: connection refused, DNS, timeout. In a debug build
       // that is a local dev server that is not running.
-      if (response == null) return const ProgressTreeWrite.failed('NETWORK', null);
+      if (response == null) return const ProgressTreeWrite.failed('NETWORK');
       final data = response.data;
       if (data is Map && data['error'] is String) {
-        return ProgressTreeWrite.failed(data['error'] as String, data['label'] as String?);
+        return ProgressTreeWrite.failed(data['error'] as String);
       }
       // A status without a JSON error body: the HTML not-found page of a
-      // deployment that predates this route, an empty 405, a redirect. That
-      // used to be folded into NETWORK, which hid the one thing worth knowing.
-      return ProgressTreeWrite.failed('HTTP_${response.statusCode}', null);
+      // deployment that predates this route, an empty 405, a redirect.
+      return ProgressTreeWrite.failed('HTTP_${response.statusCode}');
     } catch (_) {
-      return const ProgressTreeWrite.failed('NETWORK', null);
+      return const ProgressTreeWrite.failed('NETWORK');
     }
   }
 }

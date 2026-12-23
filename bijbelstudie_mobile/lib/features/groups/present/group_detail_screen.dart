@@ -4,8 +4,8 @@ import 'package:flutter/services.dart';
 
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/user_avatar.dart';
 import '../data/groups_repository.dart';
-import '../../progress_tree/present/tree_view.dart';
 
 /// `/groepen/[id]` - the group's wall, its roster, and the invite code.
 class GroupDetailScreen extends ConsumerStatefulWidget {
@@ -222,45 +222,13 @@ class _GroupHeader extends StatelessWidget {
               separatorBuilder: (_, __) => const SizedBox(width: 8),
               itemBuilder: (context, index) {
                 final member = detail.members[index];
-                final card = member.progressTree;
                 return Chip(
                   visualDensity: VisualDensity.compact,
-                  // The member's own tree, when they show one; initials
-                  // otherwise. Same face as everywhere else in the product.
-                  avatar: card != null && !card.disabled
-                      ? ClipOval(
-                          child: SizedBox(
-                            width: 24,
-                            height: 24,
-                            child: TreeView(
-                              seed: card.seed,
-                              level: card.level,
-                              // The card's own frac (growth v2): served by
-                              // the server, or the old half-way point from
-                              // a server that predates it.
-                              frac: card.frac,
-                              // With the owner's floor, so this is the tree
-                              // its owner sees.
-                              floor: card.floor,
-                              health: card.health,
-                              species: card.avatar.species,
-                              scene: card.avatar.scene,
-                              animal: card.avatar.animal,
-                              framing: TreeFraming.portrait,
-                              still: true,
-                            ),
-                          ),
-                        )
-                      : CircleAvatar(
-                          backgroundColor: AppTheme.teal.withValues(alpha: 0.12),
-                          child: Text(
-                            member.name.isEmpty ? '?' : member.name[0].toUpperCase(),
-                            style: AppTheme.caption.copyWith(
-                              color: AppTheme.teal,
-                              fontWeight: FontWeight.w700,
-                            ),
-                          ),
-                        ),
+                  avatar: UserAvatar(
+                    name: member.name,
+                    image: member.image,
+                    size: 24,
+                  ),
                   label: Text(member.isSelf ? 'Jij' : member.name),
                 );
               },

@@ -13,7 +13,6 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:timezone/data/latest_all.dart' as tzdata;
 import 'package:timezone/timezone.dart' as tz;
 
-import '../../features/progress_tree/data/tree_image.dart';
 import 'daily_slots.dart' show kMaxNotificationsPerDay;
 import 'reminder_engagement.dart';
 import 'retention_store.dart' show parseSentTag, retentionDayKey;
@@ -60,10 +59,9 @@ enum NotifType {
   dormant,
   /// Legacy, like [studyReminder]: the verse now rides in the morning slot.
   dailyVerse,
-  /// "Je boom mist wat licht" - fired at exactly two days away, before the
-  /// ProgressTree visibly wilts (TREE_FEATURE_PLAN.md §5.6). No channel of its
-  /// own and no toggle of its own: it is a win-back nudge and rides the ones
-  /// `dormant` already has.
+  /// "Even tijd voor de Bijbel?" - fired at exactly two days away. No channel
+  /// and no toggle of its own: it is a win-back nudge and rides the ones
+  /// `dormant` already has. The name is a stored id and stays.
   treeWilting,
   /// The morning slot (DAILY_HABIT_PLAN.md §1): today's task as the title, the
   /// day's verse as the body. One one-shot per date, 14 days ahead.
@@ -183,7 +181,7 @@ extension NotifTypeX on NotifType {
     NotifType.weeklyGoal => 50,
     NotifType.dormant => 40,
     // Below dormant: if the reader is far enough gone for the win-back ladder,
-    // that is the message to send, not a note about their tree.
+    // that is the message to send, not a general nudge.
     NotifType.treeWilting => 30,
     NotifType.dailyVerse => 10,
   };
@@ -771,16 +769,16 @@ class NotificationService {
     return midnight.add(Duration(days: 1, minutes: quiet.endMinutes));
   }
 
-  /// [images], when given, put the reader's progress tree on the notification:
-  /// the scene as Android's big picture and the iOS attachment, the portrait as
-  /// Android's large icon. Rendered on-device by `tree_image.dart`.
+  /// [imagePath], when given, is a picture on disk (the day's photo, see
+  /// `notification_art.dart`), shown as Android's big picture; iOS gets it
+  /// through [iosAttachmentPath].
   ///
   /// [iosAttachmentPath] must be a file used by this one notification only:
   /// iOS moves an attachment into its own store when it is scheduled.
   static NotificationDetails detailsFor(
     NotifType type, {
     bool withActions = true,
-    TreeImageFiles? images,
+    String? imagePath,
     String? iosAttachmentPath,
   }) {
     final android = AndroidNotificationDetails(
@@ -794,11 +792,10 @@ class NotificationService {
           type == NotifType.milestone ? Importance.high : Importance.defaultImportance,
       priority:
           type == NotifType.milestone ? Priority.high : Priority.defaultPriority,
-      largeIcon: images == null ? null : FilePathAndroidBitmap(images.iconPath),
-      styleInformation: images == null
+      styleInformation: imagePath == null
           ? null
           : BigPictureStyleInformation(
-              FilePathAndroidBitmap(images.scenePath),
+              FilePathAndroidBitmap(imagePath),
               hideExpandedLargeIcon: true,
             ),
       actions: withActions && type.isCapped
@@ -820,16 +817,16 @@ class NotificationService {
     return NotificationDetails(android: android, iOS: ios);
   }
 
-  /// A private copy of [images]' scene for one iOS notification, or null (not
+  /// A private copy of [imagePath] for one iOS notification, or null (not
   /// iOS, no image, or the copy failed - the notification then goes without).
-  String? _iosAttachmentCopy(TreeImageFiles? images, int id) {
-    if (images == null || defaultTargetPlatform != TargetPlatform.iOS) return null;
+  String? _iosAttachmentCopy(String? imagePath, int id) {
+    if (imagePath == null || defaultTargetPlatform != TargetPlatform.iOS) return null;
     try {
-      final src = File(images.scenePath);
+      final src = File(imagePath);
       if (!src.existsSync()) return null;
       final name = src.uri.pathSegments.last;
       final dot = name.lastIndexOf('.');
-      final ext = dot > 0 ? name.substring(dot) : '.png';
+      final ext = dot > 0 ? name.substring(dot) : '.jpg';
       // Same folder as the art, so `NotificationArt.sweep` clears leftovers.
       final dest =
           '${src.parent.path}/att-$id-${DateTime.now().microsecondsSinceEpoch}$ext';
@@ -858,7 +855,7 @@ class NotificationService {
     RenderedVariant variant, {
     required String deepLink,
     int slot = 0,
-    TreeImageFiles? images,
+    String? imagePath,
   }) async {
     await initialise();
     if (kIsWeb) return;
@@ -870,7 +867,8 @@ class NotificationService {
       variant.body,
       when,
       detailsFor(type,
-          images: images, iosAttachmentPath: _iosAttachmentCopy(images, id)),
+          imagePath: imagePath,
+          iosAttachmentPath: _iosAttachmentCopy(imagePath, id)),
       androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
       uiLocalNotificationDateInterpretation:
           UILocalNotificationDateInterpretation.absoluteTime,
@@ -908,7 +906,7 @@ class NotificationService {
     RenderedVariant variant, {
     required String deepLink,
     int slot = 0,
-    TreeImageFiles? images,
+    String? imagePath,
   }) async {
     await initialise();
     if (kIsWeb) return;
@@ -920,8 +918,8 @@ class NotificationService {
       variant.body,
       detailsFor(type,
           withActions: false,
-          images: images,
-          iosAttachmentPath: _iosAttachmentCopy(images, id)),
+          imagePath: imagePath,
+          iosAttachmentPath: _iosAttachmentCopy(imagePath, id)),
       payload: _payload(type, variant, deepLink),
     );
   }

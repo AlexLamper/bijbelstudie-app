@@ -42,7 +42,6 @@ class PaywallCopy {
     'notities': 'Schrijf onbeperkt notities met Pro',
     'muziek': 'Lees met rustige muziek met Pro',
     'crossrefs': 'Zie alle verwante teksten met Pro',
-    'levensboom': 'Laat je boom groeien in elke stijl',
     'lessen': 'Onbeperkte energie met Pro',
   };
 

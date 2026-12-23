@@ -10,7 +10,7 @@ import '../domain/profile_stats.dart';
 /// Gates on `/dashboard`, which is the only source for the reading history.
 /// The streak and the freezes come from [currentStreakProvider], the one source
 /// the Start header reads too, so the two can never disagree. The awarded badge
-/// ids come from the progress tree payload (it returns the badge ids the server
+/// ids come from the level payload (it returns the badge ids the server
 /// actually granted); while that request is in flight the dashboard's own list
 /// stands in, so the card never renders empty.
 ///
@@ -32,7 +32,7 @@ final profileStatsProvider = Provider.autoDispose<AsyncValue<ProfileStats>>((
     );
     return ProfileStats(
       // The same number the Start header shows ([currentStreakProvider]).
-      // It used to be the progress tree's: that payload is fetched once and
+      // It used to be the level payload's: that payload is fetched once and
       // cached, so after a first chapter Start said "1" and this said "0".
       streak: current?.streak ?? data.streak,
       freezes: current?.freezes ?? data.freezes,

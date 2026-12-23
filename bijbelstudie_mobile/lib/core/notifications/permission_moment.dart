@@ -1,9 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import '../../features/progress_tree/domain/tree_state.dart';
-import '../../features/progress_tree/present/progress_tree_providers.dart';
-import '../../features/progress_tree/present/mini_tree.dart';
 import '../../features/settings/data/notification_prefs.dart';
 import 'notification_scheduler.dart';
 import 'notification_service.dart';
@@ -148,7 +145,7 @@ Future<bool> maybeAskForNotifications(
   _sheetOpen = true;
   final bool? wants;
   try {
-    wants = await _showSheet(context, ref, moment);
+    wants = await _showSheet(context, moment);
   } finally {
     _sheetOpen = false;
   }
@@ -204,20 +201,15 @@ Future<void> maybeAskAfterReading(BuildContext context, WidgetRef ref) async {
 /// §7). Shown in-app before the OS dialog; "Nu niet" only sets the guard, it
 Future<bool?> _showSheet(
   BuildContext context,
-  WidgetRef ref,
   PermissionMoment moment,
 ) {
-  final tree = ref.read(treeStateProvider).value;
   return showModalBottomSheet<bool>(
     context: context,
     showDragHandle: true,
     // Without this the sheet is capped at half the screen and the buttons fall
     // off the bottom on a small phone or at a large text scale.
     isScrollControlled: true,
-    builder: (sheetContext) => NotificationPermissionSheet(
-      moment: moment,
-      tree: tree != null && !tree.disabled ? tree : null,
-    ),
+    builder: (sheetContext) => NotificationPermissionSheet(moment: moment),
   );
 }
 
@@ -229,22 +221,14 @@ Future<bool?> _showSheet(
 /// (`SafeArea` for the home indicator, `viewInsets` for anything that opens on
 /// top of it).
 class NotificationPermissionSheet extends StatelessWidget {
-  const NotificationPermissionSheet({
-    super.key,
-    required this.moment,
-    this.tree,
-  });
+  const NotificationPermissionSheet({super.key, required this.moment});
 
   final PermissionMoment moment;
-
-  /// The reader's tree, or null when there is none to show.
-  final TreeState? tree;
 
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final media = MediaQuery.of(context);
-    final tree = this.tree;
 
     // The drag handle and the sheet's own rounding eat a little of the screen,
     // so the content asks for at most ~88% of it and scrolls inside that.
@@ -269,19 +253,17 @@ class NotificationPermissionSheet extends StatelessWidget {
                       Row(
                         crossAxisAlignment: CrossAxisAlignment.center,
                         children: [
-                          // The tree is in the sheet because the tree is what
-                          // the notification will show: the ask and the reward
-                          // look alike.
-                          if (tree != null) ...[
-                            MiniTree(
-                              tree: tree,
-                              badge: '${tree.level}',
-                              semanticsLabel:
-                                  'Je boom, niveau ${tree.level}',
-                              size: 56,
+                          CircleAvatar(
+                            radius: 28,
+                            backgroundColor: theme.colorScheme.primary
+                                .withValues(alpha: 0.12),
+                            child: Icon(
+                              Icons.notifications_none_rounded,
+                              size: 28,
+                              color: theme.colorScheme.primary,
                             ),
-                            const SizedBox(width: 14),
-                          ],
+                          ),
+                          const SizedBox(width: 14),
                           Expanded(
                             child: Column(
                               crossAxisAlignment: CrossAxisAlignment.start,

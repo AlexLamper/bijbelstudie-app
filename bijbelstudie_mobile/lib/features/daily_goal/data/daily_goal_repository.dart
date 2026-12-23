@@ -17,7 +17,7 @@ class GoalReport {
   /// True on exactly one report per day: the one that crossed the goal.
   final bool justReached;
 
-  /// The `daily_goal` XP grant, in the shape the tree bus takes.
+  /// The `daily_goal` XP grant, in the shape the XP bus takes.
   final Object? xp;
 }
 
