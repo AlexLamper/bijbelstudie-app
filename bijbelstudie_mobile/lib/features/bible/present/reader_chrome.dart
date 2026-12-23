@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
+import 'package:flutter/scheduler.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../onboarding/present/tour_controller.dart';
@@ -29,7 +30,16 @@ class ReaderChromeVisibility extends Notifier<bool> {
 
   void setVisible(bool visible) {
     if (!visible && ref.read(tourControllerProvider).active) return;
-    if (state != visible) state = visible;
+    if (state == visible) return;
+    // A list can come to rest while it is being laid out, when nothing may be
+    // rebuilt.
+    if (SchedulerBinding.instance.schedulerPhase == SchedulerPhase.persistentCallbacks) {
+      SchedulerBinding.instance.addPostFrameCallback((_) {
+        if (ref.mounted) setVisible(visible);
+      });
+      return;
+    }
+    state = visible;
   }
 
   void show() => setVisible(true);
@@ -40,6 +50,80 @@ class ReaderChromeVisibility extends Notifier<bool> {
 final readerChromeVisibleProvider = NotifierProvider<ReaderChromeVisibility, bool>(
   ReaderChromeVisibility.new,
 );
+
+/// The same for the Studie half of `/studie`: whether its title row is at full
+/// height and the commentary's source and verse pickers are shown. Apart from
+/// [readerChromeVisibleProvider], so each half keeps its own state.
+final materialsChromeVisibleProvider = NotifierProvider<ReaderChromeVisibility, bool>(
+  ReaderChromeVisibility.new,
+);
+
+/// Turns the scrolling of one list into "show" (true), "hide" (false) or "leave
+/// it" (null) for the bars around it: down hides them, up brings them back, and
+/// they always return at either end.
+class ChromeScrollTracker {
+  ChromeScrollTracker({this.dragsOnly = false});
+
+  /// Ignore scrolling the reader did not start with a finger, such as the jump
+  /// to a verse.
+  final bool dragsOnly;
+
+  /// Scrolled distance in one direction since the last change. The bars only
+  /// move once it passes [_deadzone], so a few pixels of jitter, a bounce, or a
+  /// fingertip wobble cannot flicker them.
+  double _accum = 0;
+  bool _dragged = false;
+  static const double _deadzone = 28;
+
+  /// Below this the content is barely taller than the screen and hiding the
+  /// bars would only cost the reader their navigation.
+  static const double _minExtent = 160;
+
+  void reset() => _accum = 0;
+
+  bool? read(ScrollNotification notification) {
+    final next = _read(notification);
+    if (next != null) _accum = 0;
+    return next;
+  }
+
+  bool? _read(ScrollNotification notification) {
+    if (notification.depth != 0) return null;
+    final metrics = notification.metrics;
+    if (metrics.axis != Axis.vertical) return null;
+
+    if (notification is ScrollStartNotification) {
+      _dragged = notification.dragDetails != null;
+      return null;
+    }
+
+    if (notification is ScrollEndNotification) {
+      // Resting at either end always shows the bars: there is nothing left to
+      // read into, and the user needs a way onward.
+      return metrics.pixels <= metrics.minScrollExtent + 4 ||
+              metrics.pixels >= metrics.maxScrollExtent - 4
+          ? true
+          : null;
+    }
+
+    if (notification is! ScrollUpdateNotification) return null;
+    if (metrics.maxScrollExtent < _minExtent) return true;
+    // At the very top, or bouncing past either end: never a deliberate move.
+    if (metrics.pixels <= metrics.minScrollExtent + 4) return true;
+    if (metrics.pixels > metrics.maxScrollExtent) return null;
+    if (dragsOnly && !_dragged) return null;
+
+    final delta = notification.scrollDelta ?? 0;
+    if (delta == 0) return null;
+    // A change of direction starts the deadzone over.
+    if (delta.isNegative != _accum.isNegative) _accum = 0;
+    _accum += delta;
+
+    if (_accum > _deadzone) return false;
+    if (_accum < -_deadzone) return true;
+    return null;
+  }
+}
 
 /// How tall the reader's bottom chapter pager (Vorige / Volgende) is right
 /// now, including the bottom inset it takes over when the tab bar slides away.

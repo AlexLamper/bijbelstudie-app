@@ -103,15 +103,7 @@ class _ReadScreenState extends ConsumerState<ReadScreen> {
     return _verseKeys.putIfAbsent(number, () => GlobalKey());
   }
 
-  /// Scrolled distance in one direction since the chrome last changed. The
-  /// bars only move once it passes [_chromeDeadzone], so a few pixels of
-  /// jitter, a bounce, or a fingertip wobble cannot flicker them.
-  double _scrollAccum = 0;
-  static const double _chromeDeadzone = 28;
-
-  /// Below this the chapter is barely taller than the screen and hiding the
-  /// chrome would only cost the reader their navigation.
-  static const double _chromeMinExtent = 160;
+  final ChromeScrollTracker _chromeScroll = ChromeScrollTracker();
 
   @override
   void initState() {
@@ -143,53 +135,20 @@ class _ReadScreenState extends ConsumerState<ReadScreen> {
   }
 
   void _setChromeVisible(bool visible) {
-    _scrollAccum = 0;
+    _chromeScroll.reset();
     ref.read(readerChromeVisibleProvider.notifier).setVisible(visible);
   }
 
   /// Hides the top bar and the shell's tab bar while the reader scrolls down
   /// through the chapter, and gives them straight back on the way up.
   bool _onScrollNotification(ScrollNotification notification) {
-    if (notification.depth != 0) return false;
-    final metrics = notification.metrics;
-    if (metrics.axis != Axis.vertical) return false;
-
-    if (notification is ScrollEndNotification) {
-      _publishTopVerse(metrics.pixels);
-      // Resting at either end of the chapter always shows the chrome: there is
-      // nothing left to read into, and the user needs a way onward.
-      if (metrics.pixels <= metrics.minScrollExtent + 4 ||
-          metrics.pixels >= metrics.maxScrollExtent - 4) {
-        _setChromeVisible(true);
-      }
-      return false;
+    if (notification is ScrollEndNotification &&
+        notification.depth == 0 &&
+        notification.metrics.axis == Axis.vertical) {
+      _publishTopVerse(notification.metrics.pixels);
     }
-
-    if (notification is! ScrollUpdateNotification) return false;
-
-    if (metrics.maxScrollExtent < _chromeMinExtent) {
-      _setChromeVisible(true);
-      return false;
-    }
-
-    // At the very top, or bouncing past either end: never a deliberate move.
-    if (metrics.pixels <= metrics.minScrollExtent + 4) {
-      _setChromeVisible(true);
-      return false;
-    }
-    if (metrics.pixels > metrics.maxScrollExtent) return false;
-
-    final delta = notification.scrollDelta ?? 0;
-    if (delta == 0) return false;
-    // A change of direction starts the deadzone over.
-    if (delta.isNegative != _scrollAccum.isNegative) _scrollAccum = 0;
-    _scrollAccum += delta;
-
-    if (_scrollAccum > _chromeDeadzone) {
-      _setChromeVisible(false);
-    } else if (_scrollAccum < -_chromeDeadzone) {
-      _setChromeVisible(true);
-    }
+    final visible = _chromeScroll.read(notification);
+    if (visible != null) _setChromeVisible(visible);
     return false;
   }
 
@@ -509,13 +468,11 @@ class _ReadScreenState extends ConsumerState<ReadScreen> {
                         duration: chromeDuration,
                         curve: Curves.easeOutCubic,
                         padding: EdgeInsets.only(bottom: chromeVisible ? 0 : bottomInset),
-                        child: ReaderChromeReveal(
-                          visible: chromeVisible,
-                          axisAlignment: 1,
-                          child: _ChapterArrows(
-                            chapters: chaptersAsync.value ?? const [],
-                            current: location.chapter,
-                          ),
+                        // Stays when the bars slide away, so the next chapter
+                        // is always one tap off.
+                        child: _ChapterArrows(
+                          chapters: chaptersAsync.value ?? const [],
+                          current: location.chapter,
                         ),
                       ),
                     ),

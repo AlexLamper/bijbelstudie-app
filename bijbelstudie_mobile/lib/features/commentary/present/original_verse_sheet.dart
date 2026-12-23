@@ -134,7 +134,7 @@ class _WordCards extends StatelessWidget {
                       word.original,
                       textDirection: of(word.original),
                       textAlign: TextAlign.center,
-                      style: TextStyle(fontSize: 21, height: 1.5, color: AppTheme.ink),
+                      style: TextStyle(fontSize: 19, height: 1.45, color: AppTheme.ink),
                     ),
                     Text(
                       word.transliteration,

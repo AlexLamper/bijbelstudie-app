@@ -21,7 +21,6 @@ import 'daily_verse_card.dart';
 import 'dashboard_providers.dart';
 import '../../ranking/present/ranking_card.dart';
 import 'friends_section.dart';
-import 'library_card.dart';
 import 'resume_providers.dart';
 import 'widgets/home_header_actions.dart';
 
@@ -210,9 +209,6 @@ class _DashboardBody extends ConsumerWidget {
 
               const SizedBox(height: 17),
               const RankingCard(),
-
-              const SizedBox(height: 14),
-              const LibraryCard(),
 
               const SizedBox(height: 22),
               const FriendsSection(),

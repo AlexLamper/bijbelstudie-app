@@ -93,7 +93,7 @@ class _StudyScreenState extends ConsumerState<StudyScreen> {
       (_, next) => _followPane(next),
     );
     // The reader's tool row collapses on scroll; the title row above it stays.
-    // Only the Bijbel side collapses - the materials pane keeps its own 6.
+    // The Studie side folds its own bars away and keeps its own 6.
     final toolRowHidden = !showMaterials && !ref.watch(readerChromeVisibleProvider);
     // Flipping panes hands the body over in one go - a drag carries both of
     // them with it - so the gap snaps with it rather than gliding over a pane
@@ -257,6 +257,8 @@ class _StudyMaterialsPaneState extends ConsumerState<StudyMaterialsPane>
     // moves the tabs (see the listen in build).
     _tabController.addListener(() {
       if (_tabController.indexIsChanging) return;
+      // Only Commentaar folds the header, so another tab opens with all of it.
+      ref.read(materialsChromeVisibleProvider.notifier).show();
       ref
           .read(studyPaneProvider.notifier)
           .setMaterialsTab(_tabController.index);

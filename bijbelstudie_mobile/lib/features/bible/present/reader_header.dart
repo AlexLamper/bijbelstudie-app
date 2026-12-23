@@ -18,9 +18,10 @@ import 'source_picker_sheet.dart';
 /// The first row of the header both halves of `/studie` share: where you are,
 /// and which half you are looking at.
 ///
-/// While the chapter is scrolled down ([readerChromeVisibleProvider]) the row
-/// gets lower: a small title that also names the translation, "Genesis 12 |
-/// HSV", and a slightly smaller switch.
+/// While the half on screen is scrolled down ([readerChromeVisibleProvider],
+/// [materialsChromeVisibleProvider]) the row gets lower: a small title and a
+/// slightly smaller switch. Beside the bible text the title then also names the
+/// translation, "Genesis 12 | HSV".
 class ReaderTitleBar extends ConsumerWidget {
   const ReaderTitleBar({
     super.key,
@@ -49,7 +50,9 @@ class ReaderTitleBar extends ConsumerWidget {
     AppTheme.dependOn(context);
     final location = ref.watch(readerLocationProvider);
     final materials = embedded && showMaterials;
-    final low = !materials && !ref.watch(readerChromeVisibleProvider);
+    final low = !ref.watch(
+      materials ? materialsChromeVisibleProvider : readerChromeVisibleProvider,
+    );
     final versionName =
         (ref.watch(bibleVersionsProvider).value ?? const <BibleSource>[])
             .where((v) => v.id == location.versionId)
@@ -119,7 +122,7 @@ class ReaderTitleBar extends ConsumerWidget {
                                   letterSpacing: lerpDouble(-0.4, -0.1, t),
                                 ),
                               ),
-                              if (t > 0)
+                              if (t > 0 && !materials)
                                 ClipRect(
                                   child: Align(
                                     widthFactor: t,

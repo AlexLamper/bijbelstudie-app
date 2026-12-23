@@ -12,6 +12,7 @@ import '../../../core/ui/lucide_icon.dart';
 import '../../../core/ui/skeleton.dart';
 import '../../bible/domain/bible_models.dart';
 import '../../bible/present/bible_providers.dart';
+import '../../bible/present/reader_chrome.dart';
 import '../../bible/present/reader_kit.dart';
 import '../../notes/present/verse_action_sheet.dart';
 import '../../premium/present/upgrade_prompt.dart';
@@ -103,6 +104,16 @@ class _CommentaryPaneState extends ConsumerState<CommentaryPane> {
 
   static const double _listTopPadding = 18;
 
+  /// Folds the source bar away on the way down, beside the reader only. A jump
+  /// to a verse leaves it alone.
+  final ChromeScrollTracker _chromeScroll = ChromeScrollTracker(dragsOnly: true);
+
+  void _setBarVisible(bool visible) {
+    if (!widget.followReader) return;
+    _chromeScroll.reset();
+    ref.read(materialsChromeVisibleProvider.notifier).setVisible(visible);
+  }
+
   @override
   void dispose() {
     _pulseTimer?.cancel();
@@ -123,6 +134,10 @@ class _CommentaryPaneState extends ConsumerState<CommentaryPane> {
     _topEntry = null;
     _pulsingEntry = null;
     _pulseTimer?.cancel();
+    // Another chapter or source starts with its pickers in view.
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) _setBarVisible(true);
+    });
   }
 
   GlobalKey _keyFor(int verseNumber) =>
@@ -182,21 +197,26 @@ class _CommentaryPaneState extends ConsumerState<CommentaryPane> {
     return Column(
       children: [
         if (widget.showSourceBar && (sources.isNotEmpty || topEntry != null))
-          _SourceBar(
-            sources: sources,
-            selectedId: sources.any((s) => s.id == commentaryId)
-                ? commentaryId
-                : (sources.isEmpty ? commentaryId : sources.first.id),
-            onSelected: (value) {
-              ref
-                  .read(readingSettingsProvider.notifier)
-                  .setLastCommentary(value);
-              widget.onSourceSelected?.call(value);
-            },
-            currentEntry: topEntry,
-            onVerseChipTap: topEntry == null
-                ? null
-                : () => _openVerseSheet(entries, topEntry),
+          ReaderChromeReveal(
+            visible:
+                !widget.followReader || ref.watch(materialsChromeVisibleProvider),
+            axisAlignment: -1,
+            child: _SourceBar(
+              sources: sources,
+              selectedId: sources.any((s) => s.id == commentaryId)
+                  ? commentaryId
+                  : (sources.isEmpty ? commentaryId : sources.first.id),
+              onSelected: (value) {
+                ref
+                    .read(readingSettingsProvider.notifier)
+                    .setLastCommentary(value);
+                widget.onSourceSelected?.call(value);
+              },
+              currentEntry: topEntry,
+              onVerseChipTap: topEntry == null
+                  ? null
+                  : () => _openVerseSheet(entries, topEntry),
+            ),
           ),
         Expanded(
           child: chapterAsync.when(
@@ -279,9 +299,13 @@ class _CommentaryPaneState extends ConsumerState<CommentaryPane> {
     // stays a single item - every entry is built and a jump resolves at once.
     final itemCount = chapter.locked ? 2 : entries.length + 1;
 
-    return NotificationListener<ScrollEndNotification>(
+    return NotificationListener<ScrollNotification>(
       onNotification: (notification) {
-        if (notification.depth == 0) _updateTopEntry(entries);
+        if (notification is ScrollEndNotification && notification.depth == 0) {
+          _updateTopEntry(entries);
+        }
+        final visible = _chromeScroll.read(notification);
+        if (visible != null) _setBarVisible(visible);
         return false;
       },
       child: ListView.builder(
@@ -944,16 +968,16 @@ class OriginalVerseBlock extends StatelessWidget {
         ? TextDirection.rtl
         : TextDirection.ltr;
     return Padding(
-      padding: const EdgeInsets.only(bottom: 28),
+      padding: const EdgeInsets.only(bottom: 22),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           if (heading) ...[
             Semantics(
               header: true,
-              child: Text('Vers ${verse.number}', style: AppTheme.h2),
+              child: Text('Vers ${verse.number}', style: AppTheme.h3),
             ),
-            const SizedBox(height: 14),
+            const SizedBox(height: 10),
           ],
           LayoutBuilder(
             builder: (context, box) {
@@ -962,7 +986,7 @@ class OriginalVerseBlock extends StatelessWidget {
               return Wrap(
                 textDirection: direction,
                 spacing: gap,
-                runSpacing: 16,
+                runSpacing: 13,
                 children: [
                   for (final word in verse.words)
                     SizedBox(width: width, child: _OriginalWord(word: word)),
@@ -994,23 +1018,23 @@ class _OriginalWord extends StatelessWidget {
             textDirection: OriginalVerseBlock._hebrew.hasMatch(word.original)
                 ? TextDirection.rtl
                 : TextDirection.ltr,
-            style: TextStyle(fontSize: 25, height: 1.4, color: AppTheme.ink),
+            style: TextStyle(fontSize: 21, height: 1.4, color: AppTheme.ink),
           ),
           Text(
             word.transliteration,
             textAlign: TextAlign.center,
-            style: AppTheme.small.copyWith(fontStyle: FontStyle.italic),
+            style: AppTheme.small.copyWith(fontSize: 11.5, fontStyle: FontStyle.italic),
           ),
           if (word.gloss.isNotEmpty) ...[
             const SizedBox(height: 2),
             Text(
               word.gloss,
               textAlign: TextAlign.center,
-              style: AppTheme.meta.copyWith(color: AppTheme.inkSoft),
+              style: AppTheme.meta.copyWith(fontSize: 12.5, color: AppTheme.inkSoft),
             ),
           ],
           if (word.strongs.isNotEmpty) ...[
-            const SizedBox(height: 5),
+            const SizedBox(height: 4),
             ReaderTag(word.strongs),
           ],
         ],
