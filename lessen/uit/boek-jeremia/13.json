@@ -33,7 +33,7 @@
    "kind": "Meerkeuze",
    "q": "Waarom doet een profeet soms iets opvallends?",
    "options": [
-    "Om met zijn handen geld te verdienen",
+    "Om te laten zien hoe vroom hij is",
     "Om de boodschap zichtbaar te maken",
     "Om de priesters te vervangen"
    ],
@@ -63,7 +63,7 @@
       },
       {
        "k": "text",
-       "text": "Daarna moet hij ermee naar de Frath, zoals de Statenvertaling de Eufraat noemt, en hem verstoppen in een spleet in de rots."
+       "text": "Daarna moet hij ermee naar de Eufraat, die in oude vertalingen Frath heet, en hem verstoppen in een spleet in de rots."
       },
       {
        "k": "text",
@@ -217,9 +217,9 @@
    "kind": "Meerkeuze",
    "q": "Wat laat de vergane gordel zien?",
    "options": [
-    "Dat linnen niet uit Juda komt",
+    "Dat God geen kleren van linnen wil",
     "Dat het volk door zijn hoogmoed en ontrouw bederft",
-    "Dat Jeremia slecht op zijn spullen past"
+    "Dat Jeremia de gordel te lang droeg"
    ],
    "answer": 1,
    "exp": "God past het beeld toe op de trots van Juda en Jeruzalem (vers 9-10).",
@@ -255,7 +255,7 @@
    "q": "Wat zegt het beeld van de luipaard en zijn vlekken?",
    "options": [
     "Het kwaad is een gewoonte die ze zelf niet afschudden",
-    "Wilde dieren zijn gevaarlijk in de bergen",
+    "Ze kunnen goed doen zodra ze dat willen",
     "Mensen moeten hun uiterlijk niet veranderen"
    ],
    "answer": 0,

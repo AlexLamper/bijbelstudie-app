@@ -127,7 +127,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Toch zegt het volk: wij zijn wijs, want wij hebben de wet van de HEER. Jeremia zegt dat de pen van de schriftgeleerden bedrieglijk werkt."
+       "text": "Toch zegt het volk: wij zijn wijs, want wij hebben de wet van de HEER. Maar de HEER zegt dat de pen van de schriftgeleerden bedrieglijk werkt."
       },
       {
        "k": "text",
@@ -148,7 +148,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Nu klinkt de angst van het volk. Ze willen naar de versterkte steden vluchten. Ze erkennen dat ze tegen de HEER gezondigd hebben. In het noorden klinken al de paarden van de vijand."
+       "text": "Nu klinkt de angst van het volk. Ze willen naar de versterkte steden vluchten. Ze erkennen dat ze tegen de HEER gezondigd hebben. Vanuit Dan, in het noorden, zijn de paarden van de vijand al te horen."
       },
       {
        "k": "text",
@@ -230,7 +230,7 @@
    "kind": "Meerkeuze",
    "q": "Wat is er mis met de boodschap van vrede?",
    "options": [
-    "Ze komt te laat in het jaar",
+    "Ze komt van profeten uit andere landen",
     "Ze wordt alleen aan de rijken verteld",
     "Ze stelt gerust terwijl de wond niet geneest"
    ],
@@ -249,7 +249,7 @@
    "kind": "Denkvraag",
    "q": "Waarom vraagt de spreker naar balsem en een arts in Gilead?",
    "options": [
-    "Omdat hij zelf arts wil worden",
+    "Omdat hij zelf in Gilead ziek ligt",
     "Omdat de wond van zijn volk niet geneest",
     "Omdat de oogst in Gilead mislukt"
    ],
@@ -290,7 +290,7 @@
    "t": "info",
    "stage": "Verdieping",
    "title": "Balsem uit Gilead",
-   "body": "Gilead is een streek aan de overkant van de Jordaan. De balsem van daar was bekend als geneesmiddel. Het beeld zegt: er zijn middelen en helpers, en toch wordt het volk niet beter.",
+   "body": "Gilead is een streek aan de overkant van de Jordaan. De balsem van daar was bekend als geneesmiddel. Het beeld vraagt: is er dan geen middel en geen helper? Waarom wordt het volk niet beter?",
    "facts": [
     {
      "icon": "heal",

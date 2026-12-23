@@ -7,7 +7,7 @@
    "t": "info",
    "stage": "Context",
    "title": "Woorden van herstel",
-   "body": "Na veel waarschuwingen verandert de toon. Jeremia moet Gods woorden in een boek schrijven. Ze gaan over herstel voor Israël en Juda, de twee delen van het volk.",
+   "body": "Na veel waarschuwingen verandert de toon. Jeremia moet Gods woorden in een boek schrijven. Israël en Juda, de twee delen van het volk, zullen terugkomen in het land van hun voorouders.",
    "facts": [
     {
      "icon": "scroll",
@@ -63,7 +63,7 @@
       },
       {
        "k": "text",
-       "text": "Sterke mannen grijpen naar hun lichaam als een vrouw die een kind krijgt. Het is een heel zware tijd voor Jakob. Toch zal hij eruit gered worden."
+       "text": "Sterke mannen houden hun handen op hun heupen, als een vrouw die een kind krijgt. Het is een heel zware tijd voor Jakob. Toch zal hij eruit gered worden."
       }
      ]
     },
@@ -80,11 +80,11 @@
       },
       {
        "k": "text",
-       "text": "Ze zullen de HEER dienen en hun koning David. David is al lang dood. Het gaat om een koning die God voor hen zal aanstellen."
+       "text": "Ze zullen de HEER dienen en hun koning David. David is al lang dood. God zal hun een koning geven. Veel uitleggers denken aan een koning uit de familie van David."
       },
       {
        "k": "text",
-       "text": "Daarom hoeft Jakob niet bang te zijn. God straft met mate, maar maakt geen einde aan zijn volk."
+       "text": "Daarom hoeft Jakob niet bang te zijn. God is met hem om hem te redden. Hij straft met mate, maar maakt geen einde aan zijn volk."
       },
       {
        "k": "ask",
@@ -113,6 +113,10 @@
       {
        "k": "text",
        "text": "God zegt eerlijk dat dit komt door de vele zonden. Maar wie het volk heeft beroofd, krijgt zelf straf."
+      },
+      {
+       "k": "text",
+       "text": "Toch belooft de HEER dat Hij zelf het volk weer gezond zal maken."
       },
       {
        "k": "verse",
@@ -148,7 +152,7 @@
       },
       {
        "k": "text",
-       "text": "Hun leider komt uit hun eigen midden. Hij mag dicht bij God komen. En God zegt: jullie zijn mijn volk en Ik ben jullie God."
+       "text": "Hun leider komt uit hun eigen midden. Hij mag dicht bij God komen. En God zegt: jullie zijn mijn volk en Ik ben jullie God. Over wie kwaad doet, komt een zware storm."
       },
       {
        "k": "ask",

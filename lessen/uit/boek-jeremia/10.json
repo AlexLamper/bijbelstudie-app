@@ -17,7 +17,7 @@
     {
      "icon": "star",
      "label": "Hemeltekens",
-     "value": "Verschijnselen aan de lucht waar mensen bang van werden"
+     "value": "Dingen aan de lucht die mensen zagen als een dreigende boodschap van hogere machten"
     },
     {
      "icon": "search",
@@ -112,7 +112,7 @@
       },
       {
        "k": "text",
-       "text": "De HEER heeft de aarde gemaakt door zijn kracht en wijsheid. Wolken, bliksem, regen en wind gehoorzamen Hem."
+       "text": "De HEER heeft de aarde gemaakt door zijn kracht en wijsheid. Hij maakt de wolken, de bliksem, de regen en de wind."
       },
       {
        "k": "text",
@@ -144,11 +144,11 @@
       },
       {
        "k": "text",
-       "text": "Jeruzalem klaagt als iemand wiens tent is vernield en wiens kinderen weg zijn. De herders, dat zijn de leiders, hebben de HEER niet gezocht."
+       "text": "Dan klinkt een klacht, als van iemand wiens tent is vernield en wiens kinderen weg zijn. De herders, dat zijn de leiders, hebben de HEER niet gezocht."
       },
       {
        "k": "text",
-       "text": "Uit het noorden komt een groot lawaai."
+       "text": "Uit het noorden komt een groot lawaai: de steden van Juda worden verwoest."
       }
      ]
     },
@@ -240,7 +240,7 @@
    "kind": "Denkvraag",
    "q": "Wat vraagt de bidder in vers 24?",
    "options": [
-    "Dat God helemaal nooit iets zegt over zijn fouten",
+    "Dat God zijn fouten door de vingers ziet",
     "Dat God hem corrigeert met mate, niet in toorn",
     "Dat God hem sterker maakt dan de vijand"
    ],

@@ -132,7 +132,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Later krijgt Jeremia een woord van God voor Hananja. Het houten juk is gebroken, maar nu komt er een ijzeren juk."
+       "text": "Later krijgt Jeremia een woord van God voor Hananja. Het houten juk is gebroken, maar nu komt er een ijzeren juk. De volken zullen Babel toch dienen."
       },
       {
        "k": "text",
@@ -146,9 +146,9 @@
        "k": "ask",
        "q": "Wat betekent het ijzeren juk?",
        "options": [
-        "De macht van Babel is niet te breken door Hananja's woord",
-        "Jeremia gaat werken als smid",
-        "De weggevoerden komen nu meteen thuis"
+        "De volken moeten Babel toch dienen, wat Hananja ook zegt",
+        "Jeruzalem krijgt sterke poorten tegen Babel",
+        "Babel wordt binnen twee jaar met ijzeren wapens verslagen"
        ],
        "answer": 0,
        "reply": "Wie het houten teken breekt, verandert Gods plan niet."
@@ -217,7 +217,7 @@
     "Onwaar"
    ],
    "answer": 1,
-   "exp": "Hij zegt amen op de wens dat ze terugkomen. Hij twijfelt alleen of God dit nu belooft (28:6).",
+   "exp": "Hij zegt amen op de wens dat ze terugkomen. Hij zou willen dat het gebeurt (28:6).",
    "passage": {
     "chapter": 28,
     "from": 6,

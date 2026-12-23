@@ -9,7 +9,7 @@
 {"title":"Een hard antwoord","ref":"Jeremia 21:3-7","icon":"warning","place":null,"visual":"none","beats":[
 {"k":"text","text":"Het antwoord is anders dan gehoopt. God zegt dat Hij zelf tegen de stad zal strijden."},
 {"k":"text","text":"Ziekte, oorlog en honger zullen de stad treffen. De koning en de overlevenden komen in de hand van Nebukadrezar."},
-{"k":"ask","q":"Krijgt de koning het wonder waarop hij hoopt?","options":["Ja, de vijand trekt weg","Nee, God zegt dat Hij tegen de stad is","Ja, als de priester een offer brengt"],"answer":1,"reply":"Om hulp vragen terwijl je niet wilt veranderen, lost hier niets op."}]},
+{"k":"ask","q":"Krijgt de koning het wonder waarop hij hoopt?","options":["Ja, de vijand trekt weg","Nee, God zegt dat Hij tegen de stad is","Ja, als de priester een offer brengt"],"answer":1,"reply":"De koning hoopt dat God voor de stad strijdt. God zegt dat Hij ertegen strijdt."}]},
 {"title":"Twee wegen","ref":"Jeremia 21:8-10","icon":"road","place":null,"visual":"none","beats":[
 {"k":"text","text":"Voor het gewone volk is er een keuze: de weg van het leven en de weg van de dood."},
 {"k":"text","text":"Wie in de stad blijft, loopt de dood tegemoet. Wie naar buiten gaat en zich overgeeft aan de Babyloniërs, blijft in leven."},

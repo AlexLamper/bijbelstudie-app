@@ -6,7 +6,7 @@
 {"k":"text","text":"De leiders hebben Gods schapen verjaagd en niet voor hen gezorgd. God roept hen ter verantwoording."},
 {"k":"text","text":"Zelf zal Hij de overgebleven schapen verzamelen en terugbrengen. Hij geeft hun herders die wel goed zorgen."}]},
 {"title":"Een rechtvaardige koning","ref":"Jeremia 23:5-8","icon":"crown","place":null,"visual":"none","beats":[
-{"k":"text","text":"God belooft een nakomeling van David, een rechtvaardige Spruit. Hij zal als koning wijs regeren en recht doen."},
+{"k":"text","text":"God belooft een nakomeling van David, een rechtvaardige Spruit. Hij zal als koning regeren en recht doen."},
 {"k":"verse","passage":{"chapter":23,"from":6,"to":6}},
 {"k":"ask","q":"Wat voor koning belooft God?","options":["Een koning die recht en gerechtigheid doet","Een koning die vooral rijk wordt","Een koning uit Babel"],"answer":0,"reply":"Dat is het tegenbeeld van de koningen uit het vorige hoofdstuk."}]},
 {"title":"Vrede die er niet is","ref":"Jeremia 23:9-22","icon":"warning","place":"Jeruzalem","visual":"none","beats":[
@@ -19,12 +19,12 @@
 {"k":"text","text":"Sommigen roepen: ik heb gedroomd. Wat heeft stro met graan te maken, vraagt God. Zijn woord is als vuur en als een hamer die rots breekt."},
 {"k":"verse","passage":{"chapter":23,"from":29,"to":29}}]},
 {"title":"De last van de HEER","ref":"Jeremia 23:33-40","icon":"book","place":null,"visual":"none","beats":[
-{"k":"text","text":"Mensen vragen spottend of uit gewoonte naar de last van de HEER. Dat woord betekent ook een boodschap van een profeet."},
+{"k":"text","text":"Mensen vragen naar de last van de HEER. Het woord voor last kan ook een boodschap van een profeet betekenen."},
 {"k":"text","text":"God verbiedt die uitdrukking, omdat zij zijn woorden verdraaien. Ze moeten gewoon vragen wat de HEER heeft gezegd."}]}]},
 {"t":"read","stage":"Lezen","wise":"Onderstreep in gedachten wat de valse profeten zeggen en wat God over hen zegt.","passages":[{"chapter":23,"from":16,"to":29}]},
 {"t":"mc","stage":"Begrip","id":"boek-jeremia_23_herders","kind":"Meerkeuze","q":"Wat doet God omdat de herders hun werk niet doen?","options":["Hij verzamelt zelf zijn schapen en geeft betere herders","Hij laat de kudde voorgoed aan haar lot over","Hij maakt van de profeten de nieuwe koningen"],"answer":0,"exp":"God neemt het zelf op zich en zorgt voor nieuwe herders.","passage":{"chapter":23,"from":3,"to":4}},
 {"t":"mc","stage":"Begrip","id":"boek-jeremia_23_waar","kind":"Waar of onwaar","q":"De profeten die vrede beloven, zijn volgens dit hoofdstuk door God gestuurd.","options":["Waar","Onwaar"],"answer":1,"exp":"God zegt dat Hij hen niet heeft gezonden en niet tot hen heeft gesproken.","passage":{"chapter":23,"from":21,"to":21}},
 {"t":"mc","stage":"Begrip","id":"boek-jeremia_23_denk","kind":"Denkvraag","q":"Waarom is een mooie boodschap die niet waar is zo gevaarlijk?","options":["Mensen gaan rustig door met kwaad en keren niet om","Mensen worden er verdrietig van en doen niets meer","Niemand wil naar een mooie boodschap luisteren"],"answer":0,"exp":"De valse profeten sterken kwaaddoeners, zodat zij zich niet bekeren.","passage":{"chapter":23,"from":14,"to":17}},
 {"t":"match","stage":"Begrip","id":"boek-jeremia_23_koppel","pairs":[["Stro en graan","droom tegenover Gods woord"],["Vuur en hamer","de kracht van Gods woord"],["Spruit","koning uit het huis van David"]],"exp":"Drie beelden die de kern van het hoofdstuk dragen.","passage":{"chapter":23,"from":5,"to":29}},
-{"t":"info","stage":"Verdieping","title":"De goede herder","body":"Jezus noemt zichzelf later de goede herder, die zijn leven geeft voor de schapen. Veel christenen zien in de beloofde koning uit Davids huis ook Jezus.","passages":[{"book":"Johannes","chapter":10,"from":11,"to":11}]},
+{"t":"info","stage":"Verdieping","title":"De goede herder","body":"Jeremia spreekt tot mensen van zijn tijd over een koning uit Davids huis. Christenen lezen die belofte vaak als een verwijzing naar Jezus. In het Nieuwe Testament noemt Hij zich de goede herder, die zijn leven geeft voor de schapen.","passages":[{"book":"Johannes","chapter":10,"from":11,"to":11}]},
 {"t":"reflect","stage":"Verdieping","q":"Niet alles wat prettig klinkt is waar. Hoe toets jij wat je hoort over God of over het leven?"}]}

@@ -1,5 +1,5 @@
 {"title":"De koningin van de hemel","chapter":44,"book":"Jeremia","steps":[
- {"t":"info","stage":"Context","title":"Judeeërs in Egypte","body":"Tegen Gods woord in is een groep naar Egypte gegaan. Daar en in andere streken van Egypte wonen nu mensen uit Juda. Jeremia spreekt hen toe.","facts":[{"icon":"star","label":"Koningin van de hemel","value":"Een godin die mensen vereerden"},{"icon":"grain","label":"Wierook en offers","value":"Manieren om een god eer te geven"},{"icon":"crown","label":"Hofra","value":"De farao, koning van Egypte"}]},
+ {"t":"info","stage":"Context","title":"Judeeërs in Egypte","body":"Tegen Gods woord in is een groep naar Egypte gegaan. In verschillende streken van Egypte wonen nu mensen uit Juda. Jeremia spreekt hen toe.","facts":[{"icon":"star","label":"Koningin van de hemel","value":"Een godin die mensen vereerden"},{"icon":"grain","label":"Wierook en offers","value":"Manieren om een god eer te geven"},{"icon":"crown","label":"Hofra","value":"De farao, koning van Egypte"}]},
  {"t":"mc","stage":"Context","id":"boek-jeremia_44_context","kind":"Meerkeuze","q":"Tot wie spreekt Jeremia nu?","options":["Tot mensen uit Juda die in Egypte wonen","Tot de soldaten van Babel","Tot de priesters in Jeruzalem"],"answer":0,"exp":"Het woord is bestemd voor de Judeeërs in Egypte.","passage":{"chapter":44,"from":1,"to":1}},
  {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Jeremia 44","scenes":[
   {"title":"Kijk naar Jeruzalem","ref":"Jeremia 44:1-10","icon":"house","place":"Jeruzalem","visual":"none","beats":[
@@ -14,7 +14,7 @@
    {"k":"ask","q":"Hoe verklaren zij hun ellende?","options":["Zij hebben te weinig naar de profeten geluisterd","Zij zijn te laat naar Egypte vertrokken","Zij zijn gestopt met offers aan de godin"],"answer":2,"reply":"Zij trekken precies de omgekeerde les uit wat er is gebeurd."}]},
   {"title":"Jeremia's antwoord","ref":"Jeremia 44:20-23","icon":"search","place":null,"visual":"none","beats":[
    {"k":"text","text":"Jeremia draait hun uitleg om. God heeft die offers aan andere goden wel degelijk gezien."},
-   {"k":"text","text":"Hij kon het kwaad niet langer verdragen. Daarom ligt het land nu verlaten: niet omdat zij stopten, maar omdat zij het deden."}]},
+   {"k":"text","text":"Hij kon het kwaad niet langer verdragen. Daarom ligt het land nu verlaten: niet omdat zij met die offers stopten, maar omdat zij ze brachten."}]},
   {"title":"Een teken","ref":"Jeremia 44:24-30","icon":"warning","place":"Egypte","visual":"none","beats":[
    {"k":"text","text":"God zegt: jullie houden je beloften aan de godin. Het zal blijken wiens woord standhoudt, dat van God of dat van hen."},
    {"k":"text","text":"Velen zullen in Egypte omkomen. Slechts een kleine groep ontkomt en keert terug naar Juda."},

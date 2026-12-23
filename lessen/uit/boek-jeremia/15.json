@@ -63,7 +63,7 @@
       },
       {
        "k": "text",
-       "text": "Er wacht dood, oorlog, honger en ballingschap. Ballingschap is gedwongen wegvoering naar een ander land. God noemt ook wat koning Manasse in Jeruzalem deed."
+       "text": "Er wacht dood, oorlog, honger en ballingschap. Ballingschap is gedwongen wegvoering naar een ander land. Als reden noemt God wat koning Manasse in Jeruzalem deed."
       }
      ]
     },
@@ -85,7 +85,7 @@
      ]
     },
     {
-     "title": "Had ik maar niet geleefd",
+     "title": "Een diepe klacht",
      "ref": "Jeremia 15:10-14",
      "icon": "question",
      "place": null,
@@ -93,11 +93,11 @@
      "beats": [
       {
        "k": "text",
-       "text": "Jeremia zucht tegen zijn moeder: waarom heb je mij gebaard? Iedereen heeft ruzie met mij."
+       "text": "Jeremia is diep bedroefd. Hij roept tegen zijn moeder: wee mij, dat je mij gebaard hebt. In het hele land krijgt hij ruzie en strijd."
       },
       {
        "k": "text",
-       "text": "Hij heeft niemand geld geleend en niets van anderen geleend, en toch vervloekt iedereen hem. God geeft antwoord en spreekt over de vijand die komt."
+       "text": "Hij heeft niemand iets geleend tegen rente en zelf ook niet zo geleend. Toch vervloekt iedereen hem. God geeft antwoord en spreekt over de vijand die komt."
       }
      ]
     },
@@ -178,11 +178,11 @@
    "q": "Zet de stukken in de goede volgorde",
    "items": [
     "God noemt Mozes en Samuël",
-    "Jeremia zucht tegen zijn moeder",
+    "Jeremia klaagt tegen zijn moeder",
     "Gods woorden waren zijn blijdschap",
     "God belooft bij hem te zijn"
    ],
-   "exp": "Verzen 1, dan 10, dan 16 en als slot 20.",
+   "exp": "Eerst vers 1, dan 10, dan 16 en als slot 20.",
    "passage": {
     "chapter": 15,
     "from": 1,
@@ -271,11 +271,11 @@
      "koning die kwaad deed"
     ],
     [
-     "Koperen muur",
+     "Bronzen muur",
      "beeld voor Jeremia"
     ]
    ],
-   "exp": "Zie vers 1, 4 en 20. Koper wordt ook vaak vertaald als brons.",
+   "exp": "Zie vers 1, 4 en 20. Sommige vertalingen zeggen koper in plaats van brons.",
    "passage": {
     "chapter": 15,
     "from": 1,
@@ -286,7 +286,7 @@
    "t": "info",
    "stage": "Verdieping",
    "title": "Dezelfde belofte als eerst",
-   "body": "Bij zijn roeping hoorde Jeremia al dat God hem sterk zou maken als een koperen muur en bij hem zou zijn. Nu hij moedeloos is, herhaalt God dat. Er komt geen makkelijker taak, wel dezelfde steun.",
+   "body": "Bij zijn roeping hoorde Jeremia al dat God hem sterk zou maken als een bronzen muur en bij hem zou zijn. Nu hij moedeloos is, herhaalt God dat. Er komt geen makkelijker taak, wel dezelfde steun.",
    "passages": [
     {
      "book": "Jeremia",

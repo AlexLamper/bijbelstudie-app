@@ -59,7 +59,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "God stuurt Jeremia naar de tempel. Hij hoopt dat de mensen luisteren en hun verkeerde weg verlaten. Dan zal Hij het onheil niet laten komen."
+       "text": "God stuurt Jeremia naar de tempel. Misschien luisteren de mensen en verlaten zij hun verkeerde weg. Dan zal Hij het onheil niet laten komen."
       },
       {
        "k": "text",
@@ -132,7 +132,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Enkele oudsten herinneren aan de profeet Micha. Die zei ook dat Jeruzalem verwoest zou worden. Koning Hizkia doodde hem niet, maar zocht God."
+       "text": "Enkele oudsten herinneren aan de profeet Micha. Die zei ook dat Jeruzalem verwoest zou worden. Koning Hizkia doodde hem niet. Hij had ontzag voor God en bad tot Hem."
       },
       {
        "k": "text",
@@ -285,7 +285,7 @@
   {
    "t": "reflect",
    "stage": "Verdieping",
-   "q": "Wanneer heb jij voor iemand opgekomen die iets zei wat niemand wilde horen, of had je dat willen doen?"
+   "q": "Wanneer ben jij opgekomen voor iemand die iets zei wat niemand wilde horen? Of had je dat willen doen?"
   }
  ]
 }

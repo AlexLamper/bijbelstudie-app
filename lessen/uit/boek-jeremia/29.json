@@ -94,7 +94,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Pas na zeventig jaar brengt God het volk terug. Dat is een heel lange tijd, langer dan de meeste mensen kunnen wachten."
+       "text": "Pas na zeventig jaar brengt God het volk terug. Dat is een heel lange tijd. De ballingen moeten dus veel geduld hebben."
       },
       {
        "k": "text",
@@ -213,7 +213,7 @@
   {
    "t": "read",
    "stage": "Lezen",
-   "wise": "Lees vers 11 samen met vers 10. Wie krijgt de belofte, en hoe lang moet die persoon wachten?",
+   "wise": "Lees vers 11 samen met vers 10. Wie krijgt de belofte, en hoe lang moet er gewacht worden?",
    "passages": [
     {
      "chapter": 29,
@@ -266,7 +266,7 @@
    "kind": "Meerkeuze",
    "q": "Waarom is bidden voor de stad ook goed voor de ballingen?",
    "options": [
-    "Dan hoeven zij niet meer te werken",
+    "Dan krijgen zij de leiding over de stad",
     "Dan mogen zij de volgende dag naar huis",
     "Als het de stad goed gaat, gaat het hun ook goed"
    ],
@@ -300,14 +300,14 @@
    "passage": {
     "chapter": 29,
     "from": 5,
-    "to": 10
+    "to": 27
    }
   },
   {
    "t": "info",
    "stage": "Verdieping",
    "title": "Vers 11 in zijn verband",
-   "body": "Vers 11 wordt vaak los aangehaald. Het is eerst gezegd tegen ballingen in Babel, die nog jaren moesten wachten. Wie het vandaag leest, ziet hoe trouw God voor zijn volk zorgt."
+   "body": "Vers 11 wordt vaak los aangehaald. Het is eerst gezegd tegen ballingen in Babel, die nog jaren moesten wachten. Wie het vandaag leest, kan er zien dat God zijn volk niet vergeet."
   },
   {
    "t": "reflect",
