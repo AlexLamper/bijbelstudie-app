@@ -67,6 +67,14 @@ class ReaderMoreButton extends ConsumerWidget {
     return PopupMenuButton<_MoreAction>(
       tooltip: 'Meer',
       color: AppTheme.surface,
+      elevation: 12,
+      shadowColor: const Color(0x66111827),
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(AppTheme.radiusLg),
+        side: BorderSide(color: AppTheme.rule),
+      ),
+      menuPadding: const EdgeInsets.symmetric(vertical: 6),
+      constraints: const BoxConstraints(minWidth: 262, maxWidth: 262),
       position: PopupMenuPosition.under,
       onSelected: (action) => _onSelected(context, ref, action),
       itemBuilder: (_) => [
@@ -79,19 +87,19 @@ class ReaderMoreButton extends ConsumerWidget {
           const PopupMenuItem(
             value: _MoreAction.display,
             height: rowHeight,
-            child: _MenuRow(icon: Icons.text_fields, label: 'Weergave'),
+            child: _MenuRow(icon: LucideIcons.aLargeSmall, label: 'Weergave'),
           ),
         _DownloadMenuItem(bookRef: BookRef(location.versionId, location.book)),
         if (!planMode)
           const PopupMenuItem(
             value: _MoreAction.bookmarks,
             height: rowHeight,
-            child: _MenuRow(icon: Icons.bookmark_outline, label: 'Bladwijzers'),
+            child: _MenuRow(icon: LucideIcons.bookmark, label: 'Bladwijzers'),
           ),
         const PopupMenuItem(
           value: _MoreAction.share,
           height: rowHeight,
-          child: _MenuRow(icon: Icons.ios_share, label: 'Hoofdstuk delen'),
+          child: _MenuRow(icon: LucideIcons.share, label: 'Hoofdstuk delen'),
         ),
       ],
       child: child,
@@ -182,15 +190,19 @@ class _DownloadRow extends ConsumerWidget {
 
     if (progress != null) {
       return _MenuRow(
-        icon: Icons.downloading_outlined,
+        icon: LucideIcons.download,
         label: '${progress.done} van ${progress.total} hoofdstukken',
         progress: progress.fraction,
       );
     }
     if (complete) {
-      return _MenuRow(icon: Icons.check, label: 'Offline beschikbaar', iconColor: AppTheme.lapis);
+      return _MenuRow(
+        icon: LucideIcons.check,
+        label: 'Offline beschikbaar',
+        iconColor: AppTheme.tealStrong,
+      );
     }
-    return const _MenuRow(icon: Icons.download_outlined, label: 'Downloaden voor offline');
+    return const _MenuRow(icon: LucideIcons.download, label: 'Downloaden voor offline');
   }
 }
 
@@ -205,12 +217,8 @@ class _MusicRow extends ConsumerWidget {
     AppTheme.dependOn(context);
     final playing = ref.watch(musicPlayerProvider.select((s) => s.isPlaying));
     return _MenuRow(
-      iconWidget: LucideIcon(
-        MusicIcons.note,
-        size: 19,
-        color: playing ? AppTheme.tealStrong : AppTheme.inkSoft,
-        strokeWidth: 1.9,
-      ),
+      icon: MusicIcons.note,
+      iconColor: playing ? AppTheme.tealStrong : null,
       label: 'Achtergrondmuziek',
     );
   }
@@ -220,17 +228,13 @@ class _MusicRow extends ConsumerWidget {
 /// under the label, as the book picker's download shows it.
 class _MenuRow extends StatelessWidget {
   const _MenuRow({
-    this.icon,
-    this.iconWidget,
+    required this.icon,
     required this.label,
     this.iconColor,
     this.progress,
-  }) : assert(icon != null || iconWidget != null);
+  });
 
-  final IconData? icon;
-
-  /// Replaces [icon] when the glyph is not an [IconData] (a [LucideIcon]).
-  final Widget? iconWidget;
+  final String icon;
   final String label;
   final Color? iconColor;
   final double? progress;
@@ -240,29 +244,32 @@ class _MenuRow extends StatelessWidget {
     AppTheme.dependOn(context);
     final progress = this.progress;
 
+    final words = Text(
+      label,
+      maxLines: 1,
+      overflow: TextOverflow.ellipsis,
+      style: TextStyle(
+        fontFamily: AppTheme.sansFontName,
+        fontSize: 14.5,
+        fontWeight: FontWeight.w600,
+        height: 1.3,
+        color: AppTheme.ink,
+      ),
+    );
     return Row(
-      mainAxisSize: MainAxisSize.min,
       children: [
-        iconWidget ?? Icon(icon, size: 19, color: iconColor ?? AppTheme.inkSoft),
-        const SizedBox(width: 12),
-        Flexible(
+        LucideIcon(icon, size: 20, color: iconColor ?? AppTheme.inkMuted),
+        const SizedBox(width: 14),
+        Expanded(
           child: progress == null
-              ? Text(label, maxLines: 1, overflow: TextOverflow.ellipsis)
+              ? words
               : Column(
                   mainAxisSize: MainAxisSize.min,
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    Text(label, maxLines: 1, overflow: TextOverflow.ellipsis),
+                    words,
                     const SizedBox(height: 5),
-                    ClipRRect(
-                      borderRadius: BorderRadius.circular(2),
-                      child: LinearProgressIndicator(
-                        value: progress,
-                        minHeight: 3,
-                        backgroundColor: AppTheme.rule,
-                        color: AppTheme.lapis,
-                      ),
-                    ),
+                    ReaderDownloadBar(value: progress, height: 4),
                   ],
                 ),
         ),

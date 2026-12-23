@@ -6,7 +6,10 @@ import '../../../core/analytics/analytics.dart';
 import '../../premium/present/paywall_route.dart';
 import '../../premium/present/pro_access_provider.dart';
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/app_button.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/lucide_icon.dart';
+import '../../../core/ui/press_down.dart';
 import '../../bible/present/bible_providers.dart';
 import '../../onboarding/present/tour_controller.dart';
 import '../data/ai_repository.dart';
@@ -209,15 +212,19 @@ class _AiAssistantPaneState extends ConsumerState<AiAssistantPane> {
         if (blocked == null && quota != null && !quota.unlimited)
           Container(
             width: double.infinity,
-            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
-            color: AppTheme.assistantTint,
+            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 9),
+            color: AppTheme.tealFaint,
             child: Text(
               // `cap` is the server's: 1 when the AI is this reader's
               // personal limit after the reverse trial, else the free 3.
               quota.cap == 1
                   ? 'Nog ${quota.remaining} van 1 gratis vraag vandaag'
                   : 'Nog ${quota.remaining} van ${quota.cap} gratis vragen vandaag',
-              style: AppTheme.caption.copyWith(color: AppTheme.assistant),
+              textAlign: TextAlign.center,
+              style: AppTheme.small.copyWith(
+                fontWeight: FontWeight.w600,
+                color: AppTheme.tealStrong,
+              ),
             ),
           ),
         Expanded(
@@ -264,39 +271,34 @@ class _AiAssistantPaneState extends ConsumerState<AiAssistantPane> {
                 Expanded(
                   child: Text(
                     notice,
-                    style: AppTheme.caption.copyWith(
-                      color: AppTheme.destructive,
-                    ),
+                    style: AppTheme.meta.copyWith(color: AppTheme.danger),
                   ),
                 ),
                 if (showProCta)
-                  TextButton(
-                    onPressed: () {
-                      ref.read(analyticsProvider).track(
-                        AnalyticsEvents.paywallCtaClicked,
-                        {'surface': 'ai_limit'},
-                      );
-                      openPaywall(context, gate: PaywallGate.aiLimit);
-                    },
-                    style: TextButton.styleFrom(
-                      padding: const EdgeInsets.symmetric(horizontal: 8),
-                      minimumSize: const Size(0, 30),
-                    ),
-                    child: Text(
-                      'Pro',
-                      style: AppTheme.buttonLabel.copyWith(
-                        color: AppTheme.assistant,
-                      ),
+                  Padding(
+                    padding: const EdgeInsets.only(left: 10),
+                    child: AppButton(
+                      label: 'Pro',
+                      size: AppButtonSize.small,
+                      expand: false,
+                      onPressed: () {
+                        ref.read(analyticsProvider).track(
+                          AnalyticsEvents.paywallCtaClicked,
+                          {'surface': 'ai_limit'},
+                        );
+                        openPaywall(context, gate: PaywallGate.aiLimit);
+                      },
                     ),
                   ),
                 if (showLoginCta)
-                  TextButton(
-                    onPressed: () => context.push('/login'),
-                    style: TextButton.styleFrom(
-                      padding: const EdgeInsets.symmetric(horizontal: 8),
-                      minimumSize: const Size(0, 30),
+                  Padding(
+                    padding: const EdgeInsets.only(left: 10),
+                    child: AppButton(
+                      label: 'Inloggen',
+                      size: AppButtonSize.small,
+                      expand: false,
+                      onPressed: () => context.push('/login'),
                     ),
-                    child: const Text('Inloggen'),
                   ),
               ],
             ),
@@ -306,14 +308,14 @@ class _AiAssistantPaneState extends ConsumerState<AiAssistantPane> {
           child: Text(
             'AI kan fouten maken. Controleer met de Bijbel.',
             textAlign: TextAlign.center,
-            style: AppTheme.caption.copyWith(color: AppTheme.inkFaint),
+            style: AppTheme.small,
           ),
         ),
         const RuleLine(),
         TourAnchor(
           id: TourAnchorIds.aiComposer,
           child: Padding(
-            padding: const EdgeInsets.fromLTRB(12, 10, 12, 12),
+            padding: const EdgeInsets.fromLTRB(16, 10, 16, 12),
             child: Row(
               crossAxisAlignment: CrossAxisAlignment.end,
               children: [
@@ -334,29 +336,60 @@ class _AiAssistantPaneState extends ConsumerState<AiAssistantPane> {
                   ),
                 ),
                 const SizedBox(width: 8),
-                SizedBox(
-                  height: 44,
-                  width: 44,
-                  child: FilledButton(
-                    onPressed: sending || blocked != null
-                        ? null
-                        : () => _send(_controller.text),
-                    style: FilledButton.styleFrom(
-                      backgroundColor: AppTheme.assistant,
-                      padding: EdgeInsets.zero,
-                      minimumSize: const Size(44, 44),
-                      shape: RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(AppTheme.radiusMd),
-                      ),
-                    ),
-                    child: const Icon(Icons.arrow_upward, size: 18),
-                  ),
+                _SendButton(
+                  onTap: sending || blocked != null
+                      ? null
+                      : () => _send(_controller.text),
                 ),
               ],
             ),
           ),
         ),
       ],
+    );
+  }
+}
+
+/// The square green arrow beside the question.
+class _SendButton extends StatelessWidget {
+  const _SendButton({required this.onTap});
+
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    final enabled = onTap != null;
+    final radius = BorderRadius.circular(AppTheme.radiusMd);
+    return Semantics(
+      button: true,
+      enabled: enabled,
+      label: 'Versturen',
+      excludeSemantics: true,
+      child: PressDown(
+        enabled: enabled,
+        depth: 4,
+        radius: radius,
+        edge: enabled ? AppTheme.tealEdge : AppTheme.rule,
+        onTap: AppHaptics.tap(onTap),
+        child: Container(
+          width: 44,
+          height: 44,
+          alignment: Alignment.center,
+          decoration: BoxDecoration(
+            color: enabled ? AppTheme.lightTeal : AppTheme.rule,
+            borderRadius: radius,
+          ),
+          child: RotatedBox(
+            quarterTurns: 3,
+            child: LucideIcon(
+              LucideIcons.arrowRight,
+              size: 20,
+              color: enabled ? Colors.white : AppTheme.inkFaint,
+            ),
+          ),
+        ),
+      ),
     );
   }
 }
@@ -382,49 +415,42 @@ class _EmptyPrompt extends StatelessWidget {
       children: [
         Center(
           child: Container(
-            width: 44,
-            height: 44,
+            width: 48,
+            height: 48,
+            alignment: Alignment.center,
             decoration: BoxDecoration(
-              color: AppTheme.assistantTint,
-              borderRadius: BorderRadius.circular(AppTheme.radiusMd),
+              color: AppTheme.tealTint,
+              borderRadius: BorderRadius.circular(14),
             ),
-            child: Icon(
-              Icons.smart_toy_outlined,
-              size: 20,
-              color: AppTheme.assistant,
-            ),
+            child: LucideIcon(LucideIcons.bot, size: 24, color: AppTheme.tealStrong),
           ),
         ),
         const SizedBox(height: 14),
-        Text(
-          'AI-assistent',
-          textAlign: TextAlign.center,
-          style: AppTheme.displayTitle.copyWith(
-            color: Theme.of(context).colorScheme.onSurface,
-          ),
-        ),
+        Text('AI-assistent', textAlign: TextAlign.center, style: AppTheme.h2),
         const SizedBox(height: 6),
         Text(
           'Stel een vraag over het hoofdstuk dat je leest. '
           'De assistent kent de tekst die nu open staat.',
           textAlign: TextAlign.center,
-          style: AppTheme.bodyMuted,
+          style: AppTheme.body,
         ),
         const SizedBox(height: 20),
         for (final (index, suggestion) in suggestions.indexed)
           _anchorFirst(
             index == 0,
             Padding(
-              padding: const EdgeInsets.only(bottom: 8),
-              child: OutlinedButton(
-                onPressed: enabled ? () => onPick(suggestion) : null,
-                style: OutlinedButton.styleFrom(
-                  alignment: Alignment.centerLeft,
-                  minimumSize: const Size.fromHeight(44),
-                ),
-                child: Align(
-                  alignment: Alignment.centerLeft,
-                  child: Text(suggestion, style: AppTheme.bodyMuted),
+              padding: const EdgeInsets.only(bottom: 10),
+              child: Opacity(
+                opacity: enabled ? 1 : .5,
+                child: AppTile(
+                  onTap: enabled ? () => onPick(suggestion) : null,
+                  child: Text(
+                    suggestion,
+                    style: AppTheme.body.copyWith(
+                      fontWeight: FontWeight.w600,
+                      color: AppTheme.ink,
+                    ),
+                  ),
                 ),
               ),
             ),
@@ -448,7 +474,7 @@ class _TurnBubble extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final scheme = Theme.of(context).colorScheme;
+    AppTheme.dependOn(context);
     final isUser = turn.isUser;
 
     final bubble = Align(
@@ -460,17 +486,17 @@ class _TurnBubble extends StatelessWidget {
           maxWidth: MediaQuery.sizeOf(context).width * 0.82,
         ),
         decoration: BoxDecoration(
-          color: isUser ? AppTheme.teal : scheme.surface,
-          border: isUser ? null : Border.all(color: scheme.outline),
-          borderRadius: BorderRadius.circular(AppTheme.radiusMd),
+          color: isUser ? AppTheme.tealFill : AppTheme.surface,
+          border: isUser ? null : Border.all(color: AppTheme.rule),
+          borderRadius: BorderRadius.circular(AppTheme.radiusLg),
         ),
         child: SelectableText(
           turn.content,
           style: TextStyle(
             fontFamily: AppTheme.sansFontName,
-            fontSize: 14,
+            fontSize: 14.5,
             height: 1.6,
-            color: isUser ? Colors.white : scheme.onSurface,
+            color: isUser ? Colors.white : AppTheme.ink,
           ),
         ),
       ),
@@ -490,11 +516,11 @@ class _TurnBubble extends StatelessWidget {
           padding: const EdgeInsets.only(bottom: 8),
           child: TextButton.icon(
             onPressed: report,
-            icon: Icon(Icons.flag_outlined, size: 14, color: AppTheme.inkFaint),
+            icon: LucideIcon(LucideIcons.flag, size: 14, color: AppTheme.inkMuted),
             label: Text(
               'Melden',
               semanticsLabel: 'AI-antwoord melden',
-              style: AppTheme.caption.copyWith(color: AppTheme.inkFaint),
+              style: AppTheme.small,
             ),
             style: TextButton.styleFrom(
               padding: const EdgeInsets.symmetric(horizontal: 6),
@@ -513,23 +539,23 @@ class _TypingBubble extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final scheme = Theme.of(context).colorScheme;
+    AppTheme.dependOn(context);
     return Align(
       alignment: Alignment.centerLeft,
       child: Container(
         margin: const EdgeInsets.only(bottom: 10),
         padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
         decoration: BoxDecoration(
-          color: scheme.surface,
-          border: Border.all(color: scheme.outline),
-          borderRadius: BorderRadius.circular(AppTheme.radiusMd),
+          color: AppTheme.surface,
+          border: Border.all(color: AppTheme.rule),
+          borderRadius: BorderRadius.circular(AppTheme.radiusLg),
         ),
         child: SizedBox(
           width: 18,
           height: 18,
           child: CircularProgressIndicator(
             strokeWidth: 2,
-            color: AppTheme.assistant,
+            color: AppTheme.teal,
           ),
         ),
       ),

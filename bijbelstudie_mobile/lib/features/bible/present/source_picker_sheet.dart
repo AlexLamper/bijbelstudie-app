@@ -4,121 +4,26 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../core/data/bible_books.dart';
 import '../../../core/db/content_cache.dart';
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/app_button.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/lucide_icon.dart';
+import '../../../core/ui/press_down.dart';
 import '../../../core/ui/skeleton.dart';
 import '../domain/bible_models.dart';
 import '../domain/copy_policy.dart';
 import '../domain/version_catalog.dart';
 import 'bible_providers.dart';
 import 'book_download_button.dart';
+import 'reader_kit.dart';
 
 /// Translation picker. Only allowlisted versions ever reach the client, so
 /// there is nothing to filter here - the server already did it.
-///
-/// Opens on the canvas colour rather than on card white: each language is one
-/// raised list, and that needs something to sit on. The book picker below
-/// keeps the raised fill, because its rows are rows.
 Future<void> showVersionPickerSheet(BuildContext context, WidgetRef ref) {
-  return showModalBottomSheet<void>(
-    context: context,
-    isScrollControlled: true,
-    backgroundColor: Theme.of(context).cardColor,
-    shape: const RoundedRectangleBorder(
-      borderRadius: BorderRadius.vertical(
-        top: Radius.circular(AppTheme.radiusLg),
-      ),
-    ),
-    builder: (_) => const _VersionPicker(),
-  );
+  return showReaderSheet<void>(context: context, builder: (_) => const _VersionPicker());
 }
 
 Future<void> showBookPickerSheet(BuildContext context, WidgetRef ref) {
-  return showModalBottomSheet<void>(
-    context: context,
-    isScrollControlled: true,
-    backgroundColor: Theme.of(context).cardColor,
-    shape: const RoundedRectangleBorder(
-      borderRadius: BorderRadius.vertical(
-        top: Radius.circular(AppTheme.radiusLg),
-      ),
-    ),
-    builder: (_) => const _BookPicker(),
-  );
-}
-
-/// Chrome shared by both pickers: grab handle, heading, hairline, scrollable
-/// body.
-///
-/// The heading used to be an [Eyebrow] - 12px uppercase in the faintest ink
-/// the palette has - which is the treatment for a label *inside* a screen, not
-/// for the name of the thing you just opened. It is a sheet title now, in the
-/// display face. Its left edge is 16, the same inset the rows below use
-/// (book rows, translation lists and the search field), so title and content
-/// share one edge.
-class _SheetFrame extends StatelessWidget {
-  const _SheetFrame({required this.title, required this.child});
-
-  final String title;
-
-  final Widget child;
-
-  @override
-  Widget build(BuildContext context) {
-    AppTheme.dependOn(context);
-    // The version picker has a text field in it, so the sheet has to give the
-    // keyboard its space back instead of letting it sit over the list.
-    final keyboard = MediaQuery.viewInsetsOf(context).bottom;
-
-    return DraggableScrollableSheet(
-      expand: false,
-      initialChildSize: 0.75,
-      maxChildSize: 0.92,
-      builder: (context, controller) => Column(
-        children: [
-          const _SheetGrabHandle(),
-          Padding(
-            padding: const EdgeInsets.fromLTRB(16, 2, 16, 14),
-            child: Align(
-              alignment: Alignment.centerLeft,
-              child: Text(title, style: AppTheme.displaySmall),
-            ),
-          ),
-          const RuleLine(),
-          Expanded(
-            child: Padding(
-              padding: EdgeInsets.only(bottom: keyboard),
-              child: PrimaryScrollController(
-                controller: controller,
-                child: child,
-              ),
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-}
-
-/// The pill at the top of a sheet. The sheet drags between two heights, and
-/// nothing else on it says so.
-class _SheetGrabHandle extends StatelessWidget {
-  const _SheetGrabHandle();
-
-  @override
-  Widget build(BuildContext context) {
-    AppTheme.dependOn(context);
-    return Padding(
-      padding: const EdgeInsets.only(top: 10, bottom: 10),
-      child: Container(
-        width: 36,
-        height: 4,
-        decoration: BoxDecoration(
-          color: AppTheme.ruleStrong,
-          borderRadius: BorderRadius.circular(AppTheme.radiusPill),
-        ),
-      ),
-    );
-  }
+  return showReaderSheet<void>(context: context, builder: (_) => const _BookPicker());
 }
 
 class _VersionPicker extends ConsumerStatefulWidget {
@@ -171,39 +76,18 @@ class _VersionPickerState extends ConsumerState<_VersionPicker> {
       maxChildSize: 0.94,
       builder: (context, controller) => Column(
         children: [
-          const _SheetGrabHandle(),
-          Padding(
-            padding: const EdgeInsets.fromLTRB(24, 4, 12, 6),
-            child: SizedBox(
-              height: 48,
-              child: Row(
-                children: [
-                  Expanded(
-                    child: _searching
-                        ? _VersionSearchField(
-                            controller: _query,
-                            onChanged: (_) => setState(() {}),
-                          )
-                        : Semantics(
-                            header: true,
-                            child: Text(
-                              'Vertalingen',
-                              style: AppTheme.displaySmall,
-                            ),
-                          ),
-                  ),
-                  IconButton(
-                    tooltip: _searching
-                        ? 'Zoeken sluiten'
-                        : 'Zoek een vertaling',
-                    icon: Icon(
-                      _searching ? Icons.close_rounded : Icons.search_rounded,
-                      color: AppTheme.inkSoft,
-                    ),
-                    onPressed: AppHaptics.tap(_toggleSearch),
-                  ),
-                ],
-              ),
+          ReaderSheetHeader(
+            title: 'Vertalingen',
+            titleWidget: _searching
+                ? _VersionSearchField(
+                    controller: _query,
+                    onChanged: (_) => setState(() {}),
+                  )
+                : null,
+            trailing: ReaderIconButton(
+              icon: _searching ? LucideIcons.undo2 : LucideIcons.search,
+              tooltip: _searching ? 'Zoeken sluiten' : 'Zoek een vertaling',
+              onTap: _toggleSearch,
             ),
           ),
           Expanded(
@@ -230,8 +114,7 @@ class _VersionPickerState extends ConsumerState<_VersionPicker> {
         .watch(bibleVersionsProvider)
         .when(
           loading: () => const SkeletonList(rows: 8),
-          error: (_, _) => const AppEmptyState(
-            icon: Icons.wifi_off_outlined,
+          error: (_, _) => const ReaderEmptyState(
             title: 'Vertalingen niet geladen',
             description: 'Controleer je verbinding en probeer het opnieuw.',
           ),
@@ -243,8 +126,7 @@ class _VersionPickerState extends ConsumerState<_VersionPicker> {
                 ...group.versions,
             ];
             if (found.isEmpty) {
-              return const AppEmptyState(
-                icon: Icons.search_off_outlined,
+              return const ReaderEmptyState(
                 title: 'Geen vertalingen gevonden',
                 description: 'Probeer een andere naam of afkorting.',
               );
@@ -262,9 +144,9 @@ class _VersionPickerState extends ConsumerState<_VersionPicker> {
               controller: controller,
               keyboardDismissBehavior: ScrollViewKeyboardDismissBehavior.onDrag,
               padding: EdgeInsets.fromLTRB(
-                12,
-                4,
-                12,
+                10,
+                0,
+                10,
                 24 + MediaQuery.paddingOf(context).bottom,
               ),
               children: [
@@ -288,12 +170,11 @@ class _VersionPickerState extends ConsumerState<_VersionPicker> {
                   ),
                 if (shown.length < found.length)
                   Padding(
-                    padding: const EdgeInsets.only(top: 18),
-                    child: Center(
-                      child: _QuietButton(
-                        label: 'Meer vertalingen',
-                        onTap: () => setState(() => _all = true),
-                      ),
+                    padding: const EdgeInsets.fromLTRB(10, 14, 10, 0),
+                    child: AppButton(
+                      label: 'Meer vertalingen',
+                      kind: AppButtonKind.secondary,
+                      onPressed: () => setState(() => _all = true),
                     ),
                   ),
               ],
@@ -332,7 +213,7 @@ class _VersionSearchField extends StatelessWidget {
       decoration: InputDecoration(
         isDense: true,
         filled: true,
-        fillColor: AppTheme.paperSunken,
+        fillColor: AppTheme.sunken,
         hintText: 'Zoek een vertaling',
       ),
     );
@@ -382,13 +263,13 @@ class _VersionTile extends StatelessWidget {
     AppTheme.dependOn(context);
     final code = VersionCatalog.shortCode(version);
     return Container(
-      width: 60,
-      height: 60,
+      width: 54,
+      height: 54,
       alignment: Alignment.center,
       padding: const EdgeInsets.symmetric(horizontal: 5),
       decoration: BoxDecoration(
-        color: selected ? AppTheme.tealWash : AppTheme.paperSunken,
-        borderRadius: BorderRadius.circular(12),
+        color: selected ? AppTheme.tealTint : AppTheme.paperSunken,
+        borderRadius: BorderRadius.circular(13),
       ),
       child: FittedBox(
         fit: BoxFit.scaleDown,
@@ -398,7 +279,7 @@ class _VersionTile extends StatelessWidget {
           textScaler: TextScaler.noScaling,
           style: TextStyle(
             fontFamily: AppTheme.serifFontName,
-            fontSize: code.length > 4 ? 15 : 18,
+            fontSize: code.length > 4 ? 14 : 18,
             fontWeight: FontWeight.w600,
             color: selected ? AppTheme.tealStrong : AppTheme.inkSoft,
           ),
@@ -410,7 +291,7 @@ class _VersionTile extends StatelessWidget {
 
 /// One translation: its tile, a short line, its name, whether it can be or is
 /// on this device, and what else there is to know behind the dots. The one
-/// being read has a teal tile and a check, nothing more.
+/// being read has a soft teal ground and a check.
 class _VersionRow extends StatelessWidget {
   const _VersionRow({
     required this.version,
@@ -439,7 +320,13 @@ class _VersionRow extends StatelessWidget {
       if (offlineBooks > 0) _offlineLine(offlineBooks),
     ].join(' · ');
 
-    return Row(
+    return Container(
+      margin: const EdgeInsets.only(bottom: 2),
+      decoration: BoxDecoration(
+        color: selected ? AppTheme.tealFaint : null,
+        borderRadius: BorderRadius.circular(AppTheme.radiusLg),
+      ),
+      child: Row(
       children: [
         Expanded(
           child: Semantics(
@@ -456,11 +343,11 @@ class _VersionRow extends StatelessWidget {
               borderRadius: BorderRadius.circular(16),
               onTap: AppHaptics.select(onTap),
               child: Padding(
-                padding: const EdgeInsets.fromLTRB(12, 9, 4, 9),
+                padding: const EdgeInsets.fromLTRB(10, 9, 4, 9),
                 child: Row(
                   children: [
                     _VersionTile(version: version, selected: selected),
-                    const SizedBox(width: 16),
+                    const SizedBox(width: 14),
                     Expanded(
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
@@ -469,22 +356,14 @@ class _VersionRow extends StatelessWidget {
                             line,
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
-                            style: AppTheme.caption.copyWith(
-                              fontSize: 13,
-                              color: AppTheme.inkMuted,
-                            ),
+                            style: AppTheme.small,
                           ),
                           const SizedBox(height: 1),
                           Text(
                             version.name,
                             maxLines: 2,
                             overflow: TextOverflow.ellipsis,
-                            style: AppTheme.bodyStrong.copyWith(
-                              fontSize: 17,
-                              height: 1.3,
-                              fontWeight: FontWeight.w600,
-                              color: AppTheme.ink,
-                            ),
+                            style: AppTheme.h3,
                           ),
                         ],
                       ),
@@ -492,18 +371,19 @@ class _VersionRow extends StatelessWidget {
                     if (selected)
                       Padding(
                         padding: const EdgeInsets.only(left: 8),
-                        child: Icon(
-                          Icons.check_rounded,
+                        child: LucideIcon(
+                          LucideIcons.check,
                           size: 22,
                           color: AppTheme.teal,
+                          strokeWidth: 2.6,
                         ),
                       )
                     else if (offlineBooks > 0)
                       Padding(
                         padding: const EdgeInsets.only(left: 8),
-                        child: Icon(
-                          Icons.cloud_done_outlined,
-                          size: 21,
+                        child: LucideIcon(
+                          LucideIcons.cloud,
+                          size: 20,
                           color: AppTheme.inkMuted,
                         ),
                       ),
@@ -513,37 +393,13 @@ class _VersionRow extends StatelessWidget {
             ),
           ),
         ),
-        IconButton(
+        ReaderIconButton(
+          icon: LucideIcons.ellipsis,
           tooltip: 'Meer over ${version.name}',
-          icon: Icon(Icons.more_horiz_rounded, color: AppTheme.inkMuted),
-          onPressed: AppHaptics.tap(onMore),
+          onTap: onMore,
         ),
+        const SizedBox(width: 4),
       ],
-    );
-  }
-}
-
-class _QuietButton extends StatelessWidget {
-  const _QuietButton({required this.label, required this.onTap});
-
-  final String label;
-  final VoidCallback onTap;
-
-  @override
-  Widget build(BuildContext context) {
-    AppTheme.dependOn(context);
-    return Pressable(
-      child: Material(
-        color: AppTheme.paperSunken,
-        shape: const StadiumBorder(),
-        child: InkWell(
-          customBorder: const StadiumBorder(),
-          onTap: AppHaptics.tap(onTap),
-          child: Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 26, vertical: 14),
-            child: Text(label, style: AppTheme.bodyStrong.copyWith(fontSize: 15)),
-          ),
-        ),
       ),
     );
   }
@@ -558,76 +414,59 @@ void _showVersionInfo(
   required bool selected,
 }) {
   final restricted = isCopyRestricted(version.id);
-  showModalBottomSheet<void>(
+  showReaderSheet<void>(
     context: context,
-    isScrollControlled: true,
-    backgroundColor: Theme.of(context).cardColor,
-    shape: const RoundedRectangleBorder(
-      borderRadius: BorderRadius.vertical(
-        top: Radius.circular(AppTheme.radiusLg),
-      ),
-    ),
     builder: (sheet) {
       AppTheme.dependOn(sheet);
-      Widget fact(IconData icon, String text) => Padding(
+      Widget fact(String icon, String text) => Padding(
         padding: const EdgeInsets.only(top: 14),
         child: Row(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Icon(icon, size: 20, color: AppTheme.inkMuted),
+            LucideIcon(icon, size: 20, color: AppTheme.inkMuted),
             const SizedBox(width: 12),
-            Expanded(
-              child: Text(
-                text,
-                style: AppTheme.bodyMuted.copyWith(
-                  height: 1.45,
-                  color: AppTheme.inkSoft,
-                ),
-              ),
-            ),
+            Expanded(child: Text(text, style: AppTheme.body)),
           ],
         ),
       );
       return SafeArea(
         top: false,
         child: SingleChildScrollView(
-          padding: const EdgeInsets.fromLTRB(24, 0, 24, 20),
+          padding: const EdgeInsets.fromLTRB(20, 0, 20, 24),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              const Center(child: _SheetGrabHandle()),
-              const SizedBox(height: 8),
+              const ReaderSheetGrab(),
               Row(
                 children: [
                   _VersionTile(version: version, selected: selected),
-                  const SizedBox(width: 16),
-                  Expanded(
-                    child: Text(
-                      version.name,
-                      style: AppTheme.displaySmall.copyWith(fontSize: 20),
-                    ),
-                  ),
+                  const SizedBox(width: 14),
+                  Expanded(child: Text(version.name, style: AppTheme.h2)),
                 ],
               ),
-              const SizedBox(height: 6),
+              const SizedBox(height: 4),
               if (version.attribution.isNotEmpty)
-                fact(Icons.info_outline_rounded, version.attribution),
+                fact(LucideIcons.info, version.attribution),
               // The same policy the download button and the verse sheet follow.
               fact(
-                Icons.content_copy_rounded,
+                LucideIcons.copy,
                 restricted
                     ? 'Je kunt losse verzen kopiëren, geen hele hoofdstukken.'
                     : 'Verzen en hoofdstukken mag je kopiëren en delen.',
               ),
               fact(
-                offlineBooks > 0
-                    ? Icons.cloud_done_outlined
-                    : Icons.cloud_outlined,
+                LucideIcons.cloud,
                 restricted
                     ? 'Alleen online te lezen.'
                     : offlineBooks > 0
                     ? _offlineLine(offlineBooks)
                     : 'Boeken downloaden kan via het menu in de Bijbel.',
+              ),
+              const SizedBox(height: 20),
+              AppButton(
+                label: 'Terug naar vertalingen',
+                kind: AppButtonKind.secondary,
+                onPressed: () => Navigator.of(sheet).pop(),
               ),
             ],
           ),
@@ -649,68 +488,66 @@ class _BookPickerState extends ConsumerState<_BookPicker> {
 
   @override
   Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
     final location = ref.watch(readerLocationProvider);
     final booksAsync = ref.watch(bibleBooksProvider(location.versionId));
 
-    return _SheetFrame(
-      title: 'Boek en hoofdstuk',
-      child: booksAsync.when(
-        loading: () => const SkeletonList(rows: 10),
-        error: (error, __) => AppEmptyState(
-          icon: error is ContentNotLicensedException
-              ? Icons.gavel_outlined
-              : Icons.wifi_off_outlined,
-          title: error is ContentNotLicensedException
-              ? 'Niet beschikbaar in de app'
-              : 'Boeken niet geladen',
-          description: error is ContentNotLicensedException
-              ? 'Deze vertaling mag alleen op de website worden aangeboden.'
-              : 'Controleer je verbinding en probeer het opnieuw.',
-        ),
-        data: (books) {
-          final ntStart = _newTestamentStart(books);
-          return ListView.builder(
-            itemCount: books.length,
-            itemBuilder: (context, index) {
-              final book = books[index];
-              final expanded = _expandedBook == book;
-              return Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  if (index == ntStart)
-                    const _TestamentDivider(label: 'Nieuwe Testament'),
-                  RuleListTile(
-                    showRule: !expanded,
-                    onTap: () =>
-                        setState(() => _expandedBook = expanded ? null : book),
-                    child: Row(
-                      children: [
-                        Expanded(
-                          child: Text(
-                            book,
-                            style: Theme.of(context).textTheme.titleMedium,
-                          ),
-                        ),
-                        if (book == location.book)
-                          Padding(
-                            padding: const EdgeInsets.only(right: 8),
-                            child: SiteBadge.lapis('Nu'),
-                          ),
-                        Icon(
-                          expanded ? Icons.expand_less : Icons.expand_more,
-                          size: 18,
-                          color: AppTheme.inkMuted,
-                        ),
-                      ],
-                    ),
+    return DraggableScrollableSheet(
+      expand: false,
+      initialChildSize: 0.75,
+      maxChildSize: 0.92,
+      builder: (context, controller) => Column(
+        children: [
+          const ReaderSheetHeader(title: 'Boek en hoofdstuk'),
+          Expanded(
+            child: booksAsync.when(
+              loading: () => const SkeletonList(rows: 10),
+              error: (error, __) => ReaderEmptyState(
+                title: error is ContentNotLicensedException
+                    ? 'Niet beschikbaar in de app'
+                    : 'Boeken niet geladen',
+                description: error is ContentNotLicensedException
+                    ? 'Deze vertaling mag alleen op de website worden aangeboden.'
+                    : 'Controleer je verbinding en probeer het opnieuw.',
+              ),
+              data: (books) {
+                final ntStart = _newTestamentStart(books);
+                return ListView.builder(
+                  controller: controller,
+                  padding: EdgeInsets.only(
+                    bottom: 24 + MediaQuery.paddingOf(context).bottom,
                   ),
-                  if (expanded)
-                    _ChapterGrid(book: book, versionId: location.versionId),
-                ],
-              );
-            },
-          );
-        },
+                  itemCount: books.length,
+                  itemBuilder: (context, index) {
+                    final book = books[index];
+                    final expanded = _expandedBook == book;
+                    return Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        if (index == ntStart)
+                          const _TestamentDivider(label: 'Nieuwe Testament'),
+                        _BookRow(
+                          bookRef: BookRef(location.versionId, book),
+                          expanded: expanded,
+                          current: book == location.book,
+                          ruled: index != ntStart,
+                          onTap: () =>
+                              setState(() => _expandedBook = expanded ? null : book),
+                        ),
+                        if (expanded)
+                          _ChapterGrid(
+                            book: book,
+                            versionId: location.versionId,
+                            currentChapter: book == location.book ? location.chapter : null,
+                          ),
+                      ],
+                    );
+                  },
+                );
+              },
+            ),
+          ),
+        ],
       ),
     );
   }
@@ -738,6 +575,78 @@ class _BookPickerState extends ConsumerState<_BookPicker> {
       .replaceAll('h', '');
 }
 
+/// One book: its name, "Nu" on the one being read, how many chapters it has
+/// once that is known, and a chevron that turns when it opens.
+class _BookRow extends ConsumerWidget {
+  const _BookRow({
+    required this.bookRef,
+    required this.expanded,
+    required this.current,
+    required this.ruled,
+    required this.onTap,
+  });
+
+  final BookRef bookRef;
+  final bool expanded;
+  final bool current;
+  final bool ruled;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    AppTheme.dependOn(context);
+    // Only a list that is already loaded: 66 rows must not start 66 requests.
+    final provider = bibleChaptersProvider(bookRef);
+    final count = ref.exists(provider) ? ref.watch(provider).value?.length : null;
+    final still = MediaQuery.maybeDisableAnimationsOf(context) ?? false;
+
+    return Semantics(
+      button: true,
+      expanded: expanded,
+      child: InkWell(
+        onTap: AppHaptics.select(onTap),
+        child: Container(
+          constraints: const BoxConstraints(minHeight: 48),
+          margin: const EdgeInsets.symmetric(horizontal: 20),
+          decoration: BoxDecoration(
+            border: ruled ? Border(top: BorderSide(color: AppTheme.rule)) : null,
+          ),
+          child: Row(
+            children: [
+              Expanded(
+                child: Text(
+                  bookRef.book,
+                  style: TextStyle(
+                    fontFamily: AppTheme.sansFontName,
+                    fontSize: 16,
+                    height: 1.3,
+                    fontWeight: expanded ? FontWeight.w700 : FontWeight.w600,
+                    color: current ? AppTheme.tealStrong : AppTheme.ink,
+                  ),
+                ),
+              ),
+              if (current) ...[const ReaderTag('Nu'), const SizedBox(width: 10)],
+              if (count != null) ...[
+                Text('$count', style: AppTheme.small),
+                const SizedBox(width: 10),
+              ],
+              AnimatedRotation(
+                turns: expanded ? .5 : 0,
+                duration: still ? Duration.zero : const Duration(milliseconds: 200),
+                child: LucideIcon(
+                  LucideIcons.chevronDown,
+                  size: 18,
+                  color: AppTheme.inkMuted,
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
 /// Centred small-caps label between two hairlines, with equal space above and
 /// below (18px). Sits in the flat list, between the last OT and first NT row.
 class _TestamentDivider extends StatelessWidget {
@@ -751,13 +660,16 @@ class _TestamentDivider extends StatelessWidget {
     return Semantics(
       header: true,
       child: Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 18),
+        padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 18),
         child: Row(
           children: [
             line,
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 12),
-              child: Text(label.toUpperCase(), style: AppTheme.eyebrow),
+              child: Text(
+                label.toUpperCase(),
+                style: AppTheme.eyebrow.copyWith(color: AppTheme.inkMuted),
+              ),
             ),
             line,
           ],
@@ -768,73 +680,123 @@ class _TestamentDivider extends StatelessWidget {
 }
 
 class _ChapterGrid extends ConsumerWidget {
-  const _ChapterGrid({required this.book, required this.versionId});
+  const _ChapterGrid({
+    required this.book,
+    required this.versionId,
+    required this.currentChapter,
+  });
 
   final String book;
   final String versionId;
+  final int? currentChapter;
+
+  static const _gap = 8.0;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
+    AppTheme.dependOn(context);
     final chaptersAsync = ref.watch(
       bibleChaptersProvider(BookRef(versionId, book)),
     );
 
-    return Container(
-      width: double.infinity,
-      padding: const EdgeInsets.fromLTRB(16, 4, 16, 16),
-      decoration: BoxDecoration(
-        color: AppTheme.paperSunken,
-        border: Border(bottom: BorderSide(color: AppTheme.rule)),
-      ),
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(20, 4, 20, 16),
       child: chaptersAsync.when(
         loading: () => const Padding(
           padding: EdgeInsets.symmetric(vertical: 16),
           child: SkeletonText(lines: 2, lineHeight: 12, gap: 12),
         ),
         error: (_, __) =>
-            Text('Hoofdstukken niet geladen', style: AppTheme.bodyMuted),
+            Text('Hoofdstukken niet geladen', style: AppTheme.body),
         data: (chapters) => Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Wrap(
-              spacing: 8,
-              runSpacing: 8,
-              children: [
-                for (final chapter in chapters)
-                  Semantics(
-                    button: true,
-                    label: '$book hoofdstuk $chapter',
-                    child: InkWell(
-                      onTap: () {
-                        ref
-                            .read(readerLocationProvider.notifier)
-                            .openChapter(book: book, chapter: chapter);
-                        Navigator.of(context).pop();
-                      },
-                      child: Container(
-                        width: 40,
-                        height: 36,
-                        alignment: Alignment.center,
-                        decoration: BoxDecoration(
-                          color: AppTheme.paperRaised,
-                          border: Border.all(color: AppTheme.rule),
-                          borderRadius: BorderRadius.circular(
-                            AppTheme.radiusSm,
-                          ),
-                        ),
-                        child: Text('$chapter', style: AppTheme.caption),
+            LayoutBuilder(
+              builder: (context, box) {
+                // Seven in a row, as wide as the sheet allows.
+                final width = (box.maxWidth - 6 * _gap) / 7 - 0.01;
+                return Wrap(
+                  spacing: _gap,
+                  runSpacing: _gap,
+                  children: [
+                    for (final chapter in chapters)
+                      _ChapterCell(
+                        width: width,
+                        chapter: chapter,
+                        label: '$book hoofdstuk $chapter',
+                        current: chapter == currentChapter,
+                        onTap: () {
+                          ref
+                              .read(readerLocationProvider.notifier)
+                              .openChapter(book: book, chapter: chapter);
+                          Navigator.of(context).pop();
+                        },
                       ),
-                    ),
-                  ),
-              ],
+                  ],
+                );
+              },
             ),
-            const SizedBox(height: 12),
+            const SizedBox(height: 16),
             BookDownloadButton(
               versionId: versionId,
               book: book,
               chapters: chapters,
             ),
           ],
+        ),
+      ),
+    );
+  }
+}
+
+class _ChapterCell extends StatelessWidget {
+  const _ChapterCell({
+    required this.width,
+    required this.chapter,
+    required this.label,
+    required this.current,
+    required this.onTap,
+  });
+
+  final double width;
+  final int chapter;
+  final String label;
+  final bool current;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    final radius = BorderRadius.circular(11);
+    return Semantics(
+      button: true,
+      selected: current,
+      label: label,
+      excludeSemantics: true,
+      child: PressDown(
+        depth: 2,
+        radius: radius,
+        edge: current ? AppTheme.tealEdge : AppTheme.rule,
+        onTap: AppHaptics.tap(onTap),
+        child: Container(
+          width: width,
+          height: 40,
+          alignment: Alignment.center,
+          decoration: BoxDecoration(
+            color: current ? AppTheme.tealFill : AppTheme.surface,
+            borderRadius: radius,
+            border: current ? null : Border.all(color: AppTheme.rule),
+          ),
+          child: Text(
+            '$chapter',
+            textScaler: TextScaler.noScaling,
+            style: TextStyle(
+              fontFamily: AppTheme.sansFontName,
+              fontSize: 14,
+              fontWeight: FontWeight.w600,
+              color: current ? Colors.white : AppTheme.ink,
+            ),
+          ),
         ),
       ),
     );

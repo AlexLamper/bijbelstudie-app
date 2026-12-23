@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/app_button.dart';
+import '../../../core/ui/lucide_icon.dart';
 
 /// Per device, not per account: what matters is that whoever is holding the
 /// phone has read it once. Bump the suffix when the wording changes enough that
@@ -34,19 +36,26 @@ Future<bool> _ask(BuildContext context) async {
     builder: (dialogContext) => PopScope(
       canPop: false,
       child: AlertDialog(
-        icon: Icon(Icons.info_outline, color: AppTheme.teal),
-        title: const Text('Let op: AI kan fouten maken'),
-        content: const SingleChildScrollView(
+        icon: LucideIcon(LucideIcons.info, size: 24, color: AppTheme.teal),
+        title: Text(
+          'Let op: AI kan fouten maken',
+          textAlign: TextAlign.center,
+          style: AppTheme.h2,
+        ),
+        content: SingleChildScrollView(
           child: Text(
             'Gebruik de AI-assistent nooit als bron van theologische '
             'informatie. Ga daarvoor altijd naar de Bijbel zelf en toets elk '
             'antwoord daaraan.',
+            textAlign: TextAlign.center,
+            style: AppTheme.body,
           ),
         ),
+        actionsPadding: const EdgeInsets.fromLTRB(20, 0, 20, 20),
         actions: [
-          FilledButton(
+          AppButton(
+            label: 'Ik begrijp het',
             onPressed: () => Navigator.of(dialogContext).pop(true),
-            child: const Text('Ik begrijp het'),
           ),
         ],
       ),

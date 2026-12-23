@@ -1,21 +1,26 @@
+import 'dart:ui' show lerpDouble;
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/lucide_icon.dart';
 import '../../commentary/present/commentary_jump.dart';
 import '../../study/present/study_pane_controller.dart';
+import '../domain/bible_models.dart';
+import '../domain/version_catalog.dart';
 import 'bible_providers.dart';
+import 'reader_chrome.dart';
 import 'source_picker_sheet.dart';
 
 /// The first row of the header both halves of `/studie` share: where you are,
 /// and which half you are looking at.
 ///
-/// The Bijbel ⇄ Studie switch used to be a full-width two-button bar of its own
-/// above the panes, which cost 48px of reading height on every chapter. Folded
-/// in beside the chapter title it costs nothing, and the title stays the first
-/// thing on the screen.
+/// While the chapter is scrolled down ([readerChromeVisibleProvider]) the row
+/// gets lower: a small title that also names the translation, "Genesis 12 |
+/// HSV", and a slightly smaller switch.
 class ReaderTitleBar extends ConsumerWidget {
   const ReaderTitleBar({
     super.key,
@@ -43,70 +48,130 @@ class ReaderTitleBar extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     AppTheme.dependOn(context);
     final location = ref.watch(readerLocationProvider);
+    final materials = embedded && showMaterials;
+    final low = !materials && !ref.watch(readerChromeVisibleProvider);
+    final versionName =
+        (ref.watch(bibleVersionsProvider).value ?? const <BibleSource>[])
+            .where((v) => v.id == location.versionId)
+            .firstOrNull
+            ?.name ??
+        location.versionId;
+    final code = VersionCatalog.shortCodeFor(id: location.versionId, name: versionName);
+    final still = MediaQuery.maybeDisableAnimationsOf(context) ?? false;
 
-    return Row(
-      crossAxisAlignment: CrossAxisAlignment.center,
-      children: [
-        // Only the chapter: the translation has its own pill in the Bijbel
-        // tool row, and a subtitle here would make this row taller than the
-        // same row on the Studie side.
-        Expanded(
-          child: GestureDetector(
-            behavior: HitTestBehavior.opaque,
-            onTap: () => showBookPickerSheet(context, ref),
-            child: Padding(
-              padding: const EdgeInsets.only(top: 4),
-              child: Semantics(
-                header: true,
-                child: Row(
-                  crossAxisAlignment: CrossAxisAlignment.center,
-                  children: [
-                    Flexible(
-                      child: Text(
-                        '${location.book} ${location.chapter}',
-                        style: AppTheme.displayTitle.copyWith(
-                          fontSize: 19,
-                          letterSpacing: -0.3,
+    final control = AppSegmentedControl(
+      labels: const ['Bijbel', 'Studie'],
+      selectedIndex: materials ? 1 : 0,
+      onChanged: (index) {
+        final controller = ref.read(studyPaneProvider.notifier);
+        if (index == 0) {
+          controller.showReader();
+          return;
+        }
+        // Line the commentary up with where the reader is - only if the
+        // reader moved since the last time, so flipping back and forth
+        // never pulls the commentary away from where it was left.
+        if (!materials) {
+          ref.read(pendingCommentaryVerseProvider.notifier).syncToReader();
+        }
+        controller.showMaterials();
+        // The standalone reader has no materials pane to reveal, so the
+        // switch is the way into the split screen rather than a toggle.
+        if (!embedded) context.push('/study');
+      },
+    );
+
+    return TweenAnimationBuilder<double>(
+      tween: Tween(end: low ? 1 : 0),
+      duration: still ? Duration.zero : ReaderChromeReveal.duration,
+      curve: Curves.easeOutCubic,
+      builder: (context, t, _) {
+        final size = lerpDouble(22, 15, t)!;
+        return Padding(
+          padding: EdgeInsets.only(top: lerpDouble(8, 0, t)!),
+          child: SizedBox(
+            height: lerpDouble(40, 34, t),
+            child: Row(
+              children: [
+                Expanded(
+                  child: Semantics(
+                    button: true,
+                    header: true,
+                    label: '${location.book} ${location.chapter}. Boek en hoofdstuk kiezen',
+                    excludeSemantics: true,
+                    child: GestureDetector(
+                      behavior: HitTestBehavior.opaque,
+                      onTap: () => showBookPickerSheet(context, ref),
+                      child: Align(
+                        alignment: Alignment.centerLeft,
+                        // Smaller rather than cut off: the longest book names
+                        // are the ones a reader has to be able to tell apart.
+                        child: FittedBox(
+                          fit: BoxFit.scaleDown,
+                          child: Row(
+                            children: [
+                              Text(
+                                '${location.book} ${location.chapter}',
+                                maxLines: 1,
+                                style: AppTheme.h1.copyWith(
+                                  fontSize: size,
+                                  height: 1.3,
+                                  letterSpacing: lerpDouble(-0.4, -0.1, t),
+                                ),
+                              ),
+                              if (t > 0)
+                                ClipRect(
+                                  child: Align(
+                                    widthFactor: t,
+                                    alignment: Alignment.centerLeft,
+                                    child: Opacity(
+                                      opacity: t,
+                                      child: Text.rich(
+                                        TextSpan(
+                                          children: [
+                                            TextSpan(
+                                              text: ' | ',
+                                              style: TextStyle(color: AppTheme.ruleStrong),
+                                            ),
+                                            TextSpan(text: code),
+                                          ],
+                                        ),
+                                        maxLines: 1,
+                                        style: AppTheme.h1.copyWith(
+                                          fontSize: size,
+                                          height: 1.3,
+                                          letterSpacing: -0.1,
+                                          color: AppTheme.tealStrong,
+                                        ),
+                                      ),
+                                    ),
+                                  ),
+                                ),
+                              SizedBox(width: lerpDouble(6, 4, t)),
+                              LucideIcon(
+                                LucideIcons.chevronDown,
+                                size: lerpDouble(18, 14, t)!,
+                                color: AppTheme.inkMuted,
+                                strokeWidth: 2.4,
+                              ),
+                            ],
+                          ),
                         ),
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
                       ),
                     ),
-                    const SizedBox(width: 7),
-                    Icon(
-                      Icons.keyboard_arrow_down,
-                      size: 15,
-                      color: AppTheme.inkMuted,
-                    ),
-                  ],
+                  ),
                 ),
-              ),
+                const SizedBox(width: 12),
+                // 40 high with the header at rest, 34 while it is low.
+                SizedBox(
+                  height: lerpDouble(40, 34, t),
+                  child: FittedBox(alignment: Alignment.centerRight, child: control),
+                ),
+              ],
             ),
           ),
-        ),
-        const SizedBox(width: 12),
-        AppSegmentedControl(
-          labels: const ['Bijbel', 'Studie'],
-          selectedIndex: embedded && showMaterials ? 1 : 0,
-          onChanged: (index) {
-            final controller = ref.read(studyPaneProvider.notifier);
-            if (index == 0) {
-              controller.showReader();
-              return;
-            }
-            // Line the commentary up with where the reader is - only if the
-            // reader moved since the last time, so flipping back and forth
-            // never pulls the commentary away from where it was left.
-            if (!(embedded && showMaterials)) {
-              ref.read(pendingCommentaryVerseProvider.notifier).syncToReader();
-            }
-            controller.showMaterials();
-            // The standalone reader has no materials pane to reveal, so the
-            // switch is the way into the split screen rather than a toggle.
-            if (!embedded) context.push('/study');
-          },
-        ),
-      ],
+        );
+      },
     );
   }
 }

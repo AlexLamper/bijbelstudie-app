@@ -3,9 +3,11 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/lucide_icon.dart';
 import '../../notes/domain/note_models.dart';
 import '../../notes/present/notes_providers.dart';
 import 'read_screen.dart' show pendingVerseAnchorProvider;
+import 'reader_kit.dart';
 
 /// Opened by [showChapterMarksSheet] from the "N notities · N markeringen"
 /// line in the reader header (`_ChapterMarks` in `read_screen.dart`), which
@@ -17,14 +19,8 @@ Future<void> showChapterMarksSheet(
   required String book,
   required int chapter,
 }) {
-  return showModalBottomSheet<void>(
+  return showReaderSheet<void>(
     context: context,
-    isScrollControlled: true,
-    showDragHandle: true,
-    backgroundColor: AppTheme.surface,
-    shape: const RoundedRectangleBorder(
-      borderRadius: BorderRadius.vertical(top: Radius.circular(AppTheme.radiusLg)),
-    ),
     builder: (_) => _ChapterMarksSheet(book: book, chapter: chapter),
   );
 }
@@ -60,28 +56,18 @@ class _ChapterMarksSheet extends ConsumerWidget {
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
+            const ReaderSheetHeader(title: 'Notities en markeringen'),
             Padding(
-              padding: const EdgeInsets.fromLTRB(20, 4, 20, 12),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  const Eyebrow('Notities & markeringen'),
-                  const SizedBox(height: 3),
-                  Text(
-                    '$book $chapter',
-                    style: AppTheme.displayTitle.copyWith(
-                      fontSize: 17,
-                      letterSpacing: -0.3,
-                    ),
-                  ),
-                ],
+              padding: const EdgeInsets.fromLTRB(20, 0, 20, 12),
+              child: Text(
+                '$book $chapter',
+                style: AppTheme.h3.copyWith(color: AppTheme.tealStrong),
               ),
             ),
             const RuleLine(),
             Flexible(
               child: entries.isEmpty
-                  ? const AppEmptyState(
-                      icon: Icons.edit_note_outlined,
+                  ? const ReaderEmptyState(
                       title: 'Niets meer om te tonen',
                       description:
                           'De notities en markeringen van dit hoofdstuk zijn verwijderd.',
@@ -138,12 +124,11 @@ class _MarkRow extends StatelessWidget {
                       height: 12,
                       margin: const EdgeInsets.only(top: 3),
                       decoration: BoxDecoration(
-                        color: note.color.fill(Theme.of(context).brightness),
-                        borderRadius: BorderRadius.circular(2),
-                        border: Border.all(color: AppTheme.rule),
+                        color: AppTheme.highlightDot(note.color.name),
+                        shape: BoxShape.circle,
                       ),
                     )
-                  : Icon(Icons.edit_note_outlined, size: 16, color: AppTheme.teal),
+                  : LucideIcon(LucideIcons.notebookPen, size: 16, color: AppTheme.teal),
             ),
             Expanded(
               child: Column(
@@ -166,7 +151,7 @@ class _MarkRow extends StatelessWidget {
               const SizedBox(width: 8),
               Padding(
                 padding: const EdgeInsets.only(top: 2),
-                child: Icon(Icons.chevron_right, size: 16, color: AppTheme.inkFaint),
+                child: LucideIcon(LucideIcons.chevronRight, size: 16, color: AppTheme.inkFaint),
               ),
             ],
           ],

@@ -8,9 +8,11 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
 import '../../../core/ui/lazy_scroll.dart';
+import '../../../core/ui/lucide_icon.dart';
 import '../../../core/ui/skeleton.dart';
 import '../../bible/domain/bible_models.dart';
 import '../../bible/present/bible_providers.dart';
+import '../../bible/present/reader_kit.dart';
 import '../../notes/present/verse_action_sheet.dart';
 import '../../premium/present/upgrade_prompt.dart';
 import '../../settings/data/reading_settings.dart';
@@ -99,7 +101,7 @@ class _CommentaryPaneState extends ConsumerState<CommentaryPane> {
   bool _consumingPending = false;
   bool _consumingPendingNote = false;
 
-  static const double _listTopPadding = 16;
+  static const double _listTopPadding = 18;
 
   @override
   void dispose() {
@@ -199,10 +201,7 @@ class _CommentaryPaneState extends ConsumerState<CommentaryPane> {
         Expanded(
           child: chapterAsync.when(
             loading: () => const ReaderSkeleton(),
-            error: (error, _) => AppEmptyState(
-              icon: error is ContentNotLicensedException
-                  ? Icons.gavel_outlined
-                  : Icons.menu_book_outlined,
+            error: (error, _) => ReaderEmptyState(
               title: error is ContentNotLicensedException
                   ? 'Niet beschikbaar in de app'
                   : 'Geen commentaar gevonden',
@@ -227,9 +226,23 @@ class _CommentaryPaneState extends ConsumerState<CommentaryPane> {
       serverRestricted: chapter.copyRestricted ? true : null,
     );
 
+    // The words the entry is about, from the chapter the reader beside this
+    // pane already has. Never fetched for it: a pane on its own shows none.
+    final bibleRef = widget.location.ref;
+    final bible = widget.followReader && ref.exists(chapterContentProvider(bibleRef))
+        ? ref.watch(chapterContentProvider(bibleRef)).value
+        : null;
+    final quotes = <int, String>{
+      if (bible != null &&
+          bible.book == widget.location.book &&
+          bible.chapter == widget.location.chapter)
+        for (final v in bible.verses) v.number: v.text,
+    };
+
     Widget entry(int index) {
       final verse = entries[index];
       return _CommentaryEntry(
+        quote: quotes[verse.number],
         key: _keyFor(verse.number),
         entry: verse,
         settings: widget.settings,
@@ -248,10 +261,7 @@ class _CommentaryPaneState extends ConsumerState<CommentaryPane> {
         const SizedBox(height: 20),
         const RuleLine(),
         const SizedBox(height: 12),
-        Text(
-          chapter.attribution,
-          style: AppTheme.bodyMuted.copyWith(fontSize: 11),
-        ),
+        Text(chapter.attribution, style: AppTheme.small),
         // Said once, at the foot, beside the attribution it belongs with -
         // rather than as a refusal sprung on the reader when they reach for a
         // selection handle that is not there.
@@ -259,7 +269,7 @@ class _CommentaryPaneState extends ConsumerState<CommentaryPane> {
           const SizedBox(height: 6),
           Text(
             commentaryCopyRestrictedNotice(chapter.sourceId),
-            style: AppTheme.bodyMuted.copyWith(fontSize: 11),
+            style: AppTheme.small,
           ),
         ],
       ],
@@ -276,7 +286,7 @@ class _CommentaryPaneState extends ConsumerState<CommentaryPane> {
       },
       child: ListView.builder(
         controller: _scrollController,
-        padding: const EdgeInsets.fromLTRB(20, _listTopPadding, 20, 48),
+        padding: const EdgeInsets.fromLTRB(20, _listTopPadding, 20, 40),
         itemCount: itemCount,
         itemBuilder: (context, index) {
           if (index == itemCount - 1) return footer;
@@ -500,26 +510,8 @@ class _CommentaryPaneState extends ConsumerState<CommentaryPane> {
   }
 }
 
-/// Which commentator is being read and where in the chapter, and the ways to
-/// change either.
-///
-/// Was a `DropdownButtonFormField`: a Material outlined form field, with its
-/// own border, its own floating-label metrics and a grey pop-up menu, sitting
-/// on top of a page built out of rules and flat paper. It read as a control
-/// borrowed from another app. This is the picker the reader already knows from
-/// the Bijbel tab instead - a quiet line naming the current source, and a sheet
-/// to change it - so the commentary pane reads as one surface again.
-///
-/// Two tap targets share the line: the source on the left, the "Vers N" chip
-/// on the right.
-/// Which commentary is being read, and where in it.
-///
-/// Two controls of one shape. They used to be a text row with a "WISSEL"
-/// overline on the left and a bare chevron chip on the right, split by a
-/// vertical divider - on Verdieping, under a pane switch drawn differently
-/// again, that read as a row of mismatched buttons rather than as "this is
-/// what you are reading, and here is where you are". Both are now the same
-/// labelled field: what it sets, and what it is set to.
+/// Which commentary is being read, and where in it: two raised pickers side by
+/// side, the source on the left and "Vers N" on the right.
 class _SourceBar extends StatelessWidget {
   const _SourceBar({
     required this.sources,
@@ -540,6 +532,7 @@ class _SourceBar extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
     final current =
         sources.where((source) => source.id == selectedId).firstOrNull ??
         sources.firstOrNull;
@@ -549,34 +542,31 @@ class _SourceBar extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         Padding(
-          padding: const EdgeInsets.fromLTRB(16, 8, 16, 10),
+          padding: const EdgeInsets.fromLTRB(16, 12, 16, 9),
           child: Row(
             children: [
               if (current != null)
-                Flexible(
-                  child: _PickerField(
-                    icon: Icons.menu_book_outlined,
-                    label: 'Commentaar',
-                    value: current.name,
-                    // One source is not a choice; the field then only says
+                Expanded(
+                  child: ReaderPickerButton(
+                    icon: LucideIcons.bookOpen,
+                    label: current.name,
+                    expand: true,
+                    // One source is not a choice; the button then only says
                     // whose commentary this is.
                     onTap: sources.length < 2
                         ? null
                         : () => _openSheet(context, current.id),
-                    semanticsLabel: sources.length > 1
+                    semanticLabel: sources.length > 1
                         ? 'Commentaar: ${current.name}. Kies een andere bron'
                         : 'Commentaar: ${current.name}',
                   ),
                 ),
               if (current != null && entry != null) const SizedBox(width: 10),
               if (entry != null)
-                _PickerField(
-                  icon: Icons.notes_outlined,
-                  label: 'Je leest',
-                  value: _entryLabel(entry),
+                ReaderPickerButton(
+                  label: _entryLabel(entry),
                   onTap: onVerseChipTap,
-                  semanticsLabel:
-                      '${_entryLabel(entry)}. Ga naar een ander vers',
+                  semanticLabel: '${_entryLabel(entry)}. Ga naar een ander vers',
                 ),
             ],
           ),
@@ -590,104 +580,11 @@ class _SourceBar extends StatelessWidget {
       number == 0 ? 'Inleiding' : 'Vers $number';
 
   Future<void> _openSheet(BuildContext context, String currentId) async {
-    final picked = await showModalBottomSheet<String>(
+    final picked = await showReaderSheet<String>(
       context: context,
-      backgroundColor: Theme.of(context).cardColor,
-      shape: const RoundedRectangleBorder(
-        borderRadius: BorderRadius.vertical(
-          top: Radius.circular(AppTheme.radiusLg),
-        ),
-      ),
-      builder: (sheetContext) =>
-          _SourceSheet(sources: sources, selectedId: currentId),
+      builder: (_) => _SourceSheet(sources: sources, selectedId: currentId),
     );
     if (picked != null && picked != currentId) onSelected(picked);
-  }
-}
-
-/// A labelled value that opens a picker: the small caps say what the control
-/// is for, the line under it what it is set to, and the chevron that there is
-/// more than one answer.
-class _PickerField extends StatelessWidget {
-  const _PickerField({
-    required this.icon,
-    required this.label,
-    required this.value,
-    required this.semanticsLabel,
-    this.onTap,
-  });
-
-  final IconData icon;
-  final String label;
-  final String value;
-  final String semanticsLabel;
-
-  /// Null when there is nothing to choose between; the field then reads as a
-  /// label rather than as a control, and does not take a tap.
-  final VoidCallback? onTap;
-
-  @override
-  Widget build(BuildContext context) {
-    AppTheme.dependOn(context);
-    return Semantics(
-      button: onTap != null,
-      label: semanticsLabel,
-      onTap: onTap,
-      excludeSemantics: true,
-      child: Material(
-        color: AppTheme.paperRaised,
-        borderRadius: BorderRadius.circular(AppTheme.radiusMd),
-        child: InkWell(
-          onTap: onTap,
-          borderRadius: BorderRadius.circular(AppTheme.radiusMd),
-          child: Container(
-            height: 40,
-            padding: const EdgeInsets.symmetric(horizontal: 11),
-            decoration: BoxDecoration(
-              borderRadius: BorderRadius.circular(AppTheme.radiusMd),
-              border: Border.all(color: AppTheme.rule),
-            ),
-            child: Row(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Icon(icon, size: 15, color: AppTheme.teal),
-                const SizedBox(width: 8),
-                Flexible(
-                  child: Column(
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        label.toUpperCase(),
-                        style: AppTheme.overline.copyWith(
-                          fontSize: 8.5,
-                          height: 1.1,
-                        ),
-                      ),
-                      Text(
-                        value,
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: AppTheme.caption.copyWith(
-                          fontSize: 13,
-                          height: 1.2,
-                          fontWeight: FontWeight.w600,
-                          color: AppTheme.ink,
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-                if (onTap != null) ...[
-                  const SizedBox(width: 6),
-                  Icon(Icons.expand_more, size: 16, color: AppTheme.inkMuted),
-                ],
-              ],
-            ),
-          ),
-        ),
-      ),
-    );
   }
 }
 
@@ -700,73 +597,62 @@ class _SourceSheet extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return SafeArea(
-      child: ConstrainedBox(
-        constraints: BoxConstraints(
-          maxHeight: MediaQuery.sizeOf(context).height * 0.7,
-        ),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            const Padding(
-              padding: EdgeInsets.fromLTRB(20, 16, 20, 12),
-              child: Align(
-                alignment: Alignment.centerLeft,
-                child: Eyebrow('Commentaar'),
-              ),
-            ),
-            const RuleLine(),
-            Flexible(
-              child: ListView(
-                shrinkWrap: true,
-                padding: const EdgeInsets.only(bottom: 12),
-                children: [
-                  for (final source in sources)
-                    RuleListTile(
-                      onTap: () => Navigator.of(context).pop(source.id),
-                      child: Row(
+    AppTheme.dependOn(context);
+    return ReaderSheetBody(
+      title: 'Commentaar',
+      children: [
+        for (final (index, source) in sources.indexed)
+          Semantics(
+            button: true,
+            selected: source.id == selectedId,
+            child: InkWell(
+              onTap: AppHaptics.select(() => Navigator.of(context).pop(source.id)),
+              child: Container(
+                constraints: const BoxConstraints(minHeight: 54),
+                padding: const EdgeInsets.symmetric(vertical: 8),
+                decoration: BoxDecoration(
+                  border: index == 0
+                      ? null
+                      : Border(top: BorderSide(color: AppTheme.rule)),
+                ),
+                child: Row(
+                  children: [
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          Expanded(
-                            child: Column(
-                              crossAxisAlignment: CrossAxisAlignment.start,
-                              children: [
-                                Text(
-                                  source.name,
-                                  style: Theme.of(
-                                    context,
-                                  ).textTheme.titleMedium,
-                                ),
-                                if (source.attribution.isNotEmpty) ...[
-                                  const SizedBox(height: 2),
-                                  Text(
-                                    source.attribution,
-                                    style: AppTheme.bodyMuted.copyWith(
-                                      fontSize: 11,
-                                    ),
-                                  ),
-                                ],
-                              ],
+                          Text(
+                            source.name,
+                            style: TextStyle(
+                              fontFamily: AppTheme.sansFontName,
+                              fontSize: 15,
+                              fontWeight: FontWeight.w600,
+                              height: 1.35,
+                              color: AppTheme.ink,
                             ),
                           ),
-                          if (source.id == selectedId)
-                            Padding(
-                              padding: const EdgeInsets.only(left: 8),
-                              child: Icon(
-                                Icons.check,
-                                size: 18,
-                                color: AppTheme.teal,
-                              ),
-                            ),
+                          if (source.attribution.isNotEmpty) ...[
+                            const SizedBox(height: 2),
+                            Text(source.attribution, style: AppTheme.small),
+                          ],
                         ],
                       ),
                     ),
-                ],
+                    if (source.id == selectedId) ...[
+                      const SizedBox(width: 10),
+                      LucideIcon(
+                        LucideIcons.check,
+                        size: 20,
+                        color: AppTheme.teal,
+                        strokeWidth: 2.8,
+                      ),
+                    ],
+                  ],
+                ),
               ),
             ),
-          ],
-        ),
-      ),
+          ),
+      ],
     );
   }
 }
@@ -781,7 +667,11 @@ class _CommentaryEntry extends StatelessWidget {
     this.reduceMotion = false,
     this.copyRestricted = false,
     this.onAddNote,
+    this.quote,
   });
+
+  /// The bible verse this entry is about, when it is at hand.
+  final String? quote;
 
   final Verse entry;
   final ReadingSettings settings;
@@ -806,27 +696,25 @@ class _CommentaryEntry extends StatelessWidget {
     final label = entry.number == 0 ? 'Inleiding' : 'Vers ${entry.number}';
     if (entry.text.trim().isEmpty) return const SizedBox.shrink();
 
-    // `border-b border-gray-100 ... pb-6 last:border-0 mb-6 last:mb-0` on the
-    // entry wrapper in `CommentaryComponent.tsx` (around line 519).
+    AppTheme.dependOn(context);
+    final quote = this.quote;
     return Container(
-      padding: EdgeInsets.only(bottom: isLast ? 0 : 20),
-      margin: EdgeInsets.only(bottom: isLast ? 0 : 20),
+      padding: EdgeInsets.only(bottom: isLast ? 0 : 24),
+      margin: EdgeInsets.only(bottom: isLast ? 0 : 22),
       decoration: BoxDecoration(
-        border: isLast
-            ? null
-            : Border(
-                bottom: BorderSide(
-                  color: Theme.of(context).colorScheme.outline,
-                ),
-              ),
+        border: isLast ? null : Border(bottom: BorderSide(color: AppTheme.rule)),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Row(
             children: [
-              _VerseLabel(label, pulse: pulse, reduceMotion: reduceMotion),
-              const Spacer(),
+              Expanded(
+                child: Align(
+                  alignment: Alignment.centerLeft,
+                  child: _VerseLabel(label, pulse: pulse, reduceMotion: reduceMotion),
+                ),
+              ),
               // The one affordance that is visible. On a licensed commentary
               // it is the only one a tap can find, so it is not optional
               // there; on a public-domain commentary it stands beside the
@@ -836,7 +724,24 @@ class _CommentaryEntry extends StatelessWidget {
                 _AddNoteButton(onPressed: () => onAddNote!(null)),
             ],
           ),
-          const SizedBox(height: 10),
+          const SizedBox(height: 12),
+          if (quote != null && quote.isNotEmpty)
+            Container(
+              margin: const EdgeInsets.only(bottom: 12),
+              padding: const EdgeInsets.only(left: 12),
+              decoration: BoxDecoration(
+                border: Border(left: BorderSide(color: AppTheme.tealSoft, width: 3)),
+              ),
+              child: Text(
+                quote,
+                style: TextStyle(
+                  fontFamily: AppTheme.serifFontName,
+                  fontSize: 15,
+                  height: 1.6,
+                  color: AppTheme.inkMuted,
+                ),
+              ),
+            ),
           CommentaryBody(
             text: entry.text,
             settings: settings,
@@ -867,32 +772,37 @@ class _AddNoteButton extends StatelessWidget {
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
 
-    return TextButton.icon(
-      onPressed: onPressed,
-      icon: Icon(Icons.note_add_outlined, size: 16, color: AppTheme.teal),
-      label: Text(
-        'Aantekening',
-        style: AppTheme.caption.copyWith(fontSize: 12, color: AppTheme.teal),
-      ),
-      style: TextButton.styleFrom(
-        padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-        minimumSize: const Size(0, 32),
-        tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-        visualDensity: VisualDensity.compact,
+    return Semantics(
+      button: true,
+      child: InkWell(
+        onTap: AppHaptics.tap(onPressed),
+        borderRadius: BorderRadius.circular(AppTheme.radiusPill),
+        child: Container(
+          constraints: const BoxConstraints(minHeight: 32),
+          padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 4),
+          decoration: BoxDecoration(
+            color: AppTheme.surface,
+            borderRadius: BorderRadius.circular(AppTheme.radiusPill),
+            border: Border.all(color: AppTheme.rule),
+          ),
+          child: Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              LucideIcon(LucideIcons.notebookPen, size: 15, color: AppTheme.teal),
+              const SizedBox(width: 6),
+              Text(
+                'Aantekening',
+                style: AppTheme.pillLabel.copyWith(color: AppTheme.inkSoft),
+              ),
+            ],
+          ),
+        ),
       ),
     );
   }
 }
 
-/// The `Inleiding` / `Vers N` pill.
-///
-/// Mirrors the label span in `CommentaryComponent.tsx` (around lines 517-524):
-/// `text-[11px] font-semibold tracking-wider uppercase`, teal on an eight
-/// percent teal wash, `rounded-full`. The website only pills the HTML sources
-/// and gives the plain-text ones a bare heading; the app pills both, because
-/// the plain-text source is Matthew Henry - the one the reader spends nearly
-/// all of their time in, and the one that most needs its entries to look like
-/// entries rather than like one unbroken column of prose.
+/// The `Inleiding` / `Vers N` heading of an entry.
 ///
 /// A heading for screen readers, so the entries can be skimmed by heading.
 /// After a jump it briefly glows, so it reads as the target rather than just
@@ -913,46 +823,30 @@ class _VerseLabel extends StatelessWidget {
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
 
-    Widget pill(double glow) => Container(
-      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
-      decoration: BoxDecoration(
-        color: Color.lerp(
-          AppTheme.tealWash,
-          AppTheme.teal.withValues(alpha: 0.32),
-          glow,
-        ),
-        borderRadius: BorderRadius.circular(AppTheme.radiusPill),
-        boxShadow: glow <= 0
-            ? null
-            : [
-                BoxShadow(
-                  color: AppTheme.teal.withValues(alpha: 0.35 * glow),
-                  blurRadius: 10 * glow,
-                  spreadRadius: 2 * glow,
-                ),
-              ],
-      ),
-      child: Text(
-        label.toUpperCase(),
-        style: AppTheme.overline.copyWith(
-          fontSize: 10.5,
-          letterSpacing: 0.9,
-          color: AppTheme.tealStrong,
-        ),
-      ),
+    Widget heading(double glow) => Container(
+      // The glow hangs outside the text, so the heading itself never moves.
+      transform: Matrix4.translationValues(-8, 0, 0),
+      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+      decoration: glow <= 0
+          ? null
+          : BoxDecoration(
+              color: AppTheme.teal.withValues(alpha: 0.22 * glow),
+              borderRadius: BorderRadius.circular(AppTheme.radiusSm),
+            ),
+      child: Text(label, style: AppTheme.h2),
     );
 
     final Widget child;
     if (!pulse) {
-      child = pill(0);
+      child = heading(0);
     } else if (reduceMotion) {
-      child = pill(1);
+      child = heading(1);
     } else {
       child = TweenAnimationBuilder<double>(
         tween: Tween(begin: 1, end: 0),
         duration: const Duration(milliseconds: 1300),
         curve: Curves.easeIn,
-        builder: (context, t, _) => pill(t),
+        builder: (context, t, _) => heading(t),
       );
     }
 
@@ -986,14 +880,14 @@ class OriginalTextPane extends ConsumerWidget {
 
     return originalAsync.when(
       loading: () => const ReaderSkeleton(),
-      error: (_, __) => const AppEmptyState(
-        icon: Icons.translate_outlined,
+      error: (_, __) => const ReaderEmptyState(
+        drawing: 'letter',
         title: 'Geen grondtekst',
         description:
             'De Hebreeuwse/Griekse tekst is voor dit hoofdstuk niet beschikbaar.',
       ),
       data: (original) => ListView(
-        padding: const EdgeInsets.fromLTRB(20, 16, 20, 48),
+        padding: const EdgeInsets.fromLTRB(20, 18, 20, 40),
         children: [
           // Mirrors CommentaryPane above: the server already withholds
           // everything past the free preview, so this mask is cosmetic - it
@@ -1023,9 +917,58 @@ class OriginalTextPane extends ConsumerWidget {
           const SizedBox(height: 20),
           const RuleLine(),
           const SizedBox(height: 12),
-          Text(
-            original.attribution,
-            style: AppTheme.bodyMuted.copyWith(fontSize: 11),
+          Text(original.attribution, style: AppTheme.small),
+        ],
+      ),
+    );
+  }
+}
+
+/// One verse, word by word, right to left for Hebrew and left to right for
+/// Greek: three to a line, each centred over its sound, meaning and number.
+class OriginalVerseBlock extends StatelessWidget {
+  const OriginalVerseBlock({super.key, required this.verse, this.heading = true});
+
+  final OriginalVerse verse;
+
+  /// Off in the sheet of one verse, whose title already names it.
+  final bool heading;
+
+  static final _hebrew = RegExp('[\u0590-\u05FF]');
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    final direction =
+        verse.words.any((w) => _hebrew.hasMatch(w.original))
+        ? TextDirection.rtl
+        : TextDirection.ltr;
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 28),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          if (heading) ...[
+            Semantics(
+              header: true,
+              child: Text('Vers ${verse.number}', style: AppTheme.h2),
+            ),
+            const SizedBox(height: 14),
+          ],
+          LayoutBuilder(
+            builder: (context, box) {
+              const gap = 8.0;
+              final width = (box.maxWidth - 2 * gap) / 3 - 0.01;
+              return Wrap(
+                textDirection: direction,
+                spacing: gap,
+                runSpacing: 16,
+                children: [
+                  for (final word in verse.words)
+                    SizedBox(width: width, child: _OriginalWord(word: word)),
+                ],
+              );
+            },
           ),
         ],
       ),
@@ -1033,57 +976,43 @@ class OriginalTextPane extends ConsumerWidget {
   }
 }
 
-class OriginalVerseBlock extends StatelessWidget {
-  const OriginalVerseBlock({super.key, required this.verse});
+class _OriginalWord extends StatelessWidget {
+  const _OriginalWord({required this.word});
 
-  final OriginalVerse verse;
+  final OriginalWord word;
 
   @override
   Widget build(BuildContext context) {
-    AppTheme.dependOn(context);
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 24),
+    return Semantics(
+      label: '${word.transliteration}, ${word.gloss}, Strong ${word.strongs}',
       child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
+        mainAxisSize: MainAxisSize.min,
         children: [
-          Eyebrow('Vers ${verse.number}'),
-          const SizedBox(height: 10),
-          Wrap(
-            spacing: 12,
-            runSpacing: 12,
-            children: [
-              for (final word in verse.words)
-                Semantics(
-                  label:
-                      '${word.transliteration}, ${word.gloss}, Strong ${word.strongs}',
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      Text(
-                        word.original,
-                        style: const TextStyle(fontSize: 20, height: 1.4),
-                        textDirection: TextDirection.rtl,
-                      ),
-                      Text(
-                        word.transliteration,
-                        style: AppTheme.bodyMuted.copyWith(fontSize: 11),
-                      ),
-                      if (word.gloss.isNotEmpty)
-                        Text(
-                          word.gloss,
-                          style: AppTheme.caption.copyWith(fontSize: 11),
-                        ),
-                      if (word.strongs.isNotEmpty)
-                        Text(
-                          word.strongs,
-                          style: AppTheme.bodyMuted.copyWith(fontSize: 10),
-                        ),
-                    ],
-                  ),
-                ),
-            ],
+          Text(
+            word.original,
+            textAlign: TextAlign.center,
+            textDirection: OriginalVerseBlock._hebrew.hasMatch(word.original)
+                ? TextDirection.rtl
+                : TextDirection.ltr,
+            style: TextStyle(fontSize: 25, height: 1.4, color: AppTheme.ink),
           ),
+          Text(
+            word.transliteration,
+            textAlign: TextAlign.center,
+            style: AppTheme.small.copyWith(fontStyle: FontStyle.italic),
+          ),
+          if (word.gloss.isNotEmpty) ...[
+            const SizedBox(height: 2),
+            Text(
+              word.gloss,
+              textAlign: TextAlign.center,
+              style: AppTheme.meta.copyWith(color: AppTheme.inkSoft),
+            ),
+          ],
+          if (word.strongs.isNotEmpty) ...[
+            const SizedBox(height: 5),
+            ReaderTag(word.strongs),
+          ],
         ],
       ),
     );

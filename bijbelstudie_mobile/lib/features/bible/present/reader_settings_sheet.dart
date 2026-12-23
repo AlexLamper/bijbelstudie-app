@@ -2,9 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/theme/app_theme.dart';
-import '../../../core/ui/app_widgets.dart';
 import '../../settings/data/reading_settings.dart';
 import '../../settings/present/settings_controls.dart';
+import 'reader_kit.dart';
 
 /// The reader's own typography controls, reachable from the reader bar.
 ///
@@ -14,48 +14,13 @@ import '../../settings/present/settings_controls.dart';
 /// reader behind the sheet reflows live and the choice is already persisted
 /// when the sheet closes.
 Future<void> showReaderSettingsSheet(BuildContext context, WidgetRef ref) {
-  return showModalBottomSheet<void>(
+  return showReaderSheet<void>(
     context: context,
-    isScrollControlled: true,
-    backgroundColor: Theme.of(context).cardColor,
-    shape: const RoundedRectangleBorder(
-      borderRadius: BorderRadius.vertical(
-        top: Radius.circular(AppTheme.radiusLg),
-      ),
+    builder: (_) => const ReaderSheetBody(
+      title: 'Weergave',
+      children: [ReaderTypographyControls()],
     ),
-    builder: (_) => const _ReaderSettingsSheet(),
   );
-}
-
-class _ReaderSettingsSheet extends ConsumerWidget {
-  const _ReaderSettingsSheet();
-
-  @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    return SafeArea(
-      top: false,
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          const Padding(
-            padding: EdgeInsets.fromLTRB(20, 16, 20, 12),
-            child: Align(
-              alignment: Alignment.centerLeft,
-              child: Eyebrow('Weergave'),
-            ),
-          ),
-          const RuleLine(),
-          Flexible(
-            child: ListView(
-              padding: const EdgeInsets.fromLTRB(20, 16, 20, 24),
-              shrinkWrap: true,
-              children: const [ReaderTypographyControls()],
-            ),
-          ),
-        ],
-      ),
-    );
-  }
 }
 
 /// The typography controls themselves, without a sheet around them.
@@ -101,18 +66,25 @@ class _Preview extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return AppCard(
+    AppTheme.dependOn(context);
+    return Container(
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        color: AppTheme.sunken,
+        borderRadius: BorderRadius.circular(AppTheme.radiusLg),
+        border: Border.all(color: AppTheme.rule),
+      ),
       child: Text.rich(
         TextSpan(
           children: [
             if (settings.showVerseNumbers)
               TextSpan(
-                text: '1 ',
+                text: '1  ',
                 style: TextStyle(
                   fontFamily: AppTheme.sansFontName,
-                  fontSize: settings.fontSize.points * 0.62,
-                  fontWeight: FontWeight.w600,
-                  color: AppTheme.inkMuted,
+                  fontSize: settings.fontSize.points * 0.66,
+                  fontWeight: FontWeight.w700,
+                  color: AppTheme.tealStrong,
                 ),
               ),
             const TextSpan(
@@ -125,7 +97,7 @@ class _Preview extends StatelessWidget {
           fontSize: settings.fontSize.points,
           height: settings.lineHeight.factor,
           letterSpacing: settings.letterSpacing.points,
-          color: Theme.of(context).textTheme.bodyLarge?.color,
+          color: AppTheme.readerInk,
         ),
       ),
     );

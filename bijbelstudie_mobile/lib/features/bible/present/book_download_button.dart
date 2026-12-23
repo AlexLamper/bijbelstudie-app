@@ -7,11 +7,13 @@ import '../../../core/analytics/analytics.dart';
 import '../../premium/data/reverse_trial_repository.dart';
 import '../../premium/present/paywall_route.dart';
 import '../../../core/theme/app_theme.dart';
-import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/app_button.dart';
+import '../../../core/ui/lucide_icon.dart';
 import '../../premium/present/pro_access_provider.dart';
 import '../data/bible_repository.dart';
 import '../domain/copy_policy.dart';
 import 'bible_providers.dart';
+import 'reader_kit.dart';
 
 /// The book downloads that are running right now, by book.
 ///
@@ -197,7 +199,7 @@ class _BookDownloadButtonState extends ConsumerState<BookDownloadButton> {
     if (isCopyRestricted(widget.versionId)) {
       return Text(
         copyRestrictedOfflineNotice,
-        style: AppTheme.bodyMuted.copyWith(fontSize: 11),
+        style: AppTheme.small,
       );
     }
 
@@ -227,23 +229,21 @@ class _BookDownloadButtonState extends ConsumerState<BookDownloadButton> {
               children: [
                 Text(
                   '${progress.done} van ${progress.total} hoofdstukken',
-                  style: AppTheme.bodyMuted.copyWith(fontSize: 11),
+                  style: AppTheme.small,
                 ),
                 const SizedBox(height: 6),
-                ClipRRect(
-                  borderRadius: BorderRadius.circular(2),
-                  child: LinearProgressIndicator(
-                    value: progress.fraction,
-                    minHeight: 4,
-                    backgroundColor: AppTheme.rule,
-                    color: AppTheme.lapis,
-                  ),
-                ),
+                ReaderDownloadBar(value: progress.fraction),
               ],
             ),
           ),
           const SizedBox(width: 12),
-          TextButton(onPressed: _cancel, child: const Text('Stoppen')),
+          AppButton(
+            label: 'Stoppen',
+            kind: AppButtonKind.secondary,
+            size: AppButtonSize.small,
+            expand: false,
+            onPressed: _cancel,
+          ),
         ],
       );
     }
@@ -261,24 +261,30 @@ class _BookDownloadButtonState extends ConsumerState<BookDownloadButton> {
           BookOfflineStatusLine(status: status),
           const SizedBox(height: 8),
         ],
-        Row(
+        Wrap(
+          spacing: 10,
+          runSpacing: 8,
           children: [
             if (!complete)
-              SiteOutlineButton(
+              ReaderButton(
+                small: true,
+                expand: false,
                 label: isPro
                     ? (stored.isEmpty ? 'Bewaar dit boek offline' : 'Rest opslaan')
                     : 'Offline lezen met Pro',
-                icon: isPro ? Icons.download_outlined : Icons.workspace_premium_outlined,
-                height: 40,
-                expand: false,
+                icon: isPro ? LucideIcons.cloudDownload : LucideIcons.lock,
+                kind: isPro ? AppButtonKind.secondary : AppButtonKind.primary,
                 onPressed: widget.chapters.isEmpty
                     ? null
                     : (isPro ? () => _start(missing.isEmpty ? widget.chapters : missing) : _openPaywall),
               ),
             if (stored.isNotEmpty)
-              TextButton(
+              ReaderButton(
+                small: true,
+                expand: false,
+                label: 'Verwijderen',
+                kind: AppButtonKind.danger,
                 onPressed: _remove,
-                child: const Text('Verwijderen'),
               ),
           ],
         ),
@@ -304,7 +310,7 @@ class BookOfflineStatusLine extends StatelessWidget {
     if (status == null || status.isEmpty) {
       return Text(
         'Nog niets van dit boek opgeslagen',
-        style: AppTheme.bodyMuted.copyWith(fontSize: 11),
+        style: AppTheme.small,
       );
     }
 
@@ -318,20 +324,42 @@ class BookOfflineStatusLine extends StatelessWidget {
 
     return Row(
       children: [
-        Icon(
-          complete ? Icons.offline_pin_outlined : Icons.downloading_outlined,
-          size: 14,
-          color: complete ? AppTheme.lapis : AppTheme.inkMuted,
+        LucideIcon(
+          complete ? LucideIcons.check : LucideIcons.cloudDownload,
+          size: 16,
+          color: complete ? AppTheme.tealStrong : AppTheme.inkMuted,
         ),
         const SizedBox(width: 6),
         Flexible(
           child: Text(
             label,
-            style: AppTheme.bodyMuted.copyWith(fontSize: 11),
+            style: AppTheme.small,
             overflow: TextOverflow.ellipsis,
           ),
         ),
       ],
+    );
+  }
+}
+
+/// The thin green bar of a running download.
+class ReaderDownloadBar extends StatelessWidget {
+  const ReaderDownloadBar({super.key, required this.value, this.height = 6});
+
+  final double value;
+  final double height;
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    return ClipRRect(
+      borderRadius: BorderRadius.circular(AppTheme.radiusPill),
+      child: LinearProgressIndicator(
+        value: value,
+        minHeight: height,
+        backgroundColor: AppTheme.rule,
+        color: AppTheme.teal,
+      ),
     );
   }
 }

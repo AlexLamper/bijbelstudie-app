@@ -6,11 +6,14 @@ import 'package:go_router/go_router.dart';
 import '../../../core/analytics/analytics.dart';
 import '../../premium/present/paywall_route.dart';
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/app_button.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/lucide_icon.dart';
 import '../../../core/ui/skeleton.dart';
 import '../../bible/domain/bible_models.dart';
 import '../../bible/present/bible_providers.dart';
 import '../../bible/present/read_screen.dart' show pendingVerseAnchorProvider;
+import '../../bible/present/reader_kit.dart';
 import '../../premium/present/pro_access_provider.dart';
 import '../domain/crossref_models.dart';
 import 'crossref_providers.dart';
@@ -27,7 +30,7 @@ const int crossRefPreviewBatch = 5;
 /// thing, previewed in the translation the reader is already in.
 ///
 /// Navigation is done *here*, after the sheet has closed, rather than inside
-/// it - the same rule `showVerseActionSheet` follows. The sheet pops with the
+/// it - the same rule `showVerseSheet` follows. The sheet pops with the
 /// reference it was asked to follow; [context] and [ref] belong to the reader,
 /// which is still mounted, so the reader location and the "terug" snackbar are
 /// set from a scope that outlives the sheet.
@@ -46,14 +49,9 @@ Future<void> showCrossRefSheet({
   // The container is what stays; `ref` is not safe to close over.
   final container = ProviderScope.containerOf(context, listen: false);
 
-  final target = await showModalBottomSheet<CrossRef>(
+  final target = await showReaderSheet<CrossRef>(
     context: context,
-    isScrollControlled: true,
     useSafeArea: true,
-    backgroundColor: Theme.of(context).cardColor,
-    shape: const RoundedRectangleBorder(
-      borderRadius: BorderRadius.vertical(top: Radius.circular(AppTheme.radiusLg)),
-    ),
     builder: (_) => _CrossRefSheet(chapter: chapter, verse: verse),
   );
 
@@ -131,26 +129,20 @@ class _CrossRefSheetState extends ConsumerState<_CrossRefSheet> {
       maxChildSize: 0.95,
       builder: (context, controller) => Column(
         children: [
+          const ReaderSheetHeader(title: 'Kruisverwijzingen'),
           Padding(
-            padding: const EdgeInsets.fromLTRB(20, 16, 20, 12),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
+            padding: const EdgeInsets.fromLTRB(20, 0, 20, 10),
+            child: Row(
               children: [
-                const Eyebrow('Kruisverwijzingen'),
-                const SizedBox(height: 6),
-                Row(
-                  children: [
-                    Flexible(
-                      child: Text(
-                        reference,
-                        style: Theme.of(context).textTheme.titleMedium,
-                        overflow: TextOverflow.ellipsis,
-                      ),
-                    ),
-                    const SizedBox(width: 8),
-                    Text('Meest relevante eerst', style: AppTheme.caption),
-                  ],
+                Flexible(
+                  child: Text(
+                    reference,
+                    style: AppTheme.h3.copyWith(color: AppTheme.tealStrong),
+                    overflow: TextOverflow.ellipsis,
+                  ),
                 ),
+                const SizedBox(width: 10),
+                Text('Meest relevante eerst', style: AppTheme.small),
               ],
             ),
           ),
@@ -188,10 +180,7 @@ class _CrossRefSheetState extends ConsumerState<_CrossRefSheet> {
       return _Padded(
         controller: controller,
         children: [
-          Text(
-            'Geen kruisverwijzingen bij dit vers.',
-            style: Theme.of(context).textTheme.bodyLarge,
-          ),
+          Text('Geen kruisverwijzingen bij dit vers.', style: AppTheme.body),
           const SizedBox(height: 16),
           _Attribution(data.attribution),
         ],
@@ -207,33 +196,25 @@ class _CrossRefSheetState extends ConsumerState<_CrossRefSheet> {
         if (data.numberingMayDiffer) ...[
           Text(
             'Versnummering kan in deze vertaling afwijken.',
-            style: AppTheme.caption,
+            style: AppTheme.small,
           ),
           const SizedBox(height: 12),
         ],
-        RuleGrid(
-          children: [
-            for (var i = 0; i < visible.length; i++)
-              _CrossRefRow(
-                key: ValueKey('${visible[i].osis}-${visible[i].chapter}-${visible[i].verse}'),
-                versionId: widget.chapter.sourceId,
-                fromBook: widget.chapter.book,
-                target: visible[i],
-                showPreview: i < previewLimit,
-                isLast: i == visible.length - 1,
-              ),
-          ],
-        ),
+        for (var i = 0; i < visible.length; i++)
+          _CrossRefRow(
+            key: ValueKey('${visible[i].osis}-${visible[i].chapter}-${visible[i].verse}'),
+            versionId: widget.chapter.sourceId,
+            fromBook: widget.chapter.book,
+            target: visible[i],
+            showPreview: i < previewLimit,
+            isLast: i == visible.length - 1,
+          ),
         if (refs.length > crossRefVisibleCount) ...[
           const SizedBox(height: 4),
-          Align(
-            alignment: Alignment.centerLeft,
-            child: TextButton(
-              onPressed: () => setState(() => _showAll = !_showAll),
-              child: Text(
-                _showAll ? 'Minder tonen' : 'Toon alle ${refs.length}',
-              ),
-            ),
+          AppButton(
+            kind: AppButtonKind.text,
+            label: _showAll ? 'Minder tonen' : 'Toon alle ${refs.length}',
+            onPressed: () => setState(() => _showAll = !_showAll),
           ),
         ],
         if (lockedCount > 0) ...[
@@ -303,41 +284,26 @@ class _CrossRefLockedRowState extends ConsumerState<CrossRefLockedRow> {
       button: true,
       label: '$label. Bekijk Pro.',
       excludeSemantics: true,
-      child: InkWell(
+      child: AppTile(
         onTap: _open,
-        borderRadius: BorderRadius.circular(AppTheme.radiusSm),
-        child: Ink(
-          decoration: BoxDecoration(
-            border: Border.all(color: AppTheme.rule),
-            borderRadius: BorderRadius.circular(AppTheme.radiusSm),
-          ),
-          padding: const EdgeInsets.fromLTRB(12, 12, 12, 10),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              for (var i = 0; i < bars; i++) ...[
-                _PlaceholderBar(widthFactor: i == 0 ? 0.28 : 0.36, height: 10),
-                const SizedBox(height: 5),
-                const _PlaceholderBar(widthFactor: 1, height: 9),
-                const SizedBox(height: 10),
-              ],
-              Row(
-                children: [
-                  Icon(Icons.lock_outline, size: 15, color: AppTheme.teal),
-                  const SizedBox(width: 6),
-                  Flexible(
-                    child: Text(
-                      label,
-                      style: AppTheme.caption.copyWith(
-                        color: AppTheme.teal,
-                        fontWeight: FontWeight.w600,
-                      ),
-                    ),
-                  ),
-                ],
-              ),
+        padding: const EdgeInsets.all(14),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            for (var i = 0; i < bars; i++) ...[
+              _PlaceholderBar(widthFactor: i == 0 ? 0.28 : 0.36, height: 11),
+              const SizedBox(height: 6),
+              const _PlaceholderBar(widthFactor: 1, height: 10),
+              const SizedBox(height: 12),
             ],
-          ),
+            Row(
+              children: [
+                LucideIcon(LucideIcons.lock, size: 15, color: AppTheme.tealStrong),
+                const SizedBox(width: 7),
+                Flexible(child: Text(label, style: AppTheme.link)),
+              ],
+            ),
+          ],
         ),
       ),
     );
@@ -358,8 +324,8 @@ class _PlaceholderBar extends StatelessWidget {
       child: Container(
         height: height,
         decoration: BoxDecoration(
-          color: AppTheme.paperSunkenStrong,
-          borderRadius: BorderRadius.circular(4),
+          color: AppTheme.rule,
+          borderRadius: BorderRadius.circular(5),
         ),
       ),
     );
@@ -379,7 +345,7 @@ class _Padded extends StatelessWidget {
   Widget build(BuildContext context) {
     return ListView(
       controller: controller,
-      padding: const EdgeInsets.fromLTRB(20, 16, 20, 32),
+      padding: const EdgeInsets.fromLTRB(20, 14, 20, 32),
       children: [
         Column(crossAxisAlignment: CrossAxisAlignment.start, children: children),
       ],
@@ -407,21 +373,14 @@ class _ErrorBlock extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        RuleGrid(
-          children: [
-            RuleListTile(
-              showRule: false,
-              child: Text(
-                _offline
-                    ? 'Niet offline beschikbaar'
-                    : 'Kruisverwijzingen konden niet worden geladen.',
-                style: Theme.of(context).textTheme.titleMedium,
-              ),
-            ),
-          ],
+        Text(
+          _offline
+              ? 'Niet offline beschikbaar'
+              : 'Kruisverwijzingen konden niet worden geladen.',
+          style: AppTheme.h3,
         ),
-        const SizedBox(height: 12),
-        SiteButton(label: 'Opnieuw proberen', onPressed: onRetry),
+        const SizedBox(height: 14),
+        AppButton(label: 'Opnieuw proberen', onPressed: onRetry),
       ],
     );
   }
@@ -438,7 +397,7 @@ class _Attribution extends StatelessWidget {
     if (attribution.isEmpty) return const SizedBox.shrink();
     // Rendered exactly as the server sent it. The CC BY credit is part of the
     // payload precisely so it is never retyped, drifted or shortened here.
-    return Text(attribution, style: AppTheme.bodyMuted.copyWith(fontSize: 11));
+    return Text(attribution, style: AppTheme.small);
   }
 }
 
@@ -481,38 +440,59 @@ class _CrossRefRowState extends ConsumerState<_CrossRefRow> {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    return RuleListTile(
-      showRule: !widget.isLast,
-      onTap: _toggle,
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Text(
-            widget.target.label,
-            style: AppTheme.caption.copyWith(
-              color: AppTheme.teal,
-              fontWeight: FontWeight.w600,
-            ),
+    return Semantics(
+      button: true,
+      expanded: _open,
+      child: InkWell(
+        onTap: _toggle,
+        child: Container(
+          width: double.infinity,
+          padding: const EdgeInsets.symmetric(vertical: 12),
+          decoration: BoxDecoration(
+            border: widget.isLast
+                ? null
+                : Border(bottom: BorderSide(color: AppTheme.rule)),
           ),
-          if (widget.showPreview || _open) ...[
-            const SizedBox(height: 4),
-            _VersePreview(
-              versionId: widget.versionId,
-              target: widget.target,
-              maxLines: _open ? null : 2,
-            ),
-          ],
-          if (_open) ...[
-            const SizedBox(height: 4),
-            Align(
-              alignment: Alignment.centerRight,
-              child: TextButton(
-                onPressed: () => Navigator.of(context).pop(widget.target),
-                child: const Text('Ga naar tekst'),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                widget.target.label,
+                style: AppTheme.body.copyWith(
+                  height: 1.35,
+                  color: AppTheme.tealStrong,
+                  fontWeight: FontWeight.w700,
+                ),
               ),
-            ),
-          ],
-        ],
+              if (widget.showPreview || _open) ...[
+                const SizedBox(height: 4),
+                _VersePreview(
+                  versionId: widget.versionId,
+                  target: widget.target,
+                  maxLines: _open ? null : 2,
+                ),
+              ],
+              if (_open) ...[
+                const SizedBox(height: 10),
+                Align(
+                  alignment: Alignment.centerRight,
+                  child: AppButton(
+                    label: 'Ga naar tekst',
+                    kind: AppButtonKind.secondary,
+                    size: AppButtonSize.small,
+                    expand: false,
+                    leadingWidget: LucideIcon(
+                      LucideIcons.arrowRight,
+                      size: 15,
+                      color: AppTheme.ink,
+                    ),
+                    onPressed: () => Navigator.of(context).pop(widget.target),
+                  ),
+                ),
+              ],
+            ],
+          ),
+        ),
       ),
     );
   }

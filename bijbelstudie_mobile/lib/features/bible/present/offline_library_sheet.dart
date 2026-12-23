@@ -3,12 +3,15 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/db/content_cache.dart';
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/app_button.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/lucide_icon.dart';
 import '../../../core/ui/skeleton.dart';
 import '../data/bible_repository.dart';
 import '../domain/bible_models.dart';
 import 'bible_providers.dart';
 import 'book_download_button.dart';
+import 'reader_kit.dart';
 
 /// "Offline lezen": what is on this device, and how to add or remove a book.
 ///
@@ -18,13 +21,8 @@ import 'book_download_button.dart';
 /// is not hunting for it, and the reader is where the thought "I am about to
 /// lose signal" actually occurs.
 Future<void> showOfflineLibrarySheet(BuildContext context) {
-  return showModalBottomSheet<void>(
+  return showReaderSheet<void>(
     context: context,
-    isScrollControlled: true,
-    backgroundColor: Theme.of(context).cardColor,
-    shape: const RoundedRectangleBorder(
-      borderRadius: BorderRadius.vertical(top: Radius.circular(AppTheme.radiusLg)),
-    ),
     builder: (_) => const _OfflineLibrary(),
   );
 }
@@ -40,22 +38,18 @@ class _OfflineLibrary extends ConsumerWidget {
 
     return DraggableScrollableSheet(
       expand: false,
-      initialChildSize: 0.6,
+      initialChildSize: 0.62,
       maxChildSize: 0.92,
       builder: (context, controller) => Column(
         children: [
-          const Padding(
-            padding: EdgeInsets.fromLTRB(20, 16, 20, 12),
-            child: Align(alignment: Alignment.centerLeft, child: Eyebrow('Offline lezen')),
-          ),
-          const RuleLine(),
+          const ReaderSheetHeader(title: 'Offline lezen'),
           Expanded(
             child: ListView(
               controller: controller,
-              padding: const EdgeInsets.fromLTRB(20, 16, 20, 32),
+              padding: const EdgeInsets.fromLTRB(20, 0, 20, 32),
               children: [
-                Text(location.book, style: Theme.of(context).textTheme.titleMedium),
-                const SizedBox(height: 8),
+                Text(location.book, style: AppTheme.h3),
+                const SizedBox(height: 10),
                 BookDownloadButton(
                   versionId: location.versionId,
                   book: location.book,
@@ -66,12 +60,19 @@ class _OfflineLibrary extends ConsumerWidget {
                   Text(
                     'De hoofdstukkenlijst van dit boek is nog niet geladen. '
                     'Maak verbinding om het boek te kunnen downloaden.',
-                    style: AppTheme.bodyMuted.copyWith(fontSize: 11),
+                    style: AppTheme.small,
                   ),
                 ],
-                const SizedBox(height: 24),
-                const SectionHeader(eyebrow: 'Op dit apparaat', title: 'Opgeslagen boeken'),
-                const SizedBox(height: 12),
+                const SizedBox(height: 20),
+                const RuleLine(),
+                const SizedBox(height: 16),
+                Text(
+                  'Op dit apparaat'.toUpperCase(),
+                  style: AppTheme.eyebrow.copyWith(color: AppTheme.inkMuted),
+                ),
+                const SizedBox(height: 2),
+                Text('Opgeslagen boeken', style: AppTheme.h3),
+                const SizedBox(height: 6),
                 OfflineBooksList(
                   onOpen: (offline) {
                     ref
@@ -111,17 +112,17 @@ class OfflineBooksList extends ConsumerWidget {
       ),
       error: (_, __) => Text(
         'Opgeslagen boeken konden niet worden gelezen.',
-        style: AppTheme.bodyMuted.copyWith(fontSize: 12),
+        style: AppTheme.meta,
       ),
       data: (books) {
         if (books.isEmpty) {
           return Text(
             'Je hebt nog geen boeken gedownload. Gedownloade boeken blijven bewaard, '
             'ook als de cache wordt geleegd.',
-            style: AppTheme.bodyMuted.copyWith(fontSize: 12),
+            style: AppTheme.meta,
           );
         }
-        return RuleGrid(
+        return Column(
           children: [
             for (var i = 0; i < books.length; i++)
               _OfflineBookTile(
@@ -158,20 +159,32 @@ class _OfflineBookTile extends ConsumerWidget {
     final confirmed = await showDialog<bool>(
       context: context,
       builder: (context) => AlertDialog(
-        title: Text('${book.book} verwijderen?'),
+        title: Text('${book.book} verwijderen?', style: AppTheme.h2),
         content: Text(
           'De opgeslagen tekst wordt van dit apparaat gewist. '
           'Je kunt het boek opnieuw downloaden zolang je verbinding hebt.',
-          style: AppTheme.bodyMuted.copyWith(fontSize: 13),
+          style: AppTheme.body,
         ),
+        actionsPadding: const EdgeInsets.fromLTRB(20, 0, 20, 20),
         actions: [
-          TextButton(
-            onPressed: () => Navigator.of(context).pop(false),
-            child: const Text('Annuleren'),
-          ),
-          TextButton(
-            onPressed: () => Navigator.of(context).pop(true),
-            child: const Text('Verwijderen'),
+          Row(
+            children: [
+              Expanded(
+                child: AppButton(
+                  label: 'Annuleren',
+                  kind: AppButtonKind.secondary,
+                  onPressed: () => Navigator.of(context).pop(false),
+                ),
+              ),
+              const SizedBox(width: 10),
+              Expanded(
+                child: AppButton(
+                  label: 'Verwijderen',
+                  kind: AppButtonKind.danger,
+                  onPressed: () => Navigator.of(context).pop(true),
+                ),
+              ),
+            ],
           ),
         ],
       ),
@@ -185,31 +198,48 @@ class _OfflineBookTile extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    return RuleListTile(
-      showRule: showRule,
-      onTap: onOpen,
+    AppTheme.dependOn(context);
+    return Container(
+      constraints: const BoxConstraints(minHeight: 58),
+      decoration: BoxDecoration(
+        border: showRule ? Border(bottom: BorderSide(color: AppTheme.rule)) : null,
+      ),
       child: Row(
         children: [
           Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(book.book, style: Theme.of(context).textTheme.titleMedium),
-                const SizedBox(height: 2),
-                Text(
-                  // Chapters, not "downloaded": the number is whatever the
-                  // cache holds right now.
-                  '$versionName · ${book.chapterCount} hoofdstuk'
-                  '${book.chapterCount == 1 ? '' : 'ken'} · ${formatCacheBytes(book.bytes)}',
-                  style: AppTheme.bodyMuted.copyWith(fontSize: 11),
+            child: InkWell(
+              onTap: AppHaptics.tap(onOpen),
+              child: Padding(
+                padding: const EdgeInsets.symmetric(vertical: 9),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      book.book,
+                      style: AppTheme.body.copyWith(
+                        height: 1.35,
+                        fontWeight: FontWeight.w700,
+                        color: AppTheme.ink,
+                      ),
+                    ),
+                    const SizedBox(height: 2),
+                    Text(
+                      // Chapters, not "downloaded": the number is whatever the
+                      // cache holds right now.
+                      '$versionName · ${book.chapterCount} hoofdstuk'
+                      '${book.chapterCount == 1 ? '' : 'ken'} · ${formatCacheBytes(book.bytes)}',
+                      style: AppTheme.small,
+                    ),
+                  ],
                 ),
-              ],
+              ),
             ),
           ),
-          IconButton(
+          ReaderIconButton(
+            icon: LucideIcons.trash2,
+            size: 19,
             tooltip: '${book.book} verwijderen',
-            onPressed: () => _remove(context, ref),
-            icon: const Icon(Icons.delete_outline, size: 20),
+            onTap: () => _remove(context, ref),
           ),
         ],
       ),

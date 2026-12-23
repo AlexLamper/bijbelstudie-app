@@ -32,35 +32,41 @@ class _CommentaryScreenState extends ConsumerState<CommentaryScreen>
 
   @override
   Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
     final location = ref.watch(readerLocationProvider);
     final settings = ref.watch(readingSettingsProvider);
 
     return Scaffold(
-      backgroundColor: Theme.of(context).scaffoldBackgroundColor,
+      backgroundColor: AppTheme.surface,
       body: SafeArea(
         bottom: false,
         child: Column(
           children: [
             Padding(
-              padding: const EdgeInsets.fromLTRB(20, 16, 20, 8),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  const Eyebrow('Verdieping'),
-                  const SizedBox(height: 8),
-                  Text(
+              padding: const EdgeInsets.fromLTRB(16, 14, 16, 6),
+              child: SizedBox(
+                height: 40,
+                child: Align(
+                  alignment: Alignment.centerLeft,
+                  child: Text(
                     '${location.book} ${location.chapter}',
-                    style: AppTheme.displaySmall.copyWith(
-                      color: Theme.of(context).colorScheme.onSurface,
-                    ),
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: AppTheme.h1.copyWith(fontSize: 22),
                   ),
-                ],
+                ),
               ),
             ),
-            TabBar(
-              controller: _tabController,
-              labelStyle: AppTheme.caption.copyWith(fontWeight: FontWeight.w600),
-              tabs: const [Tab(text: 'Commentaar'), Tab(text: 'Grondtekst')],
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 16),
+              child: AnimatedBuilder(
+                animation: _tabController,
+                builder: (context, _) => AppUnderlineTabs(
+                  labels: const ['Commentaar', 'Grondtekst'],
+                  selectedIndex: _tabController.index,
+                  onChanged: _tabController.animateTo,
+                ),
+              ),
             ),
             const RuleLine(),
             Expanded(

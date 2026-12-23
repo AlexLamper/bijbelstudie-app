@@ -1,8 +1,8 @@
 import 'dart:async';
+import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
-import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:share_plus/share_plus.dart';
@@ -14,14 +14,16 @@ import '../../../core/notifications/retention_store.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
 import '../../../core/ui/lazy_scroll.dart';
+import '../../../core/ui/lucide_icon.dart';
+import '../../../core/ui/press_down.dart';
 import '../../../core/ui/skeleton.dart';
 import '../../commentary/present/commentary_jump.dart';
 import '../../dashboard/data/dashboard_repository.dart';
+import '../../learn/present/path_art/path_art_view.dart';
 import '../../notes/data/notes_repository.dart';
 import '../../notes/domain/note_models.dart';
 import '../../notes/present/notes_providers.dart';
 import '../../notes/present/sync_rejection_notice.dart';
-import '../../notes/present/verse_action_sheet.dart';
 import '../../onboarding/present/tour_controller.dart';
 import '../../settings/data/reading_settings.dart';
 import '../../study/domain/chapter_study_models.dart';
@@ -31,9 +33,11 @@ import '../domain/version_catalog.dart';
 import 'bible_providers.dart';
 import 'reader_chrome.dart';
 import 'reader_header.dart';
+import 'reader_kit.dart';
 import 'reader_more_menu.dart';
 import 'reader_settings_sheet.dart';
 import 'source_picker_sheet.dart';
+import 'verse_sheet.dart';
 import '../../../core/ui/haptics.dart';
 
 /// Set by [DailyVerseCard] immediately before it navigates here, naming the
@@ -82,6 +86,9 @@ class _ReadScreenState extends ConsumerState<ReadScreen> {
   /// highlight is still fading. Null the rest of the time.
   int? _pulsingVerse;
   Timer? _pulseTimer;
+
+  /// The verse whose sheet is open: it stays marked in the text behind it.
+  int? _openVerse;
 
   /// True between [_scrollToPendingVerse] accepting an anchor and the frame in
   /// which it clears it, so the anchor is acted on once however many times
@@ -384,7 +391,7 @@ class _ReadScreenState extends ConsumerState<ReadScreen> {
     // faster version of it would still be one.
     if (!location.restored) {
       return Scaffold(
-        backgroundColor: Theme.of(context).scaffoldBackgroundColor,
+        backgroundColor: AppTheme.surface,
         body: const SafeArea(child: ReaderSkeleton()),
       );
     }
@@ -415,84 +422,102 @@ class _ReadScreenState extends ConsumerState<ReadScreen> {
         : ReaderChromeReveal.duration;
 
     return Scaffold(
-      backgroundColor: Theme.of(context).scaffoldBackgroundColor,
+      backgroundColor: AppTheme.surface,
       body: SafeArea(
         bottom: false,
         child: Column(
           children: [
+            // Inside `/studie` the screen above owns this row for both panes.
+            // Standalone `/read` IS the bible, so it never reads
+            // `studyPaneProvider` here - see ReaderTitleBar.embedded.
+            if (!widget.embedded)
+              ColoredBox(
+                color: AppTheme.surface,
+                child: AnimatedPadding(
+                  duration: chromeDuration,
+                  curve: Curves.easeOutCubic,
+                  padding: EdgeInsets.fromLTRB(16, 6, 16, chromeVisible ? 0 : 10),
+                  child: const ReaderTitleBar(showMaterials: false, embedded: false),
+                ),
+              ),
             ReaderChromeReveal(
               visible: chromeVisible,
               axisAlignment: -1,
-              child: Column(
-                mainAxisSize: MainAxisSize.min,
+              child: TourAnchor(
+                id: TourAnchorIds.readerBar,
+                child: _ReaderBar(location: location),
+              ),
+            ),
+            RuleLine(color: AppTheme.rule),
+            Expanded(
+              child: Stack(
                 children: [
-                  TourAnchor(
-                    id: TourAnchorIds.readerBar,
-                    child: _ReaderBar(
-                      location: location,
-                      embedded: widget.embedded,
+                  Positioned.fill(
+                    child: NotificationListener<ScrollNotification>(
+                      onNotification: _onScrollNotification,
+                      child: TourAnchor(
+                        id: TourAnchorIds.readerText,
+                        child: chapterAsync.when(
+                          loading: () => const ReaderSkeleton(),
+                          error: (error, _) => ReaderChapterError(error: error),
+                          data: (chapter) {
+                            _recordChapterOpen(location);
+                            // Watched, not read: the chapter-marks sheet sets this
+                            // while this same screen is already on the target
+                            // chapter, so a rebuild has to come from the provider
+                            // itself rather than from a fresh navigation.
+                            if (ref.watch(pendingVerseAnchorProvider) != null) {
+                              _scrollToPendingVerse(location, chapter);
+                            } else {
+                              _restoreScrollIfNeeded(location, positions);
+                            }
+                            final locationKey =
+                                '${location.versionId}/${location.book}/${location.chapter}';
+                            // Keyed per chapter so the next chapter starts with
+                            // a fresh subtree.
+                            return ReaderChapterBody(
+                              key: ValueKey(locationKey),
+                              chapter: chapter,
+                              book: location.book,
+                              chapterNumber: location.chapter,
+                              settings: settings,
+                              scrollController: _scrollController,
+                              onVerseLongPress: (verse) =>
+                                  _openVerseActions(chapter, verse),
+                              verseKey: (number) => _verseKey(locationKey, number),
+                              pulsingVerse: _pulsingVerse,
+                              openVerse: _openVerse,
+                              bottomPadding: 84,
+                            );
+                          },
+                        ),
+                      ),
                     ),
                   ),
-                  RuleLine(color: AppTheme.rule),
-                ],
-              ),
-            ),
-            Expanded(
-              child: NotificationListener<ScrollNotification>(
-                onNotification: _onScrollNotification,
-                child: TourAnchor(
-                  id: TourAnchorIds.readerText,
-                  child: chapterAsync.when(
-                    loading: () => const ReaderSkeleton(),
-                    error: (error, _) => ReaderChapterError(error: error),
-                    data: (chapter) {
-                      _recordChapterOpen(location);
-                      // Watched, not read: the chapter-marks sheet sets this
-                      // while this same screen is already on the target
-                      // chapter, so a rebuild has to come from the provider
-                      // itself rather than from a fresh navigation.
-                      if (ref.watch(pendingVerseAnchorProvider) != null) {
-                        _scrollToPendingVerse(location, chapter);
-                      } else {
-                        _restoreScrollIfNeeded(location, positions);
-                      }
-                      final locationKey =
-                          '${location.versionId}/${location.book}/${location.chapter}';
-                      // Keyed per chapter so the next chapter starts with
-                      // a fresh subtree.
-                      return ReaderChapterBody(
-                        key: ValueKey(locationKey),
-                        chapter: chapter,
-                        book: location.book,
-                        chapterNumber: location.chapter,
-                        settings: settings,
-                        scrollController: _scrollController,
-                        onVerseLongPress: (verse) =>
-                            _openVerseActions(chapter, verse),
-                        verseKey: (number) => _verseKey(locationKey, number),
-                        pulsingVerse: _pulsingVerse,
-                      );
-                    },
-                  ),
-                ),
-              ),
-            ),
-            // Measured so the background-music pill can float above it.
-            ReaderPagerMeasure(
-              onHeight: (height) {
-                if (mounted) ref.read(readerPagerHeightProvider.notifier).set(height);
-              },
-              child: Column(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  const RuleLine(),
-                  AnimatedPadding(
-                    duration: chromeDuration,
-                    curve: Curves.easeOutCubic,
-                    padding: EdgeInsets.only(bottom: chromeVisible ? 0 : bottomInset),
-                    child: _ChapterNav(
-                      chapters: chaptersAsync.value ?? const [],
-                      current: location.chapter,
+                  Positioned(
+                    left: 0,
+                    right: 0,
+                    bottom: 0,
+                    // Measured so the background-music pill can float above it.
+                    child: ReaderPagerMeasure(
+                      onHeight: (height) {
+                        if (mounted) {
+                          ref.read(readerPagerHeightProvider.notifier).set(height);
+                        }
+                      },
+                      child: AnimatedPadding(
+                        duration: chromeDuration,
+                        curve: Curves.easeOutCubic,
+                        padding: EdgeInsets.only(bottom: chromeVisible ? 0 : bottomInset),
+                        child: ReaderChromeReveal(
+                          visible: chromeVisible,
+                          axisAlignment: 1,
+                          child: _ChapterArrows(
+                            chapters: chaptersAsync.value ?? const [],
+                            current: location.chapter,
+                          ),
+                        ),
+                      ),
                     ),
                   ),
                 ],
@@ -507,30 +532,29 @@ class _ReadScreenState extends ConsumerState<ReadScreen> {
   Future<void> _openVerseActions(ChapterContent chapter, Verse verse) async {
     await Haptics.selectionClick();
     if (!mounted) return;
-    await showVerseActionSheet(
-      context: context,
-      ref: ref,
-      chapter: chapter,
-      verse: verse,
-      // Inside `/studie` the sheet only flips the pane; the standalone reader
-      // has no commentary beside it and has to go there.
-      onOpenCommentary: widget.embedded ? null : () => context.push('/study'),
-    );
+    setState(() => _openVerse = verse.number);
+    try {
+      await showVerseSheet(
+        context: context,
+        ref: ref,
+        chapter: chapter,
+        verse: verse,
+        // Inside `/studie` the sheet only flips the pane; the standalone reader
+        // has no commentary beside it and has to go there.
+        onOpenCommentary: widget.embedded ? null : () => context.push('/study'),
+      );
+    } finally {
+      if (mounted) setState(() => _openVerse = null);
+    }
   }
 }
 
-/// The reader header: where you are and which pane, then the translation and
-/// the three reading tools.
-///
-/// The tool order is the one the design fixed - zoeken, weergave, meer.
-/// Choosing a translation moved into the pill on the left; the study shortcut
-/// went because the Bijbel/Studie switch above already does that; offline
-/// moved behind "meer" with bookmarks and sharing (see [ReaderMoreButton]).
+/// The tool row under the title: which translation, then search, display and
+/// "meer" ([ReaderMoreButton]).
 class _ReaderBar extends ConsumerWidget {
-  const _ReaderBar({required this.location, required this.embedded});
+  const _ReaderBar({required this.location});
 
   final ReaderLocation location;
-  final bool embedded;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -561,265 +585,67 @@ class _ReaderBar extends ConsumerWidget {
     final versionName = version?.name ?? location.versionId;
 
     return ColoredBox(
-      color: AppTheme.paperRaised,
+      color: AppTheme.surface,
       child: Padding(
-        padding: EdgeInsets.fromLTRB(16, embedded ? 0 : 6, 16, 0),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            // Inside `/studie` the screen above owns this row for both panes.
-            // Standalone `/read` IS the bible, so it never reads
-            // `studyPaneProvider` here - see ReaderTitleBar.embedded.
-            if (!embedded)
-              const ReaderTitleBar(showMaterials: false, embedded: false),
-            // 10 above and 9 below a 34px tool box. The row is 44 tall so each
-            // tool gets a full 44px of tap height; the padding gives the
-            // difference back.
-            Padding(
-              padding: const EdgeInsets.fromLTRB(0, 5, 0, 4),
-              child: SizedBox(
-                height: _ToolButton.tapHeight,
+        padding: const EdgeInsets.symmetric(horizontal: 16),
+        child: SizedBox(
+          height: 52,
+          child: Row(
+            children: [
+              Expanded(
+                child: Align(
+                  alignment: Alignment.centerLeft,
+                  child: ReaderPickerButton(
+                    height: 34,
+                    code: VersionCatalog.shortCodeFor(
+                      id: location.versionId,
+                      name: versionName,
+                    ),
+                    label: versionName,
+                    semanticLabel: 'Vertaling: $versionName. Vertaling kiezen',
+                    onTap: () => showVersionPickerSheet(context, ref),
+                  ),
+                ),
+              ),
+              const SizedBox(width: 8),
+              // Shifted as one group, so the last glyph and not its box ends
+              // near the edge the switch above it ends on.
+              Transform.translate(
+                offset: const Offset(8, 0),
                 child: Row(
-                  crossAxisAlignment: CrossAxisAlignment.center,
+                  mainAxisSize: MainAxisSize.min,
                   children: [
-                    Expanded(
-                      child: Align(
-                        alignment: Alignment.centerLeft,
-                        child: _VersionPill(
-                          code: VersionCatalog.shortCodeFor(
-                            id: location.versionId,
-                            name: versionName,
-                          ),
-                          name: versionName,
-                          onTap: () => showVersionPickerSheet(context, ref),
-                        ),
+                    ReaderIconButton(
+                      icon: LucideIcons.search,
+                      tooltip: 'Zoeken in de Bijbel',
+                      onTap: () => context.push(
+                        '/search?book=${Uri.encodeComponent(location.book)}',
                       ),
                     ),
-                    const SizedBox(width: 8),
-                    // Lined up by their 34px boxes, the tools stop well short of
-                    // the edge the Bijbel/Studie switch above them ends on: the
-                    // last one is "meer", three narrow dots in the middle of its
-                    // box. Shifted as one group so the dots end near that edge and
-                    // the gaps between the tools stay even - held back by
-                    // [_ToolSlot.edgeClearance] so "meer" is not jammed against
-                    // the screen edge and stays easy to tap.
-                    Transform.translate(
-                      offset: const Offset(
-                        _ToolSlot.trailingGlyphInset - _ToolSlot.edgeClearance,
-                        0,
-                      ),
-                      child: Row(
-                        mainAxisSize: MainAxisSize.min,
-                        children: [
-                          _ToolButton(
-                            icon: Icons.search,
-                            tooltip: 'Zoeken in de Bijbel',
-                            onTap: () => context.push(
-                              '/search?book=${Uri.encodeComponent(location.book)}',
-                            ),
+                    ReaderIconButton.glyph(
+                      glyph: 'Aa',
+                      tooltip: 'Weergave',
+                      onTap: () => showReaderSettingsSheet(context, ref),
+                    ),
+                    ReaderMoreButton(
+                      location: location,
+                      child: SizedBox(
+                        width: ReaderIconButton.width,
+                        height: ReaderIconButton.height,
+                        child: Center(
+                          child: LucideIcon(
+                            LucideIcons.ellipsis,
+                            size: 21,
+                            color: AppTheme.inkMuted,
                           ),
-                          _ToolButton(
-                            glyph: 'Aa',
-                            tooltip: 'Weergave',
-                            onTap: () => showReaderSettingsSheet(context, ref),
-                          ),
-                          ReaderMoreButton(
-                            location: location,
-                            child: _ToolSlot(
-                              child: Icon(Icons.more_horiz, size: 19, color: AppTheme.inkSoft),
-                            ),
-                          ),
-                        ],
+                        ),
                       ),
                     ),
                   ],
                 ),
               ),
-            ),
-          ],
-        ),
-      ),
-    );
-  }
-}
-
-/// The active translation as a rounded pill: code, full name, chevron.
-///
-/// The code never shrinks - it is what a reader scans for - so only the name
-/// gives way, with an ellipsis, when the row runs out of width.
-class _VersionPill extends StatelessWidget {
-  const _VersionPill({
-    required this.code,
-    required this.name,
-    required this.onTap,
-  });
-
-  final String code;
-  final String name;
-  final VoidCallback onTap;
-
-  @override
-  Widget build(BuildContext context) {
-    AppTheme.dependOn(context);
-
-    return Semantics(
-      button: true,
-      label: 'Vertaling: $name. Vertaling kiezen',
-      excludeSemantics: true,
-      child: GestureDetector(
-        behavior: HitTestBehavior.opaque,
-        onTap: onTap,
-        // The pill is 30 tall; the gesture area takes the row's full 44.
-        child: SizedBox(
-          height: _ToolButton.tapHeight,
-          child: Align(
-            alignment: Alignment.centerLeft,
-            child: Container(
-              height: 30,
-              padding: const EdgeInsets.fromLTRB(12, 0, 9, 0),
-              decoration: BoxDecoration(
-                color: AppTheme.paperRaised,
-                border: Border.all(color: AppTheme.ruleStrong),
-                borderRadius: BorderRadius.circular(99),
-              ),
-              child: Row(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  Text(
-                    code,
-                    maxLines: 1,
-                    softWrap: false,
-                    style: TextStyle(
-                      fontFamily: AppTheme.sansFontName,
-                      fontSize: 12.5,
-                      fontWeight: FontWeight.w700,
-                      letterSpacing: 0.4,
-                      height: 1.2,
-                      color: AppTheme.tealStrong,
-                    ),
-                  ),
-                  const SizedBox(width: 6),
-                  Flexible(
-                    child: Text(
-                      name,
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                      style: TextStyle(
-                        fontFamily: AppTheme.sansFontName,
-                        fontSize: 12,
-                        fontWeight: FontWeight.w400,
-                        height: 1.2,
-                        color: AppTheme.inkMuted,
-                      ),
-                    ),
-                  ),
-                  const SizedBox(width: 6),
-                  Icon(
-                    Icons.keyboard_arrow_down,
-                    size: 12,
-                    color: AppTheme.inkMuted,
-                  ),
-                ],
-              ),
-            ),
+            ],
           ),
-        ),
-      ),
-    );
-  }
-}
-
-/// One 34x34 tool in the header row, on a 44px pitch (34 plus a 10px gap).
-///
-/// Not an [IconButton]: that one insists on 48x48 of layout. The tap area is
-/// the whole slot - 44 by 44 - so there is no dead strip between neighbours;
-/// it cannot be wider than the pitch without two buttons claiming the same
-/// point.
-class _ToolButton extends StatelessWidget {
-  const _ToolButton({
-    this.icon,
-    this.glyph,
-    required this.tooltip,
-    required this.onTap,
-  }) : assert(icon != null || glyph != null);
-
-  static const double tapHeight = 44;
-
-  final IconData? icon;
-
-  /// Drawn as text instead of [icon] - the "Aa" of weergave, which no Material
-  /// icon matches.
-  final String? glyph;
-  final String tooltip;
-  final VoidCallback onTap;
-
-  @override
-  Widget build(BuildContext context) {
-    AppTheme.dependOn(context);
-    final color = AppTheme.inkSoft;
-    final label = glyph;
-
-    return Tooltip(
-      message: tooltip,
-      child: Semantics(
-        button: true,
-        label: tooltip,
-        excludeSemantics: true,
-        child: InkResponse(
-          onTap: onTap,
-          radius: 20,
-          child: _ToolSlot(
-            child: label != null
-                ? Text(
-                    label,
-                    maxLines: 1,
-                    softWrap: false,
-                    style: TextStyle(
-                      fontFamily: AppTheme.sansFontName,
-                      fontSize: 15.5,
-                      fontWeight: FontWeight.w600,
-                      letterSpacing: -0.3,
-                      height: 1,
-                      color: color,
-                    ),
-                  )
-                : Icon(icon, size: 19, color: color),
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-/// The 44x44 slot a tool sits in, its 34x34 box flush right so every gap is
-/// exactly 10. The header shifts the whole group by [trailingGlyphInset], so the
-/// last glyph - not its box - meets the header's 16px edge.
-class _ToolSlot extends StatelessWidget {
-  const _ToolSlot({required this.child});
-
-  /// How far inside its box the right edge of the "meer" dots is drawn: the
-  /// 19px icon is centred in the 34px box, and `more_horiz`'s dots end at 20 of
-  /// its 24 units.
-  static const double trailingGlyphInset = (34 - 19) / 2 + 19 * (24 - 20) / 24;
-
-  /// How far short of the full [trailingGlyphInset] shift the group stops, so
-  /// the last box keeps a few pixels of room from the screen edge.
-  static const double edgeClearance = 6;
-
-  final Widget child;
-
-  @override
-  Widget build(BuildContext context) {
-    return SizedBox(
-      width: _ToolButton.tapHeight,
-      height: _ToolButton.tapHeight,
-      child: Align(
-        alignment: Alignment.centerRight,
-        child: Container(
-          width: 34,
-          height: 34,
-          alignment: Alignment.center,
-          child: child,
         ),
       ),
     );
@@ -838,7 +664,9 @@ class ReaderChapterBody extends StatelessWidget {
     required this.onVerseLongPress,
     this.verseKey,
     this.pulsingVerse,
+    this.openVerse,
     this.showStudyLink = true,
+    this.bottomPadding = 48,
   });
 
   final ChapterContent chapter;
@@ -857,6 +685,12 @@ class ReaderChapterBody extends StatelessWidget {
   /// The verse [_scrollToPendingVerse] just landed on, or null.
   final int? pulsingVerse;
 
+  /// The verse whose sheet is open, or null.
+  final int? openVerse;
+
+  /// Room under the last line, for whatever floats over the text there.
+  final double bottomPadding;
+
   /// "Bestudeer dit hoofdstuk" under the text; off in the plan reader, whose
   /// way onward is its own button.
   final bool showStudyLink;
@@ -870,7 +704,7 @@ class ReaderChapterBody extends StatelessWidget {
 
     return ListView(
       controller: scrollController,
-      padding: const EdgeInsets.fromLTRB(20, 18, 20, 48),
+      padding: EdgeInsets.fromLTRB(16, 14, 16, bottomPadding),
       children: [
         if (chapter.fromCache) ...[
           const _OfflineNotice(),
@@ -888,38 +722,37 @@ class ReaderChapterBody extends StatelessWidget {
               settings: settings,
               onLongPress: () => onVerseLongPress(verse),
               pulse: verse.number == pulsingVerse,
+              open: verse.number == openVerse,
             ),
           ),
-        const SizedBox(height: 28),
         // The end of the chapter is the natural moment to go deeper into it.
-        if (showStudyLink && canStudyChapter(chapter.book)) ...[
-          // A plain OutlinedButton rather than SiteOutlineButton: its label
-          // must be free to wrap at large text sizes instead of overflowing.
-          OutlinedButton(
-            onPressed: () =>
-                context.push(chapterStudyRoute(chapter.book, chapter.chapter)),
-            child: const Text(
-              'Bestudeer dit hoofdstuk',
-              textAlign: TextAlign.center,
+        if (showStudyLink && canStudyChapter(chapter.book))
+          Padding(
+            padding: const EdgeInsets.fromLTRB(4, 20, 4, 20),
+            child: Column(
+              children: [
+                ArtPicture(chapterDrawing(book, chapterNumber), size: 128),
+                const SizedBox(height: 12),
+                ReaderButton(
+                  label: 'Bestudeer dit hoofdstuk',
+                  icon: LucideIcons.graduationCap,
+                  onPressed: () =>
+                      context.push(chapterStudyRoute(chapter.book, chapter.chapter)),
+                ),
+              ],
             ),
-          ),
+          )
+        else
           const SizedBox(height: 24),
-        ],
         const RuleLine(),
         const SizedBox(height: 12),
-        Text(
-          chapter.attribution,
-          style: AppTheme.bodyMuted.copyWith(fontSize: 11),
-        ),
+        Text(chapter.attribution, style: AppTheme.small),
         // Said once, under the chapter, beside the notice it belongs with -
         // not as a dialog over the text a reader is trying to read. The verse
         // sheet's Kopiëren row is what it points at.
         if (chapter.copyRestricted) ...[
           const SizedBox(height: 6),
-          Text(
-            copyRestrictedNotice,
-            style: AppTheme.bodyMuted.copyWith(fontSize: 11),
-          ),
+          Text(copyRestrictedNotice, style: AppTheme.small),
         ],
       ],
     );
@@ -941,6 +774,7 @@ class _VerseRow extends ConsumerWidget {
     required this.settings,
     required this.onLongPress,
     this.pulse = false,
+    this.open = false,
   });
 
   final String book;
@@ -955,6 +789,9 @@ class _VerseRow extends ConsumerWidget {
   /// target rather than just where the scroll happened to stop.
   final bool pulse;
 
+  /// Its sheet is open: marked for as long as that lasts.
+  final bool open;
+
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final highlights = ref.watch(highlightIndexProvider);
@@ -965,87 +802,49 @@ class _VerseRow extends ConsumerWidget {
     );
     final hasNote = noteMarkers.contains(verse.number);
 
-    final verseTextStyle = TextStyle(
-      fontFamily: settings.fontFamily.fontName,
-      fontSize: fontSize,
-      height: settings.lineHeight.factor,
-      letterSpacing: settings.letterSpacing.points,
-      color: Theme.of(context).textTheme.bodyLarge?.color,
-    );
-
-    // Margin mark, not inline text: it used to sit inside the running text
-    // right after the verse number, shifting the words after it. A
-    // full-width Stack lets it float top-right of the first line instead,
-    // like marginalia beside the text rather than part of it - the
-    // SizedBox(width: infinity) is what makes that "full width" hold even on
-    // a one-line verse, where Text.rich alone would only be as wide as the
-    // words in it. Still tied to the verse-number setting, as it always was.
-    final showNoteMarker = hasNote && settings.showVerseNumbers;
-    final firstLineHeight = fontSize * settings.lineHeight.factor;
-
-    Widget body = Container(
-      margin: const EdgeInsets.only(bottom: 10),
-      padding: const EdgeInsets.symmetric(vertical: 2, horizontal: 4),
-      decoration: highlight == null
-          ? null
-          : BoxDecoration(
-              color: highlight.fill(Theme.of(context).brightness),
-              borderRadius: BorderRadius.circular(AppTheme.radiusSm),
-            ),
-      child: Stack(
-        clipBehavior: Clip.none,
-        children: [
-          SizedBox(
-            width: double.infinity,
-            child: Text.rich(
-              TextSpan(
-                children: [
-                  if (settings.showVerseNumbers) ...[
-                    TextSpan(
-                      text: '${verse.number}',
-                      style: TextStyle(
-                        fontFamily: AppTheme.sansFontName,
-                        fontSize: fontSize * 0.62,
-                        fontWeight: FontWeight.w600,
-                        color: AppTheme.inkMuted,
-                      ),
-                    ),
-                    const TextSpan(text: ' '),
-                  ],
-                  TextSpan(text: verse.text),
-                ],
-              ),
-              style: verseTextStyle,
-            ),
-          ),
-          if (showNoteMarker)
-            Positioned(
-              top: 0,
-              right: 0,
-              child: SizedBox(
-                height: firstLineHeight,
-                child: Align(
-                  alignment: Alignment.center,
-                  child: Semantics(
-                    button: true,
-                    label: 'Notitie bij dit vers bekijken',
-                    child: GestureDetector(
-                      onTap: onLongPress,
-                      behavior: HitTestBehavior.opaque,
-                      child: Padding(
-                        padding: const EdgeInsets.only(left: 6),
-                        child: Icon(
-                          Icons.edit_note,
-                          size: fontSize * 0.68,
-                          color: AppTheme.teal,
-                        ),
+    Widget body = Padding(
+      padding: const EdgeInsets.fromLTRB(4, 2, 4, 2),
+      child: _VerseText(
+        number: settings.showVerseNumbers ? verse.number : null,
+        text: verse.text,
+        style: TextStyle(
+          fontFamily: settings.fontFamily.fontName,
+          fontSize: fontSize,
+          height: settings.lineHeight.factor,
+          letterSpacing: settings.letterSpacing.points,
+          color: AppTheme.readerInk,
+          // Marked and open at once: the mark stays, a line says which one.
+          decoration: open && highlight != null ? TextDecoration.underline : null,
+          decorationColor: AppTheme.teal,
+          decorationThickness: 2,
+        ),
+        numberColor: highlight == null ? AppTheme.tealStrong : AppTheme.inkSoft,
+        mark: highlight != null
+            ? AppTheme.highlight(highlight.name)
+            : open
+            ? AppTheme.tealTint
+            : null,
+        noteMarker: !hasNote
+            ? null
+            : Semantics(
+                button: true,
+                label: 'Notitie bij dit vers bekijken',
+                child: GestureDetector(
+                  onTap: onLongPress,
+                  behavior: HitTestBehavior.opaque,
+                  child: SizedBox(
+                    width: _VerseText.markerWidth,
+                    child: Align(
+                      alignment: Alignment.centerRight,
+                      child: LucideIcon(
+                        LucideIcons.notebookPen,
+                        size: 16,
+                        color: AppTheme.teal,
                       ),
                     ),
                   ),
                 ),
               ),
-            ),
-        ],
       ),
     );
 
@@ -1072,8 +871,185 @@ class _VerseRow extends ConsumerWidget {
           ? 'Vers ${verse.number}. ${verse.text} Heeft een notitie.'
           : 'Vers ${verse.number}. ${verse.text}',
       button: true,
-      child: InkWell(onLongPress: onLongPress, child: body),
+      child: Padding(
+        padding: const EdgeInsets.only(bottom: 10),
+        child: InkWell(
+          borderRadius: BorderRadius.circular(AppTheme.radiusSm),
+          onTap: onLongPress,
+          onLongPress: onLongPress,
+          child: body,
+        ),
+      ),
     );
+  }
+}
+
+/// The words of one verse: the number, then the text with its [mark] behind it
+/// line by line, and the note marker floating at the right of the first line.
+class _VerseText extends StatelessWidget {
+  const _VerseText({
+    required this.number,
+    required this.text,
+    required this.style,
+    required this.numberColor,
+    required this.mark,
+    required this.noteMarker,
+  });
+
+  static const double markerWidth = 24;
+
+  final int? number;
+  final String text;
+  final TextStyle style;
+  final Color numberColor;
+  final Color? mark;
+  final Widget? noteMarker;
+
+  TextSpan _span(String words) => TextSpan(
+    style: style,
+    children: [
+      if (number != null)
+        TextSpan(
+          text: '$number',
+          style: TextStyle(
+            fontFamily: AppTheme.sansFontName,
+            fontSize: math.max(11, style.fontSize! * 0.66),
+            fontWeight: FontWeight.w700,
+            letterSpacing: 0,
+            color: numberColor,
+            decoration: TextDecoration.none,
+          ),
+        ),
+      // 8px between the number and the words, whatever the text size.
+      if (number != null)
+        const TextSpan(
+          text: ' ',
+          style: TextStyle(
+            fontFamily: AppTheme.sansFontName,
+            fontSize: 11,
+            letterSpacing: 5,
+            decoration: TextDecoration.none,
+          ),
+        ),
+      TextSpan(text: words),
+    ],
+  );
+
+  /// Where the words start in the paragraph.
+  int get _start => number == null ? 0 : '$number '.length;
+
+  Widget _paragraph(BuildContext context, String words) => _LineMarks(
+    color: mark,
+    start: _start,
+    child: RichText(
+      text: _span(words),
+      textScaler: MediaQuery.textScalerOf(context),
+    ),
+  );
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    final marker = noteMarker;
+    if (marker == null) {
+      return SizedBox(width: double.infinity, child: _paragraph(context, text));
+    }
+    return LayoutBuilder(
+      builder: (context, box) {
+        // The first line gives the marker its room, as beside a float: measured
+        // at the narrower width, and broken there.
+        final scaler = MediaQuery.textScalerOf(context);
+        final painter = TextPainter(
+          text: _span(text),
+          textDirection: Directionality.of(context),
+          textScaler: scaler,
+        )..layout(maxWidth: math.max(0, box.maxWidth - markerWidth));
+        final cut =
+            painter.getLineBoundary(const TextPosition(offset: 0)).end - _start;
+        final lineHeight = painter.preferredLineHeight;
+        painter.dispose();
+        final words = cut > 0 && cut < text.length
+            ? '${text.substring(0, cut).trimRight()}\n${text.substring(cut).trimLeft()}'
+            : text;
+        return Stack(
+          children: [
+            SizedBox(width: double.infinity, child: _paragraph(context, words)),
+            Positioned(top: 0, right: 0, height: lineHeight, child: marker),
+          ],
+        );
+      },
+    );
+  }
+}
+
+/// Paints [color] behind the words of its paragraph, one rounded slab per
+/// line, from character [start] on - the way a marker pen covers text.
+class _LineMarks extends SingleChildRenderObjectWidget {
+  const _LineMarks({required this.color, required this.start, required RichText child})
+    : super(child: child);
+
+  final Color? color;
+  final int start;
+
+  @override
+  RenderObject createRenderObject(BuildContext context) => _RenderLineMarks(color, start);
+
+  @override
+  void updateRenderObject(BuildContext context, _RenderLineMarks renderObject) {
+    renderObject
+      ..color = color
+      ..start = start;
+  }
+}
+
+class _RenderLineMarks extends RenderProxyBox {
+  _RenderLineMarks(this._color, this._start);
+
+  Color? _color;
+  set color(Color? value) {
+    if (value == _color) return;
+    _color = value;
+    markNeedsPaint();
+  }
+
+  int _start;
+  set start(int value) {
+    if (value == _start) return;
+    _start = value;
+    markNeedsPaint();
+  }
+
+  @override
+  void paint(PaintingContext context, Offset offset) {
+    final color = _color;
+    final paragraph = child;
+    if (color != null && paragraph is RenderParagraph) {
+      final end = paragraph.text.toPlainText().length;
+      final lines = <Rect>[];
+      for (final box in paragraph.getBoxesForSelection(
+        TextSelection(baseOffset: _start, extentOffset: end),
+      )) {
+        final rect = box.toRect();
+        if (rect.width < 1) continue;
+        if (lines.isNotEmpty && (lines.last.center.dy - rect.center.dy).abs() < 4) {
+          lines.last = lines.last.expandToInclude(rect);
+        } else {
+          lines.add(rect);
+        }
+      }
+      final paint = Paint()..color = color;
+      for (final line in lines) {
+        context.canvas.drawRRect(
+          RRect.fromRectAndRadius(
+            Rect.fromLTRB(line.left - 4, line.top - 2, line.right + 4, line.bottom + 2)
+                .shift(offset),
+            const Radius.circular(5),
+          ),
+          paint,
+        );
+      }
+    }
+    super.paint(context, offset);
   }
 }
 
@@ -1087,11 +1063,13 @@ class _OfflineNotice extends StatelessWidget {
     // feature working, not failing.
     return Row(
       children: [
-        Icon(Icons.cloud_off_outlined, size: 14, color: AppTheme.inkMuted),
+        LucideIcon(LucideIcons.cloudDownload, size: 15, color: AppTheme.inkMuted),
         const SizedBox(width: 8),
-        Text(
-          'Offline gelezen uit je opgeslagen tekst',
-          style: AppTheme.bodyMuted.copyWith(fontSize: 12),
+        Flexible(
+          child: Text(
+            'Offline gelezen uit je opgeslagen tekst',
+            style: AppTheme.small,
+          ),
         ),
       ],
     );
@@ -1106,8 +1084,8 @@ class ReaderChapterError extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     if (error is ContentNotLicensedException) {
-      return const AppEmptyState(
-        icon: Icons.gavel_outlined,
+      return const ReaderEmptyState(
+        size: 128,
         title: 'Niet beschikbaar in de app',
         description:
             'Deze vertaling mag alleen op de website worden aangeboden. '
@@ -1117,114 +1095,89 @@ class ReaderChapterError extends StatelessWidget {
     // Reaching this means the chapter is not on the device either - the
     // repository hands back cached text before it ever throws. So it points at
     // the fix rather than claiming the reader already has something offline.
-    return const AppEmptyState(
-      icon: Icons.wifi_off_outlined,
+    return const ReaderEmptyState(
+      size: 128,
       title: 'Hoofdstuk niet geladen',
       description:
-          'Dit hoofdstuk staat niet op je apparaat. Controleer je verbinding, of bewaar '
-          'boeken vooraf via het downloadicoon bovenaan.',
+          'Dit hoofdstuk staat niet op je apparaat. Controleer je verbinding, of '
+          'bewaar boeken vooraf via het menu bovenaan.',
     );
   }
 }
 
-class _ChapterNav extends ConsumerWidget {
-  const _ChapterNav({required this.chapters, required this.current});
+/// Previous and next chapter: two small arrows over the foot of the text. The
+/// strip between them lets touches through to the verses.
+class _ChapterArrows extends ConsumerWidget {
+  const _ChapterArrows({required this.chapters, required this.current});
 
   final List<int> chapters;
   final int current;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    AppTheme.dependOn(context);
     final index = chapters.indexOf(current);
     final hasPrevious = index > 0;
     final hasNext = index >= 0 && index + 1 < chapters.length;
     final controller = ref.read(readerLocationProvider.notifier);
 
-    // Deliberately not bold: this is a way out of the chapter, not the thing
-    // the screen is for, and at 600 it competed with the text above it.
-    TextStyle label(bool enabled) => AppTheme.caption.copyWith(
-      fontSize: 13,
-      fontWeight: FontWeight.w400,
-      color: enabled ? AppTheme.teal : AppTheme.ruleStrong,
-    );
-
     return Padding(
-      padding: const EdgeInsets.fromLTRB(16, 18, 16, 20),
+      padding: const EdgeInsets.fromLTRB(16, 8, 16, 10),
       child: Row(
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
-          // Flexible on all three: at the largest Dynamic Type setting the two
-          // labels plus the counter are wider than a small phone.
-          Flexible(
-            child: Semantics(
-              button: true,
-              enabled: hasPrevious,
-              child: GestureDetector(
-                behavior: HitTestBehavior.opaque,
-                onTap: hasPrevious
-                    ? () => controller.previousChapter(chapters)
-                    : null,
-                child: Row(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Icon(
-                      Icons.arrow_back,
-                      size: 16,
-                      color: hasPrevious ? AppTheme.teal : AppTheme.ruleStrong,
-                    ),
-                    const SizedBox(width: 7),
-                    Flexible(
-                      child: Text(
-                        'Vorige',
-                        style: label(hasPrevious),
-                        overflow: TextOverflow.ellipsis,
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-            ),
+          _ArrowButton(
+            icon: LucideIcons.arrowLeft,
+            label: 'Vorig hoofdstuk',
+            onTap: hasPrevious ? () => controller.previousChapter(chapters) : null,
           ),
-          Flexible(
-            child: Text(
-              '$current / ${chapters.isEmpty ? '-' : chapters.last}',
-              overflow: TextOverflow.ellipsis,
-              style: AppTheme.caption.copyWith(
-                fontSize: 11,
-                color: AppTheme.inkFaint,
-              ),
-            ),
-          ),
-          Flexible(
-            child: Semantics(
-              button: true,
-              enabled: hasNext,
-              child: GestureDetector(
-                behavior: HitTestBehavior.opaque,
-                onTap: hasNext ? () => controller.nextChapter(chapters) : null,
-                child: Row(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Flexible(
-                      child: Text(
-                        'Volgende',
-                        style: label(hasNext),
-                        overflow: TextOverflow.ellipsis,
-                      ),
-                    ),
-                    const SizedBox(width: 7),
-                    Icon(
-                      Icons.arrow_forward,
-                      size: 16,
-                      color: hasNext ? AppTheme.teal : AppTheme.ruleStrong,
-                    ),
-                  ],
-                ),
-              ),
-            ),
+          _ArrowButton(
+            icon: LucideIcons.arrowRight,
+            label: 'Volgend hoofdstuk',
+            onTap: hasNext ? () => controller.nextChapter(chapters) : null,
           ),
         ],
+      ),
+    );
+  }
+}
+
+class _ArrowButton extends StatelessWidget {
+  const _ArrowButton({required this.icon, required this.label, required this.onTap});
+
+  final String icon;
+  final String label;
+
+  /// Null at the first and the last chapter: nothing to point at, so no arrow.
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    if (onTap == null) return const SizedBox.square(dimension: 40);
+    final radius = BorderRadius.circular(AppTheme.radiusMd);
+    return Tooltip(
+      message: label,
+      child: Semantics(
+        button: true,
+        label: label,
+        excludeSemantics: true,
+        child: PressDown(
+          depth: 2,
+          radius: radius,
+          edge: AppTheme.ruleStrong,
+          onTap: AppHaptics.tap(onTap),
+          child: Container(
+            width: 40,
+            height: 40,
+            alignment: Alignment.center,
+            decoration: BoxDecoration(
+              color: AppTheme.surface,
+              borderRadius: radius,
+              border: Border.all(color: AppTheme.ruleStrong),
+            ),
+            child: LucideIcon(icon, size: 18, color: AppTheme.inkMuted),
+          ),
+        ),
       ),
     );
   }

@@ -75,7 +75,7 @@ class _CommentaryBodyState extends State<CommentaryBody> {
 
     final base = TextStyle(
       fontFamily: widget.settings.fontFamily.fontName,
-      fontSize: widget.settings.fontSize.points * 0.92,
+      fontSize: widget.settings.fontSize.points * 0.88,
       height: widget.settings.lineHeight.factor,
       color: AppTheme.inkSoft,
     );
@@ -190,6 +190,7 @@ class _CommentaryBodyState extends State<CommentaryBody> {
               base.copyWith(
                 fontSize: em * 0.95,
                 fontWeight: FontWeight.w700,
+                color: AppTheme.ink,
                 height: 1.5,
               ),
             ),
@@ -204,6 +205,7 @@ class _CommentaryBodyState extends State<CommentaryBody> {
             base.copyWith(
               fontSize: em * 1.05,
               fontWeight: FontWeight.w700,
+              color: AppTheme.ink,
               height: 1.4,
             ),
           ),
@@ -217,6 +219,7 @@ class _CommentaryBodyState extends State<CommentaryBody> {
             base.copyWith(
               fontSize: em * 0.95,
               fontWeight: FontWeight.w600,
+              color: AppTheme.ink,
               height: 1.4,
             ),
           ),

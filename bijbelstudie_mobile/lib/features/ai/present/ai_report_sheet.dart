@@ -2,7 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/app_button.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../bible/present/reader_kit.dart';
 import '../data/ai_report_repository.dart';
 
 /// "AI-antwoord melden": flag one assistant answer as wrong, offensive or
@@ -21,9 +23,8 @@ Future<void> showAiReportSheet(
 }) async {
   // Captured up front: the sheet's own context is gone by the time it closes.
   final messenger = ScaffoldMessenger.maybeOf(context);
-  final sent = await showModalBottomSheet<bool>(
+  final sent = await showReaderSheet<bool>(
     context: context,
-    isScrollControlled: true,
     builder: (context) => Padding(
       padding: EdgeInsets.only(bottom: MediaQuery.viewInsetsOf(context).bottom),
       child: AiReportForm(
@@ -107,24 +108,22 @@ class _AiReportFormState extends ConsumerState<AiReportForm> {
 
   @override
   Widget build(BuildContext context) {
-    final scheme = Theme.of(context).colorScheme;
-
+    AppTheme.dependOn(context);
     return SafeArea(
+      top: false,
       child: SingleChildScrollView(
-        padding: const EdgeInsets.all(20),
+        padding: const EdgeInsets.fromLTRB(20, 0, 20, 24),
         child: Column(
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text(
-              'AI-antwoord melden',
-              style: AppTheme.displayTitle.copyWith(color: scheme.onSurface),
-            ),
+            const ReaderSheetGrab(),
+            Text('AI-antwoord melden', style: AppTheme.h2),
             const SizedBox(height: 4),
             Text(
               'Wat is er mis met dit antwoord? '
               'We gebruiken meldingen om de assistent te verbeteren.',
-              style: AppTheme.bodyMuted,
+              style: AppTheme.body,
             ),
             const SizedBox(height: 16),
             Wrap(
@@ -132,21 +131,16 @@ class _AiReportFormState extends ConsumerState<AiReportForm> {
               runSpacing: 8,
               children: [
                 for (final entry in aiReportReasons.entries)
-                  ChoiceChip(
-                    label: Text(entry.value),
+                  AppFilterPill(
+                    label: entry.value,
                     selected: _reason == entry.key,
-                    labelStyle: AppTheme.caption.copyWith(
-                      fontWeight: FontWeight.w600,
-                      color: _reason == entry.key
-                          ? Colors.white
-                          : scheme.onSurface,
-                    ),
-                    onSelected: _sending
-                        ? null
-                        : (_) => setState(() {
-                            _reason = entry.key;
-                            _error = null;
-                          }),
+                    onTap: () {
+                      if (_sending) return;
+                      setState(() {
+                        _reason = entry.key;
+                        _error = null;
+                      });
+                    },
                   ),
               ],
             ),
@@ -166,13 +160,14 @@ class _AiReportFormState extends ConsumerState<AiReportForm> {
               const SizedBox(height: 4),
               Text(
                 _error!,
-                style: AppTheme.caption.copyWith(color: AppTheme.destructive),
+                style: AppTheme.meta.copyWith(color: AppTheme.danger),
               ),
             ],
             const SizedBox(height: 12),
-            SiteButton(
+            AppButton(
               label: 'Versturen',
               loading: _sending,
+              kind: _reason == null ? AppButtonKind.off : AppButtonKind.primary,
               onPressed: _sending || _reason == null ? null : _send,
             ),
           ],

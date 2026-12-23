@@ -6,8 +6,9 @@ import '../../../core/ui/app_widgets.dart';
 import '../../../core/ui/skeleton.dart';
 import '../../bible/domain/bible_models.dart';
 import '../../bible/present/bible_providers.dart';
+import '../../bible/present/reader_kit.dart';
+import '../../learn/present/path_art/path_art_view.dart';
 import '../../premium/present/upgrade_prompt.dart';
-import 'commentary_pane.dart' show OriginalVerseBlock;
 
 /// "Grondtekst" for one verse, from the verse action sheet: the STEPBible
 /// Hebrew/Greek of that verse alone, word by word.
@@ -25,16 +26,9 @@ Future<void> showOriginalVerseSheet({
   required ChapterContent chapter,
   required Verse verse,
 }) {
-  return showModalBottomSheet<void>(
+  return showReaderSheet<void>(
     context: context,
-    isScrollControlled: true,
     useSafeArea: true,
-    backgroundColor: Theme.of(context).cardColor,
-    shape: const RoundedRectangleBorder(
-      borderRadius: BorderRadius.vertical(
-        top: Radius.circular(AppTheme.radiusLg),
-      ),
-    ),
     builder: (_) => _OriginalVerseSheet(chapter: chapter, verse: verse),
   );
 }
@@ -56,36 +50,29 @@ class _OriginalVerseSheet extends ConsumerWidget {
 
     return DraggableScrollableSheet(
       expand: false,
-      initialChildSize: 0.5,
+      initialChildSize: 0.56,
       minChildSize: 0.35,
       maxChildSize: 0.95,
       builder: (context, controller) => Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Padding(
-            padding: const EdgeInsets.fromLTRB(20, 16, 20, 12),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                const Eyebrow('Grondtekst'),
-                const SizedBox(height: 6),
-                Text(
-                  '${chapter.book} ${chapter.chapter}:${verse.number}',
-                  style: Theme.of(context).textTheme.titleMedium,
-                  overflow: TextOverflow.ellipsis,
-                ),
-              ],
-            ),
-          ),
-          const RuleLine(),
+          const ReaderSheetHeader(title: 'Grondtekst'),
           Expanded(
             child: ListView(
               controller: controller,
-              padding: const EdgeInsets.fromLTRB(20, 16, 20, 32),
-              children: async.when(
-                loading: () => const [SkeletonText(lines: 4, lineHeight: 14)],
-                error: (_, __) => const [_Unavailable()],
-                data: (original) => _body(original),
-              ),
+              padding: const EdgeInsets.fromLTRB(20, 0, 20, 32),
+              children: [
+                Text(
+                  '${chapter.book} ${chapter.chapter}:${verse.number}',
+                  style: AppTheme.h3.copyWith(color: AppTheme.tealStrong),
+                ),
+                const SizedBox(height: 14),
+                ...async.when(
+                  loading: () => const [SkeletonText(lines: 4, lineHeight: 14)],
+                  error: (_, __) => const [_Unavailable()],
+                  data: _body,
+                ),
+              ],
             ),
           ),
         ],
@@ -99,15 +86,79 @@ class _OriginalVerseSheet extends ConsumerWidget {
       return [original.locked ? const _Paywall() : const _Unavailable()];
     }
     return [
-      OriginalVerseBlock(verse: match.first),
+      _WordCards(verse: match.first),
+      const SizedBox(height: 18),
       const RuleLine(),
       const SizedBox(height: 12),
       // CC BY 4.0: the attribution goes wherever the words are shown.
-      Text(
-        original.attribution,
-        style: AppTheme.bodyMuted.copyWith(fontSize: 11),
-      ),
+      Text(original.attribution, style: AppTheme.small),
     ];
+  }
+}
+
+/// The words of the verse as small cards, in the order they are read.
+class _WordCards extends StatelessWidget {
+  const _WordCards({required this.verse});
+
+  final OriginalVerse verse;
+
+  static final _hebrew = RegExp('[\u0590-\u05FF]');
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    TextDirection of(String word) =>
+        _hebrew.hasMatch(word) ? TextDirection.rtl : TextDirection.ltr;
+    return SizedBox(
+      width: double.infinity,
+      child: Wrap(
+        textDirection: of(verse.words.map((w) => w.original).join()),
+        spacing: 8,
+        runSpacing: 8,
+        children: [
+          for (final word in verse.words)
+            Semantics(
+              label:
+                  '${word.transliteration}, ${word.gloss}, Strong ${word.strongs}',
+              child: Container(
+                padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 8),
+                decoration: BoxDecoration(
+                  color: AppTheme.sunken,
+                  borderRadius: BorderRadius.circular(AppTheme.radiusMd),
+                  border: Border.all(color: AppTheme.rule),
+                ),
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Text(
+                      word.original,
+                      textDirection: of(word.original),
+                      textAlign: TextAlign.center,
+                      style: TextStyle(fontSize: 21, height: 1.5, color: AppTheme.ink),
+                    ),
+                    Text(
+                      word.transliteration,
+                      textAlign: TextAlign.center,
+                      style: AppTheme.small.copyWith(fontStyle: FontStyle.italic),
+                    ),
+                    if (word.gloss.isNotEmpty)
+                      Text(
+                        word.gloss,
+                        textAlign: TextAlign.center,
+                        style: AppTheme.meta.copyWith(
+                          color: AppTheme.ink,
+                          fontWeight: FontWeight.w600,
+                        ),
+                      ),
+                    if (word.strongs.isNotEmpty)
+                      Text(word.strongs, style: AppTheme.small),
+                  ],
+                ),
+              ),
+            ),
+        ],
+      ),
+    );
   }
 }
 
@@ -116,11 +167,17 @@ class _Unavailable extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const AppEmptyState(
-      icon: Icons.translate_outlined,
-      title: 'Geen grondtekst',
-      description:
+    AppTheme.dependOn(context);
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text('Geen grondtekst', style: AppTheme.h3),
+        const SizedBox(height: 4),
+        Text(
           'De Hebreeuwse/Griekse tekst is voor dit vers niet beschikbaar.',
+          style: AppTheme.body,
+        ),
+      ],
     );
   }
 }
@@ -130,13 +187,19 @@ class _Paywall extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const UpgradePrompt(
-      surface: 'original_text',
-      title: 'Bekijk de grondtekst van dit vers',
-      body:
-          'Met Pro open je elk vers woord voor woord in de originele grondtekst, '
-          'in het Hebreeuws en Grieks, met uitspraak en betekenis.',
-      cta: 'Ontgrendel met Pro',
+    return const Column(
+      children: [
+        ArtPicture('letter', size: 112),
+        SizedBox(height: 10),
+        UpgradePrompt(
+          surface: 'original_text',
+          title: 'Bekijk de grondtekst van dit vers',
+          body:
+              'Met Pro open je elk vers woord voor woord in de originele grondtekst, '
+              'in het Hebreeuws en Grieks, met uitspraak en betekenis.',
+          cta: 'Ontgrendel met Pro',
+        ),
+      ],
     );
   }
 }
