@@ -178,6 +178,34 @@ class BibleBooks {
     if (trimmed.isEmpty || _canonical.contains(trimmed)) return trimmed;
     return _spellingAliases[trimmed] ?? _englishToDutch[trimmed] ?? trimmed;
   }
+
+  /// The entry of [books] (one translation's own book names) that [name] means,
+  /// whatever spelling either side uses: "1 Korinthe" is "1 Corinthiërs" in the
+  /// Statenvertaling, a quiz reference may say "Marcus" or "Psalm". Null when
+  /// nothing matches. Mirrors `resolveBookInList` on the website.
+  static String? resolveInList(String name, List<String> books) {
+    if (books.contains(name)) return name;
+    final target = _matchKey(name);
+    for (final book in books) {
+      if (_matchKey(book) == target) return book;
+    }
+    return null;
+  }
+
+  /// Canonical spelling without case, accents, dots or spaces.
+  static String _matchKey(String name) {
+    String fold(String value) => value
+        .toLowerCase()
+        .replaceAll(RegExp(r'\(.*\)'), '')
+        .replaceAll(RegExp('[ëéè]'), 'e')
+        .replaceAll(RegExp('[ïí]'), 'i')
+        .replaceAll(RegExp(r'[\s.]'), '');
+    final folded = fold(toCanonical(name));
+    for (final entry in [..._spellingAliases.entries, ..._englishToDutch.entries]) {
+      if (fold(entry.key) == folded) return fold(entry.value);
+    }
+    return folded;
+  }
 }
 
 /// One band of the canon in the "alle studies per bijbelboek" overview.

@@ -14,6 +14,7 @@ import '../../../../core/theme/app_theme.dart';
 import '../../../../core/ui/app_widgets.dart';
 import '../../../../core/ui/skeleton.dart';
 import '../../../ai/present/ai_assistant_pane.dart';
+import '../../../leerpad/present/stop_lesson_sheet.dart';
 import '../../../dashboard/data/dashboard_repository.dart';
 import '../../../dashboard/present/dashboard_providers.dart';
 import '../../../profile/present/reward_celebration.dart';
@@ -406,26 +407,12 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
     final mustConfirm = lesson != null && cursor != null && !cursor.isFinished;
 
     if (mustConfirm) {
-      final leave = await showDialog<bool>(
-        context: context,
-        builder: (dialogContext) => AlertDialog(
-          title: const Text('Les verlaten?'),
-          content: const Text(
-            'Je voortgang is bewaard. Je kunt later verder waar je nu bent.',
-          ),
-          actions: [
-            TextButton(
-              onPressed: () => Navigator.of(dialogContext).pop(false),
-              child: const Text('Blijf hier'),
-            ),
-            TextButton(
-              onPressed: () => Navigator.of(dialogContext).pop(true),
-              child: const Text('Verlaat les'),
-            ),
-          ],
-        ),
+      final leave = await showStopLessonSheet(
+        context,
+        title: 'Les verlaten?',
+        body: 'Je voortgang is bewaard. Je kunt later verder waar je nu bent.',
       );
-      if (leave != true) return;
+      if (!leave) return;
     }
 
     if (!mounted) return;

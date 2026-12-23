@@ -6,10 +6,12 @@ import '../../../core/sound/app_sound.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
 import '../../../core/ui/lucide_icon.dart';
+import '../../bible/domain/verse_reference.dart';
 import '../../bible/present/bible_providers.dart';
 import '../../bible/present/read_screen.dart';
 import '../data/learn_models.dart';
 import '../data/learn_repository.dart';
+import '../../feedback/present/question_report.dart';
 import 'answer_feedback.dart';
 import 'energy_screen.dart';
 import 'learn_ui.dart';
@@ -723,9 +725,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
       feedback.explanation,
       feedback.reference,
     ].whereType<String>().where((s) => s.isNotEmpty).join(' - ');
-    final match = RegExp(
-      r'^(.+?)\s(\d+)(?::(\d+))?',
-    ).firstMatch(feedback.reference ?? '');
+    final passage = VerseReference.parse(feedback.reference);
     // An order question shows its answer in the list itself.
     final right = ex.type == 'order'
         ? null
@@ -740,19 +740,19 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
       combo: _combo,
       rightAnswer: right,
       explanation: text,
-      link: feedback.correct || match == null
+      link: feedback.correct || passage == null
           ? null
           : TextButton.icon(
               style: TextButton.styleFrom(padding: EdgeInsets.zero),
               onPressed: () {
                 ref
                     .read(pendingVerseAnchorProvider.notifier)
-                    .set(int.tryParse(match.group(3) ?? '') ?? 1);
+                    .set(passage.verse ?? 1);
                 ref
                     .read(readerLocationProvider.notifier)
                     .openChapter(
-                      book: match.group(1)!,
-                      chapter: int.parse(match.group(2)!),
+                      book: passage.book,
+                      chapter: passage.chapter,
                     );
                 context.go('/read');
               },
@@ -765,11 +765,70 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
             ),
       note: feedback.correct || session.kind == 'test'
           ? null
+          // A requeued one comes back in this round: nothing to announce.
           : _requeues(session) && !turn.retry
-          ? 'Deze vraag komt straks terug.'
+          ? null
           : 'Deze vraag komt morgen terug.',
+      report: _report(session, turn, feedback),
       buttonLabel: 'Doorgaan',
       onNext: _busy ? null : _next,
+    );
+  }
+
+  QuestionReport _report(
+    LearnSession session,
+    _Turn turn,
+    LearnFeedback feedback,
+  ) {
+    final ex = turn.exercise;
+    String? textOf(String? id) =>
+        ex.options.where((o) => o.id == id).firstOrNull?.text;
+    final total = session.exercises.length;
+    final firstLeft = _queue.skip(_position + 1).where((t) => !t.retry).length;
+    final number = (total - firstLeft).clamp(1, total);
+    final study = ref.exists(learnStateProvider)
+        ? ref.read(learnStateProvider).value?.study
+        : null;
+    final title = study != null && study.id == widget.studyId
+        ? ' (${study.title})'
+        : '';
+    final kind = switch (session.kind) {
+      'lesson' => 'Lesquiz',
+      'practice' => 'Oefenronde',
+      'test' => 'Tussentoets',
+      'review' => 'Herhaling',
+      final other => other,
+    };
+    final reference = widget.reference == null
+        ? ''
+        : '${session.kind == 'test' ? 'deel' : 'dag'} ${widget.reference}';
+    final ordered = ex.type == 'order';
+    return QuestionReport(
+      page: [
+        'app',
+        kind,
+        if (widget.studyId != null) widget.studyId!,
+        if (reference.isNotEmpty) reference,
+        'vraag $number/$total',
+      ].join(' - '),
+      location: [
+        if (widget.studyId != null) 'Studie: ${widget.studyId}$title',
+        'Onderdeel: $kind${reference.isEmpty ? '' : ', $reference'}',
+        'Vraag: $number van $total${turn.retry ? ' (tweede poging)' : ''}',
+        'Vraag-id: ${ex.id}',
+      ],
+      question: [ex.prompt, ex.statement].where((s) => s.isNotEmpty).join(' - '),
+      options: [for (final o in ex.options) o.text],
+      correct: feedback.answer
+          .map((id) => textOf(id) ?? id)
+          .join(ordered ? ' > ' : ', '),
+      picked: ordered
+          ? _order.map((o) => o.text).join(' > ')
+          : textOf(_choice),
+      explanation: [
+        feedback.explanation,
+        feedback.reference,
+      ].whereType<String>().where((s) => s.isNotEmpty).join(' - '),
     );
   }
 

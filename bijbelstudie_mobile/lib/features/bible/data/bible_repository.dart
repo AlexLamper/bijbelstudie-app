@@ -73,11 +73,11 @@ class BibleRepository {
   /// cached list is the truthful one here: every number in it opens.
   Future<List<int>> getChapters(String versionId, String book) async {
     try {
-      final response = await _apiClient.dio.get(
-        '/bibles/$versionId/${Uri.encodeComponent(book)}/chapters',
-      );
-      final data = response.data as Map<String, dynamic>;
-      return (data['chapters'] as List<dynamic>).map((e) => (e as num).toInt()).toList();
+      final chapters = await _requestChapters(versionId, book);
+      if (chapters.isNotEmpty) return chapters;
+      // An empty list is also what an unknown spelling of the book gets.
+      final own = await _translationBookName(versionId, book);
+      return own == null ? chapters : await _requestChapters(versionId, own);
     } on DioException catch (e) {
       final cached = await _cache?.cachedChaptersForBook(
         kind: _kind,
@@ -86,6 +86,27 @@ class BibleRepository {
       );
       if (cached != null && cached.isNotEmpty) return cached;
       throw _mapError(e, versionId);
+    }
+  }
+
+  Future<List<int>> _requestChapters(String versionId, String book) async {
+    final response = await _apiClient.dio.get(
+      '/bibles/$versionId/${Uri.encodeComponent(book)}/chapters',
+    );
+    final data = response.data as Map<String, dynamic>;
+    return (data['chapters'] as List<dynamic>).map((e) => (e as num).toInt()).toList();
+  }
+
+  /// What [versionId] itself calls [book], when that is another spelling.
+  ///
+  /// The server looks a book up under the translation's own name, while study
+  /// and quiz references use whatever their author wrote.
+  Future<String?> _translationBookName(String versionId, String book) async {
+    try {
+      final own = BibleBooks.resolveInList(book, await getBooks(versionId));
+      return own == book ? null : own;
+    } catch (_) {
+      return null;
     }
   }
 
@@ -103,14 +124,23 @@ class BibleRepository {
     return [...known, ...rest];
   }
 
-  Future<ChapterContent> getChapter(String versionId, String book, int chapter) {
-    return _fetchChapter(
+  Future<ChapterContent> getChapter(String versionId, String book, int chapter) async {
+    Future<ChapterContent> fetch(String name) => _fetchChapter(
       kind: _kind,
-      path: '/bibles/$versionId/${Uri.encodeComponent(book)}/$chapter',
+      path: '/bibles/$versionId/${Uri.encodeComponent(name)}/$chapter',
       sourceId: versionId,
-      book: book,
+      book: name,
       chapter: chapter,
     );
+
+    try {
+      return await fetch(book);
+    } on DioException catch (e) {
+      if (e.response?.statusCode != 404) rethrow;
+      final own = await _translationBookName(versionId, book);
+      if (own == null) rethrow;
+      return fetch(own);
+    }
   }
 
   Future<OriginalChapter> getOriginal(String book, int chapter) async {

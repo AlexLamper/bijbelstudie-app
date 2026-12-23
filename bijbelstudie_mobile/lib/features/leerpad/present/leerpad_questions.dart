@@ -163,11 +163,15 @@ class ChoiceView extends StatefulWidget {
     required this.step,
     required this.locked,
     required this.onChecked,
+    this.onPicked,
   });
 
   final ChoiceStep step;
   final bool locked;
   final ValueChanged<bool> onChecked;
+
+  /// The reader's answer in words, for a report about the question.
+  final ValueChanged<String>? onPicked;
 
   @override
   State<ChoiceView> createState() => _ChoiceViewState();
@@ -186,6 +190,7 @@ class _ChoiceViewState extends State<ChoiceView> {
 
   void _check() {
     final ok = _picked == widget.step.answer;
+    widget.onPicked?.call(widget.step.options[_picked!]);
     widget.onChecked(ok);
   }
 
@@ -284,11 +289,15 @@ class OrderView extends StatefulWidget {
     required this.step,
     required this.locked,
     required this.onChecked,
+    this.onPicked,
   });
 
   final OrderStep step;
   final bool locked;
   final ValueChanged<bool> onChecked;
+
+  /// The reader's answer in words, for a report about the question.
+  final ValueChanged<String>? onPicked;
 
   @override
   State<OrderView> createState() => _OrderViewState();
@@ -314,6 +323,9 @@ class _OrderViewState extends State<OrderView> {
     final ok = Iterable<int>.generate(
       _placed.length,
     ).every((i) => widget.step.items[_placed[i]] == widget.step.items[i]);
+    widget.onPicked?.call(
+      _placed.map((i) => widget.step.items[i]).join(' > '),
+    );
     widget.onChecked(ok);
   }
 
@@ -504,11 +516,15 @@ class MatchView extends StatefulWidget {
     required this.step,
     required this.locked,
     required this.onChecked,
+    this.onPicked,
   });
 
   final MatchStep step;
   final bool locked;
   final ValueChanged<bool> onChecked;
+
+  /// The reader's answer in words, for a report about the question.
+  final ValueChanged<String>? onPicked;
 
   @override
   State<MatchView> createState() => _MatchViewState();
@@ -612,6 +628,14 @@ class _MatchViewState extends State<MatchView> with TickerProviderStateMixin {
 
   void _check() {
     final ok = _links.keys.every(_linkRight);
+    widget.onPicked?.call(
+      _links.entries
+          .map(
+            (e) =>
+                '${widget.step.pairs[e.key].$1} = ${widget.step.pairs[e.value].$2}',
+          )
+          .join('; '),
+    );
     if (MediaQuery.disableAnimationsOf(context)) {
       _answers.value = 1;
     } else {
