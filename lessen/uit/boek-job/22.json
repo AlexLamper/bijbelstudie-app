@@ -7,7 +7,7 @@
    "t": "info",
    "stage": "Context",
    "title": "De derde ronde begint",
-   "body": "Elifaz spreekt voor de derde keer. Eerder was hij nog voorzichtig. Nu noemt hij harde beschuldigingen.",
+   "body": "Elifaz spreekt voor de derde keer. In zijn eerste toespraak was hij nog voorzichtig. Nu noemt hij harde beschuldigingen.",
    "facts": [
     {
      "icon": "people",
@@ -146,7 +146,7 @@
    "t": "order",
    "stage": "Gedachtegang",
    "id": "boek-job_22_volgorde",
-   "q": "Zet de stappen van Elifaz in de goede volgorde",
+   "q": "Hoe loopt de toespraak van Elifaz?",
    "items": [
     "Hij vraagt wat God aan een mens heeft",
     "Hij noemt allerlei misdaden van Job",

@@ -88,7 +88,7 @@
       },
       {
        "k": "text",
-       "text": "Op de berg Sinaï gaf Hij goede wetten. Onderweg gaf Hij brood uit de hemel en water uit de rots."
+       "text": "Op de berg Sinaï gaf Hij goede wetten. Onderweg wees een zuil van vuur 's nachts de weg. Hij gaf brood uit de hemel en water uit de rots."
       },
       {
        "k": "ask",
@@ -212,7 +212,7 @@
   {
    "t": "read",
    "stage": "Lezen",
-   "wise": "Let op de wisseling tussen 'Gij' of 'U' en 'zij'. Wat doet God telkens, en wat doet het volk?",
+   "wise": "Let op de wisseling tussen wat over God en wat over het volk wordt gezegd. Wat doet God telkens, en wat doet het volk?",
    "passages": [
     {
      "chapter": 9,
@@ -321,7 +321,7 @@
    "t": "info",
    "stage": "Verdieping",
    "title": "Brood uit de hemel",
-   "body": "Het gebed noemt het brood dat God uit de hemel gaf. Jezus komt daar later op terug. Hij noemt zichzelf het Brood des levens, dat van de Vader komt.",
+   "body": "Het gebed noemt het brood dat God uit de hemel gaf. Veel later beginnen mensen tegen Jezus over dat brood. Hij zegt dat zijn Vader het ware brood uit de hemel geeft, en noemt zichzelf het Brood des levens.",
    "passages": [
     {
      "book": "Johannes",

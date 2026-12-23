@@ -108,7 +108,7 @@
       },
       {
        "k": "text",
-       "text": "Door Zijn kracht overwint Hij de woeste zee. Door Zijn Geest wordt de hemel mooi, en Zijn hand treft of vormt de snelle slang."
+       "text": "Door Zijn kracht overwint Hij de woeste zee. Door Zijn Geest wordt de hemel mooi, Ook de snelle slang valt niet buiten Zijn macht."
       },
       {
        "k": "ask",
@@ -154,7 +154,7 @@
    "t": "order",
    "stage": "Gedachtegang",
    "id": "boek-job_26_volgorde",
-   "q": "Zet de stappen van Job in de goede volgorde",
+   "q": "Volg de weg die Job in zijn woorden aflegt",
    "items": [
     "Spot over de hulp van Bildad",
     "God ziet tot in het dodenrijk",
@@ -221,20 +221,20 @@
   {
    "t": "mc",
    "stage": "Begrip",
-   "id": "boek-job_26_spot2",
+   "id": "boek-job_26_dodenrijk",
    "kind": "Meerkeuze",
-   "q": "Wat doet Job aan het begin van zijn antwoord?",
+   "q": "Waarom noemt Job ook het dodenrijk?",
    "options": [
-    "Hij bedankt Bildad voor zijn goede hulp",
-    "Hij spot met de hulp die Bildad gaf",
-    "Hij vraagt Bildad om nog meer raad"
+    "Ook daar is niets voor God verborgen",
+    "Daar houdt de macht van God op",
+    "Daar wil hij zelf het liefst blijven"
    ],
-   "answer": 1,
-   "exp": "Job zegt iets moois over Bildads hulp en bedoelt het omgekeerde.",
+   "answer": 0,
+   "exp": "Zelfs de diepste plek ligt open voor God.",
    "passage": {
     "chapter": 26,
-    "from": 2,
-    "to": 4
+    "from": 5,
+    "to": 6
    }
   },
   {
@@ -251,22 +251,22 @@
      "houden water vast"
     ],
     [
-     "Het dodenrijk",
-     "ligt open voor God"
+     "De woeste zee",
+     "wordt door Gods kracht bedwongen"
     ]
    ],
-   "exp": "Zie vers 7, vers 8 en vers 6.",
+   "exp": "Zie vers 7, vers 8 en vers 12.",
    "passage": {
     "chapter": 26,
-    "from": 6,
-    "to": 8
+    "from": 7,
+    "to": 12
    }
   },
   {
    "t": "info",
    "stage": "Verdieping",
    "title": "Het monster in de zee",
-   "body": "In oude dichtertaal staan een woeste zee en een slang vaak voor chaos: krachten die alles bedreigen. Sommige vertalingen noemen hier de naam Rahab, een zeemonster. Job zegt: zelfs die chaos kan niet tegen God op."
+   "body": "In oude dichtertaal staan een woeste zee en een slang vaak voor chaos: krachten die alles bedreigen. Sommige vertalingen noemen hier de naam Rahab, een zeemonster (niet de vrouw uit Jericho). Job zegt: zelfs die chaos kan niet tegen God op."
   },
   {
    "t": "reflect",

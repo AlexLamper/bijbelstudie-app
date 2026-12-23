@@ -143,7 +143,7 @@
       },
       {
        "k": "text",
-       "text": "Nehemia is woedend. Hij vervloekt hen, slaat sommigen en laat hen zweren dat het niet meer gebeurt. Hij wijst op koning Salomo, die door vreemde vrouwen ging zondigen."
+       "text": "Nehemia is woedend. Hij vervloekt hen, slaat sommigen, trekt hun haren uit en laat hen zweren dat het niet meer gebeurt. Hij wijst op koning Salomo, die door vrouwen uit andere volken ging zondigen."
       },
       {
        "k": "text",
@@ -279,13 +279,27 @@
    "t": "info",
    "stage": "Verdieping",
    "title": "Wat er met Salomo gebeurde",
-   "body": "Koningen vertelt dat de vrouwen van Salomo zijn hart naar andere goden trokken. Daarom kijkt Nehemia met zoveel zorg naar deze huwelijken. Zijn harde optreden wordt verteld, niet als opdracht aan de lezer gegeven.",
+   "body": "In 1 Koningen staat dat de vrouwen van Salomo zijn hart naar andere goden trokken. Daar is Nehemia bang voor. Zijn harde optreden wordt verteld zoals het was. Het is geen opdracht aan de lezer.",
    "passages": [
     {
      "book": "1 Koningen",
      "chapter": 11,
      "from": 1,
      "to": 6
+    }
+   ]
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Geloof, niet afkomst",
+   "body": "Veel uitleggers wijzen erop dat het om trouw aan God gaat, niet om afkomst. Ruth kwam uit Moab, maar koos voor de God van Israël. Zij hoorde erbij en werd een voormoeder van koning David.",
+   "passages": [
+    {
+     "book": "Ruth",
+     "chapter": 1,
+     "from": 16,
+     "to": 17
     }
    ]
   },

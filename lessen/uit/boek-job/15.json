@@ -7,7 +7,7 @@
    "t": "info",
    "stage": "Context",
    "title": "De tweede ronde begint",
-   "body": "De drie vrienden hebben elk een keer gesproken. Nu komt Elifaz opnieuw. Hij is feller dan eerst. Ook dit is de mening van een vriend: God keurt die later af (Job 42:7).",
+   "body": "De drie vrienden hebben elk een keer gesproken. Nu komt Elifaz opnieuw. Hij is feller dan eerst. Ook dit is de mening van een vriend, niet die van de verteller.",
    "facts": [
     {
      "icon": "people",
@@ -70,8 +70,8 @@
        "q": "Waar ziet Elifaz volgens hemzelf het bewijs van Jobs schuld?",
        "options": [
         "In Jobs eigen woorden",
-        "In een brief van een buurman",
-        "In wat Jobs kinderen vertelden"
+        "In wat de buren over hem vertellen",
+        "In de manier waarop Job rijk werd"
        ],
        "answer": 0,
        "reply": "Elifaz luistert niet naar de pijn achter de woorden. Hij gebruikt ze als bewijs."
@@ -87,7 +87,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Elifaz vraagt spottend: was jij de eerste mens? Heb jij meegeluisterd toen God plannen maakte? Bij de vrienden staan ook oude, grijze mannen."
+       "text": "Elifaz vraagt spottend: was jij de eerste mens? Heb jij meegeluisterd toen God plannen maakte? Aan de kant van de vrienden staan ook oude, grijze mannen."
       },
       {
        "k": "text",
@@ -247,7 +247,7 @@
   {
    "t": "reflect",
    "stage": "Verdieping",
-   "q": "Wanneer een gesprek steeds feller wordt, wat kan jou helpen om toch te blijven luisteren?"
+   "q": "Ken jij een uitspraak die vaak klopt, maar die iemand pijn kan doen als je haar op zijn situatie plakt?"
   }
  ]
 }

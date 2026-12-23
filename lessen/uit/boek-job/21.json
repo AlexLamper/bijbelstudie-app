@@ -63,7 +63,7 @@
       },
       {
        "k": "text",
-       "text": "Zijn klacht gaat niet alleen over mensen. Wat hij gaat zeggen is zo moeilijk, dat hij er zelf van huivert."
+       "text": "Zijn klacht is niet tegen mensen gericht. Wat hij gaat zeggen is zo moeilijk, dat hij er zelf van huivert."
       }
      ]
     },
@@ -146,7 +146,7 @@
    "t": "order",
    "stage": "Gedachtegang",
    "id": "boek-job_21_volgorde",
-   "q": "Zet de stappen van Job in de goede volgorde",
+   "q": "In welke volgorde bouwt Job zijn antwoord op?",
    "items": [
     "Hij vraagt om te luisteren",
     "Hij beschrijft de voorspoed van slechte mensen",
@@ -212,20 +212,20 @@
   {
    "t": "mc",
    "stage": "Begrip",
-   "id": "boek-job_21_vraag2",
+   "id": "boek-job_21_kinderen",
    "kind": "Meerkeuze",
-   "q": "Wat begrijpt Job niet?",
+   "q": "Waarom is straf die pas de kinderen treft voor Job niet genoeg?",
    "options": [
-    "Waarom zijn vrienden zo ver weg wonen",
-    "Waarom mensen muziek maken bij een feest",
-    "Waarom het mensen die God afwijzen goed kan gaan"
+    "De kinderen zijn dan al ver weg",
+    "De schuldige merkt er zelf niets van",
+    "De vrienden hebben er niet over gesproken"
    ],
-   "answer": 2,
-   "exp": "Job ziet voorspoed bij mensen die niets van God willen weten.",
+   "answer": 1,
+   "exp": "Job vindt dat de schuldige zelf zijn straf zou moeten zien.",
    "passage": {
     "chapter": 21,
-    "from": 7,
-    "to": 15
+    "from": 19,
+    "to": 21
    }
   },
   {

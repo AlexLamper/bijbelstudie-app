@@ -8,7 +8,7 @@
 {"k":"text","text":"Ze zweren dat ze zullen leven volgens de wet die God door Mozes gaf."},
 {"k":"ask","q":"Wie doen er mee aan de belofte?","options":["Alleen de priesters en de Levieten","De leiders en ook de rest van het volk"],"answer":1,"reply":"De belofte is niet alleen iets van de leiders. Hele gezinnen sluiten zich aan."}]},
 {"title":"Huwelijk, handel en rust","ref":"Nehemia 10:30-31","icon":"calendar","place":null,"visual":"none","beats":[
-{"k":"text","text":"De eerste afspraak gaat over huwelijken. Ze geven hun kinderen niet ten huwelijk aan de volken in het land, die andere goden dienen."},
+{"k":"text","text":"De eerste afspraak gaat over huwelijken. Ze geven hun kinderen niet ten huwelijk aan de volken in het land. Het gaat om trouw aan God: die volken dienen andere goden."},
 {"k":"text","text":"Op de sabbat, de rustdag, kopen ze niets van handelaars, ook geen graan."},
 {"k":"text","text":"Elk zevende jaar laten ze het land rusten en eisen ze hun leningen niet op."}]},
 {"title":"Zorg voor de tempel","ref":"Nehemia 10:32-34","icon":"house","place":null,"visual":"none","beats":[
@@ -16,7 +16,7 @@
 {"k":"text","text":"Op het altaar moet vuur branden. Daarom loten ze wie wanneer het hout brengt."},
 {"k":"ask","q":"Waarom wordt er geloot over het brengen van hout?","options":["Om te verdelen wie wanneer voor het altaar zorgt","Om te kiezen wie de nieuwe priester wordt"],"answer":0,"reply":"Zo krijgt ieder zijn beurt en komt het werk niet op een paar mensen neer."}]},
 {"title":"Het eerste is voor God","ref":"Nehemia 10:35-39","icon":"grain","place":null,"visual":"none","beats":[
-{"k":"text","text":"Van het land en de bomen brengen ze de eerste opbrengst naar de tempel. Ook het eerstgeboren kind en dier horen bij God."},
+{"k":"text","text":"Van het land en de bomen brengen ze de eerste opbrengst naar de tempel. Ook de eerste zoon en het eerstgeboren dier horen bij God."},
 {"k":"text","text":"Een tiende deel van de oogst is voor de Levieten. Zij brengen daarvan weer een tiende naar de voorraadkamers van de tempel."},
 {"k":"text","text":"Het slot van de belofte is kort: we zullen het huis van onze God niet in de steek laten."}]}]},
 {"t":"order","stage":"Verhaallijn","id":"boek-nehemia_10_volgorde","q":"In welke volgorde komt dit in het hoofdstuk voor?","items":["De namen van wie verzegelen","De belofte om Gods wet te doen","Afspraken over huwelijk en sabbat","Gaven voor de tempel en de Levieten"],"exp":"Eerst wie belooft, dan wat ze in het algemeen beloven, en daarna heel concrete punten.","passage":{"chapter":10,"from":1,"to":39}},
@@ -25,5 +25,5 @@
 {"t":"mc","stage":"Begrip","id":"boek-nehemia_10_waar","kind":"Waar of onwaar","q":"De belofte gaat alleen over wat er in de tempel gebeurt.","options":["Waar","Onwaar"],"answer":1,"exp":"Ze gaat ook over huwelijk, handel, de rustdag, leningen en het werk op het land.","passage":{"chapter":10,"from":30,"to":31}},
 {"t":"mc","stage":"Begrip","id":"boek-nehemia_10_denk","kind":"Denkvraag","q":"Waarom maken ze hun belofte zo concreet, denk je?","options":["Omdat de Perzische koning elke regel wil controleren","Omdat ze de wet van Mozes willen vervangen","Zodat duidelijk is wat trouw zijn in het dagelijks leven vraagt"],"answer":2,"exp":"Een algemene belofte is snel vergeten. Met duidelijke afspraken weet ieder wat er van hem verwacht wordt.","passage":{"chapter":10,"from":29,"to":32}},
 {"t":"match","stage":"Begrip","id":"boek-nehemia_10_koppel","pairs":[["De sabbat","niets van handelaars kopen"],["Het zevende jaar","leningen niet opeisen"],["Een tiende van de oogst","bestemd voor de Levieten"]],"exp":"Elke afspraak raakt een ander stuk van het leven.","passage":{"chapter":10,"from":31,"to":37}},
-{"t":"info","stage":"Verdieping","title":"Rust die ook anderen helpt","body":"Het zevende jaar staat al in de wet van Mozes. Het land rust dan, en de armen mogen eten van wat vanzelf groeit. Ook schulden werden losgelaten.","passages":[{"book":"Exodus","chapter":23,"from":10,"to":11},{"book":"Deuteronomium","chapter":15,"from":1,"to":2}]},
+{"t":"info","stage":"Verdieping","title":"Rust die ook anderen helpt","body":"Het zevende jaar staat al in de wet van Mozes. Het land rust dan, en de armen mogen eten van wat vanzelf groeit. En wie een landgenoot iets had geleend, moest die schuld loslaten.","passages":[{"book":"Exodus","chapter":23,"from":10,"to":11},{"book":"Deuteronomium","chapter":15,"from":1,"to":2}]},
 {"t":"reflect","stage":"Verdieping","q":"Welke goede bedoeling van jou zou helpen als je haar heel concreet maakt? Hoe zou die afspraak dan klinken?"}]}

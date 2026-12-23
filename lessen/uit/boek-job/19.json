@@ -1,27 +1,293 @@
-{"title":"Mijn Verlosser leeft","chapter":19,"book":"Job","steps":[
-{"t":"info","stage":"Context","title":"Job antwoordt Bildad","body":"Job is alles kwijt en is ziek. Zijn vrienden denken dat dit zijn eigen schuld is. Nu spreekt Job weer. Hij klaagt, maar er klinkt ook hoop.","facts":[{"icon":"people","label":"Wie spreekt","value":"Job, het hele hoofdstuk door"},{"icon":"family","label":"Tegen wie","value":"Zijn vrienden, die hem beschuldigen"},{"icon":"warning","label":"Goed om te weten","value":"Job zegt wat hij ervaart. Hij weet niets van het gesprek in de hemel uit hoofdstuk 1 en 2."}]},
-{"t":"mc","stage":"Context","id":"boek-job_19_context","kind":"Meerkeuze","q":"Wat denken de vrienden over het lijden van Job?","options":["Dat het zijn eigen schuld is","Dat het puur toeval is","Dat zijn familie erachter zit"],"answer":0,"exp":"Volgens de vrienden lijdt iemand omdat hij gezondigd heeft. Daartegen verzet Job zich.","passage":{"chapter":19,"from":2,"to":5}},
-{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Job 19","scenes":[
-{"title":"Hou op met kwetsen","ref":"Job 19:1-5","icon":"warning","place":null,"visual":"none","beats":[
-{"k":"text","text":"Job vraagt zijn vrienden hoe lang ze hem nog pijn willen doen met hun woorden. Steeds weer maken ze hem te schande."},
-{"k":"text","text":"Zelfs als hij een fout heeft gemaakt, zegt hij, dan is dat zijn eigen zaak. Zij hoeven zich niet boven hem te verheffen."}]},
-{"title":"Het voelt als een aanval","ref":"Job 19:6-12","icon":"road","place":null,"visual":"none","beats":[
-{"k":"text","text":"Volgens Job is het God die hem dit aandoet. Hij roept dat hem onrecht gebeurt, maar krijgt geen antwoord."},
-{"k":"text","text":"Hij gebruikt beelden: zijn weg is dichtgemetseld, zijn kroon is afgenomen en zijn hoop is uitgerukt als een boom. Het voelt alsof God hem als vijand ziet."},
-{"k":"ask","q":"Wat bedoelt Job met een weg die dichtgemetseld is?","options":["Hij wil niet meer op reis gaan","Hij ziet geen uitweg meer","Zijn huis is ingestort"],"answer":1,"reply":"Het is een beeld. Job zit vast en kan geen kant meer op."}]},
-{"title":"Alleen","ref":"Job 19:13-22","icon":"people","place":null,"visual":"none","beats":[
-{"k":"text","text":"Familie en bekenden houden afstand. Zijn knecht antwoordt niet, kinderen kijken op hem neer en goede vrienden keren zich tegen hem."},
-{"k":"text","text":"Zijn lichaam is uitgemergeld. Daarom smeekt hij zijn vrienden om medelijden. God heeft hem al zo geraakt, waarom jagen zij ook nog op hem?"},
-{"k":"ask","q":"Wat vraagt Job aan zijn vrienden?","options":["Om geld voor een nieuw begin","Om medelijden","Om hem voorgoed alleen te laten"],"answer":1,"reply":"Job heeft geen nieuwe verwijten nodig. Hij vraagt om medelijden."}]},
-{"title":"Mijn Verlosser","ref":"Job 19:23-29","icon":"star","place":null,"visual":"none","beats":[
-{"k":"text","text":"Job wil dat zijn woorden worden opgeschreven, liefst in een rots gehakt. Dan blijven ze bewaard. Daarna zegt hij iets dat hij zeker weet."},
-{"k":"verse","passage":{"chapter":19,"from":25,"to":27}},
-{"k":"text","text":"Job verwacht dat er Iemand voor hem opkomt en dat hij God zal zien. Tot slot waarschuwt hij zijn vrienden: ook over hen komt een oordeel."}]}]},
-{"t":"order","stage":"Gedachtegang","id":"boek-job_19_volgorde","q":"Zet de stappen van Jobs antwoord in de goede volgorde","items":["Hij verwijt zijn vrienden hun harde woorden","Hij zegt dat God hem heeft afgebroken","Hij vertelt dat iedereen afstand houdt","Hij spreekt over zijn Verlosser die leeft"],"exp":"Van verwijt (2-5) gaat het naar klacht over God (6-12), eenzaamheid (13-22) en hoop (25-27).","passage":{"chapter":19,"from":1,"to":29}},
-{"t":"read","stage":"Lezen","wise":"Merk op hoe de toon omslaat: van smeken om medelijden naar iets dat Job zeker weet.","passages":[{"chapter":19,"from":13,"to":27}]},
-{"t":"mc","stage":"Begrip","id":"boek-job_19_opschrijven","kind":"Meerkeuze","q":"Waarom wil Job dat zijn woorden in een rots worden gehakt?","options":["Dan kan hij ze later verkopen","Dan vergeten zijn vrienden hun eigen woorden","Dan blijven ze bewaard, ook voor later"],"answer":2,"exp":"Job wil dat zijn zaak niet verloren gaat. Wat in steen staat, blijft lang bestaan.","passage":{"chapter":19,"from":23,"to":24}},
-{"t":"mc","stage":"Begrip","id":"boek-job_19_waar","kind":"Waar of onwaar","q":"Job heeft alle hoop opgegeven dat hij God ooit zal zien.","options":["Waar","Onwaar"],"answer":1,"exp":"Job verwacht juist dat hij God zal zien.","passage":{"chapter":19,"from":26,"to":27}},
-{"t":"mc","stage":"Begrip","id":"boek-job_19_denk","kind":"Denkvraag","q":"Wat is opvallend aan Jobs hoop?","options":["Ze komt pas als al zijn problemen voorbij zijn","Ze klinkt midden in zijn klacht over God","Ze komt doordat zijn vrienden hem troosten"],"answer":1,"exp":"Job voelt zich door God aangevallen en verwacht toch dat hij God zal zien.","passage":{"chapter":19,"from":21,"to":27}},
-{"t":"match","stage":"Begrip","id":"boek-job_19_koppel","pairs":[["Zijn hoop","uitgerukt als een boom"],["Zijn knecht","geeft geen antwoord"],["Zijn woorden","het liefst in steen gehakt"]],"exp":"Job gebruikt een boom als beeld (10), zijn knecht zwijgt (16) en hij wil zijn woorden bewaren (23-24).","passage":{"chapter":19,"from":10,"to":24}},
-{"t":"info","stage":"Verdieping","title":"Wie is de Verlosser?","body":"Het Hebreeuwse woord kan ook 'losser' betekenen: een familielid dat voor je opkomt als je het zelf niet meer kunt.","facts":[{"icon":"cross","label":"Een lezing","value":"Veel christenen zien hierin Jezus Christus en de opstanding van het lichaam."},{"icon":"search","label":"Andere lezing","value":"Anderen denken vooral aan God zelf, die Job recht zal doen."},{"icon":"book","label":"De tekst","value":"Vers 26 is moeilijk te vertalen. Daarom verschillen vertalingen hier."}]},
-{"t":"reflect","stage":"Verdieping","q":"Job wil dat zijn woorden bewaard blijven. Welke zin over hoop zou jij willen onthouden, en waarom?"}]}
+{
+ "title": "Mijn Verlosser leeft",
+ "chapter": 19,
+ "book": "Job",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Job antwoordt Bildad",
+   "body": "Job is alles kwijt en is ziek. Zijn vrienden denken dat dit zijn eigen schuld is. Nu spreekt Job weer. Hij klaagt, maar er klinkt ook hoop.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Wie spreekt",
+     "value": "Job, het hele hoofdstuk door"
+    },
+    {
+     "icon": "family",
+     "label": "Tegen wie",
+     "value": "Zijn vrienden, die hem beschuldigen"
+    },
+    {
+     "icon": "warning",
+     "label": "Goed om te weten",
+     "value": "Job zegt wat hij ervaart. Hij weet niets van het gesprek in de hemel uit hoofdstuk 1 en 2."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-job_19_context",
+   "kind": "Meerkeuze",
+   "q": "Wat denken de vrienden over het lijden van Job?",
+   "options": [
+    "Dat het zijn eigen schuld is",
+    "Dat het puur toeval is",
+    "Dat zijn familie erachter zit"
+   ],
+   "answer": 0,
+   "exp": "Volgens de vrienden lijdt iemand omdat hij gezondigd heeft. Daartegen verzet Job zich.",
+   "passage": {
+    "chapter": 19,
+    "from": 2,
+    "to": 5
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Job 19",
+   "scenes": [
+    {
+     "title": "Hou op met kwetsen",
+     "ref": "Job 19:1-5",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Job vraagt zijn vrienden hoe lang ze hem nog pijn willen doen met hun woorden. Steeds weer maken ze hem te schande."
+      },
+      {
+       "k": "text",
+       "text": "Zelfs als hij een fout heeft gemaakt, zegt hij, dan is dat zijn eigen zaak. Zij hoeven zich niet boven hem te verheffen."
+      }
+     ]
+    },
+    {
+     "title": "Het voelt als een aanval",
+     "ref": "Job 19:6-12",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Volgens Job is het God die hem dit aandoet. Hij roept dat hem onrecht gebeurt, maar krijgt geen antwoord."
+      },
+      {
+       "k": "text",
+       "text": "Hij gebruikt beelden: zijn weg is dichtgemetseld, zijn kroon is afgenomen en zijn hoop is uitgerukt als een boom. Het voelt alsof God hem als vijand ziet."
+      },
+      {
+       "k": "ask",
+       "q": "Wat bedoelt Job met een weg die dichtgemetseld is?",
+       "options": [
+        "Hij wil niet meer op reis gaan",
+        "Hij ziet geen uitweg meer",
+        "Zijn huis is ingestort"
+       ],
+       "answer": 1,
+       "reply": "Het is een beeld. Job zit vast en kan geen kant meer op."
+      }
+     ]
+    },
+    {
+     "title": "Alleen",
+     "ref": "Job 19:13-22",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Familie en bekenden houden afstand. Zijn knecht antwoordt niet, kinderen kijken op hem neer en goede vrienden keren zich tegen hem."
+      },
+      {
+       "k": "text",
+       "text": "Zijn lichaam is uitgemergeld. Daarom smeekt hij zijn vrienden om medelijden. God heeft hem al zo geraakt, waarom jagen zij ook nog op hem?"
+      },
+      {
+       "k": "ask",
+       "q": "Wat vraagt Job aan zijn vrienden?",
+       "options": [
+        "Om geld voor een nieuw begin",
+        "Om medelijden",
+        "Om hem voorgoed alleen te laten"
+       ],
+       "answer": 1,
+       "reply": "Job heeft geen nieuwe verwijten nodig. Hij vraagt om medelijden."
+      }
+     ]
+    },
+    {
+     "title": "Mijn Verlosser",
+     "ref": "Job 19:23-29",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Job wil dat zijn woorden worden opgeschreven, liefst in een rots gehakt. Dan blijven ze bewaard. Daarna zegt hij iets dat hij zeker weet."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 19,
+        "from": 25,
+        "to": 27
+       }
+      },
+      {
+       "k": "text",
+       "text": "Job verwacht dat er Iemand voor hem opkomt en dat hij God zal zien. Tot slot waarschuwt hij zijn vrienden: ook over hen komt een oordeel."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-job_19_volgorde",
+   "q": "Zet de stappen van Jobs antwoord in de goede volgorde",
+   "items": [
+    "Hij verwijt zijn vrienden hun harde woorden",
+    "Hij zegt dat God hem heeft afgebroken",
+    "Hij vertelt dat iedereen afstand houdt",
+    "Hij spreekt over zijn Verlosser die leeft"
+   ],
+   "exp": "Van verwijt (2-5) gaat het naar klacht over God (6-12), eenzaamheid (13-22) en hoop (25-27).",
+   "passage": {
+    "chapter": 19,
+    "from": 1,
+    "to": 29
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Merk op hoe de toon omslaat: van smeken om medelijden naar iets dat Job zeker weet.",
+   "passages": [
+    {
+     "chapter": 19,
+     "from": 13,
+     "to": 27
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_19_opschrijven",
+   "kind": "Meerkeuze",
+   "q": "Waarom wil Job dat zijn woorden in een rots worden gehakt?",
+   "options": [
+    "Dan kan hij ze later verkopen",
+    "Dan vergeten zijn vrienden hun eigen woorden",
+    "Dan blijven ze bewaard, ook voor later"
+   ],
+   "answer": 2,
+   "exp": "Job wil dat zijn zaak niet verloren gaat. Wat in steen staat, blijft lang bestaan.",
+   "passage": {
+    "chapter": 19,
+    "from": 23,
+    "to": 24
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_19_waar",
+   "kind": "Waar of onwaar",
+   "q": "Job heeft alle hoop opgegeven dat hij God ooit zal zien.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Job verwacht juist dat hij God zal zien.",
+   "passage": {
+    "chapter": 19,
+    "from": 26,
+    "to": 27
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_19_denk",
+   "kind": "Denkvraag",
+   "q": "Wat is opvallend aan Jobs hoop?",
+   "options": [
+    "Ze komt pas als al zijn problemen voorbij zijn",
+    "Ze klinkt midden in zijn klacht over God",
+    "Ze komt doordat zijn vrienden hem troosten"
+   ],
+   "answer": 1,
+   "exp": "Job voelt zich door God aangevallen en verwacht toch dat hij God zal zien.",
+   "passage": {
+    "chapter": 19,
+    "from": 21,
+    "to": 27
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-job_19_koppel",
+   "pairs": [
+    [
+     "Zijn hoop",
+     "uitgerukt als een boom"
+    ],
+    [
+     "Zijn knecht",
+     "geeft geen antwoord"
+    ],
+    [
+     "Zijn woorden",
+     "het liefst in steen gehakt"
+    ]
+   ],
+   "exp": "Job gebruikt een boom als beeld (10), zijn knecht zwijgt (16) en hij wil zijn woorden bewaren (23-24).",
+   "passage": {
+    "chapter": 19,
+    "from": 10,
+    "to": 24
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Wie is de Verlosser?",
+   "body": "Het Hebreeuwse woord kan ook 'losser' betekenen: een familielid dat voor je opkomt als je het zelf niet meer kunt.",
+   "facts": [
+    {
+     "icon": "cross",
+     "label": "Een lezing",
+     "value": "Veel christenen zien hierin Jezus Christus en de opstanding van het lichaam."
+    },
+    {
+     "icon": "search",
+     "label": "Andere lezing",
+     "value": "Anderen denken dat Job hoopt dat God hem nog in dit leven recht doet."
+    },
+    {
+     "icon": "book",
+     "label": "De tekst",
+     "value": "Vers 26 is moeilijk te vertalen. Daarom verschillen vertalingen hier."
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Job wil dat zijn woorden bewaard blijven. Welke zin over hoop zou jij willen onthouden, en waarom?"
+  }
+ ]
+}

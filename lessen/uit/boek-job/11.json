@@ -59,22 +59,22 @@
      "beats": [
       {
        "k": "text",
-       "text": "Zofar begint hard. Volgens hem praat Job te veel en mag dat niet onbeantwoord blijven. Hij beschuldigt Job zelfs van leugens en spot."
+       "text": "Zofar begint hard. Volgens hem praat Job te veel en mag dat niet onbeantwoord blijven. Hij vindt dat Job onzin praat en spot."
       },
       {
        "k": "text",
-       "text": "Job zegt dat hij rein is. Zofar wenst dat God zelf zou spreken. Dan zou blijken dat God nog niet eens alle schuld van Job straft."
+       "text": "Job houdt vol dat hij rein is. Zofar wenst dat God zelf zou spreken en Job iets van zijn wijsheid zou laten zien. Dan zou Job volgens hem wel anders praten."
       },
       {
        "k": "ask",
-       "q": "Wat denkt Zofar over Jobs ellende?",
+       "q": "Wat wenst Zofar aan het begin van zijn toespraak?",
        "options": [
-        "Job krijgt veel meer straf dan hij verdient",
-        "Job heeft eigenlijk nog minder straf dan hij verdient",
-        "Job heeft niets verkeerds gedaan en lijdt toch"
+        "Dat Job snel weer gezond wordt",
+        "Dat God zelf tegen Job gaat spreken",
+        "Dat de andere vrienden naar huis gaan"
        ],
        "answer": 1,
-       "reply": "Dat is erg hard tegen iemand die zoveel verloren heeft. Het is Zofars idee, niet dat van de verteller."
+       "reply": "Zofar is er zeker van dat God hem gelijk zal geven. Zo hard spreekt hij tegen iemand die zoveel verloren heeft."
       }
      ]
     },
@@ -106,7 +106,7 @@
       },
       {
        "k": "text",
-       "text": "Hij voegt eraan toe dat God slechte mensen kent en hun kwaad ziet. Daarmee bedoelt hij ook Job."
+       "text": "Hij voegt eraan toe dat God slechte mensen kent en hun kwaad ziet. Dat lijkt hij ook op Job te betrekken."
       }
      ]
     },
@@ -201,8 +201,8 @@
    "exp": "De lezer weet uit hoofdstuk 1 en 2 dat Jobs ellende geen straf voor zonde is.",
    "passage": {
     "chapter": 11,
-    "from": 6,
-    "to": 6
+    "from": 13,
+    "to": 15
    }
   },
   {

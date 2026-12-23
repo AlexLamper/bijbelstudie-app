@@ -11,9 +11,9 @@
   {"title":"Niet iedereen doet mee","ref":"Nehemia 3:5","icon":"warning","place":"Tekoa","visual":"none","beats":[
    {"k":"text","text":"Ook mensen uit Tekoa herstellen een stuk. Maar hun vooraanstaande mannen willen niet meedoen aan het werk voor hun Heer."},
    {"k":"text","text":"De gewone mensen van Tekoa werken wel. Later in de lijst herstellen zij zelfs nog een tweede stuk (3:27)."},
-   {"k":"ask","q":"Wie uit Tekoa weigeren mee te werken?","options":["De gewone mensen","De vooraanstaande mannen"],"answer":1,"reply":"Het boek vertelt eerlijk dat er ook mensen zijn die zich te goed voelen of niet willen."}]},
+   {"k":"ask","q":"Wie uit Tekoa weigeren mee te werken?","options":["De gewone mensen","De vooraanstaande mannen"],"answer":1,"reply":"Het boek vertelt eerlijk dat er mensen zijn die niet meedoen."}]},
   {"title":"Allerlei mensen","ref":"Nehemia 3:8-12","icon":"family","place":"Jeruzalem","visual":"none","beats":[
-   {"k":"text","text":"Er bouwt een goudsmid mee, en iemand uit een familie van zalfmakers (zij maken geurige olie). Bouwen is niet hun gewone vak."},
+   {"k":"text","text":"Er bouwt een goudsmid mee, en iemand uit een familie van zalfmakers (zij maken geurige olie). Zij hebben eigenlijk een heel ander beroep."},
    {"k":"text","text":"Ook bestuurders werken mee. Sallum, die over een half deel van Jeruzalem gaat, herstelt samen met zijn dochters."}]},
   {"title":"Dicht bij huis","ref":"Nehemia 3:20-30","icon":"house","place":"Jeruzalem","visual":"none","beats":[
    {"k":"text","text":"Veel mensen herstellen het stuk tegenover hun eigen huis. Wie daar woont, heeft er ook zelf belang bij."},

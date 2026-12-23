@@ -7,7 +7,7 @@
    "t": "info",
    "stage": "Context",
    "title": "Bildad houdt vol",
-   "body": "Nu spreekt Bildad voor de tweede keer. Hij schildert hoe het met slechte mensen afloopt. Dat is zijn overtuiging. God zegt later dat de vrienden niet goed gesproken hebben (Job 42:7).",
+   "body": "Nu spreekt Bildad voor de tweede keer. Hij schildert hoe het met slechte mensen afloopt. Dat is zijn overtuiging, en die hoeft niet te kloppen voor Job.",
    "facts": [
     {
      "icon": "people",
@@ -31,7 +31,7 @@
    "stage": "Context",
    "id": "boek-job_18_context",
    "kind": "Meerkeuze",
-   "q": "Wat bedoelt de dichter hier met iemands tent?",
+   "q": "Wat bedoelt Bildad hier met iemands tent?",
    "options": [
     "Een plek om te bidden",
     "Iemands huis en leven",

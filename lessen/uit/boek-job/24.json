@@ -80,7 +80,7 @@
       },
       {
        "k": "text",
-       "text": "Ze dragen korenschoven en hebben honger. Ze persen druiven en hebben dorst. In de stad klinkt gekreun en er lijkt niets te gebeuren."
+       "text": "Ze dragen korenschoven en hebben honger. Ze persen druiven en hebben dorst. In de stad klinkt gekreun, en toch lijkt God niet in te grijpen."
       },
       {
        "k": "ask",
@@ -132,7 +132,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Daarna gaat het over het einde van zulke mensen. God kan hun rust geven, maar Zijn ogen letten op wat zij doen."
+       "text": "Daarna volgt een moeilijk stuk over het einde van zulke mensen. God kan hun rust geven, maar Zijn ogen letten op wat zij doen."
       },
       {
        "k": "text",
@@ -151,9 +151,9 @@
     "Een vraag over Gods tijd om recht te spreken",
     "Een beschrijving van arme mensen",
     "Mensen die kwaad doen in het donker",
-    "Het einde van wie hoog stond"
+    "De uitdaging om te bewijzen dat Job liegt"
    ],
-   "exp": "Vers 1, dan 5-12, dan 13-17 en tot slot 18-24.",
+   "exp": "Vers 1, dan 5-12, dan 13-17 en tot slot vers 25.",
    "passage": {
     "chapter": 24,
     "from": 1,
@@ -243,15 +243,15 @@
      "treft de arme"
     ],
     [
-     "De korenaar",
-     "beeld voor een plotseling einde"
+     "Wie korenschoven draagt",
+     "heeft zelf honger"
     ]
    ],
-   "exp": "Zie vers 3, vers 14 en vers 24.",
+   "exp": "Zie vers 3, vers 14 en vers 10.",
    "passage": {
     "chapter": 24,
     "from": 3,
-    "to": 24
+    "to": 14
    }
   },
   {

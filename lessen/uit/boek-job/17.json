@@ -115,7 +115,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Jobs plannen zijn stukgegaan. Zijn vrienden doen alsof de nacht bijna dag is, maar hij ziet alleen duisternis."
+       "text": "Jobs plannen zijn stukgegaan. Waar anderen over licht zouden kunnen spreken, voelt Job vooral de duisternis om zich heen."
       },
       {
        "k": "text",
@@ -169,17 +169,17 @@
    "stage": "Begrip",
    "id": "boek-job_17_waar",
    "kind": "Waar of onwaar",
-   "q": "Volgens Job klopt het dat het licht voor hem vlakbij is.",
+   "q": "Job zegt dat zijn verdriet ook aan zijn ogen te merken is.",
    "options": [
     "Waar",
     "Onwaar"
    ],
-   "answer": 1,
-   "exp": "Dat is wat anderen hem voorhouden. Job ziet zelf vooral donker (17:12-13).",
+   "answer": 0,
+   "exp": "Zijn ogen zijn dof geworden van verdriet (17:7).",
    "passage": {
     "chapter": 17,
-    "from": 12,
-    "to": 13
+    "from": 7,
+    "to": 7
    }
   },
   {

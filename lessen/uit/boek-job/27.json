@@ -104,7 +104,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Job wil zijn vrienden iets leren. Een slecht mens kan veel kinderen en geld krijgen, maar dat blijft niet."
+       "text": "Job wil zijn vrienden iets leren. Wat volgt, lijkt op wat zij zelf zeiden: een slecht mens kan veel kinderen en geld krijgen, maar dat blijft niet."
       },
       {
        "k": "text",
@@ -112,7 +112,7 @@
       },
       {
        "k": "ask",
-       "q": "Wat zegt Job hier over de rijkdom van de goddeloze?",
+       "q": "Wat gebeurt er in dit stuk met de rijkdom van de goddeloze?",
        "options": [
         "Ze groeit altijd door tot in eeuwigheid",
         "Ze gaat uiteindelijk naar anderen",
@@ -146,11 +146,11 @@
    "t": "order",
    "stage": "Gedachtegang",
    "id": "boek-job_27_volgorde",
-   "q": "Zet de stappen van Job 27 in de goede volgorde",
+   "q": "Wat komt na wat in Job 27?",
    "items": [
     "Job zweert dat hij eerlijk zal spreken",
     "Hij vraagt welke hoop een goddeloze heeft",
-    "Hij vertelt waar diens zilver blijft",
+    "Het zilver van de goddeloze gaat naar anderen",
     "Een storm voert de goddeloze weg"
    ],
    "exp": "De eed (2-6), de vraag (8), het zilver (16-17) en de wind (20-21).",

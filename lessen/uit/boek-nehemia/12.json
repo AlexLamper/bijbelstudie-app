@@ -8,16 +8,16 @@
 {"title":"Alles gereinigd","ref":"Nehemia 12:27-30","icon":"water","place":"Jeruzalem","visual":"none","beats":[
 {"k":"text","text":"Voor het feest worden de Levieten overal vandaan gehaald. Ook de zangers komen uit de dorpen rond Jeruzalem."},
 {"k":"text","text":"De priesters en Levieten reinigen zichzelf. Daarna reinigen zij het volk, de poorten en de muur, zodat alles klaar is voor God."},
-{"k":"ask","q":"Wat gebeurt er voordat het feest begint?","options":["Mensen, poorten en muur worden gereinigd","De poorten worden afgebroken en vervangen"],"answer":0,"reply":"Eerst klaarmaken voor God, dan feesten. Zo krijgt de dag een heilig begin."}]},
+{"k":"ask","q":"Wat gebeurt er voordat het feest begint?","options":["Mensen, poorten en muur worden gereinigd","De poorten worden afgebroken en vervangen"],"answer":0,"reply":"Reinigen is hier: klaarmaken om God te dienen. Pas daarna begint de optocht."}]},
 {"title":"Over de muur","ref":"Nehemia 12:31-39","icon":"road","place":"Waterpoort","visual":"none","beats":[
 {"k":"text","text":"Nehemia laat de leiders de muur op gaan. Hij maakt twee grote koren die dankliederen zingen."},
 {"k":"text","text":"Het ene koor loopt over de muur de ene kant op, met Ezra voorop. Er klinken trompetten en andere instrumenten."},
 {"k":"text","text":"Het andere koor gaat de andere kant op. Nehemia loopt erachter met de helft van het volk."},
 {"k":"ask","q":"Waar lopen de twee koren?","options":["Door de gangen van het paleis","Boven op de muur van de stad"],"answer":1,"reply":"De muur waar eerst zoveel spot en dreiging om was, draagt nu zingende mensen."}]},
 {"title":"Blijdschap tot ver weg","ref":"Nehemia 12:40-47","icon":"heart","place":"Jeruzalem","visual":"none","beats":[
-{"k":"text","text":"De twee koren komen samen bij het huis van God. Er worden grote offers gebracht."},
+{"k":"text","text":"De twee koren komen samen bij het huis van God. Er worden grote offers gebracht, en God maakt het volk heel blij."},
 {"k":"verse","passage":{"chapter":12,"from":43,"to":43}},
-{"k":"text","text":"Ook komen er mensen die de voorraadkamers beheren. Het volk geeft de zangers en poortwachters elke dag hun deel."},
+{"k":"text","text":"Er komen mannen over de voorraadkamers. Daar wordt verzameld wat voor de priesters en Levieten is. Ook de zangers en poortwachters krijgen elke dag hun deel."},
 {"k":"ask","q":"Waarom is het volk zo blij?","options":["Omdat God hen blij heeft gemaakt","Omdat ze niets meer hoeven te geven"],"answer":0,"reply":"De tekst wijst naar God als de bron van de vreugde. Vrouwen en kinderen vieren mee."}]}]},
 {"t":"order","stage":"Verhaallijn","id":"boek-nehemia_12_volgorde","q":"Zet het feest in de goede volgorde.","items":["De Levieten en zangers worden verzameld","Mensen, poorten en muur worden gereinigd","Twee koren trekken over de muur","Bij Gods huis klinkt grote blijdschap"],"exp":"Van voorbereiding naar optocht en ten slotte samen bij de tempel.","passage":{"chapter":12,"from":27,"to":43}},
 {"t":"read","stage":"Lezen","wise":"Stel je de route voor. Welke geluiden hoor je onderweg, en wie doen er allemaal mee?","passages":[{"chapter":12,"from":27,"to":31},{"chapter":12,"from":38,"to":43}]},

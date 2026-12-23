@@ -181,7 +181,7 @@
    "q": "Wat klopt aan Bildads woorden, en wat mist er?",
    "options": [
     "God is klein, maar de mens is groot",
-    "God is groot, maar Bildad ziet geen waarde in de mens",
+    "God is groot, maar Bildad noemt de mens alleen klein",
     "God is ver weg, en daarom is bidden verboden"
    ],
    "answer": 1,
@@ -195,16 +195,16 @@
   {
    "t": "mc",
    "stage": "Begrip",
-   "id": "boek-job_25_vraag2",
+   "id": "boek-job_25_onschuld",
    "kind": "Meerkeuze",
-   "q": "Welke vraag stelt Bildad over de mens?",
+   "q": "Wat betekent Bildads redenering voor Job, die zegt dat hij onschuldig is?",
    "options": [
-    "Hoe een mens rijker kan worden",
-    "Hoe een mens de sterren kan tellen",
-    "Hoe een mens rechtvaardig kan zijn bij God"
+    "Dat God hem al gelijk heeft gegeven",
+    "Dat alleen zijn vrienden zuiver zijn",
+    "Dat zijn verdediging geen kans krijgt"
    ],
    "answer": 2,
-   "exp": "Bildad vraagt hoe iemand die uit een vrouw geboren is zuiver kan zijn voor God.",
+   "exp": "Als geen mens zuiver kan zijn bij God, wijst Bildad Jobs beroep op onschuld vooraf af.",
    "passage": {
     "chapter": 25,
     "from": 4,

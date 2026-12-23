@@ -7,7 +7,7 @@
    "t": "info",
    "stage": "Context",
    "title": "Elihu richt zich tot Job",
-   "body": "Na zijn lange inleiding spreekt Elihu nu Job zelf aan. Hij reageert op Jobs klacht dat God hem als vijand behandelt. Wat volgt is de mening van Elihu.",
+   "body": "Na zijn lange inleiding spreekt Elihu nu Job zelf aan. Hij reageert op Jobs klacht dat God hem als vijand behandelt. Wat volgt, zijn de woorden van Elihu.",
    "facts": [
     {
      "icon": "people",
@@ -131,7 +131,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Elihu noemt een gezant die uitlegt wat goed is. Een gezant is een boodschapper. Dan is God genadig en redt de zieke van het graf."
+       "text": "Stel dat er een gezant is, een boodschapper, die de zieke uitlegt wat goed is, zegt Elihu. Dan is God genadig en redt Hij hem van het graf."
       },
       {
        "k": "text",
@@ -166,7 +166,7 @@
   {
    "t": "read",
    "stage": "Lezen",
-   "wise": "Volg de zieke man van zijn bed tot zijn lied van dank. Op welk punt komt de ommekeer?",
+   "wise": "Volg de zieke man van zijn bed tot zijn woorden na het herstel. Op welk punt komt de ommekeer?",
    "passages": [
     {
      "chapter": 33,

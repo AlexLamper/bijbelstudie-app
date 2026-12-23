@@ -150,7 +150,7 @@
    "items": [
     "Het geluk van slechte mensen duurt kort",
     "Het kwaad smaakt zoet maar wordt gif",
-    "Hij nam de armen hun bezit af",
+    "Hij heeft arme mensen onderdrukt",
     "Hemel en aarde keren zich tegen hem"
    ],
    "exp": "Eerst de stelling (4-9), dan het beeld van het gif (12-16), de oorzaak (19) en het einde (27).",
@@ -213,20 +213,20 @@
   {
    "t": "mc",
    "stage": "Begrip",
-   "id": "boek-job_20_oorzaak2",
+   "id": "boek-job_20_beroep",
    "kind": "Meerkeuze",
-   "q": "Waarom loopt het volgens Zofar slecht af met deze man?",
+   "q": "Waarop beroept Zofar zich bij wat hij zegt?",
    "options": [
-    "Hij heeft armen onderdrukt en had nooit genoeg",
-    "Hij is te hoog in de bergen gaan wonen",
-    "Hij heeft te veel aandacht aan dromen besteed"
+    "Op een droom die hij zelf heeft gehad",
+    "Op hoe het al gaat sinds er mensen zijn",
+    "Op een boodschap die Job hem bracht"
    ],
-   "answer": 0,
-   "exp": "Zofar noemt onderdrukking en hebzucht als oorzaak.",
+   "answer": 1,
+   "exp": "Volgens Zofar weet je dit al zolang er mensen op aarde zijn.",
    "passage": {
     "chapter": 20,
-    "from": 19,
-    "to": 21
+    "from": 4,
+    "to": 5
    }
   },
   {

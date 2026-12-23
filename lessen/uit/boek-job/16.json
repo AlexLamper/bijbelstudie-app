@@ -31,18 +31,18 @@
    "stage": "Context",
    "id": "boek-job_16_context",
    "kind": "Meerkeuze",
-   "q": "Wat doet een getuige?",
+   "q": "Waarvoor waren Jobs vrienden eigenlijk gekomen?",
    "options": [
-    "Hij straft de schuldige",
-    "Hij staat in voor wat waar is",
-    "Hij verzamelt belasting"
+    "Om hem voor een rechter te brengen",
+    "Om hem te troosten",
+    "Om zijn werk over te nemen"
    ],
    "answer": 1,
-   "exp": "Een getuige vertelt wat er echt gebeurd is. Zo iemand zoekt Job.",
+   "exp": "De vrienden wilden Job steunen. Hun woorden doen nu juist pijn.",
    "passage": {
-    "chapter": 16,
-    "from": 19,
-    "to": 19
+    "chapter": 2,
+    "from": 11,
+    "to": 11
    }
   },
   {
@@ -63,7 +63,7 @@
       },
       {
        "k": "text",
-       "text": "Als zij in zijn plaats waren, zou hij ook mooie zinnen kunnen maken en zijn hoofd schudden. Maar hij zegt dat hij hen dan zou sterken met zijn woorden."
+       "text": "Hij vraagt zijn vrienden zich voor te stellen dat de rollen omgedraaid zijn: zij in de ellende en hij ernaast."
       },
       {
        "k": "text",
@@ -71,14 +71,14 @@
       },
       {
        "k": "ask",
-       "q": "Wat zegt Job dat hij in hun plaats zou doen?",
+       "q": "Wat gebeurt er volgens Job met zijn pijn als hij zwijgt?",
        "options": [
-        "Hen sterken met zijn woorden",
-        "Hen zo snel mogelijk verlaten",
-        "Hen om geld vragen"
+        "Die trekt langzaam weg",
+        "Die blijft gewoon bij hem",
+        "Die wordt door zijn vrienden gedragen"
        ],
-       "answer": 0,
-       "reply": "Zo laat Job zien wat hij mist: woorden die kracht geven in plaats van verwijten."
+       "answer": 1,
+       "reply": "Praten lucht niet op en zwijgen ook niet. Job zit vast in zijn verdriet."
       }
      ]
     },
