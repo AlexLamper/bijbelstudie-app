@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../profile/domain/profile_stats.dart';
 import '../data/friend_models.dart';
+import 'friends_kit.dart';
 
 /// What a friend achieved, as quietly as it can be said: a flat icon in the
 /// tone of the achievement, what it is called and what it took.
@@ -18,26 +19,29 @@ class FriendMilestoneTile extends StatelessWidget {
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     final badge = friendMilestoneBadge(post);
-    return Container(
-      width: double.infinity,
-      margin: const EdgeInsets.only(top: 10),
-      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
-      decoration: BoxDecoration(
-        color: AppTheme.paper,
-        borderRadius: BorderRadius.circular(14),
-      ),
+    final source = post.sourceId ?? '';
+    final streak = badge.icon == Icons.local_fire_department;
+    final study = source.startsWith('study:');
+    return Padding(
+      padding: const EdgeInsets.only(top: 10),
       child: Row(
         children: [
-          Container(
-            width: 40,
-            height: 40,
-            alignment: Alignment.center,
-            decoration: BoxDecoration(
-              color: Theme.of(context).colorScheme.surface,
-              shape: BoxShape.circle,
+          if (study)
+            const FriendsArt('jug', size: 48)
+          else
+            Container(
+              width: 44,
+              height: 44,
+              alignment: Alignment.center,
+              decoration: BoxDecoration(
+                color: streak ? AppTheme.flameTint : AppTheme.sunken,
+                borderRadius: BorderRadius.circular(12),
+              ),
+              // Only the flame has a colour; the other marks are grey.
+              child: streak
+                  ? FriendFlame.mark(26)
+                  : Icon(badge.icon, size: 22, color: AppTheme.inkMuted),
             ),
-            child: Icon(badge.icon, size: 22, color: badge.tone.color),
-          ),
           const SizedBox(width: 12),
           Expanded(
             child: Column(
@@ -47,18 +51,14 @@ class FriendMilestoneTile extends StatelessWidget {
                   badge.label,
                   maxLines: 2,
                   overflow: TextOverflow.ellipsis,
-                  style: AppTheme.bodyStrong.copyWith(
-                    fontSize: 15,
-                    height: 1.35,
-                    color: Theme.of(context).colorScheme.onSurface,
-                  ),
+                  style: friendNameStyle,
                 ),
                 if (badge.description.isNotEmpty)
                   Text(
                     badge.description,
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
-                    style: AppTheme.caption.copyWith(fontSize: 13, height: 1.4),
+                    style: AppTheme.meta,
                   ),
               ],
             ),

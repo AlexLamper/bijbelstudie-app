@@ -6,8 +6,9 @@ import 'package:url_launcher/url_launcher.dart';
 import '../../../core/notifications/permission_moment.dart'
     show maybeAskAfterFriendAction;
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/app_button.dart';
 import '../../../core/ui/app_widgets.dart';
-import '../../dashboard/present/widgets/home_header_actions.dart' show StreakFlamePill;
+import '../../../core/ui/lucide_icon.dart';
 import '../data/friend_models.dart';
 import '../data/friends_failure.dart';
 import '../data/friends_repository.dart';
@@ -15,6 +16,7 @@ import '../domain/public_profile_url.dart';
 import 'friend_block_action.dart';
 import 'friend_post_card.dart' show FriendAvatar;
 import 'friend_tap_target.dart';
+import 'friends_kit.dart';
 import 'friends_providers.dart';
 
 // ---------------------------------------------------------------- the copy
@@ -187,24 +189,13 @@ class _FriendProfileScreenState extends ConsumerState<FriendProfileScreen> {
   }
 
   Future<void> _remove(String name) async {
-    final confirmed = await showDialog<bool>(
-      context: context,
-      builder: (dialogContext) => AlertDialog(
-        title: Text(removeConfirmTitle(name)),
-        content: const Text(kProfileRemoveBody),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.of(dialogContext).pop(false),
-            child: const Text('Annuleren'),
-          ),
-          FilledButton(
-            onPressed: () => Navigator.of(dialogContext).pop(true),
-            child: const Text(kProfileRemoveAction),
-          ),
-        ],
-      ),
+    final confirmed = await askFriendsConfirm(
+      context,
+      title: removeConfirmTitle(name),
+      body: kProfileRemoveBody,
+      action: kProfileRemoveAction,
     );
-    if (confirmed != true || !mounted) return;
+    if (!confirmed || !mounted) return;
 
     setState(() => _busy = true);
     final ok = await ref.read(friendsRepositoryProvider).removeFriend(widget.userId);
@@ -277,12 +268,12 @@ class _FriendProfileScreenState extends ConsumerState<FriendProfileScreen> {
 
     final title = view?.user.name.trim() ?? '';
     return Scaffold(
-      appBar: AppBar(title: Text(title.isEmpty ? 'Vriendenkring' : title)),
+      appBar: FriendsHeader(title: title.isEmpty ? 'Vriendenkring' : title),
       body: RefreshIndicator(
         color: AppTheme.teal,
         onRefresh: _reload,
         child: ListView(
-          padding: const EdgeInsets.fromLTRB(16, 16, 16, 40),
+          padding: EdgeInsets.fromLTRB(20, 8, 20, 40 + MediaQuery.paddingOf(context).bottom),
           physics: const AlwaysScrollableScrollPhysics(),
           children: [body],
         ),
@@ -303,28 +294,21 @@ class _ProfileNotice extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final scheme = Theme.of(context).colorScheme;
     return AppCard(
-      padding: const EdgeInsets.all(20),
+      padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 24),
       child: Column(
         children: [
-          Text(
-            title,
-            textAlign: TextAlign.center,
-            style: AppTheme.bodyStrong.copyWith(fontSize: 15, color: scheme.onSurface),
-          ),
-          const SizedBox(height: 6),
-          Text(
-            body,
-            textAlign: TextAlign.center,
-            style: AppTheme.caption.copyWith(fontSize: 13.5),
-          ),
+          const FriendsArt('house', size: 112, awake: false),
+          const SizedBox(height: 10),
+          Text(title, textAlign: TextAlign.center, style: AppTheme.h3),
+          const SizedBox(height: 4),
+          Text(body, textAlign: TextAlign.center, style: AppTheme.meta),
           if (onRetry != null) ...[
             const SizedBox(height: 14),
-            SiteOutlineButton(
+            AppButton(
               label: 'Opnieuw proberen',
-              icon: Icons.refresh,
-              height: 44,
+              kind: AppButtonKind.secondary,
+              leadingWidget: LucideIcon(LucideIcons.refreshCw, size: 18, color: AppTheme.ink),
               onPressed: onRetry,
             ),
           ],
@@ -356,7 +340,6 @@ class _ProfileBody extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final scheme = Theme.of(context).colorScheme;
     final person = view.user;
     final name = person.name.trim().isEmpty ? 'Een lezer' : person.name.trim();
     final since = view.isFriend ? friendsSinceLabel(person.friendsSince) : null;
@@ -368,31 +351,23 @@ class _ProfileBody extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         AppCard(
-          padding: const EdgeInsets.fromLTRB(16, 14, 8, 14),
+          padding: const EdgeInsets.all(18),
           child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               Row(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  FriendAvatar(name: person.name, image: person.image, size: 52),
+                  FriendAvatar(name: person.name, image: person.image, size: 64),
                   const SizedBox(width: 14),
                   Expanded(
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text(
-                          name,
-                          maxLines: 2,
-                          style: AppTheme.bodyStrong.copyWith(
-                            fontSize: 17,
-                            color: scheme.onSurface,
-                          ),
-                        ),
+                        Text(name, maxLines: 2, style: AppTheme.h2),
                         // A non-friend's numbers are zeroed server-side, so the
                         // line is left off rather than printed as zeros.
-                        if (view.isFriend) ...[
-                          const SizedBox(height: 3),
+                        if (view.isFriend)
                           Row(
                             children: [
                               Flexible(
@@ -400,88 +375,84 @@ class _ProfileBody extends StatelessWidget {
                                   kProfileReadsAlong,
                                   maxLines: 1,
                                   overflow: TextOverflow.ellipsis,
-                                  style: AppTheme.caption.copyWith(fontSize: 12.5),
+                                  style: AppTheme.meta,
                                 ),
                               ),
                               if (person.streak > 0) ...[
-                                const SizedBox(width: 8),
-                                StreakFlamePill(
-                                  label: '${person.streak}',
-                                  semanticsLabel: 'Reeks van ${person.streak} dagen',
-                                  height: 36,
-                                ),
+                                const SizedBox(width: 10),
+                                FriendFlame(days: person.streak),
                               ],
                             ],
                           ),
-                        ],
-                        const SizedBox(height: 2),
-                        Text(
-                          since == null
-                              ? friendCountLabel(view.friendCount)
-                              : '${friendCountLabel(view.friendCount)}  ·  $since',
-                          style: AppTheme.caption.copyWith(fontSize: 12.5),
-                        ),
+                        Text(friendCountLabel(view.friendCount), style: AppTheme.meta),
+                        if (since != null) Text(since, style: AppTheme.meta),
                       ],
                     ),
                   ),
                   if (view.isFriend)
-                    PopupMenuButton<String>(
-                      enabled: !busy,
-                      icon: Icon(Icons.more_horiz, size: 20, color: AppTheme.inkMuted),
-                      tooltip: 'Meer',
-                      onSelected: (value) {
-                        if (value == 'remove') onRemove(name);
-                        if (value == 'block') onBlock(name);
-                      },
-                      itemBuilder: (context) => const [
-                        PopupMenuItem(
-                          value: 'remove',
-                          child: ListTile(
-                            dense: true,
-                            contentPadding: EdgeInsets.zero,
-                            leading: Icon(Icons.person_remove_outlined, size: 20),
-                            title: Text(kProfileRemove),
-                          ),
+                    // Into the corner of the card.
+                    Transform.translate(
+                      offset: const Offset(10, -8),
+                      child: PopupMenuButton<String>(
+                        enabled: !busy,
+                        padding: EdgeInsets.zero,
+                        position: PopupMenuPosition.under,
+                        color: AppTheme.surface,
+                        shape: RoundedRectangleBorder(
+                          borderRadius: BorderRadius.circular(16),
+                          side: BorderSide(color: AppTheme.rule),
                         ),
-                        PopupMenuItem(
-                          value: 'block',
-                          child: ListTile(
-                            dense: true,
-                            contentPadding: EdgeInsets.zero,
-                            leading: Icon(Icons.block_outlined, size: 20),
-                            title: Text(kProfileBlock),
-                          ),
-                        ),
-                      ],
-                    )
-                  else if (!invited)
-                    Padding(
-                      padding: const EdgeInsets.only(right: 8),
-                      child: SiteButton(
-                        label: busy ? kProfileBefriending : kProfileBefriend,
-                        expand: false,
-                        height: 40,
-                        onPressed: busy ? null : onInvite,
+                        icon: LucideIcon(LucideIcons.ellipsis, size: 20, color: AppTheme.inkMuted),
+                        tooltip: 'Meer',
+                        onSelected: (value) {
+                          if (value == 'remove') onRemove(name);
+                          if (value == 'block') onBlock(name);
+                        },
+                        itemBuilder: (context) => [
+                          _menuItem('remove', LucideIcons.userMinus, kProfileRemove),
+                          _menuItem('block', LucideIcons.ban, kProfileBlock, danger: true),
+                        ],
                       ),
                     ),
                 ],
               ),
-              if (!view.isFriend && invited) ...[
-                const SizedBox(height: 10),
-                Text(
-                  kProfileRequestSent,
-                  style: AppTheme.caption.copyWith(fontSize: 13),
+              if (!view.isFriend && !invited) ...[
+                const SizedBox(height: 14),
+                AppButton(
+                  label: busy ? kProfileBefriending : kProfileBefriend,
+                  onPressed: busy ? null : onInvite,
                 ),
+              ],
+              if (!view.isFriend && invited) ...[
+                const SizedBox(height: 12),
+                Text(kProfileRequestSent, style: AppTheme.meta),
               ],
               // The one place the public profile page is still worth linking: a
               // deliberate way on to it, shown only when its owner opted in.
               if (person.hasPublicProfile) ...[
+                const SizedBox(height: 16),
+                Divider(height: 1, thickness: 1, color: AppTheme.rule),
                 const SizedBox(height: 6),
                 Align(
                   alignment: Alignment.centerLeft,
-                  child: TextButton(
-                    onPressed: onOpenPublicProfile,
-                    child: Text(publicProfileLabel(name)),
+                  child: InkWell(
+                    onTap: onOpenPublicProfile,
+                    borderRadius: BorderRadius.circular(8),
+                    child: Padding(
+                      padding: const EdgeInsets.symmetric(vertical: 6),
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Flexible(child: Text(publicProfileLabel(name), style: AppTheme.link)),
+                          const SizedBox(width: 6),
+                          LucideIcon(
+                            LucideIcons.externalLink,
+                            size: 15,
+                            color: AppTheme.tealStrong,
+                          ),
+                        ],
+                      ),
+                    ),
                   ),
                 ),
               ],
@@ -491,14 +462,15 @@ class _ProfileBody extends StatelessWidget {
 
         if (mutual != null) ...[
           const SizedBox(height: 22),
-          SectionHeader(title: mutual),
-          const SizedBox(height: 4),
-          Text(kProfileMutualsHint, style: AppTheme.caption.copyWith(fontSize: 12.5)),
+          FriendsHeading(mutual, description: kProfileMutualsHint),
           const SizedBox(height: 10),
           if (view.mutuals.isNotEmpty) _PersonList(people: view.mutuals),
           if (hiddenMutuals != null) ...[
             const SizedBox(height: 8),
-            Text(hiddenMutuals, style: AppTheme.caption.copyWith(fontSize: 12.5)),
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 2),
+              child: Text(hiddenMutuals, style: AppTheme.meta),
+            ),
           ],
         ],
 
@@ -507,22 +479,40 @@ class _ProfileBody extends StatelessWidget {
         // call, so this widget never compares against an empty list itself.
         if (kringState != FriendKringState.hidden) ...[
           const SizedBox(height: 22),
-          SectionHeader(title: theirKringTitle(name)),
+          FriendsHeading(theirKringTitle(name)),
           const SizedBox(height: 10),
           if (kringState == FriendKringState.list)
             _PersonList(people: view.visibleFriends!)
           else
             AppCard(
               padding: const EdgeInsets.all(20),
-              child: Text(
-                noOtherFriendsLabel(name),
-                style: AppTheme.caption.copyWith(fontSize: 13.5),
-              ),
+              child: Text(noOtherFriendsLabel(name), style: AppTheme.meta),
             ),
         ],
       ],
     );
   }
+
+  PopupMenuItem<String> _menuItem(String value, String icon, String label, {bool danger = false}) =>
+      PopupMenuItem(
+        value: value,
+        height: 46,
+        child: Row(
+          children: [
+            LucideIcon(icon, size: 19, color: danger ? AppTheme.danger : AppTheme.inkMuted),
+            const SizedBox(width: 12),
+            Flexible(
+              child: Text(
+                label,
+                style: friendNameStyle.copyWith(
+                  fontWeight: FontWeight.w600,
+                  color: danger ? AppTheme.danger : AppTheme.ink,
+                ),
+              ),
+            ),
+          ],
+        ),
+      );
 }
 
 /// A card of names and faces, each one a way on to that person's own profile.
@@ -536,40 +526,31 @@ class _PersonList extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final scheme = Theme.of(context).colorScheme;
-    return AppCard(
-      padding: EdgeInsets.zero,
-      child: Column(
-        children: [
-          for (var i = 0; i < people.length; i++) ...[
-            if (i > 0) Divider(height: 1, thickness: 1, color: AppTheme.rule),
-            FriendTapTarget(
-              onTap: () => openFriendProfile(context, people[i].userId),
-              child: Padding(
-                padding: const EdgeInsets.fromLTRB(14, 11, 14, 11),
-                child: Row(
-                  children: [
-                    FriendAvatar(name: people[i].name, image: people[i].image, size: 34),
-                    const SizedBox(width: 12),
-                    Expanded(
-                      child: Text(
-                        people[i].name.trim().isEmpty ? 'Een lezer' : people[i].name,
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: AppTheme.bodyStrong.copyWith(
-                          fontSize: 14,
-                          color: scheme.onSurface,
-                        ),
-                      ),
+    return FriendsRows(
+      children: [
+        for (final person in people)
+          FriendTapTarget(
+            onTap: () => openFriendProfile(context, person.userId),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+              child: Row(
+                children: [
+                  FriendAvatar(name: person.name, image: person.image, size: 40),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Text(
+                      person.name.trim().isEmpty ? 'Een lezer' : person.name,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: friendNameStyle,
                     ),
-                    Icon(Icons.chevron_right, size: 20, color: AppTheme.inkMuted),
-                  ],
-                ),
+                  ),
+                  LucideIcon(LucideIcons.chevronRight, size: 20, color: AppTheme.inkMuted),
+                ],
               ),
             ),
-          ],
-        ],
-      ),
+          ),
+      ],
     );
   }
 }

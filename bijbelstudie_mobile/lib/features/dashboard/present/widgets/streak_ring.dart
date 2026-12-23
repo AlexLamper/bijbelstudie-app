@@ -71,7 +71,7 @@ class HomeStreakIndicator extends ConsumerWidget {
           weekDays: weekDays,
         ),
         child: StreakFlamePill(
-          height: HomeHeaderActions.buttonSize,
+          height: 37,
           padding: 10,
           scale: 1.09,
           label: '$done/$target',
@@ -99,7 +99,7 @@ class HomeStreakIndicator extends ConsumerWidget {
         weekDays: weekDays,
       ),
       child: StreakFlamePill(
-          height: HomeHeaderActions.buttonSize,
+          height: 37,
           padding: 10,
           scale: 1.09,
         label: '$serverStreak',

@@ -3,8 +3,11 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter/services.dart';
 
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/app_button.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/lucide_icon.dart';
 import '../../../core/ui/user_avatar.dart';
+import '../../friends/present/friends_kit.dart';
 import '../data/groups_repository.dart';
 
 /// `/groepen/[id]` - the group's wall, its roster, and the invite code.
@@ -61,20 +64,38 @@ class _GroupDetailScreenState extends ConsumerState<GroupDetailScreen> {
 
   @override
   Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
     final detail = ref.watch(groupDetailProvider(widget.groupId));
     final messages = ref.watch(groupMessagesProvider(widget.groupId));
 
     return Scaffold(
       backgroundColor: Theme.of(context).scaffoldBackgroundColor,
-      appBar: AppBar(
-        title: Text(detail.value?.group.name ?? 'Groep'),
+      appBar: FriendsHeader(
+        title: detail.value?.group.name ?? 'Groep',
         actions: [
           PopupMenuButton<String>(
+            tooltip: 'Meer',
+            icon: LucideIcon(LucideIcons.ellipsis, size: 20, color: AppTheme.inkMuted),
+            position: PopupMenuPosition.under,
+            color: AppTheme.surface,
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(16),
+              side: BorderSide(color: AppTheme.rule),
+            ),
             onSelected: (value) {
               if (value == 'leave') _leave();
             },
-            itemBuilder: (context) => const [
-              PopupMenuItem(value: 'leave', child: Text('Groep verlaten')),
+            itemBuilder: (context) => [
+              PopupMenuItem(
+                value: 'leave',
+                child: Row(
+                  children: [
+                    LucideIcon(LucideIcons.logOut, size: 19, color: AppTheme.inkMuted),
+                    const SizedBox(width: 12),
+                    const Text('Groep verlaten'),
+                  ],
+                ),
+              ),
             ],
           ),
         ],
@@ -135,20 +156,10 @@ class _GroupDetailScreenState extends ConsumerState<GroupDetailScreen> {
                       ),
                     ),
                     const SizedBox(width: 8),
-                    SizedBox(
-                      height: 44,
-                      width: 44,
-                      child: FilledButton(
-                        onPressed: _sending ? null : _send,
-                        style: FilledButton.styleFrom(
-                          padding: EdgeInsets.zero,
-                          minimumSize: const Size(44, 44),
-                          shape: RoundedRectangleBorder(
-                            borderRadius: BorderRadius.circular(AppTheme.radiusMd),
-                          ),
-                        ),
-                        child: const Icon(Icons.send, size: 17),
-                      ),
+                    AppButton(
+                      label: 'Plaatsen',
+                      expand: false,
+                      onPressed: _sending ? null : _send,
                     ),
                   ],
                 ),
@@ -168,6 +179,7 @@ class _GroupHeader extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
     final scheme = Theme.of(context).colorScheme;
     final group = detail.group;
 
@@ -179,7 +191,7 @@ class _GroupHeader extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           if (group.description.isNotEmpty) ...[
-            Text(group.description, style: AppTheme.bodyMuted),
+            Text(group.description, style: AppTheme.body),
             const SizedBox(height: 12),
           ],
           Wrap(
@@ -207,7 +219,7 @@ class _GroupHeader extends StatelessWidget {
                   borderRadius: BorderRadius.circular(AppTheme.radiusPill),
                   child: SiteBadge(
                     'Code ${group.inviteCode}',
-                    icon: Icons.copy,
+                    icon: Icons.copy_outlined,
                     foreground: AppTheme.inkMuted,
                   ),
                 ),
@@ -260,9 +272,9 @@ class _MessageBubble extends StatelessWidget {
           maxWidth: MediaQuery.sizeOf(context).width * 0.8,
         ),
         decoration: BoxDecoration(
-          color: message.isSelf ? AppTheme.teal : scheme.surface,
+          color: message.isSelf ? AppTheme.tealFill : scheme.surface,
           border: message.isSelf ? null : Border.all(color: scheme.outline),
-          borderRadius: BorderRadius.circular(AppTheme.radiusMd),
+          borderRadius: BorderRadius.circular(AppTheme.radiusLg),
         ),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -270,9 +282,9 @@ class _MessageBubble extends StatelessWidget {
             if (!message.isSelf)
               Text(
                 message.authorName,
-                style: AppTheme.caption.copyWith(
-                  color: AppTheme.teal,
-                  fontWeight: FontWeight.w600,
+                style: AppTheme.meta.copyWith(
+                  color: AppTheme.tealStrong,
+                  fontWeight: FontWeight.w700,
                 ),
               ),
             if (isPrayer || isAnnouncement)

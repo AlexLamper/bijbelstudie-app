@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../data/friends_repository.dart';
+import 'friends_kit.dart';
 import 'friends_providers.dart';
 
 /// Asks whether to block [name], and blocks them when the answer is yes.
@@ -22,28 +23,16 @@ Future<bool> confirmAndBlockFriend(
   if (userId.isEmpty) return false;
   final who = name.trim().isEmpty ? 'Deze persoon' : name.trim();
 
-  final confirmed = await showDialog<bool>(
-    context: context,
-    builder: (dialogContext) => AlertDialog(
-      title: const Text('Blokkeren?'),
-      content: Text(
+  final confirmed = await askFriendsConfirm(
+    context,
+    title: 'Blokkeren?',
+    body:
         '$who gaat uit je kring. Jullie zien elkaars berichten en verzoeken '
         'niet meer, aan beide kanten, en jullie vinden elkaar ook niet meer '
         'via contacten. Dit kun je in de app nog niet zelf terugdraaien.',
-      ),
-      actions: [
-        TextButton(
-          onPressed: () => Navigator.of(dialogContext).pop(false),
-          child: const Text('Annuleren'),
-        ),
-        FilledButton(
-          onPressed: () => Navigator.of(dialogContext).pop(true),
-          child: const Text('Blokkeren'),
-        ),
-      ],
-    ),
+    action: 'Blokkeren',
   );
-  if (confirmed != true || !context.mounted) return false;
+  if (!confirmed || !context.mounted) return false;
 
   final ok = await ref.read(friendsRepositoryProvider).blockFriend(userId);
   if (!context.mounted) return ok;

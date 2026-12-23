@@ -6,7 +6,10 @@ import 'package:share_plus/share_plus.dart';
 
 import '../../../core/config/app_config.dart';
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/pressable.dart';
 import '../../../core/ui/kring_share_action.dart';
+import '../../../core/ui/lucide_icon.dart';
+import '../../../core/ui/press_down.dart';
 import '../../../core/ui/skeleton.dart';
 import '../../bible/present/read_screen.dart' show pendingVerseAnchorProvider;
 import '../../friends/data/friend_models.dart' show FriendPostKind;
@@ -216,7 +219,7 @@ class _DailyVerseCardState extends ConsumerState<DailyVerseCard> {
           tag: dailyVerseHeroTag,
           flightShuttleBuilder: dailyVerseFlightShuttle,
           child: ClipRRect(
-            borderRadius: BorderRadius.circular(AppTheme.radiusLg),
+            borderRadius: BorderRadius.circular(18),
             child: _VerseFace(
               dayKey: dayKey,
               text: text,
@@ -509,7 +512,11 @@ class _VerseFace extends StatelessWidget {
     return Stack(
       fit: StackFit.expand,
       children: [
-        DailyVersePhoto(dayKey: dayKey),
+        DailyVersePhoto(
+          dayKey: dayKey,
+          wash: false,
+          alignment: const Alignment(0, 0.44),
+        ),
 
         // Colours from here down sit on top of a photograph, so they are
         // literal white/black rather than theme tokens: the scrim has to
@@ -537,19 +544,16 @@ class _VerseFace extends StatelessWidget {
                         children: [
                           Text(
                             'TEKST VAN DE DAG',
-                            style: AppTheme.overline.copyWith(
-                              color: Colors.white.withValues(alpha: 0.72),
-                              fontSize: 9.5,
-                              letterSpacing: 1.4,
+                            style: AppTheme.eyebrow.copyWith(
+                              color: Colors.white.withValues(alpha: 0.85),
                             ),
                           ),
-                          const SizedBox(height: 4),
+                          const SizedBox(height: 2),
                           Text(
                             version.isEmpty ? reference : '$reference $version',
-                            style: AppTheme.bodyStrong.copyWith(
+                            style: AppTheme.h3.copyWith(
                               color: Colors.white,
-                              fontSize: expanded ? 17 : 15,
-                              fontWeight: FontWeight.w700,
+                              fontSize: expanded ? 18 : 16,
                               shadows: const [
                                 Shadow(
                                   offset: Offset(0, 1),
@@ -565,7 +569,8 @@ class _VerseFace extends StatelessWidget {
                   ),
                   if (onClose != null)
                     _PhotoAction(
-                      icon: Icons.close,
+                      icon: LucideIcons.x,
+                      size: 24,
                       tooltip: 'Sluiten',
                       onPressed: onClose!,
                     ),
@@ -669,26 +674,27 @@ class _VerseActions extends StatelessWidget {
     AppTheme.dependOn(context);
     final icons = Row(
       mainAxisAlignment: MainAxisAlignment.center,
+      spacing: 6,
       children: [
         _AnimatedHeartButton(liked: liked, onPressed: onLike),
         // Builder so the button's own context - and with it its RenderBox -
         // is available to anchor the iPad share popover on.
         Builder(
           builder: (buttonContext) => _PhotoAction(
-            icon: Icons.ios_share,
+            icon: LucideIcons.share,
             tooltip: 'Delen',
             onPressed: () => onShare(buttonContext),
           ),
         ),
         if (onMore != null)
           _PhotoAction(
-            icon: Icons.more_horiz,
+            icon: LucideIcons.ellipsis,
             tooltip: 'Meer',
             onPressed: onMore!,
           ),
         if (onHistory != null)
           _PhotoAction(
-            icon: Icons.history,
+            icon: LucideIcons.history,
             tooltip: 'Bekijk voorgaande dagen',
             onPressed: onHistory!,
           ),
@@ -700,29 +706,8 @@ class _VerseActions extends StatelessWidget {
     return Column(
       mainAxisSize: MainAxisSize.min,
       children: [
-        SizedBox(
-          width: double.infinity,
-          child: TextButton.icon(
-            onPressed: onReadChapter,
-            icon: const Icon(Icons.menu_book_outlined, size: 18),
-            label: Text(
-              'Lees het hele hoofdstuk',
-              style: AppTheme.bodyStrong.copyWith(
-                color: Colors.white,
-                fontSize: 14,
-              ),
-            ),
-            style: TextButton.styleFrom(
-              foregroundColor: Colors.white,
-              backgroundColor: Colors.white.withValues(alpha: 0.16),
-              padding: const EdgeInsets.symmetric(vertical: 12),
-              shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(AppTheme.radiusMd),
-                side: BorderSide(color: Colors.white.withValues(alpha: 0.34)),
-              ),
-            ),
-          ),
-        ),
+        _ReadChapterButton(onPressed: onReadChapter!),
+        const SizedBox(height: 6),
         icons,
       ],
     );
@@ -754,7 +739,7 @@ Widget dailyVerseFlightShuttle(
       final t = pushing ? animation.value : 1 - animation.value;
       return ClipRRect(
         borderRadius: BorderRadius.circular(
-          lerpDouble(AppTheme.radiusLg, 0, Curves.easeOut.transform(t))!,
+          lerpDouble(18, 0, Curves.easeOut.transform(t))!,
         ),
         // The shuttle is built in the Navigator's overlay, outside both
         // routes, so it inherits no Material and no DefaultTextStyle. Without
@@ -869,22 +854,65 @@ class _PhotoAction extends StatelessWidget {
     required this.icon,
     required this.tooltip,
     required this.onPressed,
+    this.size = 22,
   });
 
-  final IconData icon;
+  /// One of the [LucideIcons] paths.
+  final String icon;
   final String tooltip;
   final VoidCallback onPressed;
+  final double size;
 
   @override
   Widget build(BuildContext context) {
     return IconButton(
       onPressed: onPressed,
       tooltip: tooltip,
-      icon: Icon(icon, size: 22),
-      color: Colors.white,
+      constraints: const BoxConstraints.tightFor(width: 44, height: 44),
+      padding: EdgeInsets.zero,
+      icon: LucideIcon(icon, size: size, color: Colors.white),
       splashRadius: 22,
       style: IconButton.styleFrom(
-        highlightColor: Colors.white.withValues(alpha: 0.18),
+        highlightColor: Colors.white.withValues(alpha: 0.16),
+      ),
+    );
+  }
+}
+
+/// `.btn-w`: the white button on a photo.
+class _ReadChapterButton extends StatelessWidget {
+  const _ReadChapterButton({required this.onPressed});
+
+  final VoidCallback onPressed;
+
+  static const _ink = Color(0xFF0F766E);
+
+  @override
+  Widget build(BuildContext context) {
+    final radius = BorderRadius.circular(12);
+    return PressDown(
+      depth: 4,
+      radius: radius,
+      edge: const Color(0x8C063430),
+      onTap: AppHaptics.tap(onPressed),
+      child: Container(
+        height: 44,
+        decoration: BoxDecoration(color: Colors.white, borderRadius: radius),
+        child: Row(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            const LucideIcon(LucideIcons.bookOpen, size: 18, color: _ink),
+            const SizedBox(width: 8),
+            Flexible(
+              child: Text(
+                'Lees het hele hoofdstuk',
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: AppTheme.buttonLabel.copyWith(color: _ink),
+              ),
+            ),
+          ],
+        ),
       ),
     );
   }
@@ -962,6 +990,8 @@ class _AnimatedHeartButtonState extends State<_AnimatedHeartButton>
   Widget build(BuildContext context) {
     return IconButton(
       onPressed: widget.onPressed,
+      constraints: const BoxConstraints.tightFor(width: 44, height: 44),
+      padding: EdgeInsets.zero,
       tooltip: widget.liked ? 'Verwijder uit favorieten' : 'Favoriet',
       color: Colors.white,
       splashRadius: 22,
@@ -994,11 +1024,9 @@ class _AnimatedHeartButtonState extends State<_AnimatedHeartButton>
           duration: Duration(milliseconds: _reduceMotion ? 1 : 220),
           curve: Curves.easeOut,
           tween: Tween(begin: 0, end: widget.liked ? 1.0 : 0.0),
-          builder: (context, t, _) => Icon(
-            t > 0.5 ? Icons.favorite : Icons.favorite_border,
-            size: 22,
-            color: Color.lerp(Colors.white, _heartRed, t),
-          ),
+          builder: (context, t, _) => t > 0.5
+              ? Icon(Icons.favorite, size: 22, color: Color.lerp(Colors.white, _heartRed, t))
+              : LucideIcon(LucideIcons.heart, size: 22, color: Color.lerp(Colors.white, _heartRed, t)!),
         ),
       ),
     );
@@ -1032,34 +1060,59 @@ class _MoreSheet extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
+    Widget row(
+      String icon,
+      String label,
+      _MoreAction action, {
+      Color? color,
+      String? sub,
+    }) {
+      return InkWell(
+        onTap: () => Navigator.of(context).pop(action),
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(minHeight: 52),
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 22, vertical: 8),
+            child: Row(
+              children: [
+                LucideIcon(icon, size: 20, color: color ?? AppTheme.inkMuted),
+                const SizedBox(width: 14),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      Text(label, style: AppTheme.bodyStrong.copyWith(fontSize: 14.5)),
+                      if (sub != null) Text(sub, style: AppTheme.small),
+                    ],
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+      );
+    }
+
     return SafeArea(
       child: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
           const SizedBox(height: 8),
-          ListTile(
-            leading: Icon(Icons.menu_book_outlined, color: AppTheme.inkMuted),
-            title: Text('Lees het hele hoofdstuk', style: AppTheme.bodyStrong),
-            onTap: () => Navigator.of(context).pop(_MoreAction.readChapter),
-          ),
-          ListTile(
-            leading: Icon(Icons.history, color: AppTheme.inkMuted),
-            title: Text('Bekijk voorgaande dagen', style: AppTheme.bodyStrong),
-            onTap: () => Navigator.of(context).pop(_MoreAction.history),
-          ),
+          row(LucideIcons.bookOpen, 'Lees het hele hoofdstuk', _MoreAction.readChapter),
+          Divider(height: 1, indent: 22, endIndent: 22, color: AppTheme.rule),
+          row(LucideIcons.history, 'Bekijk voorgaande dagen', _MoreAction.history),
+          Divider(height: 1, indent: 22, endIndent: 22, color: AppTheme.rule),
           // Not the share button on the card: that one hands the verse to the
           // apps on the phone. This places it in the reader's own kring, and
           // the second line is there so the two are not mistaken for each
           // other.
-          ListTile(
-            leading: Icon(Icons.group_outlined, color: AppTheme.teal),
-            title: Text('Deel met je vrienden', style: AppTheme.bodyStrong),
-            subtitle: Text(
-              'In je vriendenkring in de app',
-              style: AppTheme.caption,
-            ),
-            onTap: () =>
-                Navigator.of(context).pop(_MoreAction.shareWithFriends),
+          row(
+            LucideIcons.users,
+            'Deel met je vrienden',
+            _MoreAction.shareWithFriends,
+            color: AppTheme.lightTeal,
+            sub: 'In je vriendenkring in de app',
           ),
           const SizedBox(height: 8),
         ],
@@ -1090,7 +1143,7 @@ class _HistorySheet extends ConsumerWidget {
           children: [
             Padding(
               padding: const EdgeInsets.fromLTRB(20, 18, 20, 12),
-              child: Text('Voorgaande dagen', style: AppTheme.displaySmall),
+              child: Text('Voorgaande dagen', style: AppTheme.h2),
             ),
             if (memory.history.isEmpty)
               Padding(
@@ -1118,13 +1171,15 @@ class _HistorySheet extends ConsumerWidget {
                         children: [
                           Text(
                             _dayLabel(entry.date).toUpperCase(),
-                            style: AppTheme.overline,
+                            style: AppTheme.eyebrow.copyWith(color: AppTheme.inkMuted),
                           ),
                           const SizedBox(height: 6),
                           Text(
                             entry.referenceWithVersion,
                             style: AppTheme.bodyStrong.copyWith(
-                              color: AppTheme.teal,
+                              fontSize: 14.5,
+                              fontWeight: FontWeight.w700,
+                              color: AppTheme.tealStrong,
                             ),
                           ),
                           const SizedBox(height: 4),
@@ -1132,7 +1187,7 @@ class _HistorySheet extends ConsumerWidget {
                             entry.text,
                             maxLines: 3,
                             overflow: TextOverflow.ellipsis,
-                            style: AppTheme.bodyMuted,
+                            style: AppTheme.body,
                           ),
                           if (attributionForVersionLabel(entry.version)
                               case final notice?) ...[

@@ -6,6 +6,9 @@ import '../../../core/data/account_scope.dart';
 import '../../../core/db/content_cache.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/lucide_icon.dart';
+import '../../../core/ui/page_header.dart';
+import '../../notes/present/note_art.dart';
 import '../../../core/ui/skeleton.dart';
 import '../../auth/present/auth_controller.dart' show sessionAccountProvider;
 import '../../bible/data/bible_repository.dart';
@@ -41,6 +44,9 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
   String? _error;
   List<String> _history = const [];
   bool _wholeBible = true;
+
+  /// What the shown results were asked for; it is marked in the verses.
+  String _query = '';
 
   @override
   void initState() {
@@ -90,7 +96,12 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
           .read(contentCacheProvider)
           ?.recordSearch(trimmed, account: await _account());
       await _loadHistory();
-      if (mounted) setState(() => _results = results);
+      if (mounted) {
+        setState(() {
+          _results = results;
+          _query = trimmed;
+        });
+      }
     } on ContentNotLicensedException {
       if (mounted) {
         setState(() => _error = 'Deze vertaling is niet beschikbaar in de app.');
@@ -112,62 +123,66 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
         bottom: false,
         child: Column(
           children: [
-            Padding(
-              padding: const EdgeInsets.fromLTRB(20, 16, 20, 12),
+            PageHeader(
+              title: 'Zoeken',
+              onBack: context.canPop() ? () => context.pop() : null,
+              topPadding: 10,
+              bottomPadding: 6,
+            ),
+            Container(
+              padding: const EdgeInsets.fromLTRB(20, 6, 20, 12),
+              decoration: BoxDecoration(
+                border: Border(bottom: BorderSide(color: AppTheme.rule)),
+              ),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  if (context.canPop())
-                    Padding(
-                      padding: const EdgeInsets.only(bottom: 18),
-                      child: Semantics(
-                        button: true,
-                        label: 'Terug',
-                        child: GestureDetector(
-                          behavior: HitTestBehavior.opaque,
-                          onTap: () => context.pop(),
-                          child: const Icon(
-                            Icons.arrow_back_ios_new,
-                            size: 20,
-                          ),
-                        ),
-                      ),
-                    ),
-                  const Eyebrow('Zoeken'),
-                  const SizedBox(height: 10),
                   TextField(
                     controller: _controller,
                     textInputAction: TextInputAction.search,
                     onSubmitted: _run,
+                    style: AppTheme.body.copyWith(color: AppTheme.ink),
                     decoration: InputDecoration(
                       hintText: 'Zoek in de Bijbel',
-                      prefixIcon: const Icon(Icons.search, size: 18),
+                      isDense: true,
+                      prefixIcon: Center(
+                        widthFactor: 1,
+                        child: LucideIcon(LucideIcons.search, size: 18, color: AppTheme.inkMuted),
+                      ),
+                      prefixIconConstraints: const BoxConstraints.tightFor(width: 44, height: 44),
                       suffixIcon: IconButton(
-                        icon: const Icon(Icons.arrow_forward, size: 18),
+                        tooltip: 'Zoeken',
+                        padding: EdgeInsets.zero,
+                        icon: LucideIcon(
+                          LucideIcons.arrowRight,
+                          size: 21,
+                          color: AppTheme.inkMuted,
+                          strokeWidth: 2.2,
+                        ),
                         onPressed: () => _run(_controller.text),
                       ),
                     ),
                   ),
-                  const SizedBox(height: 10),
-                  Row(
+                  const SizedBox(height: 12),
+                  Wrap(
+                    spacing: 8,
+                    runSpacing: 8,
                     children: [
-                      ChoiceChip(
-                        label: const Text('Hele Bijbel'),
+                      AppFilterPill(
+                        label: 'Hele Bijbel',
                         selected: _wholeBible,
-                        onSelected: (_) => setState(() => _wholeBible = true),
+                        onTap: () => setState(() => _wholeBible = true),
                       ),
-                      const SizedBox(width: 8),
-                      ChoiceChip(
-                        label: Text('Alleen ${_scopeBook(location)}'),
+                      AppFilterPill(
+                        label: 'Alleen ${_scopeBook(location)}',
                         selected: !_wholeBible,
-                        onSelected: (_) => setState(() => _wholeBible = false),
+                        onTap: () => setState(() => _wholeBible = false),
                       ),
                     ],
                   ),
                 ],
               ),
             ),
-            const RuleLine(),
             Expanded(child: _body(location)),
           ],
         ),
@@ -178,36 +193,40 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
   Widget _body(ReaderLocation location) {
     if (_loading) return const SkeletonList(rows: 6);
     if (_error != null) {
-      return AppEmptyState(icon: Icons.error_outline, title: 'Zoeken mislukt', description: _error);
+      return _centered(ArtState(art: 'lamp', asleep: true, size: 116, title: 'Zoeken mislukt', description: _error));
     }
 
     final results = _results;
     if (results == null) return _historyList();
 
     if (results.hits.isEmpty) {
-      return const AppEmptyState(
-        icon: Icons.search_off,
-        title: 'Niets gevonden',
-        description: 'Probeer een ander woord of zoek in een andere vertaling.',
+      return _centered(
+        const ArtState(
+          art: 'lamp',
+          asleep: true,
+          size: 116,
+          title: 'Niets gevonden',
+          description: 'Probeer een ander woord of zoek in een andere vertaling.',
+        ),
       );
     }
 
     return ListView.builder(
-      padding: const EdgeInsets.only(bottom: 32),
+      padding: const EdgeInsets.fromLTRB(20, 4, 20, 32),
       itemCount: results.hits.length + (results.truncated ? 1 : 0),
       itemBuilder: (context, index) {
         if (index == results.hits.length) {
           return Padding(
-            padding: const EdgeInsets.all(20),
+            padding: const EdgeInsets.symmetric(vertical: 14),
             child: Text(
               'Meer resultaten beschikbaar - verfijn je zoekopdracht of zoek in één boek.',
-              style: AppTheme.bodyMuted.copyWith(fontSize: 12),
+              style: AppTheme.small,
             ),
           );
         }
 
         final hit = results.hits[index];
-        return RuleListTile(
+        return _row(
           onTap: () {
             ref.read(pendingVerseAnchorProvider.notifier).set(hit.verse);
             ref
@@ -218,9 +237,17 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(hit.reference, style: AppTheme.caption.copyWith(color: AppTheme.lapis)),
-              const SizedBox(height: 4),
-              Text(hit.text, style: Theme.of(context).textTheme.bodyLarge),
+              Text(hit.reference, style: AppTheme.link),
+              const SizedBox(height: 2),
+              Text.rich(
+                _marked(hit.text),
+                style: TextStyle(
+                  fontFamily: AppTheme.serifFontName,
+                  fontSize: 15.5,
+                  height: 1.6,
+                  color: AppTheme.readerInk,
+                ),
+              ),
             ],
           ),
         );
@@ -228,48 +255,107 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
     );
   }
 
+  /// The verse with every occurrence of the search words marked.
+  TextSpan _marked(String text) {
+    final pattern = RegExp(RegExp.escape(_query), caseSensitive: false);
+    final spans = <TextSpan>[];
+    var at = 0;
+    for (final m in pattern.allMatches(text)) {
+      if (m.end == m.start) continue;
+      spans
+        ..add(TextSpan(text: text.substring(at, m.start)))
+        ..add(
+          TextSpan(
+            text: m[0],
+            style: TextStyle(
+              fontWeight: FontWeight.w600,
+              backgroundColor: AppTheme.tealSoft,
+            ),
+          ),
+        );
+      at = m.end;
+    }
+    spans.add(TextSpan(text: text.substring(at)));
+    return TextSpan(children: spans);
+  }
+
+  Widget _row({required VoidCallback onTap, required Widget child}) {
+    return InkWell(
+      onTap: onTap,
+      child: Container(
+        width: double.infinity,
+        padding: const EdgeInsets.symmetric(vertical: 14),
+        decoration: BoxDecoration(
+          border: Border(bottom: BorderSide(color: AppTheme.rule)),
+        ),
+        child: child,
+      ),
+    );
+  }
+
+  /// A drawing in the middle, scrollable when the keyboard leaves no room.
+  Widget _centered(Widget child) =>
+      Center(child: SingleChildScrollView(child: child));
+
   Widget _historyList() {
     if (_history.isEmpty) {
-      return const AppEmptyState(
-        icon: Icons.search,
-        title: 'Doorzoek de Bijbel',
-        description: 'Typ een woord of een zinsdeel. Je zoekgeschiedenis blijft op dit toestel.',
+      return _centered(
+        const ArtState(
+          art: 'lamp',
+          size: 116,
+          title: 'Doorzoek de Bijbel',
+          description: 'Typ een woord of een zinsdeel. Je zoekgeschiedenis blijft op dit toestel.',
+        ),
       );
     }
 
     return ListView(
-      padding: const EdgeInsets.only(bottom: 32),
+      padding: const EdgeInsets.fromLTRB(20, 14, 20, 32),
       children: [
-        Padding(
-          padding: const EdgeInsets.fromLTRB(20, 16, 20, 8),
-          child: Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-            children: [
-              const Eyebrow('Recent gezocht'),
-              TextButton(
-                onPressed: () async {
-                  await ref
-                      .read(contentCacheProvider)
-                      ?.clearSearchHistory(account: await _account());
-                  await _loadHistory();
-                },
-                child: const Text('Wissen'),
+        Row(
+          children: [
+            Expanded(child: Text('Recent gezocht', style: AppTheme.h3)),
+            GestureDetector(
+              behavior: HitTestBehavior.opaque,
+              onTap: () async {
+                await ref
+                    .read(contentCacheProvider)
+                    ?.clearSearchHistory(account: await _account());
+                await _loadHistory();
+              },
+              child: Padding(
+                padding: const EdgeInsets.symmetric(vertical: 8),
+                child: Text('Wissen', style: AppTheme.link),
               ),
-            ],
-          ),
+            ),
+          ],
         ),
-        for (final query in _history)
-          RuleListTile(
+        for (final (i, query) in _history.indexed)
+          InkWell(
             onTap: () {
               _controller.text = query;
               _run(query);
             },
-            child: Row(
-              children: [
-                Icon(Icons.history, size: 16, color: AppTheme.inkMuted),
-                const SizedBox(width: 12),
-                Expanded(child: Text(query, style: Theme.of(context).textTheme.bodyLarge)),
-              ],
+            child: Container(
+              constraints: const BoxConstraints(minHeight: 52),
+              decoration: BoxDecoration(
+                border: i == _history.length - 1
+                    ? null
+                    : Border(bottom: BorderSide(color: AppTheme.rule)),
+              ),
+              child: Row(
+                children: [
+                  LucideIcon(LucideIcons.history, size: 18, color: AppTheme.inkMuted),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Text(
+                      query,
+                      style: AppTheme.bodyStrong.copyWith(fontSize: 15),
+                    ),
+                  ),
+                  LucideIcon(LucideIcons.chevronRight, size: 17, color: AppTheme.inkFaint),
+                ],
+              ),
             ),
           ),
       ],

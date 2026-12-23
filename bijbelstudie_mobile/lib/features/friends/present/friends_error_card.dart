@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/app_button.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/lucide_icon.dart';
 import '../data/friends_failure.dart';
 
 /// What a vriendenkring surface shows when the server did not answer.
@@ -46,12 +48,13 @@ class FriendsErrorCard extends StatelessWidget {
         children: [
           Row(
             children: [
-              IconChip(
-                icon: error.kind == FriendsFailure.offline
+              // Grey: it says what is wrong, it is not decoration.
+              Icon(
+                error.kind == FriendsFailure.offline
                     ? Icons.wifi_off_outlined
                     : Icons.cloud_off_outlined,
-                size: 40,
-                iconSize: 20,
+                size: 22,
+                color: AppTheme.inkMuted,
               ),
               const SizedBox(width: 12),
               Expanded(
@@ -108,10 +111,10 @@ class _RetryButtonState extends State<_RetryButton> {
 
   @override
   Widget build(BuildContext context) {
-    return SiteOutlineButton(
+    return AppButton(
       label: _busy ? 'Opnieuw proberen...' : 'Opnieuw proberen',
-      icon: Icons.refresh,
-      height: 44,
+      kind: AppButtonKind.secondary,
+      leadingWidget: LucideIcon(LucideIcons.refreshCw, size: 18, color: AppTheme.ink),
       onPressed: _busy ? null : _retry,
     );
   }

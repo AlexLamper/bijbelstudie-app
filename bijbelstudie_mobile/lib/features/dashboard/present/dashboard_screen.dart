@@ -5,7 +5,6 @@ import 'package:go_router/go_router.dart';
 import '../../../core/notifications/retention_store.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
-import '../../../core/ui/page_header.dart';
 import '../../../core/ui/skeleton.dart';
 import '../../bible/present/bible_providers.dart';
 import '../../friends/present/friends_providers.dart';
@@ -20,10 +19,11 @@ import 'bible_progress_card.dart';
 import 'continue_study_card.dart';
 import 'daily_verse_card.dart';
 import 'dashboard_providers.dart';
+import '../../ranking/present/ranking_card.dart';
 import 'friends_section.dart';
+import 'library_card.dart';
 import 'resume_providers.dart';
 import 'widgets/home_header_actions.dart';
-import 'widgets/streak_ring.dart';
 
 /// `/dashboard`, folded into one column: header, one main card, the tekst van
 /// de dag, then "Je Bijbel", de Bibliotheek en "Bij je vrienden".
@@ -112,53 +112,63 @@ class _DashboardBody extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final hasArchivedVerse =
         ref.watch(dailyVerseStoreProvider).history.isNotEmpty;
-    // The one streak every screen shows - see [currentStreakProvider].
-    final streak = ref.watch(currentStreakProvider);
-    final hasResume = watchResume(
-          ref,
-          server: data.resume,
-          lastRead: data.lastRead,
-          readChapters: data.readChapters,
-        ).primary.kind !=
-        ResumeKind.start;
+
+    final studyResume = watchResume(
+      ref,
+      server: data.resume,
+      lastRead: data.lastRead,
+      readChapters: data.readChapters,
+    ).primary.kind;
+    // A chapter to read further is not offered here; only a running study is.
+    final hasResume =
+        studyResume == ResumeKind.study || studyResume == ResumeKind.other;
 
     return ListView(
       padding: EdgeInsets.zero,
       children: [
-        // ── Header: greeting, date, streak pill ──────────────────────────
         // Paints full-bleed under the status bar; the outer Scaffold has no
-        // top SafeArea for this branch, so the status-bar inset is added here
-        // instead of letting the scaffold background show through above it.
-        PageHeader(
-          title: greetingFor(data.name, email: data.email),
-          subtitle: dutchLongDate(),
-          topInset: MediaQuery.of(context).padding.top,
-          // Tighter than the shared default: the header sits as close under the
-          // status bar as it can, which is what buys the verse card below its
-          // room.
-          topPadding: 8,
-          bottomPadding: 14,
-          titleOneLine: true,
-          trailing: HomeHeaderActions(
-            streak: HomeStreakIndicator(
-              // The echo of a write in this session wins over this payload
-              // inside [currentStreakProvider], for Profiel as much as here.
-              serverStreak: streak?.streak ?? data.streak,
-              freezes: streak?.freezes ?? data.freezes,
-              freezeHolding: streak?.freezeHolding ?? data.freezeHolding,
-              weekDays: data.weekDays,
-            ),
+        // top SafeArea for this branch.
+        Container(
+          decoration: BoxDecoration(
+            color: AppTheme.surface,
+            border: Border(bottom: BorderSide(color: AppTheme.rule)),
+          ),
+          padding: EdgeInsets.fromLTRB(
+            20,
+            MediaQuery.of(context).padding.top + 10,
+            12,
+            8,
+          ),
+          child: Row(
+            children: [
+              Expanded(
+                child: Semantics(
+                  header: true,
+                  child: FittedBox(
+                    fit: BoxFit.scaleDown,
+                    alignment: Alignment.centerLeft,
+                    child: Text(
+                      greetingFor(data.name, email: data.email),
+                      maxLines: 1,
+                      style: AppTheme.h1.copyWith(fontSize: 22),
+                    ),
+                  ),
+                ),
+              ),
+              const SizedBox(width: 8),
+              const FriendsCircleButton(),
+            ],
           ),
         ),
 
         Padding(
-          padding: const EdgeInsets.fromLTRB(16, 14, 16, 40),
+          padding: const EdgeInsets.fromLTRB(20, 16, 20, 24),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              // "Waar je gebleven was" (when there is one) and the verse card:
-              // together "je startpunt", which is what the tour's first step
-              // points at. Today's goal lives in the header.
+              // "Waar je gebleven was" (when a study is running) and the verse
+              // card: together "je startpunt", which is what the tour's first
+              // step points at.
               TourAnchor(
                 id: TourAnchorIds.dashboardHero,
                 child: Column(
@@ -177,8 +187,6 @@ class _DashboardBody extends ConsumerWidget {
                       const SizedBox(height: 14),
                     ],
 
-                    // The tekst van de dag has to be fully in view without
-                    // scrolling; everything above it is compact for its sake.
                     // The card renders today's verse, or - offline - the
                     // newest one in its local archive, which is why the
                     // archive is consulted here too.
@@ -197,12 +205,16 @@ class _DashboardBody extends ConsumerWidget {
                 ),
               ),
 
-              // "Je Bijbel": share of the Bible read, under the verse.
-              const SizedBox(height: 12),
+              const SizedBox(height: 14),
               BibleProgressCard(readChapters: data.readChapters),
 
+              const SizedBox(height: 17),
+              const RankingCard(),
 
-              const SizedBox(height: 28),
+              const SizedBox(height: 14),
+              const LibraryCard(),
+
+              const SizedBox(height: 22),
               const FriendsSection(),
             ],
           ),

@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/theme/app_theme.dart';
-import '../../../core/ui/app_widgets.dart';
+import 'friends_kit.dart';
 import '../data/friend_models.dart';
 import 'friend_suggestions_section.dart' show FriendSuggestionRow;
 import 'friends_people_tab.dart' show PeopleListSkeleton, PersonResultRow;
@@ -53,31 +53,22 @@ class PeopleToAddSection extends ConsumerWidget {
     if (rows.isEmpty && !waiting) return const SizedBox.shrink();
 
     return Padding(
-      padding: EdgeInsets.only(top: gapAbove ? 24 : 0),
+      padding: EdgeInsets.only(top: gapAbove ? 22 : 0),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          SectionHeader(
-            title: suggestions.isEmpty ? 'Andere lezers' : 'Mensen die je misschien kent',
-            actionLabel: 'Meer',
-            onAction: onDiscover,
+          FriendsHeading(
+            suggestions.isEmpty ? 'Andere lezers' : 'Mensen die je misschien kent',
+            trailing: InkWell(
+              onTap: onDiscover,
+              child: Text('Meer', style: AppTheme.link),
+            ),
           ),
-          const SizedBox(height: 12),
+          const SizedBox(height: 10),
           if (rows.isEmpty)
             const PeopleListSkeleton()
           else
-            AppCard(
-              padding: EdgeInsets.zero,
-              child: Column(
-                children: [
-                  for (var i = 0; i < rows.length; i++) ...[
-                    if (i > 0)
-                      Divider(height: 1, thickness: 1, indent: 66, color: AppTheme.rule),
-                    rows[i],
-                  ],
-                ],
-              ),
-            ),
+            FriendsRows(children: rows),
         ],
       ),
     );

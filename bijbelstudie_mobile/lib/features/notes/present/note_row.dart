@@ -1,10 +1,11 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:share_plus/share_plus.dart';
 
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/app_button.dart';
+import '../../../core/ui/lucide_icon.dart';
 import '../../../core/ui/kring_share_action.dart';
 import '../../../core/ui/timed_snack_bar.dart';
 import '../../bible/present/bible_providers.dart';
@@ -17,6 +18,7 @@ import '../../settings/data/reading_settings.dart';
 import '../data/notes_repository.dart';
 import '../domain/note_models.dart';
 import 'notes_providers.dart';
+import 'verse_action_sheet.dart' show SheetGrab, showEditNoteDialog;
 import '../../../core/ui/haptics.dart';
 
 /// One note: where it is from and when, the note itself, then the verse it
@@ -68,37 +70,36 @@ class NoteRow extends ConsumerWidget {
             reference: note.reference,
             date: dutchRelativeDate(note.updatedAt),
             swatch: note.isHighlight
-                ? note.color.fill(Theme.of(context).brightness)
+                ? AppTheme.highlightDot(note.color.name)
                 : null,
           ),
           if (anchor != null) CommentaryNoteLine(anchor: anchor),
           if (note.isStudyReflection)
             ReflectionNoteBody(note: note)
           else if (note.noteText.trim().isNotEmpty) ...[
-            const SizedBox(height: 10),
+            const SizedBox(height: 6),
             Text(
               note.noteText,
-              style: AppTheme.bodyMuted.copyWith(color: AppTheme.ink),
+              style: AppTheme.body.copyWith(color: AppTheme.ink),
             ),
           ],
           if (!note.isStudyReflection && note.verseText.trim().isNotEmpty) ...[
             const SizedBox(height: 10),
-            IntrinsicHeight(
-              child: Row(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  Container(width: 3, color: AppTheme.tealSoft),
-                  const SizedBox(width: 16),
-                  Expanded(
-                    child: Padding(
-                      padding: const EdgeInsets.symmetric(vertical: 2),
-                      child: Text(
-                        note.verseText,
-                        style: AppTheme.verseFragment,
-                      ),
-                    ),
-                  ),
-                ],
+            Container(
+              padding: const EdgeInsets.fromLTRB(13, 2, 0, 2),
+              decoration: BoxDecoration(
+                border: Border(
+                  left: BorderSide(color: AppTheme.tealSoft, width: 3),
+                ),
+              ),
+              child: Text(
+                note.verseText,
+                style: TextStyle(
+                  fontFamily: AppTheme.serifFontName,
+                  fontSize: 14.5,
+                  height: 1.6,
+                  color: AppTheme.inkMuted,
+                ),
               ),
             ),
           ],
@@ -167,8 +168,14 @@ class NoteRow extends ConsumerWidget {
       context,
       canShare: true,
       canShareToKring: true,
+      canEdit: !note.isHighlight && !note.isStudyReflection,
     );
     if (picked == null || !context.mounted) return;
+
+    if (picked == NoteRowAction.edit) {
+      await showEditNoteDialog(context: context, ref: ref, note: note);
+      return;
+    }
 
     final kind = note.isHighlight ? 'Markering' : 'Notitie';
 
@@ -267,14 +274,14 @@ class ReflectionNoteBody extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        const SizedBox(height: 6),
+        const SizedBox(height: 4),
         Row(
           children: [
-            Icon(Icons.auto_stories_outlined, size: 13, color: AppTheme.teal),
+            LucideIcon(LucideIcons.bookOpen, size: 13, color: AppTheme.tealStrong),
             const SizedBox(width: 5),
             Text(
               'Reflectie uit je studie',
-              style: AppTheme.caption.copyWith(fontSize: 12, color: AppTheme.teal),
+              style: AppTheme.small.copyWith(color: AppTheme.tealStrong),
             ),
           ],
         ),
@@ -282,16 +289,12 @@ class ReflectionNoteBody extends StatelessWidget {
           const SizedBox(height: 8),
           Text(
             question,
-            style: AppTheme.bodyMuted.copyWith(
-              fontSize: 13.5,
-              height: 1.45,
-              fontStyle: FontStyle.italic,
-            ),
+            style: AppTheme.meta.copyWith(fontStyle: FontStyle.italic),
           ),
         ],
         if (answer.isNotEmpty) ...[
           const SizedBox(height: 4),
-          Text(answer, style: AppTheme.bodyMuted.copyWith(height: 1.5, color: AppTheme.ink)),
+          Text(answer, style: AppTheme.body.copyWith(color: AppTheme.ink)),
         ],
       ],
     );
@@ -314,10 +317,10 @@ class CommentaryNoteLine extends StatelessWidget {
     AppTheme.dependOn(context);
 
     return Padding(
-      padding: const EdgeInsets.only(top: 6),
+      padding: const EdgeInsets.only(top: 4),
       child: Row(
         children: [
-          Icon(Icons.menu_book_outlined, size: 13, color: AppTheme.teal),
+          LucideIcon(LucideIcons.bookOpen, size: 13, color: AppTheme.tealStrong),
           const SizedBox(width: 5),
           Expanded(
             child: Text(
@@ -325,7 +328,7 @@ class CommentaryNoteLine extends StatelessWidget {
               '${anchor.sectionLabel.toLowerCase()}',
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
-              style: AppTheme.caption.copyWith(fontSize: 12, color: AppTheme.teal),
+              style: AppTheme.small.copyWith(color: AppTheme.tealStrong),
             ),
           ),
         ],
@@ -334,7 +337,7 @@ class CommentaryNoteLine extends StatelessWidget {
   }
 }
 
-enum NoteRowAction { share, shareToKring, delete }
+enum NoteRowAction { edit, share, shareToKring, delete }
 
 /// Delen and Verwijderen, behind the row's `more_vert`. They used to be two
 /// always-visible icon buttons, which put two tap targets the reader almost
@@ -349,52 +352,94 @@ Future<NoteRowAction?> showNoteRowMenu(
   BuildContext context, {
   required bool canShare,
   bool canShareToKring = false,
+  bool canEdit = false,
 }) {
   return showModalBottomSheet<NoteRowAction>(
     context: context,
     backgroundColor: AppTheme.surface,
     shape: const RoundedRectangleBorder(
-      borderRadius: BorderRadius.vertical(top: Radius.circular(AppTheme.radiusLg)),
-    ),
-    builder: (sheetContext) => SafeArea(
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          if (canShare)
-            ListTile(
-              leading: Icon(Icons.ios_share, size: 20, color: AppTheme.inkSoft),
-              title: Text('Delen', style: AppTheme.bodyStrong),
-              subtitle: canShareToKring
-                  ? Text('Via de apps op je telefoon', style: AppTheme.caption)
-                  : null,
-              onTap: () => Navigator.of(sheetContext).pop(NoteRowAction.share),
-            ),
-          if (canShareToKring)
-            ListTile(
-              leading: Icon(Icons.group_outlined, size: 20, color: AppTheme.teal),
-              title: Text('Deel met je vrienden', style: AppTheme.bodyStrong),
-              subtitle: Text(
-                'In je vriendenkring in de app',
-                style: AppTheme.caption,
-              ),
-              onTap: () =>
-                  Navigator.of(sheetContext).pop(NoteRowAction.shareToKring),
-            ),
-          ListTile(
-            leading: Icon(
-              Icons.delete_outline,
-              size: 20,
-              color: AppTheme.destructive,
-            ),
-            title: Text(
-              'Verwijderen',
-              style: AppTheme.bodyStrong.copyWith(color: AppTheme.destructive),
-            ),
-            onTap: () => Navigator.of(sheetContext).pop(NoteRowAction.delete),
-          ),
-        ],
+      borderRadius: BorderRadius.vertical(
+        top: Radius.circular(AppTheme.radiusSheet),
       ),
     ),
+    builder: (sheetContext) {
+      Widget act(
+        NoteRowAction action,
+        String icon,
+        String label, {
+        String? sub,
+        Color? iconColor,
+        Color? color,
+      }) {
+        return InkWell(
+          borderRadius: BorderRadius.circular(12),
+          onTap: () => Navigator.of(sheetContext).pop(action),
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(minHeight: 56),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 8),
+              child: Row(
+                children: [
+                  LucideIcon(icon, size: 20, color: iconColor ?? color ?? AppTheme.ink),
+                  const SizedBox(width: 14),
+                  Expanded(
+                    child: Column(
+                      mainAxisSize: MainAxisSize.min,
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          label,
+                          style: AppTheme.body.copyWith(
+                            fontWeight: FontWeight.w700,
+                            color: color ?? AppTheme.ink,
+                          ),
+                        ),
+                        if (sub != null) Text(sub, style: AppTheme.meta),
+                      ],
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        );
+      }
+
+      return SafeArea(
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(20, 12, 20, 24),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              const SheetGrab(),
+              if (canEdit) act(NoteRowAction.edit, LucideIcons.pencil, 'Bewerken'),
+              if (canShare)
+                act(
+                  NoteRowAction.share,
+                  LucideIcons.share,
+                  'Delen',
+                  sub: canShareToKring ? 'Via de apps op je telefoon' : null,
+                ),
+              if (canShareToKring)
+                act(
+                  NoteRowAction.shareToKring,
+                  LucideIcons.users,
+                  'Deel met je vrienden',
+                  sub: 'In je vriendenkring in de app',
+                  iconColor: AppTheme.tealStrong,
+                ),
+              Divider(height: 13, color: AppTheme.rule),
+              act(
+                NoteRowAction.delete,
+                LucideIcons.trash2,
+                'Verwijderen',
+                color: AppTheme.danger,
+              ),
+            ],
+          ),
+        ),
+      );
+    },
   );
 }
 
@@ -408,20 +453,42 @@ Future<bool> confirmNoteDelete(
 }) async {
   final confirmed = await showDialog<bool>(
     context: context,
-    builder: (dialogContext) => AlertDialog(
-      title: Text(title),
-      content: Text(message),
-      actions: [
-        TextButton(
-          onPressed: () => Navigator.of(dialogContext).pop(false),
-          child: const Text('Annuleren'),
+    builder: (dialogContext) => Dialog(
+      backgroundColor: AppTheme.surface,
+      insetPadding: const EdgeInsets.symmetric(horizontal: 24),
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(24)),
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(22, 22, 22, 18),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(title, style: AppTheme.h2),
+            const SizedBox(height: 8),
+            Text(message, style: AppTheme.body),
+            const SizedBox(height: 20),
+            Row(
+              children: [
+                Expanded(
+                  child: AppButton(
+                    label: 'Annuleren',
+                    kind: AppButtonKind.secondary,
+                    onPressed: () => Navigator.of(dialogContext).pop(false),
+                  ),
+                ),
+                const SizedBox(width: 10),
+                Expanded(
+                  child: AppButton(
+                    label: 'Verwijderen',
+                    kind: AppButtonKind.danger,
+                    onPressed: () => Navigator.of(dialogContext).pop(true),
+                  ),
+                ),
+              ],
+            ),
+          ],
         ),
-        TextButton(
-          onPressed: () => Navigator.of(dialogContext).pop(true),
-          style: TextButton.styleFrom(foregroundColor: AppTheme.destructive),
-          child: const Text('Verwijderen'),
-        ),
-      ],
+      ),
     ),
   );
   return confirmed ?? false;
@@ -471,20 +538,19 @@ class NoteMetaLine extends StatelessWidget {
       children: [
         if (swatch != null) ...[
           Container(
-            width: 12,
-            height: 12,
-            decoration: BoxDecoration(
-              color: swatch,
-              borderRadius: BorderRadius.circular(2),
-              border: Border.all(color: AppTheme.rule),
-            ),
+            width: 10,
+            height: 10,
+            decoration: BoxDecoration(color: swatch, shape: BoxShape.circle),
           ),
-          const SizedBox(width: 9),
+          const SizedBox(width: 8),
         ],
         Flexible(
           child: Text(
             reference,
-            style: AppTheme.bodyStrong.copyWith(color: AppTheme.teal),
+            style: AppTheme.body.copyWith(
+              fontWeight: FontWeight.w700,
+              color: AppTheme.tealStrong,
+            ),
             maxLines: 1,
             overflow: TextOverflow.ellipsis,
           ),
@@ -504,7 +570,7 @@ class NoteMetaLine extends StatelessWidget {
         Expanded(
           child: Text(
             date,
-            style: AppTheme.caption.copyWith(color: AppTheme.inkFaint),
+            style: AppTheme.meta,
             maxLines: 1,
             overflow: TextOverflow.ellipsis,
           ),
@@ -528,46 +594,29 @@ class NoteListRow extends StatelessWidget {
   final VoidCallback? onTap;
   final VoidCallback onMenu;
 
-  /// Width reserved for the menu so the meta line never runs under it - also
-  /// the button's own tap-target size, Apple HIG's 44x44 minimum. The row's
-  /// own padding (16 right, 17 top) isn't enough room for that on its own, so
-  /// the Stack below spans the whole row rather than sitting inside the
-  /// padding, letting the button reach into it without moving the glyph.
+  /// The menu's tap target, at Apple's 44x44 minimum.
   static const double _menuWidth = 44;
-
-  /// The row's own insets. The menu reaches into the right one, so the glyph
-  /// does not move when its tap target grows to 44.
-  static const double _padLeft = 24;
-  static const double _padTop = 20;
-  static const double _padRight = 24;
 
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
 
-    return GestureDetector(
-      behavior: HitTestBehavior.opaque,
+    return InkWell(
       onTap: onTap,
       child: Container(
-        // A lighter line than the screen's own rules: inside a list of notes it
-        // separates rather than frames.
         decoration: BoxDecoration(
-          border: Border(bottom: BorderSide(color: AppTheme.paperSunken)),
+          border: Border(bottom: BorderSide(color: AppTheme.rule)),
         ),
         child: Stack(
           children: [
             Padding(
-              padding: const EdgeInsets.fromLTRB(
-                _padLeft,
-                _padTop,
-                _menuWidth,
-                22,
-              ),
+              padding: const EdgeInsets.fromLTRB(20, 16, 20, 18),
+              // Only the first line has to stay clear of the menu.
               child: child,
             ),
             Positioned(
-              top: 0,
-              right: 0,
+              top: 5,
+              right: 6,
               width: _menuWidth,
               height: _menuWidth,
               child: Semantics(
@@ -576,21 +625,11 @@ class NoteListRow extends StatelessWidget {
                 child: GestureDetector(
                   behavior: HitTestBehavior.opaque,
                   onTap: onMenu,
-                  // The tap target fills the box above; the glyph is padded
-                  // back down to where the row's own padding used to put it,
-                  // so it doesn't visibly move when the target grows.
-                  child: Padding(
-                    padding: const EdgeInsets.only(
-                      top: _padTop,
-                      right: _padRight,
-                    ),
-                    child: Align(
-                      alignment: Alignment.topRight,
-                      child: Icon(
-                        Icons.more_vert,
-                        size: 18,
-                        color: AppTheme.inkFaint,
-                      ),
+                  child: Center(
+                    child: LucideIcon(
+                      LucideIcons.ellipsisVertical,
+                      size: 18,
+                      color: AppTheme.inkMuted,
                     ),
                   ),
                 ),

@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
-import '../../../core/ui/app_widgets.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/skeleton.dart';
 import '../../friends/data/friend_models.dart';
@@ -42,12 +41,22 @@ class FriendsSection extends ConsumerWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        SectionHeader(
-          title: 'Bij je vrienden',
-          actionLabel: 'Alles bekijken',
-          onAction: () => context.push('/vriendenkring'),
+        Padding(
+          padding: const EdgeInsets.fromLTRB(2, 0, 2, 10),
+          child: Row(
+            children: [
+              Expanded(child: Text('Bij je vrienden', style: AppTheme.h2)),
+              GestureDetector(
+                behavior: HitTestBehavior.opaque,
+                onTap: () => context.push('/vriendenkring'),
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(vertical: 6),
+                  child: Text('Alles bekijken', style: AppTheme.link),
+                ),
+              ),
+            ],
+          ),
         ),
-        const SizedBox(height: 12),
         // The invitation only once the feed has actually answered: a reader
         // with friends should not see "nodig vrienden uit" flash by first,
         // and a reader whose request failed should not see it at all - that

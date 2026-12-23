@@ -2,7 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/app_button.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/lucide_icon.dart';
 import '../data/friend_models.dart';
 import '../data/friends_repository.dart';
 import 'friend_post_card.dart';
@@ -25,6 +27,7 @@ Future<void> showFriendCommentsSheet(
     context: context,
     isScrollControlled: true,
     useSafeArea: true,
+    showDragHandle: true,
     builder: (sheetContext) => FriendCommentsSheet(post: post),
   );
 }
@@ -84,8 +87,8 @@ class _FriendCommentsSheetState extends ConsumerState<FriendCommentsSheet> {
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             Padding(
-              padding: const EdgeInsets.fromLTRB(20, 18, 20, 10),
-              child: Text('Reacties', style: AppTheme.displayBase),
+              padding: const EdgeInsets.fromLTRB(20, 0, 20, 12),
+              child: Text('Reacties', style: AppTheme.h2),
             ),
             Flexible(
               child: ListView(
@@ -158,10 +161,9 @@ class _FriendCommentsSheetState extends ConsumerState<FriendCommentsSheet> {
                     ),
                   ),
                   const SizedBox(width: 8),
-                  SiteButton(
+                  AppButton(
                     label: 'Plaatsen',
                     expand: false,
-                    height: 44,
                     loading: _sending,
                     onPressed: _send,
                   ),
@@ -221,7 +223,7 @@ class _PostSummary extends StatelessWidget {
         ),
         if (post.reference != null && post.reference!.isNotEmpty) ...[
           const SizedBox(height: 8),
-          Text(post.reference!, style: AppTheme.metaLabel.copyWith(color: AppTheme.teal)),
+          Text(post.reference!, style: AppTheme.meta.copyWith(fontWeight: FontWeight.w700, color: AppTheme.tealStrong)),
         ],
         if (post.body.isNotEmpty) ...[
           const SizedBox(height: 4),
@@ -302,7 +304,7 @@ class _CommentRow extends StatelessWidget {
         if (onReport != null)
           IconButton(
             onPressed: onReport,
-            icon: Icon(Icons.flag_outlined, size: 17, color: AppTheme.inkMuted),
+            icon: LucideIcon(LucideIcons.flag, size: 17, color: AppTheme.inkMuted),
             visualDensity: VisualDensity.compact,
             constraints: const BoxConstraints(minWidth: 34, minHeight: 34),
             padding: EdgeInsets.zero,

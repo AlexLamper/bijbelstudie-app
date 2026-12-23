@@ -4,7 +4,11 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/app_button.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/lucide_icon.dart';
+import '../../../core/ui/page_header.dart';
+import '../../friends/present/friends_kit.dart';
 import '../data/groups_repository.dart';
 import '../../premium/present/paywall_route.dart';
 
@@ -18,34 +22,50 @@ class GroupsScreen extends ConsumerWidget {
 
     final created = await showDialog<bool>(
       context: context,
-      builder: (context) => AlertDialog(
-        title: const Text('Nieuwe groep'),
-        content: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            TextField(
-              controller: nameController,
-              autofocus: true,
-              decoration: const InputDecoration(labelText: 'Naam'),
-            ),
-            const SizedBox(height: 12),
-            TextField(
-              controller: descriptionController,
-              maxLines: 2,
-              decoration: const InputDecoration(labelText: 'Omschrijving'),
-            ),
-          ],
+      builder: (context) => Dialog(
+        insetPadding: const EdgeInsets.symmetric(horizontal: 30, vertical: 24),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(24)),
+        child: SingleChildScrollView(
+          padding: const EdgeInsets.all(22),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Text('Nieuwe groep', style: AppTheme.h2),
+              const SizedBox(height: 14),
+              TextField(
+                controller: nameController,
+                autofocus: true,
+                decoration: const InputDecoration(labelText: 'Naam'),
+              ),
+              const SizedBox(height: 12),
+              TextField(
+                controller: descriptionController,
+                maxLines: 2,
+                decoration: const InputDecoration(labelText: 'Omschrijving'),
+              ),
+              const SizedBox(height: 18),
+              Row(
+                children: [
+                  Expanded(
+                    child: AppButton(
+                      label: 'Annuleren',
+                      kind: AppButtonKind.secondary,
+                      onPressed: () => Navigator.of(context).pop(false),
+                    ),
+                  ),
+                  const SizedBox(width: 8),
+                  Expanded(
+                    child: AppButton(
+                      label: 'Aanmaken',
+                      onPressed: () => Navigator.of(context).pop(true),
+                    ),
+                  ),
+                ],
+              ),
+            ],
+          ),
         ),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.of(context).pop(false),
-            child: const Text('Annuleren'),
-          ),
-          FilledButton(
-            onPressed: () => Navigator.of(context).pop(true),
-            child: const Text('Aanmaken'),
-          ),
-        ],
       ),
     );
 
@@ -91,32 +111,32 @@ class GroupsScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final groups = ref.watch(groupsProvider(null));
-    final scheme = Theme.of(context).colorScheme;
+    AppTheme.dependOn(context);
 
     return Scaffold(
       backgroundColor: Theme.of(context).scaffoldBackgroundColor,
       floatingActionButton: FloatingActionButton(
-        backgroundColor: AppTheme.teal,
+        backgroundColor: AppTheme.lightTeal,
         foregroundColor: Colors.white,
         elevation: 0,
+        tooltip: 'Nieuwe groep',
+        shape: const RoundedRectangleBorder(
+          borderRadius: BorderRadius.all(Radius.circular(16)),
+          side: BorderSide(color: AppTheme.tealEdge, width: 2),
+        ),
         onPressed: () => _createGroup(context, ref),
-        child: const Icon(Icons.add),
+        child: const LucideIcon(LucideIcons.plus, size: 24, color: Colors.white),
       ),
       body: SafeArea(
         bottom: false,
         child: Column(
           children: [
-            Container(
-              width: double.infinity,
-              padding: const EdgeInsets.fromLTRB(20, 18, 20, 14),
-              decoration: BoxDecoration(
-                color: scheme.surface,
-                border: Border(bottom: BorderSide(color: scheme.outline)),
-              ),
-              child: const GradientHeader(
-                title: 'Groepen',
-                subtitle: 'Lees samen en deel wat je opvalt.',
-              ),
+            PageHeader(
+              title: 'Groepen',
+              subtitle: 'Lees samen en deel wat je opvalt.',
+              onBack: Navigator.of(context).canPop()
+                  ? () => Navigator.of(context).maybePop()
+                  : null,
             ),
             Expanded(
               child: groups.when(
@@ -125,7 +145,7 @@ class GroupsScreen extends ConsumerWidget {
                   icon: Icons.wifi_off_outlined,
                   title: 'Groepen niet geladen',
                   description: '$error',
-                  action: SiteButton(
+                  action: AppButton(
                     label: 'Opnieuw proberen',
                     expand: false,
                     onPressed: () => ref.invalidate(groupsProvider),
@@ -133,12 +153,27 @@ class GroupsScreen extends ConsumerWidget {
                 ),
                 data: (list) {
                   if (list.isEmpty) {
-                    return const AppEmptyState(
-                      icon: Icons.groups_outlined,
-                      title: 'Nog geen groepen',
-                      description:
-                          'Maak een groep aan en nodig anderen uit met de '
-                          'uitnodigingscode.',
+                    return ListView(
+                      padding: const EdgeInsets.fromLTRB(20, 16, 20, 90),
+                      children: [
+                        AppCard(
+                          padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 22),
+                          child: Column(
+                            children: [
+                              const FriendsArt('house', size: 104),
+                              const SizedBox(height: 8),
+                              Text('Nog geen groepen', style: AppTheme.h3),
+                              const SizedBox(height: 4),
+                              Text(
+                                'Maak een groep aan en nodig anderen uit met de '
+                                'uitnodigingscode.',
+                                textAlign: TextAlign.center,
+                                style: AppTheme.meta,
+                              ),
+                            ],
+                          ),
+                        ),
+                      ],
                     );
                   }
 
@@ -149,10 +184,10 @@ class GroupsScreen extends ConsumerWidget {
                     color: AppTheme.teal,
                     onRefresh: () async => ref.invalidate(groupsProvider),
                     child: ListView(
-                      padding: const EdgeInsets.fromLTRB(16, 16, 16, 90),
+                      padding: const EdgeInsets.fromLTRB(20, 16, 20, 90),
                       children: [
                         if (mine.isNotEmpty) ...[
-                          Text('MIJN GROEPEN', style: AppTheme.eyebrow),
+                          const FriendsHeading('Mijn groepen'),
                           const SizedBox(height: 10),
                           for (final group in mine) ...[
                             _GroupCard(group: group),
@@ -161,7 +196,7 @@ class GroupsScreen extends ConsumerWidget {
                           const SizedBox(height: 12),
                         ],
                         if (others.isNotEmpty) ...[
-                          Text('OPENBARE GROEPEN', style: AppTheme.eyebrow),
+                          const FriendsHeading('Openbare groepen'),
                           const SizedBox(height: 10),
                           for (final group in others) ...[
                             _GroupCard(group: group),
@@ -188,11 +223,9 @@ class _GroupCard extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final scheme = Theme.of(context).colorScheme;
+    AppTheme.dependOn(context);
 
-    return AppCard(
-      radius: AppTheme.radiusMd,
-      padding: const EdgeInsets.all(16),
+    return AppTile(
       onTap: group.isMember
           ? () => context.push('/groups/${group.id}')
           : () async {
@@ -213,7 +246,7 @@ class _GroupCard extends ConsumerWidget {
         children: [
           Row(
             children: [
-              const IconChip(icon: Icons.groups_outlined, size: 30),
+              LucideIcon(LucideIcons.users, size: 22, color: AppTheme.inkMuted),
               const SizedBox(width: 12),
               Expanded(
                 child: Column(
@@ -221,13 +254,13 @@ class _GroupCard extends ConsumerWidget {
                   children: [
                     Text(
                       group.name,
-                      style: AppTheme.displayBase.copyWith(color: scheme.onSurface),
+                      style: AppTheme.h3,
                     ),
                     Text(
                       '${group.memberCount} '
                       '${group.memberCount == 1 ? 'lid' : 'leden'}'
                       '${group.isPublic ? '' : ' · besloten'}',
-                      style: AppTheme.caption,
+                      style: AppTheme.meta,
                     ),
                   ],
                 ),
@@ -236,26 +269,22 @@ class _GroupCard extends ConsumerWidget {
               if (!group.isMember)
                 Text(
                   'Deelnemen',
-                  style: AppTheme.caption.copyWith(
-                    color: AppTheme.teal,
-                    fontWeight: FontWeight.w600,
-                  ),
+                  style: AppTheme.link,
                 ),
             ],
           ),
           if (group.description.isNotEmpty) ...[
             const SizedBox(height: 10),
-            Text(group.description, style: AppTheme.bodyMuted),
+            Text(group.description, style: AppTheme.body),
           ],
           if (group.assignment != null) ...[
             const SizedBox(height: 10),
             Row(
               children: [
-                Icon(Icons.assignment_outlined, size: 13, color: AppTheme.teal),
+                Icon(Icons.assignment_outlined, size: 14, color: AppTheme.inkMuted),
                 const SizedBox(width: 6),
-                Text(
-                  'Deze week: ${group.assignment}',
-                  style: AppTheme.caption.copyWith(color: AppTheme.teal),
+                Expanded(
+                  child: Text('Deze week: ${group.assignment}', style: AppTheme.meta),
                 ),
               ],
             ),

@@ -1,8 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/lucide_icon.dart';
+import 'friends_kit.dart';
 import '../data/friend_models.dart';
 import 'friend_block_action.dart';
 import 'friend_comments_sheet.dart';
@@ -61,7 +64,7 @@ class FriendFeedTimeline extends ConsumerWidget {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         for (final entry in days.entries) ...[
-          if (entry.key != days.keys.first) const SizedBox(height: 16),
+          if (entry.key != days.keys.first) const SizedBox(height: 18),
           _DayHeader(day: entry.key),
           const SizedBox(height: 10),
           AppCard(
@@ -110,26 +113,9 @@ class _DayHeader extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final scheme = Theme.of(context).colorScheme;
-    return Padding(
-      padding: const EdgeInsets.symmetric(horizontal: 4),
-      child: Row(
-        crossAxisAlignment: CrossAxisAlignment.baseline,
-        textBaseline: TextBaseline.alphabetic,
-        children: [
-          Expanded(
-            child: Text(
-              friendFeedDayTitle(day),
-              style: AppTheme.bodyStrong.copyWith(
-                fontSize: 17,
-                fontWeight: FontWeight.w700,
-                color: scheme.onSurface,
-              ),
-            ),
-          ),
-          Text(friendFeedDayDate(day), style: AppTheme.caption.copyWith(fontSize: 13)),
-        ],
-      ),
+    return FriendsHeading(
+      friendFeedDayTitle(day),
+      trailing: Text(friendFeedDayDate(day), style: AppTheme.meta),
     );
   }
 }
@@ -155,7 +141,6 @@ class _PostRow extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final scheme = Theme.of(context).colorScheme;
     final name = post.authorName.trim().isEmpty ? 'Een vriend' : post.authorName.trim();
     final sentence = _sentence(post);
 
@@ -192,7 +177,7 @@ class _PostRow extends StatelessWidget {
           const SizedBox(width: 12),
           Expanded(
             child: Padding(
-              padding: EdgeInsets.fromLTRB(0, 14, 16, isLast ? 4 : 8),
+              padding: const EdgeInsets.fromLTRB(0, 14, 12, 4),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
@@ -210,58 +195,57 @@ class _PostRow extends StatelessWidget {
                                 TextSpan(
                                   text: name,
                                   style: TextStyle(
-                                    fontWeight: FontWeight.w600,
-                                    color: scheme.onSurface,
+                                    fontWeight: FontWeight.w700,
+                                    color: AppTheme.ink,
                                   ),
                                 ),
                                 TextSpan(text: ' $sentence'),
                               ],
                             ),
-                            style: AppTheme.bodyStrong.copyWith(
-                              fontSize: 15,
-                              fontWeight: FontWeight.w400,
-                              height: 1.4,
-                              color: AppTheme.inkSoft,
-                            ),
+                            style: AppTheme.body.copyWith(height: 1.4),
                           ),
                         ),
                       ),
                       const SizedBox(width: 12),
                       Text(
                         _clock(post.createdAt.toLocal()),
-                        style: AppTheme.caption.copyWith(
-                          fontSize: 13,
-                          fontWeight: FontWeight.w500,
+                        style: AppTheme.meta.copyWith(
                           fontFeatures: const [FontFeature.tabularFigures()],
                         ),
                       ),
                     ],
                   ),
                   _Content(post: post),
-                  const SizedBox(height: 2),
-                  Row(
-                    children: [
-                      _Reaction(
-                        icon: post.likedByMe ? Icons.favorite : Icons.favorite_border,
-                        color: post.likedByMe ? AppTheme.flame : null,
-                        count: post.likeCount,
-                        tooltip: post.likedByMe ? 'Hart weghalen' : 'Hart geven',
-                        onPressed: onLike,
-                      ),
-                      const SizedBox(width: 6),
-                      _Reaction(
-                        icon: Icons.chat_bubble_outline,
-                        count: post.commentCount,
-                        tooltip: 'Reageren',
-                        onPressed: onComment,
-                      ),
-                      const Spacer(),
-                      _Reaction(
-                        icon: Icons.more_horiz,
-                        tooltip: 'Meer',
-                        onPressed: onMore,
-                      ),
-                    ],
+                  const SizedBox(height: 4),
+                  // Pulled left so the heart lines up with the text above.
+                  Transform.translate(
+                    offset: const Offset(-8, 0),
+                    child: Row(
+                      children: [
+                        _Reaction(
+                          icon: _Heart(liked: post.likedByMe),
+                          count: post.likeCount,
+                          tooltip: post.likedByMe ? 'Hart weghalen' : 'Hart geven',
+                          onPressed: onLike,
+                        ),
+                        _Reaction(
+                          icon: LucideIcon(
+                            LucideIcons.messageCircle,
+                            size: 19,
+                            color: AppTheme.inkMuted,
+                          ),
+                          count: post.commentCount,
+                          tooltip: 'Reageren',
+                          onPressed: onComment,
+                        ),
+                        const Spacer(),
+                        FriendsIconButton(
+                          icon: LucideIcons.ellipsis,
+                          tooltip: 'Meer',
+                          onPressed: onMore,
+                        ),
+                      ],
+                    ),
                   ),
                 ],
               ),
@@ -300,7 +284,6 @@ class _Content extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final scheme = Theme.of(context).colorScheme;
     final reference = post.reference?.trim() ?? '';
     final body = post.body.trim();
 
@@ -309,35 +292,33 @@ class _Content extends StatelessWidget {
         if (body.isEmpty && reference.isEmpty) return const SizedBox.shrink();
         return Container(
           width: double.infinity,
-          margin: const EdgeInsets.only(top: 10),
-          padding: const EdgeInsets.fromLTRB(16, 14, 16, 14),
+          margin: const EdgeInsets.only(top: 10, right: 4),
+          padding: const EdgeInsets.fromLTRB(14, 2, 0, 2),
           decoration: BoxDecoration(
-            color: AppTheme.tealTint,
-            borderRadius: BorderRadius.circular(AppTheme.radiusMd),
-            border: Border.all(color: AppTheme.tealSoft),
+            border: Border(left: BorderSide(color: AppTheme.lightTeal, width: 3)),
           ),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               if (body.isNotEmpty)
                 Text(
-                  '\u201C$body\u201D',
+                  body,
                   maxLines: 6,
                   overflow: TextOverflow.ellipsis,
                   style: TextStyle(
                     fontFamily: AppTheme.serifFontName,
                     fontSize: 16,
-                    height: 1.55,
-                    color: scheme.onSurface,
+                    height: 1.6,
+                    color: AppTheme.ink,
                   ),
                 ),
               if (reference.isNotEmpty) ...[
-                const SizedBox(height: 8),
+                const SizedBox(height: 6),
                 Text(
                   reference,
-                  style: AppTheme.bodyStrong.copyWith(
-                    fontSize: 13,
-                    color: AppTheme.isDark ? AppTheme.teal : AppTheme.tealStrong,
+                  style: AppTheme.meta.copyWith(
+                    fontWeight: FontWeight.w700,
+                    color: AppTheme.tealStrong,
                   ),
                 ),
               ],
@@ -355,66 +336,134 @@ class _Content extends StatelessWidget {
             body,
             maxLines: 6,
             overflow: TextOverflow.ellipsis,
-            style: AppTheme.bodyStrong.copyWith(
-              fontSize: 15,
-              fontWeight: FontWeight.w400,
-              height: 1.45,
-              color: scheme.onSurface,
-            ),
+            style: AppTheme.body.copyWith(color: AppTheme.ink),
           ),
         );
     }
   }
 }
 
+/// `.rx`: heart and reactions under a post, 40 high.
 class _Reaction extends StatelessWidget {
   const _Reaction({
     required this.icon,
     required this.tooltip,
-    this.count,
-    this.color,
+    required this.count,
     this.onPressed,
   });
 
-  final IconData icon;
+  final Widget icon;
   final String tooltip;
-  final int? count;
-  final Color? color;
+  final int count;
   final VoidCallback? onPressed;
 
   @override
   Widget build(BuildContext context) {
-    final tint = color ?? AppTheme.inkMuted;
+    AppTheme.dependOn(context);
     return Tooltip(
       message: tooltip,
       child: InkWell(
         onTap: onPressed,
-        borderRadius: BorderRadius.circular(AppTheme.radiusPill),
+        borderRadius: BorderRadius.circular(12),
         child: Container(
-          height: 44,
-          constraints: const BoxConstraints(minWidth: 44),
-          padding: const EdgeInsets.symmetric(horizontal: 6),
-          alignment: Alignment.center,
+          height: 40,
+          constraints: const BoxConstraints(minWidth: 40),
+          padding: const EdgeInsets.symmetric(horizontal: 8),
           child: Row(
             mainAxisSize: MainAxisSize.min,
             children: [
-              Icon(icon, size: 18, color: tint),
-              if (count != null) ...[
-                const SizedBox(width: 6),
-                Text(
-                  '$count',
-                  style: AppTheme.caption.copyWith(
-                    fontSize: 13,
-                    fontWeight: FontWeight.w500,
-                    color: tint,
-                    fontFeatures: const [FontFeature.tabularFigures()],
-                  ),
+              icon,
+              const SizedBox(width: 6),
+              Text(
+                '$count',
+                style: AppTheme.meta.copyWith(
+                  fontWeight: FontWeight.w600,
+                  fontFeatures: const [FontFeature.tabularFigures()],
                 ),
-              ],
+              ),
             ],
           ),
         ),
       ),
+    );
+  }
+}
+
+/// The heart: red and filled when given, with a pop and a ring at the tap.
+class _Heart extends StatefulWidget {
+  const _Heart({required this.liked});
+
+  final bool liked;
+
+  @override
+  State<_Heart> createState() => _HeartState();
+}
+
+class _HeartState extends State<_Heart> with SingleTickerProviderStateMixin {
+  late final AnimationController _pop = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 320),
+  );
+
+  @override
+  void didUpdateWidget(_Heart old) {
+    super.didUpdateWidget(old);
+    if (widget.liked && !old.liked && !MediaQuery.disableAnimationsOf(context)) {
+      _pop.forward(from: 0);
+    }
+  }
+
+  @override
+  void dispose() {
+    _pop.dispose();
+    super.dispose();
+  }
+
+  static const _red = Color(0xFFDC2626);
+
+  static const _filled =
+      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#DC2626" '
+      'stroke="#DC2626" stroke-width="2" stroke-linejoin="round">'
+      '${LucideIcons.heart}</svg>';
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    final heart = widget.liked
+        ? SvgPicture.string(_filled, width: 19, height: 19)
+        : LucideIcon(LucideIcons.heart, size: 19, color: AppTheme.inkMuted);
+    return AnimatedBuilder(
+      animation: _pop,
+      builder: (context, child) {
+        final t = _pop.value;
+        final running = _pop.isAnimating;
+        final ring = Curves.easeOut.transform(t);
+        final scale = !running
+            ? 1.0
+            : t < .4
+            ? 1 + .24 * Curves.ease.transform(t / .4)
+            : 1.24 - .24 * Curves.ease.transform((t - .4) / .6);
+        return Stack(
+          alignment: Alignment.center,
+          clipBehavior: Clip.none,
+          children: [
+            if (running)
+              Transform.scale(
+                scale: 1 + 1.2 * ring,
+                child: Container(
+                  width: 22,
+                  height: 22,
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    border: Border.all(color: _red.withValues(alpha: .6 * (1 - ring)), width: 2),
+                  ),
+                ),
+              ),
+            Transform.scale(scale: scale, child: child),
+          ],
+        );
+      },
+      child: heart,
     );
   }
 }

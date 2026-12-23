@@ -4,7 +4,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../core/notifications/permission_moment.dart'
     show maybeAskAfterFriendAction;
 import '../../../core/theme/app_theme.dart';
-import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/app_button.dart';
+import 'friends_kit.dart';
 import '../data/friend_models.dart';
 import '../data/friends_repository.dart';
 import 'friend_block_action.dart';
@@ -34,24 +35,13 @@ class _FriendRowState extends ConsumerState<FriendRow> {
 
   Future<void> _remove() async {
     final name = widget.friend.name.isEmpty ? 'deze vriend' : widget.friend.name;
-    final confirmed = await showDialog<bool>(
-      context: context,
-      builder: (context) => AlertDialog(
-        title: const Text('Uit je kring halen?'),
-        content: Text('$name ziet jouw berichten dan niet meer, en jij die van hen niet.'),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.of(context).pop(false),
-            child: const Text('Annuleren'),
-          ),
-          FilledButton(
-            onPressed: () => Navigator.of(context).pop(true),
-            child: const Text('Verwijderen'),
-          ),
-        ],
-      ),
+    final confirmed = await askFriendsConfirm(
+      context,
+      title: 'Uit je kring halen?',
+      body: '$name ziet jouw berichten dan niet meer, en jij die van hen niet.',
+      action: 'Verwijderen',
     );
-    if (confirmed != true || !mounted) return;
+    if (!confirmed || !mounted) return;
 
     setState(() => _busy = true);
     final ok = await ref.read(friendsRepositoryProvider).removeFriend(widget.friend.userId);
@@ -198,27 +188,15 @@ class _BlockedUserRowState extends ConsumerState<BlockedUserRow> {
 
   Future<void> _unblock() async {
     final who = widget.user.name.trim().isEmpty ? 'Deze persoon' : widget.user.name.trim();
-    final confirmed = await showDialog<bool>(
-      context: context,
-      builder: (dialogContext) => AlertDialog(
-        title: const Text('Blokkering opheffen?'),
-        content: Text(
-          '$who kan je daarna weer vinden en een verzoek sturen. Jullie worden '
+    final confirmed = await askFriendsConfirm(
+      context,
+      title: 'Blokkering opheffen?',
+      body: '$who kan je daarna weer vinden en een verzoek sturen. Jullie worden '
           'niet automatisch weer vrienden: dat vraagt een nieuw verzoek.',
-        ),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.of(dialogContext).pop(false),
-            child: const Text('Annuleren'),
-          ),
-          FilledButton(
-            onPressed: () => Navigator.of(dialogContext).pop(true),
-            child: const Text('Opheffen'),
-          ),
-        ],
-      ),
+      action: 'Opheffen',
+      danger: false,
     );
-    if (confirmed != true || !mounted) return;
+    if (!confirmed || !mounted) return;
 
     setState(() => _busy = true);
     final result = await ref.read(friendsRepositoryProvider).unblockFriend(widget.user.userId);
@@ -231,11 +209,10 @@ class _BlockedUserRowState extends ConsumerState<BlockedUserRow> {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final scheme = Theme.of(context).colorScheme;
     final user = widget.user;
 
     return Padding(
-      padding: const EdgeInsets.fromLTRB(14, 10, 10, 10),
+      padding: const EdgeInsets.fromLTRB(16, 11, 16, 11),
       child: Row(
         children: [
           FriendAvatar(name: user.name, image: user.image, size: 36),
@@ -245,14 +222,11 @@ class _BlockedUserRowState extends ConsumerState<BlockedUserRow> {
               user.name.isEmpty ? 'Iemand' : user.name,
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
-              style: AppTheme.bodyStrong.copyWith(fontSize: 14, color: scheme.onSurface),
+              style: friendNameStyle,
             ),
           ),
           const SizedBox(width: 8),
-          TextButton(
-            onPressed: _busy ? null : _unblock,
-            child: const Text('Opheffen'),
-          ),
+          FriendsSmallButton(label: 'Opheffen', onPressed: _busy ? null : _unblock),
         ],
       ),
     );
@@ -301,80 +275,81 @@ class _FriendRequestRowState extends ConsumerState<FriendRequestRow> {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final scheme = Theme.of(context).colorScheme;
     final user = widget.request.user;
 
-    return Padding(
-      padding: const EdgeInsets.fromLTRB(14, 10, 14, 10),
+    // Who is asking is worth looking at before answering, so the name opens
+    // their profile here too.
+    final person = FriendTapTarget(
+      onTap: () => openFriendProfile(context, user.userId),
       child: Row(
         children: [
-          // Who is asking is worth looking at before answering, so the name
-          // opens their profile here too.
+          FriendAvatar(name: user.name, image: user.image, size: 44),
+          const SizedBox(width: 12),
           Expanded(
-            child: FriendTapTarget(
-              onTap: () => openFriendProfile(context, user.userId),
-              child: Row(
-                children: [
-                  FriendAvatar(name: user.name, image: user.image, size: 40),
-                  const SizedBox(width: 12),
-                  Expanded(
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Text(
-                          user.name.isEmpty ? 'Iemand' : user.name,
-                          maxLines: 1,
-                          overflow: TextOverflow.ellipsis,
-                          style: AppTheme.bodyStrong.copyWith(
-                            fontSize: 14,
-                            color: scheme.onSurface,
-                          ),
-                        ),
-                        const SizedBox(height: 2),
-                        Text(
-                          widget.incoming ? 'Wil vrienden worden' : 'Verzoek verstuurd',
-                          style: AppTheme.caption.copyWith(fontSize: 12.5),
-                        ),
-                      ],
-                    ),
-                  ),
-                ],
-              ),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  user.name.isEmpty ? 'Iemand' : user.name,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: friendNameStyle,
+                ),
+                Text(
+                  widget.incoming ? 'Wil vrienden worden' : 'Verzoek verstuurd',
+                  style: AppTheme.meta,
+                ),
+              ],
             ),
           ),
-          const SizedBox(width: 8),
-          if (widget.incoming) ...[
-            CompactPillButton(
-              label: 'Accepteren',
-              onPressed: _busy ? null : () => _act('accept'),
-            ),
-            const SizedBox(width: 6),
-            TextButton(
-              onPressed: _busy ? null : () => _act('decline'),
-              child: const Text('Weigeren'),
-            ),
-          ] else
-            TextButton(
-              onPressed: _busy ? null : () => _act('cancel'),
-              child: const Text('Intrekken'),
-            ),
         ],
       ),
     );
-  }
-}
 
-/// The small filled pill the request row uses. [SiteButton] is full-width by
-/// default and 48 high; inside a row this has to be the compact one.
-class CompactPillButton extends StatelessWidget {
-  const CompactPillButton({super.key, required this.label, this.onPressed});
+    if (!widget.incoming) {
+      return Padding(
+        padding: const EdgeInsets.fromLTRB(16, 11, 16, 11),
+        child: Row(
+          children: [
+            Expanded(child: person),
+            const SizedBox(width: 8),
+            FriendsSmallButton(
+              label: 'Intrekken',
+              onPressed: _busy ? null : () => _act('cancel'),
+            ),
+          ],
+        ),
+      );
+    }
 
-  final String label;
-  final VoidCallback? onPressed;
-
-  @override
-  Widget build(BuildContext context) {
-    AppTheme.dependOn(context);
-    return SiteButton(label: label, onPressed: onPressed, expand: false, height: 40);
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(16, 14, 16, 11),
+      child: Column(
+        children: [
+          person,
+          const SizedBox(height: 10),
+          Row(
+            children: [
+              Expanded(
+                child: AppButton(
+                  label: 'Accepteren',
+                  size: AppButtonSize.small,
+                  onPressed: _busy ? null : () => _act('accept'),
+                ),
+              ),
+              const SizedBox(width: 8),
+              Expanded(
+                child: AppButton(
+                  label: 'Weigeren',
+                  kind: AppButtonKind.secondary,
+                  size: AppButtonSize.small,
+                  onPressed: _busy ? null : () => _act('decline'),
+                ),
+              ),
+            ],
+          ),
+        ],
+      ),
+    );
   }
 }

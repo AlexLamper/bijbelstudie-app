@@ -3,41 +3,9 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../../core/theme/app_theme.dart';
-import '../../../daily_goal/present/daily_goal_header_button.dart';
+import '../../../../core/ui/lucide_icon.dart';
 import '../../../friends/present/friends_entry_providers.dart';
 import '../../../friends/present/friends_providers.dart';
-
-/// The round buttons on the right of the Start tab's header.
-///
-/// The dagdoel ring, a vriendenkring button and a flame pill; the avatar lives
-/// in the tab bar.
-///
-class HomeHeaderActions extends StatelessWidget {
-  const HomeHeaderActions({super.key, required this.streak});
-
-  /// The streak pill, built by `HomeStreakIndicator` (which knows whether this
-  /// reader is on a daily streak or a week goal). Empty for a reader with
-  /// neither.
-  final Widget streak;
-
-  /// Diameter of the round buttons, and the height of the streak pill.
-  static const double buttonSize = 37;
-
-  @override
-  Widget build(BuildContext context) {
-    return Row(
-      mainAxisSize: MainAxisSize.min,
-      children: [
-        // Small enough that the greeting beside them stays on one line.
-        const DailyGoalHeaderButton(size: buttonSize),
-        const SizedBox(width: 6),
-        const FriendsCircleButton(size: buttonSize),
-        const SizedBox(width: 6),
-        streak,
-      ],
-    );
-  }
-}
 
 /// The vriendenkring button: a circle with a "two people" icon, a small red
 /// badge with the number of new posts, or - with no number to show - a plain
@@ -70,26 +38,24 @@ class FriendsCircleButton extends ConsumerWidget {
             clipBehavior: Clip.none,
             children: [
               Material(
-                color: scheme.surface,
-                shape: CircleBorder(side: BorderSide(color: scheme.outline)),
+                color: Colors.transparent,
+                shape: const CircleBorder(),
                 clipBehavior: Clip.antiAlias,
                 child: InkWell(
                   customBorder: const CircleBorder(),
                   onTap: () => context.push('/vriendenkring'),
                   child: SizedBox.square(
                     dimension: size,
-                    child: Icon(
-                      Icons.people_outline,
-                      size: size * 0.46,
-                      color: AppTheme.ink,
+                    child: Center(
+                      child: LucideIcon(LucideIcons.users, size: 24, color: AppTheme.ink),
                     ),
                   ),
                 ),
               ),
               if (badge > 0)
                 Positioned(
-                  top: -2,
-                  right: -2,
+                  top: 1,
+                  right: 0,
                   child: Container(
                     constraints: const BoxConstraints(minWidth: 18),
                     height: 18,

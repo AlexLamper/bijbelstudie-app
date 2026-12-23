@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
+import '../../../core/ui/lucide_icon.dart';
 import '../../../core/ui/user_avatar.dart';
 import '../data/friend_models.dart';
+import 'friends_kit.dart';
 
 /// A friend's picture or initials: the shared [UserAvatar] at feed size.
 class FriendAvatar extends StatelessWidget {
@@ -29,49 +31,53 @@ Future<void> showFriendPostMoreSheet(
 }) {
   return showModalBottomSheet<void>(
     context: context,
+    showDragHandle: true,
     builder: (sheetContext) => SafeArea(
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          const SizedBox(height: 8),
-          ListTile(
-            leading: const Icon(Icons.copy_outlined),
-            title: const Text('Tekst kopieren'),
-            onTap: () {
-              final reference = post.reference;
-              Clipboard.setData(
-                ClipboardData(
-                  text: reference == null || reference.isEmpty
-                      ? post.body
-                      : '${post.body}\n$reference',
-                ),
-              );
-              Navigator.of(sheetContext).pop();
-            },
-          ),
-          ListTile(
-            leading: const Icon(Icons.flag_outlined),
-            title: const Text('Melden'),
-            onTap: () {
-              Navigator.of(sheetContext).pop();
-              onReport();
-            },
-          ),
-          if (onBlock != null && post.authorId.isNotEmpty)
-            ListTile(
-              leading: const Icon(Icons.block_outlined),
-              title: Text(
-                post.authorName.isEmpty
-                    ? 'Deze persoon blokkeren'
-                    : '${post.authorName} blokkeren',
-              ),
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(20, 0, 20, 8),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            FriendsMenuLine(
+              icon: LucideIcons.copy,
+              label: 'Tekst kopieren',
               onTap: () {
+                final reference = post.reference;
+                Clipboard.setData(
+                  ClipboardData(
+                    text: reference == null || reference.isEmpty
+                        ? post.body
+                        : '${post.body}\n$reference',
+                  ),
+                );
                 Navigator.of(sheetContext).pop();
-                onBlock();
               },
             ),
-          const SizedBox(height: 8),
-        ],
+            const Divider(height: 1),
+            FriendsMenuLine(
+              icon: LucideIcons.flag,
+              label: 'Melden',
+              onTap: () {
+                Navigator.of(sheetContext).pop();
+                onReport();
+              },
+            ),
+            if (onBlock != null && post.authorId.isNotEmpty) ...[
+              const Divider(height: 1),
+              FriendsMenuLine(
+                icon: LucideIcons.ban,
+                danger: true,
+                label: post.authorName.isEmpty
+                    ? 'Deze persoon blokkeren'
+                    : '${post.authorName} blokkeren',
+                onTap: () {
+                  Navigator.of(sheetContext).pop();
+                  onBlock();
+                },
+              ),
+            ],
+          ],
+        ),
       ),
     ),
   );

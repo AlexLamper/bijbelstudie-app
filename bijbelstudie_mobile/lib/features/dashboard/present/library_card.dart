@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../core/theme/app_theme.dart';
-import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/app_button.dart';
 import '../../../core/ui/lucide_icon.dart';
 
 /// The way into the Bibliotheek (`/bronnen`) from Start: the belijdenissen,
@@ -27,41 +27,27 @@ class LibraryCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    return AppCard(
-      padding: const EdgeInsets.fromLTRB(16, 14, 12, 14),
+    return AppTile(
       onTap: () => context.go('/bronnen'),
       child: Row(
         children: [
-          Container(
-            width: 38,
-            height: 38,
-            // Neutral grey, not the brand green (Alex, Dec 2026).
-            decoration: BoxDecoration(
-              color: AppTheme.paperSunken,
-              borderRadius: BorderRadius.circular(AppTheme.radiusMd),
-            ),
-            alignment: Alignment.center,
-            child: LucideIcon(
-              LucideIcons.library,
-              size: 20,
-              color: AppTheme.inkSoft,
-            ),
-          ),
-          const SizedBox(width: 12),
+          LucideIcon(LucideIcons.library, size: 22, color: AppTheme.inkMuted),
+          const SizedBox(width: 14),
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text('Bibliotheek', style: AppTheme.bodyStrong),
+                Text('Bibliotheek', style: AppTheme.h3),
                 const SizedBox(height: 2),
                 Text(
                   'Belijdenis, catechismus, formulieren en de kerkorde.',
-                  style: AppTheme.caption,
+                  style: AppTheme.small,
                 ),
               ],
             ),
           ),
-          Icon(Icons.chevron_right, size: 20, color: AppTheme.inkFaint),
+          const SizedBox(width: 8),
+          LucideIcon(LucideIcons.chevronRight, size: 18, color: AppTheme.inkFaint),
         ],
       ),
     );

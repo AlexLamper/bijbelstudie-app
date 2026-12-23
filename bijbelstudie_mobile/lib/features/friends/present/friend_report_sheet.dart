@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/theme/app_theme.dart';
-import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/app_button.dart';
 import '../data/friend_models.dart';
 import '../data/friends_repository.dart';
 import 'friend_tap_target.dart';
@@ -109,7 +109,7 @@ class _FriendReportSheetState extends ConsumerState<_FriendReportSheet> {
             children: [
               Text(
                 _isComment ? 'Reactie melden' : 'Bericht melden',
-                style: AppTheme.displaySmall,
+                style: AppTheme.h2,
               ),
               const SizedBox(height: 6),
               Text(
@@ -117,7 +117,7 @@ class _FriendReportSheetState extends ConsumerState<_FriendReportSheet> {
                     ? 'Wat is er mis? We kijken ernaar en de melder blijft anoniem.'
                     : 'Wat is er mis met wat $who deelde? We kijken ernaar en de '
                           'melder blijft anoniem.',
-                style: AppTheme.bodyMuted,
+                style: AppTheme.meta,
               ),
               const SizedBox(height: 10),
               // Plain tappable rows rather than RadioListTile: the Radio API
@@ -152,8 +152,9 @@ class _FriendReportSheetState extends ConsumerState<_FriendReportSheet> {
                 ),
               ],
               const SizedBox(height: 12),
-              SiteButton(
+              AppButton(
                 label: 'Melden',
+                kind: _reason == null ? AppButtonKind.off : AppButtonKind.primary,
                 loading: _busy,
                 // No reason picked is nothing to send: the server refuses a
                 // slug outside REPORT_REASONS with a 400, so the button waits
@@ -191,10 +192,17 @@ class _ReasonRow extends StatelessWidget {
         padding: const EdgeInsets.symmetric(vertical: 11, horizontal: 4),
         child: Row(
           children: [
-            Icon(
-              selected ? Icons.radio_button_checked : Icons.radio_button_unchecked,
-              size: 20,
-              color: selected ? AppTheme.teal : AppTheme.inkMuted,
+            Container(
+              width: 20,
+              height: 20,
+              decoration: BoxDecoration(
+                shape: BoxShape.circle,
+                color: AppTheme.surface,
+                border: Border.all(
+                  color: selected ? AppTheme.lightTeal : AppTheme.inkFaint,
+                  width: selected ? 6 : 2,
+                ),
+              ),
             ),
             const SizedBox(width: 12),
             Expanded(

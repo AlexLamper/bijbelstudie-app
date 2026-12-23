@@ -17,6 +17,10 @@ import 'notes_providers.dart';
 import 'sync_rejection_notice.dart';
 import 'verse_action_sheet.dart';
 import '../../../core/ui/haptics.dart';
+import '../../../core/ui/lucide_icon.dart';
+import '../../../core/ui/press_down.dart';
+import '../../../core/ui/pressable.dart';
+import 'note_art.dart';
 
 /// Everything the reader has written down, as a list they can scan.
 ///
@@ -78,29 +82,24 @@ class _NotesScreenState extends ConsumerState<NotesScreen>
     listenForSyncRejections(context, ref);
 
     return Scaffold(
-      backgroundColor: AppTheme.surface,
-      floatingActionButton: FloatingActionButton(
-        onPressed: _addLooseNote,
-        backgroundColor: AppTheme.teal,
-        foregroundColor: Colors.white,
-        elevation: 6,
-        shape: const CircleBorder(),
-        tooltip: 'Nieuwe notitie',
-        child: const Icon(Icons.add, size: 26),
-      ),
+      backgroundColor: Theme.of(context).scaffoldBackgroundColor,
+      floatingActionButton: _NewNoteButton(onTap: _addLooseNote),
       body: SafeArea(
         bottom: false,
         child: Column(
           children: [
             _Header(controller: _tabController),
             Expanded(
-              child: TabBarView(
-                controller: _tabController,
-                children: const [
-                  _NotesTab(),
-                  _HighlightsTab(),
-                  _BookmarksTab(),
-                ],
+              child: ColoredBox(
+                color: AppTheme.surface,
+                child: TabBarView(
+                  controller: _tabController,
+                  children: const [
+                    _NotesTab(),
+                    _HighlightsTab(),
+                    _BookmarksTab(),
+                  ],
+                ),
               ),
             ),
           ],
@@ -123,53 +122,140 @@ class _Header extends ConsumerWidget {
     final notes = ref.watch(notesListProvider).value?.length ?? 0;
     final highlights = ref.watch(highlightsListProvider).value?.length ?? 0;
 
-    return PageHeader(
-      title: 'Notities',
-      meta: '${_plural(notes, 'notitie', 'notities')} · '
-          '${_plural(highlights, 'markering', 'markeringen')}',
-      bottomPadding: 20,
-      below: Padding(
-        padding: const EdgeInsets.only(top: 20),
-        child: TourAnchor(
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        PageHeader(
+          title: 'Notities',
+          meta: '${_plural(notes, 'notitie', 'notities')} · '
+              '${_plural(highlights, 'markering', 'markeringen')}',
+          bottomPadding: 12,
+        ),
+        TourAnchor(
           id: TourAnchorIds.notesTabs,
-          child: AnimatedBuilder(
-            // The controller only notifies once the index has settled; the
-            // animation tracks the swipe, so the mark hands over with it.
-            animation: controller.animation ?? controller,
-            builder: (context, _) => AppUnderlineTabs(
-              labels: const ['Notities', 'Markeringen', 'Bladwijzers'],
-              padding: const EdgeInsets.symmetric(
-                horizontal: PageHeader.horizontalInset,
+          child: _Tabs(controller: controller),
+        ),
+      ],
+    );
+  }
+
+  static String _plural(int count, String one, String many) =>
+      '$count ${count == 1 ? one : many}';
+}
+
+/// The three lists as equal tabs; the green line follows the swipe.
+class _Tabs extends StatelessWidget {
+  const _Tabs({required this.controller});
+
+  final TabController controller;
+
+  static const _labels = ['Notities', 'Markeringen', 'Bladwijzers'];
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    final animation = controller.animation!;
+    return Container(
+      decoration: BoxDecoration(
+        border: Border(bottom: BorderSide(color: AppTheme.rule)),
+      ),
+      child: AnimatedBuilder(
+        animation: animation,
+        builder: (context, _) {
+          final at = animation.value;
+          return Stack(
+            children: [
+              Row(
+                children: [
+                  for (var i = 0; i < _labels.length; i++)
+                    Expanded(
+                      child: Semantics(
+                        button: true,
+                        selected: at.round() == i,
+                        child: InkWell(
+                          onTap: () => controller.animateTo(i),
+                          child: SizedBox(
+                            height: 48,
+                            child: Center(
+                              child: Text(
+                                _labels[i],
+                                maxLines: 1,
+                                style: AppTheme.bodyStrong.copyWith(
+                                  fontSize: 14.5,
+                                  fontWeight: at.round() == i
+                                      ? FontWeight.w700
+                                      : FontWeight.w600,
+                                  color: at.round() == i
+                                      ? AppTheme.tealStrong
+                                      : AppTheme.inkMuted,
+                                ),
+                              ),
+                            ),
+                          ),
+                        ),
+                      ),
+                    ),
+                ],
               ),
-              gap: 26,
-              bottomGap: 13,
-              underlineWidth: 2.5,
-              underlineRadius: 2,
-              // Onto the header's own hairline rather than above it.
-              underlineOffset: 1,
-              selectedIndex: _headerTab,
-              onChanged: controller.animateTo,
+              Positioned.fill(
+                top: null,
+                child: Align(
+                  alignment: Alignment(at - 1, 0),
+                  child: const FractionallySizedBox(
+                    widthFactor: 1 / 3,
+                    child: SizedBox(
+                      height: 3,
+                      child: ColoredBox(color: AppTheme.lightTeal),
+                    ),
+                  ),
+                ),
+              ),
+            ],
+          );
+        },
+      ),
+    );
+  }
+}
+
+/// The round green plus on its edge (`.node`).
+class _NewNoteButton extends StatelessWidget {
+  const _NewNoteButton({required this.onTap});
+
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final radius = BorderRadius.circular(AppTheme.radiusPill);
+    return Tooltip(
+      message: 'Nieuwe notitie',
+      child: Semantics(
+        button: true,
+        label: 'Nieuwe notitie',
+        child: PressDown(
+          depth: 6,
+          radius: radius,
+          edge: AppTheme.tealEdge,
+          onTap: AppHaptics.tap(onTap),
+          child: Container(
+            width: 56,
+            height: 56,
+            decoration: const BoxDecoration(
+              color: AppTheme.lightTeal,
+              shape: BoxShape.circle,
+            ),
+            alignment: Alignment.center,
+            child: const LucideIcon(
+              LucideIcons.plus,
+              size: 26,
+              color: Colors.white,
+              strokeWidth: 2.4,
             ),
           ),
         ),
       ),
     );
   }
-
-  /// Which tab the header marks while a swipe is in progress.
-  ///
-  /// `controller.index` is stale for the whole gesture - it only moves on the
-  /// scroll-end notification - so the mark used to jump only once the page had
-  /// settled. A tap sets the target index up front (`indexIsChanging`), which is
-  /// the one case where the index is the right answer and the animation is not.
-  int get _headerTab {
-    final animation = controller.animation;
-    if (controller.indexIsChanging || animation == null) return controller.index;
-    return animation.value.round();
-  }
-
-  static String _plural(int count, String one, String many) =>
-      '$count ${count == 1 ? one : many}';
 }
 
 class _NotesTab extends ConsumerWidget {
@@ -186,8 +272,8 @@ class _NotesTab extends ConsumerWidget {
         data: (notes) {
           if (notes.isEmpty) {
             return const _Fill(
-              child: AppEmptyState(
-                icon: Icons.edit_note,
+              child: ArtState(
+                art: 'letter',
                 title: 'Nog geen notities',
                 description:
                     'Houd een vers ingedrukt in de lezer om er een notitie bij te schrijven.',
@@ -222,8 +308,8 @@ class _HighlightsTab extends ConsumerWidget {
         data: (highlights) {
           if (highlights.isEmpty) {
             return const _Fill(
-              child: AppEmptyState(
-                icon: Icons.brush_outlined,
+              child: ArtState(
+                art: 'wisdom',
                 title: 'Nog geen markeringen',
                 description: 'Houd een vers ingedrukt en kies een kleur.',
               ),
@@ -258,8 +344,8 @@ class _BookmarksTab extends ConsumerWidget {
         data: (bookmarks) {
           if (bookmarks.isEmpty) {
             return const _Fill(
-              child: AppEmptyState(
-                icon: Icons.bookmark_outline,
+              child: ArtState(
+                art: 'tent',
                 title: 'Nog geen bladwijzers',
                 description: 'Bewaar een vers om er later snel bij te komen.',
               ),
@@ -291,15 +377,12 @@ class _BookmarksTab extends ConsumerWidget {
                       date: dutchRelativeDate(bookmark.updatedAt),
                     ),
                     if (bookmark.label != null) ...[
-                      const SizedBox(height: 8),
+                      const SizedBox(height: 6),
                       Text(
                         bookmark.label!,
                         maxLines: 2,
                         overflow: TextOverflow.ellipsis,
-                        style: AppTheme.bodyMuted.copyWith(
-                          height: 1.6,
-                          color: AppTheme.ink,
-                        ),
+                        style: AppTheme.body.copyWith(color: AppTheme.ink),
                       ),
                     ],
                   ],
@@ -454,8 +537,9 @@ class _LoadError extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const AppEmptyState(
-      icon: Icons.wifi_off_outlined,
+    return const ArtState(
+      art: 'boat',
+      asleep: true,
       title: 'Niet geladen',
       description: 'Controleer je verbinding en probeer het opnieuw.',
     );

@@ -2,7 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../../core/theme/app_theme.dart';
+import '../../../../core/ui/app_button.dart';
 import '../../../../core/ui/app_widgets.dart';
+import '../../../../core/ui/lucide_icon.dart';
 
 /// "Je mist wat je vrienden lezen" - what the Start tab shows a reader whose
 /// contacts are not connected and who has no kring yet.
@@ -26,7 +28,6 @@ class MissingFriendsCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final scheme = Theme.of(context).colorScheme;
 
     return AppCard(
       padding: const EdgeInsets.all(16),
@@ -35,15 +36,12 @@ class MissingFriendsCard extends StatelessWidget {
         children: [
           Row(
             children: [
-              const IconChip(icon: Icons.people_outline, size: 40, iconSize: 20),
+              LucideIcon(LucideIcons.users, size: 24, color: AppTheme.inkMuted),
               const SizedBox(width: 12),
               Expanded(
                 child: Text(
                   'Je mist wat je vrienden lezen',
-                  style: AppTheme.bodyStrong.copyWith(
-                    fontSize: 15,
-                    color: scheme.onSurface,
-                  ),
+                  style: AppTheme.h3,
                 ),
               ),
             ],
@@ -55,9 +53,8 @@ class MissingFriendsCard extends StatelessWidget {
             style: AppTheme.bodyMuted.copyWith(fontSize: 13.5),
           ),
           const SizedBox(height: 14),
-          SiteButton(
+          AppButton(
             label: 'Verbind contacten',
-            icon: Icons.contacts_outlined,
             onPressed: () => context.push('/vriendenkring'),
           ),
           const SizedBox(height: 4),

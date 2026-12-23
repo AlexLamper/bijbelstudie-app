@@ -2,7 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/app_button.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/lucide_icon.dart';
+import 'friends_kit.dart';
 import '../data/friend_models.dart';
 import '../data/friends_repository.dart';
 import 'friend_post_card.dart' show FriendAvatar;
@@ -38,8 +41,8 @@ class FriendSuggestionsSection extends ConsumerWidget {
   Widget _stateBox(Widget child) => Column(
     crossAxisAlignment: CrossAxisAlignment.stretch,
     children: [
-      const SectionHeader(title: _title),
-      const SizedBox(height: 12),
+      const FriendsHeading(_title),
+      const SizedBox(height: 10),
       child,
       ?footer,
     ],
@@ -70,22 +73,23 @@ class FriendSuggestionsSection extends ConsumerWidget {
     }
     if (people.isEmpty) {
       return _stateBox(AppCard(
-        padding: const EdgeInsets.all(20),
+        padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 16),
         child: Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
+            const FriendsArt('runner', size: 104),
+            const SizedBox(height: 6),
             Text(
               'Nog geen suggesties. Die komen er zodra je vrienden hebt of je contacten '
               'verbindt.',
               textAlign: TextAlign.center,
-              style: AppTheme.caption.copyWith(fontSize: 13.5),
+              style: AppTheme.meta,
             ),
             if (onDiscover != null) ...[
               const SizedBox(height: 14),
-              SiteOutlineButton(
+              AppButton(
                 label: 'Ontdek mensen',
-                icon: Icons.search,
-                height: 44,
+                kind: AppButtonKind.secondary,
+                leadingWidget: LucideIcon(LucideIcons.search, size: 18, color: AppTheme.ink),
                 onPressed: onDiscover,
               ),
             ],
@@ -101,25 +105,23 @@ class FriendSuggestionsSection extends ConsumerWidget {
     ];
 
     return AppCard(
-      padding: EdgeInsets.fromLTRB(0, 6, 0, footer == null ? 16 : 4),
+      padding: EdgeInsets.fromLTRB(0, 8, 0, footer == null ? 14 : 6),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Padding(
-            padding: const EdgeInsets.only(left: 16, right: 6),
+            padding: const EdgeInsets.only(left: 16, right: 8),
             child: Row(
               children: [
-                Expanded(child: Text(_title, style: AppTheme.displayBase)),
+                Expanded(child: Text(_title, style: AppTheme.h3)),
                 if (onDiscover != null)
                   TextButton(
                     onPressed: onDiscover,
                     style: TextButton.styleFrom(
                       minimumSize: const Size(44, 44),
                       padding: const EdgeInsets.symmetric(horizontal: 10),
-                      foregroundColor: AppTheme.isDark
-                          ? AppTheme.teal
-                          : AppTheme.tealStrong,
-                      textStyle: AppTheme.bodyStrong.copyWith(fontSize: 14),
+                      foregroundColor: AppTheme.tealStrong,
+                      textStyle: AppTheme.buttonLabel.copyWith(fontSize: 13.5),
                     ),
                     child: const Text('Alles'),
                   )
@@ -128,7 +130,7 @@ class FriendSuggestionsSection extends ConsumerWidget {
               ],
             ),
           ),
-          const SizedBox(height: 6),
+          const SizedBox(height: 12),
           if (visible.isEmpty)
             Padding(
               padding: const EdgeInsets.only(left: 16, right: 6),
@@ -137,7 +139,7 @@ class FriendSuggestionsSection extends ConsumerWidget {
                   Expanded(
                     child: Text(
                       'Je bent helemaal bij.',
-                      style: AppTheme.bodyMuted.copyWith(fontSize: 15),
+                      style: AppTheme.body,
                     ),
                   ),
                   TextButton(
@@ -160,7 +162,7 @@ class FriendSuggestionsSection extends ConsumerWidget {
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
                     for (final (i, person) in visible.indexed) ...[
-                      if (i > 0) const SizedBox(width: 10),
+                      if (i > 0) const SizedBox(width: 12),
                       FriendSuggestionCard(
                         key: ValueKey(person.userId),
                         person: person,
@@ -258,8 +260,8 @@ class _FriendSuggestionCardState extends ConsumerState<FriendSuggestionCard> {
               // The mark sits on the edge of the face; the tap area around it
               // is a full 44.
               Positioned(
-                top: -9,
-                right: -3,
+                top: -10,
+                right: -9,
                 child: Semantics(
                   button: true,
                   label: 'Verberg $name',
@@ -275,11 +277,18 @@ class _FriendSuggestionCardState extends ConsumerState<FriendSuggestionCard> {
                           width: 24,
                           height: 24,
                           decoration: BoxDecoration(
-                            color: AppTheme.paperSunkenStrong,
+                            color: AppTheme.rule,
                             shape: BoxShape.circle,
                             border: Border.all(color: scheme.surface, width: 2),
                           ),
-                          child: Icon(Icons.close, size: 13, color: AppTheme.inkSoft),
+                          child: Center(
+                            child: LucideIcon(
+                              LucideIcons.x,
+                              size: 13,
+                              strokeWidth: 2.6,
+                              color: AppTheme.inkSoft,
+                            ),
+                          ),
                         ),
                       ),
                     ),
@@ -289,38 +298,24 @@ class _FriendSuggestionCardState extends ConsumerState<FriendSuggestionCard> {
             ],
           ),
           const SizedBox(height: 10),
-          Text(
-            name,
-            maxLines: 1,
-            overflow: TextOverflow.ellipsis,
-            style: AppTheme.bodyStrong.copyWith(fontSize: 15, color: scheme.onSurface),
-          ),
-          if (why != null) ...[
-            const SizedBox(height: 2),
-            Text(
-              why,
-              maxLines: 1,
-              overflow: TextOverflow.ellipsis,
-              style: AppTheme.caption.copyWith(fontSize: 12.5),
-            ),
-          ],
-          const SizedBox(height: 12),
+          Text(name, maxLines: 1, overflow: TextOverflow.ellipsis, style: friendNameStyle),
+          Text(why ?? '', maxLines: 1, overflow: TextOverflow.ellipsis, style: AppTheme.small),
+          const SizedBox(height: 10),
           const Spacer(),
-          SizedBox(
-            width: double.infinity,
-            child: _sent
-                ? const SiteOutlineButton(
-                    label: 'Verstuurd',
-                    icon: Icons.check,
-                    height: 40,
-                    onPressed: null,
-                  )
-                : SiteButton(
-                    label: _busy ? 'Versturen...' : 'Toevoegen',
-                    icon: _busy ? null : Icons.add,
-                    height: 40,
-                    onPressed: _busy ? null : _invite,
-                  ),
+          FriendsSmallButton(
+            label: _sent
+                ? 'Verstuurd'
+                : _busy
+                ? 'Versturen...'
+                : 'Toevoegen',
+            icon: _sent
+                ? LucideIcons.check
+                : _busy
+                ? null
+                : LucideIcons.plus,
+            done: _sent,
+            expand: true,
+            onPressed: _busy ? null : _invite,
           ),
         ],
       ),
@@ -370,7 +365,6 @@ class _FriendSuggestionRowState extends ConsumerState<FriendSuggestionRow> {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final scheme = Theme.of(context).colorScheme;
     final person = widget.person;
     // Never formatted here: `mutualLabel` is null for an unknown count and for
     // zero alike, so "0 gezamenlijke vrienden" cannot be said.
@@ -380,10 +374,10 @@ class _FriendSuggestionRowState extends ConsumerState<FriendSuggestionRow> {
     return FriendTapTarget(
       onTap: () => openFriendProfile(context, person.userId),
       child: Padding(
-        padding: const EdgeInsets.fromLTRB(14, 10, 14, 10),
+        padding: const EdgeInsets.fromLTRB(16, 11, 16, 11),
         child: Row(
           children: [
-            FriendAvatar(name: person.name, image: person.image, size: 40),
+            FriendAvatar(name: person.name, image: person.image, size: 44),
             const SizedBox(width: 12),
             Expanded(
               child: Column(
@@ -393,40 +387,27 @@ class _FriendSuggestionRowState extends ConsumerState<FriendSuggestionRow> {
                     person.name.trim().isEmpty ? 'Een lezer' : person.name,
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
-                    style: AppTheme.bodyStrong.copyWith(
-                      fontSize: 14,
-                      color: scheme.onSurface,
-                    ),
+                    style: friendNameStyle,
                   ),
-                  if (mutual != null) ...[
-                    const SizedBox(height: 2),
+                  if (mutual != null)
                     Text(
                       mutual,
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
-                      style: AppTheme.caption.copyWith(fontSize: 12.5),
+                      style: AppTheme.meta,
                     ),
-                  ],
                 ],
               ),
             ),
             const SizedBox(width: 8),
             if (_sent)
-              Padding(
-                padding: const EdgeInsets.only(right: 6),
-                child: Text(
-                  'Verzoek verstuurd',
-                  style: AppTheme.caption.copyWith(fontSize: 12.5),
-                ),
-              )
+              Text('Verzoek verstuurd', style: AppTheme.meta)
             else
-              SiteButton(
-                // "Toevoegen", not "Uitnodigen": this person already uses the
-                // app, and "Uitnodigen" is what the contacts without it get.
+              // "Toevoegen", not "Uitnodigen": this person already uses the
+              // app, and "Uitnodigen" is what the contacts without it get.
+              FriendsSmallButton(
                 label: _busy ? 'Versturen...' : 'Toevoegen',
-                icon: _busy ? null : Icons.add,
-                expand: false,
-                height: 40,
+                icon: _busy ? null : LucideIcons.plus,
                 onPressed: _busy ? null : _invite,
               ),
           ],

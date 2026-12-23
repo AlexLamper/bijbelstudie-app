@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
 
 import '../../../core/theme/app_theme.dart';
-import '../../dashboard/present/widgets/home_header_actions.dart' show StreakFlamePill;
+import '../../../core/ui/lucide_icon.dart';
+import 'friends_kit.dart';
 import '../data/friend_models.dart';
 import 'friend_post_card.dart' show FriendAvatar;
 import 'friend_profile_screen.dart' show openFriendProfile;
@@ -34,7 +35,6 @@ class FriendListRow extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final scheme = Theme.of(context).colorScheme;
     final name = friend.name.isEmpty ? 'Een vriend' : friend.name;
 
     return Semantics(
@@ -44,13 +44,13 @@ class FriendListRow extends StatelessWidget {
       child: FriendTapTarget(
         onTap: () => openFriendProfile(context, friend.userId),
         child: ConstrainedBox(
-          constraints: const BoxConstraints(minHeight: 72),
+          constraints: const BoxConstraints(minHeight: 68),
           child: Padding(
             padding: const EdgeInsets.fromLTRB(16, 12, 16, 12),
             child: Row(
               children: [
                 FriendAvatar(name: friend.name, image: friend.image, size: 44),
-                const SizedBox(width: 14),
+                const SizedBox(width: 12),
                 Expanded(
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
@@ -60,30 +60,18 @@ class FriendListRow extends StatelessWidget {
                         name,
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
-                        style: AppTheme.bodyStrong.copyWith(
-                          fontSize: 15,
-                          color: scheme.onSurface,
-                        ),
+                        style: friendNameStyle,
                       ),
-                      const SizedBox(height: 2),
-                      Text(
-                        subtitle,
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: AppTheme.caption.copyWith(fontSize: 13),
-                      ),
+                      Text(subtitle, maxLines: 1, overflow: TextOverflow.ellipsis, style: AppTheme.meta),
                     ],
                   ),
                 ),
                 if (friend.streak > 0) ...[
                   const SizedBox(width: 8),
-                  StreakFlamePill(
-                    label: '${friend.streak}',
-                    semanticsLabel: 'Reeks van ${friend.streak} dagen',
-                  ),
+                  FriendFlame(days: friend.streak),
                 ],
-                const SizedBox(width: 8),
-                Icon(Icons.chevron_right, size: 20, color: AppTheme.inkMuted),
+                const SizedBox(width: 12),
+                LucideIcon(LucideIcons.chevronRight, size: 20, color: AppTheme.inkMuted),
               ],
             ),
           ),

@@ -5,7 +5,10 @@ import 'package:share_plus/share_plus.dart';
 
 import '../../../core/theme/app_theme.dart';
 import '../../../core/config/app_config.dart';
+import '../../../core/ui/app_button.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/lucide_icon.dart';
+import 'friends_kit.dart';
 import '../../referral/data/referral_repository.dart';
 import '../data/friend_models.dart';
 import '../data/friends_repository.dart';
@@ -126,22 +129,19 @@ class _FriendsScreenState extends ConsumerState<FriendsScreen> {
     final tab = _tab;
 
     return Scaffold(
-      appBar: AppBar(
-        centerTitle: true,
-        title: Text(
-          'Vriendenkring',
-          style: AppTheme.screenTitle.copyWith(fontSize: 19),
-        ),
+      appBar: FriendsHeader(
+        title: 'Vriendenkring',
         actions: [
           if (tab != 2)
-            IconButton(
+            FriendsIconButton(
               tooltip: 'Zoek mensen',
-              icon: const Icon(Icons.search, size: 24),
+              icon: LucideIcons.search,
+              size: 22,
+              color: AppTheme.ink,
               onPressed: () => _show(2, searching: true),
             ),
-          const SizedBox(width: 4),
         ],
-        bottom: _UnderlinedTabs(
+        below: _UnderlinedTabs(
           labels: const ['Overzicht', 'Je vrienden', 'Ontdek'],
           selected: tab,
           onChanged: _show,
@@ -155,33 +155,33 @@ class _FriendsScreenState extends ConsumerState<FriendsScreen> {
             : tab == 1
             ? _KringTab(onDiscover: () => _show(2))
             : ListView(
-                padding: const EdgeInsets.only(bottom: 40),
+                padding: EdgeInsets.fromLTRB(
+                  20,
+                  16,
+                  20,
+                  40 + MediaQuery.paddingOf(context).bottom,
+                ),
                 physics: const AlwaysScrollableScrollPhysics(),
                 children: [
-                  Padding(
-                    padding: const EdgeInsets.fromLTRB(16, 16, 16, 0),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.stretch,
-                      children: [
-                        // Waiting requests first: under the suggestions they
-                        // were off screen and easy to miss.
-                        _IncomingRequests(async: requestsAsync),
-                        _PeopleYouMayKnow(
-                          onConnect: _connectContacts,
-                          onDiscover: () => _show(2),
-                        ),
-                        if (gated) ...[
-                          Text(
-                            'Liever zonder je contacten? Nodig iemand uit met je link of code.',
-                            style: AppTheme.caption.copyWith(fontSize: 13),
-                          ),
-                          const SizedBox(height: 10),
-                          const InviteFriendsCard(),
-                        ] else
-                          const _Feed(),
-                      ],
-                    ),
+                  // Waiting requests first: under the suggestions they were
+                  // off screen and easy to miss.
+                  _IncomingRequests(async: requestsAsync),
+                  _PeopleYouMayKnow(
+                    onConnect: _connectContacts,
+                    onDiscover: () => _show(2),
                   ),
+                  if (gated) ...[
+                    Padding(
+                      padding: const EdgeInsets.symmetric(horizontal: 2),
+                      child: Text(
+                        'Liever zonder je contacten? Nodig iemand uit met je link of code.',
+                        style: AppTheme.meta,
+                      ),
+                    ),
+                    const SizedBox(height: 10),
+                    const InviteFriendsCard(),
+                  ] else
+                    const _Feed(),
                 ],
               ),
       ),
@@ -190,7 +190,7 @@ class _FriendsScreenState extends ConsumerState<FriendsScreen> {
 }
 
 /// Three equal tabs over the full width; the line glides to the open one.
-class _UnderlinedTabs extends StatelessWidget implements PreferredSizeWidget {
+class _UnderlinedTabs extends StatelessWidget {
   const _UnderlinedTabs({
     required this.labels,
     required this.selected,
@@ -202,15 +202,14 @@ class _UnderlinedTabs extends StatelessWidget implements PreferredSizeWidget {
   final ValueChanged<int> onChanged;
 
   @override
-  Size get preferredSize => const Size.fromHeight(48);
-
-  @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final active = AppTheme.isDark ? AppTheme.teal : AppTheme.tealStrong;
     final still = MediaQuery.disableAnimationsOf(context);
-    return SizedBox(
+    return Container(
       height: 48,
+      decoration: BoxDecoration(
+        border: Border(bottom: BorderSide(color: AppTheme.rule)),
+      ),
       child: Stack(
         children: [
           Row(
@@ -232,10 +231,9 @@ class _UnderlinedTabs extends StatelessWidget implements PreferredSizeWidget {
                           label,
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
-                          style: AppTheme.bodyStrong.copyWith(
-                            fontSize: 15,
-                            fontWeight: i == selected ? FontWeight.w700 : FontWeight.w500,
-                            color: i == selected ? active : AppTheme.inkMuted,
+                          style: friendNameStyle.copyWith(
+                            fontWeight: i == selected ? FontWeight.w700 : FontWeight.w600,
+                            color: i == selected ? AppTheme.tealStrong : AppTheme.inkMuted,
                           ),
                         ),
                       ),
@@ -247,11 +245,11 @@ class _UnderlinedTabs extends StatelessWidget implements PreferredSizeWidget {
           IgnorePointer(
             child: AnimatedAlign(
               duration: still ? Duration.zero : const Duration(milliseconds: 260),
-              curve: Curves.easeOutCubic,
+              curve: const Cubic(.33, 1, .68, 1),
               alignment: Alignment(-1 + 2 * selected / (labels.length - 1), 1),
               child: FractionallySizedBox(
                 widthFactor: 1 / labels.length,
-                child: Container(height: 3, color: AppTheme.teal),
+                child: Container(height: 3, color: AppTheme.lightTeal),
               ),
             ),
           ),
@@ -290,7 +288,7 @@ class _PeopleYouMayKnow extends ConsumerWidget {
       // say so instead of leaving the entry point out without a word.
       final contactsDown = AppConfig.contactMatchingEnabled && offeredAsync.value == false;
       return Padding(
-        padding: const EdgeInsets.only(bottom: 16),
+        padding: const EdgeInsets.only(bottom: 22),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
@@ -317,24 +315,24 @@ class _PeopleYouMayKnow extends ConsumerWidget {
     }
 
     return Padding(
-      padding: const EdgeInsets.only(bottom: 16),
+      padding: const EdgeInsets.only(bottom: 22),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           if (!connected) ...[
-            const SectionHeader(
-              title: 'Vind je vrienden',
-              // Short on purpose now that the card under it carries the
-              // disclosure: two paragraphs of explaining read as a warning.
+            // Short on purpose now that the card under it carries the
+            // disclosure: two paragraphs of explaining read as a warning.
+            const FriendsHeading(
+              'Vind je vrienden',
               description: 'Zie wie je al kent. Je kiest zelf wie je uitnodigt.',
             ),
             const SizedBox(height: 12),
             ConnectContactsButton(onPressed: onConnect),
-            const SizedBox(height: 16),
+            const SizedBox(height: 22),
           ],
           FriendSuggestionsSection(
             onDiscover: onDiscover,
-            footer: connected ? _RescanButton(onPressed: onConnect, quiet: true) : null,
+            footer: connected ? _RescanButton(onPressed: onConnect) : null,
           ),
         ],
       ),
@@ -346,34 +344,27 @@ class _PeopleYouMayKnow extends ConsumerWidget {
 /// build words it, so for a reader who connected under older wording the
 /// current lines are printed right under it.
 class _RescanButton extends ConsumerWidget {
-  const _RescanButton({required this.onPressed, this.quiet = false});
+  const _RescanButton({required this.onPressed});
 
   final VoidCallback onPressed;
-
-  /// Under the people in their card: smaller and grey, centred.
-  final bool quiet;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final current = ref.watch(contactsDisclosureCurrentProvider).value ?? true;
     return Column(
-      crossAxisAlignment: quiet ? CrossAxisAlignment.center : CrossAxisAlignment.start,
+      crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        if (quiet) const SizedBox(height: 4),
-        TextButton.icon(
+        const SizedBox(height: 6),
+        AppButton(
+          label: 'Contacten opnieuw doorzoeken',
+          kind: AppButtonKind.text,
+          size: AppButtonSize.small,
+          leadingWidget: LucideIcon(LucideIcons.refreshCw, size: 15, color: AppTheme.tealStrong),
           onPressed: onPressed,
-          style: quiet
-              ? TextButton.styleFrom(
-                  foregroundColor: AppTheme.inkMuted,
-                  textStyle: AppTheme.caption.copyWith(fontSize: 13, fontWeight: FontWeight.w500),
-                )
-              : null,
-          icon: Icon(Icons.refresh, size: quiet ? 16 : 18),
-          label: const Text('Contacten opnieuw doorzoeken'),
         ),
         if (!current)
           const Padding(
-            padding: EdgeInsets.fromLTRB(8, 0, 8, 6),
+            padding: EdgeInsets.fromLTRB(16, 0, 16, 6),
             child: ContactsDisclosureLines(),
           ),
       ],
@@ -396,12 +387,12 @@ class _FirstFriends extends ConsumerWidget {
     final alertsOn = ref.watch(friendsSettingsProvider).value?.contactJoinAlerts ?? true;
 
     return Padding(
-      padding: const EdgeInsets.only(bottom: 16),
+      padding: const EdgeInsets.only(bottom: 22),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          const SectionHeader(
-            title: 'In je contacten',
+          const FriendsHeading(
+            'In je contacten',
             description: 'Wie je kent en BijbelStudie al gebruikt.',
           ),
           const SizedBox(height: 10),
@@ -417,16 +408,11 @@ class _FirstFriends extends ConsumerWidget {
               ),
             )
           else
-            AppCard(
-              padding: EdgeInsets.zero,
-              child: Column(
-                children: [
-                  for (var i = 0; i < contacts.length; i++) ...[
-                    if (i > 0) Divider(height: 1, thickness: 1, color: AppTheme.rule),
-                    FriendSuggestionRow(person: contacts[i].asContactMatch()),
-                  ],
-                ],
-              ),
+            FriendsRows(
+              children: [
+                for (final person in contacts)
+                  FriendSuggestionRow(person: person.asContactMatch()),
+              ],
             ),
           _RescanButton(onPressed: onRescan),
           SecondCircleSection(exclude: {for (final person in contacts) person.userId}),
@@ -451,11 +437,11 @@ class _IncomingRequests extends StatelessWidget {
     if (incoming.isEmpty) return const SizedBox.shrink();
 
     return Padding(
-      padding: const EdgeInsets.only(bottom: 16),
+      padding: const EdgeInsets.only(bottom: 22),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          SectionHeader(title: 'Verzoeken (${incoming.length})'),
+          FriendsHeading('Verzoeken (${incoming.length})'),
           const SizedBox(height: 10),
           _RequestGroup(rows: incoming, incoming: true),
         ],
@@ -472,16 +458,11 @@ class _RequestGroup extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return AppCard(
-      padding: EdgeInsets.zero,
-      child: Column(
-        children: [
-          for (var i = 0; i < rows.length; i++) ...[
-            if (i > 0) Divider(height: 1, thickness: 1, color: AppTheme.rule),
-            FriendRequestRow(request: rows[i], incoming: incoming),
-          ],
-        ],
-      ),
+    return FriendsRows(
+      children: [
+        for (final row in rows)
+          FriendRequestRow(key: ValueKey(row.id), request: row, incoming: incoming),
+      ],
     );
   }
 }
@@ -551,7 +532,7 @@ class _Feed extends ConsumerWidget {
           'Nog niets te zien in je kring. Zodra iemand een studie afrondt of '
           'een tekst bewaart, staat het hier.',
           textAlign: TextAlign.center,
-          style: AppTheme.caption.copyWith(fontSize: 13.5),
+          style: AppTheme.meta,
         ),
       );
     }
@@ -615,27 +596,13 @@ class _BlockedSection extends ConsumerWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        const SizedBox(height: 24),
-        const SectionHeader(title: 'Geblokkeerd'),
-        const SizedBox(height: 6),
-        Padding(
-          padding: const EdgeInsets.only(bottom: 10),
-          child: Text(
-            'Jullie zien elkaars berichten en verzoeken niet, aan beide kanten.',
-            style: AppTheme.caption.copyWith(fontSize: 12.5),
-          ),
+        const SizedBox(height: 22),
+        const FriendsHeading(
+          'Geblokkeerd',
+          description: 'Jullie zien elkaars berichten en verzoeken niet, aan beide kanten.',
         ),
-        AppCard(
-          padding: EdgeInsets.zero,
-          child: Column(
-            children: [
-              for (var i = 0; i < blocked.length; i++) ...[
-                if (i > 0) Divider(height: 1, thickness: 1, color: AppTheme.rule),
-                BlockedUserRow(user: blocked[i]),
-              ],
-            ],
-          ),
-        ),
+        const SizedBox(height: 10),
+        FriendsRows(children: [for (final user in blocked) BlockedUserRow(user: user)]),
       ],
     );
   }
@@ -649,7 +616,10 @@ class _BlockedSection extends ConsumerWidget {
 /// that already exists, so one code does both jobs and the reader never has to
 /// know which is which.
 class InviteFriendsCard extends ConsumerStatefulWidget {
-  const InviteFriendsCard({super.key});
+  const InviteFriendsCard({super.key, this.secondary = false});
+
+  /// The white button, for a reader who already has a kring to look at.
+  final bool secondary;
 
   @override
   ConsumerState<InviteFriendsCard> createState() => _InviteFriendsCardState();
@@ -687,69 +657,66 @@ class _InviteFriendsCardState extends ConsumerState<InviteFriendsCard> {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final scheme = Theme.of(context).colorScheme;
     final overview = ref.watch(referralOverviewProvider).value;
 
     return AppCard(
-      padding: const EdgeInsets.all(16),
+      padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 16),
       child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Row(
             children: [
-              const IconChip(icon: Icons.people_outline, size: 40, iconSize: 20),
+              const FriendsArt('letter', size: 52),
               const SizedBox(width: 12),
               Expanded(
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(
-                      'Lees samen met vrienden',
-                      style: AppTheme.bodyStrong.copyWith(
-                        fontSize: 15,
-                        color: scheme.onSurface,
-                      ),
-                    ),
-                    const SizedBox(height: 2),
-                    Text(
-                      'Zie waar zij lezen en moedig elkaar aan.',
-                      style: AppTheme.caption.copyWith(fontSize: 13),
-                    ),
+                    Text('Lees samen met vrienden', style: AppTheme.h3),
+                    Text('Zie waar zij lezen en moedig elkaar aan.', style: AppTheme.meta),
                   ],
                 ),
               ),
             ],
           ),
           const SizedBox(height: 14),
-          SiteButton(
+          AppButton(
             label: 'Vrienden uitnodigen',
-            icon: Icons.ios_share,
+            kind: widget.secondary ? AppButtonKind.secondary : AppButtonKind.primary,
+            leadingWidget: LucideIcon(
+              LucideIcons.share,
+              size: 18,
+              color: widget.secondary ? AppTheme.ink : Colors.white,
+            ),
             onPressed: overview == null ? null : () => Share.share(overview.shareText),
           ),
-          const SizedBox(height: 10),
+          const SizedBox(height: 6),
           Row(
             children: [
               Expanded(
                 child: TextField(
                   controller: _codeController,
                   textCapitalization: TextCapitalization.characters,
-                  decoration: const InputDecoration(hintText: 'Code van een vriend'),
+                  decoration: const InputDecoration(
+                    hintText: 'Code van een vriend',
+                    isDense: true,
+                  ),
                   onSubmitted: (_) => _join(),
                 ),
               ),
               const SizedBox(width: 8),
-              SiteButton(
+              AppButton(
                 label: 'Toevoegen',
+                kind: AppButtonKind.secondary,
                 expand: false,
-                height: 44,
                 loading: _busy,
                 onPressed: _join,
               ),
             ],
           ),
           if (_message != null) ...[
-            const SizedBox(height: 8),
-            Text(_message!, style: AppTheme.caption.copyWith(fontSize: 12.5)),
+            const SizedBox(height: 6),
+            Text(_message!, style: AppTheme.small),
           ],
         ],
       ),

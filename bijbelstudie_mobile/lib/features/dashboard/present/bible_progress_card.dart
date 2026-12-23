@@ -5,7 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../core/theme/app_theme.dart';
-import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/app_button.dart';
 import '../../auth/present/auth_controller.dart';
 import '../../profile/domain/bible_progress.dart';
 import '../data/bible_progress_seen_store.dart';
@@ -96,9 +96,8 @@ class _BibleProgressCardState extends ConsumerState<BibleProgressCard>
           '${inProgress > 0 ? ', $inProgress bezig' : ''}.',
       onTap: _open,
       excludeSemantics: true,
-      child: AppCard(
+      child: AppTile(
         padding: EdgeInsets.zero,
-        clip: true,
         onTap: _open,
         child: AnimatedBuilder(
           animation: _intro,
@@ -125,15 +124,10 @@ class _BibleProgressCardState extends ConsumerState<BibleProgressCard>
             crossAxisAlignment: CrossAxisAlignment.baseline,
             textBaseline: TextBaseline.alphabetic,
             children: [
-              Expanded(
-                child: Text(
-                  'Je Bijbel',
-                  style: AppTheme.caption.copyWith(fontSize: 13, fontWeight: FontWeight.w600),
-                ),
-              ),
+              Expanded(child: Text('Je Bijbel', style: AppTheme.h3)),
               Text(
                 '${p.booksCompleted} van ${p.booksTotal} boeken',
-                style: AppTheme.caption.copyWith(fontSize: 11.5, color: AppTheme.inkFaint),
+                style: AppTheme.small.copyWith(fontFeatures: const [FontFeature.tabularFigures()]),
               ),
             ],
           ),
@@ -141,10 +135,10 @@ class _BibleProgressCardState extends ConsumerState<BibleProgressCard>
           Text(
             percentText,
             style: AppTheme.statNumber.copyWith(
-              fontSize: 32,
-              height: 1.1,
-              letterSpacing: -0.5,
-              color: AppTheme.teal,
+              fontSize: 24,
+              height: 1.45,
+              letterSpacing: -0.4,
+              color: AppTheme.tealStrong,
             ),
           ),
           const SizedBox(height: 10),
@@ -167,22 +161,22 @@ class _BibleProgressCardState extends ConsumerState<BibleProgressCard>
               },
             ),
           ),
-          const SizedBox(height: 8),
+          const SizedBox(height: 10),
           ExcludeSemantics(
             child: Row(
               mainAxisAlignment: MainAxisAlignment.end,
               children: [
-                Text('Minder', style: AppTheme.caption.copyWith(fontSize: 10.5, height: 1.2, color: AppTheme.inkFaint)),
-                const SizedBox(width: 4),
+                Text('Minder', style: AppTheme.small),
+                const SizedBox(width: 3),
                 for (final c in palette.steps)
                   Container(
                     width: 10,
                     height: 10,
-                    margin: const EdgeInsets.only(left: 2),
-                    decoration: BoxDecoration(color: c, borderRadius: BorderRadius.circular(2)),
+                    margin: const EdgeInsets.only(left: 3),
+                    decoration: BoxDecoration(color: c, borderRadius: BorderRadius.circular(3)),
                   ),
                 const SizedBox(width: 6),
-                Text('Meer', style: AppTheme.caption.copyWith(fontSize: 10.5, height: 1.2, color: AppTheme.inkFaint)),
+                Text('Meer', style: AppTheme.small),
               ],
             ),
           ),
@@ -220,7 +214,7 @@ class _BookGridPalette {
 
   static _BookGridPalette get current => _BookGridPalette(
         AppTheme.isDark ? _dark : _light,
-        AppTheme.paperSunkenStrong,
+        AppTheme.rule,
       );
 
   /// Maps a book's read fraction to its cell colour.
@@ -241,7 +235,7 @@ class _BookGridPainter extends CustomPainter {
   _BookGridPainter({required this.books, required this.intro, required this.palette});
 
   static const columns = 22;
-  static const gap = 2.0;
+  static const gap = 3.0;
 
   final List<BookProgress> books;
   final double intro;
@@ -250,7 +244,7 @@ class _BookGridPainter extends CustomPainter {
   @override
   void paint(Canvas canvas, Size size) {
     final w = (size.width - gap * (columns - 1)) / columns;
-    final radius = Radius.circular((w * 0.18).clamp(1.5, 3.0));
+    final radius = Radius.circular(3.0.clamp(0.0, w / 2));
     final paint = Paint();
     for (var i = 0; i < books.length; i++) {
       final b = books[i];

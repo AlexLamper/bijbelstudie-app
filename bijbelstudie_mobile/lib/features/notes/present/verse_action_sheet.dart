@@ -7,6 +7,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/app_button.dart';
 import '../../../core/ui/app_widgets.dart';
 import '../../bible/domain/bible_models.dart';
 import '../../bible/domain/copy_policy.dart';
@@ -188,7 +189,7 @@ Future<void> showAddNoteDialog({
       backgroundColor: AppTheme.surface,
       shape: const RoundedRectangleBorder(
         borderRadius: BorderRadius.vertical(
-          top: Radius.circular(AppTheme.radiusLg),
+          top: Radius.circular(AppTheme.radiusSheet),
         ),
       ),
       builder: (sheetContext) => _NoteEditorSheet(
@@ -245,6 +246,85 @@ Future<void> showAddNoteDialog({
   }
 }
 
+/// "Bewerken" from a note's menu: the same editor, saved under the same id.
+Future<void> showEditNoteDialog({
+  required BuildContext context,
+  required WidgetRef ref,
+  required StudyNote note,
+}) async {
+  final repository = ref.read(notesRepositoryProvider);
+  final container = ProviderScope.containerOf(context, listen: false);
+  final messenger = ScaffoldMessenger.maybeOf(context);
+  final router = GoRouter.maybeOf(context);
+
+  final text = await showModalBottomSheet<String>(
+    context: context,
+    isScrollControlled: true,
+    backgroundColor: AppTheme.surface,
+    shape: const RoundedRectangleBorder(
+      borderRadius: BorderRadius.vertical(
+        top: Radius.circular(AppTheme.radiusSheet),
+      ),
+    ),
+    builder: (sheetContext) => _NoteEditorSheet(
+      reference: note.reference,
+      verseText: note.verseText,
+      initialText: note.noteText,
+    ),
+  );
+  if (text == null || text.isEmpty || text == note.noteText) return;
+
+  try {
+    await repository.saveNote(
+      StudyNote(
+        id: note.id,
+        book: note.book,
+        chapter: note.chapter,
+        verse: note.verse,
+        verseEnd: note.verseEnd,
+        verseText: note.verseText,
+        noteText: text,
+        translation: note.translation,
+        color: note.color,
+        tags: note.tags,
+        isHighlight: false,
+        updatedAt: DateTime.now(),
+      ),
+    );
+    container.invalidate(notesListProvider);
+    await Haptics.lightImpact();
+  } on SyncRejectedException catch (e) {
+    showSyncRejection(messenger, router, e);
+  } catch (_) {
+    messenger?.showSnackBar(
+      const SnackBar(
+        content: Text('Notitie kon niet worden opgeslagen. Probeer het opnieuw.'),
+      ),
+    );
+  }
+}
+
+/// `.grab`: the handle at the head of a sheet.
+class SheetGrab extends StatelessWidget {
+  const SheetGrab({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    return Center(
+      child: Container(
+        width: 38,
+        height: 5,
+        margin: const EdgeInsets.only(bottom: 14),
+        decoration: BoxDecoration(
+          color: AppTheme.ruleStrong,
+          borderRadius: BorderRadius.circular(AppTheme.radiusPill),
+        ),
+      ),
+    );
+  }
+}
+
 /// The note editor's text field and the sheet chrome around it.
 ///
 /// A widget rather than a bare [TextEditingController] held by
@@ -259,8 +339,10 @@ class _NoteEditorSheet extends StatefulWidget {
     required this.reference,
     required this.verseText,
     this.excerptNotice,
+    this.initialText = '',
   });
 
+  final String initialText;
   final String reference;
   final String verseText;
   final String? excerptNotice;
@@ -270,7 +352,8 @@ class _NoteEditorSheet extends StatefulWidget {
 }
 
 class _NoteEditorSheetState extends State<_NoteEditorSheet> {
-  final TextEditingController _controller = TextEditingController();
+  late final TextEditingController _controller =
+      TextEditingController(text: widget.initialText);
 
   @override
   void dispose() {
@@ -303,27 +386,18 @@ class _NoteEditorSheetState extends State<_NoteEditorSheet> {
           children: [
             Flexible(
               child: SingleChildScrollView(
-                padding: const EdgeInsets.fromLTRB(20, 10, 20, 0),
+                padding: const EdgeInsets.fromLTRB(20, 12, 20, 0),
                 child: Column(
                   mainAxisSize: MainAxisSize.min,
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Center(
-                      child: Container(
-                        width: 36,
-                        height: 4,
-                        margin: const EdgeInsets.only(bottom: 18),
-                        decoration: BoxDecoration(
-                          color: AppTheme.rule,
-                          borderRadius: BorderRadius.circular(
-                            AppTheme.radiusPill,
-                          ),
-                        ),
-                      ),
-                    ),
+                    const SheetGrab(),
                     Text(
                       widget.reference,
-                      style: AppTheme.pillLabel.copyWith(color: AppTheme.teal),
+                      style: AppTheme.body.copyWith(
+                        fontWeight: FontWeight.w700,
+                        color: AppTheme.tealStrong,
+                      ),
                     ),
                     if (widget.verseText.isNotEmpty) ...[
                       const SizedBox(height: 6),
@@ -335,15 +409,17 @@ class _NoteEditorSheetState extends State<_NoteEditorSheet> {
                         widget.verseText,
                         maxLines: widget.excerptNotice == null ? 2 : 4,
                         overflow: TextOverflow.ellipsis,
-                        style: AppTheme.verseFragment,
+                        style: TextStyle(
+                          fontFamily: AppTheme.serifFontName,
+                          fontSize: 15,
+                          height: 1.6,
+                          color: AppTheme.inkMuted,
+                        ),
                       ),
                     ],
                     if (widget.excerptNotice != null) ...[
                       const SizedBox(height: 6),
-                      Text(
-                        widget.excerptNotice!,
-                        style: AppTheme.caption.copyWith(fontSize: 11.5),
-                      ),
+                      Text(widget.excerptNotice!, style: AppTheme.small),
                     ],
                     const SizedBox(height: 16),
                     TextField(
@@ -352,29 +428,16 @@ class _NoteEditorSheetState extends State<_NoteEditorSheet> {
                       minLines: 5,
                       maxLines: 8,
                       textCapitalization: TextCapitalization.sentences,
+                      style: AppTheme.body.copyWith(color: AppTheme.ink),
                       decoration: InputDecoration(
                         hintText: 'Schrijf hier je notitie…',
+                        hintStyle: AppTheme.body.copyWith(color: AppTheme.inkFaint),
                         filled: true,
-                        fillColor: AppTheme.paperSunken,
+                        fillColor: AppTheme.sunken,
                         contentPadding: const EdgeInsets.all(14),
-                        border: OutlineInputBorder(
-                          borderRadius: BorderRadius.circular(
-                            AppTheme.radiusMd,
-                          ),
-                          borderSide: BorderSide.none,
-                        ),
-                        enabledBorder: OutlineInputBorder(
-                          borderRadius: BorderRadius.circular(
-                            AppTheme.radiusMd,
-                          ),
-                          borderSide: BorderSide.none,
-                        ),
-                        focusedBorder: OutlineInputBorder(
-                          borderRadius: BorderRadius.circular(
-                            AppTheme.radiusMd,
-                          ),
-                          borderSide: BorderSide.none,
-                        ),
+                        border: _outline(AppTheme.ruleStrong),
+                        enabledBorder: _outline(AppTheme.ruleStrong),
+                        focusedBorder: _outline(AppTheme.lightTeal),
                       ),
                     ),
                   ],
@@ -388,7 +451,15 @@ class _NoteEditorSheetState extends State<_NoteEditorSheet> {
                   Expanded(
                     child: TextButton(
                       onPressed: () => Navigator.of(context).pop(),
-                      child: const Text('Annuleren'),
+                      style: TextButton.styleFrom(
+                        padding: const EdgeInsets.symmetric(horizontal: 8),
+                        foregroundColor: AppTheme.tealStrong,
+                      ),
+                      child: Text(
+                        'Annuleren',
+                        maxLines: 1,
+                        style: AppTheme.buttonLabel.copyWith(color: AppTheme.tealStrong),
+                      ),
                     ),
                   ),
                   const SizedBox(width: 12),
@@ -396,10 +467,14 @@ class _NoteEditorSheetState extends State<_NoteEditorSheet> {
                     flex: 2,
                     child: ValueListenableBuilder<TextEditingValue>(
                       valueListenable: _controller,
-                      builder: (context, value, _) => SiteButton(
-                        label: 'Opslaan',
-                        onPressed: value.text.trim().isEmpty ? null : _save,
-                      ),
+                      builder: (context, value, _) {
+                        final empty = value.text.trim().isEmpty;
+                        return AppButton(
+                          label: 'Opslaan',
+                          kind: empty ? AppButtonKind.off : AppButtonKind.primary,
+                          onPressed: empty ? null : _save,
+                        );
+                      },
                     ),
                   ),
                 ],
@@ -410,6 +485,11 @@ class _NoteEditorSheetState extends State<_NoteEditorSheet> {
       ),
     );
   }
+
+  static OutlineInputBorder _outline(Color color) => OutlineInputBorder(
+    borderRadius: BorderRadius.circular(AppTheme.radiusMd),
+    borderSide: BorderSide(color: color),
+  );
 }
 
 class _VerseActionSheet extends ConsumerWidget {

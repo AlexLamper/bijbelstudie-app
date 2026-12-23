@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/data/bible_books.dart';
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/lucide_icon.dart';
 import '../../../core/ui/pressable.dart';
 import '../../learn/present/study_banner_surface.dart';
 import '../../studies/data/study_models.dart';
@@ -115,14 +116,13 @@ class ResumeCardView extends StatelessWidget {
           child: StudyBannerSurface(
             image: image,
             child: Padding(
-              padding: const EdgeInsets.fromLTRB(16, 14, 16, 14),
+              padding: const EdgeInsets.fromLTRB(18, 16, 18, 15),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
                   Text(
                     'Waar je gebleven was',
-                    style: AppTheme.caption.copyWith(
-                      fontSize: 12.5,
+                    style: AppTheme.meta.copyWith(
                       fontWeight: FontWeight.w600,
                       color: const Color(0xFFCCFBF1),
                     ),
@@ -135,36 +135,44 @@ class ResumeCardView extends StatelessWidget {
                       title,
                       maxLines: 2,
                       overflow: TextOverflow.ellipsis,
-                      style: AppTheme.bodyStrong.copyWith(
-                        fontSize: 19,
-                        height: 1.25,
-                        fontWeight: FontWeight.w700,
-                        color: Colors.white,
-                      ),
+                      style: AppTheme.h1.copyWith(color: Colors.white),
                     ),
                   ),
-                  const SizedBox(height: 10),
+                  const SizedBox(height: 12),
                   Row(
+                    crossAxisAlignment: CrossAxisAlignment.end,
                     children: [
                       Expanded(
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.stretch,
-                          children: [
-                            if (line.isNotEmpty)
-                              Text(
-                                line,
-                                maxLines: 1,
-                                overflow: TextOverflow.ellipsis,
-                                style: AppTheme.bodyStrong.copyWith(
-                                  fontSize: 13,
-                                  color: Colors.white,
+                        child: Padding(
+                          padding: const EdgeInsets.only(bottom: 7),
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.stretch,
+                            children: [
+                              if (line.isNotEmpty)
+                                Text(
+                                  line,
+                                  maxLines: 1,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: AppTheme.bodyStrong.copyWith(
+                                    fontSize: 14.5,
+                                    fontWeight: FontWeight.w700,
+                                    color: Colors.white,
+                                  ),
                                 ),
-                              ),
-                            if (progress != null && progress.total > 0) ...[
-                              const SizedBox(height: 8),
-                              StudyLessonBar(done: progress.done, total: progress.total),
+                              if (progress != null && progress.total > 0) ...[
+                                const SizedBox(height: 8),
+                                ClipRRect(
+                                  borderRadius: BorderRadius.circular(99),
+                                  child: LinearProgressIndicator(
+                                    value: progress.fraction,
+                                    minHeight: 8,
+                                    color: Colors.white,
+                                    backgroundColor: const Color(0x4DFFFFFF),
+                                  ),
+                                ),
+                              ],
                             ],
-                          ],
+                          ),
                         ),
                       ),
                       const SizedBox(width: 16),
@@ -187,25 +195,28 @@ class _Verder extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      constraints: const BoxConstraints(minHeight: 42),
-      padding: const EdgeInsets.fromLTRB(16, 8, 10, 8),
+      height: 44,
+      padding: const EdgeInsets.fromLTRB(18, 0, 12, 0),
+      margin: const EdgeInsets.only(bottom: 4),
       decoration: BoxDecoration(
         color: Colors.white,
         borderRadius: BorderRadius.circular(12),
+        boxShadow: const [BoxShadow(color: Color(0x8C063430), offset: Offset(0, 4))],
       ),
       child: Row(
         mainAxisSize: MainAxisSize.min,
         children: [
           Text(
             'Verder',
-            style: AppTheme.bodyStrong.copyWith(
-              fontSize: 15,
-              fontWeight: FontWeight.w700,
-              color: StudyBannerSurface.fill,
-            ),
+            style: AppTheme.buttonLabel.copyWith(color: StudyBannerSurface.fill),
           ),
           const SizedBox(width: 4),
-          const Icon(Icons.chevron_right_rounded, size: 20, color: StudyBannerSurface.fill),
+          const LucideIcon(
+            LucideIcons.chevronRight,
+            size: 20,
+            color: StudyBannerSurface.fill,
+            strokeWidth: 2.4,
+          ),
         ],
       ),
     );

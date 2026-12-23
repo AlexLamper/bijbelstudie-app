@@ -100,7 +100,17 @@ Uri dailyVersePhotoUrl(String dayKey, {required int width, required int height})
 /// whatever scrim the caller lays over everything) is what keeps white text
 /// readable on the lightest skies and dunes.
 class DailyVersePhoto extends StatelessWidget {
-  const DailyVersePhoto({super.key, required this.dayKey, this.image});
+  const DailyVersePhoto({
+    super.key,
+    required this.dayKey,
+    this.image,
+    this.wash = true,
+    this.alignment = Alignment.center,
+  });
+
+  /// The light wash over the photo; off where a scrim carries the contrast.
+  final bool wash;
+  final Alignment alignment;
 
   /// `yyyymmdd`, see [dailyVersePhotoAsset].
   final String dayKey;
@@ -116,13 +126,14 @@ class DailyVersePhoto extends StatelessWidget {
         Image(
           image: image ?? AssetImage(dailyVersePhotoAsset(dayKey)),
           fit: BoxFit.cover,
+          alignment: alignment,
           gaplessPlayback: true,
           filterQuality: image == null
               ? FilterQuality.medium
               : FilterQuality.high,
           errorBuilder: (_, _, _) => const ColoredBox(color: Color(0xFF3B4A52)),
         ),
-        const ColoredBox(color: Color(0x2E000000)),
+        if (wash) const ColoredBox(color: Color(0x2E000000)),
       ],
     );
   }

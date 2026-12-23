@@ -1,9 +1,9 @@
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../../core/theme/app_theme.dart';
-import '../../../../core/ui/app_widgets.dart';
+import '../../../../core/ui/app_button.dart';
+import '../../../../core/ui/lucide_icon.dart';
 import 'contact_discovery_providers.dart';
 import 'contact_matches_screen.dart';
 
@@ -102,10 +102,6 @@ class ConnectContactsButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final scheme = Theme.of(context).colorScheme;
-    final platform = Theme.of(context).platform;
-    final apple = platform == TargetPlatform.iOS || platform == TargetPlatform.macOS;
-
     return Semantics(
       button: true,
       label: label,
@@ -113,42 +109,24 @@ class ConnectContactsButton extends StatelessWidget {
       // on a screen reader hears what is read and sent before they tap.
       hint: contactsDisclosureLines.join(' '),
       excludeSemantics: true,
-      child: AppCard(
-        padding: const EdgeInsets.fromLTRB(16, 15, 12, 13),
-        borderColor: AppTheme.teal,
-        // The quiet half of the attention state, and the whole of it when the
-        // reader asked for less motion.
-        color: AppTheme.tealTint,
+      child: AppTile(
+        selected: true,
         onTap: onPressed,
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Row(
               children: [
-                _AttentionIcon(
-                  icon: apple ? CupertinoIcons.person_crop_circle : Icons.contacts,
-                ),
-                const SizedBox(width: 14),
-                Expanded(
-                  child: Text(
-                    label,
-                    style: AppTheme.bodyStrong.copyWith(
-                      fontSize: 16,
-                      color: scheme.onSurface,
-                    ),
-                  ),
-                ),
+                const _AttentionIcon(),
+                const SizedBox(width: 12),
+                Expanded(child: Text(label, style: AppTheme.h3)),
                 const SizedBox(width: 8),
-                Icon(
-                  apple ? CupertinoIcons.chevron_right : Icons.chevron_right,
-                  size: apple ? 18 : 22,
-                  color: AppTheme.inkMuted,
-                ),
+                LucideIcon(LucideIcons.chevronRight, size: 20, color: AppTheme.inkMuted),
               ],
             ),
-            const SizedBox(height: 11),
+            const SizedBox(height: 12),
             Divider(height: 1, thickness: 1, color: AppTheme.rule),
-            const SizedBox(height: 9),
+            const SizedBox(height: 10),
             const ContactsDisclosureLines(),
           ],
         ),
@@ -169,9 +147,7 @@ class ConnectContactsButton extends StatelessWidget {
 /// rather than unfinished. The controller is created once and disposed with
 /// the state.
 class _AttentionIcon extends StatefulWidget {
-  const _AttentionIcon({required this.icon});
-
-  final IconData icon;
+  const _AttentionIcon();
 
   @override
   State<_AttentionIcon> createState() => _AttentionIconState();
@@ -214,22 +190,18 @@ class _AttentionIconState extends State<_AttentionIcon>
 
   @override
   Widget build(BuildContext context) {
-    return AnimatedBuilder(
-      animation: _breathing,
-      builder: (context, child) {
-        final t = _breathing.value;
-        return Container(
-          width: 40,
-          height: 40,
-          alignment: Alignment.center,
-          decoration: BoxDecoration(
-            color: AppTheme.teal.withValues(alpha: 0.08 + 0.10 * t),
-            borderRadius: BorderRadius.circular(AppTheme.radiusMd),
-          ),
-          child: Transform.scale(scale: 1 + 0.06 * t, child: child),
-        );
-      },
-      child: Icon(widget.icon, size: 24, color: AppTheme.teal),
+    return ScaleTransition(
+      scale: Tween<double>(begin: 1, end: 1.06).animate(_breathing),
+      child: Container(
+        width: 44,
+        height: 44,
+        alignment: Alignment.center,
+        decoration: BoxDecoration(
+          color: AppTheme.tealSoft,
+          borderRadius: BorderRadius.circular(12),
+        ),
+        child: LucideIcon(LucideIcons.contactRound, size: 24, color: AppTheme.tealStrong),
+      ),
     );
   }
 }

@@ -5,6 +5,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/lucide_icon.dart';
+import 'friends_kit.dart';
 import '../../../core/ui/skeleton.dart';
 import '../data/friend_models.dart';
 import '../data/friends_failure.dart';
@@ -154,7 +156,7 @@ class _FriendsPeopleTabState extends ConsumerState<FriendsPeopleTab> {
     final searching = _query.isNotEmpty;
 
     return ListView(
-      padding: const EdgeInsets.fromLTRB(16, 16, 16, 40),
+      padding: EdgeInsets.fromLTRB(20, 16, 20, 40 + MediaQuery.paddingOf(context).bottom),
       physics: const AlwaysScrollableScrollPhysics(),
       keyboardDismissBehavior: ScrollViewKeyboardDismissBehavior.onDrag,
       children: [
@@ -170,19 +172,24 @@ class _FriendsPeopleTabState extends ConsumerState<FriendsPeopleTab> {
           },
           decoration: InputDecoration(
             hintText: 'Zoek op naam',
-            prefixIcon: const Icon(Icons.search, size: 20),
+            isDense: true,
+            prefixIcon: Padding(
+              padding: const EdgeInsets.only(left: 14, right: 10),
+              child: LucideIcon(LucideIcons.search, size: 19, color: AppTheme.inkMuted),
+            ),
+            prefixIconConstraints: const BoxConstraints(minHeight: 44),
             suffixIcon: _controller.text.isEmpty
                 ? null
                 : IconButton(
                     tooltip: 'Wissen',
-                    icon: const Icon(Icons.close, size: 18),
+                    icon: LucideIcon(LucideIcons.x, size: 18, color: AppTheme.inkMuted),
                     onPressed: _clear,
                   ),
           ),
         ),
         const SizedBox(height: 20),
-        SectionHeader(
-          title: searching ? 'Resultaten' : 'Ontdek mensen',
+        FriendsHeading(
+          searching ? 'Resultaten' : 'Ontdek mensen',
           description: searching ? null : 'Mensen uit de kring van je vrienden en andere lezers.',
         ),
         const SizedBox(height: 12),
@@ -200,30 +207,20 @@ class _FriendsPeopleTabState extends ConsumerState<FriendsPeopleTab> {
     final people = [...first.people, ..._more];
     if (people.isEmpty) {
       return [
-        AppCard(
-          padding: EdgeInsets.zero,
-          child: AppEmptyState(
-            icon: Icons.search_off_outlined,
-            title: searching ? 'Niemand gevonden' : 'Nog niemand om te laten zien',
-            description: searching
-                ? 'Er is niemand met die naam. Controleer de spelling of zoek op een andere naam.'
-                : 'Kom later nog eens terug, of nodig iemand uit met je link of code.',
-          ),
+        FriendsNobody(
+          title: searching ? 'Niemand gevonden' : 'Nog niemand om te laten zien',
+          description: searching
+              ? 'Er is niemand met die naam. Controleer de spelling of zoek op een andere naam.'
+              : 'Kom later nog eens terug, of nodig iemand uit met je link of code.',
         ),
       ];
     }
     final hasMore = (_pagedPast ? _moreCursor : first.nextCursor) != null;
     return [
-      AppCard(
-        padding: EdgeInsets.zero,
-        child: Column(
-          children: [
-            for (var i = 0; i < people.length; i++) ...[
-              if (i > 0) Divider(height: 1, thickness: 1, color: AppTheme.rule),
-              PersonResultRow(key: ValueKey(people[i].id), person: people[i]),
-            ],
-          ],
-        ),
+      FriendsRows(
+        children: [
+          for (final person in people) PersonResultRow(key: ValueKey(person.id), person: person),
+        ],
       ),
       if (hasMore) ...[
         const SizedBox(height: 14),
@@ -299,12 +296,11 @@ class _PersonResultRowState extends ConsumerState<PersonResultRow> {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final scheme = Theme.of(context).colorScheme;
     final person = widget.person;
     final mutual = person.mutualLabel;
 
     return Padding(
-      padding: const EdgeInsets.fromLTRB(14, 10, 14, 10),
+      padding: const EdgeInsets.fromLTRB(16, 11, 16, 11),
       child: Row(
         children: [
           Expanded(
@@ -312,7 +308,7 @@ class _PersonResultRowState extends ConsumerState<PersonResultRow> {
               onTap: () => openFriendProfile(context, person.id),
               child: Row(
                 children: [
-                  FriendAvatar(name: person.name, image: person.image, size: 40),
+                  FriendAvatar(name: person.name, image: person.image, size: 44),
                   const SizedBox(width: 12),
                   Expanded(
                     child: Column(
@@ -322,20 +318,15 @@ class _PersonResultRowState extends ConsumerState<PersonResultRow> {
                           person.name.isEmpty ? 'Een lezer' : person.name,
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
-                          style: AppTheme.bodyStrong.copyWith(
-                            fontSize: 14,
-                            color: scheme.onSurface,
-                          ),
+                          style: friendNameStyle,
                         ),
-                        if (mutual != null) ...[
-                          const SizedBox(height: 2),
+                        if (mutual != null)
                           Text(
                             mutual,
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
-                            style: AppTheme.caption.copyWith(fontSize: 12.5),
+                            style: AppTheme.meta,
                           ),
-                        ],
                       ],
                     ),
                   ),
@@ -353,29 +344,49 @@ class _PersonResultRowState extends ConsumerState<PersonResultRow> {
   Widget _action() {
     switch (_relation) {
       case PersonRelation.friend:
-        return Padding(
-          padding: const EdgeInsets.only(right: 6),
-          child: Text('Vriend', style: AppTheme.caption.copyWith(fontSize: 12.5)),
-        );
+        return Text('Vriend', style: AppTheme.meta);
       case PersonRelation.requestSent:
         // Disabled on purpose: withdrawing lives under Je vrienden > Verstuurd.
-        return const SiteOutlineButton(label: 'Verzonden', expand: false, height: 40);
+        return const FriendsSmallButton(label: 'Verzonden', done: true, onPressed: null);
       case PersonRelation.requestReceived:
-        return SiteButton(
+        return FriendsSmallButton(
           label: _busy ? 'Bezig...' : 'Accepteren',
-          expand: false,
-          height: 40,
           onPressed: _busy ? null : _act,
         );
       case PersonRelation.none:
-        return SiteButton(
+        return FriendsSmallButton(
           label: _busy ? 'Versturen...' : 'Toevoegen',
-          icon: _busy ? null : Icons.add,
-          expand: false,
-          height: 40,
+          icon: _busy ? null : LucideIcons.plus,
           onPressed: _busy ? null : _act,
         );
     }
+  }
+}
+
+/// The card for a search that found nobody.
+class FriendsNobody extends StatelessWidget {
+  const FriendsNobody({super.key, required this.title, required this.description, this.action});
+
+  final String title;
+  final String description;
+  final Widget? action;
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    return AppCard(
+      padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 22),
+      child: Column(
+        children: [
+          const FriendsArt('lamp', size: 96),
+          const SizedBox(height: 8),
+          Text(title, textAlign: TextAlign.center, style: AppTheme.h3),
+          const SizedBox(height: 4),
+          Text(description, textAlign: TextAlign.center, style: AppTheme.meta),
+          if (action != null) ...[const SizedBox(height: 14), action!],
+        ],
+      ),
+    );
   }
 }
 

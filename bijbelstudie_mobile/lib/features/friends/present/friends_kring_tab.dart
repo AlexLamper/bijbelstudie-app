@@ -2,14 +2,17 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/app_button.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/lucide_icon.dart';
+import 'friends_kit.dart';
 import '../data/friend_models.dart';
 import 'friend_list_row.dart';
 import 'friend_post_card.dart' show FriendAvatar;
 import 'friend_rows.dart' show FriendRequestRow;
-import 'friend_tap_target.dart';
 import 'friends_error_card.dart';
 import 'people_to_add_section.dart';
+import 'friends_people_tab.dart' show FriendsNobody;
 import 'friends_providers.dart';
 import 'friends_screen.dart' show InviteFriendsCard;
 
@@ -82,13 +85,13 @@ class _FriendsKringTabState extends ConsumerState<FriendsKringTab> {
           ];
 
     return ListView(
-      padding: const EdgeInsets.fromLTRB(20, 16, 20, 40),
+      padding: EdgeInsets.fromLTRB(20, 16, 20, 40 + MediaQuery.paddingOf(context).bottom),
       physics: const AlwaysScrollableScrollPhysics(),
       keyboardDismissBehavior: ScrollViewKeyboardDismissBehavior.onDrag,
       children: [
         if (incoming.isNotEmpty) ...[
           _RequestBanner(incoming: incoming),
-          const SizedBox(height: 16),
+          const SizedBox(height: 22),
         ],
         if (failed && !FriendsErrorCard.isQuiet(async.error))
           FriendsErrorCard(
@@ -108,57 +111,36 @@ class _FriendsKringTabState extends ConsumerState<FriendsKringTab> {
             onChanged: (value) => setState(() => _query = value),
             onClear: _clear,
           ),
-          const SizedBox(height: 24),
-          Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 4),
-            child: Row(
-              crossAxisAlignment: CrossAxisAlignment.baseline,
-              textBaseline: TextBaseline.alphabetic,
-              children: [
-                Expanded(child: Text('Je kring', style: AppTheme.bodyStrong.copyWith(fontSize: 17, color: Theme.of(context).colorScheme.onSurface))),
-                Text(
-                  shown.length == 1 ? '1 vriend' : '${shown.length} vrienden',
-                  style: AppTheme.caption.copyWith(
-                    fontSize: 13,
-                    fontFeatures: const [FontFeature.tabularFigures()],
-                  ),
-                ),
-              ],
+          const SizedBox(height: 20),
+          FriendsHeading(
+            'Je kring',
+            trailing: Text(
+              shown.length == 1 ? '1 vriend' : '${shown.length} vrienden',
+              style: AppTheme.meta.copyWith(fontFeatures: const [FontFeature.tabularFigures()]),
             ),
           ),
-          const SizedBox(height: 12),
+          const SizedBox(height: 10),
           if (shown.isEmpty)
             _NoMatch(query: _query.trim(), onClear: _clear)
           else
-            AppCard(
-              padding: EdgeInsets.zero,
-              child: Column(
-                children: [
-                  for (var i = 0; i < shown.length; i++) ...[
-                    if (i > 0)
-                      Divider(
-                        height: 1,
-                        thickness: 1,
-                        indent: 74,
-                        color: AppTheme.rule,
-                      ),
-                    FriendListRow(key: ValueKey(shown[i].userId), friend: shown[i]),
-                  ],
-                ],
-              ),
+            FriendsRows(
+              children: [
+                for (final friend in shown)
+                  FriendListRow(key: ValueKey(friend.userId), friend: friend),
+              ],
             ),
         ],
         // Not while filtering: then the reader is looking for one name.
         if (needle.isEmpty)
           PeopleToAddSection(gapAbove: friends.isNotEmpty, onDiscover: widget.onDiscover),
         if (outgoing.isNotEmpty) ...[
-          const SizedBox(height: 24),
-          const SectionHeader(title: 'Verstuurd'),
+          const SizedBox(height: 22),
+          const FriendsHeading('Verstuurd'),
           const SizedBox(height: 10),
           widget.outgoing(outgoing),
         ],
-        const SizedBox(height: 24),
-        const InviteFriendsCard(),
+        const SizedBox(height: 22),
+        InviteFriendsCard(secondary: friends.isNotEmpty),
         widget.blocked,
       ],
     );
@@ -184,14 +166,19 @@ class _SearchField extends StatelessWidget {
       textInputAction: TextInputAction.search,
       decoration: InputDecoration(
         hintText: 'Zoek in je vrienden',
-        prefixIcon: const Icon(Icons.search, size: 20),
+        isDense: true,
+        prefixIcon: Padding(
+          padding: const EdgeInsets.only(left: 14, right: 10),
+          child: LucideIcon(LucideIcons.search, size: 19, color: AppTheme.inkMuted),
+        ),
+        prefixIconConstraints: const BoxConstraints(minHeight: 44),
         suffixIcon: ValueListenableBuilder<TextEditingValue>(
           valueListenable: controller,
           builder: (context, value, _) => value.text.isEmpty
               ? const SizedBox.shrink()
               : IconButton(
                   tooltip: 'Zoekopdracht wissen',
-                  icon: const Icon(Icons.cancel, size: 18),
+                  icon: LucideIcon(LucideIcons.x, size: 18, color: AppTheme.inkMuted),
                   onPressed: onClear,
                 ),
         ),
@@ -208,18 +195,14 @@ class _NoMatch extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return AppCard(
-      padding: EdgeInsets.zero,
-      child: AppEmptyState(
-        icon: Icons.search_off_outlined,
-        title: 'Geen vrienden gevonden voor \u201c$query\u201d',
-        description: 'Controleer de spelling of zoek op een andere naam.',
-        action: SiteOutlineButton(
-          label: 'Wis zoekopdracht',
-          height: 44,
-          expand: false,
-          onPressed: onClear,
-        ),
+    return FriendsNobody(
+      title: 'Geen vrienden gevonden voor "$query"',
+      description: 'Controleer de spelling of zoek op een andere naam.',
+      action: AppButton(
+        label: 'Wis zoekopdracht',
+        kind: AppButtonKind.secondary,
+        expand: false,
+        onPressed: onClear,
       ),
     );
   }
@@ -249,17 +232,12 @@ class _RequestBanner extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final scheme = Theme.of(context).colorScheme;
     final a = incoming[0].user;
     final b = incoming.length > 1 ? incoming[1].user : null;
 
-    return AppCard(
-      padding: EdgeInsets.zero,
-      child: FriendTapTarget(
-        onTap: () => _showRequestsSheet(context),
-        child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
-          child: Row(
+    return AppTile(
+      onTap: () => _showRequestsSheet(context),
+      child: Row(
             children: [
               SizedBox(
                 width: b == null ? 44 : 70,
@@ -287,7 +265,7 @@ class _RequestBanner extends StatelessWidget {
                   ],
                 ),
               ),
-              const SizedBox(width: 18),
+              const SizedBox(width: 12),
               Expanded(
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -299,10 +277,7 @@ class _RequestBanner extends StatelessWidget {
                             'Vriendschapsverzoeken',
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
-                            style: AppTheme.bodyStrong.copyWith(
-                              fontSize: 15,
-                              color: scheme.onSurface,
-                            ),
+                            style: friendNameStyle,
                           ),
                         ),
                         const SizedBox(width: 8),
@@ -312,7 +287,7 @@ class _RequestBanner extends StatelessWidget {
                           padding: const EdgeInsets.symmetric(horizontal: 7),
                           alignment: Alignment.center,
                           decoration: BoxDecoration(
-                            color: AppTheme.teal,
+                            color: AppTheme.tealFill,
                             borderRadius: BorderRadius.circular(999),
                           ),
                           child: Text(
@@ -326,21 +301,18 @@ class _RequestBanner extends StatelessWidget {
                         ),
                       ],
                     ),
-                    const SizedBox(height: 2),
                     Text(
                       _line,
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
-                      style: AppTheme.caption.copyWith(fontSize: 13),
+                      style: AppTheme.meta,
                     ),
                   ],
                 ),
               ),
-              Icon(Icons.chevron_right, size: 20, color: AppTheme.inkMuted),
+              LucideIcon(LucideIcons.chevronRight, size: 20, color: AppTheme.inkMuted),
             ],
           ),
-        ),
-      ),
     );
   }
 
@@ -376,27 +348,21 @@ class _RequestsSheet extends ConsumerWidget {
         constraints: BoxConstraints(maxHeight: MediaQuery.sizeOf(context).height * 0.7),
         child: ListView(
           shrinkWrap: true,
-          padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
+          padding: const EdgeInsets.fromLTRB(4, 0, 4, 16),
           children: [
             Padding(
-              padding: const EdgeInsets.fromLTRB(4, 0, 4, 12),
-              child: Text('Vriendschapsverzoeken (${incoming.length})', style: AppTheme.bodyStrong.copyWith(fontSize: 17, color: Theme.of(context).colorScheme.onSurface)),
+              padding: const EdgeInsets.fromLTRB(18, 0, 18, 6),
+              child: Text('Vriendschapsverzoeken (${incoming.length})', style: AppTheme.h2),
             ),
-            AppCard(
-              padding: EdgeInsets.zero,
-              child: Column(
-                children: [
-                  for (var i = 0; i < incoming.length; i++) ...[
-                    if (i > 0) Divider(height: 1, thickness: 1, color: AppTheme.rule),
-                    FriendRequestRow(
-                      key: ValueKey(incoming[i].id),
-                      request: incoming[i],
-                      incoming: true,
-                    ),
-                  ],
-                ],
+            for (var i = 0; i < incoming.length; i++) ...[
+              if (i > 0)
+                Divider(height: 1, thickness: 1, indent: 16, endIndent: 16, color: AppTheme.rule),
+              FriendRequestRow(
+                key: ValueKey(incoming[i].id),
+                request: incoming[i],
+                incoming: true,
               ),
-            ),
+            ],
           ],
         ),
       ),
