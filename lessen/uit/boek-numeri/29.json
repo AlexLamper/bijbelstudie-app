@@ -1,0 +1,293 @@
+{
+ "title": "Klank, inkeer en feest",
+ "chapter": 29,
+ "book": "Numeri",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een volle maand",
+   "body": "Het vorige hoofdstuk gaf de offers van dag, week, maand en lente. Nu gaat de kalender verder met de zevende maand. Die maand heeft drie bijzondere momenten, met elk een eigen sfeer.",
+   "facts": [
+    {
+     "icon": "star",
+     "label": "Klank",
+     "value": "Een dag waarop luid geblazen wordt"
+    },
+    {
+     "icon": "pray",
+     "label": "Verootmoedigen",
+     "value": "Jezelf klein maken voor God"
+    },
+    {
+     "icon": "food",
+     "label": "Feest",
+     "value": "Zeven dagen feestvieren voor de HEER"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-numeri_29_context",
+   "kind": "Meerkeuze",
+   "q": "Wat betekent je verootmoedigen?",
+   "options": [
+    "Jezelf mooi aankleden voor een feest",
+    "Jezelf klein maken voor God",
+    "Jezelf sterk maken voor de strijd"
+   ],
+   "answer": 1,
+   "exp": "Het hoort bij de tiende dag van de zevende maand (29:7).",
+   "passage": {
+    "chapter": 29,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Numeri 29",
+   "scenes": [
+    {
+     "title": "De dag van de klank",
+     "ref": "Numeri 29:1-6",
+     "icon": "calendar",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De maand opent met geluid: het is een dag van blazen. Het volk komt samen en legt het gewone werk neer."
+      },
+      {
+       "k": "text",
+       "text": "Er komen offers bij die van deze dag zelf zijn. De offers van elke dag en van de nieuwe maand gaan gewoon door."
+      }
+     ]
+    },
+    {
+     "title": "Een stille dag",
+     "ref": "Numeri 29:7-11",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Op de tiende dag is de toon heel anders. Het volk komt samen, doet geen werk en verootmoedigt zich. Veel uitleggers denken aan vasten."
+      },
+      {
+       "k": "text",
+       "text": "Dit is de dag van de verzoening. Er is een offer voor de zonde, om de weg tussen God en het volk weer vrij te maken."
+      },
+      {
+       "k": "ask",
+       "q": "Waar draait de tiende dag om?",
+       "options": [
+        "Om het binnenhalen van de oogst",
+        "Om inkeer en verzoening",
+        "Om het kiezen van een nieuwe leider"
+       ],
+       "answer": 1,
+       "reply": "Na de klank van de eerste dag volgt een dag om stil te staan bij wat fout ging."
+      }
+     ]
+    },
+    {
+     "title": "Zeven dagen feest",
+     "ref": "Numeri 29:12-34",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Vanaf de vijftiende dag is het een week feest. Uit andere boeken kennen we dit als het Loofhuttenfeest."
+      },
+      {
+       "k": "text",
+       "text": "Nergens in dit hoofdstuk zijn de offers zo groot. Op de eerste feestdag staan de meeste stieren klaar."
+      },
+      {
+       "k": "text",
+       "text": "Daarna wordt het elke dag een stier minder. De rammen en lammeren blijven gelijk, en het dagelijkse offer gaat door."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe is de eerste feestweek vergeleken met de andere momenten?",
+       "options": [
+        "Er wordt veel meer geofferd",
+        "Er wordt niets geofferd",
+        "Er wordt alleen meel gebracht"
+       ],
+       "answer": 0,
+       "reply": "Dit is een uitbundig feest, aan het eind van het landbouwjaar."
+      }
+     ]
+    },
+    {
+     "title": "De slotdag",
+     "ref": "Numeri 29:35-39",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Op de achtste dag komt het volk nog een keer plechtig samen. Weer doet niemand zijn gewone werk. De offers zijn nu veel kleiner."
+      },
+      {
+       "k": "text",
+       "text": "Het hoofdstuk sluit af: naast deze vaste offers kan ieder ook zelf iets geven, zoals bij een gelofte of als dank."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-numeri_29_volgorde",
+   "q": "Hoe verloopt de zevende maand?",
+   "items": [
+    "Een dag van klank",
+    "Een dag van verootmoediging",
+    "Een week feest",
+    "Een plechtige slotdag"
+   ],
+   "exp": "De maand gaat van een signaal naar inkeer en dan naar vreugde.",
+   "passage": {
+    "chapter": 29,
+    "from": 1,
+    "to": 35
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Deze verzen gaan over twee heel verschillende dagen. Vergelijk wat het volk op elk van beide moet doen.",
+   "passages": [
+    {
+     "chapter": 29,
+     "from": 1,
+     "to": 1
+    },
+    {
+     "chapter": 29,
+     "from": 7,
+     "to": 11
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_29_samen",
+   "kind": "Waar of onwaar",
+   "q": "Op de dag van de klank en de dag van de verzoening doet het volk geen gewoon werk.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Bij beide dagen hoort een heilige samenkomst zonder werk (29:1, 7).",
+   "passage": {
+    "chapter": 29,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_29_eigen",
+   "kind": "Meerkeuze",
+   "q": "Wat mag iemand naast de vaste offers nog doen?",
+   "options": [
+    "Een eigen feestdag in plaats van deze kiezen",
+    "De offers overslaan als hij het druk heeft",
+    "Zelf iets extra geven, bijvoorbeeld uit dank"
+   ],
+   "answer": 2,
+   "exp": "Vrijwillige offers en geloften komen erbovenop (29:39).",
+   "passage": {
+    "chapter": 29,
+    "from": 39,
+    "to": 39
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-numeri_29_koppel",
+   "pairs": [
+    [
+     "Eerste dag",
+     "er klinkt geschal"
+    ],
+    [
+     "Tiende dag",
+     "je klein maken voor God"
+    ],
+    [
+     "Vijftiende dag",
+     "het feest begint"
+    ]
+   ],
+   "exp": "Drie momenten, drie stemmingen.",
+   "passage": {
+    "chapter": 29,
+    "from": 12,
+    "to": 12
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_29_tiende",
+   "kind": "Denkvraag",
+   "q": "Waarom hoort een offer voor de zonde bij de tiende dag?",
+   "options": [
+    "Het is de dag waarop de oogst wordt verkocht",
+    "Het is de dag waarop het volk verzoening zoekt",
+    "Het is de dag waarop de telling begint"
+   ],
+   "answer": 1,
+   "exp": "Die dag draait om inkeer en verzoening (29:7, 11).",
+   "passage": {
+    "chapter": 29,
+    "from": 7,
+    "to": 11
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Eerst inkeer, dan vreugde",
+   "body": "De volgorde valt op. Vlak voor het grootste feest ligt een dag van verootmoediging en verzoening. Vreugde en eerlijk zijn over schuld staan in deze maand dicht bij elkaar.",
+   "facts": [
+    {
+     "icon": "pray",
+     "label": "Inkeer",
+     "value": "Stilstaan bij wat fout ging"
+    },
+    {
+     "icon": "food",
+     "label": "Vreugde",
+     "value": "Samen vieren voor God"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "In deze maand is er tijd voor stilte en tijd voor uitbundig feest. Welke van de twee vind jij het moeilijkst om te nemen?"
+  }
+ ]
+}

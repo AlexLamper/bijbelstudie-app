@@ -59,7 +59,7 @@
       },
       {
        "k": "text",
-       "text": "Alle tenten staan rondom de tent der samenkomst. Het midden van het kamp is niet voor een koning of een leider, maar voor de ontmoeting met God."
+       "text": "Alle tenten staan rondom de tent der samenkomst. Het midden van het kamp is de plek van de ontmoeting met God."
       },
       {
        "k": "ask",
@@ -147,7 +147,7 @@
       },
       {
        "k": "text",
-       "text": "De Israëlieten doen precies wat Mozes heeft gehoord. Elke familie kampeert en vertrekt bij haar banier."
+       "text": "De Israëlieten doen precies wat de HEER tegen Mozes heeft gezegd. Elke familie kampeert en vertrekt bij haar banier."
       }
      ]
     }
@@ -234,7 +234,7 @@
    "passage": {
     "chapter": 2,
     "from": 3,
-    "to": 3
+    "to": 25
    }
   },
   {

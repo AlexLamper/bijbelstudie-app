@@ -1,0 +1,304 @@
+{
+ "title": "Zegen in plaats van vloek",
+ "chapter": 23,
+ "book": "Numeri",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een koning is bang",
+   "body": "Israël is dicht bij Moab. Koning Balak is bang voor dit grote volk. Daarom heeft hij Bileam laten komen, een man die bekendstaat om zijn zegen en vloek. Balak wil dat hij Israël vervloekt.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Balak",
+     "value": "De koning van Moab"
+    },
+    {
+     "icon": "warning",
+     "label": "Vervloeken",
+     "value": "Met woorden onheil over iemand uitspreken"
+    },
+    {
+     "icon": "question",
+     "label": "De spanning",
+     "value": "God had Bileam gezegd dat dit volk gezegend is (22:12)"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-numeri_23_context",
+   "kind": "Meerkeuze",
+   "q": "Waarvoor heeft Balak Bileam laten komen?",
+   "options": [
+    "Om vrede met Israël te sluiten",
+    "Om Israël te vervloeken",
+    "Om Israël de weg te wijzen"
+   ],
+   "answer": 1,
+   "exp": "Balak hoopt dat een vloek het volk Israël zwakker maakt (22:6).",
+   "passage": {
+    "chapter": 22,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Numeri 23",
+   "scenes": [
+    {
+     "title": "Zeven altaren",
+     "ref": "Numeri 23:1-6",
+     "icon": "mountain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Bileam laat Balak zeven altaren bouwen. Op elk altaar offeren ze een stier en een ram."
+      },
+      {
+       "k": "text",
+       "text": "Dan gaat Bileam alleen op weg. God komt hem tegemoet en legt woorden in zijn mond. Met die woorden moet hij terug naar Balak."
+      }
+     ]
+    },
+    {
+     "title": "Hoe kan ik vloeken?",
+     "ref": "Numeri 23:7-12",
+     "icon": "mountain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Balak wacht bij zijn offer, met de leiders van Moab. Bileam begint te spreken. Hij kan niet vloeken wie God niet vloekt."
+      },
+      {
+       "k": "text",
+       "text": "Vanaf de rotsen ziet hij Israël: een volk dat apart woont en niet bij de andere volken wordt gerekend."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 23,
+        "from": 8,
+        "to": 8
+       }
+      },
+      {
+       "k": "text",
+       "text": "Balak protesteert. Hij vroeg om een vloek en hij hoort een zegen. Bileam zegt dat hij alleen kan spreken wat de HEER hem geeft."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom zegt Bileam iets anders dan Balak wil?",
+       "options": [
+        "Hij wil eerst meer geld van Balak",
+        "Hij spreekt alleen wat God hem geeft",
+        "Hij is zelf een Israëliet"
+       ],
+       "answer": 1,
+       "reply": "Bileam zegt dat hij precies moet spreken wat de HEER in zijn mond legt (23:12)."
+      }
+     ]
+    },
+    {
+     "title": "Een andere plek, hetzelfde antwoord",
+     "ref": "Numeri 23:13-24",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Balak neemt Bileam mee naar de top van de Pisga. Vandaar ziet hij maar een deel van het volk. Misschien lukt het daar wel. Weer bouwen ze altaren."
+      },
+      {
+       "k": "text",
+       "text": "Bileam zegt nu: God is geen mens. Hij liegt niet en komt niet terug op wat Hij belooft."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 23,
+        "from": 19,
+        "to": 19
+       }
+      },
+      {
+       "k": "text",
+       "text": "God zegent, en Bileam kan dat niet ongedaan maken. De HEER is bij Israël en heeft het uit Egypte geleid. Het volk is sterk als een leeuw."
+      },
+      {
+       "k": "ask",
+       "q": "Kan Bileam de zegen van God terugdraaien?",
+       "options": [
+        "Nee, dat kan hij niet",
+        "Ja, met nog meer offers",
+        "Ja, vanaf een hogere berg"
+       ],
+       "answer": 0,
+       "reply": "Wat God zegent, kan Bileam niet keren. De nieuwe plek verandert daar niets aan."
+      }
+     ]
+    },
+    {
+     "title": "Nog een poging",
+     "ref": "Numeri 23:25-30",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Balak zegt: vervloek ze dan niet, maar zegen ze ook niet. Bileam herinnert hem eraan dat hij doet wat de HEER zegt."
+      },
+      {
+       "k": "text",
+       "text": "Toch probeert Balak het voor de derde keer. Hij brengt Bileam naar de top van de Peor. Daar staan weer zeven altaren."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-numeri_23_volgorde",
+   "q": "Wat gebeurt eerst, en wat daarna?",
+   "items": [
+    "Bileam laat altaren bouwen",
+    "Bileam zegent Israël voor het eerst",
+    "Balak neemt hem mee naar de Pisga",
+    "Balak brengt hem naar de Peor"
+   ],
+   "exp": "Na elke zegen zoekt Balak een nieuwe plek, in de hoop op een ander antwoord.",
+   "passage": {
+    "chapter": 23,
+    "from": 1,
+    "to": 30
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees de tweede uitspraak van Bileam. Zoek alles wat hij over God zelf zegt, naast wat hij over Israël zegt.",
+   "passages": [
+    {
+     "chapter": 23,
+     "from": 18,
+     "to": 24
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_23_plek",
+   "kind": "Denkvraag",
+   "q": "Waarom wisselt Balak steeds van plek?",
+   "options": [
+    "Hij zoekt een veilige plek om te wonen",
+    "Bileam kan niet goed tegen de hitte",
+    "Hij hoopt dat God daar wel een vloek toestaat"
+   ],
+   "answer": 2,
+   "exp": "Balak denkt dat een andere plek een ander antwoord kan geven (23:13, 27).",
+   "passage": {
+    "chapter": 23,
+    "from": 27,
+    "to": 27
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_23_god",
+   "kind": "Meerkeuze",
+   "q": "Wat zegt Bileam over de woorden van God?",
+   "options": [
+    "God verandert elke dag van plan",
+    "God doet wat Hij zegt",
+    "God spreekt alleen tegen koningen"
+   ],
+   "answer": 1,
+   "exp": "God is geen mens die liegt. Wat Hij zegt, doet Hij ook (23:19).",
+   "passage": {
+    "chapter": 23,
+    "from": 19,
+    "to": 19
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_23_waar",
+   "kind": "Waar of onwaar",
+   "q": "Na de eerste uitspraak is Balak tevreden.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Balak wilde een vloek en hoorde een zegen (23:11).",
+   "passage": {
+    "chapter": 23,
+    "from": 11,
+    "to": 11
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-numeri_23_koppel",
+   "pairs": [
+    [
+     "Balak",
+     "wil een vloek horen"
+    ],
+    [
+     "Bileam",
+     "geeft Gods woorden door"
+    ],
+    [
+     "Israël",
+     "wordt gezegend"
+    ]
+   ],
+   "exp": "Balak vraagt, Bileam spreekt, maar God bepaalt wat er gezegd wordt.",
+   "passage": {
+    "chapter": 23,
+    "from": 11,
+    "to": 12
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Gezegend zonder het te weten",
+   "body": "Israël ligt beneden in de vlakte. Het hoofdstuk vertelt niet dat het volk iets merkt van wat op de bergen gebeurt. Toch wordt daar over hen gesproken. Later kijkt Mozes hierop terug: God veranderde de vloek in een zegen, omdat Hij het volk liefhad.",
+   "passages": [
+    {
+     "book": "Deuteronomium",
+     "chapter": 23,
+     "from": 5,
+     "to": 5
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Balak blijft zoeken tot hij hoort wat hij wil. Herken je dat bij het vragen van raad?"
+  }
+ ]
+}

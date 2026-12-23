@@ -29,8 +29,8 @@
    "q": "Wat betekent het dat het altaar gewijd wordt?",
    "options": [
     "Het wordt bestemd voor de dienst aan God",
-    "Het wordt afgebroken en opgeborgen",
-    "Het wordt aan een leider verkocht"
+    "Het wordt schoongemaakt na een offer",
+    "Het wordt ingepakt voor de reis"
    ],
    "answer": 0,
    "exp": "De leiders brengen geschenken bij de inwijding van het altaar (7:10).",
@@ -106,7 +106,7 @@
       },
       {
        "k": "text",
-       "text": "De schrijver had ook kunnen zeggen: de anderen deden hetzelfde. Hij schrijft alles uit. Veel uitleggers denken: zo telt ieders gave even zwaar."
+       "text": "De schrijver had ook kunnen zeggen: de anderen deden hetzelfde. Toch schrijft hij alles uit. Waarom, zegt hij niet. Veel uitleggers denken dat zo elke stam evenveel aandacht krijgt."
       },
       {
        "k": "ask",
@@ -131,7 +131,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Aan het eind wordt alles bij elkaar opgeteld. Zo wordt zichtbaar wat het hele volk samen heeft gegeven."
+       "text": "Aan het eind wordt alles bij elkaar opgeteld. Zo wordt zichtbaar wat de twaalf leiders samen hebben gegeven."
       },
       {
        "k": "text",
@@ -224,8 +224,8 @@
    "exp": "De leiders geven (2-3), de Levieten ontvangen de wagens (6) en Mozes hoort God spreken (89).",
    "passage": {
     "chapter": 7,
-    "from": 3,
-    "to": 6
+    "from": 2,
+    "to": 89
    }
   },
   {
@@ -251,18 +251,18 @@
    "stage": "Begrip",
    "id": "boek-numeri_7_denk",
    "kind": "Denkvraag",
-   "q": "Wat laat de lange herhaling het duidelijkst zien?",
+   "q": "Waarom kan het zinvol zijn dat elke gave apart is opgeschreven?",
    "options": [
-    "Dat geen enkele stam vergeten of minder geacht wordt",
-    "Dat de schrijver niet weet wat er gegeven is",
-    "Dat de stammen met elkaar wedijveren om de grootste gave"
+    "Zo krijgt elke stam evenveel aandacht",
+    "Zo zie je hoe verschillend de gaven zijn",
+    "Zo zie je welke stam het meeste gaf"
    ],
    "answer": 0,
-   "exp": "Elke leider wordt bij naam genoemd met zijn volledige gave, en die is steeds gelijk.",
+   "exp": "De tekst geeft zelf geen reden. Veel uitleggers zien erin dat geen stam minder telt: elke leider staat er bij naam met zijn volledige gave.",
    "passage": {
     "chapter": 7,
-    "from": 10,
-    "to": 11
+    "from": 12,
+    "to": 23
    }
   },
   {

@@ -87,7 +87,11 @@
       },
       {
        "k": "text",
-       "text": "Daarna geef je alles terug, met een vijfde deel extra. Is de benadeelde er niet meer en ook geen familielid, dan gaat het naar de priester."
+       "text": "Daarna geef je alles terug, met een vijfde deel extra. Is de benadeelde er niet meer en ook geen familielid, dan is het voor de HEER en gaat het naar de priester."
+      },
+      {
+       "k": "text",
+       "text": "Ook de heilige gaven die iemand aan de priester geeft, blijven van de priester."
       },
       {
        "k": "ask",
@@ -112,11 +116,11 @@
      "beats": [
       {
        "k": "text",
-       "text": "Een man verdenkt zijn vrouw van ontrouw, maar er is geen getuige. Hij brengt haar bij de priester. Zij zweert een eed en drinkt water, en God beslist."
+       "text": "Een man verdenkt zijn vrouw van ontrouw, maar er is geen getuige. Hij brengt haar bij de priester. Zij zweert een eed en drinkt water dat de priester klaarmaakt. Het oordeel is aan God."
       },
       {
        "k": "text",
-       "text": "Is zij onschuldig, dan gaat zij vrijuit en kan zij kinderen krijgen. Is zij schuldig, dan draagt zij de gevolgen."
+       "text": "Is zij onschuldig, dan gaat zij vrijuit en kan zij kinderen krijgen. Is zij schuldig, dan treft haar de vloek en draagt zij de gevolgen."
       },
       {
        "k": "text",
@@ -171,15 +175,15 @@
      "belijdt en vergoedt"
     ],
     [
-     "Een man die zijn vrouw verdenkt",
-     "brengt haar bij de priester"
+     "Een heilige gave aan de priester",
+     "is voor de priester"
     ]
    ],
-   "exp": "Drie situaties uit dit hoofdstuk, elk met een eigen weg (5:2, 7 en 15).",
+   "exp": "Drie regels uit het eerste deel van het hoofdstuk (5:2, 7 en 9-10).",
    "passage": {
     "chapter": 5,
     "from": 2,
-    "to": 15
+    "to": 10
    }
   },
   {
@@ -208,8 +212,8 @@
    "kind": "Denkvraag",
    "q": "Waarom noemt de tekst schade aan een mens ook zonde tegen de HEER?",
    "options": [
-    "Omdat God niets geeft om de ander",
-    "Omdat alleen de priester schade kan lijden",
+    "Omdat de schade alleen met een offer goed te maken is",
+    "Omdat alleen de priester over schade mag oordelen",
     "Omdat God zich aantrekt hoe mensen elkaar behandelen"
    ],
    "answer": 2,

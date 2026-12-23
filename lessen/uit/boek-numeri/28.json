@@ -1,0 +1,289 @@
+{
+ "title": "Het ritme van de offers",
+ "chapter": 28,
+ "book": "Numeri",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een kalender voor het land",
+   "body": "Dit hoofdstuk lijkt een opsomming. Toch zit er een duidelijk ritme in: elke dag, elke week, elke maand en elk jaar is er een moment voor God.",
+   "facts": [
+    {
+     "icon": "bed",
+     "label": "Sabbat",
+     "value": "De wekelijkse rustdag"
+    },
+    {
+     "icon": "grain",
+     "label": "Spijsoffer",
+     "value": "Een offer van fijn meel met olie"
+    },
+    {
+     "icon": "heart",
+     "label": "Brandoffer",
+     "value": "Een dier dat helemaal verbrand wordt, voor God"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-numeri_28_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is een brandoffer?",
+   "options": [
+    "Een dier dat helemaal verbrand wordt voor God",
+    "Een lamp die de hele nacht blijft branden",
+    "Een maaltijd die de familie samen eet"
+   ],
+   "answer": 0,
+   "exp": "Het dagelijkse brandoffer is de basis van alles in dit hoofdstuk (28:3).",
+   "passage": {
+    "chapter": 28,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Numeri 28",
+   "scenes": [
+    {
+     "title": "Elke morgen en avond",
+     "ref": "Numeri 28:1-8",
+     "icon": "calendar",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God noemt de offers Zijn offers en zegt dat het volk ze op de vaste tijd moet brengen."
+      },
+      {
+       "k": "text",
+       "text": "Elke dag zijn er twee lammeren: een in de ochtend en een tegen de avond. Daar horen meel, olie en drank bij."
+      },
+      {
+       "k": "text",
+       "text": "De dag begint zo bij God en eindigt bij Hem. Dit offer houdt nooit op."
+      },
+      {
+       "k": "ask",
+       "q": "Wanneer wordt het vaste dagelijkse offer gebracht?",
+       "options": [
+        "Alleen als iemand iets fout deed",
+        "Alleen op grote feestdagen",
+        "In de ochtend en tegen de avond"
+       ],
+       "answer": 2,
+       "reply": "Daarom heet het ook het voortdurende offer: het hoort bij elke dag."
+      }
+     ]
+    },
+    {
+     "title": "Elke week en elke maand",
+     "ref": "Numeri 28:9-15",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Op de sabbat komen er extra lammeren bij. De rustdag krijgt iets eigens, bovenop het gewone offer."
+      },
+      {
+       "k": "text",
+       "text": "Ook het begin van een nieuwe maand is bijzonder. Dan zijn er grotere offers, met stieren, een ram en lammeren."
+      },
+      {
+       "k": "text",
+       "text": "Er hoort dan ook een geitenbok bij als offer voor de zonde."
+      }
+     ]
+    },
+    {
+     "title": "Het feest van de uittocht",
+     "ref": "Numeri 28:16-25",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "In de eerste maand is het Pascha. Daarna volgt een week waarin men brood zonder gist eet."
+      },
+      {
+       "k": "text",
+       "text": "Zo denkt Israël terug aan het vertrek uit Egypte. Op de eerste en zevende dag komt het volk samen en rust het van het gewone werk."
+      }
+     ]
+    },
+    {
+     "title": "De dag van de eerste oogst",
+     "ref": "Numeri 28:26-31",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Later in het jaar volgt de dag van de eerstelingen. Dat zijn de eerste opbrengsten van het land."
+      },
+      {
+       "k": "text",
+       "text": "Het volk brengt dan nieuw graan bij de HEER. Ook dit is een vrije dag met een heilige samenkomst."
+      },
+      {
+       "k": "ask",
+       "q": "Wat brengt het volk op de dag van de eerstelingen?",
+       "options": [
+        "De oude voorraad van vorig jaar",
+        "Een offer van het nieuwe graan",
+        "Stenen voor een nieuwe tent"
+       ],
+       "answer": 1,
+       "reply": "De oogst begint met danken: het eerste gaat naar God (28:26)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-numeri_28_volgorde",
+   "q": "Van het vaakst naar het minst vaak",
+   "items": [
+    "Het offer van elke dag",
+    "Het offer van de sabbat",
+    "Het offer van de nieuwe maand",
+    "Het offer op de dag van de eerstelingen"
+   ],
+   "exp": "Het hoofdstuk loopt van dag naar week, naar maand en naar de feesten van het jaar.",
+   "passage": {
+    "chapter": 28,
+    "from": 3,
+    "to": 26
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk bij de sabbat en de nieuwe maand welk offer er gewoon doorgaat terwijl er iets extra bij komt.",
+   "passages": [
+    {
+     "chapter": 28,
+     "from": 9,
+     "to": 15
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_28_extra",
+   "kind": "Meerkeuze",
+   "q": "Wat gebeurt er met het dagelijkse offer op een feestdag?",
+   "options": [
+    "Het gaat door en er komt iets bij",
+    "Het wordt die dag overgeslagen",
+    "Het wordt naar de volgende week verplaatst"
+   ],
+   "answer": 0,
+   "exp": "De feestoffers komen bovenop het gewone offer (28:10, 23-24, 31).",
+   "passage": {
+    "chapter": 28,
+    "from": 23,
+    "to": 24
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_28_waarom",
+   "kind": "Denkvraag",
+   "q": "Wat leert zo'n kalender het volk?",
+   "options": [
+    "Dat God alleen bij grote feesten hoort",
+    "Dat werken belangrijker is dan rusten",
+    "Dat God bij alle tijden van het leven hoort"
+   ],
+   "answer": 2,
+   "exp": "Dag, week, maand en oogst hebben ieder een moment voor God (28:2).",
+   "passage": {
+    "chapter": 28,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-numeri_28_koppel",
+   "pairs": [
+    [
+     "De sabbat",
+     "elke week"
+    ],
+    [
+     "Het Pascha",
+     "in de eerste maand"
+    ],
+    [
+     "De eerstelingen",
+     "het nieuwe graan"
+    ]
+   ],
+   "exp": "Elk moment heeft zijn eigen offer.",
+   "passage": {
+    "chapter": 28,
+    "from": 16,
+    "to": 17
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_28_sabbat",
+   "kind": "Meerkeuze",
+   "q": "Wat komt er op de sabbat bij het gewone offer?",
+   "options": [
+    "Een feest van een hele week",
+    "Nog een offer met lammeren",
+    "Een telling van het volk"
+   ],
+   "answer": 1,
+   "exp": "Op de sabbat komen er extra lammeren met meel en drank bij (28:9-10).",
+   "passage": {
+    "chapter": 28,
+    "from": 9,
+    "to": 10
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Steeds opnieuw, en eenmaal",
+   "body": "De schrijver van Hebreeën denkt aan priesters die dag na dag dezelfde offers brengen. Daartegenover zet hij Christus, die eenmaal een offer bracht voor de zonden. Daarom brengen christenen deze dierenoffers niet meer.",
+   "passages": [
+    {
+     "book": "Hebreeën",
+     "chapter": 10,
+     "from": 11,
+     "to": 12
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Israël had vaste momenten voor God in dag, week en jaar. Welk vast moment past in jouw leven?"
+  }
+ ]
+}

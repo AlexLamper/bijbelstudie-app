@@ -86,7 +86,7 @@
       },
       {
        "k": "text",
-       "text": "En wat moet je eten zonder te zaaien? God belooft dat Hij van tevoren genoeg oogst geeft."
+       "text": "En wat eet je in het zevende jaar, als je niet zaait? God belooft dat Hij van tevoren genoeg oogst geeft."
       },
       {
        "k": "ask",
@@ -119,7 +119,7 @@
       },
       {
        "k": "text",
-       "text": "Verkoopt iemand uit armoede grond, dan kan een familielid die terugkopen. Voor huizen in een stad met een muur gelden andere regels, en voor de Levieten ook."
+       "text": "Het land blijft van God. Verkoopt iemand uit armoede grond, dan kan een familielid die terugkopen. Voor huizen in een stad met een muur gelden andere regels, en voor de Levieten ook."
       },
       {
        "k": "text",
@@ -152,7 +152,7 @@
       },
       {
        "k": "text",
-       "text": "Voor mensen uit andere volken is het anders. Zij mochten wel als slaaf gekocht worden. Zij waren bezit, gingen over op de kinderen en kregen in het jubeljaar geen vrijheid."
+       "text": "Voor mensen uit andere volken, ook als zij in het land woonden, is het anders. Zij mochten als slaaf gekocht worden. Zij waren bezit, werden aan de kinderen nagelaten en kwamen in het jubeljaar niet vrij."
       },
       {
        "k": "ask",
@@ -160,14 +160,14 @@
        "options": [
         "Voor alle slaven in het land",
         "Voor de Israëliet die zich verkocht heeft",
-        "Voor niemand die in dienst is"
+        "Alleen voor slaven uit andere volken"
        ],
        "answer": 1,
        "reply": "De slaven uit andere volken vallen erbuiten. Dat staat er zonder omweg."
       },
       {
        "k": "text",
-       "text": "Ook bij een rijke vreemdeling kan een Israëliet terechtkomen. Dan mag familie hem vrijkopen. God zegt: de Israëlieten zijn Mijn dienaren."
+       "text": "Ook bij een rijke vreemdeling kan een Israëliet terechtkomen. Dan mag familie hem vrijkopen, en anders komt hij in het jubeljaar vrij. God zegt: de Israëlieten zijn Mijn dienaren."
       }
      ]
     }
@@ -293,7 +293,7 @@
    "t": "info",
    "stage": "Verdieping",
    "title": "Een moeilijke grens",
-   "body": "Vrijheid voor de een en blijvende slavernij voor de ander: dat schuurt, en terecht. Latere slavenhouders hebben zich op teksten als deze beroepen. Anderen streden juist met de Bijbel in de hand tegen slavernij."
+   "body": "Vrijheid voor de een en blijvende slavernij voor de ander: dat schuurt voor veel lezers, en dat is begrijpelijk. Latere slavenhouders hebben zich op teksten als deze beroepen. Anderen streden juist met de Bijbel in de hand tegen slavernij."
   },
   {
    "t": "info",

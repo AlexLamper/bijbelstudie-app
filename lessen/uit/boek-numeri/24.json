@@ -1,0 +1,299 @@
+{
+ "title": "Een ster uit Jakob",
+ "chapter": 24,
+ "book": "Numeri",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "De derde keer",
+   "body": "Koning Balak van Moab wil dat Bileam het volk Israël vervloekt. Twee keer heeft Bileam het volk juist gezegend. Nu staat hij op een nieuwe plek, met weer een offer achter zich.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Bileam",
+     "value": "De man die Balak heeft laten komen om te vloeken"
+    },
+    {
+     "icon": "book",
+     "label": "Spreuk",
+     "value": "Hier: een plechtige uitspraak in dichtvorm"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-numeri_24_context",
+   "kind": "Meerkeuze",
+   "q": "Wat gebeurde er de vorige twee keren?",
+   "options": [
+    "Bileam vervloekte Israël",
+    "Bileam zweeg en ging naar huis",
+    "Bileam zegende Israël"
+   ],
+   "answer": 2,
+   "exp": "Balak vroeg om een vloek, maar hoorde twee keer een zegen (hoofdstuk 23).",
+   "passage": {
+    "chapter": 23,
+    "from": 11,
+    "to": 11
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Numeri 24",
+   "scenes": [
+    {
+     "title": "Geen tekens meer",
+     "ref": "Numeri 24:1-4",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Bileam ziet dat de HEER Israël wil zegenen. Daarom zoekt hij dit keer niet naar geheime tekens, zoals eerder."
+      },
+      {
+       "k": "text",
+       "text": "Hij kijkt uit over de woestijn en ziet het volk, stam voor stam. Dan komt de Geest van God op hem."
+      }
+     ]
+    },
+    {
+     "title": "Mooie tenten",
+     "ref": "Numeri 24:5-9",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Bileam bewondert de tenten van Israël. Hij vergelijkt ze met tuinen aan een rivier en bomen aan het water: vol leven."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 24,
+        "from": 5,
+        "to": 6
+       }
+      },
+      {
+       "k": "text",
+       "text": "Het volk is ook sterk als een leeuw. Wie Israël zegent, wordt zelf gezegend. Wie het vervloekt, wordt zelf vervloekt."
+      },
+      {
+       "k": "ask",
+       "q": "Wat zegt Bileam over wie Israël vervloekt?",
+       "options": [
+        "Die wordt zelf vervloekt",
+        "Die wordt juist rijk",
+        "Die merkt er niets van"
+       ],
+       "answer": 0,
+       "reply": "Dat komt hard aan bij Balak, want hij wilde juist een vloek."
+      }
+     ]
+    },
+    {
+     "title": "Ga naar huis",
+     "ref": "Numeri 24:10-14",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Balak wordt woedend en slaat zijn handen samen. Hij stuurt Bileam weg. De beloofde eer krijgt Bileam niet."
+      },
+      {
+       "k": "text",
+       "text": "Bileam zegt dat hij dit al had verteld aan de boden. Voor geen huis vol zilver en goud kan hij tegen het bevel van de HEER ingaan."
+      },
+      {
+       "k": "text",
+       "text": "Voor hij gaat, vertelt hij nog iets: wat Israël later met het volk van Balak zal doen."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom houdt Bileam zich niet aan de wens van Balak?",
+       "options": [
+        "Balak biedt hem te weinig zilver",
+        "Hij kan niet ingaan tegen wat de HEER zegt",
+        "Hij is bang voor zijn eigen volk"
+       ],
+       "answer": 1,
+       "reply": "Zelfs een huis vol zilver en goud maakt voor hem geen verschil (24:13)."
+      }
+     ]
+    },
+    {
+     "title": "Ver vooruit kijken",
+     "ref": "Numeri 24:15-25",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Bileam ziet iemand die nog niet dichtbij is. Uit Jakob komt een ster, uit Israël een scepter: de staf van een koning. Die zal Moab verslaan."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 24,
+        "from": 17,
+        "to": 17
+       }
+      },
+      {
+       "k": "text",
+       "text": "Ook over Edom en andere volken spreekt hij. Hun macht blijft niet bestaan."
+      },
+      {
+       "k": "text",
+       "text": "Dan staat Bileam op en gaat terug. Balak gaat ook zijn eigen weg."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-numeri_24_volgorde",
+   "q": "Zet het verloop in de goede volgorde",
+   "items": [
+    "De Geest van God komt op Bileam",
+    "Bileam prijst de tenten van Israël",
+    "Balak wordt woedend",
+    "Bileam spreekt over een ster"
+   ],
+   "exp": "Juist als Balak hem wegstuurt, krijgt hij nog meer te horen dan hij vroeg.",
+   "passage": {
+    "chapter": 24,
+    "from": 1,
+    "to": 17
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op het begin van deze uitspraak. Hoe stelt Bileam zichzelf voor, en wat zegt hij over zijn ogen?",
+   "passages": [
+    {
+     "chapter": 24,
+     "from": 15,
+     "to": 19
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_24_geest",
+   "kind": "Meerkeuze",
+   "q": "Wat gebeurt er als Bileam het volk ziet liggen?",
+   "options": [
+    "Hij gaat weer tekens zoeken",
+    "De Geest van God komt op hem",
+    "Hij vlucht de woestijn in"
+   ],
+   "answer": 1,
+   "exp": "Bileam zoekt geen tekens meer. God geeft hem de woorden door zijn Geest (24:2).",
+   "passage": {
+    "chapter": 24,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_24_scepter",
+   "kind": "Denkvraag",
+   "q": "Waar wijst het woord scepter op?",
+   "options": [
+    "Op iemand die als koning zal heersen",
+    "Op een priester die offers brengt",
+    "Op een herder die schapen telt"
+   ],
+   "answer": 0,
+   "exp": "Een scepter is de staf van een koning. Bileam ziet een heerser uit Israël komen (24:17).",
+   "passage": {
+    "chapter": 24,
+    "from": 17,
+    "to": 17
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-numeri_24_koppel",
+   "pairs": [
+    [
+     "Tuinen aan een rivier",
+     "de tenten van Israël"
+    ],
+    [
+     "De ster",
+     "komt uit Jakob"
+    ],
+    [
+     "De woede",
+     "van koning Balak"
+    ]
+   ],
+   "exp": "Bileam spreekt in beelden. Balak begrijpt maar al te goed dat ze in het voordeel van Israël zijn.",
+   "passage": {
+    "chapter": 24,
+    "from": 5,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_24_waar",
+   "kind": "Waar of onwaar",
+   "q": "Bileam krijgt van Balak de beloofde eer.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Balak stuurt hem weg zonder de eer die hij had willen geven (24:11).",
+   "passage": {
+    "chapter": 24,
+    "from": 11,
+    "to": 11
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Wie is de ster?",
+   "body": "Uitleggers lezen dit op meer dan een manier. Sommigen denken aan koning David, die later Moab en Edom onderwerpt. Veel Joden en christenen hebben er ook de Messias in gezien, de beloofde koning.",
+   "passages": [
+    {
+     "book": "2 Samuël",
+     "chapter": 8,
+     "from": 2,
+     "to": 2
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Bileam kijkt ver vooruit, naar iets dat nog niet dichtbij is. Waar hoop jij op dat nog niet te zien is?"
+  }
+ ]
+}

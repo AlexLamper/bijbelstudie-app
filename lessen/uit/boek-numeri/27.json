@@ -1,0 +1,310 @@
+{
+ "title": "Vijf dochters en een opvolger",
+ "chapter": 27,
+ "book": "Numeri",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Land en leiding",
+   "body": "Het volk is opnieuw geteld en het land zal verdeeld worden. Dat roept vragen op. Wat gebeurt er met een gezin zonder zonen? En wie leidt het volk straks?",
+   "facts": [
+    {
+     "icon": "family",
+     "label": "Erfenis",
+     "value": "Bezit dat na een overlijden naar familie gaat"
+    },
+    {
+     "icon": "scroll",
+     "label": "Zelafead",
+     "value": "Een overleden man met vijf dochters en geen zoon"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-numeri_27_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is bijzonder aan het gezin van Zelafead?",
+   "options": [
+    "Hij had veel zonen die ruzie kregen",
+    "Hij liet dochters na en geen zoon",
+    "Hij woonde al in het beloofde land"
+   ],
+   "answer": 1,
+   "exp": "Zelafead stierf in de woestijn en had alleen dochters (27:3).",
+   "passage": {
+    "chapter": 27,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Numeri 27",
+   "scenes": [
+    {
+     "title": "De dochters komen naar voren",
+     "ref": "Numeri 27:1-4",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Machla, Noa, Hogla, Milka en Tirza gaan naar de tent van ontmoeting. Daar staan ze voor Mozes, Eleazar, de leiders en het hele volk."
+      },
+      {
+       "k": "text",
+       "text": "Ze leggen uit: onze vader hoorde niet bij de opstand van Korach. Hij stierf om zijn eigen zonde en had geen zonen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 27,
+        "from": 4,
+        "to": 4
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat vragen de dochters?",
+       "options": [
+        "Een stuk land, zodat de naam van hun vader blijft",
+        "Een plek als priester bij de tent",
+        "Toestemming om terug te gaan naar Egypte"
+       ],
+       "answer": 0,
+       "reply": "Ze willen niet dat hun vader uit de familie verdwijnt omdat hij geen zoon had."
+      }
+     ]
+    },
+    {
+     "title": "Ze hebben gelijk",
+     "ref": "Numeri 27:5-11",
+     "icon": "scroll",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes beslist niet zelf. Hij brengt de zaak bij de HEER."
+      },
+      {
+       "k": "text",
+       "text": "God zegt: de dochters van Zelafead hebben gelijk. Geef hun een erfdeel tussen de broers van hun vader."
+      },
+      {
+       "k": "text",
+       "text": "Het wordt een regel voor iedereen. Is er geen zoon, dan erft de dochter. Is er ook geen dochter, dan gaat het naar andere familie."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet God met de vraag van de vijf vrouwen?",
+       "options": [
+        "Hij zegt dat alleen zonen mogen erven",
+        "Hij laat het volk erover stemmen",
+        "Hij geeft hun gelijk en maakt er een regel van"
+       ],
+       "answer": 2,
+       "reply": "Wat begon als een vraag van een gezin, gaat nu voor heel Israël gelden."
+      }
+     ]
+    },
+    {
+     "title": "Mozes mag het land zien",
+     "ref": "Numeri 27:12-17",
+     "icon": "mountain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt Mozes de berg Abarim op te klimmen om het land te zien. Daarna zal hij sterven, net als Aäron."
+      },
+      {
+       "k": "text",
+       "text": "Hij gaat het land niet in. Bij het water van Meriba waren Mozes en Aäron ongehoorzaam en eerden zij God niet voor de ogen van het volk."
+      },
+      {
+       "k": "text",
+       "text": "Mozes vraagt niets voor zichzelf. Hij vraagt om een leider, zodat het volk niet wordt als schapen zonder herder."
+      }
+     ]
+    },
+    {
+     "title": "Jozua",
+     "ref": "Numeri 27:18-23",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God wijst Jozua aan, een man in wie de Geest is. Mozes moet zijn hand op hem leggen, zodat iedereen ziet dat Jozua gezag krijgt."
+      },
+      {
+       "k": "text",
+       "text": "Als er iets beslist moet worden, gaat Jozua naar Eleazar. De priester vraagt dan voor hem wat God wil."
+      },
+      {
+       "k": "text",
+       "text": "Mozes doet precies wat God vraagt. Hij legt zijn handen op Jozua en geeft hem zijn opdracht."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-numeri_27_volgorde",
+   "q": "Zet de gebeurtenissen op volgorde",
+   "items": [
+    "De dochters vragen om land",
+    "God geeft hun gelijk",
+    "Mozes vraagt om een opvolger",
+    "Mozes legt zijn handen op Jozua"
+   ],
+   "exp": "Eerst gaat het over wie het land erft, daarna over wie het volk leidt.",
+   "passage": {
+    "chapter": 27,
+    "from": 1,
+    "to": 23
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Luister naar het gebed van Mozes. Welk beeld gebruikt hij, en waar maakt hij zich zorgen over?",
+   "passages": [
+    {
+     "chapter": 27,
+     "from": 15,
+     "to": 20
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_27_herder",
+   "kind": "Denkvraag",
+   "q": "Waar denkt Mozes aan als hij hoort dat hij zal sterven?",
+   "options": [
+    "Aan hoe hij toch het land in kan",
+    "Aan welk graf hij zal krijgen",
+    "Aan wie nu voor het volk zal zorgen"
+   ],
+   "answer": 2,
+   "exp": "Hij wil niet dat het volk achterblijft als schapen zonder herder (27:17).",
+   "passage": {
+    "chapter": 27,
+    "from": 17,
+    "to": 17
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_27_jozua",
+   "kind": "Wie is het?",
+   "q": "Wie krijgt de opdracht om Mozes op te volgen?",
+   "options": [
+    "Jozua",
+    "Eleazar",
+    "Pinehas"
+   ],
+   "answer": 0,
+   "exp": "God kiest Jozua, de zoon van Nun (27:18).",
+   "passage": {
+    "chapter": 27,
+    "from": 18,
+    "to": 18
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-numeri_27_koppel",
+   "pairs": [
+    [
+     "De dochters",
+     "vragen om een erfdeel"
+    ],
+    [
+     "Mozes",
+     "mag het land alleen zien"
+    ],
+    [
+     "Eleazar",
+     "vraagt voor Jozua wat God wil"
+    ]
+   ],
+   "exp": "Ieder heeft een eigen plek in dit hoofdstuk.",
+   "passage": {
+    "chapter": 27,
+    "from": 21,
+    "to": 21
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_27_zaak",
+   "kind": "Meerkeuze",
+   "q": "Wat doet Mozes met de vraag van de dochters?",
+   "options": [
+    "Hij wijst hen meteen af",
+    "Hij laat de vergadering beslissen",
+    "Hij legt die aan de HEER voor"
+   ],
+   "answer": 2,
+   "exp": "Mozes beslist niet zelf, maar brengt de zaak bij de HEER (27:5).",
+   "passage": {
+    "chapter": 27,
+    "from": 5,
+    "to": 5
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Schapen zonder herder",
+   "body": "Het beeld van Mozes komt terug in het Nieuwe Testament. Als Jezus de menigte ziet, heeft Hij medelijden, omdat de mensen zijn als schapen zonder herder.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 9,
+     "from": 36,
+     "to": 36
+    }
+   ]
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "De belofte wordt ingelost",
+   "body": "Later, als het land verdeeld wordt, komen de vijf zussen opnieuw. Ze herinneren aan wat de HEER had gezegd, en ze krijgen hun erfdeel.",
+   "passages": [
+    {
+     "book": "Jozua",
+     "chapter": 17,
+     "from": 3,
+     "to": 4
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "De zussen durven voor iedereen te zeggen wat niet klopt. Wanneer zou jij je stem willen laten horen?"
+  }
+ ]
+}

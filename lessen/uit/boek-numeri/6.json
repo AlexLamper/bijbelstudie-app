@@ -88,11 +88,11 @@
      "beats": [
       {
        "k": "text",
-       "text": "Soms sterft iemand plotseling vlak naast hem. Dan is hij onrein geworden, ook al kon hij er niets aan doen."
+       "text": "Het kan gebeuren dat iemand plotseling vlak naast hem sterft. Dan is hij onrein geworden, ook al kon hij er niets aan doen."
       },
       {
        "k": "text",
-       "text": "Hij scheert zijn hoofd, brengt offers en begint opnieuw. De dagen van ervoor tellen niet meer mee."
+       "text": "Hij scheert zijn hoofd, brengt offers en begint opnieuw. De dagen daarvoor tellen niet meer mee."
       }
      ]
     },
@@ -135,7 +135,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Dan geeft God aan Aäron en zijn zonen woorden om het hele volk te zegenen. Niet alleen de nazireeërs, maar iedereen."
+       "text": "Dan geeft God aan Aäron en zijn zonen woorden om het volk te zegenen. Die zegen is voor iedereen, niet alleen voor nazireeërs."
       },
       {
        "k": "verse",
@@ -193,11 +193,11 @@
    "stage": "Begrip",
    "id": "boek-numeri_6_zegen",
    "kind": "Meerkeuze",
-   "q": "Wie is volgens het slot degene die echt zegent?",
+   "q": "Wie zegent het volk volgens het slot uiteindelijk?",
    "options": [
-    "Aäron, omdat hij de woorden bedacht",
+    "Aäron, omdat hij de priester is",
     "De nazireeër, omdat hij heilig leeft",
-    "God zelf, terwijl de priesters de woorden uitspreken"
+    "God zelf, die de woorden heeft gegeven"
    ],
    "answer": 2,
    "exp": "De priesters spreken de zegen uit, en God zegt: Ik zal hen zegenen (6:27).",
@@ -241,7 +241,7 @@
    "options": [
     "Omdat familie voor God niet telt",
     "Omdat zijn belofte aan de HEER in die tijd voorgaat",
-    "Omdat hij met zijn familie ruzie heeft"
+    "Omdat hij in die tijd niemand mag zien"
    ],
    "answer": 1,
    "exp": "De reden staat erbij: zijn toewijding aan God rust op hem, en hij is heilig voor de HEER (6:7-8).",

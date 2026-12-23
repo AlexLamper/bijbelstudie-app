@@ -1,0 +1,30 @@
+{"title":"Water dat weer rein maakt","chapter":19,"book":"Numeri","steps":[
+{"t":"info","stage":"Context","title":"Rein en onrein","body":"In Israël kan iemand onrein zijn. Dat betekent niet vies of slecht: hij kan dan even niet meedoen met de dienst aan God. Dit hoofdstuk gaat over onreinheid door de dood.","facts":[{"icon":"question","label":"Onrein","value":"Tijdelijk niet klaar om bij de heilige dingen te komen"},{"icon":"water","label":"Reinigen","value":"Weer geschikt worden om mee te doen"},{"icon":"calendar","label":"Na veel doden","value":"In de hoofdstukken hiervoor stierven veel mensen"}]},
+{"t":"mc","stage":"Context","id":"boek-numeri_19_context","kind":"Meerkeuze","q":"Wat betekent het als iemand in Israël onrein is?","options":["Hij kan voor een tijd niet meedoen met de dienst aan God","Hij moet voorgoed in een ander land gaan wonen","Hij heeft een misdaad gepleegd en krijgt een boete"],"answer":0,"exp":"Onrein zijn is een toestand, geen misdaad. Er is een weg terug.","passage":{"chapter":19,"from":11,"to":12}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Numeri 19","scenes":[
+{"title":"Een rode koe","ref":"Numeri 19:1-6","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"God spreekt tot Mozes en Aäron. Het volk moet een rode, jonge koe brengen zonder gebrek, die nog nooit een juk heeft gedragen."},
+{"k":"text","text":"Een juk is het hout waarmee een dier een kar of ploeg trekt. De koe wordt buiten het kamp geslacht, waar de priester Eleazar bij is."},
+{"k":"text","text":"De koe wordt helemaal verbrand. De priester gooit cederhout, hysop (een kleine plant) en rode stof in het vuur."}]},
+{"title":"De as wordt bewaard","ref":"Numeri 19:7-10","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"Een reine man verzamelt de as en bewaart die op een reine plek buiten het kamp. Die as is later nodig voor het reinigingswater."},
+{"k":"text","text":"Opvallend: wie met dit werk bezig is, wordt zelf onrein tot de avond. Hij wast zich en zijn kleren."},
+{"k":"ask","q":"Waarvoor wordt de as van de koe bewaard?","options":["Om de akkers vruchtbaar te maken","Om er water mee te maken dat reinigt","Om de priesters mee te zalven"],"answer":1,"reply":"De as ligt klaar voor later. Zo is er altijd een weg om weer rein te worden."}]},
+{"title":"In aanraking met de dood","ref":"Numeri 19:11-16","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Wie een dode aanraakt, is zeven dagen onrein. Dat geldt ook voor wie in een tent is waar iemand sterft, of een graf aanraakt."},
+{"k":"text","text":"Op de derde en de zevende dag moet hij gereinigd worden. Doet hij dat niet, dan blijft hij onrein."},
+{"k":"text","text":"Dat is ernstig: zo iemand maakt de tent van God onrein en hoort niet langer bij het volk."}]},
+{"title":"Besprenkeld en weer rein","ref":"Numeri 19:17-22","icon":"water","place":null,"visual":"none","beats":[
+{"k":"text","text":"Men doet wat as in een vat en giet er vers water uit een bron of beek op."},
+{"k":"text","text":"Een reine man doopt hysop in het water en sprenkelt het op de tent, de spullen en de mensen."},
+{"k":"text","text":"Op de zevende dag wast de onreine zijn kleren en zichzelf. In de avond is hij weer rein."},
+{"k":"ask","q":"Wat is het doel van deze hele regeling?","options":["Onreine mensen voorgoed wegsturen","Onreine mensen weer rein laten worden","Verbieden om doden te begraven"],"answer":1,"reply":"De dood komt in elke familie voor. Daarom geeft God een manier om daarna weer mee te doen."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-numeri_19_volgorde","q":"Hoe ontstaat het reinigingswater en hoe werkt het?","items":["De koe wordt buiten het kamp geslacht","De as wordt verzameld","Er komt vers water bij de as","De onreine wordt besprenkeld"],"exp":"Slachten (3), as verzamelen (9), water erbij (17) en sprenkelen (18-19).","passage":{"chapter":19,"from":3,"to":19}},
+{"t":"read","stage":"Lezen","wise":"Let op de dagen die genoemd worden. Kijk ook wat er gebeurt met iemand die niets doet.","passages":[{"chapter":19,"from":11,"to":20}]},
+{"t":"mc","stage":"Begrip","id":"boek-numeri_19_oorzaak","kind":"Meerkeuze","q":"Waardoor wordt iemand in dit hoofdstuk onrein?","options":["Door contact met een dode","Door werken op het land","Door een reis buiten het kamp"],"answer":0,"exp":"Het aanraken van een dode maakt zeven dagen onrein (19:11).","passage":{"chapter":19,"from":11,"to":11}},
+{"t":"mc","stage":"Begrip","id":"boek-numeri_19_waar","kind":"Waar of onwaar","q":"Een onreine wordt vanzelf rein, ook als hij niets doet.","options":["Waar","Onwaar"],"answer":1,"exp":"Wie zich niet laat reinigen, blijft onrein (19:13 en 20).","passage":{"chapter":19,"from":20,"to":20}},
+{"t":"match","stage":"Begrip","id":"boek-numeri_19_koppel","pairs":[["De rode koe","zonder gebrek en zonder juk"],["Hysop","plant om water mee te sprenkelen"],["Eleazar","priester bij het slachten"]],"exp":"De koe is zonder gebrek (2), met hysop wordt gesprenkeld (18) en Eleazar is de priester (3).","passage":{"chapter":19,"from":2,"to":4}},
+{"t":"mc","stage":"Begrip","id":"boek-numeri_19_denk","kind":"Denkvraag","q":"Wat zegt het dat de as altijd klaar moet liggen?","options":["Dat onreinheid bijna nooit voorkomt","Dat God vooraf zorgt voor een weg terug","Dat alleen priesters met de dood te maken krijgen"],"answer":1,"exp":"De as wordt bewaard voor het hele volk, voor het moment dat het nodig is (19:9).","passage":{"chapter":19,"from":9,"to":9}},
+{"t":"info","stage":"Verdieping","title":"Reiniging van binnen","body":"De brief aan de Hebreeën noemt de as van de koe. De schrijver zegt: als die as het lichaam weer rein kon maken, hoeveel meer kan Christus dan het geweten reinigen.","passages":[{"book":"Hebreeën","chapter":9,"from":13,"to":14}]},
+{"t":"reflect","stage":"Verdieping","q":"Israël had vaste stappen na een sterfgeval. Welke gewoonten helpen mensen vandaag om na een verlies verder te gaan?"}
+]}

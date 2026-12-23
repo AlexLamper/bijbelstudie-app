@@ -1,0 +1,35 @@
+{"title":"Bileam en zijn ezelin","chapter":22,"book":"Numeri","steps":[
+{"t":"info","stage":"Context","title":"Een vijand zoekt hulp","body":"Israël kampeert in de vlakten van Moab, bij de Jordaan tegenover Jericho. De koning van Moab ziet dat en is bang.","facts":[{"icon":"crown","label":"Balak","value":"De koning van Moab"},{"icon":"people","label":"Bileam","value":"Een man van ver weg van wie men denkt dat zijn woorden werken"},{"icon":"question","label":"Vloek","value":"Woorden die iemand onheil toewensen"}]},
+{"t":"mc","stage":"Context","id":"boek-numeri_22_context","kind":"Meerkeuze","q":"Wie is Balak?","options":["De koning van Moab","De priester na Aäron","De leider van de stam Ruben"],"answer":0,"exp":"Balak is koning van Moab en ziet Israël als een gevaar (22:4).","passage":{"chapter":22,"from":4,"to":4}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Numeri 22","scenes":[
+{"title":"Vervloek dit volk","ref":"Numeri 22:1-14","icon":"warning","place":"Moab","visual":"none","beats":[
+{"k":"text","text":"Balak heeft gezien wat Israël met de Amorieten deed. Hij stuurt boden naar Bileam met loon bij zich: kom en vervloek dit volk."},
+{"k":"text","text":"Die nacht komt God tot Bileam. Hij zegt: ga niet mee en vervloek het volk niet, want het is gezegend. Gezegend betekent: God wil hun goed."},
+{"k":"text","text":"De volgende morgen stuurt Bileam de mannen terug."},
+{"k":"ask","q":"Waarom mag Bileam het volk niet vervloeken?","options":["Het volk is door God gezegend","Het volk is te groot om te tellen","Balak wil niet genoeg betalen"],"answer":0,"reply":"Wat God zegent, mag Bileam niet vervloeken."}]},
+{"title":"Een tweede poging","ref":"Numeri 22:15-21","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"Balak geeft niet op. Hij stuurt belangrijkere mannen en belooft grote eer."},
+{"k":"text","text":"Bileam zegt: al geeft Balak mij een huis vol zilver en goud, ik kan niet tegen het bevel van God ingaan. Toch laat hij hen overnachten."},
+{"k":"text","text":"God zegt dat hij mee mag, maar alleen mag doen wat God zegt. Bileam zadelt zijn ezelin, een vrouwtjesezel, en gaat."}]},
+{"title":"De ezelin ziet meer","ref":"Numeri 22:22-30","icon":"road","place":null,"visual":"none","beats":[
+{"k":"text","text":"God is boos dat Bileam gaat. De Engel van de HEER staat met een zwaard op de weg. De ezelin ziet Hem, Bileam niet."},
+{"k":"text","text":"Drie keer probeert de ezelin te ontwijken: het veld in, tegen een muur, en dan gaat ze liggen. Elke keer slaat Bileam haar."},
+{"k":"text","text":"Dan laat God de ezelin spreken. Ze vraagt wat ze verkeerd heeft gedaan en of ze ooit eerder zo deed."},
+{"k":"ask","q":"Waarom gaat de ezelin niet gewoon door?","options":["Zij is te moe van de lange reis","Zij ziet de Engel met het zwaard staan","Zij wil terug naar haar stal"],"answer":1,"reply":"Het dier ziet wat de ziener niet ziet. Een ziener is iemand van wie men denkt dat hij verborgen dingen ziet."}]},
+{"title":"Open ogen","ref":"Numeri 22:31-35","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"Nu opent God de ogen van Bileam. Hij ziet de Engel en buigt tot op de grond."},
+{"k":"text","text":"De Engel zegt dat de ezelin zijn leven heeft gered. Bileam bekent dat hij gezondigd heeft en wil wel omkeren."},
+{"k":"text","text":"Hij mag doorgaan, maar met één voorwaarde: hij spreekt alleen wat hem gezegd wordt."}]},
+{"title":"Aankomst bij Balak","ref":"Numeri 22:36-41","icon":"mountain","place":null,"visual":"none","beats":[
+{"k":"text","text":"Balak komt Bileam tegemoet en vraagt waarom hij niet meteen kwam."},
+{"k":"text","text":"Bileam zegt: ik ben er nu, maar ik kan alleen de woorden spreken die God in mijn mond legt."},
+{"k":"text","text":"De volgende morgen neemt Balak hem mee naar een hoogte, vanwaar hij een deel van het volk kan zien."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-numeri_22_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Balak stuurt boden naar Bileam","Bileam stuurt de eerste boden terug","De ezelin spreekt","Bileam komt bij Balak aan"],"exp":"De boden (5), het eerste nee (13), de ezelin (28) en de aankomst (36).","passage":{"chapter":22,"from":5,"to":36}},
+{"t":"read","stage":"Lezen","wise":"Kijk wie in dit stuk iets ziet en wie niet. Let ook op wat Bileam de ezelin verwijt.","passages":[{"chapter":22,"from":22,"to":35}]},
+{"t":"mc","stage":"Begrip","id":"boek-numeri_22_balak","kind":"Meerkeuze","q":"Waarom wil Balak dat Bileam Israël vervloekt?","options":["Hij is bang dat Israël te sterk voor hem is","Hij wil dat Israël bij hem komt wonen","Hij is boos dat Israël zijn goden dient"],"answer":0,"exp":"Balak zegt dat het volk machtiger is dan hij en hoopt het zo te verslaan (22:6).","passage":{"chapter":22,"from":6,"to":6}},
+{"t":"mc","stage":"Begrip","id":"boek-numeri_22_waar","kind":"Waar of onwaar","q":"Bileam ziet de Engel eerder dan zijn ezelin.","options":["Waar","Onwaar"],"answer":1,"exp":"Eerst ziet de ezelin de Engel. Pas later gaan de ogen van Bileam open (22:23 en 31).","passage":{"chapter":22,"from":31,"to":31}},
+{"t":"match","stage":"Begrip","id":"boek-numeri_22_koppel","pairs":[["Balak","biedt loon en eer"],["De ezelin","wijkt uit voor het zwaard"],["De Engel","staat in de weg"]],"exp":"Balak belooft eer (17), de ezelin wijkt uit (23) en de Engel stelt zich in de weg (22).","passage":{"chapter":22,"from":17,"to":23}},
+{"t":"mc","stage":"Begrip","id":"boek-numeri_22_denk","kind":"Denkvraag","q":"Wat maakt dit hoofdstuk duidelijk over de woorden van Bileam?","options":["Hij kan zeggen wat het meeste geld oplevert","Hij mag alleen spreken wat God hem geeft","Hij moet eerst toestemming aan Balak vragen"],"answer":1,"exp":"Dat klinkt steeds opnieuw: bij de boden, bij de Engel en bij Balak (22:18, 35, 38).","passage":{"chapter":22,"from":38,"to":38}},
+{"t":"info","stage":"Verdieping","title":"Mocht hij nu wel of niet?","body":"God zegt dat Bileam mag gaan, en is daarna boos. De tekst legt dat niet helemaal uit. Veel uitleggers denken aan het loon dat Bileam trok. Het Nieuwe Testament waarschuwt voor zijn liefde voor dat loon.","passages":[{"book":"2 Petrus","chapter":2,"from":15,"to":16}]},
+{"t":"reflect","stage":"Verdieping","q":"Bileam sloeg het dier dat hem redde. Heb je weleens pas later gemerkt dat iets wat je tegenhield goed voor je was?"}
+]}

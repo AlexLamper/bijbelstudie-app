@@ -1,0 +1,27 @@
+{"title":"Steden om naartoe te vluchten","chapter":35,"book":"Numeri","steps":[
+{"t":"info","stage":"Context","title":"Levieten en wraak","body":"De Levieten dienen bij de tent van God en krijgen geen eigen stamgebied. Daarnaast speelt iets anders: als iemand werd gedood, mocht een familielid de dader doden. Dat heet de bloedwreker.","facts":[{"icon":"house","label":"Levieten","value":"De stam die helpt bij de dienst aan God"},{"icon":"warning","label":"Bloedwreker","value":"Een familielid dat de dood van een verwant wreekt"},{"icon":"road","label":"Vrijstad","value":"Een stad waar een dader veilig heen kan vluchten"}]},
+{"t":"mc","stage":"Context","id":"boek-numeri_35_context","kind":"Meerkeuze","q":"Wie is de bloedwreker?","options":["Een rechter die door het volk gekozen is","Een familielid dat een dode wil wreken","Een priester die offers brengt"],"answer":1,"exp":"De bloedwreker hoort bij de familie van de dode.","passage":{"chapter":35,"from":19,"to":19}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Numeri 35","scenes":[
+{"title":"Huizen voor de Levieten","ref":"Numeri 35:1-8","icon":"house","place":null,"visual":"none","beats":[
+{"k":"text","text":"De andere stammen moeten steden afstaan aan de Levieten, met weiland eromheen voor hun vee."},
+{"k":"text","text":"Een stam met veel land geeft meer steden, een stam met weinig land geeft er minder. Zes van die steden worden vrijsteden."}]},
+{"title":"Een veilige plek","ref":"Numeri 35:9-15","icon":"road","place":null,"visual":"none","beats":[
+{"k":"text","text":"Wie per ongeluk iemand doodt, kan naar zo'n stad vluchten. Daar mag de bloedwreker hem niet doden voordat de gemeenschap over de zaak heeft geoordeeld."},
+{"k":"text","text":"Drie steden liggen ten oosten van de Jordaan en drie in Kanaän. Ze zijn er voor Israëlieten en ook voor vreemdelingen die bij hen wonen."},
+{"k":"ask","q":"Voor wie zijn de vrijsteden?","options":["Voor Israëlieten en voor vreemdelingen","Alleen voor de Levieten","Alleen voor de leiders van de stammen"],"answer":0,"reply":"Ook wie van buiten komt, krijgt dezelfde bescherming."}]},
+{"title":"Opzet of ongeluk","ref":"Numeri 35:16-28","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"De wet maakt verschil. Wie met opzet of uit haat iemand doodt, is een moordenaar. Hij krijgt de doodstraf."},
+{"k":"text","text":"Gebeurde het zonder opzet en zonder vijandschap, dan beschermt de gemeenschap de dader en brengt hem terug naar de vrijstad."},
+{"k":"text","text":"Daar blijft hij tot de hogepriester sterft. Gaat hij eerder de stad uit, dan is hij niet meer beschermd. Na die dood mag hij naar huis."},
+{"k":"ask","q":"Waar kijkt de gemeenschap vooral naar?","options":["Of de dader rijk of arm is","Of er opzet en haat in het spel was","Tot welke stam de dader hoort"],"answer":1,"reply":"Een ongeluk is iets anders dan moord. Daarom moet eerst worden uitgezocht wat er gebeurde."}]},
+{"title":"Het land rein houden","ref":"Numeri 35:29-34","icon":"scroll","place":null,"visual":"none","beats":[
+{"k":"text","text":"Niemand mag ter dood worden gebracht op het woord van maar een getuige. En met geld kan een moordenaar zich niet vrijkopen."},
+{"k":"text","text":"Vergoten bloed maakt het land onrein. Dat is ernstig, want de HEER wil zelf bij Israël wonen."},
+{"k":"verse","passage":{"chapter":35,"from":34,"to":34}}]}]},
+{"t":"read","stage":"Lezen","wise":"Vergelijk de voorbeelden van moord met die van een ongeluk. Welke woorden maken het verschil?","passages":[{"chapter":35,"from":9,"to":15},{"chapter":35,"from":22,"to":28}]},
+{"t":"mc","stage":"Begrip","id":"boek-numeri_35_getuige","kind":"Waar of onwaar","q":"Een enkele getuige is genoeg om iemand ter dood te brengen.","options":["Waar","Onwaar"],"answer":1,"exp":"Een enkele getuige is niet genoeg (vers 30).","passage":{"chapter":35,"from":30,"to":30}},
+{"t":"mc","stage":"Begrip","id":"boek-numeri_35_denk","kind":"Denkvraag","q":"Wat beschermen de vrijsteden vooral?","options":["Iemand die zonder opzet schuld heeft aan een dood","Iemand die met opzet iemand heeft gedood","Iemand die zijn belasting niet betaalt"],"answer":0,"exp":"Wraak in woede wordt tegengehouden tot er eerlijk is geoordeeld. Moord wordt niet beschermd.","passage":{"chapter":35,"from":11,"to":12}},
+{"t":"mc","stage":"Begrip","id":"boek-numeri_35_rein","kind":"Meerkeuze","q":"Waarom mag het land niet onrein worden?","options":["Omdat er dan niets meer op wil groeien","Omdat de Levieten er dan weg moeten","Omdat de HEER zelf bij Israël wil wonen"],"answer":2,"exp":"God woont te midden van de Israëlieten. Daarom is vergoten bloed zo ernstig (vers 34).","passage":{"chapter":35,"from":34,"to":34}},
+{"t":"match","stage":"Begrip","id":"boek-numeri_35_koppel","pairs":[["Levieten","krijgen steden met weiland"],["Moordenaar","kan zich niet vrijkopen"],["Hogepriester","na zijn dood mag de dader naar huis"]],"exp":"Zie vers 2, vers 31 en vers 28.","passage":{"chapter":35,"from":28,"to":31}},
+{"t":"info","stage":"Verdieping","title":"Waar lagen de vrijsteden?","body":"In het boek Jozua krijgen de zes steden een naam. Ze liggen verspreid over het land, aan beide kanten van de Jordaan. Zo kon een vluchteling uit verschillende streken er een bereiken.","passages":[{"book":"Jozua","chapter":20,"from":7,"to":9}]},
+{"t":"reflect","stage":"Verdieping","q":"Deze wet vraagt om eerst te onderzoeken en dan pas te oordelen. Wanneer oordeel jij soms sneller dan je zou willen?"}]}

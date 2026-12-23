@@ -1,0 +1,321 @@
+{
+ "title": "Een nieuwe telling",
+ "chapter": 26,
+ "book": "Numeri",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Veertig jaar later",
+   "body": "Aan het begin van het boek werd het volk geteld bij de Sinaï. Daarna weigerde die generatie het land binnen te gaan. Nu, na de plaag, staat het volk in de vlakte van Moab, vlak bij de Jordaan.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Telling",
+     "value": "Hier: de mannen vanaf twintig jaar die kunnen meevechten"
+    },
+    {
+     "icon": "grain",
+     "label": "Erfdeel",
+     "value": "Het stuk land dat een familie krijgt en doorgeeft"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Een nieuw deel begint",
+   "body": "Hier start het laatste deel van Numeri. Het draait om de kinderen van wie uit Egypte trokken.",
+   "current": 3,
+   "parts": [
+    {
+     "icon": "mountain",
+     "title": "Bij de Sinaï",
+     "range": "1-10",
+     "desc": "Telling, het kamp en het vertrek."
+    },
+    {
+     "icon": "warning",
+     "title": "Opstand in de woestijn",
+     "range": "11-19",
+     "desc": "Klagen, de verspieders en veertig jaar rondtrekken."
+    },
+    {
+     "icon": "road",
+     "title": "Naar Moab",
+     "range": "20-25",
+     "desc": "Water, de koperen slang, Bileam en Peor."
+    },
+    {
+     "icon": "people",
+     "title": "De nieuwe generatie",
+     "range": "26-36",
+     "desc": "Een nieuwe telling en het verdelen van het land."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-numeri_26_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is een erfdeel in dit hoofdstuk?",
+   "options": [
+    "Geld dat een leider mag bewaren",
+    "Een offer dat bij de tent hoort",
+    "Land dat een familie krijgt en doorgeeft"
+   ],
+   "answer": 2,
+   "exp": "God zegt dat het land als erfdeel verdeeld wordt (26:53).",
+   "passage": {
+    "chapter": 26,
+    "from": 53,
+    "to": 53
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Numeri 26",
+   "scenes": [
+    {
+     "title": "Tel het volk",
+     "ref": "Numeri 26:1-4",
+     "icon": "calendar",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God spreekt tot Mozes en de priester Eleazar. Zij moeten opnieuw tellen, familie voor familie."
+      },
+      {
+       "k": "text",
+       "text": "Ze doen dat tegenover Jericho, aan de andere kant van de Jordaan. Het beloofde land ligt dichtbij."
+      }
+     ]
+    },
+    {
+     "title": "Stammen met een verhaal",
+     "ref": "Numeri 26:5-50",
+     "icon": "family",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Stam voor stam volgen de families. Soms staat er een herinnering bij. Bij Ruben: Dathan en Abiram kwamen in opstand, en de aarde verslond hen."
+      },
+      {
+       "k": "text",
+       "text": "Er staat ook dat de zonen van Korach niet stierven. Een opstand van een vader is niet het einde van een familie."
+      },
+      {
+       "k": "text",
+       "text": "Bij Manasse valt Zelafead op. Hij had geen zonen, alleen dochters: Machla, Noa, Hogla, Milka en Tirza."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is bijzonder aan de familie van Zelafead?",
+       "options": [
+        "Er zijn geen kinderen",
+        "Zij horen bij de priesters",
+        "Er zijn alleen dochters"
+       ],
+       "answer": 2,
+       "reply": "Onthoud die namen. In het volgende hoofdstuk komen de dochters zelf aan het woord."
+      }
+     ]
+    },
+    {
+     "title": "Het land verdelen",
+     "ref": "Numeri 26:51-56",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Na het totaal geeft God regels. Een grote stam krijgt meer land, een kleine stam minder."
+      },
+      {
+       "k": "text",
+       "text": "Waar het stuk ligt, wordt beslist door het lot. Niemand kan zelf het mooiste deel opeisen."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe wordt beslist waar een stam komt te wonen?",
+       "options": [
+        "Door het lot",
+        "Door wie het sterkst is",
+        "Door een keuze van Mozes zelf"
+       ],
+       "answer": 0,
+       "reply": "De grootte telt mee, maar de plek wordt door loting bepaald (26:55)."
+      }
+     ]
+    },
+    {
+     "title": "Levi en de oude generatie",
+     "ref": "Numeri 26:57-65",
+     "icon": "scroll",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De Levieten worden apart geteld. Zij krijgen geen eigen erfdeel. Uit deze stam komen Mozes, Aäron en Mirjam."
+      },
+      {
+       "k": "text",
+       "text": "Van de mensen die bij de Sinaï geteld waren, is bijna niemand meer over. God had gezegd dat zij in de woestijn zouden sterven."
+      },
+      {
+       "k": "text",
+       "text": "Alleen Kaleb en Jozua zijn er nog."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-numeri_26_volgorde",
+   "q": "Hoe is het hoofdstuk opgebouwd?",
+   "items": [
+    "De opdracht om te tellen",
+    "De families van de stammen",
+    "Regels voor het verdelen van het land",
+    "De telling van de Levieten"
+   ],
+   "exp": "Eerst de opdracht en de stammen, dan het land, en als laatste Levi.",
+   "passage": {
+    "chapter": 26,
+    "from": 1,
+    "to": 62
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Deze verzen kijken terug. Zoek welke twee mannen nog leven en waarom de anderen er niet meer zijn.",
+   "passages": [
+    {
+     "chapter": 26,
+     "from": 63,
+     "to": 65
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_26_over",
+   "kind": "Wie is het?",
+   "q": "Wie is er van de vorige telling nog over, samen met Jozua?",
+   "options": [
+    "Korach",
+    "Kaleb",
+    "Dathan"
+   ],
+   "answer": 1,
+   "exp": "Alleen Kaleb en Jozua worden genoemd als overgeblevenen (26:65).",
+   "passage": {
+    "chapter": 26,
+    "from": 65,
+    "to": 65
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_26_waarom",
+   "kind": "Denkvraag",
+   "q": "Waarom wordt er juist nu geteld?",
+   "options": [
+    "Het volk wil terug naar de Sinaï",
+    "Balak wil weten hoe groot Israël is",
+    "Een nieuwe generatie staat klaar voor het land"
+   ],
+   "answer": 2,
+   "exp": "De telling hoort bij het verdelen van het land onder de nieuwe generatie (26:52-53).",
+   "passage": {
+    "chapter": 26,
+    "from": 52,
+    "to": 53
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-numeri_26_koppel",
+   "pairs": [
+    [
+     "Dathan en Abiram",
+     "kwamen in opstand"
+    ],
+    [
+     "Zelafead",
+     "had alleen dochters"
+    ],
+    [
+     "De Levieten",
+     "krijgen geen erfdeel"
+    ]
+   ],
+   "exp": "Tussen de namen staan korte herinneringen die ertoe doen voor wat komt.",
+   "passage": {
+    "chapter": 26,
+    "from": 9,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_26_levi",
+   "kind": "Meerkeuze",
+   "q": "Waarom worden de Levieten apart geteld?",
+   "options": [
+    "Zij krijgen geen eigen erfdeel",
+    "Zij horen niet bij Israël",
+    "Zij blijven achter in Moab"
+   ],
+   "answer": 0,
+   "exp": "Zij worden niet met de anderen geteld, omdat zij geen erfdeel krijgen (26:62).",
+   "passage": {
+    "chapter": 26,
+    "from": 62,
+    "to": 62
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Waarom zoveel namen?",
+   "body": "De lijst is geen droge boekhouding. Elke familie die genoemd wordt, telt mee bij het land. Het volk is veranderd, maar de belofte is niet verdwenen: de kinderen staan waar hun ouders niet verder kwamen.",
+   "facts": [
+    {
+     "icon": "family",
+     "label": "Familie",
+     "value": "Zij geeft het erfdeel door"
+    },
+    {
+     "icon": "heart",
+     "label": "Trouw",
+     "value": "God gaat verder met een nieuwe generatie"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Deze mensen beginnen op de plek waar hun ouders vastliepen. Wat heb jij meegekregen van eerdere generaties, en wat wil je anders doen?"
+  }
+ ]
+}

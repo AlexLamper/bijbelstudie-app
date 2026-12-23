@@ -119,7 +119,7 @@
        "options": [
         "Men stuurt hem terug naar Egypte",
         "Men wacht op wat de HEER zegt",
-        "Men laat de ruziënde man beslissen"
+        "Men laat de andere man beslissen"
        ],
        "answer": 1,
        "reply": "Niemand handelt op eigen houtje. Men vraagt eerst wat God wil."
@@ -190,7 +190,7 @@
   {
    "t": "read",
    "stage": "Lezen",
-   "wise": "Kijk in het tweede stuk voor wie de regels gelden en hoe vaak dat gezegd wordt.",
+   "wise": "Kijk in het tweede stuk welk verschil er is tussen een dier en een mens, en voor wie dit recht geldt.",
    "passages": [
     {
      "chapter": 24,

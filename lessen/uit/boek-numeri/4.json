@@ -34,8 +34,8 @@
    "q": "Waarom moet de heilige tent gedragen kunnen worden?",
    "options": [
     "Het volk is onderweg en neemt haar mee",
-    "De tent moet elk jaar verkocht worden",
-    "Alleen Mozes mag weten waar zij staat"
+    "De tent mag nooit lang op één plek staan",
+    "De tent gaat elke avond naar een andere stam"
    ],
    "answer": 0,
    "exp": "Als het kamp optrekt, wordt de tent afgebroken en meegenomen (4:5 en 4:15).",
@@ -220,7 +220,7 @@
    "exp": "Drie families, drie soorten lasten (4:15, 25 en 31).",
    "passage": {
     "chapter": 4,
-    "from": 24,
+    "from": 15,
     "to": 32
    }
   },
@@ -265,7 +265,7 @@
    "t": "info",
    "stage": "Verdieping",
    "title": "Dichtbij en toch voorzichtig",
-   "body": "In Numeri woont God midden in het kamp. Dat is bijzonder, maar niet gewoon. De regels van dit hoofdstuk houden die twee dingen bij elkaar: het volk mag God meenemen op reis, en niemand gaat achteloos met Hem om."
+   "body": "In Numeri woont God midden in het kamp. Dat is bijzonder, maar niet gewoon. De regels van dit hoofdstuk houden die twee dingen bij elkaar: God reist met zijn volk mee, en toch mag niemand achteloos met Hem omgaan."
   },
   {
    "t": "reflect",

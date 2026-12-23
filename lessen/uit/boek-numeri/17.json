@@ -1,0 +1,30 @@
+{"title":"De staf die bloeit","chapter":17,"book":"Numeri","steps":[
+{"t":"info","stage":"Context","title":"Nog een antwoord op de opstand","body":"In hoofdstuk 16 betwistte een grote groep het priesterschap van Aäron. Nu geeft God een rustig teken dat die ruzie moet beëindigen.","facts":[{"icon":"hand","label":"Staf","value":"Een stok van dood hout, ook het teken van een leider"},{"icon":"crowd","label":"Stammen","value":"Het volk bestaat uit grote familiegroepen"},{"icon":"book","label":"Telling van verzen","value":"In sommige vertalingen is dit Numeri 17:16-28"}]},
+{"t":"mc","stage":"Context","id":"boek-numeri_17_context","kind":"Meerkeuze","q":"Waarover ging de ruzie in het hoofdstuk hiervoor?","options":["Over de verdeling van het land","Over wie als priester bij God mag komen","Over de beste route door de woestijn"],"answer":1,"exp":"Het priesterschap van Aäron werd betwist. Dit hoofdstuk gaat daarop door.","passage":{"chapter":17,"from":5,"to":5}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Numeri 17","scenes":[
+{"title":"Twaalf stokken","ref":"Numeri 17:1-5","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"God zegt tegen Mozes: neem van de leider van elke stam een staf en schrijf zijn naam erop."},
+{"k":"text","text":"Op de staf van de stam Levi komt de naam van Aäron. De staven komen in de tent van God."},
+{"k":"text","text":"De staf van de man die God kiest, zal gaan bloeien. Zo wil God een einde maken aan het klagen."},
+{"k":"ask","q":"Waaraan zal het volk zien wie God kiest?","options":["Zijn staf gaat bloeien","Zijn staf breekt in tweeën","Zijn staf is de langste"],"answer":0,"reply":"Een dode stok kan niet uit zichzelf bloeien. Als het gebeurt, komt het van God."}]},
+{"title":"Een nacht in de tent","ref":"Numeri 17:6-7","icon":"house","place":null,"visual":"none","beats":[
+{"k":"text","text":"Alle leiders geven hun staf aan Mozes. De staf van Aäron ligt er gewoon tussen."},
+{"k":"text","text":"Mozes legt ze in de tent, voor God. Niemand van de leiders kan er zelf iets aan doen."}]},
+{"title":"Bloesem en amandelen","ref":"Numeri 17:8-9","icon":"grain","place":null,"visual":"none","beats":[
+{"k":"text","text":"De volgende dag gaat Mozes de tent in. De staf van Aäron bloeit."},
+{"k":"text","text":"Er zitten knoppen, bloesem en zelfs rijpe amandelen aan. Een amandel is een soort noot."},
+{"k":"text","text":"Mozes brengt alle staven naar buiten. De Israëlieten zien het, en elke leider neemt zijn eigen staf terug."},
+{"k":"ask","q":"Wat zien de leiders als de staven naar buiten komen?","options":["Alle staven dragen bloemen en vruchten","Alleen de staf van Aäron is gaan bloeien","De staf van Aäron is verdwenen"],"answer":1,"reply":"Het verschil is voor iedereen te zien. Mozes hoeft niets uit te leggen."}]},
+{"title":"Een teken dat blijft","ref":"Numeri 17:10-13","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"De staf van Aäron moet terug in de tent en daar bewaard worden. Het is een teken voor mensen die zich willen verzetten."},
+{"k":"text","text":"God doet dit ook om hen te beschermen: als het klagen stopt, hoeven zij niet te sterven."},
+{"k":"text","text":"Het volk is nu bang. Zij zeggen: wie dicht bij de tent van God komt, sterft. Gaan wij dan allemaal dood?"}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-numeri_17_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["De leiders geven hun staf","Mozes legt de staven in de tent","De staf van Aäron bloeit","Het volk wordt bang"],"exp":"Verzamelen (6), wegleggen (7), bloeien (8) en daarna de angst van het volk (12-13).","passage":{"chapter":17,"from":6,"to":13}},
+{"t":"read","stage":"Lezen","wise":"Dit hoofdstuk is kort. Zoek de zin waarin staat wat God met het teken wil bereiken, en de reactie van het volk aan het slot.","passages":[{"chapter":17,"from":1,"to":13}]},
+{"t":"mc","stage":"Begrip","id":"boek-numeri_17_doel","kind":"Meerkeuze","q":"Waarom moet de staf van Aäron bewaard worden?","options":["Als wapen voor de strijd","Als teken voor wie zich wil verzetten","Als versiering van de tent van God"],"answer":1,"exp":"De staf herinnert eraan wie God gekozen heeft (17:10).","passage":{"chapter":17,"from":10,"to":10}},
+{"t":"mc","stage":"Begrip","id":"boek-numeri_17_waar","kind":"Waar of onwaar","q":"Mozes kiest zelf welke staf gaat bloeien.","options":["Waar","Onwaar"],"answer":1,"exp":"God wijst de staf aan. Mozes legt de staven alleen neer en haalt ze weer op (17:5-9).","passage":{"chapter":17,"from":5,"to":9}},
+{"t":"match","stage":"Begrip","id":"boek-numeri_17_koppel","pairs":[["De leiders","geven ieder een staf"],["Mozes","brengt de staven de tent in"],["Aäron","heeft de staf die bloeit"]],"exp":"De leiders leveren de staven (6), Mozes legt ze in de tent (7) en die van Aäron bloeit (8).","passage":{"chapter":17,"from":6,"to":8}},
+{"t":"mc","stage":"Begrip","id":"boek-numeri_17_denk","kind":"Denkvraag","q":"Waarom past dit teken goed na het geweld van het vorige hoofdstuk?","options":["Het overtuigt zonder dat er iemand sterft","Het geeft de opstandelingen alsnog gelijk","Het maakt een einde aan de dienst in de tent"],"answer":0,"exp":"Er valt geen straf. God laat zien wie Hij kiest, zodat het volk niet hoeft te sterven (17:10).","passage":{"chapter":17,"from":10,"to":10}},
+{"t":"info","stage":"Verdieping","title":"De staf in het Nieuwe Testament","body":"De brief aan de Hebreeën noemt de staf die bloeide, in een beschrijving van de heilige dingen uit de tent van God. Zo bleef dit teken in de herinnering.","passages":[{"book":"Hebreeën","chapter":9,"from":4,"to":4}]},
+{"t":"reflect","stage":"Verdieping","q":"Het volk kreeg een teken en werd toch bang. Waarom denk je dat duidelijkheid niet altijd meteen rust geeft?"}
+]}

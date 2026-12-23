@@ -1,0 +1,30 @@
+{"title":"Taak en loon van de priesters","chapter":18,"book":"Numeri","steps":[
+{"t":"info","stage":"Context","title":"Een antwoord op de angst","body":"Aan het eind van hoofdstuk 17 is het volk bang om bij de tent van God te sterven. Nu krijgen Aäron en de Levieten de taak om daarover te waken.","facts":[{"icon":"people","label":"Priesters","value":"Aäron en zijn zonen, die bij het altaar dienen"},{"icon":"hand","label":"Levieten","value":"De stam die de priesters helpt bij de tent"},{"icon":"grain","label":"Tiende","value":"Een van elke tien delen van de opbrengst"}]},
+{"t":"mc","stage":"Context","id":"boek-numeri_18_context","kind":"Meerkeuze","q":"Wie zijn in dit hoofdstuk de priesters?","options":["Aäron en zijn zonen","De leiders van alle stammen","Alle mannen van het volk"],"answer":0,"exp":"Aäron en zijn zonen zijn priester. De andere Levieten helpen hen (18:1-2).","passage":{"chapter":18,"from":1,"to":2}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Numeri 18","scenes":[
+{"title":"Wie houdt de wacht","ref":"Numeri 18:1-7","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"God spreekt tot Aäron. Hij en zijn zonen dragen de verantwoordelijkheid voor de heilige plek. Gaat daar iets mis, dan is het hun zaak."},
+{"k":"text","text":"De Levieten helpen hen, maar komen niet bij het altaar en de heilige voorwerpen. Zo komt er geen toorn meer over het volk."},
+{"k":"verse","passage":{"chapter":18,"from":7,"to":7}},
+{"k":"ask","q":"Hoe noemt God het priesterschap van Aäron?","options":["Een straf die hij moet dragen","Een geschenk dat God geeft","Een recht dat hij zelf heeft verdiend"],"answer":1,"reply":"Het is een zware verantwoordelijkheid, en toch noemt God het een gave."}]},
+{"title":"Eten van het altaar","ref":"Numeri 18:8-19","icon":"food","place":null,"visual":"none","beats":[
+{"k":"text","text":"Priesters werken bij de tent. Daarom krijgen zij een deel van wat het volk aan God geeft."},
+{"k":"text","text":"Het gaat om delen van offers en om het beste van olie, wijn en koren. Ook hun gezinnen mogen van veel gaven eten."},
+{"k":"text","text":"God noemt het een zoutverbond. Zout houdt eten lang goed: het beeld staat voor een afspraak die blijft."},
+{"k":"ask","q":"Wat wil het woord zoutverbond vooral zeggen?","options":["Dat de priesters zout moeten verkopen","Dat de afspraak blijvend is","Dat de afspraak alleen voor een jaar geldt"],"answer":1,"reply":"De zorg voor de priesters is niet tijdelijk. God legt het vast, ook voor hun kinderen."}]},
+{"title":"Geen eigen land","ref":"Numeri 18:20-24","icon":"road","place":null,"visual":"none","beats":[
+{"k":"text","text":"De priesters en Levieten krijgen in het beloofde land geen eigen gebied, zoals de andere stammen."},
+{"k":"text","text":"God zegt tegen Aäron: Ik ben jouw deel. De Levieten ontvangen de tienden van Israël als loon voor hun dienst."},
+{"k":"verse","passage":{"chapter":18,"from":20,"to":20}}]},
+{"title":"Ook de Levieten geven","ref":"Numeri 18:25-32","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"De Levieten ontvangen, maar geven ook. Van de tienden die zij krijgen, geven zij weer een tiende aan God, voor de priester Aäron."},
+{"k":"text","text":"Ze moeten daarvoor het beste deel nemen. De rest mogen ze met hun gezin eten, als loon voor hun werk."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-numeri_18_volgorde","q":"Zet de stappen van het hoofdstuk in de goede volgorde","items":["De wacht bij de heilige plek","Het deel van de priesters","Tienden in plaats van land","De Levieten geven zelf een tiende"],"exp":"Eerst de taak (1-7), dan het deel van de priesters (8-19), het loon van de Levieten (20-24) en hun eigen gave (25-32).","passage":{"chapter":18,"from":1,"to":32}},
+{"t":"read","stage":"Lezen","wise":"Zoek wie er geeft en wie er ontvangt. Je zult zien dat sommigen allebei doen.","passages":[{"chapter":18,"from":20,"to":32}]},
+{"t":"mc","stage":"Begrip","id":"boek-numeri_18_land","kind":"Meerkeuze","q":"Waarvan leven de Levieten als zij geen eigen gebied krijgen?","options":["Van de tienden die Israël geeft","Van de handel met andere volken","Van de buit die zij in oorlogen halen"],"answer":0,"exp":"De tienden zijn hun deel voor de dienst bij de tent (18:21).","passage":{"chapter":18,"from":21,"to":21}},
+{"t":"mc","stage":"Begrip","id":"boek-numeri_18_waar","kind":"Waar of onwaar","q":"De Levieten hoeven van wat zij ontvangen niets af te staan.","options":["Waar","Onwaar"],"answer":1,"exp":"Zij geven zelf een tiende van de tienden (18:26).","passage":{"chapter":18,"from":26,"to":26}},
+{"t":"match","stage":"Begrip","id":"boek-numeri_18_koppel","pairs":[["Aäron en zijn zonen","dienen bij het altaar"],["De Levieten","ontvangen de tienden"],["Het zoutverbond","een afspraak die blijft"]],"exp":"De priesters dienen bij het altaar (7), de Levieten krijgen de tienden (21) en het zoutverbond is blijvend (19).","passage":{"chapter":18,"from":7,"to":21}},
+{"t":"mc","stage":"Begrip","id":"boek-numeri_18_denk","kind":"Denkvraag","q":"Wat beschermt deze taakverdeling volgens het hoofdstuk?","options":["De rijkdom van de leiders van de stammen","Het volk tegen Gods toorn bij de heilige plek","De priesters tegen vijanden van buiten"],"answer":1,"exp":"Priesters en Levieten houden de wacht, zodat er geen toorn meer over Israël komt (18:5).","passage":{"chapter":18,"from":5,"to":5}},
+{"t":"info","stage":"Verdieping","title":"Wie werkt, mag ervan leven","body":"Paulus herinnert eraan dat wie in de tempel dient, ook van de tempel eet. Hij trekt de lijn door naar mensen die het evangelie vertellen.","passages":[{"book":"1 Korinthe","chapter":9,"from":13,"to":14}]},
+{"t":"reflect","stage":"Verdieping","q":"Aäron krijgt geen land, maar hoort dat God zijn deel is. Wat zou voor jou belangrijker zijn dan bezit?"}
+]}

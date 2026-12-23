@@ -1,0 +1,33 @@
+{"title":"De koperen slang","chapter":21,"book":"Numeri","steps":[
+{"t":"info","stage":"Context","title":"Onderweg met tegenstand","body":"Edom liet Israël niet door. Het volk moet om dat land heen. Onderweg komt het klagen terug en volgen er gevechten.","facts":[{"icon":"road","label":"Route","value":"Van de berg Hor richting het gebied van Moab"},{"icon":"crown","label":"Sihon en Og","value":"Twee koningen die Israël tegenhouden of aanvallen"},{"icon":"scroll","label":"Liederen","value":"De tekst haalt oude liederen en een oud boek aan"}]},
+{"t":"mc","stage":"Context","id":"boek-numeri_21_context","kind":"Meerkeuze","q":"Waarom moet Israël om het land Edom heen reizen?","options":["Edom wilde Israël niet doorlaten","In Edom was er geen water","Mozes wilde eerst naar Egypte"],"answer":0,"exp":"Edom weigerde doorgang. Daarom neemt het volk een omweg (21:4).","passage":{"chapter":21,"from":4,"to":4}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Numeri 21","scenes":[
+{"title":"Een eerste overwinning","ref":"Numeri 21:1-3","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"De koning van Harad valt Israël aan en neemt gevangenen mee."},
+{"k":"text","text":"Israël belooft God iets en vraagt om hulp. God hoort hen. Israël wint en verwoest de steden van de vijand. De plaats krijgt de naam Horma."}]},
+{"title":"Slangen in het kamp","ref":"Numeri 21:4-7","icon":"desert","place":null,"visual":"none","beats":[
+{"k":"text","text":"De omweg valt zwaar. Het volk klaagt tegen God en Mozes: er is geen brood en water, en het eten dat er is, staat hun tegen."},
+{"k":"text","text":"God stuurt giftige slangen. Veel mensen sterven na een beet."},
+{"k":"text","text":"Het volk komt bij Mozes en zegt: wij hebben gezondigd. Bid of God de slangen wegneemt. Mozes bidt voor hen."},
+{"k":"ask","q":"Wat doet het volk na de komst van de slangen?","options":["Het geeft Mozes de schuld en trekt weg","Het bekent schuld en vraagt Mozes te bidden","Het bouwt een muur om het kamp"],"answer":1,"reply":"Dit keer zeggen de mensen eerlijk dat zij fout zaten."}]},
+{"title":"Kijken en leven","ref":"Numeri 21:8-9","icon":"heal","place":null,"visual":"none","beats":[
+{"k":"text","text":"God zegt: maak een slang en zet die op een paal. Wie gebeten is en ernaar kijkt, blijft leven."},
+{"k":"text","text":"Mozes maakt een slang van koper. De slangen zijn niet meteen weg, maar wie naar de koperen slang kijkt, sterft niet."},
+{"k":"verse","passage":{"chapter":21,"from":9,"to":9}},
+{"k":"ask","q":"Wat moet iemand die gebeten is doen om te blijven leven?","options":["Naar de koperen slang kijken","Een offer brengen bij de priester","De slang die hem beet doden"],"answer":0,"reply":"Het is eenvoudig: kijken. Wie dat doet, vertrouwt op wat God gezegd heeft."}]},
+{"title":"Een lied bij de put","ref":"Numeri 21:10-20","icon":"water","place":"Beer","visual":"none","beats":[
+{"k":"text","text":"Het volk reist verder, van kamp tot kamp. In Beer belooft God water, zonder dat eerst over ruzie verteld wordt."},
+{"k":"text","text":"Israël zingt een lied voor de put, die door de leiders van het volk gegraven is."}]},
+{"title":"Sihon en Og","ref":"Numeri 21:21-35","icon":"crown","place":"Heshbon","visual":"none","beats":[
+{"k":"text","text":"Israël vraagt koning Sihon om vreedzaam door zijn land te trekken. Hij weigert en valt aan. Israël wint en gaat in zijn steden wonen."},
+{"k":"text","text":"Dan komt koning Og van Basan. God zegt: wees niet bang voor hem. Ook hij wordt verslagen en zijn land ingenomen."}]}]},
+{"t":"map","stage":"Verhaallijn","title":"Waar gaat de reis heen?","focus":["Berg Hor","Moab","Heshbon","Basan"],"notes":{"Berg Hor":"Vanaf hier vertrekt het volk (21:4).","Moab":"Het volk komt langs de grens van dit land (21:11-13).","Heshbon":"De stad van koning Sihon (21:26).","Basan":"Het land van koning Og (21:33)."},"tasks":[{"q":"Wat was de stad van koning Sihon?","place":"Heshbon","exp":"Sihon woonde in Hesbon (21:26)."},{"q":"Over welk gebied was Og koning?","place":"Basan","exp":"Og was de koning van Basan (21:33)."}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-numeri_21_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["De koning van Harad valt aan","Giftige slangen komen in het kamp","Israël zingt bij een put","Koning Sihon weigert doorgang"],"exp":"Harad (1), de slangen (6), het lied (17) en Sihon (23).","passage":{"chapter":21,"from":1,"to":23}},
+{"t":"read","stage":"Lezen","wise":"Let op wat het volk vraagt in vers 7 en wat God geeft. Is dat precies hetzelfde?","passages":[{"chapter":21,"from":4,"to":9}]},
+{"t":"mc","stage":"Begrip","id":"boek-numeri_21_denk","kind":"Denkvraag","q":"Het volk vraagt of de slangen weggaan. Wat geeft God?","options":["Een middel om na een beet te blijven leven","Een andere route waar geen slangen leven","Een verbod om nog over eten te klagen"],"answer":0,"exp":"God geeft de slang op de paal: wie gebeten is en kijkt, blijft leven (21:8).","passage":{"chapter":21,"from":7,"to":9}},
+{"t":"mc","stage":"Begrip","id":"boek-numeri_21_waar","kind":"Waar of onwaar","q":"Israël valt koning Sihon aan zonder eerst iets te vragen.","options":["Waar","Onwaar"],"answer":1,"exp":"Israël vraagt eerst om door het land te mogen. Sihon weigert en trekt tegen hen op (21:21-23).","passage":{"chapter":21,"from":21,"to":23}},
+{"t":"match","stage":"Begrip","id":"boek-numeri_21_koppel","pairs":[["Harad","zijn koning neemt gevangenen mee"],["Beer","hier klinkt een lied bij de put"],["Basan","het land van koning Og"]],"exp":"Harad valt aan (1), in Beer wordt gezongen (16-17) en Og regeert over Basan (33).","passage":{"chapter":21,"from":1,"to":33}},
+{"t":"mc","stage":"Begrip","id":"boek-numeri_21_klacht","kind":"Meerkeuze","q":"Wat ging vooraf aan de komst van de slangen?","options":["Het volk vierde een feest zonder Mozes","Het volk weigerde tegen Sihon te vechten","Het volk klaagde tegen God en Mozes"],"answer":2,"exp":"Het volk sprak tegen God en tegen Mozes over de tocht en het eten (21:5).","passage":{"chapter":21,"from":5,"to":6}},
+{"t":"info","stage":"Verdieping","title":"Jezus en de slang","body":"Jezus noemt dit verhaal zelf, in een gesprek met Nicodemus. Zoals de slang omhoog werd gezet, moet Hij omhoog worden gebracht, zodat wie in Hem gelooft eeuwig leven heeft. Christenen denken hierbij aan het kruis.","passages":[{"book":"Johannes","chapter":3,"from":14,"to":15}]},
+{"t":"reflect","stage":"Verdieping","q":"De mensen hoefden alleen te kijken. Vind jij het makkelijk of juist lastig om hulp te ontvangen waar je zelf niets voor kunt doen?"}
+]}
