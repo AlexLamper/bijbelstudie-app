@@ -2,10 +2,11 @@
 """Keurt lessen technisch.  python3 lessen/keur.py [<studie> [<les> ...]]   (niets = alles)"""
 import collections, glob, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from tekst import BIJBEL, H, PLAATSEN, les, plaatsen
+from tekst import BIJBEL, H, PLAATSEN, kaart_ok, les, load, plaatsen
 ICONEN = set('book pen people calendar water dove desert fish heal pray house road crown cross mountain food crowd warning question family hand scroll search heart grain bed star'.split())
 STAGES = {'Context', 'Verhaallijn', 'Gedachtegang', 'Lezen', 'Begrip', 'Verdieping'}
 NAMEN = {p[0] for p in PLAATSEN}
+VAN_B = {p['studie'] for p in load('pakketten.json') if p['account'] == 'B'}
 LANG = {'title': 70, 'q': 150, 'reply': 230, 'exp': 260, 'value': 130, 'label': 32, 'wise': 200, 'body': 330, 'text': 330, 'desc': 130}
 
 def keur(studie, dag):
@@ -42,6 +43,8 @@ def keur(studie, dag):
         elif isinstance(o, list):
             for x in o: lengtes(x, waar)
 
+    def plek(n, waar):
+        if studie in VAN_B and n in NAMEN and not kaart_ok(n, boek, hoofdstuk): f(f'{waar}: de app toont bij {n} een andere plaats met dezelfde naam, gebruik deze niet op de kaart')
     steps = l.get('steps', []); ids, posities, soorten, verteld = [], [], collections.Counter(), ''
     if not 10 <= len(steps) <= 16: f(f'{len(steps)} stappen, moet 10-16 zijn')
     for n, s in enumerate(steps):
@@ -72,6 +75,7 @@ def keur(studie, dag):
                 if c.get('visual') != 'none' and not c.get('place'): f(f'{q}: {c["visual"]} zonder place')
                 for p in [c.get('place')] + c.get('mapPlaces', []):
                     if p and p not in NAMEN: f(f'{q}: onbekende plaats {p}')
+                    if p: plek(p, q)
                 for b in c['beats']:
                     if b['k'] == 'verse':
                         passage(b['passage'], q)
@@ -83,6 +87,7 @@ def keur(studie, dag):
             if len(s['focus']) < 2: f(f'{w}: minstens 2 plaatsen, anders geen kaartstap')
             for p in s['focus'] + list(s['notes']) + s.get('also', []):
                 if p not in NAMEN: f(f'{w}: onbekende plaats {p}')
+                plek(p, w)
             for k in s.get('tasks', []):
                 if k['place'] not in s['focus']: f(f'{w}: {k["place"]} staat niet in focus')
             if not 1 <= len(s.get('tasks', [])) <= 3: f(f'{w}: 1-3 tasks')

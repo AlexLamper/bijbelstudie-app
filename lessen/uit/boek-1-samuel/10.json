@@ -1,33 +1,324 @@
-{"title":"Saul wordt koning","chapter":10,"book":"1 Samuël","steps":[
-{"t":"info","stage":"Context","title":"Een koning gezocht","body":"Israël wil een koning, net als andere volken. Saul gaat op zoek naar de weggelopen ezelinnen van zijn vader en komt zo bij de profeet Samuël. Nu gaat er iets groots gebeuren.","facts":[{"icon":"people","label":"Samuël","value":"Profeet en richter: iemand die namens God spreekt en het volk leidt"},{"icon":"crown","label":"Saul","value":"De zoon van Kis, uit de stam Benjamin"},{"icon":"water","label":"Zalven","value":"Olie op iemands hoofd gieten, als teken dat God hem een taak geeft"}]},
-{"t":"mc","stage":"Context","id":"boek-1-samuel_10_context","kind":"Meerkeuze","q":"Wat betekent het als iemand gezalfd wordt?","options":["God geeft hem een bijzondere taak","Hij wordt genezen van een ziekte","Hij neemt afscheid van zijn familie"],"answer":0,"exp":"Met olie op het hoofd wordt zichtbaar dat God iemand voor een taak aanwijst.","passage":{"chapter":10,"from":1,"to":1}},
-{"t":"journey","stage":"Verhaallijn","title":"Loop mee door 1 Samuël 10","scenes":[
-{"title":"Olie op zijn hoofd","ref":"1 Samuël 10:1-8","icon":"water","place":null,"visual":"none","beats":[
-{"k":"text","text":"Samuël giet olie uit op het hoofd van Saul en kust hem. De HEER zalft hem tot leider over zijn volk."},
-{"k":"text","text":"Daarna noemt Samuël tekenen die Saul onderweg zal zien. Mannen vertellen hem dat de ezelinnen terecht zijn. Anderen geven hem brood. En hij komt een groep profeten tegen."},
-{"k":"text","text":"De Geest van de HEER zal over Saul komen. Hij wordt dan een ander mens. God zal met hem zijn."},
-{"k":"ask","q":"Waarvoor zijn de tekenen onderweg bedoeld, denk je?","options":["Om Saul bang te maken voor de reis","Om Saul te laten zien dat God met hem is","Om de ezelinnen sneller te vinden"],"answer":1,"reply":"Wat Samuël zegt, komt uit. Zo kan Saul weten dat de zalving echt van God komt."}]},
-{"title":"Een nieuw hart","ref":"1 Samuël 10:9-16","icon":"heart","place":"Gibea","visual":"none","beats":[
-{"k":"text","text":"Als Saul bij Samuël weggaat, geeft God hem een ander hart. Alle tekenen komen die dag uit."},
-{"k":"text","text":"Saul profeteert mee met de profeten: Gods Geest neemt hem helemaal mee. Mensen die hem kennen, zijn verbaasd."},
-{"k":"verse","passage":{"chapter":10,"from":11,"to":11}},
-{"k":"text","text":"Zijn oom wil weten wat Samuël heeft gezegd. Saul vertelt over de ezelinnen, maar over het koningschap zwijgt hij."}]},
-{"title":"Het lot in Mizpa","ref":"1 Samuël 10:17-24","icon":"people","place":"Mizpa","visual":"none","beats":[
-{"k":"text","text":"Samuël roept het volk bij elkaar in Mizpa. God heeft hen uit Egypte gered, zegt hij, maar nu vragen zij om een koning. Daarmee verwerpen zij hun God."},
-{"k":"text","text":"Toch komt er een koning. Stam na stam komt naar voren. Het lot wijst Benjamin aan, dan een familie, dan Saul. Maar niemand kan hem vinden."},
-{"k":"text","text":"De HEER zegt waar hij is: verstopt tussen de bagage. Ze halen hem op. Hij is een kop groter dan alle anderen. Het volk juicht: leve de koning."},
-{"k":"ask","q":"Wie laat weten waar Saul zich verstopt heeft?","options":["De oom van Saul","Een man uit het volk","De HEER"],"answer":2,"reply":"Het volk vraagt de HEER, en Hij wijst de plek aan. Saul kan zich niet aan zijn taak onttrekken."}]},
-{"title":"Niet iedereen juicht","ref":"1 Samuël 10:25-27","icon":"warning","place":"Gibea","visual":"none","beats":[
-{"k":"text","text":"Samuël legt uit welke regels bij het koningschap horen en schrijft ze op. Dan gaat iedereen naar huis."},
-{"k":"text","text":"Ook Saul gaat naar huis, naar Gibea. Dappere mannen van wie God het hart raakt, gaan met hem mee."},
-{"k":"text","text":"Maar sommigen verachten hem. Ze vragen zich af hoe deze man hen kan redden, en brengen geen geschenk. Saul zegt niets."}]}]},
-{"t":"order","stage":"Verhaallijn","id":"boek-1-samuel_10_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Samuël zalft Saul met olie","Saul profeteert met de profeten","Het lot wijst Saul aan in Mizpa","Sommigen verachten de nieuwe koning"],"exp":"Eerst de zalving (vers 1), dan de profeten (10), de keuze in Mizpa (17-24) en de kritiek (27).","passage":{"chapter":10,"from":1,"to":27}},
-{"t":"read","stage":"Lezen","wise":"Kijk hoe Saul eerst in het geheim en daarna voor iedereen koning wordt. Wat doet hij zelf op die momenten?","passages":[{"chapter":10,"from":1,"to":9},{"chapter":10,"from":20,"to":24}]},
-{"t":"mc","stage":"Begrip","id":"boek-1-samuel_10_oom","kind":"Waar of onwaar","q":"Saul vertelt zijn oom meteen dat hij koning zal worden.","options":["Waar","Onwaar"],"answer":1,"exp":"Saul vertelt alleen dat de ezelinnen gevonden zijn. Over het koningschap zegt hij niets (10:16).","passage":{"chapter":10,"from":14,"to":16}},
-{"t":"mc","stage":"Begrip","id":"boek-1-samuel_10_verwerpen","kind":"Meerkeuze","q":"Wat verwijt Samuël het volk in Mizpa?","options":["Zij zijn de weg naar Egypte weer ingeslagen","Zij verwerpen hun God door om een koning te vragen","Zij hebben Saul niet goed genoeg gezocht"],"answer":1,"exp":"God heeft hen telkens gered, en toch willen zij een koning (10:18-19).","passage":{"chapter":10,"from":18,"to":19}},
-{"t":"match","stage":"Begrip","id":"boek-1-samuel_10_koppel","pairs":[["Samuël","giet olie op Sauls hoofd"],["Sauls oom","vraagt wat er gezegd is"],["De dappere mannen","gaan met Saul mee"]],"exp":"Samuël zalft (vers 1), de oom stelt vragen (15) en de dappere mannen volgen Saul (26).","passage":{"chapter":10,"from":1,"to":27}},
-{"t":"mc","stage":"Begrip","id":"boek-1-samuel_10_hart","kind":"Meerkeuze","q":"Wat doet God als Saul bij Samuël weggaat?","options":["Hij geeft Saul een ander hart","Hij geeft Saul een groot leger","Hij stuurt Saul terug naar zijn vader"],"answer":0,"exp":"God verandert Saul van binnen, zodat hij zijn taak kan doen (10:9).","passage":{"chapter":10,"from":9,"to":9}},
-{"t":"mc","stage":"Begrip","id":"boek-1-samuel_10_denk","kind":"Denkvraag","q":"Wat laat dit hoofdstuk zien over God en de wens van het volk?","options":["God laat het volk helemaal in de steek","God vindt de wens goed en prijst het volk","God keurt de wens af, maar blijft voor het volk zorgen"],"answer":2,"exp":"Samuël noemt de vraag om een koning verkeerd. Toch wijst God zelf iemand aan en zegt Hij met Saul te zijn.","passage":{"chapter":10,"from":17,"to":24}},
-{"t":"info","stage":"Verdieping","title":"Saul onder de profeten","body":"De verbaasde vraag of Saul ook bij de profeten hoort, wordt een spreekwoord. Later in het boek klinkt die opnieuw, maar dan in een heel andere situatie: Saul zit David achterna.","passages":[{"book":"1 Samuël","chapter":19,"from":23,"to":24}]},
-{"t":"reflect","stage":"Verdieping","q":"Saul verstopt zich als hij naar voren moet komen. Welke taak vind jij spannend om op je te nemen, en waarom?"}
-]}
+{
+ "title": "Saul wordt koning",
+ "chapter": 10,
+ "book": "1 Samuël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een koning gezocht",
+   "body": "Israël wil een koning, net als andere volken. Saul gaat op zoek naar de weggelopen ezelinnen van zijn vader en komt zo bij de profeet Samuël. Nu gaat er iets groots gebeuren.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Samuël",
+     "value": "Profeet en richter: iemand die namens God spreekt en het volk leidt"
+    },
+    {
+     "icon": "crown",
+     "label": "Saul",
+     "value": "De zoon van Kis, uit de stam Benjamin"
+    },
+    {
+     "icon": "water",
+     "label": "Zalven",
+     "value": "Olie op iemands hoofd gieten, als teken dat God hem een taak geeft"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-samuel_10_context",
+   "kind": "Meerkeuze",
+   "q": "Wat betekent het als iemand gezalfd wordt?",
+   "options": [
+    "God geeft hem een bijzondere taak",
+    "Hij wordt genezen van een ziekte",
+    "Hij neemt afscheid van zijn familie"
+   ],
+   "answer": 0,
+   "exp": "Met olie op het hoofd wordt zichtbaar dat God iemand voor een taak aanwijst.",
+   "passage": {
+    "chapter": 10,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 1 Samuël 10",
+   "scenes": [
+    {
+     "title": "Olie op zijn hoofd",
+     "ref": "1 Samuël 10:1-8",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Samuël giet olie uit op het hoofd van Saul en kust hem. De HEER zalft hem tot leider over zijn volk."
+      },
+      {
+       "k": "text",
+       "text": "Daarna noemt Samuël tekenen die Saul onderweg zal zien. Mannen vertellen hem dat de ezelinnen terecht zijn. Anderen geven hem brood. En hij komt een groep profeten tegen."
+      },
+      {
+       "k": "text",
+       "text": "De Geest van de HEER zal over Saul komen. Hij wordt dan een ander mens. God zal met hem zijn."
+      },
+      {
+       "k": "ask",
+       "q": "Waarvoor zijn de tekenen onderweg bedoeld, denk je?",
+       "options": [
+        "Om Saul bang te maken voor de reis",
+        "Om Saul te laten zien dat God met hem is",
+        "Om de ezelinnen sneller te vinden"
+       ],
+       "answer": 1,
+       "reply": "Wat Samuël zegt, komt uit. Zo kan Saul weten dat de zalving echt van God komt."
+      }
+     ]
+    },
+    {
+     "title": "Een nieuw hart",
+     "ref": "1 Samuël 10:9-16",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Als Saul bij Samuël weggaat, geeft God hem een ander hart. Alle tekenen komen die dag uit."
+      },
+      {
+       "k": "text",
+       "text": "Saul profeteert mee met de profeten: Gods Geest neemt hem helemaal mee. Mensen die hem kennen, zijn verbaasd."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 10,
+        "from": 11,
+        "to": 11
+       }
+      },
+      {
+       "k": "text",
+       "text": "Zijn oom wil weten wat Samuël heeft gezegd. Saul vertelt over de ezelinnen, maar over het koningschap zwijgt hij."
+      }
+     ]
+    },
+    {
+     "title": "Het lot in Mizpa",
+     "ref": "1 Samuël 10:17-24",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Samuël roept het volk bij elkaar in Mizpa. God heeft hen uit Egypte gered, zegt hij, maar nu vragen zij om een koning. Daarmee verwerpen zij hun God."
+      },
+      {
+       "k": "text",
+       "text": "Toch komt er een koning. Stam na stam komt naar voren. Het lot wijst Benjamin aan, dan een familie, dan Saul. Maar niemand kan hem vinden."
+      },
+      {
+       "k": "text",
+       "text": "De HEER zegt waar hij is: verstopt tussen de bagage. Ze halen hem op. Hij is een kop groter dan alle anderen. Het volk juicht: leve de koning."
+      },
+      {
+       "k": "ask",
+       "q": "Wie laat weten waar Saul zich verstopt heeft?",
+       "options": [
+        "De oom van Saul",
+        "Een man uit het volk",
+        "De HEER"
+       ],
+       "answer": 2,
+       "reply": "Het volk vraagt de HEER, en Hij wijst de plek aan. Saul kan zich niet aan zijn taak onttrekken."
+      }
+     ]
+    },
+    {
+     "title": "Niet iedereen juicht",
+     "ref": "1 Samuël 10:25-27",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Samuël legt uit welke regels bij het koningschap horen en schrijft ze op. Dan gaat iedereen naar huis."
+      },
+      {
+       "k": "text",
+       "text": "Ook Saul gaat naar huis, naar Gibea. Dappere mannen van wie God het hart raakt, gaan met hem mee."
+      },
+      {
+       "k": "text",
+       "text": "Maar sommigen verachten hem. Ze vragen zich af hoe deze man hen kan redden, en brengen geen geschenk. Saul zegt niets."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-1-samuel_10_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Samuël zalft Saul met olie",
+    "Saul profeteert met de profeten",
+    "Het lot wijst Saul aan in Mizpa",
+    "Sommigen verachten de nieuwe koning"
+   ],
+   "exp": "Eerst de zalving (vers 1), dan de profeten (10), de keuze in Mizpa (17-24) en de kritiek (27).",
+   "passage": {
+    "chapter": 10,
+    "from": 1,
+    "to": 27
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk hoe Saul eerst in het geheim en daarna voor iedereen koning wordt. Wat doet hij zelf op die momenten?",
+   "passages": [
+    {
+     "chapter": 10,
+     "from": 1,
+     "to": 9
+    },
+    {
+     "chapter": 10,
+     "from": 20,
+     "to": 24
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-samuel_10_oom",
+   "kind": "Waar of onwaar",
+   "q": "Saul vertelt zijn oom meteen dat hij koning zal worden.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Saul vertelt alleen dat de ezelinnen gevonden zijn. Over het koningschap zegt hij niets (10:16).",
+   "passage": {
+    "chapter": 10,
+    "from": 14,
+    "to": 16
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-samuel_10_verwerpen",
+   "kind": "Meerkeuze",
+   "q": "Wat verwijt Samuël het volk in Mizpa?",
+   "options": [
+    "Zij zijn de weg naar Egypte weer ingeslagen",
+    "Zij verwerpen hun God door om een koning te vragen",
+    "Zij hebben Saul niet goed genoeg gezocht"
+   ],
+   "answer": 1,
+   "exp": "God heeft hen telkens gered, en toch willen zij een koning (10:18-19).",
+   "passage": {
+    "chapter": 10,
+    "from": 18,
+    "to": 19
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-samuel_10_koppel",
+   "pairs": [
+    [
+     "Samuël",
+     "giet olie op Sauls hoofd"
+    ],
+    [
+     "Sauls oom",
+     "vraagt wat er gezegd is"
+    ],
+    [
+     "De dappere mannen",
+     "gaan met Saul mee"
+    ]
+   ],
+   "exp": "Samuël zalft (vers 1), de oom stelt vragen (15) en de dappere mannen volgen Saul (26).",
+   "passage": {
+    "chapter": 10,
+    "from": 1,
+    "to": 27
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-samuel_10_hart",
+   "kind": "Meerkeuze",
+   "q": "Wat doet God als Saul bij Samuël weggaat?",
+   "options": [
+    "Hij geeft Saul een ander hart",
+    "Hij geeft Saul een groot leger",
+    "Hij stuurt Saul terug naar zijn vader"
+   ],
+   "answer": 0,
+   "exp": "God verandert Saul van binnen, zodat hij zijn taak kan doen (10:9).",
+   "passage": {
+    "chapter": 10,
+    "from": 9,
+    "to": 9
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-samuel_10_denk",
+   "kind": "Denkvraag",
+   "q": "Wat laat dit hoofdstuk zien over God en de wens van het volk?",
+   "options": [
+    "God laat het volk helemaal in de steek",
+    "God vindt de wens goed en prijst het volk",
+    "God keurt de wens af, maar blijft voor het volk zorgen"
+   ],
+   "answer": 2,
+   "exp": "Samuël noemt de vraag om een koning verkeerd. Toch wijst God zelf iemand aan en zegt Hij met Saul te zijn.",
+   "passage": {
+    "chapter": 10,
+    "from": 17,
+    "to": 24
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Saul onder de profeten",
+   "body": "De verbaasde vraag of Saul ook bij de profeten hoort, wordt een spreekwoord. Later in het boek klinkt die opnieuw, maar dan in een heel andere situatie: Saul zit David achterna.",
+   "passages": [
+    {
+     "book": "1 Samuël",
+     "chapter": 19,
+     "from": 23,
+     "to": 24
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Saul verstopt zich als hij naar voren moet komen. Welke taak vind jij spannend om op je te nemen, en waarom?"
+  }
+ ]
+}

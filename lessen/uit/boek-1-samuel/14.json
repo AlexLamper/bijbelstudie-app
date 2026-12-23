@@ -1,32 +1,320 @@
-{"title":"Jonathan durft","chapter":14,"book":"1 Samuël","steps":[
-{"t":"info","stage":"Context","title":"Een klein leger","body":"De Filistijnen zijn veel sterker. Saul zit met ongeveer zeshonderd man bij Gibea. Zijn zoon Jonathan bedenkt een gewaagd plan en zegt niets tegen zijn vader.","facts":[{"icon":"people","label":"Wapendrager","value":"Een jonge man die de wapens draagt en meevecht"},{"icon":"mountain","label":"Het terrein","value":"Een bergpas met steile rotsen aan twee kanten"},{"icon":"warning","label":"Vijand","value":"De Filistijnen hebben aan de overkant een post"}]},
-{"t":"mc","stage":"Context","id":"boek-1-samuel_14_context","kind":"Meerkeuze","q":"Wat doet een wapendrager?","options":["Hij draagt de wapens van een ander en vecht mee","Hij maakt zwaarden en speren","Hij brengt offers voor het leger"],"answer":0,"exp":"Een wapendrager is de vaste helper van een soldaat in de strijd.","passage":{"chapter":14,"from":1,"to":1}},
-{"t":"journey","stage":"Verhaallijn","title":"Loop mee door 1 Samuël 14","scenes":[
-{"title":"Met zijn tweeën","ref":"1 Samuël 14:1-14","icon":"mountain","place":"Michmash","visual":"none","beats":[
-{"k":"text","text":"Jonathan wil met zijn wapendrager naar de post van de Filistijnen. Misschien zal de HEER voor hen werken."},
-{"k":"verse","passage":{"chapter":14,"from":6,"to":6}},
-{"k":"text","text":"Ze spreken een teken af. Zeggen de Filistijnen dat zij naar boven moeten komen, dan geeft de HEER hen in hun macht."},
-{"k":"text","text":"Precies dat roepen de Filistijnen. Jonathan klimt op handen en voeten omhoog en samen verslaan ze ongeveer twintig man."},
-{"k":"ask","q":"Waarom durft Jonathan met zo weinig mensen te gaan?","options":["Hij weet dat zijn vader hulp stuurt","De HEER kan redden door veel of door weinig mensen","Hij denkt dat de post leeg is"],"answer":1,"reply":"Jonathan rekent niet op aantallen. Voor de HEER is een klein groepje geen hindernis."}]},
-{"title":"Paniek bij de vijand","ref":"1 Samuël 14:15-23","icon":"warning","place":"Gibea","visual":"none","beats":[
-{"k":"text","text":"In het kamp van de Filistijnen breekt paniek uit. Ook de grond beeft. De schrik komt van God."},
-{"k":"text","text":"Sauls wachters zien het leger uit elkaar vallen. Saul merkt dat Jonathan weg is en trekt met zijn mannen ten strijde."},
-{"k":"text","text":"De Filistijnen vechten in de verwarring tegen elkaar. Verstopte Israëlieten doen weer mee. Zo redt de HEER Israël die dag."}]},
-{"title":"Een haastige eed","ref":"1 Samuël 14:24-35","icon":"food","place":null,"visual":"none","beats":[
-{"k":"text","text":"Saul heeft het volk onder ede gebonden: wie voor de avond eet, is vervloekt. De mannen raken uitgeput."},
-{"k":"text","text":"Jonathan weet daar niets van. Hij proeft wat honing en knapt ervan op. Als hij over de eed hoort, zegt hij dat zijn vader het volk kwaad heeft gedaan."},
-{"k":"text","text":"'s Avonds is het volk zo hongerig dat ze vlees met het bloed erin eten. De wet verbiedt dat. Saul laat de dieren op de juiste manier slachten en bouwt een altaar."}]},
-{"title":"Het volk komt op voor Jonathan","ref":"1 Samuël 14:36-46","icon":"hand","place":null,"visual":"none","beats":[
-{"k":"text","text":"Saul wil verder vechten, maar God geeft die dag geen antwoord. Door het lot te werpen zoekt Saul de schuldige. Het lot valt op Jonathan."},
-{"k":"text","text":"Saul zegt dat zijn zoon moet sterven. Maar het volk zegt nee: Jonathan heeft met Gods hulp de redding gebracht. Zo blijft hij leven."},
-{"k":"ask","q":"Wie voorkomt dat Jonathan moet sterven?","options":["De priester","Samuël","Het volk"],"answer":2,"reply":"Het volk komt voor Jonathan op, tegen de wil van de koning in."}]}]},
-{"t":"order","stage":"Verhaallijn","id":"boek-1-samuel_14_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Jonathan klimt naar de vijand","Er breekt paniek uit in het kamp","Jonathan proeft van de honing","Het volk redt Jonathan van de dood"],"exp":"Eerst de klim (13), dan de paniek (15), de honing (27) en de redding van Jonathan (45).","passage":{"chapter":14,"from":13,"to":45}},
-{"t":"read","stage":"Lezen","wise":"Vergelijk hoe Jonathan over de HEER spreekt met hoe zijn vader te werk gaat. Waar zie jij verschil?","passages":[{"chapter":14,"from":6,"to":15},{"chapter":14,"from":24,"to":30}]},
-{"t":"mc","stage":"Begrip","id":"boek-1-samuel_14_eed","kind":"Meerkeuze","q":"Wat is het gevolg van Sauls eed?","options":["Het leger wordt sterker en sneller","De mannen raken uitgeput","De Filistijnen geven zich over"],"answer":1,"exp":"Niemand durft te eten, en daardoor zijn de mannen moe (14:24 en 28).","passage":{"chapter":14,"from":24,"to":28}},
-{"t":"mc","stage":"Begrip","id":"boek-1-samuel_14_wist","kind":"Waar of onwaar","q":"Jonathan eet de honing om zijn vader uit te dagen.","options":["Waar","Onwaar"],"answer":1,"exp":"Jonathan heeft de eed niet gehoord. Hij weet van niets (14:27).","passage":{"chapter":14,"from":27,"to":27}},
-{"t":"match","stage":"Begrip","id":"boek-1-samuel_14_koppel","pairs":[["De wapendrager","volgt Jonathan naar boven"],["De wachters van Saul","zien het vijandige leger uiteenvallen"],["Een man uit het volk","vertelt Jonathan over de eed"]],"exp":"De wapendrager (vers 13), de wachters (16) en de man die over de eed vertelt (28).","passage":{"chapter":14,"from":13,"to":28}},
-{"t":"mc","stage":"Begrip","id":"boek-1-samuel_14_redding","kind":"Meerkeuze","q":"Wie heeft volgens dit hoofdstuk Israël die dag gered?","options":["De HEER","De priester","De overgelopen soldaten"],"answer":0,"exp":"Jonathan is dapper, maar het verhaal zegt dat de HEER Israël redt (14:23).","passage":{"chapter":14,"from":23,"to":23}},
-{"t":"mc","stage":"Begrip","id":"boek-1-samuel_14_denk","kind":"Denkvraag","q":"Wat valt op aan Saul in dit hoofdstuk?","options":["Hij luistert meteen naar zijn zoon","Zijn haastige woorden brengen zijn eigen mensen in nood","Hij weigert tegen de Filistijnen te vechten"],"answer":1,"exp":"De eed put het leger uit en brengt zelfs Jonathan in levensgevaar.","passage":{"chapter":14,"from":24,"to":45}},
-{"t":"info","stage":"Verdieping","title":"Waarom geen bloed eten?","body":"In de wet van Mozes staat het bloed voor het leven. Leven hoort bij God. Daarom mocht Israël vlees pas eten als het bloed eruit was.","passages":[{"book":"Leviticus","chapter":17,"from":10,"to":11}]},
-{"t":"reflect","stage":"Verdieping","q":"De wapendrager zegt tegen Jonathan dat hij met hem meegaat. Wie staat zo naast jou, of naast wie zou jij zo willen staan?"}
-]}
+{
+ "title": "Jonathan durft",
+ "chapter": 14,
+ "book": "1 Samuël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een klein leger",
+   "body": "De Filistijnen zijn veel sterker. Saul zit met ongeveer zeshonderd man bij Gibea. Zijn zoon Jonathan bedenkt een gewaagd plan en zegt niets tegen zijn vader.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Wapendrager",
+     "value": "Een jonge man die de wapens draagt en meevecht"
+    },
+    {
+     "icon": "mountain",
+     "label": "Het terrein",
+     "value": "Een bergpas met steile rotsen aan twee kanten"
+    },
+    {
+     "icon": "warning",
+     "label": "Vijand",
+     "value": "De Filistijnen hebben aan de overkant een post"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-samuel_14_context",
+   "kind": "Meerkeuze",
+   "q": "Wat doet een wapendrager?",
+   "options": [
+    "Hij draagt de wapens van een ander en vecht mee",
+    "Hij maakt zwaarden en speren",
+    "Hij brengt offers voor het leger"
+   ],
+   "answer": 0,
+   "exp": "Een wapendrager is de vaste helper van een soldaat in de strijd.",
+   "passage": {
+    "chapter": 14,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 1 Samuël 14",
+   "scenes": [
+    {
+     "title": "Met zijn tweeën",
+     "ref": "1 Samuël 14:1-14",
+     "icon": "mountain",
+     "place": "Michmash",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jonathan wil met zijn wapendrager naar de post van de Filistijnen. Misschien zal de HEER voor hen werken."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 14,
+        "from": 6,
+        "to": 6
+       }
+      },
+      {
+       "k": "text",
+       "text": "Ze spreken een teken af. Zeggen de Filistijnen dat zij naar boven moeten komen, dan geeft de HEER hen in hun macht."
+      },
+      {
+       "k": "text",
+       "text": "Precies dat roepen de Filistijnen. Jonathan klimt op handen en voeten omhoog en samen verslaan ze ongeveer twintig man."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom durft Jonathan met zo weinig mensen te gaan?",
+       "options": [
+        "Hij weet dat zijn vader hulp stuurt",
+        "De HEER kan redden door veel of door weinig mensen",
+        "Hij denkt dat de post leeg is"
+       ],
+       "answer": 1,
+       "reply": "Jonathan rekent niet op aantallen. Voor de HEER is een klein groepje geen hindernis."
+      }
+     ]
+    },
+    {
+     "title": "Paniek bij de vijand",
+     "ref": "1 Samuël 14:15-23",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "In het kamp van de Filistijnen breekt paniek uit. Ook de grond beeft. De schrik komt van God."
+      },
+      {
+       "k": "text",
+       "text": "Sauls wachters zien het leger uit elkaar vallen. Saul merkt dat Jonathan weg is en trekt met zijn mannen ten strijde."
+      },
+      {
+       "k": "text",
+       "text": "De Filistijnen vechten in de verwarring tegen elkaar. Verstopte Israëlieten doen weer mee. Zo redt de HEER Israël die dag."
+      }
+     ]
+    },
+    {
+     "title": "Een haastige eed",
+     "ref": "1 Samuël 14:24-35",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Saul heeft het volk onder ede gebonden: wie voor de avond eet, is vervloekt. De mannen raken uitgeput."
+      },
+      {
+       "k": "text",
+       "text": "Jonathan weet daar niets van. Hij proeft wat honing en knapt ervan op. Als hij over de eed hoort, zegt hij dat zijn vader het volk kwaad heeft gedaan."
+      },
+      {
+       "k": "text",
+       "text": "'s Avonds is het volk zo hongerig dat ze vlees met het bloed erin eten. De wet verbiedt dat. Saul laat de dieren op de juiste manier slachten en bouwt een altaar."
+      }
+     ]
+    },
+    {
+     "title": "Het volk komt op voor Jonathan",
+     "ref": "1 Samuël 14:36-46",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Saul wil verder vechten, maar God geeft die dag geen antwoord. Door het lot te werpen zoekt Saul de schuldige. Het lot valt op Jonathan."
+      },
+      {
+       "k": "text",
+       "text": "Saul zegt dat zijn zoon moet sterven. Maar het volk zegt nee: Jonathan heeft met Gods hulp de redding gebracht. Zo blijft hij leven."
+      },
+      {
+       "k": "ask",
+       "q": "Wie voorkomt dat Jonathan moet sterven?",
+       "options": [
+        "De priester",
+        "Samuël",
+        "Het volk"
+       ],
+       "answer": 2,
+       "reply": "Het volk komt voor Jonathan op, tegen de wil van de koning in."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-1-samuel_14_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Jonathan klimt naar de vijand",
+    "Er breekt paniek uit in het kamp",
+    "Jonathan proeft van de honing",
+    "Het volk redt Jonathan van de dood"
+   ],
+   "exp": "Eerst de klim (13), dan de paniek (15), de honing (27) en de redding van Jonathan (45).",
+   "passage": {
+    "chapter": 14,
+    "from": 13,
+    "to": 45
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vergelijk hoe Jonathan over de HEER spreekt met hoe zijn vader te werk gaat. Waar zie jij verschil?",
+   "passages": [
+    {
+     "chapter": 14,
+     "from": 6,
+     "to": 15
+    },
+    {
+     "chapter": 14,
+     "from": 24,
+     "to": 30
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-samuel_14_eed",
+   "kind": "Meerkeuze",
+   "q": "Wat is het gevolg van Sauls eed?",
+   "options": [
+    "Het leger wordt sterker en sneller",
+    "De mannen raken uitgeput",
+    "De Filistijnen geven zich over"
+   ],
+   "answer": 1,
+   "exp": "Niemand durft te eten, en daardoor zijn de mannen moe (14:24 en 28).",
+   "passage": {
+    "chapter": 14,
+    "from": 24,
+    "to": 28
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-samuel_14_wist",
+   "kind": "Waar of onwaar",
+   "q": "Jonathan eet de honing om zijn vader uit te dagen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Jonathan heeft de eed niet gehoord. Hij weet van niets (14:27).",
+   "passage": {
+    "chapter": 14,
+    "from": 27,
+    "to": 27
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-samuel_14_koppel",
+   "pairs": [
+    [
+     "De wapendrager",
+     "volgt Jonathan naar boven"
+    ],
+    [
+     "De wachters van Saul",
+     "zien het vijandige leger uiteenvallen"
+    ],
+    [
+     "Een man uit het volk",
+     "vertelt Jonathan over de eed"
+    ]
+   ],
+   "exp": "De wapendrager (vers 13), de wachters (16) en de man die over de eed vertelt (28).",
+   "passage": {
+    "chapter": 14,
+    "from": 13,
+    "to": 28
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-samuel_14_redding",
+   "kind": "Meerkeuze",
+   "q": "Wie heeft volgens dit hoofdstuk Israël die dag gered?",
+   "options": [
+    "De HEER",
+    "De priester",
+    "De overgelopen soldaten"
+   ],
+   "answer": 0,
+   "exp": "Jonathan is dapper, maar het verhaal zegt dat de HEER Israël redt (14:23).",
+   "passage": {
+    "chapter": 14,
+    "from": 23,
+    "to": 23
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-samuel_14_denk",
+   "kind": "Denkvraag",
+   "q": "Wat valt op aan Saul in dit hoofdstuk?",
+   "options": [
+    "Hij luistert meteen naar zijn zoon",
+    "Zijn haastige woorden brengen zijn eigen mensen in nood",
+    "Hij weigert tegen de Filistijnen te vechten"
+   ],
+   "answer": 1,
+   "exp": "De eed put het leger uit en brengt zelfs Jonathan in levensgevaar.",
+   "passage": {
+    "chapter": 14,
+    "from": 24,
+    "to": 45
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Waarom geen bloed eten?",
+   "body": "In de wet van Mozes staat het bloed voor het leven. Leven hoort bij God. Daarom mocht Israël vlees pas eten als het bloed eruit was.",
+   "passages": [
+    {
+     "book": "Leviticus",
+     "chapter": 17,
+     "from": 10,
+     "to": 11
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "De wapendrager zegt tegen Jonathan dat hij met hem meegaat. Wie staat zo naast jou, of naast wie zou jij zo willen staan?"
+  }
+ ]
+}

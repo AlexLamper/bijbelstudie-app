@@ -1,32 +1,322 @@
-{"title":"Saul kan niet wachten","chapter":13,"book":"1 Samuël","steps":[
-{"t":"info","stage":"Context","title":"Oorlog met de Filistijnen","body":"De Filistijnen zijn een sterk volk aan de kust. Ze hebben ook posten in het land van Israël. Saul en zijn zoon Jonathan komen nu tegen hen in actie.","facts":[{"icon":"warning","label":"Filistijnen","value":"De machtige vijand van Israël in deze tijd"},{"icon":"people","label":"Jonathan","value":"De zoon van Saul"},{"icon":"pray","label":"Offer","value":"Een dier of gave voor God, hier vlak voor een strijd"}]},
-{"t":"mc","stage":"Context","id":"boek-1-samuel_13_context","kind":"Meerkeuze","q":"Wie is Jonathan?","options":["De zoon van Saul","De zoon van Samuël","De koning van de Filistijnen"],"answer":0,"exp":"Jonathan is de zoon van koning Saul en vecht met hem mee.","passage":{"chapter":13,"from":2,"to":3}},
-{"t":"journey","stage":"Verhaallijn","title":"Loop mee door 1 Samuël 13","scenes":[
-{"title":"Het begin van de strijd","ref":"1 Samuël 13:2-7","icon":"warning","place":"Michmash","visual":"none","beats":[
-{"k":"text","text":"Jonathan verslaat een post van de Filistijnen in Geba. Saul laat op de hoorn blazen, zodat het hele land het hoort."},
-{"k":"text","text":"De Filistijnen komen met een enorm leger, zo talrijk als zand aan zee. Ze slaan hun kamp op bij Michmas."},
-{"k":"text","text":"De mannen van Israël worden bang. Ze verstoppen zich in grotten, struiken, rotsen en putten. Sommigen vluchten over de Jordaan."}]},
-{"title":"Zeven dagen wachten","ref":"1 Samuël 13:8-10","icon":"calendar","place":"Gilgal","visual":"none","beats":[
-{"k":"text","text":"Saul is in Gilgal. Samuël heeft een tijd afgesproken: zeven dagen. Maar Samuël komt niet, en de mannen lopen weg."},
-{"k":"text","text":"Dan brengt Saul zelf het brandoffer. Een brandoffer is een offer dat op het altaar verbrand wordt."},
-{"k":"text","text":"Net als hij klaar is, komt Samuël aan."},
-{"k":"ask","q":"Waarom wacht Saul niet langer?","options":["Hij is de afgesproken tijd vergeten","Zijn mannen lopen weg en de vijand is dichtbij","Samuël heeft gezegd dat hij niet komt"],"answer":1,"reply":"Saul ziet zijn leger kleiner worden. Onder die druk doet hij zelf wat Samuël zou doen."}]},
-{"title":"Een harde boodschap","ref":"1 Samuël 13:11-15","icon":"crown","place":"Gilgal","visual":"none","beats":[
-{"k":"verse","passage":{"chapter":13,"from":11,"to":12}},
-{"k":"text","text":"Samuël zegt dat Saul dom heeft gedaan: hij heeft het gebod van de HEER niet gehouden."},
-{"k":"text","text":"Zijn koningshuis zal daarom niet blijven bestaan. De HEER heeft al een man naar zijn hart gezocht om het volk te leiden."},
-{"k":"ask","q":"Wat verliest Saul door wat hij doet?","options":["Dat zijn familie koning blijft","Zijn zoon Jonathan","Zijn huis in Gibea"],"answer":0,"reply":"Saul is nog koning, maar na hem zal het koningschap niet in zijn familie blijven."}]},
-{"title":"Zonder wapens","ref":"1 Samuël 13:15-23","icon":"hand","place":"Gibea","visual":"none","beats":[
-{"k":"text","text":"Saul heeft nog ongeveer zeshonderd man over. Roversbendes van de Filistijnen trekken het land door."},
-{"k":"text","text":"In Israël is geen smid te vinden. De Filistijnen willen niet dat de Israëlieten zwaarden en speren maken. Zelfs landbouwgereedschap moet bij hen gescherpt worden."},
-{"k":"text","text":"Op de dag van de strijd hebben alleen Saul en Jonathan een zwaard of speer."}]}]},
-{"t":"map","stage":"Verhaallijn","title":"Waar stonden de legers?","focus":["Michmash","Gilgal","Gibea"],"notes":{"Michmash":"Hier slaan de Filistijnen hun kamp op (13:5 en 16).","Gilgal":"Hier wacht Saul op Samuël en brengt hij het offer (13:7-9).","Gibea":"Hier blijven Saul en Jonathan met hun kleine leger (13:16)."},"tasks":[{"q":"Waar wacht Saul zeven dagen op Samuël?","place":"Gilgal","exp":"Saul is in Gilgal (13:7-8)."},{"q":"Waar ligt het kamp van de Filistijnen?","place":"Michmash","exp":"De Filistijnen liggen bij Michmas (13:16)."}]},
-{"t":"order","stage":"Verhaallijn","id":"boek-1-samuel_13_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Jonathan verslaat een Filistijnse post","De Israëlieten verstoppen zich","Saul brengt zelf het offer","Samuël zegt dat het rijk niet blijft"],"exp":"Eerst Jonathans actie (3), dan de angst (6), het offer (9) en de boodschap van Samuël (13-14).","passage":{"chapter":13,"from":3,"to":14}},
-{"t":"read","stage":"Lezen","wise":"Luister naar de redenen die Saul noemt. Zou jij ze begrijpen? En waar gaat het volgens Samuël mis?","passages":[{"chapter":13,"from":5,"to":14}]},
-{"t":"mc","stage":"Begrip","id":"boek-1-samuel_13_fout","kind":"Meerkeuze","q":"Wat is volgens Samuël de fout van Saul?","options":["Hij heeft de Filistijnen te laat aangevallen","Hij heeft het gebod van de HEER niet gehouden","Hij heeft te weinig mannen verzameld"],"answer":1,"exp":"Samuël noemt de ongehoorzaamheid van Saul als reden (13:13-14).","passage":{"chapter":13,"from":13,"to":14}},
-{"t":"mc","stage":"Begrip","id":"boek-1-samuel_13_smid","kind":"Meerkeuze","q":"Waarom is er in Israël geen smid?","options":["De Israëlieten weten niet wat ijzer is","Saul heeft het beroep verboden","De Filistijnen willen niet dat Israël wapens maakt"],"answer":2,"exp":"Zo houden de Filistijnen Israël zwak (13:19).","passage":{"chapter":13,"from":19,"to":20}},
-{"t":"match","stage":"Begrip","id":"boek-1-samuel_13_koppel","pairs":[["Jonathan","slaat de post in Geba"],["Samuël","komt nadat het offer gebracht is"],["De Filistijnen","sturen roversbendes uit"]],"exp":"Jonathan (vers 3), Samuël (10) en de bendes van de Filistijnen (17).","passage":{"chapter":13,"from":3,"to":17}},
-{"t":"mc","stage":"Begrip","id":"boek-1-samuel_13_denk","kind":"Denkvraag","q":"Wat maakt deze situatie zo moeilijk voor Saul?","options":["Alles wat hij ziet, lijkt tegen wachten te pleiten","Niemand in Israël wil hem als koning","Jonathan werkt hem de hele tijd tegen"],"answer":0,"exp":"Zijn leger loopt weg en de vijand is sterk. Juist dan wordt gevraagd om te wachten en te gehoorzamen.","passage":{"chapter":13,"from":8,"to":12}},
-{"t":"info","stage":"Verdieping","title":"Een man naar Gods hart","body":"Samuël zegt dat de HEER al een ander op het oog heeft, maar noemt geen naam. Later blijkt dit David te zijn. In het Nieuwe Testament haalt Paulus deze woorden aan als hij over David en Jezus spreekt.","passages":[{"book":"Handelingen","chapter":13,"from":22,"to":23}]},
-{"t":"reflect","stage":"Verdieping","q":"Wachten kan zwaar zijn als er druk op staat. Wat helpt jou om dan niet te snel te handelen?"}
-]}
+{
+ "title": "Saul kan niet wachten",
+ "chapter": 13,
+ "book": "1 Samuël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Oorlog met de Filistijnen",
+   "body": "De Filistijnen zijn een sterk volk aan de kust. Ze hebben ook posten in het land van Israël. Saul en zijn zoon Jonathan komen nu tegen hen in actie.",
+   "facts": [
+    {
+     "icon": "warning",
+     "label": "Filistijnen",
+     "value": "De machtige vijand van Israël in deze tijd"
+    },
+    {
+     "icon": "people",
+     "label": "Jonathan",
+     "value": "De zoon van Saul"
+    },
+    {
+     "icon": "pray",
+     "label": "Offer",
+     "value": "Een dier of gave voor God, hier vlak voor een strijd"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-samuel_13_context",
+   "kind": "Meerkeuze",
+   "q": "Wie is Jonathan?",
+   "options": [
+    "De zoon van Saul",
+    "De zoon van Samuël",
+    "De koning van de Filistijnen"
+   ],
+   "answer": 0,
+   "exp": "Jonathan is de zoon van koning Saul en vecht met hem mee.",
+   "passage": {
+    "chapter": 13,
+    "from": 2,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 1 Samuël 13",
+   "scenes": [
+    {
+     "title": "Het begin van de strijd",
+     "ref": "1 Samuël 13:2-7",
+     "icon": "warning",
+     "place": "Michmash",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jonathan verslaat een post van de Filistijnen in Geba. Saul laat op de hoorn blazen, zodat het hele land het hoort."
+      },
+      {
+       "k": "text",
+       "text": "De Filistijnen komen met een enorm leger, zo talrijk als zand aan zee. Ze slaan hun kamp op bij Michmas."
+      },
+      {
+       "k": "text",
+       "text": "De mannen van Israël worden bang. Ze verstoppen zich in grotten, struiken, rotsen en putten. Sommigen vluchten over de Jordaan."
+      }
+     ]
+    },
+    {
+     "title": "Zeven dagen wachten",
+     "ref": "1 Samuël 13:8-10",
+     "icon": "calendar",
+     "place": "Gilgal",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Saul is in Gilgal. Samuël heeft een tijd afgesproken: zeven dagen. Maar Samuël komt niet, en de mannen lopen weg."
+      },
+      {
+       "k": "text",
+       "text": "Dan brengt Saul zelf het brandoffer. Een brandoffer is een offer dat op het altaar verbrand wordt."
+      },
+      {
+       "k": "text",
+       "text": "Net als hij klaar is, komt Samuël aan."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom wacht Saul niet langer?",
+       "options": [
+        "Hij is de afgesproken tijd vergeten",
+        "Zijn mannen lopen weg en de vijand is dichtbij",
+        "Samuël heeft gezegd dat hij niet komt"
+       ],
+       "answer": 1,
+       "reply": "Saul ziet zijn leger kleiner worden. Onder die druk doet hij zelf wat Samuël zou doen."
+      }
+     ]
+    },
+    {
+     "title": "Een harde boodschap",
+     "ref": "1 Samuël 13:11-15",
+     "icon": "crown",
+     "place": "Gilgal",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 13,
+        "from": 11,
+        "to": 12
+       }
+      },
+      {
+       "k": "text",
+       "text": "Samuël zegt dat Saul dom heeft gedaan: hij heeft het gebod van de HEER niet gehouden."
+      },
+      {
+       "k": "text",
+       "text": "Zijn koningshuis zal daarom niet blijven bestaan. De HEER heeft al een man naar zijn hart gezocht om het volk te leiden."
+      },
+      {
+       "k": "ask",
+       "q": "Wat verliest Saul door wat hij doet?",
+       "options": [
+        "Dat zijn familie koning blijft",
+        "Zijn zoon Jonathan",
+        "Zijn huis in Gibea"
+       ],
+       "answer": 0,
+       "reply": "Saul is nog koning, maar na hem zal het koningschap niet in zijn familie blijven."
+      }
+     ]
+    },
+    {
+     "title": "Zonder wapens",
+     "ref": "1 Samuël 13:15-23",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Saul heeft nog ongeveer zeshonderd man over. Roversbendes van de Filistijnen trekken het land door."
+      },
+      {
+       "k": "text",
+       "text": "In Israël is geen smid te vinden. De Filistijnen willen niet dat de Israëlieten zwaarden en speren maken. Zelfs landbouwgereedschap moet bij hen gescherpt worden."
+      },
+      {
+       "k": "text",
+       "text": "Op de dag van de strijd hebben alleen Saul en Jonathan een zwaard of speer."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "Waar stonden de legers?",
+   "focus": [
+    "Michmash",
+    "Gilgal"
+   ],
+   "notes": {
+    "Michmash": "Hier slaan de Filistijnen hun kamp op (13:5 en 16).",
+    "Gilgal": "Hier wacht Saul op Samuël en brengt hij het offer (13:7-9)."
+   },
+   "tasks": [
+    {
+     "q": "Waar wacht Saul zeven dagen op Samuël?",
+     "place": "Gilgal",
+     "exp": "Saul is in Gilgal (13:7-8)."
+    },
+    {
+     "q": "Waar ligt het kamp van de Filistijnen?",
+     "place": "Michmash",
+     "exp": "De Filistijnen liggen bij Michmas (13:16)."
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-1-samuel_13_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Jonathan verslaat een Filistijnse post",
+    "De Israëlieten verstoppen zich",
+    "Saul brengt zelf het offer",
+    "Samuël zegt dat het rijk niet blijft"
+   ],
+   "exp": "Eerst Jonathans actie (3), dan de angst (6), het offer (9) en de boodschap van Samuël (13-14).",
+   "passage": {
+    "chapter": 13,
+    "from": 3,
+    "to": 14
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Luister naar de redenen die Saul noemt. Zou jij ze begrijpen? En waar gaat het volgens Samuël mis?",
+   "passages": [
+    {
+     "chapter": 13,
+     "from": 5,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-samuel_13_fout",
+   "kind": "Meerkeuze",
+   "q": "Wat is volgens Samuël de fout van Saul?",
+   "options": [
+    "Hij heeft de Filistijnen te laat aangevallen",
+    "Hij heeft het gebod van de HEER niet gehouden",
+    "Hij heeft te weinig mannen verzameld"
+   ],
+   "answer": 1,
+   "exp": "Samuël noemt de ongehoorzaamheid van Saul als reden (13:13-14).",
+   "passage": {
+    "chapter": 13,
+    "from": 13,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-samuel_13_smid",
+   "kind": "Meerkeuze",
+   "q": "Waarom is er in Israël geen smid?",
+   "options": [
+    "De Israëlieten weten niet wat ijzer is",
+    "Saul heeft het beroep verboden",
+    "De Filistijnen willen niet dat Israël wapens maakt"
+   ],
+   "answer": 2,
+   "exp": "Zo houden de Filistijnen Israël zwak (13:19).",
+   "passage": {
+    "chapter": 13,
+    "from": 19,
+    "to": 20
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-samuel_13_koppel",
+   "pairs": [
+    [
+     "Jonathan",
+     "slaat de post in Geba"
+    ],
+    [
+     "Samuël",
+     "komt nadat het offer gebracht is"
+    ],
+    [
+     "De Filistijnen",
+     "sturen roversbendes uit"
+    ]
+   ],
+   "exp": "Jonathan (vers 3), Samuël (10) en de bendes van de Filistijnen (17).",
+   "passage": {
+    "chapter": 13,
+    "from": 3,
+    "to": 17
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-samuel_13_denk",
+   "kind": "Denkvraag",
+   "q": "Wat maakt deze situatie zo moeilijk voor Saul?",
+   "options": [
+    "Alles wat hij ziet, lijkt tegen wachten te pleiten",
+    "Niemand in Israël wil hem als koning",
+    "Jonathan werkt hem de hele tijd tegen"
+   ],
+   "answer": 0,
+   "exp": "Zijn leger loopt weg en de vijand is sterk. Juist dan wordt gevraagd om te wachten en te gehoorzamen.",
+   "passage": {
+    "chapter": 13,
+    "from": 8,
+    "to": 12
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een man naar Gods hart",
+   "body": "Samuël zegt dat de HEER al een ander op het oog heeft, maar noemt geen naam. Later blijkt dit David te zijn. In het Nieuwe Testament haalt Paulus deze woorden aan als hij over David en Jezus spreekt.",
+   "passages": [
+    {
+     "book": "Handelingen",
+     "chapter": 13,
+     "from": 22,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wachten kan zwaar zijn als er druk op staat. Wat helpt jou om dan niet te snel te handelen?"
+  }
+ ]
+}

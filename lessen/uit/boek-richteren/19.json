@@ -1,33 +1,305 @@
-{"title":"De nacht in Gibea","chapter":19,"book":"Richteren","steps":[
-{"t":"info","stage":"Context","title":"Een zwaar hoofdstuk","body":"Dit is een van de donkerste verhalen van de Bijbel. Het gaat over ernstig geweld tegen een vrouw. De Bijbel vertelt het niet om het goed te praten, maar om te laten zien hoe diep Israël is gezonken.","facts":[{"icon":"people","label":"Bijvrouw","value":"Een vrouw die bij een man hoort, met een lagere plaats dan een gewone echtgenote"},{"icon":"house","label":"Gastvrijheid","value":"Een reiziger in huis nemen was een belangrijke plicht"},{"icon":"crown","label":"Geen koning","value":"Het verhaal begint met deze zin"}]},
-{"t":"mc","stage":"Context","id":"boek-richteren_19_context","kind":"Meerkeuze","q":"Waarom vertelt de Bijbel dit verhaal?","options":["Om te laten zien hoe diep Israël is gezonken","Om te laten zien hoe men gasten moet behandelen","Om een overwinning op vijanden te vieren"],"answer":0,"exp":"Het verhaal hoort bij het slot van Richteren, waar alles steeds verder misgaat.","passage":{"chapter":19,"from":1,"to":1}},
-{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Richteren 19","scenes":[
-{"title":"Terughalen","ref":"Richteren 19:1-9","icon":"house","place":"Bethlehem","visual":"none","beats":[
-{"k":"text","text":"Een Leviet uit het bergland van Efraïm heeft een bijvrouw uit Bethlehem. Zij gaat bij hem weg, terug naar het huis van haar vader."},
-{"k":"text","text":"Na een aantal maanden gaat de man haar achterna. Hij wil vriendelijk met haar praten en haar terughalen."},
-{"k":"text","text":"Haar vader ontvangt hem blij. Steeds weer haalt hij hem over om te blijven eten en slapen. Op de vijfde dag vertrekt de man toch, al is het bijna avond."}]},
-{"title":"Onderweg naar Gibea","ref":"Richteren 19:10-15","icon":"road","place":"Gibea","visual":"map","mapPlaces":["Bethlehem","Jebus"],"beats":[
-{"k":"text","text":"Ze komen bij Jebus, dat is Jeruzalem. De knecht wil daar overnachten."},
-{"k":"text","text":"De man weigert. In Jebus wonen geen Israëlieten. Hij reist door naar Gibea, een stad van de stam Benjamin."},
-{"k":"text","text":"In Gibea gaan ze op het plein zitten. Niemand neemt hen in huis."},
-{"k":"ask","q":"Waarom wil de man niet in Jebus blijven?","options":["De poort van Jebus is al dicht","Jebus is een vreemde stad, niet van Israël","Hij heeft daar vijanden in zijn familie"],"answer":1,"reply":"Hij verwacht bij Israëlieten veiliger te zijn. Juist in Gibea gaat het vreselijk mis."}]},
-{"title":"Een oude man helpt","ref":"Richteren 19:16-21","icon":"bed","place":"Gibea","visual":"none","beats":[
-{"k":"text","text":"Een oude man komt van zijn werk op het land. Hij komt zelf ook uit het bergland van Efraïm en woont als vreemdeling in Gibea."},
-{"k":"text","text":"Hij ziet de reizigers en zegt dat ze niet op het plein moeten slapen. Hij neemt hen mee naar huis, voert de ezels en geeft hun te eten."}]},
-{"title":"Geweld in de nacht","ref":"Richteren 19:22-26","icon":"warning","place":"Gibea","visual":"none","beats":[
-{"k":"text","text":"Slechte mannen uit de stad omsingelen het huis. Ze eisen dat de gast naar buiten komt, om hem seksueel te misbruiken."},
-{"k":"text","text":"De gastheer weigert, maar biedt iets verschrikkelijks aan: zijn eigen dochter en de bijvrouw. Dan brengt de Leviet zijn bijvrouw naar buiten."},
-{"k":"text","text":"Zij wordt de hele nacht misbruikt. Tegen de morgen valt ze neer bij de deur van het huis."}]},
-{"title":"Heel Israël hoort het","ref":"Richteren 19:27-30","icon":"people","place":null,"visual":"none","beats":[
-{"k":"text","text":"In de morgen doet de man de deur open om te vertrekken. Daar ligt zij. Hij zegt dat ze moet opstaan, maar er komt geen antwoord. Hij legt haar op de ezel en gaat naar huis."},
-{"k":"text","text":"Thuis verdeelt hij haar lichaam in twaalf stukken en stuurt die door heel Israël. Iedereen die het ziet, zegt dat zoiets nog nooit is gebeurd. De oproep is: denk hierover na, overleg en spreek."},
-{"k":"ask","q":"Waarom stuurt de man deze boodschap door heel Israël?","options":["Dat de stammen van dit kwaad horen en iets doen","Dat niemand te weten komt wat er gebeurde","Dat de stammen hem tot koning maken"],"answer":0,"reply":"Het is een schokkende boodschap. Heel Israël moet zich erover uitspreken."}]}]},
-{"t":"order","stage":"Verhaallijn","id":"boek-richteren_19_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["De man haalt zijn bijvrouw op","Ze reizen voorbij Jebus","Een oude man neemt hen in huis","Heel Israël hoort van de misdaad"],"exp":"De reis begint met een poging tot verzoening en eindigt in ontzetting.","passage":{"chapter":19,"from":3,"to":30}},
-{"t":"read","stage":"Lezen","wise":"Lees dit deel over de aankomst in Gibea. Wie doet er wel iets voor de vreemdelingen, en wie niet?","passages":[{"chapter":19,"from":11,"to":21}]},
-{"t":"mc","stage":"Begrip","id":"boek-richteren_19_gast","kind":"Wie is het?","q":"Ik kwam van het land en liet de reizigers niet op het plein slapen. Wie ben ik?","options":["De vader van de vrouw","De oude man uit Efraïm","De knecht van de Leviet"],"answer":1,"exp":"Alleen hij, zelf een vreemdeling in Gibea, neemt hen op (19:16-20).","passage":{"chapter":19,"from":16,"to":20}},
-{"t":"mc","stage":"Begrip","id":"boek-richteren_19_waar","kind":"Waar of onwaar","q":"De inwoners van Gibea heten de reizigers meteen welkom.","options":["Waar","Onwaar"],"answer":1,"exp":"Niemand neemt hen in huis, tot de oude man komt (19:15).","passage":{"chapter":19,"from":15,"to":15}},
-{"t":"mc","stage":"Begrip","id":"boek-richteren_19_denk","kind":"Denkvraag","q":"Waarom is ook wat er in het huis gebeurt zo pijnlijk?","options":["De gast wordt gevraagd meteen te vertrekken","De vrouw wordt opgeofferd om de man te sparen","De knecht wordt alleen naar buiten gestuurd"],"answer":1,"exp":"De vrouw, die hij was gaan terughalen, wordt aan de daders overgegeven (19:24-25).","passage":{"chapter":19,"from":24,"to":25}},
-{"t":"match","stage":"Begrip","id":"boek-richteren_19_koppel","pairs":[["De vader van de vrouw","haalt de man over om te blijven"],["De knecht","wil in Jebus overnachten"],["De oude man","biedt onderdak"]],"exp":"Zie vers 4-9, vers 11 en vers 20-21.","passage":{"chapter":19,"from":4,"to":11}},
-{"t":"info","stage":"Verdieping","title":"Lijkt dit niet op Sodom?","body":"Wie Genesis 19 kent, herkent veel: vreemdelingen op een plein, een gastheer en mannen die het huis omsingelen. Veel uitleggers denken dat dit bewust zo verteld is. Een stad in Israël is geworden als Sodom.","passages":[{"book":"Genesis","chapter":19,"from":4,"to":8}]},
-{"t":"reflect","stage":"Verdieping","q":"De vrouw in dit verhaal komt zelf niet aan het woord. Wie in jouw omgeving of in de wereld wordt nu weinig gehoord?"}
-]}
+{
+ "title": "De nacht in Gibea",
+ "chapter": 19,
+ "book": "Richteren",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een zwaar hoofdstuk",
+   "body": "Dit is een van de donkerste verhalen van de Bijbel. Het gaat over ernstig geweld tegen een vrouw. De Bijbel vertelt het niet om het goed te praten, maar om te laten zien hoe diep Israël is gezonken.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Bijvrouw",
+     "value": "Een vrouw die bij een man hoort, met een lagere plaats dan een gewone echtgenote"
+    },
+    {
+     "icon": "house",
+     "label": "Gastvrijheid",
+     "value": "Een reiziger in huis nemen was een belangrijke plicht"
+    },
+    {
+     "icon": "crown",
+     "label": "Geen koning",
+     "value": "Het verhaal begint met deze zin"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-richteren_19_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom vertelt de Bijbel dit verhaal?",
+   "options": [
+    "Om te laten zien hoe diep Israël is gezonken",
+    "Om te laten zien hoe men gasten moet behandelen",
+    "Om een overwinning op vijanden te vieren"
+   ],
+   "answer": 0,
+   "exp": "Het verhaal hoort bij het slot van Richteren, waar alles steeds verder misgaat.",
+   "passage": {
+    "chapter": 19,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Richteren 19",
+   "scenes": [
+    {
+     "title": "Terughalen",
+     "ref": "Richteren 19:1-9",
+     "icon": "house",
+     "place": "Bethlehem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een Leviet uit het bergland van Efraïm heeft een bijvrouw uit Bethlehem. Zij gaat bij hem weg, terug naar het huis van haar vader."
+      },
+      {
+       "k": "text",
+       "text": "Na een aantal maanden gaat de man haar achterna. Hij wil vriendelijk met haar praten en haar terughalen."
+      },
+      {
+       "k": "text",
+       "text": "Haar vader ontvangt hem blij. Steeds weer haalt hij hem over om te blijven eten en slapen. Op de vijfde dag vertrekt de man toch, al is het bijna avond."
+      }
+     ]
+    },
+    {
+     "title": "Onderweg naar Gibea",
+     "ref": "Richteren 19:10-15",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ze komen bij Jebus, dat is Jeruzalem. De knecht wil daar overnachten."
+      },
+      {
+       "k": "text",
+       "text": "De man weigert. In Jebus wonen geen Israëlieten. Hij reist door naar Gibea, een stad van de stam Benjamin."
+      },
+      {
+       "k": "text",
+       "text": "In Gibea gaan ze op het plein zitten. Niemand neemt hen in huis."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom wil de man niet in Jebus blijven?",
+       "options": [
+        "De poort van Jebus is al dicht",
+        "Jebus is een vreemde stad, niet van Israël",
+        "Hij heeft daar vijanden in zijn familie"
+       ],
+       "answer": 1,
+       "reply": "Hij verwacht bij Israëlieten veiliger te zijn. Juist in Gibea gaat het vreselijk mis."
+      }
+     ]
+    },
+    {
+     "title": "Een oude man helpt",
+     "ref": "Richteren 19:16-21",
+     "icon": "bed",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een oude man komt van zijn werk op het land. Hij komt zelf ook uit het bergland van Efraïm en woont als vreemdeling in Gibea."
+      },
+      {
+       "k": "text",
+       "text": "Hij ziet de reizigers en zegt dat ze niet op het plein moeten slapen. Hij neemt hen mee naar huis, voert de ezels en geeft hun te eten."
+      }
+     ]
+    },
+    {
+     "title": "Geweld in de nacht",
+     "ref": "Richteren 19:22-26",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Slechte mannen uit de stad omsingelen het huis. Ze eisen dat de gast naar buiten komt, om hem seksueel te misbruiken."
+      },
+      {
+       "k": "text",
+       "text": "De gastheer weigert, maar biedt iets verschrikkelijks aan: zijn eigen dochter en de bijvrouw. Dan brengt de Leviet zijn bijvrouw naar buiten."
+      },
+      {
+       "k": "text",
+       "text": "Zij wordt de hele nacht misbruikt. Tegen de morgen valt ze neer bij de deur van het huis."
+      }
+     ]
+    },
+    {
+     "title": "Heel Israël hoort het",
+     "ref": "Richteren 19:27-30",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "In de morgen doet de man de deur open om te vertrekken. Daar ligt zij. Hij zegt dat ze moet opstaan, maar er komt geen antwoord. Hij legt haar op de ezel en gaat naar huis."
+      },
+      {
+       "k": "text",
+       "text": "Thuis verdeelt hij haar lichaam in twaalf stukken en stuurt die door heel Israël. Iedereen die het ziet, zegt dat zoiets nog nooit is gebeurd. De oproep is: denk hierover na, overleg en spreek."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom stuurt de man deze boodschap door heel Israël?",
+       "options": [
+        "Dat de stammen van dit kwaad horen en iets doen",
+        "Dat niemand te weten komt wat er gebeurde",
+        "Dat de stammen hem tot koning maken"
+       ],
+       "answer": 0,
+       "reply": "Het is een schokkende boodschap. Heel Israël moet zich erover uitspreken."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-richteren_19_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "De man haalt zijn bijvrouw op",
+    "Ze reizen voorbij Jebus",
+    "Een oude man neemt hen in huis",
+    "Heel Israël hoort van de misdaad"
+   ],
+   "exp": "De reis begint met een poging tot verzoening en eindigt in ontzetting.",
+   "passage": {
+    "chapter": 19,
+    "from": 3,
+    "to": 30
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees dit deel over de aankomst in Gibea. Wie doet er wel iets voor de vreemdelingen, en wie niet?",
+   "passages": [
+    {
+     "chapter": 19,
+     "from": 11,
+     "to": 21
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-richteren_19_gast",
+   "kind": "Wie is het?",
+   "q": "Ik kwam van het land en liet de reizigers niet op het plein slapen. Wie ben ik?",
+   "options": [
+    "De vader van de vrouw",
+    "De oude man uit Efraïm",
+    "De knecht van de Leviet"
+   ],
+   "answer": 1,
+   "exp": "Alleen hij, zelf een vreemdeling in Gibea, neemt hen op (19:16-20).",
+   "passage": {
+    "chapter": 19,
+    "from": 16,
+    "to": 20
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-richteren_19_waar",
+   "kind": "Waar of onwaar",
+   "q": "De inwoners van Gibea heten de reizigers meteen welkom.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Niemand neemt hen in huis, tot de oude man komt (19:15).",
+   "passage": {
+    "chapter": 19,
+    "from": 15,
+    "to": 15
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-richteren_19_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom is ook wat er in het huis gebeurt zo pijnlijk?",
+   "options": [
+    "De gast wordt gevraagd meteen te vertrekken",
+    "De vrouw wordt opgeofferd om de man te sparen",
+    "De knecht wordt alleen naar buiten gestuurd"
+   ],
+   "answer": 1,
+   "exp": "De vrouw, die hij was gaan terughalen, wordt aan de daders overgegeven (19:24-25).",
+   "passage": {
+    "chapter": 19,
+    "from": 24,
+    "to": 25
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-richteren_19_koppel",
+   "pairs": [
+    [
+     "De vader van de vrouw",
+     "haalt de man over om te blijven"
+    ],
+    [
+     "De knecht",
+     "wil in Jebus overnachten"
+    ],
+    [
+     "De oude man",
+     "biedt onderdak"
+    ]
+   ],
+   "exp": "Zie vers 4-9, vers 11 en vers 20-21.",
+   "passage": {
+    "chapter": 19,
+    "from": 4,
+    "to": 11
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Lijkt dit niet op Sodom?",
+   "body": "Wie Genesis 19 kent, herkent veel: vreemdelingen op een plein, een gastheer en mannen die het huis omsingelen. Veel uitleggers denken dat dit bewust zo verteld is. Een stad in Israël is geworden als Sodom.",
+   "passages": [
+    {
+     "book": "Genesis",
+     "chapter": 19,
+     "from": 4,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "De vrouw in dit verhaal komt zelf niet aan het woord. Wie in jouw omgeving of in de wereld wordt nu weinig gehoord?"
+  }
+ ]
+}

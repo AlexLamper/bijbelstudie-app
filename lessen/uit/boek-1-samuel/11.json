@@ -1,34 +1,351 @@
-{"title":"Redding voor Jabes","chapter":11,"book":"1 Samuël","steps":[
-{"t":"info","stage":"Context","title":"Een stad in nood","body":"Saul is aangewezen als koning, maar niet iedereen gelooft in hem. Dan wordt de stad Jabes, aan de andere kant van de Jordaan, aangevallen.","facts":[{"icon":"warning","label":"Nahas","value":"De koning van de Ammonieten, een buurvolk van Israël"},{"icon":"house","label":"Jabes","value":"Een stad in Gilead, ten oosten van de Jordaan"},{"icon":"question","label":"De vraag","value":"Kan Saul zijn volk redden?"}]},
-{"t":"mc","stage":"Context","id":"boek-1-samuel_11_context","kind":"Meerkeuze","q":"Wie valt de stad Jabes aan?","options":["De koning van de Ammonieten","Het leger van de Filistijnen","De farao van Egypte"],"answer":0,"exp":"Nahas, de koning van de Ammonieten, belegert de stad: hij sluit die met zijn leger in (11:1).","passage":{"chapter":11,"from":1,"to":1}},
-{"t":"journey","stage":"Verhaallijn","title":"Loop mee door 1 Samuël 11","scenes":[
-{"title":"Een wrede eis","ref":"1 Samuël 11:1-3","icon":"warning","place":"Jabesh-gilead","visual":"map","mapPlaces":["Jabesh-gilead"],"beats":[
-{"k":"text","text":"Nahas sluit Jabes in. De mannen van de stad willen een verbond sluiten en hem dienen."},
-{"k":"text","text":"Nahas stelt een wrede voorwaarde: van ieder wil hij het rechteroog uitsteken. Zo wil hij heel Israël vernederen."},
-{"k":"text","text":"De oudsten vragen zeven dagen uitstel. Ze willen boden door het land sturen om een redder te zoeken."}]},
-{"title":"Saul hoort het nieuws","ref":"1 Samuël 11:4-8","icon":"people","place":"Gibea","visual":"none","beats":[
-{"k":"text","text":"De boden komen in Gibea, waar Saul woont. Als de mensen het horen, huilen ze hardop."},
-{"k":"text","text":"Saul komt net achter de runderen aan uit het veld. Hij vraagt wat er is."},
-{"k":"verse","passage":{"chapter":11,"from":6,"to":6}},
-{"k":"text","text":"Saul slacht een paar runderen en stuurt de stukken door het land, met een dreigende boodschap: wie niet meetrekt, zal het met zijn runderen zo gaan."},
-{"k":"text","text":"Het volk krijgt ontzag voor de HEER en komt als een man. Saul telt hen in Bezek."},
-{"k":"ask","q":"Waarom wordt Saul zo boos?","options":["Omdat de boden hem in zijn werk storen","Omdat Gods Geest hem raakt als hij het nieuws hoort","Omdat het volk hem niet als koning wil"],"answer":1,"reply":"Gods Geest komt over Saul. Zijn boosheid gaat over het onrecht dat de mensen in Jabes wordt aangedaan."}]},
-{"title":"De stad is gered","ref":"1 Samuël 11:9-11","icon":"road","place":"Jabesh-gilead","visual":"none","beats":[
-{"k":"text","text":"De boden brengen goed nieuws naar Jabes: morgen komt de redding. De mensen zijn blij."},
-{"k":"text","text":"Heel vroeg in de ochtend valt Saul met drie groepen het kamp van de Ammonieten binnen. Zij worden verslagen en uit elkaar gejaagd."}]},
-{"title":"Genade en feest","ref":"1 Samuël 11:12-15","icon":"crown","place":"Gilgal","visual":"none","beats":[
-{"k":"text","text":"Nu willen sommigen de mannen doden die niets van Saul wilden weten."},
-{"k":"verse","passage":{"chapter":11,"from":13,"to":13}},
-{"k":"ask","q":"Aan wie geeft Saul de eer voor de redding?","options":["Aan zijn eigen leger","Aan Samuël","Aan de HEER"],"answer":2,"reply":"Saul zegt dat de HEER Israël heeft gered. Op zo'n dag hoeft niemand te sterven."},
-{"k":"text","text":"Samuël roept het volk naar Gilgal. Daar maken ze Saul opnieuw koning, voor de HEER. Ze brengen dankoffers en vieren feest."}]}]},
-{"t":"map","stage":"Verhaallijn","title":"Waar gebeurde het?","focus":["Jabesh-gilead","Gibea","Gilgal"],"notes":{"Jabesh-gilead":"De belegerde stad in Gilead (11:1).","Gibea":"Sauls woonplaats. Hier hoort hij het nieuws (11:4-5).","Gilgal":"Hier maakt het volk Saul opnieuw koning (11:15)."},"tasks":[{"q":"Welke stad wordt door Nahas ingesloten?","place":"Jabesh-gilead","exp":"Nahas belegert Jabes in Gilead (11:1)."},{"q":"Waar viert het volk feest met Saul?","place":"Gilgal","exp":"In Gilgal wordt Saul opnieuw koning (11:15)."}]},
-{"t":"order","stage":"Verhaallijn","id":"boek-1-samuel_11_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Nahas sluit Jabes in","Boden komen in Gibea","Saul verslaat de Ammonieten","Saul wordt in Gilgal koning gemaakt"],"exp":"Eerst het beleg (1), dan de boden (4), de overwinning (11) en het feest in Gilgal (15).","passage":{"chapter":11,"from":1,"to":15}},
-{"t":"read","stage":"Lezen","wise":"Let op wat er met Saul gebeurt tussen het moment dat hij uit het veld komt en het moment dat het leger klaarstaat.","passages":[{"chapter":11,"from":4,"to":15}]},
-{"t":"mc","stage":"Begrip","id":"boek-1-samuel_11_uitstel","kind":"Meerkeuze","q":"Waarom vragen de oudsten van Jabes om uitstel?","options":["Om de stad stilletjes te verlaten","Om in Israël iemand te zoeken die hen redt","Om geschenken voor Nahas te verzamelen"],"answer":1,"exp":"Ze willen boden sturen. Komt er niemand, dan geven ze zich over (11:3).","passage":{"chapter":11,"from":3,"to":3}},
-{"t":"mc","stage":"Begrip","id":"boek-1-samuel_11_wraak","kind":"Waar of onwaar","q":"Saul laat na de overwinning zijn tegenstanders doden.","options":["Waar","Onwaar"],"answer":1,"exp":"Saul wil dat er die dag niemand sterft, omdat de HEER redding heeft gegeven (11:13).","passage":{"chapter":11,"from":12,"to":13}},
-{"t":"match","stage":"Begrip","id":"boek-1-samuel_11_koppel","pairs":[["Nahas","stelt een wrede eis"],["De boden","brengen het nieuws rond"],["Samuël","roept het volk naar Gilgal"]],"exp":"Nahas stelt zijn eis (vers 2), de boden gaan op weg (4 en 9) en Samuël nodigt uit naar Gilgal (14).","passage":{"chapter":11,"from":1,"to":15}},
-{"t":"mc","stage":"Begrip","id":"boek-1-samuel_11_werk","kind":"Meerkeuze","q":"Wat is Saul aan het doen als het nieuws uit Jabes komt?","options":["Hij zit op zijn troon in een paleis","Hij bidt samen met Samuël","Hij komt met de runderen uit het veld"],"answer":2,"exp":"Saul is al aangewezen als koning, maar doet nog gewoon boerenwerk (11:5).","passage":{"chapter":11,"from":5,"to":5}},
-{"t":"mc","stage":"Begrip","id":"boek-1-samuel_11_denk","kind":"Denkvraag","q":"Waarom is deze dag zo belangrijk voor Saul?","options":["Het volk ziet nu dat God door hem redding geeft","Hij krijgt voor het eerst olie op zijn hoofd","Hij hoeft daarna nooit meer te vechten"],"answer":0,"exp":"Eerst twijfelden sommigen. Na de redding van Jabes viert heel het volk dat Saul koning is.","passage":{"chapter":11,"from":12,"to":15}},
-{"t":"info","stage":"Verdieping","title":"Jabes vergeet het niet","body":"Aan het eind van het boek sneuvelt Saul. Dan halen dappere mannen uit Jabes zijn lichaam op en begraven hem. Zo eren zij de man die hun stad heeft gered.","passages":[{"book":"1 Samuël","chapter":31,"from":11,"to":13}]},
-{"t":"reflect","stage":"Verdieping","q":"Saul krijgt de kans om wraak te nemen en doet het niet. Wanneer is het jou gelukt, of juist niet, om iets te laten rusten?"}
-]}
+{
+ "title": "Redding voor Jabes",
+ "chapter": 11,
+ "book": "1 Samuël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een stad in nood",
+   "body": "Saul is aangewezen als koning, maar niet iedereen gelooft in hem. Dan wordt de stad Jabes, aan de andere kant van de Jordaan, aangevallen.",
+   "facts": [
+    {
+     "icon": "warning",
+     "label": "Nahas",
+     "value": "De koning van de Ammonieten, een buurvolk van Israël"
+    },
+    {
+     "icon": "house",
+     "label": "Jabes",
+     "value": "Een stad in Gilead, ten oosten van de Jordaan"
+    },
+    {
+     "icon": "question",
+     "label": "De vraag",
+     "value": "Kan Saul zijn volk redden?"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-samuel_11_context",
+   "kind": "Meerkeuze",
+   "q": "Wie valt de stad Jabes aan?",
+   "options": [
+    "De koning van de Ammonieten",
+    "Het leger van de Filistijnen",
+    "De farao van Egypte"
+   ],
+   "answer": 0,
+   "exp": "Nahas, de koning van de Ammonieten, belegert de stad: hij sluit die met zijn leger in (11:1).",
+   "passage": {
+    "chapter": 11,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 1 Samuël 11",
+   "scenes": [
+    {
+     "title": "Een wrede eis",
+     "ref": "1 Samuël 11:1-3",
+     "icon": "warning",
+     "place": "Jabesh-gilead",
+     "visual": "map",
+     "mapPlaces": [
+      "Jabesh-gilead"
+     ],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nahas sluit Jabes in. De mannen van de stad willen een verbond sluiten en hem dienen."
+      },
+      {
+       "k": "text",
+       "text": "Nahas stelt een wrede voorwaarde: van ieder wil hij het rechteroog uitsteken. Zo wil hij heel Israël vernederen."
+      },
+      {
+       "k": "text",
+       "text": "De oudsten vragen zeven dagen uitstel. Ze willen boden door het land sturen om een redder te zoeken."
+      }
+     ]
+    },
+    {
+     "title": "Saul hoort het nieuws",
+     "ref": "1 Samuël 11:4-8",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De boden komen in Gibea, waar Saul woont. Als de mensen het horen, huilen ze hardop."
+      },
+      {
+       "k": "text",
+       "text": "Saul komt net achter de runderen aan uit het veld. Hij vraagt wat er is."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 11,
+        "from": 6,
+        "to": 6
+       }
+      },
+      {
+       "k": "text",
+       "text": "Saul slacht een paar runderen en stuurt de stukken door het land, met een dreigende boodschap: wie niet meetrekt, zal het met zijn runderen zo gaan."
+      },
+      {
+       "k": "text",
+       "text": "Het volk krijgt ontzag voor de HEER en komt als een man. Saul telt hen in Bezek."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom wordt Saul zo boos?",
+       "options": [
+        "Omdat de boden hem in zijn werk storen",
+        "Omdat Gods Geest hem raakt als hij het nieuws hoort",
+        "Omdat het volk hem niet als koning wil"
+       ],
+       "answer": 1,
+       "reply": "Gods Geest komt over Saul. Zijn boosheid gaat over het onrecht dat de mensen in Jabes wordt aangedaan."
+      }
+     ]
+    },
+    {
+     "title": "De stad is gered",
+     "ref": "1 Samuël 11:9-11",
+     "icon": "road",
+     "place": "Jabesh-gilead",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De boden brengen goed nieuws naar Jabes: morgen komt de redding. De mensen zijn blij."
+      },
+      {
+       "k": "text",
+       "text": "Heel vroeg in de ochtend valt Saul met drie groepen het kamp van de Ammonieten binnen. Zij worden verslagen en uit elkaar gejaagd."
+      }
+     ]
+    },
+    {
+     "title": "Genade en feest",
+     "ref": "1 Samuël 11:12-15",
+     "icon": "crown",
+     "place": "Gilgal",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu willen sommigen de mannen doden die niets van Saul wilden weten."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 11,
+        "from": 13,
+        "to": 13
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Aan wie geeft Saul de eer voor de redding?",
+       "options": [
+        "Aan zijn eigen leger",
+        "Aan Samuël",
+        "Aan de HEER"
+       ],
+       "answer": 2,
+       "reply": "Saul zegt dat de HEER Israël heeft gered. Op zo'n dag hoeft niemand te sterven."
+      },
+      {
+       "k": "text",
+       "text": "Samuël roept het volk naar Gilgal. Daar maken ze Saul opnieuw koning, voor de HEER. Ze brengen dankoffers en vieren feest."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "Waar gebeurde het?",
+   "focus": [
+    "Jabesh-gilead",
+    "Gilgal"
+   ],
+   "notes": {
+    "Jabesh-gilead": "De belegerde stad in Gilead (11:1).",
+    "Gilgal": "Hier maakt het volk Saul opnieuw koning (11:15)."
+   },
+   "tasks": [
+    {
+     "q": "Welke stad wordt door Nahas ingesloten?",
+     "place": "Jabesh-gilead",
+     "exp": "Nahas belegert Jabes in Gilead (11:1)."
+    },
+    {
+     "q": "Waar viert het volk feest met Saul?",
+     "place": "Gilgal",
+     "exp": "In Gilgal wordt Saul opnieuw koning (11:15)."
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-1-samuel_11_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Nahas sluit Jabes in",
+    "Boden komen in Gibea",
+    "Saul verslaat de Ammonieten",
+    "Saul wordt in Gilgal koning gemaakt"
+   ],
+   "exp": "Eerst het beleg (1), dan de boden (4), de overwinning (11) en het feest in Gilgal (15).",
+   "passage": {
+    "chapter": 11,
+    "from": 1,
+    "to": 15
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op wat er met Saul gebeurt tussen het moment dat hij uit het veld komt en het moment dat het leger klaarstaat.",
+   "passages": [
+    {
+     "chapter": 11,
+     "from": 4,
+     "to": 15
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-samuel_11_uitstel",
+   "kind": "Meerkeuze",
+   "q": "Waarom vragen de oudsten van Jabes om uitstel?",
+   "options": [
+    "Om de stad stilletjes te verlaten",
+    "Om in Israël iemand te zoeken die hen redt",
+    "Om geschenken voor Nahas te verzamelen"
+   ],
+   "answer": 1,
+   "exp": "Ze willen boden sturen. Komt er niemand, dan geven ze zich over (11:3).",
+   "passage": {
+    "chapter": 11,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-samuel_11_wraak",
+   "kind": "Waar of onwaar",
+   "q": "Saul laat na de overwinning zijn tegenstanders doden.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Saul wil dat er die dag niemand sterft, omdat de HEER redding heeft gegeven (11:13).",
+   "passage": {
+    "chapter": 11,
+    "from": 12,
+    "to": 13
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-samuel_11_koppel",
+   "pairs": [
+    [
+     "Nahas",
+     "stelt een wrede eis"
+    ],
+    [
+     "De boden",
+     "brengen het nieuws rond"
+    ],
+    [
+     "Samuël",
+     "roept het volk naar Gilgal"
+    ]
+   ],
+   "exp": "Nahas stelt zijn eis (vers 2), de boden gaan op weg (4 en 9) en Samuël nodigt uit naar Gilgal (14).",
+   "passage": {
+    "chapter": 11,
+    "from": 1,
+    "to": 15
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-samuel_11_werk",
+   "kind": "Meerkeuze",
+   "q": "Wat is Saul aan het doen als het nieuws uit Jabes komt?",
+   "options": [
+    "Hij zit op zijn troon in een paleis",
+    "Hij bidt samen met Samuël",
+    "Hij komt met de runderen uit het veld"
+   ],
+   "answer": 2,
+   "exp": "Saul is al aangewezen als koning, maar doet nog gewoon boerenwerk (11:5).",
+   "passage": {
+    "chapter": 11,
+    "from": 5,
+    "to": 5
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-samuel_11_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom is deze dag zo belangrijk voor Saul?",
+   "options": [
+    "Het volk ziet nu dat God door hem redding geeft",
+    "Hij krijgt voor het eerst olie op zijn hoofd",
+    "Hij hoeft daarna nooit meer te vechten"
+   ],
+   "answer": 0,
+   "exp": "Eerst twijfelden sommigen. Na de redding van Jabes viert heel het volk dat Saul koning is.",
+   "passage": {
+    "chapter": 11,
+    "from": 12,
+    "to": 15
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Jabes vergeet het niet",
+   "body": "Aan het eind van het boek sneuvelt Saul. Dan halen dappere mannen uit Jabes zijn lichaam op en begraven hem. Zo eren zij de man die hun stad heeft gered.",
+   "passages": [
+    {
+     "book": "1 Samuël",
+     "chapter": 31,
+     "from": 11,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Saul krijgt de kans om wraak te nemen en doet het niet. Wanneer is het jou gelukt, of juist niet, om iets te laten rusten?"
+  }
+ ]
+}

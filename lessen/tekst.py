@@ -22,6 +22,12 @@ def les(studie, dag):
             return l['book'], l['chapter'], int(v[0]), int(v[-1]), l
     raise SystemExit(f'onbekende studie {studie}')
 
+def kaart_ok(naam, boek, hoofdstuk):
+    """De app zoekt een plaats alleen op naam en neemt de eerste. Klopt die plek (binnen ca. 10 km) voor dit hoofdstuk?"""
+    i = [b['boek'] for b in BOEKEN].index(boek); zelfde = [p for p in PLAATSEN if p[0] == naam]
+    hier = [p for p in zelfde if any(int(d.split(':')[0]) == i and str(hoofdstuk) in d.split(':')[1].split(',') for d in p[3].split(';'))]
+    return len(zelfde) < 2 or not hier or any(abs(p[1] - zelfde[0][1]) < .1 and abs(p[2] - zelfde[0][2]) < .1 for p in hier)
+
 def plaatsen(boek, hoofdstuk):
     i = [b['boek'] for b in BOEKEN].index(boek)
     uit = []
@@ -29,7 +35,7 @@ def plaatsen(boek, hoofdstuk):
         for deel in refs.split(';'):
             b, c = deel.split(':')
             if int(b) == i and str(hoofdstuk) in c.split(','):
-                uit.append(naam)
+                if naam not in uit and kaart_ok(naam, boek, hoofdstuk): uit.append(naam)
     return uit
 
 if __name__ == '__main__':
