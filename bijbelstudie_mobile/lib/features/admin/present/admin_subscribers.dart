@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/theme/app_theme.dart';
-import '../../../core/ui/app_widgets.dart';
 import '../../../core/ui/skeleton.dart';
 import '../domain/admin_entities.dart';
 import 'admin_common.dart';
@@ -18,10 +17,8 @@ class AdminSubscriberList extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     AppTheme.dependOn(context);
-    Widget note(String text) => AppCard(
-      radius: AppTheme.radiusMd,
-      child: Text(text, style: AppTheme.bodyMuted),
-    );
+    Widget note(String text) =>
+        AdminCard(child: Text(text, style: AppTheme.meta));
 
     return ref
         .watch(adminSegmentProvider(segment))
@@ -34,19 +31,13 @@ class AdminSubscriberList extends ConsumerWidget {
                       ? 'Niemand zit nu in een proefperiode.'
                       : 'Nog geen betalende gebruikers.',
                 )
-              : AppCard(
-                  radius: AppTheme.radiusMd,
-                  padding: EdgeInsets.zero,
-                  clip: true,
+              : AdminCard.rows(
                   child: Column(
                     children: [
                       for (final account in accounts)
-                        AdminAccountRow(
+                        _SubscriberRow(
                           account: account,
-                          trailing: subscriberLabel(
-                            account,
-                            trial: segment == 'trial',
-                          ),
+                          trial: segment == 'trial',
                           showRule: account != accounts.last,
                         ),
                     ],
@@ -56,14 +47,46 @@ class AdminSubscriberList extends ConsumerWidget {
   }
 }
 
-/// "Stripe · jaar" for a payer; "App Store · tot 19 dec" for a trial.
+class _SubscriberRow extends StatelessWidget {
+  const _SubscriberRow({
+    required this.account,
+    required this.trial,
+    required this.showRule,
+  });
+
+  final AdminAccount account;
+  final bool trial;
+  final bool showRule;
+
+  @override
+  Widget build(BuildContext context) {
+    final (label, tone) = account.hasBillingIssue
+        ? ('Betaling te laat', AdminTone.bad)
+        : account.needsReconcile
+        ? ('Betaald zonder Pro', AdminTone.bad)
+        : trial
+        ? ('Proefperiode', AdminTone.teal)
+        : ('Actief', AdminTone.ok);
+    return AdminPersonRow(
+      initial: account.initial,
+      name: account.displayName,
+      line: subscriberLabel(account, trial: trial),
+      showRule: showRule,
+      onTap: () => showAdminUserSheet(context, account),
+      trailing: [AdminTag(label, tone: tone)],
+    );
+  }
+}
+
+/// "Website (Stripe) · per jaar" for a payer; "App Store · tot 19 dec 2026" for
+/// a trial.
 String subscriberLabel(AdminAccount account, {required bool trial}) {
   final store = account.storePremium && (!trial || account.storeTrial);
   final channel = !store
-      ? 'Stripe'
+      ? 'Website (Stripe)'
       : switch (account.storePremiumPlatform) {
           'apple' => 'App Store',
-          'google' => 'Play',
+          'google' => 'Google Play',
           _ => 'Store',
         };
   if (!trial) {
@@ -71,9 +94,9 @@ String subscriberLabel(AdminAccount account, {required bool trial}) {
         ? account.storePremiumInterval
         : account.subscriptionInterval;
     final plan = switch (interval) {
-      'weekly' => 'week',
-      'monthly' => 'maand',
-      'annual' => 'jaar',
+      'weekly' => 'per week',
+      'monthly' => 'per maand',
+      'annual' => 'per jaar',
       _ => null,
     };
     return plan == null ? channel : '$channel · $plan';
@@ -84,5 +107,5 @@ String subscriberLabel(AdminAccount account, {required bool trial}) {
     channel,
     if (end != null) 'tot ${adminDate(end.toLocal())}',
     if (cancelled) 'opgezegd',
-  ].join('\n');
+  ].join(' · ');
 }

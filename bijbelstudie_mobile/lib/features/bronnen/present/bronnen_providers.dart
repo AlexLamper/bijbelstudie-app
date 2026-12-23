@@ -45,6 +45,25 @@ final bronPositionProvider = FutureProvider.autoDispose.family<String?, String>(
   (ref, slug) => BronnenPrefs.position(slug),
 );
 
+/// Whether a work was once read to its end.
+final bronDoneProvider = FutureProvider.autoDispose.family<bool, String>(
+  (ref, slug) => BronnenPrefs.isDone(slug),
+);
+
+/// How far the reader is in a work, 0 to 1. Only [done] is ever full: being on
+/// the last section is not yet having read it.
+double bronProgress({
+  required List<BronSectionHead> sections,
+  required String? position,
+  required bool done,
+}) {
+  if (done) return 1;
+  final at = sections.indexWhere((s) => s.id == position);
+  if (at < 0) return 0;
+  final last = at == sections.length - 1;
+  return (at + (last ? .5 : 1)) / sections.length;
+}
+
 /// "Schriftteksten voluit": every reference opens with its verses.
 final bronExpandAllProvider = NotifierProvider<BronExpandAll, bool>(
   BronExpandAll.new,

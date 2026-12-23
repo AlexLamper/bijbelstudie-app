@@ -89,42 +89,39 @@ class _ListState extends State<_List> {
     }
 
     return ListView(
-      padding: const EdgeInsets.fromLTRB(16, 16, 16, 40),
+      padding: const EdgeInsets.fromLTRB(20, 16, 20, 24),
       children: [
-        AppCard(
-          padding: const EdgeInsets.all(16),
+        AdminCard(
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              const Eyebrow('In deze lijst'),
-              const SizedBox(height: 8),
+              Text('In deze lijst', style: AppTheme.small),
               Text(
                 totals.isEmpty
                     ? 'Nog niets binnengekomen'
                     : totals.entries
                           .map((e) => _money(e.value, e.key))
                           .join(' · '),
-                style: AppTheme.displaySmall,
+                style: AppTheme.h1,
               ),
-              const SizedBox(height: 6),
               Text(
                 '${payments.length} betaling${payments.length == 1 ? '' : 'en'}, '
-                'nieuwste eerst. Website-betalingen komen rechtstreeks uit '
-                'Stripe; App Store en Play uit RevenueCat.',
-                style: AppTheme.caption,
+                'nieuwste eerst. Website uit Stripe; App Store en Play uit '
+                'RevenueCat.',
+                style: AppTheme.small,
               ),
               if (log.degraded.isNotEmpty) ...[
                 const SizedBox(height: 10),
                 Text(
                   'Niet geladen: ${log.degraded.join(', ')}. De lijst is '
                   'daarom niet compleet.',
-                  style: AppTheme.caption.copyWith(color: AppTheme.destructive),
+                  style: AppTheme.caption.copyWith(color: AppTheme.danger),
                 ),
               ],
             ],
           ),
         ),
-        const SizedBox(height: 12),
+        const SizedBox(height: 14),
         SingleChildScrollView(
           scrollDirection: Axis.horizontal,
           child: Row(
@@ -135,12 +132,11 @@ class _ListState extends State<_List> {
                 (PaymentSource.appStore, 'App Store'),
                 (PaymentSource.playStore, 'Google Play'),
               ]) ...[
-                ChoiceChip(
-                  label: Text(
-                    '$label (${source == null ? all.length : all.where((p) => p.source == source).length})',
-                  ),
+                AppFilterPill(
+                  label:
+                      '$label (${source == null ? all.length : all.where((p) => p.source == source).length})',
                   selected: _source == source,
-                  onSelected: (_) => setState(() => _source = source),
+                  onTap: () => setState(() => _source = source),
                 ),
                 const SizedBox(width: 8),
               ],
@@ -157,8 +153,7 @@ class _ListState extends State<_List> {
                 'seconden.',
           )
         else
-          AppCard(
-            padding: EdgeInsets.zero,
+          AdminCard.rows(
             child: Column(
               children: [
                 for (var i = 0; i < payments.length; i++) ...[
@@ -187,13 +182,13 @@ class _Row extends StatelessWidget {
         ? payment.email
         : 'Onbekend';
     final amountColor = payment.counts
-        ? AppTheme.positive
+        ? AppTheme.positiveInk
         : payment.status == PaymentStatus.failed
-        ? AppTheme.destructive
+        ? AppTheme.danger
         : AppTheme.inkMuted;
 
     return Padding(
-      padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
+      padding: const EdgeInsets.symmetric(vertical: 12),
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
@@ -202,22 +197,23 @@ class _Row extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
+                  who,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: AppTheme.body.copyWith(
+                    color: AppTheme.ink,
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
+                Text(
                   payment.description,
-                  style: AppTheme.bodyStrong.copyWith(fontSize: 14),
+                  style: AppTheme.small,
                   maxLines: 2,
                   overflow: TextOverflow.ellipsis,
                 ),
-                const SizedBox(height: 2),
-                Text(
-                  who,
-                  style: AppTheme.caption,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                ),
-                const SizedBox(height: 4),
                 Text(
                   '${adminRelative(payment.paidAt)} · ${_sourceLabel(payment.source)}',
-                  style: AppTheme.metaLabel,
+                  style: AppTheme.small,
                 ),
               ],
             ),
@@ -230,8 +226,8 @@ class _Row extends StatelessWidget {
                 payment.amountCents == null
                     ? '-'
                     : _money(payment.amountCents!, payment.currency),
-                style: AppTheme.bodyStrong.copyWith(
-                  fontSize: 15,
+                style: AppTheme.body.copyWith(
+                  fontWeight: FontWeight.w700,
                   color: amountColor,
                 ),
               ),
@@ -241,9 +237,9 @@ class _Row extends StatelessWidget {
                   payment.sandbox
                       ? 'test'
                       : _statusLabel(payment.status),
-                  style: AppTheme.metaLabel.copyWith(
+                  style: AppTheme.small.copyWith(
                     color: payment.status == PaymentStatus.failed
-                        ? AppTheme.destructive
+                        ? AppTheme.danger
                         : AppTheme.inkFaint,
                   ),
                 ),

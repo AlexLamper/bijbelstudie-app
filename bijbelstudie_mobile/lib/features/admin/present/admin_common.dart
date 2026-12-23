@@ -1,6 +1,8 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/app_button.dart';
 import '../../../core/ui/app_widgets.dart';
 import '../data/admin_repository.dart';
 import '../domain/admin_entities.dart';
@@ -86,60 +88,140 @@ String adminRelative(DateTime? date) {
   return adminDate(date);
 }
 
-/// A labelled figure. [delta] is the small "+12" suffix under the value.
+/// The plain card of the beheer: white, one line round it.
+class AdminCard extends StatelessWidget {
+  const AdminCard({
+    super.key,
+    required this.child,
+    this.padding = const EdgeInsets.symmetric(horizontal: 18, vertical: 16),
+    this.color,
+    this.borderColor,
+  });
+
+  /// The card around a run of rows, which bring their own height.
+  const AdminCard.rows({super.key, required this.child})
+    : padding = const EdgeInsets.symmetric(horizontal: 16, vertical: 2),
+      color = null,
+      borderColor = null;
+
+  final Widget child;
+  final EdgeInsets padding;
+  final Color? color;
+  final Color? borderColor;
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    return Material(
+      color: color ?? AppTheme.surface,
+      clipBehavior: Clip.antiAlias,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(16),
+        side: BorderSide(color: borderColor ?? AppTheme.rule),
+      ),
+      child: SizedBox(
+        width: double.infinity,
+        child: Padding(padding: padding, child: child),
+      ),
+    );
+  }
+}
+
+/// A section title with its line of explanation.
+class AdminSection extends StatelessWidget {
+  const AdminSection(this.title, {super.key, this.description});
+
+  final String title;
+  final String? description;
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    return Padding(
+      padding: const EdgeInsets.only(top: 22, bottom: 10),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Semantics(header: true, child: Text(title, style: AppTheme.h2)),
+          if (description != null) ...[
+            const SizedBox(height: 1),
+            Text(description!, style: AppTheme.meta),
+          ],
+        ],
+      ),
+    );
+  }
+}
+
+/// A labelled figure. [delta] is the small green line under the value.
 class AdminMetricTile extends StatelessWidget {
   const AdminMetricTile({
     super.key,
     required this.label,
     required this.value,
     this.delta,
-    this.icon,
-    this.tint,
   });
 
   final String label;
   final String value;
   final String? delta;
-  final IconData? icon;
-  final Color? tint;
 
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final accent = tint ?? AppTheme.teal;
-    return AppCard(
-      radius: AppTheme.radiusMd,
-      padding: const EdgeInsets.all(14),
+    return AdminCard(
+      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 13),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Row(
-            children: [
-              if (icon != null) ...[
-                Icon(icon, size: 14, color: accent),
-                const SizedBox(width: 6),
-              ],
-              Expanded(
-                child: Text(
-                  label.toUpperCase(),
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: AppTheme.overline,
-                ),
-              ),
-            ],
+          Text(label, style: AppTheme.small),
+          Text(
+            value,
+            style: AppTheme.h1.copyWith(
+              height: 1.3,
+              fontFeatures: const [FontFeature.tabularFigures()],
+            ),
           ),
-          const SizedBox(height: 10),
-          Text(value, style: AppTheme.statNumber),
-          if (delta != null) ...[
-            const SizedBox(height: 4),
+          if (delta != null)
             Text(
               delta!,
-              style: AppTheme.caption.copyWith(color: AppTheme.inkMuted),
+              style: AppTheme.small.copyWith(
+                color: AppTheme.tealStrong,
+                fontWeight: FontWeight.w600,
+              ),
             ),
-          ],
         ],
       ),
+    );
+  }
+}
+
+/// Metric tiles two to a row, equally high.
+class AdminMetricGrid extends StatelessWidget {
+  const AdminMetricGrid({super.key, required this.tiles});
+
+  final List<AdminMetricTile> tiles;
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      children: [
+        for (var i = 0; i < tiles.length; i += 2) ...[
+          if (i > 0) const SizedBox(height: 10),
+          IntrinsicHeight(
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Expanded(child: tiles[i]),
+                const SizedBox(width: 10),
+                Expanded(
+                  child: i + 1 < tiles.length ? tiles[i + 1] : const SizedBox(),
+                ),
+              ],
+            ),
+          ),
+        ],
+      ],
     );
   }
 }
@@ -165,22 +247,27 @@ class AdminStatRow extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final scheme = Theme.of(context).colorScheme;
+    AppTheme.dependOn(context);
     return Container(
-      padding: const EdgeInsets.symmetric(vertical: 10),
+      padding: const EdgeInsets.symmetric(vertical: 11),
       decoration: showRule
           ? BoxDecoration(
-              border: Border(bottom: BorderSide(color: scheme.outline)),
+              border: Border(bottom: BorderSide(color: AppTheme.rule)),
             )
           : null,
       child: Row(
         children: [
-          Expanded(child: Text(label, style: AppTheme.bodyMuted)),
+          Expanded(child: Text(label, style: AppTheme.body)),
           const SizedBox(width: 12),
-          Text(
-            value,
-            style: AppTheme.bodyStrong.copyWith(
-              color: emphasis ? AppTheme.flame : scheme.onSurface,
+          Flexible(
+            child: Text(
+              value,
+              textAlign: TextAlign.right,
+              style: AppTheme.body.copyWith(
+                color: emphasis ? AppTheme.flame : AppTheme.ink,
+                fontWeight: FontWeight.w700,
+                fontFeatures: const [FontFeature.tabularFigures()],
+              ),
             ),
           ),
         ],
@@ -189,94 +276,178 @@ class AdminStatRow extends StatelessWidget {
   }
 }
 
-/// A day-series as plain bars, the phone version of the website's chart.
-///
-/// Only the first and last day are labelled: on a 90-day range there is no
-/// room for more, and the total above the chart is what is actually read.
-class AdminSeriesChart extends StatelessWidget {
-  const AdminSeriesChart({
-    super.key,
-    required this.title,
-    required this.series,
-    this.tint,
-    this.icon,
-  });
+enum AdminTone { neutral, teal, ok, bad, pro }
 
-  final String title;
-  final List<AdminSeriesPoint> series;
-  final Color? tint;
-  final IconData? icon;
+/// The small status label.
+class AdminTag extends StatelessWidget {
+  const AdminTag(this.label, {super.key, this.tone = AdminTone.neutral});
+
+  final String label;
+  final AdminTone tone;
 
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final accent = tint ?? AppTheme.teal;
-    final total = series.fold<int>(0, (sum, point) => sum + point.count);
-    final peak = series.fold<int>(0, (max, p) => p.count > max ? p.count : max);
-
-    return AppCard(
-      radius: AppTheme.radiusMd,
-      padding: const EdgeInsets.all(16),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Row(
-            children: [
-              if (icon != null) ...[
-                Icon(icon, size: 14, color: accent),
-                const SizedBox(width: 8),
-              ],
-              Expanded(child: Text(title, style: AppTheme.bodyStrong)),
-              Text('${adminNumber(total)} totaal', style: AppTheme.caption),
-            ],
-          ),
-          const SizedBox(height: 14),
-          if (series.isEmpty)
-            Text('Geen data in deze periode.', style: AppTheme.bodyMuted)
-          else
-            SizedBox(
-              height: 64,
-              child: Row(
-                crossAxisAlignment: CrossAxisAlignment.end,
-                children: [
-                  for (final point in series)
-                    Expanded(
-                      child: Padding(
-                        padding: const EdgeInsets.symmetric(horizontal: 0.6),
-                        child: Semantics(
-                          label:
-                              '${adminShortDate(point.date)}: ${point.count}',
-                          child: Container(
-                            height: peak == 0
-                                ? 2
-                                : 2 + (point.count / peak) * 62,
-                            decoration: BoxDecoration(
-                              color: point.count == 0
-                                  ? accent.withValues(alpha: 0.15)
-                                  : accent.withValues(alpha: 0.75),
-                              borderRadius: BorderRadius.circular(2),
-                            ),
-                          ),
-                        ),
-                      ),
-                    ),
-                ],
-              ),
-            ),
-          if (series.isNotEmpty) ...[
-            const SizedBox(height: 8),
-            Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              children: [
-                Text(adminShortDate(series.first.date), style: AppTheme.caption),
-                Text(adminShortDate(series.last.date), style: AppTheme.caption),
-              ],
-            ),
-          ],
-        ],
+    final (ground, ink) = switch (tone) {
+      AdminTone.neutral => (AppTheme.paperSunken, AppTheme.inkSoft),
+      AdminTone.teal => (AppTheme.tealTint, AppTheme.tealStrong),
+      AdminTone.ok => (AppTheme.positiveTint, AppTheme.positiveInk),
+      AdminTone.bad => (AppTheme.destructiveTint, AppTheme.danger),
+      AdminTone.pro => (AppTheme.tealFill, Colors.white),
+    };
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+      decoration: BoxDecoration(
+        color: ground,
+        borderRadius: BorderRadius.circular(7),
+      ),
+      child: Text(
+        label,
+        style: AppTheme.small.copyWith(
+          fontSize: 11.5,
+          height: 1.35,
+          fontWeight: FontWeight.w700,
+          color: ink,
+        ),
       ),
     );
   }
+}
+
+/// The initial of an account in a plain circle.
+class AdminAvatar extends StatelessWidget {
+  const AdminAvatar(this.initial, {super.key, this.size = 36});
+
+  final String initial;
+  final double size;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      width: size,
+      height: size,
+      alignment: Alignment.center,
+      decoration: const BoxDecoration(
+        color: AppTheme.lightTealStrong,
+        shape: BoxShape.circle,
+      ),
+      child: Text(
+        initial,
+        textScaler: TextScaler.noScaling,
+        style: TextStyle(
+          fontFamily: AppTheme.sansFontName,
+          fontSize: (size * .39).roundToDouble(),
+          height: 1,
+          fontWeight: FontWeight.w700,
+          color: Colors.white,
+        ),
+      ),
+    );
+  }
+}
+
+/// A day-series as a line over a soft area, like the website's chart.
+///
+/// Only the first and last day are labelled: on a 90-day range there is no
+/// room for more, and the total above the chart is what is actually read.
+class AdminSeriesChart extends StatelessWidget {
+  const AdminSeriesChart({super.key, required this.title, required this.series});
+
+  final String title;
+  final List<AdminSeriesPoint> series;
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    final total = series.fold<int>(0, (sum, point) => sum + point.count);
+    final strong = AppTheme.body.copyWith(
+      color: AppTheme.ink,
+      fontWeight: FontWeight.w700,
+    );
+
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 10),
+      child: AdminCard(
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
+              children: [
+                Expanded(child: Text(title, style: strong)),
+                Text(adminNumber(total), style: strong),
+              ],
+            ),
+            const SizedBox(height: 8),
+            if (series.isEmpty)
+              Text('Geen data in deze periode.', style: AppTheme.meta)
+            else ...[
+              Semantics(
+                label: '$title: ${adminNumber(total)} in totaal',
+                child: SizedBox(
+                  height: 70,
+                  width: double.infinity,
+                  child: CustomPaint(
+                    painter: _SeriesPainter(
+                      [for (final point in series) point.count],
+                      AppTheme.teal,
+                      AppTheme.tealTint,
+                    ),
+                  ),
+                ),
+              ),
+              const SizedBox(height: 4),
+              Row(
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                children: [
+                  Text(adminShortDate(series.first.date), style: AppTheme.small),
+                  Text(adminShortDate(series.last.date), style: AppTheme.small),
+                ],
+              ),
+            ],
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+class _SeriesPainter extends CustomPainter {
+  const _SeriesPainter(this.counts, this.line, this.area);
+
+  final List<int> counts;
+  final Color line;
+  final Color area;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final peak = counts.fold<int>(1, (max, c) => c > max ? c : max);
+    final points = [
+      for (var i = 0; i < counts.length; i++)
+        Offset(
+          counts.length == 1 ? 0 : size.width * i / (counts.length - 1),
+          size.height - 2 - (size.height - 10) * counts[i] / peak,
+        ),
+    ];
+    if (points.length == 1) points.add(Offset(size.width, points.first.dy));
+    final path = Path()..addPolygon(points, false);
+    final under = Path.from(path)
+      ..lineTo(size.width, size.height)
+      ..lineTo(0, size.height)
+      ..close();
+    canvas.drawPath(under, Paint()..color = area);
+    canvas.drawPath(
+      path,
+      Paint()
+        ..color = line
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = 2.2
+        ..strokeJoin = StrokeJoin.round,
+    );
+  }
+
+  @override
+  bool shouldRepaint(_SeriesPainter old) =>
+      old.line != line || old.area != area || !listEquals(old.counts, counts);
 }
 
 /// What a failed admin call looks like. A 403 is terminal - the account is not
@@ -300,7 +471,7 @@ class AdminErrorState extends StatelessWidget {
       description: message,
       action: forbidden
           ? null
-          : SiteButton(
+          : AppButton(
               label: 'Opnieuw proberen',
               onPressed: onRetry,
               expand: false,

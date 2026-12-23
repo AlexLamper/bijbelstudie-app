@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/lucide_icon.dart';
 import '../../../core/ui/skeleton.dart';
 import '../domain/admin_entities.dart';
 import 'admin_common.dart';
@@ -61,7 +62,7 @@ class _AdminUsersTabState extends ConsumerState<AdminUsersTab> {
     return Column(
       children: [
         Padding(
-          padding: const EdgeInsets.fromLTRB(16, 16, 16, 10),
+          padding: const EdgeInsets.fromLTRB(20, 16, 20, 12),
           child: Column(
             children: [
               TextField(
@@ -69,7 +70,15 @@ class _AdminUsersTabState extends ConsumerState<AdminUsersTab> {
                 textInputAction: TextInputAction.search,
                 decoration: InputDecoration(
                   hintText: 'Zoek op naam of e-mailadres',
-                  prefixIcon: const Icon(Icons.search, size: 20),
+                  prefixIcon: Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 12),
+                    child: LucideIcon(
+                      LucideIcons.search,
+                      size: 18,
+                      color: AppTheme.inkMuted,
+                    ),
+                  ),
+                  prefixIconConstraints: const BoxConstraints(minWidth: 42),
                   suffixIcon: _query.isEmpty
                       ? null
                       : IconButton(
@@ -83,7 +92,7 @@ class _AdminUsersTabState extends ConsumerState<AdminUsersTab> {
                 ),
                 onChanged: (value) => setState(() => _query = value),
               ),
-              const SizedBox(height: 12),
+              const SizedBox(height: 14),
               SingleChildScrollView(
                 scrollDirection: Axis.horizontal,
                 child: Row(
@@ -97,10 +106,10 @@ class _AdminUsersTabState extends ConsumerState<AdminUsersTab> {
                       _AccountFilter.android: 'Android',
                       _AccountFilter.web: 'Web',
                     }.entries) ...[
-                      ChoiceChip(
-                        label: Text(entry.value),
+                      AppFilterPill(
+                        label: entry.value,
                         selected: _filter == entry.key,
-                        onSelected: (_) => setState(() => _filter = entry.key),
+                        onTap: () => setState(() => _filter = entry.key),
                       ),
                       const SizedBox(width: 8),
                     ],
@@ -119,7 +128,7 @@ class _AdminUsersTabState extends ConsumerState<AdminUsersTab> {
             },
             child: users.when(
               loading: () => ListView(
-                padding: const EdgeInsets.fromLTRB(16, 6, 16, 40),
+                padding: const EdgeInsets.fromLTRB(20, 0, 20, 24),
                 children: const [
                   SkeletonCard(height: 220, child: SkeletonText(lines: 6)),
                   SizedBox(height: 12),
@@ -152,7 +161,7 @@ class _AdminUsersTabState extends ConsumerState<AdminUsersTab> {
                   );
                 }
                 return ListView(
-                  padding: const EdgeInsets.fromLTRB(16, 6, 16, 40),
+                  padding: const EdgeInsets.fromLTRB(20, 0, 20, 24),
                   children: [
                     Padding(
                       padding: const EdgeInsets.only(bottom: 10),
@@ -166,7 +175,7 @@ class _AdminUsersTabState extends ConsumerState<AdminUsersTab> {
                         ),
                       ),
                     ),
-                    AppCard(
+                    AdminCard.rows(
                       child: Column(
                         children: [
                           for (var i = 0; i < visible.length; i++)

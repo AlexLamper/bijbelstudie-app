@@ -3,15 +3,20 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/app_button.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/lucide_icon.dart';
+import '../../../core/ui/page_header.dart';
 import '../../../core/ui/skeleton.dart';
+import '../../learn/present/path_art/path_art_view.dart';
 import '../domain/bronnen_models.dart';
+import 'bronnen_parts.dart';
 import 'bronnen_providers.dart';
 
 /// `/bronnen` - the confessions, catechism booklets and liturgical forms of
 /// the Dutch Reformed tradition, read in the app itself rather than linked
-/// out to. Shown as shelves of typographic book covers, one shelf per group;
-/// searching or picking a group switches to a grid of larger covers.
+/// out to. One tile with its own drawing per work, under the group it belongs
+/// to; searching or picking a group shows only what fits.
 class BronnenScreen extends ConsumerWidget {
   const BronnenScreen({super.key});
 
@@ -21,66 +26,41 @@ class BronnenScreen extends ConsumerWidget {
     final index = ref.watch(bronnenIndexProvider);
 
     return Scaffold(
-      backgroundColor: Theme.of(context).scaffoldBackgroundColor,
-      body: SafeArea(
-        top: false,
-        bottom: false,
-        child: Column(
-          children: [
-            Container(
-              width: double.infinity,
-              color: AppTheme.paper,
-              padding: EdgeInsets.only(top: MediaQuery.paddingOf(context).top),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Padding(
-                    padding: const EdgeInsets.only(left: 8, top: 4),
-                    child: IconButton(
-                      tooltip: 'Terug',
-                      onPressed: () =>
-                          context.canPop() ? context.pop() : context.go('/dashboard'),
-                      icon: Icon(Icons.arrow_back_ios_new, size: 20, color: AppTheme.inkSoft),
-                      constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
-                    ),
-                  ),
-                  const Padding(
-                    padding: EdgeInsets.fromLTRB(20, 2, 20, 0),
-                    child: GradientHeader(
-                      title: 'Bibliotheek',
-                      subtitle: 'Belijdenis, catechismus, formulieren en kerkorde',
-                    ),
-                  ),
-                ],
-              ),
-            ),
-            Expanded(
-              child: index.when(
-                loading: () => const SkeletonList(rows: 6),
-                error: (error, _) => AppEmptyState(
-                  icon: Icons.wifi_off_outlined,
-                  title: 'Bibliotheek niet geladen',
-                  description: '$error'.replaceFirst('Exception: ', ''),
-                  action: SiteButton(
-                    label: 'Opnieuw proberen',
-                    expand: false,
-                    onPressed: () => ref.invalidate(bronnenIndexProvider),
-                  ),
+      backgroundColor: AppTheme.canvas,
+      body: Column(
+        children: [
+          PageHeader(
+            title: 'Bibliotheek',
+            topInset: MediaQuery.paddingOf(context).top,
+            onBack: () =>
+                context.canPop() ? context.pop() : context.go('/dashboard'),
+          ),
+          Expanded(
+            child: index.when(
+              loading: () => const SkeletonList(rows: 6),
+              error: (error, _) => AppEmptyState(
+                icon: Icons.wifi_off_outlined,
+                title: 'Bibliotheek niet geladen',
+                description: '$error'.replaceFirst('Exception: ', ''),
+                action: AppButton(
+                  label: 'Opnieuw proberen',
+                  expand: false,
+                  onPressed: () => ref.invalidate(bronnenIndexProvider),
                 ),
-                data: (data) {
-                  if (data.grouped.isEmpty) {
-                    return const AppEmptyState(
-                      icon: Icons.menu_book_outlined,
-                      title: 'Nog niets in de bibliotheek',
-                      description: 'Er zijn nog geen teksten beschikbaar.',
-                    );
-                  }
-                  return _Library(index: data);
-                },
               ),
+              data: (data) {
+                if (data.grouped.isEmpty) {
+                  return const AppEmptyState(
+                    icon: Icons.menu_book_outlined,
+                    title: 'Nog niets in de bibliotheek',
+                    description: 'Er zijn nog geen teksten beschikbaar.',
+                  );
+                }
+                return _Library(index: data);
+              },
             ),
-          ],
-        ),
+          ),
+        ],
       ),
     );
   }
@@ -103,7 +83,9 @@ String _fold(String value) {
 
 bool _matches(BronWorkSummary work, String query) {
   if (query.isEmpty) return true;
-  final haystack = _fold('${work.title} ${work.shortTitle} ${work.author ?? ''} ${work.year}');
+  final haystack = _fold(
+    '${work.title} ${work.shortTitle} ${work.author ?? ''} ${work.year}',
+  );
   return query.split(RegExp(r'\s+')).every(haystack.contains);
 }
 
@@ -135,10 +117,15 @@ class _LibraryState extends ConsumerState<_Library> {
   String get _query => _fold(_raw.trim());
 
   /// (id, label, works) per non-empty group; works are unfiltered.
-  List<({String id, String label, List<BronWorkSummary> works})> get _groups => [
-    for (final (group, works) in widget.index.grouped)
-      (id: group.id.isEmpty ? _otherId : group.id, label: group.label, works: works),
-  ];
+  List<({String id, String label, List<BronWorkSummary> works})> get _groups =>
+      [
+        for (final (group, works) in widget.index.grouped)
+          (
+            id: group.id.isEmpty ? _otherId : group.id,
+            label: group.label,
+            works: works,
+          ),
+      ];
 
   void _setQuery(String value) => setState(() => _raw = value);
 
@@ -164,7 +151,9 @@ class _LibraryState extends ConsumerState<_Library> {
           (
             id: g.id,
             label: g.label,
-            works: g.works.where((w) => _matches(w, query)).toList(growable: false),
+            works: g.works
+                .where((w) => _matches(w, query))
+                .toList(growable: false),
           ),
     ].where((g) => g.works.isNotEmpty).toList(growable: false);
 
@@ -173,7 +162,8 @@ class _LibraryState extends ConsumerState<_Library> {
 
     int countFor(String? id) => [
       for (final g in groups)
-        if (id == null || g.id == id) ...g.works.where((w) => _matches(w, query)),
+        if (id == null || g.id == id)
+          ...g.works.where((w) => _matches(w, query)),
     ].length;
 
     String gridLabel() {
@@ -192,7 +182,7 @@ class _LibraryState extends ConsumerState<_Library> {
         slivers: [
           SliverToBoxAdapter(
             child: Padding(
-              padding: const EdgeInsets.fromLTRB(20, 16, 20, 0),
+              padding: const EdgeInsets.fromLTRB(20, 6, 20, 0),
               child: _SearchField(
                 controller: _controller,
                 onChanged: _setQuery,
@@ -204,11 +194,10 @@ class _LibraryState extends ConsumerState<_Library> {
             ),
           ),
           SliverToBoxAdapter(
-            child: SizedBox(
-              height: 60,
-              child: ListView(
-                scrollDirection: Axis.horizontal,
-                padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 12),
+            child: SingleChildScrollView(
+              scrollDirection: Axis.horizontal,
+              padding: const EdgeInsets.fromLTRB(20, 14, 20, 4),
+              child: Row(
                 children: [
                   _Chip(
                     label: 'Alles',
@@ -230,102 +219,181 @@ class _LibraryState extends ConsumerState<_Library> {
             ),
           ),
           if (flat.isEmpty)
-            SliverFillRemaining(
-              hasScrollBody: false,
-              child: AppEmptyState(
-                icon: Icons.search_off_outlined,
-                title: 'Niets gevonden',
-                description: 'Probeer een andere titel, auteur of jaartal.',
-                action: SiteButton(label: 'Alles tonen', expand: false, onPressed: _reset),
+            SliverToBoxAdapter(child: _NothingFound(onReset: _reset))
+          else if (gridMode)
+            SliverToBoxAdapter(
+              child: BronRise(
+                child: Padding(
+                  padding: const EdgeInsets.fromLTRB(20, 16, 20, 0),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        gridLabel(),
+                        style: AppTheme.meta.copyWith(
+                          fontWeight: FontWeight.w600,
+                        ),
+                      ),
+                      const SizedBox(height: 10),
+                      _WorkGrid(works: flat),
+                    ],
+                  ),
+                ),
               ),
             )
-          else if (gridMode) ...[
-            SliverToBoxAdapter(
-              child: Padding(
-                padding: const EdgeInsets.fromLTRB(20, 12, 20, 14),
-                child: Text(
-                  gridLabel(),
-                  style: AppTheme.caption.copyWith(fontWeight: FontWeight.w500),
+          else
+            SliverList.builder(
+              itemCount: visible.length,
+              itemBuilder: (context, i) => Padding(
+                padding: const EdgeInsets.fromLTRB(20, 20, 20, 0),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Semantics(
+                      header: true,
+                      child: Text(visible[i].label, style: AppTheme.h2),
+                    ),
+                    const SizedBox(height: 10),
+                    _WorkGrid(works: visible[i].works),
+                  ],
                 ),
               ),
             ),
-            SliverPadding(
-              padding: const EdgeInsets.fromLTRB(20, 0, 20, 40),
-              sliver: SliverGrid.builder(
-                gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-                  crossAxisCount: 2,
-                  crossAxisSpacing: 16,
-                  mainAxisSpacing: 24,
-                  mainAxisExtent: 204 + 10 + 18,
-                ),
-                itemCount: flat.length,
-                itemBuilder: (context, i) => BronCover(work: flat[i], large: true),
-              ),
+          SliverPadding(
+            padding: EdgeInsets.only(
+              bottom: 24 + MediaQuery.paddingOf(context).bottom,
             ),
-          ] else
-            SliverPadding(
-              padding: const EdgeInsets.only(top: 12, bottom: 40),
-              sliver: SliverList.builder(
-                itemCount: visible.length,
-                itemBuilder: (context, i) => _Shelf(label: visible[i].label, works: visible[i].works),
-              ),
-            ),
+          ),
         ],
       ),
     );
   }
 }
 
-class _SearchField extends StatelessWidget {
-  const _SearchField({required this.controller, required this.onChanged, required this.onClear});
+class _NothingFound extends StatelessWidget {
+  const _NothingFound({required this.onReset});
+
+  final VoidCallback onReset;
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 48),
+      child: Column(
+        children: [
+          const ArtPicture('tablets', size: 110),
+          const SizedBox(height: 6),
+          Text('Niets gevonden', style: AppTheme.h3),
+          const SizedBox(height: 6),
+          Text(
+            'Probeer een andere titel, auteur of jaartal.',
+            textAlign: TextAlign.center,
+            style: AppTheme.meta,
+          ),
+          const SizedBox(height: 16),
+          AppButton(
+            label: 'Alles tonen',
+            kind: AppButtonKind.secondary,
+            expand: false,
+            onPressed: onReset,
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// `.field` with the search icon and, once something is typed, a way to clear it.
+class _SearchField extends StatefulWidget {
+  const _SearchField({
+    required this.controller,
+    required this.onChanged,
+    required this.onClear,
+  });
 
   final TextEditingController controller;
   final ValueChanged<String> onChanged;
   final VoidCallback onClear;
 
   @override
+  State<_SearchField> createState() => _SearchFieldState();
+}
+
+class _SearchFieldState extends State<_SearchField> {
+  final _focus = FocusNode();
+
+  @override
+  void dispose() {
+    _focus.dispose();
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final scheme = Theme.of(context).colorScheme;
-    return Container(
-      height: 48,
-      padding: const EdgeInsets.only(left: 14, right: 4),
-      decoration: BoxDecoration(
-        color: AppTheme.paperRaised,
-        borderRadius: BorderRadius.circular(AppTheme.radiusMd),
-        border: Border.all(color: scheme.outline),
+    final style = AppTheme.body.copyWith(height: 1.3, color: AppTheme.ink);
+    return ListenableBuilder(
+      listenable: _focus,
+      builder: (context, child) => Container(
+        constraints: const BoxConstraints(minHeight: 44),
+        padding: const EdgeInsets.only(left: 14, right: 2),
+        decoration: BoxDecoration(
+          color: AppTheme.surface,
+          borderRadius: BorderRadius.circular(AppTheme.radiusMd),
+          border: Border.all(
+            color: _focus.hasFocus ? AppTheme.lightTeal : AppTheme.ruleStrong,
+          ),
+          boxShadow: [
+            if (_focus.hasFocus)
+              BoxShadow(color: AppTheme.tealTint, spreadRadius: 3),
+          ],
+        ),
+        child: child,
       ),
       child: Row(
         children: [
-          Icon(Icons.search, size: 20, color: AppTheme.inkFaint),
+          LucideIcon(LucideIcons.search, size: 18, color: AppTheme.inkMuted),
           const SizedBox(width: 10),
           Expanded(
             child: TextField(
-              controller: controller,
-              onChanged: onChanged,
+              controller: widget.controller,
+              focusNode: _focus,
+              onChanged: widget.onChanged,
               textInputAction: TextInputAction.search,
               cursorColor: AppTheme.teal,
-              style: TextStyle(fontSize: 16, color: AppTheme.ink),
+              style: style,
               decoration: InputDecoration(
                 isDense: true,
+                contentPadding: const EdgeInsets.symmetric(vertical: 10),
                 border: InputBorder.none,
                 enabledBorder: InputBorder.none,
                 focusedBorder: InputBorder.none,
                 filled: false,
                 hintText: 'Zoek op titel, auteur of jaar',
-                hintStyle: TextStyle(fontSize: 16, color: AppTheme.inkFaint),
+                hintStyle: style.copyWith(color: AppTheme.inkFaint),
               ),
             ),
           ),
           ValueListenableBuilder<TextEditingValue>(
-            valueListenable: controller,
+            valueListenable: widget.controller,
             builder: (context, value, _) => value.text.isEmpty
-                ? const SizedBox(width: 40)
+                ? const SizedBox(width: 12)
                 : IconButton(
                     tooltip: 'Wis zoekopdracht',
-                    onPressed: onClear,
-                    icon: Icon(Icons.close, size: 18, color: AppTheme.inkMuted),
-                    constraints: const BoxConstraints(minWidth: 40, minHeight: 40),
+                    onPressed: widget.onClear,
+                    icon: LucideIcon(
+                      LucideIcons.x,
+                      size: 18,
+                      color: AppTheme.ink,
+                    ),
+                    padding: EdgeInsets.zero,
+                    constraints: const BoxConstraints.tightFor(
+                      width: 40,
+                      height: 40,
+                    ),
+                    style: IconButton.styleFrom(
+                      tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                    ),
                   ),
           ),
         ],
@@ -334,6 +402,7 @@ class _SearchField extends StatelessWidget {
   }
 }
 
+/// `.chip`: a group with how many works in it fit the search.
 class _Chip extends StatelessWidget {
   const _Chip({
     required this.label,
@@ -350,37 +419,41 @@ class _Chip extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final fg = selected ? AppTheme.tealStrong : AppTheme.inkSoft;
+    final style = AppTheme.pillLabel.copyWith(
+      color: selected ? Colors.white : AppTheme.inkSoft,
+    );
     return Semantics(
       button: true,
       selected: selected,
       label: '$label, $count',
-      child: Material(
-        color: selected ? AppTheme.tealSoft : AppTheme.paperRaised,
-        shape: StadiumBorder(
-          side: BorderSide(color: selected ? AppTheme.teal : Theme.of(context).colorScheme.outline),
-        ),
-        child: InkWell(
-          customBorder: const StadiumBorder(),
-          onTap: onTap,
+      excludeSemantics: true,
+      onTap: onTap,
+      child: Pressable(
+        scale: 0.94,
+        child: GestureDetector(
+          behavior: HitTestBehavior.opaque,
+          onTap: AppHaptics.select(onTap),
           child: Container(
-            height: 36,
-            padding: const EdgeInsets.symmetric(horizontal: 14),
-            alignment: Alignment.center,
+            constraints: const BoxConstraints(minHeight: 34),
+            padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 6),
+            decoration: BoxDecoration(
+              color: selected ? AppTheme.tealFill : AppTheme.surface,
+              borderRadius: BorderRadius.circular(AppTheme.radiusPill),
+              border: Border.all(
+                color: selected ? AppTheme.tealFill : AppTheme.rule,
+              ),
+            ),
             child: Row(
-              mainAxisSize: MainAxisSize.min,
               children: [
-                Text(
-                  label,
-                  style: TextStyle(fontSize: 14, fontWeight: FontWeight.w600, color: fg),
-                ),
+                Text(label, style: style),
                 const SizedBox(width: 6),
-                Text(
-                  '$count',
-                  style: TextStyle(
-                    fontSize: 13,
-                    fontWeight: FontWeight.w500,
-                    color: selected ? fg : AppTheme.inkFaint,
+                Opacity(
+                  opacity: .75,
+                  child: Text(
+                    '$count',
+                    style: style.copyWith(
+                      fontFeatures: const [FontFeature.tabularFigures()],
+                    ),
                   ),
                 ),
               ],
@@ -392,282 +465,192 @@ class _Chip extends StatelessWidget {
   }
 }
 
-class _Shelf extends StatelessWidget {
-  const _Shelf({required this.label, required this.works});
+/// The tiles, two beside each other (more on a tablet). A work left alone on
+/// the last row of two gets the full width.
+class _WorkGrid extends StatelessWidget {
+  const _WorkGrid({required this.works});
 
-  final String label;
   final List<BronWorkSummary> works;
+
+  static const _gap = 12.0;
 
   @override
   Widget build(BuildContext context) {
-    AppTheme.dependOn(context);
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 20),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 20),
-            child: Text(
-              label,
-              style: TextStyle(
-                fontSize: 18,
-                height: 24 / 18,
-                fontWeight: FontWeight.w700,
-                letterSpacing: -0.18,
-                color: AppTheme.ink,
-              ),
-            ),
-          ),
-          const SizedBox(height: 14),
-          SizedBox(
-            height: 168 + 10 + 18 + 8,
-            child: ListView.separated(
-              scrollDirection: Axis.horizontal,
-              padding: const EdgeInsets.symmetric(horizontal: 20),
-              itemCount: works.length,
-              separatorBuilder: (_, _) => const SizedBox(width: 14),
-              itemBuilder: (context, i) => SizedBox(
-                width: 120,
-                child: BronCover(work: works[i], large: false),
-              ),
-            ),
-          ),
-        ],
-      ),
+    return LayoutBuilder(
+      builder: (context, box) {
+        final columns = (box.maxWidth / 240).floor().clamp(2, 4);
+        final width = (box.maxWidth - _gap * (columns - 1)) / columns;
+        return Column(
+          children: [
+            for (var at = 0; at < works.length; at += columns) ...[
+              if (at > 0) const SizedBox(height: 11),
+              if (columns == 2 && at == works.length - 1)
+                _WorkTile(work: works[at], width: box.maxWidth, wide: true)
+              else
+                IntrinsicHeight(
+                  child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      for (var i = at; i < at + columns; i++) ...[
+                        if (i > at) const SizedBox(width: _gap),
+                        SizedBox(
+                          width: width,
+                          child: i < works.length
+                              ? _WorkTile(work: works[i], width: width)
+                              : null,
+                        ),
+                      ],
+                    ],
+                  ),
+                ),
+            ],
+          ],
+        );
+      },
     );
   }
 }
 
-/// Calm, distinct cover tones. Kept dark with cream lettering so a cover reads
-/// the same on a light and a dark page.
-const _coverPalette = <Color>[
-  Color(0xFF1D3B37),
-  Color(0xFF4A2329),
-  Color(0xFF213049),
-  Color(0xFF3B3820),
-  Color(0xFF1E3747),
-  Color(0xFF44252F),
-  Color(0xFF2C3A29),
-  Color(0xFF4A3923),
-  Color(0xFF342A45),
-  Color(0xFF2F3A3F),
-];
-
-/// Deterministic colour for a work: FNV-1a over its slug, so it never changes
-/// between launches or when the list is filtered.
-Color coverColorFor(String slug) {
-  var hash = 0x811c9dc5;
-  for (final unit in slug.codeUnits) {
-    hash = ((hash ^ unit) * 0x01000193) & 0xFFFFFFFF;
-  }
-  return _coverPalette[hash % _coverPalette.length];
-}
-
-const _cream = Color(0xFFF4EEE3);
-
-/// A typographic book cover with its caption; opens the work.
-class BronCover extends ConsumerWidget {
-  const BronCover({super.key, required this.work, required this.large});
+/// One work: its drawing, title, author and size, and how far the reader is.
+class _WorkTile extends ConsumerWidget {
+  const _WorkTile({required this.work, required this.width, this.wide = false});
 
   final BronWorkSummary work;
-  final bool large;
+  final double width;
+
+  /// The drawing beside the words instead of above them.
+  final bool wide;
+
+  static const _art = 112.0;
+  static const _padding = EdgeInsets.symmetric(horizontal: 14, vertical: 12);
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     AppTheme.dependOn(context);
-    final position = ref.watch(bronPositionProvider(work.slug)).value;
-    double? progress;
-    if (position != null && work.sections.isNotEmpty) {
-      final at = work.sections.indexWhere((s) => s.id == position);
-      if (at >= 0) progress = (at + 1) / work.sections.length;
+    final done = ref.watch(bronDoneProvider(work.slug)).value ?? false;
+    final progress = bronProgress(
+      sections: work.sections,
+      position: ref.watch(bronPositionProvider(work.slug)).value,
+      done: done,
+    );
+
+    Future<void> open() async {
+      await context.push('/bronnen/${work.slug}');
+      // The reader may have moved the bookmark.
+      ref
+        ..invalidate(bronPositionProvider(work.slug))
+        ..invalidate(bronDoneProvider(work.slug));
     }
 
-    final height = large ? 204.0 : 168.0;
-    final titleSize = large ? 18.0 : 15.0;
-    final padding = large
-        ? const EdgeInsets.fromLTRB(22, 16, 14, 16)
-        : const EdgeInsets.fromLTRB(16, 12, 8, 12);
-
-    return Semantics(
-      button: true,
-      label: '${work.title}, ${work.countLabel}',
-      child: GestureDetector(
-        behavior: HitTestBehavior.opaque,
-        onTap: () async {
-          await context.push('/bronnen/${work.slug}');
-          // The reader may have moved the bookmark.
-          ref.invalidate(bronPositionProvider(work.slug));
-        },
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          mainAxisSize: MainAxisSize.min,
+    final title = work.shortTitle.isEmpty ? work.title : work.shortTitle;
+    final textWidth = width - _padding.horizontal - 2 - (wide ? _art + 14 : 0);
+    final words = [
+      Text(
+        title,
+        style: _fitted(title, textWidth, MediaQuery.textScalerOf(context)),
+      ),
+      if (work.byline.isNotEmpty) ...[
+        const SizedBox(height: 2),
+        Text(work.byline, style: AppTheme.small),
+      ],
+      if (!wide) const Spacer(),
+      const SizedBox(height: 6),
+      Text(
+        work.countLabel,
+        style: AppTheme.small.copyWith(
+          fontWeight: FontWeight.w600,
+          fontFeatures: const [FontFeature.tabularFigures()],
+        ),
+      ),
+      if (done) ...[
+        const SizedBox(height: 6),
+        Row(
           children: [
-            Container(
-              height: height,
-              width: double.infinity,
-              clipBehavior: Clip.antiAlias,
-              decoration: BoxDecoration(
-                color: coverColorFor(work.slug),
-                borderRadius: const BorderRadius.only(
-                  topLeft: Radius.circular(3),
-                  bottomLeft: Radius.circular(3),
-                  topRight: Radius.circular(8),
-                  bottomRight: Radius.circular(8),
-                ),
-                boxShadow: const [
-                  BoxShadow(color: Color(0x66000000), blurRadius: 14, offset: Offset(0, 6)),
-                ],
-              ),
-              child: Stack(
-                children: [
-                  // Spine shade.
-                  const Positioned(
-                    left: 0,
-                    top: 0,
-                    bottom: 0,
-                    width: 8,
-                    child: ColoredBox(color: Color(0x40000000)),
-                  ),
-                  Padding(
-                    padding: padding,
-                    child: LayoutBuilder(
-                      builder: (context, box) {
-                        final style = TextStyle(
-                          fontFamily: AppTheme.serifFontName,
-                          fontWeight: FontWeight.w500,
-                          letterSpacing: -0.01 * titleSize,
-                          color: _cream,
-                          height: large ? 23 / 18 : 19 / 15,
-                        );
-                        final size = _fitSize(work.shortTitle.isEmpty ? work.title : work.shortTitle, style, titleSize, box.maxWidth);
-                        return Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            if (work.year.isNotEmpty)
-                              Text(
-                                work.year,
-                                maxLines: 1,
-                                overflow: TextOverflow.ellipsis,
-                                style: const TextStyle(
-                                  fontSize: 12,
-                                  height: 16 / 12,
-                                  fontWeight: FontWeight.w600,
-                                  letterSpacing: 0.36,
-                                  color: Color(0xB3F4EEE3),
-                                ),
-                              ),
-                            const SizedBox(height: 6),
-                            Flexible(
-                              child: Text(
-                                work.shortTitle.isEmpty ? work.title : work.shortTitle,
-                                maxLines: large ? 6 : 5,
-                                overflow: TextOverflow.ellipsis,
-                                style: style.copyWith(fontSize: size),
-                              ),
-                            ),
-                          ],
-                        );
-                      },
-                    ),
-                  ),
-                  if (progress != null)
-                    Positioned(
-                      left: 8,
-                      right: 0,
-                      bottom: 0,
-                      height: 3,
-                      child: Stack(
-                        children: [
-                          const Positioned.fill(child: ColoredBox(color: Color(0x59000000))),
-                          FractionallySizedBox(
-                            widthFactor: progress,
-                            child: const ColoredBox(color: Color(0xFF2DD4BF)),
-                          ),
-                        ],
-                      ),
-                    ),
-                ],
-              ),
+            LucideIcon(
+              LucideIcons.check,
+              size: 14,
+              strokeWidth: 3,
+              color: AppTheme.tealStrong,
             ),
-            const SizedBox(height: 10),
-            Text(
-              work.countLabel,
-              maxLines: 1,
-              overflow: TextOverflow.ellipsis,
-              style: AppTheme.caption.copyWith(fontWeight: FontWeight.w500),
+            const SizedBox(width: 4),
+            Flexible(
+              child: Text(
+                'Gelezen',
+                style: AppTheme.small.copyWith(
+                  fontWeight: FontWeight.w700,
+                  height: 1.5,
+                  color: AppTheme.tealStrong,
+                ),
+              ),
             ),
           ],
         ),
+      ] else if (progress > 0) ...[
+        const SizedBox(height: 8),
+        SiteProgressBar(value: progress),
+      ],
+    ];
+    final art = ArtPicture(artForWork(work.slug), size: _art);
+
+    return Semantics(
+      button: true,
+      label: [
+        work.title,
+        work.countLabel,
+        if (progress > 0) '${(progress * 100).round()}% gelezen',
+      ].join(', '),
+      excludeSemantics: true,
+      onTap: open,
+      child: AppTile(
+        padding: _padding,
+        onTap: open,
+        child: wide
+            ? Row(
+                children: [
+                  art,
+                  const SizedBox(width: 14),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: words,
+                    ),
+                  ),
+                ],
+              )
+            : Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Center(child: art),
+                  const SizedBox(height: 8),
+                  ...words,
+                ],
+              ),
       ),
     );
   }
 
-  /// Shrinks the title until its longest word fits the cover, so a word like
-  /// "Geloofsbelijdenis" is never cut mid-word.
-  static double _fitSize(String text, TextStyle style, double max, double width) {
-    var size = max;
-    final words = text.split(RegExp(r'\s+'));
-    while (size > 11) {
-      var fits = true;
-      for (final word in words) {
-        final painter = TextPainter(
-          text: TextSpan(text: word, style: style.copyWith(fontSize: size)),
-          textDirection: TextDirection.ltr,
-          maxLines: 1,
-        )..layout();
-        if (painter.width > width) {
-          fits = false;
-          break;
-        }
+  /// Shrinks the title until its longest word fits, so a word like
+  /// "Geloofsbelijdenis" is never cut in the middle on a narrow phone.
+  static TextStyle _fitted(String text, double width, TextScaler scaler) {
+    final style = AppTheme.h3.copyWith(height: 1.3);
+    final painter = TextPainter(
+      textDirection: TextDirection.ltr,
+      textScaler: scaler,
+      maxLines: 1,
+    );
+    var size = style.fontSize!;
+    for (final word in text.split(RegExp(r'\s+'))) {
+      for (; size > 11; size -= .5) {
+        painter
+          ..text = TextSpan(
+            text: word,
+            style: style.copyWith(fontSize: size),
+          )
+          ..layout();
+        if (painter.width <= width) break;
       }
-      if (fits) break;
-      size -= 0.5;
     }
-    return size;
-  }
-}
-
-class BronWorkCard extends StatelessWidget {
-  const BronWorkCard({super.key, required this.work, required this.onOpen});
-
-  final BronWorkSummary work;
-  final VoidCallback onOpen;
-
-  @override
-  Widget build(BuildContext context) {
-    AppTheme.dependOn(context);
-    return AppCard(
-      radius: AppTheme.radiusMd,
-      padding: const EdgeInsets.all(16),
-      onTap: onOpen,
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Text(work.title, style: AppTheme.displayTitle),
-          if (work.byline.isNotEmpty) ...[
-            const SizedBox(height: 2),
-            Text(work.byline, style: AppTheme.caption),
-          ],
-          if (work.description.isNotEmpty) ...[
-            const SizedBox(height: 8),
-            Text(
-              work.description,
-              style: AppTheme.bodyMuted,
-              maxLines: 2,
-              overflow: TextOverflow.ellipsis,
-            ),
-          ],
-          const SizedBox(height: 10),
-          Text(
-            work.countLabel,
-            style: AppTheme.caption.copyWith(
-              fontWeight: FontWeight.w600,
-              color: AppTheme.tealStrong,
-            ),
-          ),
-        ],
-      ),
-    );
+    painter.dispose();
+    return style.copyWith(fontSize: size);
   }
 }

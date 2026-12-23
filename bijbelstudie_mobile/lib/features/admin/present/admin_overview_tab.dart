@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/theme/app_theme.dart';
-import '../../../core/ui/app_widgets.dart';
 import '../../../core/ui/skeleton.dart';
 import '../domain/admin_entities.dart';
 import 'admin_common.dart';
@@ -70,7 +69,7 @@ class _Overview extends ConsumerWidget {
     final content = stats.content;
 
     return ListView(
-      padding: const EdgeInsets.fromLTRB(16, 16, 16, 40),
+      padding: const EdgeInsets.fromLTRB(20, 16, 20, 24),
       children: [
         if (stats.degraded.isNotEmpty) ...[
           _DegradedBanner(labels: stats.degraded),
@@ -78,101 +77,62 @@ class _Overview extends ConsumerWidget {
         ],
 
         // Headline figures.
-        Row(
-          children: [
-            Expanded(
-              child: AdminMetricTile(
-                label: 'Totaal gebruikers',
-                value: adminNumber(users.total),
-                delta: users.newLast7d == null
-                    ? null
-                    : '+${adminNumber(users.newLast7d)} deze week',
-                icon: Icons.people_outline,
-              ),
+        AdminMetricGrid(
+          tiles: [
+            AdminMetricTile(
+              label: 'Totaal gebruikers',
+              value: adminNumber(users.total),
+              delta: users.newLast7d == null
+                  ? null
+                  : '+${adminNumber(users.newLast7d)} deze week',
             ),
-            const SizedBox(width: 12),
-            Expanded(
-              child: AdminMetricTile(
-                label: 'Betalende abonnees',
-                value: adminNumber(users.paying),
-                // The one percentage on this screen: everyone paying today
-                // over every account ever made.
-                delta: '${adminPercent(users.premiumPercent)} van alle accounts',
-                icon: Icons.verified_outlined,
-                tint: AppTheme.flame,
-              ),
+            AdminMetricTile(
+              label: 'Betalende abonnees',
+              value: adminNumber(users.paying),
+              // The one percentage on this screen: everyone paying today
+              // over every account ever made.
+              delta: '${adminPercent(users.premiumPercent)} van alle accounts',
             ),
-          ],
-        ),
-        const SizedBox(height: 12),
-        Row(
-          children: [
-            Expanded(
-              child: AdminMetricTile(
-                label: revenue.store.configured
-                    ? 'MRR (alle kanalen)'
-                    : 'MRR (geschat)',
-                value: adminEuro(revenue.headlineMrrEur),
-                delta: '${adminEuro(revenue.headlineArrEur)} ARR',
-                icon: Icons.euro_outlined,
-                tint: AppTheme.positive,
-              ),
+            AdminMetricTile(
+              label: revenue.store.configured
+                  ? 'MRR (alle kanalen)'
+                  : 'MRR (geschat)',
+              value: adminEuro(revenue.headlineMrrEur),
+              delta: '${adminEuro(revenue.headlineArrEur)} ARR',
             ),
-            const SizedBox(width: 12),
-            Expanded(
-              child: AdminMetricTile(
-                label: 'Actieve streaks',
-                value: adminNumber(users.activeStreak),
-                delta: '${adminNumber(users.admins)} beheerders',
-                icon: Icons.local_fire_department_outlined,
-                tint: AppTheme.ai,
-              ),
+            AdminMetricTile(
+              label: 'Actieve streaks',
+              value: adminNumber(users.activeStreak),
+              delta:
+                  '${adminNumber(users.admins)} ${users.admins == 1 ? 'beheerder' : 'beheerders'}',
             ),
           ],
         ),
-
-        const SizedBox(height: 20),
-        SectionHeader(
-          title: users.paying == null
+        AdminSection(
+          users.paying == null
               ? 'Betalende gebruikers'
               : 'Betalende gebruikers (${adminNumber(users.paying)})',
           description: 'Website (Stripe), App Store en Google Play',
-          icon: Icons.verified_outlined,
         ),
-        const SizedBox(height: 12),
         const AdminSubscriberList(segment: 'paying'),
-
-        const SizedBox(height: 20),
-        SectionHeader(
-          title: users.trials == null
+        AdminSection(
+          users.trials == null
               ? 'In proefperiode'
               : 'In proefperiode (${adminNumber(users.trials)})',
           description: (users.trialsCancelled ?? 0) > 0
               ? '${adminNumber(users.trialsCancelled)} al opgezegd en betaalt dus niet'
               : 'Betaalgegevens staan klaar, eerste betaling volgt',
-          icon: Icons.hourglass_top_outlined,
         ),
-        const SizedBox(height: 12),
         const AdminSubscriberList(segment: 'trial'),
-
-        const SizedBox(height: 20),
-        const SectionHeader(
-          title: 'Groei',
+        AdminSection(
+          'Groei',
           description: 'Per dag, laatste 30 dagen',
-          icon: Icons.trending_up,
         ),
-        const SizedBox(height: 12),
         const _OverviewCharts(),
-
-        const SizedBox(height: 20),
-        const SectionHeader(
-          title: 'Content & engagement',
-          icon: Icons.menu_book_outlined,
+        AdminSection(
+          'Content en gebruik',
         ),
-        const SizedBox(height: 12),
-        AppCard(
-          radius: AppTheme.radiusMd,
-          padding: const EdgeInsets.fromLTRB(16, 4, 16, 4),
+        AdminCard.rows(
           child: Column(
             children: [
               AdminStatRow(
@@ -203,26 +163,16 @@ class _Overview extends ConsumerWidget {
             ],
           ),
         ),
-
-        const SizedBox(height: 20),
-        const SectionHeader(
-          title: 'Platforms',
+        AdminSection(
+          'Platforms',
           description: 'Waar accounts zijn aangemaakt en wat ze gebruiken',
-          icon: Icons.devices_outlined,
         ),
-        const SizedBox(height: 12),
         _PlatformsCard(platforms: stats.platforms, total: users.total),
-
-        const SizedBox(height: 20),
-        const SectionHeader(
-          title: 'Abonnementen',
+        AdminSection(
+          'Abonnementen',
           description: 'Wie betaalt er, en waar hapert het',
-          icon: Icons.credit_card_outlined,
         ),
-        const SizedBox(height: 12),
-        AppCard(
-          radius: AppTheme.radiusMd,
-          padding: const EdgeInsets.fromLTRB(16, 4, 16, 4),
+        AdminCard.rows(
           child: Column(
             children: [
               AdminStatRow(
@@ -273,9 +223,8 @@ class _Overview extends ConsumerWidget {
           ),
         ),
         if (billing.byStatus != null && billing.byStatus!.isNotEmpty) ...[
-          const SizedBox(height: 12),
-          AppCard(
-            radius: AppTheme.radiusMd,
+          const SizedBox(height: 10),
+          AdminCard(
             padding: const EdgeInsets.fromLTRB(16, 14, 16, 4),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -296,19 +245,13 @@ class _Overview extends ConsumerWidget {
             ),
           ),
         ],
-
-        const SizedBox(height: 20),
-        SectionHeader(
-          title: 'Omzet',
+        AdminSection(
+          'Omzet',
           description: revenue.store.configured
               ? 'Stripe en RevenueCat samen, bruto vóór commissie van Apple en Google'
               : 'Afgeleid van de actieve abonnementen',
-          icon: Icons.payments_outlined,
         ),
-        const SizedBox(height: 12),
-        AppCard(
-          radius: AppTheme.radiusMd,
-          padding: const EdgeInsets.fromLTRB(16, 4, 16, 4),
+        AdminCard.rows(
           child: Column(
             children: [
               AdminStatRow(
@@ -345,16 +288,9 @@ class _Overview extends ConsumerWidget {
             ],
           ),
         ),
-
-        const SizedBox(height: 20),
         const _RecentSignups(),
-
-        const SizedBox(height: 20),
-        const SectionHeader(title: 'Vandaag', icon: Icons.today_outlined),
-        const SizedBox(height: 12),
-        AppCard(
-          radius: AppTheme.radiusMd,
-          padding: const EdgeInsets.fromLTRB(16, 4, 16, 4),
+        const AdminSection('Vandaag'),
+        AdminCard.rows(
           child: Column(
             children: [
               AdminStatRow(
@@ -413,8 +349,7 @@ class _PlatformsCard extends StatelessWidget {
       return added > 0 ? '$base  +${adminNumber(added)}' : base;
     }
 
-    return AppCard(
-      radius: AppTheme.radiusMd,
+    return AdminCard(
       padding: const EdgeInsets.fromLTRB(16, 14, 16, 4),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -482,12 +417,11 @@ class _OverviewCharts extends ConsumerWidget {
       loading: () => const Column(
         children: [
           SkeletonCard(height: 150, child: SkeletonText(lines: 3)),
-          SizedBox(height: 12),
+          SizedBox(height: 10),
           SkeletonCard(height: 150, child: SkeletonText(lines: 3)),
         ],
       ),
-      error: (error, _) => AppCard(
-        radius: AppTheme.radiusMd,
+      error: (error, _) => AdminCard(
         child: Text(
           error is Exception
               ? 'Grafieken konden niet worden geladen.'
@@ -497,18 +431,8 @@ class _OverviewCharts extends ConsumerWidget {
       ),
       data: (data) => Column(
         children: [
-          AdminSeriesChart(
-            title: 'Nieuwe gebruikers',
-            series: data.signups,
-            icon: Icons.person_add_alt,
-          ),
-          const SizedBox(height: 12),
-          AdminSeriesChart(
-            title: 'Leessessies',
-            series: data.readingSessions,
-            tint: AppTheme.ai,
-            icon: Icons.auto_stories_outlined,
-          ),
+          AdminSeriesChart(title: 'Aanmeldingen', series: data.signups),
+          AdminSeriesChart(title: 'Leessessies', series: data.readingSessions),
         ],
       ),
     );
@@ -527,32 +451,23 @@ class _RecentSignups extends ConsumerWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        const SectionHeader(
-          title: 'Recente aanmeldingen',
-          icon: Icons.person_outline,
-        ),
-        const SizedBox(height: 12),
+        const AdminSection('Recente aanmeldingen'),
         users.when(
           loading: () => const SkeletonCard(child: SkeletonText(lines: 4)),
-          error: (error, _) => AppCard(
-            radius: AppTheme.radiusMd,
+          error: (error, _) => AdminCard(
             child: Text(
               'Gebruikers konden niet worden geladen.',
-              style: AppTheme.bodyMuted,
+              style: AppTheme.meta,
             ),
           ),
           data: (list) {
             if (list.isEmpty) {
-              return AppCard(
-                radius: AppTheme.radiusMd,
-                child: Text('Nog geen gebruikers.', style: AppTheme.bodyMuted),
+              return AdminCard(
+                child: Text('Nog geen gebruikers.', style: AppTheme.meta),
               );
             }
             final recent = list.take(5).toList();
-            return AppCard(
-              radius: AppTheme.radiusMd,
-              padding: EdgeInsets.zero,
-              clip: true,
+            return AdminCard.rows(
               child: Column(
                 children: [
                   for (final account in recent)
@@ -581,8 +496,7 @@ class _DegradedBanner extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    return AppCard(
-      radius: AppTheme.radiusMd,
+    return AdminCard(
       color: AppTheme.flameTint,
       borderColor: AppTheme.flame.withValues(alpha: 0.35),
       child: Column(

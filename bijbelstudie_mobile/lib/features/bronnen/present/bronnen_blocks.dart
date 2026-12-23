@@ -1,8 +1,11 @@
 import 'package:flutter/material.dart';
 
 import '../../../core/theme/app_theme.dart';
-import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/app_button.dart';
+import '../../../core/ui/pressable.dart';
+import '../../../core/ui/lucide_icon.dart';
 import '../domain/bronnen_models.dart';
+import 'bronnen_parts.dart';
 
 /// Opens the app's Bible reader at a resolved reference.
 typedef OpenBronRef = void Function(BronRef ref);
@@ -19,7 +22,7 @@ class BronSectionView extends StatelessWidget {
     required this.onOpenRef,
     this.fontSize = 17,
     this.expandAll = false,
-    this.padding = const EdgeInsets.fromLTRB(20, 20, 20, 48),
+    this.padding = const EdgeInsets.fromLTRB(20, 20, 20, 44),
     this.previous,
     this.next,
     this.onPrevious,
@@ -43,9 +46,11 @@ class BronSectionView extends StatelessWidget {
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     return ListView(
-      padding: padding,
+      padding:
+          padding +
+          EdgeInsets.only(bottom: MediaQuery.paddingOf(context).bottom),
       children: [
-        Text(section.label, style: AppTheme.displaySmall),
+        Text(section.label, style: AppTheme.h1),
         if (section.title != null) ...[
           const SizedBox(height: 2),
           Text(
@@ -76,15 +81,20 @@ class BronSectionView extends StatelessWidget {
             ),
           },
         if (previous != null || next != null) ...[
-          const SizedBox(height: 28),
           Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Expanded(
                 child: previous == null
                     ? const SizedBox.shrink()
-                    : SiteOutlineButton(
+                    : AppButton(
                         label: previous!.label,
-                        icon: Icons.arrow_back,
+                        kind: AppButtonKind.secondary,
+                        leadingWidget: LucideIcon(
+                          LucideIcons.arrowLeft,
+                          size: 17,
+                          color: AppTheme.ink,
+                        ),
                         onPressed: onPrevious,
                       ),
               ),
@@ -92,9 +102,9 @@ class BronSectionView extends StatelessWidget {
               Expanded(
                 child: next == null
                     ? const SizedBox.shrink()
-                    : SiteButton(
+                    : AppButton(
                         label: next!.label,
-                        trailingIcon: Icons.arrow_forward,
+                        trailing: Icons.arrow_forward_rounded,
                         onPressed: onNext,
                       ),
               ),
@@ -136,8 +146,8 @@ class _Heading extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: const EdgeInsets.only(top: 8, bottom: 12),
-      child: Text(block.text.toUpperCase(), style: AppTheme.groupLabel),
+      padding: const EdgeInsets.only(top: 4, bottom: 14),
+      child: Text(block.text.toUpperCase(), style: AppTheme.eyebrow),
     );
   }
 }
@@ -150,17 +160,18 @@ class _NumberBadge extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      constraints: const BoxConstraints(minWidth: 24),
-      height: 22,
-      padding: const EdgeInsets.symmetric(horizontal: 6),
-      alignment: Alignment.center,
+      constraints: const BoxConstraints(minWidth: 26, minHeight: 22),
+      padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
       decoration: BoxDecoration(
         color: AppTheme.tealTint,
-        borderRadius: BorderRadius.circular(AppTheme.radiusXs),
+        borderRadius: BorderRadius.circular(7),
       ),
       child: Text(
         '$number',
-        style: AppTheme.caption.copyWith(
+        textAlign: TextAlign.center,
+        style: AppTheme.small.copyWith(
+          fontSize: 11.5,
+          height: 18 / 11.5,
           fontWeight: FontWeight.w700,
           color: AppTheme.tealStrong,
           fontFeatures: const [FontFeature.tabularFigures()],
@@ -185,11 +196,8 @@ class _QaBlock extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final question = AppTheme.bodyStrong.copyWith(
-      fontSize: fontSize - 1,
-      height: 1.45,
-    );
-    final answer = AppTheme.readerBody.copyWith(fontSize: fontSize, height: 1.7);
+    final question = AppTheme.h3.copyWith(fontSize: fontSize - 1, height: 1.45);
+    final answer = AppTheme.readerBody.copyWith(fontSize: fontSize);
     return Padding(
       padding: const EdgeInsets.only(bottom: 28),
       child: Column(
@@ -212,7 +220,11 @@ class _QaBlock extends StatelessWidget {
           _textWithBreaks(block.answer, answer),
           if (block.refs.isNotEmpty) ...[
             const SizedBox(height: 12),
-            BronRefList(refs: block.refs, expandAll: expandAll, onOpenRef: onOpenRef),
+            BronRefList(
+              refs: block.refs,
+              expandAll: expandAll,
+              onOpenRef: onOpenRef,
+            ),
           ],
         ],
       ),
@@ -235,7 +247,7 @@ class _ParagraphBlock extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final style = AppTheme.readerBody.copyWith(fontSize: fontSize, height: 1.7);
+    final style = AppTheme.readerBody.copyWith(fontSize: fontSize);
     return Padding(
       padding: const EdgeInsets.only(bottom: 22),
       child: Column(
@@ -246,7 +258,7 @@ class _ParagraphBlock extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Padding(
-                  padding: const EdgeInsets.only(top: 3),
+                  padding: const EdgeInsets.only(top: 4),
                   child: _NumberBadge(block.number!),
                 ),
                 const SizedBox(width: 10),
@@ -257,7 +269,11 @@ class _ParagraphBlock extends StatelessWidget {
             _textWithBreaks(block.text, style),
           if (block.refs.isNotEmpty) ...[
             const SizedBox(height: 12),
-            BronRefList(refs: block.refs, expandAll: expandAll, onOpenRef: onOpenRef),
+            BronRefList(
+              refs: block.refs,
+              expandAll: expandAll,
+              onOpenRef: onOpenRef,
+            ),
           ],
         ],
       ),
@@ -303,7 +319,9 @@ class _BronRefListState extends State<BronRefList> {
   void _tap(int i) {
     final r = widget.refs[i];
     if (r.hasText) {
-      setState(() => _toggled.contains(i) ? _toggled.remove(i) : _toggled.add(i));
+      setState(
+        () => _toggled.contains(i) ? _toggled.remove(i) : _toggled.add(i),
+      );
     } else if (r.isResolved) {
       widget.onOpenRef(r);
     }
@@ -331,20 +349,33 @@ class _BronRefListState extends State<BronRefList> {
                       onTap: () => _tap(i),
                     )
                   : Padding(
-                      padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 5),
-                      child: Text(widget.refs[i].label, style: AppTheme.caption),
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 4,
+                        vertical: 6.5,
+                      ),
+                      child: Text(widget.refs[i].label, style: AppTheme.meta),
                     ),
           ],
         ),
         for (final i in open)
-          _RefText(ref: widget.refs[i], onOpen: () => widget.onOpenRef(widget.refs[i])),
+          BronRise(
+            key: ValueKey(i),
+            child: _RefText(
+              ref: widget.refs[i],
+              onOpen: () => widget.onOpenRef(widget.refs[i]),
+            ),
+          ),
       ],
     );
   }
 }
 
 class _RefChip extends StatelessWidget {
-  const _RefChip({required this.label, required this.active, required this.onTap});
+  const _RefChip({
+    required this.label,
+    required this.active,
+    required this.onTap,
+  });
 
   final String label;
   final bool active;
@@ -352,21 +383,26 @@ class _RefChip extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final scheme = Theme.of(context).colorScheme;
-    return Material(
-      color: active ? AppTheme.tealTint : scheme.surface,
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(AppTheme.radiusPill),
-        side: BorderSide(color: active ? AppTheme.teal : scheme.outline),
-      ),
-      child: InkWell(
-        onTap: onTap,
-        borderRadius: BorderRadius.circular(AppTheme.radiusPill),
-        child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
+    return Semantics(
+      button: true,
+      selected: active,
+      child: GestureDetector(
+        behavior: HitTestBehavior.opaque,
+        onTap: AppHaptics.select(onTap),
+        child: Container(
+          constraints: const BoxConstraints(minHeight: 32),
+          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+          decoration: BoxDecoration(
+            color: active ? AppTheme.tealTint : AppTheme.surface,
+            borderRadius: BorderRadius.circular(AppTheme.radiusPill),
+            border: Border.all(
+              color: active ? AppTheme.lightTeal : AppTheme.rule,
+            ),
+          ),
           child: Text(
             label,
-            style: AppTheme.caption.copyWith(
+            style: AppTheme.meta.copyWith(
+              height: 18 / 13,
               fontWeight: FontWeight.w600,
               color: active ? AppTheme.tealStrong : AppTheme.inkSoft,
             ),
@@ -388,20 +424,30 @@ class _RefText extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final body = AppTheme.readerBody.copyWith(fontSize: 15, height: 1.65);
-    final number = AppTheme.verseNumber.copyWith(fontSize: 10, color: AppTheme.teal);
+    final number = AppTheme.verseNumber.copyWith(
+      height: 1.2,
+      fontWeight: FontWeight.w700,
+      color: AppTheme.tealStrong,
+    );
     return Container(
       width: double.infinity,
       margin: const EdgeInsets.only(top: 10),
-      padding: const EdgeInsets.fromLTRB(14, 10, 12, 4),
+      padding: const EdgeInsets.fromLTRB(14, 10, 12, 8),
       decoration: BoxDecoration(
-        color: AppTheme.paperSunken,
-        borderRadius: BorderRadius.circular(AppTheme.radiusSm),
-        border: Border(left: BorderSide(color: AppTheme.teal, width: 3)),
+        color: AppTheme.sunken,
+        borderRadius: const BorderRadius.horizontal(right: Radius.circular(12)),
+        border: Border(left: BorderSide(color: AppTheme.lightTeal, width: 3)),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(ref.label, style: AppTheme.caption.copyWith(fontWeight: FontWeight.w700)),
+          Text(
+            ref.label,
+            style: AppTheme.meta.copyWith(
+              fontWeight: FontWeight.w700,
+              color: AppTheme.ink,
+            ),
+          ),
           const SizedBox(height: 4),
           Text.rich(
             TextSpan(
@@ -410,7 +456,7 @@ class _RefText extends StatelessWidget {
                   WidgetSpan(
                     alignment: PlaceholderAlignment.top,
                     child: Padding(
-                      padding: const EdgeInsets.only(right: 2),
+                      padding: const EdgeInsets.only(right: 3),
                       child: Text('${v.n}', style: number),
                     ),
                   ),
@@ -420,17 +466,16 @@ class _RefText extends StatelessWidget {
             ),
             style: body,
           ),
-          Align(
-            alignment: Alignment.centerLeft,
-            child: TextButton(
-              onPressed: onOpen,
-              style: TextButton.styleFrom(
-                padding: const EdgeInsets.symmetric(vertical: 4),
-                minimumSize: const Size(0, 36),
-                foregroundColor: AppTheme.teal,
-                textStyle: AppTheme.caption.copyWith(fontWeight: FontWeight.w600),
+          Semantics(
+            link: true,
+            child: GestureDetector(
+              behavior: HitTestBehavior.opaque,
+              onTap: AppHaptics.tap(onOpen),
+              child: Container(
+                constraints: const BoxConstraints(minHeight: 36),
+                alignment: Alignment.centerLeft,
+                child: Text('${ref.chapterLabel} lezen', style: AppTheme.link),
               ),
-              child: Text('${ref.chapterLabel} lezen'),
             ),
           ),
         ],

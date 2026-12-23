@@ -2,7 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/theme/app_theme.dart';
-import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/app_button.dart';
+import '../../../core/ui/lucide_icon.dart';
 import '../data/admin_repository.dart';
 import '../domain/admin_entities.dart';
 import 'admin_common.dart';
@@ -29,68 +30,87 @@ class AdminAccountRow extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    return RuleListTile(
+    return AdminPersonRow(
+      initial: account.initial,
+      name: account.displayName,
+      line: account.email,
+      avatarSize: 38,
       showRule: showRule,
       onTap: () => showAdminUserSheet(context, account),
-      child: Row(
-        children: [
-          Container(
-            width: 34,
-            height: 34,
-            alignment: Alignment.center,
-            decoration: BoxDecoration(
-              color: AppTheme.teal.withValues(alpha: 0.10),
-              shape: BoxShape.circle,
-            ),
-            child: Text(
-              account.initial,
-              style: AppTheme.bodyStrong.copyWith(color: AppTheme.teal),
-            ),
-          ),
-          const SizedBox(width: 12),
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Row(
-                  children: [
-                    Flexible(
-                      child: Text(
-                        account.displayName,
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: AppTheme.bodyStrong,
-                      ),
+      trailing: [
+        if (account.hasBillingIssue || account.needsReconcile)
+          LucideIcon(LucideIcons.circleAlert, size: 16, color: AppTheme.flame),
+        if (account.isAdmin) const AdminTag('Beheerder', tone: AdminTone.teal),
+        if (account.isPro) const AdminTag('Pro', tone: AdminTone.pro),
+        if (trailing != null) Text(trailing!, style: AppTheme.small),
+        LucideIcon(LucideIcons.chevronRight, size: 17, color: AppTheme.inkFaint),
+      ],
+    );
+  }
+}
+
+/// A person on one line: circle, name, what is known, and what follows.
+class AdminPersonRow extends StatelessWidget {
+  const AdminPersonRow({
+    super.key,
+    required this.initial,
+    required this.name,
+    required this.line,
+    required this.onTap,
+    this.trailing = const [],
+    this.avatarSize = 36,
+    this.showRule = true,
+  });
+
+  final String initial;
+  final String name;
+  final String line;
+  final VoidCallback onTap;
+  final List<Widget> trailing;
+  final double avatarSize;
+  final bool showRule;
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    return InkWell(
+      onTap: onTap,
+      child: Container(
+        padding: const EdgeInsets.symmetric(vertical: 11),
+        decoration: showRule
+            ? BoxDecoration(
+                border: Border(bottom: BorderSide(color: AppTheme.rule)),
+              )
+            : null,
+        child: Row(
+          children: [
+            AdminAvatar(initial, size: avatarSize),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    name,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: AppTheme.body.copyWith(
+                      color: AppTheme.ink,
+                      fontWeight: FontWeight.w700,
                     ),
-                    if (account.isPro) ...[
-                      const SizedBox(width: 6),
-                      SiteBadge.vermilion('PRO'),
-                    ],
-                    if (account.isAdmin) ...[
-                      const SizedBox(width: 6),
-                      SiteBadge.teal('ADMIN'),
-                    ],
-                  ],
-                ),
-                const SizedBox(height: 2),
-                Text(
-                  account.email,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: AppTheme.caption,
-                ),
-              ],
+                  ),
+                  Text(
+                    line,
+                    maxLines: 2,
+                    overflow: TextOverflow.ellipsis,
+                    style: AppTheme.small,
+                  ),
+                ],
+              ),
             ),
-          ),
-          if (trailing != null) ...[
-            const SizedBox(width: 10),
-            Text(trailing!, style: AppTheme.caption),
+            for (final item in trailing) ...[const SizedBox(width: 6), item],
           ],
-          if (account.hasBillingIssue || account.needsReconcile) ...[
-            const SizedBox(width: 8),
-            Icon(Icons.warning_amber_outlined, size: 15, color: AppTheme.flame),
-          ],
-        ],
+        ),
       ),
     );
   }
@@ -102,8 +122,11 @@ Future<void> showAdminUserSheet(BuildContext context, AdminAccount account) {
   return showModalBottomSheet<void>(
     context: context,
     isScrollControlled: true,
-    showDragHandle: true,
+    useRootNavigator: true,
     backgroundColor: Theme.of(context).colorScheme.surface,
+    shape: const RoundedRectangleBorder(
+      borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
+    ),
     builder: (context) => _AdminUserSheet(account: account),
   );
 }
@@ -286,27 +309,24 @@ class _AdminUserSheetState extends ConsumerState<_AdminUserSheet> {
           maxHeight: MediaQuery.of(context).size.height * 0.85,
         ),
         child: SingleChildScrollView(
-          padding: const EdgeInsets.fromLTRB(20, 4, 20, 24),
+          padding: const EdgeInsets.fromLTRB(20, 12, 20, 24),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
+              Center(
+                child: Container(
+                  width: 38,
+                  height: 5,
+                  margin: const EdgeInsets.only(bottom: 14),
+                  decoration: BoxDecoration(
+                    color: AppTheme.ruleStrong,
+                    borderRadius: BorderRadius.circular(9),
+                  ),
+                ),
+              ),
               Row(
                 children: [
-                  Container(
-                    width: 44,
-                    height: 44,
-                    alignment: Alignment.center,
-                    decoration: BoxDecoration(
-                      color: AppTheme.teal.withValues(alpha: 0.10),
-                      shape: BoxShape.circle,
-                    ),
-                    child: Text(
-                      account.initial,
-                      style: AppTheme.displayBase.copyWith(
-                        color: AppTheme.teal,
-                      ),
-                    ),
-                  ),
+                  AdminAvatar(account.initial, size: 52),
                   const SizedBox(width: 12),
                   Expanded(
                     child: Column(
@@ -314,13 +334,13 @@ class _AdminUserSheetState extends ConsumerState<_AdminUserSheet> {
                       children: [
                         Text(
                           account.displayName,
-                          style: AppTheme.displayBase,
+                          style: AppTheme.h2,
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                         ),
                         Text(
                           account.email,
-                          style: AppTheme.caption,
+                          style: AppTheme.meta,
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                         ),
@@ -334,18 +354,17 @@ class _AdminUserSheetState extends ConsumerState<_AdminUserSheet> {
                 spacing: 6,
                 runSpacing: 6,
                 children: [
-                  if (account.isPro) SiteBadge.vermilion('Pro'),
-                  if (account.isAdmin) SiteBadge.teal('Beheerder'),
+                  if (account.isPro) const AdminTag('Pro', tone: AdminTone.pro),
+                  if (account.isAdmin)
+                    const AdminTag('Beheerder', tone: AdminTone.teal),
                   if (account.compedProUntil != null)
-                    SiteBadge.neutral(
-                      'Cadeau tot ${adminDate(account.compedProUntil)}',
-                    )
+                    AdminTag('Cadeau tot ${adminDate(account.compedProUntil)}')
                   else if (account.hasPermanentComp)
-                    SiteBadge.neutral('Pro voor altijd')
+                    const AdminTag('Pro voor altijd')
                   else if (account.isComped)
-                    SiteBadge.neutral('Gratis toegekend'),
+                    const AdminTag('Gratis toegekend'),
                   if (account.storePremium)
-                    SiteBadge.neutral(
+                    AdminTag(
                       account.storePremiumPlatform == 'apple'
                           ? 'App Store'
                           : account.storePremiumPlatform == 'google'
@@ -353,17 +372,14 @@ class _AdminUserSheetState extends ConsumerState<_AdminUserSheet> {
                           : 'Store',
                     ),
                   if (account.hasBillingIssue)
-                    SiteBadge.vermilion('Betaalprobleem'),
+                    const AdminTag('Betaalprobleem', tone: AdminTone.bad),
                   if (account.needsReconcile)
-                    SiteBadge.vermilion('Betaald zonder Pro'),
-                  if (account.cancelAtPeriodEnd)
-                    SiteBadge.neutral('Zegt op'),
+                    const AdminTag('Betaald zonder Pro', tone: AdminTone.bad),
+                  if (account.cancelAtPeriodEnd) const AdminTag('Zegt op'),
                 ],
               ),
-              const SizedBox(height: 18),
-              AppCard(
-                radius: AppTheme.radiusMd,
-                padding: const EdgeInsets.fromLTRB(16, 4, 16, 4),
+              const SizedBox(height: 12),
+              AdminCard.rows(
                 child: Column(
                   children: [
                     AdminStatRow(
@@ -442,7 +458,7 @@ class _AdminUserSheetState extends ConsumerState<_AdminUserSheet> {
                 ),
               ),
               const SizedBox(height: 18),
-              Text('Beheer', style: AppTheme.bodyStrong),
+              Text('Beheer', style: AppTheme.h3),
               const SizedBox(height: 4),
               Text(
                 'Pro handmatig aanzetten is een gratis toekenning; de eerste '
@@ -460,7 +476,8 @@ class _AdminUserSheetState extends ConsumerState<_AdminUserSheet> {
                   style: AppTheme.caption,
                 ),
                 value: account.subscribed,
-                activeColor: AppTheme.teal,
+                activeThumbColor: Colors.white,
+                activeTrackColor: AppTheme.teal,
                 onChanged: _busy
                     ? null
                     : (value) => _run(
@@ -481,7 +498,8 @@ class _AdminUserSheetState extends ConsumerState<_AdminUserSheet> {
                   style: AppTheme.caption,
                 ),
                 value: account.isAdmin,
-                activeColor: AppTheme.teal,
+                activeThumbColor: Colors.white,
+                activeTrackColor: AppTheme.teal,
                 onChanged: _busy
                     ? null
                     : (value) => _run(
@@ -509,20 +527,20 @@ class _AdminUserSheetState extends ConsumerState<_AdminUserSheet> {
                 // A month on top of a permanent grant would put an end date
                 // on Pro that is meant to last, so it is not offered then.
                 if (!account.hasPermanentComp)
-                  SiteOutlineButton(
+                  AppButton(
+                    kind: AppButtonKind.secondary,
                     label: account.compedProUntil == null
                         ? '1 maand Pro cadeau'
                         : '1 maand Pro opnieuw geven',
-                    icon: Icons.card_giftcard_outlined,
                     onPressed: _busy ? null : _confirmGift,
                   ),
                 if (!account.hasPermanentComp) ...[
                   const SizedBox(height: 10),
-                  SiteOutlineButton(
+                  AppButton(
+                    kind: AppButtonKind.secondary,
                     label: account.compedProUntil == null
                         ? 'Pro voor altijd'
                         : 'Maak Pro voor altijd',
-                    icon: Icons.all_inclusive,
                     onPressed: _busy ? null : _confirmForever,
                   ),
                 ] else
@@ -533,10 +551,16 @@ class _AdminUserSheetState extends ConsumerState<_AdminUserSheet> {
                   ),
               ],
               const SizedBox(height: 14),
-              SiteOutlineButton(
+              AppButton(
+                    kind: AppButtonKind.danger,
                 label: 'Account verwijderen',
-                icon: Icons.delete_outline,
                 onPressed: _busy ? null : _confirmDelete,
+              ),
+              const SizedBox(height: 10),
+              AppButton(
+                kind: AppButtonKind.secondary,
+                label: 'Sluiten',
+                onPressed: () => Navigator.of(context).pop(),
               ),
               if (_busy) ...[
                 const SizedBox(height: 14),

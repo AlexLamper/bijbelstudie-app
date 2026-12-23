@@ -4,9 +4,13 @@ import 'package:go_router/go_router.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/app_button.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/page_header.dart';
 import '../../../core/ui/skeleton.dart';
+import '../../learn/present/path_art/path_art_view.dart';
 import '../domain/bronnen_models.dart';
+import 'bronnen_parts.dart';
 import 'bronnen_providers.dart';
 import 'bronnen_toc.dart';
 
@@ -28,72 +32,89 @@ class BronWorkScreen extends ConsumerWidget {
     final position = ref.watch(bronPositionProvider(slug)).value;
 
     return Scaffold(
-      backgroundColor: Theme.of(context).scaffoldBackgroundColor,
-      appBar: AppBar(title: Text(work.value?.shortTitle ?? 'Bronnen')),
-      body: work.when(
-        loading: () => const SkeletonList(rows: 6),
-        error: (error, _) => AppEmptyState(
-          icon: Icons.wifi_off_outlined,
-          title: 'Tekst niet geladen',
-          description: '$error'.replaceFirst('Exception: ', ''),
-          action: SiteButton(
-            label: 'Opnieuw proberen',
-            expand: false,
-            onPressed: () => ref.invalidate(bronWorkProvider(slug)),
+      backgroundColor: AppTheme.canvas,
+      body: Column(
+        children: [
+          PageHeader(
+            title: work.value?.shortTitle ?? 'Bibliotheek',
+            topInset: MediaQuery.paddingOf(context).top,
+            onBack: () => context.canPop() ? context.pop() : context.go('/bronnen'),
           ),
-        ),
-        data: (work) {
-          final resume = position == null ? null : work.section(position);
-          final heads = [for (final s in work.sections) s.head];
-          return ListView(
-            padding: const EdgeInsets.fromLTRB(20, 16, 20, 48),
-            children: [
-              Text(work.title, style: AppTheme.displayMedium),
-              if (work.byline.isNotEmpty) ...[
-                const SizedBox(height: 4),
-                Text(work.byline, style: AppTheme.bodyMuted),
-              ],
-              const SizedBox(height: 4),
-              Text(
-                work.countLabel,
-                style: AppTheme.caption.copyWith(
-                  fontWeight: FontWeight.w600,
-                  color: AppTheme.tealStrong,
+          Expanded(
+            child: work.when(
+              loading: () => const SkeletonList(rows: 6),
+              error: (error, _) => AppEmptyState(
+                icon: Icons.wifi_off_outlined,
+                title: 'Tekst niet geladen',
+                description: '$error'.replaceFirst('Exception: ', ''),
+                action: AppButton(
+                  label: 'Opnieuw proberen',
+                  expand: false,
+                  onPressed: () => ref.invalidate(bronWorkProvider(slug)),
                 ),
               ),
-              if (work.description.isNotEmpty) ...[
-                const SizedBox(height: 14),
-                Text(work.description, style: AppTheme.bodyLead),
-              ],
-              const SizedBox(height: 20),
-              if (resume != null) ...[
-                SiteButton(
-                  label: 'Verder lezen: ${resume.label}',
-                  onPressed: () => _openSection(context, resume.id),
-                ),
-                const SizedBox(height: 10),
-                SiteOutlineButton(
-                  label: 'Begin met lezen',
-                  onPressed: () => _openSection(context, work.sections.first.id),
-                ),
-              ] else
-                SiteButton(
-                  label: 'Begin met lezen',
-                  onPressed: () => _openSection(context, work.sections.first.id),
-                ),
-              const SizedBox(height: 28),
-              const Eyebrow('Inhoud'),
-              const SizedBox(height: 10),
-              BronToc(
-                sections: heads,
-                currentId: resume?.id,
-                onOpen: (id) => _openSection(context, id),
-              ),
-              const SizedBox(height: 28),
-              _AboutText(work: work),
-            ],
-          );
-        },
+              data: (work) {
+                final resume = position == null ? null : work.section(position);
+                final heads = [for (final s in work.sections) s.head];
+                void start() => _openSection(context, work.sections.first.id);
+                return ListView(
+                  padding: EdgeInsets.fromLTRB(
+                    20,
+                    8,
+                    20,
+                    44 + MediaQuery.paddingOf(context).bottom,
+                  ),
+                  children: [
+                    Center(child: ArtPicture(artForWork(work.slug), size: 176)),
+                    const SizedBox(height: 8),
+                    Semantics(
+                      header: true,
+                      child: Text(work.title, textAlign: TextAlign.center, style: AppTheme.h1),
+                    ),
+                    if (work.byline.isNotEmpty) ...[
+                      const SizedBox(height: 4),
+                      Text(work.byline, textAlign: TextAlign.center, style: AppTheme.meta),
+                    ],
+                    const SizedBox(height: 2),
+                    Text(
+                      work.countLabel,
+                      textAlign: TextAlign.center,
+                      style: AppTheme.meta.copyWith(fontWeight: FontWeight.w600),
+                    ),
+                    if (work.description.isNotEmpty) ...[
+                      const SizedBox(height: 12),
+                      Text(work.description, style: AppTheme.body),
+                    ],
+                    const SizedBox(height: 18),
+                    if (resume != null) ...[
+                      AppButton(
+                        label: 'Verder lezen: ${resume.label}',
+                        onPressed: () => _openSection(context, resume.id),
+                      ),
+                      const SizedBox(height: 8),
+                      AppButton(
+                        label: 'Begin met lezen',
+                        kind: AppButtonKind.secondary,
+                        onPressed: start,
+                      ),
+                    ] else
+                      AppButton(label: 'Begin met lezen', onPressed: start),
+                    const SizedBox(height: 24),
+                    Semantics(header: true, child: Text('Inhoud', style: AppTheme.h2)),
+                    const SizedBox(height: 12),
+                    BronToc(
+                      sections: heads,
+                      currentId: resume?.id,
+                      onOpen: (id) => _openSection(context, id),
+                    ),
+                    const SizedBox(height: 24),
+                    _AboutText(work: work),
+                  ],
+                );
+              },
+            ),
+          ),
+        ],
       ),
     );
   }
@@ -114,45 +135,43 @@ class _AboutText extends StatelessWidget {
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     final hasUrl = work.source.url.isNotEmpty;
-    return AppCard(
-      radius: AppTheme.radiusMd,
-      padding: const EdgeInsets.all(16),
-      color: AppTheme.paperSunken,
+    final small = AppTheme.small.copyWith(height: 1.55);
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 16),
+      decoration: BoxDecoration(
+        color: AppTheme.sunken,
+        borderRadius: BorderRadius.circular(AppTheme.radiusLg),
+        border: Border.all(color: AppTheme.rule),
+      ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Eyebrow('Over deze tekst'),
-          const SizedBox(height: 8),
+          Text('Over deze tekst', style: AppTheme.h3),
           if (work.rights.isNotEmpty) ...[
-            Text(work.rights, style: AppTheme.caption),
-            const SizedBox(height: 8),
+            const SizedBox(height: 6),
+            Text(work.rights, style: small),
           ],
           if (work.source.name.isNotEmpty)
-            InkWell(
-              onTap: hasUrl ? _openSource : null,
-              child: Padding(
-                padding: const EdgeInsets.symmetric(vertical: 4),
-                child: Row(
-                  children: [
-                    Flexible(
-                      child: Text(
-                        'Bron: ${work.source.name}',
-                        style: AppTheme.caption.copyWith(
-                          fontWeight: FontWeight.w600,
-                          color: hasUrl ? AppTheme.teal : AppTheme.inkMuted,
-                        ),
-                      ),
+            Semantics(
+              link: hasUrl,
+              child: GestureDetector(
+                behavior: HitTestBehavior.opaque,
+                onTap: hasUrl ? _openSource : null,
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(vertical: 8),
+                  child: Text(
+                    'Bron: ${work.source.name}',
+                    style: small.copyWith(
+                      fontWeight: FontWeight.w600,
+                      color: hasUrl ? AppTheme.tealStrong : AppTheme.inkMuted,
                     ),
-                    if (hasUrl) ...[
-                      const SizedBox(width: 4),
-                      Icon(Icons.open_in_new, size: 13, color: AppTheme.teal),
-                    ],
-                  ],
+                  ),
                 ),
               ),
-            ),
-          const SizedBox(height: 4),
-          Text('Schriftteksten uit de Statenvertaling.', style: AppTheme.caption),
+            )
+          else
+            const SizedBox(height: 8),
+          Text('Schriftteksten uit de Statenvertaling.', style: AppTheme.small),
         ],
       ),
     );

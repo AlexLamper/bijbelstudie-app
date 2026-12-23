@@ -2,18 +2,16 @@ import 'package:flutter/material.dart';
 
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/lucide_icon.dart';
+import '../../../core/ui/press_down.dart';
+import '../../bible/present/reader_kit.dart';
 import '../domain/bronnen_models.dart';
 
 /// The table of contents of a work: a compact grid of numbers when every
 /// section is numbered and there are many (52 zondagen), otherwise a list with
 /// the section titles (the three algemene belijdenissen, the formulieren).
 class BronToc extends StatelessWidget {
-  const BronToc({
-    super.key,
-    required this.sections,
-    required this.onOpen,
-    this.currentId,
-  });
+  const BronToc({super.key, required this.sections, required this.onOpen, this.currentId});
 
   final List<BronSectionHead> sections;
   final ValueChanged<String> onOpen;
@@ -40,21 +38,24 @@ class BronToc extends StatelessWidget {
                     children: [
                       Text(
                         s.label,
-                        style: AppTheme.bodyStrong.copyWith(
-                          color: s.id == currentId ? AppTheme.teal : AppTheme.ink,
+                        style: AppTheme.body.copyWith(
+                          fontWeight: FontWeight.w600,
+                          height: 1.4,
+                          color: s.id == currentId ? AppTheme.tealStrong : AppTheme.ink,
                         ),
                       ),
                       if (s.title != null)
                         Text(
                           s.title!,
-                          style: AppTheme.caption,
+                          style: AppTheme.small,
                           maxLines: 2,
                           overflow: TextOverflow.ellipsis,
                         ),
                     ],
                   ),
                 ),
-                Icon(Icons.chevron_right, size: 18, color: AppTheme.inkFaint),
+                const SizedBox(width: 8),
+                LucideIcon(LucideIcons.chevronRight, size: 18, color: AppTheme.inkFaint),
               ],
             ),
           ),
@@ -71,6 +72,7 @@ class BronToc extends StatelessWidget {
         final cell = (constraints.maxWidth - gap * (perRow - 1)) / perRow;
         return Wrap(
           spacing: gap,
+          // Each cell brings the 3 points of its own edge.
           runSpacing: gap,
           children: [
             for (final s in sections)
@@ -105,30 +107,36 @@ class _NumberCell extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final scheme = Theme.of(context).colorScheme;
+    final radius = BorderRadius.circular(AppTheme.radiusMd);
+    final line = current ? AppTheme.lightTeal : AppTheme.rule;
     return Semantics(
       button: true,
+      selected: current,
       label: label,
       excludeSemantics: true,
-      child: Material(
-        color: current ? AppTheme.tealTint : scheme.surface,
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(AppTheme.radiusSm),
-          side: BorderSide(color: current ? AppTheme.teal : scheme.outline),
-        ),
-        child: InkWell(
-          onTap: onTap,
-          borderRadius: BorderRadius.circular(AppTheme.radiusSm),
-          child: SizedBox(
-            width: size,
-            height: 44,
-            child: Center(
-              child: Text(
-                '$number',
-                style: AppTheme.bodyStrong.copyWith(
-                  color: current ? AppTheme.teal : AppTheme.ink,
-                  fontFeatures: const [FontFeature.tabularFigures()],
-                ),
+      onTap: onTap,
+      child: SizedBox(
+        width: size,
+        child: PressDown(
+          depth: 3,
+          pressedScale: 1,
+          radius: radius,
+          edge: line,
+          onTap: AppHaptics.tap(onTap),
+          child: Container(
+            constraints: const BoxConstraints(minHeight: 44),
+            alignment: Alignment.center,
+            decoration: BoxDecoration(
+              color: current ? AppTheme.tealTint : AppTheme.surface,
+              borderRadius: radius,
+              border: Border.all(color: line),
+            ),
+            child: Text(
+              '$number',
+              style: AppTheme.body.copyWith(
+                fontWeight: FontWeight.w700,
+                color: current ? AppTheme.tealStrong : AppTheme.ink,
+                fontFeatures: const [FontFeature.tabularFigures()],
               ),
             ),
           ),
@@ -138,51 +146,36 @@ class _NumberCell extends StatelessWidget {
   }
 }
 
-/// The contents as a bottom sheet, from the reader's app bar.
+/// The contents as a bottom sheet, from the reader's header.
 Future<String?> showBronTocSheet(
   BuildContext context, {
   required String title,
   required List<BronSectionHead> sections,
   String? currentId,
 }) {
-  return showModalBottomSheet<String>(
+  return showReaderSheet<String>(
     context: context,
-    isScrollControlled: true,
-    useSafeArea: true,
-    backgroundColor: Theme.of(context).cardColor,
-    shape: const RoundedRectangleBorder(
-      borderRadius: BorderRadius.vertical(top: Radius.circular(AppTheme.radiusLg)),
-    ),
-    builder: (sheetContext) => DraggableScrollableSheet(
-      expand: false,
-      initialChildSize: 0.7,
-      minChildSize: 0.4,
-      maxChildSize: 0.92,
-      builder: (_, controller) => ListView(
-        controller: controller,
-        padding: EdgeInsets.fromLTRB(
-          20,
-          8,
-          20,
-          24 + MediaQuery.paddingOf(sheetContext).bottom,
-        ),
+    builder: (sheetContext) => ConstrainedBox(
+      constraints: BoxConstraints(maxHeight: MediaQuery.sizeOf(sheetContext).height * .86),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Row(
-            children: [
-              Expanded(child: Eyebrow('Inhoud · $title')),
-              IconButton(
-                onPressed: () => Navigator.of(sheetContext).pop(),
-                icon: const Icon(Icons.close, size: 20),
-                tooltip: 'Sluiten',
-                color: AppTheme.inkMuted,
+          ReaderSheetHeader(title: 'Inhoud \u00b7 $title'),
+          Flexible(
+            child: SingleChildScrollView(
+              padding: EdgeInsets.fromLTRB(
+                20,
+                6,
+                20,
+                24 + MediaQuery.paddingOf(sheetContext).bottom,
               ),
-            ],
-          ),
-          const SizedBox(height: 8),
-          BronToc(
-            sections: sections,
-            currentId: currentId,
-            onOpen: (id) => Navigator.of(sheetContext).pop(id),
+              child: BronToc(
+                sections: sections,
+                currentId: currentId,
+                onOpen: (id) => Navigator.of(sheetContext).pop(id),
+              ),
+            ),
           ),
         ],
       ),

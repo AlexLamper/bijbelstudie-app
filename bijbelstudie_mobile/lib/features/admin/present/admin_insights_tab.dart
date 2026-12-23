@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/theme/app_theme.dart';
-import '../../../core/ui/app_widgets.dart';
 import '../../../core/ui/skeleton.dart';
 import '../domain/admin_entities.dart';
 import 'admin_common.dart';
@@ -33,13 +32,13 @@ class _AdminInsightsTabState extends ConsumerState<AdminInsightsTab> {
         await ref.read(adminInsightsProvider(_days).future);
       },
       child: ListView(
-        padding: const EdgeInsets.fromLTRB(16, 16, 16, 40),
+        padding: const EdgeInsets.fromLTRB(20, 16, 20, 24),
         children: [
           _RangePicker(
             days: _days,
             onChanged: (value) => setState(() => _days = value),
           ),
-          const SizedBox(height: 16),
+          const SizedBox(height: 14),
           ...insights.when(
             loading: () => const [
               SkeletonCard(height: 120, child: SkeletonText(lines: 3)),
@@ -62,103 +61,43 @@ class _AdminInsightsTabState extends ConsumerState<AdminInsightsTab> {
   }
 
   List<Widget> _sections(AdminInsights data) {
+    final study = data.study;
     return [
-      const SectionHeader(eyebrow: 'Bereik', title: 'Verkeer'),
-      const SizedBox(height: 10),
-      Row(
-        children: [
-          Expanded(
-            child: AdminMetricTile(
-              label: 'Unieke bezoekers',
-              value: adminNumber(data.traffic.uniqueVisitors),
-              icon: Icons.groups_outlined,
-            ),
+      AdminMetricGrid(
+        tiles: [
+          AdminMetricTile(
+            label: 'Unieke bezoekers',
+            value: adminNumber(data.traffic.uniqueVisitors),
           ),
-          const SizedBox(width: 12),
-          Expanded(
-            child: AdminMetricTile(
-              label: 'Paginaweergaven',
-              value: adminNumber(data.traffic.totalViews),
-              icon: Icons.visibility_outlined,
-            ),
+          AdminMetricTile(
+            label: 'Paginaweergaven',
+            value: adminNumber(data.traffic.totalViews),
           ),
-        ],
-      ),
-      const SizedBox(height: 12),
-      Row(
-        children: [
-          Expanded(
-            child: AdminMetricTile(
-              label: 'Ingelogd',
-              value: adminNumber(data.traffic.loggedInViews),
-              icon: Icons.person_outline,
-            ),
+          AdminMetricTile(
+            label: 'Ingelogd',
+            value: adminNumber(data.traffic.loggedInViews),
           ),
-          const SizedBox(width: 12),
-          Expanded(
-            child: AdminMetricTile(
-              label: 'Uitgelogd',
-              value: adminNumber(data.traffic.loggedOutViews),
-              icon: Icons.person_off_outlined,
-              tint: AppTheme.inkMuted,
-            ),
+          AdminMetricTile(
+            label: 'Uitgelogd',
+            value: adminNumber(data.traffic.loggedOutViews),
           ),
         ],
       ),
 
-      const SizedBox(height: 22),
-      const SectionHeader(eyebrow: 'Verloop', title: 'Per dag'),
-      const SizedBox(height: 10),
-      AdminSeriesChart(
-        title: 'Aanmeldingen',
-        series: data.signups,
-        icon: Icons.person_add_alt,
-      ),
-      const SizedBox(height: 12),
-      AdminSeriesChart(
-        title: 'Paginaweergaven',
-        series: data.pageViews,
-        icon: Icons.visibility_outlined,
-      ),
-      const SizedBox(height: 12),
-      AdminSeriesChart(
-        title: 'Leessessies',
-        series: data.readingSessions,
-        icon: Icons.menu_book_outlined,
-      ),
-      const SizedBox(height: 12),
-      AdminSeriesChart(
-        title: 'Notities',
-        series: data.notes,
-        icon: Icons.edit_note_outlined,
-      ),
-      const SizedBox(height: 12),
-      AdminSeriesChart(
-        title: 'Lessen afgerond',
-        series: data.lessonsCompleted,
-        icon: Icons.task_alt,
-      ),
-      const SizedBox(height: 12),
-      AdminSeriesChart(
-        title: 'Nieuwe abonnees',
-        series: data.newSubscribers,
-        icon: Icons.workspace_premium_outlined,
-      ),
-      const SizedBox(height: 12),
-      AdminSeriesChart(
-        title: 'Opzeggingen',
-        series: data.cancellations,
-        icon: Icons.trending_down,
-        tint: AppTheme.inkMuted,
-      ),
+      const AdminSection('Per dag'),
+      AdminSeriesChart(title: 'Aanmeldingen', series: data.signups),
+      AdminSeriesChart(title: 'Paginaweergaven', series: data.pageViews),
+      AdminSeriesChart(title: 'Leessessies', series: data.readingSessions),
+      AdminSeriesChart(title: 'Notities', series: data.notes),
+      AdminSeriesChart(title: 'Lessen afgerond', series: data.lessonsCompleted),
+      AdminSeriesChart(title: 'Nieuwe abonnees', series: data.newSubscribers),
+      AdminSeriesChart(title: 'Opzeggingen', series: data.cancellations),
 
-      const SizedBox(height: 22),
-      const SectionHeader(eyebrow: 'Populair', title: 'Meest bekeken'),
-      const SizedBox(height: 10),
+      const AdminSection('Meest bekeken'),
       if (data.topPages.isEmpty)
         const _EmptyCard(text: 'Nog geen paginaweergaven in deze periode.')
       else
-        AppCard(
+        AdminCard.rows(
           child: Column(
             children: [
               for (var i = 0; i < data.topPages.length; i++)
@@ -173,13 +112,11 @@ class _AdminInsightsTabState extends ConsumerState<AdminInsightsTab> {
           ),
         ),
 
-      const SizedBox(height: 16),
-      const SectionHeader(eyebrow: 'Interactie', title: 'Meest geklikt'),
-      const SizedBox(height: 10),
+      const AdminSection('Meest geklikt'),
       if (data.topClicks.isEmpty)
         const _EmptyCard(text: 'Nog geen kliks geregistreerd in deze periode.')
       else
-        AppCard(
+        AdminCard.rows(
           child: Column(
             children: [
               for (var i = 0; i < data.topClicks.length; i++)
@@ -192,66 +129,67 @@ class _AdminInsightsTabState extends ConsumerState<AdminInsightsTab> {
           ),
         ),
 
-      const SizedBox(height: 22),
-      const SectionHeader(eyebrow: 'Bijbelstudies', title: 'Voortgang'),
+      const AdminSection('Voortgang'),
+      AdminMetricGrid(
+        tiles: [
+          AdminMetricTile(
+            label: 'Actieve deelnames',
+            value: adminNumber(study.enrollmentsActive),
+          ),
+          AdminMetricTile(
+            label: 'Afgeronde deelnames',
+            value: adminNumber(study.enrollmentsCompleted),
+          ),
+          AdminMetricTile(
+            label: 'Actieve deelnemers',
+            value: adminNumber(study.activeStudents),
+          ),
+          AdminMetricTile(
+            label: 'Quizscore',
+            // Null when nothing is graded yet - a dash, not 0%.
+            value: study.quizAccuracy == null
+                ? '-'
+                : adminPercent(study.quizAccuracy!.toDouble()),
+          ),
+        ],
+      ),
       const SizedBox(height: 10),
-      AppCard(
+      AdminCard.rows(
         child: Column(
           children: [
             AdminStatRow(
-              label: 'Actieve deelnames',
-              value: adminNumber(data.study.enrollmentsActive),
-            ),
-            AdminStatRow(
-              label: 'Afgeronde deelnames',
-              value: adminNumber(data.study.enrollmentsCompleted),
-            ),
-            AdminStatRow(
               label: 'Totaal deelnames',
-              value: adminNumber(data.study.enrollmentsTotal),
-            ),
-            AdminStatRow(
-              label: 'Actieve deelnemers',
-              value: adminNumber(data.study.activeStudents),
+              value: adminNumber(study.enrollmentsTotal),
             ),
             AdminStatRow(
               label: 'Reflecties geschreven',
-              value: adminNumber(data.study.reflectionsWritten),
+              value: adminNumber(study.reflectionsWritten),
             ),
             AdminStatRow(
               label: 'Quizpogingen',
-              value: adminNumber(data.study.quizAttempts),
+              value: adminNumber(study.quizAttempts),
             ),
             AdminStatRow(
               label: 'Quizzen nagekeken',
-              value: adminNumber(data.study.quizzesGraded),
-            ),
-            AdminStatRow(
-              label: 'Quizscore',
-              // Null when nothing is graded yet - an em dash, not 0%.
-              value: data.study.quizAccuracy == null
-                  ? '-'
-                  : adminPercent(data.study.quizAccuracy!.toDouble()),
+              value: adminNumber(study.quizzesGraded),
               showRule: false,
             ),
           ],
         ),
       ),
 
-      if (data.study.perStudy.isNotEmpty) ...[
-        const SizedBox(height: 16),
-        const SectionHeader(eyebrow: 'Per studie', title: 'Trechter'),
-        const SizedBox(height: 10),
-        AppCard(
+      if (study.perStudy.isNotEmpty) ...[
+        const AdminSection('Trechter', description: 'Per studie'),
+        AdminCard.rows(
           child: Column(
             children: [
-              for (var i = 0; i < data.study.perStudy.length; i++)
+              for (var i = 0; i < study.perStudy.length; i++)
                 AdminStatRow(
-                  label: data.study.perStudy[i].title,
+                  label: study.perStudy[i].title,
                   value:
-                      '${adminNumber(data.study.perStudy[i].completed)} / '
-                      '${adminNumber(data.study.perStudy[i].enrollments)}',
-                  showRule: i < data.study.perStudy.length - 1,
+                      '${adminNumber(study.perStudy[i].completed)} / '
+                      '${adminNumber(study.perStudy[i].enrollments)}',
+                  showRule: i < study.perStudy.length - 1,
                 ),
             ],
           ),
@@ -269,15 +207,58 @@ class _RangePicker extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return SegmentedButton<int>(
-      segments: const [
-        ButtonSegment(value: 7, label: Text('7 dagen')),
-        ButtonSegment(value: 30, label: Text('30 dagen')),
-        ButtonSegment(value: 90, label: Text('90 dagen')),
-      ],
-      selected: {days},
-      showSelectedIcon: false,
-      onSelectionChanged: (selection) => onChanged(selection.first),
+    AppTheme.dependOn(context);
+    return Container(
+      padding: const EdgeInsets.all(3),
+      decoration: BoxDecoration(
+        color: AppTheme.paperSunken,
+        borderRadius: BorderRadius.circular(12),
+        border: Border.all(color: AppTheme.rule),
+      ),
+      child: Row(
+        children: [
+          for (final (i, value) in const [7, 30, 90].indexed) ...[
+            if (i > 0) const SizedBox(width: 2),
+            Expanded(
+              child: Semantics(
+                button: true,
+                selected: value == days,
+                child: GestureDetector(
+                  behavior: HitTestBehavior.opaque,
+                  onTap: () => onChanged(value),
+                  child: Container(
+                    height: 32,
+                    alignment: Alignment.center,
+                    decoration: BoxDecoration(
+                      color: value == days
+                          ? AppTheme.surface
+                          : Colors.transparent,
+                      borderRadius: BorderRadius.circular(9),
+                      boxShadow: value == days
+                          ? const [
+                              BoxShadow(
+                                color: Color(0x1F111827),
+                                blurRadius: 3,
+                                offset: Offset(0, 1),
+                              ),
+                            ]
+                          : null,
+                    ),
+                    child: Text(
+                      '$value dagen',
+                      style: AppTheme.meta.copyWith(
+                        fontSize: 13.5,
+                        fontWeight: FontWeight.w600,
+                        color: value == days ? AppTheme.ink : AppTheme.inkMuted,
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ],
+      ),
     );
   }
 }
@@ -290,10 +271,10 @@ class _EmptyCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    return AppCard(
+    return AdminCard(
       child: Text(
         text,
-        style: AppTheme.caption.copyWith(color: AppTheme.inkMuted),
+        style: AppTheme.meta,
       ),
     );
   }
