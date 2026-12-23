@@ -215,7 +215,17 @@ Set<String> labelsBelow(List<BiblePlace> places) {
 
 /// "Waar gebeurde het?": find the places of the story on the real map.
 class MapStepView extends ConsumerStatefulWidget {
-  const MapStepView({super.key, required this.step, required this.onDone});
+  const MapStepView({
+    super.key,
+    required this.step,
+    required this.book,
+    required this.chapter,
+    required this.onDone,
+  });
+
+  /// Where the lesson is: a name can belong to several places.
+  final String book;
+  final int chapter;
 
   final MapStep step;
 
@@ -276,7 +286,7 @@ class _MapStepViewState extends ConsumerState<MapStepView> {
         for (final t in step.tasks) t.place,
         ...step.also,
       })
-        ?index.byName(name),
+        ?index.byName(name, book: widget.book, chapter: widget.chapter),
     ];
     if (places.isEmpty) return const SizedBox.shrink();
     final below = labelsBelow(places);
@@ -399,7 +409,17 @@ class _MapStepViewState extends ConsumerState<MapStepView> {
 /// The strip on top of the story: the map travels along to where the scene
 /// plays, with the way already walked drawn behind it.
 class JourneyMap extends ConsumerStatefulWidget {
-  const JourneyMap({super.key, required this.walked, this.others = const []});
+  const JourneyMap({
+    super.key,
+    required this.walked,
+    this.others = const [],
+    required this.book,
+    required this.chapter,
+  });
+
+  /// Where the lesson is: a name can belong to several places.
+  final String book;
+  final int chapter;
 
   /// Place names in the order the story reached them; the last is "here".
   final List<String> walked;
@@ -452,12 +472,14 @@ class _JourneyMapState extends ConsumerState<JourneyMap>
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     final index = ref.watch(placesIndexProvider).value;
-    final places = [for (final n in widget.walked) ?index?.byName(n)];
+    BiblePlace? find(String name) =>
+        index?.byName(name, book: widget.book, chapter: widget.chapter);
+    final places = [for (final n in widget.walked) ?find(n)];
     if (places.isEmpty) {
       return const ColoredBox(color: _sea);
     }
     final here = places.last;
-    final others = [for (final n in widget.others) ?index?.byName(n)];
+    final others = [for (final n in widget.others) ?find(n)];
     final overview = others.isNotEmpty;
     // A scene has its own map: it opens where the story came from and then
     // travels to where it is now.

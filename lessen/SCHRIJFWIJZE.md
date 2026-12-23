@@ -96,8 +96,8 @@ Beelden: per scene hooguit een, en alleen als het iets toevoegt. `visual`: `map`
 - `ref` zoals een mens het leest: "Psalm 23:1-2", "Romeinen 8:5-13". In `book` staat altijd de boeknaam ("Psalmen").
 - Geen plek? `"place":null`. Wijkt de spelling van een plaats af (Moriah, Kapernaum), dan alleen in `place`, `focus` en
   `notes`; in de lestekst schrijf je het gewone Nederlands (Moria, Kapernaüm).
-- Gelijknamige plaatsen: staat een plaats uit het hoofdstuk niet in de lijst PLAATSEN, dan heeft de app er een andere plek bij. Zet
-  dan `"place":null` en gebruik hem niet in een kaart.
+- Gelijknamige plaatsen: de app neemt de plaats die bij dit hoofdstuk hoort. Gebruik daarom alleen namen uit de lijst PLAATSEN.
+- Versnummers volgen de Statenvertaling uit `tekst.py`. Telt een vertaling anders, dan rekent de app ze zelf om.
 - `outline`: in les 1 en bij het hoofdstuk waar een nieuw deel van de `indeling` begint.
 - Hoofdlettergebruik: God en Jezus met Hij, Hem en Hij-vormen met hoofdletter, "zijn" klein ("bij zijn volk").
 - Nieuwe Testament aanhalen in Verdieping mag bij een letterlijke aanhaling of een duidelijke, algemeen erkende verwijzing.

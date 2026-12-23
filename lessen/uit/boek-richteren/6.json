@@ -110,7 +110,7 @@
      "title": "In de wijnpers",
      "ref": "Richteren 6:11-16",
      "icon": "grain",
-     "place": null,
+     "place": "Ophrah",
      "visual": "none",
      "beats": [
       {
@@ -146,7 +146,7 @@
      "title": "Een teken van vuur",
      "ref": "Richteren 6:17-24",
      "icon": "food",
-     "place": null,
+     "place": "Ophrah",
      "visual": "none",
      "beats": [
       {
@@ -163,7 +163,7 @@
      "title": "Het altaar van Baäl",
      "ref": "Richteren 6:25-32",
      "icon": "warning",
-     "place": null,
+     "place": "Ophrah",
      "visual": "none",
      "beats": [
       {

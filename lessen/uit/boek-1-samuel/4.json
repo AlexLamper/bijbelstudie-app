@@ -52,6 +52,7 @@
      "place": "Ebenezer",
      "visual": "map",
      "mapPlaces": [
+      "Aphek",
       "Silo"
      ],
      "beats": [
@@ -162,10 +163,12 @@
    "title": "Van Silo naar het slagveld",
    "focus": [
     "Ebenezer",
+    "Aphek",
     "Silo"
    ],
    "notes": {
     "Ebenezer": "Hier ligt het leger van Israël (4:1).",
+    "Aphek": "Hier ligt het leger van de Filistijnen (4:1).",
     "Silo": "Hier wordt de ark gehaald en hier sterft Eli (4:3-4, 18)."
    },
    "tasks": [
@@ -173,6 +176,11 @@
      "q": "Waar stond de ark voordat zij naar het leger ging?",
      "place": "Silo",
      "exp": "Het volk liet de ark uit Silo halen (4:4)."
+    },
+    {
+     "q": "Waar kampeerden de Filistijnen?",
+     "place": "Aphek",
+     "exp": "De Filistijnen lagen bij Afek (4:1)."
     }
    ]
   },

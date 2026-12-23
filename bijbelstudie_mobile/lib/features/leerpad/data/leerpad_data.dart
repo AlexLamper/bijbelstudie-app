@@ -66,11 +66,21 @@ class PlacesIndex {
         .toList(growable: false);
   }
 
-  BiblePlace? byName(String name) {
+  /// The place of this name. Several places share a name (Gibea, Mizpa,
+  /// Succoth), so the one this chapter speaks of goes first.
+  BiblePlace? byName(
+    String name, {
+    required String book,
+    required int chapter,
+  }) {
+    final index = BibleBooks.all.indexOf(book);
+    BiblePlace? first;
     for (final p in all) {
-      if (p.name == name) return p;
+      if (p.name != name) continue;
+      if (p.chapters[index]?.contains(chapter) ?? false) return p;
+      first ??= p;
     }
-    return null;
+    return first;
   }
 
   factory PlacesIndex.parse(String raw) {

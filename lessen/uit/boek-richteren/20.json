@@ -54,7 +54,7 @@
      "title": "De aanklacht",
      "ref": "Richteren 20:1-11",
      "icon": "crowd",
-     "place": null,
+     "place": "Mizpa",
      "visual": "none",
      "beats": [
       {
@@ -75,7 +75,7 @@
      "title": "Benjamin weigert",
      "ref": "Richteren 20:12-17",
      "icon": "warning",
-     "place": null,
+     "place": "Gibea",
      "visual": "none",
      "beats": [
       {
@@ -124,8 +124,11 @@
      "title": "De hinderlaag",
      "ref": "Richteren 20:29-44",
      "icon": "road",
-     "place": null,
-     "visual": "none",
+     "place": "Gibea",
+     "visual": "map",
+     "mapPlaces": [
+      "Mizpa"
+     ],
      "beats": [
       {
        "k": "text",

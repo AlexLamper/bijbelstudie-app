@@ -143,7 +143,7 @@
      "title": "Zonder wapens",
      "ref": "1 Samuël 13:15-23",
      "icon": "hand",
-     "place": null,
+     "place": "Gibea",
      "visual": "none",
      "beats": [
       {
@@ -168,11 +168,13 @@
    "title": "Waar stonden de legers?",
    "focus": [
     "Michmash",
-    "Gilgal"
+    "Gilgal",
+    "Gibea"
    ],
    "notes": {
     "Michmash": "Hier slaan de Filistijnen hun kamp op (13:5 en 16).",
-    "Gilgal": "Hier wacht Saul op Samuël en brengt hij het offer (13:7-9)."
+    "Gilgal": "Hier wacht Saul op Samuël en brengt hij het offer (13:7-9).",
+    "Gibea": "Hier blijven Saul en Jonathan met hun kleine leger (13:16)."
    },
    "tasks": [
     {

@@ -423,6 +423,8 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
     ReflectStep s => _Reflect(step: s, controller: _reflection),
     MapStep s => MapStepView(
       step: s,
+      book: widget.book,
+      chapter: widget.lesson.chapter,
       onDone: () {
         if (mounted) setState(() => _stepDone = true);
       },

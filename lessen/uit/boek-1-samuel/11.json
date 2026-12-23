@@ -78,7 +78,7 @@
      "title": "Saul hoort het nieuws",
      "ref": "1 Samuël 11:4-8",
      "icon": "people",
-     "place": null,
+     "place": "Gibea",
      "visual": "none",
      "beats": [
       {
@@ -179,10 +179,12 @@
    "title": "Waar gebeurde het?",
    "focus": [
     "Jabesh-gilead",
+    "Gibea",
     "Gilgal"
    ],
    "notes": {
     "Jabesh-gilead": "De belegerde stad in Gilead (11:1).",
+    "Gibea": "Sauls woonplaats. Hier hoort hij het nieuws (11:4-5).",
     "Gilgal": "Hier maakt het volk Saul opnieuw koning (11:15)."
    },
    "tasks": [

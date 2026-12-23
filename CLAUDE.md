@@ -36,6 +36,9 @@ Feature-first clean architecture under `bijbelstudie_mobile/lib/`:
   `/studie/:studyId/:day` opens the lesson, else the classic one. The app offers Bible books only
   (`isBookStudy`), no theme studies. Path, energy, XP and completion stay the server's. Maps are
   drawn offline from `basemap.json` (Natural Earth) with places from `places.json` (OpenBible.info).
+  Lessons count verses like the Statenvertaling; `domain/verse_numbering.dart` turns them into the
+  numbering of the reader's translation (mirror of `lib/leerpad/verseNumbering.ts` on the website,
+  edit both). Places share names: `PlacesIndex.byName` needs the book and chapter.
 - `features/learn/present/path_art/` holds the moving drawings beside "Mijn pad" (Dart
   canvas code, no image files). `art_kit.dart` is the palette and motion, `art_for.dart` maps
   every bible chapter to a drawing, `art_layout.dart` places them. Never draw God or Jesus.

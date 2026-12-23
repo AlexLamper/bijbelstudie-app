@@ -176,6 +176,8 @@ class _JourneyViewState extends State<JourneyView> {
         key: ValueKey('map$_scene'),
         walked: walked,
         others: _now.mapPlaces,
+        book: widget.book,
+        chapter: widget.chapter,
       ),
     );
     return Padding(

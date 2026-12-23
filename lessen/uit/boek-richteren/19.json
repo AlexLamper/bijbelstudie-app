@@ -75,8 +75,12 @@
      "title": "Onderweg naar Gibea",
      "ref": "Richteren 19:10-15",
      "icon": "road",
-     "place": null,
-     "visual": "none",
+     "place": "Gibea",
+     "visual": "map",
+     "mapPlaces": [
+      "Bethlehem",
+      "Jebus"
+     ],
      "beats": [
       {
        "k": "text",
@@ -107,7 +111,7 @@
      "title": "Een oude man helpt",
      "ref": "Richteren 19:16-21",
      "icon": "bed",
-     "place": null,
+     "place": "Gibea",
      "visual": "none",
      "beats": [
       {
@@ -124,7 +128,7 @@
      "title": "Geweld in de nacht",
      "ref": "Richteren 19:22-26",
      "icon": "warning",
-     "place": null,
+     "place": "Gibea",
      "visual": "none",
      "beats": [
       {

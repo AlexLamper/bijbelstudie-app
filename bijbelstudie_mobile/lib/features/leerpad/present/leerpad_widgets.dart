@@ -72,77 +72,108 @@ class PassageText extends ConsumerWidget {
     // one first would show the reader a translation they did not choose.
     if (!location.restored) return const SkeletonText(lines: 3, lineHeight: 14);
     final settings = ref.watch(readingSettingsProvider);
-    final key = ChapterRef(location.versionId, passage.book, passage.chapter);
-    return ref
-        .watch(chapterContentProvider(key))
-        .when(
-          loading: () => const SkeletonText(lines: 3, lineHeight: 14),
-          error: (_, _) => Row(
-            children: [
-              Expanded(
-                child: Text('De tekst laadt niet.', style: AppTheme.bodyMuted),
-              ),
-              TextButton(
-                onPressed: () => ref.invalidate(chapterContentProvider(key)),
-                child: const Text('Opnieuw'),
-              ),
-            ],
+    final pieces = passage.piecesIn(location.versionId);
+    final keys = [
+      for (final p in pieces)
+        ChapterRef(location.versionId, passage.book, p.chapter),
+    ];
+    final loaded = [
+      for (final key in keys) ref.watch(chapterContentProvider(key)),
+    ];
+    if (loaded.any((c) => c.hasError && !c.hasValue)) {
+      return Row(
+        children: [
+          Expanded(
+            child: Text('De tekst laadt niet.', style: AppTheme.bodyMuted),
           ),
-          data: (content) {
-            final verses = content.verses
-                .where(
-                  (v) => v.number >= passage.from && v.number <= passage.to,
-                )
-                .toList(growable: false);
-            if (verses.isEmpty) {
-              return Text(
-                'Deze verzen staan niet in deze vertaling.',
-                style: AppTheme.bodyMuted,
-              );
-            }
-            final style = leerpadReaderStyle(settings);
-            return Text.rich(
+          TextButton(
+            onPressed: () {
+              for (final key in keys) {
+                ref.invalidate(chapterContentProvider(key));
+              }
+            },
+            child: const Text('Opnieuw'),
+          ),
+        ],
+      );
+    }
+    if (loaded.any((c) => !c.hasValue)) {
+      return const SkeletonText(lines: 3, lineHeight: 14);
+    }
+    final verses = [
+      for (final (i, p) in pieces.indexed)
+        for (final v in loaded[i].requireValue.verses)
+          if (v.number >= p.from && v.number <= p.to)
+            (
+              number: pieces.length > 1
+                  ? '${p.chapter}:${v.number}'
+                  : '${v.number}',
+              text: v.text.trim(),
+            ),
+    ];
+    if (verses.isEmpty) {
+      return Text(
+        'Deze verzen staan niet in deze vertaling.',
+        style: AppTheme.bodyMuted,
+      );
+    }
+    return Text.rich(
+      TextSpan(
+        children: [
+          for (final v in verses) ...[
+            if (settings.showVerseNumbers)
               TextSpan(
-                children: [
-                  for (final v in verses) ...[
-                    if (settings.showVerseNumbers)
-                      TextSpan(
-                        text: '${v.number} ',
-                        style: TextStyle(
-                          fontFamily: AppTheme.sansFontName,
-                          fontSize: settings.fontSize.points * 0.62,
-                          fontWeight: FontWeight.w600,
-                          color: AppTheme.teal,
-                        ),
-                      ),
-                    TextSpan(text: '${v.text.trim()} '),
-                  ],
-                ],
+                text: '${v.number} ',
+                style: TextStyle(
+                  fontFamily: AppTheme.sansFontName,
+                  fontSize: settings.fontSize.points * 0.62,
+                  fontWeight: FontWeight.w600,
+                  color: AppTheme.teal,
+                ),
               ),
-              style: style,
-            );
-          },
-        );
+            TextSpan(text: '${v.text} '),
+          ],
+        ],
+      ),
+      style: leerpadReaderStyle(settings),
+    );
   }
 }
 
+/// The reference of a passage as the reader's translation numbers it.
+String _labelFor(WidgetRef ref, LeerpadPassage passage) {
+  final location = ref.watch(readerLocationProvider);
+  return location.restored
+      ? passage.labelIn(location.versionId)
+      : passage.label;
+}
+
 /// A passage in a card, with its reference on top.
-class PassageCard extends StatelessWidget {
+class PassageCard extends ConsumerWidget {
   const PassageCard({super.key, required this.passage});
 
   final LeerpadPassage passage;
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     AppTheme.dependOn(context);
+    final label = _labelFor(ref, passage);
     return LearnCard(
       padding: const EdgeInsets.fromLTRB(16, 14, 16, 16),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          LearnEyebrow(passage.label),
+          LearnEyebrow(label),
           const SizedBox(height: 8),
           PassageText(passage: passage),
+          if (label != passage.label) ...[
+            const SizedBox(height: 8),
+            Text(
+              'In de les: ${passage.label}. Deze vertaling telt de verzen '
+              'anders.',
+              style: AppTheme.bodyMuted.copyWith(fontSize: 12.5),
+            ),
+          ],
         ],
       ),
     );
@@ -246,13 +277,13 @@ class _ControlButton extends StatelessWidget {
 }
 
 /// A tappable reference that opens the verses in a sheet.
-class PassageChip extends StatelessWidget {
+class PassageChip extends ConsumerWidget {
   const PassageChip({super.key, required this.passage});
 
   final LeerpadPassage passage;
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     AppTheme.dependOn(context);
     return Material(
       color: AppTheme.surface,
@@ -272,7 +303,7 @@ class PassageChip extends StatelessWidget {
               const SizedBox(width: 8),
               Flexible(
                 child: Text(
-                  'Lees ${passage.label}',
+                  'Lees ${_labelFor(ref, passage)}',
                   style: AppTheme.bodyStrong.copyWith(color: AppTheme.ink),
                 ),
               ),
@@ -319,14 +350,17 @@ void showPassageSheet(BuildContext context, LeerpadPassage passage) {
                   label: 'Open in de Bijbel',
                   kind: LearnBtnKind.text,
                   onPressed: () {
+                    final start = passage
+                        .piecesIn(ref.read(readerLocationProvider).versionId)
+                        .first;
                     ref
                         .read(pendingVerseAnchorProvider.notifier)
-                        .set(passage.from);
+                        .set(start.from);
                     ref
                         .read(readerLocationProvider.notifier)
                         .openChapter(
                           book: passage.book,
-                          chapter: passage.chapter,
+                          chapter: start.chapter,
                         );
                     final router = GoRouter.of(context);
                     Navigator.of(sheetContext).pop();

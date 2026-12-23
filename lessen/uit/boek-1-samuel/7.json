@@ -81,7 +81,7 @@
      "title": "Samen in Mispa",
      "ref": "1 Samuël 7:5-9",
      "icon": "water",
-     "place": null,
+     "place": "Mizpa",
      "visual": "none",
      "beats": [
       {
@@ -113,7 +113,7 @@
      "title": "De donder",
      "ref": "1 Samuël 7:10-14",
      "icon": "mountain",
-     "place": null,
+     "place": "Mizpa",
      "visual": "none",
      "beats": [
       {
@@ -146,7 +146,8 @@
      "visual": "map",
      "mapPlaces": [
       "Bethel",
-      "Gilgal"
+      "Gilgal",
+      "Mizpa"
      ],
      "beats": [
       {
@@ -167,13 +168,20 @@
    "title": "De plaatsen van Samuël",
    "focus": [
     "Kiriath-jearim",
+    "Mizpa",
     "Rama"
    ],
    "notes": {
     "Kiriath-jearim": "Hier blijft de ark (7:1-2).",
+    "Mizpa": "Hier belijdt het volk schuld en helpt de HEER tegen de vijand (7:5-11).",
     "Rama": "Hier woont Samuël en bouwt hij een altaar (7:17)."
    },
    "tasks": [
+    {
+     "q": "Waar roept Samuël het volk bij elkaar?",
+     "place": "Mizpa",
+     "exp": "Heel Israël komt naar Mispa (7:5-6)."
+    },
     {
      "q": "Waar staat het huis van Samuël?",
      "place": "Rama",

@@ -86,7 +86,7 @@
      "title": "Een nieuw hart",
      "ref": "1 Samuël 10:9-16",
      "icon": "heart",
-     "place": null,
+     "place": "Gibea",
      "visual": "none",
      "beats": [
       {
@@ -115,7 +115,7 @@
      "title": "Het lot in Mizpa",
      "ref": "1 Samuël 10:17-24",
      "icon": "people",
-     "place": null,
+     "place": "Mizpa",
      "visual": "none",
      "beats": [
       {
@@ -147,7 +147,7 @@
      "title": "Niet iedereen juicht",
      "ref": "1 Samuël 10:25-27",
      "icon": "warning",
-     "place": null,
+     "place": "Gibea",
      "visual": "none",
      "beats": [
       {

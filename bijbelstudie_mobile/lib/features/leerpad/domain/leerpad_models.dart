@@ -7,6 +7,8 @@
 /// tests) stays the server's: see features/learn.
 library;
 
+import 'verse_numbering.dart';
+
 /// A stretch of verses in one chapter. The book defaults to the course's book.
 class LeerpadPassage {
   const LeerpadPassage({
@@ -36,6 +38,12 @@ class LeerpadPassage {
 
   String get label =>
       from == to ? '$book $chapter:$from' : '$book $chapter:$from-$to';
+
+  /// These verses in the numbering of the reader's translation.
+  List<VersePiece> piecesIn(String versionId) =>
+      versePieces(versionId, book, chapter, from, to);
+
+  String labelIn(String versionId) => piecesLabel(book, piecesIn(versionId));
 }
 
 sealed class LeerpadStep {
