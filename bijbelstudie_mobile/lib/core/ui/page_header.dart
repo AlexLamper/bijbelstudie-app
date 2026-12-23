@@ -18,23 +18,27 @@ class PageHeader extends StatelessWidget {
     this.trailing,
     this.titleSuffix,
     this.below,
-    this.hairline = true,
+    this.hairline = false,
+    this.onBack,
+    this.surface = false,
     this.topInset = 0,
     this.topPadding = defaultTopPadding,
-    this.bottomPadding = 14,
+    this.bottomPadding = 8,
     this.titleMaxLines = 1,
     this.titleOneLine = false,
   });
 
   /// Top padding every screen uses, below any [topInset], unless it asks for
   /// its own [topPadding].
-  static const double defaultTopPadding = 16;
+  static const double defaultTopPadding = 14;
 
   /// Left and right inset, shared by the title, the subtitle and [below].
   static const double horizontalInset = 20;
 
   /// The subtitle / meta size: a notch under `caption`, in `inkFaint`.
   static const double metaFontSize = 12.5;
+
+  static const double titleSize = 22;
 
   /// The smaller title and subtitle of a [titleOneLine] header.
   static const double oneLineTitleSize = 17.5;
@@ -60,6 +64,12 @@ class PageHeader extends StatelessWidget {
 
   /// The 1px rule under the header.
   final bool hairline;
+
+  /// Given: a chevron in front of the title.
+  final VoidCallback? onBack;
+
+  /// White instead of the page ground.
+  final bool surface;
 
   /// Extra top space, for a header that paints under the status bar.
   final double topInset;
@@ -103,13 +113,27 @@ class PageHeader extends StatelessWidget {
             )
           : Text(
               title,
-              style: AppTheme.displaySmall,
+              style: AppTheme.displaySmall.copyWith(
+                fontSize: titleSize,
+                letterSpacing: -0.4,
+              ),
               maxLines: titleMaxLines,
               overflow: TextOverflow.ellipsis,
             ),
     );
 
     final titleChildren = <Widget>[
+      if (onBack != null)
+        Transform.translate(
+          offset: const Offset(-10, 0),
+          child: IconButton(
+            tooltip: 'Terug',
+            onPressed: onBack,
+            constraints: const BoxConstraints.tightFor(width: 40, height: 40),
+            padding: EdgeInsets.zero,
+            icon: Icon(Icons.chevron_left_rounded, size: 28, color: AppTheme.inkMuted),
+          ),
+        ),
       Flexible(child: titleText),
       if (titleSuffix != null) ...[
         const SizedBox(width: 8),
@@ -183,7 +207,7 @@ class PageHeader extends StatelessWidget {
 
     return Container(
       decoration: BoxDecoration(
-        color: scheme.surface,
+        color: surface ? scheme.surface : Colors.transparent,
         border: hairline
             ? Border(bottom: BorderSide(color: scheme.outline))
             : null,

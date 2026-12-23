@@ -116,10 +116,10 @@ class AppTheme {
   /// `--muted-foreground` / `text-gray-500`, a hair darker than the site's
   /// #6B7280: that one is 4.39:1 on [lightPaper] #F3F4F6, just under the
   /// 4.5:1 body-text minimum, and this is the app's page colour.
-  static const Color lightInkMuted = Color(0xFF666E7E);
+  static const Color lightInkMuted = Color(0xFF5F6675);
 
   /// `text-gray-400` - the faintest label tier the site uses.
-  static const Color lightInkFaint = Color(0xFF9CA3AF);
+  static const Color lightInkFaint = Color(0xFF6B7280);
 
   /// Text on a solid ink/teal surface.
   static const Color lightInkInverted = Color(0xFFFFFFFF);
@@ -137,7 +137,17 @@ class AppTheme {
   static const Color lightTealStrong = Color(0xFF0F766E);
 
   /// `rgba(13,148,136,0.08)` flattened on white - icon chips, active tabs.
-  static const Color lightTealTint = Color(0xFFF0FDFA);
+  static const Color lightTealTint = Color(0xFFE6F5F1);
+
+  /// The ground of a chosen tile - `--teal-faint`.
+  static const Color lightTealFaint = Color(0xFFF0FDFA);
+
+  /// The edge a green button sinks into, and the one under the banner.
+  static const Color tealEdge = Color(0xFF0A766D);
+  static const Color tealDeep = Color(0xFF0A4F49);
+
+  /// A block inside a card - `--sunken`.
+  static const Color lightSunken = Color(0xFFF9FAFB);
 
   /// `bg-teal-100` - the study-mode strip.
   static const Color lightTealSoft = Color(0xFFCCFBF1);
@@ -202,38 +212,40 @@ class AppTheme {
 
   static const Color darkPaper = Color(0xFF171717);
   static const Color darkPaperRaised = Color(0xFF212121);
-  static const Color darkPaperSunken = Color(0xFF2E2E2E);
-  static const Color darkPaperSunkenStrong = Color(0xFF333333);
+  static const Color darkSunken = Color(0xFF1B1B1B);
+  static const Color darkPaperSunken = Color(0xFF2A2A2A);
+  static const Color darkPaperSunkenStrong = Color(0xFF383838);
   static const Color darkInk = Color(0xFFE5E5E5);
-  static const Color darkInkSoft = Color(0xFFCCCCCC);
+  static const Color darkInkSoft = Color(0xFFC8C8C8);
 
   /// AA body text (4.5:1) on every dark surface, `#333333` included.
-  static const Color darkInkMuted = Color(0xFFABABAB);
+  static const Color darkInkMuted = Color(0xFFA3A3A3);
 
   /// The faintest dark tier that still clears 4.5:1 on `#333333`. The label
   /// styles (eyebrow, overline, metaLabel) resolve to it and all sit below
   /// the large-text size, so they need the full body ratio.
-  static const Color darkInkFaint = Color(0xFF9C9C9C);
+  static const Color darkInkFaint = Color(0xFF8F8F8F);
 
   static const Color darkInkInverted = Color(0xFF171717);
   static const Color darkRule = Color(0xFF383838);
   static const Color darkRuleStrong = Color(0xFF4A4A4A);
 
   /// `hsl(174 60% 44%)` - the dark-mode brand/ring value.
-  static const Color darkTeal = Color(0xFF2DB4A6);
-  static const Color darkTealStrong = Color(0xFF14B8A6);
-  static const Color darkTealTint = Color(0xFF11312E);
-  static const Color darkTealSoft = Color(0xFF14453F);
+  static const Color darkTeal = Color(0xFF0D9488);
+  static const Color darkTealStrong = Color(0xFF2DD4BF);
+  static const Color darkTealTint = Color(0xFF223634);
+  static const Color darkTealFaint = Color(0xFF222F2E);
+  static const Color darkTealSoft = Color(0xFF23413D);
   static const Color darkTealWash = Color(0x2D2DB4A6);
 
   /// The website's dark assistant is teal-400 on a teal-tinted surface.
-  static const Color darkAssistant = darkTeal;
+  static const Color darkAssistant = darkTealStrong;
   static const Color darkAssistantTint = darkTealTint;
 
   /// The banner gradient keeps its dark end in both themes - it is artwork,
   /// not a surface, and the teal start is what carries the brand.
   static const Color darkBannerEnd = Color(0xFF0B1120);
-  static const Color darkReaderInk = Color(0xFFE5E5E5);
+  static const Color darkReaderInk = Color(0xFFEDEDED);
 
   static const Color darkLapis = darkTeal;
   static const Color darkLapisStrong = darkTealStrong;
@@ -249,7 +261,7 @@ class AppTheme {
   static const Color darkPositiveTint = Color(0xFF10312A);
 
   /// `--destructive` in `.dark` - `hsl(0 62% 35%)`.
-  static const Color darkDestructive = Color(0xFF901F1F);
+  static const Color darkDestructive = Color(0xFFDC2626);
   static const Color darkDestructiveTint = Color(0xFF3A1A1A);
 
   static const Color darkAi = Color(0xFFA78BFA);
@@ -274,6 +286,9 @@ class AppTheme {
   static Color get inkSoft => _c(lightInkSoft, darkInkSoft);
   static Color get inkMuted => _c(lightInkMuted, darkInkMuted);
   static Color get inkFaint => _c(lightInkFaint, darkInkFaint);
+  /// A block inside a card, one step off the card itself.
+  static Color get sunken => _c(lightSunken, darkSunken);
+
   static Color get inkInverted => _c(lightInkInverted, darkInkInverted);
 
   static Color get rule => _c(lightRule, darkRule);
@@ -282,6 +297,8 @@ class AppTheme {
   static Color get teal => _c(lightTeal, darkTeal);
   static Color get tealStrong => _c(lightTealStrong, darkTealStrong);
   static Color get tealTint => _c(lightTealTint, darkTealTint);
+  /// The ground of a chosen tile.
+  static Color get tealFaint => _c(lightTealFaint, darkTealFaint);
   static Color get tealSoft => _c(lightTealSoft, darkTealSoft);
   static Color get tealWash => _c(lightTealWash, darkTealWash);
 
@@ -315,9 +332,14 @@ class AppTheme {
   static Color get vermilionTint => flameTint;
 
   static Color get positive => _c(lightPositive, darkPositive);
+  /// Green "goed" as TYPE; [positiveFill] is the fill under white type.
+  static Color get positiveInk => _c(const Color(0xFF047857), darkPositive);
+  static Color get positiveFill => lightPositive;
   static Color get positiveTint => _c(lightPositiveTint, darkPositiveTint);
 
   static Color get destructive => _c(lightDestructive, darkDestructive);
+  /// Red as TYPE; [destructive] is the fill under white type.
+  static Color get danger => _c(lightDestructive, const Color(0xFFF87171));
   static Color get destructiveTint =>
       _c(lightDestructiveTint, darkDestructiveTint);
 
@@ -330,6 +352,30 @@ class AppTheme {
 
   /// Page background - `bg-background`.
   static Color get canvas => paper;
+
+  /// Medals, chests and drawings only. Never for Pro, never for a bar.
+  static const Color straw = Color(0xFFF4C95D);
+  static const Color strawDark = Color(0xFFDFAA38);
+
+  /// Highlighted scripture: soft colours behind the words, no bar beside them.
+  static Color highlight(String name) => switch (name) {
+    'blauw' || 'blue' => _c(const Color(0xFFDFEAF7), const Color(0x3884ACDE)),
+    'groen' || 'green' => _c(const Color(0xFFDDF0E3), const Color(0x337CBE92)),
+    'roze' || 'pink' => _c(const Color(0xFFF8E0E8), const Color(0x33E08EA8)),
+    'paars' || 'purple' => _c(const Color(0xFFEAE3F5), const Color(0x38AA92D6)),
+    'oranje' || 'orange' => _c(const Color(0xFFFBE5D3), const Color(0x33E8A674)),
+    _ => _c(const Color(0xFFFBF0C9), const Color(0x33E9D27A)),
+  };
+
+  /// The same six as a dot, for choosing one.
+  static Color highlightDot(String name) => switch (name) {
+    'blauw' || 'blue' => const Color(0xFFA9C4E6),
+    'groen' || 'green' => const Color(0xFFA3D0B1),
+    'roze' || 'pink' => const Color(0xFFE6AEC0),
+    'paars' || 'purple' => const Color(0xFFC3B1E1),
+    'oranje' || 'orange' => const Color(0xFFEDBC95),
+    _ => const Color(0xFFE9D27A),
+  };
 
   /// Card background - `bg-card` / `bg-white`.
   static Color get surface => paperRaised;
@@ -365,6 +411,9 @@ class AppTheme {
   /// `rounded-2xl` - cards, hero panels, sheets.
   static const double radiusLg = 16;
 
+  /// Sheets and dialogs.
+  static const double radiusSheet = 24;
+
   /// `rounded-xl` - buttons, inputs, small cards.
   static const double radiusMd = 12;
 
@@ -384,7 +433,7 @@ class AppTheme {
   /// `linear-gradient(135deg, #0D9488 0%, #0F766E 100%)` - the dashboard hero
   /// and every "continue reading" call to action.
   static LinearGradient get brandGradient => LinearGradient(
-    colors: [teal, tealStrong],
+    colors: [lightTeal, lightTealStrong],
     begin: Alignment.topLeft,
     end: Alignment.bottomRight,
   );
@@ -533,10 +582,11 @@ class AppTheme {
   /// `text-xs font-semibold uppercase tracking-widest text-gray-400`
   static TextStyle get eyebrow => TextStyle(
     fontFamily: sansFontName,
-    fontSize: 12,
-    fontWeight: FontWeight.w600,
-    letterSpacing: 1.2,
-    color: inkFaint,
+    fontSize: 11,
+    fontWeight: FontWeight.w700,
+    letterSpacing: 0.88,
+    height: 1.4,
+    color: tealStrong,
   );
 
   /// `text-[10px] font-semibold uppercase tracking-wider`
@@ -613,7 +663,7 @@ class AppTheme {
   /// Filter chip and status pill label. Inter 12.5.
   static TextStyle get pillLabel => TextStyle(
     fontFamily: sansFontName,
-    fontSize: 12.5,
+    fontSize: 13.5,
     fontWeight: FontWeight.w600,
     height: 1.2,
     color: ink,
@@ -622,7 +672,7 @@ class AppTheme {
   /// Underlined tab label in the study pane. Inter 13.5.
   static TextStyle get tabLabel => TextStyle(
     fontFamily: sansFontName,
-    fontSize: 13.5,
+    fontSize: 14,
     fontWeight: FontWeight.w600,
     height: 1.2,
     color: ink,
@@ -654,10 +704,63 @@ class AppTheme {
   );
 
   /// Button label - `text-sm font-semibold`.
+  /// The design's own scale, by its own names (bs.css): `.h1`, `.h2`, `.h3`,
+  /// `.body`, `.meta`, `.small`.
+  static TextStyle get h1 => TextStyle(
+    fontFamily: sansFontName,
+    fontSize: 24,
+    fontWeight: FontWeight.w700,
+    height: 1.25,
+    letterSpacing: -0.4,
+    color: ink,
+  );
+  static TextStyle get h2 => TextStyle(
+    fontFamily: sansFontName,
+    fontSize: 18,
+    fontWeight: FontWeight.w700,
+    height: 1.3,
+    letterSpacing: -0.2,
+    color: ink,
+  );
+  static TextStyle get h3 => TextStyle(
+    fontFamily: sansFontName,
+    fontSize: 16,
+    fontWeight: FontWeight.w700,
+    height: 1.35,
+    color: ink,
+  );
+  static TextStyle get body => TextStyle(
+    fontFamily: sansFontName,
+    fontSize: 14.5,
+    height: 1.55,
+    color: inkSoft,
+  );
+  static TextStyle get meta => TextStyle(
+    fontFamily: sansFontName,
+    fontSize: 13,
+    height: 1.45,
+    color: inkMuted,
+  );
+  static TextStyle get small => TextStyle(
+    fontFamily: sansFontName,
+    fontSize: 12,
+    height: 1.4,
+    color: inkMuted,
+  );
+
+  /// A text link: `.link`.
+  static TextStyle get link => TextStyle(
+    fontFamily: sansFontName,
+    fontSize: 13.5,
+    fontWeight: FontWeight.w700,
+    height: 1.4,
+    color: tealStrong,
+  );
+
   static TextStyle get buttonLabel => TextStyle(
     fontFamily: sansFontName,
-    fontSize: 14,
-    fontWeight: FontWeight.w600,
+    fontSize: 15,
+    fontWeight: FontWeight.w700,
     letterSpacing: 0,
   );
 
@@ -815,7 +918,7 @@ class AppTheme {
         style: OutlinedButton.styleFrom(
           backgroundColor: card,
           foregroundColor: fg,
-          side: BorderSide(color: line),
+          side: BorderSide(color: lineStrong),
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(radiusMd),
           ),
@@ -870,7 +973,7 @@ class AppTheme {
         ),
         enabledBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(radiusMd),
-          borderSide: BorderSide(color: line),
+          borderSide: BorderSide(color: lineStrong),
         ),
         focusedBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(radiusMd),
@@ -942,8 +1045,7 @@ class AppTheme {
         surfaceTintColor: Colors.transparent,
         elevation: 0,
         shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(radiusLg),
-          side: BorderSide(color: line),
+          borderRadius: BorderRadius.circular(radiusSheet),
         ),
         titleTextStyle: TextStyle(
           fontFamily: sansFontName,
@@ -965,7 +1067,9 @@ class AppTheme {
         elevation: 0,
         modalElevation: 0,
         shape: const RoundedRectangleBorder(
-          borderRadius: BorderRadius.vertical(top: Radius.circular(radiusLg)),
+          borderRadius: BorderRadius.vertical(
+            top: Radius.circular(radiusSheet),
+          ),
         ),
       ),
       snackBarTheme: SnackBarThemeData(
@@ -989,13 +1093,13 @@ class AppTheme {
       ),
       switchTheme: SwitchThemeData(
         thumbColor: WidgetStateProperty.resolveWith(
-          (s) => s.contains(WidgetState.selected) ? Colors.white : card,
+          (s) => Colors.white,
         ),
         trackColor: WidgetStateProperty.resolveWith(
-          (s) => s.contains(WidgetState.selected) ? ring : sunken,
+          (s) => s.contains(WidgetState.selected) ? ring : lineStrong,
         ),
         trackOutlineColor: WidgetStateProperty.resolveWith(
-          (s) => s.contains(WidgetState.selected) ? ring : line,
+          (s) => Colors.transparent,
         ),
       ),
       // The site underlines the active tab with a teal 2px rounded bar.
@@ -1003,7 +1107,7 @@ class AppTheme {
         labelColor: ring,
         unselectedLabelColor: fgMuted,
         indicatorColor: ring,
-        indicatorSize: TabBarIndicatorSize.label,
+        indicatorSize: TabBarIndicatorSize.tab,
         dividerColor: line,
         labelStyle: const TextStyle(
           fontFamily: sansFontName,

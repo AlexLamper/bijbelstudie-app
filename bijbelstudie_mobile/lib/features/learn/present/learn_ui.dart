@@ -1,10 +1,9 @@
-import 'dart:async';
-import 'dart:math' as math;
-import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 
 import '../../../core/theme/app_theme.dart';
-import '../../../core/ui/pressable.dart';
+import '../../../core/ui/app_button.dart';
+
+export '../../../core/ui/press_down.dart';
 
 /// The building blocks of the learning screens, the app's copy of the
 /// website's components/learn/ui.tsx.
@@ -24,7 +23,7 @@ class LearnButton extends StatelessWidget {
   final String label;
   final VoidCallback? onPressed;
 
-  /// Stands on a darker edge and goes down when pressed, like the path's tiles.
+  /// Every button stands on an edge now; kept for the callers.
   final bool raised;
   final LearnBtnKind kind;
 
@@ -35,228 +34,21 @@ class LearnButton extends StatelessWidget {
   final IconData? trailing;
 
   @override
-  Widget build(BuildContext context) {
-    AppTheme.dependOn(context);
-    final (bg, fg, border) = switch (kind) {
-      LearnBtnKind.primary => (AppTheme.teal, Colors.white, null),
-      LearnBtnKind.secondary => (
-        AppTheme.surface,
-        AppTheme.ink,
-        AppTheme.ruleStrong,
-      ),
-      LearnBtnKind.text => (Colors.transparent, AppTheme.tealStrong, null),
-      LearnBtnKind.ok => (AppTheme.positive, Colors.white, null),
-      LearnBtnKind.bad => (AppTheme.destructive, Colors.white, null),
-      LearnBtnKind.off => (AppTheme.rule, AppTheme.inkFaint, null),
-    };
-    final enabled = onPressed != null && kind != LearnBtnKind.off;
-    if (raised) {
-      return Opacity(
-        opacity: onPressed == null ? 0.6 : 1,
-        child: Semantics(
-          button: true,
-          enabled: enabled,
-          child: PressDown(
-            enabled: enabled,
-            depth: 4,
-            radius: BorderRadius.circular(12),
-            edge: border ?? edgeOf(bg),
-            onTap: AppHaptics.tap(onPressed),
-            child: Container(
-              constraints: const BoxConstraints(minHeight: 48),
-              width: double.infinity,
-              alignment: Alignment.center,
-              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
-              decoration: BoxDecoration(
-                color: bg,
-                borderRadius: BorderRadius.circular(12),
-                border: border == null ? null : Border.all(color: border),
-              ),
-              child: _content(fg),
-            ),
-          ),
-        ),
-      );
-    }
-    return Pressable(
-      enabled: enabled,
-      child: Opacity(
-        opacity: onPressed == null && kind != LearnBtnKind.off ? 0.6 : 1,
-        child: Material(
-          color: bg,
-          shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(12),
-            side: border == null ? BorderSide.none : BorderSide(color: border),
-          ),
-          child: InkWell(
-            borderRadius: BorderRadius.circular(12),
-            onTap: enabled ? AppHaptics.tap(onPressed) : null,
-            child: Container(
-              constraints: const BoxConstraints(minHeight: 48),
-              width: double.infinity,
-              alignment: Alignment.center,
-              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
-              child: _content(fg),
-            ),
-          ),
-        ),
-      ),
-    );
-  }
-
-  Widget _content(Color fg) => Row(
-    mainAxisSize: MainAxisSize.min,
-    children: [
-      if (leading != null) ...[
-        Icon(leading, size: 20, color: fg),
-        const SizedBox(width: 6),
-      ],
-      Flexible(
-        child: Text(
-          label,
-          textAlign: TextAlign.center,
-          style: AppTheme.bodyStrong.copyWith(
-            fontSize: 15,
-            fontWeight: FontWeight.w700,
-            color: fg,
-          ),
-        ),
-      ),
-      if (trailing != null) ...[
-        const SizedBox(width: 8),
-        Icon(trailing, size: 18, color: fg),
-      ],
-    ],
+  Widget build(BuildContext context) => AppButton(
+    label: label,
+    onPressed: onPressed,
+    leading: leading,
+    trailing: trailing,
+    size: AppButtonSize.large,
+    kind: switch (kind) {
+      LearnBtnKind.primary => AppButtonKind.primary,
+      LearnBtnKind.secondary => AppButtonKind.secondary,
+      LearnBtnKind.text => AppButtonKind.text,
+      LearnBtnKind.ok => AppButtonKind.ok,
+      LearnBtnKind.bad => AppButtonKind.bad,
+      LearnBtnKind.off => AppButtonKind.off,
+    },
   );
-}
-
-/// The darker side of a raised thing in [fill]: always darker than the face, in
-/// both themes, so it reads as a shadow.
-Color edgeOf(Color fill) =>
-    Color.lerp(fill, Colors.black, AppTheme.isDark ? .34 : .2)!;
-
-/// A face on an [edge] that sinks into it while a finger is on it.
-class PressDown extends StatefulWidget {
-  const PressDown({
-    super.key,
-    required this.child,
-    required this.edge,
-    required this.radius,
-    required this.onTap,
-    this.depth = 6,
-    this.pressedScale = 0.98,
-    this.enabled = true,
-  });
-
-  final Widget child;
-  final Color edge;
-  final BorderRadius radius;
-  final double depth;
-
-  /// How much smaller the face gets while it is pushed in.
-  final double pressedScale;
-  final bool enabled;
-  final VoidCallback? onTap;
-
-  @override
-  State<PressDown> createState() => _PressDownState();
-}
-
-class _PressDownState extends State<PressDown> {
-  /// A quick tap lifts the finger before the push is visible, so the face
-  /// stays in for at least this long.
-  static const _minHold = Duration(milliseconds: 140);
-
-  bool _down = false;
-  bool _lifted = false;
-  Offset _start = Offset.zero;
-  Timer? _hold;
-
-  void _set(bool down) {
-    if (mounted && _down != down) setState(() => _down = down);
-  }
-
-  void _press(PointerDownEvent event) {
-    _start = event.position;
-    _lifted = false;
-    _hold?.cancel();
-    _hold = Timer(_minHold, () {
-      _hold = null;
-      if (_lifted) _set(false);
-    });
-    _set(true);
-  }
-
-  void _lift() {
-    _lifted = true;
-    if (_hold == null) _set(false);
-  }
-
-  /// The finger turned into a scroll: let go at once.
-  void _cancel() {
-    _hold?.cancel();
-    _hold = null;
-    _set(false);
-  }
-
-  @override
-  void dispose() {
-    _hold?.cancel();
-    super.dispose();
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final down = _down && widget.enabled;
-    final depth = widget.depth;
-    // In fast, back out with a little spring.
-    final duration = Duration(milliseconds: down ? 60 : 220);
-    final curve = down ? Curves.easeOut : Curves.easeOutBack;
-    // Raw pointers, not onTapDown: inside a scroll view that one waits, and a
-    // quick tap would show nothing at all.
-    return Listener(
-      onPointerDown: widget.enabled ? _press : null,
-      onPointerMove: (event) {
-        if ((event.position - _start).distance > kTouchSlop) _cancel();
-      },
-      onPointerUp: (_) => _lift(),
-      onPointerCancel: (_) => _cancel(),
-      child: GestureDetector(
-        behavior: HitTestBehavior.opaque,
-        onTap: widget.enabled ? widget.onTap : null,
-        child: Padding(
-          padding: EdgeInsets.only(bottom: depth),
-          child: AnimatedScale(
-            scale: down ? widget.pressedScale : 1,
-            duration: duration,
-            curve: curve,
-            child: TweenAnimationBuilder<double>(
-              tween: Tween(end: down ? 1 : 0),
-              duration: duration,
-              curve: curve,
-              child: widget.child,
-              builder: (context, t, child) => Transform.translate(
-                offset: Offset(0, (depth - 1) * t),
-                child: DecoratedBox(
-                  decoration: BoxDecoration(
-                    borderRadius: widget.radius,
-                    boxShadow: [
-                      BoxShadow(
-                        color: widget.edge,
-                        // The spring overshoots; the edge never turns inside out.
-                        offset: Offset(0, math.max(1, depth - (depth - 1) * t)),
-                      ),
-                    ],
-                  ),
-                  child: child,
-                ),
-              ),
-            ),
-          ),
-        ),
-      ),
-    );
-  }
 }
 
 class LearnCard extends StatelessWidget {

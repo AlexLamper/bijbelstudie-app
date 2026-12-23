@@ -44,7 +44,6 @@ import '../../features/profile/present/badges_screen.dart';
 import '../../features/profile/present/favorite_verses_screen.dart';
 import '../../features/profile/present/bible_progress_screen.dart';
 import '../../features/profile/present/profile_screen.dart';
-import '../../features/profile/present/profile_tab_icon.dart';
 import '../../features/profile/present/profile_tab_beacon.dart';
 import '../../features/search/present/search_screen.dart';
 import '../../features/learn/present/learn_screen.dart';
@@ -112,7 +111,7 @@ class MainScaffold extends ConsumerWidget {
           child: SafeArea(
             top: false,
             child: SizedBox(
-              height: 60,
+              height: 64,
               child: Row(
                 children: [
                   for (var i = 0; i < _items.length; i++)
@@ -163,6 +162,7 @@ class MainScaffold extends ConsumerWidget {
       'Studie',
       '/studies',
       TourAnchorIds.navStudies,
+      lucide: LucideIcons.graduationCap,
     ),
     _NavItemData(
       Icons.edit_note_outlined,
@@ -258,34 +258,38 @@ class _NavItem extends StatelessWidget {
               // highlighted mostly empty space and the neighbouring tabs' margins.
               TourAnchor(
                 id: item.tourAnchorId,
-                // The Profiel tab wears the reader's own photo: the last tab
-                // in a row reads as "me", and "me" is a face.
                 child: item.route == '/profile'
                     ? ProfileTabBeacon(
                         active: active,
-                        child: ProfileTabIcon(active: active),
+                        child: LucideIcon(
+                          LucideIcons.user,
+                          size: 23,
+                          color: color,
+                          strokeWidth: 1.9,
+                        ),
                       )
                     : item.lucide != null
                     ? LucideIcon(
                         item.lucide!,
-                        size: 21,
+                        size: item.route == '/studies' ? 24 : 23,
                         color: color,
-                        strokeWidth: active ? 2.3 : 1.9,
+                        // Thin, active or not (besluit Alex).
+                        strokeWidth: 1.9,
                       )
                     : Icon(
                         active ? item.activeIcon : item.icon,
-                        size: 21,
+                        size: 23,
                         color: color,
                       ),
               ),
-              const SizedBox(height: 4),
+              const SizedBox(height: 5),
               Text(
                 item.label,
                 style: TextStyle(
                   fontFamily: AppTheme.sansFontName,
-                  fontSize: 10.5,
+                  fontSize: 11,
                   height: 1,
-                  fontWeight: active ? FontWeight.w600 : FontWeight.w500,
+                  fontWeight: active ? FontWeight.w700 : FontWeight.w600,
                   color: color,
                 ),
               ),

@@ -6,7 +6,7 @@ import 'pressable.dart';
 /// One option of a [SegmentedTrack]: a plain [label], or a [builder] for
 /// anything richer (a glyph, a sample, an icon over a caption).
 ///
-/// The builder gets the colour its content should be drawn in - accent when
+/// The builder gets the colour its content should be drawn in - ink when
 /// selected, muted otherwise. The same colour is also set as the ambient
 /// [DefaultTextStyle] and [IconTheme], so a bare `Text` or `Icon` picks it up
 /// without reading it.
@@ -22,7 +22,7 @@ class SegmentedTrackSegment {
 }
 
 /// A full-width segmented control: a sunken track with a raised thumb that
-/// slides to the chosen option, whose content turns accent.
+/// slides to the chosen option, whose content turns to ink.
 ///
 /// Unlike [AppSegmentedControl] (a compact pill that sits beside a title) this
 /// one fills its row and splits it evenly, so it also carries richer segments
@@ -51,13 +51,14 @@ class SegmentedTrack extends StatelessWidget {
     // Light: white thumb on the grey page tone. Dark: the page tone is darker
     // than the card, so the track still reads as sunken and the thumb as lifted.
     final thumbColor =
-        AppTheme.isDark ? AppTheme.darkPaperSunkenStrong : AppTheme.lightPaperRaised;
+        AppTheme.surface;
 
     return Container(
       padding: const EdgeInsets.all(3),
       decoration: BoxDecoration(
-        color: AppTheme.paper,
+        color: AppTheme.paperSunken,
         borderRadius: BorderRadius.circular(AppTheme.radiusMd),
+        border: Border.all(color: AppTheme.rule),
       ),
       child: Stack(
         children: [
@@ -101,7 +102,7 @@ class SegmentedTrack extends StatelessWidget {
 
   Widget _segment(BuildContext context, int index, bool isSelected) {
     final segment = segments[index];
-    final color = isSelected ? AppTheme.teal : AppTheme.inkMuted;
+    final color = isSelected ? AppTheme.ink : AppTheme.inkMuted;
     final content = segment.builder != null
         ? segment.builder!(context, isSelected, color)
         : Text(
@@ -133,9 +134,9 @@ class SegmentedTrack extends StatelessWidget {
                 child: DefaultTextStyle.merge(
                   style: TextStyle(
                     fontFamily: AppTheme.sansFontName,
-                    fontSize: 13,
+                    fontSize: 13.5,
                     height: 1.2,
-                    fontWeight: isSelected ? FontWeight.w600 : FontWeight.w500,
+                    fontWeight: FontWeight.w600,
                     color: color,
                   ),
                   child: content,

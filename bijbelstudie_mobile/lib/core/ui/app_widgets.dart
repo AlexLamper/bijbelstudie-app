@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../theme/app_theme.dart';
+import 'app_button.dart';
 import 'pressable.dart';
 
 export 'pressable.dart';
@@ -567,46 +568,16 @@ class SiteButton extends StatelessWidget {
   final bool loading;
 
   @override
-  Widget build(BuildContext context) {
-    final action = loading ? null : onPressed;
-    return Pressable(
-      enabled: action != null,
-      child: SizedBox(
-        height: height,
-        width: expand ? double.infinity : null,
-        child: FilledButton(
-          onPressed: AppHaptics.tap(action),
-          // The theme sets `minimumSize: Size.fromHeight(48)`, i.e. an *infinite*
-          // minimum width. Inside a Row that swallows the whole line and starves
-          // the flexible siblings, so a non-expanding button must drop it.
-          style: expand ? null : _compactStyle(height),
-          child: loading
-              ? const SizedBox(
-                  width: 18,
-                  height: 18,
-                  child: CircularProgressIndicator(
-                    strokeWidth: 2,
-                    color: Colors.white,
-                  ),
-                )
-              : Row(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    if (icon != null) ...[
-                      Icon(icon, size: 16),
-                      const SizedBox(width: 8),
-                    ],
-                    Text(label),
-                    if (trailingIcon != null) ...[
-                      const SizedBox(width: 8),
-                      Icon(trailingIcon, size: 16),
-                    ],
-                  ],
-                ),
-        ),
-      ),
-    );
-  }
+  Widget build(BuildContext context) => AppButton(
+    label: label,
+    onPressed: onPressed,
+    leading: icon,
+    trailing: trailingIcon,
+    size: height <= 38 ? AppButtonSize.small : AppButtonSize.large,
+    height: height,
+    expand: expand,
+    loading: loading,
+  );
 }
 
 /// Secondary action - `border border-gray-200 bg-white text-foreground`.
@@ -627,31 +598,15 @@ class SiteOutlineButton extends StatelessWidget {
   final bool expand;
 
   @override
-  Widget build(BuildContext context) {
-    return Pressable(
-      enabled: onPressed != null,
-      child: SizedBox(
-        height: height,
-        width: expand ? double.infinity : null,
-        child: OutlinedButton(
-          onPressed: AppHaptics.tap(onPressed),
-          // See [SiteButton.build]: the theme's infinite minimum width has to go
-          // when the button shares a Row with flexible content.
-          style: expand ? null : _compactStyle(height),
-          child: Row(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              if (icon != null) ...[
-                Icon(icon, size: 16),
-                const SizedBox(width: 8),
-              ],
-              Text(label),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
+  Widget build(BuildContext context) => AppButton(
+    label: label,
+    onPressed: onPressed,
+    kind: AppButtonKind.secondary,
+    leading: icon,
+    size: height <= 38 ? AppButtonSize.small : AppButtonSize.large,
+    height: height,
+    expand: expand,
+  );
 }
 
 /// The white pill button that sits on the teal hero - `bg-white rounded-xl
@@ -701,19 +656,6 @@ class OnBrandButton extends StatelessWidget {
   }
 }
 
-/// Style override for buttons that must size to their label instead of to the
-/// full line. Only the properties that need to differ are set, so everything
-/// else still comes from the theme.
-ButtonStyle _compactStyle(double height) {
-  return ButtonStyle(
-    minimumSize: WidgetStatePropertyAll<Size>(Size(0, height)),
-    padding: const WidgetStatePropertyAll<EdgeInsetsGeometry>(
-      EdgeInsets.symmetric(horizontal: 14),
-    ),
-    tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-  );
-}
-
 /// A rule-separated list row, as used by every settings and notes list.
 class RuleListTile extends StatelessWidget {
   const RuleListTile({
@@ -760,14 +702,14 @@ class SiteProgressBar extends StatelessWidget {
   const SiteProgressBar({
     super.key,
     required this.value,
-    this.height = 6,
+    this.height = 8,
     this.color,
   });
 
   final double value;
   final double height;
 
-  /// Null means the brand accent; see [IconChip.color].
+  /// Kept for the callers; a progress bar is always green.
   final Color? color;
 
   @override
@@ -778,7 +720,7 @@ class SiteProgressBar extends StatelessWidget {
         value: value.clamp(0.0, 1.0),
         minHeight: height,
         backgroundColor: Theme.of(context).colorScheme.surfaceContainerHighest,
-        color: color ?? AppTheme.teal,
+        color: AppTheme.lightTeal,
       ),
     );
   }
@@ -890,7 +832,8 @@ class AppSegmentedControl extends StatelessWidget {
       padding: const EdgeInsets.all(3),
       decoration: BoxDecoration(
         color: AppTheme.paperSunken,
-        borderRadius: BorderRadius.circular(10),
+        borderRadius: BorderRadius.circular(12),
+        border: Border.all(color: AppTheme.rule),
       ),
       child: Row(
         mainAxisSize: MainAxisSize.min,
@@ -906,21 +849,30 @@ class AppSegmentedControl extends StatelessWidget {
                   onChanged(i);
                 },
                 child: Container(
-                  padding: const EdgeInsets.symmetric(horizontal: 15, vertical: 7),
+                  height: 32,
+                  alignment: Alignment.center,
+                  padding: const EdgeInsets.symmetric(horizontal: 14),
                   decoration: BoxDecoration(
-                    color: i == selectedIndex ? AppTheme.tealFill : Colors.transparent,
-                    borderRadius: BorderRadius.circular(8),
+                    color: i == selectedIndex ? AppTheme.surface : Colors.transparent,
+                    borderRadius: BorderRadius.circular(9),
+                    boxShadow: i == selectedIndex
+                        ? const [
+                            BoxShadow(
+                              color: Color(0x1F111827),
+                              blurRadius: 3,
+                              offset: Offset(0, 1),
+                            ),
+                          ]
+                        : null,
                   ),
                   child: Text(
                     labels[i],
                     style: TextStyle(
                       fontFamily: AppTheme.sansFontName,
-                      fontSize: 13,
+                      fontSize: 13.5,
                       height: 1.2,
-                      fontWeight: i == selectedIndex
-                          ? FontWeight.w600
-                          : FontWeight.w500,
-                      color: i == selectedIndex ? Colors.white : AppTheme.inkMuted,
+                      fontWeight: FontWeight.w600,
+                      color: i == selectedIndex ? AppTheme.ink : AppTheme.inkMuted,
                     ),
                   ),
                 ),
@@ -959,16 +911,18 @@ class AppFilterPill extends StatelessWidget {
           behavior: HitTestBehavior.opaque,
           onTap: AppHaptics.select(onTap),
           child: Container(
+            constraints: const BoxConstraints(minHeight: 34),
             padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 7),
             decoration: BoxDecoration(
-              color: selected ? AppTheme.teal : Colors.transparent,
+              color: selected ? AppTheme.tealFill : AppTheme.surface,
               borderRadius: BorderRadius.circular(AppTheme.radiusPill),
-              border: selected ? null : Border.all(color: AppTheme.rule),
+              border: Border.all(
+                color: selected ? AppTheme.tealFill : AppTheme.rule,
+              ),
             ),
             child: Text(
               label,
               style: AppTheme.pillLabel.copyWith(
-                fontWeight: selected ? FontWeight.w600 : FontWeight.w500,
                 color: selected ? Colors.white : AppTheme.inkSoft,
               ),
             ),
@@ -999,7 +953,7 @@ class AppUnderlineTabs extends StatelessWidget {
     this.padding = EdgeInsets.zero,
     this.bottomGap = 10,
     this.labelSize,
-    this.underlineWidth = 2,
+    this.underlineWidth = 3,
     this.underlineRadius = 0,
     this.underlineOffset = 0,
   });
@@ -1041,7 +995,8 @@ class AppUnderlineTabs extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final accent = activeColor ?? AppTheme.teal;
+    final accent = activeColor ?? AppTheme.tealStrong;
+    final rule = activeColor ?? AppTheme.lightTeal;
 
     return SingleChildScrollView(
       scrollDirection: Axis.horizontal,
@@ -1066,7 +1021,7 @@ class AppUnderlineTabs extends StatelessWidget {
                   child: Builder(
                     builder: (context) {
                       final selected = i == selectedIndex;
-                      final color = selected ? accent : AppTheme.inkFaint;
+                      final color = selected ? accent : AppTheme.inkMuted;
                       return Column(
                         mainAxisSize: MainAxisSize.min,
                         crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -1086,9 +1041,6 @@ class AppUnderlineTabs extends StatelessWidget {
                                 labels[i],
                                 style: AppTheme.tabLabel.copyWith(
                                   fontSize: labelSize,
-                                  fontWeight: selected
-                                      ? FontWeight.w600
-                                      : FontWeight.w500,
                                   color: color,
                                 ),
                               ),
@@ -1100,7 +1052,7 @@ class AppUnderlineTabs extends StatelessWidget {
                             child: Container(
                               height: underlineWidth,
                               decoration: BoxDecoration(
-                                color: selected ? accent : Colors.transparent,
+                                color: selected ? rule : Colors.transparent,
                                 borderRadius: BorderRadius.circular(
                                   underlineRadius,
                                 ),
