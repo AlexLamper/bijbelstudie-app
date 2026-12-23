@@ -1,0 +1,306 @@
+{
+ "title": "Eerlijk en met maat",
+ "chapter": 25,
+ "book": "Deuteronomium",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Grenzen en eerlijkheid",
+   "body": "De wetten gaan hier over straf, over een dier aan het werk, over een familie zonder zoon, over eerlijke handel en over een oude vijand.",
+   "facts": [
+    {
+     "icon": "scroll",
+     "label": "Oudsten",
+     "value": "Leiders die bij de stadspoort recht spraken"
+    },
+    {
+     "icon": "family",
+     "label": "Naam",
+     "value": "Voortleven van een familie door nakomelingen"
+    },
+    {
+     "icon": "warning",
+     "label": "Amalek",
+     "value": "Een volk dat Israël na de uittocht aanviel"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-deuteronomium_25_context",
+   "kind": "Meerkeuze",
+   "q": "Wie waren de oudsten?",
+   "options": [
+    "Priesters die de offers brachten",
+    "Leiders van de stad die recht spraken",
+    "Soldaten die de poort bewaakten"
+   ],
+   "answer": 1,
+   "exp": "Bij de poort zaten de oudsten. Daar werden geschillen behandeld.",
+   "passage": {
+    "chapter": 25,
+    "from": 7,
+    "to": 8
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Deuteronomium 25",
+   "scenes": [
+    {
+     "title": "Straf met een grens",
+     "ref": "Deuteronomium 25:1-4",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Hebben twee mensen ruzie, dan spreekt de rechter de onschuldige vrij en de schuldige schuldig. Soms volgt een lijfstraf met slagen."
+      },
+      {
+       "k": "text",
+       "text": "Er is een uiterste: nooit meer dan veertig slagen. Anders wordt de ander vernederd, en hij blijft je broeder."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 25,
+        "from": 4,
+        "to": 4
+       }
+      },
+      {
+       "k": "text",
+       "text": "Een os die graan dorst, loopt over de oogst om de korrels los te trappen. Je bindt zijn bek niet dicht. Hij mag onder het werk eten."
+      }
+     ]
+    },
+    {
+     "title": "Een naam bewaren",
+     "ref": "Deuteronomium 25:5-10",
+     "icon": "family",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Sterft een man zonder zoon, dan trouwt zijn broer met de weduwe. De eerste zoon telt dan als kind van de overleden broer. Zo blijft zijn naam bestaan."
+      },
+      {
+       "k": "text",
+       "text": "Wil de broer niet, dan gaat de vrouw naar de oudsten. Blijft hij weigeren, dan trekt zij zijn schoen uit en spuwt hem in het gezicht."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is het doel van dit huwelijk?",
+       "options": [
+        "De overleden broer houdt zo een naam in Israël",
+        "De broer krijgt zo een grotere akker",
+        "De weduwe gaat zo terug naar haar ouders"
+       ],
+       "answer": 0,
+       "reply": "Het gaat om de naam en de familie van de gestorven man (25:6)."
+      }
+     ]
+    },
+    {
+     "title": "Eerlijke gewichten",
+     "ref": "Deuteronomium 25:11-16",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Na een harde strafregel over een gevecht, die we hier overslaan, komt de handel aan bod."
+      },
+      {
+       "k": "text",
+       "text": "Gebruik niet twee soorten weegstenen of maten, een grote en een kleine. Dan koop je met de ene en verkoop je met de andere, en bedrieg je."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 25,
+        "from": 15,
+        "to": 16
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waarom zijn twee soorten gewichten verboden?",
+       "options": [
+        "Omdat ze te duur zijn om te maken",
+        "Omdat je er een ander mee kunt bedriegen",
+        "Omdat alleen de oudsten mogen wegen"
+       ],
+       "answer": 1,
+       "reply": "Handel moet eerlijk zijn, of je nu koopt of verkoopt."
+      }
+     ]
+    },
+    {
+     "title": "Vergeet Amalek niet",
+     "ref": "Deuteronomium 25:17-19",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Na de uittocht viel Amalek de zwakke mensen achteraan aan, toen het volk moe was. Amalek had geen eerbied voor God."
+      },
+      {
+       "k": "text",
+       "text": "Als Israël rust heeft in het land, moet het de herinnering aan Amalek uitwissen. Dat is een harde opdracht. Veel lezers vinden dit moeilijk, en christenen leggen het verschillend uit."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-deuteronomium_25_volgorde",
+   "q": "Zet de onderwerpen in de volgorde van het hoofdstuk.",
+   "items": [
+    "Een grens aan lijfstraffen",
+    "Trouwen met de weduwe van een broer",
+    "Eerlijke maten en gewichten",
+    "De herinnering aan Amalek"
+   ],
+   "exp": "Het hoofdstuk gaat van rechtspraak via familie en handel naar Amalek.",
+   "passage": {
+    "chapter": 25,
+    "from": 1,
+    "to": 19
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek in deze verzen naar het woord eerlijk, of naar wat daarop lijkt. Waar gaat het om maat houden?",
+   "passages": [
+    {
+     "chapter": 25,
+     "from": 1,
+     "to": 4
+    },
+    {
+     "chapter": 25,
+     "from": 13,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_25_straf",
+   "kind": "Meerkeuze",
+   "q": "Waarom mag een straf niet eindeloos doorgaan?",
+   "options": [
+    "Omdat de rechter anders te lang bezig is",
+    "Omdat de ander dan vernederd wordt",
+    "Omdat de familie dan moet betalen"
+   ],
+   "answer": 1,
+   "exp": "Ook een schuldige blijft een broeder en mag niet verachtelijk worden (25:3).",
+   "passage": {
+    "chapter": 25,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_25_maten",
+   "kind": "Meerkeuze",
+   "q": "Wat is er mis met twee verschillende maten in huis?",
+   "options": [
+    "Je kunt er anderen mee bedriegen",
+    "Ze nemen te veel plaats in",
+    "Alleen priesters mogen meten"
+   ],
+   "answer": 0,
+   "exp": "Met een grote en een kleine maat bevoordeel je jezelf. God keurt dat onrecht af (25:16).",
+   "passage": {
+    "chapter": 25,
+    "from": 13,
+    "to": 16
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_25_denk",
+   "kind": "Denkvraag",
+   "q": "Wat past bij de regel over de dorsende os?",
+   "options": [
+    "Een dier mag nooit werken",
+    "Een dier is alleen nuttig als het niets eet",
+    "Wie werkt, mag ook iets van de opbrengst hebben"
+   ],
+   "answer": 2,
+   "exp": "De os werkt aan het graan en mag er ook van eten.",
+   "passage": {
+    "chapter": 25,
+    "from": 4,
+    "to": 4
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_25_koppel",
+   "pairs": [
+    [
+     "De schuldige",
+     "hooguit veertig slagen"
+    ],
+    [
+     "De broer",
+     "trouwt met de weduwe"
+    ],
+    [
+     "Amalek",
+     "viel de zwakken aan"
+    ]
+   ],
+   "exp": "Zie vers 3, 5 en 18.",
+   "passage": {
+    "chapter": 25,
+    "from": 3,
+    "to": 18
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Paulus en de os",
+   "body": "Paulus haalt de regel over de os aan. Hij gebruikt die om te zeggen dat wie werkt voor het evangelie daar ook van mag leven.",
+   "passages": [
+    {
+     "book": "1 Korinthe",
+     "chapter": 9,
+     "from": 9,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Waar is het voor jou verleidelijk om met twee maten te meten: een voor jezelf en een voor een ander?"
+  }
+ ]
+}

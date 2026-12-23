@@ -1,0 +1,302 @@
+{
+ "title": "Wie hoort erbij?",
+ "chapter": 23,
+ "book": "Deuteronomium",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een volk rond God",
+   "body": "Dit hoofdstuk gaat over wie bij de bijeenkomst van het volk mag horen, over het legerkamp en over eerlijk omgaan met elkaar.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Vergadering",
+     "value": "De officiële gemeenschap van Israël voor de HEER"
+    },
+    {
+     "icon": "crowd",
+     "label": "Buurvolken",
+     "value": "Ammon, Moab en Edom woonden dicht bij Israël"
+    },
+    {
+     "icon": "hand",
+     "label": "Gelofte",
+     "value": "Een belofte die je vrijwillig aan God doet"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-deuteronomium_23_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is een gelofte?",
+   "options": [
+    "Een vaste belasting voor het leger",
+    "Een vrijwillige belofte aan God",
+    "Een lening tussen twee buren"
+   ],
+   "answer": 1,
+   "exp": "Niemand hoeft een gelofte te doen. Wie het doet, belooft iets aan God.",
+   "passage": {
+    "chapter": 23,
+    "from": 21,
+    "to": 23
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Deuteronomium 23",
+   "scenes": [
+    {
+     "title": "Wie mag erbij?",
+     "ref": "Deuteronomium 23:1-8",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Sommige mensen mogen niet bij de vergadering horen. Eerst volgen regels over lichaam en afkomst, die we hier overslaan. Daarna gaat het over volken."
+      },
+      {
+       "k": "text",
+       "text": "Ammonieten en Moabieten blijven buiten. Ze gaven Israël onderweg geen brood en water, en er werd Bileam ingehuurd om Israël te vervloeken."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 23,
+        "from": 5,
+        "to": 5
+       }
+      },
+      {
+       "k": "text",
+       "text": "Voor Edomieten en Egyptenaren is het anders. Edom is familie, en in Egypte woonde Israël als vreemdeling. Hun nakomelingen mogen er in de derde generatie bij."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom mag Israël een Egyptenaar niet verafschuwen?",
+       "options": [
+        "Egypte had Israël onderweg brood en water gegeven",
+        "Israël heeft zelf als vreemdeling in zijn land gewoond",
+        "Egyptenaren zijn directe familie van Israël"
+       ],
+       "answer": 1,
+       "reply": "Ondanks alles wat er gebeurd is, moet Israël dit onthouden (23:7)."
+      }
+     ]
+    },
+    {
+     "title": "Het kamp",
+     "ref": "Deuteronomium 23:9-14",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Trekt het leger uit, dan gelden regels om het kamp schoon te houden. De lichamelijke details slaan we over."
+      },
+      {
+       "k": "text",
+       "text": "De reden is bijzonder: de HEER trekt zelf mee in het kamp, om Israël te redden. Daarom moet het kamp heilig zijn. Heilig betekent: apart, passend bij God."
+      }
+     ]
+    },
+    {
+     "title": "Vluchten en lenen",
+     "ref": "Deuteronomium 23:15-20",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een slaaf die van zijn heer is weggevlucht, mag je niet uitleveren. Hij mag zelf kiezen waar hij gaat wonen en je mag hem niet onderdrukken."
+      },
+      {
+       "k": "text",
+       "text": "Ook vraag je geen rente aan iemand van je eigen volk. Rente is extra betalen boven wat je leende. Aan een buitenlander mag het wel."
+      },
+      {
+       "k": "ask",
+       "q": "Wat moet Israël doen met een gevluchte slaaf?",
+       "options": [
+        "Hem terugsturen naar zijn heer",
+        "Hem als slaaf in eigen dienst nemen",
+        "Hem bij zich laten wonen en niet onderdrukken"
+       ],
+       "answer": 2,
+       "reply": "De vluchteling krijgt bescherming en mag zelf een woonplaats kiezen."
+      }
+     ]
+    },
+    {
+     "title": "Beloven en plukken",
+     "ref": "Deuteronomium 23:21-25",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Beloof je iets aan God, stel het dan niet uit. Niets beloven is geen zonde. Maar wat je zegt, moet je doen."
+      },
+      {
+       "k": "text",
+       "text": "Loop je door de wijngaard van een ander, dan mag je druiven eten tot je genoeg hebt. Je neemt niets mee in een mand."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 23,
+        "from": 25,
+        "to": 25
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Twee korte stukken over vrijheid en grenzen. Wat mag wel, en waar houdt het op?",
+   "passages": [
+    {
+     "chapter": 23,
+     "from": 15,
+     "to": 16
+    },
+    {
+     "chapter": 23,
+     "from": 21,
+     "to": 25
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_23_gelofte",
+   "kind": "Meerkeuze",
+   "q": "Wat zegt de tekst over een belofte aan God?",
+   "options": [
+    "Iedereen moet minstens een belofte doen",
+    "Je hoeft niets te beloven, maar wat je belooft, doe je",
+    "Een belofte mag je later altijd terugnemen"
+   ],
+   "answer": 1,
+   "exp": "Niet beloven is geen zonde. Wel beloven en niet doen is dat wel (23:21-23).",
+   "passage": {
+    "chapter": 23,
+    "from": 21,
+    "to": 23
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_23_druiven",
+   "kind": "Meerkeuze",
+   "q": "Wat mag je in de wijngaard van een ander?",
+   "options": [
+    "Daar eten tot je genoeg hebt, zonder iets mee te nemen",
+    "Een mand vullen voor je gezin",
+    "Niets aanraken zonder te betalen"
+   ],
+   "answer": 0,
+   "exp": "Honger stillen mag, oogsten niet (23:24).",
+   "passage": {
+    "chapter": 23,
+    "from": 24,
+    "to": 24
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_23_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom moet het legerkamp heilig zijn?",
+   "options": [
+    "Omdat vijanden het kamp kunnen zien",
+    "Omdat de priesters er de baas zijn",
+    "Omdat de HEER zelf in het kamp aanwezig is"
+   ],
+   "answer": 2,
+   "exp": "God trekt mee om te redden. Dat vraagt om eerbied, ook in gewone dingen (23:14).",
+   "passage": {
+    "chapter": 23,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_23_koppel",
+   "pairs": [
+    [
+     "Moabieten",
+     "gaven geen brood en water"
+    ],
+    [
+     "Egyptenaar",
+     "in zijn land woonde Israël"
+    ],
+    [
+     "Gevluchte slaaf",
+     "niet uitleveren"
+    ]
+   ],
+   "exp": "Zie vers 3-4, 7 en 15.",
+   "passage": {
+    "chapter": 23,
+    "from": 3,
+    "to": 15
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een vrouw uit Moab",
+   "body": "Het boek Ruth vertelt over Ruth, een Moabitische vrouw. Zij trouwt met Boaz in Bethlehem en wordt de overgrootmoeder van koning David. Uitleggers denken verschillend over hoe dit past bij de regel uit dit hoofdstuk.",
+   "passages": [
+    {
+     "book": "Ruth",
+     "chapter": 4,
+     "from": 13,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Aren plukken",
+   "body": "Ook de leerlingen van Jezus plukken aren als zij door het graan lopen. De farizeeën hebben er kritiek op dat zij dit op de sabbat doen.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 12,
+     "from": 1,
+     "to": 2
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Heb je weleens iets beloofd wat je daarna moeilijk vond om te doen? Wat hielp je?"
+  }
+ ]
+}

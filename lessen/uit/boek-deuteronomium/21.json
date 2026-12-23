@@ -1,0 +1,31 @@
+{"title":"Schuld, rechten en zorg","chapter":21,"book":"Deuteronomium","steps":[
+{"t":"info","stage":"Context","title":"Lastige gevallen","body":"Dit hoofdstuk behandelt losse gevallen: een onbekende dader, een gevangen vrouw, een erfenis, een opstandige zoon en een terechtgestelde. Sommige regels zijn nu moeilijk te lezen.","facts":[
+{"icon":"people","label":"Oudsten","value":"De oudere mannen die een stad besturen"},
+{"icon":"crown","label":"Eerstgeboorterecht","value":"Het recht van de oudste zoon op een dubbel deel"},
+{"icon":"warning","label":"Die tijd","value":"Deze wetten horen bij de samenleving van toen"}]},
+{"t":"mc","stage":"Context","id":"boek-deuteronomium_21_context","kind":"Meerkeuze","q":"Wat is het eerstgeboorterecht?","options":["Het recht om als eerste te trouwen","Het recht van de oudste zoon op een dubbel deel","Het recht om de stad te besturen"],"answer":1,"exp":"De oudste zoon krijgt van de erfenis een dubbel deel (21:17).","passage":{"chapter":21,"from":17,"to":17}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Deuteronomium 21","scenes":[
+{"title":"Niemand weet wie het deed","ref":"Deuteronomium 21:1-9","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"Er ligt iemand dood in het veld en niemand weet wie het deed. Men meet welke stad het dichtst bij is."},
+{"k":"text","text":"De oudsten van die stad doden een jonge koe in een onbewerkt dal. Zij wassen hun handen en zeggen dat zij dit bloed niet vergoten hebben."},
+{"k":"text","text":"Ze vragen God om vergeving voor zijn volk. Een onschuldige dood mag niet zomaar voorbijgaan."},
+{"k":"ask","q":"Wat laten de oudsten zien door hun handen te wassen?","options":["Dat zij de dader gevonden hebben","Dat zij het land willen verkopen","Dat zij geen schuld hebben aan deze dood"],"answer":2,"reply":"Zij spreken het ook uit: hun handen deden het niet en hun ogen zagen het niet (21:7)."}]},
+{"title":"Een gevangen vrouw","ref":"Deuteronomium 21:10-14","icon":"house","place":null,"visual":"none","beats":[
+{"k":"text","text":"Een soldaat wil een vrouw trouwen die in de oorlog gevangen is. Zij krijgt eerst een maand om over haar ouders te rouwen."},
+{"k":"text","text":"Wil hij haar later niet meer, dan gaat ze vrij weg. Hij mag haar niet verkopen."},
+{"k":"text","text":"Haar eigen wil wordt bij het huwelijk niet gevraagd. Dat is voor lezers van nu heel moeilijk. Het hoort bij die tijd."}]},
+{"title":"De oudste blijft de oudste","ref":"Deuteronomium 21:15-17","icon":"family","place":null,"visual":"none","beats":[
+{"k":"text","text":"Een man heeft twee vrouwen en houdt meer van de een. De oudste zoon is van de andere vrouw."},
+{"k":"text","text":"De vader mag zijn lievelingszoon dan niet voortrekken. De oudste houdt zijn dubbele deel."},
+{"k":"ask","q":"Wat mag de vader niet doen?","options":["De jongere zoon van zijn liefste vrouw voortrekken","Zijn oudste zoon een dubbel deel geven","Zijn bezit onder zijn zonen verdelen"],"answer":0,"reply":"Gevoelens van de vader nemen het recht van de zoon niet weg."}]},
+{"title":"Twee zware regels","ref":"Deuteronomium 21:18-23","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Een zoon die blijft weigeren te luisteren, kan door zijn ouders voor de oudsten gebracht worden. De wet schrijft de doodstraf voor."},
+{"k":"text","text":"Dat is voor lezers van nu heel moeilijk. Het hoort bij Israël in die tijd en is geen opdracht aan ons."},
+{"k":"text","text":"Wordt iemand na de doodstraf aan een paal gehangen, dan moet hij dezelfde dag begraven worden. Wie daar hangt, geldt als vervloekt."}]}]},
+{"t":"read","stage":"Lezen","wise":"Let op hoe de oudsten samen verantwoordelijkheid nemen, ook al weet niemand wie de dader is.","passages":[{"chapter":21,"from":1,"to":9}]},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_21_onbekend","kind":"Meerkeuze","q":"Welke stad moet iets doen als de dader onbekend is?","options":["De stad die het dichtst bij de dode ligt","De stad waar de priesters wonen","De grootste stad van het land"],"answer":0,"exp":"Men meet de afstand tot de steden rondom (21:2-3).","passage":{"chapter":21,"from":2,"to":3}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_21_denk","kind":"Denkvraag","q":"Waarom doet de stad iets, ook als niemand de schuldige kent?","options":["Omdat de stad dan een beloning krijgt","Omdat een onschuldige dood het hele volk aangaat","Omdat de koe anders niet gebruikt wordt"],"answer":1,"exp":"Zij bidden dat God de schuld niet op zijn volk legt (21:8).","passage":{"chapter":21,"from":8,"to":9}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_21_erf","kind":"Meerkeuze","q":"Een vader houdt meer van zijn jongste zoon. Wie krijgt het dubbele deel?","options":["De oudste zoon","De jongste zoon","De zoon die de vader zelf kiest"],"answer":0,"exp":"De voorkeur van de vader verandert het recht van de oudste niet (21:15-17).","passage":{"chapter":21,"from":15,"to":17}},
+{"t":"match","stage":"Begrip","id":"boek-deuteronomium_21_koppel","pairs":[["De oudsten","wassen hun handen"],["De oudste zoon","krijgt een dubbel deel"],["De dode aan het hout","nog die dag begraven"]],"exp":"Zie de verzen 6, 17 en 23.","passage":{"chapter":21,"from":6,"to":23}},
+{"t":"info","stage":"Verdieping","title":"Vervloekt aan het hout","body":"Paulus haalt het laatste vers aan als hij over het kruis schrijft. Christus hing aan het hout en werd zo een vloek voor ons, om ons van de vloek van de wet te verlossen.","passages":[{"book":"Galaten","chapter":3,"from":13,"to":14}]},
+{"t":"reflect","stage":"Verdieping","q":"Bij welk onrecht voel jij je betrokken, ook al heb je het zelf niet gedaan?"}]}

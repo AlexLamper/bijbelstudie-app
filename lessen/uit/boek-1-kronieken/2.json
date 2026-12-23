@@ -1,0 +1,314 @@
+{
+ "title": "De familie van Juda",
+ "chapter": 2,
+ "book": "1 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Waarom Juda vooraan staat",
+   "body": "Na de ballingschap wonen vooral mensen uit Juda weer in het land. In hun lijst komt Juda daarom als eerste stam uitgebreid aan bod. Uit Juda komt ook David, de grote koning.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Stam",
+     "value": "Een grote familiegroep die van één zoon van Israël afstamt"
+    },
+    {
+     "icon": "crown",
+     "label": "David",
+     "value": "Komt uit de stam Juda"
+    },
+    {
+     "icon": "question",
+     "label": "Vraag",
+     "value": "Wie hoort er bij de familie?"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-kronieken_2_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom krijgt de stam Juda hier zoveel aandacht?",
+   "options": [
+    "Uit Juda komt David, en veel lezers horen bij deze stam",
+    "Juda was de oudste van alle zonen van Israël",
+    "Juda was de enige zoon die zelf kinderen kreeg"
+   ],
+   "answer": 0,
+   "exp": "De lezers komen vooral uit Juda, en koning David stamt uit deze familie.",
+   "passage": {
+    "chapter": 2,
+    "from": 1,
+    "to": 4
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door 1 Kronieken 2",
+   "scenes": [
+    {
+     "title": "Een begin met scheuren",
+     "ref": "1 Kronieken 2:1-4",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Eerst staan de twaalf zonen van Israël genoemd. Daarna gaat het meteen over Juda."
+      },
+      {
+       "k": "text",
+       "text": "Zijn eerste zoon Er deed wat slecht was in de ogen van de HEER, en de HEER liet hem sterven."
+      },
+      {
+       "k": "text",
+       "text": "Tamar was de schoondochter van Juda. Zij kreeg van hem twee zonen: Perez en Zerah. In Genesis 38 lees je dat haar eerst onrecht was aangedaan en dat Juda dat erkende."
+      },
+      {
+       "k": "ask",
+       "q": "Wat valt op aan dit begin van de familie van Juda?",
+       "options": [
+        "Alleen de goede daden worden verteld",
+        "De vrouwen worden nergens genoemd",
+        "Ook pijnlijke dingen worden gewoon genoemd"
+       ],
+       "answer": 2,
+       "reply": "De lijst maakt de familie niet mooier dan zij was. Toch gaat de lijn door."
+      }
+     ]
+    },
+    {
+     "title": "Schade voor het hele volk",
+     "ref": "1 Kronieken 2:5-8",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Verderop staat Achan. In sommige vertalingen heet hij Achar."
+      },
+      {
+       "k": "text",
+       "text": "Hij nam iets voor zichzelf uit de buit die voor God bestemd was. Daarmee bracht hij heel Israël in de problemen."
+      },
+      {
+       "k": "text",
+       "text": "De lezers weten uit hun eigen geschiedenis dat ontrouw veel kapot kan maken. Zijn naam blijft toch in de familie staan."
+      }
+     ]
+    },
+    {
+     "title": "Van Ram naar David",
+     "ref": "1 Kronieken 2:9-17",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu volgt een belangrijke rij. Via Ram komt de lijn bij Boaz, de man die in het boek Ruth met Ruth trouwt."
+      },
+      {
+       "k": "text",
+       "text": "De rij loopt door tot Isaï en zijn zonen. De laatste die bij hen genoemd wordt, is David."
+      },
+      {
+       "k": "text",
+       "text": "In 1 Samuël 16 lees je dat David de jongste was en op de schapen paste, toen God hem liet zalven als koning. Zalven is olie op iemands hoofd gieten als teken."
+      },
+      {
+       "k": "ask",
+       "q": "Wat weet je uit 1 Samuël 16 over David toen hij gezalfd werd?",
+       "options": [
+        "Hij was de oudste zoon en al een bekende soldaat",
+        "Hij was de jongste en paste op de schapen",
+        "Hij was een priester die in de tempel werkte"
+       ],
+       "answer": 1,
+       "reply": "Niet de voor de hand liggende zoon werd gekozen. In deze lijst staat hij als laatste van de broers."
+      }
+     ]
+    },
+    {
+     "title": "Een knecht wordt familie",
+     "ref": "1 Kronieken 2:18-41",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Daarna volgen de takken van Kaleb en Jerahmeël, familie van Ram."
+      },
+      {
+       "k": "text",
+       "text": "Midden in die namen staat een klein verhaal. Sesan had geen zonen, alleen dochters."
+      },
+      {
+       "k": "text",
+       "text": "Hij had een knecht uit Egypte, Jarha. Sesan gaf zijn dochter aan hem tot vrouw."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 34,
+        "to": 35
+       }
+      },
+      {
+       "k": "text",
+       "text": "Hun zoon Attai zet de familie voort. Een buitenlandse knecht krijgt zo een plaats in de stam Juda."
+      }
+     ]
+    },
+    {
+     "title": "Dorpen en beroepen",
+     "ref": "1 Kronieken 2:42-55",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Aan het slot gaan namen van mensen en plaatsen door elkaar, zoals Bethlehem en Hebron."
+      },
+      {
+       "k": "text",
+       "text": "Ook families van schrijvers worden genoemd. Zo ziet de lezer: dit is niet alleen koningsfamilie, maar een heel volk met dorpen en werk."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op de paar plekken waar de namenrij ineens een klein verhaal wordt. Wat leer je daar over de familie?",
+   "passages": [
+    {
+     "chapter": 2,
+     "from": 3,
+     "to": 7
+    },
+    {
+     "chapter": 2,
+     "from": 9,
+     "to": 17
+    },
+    {
+     "chapter": 2,
+     "from": 34,
+     "to": 35
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_2_begrip1",
+   "kind": "Wie is het?",
+   "q": "Ik kwam uit Egypte, was knecht en trouwde met de dochter van mijn heer. Wie ben ik?",
+   "options": [
+    "Achan",
+    "Boaz",
+    "Jarha"
+   ],
+   "answer": 2,
+   "exp": "Sesan had geen zonen en gaf zijn dochter aan zijn knecht Jarha (2:34-35).",
+   "passage": {
+    "chapter": 2,
+    "from": 34,
+    "to": 35
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_2_koppel",
+   "pairs": [
+    [
+     "Tamar",
+     "schoondochter van Juda"
+    ],
+    [
+     "Achan",
+     "nam van wat voor God bestemd was"
+    ],
+    [
+     "Boaz",
+     "trouwt in het boek Ruth met Ruth"
+    ]
+   ],
+   "exp": "Tamar staat in vers 4, Achan in vers 7 en Boaz in vers 11-12.",
+   "passage": {
+    "chapter": 2,
+    "from": 4,
+    "to": 12
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_2_begrip2",
+   "kind": "Denkvraag",
+   "q": "Wat kon een teruggekeerde Judeeër leren van deze eerlijke familielijst?",
+   "options": [
+    "Dat een familie met fouten en vreemdelingen toch bij Gods volk hoort",
+    "Dat je alleen meetelt als je familie nooit fout is geweest",
+    "Dat het verleden er voor het volk niet meer toe doet"
+   ],
+   "answer": 0,
+   "exp": "Er, Tamar, Achan en Jarha staan allemaal in de lijst. Toch komt uit deze stam David voort.",
+   "passage": {
+    "chapter": 2,
+    "from": 3,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_2_begrip3",
+   "kind": "Meerkeuze",
+   "q": "Wat liet Achan zien over de gevolgen van wat één mens doet?",
+   "options": [
+    "Het raakt alleen die ene mens zelf",
+    "Het kan een heel volk in moeilijkheden brengen",
+    "Het wordt na een tijd vanzelf vergeten"
+   ],
+   "answer": 1,
+   "exp": "Bij Achan staat dat hij Israël in de problemen bracht (2:7).",
+   "passage": {
+    "chapter": 2,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Tamar in het Nieuwe Testament",
+   "body": "Mattheüs begint zijn evangelie ook met een geslachtsregister. Hij noemt Tamar daarin met name, als een van de voormoeders van Jezus. Dat is bijzonder, want zo'n lijst noemt meestal vooral de vaders.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 1,
+     "from": 3,
+     "to": 6
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Is er iets in de geschiedenis van jouw familie dat je liever weglaat? Wat doet het met je dat deze lijst dat niet doet?"
+  }
+ ]
+}

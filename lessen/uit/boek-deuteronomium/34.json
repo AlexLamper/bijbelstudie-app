@@ -1,0 +1,344 @@
+{
+ "title": "Mozes ziet het land",
+ "chapter": 34,
+ "book": "Deuteronomium",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het laatste hoofdstuk",
+   "body": "Mozes heeft afscheid genomen. Nu gaat hij de berg op, zoals God hem vroeg. Veel uitleggers denken dat iemand anders dit na zijn dood opschreef.",
+   "facts": [
+    {
+     "icon": "mountain",
+     "label": "Nebo",
+     "value": "Een berg in Moab, tegenover Jericho"
+    },
+    {
+     "icon": "people",
+     "label": "Jozua",
+     "value": "De opvolger van Mozes"
+    },
+    {
+     "icon": "calendar",
+     "label": "Rouw",
+     "value": "Een tijd van verdriet om iemand die gestorven is"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-deuteronomium_34_context",
+   "kind": "Meerkeuze",
+   "q": "Waar ligt de berg Nebo volgens de inleiding?",
+   "options": [
+    "In Egypte, bij de grote rivier",
+    "Midden in de stad Jeruzalem",
+    "In Moab, tegenover Jericho"
+   ],
+   "answer": 2,
+   "exp": "Mozes klimt in Moab omhoog, op een plek tegenover Jericho (34:1).",
+   "passage": {
+    "chapter": 34,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Deuteronomium 34",
+   "scenes": [
+    {
+     "title": "Uitzicht vanaf de berg",
+     "ref": "Deuteronomium 34:1-4",
+     "icon": "mountain",
+     "place": "Berg Nebo",
+     "visual": "map",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes klimt van de vlakte van Moab de berg Nebo op. De HEER laat hem het land zien."
+      },
+      {
+       "k": "text",
+       "text": "Zijn blik gaat van Gilead en Dan naar het gebied van de stammen, tot de vlakte bij Jericho en Zoar."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 34,
+        "from": 4,
+        "to": 4
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat mag Mozes wel en niet?",
+       "options": [
+        "Hij mag het land zien, maar er niet in",
+        "Hij mag er wonen, maar geen leider meer zijn",
+        "Hij mag er even in en moet dan terug"
+       ],
+       "answer": 0,
+       "reply": "God laat hem het beloofde land zien. Oversteken zal hij niet (34:4)."
+      }
+     ]
+    },
+    {
+     "title": "De knecht van de HEER sterft",
+     "ref": "Deuteronomium 34:5-8",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Daar in Moab sterft Mozes, de knecht van de HEER, zoals de HEER gezegd had."
+      },
+      {
+       "k": "text",
+       "text": "Hij wordt begraven in een dal. Veel lezers begrijpen dat God dat zelf doet. Niemand weet waar het graf is."
+      },
+      {
+       "k": "text",
+       "text": "Mozes is oud, maar zijn ogen zijn nog helder en zijn kracht is niet weg."
+      },
+      {
+       "k": "text",
+       "text": "Het volk huilt om hem, dertig dagen lang."
+      }
+     ]
+    },
+    {
+     "title": "Jozua gaat verder",
+     "ref": "Deuteronomium 34:9-9",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jozua krijgt van God wijsheid. Mozes had eerder zijn handen op hem gelegd, als teken dat Jozua hem zou opvolgen."
+      },
+      {
+       "k": "text",
+       "text": "Het volk luistert naar Jozua en doet wat de HEER aan Mozes had opgedragen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat laat zien dat het werk doorgaat?",
+       "options": [
+        "Het volk blijft voor altijd in Moab",
+        "Het volk luistert nu naar Jozua",
+        "Het volk zoekt een koning in Egypte"
+       ],
+       "answer": 1,
+       "reply": "Mozes is gestorven, maar God geeft een nieuwe leider (34:9)."
+      }
+     ]
+    },
+    {
+     "title": "Niemand zoals Mozes",
+     "ref": "Deuteronomium 34:10-12",
+     "icon": "book",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het boek kijkt terug. Er kwam in Israël geen profeet meer zoals Mozes. Een profeet spreekt namens God."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 34,
+        "from": 10,
+        "to": 10
+       }
+      },
+      {
+       "k": "text",
+       "text": "God kende hem van aangezicht tot aangezicht, dus heel dichtbij. Door hem deed God grote tekenen in Egypte en voor de ogen van Israël."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "Wat zag Mozes?",
+   "focus": [
+    "Berg Nebo",
+    "Jericho"
+   ],
+   "notes": {
+    "Berg Nebo": "Hier kijkt Mozes uit over het land en hier in Moab eindigt zijn leven (34:1-5).",
+    "Jericho": "De stad tegenover de berg. De vlakte daar hoort bij wat Mozes ziet (34:1-3)."
+   },
+   "tasks": [
+    {
+     "q": "Waar stond Mozes toen hij het land zag?",
+     "place": "Berg Nebo",
+     "exp": "Hij klom de berg Nebo op (34:1)."
+    },
+    {
+     "q": "Welke stad lag tegenover die berg?",
+     "place": "Jericho",
+     "exp": "De berg ligt recht tegenover Jericho (34:1)."
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-deuteronomium_34_volgorde",
+   "q": "Zet het laatste hoofdstuk in de goede volgorde",
+   "items": [
+    "Mozes ziet het land",
+    "Mozes sterft in Moab",
+    "Het volk rouwt om hem",
+    "Het volk luistert naar Jozua"
+   ],
+   "exp": "Uitzicht (1-4), sterven (5-6), rouw (8) en dan Jozua (9).",
+   "passage": {
+    "chapter": 34,
+    "from": 1,
+    "to": 9
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees dit hoofdstuk in alle rust helemaal uit. Let op de woorden waarmee Mozes wordt beschreven.",
+   "passages": [
+    {
+     "chapter": 34,
+     "from": 1,
+     "to": 12
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_34_graf",
+   "kind": "Meerkeuze",
+   "q": "Wat vertelt het hoofdstuk over het graf van Mozes?",
+   "options": [
+    "Het volk bouwt er een groot gedenkteken",
+    "Jozua neemt het lichaam mee over de Jordaan",
+    "Niemand weet waar het is"
+   ],
+   "answer": 2,
+   "exp": "De plek is onbekend gebleven (34:6).",
+   "passage": {
+    "chapter": 34,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_34_jozua",
+   "kind": "Meerkeuze",
+   "q": "Wat had Mozes bij Jozua gedaan?",
+   "options": [
+    "Hij had hem zijn eigen land gegeven",
+    "Hij had zijn handen op hem gelegd",
+    "Hij had hem een geschreven lied gegeven"
+   ],
+   "answer": 1,
+   "exp": "Jozua is vol wijsheid, want Mozes had hem de handen opgelegd (34:9).",
+   "passage": {
+    "chapter": 34,
+    "from": 9,
+    "to": 9
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_34_koppel",
+   "pairs": [
+    [
+     "De HEER",
+     "laat Mozes het land zien"
+    ],
+    [
+     "Het volk",
+     "huilt om Mozes"
+    ],
+    [
+     "Jozua",
+     "krijgt wijsheid"
+    ]
+   ],
+   "exp": "Zie 34:1, 34:8 en 34:9.",
+   "passage": {
+    "chapter": 34,
+    "from": 1,
+    "to": 9
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_34_denk",
+   "kind": "Denkvraag",
+   "q": "Waarin was Mozes volgens het slot bijzonder?",
+   "options": [
+    "Hij was de sterkste krijgsman van het volk",
+    "God kende hem van heel dichtbij en werkte door hem",
+    "Hij had als enige het hele land doorgereisd"
+   ],
+   "answer": 1,
+   "exp": "Het slot noemt zijn nabijheid bij God en de tekenen die God door hem deed (34:10-12).",
+   "passage": {
+    "chapter": 34,
+    "from": 10,
+    "to": 12
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Mozes op een andere berg",
+   "body": "In het evangelie verschijnt Mozes samen met Elia, op een hoge berg waar Jezus straalt. Daar spreekt Mozes met Jezus.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 17,
+     "from": 1,
+     "to": 3
+    }
+   ]
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een knecht en de Zoon",
+   "body": "De brief aan de Hebreeën noemt Mozes een trouwe dienaar in Gods huis. Christus is volgens de brief nog meer: de Zoon die over dat huis staat.",
+   "passages": [
+    {
+     "book": "Hebreeën",
+     "chapter": 3,
+     "from": 5,
+     "to": 6
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Mozes mocht het land zien, en anderen maakten de reis af. Van wie heb jij iets ontvangen waar die ander zelf aan begonnen was?"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{"title":"Een open hand","chapter":15,"book":"Deuteronomium","steps":[
+{"t":"info","stage":"Context","title":"Elke zeven jaar opnieuw","body":"Wie arm werd, moest soms lenen of zelfs zichzelf als knecht verkopen. Dit hoofdstuk geeft regels zodat dat niet voor altijd hoeft te duren.","facts":[
+{"icon":"calendar","label":"Vrijlating","value":"In het zevende jaar worden schulden losgelaten"},
+{"icon":"hand","label":"Schuldheer","value":"Iemand die iets heeft uitgeleend"},
+{"icon":"warning","label":"Slavernij","value":"Mensen konden verkocht worden om voor een ander te werken"}]},
+{"t":"mc","stage":"Context","id":"boek-deuteronomium_15_context","kind":"Meerkeuze","q":"Wat gebeurt er volgens de wet in het zevende jaar?","options":["Alle grond wordt opnieuw verkocht","Niemand mag nog iets uitlenen","Schulden van volksgenoten worden losgelaten"],"answer":2,"exp":"Wie aan een volksgenoot geleend heeft, eist het dan niet meer op (15:1-2).","passage":{"chapter":15,"from":1,"to":2}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Deuteronomium 15","scenes":[
+{"title":"Schulden loslaten","ref":"Deuteronomium 15:1-6","icon":"calendar","place":null,"visual":"none","beats":[
+{"k":"text","text":"Na zeven jaar laat een schuldeiser los wat een volksgenoot hem schuldig is. Van een buitenlander mag hij het wel terugvragen."},
+{"k":"text","text":"Mozes zegt dat er niemand arm hoeft te zijn: God zal het land zegenen, als het volk goed naar Hem luistert."}]},
+{"title":"Niet je hand dichtdoen","ref":"Deuteronomium 15:7-11","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"Is er toch een arme? Dan mag je hart niet hard worden. Je opent je hand en leent hem genoeg voor wat hij nodig heeft."},
+{"k":"text","text":"Mozes kent de slimme gedachte: het zevende jaar komt eraan, dus nu leen ik niets meer. Dat noemt hij zonde."},
+{"k":"verse","passage":{"chapter":15,"from":11,"to":11}},
+{"k":"ask","q":"Welke gedachte keurt Mozes hier af?","options":["Ik leen niets, want straks moet ik het kwijtschelden","Ik leen iets, ook al krijg ik het niet terug","Ik geef de arme genoeg voor wat hij nodig heeft"],"answer":0,"reply":"Rekenen mag het geven niet tegenhouden. God vraagt om geven zonder tegenzin (15:9-10)."}]},
+{"title":"Vrij na zes jaar","ref":"Deuteronomium 15:12-18","icon":"road","place":"Egypte","visual":"none","beats":[
+{"k":"text","text":"Een Hebreeuwse man of vrouw die verkocht is, werkt zes jaar. In het zevende jaar gaat die vrij weg, en niet met lege handen: met vee, graan en wijn."},
+{"k":"text","text":"De reden: Israël was zelf slaaf in Egypte en God heeft het bevrijd."},
+{"k":"text","text":"Wil een knecht uit liefde voor het gezin blijven, dan wordt zijn oor doorboord. Daarna is hij voor altijd knecht."},
+{"k":"text","text":"Dit is eerlijk gezegd nog steeds slavernij. De wet stelt grenzen, maar schaft haar niet af. Voor lezers van nu is dat moeilijk."},
+{"k":"ask","q":"Waarom moet Israël een knecht goed laten gaan?","options":["Omdat de koning dat controleert","Omdat het zelf slaaf is geweest en bevrijd werd","Omdat de knecht anders nooit meer werkt"],"answer":1,"reply":"Wie weet hoe slavernij is en wat bevrijding is, moet daar zelf naar handelen (15:15)."}]},
+{"title":"Het eerste jong","ref":"Deuteronomium 15:19-23","icon":"food","place":null,"visual":"none","beats":[
+{"k":"text","text":"Elk eerstgeboren mannelijk dier van koe of schaap is voor God. Het gezin eet het op de plek die God kiest."},
+{"k":"text","text":"Heeft het dier een gebrek, dan wordt het niet geofferd. Men mag het thuis eten, maar zonder het bloed."}]}]},
+{"t":"read","stage":"Lezen","wise":"Let op de lichaamsdelen: hart, hand en oog. Wat doen ze bij iemand die wil geven, en wat bij iemand die niet wil?","passages":[{"chapter":15,"from":7,"to":15}]},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_15_arme","kind":"Meerkeuze","q":"Wat vraagt Mozes als een volksgenoot arm is?","options":["Wachten tot het zevende jaar voorbij is","Hem alleen met goede raad helpen","Ruim lenen wat hij nodig heeft"],"answer":2,"exp":"Je opent je hand en leent genoeg voor zijn tekort (15:8).","passage":{"chapter":15,"from":7,"to":8}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_15_denk","kind":"Denkvraag","q":"Waarom krijgt een vrijgelaten knecht vee, graan en wijn mee?","options":["Zodat hij niet met lege handen opnieuw moet beginnen","Zodat hij later weer terug moet komen","Zodat hij de tienden niet hoeft te geven"],"answer":0,"exp":"Vrijheid zonder iets om van te leven is moeilijk. Daarom geeft de meester van zijn zegen mee (15:13-14).","passage":{"chapter":15,"from":13,"to":14}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_15_blijven","kind":"Meerkeuze","q":"Wanneer blijft een knecht voor altijd bij zijn meester?","options":["Als hij zelf wil blijven omdat hij van het gezin houdt","Als de meester hem niets wil meegeven","Als het zevende jaar een slechte oogst geeft"],"answer":0,"exp":"De knecht zegt zelf dat hij niet weg wil gaan (15:16-17).","passage":{"chapter":15,"from":16,"to":17}},
+{"t":"match","stage":"Begrip","id":"boek-deuteronomium_15_koppel","pairs":[["Het zevende jaar","schulden en knechten vrij"],["De arme","een open hand"],["Het eerste jong","is voor de HEER"]],"exp":"Zie de verzen 1, 11, 12 en 19.","passage":{"chapter":15,"from":11,"to":12}},
+{"t":"info","stage":"Verdieping","title":"Armen zullen er blijven","body":"Vers 4 en vers 11 lijken te botsen. Het eerste schetst hoe het kan zijn als het volk luistert, het tweede hoe het in werkelijkheid gaat. Jezus zegt later ook dat de armen er altijd zullen zijn.","passages":[{"book":"Johannes","chapter":12,"from":8,"to":8}]},
+{"t":"reflect","stage":"Verdieping","q":"Wanneer vind jij het lastig om iets te geven zonder te rekenen wat je ervoor terugkrijgt?"}]}

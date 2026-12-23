@@ -1,0 +1,325 @@
+{
+ "title": "Kiezen voor het leven",
+ "chapter": 30,
+ "book": "Deuteronomium",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Na de waarschuwing hoop",
+   "body": "In de hoofdstukken hiervoor sprak Mozes over zegen en vloek. Nu kijkt hij verder: ook als het misgaat, is er een weg terug.",
+   "facts": [
+    {
+     "icon": "road",
+     "label": "Bekeren",
+     "value": "Je omkeren en weer naar God toe gaan"
+    },
+    {
+     "icon": "heart",
+     "label": "Hart",
+     "value": "In de Bijbel de plek van denken, willen en kiezen"
+    },
+    {
+     "icon": "people",
+     "label": "Tegen wie",
+     "value": "Het volk Israël, vlak voor het het land in gaat"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-deuteronomium_30_context",
+   "kind": "Meerkeuze",
+   "q": "Wat betekent bekeren?",
+   "options": [
+    "Verhuizen naar een ander land",
+    "Je omkeren en weer naar God toe gaan",
+    "Een offer brengen bij de tent"
+   ],
+   "answer": 1,
+   "exp": "Bekeren is omkeren. In dit hoofdstuk gaat het om terugkomen bij God (30:2).",
+   "passage": {
+    "chapter": 30,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Deuteronomium 30",
+   "scenes": [
+    {
+     "title": "Een weg terug",
+     "ref": "Deuteronomium 30:1-5",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes denkt aan een tijd waarin het volk verspreid is over andere landen. Dan gaan ze nadenken over zijn woorden."
+      },
+      {
+       "k": "text",
+       "text": "Als ze terugkeren naar God en met heel hun hart naar Hem luisteren, ontfermt Hij zich over hen. Ontfermen is: medelijden hebben en helpen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 30,
+        "from": 4,
+        "to": 4
+       }
+      },
+      {
+       "k": "text",
+       "text": "Ver weg is voor God niet te ver. Hij brengt hen weer in het land van hun voorouders."
+      },
+      {
+       "k": "ask",
+       "q": "Wat belooft God aan het volk dat terugkeert?",
+       "options": [
+        "Dat Hij hen verzamelt en terugbrengt",
+        "Dat zij in het verre land rijk worden",
+        "Dat zij nooit meer hoeven te luisteren"
+       ],
+       "answer": 0,
+       "reply": "Waar ze ook terechtkomen, God kan hen terughalen (30:3-5)."
+      }
+     ]
+    },
+    {
+     "title": "Een nieuw hart",
+     "ref": "Deuteronomium 30:6-10",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God vraagt niet alleen iets, Hij belooft ook iets. Hij zal hun hart besnijden."
+      },
+      {
+       "k": "text",
+       "text": "Besnijdenis was het teken dat je bij Gods volk hoorde. Bij het hart is het een beeld: God maakt van binnen open en gewillig."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 30,
+        "from": 6,
+        "to": 6
+       }
+      },
+      {
+       "k": "text",
+       "text": "Dan kan het volk God liefhebben. God is weer blij over hen en zegent hun werk en hun land."
+      }
+     ]
+    },
+    {
+     "title": "Niet te ver weg",
+     "ref": "Deuteronomium 30:11-14",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Is Gods gebod te moeilijk om te kennen? Mozes zegt nee."
+      },
+      {
+       "k": "text",
+       "text": "Niemand hoeft naar de hemel te klimmen of de zee over te steken om het op te halen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 30,
+        "from": 14,
+        "to": 14
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat wil Mozes zeggen met de hemel en de zee?",
+       "options": [
+        "Dat alleen reizigers Gods wil kunnen leren",
+        "Dat God te ver weg is om te bereiken",
+        "Dat het volk Gods woord al dichtbij heeft"
+       ],
+       "answer": 2,
+       "reply": "Het woord is er al: in hun mond en in hun hart (30:14)."
+      }
+     ]
+    },
+    {
+     "title": "Leven en dood",
+     "ref": "Deuteronomium 30:15-20",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes legt twee wegen voor het volk: leven en het goede, of de dood en het kwade."
+      },
+      {
+       "k": "text",
+       "text": "De weg van het leven is: God liefhebben, in zijn wegen gaan en zijn geboden houden. Wie zich afkeert naar andere goden, houdt het in het land niet vol."
+      },
+      {
+       "k": "text",
+       "text": "Hemel en aarde zijn getuigen. Mozes roept het volk op om het leven te kiezen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 30,
+        "from": 20,
+        "to": 20
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-deuteronomium_30_volgorde",
+   "q": "Zet de gedachten van Mozes in de goede volgorde",
+   "items": [
+    "Wie terugkeert, wordt weer verzameld",
+    "God vernieuwt het hart",
+    "Het gebod is niet ver weg",
+    "Kies tussen leven en dood"
+   ],
+   "exp": "Eerst de weg terug (1-5), dan het nieuwe hart (6-10), het woord dichtbij (11-14) en de keuze (15-20).",
+   "passage": {
+    "chapter": 30,
+    "from": 1,
+    "to": 20
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek in dit stuk naar het woord liefhebben. Hoe hangt liefde hier samen met luisteren en leven?",
+   "passages": [
+    {
+     "chapter": 30,
+     "from": 15,
+     "to": 20
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_30_hart",
+   "kind": "Meerkeuze",
+   "q": "Wie zorgt voor de besnijdenis van het hart?",
+   "options": [
+    "De priesters bij de tent",
+    "De HEER zelf",
+    "De ouders van elk kind"
+   ],
+   "answer": 1,
+   "exp": "God belooft dat Hij het doet, zodat zij Hem kunnen liefhebben (30:6).",
+   "passage": {
+    "chapter": 30,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_30_dichtbij",
+   "kind": "Meerkeuze",
+   "q": "Waar is het woord van God volgens Mozes?",
+   "options": [
+    "In de mond en in het hart van het volk",
+    "Aan de overkant van de grote zee",
+    "Hoog in de hemel, buiten bereik"
+   ],
+   "answer": 0,
+   "exp": "Het is niet verborgen en niet ver (30:11-14).",
+   "passage": {
+    "chapter": 30,
+    "from": 11,
+    "to": 14
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_30_koppel",
+   "pairs": [
+    [
+     "Verspreide mensen",
+     "worden door God weer verzameld"
+    ],
+    [
+     "Hemel en aarde",
+     "zijn getuigen van de keuze"
+    ],
+    [
+     "Andere goden",
+     "trekken het hart van God weg"
+    ]
+   ],
+   "exp": "Zie 30:3-4, 30:19 en 30:17.",
+   "passage": {
+    "chapter": 30,
+    "from": 3,
+    "to": 19
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_30_leven",
+   "kind": "Denkvraag",
+   "q": "Wat hoort volgens Mozes bij het kiezen van het leven?",
+   "options": [
+    "Zorgen dat je nooit meer een fout maakt",
+    "God liefhebben, naar Hem luisteren en bij Hem blijven",
+    "Zo veel mogelijk bezit verzamelen in het land"
+   ],
+   "answer": 1,
+   "exp": "Mozes beschrijft het als een band met God: liefhebben, luisteren en vasthouden (30:20).",
+   "passage": {
+    "chapter": 30,
+    "from": 19,
+    "to": 20
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Paulus leest dit hoofdstuk",
+   "body": "Paulus haalt de woorden over het woord dat dichtbij is aan in zijn brief aan de Romeinen. Hij betrekt ze op het geloof in Christus: je hoeft Hem niet zelf uit de hemel of uit de dood te halen. God heeft Hem al gegeven.",
+   "passages": [
+    {
+     "book": "Romeinen",
+     "chapter": 10,
+     "from": 6,
+     "to": 9
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Mozes zegt dat het woord dichtbij is. Welke zin uit een van deze lessen is bij jou blijven hangen, en waarom juist die?"
+  }
+ ]
+}

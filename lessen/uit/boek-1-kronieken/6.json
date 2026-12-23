@@ -1,0 +1,280 @@
+{
+ "title": "Levi: dienen bij God",
+ "chapter": 6,
+ "book": "1 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Wie mag er dienen?",
+   "body": "De stam Levi had een eigen taak: de dienst voor God. Na de ballingschap was het belangrijk om te weten wie daar echt bij hoorde. Ezra vertelt dat priesters die hun afkomst niet konden aantonen, niet mochten dienen.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Levieten",
+     "value": "De mannen van de stam Levi, helpers bij de dienst voor God"
+    },
+    {
+     "icon": "pray",
+     "label": "Priesters",
+     "value": "Nakomelingen van Aäron; zij brengen de offers"
+    },
+    {
+     "icon": "book",
+     "label": "Telling",
+     "value": "Soms is 6:1-15 daar 5:27-41 en schuift de rest van hoofdstuk 6 op"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-kronieken_6_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom moest een priester na de ballingschap zijn afkomst kunnen aantonen?",
+   "options": [
+    "Omdat de priesters ook koning van Juda wilden worden",
+    "Omdat elke priester een eigen stuk land moest verkopen",
+    "Omdat alleen de nakomelingen van Aäron priester mochten zijn"
+   ],
+   "answer": 2,
+   "exp": "Het priesterschap ging over van vader op zoon in de familie van Aäron. Zonder register was dat niet te bewijzen.",
+   "passage": {
+    "chapter": 6,
+    "from": 49,
+    "to": 53
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door 1 Kronieken 6",
+   "scenes": [
+    {
+     "title": "De lijn van de priesters",
+     "ref": "1 Kronieken 6:1-15",
+     "icon": "scroll",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Levi had drie zonen: Gerson, Kahath en Merari. Uit Kahath komen Aäron, Mozes en Mirjam."
+      },
+      {
+       "k": "text",
+       "text": "Van Aäron loopt een lange rij priesters. Bij één staat erbij dat hij dienst deed in de tempel die Salomo bouwde."
+      },
+      {
+       "k": "text",
+       "text": "De rij eindigt bij Jozadak. Hij ging mee in ballingschap. Ezra 3 vertelt dat zijn zoon Jesua na de terugkeer het altaar weer opbouwt."
+      },
+      {
+       "k": "ask",
+       "q": "Wat liet deze rij de teruggekeerde mensen zien?",
+       "options": [
+        "De priesterfamilie was na de ballingschap niet verdwenen",
+        "Er had nooit een priester in de tempel van Salomo gewerkt",
+        "De priesters kwamen uit de stam Juda"
+       ],
+       "answer": 0,
+       "reply": "Van Aäron tot de ballingschap, en daarna verder: de dienst kon opnieuw beginnen."
+      }
+     ]
+    },
+    {
+     "title": "Zangers voor het huis van God",
+     "ref": "1 Kronieken 6:31-47",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David gaf sommige Levieten de taak om te zingen bij het huis van God, nadat de ark daar een rustplaats had. De ark is de kist van Gods verbond."
+      },
+      {
+       "k": "text",
+       "text": "Drie zangers staan vooraan: Heman, Asaf en Ethan. Heman is een kleinzoon van de profeet Samuël."
+      },
+      {
+       "k": "text",
+       "text": "In zijn voorouders staat ook Korach. Die kwam in opstand tegen Mozes en kwam om. Maar Numeri 26 zegt dat zijn zonen niet stierven."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is opvallend aan de afkomst van de zanger Heman?",
+       "options": [
+        "Hij komt als enige niet uit de stam Levi",
+        "Hij stamt af van Korach, die ooit tegen Mozes opstond",
+        "Hij is een zoon van koning David zelf"
+       ],
+       "answer": 1,
+       "reply": "Een familie met een donkere bladzijde mag later zingen voor God."
+      }
+     ]
+    },
+    {
+     "title": "Offers en verzoening",
+     "ref": "1 Kronieken 6:48-53",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De andere Levieten deden allerlei werk bij de tent en het huis van God."
+      },
+      {
+       "k": "text",
+       "text": "Aäron en zijn zonen brachten de offers op de altaren. Zij deden verzoening voor Israël: het weer goedmaken tussen God en het volk."
+      },
+      {
+       "k": "text",
+       "text": "Ze deden dat zoals Mozes, de dienaar van God, had geboden."
+      }
+     ]
+    },
+    {
+     "title": "Wonen tussen de stammen",
+     "ref": "1 Kronieken 6:54-81",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Levi kreeg geen eigen gebied zoals de andere stammen. De Levieten kregen steden met weidegrond, verspreid over het land."
+      },
+      {
+       "k": "text",
+       "text": "Een daarvan was Hebron, een vrijstad: een plaats waar iemand die per ongeluk een ander had gedood, veilig kon zijn."
+      },
+      {
+       "k": "text",
+       "text": "Zo woonden dienaren van God overal in Israël, midden tussen de andere stammen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "In sommige vertalingen telt dit hoofdstuk anders; zoek dan 6:16-17 en 6:33-34. Let op wie hier welke taak krijgt.",
+   "passages": [
+    {
+     "chapter": 6,
+     "from": 31,
+     "to": 32
+    },
+    {
+     "chapter": 6,
+     "from": 48,
+     "to": 49
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_6_begrip1",
+   "kind": "Meerkeuze",
+   "q": "Waar woonden de Levieten?",
+   "options": [
+    "Allemaal samen in één eigen landstreek",
+    "Alleen in tenten rondom de stad Jeruzalem",
+    "In steden verspreid tussen de andere stammen"
+   ],
+   "answer": 2,
+   "exp": "Zij kregen geen eigen gebied, maar steden bij de andere stammen.",
+   "passage": {
+    "chapter": 6,
+    "from": 64,
+    "to": 64
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_6_koppel",
+   "pairs": [
+    [
+     "Heman",
+     "zanger en kleinzoon van Samuël"
+    ],
+    [
+     "Aäron",
+     "bracht met zijn zonen de offers"
+    ],
+    [
+     "Jozadak",
+     "ging mee in ballingschap"
+    ]
+   ],
+   "exp": "Jozadak staat in vers 15, Heman in vers 33 en Aäron in vers 49.",
+   "passage": {
+    "chapter": 6,
+    "from": 15,
+    "to": 49
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_6_begrip2",
+   "kind": "Denkvraag",
+   "q": "Waarom besteedt de schrijver zoveel ruimte aan de stam Levi?",
+   "options": [
+    "De dienst bij de tempel moest na de terugkeer weer goed beginnen",
+    "De Levieten waren de beste soldaten van het hele volk",
+    "De Levieten moesten een nieuwe koning uit hun stam kiezen"
+   ],
+   "answer": 0,
+   "exp": "Zangers, helpers en priesters waren nodig voor de eredienst, en hun afkomst gaf hun die taak.",
+   "passage": {
+    "chapter": 6,
+    "from": 48,
+    "to": 49
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_6_begrip3",
+   "kind": "Wie is het?",
+   "q": "Ik werd in ballingschap weggevoerd, en mijn zoon hielp later het altaar bouwen. Wie ben ik?",
+   "options": [
+    "Heman",
+    "Jozadak",
+    "Korach"
+   ],
+   "answer": 1,
+   "exp": "Jozadak ging mee in ballingschap (6:15). Zijn zoon Jesua bouwde volgens Ezra 3:2 mee aan het altaar.",
+   "passage": {
+    "chapter": 6,
+    "from": 15,
+    "to": 15
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "God als erfdeel",
+   "body": "In Numeri 18 zegt God tegen Aäron dat hij geen land als erfdeel krijgt, omdat God zelf zijn deel is. De Levieten werden onderhouden door wat het volk gaf. Hun plek in het land herinnerde daaraan.",
+   "passages": [
+    {
+     "book": "Numeri",
+     "chapter": 18,
+     "from": 20,
+     "to": 21
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Zingen, helpen, offeren: ieder had een eigen taak. Wat is iets dat jij kunt doen voor anderen of voor God?"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{"title":"Anders eten, samen vieren","chapter":14,"book":"Deuteronomium","steps":[
+{"t":"info","stage":"Context","title":"Een volk dat bij God hoort","body":"Mozes noemt Israël kinderen van de HEER en een heilig volk. Heilig betekent: apart gezet voor God. Dat is te zien aan gewone dingen, zoals eten en geld.","facts":[
+{"icon":"food","label":"Rein en onrein","value":"Rein eten mag Israël eten, onrein eten niet"},
+{"icon":"grain","label":"Tienden","value":"Een tiende deel van de oogst, dat Israël apart houdt"},
+{"icon":"people","label":"Leviet","value":"Iemand van de stam Levi, zonder eigen land in Israël"}]},
+{"t":"mc","stage":"Context","id":"boek-deuteronomium_14_context","kind":"Meerkeuze","q":"Wat betekent het dat Israël een heilig volk is?","options":["Het is apart gezet om bij God te horen","Het is groter dan alle andere volken","Het maakt nooit meer een fout"],"answer":0,"exp":"God heeft Israël uit alle volken gekozen als zijn eigen volk (14:2).","passage":{"chapter":14,"from":2,"to":2}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Deuteronomium 14","scenes":[
+{"title":"Kinderen van de HEER","ref":"Deuteronomium 14:1-2","icon":"family","place":null,"visual":"none","beats":[
+{"k":"text","text":"Volken rondom konden rouwen door zich te snijden of een stuk van het hoofd kaal te scheren. Israël mag dat niet doen voor een dode."},
+{"k":"text","text":"De reden: zij zijn kinderen van de HEER. Hij heeft hen gekozen om zijn eigen volk te zijn."}]},
+{"title":"Wat wel en niet op tafel komt","ref":"Deuteronomium 14:3-21","icon":"food","place":null,"visual":"none","beats":[
+{"k":"text","text":"Er volgt een lijst. Landdieren mogen als ze gespleten hoeven hebben en herkauwen. Een kameel of een varken mag dus niet."},
+{"k":"text","text":"Uit het water mag alles met vinnen en schubben. Bij de vogels worden er veel genoemd die niet mogen, zoals de arend en de raaf."},
+{"k":"text","text":"Een dier dat vanzelf is gestorven eet Israël niet. En een geitje wordt niet gekookt in de melk van zijn moeder."},
+{"k":"ask","q":"Welke reden klinkt bij deze regels?","options":["Vlees is te duur voor gewone mensen","Israël is een heilig volk voor de HEER","Alle dieren zijn van de koning"],"answer":1,"reply":"Het eten herinnert elke dag aan de vraag bij wie het volk hoort (14:21)."}]},
+{"title":"Feest met de tienden","ref":"Deuteronomium 14:22-27","icon":"grain","place":null,"visual":"none","beats":[
+{"k":"text","text":"Van de oogst gaat een tiende apart. Daarvan eet het gezin zelf, op de plek die God kiest, om eerbied voor Hem te leren."},
+{"k":"text","text":"Is die plek te ver om alles mee te dragen? Dan verkoopt men het, neemt het geld mee en koopt daar eten en drinken."},
+{"k":"verse","passage":{"chapter":14,"from":26,"to":26}},
+{"k":"ask","q":"Wat doet een gezin als de gekozen plek te ver weg is?","options":["Het slaat dat jaar de tienden over","Het geeft de oogst aan een buurman","Het ruilt de tienden voor geld en neemt dat mee"],"answer":2,"reply":"Zo kan ook wie ver woont meevieren. De Leviet mag daarbij niet vergeten worden."}]},
+{"title":"Het derde jaar","ref":"Deuteronomium 14:28-29","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"Elk derde jaar blijven de tienden in de eigen stad. Ze zijn dan voor de Leviet, de vreemdeling, de wees en de weduwe."},
+{"k":"text","text":"Zij hebben weinig zekerheid. Van deze voorraad kunnen ze eten tot ze genoeg hebben, en God belooft daarbij zijn zegen."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-deuteronomium_14_volgorde","q":"In welke volgorde komt dit in het hoofdstuk aan bod?","items":["Niet rouwen door jezelf te snijden","Rein en onrein eten","Tienden eten op de gekozen plek","Tienden voor wie weinig heeft"],"exp":"Eerst het rouwen, dan het eten, daarna de tienden en het derde jaar.","passage":{"chapter":14,"from":1,"to":29}},
+{"t":"read","stage":"Lezen","wise":"Zoek wie er allemaal te eten krijgen. Let ook op het woord vrolijk.","passages":[{"chapter":14,"from":22,"to":29}]},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_14_derde","kind":"Meerkeuze","q":"Voor wie zijn de tienden in het derde jaar?","options":["Voor de rijkste families van de stad","Voor de Leviet, de vreemdeling, de wees en de weduwe","Voor de soldaten die het land bewaken"],"answer":1,"exp":"Zij mogen ervan eten tot ze genoeg hebben (14:29).","passage":{"chapter":14,"from":28,"to":29}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_14_denk","kind":"Denkvraag","q":"Wat laten de regels over de tienden zien?","options":["Feestvieren voor God en zorgen voor anderen horen bij elkaar","God wil dat mensen zo sober mogelijk leven","Alleen priesters mogen van de oogst genieten"],"answer":0,"exp":"Het gezin eet met blijdschap, en wie weinig heeft eet mee (14:26-29).","passage":{"chapter":14,"from":26,"to":29}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_14_ver","kind":"Meerkeuze","q":"Waarom mag een gezin dat ver woont de tienden verkopen?","options":["Omdat de priesters liever geld krijgen","Omdat de oogst onrein wordt onderweg","Omdat alles meedragen te zwaar kan zijn"],"answer":2,"exp":"Met het geld koopt het gezin op de gekozen plek eten en drinken (14:24-26).","passage":{"chapter":14,"from":24,"to":26}},
+{"t":"match","stage":"Begrip","id":"boek-deuteronomium_14_koppel","pairs":[["Vissen","vinnen en schubben"],["Landdieren","gespleten hoeven en herkauwen"],["Tienden","een deel van de oogst"]],"exp":"Zie de verzen 6, 9 en 22.","passage":{"chapter":14,"from":6,"to":9}},
+{"t":"info","stage":"Verdieping","title":"Wat Jezus over eten zegt","body":"Later zegt Jezus dat eten dat van buiten komt een mens niet onrein maakt. De meeste christenen houden zich daarom niet aan deze spijswetten. Veel Joden doen dat tot vandaag wel.","passages":[{"book":"Markus","chapter":7,"from":18,"to":19}]},
+{"t":"reflect","stage":"Verdieping","q":"Welke gewone gewoonte in jouw leven laat iets zien van wat jij belangrijk vindt?"}]}

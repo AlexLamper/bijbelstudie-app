@@ -1,0 +1,345 @@
+{
+ "title": "Van Adam tot Israël",
+ "chapter": 1,
+ "book": "1 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een boek dat met namen begint",
+   "body": "1 Kronieken begint met negen hoofdstukken vol namen. Het volk is terug uit de ballingschap: de jaren dat het gedwongen in Babel woonde. Het heeft geen eigen koning meer. De vraag is: horen wij nog bij Israël?",
+   "facts": [
+    {
+     "icon": "pen",
+     "label": "Schrijver",
+     "value": "Onbekend. Vaak 'de kroniekschrijver' genoemd; soms denkt men aan Ezra"
+    },
+    {
+     "icon": "people",
+     "label": "Eerste lezers",
+     "value": "Mensen uit Juda die na de ballingschap terug zijn"
+    },
+    {
+     "icon": "calendar",
+     "label": "Tijd",
+     "value": "Waarschijnlijk de 4e eeuw voor Christus"
+    },
+    {
+     "icon": "scroll",
+     "label": "Stijl",
+     "value": "Geslachtsregisters: lijsten van wie van wie afstamt"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Zo is het boek opgebouwd",
+   "body": "Eerst de namen, daarna vooral het verhaal van koning David en zijn voorbereiding op de tempel.",
+   "current": 0,
+   "parts": [
+    {
+     "icon": "scroll",
+     "title": "Geslachtsregisters",
+     "range": "1-9",
+     "desc": "Van Adam via de stammen naar Jeruzalem na de terugkeer."
+    },
+    {
+     "icon": "crown",
+     "title": "Van Saul naar David",
+     "range": "10-12",
+     "desc": "Saul sterft en helden sluiten zich bij David aan."
+    },
+    {
+     "icon": "house",
+     "title": "De ark en de belofte",
+     "range": "13-17",
+     "desc": "De ark komt in Jeruzalem en God doet David een belofte."
+    },
+    {
+     "icon": "hand",
+     "title": "Voor de tempel",
+     "range": "18-29",
+     "desc": "David bereidt de bouw en de dienst in de tempel voor."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-kronieken_1_context",
+   "kind": "Meerkeuze",
+   "q": "Voor wie is dit boek in de eerste plaats geschreven?",
+   "options": [
+    "Voor het volk dat net uit Egypte is vertrokken",
+    "Voor mensen die na de ballingschap zijn teruggekeerd",
+    "Voor de soldaten in het leger van koning Saul"
+   ],
+   "answer": 1,
+   "exp": "De eerste lezers zijn teruggekeerde ballingen. Zij willen weten of zij nog bij het oude Israël horen.",
+   "passage": {
+    "chapter": 1,
+    "from": 1,
+    "to": 4
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door 1 Kronieken 1",
+   "scenes": [
+    {
+     "title": "Het begint bij de eerste mens",
+     "ref": "1 Kronieken 1:1-4",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De lijst begint niet bij Israël, maar bij Adam, de eerste mens. In korte stappen gaat het verder tot Noach, die de grote vloed overleefde in de ark."
+      },
+      {
+       "k": "text",
+       "text": "Daarna komen de drie zonen van Noach: Sem, Cham en Jafeth. Uit hen komen de volken voort."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom begint een boek over Israël bij de eerste mens, denk je?",
+       "options": [
+        "Israël hoort bij Gods verhaal met de hele mensheid",
+        "Israël heeft zelf geen oudere namen bewaard",
+        "Adam was de eerste koning van Israël"
+       ],
+       "answer": 0,
+       "reply": "Het volk staat niet los van de rest. Zijn verhaal begint waar het verhaal van alle mensen begint."
+      }
+     ]
+    },
+    {
+     "title": "De volken rondom",
+     "ref": "1 Kronieken 1:5-23",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu volgt een soort wereldkaart in namen. Eerst de nakomelingen van Jafeth, dan die van Cham, dan die van Sem."
+      },
+      {
+       "k": "text",
+       "text": "Bij sommige namen staat iets extra. Van Nimrod staat er dat hij de eerste was die op aarde heel machtig werd."
+      },
+      {
+       "k": "text",
+       "text": "Van Peleg staat er dat in zijn tijd de aarde verdeeld werd. Zijn naam herinnert daaraan."
+      },
+      {
+       "k": "text",
+       "text": "Zo zien de lezers: ook de buurvolken, groot of klein, staan op deze lijst."
+      }
+     ]
+    },
+    {
+     "title": "De lijn versmalt",
+     "ref": "1 Kronieken 1:24-34",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan loopt de schrijver nog eens snel van Sem naar Abram. Hij voegt eraan toe: dat is Abraham."
+      },
+      {
+       "k": "text",
+       "text": "Abraham krijgt meer zonen: Izak en Ismaël, en ook zonen bij Ketura, een bijvrouw. Een bijvrouw is een vrouw met een lagere plaats dan de echtgenote."
+      },
+      {
+       "k": "text",
+       "text": "Izak krijgt twee zonen: Ezau en Israël. Israël is de andere naam van Jakob, de vader van het volk."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet de schrijver met de zijtakken van de familie?",
+       "options": [
+        "Hij laat ze weg omdat ze niet meetellen",
+        "Hij bewaart ze allemaal voor het slot van het boek",
+        "Hij noemt ze eerst en gaat dan door met de hoofdlijn"
+       ],
+       "answer": 2,
+       "reply": "Ismaël en Ezau krijgen hun plek. Daarna gaat de aandacht naar Israël."
+      }
+     ]
+    },
+    {
+     "title": "Koningen in Edom",
+     "ref": "1 Kronieken 1:35-54",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Eerst komen de nakomelingen van Ezau. Zij vormen het volk Edom, een buurvolk van Israël."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 43,
+        "to": 43
+       }
+      },
+      {
+       "k": "text",
+       "text": "Edom had dus al koningen toen Israël er nog geen had. Toch gaat het verhaal straks niet met Edom verder, maar met de zonen van Israël."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-1-kronieken_1_volgorde",
+   "q": "In welke volgorde komen ze in hoofdstuk 1 voorbij?",
+   "items": [
+    "Adam, de eerste mens",
+    "Noach en zijn zonen",
+    "Abraham en zijn zonen",
+    "De koningen van Edom"
+   ],
+   "exp": "De lijst gaat van Adam (vers 1) naar Noach (4), dan naar Abraham (27-34) en sluit af met Edom (43-54).",
+   "passage": {
+    "chapter": 1,
+    "from": 1,
+    "to": 54
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek in dit stuk de momenten waarop de rij namen even stopt en er iets over iemand wordt verteld.",
+   "passages": [
+    {
+     "chapter": 1,
+     "from": 1,
+     "to": 4
+    },
+    {
+     "chapter": 1,
+     "from": 17,
+     "to": 19
+    },
+    {
+     "chapter": 1,
+     "from": 24,
+     "to": 34
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_1_begrip1",
+   "kind": "Meerkeuze",
+   "q": "Wat wil de schrijver met deze eerste lijst vooral laten zien?",
+   "options": [
+    "Dat er een doorgaande lijn loopt van het begin tot Israël",
+    "Dat de buurvolken niet uit dezelfde mensheid komen",
+    "Dat Israël het grootste en oudste volk op aarde is"
+   ],
+   "answer": 0,
+   "exp": "Van Adam loopt de lijn stap voor stap naar Israël. Voor teruggekeerde mensen betekent dat: ons verhaal is niet afgebroken.",
+   "passage": {
+    "chapter": 1,
+    "from": 24,
+    "to": 34
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_1_koppel",
+   "pairs": [
+    [
+     "Nimrod",
+     "werd heel machtig op aarde"
+    ],
+    [
+     "Peleg",
+     "in zijn tijd werd de aarde verdeeld"
+    ],
+    [
+     "Ketura",
+     "bijvrouw van Abraham"
+    ]
+   ],
+   "exp": "Nimrod staat in vers 10, Peleg in vers 19 en Ketura in vers 32.",
+   "passage": {
+    "chapter": 1,
+    "from": 10,
+    "to": 32
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_1_begrip2",
+   "kind": "Denkvraag",
+   "q": "Waarom kan juist zo'n lijst moed geven aan een klein volk?",
+   "options": [
+    "Het bewijst dat zij nu sterker zijn dan hun buren",
+    "Het laat zien dat zij ergens bij horen dat veel ouder is dan hun ellende",
+    "Het belooft dat er nooit meer oorlog zal komen"
+   ],
+   "answer": 1,
+   "exp": "De ballingschap was een diepe breuk. De namen zeggen: wat God begonnen is, is ouder dan die breuk.",
+   "passage": {
+    "chapter": 1,
+    "from": 1,
+    "to": 4
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_1_begrip3",
+   "kind": "Meerkeuze",
+   "q": "Wat valt op aan de koningen van Edom?",
+   "options": [
+    "Zij regeerden over alle stammen van Israël",
+    "Zij worden als voorouders van David genoemd",
+    "Zij regeerden voordat Israël een koning had"
+   ],
+   "answer": 2,
+   "exp": "Vers 43 zegt dat deze koningen er waren voordat Israël zelf een koning had.",
+   "passage": {
+    "chapter": 1,
+    "from": 43,
+    "to": 43
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Tot Adam terug",
+   "body": "Ook het Nieuwe Testament kent deze lijn. Lukas vertelt de voorouders van Jezus en gaat terug tot Adam. Veel namen uit het begin van 1 Kronieken kom je daar weer tegen.",
+   "passages": [
+    {
+     "book": "Lukas",
+     "chapter": 3,
+     "from": 34,
+     "to": 38
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Welke mensen vóór jou horen bij jouw verhaal, en wat heb je van hen meegekregen?"
+  }
+ ]
+}

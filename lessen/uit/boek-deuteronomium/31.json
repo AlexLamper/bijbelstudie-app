@@ -1,0 +1,310 @@
+{
+ "title": "Jozua neemt het over",
+ "chapter": 31,
+ "book": "Deuteronomium",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het afscheid komt dichtbij",
+   "body": "Mozes is heel oud en weet dat hij de Jordaan niet over zal gaan. Hij regelt wat er na hem moet gebeuren.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Jozua",
+     "value": "De man die het volk na Mozes het land in brengt"
+    },
+    {
+     "icon": "scroll",
+     "label": "De wet",
+     "value": "Mozes schrijft haar op, zodat ze bewaard blijft"
+    },
+    {
+     "icon": "house",
+     "label": "Tent van ontmoeting",
+     "value": "De tent waar God met Mozes sprak, ook tent der samenkomst"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-deuteronomium_31_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom moet er een nieuwe leider komen?",
+   "options": [
+    "Het volk heeft Mozes weggestuurd",
+    "Mozes wil terug naar Egypte",
+    "Mozes gaat niet mee over de Jordaan"
+   ],
+   "answer": 2,
+   "exp": "Mozes is oud en de HEER heeft gezegd dat hij de Jordaan niet oversteekt (31:2).",
+   "passage": {
+    "chapter": 31,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Deuteronomium 31",
+   "scenes": [
+    {
+     "title": "Wees sterk",
+     "ref": "Deuteronomium 31:1-8",
+     "icon": "people",
+     "place": "Jordaan",
+     "visual": "map",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes vertelt het volk dat hij niet meegaat. Maar de HEER zelf gaat voor hen uit, en Jozua zal hen leiden."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 31,
+        "from": 6,
+        "to": 6
+       }
+      },
+      {
+       "k": "text",
+       "text": "Dan roept hij Jozua naar voren, waar heel Israël het ziet. Ook tegen hem zegt hij: wees niet bang, de HEER is bij je en laat je niet los."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom hoeft Jozua niet bang te zijn?",
+       "options": [
+        "Omdat de HEER met hem meegaat",
+        "Omdat er geen vijanden meer zijn",
+        "Omdat Mozes toch naast hem blijft"
+       ],
+       "answer": 0,
+       "reply": "De moed komt niet uit Jozua zelf. De HEER gaat voor hem uit (31:8)."
+      }
+     ]
+    },
+    {
+     "title": "Voorlezen, elke zeven jaar",
+     "ref": "Deuteronomium 31:9-13",
+     "icon": "book",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes schrijft de wet op en geeft die aan de priesters en de oudsten."
+      },
+      {
+       "k": "text",
+       "text": "Elke zeven jaar, bij het Loofhuttenfeest, moet zij hardop worden voorgelezen. Op dat feest woonde men in hutten."
+      },
+      {
+       "k": "text",
+       "text": "Iedereen moet luisteren: mannen, vrouwen, kinderen en vreemdelingen. Zo leren ook wie het nog niet kennen om eerbied voor God te hebben."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom moet de wet hardop worden voorgelezen?",
+       "options": [
+        "Zodat de priesters haar niet vergeten te bewaren",
+        "Zodat iedereen haar hoort en leert, ook de kinderen",
+        "Zodat andere volken weten hoe sterk Israël is"
+       ],
+       "answer": 1,
+       "reply": "Kinderen die het nog niet weten, horen en leren zo mee (31:12-13)."
+      }
+     ]
+    },
+    {
+     "title": "In de tent",
+     "ref": "Deuteronomium 31:14-23",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De HEER roept Mozes en Jozua naar de tent. Hij verschijnt in een wolkkolom, een zuil van wolken."
+      },
+      {
+       "k": "text",
+       "text": "God zegt eerlijk dat het volk later andere goden zal dienen en het verbond zal breken. Dan zullen er zware tijden komen."
+      },
+      {
+       "k": "text",
+       "text": "Daarom moet Mozes een lied opschrijven en aan het volk leren. Het zal later als getuige spreken."
+      },
+      {
+       "k": "text",
+       "text": "God zegt ook tegen Jozua: wees sterk, Ik zal met je zijn."
+      }
+     ]
+    },
+    {
+     "title": "Naast de ark",
+     "ref": "Deuteronomium 31:24-30",
+     "icon": "scroll",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Als de wet in een boek staat, moeten de Levieten dat boek naast de ark leggen. De ark is de kist van het verbond."
+      },
+      {
+       "k": "text",
+       "text": "Mozes kent zijn volk. Ze waren al vaak koppig terwijl hij nog leefde. Hij verwacht dat het na zijn dood erger wordt."
+      },
+      {
+       "k": "text",
+       "text": "Dan spreekt hij voor de hele gemeente de woorden van het lied uit."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-deuteronomium_31_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Mozes bemoedigt Jozua voor het volk",
+    "Mozes schrijft de wet op voor de priesters",
+    "God verschijnt in de wolk bij de tent",
+    "Het wetboek komt naast de ark"
+   ],
+   "exp": "Eerst Jozua (7-8), dan de wet (9-13), de tent (14-23) en de ark (24-26).",
+   "passage": {
+    "chapter": 31,
+    "from": 7,
+    "to": 26
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk hoe vaak iemand hier hoort dat hij niet bang hoeft te zijn, en welke reden er steeds bij staat.",
+   "passages": [
+    {
+     "chapter": 31,
+     "from": 1,
+     "to": 8
+    },
+    {
+     "chapter": 31,
+     "from": 23,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_31_lied",
+   "kind": "Meerkeuze",
+   "q": "Waarvoor is het lied bedoeld?",
+   "options": [
+    "Om later als getuige tegen het volk te spreken",
+    "Om Jozua te kronen als nieuwe koning",
+    "Om de overwinning op Egypte te vieren"
+   ],
+   "answer": 0,
+   "exp": "Het lied wordt niet vergeten en herinnert het volk aan wat God zei (31:19-21).",
+   "passage": {
+    "chapter": 31,
+    "from": 19,
+    "to": 21
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_31_loslaten",
+   "kind": "Meerkeuze",
+   "q": "Wie gaat er volgens Mozes voor het volk uit het land in?",
+   "options": [
+    "Alleen de oudsten van elke stam",
+    "De HEER, met Jozua als leider",
+    "De priesters, zonder een leider"
+   ],
+   "answer": 1,
+   "exp": "Mozes noemt de HEER die voorgaat, en Jozua die het volk leidt (31:3).",
+   "passage": {
+    "chapter": 31,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_31_koppel",
+   "pairs": [
+    [
+     "Jozua",
+     "zal het volk het land in brengen"
+    ],
+    [
+     "De priesters",
+     "krijgen de opgeschreven wet"
+    ],
+    [
+     "De Levieten",
+     "leggen het boek naast de ark"
+    ]
+   ],
+   "exp": "Zie 31:7, 31:9 en 31:25-26.",
+   "passage": {
+    "chapter": 31,
+    "from": 7,
+    "to": 26
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_31_eerlijk",
+   "kind": "Denkvraag",
+   "q": "Wat valt op aan hoe God over de toekomst spreekt?",
+   "options": [
+    "Hij verwacht dat het volk altijd trouw blijft",
+    "Hij zegt dat Jozua het volk zal verlaten",
+    "Hij weet dat het misgaat en brengt hen toch in het land"
+   ],
+   "answer": 2,
+   "exp": "God kent het hart van het volk en houdt toch zijn belofte over het land (31:20-21).",
+   "passage": {
+    "chapter": 31,
+    "from": 20,
+    "to": 21
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Ik zal u niet verlaten",
+   "body": "De belofte dat God niet loslaat, komt terug in de brief aan de Hebreeën. Daar krijgen christenen die belofte te horen als reden om tevreden en zonder angst te leven.",
+   "passages": [
+    {
+     "book": "Hebreeën",
+     "chapter": 13,
+     "from": 5,
+     "to": 6
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Jozua staat voor een grote taak. Bij welke taak zou jij zelf wel wat moed kunnen gebruiken?"
+  }
+ ]
+}

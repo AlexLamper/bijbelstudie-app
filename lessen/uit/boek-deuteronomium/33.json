@@ -1,0 +1,324 @@
+{
+ "title": "Een zegen voor elke stam",
+ "chapter": 33,
+ "book": "Deuteronomium",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "De laatste woorden",
+   "body": "Vlak voor zijn dood zegent Mozes het volk, stam voor stam. Zegenen is iemand in Gods naam het goede toewensen.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Stammen",
+     "value": "Israël bestaat uit groepen die afstammen van de zonen van Jakob"
+    },
+    {
+     "icon": "book",
+     "label": "Vorm",
+     "value": "Een gedicht met korte wensen en beelden"
+    },
+    {
+     "icon": "hand",
+     "label": "Man van God",
+     "value": "Zo wordt Mozes hier genoemd"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-deuteronomium_33_context",
+   "kind": "Meerkeuze",
+   "q": "Wat doet iemand die zegent?",
+   "options": [
+    "Hij wenst in Gods naam het goede toe",
+    "Hij telt de mensen van elke stam",
+    "Hij verdeelt het geld onder het volk"
+   ],
+   "answer": 0,
+   "exp": "Een zegen is een goede wens met God als gever. Zo zegent Mozes Israël (33:1).",
+   "passage": {
+    "chapter": 33,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Deuteronomium 33",
+   "scenes": [
+    {
+     "title": "God komt als Koning",
+     "ref": "Deuteronomium 33:1-5",
+     "icon": "crown",
+     "place": "Berg Sinaï",
+     "visual": "map",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het gedicht begint niet bij de stammen maar bij God. Hij komt stralend van de Sinaï."
+      },
+      {
+       "k": "text",
+       "text": "Hij houdt van zijn volk en is zijn Koning. Mozes gaf hun de wet als een erfenis, iets kostbaars om door te geven."
+      }
+     ]
+    },
+    {
+     "title": "Ruben, Juda en Levi",
+     "ref": "Deuteronomium 33:6-11",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Voor Ruben vraagt Mozes dat de stam blijft leven. Voor Juda vraagt hij hulp tegen vijanden."
+      },
+      {
+       "k": "text",
+       "text": "Levi heeft een bijzondere taak: het volk Gods wet leren en bij het altaar dienen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 33,
+        "from": 10,
+        "to": 10
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat is de taak van Levi?",
+       "options": [
+        "Het land aan de zee bewaken",
+        "Het volk onderwijzen en bij het altaar dienen",
+        "Koning zijn over de andere stammen"
+       ],
+       "answer": 1,
+       "reply": "Levi geeft les uit Gods wet en doet dienst bij het altaar (33:10)."
+      }
+     ]
+    },
+    {
+     "title": "Benjamin en Jozef",
+     "ref": "Deuteronomium 33:12-17",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Benjamin heet de geliefde van de HEER. Hij mag veilig bij Hem wonen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 33,
+        "from": 12,
+        "to": 12
+       }
+      },
+      {
+       "k": "text",
+       "text": "Jozef krijgt de rijkste wensen: dauw uit de hemel, water uit de diepte en vruchtbaar land. Efraïm en Manasse, zijn zonen, horen daarbij."
+      },
+      {
+       "k": "ask",
+       "q": "Wat wenst Mozes aan Jozef?",
+       "options": [
+        "Een plaats als priester bij de tent",
+        "Een veilige haven met veel schepen",
+        "Een vruchtbaar land vol goede dingen"
+       ],
+       "answer": 2,
+       "reply": "Water, oogst en de gunst van God: Jozef krijgt overvloed (33:13-16)."
+      }
+     ]
+    },
+    {
+     "title": "De andere stammen",
+     "ref": "Deuteronomium 33:18-25",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Zebulon en Issaschar mogen blij zijn met wat de zee hun geeft. Gad en Dan worden met een leeuw vergeleken."
+      },
+      {
+       "k": "text",
+       "text": "Naftali krijgt volop zegen van de HEER, en Aser wordt een geliefde en sterke stam."
+      },
+      {
+       "k": "text",
+       "text": "Opvallend: de stam Simeon wordt niet apart genoemd."
+      }
+     ]
+    },
+    {
+     "title": "Niemand is als God",
+     "ref": "Deuteronomium 33:26-29",
+     "icon": "mountain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Aan het slot gaat het weer over God. Niemand is zoals Hij. Hij komt door de hemel zijn volk helpen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 33,
+        "from": 27,
+        "to": 27
+       }
+      },
+      {
+       "k": "text",
+       "text": "Daarom is Israël gelukkig te prijzen: een volk dat door de HEER gered is. Hij is hun schild en zwaard."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-deuteronomium_33_volgorde",
+   "q": "Zet de delen van het gedicht in de goede volgorde",
+   "items": [
+    "God komt van de Sinaï",
+    "Levi krijgt zijn taak",
+    "Jozef krijgt een rijk land toegewenst",
+    "Niemand is als God"
+   ],
+   "exp": "Begin bij God (2-5), dan de stammen (6-25) met Levi voor Jozef, en het slot over God (26-29).",
+   "passage": {
+    "chapter": 33,
+    "from": 2,
+    "to": 29
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees begin en slot van het gedicht achter elkaar. Wat zeggen beide stukken over God?",
+   "passages": [
+    {
+     "chapter": 33,
+     "from": 26,
+     "to": 29
+    },
+    {
+     "chapter": 33,
+     "from": 1,
+     "to": 2
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_33_benjamin",
+   "kind": "Wie is het?",
+   "q": "Welke stam wordt de geliefde van de HEER genoemd?",
+   "options": [
+    "Ruben",
+    "Benjamin",
+    "Aser"
+   ],
+   "answer": 1,
+   "exp": "Benjamin mag veilig bij de HEER wonen (33:12).",
+   "passage": {
+    "chapter": 33,
+    "from": 12,
+    "to": 12
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_33_slot",
+   "kind": "Meerkeuze",
+   "q": "Waarom is Israël volgens het slot gelukkig te prijzen?",
+   "options": [
+    "Omdat het door de HEER gered is",
+    "Omdat het meer mensen heeft dan andere volken",
+    "Omdat het zelf de sterkste wapens maakt"
+   ],
+   "answer": 0,
+   "exp": "Israël is een volk dat door de HEER verlost is. Hij is hun hulp (33:29).",
+   "passage": {
+    "chapter": 33,
+    "from": 29,
+    "to": 29
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_33_koppel",
+   "pairs": [
+    [
+     "Levi",
+     "leert het volk de wet"
+    ],
+    [
+     "Jozef",
+     "krijgt een vruchtbaar land"
+    ],
+    [
+     "Gad",
+     "wordt met een leeuw vergeleken"
+    ]
+   ],
+   "exp": "Zie 33:10, 33:13 en 33:20.",
+   "passage": {
+    "chapter": 33,
+    "from": 10,
+    "to": 20
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_33_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom begint en eindigt het gedicht bij God?",
+   "options": [
+    "Omdat alle zegen van Hem komt",
+    "Omdat de stammen niet belangrijk zijn",
+    "Omdat Mozes hun namen niet meer weet"
+   ],
+   "answer": 0,
+   "exp": "De wensen voor de stammen staan tussen twee stukken over wie God is en wat Hij doet.",
+   "passage": {
+    "chapter": 33,
+    "from": 26,
+    "to": 29
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Eeuwige armen",
+   "body": "Vers 27 noemt God een woning en spreekt over eeuwige armen onder je. In het lied hiervoor droeg God zijn volk als een arend. Ook hier is het beeld: wie valt, komt niet dieper dan waar God hem opvangt."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Stel dat je iemand die je kent iets goeds toewenst, zoals Mozes dat doet. Wie is dat, en wat wens je die persoon?"
+  }
+ ]
+}

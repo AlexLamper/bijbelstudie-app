@@ -1,0 +1,29 @@
+{"title":"Een profeet als Mozes","chapter":18,"book":"Deuteronomium","steps":[
+{"t":"info","stage":"Context","title":"Wie spreekt namens God?","body":"Mozes gaat niet mee het land in. Hoe weet het volk dan wat God wil? Het hoofdstuk spreekt eerst over de priesters en daarna over de profeet.","facts":[
+{"icon":"people","label":"Stam Levi","value":"De stam die bij God dient en geen eigen gebied krijgt"},
+{"icon":"search","label":"Waarzeggen","value":"Verborgen dingen of de toekomst proberen te weten te komen"},
+{"icon":"mountain","label":"Horeb","value":"De berg waar God tot het volk sprak"}]},
+{"t":"mc","stage":"Context","id":"boek-deuteronomium_18_context","kind":"Meerkeuze","q":"Wat is bijzonder aan de stam Levi?","options":["Zij krijgt het grootste stuk land","Zij levert altijd de koning","Zij krijgt geen eigen gebied"],"answer":2,"exp":"De HEER zelf is het erfdeel van Levi (18:1-2).","passage":{"chapter":18,"from":1,"to":2}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Deuteronomium 18","scenes":[
+{"title":"Leven van wat gebracht wordt","ref":"Deuteronomium 18:1-8","icon":"grain","place":null,"visual":"none","beats":[
+{"k":"text","text":"De Levieten hebben geen akkers om van te leven. Zij krijgen een deel van de offers en de eerste opbrengst van graan, wijn, olie en wol."},
+{"k":"text","text":"Een Leviet uit een andere stad die op de gekozen plek wil dienen, mag dat. Hij krijgt een gelijk deel als de anderen."}]},
+{"title":"Niet op die manier zoeken","ref":"Deuteronomium 18:9-14","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"De volken in het land zochten raad bij waarzeggers, tovenaars en mensen die doden raadplegen. Sommigen offerden zelfs hun kind in het vuur."},
+{"k":"text","text":"Israël mag niets daarvan doen. God haat het. Het volk moet helemaal op de HEER vertrouwen."},
+{"k":"ask","q":"Waar moet Israël niet zijn antwoorden zoeken?","options":["Bij waarzeggers en bij de doden","Bij de priesters op de gekozen plek","Bij een profeet die God zelf stuurt"],"answer":0,"reply":"Die wegen horen bij de volken. Israël krijgt een andere weg."}]},
+{"title":"God belooft een profeet","ref":"Deuteronomium 18:15-19","icon":"scroll","place":"Berg Horeb","visual":"none","beats":[
+{"k":"text","text":"Bij de Horeb was het volk bang. Het wilde Gods stem en het grote vuur niet meer rechtstreeks meemaken, om niet te sterven."},
+{"k":"text","text":"God vond dat goed. Hij belooft een profeet uit het eigen volk, zoals Mozes."},
+{"k":"verse","passage":{"chapter":18,"from":18,"to":18}},
+{"k":"ask","q":"Wat zal die profeet doen?","options":["Het volk als koning naar Egypte leiden","Zeggen wat God hem opdraagt","Zelf bedenken wat het volk graag hoort"],"answer":1,"reply":"God legt zijn woorden in zijn mond. Daarom moet het volk naar hem luisteren."}]},
+{"title":"Echt of niet?","ref":"Deuteronomium 18:20-22","icon":"question","place":null,"visual":"none","beats":[
+{"k":"text","text":"Niet ieder die namens God spreekt, is door Hem gestuurd. Een profeet die zelf woorden verzint of namens andere goden spreekt, krijgt een zware straf."},
+{"k":"text","text":"Een kenmerk: komt het niet uit wat hij in Gods naam zegt, dan heeft de HEER het niet gezegd. Voor zo iemand hoeft het volk niet bang te zijn."}]}]},
+{"t":"read","stage":"Lezen","wise":"Let op het woord mond en het woord horen. Wie spreekt er, en wie moet luisteren?","passages":[{"chapter":18,"from":15,"to":22}]},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_18_horeb","kind":"Meerkeuze","q":"Waarom belooft God iemand die namens Hem spreekt?","options":["Omdat de priesters niet meer willen dienen","Omdat het volk geen koning mag hebben","Omdat het volk bang was Gods stem rechtstreeks te horen"],"answer":2,"exp":"Bij de Horeb vroeg het volk dat zelf, en God vond het goed (18:16-17).","passage":{"chapter":18,"from":16,"to":17}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_18_toets","kind":"Meerkeuze","q":"Waaraan merk je dat de HEER een boodschap niet gegeven heeft?","options":["Wat aangekondigd is, gebeurt niet","De profeet komt uit een kleine stad","De boodschap is kort en eenvoudig"],"answer":0,"exp":"Dan heeft de profeet uit hoogmoed gesproken (18:22).","passage":{"chapter":18,"from":22,"to":22}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_18_volken","kind":"Meerkeuze","q":"Waarom mag Israël de gewoonten van de volken niet overnemen?","options":["Omdat de HEER die dingen haat","Omdat ze te veel geld kosten","Omdat alleen Levieten ze mogen doen"],"answer":0,"exp":"Wie zulke dingen doet, is voor de HEER een gruwel (18:12).","passage":{"chapter":18,"from":12,"to":12}},
+{"t":"match","stage":"Begrip","id":"boek-deuteronomium_18_koppel","pairs":[["De Leviet","leeft van offers en gaven"],["De waarzegger","hoort niet bij Israël"],["De beloofde profeet","spreekt Gods woorden"]],"exp":"Zie de verzen 1, 14 en 18.","passage":{"chapter":18,"from":1,"to":18}},
+{"t":"info","stage":"Verdieping","title":"Petrus over deze profeet","body":"Na de hemelvaart haalt Petrus deze belofte aan. Hij past haar toe op Jezus: Hij is de profeet naar wie geluisterd moet worden. God heeft Hem gezonden om mensen te zegenen en hen van het kwaad af te keren.","passages":[{"book":"Handelingen","chapter":3,"from":22,"to":26}]},
+{"t":"reflect","stage":"Verdieping","q":"Bij wie zoek jij raad als je niet weet wat je moet doen, en waarom juist daar?"}]}

@@ -1,0 +1,285 @@
+{
+ "title": "Vertrouwen en ontrouw",
+ "chapter": 5,
+ "book": "1 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "De stammen over de Jordaan",
+   "body": "Ruben, Gad en de helft van Manasse woonden ten oosten van de rivier de Jordaan. Toen dit boek geschreven werd, waren zij al lang weggevoerd. Toch horen ze in het register: ook zij zijn Israël.",
+   "facts": [
+    {
+     "icon": "road",
+     "label": "Ligging",
+     "value": "Ten oosten van de Jordaan, onder andere in Gilead en Basan"
+    },
+    {
+     "icon": "crown",
+     "label": "Assyrië",
+     "value": "Een machtig rijk dat deze stammen wegvoerde"
+    },
+    {
+     "icon": "book",
+     "label": "Telling",
+     "value": "Soms loopt hoofdstuk 5 door tot vers 41; dat slot hoort bij les 6"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-kronieken_5_context",
+   "kind": "Meerkeuze",
+   "q": "Waar woonden de stammen uit dit hoofdstuk?",
+   "options": [
+    "Ten oosten van de Jordaan",
+    "In de stad Jeruzalem",
+    "In het land Egypte"
+   ],
+   "answer": 0,
+   "exp": "Ruben, Gad en half Manasse kregen hun land aan de oostkant van de Jordaan.",
+   "passage": {
+    "chapter": 5,
+    "from": 23,
+    "to": 23
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door 1 Kronieken 5",
+   "scenes": [
+    {
+     "title": "De oudste verliest zijn voorrang",
+     "ref": "1 Kronieken 5:1-10",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ruben was de eerste zoon van Israël. De oudste zoon had bijzondere rechten: het eerstgeboorterecht."
+      },
+      {
+       "k": "text",
+       "text": "Ruben sliep met een bijvrouw van zijn vader. Daardoor ging dat recht naar de zonen van Jozef."
+      },
+      {
+       "k": "text",
+       "text": "Juda werd de sterkste onder de broers, en uit hem kwam de leider."
+      },
+      {
+       "k": "ask",
+       "q": "Waardoor raakte Ruben zijn recht als oudste kwijt?",
+       "options": [
+        "Doordat hij te weinig kinderen had",
+        "Door wat hij zijn vader had aangedaan",
+        "Doordat hij in Egypte was achtergebleven"
+       ],
+       "answer": 1,
+       "reply": "Een afkomst geeft voorrang, maar wat je doet heeft ook gevolgen."
+      }
+     ]
+    },
+    {
+     "title": "Roepen in de strijd",
+     "ref": "1 Kronieken 5:11-22",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Daarna volgt de stam Gad. Samen met Ruben en half Manasse had zij ervaren soldaten."
+      },
+      {
+       "k": "text",
+       "text": "Ze voerden oorlog met de Hagarieten en hun bondgenoten. Midden in de strijd riepen ze tot God."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 5,
+        "from": 20,
+        "to": 20
+       }
+      },
+      {
+       "k": "text",
+       "text": "Ze wonnen en namen veel vee en mensen mee. De schrijver zegt dat deze oorlog van God kwam."
+      }
+     ]
+    },
+    {
+     "title": "Weg van God",
+     "ref": "1 Kronieken 5:23-26",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Van de halve stam Manasse staat dat ze groot werd. De hoofden waren sterke en bekende mannen."
+      },
+      {
+       "k": "text",
+       "text": "Toch werden deze stammen ontrouw aan de God van hun voorouders. Ze gingen de goden dienen van de volken die vóór hen in het land woonden."
+      },
+      {
+       "k": "text",
+       "text": "Daarom liet God de koning van Assyrië komen. Die voerde hen ver weg."
+      },
+      {
+       "k": "ask",
+       "q": "Wat ging er bij deze stammen mis?",
+       "options": [
+        "Ze bouwden te weinig steden",
+        "Ze weigerden vee te houden",
+        "Ze gingen andere goden dienen"
+       ],
+       "answer": 2,
+       "reply": "Sterke mannen en een grote naam konden hen niet bewaren toen ze God verlieten."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-1-kronieken_5_volgorde",
+   "q": "Zet de lijn van het verhaal over deze stammen in volgorde",
+   "items": [
+    "Ze roepen tot God in de oorlog",
+    "Ze winnen en blijven in het land wonen",
+    "Ze gaan andere goden dienen",
+    "De koning van Assyrië voert hen weg"
+   ],
+   "exp": "Eerst hulp na vertrouwen (5:20-22), daarna ontrouw en wegvoering (5:25-26).",
+   "passage": {
+    "chapter": 5,
+    "from": 20,
+    "to": 26
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vergelijk vers 20 met vers 25. Hoe ging deze groep eerst met God om, en hoe later?",
+   "passages": [
+    {
+     "chapter": 5,
+     "from": 1,
+     "to": 2
+    },
+    {
+     "chapter": 5,
+     "from": 18,
+     "to": 26
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_5_begrip1",
+   "kind": "Meerkeuze",
+   "q": "Waarom werden zij in de strijd geholpen?",
+   "options": [
+    "Omdat ze tot God riepen en op Hem vertrouwden",
+    "Omdat ze de meeste dieren bezaten",
+    "Omdat Ruben de oudste van de broers was"
+   ],
+   "answer": 0,
+   "exp": "Vers 20 noemt het roepen en het vertrouwen als reden.",
+   "passage": {
+    "chapter": 5,
+    "from": 20,
+    "to": 20
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_5_begrip2",
+   "kind": "Denkvraag",
+   "q": "Waarom vertelt de schrijver dit aan mensen die de ballingschap kennen?",
+   "options": [
+    "Om te zeggen dat soldaten belangrijker zijn dan bidden",
+    "Om te bewijzen dat deze stammen nooit bij Israël hoorden",
+    "Om te laten zien dat vertrouwen en ontrouw verschil maken"
+   ],
+   "answer": 2,
+   "exp": "De lijst werkt als een spiegel: de lezers kunnen leren van wat hun broeders overkwam.",
+   "passage": {
+    "chapter": 5,
+    "from": 25,
+    "to": 26
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_5_koppel",
+   "pairs": [
+    [
+     "Ruben",
+     "verloor zijn recht als oudste"
+    ],
+    [
+     "Juda",
+     "werd sterk en leverde de leider"
+    ],
+    [
+     "Assyrië",
+     "voerde de stammen weg"
+    ]
+   ],
+   "exp": "Ruben en Juda staan in vers 1-2, Assyrië in vers 26.",
+   "passage": {
+    "chapter": 5,
+    "from": 1,
+    "to": 26
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_5_begrip3",
+   "kind": "Meerkeuze",
+   "q": "Wat wil vers 1 en 2 duidelijk maken over Ruben en Juda?",
+   "options": [
+    "Ruben bleef de leider van alle stammen",
+    "De oudste was niet degene uit wie de leider kwam",
+    "Juda was in werkelijkheid ouder dan Ruben"
+   ],
+   "answer": 1,
+   "exp": "Ruben was de oudste, maar de leider kwam uit Juda.",
+   "passage": {
+    "chapter": 5,
+    "from": 1,
+    "to": 2
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "De woorden van Jakob",
+   "body": "Aan het eind van zijn leven spreekt Jakob over zijn zonen. Tegen Ruben zegt hij dat hij niet de eerste in aanzien zal blijven. De schrijver van Kronieken kent die geschiedenis en legt zo uit waarom Juda vooraan staat.",
+   "passages": [
+    {
+     "book": "Genesis",
+     "chapter": 49,
+     "from": 3,
+     "to": 4
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wanneer roep jij het makkelijkst om hulp: in nood, of ook als het goed gaat?"
+  }
+ ]
+}

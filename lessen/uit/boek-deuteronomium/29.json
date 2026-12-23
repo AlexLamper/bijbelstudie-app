@@ -1,0 +1,310 @@
+{
+ "title": "Een verbond voor iedereen",
+ "chapter": 29,
+ "book": "Deuteronomium",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Weer een verbond",
+   "body": "Het volk is in het land Moab. Mozes herinnert hen aan wat God deed en vraagt hen om trouw te blijven aan het verbond.",
+   "facts": [
+    {
+     "icon": "scroll",
+     "label": "Verbond",
+     "value": "Een vaste afspraak tussen God en zijn volk, met beloften en plichten"
+    },
+    {
+     "icon": "road",
+     "label": "Waar",
+     "value": "In Moab, na veertig jaar in de woestijn"
+    },
+    {
+     "icon": "warning",
+     "label": "Vloek",
+     "value": "Het onheil dat volgt als het volk het verbond breekt"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-deuteronomium_29_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is in dit boek een verbond?",
+   "options": [
+    "Een lied dat het volk bij de tent zingt",
+    "Een vaste afspraak tussen God en zijn volk",
+    "Een lijst met de namen van de stammen"
+   ],
+   "answer": 1,
+   "exp": "Een verbond is een band met beloften en plichten. Mozes spreekt in Moab over zo'n verbond (29:1).",
+   "passage": {
+    "chapter": 29,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Deuteronomium 29",
+   "scenes": [
+    {
+     "title": "Kijk terug",
+     "ref": "Deuteronomium 29:1-9",
+     "icon": "desert",
+     "place": "Egypte",
+     "visual": "map",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes roept heel Israël bij elkaar. Ze hebben gezien wat de HEER in Egypte deed: grote tekenen en wonderen."
+      },
+      {
+       "k": "text",
+       "text": "Veertig jaar leidde God hen door de woestijn. Hun kleren en schoenen versleten niet."
+      },
+      {
+       "k": "text",
+       "text": "Koning Sihon en koning Og kwamen tegen hen vechten. Israël versloeg hen en kreeg hun land. Daarom zegt Mozes: houd je aan het verbond."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom kijkt Mozes eerst terug?",
+       "options": [
+        "Zodat het volk terug wil naar Egypte",
+        "Zodat het volk ziet wat God voor hen deed",
+        "Zodat het volk de twee koningen gaat eren"
+       ],
+       "answer": 1,
+       "reply": "Wie ziet wat God deed, heeft een reden om trouw te zijn."
+      }
+     ]
+    },
+    {
+     "title": "Iedereen staat erbij",
+     "ref": "Deuteronomium 29:10-15",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Voor God staan de leiders en oudsten, maar ook de kinderen, de vrouwen en de vreemdelingen. Een vreemdeling is iemand uit een ander volk die bij hen woont."
+      },
+      {
+       "k": "text",
+       "text": "Zelfs de mensen die hout hakken en water halen horen erbij."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 29,
+        "from": 14,
+        "to": 15
+       }
+      },
+      {
+       "k": "text",
+       "text": "Het verbond geldt dus ook voor wie er die dag niet bij is. God wil hun God zijn, zoals Hij aan Abraham, Izak en Jakob beloofde."
+      }
+     ]
+    },
+    {
+     "title": "Stiekem een eigen weg",
+     "ref": "Deuteronomium 29:16-21",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het volk zag in Egypte en onderweg afgoden van hout, steen, zilver en goud. Mozes waarschuwt: laat niemand zijn hart daarheen keren."
+      },
+      {
+       "k": "text",
+       "text": "Iemand kan de woorden horen en toch denken: mij gebeurt niets, ik doe gewoon wat ik zelf wil."
+      },
+      {
+       "k": "text",
+       "text": "Zo iemand vergist zich. Mozes zegt dat de HEER dit niet door de vingers ziet."
+      },
+      {
+       "k": "ask",
+       "q": "Wat denkt de persoon over wie Mozes waarschuwt?",
+       "options": [
+        "Dat hij vrede zal hebben, ook al gaat hij zijn eigen weg",
+        "Dat God hem vergeten is en niet meer hoort",
+        "Dat hij te jong is om bij het verbond te horen"
+       ],
+       "answer": 0,
+       "reply": "Hij stelt zichzelf gerust en gaat toch zijn eigen weg (29:19)."
+      }
+     ]
+    },
+    {
+     "title": "Later vragen mensen waarom",
+     "ref": "Deuteronomium 29:22-29",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes kijkt ver vooruit. Latere kinderen en vreemdelingen zien een land dat kaal en verwoest is. Ze vragen: waarom deed de HEER dit?"
+      },
+      {
+       "k": "text",
+       "text": "Het antwoord: het volk verliet het verbond en diende andere goden. Daarom moesten zij weg naar een ander land."
+      },
+      {
+       "k": "text",
+       "text": "Aan het eind zegt Mozes: niet alles weten wij. Wat God bekend heeft gemaakt, is genoeg om te doen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-deuteronomium_29_volgorde",
+   "q": "Zet de stappen van Mozes in de goede volgorde",
+   "items": [
+    "Kijk terug op Egypte en de woestijn",
+    "Iedereen staat samen voor God",
+    "Pas op voor wie stiekem afgoden kiest",
+    "Later vragen mensen naar de verwoesting"
+   ],
+   "exp": "Mozes gaat van het verleden (2-8) naar nu (10-15), dan naar een waarschuwing (18-21) en naar later (22-28).",
+   "passage": {
+    "chapter": 29,
+    "from": 2,
+    "to": 28
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let bij het lezen op wie er allemaal voor God staan. Wie zou je daar zelf niet verwacht hebben?",
+   "passages": [
+    {
+     "chapter": 29,
+     "from": 10,
+     "to": 15
+    },
+    {
+     "chapter": 29,
+     "from": 29,
+     "to": 29
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_29_wie",
+   "kind": "Meerkeuze",
+   "q": "Voor wie is het verbond bedoeld?",
+   "options": [
+    "Voor de leiders en de oudsten van de stammen",
+    "Alleen voor de mannen die Egypte nog kennen",
+    "Voor heel het volk, ook voor wie nog komt"
+   ],
+   "answer": 2,
+   "exp": "Jong en oud, vreemdeling en leider horen erbij, en ook wie er die dag niet is (29:10-15).",
+   "passage": {
+    "chapter": 29,
+    "from": 10,
+    "to": 15
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_29_waarom",
+   "kind": "Meerkeuze",
+   "q": "Waardoor raakt het land volgens dit hoofdstuk later verwoest?",
+   "options": [
+    "Doordat het volk het verbond verlaat en andere goden dient",
+    "Doordat de koningen Sihon en Og terugkomen",
+    "Doordat het volk te lang in de woestijn blijft"
+   ],
+   "answer": 0,
+   "exp": "Het antwoord op de vraag van de latere mensen staat in 29:25-26.",
+   "passage": {
+    "chapter": 29,
+    "from": 25,
+    "to": 26
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_29_koppel",
+   "pairs": [
+    [
+     "Sihon en Og",
+     "kwamen tegen Israël vechten"
+    ],
+    [
+     "Kleren en schoenen",
+     "versleten niet in de woestijn"
+    ],
+    [
+     "Latere mensen",
+     "vragen waarom het land kaal is"
+    ]
+   ],
+   "exp": "Zie 29:7, 29:5 en 29:22-24.",
+   "passage": {
+    "chapter": 29,
+    "from": 5,
+    "to": 24
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_29_denk",
+   "kind": "Denkvraag",
+   "q": "Wat bedoelt Mozes met het slot over verborgen en bekende dingen?",
+   "options": [
+    "Alleen de priesters mogen weten wat God wil",
+    "Doe wat God bekendmaakte, ook al weet je niet alles",
+    "Wie genoeg nadenkt, kan alles van God begrijpen"
+   ],
+   "answer": 1,
+   "exp": "Verborgen dingen zijn voor God. Wat Hij bekendmaakte, is er om te doen (29:29).",
+   "passage": {
+    "chapter": 29,
+    "from": 29,
+    "to": 29
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een bittere wortel",
+   "body": "Mozes noemt iemand die afdwaalt een wortel die bittere vruchten geeft. De brief aan de Hebreeën gebruikt dit beeld voor een gemeente: let op elkaar, zodat zo'n wortel niet opschiet en anderen meetrekt.",
+   "passages": [
+    {
+     "book": "Hebreeën",
+     "chapter": 12,
+     "from": 15,
+     "to": 15
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Niet alles is bekend, zegt Mozes. Welke vraag over God of het leven laat jij het liefst nog even open?"
+  }
+ ]
+}

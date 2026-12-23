@@ -1,0 +1,302 @@
+{
+ "title": "Zorg voor wat van een ander is",
+ "chapter": 22,
+ "book": "Deuteronomium",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Regels voor elke dag",
+   "body": "Mozes gaat verder met de wetten. Dit hoofdstuk springt van het ene onderwerp naar het andere: dieren, huizen, akkers, kleding en huwelijk.",
+   "facts": [
+    {
+     "icon": "scroll",
+     "label": "Soort tekst",
+     "value": "Korte wetten voor het dagelijks leven in Israël"
+    },
+    {
+     "icon": "people",
+     "label": "Broeder",
+     "value": "Hier: een ander uit het eigen volk"
+    },
+    {
+     "icon": "warning",
+     "label": "Let op",
+     "value": "Het laatste deel gaat over pijnlijke zaken rond huwelijk en geweld"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-deuteronomium_22_context",
+   "kind": "Meerkeuze",
+   "q": "Voor wie zijn deze wetten in de eerste plaats bedoeld?",
+   "options": [
+    "Voor het volk Israël in zijn dagelijks leven",
+    "Voor de priesters als zij in het heiligdom werken",
+    "Voor de koningen van de volken rondom"
+   ],
+   "answer": 0,
+   "exp": "Mozes spreekt tot het volk. De regels gaan over gewone dingen, zoals een dwalend dier of een nieuw huis.",
+   "passage": {
+    "chapter": 22,
+    "from": 1,
+    "to": 8
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Deuteronomium 22",
+   "scenes": [
+    {
+     "title": "Niet wegkijken",
+     "ref": "Deuteronomium 22:1-4",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Stel dat je de os of het schaap van een ander ziet ronddwalen. Dan mag je niet doen alsof je niets ziet. Je brengt het dier terug."
+      },
+      {
+       "k": "text",
+       "text": "Woont de eigenaar ver weg of ken je hem niet? Dan neem je het dier mee naar huis, tot hij ernaar zoekt. Dat geldt ook voor andere verloren spullen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 22,
+        "from": 4,
+        "to": 4
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat is de kern van deze regels?",
+       "options": [
+        "Je helpt een ander, ook als dat moeite kost",
+        "Wat je vindt, mag je zelf houden",
+        "Alleen de eigenaar is verantwoordelijk"
+       ],
+       "answer": 0,
+       "reply": "Wegkijken mag niet. Terugbrengen, bewaren en meehelpen horen bij samenleven."
+      }
+     ]
+    },
+    {
+     "title": "Kleding",
+     "ref": "Deuteronomium 22:5",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Daarna volgt een korte regel over kleding. Een vrouw draagt geen mannenkleding en een man geen vrouwenkleding."
+      },
+      {
+       "k": "text",
+       "text": "De tekst zegt dat de HEER dit afkeurt. Uitleggers denken verschillend over wat hier precies speelde."
+      }
+     ]
+    },
+    {
+     "title": "Vogels en daken",
+     "ref": "Deuteronomium 22:6-8",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Vind je een vogelnest met een moeder op haar jongen of eieren? Dan neem je niet allebei mee. De moeder laat je vrij."
+      },
+      {
+       "k": "text",
+       "text": "Bouw je een nieuw huis, dan maak je een rand rond het platte dak. Zo valt er niemand af en ben jij niet schuldig aan zijn dood."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom moet er een rand om het dak?",
+       "options": [
+        "Om het dak tegen regen te beschermen",
+        "Om te voorkomen dat iemand eraf valt",
+        "Om te laten zien dat het huis nieuw is"
+       ],
+       "answer": 1,
+       "reply": "De bewoner is verantwoordelijk voor de veiligheid van wie op het dak komt."
+      }
+     ]
+    },
+    {
+     "title": "Niet mengen",
+     "ref": "Deuteronomium 22:9-12",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Er zijn ook regels tegen mengen. Zaai geen twee soorten in de wijngaard, ploeg niet met een os en een ezel samen en draag geen stof van wol en linnen door elkaar."
+      },
+      {
+       "k": "text",
+       "text": "Aan de vier hoeken van het bovenkleed komen kwasten. Dat zijn bosjes draad die aan de kleding hangen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 22,
+        "from": 12,
+        "to": 12
+       }
+      }
+     ]
+    },
+    {
+     "title": "Huwelijk en geweld",
+     "ref": "Deuteronomium 22:13-30",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De rest gaat over huwelijk, seksualiteit en verkrachting. Deze wetten komen uit een heel andere tijd. Voor lezers van nu kunnen ze pijnlijk zijn."
+      },
+      {
+       "k": "text",
+       "text": "Over een meisje dat met geweld is misbruikt zegt de tekst duidelijk: zij heeft niets gedaan waarvoor zij straf verdient. De schuld ligt bij de man (22:26)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk bij elke regel wie er beschermd wordt: een eigenaar, een dier of iemand op een dak.",
+   "passages": [
+    {
+     "chapter": 22,
+     "from": 1,
+     "to": 4
+    },
+    {
+     "chapter": 22,
+     "from": 6,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_22_vinden",
+   "kind": "Meerkeuze",
+   "q": "Wat doe je met een dier van iemand die je niet kent?",
+   "options": [
+    "Je laat het lopen waar het is",
+    "Je verkoopt het en bewaart het geld",
+    "Je verzorgt het bij je thuis tot de eigenaar het zoekt"
+   ],
+   "answer": 2,
+   "exp": "Je neemt het in huis en geeft het terug als de eigenaar ernaar zoekt (22:2).",
+   "passage": {
+    "chapter": 22,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_22_nest",
+   "kind": "Meerkeuze",
+   "q": "Je vindt een vogelnest. Wat staat de regel toe?",
+   "options": [
+    "De jongen meenemen en de moeder vrijlaten",
+    "De moeder meenemen en de jongen laten zitten",
+    "Het hele nest met de moeder meenemen"
+   ],
+   "answer": 0,
+   "exp": "De moeder laat je gaan. De jongen mag je wel nemen (22:6-7).",
+   "passage": {
+    "chapter": 22,
+    "from": 6,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_22_denk",
+   "kind": "Denkvraag",
+   "q": "Wat hebben de regels over dwalende dieren en daken samen?",
+   "options": [
+    "Ze gaan allebei over offers",
+    "Je let op het belang en de veiligheid van een ander",
+    "Ze gelden alleen voor rijke mensen"
+   ],
+   "answer": 1,
+   "exp": "Een verloren dier terugbrengen en een dak beveiligen zijn allebei zorg voor de ander.",
+   "passage": {
+    "chapter": 22,
+    "from": 1,
+    "to": 8
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_22_koppel",
+   "pairs": [
+    [
+     "Een verdwaalde os",
+     "terugbrengen"
+    ],
+    [
+     "Een nieuw huis",
+     "een rand om het dak"
+    ],
+    [
+     "Het bovenkleed",
+     "kwasten aan de hoeken"
+    ]
+   ],
+   "exp": "Zie vers 1, 8 en 12.",
+   "passage": {
+    "chapter": 22,
+    "from": 1,
+    "to": 12
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Ook voor je vijand",
+   "body": "Een eerdere wet in Exodus gaat nog verder. Het dwalende dier van een vijand breng je ook terug, en je helpt de ezel van iemand die een hekel aan je heeft.",
+   "passages": [
+    {
+     "book": "Exodus",
+     "chapter": 23,
+     "from": 4,
+     "to": 5
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Waar zou jij makkelijk kunnen wegkijken, terwijl een kleine moeite iemand al helpt?"
+  }
+ ]
+}

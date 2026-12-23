@@ -1,0 +1,314 @@
+{
+ "title": "Zegen en vloek",
+ "chapter": 28,
+ "book": "Deuteronomium",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Twee wegen",
+   "body": "Mozes legt het volk twee wegen voor: luisteren naar God of niet. Het deel over de vloek is veel langer en zwaarder dan het deel over de zegen.",
+   "facts": [
+    {
+     "icon": "scroll",
+     "label": "Verbond",
+     "value": "De vaste band tussen God en zijn volk, met beloften en regels"
+    },
+    {
+     "icon": "heart",
+     "label": "Zegen",
+     "value": "Het goede dat God geeft"
+    },
+    {
+     "icon": "warning",
+     "label": "Vloek",
+     "value": "Hier: het onheil dat volgt als het volk God verlaat"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-deuteronomium_28_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is in dit hoofdstuk een verbond?",
+   "options": [
+    "Een vredesverdrag tussen twee stammen",
+    "De vaste band tussen God en zijn volk",
+    "Een lening met een pand"
+   ],
+   "answer": 1,
+   "exp": "Binnen die band klinken beloften en waarschuwingen.",
+   "passage": {
+    "chapter": 28,
+    "from": 1,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Deuteronomium 28",
+   "scenes": [
+    {
+     "title": "Als je luistert",
+     "ref": "Deuteronomium 28:1-6",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Luistert het volk goed naar de HEER en doet het zijn geboden, dan komt er zegen over het volk."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 28,
+        "from": 3,
+        "to": 6
+       }
+      },
+      {
+       "k": "text",
+       "text": "De zegen raakt het hele leven: stad en veld, kinderen, vee, de broodtrog, het gaan en het komen."
+      }
+     ]
+    },
+    {
+     "title": "Veiligheid en overvloed",
+     "ref": "Deuteronomium 28:7-14",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God belooft bescherming tegen vijanden, regen op tijd en zegen op het werk. Andere volken zullen zien dat Israël bij Hem hoort."
+      },
+      {
+       "k": "text",
+       "text": "Daarbij blijft een voorwaarde: niet naar rechts of links afwijken en geen andere goden dienen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat vraagt Mozes van het volk?",
+       "options": [
+        "Niet afwijken en geen andere goden dienen",
+        "Zo veel mogelijk volken overwinnen",
+        "Alleen in de stad gaan wonen"
+       ],
+       "answer": 0,
+       "reply": "Trouw aan de HEER is de kern (28:14)."
+      }
+     ]
+    },
+    {
+     "title": "Als je niet luistert",
+     "ref": "Deuteronomium 28:15-46",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan keert alles om. Wat eerst gezegend werd, wordt nu vervloekt: stad, veld, oogst, gezin."
+      },
+      {
+       "k": "text",
+       "text": "Mozes noemt ziekte, droogte, nederlaag, verlies van huis en oogst, en kinderen die worden weggevoerd. Ook het volk en zijn koning gaan naar een vreemd land."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 28,
+        "from": 45,
+        "to": 45
+       }
+      }
+     ]
+    },
+    {
+     "title": "Vreemde volken",
+     "ref": "Deuteronomium 28:47-68",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het volk diende God niet met blijdschap, terwijl het van alles genoeg had. Daarom zal het vijanden moeten dienen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 28,
+        "from": 47,
+        "to": 47
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat verwijt Mozes het volk hier?",
+       "options": [
+        "Dat het God niet met blijdschap diende",
+        "Dat het te weinig steden bouwde",
+        "Dat het geen leger wilde hebben"
+       ],
+       "answer": 0,
+       "reply": "Het volk had van alles genoeg, maar diende God niet van harte."
+      },
+      {
+       "k": "text",
+       "text": "Een volk van ver zal de steden belegeren. De ellende wordt verschrikkelijk. Die beschrijving laten we hier rusten."
+      },
+      {
+       "k": "text",
+       "text": "Ten slotte wordt Israël verspreid onder de volken. Daar vindt het geen rust en leeft het in angst."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-deuteronomium_28_volgorde",
+   "q": "Zet de lijn van het hoofdstuk in de goede volgorde.",
+   "items": [
+    "Zegen voor wie naar God luistert",
+    "Vloek als het volk niet luistert",
+    "Vijanden belegeren de steden",
+    "Verspreiding onder de volken"
+   ],
+   "exp": "Het hoofdstuk begint met zegen en eindigt met verstrooiing.",
+   "passage": {
+    "chapter": 28,
+    "from": 1,
+    "to": 68
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Leg vers 3 tot 6 naast vers 16 tot 19. Welke woorden komen terug, en wat is omgedraaid?",
+   "passages": [
+    {
+     "chapter": 28,
+     "from": 1,
+     "to": 14
+    },
+    {
+     "chapter": 28,
+     "from": 15,
+     "to": 19
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_28_zegen",
+   "kind": "Meerkeuze",
+   "q": "Waar raakt de zegen aan, volgens Mozes?",
+   "options": [
+    "Alleen aan wat in het heiligdom gebeurt",
+    "Aan het hele gewone leven",
+    "Alleen aan de oorlog"
+   ],
+   "answer": 1,
+   "exp": "Stad, veld, gezin, vee en brood worden genoemd (28:3-6).",
+   "passage": {
+    "chapter": 28,
+    "from": 3,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_28_blij",
+   "kind": "Meerkeuze",
+   "q": "Welk verwijt klinkt in vers 47?",
+   "options": [
+    "Het volk had te weinig om te offeren",
+    "Het volk vroeg te vaak om hulp",
+    "Het volk diende God niet met blijdschap, ondanks de overvloed"
+   ],
+   "answer": 2,
+   "exp": "Het ging niet alleen om regels, maar ook om het hart waarmee men God dient.",
+   "passage": {
+    "chapter": 28,
+    "from": 47,
+    "to": 47
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_28_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom beschrijft Mozes de gevolgen zo ernstig?",
+   "options": [
+    "Om het volk te waarschuwen voordat het land binnengaat",
+    "Om het volk te zeggen dat kiezen geen zin heeft",
+    "Om de vijanden bang te maken"
+   ],
+   "answer": 0,
+   "exp": "Het volk staat voor de oversteek. Het hoort vooraf wat er op het spel staat.",
+   "passage": {
+    "chapter": 28,
+    "from": 15,
+    "to": 15
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_28_koppel",
+   "pairs": [
+    [
+     "Luisteren",
+     "zegen in stad en veld"
+    ],
+    [
+     "God verlaten",
+     "vloek over het werk"
+    ],
+    [
+     "Aan het eind",
+     "verspreid onder de volken"
+    ]
+   ],
+   "exp": "Zie vers 1-3, 20 en 64.",
+   "passage": {
+    "chapter": 28,
+    "from": 1,
+    "to": 64
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Hoe lees je dit?",
+   "body": "Deze woorden zijn gericht aan Israël in zijn verbond met God. Ze zijn niet bedoeld als verklaring voor de ziekte of het verdriet van een mens nu. Verderop spreekt Mozes ook over terugkeer: wie zich tot God keert, vindt ontferming.",
+   "passages": [
+    {
+     "book": "Deuteronomium",
+     "chapter": 30,
+     "from": 1,
+     "to": 4
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Voor welke goede dingen in je gewone leven zou je met blijdschap kunnen danken?"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{"title":"Wie mag naar huis?","chapter":20,"book":"Deuteronomium","steps":[
+{"t":"info","stage":"Context","title":"Regels voor de oorlog","body":"Israël staat voor de Jordaan en verwacht strijd. Dit hoofdstuk geeft regels voor oorlog. Een deel ervan is voor lezers van nu heel moeilijk. Het hoort bij die tijd.","facts":[
+{"icon":"crowd","label":"Leger","value":"Gewone mannen uit het volk, die thuis werk en gezin hebben"},
+{"icon":"heart","label":"Ondertrouwd","value":"Verloofd met een vaste belofte, maar nog niet samenwonend"},
+{"icon":"warning","label":"Belegeren","value":"Een stad insluiten om haar in te nemen"}]},
+{"t":"mc","stage":"Context","id":"boek-deuteronomium_20_context","kind":"Meerkeuze","q":"Wat betekent een stad belegeren?","options":["Een stad insluiten om haar in te nemen","Een stad opbouwen na een oorlog","Een stad als vrijstad aanwijzen"],"answer":0,"exp":"Het hoofdstuk geeft regels voor het geval dat een beleg lang duurt (20:19).","passage":{"chapter":20,"from":19,"to":19}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Deuteronomium 20","scenes":[
+{"title":"Niet bang zijn","ref":"Deuteronomium 20:1-4","icon":"heart","place":"Egypte","visual":"none","beats":[
+{"k":"text","text":"Ziet Israël een vijand met meer mensen, paarden en wagens, dan hoeft het niet bang te zijn. God, die hen uit Egypte bracht, is bij hen."},
+{"k":"text","text":"Vlak voor de strijd spreekt een priester het volk moed in."},
+{"k":"verse","passage":{"chapter":20,"from":4,"to":4}}]},
+{"title":"Wie naar huis mag","ref":"Deuteronomium 20:5-9","icon":"house","place":null,"visual":"none","beats":[
+{"k":"text","text":"Dan mogen sommige mannen terug: wie zijn nieuwe huis nog niet in gebruik nam, niet van zijn wijngaard at of nog moet trouwen."},
+{"k":"text","text":"Ook wie bang is, mag gaan. Anders worden de anderen ook bang."},
+{"k":"ask","q":"Waarom mag iemand die bang is naar huis?","options":["Omdat hij te jong is om te vechten","Omdat zijn angst anderen kan aansteken","Omdat hij thuis de oogst moet verkopen"],"answer":1,"reply":"Moed en angst werken door in een groep (20:8)."}]},
+{"title":"Steden ver en dichtbij","ref":"Deuteronomium 20:10-18","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Aan een verre stad biedt Israël eerst vrede aan. Neemt zij die aan, dan moeten de inwoners voor Israël werken."},
+{"k":"text","text":"Weigert zij, dan volgt strijd: de mannen worden gedood, de anderen en de bezittingen worden buit."},
+{"k":"text","text":"Voor de volken in het land zelf geldt de ban: niemand blijft leven. De tekst noemt als reden dat Israël hun kwaad niet moet overnemen."},
+{"k":"text","text":"Dit is voor lezers van nu heel moeilijk. Het hoort bij die tijd en is geen opdracht aan ons."}]},
+{"title":"Spaar de vruchtbomen","ref":"Deuteronomium 20:19-20","icon":"grain","place":null,"visual":"none","beats":[
+{"k":"text","text":"Duurt een beleg lang, dan mag Israël de vruchtbomen niet omhakken. Van die bomen kan men eten."},
+{"k":"text","text":"Andere bomen mogen wel gekapt worden om er werken tegen de stad van te bouwen."},
+{"k":"ask","q":"Welke bomen moeten blijven staan?","options":["Bomen die dicht bij de muur staan","Bomen die ouder zijn dan de stad","Bomen die eetbare vruchten geven"],"answer":2,"reply":"Ook in oorlog mag niet alles kapot. Voedsel voor later blijft bewaard."}]}]},
+{"t":"read","stage":"Lezen","wise":"Kijk naar de vier mannen die naar huis mogen. Wat had ieder nog niet kunnen meemaken of aandurven?","passages":[{"chapter":20,"from":1,"to":9}]},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_20_moed","kind":"Meerkeuze","q":"Waarom hoeft Israël niet bang te zijn voor een groter leger?","options":["Omdat God met hen meegaat","Omdat zij betere wagens hebben","Omdat de vijand altijd vlucht"],"answer":0,"exp":"De priester zegt dat de HEER meegaat om voor hen te strijden (20:4).","passage":{"chapter":20,"from":3,"to":4}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_20_huis","kind":"Wie is het?","q":"Ik heb druiven geplant, maar er nog niet van kunnen genieten. Wat mag ik volgens de wet?","options":["De leiding van het leger overnemen","Terug naar huis gaan","Mijn wijngaard aan de priester geven"],"answer":1,"exp":"Hij mag terug, anders geniet misschien een ander van zijn wijngaard (20:6).","passage":{"chapter":20,"from":6,"to":6}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_20_vrede","kind":"Meerkeuze","q":"Wat doet Israël eerst bij een stad ver weg?","options":["De vruchtbomen omhakken","De stad meteen aanvallen","De stad vrede aanbieden"],"answer":2,"exp":"Pas als de stad de vrede weigert, volgt er strijd (20:10-12).","passage":{"chapter":20,"from":10,"to":12}},
+{"t":"match","stage":"Begrip","id":"boek-deuteronomium_20_koppel","pairs":[["De priester","spreekt het volk moed in"],["De bange man","mag terugkeren"],["De vruchtboom","mag niet omgehakt worden"]],"exp":"Zie de verzen 2, 8 en 19.","passage":{"chapter":20,"from":2,"to":19}},
+{"t":"info","stage":"Verdieping","title":"Gideon en de bange mannen","body":"Later moet Gideon tegen de Midianieten strijden. Ook hij laat wie bang is teruggaan. God wil daar dat Israël niet denkt dat het zichzelf heeft gered.","passages":[{"book":"Richteren","chapter":7,"from":2,"to":3}]},
+{"t":"reflect","stage":"Verdieping","q":"Wanneer durf jij eerlijk te zeggen dat je bang bent, en tegen wie?"}]}

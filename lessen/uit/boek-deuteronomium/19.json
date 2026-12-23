@@ -1,0 +1,29 @@
+{"title":"Een veilige stad","chapter":19,"book":"Deuteronomium","steps":[
+{"t":"info","stage":"Context","title":"Recht zonder wraak","body":"Als iemand gedood werd, kon een familielid de dader achterna gaan om wraak te nemen. Dit hoofdstuk zorgt dat eerst duidelijk wordt wat er echt gebeurd is.","facts":[
+{"icon":"warning","label":"Bloedwreker","value":"Een familielid dat de dood van een verwant wil vergelden"},
+{"icon":"house","label":"Vrijstad","value":"Veilige stad voor wie iemand per ongeluk gedood heeft"},
+{"icon":"road","label":"Grenssteen","value":"Een teken dat laat zien waar iemands land ophoudt"}]},
+{"t":"mc","stage":"Context","id":"boek-deuteronomium_19_context","kind":"Meerkeuze","q":"Wie is de bloedwreker?","options":["Een familielid dat een dode wil wreken","Een rechter die de vrijstad bestuurt","Een priester die getuigen ondervraagt"],"answer":0,"exp":"Hij kan de dader achtervolgen terwijl zijn hart nog heet is van woede (19:6).","passage":{"chapter":19,"from":6,"to":6}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Deuteronomium 19","scenes":[
+{"title":"Een ongeluk in het bos","ref":"Deuteronomium 19:1-7","icon":"road","place":null,"visual":"none","beats":[
+{"k":"text","text":"Israël moet in het land drie steden aanwijzen, goed bereikbaar over de weg."},
+{"k":"text","text":"Mozes geeft een voorbeeld. Twee mannen hakken hout. Het ijzer schiet van de bijl en treft de ander dodelijk. Er was geen haat."},
+{"k":"text","text":"De man die de bijl vasthad, mag naar zo'n stad vluchten. Daar blijft hij in leven."},
+{"k":"ask","q":"Voor wie zijn deze steden bedoeld?","options":["Voor wie met opzet iemand gedood heeft","Voor wie per ongeluk iemand gedood heeft","Voor wie een grenssteen verplaatst heeft"],"answer":1,"reply":"Een ongeluk is iets anders dan moord. De wet maakt dat verschil (19:4-6)."}]},
+{"title":"Geen schuilplaats voor moord","ref":"Deuteronomium 19:8-14","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Maakt God het land groter en blijft het volk Hem liefhebben, dan komen er nog drie steden bij."},
+{"k":"text","text":"Heeft iemand uit haat een ander opgewacht en gedood, dan helpt de stad hem niet. De oudsten halen hem terug en hij wordt gestraft."},
+{"k":"text","text":"Ook mag niemand de grenssteen van zijn buurman verzetten. Zo pak je ongemerkt andermans land af."}]},
+{"title":"Eerlijke getuigen","ref":"Deuteronomium 19:15-21","icon":"scroll","place":null,"visual":"none","beats":[
+{"k":"text","text":"Eén getuige is niet genoeg om iemand te veroordelen. Er zijn er twee of drie nodig."},
+{"k":"text","text":"De rechters onderzoeken goed. Blijkt een getuige te liegen, dan krijgt hij de straf die hij de ander wilde bezorgen."},
+{"k":"text","text":"Dan staat er: oog om oog, tand om tand. Veel uitleggers zien hierin een grens voor de rechter: de straf past bij de daad en is niet zwaarder."},
+{"k":"ask","q":"Wat gebeurt er met een valse getuige?","options":["Hij mag naar een vrijstad vluchten","Hij moet de volgende keer zwijgen","Hij krijgt wat hij de ander wilde aandoen"],"answer":2,"reply":"Liegen voor het gerecht is ernstig, omdat het een onschuldige kan treffen (19:19)."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-deuteronomium_19_volgorde","q":"In welke volgorde komt dit in het hoofdstuk aan bod?","items":["Drie vrijsteden aanwijzen","De moordenaar niet beschermen","De grenssteen laten staan","Valse getuigen bestraffen"],"exp":"Eerst de vrijsteden en wie er niet terechtkan, dan het land en daarna de getuigen.","passage":{"chapter":19,"from":1,"to":21}},
+{"t":"read","stage":"Lezen","wise":"Lees het voorbeeld van de bijl en zoek welke woorden het verschil maken tussen een ongeluk en moord.","passages":[{"chapter":19,"from":4,"to":13}]},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_19_waarom","kind":"Meerkeuze","q":"Waarom moeten de vrijsteden goed bereikbaar zijn?","options":["Zodat de vluchteling niet onderweg wordt ingehaald","Zodat er veel handel kan komen","Zodat de priesters er snel kunnen offeren"],"answer":0,"exp":"Is de weg te ver, dan kan de bloedwreker een onschuldige toch doden (19:6).","passage":{"chapter":19,"from":6,"to":6}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_19_denk","kind":"Denkvraag","q":"Wat willen de regels in dit hoofdstuk samen beschermen?","options":["De macht van de sterkste familie","Onschuldigen tegen onrecht","De rijkdom van de steden"],"answer":1,"exp":"De wet beschermt wie per ongeluk doodde, wie zijn land bezit en wie vals beschuldigd wordt (19:10, 19:14, 19:18-19).","passage":{"chapter":19,"from":10,"to":10}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_19_getuigen","kind":"Meerkeuze","q":"Hoeveel getuigen zijn er minstens nodig om iemand te veroordelen?","options":["Eén is genoeg","Twee of drie","De hele stad"],"answer":1,"exp":"Een zaak staat pas vast op het woord van twee of drie getuigen (19:15).","passage":{"chapter":19,"from":15,"to":15}},
+{"t":"match","stage":"Begrip","id":"boek-deuteronomium_19_koppel","pairs":[["Ongeluk met de bijl","vluchten en blijven leven"],["Moord uit haat","de oudsten halen hem terug"],["Valse getuige","zelf de straf krijgen"]],"exp":"Zie de verzen 5, 12 en 19.","passage":{"chapter":19,"from":5,"to":19}},
+{"t":"info","stage":"Verdieping","title":"Jezus over oog om oog","body":"Jezus haalt de regel oog om oog aan in de Bergrede. Hij vraagt zijn volgelingen verder te gaan: niet terugslaan, maar de ander zelfs meer geven dan die eist.","passages":[{"book":"Mattheüs","chapter":5,"from":38,"to":42}]},
+{"t":"reflect","stage":"Verdieping","q":"Wanneer heb jij te snel over iemand geoordeeld, voordat je wist wat er echt gebeurd was?"}]}

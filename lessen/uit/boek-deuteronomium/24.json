@@ -1,0 +1,296 @@
+{
+ "title": "Bescherming voor wie zwak staat",
+ "chapter": 24,
+ "book": "Deuteronomium",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Wetten over kwetsbare mensen",
+   "body": "Veel regels in dit hoofdstuk beschermen mensen die weinig macht hebben: een gescheiden vrouw, een arme, een dagloner, een vreemdeling, een wees en een weduwe.",
+   "facts": [
+    {
+     "icon": "scroll",
+     "label": "Scheidbrief",
+     "value": "Een brief waarmee een man het huwelijk beëindigde"
+    },
+    {
+     "icon": "hand",
+     "label": "Pand",
+     "value": "Iets wat je afgeeft als zekerheid bij een lening"
+    },
+    {
+     "icon": "people",
+     "label": "Dagloner",
+     "value": "Iemand die werkt en per dag betaald wordt"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-deuteronomium_24_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is een pand?",
+   "options": [
+    "Het loon dat je aan het eind van de dag krijgt",
+    "Iets wat je als zekerheid afgeeft als je leent",
+    "Een deel van de oogst voor de priester"
+   ],
+   "answer": 1,
+   "exp": "Wie leent, geeft soms iets af als zekerheid. Daarover gaan meerdere regels.",
+   "passage": {
+    "chapter": 24,
+    "from": 10,
+    "to": 13
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Deuteronomium 24",
+   "scenes": [
+    {
+     "title": "Na een scheiding",
+     "ref": "Deuteronomium 24:1-4",
+     "icon": "family",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De eerste wet gaat over een man die zijn vrouw wegstuurt met een scheidbrief. Daarna trouwt zij met een ander."
+      },
+      {
+       "k": "text",
+       "text": "Eindigt ook dat huwelijk, door scheiding of door de dood van de man, dan mag de eerste man haar niet opnieuw tot vrouw nemen."
+      },
+      {
+       "k": "text",
+       "text": "De wet gebiedt het scheiden niet. Zij gaat uit van wat er gebeurt en stelt daar een grens aan."
+      }
+     ]
+    },
+    {
+     "title": "Ruimte om te leven",
+     "ref": "Deuteronomium 24:5-9",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een pas getrouwde man hoeft een jaar lang niet mee in het leger. Hij is thuis en maakt zijn vrouw blij."
+      },
+      {
+       "k": "text",
+       "text": "Een molensteen mag je niet als pand nemen. Daarmee maalt een gezin zijn meel, dus zonder die steen is er geen eten."
+      },
+      {
+       "k": "text",
+       "text": "Wie een mens van zijn eigen volk rooft en verkoopt, krijgt de doodstraf. Bij een huidziekte moet het volk goed naar de priesters luisteren."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom mag je een molensteen niet meenemen?",
+       "options": [
+        "Omdat een gezin hem nodig heeft om te eten",
+        "Omdat de steen van de priesters is",
+        "Omdat de steen te zwaar is om te dragen"
+       ],
+       "answer": 0,
+       "reply": "Wie de steen neemt, neemt iemand zijn levensonderhoud af (24:6)."
+      }
+     ]
+    },
+    {
+     "title": "Lenen en loon",
+     "ref": "Deuteronomium 24:10-15",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Leen je iets uit, dan loop je niet het huis in om zelf een pand te pakken. Je wacht buiten tot de ander het brengt."
+      },
+      {
+       "k": "text",
+       "text": "Is hij arm, dan geef je zijn pand voor de nacht terug. Zo kan hij slapen in zijn eigen kleed."
+      },
+      {
+       "k": "text",
+       "text": "Een arme dagloner betaal je op dezelfde dag. Hij rekent erop."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 24,
+        "from": 15,
+        "to": 15
+       }
+      }
+     ]
+    },
+    {
+     "title": "Denk aan Egypte",
+     "ref": "Deuteronomium 24:16-22",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ouders worden niet gedood voor hun kinderen, en kinderen niet voor hun ouders. Ieder is verantwoordelijk voor zijn eigen zonde."
+      },
+      {
+       "k": "text",
+       "text": "Vergeet je bij de oogst een bos graan, haal die dan niet op. Ook olijven en druiven pluk je niet tot de laatste na. Die zijn voor vreemdeling, wees en weduwe."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 24,
+        "from": 22,
+        "to": 22
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Welke reden geeft Mozes om zo te zorgen?",
+       "options": [
+        "Anders komt er het jaar daarop geen oogst",
+        "Israël was zelf slaaf in Egypte",
+        "De buurvolken doen het ook zo"
+       ],
+       "answer": 1,
+       "reply": "Wie zelf weet wat het is om niets te hebben, moet oog hebben voor anderen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Stel je de arme voor over wie het gaat. Wat verandert deze regel aan zijn avond?",
+   "passages": [
+    {
+     "chapter": 24,
+     "from": 10,
+     "to": 15
+    },
+    {
+     "chapter": 24,
+     "from": 19,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_24_loon",
+   "kind": "Meerkeuze",
+   "q": "Wanneer krijgt een arme dagloner zijn loon?",
+   "options": [
+    "Aan het einde van de oogsttijd",
+    "Zodra de werkgever zelf geld genoeg heeft",
+    "Nog dezelfde dag, voordat de zon ondergaat"
+   ],
+   "answer": 2,
+   "exp": "Hij is arm en heeft het direct nodig (24:15).",
+   "passage": {
+    "chapter": 24,
+    "from": 14,
+    "to": 15
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_24_pand",
+   "kind": "Meerkeuze",
+   "q": "Waarom blijft de uitlener buiten staan?",
+   "options": [
+    "Zo dringt hij niet het huis van de ander binnen",
+    "Zo hoeft hij het geleende niet terug te vragen",
+    "Zo kan hij zien of de ander ziek is"
+   ],
+   "answer": 0,
+   "exp": "De lener brengt zelf het pand naar buiten. Zijn huis blijft van hem (24:10-11).",
+   "passage": {
+    "chapter": 24,
+    "from": 10,
+    "to": 11
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_24_denk",
+   "kind": "Denkvraag",
+   "q": "Wat is bedoeld met het laten liggen van een vergeten bos graan?",
+   "options": [
+    "Het land krijgt zo nieuwe mest",
+    "Mensen zonder eigen akker krijgen zo te eten",
+    "De eigenaar laat zien dat hij rijk is"
+   ],
+   "answer": 1,
+   "exp": "De rest van de oogst is er voor vreemdeling, wees en weduwe (24:19).",
+   "passage": {
+    "chapter": 24,
+    "from": 19,
+    "to": 19
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_24_koppel",
+   "pairs": [
+    [
+     "Pas getrouwde man",
+     "een jaar vrij van het leger"
+    ],
+    [
+     "Molensteen",
+     "niet als pand nemen"
+    ],
+    [
+     "Vergeten graan",
+     "voor wees en weduwe"
+    ]
+   ],
+   "exp": "Zie vers 5, 6 en 19.",
+   "passage": {
+    "chapter": 24,
+    "from": 5,
+    "to": 19
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Jezus over scheiden",
+   "body": "Farizeeën vragen Jezus naar de scheidbrief. Hij wijst terug naar het begin, toen God man en vrouw maakte. Mozes liet scheiden toe, zegt Hij, omdat de harten hard waren. Christenen denken verschillend over wanneer scheiden mag.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 19,
+     "from": 3,
+     "to": 9
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wie in jouw omgeving heeft weinig macht? Hoe kun je die met respect helpen?"
+  }
+ ]
+}

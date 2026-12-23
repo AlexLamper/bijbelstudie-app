@@ -1,0 +1,362 @@
+{
+ "title": "Stenen en een luid amen",
+ "chapter": 27,
+ "book": "Deuteronomium",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een nieuw deel begint",
+   "body": "De lange reeks wetten is klaar. Nu vertelt Mozes wat het volk moet doen als het de Jordaan is overgestoken.",
+   "facts": [
+    {
+     "icon": "water",
+     "label": "Jordaan",
+     "value": "De rivier die Israël nog moet oversteken"
+    },
+    {
+     "icon": "mountain",
+     "label": "Ebal en Gerizim",
+     "value": "Twee bergen tegenover elkaar in het beloofde land"
+    },
+    {
+     "icon": "people",
+     "label": "Amen",
+     "value": "Een woord waarmee je instemt: zo is het"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Waar ben je in het boek?",
+   "body": "Na de wetten volgt het laatste deel: zegen en vloek, en het afscheid van Mozes.",
+   "current": 3,
+   "parts": [
+    {
+     "icon": "road",
+     "title": "Terugblik",
+     "range": "1-4",
+     "desc": "Wat onderweg gebeurd is en wat het volk daarvan leert."
+    },
+    {
+     "icon": "heart",
+     "title": "Het grote gebod",
+     "range": "5-11",
+     "desc": "De Tien Geboden en de oproep om God lief te hebben."
+    },
+    {
+     "icon": "scroll",
+     "title": "De wetten",
+     "range": "12-26",
+     "desc": "Regels voor eredienst, recht en samenleven."
+    },
+    {
+     "icon": "mountain",
+     "title": "Zegen, vloek en afscheid",
+     "range": "27-34",
+     "desc": "De keuze voor het volk en de laatste woorden van Mozes."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-deuteronomium_27_context",
+   "kind": "Meerkeuze",
+   "q": "Wanneer moet het volk doen wat Mozes hier zegt?",
+   "options": [
+    "Voordat het uit Egypte vertrekt",
+    "Als het de Jordaan is overgestoken",
+    "Als de eerste koning is gekozen"
+   ],
+   "answer": 1,
+   "exp": "Mozes kijkt vooruit naar de tijd na de oversteek.",
+   "passage": {
+    "chapter": 27,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Deuteronomium 27",
+   "scenes": [
+    {
+     "title": "De wet op stenen",
+     "ref": "Deuteronomium 27:1-4",
+     "icon": "scroll",
+     "place": "Berg Ebal",
+     "visual": "map",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes en de oudsten geven het volk een opdracht. Na de oversteek richt het grote stenen op en bestrijkt die met kalk."
+      },
+      {
+       "k": "text",
+       "text": "Op die stenen komen alle woorden van de wet. Ze moeten op de berg Ebal staan, duidelijk leesbaar geschreven."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 27,
+        "from": 8,
+        "to": 8
+       }
+      }
+     ]
+    },
+    {
+     "title": "Een altaar en een maaltijd",
+     "ref": "Deuteronomium 27:5-10",
+     "icon": "mountain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Daar komt ook een altaar van hele stenen, niet bewerkt met ijzer. Het volk brengt er offers, eet er en is blij voor God."
+      },
+      {
+       "k": "text",
+       "text": "Mozes en de priesters zeggen: vandaag ben je het volk van de HEER geworden. Luister daarom naar zijn stem."
+      },
+      {
+       "k": "ask",
+       "q": "Wat volgt voor het volk uit het horen bij God?",
+       "options": [
+        "Luisteren naar Hem en doen wat Hij gebiedt",
+        "Voortaan geen offers meer brengen",
+        "In tenten blijven wonen"
+       ],
+       "answer": 0,
+       "reply": "Eerst wordt gezegd wie zij zijn, daarna wat daarbij past (27:9-10)."
+      }
+     ]
+    },
+    {
+     "title": "Twee bergen",
+     "ref": "Deuteronomium 27:11-14",
+     "icon": "crowd",
+     "place": "Berg Gerizim",
+     "visual": "map",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Zes stammen gaan op de berg Gerizim staan om het volk te zegenen. Zes andere staan op de berg Ebal voor de vloek."
+      },
+      {
+       "k": "text",
+       "text": "De Levieten spreken met luide stem tot alle mannen van Israël."
+      }
+     ]
+    },
+    {
+     "title": "Twaalf keer amen",
+     "ref": "Deuteronomium 27:15-26",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Bij elke vloek antwoordt het hele volk: amen. Een vloek is hier een uitspraak dat iemand onder Gods oordeel valt."
+      },
+      {
+       "k": "text",
+       "text": "Het gaat om dingen als een afgodsbeeld in het geheim, je ouders verachten, een grens verleggen en een blinde de verkeerde weg wijzen."
+      },
+      {
+       "k": "text",
+       "text": "Ook onrecht tegen vreemdeling, wees en weduwe, verboden relaties, doden en omkoping worden genoemd. De laatste vloek treft wie de wet niet doet."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 27,
+        "from": 26,
+        "to": 26
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat laat het amen van het volk zien?",
+       "options": [
+        "Dat de Levieten klaar zijn met zingen",
+        "Dat het volk zelf instemt met deze woorden",
+        "Dat de vijanden verslagen zijn"
+       ],
+       "answer": 1,
+       "reply": "Niemand kan later zeggen dat hij het niet wist. Het volk zegt zelf dat het zo is."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Gedachtegang",
+   "title": "Over de Jordaan",
+   "focus": [
+    "Jordaan",
+    "Berg Ebal",
+    "Berg Gerizim"
+   ],
+   "notes": {
+    "Jordaan": "De rivier die het volk eerst moet oversteken.",
+    "Berg Ebal": "Hier komen de stenen en het altaar, en klinkt de vloek.",
+    "Berg Gerizim": "Hier staan stammen om het volk te zegenen."
+   },
+   "tasks": [
+    {
+     "q": "Op welke berg komen de stenen met de wet?",
+     "place": "Berg Ebal",
+     "exp": "De stenen en het altaar komen op de berg Ebal (27:4-5)."
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Hoor hoe het volk steeds antwoordt. Welke daden gebeuren in het geheim of treffen iemand die zich niet kan verweren?",
+   "passages": [
+    {
+     "chapter": 27,
+     "from": 9,
+     "to": 10
+    },
+    {
+     "chapter": 27,
+     "from": 15,
+     "to": 19
+    },
+    {
+     "chapter": 27,
+     "from": 24,
+     "to": 26
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_27_stenen",
+   "kind": "Meerkeuze",
+   "q": "Waarvoor dienen de grote stenen met kalk?",
+   "options": [
+    "Om de woorden van de wet op te schrijven",
+    "Om de grens van elke stam aan te geven",
+    "Om de rivier over te kunnen steken"
+   ],
+   "answer": 0,
+   "exp": "De wet staat daar zichtbaar in het nieuwe land (27:3).",
+   "passage": {
+    "chapter": 27,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_27_zwak",
+   "kind": "Meerkeuze",
+   "q": "Welke daad wordt in de vloeken genoemd?",
+   "options": [
+    "Een vreemdeling in huis ontvangen",
+    "Een blinde de verkeerde weg wijzen",
+    "Een offer brengen op de berg"
+   ],
+   "answer": 1,
+   "exp": "Misbruik maken van iemand die niet kan zien, is onrecht (27:18).",
+   "passage": {
+    "chapter": 27,
+    "from": 18,
+    "to": 18
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_27_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom noemt de lijst ook dingen die in het geheim gebeuren?",
+   "options": [
+    "Omdat alleen geheime daden verkeerd zijn",
+    "Omdat de oudsten alles zien",
+    "Omdat God ook ziet wat mensen niet zien"
+   ],
+   "answer": 2,
+   "exp": "Een rechter merkt niet alles. Het volk erkent dat ook verborgen kwaad niet goed is.",
+   "passage": {
+    "chapter": 27,
+    "from": 15,
+    "to": 24
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_27_koppel",
+   "pairs": [
+    [
+     "Berg Gerizim",
+     "de plek van de zegen"
+    ],
+    [
+     "Berg Ebal",
+     "stenen en altaar"
+    ],
+    [
+     "Het volk",
+     "antwoordt amen"
+    ]
+   ],
+   "exp": "Zie vers 4-5, 12 en 15.",
+   "passage": {
+    "chapter": 27,
+    "from": 4,
+    "to": 15
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Jozua voert het uit",
+   "body": "Later bouwt Jozua een altaar op de berg Ebal, schrijft de wet op stenen en leest zegen en vloek voor aan het hele volk.",
+   "passages": [
+    {
+     "book": "Jozua",
+     "chapter": 8,
+     "from": 30,
+     "to": 35
+    }
+   ]
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Paulus over de vloek",
+   "body": "Paulus haalt de laatste vloek aan. Hij schrijft dat Christus van de vloek van de wet verlost heeft, door zelf een vloek te worden.",
+   "passages": [
+    {
+     "book": "Galaten",
+     "chapter": 3,
+     "from": 10,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wat doe jij anders als niemand meekijkt? Is daar iets waar je over wilt nadenken?"
+  }
+ ]
+}

@@ -1,0 +1,312 @@
+{
+ "title": "Een koningshuis zonder troon",
+ "chapter": 3,
+ "book": "1 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Geen koning, wel een familie",
+   "body": "Toen dit boek geschreven werd, zat er geen koning uit het huis van David op de troon. Toch houdt de schrijver precies bij hoe die familie verderging. God had David namelijk iets beloofd.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Huis van David",
+     "value": "Niet een gebouw, maar Davids familie en nakomelingen"
+    },
+    {
+     "icon": "heart",
+     "label": "Belofte",
+     "value": "God zei dat Davids koningschap zou blijven (2 Samuël 7)"
+    },
+    {
+     "icon": "desert",
+     "label": "Ballingschap",
+     "value": "Koning en volk werden weggevoerd naar Babel"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-kronieken_3_context",
+   "kind": "Meerkeuze",
+   "q": "Wat bedoelt de Bijbel hier met het huis van David?",
+   "options": [
+    "Het paleis in Jeruzalem",
+    "De tempel die David wilde bouwen",
+    "De familie en nakomelingen van David"
+   ],
+   "answer": 2,
+   "exp": "Het gaat om de familielijn. Ook zonder paleis en troon kan die doorlopen.",
+   "passage": {
+    "chapter": 3,
+    "from": 1,
+    "to": 9
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door 1 Kronieken 3",
+   "scenes": [
+    {
+     "title": "Zonen uit twee steden",
+     "ref": "1 Kronieken 3:1-9",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Eerst komen de zonen die David kreeg in Hebron, waar hij zijn eerste jaren als koning woonde."
+      },
+      {
+       "k": "text",
+       "text": "Daarna de zonen uit Jeruzalem. Eén van hen is Salomo, die later koning wordt en de tempel bouwt."
+      },
+      {
+       "k": "text",
+       "text": "Ook Tamar, hun zus, wordt genoemd."
+      },
+      {
+       "k": "ask",
+       "q": "Welke zoon uit deze groep volgt later zijn vader op als koning?",
+       "options": [
+        "Ezau",
+        "Salomo",
+        "Boaz"
+       ],
+       "answer": 1,
+       "reply": "Salomo is de zoon bij wie de rij van koningen verdergaat."
+      }
+     ]
+    },
+    {
+     "title": "De rij van koningen",
+     "ref": "1 Kronieken 3:10-16",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Vanaf Salomo gaat het van vader op zoon: een lange rij koningen van Juda."
+      },
+      {
+       "k": "text",
+       "text": "Sommigen waren trouw aan God, zoals Hizkia en Josia. Anderen niet, zoals Achaz. De lijst zegt dat er niet bij; dat lees je in de verhalen over hen."
+      },
+      {
+       "k": "text",
+       "text": "Na Josia wordt het onrustig. Zijn zonen en kleinzoon krijgen te maken met de ondergang van het rijk."
+      }
+     ]
+    },
+    {
+     "title": "In ballingschap gaat het door",
+     "ref": "1 Kronieken 3:17-18",
+     "icon": "desert",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jechonia was koning toen hij naar Babel werd weggevoerd. In sommige boeken heet hij Jojachin."
+      },
+      {
+       "k": "text",
+       "text": "Toch krijgt hij zonen. De lijn houdt niet op in een vreemd land."
+      },
+      {
+       "k": "text",
+       "text": "Aan het eind van 2 Koningen lees je dat hij later uit de gevangenis mocht en aan de tafel van de koning van Babel at."
+      },
+      {
+       "k": "ask",
+       "q": "Wat laat de schrijver zien door de zonen van Jechonia te noemen?",
+       "options": [
+        "Dat Davids familie in Babel niet is uitgestorven",
+        "Dat Jechonia daarna weer koning in Jeruzalem werd",
+        "Dat de ballingschap nooit echt gebeurd is"
+       ],
+       "answer": 0,
+       "reply": "De troon is weg, maar de familie is er nog."
+      }
+     ]
+    },
+    {
+     "title": "Na de terugkeer",
+     "ref": "1 Kronieken 3:19-24",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Onder zijn nakomelingen staat Zerubbabel. Hij was een van de leiders die met ballingen terugging naar Jeruzalem."
+      },
+      {
+       "k": "text",
+       "text": "Ezra vertelt dat hij met anderen daar het altaar weer opbouwde, om God offers te brengen."
+      },
+      {
+       "k": "text",
+       "text": "Na hem gaan de namen nog een paar generaties door. Waarschijnlijk reikt de lijst zo tot dicht bij de tijd van de schrijver."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-1-kronieken_3_volgorde",
+   "q": "Zet de periodes van Davids familie in de goede volgorde",
+   "items": [
+    "David krijgt zonen in Hebron en Jeruzalem",
+    "Koningen uit zijn familie regeren in Juda",
+    "Jechonia wordt weggevoerd naar Babel",
+    "Zerubbabel gaat terug naar Jeruzalem"
+   ],
+   "exp": "Het hoofdstuk loopt van David via de koningen en de ballingschap naar de tijd van de terugkeer.",
+   "passage": {
+    "chapter": 3,
+    "from": 1,
+    "to": 19
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk waar de lijst na de laatste koningen gewoon doorgaat. Wat zegt dat over de hoop van de lezers?",
+   "passages": [
+    {
+     "chapter": 3,
+     "from": 1,
+     "to": 5
+    },
+    {
+     "chapter": 3,
+     "from": 10,
+     "to": 19
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_3_begrip1",
+   "kind": "Meerkeuze",
+   "q": "Waarom was het voor de teruggekeerde ballingen belangrijk dat deze lijn doorliep?",
+   "options": [
+    "Alleen zijn familie mocht na de terugkeer in het land wonen",
+    "God had David beloofd dat zijn koningschap zou blijven",
+    "Zonder deze lijst mocht niemand meer offers brengen"
+   ],
+   "answer": 1,
+   "exp": "Er is geen koning, maar de familie van David bestaat nog. Zo blijft de belofte iets om op te hopen.",
+   "passage": {
+    "chapter": 3,
+    "from": 17,
+    "to": 19
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_3_koppel",
+   "pairs": [
+    [
+     "Salomo",
+     "zoon van David en later koning"
+    ],
+    [
+     "Jechonia",
+     "weggevoerd naar Babel"
+    ],
+    [
+     "Zerubbabel",
+     "ging terug naar Jeruzalem"
+    ]
+   ],
+   "exp": "Salomo staat in vers 5, Jechonia in vers 17 en Zerubbabel in vers 19.",
+   "passage": {
+    "chapter": 3,
+    "from": 5,
+    "to": 19
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_3_begrip2",
+   "kind": "Denkvraag",
+   "q": "Wat past het best bij wat dit hoofdstuk wil zeggen?",
+   "options": [
+    "De belofte is voorbij, want er is geen koning meer",
+    "Het volk kan beter een koning uit een ander land kiezen",
+    "Ook als je er weinig van ziet, is Gods belofte niet vergeten"
+   ],
+   "answer": 2,
+   "exp": "De schrijver roept niet om opstand en geeft niet op. Hij bewaart de namen, generatie na generatie.",
+   "passage": {
+    "chapter": 3,
+    "from": 19,
+    "to": 24
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_3_begrip3",
+   "kind": "Wie is het?",
+   "q": "Ik hoor bij de familie van David en bouwde na de ballingschap mee aan het altaar. Wie ben ik?",
+   "options": [
+    "Zerubbabel",
+    "Salomo",
+    "Josia"
+   ],
+   "answer": 0,
+   "exp": "Zerubbabel staat in 3:19. Ezra 3:2 vertelt dat hij meebouwde aan het altaar.",
+   "passage": {
+    "chapter": 3,
+    "from": 19,
+    "to": 19
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "De belofte aan David",
+   "body": "In 2 Samuël 7 zegt God tegen David dat zijn koningshuis en koningschap zullen blijven. In de ballingschap leek daar niets van over. Deze lijst houdt de herinnering aan die belofte levend.",
+   "passages": [
+    {
+     "book": "2 Samuël",
+     "chapter": 7,
+     "from": 12,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Verder naar Jezus",
+   "body": "Mattheüs noemt in zijn geslachtsregister van Jezus ook Jechonia en Zerubbabel. Zo laat hij zien dat Jezus uit de familie van David komt.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 1,
+     "from": 12,
+     "to": 12
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Waar houd jij aan vast, ook als je er op dit moment weinig van ziet?"
+  }
+ ]
+}

@@ -1,0 +1,359 @@
+{
+ "title": "Het lied van Mozes",
+ "chapter": 32,
+ "book": "Deuteronomium",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een lied als getuige",
+   "body": "God vroeg Mozes om dit lied aan het volk te leren. Het vertelt over Gods trouw en over de ontrouw van Israël.",
+   "facts": [
+    {
+     "icon": "book",
+     "label": "Vorm",
+     "value": "Een gedicht vol beelden, anders dan gewone wetten"
+    },
+    {
+     "icon": "mountain",
+     "label": "Rots",
+     "value": "Beeld voor God: stevig en betrouwbaar"
+    },
+    {
+     "icon": "people",
+     "label": "Jakob",
+     "value": "Een andere naam voor het volk Israël"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-deuteronomium_32_context",
+   "kind": "Meerkeuze",
+   "q": "Wat bedoelt het lied als het God een rots noemt?",
+   "options": [
+    "God woont alleen op een hoge berg",
+    "God is stevig en je kunt op Hem vertrouwen",
+    "God is hard en luistert niet"
+   ],
+   "answer": 1,
+   "exp": "Een rots wankelt niet. Zo betrouwbaar is God in dit lied (32:4).",
+   "passage": {
+    "chapter": 32,
+    "from": 4,
+    "to": 4
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Deuteronomium 32",
+   "scenes": [
+    {
+     "title": "Luister, hemel en aarde",
+     "ref": "Deuteronomium 32:1-9",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes roept hemel en aarde om te luisteren. Hij hoopt dat zijn woorden werken als zachte regen op jong gras."
+      },
+      {
+       "k": "text",
+       "text": "God is de Rots. Wat Hij doet, is goed en eerlijk. Het volk is juist niet trouw, terwijl Hij als een vader voor hen is."
+      },
+      {
+       "k": "text",
+       "text": "Mozes zegt: denk aan vroeger. Vraag het aan je vader en aan de ouderen, zij kunnen het vertellen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 32,
+        "from": 7,
+        "to": 7
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat vraagt Mozes het volk te doen?",
+       "options": [
+        "Terugdenken en de ouderen ernaar vragen",
+        "Een nieuw lied over zichzelf maken",
+        "De volken om hen heen om raad vragen"
+       ],
+       "answer": 0,
+       "reply": "Wie terugkijkt, ziet hoe God voor hen zorgde (32:7)."
+      }
+     ]
+    },
+    {
+     "title": "Als een arend",
+     "ref": "Deuteronomium 32:10-14",
+     "icon": "dove",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God vond zijn volk in een lege woestijn. Hij beschermde het zoals je je eigen oog beschermt."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 32,
+        "from": 11,
+        "to": 11
+       }
+      },
+      {
+       "k": "text",
+       "text": "Een arend draagt zijn jongen op zijn vleugels. Zo droeg God zijn volk, zonder hulp van andere goden."
+      },
+      {
+       "k": "text",
+       "text": "Daarna gaf Hij hun volop te eten: honing, olie, melk en graan."
+      }
+     ]
+    },
+    {
+     "title": "Vol en vergeetachtig",
+     "ref": "Deuteronomium 32:15-25",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het volk, hier Jeschurun genoemd, wordt dik en verzadigd. Dan laat het God los en kiest goden die geen goden zijn."
+      },
+      {
+       "k": "text",
+       "text": "Ze vergeten de Rots die hen gemaakt heeft."
+      },
+      {
+       "k": "text",
+       "text": "God is daarover zeer boos. Hij zegt dat Hij zich verbergt en dat er honger, ziekte en oorlog zullen komen."
+      },
+      {
+       "k": "ask",
+       "q": "Wanneer laat het volk God los?",
+       "options": [
+        "Als het honger lijdt in de woestijn",
+        "Als het genoeg heeft en het goed krijgt",
+        "Als Mozes het voor het eerst roept"
+       ],
+       "answer": 1,
+       "reply": "Juist overvloed maakt dat ze hun Maker vergeten (32:15)."
+      }
+     ]
+    },
+    {
+     "title": "God komt op voor zijn volk",
+     "ref": "Deuteronomium 32:26-43",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Toch maakt God er geen einde aan. De vijanden mogen niet denken dat zij zelf zo sterk zijn."
+      },
+      {
+       "k": "text",
+       "text": "Als het volk geen kracht meer heeft, krijgt God medelijden. Dan vraagt Hij: waar zijn nu die andere goden?"
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 32,
+        "from": 39,
+        "to": 39
+       }
+      },
+      {
+       "k": "text",
+       "text": "Het lied eindigt met een oproep om te juichen, ook voor andere volken."
+      }
+     ]
+    },
+    {
+     "title": "Jullie leven",
+     "ref": "Deuteronomium 32:44-52",
+     "icon": "mountain",
+     "place": "Berg Nebo",
+     "visual": "map",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes zegt dat deze woorden niet leeg zijn: ze zijn het leven van het volk. Laat ze ook aan de kinderen doorgeven."
+      },
+      {
+       "k": "text",
+       "text": "Dezelfde dag zegt God: klim de berg Nebo op. Je mag het land Kanaän zien, maar er niet in."
+      },
+      {
+       "k": "text",
+       "text": "De reden: bij het water van Kades gaven Mozes en Aäron God niet de eer die Hem toekwam."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-deuteronomium_32_volgorde",
+   "q": "Zet de lijn van het lied in de goede volgorde",
+   "items": [
+    "God zorgt als een arend voor zijn volk",
+    "Het volk krijgt genoeg en vergeet God",
+    "God is boos en verbergt zich",
+    "God krijgt medelijden en helpt"
+   ],
+   "exp": "Zorg (10-14), vergeten (15-18), oordeel (19-25) en ontferming (36).",
+   "passage": {
+    "chapter": 32,
+    "from": 10,
+    "to": 36
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees dit als een gedicht. Welke beelden voor God kom je tegen, en welk beeld spreekt het duidelijkst?",
+   "passages": [
+    {
+     "chapter": 32,
+     "from": 1,
+     "to": 4
+    },
+    {
+     "chapter": 32,
+     "from": 10,
+     "to": 12
+    },
+    {
+     "chapter": 32,
+     "from": 39,
+     "to": 39
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_32_arend",
+   "kind": "Meerkeuze",
+   "q": "Wat laat het beeld van de arend zien?",
+   "options": [
+    "Dat God van ver toekijkt en niets doet",
+    "Dat het volk zelf al goed kon vliegen",
+    "Dat God zijn volk zorgzaam draagt en beschermt"
+   ],
+   "answer": 2,
+   "exp": "Zoals een arend zijn jongen draagt, zo leidde de HEER zijn volk (32:11-12).",
+   "passage": {
+    "chapter": 32,
+    "from": 11,
+    "to": 12
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_32_leven",
+   "kind": "Meerkeuze",
+   "q": "Wat zegt Mozes na het lied over deze woorden?",
+   "options": [
+    "Ze zijn alleen bedoeld voor de leiders",
+    "Ze mogen na zijn dood vergeten worden",
+    "Ze zijn het leven van het volk"
+   ],
+   "answer": 2,
+   "exp": "Daarom moeten ze ook aan de kinderen worden doorgegeven (32:46-47).",
+   "passage": {
+    "chapter": 32,
+    "from": 46,
+    "to": 47
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_32_koppel",
+   "pairs": [
+    [
+     "De Rots",
+     "beeld voor God"
+    ],
+    [
+     "Jeschurun",
+     "naam voor Israël"
+    ],
+    [
+     "De arend",
+     "draagt zijn jongen"
+    ]
+   ],
+   "exp": "Zie 32:4, 32:15 en 32:11.",
+   "passage": {
+    "chapter": 32,
+    "from": 4,
+    "to": 15
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_32_slot",
+   "kind": "Denkvraag",
+   "q": "Wat is de boodschap van het hele lied?",
+   "options": [
+    "Israël is sterk genoeg om zonder God te leven",
+    "God blijft trouw, ook als zijn volk dat niet is",
+    "God heeft alleen aandacht voor andere volken"
+   ],
+   "answer": 1,
+   "exp": "Het volk faalt en God is boos, maar aan het eind komt Hij toch voor hen op (32:36, 43).",
+   "passage": {
+    "chapter": 32,
+    "from": 36,
+    "to": 43
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Het lied klinkt later weer",
+   "body": "Paulus haalt dit lied aan in de brief aan de Romeinen. Wraak is Gods zaak, dus hoef je zelf niet terug te slaan. En de oproep aan de volken om te juichen ziet hij uitkomen nu ook niet-Joden God prijzen.",
+   "passages": [
+    {
+     "book": "Romeinen",
+     "chapter": 12,
+     "from": 19,
+     "to": 19
+    },
+    {
+     "book": "Romeinen",
+     "chapter": 15,
+     "from": 10,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Het volk vergat God juist toen het goed ging. Wat helpt jou om in goede tijden niet te vergeten wat je kreeg?"
+  }
+ ]
+}

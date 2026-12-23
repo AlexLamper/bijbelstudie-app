@@ -1,0 +1,31 @@
+{"title":"Drie feesten en eerlijk recht","chapter":16,"book":"Deuteronomium","steps":[
+{"t":"info","stage":"Context","title":"Een jaar met feesten","body":"Israël leeft van het land. Het jaar krijgt een ritme met drie grote feesten. Ze gaan over de oogst en over wat God gedaan heeft. Daarna gaat het over rechtspraak.","facts":[
+{"icon":"calendar","label":"Abib","value":"De maand in het voorjaar waarin Israël uit Egypte vertrok"},
+{"icon":"grain","label":"Zuurdeeg","value":"Een stukje oud deeg dat nieuw deeg laat rijzen"},
+{"icon":"crown","label":"Pascha","value":"Het feest dat herinnert aan de uittocht"}]},
+{"t":"mc","stage":"Context","id":"boek-deuteronomium_16_context","kind":"Meerkeuze","q":"Waar herinnert het Pascha aan?","options":["Aan het vertrek uit Egypte","Aan de bouw van de eerste stad","Aan de eerste oogst in het land"],"answer":0,"exp":"In de maand Abib leidde God Israël 's nachts uit Egypte (16:1).","passage":{"chapter":16,"from":1,"to":1}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Deuteronomium 16","scenes":[
+{"title":"Pascha","ref":"Deuteronomium 16:1-8","icon":"food","place":"Egypte","visual":"none","beats":[
+{"k":"text","text":"Israël slacht het Pascha op de plek die God kiest, niet in de eigen stad. Het gebeurt in de avond, als de zon ondergaat."},
+{"k":"text","text":"Zeven dagen eet men brood zonder zuurdeeg. Toen ging het vertrek uit Egypte in haast."},
+{"k":"verse","passage":{"chapter":16,"from":3,"to":3}},
+{"k":"ask","q":"Waarom eet Israël dan ongerezen brood?","options":["Omdat er in het land geen graan groeit","Om te denken aan het haastige vertrek","Omdat gewoon brood onrein is"],"answer":1,"reply":"Het wordt brood van ellende genoemd. Zo blijft de uittocht in het geheugen, heel het leven."}]},
+{"title":"Wekenfeest","ref":"Deuteronomium 16:9-12","icon":"grain","place":null,"visual":"none","beats":[
+{"k":"text","text":"Vanaf het begin van de graanoogst telt men zeven weken. Dan is het Wekenfeest."},
+{"k":"text","text":"Ieder brengt een vrijwillige gave, naar wat God hem gegeven heeft. Het is een vrolijk feest, ook voor knechten, vreemdelingen, wezen en weduwen."}]},
+{"title":"Loofhuttenfeest","ref":"Deuteronomium 16:13-17","icon":"house","place":null,"visual":"none","beats":[
+{"k":"text","text":"Als het graan en de druiven binnen zijn, volgt het Loofhuttenfeest. Zeven dagen is er blijdschap, weer met het hele huis en met wie weinig heeft."},
+{"k":"text","text":"Drie keer per jaar komen de mannen voor de HEER. Niemand komt met lege handen, ieder geeft wat hij kan."},
+{"k":"ask","q":"Hoeveel moet iemand meebrengen?","options":["Voor iedereen precies hetzelfde","Alles wat hij dat jaar geoogst heeft","Naar wat God hem gegeven heeft"],"answer":2,"reply":"De gave past bij wat iemand ontvangen heeft (16:17)."}]},
+{"title":"Recht zonder omkopen","ref":"Deuteronomium 16:18-22","icon":"scroll","place":null,"visual":"none","beats":[
+{"k":"text","text":"In elke stad komen rechters. Zij mogen niemand voortrekken en geen geschenken aannemen, want een geschenk maakt blind voor wat eerlijk is."},
+{"k":"verse","passage":{"chapter":16,"from":20,"to":20}},
+{"k":"text","text":"Bij het altaar van de HEER mag geen gewijde paal of steen voor een godheid staan. God haat dat."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-deuteronomium_16_volgorde","q":"In welke volgorde komen deze in het hoofdstuk?","items":["Pascha","Wekenfeest","Loofhuttenfeest","Regels voor rechters"],"exp":"Eerst de drie feesten door het jaar heen, daarna de rechtspraak.","passage":{"chapter":16,"from":1,"to":20}},
+{"t":"read","stage":"Lezen","wise":"Vergelijk de gasten bij het Wekenfeest en bij het Loofhuttenfeest. Wie worden beide keren genoemd?","passages":[{"chapter":16,"from":9,"to":17}]},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_16_rechter","kind":"Meerkeuze","q":"Waarom mag een rechter geen geschenk aannemen?","options":["Omdat geschenken alleen voor priesters zijn","Omdat het zijn oordeel scheef kan maken","Omdat de gever dan armer wordt"],"answer":1,"exp":"Een geschenk verblindt, ook mensen die wijs zijn (16:19).","passage":{"chapter":16,"from":19,"to":19}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_16_denk","kind":"Denkvraag","q":"Wat hebben de feesten en de rechtspraak hier gemeen?","options":["Ze zijn allebei alleen voor de rijken","Ze vinden allebei in Egypte plaats","Ook wie zwak staat moet tot zijn recht komen"],"answer":2,"exp":"Wees en weduwe vieren mee, en de rechter mag niemand voortrekken (16:11, 16:19).","passage":{"chapter":16,"from":11,"to":19}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_16_plek","kind":"Meerkeuze","q":"Waar moet Israël het Pascha slachten?","options":["In ieders eigen stad","Op de plek die God kiest","Op de akker waar de oogst begint"],"answer":1,"exp":"Niet in een van de eigen steden, maar op de plek voor Gods naam (16:5-6).","passage":{"chapter":16,"from":5,"to":6}},
+{"t":"match","stage":"Begrip","id":"boek-deuteronomium_16_koppel","pairs":[["Pascha","brood zonder zuurdeeg"],["Wekenfeest","zeven weken tellen"],["Loofhuttenfeest","na de druivenpers"]],"exp":"Zie de verzen 3, 9 en 13.","passage":{"chapter":16,"from":1,"to":15}},
+{"t":"info","stage":"Verdieping","title":"Christus en het Pascha","body":"Paulus noemt Christus het Pascha dat voor ons geslacht is. Hij gebruikt het ongerezen brood als beeld voor een leven dat oprecht en eerlijk is.","passages":[{"book":"1 Korinthe","chapter":5,"from":7,"to":8}]},
+{"t":"reflect","stage":"Verdieping","q":"Welk moment in jouw leven zou je elk jaar willen herdenken, en waarom?"}]}

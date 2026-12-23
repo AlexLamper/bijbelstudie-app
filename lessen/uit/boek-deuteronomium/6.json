@@ -6,7 +6,7 @@
 {"t":"mc","stage":"Context","id":"boek-deuteronomium_6_context","kind":"Meerkeuze","q":"Wat betekent het woord Sjema?","options":["Rust","Hoor","Zegen"],"answer":1,"exp":"Het gebed heet naar het eerste woord van vers 4: hoor.","passage":{"chapter":6,"from":4,"to":4}},
 {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Deuteronomium 6","scenes":[
 {"title":"Met heel je hart","ref":"Deuteronomium 6:1-5","icon":"heart","place":null,"visual":"none","beats":[
-{"k":"text","text":"Mozes zegt waarom hij de regels leert: zodat het volk in het land ontzag houdt voor God, ook de kinderen en kleinkinderen, en het goed heeft."},
+{"k":"text","text":"Mozes vertelt waarom hij het volk de regels leert: zodat het volk in het land ontzag houdt voor God, ook de kinderen en kleinkinderen, en het goed heeft."},
 {"k":"verse","passage":{"chapter":6,"from":4,"to":5}},
 {"k":"text","text":"Er is één HEER voor Israël. Hem liefhebben is niet iets van even: het raakt je hart, je ziel en al je kracht."},
 {"k":"ask","q":"Hoeveel van een mens vraagt deze liefde?","options":["Alleen wat er op de rustdag gebeurt","De hele mens, met hart en kracht","Alleen wat je hardop uitspreekt"],"answer":1,"reply":"Het gaat om het hele leven, van binnen en van buiten."}]},
@@ -27,5 +27,5 @@
 {"t":"mc","stage":"Begrip","id":"boek-deuteronomium_6_doorgeven","kind":"Meerkeuze","q":"Waar en wanneer spreken ouders over deze woorden?","options":["Alleen op de grote feesten","In het gewone leven, de hele dag door","Alleen wanneer een priester erbij is"],"answer":1,"exp":"Thuis, onderweg, bij het slapen en opstaan (vers 7).","passage":{"chapter":6,"from":7,"to":7}},
 {"t":"mc","stage":"Begrip","id":"boek-deuteronomium_6_tf","kind":"Waar of onwaar","q":"De steden en wijngaarden in het land heeft Israël eerst zelf opgebouwd.","options":["Waar","Onwaar"],"answer":1,"exp":"Het volk krijgt wat het niet zelf gebouwd en geplant heeft (vers 10-11).","passage":{"chapter":6,"from":10,"to":11}},
 {"t":"match","stage":"Begrip","id":"boek-deuteronomium_6_koppel","pairs":[["De deurposten","daar komen de woorden op"],["Massa","daar daagde het volk God uit"],["De farao","bij hem waren zij slaven"]],"exp":"Deurposten (9), Massa (16) en de farao (21).","passage":{"chapter":6,"from":9,"to":21}},
-{"t":"info","stage":"Verdieping","title":"Jezus en het Sjema","body":"Een schriftgeleerde vraagt Jezus welk gebod het eerste is. Jezus antwoordt met deze woorden uit Deuteronomium 6 en noemt er de liefde voor de naaste bij.","passages":[{"book":"Markus","chapter":12,"from":29,"to":31}]},
+{"t":"info","stage":"Verdieping","title":"Jezus en het Sjema","body":"Een schriftgeleerde vraagt Jezus welk gebod het eerste is. Jezus antwoordt met deze woorden uit Deuteronomium 6 en noemt er de liefde voor de naaste bij.","passages":[{"book":"Markus","chapter":12,"from":28,"to":31}]},
 {"t":"reflect","stage":"Verdieping","q":"Stel dat een kind je vraagt waarom jij leeft zoals je leeft. Met welk verhaal zou je beginnen?"}]}

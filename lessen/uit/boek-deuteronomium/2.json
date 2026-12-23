@@ -12,13 +12,13 @@
 {"k":"ask","q":"Waarom krijgt Israël dit bergland niet?","options":["God heeft het aan Ezau gegeven","Het leger van Ezau is te sterk","Het land is niet vruchtbaar genoeg"],"answer":0,"reply":"Ook andere volken hebben van God een eigen gebied gekregen."}]},
 {"title":"Moab en Ammon","ref":"Deuteronomium 2:9-23","icon":"people","place":"Moab","visual":"none","beats":[
 {"k":"text","text":"Ook Moab en Ammon mag Israël niet aanvallen. God gaf hun land aan de nakomelingen van Lot. Vroeger woonden daar reuzen, maar die zijn verdreven."},
-{"k":"text","text":"Intussen zijn er achtendertig jaar voorbij sinds Kades-Barnea. De mannen die toen konden vechten, zijn allemaal gestorven, zoals God gezegd had."},
+{"k":"text","text":"Intussen zijn er achtendertig jaar voorbij sinds Kades-Barnea. De mannen die toen konden vechten, zijn allemaal gestorven, zoals God gezegd had. Nu kan de nieuwe generatie verder."},
 {"k":"ask","q":"Waarom is het belangrijk dat die mannen gestorven zijn?","options":["Daarmee is het bergland van Ezau vrij","Nu begint de nieuwe generatie aan haar taak","Er zijn nu geen leiders meer nodig"],"answer":1,"reply":"De tijd van wachten is voorbij. Direct daarna komt de opdracht om verder te trekken."}]},
 {"title":"Sihon zegt nee","ref":"Deuteronomium 2:24-31","icon":"crown","place":"Heshbon","visual":"none","beats":[
 {"k":"text","text":"Dan komt Israël bij het land van koning Sihon. Mozes stuurt boden met een vredig verzoek: laat ons over de weg doortrekken, we betalen voor eten en water."},
 {"k":"text","text":"Sihon weigert. Mozes zegt erbij dat de HEER zijn hart hard had gemaakt, om hem in de macht van Israël te geven. Christenen lezen zulke zinnen verschillend."}]},
 {"title":"De oorlog","ref":"Deuteronomium 2:32-37","icon":"warning","place":null,"visual":"none","beats":[
-{"k":"text","text":"Sihon trekt ten strijde en Israël verslaat hem. De tekst zegt eerlijk dat ook vrouwen en kinderen gedood worden. Het vee en de buit neemt Israël mee."},
+{"k":"text","text":"Sihon trekt ten strijde en Israël verslaat hem. De tekst zegt dat in zijn steden niemand in leven blijft, ook vrouwen en kinderen niet. Het vee en de buit neemt Israël mee."},
 {"k":"text","text":"Dit is hard om te lezen. Uitleggers denken verschillend over hoe we zulke oorlogen moeten begrijpen. Het land van Ammon laat Israël met rust, zoals God had gezegd."}]}]},
 {"t":"map","stage":"Gedachtegang","title":"Langs de buren","focus":["Berg Seïr","Moab","Ammon","Heshbon"],"notes":{"Berg Seïr":"Gebied van Ezau","Moab":"Gegeven aan Lots nakomelingen","Ammon":"Ook niet aanvallen","Heshbon":"De stad van koning Sihon"},"tasks":[{"q":"Waar regeert de koning die Israël niet door wil laten?","place":"Heshbon","exp":"Sihon is koning van Hesbon."}]},
 {"t":"order","stage":"Gedachtegang","id":"boek-deuteronomium_2_volgorde","q":"Wat komt eerst in dit hoofdstuk? Zet op volgorde","items":["Israël trekt langs het volk van Ezau","De krijgsmannen van toen zijn gestorven","Mozes vraagt Sihon om doortocht","Israël verslaat Sihon in de strijd"],"exp":"Eerst Ezau (4-8), dan het einde van de oude generatie (14-16), het verzoek (26) en de strijd (32-33).","passage":{"chapter":2,"from":4,"to":33}},
@@ -28,4 +28,4 @@
 {"t":"mc","stage":"Begrip","id":"boek-deuteronomium_2_tf","kind":"Waar of onwaar","q":"Mozes stuurt Sihon eerst boden met een vredig verzoek.","options":["Waar","Onwaar"],"answer":0,"exp":"Hij vraagt om doortocht en wil eten en water betalen (vers 26-28).","passage":{"chapter":2,"from":26,"to":28}},
 {"t":"match","stage":"Begrip","id":"boek-deuteronomium_2_koppel","pairs":[["Seïr","woonplaats van Ezau"],["Lot","voorvader van Moab en Ammon"],["Sihon","weigert de doortocht"]],"exp":"Seïr (4-5), Lot (9 en 19) en Sihon (30).","passage":{"chapter":2,"from":4,"to":30}},
 {"t":"info","stage":"Verdieping","title":"Een oude familieband","body":"Dat Israël Ezau met rust laat, past bij een ouder verhaal. In Genesis staat al dat Ezau, die ook Edom heet, in het bergland Seïr ging wonen.","passages":[{"book":"Genesis","chapter":36,"from":8,"to":8}]},
-{"t":"reflect","stage":"Verdieping","q":"Israël moest van sommige dingen afblijven omdat ze voor een ander waren. Waar vind jij dat lastig?"}]}
+{"t":"reflect","stage":"Verdieping","q":"Israël moest van sommige dingen afblijven omdat ze van een ander waren. Wanneer vind jij dat lastig?"}]}

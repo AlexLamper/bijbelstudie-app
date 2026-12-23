@@ -1,0 +1,301 @@
+{
+ "title": "Het eerste deel van de oogst",
+ "chapter": 26,
+ "book": "Deuteronomium",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Danken in het nieuwe land",
+   "body": "Mozes sluit de lange reeks wetten af. Hij kijkt vooruit naar de tijd dat Israël in het land woont en daar oogst.",
+   "facts": [
+    {
+     "icon": "grain",
+     "label": "Eerstelingen",
+     "value": "De eerste vruchten van de oogst"
+    },
+    {
+     "icon": "people",
+     "label": "Leviet",
+     "value": "Iemand van de stam Levi, die dient bij God en geen eigen erfdeel heeft"
+    },
+    {
+     "icon": "food",
+     "label": "Tiende",
+     "value": "Een tiende deel van de opbrengst"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-deuteronomium_26_context",
+   "kind": "Meerkeuze",
+   "q": "Wat zijn eerstelingen?",
+   "options": [
+    "De oudste mensen van een stam",
+    "De eerste vruchten van de oogst",
+    "De eerste stenen van een huis"
+   ],
+   "answer": 1,
+   "exp": "Het eerste van de oogst gaat in een mand naar God, als teken van dank.",
+   "passage": {
+    "chapter": 26,
+    "from": 1,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Deuteronomium 26",
+   "scenes": [
+    {
+     "title": "Met een mand op weg",
+     "ref": "Deuteronomium 26:1-4",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Woon je in het land en oogst je, dan leg je het eerste van de vruchten in een mand. Je gaat naar de plaats die God uitkiest."
+      },
+      {
+       "k": "text",
+       "text": "Daar zeg je tegen de priester dat je in het land bent gekomen dat God aan de voorouders beloofde."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 26,
+        "from": 4,
+        "to": 4
+       }
+      }
+     ]
+    },
+    {
+     "title": "Je eigen verhaal vertellen",
+     "ref": "Deuteronomium 26:5-11",
+     "icon": "book",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan vertelt de brenger het verhaal van zijn volk. Een voorvader trok met weinig mensen naar Egypte. Daar werden zij een groot volk."
+      },
+      {
+       "k": "text",
+       "text": "De Egyptenaren onderdrukten hen. Zij riepen tot de HEER, Hij hoorde hen en leidde hen uit Egypte naar dit land."
+      },
+      {
+       "k": "text",
+       "text": "Daarom brengt hij de eerste vruchten. Hij buigt voor God en is blij met al het goede, samen met de Leviet en de vreemdeling."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom vertelt de brenger dit verhaal?",
+       "options": [
+        "Om te laten zien dat de oogst een gave van God is",
+        "Om te bewijzen hoe hard hij gewerkt heeft",
+        "Om de priester te leren hoe men zaait"
+       ],
+       "answer": 0,
+       "reply": "Hij denkt terug aan de redding en ziet het land als iets wat God gaf."
+      }
+     ]
+    },
+    {
+     "title": "Delen in het derde jaar",
+     "ref": "Deuteronomium 26:12-15",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Elk derde jaar is het jaar van de tienden. Dan geef je die aan de Leviet, de vreemdeling, de wees en de weduwe, zodat zij genoeg te eten hebben."
+      },
+      {
+       "k": "text",
+       "text": "Daarna verklaar je voor God dat je dit gedaan hebt. Je bidt of Hij vanuit de hemel zijn volk en het land wil zegenen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 26,
+        "from": 15,
+        "to": 15
+       }
+      }
+     ]
+    },
+    {
+     "title": "Over en weer",
+     "ref": "Deuteronomium 26:16-19",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Aan het slot vraagt Mozes om Gods regels te doen met heel je hart en heel je ziel."
+      },
+      {
+       "k": "text",
+       "text": "Er wordt iets over en weer uitgesproken. De HEER zal hun God zijn, en zij zullen zijn eigen volk zijn, een heilig volk."
+      },
+      {
+       "k": "ask",
+       "q": "Wat hoort bij het eigen volk van God zijn?",
+       "options": [
+        "Niet meer hoeven te werken",
+        "Zijn geboden houden en naar Hem luisteren",
+        "Heersen zonder regels"
+       ],
+       "answer": 1,
+       "reply": "Bij deze band hoort een leven dat naar Gods stem luistert (26:17-18)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-deuteronomium_26_volgorde",
+   "q": "Wat doet de brenger van de oogst, in volgorde?",
+   "items": [
+    "De vruchten in een mand leggen",
+    "De mand aan de priester geven",
+    "Het verhaal van het volk vertellen",
+    "Blij zijn met het goede"
+   ],
+   "exp": "Eerst verzamelen en brengen, dan vertellen en vieren.",
+   "passage": {
+    "chapter": 26,
+    "from": 2,
+    "to": 11
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Dit is bijna een gebed om hardop te lezen. Let op waar 'ik' en 'wij' wisselen.",
+   "passages": [
+    {
+     "chapter": 26,
+     "from": 5,
+     "to": 11
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_26_delen",
+   "kind": "Meerkeuze",
+   "q": "Voor wie zijn de tienden in het derde jaar?",
+   "options": [
+    "Voor de koning en zijn leger",
+    "Voor Leviet, vreemdeling, wees en weduwe",
+    "Voor de eigenaar van het grootste veld"
+   ],
+   "answer": 1,
+   "exp": "Zij hebben geen of weinig eigen opbrengst en mogen eten tot ze genoeg hebben (26:12).",
+   "passage": {
+    "chapter": 26,
+    "from": 12,
+    "to": 12
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_26_redding",
+   "kind": "Meerkeuze",
+   "q": "Wat deed God toen het volk in Egypte riep?",
+   "options": [
+    "Hij hoorde hen en leidde hen uit Egypte",
+    "Hij gaf hun een eigen koning in Egypte",
+    "Hij liet hen daar rijk worden"
+   ],
+   "answer": 0,
+   "exp": "God zag hun ellende en bracht hen naar het land (26:7-9).",
+   "passage": {
+    "chapter": 26,
+    "from": 7,
+    "to": 9
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_26_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom past blijdschap bij het geven van de eerste vruchten?",
+   "options": [
+    "Omdat de priester dan voor de brenger werkt",
+    "Omdat er daarna nooit meer armoede komt",
+    "Omdat je ziet hoeveel goeds je gekregen hebt"
+   ],
+   "answer": 2,
+   "exp": "Wie terugdenkt aan wat God gaf, kan dat met anderen vieren (26:11).",
+   "passage": {
+    "chapter": 26,
+    "from": 11,
+    "to": 11
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-deuteronomium_26_koppel",
+   "pairs": [
+    [
+     "De mand",
+     "eerste vruchten"
+    ],
+    [
+     "De priester",
+     "zet de mand bij het altaar"
+    ],
+    [
+     "Het derde jaar",
+     "tienden voor wie weinig heeft"
+    ]
+   ],
+   "exp": "Zie vers 2, 4 en 12.",
+   "passage": {
+    "chapter": 26,
+    "from": 2,
+    "to": 12
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een volk van God",
+   "body": "De woorden over een eigen en heilig volk klinken ook eerder, bij de berg Sinaï. Daar noemt God Israël ook een koninkrijk van priesters.",
+   "passages": [
+    {
+     "book": "Exodus",
+     "chapter": 19,
+     "from": 5,
+     "to": 6
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Als jij in een paar zinnen vertelt waar je vandaan komt, waar zou je dan dankbaar voor zijn?"
+  }
+ ]
+}
