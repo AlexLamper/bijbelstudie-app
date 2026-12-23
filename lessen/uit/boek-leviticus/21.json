@@ -1,0 +1,29 @@
+{"title":"Priesters dicht bij God","chapter":21,"book":"Leviticus","steps":[
+{"t":"info","stage":"Context","title":"Extra regels voor priesters","body":"Priesters doen dienst bij het heiligdom en brengen de offers. Omdat zij zo dicht bij God komen, gelden voor hen extra regels. De hogepriester heeft de strengste.","facts":[
+{"icon":"people","label":"Priesters","value":"De zonen van Aäron"},
+{"icon":"crown","label":"Hogepriester","value":"De belangrijkste priester, gezalfd met olie"},
+{"icon":"house","label":"Heiligdom","value":"De heilige plek waar God woont"}]},
+{"t":"mc","stage":"Context","id":"boek-leviticus_21_context","kind":"Meerkeuze","q":"Waarom gelden voor priesters extra regels?","options":["Omdat zij meer land hebben dan anderen","Omdat zij dicht bij God dienst doen","Omdat zij het leger aanvoeren"],"answer":1,"exp":"Priesters brengen de offers en moeten daarom heilig zijn (21:6).","passage":{"chapter":21,"from":6,"to":6}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Leviticus 21","scenes":[
+{"title":"Rouwen met grenzen","ref":"Leviticus 21:1-6","icon":"family","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Door bij een dode te komen wordt iemand onrein. Een priester mag dat alleen bij naaste familie: vader, moeder, zoon, dochter, broer en een ongetrouwde zus."},
+{"k":"text","text":"Ook rouwen door het hoofd kaal te scheren of in de huid te snijden doen priesters niet. Zij zijn heilig voor hun God."},
+{"k":"ask","q":"Bij welke doden mag een gewone priester wel komen?","options":["Bij naaste familie","Bij alle mensen uit het volk","Bij niemand"],"answer":0,"reply":"Verdriet om de eigen familie krijgt ruimte."}]},
+{"title":"De hogepriester","ref":"Leviticus 21:7-15","icon":"crown","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Ook voor het huwelijk van priesters zijn er regels. Voor de hogepriester zijn die nog strenger."},
+{"k":"text","text":"Hij komt bij geen enkele dode, zelfs niet bij zijn vader of moeder. Hij verlaat dan het heiligdom niet, want hij is gezalfd voor God."},
+{"k":"ask","q":"Wat geldt alleen zo streng voor de hogepriester?","options":["Hij mag nooit een familie hebben","Hij komt ook niet bij zijn gestorven ouders","Hij mag nooit van de offers eten"],"answer":1,"reply":"Zijn taak gaat hier zelfs voor het afscheid van zijn ouders."}]},
+{"title":"Priesters met een gebrek","ref":"Leviticus 21:16-21","icon":"hand","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Sommige zonen van Aäron hebben een lichamelijk gebrek, bijvoorbeeld blind zijn of niet goed kunnen lopen."},
+{"k":"text","text":"Zij mogen niet naderen om te offeren. De regel gaat over deze ene taak bij het altaar, in de dienst van Israël toen."}]},
+{"title":"Zij horen erbij","ref":"Leviticus 21:22-24","icon":"bed","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Toch blijven zij deel van de priesterfamilie. Zij mogen eten van het heilige voedsel, ook van het allerheiligste."},
+{"k":"verse","passage":{"chapter":21,"from":22,"to":23}},
+{"k":"text","text":"Bij het gordijn en het altaar doen zij geen dienst. Mozes geeft dit alles door aan Aäron, zijn zonen en heel Israël."}]}]},
+{"t":"read","stage":"Lezen","wise":"Vergelijk wat een priester met een gebrek niet doet met wat hij juist wel mag.","passages":[{"chapter":21,"from":10,"to":12},{"chapter":21,"from":21,"to":23}]},
+{"t":"mc","stage":"Begrip","id":"boek-leviticus_21_eten","kind":"Meerkeuze","q":"Wat mag een priester met een lichamelijk gebrek wel?","options":["Eten van het heilige voedsel","Het offer op het altaar brengen","Achter het gordijn gaan"],"answer":0,"exp":"Hij hoort bij de priesters en eet mee van de heilige gaven (21:22).","passage":{"chapter":21,"from":22,"to":22}},
+{"t":"mc","stage":"Begrip","id":"boek-leviticus_21_waar","kind":"Waar of onwaar","q":"Een priester met een gebrek wordt uit de priesterfamilie weggestuurd.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij doet geen dienst bij het altaar, maar blijft erbij horen en eet van het heilige (21:22).","passage":{"chapter":21,"from":22,"to":23}},
+{"t":"match","stage":"Begrip","id":"boek-leviticus_21_koppel","pairs":[["Gewone priester","mag rouwen bij naaste familie"],["Hogepriester","komt bij geen enkele dode"],["Priester met een gebrek","eet mee, maar offert niet"]],"exp":"Ieder heeft een eigen plaats en eigen regels.","passage":{"chapter":21,"from":1,"to":23}},
+{"t":"mc","stage":"Begrip","id":"boek-leviticus_21_denk","kind":"Denkvraag","q":"Welk woord past het best bij de reden voor al deze regels?","options":["Rijkdom van de priesters","Heiligheid van God","Kracht van het leger"],"answer":1,"exp":"Steeds klinkt dat God heilig is en de priesters heilig maakt (21:8, 15, 23).","passage":{"chapter":21,"from":8,"to":8}},
+{"t":"info","stage":"Verdieping","title":"Dienst en waarde","body":"Deze regels zeggen wie bij het altaar werkt. Ze zeggen niet dat iemand met een gebrek minder bij de familie hoort: hij krijgt van hetzelfde heilige voedsel. Voor veel lezers blijft dit een moeilijk gedeelte."},
+{"t":"reflect","stage":"Verdieping","q":"Een priester met een gebrek eet gewoon mee. Wat helpt volgens jou om iemand het gevoel te geven dat hij erbij hoort?"}]}

@@ -1,0 +1,39 @@
+{"title":"Trouw aan God en aan elkaar","chapter":2,"book":"Maleachi","steps":[
+{"t":"info","stage":"Context","title":"Twee keer over trouw","body":"God spreekt eerst de priesters aan. Daarna gaat het over mannen die hun vrouw in de steek laten. Een verbond is een vaste afspraak met trouw aan twee kanten.","facts":[
+{"icon":"people","label":"Priesters","value":"Zij offeren en leren het volk wat God vraagt"},
+{"icon":"family","label":"Levi","value":"De stam waaruit de priesters komen"},
+{"icon":"warning","label":"Gevoelig onderwerp","value":"Het tweede deel gaat over huwelijk en scheiding"}]},
+{"t":"outline","stage":"Context","title":"Waar ben je in het boek?","body":"Na de slechte offers uit hoofdstuk 1 gaat het nu verder over de priesters, en over het huwelijk.","current":1,"parts":[
+{"icon":"heart","title":"Liefde en minachting","range":"1","desc":"Gods liefde en de slechte offers."},
+{"icon":"family","title":"Priesters en huwelijk","range":"2","desc":"De taak van de priesters en trouw in het huwelijk."},
+{"icon":"house","title":"De bode en de tienden","range":"3","desc":"De Heer komt naar zijn tempel en roept het volk terug."},
+{"icon":"star","title":"De dag die komt","range":"4","desc":"Oordeel, genezing en de belofte van Elia."}]},
+{"t":"mc","stage":"Context","id":"boek-maleachi_2_context","kind":"Meerkeuze","q":"Uit welke stam komen de priesters?","options":["Uit de stam Juda","Uit de stam Benjamin","Uit de stam Levi"],"answer":2,"exp":"God spreekt over zijn verbond met Levi. Daarmee bedoelt Hij de priesters uit die stam.","passage":{"chapter":2,"from":4,"to":5}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Maleachi 2","scenes":[
+{"title":"Een ernstige waarschuwing","ref":"Maleachi 2:1-4","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"God richt zich tot de priesters. Zij moeten luisteren en zijn naam eren. Doen ze dat niet, dan komt er een vloek in plaats van zegen."},
+{"k":"text","text":"God gebruikt harde beelden: de priesters zullen diep vernederd worden. Het doel is dat zijn verbond met Levi blijft bestaan."}]},
+{"title":"Zo was het bedoeld","ref":"Maleachi 2:5-9","icon":"scroll","place":null,"visual":"none","beats":[
+{"k":"text","text":"God beschrijft hoe een goede priester is. Levi had eerbied voor God, sprak de waarheid, leefde eerlijk en hielp velen om met kwaad te stoppen."},
+{"k":"verse","passage":{"chapter":2,"from":7,"to":7}},
+{"k":"text","text":"De priesters van nu doen het anderen niet voor. Door hun onderwijs struikelen veel mensen. Ook behandelen ze niet iedereen gelijk als ze de wet toepassen."},
+{"k":"ask","q":"Wat hoort een priester te doen?","options":["Het volk eerlijk leren wat God vraagt","Het volk aanvoeren in de oorlog"],"answer":0,"reply":"Mensen kwamen bij de priester om de wet te horen. Daarom is het zo erg als hij zelf afwijkt."}]},
+{"title":"Een andere god in huis","ref":"Maleachi 2:10-12","icon":"family","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"Nu klinkt een vraag: het volk heeft toch samen een Vader, een God die hen maakte? Waarom zijn ze dan ontrouw aan elkaar?"},
+{"k":"text","text":"Mannen in Juda trouwen met vrouwen die een andere god dienen. God noemt dat heel ernstig. Het gaat hier om het geloof: een andere god komt zo in huis."}]},
+{"title":"De vrouw van je jeugd","ref":"Maleachi 2:13-16","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"De mannen huilen bij het altaar, omdat God hun offers niet aanneemt. Zij vragen waarom."},
+{"k":"text","text":"God antwoordt dat Hij getuige was bij hun huwelijk. Toch zijn zij ontrouw geworden aan de vrouw met wie zij jong getrouwd zijn, hun metgezel."},
+{"k":"verse","passage":{"chapter":2,"from":14,"to":14}},
+{"k":"text","text":"God spreekt hier mannen aan die hun vrouw trouweloos wegdoen. Niet elke scheiding van nu is zo. Heb je er zelf mee te maken, dan kan dit gedeelte gevoelig zijn."},
+{"k":"ask","q":"Waarom neemt God de offers van deze mannen niet aan?","options":["Zij komen te weinig naar de tempel","Zij zijn ontrouw aan hun eigen vrouw"],"answer":1,"reply":"Hoe iemand thuis met de ander omgaat, telt voor God mee. Offeren en ontrouw gaan niet samen."}]},
+{"title":"Waar is de rechter?","ref":"Maleachi 2:17","icon":"question","place":null,"visual":"none","beats":[
+{"k":"text","text":"Aan het slot zegt Maleachi dat de mensen God moe maken met hun woorden. Ze beweren dat God blij is met wie kwaad doet. Ook vragen ze waar de God is die rechtspreekt."},
+{"k":"text","text":"Op die vraag komt nog geen antwoord. Dat volgt in het volgende hoofdstuk."}]}]},
+{"t":"read","stage":"Lezen","wise":"Kijk hoe vaak het woord voor trouw of ontrouw terugkomt. Let op tegenover wie die ontrouw wordt genoemd.","passages":[{"chapter":2,"from":4,"to":17}]},
+{"t":"mc","stage":"Begrip","id":"boek-maleachi_2_priesters","kind":"Meerkeuze","q":"Wat verwijt God de priesters?","options":["Zij hebben de tempel te laat gebouwd","Door hun onderwijs struikelen veel mensen","Zij weigeren nog langer te offeren"],"answer":1,"exp":"Zij zouden de weg wijzen, maar brengen mensen juist op een verkeerd spoor.","passage":{"chapter":2,"from":8,"to":9}},
+{"t":"mc","stage":"Begrip","id":"boek-maleachi_2_getuige","kind":"Waar of onwaar","q":"God zegt dat Hij getuige was tussen een man en de vrouw van zijn jeugd.","options":["Waar","Onwaar"],"answer":0,"exp":"God heeft de belofte tussen man en vrouw gezien. Daarom gaat ontrouw ook Hem aan.","passage":{"chapter":2,"from":14,"to":14}},
+{"t":"mc","stage":"Begrip","id":"boek-maleachi_2_denk","kind":"Denkvraag","q":"Wat hebben de priesters en de mannen uit dit hoofdstuk gemeen?","options":["Zij zijn ontrouw aan een verbond","Zij willen Jeruzalem verlaten","Zij zijn te arm om te offeren"],"answer":0,"exp":"De priesters breken het verbond met Levi (8). De mannen zijn ontrouw aan de vrouw van hun verbond (14).","passage":{"chapter":2,"from":8,"to":14}},
+{"t":"match","stage":"Begrip","id":"boek-maleachi_2_koppel","pairs":[["De goede priester","Spreekt de waarheid"],["De ontrouwe man","Laat de vrouw van zijn jeugd in de steek"],["De klagende mensen","Vragen waar de God van het recht is"]],"exp":"De drie groepen komen in de verzen 5-7, 14 en 17 voorbij.","passage":{"chapter":2,"from":5,"to":17}},
+{"t":"info","stage":"Verdieping","title":"De taak van Levi","body":"Aan het einde van zijn leven zegent Mozes de stammen. Over Levi zegt hij dat die Israël Gods wet moet leren en offers mag brengen. Bij die taak sluit Maleachi aan.","passages":[{"book":"Deuteronomium","chapter":33,"from":8,"to":10}]},
+{"t":"reflect","stage":"Verdieping","q":"Wat helpt jou om trouw te blijven aan iemand, ook als het gewoon is geworden?"}]}

@@ -1,0 +1,29 @@
+{"title":"Zorg voor wat heilig is","chapter":22,"book":"Leviticus","steps":[
+{"t":"info","stage":"Context","title":"Gaven voor God","body":"Israëlieten brengen gaven en offers aan de HEER. Een deel daarvan is eten voor de priesters en hun gezin. Dit hoofdstuk zegt hoe je daar zorgvuldig mee omgaat.","facts":[
+{"icon":"food","label":"Heilige gaven","value":"Wat aan God is gegeven"},
+{"icon":"people","label":"Priesters","value":"Aäron en zijn zonen"},
+{"icon":"grain","label":"Offerdier","value":"Een rund, schaap of geit voor God"}]},
+{"t":"mc","stage":"Context","id":"boek-leviticus_22_context","kind":"Meerkeuze","q":"Wat zijn de heilige gaven?","options":["Geschenken van de priesters aan elkaar","Wat het volk aan God geeft","Voorraden voor het leger"],"answer":1,"exp":"Het zijn dingen die de Israëlieten aan de HEER wijden (22:2).","passage":{"chapter":22,"from":2,"to":2}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Leviticus 22","scenes":[
+{"title":"Eerst rein","ref":"Leviticus 22:1-9","icon":"water","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Een priester die onrein is, mag niet van de heilige gaven eten. Onrein kan hij bijvoorbeeld worden door een dode of een kruipend dier aan te raken."},
+{"k":"text","text":"Hij baadt zich en wacht tot de zon onder is. Daarna eet hij weer, want het is zijn voedsel."},
+{"k":"ask","q":"Wanneer mag de priester weer eten van de gaven?","options":["Als hij gebaad is en de zon onder is","Meteen, omdat hij priester is","Pas na een heel jaar"],"answer":0,"reply":"Ook een priester kan niet zomaar doorgaan. Daarna is hij weer welkom."}]},
+{"title":"Wie eet mee","ref":"Leviticus 22:10-16","icon":"family","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Niet iedereen mag mee-eten. Wie bij het gezin van de priester hoort, mag dat wel. Een gast of dagloner niet."},
+{"k":"text","text":"Eet iemand er per ongeluk van, dan geeft hij het terug aan de priester, met een vijfde deel extra."}]},
+{"title":"Het beste dier","ref":"Leviticus 22:17-25","icon":"search","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Wie een offer brengt, ook een vreemdeling, kiest een gaaf dier. Een dier dat blind, gewond of ziek is, is niet goed genoeg."},
+{"k":"verse","passage":{"chapter":22,"from":20,"to":20}},
+{"k":"ask","q":"Welk dier mag iemand als offer brengen?","options":["Een dier dat toch al ziek is","Een gaaf dier","Een dier dat niemand wil kopen"],"answer":1,"reply":"Aan God geef je niet wat je liever kwijt bent."}]},
+{"title":"Zorg tot in het klein","ref":"Leviticus 22:26-33","icon":"heart","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Een pasgeboren dier blijft eerst zeven dagen bij zijn moeder. Een dier en zijn jong worden niet op dezelfde dag geslacht."},
+{"k":"text","text":"Een dankoffer wordt dezelfde dag gegeten. Het slot herinnert eraan dat de HEER het volk uit Egypte heeft gehaald om hun God te zijn."},
+{"k":"ask","q":"Wat heeft de HEER volgens het slot gedaan?","options":["Hij heeft het volk uit Egypte gehaald","Hij heeft een koning aangesteld","Hij heeft een tempel van steen gebouwd"],"answer":0,"reply":"Eerst heeft Hij hen bevrijd. Daarom vraagt Hij hen nu te luisteren."}]}]},
+{"t":"read","stage":"Lezen","wise":"Let bij het slot op de laatste zinnen: wat deed God, en met welk doel?","passages":[{"chapter":22,"from":20,"to":22},{"chapter":22,"from":31,"to":33}]},
+{"t":"mc","stage":"Begrip","id":"boek-leviticus_22_gaaf","kind":"Meerkeuze","q":"Waarom is een ziek dier niet goed als offer?","options":["Voor God is alleen een gaaf dier geschikt","Een ziek dier kan de tent niet bereiken","De priesters mogen geen dieren zien"],"answer":0,"exp":"Een dier met een gebrek wordt niet aangenomen (22:20).","passage":{"chapter":22,"from":20,"to":21}},
+{"t":"mc","stage":"Begrip","id":"boek-leviticus_22_waar","kind":"Waar of onwaar","q":"Een priester die onrein is, mag toch van de heilige gaven eten.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij moet eerst baden en wachten tot de avond (22:6-7).","passage":{"chapter":22,"from":6,"to":7}},
+{"t":"match","stage":"Begrip","id":"boek-leviticus_22_koppel","pairs":[["Onreine priester","baadt en wacht"],["Per ongeluk gegeten","teruggeven met iets extra"],["Pasgeboren dier","eerst bij zijn moeder"]],"exp":"In al deze regels zit zorg voor wat van God is en voor wat leeft.","passage":{"chapter":22,"from":6,"to":27}},
+{"t":"mc","stage":"Begrip","id":"boek-leviticus_22_denk","kind":"Denkvraag","q":"Wat vraagt een gaaf offer van de gever?","options":["Dat hij iets geeft wat echt waarde heeft","Dat hij zo min mogelijk geeft","Dat hij alleen oude dieren kiest"],"answer":0,"exp":"Een gaaf dier heeft waarde. De gever houdt het beste niet achter (22:19-21).","passage":{"chapter":22,"from":19,"to":21}},
+{"t":"info","stage":"Verdieping","title":"Een lam zonder gebrek","body":"De eerste brief van Petrus gebruikt het beeld van het gave offerdier. Hij vergelijkt Christus met een lam zonder gebrek en zonder vlek, en zegt dat gelovigen door zijn bloed zijn vrijgekocht.","passages":[{"book":"1 Petrus","chapter":1,"from":18,"to":19}]},
+{"t":"reflect","stage":"Verdieping","q":"Het is makkelijk om te geven wat je overhebt. Wanneer heb jij iets gegeven dat je echt iets waard was?"}]}

@@ -12,11 +12,11 @@
 {"title":"Het woord voor Zerubbabel","ref":"Zacharia 4:6-7","icon":"mountain","place":null,"visual":"none","beats":[
 {"k":"text","text":"Het antwoord is een boodschap voor Zerubbabel."},
 {"k":"verse","passage":{"chapter":4,"from":6,"to":6}},
-{"k":"text","text":"Ook een grote berg van moeilijkheden wordt voor hem een vlakke grond. Hij zal de laatste, belangrijke steen aanbrengen, terwijl mensen om Gods genade voor die steen roepen."},
+{"k":"text","text":"Ook een grote berg van moeilijkheden wordt voor hem een vlakke grond. Hij zal de laatste, belangrijke steen aanbrengen, terwijl de mensen luid juichen."},
 {"k":"ask","q":"Waardoor zal het werk slagen?","options":["Door een sterk leger","Door slim overleg met de koning","Door Gods Geest"],"answer":2,"reply":"Niet door menselijke kracht of geweld, maar door de Geest van God."}]},
 {"title":"Kleine dingen","ref":"Zacharia 4:8-10","icon":"house","place":null,"visual":"none","beats":[
 {"k":"text","text":"Zerubbabel heeft het fundament van het huis gelegd. God belooft dat hij het ook zal afmaken."},
-{"k":"text","text":"Sommigen vinden het begin misschien klein. God vraagt wie zo'n dag van kleine dingen durft te minachten. Zijn ogen, die over de hele aarde gaan, zien met vreugde het meetgewicht in Zerubbabels hand."}]},
+{"k":"text","text":"Sommigen vinden het begin misschien klein. God vraagt wie zo'n dag van kleine dingen durft te minachten. Zijn ogen, die over de hele aarde gaan, zien met vreugde het schietlood in Zerubbabels hand, een gewichtje om recht te bouwen."}]},
 {"title":"De twee olijfbomen","ref":"Zacharia 4:11-14","icon":"grain","place":null,"visual":"none","beats":[
 {"k":"text","text":"Zacharia vraagt door over de twee olijfbomen en hun takken, waaruit goudkleurige olie stroomt."},
 {"k":"verse","passage":{"chapter":4,"from":14,"to":14}},

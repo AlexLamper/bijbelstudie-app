@@ -1,0 +1,31 @@
+{"title":"Jullie horen bij Mij","chapter":20,"book":"Leviticus","steps":[
+{"t":"info","stage":"Context","title":"Zware woorden","body":"Dit hoofdstuk noemt straffen bij ernstige overtredingen, soms de doodstraf. Het zijn wetten voor het volk Israël van toen. Het doel dat het hoofdstuk noemt: een volk dat bij God hoort.","facts":[
+{"icon":"warning","label":"Molech","value":"Een afgod aan wie kinderen werden gegeven"},
+{"icon":"question","label":"Waarzeggers","value":"Mensen die zeggen verborgen dingen te weten"},
+{"icon":"star","label":"Heilig","value":"Apart gezet, van God"}]},
+{"t":"mc","stage":"Context","id":"boek-leviticus_20_context","kind":"Meerkeuze","q":"Wat is Molech?","options":["Een priester van Israël","Een afgod","Een stad in Kanaän"],"answer":1,"exp":"Molech is een afgod. Israël mag hem geen kinderen geven (20:2).","passage":{"chapter":20,"from":2,"to":2}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Leviticus 20","scenes":[
+{"title":"Niet naar Molech","ref":"Leviticus 20:1-5","icon":"warning","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Wie een kind aan de afgod Molech geeft, krijgt de doodstraf. Dat geldt voor Israëlieten en voor vreemdelingen die bij hen wonen."},
+{"k":"text","text":"Het volk mag niet wegkijken. En als het dat toch doet, treedt God zelf op. Zo'n daad maakt zijn heiligdom onrein en doet zijn naam schande aan."},
+{"k":"ask","q":"Wat mag het volk niet doen als iemand dit doet?","options":["Wegkijken","Erover spreken","Naar de tent gaan"],"answer":0,"reply":"Een kind beschermen is niet de zaak van één persoon."}]},
+{"title":"Waar zoek je raad","ref":"Leviticus 20:6-8, 27","icon":"search","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Ook wie raad zoekt bij waarzeggers, keert zich van God af. Het volk moet zich heiligen: zich apart houden voor de HEER."},
+{"k":"text","text":"En de HEER zegt dat Hij het is die hen heilig maakt."},
+{"k":"verse","passage":{"chapter":20,"from":7,"to":8}},
+{"k":"ask","q":"Wie maakt het volk volgens deze woorden heilig?","options":["De waarzeggers","De HEER","De buurvolken"],"answer":1,"reply":"Het volk doet wat Hij vraagt, en Hij is het die heiligt."}]},
+{"title":"Grenzen in de familie","ref":"Leviticus 20:9-21","icon":"family","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Dan volgen straffen voor wie zijn ouders vervloekt, een huwelijk breekt of andere regels over familie en seksualiteit overtreedt."},
+{"k":"text","text":"De straffen zijn zwaar. Ze laten zien hoe ernstig deze grenzen in Israël worden genomen."}]},
+{"title":"Een eigen volk","ref":"Leviticus 20:22-26","icon":"mountain","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"God brengt het volk naar een goed land, vol melk en honing. Daar leven zij niet zoals de volken die er eerst woonden."},
+{"k":"text","text":"Ook bij het eten maken zij verschil tussen reine en onreine dieren."},
+{"k":"text","text":"God heeft hen apart gezet van de volken, zodat zij van Hem zijn."},
+{"k":"verse","passage":{"chapter":20,"from":26,"to":26}}]}]},
+{"t":"read","stage":"Lezen","wise":"Let op wat God zelf voor dit volk doet: brengen, geven en apart zetten.","passages":[{"chapter":20,"from":7,"to":8},{"chapter":20,"from":22,"to":26}]},
+{"t":"mc","stage":"Begrip","id":"boek-leviticus_20_apart","kind":"Meerkeuze","q":"Waarom zet God het volk apart van de andere volken?","options":["Zodat zij van Hem zijn","Zodat zij niet meer hoeven te werken","Zodat zij in de woestijn blijven"],"answer":0,"exp":"God heeft hen afgezonderd om van Hem te zijn (20:26).","passage":{"chapter":20,"from":26,"to":26}},
+{"t":"mc","stage":"Begrip","id":"boek-leviticus_20_waar","kind":"Waar of onwaar","q":"Als het volk wegkijkt bij het offeren van een kind, doet God dat ook.","options":["Waar","Onwaar"],"answer":1,"exp":"God zegt dat Hij dan zelf optreedt (20:4-5).","passage":{"chapter":20,"from":4,"to":5}},
+{"t":"match","stage":"Begrip","id":"boek-leviticus_20_koppel","pairs":[["Molech","afgod die kinderen kreeg"],["Waarzeggers","hier zoek je geen raad"],["Melk en honing","beeld van een goed land"]],"exp":"Israël kiest voor de HEER en voor het leven dat daarbij past.","passage":{"chapter":20,"from":2,"to":24}},
+{"t":"mc","stage":"Begrip","id":"boek-leviticus_20_denk","kind":"Denkvraag","q":"Wat is de gedachte achter het hele hoofdstuk?","options":["Israël mag alles overnemen van andere volken","Wie bij God hoort, leeft op een eigen manier","Alleen priesters hoeven zich aan regels te houden"],"answer":1,"exp":"Het volk hoort bij de heilige God en moet daarom heilig zijn (20:7, 26).","passage":{"chapter":20,"from":7,"to":8}},
+{"t":"info","stage":"Verdieping","title":"Twee kanten van heilig","body":"In dit hoofdstuk zegt God twee dingen. Het volk moet zich heiligen en de regels doen. En God zegt: Ik ben het die jullie heilig maakt. Beide horen bij elkaar."},
+{"t":"reflect","stage":"Verdieping","q":"Dit hoofdstuk bevat strenge woorden en ook de zin dat God mensen bij zich wil hebben. Welke vraag roept dat bij je op?"}]}

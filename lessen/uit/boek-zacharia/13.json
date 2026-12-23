@@ -15,7 +15,7 @@
 {"k":"ask","q":"Hoe gedragen de valse profeten zich dan?","options":["Ze verbergen wat ze waren","Ze spreken harder dan ooit","Ze worden leiders van het volk"],"answer":0,"reply":"Niemand wil nog met leugenprofetie gezien worden."}]},
 {"title":"De herder wordt geslagen","ref":"Zacharia 13:7","icon":"hand","place":null,"visual":"none","beats":[
 {"k":"text","text":"Plotseling spreekt God tot een zwaard. Het moet zijn Herder treffen, de Man die Hem na staat."},
-{"k":"text","text":"Als de herder geslagen wordt, raken de schapen verstrooid. Toch keert God zich tot de kleinen."},
+{"k":"text","text":"Als de herder geslagen wordt, raken de schapen verstrooid. God zegt ook iets over de kleinen; vertalingen lezen dat verschillend."},
 {"k":"ask","q":"Wat gebeurt er met de schapen als de herder geslagen is?","options":["Ze blijven rustig bij elkaar","Ze raken verstrooid","Ze kiezen meteen een andere herder"],"answer":1,"reply":"Zonder herder valt de kudde uiteen."}]},
 {"title":"Door het vuur","ref":"Zacharia 13:8-9","icon":"search","place":null,"visual":"none","beats":[
 {"k":"text","text":"In het land komt een zwaar oordeel. Een groot deel komt om, een derde deel blijft over."},

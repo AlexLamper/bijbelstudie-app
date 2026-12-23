@@ -1,0 +1,35 @@
+{"title":"Het bloed is het leven","chapter":17,"book":"Leviticus","steps":[
+{"t":"info","stage":"Context","title":"Een nieuw deel begint","body":"Na de Grote Verzoendag gaat Leviticus over heilig leven: hoe leef je als volk dat bij God hoort? Het begint bij offers en bij eten.","facts":[
+{"icon":"house","label":"Tent der samenkomst","value":"De plek waar God zijn volk ontmoet"},
+{"icon":"grain","label":"Offer","value":"Een gave aan God, hier vaak een dier"},
+{"icon":"people","label":"Vreemdeling","value":"Iemand van een ander volk die bij Israël woont"}]},
+{"t":"outline","stage":"Context","title":"Waar ben je in het boek?","body":"Je begint aan het laatste grote deel: heiligheid in het gewone leven.","current":4,"parts":[
+{"icon":"grain","title":"De offers","range":"1-7","desc":"Welke offers er zijn en waarvoor ze dienen."},
+{"icon":"people","title":"De priesters","range":"8-10","desc":"Aäron en zijn zonen beginnen hun werk."},
+{"icon":"water","title":"Rein en onrein","range":"11-15","desc":"Regels over eten, ziekte en het lichaam."},
+{"icon":"heart","title":"De Grote Verzoendag","range":"16","desc":"Verzoening voor het hele volk."},
+{"icon":"road","title":"Heilig leven","range":"17-27","desc":"Hoe heiligheid doorwerkt in het gewone leven."}]},
+{"t":"mc","stage":"Context","id":"boek-leviticus_17_context","kind":"Meerkeuze","q":"Waarover gaat het deel dat bij hoofdstuk 17 begint?","options":["Over de reis van Egypte naar de woestijn","Over heilig leven in het gewone leven","Over de koningen van Israël"],"answer":1,"exp":"Vanaf hoofdstuk 17 gaat het over hoe heiligheid doorwerkt in het dagelijkse leven.","passage":{"chapter":17,"from":1,"to":2}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Leviticus 17","scenes":[
+{"title":"Eén plek om te offeren","ref":"Leviticus 17:1-7","icon":"house","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"De HEER geeft Mozes woorden voor Aäron, zijn zonen en het hele volk. Wie een rund, lam of geit slacht, moet het dier naar de tent brengen als offer voor de HEER."},
+{"k":"text","text":"Het volk mag niet meer in het open veld offeren aan andere geesten. De priester brengt het bloed en het vet op het altaar."},
+{"k":"ask","q":"Waar moet het dier naartoe worden gebracht?","options":["Naar de ingang van de tent","Naar een open veld","Naar het huis van de oudste"],"answer":0,"reply":"Zo gaat het offer naar de HEER en niet naar iets anders."}]},
+{"title":"Voor iedereen","ref":"Leviticus 17:8-9","icon":"people","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Deze regel geldt niet alleen voor Israëlieten. Ook vreemdelingen die bij hen wonen en een offer brengen, doen dat bij de tent."},
+{"k":"text","text":"Wie het toch ergens anders doet, hoort niet meer bij het volk. Dat is een zware straf."}]},
+{"title":"Geen bloed eten","ref":"Leviticus 17:10-12","icon":"heart","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Niemand mag bloed eten. De reden: het leven van een dier zit in het bloed."},
+{"k":"text","text":"God heeft het bloed een eigen taak gegeven. Op het altaar dient het om verzoening te doen: het weer goed maken tussen God en mensen."},
+{"k":"verse","passage":{"chapter":17,"from":11,"to":11}},
+{"k":"ask","q":"Waarom mag het volk geen bloed eten?","options":["Omdat bloed alleen voor de priesters als eten is","Omdat het leven in het bloed is","Omdat er in de woestijn weinig dieren zijn"],"answer":1,"reply":"Bloed staat voor leven. Dat leven is niet om op te eten."}]},
+{"title":"Jacht en dode dieren","ref":"Leviticus 17:13-16","icon":"desert","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Ook bij de jacht geldt dit. Wie een wild dier of vogel vangt, laat het bloed wegvloeien en dekt het toe met aarde."},
+{"k":"text","text":"Wie eet van een dier dat vanzelf is gestorven of door een ander dier is gedood, wast zijn kleren, baadt zich en is onrein tot de avond."}]}]},
+{"t":"read","stage":"Lezen","wise":"Zoek het woord dat de reden geeft waarom bloed zo bijzonder is.","passages":[{"chapter":17,"from":10,"to":14}]},
+{"t":"mc","stage":"Begrip","id":"boek-leviticus_17_altaar","kind":"Meerkeuze","q":"Waarvoor geeft God het bloed op het altaar?","options":["Om verzoening te doen","Om de priesters te voeden","Om de grens van het kamp te merken"],"answer":0,"exp":"God heeft het bloed gegeven voor verzoening (17:11).","passage":{"chapter":17,"from":11,"to":11}},
+{"t":"mc","stage":"Begrip","id":"boek-leviticus_17_waar","kind":"Waar of onwaar","q":"De regel om geen bloed te eten geldt ook voor vreemdelingen die bij Israël wonen.","options":["Waar","Onwaar"],"answer":0,"exp":"De tekst noemt de vreemdeling er uitdrukkelijk bij (17:10, 12).","passage":{"chapter":17,"from":12,"to":12}},
+{"t":"match","stage":"Begrip","id":"boek-leviticus_17_koppel","pairs":[["Een geslacht rund of lam","naar de tent brengen"],["Bloed van een wild dier","toedekken met aarde"],["Bloed op het altaar","dient voor verzoening"]],"exp":"Steeds wordt zorgvuldig omgegaan met het leven van een dier.","passage":{"chapter":17,"from":3,"to":13}},
+{"t":"mc","stage":"Begrip","id":"boek-leviticus_17_denk","kind":"Denkvraag","q":"Wat leert het volk door het bloed niet te eten?","options":["Dat vlees eten altijd verboden is","Dat het leven iets is om eerbiedig mee om te gaan","Dat alleen wilde dieren van God zijn"],"answer":1,"exp":"Het leven zit in het bloed, en God bepaalt waarvoor het dient (17:11, 14).","passage":{"chapter":17,"from":14,"to":14}},
+{"t":"info","stage":"Verdieping","title":"Bloed en vergeving","body":"De brief aan de Hebreeën grijpt terug op deze offerwetten. Daar staat dat er zonder bloed geen vergeving is. De brief gebruikt dat om uit te leggen wat de dood van Jezus betekent.","passages":[{"book":"Hebreeën","chapter":9,"from":22,"to":22}]},
+{"t":"reflect","stage":"Verdieping","q":"Israël mag niet gedachteloos met het leven van een dier omgaan. Waar denk jij zelf weinig over na als je eet?"}]}

@@ -11,8 +11,8 @@
 {"title":"Twee stokken","ref":"Zacharia 11:4-9","icon":"hand","place":null,"visual":"none","beats":[
 {"k":"text","text":"God geeft de opdracht: weid de slachtschapen. Hun eigenaars verkopen ze voor eigen rijkdom en niemand spaart ze."},
 {"k":"text","text":"De profeet neemt twee stokken. De ene staat voor goedheid, de andere voor verbondenheid. De namen verschillen per vertaling."},
-{"k":"text","text":"Er komt ruzie: hij krijgt genoeg van de kudde en zij van hem. Dan zegt hij dat hij hen niet meer weidt."},
-{"k":"ask","q":"Hoe is de verhouding tussen de herder en de schapen?","options":["Ze krijgen een afkeer van elkaar","Ze worden steeds meer vrienden","De schapen merken niets van hem"],"answer":0,"reply":"De zorg wordt niet gewild, en de herder houdt ermee op."}]},
+{"k":"text","text":"Het loopt mis en er groeit een afkeer over en weer. Dan zegt de profeet tegen de schapen dat hij hen niet meer weidt."},
+{"k":"ask","q":"Wat doet de herder als het misloopt?","options":["Hij stopt met het weiden van de kudde","Hij zoekt er een grotere kudde bij","Hij blijft geduldig voor hen zorgen"],"answer":0,"reply":"De zorg wordt niet gewild, en de herder houdt ermee op."}]},
 {"title":"Het loon","ref":"Zacharia 11:10-14","icon":"scroll","place":null,"visual":"none","beats":[
 {"k":"text","text":"Hij breekt de eerste stok: een verbond wordt verbroken. Dan vraagt hij om zijn loon. Zij wegen dertig zilverstukken af."},
 {"k":"text","text":"God noemt dat spottend een heerlijke prijs, waarop men Hem geschat heeft. De profeet gooit het geld weg in het huis van de HEER."},

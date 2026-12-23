@@ -1,0 +1,33 @@
+{"title":"Heb je naaste lief","chapter":19,"book":"Leviticus","steps":[
+{"t":"info","stage":"Context","title":"Heilig in het gewone leven","body":"Heilig betekent: apart, bij God horend. In dit hoofdstuk zie je dat dit niet alleen bij het altaar speelt, maar ook op het land, op het werk en in de winkel.","facts":[
+{"icon":"people","label":"Voor wie","value":"Het hele volk, niet alleen de priesters"},
+{"icon":"heart","label":"Naaste","value":"De ander met wie je samenleeft"},
+{"icon":"grain","label":"Oogst","value":"Het moment dat het graan van het land wordt gehaald"}]},
+{"t":"mc","stage":"Context","id":"boek-leviticus_19_context","kind":"Meerkeuze","q":"Voor wie zijn de woorden van dit hoofdstuk bedoeld?","options":["Alleen voor Aäron en zijn zonen","Alleen voor de leiders van het volk","Voor het hele volk"],"answer":2,"exp":"Mozes moet tegen de hele vergadering van Israël spreken (19:2).","passage":{"chapter":19,"from":2,"to":2}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Leviticus 19","scenes":[
+{"title":"Wees heilig","ref":"Leviticus 19:1-4","icon":"star","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"De HEER zegt dat het volk heilig moet zijn, omdat Hij heilig is. Daarna noemt Hij eerbied voor vader en moeder, de sabbat en geen afgoden. De sabbat is de rustdag."},
+{"k":"verse","passage":{"chapter":19,"from":2,"to":2}},
+{"k":"ask","q":"Waarom moet het volk heilig zijn?","options":["Omdat de HEER heilig is","Omdat de buurvolken dat vragen","Omdat de oogst dan groter wordt"],"answer":0,"reply":"Het volk hoort bij God, en dat mag te zien zijn."}]},
+{"title":"Ruimte voor de arme","ref":"Leviticus 19:9-10","icon":"grain","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Bij de oogst mag een boer niet alles weghalen. De rand van het veld blijft staan, en gevallen druiven blijven liggen."},
+{"k":"text","text":"Die zijn voor de arme en de vreemdeling. Zo kunnen ook zij eten."},
+{"k":"ask","q":"Voor wie blijft de rand van het veld staan?","options":["Voor de priesters bij de tent","Voor de arme en de vreemdeling","Voor het zaaigoed van volgend jaar"],"answer":1,"reply":"Wie zelf geen land heeft, krijgt zo toch een plek aan tafel."}]},
+{"title":"Eerlijk en recht","ref":"Leviticus 19:11-16, 35-36","icon":"hand","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Niet stelen, niet liegen, niet bedriegen. Wie een dag voor je werkt, krijgt zijn loon nog dezelfde dag."},
+{"k":"text","text":"Je maakt geen misbruik van iemand die doof of blind is. Een rechter trekt niemand voor, arm of rijk. En weegschalen en maten moeten kloppen."}]},
+{"title":"Als jezelf","ref":"Leviticus 19:17-18","icon":"heart","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Haat de ander niet in stilte. Als iemand fout doet, spreek hem erop aan."},
+{"k":"text","text":"Neem geen wraak en blijf niet boos. Houd van je naaste zoals van jezelf."},
+{"k":"verse","passage":{"chapter":19,"from":18,"to":18}}]},
+{"title":"Ook de vreemdeling","ref":"Leviticus 19:32-34","icon":"people","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Sta op voor een oud mens. Een vreemdeling mag je niet onderdrukken. Behandel hem als iemand van je eigen volk en heb hem lief als jezelf."},
+{"k":"text","text":"De reden: Israël is zelf vreemdeling geweest in Egypte. Zij weten hoe dat is."},
+{"k":"ask","q":"Waaraan herinnert God het volk bij de vreemdeling?","options":["Dat vreemdelingen vaak rijk zijn","Dat de priesters dit willen","Dat zij zelf vreemdeling waren"],"answer":2,"reply":"Eigen ervaring wordt een reden om goed te zijn voor een ander."}]}]},
+{"t":"read","stage":"Lezen","wise":"Tel hoe vaak de zin over wie de HEER is terugkomt, en bij welke regels.","passages":[{"chapter":19,"from":9,"to":18},{"chapter":19,"from":33,"to":34}]},
+{"t":"mc","stage":"Begrip","id":"boek-leviticus_19_loon","kind":"Meerkeuze","q":"Waarom is het belangrijk dat een dagloner snel wordt betaald?","options":["Zodat je hem niet benadeelt","Zodat hij de volgende dag niet hoeft te komen","Zodat het geld niet gestolen kan worden"],"answer":0,"exp":"Loon achterhouden hoort bij bedriegen en beroven van je naaste (19:13).","passage":{"chapter":19,"from":13,"to":13}},
+{"t":"mc","stage":"Begrip","id":"boek-leviticus_19_waar","kind":"Waar of onwaar","q":"Volgens dit hoofdstuk mag je wraak nemen als iemand jou kwaad doet.","options":["Waar","Onwaar"],"answer":1,"exp":"Wraak nemen en boos blijven worden juist afgewezen (19:18).","passage":{"chapter":19,"from":18,"to":18}},
+{"t":"match","stage":"Begrip","id":"boek-leviticus_19_koppel","pairs":[["De arme","mag van het veld eten"],["De dagloner","krijgt zijn loon op tijd"],["De oude mens","voor hem sta je op"]],"exp":"Heilig leven zie je aan hoe iemand met anderen omgaat.","passage":{"chapter":19,"from":9,"to":32}},
+{"t":"mc","stage":"Begrip","id":"boek-leviticus_19_denk","kind":"Denkvraag","q":"Wat laat dit hoofdstuk zien over heilig zijn?","options":["Het speelt alleen bij offers en feesten","Het raakt ook werk, handel en buren","Het betekent zo ver mogelijk van mensen leven"],"answer":1,"exp":"Regels over oogst, loon en weegschalen staan naast regels over offers en sabbat.","passage":{"chapter":19,"from":35,"to":37}},
+{"t":"info","stage":"Verdieping","title":"Jezus over deze regel","body":"Als Jezus wordt gevraagd naar het grootste gebod, noemt Hij liefde voor God. Daarnaast zet Hij de regel uit dit hoofdstuk: je naaste liefhebben als jezelf.","passages":[{"book":"Mattheüs","chapter":22,"from":37,"to":40}]},
+{"t":"reflect","stage":"Verdieping","q":"Een boer in Israël laat bewust iets over voor een ander. Wat zou jij op jouw manier kunnen overlaten?"}]}

@@ -1,0 +1,35 @@
+{"title":"De dag die komt","chapter":4,"book":"Maleachi","steps":[
+{"t":"info","stage":"Context","title":"Het slot van het boek","body":"Maleachi eindigt met een blik vooruit. In sommige vertalingen is dit geen apart hoofdstuk, maar het slot van hoofdstuk 3.","facts":[
+{"icon":"calendar","label":"De dag van de HEER","value":"Het moment waarop God komt om recht te doen"},
+{"icon":"mountain","label":"Horeb","value":"De berg waar Israël de wet kreeg, ook bekend als Sinaï"},
+{"icon":"people","label":"Elia","value":"Een profeet uit een veel eerdere tijd"}]},
+{"t":"outline","stage":"Context","title":"Het laatste deel","body":"In onze Bijbel is dit ook het einde van het Oude Testament.","current":3,"parts":[
+{"icon":"heart","title":"Liefde en minachting","range":"1","desc":"Gods liefde en de slechte offers."},
+{"icon":"family","title":"Priesters en huwelijk","range":"2","desc":"De priesters en trouw in het huwelijk."},
+{"icon":"house","title":"De bode en de tienden","range":"3","desc":"De komst van de Heer en de oproep om terug te keren."},
+{"icon":"star","title":"De dag die komt","range":"4","desc":"Oordeel, genezing en de belofte van Elia."}]},
+{"t":"mc","stage":"Context","id":"boek-maleachi_4_context","kind":"Wie is het?","q":"Welke berg is verbonden met de wet van Mozes?","options":["De berg Karmel","De berg Horeb","De Olijfberg"],"answer":1,"exp":"Op Horeb gaf God zijn wet aan Mozes voor heel Israël.","passage":{"chapter":4,"from":4,"to":4}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Maleachi 4","scenes":[
+{"title":"Vuur en zon","ref":"Maleachi 4:1-3","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Er komt een dag die brandt als een oven. Trotse mensen en kwaaddoeners zijn dan als droge stoppels. Er blijft niets van hen over."},
+{"k":"text","text":"Voor wie eerbied heeft voor Gods naam is die dag heel anders. Voor hen gaat de zon van gerechtigheid op, en die brengt genezing."},
+{"k":"verse","passage":{"chapter":4,"from":2,"to":2}},
+{"k":"text","text":"Ze zullen zo blij zijn als jonge kalveren die de stal uit mogen. Het kwaad heeft dan geen macht meer over hen."},
+{"k":"ask","q":"Voor wie brengt die dag genezing?","options":["Voor wie eerbied heeft voor Gods naam","Voor iedereen die rijk en machtig is"],"answer":0,"reply":"Dezelfde dag is voor de een een oordeel en voor de ander een nieuw begin."}]},
+{"title":"Denk aan de wet","ref":"Maleachi 4:4","icon":"scroll","place":"Berg Horeb","visual":"none","beats":[
+{"k":"text","text":"Tot die dag heeft het volk iets om zich aan vast te houden. Het moet denken aan de wet die God aan zijn knecht Mozes gaf op de Horeb, voor heel Israël."},
+{"k":"text","text":"Vooruitkijken en teruggaan naar wat God al gezegd heeft, horen hier bij elkaar."}]},
+{"title":"Elia komt","ref":"Maleachi 4:5-6","icon":"family","place":null,"visual":"none","beats":[
+{"k":"text","text":"God belooft de profeet Elia te sturen voordat de grote dag komt. Die dag wordt ook ontzagwekkend genoemd: hij roept diep respect en vrees op."},
+{"k":"verse","passage":{"chapter":4,"from":6,"to":6}},
+{"k":"text","text":"Ouders en kinderen worden weer naar elkaar toe gebracht. Zo wil God voorkomen dat zijn oordeel het hele land treft."},
+{"k":"ask","q":"Wat moet er gebeuren tussen ouders en kinderen?","options":["Zij moeten elk hun eigen weg gaan","Hun harten moeten weer op elkaar gericht worden"],"answer":1,"reply":"Terugkeren naar God raakt ook hoe mensen thuis met elkaar omgaan."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-maleachi_4_volgorde","q":"Zet de gedachten van Maleachi 4 in de goede volgorde","items":["Een dag komt die brandt als een oven","De zon van gerechtigheid gaat op","Het volk moet aan de wet van Mozes denken","God belooft Elia te sturen"],"exp":"Eerst het vuur (1), dan de zon (2), de wet (4) en de belofte van Elia (5).","passage":{"chapter":4,"from":1,"to":6}},
+{"t":"read","stage":"Lezen","wise":"Het hoofdstuk kijkt vooruit en ook terug. Zoek de namen van twee mannen uit vroeger tijd en zie wat bij ieder hoort.","passages":[{"chapter":4,"from":1,"to":6}]},
+{"t":"mc","stage":"Begrip","id":"boek-maleachi_4_wet","kind":"Meerkeuze","q":"Wat moet het volk doen terwijl het op die dag wacht?","options":["Een nieuwe tempel op de Horeb bouwen","Aan de wet van Mozes denken","Ten strijde trekken tegen Edom"],"answer":1,"exp":"Het wachten is geen stilzitten. Het volk houdt vast aan wat God al gezegd heeft (4:4).","passage":{"chapter":4,"from":4,"to":4}},
+{"t":"mc","stage":"Begrip","id":"boek-maleachi_4_elia","kind":"Waar of onwaar","q":"Elia wordt beloofd voor de tijd nadat de grote dag voorbij is.","options":["Waar","Onwaar"],"answer":1,"exp":"God zegt dat Hij Elia stuurt voordat die dag komt (4:5).","passage":{"chapter":4,"from":5,"to":5}},
+{"t":"mc","stage":"Begrip","id":"boek-maleachi_4_denk","kind":"Denkvraag","q":"Waarom wil God Elia eerst sturen?","options":["Om mensen de kans te geven om te veranderen","Om het volk te vertellen dat alles al goed is","Om de priesters meer offers te laten brengen"],"answer":0,"exp":"Elia brengt harten bij elkaar, zodat God het land niet hoeft te slaan. Daarin zit een kans.","passage":{"chapter":4,"from":5,"to":6}},
+{"t":"match","stage":"Begrip","id":"boek-maleachi_4_koppel","pairs":[["De oven","De dag die het kwaad verbrandt"],["De zon","Gerechtigheid die genezing brengt"],["Elia","Brengt ouders en kinderen bij elkaar"]],"exp":"Vuur en zon zijn twee kanten van dezelfde dag (1-2). Elia komt ervoor (5-6).","passage":{"chapter":4,"from":1,"to":6}},
+{"t":"info","stage":"Verdieping","title":"Jezus over Elia","body":"In het Nieuwe Testament zegt Jezus over Johannes de Doper dat hij de Elia is die komen zou. Johannes riep mensen op om terug te keren naar God.","passages":[{"book":"Mattheüs","chapter":11,"from":13,"to":15}]},
+{"t":"info","stage":"Verdieping","title":"De engel en Zacharias","body":"Voor de geboorte van Johannes hoort zijn vader dat zijn zoon zal optreden in de geest en kracht van Elia. Daarbij klinken de woorden over vaders en kinderen opnieuw.","passages":[{"book":"Lukas","chapter":1,"from":16,"to":17}]},
+{"t":"reflect","stage":"Verdieping","q":"Het Oude Testament in onze Bijbel eindigt met uitzien naar herstel. Waar hoop jij op herstel tussen mensen?"}]}

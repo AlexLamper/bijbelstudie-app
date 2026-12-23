@@ -1,0 +1,30 @@
+{"title":"Anders dan de volken","chapter":18,"book":"Leviticus","steps":[
+{"t":"info","stage":"Context","title":"Tussen twee landen","body":"Israël komt uit Egypte en is op weg naar Kanaän. In beide landen leven mensen op hun eigen manier. God zegt: zo moeten jullie niet leven. Dit hoofdstuk geeft regels over familie en seksualiteit.","facts":[
+{"icon":"road","label":"Egypte","value":"Het land waar Israël heeft gewoond"},
+{"icon":"mountain","label":"Kanaän","value":"Het land waar God zijn volk heen brengt"},
+{"icon":"family","label":"Familie","value":"God stelt grenzen die familieleden beschermen"}]},
+{"t":"mc","stage":"Context","id":"boek-leviticus_18_context","kind":"Meerkeuze","q":"Waar is Israël op weg naartoe?","options":["Naar Egypte","Naar Kanaän","Naar Babel"],"answer":1,"exp":"God brengt zijn volk naar Kanaän (18:3).","passage":{"chapter":18,"from":3,"to":3}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Leviticus 18","scenes":[
+{"title":"Niet zoals daar","ref":"Leviticus 18:1-5","icon":"road","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"De HEER begint met te zeggen wie Hij is: de God van dit volk. Daarom leven zij niet zoals in Egypte, en ook niet zoals in Kanaän."},
+{"k":"text","text":"Zij houden zich aan Gods regels. Wie die doet, zal erdoor leven."},
+{"k":"verse","passage":{"chapter":18,"from":4,"to":5}},
+{"k":"ask","q":"Aan wiens regels moet Israël zich houden?","options":["Aan die van Egypte","Aan die van Kanaän","Aan die van de HEER"],"answer":2,"reply":"De HEER is hun God. Dat bepaalt hoe zij leven."}]},
+{"title":"Veilig in de familie","ref":"Leviticus 18:6-18","icon":"family","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Dan volgt een reeks verboden. Met naaste familie begin je geen seksuele relatie, ook niet met familie door een huwelijk."},
+{"k":"text","text":"Zo trekt God een grens om het gezin. Binnen de familie moet iemand veilig kunnen leven."},
+{"k":"ask","q":"Wat beschermen deze regels?","options":["De familie","De oogst","De grens van het land"],"answer":0,"reply":"De regels zetten een grens tussen familieleden."}]},
+{"title":"Meer grenzen","ref":"Leviticus 18:19-23","icon":"warning","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Er volgen nog meer regels over seksualiteit. Christenen en kerken denken verschillend over hoe zulke regels vandaag gelezen moeten worden."},
+{"k":"text","text":"Ook staat er dat niemand een kind mag geven aan Molech, een afgod. Dat maakt de naam van God te schande."}]},
+{"title":"Het land zelf","ref":"Leviticus 18:24-30","icon":"mountain","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Volgens de HEER hebben de volken in Kanaän zich aan deze dingen schuldig gemaakt. Zo is het land onrein geworden."},
+{"k":"text","text":"Er staat een sterk beeld: het land spuwt zijn bewoners uit. Dat kan ook Israël gebeuren als het hetzelfde doet."},
+{"k":"text","text":"De waarschuwing geldt voor de Israëliet en ook voor de vreemdeling die bij hen woont."}]}]},
+{"t":"read","stage":"Lezen","wise":"Kijk hoe het begin en het slot bij elkaar passen: welke woorden over God komen terug?","passages":[{"chapter":18,"from":1,"to":5},{"chapter":18,"from":26,"to":30}]},
+{"t":"mc","stage":"Begrip","id":"boek-leviticus_18_leven","kind":"Meerkeuze","q":"Waarom moet Israël anders leven dan de volken?","options":["Omdat de HEER hun God is","Omdat zij groter zijn dan andere volken","Omdat Egypte hun dat heeft opgelegd"],"answer":0,"exp":"Het hoofdstuk begint en eindigt met de woorden dat de HEER hun God is (18:2, 30).","passage":{"chapter":18,"from":2,"to":4}},
+{"t":"mc","stage":"Begrip","id":"boek-leviticus_18_waar","kind":"Waar of onwaar","q":"Israël kan niets verliezen, wat het ook doet in het nieuwe land.","options":["Waar","Onwaar"],"answer":1,"exp":"God waarschuwt dat het land ook Israël kan uitspuwen (18:28).","passage":{"chapter":18,"from":28,"to":28}},
+{"t":"match","stage":"Begrip","id":"boek-leviticus_18_koppel","pairs":[["Egypte","land waar Israël woonde"],["Kanaän","land waar Israël heen gaat"],["Molech","afgod die niets mag krijgen"]],"exp":"Israël staat tussen oud en nieuw en moet steeds bij de HEER blijven.","passage":{"chapter":18,"from":3,"to":21}},
+{"t":"mc","stage":"Begrip","id":"boek-leviticus_18_denk","kind":"Denkvraag","q":"Wat bedoelt het beeld van een land dat mensen uitspuwt?","options":["Dat de grond te droog is om op te wonen","Dat kwaad doen ertoe kan leiden dat een volk het land kwijtraakt","Dat Israël vrijwillig weer verder trekt"],"answer":1,"exp":"Het land raakt onrein door het kwaad, en de bewoners moeten dan weg (18:25, 28).","passage":{"chapter":18,"from":25,"to":28}},
+{"t":"info","stage":"Verdieping","title":"Regels die leven geven","body":"Vers 5 verbindt Gods regels met leven. Ze staan hier niet los van God: ze horen bij de band tussen Hem en zijn volk. Daarom klinkt telkens: Ik ben de HEER."},
+{"t":"reflect","stage":"Verdieping","q":"Israël mag niet zomaar doen wat iedereen om hen heen doet. Wanneer is het voor jou lastig om een eigen keuze te maken?"}]}

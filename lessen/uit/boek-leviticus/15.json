@@ -1,0 +1,30 @@
+{"title":"Onrein, en weer terug","chapter":15,"book":"Leviticus","steps":[
+{"t":"info","stage":"Context","title":"Regels over het lichaam","body":"Dit hoofdstuk gaat over de tijd dat iemand onrein is door iets van het lichaam. Onrein betekent: je kunt dan even niet meedoen bij het heiligdom. Het is niet hetzelfde als slecht zijn.","facts":[
+{"icon":"house","label":"Tabernakel","value":"De tent waar God midden tussen zijn volk woont"},
+{"icon":"water","label":"Rein","value":"Klaar om weer bij het heiligdom te komen"},
+{"icon":"people","label":"Voor wie","value":"De regels gelden voor mannen en voor vrouwen"}]},
+{"t":"mc","stage":"Context","id":"boek-leviticus_15_context","kind":"Meerkeuze","q":"Wat betekent het in dit hoofdstuk dat iemand onrein is?","options":["Die persoon mag nooit meer bij het volk wonen","Die persoon kan even niet meedoen bij het heiligdom","Die persoon heeft altijd iets slechts gedaan"],"answer":1,"exp":"Onrein is een toestand die voorbijgaat. Het zegt niet dat iemand een slecht mens is.","passage":{"chapter":15,"from":31,"to":31}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Leviticus 15","scenes":[
+{"title":"Een tijd apart","ref":"Leviticus 15:1-12","icon":"warning","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"De HEER spreekt tegen Mozes en Aäron. Het gaat eerst over een man die iets aan zijn lichaam heeft waardoor hij onrein is."},
+{"k":"text","text":"Ook wie zijn bed of zijn stoel aanraakt, wordt onrein. Die wast zijn kleren, baadt zich en wacht tot de avond."},
+{"k":"ask","q":"Wat doet iemand die het bed van een onreine man aanraakt?","options":["Zich wassen en wachten tot de avond","Het kamp voorgoed verlaten","Meteen een stier offeren"],"answer":0,"reply":"Water en wachten. Daarna is het voorbij."}]},
+{"title":"Gewoon leven","ref":"Leviticus 15:16-27","icon":"water","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Daarna noemt het hoofdstuk ook dingen die bij het gewone leven van mannen en vrouwen horen. Ook dan is iemand een tijd onrein."},
+{"k":"text","text":"Steeds is er een weg terug. Vaak is wassen en wachten tot de avond genoeg."}]},
+{"title":"Weer welkom","ref":"Leviticus 15:13-15, 28-30","icon":"dove","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Soms duurt het langer. Als iemand dan hersteld is, telt die nog zeven dagen."},
+{"k":"text","text":"Op de achtste dag brengt die persoon twee duiven naar de priester, bij de ingang van de tent. De priester offert ze en doet verzoening: het wordt weer goed voor God."},
+{"k":"ask","q":"Wie doet na het herstel verzoening voor deze persoon?","options":["De oudste van de familie","Mozes op de berg","De priester"],"answer":2,"reply":"De priester brengt de twee vogels als offer. Daarmee is de weg weer open."}]},
+{"title":"Waarom dit alles","ref":"Leviticus 15:31-33","icon":"house","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Aan het eind staat de reden. De woning van de HEER staat midden tussen het volk. Wie onrein is, mag die plek niet onrein maken."},
+{"k":"verse","passage":{"chapter":15,"from":31,"to":31}},
+{"k":"text","text":"God wil dat zijn volk bij Hem kan leven zonder te sterven. Daarom geeft Hij deze regels."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-leviticus_15_volgorde","q":"Zet de weg terug in de goede volgorde","items":["Iemand is hersteld","Er worden zeven dagen geteld","Twee duiven gaan naar de priester","De priester doet verzoening"],"exp":"Na het herstel komt eerst een wachttijd, dan het offer (15:13-15).","passage":{"chapter":15,"from":13,"to":15}},
+{"t":"read","stage":"Lezen","wise":"Dit ene vers geeft de reden achter het hele hoofdstuk. Let op waar Gods woning staat.","passages":[{"chapter":15,"from":31,"to":31}]},
+{"t":"mc","stage":"Begrip","id":"boek-leviticus_15_waarom","kind":"Meerkeuze","q":"Waarom geeft God deze regels?","options":["Om te kiezen wie de nieuwe priester wordt","Omdat zijn woning midden tussen het volk staat","Omdat het volk te weinig water gebruikt"],"answer":1,"exp":"De woning van de HEER staat in het kamp en mag niet onrein worden (15:31).","passage":{"chapter":15,"from":31,"to":31}},
+{"t":"mc","stage":"Begrip","id":"boek-leviticus_15_waar","kind":"Waar of onwaar","q":"Wie in dit hoofdstuk onrein is, blijft dat voor de rest van zijn leven.","options":["Waar","Onwaar"],"answer":1,"exp":"Er is steeds een einde en een weg terug: wassen, wachten en soms een offer.","passage":{"chapter":15,"from":13,"to":15}},
+{"t":"match","stage":"Begrip","id":"boek-leviticus_15_koppel","pairs":[["Wassen en baden","na het aanraken van een onreine"],["Zeven dagen","wachten na herstel"],["Twee duiven","offer op de achtste dag"]],"exp":"Zo gaat iemand stap voor stap weer terug naar het gewone leven.","passage":{"chapter":15,"from":5,"to":15}},
+{"t":"mc","stage":"Begrip","id":"boek-leviticus_15_denk","kind":"Denkvraag","q":"Wat laat het slot van dit hoofdstuk zien over God?","options":["Hij wil dicht bij zijn volk wonen en wijst de weg","Hij wil ver van het kamp blijven","Hij kijkt alleen naar de priesters"],"answer":0,"exp":"God woont midden in het kamp. De regels helpen het volk om daar met Hem te leven (15:31).","passage":{"chapter":15,"from":31,"to":31}},
+{"t":"info","stage":"Verdieping","title":"Arm of rijk","body":"Het offer na het herstel is klein: twee duiven. Een duur dier is niet nodig. De weg terug naar het heiligdom vraagt hier geen grote rijkdom."},
+{"t":"reflect","stage":"Verdieping","q":"Dit hoofdstuk eindigt met God die midden tussen mensen woont. Wat vind jij van dat idee?"}]}

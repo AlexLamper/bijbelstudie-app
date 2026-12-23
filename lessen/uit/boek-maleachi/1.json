@@ -1,0 +1,39 @@
+{"title":"Waar blijkt die liefde uit?","chapter":1,"book":"Maleachi","steps":[
+{"t":"info","stage":"Context","title":"Voor je begint","body":"De tempel in Jeruzalem staat er weer. De offers gaan door, maar de eerbied voor God is weggezakt. In die tijd spreekt Maleachi.","facts":[
+{"icon":"pen","label":"Schrijver","value":"Maleachi. De naam betekent mijn bode en wordt soms als titel gelezen"},
+{"icon":"calendar","label":"Tijd","value":"Waarschijnlijk de 5e eeuw voor Christus"},
+{"icon":"people","label":"Eerste lezers","value":"Het volk Israël, na de terugkeer uit de ballingschap"},
+{"icon":"question","label":"Stijl","value":"Een gesprek: God zegt iets, het volk vraagt terug, God antwoordt"}]},
+{"t":"outline","stage":"Context","title":"Zo is het boek opgebouwd","body":"Je begint bij het eerste deel. Daarin gaat het over Gods liefde en over de offers.","current":0,"parts":[
+{"icon":"heart","title":"Liefde en minachting","range":"1","desc":"God houdt van zijn volk, maar de priesters brengen slechte offers."},
+{"icon":"family","title":"Priesters en huwelijk","range":"2","desc":"Over de taak van de priesters en over trouw in het huwelijk."},
+{"icon":"house","title":"De bode en de tienden","range":"3","desc":"De Heer komt naar zijn tempel en roept het volk terug."},
+{"icon":"star","title":"De dag die komt","range":"4","desc":"Een dag van oordeel en genezing, en de belofte van Elia."}]},
+{"t":"mc","stage":"Context","id":"boek-maleachi_1_context","kind":"Meerkeuze","q":"Hoe is de toestand als Maleachi spreekt?","options":["De tempel ligt nog in puin en niemand offert","De tempel staat er, maar de eerbied is weggezakt","Het volk zit nog als gevangene in een ver land"],"answer":1,"exp":"De tempel is herbouwd en de offers gaan door. Het probleem zit in de houding van de mensen.","passage":{"chapter":1,"from":6,"to":8}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Maleachi 1","scenes":[
+{"title":"Ik heb u liefgehad","ref":"Maleachi 1:1-5","icon":"heart","place":"Edom","visual":"none","beats":[
+{"k":"text","text":"God begint met een verklaring: Hij heeft zijn volk liefgehad. Het volk reageert met een vraag: waar blijkt dat dan uit?"},
+{"k":"text","text":"God wijst op twee broers van lang geleden. Jakob is de voorvader van Israël. Ezau is de voorvader van het buurvolk Edom."},
+{"k":"verse","passage":{"chapter":1,"from":2,"to":3}},
+{"k":"text","text":"Dat zijn harde woorden. Het gaat hier ook om twee volken. Over hoe je Gods keuze moet begrijpen, denken christenen verschillend."},
+{"k":"text","text":"Edom is verwoest en wil weer opbouwen, maar God zegt dat Hij het zal afbreken. Israël zal dat zien en zeggen dat de HEER groot is, ook buiten hun eigen land."},
+{"k":"ask","q":"Met welk volk vergelijkt God Israël hier?","options":["Met Edom, het volk van Ezau","Met Egypte, het land van de farao"],"answer":0,"reply":"Edom stamt af van Ezau, de broer van Jakob. Juist die twee broers zet God naast elkaar."}]},
+{"title":"Waar is mijn eer?","ref":"Maleachi 1:6-9","icon":"question","place":null,"visual":"none","beats":[
+{"k":"text","text":"Nu richt God zich tot de priesters. Zij doen de dienst in de tempel. Een zoon eert zijn vader en een knecht zijn heer. Maar waar is de eer voor God?"},
+{"k":"text","text":"De priesters vragen waarmee zij God dan minachten. Het antwoord: met wat zij op het altaar leggen. Ze offeren dieren die blind, kreupel of ziek zijn."},
+{"k":"verse","passage":{"chapter":1,"from":8,"to":8}},
+{"k":"text","text":"Een vorst, een landvoogd, zou zo'n geschenk niet aannemen. Toch vinden de priesters het voor God goed genoeg."},
+{"k":"ask","q":"Waarom noemt God de landvoogd?","options":["Hij moet de priesters in de gevangenis zetten","Aan hem zouden ze zo'n slecht geschenk niet durven geven"],"answer":1,"reply":"Voor een belangrijk mens doen ze hun best. God, die veel groter is, krijgt wat overblijft."}]},
+{"title":"Een grote Koning","ref":"Maleachi 1:10-14","icon":"crown","place":null,"visual":"none","beats":[
+{"k":"text","text":"God zegt dat Hij zo geen plezier heeft aan hun offers. Tegelijk kijkt Hij verder dan de tempel: van oost tot west is zijn naam groot onder de volken."},
+{"k":"text","text":"De priesters vinden hun werk vermoeiend en halen er hun neus voor op. Ze brengen zelfs gestolen en zieke dieren."},
+{"k":"text","text":"Ook gewone mensen doen mee. Iemand belooft God een gezond mannetjesdier uit zijn kudde, maar offert dan een dier dat niet deugt. God noemt dat bedrog, want Hij is een grote Koning."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-maleachi_1_volgorde","q":"Zet de gedachten van Maleachi 1 in de goede volgorde","items":["God zegt dat Hij zijn volk liefheeft","God vraagt de priesters waar zijn eer is","God zegt dat zijn naam groot is onder de volken","God keurt het offeren met bedrog af"],"exp":"Eerst Gods liefde (1-5), dan de vraag naar zijn eer (6-9), zijn grote naam (11) en het bedrog (14).","passage":{"chapter":1,"from":1,"to":14}},
+{"t":"read","stage":"Lezen","wise":"Tel hoe vaak God of het volk een vraag stelt. Kijk wie steeds terugvraagt en wat die vraag zegt over hun houding.","passages":[{"chapter":1,"from":1,"to":14}]},
+{"t":"mc","stage":"Begrip","id":"boek-maleachi_1_vraagterug","kind":"Meerkeuze","q":"Wat doet het volk als God zegt dat Hij het liefheeft?","options":["Het dankt God met een lied","Het vraagt waaruit die liefde dan blijkt","Het belooft voortaan beter te offeren"],"answer":1,"exp":"Het volk twijfelt en vraagt terug. Zo gaan de gesprekken in dit boek steeds.","passage":{"chapter":1,"from":2,"to":2}},
+{"t":"mc","stage":"Begrip","id":"boek-maleachi_1_offers","kind":"Meerkeuze","q":"Wat is er mis met de offers?","options":["Er worden dieren gebracht die niet gaaf zijn","Er worden veel te weinig dieren gebracht","Gewone mensen offeren zonder priester"],"answer":0,"exp":"Blinde, kreupele en zieke dieren gaan het altaar op. Daarmee krijgt God wat men toch niet wil houden.","passage":{"chapter":1,"from":8,"to":8}},
+{"t":"mc","stage":"Begrip","id":"boek-maleachi_1_denk","kind":"Denkvraag","q":"Wat laat een slecht offer vooral zien?","options":["Dat de mensen geen dieren meer hebben","Dat de priesters de regels nooit hoorden","Dat God voor hen niet veel waard is"],"answer":2,"exp":"Het gaat niet alleen om het dier. Wat iemand geeft, laat zien hoeveel eerbied hij heeft (1:6).","passage":{"chapter":1,"from":6,"to":7}},
+{"t":"match","stage":"Begrip","id":"boek-maleachi_1_koppel","pairs":[["Jakob","Voorvader van Israël"],["Ezau","Voorvader van Edom"],["De priesters","Brengen offers op het altaar"]],"exp":"Jakob en Ezau zijn broers, elk de voorvader van een volk. De priesters doen de dienst in de tempel.","passage":{"chapter":1,"from":2,"to":7}},
+{"t":"info","stage":"Verdieping","title":"Paulus haalt deze woorden aan","body":"In zijn brief aan de Romeinen citeert Paulus de zin over Jakob en Ezau. Hij schrijft daar over Gods keuze en zijn barmhartigheid. Christenen leggen dat gedeelte verschillend uit.","passages":[{"book":"Romeinen","chapter":9,"from":10,"to":16}]},
+{"t":"info","stage":"Verdieping","title":"Een gaaf dier","body":"De wet van Mozes zegt al dat een offer geen gebrek mag hebben. Blinde en kreupele dieren mochten niet op het altaar. De priesters konden dat weten.","passages":[{"book":"Leviticus","chapter":22,"from":20,"to":22}]},
+{"t":"reflect","stage":"Verdieping","q":"Wanneer merk je bij jezelf dat iets een gewoonte is geworden waar je hart niet meer bij is?"}]}

@@ -21,6 +21,7 @@
 {"title":"Vasten wordt feest","ref":"Zacharia 8:18-23","icon":"food","place":"Jeruzalem","visual":"none","beats":[
 {"k":"text","text":"Nu komt het antwoord op de vraag van eerder. De vastendagen zullen voor Juda dagen van blijdschap en feest worden."},
 {"k":"text","text":"Mensen uit vele steden en volken zullen elkaar aansporen om de HEER te zoeken."},
+{"k":"text","text":"Tien mensen uit andere volken pakken dan een Jood bij zijn kleding vast. Zij willen mee, want zij hebben gehoord dat God met zijn volk is."},
 {"k":"verse","passage":{"chapter":8,"from":23,"to":23}}]}]},
 {"t":"order","stage":"Gedachtegang","id":"boek-zacharia_8_volgorde","q":"Zet de stappen van dit hoofdstuk in de goede volgorde","items":["Ouderen en kinderen vullen de straten","Het land geeft weer vrucht","De vastendagen worden feesten","Mensen uit andere volken gaan mee"],"exp":"Van de stad gaat het naar het land, dan naar het vasten en tot slot naar de volken.","passage":{"chapter":8,"from":4,"to":23}},
 {"t":"read","stage":"Lezen","wise":"Zoek de twee keer dat God zegt dat het volk niet bang hoeft te zijn, en kijk wat erbij staat.","passages":[{"chapter":8,"from":3,"to":5},{"chapter":8,"from":12,"to":23}]},
