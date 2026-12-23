@@ -31,8 +31,8 @@ class MusicOverlay extends ConsumerStatefulWidget {
 
   final Widget child;
 
-  /// The reader is showing. The pill then floats above its chapter pager
-  /// (Vorige / Volgende) rather than above the tab bar.
+  /// The reader is showing. The pill then floats above its chapter arrows
+  /// rather than above the tab bar.
   final bool inReader;
 
   /// While the reader has hidden its chrome to read, a pill opened from the
@@ -58,7 +58,7 @@ class MusicOverlay extends ConsumerStatefulWidget {
 class _MusicOverlayState extends ConsumerState<MusicOverlay>
     with SingleTickerProviderStateMixin {
   static const _morph = Cubic(0.2, 0.8, 0.2, 1);
-  static const _pillWidth = 264.0;
+  static const _pillWidth = 276.0;
   static const _pillHeight = 46.0;
   static const _bubbleSize = 44.0;
 
@@ -208,18 +208,18 @@ class _MusicOverlayState extends ConsumerState<MusicOverlay>
             duration: fade,
             child: Center(
               child: Container(
-                height: 26,
-                padding: const EdgeInsets.symmetric(horizontal: 10),
+                height: 28,
+                padding: const EdgeInsets.symmetric(horizontal: 12),
                 alignment: Alignment.center,
                 decoration: BoxDecoration(
-                  color: AppTheme.tealStrong,
+                  color: AppTheme.tealFill,
                   borderRadius: BorderRadius.circular(AppTheme.radiusPill),
                 ),
                 child: const Text(
                   'Veeg omlaag om te verkleinen',
                   style: TextStyle(
                     fontFamily: AppTheme.sansFontName,
-                    fontSize: 11.5,
+                    fontSize: 12,
                     fontWeight: FontWeight.w600,
                     color: Colors.white,
                   ),
@@ -266,7 +266,7 @@ class _MusicOverlayState extends ConsumerState<MusicOverlay>
                 // the design's 16 / 13.5 to land the note in the same place.
                 padding: EdgeInsets.only(left: mini ? 12.5 : 15, right: mini ? 0 : 3),
                 decoration: BoxDecoration(
-                  color: AppTheme.paperRaised,
+                  color: AppTheme.surface,
                   borderRadius: BorderRadius.circular(AppTheme.radiusPill),
                   border: Border.all(color: AppTheme.rule),
                   boxShadow: mini

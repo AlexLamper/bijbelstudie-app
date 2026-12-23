@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../../core/sound/app_sound.dart';
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/app_button.dart';
 import '../../../core/ui/app_widgets.dart';
 import '../../../core/ui/lucide_icon.dart';
 import '../../bible/domain/verse_reference.dart';
@@ -161,8 +162,9 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
     if (!mounted) return;
     AppSound.play(AppSfx.complete);
     ref.invalidate(learnStateProvider);
-    if (result.kind == 'lesson')
+    if (result.kind == 'lesson') {
       widget.onDone?.call(result.score, result.total);
+    }
     setState(() {
       _result = result;
       _moreDue = due;
@@ -214,21 +216,31 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     if (_embedded) {
-      return ColoredBox(color: AppTheme.surface, child: _body());
+      return ColoredBox(color: AppTheme.paper, child: _body());
     }
+    final asking =
+        _turn != null && _result == null && _session != null && !_outOfEnergy;
     return Scaffold(
-      backgroundColor: AppTheme.surface,
+      backgroundColor: _outOfEnergy ? AppTheme.surface : AppTheme.paper,
       body: SafeArea(
         // The verdict panel brings its own room down there.
         bottom: _feedback == null || _result != null,
         child: Column(
           children: [
-            Align(
-              alignment: Alignment.centerLeft,
-              child: IconButton(
-                onPressed: _leave,
-                icon: const Icon(Icons.close),
-                tooltip: 'Sluiten',
+            Padding(
+              padding: const EdgeInsets.fromLTRB(10, 10, 20, 4),
+              child: Row(
+                children: [
+                  LearnIconButton(
+                    icon: LucideIcons.x,
+                    label: 'Sluiten',
+                    onTap: _leave,
+                  ),
+                  const SizedBox(width: 4),
+                  Expanded(
+                    child: asking ? _progress() : const SizedBox.shrink(),
+                  ),
+                ],
               ),
             ),
             Expanded(child: _body()),
@@ -238,10 +250,36 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
     );
   }
 
+  /// How far the round is; an open question already counts for a bit.
+  Widget _progress() {
+    final share =
+        (_position + (_feedback == null ? 0.4 : 1)) / _queue.length;
+    return Semantics(
+      label: 'Voortgang van de ronde',
+      value: '${(share * 100).round()}%',
+      child: TweenAnimationBuilder<double>(
+        tween: Tween(end: share),
+        duration: MediaQuery.disableAnimationsOf(context)
+            ? Duration.zero
+            : const Duration(milliseconds: 450),
+        curve: const Cubic(.33, 1, .68, 1),
+        builder: (_, value, _) => ClipRRect(
+          borderRadius: BorderRadius.circular(99),
+          child: LinearProgressIndicator(
+            value: value,
+            minHeight: 10,
+            color: AppTheme.lightTeal,
+            backgroundColor: AppTheme.rule,
+          ),
+        ),
+      ),
+    );
+  }
+
   Widget get _errorLine => Text(
     _error!,
     textAlign: TextAlign.center,
-    style: AppTheme.caption.copyWith(color: AppTheme.destructive),
+    style: AppTheme.meta.copyWith(color: AppTheme.danger),
   );
 
   Widget _body() {
@@ -296,47 +334,64 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
         LearnButton(
           label: _busy
               ? 'Vragen klaarzetten...'
-              : (test ? 'Start de toets' : 'Start  +10 XP'),
-          leading: _busy ? null : Icons.play_arrow_rounded,
+              : (test ? 'Begin +30 XP' : 'Start +10 XP'),
+          leadingWidget: _busy ? null : const LearnPlay(),
           onPressed: _busy ? null : _start,
         ),
         LearnButton(
           label: test ? 'Later' : 'Nu niet',
           kind: LearnBtnKind.text,
+          size: AppButtonSize.medium,
           onPressed: _leave,
         ),
       ],
       children: [
-        LearnMedallion(
-          LucideIcon(
-            test ? LucideIcons.crown : LucideIcons.brain,
-            size: 28,
-            color: AppTheme.inkMuted,
-          ),
-        ),
-        Text(
-          node?.title ?? (test ? 'Tussentoets' : 'Oefenen'),
-          textAlign: TextAlign.center,
-          style: AppTheme.screenTitle.copyWith(fontSize: 26),
-        ),
-        Text(
-          test
-              ? 'Vragen over de lessen van dit deel. Heb je er 8 van de 10 goed, dan ga je door.'
-              : 'Korte vragen over wat je net las. Zo blijft het hangen.',
-          textAlign: TextAlign.center,
-          style: AppTheme.bodyMuted.copyWith(height: 1.5),
+        LearnMedallion(_mark(test ? LucideIcons.crown : LucideIcons.brain)),
+        Column(
+          children: [
+            Text(
+              test ? testTitle : (node?.title ?? 'Oefenen'),
+              textAlign: TextAlign.center,
+              style: AppTheme.h1,
+            ),
+            const SizedBox(height: 6),
+            ConstrainedBox(
+              constraints: const BoxConstraints(maxWidth: 310),
+              child: _muted(
+                test
+                    ? 'Tien vragen over deel ${widget.reference}. Heb je er 8 goed, dan ga je door.'
+                    : 'Korte vragen over wat je net las. Zo blijft het hangen.',
+              ),
+            ),
+          ],
         ),
         if (test)
           LearnCard(
             child: Text(
-              'Niet gehaald? Dan oefen je je fouten en probeer je het opnieuw. Je verliest niets.',
-              style: AppTheme.bodyMuted.copyWith(height: 1.5),
+              'Nog geen 8 goed? Dan oefen je die vragen en probeer je het opnieuw. Je verliest niets.',
+              style: AppTheme.body,
             ),
           ),
         if (_error != null) _errorLine,
       ],
     );
   }
+
+  Widget _mark(String icon) => LucideIcon(
+    icon,
+    size: icon == LucideIcons.refreshCw ? 30 : 32,
+    color: Colors.white,
+  );
+
+  Widget _muted(String text) => Text(
+    text,
+    textAlign: TextAlign.center,
+    style: AppTheme.body.copyWith(
+      fontSize: 15,
+      height: 1.5,
+      color: AppTheme.inkMuted,
+    ),
+  );
 
   Widget _question(LearnSession session, _Turn turn) {
     final ex = turn.exercise;
@@ -352,43 +407,37 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
       children: [
         Expanded(
           child: ListView(
-            padding: const EdgeInsets.fromLTRB(20, 4, 20, 16),
+            padding: const EdgeInsets.fromLTRB(20, 6, 20, 16),
             children: [
-              ClipRRect(
-                borderRadius: BorderRadius.circular(99),
-                child: LinearProgressIndicator(
-                  value:
-                      (_position + (feedback == null ? 0.4 : 1)) /
-                      _queue.length,
-                  minHeight: 8,
-                  color: AppTheme.teal,
-                  backgroundColor: AppTheme.rule,
-                ),
-              ),
-              const SizedBox(height: 16),
+              if (_embedded) ...[_progress(), const SizedBox(height: 14)],
               if (turn.retry)
                 Row(
                   children: [
                     LucideIcon(
                       LucideIcons.refreshCw,
-                      size: 14,
-                      color: AppTheme.flame,
+                      size: 13,
+                      color: AppTheme.vermilionStrong,
+                      strokeWidth: 2.6,
                     ),
                     const SizedBox(width: 6),
-                    LearnEyebrow('Nog een keer', color: AppTheme.flame),
+                    LearnEyebrow(
+                      'Nog een keer',
+                      color: AppTheme.vermilionStrong,
+                    ),
                   ],
                 )
               else
                 LearnEyebrow(eyebrow),
-              const SizedBox(height: 8),
+              const SizedBox(height: 4),
               Text(
                 ex.prompt,
-                style: AppTheme.screenTitle.copyWith(
-                  fontSize: 21,
-                  height: 1.25,
+                style: AppTheme.h1.copyWith(
+                  fontSize: 19,
+                  height: 1.28,
+                  letterSpacing: -.3,
                 ),
               ),
-              const SizedBox(height: 16),
+              const SizedBox(height: 12),
               WrongShake(
                 key: ValueKey('shake$_position'),
                 wrong: feedback?.correct == false,
@@ -405,7 +454,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
           _verdict(session, turn, feedback)
         else
           Padding(
-            padding: const EdgeInsets.fromLTRB(20, 4, 20, 16),
+            padding: const EdgeInsets.fromLTRB(20, 8, 20, 16),
             child: _action(ex),
           ),
       ],
@@ -431,89 +480,162 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
     );
   }
 
-  Border _edge(String id, {bool picked = false}) {
+  /// The colour round a choice: green for right, red for wrong, the app's green
+  /// for picked.
+  Color _line(String id, {bool picked = false}) {
     final feedback = _feedback;
-    if (feedback != null && feedback.answer.contains(id))
-      return Border.all(color: AppTheme.positive, width: 2);
-    if (feedback != null && picked)
-      return Border.all(color: AppTheme.destructive, width: 2);
-    if (picked) return Border.all(color: AppTheme.teal, width: 2);
-    return Border.all(color: AppTheme.rule);
+    if (feedback != null && feedback.answer.contains(id)) {
+      return AppTheme.positiveFill;
+    }
+    if (feedback != null && picked) return AppTheme.danger;
+    return picked ? AppTheme.lightTeal : AppTheme.rule;
   }
+
+  /// A choice on its edge, in the state it is in.
+  Widget _raised({
+    required Color line,
+    required bool thick,
+    required bool picked,
+    required bool faded,
+    required VoidCallback? onTap,
+    required Widget child,
+    double radius = 16,
+    double minHeight = 53,
+    EdgeInsets padding = const EdgeInsets.symmetric(
+      horizontal: 14,
+      vertical: 10,
+    ),
+  }) => AnimatedOpacity(
+    opacity: faded ? .55 : 1,
+    duration: MediaQuery.disableAnimationsOf(context)
+        ? Duration.zero
+        : const Duration(milliseconds: 180),
+    child: PressDown(
+      edge: line,
+      radius: BorderRadius.circular(radius),
+      depth: 3,
+      pressedScale: 1,
+      enabled: onTap != null,
+      onTap: onTap,
+      child: Container(
+        constraints: BoxConstraints(minHeight: minHeight - 3),
+        padding: thick ? padding.subtract(const EdgeInsets.all(1)) : padding,
+        decoration: BoxDecoration(
+          color: picked && _feedback == null
+              ? Color.alphaBlend(AppTheme.tealFaint, AppTheme.surface)
+              : AppTheme.surface,
+          borderRadius: BorderRadius.circular(radius),
+          border: Border.all(color: line, width: thick ? 2 : 1),
+        ),
+        child: child,
+      ),
+    ),
+  );
+
+  /// The round mark in front of a choice.
+  Widget _badge({String? icon, String text = '', Color? fill, Color? ink}) =>
+      Container(
+        width: 26,
+        height: 26,
+        alignment: Alignment.center,
+        decoration: BoxDecoration(
+          color: fill ?? AppTheme.paperSunken,
+          shape: BoxShape.circle,
+        ),
+        child: icon != null
+            ? LucideIcon(icon, size: 15, color: Colors.white, strokeWidth: 3.2)
+            : Text(
+                text,
+                textScaler: TextScaler.noScaling,
+                style: AppTheme.small.copyWith(
+                  height: 1,
+                  fontWeight: FontWeight.w700,
+                  color: ink ?? AppTheme.inkMuted,
+                ),
+              ),
+      );
 
   Widget _option(LearnExercise ex, LearnOption option) {
     final picked = _choice == option.id;
     final feedback = _feedback;
     final right = feedback?.answer.contains(option.id) ?? false;
     final wrong = feedback != null && picked && !right;
-    final note = wrong
+    final note = ex.type != 'tf'
+        ? null
+        : wrong
         ? 'Jouw antwoord'
-        : (right && ex.type == 'tf' && !picked ? 'Goede antwoord' : null);
+        : (right && !picked ? 'Goede antwoord' : null);
+    final letter = ex.type == 'tf'
+        ? null
+        : String.fromCharCode(65 + ex.options.indexOf(option));
+    final Widget? mark = right
+        ? _badge(icon: LucideIcons.check, fill: AppTheme.positiveFill)
+        : wrong
+        ? _badge(icon: LucideIcons.x, fill: AppTheme.lightDestructive)
+        : letter == null
+        ? null
+        : _badge(
+            text: letter,
+            fill: picked ? AppTheme.lightTeal : null,
+            ink: picked ? Colors.white : null,
+          );
     return Padding(
-      padding: const EdgeInsets.only(bottom: 10),
+      padding: const EdgeInsets.only(bottom: 8),
       child: Semantics(
-        button: true,
+        button: feedback == null,
         selected: picked,
-        child: GestureDetector(
+        child: _raised(
+          line: _line(option.id, picked: picked),
+          thick: picked || right,
+          picked: picked,
+          faded: feedback != null && !right && !wrong,
           onTap: feedback != null
               ? null
               : () {
                   AppHaptics.selection();
                   setState(() => _choice = option.id);
                 },
-          child: Container(
-            constraints: const BoxConstraints(minHeight: 56),
-            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
-            decoration: BoxDecoration(
-              color: picked && feedback == null
-                  ? AppTheme.tealTint
-                  : AppTheme.surface,
-              borderRadius: BorderRadius.circular(14),
-              border: _edge(option.id, picked: picked),
-            ),
-            child: Row(
-              children: [
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        option.text,
-                        style: AppTheme.bodyStrong.copyWith(fontSize: 15),
-                      ),
-                      if (note != null)
-                        Text(
-                          note,
-                          style: AppTheme.caption.copyWith(
-                            color: AppTheme.inkMuted,
-                          ),
-                        ),
-                    ],
-                  ),
-                ),
-                if (wrong)
-                  Icon(Icons.close, size: 20, color: AppTheme.destructive)
-                else if (right || picked)
-                  Icon(Icons.check, size: 20, color: AppTheme.tealStrong),
+          child: Row(
+            children: [
+              if (mark != null) ...[
+                ExcludeSemantics(child: mark),
+                const SizedBox(width: 12),
               ],
-            ),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(option.text, style: _choiceText),
+                    if (note != null) Text(note, style: AppTheme.small),
+                  ],
+                ),
+              ),
+            ],
           ),
         ),
       ),
     );
   }
 
+  TextStyle get _choiceText => AppTheme.body.copyWith(
+    fontSize: 15,
+    height: 1.35,
+    fontWeight: FontWeight.w600,
+    color: AppTheme.ink,
+  );
+
   List<Widget> _exercise(LearnExercise ex) {
     switch (ex.type) {
       case 'tf':
         return [
           LearnCard(
+            padding: const EdgeInsets.symmetric(horizontal: 15, vertical: 12),
             child: Text(
               'Antwoord: ${ex.statement}',
-              style: AppTheme.bodyStrong.copyWith(fontSize: 15),
+              style: _choiceText.copyWith(height: 1.4),
             ),
           ),
-          const SizedBox(height: 10),
+          const SizedBox(height: 11),
           if (_feedback != null)
             for (final option in ex.options) _option(ex, option)
           else
@@ -568,28 +690,38 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
             runSpacing: 10,
             children: [
               for (final option in ex.options)
-                GestureDetector(
-                  onTap: _feedback != null
-                      ? null
-                      : () => setState(() => _choice = option.id),
-                  child: Container(
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: 20,
-                      vertical: 12,
-                    ),
-                    decoration: BoxDecoration(
-                      color: _choice == option.id && _feedback == null
-                          ? AppTheme.tealTint
-                          : AppTheme.surface,
-                      borderRadius: BorderRadius.circular(12),
-                      border: _edge(option.id, picked: _choice == option.id),
-                    ),
-                    child: Text(
-                      option.text,
-                      style: serif.copyWith(
-                        fontSize: 16,
-                        height: 1.3,
-                        fontWeight: FontWeight.w600,
+                Semantics(
+                  button: _feedback == null,
+                  selected: _choice == option.id,
+                  child: IntrinsicWidth(
+                    child: _raised(
+                      line: _line(option.id, picked: _choice == option.id),
+                      thick:
+                          _choice == option.id ||
+                          (_feedback?.answer.contains(option.id) ?? false),
+                      picked: _choice == option.id,
+                      faded:
+                          _feedback != null &&
+                          _choice != option.id &&
+                          !_feedback!.answer.contains(option.id),
+                      radius: 12,
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 20,
+                        vertical: 12,
+                      ),
+                      onTap: _feedback != null
+                          ? null
+                          : () {
+                              AppHaptics.selection();
+                              setState(() => _choice = option.id);
+                            },
+                      child: Text(
+                        option.text,
+                        style: serif.copyWith(
+                          fontSize: 16,
+                          height: 1.3,
+                          fontWeight: FontWeight.w600,
+                        ),
                       ),
                     ),
                   ),
@@ -599,14 +731,34 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
         ];
       case 'order':
         return [
-          Text('Sleep de regels op hun plek.', style: AppTheme.bodyMuted),
-          const SizedBox(height: 10),
+          if (_feedback == null) ...[
+            Transform.translate(
+              offset: const Offset(0, -6),
+              child: Text('Sleep de regels op hun plek.', style: AppTheme.meta),
+            ),
+            const SizedBox(height: 4),
+          ],
           ReorderableListView.builder(
             shrinkWrap: true,
             physics: const NeverScrollableScrollPhysics(),
             buildDefaultDragHandles: false,
-            proxyDecorator: (child, _, _) =>
-                Material(color: Colors.transparent, child: child),
+            // Lifted: the green edge and a soft shadow.
+            proxyDecorator: (child, _, _) => Material(
+              color: Colors.transparent,
+              child: DecoratedBox(
+                decoration: BoxDecoration(
+                  borderRadius: BorderRadius.circular(16),
+                  boxShadow: const [
+                    BoxShadow(
+                      color: Color(0x2E111827),
+                      blurRadius: 22,
+                      offset: Offset(0, 6),
+                    ),
+                  ],
+                ),
+                child: child,
+              ),
+            ),
             itemCount: _order.length,
             // ignore: deprecated_member_use
             onReorder: (from, to) => setState(() {
@@ -620,48 +772,68 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
                   feedback != null &&
                   i < feedback.answer.length &&
                   feedback.answer[i] == item.id;
-              final row = Padding(
-                padding: const EdgeInsets.only(bottom: 10),
-                child: Container(
-                  constraints: const BoxConstraints(minHeight: 56),
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: 14,
-                    vertical: 10,
-                  ),
-                  decoration: BoxDecoration(
-                    color: AppTheme.surface,
-                    borderRadius: BorderRadius.circular(14),
-                    border: feedback == null
-                        ? Border.all(color: AppTheme.rule)
-                        : Border.all(
-                            color: ok
-                                ? AppTheme.positive
-                                : AppTheme.destructive,
-                            width: 2,
-                          ),
-                  ),
-                  child: Row(
-                    children: [
-                      CircleAvatar(
-                        radius: 14,
-                        backgroundColor: AppTheme.paperSunkenStrong,
-                        child: Text(
-                          '${i + 1}',
-                          style: AppTheme.bodyStrong.copyWith(
-                            color: AppTheme.inkMuted,
+              final line = feedback == null
+                  ? AppTheme.rule
+                  : ok
+                  ? AppTheme.positiveFill
+                  : AppTheme.danger;
+              final row = Semantics(
+                label: 'Plaats ${i + 1}: ${item.text}',
+                excludeSemantics: true,
+                child: Padding(
+                  padding: const EdgeInsets.only(bottom: 10),
+                  child: Container(
+                    margin: const EdgeInsets.only(bottom: 3),
+                    constraints: const BoxConstraints(minHeight: 50),
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 13,
+                      vertical: 6,
+                    ),
+                    decoration: BoxDecoration(
+                      color: AppTheme.surface,
+                      borderRadius: BorderRadius.circular(16),
+                      border: Border.all(
+                        color: line,
+                        width: feedback == null ? 1 : 2,
+                      ),
+                      boxShadow: [
+                        BoxShadow(color: line, offset: const Offset(0, 3)),
+                      ],
+                    ),
+                    child: Row(
+                      children: [
+                        _badge(
+                          text: '${i + 1}',
+                          fill: AppTheme.rule,
+                          ink: AppTheme.ink,
+                        ),
+                        const SizedBox(width: 12),
+                        Expanded(
+                          child: Text(
+                            item.text,
+                            style: AppTheme.body.copyWith(
+                              height: 1.3,
+                              fontWeight: FontWeight.w600,
+                              color: AppTheme.ink,
+                            ),
                           ),
                         ),
-                      ),
-                      const SizedBox(width: 12),
-                      Expanded(
-                        child: Text(item.text, style: AppTheme.bodyStrong),
-                      ),
-                      LucideIcon(
-                        LucideIcons.gripHorizontal,
-                        size: 18,
-                        color: AppTheme.inkFaint,
-                      ),
-                    ],
+                        const SizedBox(width: 12),
+                        if (feedback == null)
+                          LucideIcon(
+                            LucideIcons.gripHorizontal,
+                            size: 18,
+                            color: AppTheme.inkFaint,
+                          )
+                        else
+                          _badge(
+                            icon: ok ? LucideIcons.check : LucideIcons.x,
+                            fill: ok
+                                ? AppTheme.positiveFill
+                                : AppTheme.lightDestructive,
+                          ),
+                      ],
+                    ),
                   ),
                 ),
               );
@@ -680,41 +852,26 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
   }
 
   Widget _bigChoice(LearnOption option) {
-    return Semantics(
-      button: true,
-      child: Material(
-        color: AppTheme.surface,
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(16),
-          side: BorderSide(color: AppTheme.rule, width: 2),
-        ),
-        child: InkWell(
-          borderRadius: BorderRadius.circular(16),
-          onTap: _busy
-              ? null
-              : () {
-                  setState(() => _choice = option.id);
-                  _answer(option.id);
-                },
-          child: SizedBox(
-            height: 120,
-            child: Column(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                Icon(
-                  option.id == 'true' ? Icons.check : Icons.close,
-                  size: 30,
-                  color: AppTheme.tealStrong,
-                ),
-                const SizedBox(height: 8),
-                Text(
-                  option.text,
-                  style: AppTheme.bodyStrong.copyWith(fontSize: 17),
-                ),
-              ],
-            ),
+    return AppTile(
+      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 14),
+      onTap: _busy
+          ? null
+          : () {
+              setState(() => _choice = option.id);
+              _answer(option.id);
+            },
+      child: Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          LucideIcon(
+            option.id == 'true' ? LucideIcons.check : LucideIcons.x,
+            size: 28,
+            color: AppTheme.tealStrong,
+            strokeWidth: 2.6,
           ),
-        ),
+          const SizedBox(height: 6),
+          Text(option.text, style: AppTheme.h3),
+        ],
       ),
     );
   }
@@ -742,8 +899,16 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
       explanation: text,
       link: feedback.correct || passage == null
           ? null
-          : TextButton.icon(
-              style: TextButton.styleFrom(padding: EdgeInsets.zero),
+          : LearnButton(
+              label: 'Lees het vers',
+              kind: LearnBtnKind.secondary,
+              size: AppButtonSize.small,
+              expand: false,
+              leadingWidget: LucideIcon(
+                LucideIcons.bookOpen,
+                size: 16,
+                color: AppTheme.ink,
+              ),
               onPressed: () {
                 ref
                     .read(pendingVerseAnchorProvider.notifier)
@@ -756,12 +921,6 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
                     );
                 context.go('/read');
               },
-              icon: LucideIcon(
-                LucideIcons.bookOpen,
-                size: 18,
-                color: AppTheme.tealStrong,
-              ),
-              label: const Text('Lees het vers'),
             ),
       note: feedback.correct || session.kind == 'test'
           ? null
@@ -795,7 +954,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
     final kind = switch (session.kind) {
       'lesson' => 'Lesquiz',
       'practice' => 'Oefenronde',
-      'test' => 'Tussentoets',
+      'test' => testTitle,
       'review' => 'Herhaling',
       final other => other,
     };
@@ -835,15 +994,15 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
   Widget _title(String text) => Text(
     text,
     textAlign: TextAlign.center,
-    style: AppTheme.screenTitle.copyWith(fontSize: 26),
+    style: AppTheme.h1,
   );
 
   Widget _end(LearnResult result) {
     final wrong = result.total - result.score;
     LearnMedallion medal(String icon) =>
-        LearnMedallion(LucideIcon(icon, size: 28, color: AppTheme.inkMuted));
+        LearnMedallion(_mark(icon), spring: true);
     Widget note(String text) => LearnCard(
-      child: Text(text, style: AppTheme.bodyMuted.copyWith(height: 1.5)),
+      child: Text(text, style: AppTheme.body),
     );
 
     if (result.kind == 'lesson') {
@@ -857,7 +1016,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
           ),
         ],
         children: [
-          const LearnMedallion(Icon(Icons.check, size: 28)),
+          medal(LucideIcons.check),
           _title(wrong == 0 ? 'Alles goed!' : 'Quiz klaar'),
           LearnTiles([
             LearnTile(
@@ -892,10 +1051,8 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
         children: [
           medal(LucideIcons.refreshCw),
           _title('Herhaling klaar'),
-          Text(
+          _muted(
             'Wat je goed had, zie je over 3 dagen nog een keer. Daarna na 7 en 21 dagen.',
-            textAlign: TextAlign.center,
-            style: AppTheme.bodyMuted.copyWith(height: 1.5),
           ),
         ],
       );
@@ -968,15 +1125,9 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 const LearnEyebrow('Nu open'),
-                const SizedBox(height: 4),
-                Text(
-                  result.openedTitle!,
-                  style: AppTheme.bodyStrong.copyWith(fontSize: 16),
-                ),
-                Text(
-                  result.openedSubtitle ?? '',
-                  style: AppTheme.caption.copyWith(color: AppTheme.inkMuted),
-                ),
+                const SizedBox(height: 2),
+                Text(result.openedTitle!, style: AppTheme.h3),
+                Text(result.openedSubtitle ?? '', style: AppTheme.meta),
               ],
             ),
           ),

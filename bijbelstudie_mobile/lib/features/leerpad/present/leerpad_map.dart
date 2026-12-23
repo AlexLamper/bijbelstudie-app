@@ -4,11 +4,13 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:latlong2/latlong.dart';
 
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/lucide_icon.dart';
 import '../../../core/ui/pressable.dart';
 import '../../learn/present/answer_feedback.dart';
 import '../../learn/present/learn_ui.dart';
 import '../data/leerpad_data.dart';
 import '../domain/leerpad_models.dart';
+import 'leerpad_widgets.dart';
 
 const _sea = Color(0xFFBFDCE3);
 const _land = Color(0xFFF1ECDD);
@@ -97,7 +99,7 @@ class LeerpadLand extends ConsumerWidget {
                         fontWeight: FontWeight.w600,
                         color: name == name.toUpperCase()
                             ? const Color(0xFFA79C7C)
-                            : const Color(0xFF4F8593),
+                            : const Color(0xFF2F6A79),
                       ),
                     ),
                   ),
@@ -120,7 +122,11 @@ class MapCredit extends StatelessWidget {
       padding: EdgeInsets.fromLTRB(0, 0, 10, 5),
       child: Text(
         'OpenBible.info (CC BY) · Natural Earth',
-        style: TextStyle(fontSize: 9, color: Color(0xFF6B7280)),
+        style: TextStyle(
+          fontFamily: AppTheme.sansFontName,
+          fontSize: 9,
+          color: Color(0xFF4B5563),
+        ),
       ),
     ),
   );
@@ -128,22 +134,27 @@ class MapCredit extends StatelessWidget {
 
 enum PinTone { idle, active, right, wrong }
 
-/// A place label with its dot exactly on the coordinate.
+/// A place label with its dot exactly on the coordinate. [small] is for the
+/// map above the story, where nothing has to be tapped.
 Marker placeMarker(
   BiblePlace place, {
   required PinTone tone,
   required bool below,
+  bool small = false,
   VoidCallback? onTap,
 }) {
   final color = switch (tone) {
-    PinTone.idle => const Color(0xFF0F766E),
-    PinTone.active => const Color(0xFF0F766E),
-    PinTone.right => AppTheme.positive,
-    PinTone.wrong => AppTheme.destructive,
+    PinTone.idle => AppTheme.lightTealStrong,
+    PinTone.active => AppTheme.lightTealStrong,
+    PinTone.right => AppTheme.positiveFill,
+    PinTone.wrong => AppTheme.lightDestructive,
   };
   final filled = tone != PinTone.idle;
   final label = Container(
-    padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 5),
+    padding: EdgeInsets.symmetric(
+      horizontal: small ? 9 : 10,
+      vertical: small ? 4 : 5,
+    ),
     decoration: BoxDecoration(
       color: filled ? color : Colors.white,
       borderRadius: BorderRadius.circular(9),
@@ -161,8 +172,10 @@ Marker placeMarker(
       maxLines: 1,
       style: TextStyle(
         fontFamily: AppTheme.sansFontName,
-        fontSize: 12,
+        fontSize: small ? 12 : 13,
         fontWeight: FontWeight.w700,
+        height: 1.3,
+        leadingDistribution: TextLeadingDistribution.even,
         color: filled ? Colors.white : color,
       ),
     ),
@@ -178,8 +191,9 @@ Marker placeMarker(
   );
   return Marker(
     point: place.point,
-    width: 150,
-    height: 80,
+    width: 160,
+    // Puts the label's middle 27 (small: 26) above or below the dot.
+    height: small ? 78.5 : 84,
     child: GestureDetector(
       behavior: HitTestBehavior.deferToChild,
       onTap: onTap,
@@ -221,6 +235,7 @@ class MapStepView extends ConsumerStatefulWidget {
     required this.book,
     required this.chapter,
     required this.onDone,
+    this.nextPlace,
   });
 
   /// Where the lesson is: a name can belong to several places.
@@ -228,6 +243,10 @@ class MapStepView extends ConsumerStatefulWidget {
   final int chapter;
 
   final MapStep step;
+
+  /// Where the screen's foot finds "Volgende plaats": set as soon as a place
+  /// is found and another is left.
+  final ValueNotifier<VoidCallback?>? nextPlace;
 
   /// Called once every task is solved (at once when there are none).
   final VoidCallback onDone;
@@ -265,21 +284,30 @@ class _MapStepViewState extends ConsumerState<MapStepView> {
       _tapped = place.name;
       _solved = right;
     });
-    if (right && _task == _tasks.length - 1) widget.onDone();
+    if (!right) return;
+    if (_task == _tasks.length - 1) {
+      widget.onDone();
+    } else {
+      widget.nextPlace?.value = _nextTask;
+    }
   }
 
-  void _nextTask() => setState(() {
-    _task++;
-    _tapped = null;
-    _solved = false;
-  });
+  void _nextTask() {
+    widget.nextPlace?.value = null;
+    if (!mounted) return;
+    setState(() {
+      _task++;
+      _tapped = null;
+      _solved = false;
+    });
+  }
 
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     final index = ref.watch(placesIndexProvider).value;
     final step = widget.step;
-    if (index == null) return const SizedBox(height: 380);
+    if (index == null) return const SizedBox(height: 340);
     final places = [
       for (final name in {
         ...step.focus,
@@ -296,21 +324,23 @@ class _MapStepViewState extends ConsumerState<MapStepView> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        if (_tasks.length > 1) ...[
-          LearnEyebrow('Plaats ${_task + 1} van ${_tasks.length}'),
-          const SizedBox(height: 6),
-        ],
-        Text(
-          task?.q ?? step.title,
-          style: AppTheme.screenTitle.copyWith(fontSize: 22, height: 1.25),
+        LesEyebrow(
+          _tasks.length > 1
+              ? 'Plaats ${_task + 1} van ${_tasks.length}'
+              : step.stage,
         ),
-        const SizedBox(height: 14),
+        const SizedBox(height: 4),
+        Text(task?.q ?? step.title, style: LesText.question),
+        const SizedBox(height: 12),
         Container(
-          height: 360,
+          height: 340,
           clipBehavior: Clip.antiAlias,
           decoration: BoxDecoration(
             color: _sea,
-            borderRadius: BorderRadius.circular(18),
+            borderRadius: BorderRadius.circular(16),
+          ),
+          foregroundDecoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(16),
             border: Border.all(color: AppTheme.rule),
           ),
           child: FlutterMap(
@@ -322,7 +352,7 @@ class _MapStepViewState extends ConsumerState<MapStepView> {
               initialCameraFit: points.length > 1
                   ? CameraFit.coordinates(
                       coordinates: points,
-                      padding: const EdgeInsets.fromLTRB(64, 56, 64, 56),
+                      padding: const EdgeInsets.fromLTRB(66, 56, 66, 56),
                       maxZoom: 9.6,
                     )
                   : null,
@@ -356,17 +386,25 @@ class _MapStepViewState extends ConsumerState<MapStepView> {
         ),
         const SizedBox(height: 12),
         AnimatedSwitcher(
-          duration: const Duration(milliseconds: 220),
+          duration: MediaQuery.disableAnimationsOf(context)
+              ? Duration.zero
+              : const Duration(milliseconds: 220),
+          layoutBuilder: (current, previous) => Stack(
+            alignment: Alignment.topLeft,
+            children: [...previous, ?current],
+          ),
           child: _message(task),
         ),
-        if (_solved && _task < _tasks.length - 1) ...[
-          const SizedBox(height: 12),
-          LearnButton(
-            label: 'Volgende plaats',
-            kind: LearnBtnKind.secondary,
-            onPressed: _nextTask,
+        // Only where the screen has no foot to put it in.
+        if (widget.nextPlace == null && _solved && _task < _tasks.length - 1)
+          Padding(
+            padding: const EdgeInsets.only(top: 12),
+            child: LearnButton(
+              label: 'Volgende plaats',
+              kind: LearnBtnKind.secondary,
+              onPressed: _nextTask,
+            ),
           ),
-        ],
       ],
     );
   }
@@ -377,30 +415,34 @@ class _MapStepViewState extends ConsumerState<MapStepView> {
       return Text(
         'Tik op een plaats op de kaart.',
         key: const ValueKey('hint'),
-        style: AppTheme.bodyMuted,
+        style: LesText.meta,
       );
     }
-    final note = widget.step.notes[tapped];
-    final (icon, color, text) = _solved
-        ? (Icons.check_rounded, AppTheme.positive, task!.exp)
+    final text = _solved
+        ? task!.exp
         : task == null
-        ? (Icons.place_outlined, AppTheme.tealStrong, note ?? tapped)
-        : (
-            Icons.place_outlined,
-            AppTheme.tealStrong,
-            'Dit is $tapped. Probeer nog eens een andere plaats.',
-          );
-    return LearnCard(
+        ? widget.step.notes[tapped] ?? tapped
+        : 'Dit is $tapped. Probeer nog eens een andere plaats.';
+    return Semantics(
       key: ValueKey('$tapped-$_solved'),
-      child: Row(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Icon(icon, size: 20, color: color),
-          const SizedBox(width: 10),
-          Expanded(
-            child: Text(text, style: AppTheme.bodyLead.copyWith(fontSize: 15)),
-          ),
-        ],
+      liveRegion: true,
+      child: LearnCard(
+        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 11),
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            if (_solved)
+              const LesMark(right: true, size: 22, icon: 13, stroke: 3.4)
+            else
+              LucideIcon(
+                LucideIcons.mapPin,
+                size: 21,
+                color: AppTheme.tealStrong,
+              ),
+            const SizedBox(width: 10),
+            Expanded(child: Text(text, style: LesText.p)),
+          ],
+        ),
       ),
     );
   }
@@ -508,7 +550,7 @@ class _JourneyMapState extends ConsumerState<JourneyMap>
           initialCameraFit: overview
               ? CameraFit.coordinates(
                   coordinates: [for (final p in distinct) p.point],
-                  padding: const EdgeInsets.fromLTRB(60, 40, 60, 40),
+                  padding: const EdgeInsets.fromLTRB(60, 47, 60, 47),
                 )
               : null,
           onMapReady: () {
@@ -534,6 +576,7 @@ class _JourneyMapState extends ConsumerState<JourneyMap>
               for (final p in distinct)
                 placeMarker(
                   p,
+                  small: true,
                   below: below.contains(p.name),
                   tone: p.name == here.name ? PinTone.active : PinTone.idle,
                 ),

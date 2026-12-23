@@ -3,6 +3,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/app_button.dart';
+import '../../../core/ui/lucide_icon.dart';
 import '../../../core/ui/app_widgets.dart';
 import '../../bible/domain/bible_models.dart';
 import '../../bible/present/bible_providers.dart';
@@ -234,40 +236,59 @@ class _ChoiceRow extends StatelessWidget {
     AppTheme.dependOn(context);
     return Padding(
       padding: const EdgeInsets.only(bottom: 8),
-      child: Material(
-        color: selected ? AppTheme.tealTint : AppTheme.paper,
-        borderRadius: BorderRadius.circular(AppTheme.radiusSm),
-        child: InkWell(
-          borderRadius: BorderRadius.circular(AppTheme.radiusSm),
-          onTap: onTap,
-          child: Container(
-            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
-            decoration: BoxDecoration(
-              borderRadius: BorderRadius.circular(AppTheme.radiusSm),
-              border: Border.all(color: selected ? AppTheme.teal : AppTheme.rule),
+      child: AppTile(
+        selected: selected,
+        onTap: onTap,
+        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+        child: Row(
+          children: [
+            _Radio(selected: selected),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(label, style: AppTheme.bodyStrong),
+                  Text(description, style: AppTheme.caption),
+                ],
+              ),
             ),
-            child: Row(
-              children: [
-                Icon(
-                  selected ? Icons.radio_button_checked : Icons.radio_button_off,
-                  size: 18,
-                  color: selected ? AppTheme.teal : AppTheme.inkMuted,
-                ),
-                const SizedBox(width: 12),
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(label, style: AppTheme.bodyStrong),
-                      Text(description, style: AppTheme.caption),
-                    ],
-                  ),
-                ),
-              ],
-            ),
-          ),
+          ],
         ),
       ),
+    );
+  }
+}
+
+/// One of several: a ring, filled with a check once it is the choice.
+class _Radio extends StatelessWidget {
+  const _Radio({required this.selected});
+
+  final bool selected;
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    return Container(
+      width: 22,
+      height: 22,
+      alignment: Alignment.center,
+      decoration: BoxDecoration(
+        shape: BoxShape.circle,
+        color: selected ? AppTheme.teal : Colors.transparent,
+        border: Border.all(
+          color: selected ? AppTheme.teal : AppTheme.ruleStrong,
+          width: 1.5,
+        ),
+      ),
+      child: selected
+          ? const LucideIcon(
+              LucideIcons.check,
+              size: 13,
+              strokeWidth: 3.2,
+              color: Colors.white,
+            )
+          : null,
     );
   }
 }
@@ -376,7 +397,11 @@ class _TranslationPickerState extends State<TranslationPicker> {
                     AnimatedRotation(
                       turns: _otherExpanded ? 0.5 : 0,
                       duration: const Duration(milliseconds: 150),
-                      child: const Icon(Icons.keyboard_arrow_down, size: 20),
+                      child: LucideIcon(
+                        LucideIcons.chevronDown,
+                        size: 18,
+                        color: AppTheme.inkMuted,
+                      ),
                     ),
                   ],
                 ),
@@ -399,10 +424,7 @@ class _TranslationPickerState extends State<TranslationPicker> {
           Expanded(
             child: Text(source.name, style: Theme.of(context).textTheme.bodyMedium),
           ),
-          Icon(
-            isSelected ? Icons.radio_button_checked : Icons.radio_button_unchecked,
-            color: isSelected ? AppTheme.teal : Theme.of(context).colorScheme.outline,
-          ),
+          _Radio(selected: isSelected),
         ],
       ),
     );

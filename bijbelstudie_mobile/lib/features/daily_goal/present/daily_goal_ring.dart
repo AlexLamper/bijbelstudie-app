@@ -5,14 +5,8 @@ import 'package:flutter/material.dart';
 import '../../../core/theme/app_theme.dart';
 
 /// Today's goal as a ring: a hairline track, a teal arc from twelve o'clock
-/// that fills clockwise, then [AppTheme.positive] and a check once the goal is
-/// in. The website draws the same ring (`components/dailyGoal/GoalRing.tsx`),
-/// in `--success-fill`, which is the same green.
-///
-/// The done colour is the app's success green, not the gold it used to be.
-/// Gold means Pro here - it is the colour of the Pro plate on the website - so a
-/// gold ring on Start read as something bought rather than something done.
-/// Finishing today's reading is not a tier.
+/// that fills clockwise, and a check in the middle once the goal is in. The
+/// website draws the same ring (`components/dailyGoal/GoalRing.tsx`).
 ///
 /// The arc animates to its new value, so the ring visibly moves when the
 /// reader comes back from reading.
@@ -43,14 +37,16 @@ class DailyGoalRing extends StatelessWidget {
       dimension: size,
       child: TweenAnimationBuilder<double>(
         tween: Tween(end: target),
-        duration: const Duration(milliseconds: 700),
-        curve: Curves.easeOutCubic,
+        duration: MediaQuery.disableAnimationsOf(context)
+            ? Duration.zero
+            : const Duration(milliseconds: 700),
+        curve: const Cubic(.33, 1, .68, 1),
         builder: (context, value, _) => CustomPaint(
           painter: _RingPainter(
             value: value,
             stroke: stroke,
             track: scheme.outline,
-            arc: done ? AppTheme.positive : AppTheme.teal,
+            arc: AppTheme.lightTeal,
           ),
           child: Center(
             child: done
@@ -127,16 +123,24 @@ class _GoalBurstState extends State<GoalBurst> with SingleTickerProviderStateMix
     duration: const Duration(milliseconds: 900),
   );
 
+  bool _played = false;
+
+  void _playOnce() {
+    if (!widget.play || _played) return;
+    _played = true;
+    if (!MediaQuery.disableAnimationsOf(context)) _c.forward(from: 0);
+  }
+
   @override
-  void initState() {
-    super.initState();
-    if (widget.play) _c.forward();
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _playOnce();
   }
 
   @override
   void didUpdateWidget(GoalBurst old) {
     super.didUpdateWidget(old);
-    if (widget.play && !old.play) _c.forward(from: 0);
+    _playOnce();
   }
 
   @override

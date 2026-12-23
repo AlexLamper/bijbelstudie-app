@@ -4,9 +4,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../../learn/present/learn_ui.dart' show showLearnSheet;
 import '../../onboarding/present/tour_controller.dart';
 import 'daily_goal_providers.dart';
-import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/primary_button.dart';
 import 'daily_goal_setup_step.dart';
 
@@ -46,27 +46,20 @@ class _DailyGoalFirstAskState extends ConsumerState<DailyGoalFirstAsk> {
     await prefs.setBool(DailyGoalFirstAsk._kAsked, true);
     if (!mounted) return;
     unawaited(
-      showModalBottomSheet<void>(
-        context: context,
-        showDragHandle: true,
-        isScrollControlled: true,
-        backgroundColor: AppTheme.paperRaised,
-        builder: (context) => SafeArea(
-          top: false,
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              // The old setup step, unchanged: 5/10/15/20 minutes, saved on tap.
-              const Flexible(child: DailyGoalSetupStep()),
-              Padding(
-                padding: const EdgeInsets.fromLTRB(24, 0, 24, 16),
-                child: PrimaryButton(
-                  text: 'Klaar',
-                  onPressed: () => Navigator.of(context).pop(),
-                ),
-              ),
-            ],
-          ),
+      showLearnSheet<void>(
+        context,
+        label: 'Dagdoel',
+        builder: (context) => Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            // The setup step: 5/10/15/20 minutes, saved on tap.
+            const DailyGoalSetupStep(padding: EdgeInsets.only(bottom: 20)),
+            PrimaryButton(
+              text: 'Klaar',
+              onPressed: () => Navigator.of(context).pop(),
+            ),
+          ],
         ),
       ),
     );

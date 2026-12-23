@@ -12,7 +12,12 @@ import 'daily_goal_sheet.dart';
 /// Optional like every step there: "Volgende" without a pick keeps the
 /// default of 10 minutes, unchosen, and Start then says "Kies je dagdoel".
 class DailyGoalSetupStep extends ConsumerWidget {
-  const DailyGoalSetupStep({super.key});
+  const DailyGoalSetupStep({
+    super.key,
+    this.padding = const EdgeInsets.fromLTRB(20, 24, 20, 24),
+  });
+
+  final EdgeInsets padding;
 
   static const _hints = {
     5: 'Rustig beginnen. Eén hoofdstuk of de tekst van de dag.',
@@ -23,31 +28,34 @@ class DailyGoalSetupStep extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
+    AppTheme.dependOn(context);
     final goal = ref.watch(dailyGoalProvider.select((s) => s.goal));
     final hint = goal.chosen ? _hints[goal.minutes] : null;
     return SingleChildScrollView(
-      padding: const EdgeInsets.fromLTRB(24, 32, 24, 24),
+      padding: padding,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           const Eyebrow('Dagdoel'),
-          const SizedBox(height: 16),
-          Text('Hoeveel tijd wil je per dag lezen?', style: AppTheme.displayLarge),
-          const SizedBox(height: 12),
+          const SizedBox(height: 4),
+          Text('Hoeveel tijd wil je per dag lezen?', style: AppTheme.h1),
+          const SizedBox(height: 8),
           Text(
             'Een klein doel dat je echt haalt, werkt beter dan een groot doel. '
             'Haal je het, dan krijg je 10 XP extra. Je kunt dit altijd aanpassen.',
-            style: AppTheme.bodyLead,
+            style: AppTheme.body,
           ),
-          const SizedBox(height: 28),
+          const SizedBox(height: 20),
           const DailyGoalChoices(source: 'setup'),
-          const SizedBox(height: 16),
+          const SizedBox(height: 12),
           AnimatedSwitcher(
-            duration: const Duration(milliseconds: 200),
+            duration: MediaQuery.disableAnimationsOf(context)
+                ? Duration.zero
+                : const Duration(milliseconds: 200),
             child: Text(
               hint ?? 'Minuten per dag',
               key: ValueKey(hint),
-              style: AppTheme.bodyMuted,
+              style: AppTheme.meta,
             ),
           ),
         ],

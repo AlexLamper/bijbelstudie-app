@@ -11,6 +11,7 @@ import '../../../../core/notifications/permission_moment.dart';
 import '../../../../core/notifications/retention_store.dart';
 import '../../../../core/sound/app_sound.dart';
 import '../../../../core/theme/app_theme.dart';
+import '../../../../core/ui/lucide_icon.dart';
 import '../../../../core/ui/app_widgets.dart';
 import '../../../../core/ui/skeleton.dart';
 import '../../../ai/present/ai_assistant_pane.dart';
@@ -743,10 +744,10 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
                   padding: const EdgeInsets.fromLTRB(20, 0, 20, 10),
                   child: Row(
                     children: [
-                      Icon(
-                        Icons.smart_toy_outlined,
-                        size: 16,
-                        color: AppTheme.teal,
+                      LucideIcon(
+                        LucideIcons.bot,
+                        size: 18,
+                        color: AppTheme.inkMuted,
                       ),
                       const SizedBox(width: 8),
                       Expanded(
@@ -754,9 +755,12 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
                       ),
                       IconButton(
                         onPressed: () => Navigator.of(sheetContext).pop(),
-                        icon: const Icon(Icons.close),
+                        icon: LucideIcon(
+                          LucideIcons.x,
+                          size: 20,
+                          color: AppTheme.inkMuted,
+                        ),
                         tooltip: 'Sluiten',
-                        color: AppTheme.inkMuted,
                       ),
                     ],
                   ),
@@ -795,7 +799,11 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
               if (chapter.previous != null)
                 ListTile(
                   contentPadding: EdgeInsets.zero,
-                  leading: const Icon(Icons.chevron_left),
+                  leading: LucideIcon(
+                    LucideIcons.chevronLeft,
+                    size: 20,
+                    color: AppTheme.inkMuted,
+                  ),
                   title: Text('Vorig hoofdstuk', style: AppTheme.bodyStrong),
                   subtitle: Text(
                     chapter.previous!.label,
@@ -806,7 +814,11 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
               if (chapter.next != null)
                 ListTile(
                   contentPadding: EdgeInsets.zero,
-                  leading: const Icon(Icons.chevron_right),
+                  leading: LucideIcon(
+                    LucideIcons.chevronRight,
+                    size: 20,
+                    color: AppTheme.inkMuted,
+                  ),
                   title: Text('Volgend hoofdstuk', style: AppTheme.bodyStrong),
                   subtitle: Text(chapter.next!.label, style: AppTheme.caption),
                   onTap: () => go(chapter.next!.route),
@@ -814,7 +826,11 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
               if (!chapter.isWholeBook)
                 ListTile(
                   contentPadding: EdgeInsets.zero,
-                  leading: const Icon(Icons.school_outlined),
+                  leading: LucideIcon(
+                    LucideIcons.graduationCap,
+                    size: 20,
+                    color: AppTheme.inkMuted,
+                  ),
                   title: Text(
                     chapter.enrolled
                         ? 'Naar de studie ${chapter.ref.bookName}'
@@ -890,12 +906,9 @@ class _TopBar extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    return Container(
-      decoration: BoxDecoration(
-        color: AppTheme.paperRaised,
-        border: Border(bottom: BorderSide(color: AppTheme.rule)),
-      ),
-      // Inside the decoration, so the bar's colour runs to the top of the
+    return ColoredBox(
+      color: AppTheme.paperRaised,
+      // Inside the colour, so the bar's colour runs to the top of the
       // screen and the controls still clear the status bar.
       child: SafeArea(
         bottom: false,
@@ -905,9 +918,12 @@ class _TopBar extends StatelessWidget {
             children: [
               IconButton(
                 onPressed: onClose,
-                icon: const Icon(Icons.close),
+                icon: LucideIcon(
+                  LucideIcons.x,
+                  size: 24,
+                  color: AppTheme.inkMuted,
+                ),
                 tooltip: 'Les sluiten',
-                color: AppTheme.ink,
               ),
               Expanded(
                 child: InkWell(
@@ -940,16 +956,22 @@ class _TopBar extends StatelessWidget {
               if (onOpenSettings != null)
                 IconButton(
                   onPressed: onOpenSettings,
-                  icon: const Icon(Icons.tune),
+                  icon: LucideIcon(
+                    LucideIcons.aLargeSmall,
+                    size: 23,
+                    color: AppTheme.inkMuted,
+                  ),
                   tooltip: 'Vertaling en weergave',
-                  color: AppTheme.ink,
                 ),
               if (onOpenAssistant != null)
                 IconButton(
                   onPressed: onOpenAssistant,
-                  icon: const Icon(Icons.smart_toy_outlined),
+                  icon: LucideIcon(
+                    LucideIcons.bot,
+                    size: 21,
+                    color: AppTheme.inkMuted,
+                  ),
                   tooltip: 'Vraag de AI-assistent',
-                  color: AppTheme.teal,
                 ),
               // With nothing on the right, the close button alone would pull
               // the title off centre, so its width is made up here. With a
@@ -984,8 +1006,11 @@ class _StepRail extends StatelessWidget {
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     return Container(
-      padding: const EdgeInsets.fromLTRB(16, 10, 16, 12),
-      color: AppTheme.paperRaised,
+      padding: const EdgeInsets.fromLTRB(20, 4, 20, 10),
+      decoration: BoxDecoration(
+        color: AppTheme.paperRaised,
+        border: Border(bottom: BorderSide(color: AppTheme.rule)),
+      ),
       child: Row(
         children: [
           for (final step in steps) ...[
@@ -994,13 +1019,17 @@ class _StepRail extends StatelessWidget {
                 onTap: () => onTap(step),
                 child: Column(
                   children: [
-                    Container(
-                      height: 4,
+                    AnimatedContainer(
+                      duration: MediaQuery.disableAnimationsOf(context)
+                          ? Duration.zero
+                          : const Duration(milliseconds: 450),
+                      curve: Curves.easeOutCubic,
+                      height: 8,
                       decoration: BoxDecoration(
                         color: completed.contains(step) || step == current
                             ? AppTheme.teal
                             : AppTheme.rule,
-                        borderRadius: BorderRadius.circular(2),
+                        borderRadius: BorderRadius.circular(99),
                       ),
                     ),
                     const SizedBox(height: 6),
@@ -1058,12 +1087,18 @@ class _Footer extends StatelessWidget {
       child: SafeArea(
         top: false,
         child: Padding(
-          padding: const EdgeInsets.fromLTRB(12, 10, 12, 10),
+          padding: const EdgeInsets.fromLTRB(10, 10, 20, 12),
           child: Row(
             children: [
               IconButton(
                 onPressed: canGoBack && !busy ? onPrevious : null,
-                icon: const Icon(Icons.arrow_back),
+                icon: LucideIcon(
+                  LucideIcons.arrowLeft,
+                  size: 21,
+                  color: canGoBack && !busy
+                      ? AppTheme.inkMuted
+                      : AppTheme.ruleStrong,
+                ),
                 tooltip: 'Vorige stap',
               ),
               Expanded(
@@ -1076,9 +1111,10 @@ class _Footer extends StatelessWidget {
               SizedBox(
                 width: 150,
                 child: skip
-                    ? OutlinedButton(
+                    ? SiteOutlineButton(
+                        label: 'Overslaan',
+                        height: 44,
                         onPressed: busy ? null : onNext,
-                        child: const Text('Overslaan'),
                       )
                     : SiteButton(
                         label: isLast ? 'Les afronden' : 'Volgende',
@@ -1118,18 +1154,41 @@ class _NavigatorRow extends StatelessWidget {
       onTap: locked ? null : onTap,
       child: Row(
         children: [
-          Icon(
-            entry.completed
-                ? Icons.check_circle
+          Container(
+            width: 26,
+            height: 26,
+            alignment: Alignment.center,
+            decoration: BoxDecoration(
+              shape: BoxShape.circle,
+              color: entry.completed
+                  ? AppTheme.positiveFill
+                  : isCurrent
+                  ? AppTheme.teal
+                  : AppTheme.paperSunken,
+            ),
+            child: entry.completed
+                ? const LucideIcon(
+                    LucideIcons.check,
+                    size: 14,
+                    strokeWidth: 3.2,
+                    color: Colors.white,
+                  )
                 : locked
-                ? Icons.lock_outline
-                : Icons.radio_button_unchecked,
-            size: 16,
-            color: entry.completed
-                ? AppTheme.positive
-                : locked
-                ? AppTheme.inkFaint
-                : AppTheme.teal,
+                ? LucideIcon(
+                    LucideIcons.lock,
+                    size: 13,
+                    color: AppTheme.inkFaint,
+                  )
+                : Text(
+                    '${entry.day}',
+                    textScaler: TextScaler.noScaling,
+                    style: AppTheme.caption.copyWith(
+                      fontSize: 12,
+                      height: 1,
+                      fontWeight: FontWeight.w700,
+                      color: isCurrent ? Colors.white : AppTheme.inkMuted,
+                    ),
+                  ),
           ),
           const SizedBox(width: 12),
           Expanded(

@@ -4,6 +4,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../../core/theme/app_theme.dart';
+import '../../../../core/ui/app_button.dart';
+import '../../../../core/ui/lucide_icon.dart';
 import '../../../../core/ui/app_widgets.dart';
 import '../../../../core/ui/skeleton.dart';
 import '../../../bible/domain/bible_models.dart';
@@ -42,25 +44,19 @@ class LessonIntroStep extends StatelessWidget {
         if (intro.watchFor.isNotEmpty) ...[
           const SizedBox(height: 6),
           AppCard(
-            color: AppTheme.tealTint,
-            borderColor: AppTheme.teal,
+            padding: const EdgeInsets.fromLTRB(16, 14, 16, 14),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Row(
                   children: [
-                    Icon(
-                      Icons.visibility_outlined,
-                      size: 15,
-                      color: AppTheme.tealStrong,
+                    LucideIcon(
+                      LucideIcons.eye,
+                      size: 17,
+                      color: AppTheme.inkMuted,
                     ),
                     const SizedBox(width: 8),
-                    Text(
-                      'Let hier op',
-                      style: AppTheme.bodyStrong.copyWith(
-                        color: AppTheme.tealStrong,
-                      ),
-                    ),
+                    Text('Let hier op', style: AppTheme.bodyStrong),
                   ],
                 ),
                 const SizedBox(height: 8),
@@ -428,12 +424,17 @@ class _LessonReflectionStepState extends ConsumerState<LessonReflectionStep> {
             else if (_saved)
               Row(
                 children: [
-                  Icon(Icons.check, size: 12, color: AppTheme.positive),
+                  LucideIcon(
+                    LucideIcons.check,
+                    size: 13,
+                    strokeWidth: 3.2,
+                    color: AppTheme.positiveInk,
+                  ),
                   const SizedBox(width: 4),
                   Text(
                     'Bewaard',
                     style: AppTheme.metaLabel.copyWith(
-                      color: AppTheme.positive,
+                      color: AppTheme.positiveInk,
                     ),
                   ),
                 ],
@@ -471,8 +472,6 @@ class _LessonReflectionStepState extends ConsumerState<LessonReflectionStep> {
         if (reflection.memoryVerse != null) ...[
           const SizedBox(height: 18),
           AppCard(
-            color: AppTheme.tealTint,
-            borderColor: AppTheme.teal,
             padding: const EdgeInsets.fromLTRB(16, 14, 16, 14),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -486,9 +485,7 @@ class _LessonReflectionStepState extends ConsumerState<LessonReflectionStep> {
                 const SizedBox(height: 4),
                 Text(
                   reflection.memoryVerse!,
-                  style: AppTheme.bodyStrong.copyWith(
-                    color: AppTheme.tealStrong,
-                  ),
+                  style: AppTheme.bodyStrong,
                 ),
               ],
             ),
@@ -517,26 +514,38 @@ class _PracticeTile extends StatelessWidget {
     AppTheme.dependOn(context);
     return Semantics(
       checked: done,
-      child: AppCard(
+      child: AppTile(
         onTap: onTap,
-        color: done ? AppTheme.tealTint : null,
-        borderColor: done ? AppTheme.teal : null,
+        selected: done,
         padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
         child: Row(
-          crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Icon(
-              done ? Icons.check_box : Icons.check_box_outline_blank,
-              size: 20,
-              color: done ? AppTheme.teal : AppTheme.inkMuted,
+            Container(
+              width: 24,
+              height: 24,
+              alignment: Alignment.center,
+              decoration: BoxDecoration(
+                shape: BoxShape.circle,
+                color: done ? AppTheme.teal : Colors.transparent,
+                border: Border.all(
+                  color: done ? AppTheme.teal : AppTheme.ruleStrong,
+                  width: 1.5,
+                ),
+              ),
+              child: done
+                  ? const LucideIcon(
+                      LucideIcons.check,
+                      size: 14,
+                      strokeWidth: 3.2,
+                      color: Colors.white,
+                    )
+                  : null,
             ),
-            const SizedBox(width: 10),
+            const SizedBox(width: 12),
             Expanded(
               child: Text(
                 practice,
-                style: done
-                    ? AppTheme.bodyStrong.copyWith(color: AppTheme.tealStrong)
-                    : AppTheme.bodyMuted,
+                style: done ? AppTheme.bodyStrong : AppTheme.bodyMuted,
               ),
             ),
           ],

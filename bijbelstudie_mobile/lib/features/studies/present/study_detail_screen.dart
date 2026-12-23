@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/lucide_icon.dart';
 import '../../../core/ui/app_widgets.dart';
 import '../../../core/ui/skeleton.dart';
 import '../../notes/domain/note_models.dart';
@@ -132,10 +133,10 @@ class _AppBar extends StatelessWidget {
             child: GestureDetector(
               behavior: HitTestBehavior.opaque,
               onTap: onBack,
-              child: Icon(
-                Icons.arrow_back_ios_new,
-                size: 20,
-                color: AppTheme.inkSoft,
+              child: LucideIcon(
+                LucideIcons.chevronLeft,
+                size: 24,
+                color: AppTheme.inkMuted,
               ),
             ),
           ),
@@ -159,7 +160,11 @@ class _AppBar extends StatelessWidget {
               child: GestureDetector(
                 behavior: HitTestBehavior.opaque,
                 onTap: onSettings,
-                child: Icon(Icons.tune, size: 20, color: AppTheme.inkMuted),
+                child: LucideIcon(
+                  LucideIcons.slidersHorizontal,
+                  size: 20,
+                  color: AppTheme.inkMuted,
+                ),
               ),
             ),
           ],
@@ -274,7 +279,8 @@ class _Banner extends StatelessWidget {
                 pill(
                   _typeLabel(study.type),
                   background: Colors.white,
-                  foreground: AppTheme.tealStrong,
+                  // White in both themes, so its text is the light one's too.
+                  foreground: AppTheme.lightTealStrong,
                 ),
                 const SizedBox(width: 8),
                 pill(
@@ -506,7 +512,7 @@ class _LessonDisc extends StatelessWidget {
       decoration: BoxDecoration(
         shape: BoxShape.circle,
         color: done
-            ? AppTheme.positive
+            ? AppTheme.positiveFill
             : isCurrent
             ? AppTheme.surface
             : AppTheme.paperSunken,
@@ -518,7 +524,12 @@ class _LessonDisc extends StatelessWidget {
               ),
       ),
       child: done
-          ? const Icon(Icons.check, size: 13, color: Colors.white, weight: 700)
+          ? const LucideIcon(
+              LucideIcons.check,
+              size: 13,
+              strokeWidth: 3.2,
+              color: Colors.white,
+            )
           : null,
     );
   }
@@ -599,10 +610,10 @@ class _About extends StatelessWidget {
                   children: [
                     Padding(
                       padding: const EdgeInsets.only(top: 2),
-                      child: Icon(
-                        Icons.menu_book_outlined,
-                        size: 15,
-                        color: AppTheme.teal,
+                      child: LucideIcon(
+                        LucideIcons.bookOpen,
+                        size: 16,
+                        color: AppTheme.inkMuted,
                       ),
                     ),
                     const SizedBox(width: 10),

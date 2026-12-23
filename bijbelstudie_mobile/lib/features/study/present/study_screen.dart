@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/lucide_icon.dart';
 import '../../../core/ui/app_widgets.dart';
 import '../../../core/ui/skeleton.dart';
 import '../../ai/present/ai_assistant_pane.dart';
@@ -352,8 +353,8 @@ class _StudyMaterialsPaneState extends ConsumerState<StudyMaterialsPane>
                       animation: _tabController.animation!,
                       builder: (context, _) => AppUnderlineTabs(
                         // "AI-assistent" spelled out does not fit beside the
-                        // other four at 390px; the purple glyph is what marks
-                        // it as the tab that is not a source of its own.
+                        // other four at 390px; the robot is what marks it as
+                        // the tab that is not a source of its own.
                         labels: const [
                           'Commentaar',
                           'Grondtekst',
@@ -371,12 +372,6 @@ class _StudyMaterialsPaneState extends ConsumerState<StudyMaterialsPane>
                           if (!isPro) 1: Icons.lock_outline,
                           4: Icons.smart_toy_outlined,
                         },
-                        // The assistant's robot keeps its teal whether the
-                        // tab is selected or not: it is the one tab that is
-                        // metered and Pro-upsold, and the mark is what says
-                        // so before you tap it. The Pro lock on Grondtekst
-                        // has no entry, so it follows its label as before.
-                        leadingIconColors: {4: AppTheme.assistant},
                         // The row runs to both screen edges, so it is inset
                         // back out of the 16px page margin.
                         padding: const EdgeInsets.symmetric(horizontal: 16),
@@ -442,7 +437,11 @@ class _GeneralInfoPane extends ConsumerWidget {
       children: [
         Row(
           children: [
-            Icon(Icons.menu_book_outlined, size: 15, color: AppTheme.teal),
+            LucideIcon(
+              LucideIcons.bookOpen,
+              size: 16,
+              color: AppTheme.inkMuted,
+            ),
             const SizedBox(width: 8),
             Text(
               book,

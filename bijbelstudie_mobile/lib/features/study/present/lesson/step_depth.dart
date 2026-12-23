@@ -141,7 +141,7 @@ class _PaneTabs extends ConsumerWidget {
       padding: const EdgeInsets.all(3),
       decoration: BoxDecoration(
         color: AppTheme.paperSunken,
-        borderRadius: BorderRadius.circular(10),
+        borderRadius: BorderRadius.circular(12),
         border: Border.all(color: AppTheme.rule),
       ),
       child: Row(
@@ -162,9 +162,18 @@ class _PaneTabs extends ConsumerWidget {
                     alignment: Alignment.center,
                     decoration: BoxDecoration(
                       color: pane.$1 == active
-                          ? AppTheme.tealFill
+                          ? AppTheme.surface
                           : Colors.transparent,
-                      borderRadius: BorderRadius.circular(8),
+                      borderRadius: BorderRadius.circular(9),
+                      boxShadow: pane.$1 == active
+                          ? const [
+                              BoxShadow(
+                                color: Color(0x1F111827),
+                                blurRadius: 3,
+                                offset: Offset(0, 1),
+                              ),
+                            ]
+                          : null,
                     ),
                     child: Row(
                       mainAxisAlignment: MainAxisAlignment.center,
@@ -173,13 +182,11 @@ class _PaneTabs extends ConsumerWidget {
                       pane.$2,
                       style: TextStyle(
                         fontFamily: AppTheme.sansFontName,
-                        fontSize: 14,
+                        fontSize: 13.5,
                         height: 1.2,
-                        fontWeight: pane.$1 == active
-                            ? FontWeight.w600
-                            : FontWeight.w500,
+                        fontWeight: FontWeight.w600,
                         color: pane.$1 == active
-                            ? Colors.white
+                            ? AppTheme.ink
                             : AppTheme.inkMuted,
                       ),
                     ),

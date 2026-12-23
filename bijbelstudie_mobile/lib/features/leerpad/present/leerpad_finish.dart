@@ -2,11 +2,13 @@ import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 
 import '../../../core/sound/app_sound.dart';
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/lucide_icon.dart';
 import '../../learn/present/learn_ui.dart';
+import '../../learn/present/path_art/path_art_view.dart';
+import '../../learn/present/streak_flame.dart';
 import '../../../core/ui/haptics.dart';
 
 /// The end of a lesson, told in a picture: a ring that fills to the score, the
@@ -147,15 +149,15 @@ class _LessonFinishViewState extends State<LessonFinishView>
                         t: ((_c.value - _landed) / (1 - _landed)).clamp(0, 1),
                         colors: [
                           AppTheme.teal,
-                          AppTheme.flame,
-                          AppTheme.positive,
-                          AppTheme.ai,
+                          AppTheme.lightFlame,
+                          AppTheme.positiveFill,
+                          AppTheme.straw,
                         ],
                       ),
                     ),
                   ),
                 Padding(
-                  padding: const EdgeInsets.fromLTRB(20, 16, 20, 16),
+                  padding: const EdgeInsets.fromLTRB(20, 14, 20, 16),
                   child: Column(
                     children: [
                       Expanded(
@@ -166,19 +168,16 @@ class _LessonFinishViewState extends State<LessonFinishView>
                               mainAxisSize: MainAxisSize.min,
                               children: [
                                 _ring(score, ring, pop),
-                                const SizedBox(height: 34),
+                                const SizedBox(height: 26),
                                 SizedBox(
                                   width: 320,
                                   child: Text(
                                     widget.title,
                                     textAlign: TextAlign.center,
-                                    style: AppTheme.screenTitle.copyWith(
-                                      fontSize: 28,
-                                      height: 1.2,
-                                    ),
+                                    style: AppTheme.h1,
                                   ),
                                 ),
-                                const SizedBox(height: 22),
+                                const SizedBox(height: 18),
                                 Opacity(
                                   opacity: below,
                                   child: Transform.translate(
@@ -221,13 +220,18 @@ class _LessonFinishViewState extends State<LessonFinishView>
             rays: _part(_landed, 0.62),
             track: AppTheme.rule,
             arc: AppTheme.teal,
-            ray: AppTheme.flame,
+            ray: AppTheme.lightFlame,
           ),
           child: Center(
             child: Transform.scale(
               scale: 1 + 0.12 * math.sin(pop * math.pi).abs() * (1 - pop * 0.5),
               child: widget.total == 0
-                  ? Icon(Icons.check_rounded, size: 96, color: AppTheme.teal)
+                  ? LucideIcon(
+                      LucideIcons.check,
+                      size: 96,
+                      strokeWidth: 2.6,
+                      color: AppTheme.teal,
+                    )
                   : Row(
                       mainAxisSize: MainAxisSize.min,
                       crossAxisAlignment: CrossAxisAlignment.baseline,
@@ -238,6 +242,7 @@ class _LessonFinishViewState extends State<LessonFinishView>
                           style: AppTheme.statNumber.copyWith(
                             fontSize: 68,
                             height: 1,
+                            letterSpacing: -1,
                             color: AppTheme.ink,
                           ),
                         ),
@@ -246,6 +251,7 @@ class _LessonFinishViewState extends State<LessonFinishView>
                           style: AppTheme.statNumber.copyWith(
                             fontSize: 28,
                             height: 1,
+                            letterSpacing: -1,
                             color: AppTheme.inkMuted,
                           ),
                         ),
@@ -266,18 +272,29 @@ class _LessonFinishViewState extends State<LessonFinishView>
       children: [
         if (widget.xp > 0)
           _Reward(
-            icon: Icons.bolt_rounded,
-            color: AppTheme.teal,
-            text: '+$xp XP',
+            label: '+${widget.xp} XP',
+            padding: const EdgeInsets.fromLTRB(10, 8, 16, 8),
+            children: [
+              const ArtPicture('bolt', size: 30, ground: false),
+              const SizedBox(width: 4),
+              Text('+', style: _Reward.type),
+              const SizedBox(width: 4),
+              Text('$xp', style: _Reward.type),
+              const SizedBox(width: 4),
+              Text('XP', style: _Reward.type),
+            ],
           ),
         if (widget.xp > 0 && streak != null && streak > 0)
           const SizedBox(width: 12),
         if (streak != null && streak > 0)
           _Reward(
-            icon: Icons.local_fire_department,
-            color: AppTheme.flame,
-            text: '$streak',
             label: 'Leesreeks: $streak',
+            padding: const EdgeInsets.fromLTRB(12, 8, 16, 8),
+            children: [
+              const StreakFlame(size: 26),
+              const SizedBox(width: 7),
+              Text('$streak', style: _Reward.type),
+            ],
           ),
       ],
     );
@@ -286,37 +303,38 @@ class _LessonFinishViewState extends State<LessonFinishView>
 
 class _Reward extends StatelessWidget {
   const _Reward({
-    required this.icon,
-    required this.color,
-    required this.text,
-    this.label,
+    required this.label,
+    required this.padding,
+    required this.children,
   });
 
-  final IconData icon;
-  final Color color;
-  final String text;
-  final String? label;
+  final String label;
+  final EdgeInsets padding;
+  final List<Widget> children;
+
+  static TextStyle get type => TextStyle(
+    fontFamily: AppTheme.sansFontName,
+    fontSize: 20,
+    fontWeight: FontWeight.w700,
+    height: 1.5,
+    leadingDistribution: TextLeadingDistribution.even,
+    color: AppTheme.ink,
+    fontFeatures: const [FontFeature.tabularFigures()],
+  );
 
   @override
   Widget build(BuildContext context) {
     return Semantics(
       label: label,
-      excludeSemantics: label != null,
+      excludeSemantics: true,
       child: Container(
-        padding: const EdgeInsets.fromLTRB(14, 10, 18, 10),
+        padding: padding,
         decoration: BoxDecoration(
           color: AppTheme.surface,
           borderRadius: BorderRadius.circular(16),
           border: Border.all(color: AppTheme.rule),
         ),
-        child: Row(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            Icon(icon, size: 26, color: color),
-            const SizedBox(width: 7),
-            Text(text, style: AppTheme.statNumber.copyWith(fontSize: 21)),
-          ],
-        ),
+        child: Row(mainAxisSize: MainAxisSize.min, children: children),
       ),
     );
   }
@@ -359,17 +377,18 @@ class _RingPainter extends CustomPainter {
       );
     }
     if (rays > 0) {
+      // They come out together: a little larger and into sight.
+      final size = 0.82 + 0.18 * rays;
       final line = Paint()
-        ..color = ray
-        ..strokeWidth = 4
+        ..color = ray.withValues(alpha: rays)
+        ..strokeWidth = 4 * size
         ..strokeCap = StrokeCap.round;
       for (var i = 0; i < 12; i++) {
-        final dir = Offset.fromDirection(i * math.pi / 6 + math.pi / 12);
-        final long = i.isEven ? 11.0 : 6.0;
-        final start = radius + 14 + 6 * rays;
+        final dir = Offset.fromDirection(i * math.pi / 6 + math.pi / 12) * size;
+        const start = radius + 20;
         canvas.drawLine(
           centre + dir * start,
-          centre + dir * (start + long * rays),
+          centre + dir * (start + (i.isEven ? 11.0 : 6.0)),
           line,
         );
       }
@@ -417,7 +436,7 @@ class _ConfettiPainter extends CustomPainter {
   @override
   void paint(Canvas canvas, Size size) {
     if (t <= 0 || t >= 1) return;
-    final from = Offset(size.width / 2, size.height * 0.33);
+    final from = Offset(size.width / 2, size.height * 0.346);
     final out = 1 - math.pow(1 - t, 3).toDouble();
     final fade = t < 0.7 ? 1.0 : (1 - t) / 0.3;
     for (final b in bits) {

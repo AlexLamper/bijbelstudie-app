@@ -3,14 +3,15 @@ import 'dart:math' as math;
 import 'dart:ui' show PathMetric;
 
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/lucide_icon.dart';
 import '../../../core/ui/pressable.dart';
 import '../../learn/present/answer_feedback.dart';
 import '../../learn/present/learn_ui.dart';
 import '../domain/leerpad_models.dart';
 import '../../../core/ui/haptics.dart';
+import 'leerpad_widgets.dart';
 
 /// The graded steps of a lesson: choose, put in order, connect. Each view owns
 /// its picks and reports once, on "Controleer"; after that the runner passes `locked: true`.
@@ -31,43 +32,31 @@ List<int> _shuffledIndices(int n, String seed) {
   return list;
 }
 
+/// The question itself with, while it is open, what to do. What kind it is
+/// stands in the eyebrow the runner draws above it.
 class _Question extends StatelessWidget {
-  const _Question({
-    required this.eyebrow,
-    required this.title,
-    this.hint,
-    this.compact = false,
-  });
+  const _Question({required this.title, this.hint, this.gap = 12});
 
-  final String eyebrow;
   final String title;
   final String? hint;
 
-  /// Smaller type and gaps, for a question that needs the height itself.
-  final bool compact;
+  /// To the answers.
+  final double gap;
 
   @override
-  Widget build(BuildContext context) {
-    return Column(
+  Widget build(BuildContext context) => Padding(
+    padding: EdgeInsets.only(top: 4, bottom: gap),
+    child: Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        LearnEyebrow(eyebrow, color: AppTheme.inkMuted),
-        SizedBox(height: compact ? 4 : 6),
-        Text(
-          title,
-          style: AppTheme.screenTitle.copyWith(
-            fontSize: compact ? 19 : 22,
-            height: 1.25,
-          ),
-        ),
+        Text(title, style: LesText.question),
         if (hint != null) ...[
-          SizedBox(height: compact ? 4 : 6),
-          Text(hint!, style: AppTheme.bodyMuted),
+          const SizedBox(height: 3),
+          Text(hint!, style: LesText.meta),
         ],
-        SizedBox(height: compact ? 12 : 18),
       ],
-    );
-  }
+    ),
+  );
 }
 
 class _CheckButton extends StatelessWidget {
@@ -95,24 +84,8 @@ class _CheckButton extends StatelessWidget {
   }
 }
 
-/// The small round mark that carries the verdict colour, so cards can stay
-/// quiet.
-class _Mark extends StatelessWidget {
-  const _Mark({required this.icon, required this.color});
-
-  final IconData icon;
-  final Color color;
-  static const size = 24.0;
-
-  @override
-  Widget build(BuildContext context) => Container(
-    width: size,
-    height: size,
-    decoration: BoxDecoration(color: color, shape: BoxShape.circle),
-    child: Icon(icon, size: size * 0.62, color: Colors.white),
-  );
-}
-
+/// `.tile.opt`: a card on a 3 px edge that sinks when tapped. The edge and the
+/// outline share one colour, which tells what the card is now.
 class _TapCard extends StatelessWidget {
   const _TapCard({
     required this.child,
@@ -120,7 +93,9 @@ class _TapCard extends StatelessWidget {
     required this.onTap,
     this.fill,
     this.strong = false,
-    this.padding = const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+    this.minHeight = 0,
+    this.padding = const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
+    this.tick = true,
   });
 
   final Widget child;
@@ -128,27 +103,122 @@ class _TapCard extends StatelessWidget {
   final Color? fill;
   final bool strong;
   final VoidCallback? onTap;
+  final double minHeight;
   final EdgeInsets padding;
+
+  /// Off where the answer itself is felt and heard at once.
+  final bool tick;
 
   @override
   Widget build(BuildContext context) {
-    return Pressable(
-      enabled: onTap != null,
-      scale: 0.98,
-      child: GestureDetector(
-        behavior: HitTestBehavior.opaque,
-        onTap: AppHaptics.select(onTap),
-        child: AnimatedContainer(
-          duration: _dur(context, const Duration(milliseconds: 180)),
-          width: double.infinity,
-          padding: padding,
-          alignment: Alignment.centerLeft,
-          decoration: BoxDecoration(
-            color: fill ?? AppTheme.surface,
-            borderRadius: BorderRadius.circular(14),
-            border: Border.all(color: border, width: strong ? 2 : 1.5),
+    final duration = _dur(context, const Duration(milliseconds: 180));
+    final radius = BorderRadius.circular(16);
+    return TweenAnimationBuilder<Color?>(
+      tween: ColorTween(end: border),
+      duration: duration,
+      builder: (_, edge, child) => PressDown(
+        enabled: onTap != null,
+        depth: 3,
+        pressedScale: 1,
+        radius: radius,
+        edge: edge ?? border,
+        onTap: tick ? AppHaptics.select(onTap) : onTap,
+        child: child!,
+      ),
+      child: AnimatedContainer(
+        duration: duration,
+        width: double.infinity,
+        constraints: BoxConstraints(minHeight: minHeight),
+        // A thicker outline takes its pixel from the padding, so nothing moves.
+        padding: strong ? padding - const EdgeInsets.all(1) : padding,
+        alignment: Alignment.centerLeft,
+        decoration: BoxDecoration(
+          color: fill ?? AppTheme.surface,
+          borderRadius: radius,
+          border: Border.all(color: border, width: strong ? 2 : 1),
+        ),
+        child: child,
+      ),
+    );
+  }
+}
+
+/// One answer to choose: a letter, the text, and after the check the verdict.
+class AnswerOption extends StatelessWidget {
+  const AnswerOption({
+    super.key,
+    required this.place,
+    required this.text,
+    required this.picked,
+    required this.right,
+    required this.checked,
+    required this.onTap,
+    this.minHeight = 50,
+    this.tick = true,
+  });
+
+  /// Its place in the list, shown as A, B, C.
+  final int place;
+  final String text;
+  final bool picked;
+
+  /// Whether this is the right answer; only shown once [checked].
+  final bool right;
+  final bool checked;
+  final VoidCallback onTap;
+  final double minHeight;
+  final bool tick;
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    final good = checked && right;
+    final bad = checked && picked && !right;
+    return Semantics(
+      button: true,
+      selected: picked,
+      child: AnimatedOpacity(
+        duration: _dur(context, const Duration(milliseconds: 180)),
+        opacity: checked && !good && !bad ? 0.55 : 1,
+        child: _TapCard(
+          border: good
+              ? AppTheme.positiveFill
+              : bad
+              ? AppTheme.danger
+              : picked
+              ? AppTheme.teal
+              : AppTheme.rule,
+          strong: picked || good,
+          fill: picked && !checked ? AppTheme.tealFaint : null,
+          minHeight: minHeight,
+          tick: tick,
+          onTap: checked ? null : onTap,
+          child: Row(
+            children: [
+              if (good || bad)
+                LesMark(right: good)
+              else
+                Container(
+                  width: 26,
+                  height: 26,
+                  alignment: Alignment.center,
+                  decoration: BoxDecoration(
+                    color: picked ? AppTheme.teal : AppTheme.paperSunken,
+                    shape: BoxShape.circle,
+                  ),
+                  child: Text(
+                    String.fromCharCode(65 + place),
+                    textScaler: TextScaler.noScaling,
+                    style: LesText.small.copyWith(
+                      fontWeight: FontWeight.w700,
+                      color: picked ? Colors.white : AppTheme.inkMuted,
+                    ),
+                  ),
+                ),
+              const SizedBox(width: 12),
+              Expanded(child: Text(text, style: LesText.option)),
+            ],
           ),
-          child: child,
         ),
       ),
     );
@@ -201,79 +271,23 @@ class _ChoiceViewState extends State<ChoiceView> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        _Question(eyebrow: s.kind, title: s.q),
+        _Question(title: s.q, gap: 14),
         for (final (place, i) in _order.indexed)
           Padding(
-            padding: const EdgeInsets.only(bottom: 10),
-            child: _option(place, i),
+            // The card's own edge is 3 of the 11 between two answers.
+            padding: const EdgeInsets.only(bottom: 8),
+            child: AnswerOption(
+              place: place,
+              text: s.options[i],
+              picked: _picked == i,
+              right: i == s.answer,
+              checked: widget.locked,
+              onTap: () => setState(() => _picked = i),
+            ),
           ),
         if (!widget.locked)
           _CheckButton(onPressed: _picked == null ? null : _check),
       ],
-    );
-  }
-
-  Widget _option(int place, int i) {
-    final picked = _picked == i;
-    final right = widget.locked && i == widget.step.answer;
-    final wrong = widget.locked && picked && !right;
-    final dim = widget.locked && !right && !wrong;
-    final border = right
-        ? AppTheme.positive
-        : wrong
-        ? AppTheme.destructive.withValues(alpha: 0.55)
-        : picked
-        ? AppTheme.teal
-        : AppTheme.rule;
-    return Semantics(
-      button: true,
-      selected: picked,
-      child: AnimatedOpacity(
-        duration: const Duration(milliseconds: 180),
-        opacity: dim ? 0.55 : 1,
-        child: _TapCard(
-          border: border,
-          strong: picked || right,
-          fill: picked && !widget.locked ? AppTheme.tealWash : null,
-          onTap: widget.locked ? null : () => setState(() => _picked = i),
-          child: Row(
-            children: [
-              if (right)
-                _Mark(icon: Icons.check_rounded, color: AppTheme.positive)
-              else if (wrong)
-                _Mark(icon: Icons.close_rounded, color: AppTheme.destructive)
-              else
-                Container(
-                  width: 24,
-                  height: 24,
-                  alignment: Alignment.center,
-                  decoration: BoxDecoration(
-                    color: picked ? AppTheme.teal : AppTheme.paperSunken,
-                    shape: BoxShape.circle,
-                  ),
-                  child: Text(
-                    String.fromCharCode(65 + place),
-                    style: AppTheme.caption.copyWith(
-                      fontSize: 12,
-                      fontWeight: FontWeight.w700,
-                      color: picked ? Colors.white : AppTheme.inkMuted,
-                    ),
-                  ),
-                ),
-              const SizedBox(width: 12),
-              Expanded(
-                child: Text(
-                  widget.step.options[i],
-                  style: AppTheme.bodyStrong.copyWith(
-                    fontSize: 16,
-                    height: 1.35,
-                  ),
-                ),
-              ),
-            ],
-          ),
-        ),
-      ),
     );
   }
 }
@@ -308,6 +322,7 @@ class _OrderViewState extends State<OrderView> {
   static const _circle = 26.0;
   static const _space = 12.0;
   static const _tail = 24.0;
+  static const _edge = 3.0;
 
   late final List<int> _pool = _shuffledIndices(
     widget.step.items.length,
@@ -329,13 +344,12 @@ class _OrderViewState extends State<OrderView> {
     widget.onChecked(ok);
   }
 
-  TextStyle get _style =>
-      AppTheme.bodyStrong.copyWith(fontSize: 15, height: 1.25);
+  TextStyle get _style => LesText.option.copyWith(height: 1.25);
 
   /// A checked answer on a small phone: the verdict panel takes half the
   /// screen, so the question itself steps back and the four cards stay in view.
   bool get _tight => widget.locked && MediaQuery.sizeOf(context).height < 740;
-  double get _gap => _tight ? 6 : 8;
+  double get _gap => _tight ? 5 : 7;
 
   /// One height for every card, so a card can travel without reflowing.
   double _cardHeight(BuildContext context, double width) {
@@ -352,13 +366,13 @@ class _OrderViewState extends State<OrderView> {
             maxWidth: math.max(
               40,
               // The card's border, padding, number and mark.
-              width - 4 - _side * 2 - _circle - _space - 8 - _tail,
+              width - 2 - _side * 2 - _circle - _space - _space - _tail,
             ),
           );
       tallest = math.max(tallest, painter.height);
       painter.dispose();
     }
-    return math.max(_tight ? 44 : 46, tallest + (_tight ? 10 : 18));
+    return math.max(_tight ? 44 : 51, tallest + (_tight ? 8 : 13.5));
   }
 
   @override
@@ -371,12 +385,10 @@ class _OrderViewState extends State<OrderView> {
       children: [
         if (!_tight)
           _Question(
-            eyebrow: 'Volgorde',
             title: widget.step.q,
             hint: widget.locked
                 ? null
                 : 'Tik aan wat eerst komt, dan wat volgt.',
-            compact: true,
           ),
         LayoutBuilder(
           builder: (context, box) {
@@ -387,7 +399,7 @@ class _OrderViewState extends State<OrderView> {
                 if (!_placed.contains(i)) i,
             ];
             return SizedBox(
-              height: n * (h + _gap) - _gap,
+              height: n * (h + _edge + _gap) - _gap,
               child: Stack(
                 clipBehavior: Clip.none,
                 children: [
@@ -398,8 +410,8 @@ class _OrderViewState extends State<OrderView> {
                       curve: _curve,
                       left: 0,
                       right: 0,
-                      top: rows.indexOf(item) * (h + _gap),
-                      height: h,
+                      top: rows.indexOf(item) * (h + _edge + _gap),
+                      height: h + _edge,
                       child: _card(item),
                     ),
                 ],
@@ -427,11 +439,9 @@ class _OrderViewState extends State<OrderView> {
       label: placed ? 'Plaats ${slot + 1}' : null,
       child: _TapCard(
         border: checked
-            ? (right
-                  ? AppTheme.positive
-                  : AppTheme.destructive.withValues(alpha: 0.55))
+            ? (right ? AppTheme.positiveFill : AppTheme.danger)
             : placed
-            ? AppTheme.inkFaint
+            ? AppTheme.ruleStrong
             : AppTheme.rule,
         padding: const EdgeInsets.symmetric(horizontal: _side),
         onTap: widget.locked ? null : () => _tap(item),
@@ -440,38 +450,36 @@ class _OrderViewState extends State<OrderView> {
             _number(placed ? slot : null),
             const SizedBox(width: _space),
             Expanded(child: Text(widget.step.items[item], style: _style)),
-            const SizedBox(width: 8),
-            SizedBox(
-              width: _tail,
-              child: !checked
-                  ? (placed
-                        ? Icon(
-                            Icons.undo_rounded,
-                            size: 18,
-                            color: AppTheme.inkFaint,
-                          )
-                        : null)
-                  : right
-                  ? _Mark(icon: Icons.check_rounded, color: AppTheme.positive)
-                  // Where this one belongs.
-                  : Container(
-                      height: _tail,
-                      alignment: Alignment.center,
-                      decoration: BoxDecoration(
-                        color: AppTheme.destructiveTint,
-                        shape: BoxShape.circle,
-                      ),
-                      child: Text(
-                        '${item + 1}',
-                        textScaler: TextScaler.noScaling,
-                        style: AppTheme.caption.copyWith(
-                          fontSize: 12,
-                          fontWeight: FontWeight.w700,
-                          color: AppTheme.destructive,
-                        ),
-                      ),
+            if (placed) ...[
+              const SizedBox(width: _space),
+              if (!checked)
+                LucideIcon(
+                  LucideIcons.undo2,
+                  size: 17,
+                  color: AppTheme.inkMuted,
+                )
+              else if (right)
+                const LesMark(right: true, size: _tail, icon: 14)
+              else
+                // Where this one belongs.
+                Container(
+                  width: _tail,
+                  height: _tail,
+                  alignment: Alignment.center,
+                  decoration: BoxDecoration(
+                    color: AppTheme.destructiveTint,
+                    shape: BoxShape.circle,
+                  ),
+                  child: Text(
+                    '${item + 1}',
+                    textScaler: TextScaler.noScaling,
+                    style: LesText.small.copyWith(
+                      fontWeight: FontWeight.w700,
+                      color: AppTheme.danger,
                     ),
-            ),
+                  ),
+                ),
+            ],
           ],
         ),
       ),
@@ -487,9 +495,9 @@ class _OrderViewState extends State<OrderView> {
     alignment: Alignment.center,
     decoration: BoxDecoration(
       shape: BoxShape.circle,
-      color: slot == null ? Colors.transparent : AppTheme.paperSunkenStrong,
+      color: slot == null ? Colors.transparent : AppTheme.rule,
       border: Border.all(
-        color: slot == null ? AppTheme.ruleStrong : AppTheme.paperSunkenStrong,
+        color: slot == null ? AppTheme.ruleStrong : AppTheme.rule,
         width: 1.5,
       ),
     ),
@@ -498,10 +506,9 @@ class _OrderViewState extends State<OrderView> {
         : Text(
             '${slot + 1}',
             textScaler: TextScaler.noScaling,
-            style: AppTheme.bodyStrong.copyWith(
-              fontSize: 13,
+            style: LesText.small.copyWith(
               fontWeight: FontWeight.w700,
-              color: AppTheme.inkMuted,
+              color: AppTheme.ink,
             ),
           ),
   );
@@ -556,26 +563,16 @@ class _MatchViewState extends State<MatchView> with TickerProviderStateMixin {
     super.dispose();
   }
 
-  static const _lightPairs = [
+  static const _pairs = [
     Color(0xFF0D9488),
     Color(0xFF6D6FD1),
     Color(0xFFC27A1A),
     Color(0xFFB45C87),
     Color(0xFF4B84C4),
   ];
-  static const _darkPairs = [
-    Color(0xFF2DD4BF),
-    Color(0xFFA5A7F3),
-    Color(0xFFE8B563),
-    Color(0xFFE29BBE),
-    Color(0xFF8DB9EA),
-  ];
 
   /// A pair keeps the colour of its left card.
-  Color _pairColor(int left) {
-    final dark = AppTheme.isDark;
-    return (dark ? _darkPairs : _lightPairs)[left % _lightPairs.length];
-  }
+  Color _pairColor(int left) => _pairs[left % _pairs.length];
 
   int? _leftOf(int right) {
     for (final e in _links.entries) {
@@ -645,7 +642,6 @@ class _MatchViewState extends State<MatchView> with TickerProviderStateMixin {
   }
 
   List<_Line> _lines() {
-    final wrongColor = AppTheme.destructive.withValues(alpha: 0.45);
     return [
       for (final e in _links.entries)
         _Line(
@@ -655,8 +651,8 @@ class _MatchViewState extends State<MatchView> with TickerProviderStateMixin {
           color: !widget.locked
               ? _pairColor(e.key)
               : _linkRight(e.key)
-              ? AppTheme.positive
-              : wrongColor,
+              ? AppTheme.positiveFill
+              : AppTheme.lightDestructive,
         ),
       if (widget.locked)
         for (final e in _links.entries)
@@ -665,7 +661,7 @@ class _MatchViewState extends State<MatchView> with TickerProviderStateMixin {
               from: _leftKeys[e.key],
               to: _rightKeys[e.key],
               progress: _answers,
-              color: AppTheme.positive,
+              color: AppTheme.positiveFill,
               dashed: true,
             ),
     ];
@@ -679,7 +675,6 @@ class _MatchViewState extends State<MatchView> with TickerProviderStateMixin {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         _Question(
-          eyebrow: 'Koppelen',
           title: 'Wat hoort bij elkaar?',
           hint: widget.locked
               ? null
@@ -706,7 +701,7 @@ class _MatchViewState extends State<MatchView> with TickerProviderStateMixin {
                     ],
                   ),
                 ),
-                const SizedBox(width: 52),
+                const SizedBox(width: 50),
                 Expanded(
                   child: Column(
                     children: [
@@ -734,10 +729,7 @@ class _MatchViewState extends State<MatchView> with TickerProviderStateMixin {
           ],
         ),
         if (!widget.locked)
-          Padding(
-            padding: const EdgeInsets.only(top: 8),
-            child: _CheckButton(onPressed: _links.length == _n ? _check : null),
-          ),
+          _CheckButton(onPressed: _links.length == _n ? _check : null),
       ],
     );
   }
@@ -755,35 +747,28 @@ class _MatchViewState extends State<MatchView> with TickerProviderStateMixin {
       border = !widget.locked
           ? _pairColor(link)
           : _linkRight(link)
-          ? AppTheme.positive
-          : AppTheme.destructive.withValues(alpha: 0.45);
+          ? AppTheme.positiveFill
+          : AppTheme.danger;
     } else {
-      border = selected ? AppTheme.teal : AppTheme.ruleStrong;
+      border = selected ? AppTheme.teal : AppTheme.rule;
     }
     return Padding(
-      padding: EdgeInsets.only(bottom: last ? 0 : 14),
+      padding: EdgeInsets.only(bottom: last ? 0 : 7),
       child: Semantics(
         button: true,
         selected: selected || link != null,
-        child: ConstrainedBox(
+        child: KeyedSubtree(
           key: key,
-          constraints: const BoxConstraints(minHeight: 64),
           child: _TapCard(
             border: border,
             strong: selected || link != null,
-            fill: selected
-                ? AppTheme.tealWash
-                : link != null && !widget.locked
-                ? Color.alphaBlend(
-                    _pairColor(link).withValues(alpha: 0.08),
-                    AppTheme.surface,
-                  )
-                : null,
-            padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 13),
+            fill: selected ? AppTheme.tealFaint : null,
+            minHeight: 61,
+            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
             onTap: widget.locked ? null : onTap,
             child: Text(
               text,
-              style: AppTheme.bodyStrong.copyWith(fontSize: 15, height: 1.3),
+              style: LesText.option.copyWith(fontSize: 14.5, height: 1.3),
             ),
           ),
         ),
@@ -822,7 +807,8 @@ class _LinkPainter extends CustomPainter {
     final box = key.currentContext?.findRenderObject();
     if (origin is! RenderBox || box is! RenderBox || !box.hasSize) return null;
     return box.localToGlobal(
-      Offset(right ? box.size.width : 0, box.size.height / 2),
+      // The middle of the face, without the 3 px edge under it.
+      Offset(right ? box.size.width : 0, (box.size.height - 3) / 2),
       ancestor: origin,
     );
   }
@@ -853,7 +839,8 @@ class _LinkPainter extends CustomPainter {
           canvas.drawPath(m.extractPath(0, end), stroke);
         }
       }
-      final dot = Paint()..color = line.color.withValues(alpha: 1);
+      if (line.dashed) continue;
+      final dot = Paint()..color = line.color;
       canvas.drawCircle(a, 5, dot);
       if (t == 1) canvas.drawCircle(b, 5, dot);
     }

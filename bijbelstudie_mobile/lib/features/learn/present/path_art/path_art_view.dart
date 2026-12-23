@@ -40,11 +40,60 @@ mixin _CalmClock<T extends StatefulWidget>
   }
 }
 
+/// One drawing by [name] (a key of `artPainters`), anywhere outside the path.
+class ArtPicture extends StatelessWidget {
+  const ArtPicture(
+    this.name, {
+    super.key,
+    this.size = artSize,
+    this.ground = true,
+    this.still = false,
+    this.awake = true,
+    this.mirrored = false,
+  });
+
+  final String name;
+  final double size;
+
+  /// The soft patch below the drawing.
+  final bool ground;
+
+  /// One frame, for a small mark in a row of text.
+  final bool still;
+
+  /// Off: grey and still, for what is yet to come.
+  final bool awake;
+  final bool mirrored;
+
+  @override
+  Widget build(BuildContext context) => PathArtView(
+    size: size,
+    ground: ground,
+    still: still,
+    art: PlacedArt(
+      name: name,
+      rect: Rect.zero,
+      lesson: '',
+      mirrored: mirrored,
+      awake: awake,
+    ),
+  );
+}
+
 /// One drawing beside the path. It only moves while it is on screen.
 class PathArtView extends StatefulWidget {
-  const PathArtView({super.key, required this.art});
+  const PathArtView({
+    super.key,
+    required this.art,
+    this.size = artSize,
+    this.ground = true,
+    this.still = false,
+  });
 
   final PlacedArt art;
+  final double size;
+  final bool ground;
+  final bool still;
 
   @override
   State<PathArtView> createState() => _PathArtViewState();
@@ -82,6 +131,7 @@ class _PathArtViewState extends State<PathArtView>
     if (!mounted) return;
     run(
       widget.art.awake &&
+          !widget.still &&
           !MediaQuery.disableAnimationsOf(context) &&
           _onScreen(),
     );
@@ -99,12 +149,12 @@ class _PathArtViewState extends State<PathArtView>
     AppTheme.dependOn(context);
     final art = widget.art;
     Widget picture = CustomPaint(
-      size: const Size.square(artSize),
+      size: Size.square(widget.size),
       painter: _ArtPainter(
         name: art.name,
         time: time,
         mirrored: art.mirrored,
-        ground: AppTheme.rule,
+        ground: widget.ground ? AppTheme.rule : null,
       ),
     );
     if (!art.awake) {
@@ -138,7 +188,7 @@ class _ArtPainter extends CustomPainter {
   final String name;
   final ValueNotifier<double> time;
   final bool mirrored;
-  final Color ground;
+  final Color? ground;
 
   @override
   void paint(Canvas canvas, Size size) {
@@ -148,7 +198,8 @@ class _ArtPainter extends CustomPainter {
         ..translate(200, 0)
         ..scale(-1, 1);
     }
-    paintArtGround(canvas, ground);
+    final ground = this.ground;
+    if (ground != null) paintArtGround(canvas, ground);
     artPainters[name]?.call(canvas, time.value);
   }
 

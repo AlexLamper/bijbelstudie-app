@@ -184,7 +184,7 @@ class _FactList extends StatelessWidget {
 }
 
 /// One stretch of the book's outline. The section the reader is in carries the
-/// brand tint, so "waar je bent" is answered by looking rather than by reading.
+/// green outline, so "waar je bent" is answered by looking rather than by reading.
 class _SectionRow extends StatelessWidget {
   const _SectionRow({
     required this.section,
@@ -201,7 +201,7 @@ class _SectionRow extends StatelessWidget {
     AppTheme.dependOn(context);
     final text = summary ?? (current ? section.summary : null);
     return AppCard(
-      color: current ? AppTheme.tealTint : null,
+      // The section the reader is in stands out by its outline alone.
       borderColor: current ? AppTheme.teal : null,
       padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
       child: Column(
@@ -224,7 +224,7 @@ class _SectionRow extends StatelessWidget {
                 child: Text(
                   section.title,
                   style: current
-                      ? AppTheme.bodyStrong.copyWith(color: AppTheme.tealStrong)
+                      ? AppTheme.bodyStrong
                       : AppTheme.bodyMuted,
                 ),
               ),

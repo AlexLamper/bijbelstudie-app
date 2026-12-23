@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/lucide_icon.dart';
+import '../../bible/present/reader_kit.dart';
 import '../domain/music_models.dart';
 
 /// The glyphs the music surfaces draw, on Lucide's 24x24 frame so they render
@@ -37,71 +38,31 @@ Color musicTileFill(MusicCategory category) =>
 Color musicTileInk(MusicCategory category) =>
     category == MusicCategory.lofi ? AppTheme.teal : AppTheme.inkSoft;
 
-/// The small outlined "PRO" capsule in both sheet headers.
+/// The green "PRO" tag in both sheet headers.
 class MusicProBadge extends StatelessWidget {
   const MusicProBadge({super.key});
 
   @override
-  Widget build(BuildContext context) {
-    AppTheme.dependOn(context);
-    return Container(
-      height: 18,
-      padding: const EdgeInsets.symmetric(horizontal: 6),
-      alignment: Alignment.center,
-      decoration: BoxDecoration(
-        border: Border.all(color: AppTheme.ruleStrong),
-        borderRadius: BorderRadius.circular(AppTheme.radiusPill),
-      ),
-      child: Text(
-        'PRO',
-        style: TextStyle(
-          fontFamily: AppTheme.sansFontName,
-          fontSize: 9.5,
-          fontWeight: FontWeight.w700,
-          letterSpacing: 0.4,
-          height: 1,
-          color: AppTheme.tealStrong,
-        ),
-      ),
-    );
-  }
+  Widget build(BuildContext context) => const ReaderTag('PRO', pro: true);
 }
 
-/// The 36x4 handle at the top of both sheets.
-class MusicSheetGrabber extends StatelessWidget {
-  const MusicSheetGrabber({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    AppTheme.dependOn(context);
-    return Padding(
-      padding: const EdgeInsets.only(top: 8),
-      child: Center(
-        child: Container(
-          width: 36,
-          height: 4,
-          decoration: BoxDecoration(
-            color: AppTheme.rule,
-            borderRadius: BorderRadius.circular(2),
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-/// Opens one of the music sheets the same way: white, 22 top radius, a light
-/// ink scrim.
+/// Opens one of the music sheets the same way: over the tab bar, in the look
+/// of every other sheet.
 Future<T?> showMusicSheet<T>(BuildContext context, WidgetBuilder builder) {
+  final still = MediaQuery.maybeDisableAnimationsOf(context) ?? false;
   return showModalBottomSheet<T>(
     context: context,
     useRootNavigator: true,
     isScrollControlled: true,
-    backgroundColor: AppTheme.paperRaised,
-    barrierColor: const Color(0x47111827),
-    elevation: 12,
+    backgroundColor: AppTheme.surface,
+    barrierColor: const Color(0x80000000),
+    clipBehavior: Clip.antiAlias,
+    sheetAnimationStyle: AnimationStyle(
+      duration: still ? Duration.zero : const Duration(milliseconds: 280),
+      curve: const Cubic(.32, .72, 0, 1),
+    ),
     shape: const RoundedRectangleBorder(
-      borderRadius: BorderRadius.vertical(top: Radius.circular(22)),
+      borderRadius: BorderRadius.vertical(top: Radius.circular(AppTheme.radiusSheet)),
     ),
     builder: builder,
   );

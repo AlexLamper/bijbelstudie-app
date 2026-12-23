@@ -37,7 +37,7 @@ class DailyGoalSettingsSection extends ConsumerWidget {
                 p.reached
                     ? 'Vandaag gehaald: ${p.minutes} minuten.'
                     : 'Vandaag ${p.minutesRead} van ${p.minutes} minuten gelezen.',
-                style: AppTheme.bodyMuted,
+                style: AppTheme.meta,
               ),
             ),
             const Padding(

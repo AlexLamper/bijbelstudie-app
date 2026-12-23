@@ -2,12 +2,13 @@ import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 
 import '../../../core/sound/app_sound.dart';
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/lucide_icon.dart';
 import '../../feedback/present/question_report.dart';
 import 'learn_ui.dart';
+import 'streak_flame.dart';
 import '../../../core/ui/haptics.dart';
 
 /// How an answer lands, the same in the interactive lessons, the practice
@@ -106,27 +107,16 @@ class AnswerPanel extends StatelessWidget {
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     final still = MediaQuery.disableAnimationsOf(context);
-    final colour = correct ? AppTheme.positive : AppTheme.destructive;
-    // The app's red is made for a light ground; as text on the dark tint it
-    // needs lifting to stay readable.
-    final dark = AppTheme.paper.computeLuminance() < 0.3;
-    final ink = dark && !correct
-        ? Color.lerp(colour, Colors.white, 0.55)!
-        : colour;
     final words = correct ? _praise : _comfort;
     final explanation = this.explanation?.trim() ?? '';
-    final body = AppTheme.bodyLead.copyWith(
-      fontSize: 15,
-      height: 1.45,
-      color: AppTheme.ink,
-    );
 
     final panel = Container(
       width: double.infinity,
       decoration: BoxDecoration(
-        // A wrong answer stays on the app's own white: a red ground is harsh
-        // and sits badly on the grey behind it. The mark says enough.
-        color: correct ? AppTheme.positiveTint : AppTheme.surface,
+        // A wrong answer stays on the app's own white: the mark says enough.
+        color: correct
+            ? Color.alphaBlend(AppTheme.positiveTint, AppTheme.surface)
+            : AppTheme.surface,
         borderRadius: const BorderRadius.vertical(top: Radius.circular(22)),
         boxShadow: const [
           BoxShadow(
@@ -139,7 +129,7 @@ class AnswerPanel extends StatelessWidget {
       // The tint runs on under the home indicator; the button stays above it.
       padding: EdgeInsets.fromLTRB(
         20,
-        18,
+        16,
         20,
         16 + MediaQuery.paddingOf(context).bottom,
       ),
@@ -149,20 +139,29 @@ class AnswerPanel extends StatelessWidget {
         children: [
           Row(
             children: [
-              _VerdictMark(correct: correct, colour: colour),
+              _VerdictMark(
+                correct: correct,
+                colour: correct
+                    ? AppTheme.positiveFill
+                    : AppTheme.lightDestructive,
+              ),
               const SizedBox(width: 12),
               Expanded(
                 child: Text(
                   words[seed.abs() % words.length],
-                  style: AppTheme.screenTitle.copyWith(
-                    fontSize: 21,
-                    height: 1.2,
-                    color: ink,
+                  style: AppTheme.h1.copyWith(
+                    fontSize: 20,
+                    height: 1.25,
+                    color: correct ? AppTheme.positiveInk : AppTheme.danger,
                   ),
                 ),
               ),
               if (correct && combo >= answerComboFrom) _Combo(combo),
-              if (report != null) QuestionFlagButton(report: report!),
+              if (report != null)
+                Transform.translate(
+                  offset: const Offset(8, 0),
+                  child: QuestionFlagButton(report: report!),
+                ),
             ],
           ),
           // A long explanation scrolls here, so the button never leaves the
@@ -176,46 +175,42 @@ class AnswerPanel extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   if (!correct && rightAnswer != null) ...[
-                    const SizedBox(height: 12),
+                    const SizedBox(height: 10),
                     Text(
                       'Goede antwoord',
-                      style: AppTheme.caption.copyWith(
-                        color: AppTheme.inkMuted,
+                      style: AppTheme.small.copyWith(
                         fontWeight: FontWeight.w700,
                       ),
                     ),
-                    const SizedBox(height: 2),
+                    const SizedBox(height: 1),
                     Text(
                       rightAnswer!,
-                      style: AppTheme.bodyStrong.copyWith(
-                        fontSize: 16,
-                        height: 1.35,
-                      ),
+                      style: AppTheme.h3.copyWith(fontSize: 15),
                     ),
                   ],
                   if (explanation.isNotEmpty) ...[
-                    const SizedBox(height: 10),
-                    Text(explanation, style: body),
+                    const SizedBox(height: 8),
+                    Text(
+                      explanation,
+                      style: AppTheme.body.copyWith(
+                        fontSize: 15,
+                        height: 1.5,
+                        color: AppTheme.ink,
+                      ),
+                    ),
                   ],
                   if (link != null) ...[const SizedBox(height: 10), link!],
                   if (note != null) ...[
-                    const SizedBox(height: 10),
+                    const SizedBox(height: 8),
                     Row(
                       children: [
-                        Icon(
-                          Icons.replay_rounded,
-                          size: 16,
+                        LucideIcon(
+                          LucideIcons.rotateCcw,
+                          size: 15,
                           color: AppTheme.inkMuted,
                         ),
                         const SizedBox(width: 6),
-                        Expanded(
-                          child: Text(
-                            note!,
-                            style: AppTheme.caption.copyWith(
-                              color: AppTheme.inkMuted,
-                            ),
-                          ),
-                        ),
+                        Expanded(child: Text(note!, style: AppTheme.small)),
                       ],
                     ),
                   ],
@@ -223,7 +218,7 @@ class AnswerPanel extends StatelessWidget {
               ),
             ),
           ),
-          const SizedBox(height: 16),
+          const SizedBox(height: 14),
           LearnButton(
             label: buttonLabel,
             trailing: Icons.arrow_forward_rounded,
@@ -240,7 +235,7 @@ class AnswerPanel extends StatelessWidget {
           : TweenAnimationBuilder<double>(
               tween: Tween(begin: 0, end: 1),
               duration: const Duration(milliseconds: 320),
-              curve: Curves.easeOutCubic,
+              curve: const Cubic(.33, 1, .68, 1),
               // Not clipped: the shadow falls on the question above it.
               builder: (_, t, child) => Align(
                 alignment: Alignment.topCenter,
@@ -269,21 +264,27 @@ class _VerdictMark extends StatelessWidget {
           : const Duration(milliseconds: 720),
       builder: (_, t, child) => CustomPaint(
         painter: correct
-            ? _Sparks(t, [AppTheme.positive, AppTheme.teal, AppTheme.flame])
+            ? _Sparks(t, const [
+                AppTheme.lightPositive,
+                AppTheme.lightTeal,
+                AppTheme.lightFlame,
+              ])
             : null,
         child: Transform.scale(
-          scale: Curves.elasticOut.transform(t).clamp(0.0, 1.3),
+          scale: const LearnSpring().transform(t),
           child: child,
         ),
       ),
       child: Container(
-        width: 42,
-        height: 42,
+        width: 38,
+        height: 38,
+        alignment: Alignment.center,
         decoration: BoxDecoration(color: colour, shape: BoxShape.circle),
-        child: Icon(
-          correct ? Icons.check_rounded : Icons.close_rounded,
-          size: 27,
+        child: LucideIcon(
+          correct ? LucideIcons.check : LucideIcons.x,
+          size: 23,
           color: Colors.white,
+          strokeWidth: 3,
         ),
       ),
     );
@@ -329,10 +330,11 @@ class _Combo extends StatelessWidget {
       duration: MediaQuery.disableAnimationsOf(context)
           ? Duration.zero
           : const Duration(milliseconds: 900),
-      curve: const Interval(0.25, 1, curve: Curves.elasticOut),
+      // .225 s after the mark.
+      curve: const Interval(0.25, 1, curve: LearnSpring()),
       builder: (_, t, child) => Transform.scale(scale: t, child: child),
       child: Container(
-        padding: const EdgeInsets.fromLTRB(8, 6, 12, 6),
+        padding: const EdgeInsets.fromLTRB(7, 5, 11, 5),
         decoration: BoxDecoration(
           color: AppTheme.surface,
           borderRadius: BorderRadius.circular(99),
@@ -340,11 +342,15 @@ class _Combo extends StatelessWidget {
         child: Row(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Icon(Icons.local_fire_department, size: 18, color: AppTheme.flame),
+            const StreakFlame(size: 19),
             const SizedBox(width: 4),
             Text(
               '$count op rij',
-              style: AppTheme.bodyStrong.copyWith(fontWeight: FontWeight.w700),
+              style: AppTheme.body.copyWith(
+                fontSize: 14,
+                fontWeight: FontWeight.w700,
+                color: AppTheme.ink,
+              ),
             ),
           ],
         ),

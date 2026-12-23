@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/lucide_icon.dart';
 import '../../leerpad/data/leerpad_data.dart';
 import '../../leerpad/data/leerpad_index.g.dart';
 import '../../leerpad/domain/leerpad_models.dart';
@@ -9,8 +10,8 @@ import '../../leerpad/present/leerpad_widgets.dart' show leerpadIcon;
 import '../data/learn_models.dart';
 import 'learn_ui.dart';
 import 'path_art/art_for.dart';
-import 'path_art/art_layout.dart';
 import 'path_art/path_art_view.dart';
+import 'path_view.dart' show nodeButtonLabel;
 
 /// Opens the guide of the lesson the path stands at: where in the book it is,
 /// what to know beforehand and what it goes through.
@@ -19,10 +20,7 @@ Future<void> showLessonGuide(
   required LearnState state,
   required VoidCallback onStart,
 }) => Navigator.of(context, rootNavigator: true).push<void>(
-  MaterialPageRoute(
-    fullscreenDialog: true,
-    builder: (_) => LessonGuideScreen(state: state, onStart: onStart),
-  ),
+  learnLayer((_) => LessonGuideScreen(state: state, onStart: onStart)),
 );
 
 class LessonGuideScreen extends ConsumerWidget {
@@ -56,116 +54,94 @@ class LessonGuideScreen extends ConsumerWidget {
     final journey = lesson?.steps.whereType<JourneyStep>().firstOrNull;
     final outline = _outline(course, day);
 
-    return Scaffold(
-      backgroundColor: AppTheme.paper,
-      body: SafeArea(
-        child: Column(
-          children: [
-            Align(
-              alignment: Alignment.centerLeft,
-              child: IconButton(
-                tooltip: 'Sluiten',
-                padding: const EdgeInsets.all(14),
-                icon: Icon(Icons.close, size: 26, color: AppTheme.inkMuted),
-                onPressed: () => Navigator.of(context).pop(),
-              ),
+    final startable =
+        current != null && !(current.kind == 'chest' && current.done);
+    return LearnLayer(
+      foot: [
+        if (startable)
+          LearnButton(
+            label: nodeButtonLabel(current),
+            leadingWidget: current.kind == 'chest' ? null : const LearnPlay(),
+            onPressed: () {
+              Navigator.of(context).pop();
+              onStart();
+            },
+          ),
+      ],
+      child: ListView(
+        padding: const EdgeInsets.fromLTRB(20, 0, 20, 20),
+        children: [
+          Center(child: ArtPicture(art, size: 132)),
+          const SizedBox(height: 10),
+          LearnEyebrow(state.topEyebrow, center: true),
+          const SizedBox(height: 2),
+          Semantics(
+            header: true,
+            child: Text(
+              state.topTitle,
+              textAlign: TextAlign.center,
+              style: AppTheme.h1,
             ),
-            Expanded(
-              child: ListView(
-                padding: const EdgeInsets.fromLTRB(20, 0, 20, 24),
-                children: [
-                  Center(
-                    child: SizedBox.square(
-                      dimension: 168,
-                      child: FittedBox(
-                        child: PathArtView(
-                          art: PlacedArt(
-                            name: art,
-                            rect: Rect.zero,
-                            lesson: 'guide',
-                            mirrored: false,
-                            awake: true,
-                          ),
-                        ),
-                      ),
-                    ),
-                  ),
-                  const SizedBox(height: 12),
-                  LearnEyebrow(state.topEyebrow, center: true),
-                  const SizedBox(height: 4),
-                  Text(
-                    state.topTitle,
-                    textAlign: TextAlign.center,
-                    style: AppTheme.screenTitle.copyWith(
-                      fontSize: 24,
-                      height: 1.2,
-                    ),
-                  ),
-                  const SizedBox(height: 20),
-                  Divider(height: 1, thickness: 2, color: AppTheme.rule),
-                  if (outline != null) ...[
-                    const _Heading('Waar je bent in het boek'),
-                    _Outline(parts: outline.$1, current: outline.$2),
-                  ],
-                  if (journey != null) ...[
-                    const _Heading('Dit ga je leren'),
-                    for (final (i, scene) in journey.scenes.indexed)
-                      _Line(
-                        leading: Text(
-                          '${i + 1}',
-                          style: AppTheme.bodyStrong.copyWith(
-                            fontWeight: FontWeight.w700,
-                            color: AppTheme.inkMuted,
-                          ),
-                        ),
-                        title: scene.title,
-                        text: scene.ref,
-                      ),
-                  ],
-                  if (facts != null && facts.facts.isNotEmpty) ...[
-                    const _Heading('Goed om te weten'),
-                    for (final fact in facts.facts)
-                      _Line(
-                        leading: Icon(
-                          leerpadIcon(fact.icon),
-                          size: 18,
-                          color: AppTheme.inkMuted,
-                        ),
-                        title: fact.label,
-                        text: fact.value,
-                      ),
-                  ],
-                  if (lesson == null) ...[
-                    const _Heading('Waar je bent'),
-                    _Line(
-                      leading: Icon(
-                        Icons.menu_book_outlined,
-                        size: 18,
+          ),
+          if (outline != null) ...[
+            const _Heading('Waar je bent in het boek'),
+            _Outline(parts: outline.$1, current: outline.$2),
+          ],
+          if (journey != null) ...[
+            const _Heading('Dit ga je leren'),
+            LearnRows([
+              for (final (i, scene) in journey.scenes.indexed)
+                LearnRow(
+                  padding: 10,
+                  leading: SizedBox(
+                    width: 20,
+                    child: Text(
+                      '${i + 1}',
+                      textAlign: TextAlign.center,
+                      style: AppTheme.body.copyWith(
+                        fontWeight: FontWeight.w700,
                         color: AppTheme.inkMuted,
                       ),
-                      title: study.title,
-                      text:
-                          '${state.lessonsDone} van ${study.lessonCount} lessen klaar',
                     ),
-                  ],
-                ],
-              ),
-            ),
-            if (current != null && !(current.kind == 'chest' && current.done))
-              Padding(
-                padding: const EdgeInsets.fromLTRB(20, 8, 20, 12),
-                child: LearnButton(
-                  label: current.button,
-                  raised: true,
-                  leading: Icons.play_arrow_rounded,
-                  onPressed: () {
-                    Navigator.of(context).pop();
-                    onStart();
-                  },
+                  ),
+                  title: scene.title,
+                  text: scene.ref,
                 ),
-              ),
+            ]),
           ],
-        ),
+          if (facts != null && facts.facts.isNotEmpty) ...[
+            const _Heading('Goed om te weten'),
+            LearnRows([
+              for (final fact in facts.facts)
+                LearnRow(
+                  padding: 10,
+                  leading: LucideIcon(
+                    leerpadIcon(fact.icon),
+                    size: 19,
+                    color: AppTheme.inkMuted,
+                  ),
+                  title: fact.label,
+                  text: fact.value,
+                ),
+            ]),
+          ],
+          if (lesson == null) ...[
+            const _Heading('Waar je bent'),
+            LearnRows([
+              LearnRow(
+                padding: 10,
+                leading: LucideIcon(
+                  LucideIcons.bookOpen,
+                  size: 19,
+                  color: AppTheme.inkMuted,
+                ),
+                title: study.title,
+                text:
+                    '${state.lessonsDone} van ${study.lessonCount} lessen klaar',
+              ),
+            ]),
+          ],
+        ],
       ),
     );
   }
@@ -199,57 +175,13 @@ class _Heading extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Padding(
-    padding: const EdgeInsets.only(top: 22, bottom: 10),
-    child: Text(
-      text,
-      style: AppTheme.bodyStrong.copyWith(
-        fontSize: 18,
-        fontWeight: FontWeight.w700,
-      ),
-    ),
+    padding: const EdgeInsets.only(top: 20, bottom: 10),
+    child: Text(text, style: AppTheme.h3),
   );
 }
 
-class _Line extends StatelessWidget {
-  const _Line({required this.leading, required this.title, required this.text});
-
-  final Widget leading;
-  final String title;
-  final String text;
-
-  @override
-  Widget build(BuildContext context) => Padding(
-    padding: const EdgeInsets.only(bottom: 8),
-    child: LearnCard(
-      padding: const EdgeInsets.fromLTRB(12, 11, 14, 11),
-      child: Row(
-        children: [
-          SizedBox(width: 26, child: Center(child: leading)),
-          const SizedBox(width: 10),
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(title, style: AppTheme.bodyStrong.copyWith(fontSize: 15)),
-                const SizedBox(height: 1),
-                Text(
-                  text,
-                  style: AppTheme.caption.copyWith(
-                    fontSize: 13,
-                    height: 1.35,
-                    color: AppTheme.inkMuted,
-                  ),
-                ),
-              ],
-            ),
-          ),
-        ],
-      ),
-    ),
-  );
-}
-
-/// The book's parts under each other on one line; the reader's own is filled.
+/// The book's parts under each other on one line, numbered; what lies behind
+/// the reader is checked, their own part is green.
 class _Outline extends StatelessWidget {
   const _Outline({required this.parts, required this.current});
 
@@ -258,92 +190,103 @@ class _Outline extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Column(
-      children: [
-        for (final (i, part) in parts.indexed)
-          IntrinsicHeight(
-            child: Row(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                SizedBox(
-                  width: 26,
-                  child: Column(
-                    children: [
-                      Container(
-                        width: i == current ? 18 : 12,
-                        height: i == current ? 18 : 12,
-                        margin: EdgeInsets.only(
-                          top: i == current ? 2 : 5,
-                          bottom: 3,
-                        ),
-                        alignment: Alignment.center,
-                        decoration: BoxDecoration(
-                          shape: BoxShape.circle,
-                          color: i <= current
-                              ? AppTheme.teal
-                              : AppTheme.ruleStrong,
-                        ),
-                        child: i < current
-                            ? const Icon(
-                                Icons.check,
-                                size: 9,
-                                color: Colors.white,
-                              )
-                            : null,
-                      ),
-                      if (i < parts.length - 1)
-                        Expanded(
-                          child: Container(
-                            width: 2,
-                            color: i < current
-                                ? AppTheme.teal
-                                : AppTheme.ruleStrong,
-                          ),
-                        ),
-                    ],
-                  ),
-                ),
-                const SizedBox(width: 10),
-                Expanded(
-                  child: Padding(
-                    padding: const EdgeInsets.only(bottom: 14),
+    AppTheme.dependOn(context);
+    return LearnCard(
+      padding: const EdgeInsets.fromLTRB(16, 14, 16, 2),
+      child: Column(
+        children: [
+          for (final (i, part) in parts.indexed)
+            IntrinsicHeight(
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  SizedBox(
+                    width: 20,
                     child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text(
-                          part.title,
-                          style: AppTheme.bodyStrong.copyWith(
-                            fontSize: 15,
-                            color: i == current
-                                ? AppTheme.tealStrong
-                                : AppTheme.ink,
+                        Container(
+                          width: 20,
+                          height: 20,
+                          margin: const EdgeInsets.symmetric(vertical: 1),
+                          alignment: Alignment.center,
+                          decoration: BoxDecoration(
+                            shape: BoxShape.circle,
+                            color: i <= current
+                                ? AppTheme.lightTeal
+                                : AppTheme.rule,
                           ),
+                          child: i < current
+                              ? const LucideIcon(
+                                  LucideIcons.check,
+                                  size: 11,
+                                  color: Colors.white,
+                                  strokeWidth: 4,
+                                )
+                              : Text(
+                                  '${i + 1}',
+                                  textScaler: TextScaler.noScaling,
+                                  style: AppTheme.small.copyWith(
+                                    fontSize: 11,
+                                    height: 1,
+                                    fontWeight: FontWeight.w700,
+                                    color: i == current
+                                        ? Colors.white
+                                        : AppTheme.inkMuted,
+                                  ),
+                                ),
                         ),
-                        Text(
-                          part.range.contains('-')
-                              ? 'Hoofdstuk ${part.range.replaceFirst('-', ' tot en met ')}'
-                              : 'Hoofdstuk ${part.range}',
-                          style: AppTheme.caption.copyWith(
-                            fontSize: 13,
-                            color: AppTheme.inkMuted,
-                          ),
-                        ),
-                        if (i == current && part.desc.isNotEmpty)
-                          Padding(
-                            padding: const EdgeInsets.only(top: 3),
-                            child: Text(
-                              part.desc,
-                              style: AppTheme.bodyMuted.copyWith(fontSize: 14),
+                        if (i < parts.length - 1)
+                          Expanded(
+                            child: Container(
+                              width: 2,
+                              color: i < current
+                                  ? AppTheme.lightTeal
+                                  : AppTheme.ruleStrong,
                             ),
                           ),
                       ],
                     ),
                   ),
-                ),
-              ],
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Padding(
+                      padding: const EdgeInsets.only(bottom: 12),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            part.title,
+                            style: AppTheme.body.copyWith(
+                              fontWeight: FontWeight.w600,
+                              color: i == current
+                                  ? AppTheme.tealStrong
+                                  : AppTheme.ink,
+                            ),
+                          ),
+                          Text(
+                            part.range.contains('-')
+                                ? 'Hoofdstuk ${part.range.replaceFirst('-', ' tot en met ')}'
+                                : 'Hoofdstuk ${part.range}',
+                            style: AppTheme.meta,
+                          ),
+                          if (i == current && part.desc.isNotEmpty) ...[
+                            const SizedBox(height: 2),
+                            Text(
+                              part.desc,
+                              style: AppTheme.meta.copyWith(
+                                color: AppTheme.inkSoft,
+                              ),
+                            ),
+                          ],
+                        ],
+                      ),
+                    ),
+                  ),
+                ],
+              ),
             ),
-          ),
-      ],
+        ],
+      ),
     );
   }
 }

@@ -1,12 +1,14 @@
 import 'package:flutter/material.dart';
 
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/lucide_icon.dart';
 import '../../../core/ui/pressable.dart';
 import '../../feedback/present/question_report.dart';
 import '../../learn/present/answer_feedback.dart';
 import '../../learn/present/learn_ui.dart';
 import '../domain/leerpad_models.dart';
 import 'leerpad_map.dart';
+import 'leerpad_questions.dart';
 import 'leerpad_widgets.dart';
 
 /// The chapter as a walk. The map on top travels along; below it the scene
@@ -110,24 +112,18 @@ class _JourneyViewState extends State<JourneyView> {
             onTap: _waiting || sceneDone ? null : AppHaptics.tap(_advance),
             child: ListView(
               controller: _scroll,
-              padding: const EdgeInsets.fromLTRB(20, 4, 20, 20),
+              padding: const EdgeInsets.fromLTRB(20, 6, 20, 16),
               children: [
-                LearnEyebrow(_now.ref),
-                const SizedBox(height: 4),
-                Text(
-                  _now.title,
-                  style: AppTheme.screenTitle.copyWith(
-                    fontSize: 23,
-                    height: 1.2,
-                  ),
-                ),
-                const SizedBox(height: 14),
+                LesEyebrow(_now.ref),
+                const SizedBox(height: 2),
+                Text(_now.title, style: LesText.question),
+                const SizedBox(height: 10),
                 _picture(walked),
                 for (var i = 0; i < _beats; i++)
                   _Appear(
                     key: ValueKey('$_scene.$i'),
                     child: Padding(
-                      padding: const EdgeInsets.only(bottom: 14),
+                      padding: const EdgeInsets.only(bottom: 11),
                       child: _beat(_now.beats[i], '$_scene.$i'),
                     ),
                   ),
@@ -163,13 +159,16 @@ class _JourneyViewState extends State<JourneyView> {
     }
     // Several places at once need the room to stay apart.
     final many = _now.mapPlaces.length > 1;
-    final height = (MediaQuery.sizeOf(context).height * (many ? 0.42 : 0.27))
-        .clamp(many ? 300.0 : 170.0, many ? 370.0 : 240.0);
+    final height = (MediaQuery.sizeOf(context).height * 0.285).clamp(
+      many ? 220.0 : 170.0,
+      240.0,
+    );
     final map = Container(
       height: height,
       clipBehavior: Clip.antiAlias,
-      decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(18),
+      decoration: BoxDecoration(borderRadius: BorderRadius.circular(16)),
+      foregroundDecoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(16),
         border: Border.all(color: AppTheme.rule),
       ),
       child: JourneyMap(
@@ -181,7 +180,7 @@ class _JourneyViewState extends State<JourneyView> {
       ),
     );
     return Padding(
-      padding: const EdgeInsets.only(bottom: 16),
+      padding: const EdgeInsets.only(bottom: 14),
       child: _now.visual == SceneVisual.photo
           ? PlacePhoto(
               key: ValueKey('photo$_scene'),
@@ -218,15 +217,11 @@ class _JourneyViewState extends State<JourneyView> {
   }
 
   Widget _beat(LeerpadBeat beat, String key) => switch (beat) {
-    TextBeat b => Text(
-      b.text,
-      style: AppTheme.bodyLead.copyWith(
-        fontSize: 17,
-        height: 1.55,
-        color: AppTheme.ink,
-      ),
+    TextBeat b => Text(b.text, style: LesText.p.copyWith(color: AppTheme.ink)),
+    VerseBeat b => PassageCard(
+      passage: b.passage,
+      padding: const EdgeInsets.fromLTRB(15, 11, 15, 13),
     ),
-    VerseBeat b => PassageCard(passage: b.passage),
     AskBeat b => _Ask(
       beat: b,
       picked: _picked[key],
@@ -240,30 +235,36 @@ class _JourneyViewState extends State<JourneyView> {
   };
 }
 
-/// The scenes as stops on a road.
+/// The scenes as stops on a road: thin line icons in small rings of one size.
+/// What is behind you is filled with a check, where you are is outlined in
+/// green, the rest is grey.
 class _Trail extends StatelessWidget {
   const _Trail({required this.scenes, required this.current});
 
   final List<LeerpadScene> scenes;
   final int current;
 
+  static const _stop = 28.0;
+
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
+    final still = MediaQuery.disableAnimationsOf(context);
     return Semantics(
       label: 'Deel ${current + 1} van ${scenes.length}',
       excludeSemantics: true,
-      child: Padding(
-        padding: const EdgeInsets.fromLTRB(20, 14, 20, 14),
+      child: Container(
+        height: 48,
+        padding: const EdgeInsets.symmetric(horizontal: 20),
         child: Row(
           children: [
             for (var i = 0; i < scenes.length; i++) ...[
               if (i > 0)
                 Expanded(
                   child: AnimatedContainer(
-                    duration: const Duration(milliseconds: 400),
-                    height: 3,
-                    margin: const EdgeInsets.symmetric(horizontal: 3),
+                    duration: Duration(milliseconds: still ? 0 : 400),
+                    height: 2,
+                    margin: const EdgeInsets.symmetric(horizontal: 6),
                     decoration: BoxDecoration(
                       color: i <= current ? AppTheme.teal : AppTheme.rule,
                       borderRadius: BorderRadius.circular(9),
@@ -271,24 +272,27 @@ class _Trail extends StatelessWidget {
                   ),
                 ),
               AnimatedContainer(
-                duration: const Duration(milliseconds: 300),
-                width: i == current ? 38 : 28,
-                height: i == current ? 38 : 28,
+                duration: Duration(milliseconds: still ? 0 : 300),
+                width: _stop,
+                height: _stop,
                 alignment: Alignment.center,
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
-                  color: i <= current ? AppTheme.teal : AppTheme.surface,
+                  color: i < current ? AppTheme.teal : AppTheme.surface,
                   border: Border.all(
                     color: i <= current ? AppTheme.teal : AppTheme.ruleStrong,
-                    width: 1.5,
+                    width: i == current ? 1.75 : 1,
                   ),
                 ),
-                child: Icon(
-                  i < current
-                      ? Icons.check_rounded
-                      : leerpadIcon(scenes[i].icon),
-                  size: i == current ? 20 : 15,
-                  color: i <= current ? Colors.white : AppTheme.inkFaint,
+                child: LucideIcon(
+                  i < current ? LucideIcons.check : leerpadIcon(scenes[i].icon),
+                  size: 14,
+                  strokeWidth: i < current ? 2.5 : 1.75,
+                  color: i < current
+                      ? Colors.white
+                      : i == current
+                      ? AppTheme.tealStrong
+                      : AppTheme.inkFaint,
                 ),
               ),
             ],
@@ -315,110 +319,54 @@ class _Ask extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
+    final picked = this.picked;
+    final right = picked == beat.answer;
     return LearnCard(
-      padding: const EdgeInsets.all(16),
+      padding: const EdgeInsets.fromLTRB(14, 13, 14, 14),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(beat.q, style: AppTheme.bodyStrong.copyWith(fontSize: 16)),
-          const SizedBox(height: 12),
+          Text(beat.q, style: LesText.strong.copyWith(fontSize: 16)),
+          const SizedBox(height: 10),
           for (var i = 0; i < beat.options.length; i++)
             Padding(
-              padding: const EdgeInsets.only(bottom: 8),
-              child: _option(i),
+              padding: EdgeInsets.only(
+                bottom: i == beat.options.length - 1 ? 0 : 6,
+              ),
+              child: AnswerOption(
+                place: i,
+                text: beat.options[i],
+                picked: i == picked,
+                right: i == beat.answer,
+                checked: picked != null,
+                minHeight: 46,
+                // [answerFeel] already answers the tap.
+                tick: false,
+                onTap: () => onPick(i),
+              ),
             ),
           if (picked != null) ...[
-            const SizedBox(height: 4),
+            const SizedBox(height: 10),
             Row(
               children: [
-                Icon(
-                  picked == beat.answer
-                      ? Icons.check_circle_rounded
-                      : Icons.cancel_rounded,
-                  size: 20,
-                  color: picked == beat.answer
-                      ? AppTheme.positive
-                      : AppTheme.destructive,
-                ),
+                LesMark(right: right),
                 const SizedBox(width: 8),
-                Text(
-                  picked == beat.answer ? 'Goed!' : 'Net niet',
-                  style: AppTheme.bodyStrong.copyWith(
-                    fontSize: 16,
-                    fontWeight: FontWeight.w700,
-                    color: picked == beat.answer
-                        ? AppTheme.positive
-                        : AppTheme.destructive,
+                Expanded(
+                  child: Text(
+                    right ? 'Goed!' : 'Net niet',
+                    style: LesText.strong.copyWith(
+                      fontSize: 16,
+                      color: right ? AppTheme.positiveInk : AppTheme.danger,
+                    ),
                   ),
                 ),
-                const Spacer(),
                 QuestionFlagButton(report: report),
               ],
             ),
-            const SizedBox(height: 6),
-            Text(
-              beat.reply,
-              style: AppTheme.bodyLead.copyWith(
-                fontSize: 15,
-                color: AppTheme.inkMuted,
-              ),
-            ),
+            const SizedBox(height: 4),
+            Text(beat.reply, style: LesText.p),
           ],
         ],
-      ),
-    );
-  }
-
-  Widget _option(int i) {
-    final done = picked != null;
-    final right = done && i == beat.answer;
-    final mine = i == picked;
-    return Pressable(
-      enabled: !done,
-      scale: 0.98,
-      child: GestureDetector(
-        behavior: HitTestBehavior.opaque,
-        onTap: done ? null : () => onPick(i),
-        child: AnimatedContainer(
-          duration: const Duration(milliseconds: 200),
-          width: double.infinity,
-          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 13),
-          decoration: BoxDecoration(
-            color: right
-                ? AppTheme.positiveTint
-                : (done && mine ? AppTheme.destructiveTint : AppTheme.surface),
-            borderRadius: BorderRadius.circular(12),
-            border: Border.all(
-              color: right
-                  ? AppTheme.positive
-                  : (done && mine ? AppTheme.destructive : AppTheme.ruleStrong),
-              width: right || mine ? 2 : 1,
-            ),
-          ),
-          child: Row(
-            children: [
-              Expanded(
-                child: Text(
-                  beat.options[i],
-                  style: AppTheme.bodyStrong.copyWith(
-                    fontSize: 15,
-                    color: done && !right && !mine
-                        ? AppTheme.inkFaint
-                        : AppTheme.ink,
-                  ),
-                ),
-              ),
-              if (right)
-                Icon(Icons.check_rounded, size: 18, color: AppTheme.positive)
-              else if (done && mine)
-                Icon(
-                  Icons.close_rounded,
-                  size: 18,
-                  color: AppTheme.destructive,
-                ),
-            ],
-          ),
-        ),
       ),
     );
   }

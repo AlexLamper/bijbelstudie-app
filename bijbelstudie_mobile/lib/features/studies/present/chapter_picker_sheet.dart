@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../../core/data/bible_books.dart';
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/lucide_icon.dart';
 import '../../../core/ui/app_widgets.dart';
 import '../../dashboard/present/dashboard_providers.dart';
 import '../../study/domain/chapter_study_models.dart';
@@ -79,7 +80,11 @@ class _ChapterPickerState extends ConsumerState<_ChapterPicker> {
                 if (book != null)
                   IconButton(
                     onPressed: () => setState(() => _book = null),
-                    icon: const Icon(Icons.arrow_back),
+                    icon: LucideIcon(
+                      LucideIcons.arrowLeft,
+                      size: 21,
+                      color: AppTheme.inkMuted,
+                    ),
                     tooltip: 'Alle boeken',
                   ),
                 Expanded(
@@ -141,7 +146,11 @@ class _BookList extends StatelessWidget {
                   style: AppTheme.caption,
                 ),
                 const SizedBox(width: 6),
-                Icon(Icons.chevron_right, size: 18, color: AppTheme.inkFaint),
+                LucideIcon(
+                  LucideIcons.chevronRight,
+                  size: 18,
+                  color: AppTheme.inkFaint,
+                ),
               ],
             ),
           ),
@@ -205,7 +214,12 @@ class _ChapterGrid extends StatelessWidget {
                       borderRadius: BorderRadius.circular(AppTheme.radiusSm),
                     ),
                     child: isStudied
-                        ? const Icon(Icons.check, size: 16, color: Colors.white)
+                        ? const LucideIcon(
+                            LucideIcons.check,
+                            size: 16,
+                            strokeWidth: 3,
+                            color: Colors.white,
+                          )
                         : Text(
                             '$chapter',
                             style: AppTheme.bodyStrong.copyWith(

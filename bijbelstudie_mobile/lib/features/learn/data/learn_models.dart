@@ -24,10 +24,18 @@ class LearnStudyCard {
     required this.lessonCount,
     required this.avgMinutes,
     required this.search,
+    this.description = '',
+    this.firstLessons = const [],
   });
 
   final String id;
   final String title;
+
+  /// What the book is about, in one sentence.
+  final String description;
+
+  /// The titles of the first three lessons.
+  final List<String> firstLessons;
   final String type;
   final String image;
   final int lessonCount;
@@ -51,8 +59,20 @@ class LearnStudyCard {
     lessonCount: _int(j['lessonCount']),
     avgMinutes: _int(j['avgMinutes']),
     search: _str(j['search']),
+    description: _str(j['description']),
+    firstLessons: [
+      for (final title in j['firstLessons'] as List? ?? const [])
+        if (title is String) title,
+    ],
   );
 }
+
+/// What the part test is called, everywhere.
+const testTitle = 'Test je Bijbelkennis';
+
+/// A server (or a cached answer) from before that name still sends the old one.
+String testName(String title) =>
+    title.toLowerCase().contains('tussentoets') ? testTitle : title;
 
 class LearnNode {
   const LearnNode({
@@ -88,7 +108,7 @@ class LearnNode {
     state: _str(j['state']),
     day: j['day'] is num ? _int(j['day']) : null,
     part: _int(j['part']),
-    title: _str(j['title']),
+    title: testName(_str(j['title'])),
     // "Les 3 van 16 - Markus 3 - 13 min": the time is left out.
     subtitle: _str(
       j['subtitle'],
@@ -179,7 +199,7 @@ class LearnState {
       nodes: _list(j['nodes']).map(LearnNode.fromJson).toList(),
       currentId: j['currentId'] as String?,
       topEyebrow: _str(top?['eyebrow']),
-      topTitle: _str(top?['title']),
+      topTitle: testName(_str(top?['title'])),
       topDay: top?['day'] is num ? _int(top?['day']) : null,
       lessonsDone: _int(j['lessonsDone']),
       reviewCount: _int(review?['count']),

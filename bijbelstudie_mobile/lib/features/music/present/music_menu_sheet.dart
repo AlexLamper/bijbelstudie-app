@@ -1,9 +1,12 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart' show OverflowBoxFit;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
 import '../../../core/ui/lucide_icon.dart';
+import '../../../core/ui/press_down.dart';
+import '../../bible/present/reader_kit.dart';
 import '../data/music_tracks.dart';
 import '../domain/music_models.dart';
 import 'music_player_controller.dart';
@@ -42,7 +45,7 @@ class _MusicMenuSheet extends ConsumerWidget {
       }
     });
 
-    final label = TextStyle(fontFamily: AppTheme.sansFontName, fontSize: 11, height: 1.2);
+    final label = AppTheme.small.copyWith(fontWeight: FontWeight.w600, height: 1.2);
 
     return ConstrainedBox(
       constraints: BoxConstraints(maxHeight: MediaQuery.sizeOf(context).height * 0.9),
@@ -52,9 +55,9 @@ class _MusicMenuSheet extends ConsumerWidget {
           child: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
-              const MusicSheetGrabber(),
+              const ReaderSheetGrab(),
               Padding(
-                padding: const EdgeInsets.fromLTRB(16, 10, 16, 0),
+                padding: const EdgeInsets.fromLTRB(12, 0, 20, 0),
                 child: Row(
                   children: [
                     SizedBox(
@@ -65,8 +68,8 @@ class _MusicMenuSheet extends ConsumerWidget {
                           semantics: 'Sluiten',
                           onTap: () => Navigator.of(context).pop(),
                           child: LucideIcon(
-                            MusicIcons.chevronDown,
-                            size: 18,
+                            LucideIcons.chevronDown,
+                            size: 22,
                             color: AppTheme.inkMuted,
                           ),
                         ),
@@ -76,18 +79,19 @@ class _MusicMenuSheet extends ConsumerWidget {
                       child: Text(
                         'ACHTERGRONDMUZIEK',
                         textAlign: TextAlign.center,
-                        style: label.copyWith(
-                          fontWeight: FontWeight.w600,
-                          letterSpacing: 1.4,
-                          color: AppTheme.inkMuted,
-                        ),
+                        style: AppTheme.eyebrow.copyWith(color: AppTheme.inkMuted),
                       ),
                     ),
                     // As wide as the chevron's slot, so the title is centred on
                     // the sheet rather than on what is left of the row.
                     const SizedBox(
                       width: 44,
-                      child: Align(alignment: Alignment.centerRight, child: MusicProBadge()),
+                      child: OverflowBox(
+                        maxWidth: 80,
+                        fit: OverflowBoxFit.deferToChild,
+                        alignment: Alignment.centerRight,
+                        child: MusicProBadge(),
+                      ),
                     ),
                   ],
                 ),
@@ -133,11 +137,7 @@ class _MusicMenuSheet extends ConsumerWidget {
                     Text(
                       '${track.artist} · ${_status(state)}',
                       textAlign: TextAlign.center,
-                      style: TextStyle(
-                        fontFamily: AppTheme.sansFontName,
-                        fontSize: 13,
-                        color: AppTheme.inkMuted,
-                      ),
+                      style: AppTheme.meta,
                     ),
                     if (state.offline) ...[
                       const SizedBox(height: 6),
@@ -147,7 +147,8 @@ class _MusicMenuSheet extends ConsumerWidget {
                         style: TextStyle(
                           fontFamily: AppTheme.sansFontName,
                           fontSize: 12,
-                          color: AppTheme.inkFaint,
+                          height: 1.4,
+                          color: AppTheme.inkMuted,
                         ),
                       ),
                     ],
@@ -158,15 +159,10 @@ class _MusicMenuSheet extends ConsumerWidget {
                       children: [
                         _SideControl(
                           semantics: 'Muziek stoppen',
-                          fill: AppTheme.destructiveTint,
-                          border: AppTheme.destructive.withValues(alpha: 0.3),
-                          icon: LucideIcon(MusicIcons.stop, size: 22, color: AppTheme.destructive),
+                          icon: LucideIcon(MusicIcons.stop, size: 22, color: AppTheme.danger),
                           label: Text(
                             'Stop',
-                            style: label.copyWith(
-                              fontWeight: FontWeight.w600,
-                              color: AppTheme.destructive,
-                            ),
+                            style: label.copyWith(color: AppTheme.danger),
                           ),
                           onTap: () {
                             AppHaptics.light();
@@ -185,32 +181,26 @@ class _MusicMenuSheet extends ConsumerWidget {
                           button: true,
                           label: state.paused ? 'Afspelen' : 'Pauzeren',
                           excludeSemantics: true,
-                          child: Pressable(
-                            child: GestureDetector(
-                              onTap: () {
-                                AppHaptics.light();
-                                controller.togglePause();
-                              },
-                              child: Container(
-                                width: 60,
-                                height: 60,
-                                alignment: Alignment.center,
-                                decoration: BoxDecoration(
-                                  color: AppTheme.teal,
-                                  shape: BoxShape.circle,
-                                  boxShadow: [
-                                    BoxShadow(
-                                      color: AppTheme.teal.withValues(alpha: 0.28),
-                                      blurRadius: 16,
-                                      offset: const Offset(0, 6),
-                                    ),
-                                  ],
-                                ),
-                                child: LucideIcon(
-                                  state.paused ? MusicIcons.play : MusicIcons.pause,
-                                  size: 22,
-                                  color: Colors.white,
-                                ),
+                          child: PressDown(
+                            depth: 6,
+                            radius: BorderRadius.circular(32),
+                            edge: AppTheme.tealEdge,
+                            onTap: () {
+                              AppHaptics.light();
+                              controller.togglePause();
+                            },
+                            child: Container(
+                              width: 64,
+                              height: 59,
+                              alignment: Alignment.center,
+                              decoration: BoxDecoration(
+                                color: AppTheme.lightTeal,
+                                borderRadius: BorderRadius.circular(32),
+                              ),
+                              child: LucideIcon(
+                                state.paused ? MusicIcons.play : MusicIcons.pause,
+                                size: 24,
+                                color: Colors.white,
                               ),
                             ),
                           ),
@@ -226,15 +216,10 @@ class _MusicMenuSheet extends ConsumerWidget {
                           semantics: state.timerMinutes == null
                               ? 'Slaaptimer: uit'
                               : 'Slaaptimer: ${state.timerMinutes} minuten',
-                          fill: AppTheme.paperRaised,
-                          border: AppTheme.rule,
-                          icon: LucideIcon(MusicIcons.clock, size: 19, color: AppTheme.inkSoft),
+                          icon: LucideIcon(LucideIcons.timer, size: 20, color: AppTheme.inkSoft),
                           label: Text(
                             state.timerMinutes == null ? 'Timer' : '${state.timerMinutes} min',
-                            style: label.copyWith(
-                              fontWeight: FontWeight.w500,
-                              color: AppTheme.inkMuted,
-                            ),
+                            style: label,
                           ),
                           onTap: () {
                             AppHaptics.selection();
@@ -246,7 +231,7 @@ class _MusicMenuSheet extends ConsumerWidget {
                     const SizedBox(height: 18),
                     Row(
                       children: [
-                        LucideIcon(MusicIcons.volumeLow, size: 18, color: AppTheme.inkMuted),
+                        LucideIcon(LucideIcons.volume1, size: 20, color: AppTheme.inkMuted),
                         Expanded(
                           child: SliderTheme(
                             data: SliderTheme.of(context).copyWith(
@@ -265,28 +250,34 @@ class _MusicMenuSheet extends ConsumerWidget {
                             ),
                           ),
                         ),
-                        LucideIcon(MusicIcons.volumeHigh, size: 18, color: AppTheme.inkMuted),
+                        LucideIcon(LucideIcons.volume2, size: 20, color: AppTheme.inkMuted),
                       ],
                     ),
                     const SizedBox(height: 14),
                     // The playlists. Another one starts from its first track.
-                    Row(
-                      children: [
-                        for (final category in MusicCategory.values) ...[
-                          if (category != MusicCategory.values.first) const SizedBox(width: 8),
-                          Expanded(
-                            child: _PlaylistChip(
-                              category: category,
-                              selected: category == track.category,
-                              onTap: () {
-                                if (category == track.category) return;
-                                AppHaptics.selection();
-                                controller.select(musicPlaylist(category).first);
-                              },
+                    Container(
+                      padding: const EdgeInsets.all(3),
+                      decoration: BoxDecoration(
+                        color: AppTheme.paperSunken,
+                        borderRadius: BorderRadius.circular(AppTheme.radiusMd),
+                        border: Border.all(color: AppTheme.rule),
+                      ),
+                      child: Row(
+                        children: [
+                          for (final category in MusicCategory.values)
+                            Expanded(
+                              child: _PlaylistChip(
+                                category: category,
+                                selected: category == track.category,
+                                onTap: () {
+                                  if (category == track.category) return;
+                                  AppHaptics.selection();
+                                  controller.select(musicPlaylist(category).first);
+                                },
+                              ),
                             ),
-                          ),
                         ],
-                      ],
+                      ),
                     ),
                     const SizedBox(height: 8),
                     for (final (n, i) in playlist.indexed)
@@ -363,7 +354,7 @@ class _IconTap extends StatelessWidget {
       child: GestureDetector(
         behavior: HitTestBehavior.opaque,
         onTap: onTap,
-        child: SizedBox(width: 34, height: 34, child: Center(child: child)),
+        child: SizedBox(width: 40, height: 40, child: Center(child: child)),
       ),
     );
   }
@@ -373,51 +364,48 @@ class _IconTap extends StatelessWidget {
 class _SideControl extends StatelessWidget {
   const _SideControl({
     required this.semantics,
-    required this.fill,
-    required this.border,
     required this.icon,
     required this.label,
     required this.onTap,
   });
 
   final String semantics;
-  final Color fill;
-  final Color border;
   final Widget icon;
   final Widget label;
   final VoidCallback onTap;
 
   @override
   Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
     return Semantics(
       button: true,
       label: semantics,
       excludeSemantics: true,
-      child: Pressable(
-        child: GestureDetector(
-          behavior: HitTestBehavior.opaque,
-          onTap: onTap,
-          child: SizedBox(
-            width: 60,
-            child: Column(
-              children: [
-                const SizedBox(height: 6),
-                Container(
-                  width: 48,
-                  height: 48,
-                  alignment: Alignment.center,
-                  decoration: BoxDecoration(
-                    color: fill,
-                    border: Border.all(color: border),
-                    borderRadius: BorderRadius.circular(14),
-                  ),
-                  child: icon,
+      child: SizedBox(
+        width: 60,
+        child: Column(
+          children: [
+            const SizedBox(height: 6),
+            PressDown(
+              depth: 3,
+              radius: BorderRadius.circular(14),
+              edge: AppTheme.ruleStrong,
+              onTap: onTap,
+              child: Container(
+                width: 48,
+                height: 48,
+                alignment: Alignment.center,
+                decoration: BoxDecoration(
+                  color: AppTheme.surface,
+                  border: Border.all(color: AppTheme.ruleStrong),
+                  borderRadius: BorderRadius.circular(14),
                 ),
-                const SizedBox(height: 6),
-                label,
-              ],
+                child: icon,
+              ),
             ),
-          ),
+            const SizedBox(height: 5),
+            label,
+          ],
         ),
       ),
     );
@@ -434,7 +422,7 @@ class _PlaylistChip extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final ink = selected ? AppTheme.tealStrong : AppTheme.inkSoft;
+    final ink = selected ? AppTheme.ink : AppTheme.inkMuted;
     return Semantics(
       button: true,
       selected: selected,
@@ -444,15 +432,20 @@ class _PlaylistChip extends StatelessWidget {
         behavior: HitTestBehavior.opaque,
         onTap: onTap,
         child: Container(
-          height: 36,
+          height: 32,
           alignment: Alignment.center,
           decoration: BoxDecoration(
-            color: selected ? AppTheme.tealTint : AppTheme.paperRaised,
-            border: Border.all(
-              color: selected ? AppTheme.teal : AppTheme.rule,
-              width: selected ? 1.5 : 1,
-            ),
-            borderRadius: BorderRadius.circular(AppTheme.radiusPill),
+            color: selected ? AppTheme.surface : null,
+            borderRadius: BorderRadius.circular(9),
+            boxShadow: selected
+                ? const [
+                    BoxShadow(
+                      color: Color(0x1F111827),
+                      blurRadius: 3,
+                      offset: Offset(0, 1),
+                    ),
+                  ]
+                : null,
           ),
           child: Row(
             mainAxisSize: MainAxisSize.min,
@@ -463,8 +456,8 @@ class _PlaylistChip extends StatelessWidget {
                 category.label,
                 style: TextStyle(
                   fontFamily: AppTheme.sansFontName,
-                  fontSize: 13,
-                  fontWeight: selected ? FontWeight.w600 : FontWeight.w500,
+                  fontSize: 13.5,
+                  fontWeight: FontWeight.w600,
                   color: ink,
                 ),
               ),
@@ -501,9 +494,12 @@ class _PlaylistRow extends StatelessWidget {
       child: InkWell(
         onTap: onTap,
         child: Container(
-          padding: const EdgeInsets.symmetric(vertical: 9),
+          constraints: const BoxConstraints(minHeight: 54),
+          padding: const EdgeInsets.symmetric(vertical: 7),
           decoration: BoxDecoration(
-            border: Border(top: BorderSide(color: AppTheme.paperSunken)),
+            border: Border(
+              top: number == 1 ? BorderSide.none : BorderSide(color: AppTheme.rule),
+            ),
           ),
           child: Row(
             children: [
@@ -515,8 +511,8 @@ class _PlaylistRow extends StatelessWidget {
                         '$number',
                         style: TextStyle(
                           fontFamily: AppTheme.sansFontName,
-                          fontSize: 12.5,
-                          color: AppTheme.inkFaint,
+                          fontSize: 13,
+                          color: AppTheme.inkMuted,
                         ),
                       ),
               ),
@@ -530,8 +526,8 @@ class _PlaylistRow extends StatelessWidget {
                       overflow: TextOverflow.ellipsis,
                       style: TextStyle(
                         fontFamily: AppTheme.sansFontName,
-                        fontSize: 14,
-                        fontWeight: current ? FontWeight.w600 : FontWeight.w500,
+                        fontSize: 14.5,
+                        fontWeight: current ? FontWeight.w700 : FontWeight.w600,
                         color: current ? AppTheme.tealStrong : AppTheme.ink,
                       ),
                     ),
@@ -539,11 +535,7 @@ class _PlaylistRow extends StatelessWidget {
                       track.artist,
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
-                      style: TextStyle(
-                        fontFamily: AppTheme.sansFontName,
-                        fontSize: 12,
-                        color: AppTheme.inkFaint,
-                      ),
+                      style: AppTheme.small,
                     ),
                   ],
                 ),

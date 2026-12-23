@@ -4,11 +4,14 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../core/sound/app_sound.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/lucide_icon.dart';
 import '../../bible/present/reader_settings_sheet.dart';
 import '../../learn/data/learn_repository.dart';
 import '../../feedback/present/question_report.dart';
 import '../../learn/present/answer_feedback.dart';
 import '../../learn/present/learn_ui.dart';
+import '../../learn/present/path_art/art_for.dart';
+import '../../learn/present/path_art/path_art_view.dart';
 import '../../studies/data/enrollment_models.dart';
 import '../../study/data/lesson_repository.dart';
 import '../../study/domain/lesson_models.dart';
@@ -114,6 +117,9 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
   /// Right answers in a row.
   int _combo = 0;
   final _check = ValueNotifier<VoidCallback?>(null);
+
+  /// "Volgende plaats" of the map step, while there is one to go to.
+  final _nextPlace = ValueNotifier<VoidCallback?>(null);
   bool _saving = false;
   CompletionSummary? _summary;
   int? _streak;
@@ -125,6 +131,7 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
     _scroll.dispose();
     _reflection.dispose();
     _check.dispose();
+    _nextPlace.dispose();
     super.dispose();
   }
 
@@ -152,6 +159,7 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
     }
     AppSound.play(AppSfx.next);
     _check.value = null;
+    _nextPlace.value = null;
     setState(() {
       _index++;
       _result = null;
@@ -270,43 +278,51 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
   }
 
   Widget _header(LeerpadStep step) {
+    final done = (_index + (_result == null ? 0.4 : 1)) / _queue.length;
     return Padding(
-      padding: const EdgeInsets.fromLTRB(6, 4, 6, 6),
+      padding: const EdgeInsets.fromLTRB(10, 14, 10, 4),
       child: Row(
         children: [
-          IconButton(
+          LesIconButton(
+            icon: LucideIcons.x,
+            size: 24,
             tooltip: 'Les stoppen',
-            icon: Icon(Icons.close_rounded, color: AppTheme.inkMuted),
-            onPressed: AppHaptics.tap(_close),
+            onPressed: _close,
           ),
+          const SizedBox(width: 4),
           Expanded(
-            child: ClipRRect(
-              borderRadius: BorderRadius.circular(99),
-              child: TweenAnimationBuilder<double>(
-                tween: Tween(
-                  end: (_index + (_result == null ? 0.4 : 1)) / _queue.length,
-                ),
-                duration: const Duration(milliseconds: 450),
-                curve: Curves.easeOutCubic,
-                builder: (_, value, _) => LinearProgressIndicator(
-                  value: value,
-                  minHeight: 10,
-                  color: AppTheme.teal,
-                  backgroundColor: AppTheme.rule,
-                ),
-              ),
+            child: Semantics(
+              label: 'Voortgang van de les',
+              value: '${(done * 100).round()}%',
+              child: _LessonBar(value: done),
             ),
           ),
-          IconButton(
+          const SizedBox(width: 4),
+          LesIconButton(
+            icon: LucideIcons.aLargeSmall,
+            size: 23,
             tooltip: 'Lettertype en grootte',
-            icon: Icon(Icons.text_fields_rounded, color: AppTheme.inkMuted),
-            onPressed: AppHaptics.tap(
-              () => showReaderSettingsSheet(context, ref),
-            ),
+            onPressed: () => showReaderSettingsSheet(context, ref),
           ),
         ],
       ),
     );
+  }
+
+  /// The drawing beside a text: the chapter's own, or for verses from another
+  /// book that book's - a letter gets its writer.
+  String _artFor(InfoStep step) {
+    final own =
+        artForChapter(widget.book, widget.lesson.chapter)?.names.firstOrNull ??
+        'lamp';
+    final other = step.passages
+        .where((p) => p.book != widget.book)
+        .firstOrNull;
+    if (other == null) return own;
+    final names =
+        artForChapter(other.book, other.chapter)?.names ?? const <String>[];
+    if (names.contains('letter')) return 'letter';
+    return names.where((n) => n != own).firstOrNull ?? own;
   }
 
   QuestionReport _report(LeerpadStep step) {
@@ -359,15 +375,23 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
         Expanded(
           child: SingleChildScrollView(
             controller: _scroll,
-            padding: const EdgeInsets.fromLTRB(20, 10, 20, 24),
+            padding: const EdgeInsets.fromLTRB(20, 6, 20, 16),
             child: Column(
               key: ValueKey(_index),
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                if (step is! MapStep) ...[
-                  LearnEyebrow(step.stage),
-                  const SizedBox(height: 8),
-                ],
+                // An info step carries it beside its drawing, the map counts
+                // its places there.
+                if (step is! MapStep && step is! InfoStep)
+                  LesEyebrow(
+                    step.stage,
+                    kind: switch (step) {
+                      ChoiceStep s => s.kind,
+                      OrderStep _ => 'Volgorde',
+                      MatchStep _ => 'Koppelen',
+                      _ => null,
+                    },
+                  ),
                 WrongShake(
                   wrong: _result == false,
                   child: CheckSlot(action: _check, child: _body(step)),
@@ -411,13 +435,27 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
               trailing: Icons.arrow_forward_rounded,
               onPressed: _saving ? null : _next,
             ),
+          )
+        else
+          ValueListenableBuilder<VoidCallback?>(
+            valueListenable: _nextPlace,
+            builder: (_, next, _) => next == null
+                ? const SizedBox.shrink()
+                : Padding(
+                    padding: const EdgeInsets.fromLTRB(20, 8, 20, 16),
+                    child: LearnButton(
+                      label: 'Volgende plaats',
+                      kind: LearnBtnKind.secondary,
+                      onPressed: next,
+                    ),
+                  ),
           ),
       ],
     );
   }
 
   Widget _body(LeerpadStep step) => switch (step) {
-    InfoStep s => _Info(step: s),
+    InfoStep s => _Info(step: s, art: _artFor(s)),
     OutlineStep s => _Outline(step: s, chapter: widget.lesson.chapter),
     ReadStep s => _Read(step: s),
     ReflectStep s => _Reflect(step: s, controller: _reflection),
@@ -425,6 +463,7 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
       step: s,
       book: widget.book,
       chapter: widget.lesson.chapter,
+      nextPlace: _nextPlace,
       onDone: () {
         if (mounted) setState(() => _stepDone = true);
       },
@@ -452,25 +491,50 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
   };
 }
 
-class _Title extends StatelessWidget {
-  const _Title(this.text);
+/// How far the lesson is: `.bar`, 10 high.
+class _LessonBar extends StatelessWidget {
+  const _LessonBar({required this.value});
 
-  final String text;
+  final double value;
 
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    return Text(
-      text,
-      style: AppTheme.screenTitle.copyWith(fontSize: 24, height: 1.2),
+    return ClipRRect(
+      borderRadius: BorderRadius.circular(99),
+      child: Container(
+        height: 10,
+        color: AppTheme.rule,
+        alignment: Alignment.centerLeft,
+        child: TweenAnimationBuilder<double>(
+          tween: Tween(end: value.clamp(0.0, 1.0)),
+          duration: MediaQuery.disableAnimationsOf(context)
+              ? Duration.zero
+              : const Duration(milliseconds: 450),
+          curve: Curves.easeOutCubic,
+          builder: (_, t, _) => FractionallySizedBox(
+            widthFactor: t,
+            child: DecoratedBox(
+              decoration: BoxDecoration(
+                color: AppTheme.teal,
+                borderRadius: BorderRadius.circular(99),
+              ),
+              child: const SizedBox.expand(),
+            ),
+          ),
+        ),
+      ),
     );
   }
 }
 
 class _Info extends StatelessWidget {
-  const _Info({required this.step});
+  const _Info({required this.step, required this.art});
 
   final InfoStep step;
+
+  /// A key of `artPainters`.
+  final String art;
 
   @override
   Widget build(BuildContext context) {
@@ -478,59 +542,73 @@ class _Info extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        _Title(step.title),
+        Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Expanded(
+              child: Padding(
+                padding: const EdgeInsets.only(top: 6),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    LesEyebrow(step.stage),
+                    const SizedBox(height: 3),
+                    Text(step.title, style: LesText.title),
+                  ],
+                ),
+              ),
+            ),
+            const SizedBox(width: 12),
+            // The drawing hangs 4 above and 8 below its row.
+            SizedBox(
+              width: 92,
+              height: 80,
+              child: OverflowBox(
+                alignment: const Alignment(0, -1 / 3),
+                minHeight: 92,
+                maxHeight: 92,
+                child: ArtPicture(art, size: 92),
+              ),
+            ),
+          ],
+        ),
         if (step.body.isNotEmpty) ...[
-          const SizedBox(height: 12),
-          Text(
-            step.body,
-            style: AppTheme.bodyLead.copyWith(fontSize: 17, height: 1.55),
-          ),
+          const SizedBox(height: 10),
+          Text(step.body, style: LesText.p),
         ],
         if (step.facts.isNotEmpty) ...[
-          const SizedBox(height: 18),
+          const SizedBox(height: 14),
           LearnCard(
-            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 4),
+            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 2),
             child: Column(
               children: [
                 for (final (i, fact) in step.facts.indexed) ...[
                   if (i > 0) Divider(height: 1, color: AppTheme.rule),
                   Padding(
-                    padding: const EdgeInsets.symmetric(vertical: 13),
+                    padding: const EdgeInsets.symmetric(vertical: 10),
                     child: Row(
                       children: [
                         Container(
-                          width: 42,
-                          height: 42,
+                          width: 36,
+                          height: 36,
                           alignment: Alignment.center,
                           decoration: BoxDecoration(
                             color: AppTheme.paperSunken,
-                            borderRadius: BorderRadius.circular(12),
+                            borderRadius: BorderRadius.circular(11),
                           ),
-                          child: Icon(
+                          child: LucideIcon(
                             leerpadIcon(fact.icon),
-                            size: 21,
+                            size: 19,
                             color: AppTheme.inkMuted,
                           ),
                         ),
-                        const SizedBox(width: 14),
+                        const SizedBox(width: 12),
                         Expanded(
                           child: Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
-                              Text(
-                                fact.label,
-                                style: AppTheme.caption.copyWith(
-                                  color: AppTheme.inkMuted,
-                                ),
-                              ),
-                              const SizedBox(height: 1),
-                              Text(
-                                fact.value,
-                                style: AppTheme.bodyStrong.copyWith(
-                                  fontSize: 16,
-                                  height: 1.3,
-                                ),
-                              ),
+                              Text(fact.label, style: LesText.strong),
+                              Text(fact.value, style: LesText.meta),
                             ],
                           ),
                         ),
@@ -548,10 +626,7 @@ class _Info extends StatelessWidget {
         ],
         if (step.source != null) ...[
           const SizedBox(height: 14),
-          Text(
-            step.source!,
-            style: AppTheme.caption.copyWith(color: AppTheme.inkFaint),
-          ),
+          Text(step.source!, style: LesText.small),
         ],
       ],
     );
@@ -592,73 +667,82 @@ class _OutlineState extends State<_Outline> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        _Title(widget.step.title),
+        const SizedBox(height: 3),
+        Text(widget.step.title, style: LesText.title),
         if (widget.step.body.isNotEmpty) ...[
-          const SizedBox(height: 10),
-          Text(
-            widget.step.body,
-            style: AppTheme.bodyLead.copyWith(height: 1.5),
-          ),
+          const SizedBox(height: 6),
+          Text(widget.step.body, style: LesText.p),
         ],
-        const SizedBox(height: 18),
-        SizedBox(
-          height: 46,
-          child: Row(
-            children: [
-              for (final (i, part) in parts.indexed) ...[
-                if (i > 0) const SizedBox(width: 4),
-                Expanded(
-                  flex: _length(part.range) + 1,
+        const SizedBox(height: 14),
+        Row(
+          children: [
+            for (final (i, part) in parts.indexed) ...[
+              if (i > 0) const SizedBox(width: 4),
+              Expanded(
+                flex: _length(part.range) + 1,
+                child: Semantics(
+                  button: true,
+                  selected: i == _open,
+                  label: _chapters(part),
+                  excludeSemantics: true,
                   child: GestureDetector(
                     onTap: () => _tap(i),
                     child: AnimatedContainer(
-                      duration: const Duration(milliseconds: 220),
+                      duration: _fade(context),
+                      height: 38,
                       alignment: Alignment.center,
                       decoration: BoxDecoration(
-                        color: i == _open
-                            ? AppTheme.inkMuted
-                            : AppTheme.paperSunkenStrong,
+                        color: i == _open ? AppTheme.teal : AppTheme.rule,
                         borderRadius: BorderRadius.horizontal(
-                          left: Radius.circular(i == 0 ? 14 : 5),
+                          left: Radius.circular(i == 0 ? 12 : 5),
                           right: Radius.circular(
-                            i == parts.length - 1 ? 14 : 5,
+                            i == parts.length - 1 ? 12 : 5,
                           ),
                         ),
                       ),
-                      child: Text(
-                        part.range,
-                        maxLines: 1,
-                        style: AppTheme.bodyStrong.copyWith(
-                          color: i == _open
-                              ? AppTheme.surface
-                              : AppTheme.inkMuted,
-                          fontWeight: FontWeight.w700,
+                      child: FittedBox(
+                        fit: BoxFit.scaleDown,
+                        child: Text(
+                          part.range,
+                          maxLines: 1,
+                          style: LesText.strong.copyWith(
+                            fontSize: 13.5,
+                            color: _on(i),
+                            fontFeatures: const [FontFeature.tabularFigures()],
+                          ),
                         ),
                       ),
                     ),
                   ),
                 ),
-              ],
+              ),
             ],
-          ),
+          ],
         ),
-        const SizedBox(height: 6),
-        Text(
-          'Hoofdstukken',
-          style: AppTheme.caption.copyWith(color: AppTheme.inkFaint),
-        ),
-        const SizedBox(height: 14),
+        const SizedBox(height: 4),
+        Text('Hoofdstukken', style: LesText.small),
+        const SizedBox(height: 12),
         for (final (i, part) in parts.indexed) _part(i, part, parts.length),
       ],
     );
   }
+
+  static String _chapters(LeerpadPart part) =>
+      'Hoofdstuk ${part.range.replaceAll('-', ' t/m ')}';
+
+  Color _on(int i) => i == _open ? Colors.white : AppTheme.inkMuted;
+
+  static Duration _fade(BuildContext context) =>
+      MediaQuery.disableAnimationsOf(context)
+      ? Duration.zero
+      : const Duration(milliseconds: 220);
 
   Widget _part(int i, LeerpadPart part, int count) {
     final open = i == _open;
     final here = i == widget.step.current;
     return Semantics(
       button: true,
-      selected: open,
+      expanded: open,
       child: GestureDetector(
         behavior: HitTestBehavior.opaque,
         onTap: () => _tap(i),
@@ -668,77 +752,74 @@ class _OutlineState extends State<_Outline> {
             children: [
               Column(
                 children: [
-                  Container(
-                    width: 44,
-                    height: 44,
+                  AnimatedContainer(
+                    duration: _fade(context),
+                    width: 38,
+                    height: 38,
                     alignment: Alignment.center,
                     decoration: BoxDecoration(
-                      color: open
-                          ? AppTheme.inkMuted
-                          : AppTheme.paperSunkenStrong,
+                      color: open ? AppTheme.teal : AppTheme.rule,
                       shape: BoxShape.circle,
                     ),
-                    child: Icon(
-                      leerpadIcon(part.icon),
-                      size: 22,
-                      color: open ? AppTheme.surface : AppTheme.inkMuted,
+                    child: Text(
+                      '${i + 1}',
+                      textScaler: TextScaler.noScaling,
+                      style: LesText.strong.copyWith(
+                        height: 1,
+                        color: _on(i),
+                      ),
                     ),
                   ),
                   Expanded(
                     child: Container(
                       width: 3,
-                      margin: const EdgeInsets.symmetric(vertical: 4),
-                      color: i == count - 1
-                          ? Colors.transparent
-                          : AppTheme.rule,
+                      margin: const EdgeInsets.symmetric(vertical: 3),
+                      decoration: BoxDecoration(
+                        color: i == count - 1
+                            ? Colors.transparent
+                            : AppTheme.rule,
+                        borderRadius: BorderRadius.circular(3),
+                      ),
                     ),
                   ),
                 ],
               ),
-              const SizedBox(width: 14),
+              const SizedBox(width: 12),
               Expanded(
                 child: Padding(
-                  padding: const EdgeInsets.only(top: 3, bottom: 18),
+                  padding: const EdgeInsets.only(bottom: 14),
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(
-                        part.title,
-                        style: AppTheme.bodyStrong.copyWith(fontSize: 17),
-                      ),
-                      const SizedBox(height: 2),
-                      Wrap(
-                        spacing: 8,
-                        crossAxisAlignment: WrapCrossAlignment.center,
+                      Row(
                         children: [
-                          Text(
-                            'Hoofdstuk ${part.range.replaceAll('-', ' t/m ')}',
-                            style: AppTheme.caption.copyWith(
-                              color: AppTheme.inkMuted,
-                            ),
+                          Expanded(
+                            child: Text(part.title, style: LesText.strong),
                           ),
-                          if (here)
+                          // Quiet grey text without a shape of its own: it
+                          // tells where you are, it is nothing to tap.
+                          if (here) ...[
+                            const SizedBox(width: 8),
                             Text(
                               'Je bent hier: hoofdstuk ${widget.chapter}',
-                              style: AppTheme.caption.copyWith(
-                                color: AppTheme.ink,
-                                fontWeight: FontWeight.w700,
+                              style: LesText.small.copyWith(
+                                fontWeight: FontWeight.w600,
                               ),
                             ),
+                          ],
                         ],
                       ),
+                      Text(_chapters(part), style: LesText.meta),
                       AnimatedSize(
-                        duration: const Duration(milliseconds: 220),
+                        duration: _fade(context),
+                        curve: Curves.ease,
                         alignment: Alignment.topCenter,
                         child: open && part.desc.isNotEmpty
                             ? Padding(
-                                padding: const EdgeInsets.only(top: 6),
+                                padding: const EdgeInsets.only(top: 3),
                                 child: Text(
                                   part.desc,
-                                  style: AppTheme.bodyLead.copyWith(
-                                    fontSize: 15,
-                                    height: 1.45,
-                                  ),
+                                  style: LesText.p.copyWith(fontSize: 14.5),
                                 ),
                               )
                             : const SizedBox(width: double.infinity),
@@ -766,13 +847,14 @@ class _Read extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        const _Title('Lees zelf'),
-        const SizedBox(height: 10),
-        Text(step.wise, style: AppTheme.bodyLead.copyWith(height: 1.5)),
-        const SizedBox(height: 16),
+        const SizedBox(height: 3),
+        Text('Lees zelf', style: LesText.title),
+        const SizedBox(height: 6),
+        Text(step.wise, style: LesText.p),
+        const SizedBox(height: 12),
         const ReaderControls(),
-        for (final p in step.passages) ...[
-          const SizedBox(height: 12),
+        for (final (i, p) in step.passages.indexed) ...[
+          SizedBox(height: i == 0 ? 10 : 14),
           PassageCard(passage: p),
         ],
       ],
@@ -792,23 +874,31 @@ class _Reflect extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        _Title(step.q),
-        const SizedBox(height: 16),
+        const SizedBox(height: 4),
+        Text(step.q, style: LesText.question),
+        const SizedBox(height: 14),
         TextField(
           controller: controller,
-          minLines: 4,
+          minLines: 5,
           maxLines: 8,
           maxLength: 2000,
           textCapitalization: TextCapitalization.sentences,
-          decoration: const InputDecoration(
+          style: LesText.p.copyWith(color: AppTheme.ink),
+          decoration: InputDecoration(
             hintText: 'Schrijf op wat je bijblijft (mag ook leeg blijven)',
+            hintStyle: LesText.p.copyWith(color: AppTheme.inkFaint),
+            hintMaxLines: 2,
             counterText: '',
+            contentPadding: const EdgeInsets.symmetric(
+              horizontal: 14,
+              vertical: 12,
+            ),
           ),
         ),
         const SizedBox(height: 8),
         Text(
           'Wat je opschrijft vind je terug bij Notities.',
-          style: AppTheme.caption.copyWith(color: AppTheme.inkMuted),
+          style: LesText.small,
         ),
       ],
     );

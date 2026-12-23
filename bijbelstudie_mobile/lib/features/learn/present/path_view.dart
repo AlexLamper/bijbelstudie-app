@@ -2,7 +2,6 @@ import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 
 import '../../../core/sound/app_sound.dart';
 import '../../../core/theme/app_theme.dart';
@@ -20,6 +19,9 @@ const _step = 86.0;
 /// Room the open card takes under its node.
 const _cardSpace = 150.0;
 const _cardWidth = 300.0;
+
+/// Everything on the path is drawn this much smaller than it is laid out.
+const _scale = .94;
 
 /// The path: the current node carries the ring, the START tag and its card; a
 /// finished node opens its card on a tap, a locked one shakes and
@@ -41,6 +43,16 @@ class PathView extends StatefulWidget {
 
   /// Put on the current node, so the screen can scroll to it.
   final GlobalKey currentKey;
+
+  /// Room to leave above the ring of the current node when scrolling to it: the
+  /// START tag, and the section title when one stands right above it.
+  static double above(bool titled) => (titled ? 88 : 56) * _scale;
+
+  /// Whether a section starts at [id].
+  static bool titled(List<LearnNode> nodes, String? id) {
+    final index = nodes.indexWhere((n) => n.id == id);
+    return index >= 0 && _sectionLabels(nodes).containsKey(index);
+  }
 
   @override
   State<PathView> createState() => _PathViewState();
@@ -123,13 +135,16 @@ class _PathViewState extends State<PathView> {
           y += 44;
         }
       }
-      if (i == currentIndex) y += 30;
+      if (i == currentIndex) y += header != null ? 40 : 30;
       placed.add((nodes[i], _wave[i % _wave.length] - base, y));
       y += _step + (i == openIndex && !nodes[i].locked ? _cardSpace : 0);
     }
 
     return LayoutBuilder(
-      builder: (context, constraints) {
+      builder: (context, outer) {
+        final constraints = BoxConstraints.tightFor(
+          width: outer.maxWidth / _scale,
+        );
         final middle = constraints.maxWidth / 2;
         final children = <Widget>[];
         Widget? card;
@@ -155,8 +170,8 @@ class _PathViewState extends State<PathView> {
         for (final (label, centreY) in dividers) {
           children.add(
             Positioned(
-              left: 16,
-              right: 16,
+              left: 20,
+              right: 20,
               top: centreY - 12,
               height: 24,
               child: _SectionDivider(label: label),
@@ -179,7 +194,7 @@ class _PathViewState extends State<PathView> {
                   size: Size.square(size + 22),
                   painter: _RingPainter(
                     track: AppTheme.rule,
-                    arc: AppTheme.teal,
+                    arc: AppTheme.lightTeal,
                   ),
                 ),
               ),
@@ -189,33 +204,7 @@ class _PathViewState extends State<PathView> {
                 left: centre - 60,
                 width: 120,
                 top: top - 84,
-                child: Center(
-                  child: Container(
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: 14,
-                      vertical: 6,
-                    ),
-                    decoration: BoxDecoration(
-                      color: AppTheme.surface,
-                      borderRadius: BorderRadius.circular(10),
-                      border: Border.all(color: AppTheme.rule),
-                      boxShadow: const [
-                        BoxShadow(
-                          color: Color(0x1A111827),
-                          blurRadius: 8,
-                          offset: Offset(0, 2),
-                        ),
-                      ],
-                    ),
-                    child: Text(
-                      'START',
-                      style: AppTheme.bodyStrong.copyWith(
-                        fontWeight: FontWeight.w700,
-                        color: AppTheme.tealStrong,
-                      ),
-                    ),
-                  ),
-                ),
+                child: const Center(child: _StartTag()),
               ),
             );
           }
@@ -248,7 +237,7 @@ class _PathViewState extends State<PathView> {
             card = Positioned(
               left: left,
               width: width,
-              top: top + 45,
+              top: top + 47,
               child: _NodeCard(
                 node: node,
                 caret: centre - left,
@@ -272,7 +261,7 @@ class _PathViewState extends State<PathView> {
               key: ValueKey('locked-${node.id}'),
               left: left,
               width: width,
-              top: top + 42,
+              top: top + 44,
               child: _LockedBubble(
                 caret: middle + x - left,
                 onTap: _hideLocked,
@@ -282,14 +271,22 @@ class _PathViewState extends State<PathView> {
         }
 
         return SizedBox(
-          width: constraints.maxWidth,
+          width: outer.maxWidth,
           // Room for the bubble under a locked last node.
-          height: y + 60,
-          child: GestureDetector(
-            // A tap beside it closes the bubble.
-            behavior: HitTestBehavior.translucent,
-            onTap: _lockedId == null ? null : _hideLocked,
-            child: Stack(clipBehavior: Clip.none, children: children),
+          height: (y + 60) * _scale,
+          child: FittedBox(
+            alignment: Alignment.topLeft,
+            clipBehavior: Clip.none,
+            child: SizedBox(
+              width: constraints.maxWidth,
+              height: y + 60,
+              child: GestureDetector(
+                // A tap beside it closes the bubble.
+                behavior: HitTestBehavior.translucent,
+                onTap: _lockedId == null ? null : _hideLocked,
+                child: Stack(clipBehavior: Clip.none, children: children),
+              ),
+            ),
           ),
         );
       },
@@ -325,6 +322,75 @@ Map<int, String> _sectionLabels(List<LearnNode> nodes) {
   return labels;
 }
 
+/// "START" above the current node, bobbing gently.
+class _StartTag extends StatefulWidget {
+  const _StartTag();
+
+  @override
+  State<_StartTag> createState() => _StartTagState();
+}
+
+class _StartTagState extends State<_StartTag>
+    with SingleTickerProviderStateMixin {
+  late final _bob = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 900),
+  );
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    if (MediaQuery.disableAnimationsOf(context)) {
+      _bob
+        ..stop()
+        ..value = 0;
+    } else if (!_bob.isAnimating) {
+      _bob.repeat(reverse: true);
+    }
+  }
+
+  @override
+  void dispose() {
+    _bob.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    return AnimatedBuilder(
+      animation: _bob,
+      builder: (context, child) => Transform.translate(
+        offset: Offset(0, -5 * Curves.easeInOut.transform(_bob.value)),
+        child: child,
+      ),
+      child: Container(
+        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
+        decoration: BoxDecoration(
+          color: AppTheme.surface,
+          borderRadius: BorderRadius.circular(10),
+          border: Border.all(color: AppTheme.rule),
+          boxShadow: const [
+            BoxShadow(
+              color: Color(0x1A111827),
+              blurRadius: 8,
+              offset: Offset(0, 2),
+            ),
+          ],
+        ),
+        child: Text(
+          'START',
+          style: AppTheme.body.copyWith(
+            height: 1.4,
+            fontWeight: FontWeight.w700,
+            color: AppTheme.tealStrong,
+          ),
+        ),
+      ),
+    );
+  }
+}
+
 /// Duolingo-style separator: a rule, a short title, a rule.
 class _SectionDivider extends StatelessWidget {
   const _SectionDivider({required this.label});
@@ -346,10 +412,7 @@ class _SectionDivider extends StatelessWidget {
               label,
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
-              style: AppTheme.caption.copyWith(
-                fontWeight: FontWeight.w700,
-                color: AppTheme.inkMuted,
-              ),
+              style: AppTheme.meta.copyWith(fontWeight: FontWeight.w700),
             ),
           ),
         ),
@@ -373,7 +436,7 @@ class _Node extends StatefulWidget {
 class _NodeState extends State<_Node> with SingleTickerProviderStateMixin {
   late final AnimationController _shake = AnimationController(
     vsync: this,
-    duration: const Duration(milliseconds: 400),
+    duration: const Duration(milliseconds: 420),
   );
 
   LearnNode get node => widget.node;
@@ -399,16 +462,15 @@ class _NodeState extends State<_Node> with SingleTickerProviderStateMixin {
   }
 
   Widget _icon(Color color) {
-    final s = (size * 0.45).roundToDouble();
-    final path = switch (node.kind) {
-      'practice' => LucideIcons.brain,
-      'chest' => LucideIcons.chest,
-      'test' => LucideIcons.crown,
-      _ =>
-        node.done ? null : (node.locked ? LucideIcons.lock : LucideIcons.play),
+    final (path, s, stroke) = switch (node.kind) {
+      'practice' => (LucideIcons.brain, 23.0, 2.0),
+      'chest' => (LucideIcons.chest, 24.0, 2.0),
+      'test' => (LucideIcons.crown, 23.0, 2.0),
+      _ when node.done => (LucideIcons.check, 29.0, 3.0),
+      _ when node.locked => (LucideIcons.lock, 25.0, 2.0),
+      _ => (LucideIcons.play, 27.0, 2.0),
     };
-    if (path == null) return Icon(Icons.check, size: s + 2, color: color);
-    return LucideIcon(path, size: s, color: color);
+    return LucideIcon(path, size: s, color: color, strokeWidth: stroke);
   }
 
   @override
@@ -417,10 +479,15 @@ class _NodeState extends State<_Node> with SingleTickerProviderStateMixin {
     // In the dark the locked face is a step lighter than a rule, so that its
     // darker edge still stands out from the page.
     final fill = !locked
-        ? AppTheme.teal
+        ? AppTheme.lightTeal
         : AppTheme.isDark
         ? const Color(0xFF454545)
         : AppTheme.rule;
+    final edge = !locked
+        ? AppTheme.tealEdge
+        : AppTheme.isDark
+        ? const Color(0xFF2D2D2D)
+        : const Color(0xFFB8BABE);
     final shape = BorderRadius.all(Radius.elliptical(size / 2, (size - 5) / 2));
     return Semantics(
       button: true,
@@ -432,14 +499,13 @@ class _NodeState extends State<_Node> with SingleTickerProviderStateMixin {
         animation: _shake,
         builder: (context, child) {
           final t = _shake.value;
-          final dx = math.sin(t * math.pi * 6) * 8 * (1 - t);
+          final dx = math.sin(t * math.pi * 6) * 7 * (1 - t);
           return Transform.translate(offset: Offset(dx, 0), child: child);
         },
         child: PressDown(
-          edge: edgeOf(fill),
+          edge: edge,
           radius: shape,
-          depth: 8,
-          pressedScale: 0.93,
+          pressedScale: 1,
           onTap: _tap,
           child: Container(
             width: size,
@@ -464,22 +530,23 @@ class _LockedBubble extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final fill = AppTheme.isDark
-        ? AppTheme.paperSunkenStrong
-        : AppTheme.surface;
+    final fill = AppTheme.surface;
     final still = MediaQuery.disableAnimationsOf(context);
     return LayoutBuilder(
       builder: (context, constraints) => TweenAnimationBuilder<double>(
         tween: Tween(begin: still ? 1 : 0, end: 1),
         duration: const Duration(milliseconds: 220),
-        curve: Curves.easeOutBack,
+        curve: const Cubic(.34, 1.56, .64, 1),
         // Grows out of its own point.
         builder: (context, v, child) => Opacity(
           opacity: v.clamp(0, 1),
-          child: Transform.scale(
-            scale: .8 + .2 * v,
-            alignment: Alignment(caret / constraints.maxWidth * 2 - 1, -1),
-            child: child,
+          child: Transform.translate(
+            offset: Offset(0, 8 * (1 - v)),
+            child: Transform.scale(
+              scale: .92 + .08 * v,
+              alignment: Alignment(caret / constraints.maxWidth * 2 - 1, -1),
+              child: child,
+            ),
           ),
         ),
         child: Semantics(
@@ -494,7 +561,7 @@ class _LockedBubble extends StatelessWidget {
                   margin: const EdgeInsets.only(bottom: 4),
                   padding: const EdgeInsets.symmetric(
                     horizontal: 22,
-                    vertical: 18,
+                    vertical: 16,
                   ),
                   decoration: BoxDecoration(
                     color: fill,
@@ -502,7 +569,7 @@ class _LockedBubble extends StatelessWidget {
                     border: Border.all(color: AppTheme.rule),
                     boxShadow: [
                       BoxShadow(
-                        color: AppTheme.isDark ? edgeOf(fill) : AppTheme.rule,
+                        color: AppTheme.rule,
                         offset: const Offset(0, 4),
                       ),
                     ],
@@ -510,8 +577,7 @@ class _LockedBubble extends StatelessWidget {
                   child: Text(
                     'Rond eerst alle stappen hierboven af om deze te openen',
                     textAlign: TextAlign.center,
-                    style: AppTheme.bodyStrong.copyWith(
-                      fontSize: 15,
+                    style: AppTheme.body.copyWith(
                       height: 1.35,
                       fontWeight: FontWeight.w700,
                       color: AppTheme.inkMuted,
@@ -538,13 +604,13 @@ class _Caret extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Positioned(
-      left: at - 6,
-      top: -6,
+      left: at - 7,
+      top: -7,
       child: Transform.rotate(
         angle: math.pi / 4,
         child: Container(
-          width: 12,
-          height: 12,
+          width: 13,
+          height: 13,
           decoration: BoxDecoration(
             color: fill,
             border: Border(
@@ -560,11 +626,16 @@ class _Caret extends StatelessWidget {
 
 /// Play for what starts, replay for what is done already. A chest is opened,
 /// not played.
-IconData? _startIcon(LearnNode node) => node.kind == 'chest'
+Widget? _startIcon(LearnNode node) => node.kind == 'chest'
     ? null
     : node.done
-    ? Icons.replay_rounded
-    : Icons.play_arrow_rounded;
+    ? LucideIcon(
+        LucideIcons.rotateCcw,
+        size: 16,
+        color: AppTheme.ink,
+        strokeWidth: 2.4,
+      )
+    : const LearnPlay();
 
 class _NodeCard extends StatelessWidget {
   const _NodeCard({
@@ -581,60 +652,61 @@ class _NodeCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Stack(
-      clipBehavior: Clip.none,
-      children: [
-        Container(
-          width: double.infinity,
-          padding: const EdgeInsets.fromLTRB(16, 14, 16, 18),
-          decoration: BoxDecoration(
-            color: AppTheme.surface,
-            borderRadius: BorderRadius.circular(16),
-            border: Border.all(color: AppTheme.rule),
-            boxShadow: const [
-              BoxShadow(
-                color: Color(0x1F111827),
-                blurRadius: 24,
-                offset: Offset(0, 8),
-              ),
-            ],
-          ),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(
-                node.title,
-                style: AppTheme.bodyStrong.copyWith(
-                  fontSize: 16,
-                  fontWeight: FontWeight.w700,
+    final claimed = node.kind == 'chest' && node.done;
+    return LearnReveal.rise(
+      key: ValueKey(node.id),
+      child: Stack(
+        clipBehavior: Clip.none,
+        children: [
+          Container(
+            width: double.infinity,
+            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+            decoration: BoxDecoration(
+              color: AppTheme.surface,
+              borderRadius: BorderRadius.circular(16),
+              border: Border.all(color: AppTheme.rule),
+              boxShadow: [
+                BoxShadow(
+                  color: AppTheme.isDark
+                      ? const Color(0x73000000)
+                      : const Color(0x1F111827),
+                  blurRadius: 24,
+                  offset: const Offset(0, 8),
                 ),
-              ),
-              const SizedBox(height: 2),
-              Text(
-                node.subtitle,
-                style: AppTheme.caption.copyWith(
-                  fontSize: 13,
-                  color: AppTheme.inkMuted,
+              ],
+            ),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(node.title, style: AppTheme.h3),
+                const SizedBox(height: 2),
+                Text(node.subtitle, style: AppTheme.meta),
+                const SizedBox(height: 12),
+                LearnButton(
+                  label: nodeButtonLabel(node),
+                  size: AppButtonSize.medium,
+                  leadingWidget: _startIcon(node),
+                  kind: claimed
+                      ? LearnBtnKind.off
+                      : node.done
+                      ? LearnBtnKind.secondary
+                      : LearnBtnKind.primary,
+                  onPressed: busy || claimed ? null : onStart,
                 ),
-              ),
-              const SizedBox(height: 12),
-              LearnButton(
-                label: node.button,
-                raised: true,
-                leading: _startIcon(node),
-                kind: node.done ? LearnBtnKind.secondary : LearnBtnKind.primary,
-                onPressed: busy || (node.kind == 'chest' && node.done)
-                    ? null
-                    : onStart,
-              ),
-            ],
+              ],
+            ),
           ),
-        ),
-        _Caret(at: caret, fill: AppTheme.surface),
-      ],
+          _Caret(at: caret, fill: AppTheme.surface),
+        ],
+      ),
     );
   }
 }
+
+/// "Start les  +15 XP" as the server sends it, in the words of the design.
+String nodeButtonLabel(LearnNode node) => node.button
+    .replaceAll(RegExp(r'\s+'), ' ')
+    .replaceFirst('Start de toets', 'Begin');
 
 class _RingPainter extends CustomPainter {
   const _RingPainter({required this.track, required this.arc});
@@ -653,7 +725,7 @@ class _RingPainter extends CustomPainter {
     canvas.drawArc(
       rect.deflate(size.width * 0.05),
       -math.pi / 2,
-      math.pi * 0.8,
+      math.pi * 2 * 113 / 283,
       false,
       paint
         ..color = arc

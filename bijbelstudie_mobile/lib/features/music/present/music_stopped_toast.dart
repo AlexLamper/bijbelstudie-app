@@ -41,23 +41,23 @@ class MusicStoppedToast extends StatelessWidget {
           opacity: visible ? 1 : 0,
           duration: reduceMotion ? Duration.zero : const Duration(milliseconds: 250),
           child: AnimatedSlide(
-            offset: visible || reduceMotion ? Offset.zero : const Offset(0, 16 / 46),
+            offset: visible || reduceMotion ? Offset.zero : const Offset(0, 16 / 48),
             duration: reduceMotion ? Duration.zero : const Duration(milliseconds: 350),
             curve: _curve,
             child: Semantics(
               liveRegion: true,
               child: Container(
-                height: 46,
+                height: 48,
                 padding: const EdgeInsets.symmetric(horizontal: 14),
                 decoration: BoxDecoration(
-                  color: AppTheme.paperRaised,
+                  color: AppTheme.surface,
                   borderRadius: BorderRadius.circular(14),
                   border: Border.all(color: AppTheme.rule),
                   boxShadow: musicFloatShadow(),
                 ),
                 child: Row(
                   children: [
-                    LucideIcon(MusicIcons.note, size: 16, color: AppTheme.teal),
+                    LucideIcon(LucideIcons.check, size: 17, color: AppTheme.teal, strokeWidth: 2.4),
                     const SizedBox(width: 10),
                     Expanded(
                       child: Text(
@@ -77,8 +77,8 @@ class MusicStoppedToast extends StatelessWidget {
                           child: Text(
                             'Ongedaan maken',
                             style: text.copyWith(
-                              fontWeight: FontWeight.w600,
-                              color: AppTheme.teal,
+                              fontWeight: FontWeight.w700,
+                              color: AppTheme.tealStrong,
                             ),
                           ),
                         ),

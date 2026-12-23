@@ -43,7 +43,7 @@ class StudyBanner extends StatelessWidget {
         gradient: LinearGradient(
           begin: Alignment.topLeft,
           end: _gradientEnd(study.id),
-          colors: [AppTheme.tealStrong, AppTheme.bannerEnd],
+          colors: [AppTheme.tealFill, AppTheme.bannerEnd],
         ),
       ),
       child: Align(

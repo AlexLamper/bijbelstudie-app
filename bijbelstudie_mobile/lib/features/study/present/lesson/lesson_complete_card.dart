@@ -7,6 +7,7 @@ import 'package:go_router/go_router.dart';
 import '../../../../core/notifications/retention_store.dart';
 import '../../../../core/theme/app_theme.dart';
 import '../../../../core/ui/app_widgets.dart';
+import '../../../../core/ui/app_button.dart';
 import '../../../../core/ui/lucide_icon.dart';
 import '../../../../core/ui/server_image.dart';
 import '../../../studies/present/studies_providers.dart';
@@ -174,7 +175,7 @@ class LessonCompleteCard extends ConsumerWidget {
             Text(
               headline,
               textAlign: TextAlign.center,
-              style: AppTheme.screenTitle.copyWith(fontSize: 27, height: 1.2),
+              style: AppTheme.h1,
             ),
             const SizedBox(height: 8),
             Text(
@@ -245,17 +246,15 @@ class LessonCompleteCard extends ConsumerWidget {
       if (summary.noteId != null)
         Padding(
           padding: const EdgeInsets.fromLTRB(16, 18, 16, 0),
-          child: AppCard(
-            color: AppTheme.tealTint,
-            borderColor: AppTheme.teal,
+          child: AppTile(
             padding: const EdgeInsets.fromLTRB(16, 14, 12, 14),
             onTap: () => context.go('/notes'),
             child: Row(
               children: [
-                Icon(
-                  Icons.edit_note_outlined,
-                  size: 18,
-                  color: AppTheme.tealStrong,
+                LucideIcon(
+                  LucideIcons.notebookPen,
+                  size: 19,
+                  color: AppTheme.inkMuted,
                 ),
                 const SizedBox(width: 10),
                 Expanded(
@@ -264,23 +263,23 @@ class LessonCompleteCard extends ConsumerWidget {
                     children: [
                       Text(
                         'Je toepassing is bewaard als notitie',
-                        style: AppTheme.bodyStrong.copyWith(
-                          color: AppTheme.tealStrong,
-                        ),
+                        style: AppTheme.bodyStrong,
                       ),
                       if (practicesDone > 0)
                         Text(
                           practicesDone == 1
                               ? 'Plus één voornemen voor deze week'
                               : 'Plus $practicesDone voornemens voor deze week',
-                          style: AppTheme.caption.copyWith(
-                            color: AppTheme.tealStrong,
-                          ),
+                          style: AppTheme.caption,
                         ),
                     ],
                   ),
                 ),
-                Icon(Icons.chevron_right, size: 18, color: AppTheme.tealStrong),
+                LucideIcon(
+                  LucideIcons.chevronRight,
+                  size: 18,
+                  color: AppTheme.inkFaint,
+                ),
               ],
             ),
           ),
@@ -438,7 +437,7 @@ class _LessonDone extends ConsumerWidget {
         gradient: LinearGradient(
           begin: Alignment.topCenter,
           end: Alignment.bottomCenter,
-          colors: [AppTheme.tealStrong, AppTheme.teal],
+          colors: [AppTheme.tealFill, AppTheme.lightTeal],
         ),
       ),
     );
@@ -478,7 +477,12 @@ class _LessonDone extends ConsumerWidget {
                             shape: BoxShape.circle,
                             border: Border.all(color: AppTheme.surface, width: 4),
                           ),
-                          child: const Icon(Icons.check_rounded, size: 30, color: Colors.white),
+                          child: const LucideIcon(
+                            LucideIcons.check,
+                            size: 26,
+                            strokeWidth: 3.2,
+                            color: Colors.white,
+                          ),
                         ),
                       ),
                     ),
@@ -498,7 +502,7 @@ class _LessonDone extends ConsumerWidget {
                       Text(
                         lesson.title,
                         textAlign: TextAlign.center,
-                        style: AppTheme.screenTitle.copyWith(fontSize: 28, height: 1.2),
+                        style: AppTheme.h1,
                       ),
                       const SizedBox(height: 6),
                       Text(
@@ -568,7 +572,11 @@ class _LessonDone extends ConsumerWidget {
                       if (summary.noteId != null)
                         TextButton.icon(
                           onPressed: () => context.go('/notes'),
-                          icon: const Icon(Icons.edit_note_outlined, size: 18),
+                          icon: LucideIcon(
+                            LucideIcons.notebookPen,
+                            size: 17,
+                            color: AppTheme.tealStrong,
+                          ),
                           label: const Text('Je antwoord staat bij je notities'),
                         ),
                       const SizedBox(height: 12),
@@ -722,14 +730,22 @@ class _DoneControls extends StatelessWidget {
             if (onClose != null)
               IconButton(
                 tooltip: 'Les sluiten',
-                icon: Icon(Icons.close, color: AppTheme.inkMuted),
+                icon: LucideIcon(
+                  LucideIcons.x,
+                  size: 24,
+                  color: AppTheme.inkMuted,
+                ),
                 onPressed: onClose,
               ),
             const Spacer(),
             if (onOpenAssistant != null)
               IconButton(
                 tooltip: 'AI-assistent',
-                icon: Icon(Icons.smart_toy_outlined, color: AppTheme.inkMuted),
+                icon: LucideIcon(
+                  LucideIcons.bot,
+                  size: 21,
+                  color: AppTheme.inkMuted,
+                ),
                 onPressed: onOpenAssistant,
               ),
           ],

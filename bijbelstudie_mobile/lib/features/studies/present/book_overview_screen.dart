@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../../core/data/bible_books.dart';
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/lucide_icon.dart';
 import 'studies_providers.dart';
 
 /// Every bible book at once, in six canon groups.
@@ -74,10 +75,10 @@ class _AppBar extends StatelessWidget {
             child: GestureDetector(
               behavior: HitTestBehavior.opaque,
               onTap: () => context.pop(),
-              child: Icon(
-                Icons.arrow_back_ios_new,
-                size: 20,
-                color: AppTheme.inkSoft,
+              child: LucideIcon(
+                LucideIcons.chevronLeft,
+                size: 24,
+                color: AppTheme.inkMuted,
               ),
             ),
           ),
@@ -113,7 +114,11 @@ class _AppBar extends StatelessWidget {
             child: GestureDetector(
               behavior: HitTestBehavior.opaque,
               onTap: () => context.push('/search'),
-              child: Icon(Icons.search, size: 19, color: AppTheme.inkMuted),
+              child: LucideIcon(
+                LucideIcons.search,
+                size: 20,
+                color: AppTheme.inkMuted,
+              ),
             ),
           ),
         ],
