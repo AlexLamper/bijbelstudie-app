@@ -3,7 +3,6 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/api/api_client.dart';
 import '../../auth/present/auth_controller.dart';
-import '../../progress_tree/domain/public_tree_card.dart';
 
 final groupsRepositoryProvider = Provider((ref) {
   return GroupsRepository(ref.watch(apiClientProvider));
@@ -60,7 +59,6 @@ class GroupMember {
     required this.role,
     required this.isSelf,
     this.image,
-    this.progressTree,
   });
 
   final String userId;
@@ -68,12 +66,6 @@ class GroupMember {
   final String role;
   final bool isSelf;
   final String? image;
-
-  /// The member's progress tree, enough to draw it. Null when switched off or
-  /// when the server predates the card.
-  /// From the `levensboom` wire key, which keeps the old word for installed
-  /// builds and for the stored field (see the website's models/User.js).
-  final PublicTreeCard? progressTree;
 
   bool get isLeader => role == 'leader';
 
@@ -84,7 +76,6 @@ class GroupMember {
       role: json['role'] as String? ?? 'member',
       isSelf: json['isSelf'] as bool? ?? false,
       image: json['image'] as String?,
-      progressTree: PublicTreeCard.fromJson(json['levensboom']),
     );
   }
 }

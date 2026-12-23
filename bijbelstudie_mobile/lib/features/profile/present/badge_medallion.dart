@@ -4,14 +4,12 @@ import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
 import '../domain/profile_stats.dart';
 
-/// One badge as a medallion: a tinted disc inside a ring, the way the
-/// ProgressTree avatar wears its XP ring.
+/// One badge as a medallion: a tinted disc inside a ring.
 ///
 /// Three states share one shape, so a row of them reads as a collection rather
 /// than as three kinds of tile:
 /// - earned: a gradient sheen fills the disc, the ring is solid in the tone
-///   and a soft tone-coloured glow lifts it off the page - the same reward
-///   language as the lesson-complete card's level-up glow;
+///   and a soft tone-coloured glow lifts it off the page;
 /// - underway: a faintly tone-tinted disc, the ring drawn as far as the
 ///   progress goes over a tone-tinted track;
 /// - untouched: a flat grey disc, the ring a neutral hairline, and a small
@@ -68,9 +66,7 @@ class BadgeMedallion extends StatelessWidget {
                     ),
                   ),
                 ),
-              // A soft glow behind an earned badge - the same lift the
-              // lesson-complete card gives a levelled-up tree, scaled to a
-              // medallion and inset so the blur stays inside this box rather
+              // A soft glow behind an earned badge, inset so the blur stays inside this box rather
               // than spilling onto whatever it overlaps in a cluster or grid.
               if (earned)
                 Positioned.fill(

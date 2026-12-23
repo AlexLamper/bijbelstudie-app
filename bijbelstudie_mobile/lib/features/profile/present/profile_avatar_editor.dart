@@ -6,7 +6,7 @@ import 'package:image_picker/image_picker.dart';
 
 import '../../../core/theme/app_theme.dart';
 import '../../dashboard/present/dashboard_providers.dart';
-import '../../progress_tree/present/progress_tree_celebration.dart';
+import '../../progress_tree/present/level_up_celebration.dart';
 import '../../progress_tree/present/progress_tree_providers.dart';
 import '../data/profile_model.dart';
 import '../data/profile_repository.dart';
@@ -250,9 +250,8 @@ enum _AvatarAction { camera, gallery, replace, remove }
 
 /// Fires the level-up celebration from the Profiel tab.
 ///
-/// This used to live inside `ProgressTreeAvatar`, which the profile header
-/// dropped when the tree gave way to a photo. Without a host here a level-up
-/// earned on the website since the last open would never be celebrated. The
+/// Without a host here a level-up earned on the website since the last open
+/// would not be celebrated on this tab. The
 /// Start tab (`DailyGoalHeaderButton`) and the lesson screen keep their own
 /// listeners. Renders nothing.
 class LevelUpCelebrationHost extends ConsumerStatefulWidget {
@@ -277,14 +276,11 @@ class _LevelUpCelebrationHostState
     _celebrating = true;
     WidgetsBinding.instance.addPostFrameCallback((_) async {
       if (!mounted) return;
-      await showProgressTreeCelebration(
+      await showLevelUpCelebration(
         context,
         ref,
-        seed: tree.seed,
         level: pending,
-        avatar: tree.avatar,
         reducedMotion: tree.reducedMotion,
-        tree: tree,
       );
       _celebrating = false;
     });

@@ -7,11 +7,11 @@ import '../../../core/notifications/permission_moment.dart'
     show maybeAskAfterFriendAction;
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
-import '../../progress_tree/present/studio/progress_tree_studio_screen.dart' show publicProfileUrl;
 import '../../dashboard/present/widgets/home_header_actions.dart' show StreakFlamePill;
 import '../data/friend_models.dart';
 import '../data/friends_failure.dart';
 import '../data/friends_repository.dart';
+import '../domain/public_profile_url.dart';
 import 'friend_block_action.dart';
 import 'friend_post_card.dart' show FriendAvatar;
 import 'friend_tap_target.dart';
@@ -92,7 +92,7 @@ String theirKringTitle(String name) => 'Vrienden van $name';
 String noOtherFriendsLabel(String name) => 'Buiten jou heeft $name nog geen vrienden.';
 
 /// The way on to `/gebruiker/<id>`, shown only when that page exists.
-String publicTreeLabel(String name) => 'Bekijk de boom van $name';
+String publicProfileLabel(String name) => 'Bekijk het profiel van $name';
 
 /// The confirm title, the same sentence a kring row asks.
 String removeConfirmTitle(String name) => '$name uit je kring halen?';
@@ -131,9 +131,9 @@ FriendKringState theirKringState(List<FriendSummary>? friends) {
 
 /// `/vriendenkring/:userId` - one person, from `GET /api/v1/friends/:userId`.
 ///
-/// The better link target than the public tree page: that one is opt-in and
+/// The better link target than the public profile page: that one is opt-in and
 /// 404s for everyone who did not switch it on, while this answers for anyone
-/// the reader is allowed to look at. It links on to the tree only when
+/// the reader is allowed to look at. It links on to that page only when
 /// [FriendSummary.publicProfile] says that page is there.
 ///
 /// What is shown is graded by the server, not here: a non-friend's `streak`
@@ -237,7 +237,7 @@ class _FriendProfileScreenState extends ConsumerState<FriendProfileScreen> {
     if (ok) await _reload();
   }
 
-  Future<void> _openTree() async {
+  Future<void> _openPublicProfile() async {
     final uri = Uri.tryParse(publicProfileUrl(widget.userId));
     if (uri == null) return;
     await launchUrl(uri, mode: LaunchMode.externalApplication);
@@ -271,7 +271,7 @@ class _FriendProfileScreenState extends ConsumerState<FriendProfileScreen> {
         onInvite: _invite,
         onRemove: _remove,
         onBlock: _block,
-        onOpenTree: _openTree,
+        onOpenPublicProfile: _openPublicProfile,
       );
     }
 
@@ -342,7 +342,7 @@ class _ProfileBody extends StatelessWidget {
     required this.onInvite,
     required this.onRemove,
     required this.onBlock,
-    required this.onOpenTree,
+    required this.onOpenPublicProfile,
   });
 
   final FriendProfileView view;
@@ -351,7 +351,7 @@ class _ProfileBody extends StatelessWidget {
   final Future<void> Function() onInvite;
   final Future<void> Function(String name) onRemove;
   final Future<void> Function(String name) onBlock;
-  final Future<void> Function() onOpenTree;
+  final Future<void> Function() onOpenPublicProfile;
 
   @override
   Widget build(BuildContext context) {
@@ -473,15 +473,15 @@ class _ProfileBody extends StatelessWidget {
                   style: AppTheme.caption.copyWith(fontSize: 13),
                 ),
               ],
-              // The one place the public tree page is still worth linking: a
+              // The one place the public profile page is still worth linking: a
               // deliberate way on to it, shown only when its owner opted in.
-              if (person.hasPublicTree) ...[
+              if (person.hasPublicProfile) ...[
                 const SizedBox(height: 6),
                 Align(
                   alignment: Alignment.centerLeft,
                   child: TextButton(
-                    onPressed: onOpenTree,
-                    child: Text(publicTreeLabel(name)),
+                    onPressed: onOpenPublicProfile,
+                    child: Text(publicProfileLabel(name)),
                   ),
                 ),
               ],

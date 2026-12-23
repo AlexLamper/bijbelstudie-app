@@ -226,7 +226,7 @@ class FriendSummary {
   /// to turn it into a line.
   final int? mutualCount;
 
-  /// Whether `/gebruiker/<userId>` - this person's public progress tree - exists.
+  /// Whether `/gebruiker/<userId>` - this person's public profile page - exists.
   ///
   /// Optional and additive like [mutualCount] (`publicProfile?: boolean` in
   /// `lib/friends/types.ts`, derived server-side from `isPublicTree`): an
@@ -235,8 +235,8 @@ class FriendSummary {
   /// not a link, so only an explicit `true` opens the way on.
   final bool? publicProfile;
 
-  /// True only when the public tree page is known to be there.
-  bool get hasPublicTree => publicProfile == true;
+  /// True only when the public profile page is known to be there.
+  bool get hasPublicProfile => publicProfile == true;
 
   /// Whether the count is known at all. [mutualCount] of 0 is known-zero.
   bool get hasMutualCount => mutualCount != null;
@@ -277,7 +277,7 @@ class FriendSummary {
       // No `?? 0`: an absent field has to stay absent all the way to the UI.
       mutualCount: (json['mutualCount'] as num?)?.toInt(),
       // Likewise absent-safe: anything that is not a real boolean stays null,
-      // which reads as "no public tree page".
+      // which reads as "no public profile page".
       publicProfile: json['publicProfile'] is bool ? json['publicProfile'] as bool : null,
     );
   }

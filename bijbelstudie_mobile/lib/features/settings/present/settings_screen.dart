@@ -18,8 +18,8 @@ import '../../friends/present/contacts/contact_discovery_providers.dart'
     show contactDiscoveryOfferedProvider;
 import '../../friends/present/contacts/findable_switch.dart';
 import '../../music/data/music_tracks.dart';
+import '../../friends/domain/public_profile_url.dart';
 import '../../progress_tree/present/progress_tree_providers.dart';
-import '../../progress_tree/present/studio/progress_tree_studio_screen.dart' show publicProfileUrl;
 import '../../notes/data/notes_repository.dart';
 import '../../studies/present/studies_providers.dart';
 import '../data/notification_prefs.dart';
@@ -124,7 +124,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
 
           const _NotificationsSection(),
 
-          const _ProgressTreeSection(),
+          const _ProgressSection(),
 
           const _VriendenkringSection(),
 
@@ -550,54 +550,52 @@ class _SubHeading extends StatelessWidget {
   }
 }
 
-/// The progress tree controls, mirroring the website's Instellingen section.
-///
-/// Turning the tree off is purely visual - XP, levels and badges keep accruing
-/// - which the copy has to say out loud, or the toggle reads as "stop counting
-/// my progress".
-class _ProgressTreeSection extends ConsumerWidget {
-  const _ProgressTreeSection();
+/// Voortgang: calmer motion and the public profile page, mirroring the
+/// website's Instellingen section.
+class _ProgressSection extends ConsumerWidget {
+  const _ProgressSection();
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final tree = ref.watch(treeStateProvider).value;
+    final progress = ref.watch(treeStateProvider).value;
     final notifier = ref.read(treeStateProvider.notifier);
+    // `disabled` is the retired "Boom tonen" switch. The server hides the
+    // public page while it is set, so switching the page on clears it.
+    final isPublic = progress != null && progress.publicProfile && !progress.disabled;
 
     return _SettingsGroup(
       title: 'Voortgang',
       children: [
         SettingsRow(
-          label: 'Boom tonen',
-          subtitle: 'Je XP, niveau en beloningen lopen door',
-          switchValue: !(tree?.disabled ?? false),
-          onSwitchChanged: tree == null
-              ? null
-              : (value) => notifier.setPrefs(disabled: !value),
-        ),
-        SettingsRow(
           label: 'Minder beweging',
-          subtitle: 'Geen wiegen, deeltjes of groei-animatie',
-          switchValue: tree?.reducedMotion ?? false,
-          onSwitchChanged: tree == null
+          subtitle: 'Geen animaties bij je reeks en je lessen',
+          switchValue: progress?.reducedMotion ?? false,
+          onSwitchChanged: progress == null
               ? null
               : (value) => notifier.setPrefs(reducedMotion: value),
         ),
         SettingsRow(
           label: 'Openbaar profiel',
           subtitle:
-              'Een pagina op de website met je boom, je voornaam, je niveau en je '
+              'Een pagina op de website met je voornaam, je niveau en je '
               'beloningen. Nooit je e-mail, reeks of leesgeschiedenis.',
-          switchValue: tree?.publicProfile ?? false,
-          onSwitchChanged:
-              tree == null ? null : (value) => notifier.setPublicProfile(value),
+          switchValue: isPublic,
+          onSwitchChanged: progress == null
+              ? null
+              : (value) async {
+                  if (value && progress.disabled) {
+                    await notifier.setPrefs(disabled: false);
+                  }
+                  await notifier.setPublicProfile(value);
+                },
         ),
-        if (tree != null && tree.publicProfile) ...[
+        if (isPublic) ...[
           SettingsRow(
             label: 'Kopieer link',
             trailing: Icon(Icons.link, size: 20, color: AppTheme.teal),
             onTap: () async {
               await Clipboard.setData(
-                ClipboardData(text: publicProfileUrl(tree.seed)),
+                ClipboardData(text: publicProfileUrl(progress.seed)),
               );
               if (context.mounted) {
                 ScaffoldMessenger.of(context).showSnackBar(
@@ -615,7 +613,7 @@ class _ProgressTreeSection extends ConsumerWidget {
             // The page lives on the website; it opens in the browser, like
             // every other external link in the app.
             onTap: () {
-              final uri = Uri.tryParse(publicProfileUrl(tree.seed));
+              final uri = Uri.tryParse(publicProfileUrl(progress.seed));
               if (uri != null) {
                 launchUrl(uri, mode: LaunchMode.externalApplication);
               }

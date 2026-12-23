@@ -15,21 +15,20 @@ Feature-first clean architecture under `bijbelstudie_mobile/lib/`:
   chapter cache), `data/bible_books.dart`, `notifications/`, `preview/`.
 - `features/<name>/` — each with `data/` (repositories, models, local storage),
   `domain/` (entities), `present/` (screens + Riverpod providers).
-  Features: `ai auth bible commentary daily_goal dashboard feedback groups levensboom notes
+  Features: `ai auth bible commentary daily_goal dashboard feedback groups notes progress_tree
   onboarding premium profile resources search settings studies study`.
 - `features/daily_goal/` is the Duolingo-style daily goal (5/10/15/20 minutes, stored
   server-side at `/api/v1/daily-goal`), the reading clock that counts foreground time
   on reading screens, and Start's progress strip (goal ring + level + XP bar).
   Reminder frequency is decided by `core/notifications/reminder_policy.dart`
   (cap 2/day, 1 for readers who ignore them; at most 5 armed per open, 3 for them).
-- `features/progress_tree/` is the tree avatar - "Voortgang" to the reader, "je
-  boom" for the object, `progressTree`/`ProgressTree` in code. `domain/tree_generator.dart`,
-  `species.dart`, `catalog.dart`, `stages.dart` mirror `lib/progressTree/*.ts` in the
-  website repo line for line; `test/progress_tree_growth_test.dart` holds the website's own
-  outputs and asserts the same numbers. Edit both repos in one pass.
-  Three things keep the old word `levensboom` on purpose: the `levensboom` key in
-  the payloads this app parses, the `/levensboom` endpoint, and the analytics ids
-  (`levensboom`, `app_levensboom`). They are wire and history, not naming.
+- `features/progress_tree/` holds level, XP, streak, freezes and badges (`treeStateProvider`,
+  the XP bus, the level-up card). Only the name is left of the progress tree: the tree, its
+  scenes and its studio were scrapped in Dec 2026 for the learning path, so never show or
+  mention a tree ("je boom") to the reader; `/profile/boom` redirects to `/profile`.
+  `domain/level_curve.dart` must keep the server's numbers. The word `levensboom` stays in the
+  payload key and the `/levensboom` endpoint, `tree_*` in analytics ids and notification types:
+  wire and history. The server still sends tree fields; `TreeState.fromJson` ignores them.
 - `features/leerpad/` holds the interactive lessons inside "Mijn pad": one JSON per study in
   `assets/leerpad/<studyId>.json` plus `data/leerpad_index.g.dart`, both WRITTEN BY
   `python3 lessen/bouw.py` - edit the lesson in `lessen/uit/<studyId>/<chapter>.json` and rebuild.

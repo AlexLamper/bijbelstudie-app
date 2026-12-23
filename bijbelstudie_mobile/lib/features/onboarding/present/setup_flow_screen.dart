@@ -18,7 +18,6 @@ import '../../premium/data/paywall_goal.dart';
 import '../../premium/present/pro_access_provider.dart';
 import '../../profile/data/profile_repository.dart';
 import '../../profile/present/profile_provider.dart';
-import '../../progress_tree/present/progress_tree_providers.dart';
 import '../../settings/data/notification_prefs.dart';
 import '../../settings/data/reading_settings.dart';
 import '../../widget/present/widget_setup.dart';
@@ -79,7 +78,7 @@ const _kExperienceKey = 'onboarding_bible_experience';
 /// 7. Widget
 /// 8. Proefperiode - then the paywall, then the tour.
 ///
-/// Reading preferences, theme and the tree are no longer asked: they keep
+/// Reading preferences, and theme are not asked: they keep
 /// their defaults and stay in Instellingen. The daily goal is asked on the
 /// first open of Start instead.
 ///
@@ -202,14 +201,6 @@ class _SetupFlowScreenState extends ConsumerState<SetupFlowScreen> {
         if (settings.dailyReminderMinutes != null)
           'reminderMinutes': settings.dailyReminderMinutes,
       });
-    } catch (_) {}
-
-    // The tree step is gone; plant the default species so the tree exists
-    // from the first chapter on. Changeable later in the studio.
-    try {
-      await ref
-          .read(treeStateProvider.notifier)
-          .plant(ref.read(plantChoiceProvider));
     } catch (_) {}
 
     if (!mounted) return;

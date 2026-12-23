@@ -12,8 +12,8 @@ import 'dashboard_models.dart';
 final dashboardRepositoryProvider = Provider((ref) {
   return DashboardRepository(
     ref.watch(apiClientProvider),
-    // Read lazily inside the callback, so this provider does not depend on the
-    // tree - the dashboard has to work whether or not anything is watching it.
+    // Read lazily inside the callback, so this provider does not depend on
+    // the level state - the dashboard has to work whether or not anything is watching it.
     onXp: (xp) => ref.read(treeAnimationEventProvider.notifier).push(xp),
     onStreak: (echo) => ref.read(streakEchoProvider.notifier).push(echo),
   );
@@ -29,8 +29,8 @@ class DashboardRepository {
 
   final ApiClient _apiClient;
 
-  /// Forwards the `xp` a call earned to the progress tree, so the tree animates
-  /// without a second request. See [XpSink].
+  /// Forwards the `xp` a call earned to the reader's level state, so the XP bar
+  /// moves without a second request. See [XpSink].
   ///
   /// Private on purpose: `preview_data.dart` and the widget tests `implements`
   /// this class, and a public field would oblige every one of those fakes to

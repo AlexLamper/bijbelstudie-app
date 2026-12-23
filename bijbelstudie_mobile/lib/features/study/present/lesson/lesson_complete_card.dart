@@ -4,7 +4,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
-import '../../../../core/analytics/analytics.dart';
 import '../../../../core/notifications/retention_store.dart';
 import '../../../../core/theme/app_theme.dart';
 import '../../../../core/ui/app_widgets.dart';
@@ -13,13 +12,10 @@ import '../../../../core/ui/server_image.dart';
 import '../../../studies/present/studies_providers.dart';
 import '../../../learn/present/learn_sheets.dart';
 import '../../../learn/present/learn_ui.dart';
-import '../../../progress_tree/domain/catalog.dart';
-import '../../../progress_tree/domain/growth.dart' show levelForXp, positionForXp, taper;
+import '../../../progress_tree/domain/level_curve.dart' show positionForXp;
 import '../../../progress_tree/domain/tree_state.dart';
-import '../../../progress_tree/present/progress_tree_avatar.dart';
+import '../../../progress_tree/present/level_medal.dart';
 import '../../../progress_tree/present/progress_tree_providers.dart';
-import '../../../progress_tree/present/tree_analytics.dart';
-import '../../../progress_tree/present/tree_view.dart';
 import '../../../profile/domain/profile_stats.dart' show BadgeCatalog;
 import '../../domain/chapter_study_models.dart';
 import '../../domain/lesson_models.dart';
@@ -35,18 +31,17 @@ import '../../domain/lesson_models.dart';
 String _newBadgeLabel(String id) =>
     BadgeCatalog.serverBadges[id]?.label ?? 'Nieuwe beloning';
 
-/// What a finished lesson looks like: what it did to the reader's tree, what
-/// it earned, and the way on.
+/// What a finished lesson looks like: what it earned, where the level stands
+/// now, and the way on.
 ///
 /// Rendered in place of the step body rather than as a dialog - finishing is
 /// part of the lesson, and a modal over it reads as an interruption of
 /// something that is actually over. The level-up dialog is the one exception,
-/// and the shell fires that, not this card: the card shows the tree as it now
+/// and the shell fires that, not this card: the card shows the level as it now
 /// stands and what this lesson added, and leaves the celebrating to it.
 ///
-/// The sections settle in from the top down, the tree growing its newest tips
-/// as they do, so the page reads as something that just happened rather than
-/// a report of it. All of that is off when motion is reduced.
+/// The sections settle in from the top down while the level ring fills, so the
+/// page reads as something that just happened. All of that is off when motion is reduced.
 class LessonCompleteCard extends ConsumerWidget {
   const LessonCompleteCard({
     super.key,
@@ -74,8 +69,8 @@ class LessonCompleteCard extends ConsumerWidget {
   /// card because they are the half of that step the note does not carry.
   final int practicesDone;
 
-  /// Leaves the lesson. The finished state has no top bar of its own - the
-  /// hero runs to the top of the screen - so the close sits on the hero.
+  /// Leaves the lesson. The finished state has no top bar of its own, so the
+  /// card carries the close itself.
   final VoidCallback? onClose;
 
   /// Opens the AI assistant, kept reachable from the finished state because
@@ -99,18 +94,13 @@ class LessonCompleteCard extends ConsumerWidget {
         lesson.outline.where((entry) => entry.completed).length +
         (alreadyCounted ? 0 : 1);
     final tree = ref.watch(treeStateProvider).value;
-
-    final hasTree =
-        tree != null &&
-        !tree.disabled &&
-        tree.seed.isNotEmpty;
     final still =
         tree?.reducedMotion == true ||
         MediaQuery.maybeDisableAnimationsOf(context) == true;
 
     // The streak as it stands after this lesson. The retention store mirrored
     // the completion before this card was built and adopts the server's count
-    // once the bump comes back; the tree state carries the server's count as
+    // once the bump comes back; the level state carries the server's count as
     // fetched before the lesson. The higher of the two is the fresher, and
     // neither runs ahead of the truth by more than the lesson just finished.
     final streak = math.max(
@@ -141,22 +131,14 @@ class LessonCompleteCard extends ConsumerWidget {
     final eyebrow = repeat ? 'Hoofdstuk opnieuw bestudeerd' : 'Hoofdstuk bestudeerd';
     final accentText = AppTheme.tealStrong;
 
-    // Where the tree's level bar stands now, and where it stood before this
-    // lesson's XP landed. Exact while the level held; after a level-up the new
-    // level started from nothing, so the bar is all growth.
     final gained = repeat ? 0 : summary.xpAwarded;
     final grew = gained > 0;
     final levelledUp = grew && summary.levelledUp;
-    final unlocked = levelledUp && tree != null
-        ? itemsUnlockedAtLevel(tree.level)
-        : const <CatalogItem>[];
 
     final headline = _headline(
-      tree: tree,
-      hasTree: hasTree,
+      level: tree?.level,
       repeat: repeat,
       levelledUp: levelledUp,
-      grew: grew,
       lessonTitle: chapter.ref.label,
     );
 
@@ -164,14 +146,9 @@ class LessonCompleteCard extends ConsumerWidget {
       '${lesson.passage.reference} gelezen in '
       '${formatStudyMinutes(lesson.estimatedMinutes)}.',
     );
-    if (hasTree && !repeat) {
+    if (tree != null && !repeat) {
       detail.write(
         ' Nog ${tree.xpToNextLevel} XP tot niveau ${tree.level + 1}.',
-      );
-    }
-    if (unlocked.isNotEmpty) {
-      detail.write(
-        ' Nieuw ontgrendeld: ${unlocked.map((i) => i.name).join(', ')}.',
       );
     }
     detail.write(
@@ -317,24 +294,18 @@ class LessonCompleteCard extends ConsumerWidget {
           child: ListView(
             padding: EdgeInsets.zero,
             children: [
-              if (hasTree)
+              _DoneControls(onClose: onClose, onOpenAssistant: onOpenAssistant),
+              if (tree != null)
                 _Entrance(
                   order: 0,
                   animate: !still,
-                  // The tree comes toward the reader; everything under it rises.
+                  // The medal comes toward the reader; everything under it rises.
                   scale: true,
-                  child: _ProgressTreeHero(
-                    tree: tree,
-                    summary: summary,
-                    repeat: repeat,
-                    still: still,
-                    onClose: onClose,
-                    onOpenAssistant: onOpenAssistant,
-                  ),
+                  child: _LevelHero(state: tree, gained: gained, still: still),
                 ),
               for (var i = 0; i < sections.length; i++)
                 _Entrance(
-                  order: hasTree ? i + 1 : i,
+                  order: tree != null ? i + 1 : i,
                   animate: !still,
                   child: sections[i],
                 ),
@@ -393,21 +364,17 @@ class LessonCompleteCard extends ConsumerWidget {
     );
   }
 
-  /// The one line that says what just happened. The tree is the subject
-  /// whenever there is one and it grew; otherwise the lesson is.
+  /// The one line that says what just happened.
   static String _headline({
-    required TreeState? tree,
-    required bool hasTree,
+    required int? level,
     required bool repeat,
     required bool levelledUp,
-    required bool grew,
     required String lessonTitle,
   }) {
-    if (!hasTree) return lessonTitle;
+    if (level == null) return lessonTitle;
     if (repeat) return 'Deze les telde al mee';
-    if (levelledUp) return 'Je boom groeide naar niveau ${tree!.level}';
-    if (grew) return 'Je boom groeide';
-    return 'Je voortgang';
+    if (levelledUp) return 'Je bent nu niveau $level';
+    return lessonTitle;
   }
 }
 
@@ -693,185 +660,79 @@ class _Figure extends StatelessWidget {
   }
 }
 
-/// The tree at the end of a lesson, full width and 300 tall.
-///
-/// The XP grant has already reached the tree state through the animation bus
-/// by the time this builds, so the tree drawn is the result. When the lesson
-/// grew the tree, it grows from where it stood before this lesson's XP to
-/// where it stands now (growth v2, PROGRESS_TREE_GROWTH_PLAN.md §9.2): within a
-/// level the young wood lengthens and the camera eases out a little; across a
-/// level-up the new wood grows out of its parent's tip. So the change is seen
-/// happening rather than found done. The website's `LessonTreeMoment`.
-///
-/// It used to be a bordered card inset in the page with a headline and an XP
-/// bar under it. Run to the edges instead, the tree is the screen, and the
-/// numbers it was captioned with read better as the figure strip below.
-class _ProgressTreeHero extends ConsumerStatefulWidget {
-  const _ProgressTreeHero({
-    required this.tree,
-    required this.summary,
-    required this.repeat,
-    required this.still,
-    this.onClose,
-    this.onOpenAssistant,
-  });
+/// The level at the end of a chapter: a medal whose ring fills from where the
+/// reader stood before this lesson's XP to where they stand now. After a
+/// level-up it fills the old level first and goes on in the new one.
+class _LevelHero extends StatelessWidget {
+  const _LevelHero({required this.state, required this.gained, required this.still});
 
-  final TreeState tree;
-  final CompletionSummary summary;
-  final bool repeat;
+  /// Already includes this lesson's XP: the grant lands before this builds.
+  final TreeState state;
+  final int gained;
   final bool still;
-  final VoidCallback? onClose;
-  final VoidCallback? onOpenAssistant;
-
-  @override
-  ConsumerState<_ProgressTreeHero> createState() => _ProgressTreeHeroState();
-}
-
-class _ProgressTreeHeroState extends ConsumerState<_ProgressTreeHero> {
-  static const double _height = 300;
-
-  /// Where the tree stood before this lesson's XP. Captured once: a later
-  /// grant on the same screen (a streak, a note) must not replay the growth
-  /// under the reader; it only moves the target.
-  TreeFrom? _from;
-
-  @override
-  void initState() {
-    super.initState();
-    // The in-level growth moment (PROGRESS_TREE_GROWTH_PLAN.md §9.2, §13): where
-    // the tree stood before this lesson's XP and where it stands now. Once per
-    // finished lesson, and only when it actually grew the tree.
-    final gained = widget.repeat ? 0 : widget.summary.xpAwarded;
-    if (gained > 0) {
-      final tree = widget.tree;
-      final xpBefore = math.max(0, tree.xp - gained);
-      final levelBefore = levelForXp(xpBefore);
-      _from = TreeFrom(level: levelBefore, frac: positionForXp(xpBefore) - levelBefore);
-      final before = taper(positionForXp(tree.xp - gained), tree.floor);
-      trackTree(ref, AnalyticsEvents.treeGrowthMoment, {
-        'fromPos': before.toStringAsFixed(3),
-        'toPos': tree.position.toStringAsFixed(3),
-      });
-    }
-  }
 
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final tree = widget.tree;
-    final still = widget.still;
-    final onClose = widget.onClose;
-    final onOpenAssistant = widget.onOpenAssistant;
-    // kGoldRing rather than the design's #CA9A16: the same gold already rings
-    // the avatar on Profiel and Mijn voortgang, and two golds a tab apart is
-    // worse than one that is a shade off.
-    final gold = tree.avatar.ring == TreeRing.goud;
-    final accent = gold ? kGoldRing : AppTheme.teal;
+    final now = state.level + state.progress.clamp(0.0, 1.0);
+    final before = gained > 0 ? math.min(now, positionForXp(state.xp - gained)) : now;
 
-    return SizedBox(
-      height: _height,
-      child: Stack(
-        fit: StackFit.expand,
-        children: [
-          ColoredBox(color: AppTheme.tealSoft),
-          Semantics(
-            image: true,
-            label: 'Je voortgang, niveau ${tree.level}, ${tree.stage.name}',
-            child: GestureDetector(
-              // The same place the profile avatar leads: the tree in full.
-              onTap: () => context.push('/profile/boom'),
-              // From the position before the grant to the one after it, over
-              // `tween.growMs` (1200 ms) within a level; under reduced motion
-              // the end state shows at once.
-              child: TreeView(
-                seed: tree.seed,
-                level: tree.level,
-                frac: tree.progress,
-                floor: tree.floor,
-                from: _from,
-                health: tree.health,
-                species: tree.avatar.species,
-                scene: tree.avatar.scene,
-                animal: tree.avatar.animal,
-                reducedMotion: still,
-              ),
-            ),
+    return Column(
+      children: [
+        const SizedBox(height: 8),
+        // The begin only counts on the first build, so XP that lands later on
+        // this screen moves the ring on instead of replaying it.
+        TweenAnimationBuilder<double>(
+          tween: Tween(begin: still ? now : before, end: now),
+          duration: still ? Duration.zero : const Duration(milliseconds: 1200),
+          curve: Curves.easeInOutCubic,
+          builder: (_, at, _) {
+            final level = math.min(at.floor(), state.level);
+            return LevelMedal(level: level, progress: at - level);
+          },
+        ),
+        const SizedBox(height: 10),
+        ExcludeSemantics(
+          child: Text(
+            'Niveau',
+            style: AppTheme.caption.copyWith(color: AppTheme.inkMuted),
           ),
-          Positioned(
-            left: 16,
-            bottom: 16,
-            child: Row(
-              children: [
-                _Pill(text: 'Niveau ${tree.level}', background: accent),
-                const SizedBox(width: 8),
-                _Pill(
-                  text: tree.stage.name,
-                  background: const Color(0x8C111827),
-                ),
-              ],
-            ),
-          ),
-          SafeArea(
-            bottom: false,
-            child: Padding(
-              padding: const EdgeInsets.fromLTRB(16, 10, 16, 0),
-              child: Row(
-                children: [
-                  if (onClose != null)
-                    _HeroButton(
-                      icon: Icons.close,
-                      label: 'Les sluiten',
-                      onTap: onClose,
-                    ),
-                  const Spacer(),
-                  if (onOpenAssistant != null)
-                    _HeroButton(
-                      icon: Icons.smart_toy_outlined,
-                      label: 'AI-assistent',
-                      onTap: onOpenAssistant,
-                    ),
-                ],
-              ),
-            ),
-          ),
-        ],
-      ),
+        ),
+      ],
     );
   }
 }
 
-/// A control floating over the tree: a translucent white disc, so it reads on
-/// a painted scene without a border of its own.
-class _HeroButton extends StatelessWidget {
-  const _HeroButton({
-    required this.icon,
-    required this.label,
-    required this.onTap,
-  });
+/// Close and AI assistant, in the place of the lesson's top bar.
+class _DoneControls extends StatelessWidget {
+  const _DoneControls({this.onClose, this.onOpenAssistant});
 
-  final IconData icon;
-  final String label;
-  final VoidCallback onTap;
+  final VoidCallback? onClose;
+  final VoidCallback? onOpenAssistant;
 
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-
-    return Semantics(
-      button: true,
-      label: label,
-      child: GestureDetector(
-        behavior: HitTestBehavior.opaque,
-        onTap: onTap,
-        child: Container(
-          width: 34,
-          height: 34,
-          alignment: Alignment.center,
-          decoration: BoxDecoration(
-            color: Colors.white.withValues(alpha: 0.7),
-            shape: BoxShape.circle,
-          ),
-          child: Icon(icon, size: 17, color: AppTheme.lightInkSoft),
+    return SafeArea(
+      bottom: false,
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(8, 4, 8, 0),
+        child: Row(
+          children: [
+            if (onClose != null)
+              IconButton(
+                tooltip: 'Les sluiten',
+                icon: Icon(Icons.close, color: AppTheme.inkMuted),
+                onPressed: onClose,
+              ),
+            const Spacer(),
+            if (onOpenAssistant != null)
+              IconButton(
+                tooltip: 'AI-assistent',
+                icon: Icon(Icons.smart_toy_outlined, color: AppTheme.inkMuted),
+                onPressed: onOpenAssistant,
+              ),
+          ],
         ),
       ),
     );
@@ -879,8 +740,7 @@ class _HeroButton extends StatelessWidget {
 }
 
 /// Fade-and-rise entrance, staggered by [order] so the page settles from the
-/// tree down rather than appearing all at once - the level-up sequence's
-/// ease-out push, at a fraction of the distance. With [scale] the child comes
+/// top down rather than appearing all at once. With [scale] the child comes
 /// forward a hair instead of rising. Off when motion is reduced: the child is
 /// simply there.
 class _Entrance extends StatelessWidget {
@@ -917,37 +777,6 @@ class _Entrance extends StatelessWidget {
                 offset: Offset(0, 14 * (1 - t)),
                 child: child,
               ),
-      ),
-    );
-  }
-}
-
-/// A label over the tree image. White on its own colour, never on a theme
-/// surface, so it reads the same over the painted scene in both modes.
-class _Pill extends StatelessWidget {
-  const _Pill({required this.text, required this.background});
-
-  final String text;
-  final Color background;
-
-  @override
-  Widget build(BuildContext context) {
-    AppTheme.dependOn(context);
-    return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 4),
-      constraints: const BoxConstraints(maxWidth: 200),
-      decoration: BoxDecoration(
-        color: background,
-        borderRadius: BorderRadius.circular(AppTheme.radiusPill),
-      ),
-      child: Text(
-        text,
-        maxLines: 1,
-        overflow: TextOverflow.ellipsis,
-        style: AppTheme.caption.copyWith(
-          color: Colors.white,
-          fontWeight: FontWeight.w700,
-        ),
       ),
     );
   }

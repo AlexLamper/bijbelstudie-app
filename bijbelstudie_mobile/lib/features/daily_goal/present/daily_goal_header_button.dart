@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/theme/app_theme.dart';
-import '../../progress_tree/present/progress_tree_celebration.dart';
+import '../../progress_tree/present/level_up_celebration.dart';
 import '../../progress_tree/present/progress_tree_providers.dart';
 import 'daily_goal_providers.dart';
 import 'daily_goal_ring.dart';
@@ -52,14 +52,11 @@ class _DailyGoalHeaderButtonState extends ConsumerState<DailyGoalHeaderButton> {
     _celebratingLevel = true;
     WidgetsBinding.instance.addPostFrameCallback((_) async {
       if (!mounted) return;
-      await showProgressTreeCelebration(
+      await showLevelUpCelebration(
         context,
         ref,
-        seed: tree.seed,
         level: pending,
-        avatar: tree.avatar,
         reducedMotion: tree.reducedMotion,
-        tree: tree,
       );
       _celebratingLevel = false;
     });

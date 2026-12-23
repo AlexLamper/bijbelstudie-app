@@ -13,7 +13,6 @@ import '../../features/dashboard/data/daily_verse_store.dart';
 import '../../features/dashboard/data/dashboard_models.dart';
 import '../../features/dashboard/present/dashboard_providers.dart';
 import '../../features/feedback/data/review_prompt.dart';
-import '../../features/progress_tree/data/tree_image.dart';
 import '../../features/progress_tree/present/progress_tree_providers.dart';
 import '../../features/settings/data/notification_prefs.dart';
 import '../../features/studies/data/enrollment_models.dart';
@@ -169,8 +168,6 @@ class Candidate {
     required this.deepLink,
     this.slot = 0,
     this.immediate = false,
-    this.images,
-    this.artType,
   });
 
   final NotifType type;
@@ -179,16 +176,18 @@ class Candidate {
   final String deepLink;
   final int slot;
 
-  /// The reader's tree, rendered for this notification (treeWilting shows it
-  /// as it will look on day three). Null for everything else.
-  final TreeImageFiles? images;
-
   /// `showNow` instead of `zonedSchedule` (weeklyGoal "met").
   final bool immediate;
+}
 
-  /// Draw this type's picture instead of [type]'s: an evening slot that
-  /// carries the thirsty tree shows the tree as the tree nudge draws it.
-  final NotifType? artType;
+/// Whole hours from [when] to the end of its own calendar day, or null when
+/// the deadline is too far off to be worth a number.
+int? hoursToMidnight(DateTime when) {
+  final midnight =
+      DateTime(when.year, when.month, when.day).add(const Duration(days: 1));
+  final left = midnight.difference(when);
+  if (left.inMinutes <= 0 || left.inHours >= 12) return null;
+  return left.inHours;
 }
 
 /// The one place the daily total is enforced (DAILY_HABIT_PLAN.md §1): per
@@ -483,14 +482,12 @@ class NotificationScheduler {
     return (morningMin: morningMin, eveningMin: eveningMin);
   }
 
-  /// The tree in the daily slots (owner's choice: "Je boom heeft dorst" in the
-  /// smart reminder). On every future day the tree will be drooping on - two
-  /// or more days after the last completion, if the reader does not come
-  /// back - that day's evening slot speaks for the tree instead of the task,
-  /// keeps the task's link, and carries the tree's picture. The morning keeps
-  /// the verse. Pure.
+  /// The evening slot after a few quiet days. On every future day that is two
+  /// or more days after the last completion, if the reader does not come back,
+  /// that day's evening slot invites them back instead of naming the task, and
+  /// keeps the task's link. The morning keeps the verse. Pure.
   @visibleForTesting
-  static List<Candidate> withThirstyTree(
+  static List<Candidate> withComeBackEvenings(
     List<Candidate> candidates, {
     required String lastCompletionDay,
     Map<String, String?> tokens = const {},
@@ -504,8 +501,7 @@ class NotificationScheduler {
             when: c.when,
             slot: c.slot,
             deepLink: c.deepLink,
-            artType: NotifType.treeWilting,
-            variant: thirstyTreeVariant(
+            variant: comeBackVariant(
               retentionDayGap(lastCompletionDay, retentionDayKey(c.when)),
               study: tokens['study'],
             ),
@@ -515,10 +511,10 @@ class NotificationScheduler {
     ];
   }
 
-  /// The tree's words for a day [daysAway] after the last read. Never says
-  /// it could die - it cannot (health floors at 0.3) - and never counts days.
+  /// The evening's words for a day [daysAway] after the last read. No
+  /// reproach, and never a growing count of days.
   @visibleForTesting
-  static RenderedVariant thirstyTreeVariant(int daysAway, {String? study}) {
+  static RenderedVariant comeBackVariant(int daysAway, {String? study}) {
     if (daysAway <= 2) {
       return const RenderedVariant(
         variantId: 'tt1',
@@ -632,10 +628,9 @@ class NotificationScheduler {
     for (final type in _dailyTypes) {
       await service.cancelType(type);
     }
-    final art = NotificationArt.of(ref, now: now);
     final armed = <({NotifType type, DateTime firesAt})>[];
     for (final c in kept) {
-      if (await _write(service, art, c)) armed.add((type: c.type, firesAt: c.when));
+      if (await _write(service, c)) armed.add((type: c.type, firesAt: c.when));
     }
     await store.replaceArmed(armed, now: now, onlyTypes: _dailyTypes);
   }
@@ -875,24 +870,24 @@ class NotificationScheduler {
       now: now,
     ));
 
-    // ── the tree in the evening slot, on days it will be drooping ────────
+    // ── the evening slot after a few quiet days ──────────────────────────
     {
-      final tree = ref.exists(treeStateProvider)
+      final progress = ref.exists(treeStateProvider)
           ? ref.read(treeStateProvider).value
           : null;
       final lastDone = ref.read(retentionStoreProvider).lastCompletionDay;
       if (prefs.enabledFor('treeWilting') &&
-          !(tree?.disabled ?? false) &&
+          !(progress?.disabled ?? false) &&
           lastDone != null &&
           lastDone.isNotEmpty) {
-        final withTree = withThirstyTree(
+        final quieter = withComeBackEvenings(
           candidates,
           lastCompletionDay: lastDone,
           tokens: tokens,
         );
         candidates
           ..clear()
-          ..addAll(withTree);
+          ..addAll(quieter);
       }
     }
 
@@ -920,13 +915,13 @@ class NotificationScheduler {
             type: NotifType.streakAtRisk,
             when: fire,
             deepLink: deepLink,
-            // The hours are burned into the picture too; a template that wants
-            // them and cannot have them falls through to the next in the pool.
+            // A template that wants the hours and cannot have them falls
+            // through to the next in the pool.
             variant: pickVariant(NotifType.streakAtRisk,
                 rotation: now.day,
                 tokens: {
                   ...tokens,
-                  'hours': NotificationArt.hoursToMidnight(fire)?.toString(),
+                  'hours': hoursToMidnight(fire)?.toString(),
                 }),
           ));
         }
@@ -1053,26 +1048,24 @@ class NotificationScheduler {
       }
     }
 
-    // ── treeWilting (TREE_FEATURE_PLAN.md §5.6) ──────────────────────────
+    // ── treeWilting: two days away ───────────────────────────────────────
     //
-    // Exactly two days away, and only then: the progress tree drops to 0.75 health
-    // on day two and only *looks* wilted from day three, so this arrives while
-    // there is still nothing to feel bad about. The server's own
-    // `daysSinceActive` is used when the tree happens to be loaded; otherwise
+    // Exactly two days away, and only then. The server's own
+    // `daysSinceActive` is used when the level state happens to be loaded; otherwise
     // the local completion log stands in, so the nudge still works offline and
     // without waking a provider nobody is watching.
     if (prefs.enabledFor('treeWilting') && !prefs.snoozedNow) {
-      final tree = ref.exists(treeStateProvider)
+      final progress = ref.exists(treeStateProvider)
           ? ref.read(treeStateProvider).value
           : null;
       final lastDone = ref.read(retentionStoreProvider).lastCompletionDay;
-      final daysAway = tree?.daysSinceActive ??
+      final daysAway = progress?.daysSinceActive ??
           (lastDone == null
               ? null
               : retentionDayGap(lastDone, retentionDayKey(now)));
 
       if (daysAway == 2 &&
-          !(tree?.disabled ?? false) &&
+          !(progress?.disabled ?? false) &&
           !store.sentTypeOn(NotifType.treeWilting, now)) {
         final fire = service.clampToWaking(
           service.nextInstanceOf(10, 30),
@@ -1085,9 +1078,6 @@ class NotificationScheduler {
           deepLink: '/dashboard',
           variant: pickVariant(NotifType.treeWilting,
               rotation: now.day, tokens: tokens),
-          // The picture is the nudge: the tree as it will look tomorrow, so the
-          // reader sees what one short read keeps. Drawn by [NotificationArt]
-          // in the write loop, so a candidate the ladder drops costs no render.
         ));
       }
     }
@@ -1125,16 +1115,14 @@ class NotificationScheduler {
       await service.cancelType(type);
     }
 
-    // One art run per recompute: renders lazily, memoises by name, and stops
-    // when its budget is spent (`AVATAR_NOTIFICATIONS_PLAN.md` §3).
-    final art = NotificationArt.of(ref, now: now);
-    unawaited(NotificationArt.sweep(now: now));
+    // Before the writes, so a photo is never swept after it was checked.
+    await NotificationArt.sweep(now: now);
 
     final armed = <({NotifType type, DateTime firesAt})>[];
     for (final c in kept) {
       // One failed write (a missing attachment, a plugin error) must not cost
       // the rest of the batch; it is retried once without its picture.
-      final ok = await _write(service, art, c);
+      final ok = await _write(service, c);
       if (!ok) continue;
       armed.add((type: c.type, firesAt: c.immediate ? now : c.when));
     }
@@ -1190,33 +1178,26 @@ class NotificationScheduler {
   /// Writes [c]; true when the OS accepted it.
   static Future<bool> _write(
     NotificationService service,
-    NotificationArt art,
     Candidate c,
   ) async {
-    TreeImageFiles? images;
-    try {
-      images = c.images ??
-          await art.forCandidate(c.artType ?? c.type, c.when, celebrate: c.immediate);
-    } catch (e) {
-      debugPrint('[Notifications] art for ${c.type.id} failed: $e');
-    }
-    for (final withImages in [if (images != null) true, false]) {
+    final photo = await NotificationArt.photoFor(c.type, c.when);
+    for (final withPhoto in [if (photo != null) true, false]) {
       try {
-        final pic = withImages ? images : null;
+        final pic = withPhoto ? photo : null;
         if (c.immediate) {
           await service.showNow(c.type, c.variant,
-              deepLink: c.deepLink, slot: c.slot, images: pic);
+              deepLink: c.deepLink, slot: c.slot, imagePath: pic);
         } else {
           final tzWhen = c.when is tz.TZDateTime
               ? c.when as tz.TZDateTime
               : tz.TZDateTime.from(c.when, tz.local);
           await service.scheduleOneShot(c.type, tzWhen, c.variant,
-              deepLink: c.deepLink, slot: c.slot, images: pic);
+              deepLink: c.deepLink, slot: c.slot, imagePath: pic);
         }
         return true;
       } catch (e, st) {
         debugPrint('[Notifications] ${c.type.id} slot ${c.slot} '
-            '${withImages ? 'with' : 'without'} art failed: $e\n$st');
+            '${withPhoto ? 'with' : 'without'} photo failed: $e\n$st');
       }
     }
     return false;
@@ -1341,11 +1322,7 @@ class NotificationScheduler {
           0;
       if (today >= kMaxNotificationsPerDay) return variant;
       final service = ref.read(notificationServiceProvider);
-      // A milestone carries the grown tree - the thing the streak or badge
-      // just did something for.
-      final images = await NotificationArt.ofWidget(ref)
-          .forCandidate(NotifType.milestone, DateTime.now());
-      await service.showNow(NotifType.milestone, variant, deepLink: '/dashboard', images: images);
+      await service.showNow(NotifType.milestone, variant, deepLink: '/dashboard');
       await store.recordNotificationSent(NotifType.milestone, now: now);
     }
     return variant;

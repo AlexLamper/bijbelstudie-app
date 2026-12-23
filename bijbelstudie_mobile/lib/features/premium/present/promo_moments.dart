@@ -25,7 +25,7 @@ enum PromoMoment {
   /// A streak milestone (3, 7, 30 days).
   streak('streak', source: 'app_streak'),
 
-  /// The progress tree grew a level.
+  /// The reader reached a new level. The wire id keeps its old name.
   treeLevel('tree_level', source: 'app_promo'),
 
   /// Two notes left before the free limit.

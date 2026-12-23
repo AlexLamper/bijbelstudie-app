@@ -548,7 +548,7 @@ class PremiumController extends Notifier<PremiumState> {
     } finally {
       // The server equips the gold ring the moment an account becomes Pro -
       // it is the standard for Pro, written by /api/v1/sync-premium and the
-      // RevenueCat webhook. The tree state was fetched before the purchase, so
+      // RevenueCat webhook. The level state was fetched before the purchase, so
       // refetch it and the ring shows now rather than on the next launch. A
       // read only: the app never writes the ring itself, the server is the
       // truth. Unawaited on purpose, the same way applyGrant does it.

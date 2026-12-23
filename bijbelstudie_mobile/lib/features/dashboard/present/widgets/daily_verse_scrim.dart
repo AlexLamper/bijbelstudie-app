@@ -1,14 +1,13 @@
 import 'package:flutter/material.dart';
 
-import '../../../progress_tree/domain/palette.dart' show DayPhase, timeOfDayForHour;
+import '../../domain/verse_day.dart';
 
 /// The dark wash between photo and text.
 ///
 /// A top-and-bottom gradient keeps the eyebrow and the action row legible over
 /// a light patch at either edge. Under it sits a flat layer that follows the
-/// clock, because the backdrop does: the painted sky is bright through the
-/// day and the white serif washed out over it, while at night the sky is dark
-/// enough on its own and more wash would only cost the scene.
+/// clock: in a bright room the white serif washes out sooner, while at night
+/// more wash would only cost the photo.
 ///
 /// Two layers on purpose. This used to be one [BoxDecoration] with both a
 /// `color` and a `gradient`, and a gradient silently replaces the colour - so

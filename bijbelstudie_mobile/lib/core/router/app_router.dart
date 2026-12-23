@@ -34,7 +34,6 @@ import '../../features/bronnen/present/work_screen.dart';
 import '../../features/commentary/present/commentary_screen.dart';
 import '../../features/dashboard/present/dashboard_screen.dart';
 import '../../features/music/present/music_overlay.dart';
-import '../../features/progress_tree/present/studio/progress_tree_studio_screen.dart';
 import '../../features/notes/present/notes_screen.dart';
 import '../../features/premium/present/premium_screen.dart';
 import '../../features/premium/present/trial_recap_screen.dart';
@@ -260,9 +259,7 @@ class _NavItem extends StatelessWidget {
               TourAnchor(
                 id: item.tourAnchorId,
                 // The Profiel tab wears the reader's own photo: the last tab
-                // in a row reads as "me", and "me" is a face. The tree is the
-                // account's object, not the account, and keeps its place on
-                // Profiel itself.
+                // in a row reads as "me", and "me" is a face.
                 child: item.route == '/profile'
                     ? ProfileTabBeacon(
                         active: active,
@@ -369,16 +366,10 @@ final routerProvider = Provider<GoRouter>((ref) {
           GoRoute(path: '/studies', builder: (context, state) => const LearnScreen()),
           GoRoute(path: '/notes', builder: (context, state) => const NotesScreen()),
           GoRoute(path: '/profile', builder: (context, state) => const ProfileScreen()),
-          // ProgressTree. Nested under Profiel rather than given a tab of its
-          // own: it is one account's own thing to look at, not a section.
-          GoRoute(
-            path: '/profile/boom',
-            builder: (context, state) => ProgressTreeStudioScreen(
-              initialTab: state.uri.queryParameters['tab'],
-            ),
-          ),
-          // The badge cabinet, reached from the card on Profiel. Nested for the
-          // same reason: it is the account's own collection, not a section.
+          // A screen that is gone; older notifications and links still open it.
+          GoRoute(path: '/profile/boom', redirect: (context, state) => '/profile'),
+          // The badge cabinet, reached from the card on Profiel. Nested rather
+          // than a tab: it is the account's own collection, not a section.
           GoRoute(
             path: '/profile/badges',
             builder: (context, state) => const BadgesScreen(),

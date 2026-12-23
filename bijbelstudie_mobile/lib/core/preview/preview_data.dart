@@ -232,9 +232,7 @@ class PreviewData {
     badges: const ['firstlesson', 'completed1'],
   );
 
-  /// A progress tree worth looking at: level 12, so the canopy, the blossom, the
-  /// first three vruchten and the bird are all unlocked, and healthy, so it is
-  /// the tree a reader who keeps up sees. `lastSeenLevel` matches the level on
+  /// A reader who keeps up, at level 12. `lastSeenLevel` matches the level on
   /// purpose - otherwise the celebration dialog would fire over every preview
   /// and every screenshot of Profiel.
   static final TreeState treeState = TreeState.fromJson(const {
@@ -252,7 +250,6 @@ class PreviewData {
       'wilting': false,
       'daysSinceActive': 0,
       'lastSeenLevel': 12,
-      'traitsUnlocked': ['canopy', 'blossom', 'fruit', 'bird'],
       'reducedMotion': false,
       'disabled': false,
     },
@@ -291,7 +288,7 @@ class PreviewData {
         highlightsListProvider.overrideWith((ref) async => highlights),
         bookmarksProvider.overrideWith((ref) async => const <Bookmark>[]),
         readingHistoryProvider.overrideWith((ref) async => history),
-        // Without this the progress tree on Profiel sits on its loading skeleton
+        // Without this the level on Profiel sits on its loading skeleton
         // forever - and a skeleton shimmers on a repeating controller, which is
         // what makes `pumpAndSettle` in the widget tests never return.
         treeStateProvider.overrideWith(PreviewTreeNotifier.new),
@@ -315,8 +312,8 @@ class PreviewData {
 /// Serves [PreviewData.treeState] instead of calling `/gamification`.
 ///
 /// Public because the screenshot and render harnesses override the provider
-/// with it too - a store screenshot of Profiel has to show the tree, and it has
-/// to be the same tree every run.
+/// with it too - a store screenshot of Profiel has to show the same level
+/// every run.
 class PreviewTreeNotifier extends TreeStateNotifier {
   @override
   Future<TreeState> build() async => PreviewData.treeState;

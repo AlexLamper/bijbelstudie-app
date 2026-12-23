@@ -23,13 +23,13 @@ int _photoIndex(String dayKey) {
   return days % kDailyVersePhotoCount;
 }
 
-/// The photo for a day, from its `yyyymmdd` key (`VerseScene.key`).
+/// The photo for a day, from its `yyyymmdd` key (`verseDayKey`).
 String dailyVersePhotoAsset(String dayKey) =>
     'assets/images/daytext/${(_photoIndex(dayKey) + 1).toString().padLeft(3, '0')}.jpg';
 
 /// Pexels photo ids of `001.jpg` .. `365.jpg`, in order (see `CREDITS.md`).
 const List<int> _pexelsIds = [
-  15946482, 17361969, 33383932, 33306222, 15008544, 14464006, 6441066,
+  15946482, 17361969, 33383932, 33306222, 15008544, 16964092, 6441066,
   19405179, 38478448, 4761770, 32663258, 37919725, 4366005, 38281045, 34741061,
   29111511, 11975905, 14567482, 15649037, 19173219, 6752437, 11186965, 4577838,
   11954778, 13476143, 17573933, 35634614, 12764452, 28963174, 16256013,

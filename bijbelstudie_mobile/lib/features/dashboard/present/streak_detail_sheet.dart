@@ -161,10 +161,7 @@ class _StreakDetailSheet extends ConsumerWidget {
   }
 
   /// The very mark the reader just tapped in the header, drawn plain: the
-  /// flame of `StreakFlamePill`, or its check for a week goal. It used to be
-  /// the reader's own progress tree, but the tree reads as a profile avatar
-  /// rather than as the thing being explained - the header stopped using it
-  /// for that reason, and this sheet now follows.
+  /// flame of `StreakFlamePill`, or its check for a week goal.
   Widget _mark() {
     final target = cadence.weekGoalTarget;
     return Semantics(

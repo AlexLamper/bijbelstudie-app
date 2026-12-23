@@ -178,7 +178,7 @@ class GuideState {
 
   /// Past the last step with at least one step done: the guide's reward is
   /// due. Transient - the controller claims it and ends the guide at once
-  /// (the "Klaar! Je boom groeit mee" card is gone, Dec 2026).
+  /// (there is no closing card any more, Dec 2026).
   final bool finishing;
 
   final bool sheetOpen;
