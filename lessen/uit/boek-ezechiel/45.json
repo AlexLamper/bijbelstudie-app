@@ -7,7 +7,7 @@
    "t": "info",
    "stage": "Context",
    "title": "Van tempel naar land",
-   "body": "Het visioen kijkt nu verder dan de muren. Het land krijgt een indeling, en de leiders krijgen een opdracht.",
+   "body": "Het visioen kijkt nu verder dan de muren. Het land krijgt een indeling, de leiders krijgen een opdracht en er zijn regels voor de feesten.",
    "facts": [
     {
      "icon": "crown",
@@ -228,8 +228,8 @@
    "q": "Waarom staan eerlijke maten midden in een tekst over de tempel, denk je?",
    "options": [
     "Omdat eredienst en eerlijk leven bij elkaar horen",
-    "Omdat de tempel een marktplaats moet worden",
-    "Omdat de vorst van beroep koopman is"
+    "Omdat de priesters de handel gaan leiden",
+    "Omdat eerlijke handel de offers overbodig maakt"
    ],
    "answer": 0,
    "exp": "God kijkt niet alleen naar offers, maar ook naar hoe mensen met elkaar omgaan.",
@@ -246,7 +246,7 @@
    "kind": "Meerkeuze",
    "q": "Wie zorgt namens het volk voor de offers op de feesten?",
    "options": [
-    "De koning van Babel",
+    "De Levieten",
     "De oudste van elke stam",
     "De vorst"
    ],

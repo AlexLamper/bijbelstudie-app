@@ -1,0 +1,36 @@
+{"title":"Voor wie vast je eigenlijk?","chapter":7,"book":"Zacharia","steps":[
+{"t":"info","stage":"Context","title":"Een vraag uit de praktijk","body":"Twee jaar na de nachtvisioenen komt er een vraag. Jarenlang heeft men gerouwd om de verwoeste tempel. Moet dat nog, nu die weer wordt opgebouwd?","facts":[
+{"icon":"food","label":"Vasten","value":"Een tijd niet eten, vaak bij rouw of gebed"},
+{"icon":"calendar","label":"Vijfde maand","value":"De maand waarin men de verwoesting van de tempel herdacht"},
+{"icon":"people","label":"Weduwe en wees","value":"Kwetsbare mensen zonder beschermer"}]},
+{"t":"outline","stage":"Context","title":"Een nieuw deel","body":"De visioenen zijn voorbij. Nu gaat het over vasten en over herstel.","current":1,"parts":[
+{"icon":"star","title":"Visioenen in de nacht","range":"1-6","desc":"Beelden van ruiters tot wagens, en de kroning van Josua."},
+{"icon":"food","title":"Vasten en herstel","range":"7-8","desc":"Een vraag over vasten en beloften voor Jeruzalem."},
+{"icon":"crown","title":"Eerste last","range":"9-11","desc":"Een koning op een ezel en een herder die niet gewild is."},
+{"icon":"water","title":"Tweede last","range":"12-14","desc":"Rouw, een bron en de dag van de HEER."}]},
+{"t":"mc","stage":"Context","id":"boek-zacharia_7_context","kind":"Meerkeuze","q":"Wat is vasten?","options":["Een feest met veel eten","Een reis naar de tempel","Een tijd niet eten"],"answer":2,"exp":"In dit hoofdstuk hoort het vasten bij rouw (7:5).","passage":{"chapter":7,"from":5,"to":5}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Zacharia 7","scenes":[
+{"title":"Moet ik blijven rouwen?","ref":"Zacharia 7:1-3","icon":"question","place":null,"visual":"none","beats":[
+{"k":"text","text":"Er komen mensen met een vraag voor de priesters en profeten bij de tempel."},
+{"k":"verse","passage":{"chapter":7,"from":3,"to":3}},
+{"k":"text","text":"Jarenlang hebben zij in de vijfde maand gehuild en gevast. Nu willen zij weten of dat zo moet blijven."}]},
+{"title":"Een vraag terug","ref":"Zacharia 7:4-7","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"God antwoordt niet met ja of nee. Hij stelt een vraag aan het hele volk en de priesters: vastten jullie werkelijk voor Mij?"},
+{"k":"text","text":"En als jullie aten en dronken, deden jullie dat dan niet voor jezelf? Vroegere profeten zeiden zulke dingen al, toen Jeruzalem nog vol en rustig was."},
+{"k":"ask","q":"Wat wil God met zijn vraag laten zien?","options":["Vasten kan om jezelf draaien in plaats van om God","Eten en drinken is altijd verkeerd","De priesters weten niet hoe lang een maand duurt"],"answer":0,"reply":"Het gaat God niet alleen om het gebruik, maar om het hart erachter."}]},
+{"title":"Wat God wel vraagt","ref":"Zacharia 7:8-10","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"Dan herinnert God aan wat Hij altijd heeft gevraagd: eerlijk rechtspreken en goed en barmhartig zijn voor elkaar."},
+{"k":"verse","passage":{"chapter":7,"from":10,"to":10}},
+{"k":"text","text":"Niet onderdrukken en geen kwaad bedenken tegen een ander: daar begint het."}]},
+{"title":"Niet willen horen","ref":"Zacharia 7:11-14","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"De voorouders wilden niet luisteren. Zij draaiden zich af, sloten hun oren en maakten hun hart zo hard als de hardste steen."},
+{"k":"text","text":"Toen zij later zelf riepen, luisterde God niet. Zij raakten verstrooid onder vreemde volken en hun mooie land werd leeg en verwoest."},
+{"k":"ask","q":"Waarom liep het zo slecht af met de voorouders?","options":["Ze vastten niet vaak genoeg","Ze weigerden te luisteren naar Gods woorden","Ze woonden te ver van de tempel"],"answer":1,"reply":"Hun harde hart is de waarschuwing voor de mensen die nu vragen stellen."}]}]},
+{"t":"read","stage":"Lezen","wise":"Vergelijk de vraag van de bezoekers met het antwoord. Gaat het antwoord over hetzelfde als de vraag?","passages":[{"chapter":7,"from":3,"to":12}]},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_7_vraagt","kind":"Meerkeuze","q":"Wat hoort bij wat God vraagt in dit hoofdstuk?","options":["Langer vasten dan vroeger","Grotere offers in de nieuwe tempel","Kwetsbare mensen niet onderdrukken"],"answer":2,"exp":"Weduwe, wees, vreemdeling en arme worden genoemd (7:10).","passage":{"chapter":7,"from":9,"to":10}},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_7_waar","kind":"Waar of onwaar","q":"God geeft de vragers meteen een nieuwe datum om te vasten.","options":["Waar","Onwaar"],"answer":1,"exp":"God vraagt eerst voor wie zij eigenlijk vastten (7:5).","passage":{"chapter":7,"from":5,"to":6}},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_7_denk","kind":"Denkvraag","q":"Waarom vertelt God over de voorouders?","options":["Als waarschuwing om wel te luisteren","Om te zeggen dat alles nu vanzelf goed gaat","Om de bezoekers te prijzen voor hun familie"],"answer":0,"exp":"Wat toen misging, moet niet opnieuw gebeuren (7:11-14).","passage":{"chapter":7,"from":11,"to":14}},
+{"t":"match","stage":"Begrip","id":"boek-zacharia_7_koppel","pairs":[["De bezoekers","vragen naar het vasten"],["God","vraagt voor wie zij vastten"],["De voorouders","maakten hun hart hard"]],"exp":"Zie vers 3, vers 5 en vers 12.","passage":{"chapter":7,"from":3,"to":12}},
+{"t":"info","stage":"Verdieping","title":"Vasten bij Jesaja","body":"Ook de profeet Jesaja spreekt over vasten dat God wil zien: mensen vrijlaten, je brood delen en onderdak geven. Dat ligt dicht bij het antwoord van Zacharia.","passages":[{"book":"Jesaja","chapter":58,"from":6,"to":7}]},
+{"t":"reflect","stage":"Verdieping","q":"Heb je een goede gewoonte die ongemerkt om jezelf is gaan draaien? Hoe zou je dat merken?"}
+]}

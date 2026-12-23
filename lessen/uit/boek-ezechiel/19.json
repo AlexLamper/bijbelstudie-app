@@ -11,7 +11,7 @@
 {"k":"text","text":"De leeuwin ziet dat haar hoop verloren is. Ze neemt een andere welp en ook die wordt een sterke leeuw."},
 {"k":"text","text":"Hij doet hetzelfde als de eerste, en erger: hij verwoest steden. Het land schrikt van zijn gebrul."},
 {"k":"text","text":"Weer komen de volken. Ze spannen een net, sluiten hem op en brengen hem naar de koning van Babel. Zijn stem klinkt niet meer op de bergen van Israël."},
-{"k":"ask","q":"Wat leert de tweede leeuw van het lot van de eerste?","options":["Hij wordt voorzichtig en zachtmoedig","Niets zichtbaars: hij gaat dezelfde weg","Hij sluit vrede met de volken"],"answer":1,"reply":"Hij jaagt en verwoest net zo. Daarom komt er ook voor hem een einde."}]},
+{"k":"ask","q":"Wat doet de tweede jonge leeuw?","options":["Hij wordt voorzichtig en zachtmoedig","Hij gaat dezelfde weg als de eerste","Hij sluit vrede met de volken"],"answer":1,"reply":"Hij jaagt en verwoest net zo. Daarom komt er ook voor hem een einde."}]},
 {"title":"De wijnstok bij het water","ref":"Ezechiël 19:10-11","icon":"water","place":null,"visual":"none","beats":[
 {"k":"text","text":"Nu komt een nieuw beeld. De moeder is als een wijnstok bij veel water. Zij draagt vrucht en heeft veel ranken, dat zijn de takken."},
 {"k":"text","text":"Er groeien sterke takken aan, goed genoeg voor de scepter van een heerser. Een scepter is de staf van een koning. De wijnstok is van ver te zien."}]},

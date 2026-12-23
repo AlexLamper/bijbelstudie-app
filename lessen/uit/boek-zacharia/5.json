@@ -1,0 +1,32 @@
+{"title":"Het kwaad moet weg","chapter":5,"book":"Zacharia","steps":[
+{"t":"info","stage":"Context","title":"Twee vreemde beelden","body":"Een nieuwe tempel is niet genoeg als mensen elkaar blijven bedriegen. Dit hoofdstuk gaat over kwaad in het land, in twee opvallende beelden.","facts":[
+{"icon":"scroll","label":"Boekrol","value":"Een lange strook om op te schrijven, meestal opgerold"},
+{"icon":"grain","label":"Efa","value":"Een maat voor graan, hier ook het vat dat daarbij hoort"},
+{"icon":"warning","label":"Vals zweren","value":"God als getuige noemen bij iets wat niet waar is"}]},
+{"t":"mc","stage":"Context","id":"boek-zacharia_5_context","kind":"Meerkeuze","q":"Wat is vals zweren?","options":["Een liedje niet goed zingen","God als getuige noemen bij een leugen","Een belofte hardop herhalen"],"answer":1,"exp":"Het hoofdstuk noemt dit samen met stelen (5:3-4).","passage":{"chapter":5,"from":3,"to":4}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Zacharia 5","scenes":[
+{"title":"Een rol in de lucht","ref":"Zacharia 5:1-2","icon":"scroll","place":null,"visual":"none","beats":[
+{"k":"text","text":"Zacharia ziet een boekrol die door de lucht vliegt. Hij is heel groot: de tekst geeft zelfs de lengte en de breedte."},
+{"k":"text","text":"Een rol die zo groot is en vliegt, kan niemand over het hoofd zien."}]},
+{"title":"De vloek gaat rond","ref":"Zacharia 5:3-4","icon":"house","place":null,"visual":"none","beats":[
+{"k":"text","text":"De uitleg: dit is de vloek die over het hele land gaat. Een vloek is het oordeel dat iemand treft. Wie steelt en wie vals zweert, wordt weggedaan."},
+{"k":"verse","passage":{"chapter":5,"from":4,"to":4}},
+{"k":"text","text":"Ook achter de eigen voordeur is niemand veilig voor dit oordeel. Het oordeel komt tot in het huis zelf."},
+{"k":"ask","q":"Over welke mensen gaat de rol?","options":["Dieven en mensen die vals zweren","Vreemdelingen die door het land reizen","Priesters die te weinig offeren"],"answer":0,"reply":"Het gaat om kwaad tegen de naaste en om misbruik van Gods naam."}]},
+{"title":"De vrouw in de efa","ref":"Zacharia 5:5-8","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"Dan ziet Zacharia een efa. Er gaat een loden deksel omhoog. Binnenin zit een vrouw."},
+{"k":"text","text":"De engel zegt wat zij voorstelt: de goddeloosheid, het leven tegen God in. Zij wordt terug in het vat geduwd en het lood gaat erop."},
+{"k":"ask","q":"Wat stelt de vrouw in de efa voor?","options":["De stad Jeruzalem","De goddeloosheid","De vrouw van de profeet"],"answer":1,"reply":"Het is een beeld: het kwaad wordt opgesloten en kan niet meer ontsnappen."}]},
+{"title":"Weggedragen","ref":"Zacharia 5:9-11","icon":"road","place":"Shinar","visual":"none","beats":[
+{"k":"text","text":"Twee vrouwen met vleugels als van een ooievaar tillen het vat op. Zij vliegen ermee weg tussen aarde en hemel."},
+{"k":"text","text":"Zacharia vraagt waar zij heen gaan. Het antwoord: naar het land Sinear, de streek van Babel. Daar krijgt het kwaad een huis."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-zacharia_5_volgorde","q":"Zet de beelden in de goede volgorde","items":["Een boekrol vliegt door de lucht","Een vrouw zit in de efa","Het loden deksel sluit het vat","Gevleugelde vrouwen dragen het vat weg"],"exp":"Eerst de rol, dan de vrouw, het deksel en als laatste de vlucht.","passage":{"chapter":5,"from":1,"to":11}},
+{"t":"read","stage":"Lezen","wise":"Let bij elk beeld op de zin waarin de engel zegt wat het is. Daar ligt de kern.","passages":[{"chapter":5,"from":1,"to":11}]},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_5_weg","kind":"Meerkeuze","q":"Wat gebeurt er uiteindelijk met het vat?","options":["Het komt in de tempel te staan","Het wordt in Jeruzalem verbrand","Het wordt ver weg gebracht, naar Sinear"],"answer":2,"exp":"Het kwaad verdwijnt uit het land (5:10-11).","passage":{"chapter":5,"from":10,"to":11}},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_5_denk","kind":"Denkvraag","q":"Wat hebben de twee beelden samen te zeggen?","options":["God wil dat het kwaad uit zijn land verdwijnt","God vindt de tempel belangrijker dan eerlijk leven","Niemand kan iets tegen het kwaad doen"],"answer":0,"exp":"De rol treft de daders en de efa brengt de goddeloosheid weg.","passage":{"chapter":5,"from":3,"to":11}},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_5_rol","kind":"Meerkeuze","q":"Waar gaat de vloek van de boekrol naar binnen?","options":["In de huizen van de daders","In de tempel van de HEER","In het paleis van de koning"],"answer":0,"exp":"Zij komt in het huis van de dief en van wie vals zweert (5:4).","passage":{"chapter":5,"from":4,"to":4}},
+{"t":"match","stage":"Begrip","id":"boek-zacharia_5_koppel","pairs":[["De vliegende rol","de vloek over het land"],["De vrouw in het vat","de goddeloosheid"],["Sinear","de bestemming van het vat"]],"exp":"Zie vers 3, vers 8 en vers 11.","passage":{"chapter":5,"from":3,"to":11}},
+{"t":"info","stage":"Verdieping","title":"Twee geboden","body":"Stelen en vals spreken staan ook bij de tien geboden. God heeft het volk zijn wet al lang geleden gegeven. Zacharia laat zien dat die na de ballingschap nog steeds telt.","passages":[{"book":"Exodus","chapter":20,"from":15,"to":16}]},
+{"t":"info","stage":"Verdieping","title":"Sinear","body":"De naam Sinear komt al voor bij het verhaal van de toren van Babel. Daar wilden mensen zonder God een naam voor zichzelf maken. Het is de passende plek om het kwaad heen te sturen.","passages":[{"book":"Genesis","chapter":11,"from":2,"to":4}]},
+{"t":"reflect","stage":"Verdieping","q":"De rol komt ook in de huizen. Wat betekent eerlijkheid voor jou als niemand meekijkt?"}
+]}

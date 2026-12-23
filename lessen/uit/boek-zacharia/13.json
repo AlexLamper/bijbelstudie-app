@@ -1,0 +1,32 @@
+{"title":"Een bron en een herder","chapter":13,"book":"Zacharia","steps":[
+{"t":"info","stage":"Context","title":"Na de rouw","body":"Hoofdstuk 12 eindigde met een land dat treurt. Nu volgt het antwoord: reiniging. Het hoofdstuk is kort, met een paar strenge beelden.","facts":[
+{"icon":"water","label":"Bron","value":"Stromend water, dat schoonwast en niet opraakt"},
+{"icon":"warning","label":"Valse profeet","value":"Iemand die leugens spreekt in Gods naam"},
+{"icon":"crown","label":"Louteren","value":"Metaal in het vuur zuiveren"}]},
+{"t":"mc","stage":"Context","id":"boek-zacharia_13_context","kind":"Meerkeuze","q":"Wat gebeurt er als zilver gelouterd wordt?","options":["Het wordt in de grond verstopt","Het wordt in vuur gezuiverd","Het wordt in water gekoeld"],"answer":1,"exp":"Dit beeld staat aan het eind van het hoofdstuk (13:9).","passage":{"chapter":13,"from":9,"to":9}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Zacharia 13","scenes":[
+{"title":"Een open bron","ref":"Zacharia 13:1","icon":"water","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"Op die dag komt er iets nieuws voor het huis van David en de mensen van Jeruzalem."},
+{"k":"verse","passage":{"chapter":13,"from":1,"to":1}},
+{"k":"text","text":"Zonde en onreinheid kunnen worden afgewassen. De mensen maken die bron niet zelf."}]},
+{"title":"Weg met de leugen","ref":"Zacharia 13:2-6","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"God haalt de afgoden weg, zelfs hun namen worden vergeten. Ook de valse profeten en de onreine geest verdwijnen."},
+{"k":"text","text":"Zulke profeten gaan zich schamen. Zij trekken geen profetenmantel meer aan en zeggen dat zij gewoon boer zijn. Zelfs hun ouders treden streng tegen hen op."},
+{"k":"ask","q":"Hoe gedragen de valse profeten zich dan?","options":["Ze verbergen wat ze waren","Ze spreken harder dan ooit","Ze worden leiders van het volk"],"answer":0,"reply":"Niemand wil nog met leugenprofetie gezien worden."}]},
+{"title":"De herder wordt geslagen","ref":"Zacharia 13:7","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"Plotseling spreekt God tot een zwaard. Het moet zijn Herder treffen, de Man die Hem na staat."},
+{"k":"text","text":"Als de herder geslagen wordt, raken de schapen verstrooid. Toch keert God zich tot de kleinen."},
+{"k":"ask","q":"Wat gebeurt er met de schapen als de herder geslagen is?","options":["Ze blijven rustig bij elkaar","Ze raken verstrooid","Ze kiezen meteen een andere herder"],"answer":1,"reply":"Zonder herder valt de kudde uiteen."}]},
+{"title":"Door het vuur","ref":"Zacharia 13:8-9","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"In het land komt een zwaar oordeel. Een groot deel komt om, een derde deel blijft over."},
+{"k":"text","text":"Die rest wordt gezuiverd zoals zilver en goud. Zij zullen Gods naam aanroepen en Hij zal antwoorden."},
+{"k":"verse","passage":{"chapter":13,"from":9,"to":9}}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-zacharia_13_volgorde","q":"Zet de stappen van dit hoofdstuk in de goede volgorde","items":["Er gaat een bron open","Afgoden en valse profeten verdwijnen","De herder wordt geslagen","De rest wordt gezuiverd"],"exp":"Van reiniging gaat het naar de herder en dan naar de overgebleven mensen.","passage":{"chapter":13,"from":1,"to":9}},
+{"t":"read","stage":"Lezen","wise":"Kijk naar de laatste zinnen: wat zegt God over het volk, en wat zegt het volk over God?","passages":[{"chapter":13,"from":1,"to":2},{"chapter":13,"from":7,"to":9}]},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_13_bron","kind":"Meerkeuze","q":"Waarvoor is de bron bedoeld?","options":["Voor water tegen de droogte","Voor het vullen van de tempelvaten","Voor reiniging van zonde"],"answer":2,"exp":"De tekst noemt zonde en onreinheid (13:1).","passage":{"chapter":13,"from":1,"to":1}},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_13_denk","kind":"Denkvraag","q":"Waar komt de weg door het vuur op uit?","options":["God en zijn volk horen weer bij elkaar","Het volk heeft God niet meer nodig","De afgoden krijgen hun plaats terug"],"answer":0,"exp":"God noemt hen zijn volk, en zij noemen Hem hun God (13:9).","passage":{"chapter":13,"from":9,"to":9}},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_13_kleine","kind":"Meerkeuze","q":"Wat blijft er over na het oordeel?","options":["Alleen de valse profeten","Niemand van het hele land","Een deel dat gezuiverd wordt"],"answer":2,"exp":"Een derde deel blijft over en wordt gelouterd (13:8-9).","passage":{"chapter":13,"from":8,"to":9}},
+{"t":"match","stage":"Begrip","id":"boek-zacharia_13_koppel","pairs":[["De bron","tegen zonde en onreinheid"],["Het zwaard","treft de herder"],["Zilver en goud","beeld van zuivering"]],"exp":"Zie vers 1, vers 7 en vers 9.","passage":{"chapter":13,"from":1,"to":9}},
+{"t":"info","stage":"Verdieping","title":"In de nacht voor het kruis","body":"Jezus haalt de woorden over de herder aan als Hij met zijn leerlingen op weg is naar de Olijfberg. Hij zegt dat zij Hem die nacht in de steek zullen laten, zoals een verstrooide kudde.","passages":[{"book":"Mattheüs","chapter":26,"from":31,"to":31}]},
+{"t":"reflect","stage":"Verdieping","q":"Een bron die openstaat om schoon te worden: wat doet dat beeld met je?"}
+]}

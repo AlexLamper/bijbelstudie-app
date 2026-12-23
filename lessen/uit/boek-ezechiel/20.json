@@ -17,7 +17,7 @@
 {"k":"ask","q":"Wat willen de mensen volgens God?","options":["Zijn zoals de andere volken","Terug naar de woestijn","Een nieuwe sabbat"],"answer":0,"reply":"Ze willen opgaan in de volken om hen heen. God laat hen niet los."}]},
 {"title":"God blijft hun koning","ref":"Ezechiël 20:33-44","icon":"mountain","place":null,"visual":"none","beats":[
 {"k":"text","text":"God zegt dat Hij over hen zal regeren. Hij haalt hen uit de landen en brengt hen in een woestijn, om daar recht te spreken."},
-{"k":"text","text":"Als een herder laat Hij hen onder zijn staf doorgaan. De opstandigen haalt Hij ertussenuit."},
+{"k":"text","text":"Hij laat hen onder de staf doorgaan, zoals een herder zijn dieren een voor een nagaat. De opstandigen haalt Hij ertussenuit."},
 {"k":"text","text":"Daarna dient heel Israël Hem op zijn heilige berg. Dan denken ze met schaamte aan hun daden en weten ze dat Hij de HEER is."},
 {"k":"verse","passage":{"chapter":20,"from":44,"to":44}}]}]},
 {"t":"order","stage":"Gedachtegang","id":"boek-ezechiel_20_volgorde","q":"Zet de terugblik in de goede volgorde","items":["God kiest Israël in Egypte","God geeft regels in de woestijn","Het volk offert op de heuvels","God belooft het volk terug te brengen"],"exp":"Het hoofdstuk loopt van Egypte (20:5) naar de woestijn (20:10), het land (20:28) en de toekomst (20:41).","passage":{"chapter":20,"from":1,"to":44}},
@@ -26,6 +26,6 @@
 {"t":"mc","stage":"Begrip","id":"boek-ezechiel_20_waar","kind":"Waar of onwaar","q":"De kinderen in de woestijn leren van hun vaders en blijven God gehoorzaam.","options":["Waar","Onwaar"],"answer":1,"exp":"Ook de kinderen zijn opstandig en houden zich niet aan Gods regels (20:21).","passage":{"chapter":20,"from":21,"to":21}},
 {"t":"match","stage":"Begrip","id":"boek-ezechiel_20_koppel","pairs":[["Egypte","God kiest Israël"],["Woestijn","God geeft de sabbat"],["Hoge heuvels","offers aan afgoden"]],"exp":"Elke plek hoort bij een deel van de terugblik.","passage":{"chapter":20,"from":5,"to":28}},
 {"t":"mc","stage":"Begrip","id":"boek-ezechiel_20_denk","kind":"Denkvraag","q":"Waarom vertelt God deze lange geschiedenis aan de oudsten?","options":["Om te laten zien dat zij op hun voorouders lijken","Om te laten zien dat vroeger alles beter was","Om hen te leren hoe ze een leger opbouwen"],"answer":0,"exp":"Dezelfde ontrouw keert steeds terug, tot bij de mensen van nu (20:30-31).","passage":{"chapter":20,"from":30,"to":31}},
-{"t":"info","stage":"Verdieping","title":"Een moeilijk vers","body":"Vers 25 zegt dat God hun regels gaf die niet goed waren. Uitleggers lezen dit verschillend. Veel van hen denken dat God het volk overgaf aan zijn eigen verkeerde keuzes. Anderen lezen het anders.","passages":[{"book":"Ezechiël","chapter":20,"from":24,"to":26}]},
+{"t":"info","stage":"Verdieping","title":"Een moeilijk vers","body":"Vers 25 zegt dat God hun regels gaf die niet goed waren. Uitleggers lezen dit verschillend: God liet het volk zijn eigen verkeerde weg gaan, of Hij strafte hen zo, of het volk verdraaide zijn regels.","passages":[{"book":"Ezechiël","chapter":20,"from":24,"to":26}]},
 {"t":"reflect","stage":"Verdieping","q":"Het volk wilde graag zijn zoals iedereen. Waar merk jij die wens bij mensen, of bij jezelf?"}
 ]}

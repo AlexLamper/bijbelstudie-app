@@ -8,8 +8,8 @@
 {"title":"Een bemanning van overal","ref":"Ezechiël 27:8-11","icon":"people","place":null,"visual":"none","beats":[
 {"k":"text","text":"Mensen uit andere steden roeien het schip. De wijzen van Tyrus staan zelf aan het roer. Vaklieden uit Gebal dichten de lekken."},
 {"k":"text","text":"Ook soldaten uit verre landen dienen de stad. Hun schilden en helmen hangen als versiering aan de muren."},
-{"k":"ask","q":"Wat zie je aan die bemanning?","options":["Tyrus doet alles alleen met eigen mensen","Veel volken werken mee aan de glans van Tyrus","Niemand wil voor Tyrus werken"],"answer":1,"reply":"Roeiers, vaklieden en soldaten komen van ver. De stad is een knooppunt van de wereld."}]},
-{"title":"De hele wereld op de markt","ref":"Ezechiël 27:12-25","icon":"bed","place":null,"visual":"none","beats":[
+{"k":"ask","q":"Wat zie je aan die bemanning?","options":["Tyrus doet alles alleen met eigen mensen","Veel volken werken mee aan de glans van Tyrus","Niemand wil voor Tyrus werken"],"answer":1,"reply":"Roeiers, vaklieden en soldaten komen van elders. De stad is een knooppunt van de wereld."}]},
+{"title":"De hele wereld op de markt","ref":"Ezechiël 27:12-25","icon":"grain","place":null,"visual":"none","beats":[
 {"k":"text","text":"Dan volgt een lange lijst van handelspartners. Uit Tarsis komen zilver en andere metalen. Juda en Israël leveren tarwe, honing en olie. Uit Damascus komt wijn en wol."},
 {"k":"text","text":"Er staat ook iets pijnlijks tussen: sommige kooplieden betalen met mensen. Mensen worden als koopwaar verhandeld."},
 {"k":"text","text":"Zo raakt het schip vol en zwaar beladen, midden op zee. Het lijkt op het hoogtepunt van zijn roem."}]},

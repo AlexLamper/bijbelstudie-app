@@ -35,7 +35,7 @@
    "options": [
     "Over hoe vorst en volk aanbidden",
     "Over de bouw van een nieuw paleis",
-    "Over een reis van Ezechiël naar Egypte"
+    "Over de grenzen van het hele land"
    ],
    "answer": 0,
    "exp": "Het beschrijft de dagen en de gewoonten van de aanbidding.",
@@ -79,7 +79,7 @@
        "options": [
         "Elke morgen en elke avond",
         "Op de sabbat en bij nieuwe maan",
-        "Alleen als de vorst jarig is"
+        "Alleen als het Pascha is"
        ],
        "answer": 1,
        "reply": "De rustdag en de nieuwe maand zijn bijzondere momenten voor aanbidding."
@@ -114,8 +114,8 @@
        "q": "Waar loopt de vorst op de feesten?",
        "options": [
         "Midden tussen het volk",
-        "Alleen, door een geheime deur",
-        "Op een troon boven het plein"
+        "Voorop, een heel eind voor het volk uit",
+        "Apart, pas als iedereen weg is"
        ],
        "answer": 0,
        "reply": "De leider staat niet los van de anderen: hij komt en gaat met hen."
@@ -244,7 +244,7 @@
    "kind": "Meerkeuze",
    "q": "Waarom mag de vorst geen land van het volk nemen?",
    "options": [
-    "Omdat het land niet vruchtbaar is",
+    "Omdat hij zelf geen grond mag bezitten",
     "Omdat mensen anders van hun eigen bezit verdreven worden",
     "Omdat de priesters al het land bezitten"
    ],
@@ -285,7 +285,7 @@
    "t": "info",
    "stage": "Verdieping",
    "title": "Het jaar van vrijlating",
-   "body": "De wet van Mozes kende een jubeljaar: eens in de vijftig jaar kreeg ieder zijn familiegrond terug. Veel uitleggers denken dat Ezechiël daarop doelt. Zo kan niemand voorgoed alles kwijtraken.",
+   "body": "De wet van Mozes noemt een jubeljaar: elk vijftigste jaar mocht ieder terug naar de grond van zijn familie. Veel uitleggers denken dat Ezechiël daarop doelt. Zo raakt een familie haar grond niet voorgoed kwijt.",
    "passages": [
     {
      "chapter": 25,

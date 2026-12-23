@@ -1,0 +1,33 @@
+{"title":"Een stad zonder muren","chapter":2,"book":"Zacharia","steps":[
+{"t":"info","stage":"Context","title":"Muren en veiligheid","body":"In die tijd heeft een veilige stad stevige muren. Jeruzalem is zwaar beschadigd. Zacharia krijgt een beeld van een heel andere toekomst. In sommige vertalingen is dit hoofdstuk 2:5-17.","facts":[
+{"icon":"search","label":"Meetsnoer","value":"Een touw om lengte en breedte op te meten"},
+{"icon":"road","label":"Noorderland","value":"Hier: het land van Babel, waar nog Judeeërs wonen"},
+{"icon":"heart","label":"Dochter van Sion","value":"Een liefdevolle naam voor Jeruzalem en haar inwoners"}]},
+{"t":"mc","stage":"Context","id":"boek-zacharia_2_context","kind":"Meerkeuze","q":"Waarvoor dient een meetsnoer?","options":["Om een dier mee vast te binden","Om iets op te meten","Om een poort mee te sluiten"],"answer":1,"exp":"In dit visioen wil een man Jeruzalem opmeten (2:2).","passage":{"chapter":2,"from":1,"to":2}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Zacharia 2","scenes":[
+{"title":"De man die wil meten","ref":"Zacharia 2:1-4","icon":"search","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"Zacharia ziet een man met een meetsnoer. De man wil weten hoe breed en hoe lang Jeruzalem moet worden."},
+{"k":"text","text":"Dan komt er een boodschap van een engel. Jeruzalem zal open liggen als een dorp, omdat er zo veel mensen en dieren zullen wonen."},
+{"k":"ask","q":"Waarom past de stad niet binnen afgemeten grenzen?","options":["Er komen te veel mensen en dieren","De grond is te slecht om op te bouwen","De vijand verbiedt het bouwen"],"answer":0,"reply":"De toekomst is groter dan wat je nu kunt uitmeten."}]},
+{"title":"Een muur van vuur","ref":"Zacharia 2:5","icon":"star","place":null,"visual":"none","beats":[
+{"k":"text","text":"Een stad zonder muren lijkt onveilig. Daar geeft God zelf antwoord op."},
+{"k":"verse","passage":{"chapter":2,"from":5,"to":5}},
+{"k":"text","text":"God beschermt de stad aan de buitenkant en is er ook middenin met zijn heerlijkheid, zijn stralende grootheid."},
+{"k":"ask","q":"Wie maakt de stad veilig?","options":["Een nieuw leger uit Juda","Een hoge muur van steen","God zelf, rondom en in de stad"],"answer":2,"reply":"De bescherming komt niet van stenen, maar van God."}]},
+{"title":"Vlucht uit Babel","ref":"Zacharia 2:6-9","icon":"road","place":"Babel","visual":"map","beats":[
+{"k":"text","text":"Nu volgt een dringende roep. Wie nog in Babel woont, moet daar weggaan. God heeft zijn volk naar alle kanten verspreid, maar roept het nu."},
+{"k":"verse","passage":{"chapter":2,"from":8,"to":8}},
+{"k":"text","text":"De oogappel is het tere midden van je oog. Daar ben je heel voorzichtig mee. Wie Gods volk aanraakt, raakt iets wat Hem heel dierbaar is. Hij zal de rollen omdraaien voor de rovers."}]},
+{"title":"Ik kom bij je wonen","ref":"Zacharia 2:10-13","icon":"house","place":"Zion","visual":"none","beats":[
+{"k":"text","text":"Sion mag juichen, want God komt in haar midden wonen. Niet alleen Juda hoort erbij: veel andere volken zullen zich bij de HEER aansluiten en zijn volk worden."},
+{"k":"verse","passage":{"chapter":2,"from":13,"to":13}},
+{"k":"text","text":"Het hoofdstuk eindigt met een oproep tot stilte. Alle mensen moeten zwijgen, want God komt in actie."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-zacharia_2_volgorde","q":"Zet de stappen van dit hoofdstuk in de goede volgorde","items":["Een man wil Jeruzalem opmeten","God belooft een muur van vuur","Wie in Babel woont, moet weggaan","Alle mensen worden opgeroepen stil te zijn"],"exp":"Van het meten gaat het naar de bescherming, de roep uit Babel en de stilte aan het eind.","passage":{"chapter":2,"from":1,"to":13}},
+{"t":"read","stage":"Lezen","wise":"Tel eens hoe vaak God zegt dat Hij zelf iets gaat doen.","passages":[{"chapter":2,"from":4,"to":13}]},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_2_oog","kind":"Meerkeuze","q":"Wat zegt het beeld van de oogappel?","options":["God kijkt alleen van ver naar zijn volk","Gods volk is Hem heel dierbaar","Het volk moet beter leren kijken"],"answer":1,"exp":"Wie het volk aanraakt, raakt iets kostbaars van God (2:8).","passage":{"chapter":2,"from":8,"to":8}},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_2_volken","kind":"Waar of onwaar","q":"Volgens dit hoofdstuk kunnen ook mensen uit andere volken bij de HEER gaan horen.","options":["Waar","Onwaar"],"answer":0,"exp":"Veel volken zullen zich bij de HEER aansluiten (2:11).","passage":{"chapter":2,"from":11,"to":11}},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_2_babel","kind":"Meerkeuze","q":"Wat moeten de mensen doen die nog in Babel wonen?","options":["Daar een tempel bouwen","Daar wachten op een nieuwe koning","Daar weggaan"],"answer":2,"exp":"God roept hen om te vluchten en te ontkomen (2:6-7).","passage":{"chapter":2,"from":6,"to":7}},
+{"t":"match","stage":"Begrip","id":"boek-zacharia_2_koppel","pairs":[["De man met het snoer","wil Jeruzalem meten"],["De muur van vuur","is God zelf"],["De dochter van Sion","mag juichen"]],"exp":"Zie vers 2, vers 5 en vers 10.","passage":{"chapter":2,"from":2,"to":10}},
+{"t":"info","stage":"Verdieping","title":"Een oud beeld","body":"Het beeld van de oogappel komt ook voor in een lied van Mozes. Daar beschermt God zijn volk in de woestijn zoals je je eigen oog beschermt. Zacharia's lezers mogen weten dat dit nog geldt.","passages":[{"book":"Deuteronomium","chapter":32,"from":10,"to":10}]},
+{"t":"reflect","stage":"Verdieping","q":"Mensen zoeken veiligheid in allerlei muren. Waar zoek jij die, en wat denk je van het beeld in dit hoofdstuk?"}
+]}

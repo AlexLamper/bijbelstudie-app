@@ -27,45 +27,6 @@
    ]
   },
   {
-   "t": "outline",
-   "stage": "Context",
-   "title": "Aan het einde van het boek",
-   "body": "Je bent bij het slot van het laatste deel: de nieuwe tempel.",
-   "current": 4,
-   "parts": [
-    {
-     "icon": "star",
-     "title": "Roeping",
-     "range": "1-3",
-     "desc": "Een visioen en een opdracht."
-    },
-    {
-     "icon": "warning",
-     "title": "Oordeel over Jeruzalem",
-     "range": "4-24",
-     "desc": "Tekenen en aanklachten."
-    },
-    {
-     "icon": "people",
-     "title": "Over de volken",
-     "range": "25-32",
-     "desc": "Woorden tegen buurvolken en Egypte."
-    },
-    {
-     "icon": "heart",
-     "title": "Herstel",
-     "range": "33-39",
-     "desc": "Nieuwe hoop voor Israël."
-    },
-    {
-     "icon": "house",
-     "title": "De nieuwe tempel",
-     "range": "40-48",
-     "desc": "Tempel, rivier en verdeeld land."
-    }
-   ]
-  },
-  {
    "t": "mc",
    "stage": "Context",
    "id": "boek-ezechiel_48_context",
@@ -119,7 +80,7 @@
       },
       {
        "k": "text",
-       "text": "Dat land mag niet verkocht of geruild worden. Het is heilig."
+       "text": "Het land van de Levieten mag niet verkocht of geruild worden. Het is heilig."
       },
       {
        "k": "verse",
@@ -261,14 +222,14 @@
    "stage": "Begrip",
    "id": "boek-ezechiel_48_verkoop",
    "kind": "Meerkeuze",
-   "q": "Wat mag er niet met het heilige land gebeuren?",
+   "q": "Wat mag er niet met het land van de Levieten gebeuren?",
    "options": [
     "Er mag niet op gewoond worden",
     "Er mag geen priester komen",
     "Het mag niet verkocht of geruild worden"
    ],
    "answer": 2,
-   "exp": "Het is van de HEER en blijft dat.",
+   "exp": "Dat land is heilig voor de HEER.",
    "passage": {
     "chapter": 48,
     "from": 14,
@@ -282,9 +243,9 @@
    "kind": "Denkvraag",
    "q": "Waarom past de naam van de stad bij het hele boek, denk je?",
    "options": [
-    "Omdat de stad groter is dan Babel",
+    "Omdat de stad de naam van een stam krijgt",
     "Omdat God eerst wegging en nu bij zijn volk blijft",
-    "Omdat Ezechiël er zelf koning wordt"
+    "Omdat het volk de stad zelf zo sterk bouwde"
    ],
    "answer": 1,
    "exp": "Het thema van vertrek en terugkeer komt uit bij deze naam.",

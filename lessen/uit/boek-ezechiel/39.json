@@ -10,22 +10,22 @@
    {"k":"text","text":"Gog en zijn troepen vallen. God maakt zijn heilige naam bekend bij zijn volk en bij de andere volken."}]},
   {"title":"Opruimen en begraven","ref":"Ezechiël 39:9-16","icon":"hand","place":null,"visual":"none","beats":[
    {"k":"text","text":"De inwoners van de steden gebruiken de achtergelaten wapens als brandhout. Jarenlang hoeven ze geen hout te halen."},
-   {"k":"text","text":"Gog en zijn menigte worden begraven in een dal. Dat duurt maanden. Zo wordt het land weer rein, want doden maakten volgens de wet onrein."},
+   {"k":"text","text":"Gog en zijn menigte worden begraven in een dal. Dat duurt maanden, en daarna zoeken mannen het land nog na op botten. Zo wordt het land weer rein, want doden maakten volgens de wet onrein."},
    {"k":"ask","q":"Waarom is het begraven zo belangrijk?","options":["Om het land weer rein te maken","Om Gog met eer te herdenken","Om de wapens te verbergen"],"answer":0,"reply":"Het land waar God bij zijn volk woont, moet schoon zijn. Daarom zoeken mensen alles na."}]},
   {"title":"Een maaltijd als beeld","ref":"Ezechiël 39:17-20","icon":"food","place":null,"visual":"none","beats":[
    {"k":"text","text":"Ezechiël moet de vogels en wilde dieren roepen. God noemt de gevallen legers een maaltijd die Hij voor hen klaarmaakt."},
    {"k":"text","text":"Het is een schokkend beeld. Het laat zien dat er van de grote macht niets overblijft."}]},
   {"title":"Terugblik","ref":"Ezechiël 39:21-24","icon":"search","place":null,"visual":"none","beats":[
-   {"k":"text","text":"Nu zullen de volken begrijpen waarom Israël in ballingschap ging. Niet omdat God zwak was, maar omdat het volk tegen Hem was opgestaan."},
+   {"k":"text","text":"Nu zullen de volken begrijpen waarom Israël in ballingschap ging. Niet omdat God zwak was, maar omdat het volk Hem ontrouw was geworden."},
    {"k":"text","text":"Daarom verborg Hij zijn gezicht voor hen. Dat betekent: Hij hield zijn hulp en gunst terug."},
-   {"k":"ask","q":"Waarom ging Israël volgens dit hoofdstuk in ballingschap?","options":["Omdat God zwakker was dan de vijanden","Omdat het volk te weinig wapens had","Omdat het volk tegen God had overtreden"],"answer":2,"reply":"De ballingschap was geen nederlaag van God. Hij had de reden zelf in handen."}]},
+   {"k":"ask","q":"Waarom ging Israël volgens dit hoofdstuk in ballingschap?","options":["Omdat God zwakker was dan de vijanden","Omdat het volk te weinig wapens had","Omdat het volk God ontrouw was geworden"],"answer":2,"reply":"De ballingschap was geen nederlaag van God. Ze kwam door wat het volk deed."}]},
   {"title":"Ontferming","ref":"Ezechiël 39:25-29","icon":"heart","place":null,"visual":"none","beats":[
    {"k":"text","text":"Het slot kijkt vooruit. God zal de gevangenen terugbrengen en zich ontfermen (medelijden hebben en helpen) over heel Israël."},
    {"k":"text","text":"Hij verzamelt hen in hun land en laat niemand achter."},
    {"k":"verse","passage":{"chapter":39,"from":29,"to":29}}]}]},
  {"t":"read","stage":"Lezen","wise":"In dit slot staat het verborgen gezicht tegenover de uitgegoten Geest. Kijk wat er tussen die twee verandert.","passages":[{"chapter":39,"from":21,"to":29}]},
  {"t":"mc","stage":"Begrip","id":"boek-ezechiel_39_hout","kind":"Meerkeuze","q":"Wat doen de inwoners met de wapens van het leger?","options":["Ze bewaren ze voor een volgende oorlog","Ze gebruiken ze als brandhout","Ze verkopen ze aan andere volken"],"answer":1,"exp":"De wapens gaan het vuur in. Wat bedoeld was om te doden, geeft nu warmte.","passage":{"chapter":39,"from":9,"to":10}},
- {"t":"mc","stage":"Begrip","id":"boek-ezechiel_39_gezicht","kind":"Meerkeuze","q":"Wat betekent het dat God zijn gezicht niet meer verbergt?","options":["Hij is zijn volk weer genadig nabij","Mensen mogen Hem voortaan tekenen","Hij spreekt niet meer door profeten"],"answer":0,"exp":"Het verborgen gezicht hoorde bij de straf. Nu geeft Hij zijn Geest en blijft Hij bij hen.","passage":{"chapter":39,"from":29,"to":29}},
+ {"t":"mc","stage":"Begrip","id":"boek-ezechiel_39_gezicht","kind":"Meerkeuze","q":"Wat betekent het dat God zijn gezicht niet meer verbergt?","options":["Hij is zijn volk weer genadig nabij","Mensen kunnen Hem voortaan met eigen ogen zien","Hij spreekt niet meer door profeten"],"answer":0,"exp":"Het verborgen gezicht hoorde bij de straf. Nu geeft Hij zijn Geest en blijft Hij bij hen.","passage":{"chapter":39,"from":29,"to":29}},
  {"t":"mc","stage":"Begrip","id":"boek-ezechiel_39_slot","kind":"Waar of onwaar","q":"Het hoofdstuk eindigt met straf voor Israël.","options":["Waar","Onwaar"],"answer":1,"exp":"Het eindigt met terugkeer, ontferming en de belofte van Gods Geest.","passage":{"chapter":39,"from":25,"to":29}},
  {"t":"match","stage":"Begrip","id":"boek-ezechiel_39_koppel","pairs":[["De wapens","worden brandhout"],["Het dal","wordt een begraafplaats"],["De ballingen","worden teruggebracht"]],"exp":"Zo gaat het van oorlog naar schoonmaken en thuiskomen.","passage":{"chapter":39,"from":9,"to":27}},
  {"t":"info","stage":"Verdieping","title":"Gods aangezicht","body":"In de priesterzegen wordt gebeden of God zijn aangezicht over de mensen wil laten lichten: of Hij hen vriendelijk aanziet. Dat helpt om dit slot te begrijpen, waar Hij zich niet langer verbergt.","passages":[{"book":"Numeri","chapter":6,"from":24,"to":26}]},

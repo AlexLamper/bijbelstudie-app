@@ -226,7 +226,7 @@
    "kind": "Meerkeuze",
    "q": "Wat moet er met het altaar gebeuren voor de gewone offers beginnen?",
    "options": [
-    "Het moet naar Babel gebracht worden",
+    "Het moet buiten de tempel gezet worden",
     "Het moet met goud bedekt worden",
     "Het moet eerst gereinigd worden"
    ],
@@ -246,8 +246,8 @@
    "q": "Wat zegt God vanuit het huis?",
    "options": [
     "Dat Hij hier voor altijd bij zijn volk wil wonen",
-    "Dat het volk naar Babel terug moet",
-    "Dat de tempel weer moet verdwijnen"
+    "Dat Hij er maar voor korte tijd blijft",
+    "Dat alleen de koningen bij Hem mogen komen"
    ],
    "answer": 0,
    "exp": "Hij noemt het de plaats van zijn troon, waar Hij bij de Israëlieten wil wonen.",

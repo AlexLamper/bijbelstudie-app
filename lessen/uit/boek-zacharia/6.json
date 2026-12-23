@@ -1,0 +1,31 @@
+{"title":"Vier wagens en een kroon","chapter":6,"book":"Zacharia","steps":[
+{"t":"info","stage":"Context","title":"Het slot van de nacht","body":"Dit hoofdstuk heeft twee delen: eerst het laatste visioen, daarna een echte opdracht. Zacharia moet iets doen wat iedereen kan zien.","facts":[
+{"icon":"road","label":"Wagens","value":"In die tijd vooral bekend als strijdwagens met paarden"},
+{"icon":"crown","label":"Kroon","value":"Past bij een koning, hier gezet op het hoofd van een priester"},
+{"icon":"people","label":"Ballingen","value":"Sommigen komen nog uit Babel, met geschenken mee"}]},
+{"t":"mc","stage":"Context","id":"boek-zacharia_6_context","kind":"Meerkeuze","q":"Bij wie past een kroon gewoonlijk?","options":["Bij een herder","Bij een koning","Bij een boer"],"answer":1,"exp":"Juist daarom valt op dat de hogepriester er een krijgt (6:11).","passage":{"chapter":6,"from":11,"to":11}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Zacharia 6","scenes":[
+{"title":"Tussen twee bergen","ref":"Zacharia 6:1-5","icon":"mountain","place":null,"visual":"none","beats":[
+{"k":"text","text":"Zacharia ziet vier wagens tevoorschijn komen tussen twee bergen van koper. Elke wagen heeft paarden van een andere kleur."},
+{"k":"text","text":"De engel legt uit: dit zijn de vier winden van de hemel. Zij stonden bij de Heer van de hele aarde en gaan nu op weg."},
+{"k":"ask","q":"Van wie komen de wagens vandaan?","options":["Van de koning van Perzië","Van de leiders in Jeruzalem","Van de Heer van de hele aarde"],"answer":2,"reply":"Hij is niet alleen de God van Juda. Zijn bereik is de hele aarde."}]},
+{"title":"Rust in het noorden","ref":"Zacharia 6:6-8","icon":"road","place":null,"visual":"none","beats":[
+{"k":"text","text":"Wagens trekken onder andere naar het noorden en naar het zuiden. De sterke paarden willen niets liever dan de aarde doorgaan, en zij krijgen die opdracht."},
+{"k":"text","text":"Over het noorden komt een apart bericht. Daar lag Babel, het land van de ballingschap. Wie daarheen ging, heeft Gods Geest daar tot rust gebracht."}]},
+{"title":"Een kroon voor Josua","ref":"Zacharia 6:9-11","icon":"crown","place":"Babel","visual":"none","beats":[
+{"k":"text","text":"Nu volgt een opdracht. Een paar mensen zijn uit Babel gekomen. Zacharia moet zilver en goud van hen aannemen en er een kroon van laten maken."},
+{"k":"text","text":"Die moet hij op het hoofd van de hogepriester Josua zetten."},
+{"k":"ask","q":"Wie krijgt de kroon op zijn hoofd?","options":["Josua, de hogepriester","Zacharia, de profeet","Darius, de koning"],"answer":0,"reply":"Een priester met een kroon. Dat wijst verder dan Josua zelf."}]},
+{"title":"De Spruit zal bouwen","ref":"Zacharia 6:12-15","icon":"house","place":null,"visual":"none","beats":[
+{"k":"text","text":"Bij de kroon hoort een boodschap over een man die Spruit heet. Hij zal de tempel van de HEER bouwen, met eer op zijn troon zitten en daar ook priester zijn."},
+{"k":"verse","passage":{"chapter":6,"from":13,"to":13}},
+{"k":"text","text":"De kroon blijft als herinnering in de tempel. Ook mensen van ver zullen komen meebouwen. Daarbij klinkt de oproep om echt naar God te luisteren."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-zacharia_6_volgorde","q":"Zet de stappen van dit hoofdstuk in de goede volgorde","items":["Vier wagens komen tussen de bergen uit","De wagens gaan de aarde door","Josua krijgt een kroon opgezet","De kroon blijft als herinnering in de tempel"],"exp":"Eerst het visioen, daarna de kroning en de bestemming van de kroon.","passage":{"chapter":6,"from":1,"to":14}},
+{"t":"read","stage":"Lezen","wise":"Let in het tweede stuk op alles wat over de man met de naam Spruit wordt gezegd.","passages":[{"chapter":6,"from":9,"to":15}]},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_6_spruit","kind":"Meerkeuze","q":"Wat is bijzonder aan de man die Spruit heet?","options":["Hij is soldaat en boer","Hij regeert op een troon en is ook priester","Hij breekt de tempel af"],"answer":1,"exp":"Koning en priester komen in hem samen (6:13).","passage":{"chapter":6,"from":12,"to":13}},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_6_ver","kind":"Waar of onwaar","q":"Ook mensen van ver zullen meebouwen aan de tempel van de HEER.","options":["Waar","Onwaar"],"answer":0,"exp":"Zo staat het aan het slot van het hoofdstuk (6:15).","passage":{"chapter":6,"from":15,"to":15}},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_6_blijft","kind":"Meerkeuze","q":"Waarvoor dient de kroon daarna in de tempel?","options":["Als betaling voor de bouwers","Als herinnering","Als versiering voor de koning van Perzië"],"answer":1,"exp":"De kroon blijft daar tot een gedachtenis (6:14).","passage":{"chapter":6,"from":14,"to":14}},
+{"t":"match","stage":"Begrip","id":"boek-zacharia_6_koppel","pairs":[["De vier wagens","de winden van de hemel"],["Josua","krijgt de kroon"],["De Spruit","zal de tempel bouwen"]],"exp":"Zie vers 5, vers 11 en vers 12.","passage":{"chapter":6,"from":5,"to":12}},
+{"t":"info","stage":"Verdieping","title":"Een naam met verwachting","body":"De naam Spruit staat ook bij Jeremia. Daar is het een rechtvaardige koning uit de familie van David. Veel christenen zien die verwachting vervuld in Jezus, die zij Koning en Priester noemen.","passages":[{"book":"Jeremia","chapter":23,"from":5,"to":6}]},
+{"t":"reflect","stage":"Verdieping","q":"Een leider die regeert en tegelijk als priester voor mensen opkomt: wat spreekt je daarin aan?"}
+]}

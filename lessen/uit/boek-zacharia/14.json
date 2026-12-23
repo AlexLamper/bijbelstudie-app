@@ -1,0 +1,33 @@
+{"title":"Koning over de hele aarde","chapter":14,"book":"Zacharia","steps":[
+{"t":"info","stage":"Context","title":"Grote beelden","body":"Het slothoofdstuk tekent de dag van de HEER in grote beelden. Christenen lezen dit verschillend: letterlijk, als beeldtaal of een combinatie daarvan.","facts":[
+{"icon":"mountain","label":"Olijfberg","value":"De heuvel aan de oostkant van Jeruzalem"},
+{"icon":"house","label":"Loofhuttenfeest","value":"Oogstfeest waarbij men denkt aan de tocht door de woestijn"},
+{"icon":"calendar","label":"Dag van de HEER","value":"De tijd waarin God ingrijpt en zijn koningschap zichtbaar wordt"}]},
+{"t":"mc","stage":"Context","id":"boek-zacharia_14_context","kind":"Meerkeuze","q":"Waar ligt de Olijfberg?","options":["Ten oosten van Jeruzalem","Aan de kust van de zee","In het land van Babel"],"answer":0,"exp":"Zo noemt de tekst het ook zelf (14:4).","passage":{"chapter":14,"from":4,"to":4}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Zacharia 14","scenes":[
+{"title":"Nood en ingrijpen","ref":"Zacharia 14:1-5","icon":"mountain","place":"Olijfberg","visual":"photo","beats":[
+{"k":"text","text":"Eerst is er diepe ellende. Volken nemen Jeruzalem in. Huizen worden geplunderd, vrouwen worden misbruikt en veel mensen worden weggevoerd. Maar niet iedereen."},
+{"k":"text","text":"Dan trekt de HEER zelf uit om te strijden. Zijn voeten staan op de Olijfberg. De berg splijt, er komt een groot dal en mensen kunnen vluchten."},
+{"k":"ask","q":"Wat doet de HEER als de stad in nood is?","options":["Hij kijkt van ver toe","Hij komt zelf om te strijden","Hij stuurt het volk naar Babel"],"answer":1,"reply":"De redding komt op het donkerste moment, van God zelf."}]},
+{"title":"Licht en water","ref":"Zacharia 14:6-11","icon":"water","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"Het wordt een bijzondere dag: als de avond komt, is er licht. Uit Jeruzalem stroomt levend water naar twee zeeën, in zomer en winter."},
+{"k":"verse","passage":{"chapter":14,"from":9,"to":9}},
+{"k":"text","text":"Jeruzalem komt hoger te liggen dan het land eromheen en de mensen wonen er veilig."},
+{"k":"ask","q":"Wat is de kern van deze dag?","options":["Jeruzalem krijgt een eigen leger","De zeeën vallen droog","De HEER is Koning over de hele aarde"],"answer":2,"reply":"Eén HEER en één Naam: daar loopt het boek op uit."}]},
+{"title":"Het oordeel","ref":"Zacharia 14:12-15","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Over de volken die tegen Jeruzalem vochten, komt een zware plaag. Er is grote verwarring, zodat zij zich tegen elkaar keren."},
+{"k":"text","text":"Ook hun dieren worden getroffen. Hun rijkdom wordt verzameld."}]},
+{"title":"Alles is heilig","ref":"Zacharia 14:16-21","icon":"food","place":null,"visual":"none","beats":[
+{"k":"text","text":"Wie van de volken overblijft, komt elk jaar de Koning aanbidden en viert het Loofhuttenfeest. Wie niet komt, krijgt geen regen."},
+{"k":"verse","passage":{"chapter":14,"from":20,"to":20}},
+{"k":"text","text":"Zelfs bellen van paarden en gewone kookpotten worden aan God gewijd. Heilig betekent: helemaal van Hem."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-zacharia_14_volgorde","q":"Zet de grote lijn in de goede volgorde","items":["Jeruzalem wordt aangevallen","De HEER komt op de Olijfberg","Levend water stroomt uit de stad","De volken komen de Koning aanbidden"],"exp":"Van nood gaat het naar redding, herstel en aanbidding.","passage":{"chapter":14,"from":1,"to":16}},
+{"t":"read","stage":"Lezen","wise":"Lees als beelden van wat God doet. Vraag bij elk stuk: wat verandert er, en wie brengt dat tot stand?","passages":[{"chapter":14,"from":3,"to":11},{"chapter":14,"from":16,"to":21}]},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_14_volken","kind":"Meerkeuze","q":"Wat doen de overgeblevenen van de volken?","options":["Ze bouwen een eigen tempel","Ze komen de HEER als Koning aanbidden","Ze gaan opnieuw ten strijde"],"answer":1,"exp":"Zij vieren jaarlijks mee met het Loofhuttenfeest (14:16).","passage":{"chapter":14,"from":16,"to":16}},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_14_heilig","kind":"Denkvraag","q":"Waarom noemt de profeet bellen van paarden en kookpotten?","options":["Zelfs gewone dingen zijn dan voor God","Paarden en potten zijn dan verboden","Alleen rijke mensen mogen offeren"],"answer":0,"exp":"Het verschil tussen gewoon en heilig valt weg: alles is voor Hem (14:20-21).","passage":{"chapter":14,"from":20,"to":21}},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_14_water","kind":"Meerkeuze","q":"Waar komt het levende water vandaan?","options":["Uit Babel","Uit Jeruzalem","Uit de woestijn van Egypte"],"answer":1,"exp":"Het stroomt uit Jeruzalem naar twee zeeën (14:8).","passage":{"chapter":14,"from":8,"to":8}},
+{"t":"match","stage":"Begrip","id":"boek-zacharia_14_koppel","pairs":[["De Olijfberg","splijt in tweeën"],["Levend water","stroomt in zomer en winter"],["Wie niet komt","krijgt geen regen"]],"exp":"Zie vers 4, vers 8 en vers 17.","passage":{"chapter":14,"from":4,"to":17}},
+{"t":"info","stage":"Verdieping","title":"Feest van loofhutten","body":"Israël woonde tijdens dit feest een week in hutten van takken, om te denken aan de uittocht uit Egypte. Bij Zacharia vieren ook andere volken mee.","passages":[{"book":"Leviticus","chapter":23,"from":42,"to":43}]},
+{"t":"info","stage":"Verdieping","title":"Water uit Gods stad","body":"Ook de profeet Ezechiël ziet water stromen, onder de drempel van de tempel vandaan. Het beeld zegt dat leven begint waar God woont.","passages":[{"book":"Ezechiël","chapter":47,"from":1,"to":1}]},
+{"t":"reflect","stage":"Verdieping","q":"Zacharia eindigt met een wereld waarin ook het gewone bij God hoort. Wat in jouw dag zou je zo willen zien?"}
+]}

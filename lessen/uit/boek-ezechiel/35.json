@@ -15,13 +15,13 @@
    {"k":"text","text":"Daarom zegt God dat het bloed dat Edom vergoot, Edom zelf zal achtervolgen."}]},
   {"title":"Dat land is van ons","ref":"Ezechiël 35:10-13","icon":"road","place":null,"visual":"none","beats":[
    {"k":"text","text":"De tweede reden: Edom wil de twee volken en landen, Israël en Juda, in bezit nemen. En dat terwijl de HEER daar is."},
-   {"k":"text","text":"Edom spot ook over de bergen van Israël: ze liggen verlaten, nu kunnen wij ze opeten."},
+   {"k":"text","text":"Edom spot ook over de bergen van Israël: ze liggen verlaten en zijn nu een prooi voor ons."},
    {"k":"text","text":"God zegt dat Hij dit allemaal heeft gehoord. Met die grote woorden keert Edom zich ook tegen Hem."},
    {"k":"ask","q":"Waarom raakt de spot van Edom ook God?","options":["Edom vraagt Hem niet om regen","Hij is daar, en Edom doet alsof dat niets uitmaakt","Edom wil in zijn eigen land een tempel bouwen"],"answer":1,"reply":"Wie het land grijpt en erover spot, rekent niet met Hem. Hij heeft het gehoord."}]},
   {"title":"Zoals jij deed","ref":"Ezechiël 35:14-15","icon":"hand","place":"Edom","visual":"none","beats":[
    {"k":"text","text":"Edom was blij toen het erfdeel (het land dat Israël kreeg) van Israël verwoest werd."},
    {"k":"text","text":"Daarom zal Edom hetzelfde overkomen. Heel Edom wordt een woestenij."}]}]},
- {"t":"order","stage":"Gedachtegang","id":"boek-ezechiel_35_volgorde","q":"Zet de redenering in de goede volgorde","items":["God keert zich tegen het gebergte Seïr","Edom hield vast aan oude vijandschap","Edom wilde het land voor zichzelf","Edom krijgt wat het een ander gunde"],"exp":"Eerst de aankondiging, dan twee redenen, en tot slot het oordeel dat bij de daad past.","passage":{"chapter":35,"from":1,"to":15}},
+ {"t":"order","stage":"Gedachtegang","id":"boek-ezechiel_35_volgorde","q":"Zet de redenering in de goede volgorde","items":["God keert zich tegen het gebergte Seïr","Edom hield vast aan oude vijandschap","Edom wilde het land voor zichzelf","Edom treft wat het bij een ander toejuichte"],"exp":"Eerst de aankondiging, dan twee redenen, en tot slot het oordeel dat bij de daad past.","passage":{"chapter":35,"from":1,"to":15}},
  {"t":"read","stage":"Lezen","wise":"Tel hoe vaak het woordje 'omdat' een reden inleidt. Wat had Edom gedaan, gezegd en gevoeld?","passages":[{"chapter":35,"from":5,"to":15}]},
  {"t":"mc","stage":"Begrip","id":"boek-ezechiel_35_land","kind":"Meerkeuze","q":"Wat wilde Edom met de landen van Israël en Juda?","options":["Ze beschermen tegen andere vijanden","Ze samen met Israël bewonen","Ze zelf in bezit nemen"],"answer":2,"exp":"Edom zag de ramp van een ander als een kans om land te krijgen.","passage":{"chapter":35,"from":10,"to":10}},
  {"t":"mc","stage":"Begrip","id":"boek-ezechiel_35_gehoord","kind":"Waar of onwaar","q":"De spottende woorden van Edom gaan aan God voorbij.","options":["Waar","Onwaar"],"answer":1,"exp":"God zegt juist dat Hij de lasteringen en grote woorden gehoord heeft.","passage":{"chapter":35,"from":12,"to":13}},

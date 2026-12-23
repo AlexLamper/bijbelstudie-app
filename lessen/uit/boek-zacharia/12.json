@@ -1,0 +1,37 @@
+{"title":"Zij zullen Hem zien","chapter":12,"book":"Zacharia","steps":[
+{"t":"info","stage":"Context","title":"De tweede last","body":"Een nieuwe boodschap begint. Die kijkt vooruit naar een grote dag voor Jeruzalem. Christenen verschillen over wanneer en hoe dit vervuld wordt.","facts":[
+{"icon":"calendar","label":"Die dag","value":"Een vaste uitdrukking voor een tijd waarin God ingrijpt"},
+{"icon":"crown","label":"Huis van David","value":"De familie van koning David"},
+{"icon":"pray","label":"Rouwklacht","value":"Hardop treuren om iemand die gestorven is"}]},
+{"t":"outline","stage":"Context","title":"Het laatste deel","body":"De drie hoofdstukken tot het slot horen bij elkaar.","current":3,"parts":[
+{"icon":"star","title":"Visioenen in de nacht","range":"1-6","desc":"Beelden van ruiters tot wagens, en de kroning van Josua."},
+{"icon":"food","title":"Vasten en herstel","range":"7-8","desc":"Een vraag over vasten en beloften voor Jeruzalem."},
+{"icon":"crown","title":"Eerste last","range":"9-11","desc":"Een koning op een ezel en een herder die niet gewild is."},
+{"icon":"water","title":"Tweede last","range":"12-14","desc":"Rouw, een bron en de dag van de HEER."}]},
+{"t":"mc","stage":"Context","id":"boek-zacharia_12_context","kind":"Meerkeuze","q":"Wat is een rouwklacht?","options":["Treuren om iemand die gestorven is","Een aanklacht bij een rechter","Een lied bij de oogst"],"answer":0,"exp":"Aan het eind van dit hoofdstuk rouwt het hele land (12:12).","passage":{"chapter":12,"from":12,"to":12}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Zacharia 12","scenes":[
+{"title":"Wie er spreekt","ref":"Zacharia 12:1-3","icon":"star","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"Eerst wordt gezegd wie spreekt: de HEER die de hemel uitspant, de aarde vastzet en de geest in de mens vormt."},
+{"k":"text","text":"Volken komen tegen Jeruzalem. Maar de stad wordt voor hen als een beker waar je dronken van wordt en als een zware steen die je verwondt."},
+{"k":"ask","q":"Wat merken de volken die Jeruzalem willen pakken?","options":["Dat de stad een makkelijke buit is","Dat zij zichzelf eraan beschadigen","Dat de stad al verlaten is"],"answer":1,"reply":"Wie zich aan die steen vertilt, raakt gewond."}]},
+{"title":"God beschermt","ref":"Zacharia 12:4-9","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"God brengt paarden en ruiters van de vijand in verwarring. De leiders van Juda worden als vuur tussen het hout."},
+{"k":"text","text":"Hij beschermt de inwoners van Jeruzalem. Zelfs wie struikelt, wordt sterk als David. Juda wordt eerst gered, zodat niemand zich boven een ander verheft."},
+{"k":"ask","q":"Van wie komt de redding van de stad?","options":["Van een bondgenoot uit Egypte","Van de rijkdom van de stad","Van de HEER"],"answer":2,"reply":"Steeds is Hij het die ingrijpt."}]},
+{"title":"Zien en rouwen","ref":"Zacharia 12:10","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"Dan verandert de toon. Na de overwinning komt geen juichen, maar iets van binnen. God stort een Geest van genade en gebed uit."},
+{"k":"verse","passage":{"chapter":12,"from":10,"to":10}},
+{"k":"text","text":"De mensen zien op naar wie doorstoken is en treuren diep, zoals ouders om hun enige zoon."}]},
+{"title":"Het hele land treurt","ref":"Zacharia 12:11-14","icon":"family","place":null,"visual":"none","beats":[
+{"k":"text","text":"De rouw is zo groot als een bekende klacht in het dal van Megiddo."},
+{"k":"text","text":"Elke familie rouwt apart, en mannen en vrouwen ook. Het huis van David, van Nathan, van Levi en van Simeï worden genoemd: van koningshuis tot priesterfamilie doet iedereen mee."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-zacharia_12_volgorde","q":"Zet de lijn van dit hoofdstuk in de goede volgorde","items":["Volken komen tegen Jeruzalem","God beschermt de inwoners","God stort een Geest van genade uit","Elke familie rouwt apart"],"exp":"Eerst de dreiging en de redding van buiten, daarna de verandering van binnen.","passage":{"chapter":12,"from":3,"to":14}},
+{"t":"read","stage":"Lezen","wise":"Lees waar het gevecht ophoudt en het treuren begint. Wat is daar de aanleiding van?","passages":[{"chapter":12,"from":7,"to":14}]},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_12_geest","kind":"Meerkeuze","q":"Wat gaat er aan de rouw vooraf?","options":["God geeft een Geest van genade en gebed","Een profeet geeft een nieuwe wet","De volken vragen om vrede"],"answer":0,"exp":"Het treuren begint met wat God zelf geeft (12:10).","passage":{"chapter":12,"from":10,"to":10}},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_12_waar","kind":"Waar of onwaar","q":"Alleen het koningshuis doet mee aan de rouw.","options":["Waar","Onwaar"],"answer":1,"exp":"Alle families van het land rouwen (12:12-14).","passage":{"chapter":12,"from":12,"to":14}},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_12_zien","kind":"Meerkeuze","q":"Naar wie zien de mensen op in vers 10?","options":["Naar Hem die zij doorstoken hebben","Naar de sterkste leider van Juda","Naar de ruiters van de vijand"],"answer":0,"exp":"Daarna volgt de rouw (12:10).","passage":{"chapter":12,"from":10,"to":10}},
+{"t":"match","stage":"Begrip","id":"boek-zacharia_12_koppel","pairs":[["Jeruzalem","een zware steen voor de volken"],["Leiders van Juda","als vuur tussen het hout"],["De rouw","als om een enige zoon"]],"exp":"Zie vers 3, vers 6 en vers 10.","passage":{"chapter":12,"from":3,"to":10}},
+{"t":"info","stage":"Verdieping","title":"Bij het kruis","body":"Johannes vertelt dat een soldaat de zij van de gestorven Jezus doorsteekt. Hij haalt daarbij deze woorden van Zacharia aan: men zal zien naar wie men doorstoken heeft.","passages":[{"book":"Johannes","chapter":19,"from":34,"to":37}]},
+{"t":"info","stage":"Verdieping","title":"Zien bij zijn komst","body":"Ook het boek Openbaring herinnert aan deze woorden, als het spreekt over de komst van Christus. Hoe dit samenhangt met Israël en de toekomst, lezen christenen verschillend.","passages":[{"book":"Openbaring","chapter":1,"from":7,"to":7}]},
+{"t":"reflect","stage":"Verdieping","q":"In dit hoofdstuk is verdriet om wat misging iets dat God geeft. Hoe kijk jij naar zulk verdriet?"}
+]}

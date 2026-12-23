@@ -1,0 +1,33 @@
+{"title":"Spelende kinderen op straat","chapter":8,"book":"Zacharia","steps":[
+{"t":"info","stage":"Context","title":"Van streng naar hoopvol","body":"In hoofdstuk 7 klonk een waarschuwing. Nu volgt een reeks beloften. Ook de vraag over het vasten krijgt eindelijk een antwoord.","facts":[
+{"icon":"house","label":"Toen","value":"Een beschadigde stad met weinig inwoners"},
+{"icon":"people","label":"Overblijfsel","value":"De mensen die na de ellende nog over zijn"},
+{"icon":"calendar","label":"Vastendagen","value":"Dagen om te rouwen over wat verloren ging"}]},
+{"t":"mc","stage":"Context","id":"boek-zacharia_8_context","kind":"Meerkeuze","q":"Wie vormen samen het overblijfsel?","options":["De mensen die na de ellende nog over zijn","De vijanden die in het land wonen","De priesters die niet weg zijn geweest"],"answer":0,"exp":"God spreekt tot wat er van het volk over is (8:6, 11).","passage":{"chapter":8,"from":6,"to":6}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Zacharia 8","scenes":[
+{"title":"Oud en jong op straat","ref":"Zacharia 8:1-6","icon":"family","place":"Jeruzalem","visual":"photo","beats":[
+{"k":"text","text":"God zegt dat Hij teruggaat naar Sion en in Jeruzalem gaat wonen. De stad zal bekendstaan om waarheid."},
+{"k":"text","text":"Oude mensen met een stok zitten weer op straat. Jongens en meisjes spelen er."},
+{"k":"text","text":"Voor de mensen lijkt dat te mooi om waar te zijn. God vraagt of het dan ook voor Hem te wonderlijk is."},
+{"k":"ask","q":"Wat laat het beeld van ouderen en spelende kinderen zien?","options":["Dat de stad leeg blijft","Dat er weer veilig en lang geleefd wordt","Dat alleen soldaten er mogen wonen"],"answer":1,"reply":"Gewone dingen, maar na een verwoesting zijn ze heel bijzonder."}]},
+{"title":"Houd vol","ref":"Zacharia 8:7-13","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"God zal zijn volk uit het oosten en het westen halen. Zij worden zijn volk en Hij hun God."},
+{"k":"text","text":"Vroeger was er geen loon en geen vrede. Nu gaat het anders: het zaad groeit, de wijnstok geeft vrucht en de hemel geeft dauw."},
+{"k":"verse","passage":{"chapter":8,"from":13,"to":13}}]},
+{"title":"Zo leef je samen","ref":"Zacharia 8:14-17","icon":"scroll","place":null,"visual":"none","beats":[
+{"k":"text","text":"God wilde eerst straffen, maar nu wil Hij goed doen. Daarom hoeft het volk niet bang te zijn."},
+{"k":"text","text":"Daar hoort een manier van leven bij: de waarheid spreken, eerlijk en vreedzaam rechtspreken, geen kwaad plannen en niet vals zweren."},
+{"k":"ask","q":"Hoe moet het volk met elkaar omgaan?","options":["Zwijgen om ruzie te voorkomen","Alleen de eigen familie helpen","Elkaar de waarheid zeggen"],"answer":2,"reply":"Eerlijkheid hoort bij de nieuwe start."}]},
+{"title":"Vasten wordt feest","ref":"Zacharia 8:18-23","icon":"food","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"Nu komt het antwoord op de vraag van eerder. De vastendagen zullen voor Juda dagen van blijdschap en feest worden."},
+{"k":"text","text":"Mensen uit vele steden en volken zullen elkaar aansporen om de HEER te zoeken."},
+{"k":"verse","passage":{"chapter":8,"from":23,"to":23}}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-zacharia_8_volgorde","q":"Zet de stappen van dit hoofdstuk in de goede volgorde","items":["Ouderen en kinderen vullen de straten","Het land geeft weer vrucht","De vastendagen worden feesten","Mensen uit andere volken gaan mee"],"exp":"Van de stad gaat het naar het land, dan naar het vasten en tot slot naar de volken.","passage":{"chapter":8,"from":4,"to":23}},
+{"t":"read","stage":"Lezen","wise":"Zoek de twee keer dat God zegt dat het volk niet bang hoeft te zijn, en kijk wat erbij staat.","passages":[{"chapter":8,"from":3,"to":5},{"chapter":8,"from":12,"to":23}]},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_8_vasten","kind":"Meerkeuze","q":"Wat gebeurt er met de vastendagen?","options":["Ze worden vrolijke feestdagen","Ze gaan dubbel zo lang duren","Ze gelden voortaan alleen voor priesters"],"answer":0,"exp":"Wat bij rouw hoorde, wordt blijdschap (8:19).","passage":{"chapter":8,"from":19,"to":19}},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_8_slip","kind":"Denkvraag","q":"Waarom pakken vreemdelingen de kleding van een Jood vast?","options":["Ze willen hem tegenhouden","Ze willen mee, omdat God bij zijn volk is","Ze willen zijn mantel kopen"],"answer":1,"exp":"Zij hebben gehoord dat God met hen is (8:23).","passage":{"chapter":8,"from":23,"to":23}},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_8_woont","kind":"Meerkeuze","q":"Wat zegt God dat Hij zelf gaat doen met Sion?","options":["Er ver vandaan blijven","Haar aan de volken geven","Er terugkomen en in Jeruzalem wonen"],"answer":2,"exp":"Hij keert terug en woont midden in Jeruzalem (8:3).","passage":{"chapter":8,"from":3,"to":3}},
+{"t":"match","stage":"Begrip","id":"boek-zacharia_8_koppel","pairs":[["Oude mensen","zitten op straat met een stok"],["De wijnstok","zal zijn vrucht geven"],["De volken","komen de HEER zoeken"]],"exp":"Zie vers 4, vers 12 en vers 22.","passage":{"chapter":8,"from":4,"to":22}},
+{"t":"info","stage":"Verdieping","title":"Spreek de waarheid","body":"Paulus gebruikt de opdracht uit dit hoofdstuk in zijn brief aan de christenen in Efeze. Ook daar moet ieder de waarheid spreken met de ander, omdat zij bij elkaar horen.","passages":[{"book":"Efeziërs","chapter":4,"from":25,"to":25}]},
+{"t":"reflect","stage":"Verdieping","q":"Hoe zou een goede straat of buurt er voor jou uitzien, als je denkt aan het beeld van dit hoofdstuk?"}
+]}

@@ -9,7 +9,7 @@
 {"k":"ask","q":"Wat verwijt God de Ammonieten?","options":["Hun vreugde over de ramp van Israël","Hun handel in kamelen","Hun hulp aan de ballingen"],"answer":0,"reply":"Ze genoten van het ongeluk van anderen. Dat neemt God hoog op."}]},
 {"title":"Moab haalt de schouders op","ref":"Ezechiël 25:8-11","icon":"desert","place":"Moab","visual":"none","beats":[
 {"k":"text","text":"Moab en Seïr zeggen dat Juda net zo is als alle andere volken. Er is niets bijzonders aan, bedoelen ze."},
-{"k":"text","text":"God opent de grens van Moab voor de volken uit het oosten. Zo zullen ook zij weten dat Hij de HEER is."}]},
+{"k":"text","text":"God opent de grens van Moab voor de volken uit het oosten en oordeelt het land. Zo zullen ook zij weten dat Hij de HEER is."}]},
 {"title":"Edom neemt wraak","ref":"Ezechiël 25:12-14","icon":"mountain","place":"Edom","visual":"none","beats":[
 {"k":"text","text":"Edom heeft wraak genomen op Juda en is daarmee zwaar schuldig geworden."},
 {"k":"text","text":"God strekt zijn hand uit tegen Edom. Hij zegt dat Hij daarbij zijn volk Israël zal gebruiken."}]},
@@ -24,6 +24,6 @@
 {"t":"mc","stage":"Begrip","id":"boek-ezechiel_25_waar","kind":"Waar of onwaar","q":"Omdat God Juda oordeelt, mogen de buurvolken erom juichen.","options":["Waar","Onwaar"],"answer":1,"exp":"Juist hun vreugde en wraak worden hun aangerekend.","passage":{"chapter":25,"from":6,"to":7}},
 {"t":"match","stage":"Begrip","id":"boek-ezechiel_25_koppel","pairs":[["Ammon","juicht over de ramp"],["Moab","noemt Juda gewoon"],["Edom","neemt wraak op Juda"]],"exp":"Ieder volk krijgt een eigen verwijt.","passage":{"chapter":25,"from":3,"to":12}},
 {"t":"mc","stage":"Begrip","id":"boek-ezechiel_25_denk","kind":"Denkvraag","q":"Wat laat dit hoofdstuk over God zien?","options":["Hij gaat alleen over Israël","Hij let niet op wat volken zeggen","Hij roept ook andere volken ter verantwoording"],"answer":2,"exp":"Ook wat de buurvolken zeggen en doen, ziet God. Hij spreekt hen erop aan.","passage":{"chapter":25,"from":8,"to":11}},
-{"t":"info","stage":"Verdieping","title":"Familie die toekijkt","body":"Deze buren waren vaak oude bekenden. Volgens Genesis stammen Ammon en Moab af van Lot, de neef van Abraham. Edom stamt af van Ezau, de broer van Jakob. Dat maakt hun houding extra pijnlijk.","passages":[{"book":"Genesis","chapter":36,"from":8,"to":8}]},
+{"t":"info","stage":"Verdieping","title":"Familie die toekijkt","body":"Sommige van deze buren zijn familie van Israël. Volgens Genesis stammen Ammon en Moab af van Lot, de neef van Abraham. Edom stamt af van Ezau, de broer van Jakob. Dat maakt hun houding extra pijnlijk.","passages":[{"book":"Genesis","chapter":36,"from":8,"to":8}]},
 {"t":"reflect","stage":"Verdieping","q":"Leedvermaak is blij zijn om de pech van een ander. Wanneer komt dat bij mensen boven, en wat helpt ertegen?"}
 ]}

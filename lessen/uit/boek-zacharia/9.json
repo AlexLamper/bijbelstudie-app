@@ -1,0 +1,36 @@
+{"title":"Een koning op een ezel","chapter":9,"book":"Zacharia","steps":[
+{"t":"info","stage":"Context","title":"Een last","body":"Hoofdstuk 9 begint met het woord last: een zware boodschap van God. De toon is anders dan eerder. Het gaat over vijandige steden en over een bijzondere koning.","facts":[
+{"icon":"road","label":"Buurvolken","value":"Steden in Syrië, aan de kust en in het land van de Filistijnen"},
+{"icon":"crown","label":"Paard en wagen","value":"Horen bij oorlog en macht"},
+{"icon":"heart","label":"Ezel","value":"Een eenvoudig rijdier, ook passend bij vrede"}]},
+{"t":"outline","stage":"Context","title":"Het derde deel","body":"Vanaf hier volgen twee zogenoemde lasten. Dit is de eerste.","current":2,"parts":[
+{"icon":"star","title":"Visioenen in de nacht","range":"1-6","desc":"Beelden van ruiters tot wagens, en de kroning van Josua."},
+{"icon":"food","title":"Vasten en herstel","range":"7-8","desc":"Een vraag over vasten en beloften voor Jeruzalem."},
+{"icon":"crown","title":"Eerste last","range":"9-11","desc":"Een koning op een ezel en een herder die niet gewild is."},
+{"icon":"water","title":"Tweede last","range":"12-14","desc":"Rouw, een bron en de dag van de HEER."}]},
+{"t":"mc","stage":"Context","id":"boek-zacharia_9_context","kind":"Meerkeuze","q":"Wat betekent het woord last aan het begin van dit hoofdstuk?","options":["Een belasting aan de koning","Een zware boodschap van God","Een lading op een wagen"],"answer":1,"exp":"Het is de last van het woord van de HEER (9:1).","passage":{"chapter":9,"from":1,"to":1}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Zacharia 9","scenes":[
+{"title":"De steden rondom","ref":"Zacharia 9:1-7","icon":"warning","place":"Tyrus","visual":"map","beats":[
+{"k":"text","text":"De boodschap raakt steden in de buurt, zoals Damascus, Tyrus en Sidon. Tyrus heeft een sterke vesting en veel zilver en goud. Toch zal de HEER haar macht breken."},
+{"k":"text","text":"Ook de steden van de Filistijnen, zoals Askelon en Gaza, komen aan de beurt. God maakt een eind aan hun trots. Wie van hen overblijft, gaat bij God horen."},
+{"k":"ask","q":"Helpen rijkdom en sterke muren Tyrus?","options":["Ja, de stad blijft ongedeerd","Ja, want de stad is heel wijs","Nee, de HEER breekt haar macht toch"],"answer":2,"reply":"Geld en muren houden God niet tegen."}]},
+{"title":"God waakt","ref":"Zacharia 9:8","icon":"house","place":null,"visual":"none","beats":[
+{"k":"text","text":"Tussen al die onrust klinkt iets over Gods eigen huis."},
+{"k":"text","text":"Hij zal zich er als een wacht omheen legeren. Geen onderdrukker trekt er nog doorheen, want God ziet het nu met eigen ogen."}]},
+{"title":"Je Koning komt","ref":"Zacharia 9:9-10","icon":"crown","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"Jeruzalem mag juichen, want haar Koning komt. Hij is rechtvaardig en brengt redding. Hij komt nederig, niet met vertoon."},
+{"k":"verse","passage":{"chapter":9,"from":9,"to":9}},
+{"k":"text","text":"Strijdwagens, paarden en bogen verdwijnen. Deze Koning spreekt vrede tot de volken en regeert tot het einde van de aarde."},
+{"k":"ask","q":"Wat voor koning wordt hier aangekondigd?","options":["Een nederige koning die vrede brengt","Een veroveraar op een strijdwagen","Een rijke koning die belasting vraagt"],"answer":0,"reply":"Zijn macht is groot, maar hij komt op een ezel en spreekt vrede."}]},
+{"title":"Vrij uit de put","ref":"Zacharia 9:11-17","icon":"water","place":null,"visual":"none","beats":[
+{"k":"text","text":"Vanwege zijn verbond, zijn vaste afspraak met het volk, laat God gevangenen vrij uit een put zonder water. Zij krijgen dubbel terug."},
+{"k":"text","text":"Daarna klinken strijdbeelden: God verdedigt zijn volk. Hij redt hen als een kudde. Het slot spreekt over zijn goedheid en over volop koren en wijn."}]}]},
+{"t":"map","stage":"Gedachtegang","title":"De steden uit de boodschap","focus":["Tyrus","Askelon","Jeruzalem"],"notes":{"Tyrus":"Een rijke havenstad met een sterke vesting (9:3-4).","Askelon":"Een stad van de Filistijnen; zij ziet de val van Tyrus en wordt bang (9:5).","Jeruzalem":"Hier mag men juichen om de komst van de Koning (9:9)."},"tasks":[{"q":"Welke stad had veel zilver en een sterke vesting?","place":"Tyrus","exp":"Dat was Tyrus (9:3)."},{"q":"Waar wordt de Koning verwacht?","place":"Jeruzalem","exp":"Jeruzalem wordt geroepen om te juichen (9:9)."}]},
+{"t":"read","stage":"Lezen","wise":"Zet de koning van vers 9 en 10 naast de machtige steden van het begin. Wat is anders?","passages":[{"chapter":9,"from":1,"to":12}]},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_9_wapens","kind":"Meerkeuze","q":"Wat gebeurt er met de oorlogswapens als de Koning komt?","options":["Ze verdwijnen","Ze worden verdubbeld","Ze gaan naar de Filistijnen"],"answer":0,"exp":"Wagens, paarden en bogen worden weggedaan (9:10).","passage":{"chapter":9,"from":10,"to":10}},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_9_put","kind":"Waar of onwaar","q":"God belooft gevangenen vrij te laten en hun dubbel terug te geven.","options":["Waar","Onwaar"],"answer":0,"exp":"Dat staat in vers 11 en 12.","passage":{"chapter":9,"from":11,"to":12}},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_9_vrede","kind":"Meerkeuze","q":"Wat spreekt de Koning tot de volken?","options":["Een oproep tot strijd","Een eis om belasting","Vrede"],"answer":2,"exp":"Hij zal de volken vrede verkondigen (9:10).","passage":{"chapter":9,"from":10,"to":10}},
+{"t":"match","stage":"Begrip","id":"boek-zacharia_9_koppel","pairs":[["Tyrus","rijk, met een sterke vesting"],["De Koning","rijdt op een ezel"],["De gevangenen","komen uit een put zonder water"]],"exp":"Zie vers 3, vers 9 en vers 11.","passage":{"chapter":9,"from":3,"to":11}},
+{"t":"info","stage":"Verdieping","title":"De intocht van Jezus","body":"Mattheüs vertelt dat Jezus op een ezel Jeruzalem binnenkomt. Hij zegt dat daarmee deze woorden van de profeet vervuld worden. De Koning komt zachtmoedig, niet als veroveraar.","passages":[{"book":"Mattheüs","chapter":21,"from":4,"to":5}]},
+{"t":"reflect","stage":"Verdieping","q":"Wat verwacht jij van een machtig iemand? Hoe past een koning op een ezel daarbij?"}
+]}

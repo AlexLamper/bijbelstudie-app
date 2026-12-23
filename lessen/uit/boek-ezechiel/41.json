@@ -34,8 +34,8 @@
    "q": "Waar komt Ezechiël in dit hoofdstuk bij?",
    "options": [
     "Bij het tempelgebouw zelf",
-    "Bij het paleis van de koning van Babel",
-    "Bij de muren van een vreemde stad"
+    "Nog steeds bij een van de buitenste poorten",
+    "Bij een altaar boven op een berg"
    ],
    "answer": 0,
    "exp": "Na de poorten en pleinen brengt de man hem naar de tempel zelf.",
@@ -99,7 +99,7 @@
       },
       {
        "k": "text",
-       "text": "Daaromheen is open ruimte, en aan de westkant staat nog een gebouw. De man meet alles. Niets is zomaar neergezet."
+       "text": "Daaromheen is open ruimte, en aan de westkant staat nog een gebouw. De man meet alles. Niets is zomaar neergezet: alles heeft zijn eigen plaats."
       }
      ]
     },
@@ -198,14 +198,14 @@
    "stage": "Begrip",
    "id": "boek-ezechiel_41_maat",
    "kind": "Denkvraag",
-   "q": "Waarom zou de man alles zo precies meten, denk je?",
+   "q": "Wat laten al die precieze maten zien, denk je?",
    "options": [
-    "De tempel is bedoeld als woning voor de ballingen",
-    "Het laat zien dat God dit huis tot in het klein ordent",
-    "De koning van Babel wil weten wat het kost"
+    "Dat Ezechiël het huis zelf moet gaan timmeren",
+    "Dat in dit huis alles zijn eigen plaats heeft",
+    "Dat de tempel van Salomo veel te klein was"
    ],
    "answer": 1,
-   "exp": "De tekst geeft geen uitleg, maar de nauwkeurige maten tekenen een huis waarin alles zijn plaats heeft.",
+   "exp": "Bij de maten staat hier geen uitleg. Wel zie je een huis waarin niets zomaar is neergezet.",
    "passage": {
     "chapter": 41,
     "from": 13,
@@ -217,17 +217,17 @@
    "stage": "Begrip",
    "id": "boek-ezechiel_41_waar",
    "kind": "Waar of onwaar",
-   "q": "De man zegt bij de binnenste ruimte dat dit de allerheiligste plek is.",
+   "q": "Alleen de wanden zijn versierd, op de deuren staat niets.",
    "options": [
     "Waar",
     "Onwaar"
    ],
-   "answer": 0,
-   "exp": "Hij zegt dat uitdrukkelijk tegen Ezechiël.",
+   "answer": 1,
+   "exp": "Ook op de deuren staan cherubs en palmbomen.",
    "passage": {
     "chapter": 41,
-    "from": 4,
-    "to": 4
+    "from": 23,
+    "to": 25
    }
   },
   {
@@ -237,9 +237,9 @@
    "kind": "Meerkeuze",
    "q": "Wat is bijzonder aan de tafel in de tempel?",
    "options": [
-    "De priesters slapen ernaast",
-    "Zij hoort bij de koning",
-    "Zij staat voor het aangezicht van de HEER"
+    "Zij is helemaal van goud gemaakt",
+    "Zij staat buiten op het plein",
+    "Zij staat voor de HEER"
    ],
    "answer": 2,
    "exp": "De man zegt: dit is de tafel die voor de HEER staat.",

@@ -99,7 +99,7 @@
       },
       {
        "k": "text",
-       "text": "Zij lieten vreemden in het heiligdom die God niet gehoorzaamden, en lieten hen de wacht houden. Dat mag niet meer."
+       "text": "Zij brachten vreemdelingen in het heiligdom die niet bij Gods verbond hoorden, met hun hart niet en ook niet door de besnijdenis. En zij lieten anderen voor de heilige dingen zorgen. Dat mag niet meer."
       },
       {
        "k": "verse",
@@ -108,6 +108,10 @@
         "from": 9,
         "to": 9
        }
+      },
+      {
+       "k": "text",
+       "text": "Buitenlanders zijn daarmee niet allemaal buitengesloten: in hoofdstuk 47 krijgen vreemdelingen die bij Israël wonen een eigen erfdeel."
       }
      ]
     },
@@ -120,7 +124,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Veel Levieten volgden vroeger afgoden. Zij mogen nog werken: bij de poorten, bij het slachten en voor het volk. Maar niet als priester vlak bij God."
+       "text": "Er waren Levieten die vroeger afgoden volgden. Zij mogen nog werken: bij de poorten, bij het slachten en voor het volk. Maar niet als priester vlak bij God."
       },
       {
        "k": "text",
@@ -130,8 +134,8 @@
        "k": "ask",
        "q": "Waarom krijgen de zonen van Zadok de priestertaak?",
        "options": [
-        "Ze zijn de oudste familie van het land",
-        "Ze hebben het meeste geld gegeven",
+        "Het volk heeft hen zelf gekozen",
+        "Ze zijn de enige Levieten die er nog zijn",
         "Ze bleven trouw toen Israël afdwaalde"
        ],
        "answer": 2,
@@ -152,7 +156,7 @@
       },
       {
        "k": "text",
-       "text": "Ze moeten het volk het verschil leren tussen heilig en gewoon, en eerlijk rechtspreken."
+       "text": "Ze moeten het volk het verschil leren tussen heilig en gewoon, en eerlijk rechtspreken. Hun dienst raakt dus ook het gewone leven."
       },
       {
        "k": "verse",
@@ -215,7 +219,7 @@
    "options": [
     "God zelf",
     "De beste akkers",
-    "De gesloten poort"
+    "Het goud van de tempel"
    ],
    "answer": 0,
    "exp": "Zij krijgen geen land; de HEER zegt dat Hij hun erfenis is.",
@@ -233,8 +237,8 @@
    "q": "Waarom horen leren en rechtspreken bij een priester, denk je?",
    "options": [
     "Omdat dienst aan God ook het gewone leven van mensen raakt",
-    "Omdat priesters anders niets te doen hebben",
-    "Omdat de vorst zelf niet mag praten"
+    "Omdat alleen priesters mogen leren lezen",
+    "Omdat ze zo een eigen stuk land verdienen"
    ],
    "answer": 0,
    "exp": "De priesters dienen niet alleen bij het altaar, ze helpen het volk ook goed te leven.",
@@ -273,7 +277,7 @@
    "t": "info",
    "stage": "Verdieping",
    "title": "God als erfdeel",
-   "body": "Dat priesters geen land krijgen, is niet nieuw. God zei al tegen Aäron dat Hij zelf zijn deel is. Ezechiël herhaalt dat voor de priesters na de ballingschap: ze staan niet met lege handen.",
+   "body": "Dat priesters geen land krijgen, is niet nieuw. God zei al tegen Aäron dat Hij zelf zijn deel is. In het visioen van Ezechiël geldt dat weer: de priesters staan niet met lege handen.",
    "passages": [
     {
      "chapter": 18,

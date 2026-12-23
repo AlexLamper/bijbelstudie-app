@@ -1,0 +1,33 @@
+{"title":"Dertig zilverstukken","chapter":11,"book":"Zacharia","steps":[
+{"t":"info","stage":"Context","title":"Een herder als teken","body":"Na de beloften van hoofdstuk 10 wordt het donker. De profeet moet zelf herder spelen. Wat hij doet, laat zien hoe het tussen God en het volk staat. Niet elk onderdeel is goed te verklaren.","facts":[
+{"icon":"hand","label":"Herdersstok","value":"Om de kudde te leiden en te beschermen"},
+{"icon":"warning","label":"Slachtschapen","value":"Schapen die bestemd zijn om gedood te worden"},
+{"icon":"scroll","label":"Loon","value":"Wat een herder voor zijn werk betaald krijgt"}]},
+{"t":"mc","stage":"Context","id":"boek-zacharia_11_context","kind":"Meerkeuze","q":"Wat zijn slachtschapen?","options":["Schapen die wol geven","Schapen die bestemd zijn om gedood te worden","Schapen die de kudde leiden"],"answer":1,"exp":"Zulke schapen moet de profeet gaan weiden (11:4-5).","passage":{"chapter":11,"from":4,"to":5}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Zacharia 11","scenes":[
+{"title":"Omgevallen bomen","ref":"Zacharia 11:1-3","icon":"mountain","place":"Libanon","visual":"none","beats":[
+{"k":"text","text":"Het begint als een klaaglied. De ceders van de Libanon en de eiken van Basan gaan verloren. Herders huilen en leeuwen brullen."},
+{"k":"text","text":"Alles wat trots en sterk leek, ligt neer."}]},
+{"title":"Twee stokken","ref":"Zacharia 11:4-9","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"God geeft de opdracht: weid de slachtschapen. Hun eigenaars verkopen ze voor eigen rijkdom en niemand spaart ze."},
+{"k":"text","text":"De profeet neemt twee stokken. De ene staat voor goedheid, de andere voor verbondenheid. De namen verschillen per vertaling."},
+{"k":"text","text":"Er komt ruzie: hij krijgt genoeg van de kudde en zij van hem. Dan zegt hij dat hij hen niet meer weidt."},
+{"k":"ask","q":"Hoe is de verhouding tussen de herder en de schapen?","options":["Ze krijgen een afkeer van elkaar","Ze worden steeds meer vrienden","De schapen merken niets van hem"],"answer":0,"reply":"De zorg wordt niet gewild, en de herder houdt ermee op."}]},
+{"title":"Het loon","ref":"Zacharia 11:10-14","icon":"scroll","place":null,"visual":"none","beats":[
+{"k":"text","text":"Hij breekt de eerste stok: een verbond wordt verbroken. Dan vraagt hij om zijn loon. Zij wegen dertig zilverstukken af."},
+{"k":"text","text":"God noemt dat spottend een heerlijke prijs, waarop men Hem geschat heeft. De profeet gooit het geld weg in het huis van de HEER."},
+{"k":"verse","passage":{"chapter":11,"from":13,"to":13}},
+{"k":"text","text":"Ook de tweede stok breekt: de band tussen Juda en Israël is stuk."},
+{"k":"ask","q":"Wat zegt het loon over hoe men over God denkt?","options":["Men wil Hem eren met een groot geschenk","Men schat Hem heel laag","Men wil de tempel rijker maken"],"answer":1,"reply":"Wie zo betaalt, laat zien hoe weinig de herder waard is in hun ogen."}]},
+{"title":"Een slechte herder","ref":"Zacharia 11:15-17","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Nu moet de profeet een dwaze herder uitbeelden. God laat zo iemand opstaan die niet zoekt, niet heelt en niet draagt, maar de vette dieren opeet."},
+{"k":"text","text":"Over die herder, die zijn kudde in de steek laat, komt een oordeel."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-zacharia_11_volgorde","q":"Zet de stappen in de goede volgorde","items":["De profeet neemt twee stokken","Hij breekt de eerste stok","Het loon komt in het huis van de HEER","Hij moet een dwaze herder uitbeelden"],"exp":"Eerst het herderswerk, dan de breuk, het geld en als laatste de slechte herder.","passage":{"chapter":11,"from":7,"to":15}},
+{"t":"read","stage":"Lezen","wise":"Houd de twee stokken in het oog: wanneer breekt elke stok, en wat gaat er dan stuk?","passages":[{"chapter":11,"from":7,"to":17}]},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_11_stok","kind":"Meerkeuze","q":"Wat gaat stuk als de tweede stok breekt?","options":["De muur om Jeruzalem","De band met de Libanon","De band tussen Juda en Israël"],"answer":2,"exp":"Zo legt de tekst het uit (11:14).","passage":{"chapter":11,"from":14,"to":14}},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_11_herder","kind":"Waar of onwaar","q":"De dwaze herder zoekt de jonge dieren op en verzorgt wat gewond is.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij doet juist niet wat een herder hoort te doen (11:16).","passage":{"chapter":11,"from":16,"to":16}},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_11_geld","kind":"Meerkeuze","q":"Waar komt het loon van de herder terecht?","options":["In zijn eigen tas","In het huis van de HEER","Bij de armen op straat"],"answer":1,"exp":"Hij werpt het in het huis van de HEER (11:13).","passage":{"chapter":11,"from":13,"to":13}},
+{"t":"match","stage":"Begrip","id":"boek-zacharia_11_koppel","pairs":[["De ceders","van de Libanon gaan verloren"],["Dertig zilverstukken","het loon van de herder"],["De dwaze herder","laat de kudde in de steek"]],"exp":"Zie vers 1-2, vers 12 en vers 17.","passage":{"chapter":11,"from":1,"to":17}},
+{"t":"info","stage":"Verdieping","title":"Judas en het geld","body":"Mattheüs vertelt dat Judas dertig zilverstukken kreeg om Jezus te verraden en ze later in de tempel gooide. Mattheüs haalt daarbij deze woorden aan en noemt de naam Jeremia. Uitleggers verklaren dat verschillend.","passages":[{"book":"Mattheüs","chapter":27,"from":3,"to":10}]},
+{"t":"reflect","stage":"Verdieping","q":"De herder wordt op dertig zilverstukken geschat. Waaraan merk je wat iemand of iets voor jou waard is?"}
+]}

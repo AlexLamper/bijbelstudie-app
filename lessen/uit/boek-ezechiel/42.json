@@ -31,14 +31,14 @@
    "stage": "Context",
    "id": "boek-ezechiel_42_context",
    "kind": "Meerkeuze",
-   "q": "Wat is het beroep van Ezechiël zelf?",
+   "q": "Wat ziet Ezechiël nu op de rondleiding?",
    "options": [
-    "Timmerman",
-    "Herder",
-    "Priester"
+    "Kamers waar de ballingen mogen wonen",
+    "Zalen waar de vorst recht spreekt",
+    "Kamers waar priesters eten en zich omkleden"
    ],
    "answer": 2,
-   "exp": "Ezechiël is priester. Regels over heilig en gewoon horen bij zijn werk.",
+   "exp": "Ezechiël is zelf priester. Nu ziet hij de kamers die voor de priesters bedoeld zijn.",
    "passage": {
     "chapter": 42,
     "from": 13,
@@ -201,8 +201,8 @@
    "q": "Waar dient de muur rond het terrein voor?",
    "options": [
     "Om het heilige van het gewone te scheiden",
-    "Om vijanden van ver te zien aankomen",
-    "Om het vee van de priesters binnen te houden"
+    "Om de stad tegen vijanden te verdedigen",
+    "Om het land van de vorst af te bakenen"
    ],
    "answer": 0,
    "exp": "Het laatste vers zegt het zelf: de muur maakt onderscheid.",
@@ -219,9 +219,9 @@
    "kind": "Denkvraag",
    "q": "Wat zegt het omkleden over de dienst van de priesters?",
    "options": [
-    "Dat priesters rijker zijn dan het volk",
+    "Dat de dienstkleren heel snel vies worden",
     "Dat de dienst bij God iets bijzonders is, apart van het gewone",
-    "Dat de priesters zich voor het volk willen verstoppen"
+    "Dat priesters hun kleren aan het volk geven"
    ],
    "answer": 1,
    "exp": "De dienstkleren zijn heilig en blijven in het heiligdom.",

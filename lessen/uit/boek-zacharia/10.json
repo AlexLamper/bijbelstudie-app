@@ -1,0 +1,31 @@
+{"title":"Schapen zonder herder","chapter":10,"book":"Zacharia","steps":[
+{"t":"info","stage":"Context","title":"Waar zoek je hulp?","body":"Een boer in dit land is afhankelijk van regen. Sommigen zochten die hulp bij afgodsbeelden en waarzeggers. Dit hoofdstuk zegt: vraag het aan de HEER.","facts":[
+{"icon":"water","label":"Late regen","value":"De voorjaarsregen die het graan laat rijpen"},
+{"icon":"question","label":"Waarzegger","value":"Iemand die zegt de toekomst te kunnen voorspellen"},
+{"icon":"people","label":"Herders","value":"Beeld voor de leiders van het volk"}]},
+{"t":"mc","stage":"Context","id":"boek-zacharia_10_context","kind":"Meerkeuze","q":"Wie worden in de Bijbel vaak herders genoemd?","options":["De kooplieden","De leiders van het volk","De soldaten van de vijand"],"answer":1,"exp":"God is boos op herders die niet goed voor de kudde zorgen (10:3).","passage":{"chapter":10,"from":3,"to":3}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Zacharia 10","scenes":[
+{"title":"Vraag om regen","ref":"Zacharia 10:1-2","icon":"water","place":null,"visual":"none","beats":[
+{"k":"text","text":"Het volk mag de HEER om regen vragen. Hij geeft regen voor alles wat op het veld groeit."},
+{"k":"text","text":"Huisgoden en waarzeggers praten onzin en geven loze troost. Daardoor dwalen de mensen rond als schapen die niemand leidt."},
+{"k":"ask","q":"Waarom dwalen de mensen als schapen rond?","options":["Er is geen herder en ze volgen bedrog","Het heeft te veel geregend","De HEER wil niet dat ze iets vragen"],"answer":0,"reply":"Valse troost wijst geen weg."}]},
+{"title":"God zorgt voor zijn kudde","ref":"Zacharia 10:3-5","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"God is boos op de slechte herders. Hij zelf gaat naar zijn kudde omzien."},
+{"k":"text","text":"Het huis van Juda, zijn kudde, maakt Hij sterk als een trots strijdpaard. Zij houden stand, omdat de HEER met hen is."},
+{"k":"ask","q":"Waardoor worden de mensen van Juda sterk?","options":["Door betere wapens","Doordat de HEER met hen is","Door hulp van de waarzeggers"],"answer":1,"reply":"Hun kracht komt van God die bij hen is."}]},
+{"title":"Terug naar huis","ref":"Zacharia 10:6-10","icon":"road","place":"Egypte","visual":"map","mapPlaces":["Assyrië"],"beats":[
+{"k":"text","text":"De belofte geldt niet alleen Juda, ook het huis van Jozef: de stammen van het noorden. God heeft medelijden met hen, alsof Hij hen nooit had weggestuurd."},
+{"k":"verse","passage":{"chapter":10,"from":8,"to":8}},
+{"k":"text","text":"Ver weg zullen zij weer aan God denken. Hij brengt hen terug uit Egypte en Assyrië, naar Gilead en de Libanon. Daar wordt het zelfs te vol."}]},
+{"title":"Door de zee","ref":"Zacharia 10:11-12","icon":"water","place":null,"visual":"none","beats":[
+{"k":"text","text":"Zee en rivieren houden hen niet tegen. De trots van Assyrië en de macht van Egypte gaan voorbij."},
+{"k":"text","text":"God maakt zijn volk sterk, en zij zullen leven in verbondenheid met zijn Naam."}]}]},
+{"t":"map","stage":"Gedachtegang","title":"Van ver weer thuis","focus":["Egypte","Assyrië","Gilead","Libanon"],"notes":{"Egypte":"Uit dit land brengt God mensen terug (10:10).","Assyrië":"Ook hier verzamelt Hij hen (10:10).","Gilead":"Streek aan de overkant van de Jordaan, een van de bestemmingen.","Libanon":"Bergland in het noorden, ook een bestemming."},"tasks":[{"q":"Uit welk land in het zuidwesten komen mensen terug?","place":"Egypte","exp":"God brengt hen terug uit Egypte (10:10)."}]},
+{"t":"read","stage":"Lezen","wise":"Zoek alle zinnen met een belofte aan mensen die ver van huis zijn.","passages":[{"chapter":10,"from":1,"to":3},{"chapter":10,"from":6,"to":12}]},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_10_bron","kind":"Meerkeuze","q":"Bij wie moet het volk zijn voor regen?","options":["Bij de waarzeggers","Bij de huisgoden","Bij de HEER"],"answer":2,"exp":"Van Hem komt de regen (10:1).","passage":{"chapter":10,"from":1,"to":2}},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_10_denk","kind":"Denkvraag","q":"Wat is het verschil tussen God en de slechte herders?","options":["God zoekt zijn kudde op en brengt haar thuis","God laat de schapen hun eigen weg zoeken","God zorgt alleen voor de sterkste dieren"],"answer":0,"exp":"Hij ziet naar de kudde om en verzamelt haar (10:3, 8).","passage":{"chapter":10,"from":3,"to":8}},
+{"t":"mc","stage":"Begrip","id":"boek-zacharia_10_sterk","kind":"Meerkeuze","q":"Wat doet God voor het huis van Jozef?","options":["Hij redt hen en brengt hen terug","Hij vergeet hen voorgoed","Hij maakt hen knechten van Juda"],"answer":0,"exp":"God ontfermt zich over hen (10:6).","passage":{"chapter":10,"from":6,"to":6}},
+{"t":"match","stage":"Begrip","id":"boek-zacharia_10_koppel","pairs":[["Huisgoden","geven loze troost"],["Het huis van Juda","wordt sterk als een strijdpaard"],["Het huis van Jozef","wordt ook gered"]],"exp":"Zie vers 2, vers 3 en vers 6.","passage":{"chapter":10,"from":2,"to":6}},
+{"t":"info","stage":"Verdieping","title":"God als herder","body":"De profeet Ezechiël spreekt ook over slechte herders. Daar zegt God dat Hij zelf zijn schapen gaat zoeken, de verdwaalde terughaalt en de gewonde verbindt.","passages":[{"book":"Ezechiël","chapter":34,"from":11,"to":16}]},
+{"t":"reflect","stage":"Verdieping","q":"Mensen zoeken houvast op allerlei plekken. Waar ga jij heen als je niet weet wat de toekomst brengt?"}
+]}

@@ -63,7 +63,7 @@
       },
       {
        "k": "text",
-       "text": "De man neemt hem mee naar buiten, via de noordpoort. Daar komt het water aan de zuidkant tevoorschijn."
+       "text": "De man neemt hem door de noordpoort mee naar buiten en dan om naar de oostkant. Ook daar ziet hij het water, aan de zuidkant."
       },
       {
        "k": "verse",
@@ -120,11 +120,11 @@
      "beats": [
       {
        "k": "text",
-       "text": "Langs de oevers staan heel veel bomen. Het water loopt naar de vlakte en komt in de zee. Het zoute water wordt gezond."
+       "text": "Langs de oevers staan heel veel bomen. Het water loopt naar de vlakte en komt in de zee. Veel uitleggers denken aan de Dode Zee, zo zout dat er niets in leeft. Dat water wordt gezond."
       },
       {
        "k": "text",
-       "text": "Er komt veel vis. Vissers staan te werken vanaf Engedi. Alleen de moerassen blijven zout."
+       "text": "Er komt veel vis. Vissers staan langs het water, vanaf Engedi. Alleen de moerassen blijven zout."
       },
       {
        "k": "text",
@@ -144,7 +144,7 @@
        "options": [
         "Hun water komt uit het heiligdom",
         "De priesters planten ze elke maand",
-        "Ze groeien op de beste akkers van Babel"
+        "Ze staan op de beste grond van het land"
        ],
        "answer": 0,
        "reply": "Het vers noemt zelf de bron: het heiligdom."
@@ -188,11 +188,11 @@
    ],
    "notes": {
     "Engedi": "Hier staan in het visioen vissers",
-    "Zoutzee": "Veel uitleggers denken dat dit de zee is"
+    "Zoutzee": "Ook Dode Zee genoemd. Veel uitleggers denken aan deze zee"
    },
    "tasks": [
     {
-     "q": "Tik op de plaats waar Ezechiël vissers noemt.",
+     "q": "Tik op de plaats waar in dit hoofdstuk vissers staan.",
      "place": "Engedi",
      "exp": "Engedi ligt aan de oever van de Zoutzee, ook wel de Dode Zee."
     }
