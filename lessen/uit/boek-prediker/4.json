@@ -54,11 +54,11 @@
      "beats": [
       {
        "k": "text",
-       "text": "De Prediker ziet mensen die onderdrukt worden. Ze huilen en niemand troost hen. De macht ligt bij wie hen kwaad doen."
+       "text": "De Prediker ziet mensen die onderdrukt worden. Ze huilen en niemand troost hen."
       },
       {
        "k": "text",
-       "text": "Dat grijpt hem zo aan dat de doden, of wie nooit geboren is, beter af lijken. Het is een uitroep van verdriet. Het boek blijft daar niet bij staan."
+       "text": "De macht ligt bij wie hen kwaad doen. De Prediker kijkt hier niet van weg."
       },
       {
        "k": "ask",
@@ -69,7 +69,11 @@
         "Kennis van de wet"
        ],
        "answer": 0,
-       "reply": "De Prediker kijkt niet weg. Hij noemt hun tranen en hun eenzaamheid."
+       "reply": "Niemand staat naast hen. Juist dat gemis noemt de Prediker."
+      },
+      {
+       "k": "text",
+       "text": "Het grijpt hem zo aan dat de doden, of wie nooit geboren is, beter af lijken. Het is een uitroep van verdriet. Het boek blijft daar niet bij staan."
       }
      ]
     },
@@ -239,7 +243,7 @@
    "kind": "Denkvraag",
    "q": "Iemand werkt dag en nacht om meer te hebben dan zijn buurman. Wat past daarbij?",
    "options": [
-    "Nijd levert op den duur vaste rust op",
+    "Jaloezie brengt uiteindelijk vaste rust",
     "Niets doen is dan de beste oplossing",
     "Minder met rust is meer waard dan veel met zorgen"
    ],

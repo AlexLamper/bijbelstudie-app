@@ -78,6 +78,10 @@
        "text": "Hij krijgt personeel, vee, zilver, goud en muziek. Alles wat zijn ogen willen, gunt hij zichzelf. Hij geniet ook echt van zijn werk."
       },
       {
+       "k": "text",
+       "text": "Dan kijkt hij terug. Al dat werk blijkt vluchtig. Het levert hem niets op dat blijft."
+      },
+      {
        "k": "verse",
        "passage": {
         "chapter": 2,
@@ -111,7 +115,7 @@
       },
       {
        "k": "text",
-       "text": "Maar de wijze en de dwaas sterven allebei, en beiden worden vergeten. Dat maakt de Prediker zo somber dat hij een afkeer van het leven krijgt."
+       "text": "Maar de wijze en de dwaas sterven allebei, en beiden worden vergeten."
       },
       {
        "k": "ask",
@@ -123,6 +127,10 @@
        ],
        "answer": 0,
        "reply": "Wijsheid helpt onderweg echt, maar ze houdt de dood niet tegen."
+      },
+      {
+       "k": "text",
+       "text": "Dit raakt de Prediker diep: hij krijgt zelfs een afkeer van het leven. Hij zegt het eerlijk, en het boek gaat daarna verder."
       }
      ]
     },
@@ -164,7 +172,7 @@
       },
       {
        "k": "text",
-       "text": "God geeft wijsheid, kennis en vreugde aan wie Hem goed doet. Vreugde kun je dus niet zelf afdwingen."
+       "text": "God geeft wijsheid, kennis en vreugde aan de mens die goed is in zijn ogen. Vreugde kun je dus niet zelf afdwingen."
       },
       {
        "k": "ask",

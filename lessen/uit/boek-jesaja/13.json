@@ -98,7 +98,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Er gaat een vlag omhoog op een kale berg. Stemmen roepen. Van ver komt een groot leger samen, met het lawaai van veel volken."
+       "text": "Er gaat een vlag omhoog op een berg. Stemmen roepen. Van ver komt een groot leger samen, met het lawaai van veel volken."
       },
       {
        "k": "text",
@@ -134,7 +134,7 @@
       },
       {
        "k": "text",
-       "text": "God noemt de reden: Hij straft de boosheid en maakt een einde aan de trots van geweldige heersers."
+       "text": "God noemt de reden: Hij straft de boosheid en maakt een einde aan de trots van wrede heersers."
       },
       {
        "k": "verse",
@@ -155,7 +155,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Vreemdelingen die in Babel wonen, vluchten naar hun eigen land, als schapen die niemand bijeenhoudt. De oorlog treft ook vrouwen en kinderen hard."
+       "text": "Mensen vluchten, ieder naar zijn eigen volk en land, als schapen die niemand bijeenhoudt. De oorlog treft ook vrouwen en kinderen hard."
       },
       {
        "k": "text",
@@ -183,7 +183,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Babel is nu nog het sieraad van de rijken. Maar het zal worden als Sodom en Gomorra, steden die God omkeerde."
+       "text": "Babel is nu nog het pronkstuk van de koninkrijken. Maar het zal worden als Sodom en Gomorra, steden die God omkeerde."
       },
       {
        "k": "text",
@@ -214,7 +214,7 @@
   {
    "t": "read",
    "stage": "Lezen",
-   "wise": "Let op de redenen die God zelf noemt voor zijn oordeel.",
+   "wise": "Welke redenen noemt God zelf voor zijn oordeel?",
    "passages": [
     {
      "chapter": 13,
@@ -234,7 +234,7 @@
    "kind": "Meerkeuze",
    "q": "Wat wil God volgens vers 11 tot zwijgen brengen?",
    "options": [
-    "De trots van geweldige heersers",
+    "De trots van wrede heersers",
     "De liederen van de priesters",
     "Het werk van de herders"
    ],

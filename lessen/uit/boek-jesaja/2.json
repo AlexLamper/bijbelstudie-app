@@ -9,16 +9,16 @@
 {"k":"ask","q":"Waarom gaan de volken naar de berg van God?","options":["Om de stad Jeruzalem te veroveren","Om zilver en goud te halen","Om van God te leren hoe ze moeten leven"],"answer":2,"reply":"Ze komen niet om te vechten, maar om te leren."}]},
 {"title":"Vol, maar leeg van God","ref":"Jesaja 2:5-9","icon":"house","place":null,"visual":"none","mapPlaces":[],"beats":[
 {"k":"text","text":"Jesaja roept zijn eigen volk op: leef nu al in het licht van de HEER. Maar de werkelijkheid is anders."},
-{"k":"text","text":"Het land is vol: vol zilver en goud, vol paarden en wagens, en vol afgoden. De mensen buigen voor dingen die hun eigen handen hebben gemaakt."},
-{"k":"ask","q":"Wat is er mis met de volle schatkamers en stallen?","options":["Het volk vertrouwt erop en vergeet God","Het volk heeft ze van God moeten weggooien","Het volk heeft te weinig om te delen met vreemden"],"answer":0,"reply":"Rijkdom, legers en beelden krijgen de plaats die bij God hoort."}]},
+{"k":"text","text":"Het land is vol: vol zilver en goud, vol paarden en wagens, en vol afgoden. De mensen buigen voor dingen die hun eigen handen hebben gemaakt. Met al die rijkdom is God uit beeld geraakt."},
+{"k":"ask","q":"Wat is er mis met de volle schatkamers en stallen?","options":["Het volk vertrouwt erop en vergeet God","De schatten zijn door een vijand meegenomen","Het volk heeft te weinig om van te leven"],"answer":0,"reply":"Rijkdom, legers en beelden krijgen de plaats die bij God hoort."}]},
 {"title":"De dag van de HEER","ref":"Jesaja 2:10-17","icon":"warning","place":"Libanon","visual":"none","mapPlaces":[],"beats":[
 {"k":"text","text":"Er komt een dag waarop God alles wat trots is klein maakt. Jesaja noemt hoge bomen, bergen, torens, muren en grote schepen."},
-{"k":"text","text":"Het zijn beelden van alles waar mensen tegen opkijken. Aan het eind blijft er maar een over die groot is."},
+{"k":"text","text":"Het zijn beelden van alles waar mensen tegen opkijken. Aan het eind is er nog maar een die groot is: de HEER."},
 {"k":"verse","passage":{"chapter":2,"from":17,"to":17}}]},
 {"title":"Afgoden voor de mollen","ref":"Jesaja 2:18-22","icon":"search","place":null,"visual":"none","mapPlaces":[],"beats":[
 {"k":"text","text":"Als God opstaat, vluchten mensen in grotten en rotsspleten. Hun beelden van zilver en goud gooien ze weg voor de mollen en de vleermuizen."},
 {"k":"text","text":"Jesaja eindigt met een raad: verwacht het niet van mensen. Een mens is kwetsbaar, zijn leven hangt aan zijn adem."},
-{"k":"ask","q":"Waarom moet je volgens Jesaja niet op mensen bouwen?","options":["Omdat mensen nooit iets goeds doen","Omdat een mensenleven zo kwetsbaar is","Omdat mensen altijd ver weg wonen"],"answer":1,"reply":"Een mens is maar een adem. God is van een andere orde."}]}]},
+{"k":"ask","q":"Waarom moet je volgens Jesaja niet op mensen bouwen?","options":["Omdat mensen nooit iets goeds doen","Omdat een mensenleven zo kwetsbaar is","Omdat mensen altijd ver weg wonen"],"answer":1,"reply":"Een mensenleven is zo voorbij. Daarop kun je niet bouwen."}]}]},
 {"t":"order","stage":"Gedachtegang","id":"boek-jesaja_2_volgorde","q":"Zet Jesaja 2 in de goede volgorde","items":["Volken komen naar de berg van God","Het land is vol goud en afgoden","God maakt alles wat trots is klein","Mensen gooien hun beelden weg"],"exp":"Eerst de vrede (1-4), dan het volle land (6-9), de dag van de HEER (10-17) en de weggegooide beelden (18-21).","passage":{"chapter":2,"from":1,"to":22}},
 {"t":"read","stage":"Lezen","wise":"Let op de herhaling: welk woord of welke gedachte komt steeds terug als het over trots gaat?","passages":[{"chapter":2,"from":2,"to":5},{"chapter":2,"from":11,"to":17}]},
 {"t":"mc","stage":"Begrip","id":"boek-jesaja_2_waar","kind":"Waar of onwaar","q":"In het toekomstbeeld is alleen het volk van Juda welkom.","options":["Waar","Onwaar"],"answer":1,"exp":"Juist veel volken komen naar de berg van God (2:2-3).","passage":{"chapter":2,"from":2,"to":3}},

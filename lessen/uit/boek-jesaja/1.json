@@ -22,7 +22,7 @@
     {
      "icon": "calendar",
      "label": "Tijd",
-     "value": "8e eeuw v.Chr. en later; eindvorm na de ballingschap"
+     "value": "Jesaja leeft in de 8e eeuw v.Chr.; over het ontstaan van het boek verschillen de meningen"
     },
     {
      "icon": "book",
@@ -116,7 +116,7 @@
       },
       {
        "k": "text",
-       "text": "Het volk lijkt op een lichaam vol wonden. Het land is verwoest door vreemden. Alleen Jeruzalem staat nog, klein als een hutje in een wijngaard. Zonder wat mensen die God overliet, was het net zo gegaan als met Sodom."
+       "text": "Het volk lijkt op een lichaam vol wonden. Het land is verwoest door vreemden. Alleen Jeruzalem staat nog, klein als een hutje in een wijngaard. Had God niet een paar mensen overgelaten, dan was het gegaan als met Sodom."
       },
       {
        "k": "ask",
@@ -286,7 +286,7 @@
    "options": [
     "Feesten en offers zijn genoeg om God te eren",
     "Bidden en recht doen horen bij elkaar",
-    "Hoe meer offers, hoe minder de daden tellen"
+    "Wie veel bidt, hoeft minder op zijn daden te letten"
    ],
    "answer": 1,
    "exp": "God hoort hun gebed niet omdat hun handen vol bloed zijn (1:15). Hij vraagt om recht (1:17).",
@@ -344,7 +344,7 @@
    "t": "info",
    "stage": "Verdieping",
    "title": "Een rest die blijft",
-   "body": "God laat een klein deel van het volk over. Die gedachte van een rest komt vaker terug bij Jesaja. Eeuwen later haalt Paulus juist dit vers aan in zijn brief aan de Romeinen.",
+   "body": "God laat een klein deel van het volk over. Die gedachte van een rest komt vaker terug bij Jesaja. Eeuwen later haalt Paulus vers 9 aan in zijn brief aan de Romeinen.",
    "passages": [
     {
      "book": "Romeinen",

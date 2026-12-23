@@ -21,7 +21,7 @@
     },
     {
      "icon": "scroll",
-     "label": "Waarom spreekt God",
+     "label": "Gods tijd",
      "value": "Hij laat zien dat Hij zelf de tijd bepaalt, ook voor verre volken"
     }
    ]
@@ -30,18 +30,18 @@
    "t": "mc",
    "stage": "Context",
    "kind": "Meerkeuze",
-   "q": "Wat doen gezanten?",
+   "q": "Waar ligt Kus, het land uit dit hoofdstuk?",
    "options": [
-    "Ze brengen een boodschap van een koning",
-    "Ze bewaken de poorten van een stad",
-    "Ze halen de oogst van het land binnen"
+    "Ten noorden van Babel",
+    "Ten zuiden van Egypte",
+    "Aan de grens van Moab"
    ],
-   "answer": 0,
-   "exp": "Gezanten zijn boden die van het ene land naar het andere reizen (18:2).",
+   "answer": 1,
+   "exp": "Kus ligt ten zuiden van Egypte, ongeveer waar nu Soedan ligt.",
    "passage": {
     "chapter": 18,
-    "from": 2,
-    "to": 2
+    "from": 1,
+    "to": 1
    },
    "id": "boek-jesaja_18_vraag1"
   },
@@ -64,17 +64,6 @@
       {
        "k": "text",
        "text": "De snelle boden worden op weg gestuurd naar een volk dat tot ver weg gevreesd wordt, in een land vol rivieren."
-      },
-      {
-       "k": "ask",
-       "q": "Hoe reizen de boden van dit land?",
-       "options": [
-        "Op kamelen door de woestijn",
-        "In boten van riet over het water",
-        "Te voet over de bergen"
-       ],
-       "answer": 1,
-       "reply": "Bij een land vol rivieren passen lichte rieten boten."
       }
      ]
     },
@@ -92,6 +81,17 @@
       {
        "k": "text",
        "text": "Als de bazuin, een soort hoorn, wordt geblazen, zullen jullie het horen. God handelt niet in het geheim."
+      },
+      {
+       "k": "ask",
+       "q": "Wie worden opgeroepen om te kijken en te luisteren?",
+       "options": [
+        "Alle bewoners van de aarde",
+        "Alleen de priesters in Jeruzalem",
+        "Alleen de boden uit Kus"
+       ],
+       "answer": 0,
+       "reply": "Wat God doet, gaat niet alleen een land aan. De hele wereld mag opletten."
       }
      ]
     },
@@ -168,15 +168,15 @@
    "stage": "Gedachtegang",
    "q": "Zet het verloop van Jesaja 18 in de goede volgorde",
    "items": [
-    "Boden uit Kus varen over het water",
+    "De aarde wordt opgeroepen om op te letten",
     "God kijkt rustig toe",
     "De ranken worden afgesneden",
     "Het verre volk brengt een geschenk"
    ],
-   "exp": "De boden (2), Gods rust (4), het snoeien (5) en het geschenk (7).",
+   "exp": "De oproep (vers 3), Gods rust (4), het snoeien (5) en het geschenk (7).",
    "passage": {
     "chapter": 18,
-    "from": 2,
+    "from": 3,
     "to": 7
    },
    "id": "boek-jesaja_18_volgorde1"
@@ -254,22 +254,22 @@
    "stage": "Begrip",
    "pairs": [
     [
-     "De boden",
-     "varen in boten van riet"
+     "De bazuin",
+     "is een teken om te horen"
     ],
     [
-     "De bazuin",
-     "is over de hele aarde te horen"
+     "De HEER",
+     "kijkt toe vanuit zijn woning"
     ],
     [
      "De ranken",
      "worden met messen afgesneden"
     ]
    ],
-   "exp": "Zie vers 2, 3 en 5.",
+   "exp": "Zie vers 3, 4 en 5.",
    "passage": {
     "chapter": 18,
-    "from": 2,
+    "from": 3,
     "to": 5
    },
    "id": "boek-jesaja_18_koppel1"

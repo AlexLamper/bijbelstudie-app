@@ -95,7 +95,7 @@
       },
       {
        "k": "text",
-       "text": "Als Job dat kan, zal God hem prijzen, omdat hij dan zichzelf kan redden."
+       "text": "Als Job dat kan, zal God hem prijzen, omdat hij dan zichzelf kan redden. Maar zo'n macht heeft Job niet."
       },
       {
        "k": "ask",
@@ -140,11 +140,11 @@
      "beats": [
       {
        "k": "text",
-       "text": "Dan volgt Leviathan. Kan Job hem vangen met een haak of een touw door zijn neus steken?"
+       "text": "Dan volgt Leviathan. Kan Job hem vangen met een haak, of iets door zijn neus steken?"
       },
       {
        "k": "text",
-       "text": "Zal dit wezen smeken, een verbond sluiten of Jobs knecht worden? Wie het aanraakt, doet dat geen tweede keer."
+       "text": "Zal dit wezen smeken, een verbond sluiten of Jobs knecht worden? Wie het aanraakt, doet dat geen tweede keer. Job kan het niet de baas, maar het staat niet boven God."
       }
      ]
     }
@@ -249,7 +249,7 @@
    "kind": "Denkvraag",
    "q": "Waarom noemt God zulke sterke wezens?",
    "options": [
-    "Om Job te leren jagen",
+    "Om Job te vertellen welke dieren hij moet mijden",
     "Om te tonen dat wat Job niet aankan, wel onder God valt",
     "Om te zeggen dat dieren belangrijker zijn dan mensen"
    ],

@@ -60,7 +60,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "De eigenaar doet alles goed. Hij maakt de grond steenvrij, plant de beste stokken, zet een toren neer en hakt een bak uit om druiven te persen. Maar de druiven zijn slecht."
+       "text": "De eigenaar doet alles goed. Hij maakt de grond steenvrij, plant de beste stokken, zet een toren neer en hakt een bak uit om druiven te persen. Hij rekent op goede druiven, maar ze zijn slecht."
       },
       {
        "k": "verse",
@@ -97,7 +97,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Nu komt de uitleg. De wijngaard is Israël, de mannen van Juda zijn de planten. God verwachtte recht, maar zag bloed en hoorde hulpgeroep."
+       "text": "Nu komt de uitleg. De wijngaard is Israël, de mannen van Juda zijn de planten. God verwachtte recht, maar zag onrecht en hoorde hulpgeroep."
       },
       {
        "k": "verse",
@@ -220,7 +220,7 @@
    "options": [
     "Hij wil niet dat iemand de uitleg begrijpt",
     "Zo oordelen de hoorders eerst zelf, en raakt het hen",
-    "Hij verkoopt liedjes op het oogstfeest"
+    "Hij wil zijn boodschap vooral vrolijk houden"
    ],
    "answer": 1,
    "exp": "De hoorders mogen oordelen over de wijngaard (5:3) en blijken dan zelf de wijngaard te zijn (5:7).",

@@ -87,7 +87,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Een goede naam is veel waard. De Prediker noemt zelfs de sterfdag beter dan de geboortedag: aan het eind zie je wat een leven was."
+       "text": "Een goede naam is veel waard. Ook noemt de Prediker de sterfdag beter dan de geboortedag. Dat is geen licht woord: hij wil dat je nadenkt over wat echt telt."
       },
       {
        "k": "text",
@@ -200,11 +200,11 @@
       },
       {
        "k": "text",
-       "text": "Hij waarschuwt voor een verleiding die je vangt als een net. Zijn harde woorden over mannen en vrouwen worden verschillend uitgelegd."
+       "text": "Hij waarschuwt voor een vrouw die een man vangt als in een net. Zijn harde woorden hier worden verschillend uitgelegd."
       },
       {
        "k": "text",
-       "text": "Zijn slotsom: God heeft de mens recht gemaakt, maar mensen zoeken zelf allerlei omwegen."
+       "text": "Aan het slot gaat het over alle mensen: God heeft de mens recht gemaakt, maar mensen zoeken zelf allerlei omwegen."
       }
      ]
     }
@@ -306,9 +306,15 @@
   {
    "t": "info",
    "stage": "Verdieping",
-   "title": "Allen hebben gezondigd",
-   "body": "Dat niemand zonder zonde is, klinkt ook bij Paulus. Hij schrijft dat allen gezondigd hebben, en meteen daarna dat God uit genade redt door Christus.",
+   "title": "Niemand is rechtvaardig",
+   "body": "Paulus schrijft dat er niemand rechtvaardig is. Veel uitleggers horen daarin vers 20 van dit hoofdstuk. Even verder zegt hij dat God mensen uit genade redt door Christus.",
    "passages": [
+    {
+     "book": "Romeinen",
+     "chapter": 3,
+     "from": 10,
+     "to": 12
+    },
     {
      "book": "Romeinen",
      "chapter": 3,

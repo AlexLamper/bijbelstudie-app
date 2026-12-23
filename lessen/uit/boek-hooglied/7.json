@@ -1,30 +1,290 @@
-{"title":"Samen naar buiten","chapter":7,"book":"Hooglied","steps":[
-{"t":"info","stage":"Context","title":"Lof en uitnodiging","body":"Dit hoofdstuk heeft twee helften. Eerst wordt de vrouw uitbundig geprezen. Daarna neemt zij zelf het woord en stelt voor er samen op uit te gaan. In sommige vertalingen zijn de verzen anders genummerd.","facts":[
- {"icon":"crown","label":"Prinsendochter","value":"Een eretitel: zij wordt aangesproken als van hoge afkomst"},
- {"icon":"mountain","label":"Karmel","value":"Een groene bergrug aan de zee"},
- {"icon":"grain","label":"Liefdesappels","value":"Vruchten van een plant die bij liefde hoorde"}]},
-{"t":"mc","stage":"Context","id":"boek-hooglied_7_context","kind":"Meerkeuze","q":"Wat is er bedoeld met de titel prinsendochter?","options":["Zij is een dienares aan het hof","Zij wordt met veel eer aangesproken","Zij moet binnenkort koningin worden"],"answer":1,"exp":"De titel drukt eerbied en bewondering uit.","passage":{"chapter":7,"from":1,"to":1}},
-{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Hooglied 7","scenes":[
- {"title":"Van voeten tot haar","ref":"Hooglied 7:1-5","icon":"star","place":"Berg Karmel","visual":"photo","beats":[
-  {"k":"text","text":"De lof begint bij haar voeten in sandalen en gaat omhoog tot haar hoofd. Haar gang is sierlijk, als een kunstwerk."},
-  {"k":"text","text":"Voor haar gezicht gebruikt de spreker plekken uit het land: de vijvers van Chesbon, een toren op de Libanon en de berg Karmel. Zelfs de koning raakt geboeid door haar haren."},
-  {"k":"ask","q":"Waarom worden bekende plekken genoemd bij haar schoonheid?","options":["Om te zeggen dat zij indrukwekkend mooi is","Om te vertellen waar zij vroeger woonde","Om een reis door het land te plannen"],"answer":0,"reply":"Wie die plekken kende, zag er iets groots en moois bij. Zo groot is zijn bewondering."}]},
- {"title":"Zoals een palm","ref":"Hooglied 7:6-9","icon":"heart","place":null,"visual":"none","beats":[
-  {"k":"text","text":"De man zegt hoe mooi en lieflijk de liefde is. Hij vergelijkt zijn geliefde met een slanke palmboom en verlangt ernaar dicht bij haar te zijn."},
-  {"k":"text","text":"Haar adem geurt voor hem als appels en haar mond is als goede wijn. Hooglied schaamt zich niet voor dit verlangen tussen twee mensen die bij elkaar horen."}]},
- {"title":"Ik ben van hem","ref":"Hooglied 7:10","icon":"people","place":null,"visual":"none","beats":[
-  {"k":"text","text":"Nu spreekt de vrouw. Zij zegt dat zij van haar geliefde is."},
-  {"k":"text","text":"En ze weet: zijn verlangen gaat naar haar uit. Ze hoeft daar niet meer naar te raden."},
-  {"k":"verse","passage":{"chapter":7,"from":10,"to":10}}]},
- {"title":"Naar de velden","ref":"Hooglied 7:11-13","icon":"road","place":null,"visual":"none","beats":[
-  {"k":"text","text":"Ze nodigt hem uit: kom, laten we naar het veld gaan en in de dorpen overnachten. 's Morgens vroeg willen ze kijken of de wijnstokken al bloeien."},
-  {"k":"text","text":"Daar wil zij hem haar liefde geven. Bij de deur liggen allerlei heerlijke vruchten, nieuwe en oude, die ze voor hem heeft bewaard."},
-  {"k":"ask","q":"Wat heeft de vrouw voor haar geliefde bewaard?","options":["Geld voor de reis","Heerlijke vruchten","Een nieuw gewaad"],"answer":1,"reply":"Ze heeft aan hem gedacht, ook toen hij er niet was."}]}]},
-{"t":"map","stage":"Gedachtegang","title":"Plekken in de lofzang","focus":["Heshbon","Libanon","Damascus","Berg Karmel"],"notes":{"Heshbon":"Stad ten oosten van de Jordaan, met vijvers (7:4).","Libanon":"Gebergte in het noorden; het lied noemt daar een toren (7:4).","Damascus":"De stad waar die toren naar uitkijkt (7:4).","Berg Karmel":"Haar hoofd wordt ermee vergeleken (7:5)."},"tasks":[{"q":"Bij welke stad horen de vijvers waarmee haar ogen worden vergeleken?","place":"Heshbon","exp":"Het lied noemt de vijvers van Chesbon (7:4)."}]},
-{"t":"read","stage":"Lezen","wise":"In deze vier verzen is de vrouw aan het woord. Kijk hoe vaak zij iets samen wil doen.","passages":[{"chapter":7,"from":10,"to":13}]},
-{"t":"mc","stage":"Begrip","id":"boek-hooglied_7_initiatief","kind":"Wie is het?","q":"Wie stelt voor om samen naar het veld te gaan?","options":["De man","De dochters van Jeruzalem","De vrouw"],"answer":2,"exp":"Zij neemt zelf het initiatief (7:11-12).","passage":{"chapter":7,"from":11,"to":12}},
-{"t":"mc","stage":"Begrip","id":"boek-hooglied_7_zeker","kind":"Denkvraag","q":"Wat klinkt er door in de woorden dat zij van hem is en hij naar haar verlangt?","options":["Zekerheid en vertrouwen in elkaar","Angst dat hij haar zal verlaten","Spijt over de keuze die zij maakte"],"answer":0,"exp":"Ze spreekt rustig en zeker over hun band (7:10).","passage":{"chapter":7,"from":10,"to":10}},
-{"t":"mc","stage":"Begrip","id":"boek-hooglied_7_vroeg","kind":"Waar of onwaar","q":"In de wijnbergen willen ze zien of alles al begint te bloeien.","options":["Waar","Onwaar"],"answer":0,"exp":"Ze gaan kijken naar de wijnstok en de granaatappelboom (7:12).","passage":{"chapter":7,"from":12,"to":12}},
-{"t":"match","stage":"Begrip","id":"boek-hooglied_7_koppel","pairs":[["De ogen","vijvers bij Chesbon"],["Het hoofd","de berg Karmel"],["De lengte","een palmboom"]],"exp":"Water, berg en boom: de beelden komen uit het land zelf (7:4-7).","passage":{"chapter":7,"from":4,"to":7}},
-{"t":"info","stage":"Verdieping","title":"Een woord uit Genesis","body":"Het woord verlangen uit vers 10 komt ook voor na de zondeval, over de vrouw, in een zin waarin de man over haar heerst. Hier is het andersom en zonder heersen. Veel uitleggers zien hierin iets van hoe liefde bedoeld is.","passages":[{"book":"Genesis","chapter":3,"from":16,"to":16}]},
-{"t":"reflect","stage":"Verdieping","q":"De vrouw bedenkt iets om samen te doen. Met wie zou jij eens bewust tijd willen vrijmaken, en waarvoor?"}]}
+{
+ "title": "Samen naar buiten",
+ "chapter": 7,
+ "book": "Hooglied",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Lof en uitnodiging",
+   "body": "Dit hoofdstuk heeft twee helften. Eerst wordt de vrouw uitbundig geprezen. Daarna neemt zij zelf het woord en stelt voor er samen op uit te gaan. In sommige vertalingen zijn de verzen anders genummerd.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Prinsendochter",
+     "value": "Een eretitel: zij wordt aangesproken als van hoge afkomst"
+    },
+    {
+     "icon": "mountain",
+     "label": "Karmel",
+     "value": "Een groene bergrug aan de zee"
+    },
+    {
+     "icon": "grain",
+     "label": "Liefdesappels",
+     "value": "Geurige vruchten die men vroeger met liefde verbond"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-hooglied_7_context",
+   "kind": "Meerkeuze",
+   "q": "Hoe is dit hoofdstuk opgebouwd?",
+   "options": [
+    "Eerst zoekt zij hem, daarna vindt zij hem",
+    "Eerst wordt zij geprezen, daarna nodigt zij hem uit",
+    "Eerst is er ruzie, daarna maken zij het goed"
+   ],
+   "answer": 1,
+   "exp": "De eerste helft is lof op de vrouw. In de tweede helft neemt zij zelf het woord.",
+   "passage": {
+    "chapter": 7,
+    "from": 1,
+    "to": 13
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Hooglied 7",
+   "scenes": [
+    {
+     "title": "Van voeten tot haar",
+     "ref": "Hooglied 7:1-5",
+     "icon": "star",
+     "place": "Berg Karmel",
+     "visual": "photo",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De lof begint bij haar voeten in sandalen en gaat omhoog tot haar hoofd. Haar gang is sierlijk, als een kunstwerk."
+      },
+      {
+       "k": "text",
+       "text": "Voor haar gezicht gebruikt de spreker plekken uit het land: de vijvers van Chesbon, een toren op de Libanon en de berg Karmel. Zelfs de koning raakt geboeid door haar haren."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom worden bekende plekken genoemd bij haar schoonheid?",
+       "options": [
+        "Om te zeggen dat zij indrukwekkend mooi is",
+        "Om te vertellen waar zij vroeger woonde",
+        "Om een reis door het land te plannen"
+       ],
+       "answer": 0,
+       "reply": "Wie die plekken kende, zag er iets groots en moois bij. Zo groot is zijn bewondering."
+      }
+     ]
+    },
+    {
+     "title": "Zoals een palm",
+     "ref": "Hooglied 7:6-9",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De man zegt hoe mooi en lieflijk de liefde is. Hij vergelijkt zijn geliefde met een slanke palmboom en verlangt ernaar dicht bij haar te zijn."
+      },
+      {
+       "k": "text",
+       "text": "Haar adem geurt voor hem als appels en haar mond is als goede wijn. Hooglied schaamt zich niet voor dit verlangen tussen twee mensen die bij elkaar horen."
+      }
+     ]
+    },
+    {
+     "title": "Ik ben van hem",
+     "ref": "Hooglied 7:10",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu spreekt de vrouw. Zij zegt dat zij van haar geliefde is."
+      },
+      {
+       "k": "text",
+       "text": "En ze weet: zijn verlangen gaat naar haar uit."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 7,
+        "from": 10,
+        "to": 10
+       }
+      }
+     ]
+    },
+    {
+     "title": "Naar de velden",
+     "ref": "Hooglied 7:11-13",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ze nodigt hem uit: kom, laten we naar het veld gaan en in de dorpen overnachten. 's Morgens vroeg willen ze kijken of de wijnstokken al bloeien."
+      },
+      {
+       "k": "text",
+       "text": "Daar wil zij hem haar liefde geven. De liefdesappels geuren. Bij de deur liggen allerlei heerlijke vruchten, nieuwe en oude, die ze voor hem heeft bewaard."
+      },
+      {
+       "k": "ask",
+       "q": "Wat heeft de vrouw voor haar geliefde bewaard?",
+       "options": [
+        "Geld voor de reis",
+        "Heerlijke vruchten",
+        "Een nieuw gewaad"
+       ],
+       "answer": 1,
+       "reply": "Ze heeft van tevoren aan hem gedacht: dit is speciaal voor hem."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Gedachtegang",
+   "title": "Plekken in de lofzang",
+   "focus": [
+    "Heshbon",
+    "Libanon",
+    "Damascus",
+    "Berg Karmel"
+   ],
+   "notes": {
+    "Heshbon": "Stad ten oosten van de Jordaan, met vijvers (7:4).",
+    "Libanon": "Gebergte in het noorden; het lied noemt daar een toren (7:4).",
+    "Damascus": "De stad waar die toren naar uitkijkt (7:4).",
+    "Berg Karmel": "Haar hoofd wordt ermee vergeleken (7:5)."
+   },
+   "tasks": [
+    {
+     "q": "Bij welke stad horen de vijvers waarmee haar ogen worden vergeleken?",
+     "place": "Heshbon",
+     "exp": "Het lied noemt de vijvers van Chesbon (7:4)."
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "In deze vier verzen is de vrouw aan het woord. Kijk hoe vaak zij iets samen wil doen.",
+   "passages": [
+    {
+     "chapter": 7,
+     "from": 10,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hooglied_7_initiatief",
+   "kind": "Wie is het?",
+   "q": "Wie stelt voor om samen naar het veld te gaan?",
+   "options": [
+    "De man",
+    "De dochters van Jeruzalem",
+    "De vrouw"
+   ],
+   "answer": 2,
+   "exp": "Zij neemt zelf het initiatief (7:11-12).",
+   "passage": {
+    "chapter": 7,
+    "from": 11,
+    "to": 12
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hooglied_7_zeker",
+   "kind": "Denkvraag",
+   "q": "Wat klinkt er door in de woorden dat zij van hem is en hij naar haar verlangt?",
+   "options": [
+    "Zekerheid en vertrouwen in elkaar",
+    "Angst dat hij haar zal verlaten",
+    "Spijt over de keuze die zij maakte"
+   ],
+   "answer": 0,
+   "exp": "Ze spreekt rustig en zeker over hun band (7:10).",
+   "passage": {
+    "chapter": 7,
+    "from": 10,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hooglied_7_vroeg",
+   "kind": "Waar of onwaar",
+   "q": "In de wijnbergen willen ze zien of alles al begint te bloeien.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Ze gaan kijken naar de wijnstok en de granaatappelboom (7:12).",
+   "passage": {
+    "chapter": 7,
+    "from": 12,
+    "to": 12
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-hooglied_7_koppel",
+   "pairs": [
+    [
+     "De ogen",
+     "vijvers bij Chesbon"
+    ],
+    [
+     "Het hoofd",
+     "de berg Karmel"
+    ],
+    [
+     "Haar gestalte",
+     "een palmboom"
+    ]
+   ],
+   "exp": "Water, berg en boom: de beelden komen uit het land zelf (7:4-7).",
+   "passage": {
+    "chapter": 7,
+    "from": 4,
+    "to": 7
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een woord uit Genesis",
+   "body": "Het Hebreeuwse woord voor verlangen in vers 10 staat ook in Genesis 3:16, na de zondeval. Daar verlangt de vrouw naar haar man en heerst hij over haar. Hier gaat zijn verlangen naar haar, zonder heersen. Veel uitleggers zien hierin iets van hoe liefde bedoeld is.",
+   "passages": [
+    {
+     "book": "Genesis",
+     "chapter": 3,
+     "from": 16,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "De vrouw bedenkt iets om samen te doen. Met wie zou jij eens bewust tijd willen vrijmaken, en waarvoor?"
+  }
+ ]
+}

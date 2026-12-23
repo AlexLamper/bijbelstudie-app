@@ -64,17 +64,6 @@
       {
        "k": "text",
        "text": "Er wordt gevraagd om bescherming: geef schaduw als op het heetst van de dag, verberg de vluchtelingen en verraad hen niet."
-      },
-      {
-       "k": "ask",
-       "q": "Met wat worden de vrouwen van Moab vergeleken?",
-       "options": [
-        "Met sterke leeuwen",
-        "Met opgejaagde vogels zonder nest",
-        "Met vissen in een net"
-       ],
-       "answer": 1,
-       "reply": "Ze hebben geen veilige plek meer en zwerven rond."
       }
      ]
     },
@@ -92,6 +81,17 @@
       {
        "k": "text",
        "text": "Daarop zit iemand uit het huis van David. Hij spreekt eerlijk recht, zoekt wat rechtvaardig is en doet dat zonder uitstel."
+      },
+      {
+       "k": "ask",
+       "q": "Waardoor staat deze troon stevig?",
+       "options": [
+        "Door een groot leger",
+        "Door trouwe goedheid",
+        "Door de rijkdom van Moab"
+       ],
+       "answer": 1,
+       "reply": "De troon rust niet op macht of geld, maar op goedheid die trouw blijft."
       },
       {
        "k": "verse",
@@ -172,16 +172,16 @@
    "stage": "Gedachtegang",
    "q": "Zet de gedachten in de goede volgorde",
    "items": [
-    "Vluchtelingen zoeken bescherming",
     "Er wordt een troon van trouw beloofd",
     "De trots van Moab wordt genoemd",
-    "Het oogstgejuich verstomt"
+    "Het oogstgejuich verstomt",
+    "Bidden in het heiligdom helpt niet"
    ],
-   "exp": "Eerst de vlucht (1-4), dan de troon (5), de trots (6) en het stille veld (8-10).",
+   "exp": "Eerst de troon (vers 5), dan de trots (6), het stille veld (8-10) en het vergeefse bidden (12).",
    "passage": {
     "chapter": 16,
-    "from": 1,
-    "to": 10
+    "from": 5,
+    "to": 12
    },
    "id": "boek-jesaja_16_volgorde1"
   },
@@ -258,23 +258,23 @@
    "stage": "Begrip",
    "pairs": [
     [
-     "Lammeren",
-     "worden naar Sion gestuurd"
-    ],
-    [
      "De troon",
      "staat vast door trouw"
     ],
     [
      "De wijnstokken",
      "zijn vertrapt"
+    ],
+    [
+     "Het heiligdom",
+     "brengt Moab geen hulp"
     ]
    ],
-   "exp": "Zie vers 1, 5 en 8.",
+   "exp": "Zie vers 5, 8 en 12.",
    "passage": {
     "chapter": 16,
-    "from": 1,
-    "to": 8
+    "from": 5,
+    "to": 12
    },
    "id": "boek-jesaja_16_koppel1"
   },

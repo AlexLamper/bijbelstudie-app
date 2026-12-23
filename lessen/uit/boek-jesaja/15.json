@@ -16,7 +16,7 @@
     },
     {
      "icon": "scroll",
-     "label": "Waarom spreekt God",
+     "label": "Oordeel",
      "value": "Ook buurvolken vallen onder zijn gezag; hoofdstuk 16 noemt Moabs trots"
     },
     {
@@ -76,7 +76,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Mensen klimmen naar hun heiligdom om te huilen. Ze scheren hun hoofd en baard. Op daken en pleinen klinkt overal geweeklaag."
+       "text": "Overal in Moab huilen mensen. Ze scheren hun hoofd en baard. Op daken en pleinen klinkt overal geweeklaag."
       },
       {
        "k": "text",
@@ -158,13 +158,13 @@
    "notes": {
     "Moab": "Het hele land ten oosten van de Dode Zee is in rouw (15:8).",
     "Heshbon": "Het geschreeuw uit deze stad is ver te horen (15:4).",
-    "Zoar": "Vluchtelingen trekken in de richting van deze plaats (15:5)."
+    "Zoar": "Genoemd waar de spreker zijn verdriet over Moab uit (15:5)."
    },
    "tasks": [
     {
-     "q": "Naar welke plaats trekken de vluchtelingen?",
+     "q": "Welke plaats hoort bij de woorden over het hart dat schreeuwt?",
      "place": "Zoar",
-     "exp": "Vers 5 noemt Zoar bij de vluchtenden."
+     "exp": "Vers 5 noemt Zoar, waar de spreker zijn verdriet over Moab uit."
     },
     {
      "q": "Uit welke stad klinkt geschreeuw tot ver weg?",

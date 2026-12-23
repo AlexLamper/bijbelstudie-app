@@ -21,8 +21,8 @@
     },
     {
      "icon": "scroll",
-     "label": "Waarom spreekt God",
-     "value": "Beide bondgenoten worden aangesproken; Israël is God vergeten"
+     "label": "Het verwijt",
+     "value": "Beide bondgenoten worden getroffen; Israël is God vergeten"
     }
    ]
   },
@@ -178,7 +178,7 @@
   {
    "t": "read",
    "stage": "Lezen",
-   "wise": "Let op het woord vergeten en op wat de mens in vers 7 weer doet.",
+   "wise": "Zoek het woord vergeten en vergelijk het met wat de mens in vers 7 weer doet.",
    "passages": [
     {
      "chapter": 17,

@@ -118,11 +118,11 @@
      "beats": [
       {
        "k": "text",
-       "text": "Nu richt Elihu zich direct tot Job. God wil ook hem uit de benauwdheid naar de ruimte leiden, denkt hij."
+       "text": "Nu richt Elihu zich direct tot Job. Deze verzen zijn moeilijk te vertalen, dus jouw Bijbel kan ze anders weergeven."
       },
       {
        "k": "text",
-       "text": "Maar Elihu vindt dat Job het oordeel over slechte mensen op zich laadt. Hij waarschuwt: rijkdom redt je niet, en kies niet voor onrecht."
+       "text": "Duidelijk is wel dat Elihu bezorgd is over Job. Hij waarschuwt hem: kies niet voor onrecht."
       },
       {
        "k": "text",
@@ -139,7 +139,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Elihu gaat over op lofprijzing. Wie is een leraar zoals God? Niemand kan Hem zeggen dat Hij iets fout doet."
+       "text": "Elihu gaat over op lofprijzing. God is groter dan wij kunnen begrijpen. Niemand kan Hem zeggen dat Hij iets fout doet."
       },
       {
        "k": "text",
@@ -169,10 +169,9 @@
    "items": [
     "God is sterk en doet recht",
     "Ellende kan een les zijn",
-    "Job moet oppassen",
     "Regen en wolken tonen Gods grootheid"
    ],
-   "exp": "Van Gods recht (5-7) via de les (8-15) en de waarschuwing (16-21) naar de schepping (26-33).",
+   "exp": "Eerst Gods recht (5-7), dan de les in ellende (8-15) en later de schepping (26-33).",
    "passage": {
     "chapter": 36,
     "from": 1,
@@ -263,18 +262,18 @@
    "stage": "Begrip",
    "id": "boek-job_36_denk",
    "kind": "Denkvraag",
-   "q": "Waarom past Elihu's waarschuwing niet goed bij Job?",
+   "q": "Wat wil Elihu met de regen en de wolken laten zien?",
    "options": [
-    "Job is te oud om nog iets te leren",
-    "Job heeft nooit over God willen praten",
-    "Job lijdt niet omdat hij iets kwaads deed"
+    "Dat God boos is op iedereen die lijdt",
+    "Dat mensen het weer zelf kunnen regelen",
+    "Dat God groot is en voor mensen zorgt"
    ],
    "answer": 2,
-   "exp": "In het begin van het boek heet Job oprecht (1:8). Elihu weet niet wat de lezer weet.",
+   "exp": "God laat regen vallen op de mensen en geeft volop te eten (36:28 en 31).",
    "passage": {
     "chapter": 36,
-    "from": 17,
-    "to": 18
+    "from": 27,
+    "to": 31
    }
   },
   {

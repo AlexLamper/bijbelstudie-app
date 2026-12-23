@@ -104,6 +104,10 @@
        "text": "Zijn rijk op de troon van David houdt niet op. Het steunt op recht en rechtvaardigheid. God zelf zet zich daar vol vuur voor in."
       },
       {
+       "k": "text",
+       "text": "Voor de mensen van toen is dit hoop op een goede koning uit het huis van David. Aan wie Jesaja in zijn eigen tijd denkt, daarover verschillen uitleggers."
+      },
+      {
        "k": "ask",
        "q": "Waar rust de regering van dit Kind op?",
        "options": [
@@ -145,7 +149,7 @@
         "Het wil groter bouwen en leert niets"
        ],
        "answer": 2,
-       "reply": "Herbouwen op zich is niet erg. De trots zonder naar God te vragen wel."
+       "reply": "Herbouwen is niet verkeerd. Trots doorgaan zonder naar God te vragen wel."
       }
      ]
     },
@@ -299,6 +303,20 @@
      "chapter": 4,
      "from": 13,
      "to": 17
+    }
+   ]
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "De troon van David",
+   "body": "Als een engel de geboorte van Jezus aankondigt, klinken dezelfde gedachten: Hij krijgt de troon van David en aan zijn koninkrijk komt geen einde. Christenen zien daarom in Jezus het beloofde Kind.",
+   "passages": [
+    {
+     "book": "Lukas",
+     "chapter": 1,
+     "from": 31,
+     "to": 33
     }
    ]
   },

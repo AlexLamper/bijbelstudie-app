@@ -1,36 +1,310 @@
-{"title":"Sterk als de dood","chapter":8,"book":"Hooglied","steps":[
-{"t":"info","stage":"Context","title":"Het slot van het lied","body":"Het laatste hoofdstuk verzamelt stukjes die je al kent en zegt dan in een paar krachtige zinnen wat liefde is. In die tijd was het niet gewoon om op straat genegenheid te tonen, behalve bij familie.","facts":[
- {"icon":"hand","label":"Zegel","value":"Een stempel als teken van wie je bent; je droeg het dicht bij je"},
- {"icon":"water","label":"Vele wateren","value":"Een beeld voor een overmacht die alles kan wegspoelen"},
- {"icon":"grain","label":"Wijngaard","value":"In dit lied ook een beeld voor de vrouw zelf"}]},
-{"t":"outline","stage":"Context","title":"Het laatste deel","body":"Na verlangen, zoeken en terugvinden komt de vraag: wat is liefde eigenlijk waard?","current":3,"parts":[
- {"icon":"heart","title":"Verlangen","range":"1-2","desc":"De vrouw en de man spreken hun liefde uit."},
- {"icon":"search","title":"Zoeken en vinden","range":"3-5","desc":"Zij mist hem, er is een bruiloftsstoet en veel lof."},
- {"icon":"people","title":"Terugvinden","range":"6-7","desc":"Ze zijn weer samen en bewonderen elkaar."},
- {"icon":"star","title":"De kracht van liefde","range":"8","desc":"Liefde is sterk en niet te koop."}]},
-{"t":"mc","stage":"Context","id":"boek-hooglied_8_context","kind":"Meerkeuze","q":"Waarvoor gebruikte iemand in die tijd een zegel?","options":["Als teken van wie je bent","Als middel tegen ziekte","Als maat om graan te wegen"],"answer":0,"exp":"Een zegel was heel persoonlijk. Je hield het dicht bij je.","passage":{"chapter":8,"from":6,"to":6}},
-{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Hooglied 8","scenes":[
- {"title":"Openlijk liefhebben","ref":"Hooglied 8:1-4","icon":"people","place":null,"visual":"none","beats":[
-  {"k":"text","text":"De vrouw wenst dat hij als een broer voor haar was. Dan kon zij hem op straat een kus geven zonder dat iemand haar erop aankeek."},
-  {"k":"text","text":"Ze zou hem meenemen naar het huis van haar moeder. Daarna klinkt nog een keer het refrein: maak de liefde niet wakker voordat zij zelf wil."},
-  {"k":"ask","q":"Waarom wenst de vrouw dat hij als een broer was?","options":["Zij wil liever niet met hem trouwen","Zij zou hem dan openlijk liefde kunnen tonen","Zij heeft hulp nodig bij het werk thuis"],"answer":1,"reply":"Het gaat haar niet om een broer, maar om de vrijheid om haar genegenheid te laten zien."}]},
- {"title":"Als een zegel","ref":"Hooglied 8:5-7","icon":"heart","place":null,"visual":"none","beats":[
-  {"k":"text","text":"Uit de woestijn komt de vrouw omhoog, leunend op haar geliefde. Ze vraagt: draag mij als een zegel op je hart en op je arm."},
-  {"k":"text","text":"Want liefde is sterk als de dood en brandt als een vuur. Water kan haar niet blussen. Wie haar met al zijn bezit wil kopen, maakt zich belachelijk."},
-  {"k":"verse","passage":{"chapter":8,"from":6,"to":7}},
-  {"k":"ask","q":"Wat zegt het lied over het kopen van liefde?","options":["Alleen een koning kan de prijs betalen","Liefde is met geen bezit te koop","Een eerlijke prijs is genoeg"],"answer":1,"reply":"Liefde kun je alleen geven en ontvangen. Met rijkdom krijg je haar niet."}]},
- {"title":"De kleine zus","ref":"Hooglied 8:8-10","icon":"family","place":null,"visual":"none","beats":[
-  {"k":"text","text":"Er klinkt een stem over een kleine zus die nog niet volwassen is. Hoe moeten we haar beschermen als men om haar hand komt vragen?"},
-  {"k":"text","text":"Is zij als een muur, dan versieren we die met zilver; is zij als een deur, dan sluiten we die goed af. De vrouw antwoordt: ik ben een muur. Zo heeft zij bij hem vrede gevonden."}]},
- {"title":"Mijn eigen wijngaard","ref":"Hooglied 8:11-14","icon":"grain","place":"Baal-hamon","visual":"none","beats":[
-  {"k":"text","text":"Salomo had een grote wijngaard die hij verpachtte: anderen verzorgden hem en betaalden daarvoor veel zilver."},
-  {"k":"text","text":"De vrouw zegt: houd je geld maar, mijn wijngaard is van mij. Het lied eindigt met zijn wens haar stem te horen en haar roep dat hij snel komt, als een hert."},
-  {"k":"verse","passage":{"chapter":8,"from":14,"to":14}}]}]},
-{"t":"read","stage":"Lezen","wise":"Lees vers 6 en 7 hardop. Welke drie of vier krachten worden naast de liefde gezet?","passages":[{"chapter":8,"from":5,"to":7},{"chapter":8,"from":13,"to":14}]},
-{"t":"mc","stage":"Begrip","id":"boek-hooglied_8_zegel","kind":"Denkvraag","q":"Wat vraagt de vrouw als zij een zegel op zijn hart wil zijn?","options":["Dat hij haar een duur sieraad geeft","Dat zij blijvend en heel dicht bij hem hoort","Dat hij zijn bezit op haar naam zet"],"answer":1,"exp":"Een zegel droeg je altijd bij je. Zij vraagt om trouwe, blijvende liefde (8:6).","passage":{"chapter":8,"from":6,"to":6}},
-{"t":"mc","stage":"Begrip","id":"boek-hooglied_8_water","kind":"Waar of onwaar","q":"Volgens het lied kunnen grote rivieren de liefde wegspoelen.","options":["Waar","Onwaar"],"answer":1,"exp":"Vele wateren kunnen haar niet blussen en rivieren verdrinken haar niet (8:7).","passage":{"chapter":8,"from":7,"to":7}},
-{"t":"mc","stage":"Begrip","id":"boek-hooglied_8_wijngaard","kind":"Meerkeuze","q":"Wat bedoelt de vrouw als ze zegt dat haar wijngaard van haar is?","options":["Zij beslist zelf aan wie zij zich geeft","Zij wil Salomo's land overnemen","Zij gaat weer voor haar broers werken"],"answer":0,"exp":"Anders dan Salomo's verpachte wijngaard is zij niet te huur of te koop (8:12).","passage":{"chapter":8,"from":11,"to":12}},
-{"t":"match","stage":"Begrip","id":"boek-hooglied_8_koppel","pairs":[["De liefde","sterk als de dood"],["De kleine zus","moet beschermd worden"],["Salomo's wijngaard","wordt door anderen verzorgd"]],"exp":"Drie stukken van het slot: de kracht van liefde (6), de zus (8-9) en de wijngaard (11).","passage":{"chapter":8,"from":6,"to":11}},
-{"t":"info","stage":"Verdieping","title":"Een vlam van de HEER","body":"Over vers 6 is verschil. Sommige vertalingen lezen hier vlammen van de HEER, andere een heel felle vlam. In het eerste geval is dit de plek waar het lied God noemt, als bron van de liefde."},
-{"t":"info","stage":"Verdieping","title":"Lied bij Pesach","body":"In de Joodse traditie wordt Hooglied gelezen rond Pesach, het feest van de bevrijding uit Egypte, in het voorjaar. Het lied over de lente klinkt dan als lied over God die zijn volk liefheeft."},
-{"t":"reflect","stage":"Verdieping","q":"Het lied zegt dat liefde niet te koop is. Waaraan merk jij dat iemand om je geeft, los van cadeaus of geld?"}]}
+{
+ "title": "Sterk als de dood",
+ "chapter": 8,
+ "book": "Hooglied",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het slot van het lied",
+   "body": "Het laatste hoofdstuk verzamelt stukjes die je al kent en zegt dan in een paar krachtige zinnen wat liefde is. In die tijd was het niet gewoon om op straat genegenheid te tonen, behalve bij familie.",
+   "facts": [
+    {
+     "icon": "hand",
+     "label": "Zegel",
+     "value": "Een stempel als teken van wie je bent; je droeg het dicht bij je"
+    },
+    {
+     "icon": "water",
+     "label": "Vele wateren",
+     "value": "Een beeld voor een overmacht die alles kan wegspoelen"
+    },
+    {
+     "icon": "grain",
+     "label": "Wijngaard",
+     "value": "In dit lied vaak een beeld voor de vrouw zelf"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Het laatste deel",
+   "body": "Na verlangen, zoeken en terugvinden komt de vraag: wat is liefde eigenlijk waard?",
+   "current": 3,
+   "parts": [
+    {
+     "icon": "heart",
+     "title": "Verlangen",
+     "range": "1-2",
+     "desc": "De vrouw en de man spreken hun liefde uit."
+    },
+    {
+     "icon": "search",
+     "title": "Zoeken en vinden",
+     "range": "3-5",
+     "desc": "Zij mist hem, er is een bruiloftsstoet en veel lof."
+    },
+    {
+     "icon": "people",
+     "title": "Terugvinden",
+     "range": "6-7",
+     "desc": "Ze zijn weer samen en bewonderen elkaar."
+    },
+    {
+     "icon": "star",
+     "title": "De kracht van liefde",
+     "range": "8",
+     "desc": "Liefde is sterk en niet te koop."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-hooglied_8_context",
+   "kind": "Meerkeuze",
+   "q": "Waarvoor gebruikte iemand in die tijd een zegel?",
+   "options": [
+    "Als teken van wie je bent",
+    "Als middel tegen ziekte",
+    "Als maat om graan te wegen"
+   ],
+   "answer": 0,
+   "exp": "Een zegel was heel persoonlijk. Je hield het dicht bij je.",
+   "passage": {
+    "chapter": 8,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Hooglied 8",
+   "scenes": [
+    {
+     "title": "Openlijk liefhebben",
+     "ref": "Hooglied 8:1-4",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De vrouw wenst dat hij als een broer voor haar was. Dan kon zij hem op straat een kus geven zonder dat iemand haar erop aankeek."
+      },
+      {
+       "k": "text",
+       "text": "Ze zou hem meenemen naar het huis van haar moeder. Daarna klinkt nog een keer het refrein: maak de liefde niet wakker voordat zij zelf wil."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom wenst de vrouw dat hij als een broer was?",
+       "options": [
+        "Zij wil liever niet met hem trouwen",
+        "Zij zou hem dan openlijk liefde kunnen tonen",
+        "Zij heeft hulp nodig bij het werk thuis"
+       ],
+       "answer": 1,
+       "reply": "Het gaat haar niet om een broer, maar om de vrijheid om haar genegenheid te laten zien."
+      }
+     ]
+    },
+    {
+     "title": "Als een zegel",
+     "ref": "Hooglied 8:5-7",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Uit de woestijn komt de vrouw omhoog, leunend op haar geliefde. Ze vraagt: draag mij als een zegel op je hart en op je arm."
+      },
+      {
+       "k": "text",
+       "text": "Want liefde is sterk als de dood en brandt als een vuur. Water kan haar niet blussen. Wie haar met al zijn bezit wil kopen, maakt zich belachelijk."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 8,
+        "from": 6,
+        "to": 7
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat zegt het lied over het kopen van liefde?",
+       "options": [
+        "Alleen een koning kan de prijs betalen",
+        "Liefde is met geen bezit te koop",
+        "Een eerlijke prijs is genoeg"
+       ],
+       "answer": 1,
+       "reply": "Liefde kun je alleen geven en ontvangen. Met rijkdom krijg je haar niet."
+      }
+     ]
+    },
+    {
+     "title": "De kleine zus",
+     "ref": "Hooglied 8:8-10",
+     "icon": "family",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Er klinkt een stem over een kleine zus die nog niet volwassen is. Hoe moeten we haar beschermen als men om haar hand komt vragen?"
+      },
+      {
+       "k": "text",
+       "text": "Is zij als een muur, dan versieren we die met zilver; is zij als een deur, dan sluiten we die goed af. De vrouw antwoordt: ik ben een muur. Zo heeft zij bij hem vrede gevonden."
+      }
+     ]
+    },
+    {
+     "title": "Mijn eigen wijngaard",
+     "ref": "Hooglied 8:11-14",
+     "icon": "grain",
+     "place": "Baal-hamon",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Salomo had een grote wijngaard die hij verpachtte: anderen verzorgden hem en betaalden daarvoor veel zilver."
+      },
+      {
+       "k": "text",
+       "text": "Dan zegt een stem: mijn eigen wijngaard is van mij, Salomo mag zijn zilver houden. Veel uitleggers horen hier de vrouw. Het lied eindigt met zijn wens haar stem te horen en haar roep dat hij snel komt, als een hert."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 8,
+        "from": 14,
+        "to": 14
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees vers 6 en 7 hardop. Welke sterke krachten worden naast de liefde gezet?",
+   "passages": [
+    {
+     "chapter": 8,
+     "from": 5,
+     "to": 7
+    },
+    {
+     "chapter": 8,
+     "from": 13,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hooglied_8_zegel",
+   "kind": "Denkvraag",
+   "q": "Wat vraagt de vrouw als zij een zegel op zijn hart wil zijn?",
+   "options": [
+    "Dat hij haar een duur sieraad geeft",
+    "Dat zij blijvend en heel dicht bij hem hoort",
+    "Dat hij zijn bezit op haar naam zet"
+   ],
+   "answer": 1,
+   "exp": "Een zegel droeg je altijd bij je. Zij vraagt om trouwe, blijvende liefde (8:6).",
+   "passage": {
+    "chapter": 8,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hooglied_8_water",
+   "kind": "Waar of onwaar",
+   "q": "Volgens het lied kunnen grote rivieren de liefde wegspoelen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Vele wateren kunnen haar niet blussen en rivieren verdrinken haar niet (8:7).",
+   "passage": {
+    "chapter": 8,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hooglied_8_wijngaard",
+   "kind": "Meerkeuze",
+   "q": "Wat klinkt er over de eigen wijngaard, tegenover die van Salomo?",
+   "options": [
+    "Die is niet te huur en niet te koop",
+    "Die wordt aan Salomo cadeau gedaan",
+    "Die ligt er verlaten en verwaarloosd bij"
+   ],
+   "answer": 0,
+   "exp": "Salomo verpachtte zijn wijngaard voor geld. De eigen wijngaard blijft van wie hier spreekt (8:11-12).",
+   "passage": {
+    "chapter": 8,
+    "from": 11,
+    "to": 12
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-hooglied_8_koppel",
+   "pairs": [
+    [
+     "De liefde",
+     "sterk als de dood"
+    ],
+    [
+     "De kleine zus",
+     "moet beschermd worden"
+    ],
+    [
+     "Salomo's wijngaard",
+     "wordt door anderen verzorgd"
+    ]
+   ],
+   "exp": "Drie stukken van het slot: de kracht van liefde (6), de zus (8-9) en de wijngaard (11).",
+   "passage": {
+    "chapter": 8,
+    "from": 6,
+    "to": 11
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een vlam van de HEER",
+   "body": "Bij vers 6 verschillen de vertalingen. Sommige vertalingen lezen hier vlammen van de HEER, andere een heel felle vlam. In het eerste geval klinkt alleen hier in het lied de naam van God, als bron van de liefde."
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Lied bij Pesach",
+   "body": "In de Joodse traditie wordt Hooglied gelezen rond Pesach, het feest van de bevrijding uit Egypte, in het voorjaar. Het lied over de lente klinkt dan als lied over God die zijn volk liefheeft."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Het lied zegt dat liefde niet te koop is. Waaraan merk jij dat iemand om je geeft, los van cadeaus of geld?"
+  }
+ ]
+}

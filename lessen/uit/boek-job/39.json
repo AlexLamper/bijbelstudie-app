@@ -7,7 +7,7 @@
    "t": "info",
    "stage": "Context",
    "title": "Een rondgang langs dieren",
-   "body": "God spreekt verder tegen Job. Nu gaat het over dieren: hun eten, hun jongen, hun vrijheid en kracht. Aan het eind geeft Job voor het eerst antwoord. Sommige vertalingen tellen de verzen anders.",
+   "body": "God spreekt verder tegen Job. Nu gaat het over dieren: hun eten, hun jongen, hun vrijheid en kracht. Job heeft ze niet in de hand. Aan het eind antwoordt Job. Sommige vertalingen tellen de verzen anders.",
    "facts": [
     {
      "icon": "crown",
@@ -58,7 +58,7 @@
       },
       {
        "k": "text",
-       "text": "God vraagt ook of Job weet wanneer berggeiten en herten hun jongen krijgen. Dat gebeurt buiten het zicht van mensen."
+       "text": "God vraagt ook of Job weet wanneer berggeiten en herten hun jongen krijgen. Hun jongen worden groot en gaan dan hun eigen weg."
       },
       {
        "k": "ask",
@@ -103,7 +103,7 @@
       },
       {
        "k": "text",
-       "text": "Het oorlogspaard trilt van kracht. Het is niet bang voor zwaard of speer en stormt op de strijd af."
+       "text": "Heeft Job het oorlogspaard zijn kracht gegeven? Het dier barst van kracht. Het is niet bang voor zwaard of speer en stormt op de strijd af."
       },
       {
        "k": "ask",

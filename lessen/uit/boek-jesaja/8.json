@@ -147,7 +147,7 @@
     },
     {
      "title": "Niet bij de doden vragen",
-     "ref": "Jesaja 8:19-22",
+     "ref": "Jesaja 8:19-23",
      "icon": "warning",
      "place": null,
      "visual": "none",
@@ -155,7 +155,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "In nood gaan mensen naar waarzeggers, die zeggen contact met doden te hebben. Jesaja vraagt: moet een volk niet bij zijn God zijn?"
+       "text": "In nood gaan mensen naar waarzeggers, die zeggen contact met doden te hebben. Jesaja vraagt: moet een volk niet bij zijn God raad vragen?"
       },
       {
        "k": "text",
@@ -184,7 +184,7 @@
    "passage": {
     "chapter": 8,
     "from": 1,
-    "to": 22
+    "to": 23
    }
   },
   {
@@ -284,7 +284,7 @@
    "t": "info",
    "stage": "Verdieping",
    "title": "Petrus gebruikt deze woorden",
-   "body": "Petrus schrijft aan christenen die lijden. Zijn oproep om niet bang te zijn voor wat mensen doen, maar God in het hart te eren, sluit aan bij wat God hier tegen Jesaja zegt.",
+   "body": "Petrus schrijft aan christenen die lijden. Zijn oproep om niet bang te zijn voor wat mensen doen, maar in hun hart eerbied te hebben voor de Heer, sluit aan bij wat God hier tegen Jesaja zegt.",
    "passages": [
     {
      "book": "1 Petrus",

@@ -1,34 +1,299 @@
-{"title":"De enige","chapter":6,"book":"Hooglied","steps":[
-{"t":"info","stage":"Context","title":"Terugvinden","body":"In hoofdstuk 5 was de man verdwenen en vertelde de vrouw hoe bijzonder hij is. Nu willen de dochters van Jeruzalem meezoeken. Al snel blijkt dat zij weet waar hij is.","facts":[
- {"icon":"crown","label":"Koninginnen","value":"Aan oosterse hoven woonden vaak veel vrouwen van de koning"},
- {"icon":"house","label":"Tirza","value":"Een stad die later een tijd de hoofdstad van het noordelijke rijk was"},
- {"icon":"question","label":"Sulammith","value":"Een naam voor de vrouw; wat hij precies betekent is onzeker"}]},
-{"t":"outline","stage":"Context","title":"Deel drie","body":"Het zoeken komt tot rust. De twee zijn weer bij elkaar en de lof begint opnieuw.","current":2,"parts":[
- {"icon":"heart","title":"Verlangen","range":"1-2","desc":"De vrouw en de man spreken hun liefde uit."},
- {"icon":"search","title":"Zoeken en vinden","range":"3-5","desc":"Zij mist hem, er is een bruiloftsstoet en veel lof."},
- {"icon":"people","title":"Terugvinden","range":"6-7","desc":"Ze zijn weer samen en bewonderen elkaar."},
- {"icon":"star","title":"De kracht van liefde","range":"8","desc":"Liefde is sterk en niet te koop."}]},
-{"t":"mc","stage":"Context","id":"boek-hooglied_6_context","kind":"Meerkeuze","q":"Wat willen de dochters van Jeruzalem aan het begin van dit deel?","options":["De vrouw overhalen om te vertrekken","Samen met haar de man gaan zoeken","De wachters ter verantwoording roepen"],"answer":1,"exp":"Ze vragen waar hij heen is, zodat ze met haar kunnen zoeken.","passage":{"chapter":6,"from":1,"to":1}},
-{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Hooglied 6","scenes":[
- {"title":"In zijn tuin","ref":"Hooglied 6:1-3","icon":"search","place":null,"visual":"none","beats":[
-  {"k":"text","text":"De dochters van Jeruzalem vragen: waar is je geliefde naartoe gegaan? Zij antwoordt dat hij in zijn tuin is, bij de kruiden en de lelies."},
-  {"k":"text","text":"Dan zegt ze dat zij van hem is en hij van haar. Er is geen twijfel meer of ze nog bij elkaar horen."},
-  {"k":"ask","q":"Waar is de man volgens de vrouw?","options":["In zijn tuin","Bij de wachters","In een vreemd land"],"answer":0,"reply":"Een tuin is in dit lied ook een beeld voor hun liefde. Ze weet hem daar te vinden."}]},
- {"title":"Als een leger","ref":"Hooglied 6:4-7","icon":"star","place":"Tirzah","visual":"none","beats":[
-  {"k":"text","text":"Nu spreekt de man. Ze is mooi als de stad Tirza, lieflijk als Jeruzalem, en indrukwekkend als een leger met vlaggen."},
-  {"k":"text","text":"Haar ogen maken hem bijna verlegen: hij vraagt haar ze even af te wenden. Een deel van zijn eerdere complimenten herhaalt hij, over haar haar, tanden en wangen."},
-  {"k":"ask","q":"Waarom vraagt de man haar de ogen af te wenden?","options":["Hij is beledigd door wat zij zei","Haar blik overweldigt hem","Hij wil dat zij de weg in de gaten houdt"],"answer":1,"reply":"Haar ogen raken hem diep. Na alles wat er gebeurde, is zijn bewondering niet minder geworden."}]},
- {"title":"Er is er maar een","ref":"Hooglied 6:8-10","icon":"heart","place":null,"visual":"none","beats":[
-  {"k":"text","text":"Er zijn veel koninginnen, bijvrouwen en meisjes, niet te tellen. Maar voor hem is er maar een: zijn duif, zijn volmaakte."},
-  {"k":"text","text":"Ook anderen zien het. De meisjes en de koninginnen prijzen haar en zeggen dat ze straalt als de dageraad, de maan en de zon."},
-  {"k":"verse","passage":{"chapter":6,"from":9,"to":9}}]},
- {"title":"Bij de notenbomen","ref":"Hooglied 6:11-13","icon":"grain","place":null,"visual":"none","beats":[
-  {"k":"text","text":"Iemand gaat naar de tuin met notenbomen om te kijken of de wijnstok en de granaatappelboom al bloeien. Uitleggers verschillen van mening wie hier spreekt."},
-  {"k":"text","text":"Dan roepen stemmen: keer terug, Sulammith, dat we je mogen zien. Het slot van dit stuk is moeilijk, en vertalingen geven het verschillend weer."}]}]},
-{"t":"read","stage":"Lezen","wise":"Zet vers 8 en vers 9 naast elkaar. Het ene gaat over heel veel, het andere over een. Wat doet dat met het compliment?","passages":[{"chapter":6,"from":1,"to":10}]},
-{"t":"mc","stage":"Begrip","id":"boek-hooglied_6_enige","kind":"Denkvraag","q":"Wat zegt de man met het noemen van al die koninginnen en meisjes?","options":["Hij kan moeilijk tussen hen kiezen","Hij wil zelf ook veel vrouwen hebben","Naast haar tellen alle anderen voor hem niet"],"answer":2,"exp":"Tegenover de grote groep zet hij die ene (6:8-9). Dat is taal van trouw.","passage":{"chapter":6,"from":8,"to":9}},
-{"t":"mc","stage":"Begrip","id":"boek-hooglied_6_samen","kind":"Waar of onwaar","q":"Na het gemis twijfelt de vrouw of hij nog van haar is.","options":["Waar","Onwaar"],"answer":1,"exp":"Ze zegt met zekerheid dat zij van hem is en hij van haar (6:3).","passage":{"chapter":6,"from":3,"to":3}},
-{"t":"mc","stage":"Begrip","id":"boek-hooglied_6_anderen","kind":"Meerkeuze","q":"Hoe reageren de andere vrouwen als zij haar zien?","options":["Ze prijzen haar","Ze lachen haar uit","Ze lopen haar voorbij"],"answer":0,"exp":"De meisjes, koninginnen en bijvrouwen spreken lovend over haar (6:9).","passage":{"chapter":6,"from":9,"to":9}},
-{"t":"match","stage":"Begrip","id":"boek-hooglied_6_koppel","pairs":[["Tirza","haar schoonheid"],["Een leger met vlaggen","de indruk die zij maakt"],["De tuin","waar de man te vinden is"]],"exp":"Tirza en het leger horen bij zijn lof (vers 4), de tuin bij haar antwoord (2).","passage":{"chapter":6,"from":2,"to":4}},
-{"t":"info","stage":"Verdieping","title":"Een refrein dat verschuift","body":"In hoofdstuk 2 zei de vrouw eerst dat hij van haar is, en dan dat zij van hem is. Hier draait ze het om. Sommige lezers zien daarin groei: ze denkt nu eerst aan wat zij hem geeft.","passages":[{"book":"Hooglied","chapter":2,"from":16,"to":16}]},
-{"t":"reflect","stage":"Verdieping","q":"Na een nacht vol misverstand klinkt opnieuw waardering. Wat helpt jou om na afstand weer dichter bij iemand te komen?"}]}
+{
+ "title": "De enige",
+ "chapter": 6,
+ "book": "Hooglied",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Terugvinden",
+   "body": "In hoofdstuk 5 was de man verdwenen en vertelde de vrouw hoe bijzonder hij is. Nu willen de dochters van Jeruzalem meezoeken. Al snel blijkt dat zij weet waar hij is.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Koninginnen",
+     "value": "Aan oosterse hoven woonden vaak veel vrouwen van de koning"
+    },
+    {
+     "icon": "house",
+     "label": "Tirza",
+     "value": "Een stad die later een tijd de hoofdstad van het noordelijke rijk was"
+    },
+    {
+     "icon": "question",
+     "label": "Sulammith",
+     "value": "Een naam voor de vrouw; wat hij precies betekent is onzeker"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Deel drie",
+   "body": "Het zoeken komt tot rust. De twee zijn weer bij elkaar en de lof begint opnieuw.",
+   "current": 2,
+   "parts": [
+    {
+     "icon": "heart",
+     "title": "Verlangen",
+     "range": "1-2",
+     "desc": "De vrouw en de man spreken hun liefde uit."
+    },
+    {
+     "icon": "search",
+     "title": "Zoeken en vinden",
+     "range": "3-5",
+     "desc": "Zij mist hem, er is een bruiloftsstoet en veel lof."
+    },
+    {
+     "icon": "people",
+     "title": "Terugvinden",
+     "range": "6-7",
+     "desc": "Ze zijn weer samen en bewonderen elkaar."
+    },
+    {
+     "icon": "star",
+     "title": "De kracht van liefde",
+     "range": "8",
+     "desc": "Liefde is sterk en niet te koop."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-hooglied_6_context",
+   "kind": "Meerkeuze",
+   "q": "Wat willen de dochters van Jeruzalem aan het begin van dit deel?",
+   "options": [
+    "De vrouw overhalen om te vertrekken",
+    "Samen met haar de man gaan zoeken",
+    "De wachters ter verantwoording roepen"
+   ],
+   "answer": 1,
+   "exp": "Ze vragen waar hij heen is, zodat ze met haar kunnen zoeken.",
+   "passage": {
+    "chapter": 6,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Hooglied 6",
+   "scenes": [
+    {
+     "title": "In zijn tuin",
+     "ref": "Hooglied 6:1-3",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De dochters van Jeruzalem vragen: waar is je geliefde naartoe gegaan? Zij antwoordt dat hij in zijn tuin is, bij de kruiden en de lelies."
+      },
+      {
+       "k": "text",
+       "text": "Dan zegt ze dat zij van hem is en hij van haar. Er is geen twijfel meer of ze nog bij elkaar horen."
+      },
+      {
+       "k": "ask",
+       "q": "Waar is de man volgens de vrouw?",
+       "options": [
+        "In zijn tuin",
+        "Bij de wachters",
+        "In een vreemd land"
+       ],
+       "answer": 0,
+       "reply": "Een tuin is in dit lied ook een beeld voor hun liefde. Ze weet hem daar te vinden."
+      }
+     ]
+    },
+    {
+     "title": "Als een leger",
+     "ref": "Hooglied 6:4-7",
+     "icon": "star",
+     "place": "Tirzah",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu spreekt de man. Ze is mooi als de stad Tirza, lieflijk als Jeruzalem, en indrukwekkend als een leger met vlaggen."
+      },
+      {
+       "k": "text",
+       "text": "Haar ogen brengen hem van zijn stuk: hij vraagt haar ze even af te wenden. Een deel van zijn eerdere complimenten herhaalt hij, over haar haar, tanden en wangen."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom vraagt de man haar de ogen af te wenden?",
+       "options": [
+        "Hij is beledigd door wat zij zei",
+        "Haar blik overweldigt hem",
+        "Hij wil dat zij de weg in de gaten houdt"
+       ],
+       "answer": 1,
+       "reply": "Haar ogen raken hem diep. Na alles wat er gebeurde, is zijn bewondering niet minder geworden."
+      }
+     ]
+    },
+    {
+     "title": "Er is er maar een",
+     "ref": "Hooglied 6:8-10",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Er zijn veel koninginnen, bijvrouwen en meisjes, niet te tellen. Maar voor hem is er maar een: zijn duif, zijn volmaakte."
+      },
+      {
+       "k": "text",
+       "text": "Ook anderen zien het. De meisjes en de koninginnen prijzen haar. En er klinkt: wie is zij, die straalt als de dageraad, de maan en de zon?"
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 6,
+        "from": 9,
+        "to": 9
+       }
+      }
+     ]
+    },
+    {
+     "title": "Bij de notenbomen",
+     "ref": "Hooglied 6:11-13",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een stem vertelt over een bezoek aan de tuin met notenbomen, om te zien of de wijnstok en de granaatappelboom al bloeien. Uitleggers verschillen van mening wie hier spreekt."
+      },
+      {
+       "k": "text",
+       "text": "Dan roepen stemmen: keer terug, Sulammith, dat we je mogen zien. Het slot van dit stuk is moeilijk, en vertalingen geven het verschillend weer."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zet vers 8 en vers 9 naast elkaar. Het ene gaat over heel veel, het andere over een. Wat doet dat met het compliment?",
+   "passages": [
+    {
+     "chapter": 6,
+     "from": 1,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hooglied_6_enige",
+   "kind": "Denkvraag",
+   "q": "Wat zegt de man met het noemen van al die koninginnen en meisjes?",
+   "options": [
+    "Hij kan moeilijk tussen hen kiezen",
+    "Hij wil zelf ook veel vrouwen hebben",
+    "Naast haar tellen alle anderen voor hem niet"
+   ],
+   "answer": 2,
+   "exp": "Tegenover de grote groep zet hij die ene (6:8-9). Dat is taal van trouw.",
+   "passage": {
+    "chapter": 6,
+    "from": 8,
+    "to": 9
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hooglied_6_samen",
+   "kind": "Waar of onwaar",
+   "q": "Na het gemis twijfelt de vrouw of hij nog van haar is.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Ze zegt met zekerheid dat zij van hem is en hij van haar (6:3).",
+   "passage": {
+    "chapter": 6,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hooglied_6_anderen",
+   "kind": "Meerkeuze",
+   "q": "Hoe reageren de andere vrouwen als zij haar zien?",
+   "options": [
+    "Ze prijzen haar",
+    "Ze lachen haar uit",
+    "Ze lopen haar voorbij"
+   ],
+   "answer": 0,
+   "exp": "De meisjes, koninginnen en bijvrouwen spreken lovend over haar (6:9).",
+   "passage": {
+    "chapter": 6,
+    "from": 9,
+    "to": 9
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-hooglied_6_koppel",
+   "pairs": [
+    [
+     "Haar haar",
+     "een kudde geiten"
+    ],
+    [
+     "Haar tanden",
+     "schapen die uit het water komen"
+    ],
+    [
+     "De tuin",
+     "waar de man te vinden is"
+    ]
+   ],
+   "exp": "De tuin hoort bij haar antwoord (vers 2), de geiten en de schapen bij zijn lof (5-6).",
+   "passage": {
+    "chapter": 6,
+    "from": 2,
+    "to": 6
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een refrein dat verschuift",
+   "body": "In hoofdstuk 2 zei de vrouw eerst dat hij van haar is, en dan dat zij van hem is. Hier draait ze het om. Sommige lezers zien daarin groei: ze denkt nu eerst aan wat zij hem geeft.",
+   "passages": [
+    {
+     "book": "Hooglied",
+     "chapter": 2,
+     "from": 16,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Na de nacht van gemis klinkt opnieuw waardering. Wat helpt jou om na afstand weer dichter bij iemand te komen?"
+  }
+ ]
+}
