@@ -1,0 +1,325 @@
+{
+ "title": "Terug naar het begin van Salomo",
+ "chapter": 1,
+ "book": "2 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Koningen, opnieuw verteld",
+   "body": "2 Kronieken vertelt veel dat je ook in 1 en 2 Koningen vindt. Toch is het geen herhaling: de schrijver kijkt vooral naar de tempel en naar de koningen van Juda.",
+   "facts": [
+    {
+     "icon": "pen",
+     "label": "Schrijver",
+     "value": "Onbekend. Dezelfde hand als 1 Kronieken."
+    },
+    {
+     "icon": "people",
+     "label": "Eerste lezers",
+     "value": "Waarschijnlijk mensen van Juda na de ballingschap."
+    },
+    {
+     "icon": "calendar",
+     "label": "Tijd",
+     "value": "Waarschijnlijk de 4e eeuw voor Christus."
+    },
+    {
+     "icon": "heart",
+     "label": "Grote lijn",
+     "value": "God zoeken en tot Hem terugkeren."
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "De weg door het boek",
+   "body": "Het boek heeft vier delen. Je begint bij Salomo, de zoon van David.",
+   "current": 0,
+   "parts": [
+    {
+     "icon": "crown",
+     "title": "Salomo",
+     "range": "1-9",
+     "desc": "Wijsheid, de bouw van de tempel en de koningin van Scheba."
+    },
+    {
+     "icon": "road",
+     "title": "De eerste koningen",
+     "range": "10-20",
+     "desc": "Het rijk scheurt. Koningen als Asa en Josafat."
+    },
+    {
+     "icon": "warning",
+     "title": "Verval",
+     "range": "21-28",
+     "desc": "Het gaat bergafwaarts met het huis van David."
+    },
+    {
+     "icon": "house",
+     "title": "Tot de ballingschap",
+     "range": "29-36",
+     "desc": "Hizkia, Manasse, Josia en de val van Jeruzalem."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-2-kronieken_1_context",
+   "kind": "Meerkeuze",
+   "q": "Waar let de schrijver van Kronieken vooral op?",
+   "options": [
+    "De tempel en de koningen van Juda",
+    "De oorlogen van het noordelijke rijk",
+    "Het leven van de profeet Elia"
+   ],
+   "answer": 0,
+   "exp": "Het noordrijk komt alleen in beeld waar het Juda raakt. De lijn loopt via Jeruzalem.",
+   "passage": {
+    "chapter": 1,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 2 Kronieken 1",
+   "scenes": [
+    {
+     "title": "God is met hem",
+     "ref": "2 Kronieken 1:1-6",
+     "icon": "crown",
+     "place": "Gibeon",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Kronieken slaat de strijd om de troon over. Het begint meteen met een stevig koningschap: de HEER is met Salomo en maakt hem groot."
+      },
+      {
+       "k": "text",
+       "text": "Salomo gaat niet alleen. Met de leiders en de hele gemeente trekt hij naar de hoogte van Gibeon. Daar staat de tent van ontmoeting die Mozes in de woestijn maakte."
+      },
+      {
+       "k": "text",
+       "text": "Daar staat ook het oude koperen altaar van Bezaleël, de vakman uit de tijd van Mozes. De ark is ergens anders: David heeft die naar Jeruzalem gebracht."
+      }
+     ]
+    },
+    {
+     "title": "Een vraag in de nacht",
+     "ref": "2 Kronieken 1:7-12",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Die nacht verschijnt God aan Salomo en zegt dat hij mag vragen wat hij wil."
+      },
+      {
+       "k": "text",
+       "text": "Salomo begint bij zijn vader. God was heel goed voor David. Nu vraagt Salomo of God waarmaakt wat Hij aan David beloofd heeft."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 10,
+        "to": 10
+       }
+      },
+      {
+       "k": "text",
+       "text": "God geeft de wijsheid. En omdat Salomo niet om rijkdom of eer vroeg, krijgt hij die er ook bij."
+      },
+      {
+       "k": "ask",
+       "q": "Op welke belofte beroept Salomo zich?",
+       "options": [
+        "Een belofte aan Mozes over het land",
+        "Een belofte aan Abraham over een zoon",
+        "Een belofte aan zijn vader David"
+       ],
+       "answer": 2,
+       "reply": "Hij bouwt op wat God tegen David zei. Zijn koningschap begint niet bij hemzelf."
+      }
+     ]
+    },
+    {
+     "title": "Rijk en machtig",
+     "ref": "2 Kronieken 1:13-17",
+     "icon": "grain",
+     "place": "Jeruzalem",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Salomo gaat terug naar Jeruzalem en regeert. Hij krijgt wagens en ruiters, en zilver en goud zijn er in overvloed."
+      },
+      {
+       "k": "text",
+       "text": "Zijn kooplieden halen paarden uit Egypte en verkopen ze door aan andere koningen."
+      },
+      {
+       "k": "ask",
+       "q": "Waar herinnert de overvloed aan?",
+       "options": [
+        "Aan een oorlog die hij tegen Gibeon won",
+        "Aan wat God hem in de nacht beloofde",
+        "Aan een erfenis die de farao hem naliet"
+       ],
+       "answer": 1,
+       "reply": "God zei dat Hij ook rijkdom zou geven. Daarna lees je over overvloed."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "Twee heilige plekken",
+   "focus": [
+    "Gibeon",
+    "Jeruzalem"
+   ],
+   "notes": {
+    "Gibeon": "Hier staat de tent van Mozes met het koperen altaar (1:3-5).",
+    "Jeruzalem": "Hier staat de ark in een tent die David spande (1:4)."
+   },
+   "tasks": [
+    {
+     "q": "Waar offert Salomo?",
+     "place": "Gibeon",
+     "exp": "Hij gaat naar de hoogte van Gibeon, bij de tent van ontmoeting (1:3-6)."
+    },
+    {
+     "q": "Waar heeft David de ark gebracht?",
+     "place": "Jeruzalem",
+     "exp": "David maakte daar een plaats en een tent voor de ark (1:4)."
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk met wie Salomo naar Gibeon gaat. Is dit het offer van een man alleen, of van een heel volk?",
+   "passages": [
+    {
+     "chapter": 1,
+     "from": 1,
+     "to": 6
+    },
+    {
+     "chapter": 1,
+     "from": 7,
+     "to": 12
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_1_ark",
+   "kind": "Meerkeuze",
+   "q": "Waarom is het bijzonder dat ark en tent op dit moment niet bij elkaar zijn?",
+   "options": [
+    "De tent is bij een brand verloren gegaan",
+    "Het volk mag de ark niet meer zien",
+    "Er is nog geen vast huis dat ze samenbrengt"
+   ],
+   "answer": 2,
+   "exp": "De tent staat in Gibeon, de ark in Jeruzalem. De tempel moet nog komen.",
+   "passage": {
+    "chapter": 1,
+    "from": 3,
+    "to": 5
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_1_waar",
+   "kind": "Waar of onwaar",
+   "q": "Salomo trekt zonder de leiders van het volk naar Gibeon.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij spreekt tot heel Israël en gaat met de hele gemeente.",
+   "passage": {
+    "chapter": 1,
+    "from": 2,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_1_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom noemt de schrijver de tent van Mozes en het altaar van Bezaleël?",
+   "options": [
+    "Om te laten zien dat Salomo aansluit bij de dienst van vroeger",
+    "Om te laten zien dat alles oud en versleten was",
+    "Om uit te leggen waarom Gibeon de hoofdstad werd"
+   ],
+   "answer": 0,
+   "exp": "Wat nu begint, staat in de lijn van Mozes. Straks komt dat samen in de tempel.",
+   "passage": {
+    "chapter": 1,
+    "from": 3,
+    "to": 6
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_1_koppel",
+   "pairs": [
+    [
+     "Gibeon",
+     "Daar staat de tent van Mozes"
+    ],
+    [
+     "Jeruzalem",
+     "Daar is de ark"
+    ],
+    [
+     "Egypte",
+     "Daar komen de paarden vandaan"
+    ]
+   ],
+   "exp": "Drie plaatsen uit dit hoofdstuk, elk met een eigen rol.",
+   "passage": {
+    "chapter": 1,
+    "from": 3,
+    "to": 16
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Wat Kronieken weglaat",
+   "body": "1 Koningen 3 vertelt na de droom over twee vrouwen en een kind. Kronieken laat dat weg en gaat verder met de rijkdom en daarna met de tempel. Voor deze schrijver is de tempelbouw het grote werk van Salomo.",
+   "passages": [
+    {
+     "book": "1 Koningen",
+     "chapter": 3,
+     "from": 16,
+     "to": 28
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Salomo begint zijn regering door samen met het volk God te zoeken. Hoe begin jij iets dat groot voor je voelt?"
+  }
+ ]
+}

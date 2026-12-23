@@ -1,0 +1,284 @@
+{
+ "title": "Vuur uit de hemel",
+ "chapter": 7,
+ "book": "2 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "God antwoordt",
+   "body": "Salomo is klaar met bidden. Nu komt het antwoord, eerst zichtbaar voor iedereen en later in de nacht in woorden. Een van die zinnen geldt als de sleutel van het hele boek.",
+   "facts": [
+    {
+     "icon": "star",
+     "label": "Vuur",
+     "value": "Een teken dat God het offer aanneemt."
+    },
+    {
+     "icon": "heart",
+     "label": "Zich verootmoedigen",
+     "value": "Klein worden voor God en toegeven dat je Hem nodig hebt."
+    },
+    {
+     "icon": "road",
+     "label": "Zich bekeren",
+     "value": "Omkeren van een verkeerde weg."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-2-kronieken_7_context",
+   "kind": "Meerkeuze",
+   "q": "Wat deed Salomo vlak voor dit hoofdstuk?",
+   "options": [
+    "Hij begon met de bouw",
+    "Hij bad voor de tempel en het volk",
+    "Hij ontving de koningin van Scheba"
+   ],
+   "answer": 1,
+   "exp": "Het vuur komt meteen als hij klaar is met bidden.",
+   "passage": {
+    "chapter": 7,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 2 Kronieken 7",
+   "scenes": [
+    {
+     "title": "Het volk buigt",
+     "ref": "2 Kronieken 7:1-3",
+     "icon": "pray",
+     "place": "Jeruzalem",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Als Salomo uitgebeden is, komt er vuur uit de hemel en verteert de offers. De heerlijkheid van de HEER vult het huis."
+      },
+      {
+       "k": "text",
+       "text": "Het hele volk ziet het. Zij buigen met hun gezicht naar de grond en prijzen God om zijn goedheid en trouw."
+      }
+     ]
+    },
+    {
+     "title": "Feest",
+     "ref": "2 Kronieken 7:4-11",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Koning en volk wijden het huis in met heel veel offers. Levieten spelen op de instrumenten die David had laten maken en priesters blazen op trompetten."
+      },
+      {
+       "k": "text",
+       "text": "Na het feest gaan de mensen blij naar huis, om al het goede dat de HEER gedaan heeft."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe gaan de mensen na het feest naar huis?",
+       "options": [
+        "Bang voor het vuur uit de hemel",
+        "Boos over de vele offers",
+        "Blij om wat de HEER gedaan heeft"
+       ],
+       "answer": 2,
+       "reply": "Het feest eindigt in vreugde over Gods goedheid."
+      }
+     ]
+    },
+    {
+     "title": "De belofte in de nacht",
+     "ref": "2 Kronieken 7:12-16",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Later verschijnt de HEER aan Salomo. Hij heeft het gebed gehoord en deze plaats gekozen om er te offeren."
+      },
+      {
+       "k": "text",
+       "text": "Er kunnen zware tijden komen: geen regen, sprinkhanen of ziekte. Dan is er een weg terug."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 7,
+        "from": 14,
+        "to": 14
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat belooft God als zijn volk klein wordt, bidt en omkeert?",
+       "options": [
+        "Dat er nooit meer droogte zal komen",
+        "Dat Hij hoort, vergeeft en het land geneest",
+        "Dat Salomo nog rijker zal worden"
+       ],
+       "answer": 1,
+       "reply": "De moeite wordt niet uitgesloten, maar er is herstel mogelijk."
+      }
+     ]
+    },
+    {
+     "title": "De waarschuwing",
+     "ref": "2 Kronieken 7:17-22",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Aan Salomo belooft God een blijvende troon als hij Gods geboden volgt."
+      },
+      {
+       "k": "text",
+       "text": "Maar als het volk God verlaat en andere goden dient, zal Hij hen uit het land halen en het huis wegdoen. Voorbijgangers zullen dan vragen waarom."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-2-kronieken_7_volgorde",
+   "q": "Wat gebeurt er achter elkaar?",
+   "items": [
+    "Vuur verteert de offers",
+    "Het volk viert feest",
+    "De mensen gaan naar huis",
+    "God verschijnt aan Salomo"
+   ],
+   "exp": "Eerst het zichtbare antwoord en het feest, daarna de woorden in de nacht.",
+   "passage": {
+    "chapter": 7,
+    "from": 1,
+    "to": 12
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek in Gods woorden wat mensen doen en wat God daarop doet. Zet ze in gedachten naast elkaar.",
+   "passages": [
+    {
+     "chapter": 7,
+     "from": 12,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_7_buig",
+   "kind": "Meerkeuze",
+   "q": "Hoe reageert het volk als het vuur neerdaalt?",
+   "options": [
+    "Het vlucht weg uit angst",
+    "Het buigt neer en prijst de HEER",
+    "Het vraagt Salomo om uitleg"
+   ],
+   "answer": 1,
+   "exp": "Zij aanbidden en danken God dat Hij goed is.",
+   "passage": {
+    "chapter": 7,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_7_omkeer",
+   "kind": "Denkvraag",
+   "q": "Waarom past de belofte over omkeren zo goed bij Kronieken?",
+   "options": [
+    "Het boek laat vaak zien dat een koning of volk mag terugkeren",
+    "Het boek wil vooral de rijkdom van Juda tellen",
+    "Het boek gaat alleen over het noordelijke rijk"
+   ],
+   "answer": 0,
+   "exp": "Verderop zie je dat bij koningen als Hizkia, Josia en zelfs Manasse.",
+   "passage": {
+    "chapter": 7,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_7_waar",
+   "kind": "Waar of onwaar",
+   "q": "God zegt dat de tempel blijft staan, wat het volk ook doet.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Bij ontrouw zal Hij het huis wegdoen.",
+   "passage": {
+    "chapter": 7,
+    "from": 19,
+    "to": 20
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_7_koppel",
+   "pairs": [
+    [
+     "Vuur uit de hemel",
+     "Het offer wordt verteerd"
+    ],
+    [
+     "Omkeren",
+     "Vergeving en genezing"
+    ],
+    [
+     "Andere goden dienen",
+     "Weg uit het land"
+    ]
+   ],
+   "exp": "Daden en gevolgen uit dit hoofdstuk.",
+   "passage": {
+    "chapter": 7,
+    "from": 1,
+    "to": 20
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "De sleutel van het boek",
+   "body": "Vers 14 noemt vier dingen: klein worden voor God, bidden, Hem zoeken en omkeren. Die lijn komt telkens terug in 2 Kronieken. Voor mensen na de ballingschap was dit hoopvol: het oordeel is niet het laatste woord. Het boek eindigt met de oproep om terug te gaan.",
+   "passages": [
+    {
+     "book": "2 Kronieken",
+     "chapter": 36,
+     "from": 22,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Van de vier woorden in vers 14 - klein worden, bidden, zoeken, omkeren - welk vind jij het moeilijkst? Waarom?"
+  }
+ ]
+}

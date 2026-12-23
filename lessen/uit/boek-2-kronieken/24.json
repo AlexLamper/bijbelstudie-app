@@ -1,0 +1,285 @@
+{
+ "title": "Joas vergeet de weldaad",
+ "chapter": 24,
+ "book": "2 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een koning met een leraar",
+   "body": "Joas wordt als kind koning. Zolang de priester Jojada leeft, doet hij wat goed is. Kronieken laat zien wat er daarna gebeurt.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Joas",
+     "value": "Koning van Juda"
+    },
+    {
+     "icon": "people",
+     "label": "Jojada",
+     "value": "De priester die Joas als kind beschermde"
+    },
+    {
+     "icon": "house",
+     "label": "Tempel",
+     "value": "Het huis van de HEER, dat hersteld moet worden"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-2-kronieken_24_context",
+   "kind": "Meerkeuze",
+   "q": "Wat had Jojada voor Joas gedaan toen die klein was?",
+   "options": [
+    "Hem naar Egypte gestuurd",
+    "Hem in een leger laten dienen",
+    "Hem beschermd voor gevaar"
+   ],
+   "answer": 2,
+   "exp": "Jojada en zijn vrouw redden en verzorgden het kind.",
+   "passage": {
+    "chapter": 22,
+    "from": 11,
+    "to": 12
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 2 Kronieken 24",
+   "scenes": [
+    {
+     "title": "Het huis wordt hersteld",
+     "ref": "2 Kronieken 24:1-14",
+     "icon": "house",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Joas wil de tempel vernieuwen. De zonen van Athalia hadden schade aangericht en heilige dingen voor de Baäls gebruikt."
+      },
+      {
+       "k": "text",
+       "text": "De Levieten haasten zich niet. Dan komt er een kist bij de poort. Leiders en volk geven met vreugde, en vaklieden herstellen het huis."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe geven de leiders en het volk?",
+       "options": [
+        "Met tegenzin",
+        "Alleen onder dwang",
+        "Met blijdschap"
+       ],
+       "answer": 2,
+       "reply": "De tekst zegt dat zij zich verblijden en geven."
+      }
+     ]
+    },
+    {
+     "title": "Na Jojada",
+     "ref": "2 Kronieken 24:15-19",
+     "icon": "warning",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jojada sterft, heel oud. Hij krijgt een graf bij de koningen, omdat hij veel goeds deed."
+      },
+      {
+       "k": "text",
+       "text": "Dan buigen de leiders van Juda voor de koning, en hij luistert naar hen. Zij verlaten het huis van de HEER en dienen afgoden."
+      },
+      {
+       "k": "text",
+       "text": "God stuurt profeten om hen terug te brengen. Maar zij luisteren niet."
+      }
+     ]
+    },
+    {
+     "title": "Zacharia",
+     "ref": "2 Kronieken 24:20-22",
+     "icon": "heart",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Gods Geest komt op Zacharia, de zoon van Jojada. Hij vraagt waarom ze Gods geboden overtreden. Wie de HEER verlaat, gaat het niet goed."
+      },
+      {
+       "k": "text",
+       "text": "Op bevel van de koning wordt hij met stenen gedood, in de voorhof van de tempel. Joas denkt niet aan wat Jojada voor hem deed."
+      },
+      {
+       "k": "ask",
+       "q": "Wie is Zacharia?",
+       "options": [
+        "Een broer van koning Joas",
+        "De zoon van de priester Jojada",
+        "Een bevelhebber uit Syrië"
+       ],
+       "answer": 1,
+       "reply": "Joas doodt de zoon van de man aan wie hij veel te danken had."
+      }
+     ]
+    },
+    {
+     "title": "Het einde van Joas",
+     "ref": "2 Kronieken 24:23-27",
+     "icon": "road",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een klein Syrisch leger verslaat het grote leger van Juda. De schrijver zegt dat dit komt doordat Juda de HEER heeft verlaten."
+      },
+      {
+       "k": "text",
+       "text": "Joas blijft ziek achter. Dienaren doden hem om wat hij de zoon van Jojada aandeed. Hij krijgt geen koningsgraf. Amazia volgt hem op."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-2-kronieken_24_volgorde",
+   "q": "Zet het leven van Joas in de goede volgorde.",
+   "items": [
+    "De tempel wordt hersteld",
+    "Jojada sterft",
+    "Zacharia waarschuwt",
+    "Syrië verslaat Juda"
+   ],
+   "exp": "Na een goed begin komt de afval, de waarschuwing en de nederlaag.",
+   "passage": {
+    "chapter": 24,
+    "from": 4,
+    "to": 24
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Wat zegt Zacharia, en wat doen de mensen die hem horen?",
+   "passages": [
+    {
+     "chapter": 24,
+     "from": 17,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_24_profeten",
+   "kind": "Meerkeuze",
+   "q": "Waarom stuurt God profeten naar Juda?",
+   "options": [
+    "Om de tempel te laten afbreken",
+    "Om het volk bij Hem terug te brengen",
+    "Om Joas van een aanval te vertellen"
+   ],
+   "answer": 1,
+   "exp": "Ook na de afval zoekt God zijn volk nog op.",
+   "passage": {
+    "chapter": 24,
+    "from": 19,
+    "to": 19
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_24_graf",
+   "kind": "Denkvraag",
+   "q": "Wat vertellen de twee begrafenissen van Jojada en Joas?",
+   "options": [
+    "Een priester ligt bij de koningen, de koning juist niet",
+    "Beide krijgen dezelfde eer in de koningsgraven",
+    "Geen van beide wordt in Jeruzalem begraven"
+   ],
+   "answer": 0,
+   "exp": "De schrijver zet ze tegenover elkaar: hun daden tellen.",
+   "passage": {
+    "chapter": 24,
+    "from": 15,
+    "to": 25
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_24_leger",
+   "kind": "Meerkeuze",
+   "q": "Waarom kan een klein Syrisch leger Juda verslaan?",
+   "options": [
+    "Juda heeft bijna geen soldaten",
+    "Joas is op reis in een ver land",
+    "Juda heeft de HEER verlaten"
+   ],
+   "answer": 2,
+   "exp": "Syrië komt juist met weinig mannen. De schrijver wijst op Juda's ontrouw.",
+   "passage": {
+    "chapter": 24,
+    "from": 24,
+    "to": 24
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_24_koppel",
+   "pairs": [
+    [
+     "Jojada",
+     "Oude priester die goed deed"
+    ],
+    [
+     "Zacharia",
+     "Waarschuwt en wordt gedood"
+    ],
+    [
+     "Amazia",
+     "Volgt Joas op"
+    ]
+   ],
+   "exp": "Drie mensen rond Joas.",
+   "passage": {
+    "chapter": 24,
+    "from": 15,
+    "to": 27
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Jezus noemt Zacharia",
+   "body": "Jezus spreekt over het bloed van de profeten, van Abel tot Zacharia, die bij de tempel is gedood. Veel uitleggers denken dat Hij deze Zacharia bedoelt.",
+   "passages": [
+    {
+     "book": "Lukas",
+     "chapter": 11,
+     "from": 51,
+     "to": 51
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Joas vergat wat iemand voor hem had gedaan. Aan wie heb jij veel te danken?"
+  }
+ ]
+}

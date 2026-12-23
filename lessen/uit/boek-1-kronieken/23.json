@@ -1,0 +1,274 @@
+{
+ "title": "Nieuw werk voor de Levieten",
+ "chapter": 23,
+ "book": "1 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Van tent naar vast huis",
+   "body": "David is oud en maakt Salomo koning. Hij regelt ook wie straks bij het huis van God werkt. Dat doen de Levieten: de stam die helpt bij de eredienst, het dienen van God.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Levieten",
+     "value": "De nakomelingen van Levi, met taken rond het heiligdom"
+    },
+    {
+     "icon": "house",
+     "label": "Tabernakel",
+     "value": "De tent van God die eerder werd meegedragen"
+    },
+    {
+     "icon": "scroll",
+     "label": "Waarom die namen",
+     "value": "De families laten zien wie bij de dienst hoort"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-kronieken_23_context",
+   "kind": "Meerkeuze",
+   "q": "Wat regelt David in dit hoofdstuk?",
+   "options": [
+    "Wie er na zijn dood oorlog moet voeren",
+    "Hoe de Levieten hun werk verdelen",
+    "Waar de stammen mogen wonen"
+   ],
+   "answer": 1,
+   "exp": "David verdeelt de Levieten in groepen, voor het werk bij het huis van God.",
+   "passage": {
+    "chapter": 23,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door 1 Kronieken 23",
+   "scenes": [
+    {
+     "title": "Ieder een taak",
+     "ref": "1 Kronieken 23:1-6",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David roept de leiders, de priesters en de Levieten bij elkaar. De Levieten worden geteld. Het zijn er heel veel."
+      },
+      {
+       "k": "text",
+       "text": "Niet iedereen doet hetzelfde. Er zijn mensen die het werk aan het huis leiden, ambtenaren en rechters, poortwachters en zangers."
+      },
+      {
+       "k": "ask",
+       "q": "Wat blijkt uit deze verdeling?",
+       "options": [
+        "Alle Levieten brengen offers",
+        "Alleen zingen telt als echt dienen",
+        "Bij de dienst hoort heel verschillend werk"
+       ],
+       "answer": 2,
+       "reply": "Besturen, rechtspreken, bewaken en zingen staan naast elkaar."
+      }
+     ]
+    },
+    {
+     "title": "Aaron en Mozes",
+     "ref": "1 Kronieken 23:12-17",
+     "icon": "family",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "In de familielijst staan twee bekende broers: Aaron en Mozes."
+      },
+      {
+       "k": "text",
+       "text": "Aaron en zijn zonen zijn apart gezet. Zij zorgen voor de allerheiligste dingen, branden reukwerk, dienen God en zegenen in zijn naam."
+      },
+      {
+       "k": "text",
+       "text": "De zonen van Mozes tellen gewoon mee met de stam Levi. Zij krijgen niet de taak van de priesters."
+      }
+     ]
+    },
+    {
+     "title": "Niet meer dragen",
+     "ref": "1 Kronieken 23:25-28",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David zegt dat de HEER zijn volk rust heeft gegeven en in Jeruzalem zal wonen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 23,
+        "from": 26,
+        "to": 26
+       }
+      },
+      {
+       "k": "text",
+       "text": "Vroeger moesten de Levieten de tent en de spullen verplaatsen. Nu komt er een vaste plek. Daarom krijgen ze ander werk: ze helpen de zonen van Aaron."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom hoeven de Levieten de tent niet meer te dragen?",
+       "options": [
+        "Omdat God op een vaste plek gaat wonen",
+        "Omdat de tent in een oorlog verloren is",
+        "Omdat de priesters dat voortaan doen"
+       ],
+       "answer": 0,
+       "reply": "Met de rust en het vaste huis verandert hun taak."
+      }
+     ]
+    },
+    {
+     "title": "Elke ochtend en avond",
+     "ref": "1 Kronieken 23:28-32",
+     "icon": "calendar",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het nieuwe werk is praktisch. De Levieten zorgen voor de voorhoven en de kamers, en maken heilige dingen schoon."
+      },
+      {
+       "k": "text",
+       "text": "Zij helpen met het brood en het meel voor de offers, en letten op maten en hoeveelheden."
+      },
+      {
+       "k": "text",
+       "text": "Ook staan ze elke ochtend en elke avond klaar om de HEER te loven en te prijzen. En ze helpen bij de offers op rustdagen en feesten."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op de werkwoorden in dit stuk. Welk werk is zichtbaar voor iedereen, en welk werk gebeurt achter de schermen?",
+   "passages": [
+    {
+     "chapter": 23,
+     "from": 24,
+     "to": 32
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_23_begrip1",
+   "kind": "Meerkeuze",
+   "q": "Wat is de taak van Aaron en zijn zonen?",
+   "options": [
+    "De spullen van de tent verplaatsen",
+    "De allerheiligste dingen verzorgen en zegenen",
+    "Als rechters het land besturen"
+   ],
+   "answer": 1,
+   "exp": "Zij zijn apart gezet om God te dienen en in zijn naam te zegenen.",
+   "passage": {
+    "chapter": 23,
+    "from": 13,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_23_begrip2",
+   "kind": "Waar of onwaar",
+   "q": "Tot het werk van de Levieten hoort ook schoonmaken.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "De reiniging van de heilige dingen wordt uitdrukkelijk genoemd.",
+   "passage": {
+    "chapter": 23,
+    "from": 28,
+    "to": 28
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_23_koppel",
+   "pairs": [
+    [
+     "Aaron",
+     "Zegenen in Gods naam"
+    ],
+    [
+     "De zonen van Mozes",
+     "Meegeteld bij de stam Levi"
+    ],
+    [
+     "David",
+     "Verdeelt de Levieten in groepen"
+    ]
+   ],
+   "exp": "Aaron en Mozes zijn broers, maar hun nakomelingen krijgen niet dezelfde taak.",
+   "passage": {
+    "chapter": 23,
+    "from": 6,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_23_begrip3",
+   "kind": "Denkvraag",
+   "q": "Wat laat dit hoofdstuk zien over dienen?",
+   "options": [
+    "Als de situatie verandert, kan de taak ook veranderen",
+    "Een taak die je ooit kreeg, blijft altijd hetzelfde",
+    "Praktisch werk hoort niet bij de eredienst"
+   ],
+   "answer": 0,
+   "exp": "Het dragen stopt, maar de Levieten blijven nodig, met nieuw werk.",
+   "passage": {
+    "chapter": 23,
+    "from": 25,
+    "to": 28
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een zegen als taak",
+   "body": "Zegenen hoort hier bij het werk van de priesters. In het boek Numeri staat welke woorden Aaron en zijn zonen daarbij moesten spreken.",
+   "passages": [
+    {
+     "chapter": 6,
+     "from": 22,
+     "to": 27,
+     "book": "Numeri"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Sommige taken zie je pas als niemand ze doet. Welk werk achter de schermen waardeer jij?"
+  }
+ ]
+}

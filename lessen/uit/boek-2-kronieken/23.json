@@ -1,0 +1,271 @@
+{
+ "title": "Het volk kroont Joas",
+ "chapter": 23,
+ "book": "2 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het zevende jaar",
+   "body": "Athalia regeert al zes jaar. In de tempel groeit Joas in het geheim op. Kronieken laat zien dat niet alleen soldaten, maar ook Levieten en het hele volk meedoen.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Levieten",
+     "value": "Mannen die in de tempel dienen"
+    },
+    {
+     "icon": "crown",
+     "label": "Joas",
+     "value": "Zoon van koning Ahazia"
+    },
+    {
+     "icon": "house",
+     "label": "Poortiers",
+     "value": "Wachters bij de deuren van de tempel"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-2-kronieken_23_context",
+   "kind": "Meerkeuze",
+   "q": "Wie zijn de Levieten?",
+   "options": [
+    "Soldaten die uit Israël gehuurd zijn",
+    "Mannen die in de tempel dienen",
+    "Raadgevers van koningin Athalia"
+   ],
+   "answer": 1,
+   "exp": "De Levieten krijgen in dit hoofdstuk een grote taak.",
+   "passage": {
+    "chapter": 23,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 2 Kronieken 23",
+   "scenes": [
+    {
+     "title": "Een geheime afspraak",
+     "ref": "2 Kronieken 23:1-10",
+     "icon": "hand",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De priester Jojada sluit een verbond, een plechtige afspraak, met bevelhebbers. Zij halen Levieten en familiehoofden uit heel Juda naar Jeruzalem."
+      },
+      {
+       "k": "text",
+       "text": "Zij zeggen dat de zoon van de koning moet regeren, zoals de HEER over de zonen van David gesproken heeft."
+      },
+      {
+       "k": "text",
+       "text": "Alleen priesters en Levieten die dienst hebben, mogen het tempelhuis in. Gewapende Levieten beschermen de jonge koning."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom hoort Joas koning te zijn?",
+       "options": [
+        "Omdat Athalia hem als opvolger koos",
+        "Omdat God over Davids zonen gesproken heeft",
+        "Omdat hij de sterkste van het leger is"
+       ],
+       "answer": 1,
+       "reply": "Het gaat om de belofte aan het huis van David."
+      }
+     ]
+    },
+    {
+     "title": "Leve de koning",
+     "ref": "2 Kronieken 23:11-15",
+     "icon": "crown",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Joas krijgt de kroon en het getuigenis, volgens veel uitleggers een tekst met Gods regels. Men zalft hem. Het volk is blij, blaast trompetten en zangers leiden de lofzang."
+      },
+      {
+       "k": "text",
+       "text": "Athalia hoort het en roept verraad. Jojada wil niet dat ze in Gods huis gedood wordt. Buiten de tempel wordt ze gedood."
+      }
+     ]
+    },
+    {
+     "title": "Terug naar de HEER",
+     "ref": "2 Kronieken 23:16-21",
+     "icon": "pray",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jojada sluit een verbond: hij, het volk en de koning zullen een volk van de HEER zijn. Het volk breekt het huis van de afgod Baäl af. Zijn priester wordt gedood."
+      },
+      {
+       "k": "text",
+       "text": "Jojada herstelt de dienst in de tempel: offers zoals in de wet van Mozes, met blijdschap en zang zoals David het regelde. Wie onrein is, mag niet binnen."
+      },
+      {
+       "k": "text",
+       "text": "Ten slotte zet men Joas op de troon. Het volk is blij en de stad wordt rustig."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe worden de offers weer gebracht?",
+       "options": [
+        "Met blijdschap en gezang, zoals David het regelde",
+        "In stilte, zoals Athalia had bevolen",
+        "Alleen door de koning zelf, in het paleis"
+       ],
+       "answer": 0,
+       "reply": "Kronieken hecht veel aan de goede en blijde eredienst."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-2-kronieken_23_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde.",
+   "items": [
+    "Jojada verzamelt Levieten",
+    "Joas krijgt de kroon",
+    "Het huis van Baäl gaat neer",
+    "Joas zit op de troon"
+   ],
+   "exp": "Van voorbereiding naar kroning, vernieuwing en rust.",
+   "passage": {
+    "chapter": 23,
+    "from": 1,
+    "to": 21
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op de woorden over David en Mozes. Waar wil Jojada bij aansluiten?",
+   "passages": [
+    {
+     "chapter": 23,
+     "from": 16,
+     "to": 21
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_23_wie",
+   "kind": "Meerkeuze",
+   "q": "Wat valt op aan de mensen die Joas koning maken?",
+   "options": [
+    "Het zijn alleen huurlingen uit een ander land",
+    "Jojada doet alles alleen, in het geheim",
+    "Levieten en het volk doen samen mee"
+   ],
+   "answer": 2,
+   "exp": "Kronieken spreekt van een hele gemeente die meedoet.",
+   "passage": {
+    "chapter": 23,
+    "from": 2,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_23_heilig",
+   "kind": "Denkvraag",
+   "q": "Waarom mag niet iedereen het tempelhuis binnen, ook niet op deze dag?",
+   "options": [
+    "Het huis is heilig, alleen dienaren gaan er in",
+    "Er is te weinig plaats voor al het volk",
+    "Athalia heeft de deuren op slot gedaan"
+   ],
+   "answer": 0,
+   "exp": "Ook bij een redding houdt men zich aan Gods regels voor zijn huis.",
+   "passage": {
+    "chapter": 23,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_23_verbond",
+   "kind": "Meerkeuze",
+   "q": "Wat gebeurt er met de dienst van God na de kroning?",
+   "options": [
+    "Alles blijft zoals onder Athalia",
+    "Jojada herstelt die in de tempel",
+    "De dienst stopt tot Joas groot is"
+   ],
+   "answer": 1,
+   "exp": "Jojada sluit een verbond en herstelt de dienst in de tempel.",
+   "passage": {
+    "chapter": 23,
+    "from": 16,
+    "to": 19
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_23_koppel",
+   "pairs": [
+    [
+     "Poortiers",
+     "Houden onreinen buiten"
+    ],
+    [
+     "Zangers",
+     "Leiden de lofzang"
+    ],
+    [
+     "Athalia",
+     "Roept: verraad"
+    ]
+   ],
+   "exp": "Ieder heeft een eigen rol op deze dag.",
+   "passage": {
+    "chapter": 23,
+    "from": 13,
+    "to": 19
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Meer dan een machtswissel",
+   "body": "Ook Koningen vertelt dit verhaal. Kronieken geeft de Levieten, de zangers en de regels van David veel meer ruimte. De eerste lezers hadden weer een tempel en konden daarvan leren.",
+   "passages": [
+    {
+     "book": "2 Koningen",
+     "chapter": 11,
+     "from": 17,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Hier doen heel veel mensen samen mee, ieder met een taak. Waar draag jij iets bij aan iets groters?"
+  }
+ ]
+}

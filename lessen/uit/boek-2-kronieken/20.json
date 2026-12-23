@@ -1,0 +1,315 @@
+{
+ "title": "Onze ogen zijn op U",
+ "chapter": 20,
+ "book": "2 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een leger van drie kanten",
+   "body": "Josafat is koning van Juda in Jeruzalem. Volken van de overkant van de zee trekken samen tegen hem op. Kronieken vertelt uitgebreid hoe de koning en het volk hierop reageren.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Josafat",
+     "value": "Koning van Juda, zoon van Asa"
+    },
+    {
+     "icon": "warning",
+     "label": "Aanvallers",
+     "value": "Moab, Ammon en mensen uit het gebergte Seïr"
+    },
+    {
+     "icon": "pray",
+     "label": "Vasten",
+     "value": "Een tijd niet eten, om God te zoeken"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-2-kronieken_20_context",
+   "kind": "Meerkeuze",
+   "q": "Wat betekent vasten?",
+   "options": [
+    "Een feest houden na een overwinning",
+    "Een tijd niet eten, om God te zoeken",
+    "Een muur bouwen rond de stad"
+   ],
+   "answer": 1,
+   "exp": "Josafat roept in heel Juda een vasten uit om God te zoeken.",
+   "passage": {
+    "chapter": 20,
+    "from": 3,
+    "to": 4
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 2 Kronieken 20",
+   "scenes": [
+    {
+     "title": "Een koning die bang is",
+     "ref": "2 Kronieken 20:1-13",
+     "icon": "pray",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Boodschappers melden een grote menigte. Die is al bij Engedi. Josafat is bang. Hij gaat de HEER zoeken en het volk komt uit alle steden mee."
+      },
+      {
+       "k": "text",
+       "text": "In de tempel bidt hij. Hij noemt Gods macht en het land dat God aan Abrahams nakomelingen gaf. Hij zegt eerlijk dat zij geen kracht hebben en niet weten wat ze moeten doen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 20,
+        "from": 12,
+        "to": 12
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat zegt Josafat over de kracht van Juda?",
+       "options": [
+        "Ze zijn sterk genoeg om zelf te winnen",
+        "Ze hebben er geen tegen deze menigte",
+        "Ze rekenen op hulp van een ander volk"
+       ],
+       "answer": 1,
+       "reply": "Hij verbergt zijn onmacht niet, en kijkt omhoog naar God."
+      }
+     ]
+    },
+    {
+     "title": "De strijd is van God",
+     "ref": "2 Kronieken 20:14-21",
+     "icon": "people",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ook de kinderen en vrouwen staan daar. Dan komt de Geest van de HEER op Jahaziël, een Leviet. Levieten helpen in de tempel."
+      },
+      {
+       "k": "text",
+       "text": "Zijn boodschap: wees niet bang, want deze strijd is van God. Ga morgen naar hen toe. Jullie hoeven niet te vechten. De HEER is met jullie."
+      },
+      {
+       "k": "text",
+       "text": "Josafat buigt en het volk aanbidt. De volgende morgen roept hij op om op God en zijn profeten te vertrouwen. Voor de soldaten uit gaan zangers die God prijzen."
+      },
+      {
+       "k": "ask",
+       "q": "Wie gaan er voor de gewapende mannen uit?",
+       "options": [
+        "Zangers die God prijzen",
+        "Boodschappers die om vrede vragen",
+        "Ruiters die de vijand zoeken"
+       ],
+       "answer": 0,
+       "reply": "Juda trekt uit met een loflied, nog voor er iets te zien is."
+      }
+     ]
+    },
+    {
+     "title": "Niets meer te vechten",
+     "ref": "2 Kronieken 20:22-30",
+     "icon": "heart",
+     "place": "Dal van Beracha",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Als het zingen begint, brengt de HEER verwarring onder de vijanden. Ze keren zich tegen elkaar. Juda vindt alleen nog doden."
+      },
+      {
+       "k": "text",
+       "text": "Ze nemen veel buit mee. In een dal danken ze God. Dat dal heet sindsdien Beracha, naar dat loven. Daarna gaan ze blij terug naar de tempel en komt er rust."
+      }
+     ]
+    },
+    {
+     "title": "Een verkeerde samenwerking",
+     "ref": "2 Kronieken 20:31-37",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Josafat doet wat goed is, maar de offerplaatsen op de heuvels blijven. Later gaat hij samen met Ahazia, de goddeloze koning van Israël, schepen bouwen."
+      },
+      {
+       "k": "text",
+       "text": "De profeet Eliëzer zegt dat God dit werk zal breken. De schepen vergaan en bereiken hun doel niet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "Van Jeruzalem de woestijn in",
+   "focus": [
+    "Jeruzalem",
+    "Engedi",
+    "Tekoa"
+   ],
+   "notes": {
+    "Jeruzalem": "Hier bidt Josafat in de tempel",
+    "Engedi": "Hier is de vijand al aangekomen",
+    "Tekoa": "Juda trekt de woestijn van Tekoa in"
+   },
+   "tasks": [
+    {
+     "q": "Tik op de plaats waar de vijand al is als Josafat ervan hoort.",
+     "place": "Engedi",
+     "exp": "De boodschappers zeggen dat de menigte bij Engedi is, aan de Zoutzee."
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-2-kronieken_20_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde.",
+   "items": [
+    "Josafat bidt in de tempel",
+    "Jahaziël zegt: wees niet bang",
+    "Zangers gaan voorop",
+    "Juda dankt God in het dal"
+   ],
+   "exp": "Eerst gebed, dan een antwoord, dan lofzang en dank.",
+   "passage": {
+    "chapter": 20,
+    "from": 5,
+    "to": 26
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees het gebed van Josafat. Waar kijkt hij terug, en waar zegt hij wat hij nu nodig heeft?",
+   "passages": [
+    {
+     "chapter": 20,
+     "from": 5,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_20_strijd",
+   "kind": "Meerkeuze",
+   "q": "Wat bedoelt Jahaziël als hij zegt dat de strijd van God is?",
+   "options": [
+    "Juda hoeft de overwinning niet zelf te behalen",
+    "Alleen de priesters mogen nu wapens dragen",
+    "Josafat moet wachten tot de vijand weggaat"
+   ],
+   "answer": 0,
+   "exp": "Juda moet wel uitgaan en staan, maar God doet het werk.",
+   "passage": {
+    "chapter": 20,
+    "from": 15,
+    "to": 17
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_20_schepen",
+   "kind": "Meerkeuze",
+   "q": "Hoe loopt het schepenplan van Josafat en Ahazia af?",
+   "options": [
+    "De schepen keren vol schatten terug",
+    "Ahazia houdt de schepen voor zichzelf",
+    "De schepen vergaan en komen niet aan"
+   ],
+   "answer": 2,
+   "exp": "Zijn schepen vergaan, omdat hij samenging met Ahazia van Israël.",
+   "passage": {
+    "chapter": 20,
+    "from": 35,
+    "to": 37
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_20_denk",
+   "kind": "Denkvraag",
+   "q": "Wat valt op aan de volgorde van lofzang en redding?",
+   "options": [
+    "Juda zingt pas als de buit geteld is",
+    "Juda begint te zingen voor de redding te zien is",
+    "Juda zingt om de vijand te laten schrikken"
+   ],
+   "answer": 1,
+   "exp": "Het vertrouwen komt eerst. Als het zingen begint, grijpt God in.",
+   "passage": {
+    "chapter": 20,
+    "from": 21,
+    "to": 22
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_20_koppel",
+   "pairs": [
+    [
+     "Jahaziël",
+     "Zegt dat de strijd van God is"
+    ],
+    [
+     "Eliëzer",
+     "Waarschuwt over de schepen"
+    ],
+    [
+     "Beracha",
+     "Dal waar Juda God dankt"
+    ]
+   ],
+   "exp": "Twee boodschappers en een dal met een nieuwe naam.",
+   "passage": {
+    "chapter": 20,
+    "from": 14,
+    "to": 37
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een gebed uit de tempel",
+   "body": "Josafat herinnert aan wat bij de tempel beloofd is: wie in nood daar roept, mag hopen dat God hoort. Kronieken geeft die belofte veel gewicht, al eerder in het boek.",
+   "passages": [
+    {
+     "book": "2 Kronieken",
+     "chapter": 7,
+     "from": 14,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Josafat zegt: wij weten niet wat we moeten doen. Is er iets waarbij jij dat ook eerlijk zou zeggen?"
+  }
+ ]
+}

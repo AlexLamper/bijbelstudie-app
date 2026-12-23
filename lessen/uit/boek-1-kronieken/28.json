@@ -1,0 +1,314 @@
+{
+ "title": "Wees sterk en doe het",
+ "chapter": 28,
+ "book": "1 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "David draagt het werk over",
+   "body": "David roept alle leiders in Jeruzalem bij elkaar. In hun bijzijn vertelt hij wie de tempel zal bouwen en geeft hij Salomo het ontwerp.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Publiek",
+     "value": "Leiders van de stammen, het leger en het hof"
+    },
+    {
+     "icon": "house",
+     "label": "Huis van rust",
+     "value": "David wilde een vaste plek voor de ark bouwen"
+    },
+    {
+     "icon": "scroll",
+     "label": "Voorbeeld",
+     "value": "Een ontwerp of plan om na te volgen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-kronieken_28_context",
+   "kind": "Meerkeuze",
+   "q": "Aan wie vertelt David zijn plannen?",
+   "options": [
+    "Alleen in stilte aan Salomo",
+    "Aan de koningen van andere landen",
+    "Aan de leiders van Israël, met Salomo erbij"
+   ],
+   "answer": 2,
+   "exp": "David spreekt voor het oog van de leiders, zodat zij weten wat de opdracht is.",
+   "passage": {
+    "chapter": 28,
+    "from": 1,
+    "to": 8
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door 1 Kronieken 28",
+   "scenes": [
+    {
+     "title": "Een plan dat niet mocht",
+     "ref": "1 Kronieken 28:1-3",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David gaat staan en vertelt dat hij een huis voor de ark wilde bouwen. Hij had al voorbereidingen gedaan."
+      },
+      {
+       "k": "text",
+       "text": "Maar God zei dat hij dat niet moest doen, omdat hij een man van oorlog was en veel bloed had vergoten."
+      }
+     ]
+    },
+    {
+     "title": "God kiest",
+     "ref": "1 Kronieken 28:4-7",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David vertelt dat God koos: eerst de stam Juda, dan de familie van zijn vader, dan David zelf."
+      },
+      {
+       "k": "text",
+       "text": "En van al Davids zonen koos God Salomo. Hij zal het huis bouwen, en God wil voor hem een Vader zijn."
+      },
+      {
+       "k": "text",
+       "text": "God zegt ook dat Hij het koningschap vast zal maken, als Salomo zich aan Gods geboden blijft houden."
+      },
+      {
+       "k": "ask",
+       "q": "Wie heeft Salomo als bouwer gekozen?",
+       "options": [
+        "God zelf",
+        "De leiders van de stammen",
+        "Salomo zelf"
+       ],
+       "answer": 0,
+       "reply": "David benadrukt dat dit niet zijn eigen idee is."
+      }
+     ]
+    },
+    {
+     "title": "Dien Hem met heel je hart",
+     "ref": "1 Kronieken 28:8-10",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David vraagt de leiders om Gods geboden te zoeken. Dan spreekt hij zijn zoon aan."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 28,
+        "from": 9,
+        "to": 9
+       }
+      },
+      {
+       "k": "text",
+       "text": "Salomo moet God kennen en Hem van harte dienen. God kijkt in het hart. Wie Hem zoekt, zal Hem vinden. Wie Hem verlaat, wordt door Hem verstoten."
+      },
+      {
+       "k": "ask",
+       "q": "Waarop let God volgens David?",
+       "options": [
+        "Vooral op de grootte van het gebouw",
+        "Op wat er in het hart en de gedachten leeft",
+        "Op de hoeveelheid goud die iemand bezit"
+       ],
+       "answer": 1,
+       "reply": "David wijst zijn zoon eerst op zijn hart, dan op het bouwen."
+      }
+     ]
+    },
+    {
+     "title": "Het ontwerp",
+     "ref": "1 Kronieken 28:11-19",
+     "icon": "pen",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David geeft Salomo een plan van de zalen, kamers en voorhoven, en van de groepen priesters en Levieten."
+      },
+      {
+       "k": "text",
+       "text": "Hij geeft ook aan hoeveel goud en zilver er voor de voorwerpen nodig is."
+      },
+      {
+       "k": "text",
+       "text": "David zegt dat hij dit alles op schrift kreeg van de hand van de HEER. Het is dus niet alleen zijn eigen smaak."
+      }
+     ]
+    },
+    {
+     "title": "Niet bang zijn",
+     "ref": "1 Kronieken 28:20-21",
+     "icon": "mountain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David moedigt Salomo aan: wees sterk, wees niet bang en ga aan het werk. God zal met je zijn en je niet verlaten."
+      },
+      {
+       "k": "text",
+       "text": "En Salomo staat er niet alleen voor: priesters, Levieten, vakmensen, leiders en het volk zijn er om te helpen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-1-kronieken_28_volgorde",
+   "q": "Zet Davids toespraak in de goede volgorde",
+   "items": [
+    "David vertelt over zijn eigen plan",
+    "God kiest Salomo als bouwer",
+    "Salomo moet God van harte dienen",
+    "David geeft het ontwerp"
+   ],
+   "exp": "Van Davids wens naar Gods keuze, de raad aan Salomo en het plan.",
+   "passage": {
+    "chapter": 28,
+    "from": 2,
+    "to": 19
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk welke redenen David zijn zoon geeft om niet bang te zijn. Zijn het redenen over Salomo zelf of over God?",
+   "passages": [
+    {
+     "chapter": 28,
+     "from": 9,
+     "to": 10
+    },
+    {
+     "chapter": 28,
+     "from": 20,
+     "to": 21
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_28_begrip1",
+   "kind": "Meerkeuze",
+   "q": "Waarom hoeft Salomo niet bang te zijn?",
+   "options": [
+    "God zal met hem zijn en hem niet verlaten",
+    "Het werk is klein en snel klaar",
+    "David zal de bouw zelf blijven leiden"
+   ],
+   "answer": 0,
+   "exp": "De moed die David vraagt, rust op Gods nabijheid.",
+   "passage": {
+    "chapter": 28,
+    "from": 20,
+    "to": 20
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_28_begrip2",
+   "kind": "Waar of onwaar",
+   "q": "Het ontwerp bevat alleen de buitenmuren van de tempel.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Het gaat ook om kamers, voorwerpen en de groepen priesters en Levieten.",
+   "passage": {
+    "chapter": 28,
+    "from": 11,
+    "to": 13
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_28_koppel",
+   "pairs": [
+    [
+     "David",
+     "Geeft het ontwerp door"
+    ],
+    [
+     "Salomo",
+     "Krijgt de opdracht om te bouwen"
+    ],
+    [
+     "De vakmensen",
+     "Helpen bij al het werk"
+    ]
+   ],
+   "exp": "Een groot werk vraagt om een opdracht, een plan en helpers.",
+   "passage": {
+    "chapter": 28,
+    "from": 10,
+    "to": 21
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_28_begrip3",
+   "kind": "Denkvraag",
+   "q": "Waarom geeft David eerst raad over het hart en dan pas het plan?",
+   "options": [
+    "Omdat het plan nog niet af is",
+    "Omdat bouwen voor God vraagt om Hem ook te dienen",
+    "Omdat Salomo niets van bouwen mag weten"
+   ],
+   "answer": 1,
+   "exp": "Een mooi huis is niet genoeg. God verstaat wat er in mensen omgaat.",
+   "passage": {
+    "chapter": 28,
+    "from": 9,
+    "to": 11
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een voorbeeld van God",
+   "body": "Ook bij de tent in de woestijn kreeg Mozes een voorbeeld te zien. God zei dat alles daarnaar gemaakt moest worden, zodat Hij bij zijn volk zou wonen.",
+   "passages": [
+    {
+     "chapter": 25,
+     "from": 8,
+     "to": 9,
+     "book": "Exodus"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wees sterk en doe het, zegt David. Welke taak stel jij uit omdat die te groot lijkt?"
+  }
+ ]
+}

@@ -1,0 +1,297 @@
+{
+ "title": "Alles komt van U",
+ "chapter": 29,
+ "book": "1 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Davids laatste daden",
+   "body": "David vraagt de hele gemeente om mee te geven voor de tempel. Daarna bidt hij, en het boek eindigt met Salomo op de troon en Davids dood.",
+   "facts": [
+    {
+     "icon": "heart",
+     "label": "Vrijwillig",
+     "value": "Uit eigen wil, zonder dwang"
+    },
+    {
+     "icon": "house",
+     "label": "Doel",
+     "value": "Een huis voor God, niet voor een mens"
+    },
+    {
+     "icon": "pen",
+     "label": "Slot",
+     "value": "Het laatste hoofdstuk van 1 Kronieken"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-kronieken_29_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom noemt David het werk zo groot?",
+   "options": [
+    "Het huis is niet voor een mens, maar voor God",
+    "Er is in het hele land geen hout te vinden",
+    "Salomo wil het huis zonder hulp bouwen"
+   ],
+   "answer": 0,
+   "exp": "Salomo is jong, en het gaat om een huis voor God zelf.",
+   "passage": {
+    "chapter": 29,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 1 Kronieken 29",
+   "scenes": [
+    {
+     "title": "Wie wil geven?",
+     "ref": "1 Kronieken 29:1-5",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David zegt dat Salomo nog jong is en het werk groot. Hij heeft veel klaargelegd: goud, zilver, koper, ijzer, hout en stenen."
+      },
+      {
+       "k": "text",
+       "text": "Daarbovenop geeft hij ook van zijn eigen goud en zilver. Dan vraagt hij wie vandaag ook iets aan de HEER wil geven."
+      }
+     ]
+    },
+    {
+     "title": "Blij geven",
+     "ref": "1 Kronieken 29:6-9",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De leiders van families, stammen, leger en hof geven vrijwillig, en het is heel veel."
+      },
+      {
+       "k": "text",
+       "text": "Wie edelstenen heeft, brengt die naar de schatkamer."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 29,
+        "from": 9,
+        "to": 9
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waarom is het volk blij?",
+       "options": [
+        "Omdat de koning hun belasting verlaagt",
+        "Omdat er vrijwillig en van harte gegeven wordt",
+        "Omdat de tempel die dag al klaar is"
+       ],
+       "answer": 1,
+       "reply": "Niet alleen de gave telt, ook de manier van geven. David is er zelf ook blij om."
+      }
+     ]
+    },
+    {
+     "title": "Davids gebed",
+     "ref": "1 Kronieken 29:10-19",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David prijst God waar de hele gemeente bij is. Hij zegt dat grootheid en macht van God zijn, en alles in hemel en aarde."
+      },
+      {
+       "k": "text",
+       "text": "Hij vraagt: wie ben ik en wat is mijn volk, dat wij zo mogen geven? Alles komt van God. Wij geven Hem wat we uit zijn hand kregen."
+      },
+      {
+       "k": "text",
+       "text": "Mensen zijn als gasten en hun dagen als een schaduw. David bidt dat God het hart van het volk op zich gericht houdt, en Salomo een toegewijd hart geeft."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe kijkt David naar wat het volk geeft?",
+       "options": [
+        "Als iets dat God eerst zelf gegeven heeft",
+        "Als een betaling waar God iets voor terug moet doen",
+        "Als bewijs dat het volk machtiger is dan God"
+       ],
+       "answer": 0,
+       "reply": "Daarom is er bij David geen trots, maar dank."
+      }
+     ]
+    },
+    {
+     "title": "Een feest en een nieuwe koning",
+     "ref": "1 Kronieken 29:20-25",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De hele gemeente prijst de HEER en buigt. Er worden offers gebracht, en ze eten en drinken met grote vreugde."
+      },
+      {
+       "k": "text",
+       "text": "Salomo wordt voor de tweede keer koning gemaakt, en Zadok priester. Israël luistert naar Salomo, en de HEER maakt hem groot."
+      }
+     ]
+    },
+    {
+     "title": "Het einde van David",
+     "ref": "1 Kronieken 29:26-30",
+     "icon": "book",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David sterft op hoge leeftijd, na een lang leven met rijkdom en eer. Salomo volgt hem op."
+      },
+      {
+       "k": "text",
+       "text": "De schrijver wijst naar geschriften van Samuël, Nathan en Gad, waarin meer over David staat."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-1-kronieken_29_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "David vraagt om vrijwillige gaven",
+    "De leiders geven met vreugde",
+    "David prijst God in een gebed",
+    "Salomo zit op de troon"
+   ],
+   "exp": "Van de oproep naar het geven, het gebed en de nieuwe koning.",
+   "passage": {
+    "chapter": 29,
+    "from": 5,
+    "to": 23
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees Davids gebed en tel hoe vaak hij zegt dat iets van God is of van Hem komt.",
+   "passages": [
+    {
+     "chapter": 29,
+     "from": 10,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_29_begrip1",
+   "kind": "Meerkeuze",
+   "q": "Wat vraagt David in zijn gebed voor Salomo?",
+   "options": [
+    "Een groot leger om vijanden te verslaan",
+    "Een toegewijd hart om Gods geboden te houden",
+    "Een lang leven zonder enige zorg"
+   ],
+   "answer": 1,
+   "exp": "David vraagt dat Salomo doet wat God wil en het huis bouwt.",
+   "passage": {
+    "chapter": 29,
+    "from": 19,
+    "to": 19
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_29_begrip2",
+   "kind": "Waar of onwaar",
+   "q": "Alleen David geeft iets voor de bouw van de tempel.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Ook de leiders van families, stammen, leger en hof geven.",
+   "passage": {
+    "chapter": 29,
+    "from": 6,
+    "to": 8
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_29_koppel",
+   "pairs": [
+    [
+     "Davids gebed",
+     "Alles is van God"
+    ],
+    [
+     "Het volk",
+     "Is blij over het geven"
+    ],
+    [
+     "Zadok",
+     "Wordt gezalfd tot priester"
+    ]
+   ],
+   "exp": "Zo sluit 1 Kronieken af: met geven, danken en een nieuw begin.",
+   "passage": {
+    "chapter": 29,
+    "from": 9,
+    "to": 22
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_29_begrip3",
+   "kind": "Denkvraag",
+   "q": "Wat past bij Davids vraag wie hij en zijn volk zijn?",
+   "options": [
+    "Verwondering dat zij God iets mogen geven",
+    "Twijfel of Israël nog wel bestaat",
+    "Spijt dat er zoveel is weggegeven"
+   ],
+   "answer": 0,
+   "exp": "David ziet het geven als iets dat hun is toevertrouwd, niet als eigen prestatie.",
+   "passage": {
+    "chapter": 29,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een boek dat vooruitkijkt",
+   "body": "1 Kronieken eindigt niet alleen met Davids dood. De troon is bezet en het materiaal ligt klaar. Voor lezers na de ballingschap, met een bescheiden tempel, was dit een verhaal over samen en van harte geven."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "David zegt dat alles uit Gods hand komt. Wat heb jij gekregen dat je met anderen kunt delen?"
+  }
+ ]
+}

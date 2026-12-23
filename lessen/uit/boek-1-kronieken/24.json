@@ -1,0 +1,288 @@
+{
+ "title": "Beurten voor de priesters",
+ "chapter": 24,
+ "book": "1 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Wie is wanneer aan de beurt",
+   "body": "De priesters brengen de offers in het huis van God. Er zijn veel priesterfamilies. Dit hoofdstuk verdeelt ze in vierentwintig groepen die om de beurt dienen.",
+   "facts": [
+    {
+     "icon": "family",
+     "label": "Twee lijnen",
+     "value": "De families van Eleazar en Ithamar, zonen van Aaron"
+    },
+    {
+     "icon": "question",
+     "label": "Loten",
+     "value": "Op een toevallige manier kiezen, zodat niemand zelf de volgorde bepaalt"
+    },
+    {
+     "icon": "pen",
+     "label": "Schrijver",
+     "value": "Semaja legt de uitkomst vast"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-kronieken_24_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom worden de priesters in groepen verdeeld?",
+   "options": [
+    "Om om de beurt dienst te doen",
+    "Om samen ten strijde te trekken",
+    "Om elk een eigen tempel te krijgen"
+   ],
+   "answer": 0,
+   "exp": "Elke groep krijgt een eigen plek in de volgorde van de dienst.",
+   "passage": {
+    "chapter": 24,
+    "from": 19,
+    "to": 19
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door 1 Kronieken 24",
+   "scenes": [
+    {
+     "title": "Twee families",
+     "ref": "1 Kronieken 24:1-4",
+     "icon": "family",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Aaron had vier zonen. Nadab en Abihu stierven en hadden geen kinderen. Eleazar en Ithamar bleven priester."
+      },
+      {
+       "k": "text",
+       "text": "David verdeelt hun nakomelingen, samen met Zadok en Abimelech, die uit die twee families komen."
+      },
+      {
+       "k": "text",
+       "text": "De familie van Eleazar heeft meer leiders dan die van Ithamar. Daarom krijgt zij meer groepen: twee keer zoveel."
+      }
+     ]
+    },
+    {
+     "title": "Het lot beslist",
+     "ref": "1 Kronieken 24:5-6",
+     "icon": "scroll",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De volgorde wordt met het lot bepaald. In beide families zijn er mensen die leiding geven bij het heiligdom."
+      },
+      {
+       "k": "text",
+       "text": "Semaja schrijft alles op. Hij doet dat in het bijzijn van de koning, de leiders, de priesters Zadok en Achimelech en de familiehoofden."
+      },
+      {
+       "k": "ask",
+       "q": "Wat past bij deze manier van verdelen?",
+       "options": [
+        "Het gebeurt stil, zonder dat iemand het ziet",
+        "De grootste familie kiest als eerste",
+        "Het gebeurt open, met getuigen en op schrift"
+       ],
+       "answer": 2,
+       "reply": "Zo kan later niemand zeggen dat de volgorde stiekem is veranderd."
+      }
+     ]
+    },
+    {
+     "title": "Naar de regel van Aaron",
+     "ref": "1 Kronieken 24:7-19",
+     "icon": "calendar",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan volgt de lijst van de vierentwintig groepen. De namen geven elke familie een vaste plaats."
+      },
+      {
+       "k": "text",
+       "text": "Zo gaan ze het huis van de HEER binnen om te dienen. Ze volgen de regels die via Aaron zijn doorgegeven, zoals God het had geboden."
+      },
+      {
+       "k": "ask",
+       "q": "Wiens opdracht zit er achter de regels voor de dienst?",
+       "options": [
+        "Die van de oudste familie",
+        "Die van de God van Israël",
+        "Die van de schrijver Semaja"
+       ],
+       "answer": 1,
+       "reply": "De groepen zijn nieuw geregeld, de regels voor de dienst niet."
+      }
+     ]
+    },
+    {
+     "title": "Ook de andere Levieten",
+     "ref": "1 Kronieken 24:20-31",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Daarna noemt het hoofdstuk de overige Levieten, familie voor familie."
+      },
+      {
+       "k": "text",
+       "text": "Ook zij werpen het lot, net als de priesters, voor koning David en de anderen. Een familiehoofd loot daarbij op dezelfde manier als zijn jongste broer."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 24,
+        "from": 31,
+        "to": 31
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-1-kronieken_24_volgorde",
+   "q": "Zet het verloop in de goede volgorde",
+   "items": [
+    "De twee priesterfamilies worden genoemd",
+    "De volgorde wordt met het lot bepaald",
+    "De groepen gaan dienen in Gods huis",
+    "De andere Levieten werpen ook het lot"
+   ],
+   "exp": "Eerst de families, dan het lot en de dienst, en daarna de overige Levieten.",
+   "passage": {
+    "chapter": 24,
+    "from": 1,
+    "to": 31
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op wie er allemaal bij het loten aanwezig zijn. Waarom zou dat zo precies worden verteld?",
+   "passages": [
+    {
+     "chapter": 24,
+     "from": 1,
+     "to": 6
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_24_begrip1",
+   "kind": "Meerkeuze",
+   "q": "Wat is de taak van Semaja?",
+   "options": [
+    "De volgorde van de groepen opschrijven",
+    "De offers op het altaar brengen",
+    "De poorten van het huis bewaken"
+   ],
+   "answer": 0,
+   "exp": "Semaja is schrijver en komt zelf uit de Levieten.",
+   "passage": {
+    "chapter": 24,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_24_begrip2",
+   "kind": "Waar of onwaar",
+   "q": "David kiest zelf welke priestergroep als eerste mag dienen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "De volgorde wordt door het lot bepaald, niet door een keuze van de koning.",
+   "passage": {
+    "chapter": 24,
+    "from": 5,
+    "to": 7
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_24_koppel",
+   "pairs": [
+    [
+     "Eleazar en Ithamar",
+     "Blijven priester"
+    ],
+    [
+     "Semaja",
+     "Schrijft de uitkomst op"
+    ],
+    [
+     "Nadab en Abihu",
+     "Sterven zonder kinderen"
+    ]
+   ],
+   "exp": "Zo begint het hoofdstuk: wie van Aarons zonen de lijn voortzet.",
+   "passage": {
+    "chapter": 24,
+    "from": 1,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_24_begrip3",
+   "kind": "Denkvraag",
+   "q": "Wat leert het slot over oudere en jongere broers bij het loten?",
+   "options": [
+    "De oudste krijgt altijd de eerste beurt",
+    "De jongste hoeft niet mee te doen",
+    "Het familiehoofd loot net als zijn jongste broer"
+   ],
+   "answer": 2,
+   "exp": "Rang of leeftijd geeft bij het lot geen voorrang.",
+   "passage": {
+    "chapter": 24,
+    "from": 31,
+    "to": 31
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Eeuwen later",
+   "body": "Lukas vertelt over de priester Zacharias. Hij hoort bij de groep van Abia, een van de namen uit deze lijst. Ook wordt door het lot bepaald dat hij in de tempel het reukoffer brengt.",
+   "passages": [
+    {
+     "chapter": 1,
+     "from": 5,
+     "to": 9,
+     "book": "Lukas"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Bij het lot hoeft niemand te dringen. Wanneer vind jij het fijn dat een beurt of taak eerlijk verdeeld wordt?"
+  }
+ ]
+}

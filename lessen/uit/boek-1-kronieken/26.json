@@ -1,0 +1,266 @@
+{
+ "title": "Wachters bij de poorten",
+ "chapter": 26,
+ "book": "1 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Bewaken en beheren",
+   "body": "Een groot heiligdom heeft mensen nodig die bij de ingangen staan en op de kostbaarheden passen. Dit hoofdstuk verdeelt die taken onder de Levieten.",
+   "facts": [
+    {
+     "icon": "house",
+     "label": "Poortwachters",
+     "value": "Zij houden de wacht bij de poorten van Gods huis"
+    },
+    {
+     "icon": "search",
+     "label": "Schatten",
+     "value": "Goud en andere gaven die aan God zijn gegeven"
+    },
+    {
+     "icon": "people",
+     "label": "Heilig",
+     "value": "Apart gezet voor God, niet voor eigen gebruik"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-kronieken_26_context",
+   "kind": "Meerkeuze",
+   "q": "Welk soort werk staat in dit hoofdstuk centraal?",
+   "options": [
+    "Het maken van muziek",
+    "Bewaken, beheren en besturen",
+    "Het bouwen van muren en zalen"
+   ],
+   "answer": 1,
+   "exp": "Er zijn poortwachters, beheerders van schatten, ambtenaren en rechters.",
+   "passage": {
+    "chapter": 26,
+    "from": 20,
+    "to": 29
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door 1 Kronieken 26",
+   "scenes": [
+    {
+     "title": "Sterke families",
+     "ref": "1 Kronieken 26:1-11",
+     "icon": "family",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De poortwachters komen uit enkele families. Een daarvan is die van Obed-Edom. Hij heeft veel zonen, en de tekst zegt dat God hem gezegend had."
+      },
+      {
+       "k": "text",
+       "text": "Zijn zonen en kleinzonen worden flinke, sterke mannen genoemd, geschikt voor de dienst."
+      },
+      {
+       "k": "text",
+       "text": "Bij een andere vader, Hosa, krijgt Simri de leiding, al is hij niet de oudste zoon."
+      }
+     ]
+    },
+    {
+     "title": "Elke poort",
+     "ref": "1 Kronieken 26:12-19",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Met het lot wordt bepaald wie bij welke poort komt: oost, noord, zuid en west. Klein en groot doen mee."
+      },
+      {
+       "k": "text",
+       "text": "Zecharja, die bekendstaat als een verstandig raadgever, krijgt de noordkant. Ook de voorraadkamers worden bewaakt."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe wordt bepaald wie bij welke poort staat?",
+       "options": [
+        "Met het lot, voor klein en groot",
+        "Door de sterkste man te kiezen",
+        "Door wie zich het eerst meldt"
+       ],
+       "answer": 0,
+       "reply": "Niemand kiest zelf zijn post."
+      }
+     ]
+    },
+    {
+     "title": "Passen op de gaven",
+     "ref": "1 Kronieken 26:20-28",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Andere Levieten zorgen voor de schatten van Gods huis."
+      },
+      {
+       "k": "text",
+       "text": "Een deel daarvan komt uit oorlogsbuit. David en de legerleiders hebben die aan God gegeven, om zijn huis te onderhouden."
+      },
+      {
+       "k": "text",
+       "text": "Ook eerdere leiders, zoals Samuël en Saul, hadden dingen aan God gewijd. Selomith en zijn familie passen daarop."
+      },
+      {
+       "k": "ask",
+       "q": "Waar zijn de gaven uit de oorlog voor bedoeld?",
+       "options": [
+        "Als loon voor de soldaten",
+        "Als voorraad voor de koning zelf",
+        "Voor het onderhoud van Gods huis"
+       ],
+       "answer": 2,
+       "reply": "Wat aan God is gegeven, wordt bewaard voor zijn huis."
+      }
+     ]
+    },
+    {
+     "title": "Werk buiten het heiligdom",
+     "ref": "1 Kronieken 26:29-32",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Sommige Levieten werken niet bij de poorten, maar in het land. Zij zijn ambtenaar of rechter."
+      },
+      {
+       "k": "text",
+       "text": "Zij letten op alles wat met God en met de koning te maken heeft, ook bij de stammen aan de overkant van de Jordaan."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk welke namen van lang geleden bij de schatten opduiken. Wat zegt dat over hoe lang er al gegeven wordt?",
+   "passages": [
+    {
+     "chapter": 26,
+     "from": 26,
+     "to": 28
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_26_begrip1",
+   "kind": "Meerkeuze",
+   "q": "Wat doen Selomith en zijn familie?",
+   "options": [
+    "Zij passen op wat aan God is gewijd",
+    "Zij bewaken de poort aan de oostkant",
+    "Zij leiden de zangers bij de offers"
+   ],
+   "answer": 0,
+   "exp": "Alles wat iemand had gewijd, viel onder hun zorg.",
+   "passage": {
+    "chapter": 26,
+    "from": 28,
+    "to": 28
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_26_begrip2",
+   "kind": "Waar of onwaar",
+   "q": "Levieten konden ook rechter zijn.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Een groep Levieten was ambtenaar en rechter in Israël.",
+   "passage": {
+    "chapter": 26,
+    "from": 29,
+    "to": 29
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_26_koppel",
+   "pairs": [
+    [
+     "Zecharja",
+     "Verstandige raadgever"
+    ],
+    [
+     "Obed-Edom",
+     "Door God gezegend met veel zonen"
+    ],
+    [
+     "Selomith",
+     "Beheert gewijde schatten"
+    ]
+   ],
+   "exp": "Verschillende mensen, elk met een eigen verantwoordelijkheid.",
+   "passage": {
+    "chapter": 26,
+    "from": 5,
+    "to": 28
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_26_begrip3",
+   "kind": "Denkvraag",
+   "q": "Waarom is beheren van schatten een taak van vertrouwen?",
+   "options": [
+    "De beheerders mogen alles zelf uitgeven",
+    "Het gaat om gaven die voor God bedoeld zijn",
+    "Alleen de koning mag weten dat er goud is"
+   ],
+   "answer": 1,
+   "exp": "De schatten zijn niet van de beheerders. Zij zorgen ervoor voor Gods huis.",
+   "passage": {
+    "chapter": 26,
+    "from": 26,
+    "to": 28
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een plek bij de drempel",
+   "body": "Ook in de Psalmen komt de drempel van Gods huis voor. De dichter wil liever daar staan dan ergens anders wonen waar het kwaad heerst. Dicht bij God zijn is voor hem veel waard.",
+   "passages": [
+    {
+     "chapter": 84,
+     "from": 11,
+     "to": 11,
+     "book": "Psalmen"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Een wachter let op wat binnenkomt en wat bewaard moet blijven. Waar pas jij zorgvuldig op?"
+  }
+ ]
+}

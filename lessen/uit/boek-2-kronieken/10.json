@@ -1,0 +1,327 @@
+{
+ "title": "Een hard antwoord in Sichem",
+ "chapter": 10,
+ "book": "2 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een nieuw deel",
+   "body": "Salomo is dood. Zijn zoon Rehabeam moet koning worden over heel Israël. Maar het volk heeft een klacht. Kronieken volgt na dit hoofdstuk vooral het zuidelijke rijk: Juda.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Jerobeam",
+     "value": "Was naar Egypte gevlucht, weg van Salomo."
+    },
+    {
+     "icon": "warning",
+     "label": "Juk",
+     "value": "Een balk op de nek van trekdieren; beeld voor zware lasten."
+    },
+    {
+     "icon": "pen",
+     "label": "Ahia",
+     "value": "Een profeet uit Silo die over Jerobeam had gesproken."
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Waar ben je in het boek?",
+   "body": "Het deel over Salomo is voorbij. Nu komen de eerste koningen na hem.",
+   "current": 1,
+   "parts": [
+    {
+     "icon": "crown",
+     "title": "Salomo",
+     "range": "1-9",
+     "desc": "Wijsheid, de bouw van de tempel en de koningin van Scheba."
+    },
+    {
+     "icon": "road",
+     "title": "De eerste koningen",
+     "range": "10-20",
+     "desc": "Het rijk scheurt. Koningen als Asa en Josafat."
+    },
+    {
+     "icon": "warning",
+     "title": "Verval",
+     "range": "21-28",
+     "desc": "Het gaat bergafwaarts met het huis van David."
+    },
+    {
+     "icon": "house",
+     "title": "Tot de ballingschap",
+     "range": "29-36",
+     "desc": "Hizkia, Manasse, Josia en de val van Jeruzalem."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-2-kronieken_10_context",
+   "kind": "Meerkeuze",
+   "q": "Waarheen was Jerobeam gevlucht voor Salomo?",
+   "options": [
+    "Naar Tyrus",
+    "Naar Egypte",
+    "Naar Edom"
+   ],
+   "answer": 1,
+   "exp": "Hij keert terug als hij hoort wat er gaat gebeuren.",
+   "passage": {
+    "chapter": 10,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 2 Kronieken 10",
+   "scenes": [
+    {
+     "title": "Een verzoek",
+     "ref": "2 Kronieken 10:1-5",
+     "icon": "people",
+     "place": "Sichem",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Heel Israël komt in Sichem om Rehabeam koning te maken. Jerobeam komt terug uit Egypte en doet mee."
+      },
+      {
+       "k": "text",
+       "text": "Ze vragen: maak het zware werk lichter, dan dienen wij u. Rehabeam vraagt drie dagen bedenktijd."
+      },
+      {
+       "k": "ask",
+       "q": "Wat beloven de mensen als hun last lichter wordt?",
+       "options": [
+        "Dat ze een nieuwe tempel bouwen",
+        "Dat ze Jerobeam terugsturen",
+        "Dat ze Rehabeam zullen dienen"
+       ],
+       "answer": 2,
+       "reply": "Ze willen hem als koning, maar niet tegen elke prijs."
+      }
+     ]
+    },
+    {
+     "title": "Twee soorten raad",
+     "ref": "2 Kronieken 10:6-11",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De oude raadgevers van zijn vader zeggen: wees goed voor dit volk en spreek vriendelijk, dan blijven ze u trouw."
+      },
+      {
+       "k": "text",
+       "text": "De jonge mannen met wie hij opgroeide willen dat hij juist harder optreedt. Rehabeam kiest hun kant."
+      }
+     ]
+    },
+    {
+     "title": "De breuk",
+     "ref": "2 Kronieken 10:12-17",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Op de derde dag antwoordt de koning hard. De schrijver zegt dat God deze wending gaf, om uit te laten komen wat Hij door Ahia gezegd had."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 10,
+        "from": 16,
+        "to": 16
+       }
+      },
+      {
+       "k": "text",
+       "text": "De Israëlieten gaan naar huis. Alleen over hen die in de steden van Juda wonen, blijft Rehabeam koning."
+      },
+      {
+       "k": "ask",
+       "q": "Wat bedoelt de schrijver met de wending van God?",
+       "options": [
+        "Rehabeam kon zelf niets kiezen",
+        "Gods eerder gesproken woord komt uit",
+        "Het volk had God gevraagd om een nieuwe koning"
+       ],
+       "answer": 1,
+       "reply": "De koning kiest verkeerd, en toch gaat daarin gebeuren wat God had gezegd."
+      }
+     ]
+    },
+    {
+     "title": "De vlucht",
+     "ref": "2 Kronieken 10:18-19",
+     "icon": "road",
+     "place": "Jeruzalem",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Rehabeam stuurt Hadoram, die over het verplichte werk gaat. De Israëlieten stenigen hem. De koning vlucht op zijn wagen naar Jeruzalem."
+      },
+      {
+       "k": "text",
+       "text": "Zo blijven Israël en het huis van David van elkaar gescheiden."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "Van Sichem naar Jeruzalem",
+   "focus": [
+    "Sichem",
+    "Jeruzalem",
+    "Egypte"
+   ],
+   "notes": {
+    "Sichem": "Hier komt Israël om een koning te maken (10:1).",
+    "Jeruzalem": "Hierheen vlucht Rehabeam (10:18).",
+    "Egypte": "Hier was Jerobeam gevlucht (10:2)."
+   },
+   "tasks": [
+    {
+     "q": "Waar komt Israël bijeen?",
+     "place": "Sichem",
+     "exp": "Rehabeam gaat naar Sichem (10:1)."
+    },
+    {
+     "q": "Waarheen vlucht de koning?",
+     "place": "Jeruzalem",
+     "exp": "Hij klimt op zijn wagen en vlucht naar Jeruzalem (10:18)."
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek het vers waarin de schrijver zelf uitleg geeft. Wat voegt die zin toe aan het verhaal?",
+   "passages": [
+    {
+     "chapter": 10,
+     "from": 12,
+     "to": 19
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_10_roep",
+   "kind": "Meerkeuze",
+   "q": "Wat betekent het dat het volk na het antwoord weggaat?",
+   "options": [
+    "Ze gaan feestvieren met de koning",
+    "Ze breken met het huis van David",
+    "Ze trekken samen op tegen Egypte"
+   ],
+   "answer": 1,
+   "exp": "Zij zeggen dat ze geen deel meer hebben aan David, en gaan weg.",
+   "passage": {
+    "chapter": 10,
+    "from": 16,
+    "to": 16
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_10_wie",
+   "kind": "Wie is het?",
+   "q": "Ik ga over het verplichte werk en word door de Israëlieten gestenigd. Wie ben ik?",
+   "options": [
+    "Hadoram",
+    "Jerobeam",
+    "Ahia"
+   ],
+   "answer": 0,
+   "exp": "Juist deze man sturen was geen manier om het volk terug te winnen.",
+   "passage": {
+    "chapter": 10,
+    "from": 18,
+    "to": 18
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_10_denk",
+   "kind": "Denkvraag",
+   "q": "Wat maakt Rehabeams keuze zo pijnlijk?",
+   "options": [
+    "Hij kreeg goede raad en liet die liggen",
+    "Hij kreeg van niemand enig advies",
+    "Hij deed precies wat het volk vroeg"
+   ],
+   "answer": 0,
+   "exp": "De oudsten wezen een weg die het volk bij hem had kunnen houden.",
+   "passage": {
+    "chapter": 10,
+    "from": 7,
+    "to": 8
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_10_koppel",
+   "pairs": [
+    [
+     "Oudsten",
+     "Spreek vriendelijk"
+    ],
+    [
+     "Jonge mannen",
+     "Treed harder op"
+    ],
+    [
+     "Jerobeam",
+     "Komt terug uit Egypte"
+    ]
+   ],
+   "exp": "Wie doet wat in Sichem.",
+   "passage": {
+    "chapter": 10,
+    "from": 2,
+    "to": 11
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Hoe het verder gaat in Juda",
+   "body": "In het volgende hoofdstuk vertelt Kronieken iets eigens: priesters en Levieten uit heel Israël komen naar Juda, met anderen die de HEER willen zoeken. Zo is de breuk niet het einde van een volk dat God dient.",
+   "passages": [
+    {
+     "book": "2 Kronieken",
+     "chapter": 11,
+     "from": 13,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Rehabeam luistert naar wie zeggen wat hij graag hoort. Naar wie luister jij als iemand je tegenspreekt?"
+  }
+ ]
+}

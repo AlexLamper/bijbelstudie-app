@@ -1,0 +1,286 @@
+{
+ "title": "Bouwen op de berg Moria",
+ "chapter": 3,
+ "book": "2 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een plek met een verhaal",
+   "body": "Nu begint de bouw. De schrijver noemt eerst de plek: de berg Moria in Jeruzalem, de dorsvloer van Ornan. Een dorsvloer is een vlakke plek waar graan uit de aren wordt geklopt.",
+   "facts": [
+    {
+     "icon": "mountain",
+     "label": "Moria",
+     "value": "Ook de naam van het land waar Abraham heen moest met Izak (Genesis 22)."
+    },
+    {
+     "icon": "grain",
+     "label": "Dorsvloer van Ornan",
+     "value": "Daar bouwde David een altaar en God antwoordde hem (1 Kronieken 21)."
+    },
+    {
+     "icon": "people",
+     "label": "Cherubs",
+     "value": "Hemelse wezens met vleugels."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-2-kronieken_3_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is er eerder op de dorsvloer van Ornan gebeurd?",
+   "options": [
+    "Salomo werd daar tot koning gezalfd",
+    "God antwoordde David daar op zijn offer",
+    "Mozes zette daar de tent voor het eerst op"
+   ],
+   "answer": 1,
+   "exp": "De plek van de tempel is een plek waar God eerder antwoord gaf.",
+   "passage": {
+    "chapter": 3,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 2 Kronieken 3",
+   "scenes": [
+    {
+     "title": "De plek",
+     "ref": "2 Kronieken 3:1-2",
+     "icon": "mountain",
+     "place": "Jeruzalem",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 3,
+        "from": 1,
+        "to": 1
+       }
+      },
+      {
+       "k": "text",
+       "text": "Salomo kiest dus niet zelf een mooie heuvel. De plaats was aan zijn vader David gewezen, en David had die klaargemaakt."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe komt Salomo aan de plek voor de tempel?",
+       "options": [
+        "Hij koos haar uit om het mooie uitzicht",
+        "Zij was aan zijn vader David gewezen",
+        "Huram raadde hem die heuvel aan"
+       ],
+       "answer": 1,
+       "reply": "De plaats ligt al vast voordat Salomo begint."
+      }
+     ]
+    },
+    {
+     "title": "Goud van binnen",
+     "ref": "2 Kronieken 3:3-7",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Eerst komen de grondvormen: de grote zaal en de voorhal ervoor. Binnen wordt veel met goud bedekt."
+      },
+      {
+       "k": "text",
+       "text": "Er komen ook palmen, kettingen en kostbare stenen als versiering. Op de wanden staan cherubs gegraveerd."
+      }
+     ]
+    },
+    {
+     "title": "Het allerheiligste",
+     "ref": "2 Kronieken 3:8-13",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Achterin is het heilige der heiligen, de heiligste ruimte. Die is met goud bekleed."
+      },
+      {
+       "k": "text",
+       "text": "Daar staan twee grote cherubs. Hun uitgespreide vleugels raken elkaar en reiken tot de wanden. Ze staan op hun voeten, met hun gezicht naar de zaal."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doen de vleugels van de twee cherubs samen?",
+       "options": [
+        "Ze overspannen de ruimte van wand tot wand",
+        "Ze dragen het dak van de voorhal",
+        "Ze sluiten de deur van de grote zaal"
+       ],
+       "answer": 0,
+       "reply": "De ene vleugel raakt de wand, de andere de vleugel van de tweede cherub."
+      }
+     ]
+    },
+    {
+     "title": "Gordijn en zuilen",
+     "ref": "2 Kronieken 3:14-17",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Salomo laat een voorhangsel maken, een zwaar gordijn van blauw, paars, rood en fijn linnen, met cherubs erop."
+      },
+      {
+       "k": "text",
+       "text": "Voor het gebouw komen twee hoge zuilen met versierde koppen. De rechter krijgt de naam Jachin, de linker Boaz."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-2-kronieken_3_volgorde",
+   "q": "In welke volgorde beschrijft dit hoofdstuk de tempel?",
+   "items": [
+    "De plek op Moria",
+    "De grote zaal",
+    "Het allerheiligste",
+    "De twee zuilen buiten"
+   ],
+   "exp": "De beschrijving gaat van de grond naar binnen en eindigt bij de voorkant.",
+   "passage": {
+    "chapter": 3,
+    "from": 1,
+    "to": 17
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Tel niet de maten. Zoek de woorden die vertellen waar het gebouwd wordt en wat daar het heiligst is.",
+   "passages": [
+    {
+     "chapter": 3,
+     "from": 1,
+     "to": 2
+    },
+    {
+     "chapter": 3,
+     "from": 8,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_3_plek",
+   "kind": "Meerkeuze",
+   "q": "Wie had de plek voor de tempel klaargemaakt?",
+   "options": [
+    "David",
+    "Huram",
+    "Ornan zelf"
+   ],
+   "answer": 0,
+   "exp": "Salomo bouwt, maar de plaats was al door zijn vader voorbereid.",
+   "passage": {
+    "chapter": 3,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_3_gordijn",
+   "kind": "Meerkeuze",
+   "q": "Wat staat er op het voorhangsel?",
+   "options": [
+    "De namen van de stammen",
+    "Palmen en granaatappels",
+    "Cherubs"
+   ],
+   "answer": 2,
+   "exp": "Net als op de wanden komen de cherubs ook op het gordijn terug.",
+   "passage": {
+    "chapter": 3,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_3_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom zou de schrijver zo nadrukkelijk zeggen waar de tempel staat?",
+   "options": [
+    "Om te laten zien dat God daar eerder gesproken en geantwoord heeft",
+    "Om te laten zien dat het de goedkoopste grond in de stad was",
+    "Om te zeggen dat Ornan de tempel mocht besturen"
+   ],
+   "answer": 0,
+   "exp": "Voor lezers na de ballingschap is dit belangrijk: deze plek is niet toevallig.",
+   "passage": {
+    "chapter": 3,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_3_koppel",
+   "pairs": [
+    [
+     "Jachin",
+     "De rechter zuil"
+    ],
+    [
+     "Boaz",
+     "De linker zuil"
+    ],
+    [
+     "Cherubs",
+     "Vleugels in het allerheiligste"
+    ]
+   ],
+   "exp": "Delen van de tempel uit dit hoofdstuk.",
+   "passage": {
+    "chapter": 3,
+    "from": 10,
+    "to": 17
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Door het voorhangsel",
+   "body": "Het gordijn scheidt de heiligste ruimte af. Het Nieuwe Testament gebruikt later het beeld van het voorhangsel: de brief aan de Hebreeën zegt dat Jezus een nieuwe weg erdoorheen heeft geopend, zodat mensen tot God mogen komen.",
+   "passages": [
+    {
+     "book": "Hebreeën",
+     "chapter": 10,
+     "from": 19,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Sommige plekken krijgen betekenis door wat daar gebeurde. Is er zo'n plek in jouw leven?"
+  }
+ ]
+}

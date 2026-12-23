@@ -1,0 +1,314 @@
+{
+ "title": "Een brief van Elia",
+ "chapter": 21,
+ "book": "2 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Na Josafat",
+   "body": "Josafat is gestorven. Zijn oudste zoon Joram wordt koning. Joram is getrouwd met een dochter van Achab, de koning van Israël die de afgod Baäl diende.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Joram",
+     "value": "Koning van Juda, zoon van Josafat"
+    },
+    {
+     "icon": "family",
+     "label": "Huis van Achab",
+     "value": "Het koningsgezin uit Israël, waar Joram bij hoort door zijn huwelijk"
+    },
+    {
+     "icon": "scroll",
+     "label": "Verbond",
+     "value": "Een plechtige belofte, hier van God aan David"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Een nieuw deel: verval",
+   "body": "Na de hervormers volgt een donkere tijd voor het koningshuis.",
+   "current": 2,
+   "parts": [
+    {
+     "icon": "crown",
+     "title": "Salomo",
+     "range": "1-9",
+     "desc": "Wijsheid en tempelbouw"
+    },
+    {
+     "icon": "road",
+     "title": "De eerste koningen",
+     "range": "10-20",
+     "desc": "Scheuring, Asa en Josafat"
+    },
+    {
+     "icon": "warning",
+     "title": "Verval",
+     "range": "21-28",
+     "desc": "Van Joram tot Achaz"
+    },
+    {
+     "icon": "house",
+     "title": "Hizkia tot de ballingschap",
+     "range": "29-36",
+     "desc": "Hervorming en val van Jeruzalem"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-2-kronieken_21_context",
+   "kind": "Meerkeuze",
+   "q": "Waardoor is Joram met het huis van Achab verbonden?",
+   "options": [
+    "Door een oorlog tegen Israël",
+    "Doordat hij in Israël is opgegroeid",
+    "Door zijn huwelijk met Achabs dochter"
+   ],
+   "answer": 2,
+   "exp": "Zijn vrouw is een dochter van Achab.",
+   "passage": {
+    "chapter": 21,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 2 Kronieken 21",
+   "scenes": [
+    {
+     "title": "Geweld in de familie",
+     "ref": "2 Kronieken 21:1-7",
+     "icon": "family",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Josafat geeft zijn andere zonen geschenken en sterke steden. Joram krijgt het koningschap. Als hij stevig zit, doodt hij al zijn broers en ook enkele leiders."
+      },
+      {
+       "k": "text",
+       "text": "Hij doet wat slecht is. Toch wil de HEER het huis van David niet vernietigen. Hij had David een lamp beloofd: altijd iemand uit zijn familie."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom blijft het huis van David bestaan?",
+       "options": [
+        "Omdat Joram later een goede koning wordt",
+        "Omdat de broers van Joram hem beschermen",
+        "Omdat God zich houdt aan zijn verbond met David"
+       ],
+       "answer": 2,
+       "reply": "Het ligt niet aan Joram. God is trouw aan wat Hij zei."
+      }
+     ]
+    },
+    {
+     "title": "Een rijk dat afbrokkelt",
+     "ref": "2 Kronieken 21:8-11",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Edom maakt zich los van Juda en kiest een eigen koning. Ook de stad Libna valt af. De schrijver noemt de reden: Joram heeft de HEER verlaten."
+      },
+      {
+       "k": "text",
+       "text": "Joram maakt ook offerplaatsen op de bergen en verleidt zijn volk om de HEER ontrouw te worden."
+      }
+     ]
+    },
+    {
+     "title": "Een brief",
+     "ref": "2 Kronieken 21:12-15",
+     "icon": "scroll",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Er komt een geschrift van de profeet Elia. Het zegt dat Joram niet leeft als zijn vader en opa, maar als de koningen van Israël, en dat hij zijn broers gedood heeft."
+      },
+      {
+       "k": "text",
+       "text": "Die broers waren beter dan hij, zegt de brief. Er komt een zware slag over zijn volk en gezin, en hijzelf zal ernstig ziek worden."
+      },
+      {
+       "k": "ask",
+       "q": "Wat verwijt de brief aan Joram?",
+       "options": [
+        "Dat hij te weinig soldaten heeft",
+        "Dat hij de weg van Israël gaat en zijn broers doodde",
+        "Dat hij de tempel van zijn vader niet afbouwt"
+       ],
+       "answer": 1,
+       "reply": "De brief noemt zijn ontrouw en zijn geweld."
+      }
+     ]
+    },
+    {
+     "title": "Een einde zonder verdriet",
+     "ref": "2 Kronieken 21:16-20",
+     "icon": "warning",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Filistijnen en Arabieren vallen Juda binnen. Ze nemen bezit en gezinsleden van de koning mee. Alleen de jongste zoon blijft over."
+      },
+      {
+       "k": "text",
+       "text": "Joram krijgt een ziekte die niet te genezen is en sterft. Niemand mist hem. Hij wordt niet in de koningsgraven gelegd."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-2-kronieken_21_volgorde",
+   "q": "Wat gebeurt er na elkaar?",
+   "items": [
+    "Joram doodt zijn broers",
+    "Edom maakt zich los",
+    "Er komt een brief van Elia",
+    "Vijanden vallen Juda binnen"
+   ],
+   "exp": "De daden van Joram komen eerst, daarna de gevolgen.",
+   "passage": {
+    "chapter": 21,
+    "from": 4,
+    "to": 17
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees de brief. Welke koningen staan als goed voorbeeld genoemd, en welke als slecht voorbeeld?",
+   "passages": [
+    {
+     "chapter": 21,
+     "from": 12,
+     "to": 15
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_21_brief",
+   "kind": "Meerkeuze",
+   "q": "Welke koningen noemt de brief als goed voorbeeld voor Joram?",
+   "options": [
+    "Met Josafat en Asa",
+    "Met Saul en Salomo",
+    "Met Achab en zijn zonen"
+   ],
+   "answer": 0,
+   "exp": "Zijn vader en opa hadden hem een andere weg laten zien.",
+   "passage": {
+    "chapter": 21,
+    "from": 12,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_21_lamp",
+   "kind": "Denkvraag",
+   "q": "Wat bedoelt de schrijver met de lamp voor David?",
+   "options": [
+    "Een licht dat altijd in de tempel brandt",
+    "Er blijft iemand uit Davids familie",
+    "David mag altijd zelf koning blijven"
+   ],
+   "answer": 1,
+   "exp": "Een brandende lamp is een beeld voor een familie die niet uitdooft.",
+   "passage": {
+    "chapter": 21,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_21_einde",
+   "kind": "Meerkeuze",
+   "q": "Hoe reageert het volk op de dood van Joram?",
+   "options": [
+    "Het rouwt diep om hem",
+    "Het legt hem bij de beste koningen",
+    "Hij wordt niet gemist"
+   ],
+   "answer": 2,
+   "exp": "Hij gaat weg zonder gemist te worden en krijgt geen plek in de koningsgraven.",
+   "passage": {
+    "chapter": 21,
+    "from": 19,
+    "to": 20
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_21_koppel",
+   "pairs": [
+    [
+     "Elia",
+     "Profeet van wie het geschrift komt"
+    ],
+    [
+     "Edom",
+     "Maakt zich los van Juda"
+    ],
+    [
+     "David",
+     "Kreeg de belofte van een lamp"
+    ]
+   ],
+   "exp": "Drie namen die het hoofdstuk verbinden.",
+   "passage": {
+    "chapter": 21,
+    "from": 7,
+    "to": 12
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Koningen en Kronieken",
+   "body": "Het boek Koningen vertelt kort over Joram. De brief van Elia en zijn ziekte staan alleen in Kronieken. Hier verbindt de schrijver die ziekte met Jorams daden. Dat zegt niet dat ziekte altijd een straf is.",
+   "passages": [
+    {
+     "book": "2 Koningen",
+     "chapter": 8,
+     "from": 16,
+     "to": 19
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Joram had goede voorbeelden en koos toch anders. Wie is voor jou een goed voorbeeld, en waarom?"
+  }
+ ]
+}

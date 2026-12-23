@@ -1,0 +1,280 @@
+{
+ "title": "Knielen op het plein",
+ "chapter": 6,
+ "book": "2 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een koning die bidt",
+   "body": "De wolk vult het huis. Salomo spreekt eerst tot God en tot het volk, en bidt daarna lang. In dat gebed loopt hij allerlei situaties langs waarin mensen God nodig kunnen hebben.",
+   "facts": [
+    {
+     "icon": "house",
+     "label": "Gods Naam",
+     "value": "De tempel is de plek waar God zijn Naam heeft gezet."
+    },
+    {
+     "icon": "hand",
+     "label": "Uitgestrekte handen",
+     "value": "Een houding van bidden."
+    },
+    {
+     "icon": "people",
+     "label": "Vreemdeling",
+     "value": "Iemand die niet bij het volk Israël hoort."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-2-kronieken_6_context",
+   "kind": "Meerkeuze",
+   "q": "Wat heeft God volgens Salomo uitgekozen?",
+   "options": [
+    "Jeruzalem voor zijn Naam en David als leider",
+    "Gibeon voor zijn Naam en Mozes als leider",
+    "Sichem voor zijn Naam en Saul als leider"
+   ],
+   "answer": 0,
+   "exp": "Salomo herinnert eraan dat God Jeruzalem en David koos.",
+   "passage": {
+    "chapter": 6,
+    "from": 5,
+    "to": 6
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 2 Kronieken 6",
+   "scenes": [
+    {
+     "title": "Gezegd en gedaan",
+     "ref": "2 Kronieken 6:1-11",
+     "icon": "book",
+     "place": "Jeruzalem",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Salomo zegent het volk en dankt God. Wat God met zijn mond tegen David zei, heeft Hij met zijn handen gedaan."
+      },
+      {
+       "k": "text",
+       "text": "David wilde bouwen. God vond dat een goed verlangen, maar zijn zoon moest het doen. Nu staat het huis er en is de ark erin."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom bouwde David het huis niet zelf?",
+       "options": [
+        "David vond de tempel niet belangrijk",
+        "God zei dat zijn zoon het moest bouwen",
+        "Het volk wilde geen huis onder David"
+       ],
+       "answer": 1,
+       "reply": "Het verlangen was goed, maar de taak was voor zijn zoon."
+      }
+     ]
+    },
+    {
+     "title": "Op zijn knieën",
+     "ref": "2 Kronieken 6:12-21",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Salomo staat op een koperen verhoging midden op het plein. Daar knielt hij, voor het hele volk, en strekt zijn handen naar de hemel."
+      },
+      {
+       "k": "text",
+       "text": "Hij zegt dat geen god is als de HEER, die trouw is aan zijn verbond. Ook weet hij dat zelfs de hemel God niet kan bevatten."
+      },
+      {
+       "k": "text",
+       "text": "Toch vraagt hij: laat uw ogen open zijn over dit huis. Hoor in de hemel wat hier gebeden wordt, en vergeef."
+      },
+      {
+       "k": "ask",
+       "q": "Waar hoort God volgens Salomo de gebeden?",
+       "options": [
+        "In de hemel, waar Hij woont",
+        "Alleen binnen de muren van de tempel",
+        "Alleen op de berg Sion"
+       ],
+       "answer": 0,
+       "reply": "Mensen bidden bij of naar het huis, God hoort vanuit de hemel."
+      }
+     ]
+    },
+    {
+     "title": "Als het misgaat",
+     "ref": "2 Kronieken 6:22-31",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Salomo noemt ruzie met een eed, een nederlaag, droogte, honger en ziekte. Steeds vraagt hij of God wil horen als mensen zich tot Hem keren."
+      },
+      {
+       "k": "text",
+       "text": "Een reden geeft hij erbij: God alleen kent het hart van mensen."
+      }
+     ]
+    },
+    {
+     "title": "Ver van huis",
+     "ref": "2 Kronieken 6:32-42",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ook een vreemdeling van ver mag gehoord worden. En als het volk door zonde als gevangenen wordt weggevoerd en daar terugkeert tot God, vraagt Salomo om vergeving."
+      },
+      {
+       "k": "text",
+       "text": "Aan het eind roept hij God op om met de ark naar zijn rustplaats te komen. Hij vraagt om heil voor de priesters en om Gods trouw aan David."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-2-kronieken_6_volgorde",
+   "q": "Hoe loopt dit hoofdstuk?",
+   "items": [
+    "Salomo dankt voor Gods woord",
+    "Hij knielt voor het volk",
+    "Hij bidt voor wie vastloopt",
+    "Hij vraagt God om te komen rusten"
+   ],
+   "exp": "Van danken naar bidden, en aan het slot de vraag of God er wil wonen.",
+   "passage": {
+    "chapter": 6,
+    "from": 3,
+    "to": 42
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Stel je de lezers voor die de ballingschap kennen. Welke zinnen zouden hen het meest raken?",
+   "passages": [
+    {
+     "chapter": 6,
+     "from": 36,
+     "to": 42
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_6_hart",
+   "kind": "Meerkeuze",
+   "q": "Waarom kan juist God ieder geven wat past bij zijn wegen?",
+   "options": [
+    "Omdat de priesters Hem alles vertellen",
+    "Omdat de koning een lijst bijhoudt",
+    "Omdat Hij het hart van mensen kent"
+   ],
+   "answer": 2,
+   "exp": "Mensen zien de buitenkant, God kent het hart.",
+   "passage": {
+    "chapter": 6,
+    "from": 30,
+    "to": 30
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_6_terug",
+   "kind": "Denkvraag",
+   "q": "Waarom is het gebed over de gevangenen belangrijk voor de eerste lezers van Kronieken?",
+   "options": [
+    "Zij wilden een nieuwe oorlog tegen Egypte beginnen",
+    "Zij kenden de ballingschap zelf of uit verhalen",
+    "Zij hadden nog nooit van de tempel gehoord"
+   ],
+   "answer": 1,
+   "exp": "Zij konden horen dat terugkeren tot God ook na een diepe val mogelijk is.",
+   "passage": {
+    "chapter": 6,
+    "from": 36,
+    "to": 39
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_6_vreemd",
+   "kind": "Waar of onwaar",
+   "q": "Salomo vraagt dat God ook een vreemdeling verhoort.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Zo kunnen alle volken Gods Naam leren kennen.",
+   "passage": {
+    "chapter": 6,
+    "from": 32,
+    "to": 33
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_6_koppel",
+   "pairs": [
+    [
+     "Droogte",
+     "Gebed om regen"
+    ],
+    [
+     "Vreemdeling",
+     "Komt van ver om te bidden"
+    ],
+    [
+     "Gevangenschap",
+     "Terugkeren in een ander land"
+    ]
+   ],
+   "exp": "Situaties uit het gebed van Salomo.",
+   "passage": {
+    "chapter": 6,
+    "from": 26,
+    "to": 38
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Woorden uit een psalm",
+   "body": "Het slot van het gebed lijkt sterk op Psalm 132, een lied over David en de ark. Kronieken eindigt het gebed zo met de vraag dat God bij zijn volk komt rusten en David niet vergeet. In 1 Koningen 8 eindigt het gebed anders.",
+   "passages": [
+    {
+     "book": "Psalmen",
+     "chapter": 132,
+     "from": 8,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Salomo bedenkt vooraf dat mensen kunnen vallen en terugkomen. Wat betekent het voor jou dat er een weg terug is?"
+  }
+ ]
+}

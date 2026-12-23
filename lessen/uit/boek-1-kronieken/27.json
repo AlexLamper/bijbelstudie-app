@@ -1,0 +1,266 @@
+{
+ "title": "Dienen aan het hof",
+ "chapter": 27,
+ "book": "1 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een koninkrijk op orde",
+   "body": "Na de taken bij Gods huis gaat het nu over de dienst aan de koning: het leger, de stammen, de bezittingen en de raadgevers.",
+   "facts": [
+    {
+     "icon": "calendar",
+     "label": "Per maand",
+     "value": "Elke maand doet een andere legerafdeling dienst"
+    },
+    {
+     "icon": "grain",
+     "label": "Bezit",
+     "value": "Akkers, wijngaarden, olijfbomen en vee"
+    },
+    {
+     "icon": "crown",
+     "label": "Raad",
+     "value": "Mensen die de koning helpen nadenken"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-kronieken_27_context",
+   "kind": "Meerkeuze",
+   "q": "Over wie of wat gaat dit hoofdstuk vooral?",
+   "options": [
+    "Over de mensen die de koning dienen",
+    "Over de zangers bij de ark",
+    "Over de vijanden van Israël"
+   ],
+   "answer": 0,
+   "exp": "Legerleiders, stamhoofden, beheerders en raadgevers komen voorbij.",
+   "passage": {
+    "chapter": 27,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door 1 Kronieken 27",
+   "scenes": [
+    {
+     "title": "Om de beurt",
+     "ref": "1 Kronieken 27:1-15",
+     "icon": "calendar",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het leger is verdeeld in twaalf afdelingen. Elke afdeling doet een maand per jaar dienst en heeft een eigen leider."
+      },
+      {
+       "k": "text",
+       "text": "Zo is er altijd een groep klaar, en hoeft niet iedereen het hele jaar dienst te doen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is het voordeel van dienst per maand?",
+       "options": [
+        "De koning hoeft geen leiders te kiezen",
+        "Er is altijd een afdeling beschikbaar",
+        "Alle mannen blijven het jaar rond weg"
+       ],
+       "answer": 1,
+       "reply": "De dienst gaat door, terwijl de andere afdelingen niet aan de beurt zijn."
+      }
+     ]
+    },
+    {
+     "title": "Stammen en tellen",
+     "ref": "1 Kronieken 27:16-24",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ook elke stam heeft een leider."
+      },
+      {
+       "k": "text",
+       "text": "David telde de jongste mannen niet, omdat God had beloofd Israël zo talrijk te maken als de sterren."
+      },
+      {
+       "k": "text",
+       "text": "Joab begon aan een telling, maar maakte die niet af. Er kwam grote toorn over Israël. Daar ging hoofdstuk 21 over."
+      }
+     ]
+    },
+    {
+     "title": "Akkers en vee",
+     "ref": "1 Kronieken 27:25-31",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De koning heeft veel bezit: voorraden, akkers, wijngaarden, olijfbomen, runderen, kamelen, ezels en schapen of geiten."
+      },
+      {
+       "k": "text",
+       "text": "Voor elk onderdeel is er iemand verantwoordelijk. De een let op de wijngaarden, een ander op de wijn die ervan komt."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe wordt voor het bezit van de koning gezorgd?",
+       "options": [
+        "De koning doet alles zelf",
+        "De priesters beheren het naast hun werk",
+        "Elk onderdeel heeft een eigen beheerder"
+       ],
+       "answer": 2,
+       "reply": "Ook gewoon werk op het land krijgt een verantwoordelijke."
+      }
+     ]
+    },
+    {
+     "title": "Raad en vriendschap",
+     "ref": "1 Kronieken 27:32-34",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Tot slot komen de mensen dicht bij de koning. Jonathan, een oom van David, is een verstandige raadgever en schrijver."
+      },
+      {
+       "k": "text",
+       "text": "Jehiel zorgt voor de zonen van de koning. Achitofel geeft raad. Husai heet de vriend van de koning."
+      },
+      {
+       "k": "text",
+       "text": "Joab is de baas van het leger."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op de verschillende soorten hulp rond David. Wie werkt met zijn handen, en wie met zijn hoofd?",
+   "passages": [
+    {
+     "chapter": 27,
+     "from": 25,
+     "to": 34
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_27_begrip1",
+   "kind": "Meerkeuze",
+   "q": "Waarom telde David de jongste mannen niet?",
+   "options": [
+    "Zij woonden buiten het land",
+    "God had beloofd het volk heel talrijk te maken",
+    "Zij hadden al een andere koning"
+   ],
+   "answer": 1,
+   "exp": "De tekst verbindt dit met Gods belofte over de sterren.",
+   "passage": {
+    "chapter": 27,
+    "from": 23,
+    "to": 23
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_27_begrip2",
+   "kind": "Waar of onwaar",
+   "q": "Joab maakte zijn telling helemaal af.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij begon te tellen, maar voltooide het niet.",
+   "passage": {
+    "chapter": 27,
+    "from": 24,
+    "to": 24
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_27_koppel",
+   "pairs": [
+    [
+     "Jonathan",
+     "Oom, raadgever en schrijver"
+    ],
+    [
+     "Joab",
+     "Aanvoerder van het leger"
+    ],
+    [
+     "Jehiel",
+     "Zorgt voor de zonen van de koning"
+    ]
+   ],
+   "exp": "Ook een koning staat er niet alleen voor.",
+   "passage": {
+    "chapter": 27,
+    "from": 32,
+    "to": 34
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_27_begrip3",
+   "kind": "Wie is het?",
+   "q": "Wie wordt de vriend van de koning genoemd?",
+   "options": [
+    "Husai",
+    "Joab",
+    "Jonathan"
+   ],
+   "answer": 0,
+   "exp": "Achitofel is raadgever, Joab legeroverste en Husai de vriend van de koning.",
+   "passage": {
+    "chapter": 27,
+    "from": 33,
+    "to": 34
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Als de sterren",
+   "body": "De belofte van een volk zo talrijk als de sterren kreeg Abraham al. De lezers van Kronieken waren een klein volk. Voor hen kon het goed zijn om aan die belofte herinnerd te worden.",
+   "passages": [
+    {
+     "chapter": 15,
+     "from": 5,
+     "to": 5,
+     "book": "Genesis"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "David heeft raadgevers en een vriend. Bij wie ga jij te rade als je een keuze moet maken?"
+  }
+ ]
+}

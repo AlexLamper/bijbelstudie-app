@@ -1,0 +1,266 @@
+{
+ "title": "Zingen en spelen voor God",
+ "chapter": 25,
+ "book": "1 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Muziek als dienst",
+   "body": "David en de leiders van het leger wijzen muzikanten aan. Zij komen uit de families van Asaf, Heman en Jeduthun. Hun muziek is een vaste taak bij het huis van God.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Drie leiders",
+     "value": "Asaf, Heman en Jeduthun"
+    },
+    {
+     "icon": "heart",
+     "label": "Instrumenten",
+     "value": "Harpen, luiten en cimbalen (koperen bekkens)"
+    },
+    {
+     "icon": "question",
+     "label": "Profeteren",
+     "value": "Hier: God eren en zijn woorden laten klinken in muziek"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-kronieken_25_context",
+   "kind": "Meerkeuze",
+   "q": "Wat voor taak krijgen de families van Asaf, Heman en Jeduthun?",
+   "options": [
+    "De schatkamers bewaken",
+    "Muziek maken in de dienst aan God",
+    "Het vee van de koning verzorgen"
+   ],
+   "answer": 1,
+   "exp": "Zij zijn aangewezen om te spelen en te zingen bij het huis van God.",
+   "passage": {
+    "chapter": 25,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door 1 Kronieken 25",
+   "scenes": [
+    {
+     "title": "Meer dan muziek",
+     "ref": "1 Kronieken 25:1-3",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Van deze muzikanten staat iets opvallends: ze profeteren met harpen, luiten en cimbalen."
+      },
+      {
+       "k": "text",
+       "text": "Bij de zonen van Jeduthun staat waar het om gaat: zij spelen op de harp om de HEER te danken en te loven."
+      },
+      {
+       "k": "ask",
+       "q": "Waar is het spel van deze muzikanten voor bedoeld?",
+       "options": [
+        "Om de HEER te danken en te loven",
+        "Om het leger moed te geven",
+        "Om de koning in slaap te spelen"
+       ],
+       "answer": 0,
+       "reply": "De muziek is gericht op God."
+      }
+     ]
+    },
+    {
+     "title": "Een heel gezin",
+     "ref": "1 Kronieken 25:4-7",
+     "icon": "family",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Heman wordt de ziener van de koning genoemd. Een ziener is iemand die woorden van God doorgeeft. God gaf hem veel zonen en ook drie dochters."
+      },
+      {
+       "k": "text",
+       "text": "De zonen spelen onder leiding van hun vader. Asaf, Jeduthun en Heman staan weer onder leiding van de koning."
+      },
+      {
+       "k": "text",
+       "text": "Samen met hun familie zijn het geoefende zangers. Ze hebben het lied voor de HEER geleerd en zijn er goed in."
+      }
+     ]
+    },
+    {
+     "title": "Groot en klein",
+     "ref": "1 Kronieken 25:8",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ook de muzikanten loten om hun beurten. Daarbij telt niet wie belangrijk is."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 25,
+        "from": 8,
+        "to": 8
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wie doen er mee aan het loten?",
+       "options": [
+        "Alleen de beste muzikanten",
+        "Alleen de zonen van Asaf",
+        "Meesters en leerlingen samen"
+       ],
+       "answer": 2,
+       "reply": "Een beginner loot op dezelfde manier als iemand die het al kan."
+      }
+     ]
+    },
+    {
+     "title": "Vierentwintig groepen",
+     "ref": "1 Kronieken 25:9-31",
+     "icon": "calendar",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan volgt een lange, gelijke rij: groep voor groep, met telkens een leider en zijn familie."
+      },
+      {
+       "k": "text",
+       "text": "Elke groep is even groot. Zo is er steeds een ploeg die klaarstaat, en krijgt ieder zijn beurt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op de woorden bij het spelen en zingen. Wat moet de muziek volgens dit stuk doen?",
+   "passages": [
+    {
+     "chapter": 25,
+     "from": 1,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_25_begrip1",
+   "kind": "Meerkeuze",
+   "q": "Wat betekent het dat de zangers geleerd waren?",
+   "options": [
+    "Ze hadden geoefend en kenden hun vak",
+    "Ze konden allemaal wetten uitleggen",
+    "Ze hoefden nooit meer te oefenen"
+   ],
+   "answer": 0,
+   "exp": "Ze waren onderwezen in het zingen voor de HEER en waren er bekwaam in.",
+   "passage": {
+    "chapter": 25,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_25_begrip2",
+   "kind": "Waar of onwaar",
+   "q": "In het gezin van Heman worden alleen zonen genoemd.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Het hoofdstuk noemt ook zijn drie dochters.",
+   "passage": {
+    "chapter": 25,
+    "from": 5,
+    "to": 5
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_25_koppel",
+   "pairs": [
+    [
+     "Heman",
+     "Ziener van de koning"
+    ],
+    [
+     "Jeduthun",
+     "Zijn zonen spelen harp"
+    ],
+    [
+     "David",
+     "Wijst met de leiders muzikanten aan"
+    ]
+   ],
+   "exp": "De muziek is goed georganiseerd, van de koning tot de leerling.",
+   "passage": {
+    "chapter": 25,
+    "from": 1,
+    "to": 5
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-kronieken_25_begrip3",
+   "kind": "Denkvraag",
+   "q": "Wat zegt het loten van meester en leerling over deze dienst?",
+   "options": [
+    "Een leerling telt pas mee als hij oud is",
+    "Vakmanschap is er niet belangrijk",
+    "Ieder heeft een eigen plek, hoe ervaren hij ook is"
+   ],
+   "answer": 2,
+   "exp": "De zangers zijn vakmensen, maar de beurten hangen niet af van aanzien.",
+   "passage": {
+    "chapter": 25,
+    "from": 7,
+    "to": 8
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Bij de inwijding",
+   "body": "In 2 Kronieken klinken deze drie namen weer. Als de tempel klaar is, zingen en spelen de Levieten samen met de priesters, en het huis wordt vervuld met een wolk.",
+   "passages": [
+    {
+     "chapter": 5,
+     "from": 12,
+     "to": 14,
+     "book": "2 Kronieken"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Muziek is hier een manier om te danken. Is er een lied dat jou helpt om dankbaar te zijn?"
+  }
+ ]
+}

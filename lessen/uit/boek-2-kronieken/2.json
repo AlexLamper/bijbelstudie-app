@@ -1,0 +1,321 @@
+{
+ "title": "Een huis voor Gods Naam",
+ "chapter": 2,
+ "book": "2 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Van plan naar werk",
+   "body": "Salomo wil een huis bouwen voor de Naam van de HEER en ook een paleis. Daarvoor zijn mensen, hout en een vakman nodig. Hij schrijft daarom naar Huram, de koning van Tyrus.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Huram",
+     "value": "Koning van Tyrus. In Koningen heet hij Hiram."
+    },
+    {
+     "icon": "house",
+     "label": "Een huis voor de Naam",
+     "value": "De plek waar mensen de HEER eren."
+    },
+    {
+     "icon": "book",
+     "label": "Vertalingen",
+     "value": "Sommige tellen het begin van dit hoofdstuk bij hoofdstuk 1."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-2-kronieken_2_context",
+   "kind": "Meerkeuze",
+   "q": "Aan wie vraagt Salomo hulp voor de bouw?",
+   "options": [
+    "Aan de farao van Egypte",
+    "Aan Huram, de koning van Tyrus",
+    "Aan de koningin van Scheba"
+   ],
+   "answer": 1,
+   "exp": "Huram had eerder ook David cederhout gestuurd. Salomo vraagt hem hetzelfde te doen.",
+   "passage": {
+    "chapter": 2,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 2 Kronieken 2",
+   "scenes": [
+    {
+     "title": "Wat het huis moet zijn",
+     "ref": "2 Kronieken 2:3-6",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Salomo schrijft aan Huram. Hij legt uit waar het huis voor is: voor reukwerk, voor het brood dat daar steeds ligt en voor de offers op vaste dagen en feesten."
+      },
+      {
+       "k": "text",
+       "text": "Het huis moet groot worden, omdat de God van Israël groter is dan alle goden."
+      },
+      {
+       "k": "text",
+       "text": "Meteen daarna zegt Salomo iets bescheidens. Zelfs de hemel kan God niet bevatten. Wie is hij dan om een huis voor Hem te bouwen? Het is een plek om Hem te eren."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom twijfelt Salomo aan zichzelf als bouwer?",
+       "options": [
+        "God is te groot om in een huis te passen",
+        "Hij heeft te weinig geld voor de bouw",
+        "Zijn vader had het hem verboden"
+       ],
+       "answer": 0,
+       "reply": "Het huis sluit God niet in. Het is een plaats om voor Hem te offeren."
+      }
+     ]
+    },
+    {
+     "title": "Wat hij nodig heeft",
+     "ref": "2 Kronieken 2:7-10",
+     "icon": "scroll",
+     "place": "Libanon",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Salomo vraagt om een man die knap kan werken met goud, zilver, koper, ijzer en gekleurde stoffen."
+      },
+      {
+       "k": "text",
+       "text": "Ook wil hij hout uit de Libanon, want de mensen van Huram weten hoe je dat hakt. Zijn eigen mensen zullen meewerken en hij belooft eten, wijn en olie."
+      }
+     ]
+    },
+    {
+     "title": "Een antwoord per brief",
+     "ref": "2 Kronieken 2:11-16",
+     "icon": "pen",
+     "place": "Tyrus",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Huram schrijft terug. Hij ziet in Salomo's koningschap een teken dat de HEER van zijn volk houdt."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 12,
+        "to": 12
+       }
+      },
+      {
+       "k": "text",
+       "text": "Hij stuurt Huram-Abi, een vakman. Diens moeder komt uit de stam Dan, zijn vader uit Tyrus. Het hout zal op vlotten over zee naar Jafo komen."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe noemt Huram de God van Israël?",
+       "options": [
+        "De god van de bergen van Libanon",
+        "De god die alleen bij David hoorde",
+        "De Maker van hemel en aarde"
+       ],
+       "answer": 2,
+       "reply": "Een koning van buiten Israël prijst de HEER als Schepper."
+      }
+     ]
+    },
+    {
+     "title": "Wie het zware werk doet",
+     "ref": "2 Kronieken 2:17-18",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Salomo laat de vreemdelingen in het land tellen, zoals David eerder deed. Zij worden de dragers en de houwers in de bergen, met opzieners erboven."
+      },
+      {
+       "k": "text",
+       "text": "Zo staan er genoeg mensen klaar om het grote werk te doen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "De reis van het hout",
+   "focus": [
+    "Libanon",
+    "Joppe",
+    "Jeruzalem"
+   ],
+   "notes": {
+    "Libanon": "In deze bergen wordt het hout gehakt (2:8 en 2:16).",
+    "Joppe": "Jafo, de haven waar de vlotten aankomen (2:16).",
+    "Jeruzalem": "Hier wordt gebouwd (2:16)."
+   },
+   "tasks": [
+    {
+     "q": "Waar wordt het hout gehakt?",
+     "place": "Libanon",
+     "exp": "Huram belooft hout uit de Libanon (2:16)."
+    },
+    {
+     "q": "Waar komt het hout aan land?",
+     "place": "Joppe",
+     "exp": "Op vlotten over zee naar Jafo (2:16)."
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-2-kronieken_2_volgorde",
+   "q": "Hoe gaat het hout van de boom naar de bouw?",
+   "items": [
+    "Hakken in de Libanon",
+    "Op vlotten over zee",
+    "Aankomen in Jafo",
+    "Ophalen naar Jeruzalem"
+   ],
+   "exp": "Huram zorgt voor het hakken en het vervoer over zee, Salomo haalt het op.",
+   "passage": {
+    "chapter": 2,
+    "from": 16,
+    "to": 16
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op wat elke koning over God zegt. Hoe klinkt Salomo, en hoe klinkt Huram?",
+   "passages": [
+    {
+     "chapter": 2,
+     "from": 3,
+     "to": 7
+    },
+    {
+     "chapter": 2,
+     "from": 11,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_2_wie",
+   "kind": "Wie is het?",
+   "q": "Mijn moeder komt uit Dan, mijn vader uit Tyrus, en ik ben een knappe vakman. Wie ben ik?",
+   "options": [
+    "Bezaleël",
+    "Huram, de koning",
+    "Huram-Abi"
+   ],
+   "answer": 2,
+   "exp": "Huram de koning stuurt deze vakman naar Salomo.",
+   "passage": {
+    "chapter": 2,
+    "from": 13,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_2_huram",
+   "kind": "Meerkeuze",
+   "q": "Waarin ziet Huram dat de HEER van zijn volk houdt?",
+   "options": [
+    "In het hout dat in de Libanon groeit",
+    "In de wijze koning die Hij hun geeft",
+    "In de grote hoeveelheid olie en wijn"
+   ],
+   "answer": 1,
+   "exp": "Dat Salomo over hen regeert, noemt hij een teken van Gods liefde.",
+   "passage": {
+    "chapter": 2,
+    "from": 11,
+    "to": 12
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_2_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom hoort de zin over de hemel bij een brief over hout en vakmensen?",
+   "options": [
+    "Zo zegt Salomo dat groot bouwen God niet klein maakt",
+    "Zo vraagt Salomo om toestemming van Huram",
+    "Zo legt Salomo uit dat de bouw niet doorgaat"
+   ],
+   "answer": 0,
+   "exp": "Hij bouwt groot voor God, en weet tegelijk dat God groter is dan elk gebouw.",
+   "passage": {
+    "chapter": 2,
+    "from": 5,
+    "to": 6
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_2_koppel",
+   "pairs": [
+    [
+     "Libanon",
+     "Het hout wordt gehakt"
+    ],
+    [
+     "Vlotten",
+     "Het hout gaat over zee"
+    ],
+    [
+     "Tarwe en olie",
+     "Loon voor de houthakkers"
+    ]
+   ],
+   "exp": "Zo werken Juda en Tyrus samen aan het huis.",
+   "passage": {
+    "chapter": 2,
+    "from": 8,
+    "to": 16
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een echo van de tent",
+   "body": "Bij de tent in de woestijn was er een vakman, Bezaleël, die met goud, zilver en koper kon werken. Nu komt er weer zo'n man. Veel uitleggers denken dat de schrijver zo de tempel naast de tent van Mozes zet.",
+   "passages": [
+    {
+     "book": "Exodus",
+     "chapter": 31,
+     "from": 1,
+     "to": 5
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Salomo weet wat hij zelf niet kan en vraagt om hulp. Bij welk werk zou jij hulp van een ander kunnen gebruiken?"
+  }
+ ]
+}

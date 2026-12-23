@@ -1,0 +1,267 @@
+{
+ "title": "Sterk en dan trots",
+ "chapter": 26,
+ "book": "2 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een lange regering",
+   "body": "Uzzia wordt jong koning en regeert lang. In het boek Koningen heet hij ook Azaria. Kronieken vertelt veel over zijn succes, en over wat daarna misging.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Uzzia",
+     "value": "Koning van Juda, zoon van Amazia"
+    },
+    {
+     "icon": "pray",
+     "label": "Reukwerk",
+     "value": "Geurige stof die als gave aan God verbrand wordt"
+    },
+    {
+     "icon": "people",
+     "label": "Priesters",
+     "value": "Nakomelingen van Aäron, zij brengen het reukwerk"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-2-kronieken_26_context",
+   "kind": "Meerkeuze",
+   "q": "Wie mogen in de tempel reukwerk verbranden?",
+   "options": [
+    "Alle koningen uit de familie van David",
+    "De priesters uit de familie van Aäron",
+    "Iedere man die een offer meebrengt"
+   ],
+   "answer": 1,
+   "exp": "Die taak is voor de priesters apart gezet.",
+   "passage": {
+    "chapter": 26,
+    "from": 18,
+    "to": 18
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 2 Kronieken 26",
+   "scenes": [
+    {
+     "title": "Zoeken en bloeien",
+     "ref": "2 Kronieken 26:1-8",
+     "icon": "search",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Uzzia doet wat goed is. Hij zoekt God in de tijd van Zacharia, een man die veel van God begreep. Zolang hij de HEER zoekt, geeft God hem voorspoed."
+      },
+      {
+       "k": "text",
+       "text": "God helpt hem tegen de Filistijnen en andere volken. Zijn naam wordt bekend tot bij Egypte."
+      },
+      {
+       "k": "ask",
+       "q": "Waar komt Uzzia's voorspoed volgens de tekst vandaan?",
+       "options": [
+        "Van geschenken uit Egypte",
+        "Van God, die hem helpt",
+        "Van het leger van Israël"
+       ],
+       "answer": 1,
+       "reply": "De schrijver noemt steeds God als de bron."
+      }
+     ]
+    },
+    {
+     "title": "Een sterk land",
+     "ref": "2 Kronieken 26:9-15",
+     "icon": "mountain",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Hij bouwt torens en graaft putten. Hij houdt van het boerenwerk. Zijn leger is goed uitgerust."
+      },
+      {
+       "k": "text",
+       "text": "Op de muren komen slimme toestellen die pijlen en stenen schieten. Hij wordt op een bijzondere manier geholpen, totdat hij sterk is."
+      }
+     ]
+    },
+    {
+     "title": "Over de grens",
+     "ref": "2 Kronieken 26:16-21",
+     "icon": "warning",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Als hij sterk is, wordt hij trots. Hij gaat de tempel in om zelf reukwerk te branden. De priester Azaria en anderen houden hem tegen: dit is niet uw taak."
+      },
+      {
+       "k": "text",
+       "text": "Uzzia wordt kwaad. Op dat moment komt er een huidziekte, melaatsheid, op zijn voorhoofd. Hij moet de tempel uit."
+      },
+      {
+       "k": "text",
+       "text": "Tot zijn dood woont hij apart. Zijn zoon Jotham bestuurt het volk."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet Uzzia als de priesters hem tegenhouden?",
+       "options": [
+        "Hij wordt boos op hen",
+        "Hij vraagt hun vergeving",
+        "Hij verlaat rustig de tempel"
+       ],
+       "answer": 0,
+       "reply": "Hij wil niet horen dat hier een grens ligt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-2-kronieken_26_volgorde",
+   "q": "Zet het verhaal in de goede volgorde.",
+   "items": [
+    "Uzzia zoekt God",
+    "Hij wordt sterk en bekend",
+    "Hij gaat zelf reukwerk branden",
+    "Hij woont apart"
+   ],
+   "exp": "Na de voorspoed komt de trots, en die heeft gevolgen.",
+   "passage": {
+    "chapter": 26,
+    "from": 5,
+    "to": 21
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk naar het woordje maar aan het begin. Wat verandert er vanaf dat punt?",
+   "passages": [
+    {
+     "chapter": 26,
+     "from": 16,
+     "to": 21
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_26_keer",
+   "kind": "Meerkeuze",
+   "q": "Wanneer gaat het mis met Uzzia?",
+   "options": [
+    "Als hij sterk geworden is en trots wordt",
+    "Als hij nog jong is en niets weet",
+    "Als hij een oorlog tegen Israël verliest"
+   ],
+   "answer": 0,
+   "exp": "Juist zijn kracht wordt een gevaar.",
+   "passage": {
+    "chapter": 26,
+    "from": 16,
+    "to": 16
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_26_priesters",
+   "kind": "Denkvraag",
+   "q": "Waarom is het moedig wat de priesters doen?",
+   "options": [
+    "Ze nemen het leger van de koning over",
+    "Ze verlaten de tempel uit angst voor hem",
+    "Ze spreken de koning tegen over wat niet mag"
+   ],
+   "answer": 2,
+   "exp": "Ze staan voor Gods regel, ook tegenover een machtige koning.",
+   "passage": {
+    "chapter": 26,
+    "from": 17,
+    "to": 18
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_26_ziek",
+   "kind": "Meerkeuze",
+   "q": "Hoe leeft Uzzia na zijn ziekte?",
+   "options": [
+    "Gewoon in zijn paleis, zoals eerst",
+    "Apart, terwijl zijn zoon bestuurt",
+    "In de tempel, bij de priesters"
+   ],
+   "answer": 1,
+   "exp": "Hij woont apart en zijn zoon neemt het bestuur waar.",
+   "passage": {
+    "chapter": 26,
+    "from": 21,
+    "to": 21
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_26_koppel",
+   "pairs": [
+    [
+     "Zacharia",
+     "Leeft als Uzzia God zoekt"
+    ],
+    [
+     "Azaria",
+     "Priester die de koning stopt"
+    ],
+    [
+     "Jotham",
+     "Bestuurt in plaats van zijn vader"
+    ]
+   ],
+   "exp": "Drie mensen uit drie fasen van zijn leven.",
+   "passage": {
+    "chapter": 26,
+    "from": 5,
+    "to": 21
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Het jaar dat Uzzia stierf",
+   "body": "De profeet Jesaja ziet God op een hoge troon in het jaar waarin Uzzia sterft. Een aardse koning gaat heen, de HEER regeert. In dit hoofdstuk hoort ziekte bij deze ene daad. Het zegt niets over iedere zieke.",
+   "passages": [
+    {
+     "book": "Jesaja",
+     "chapter": 6,
+     "from": 1,
+     "to": 1
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Succes veranderde Uzzia. Wat helpt jou om klein te blijven als iets goed gaat?"
+  }
+ ]
+}

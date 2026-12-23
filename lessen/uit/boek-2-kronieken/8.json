@@ -1,0 +1,289 @@
+{
+ "title": "Steden, offers en schepen",
+ "chapter": 8,
+ "book": "2 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Na de grote bouw",
+   "body": "De tempel en het paleis zijn klaar. Dit hoofdstuk laat zien wat Salomo daarna doet: steden bouwen, mensen aan het werk zetten, de dienst in de tempel regelen en schepen uitsturen.",
+   "facts": [
+    {
+     "icon": "house",
+     "label": "Voorraadsteden",
+     "value": "Steden waar goederen worden opgeslagen."
+    },
+    {
+     "icon": "road",
+     "label": "Wagensteden",
+     "value": "Plaatsen voor strijdwagens en paarden."
+    },
+    {
+     "icon": "calendar",
+     "label": "Vaste feesten",
+     "value": "Dagen en weken die elk jaar terugkomen."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-2-kronieken_8_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is een voorraadstad?",
+   "options": [
+    "Een stad waar alleen priesters wonen",
+    "Een stad om goederen te bewaren",
+    "Een stad waar schepen worden gebouwd"
+   ],
+   "answer": 1,
+   "exp": "Salomo bouwt zulke steden voor de opslag in zijn rijk.",
+   "passage": {
+    "chapter": 8,
+    "from": 4,
+    "to": 4
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 2 Kronieken 8",
+   "scenes": [
+    {
+     "title": "Bouwen in het hele land",
+     "ref": "2 Kronieken 8:1-10",
+     "icon": "road",
+     "place": "Jeruzalem",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Salomo bouwt de steden uit die Huram hem gaf en laat er Israëlieten wonen. Hij verovert Hamath-Zoba en bouwt Tadmor in de woestijn."
+      },
+      {
+       "k": "text",
+       "text": "Ook komen er versterkte steden, voorraadsteden en plaatsen voor wagens en ruiters."
+      },
+      {
+       "k": "text",
+       "text": "Het slavenwerk laat hij doen door overgebleven volken die niet bij Israël horen. Israëlieten zijn zijn soldaten en leiders."
+      },
+      {
+       "k": "ask",
+       "q": "Welke taak krijgen de Israëlieten volgens dit hoofdstuk?",
+       "options": [
+        "Soldaat en leider zijn",
+        "Als slaaf stenen dragen",
+        "Als zeeman goud halen"
+       ],
+       "answer": 0,
+       "reply": "Het slavenwerk ligt bij anderen. Israëlieten dienen als soldaten en leiders."
+      }
+     ]
+    },
+    {
+     "title": "Een huis apart",
+     "ref": "2 Kronieken 8:11-11",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De dochter van de farao, zijn vrouw, verhuist uit de stad van David naar een eigen huis."
+      },
+      {
+       "k": "text",
+       "text": "Salomo vindt dat zij niet in het huis van David moet wonen, omdat de plaatsen waar de ark is geweest heilig zijn."
+      },
+      {
+       "k": "ask",
+       "q": "Welke reden geeft Salomo voor de verhuizing van zijn vrouw?",
+       "options": [
+        "Haar oude huis was te klein geworden",
+        "De farao had om een beter huis gevraagd",
+        "De plaatsen waar de ark kwam zijn heilig"
+       ],
+       "answer": 2,
+       "reply": "Kronieken noemt heiligheid als reden."
+      }
+     ]
+    },
+    {
+     "title": "De dienst op orde",
+     "ref": "2 Kronieken 8:12-16",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Salomo brengt offers zoals Mozes had bevolen: elke dag, op de sabbat en bij de drie grote feesten."
+      },
+      {
+       "k": "text",
+       "text": "De taken van priesters, Levieten en poortwachters regelt hij zoals David had gezegd. Zo is het werk aan het huis van de HEER voltooid."
+      }
+     ]
+    },
+    {
+     "title": "Naar de zee",
+     "ref": "2 Kronieken 8:17-18",
+     "icon": "water",
+     "place": "Ezion-geber",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Salomo gaat naar Ezion-Geber en Elath in Edom. Huram stuurt schepen en ervaren zeelieden. Samen halen zij goud uit Ofir."
+      },
+      {
+       "k": "text",
+       "text": "Zo reikt het werk van Salomo ook over het water, met hulp van mensen die de zee kennen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "Tot ver van Jeruzalem",
+   "focus": [
+    "Tadmor",
+    "Jeruzalem",
+    "Ezion-geber"
+   ],
+   "notes": {
+    "Tadmor": "Een stad in de woestijn die Salomo bouwt (8:4).",
+    "Jeruzalem": "Het midden van het rijk, met de tempel (8:6).",
+    "Ezion-geber": "Aan de zee in Edom, van waar de schepen gaan (8:17-18)."
+   },
+   "tasks": [
+    {
+     "q": "Welke stad bouwt Salomo in de woestijn?",
+     "place": "Tadmor",
+     "exp": "Hij bouwt Tadmor in de woestijn (8:4)."
+    },
+    {
+     "q": "Van welke kant gaan de schepen uit?",
+     "place": "Ezion-geber",
+     "exp": "Bij Ezion-Geber aan de zee in Edom (8:17)."
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op de namen Mozes en David. Wat komt van wie in de dienst van de tempel?",
+   "passages": [
+    {
+     "chapter": 8,
+     "from": 12,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_8_orde",
+   "kind": "Meerkeuze",
+   "q": "Naar wiens voorbeeld regelt Salomo de taken van priesters en Levieten?",
+   "options": [
+    "Naar dat van zijn vader David",
+    "Naar dat van koning Huram",
+    "Naar dat van de farao"
+   ],
+   "answer": 0,
+   "exp": "David had de dienst zo geordend, en daar houdt men zich aan.",
+   "passage": {
+    "chapter": 8,
+    "from": 14,
+    "to": 15
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_8_waar",
+   "kind": "Waar of onwaar",
+   "q": "De schepen varen zonder hulp van buiten Israël.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Huram stuurt schepen en mensen die de zee kennen.",
+   "passage": {
+    "chapter": 8,
+    "from": 18,
+    "to": 18
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_8_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom staat de dienst van de tempel midden tussen steden en schepen?",
+   "options": [
+    "Ook na de bouw blijft het eren van God een vaste zaak",
+    "De schrijver wil zeggen dat de schepen offers vervoeren",
+    "De tempel is nog steeds niet afgebouwd"
+   ],
+   "answer": 0,
+   "exp": "Het huis is pas echt in gebruik als de dienst geregeld doorgaat.",
+   "passage": {
+    "chapter": 8,
+    "from": 12,
+    "to": 16
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_8_koppel",
+   "pairs": [
+    [
+     "Tadmor",
+     "Stad in de woestijn"
+    ],
+    [
+     "Ofir",
+     "Daar komt goud vandaan"
+    ],
+    [
+     "Mozes",
+     "Gebod over de offers"
+    ]
+   ],
+   "exp": "Namen uit dit hoofdstuk en waar ze bij horen.",
+   "passage": {
+    "chapter": 8,
+    "from": 4,
+    "to": 18
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Huram gaf steden",
+   "body": "In 1 Koningen 9 geeft Salomo steden aan Hiram. Hier gaat het om steden die Salomo van Huram heeft gekregen. Uitleggers verklaren dat verschillend, bijvoorbeeld dat Huram ze later teruggaf. Kronieken zelf legt het niet uit.",
+   "passages": [
+    {
+     "book": "1 Koningen",
+     "chapter": 9,
+     "from": 10,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Salomo geeft de dienst aan God een vaste plek naast al zijn andere werk. Heeft iets wat jij belangrijk vindt zo'n vaste plek?"
+  }
+ ]
+}

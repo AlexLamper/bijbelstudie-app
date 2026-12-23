@@ -1,0 +1,288 @@
+{
+ "title": "Zingen, en dan de wolk",
+ "chapter": 5,
+ "book": "2 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "De ark komt thuis",
+   "body": "Het bouwwerk is klaar. Toch is het huis nog niet af: de ark ontbreekt. Dat is de kist van het verbond, het teken van Gods afspraak met Israël. Zij moet nog naar de tempel.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Levieten",
+     "value": "Een stam met taken bij de tempel, zoals dragen en zingen."
+    },
+    {
+     "icon": "mountain",
+     "label": "Sion",
+     "value": "Hier de stad van David, waar de ark nog is."
+    },
+    {
+     "icon": "calendar",
+     "label": "Zevende maand",
+     "value": "De maand van een groot feest."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-2-kronieken_5_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom moet de ark nog gebracht worden?",
+   "options": [
+    "Zij is nog in het land van de Filistijnen",
+    "Zij moet eerst door Huram gemaakt worden",
+    "Zij staat nog in de stad van David"
+   ],
+   "answer": 2,
+   "exp": "De ark staat in Sion, de stad van David. Nu gaat zij omhoog naar de tempel.",
+   "passage": {
+    "chapter": 5,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 2 Kronieken 5",
+   "scenes": [
+    {
+     "title": "Iedereen komt",
+     "ref": "2 Kronieken 5:1-6",
+     "icon": "people",
+     "place": "Jeruzalem",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Salomo brengt eerst het zilver, het goud en de voorwerpen die David aan God had gegeven naar de schatkamers."
+      },
+      {
+       "k": "text",
+       "text": "Dan roept hij de leiders bijeen. De Levieten tillen de ark op. Priesters en Levieten brengen ook de oude tent en de heilige voorwerpen mee."
+      },
+      {
+       "k": "text",
+       "text": "De koning en het volk offeren zoveel schapen en runderen dat niemand ze kan tellen."
+      },
+      {
+       "k": "ask",
+       "q": "Wie tillen de ark op om haar naar de tempel te brengen?",
+       "options": [
+        "De Levieten",
+        "De soldaten van Salomo",
+        "De vakmensen van Huram"
+       ],
+       "answer": 0,
+       "reply": "Het dragen van de ark is hun taak."
+      }
+     ]
+    },
+    {
+     "title": "Onder de vleugels",
+     "ref": "2 Kronieken 5:7-10",
+     "icon": "scroll",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De priesters zetten de ark in het allerheiligste, onder de vleugels van de cherubs."
+      },
+      {
+       "k": "text",
+       "text": "In de ark liggen alleen de twee stenen platen die Mozes bij Horeb erin legde. Ze horen bij het verbond dat de HEER met Israël sloot."
+      }
+     ]
+    },
+    {
+     "title": "Een stem",
+     "ref": "2 Kronieken 5:11-13",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan klinkt muziek. Levieten in fijn linnen staan met cimbalen, luiten en harpen bij het altaar. Priesters blazen op trompetten."
+      },
+      {
+       "k": "text",
+       "text": "Zij klinken samen als een stem en prijzen de HEER, omdat Hij goed is en zijn trouw voor altijd duurt."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 5,
+        "from": 13,
+        "to": 13
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat gebeurt er terwijl zij samen de HEER prijzen?",
+       "options": [
+        "Het altaar valt om door het lawaai",
+        "De ark gaat terug naar Sion",
+        "Het huis wordt vervuld met een wolk"
+       ],
+       "answer": 2,
+       "reply": "De schrijver verbindt de wolk met het moment van de lofzang."
+      }
+     ]
+    },
+    {
+     "title": "Geen dienst meer mogelijk",
+     "ref": "2 Kronieken 5:14-14",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De priesters kunnen niet blijven staan om hun werk te doen. De heerlijkheid van de HEER vult zijn huis."
+      },
+      {
+       "k": "text",
+       "text": "Zo eindigt het hoofdstuk: niet met een toespraak van de koning, maar met God die zelf aanwezig is."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-2-kronieken_5_volgorde",
+   "q": "Wat gebeurt er na elkaar?",
+   "items": [
+    "De leiders komen bijeen",
+    "De ark gaat naar haar plaats",
+    "Zangers en trompetten prijzen God",
+    "De wolk vult het huis"
+   ],
+   "exp": "Eerst komt de ark op haar plaats, dan klinkt de lof en komt de wolk.",
+   "passage": {
+    "chapter": 5,
+    "from": 2,
+    "to": 14
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees hardop als dat kan. Hoeveel verschillende geluiden en mensen kom je tegen voordat de wolk komt?",
+   "passages": [
+    {
+     "chapter": 5,
+     "from": 11,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_5_zang",
+   "kind": "Meerkeuze",
+   "q": "Waarom zingen de Levieten volgens het lied dat de HEER goed te prijzen is?",
+   "options": [
+    "Omdat het gebouw zo mooi is geworden",
+    "Omdat zijn trouw voor altijd duurt",
+    "Omdat Salomo de rijkste koning is"
+   ],
+   "answer": 1,
+   "exp": "Het lied gaat niet over de tempel of de koning, maar over wie God is.",
+   "passage": {
+    "chapter": 5,
+    "from": 13,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_5_ark",
+   "kind": "Waar of onwaar",
+   "q": "In de ark ligt het goud dat David bewaarde.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Er liggen alleen de twee stenen platen in. Het goud ging naar de schatkamers.",
+   "passage": {
+    "chapter": 5,
+    "from": 10,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_5_denk",
+   "kind": "Denkvraag",
+   "q": "Wat laat het zien dat de priesters niet kunnen blijven staan?",
+   "options": [
+    "Dat God zelf het huis in bezit neemt en groter is dan hun dienst",
+    "Dat de priesters iets verkeerd hebben gedaan bij de ark",
+    "Dat de muziek te luid was om door te werken"
+   ],
+   "answer": 0,
+   "exp": "Hun werk stopt omdat de heerlijkheid van de HEER er is.",
+   "passage": {
+    "chapter": 5,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_5_koppel",
+   "pairs": [
+    [
+     "Levieten",
+     "Dragen de ark en zingen"
+    ],
+    [
+     "Priesters",
+     "Zetten de ark op haar plaats"
+    ],
+    [
+     "Twee platen",
+     "De inhoud van de ark"
+    ]
+   ],
+   "exp": "Mensen en dingen rond de intocht van de ark.",
+   "passage": {
+    "chapter": 5,
+    "from": 4,
+    "to": 13
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Zoals bij de tent",
+   "body": "Toen Mozes de tent klaar had, kwam er ook een wolk en kon hij niet naar binnen. Nu gebeurt iets vergelijkbaars bij de tempel. Veel uitleggers zien hierin dat God die met zijn volk door de woestijn trok, nu ook hier wil wonen.",
+   "passages": [
+    {
+     "book": "Exodus",
+     "chapter": 40,
+     "from": 34,
+     "to": 35
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Hier worden veel stemmen een stem. Waar heb jij gemerkt dat samen zingen of spreken iets met je deed?"
+  }
+ ]
+}

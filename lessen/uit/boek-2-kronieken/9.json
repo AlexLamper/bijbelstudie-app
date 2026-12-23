@@ -1,0 +1,288 @@
+{
+ "title": "Op Gods troon gezet",
+ "chapter": 9,
+ "book": "2 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het slot van Salomo",
+   "body": "Dit is het laatste hoofdstuk over Salomo. Een koningin uit Scheba komt hem testen, de rijkdom wordt beschreven en dan sterft hij. Kronieken vertelt hier niets over andere goden in zijn ouderdom.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Scheba",
+     "value": "Een rijk land ver van Israël, volgens velen in Zuid-Arabië."
+    },
+    {
+     "icon": "question",
+     "label": "Raadsels",
+     "value": "Moeilijke vragen om iemands wijsheid te testen."
+    },
+    {
+     "icon": "grain",
+     "label": "Specerijen",
+     "value": "Kostbare geurige stoffen."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-2-kronieken_9_context",
+   "kind": "Meerkeuze",
+   "q": "Waarvoor komt de koningin van Scheba?",
+   "options": [
+    "Om Salomo met raadsels te testen",
+    "Om hulp te vragen in een oorlog",
+    "Om te helpen bij de tempelbouw"
+   ],
+   "answer": 0,
+   "exp": "Zij heeft over hem gehoord en wil het zelf onderzoeken.",
+   "passage": {
+    "chapter": 9,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 2 Kronieken 9",
+   "scenes": [
+    {
+     "title": "Vragen en zien",
+     "ref": "2 Kronieken 9:1-4",
+     "icon": "question",
+     "place": "Jeruzalem",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De koningin komt met kamelen vol specerijen, goud en edelstenen. Ze bespreekt alles wat haar bezighoudt, en Salomo kan alles uitleggen."
+      },
+      {
+       "k": "text",
+       "text": "Ze ziet zijn wijsheid, het huis, de maaltijden en de dienaren. Ze is er helemaal van onder de indruk."
+      }
+     ]
+    },
+    {
+     "title": "Wat zij zegt",
+     "ref": "2 Kronieken 9:5-12",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Zij geeft toe dat ze de verhalen eerst niet geloofde. Nu ziet ze dat ze nog niet de helft had gehoord."
+      },
+      {
+       "k": "text",
+       "text": "Dan prijst ze de HEER. God heeft Salomo op zijn troon gezet als koning voor de HEER, omdat Hij Israël liefheeft, om recht te doen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 9,
+        "from": 8,
+        "to": 8
+       }
+      },
+      {
+       "k": "text",
+       "text": "Daarna geeft zij geschenken, krijgt zelf wat zij wenst en reist naar huis."
+      },
+      {
+       "k": "ask",
+       "q": "Van wie is de troon volgens de koningin?",
+       "options": [
+        "Van Salomo en zijn nakomelingen",
+        "Van God, de HEER",
+        "Van het volk Israël"
+       ],
+       "answer": 1,
+       "reply": "Salomo zit er als koning namens God."
+      }
+     ]
+    },
+    {
+     "title": "Goud en eer",
+     "ref": "2 Kronieken 9:13-28",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Er komt veel goud binnen. Salomo maakt gouden schilden en een ivoren troon met leeuwen. Schepen brengen kostbare dingen en dieren."
+      },
+      {
+       "k": "text",
+       "text": "Koningen komen om de wijsheid te horen die God in zijn hart heeft gegeven, en brengen geschenken."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom komen koningen van ver naar Salomo?",
+       "options": [
+        "Om de wijsheid te horen die God hem gaf",
+        "Om hem om soldaten en wapens te vragen",
+        "Om in Jeruzalem paarden te verkopen"
+       ],
+       "answer": 0,
+       "reply": "Zijn wijsheid trekt mensen, en die wijsheid komt van God."
+      }
+     ]
+    },
+    {
+     "title": "Het einde",
+     "ref": "2 Kronieken 9:29-31",
+     "icon": "scroll",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Voor de rest verwijst de schrijver naar geschriften van profeten, zoals Nathan en Ahia."
+      },
+      {
+       "k": "text",
+       "text": "Salomo sterft en wordt in de stad van David begraven. Zijn zoon Rehabeam wordt koning."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-2-kronieken_9_volgorde",
+   "q": "Hoe verloopt het bezoek en het slot?",
+   "items": [
+    "De koningin stelt haar vragen",
+    "Zij prijst de HEER",
+    "Zij reist terug naar huis",
+    "Salomo sterft"
+   ],
+   "exp": "Het bezoek eindigt met haar vertrek. Aan het slot volgt de dood van Salomo.",
+   "passage": {
+    "chapter": 9,
+    "from": 1,
+    "to": 31
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees de woorden van de koningin. Over wie spreekt ze het meest: over Salomo, zijn mensen of God?",
+   "passages": [
+    {
+     "chapter": 9,
+     "from": 5,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_9_helft",
+   "kind": "Meerkeuze",
+   "q": "Wat merkt de koningin als zij Salomo zelf ontmoet?",
+   "options": [
+    "Dat de verhalen overdreven waren",
+    "Dat de werkelijkheid groter is dan de verhalen",
+    "Dat zij zelf wijzer is dan hij"
+   ],
+   "answer": 1,
+   "exp": "Nog niet de helft was haar verteld.",
+   "passage": {
+    "chapter": 9,
+    "from": 5,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_9_waar",
+   "kind": "Waar of onwaar",
+   "q": "Volgens dit hoofdstuk kwam Salomo's wijsheid van God.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "De koningen komen voor de wijsheid die God in zijn hart gaf.",
+   "passage": {
+    "chapter": 9,
+    "from": 23,
+    "to": 23
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_9_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom is het belangrijk dat Salomo op Gods troon zit?",
+   "options": [
+    "Dan moet hij regeren zoals God wil, met recht",
+    "Dan hoeft hij nooit verantwoording te geven",
+    "Dan wordt hij zelf als een god vereerd"
+   ],
+   "answer": 0,
+   "exp": "De troon is geleend. Daarom hoort er een taak bij: recht en gerechtigheid.",
+   "passage": {
+    "chapter": 9,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_9_koppel",
+   "pairs": [
+    [
+     "Nathan",
+     "Profeet bij wie meer te lezen is"
+    ],
+    [
+     "Rehabeam",
+     "Koning na Salomo"
+    ],
+    [
+     "Scheba",
+     "Land van de koningin"
+    ]
+   ],
+   "exp": "Namen uit het slot van Salomo's verhaal.",
+   "passage": {
+    "chapter": 9,
+    "from": 1,
+    "to": 31
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Meer dan Salomo",
+   "body": "Jezus noemt deze koningin later. Zij kwam van ver om de wijsheid van Salomo te horen. Daarna zegt Hij dat er bij Hem meer is dan Salomo.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 12,
+     "from": 42,
+     "to": 42
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "De koningin komt met haar eigen vragen en durft ze te stellen. Welke vraag draag jij al een tijd met je mee?"
+  }
+ ]
+}

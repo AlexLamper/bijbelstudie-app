@@ -1,0 +1,290 @@
+{
+ "title": "Niet met heel zijn hart",
+ "chapter": 25,
+ "book": "2 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een half goede koning",
+   "body": "Amazia doet wat goed is, maar niet met een volkomen hart. Dat oordeel staat aan het begin. Het verhaal laat zien wat dat betekent.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Amazia",
+     "value": "Koning van Juda, zoon van Joas"
+    },
+    {
+     "icon": "scroll",
+     "label": "Man van God",
+     "value": "Een boodschapper die namens God spreekt"
+    },
+    {
+     "icon": "mountain",
+     "label": "Seïr",
+     "value": "Het bergland van de Edomieten"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-2-kronieken_25_context",
+   "kind": "Meerkeuze",
+   "q": "Welk oordeel geeft de schrijver aan het begin over Amazia?",
+   "options": [
+    "Hij doet goed, maar niet met heel zijn hart",
+    "Hij doet van begin tot eind alleen kwaad",
+    "Hij is de beste koning die Juda ooit had"
+   ],
+   "answer": 0,
+   "exp": "Dat ene zinnetje kleurt de rest van het verhaal.",
+   "passage": {
+    "chapter": 25,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 2 Kronieken 25",
+   "scenes": [
+    {
+     "title": "Huurlingen uit Israël",
+     "ref": "2 Kronieken 25:5-10",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Amazia telt zijn leger en huurt voor veel zilver soldaten uit Israël. Dan komt een man van God: neem hen niet mee, want de HEER is niet met hen."
+      },
+      {
+       "k": "text",
+       "text": "Amazia vraagt wat er dan met het betaalde geld gebeurt. Het antwoord: de HEER kan jou veel meer geven dan dat. Amazia stuurt de soldaten naar huis. Zij zijn woedend."
+      },
+      {
+       "k": "ask",
+       "q": "Waar maakt Amazia zich zorgen over?",
+       "options": [
+        "Over het geld dat hij al betaald heeft",
+        "Over de veiligheid van de tempel",
+        "Over de gezondheid van zijn zoon"
+       ],
+       "answer": 0,
+       "reply": "Toch luistert hij hier, ook al kost het hem veel."
+      }
+     ]
+    },
+    {
+     "title": "Goden van de verliezers",
+     "ref": "2 Kronieken 25:11-16",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Amazia verslaat de mannen van Seïr, met veel geweld. Intussen plunderen de weggestuurde soldaten steden in Juda."
+      },
+      {
+       "k": "text",
+       "text": "Terug neemt Amazia de goden van Seïr mee en buigt voor ze. Een profeet vraagt: waarom zoek je goden die hun eigen volk niet konden redden?"
+      },
+      {
+       "k": "text",
+       "text": "De koning snoert hem de mond. De profeet zegt nog dat God hem zal laten vallen, omdat hij niet luistert."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is volgens de profeet vreemd aan de keuze van Amazia?",
+       "options": [
+        "Die goden zijn veel te duur om te bewaren",
+        "Die goden horen bij het rijk van Israël",
+        "Die goden konden hun eigen volk niet redden"
+       ],
+       "answer": 2,
+       "reply": "Hij had juist gezien dat die goden niets konden doen."
+      }
+     ]
+    },
+    {
+     "title": "De distel",
+     "ref": "2 Kronieken 25:17-24",
+     "icon": "mountain",
+     "place": "Beth-shemesh",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Amazia daagt koning Joas van Israël uit. Joas antwoordt met een verhaaltje over een distel die door een wild dier wordt vertrapt. Blijf thuis, zegt hij."
+      },
+      {
+       "k": "text",
+       "text": "Amazia luistert weer niet. De schrijver zegt: dat kwam van God, omdat hij de goden van Edom had gezocht. Juda verliest, Jeruzalem raakt muur en schatten kwijt."
+      }
+     ]
+    },
+    {
+     "title": "Het slot",
+     "ref": "2 Kronieken 25:25-28",
+     "icon": "road",
+     "place": "Lachis",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nadat Amazia zich van de HEER had afgekeerd, spannen mensen in Jeruzalem tegen hem samen. Hij vlucht naar Lachis en wordt daar gedood."
+      },
+      {
+       "k": "text",
+       "text": "Zijn lichaam wordt op paarden teruggebracht en bij zijn voorouders begraven."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-2-kronieken_25_volgorde",
+   "q": "Wat gebeurt er na elkaar?",
+   "items": [
+    "Amazia huurt soldaten",
+    "Hij stuurt ze naar huis",
+    "Hij buigt voor vreemde goden",
+    "Juda verliest van Israël"
+   ],
+   "exp": "Eerst luistert hij, later niet meer.",
+   "passage": {
+    "chapter": 25,
+    "from": 6,
+    "to": 22
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vergelijk de twee boodschappers. Hoe reageert Amazia op de eerste, en hoe op de tweede?",
+   "passages": [
+    {
+     "chapter": 25,
+     "from": 7,
+     "to": 10
+    },
+    {
+     "chapter": 25,
+     "from": 14,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_25_geld",
+   "kind": "Meerkeuze",
+   "q": "Wat antwoordt de man van God op de zorg over het geld?",
+   "options": [
+    "De soldaten moeten alles terugbetalen",
+    "God kan veel meer geven dan dat",
+    "Geld is voor een koning nooit belangrijk"
+   ],
+   "answer": 1,
+   "exp": "Vertrouwen op God weegt zwaarder dan het verlies.",
+   "passage": {
+    "chapter": 25,
+    "from": 9,
+    "to": 9
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_25_tweede",
+   "kind": "Meerkeuze",
+   "q": "Hoe reageert Amazia op de tweede profeet?",
+   "options": [
+    "Hij doet wat de profeet zegt",
+    "Hij beloont hem met zilver",
+    "Hij laat hem zwijgen"
+   ],
+   "answer": 2,
+   "exp": "Na de overwinning laat hij de profeet zwijgen.",
+   "passage": {
+    "chapter": 25,
+    "from": 15,
+    "to": 16
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_25_denk",
+   "kind": "Denkvraag",
+   "q": "Wat laat het leven van Amazia zien over een half hart?",
+   "options": [
+    "Wie eerst gehoorzaamt, kan later toch afdwalen",
+    "Wie een keer luistert, zal dat altijd blijven doen",
+    "Wie een leger heeft, hoeft niet te luisteren"
+   ],
+   "answer": 0,
+   "exp": "Hij begint met luisteren en eindigt met zich afkeren.",
+   "passage": {
+    "chapter": 25,
+    "from": 2,
+    "to": 27
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_25_koppel",
+   "pairs": [
+    [
+     "Seïr",
+     "Land waarvan hij goden meeneemt"
+    ],
+    [
+     "Joas",
+     "Vertelt over een distel"
+    ],
+    [
+     "Lachis",
+     "Plaats waar Amazia sterft"
+    ]
+   ],
+   "exp": "Een land, een koning en een stad.",
+   "passage": {
+    "chapter": 25,
+    "from": 14,
+    "to": 27
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Waarom ging het mis?",
+   "body": "Ook Koningen vertelt over de distel en de nederlaag. Kronieken voegt de twee boodschappers en de vreemde goden toe. Zo verklaart de schrijver waarom Amazia niet meer wilde horen.",
+   "passages": [
+    {
+     "book": "2 Koningen",
+     "chapter": 14,
+     "from": 8,
+     "to": 11
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Amazia vroeg zich af wat het hem zou kosten. Wanneer weegt voor jou de prijs zwaar bij een goede keuze?"
+  }
+ ]
+}

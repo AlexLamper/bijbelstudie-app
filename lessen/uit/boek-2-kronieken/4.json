@@ -1,0 +1,263 @@
+{
+ "title": "Wat er nodig is voor de dienst",
+ "chapter": 4,
+ "book": "2 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Van gebouw naar gebruik",
+   "body": "Een tempel is geen museum. Er wordt geofferd, gewassen en licht gemaakt. Dit hoofdstuk somt de voorwerpen op die daarvoor nodig zijn, buiten op het plein en binnen.",
+   "facts": [
+    {
+     "icon": "house",
+     "label": "Voorhof",
+     "value": "Een open plein rond de tempel."
+    },
+    {
+     "icon": "water",
+     "label": "De zee",
+     "value": "Een heel groot koperen waterbekken."
+    },
+    {
+     "icon": "food",
+     "label": "Toonbroden",
+     "value": "Broden die steeds voor God op een tafel liggen."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-2-kronieken_4_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is de zee in de tempel?",
+   "options": [
+    "Een meer vlak buiten Jeruzalem",
+    "Een groot bekken met water",
+    "Een blauwe vloer in de grote zaal"
+   ],
+   "answer": 1,
+   "exp": "Zee is de naam van een heel groot koperen waterbekken.",
+   "passage": {
+    "chapter": 4,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 2 Kronieken 4",
+   "scenes": [
+    {
+     "title": "Buiten op het plein",
+     "ref": "2 Kronieken 4:1-6",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Er komt een groot koperen altaar. Ook komt er de zee, een rond bekken dat rust op twaalf koperen runderen. Die kijken naar de vier windstreken."
+      },
+      {
+       "k": "text",
+       "text": "Daarnaast zijn er tien wasvaten. Daarin wordt gespoeld wat bij het brandoffer hoort. De zee is voor de priesters, om zich te wassen."
+      },
+      {
+       "k": "ask",
+       "q": "Voor wie is het water van de zee?",
+       "options": [
+        "Voor de dieren die geofferd worden",
+        "Voor het volk dat op bezoek komt",
+        "Voor de priesters om zich te wassen"
+       ],
+       "answer": 2,
+       "reply": "Wie dienst doet bij God, wast zich eerst."
+      }
+     ]
+    },
+    {
+     "title": "Binnen en in de voorhoven",
+     "ref": "2 Kronieken 4:7-10",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Binnen komen tien gouden kandelaars en tien tafels, vijf rechts en vijf links."
+      },
+      {
+       "k": "text",
+       "text": "Er is een voorhof voor de priesters en een groot voorhof, met deuren die met koper bedekt zijn."
+      }
+     ]
+    },
+    {
+     "title": "Het werk van Huram",
+     "ref": "2 Kronieken 4:11-18",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Huram maakt potten, scheppen en schalen en voltooit zijn werk voor de koning. Het wordt gegoten in de vlakte van de Jordaan."
+      },
+      {
+       "k": "text",
+       "text": "Het is zo veel koper dat niemand meet hoe zwaar alles samen is."
+      }
+     ]
+    },
+    {
+     "title": "Het fijnste goud",
+     "ref": "2 Kronieken 4:19-22",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Voor binnen laat Salomo het gouden altaar maken, de tafels voor de toonbroden, de lampen en het kleine gereedschap. Zelfs de deuren zijn van goud."
+      },
+      {
+       "k": "text",
+       "text": "Zo is er verschil: veel van het werk van Huram is van koper, maar de voorwerpen voor binnen zijn van goud."
+      },
+      {
+       "k": "ask",
+       "q": "Welk materiaal hoort bij de voorwerpen binnen in het huis?",
+       "options": [
+        "Cederhout",
+        "Goud",
+        "Steen"
+       ],
+       "answer": 1,
+       "reply": "Binnen is alles van goud, tot de deuren toe."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vraag bij elk voorwerp: waar wordt het voor gebruikt? Sommige verzen zeggen dat er zelf bij.",
+   "passages": [
+    {
+     "chapter": 4,
+     "from": 1,
+     "to": 8
+    },
+    {
+     "chapter": 4,
+     "from": 19,
+     "to": 20
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_4_wasvat",
+   "kind": "Meerkeuze",
+   "q": "Wat wordt er in de tien wasvaten gedaan?",
+   "options": [
+    "Wat bij het brandoffer hoort wordt erin gespoeld",
+    "De priesters nemen er hun bad in",
+    "Het gegoten koper wordt erin afgekoeld"
+   ],
+   "answer": 0,
+   "exp": "De wasvaten zijn voor het offer, de zee is voor de priesters.",
+   "passage": {
+    "chapter": 4,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_4_waar",
+   "kind": "Waar of onwaar",
+   "q": "Het koper wordt precies gewogen en opgeschreven.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Er is zo veel dat het gewicht niet wordt nagegaan.",
+   "passage": {
+    "chapter": 4,
+    "from": 18,
+    "to": 18
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_4_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom zou een schrijver na de ballingschap al deze voorwerpen noemen?",
+   "options": [
+    "Om te tonen dat de dienst aan God een vaste orde heeft",
+    "Om zijn lezers het gieten van koper te leren",
+    "Om te zeggen dat alleen goud bij God telt"
+   ],
+   "answer": 0,
+   "exp": "Veel uitleggers denken dat hij de dienst van zijn eigen tijd verbindt met die van Salomo.",
+   "passage": {
+    "chapter": 4,
+    "from": 19,
+    "to": 22
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_4_koppel",
+   "pairs": [
+    [
+     "De zee",
+     "Priesters wassen zich"
+    ],
+    [
+     "De wasvaten",
+     "Spoelen van het offer"
+    ],
+    [
+     "De tafels",
+     "Plaats voor de toonbroden"
+    ]
+   ],
+   "exp": "Elk voorwerp heeft een eigen taak.",
+   "passage": {
+    "chapter": 4,
+    "from": 6,
+    "to": 19
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Wassen voor de dienst",
+   "body": "Al in de tijd van Mozes stond er bij de tent een koperen wasvat. Aäron en zijn zonen wasten daar hun handen en voeten. In de tempel van Salomo is het veel groter, maar de gedachte blijft: wie tot God nadert, doet dat niet achteloos.",
+   "passages": [
+    {
+     "book": "Exodus",
+     "chapter": 30,
+     "from": 18,
+     "to": 21
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "De priesters bereiden zich voor met water. Hoe maak jij je hoofd en hart klaar voor iets dat ertoe doet?"
+  }
+ ]
+}

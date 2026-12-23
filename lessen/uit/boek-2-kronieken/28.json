@@ -1,0 +1,289 @@
+{
+ "title": "Barmhartig voor de vijand",
+ "chapter": 28,
+ "book": "2 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een donkere regering",
+   "body": "Achaz volgt niet de weg van David. Juda wordt van alle kanten aangevallen. Midden in dat verhaal gebeurt iets verrassends in Samaria, de hoofdstad van Israël.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Achaz",
+     "value": "Koning van Juda, zoon van Jotham"
+    },
+    {
+     "icon": "scroll",
+     "label": "Oded",
+     "value": "Een profeet van de HEER in Samaria"
+    },
+    {
+     "icon": "people",
+     "label": "Broeders",
+     "value": "Israël en Juda zijn verwante volken"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-2-kronieken_28_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom worden Israël en Juda broeders genoemd?",
+   "options": [
+    "Het zijn verwante volken",
+    "Ze hebben samen één koning",
+    "Ze wonen in dezelfde stad"
+   ],
+   "answer": 0,
+   "exp": "Ze zijn familie van elkaar, ook al staan ze hier tegenover elkaar.",
+   "passage": {
+    "chapter": 28,
+    "from": 8,
+    "to": 11
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 2 Kronieken 28",
+   "scenes": [
+    {
+     "title": "Ver van David",
+     "ref": "2 Kronieken 28:1-8",
+     "icon": "warning",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Achaz maakt beelden voor de Baäls. Hij offert zelfs zijn kinderen in het vuur, een gruwel van andere volken."
+      },
+      {
+       "k": "text",
+       "text": "Syrië en Israël verslaan Juda. Er vallen veel doden. Israël voert heel veel vrouwen en kinderen als gevangenen weg."
+      }
+     ]
+    },
+    {
+     "title": "Oded grijpt in",
+     "ref": "2 Kronieken 28:9-15",
+     "icon": "heart",
+     "place": "Samaria",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De profeet Oded gaat het leger tegemoet. Jullie hebben te wreed gedood, zegt hij, en nu willen jullie je broeders tot slaven maken. Stuur hen terug."
+      },
+      {
+       "k": "text",
+       "text": "Enkele leiders zijn het met hem eens: wij hebben zelf al genoeg schuld. De soldaten laten de gevangenen en de buit los."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 28,
+        "from": 15,
+        "to": 15
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Hoe worden de gevangenen behandeld?",
+       "options": [
+        "Ze krijgen kleren, eten en zorg",
+        "Ze moeten in Samaria blijven werken",
+        "Ze worden tegen losgeld vrijgelaten"
+       ],
+       "answer": 0,
+       "reply": "De zwakken rijden op ezels en worden naar Jericho gebracht."
+      }
+     ]
+    },
+    {
+     "title": "Verkeerde hulp",
+     "ref": "2 Kronieken 28:16-23",
+     "icon": "search",
+     "place": "Damascus",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ook Edom en de Filistijnen vallen aan. Achaz vraagt hulp aan Assyrië en geeft schatten weg. Die koning komt, maar maakt het hem alleen moeilijker."
+      },
+      {
+       "k": "text",
+       "text": "In zijn nood keert Achaz zich niet tot God. Hij offert aan de goden van Damascus, omdat die volgens hem Syrië hielpen. Het wordt zijn val."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom offert Achaz aan de goden van Damascus?",
+       "options": [
+        "De profeet Oded raadt hem dat aan",
+        "De koning van Assyrië verbiedt zijn tempel",
+        "Hij denkt dat ze ook hem zullen helpen"
+       ],
+       "answer": 2,
+       "reply": "Hij zoekt hulp overal, behalve bij de HEER."
+      }
+     ]
+    },
+    {
+     "title": "Gesloten deuren",
+     "ref": "2 Kronieken 28:24-27",
+     "icon": "house",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Achaz hakt de voorwerpen van de tempel kapot en sluit de deuren. Overal zet hij altaren neer. Na zijn dood wordt Hizkia koning."
+      },
+      {
+       "k": "text",
+       "text": "Hij krijgt geen plek in de graven van de koningen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-2-kronieken_28_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde.",
+   "items": [
+    "Juda verliest van Israël",
+    "Oded spreekt het leger aan",
+    "De gevangenen gaan naar Jericho",
+    "Achaz sluit de tempel"
+   ],
+   "exp": "Na de nederlaag komt de barmhartigheid, later de dichte tempel.",
+   "passage": {
+    "chapter": 28,
+    "from": 5,
+    "to": 24
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Tel de dingen die de mannen voor de gevangenen doen. Wie had dat van een vijand verwacht?",
+   "passages": [
+    {
+     "chapter": 28,
+     "from": 9,
+     "to": 15
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_28_oded",
+   "kind": "Meerkeuze",
+   "q": "Wat maakt Oded de soldaten van Israël duidelijk?",
+   "options": [
+    "Ze mogen Juda nu voor altijd bezitten",
+    "Ze moeten meteen Assyrië aanvallen",
+    "Ze zijn zelf ook schuldig tegenover God"
+   ],
+   "answer": 2,
+   "exp": "Winnen geeft hun geen recht om hard te zijn.",
+   "passage": {
+    "chapter": 28,
+    "from": 10,
+    "to": 11
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_28_assur",
+   "kind": "Meerkeuze",
+   "q": "Wat doet de koning van Assyrië voor Achaz?",
+   "options": [
+    "Hij redt Juda van alle vijanden",
+    "Hij helpt hem niet en maakt het moeilijker",
+    "Hij herstelt de deuren van de tempel"
+   ],
+   "answer": 1,
+   "exp": "Ondanks de schatten helpt hij niet.",
+   "passage": {
+    "chapter": 28,
+    "from": 20,
+    "to": 21
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_28_denk",
+   "kind": "Denkvraag",
+   "q": "Wat is verrassend aan dit hoofdstuk?",
+   "options": [
+    "In Samaria luistert men, in Jeruzalem niet",
+    "Achaz wordt beter dan alle koningen",
+    "Israël en Juda worden weer één rijk"
+   ],
+   "answer": 0,
+   "exp": "Mensen uit het noorden luisteren naar een profeet, terwijl de koning van Juda verder afdwaalt.",
+   "passage": {
+    "chapter": 28,
+    "from": 12,
+    "to": 22
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_28_koppel",
+   "pairs": [
+    [
+     "Oded",
+     "Vraagt om de gevangenen"
+    ],
+    [
+     "Jericho",
+     "Waar zij naartoe gaan"
+    ],
+    [
+     "Hizkia",
+     "Volgt Achaz op"
+    ]
+   ],
+   "exp": "Een profeet, een stad en een nieuwe koning.",
+   "passage": {
+    "chapter": 28,
+    "from": 9,
+    "to": 27
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Koningen en Kronieken",
+   "body": "Koningen vertelt bij Achaz over een altaar uit Damascus. Kronieken noemt dat niet, maar vertelt over Oded en de gevangenen. Zo blijkt dat ook in het noorden mensen naar God konden luisteren.",
+   "passages": [
+    {
+     "book": "2 Koningen",
+     "chapter": 16,
+     "from": 1,
+     "to": 4
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Deze mannen zorgden voor mensen die hun tegenstanders waren. Wat zou dat voor jou kunnen betekenen?"
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "title": "Slechte raad",
+ "chapter": 22,
+ "book": "2 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "De jongste blijft over",
+   "body": "Van de zonen van koning Joram leeft alleen de jongste nog. De inwoners van Jeruzalem maken hem koning. Zijn moeder Athalia komt uit de familie van het noordelijke koningshuis.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Ahazia",
+     "value": "De nieuwe koning van Juda"
+    },
+    {
+     "icon": "family",
+     "label": "Athalia",
+     "value": "Zijn moeder"
+    },
+    {
+     "icon": "warning",
+     "label": "Jehu",
+     "value": "Door de HEER gezalfd om het huis van Achab uit te roeien"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-2-kronieken_22_context",
+   "kind": "Wie is het?",
+   "q": "Ik ben de moeder van koning Ahazia. Wie ben ik?",
+   "options": [
+    "Athalia",
+    "Josabat",
+    "Zibja"
+   ],
+   "answer": 0,
+   "exp": "Athalia speelt in dit hoofdstuk een grote rol.",
+   "passage": {
+    "chapter": 22,
+    "from": 2,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 2 Kronieken 22",
+   "scenes": [
+    {
+     "title": "Raadgevers die schaden",
+     "ref": "2 Kronieken 22:1-5",
+     "icon": "people",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ahazia leeft zoals het huis van Achab. Zijn moeder geeft hem slechte raad. Na de dood van zijn vader doen ook mensen uit die familie dat."
+      },
+      {
+       "k": "text",
+       "text": "De schrijver zegt dat dit tot zijn ondergang leidt. Op hun raad trekt Ahazia mee ten strijde tegen Syrië, samen met koning Joram van Israël."
+      },
+      {
+       "k": "ask",
+       "q": "Waar luistert Ahazia naar?",
+       "options": [
+        "Naar de raad van de familie van Achab",
+        "Naar de woorden van een profeet",
+        "Naar de priesters in de tempel"
+       ],
+       "answer": 0,
+       "reply": "Zijn raadgevers brengen hem op een weg die slecht afloopt."
+      }
+     ]
+    },
+    {
+     "title": "Een noodlottig bezoek",
+     "ref": "2 Kronieken 22:6-9",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Joram van Israël raakt gewond en gaat naar Jizreël om te herstellen. Ahazia zoekt hem daar op. De schrijver zegt dat God dit gebruikt voor Ahazia's val."
+      },
+      {
+       "k": "text",
+       "text": "Jehu voert het oordeel over het huis van Achab uit. Ook Ahazia wordt gedood. Toch wordt hij begraven, omdat hij een kleinzoon is van Josafat, die de HEER van harte zocht."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom krijgt Ahazia toch een begrafenis?",
+       "options": [
+        "Omdat hij zelf zo goed geregeerd had",
+        "Omdat Jehu bang was voor zijn moeder",
+        "Vanwege zijn opa Josafat, die God zocht"
+       ],
+       "answer": 2,
+       "reply": "De trouw van zijn opa wordt nog steeds herinnerd."
+      }
+     ]
+    },
+    {
+     "title": "Een kind uit het midden",
+     "ref": "2 Kronieken 22:10-12",
+     "icon": "heart",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Athalia ziet dat haar zoon dood is. Ze laat de koninklijke familie van Juda ombrengen."
+      },
+      {
+       "k": "text",
+       "text": "Josabat, een zus van Ahazia, redt zijn zoontje Joas. Ze verbergt hem met zijn verzorgster. Zij is de vrouw van de priester Jojada."
+      },
+      {
+       "k": "text",
+       "text": "Zes jaar blijft Joas verborgen in het huis van God. Ondertussen regeert Athalia over het land."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-2-kronieken_22_volgorde",
+   "q": "Zet het verhaal in de goede volgorde.",
+   "items": [
+    "Ahazia wordt koning",
+    "Hij bezoekt de gewonde Joram",
+    "Jehu doodt Ahazia",
+    "Athalia grijpt de macht"
+   ],
+   "exp": "Slechte raad leidt tot een dood, en die tot nieuw geweld.",
+   "passage": {
+    "chapter": 22,
+    "from": 1,
+    "to": 12
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk in deze verzen hoe vaak het huis van Achab genoemd wordt. Wat zegt dat over Ahazia?",
+   "passages": [
+    {
+     "chapter": 22,
+     "from": 2,
+     "to": 5
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_22_raad",
+   "kind": "Meerkeuze",
+   "q": "Wat is volgens de schrijver het gevolg van de raad die Ahazia volgt?",
+   "options": [
+    "Het maakt Juda groter en rijker",
+    "Het brengt vrede met Syrië",
+    "Het leidt tot zijn ondergang"
+   ],
+   "answer": 2,
+   "exp": "De raadgevers zijn hem tot schade.",
+   "passage": {
+    "chapter": 22,
+    "from": 3,
+    "to": 4
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_22_josabat",
+   "kind": "Denkvraag",
+   "q": "Waarom is het belangrijk dat Josabat met een priester getrouwd is?",
+   "options": [
+    "Zo mag zij zelf over Juda regeren als koningin",
+    "Zo kan het kind in het huis van God verborgen blijven",
+    "Zo hoeft Athalia geen belasting te betalen"
+   ],
+   "answer": 1,
+   "exp": "Kronieken noemt haar man Jojada. In Gods huis is Joas zes jaar veilig.",
+   "passage": {
+    "chapter": 22,
+    "from": 11,
+    "to": 12
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_22_lijn",
+   "kind": "Meerkeuze",
+   "q": "Wat blijft er over na de daad van Athalia?",
+   "options": [
+    "Een zoon van Ahazia, die verborgen wordt",
+    "Niemand van de familie van David",
+    "Een broer van Joram, die koning wordt"
+   ],
+   "answer": 0,
+   "exp": "Joas wordt op tijd weggehaald en verborgen.",
+   "passage": {
+    "chapter": 22,
+    "from": 11,
+    "to": 11
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_22_koppel",
+   "pairs": [
+    [
+     "Jehu",
+     "Voert het oordeel uit"
+    ],
+    [
+     "Jojada",
+     "Priester, man van Josabat"
+    ],
+    [
+     "Joram",
+     "Ligt gewond in Jizreël"
+    ]
+   ],
+   "exp": "Drie mannen die elk een eigen plaats hebben in dit verhaal.",
+   "passage": {
+    "chapter": 22,
+    "from": 6,
+    "to": 11
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een draad die niet breekt",
+   "body": "In het vorige hoofdstuk zegt Kronieken dat God David een lamp beloofde. Nu hangt die belofte aan één klein kind. Het boek noemt God hier niet bij de redding. Veel lezers zien toch zijn zorg.",
+   "passages": [
+    {
+     "book": "2 Kronieken",
+     "chapter": 21,
+     "from": 7,
+     "to": 7
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Ahazia's raadgevers brachten hem verder van God. Naar wie luister jij als je een keuze moet maken?"
+  }
+ ]
+}

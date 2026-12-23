@@ -1,0 +1,253 @@
+{
+ "title": "Jotham richt zijn weg",
+ "chapter": 27,
+ "book": "2 Kronieken",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een kort hoofdstuk",
+   "body": "Na Uzzia komt zijn zoon Jotham. Zijn verhaal is kort en rustig. De schrijver legt vooral uit waarom hij sterk werd.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Jotham",
+     "value": "Koning van Juda, zoon van Uzzia"
+    },
+    {
+     "icon": "family",
+     "label": "Jerusa",
+     "value": "Zijn moeder"
+    },
+    {
+     "icon": "road",
+     "label": "Zijn weg",
+     "value": "Beeld voor hoe iemand leeft en kiest"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-2-kronieken_27_context",
+   "kind": "Meerkeuze",
+   "q": "Wat bedoelt de Bijbel hier met iemands weg?",
+   "options": [
+    "De straat naar zijn paleis",
+    "De reis die een leger maakt",
+    "Hoe iemand leeft en kiest"
+   ],
+   "answer": 2,
+   "exp": "Jotham richt zijn wegen op God.",
+   "passage": {
+    "chapter": 27,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 2 Kronieken 27",
+   "scenes": [
+    {
+     "title": "Geleerd van zijn vader",
+     "ref": "2 Kronieken 27:1-2",
+     "icon": "family",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jotham doet wat goed is, zoals zijn vader Uzzia. Maar hij dringt niet de tempel binnen, zoals zijn vader deed."
+      },
+      {
+       "k": "text",
+       "text": "Toch gaat het niet met iedereen goed: het volk blijft verkeerd leven."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet Jotham anders dan zijn vader?",
+       "options": [
+        "Hij zoekt de HEER helemaal niet",
+        "Hij laat het land zonder bestuur",
+        "Hij gaat niet op eigen gezag de tempel in"
+       ],
+       "answer": 2,
+       "reply": "Hij neemt het goede over en laat de fout achterwege."
+      }
+     ]
+    },
+    {
+     "title": "Bouwen en sterker worden",
+     "ref": "2 Kronieken 27:3-6",
+     "icon": "house",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jotham bouwt een hoge poort aan het huis van de HEER en werkt aan de muur van Ofel, een deel van Jeruzalem. Hij bouwt ook steden en torens in Juda."
+      },
+      {
+       "k": "text",
+       "text": "Hij wint van de Ammonieten. Zij betalen hem zilver en graan."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 27,
+        "from": 6,
+        "to": 6
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Welke reden geeft de schrijver voor Jothams kracht?",
+       "options": [
+        "Hij huurt soldaten uit Israël",
+        "Hij richt zijn leven op de HEER",
+        "Hij krijgt hulp van Assyrië"
+       ],
+       "answer": 1,
+       "reply": "Zijn kracht hangt samen met hoe hij voor God leeft."
+      }
+     ]
+    },
+    {
+     "title": "Een stil einde",
+     "ref": "2 Kronieken 27:7-9",
+     "icon": "road",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Meer over zijn oorlogen staat in een ander geschrift. Jotham sterft en wordt begraven in de stad van David. Zijn zoon Achaz wordt koning."
+      },
+      {
+       "k": "text",
+       "text": "Zestien jaar heeft hij in Jeruzalem geregeerd."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Het hele hoofdstuk is kort. Zoek wat goed gaat, en de ene zin over wat niet goed gaat.",
+   "passages": [
+    {
+     "chapter": 27,
+     "from": 1,
+     "to": 9
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_27_volk",
+   "kind": "Meerkeuze",
+   "q": "Hoe leeft het volk terwijl Jotham goed regeert?",
+   "options": [
+    "Het volgt de koning in alles",
+    "Het blijft verkeerd doen",
+    "Het verlaat massaal het land"
+   ],
+   "answer": 1,
+   "exp": "Het volk blijft verkeerd doen, ook onder een goede koning.",
+   "passage": {
+    "chapter": 27,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_27_vader",
+   "kind": "Meerkeuze",
+   "q": "Hoe gaat Jotham om met het voorbeeld van zijn vader?",
+   "options": [
+    "Hij volgt het goede, maar niet de fout",
+    "Hij doet in alles het tegenovergestelde",
+    "Hij herhaalt ook de fout in de tempel"
+   ],
+   "answer": 0,
+   "exp": "Kind zijn betekent niet dat je alles moet overnemen.",
+   "passage": {
+    "chapter": 27,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_27_denk",
+   "kind": "Denkvraag",
+   "q": "Uzzia werd sterk en trots. Wat is bij Jotham anders?",
+   "options": [
+    "Hij wordt nooit sterk en blijft daarom klein",
+    "Hij laat het bouwen aan anderen over",
+    "Hij wordt sterk en blijft op God gericht"
+   ],
+   "answer": 2,
+   "exp": "Kracht hoeft niet tot hoogmoed te leiden.",
+   "passage": {
+    "chapter": 27,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-2-kronieken_27_koppel",
+   "pairs": [
+    [
+     "Ammon",
+     "Betaalt zilver en graan"
+    ],
+    [
+     "Ofel",
+     "Hier werkt Jotham aan de muur"
+    ],
+    [
+     "Achaz",
+     "Volgt Jotham op"
+    ]
+   ],
+   "exp": "Een volk, een plek en een zoon.",
+   "passage": {
+    "chapter": 27,
+    "from": 3,
+    "to": 9
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Profeten in die tijd",
+   "body": "Het boek Jesaja noemt Jotham als een van de koningen in wier tijd de profeet werkt. Ook dat boek spreekt over een volk dat verkeerd leeft. Kronieken zegt dat in één korte zin.",
+   "passages": [
+    {
+     "book": "Jesaja",
+     "chapter": 1,
+     "from": 1,
+     "to": 1
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wat heb je van je ouders of opvoeders overgenomen, en wat doe je bewust anders?"
+  }
+ ]
+}
