@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/pressable.dart';
+import '../../feedback/present/question_report.dart';
 import '../../learn/present/answer_feedback.dart';
 import '../../learn/present/learn_ui.dart';
 import '../domain/leerpad_models.dart';
@@ -17,6 +18,8 @@ class JourneyView extends StatefulWidget {
     required this.book,
     required this.chapter,
     required this.onDone,
+    this.studyId,
+    this.day,
     this.initialScene = 0,
     this.initialBeats = 1,
   });
@@ -25,6 +28,10 @@ class JourneyView extends StatefulWidget {
   final String book;
   final int chapter;
   final VoidCallback onDone;
+
+  /// Only for a report about one of the questions.
+  final String? studyId;
+  final int? day;
 
   @visibleForTesting
   final int initialScene;
@@ -186,6 +193,28 @@ class _JourneyViewState extends State<JourneyView> {
     );
   }
 
+  QuestionReport _report(AskBeat beat, int? picked) {
+    final number = _now.beats.indexOf(beat) + 1;
+    final study = widget.studyId ?? widget.book;
+    final day = widget.day == null ? '' : 'dag ${widget.day}, ';
+    return QuestionReport(
+      page:
+          'app - verhaallijn - $study - ${day}hoofdstuk ${widget.chapter} - '
+          'deel ${_scene + 1}',
+      location: [
+        'Studie: $study (${widget.book})',
+        'Les: ${day}hoofdstuk ${widget.chapter}, verhaallijn',
+        'Deel ${_scene + 1} van ${_scenes.length}: ${_now.title} (${_now.ref})',
+        'Tussenvraag, stap $number van dit deel',
+      ],
+      question: beat.q,
+      options: beat.options,
+      correct: beat.options[beat.answer],
+      picked: picked == null ? null : beat.options[picked],
+      explanation: beat.reply,
+    );
+  }
+
   Widget _beat(LeerpadBeat beat, String key) => switch (beat) {
     TextBeat b => Text(
       b.text,
@@ -199,6 +228,7 @@ class _JourneyViewState extends State<JourneyView> {
     AskBeat b => _Ask(
       beat: b,
       picked: _picked[key],
+      report: _report(b, _picked[key]),
       onPick: (i) {
         answerFeel(i == b.answer);
         setState(() => _picked[key] = i);
@@ -268,11 +298,17 @@ class _Trail extends StatelessWidget {
 }
 
 class _Ask extends StatelessWidget {
-  const _Ask({required this.beat, required this.picked, required this.onPick});
+  const _Ask({
+    required this.beat,
+    required this.picked,
+    required this.onPick,
+    required this.report,
+  });
 
   final AskBeat beat;
   final int? picked;
   final ValueChanged<int> onPick;
+  final QuestionReport report;
 
   @override
   Widget build(BuildContext context) {
@@ -313,6 +349,8 @@ class _Ask extends StatelessWidget {
                         : AppTheme.destructive,
                   ),
                 ),
+                const Spacer(),
+                QuestionFlagButton(report: report),
               ],
             ),
             const SizedBox(height: 6),

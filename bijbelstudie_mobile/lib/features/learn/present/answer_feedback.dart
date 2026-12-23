@@ -6,6 +6,7 @@ import 'package:flutter/services.dart';
 
 import '../../../core/sound/app_sound.dart';
 import '../../../core/theme/app_theme.dart';
+import '../../feedback/present/question_report.dart';
 import 'learn_ui.dart';
 import '../../../core/ui/haptics.dart';
 
@@ -78,6 +79,7 @@ class AnswerPanel extends StatelessWidget {
     this.explanation,
     this.link,
     this.note,
+    this.report,
   });
 
   final bool correct;
@@ -92,8 +94,11 @@ class AnswerPanel extends StatelessWidget {
   final String? explanation;
   final Widget? link;
 
-  /// "Deze vraag komt straks terug."
+  /// "Deze vraag komt morgen terug."
   final String? note;
+
+  /// What the flag sends; without it there is no flag.
+  final QuestionReport? report;
   final String buttonLabel;
   final VoidCallback? onNext;
 
@@ -157,6 +162,7 @@ class AnswerPanel extends StatelessWidget {
                 ),
               ),
               if (correct && combo >= answerComboFrom) _Combo(combo),
+              if (report != null) QuestionFlagButton(report: report!),
             ],
           ),
           // A long explanation scrolls here, so the button never leaves the

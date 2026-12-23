@@ -6,6 +6,7 @@ import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
 import '../../bible/present/reader_settings_sheet.dart';
 import '../../learn/data/learn_repository.dart';
+import '../../feedback/present/question_report.dart';
 import '../../learn/present/answer_feedback.dart';
 import '../../learn/present/learn_ui.dart';
 import '../../studies/data/enrollment_models.dart';
@@ -20,6 +21,7 @@ import 'leerpad_journey.dart';
 import 'leerpad_map.dart';
 import 'leerpad_questions.dart';
 import 'leerpad_widgets.dart';
+import 'stop_lesson_sheet.dart';
 
 /// One interactive lesson of "Mijn pad".
 ///
@@ -106,7 +108,7 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
   final _reflection = TextEditingController();
 
   bool? _result;
-  bool _willReturn = false;
+  String? _picked;
   bool _stepDone = false;
 
   /// Right answers in a row.
@@ -132,8 +134,7 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
     answerFeel(correct, combo: _combo);
     setState(() {
       _result = correct;
-      _willReturn = !correct && _missed.add(id);
-      if (_willReturn) _queue.insert(_returnIndex(), _step);
+      if (!correct && _missed.add(id)) _queue.insert(_returnIndex(), _step);
     });
   }
 
@@ -154,7 +155,7 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
     setState(() {
       _index++;
       _result = null;
-      _willReturn = false;
+      _picked = null;
       _stepDone = false;
     });
     if (_scroll.hasClients) _scroll.jumpTo(0);
@@ -211,24 +212,12 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
       Navigator.of(context).pop();
       return;
     }
-    final leave = await showDialog<bool>(
-      context: context,
-      builder: (c) => AlertDialog(
-        title: const Text('Les stoppen?'),
-        content: const Text('Je begint de volgende keer weer vooraan.'),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.pop(c, true),
-            child: const Text('Stoppen'),
-          ),
-          TextButton(
-            onPressed: () => Navigator.pop(c, false),
-            child: const Text('Verder leren'),
-          ),
-        ],
-      ),
+    final leave = await showStopLessonSheet(
+      context,
+      title: 'Les stoppen?',
+      body: 'Je begint de volgende keer weer vooraan.',
     );
-    if (leave == true && mounted) Navigator.of(context).pop();
+    if (leave && mounted) Navigator.of(context).pop();
   }
 
   @override
@@ -267,6 +256,8 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
                         step: step,
                         book: widget.book,
                         chapter: widget.lesson.chapter,
+                        studyId: widget.studyId,
+                        day: widget.day,
                         onDone: _next,
                       )
                     : _page(step),
@@ -318,6 +309,42 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
     );
   }
 
+  QuestionReport _report(LeerpadStep step) {
+    final ids = [
+      for (final s in widget.lesson.steps)
+        if (s.questionId != null) s.questionId!,
+    ];
+    final number = ids.indexOf(step.questionId!) + 1;
+    final retry = _queue.indexOf(step) < _index;
+    final (question, options, correct) = switch (step) {
+      ChoiceStep s => (s.q, s.options, s.options[s.answer]),
+      OrderStep s => (s.q, s.items, s.items.join(' > ')),
+      MatchStep s => (
+        'Wat hoort bij elkaar?',
+        [for (final p in s.pairs) '${p.$1} = ${p.$2}'],
+        s.pairs.map((p) => '${p.$1} = ${p.$2}').join('; '),
+      ),
+      _ => (step.stage, const <String>[], null),
+    };
+    return QuestionReport(
+      page:
+          'app - les - ${widget.studyId} - dag ${widget.day} - '
+          'vraag $number/$_questions',
+      location: [
+        'Studie: ${widget.studyId} (${widget.book})',
+        'Les: dag ${widget.day}, hoofdstuk ${widget.lesson.chapter} - '
+            '${widget.lesson.title}',
+        'Vraag: $number van $_questions${retry ? ' (tweede poging)' : ''}',
+        'Vraag-id: ${step.questionId}',
+      ],
+      question: question,
+      options: options,
+      correct: correct,
+      picked: _picked,
+      explanation: step.explanation,
+    );
+  }
+
   Widget _page(LeerpadStep step) {
     final isQuestion = step.questionId != null;
     final ready = switch (step) {
@@ -360,7 +387,7 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
             link: step.answerPassage == null
                 ? null
                 : PassageChip(passage: step.answerPassage!),
-            note: _willReturn ? 'Deze vraag komt straks terug.' : null,
+            report: isQuestion ? _report(step) : null,
             buttonLabel: label,
             onNext: _saving ? null : _next,
           )
@@ -404,16 +431,19 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
       step: s,
       locked: _result != null,
       onChecked: _checked,
+      onPicked: (value) => _picked = value,
     ),
     ChoiceStep s => ChoiceView(
       step: s,
       locked: _result != null,
       onChecked: _checked,
+      onPicked: (value) => _picked = value,
     ),
     MatchStep s => MatchView(
       step: s,
       locked: _result != null,
       onChecked: _checked,
+      onPicked: (value) => _picked = value,
     ),
     // Has its own page, see [build].
     JourneyStep _ => const SizedBox.shrink(),

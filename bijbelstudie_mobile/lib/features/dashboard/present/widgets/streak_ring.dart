@@ -77,7 +77,8 @@ class HomeStreakIndicator extends ConsumerWidget {
         ),
         child: StreakFlamePill(
           height: HomeHeaderActions.buttonSize,
-          padding: 9,
+          padding: 10,
+          scale: 1.09,
           label: '$done/$target',
           icon: Icons.check_circle_outline,
           dormant: done <= 0,
@@ -104,7 +105,8 @@ class HomeStreakIndicator extends ConsumerWidget {
       ),
       child: StreakFlamePill(
           height: HomeHeaderActions.buttonSize,
-          padding: 9,
+          padding: 10,
+          scale: 1.09,
         label: '$serverStreak',
         dormant: serverStreak <= 0,
         frozen: freezeHolding,

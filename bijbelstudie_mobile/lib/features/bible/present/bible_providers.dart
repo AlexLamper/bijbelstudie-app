@@ -199,12 +199,17 @@ class ReaderLocationController extends Notifier<ReaderLocation> {
   /// lands late can never pull them off the chapter they just tapped.
   bool _pinned = false;
 
+  /// Whether a translation was named since the last build; if not, a link that
+  /// pinned the chapter before hydration still opens in the stored translation.
+  bool _versionChosen = false;
+
   @override
   ReaderLocation build() {
     // A different account signing in re-runs the hydration against its own
     // server copy instead of keeping the previous reader's chapter.
     ref.watch(sessionAccountProvider);
     _pinned = false;
+    _versionChosen = false;
     unawaited(_hydrate());
 
     // The start chapter, but `restored: false`: a placeholder to satisfy the
@@ -238,9 +243,21 @@ class ReaderLocationController extends Notifier<ReaderLocation> {
     }
     final remote = await remoteFuture;
 
-    // The user got somewhere first, or the scope is gone. Either way there is
-    // nothing left to restore.
-    if (!ref.mounted || _pinned) return;
+    if (!ref.mounted) return;
+
+    // The user got somewhere first: keep their chapter, but the translation
+    // there is still the placeholder unless they named one.
+    if (_pinned) {
+      if (_versionChosen) return;
+      final stored = ref.read(readingSettingsProvider);
+      final useRemote =
+          remote != null &&
+          (stored.lastBook == null || _isNewer(remote.updatedAt, stored.lastLocationAt));
+      state = state.copyWith(
+        versionId: useRemote ? remote.version : stored.lastVersionId,
+      );
+      return;
+    }
 
     final local = ref.read(readingSettingsProvider);
     final localBook = local.lastBook;
@@ -302,6 +319,7 @@ class ReaderLocationController extends Notifier<ReaderLocation> {
   /// the answer is the same either way round.
   void applyPreferredVersion(String versionId) {
     unawaited(ref.read(readingSettingsProvider.notifier).setLastVersion(versionId));
+    _versionChosen = true;
     if (state.versionId != versionId) {
       state = state.copyWith(versionId: versionId);
     }
@@ -309,6 +327,7 @@ class ReaderLocationController extends Notifier<ReaderLocation> {
 
   void openChapter({String? versionId, String? book, int? chapter}) {
     if (versionId != null) {
+      _versionChosen = true;
       unawaited(ref.read(readingSettingsProvider.notifier).setLastVersion(versionId));
     }
     _goTo(
@@ -319,6 +338,22 @@ class ReaderLocationController extends Notifier<ReaderLocation> {
         restored: true,
       ),
     );
+    if (book != null) unawaited(_adoptBookName());
+  }
+
+  /// A link can name a book the way its author spelled it. The position takes
+  /// over the translation's own name, which highlights and notes are filed under.
+  Future<void> _adoptBookName() async {
+    final at = state;
+    try {
+      final books = await ref.read(bibleRepositoryProvider).getBooks(at.versionId);
+      final own = BibleBooks.resolveInList(at.book, books);
+      if (!ref.mounted || own == null || own == state.book) return;
+      if (state.book != at.book || state.versionId != at.versionId) return;
+      _goTo(state.copyWith(book: own));
+    } catch (_) {
+      // Offline or unknown: the repository retries the spelling on a 404.
+    }
   }
 
   void nextChapter(List<int> chapters) {

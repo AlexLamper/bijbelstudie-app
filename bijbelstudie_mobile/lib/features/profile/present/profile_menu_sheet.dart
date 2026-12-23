@@ -247,8 +247,12 @@ class _MenuRow extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final tint = isDestructive ? AppTheme.destructive : AppTheme.inkSoft;
-    return RuleListTile(
+    // On the dark sheet red text sinks into the background, so there the row
+    // gets a white face; light mode stays as it is.
+    final onWhite = isDestructive && AppTheme.isDark;
+    final danger = onWhite ? const Color(0xFFC62828) : AppTheme.destructive;
+    final tint = isDestructive ? danger : AppTheme.inkSoft;
+    final tile = RuleListTile(
       onTap: onTap,
       showRule: showRule,
       child: Row(
@@ -262,7 +266,7 @@ class _MenuRow extends StatelessWidget {
             child: Text(
               label,
               style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                color: isDestructive ? AppTheme.destructive : null,
+                color: isDestructive ? danger : null,
               ),
             ),
           ),
@@ -271,6 +275,8 @@ class _MenuRow extends StatelessWidget {
         ],
       ),
     );
+    // The tile's own [Material] sits on top, so the tap ripple still shows.
+    return onWhite ? ColoredBox(color: Colors.white, child: tile) : tile;
   }
 }
 
