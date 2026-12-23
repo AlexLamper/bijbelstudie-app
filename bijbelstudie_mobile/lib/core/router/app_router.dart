@@ -20,7 +20,6 @@ import '../../features/study/present/lesson/lesson_screen.dart';
 import '../../features/study/domain/chapter_study_models.dart';
 import '../../features/auth/present/auth_controller.dart';
 import '../../features/auth/present/splash_screen.dart';
-import '../../features/onboarding/present/onboarding_screen.dart';
 import '../../features/onboarding/present/tour_controller.dart';
 import '../../features/onboarding/present/setup_flow_screen.dart';
 import '../../features/onboarding/present/tour_screen.dart';
@@ -45,6 +44,7 @@ import '../../features/profile/present/favorite_verses_screen.dart';
 import '../../features/profile/present/bible_progress_screen.dart';
 import '../../features/profile/present/profile_screen.dart';
 import '../../features/profile/present/profile_tab_beacon.dart';
+import '../../features/ranking/present/ranking_screen.dart';
 import '../../features/search/present/search_screen.dart';
 import '../../features/learn/present/learn_screen.dart';
 import '../../features/learn/present/round_screen.dart';
@@ -341,8 +341,9 @@ final routerProvider = Provider<GoRouter>((ref) {
     routes: [
       GoRoute(path: '/', builder: (context, state) => const SplashScreen()),
       GoRoute(
+        // The welcome screen is gone; old routes land on Inloggen.
         path: '/onboarding',
-        pageBuilder: (context, state) => _diveInPage(state, const OnboardingScreen()),
+        redirect: (context, state) => '/login',
       ),
       GoRoute(
         path: '/login',
@@ -395,6 +396,8 @@ final routerProvider = Provider<GoRouter>((ref) {
           // menu. A work and its reader sit outside the shell (below) with a
           // back arrow.
           GoRoute(path: '/bronnen', builder: (context, state) => const BronnenScreen()),
+          // The ranking, from its card on Start (which stays lit).
+          GoRoute(path: '/ranglijst', builder: (context, state) => const RankingScreen()),
           // Groepen is out for the MVP. The route stays as a redirect so any
           // persisted route or old deep link resolves instead of hitting the
           // not-found page.

@@ -6,13 +6,14 @@ import 'package:share_plus/share_plus.dart';
 
 import '../../../core/config/app_config.dart';
 import '../../../core/theme/app_theme.dart';
-import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/app_button.dart';
+import '../../../core/ui/lucide_icon.dart';
 import '../../../core/ui/skeleton.dart';
 import '../../auth/data/auth_repository.dart';
 import '../../auth/domain/display_name.dart';
 import '../../auth/present/auth_controller.dart';
 import '../../dashboard/present/dashboard_providers.dart';
-import '../../dashboard/present/library_card.dart';
+import '../../learn/present/path_art/path_art_view.dart';
 import '../../progress_tree/present/progress_tree_providers.dart';
 import '../../notes/present/notes_providers.dart';
 import '../../onboarding/present/tour_controller.dart';
@@ -23,6 +24,8 @@ import 'profile_activity_feed.dart';
 import 'profile_avatar_editor.dart';
 import 'profile_menu_sheet.dart';
 import 'profile_provider.dart';
+import 'profile_ui.dart';
+import 'reward_art.dart';
 import '../../premium/domain/store_copy.dart';
 import '../../premium/present/pro_access_provider.dart';
 import '../../premium/present/paywall_route.dart';
@@ -51,27 +54,21 @@ class ProfileScreen extends ConsumerWidget {
           error: (error, __) => _signedOut(error)
               // A dead session is not a network failure: "opnieuw proberen"
               // would just fail again, so offer the only thing that helps.
-              ? AppEmptyState(
-                  icon: Icons.lock_outline,
-                  title: 'Je bent uitgelogd',
-                  description:
-                      'Log opnieuw in om je profiel en voortgang te zien.',
-                  action: SiteOutlineButton(
-                    label: 'Inloggen',
-                    expand: false,
-                    onPressed: () => context.go('/login'),
+              ? Center(
+                  child: ProfileMessage(
+                    art: 'house',
+                    title: 'Je bent uitgelogd',
+                    body: 'Log opnieuw in om je profiel en voortgang te zien.',
+                    action: AppButton(
+                      label: 'Inloggen',
+                      expand: false,
+                      onPressed: () => context.go('/login'),
+                    ),
                   ),
                 )
-              : AppEmptyState(
-                  icon: Icons.wifi_off_outlined,
+              : ProfileLoadError(
                   title: 'Profiel niet geladen',
-                  description:
-                      'Controleer je verbinding en probeer het opnieuw.',
-                  action: SiteOutlineButton(
-                    label: 'Opnieuw proberen',
-                    expand: false,
-                    onPressed: () => ref.invalidate(profileProvider),
-                  ),
+                  onRetry: () => ref.invalidate(profileProvider),
                 ),
           data: (profile) => RefreshIndicator(
             color: AppTheme.teal,
@@ -122,84 +119,74 @@ class _ProfileBody extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    // The top bar and the identity row carry their own insets (24 left, 20
-     // right) so the name can start further from the edge than the cards do;
-    // everything below shares one 20 gutter.
+    AppTheme.dependOn(context);
     return ListView(
-      padding: EdgeInsets.zero,
+      padding: const EdgeInsets.fromLTRB(20, 10, 20, 24),
       // Always scrollable, so the pull-to-refresh around it works on a body
       // that happens to be shorter than the screen.
       physics: const AlwaysScrollableScrollPhysics(),
       children: [
         Padding(
-          padding: const EdgeInsets.fromLTRB(24, 10, 20, 0),
+          padding: const EdgeInsets.only(left: 4),
           child: _HeaderBar(profile: profile),
         ),
         // Invisible: fires an owed level-up celebration from the Profiel tab.
         const LevelUpCelebrationHost(),
         Padding(
-          padding: const EdgeInsets.fromLTRB(24, 14, 20, 0),
+          padding: const EdgeInsets.only(left: 4, top: 14),
           child: _ProfileHeader(profile: profile),
         ),
+        const SizedBox(height: 22),
+        const _StatTiles(),
+        const SizedBox(height: 16),
+        const _BadgesCard(),
+        const SizedBox(height: 8),
+        const _LibraryTile(),
 
-        Padding(
-          padding: const EdgeInsets.fromLTRB(20, 22, 20, 40),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              const _StatTiles(),
+        // Brings its own header and spacing, and renders nothing when the
+        // invite data is unavailable.
+        const InviteSection(),
 
-              const SizedBox(height: 22),
-              const _BadgesCard(),
+        const SizedBox(height: 22),
+        const ProfileSectionHeading('Activiteit'),
+        const SizedBox(height: 10),
+        ProfileActivityFeed(profile: profile),
 
-              const SizedBox(height: 12),
-              const LibraryCard(),
-
-              // Brings its own header and spacing, and renders nothing when the
-              // invite data is unavailable.
-              const InviteSection(),
-
-              const SizedBox(height: 22),
-              const ProfileSectionHeading('Activiteit'),
-              const SizedBox(height: 10),
-              ProfileActivityFeed(profile: profile),
-
-              const SizedBox(height: 20),
+        const SizedBox(height: 20),
         // Provenance, not decoration: App Store review checks it on scripture
         // apps (guideline 5.2), so a blanket "publiek domein" that is no longer
         // true of everything shipped is worse than saying nothing. Two sources
         // are licensed rather than public domain - the NBG-vertaling 1951 and
         // KingComments - and both are named here for that reason.
-              Text(
-                'De meeste vertalingen en commentaren in deze app zijn publiek '
-                'domein. De NBG-vertaling 1951 en KingComments (Ger de Koning) '
-                'worden met toestemming van de rechthebbenden aangeboden. De '
-                'grondtekst komt van STEPBible (TAHOT/TAGNT) en is beschikbaar '
-                'onder CC BY 4.0.',
-                style: AppTheme.caption.copyWith(color: AppTheme.inkFaint),
-              ),
+        Text(
+          'De meeste vertalingen en commentaren in deze app zijn publiek '
+          'domein. De NBG-vertaling 1951 en KingComments (Ger de Koning) '
+          'worden met toestemming van de rechthebbenden aangeboden. De '
+          'grondtekst komt van STEPBible (TAHOT/TAGNT) en is beschikbaar '
+          'onder CC BY 4.0.',
+          style: AppTheme.small,
+        ),
 
-              const SizedBox(height: 24),
-              SiteOutlineButton(
-                label: 'Uitloggen',
-                icon: Icons.logout,
-                onPressed: () async {
-                  await ref.read(authControllerProvider.notifier).logout();
-                  if (context.mounted) context.go('/login');
-                },
-              ),
-              const SizedBox(height: 8),
+        const SizedBox(height: 20),
+        AppButton(
+          label: 'Uitloggen',
+          kind: AppButtonKind.secondary,
+          leadingWidget: LucideIcon(
+            LucideIcons.logOut,
+            size: 17,
+            color: AppTheme.ink,
+          ),
+          onPressed: () async {
+            await ref.read(authControllerProvider.notifier).logout();
+            if (context.mounted) context.go('/login');
+          },
+        ),
+        const SizedBox(height: 6),
         // Guideline 5.1.1(v): deletion must be reachable without leaving the
         // app, so it stays on the screen itself rather than in the menu sheet.
-              TextButton(
-                onPressed: () => _confirmDelete(context, ref),
-                style: TextButton.styleFrom(
-                  foregroundColor: AppTheme.destructive,
-                ),
-                child: const Text('Account verwijderen'),
-              ),
-            ],
-          ),
+        _DangerTextButton(
+          label: 'Account verwijderen',
+          onPressed: () => _confirmDelete(context, ref),
         ),
       ],
     );
@@ -208,30 +195,44 @@ class _ProfileBody extends ConsumerWidget {
   Future<void> _confirmDelete(BuildContext context, WidgetRef ref) async {
     final confirmed = await showDialog<bool>(
       context: context,
-      builder: (dialogContext) => AlertDialog(
-        title: const Text('Account verwijderen'),
-        content: Text(
-          'Je account, voortgang, notities, markeringen, bladwijzers en '
-          'leesgeschiedenis worden definitief verwijderd. Dit kan niet ongedaan '
-          'worden gemaakt.\n\n'
-          'Log je daarna opnieuw in met ${StoreCopy.isPlay ? 'Google' : 'Google of Apple'}, '
-          'dan krijg je een nieuw, leeg account. Je oude voortgang komt niet terug.\n\n'
-          'Heb je een abonnement via ${StoreCopy.storeInSentence}? Zeg dat apart op in je '
-          '${StoreCopy.manageLocation} - '
-          '${StoreCopy.isPlay ? 'het stopt niet vanzelf als je je account verwijdert.' : 'Apple staat niet toe dat een app dat voor je doet.'}',
-        ),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.of(dialogContext).pop(false),
-            child: const Text('Annuleren'),
+      builder: (dialogContext) {
+        AppTheme.dependOn(dialogContext);
+        return ProfileDialogFrame(
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Text('Account verwijderen', style: AppTheme.h2),
+              for (final line in [
+                'Je account, voortgang, notities, markeringen, bladwijzers en '
+                    'leesgeschiedenis worden definitief verwijderd. Dit kan niet '
+                    'ongedaan worden gemaakt.',
+                'Log je daarna opnieuw in met '
+                    '${StoreCopy.isPlay ? 'Google' : 'Google of Apple'}, dan krijg '
+                    'je een nieuw, leeg account. Je oude voortgang komt niet terug.',
+                'Heb je een abonnement via ${StoreCopy.storeInSentence}? Zeg dat '
+                    'apart op in je ${StoreCopy.manageLocation} - '
+                    '${StoreCopy.isPlay ? 'het stopt niet vanzelf als je je account verwijdert.' : 'Apple staat niet toe dat een app dat voor je doet.'}',
+              ]) ...[
+                const SizedBox(height: 10),
+                Text(line, style: AppTheme.body),
+              ],
+              const SizedBox(height: 18),
+              AppButton(
+                label: 'Definitief verwijderen',
+                kind: AppButtonKind.danger,
+                onPressed: () => Navigator.of(dialogContext).pop(true),
+              ),
+              const SizedBox(height: 4),
+              AppButton(
+                label: 'Annuleren',
+                kind: AppButtonKind.text,
+                onPressed: () => Navigator.of(dialogContext).pop(false),
+              ),
+            ],
           ),
-          TextButton(
-            onPressed: () => Navigator.of(dialogContext).pop(true),
-            style: TextButton.styleFrom(foregroundColor: AppTheme.destructive),
-            child: const Text('Definitief verwijderen'),
-          ),
-        ],
-      ),
+        );
+      },
     );
 
     if (confirmed != true) return;
@@ -261,12 +262,90 @@ class _ProfileBody extends ConsumerWidget {
   }
 }
 
-/// The heading above a section on Profiel: 18 bold, indented 4 so it sits over
-/// the card's text rather than over its border.
-///
-/// Its own widget rather than [SectionHeader] because these two carry nothing
-/// but a title - no eyebrow, no description, no action - and the sections on
-/// Profiel are set a little larger than the ones on the other tabs.
+/// The way into the Bibliotheek (`/bronnen`).
+class _LibraryTile extends StatelessWidget {
+  const _LibraryTile();
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    return AppTile(
+      padding: const EdgeInsets.fromLTRB(16, 14, 12, 14),
+      onTap: () => context.go('/bronnen'),
+      child: Row(
+        children: [
+          Container(
+            width: 38,
+            height: 38,
+            alignment: Alignment.center,
+            decoration: BoxDecoration(
+              color: AppTheme.paperSunkenStrong,
+              borderRadius: BorderRadius.circular(AppTheme.radiusMd),
+            ),
+            child: LucideIcon(
+              LucideIcons.library,
+              size: 20,
+              color: AppTheme.inkMuted,
+            ),
+          ),
+          const SizedBox(width: 12),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  'Bibliotheek',
+                  style: AppTheme.body.copyWith(
+                    fontSize: 14,
+                    fontWeight: FontWeight.w600,
+                    height: 1.45,
+                    color: AppTheme.ink,
+                  ),
+                ),
+                const SizedBox(height: 2),
+                Text(
+                  'Belijdenis, catechismus, formulieren en de kerkorde.',
+                  style: AppTheme.small,
+                ),
+              ],
+            ),
+          ),
+          const SizedBox(width: 8),
+          LucideIcon(
+            LucideIcons.chevronRight,
+            size: 18,
+            color: AppTheme.inkMuted,
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// A text button in red, for what cannot be undone.
+class _DangerTextButton extends StatelessWidget {
+  const _DangerTextButton({required this.label, required this.onPressed});
+
+  final String label;
+  final VoidCallback onPressed;
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    return TextButton(
+      onPressed: onPressed,
+      style: TextButton.styleFrom(
+        minimumSize: const Size.fromHeight(44),
+        foregroundColor: AppTheme.danger,
+        textStyle: AppTheme.buttonLabel.copyWith(fontSize: 15, height: 1.25),
+      ),
+      child: Text(label),
+    );
+  }
+}
+
+/// The heading above a section on Profiel, indented 4 so it sits over the
+/// card's text rather than over its border.
 class ProfileSectionHeading extends StatelessWidget {
   const ProfileSectionHeading(this.title, {super.key});
 
@@ -277,23 +356,13 @@ class ProfileSectionHeading extends StatelessWidget {
     AppTheme.dependOn(context);
     return Padding(
       padding: const EdgeInsets.only(left: 4),
-      child: Text(
-        title,
-        style: AppTheme.displayTitle.copyWith(
-          fontSize: 18,
-          letterSpacing: -0.2,
-        ),
-      ),
+      child: Text(title, style: AppTheme.h2),
     );
   }
 }
 
 /// The top bar: the section label on the left, the three controls that lead
 /// somewhere real on the right - share the app, settings, the rest of the menu.
-///
-/// A scan / QR button belongs here in the layout being followed, but this app
-/// has nothing to scan - no invite codes in the UI, no plan-sharing links - so
-/// it is left out rather than shipped as a dead control.
 class _HeaderBar extends ConsumerWidget {
   const _HeaderBar({required this.profile});
 
@@ -331,59 +400,51 @@ class _HeaderBar extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
+    AppTheme.dependOn(context);
     return SizedBox(
       height: 44,
       child: Row(
         children: [
-          const Expanded(child: Eyebrow('Profiel')),
+          Expanded(
+            child: Semantics(
+              header: true,
+              child: Text(
+                'PROFIEL',
+                semanticsLabel: 'Profiel',
+                style: AppTheme.small.copyWith(
+                  fontWeight: FontWeight.w600,
+                  letterSpacing: 1.2,
+                  color: AppTheme.inkFaint,
+                ),
+              ),
+            ),
+          ),
           Builder(
-            builder: (shareContext) => _HeaderIcon(
-              tooltip: 'Deel de app',
-              icon: Icons.ios_share,
-              onPressed: () => _shareApp(shareContext),
+            builder: (shareContext) => ProfileIconButton(
+              label: 'Deel de app',
+              icon: LucideIcons.share,
+              onTap: () => _shareApp(shareContext),
             ),
           ),
           const SizedBox(width: 4),
-          _HeaderIcon(
-            tooltip: 'Instellingen',
-            icon: Icons.settings_outlined,
-            onPressed: () => context.push('/settings'),
+          ProfileIconButton(
+            label: 'Instellingen',
+            icon: LucideIcons.settings,
+            onTap: () => context.push('/settings'),
           ),
           const SizedBox(width: 4),
-          _HeaderIcon(
-            tooltip: 'Menu',
-            icon: Icons.menu,
-            onPressed: () => showProfileMenuSheet(context, ref, profile),
+          // The last glyph ends where the cards do.
+          Transform.translate(
+            offset: const Offset(8, 0),
+            child: ProfileIconButton(
+              label: 'Menu',
+              icon: LucideIcons.menu,
+              iconSize: 23,
+              onTap: () => showProfileMenuSheet(context, ref, profile),
+            ),
           ),
         ],
       ),
-    );
-  }
-}
-
-/// One of the three controls in the top bar: a 42 tap target around a 22 glyph,
-/// with none of [IconButton]'s own padding, so the three sit 4 apart.
-class _HeaderIcon extends StatelessWidget {
-  const _HeaderIcon({
-    required this.tooltip,
-    required this.icon,
-    required this.onPressed,
-  });
-
-  final String tooltip;
-  final IconData icon;
-  final VoidCallback onPressed;
-
-  @override
-  Widget build(BuildContext context) {
-    return IconButton(
-      tooltip: tooltip,
-      icon: Icon(icon, size: 22),
-      color: AppTheme.ink,
-      padding: EdgeInsets.zero,
-      constraints: const BoxConstraints.tightFor(width: 42, height: 42),
-      visualDensity: VisualDensity.compact,
-      onPressed: onPressed,
     );
   }
 }
@@ -410,8 +471,7 @@ class _ProfileHeader extends ConsumerWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Expanded(
-          // Up 4, so the name's cap height lines up with the top of the ring
-          // rather than its text box doing.
+          // Up 4, so the name's capitals line up with the top of the photo.
           child: Transform.translate(
             offset: const Offset(0, -4),
             child: Column(
@@ -422,9 +482,9 @@ class _ProfileHeader extends ConsumerWidget {
                     Flexible(
                       child: Text(
                         name,
-                        style: AppTheme.displayMedium.copyWith(
+                        style: AppTheme.h1.copyWith(
                           fontSize: 29,
-                          letterSpacing: -0.6,
+                          letterSpacing: -.6,
                         ),
                         maxLines: 2,
                         overflow: TextOverflow.ellipsis,
@@ -484,11 +544,7 @@ class _ProfileHeader extends ConsumerWidget {
                         onTap: () => context.go('/dashboard'),
                         padding: const EdgeInsets.fromLTRB(5, 0, 7, 0),
                         children: [
-                          Icon(
-                            Icons.local_fire_department,
-                            size: 11,
-                            color: AppTheme.flame,
-                          ),
+                          const RewardFlame(size: 11, plain: true),
                           _ChipWord(
                             '${stats.streak} '
                             '${stats.streak == 1 ? 'dag' : 'dagen'}',
@@ -506,7 +562,12 @@ class _ProfileHeader extends ConsumerWidget {
                         onTap: () => context.go('/dashboard'),
                         padding: const EdgeInsets.fromLTRB(5, 0, 7, 0),
                         children: [
-                          Icon(Icons.ac_unit, size: 11, color: AppTheme.frost),
+                          LucideIcon(
+                            LucideIcons.snowflake,
+                            size: 11,
+                            strokeWidth: 2.4,
+                            color: AppTheme.frost,
+                          ),
                           _ChipWord(
                             '${stats.freezes}',
                             bold: true,
@@ -585,7 +646,7 @@ class _StatusChip extends StatelessWidget {
       height: 20,
       padding: padding,
       decoration: BoxDecoration(
-        color: AppTheme.paperRaised,
+        color: AppTheme.surface,
         borderRadius: BorderRadius.circular(AppTheme.radiusPill),
         border: Border.all(color: AppTheme.ruleStrong),
       ),
@@ -619,14 +680,14 @@ class _RenameButton extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    return IconButton(
-      tooltip: 'Naam wijzigen',
-      icon: const Icon(Icons.edit_outlined, size: 16),
-      color: AppTheme.inkSoft,
-      padding: EdgeInsets.zero,
-      constraints: const BoxConstraints.tightFor(width: 36, height: 36),
-      visualDensity: VisualDensity.compact,
-      onPressed: () => showProfileNameDialog(context, ref, profile),
+    AppTheme.dependOn(context);
+    return ProfileIconButton(
+      label: 'Naam wijzigen',
+      icon: LucideIcons.pencil,
+      iconSize: 16,
+      size: 36,
+      color: AppTheme.inkMuted,
+      onTap: () => showProfileNameDialog(context, ref, profile),
     );
   }
 }
@@ -674,8 +735,7 @@ class _StatTiles extends ConsumerWidget {
           Expanded(
             child: _StatTile(
               label: 'Leesreeks',
-              icon: Icons.local_fire_department,
-              iconColor: AppTheme.flame,
+              flame: true,
               value: streak?.toString(),
               unit: streak == 1 ? 'dag' : 'dagen',
               unitGap: 4,
@@ -689,17 +749,13 @@ class _StatTiles extends ConsumerWidget {
 }
 
 /// One figure: its label up top, the number under it.
-///
-/// A plain [Container] rather than [AppCard]: these three carry a soft shadow
-/// and no border, which is the one card shape in the app that does.
 class _StatTile extends StatelessWidget {
   const _StatTile({
     required this.label,
     required this.value,
     this.unit,
     this.unitGap = 4,
-    this.icon,
-    this.iconColor,
+    this.flame = false,
     this.onTap,
   });
 
@@ -709,42 +765,30 @@ class _StatTile extends StatelessWidget {
   final String? value;
   final String? unit;
   final double unitGap;
-  final IconData? icon;
-  final Color? iconColor;
+  final bool flame;
   final VoidCallback? onTap;
-
-  /// Two lines of the 9/1.35 label, always reserved. It keeps the three numbers
-  /// on one line as each other whether a label wraps or not.
-  static const double _labelHeight = 25;
 
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-
-    final tile = Container(
+    return AppTile(
+      radius: 14,
       padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 11),
-      decoration: BoxDecoration(
-        color: AppTheme.paperRaised,
-        borderRadius: BorderRadius.circular(14),
-        boxShadow: [
-          BoxShadow(
-            color: AppTheme.ink.withValues(alpha: 0.06),
-            blurRadius: 2,
-            offset: const Offset(0, 1),
-          ),
-        ],
-      ),
+      onTap: onTap,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
-        mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
+          // Two lines, always reserved: the three numbers stay level whether a
+          // label wraps or not.
           SizedBox(
-            height: _labelHeight,
+            height: 25,
             child: Text(
               label.toUpperCase(),
-              style: AppTheme.overline.copyWith(
+              semanticsLabel: label,
+              style: AppTheme.small.copyWith(
                 fontSize: 9,
-                letterSpacing: 0.7,
+                fontWeight: FontWeight.w600,
+                letterSpacing: .7,
                 height: 1.35,
                 color: AppTheme.inkFaint,
               ),
@@ -753,209 +797,151 @@ class _StatTile extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 12),
+          // The flame stays outside the baseline row: a painted widget has no
+          // baseline and crashes the layout under IntrinsicHeight.
           Row(
-            crossAxisAlignment: CrossAxisAlignment.baseline,
-            textBaseline: TextBaseline.alphabetic,
             children: [
-              if (icon != null) ...[
-                Icon(icon, size: 22, color: iconColor),
+              if (flame) ...[
+                const SizedBox(height: 21, child: RewardFlame(size: 22)),
                 const SizedBox(width: 5),
               ],
               Flexible(
-                child: Text(
-                  value ?? '-',
-                  style: AppTheme.statNumber.copyWith(
-                    fontSize: 21,
-                    letterSpacing: -0.6,
-                    height: 1,
-                  ),
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
+                child: Row(
+                  crossAxisAlignment: CrossAxisAlignment.baseline,
+                  textBaseline: TextBaseline.alphabetic,
+                  children: [
+                    Flexible(
+                      child: Text(
+                        value ?? '-',
+                        style: AppTheme.statNumber.copyWith(
+                          fontSize: 21,
+                          letterSpacing: -.6,
+                          height: 1,
+                          color: AppTheme.ink,
+                        ),
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                      ),
+                    ),
+                    if (unit != null && value != null) ...[
+                      SizedBox(width: unitGap),
+                      Text(
+                        unit!,
+                        style: AppTheme.small.copyWith(
+                          fontSize: 11,
+                          fontWeight: FontWeight.w500,
+                          height: 1,
+                          color: AppTheme.inkFaint,
+                        ),
+                      ),
+                    ],
+                  ],
                 ),
               ),
-              if (unit != null && value != null) ...[
-                SizedBox(width: unitGap),
-                Text(
-                  unit!,
-                  style: TextStyle(
-                    fontFamily: AppTheme.sansFontName,
-                    fontSize: 11,
-                    fontWeight: FontWeight.w500,
-                    height: 1,
-                    color: AppTheme.inkFaint,
-                  ),
-                ),
-              ],
             ],
           ),
         ],
       ),
     );
-
-    if (onTap == null) return tile;
-    return Pressable(
-      scale: 0.98,
-      child: GestureDetector(
-        behavior: HitTestBehavior.opaque,
-        onTap: onTap,
-        child: tile,
-      ),
-    );
   }
 }
 
-/// The badge cabinet's front: the tally, the way in to the rest
-/// ([BadgesScreen] at `/profile/badges`), and the last few earned.
-///
-/// Earned only, newest first. The grey "not yet" discs that used to fill the row
-/// said nothing the tally does not, and a shelf of locks is a poor reward for
-/// having earned twelve things. The whole card is the tap target; the chevron
-/// says where it goes.
+/// The front of the rewards: how many, the last four coins and the way in to
+/// the rest ([BadgesScreen] at `/profile/badges`).
 class _BadgesCard extends ConsumerWidget {
   const _BadgesCard();
 
+  /// How many coins are drawn before the rest become "+n".
+  static const _shown = 4;
+
   @override
   Widget build(BuildContext context, WidgetRef ref) {
+    AppTheme.dependOn(context);
     final badges = ref.watch(profileBadgesProvider);
     if (badges.isEmpty) return const _BadgesSkeleton();
 
+    // Granted oldest first, shown newest first.
     final earned = badges.where((badge) => badge.unlocked).toList();
+    final newest = earned.reversed.take(_shown).toList();
+    final more = earned.length - newest.length;
+    final left = badges.length - earned.length;
 
-    return AppCard(
-      padding: EdgeInsets.zero,
+    return AppTile(
+      padding: const EdgeInsets.all(16),
       onTap: () => context.push('/profile/badges'),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Padding(
-            padding: const EdgeInsets.fromLTRB(16, 16, 14, 0),
-            child: Row(
-              children: [
-                Expanded(
-                  child: Text('Beloningen', style: AppTheme.displayTitle),
-                ),
-                Text(
-                  '${earned.length} van ${badges.length}',
-                  style: AppTheme.caption.copyWith(fontSize: 13),
-                ),
-                const SizedBox(width: 4),
-                Icon(
-                  Icons.chevron_right,
-                  size: 17,
-                  color: AppTheme.ruleStrong,
-                ),
-              ],
-            ),
+          Row(
+            crossAxisAlignment: CrossAxisAlignment.baseline,
+            textBaseline: TextBaseline.alphabetic,
+            children: [
+              Expanded(child: Text('Beloningen', style: AppTheme.h3)),
+              const SizedBox(width: 8),
+              Text('${earned.length} van ${badges.length}', style: AppTheme.meta),
+            ],
           ),
-          Padding(
-            padding: const EdgeInsets.fromLTRB(16, 14, 16, 16),
-            child: earned.isEmpty
-                ? Text(
-                    'Je eerste beloning komt zodra je een paar dagen op rij '
-                    'leest.',
-                    style: AppTheme.bodyMuted,
-                  )
-                : _BadgeCluster(earned: earned),
-          ),
-        ],
-      ),
-    );
-  }
-}
-
-/// The last few earned badges, overlapping like coins laid out on a table - the
-/// leftmost, newest one on top - with a "+n" disc for the ones that did not fit.
-class _BadgeCluster extends StatelessWidget {
-  const _BadgeCluster({required this.earned});
-
-  /// Earned badges in the order they were granted, oldest first.
-  final List<BadgeProgress> earned;
-
-  /// How many discs are drawn before the rest become "+n".
-  static const int _shown = 4;
-  static const double _size = 36;
-
-  /// Distance between disc centres: 7 less than the width, which is the overlap.
-  static const double _step = _size - 7;
-
-  @override
-  Widget build(BuildContext context) {
-    AppTheme.dependOn(context);
-    // Newest first, so the disc on top is the one just won.
-    final newest = earned.reversed.take(_shown).toList();
-    final overflow = earned.length - newest.length;
-    final slots = newest.length + (overflow > 0 ? 1 : 0);
-
-    return Align(
-      alignment: Alignment.centerLeft,
-      child: SizedBox(
-        width: _size + (slots - 1) * _step,
-        height: _size,
-        child: Stack(
-          children: [
-            if (overflow > 0)
-              Positioned(
-                left: newest.length * _step,
-                child: _Disc(
-                  fill: AppTheme.paperSunken,
-                  border: AppTheme.paperSunken,
-                  child: Text(
-                    '+$overflow',
-                    style: AppTheme.bodyStrong.copyWith(
-                      fontSize: 11.5,
-                      color: AppTheme.inkMuted,
+          if (earned.isEmpty)
+            Padding(
+              padding: const EdgeInsets.symmetric(vertical: 12),
+              child: Row(
+                children: [
+                  const ArtPicture('chestClosed', size: 56, ground: false),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Text(
+                      'Je eerste beloning komt zodra je een les of studie afrondt.',
+                      style: AppTheme.body,
                     ),
                   ),
+                ],
+              ),
+            )
+          else
+            Padding(
+              padding: const EdgeInsets.only(top: 14, bottom: 12),
+              child: LayoutBuilder(
+                builder: (context, box) {
+                  // Five across the card, whatever its width; fewer start left.
+                  const slots = _shown + 1;
+                  final size = ((box.maxWidth - 4 * 4) / slots).clamp(40.0, 56.0);
+                  final gap = ((box.maxWidth - slots * size) / (slots - 1)).clamp(4.0, 24.0);
+                  return Row(
+                    children: [
+                      for (var i = 0; i < newest.length; i++) ...[
+                        if (i > 0) SizedBox(width: gap),
+                        RewardMedal(
+                          art: newest[i].definition.art,
+                          size: size,
+                          artSize: size * 40 / 56,
+                        ),
+                      ],
+                      if (more > 0) ...[
+                        SizedBox(width: gap),
+                        RewardMedal.more(more, size: size),
+                      ],
+                    ],
+                  );
+                },
+              ),
+            ),
+          Row(
+            children: [
+              Expanded(
+                child: Text(
+                  earned.isEmpty
+                      ? 'Nog geen beloning verdiend'
+                      : left == 0
+                      ? 'Je hebt ze allemaal'
+                      : '$left nog te verdienen',
+                  style: AppTheme.meta,
                 ),
               ),
-            // Painted right to left, so each disc lies over its neighbour.
-            for (var i = newest.length - 1; i >= 0; i--)
-              Positioned(
-                left: i * _step,
-                child: _Disc(
-                  fill: AppTheme.tealTint,
-                  border: AppTheme.teal,
-                  child: Icon(
-                    newest[i].definition.icon,
-                    size: 16,
-                    color: AppTheme.tealStrong,
-                  ),
-                ),
-              ),
-          ],
-        ),
-      ),
-    );
-  }
-}
-
-/// One disc in the cluster. The white ring is a shadow rather than a second
-/// border, so it sits outside the 36 and the discs still overlap by exactly 7.
-class _Disc extends StatelessWidget {
-  const _Disc({required this.fill, required this.border, required this.child});
-
-  final Color fill;
-  final Color border;
-  final Widget child;
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      width: _BadgeCluster._size,
-      height: _BadgeCluster._size,
-      alignment: Alignment.center,
-      decoration: BoxDecoration(
-        shape: BoxShape.circle,
-        color: fill,
-        border: Border.all(color: border, width: 2),
-        boxShadow: [
-          BoxShadow(
-            color: AppTheme.paperRaised,
-            spreadRadius: 2.5,
+              Text('Alle beloningen', style: AppTheme.link),
+            ],
           ),
         ],
       ),
-      child: child,
     );
   }
 }
@@ -966,28 +952,31 @@ class _BadgesSkeleton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return const SkeletonCard(
-      padding: EdgeInsets.fromLTRB(16, 16, 16, 16),
+      padding: EdgeInsets.all(16),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Row(
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
-              Expanded(child: Skeleton(height: 16, width: 110)),
+              Skeleton(height: 16, width: 110),
               Skeleton(height: 13, width: 64),
             ],
           ),
           SizedBox(height: 14),
           Row(
             children: [
-              Skeleton.circle(36),
-              SizedBox(width: 2),
-              Skeleton.circle(36),
-              SizedBox(width: 2),
-              Skeleton.circle(36),
-              SizedBox(width: 2),
-              Skeleton.circle(36),
+              Skeleton.circle(56),
+              SizedBox(width: 8),
+              Skeleton.circle(56),
+              SizedBox(width: 8),
+              Skeleton.circle(56),
+              SizedBox(width: 8),
+              Skeleton.circle(56),
             ],
           ),
+          SizedBox(height: 16),
+          Skeleton(height: 13, width: 130),
         ],
       ),
     );
@@ -1000,7 +989,7 @@ class _ProfileSkeleton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ListView(
-      padding: const EdgeInsets.fromLTRB(20, 16, 20, 40),
+      padding: const EdgeInsets.fromLTRB(20, 64, 20, 40),
       children: [
         const Row(
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -1023,15 +1012,15 @@ class _ProfileSkeleton extends StatelessWidget {
         const Row(
           children: [
             Expanded(
-              child: SkeletonCard(height: 74, child: SizedBox.shrink()),
+              child: SkeletonCard(height: 82, child: SizedBox.shrink()),
             ),
             SizedBox(width: 10),
             Expanded(
-              child: SkeletonCard(height: 74, child: SizedBox.shrink()),
+              child: SkeletonCard(height: 82, child: SizedBox.shrink()),
             ),
             SizedBox(width: 10),
             Expanded(
-              child: SkeletonCard(height: 74, child: SizedBox.shrink()),
+              child: SkeletonCard(height: 82, child: SizedBox.shrink()),
             ),
           ],
         ),

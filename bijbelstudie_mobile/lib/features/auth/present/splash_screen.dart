@@ -210,13 +210,9 @@ class _SplashScreenState extends ConsumerState<SplashScreen> {
       return;
     }
 
-    final hasSeenOnboarding = await _step(
-      'hasSeenOnboarding',
-      ref.read(onboardingStorageProvider).hasSeen,
-      false,
-    );
+    // A signed-out reader starts at Inloggen; there is no welcome screen.
     if (!mounted) return;
-    await _leave(hasSeenOnboarding ? '/login' : '/onboarding');
+    await _leave('/login');
   }
 
   @override

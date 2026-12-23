@@ -5,7 +5,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../../../core/config/app_config.dart';
 import '../../../core/theme/app_theme.dart';
-import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/app_button.dart';
 import '../../../core/ui/lucide_icon.dart';
 import '../../admin/present/admin_providers.dart';
 import '../../auth/domain/display_name.dart';
@@ -17,6 +17,7 @@ import '../../premium/domain/store_copy.dart';
 import '../data/profile_model.dart';
 import '../data/profile_repository.dart';
 import 'profile_provider.dart';
+import 'profile_ui.dart';
 import '../../premium/present/pro_access_provider.dart';
 import '../../premium/present/paywall_route.dart';
 
@@ -35,11 +36,10 @@ Future<void> showProfileMenuSheet(
 
   return showModalBottomSheet<void>(
     context: context,
+    useRootNavigator: true,
     isScrollControlled: true,
     useSafeArea: true,
-    showDragHandle: true,
-    enableDrag: true,
-    backgroundColor: Theme.of(context).colorScheme.surface,
+    barrierColor: const Color(0x80000000),
     builder: (sheetContext) {
       // Navigating has to outlive the sheet: pop first, then use the screen's
       // context, or go_router rebuilds under a route that is being removed.
@@ -58,107 +58,85 @@ Future<void> showProfileMenuSheet(
       // must keep capturing the screen's `context`, not the sheet's.
       return DraggableScrollableSheet(
         expand: false,
-        initialChildSize: 0.75,
-        minChildSize: 0.4,
-        maxChildSize: 0.92,
-        builder: (_, scrollController) => SingleChildScrollView(
+        initialChildSize: .92,
+        minChildSize: .4,
+        maxChildSize: .92,
+        builder: (_, scrollController) => ProfileSheetBody(
           controller: scrollController,
-          // useSafeArea only insets the top; the home indicator is ours.
-          padding: EdgeInsets.fromLTRB(
-            20,
-            0,
-            20,
-            24 + MediaQuery.paddingOf(sheetContext).bottom,
-          ),
           child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Row(
+              const ProfileSheetTitle('Menu'),
+              ProfileRowGroup(
                 children: [
-                  const Expanded(child: Eyebrow('Menu')),
-                  IconButton(
-                    onPressed: () => Navigator.of(sheetContext).pop(),
-                    icon: const Icon(Icons.close, size: 20),
-                    tooltip: 'Sluiten',
-                    color: AppTheme.inkMuted,
+                  _row(
+                    LucideIcons.graduationCap,
+                    'Bijbelstudies',
+                    () => go(() => context.go('/studies')),
                   ),
-                ],
-              ),
-              const SizedBox(height: 4),
-              RuleGrid(
-                children: [
-                  _MenuRow(
-                    icon: Icons.auto_stories_outlined,
-                    label: 'Bijbelstudies',
-                    onTap: () => go(() => context.go('/studies')),
+                  _row(
+                    LucideIcons.notebookPen,
+                    'Notities en markeringen',
+                    () => go(() => context.go('/notes')),
                   ),
-                  _MenuRow(
-                    icon: Icons.edit_note_outlined,
-                    label: 'Notities en markeringen',
-                    onTap: () => go(() => context.go('/notes')),
+                  _row(
+                    LucideIcons.heart,
+                    'Favoriete teksten',
+                    () => go(() => context.push('/profile/favorieten')),
                   ),
-                  _MenuRow(
-                    icon: Icons.favorite_border,
-                    label: 'Favoriete teksten',
-                    onTap: () => go(() => context.push('/profile/favorieten')),
+                  _row(
+                    LucideIcons.library,
+                    'Bibliotheek',
+                    () => go(() => context.go('/bronnen')),
                   ),
-                  _MenuRow(
-                    lucide: LucideIcons.library,
-                    label: 'Bibliotheek',
-                    onTap: () => go(() => context.go('/bronnen')),
-                  ),
-                  _MenuRow(
-                    icon: Icons.search,
-                    label: 'Zoeken',
-                    onTap: () => go(() => context.push('/search')),
+                  _row(
+                    LucideIcons.search,
+                    'Zoeken',
+                    () => go(() => context.push('/search')),
                   ),
                   // Guideline 3.1.1: a subscriber - certainly a web
                   // subscriber - is never pointed at the paywall. They get
                   // their status instead: /premium shows a subscriber that
                   // Pro is active, with the manage-subscription link.
                   if (isPro)
-                    _MenuRow(
-                      icon: Icons.workspace_premium_outlined,
-                      label: 'BijbelStudie Pro actief',
-                      showRule: false,
-                      onTap: () => go(() => context.push('/premium')),
+                    _row(
+                      LucideIcons.award,
+                      'BijbelStudie Pro actief',
+                      () => go(() => context.push('/premium')),
                     )
                   else
-                    _MenuRow(
-                      icon: Icons.workspace_premium_outlined,
-                      label: 'BijbelStudie Pro',
-                      showRule: false,
-                      onTap: () =>
-                          go(() => openPaywall(context, source: 'app_profile')),
+                    _row(
+                      LucideIcons.award,
+                      'BijbelStudie Pro',
+                      () => go(() => openPaywall(context, source: 'app_profile')),
                     ),
                 ],
               ),
-              const SizedBox(height: 18),
-              RuleGrid(
+              const SizedBox(height: 14),
+              ProfileRowGroup(
                 children: [
                   // Beheer is invisible to everyone else; /api/v1/admin/*
                   // re-checks the account server-side regardless.
                   if (isAdmin)
-                    _MenuRow(
-                      icon: Icons.shield_outlined,
-                      label: 'Beheer',
-                      onTap: () => go(() => context.push('/admin')),
+                    _row(
+                      LucideIcons.shield,
+                      'Beheer',
+                      () => go(() => context.push('/admin')),
                     ),
-                  _MenuRow(
-                    icon: Icons.tune,
-                    label: 'Lezen en meldingen',
-                    onTap: () => go(() => context.push('/settings')),
+                  _row(
+                    LucideIcons.slidersHorizontal,
+                    'Lezen en meldingen',
+                    () => go(() => context.push('/settings')),
                   ),
-                  _MenuRow(
-                    icon: Icons.explore_outlined,
-                    label: 'Rondleiding opnieuw bekijken',
-                    onTap: () => go(() => context.push('/tour')),
+                  _row(
+                    LucideIcons.compass,
+                    'Rondleiding opnieuw bekijken',
+                    () => go(() => context.push('/tour')),
                   ),
-                  _MenuRow(
-                    icon: Icons.chat_bubble_outline,
-                    label: 'Feedback geven',
-                    onTap: () => go(() => showFeedbackSheet(context, ref)),
+                  _row(
+                    LucideIcons.messageSquare,
+                    'Feedback geven',
+                    () => go(() => showFeedbackSheet(context, ref)),
                   ),
                   // The one place the app may send someone to the store
                   // listing. A row the reader taps themselves is not a
@@ -166,38 +144,37 @@ Future<void> showProfileMenuSheet(
                   // would not be - and it is the only way in for someone
                   // whose system quota for the native sheet is spent. The
                   // store is named because the row leaves the app.
-                  _MenuRow(
-                    icon: Icons.star_outline,
-                    label: 'Beoordeel de app in ${StoreCopy.storeInSentence}',
-                    showRule: false,
-                    onTap: () => go(() => openStoreListingForReview(ref)),
+                  _row(
+                    LucideIcons.star,
+                    'Beoordeel de app in ${StoreCopy.storeInSentence}',
+                    () => go(() => openStoreListingForReview(ref)),
                   ),
                 ],
               ),
-              const SizedBox(height: 18),
-              RuleGrid(
+              const SizedBox(height: 14),
+              ProfileRowGroup(
                 children: [
-                  _MenuRow(
-                    icon: Icons.privacy_tip_outlined,
-                    label: 'Privacybeleid',
-                    onTap: () => go(() => _open(AppConfig.privacyPolicyUrl)),
+                  _row(
+                    LucideIcons.shieldCheck,
+                    'Privacybeleid',
+                    () => go(() => _open(AppConfig.privacyPolicyUrl)),
                   ),
-                  _MenuRow(
-                    icon: Icons.description_outlined,
-                    label: 'Gebruiksvoorwaarden',
-                    showRule: false,
-                    onTap: () => go(() => _open(AppConfig.termsOfUseUrl)),
+                  _row(
+                    LucideIcons.fileText,
+                    'Gebruiksvoorwaarden',
+                    () => go(() => _open(AppConfig.termsOfUseUrl)),
                   ),
                 ],
               ),
-              const SizedBox(height: 18),
-              RuleGrid(
+              const SizedBox(height: 14),
+              ProfileRowGroup(
                 children: [
-                  _MenuRow(
-                    icon: Icons.logout,
+                  // An action on the account rather than a destination: red,
+                  // and no chevron promising a screen that never opens.
+                  ProfileRow(
+                    icon: LucideIcons.logOut,
                     label: 'Uitloggen',
-                    showRule: false,
-                    isDestructive: true,
+                    danger: true,
                     onTap: () => go(() => _logout(context, ref)),
                   ),
                 ],
@@ -210,6 +187,9 @@ Future<void> showProfileMenuSheet(
   );
 }
 
+ProfileRow _row(String icon, String label, VoidCallback onTap) =>
+    ProfileRow(icon: icon, label: label, onTap: onTap, chevron: true);
+
 /// Signs out the same way the profile screen does: clear the session, then
 /// send the router to `/login`. `go` has already popped the sheet, so the
 /// redirect lands on a route that is still mounted.
@@ -221,63 +201,6 @@ Future<void> _logout(BuildContext context, WidgetRef ref) async {
 Future<void> _open(String url) async {
   final uri = Uri.tryParse(url);
   if (uri != null) await launchUrl(uri, mode: LaunchMode.externalApplication);
-}
-
-class _MenuRow extends StatelessWidget {
-  const _MenuRow({
-    this.icon,
-    this.lucide,
-    required this.label,
-    required this.onTap,
-    this.showRule = true,
-    this.isDestructive = false,
-  });
-
-  /// One of [icon] or [lucide], a [LucideIcons] path.
-  final IconData? icon;
-  final String? lucide;
-  final String label;
-  final VoidCallback onTap;
-  final bool showRule;
-
-  /// Marks the row as an action on the account rather than a destination:
-  /// it takes the destructive colour and drops the chevron, which would
-  /// promise a screen that never opens.
-  final bool isDestructive;
-
-  @override
-  Widget build(BuildContext context) {
-    // On the dark sheet red text sinks into the background, so there the row
-    // gets a white face; light mode stays as it is.
-    final onWhite = isDestructive && AppTheme.isDark;
-    final danger = onWhite ? const Color(0xFFC62828) : AppTheme.destructive;
-    final tint = isDestructive ? danger : AppTheme.inkSoft;
-    final tile = RuleListTile(
-      onTap: onTap,
-      showRule: showRule,
-      child: Row(
-        children: [
-          if (lucide case final path?)
-            LucideIcon(path, size: 18, color: tint)
-          else
-            Icon(icon, size: 18, color: tint),
-          const SizedBox(width: 12),
-          Expanded(
-            child: Text(
-              label,
-              style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                color: isDestructive ? danger : null,
-              ),
-            ),
-          ),
-          if (!isDestructive)
-            Icon(Icons.chevron_right, size: 18, color: AppTheme.inkMuted),
-        ],
-      ),
-    );
-    // The tile's own [Material] sits on top, so the tap ripple still shows.
-    return onWhite ? ColoredBox(color: Colors.white, child: tile) : tile;
-  }
 }
 
 /// The rename dialog, opened from the pencil beside the name.
@@ -295,30 +218,56 @@ Future<void> showProfileNameDialog(
   );
   final name = await showDialog<String>(
     context: context,
-    builder: (dialogContext) => AlertDialog(
-      title: const Text('Naam wijzigen'),
-      content: TextField(
-        controller: controller,
-        autofocus: true,
-        textCapitalization: TextCapitalization.words,
-        decoration: InputDecoration(
-          labelText: 'Je naam',
-          hintText: isPlaceholder ? 'Vul je naam in' : null,
+    builder: (dialogContext) {
+      AppTheme.dependOn(dialogContext);
+      void save() => Navigator.of(dialogContext).pop(controller.text.trim());
+      return ProfileDialogFrame(
+        maxWidth: 334,
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Text('Naam wijzigen', style: AppTheme.h2),
+            const SizedBox(height: 14),
+            Text(
+              'Je naam',
+              style: AppTheme.meta.copyWith(fontWeight: FontWeight.w600),
+            ),
+            const SizedBox(height: 6),
+            Semantics(
+              label: 'Je naam',
+              child: TextField(
+                controller: controller,
+                autofocus: true,
+                textCapitalization: TextCapitalization.words,
+                decoration: InputDecoration(
+                  hintText: isPlaceholder ? 'Vul je naam in' : null,
+                ),
+                onSubmitted: (_) => save(),
+              ),
+            ),
+            const SizedBox(height: 18),
+            Row(
+              mainAxisAlignment: MainAxisAlignment.end,
+              children: [
+                Flexible(
+                  child: AppButton(
+                    label: 'Annuleren',
+                    kind: AppButtonKind.text,
+                    expand: false,
+                    onPressed: () => Navigator.of(dialogContext).pop(),
+                  ),
+                ),
+                const SizedBox(width: 8),
+                Flexible(
+                  child: AppButton(label: 'Opslaan', expand: false, onPressed: save),
+                ),
+              ],
+            ),
+          ],
         ),
-        onSubmitted: (value) => Navigator.of(dialogContext).pop(value.trim()),
-      ),
-      actions: [
-        TextButton(
-          onPressed: () => Navigator.of(dialogContext).pop(),
-          child: const Text('Annuleren'),
-        ),
-        TextButton(
-          onPressed: () =>
-              Navigator.of(dialogContext).pop(controller.text.trim()),
-          child: const Text('Opslaan'),
-        ),
-      ],
-    ),
+      );
+    },
   );
   controller.dispose();
 

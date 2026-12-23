@@ -1,41 +1,83 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import '../../../core/config/google_sign_in_config.dart';
 import '../../../core/theme/app_theme.dart';
-import '../../../core/ui/app_widgets.dart';
-import '../../../core/ui/primary_button.dart';
-import '../../../core/ui/custom_text_field.dart';
+import '../../../core/ui/app_button.dart';
+import '../../../core/ui/lucide_icon.dart';
 import '../../onboarding/data/onboarding_gate.dart';
 import 'auth_controller.dart';
-import 'widgets/apple_sign_in_button.dart';
+import 'widgets/apple_sign_in_button.dart' show isAppleSignInAvailable;
+import 'widgets/auth_ui.dart';
+import 'widgets/google_logo_icon.dart';
 import 'widgets/google_sign_in_button.dart';
 import 'widgets/user_data_info_link.dart';
 
-class RegisterScreen extends ConsumerStatefulWidget {
+/// `/register`: the same form as the sheet on Inloggen, as a page.
+class RegisterScreen extends StatelessWidget {
   const RegisterScreen({super.key});
 
   @override
-  ConsumerState<RegisterScreen> createState() => _RegisterScreenState();
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    return Scaffold(
+      backgroundColor: AppTheme.surface,
+      body: SafeArea(
+        child: SingleChildScrollView(
+          padding: const EdgeInsets.fromLTRB(20, 16, 20, 24),
+          child: RegisterForm(onClose: () => context.pop()),
+        ),
+      ),
+    );
+  }
 }
 
-class _RegisterScreenState extends ConsumerState<RegisterScreen> {
+/// "Account aanmaken": name, e-mail and password, or Google or Apple.
+class RegisterForm extends ConsumerStatefulWidget {
+  const RegisterForm({
+    super.key,
+    required this.onClose,
+    this.onLogin,
+    this.inSheet = false,
+  });
+
+  final VoidCallback onClose;
+
+  /// "Inloggen" under the form; closes when not given.
+  final VoidCallback? onLogin;
+
+  /// A sheet shows its errors itself: a SnackBar would sit behind it.
+  final bool inSheet;
+
+  @override
+  ConsumerState<RegisterForm> createState() => _RegisterFormState();
+}
+
+class _RegisterFormState extends ConsumerState<RegisterForm> {
   final _nameController = TextEditingController();
   final _emailController = TextEditingController();
   final _passwordController = TextEditingController();
-  bool _obscurePassword = true;
+  String? _error;
 
   /// Whether the in-flight auth call is the plain register form rather than
-  /// "Verder met Google" below - the latter can just as well sign an
-  /// *existing* Google-linked account back in, so only this form is a
-  /// guaranteed-new account that can skip straight to the setup wizard
-  /// without asking the server first.
+  /// Google or Apple - those can just as well sign an *existing* account back
+  /// in, so only this form is a guaranteed-new account that can skip straight
+  /// to the setup wizard without asking the server first.
   bool _isRegisterAction = false;
+
+  @override
+  void dispose() {
+    _nameController.dispose();
+    _emailController.dispose();
+    _passwordController.dispose();
+    super.dispose();
+  }
 
   Future<void> _register() async {
     _isRegisterAction = true;
-    final auth = ref.read(authControllerProvider.notifier);
-    await auth.register(
+    setState(() => _error = null);
+    await ref.read(authControllerProvider.notifier).register(
       _nameController.text,
       _emailController.text,
       _passwordController.text,
@@ -44,32 +86,26 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
 
   Future<void> _registerWithGoogle() async {
     _isRegisterAction = false;
-    final auth = ref.read(authControllerProvider.notifier);
-    await auth.signInWithGoogle();
+    setState(() => _error = null);
+    await ref.read(authControllerProvider.notifier).signInWithGoogle();
   }
 
   Future<void> _registerWithApple() async {
-    // Same reasoning as Google: this can sign an existing Apple-linked
-    // account back in, so the server decides where they land.
+    // Same reasoning as Google: the server decides where they land.
     _isRegisterAction = false;
-    final auth = ref.read(authControllerProvider.notifier);
-    await auth.signInWithApple();
+    setState(() => _error = null);
+    await ref.read(authControllerProvider.notifier).signInWithApple();
   }
 
   @override
   Widget build(BuildContext context) {
     ref.listen(authControllerProvider, (previous, next) {
-      // See the matching guard in `login_screen.dart`: whichever of the two
-      // auth screens is on top is the one that decides where the user goes.
+      // Whichever auth surface is on top decides where the user goes.
       if (!(ModalRoute.of(context)?.isCurrent ?? true)) return;
 
       if (next.hasValue && next.value != null) {
-        // `onError` is not optional here. The user is authenticated the
-        // moment this listener runs; if route resolution rejects and nothing
-        // catches it, the failure disappears into the zone and they are left
-        // sitting on this screen, signed in, with no error and no navigation.
-        // The dashboard is the safe destination - the wizard and the tour can
-        // still be replayed from Profiel.
+        // `onError` is not optional: the user is authenticated the moment this
+        // runs, and a swallowed failure would leave them stuck here.
         resolvePostAuthRoute(ref, isNewAccount: _isRegisterAction)
             .then((route) {
               if (context.mounted) context.go(route);
@@ -78,159 +114,168 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
               if (context.mounted) context.go('/dashboard');
             });
       } else if (next.hasError) {
-        final msg = next.error.toString();
-        ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text(msg.replaceAll('Exception: ', ''))),
-        );
+        final msg = next.error.toString().replaceAll('Exception: ', '');
+        if (widget.inSheet) {
+          setState(() => _error = msg);
+        } else {
+          ScaffoldMessenger.of(context)
+              .showSnackBar(SnackBar(content: Text(msg)));
+        }
       }
     });
+    AppTheme.dependOn(context);
 
-    final state = ref.watch(authControllerProvider);
-    // Guideline 4.8: offering Google on iOS obliges the app to offer Sign in
-    // with Apple beside it. Until now neither appeared on iOS, so the rule was
-    // satisfied by having nothing to satisfy.
-    final showAppleSignIn = isAppleSignInAvailable;
-
+    final isLoading = ref.watch(authControllerProvider).isLoading;
+    // Guideline 4.8: Google on iOS obliges Sign in with Apple beside it.
+    final showApple = isAppleSignInAvailable;
     final googleInit = GoogleSignInConfig.isAvailable
         ? ref.watch(googleSignInInitProvider)
         : const AsyncValue<void>.data(null);
-    // A client id that Google rejects makes `initialize` throw. That used to
-    // leave `isGoogleInit` false forever, and because the whole screen shared
-    // one `isLoading` flag, it disabled the email/password button too - a
-    // misconfigured Google client took down the login that does not use it.
-    // Google's own readiness is now the Google button's business alone.
-    // Config, not platform. iOS used to be excluded outright because no iOS
-    // OAuth client existed; the button now appears wherever a client id was
-    // actually built in - see GoogleSignInConfig.
-    final showGoogleSignIn = GoogleSignInConfig.isAvailable && !googleInit.hasError;
-    final isGoogleReady = googleInit.hasValue;
+    final showGoogle = GoogleSignInConfig.isAvailable && !googleInit.hasError;
+    final googleBusy = isLoading || !googleInit.hasValue;
 
-    final hasSocialLoginOption = showGoogleSignIn || showAppleSignIn;
-    final isLoading = state.isLoading;
-
-    return Scaffold(
-      backgroundColor: AppTheme.paper,
-      appBar: AppBar(
-        backgroundColor: AppTheme.paper,
-        elevation: 0,
-        scrolledUnderElevation: 0,
-        leading: IconButton(
-          icon: const Icon(Icons.arrow_back, size: 20),
-          color: AppTheme.inkSoft,
-          onPressed: () => context.pop(),
-        ),
-      ),
-      body: SafeArea(
-        top: false,
-        child: ListView(
-          padding: const EdgeInsets.fromLTRB(24, 12, 24, 32),
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const Eyebrow('Registreren'),
-            const SizedBox(height: 18),
-            Text('Account aanmaken', style: AppTheme.displayLarge),
-            const SizedBox(height: 14),
-            Text(
-              'Maak een account aan om je leesvoortgang, notities en '
-              'markeringen op te slaan en te synchroniseren met de website.',
-              style: AppTheme.bodyLead,
-            ),
-            const SizedBox(height: 36),
-            CustomTextField(
-              label: 'Naam',
-              hintText: 'Je naam',
-              controller: _nameController,
-              textInputAction: TextInputAction.next,
-            ),
-            const SizedBox(height: 18),
-            CustomTextField(
-              label: 'E-mail',
-              hintText: 'jij@voorbeeld.nl',
-              controller: _emailController,
-              keyboardType: TextInputType.emailAddress,
-              textInputAction: TextInputAction.next,
-            ),
-            const SizedBox(height: 18),
-            CustomTextField(
-              label: 'Wachtwoord',
-              hintText: '••••••••',
-              controller: _passwordController,
-              obscureText: _obscurePassword,
-              textInputAction: TextInputAction.done,
-              suffixIcon: IconButton(
-                icon: Icon(
-                  _obscurePassword
-                      ? Icons.visibility_outlined
-                      : Icons.visibility_off_outlined,
-                  size: 20,
-                  color: AppTheme.inkMuted,
-                ),
-                tooltip: _obscurePassword
-                    ? 'Wachtwoord tonen'
-                    : 'Wachtwoord verbergen',
-                onPressed: () =>
-                    setState(() => _obscurePassword = !_obscurePassword),
-              ),
-            ),
-            const SizedBox(height: 32),
-            PrimaryButton(
-              text: 'Registreren',
-              isLoading: isLoading,
-              onPressed: isLoading ? null : _register,
-            ),
-            if (hasSocialLoginOption) ...[
-              const SizedBox(height: 28),
-              Row(
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  const Expanded(child: RuleLine()),
-                  Padding(
-                    padding: const EdgeInsets.symmetric(horizontal: 14),
-                    child: Text('OF GA VERDER MET', style: AppTheme.overline),
-                  ),
-                  const Expanded(child: RuleLine()),
+                  Text('REGISTREREN', style: AppTheme.eyebrow),
+                  Text('Account aanmaken', style: AppTheme.h1),
                 ],
               ),
-              const SizedBox(height: 20),
-              if (showGoogleSignIn)
-                buildGoogleSignInButton(
-                  context: context,
-                  isLoading: isLoading || !isGoogleReady,
-                  onPressed: (isLoading || !isGoogleReady) ? null : _registerWithGoogle,
-                ),
-              if (showGoogleSignIn && showAppleSignIn) const SizedBox(height: 12),
-              if (showAppleSignIn)
-                buildAppleSignInButton(
-                  isLoading: isLoading,
-                  onPressed: isLoading ? null : _registerWithApple,
-                ),
-            ],
-            const SizedBox(height: 32),
-            const RuleLine(),
-            const SizedBox(height: 20),
-            Center(
-              child: TextButton(
-                onPressed: () => context.pop(),
-                child: Text.rich(
-                  TextSpan(
-                    style: AppTheme.bodyMuted,
-                    children: [
-                      TextSpan(text: 'Heb je al een account?  '),
-                      TextSpan(
-                        text: 'Inloggen',
-                        style: TextStyle(
-                          color: AppTheme.lapis,
-                          fontWeight: FontWeight.w500,
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-              ),
             ),
-            const SizedBox(height: 4),
-            Center(child: buildUserDataInfoLink(context)),
+            IconButton(
+              tooltip: 'Sluiten',
+              padding: EdgeInsets.zero,
+              constraints: const BoxConstraints.tightFor(width: 40, height: 40),
+              onPressed: widget.onClose,
+              icon: LucideIcon(LucideIcons.x, size: 22, color: AppTheme.inkMuted),
+            ),
           ],
         ),
-      ),
+        const SizedBox(height: 6),
+        Text(
+          'Maak een account aan om je leesvoortgang, notities en '
+          'markeringen op te slaan en te synchroniseren met de website.',
+          style: AppTheme.meta,
+        ),
+        const SizedBox(height: 16),
+        AuthField(
+          label: 'Naam',
+          hint: 'Je naam',
+          controller: _nameController,
+          autofill: AutofillHints.name,
+        ),
+        const SizedBox(height: 12),
+        AuthField(
+          label: 'E-mail',
+          hint: 'jij@voorbeeld.nl',
+          controller: _emailController,
+          keyboardType: TextInputType.emailAddress,
+          autofill: AutofillHints.email,
+        ),
+        const SizedBox(height: 12),
+        AuthField(
+          label: 'Wachtwoord',
+          hint: '••••••••',
+          controller: _passwordController,
+          password: true,
+          autofill: AutofillHints.newPassword,
+          action: TextInputAction.done,
+        ),
+        if (_error != null) ...[
+          const SizedBox(height: 10),
+          Text(_error!, style: AppTheme.meta.copyWith(color: AppTheme.danger)),
+        ],
+        const SizedBox(height: 18),
+        AppButton(
+          label: 'Registreren',
+          size: AppButtonSize.large,
+          loading: isLoading,
+          onPressed: isLoading ? null : _register,
+        ),
+        if (showGoogle || showApple) ...[
+          const SizedBox(height: 18),
+          Row(
+            children: [
+              Expanded(child: Divider(height: 1, color: AppTheme.rule)),
+              Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 12),
+                child: Text(
+                  'OF GA VERDER MET',
+                  style: AppTheme.eyebrow.copyWith(color: AppTheme.inkMuted),
+                ),
+              ),
+              Expanded(child: Divider(height: 1, color: AppTheme.rule)),
+            ],
+          ),
+          const SizedBox(height: 12),
+          Row(
+            children: [
+              if (showGoogle)
+                Expanded(
+                  // The web build has to use Google's own button.
+                  child: kIsWeb
+                      ? buildGoogleSignInButton(
+                          context: context,
+                          isLoading: googleBusy,
+                          onPressed: googleBusy ? null : _registerWithGoogle,
+                        )
+                      : Semantics(
+                          label: 'Doorgaan met Google',
+                          child: AppButton(
+                            label: 'Google',
+                            kind: AppButtonKind.secondary,
+                            leadingWidget: const GoogleLogoIcon(size: 19),
+                            onPressed: googleBusy ? null : _registerWithGoogle,
+                          ),
+                        ),
+                ),
+              if (showGoogle && showApple) const SizedBox(width: 10),
+              if (showApple)
+                Expanded(
+                  child: AppleButton(
+                    label: 'Apple',
+                    semanticLabel: 'Doorgaan met Apple',
+                    height: 44,
+                    onPressed: isLoading ? null : _registerWithApple,
+                  ),
+                ),
+            ],
+          ),
+        ],
+        const SizedBox(height: 12),
+        Center(
+          child: TextButton(
+            onPressed: widget.onLogin ?? widget.onClose,
+            child: Text.rich(
+              TextSpan(
+                style: AppTheme.meta.copyWith(
+                  fontSize: 13.5,
+                  color: AppTheme.inkSoft,
+                ),
+                children: [
+                  const TextSpan(text: 'Heb je al een account? '),
+                  TextSpan(
+                    text: 'Inloggen',
+                    style: TextStyle(
+                      color: AppTheme.tealStrong,
+                      fontWeight: FontWeight.w700,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ),
+        Center(child: buildUserDataInfoLink(context)),
+      ],
     );
   }
 }

@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 
 import '../../../core/theme/app_theme.dart';
-import '../../../core/ui/app_widgets.dart';
 import '../../../core/ui/segmented_track.dart';
 import '../data/reading_settings.dart';
 
@@ -11,9 +10,7 @@ import '../data/reading_settings.dart';
 // keeping a second copy that then drifts. Both write through
 // ReadingSettingsController, so a choice made in either place is one choice.
 
-/// Marker for widgets that render as a [SettingsRow]; [SettingsCard] only
-/// draws a hairline between two neighbours that both carry it, so cards and
-/// paragraphs inside a group are never underlined.
+/// Marker for widgets that render as a [SettingsRow].
 abstract interface class SettingsRowLike {}
 
 /// The card a run of rows sits in: one rounded, outlined panel with hairlines
@@ -41,13 +38,7 @@ class SettingsCard extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           for (var i = 0; i < children.length; i++) ...[
-            if (i > 0 &&
-                children[i - 1] is SettingsRowLike &&
-                children[i] is SettingsRowLike)
-              const Padding(
-                padding: EdgeInsets.symmetric(horizontal: 16),
-                child: RuleLine(),
-              ),
+            if (i > 0) Divider(height: 1, thickness: 1, color: scheme.outline),
             children[i],
           ],
         ],
@@ -183,32 +174,33 @@ class SettingsSegmentRow<T> extends StatelessWidget implements SettingsRowLike {
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     return Padding(
-      padding: const EdgeInsets.fromLTRB(16, 12, 16, 14),
+      padding: const EdgeInsets.fromLTRB(16, 13, 16, 15),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Row(
             children: [
-              Expanded(
-                child: Text(
-                  label,
-                  style: AppTheme.bodyLead.copyWith(
-                    color: AppTheme.ink,
-                    fontWeight: FontWeight.w500,
-                  ),
-                ),
-              ),
+              Expanded(child: Text(label, style: settingsLabelStyle)),
               const SizedBox(width: 8),
-              Text(valueLabel(selected), style: AppTheme.bodyMuted),
+              Text(valueLabel(selected), style: AppTheme.meta),
             ],
           ),
-          const SizedBox(height: 10),
+          const SizedBox(height: 9),
           SegmentedTrack(
             segments: [
               for (final v in values)
                 SegmentedTrackSegment(
                   semanticLabel: valueLabel(v),
-                  builder: (context, _, color) => segment(v, color),
+                  builder: (context, on, _) {
+                    final color = on ? AppTheme.tealStrong : AppTheme.inkMuted;
+                    return DefaultTextStyle.merge(
+                      style: TextStyle(
+                        color: color,
+                        fontWeight: on ? FontWeight.w600 : FontWeight.w500,
+                      ),
+                      child: segment(v, color),
+                    );
+                  },
                 ),
             ],
             selectedIndex: values.indexOf(selected),
@@ -217,6 +209,54 @@ class SettingsSegmentRow<T> extends StatelessWidget implements SettingsRowLike {
             },
           ),
         ],
+      ),
+    );
+  }
+}
+
+/// The name of a setting.
+TextStyle get settingsLabelStyle => AppTheme.body.copyWith(
+  fontSize: 14.5,
+  height: 1.45,
+  fontWeight: FontWeight.w600,
+  color: AppTheme.ink,
+);
+
+/// The 46x28 switch of the design. It only draws: the row takes the tap.
+class SettingsSwitch extends StatelessWidget {
+  const SettingsSwitch({super.key, required this.value});
+
+  final bool value;
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    final still = MediaQuery.disableAnimationsOf(context);
+    final time = still ? Duration.zero : const Duration(milliseconds: 150);
+    return AnimatedContainer(
+      duration: time,
+      width: 46,
+      height: 28,
+      padding: const EdgeInsets.all(3),
+      decoration: BoxDecoration(
+        color: value
+            ? (AppTheme.isDark ? AppTheme.tealFill : AppTheme.lightTeal)
+            : AppTheme.ruleStrong,
+        borderRadius: BorderRadius.circular(99),
+      ),
+      child: AnimatedAlign(
+        duration: time,
+        alignment: value ? Alignment.centerRight : Alignment.centerLeft,
+        child: const DecoratedBox(
+          decoration: BoxDecoration(
+            color: Colors.white,
+            shape: BoxShape.circle,
+            boxShadow: [
+              BoxShadow(color: Color(0x33000000), blurRadius: 3, offset: Offset(0, 1)),
+            ],
+          ),
+          child: SizedBox.square(dimension: 22),
+        ),
       ),
     );
   }
@@ -293,27 +333,20 @@ class SettingsRow extends StatelessWidget implements SettingsRowLike {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  Text(
-                    label,
-                    style: AppTheme.bodyLead.copyWith(
-                      color: inkColor,
-                      fontWeight: FontWeight.w500,
-                    ),
-                  ),
+                  Text(label, style: settingsLabelStyle.copyWith(color: inkColor)),
                   if (subtitle != null) ...[
-                    const SizedBox(height: 2),
-                    Text(subtitle!, style: AppTheme.caption),
+                    const SizedBox(height: 1),
+                    Text(subtitle!, style: AppTheme.meta),
                   ],
                 ],
               ),
             ),
             if (trailing != null) ...[const SizedBox(width: 8), trailing!],
             if (isSwitch) ...[
-              const SizedBox(width: 8),
-              Switch(
-                value: switchValue!,
-                onChanged: onSwitchChanged,
-                materialTapTargetSize: MaterialTapTargetSize.shrinkWrap,
+              const SizedBox(width: 12),
+              Semantics(
+                toggled: switchValue,
+                child: SettingsSwitch(value: switchValue!),
               ),
             ],
             if (showChevron) ...[

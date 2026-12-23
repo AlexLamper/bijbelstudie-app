@@ -97,6 +97,8 @@ class BadgeDefinition {
     required this.tone,
     required this.track,
     required this.target,
+    this.art = 'lamp',
+    this.medalArt,
   });
 
   final String id;
@@ -109,6 +111,12 @@ class BadgeDefinition {
   /// The count that unlocks it. Zero for [BadgeTrack.awarded], which the server
   /// hands out and the app cannot measure.
   final int target;
+
+  /// The drawing on its coin, a key of `artPainters`.
+  final String art;
+
+  /// Another drawing for the big medal of the celebration; null uses [art].
+  final String? medalArt;
 }
 
 /// A definition paired with the reader's real progress towards it.
@@ -154,17 +162,69 @@ class BadgeProgress {
 /// here from the same numbers the stat cards show. Server ids this build does
 /// not recognise are still rendered, as earned, under a neutral label.
 abstract final class BadgeCatalog {
-  /// Ids `lib/gamification.ts` is known to award. Anything else falls through
-  /// to [_awarded].
+  /// Every id `lib/gamification.ts` awards, named and ordered as
+  /// `lib/badgeCatalog.ts` on the website does. An id that is not in here falls
+  /// through to [_awarded].
   static const Map<String, BadgeDefinition> serverBadges = {
-    'firstlesson': BadgeDefinition(
-      id: 'firstlesson',
-      label: 'Eerste les',
-      description: 'Eerste les afgerond',
-      icon: Icons.school_outlined,
+    'streak30': BadgeDefinition(
+      id: 'streak30',
+      label: '30-dagenreeks',
+      description: '30 dagen op rij',
+      icon: Icons.whatshot_outlined,
+      tone: BadgeTone.flame,
+      track: BadgeTrack.streak,
+      target: 30,
+      art: 'runner',
+    ),
+    'streak60': BadgeDefinition(
+      id: 'streak60',
+      label: '60-dagenreeks',
+      description: '60 dagen op rij',
+      icon: Icons.whatshot_outlined,
+      tone: BadgeTone.flame,
+      track: BadgeTrack.streak,
+      target: 60,
+      art: 'lamp',
+    ),
+    'streak90': BadgeDefinition(
+      id: 'streak90',
+      label: '90-dagenreeks',
+      description: '90 dagen op rij',
+      icon: Icons.whatshot_outlined,
+      tone: BadgeTone.flame,
+      track: BadgeTrack.streak,
+      target: 90,
+      art: 'ship',
+    ),
+    'streak120': BadgeDefinition(
+      id: 'streak120',
+      label: '120-dagenreeks',
+      description: '120 dagen op rij',
+      icon: Icons.whatshot_outlined,
+      tone: BadgeTone.flame,
+      track: BadgeTrack.streak,
+      target: 120,
+      art: 'city',
+    ),
+    'verified': BadgeDefinition(
+      id: 'verified',
+      label: 'Geverifieerd',
+      description: 'Geverifieerd account',
+      icon: Icons.verified_outlined,
       tone: BadgeTone.ai,
       track: BadgeTrack.awarded,
       target: 0,
+      art: 'armour',
+    ),
+    'contributor': BadgeDefinition(
+      id: 'contributor',
+      label: 'Bijdrager',
+      description: 'Bijdrage aan een studie',
+      icon: Icons.star_outline,
+      tone: BadgeTone.ai,
+      track: BadgeTrack.awarded,
+      target: 0,
+      art: 'wisdom',
     ),
     'completed1': BadgeDefinition(
       id: 'completed1',
@@ -174,10 +234,143 @@ abstract final class BadgeCatalog {
       tone: BadgeTone.ai,
       track: BadgeTrack.awarded,
       target: 0,
+      art: 'bookOpen',
+      medalArt: 'trail',
+    ),
+    'completed5': BadgeDefinition(
+      id: 'completed5',
+      label: 'Vijf studies af',
+      description: '5 studies voltooid',
+      icon: Icons.workspace_premium_outlined,
+      tone: BadgeTone.ai,
+      track: BadgeTrack.awarded,
+      target: 0,
+      art: 'prophet',
+    ),
+    'completed10': BadgeDefinition(
+      id: 'completed10',
+      label: 'Tien studies af',
+      description: '10 studies voltooid',
+      icon: Icons.workspace_premium_outlined,
+      tone: BadgeTone.ai,
+      track: BadgeTrack.awarded,
+      target: 0,
+      art: 'temple',
+    ),
+    'bibleyear': BadgeDefinition(
+      id: 'bibleyear',
+      label: 'Hele Bijbel gelezen',
+      description: 'Bijbel in een jaar voltooid',
+      icon: Icons.menu_book_outlined,
+      tone: BadgeTone.teal,
+      track: BadgeTrack.awarded,
+      target: 0,
+      art: 'readingSill',
+    ),
+    'points100': BadgeDefinition(
+      id: 'points100',
+      label: '100 XP',
+      description: '100 XP verdiend',
+      icon: Icons.bolt_outlined,
+      tone: BadgeTone.teal,
+      track: BadgeTrack.awarded,
+      target: 0,
+      art: 'bolt',
+    ),
+    'points500': BadgeDefinition(
+      id: 'points500',
+      label: '500 XP',
+      description: '500 XP verdiend',
+      icon: Icons.bolt_outlined,
+      tone: BadgeTone.teal,
+      track: BadgeTrack.awarded,
+      target: 0,
+      art: 'chestClosed',
+    ),
+    'points1000': BadgeDefinition(
+      id: 'points1000',
+      label: '1000 XP',
+      description: '1000 XP verdiend',
+      icon: Icons.bolt_outlined,
+      tone: BadgeTone.teal,
+      track: BadgeTrack.awarded,
+      target: 0,
+      art: 'chestOpen',
+    ),
+    'premium': BadgeDefinition(
+      id: 'premium',
+      label: 'Pro-lid',
+      description: 'Pro-abonnement',
+      icon: Icons.workspace_premium_outlined,
+      tone: BadgeTone.teal,
+      track: BadgeTrack.awarded,
+      target: 0,
+      art: 'lion',
+    ),
+    'invite': BadgeDefinition(
+      id: 'invite',
+      label: 'Uitnodiger',
+      description: 'Een vriend uitgenodigd',
+      icon: Icons.person_add_alt_outlined,
+      tone: BadgeTone.teal,
+      track: BadgeTrack.awarded,
+      target: 0,
+      art: 'house',
+    ),
+    'commenter': BadgeDefinition(
+      id: 'commenter',
+      label: 'Deelnemer',
+      description: 'Een bericht geplaatst',
+      icon: Icons.chat_bubble_outline,
+      tone: BadgeTone.ai,
+      track: BadgeTrack.awarded,
+      target: 0,
+      art: 'letter',
+    ),
+    'profilepic': BadgeDefinition(
+      id: 'profilepic',
+      label: 'Profielfoto',
+      description: 'Profielfoto ingesteld',
+      icon: Icons.photo_camera_outlined,
+      tone: BadgeTone.teal,
+      track: BadgeTrack.awarded,
+      target: 0,
+      art: 'coat',
+    ),
+    'firstlesson': BadgeDefinition(
+      id: 'firstlesson',
+      label: 'Eerste les',
+      description: 'Eerste les afgerond',
+      icon: Icons.school_outlined,
+      tone: BadgeTone.ai,
+      track: BadgeTrack.awarded,
+      target: 0,
+      art: 'creation',
+      medalArt: 'wisdom',
+    ),
+    'tester': BadgeDefinition(
+      id: 'tester',
+      label: 'Bètatester',
+      description: 'Bètatester',
+      icon: Icons.science_outlined,
+      tone: BadgeTone.ai,
+      track: BadgeTrack.awarded,
+      target: 0,
+      art: 'boat',
+    ),
+    'anniversary': BadgeDefinition(
+      id: 'anniversary',
+      label: 'Eén jaar lid',
+      description: 'Eén jaar lid',
+      icon: Icons.celebration_outlined,
+      tone: BadgeTone.positive,
+      track: BadgeTrack.awarded,
+      target: 0,
+      art: 'vine',
     ),
   };
 
-  /// Milestones measured against [ProfileStats].
+  /// Milestones measured against [ProfileStats], which only the app keeps.
   static const List<BadgeDefinition> milestones = [
     BadgeDefinition(
       id: 'streak3',
@@ -187,6 +380,7 @@ abstract final class BadgeCatalog {
       tone: BadgeTone.flame,
       track: BadgeTrack.streak,
       target: 3,
+      art: 'runner',
     ),
     BadgeDefinition(
       id: 'streak7',
@@ -196,7 +390,9 @@ abstract final class BadgeCatalog {
       tone: BadgeTone.flame,
       track: BadgeTrack.streak,
       target: 7,
+      art: 'tree',
     ),
+    // The website's 30 days: [resolve] shows the one in [serverBadges].
     BadgeDefinition(
       id: 'streak30',
       label: 'Maand vol',
@@ -205,6 +401,7 @@ abstract final class BadgeCatalog {
       tone: BadgeTone.flame,
       track: BadgeTrack.streak,
       target: 30,
+      art: 'runner',
     ),
     BadgeDefinition(
       id: 'books5',
@@ -214,6 +411,7 @@ abstract final class BadgeCatalog {
       tone: BadgeTone.teal,
       track: BadgeTrack.books,
       target: 5,
+      art: 'ship',
     ),
     BadgeDefinition(
       id: 'books20',
@@ -223,6 +421,7 @@ abstract final class BadgeCatalog {
       tone: BadgeTone.teal,
       track: BadgeTrack.books,
       target: 20,
+      art: 'camel',
     ),
     BadgeDefinition(
       id: 'books66',
@@ -232,6 +431,7 @@ abstract final class BadgeCatalog {
       tone: BadgeTone.teal,
       track: BadgeTrack.books,
       target: ProfileStats.canonBooks,
+      art: 'ark',
     ),
     BadgeDefinition(
       id: 'chapters50',
@@ -241,6 +441,7 @@ abstract final class BadgeCatalog {
       tone: BadgeTone.positive,
       track: BadgeTrack.chapters,
       target: 50,
+      art: 'sower',
     ),
     BadgeDefinition(
       id: 'notes10',
@@ -250,6 +451,7 @@ abstract final class BadgeCatalog {
       tone: BadgeTone.ai,
       track: BadgeTrack.notes,
       target: 10,
+      art: 'letter',
     ),
     BadgeDefinition(
       id: 'notes50',
@@ -259,6 +461,7 @@ abstract final class BadgeCatalog {
       tone: BadgeTone.ai,
       track: BadgeTrack.notes,
       target: 50,
+      art: 'tablets',
     ),
     BadgeDefinition(
       id: 'highlights25',
@@ -268,6 +471,7 @@ abstract final class BadgeCatalog {
       tone: BadgeTone.positive,
       track: BadgeTrack.highlights,
       target: 25,
+      art: 'lamp',
     ),
   ];
 
@@ -281,6 +485,7 @@ abstract final class BadgeCatalog {
     tone: BadgeTone.ai,
     track: BadgeTrack.awarded,
     target: 0,
+    art: 'chestOpen',
   );
 
   /// Every badge with the reader's real standing: earned ones first, then the
@@ -299,7 +504,11 @@ abstract final class BadgeCatalog {
       );
     }
 
-    for (final definition in milestones) {
+    final rest = [
+      ...serverBadges.values,
+      ...milestones.where((b) => !serverBadges.containsKey(b.id)),
+    ];
+    for (final definition in rest) {
       if (earnedIds.contains(definition.id)) continue;
       final value = switch (definition.track) {
         BadgeTrack.streak => stats.streak,
@@ -318,9 +527,12 @@ abstract final class BadgeCatalog {
       );
     }
 
+    // The index keeps badges that are equally far in the order of the catalog.
+    final order = {for (var i = 0; i < out.length; i++) out[i]: i};
     out.sort((a, b) {
       if (a.unlocked != b.unlocked) return a.unlocked ? -1 : 1;
-      return b.fraction.compareTo(a.fraction);
+      final byFraction = b.fraction.compareTo(a.fraction);
+      return byFraction != 0 ? byFraction : order[a]!.compareTo(order[b]!);
     });
     return out;
   }

@@ -2,11 +2,12 @@ import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../core/theme/app_theme.dart';
-import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/app_button.dart';
+import '../../../core/ui/lucide_icon.dart';
+import '../../onboarding/present/onboarding_ui.dart';
 import '../domain/pro_benefits.dart';
 import '../../../core/ui/haptics.dart';
 
@@ -55,12 +56,13 @@ class _ProCelebrationScreenState extends State<ProCelebrationScreen>
 
   /// Icons for the benefits the paywall names; anything added to
   /// [kProBenefits] later still gets a check mark.
-  static const Map<String, IconData> _benefitIcons = {
-    'Offline lezen': Icons.download_for_offline_outlined,
-    'Alle commentaren': Icons.chat_bubble_outline,
-    'Grondtekst': Icons.translate,
-    'Meer AI-vragen': Icons.auto_awesome_outlined,
-    'Onbeperkt notities': Icons.edit_note_outlined,
+  static const Map<String, String> _benefitIcons = {
+    'Offline lezen': LucideIcons.download,
+    'Alle commentaren': LucideIcons.messageSquareText,
+    'Grondtekst': LucideIcons.languages,
+    'Meer AI-vragen': LucideIcons.bot,
+    'Onbeperkt notities': LucideIcons.notebookPen,
+    'Achtergrondmuziek': LucideIcons.music,
   };
 
   @override
@@ -136,26 +138,25 @@ class _ProCelebrationScreenState extends State<ProCelebrationScreen>
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     final confetti = [
-      AppTheme.teal,
-      AppTheme.lapis,
-      AppTheme.flame,
-      AppTheme.vermilion,
-      AppTheme.positive,
-      AppTheme.tealSoft,
+      AppTheme.lightTeal,
+      AppTheme.lightPositive,
+      const Color(0xFF99F6E4),
+      const Color(0xFF2DD4BF),
+      const Color(0xFF5EEAD4),
+      const Color(0xFFEA580C),
     ];
 
     return Scaffold(
       backgroundColor: AppTheme.paper,
       body: Stack(
         children: [
-          // A wash of brand colour from the top, fading into the page.
           Positioned.fill(
             child: DecoratedBox(
               decoration: BoxDecoration(
                 gradient: LinearGradient(
                   begin: Alignment.topCenter,
                   end: Alignment.bottomCenter,
-                  colors: [AppTheme.tealTint, AppTheme.paper],
+                  colors: [AppTheme.tealTint, AppTheme.tealTint.withValues(alpha: 0)],
                   stops: const [0, 0.6],
                 ),
               ),
@@ -165,98 +166,106 @@ class _ProCelebrationScreenState extends State<ProCelebrationScreen>
             child: Column(
               children: [
                 Expanded(
-                  child: LayoutBuilder(
-                    builder: (context, constraints) => SingleChildScrollView(
-                      padding: const EdgeInsets.symmetric(horizontal: 24),
+                  child: SingleChildScrollView(
+                    padding: const EdgeInsets.fromLTRB(20, 24, 20, 16),
+                    child: Center(
                       child: ConstrainedBox(
-                        constraints: BoxConstraints(minHeight: constraints.maxHeight),
-                        child: Center(
-                          child: ConstrainedBox(
-                            constraints: const BoxConstraints(maxWidth: 420),
-                            child: Column(
-                              mainAxisAlignment: MainAxisAlignment.center,
-                              children: [
-                                const SizedBox(height: 28),
-                                _ProBadge(key: _badgeKey, progress: _intro),
-                                const SizedBox(height: 28),
-                                _Reveal(
-                                  progress: _intro,
-                                  begin: 0.22,
-                                  end: 0.5,
-                                  child: Column(
-                                    children: [
-                                      SiteBadge.teal(
-                                        'BijbelStudie Pro',
-                                        icon: Icons.workspace_premium_outlined,
+                        constraints: const BoxConstraints(maxWidth: 420),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.stretch,
+                          children: [
+                            const SizedBox(height: 6),
+                            Center(child: _ProArt(key: _badgeKey, progress: _intro)),
+                            const SizedBox(height: 10),
+                            _Reveal(
+                              progress: _intro,
+                              begin: 0.22,
+                              end: 0.5,
+                              child: Column(
+                                children: [
+                                  Container(
+                                    padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+                                    decoration: BoxDecoration(
+                                      color: AppTheme.lightTealStrong,
+                                      borderRadius: BorderRadius.circular(7),
+                                    ),
+                                    child: Text(
+                                      'BijbelStudie Pro',
+                                      style: AppTheme.small.copyWith(
+                                        fontSize: 11.5,
+                                        fontWeight: FontWeight.w700,
+                                        color: Colors.white,
                                       ),
-                                      const SizedBox(height: 14),
-                                      Semantics(
-                                        header: true,
-                                        child: Text(
-                                          'Welkom bij Pro',
-                                          textAlign: TextAlign.center,
-                                          style: AppTheme.displayLarge,
-                                        ),
-                                      ),
-                                    ],
+                                    ),
                                   ),
-                                ),
-                                const SizedBox(height: 10),
-                                _Reveal(
-                                  progress: _intro,
-                                  begin: 0.3,
-                                  end: 0.58,
-                                  child: Text(
-                                    'Dank je wel. Je abonnement is actief en dit '
-                                    'staat nu allemaal voor je open.',
-                                    textAlign: TextAlign.center,
-                                    style: AppTheme.bodyLead,
+                                  const SizedBox(height: 8),
+                                  Semantics(
+                                    header: true,
+                                    child: Text(
+                                      'Welkom bij Pro',
+                                      textAlign: TextAlign.center,
+                                      style: AppTheme.h1,
+                                    ),
                                   ),
-                                ),
-                                const SizedBox(height: 24),
-                                AppCard(
-                                  padding: const EdgeInsets.symmetric(
-                                    horizontal: 18,
-                                    vertical: 8,
-                                  ),
-                                  child: Column(
-                                    children: [
-                                      for (var i = 0; i < kProBenefits.length; i++)
-                                        _Reveal(
-                                          progress: _intro,
-                                          begin: 0.42 + i * 0.09,
-                                          end: 0.72 + i * 0.07,
-                                          child: _BenefitRow(
-                                            icon: _benefitIcons[kProBenefits[i].$1] ??
-                                                Icons.check,
-                                            title: kProBenefits[i].$1,
-                                            body: kProBenefits[i].$2,
-                                            showRule: i < kProBenefits.length - 1,
-                                          ),
-                                        ),
-                                    ],
-                                  ),
-                                ),
-                                const SizedBox(height: 24),
-                              ],
+                                ],
+                              ),
                             ),
-                          ),
+                            const SizedBox(height: 6),
+                            _Reveal(
+                              progress: _intro,
+                              begin: 0.3,
+                              end: 0.58,
+                              child: Text(
+                                'Dank je wel. Je abonnement is actief en dit '
+                                'staat nu allemaal voor je open.',
+                                textAlign: TextAlign.center,
+                                style: AppTheme.body,
+                              ),
+                            ),
+                            const SizedBox(height: 18),
+                            Container(
+                              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 4),
+                              decoration: BoxDecoration(
+                                color: AppTheme.surface,
+                                borderRadius: BorderRadius.circular(16),
+                                border: Border.all(color: AppTheme.rule),
+                              ),
+                              child: Column(
+                                children: [
+                                  for (var i = 0; i < kProBenefits.length; i++)
+                                    _Reveal(
+                                      progress: _intro,
+                                      begin: 0.42 + i * 0.09,
+                                      end: 0.72 + i * 0.056,
+                                      child: _BenefitRow(
+                                        icon: _benefitIcons[kProBenefits[i].$1] ??
+                                            LucideIcons.check,
+                                        title: kProBenefits[i].$1,
+                                        body: kProBenefits[i].$2,
+                                        showRule: i < kProBenefits.length - 1,
+                                      ),
+                                    ),
+                                ],
+                              ),
+                            ),
+                          ],
                         ),
                       ),
                     ),
                   ),
                 ),
                 Padding(
-                  padding: const EdgeInsets.fromLTRB(24, 8, 24, 16),
+                  padding: const EdgeInsets.fromLTRB(20, 8, 20, 20),
                   child: ConstrainedBox(
                     constraints: const BoxConstraints(maxWidth: 420),
                     child: _Reveal(
                       progress: _intro,
                       begin: 0.7,
                       end: 1,
-                      child: SiteButton(
+                      child: AppButton(
                         label: 'Aan de slag',
-                        trailingIcon: Icons.arrow_forward,
+                        size: AppButtonSize.large,
+                        trailing: Icons.arrow_forward,
                         onPressed: _done,
                       ),
                     ),
@@ -285,72 +294,28 @@ class _ProCelebrationScreenState extends State<ProCelebrationScreen>
   }
 }
 
-/// The Pro medallion: pops in on an elastic scale, with a glow that swells
-/// as it lands and a soft halo behind it.
-class _ProBadge extends StatelessWidget {
-  const _ProBadge({super.key, required this.progress});
+/// The lamp: pops in on a spring.
+class _ProArt extends StatelessWidget {
+  const _ProArt({super.key, required this.progress});
 
   final Animation<double> progress;
 
-  static const double _size = 124;
-
   @override
   Widget build(BuildContext context) {
-    AppTheme.dependOn(context);
     return SizedBox(
-      width: _size + 72,
-      height: _size + 72,
-      child: AnimatedBuilder(
-        animation: progress,
-        builder: (context, child) {
-          final t = progress.value;
-          final pop = const Interval(0, 0.45, curve: Curves.elasticOut).transform(t);
-          final appear = const Interval(0, 0.12, curve: Curves.easeOut).transform(t);
-          final glow = const Interval(0.08, 0.55, curve: Curves.easeOutCubic).transform(t);
-          return Opacity(
-            opacity: appear,
-            child: Stack(
-              alignment: Alignment.center,
-              children: [
-                // Halo.
-                Container(
-                  width: _size + 60 * glow,
-                  height: _size + 60 * glow,
-                  decoration: BoxDecoration(
-                    shape: BoxShape.circle,
-                    color: AppTheme.teal.withValues(alpha: 0.12 * glow),
-                  ),
-                ),
-                Transform.scale(scale: pop, child: child),
-              ],
-            ),
-          );
-        },
-        child: Container(
-          width: _size,
-          height: _size,
-          decoration: BoxDecoration(
-            shape: BoxShape.circle,
-            gradient: LinearGradient(
-              begin: Alignment.topLeft,
-              end: Alignment.bottomRight,
-              colors: [AppTheme.teal, AppTheme.tealStrong],
-            ),
-            border: Border.all(color: Colors.white.withValues(alpha: 0.55), width: 3),
-            boxShadow: [
-              BoxShadow(
-                color: AppTheme.teal.withValues(alpha: 0.4),
-                blurRadius: 36,
-                spreadRadius: 2,
-                offset: const Offset(0, 10),
-              ),
-            ],
+      width: 180,
+      height: 160,
+      child: OverflowBox(
+        maxWidth: 180,
+        maxHeight: 180,
+        child: AnimatedBuilder(
+          animation: progress,
+          builder: (context, child) => Transform.scale(
+            scale: const Interval(0, 0.45, curve: Curves.elasticOut)
+                .transform(progress.value),
+            child: child,
           ),
-          child: const Icon(
-            Icons.workspace_premium_rounded,
-            size: 62,
-            color: Colors.white,
-          ),
+          child: const LivingDrawing('proLamp', size: 180),
         ),
       ),
     );
@@ -365,7 +330,7 @@ class _BenefitRow extends StatelessWidget {
     required this.showRule,
   });
 
-  final IconData icon;
+  final String icon;
   final String title;
   final String body;
   final bool showRule;
@@ -374,7 +339,7 @@ class _BenefitRow extends StatelessWidget {
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     return Container(
-      padding: const EdgeInsets.symmetric(vertical: 12),
+      padding: const EdgeInsets.symmetric(vertical: 10),
       decoration: BoxDecoration(
         border: showRule ? Border(bottom: BorderSide(color: AppTheme.rule)) : null,
       ),
@@ -384,27 +349,31 @@ class _BenefitRow extends StatelessWidget {
           Container(
             width: 34,
             height: 34,
+            alignment: Alignment.center,
             decoration: BoxDecoration(
-              shape: BoxShape.circle,
-              color: AppTheme.tealTint,
+              color: AppTheme.paperSunken,
+              borderRadius: BorderRadius.circular(10),
             ),
-            child: Icon(icon, size: 17, color: AppTheme.teal),
+            child: LucideIcon(icon, size: 18, color: AppTheme.inkMuted),
           ),
-          const SizedBox(width: 14),
+          const SizedBox(width: 12),
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(title, style: AppTheme.bodyStrong),
-                const SizedBox(height: 2),
-                Text(body, style: AppTheme.caption),
+                Text(
+                  title,
+                  style: AppTheme.body.copyWith(fontWeight: FontWeight.w700, color: AppTheme.ink),
+                ),
+                const SizedBox(height: 1),
+                Text(body, style: AppTheme.small),
               ],
             ),
           ),
-          const SizedBox(width: 8),
+          const SizedBox(width: 12),
           Padding(
             padding: const EdgeInsets.only(top: 8),
-            child: Icon(Icons.check_rounded, size: 18, color: AppTheme.positive),
+            child: LucideIcon(LucideIcons.check, size: 18, strokeWidth: 2.8, color: AppTheme.positiveInk),
           ),
         ],
       ),

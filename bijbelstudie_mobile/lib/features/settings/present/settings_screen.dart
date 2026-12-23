@@ -9,11 +9,21 @@ import '../../../core/db/content_cache.dart';
 import '../../../core/notifications/notification_scheduler.dart';
 import '../../../core/notifications/notification_service.dart';
 import '../../../core/theme/app_theme.dart';
-import '../../../core/ui/app_widgets.dart';
-import '../../auth/present/auth_controller.dart' show sessionAccountProvider;
+import '../../../core/ui/app_button.dart';
+import '../../../core/ui/lucide_icon.dart';
+import '../../../core/ui/page_header.dart';
+import '../../../core/ui/pressable.dart';
+import '../../auth/present/auth_controller.dart'
+    show apiClientProvider, sessionAccountProvider;
 import '../../bible/present/bible_providers.dart';
 import '../../bible/present/offline_library_sheet.dart';
-import '../../daily_goal/present/daily_goal_settings_section.dart';
+import '../../daily_goal/present/daily_goal_providers.dart';
+import '../../daily_goal/present/daily_goal_settings_section.dart'
+    show winbackMailPrefProvider;
+import '../../daily_goal/domain/daily_goal.dart';
+import '../../ranking/domain/ranking.dart';
+import '../../ranking/present/ranking_providers.dart';
+import '../../ranking/present/ranking_switch_row.dart';
 import '../../friends/present/contacts/contact_discovery_providers.dart'
     show contactDiscoveryOfferedProvider;
 import '../../friends/present/contacts/findable_switch.dart';
@@ -89,11 +99,30 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
     final settings = ref.watch(readingSettingsProvider);
     final controller = ref.read(readingSettingsProvider.notifier);
 
+    AppTheme.dependOn(context);
     return Scaffold(
-      backgroundColor: Theme.of(context).scaffoldBackgroundColor,
-      appBar: AppBar(title: const Text('Instellingen')),
-      body: ListView(
-        padding: const EdgeInsets.only(bottom: 40),
+      backgroundColor: AppTheme.paper,
+      body: SafeArea(
+        bottom: false,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            PageHeader(
+              title: 'Instellingen',
+              onBack: () => Navigator.of(context).maybePop(),
+            ),
+            Expanded(child: _list(settings, controller)),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _list(ReadingSettings settings, ReadingSettingsController controller) {
+    return ListView(
+        padding: EdgeInsets.only(
+          bottom: 40 + MediaQuery.viewPaddingOf(context).bottom,
+        ),
         children: [
           _SettingsGroup(
             title: 'Weergave',
@@ -113,14 +142,14 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
           // same controller, so the two places cannot drift apart.
           _SettingsGroup(
             title: 'Leesweergave',
-            children: readingDisplayRows(
-              settings: settings,
-              controller: controller,
-            ),
+            children: [
+              _ReadingPreview(settings: settings),
+              ...readingDisplayRows(settings: settings, controller: controller),
+            ],
           ),
 
           // Dagdoel and the win-back mail switch (lib/features/daily_goal).
-          const DailyGoalSettingsSection(),
+          const _DailyGoalSection(),
 
           const _NotificationsSection(),
 
@@ -134,19 +163,19 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
             // its own.
             footer: [
               Padding(
-                padding: const EdgeInsets.fromLTRB(32, 10, 32, 0),
+                padding: const EdgeInsets.fromLTRB(26, 10, 26, 0),
                 child: Text(
                   'Hoofdstukken die je leest worden opgeslagen zodat je ze offline kunt '
                   'teruglezen. Boeken die je expliciet downloadt blijven bewaard; de rest '
                   'wordt automatisch opgeruimd bij ${_formatBytes(ContentCache.defaultMaxBytes)}.',
-                  style: AppTheme.caption,
+                  style: AppTheme.small,
                 ),
               ),
               // The same list as the reader's offline sheet, so the answer to
               // "what is actually on my phone, and how do I get that space back"
               // is in both places a reader would look for it.
               const Padding(
-                padding: EdgeInsets.fromLTRB(16, 16, 16, 0),
+                padding: EdgeInsets.fromLTRB(20, 14, 20, 0),
                 child: OfflineBooksList(),
               ),
             ],
@@ -176,7 +205,6 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
 
           const _SocialsSection(),
         ],
-      ),
     );
   }
 }
@@ -194,7 +222,7 @@ class _SocialLink {
   final String name;
   final String handle;
   final String url;
-  final IconData icon;
+  final String icon;
 }
 
 /// The accounts that exist. Facebook and YouTube are coming and are one entry
@@ -205,13 +233,13 @@ const List<_SocialLink> _socialLinks = [
     name: 'Instagram',
     handle: '@bijbelstudie.io',
     url: 'https://www.instagram.com/bijbelstudie.io',
-    icon: Icons.photo_camera_outlined,
+    icon: LucideIcons.camera,
   ),
   _SocialLink(
     name: 'TikTok',
     handle: '@bijbelstudie.io',
     url: 'https://www.tiktok.com/@bijbelstudie.io',
-    icon: Icons.music_note_outlined,
+    icon: LucideIcons.music2,
   ),
 ];
 
@@ -236,9 +264,9 @@ class _SocialsSection extends StatelessWidget {
             trailing: Row(
               mainAxisSize: MainAxisSize.min,
               children: [
-                Icon(link.icon, size: 18, color: AppTheme.inkMuted),
+                LucideIcon(link.icon, size: 18, color: AppTheme.inkMuted),
                 const SizedBox(width: 8),
-                Icon(Icons.open_in_new, size: 18, color: AppTheme.teal),
+                const _ExternalIcon(),
               ],
             ),
             onTap: () {
@@ -266,12 +294,12 @@ class _MusicCreditsSection extends StatelessWidget {
       title: 'Muziek',
       footer: [
         Padding(
-          padding: const EdgeInsets.fromLTRB(32, 10, 32, 0),
+          padding: const EdgeInsets.fromLTRB(26, 10, 26, 0),
           child: Text(
             'De achtergrondmuziek komt van Wikimedia Commons, het Internet Archive '
             'en het Free Music Archive, en is vrij te gebruiken. Met dank aan de '
             'musici en opnemers.',
-            style: AppTheme.caption,
+            style: AppTheme.small,
           ),
         ),
       ],
@@ -281,7 +309,7 @@ class _MusicCreditsSection extends StatelessWidget {
             label: '${track.artist} - ${track.title}',
             subtitle: '${track.category.label} · ${track.credit.performer} · '
                 '${track.credit.licence}',
-            trailing: Icon(Icons.open_in_new, size: 18, color: AppTheme.teal),
+            trailing: const _ExternalIcon(),
             onTap: () {
               final uri = Uri.tryParse(track.credit.sourceUrl);
               if (uri != null) launchUrl(uri, mode: LaunchMode.externalApplication);
@@ -497,12 +525,10 @@ class _NotificationsSection extends ConsumerWidget {
                 subtitle: prefs.snoozedNow
                     ? 'Vandaag blijft het stil.'
                     : 'Eén dag geen meldingen; morgen gaat het gewoon door.',
-                trailing: Icon(
-                  prefs.snoozedNow
-                      ? Icons.notifications_active_outlined
-                      : Icons.snooze_outlined,
+                trailing: LucideIcon(
+                  prefs.snoozedNow ? LucideIcons.bellRing : LucideIcons.alarmClock,
                   size: 20,
-                  color: AppTheme.teal,
+                  color: AppTheme.tealStrong,
                 ),
                 onTap: () async {
                   if (prefs.snoozedNow) {
@@ -532,17 +558,14 @@ class _SubHeading extends StatelessWidget {
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     return Padding(
-      padding: const EdgeInsets.fromLTRB(16, 18, 16, 4),
+      padding: const EdgeInsets.fromLTRB(16, 18, 16, 10),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(
-            title,
-            style: AppTheme.bodyLead.copyWith(fontWeight: FontWeight.w600),
-          ),
+          Text(title, style: AppTheme.h3),
           if (caption != null) ...[
-            const SizedBox(height: 2),
-            Text(caption!, style: AppTheme.caption),
+            const SizedBox(height: 1),
+            Text(caption!, style: AppTheme.meta),
           ],
         ],
       ),
@@ -574,6 +597,9 @@ class _ProgressSection extends ConsumerWidget {
               ? null
               : (value) => notifier.setPrefs(reducedMotion: value),
         ),
+        // Left out when it has nothing to show, so no double hairline.
+        if (ref.watch(rankingProvider(RankingPeriod.month)).value != null)
+          const RankingSwitchRow(),
         SettingsRow(
           label: 'Openbaar profiel',
           subtitle:
@@ -592,7 +618,7 @@ class _ProgressSection extends ConsumerWidget {
         if (isPublic) ...[
           SettingsRow(
             label: 'Kopieer link',
-            trailing: Icon(Icons.link, size: 20, color: AppTheme.teal),
+            trailing: LucideIcon(LucideIcons.link, size: 19, color: AppTheme.tealStrong),
             onTap: () async {
               await Clipboard.setData(
                 ClipboardData(text: publicProfileUrl(progress.seed)),
@@ -609,7 +635,7 @@ class _ProgressSection extends ConsumerWidget {
           ),
           SettingsRow(
             label: 'Bekijken op de website',
-            trailing: Icon(Icons.open_in_new, size: 18, color: AppTheme.teal),
+            trailing: const _ExternalIcon(),
             // The page lives on the website; it opens in the browser, like
             // every other external link in the app.
             onTap: () {
@@ -681,8 +707,8 @@ class _VriendenkringSection extends ConsumerWidget {
       title: kring.vriendenkringSectionTitle,
       footer: [
         Padding(
-          padding: const EdgeInsets.fromLTRB(32, 10, 32, 0),
-          child: Text(kring.autoShareFootnote, style: AppTheme.caption),
+          padding: const EdgeInsets.fromLTRB(26, 10, 26, 0),
+          child: Text(kring.autoShareFootnote, style: AppTheme.small),
         ),
       ],
       children: [
@@ -690,7 +716,7 @@ class _VriendenkringSection extends ConsumerWidget {
           padding: const EdgeInsets.fromLTRB(16, 14, 16, 2),
           child: Text(
             kring.vriendenkringSectionSubtitle,
-            style: AppTheme.caption,
+            style: AppTheme.meta,
           ),
         ),
         // ---------------------------------------------------------------
@@ -783,20 +809,15 @@ class _VriendenkringSection extends ConsumerWidget {
     final messenger = ScaffoldMessenger.of(context);
     final confirmed = await showDialog<bool>(
       context: context,
-      builder: (dialogContext) => AlertDialog(
-        title: const Text(kring.forgetContactsConfirmTitle),
-        content: const Text(kring.forgetContactsConfirmBody),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.of(dialogContext).pop(false),
-            child: const Text('Annuleren'),
-          ),
-          TextButton(
-            onPressed: () => Navigator.of(dialogContext).pop(true),
-            style: TextButton.styleFrom(foregroundColor: AppTheme.destructive),
-            child: const Text(kring.forgetContactsConfirmAction),
-          ),
-        ],
+      builder: (dialogContext) => _SettingsDialog(
+        title: kring.forgetContactsConfirmTitle,
+        cancel: () => Navigator.of(dialogContext).pop(false),
+        confirm: AppButton(
+          label: kring.forgetContactsConfirmAction,
+          kind: AppButtonKind.danger,
+          onPressed: () => Navigator.of(dialogContext).pop(true),
+        ),
+        child: Text(kring.forgetContactsConfirmBody, style: AppTheme.body),
       ),
     );
     if (confirmed != true) return;
@@ -914,14 +935,15 @@ class _RowButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return TextButton(
-      style: TextButton.styleFrom(
-        padding: const EdgeInsets.symmetric(horizontal: 10),
-        minimumSize: const Size(0, 36),
-        tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 3),
+      child: AppButton(
+        label: label,
+        kind: AppButtonKind.secondary,
+        size: AppButtonSize.small,
+        expand: false,
+        onPressed: onPressed,
       ),
-      onPressed: onPressed,
-      child: Text(label),
     );
   }
 }
@@ -935,15 +957,391 @@ class _TimeButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return _RowButton(
-      label: _fmtMinutes(minutes),
-      onPressed: () async {
-        final picked = await showTimePicker(
-          context: context,
-          initialTime: TimeOfDay(hour: minutes ~/ 60, minute: minutes % 60),
-        );
-        if (picked != null) onPicked(picked.hour * 60 + picked.minute);
-      },
+    AppTheme.dependOn(context);
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 2),
+      child: Material(
+        color: AppTheme.surface,
+        shape: StadiumBorder(side: BorderSide(color: AppTheme.rule)),
+        child: InkWell(
+          customBorder: const StadiumBorder(),
+          onTap: () async {
+            final picked = await showDialog<int>(
+              context: context,
+              builder: (_) => _TimeDialog(minutes: minutes),
+            );
+            if (picked != null) onPicked(picked);
+          },
+          child: Container(
+            height: 34,
+            alignment: Alignment.center,
+            padding: const EdgeInsets.symmetric(horizontal: 13),
+            child: Text(
+              _fmtMinutes(minutes),
+              style: AppTheme.body.copyWith(
+                fontSize: 13.5,
+                height: 1.2,
+                fontWeight: FontWeight.w600,
+                fontFeatures: const [FontFeature.tabularFigures()],
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// A white 342 wide dialog with "Annuleren" beside the action.
+class _SettingsDialog extends StatelessWidget {
+  const _SettingsDialog({
+    required this.title,
+    required this.child,
+    required this.cancel,
+    required this.confirm,
+  });
+
+  final String title;
+  final Widget child;
+  final VoidCallback cancel;
+  final Widget confirm;
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    return Dialog(
+      insetPadding: const EdgeInsets.symmetric(horizontal: 24, vertical: 24),
+      backgroundColor: AppTheme.surface,
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(24)),
+      child: SingleChildScrollView(
+        padding: const EdgeInsets.all(22),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Text(title, style: AppTheme.h2),
+            const SizedBox(height: 8),
+            child,
+            const SizedBox(height: 20),
+            Row(
+              children: [
+                Expanded(
+                  child: AppButton(
+                    label: 'Annuleren',
+                    kind: AppButtonKind.secondary,
+                    onPressed: cancel,
+                  ),
+                ),
+                const SizedBox(width: 10),
+                Expanded(child: confirm),
+              ],
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// "Kies een tijd": hours and minutes with arrows, or typed. Pops minutes past
+/// midnight.
+class _TimeDialog extends StatefulWidget {
+  const _TimeDialog({required this.minutes});
+
+  final int minutes;
+
+  @override
+  State<_TimeDialog> createState() => _TimeDialogState();
+}
+
+class _TimeDialogState extends State<_TimeDialog> {
+  late final _hour = TextEditingController(text: _two(widget.minutes ~/ 60));
+  late final _minute = TextEditingController(text: _two(widget.minutes % 60));
+
+  static String _two(int n) => '$n'.padLeft(2, '0');
+
+  @override
+  void dispose() {
+    _hour.dispose();
+    _minute.dispose();
+    super.dispose();
+  }
+
+  Widget _column(TextEditingController c, String name, int step, int count) {
+    void turn(int by) =>
+        c.text = _two(((int.tryParse(c.text) ?? 0) + by) % count);
+    OutlineInputBorder border(Color color) => OutlineInputBorder(
+      borderRadius: BorderRadius.circular(12),
+      borderSide: BorderSide(color: color),
+    );
+    return Column(
+      children: [
+        IconButton(
+          tooltip: '$name later',
+          onPressed: () => turn(step),
+          icon: LucideIcon(LucideIcons.chevronUp, size: 22, color: AppTheme.inkMuted),
+        ),
+        SizedBox(
+          width: 76,
+          child: TextField(
+            controller: c,
+            keyboardType: TextInputType.number,
+            textAlign: TextAlign.center,
+            maxLength: 2,
+            inputFormatters: [FilteringTextInputFormatter.digitsOnly],
+            style: AppTheme.h1,
+            decoration: InputDecoration(
+              counterText: '',
+              filled: true,
+              fillColor: AppTheme.sunken,
+              contentPadding: const EdgeInsets.symmetric(vertical: 14),
+              enabledBorder: border(AppTheme.ruleStrong),
+              border: border(AppTheme.ruleStrong),
+              focusedBorder: border(AppTheme.lightTeal),
+            ),
+          ),
+        ),
+        IconButton(
+          tooltip: '$name eerder',
+          onPressed: () => turn(-step),
+          icon: LucideIcon(LucideIcons.chevronDown, size: 22, color: AppTheme.inkMuted),
+        ),
+      ],
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    return _SettingsDialog(
+      title: 'Kies een tijd',
+      cancel: () => Navigator.of(context).pop(),
+      confirm: AppButton(
+        label: 'OK',
+        onPressed: () {
+          final h = (int.tryParse(_hour.text) ?? 0).clamp(0, 23);
+          final m = (int.tryParse(_minute.text) ?? 0).clamp(0, 59);
+          Navigator.of(context).pop(h * 60 + m);
+        },
+      ),
+      child: Row(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          _column(_hour, 'Uur', 1, 24),
+          const SizedBox(width: 10),
+          Text(':', style: AppTheme.h1),
+          const SizedBox(width: 10),
+          _column(_minute, 'Minuten', 5, 60),
+        ],
+      ),
+    );
+  }
+}
+
+class _ExternalIcon extends StatelessWidget {
+  const _ExternalIcon();
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    return LucideIcon(LucideIcons.externalLink, size: 17, color: AppTheme.tealStrong);
+  }
+}
+
+/// Dagdoel and the win-back mail switch; both are stored on the account.
+class _DailyGoalSection extends ConsumerStatefulWidget {
+  const _DailyGoalSection();
+
+  @override
+  ConsumerState<_DailyGoalSection> createState() => _DailyGoalSectionState();
+}
+
+class _DailyGoalSectionState extends ConsumerState<_DailyGoalSection> {
+  bool? _mail;
+
+  void _failed() {
+    ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
+      content: Text('Opslaan is niet gelukt. Probeer het later opnieuw.'),
+    ));
+  }
+
+  Future<void> _setMail(bool next) async {
+    final before = _mail;
+    setState(() => _mail = next);
+    try {
+      await ref
+          .read(apiClientProvider)
+          .dio
+          .patch<dynamic>('/email-prefs', data: {'winback': next});
+    } catch (_) {
+      if (!mounted) return;
+      setState(() => _mail = before);
+      _failed();
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    final state = ref.watch(dailyGoalProvider);
+    final p = state.progress;
+    final mail = kIsWeb ? null : _mail ?? ref.watch(winbackMailPrefProvider).value;
+    return _SettingsGroup(
+      title: 'Dagdoel',
+      children: [
+        Padding(
+          padding: const EdgeInsets.fromLTRB(16, 14, 16, 13),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Text(
+                p.reached
+                    ? 'Vandaag gehaald: ${p.minutes} minuten.'
+                    : 'Vandaag ${p.minutesRead} van ${p.minutes} minuten gelezen.',
+                style: AppTheme.meta,
+              ),
+              const SizedBox(height: 10),
+              Row(
+                children: [
+                  for (final (i, minutes) in kDailyGoalOptions.indexed) ...[
+                    if (i > 0) const SizedBox(width: 8),
+                    Expanded(
+                      child: _goal(
+                        minutes,
+                        state.goal.chosen && state.goal.minutes == minutes,
+                      ),
+                    ),
+                  ],
+                ],
+              ),
+            ],
+          ),
+        ),
+        if (!kIsWeb)
+          SettingsRow(
+            label: 'Mail als ik een tijdje weg ben',
+            subtitle: 'Na 3, 7 en 14 dagen zonder lezen, hooguit drie keer.',
+            switchValue: mail ?? true,
+            onSwitchChanged: mail == null ? null : _setMail,
+          ),
+      ],
+    );
+  }
+
+  Widget _goal(int minutes, bool selected) {
+    final color = selected ? AppTheme.tealStrong : AppTheme.inkSoft;
+    return Semantics(
+      label: '$minutes minuten per dag',
+      child: Padding(
+        padding: const EdgeInsets.only(bottom: 3),
+        child: AppTile(
+          selected: selected,
+          padding: const EdgeInsets.symmetric(vertical: 8),
+          onTap: () async {
+            final ok = await ref
+                .read(dailyGoalProvider.notifier)
+                .choose(minutes, source: 'settings');
+            if (!ok && mounted) _failed();
+          },
+          child: Column(
+            children: [
+              Text('$minutes', style: AppTheme.h2.copyWith(height: 1.2, color: color)),
+              Text('min', style: AppTheme.small.copyWith(color: color)),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// A few verses as the reader settings would show them.
+class _ReadingPreview extends StatelessWidget {
+  const _ReadingPreview({required this.settings});
+
+  final ReadingSettings settings;
+
+  static const _verses = [
+    'In den beginne schiep God den hemel en de aarde.',
+    'De aarde nu was woest en ledig, en duisternis was op den afgrond; en de Geest Gods zweefde op de wateren.',
+    'En God zeide: Daar zij licht! en daar werd licht.',
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    final style = TextStyle(
+      fontFamily: settings.fontFamily.fontName,
+      fontSize: const [15.0, 17.0, 20.0, 23.0][settings.fontSize.index],
+      height: const [1.4, 1.6, 1.8, 2.05][settings.lineHeight.index],
+      letterSpacing: const [-0.3, 0.0, 0.6, 1.2][settings.letterSpacing.index],
+      color: AppTheme.readerInk,
+    );
+    return SizedBox(
+      height: 196,
+      child: ColoredBox(
+        color: AppTheme.sunken,
+        child: Stack(
+          children: [
+            Positioned.fill(
+              child: SingleChildScrollView(
+                physics: const NeverScrollableScrollPhysics(),
+                padding: const EdgeInsets.fromLTRB(16, 13, 16, 0),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      'Voorbeeld - Genesis 1',
+                      style: AppTheme.small.copyWith(fontWeight: FontWeight.w700),
+                    ),
+                    const SizedBox(height: 5),
+                    Text.rich(
+                      TextSpan(
+                        children: [
+                          for (var i = 0; i < _verses.length; i++) ...[
+                            if (settings.showVerseNumbers)
+                              WidgetSpan(
+                                child: Padding(
+                                  padding: const EdgeInsets.only(right: 4),
+                                  child: Text(
+                                    '${i + 1}',
+                                    style: AppTheme.small.copyWith(
+                                      fontSize: 11,
+                                      height: 1,
+                                      fontWeight: FontWeight.w700,
+                                      color: AppTheme.tealStrong,
+                                    ),
+                                  ),
+                                ),
+                              ),
+                            TextSpan(text: '${_verses[i]} '),
+                          ],
+                        ],
+                      ),
+                      style: style,
+                    ),
+                  ],
+                ),
+              ),
+            ),
+            Positioned(
+              left: 0,
+              right: 0,
+              bottom: 0,
+              height: 34,
+              child: DecoratedBox(
+                decoration: BoxDecoration(
+                  gradient: LinearGradient(
+                    begin: Alignment.topCenter,
+                    end: Alignment.bottomCenter,
+                    colors: [AppTheme.sunken.withValues(alpha: 0), AppTheme.sunken],
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ),
+      ),
     );
   }
 }
@@ -971,13 +1369,13 @@ class _SettingsGroup extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        SizedBox(height: first ? 16 : 28),
+        SizedBox(height: first ? 8 : 24),
         Padding(
-          padding: const EdgeInsets.fromLTRB(32, 0, 32, 8),
-          child: Eyebrow(title),
+          padding: const EdgeInsets.fromLTRB(24, 0, 24, 8),
+          child: Text(title.toUpperCase(), style: AppTheme.eyebrow),
         ),
         Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 16),
+          padding: const EdgeInsets.symmetric(horizontal: 20),
           child: SettingsCard(children: children),
         ),
         ...footer,
@@ -999,18 +1397,12 @@ class _ThemePicker extends StatelessWidget {
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     return Padding(
-      padding: const EdgeInsets.fromLTRB(16, 14, 16, 10),
+      padding: const EdgeInsets.fromLTRB(16, 14, 16, 15),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(
-            'Thema',
-            style: AppTheme.bodyLead.copyWith(
-              color: AppTheme.ink,
-              fontWeight: FontWeight.w500,
-            ),
-          ),
-          const SizedBox(height: 12),
+          Text('Thema', style: settingsLabelStyle),
+          const SizedBox(height: 11),
           Row(
             children: [
               for (final mode in ThemeModeLabelX.pickerOrder) ...[
@@ -1085,9 +1477,15 @@ class _ThemeTile extends StatelessWidget {
               decoration: BoxDecoration(
                 borderRadius: BorderRadius.circular(AppTheme.radiusMd),
                 border: Border.all(
-                  color: selected ? AppTheme.teal : AppTheme.rule,
+                  color: selected ? AppTheme.lightTeal : AppTheme.ruleStrong,
                   width: borderWidth,
                 ),
+                boxShadow: [
+                  BoxShadow(
+                    color: selected ? AppTheme.lightTeal : AppTheme.ruleStrong,
+                    offset: const Offset(0, 3),
+                  ),
+                ],
               ),
               child: ClipRRect(
                 borderRadius: BorderRadius.circular(AppTheme.radiusMd - borderWidth),
@@ -1095,27 +1493,30 @@ class _ThemeTile extends StatelessWidget {
                 child: screen,
               ),
             ),
-            const SizedBox(height: 6),
+            const SizedBox(height: 12),
             Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Radio<ThemeMode>(
-                  value: mode,
-                  groupValue: selected ? mode : null,
-                  onChanged: (_) => onTap(),
-                  activeColor: AppTheme.teal,
-                  materialTapTargetSize: MaterialTapTargetSize.shrinkWrap,
-                  visualDensity: VisualDensity.compact,
+                Container(
+                  width: 18,
+                  height: 18,
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    border: Border.all(
+                      color: selected ? AppTheme.lightTeal : AppTheme.ruleStrong,
+                      width: selected ? 5 : 2,
+                    ),
+                  ),
                 ),
+                const SizedBox(width: 7),
                 Flexible(
                   child: Text(
                     mode.label,
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
-                    style: AppTheme.bodyLead.copyWith(
-                      fontSize: 14,
+                    style: settingsLabelStyle.copyWith(
                       color: selected ? AppTheme.ink : AppTheme.inkMuted,
-                      fontWeight: selected ? FontWeight.w600 : FontWeight.w500,
+                      fontWeight: selected ? FontWeight.w700 : FontWeight.w500,
                     ),
                   ),
                 ),

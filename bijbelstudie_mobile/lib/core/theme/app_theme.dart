@@ -595,7 +595,7 @@ class AppTheme {
     fontSize: 10,
     fontWeight: FontWeight.w600,
     letterSpacing: 0.8,
-    color: inkFaint,
+    color: inkMuted,
   );
 
   /// `text-xs font-semibold uppercase tracking-wider text-gray-400`
@@ -604,7 +604,7 @@ class AppTheme {
     fontSize: 11,
     fontWeight: FontWeight.w600,
     letterSpacing: 0.9,
-    color: inkFaint,
+    color: inkMuted,
   );
 
   /// `text-[15px] text-muted-foreground`

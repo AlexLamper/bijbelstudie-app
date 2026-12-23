@@ -7,7 +7,10 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../../../core/config/app_config.dart';
 import '../../../core/theme/app_theme.dart';
-import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/app_button.dart';
+import '../../../core/ui/lucide_icon.dart';
+import '../../../core/ui/page_header.dart';
+import '../../onboarding/present/onboarding_ui.dart';
 import '../../../core/analytics/analytics.dart';
 import '../../profile/present/profile_provider.dart';
 import '../data/paywall_goal.dart';
@@ -244,34 +247,52 @@ class _PremiumScreenState extends ConsumerState<PremiumScreen> {
       );
     }
 
+    AppTheme.dependOn(context);
     return Scaffold(
-      backgroundColor: Theme.of(context).scaffoldBackgroundColor,
-      appBar: AppBar(title: const Text('BijbelStudie Pro')),
-      body: ListView(
-        // An explicit padding replaces ListView's own safe-area padding, so the
-        // system navigation bar is added back by hand.
-        padding: EdgeInsets.fromLTRB(20, 8, 20, 40 + MediaQuery.viewPaddingOf(context).bottom),
-        children: [
-          _ActiveCard(
-            fromWeb: profile?.isProFromWeb ?? false,
-            serverConfirmed: profile?.isPro ?? false,
-            managementUrl: premiumState.customerInfo?.managementURL,
-            onRestore: () => ref.read(premiumControllerProvider.notifier).restorePurchases(),
-          ),
-          const SizedBox(height: 20),
-          Row(
-            children: [
-              TextButton(
-                onPressed: () => _open(AppConfig.termsOfUseUrl),
-                child: const Text('Voorwaarden'),
+      backgroundColor: AppTheme.paper,
+      body: SafeArea(
+        bottom: false,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            PageHeader(title: 'BijbelStudie Pro', onBack: _close),
+            Expanded(
+              child: ListView(
+                // An explicit padding replaces ListView's own safe-area
+                // padding, so the system navigation bar is added back by hand.
+                padding: EdgeInsets.fromLTRB(
+                  20,
+                  8,
+                  20,
+                  24 + MediaQuery.viewPaddingOf(context).bottom,
+                ),
+                children: [
+                  const Center(child: LivingDrawing('chestOpen', size: 128)),
+                  const SizedBox(height: 8),
+                  _ActiveCard(
+                    fromWeb: profile?.isProFromWeb ?? false,
+                    serverConfirmed: profile?.isPro ?? false,
+                    managementUrl: premiumState.customerInfo?.managementURL,
+                    onRestore: () => ref.read(premiumControllerProvider.notifier).restorePurchases(),
+                  ),
+                  const SizedBox(height: 14),
+                  Row(
+                    children: [
+                      TextButton(
+                        onPressed: () => _open(AppConfig.termsOfUseUrl),
+                        child: Text('Voorwaarden', style: AppTheme.link),
+                      ),
+                      TextButton(
+                        onPressed: () => _open(AppConfig.privacyPolicyUrl),
+                        child: Text('Privacy', style: AppTheme.link),
+                      ),
+                    ],
+                  ),
+                ],
               ),
-              TextButton(
-                onPressed: () => _open(AppConfig.privacyPolicyUrl),
-                child: const Text('Privacy'),
-              ),
-            ],
-          ),
-        ],
+            ),
+          ],
+        ),
       ),
     );
   }
@@ -366,57 +387,63 @@ class _PriceNotice extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return AppCard(
-      borderColor: AppTheme.flame,
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Row(
-            children: [
-              Icon(Icons.error_outline, size: 16, color: AppTheme.flame),
-              const SizedBox(width: 8),
-              Text('Prijzen niet beschikbaar', style: AppTheme.bodyStrong),
-            ],
-          ),
-          const SizedBox(height: 8),
-          Text(message, style: AppTheme.bodyMuted.copyWith(fontSize: 12)),
-          if (diagnostics != null) ...[
-            const SizedBox(height: 6),
-            Theme(
-              data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
-              child: ExpansionTile(
-                title: Text('Details', style: AppTheme.metaLabel),
-                tilePadding: EdgeInsets.zero,
-                childrenPadding: EdgeInsets.zero,
-                expandedCrossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  SelectableText(
-                    diagnostics!,
-                    style: AppTheme.caption.copyWith(fontSize: 11),
-                  ),
-                  const SizedBox(height: 8),
-                  // Everything left that can cause this lives in App Store
-                  // Connect or the RevenueCat dashboard, where only the account
-                  // holder can look. Copying the block is how what the device
-                  // saw gets back to whoever can act on it.
-                  SiteOutlineButton(
-                    label: 'Kopieer diagnose',
-                    expand: false,
-                    height: 40,
-                    icon: Icons.copy_all_outlined,
-                    onPressed: () => _copy(context),
-                  ),
-                ],
-              ),
+    AppTheme.dependOn(context);
+    return Semantics(
+      liveRegion: true,
+      child: Container(
+        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+        decoration: BoxDecoration(
+          color: AppTheme.flameTint,
+          borderRadius: BorderRadius.circular(16),
+          border: Border.all(color: AppTheme.flame),
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
+              children: [
+                LucideIcon(LucideIcons.circleAlert, size: 18, color: AppTheme.flame),
+                const SizedBox(width: 8),
+                Expanded(child: Text('Prijzen niet beschikbaar', style: AppTheme.h3)),
+              ],
             ),
+            const SizedBox(height: 6),
+            Text(message, style: AppTheme.meta),
+            const SizedBox(height: 12),
+            AppButton(
+              label: 'Opnieuw proberen',
+              kind: AppButtonKind.secondary,
+              size: AppButtonSize.small,
+              expand: false,
+              onPressed: onRetry,
+            ),
+            if (diagnostics != null)
+              Theme(
+                data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
+                child: ExpansionTile(
+                  title: Text('Details', style: AppTheme.link),
+                  tilePadding: EdgeInsets.zero,
+                  childrenPadding: EdgeInsets.zero,
+                  expandedCrossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    SelectableText(diagnostics!, style: AppTheme.small),
+                    const SizedBox(height: 10),
+                    // Everything left that can cause this lives in App Store
+                    // Connect or the RevenueCat dashboard; copying the block is
+                    // how what the device saw gets back to whoever can act.
+                    AppButton(
+                      label: 'Kopieer diagnose',
+                      kind: AppButtonKind.secondary,
+                      size: AppButtonSize.small,
+                      expand: false,
+                      leading: Icons.copy_all_outlined,
+                      onPressed: () => _copy(context),
+                    ),
+                  ],
+                ),
+              ),
           ],
-          const SizedBox(height: 12),
-          SiteOutlineButton(
-            label: 'Opnieuw proberen',
-            expand: false,
-            onPressed: onRetry,
-          ),
-        ],
+        ),
       ),
     );
   }
@@ -460,14 +487,35 @@ class _ActiveCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return AppCard(
+    AppTheme.dependOn(context);
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 16),
+      decoration: BoxDecoration(
+        color: AppTheme.surface,
+        borderRadius: BorderRadius.circular(16),
+        border: Border.all(color: AppTheme.rule),
+      ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          SiteBadge.positive(fromWeb ? 'Actief via web' : 'Actief'),
-          const SizedBox(height: 12),
-          Text('BijbelStudie Pro actief', style: Theme.of(context).textTheme.headlineMedium),
-          const SizedBox(height: 8),
+          Container(
+            padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+            decoration: BoxDecoration(
+              color: AppTheme.positiveTint,
+              borderRadius: BorderRadius.circular(7),
+            ),
+            child: Text(
+              fromWeb ? 'Actief via web' : 'Actief',
+              style: AppTheme.small.copyWith(
+                fontSize: 11.5,
+                fontWeight: FontWeight.w700,
+                color: AppTheme.positiveInk,
+              ),
+            ),
+          ),
+          const SizedBox(height: 10),
+          Text('BijbelStudie Pro actief', style: AppTheme.h2),
+          const SizedBox(height: 6),
           Text(
             fromWeb
                 // No link, no instructions to go somewhere and pay: stating
@@ -479,42 +527,41 @@ class _ActiveCard extends StatelessWidget {
                         'in de abonnementsinstellingen van je account.'
                     : 'Je aankoop is gelukt en wordt nog verwerkt. Staat Pro er over '
                         'een minuut nog niet, tik dan op "Aankopen herstellen".',
-            style: AppTheme.bodyMuted,
+            style: AppTheme.body,
           ),
-          const SizedBox(height: 16),
+          const SizedBox(height: 14),
           for (final benefit in kProBenefits)
             Padding(
-              padding: const EdgeInsets.only(bottom: 6),
+              padding: const EdgeInsets.only(bottom: 8),
               child: Row(
                 children: [
-                  Icon(Icons.check, size: 15, color: AppTheme.positive),
+                  LucideIcon(LucideIcons.check, size: 17, strokeWidth: 2.8, color: AppTheme.positiveInk),
                   const SizedBox(width: 10),
-                  Expanded(child: Text(benefit.$1, style: AppTheme.bodyStrong)),
+                  Expanded(
+                    child: Text(
+                      benefit.$1,
+                      style: AppTheme.body.copyWith(fontWeight: FontWeight.w600, color: AppTheme.ink),
+                    ),
+                  ),
                 ],
               ),
             ),
           if (!fromWeb) ...[
-            const SizedBox(height: 12),
-            Wrap(
-              spacing: 8,
-              runSpacing: 8,
-              children: [
-                SiteOutlineButton(
-                  label: 'Abonnement beheren',
-                  icon: Icons.open_in_new,
-                  expand: false,
-                  height: 40,
-                  onPressed: _manage,
-                ),
-                if (!serverConfirmed)
-                  SiteOutlineButton(
-                    label: 'Aankopen herstellen',
-                    expand: false,
-                    height: 40,
-                    onPressed: onRestore,
-                  ),
-              ],
+            const SizedBox(height: 8),
+            AppButton(
+              label: 'Abonnement beheren',
+              kind: AppButtonKind.secondary,
+              leading: Icons.open_in_new,
+              onPressed: _manage,
             ),
+            if (!serverConfirmed) ...[
+              const SizedBox(height: 10),
+              AppButton(
+                label: 'Aankopen herstellen',
+                kind: AppButtonKind.secondary,
+                onPressed: onRestore,
+              ),
+            ],
           ],
         ],
       ),
@@ -544,28 +591,27 @@ class PaywallReasonCard extends StatelessWidget {
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 11),
       decoration: BoxDecoration(
-        color: AppTheme.teal.withValues(alpha: 0.08),
+        color: AppTheme.tealTint,
         borderRadius: BorderRadius.circular(AppTheme.radiusMd),
-        border: Border.all(color: AppTheme.teal.withValues(alpha: 0.22)),
       ),
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Padding(
             padding: const EdgeInsets.only(top: 1),
-            child: Icon(icon, size: 18, color: AppTheme.teal),
+            child: Icon(icon, size: 18, color: AppTheme.tealStrong),
           ),
           const SizedBox(width: 10),
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(text, style: AppTheme.bodyStrong.copyWith(fontSize: 13, color: AppTheme.ink)),
+                Text(text, style: AppTheme.meta.copyWith(fontWeight: FontWeight.w600, color: AppTheme.ink)),
                 if (detail case final more?) ...[
                   const SizedBox(height: 4),
-                  Text(more, style: AppTheme.caption.copyWith(fontSize: 12.5, color: AppTheme.inkSoft, height: 1.35)),
+                  Text(more, style: AppTheme.small.copyWith(color: AppTheme.inkSoft)),
                 ],
               ],
             ),

@@ -239,7 +239,7 @@ class DashboardSkeleton extends StatelessWidget {
           child: Column(
             children: [
               SkeletonCard(
-                height: 118,
+                height: 126,
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: const [

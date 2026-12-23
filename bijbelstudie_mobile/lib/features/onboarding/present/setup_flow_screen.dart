@@ -1,6 +1,5 @@
 import 'dart:async';
 
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -9,12 +8,14 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../../core/analytics/analytics.dart';
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/lucide_icon.dart';
 import '../../auth/domain/display_name.dart';
 import '../../auth/present/auth_controller.dart';
 import '../../bible/domain/bible_models.dart';
 import '../../bible/present/bible_providers.dart';
 import '../../dashboard/present/dashboard_providers.dart';
 import '../../premium/data/paywall_goal.dart';
+import '../../premium/present/premium_controller.dart';
 import '../../premium/present/pro_access_provider.dart';
 import '../../profile/data/profile_repository.dart';
 import '../../profile/present/profile_provider.dart';
@@ -305,7 +306,7 @@ class _SetupFlowScreenState extends ConsumerState<SetupFlowScreen> {
         resizeToAvoidBottomInset: true,
         body: SafeArea(
           child: Padding(
-            padding: const EdgeInsets.fromLTRB(24, 8, 24, 24),
+            padding: const EdgeInsets.only(bottom: 16),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
@@ -314,40 +315,43 @@ class _SetupFlowScreenState extends ConsumerState<SetupFlowScreen> {
                   opacity: isTrialStep ? 0 : 1,
                   // Fixed height, so the bar does not shift when the back
                   // chevron appears after the first question.
-                  child: SizedBox(
-                    height: 32,
-                    child: Row(
-                      children: [
-                        AnimatedSize(
-                          duration: const Duration(milliseconds: 200),
-                          child: _index == 0
-                              ? const SizedBox.shrink()
-                              : Padding(
-                                  padding: const EdgeInsets.only(right: 8),
-                                  child: SizedBox(
-                                    width: 32,
-                                    height: 32,
-                                    child: IconButton(
-                                      padding: EdgeInsets.zero,
-                                      tooltip: 'Vorige',
-                                      onPressed: _finishing
-                                          ? null
-                                          : () => _goTo(_index - 1),
-                                      icon: Icon(
-                                        Icons.chevron_left_rounded,
-                                        color: AppTheme.inkMuted,
-                                        size: 26,
+                  child: Padding(
+                    padding: const EdgeInsets.fromLTRB(20, 14, 20, 0),
+                    child: SizedBox(
+                      height: 32,
+                      child: Row(
+                        children: [
+                          AnimatedSize(
+                            duration: const Duration(milliseconds: 200),
+                            child: _index == 0
+                                ? const SizedBox(height: 32)
+                                : Transform.translate(
+                                    offset: const Offset(-10, 0),
+                                    child: SizedBox(
+                                      width: 38,
+                                      height: 32,
+                                      child: IconButton(
+                                        padding: EdgeInsets.zero,
+                                        tooltip: 'Vorige',
+                                        onPressed: _finishing
+                                            ? null
+                                            : () => _goTo(_index - 1),
+                                        icon: LucideIcon(
+                                          LucideIcons.chevronLeft,
+                                          size: 25,
+                                          color: AppTheme.inkMuted,
+                                        ),
                                       ),
                                     ),
                                   ),
-                                ),
-                        ),
-                        Expanded(
-                          child: OnboardingProgress(
-                            value: (_index + 1) / _stepCount,
                           ),
-                        ),
-                      ],
+                          Expanded(
+                            child: OnboardingProgress(
+                              value: (_index + 1) / _stepCount,
+                            ),
+                          ),
+                        ],
+                      ),
                     ),
                   ),
                 ),
@@ -362,27 +366,34 @@ class _SetupFlowScreenState extends ConsumerState<SetupFlowScreen> {
                     children: steps,
                   ),
                 ),
-                const SizedBox(height: 12),
-                if (isWidgetStep) ...[
-                  OnboardingCta(
-                    label: 'Misschien later',
-                    secondary: true,
-                    onPressed: _next,
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(20, 12, 20, 0),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      if (isWidgetStep) ...[
+                        OnboardingCta(
+                          label: 'Misschien later',
+                          secondary: true,
+                          onPressed: _next,
+                        ),
+                        const SizedBox(height: 8),
+                        OnboardingCta(
+                          label: 'Stel mijn widget in',
+                          onPressed: () async {
+                            await showWidgetSetup(context, ref);
+                            if (mounted) _next();
+                          },
+                        ),
+                      ] else
+                        OnboardingCta(
+                          label: 'Doorgaan',
+                          loading: _finishing,
+                          onPressed: ready && !_finishing ? _next : null,
+                        ),
+                    ],
                   ),
-                  const SizedBox(height: 12),
-                  OnboardingCta(
-                    label: 'Stel mijn widget in',
-                    onPressed: () async {
-                      await showWidgetSetup(context, ref);
-                      if (mounted) _next();
-                    },
-                  ),
-                ] else
-                  OnboardingCta(
-                    label: 'Doorgaan',
-                    loading: _finishing,
-                    onPressed: ready && !_finishing ? _next : null,
-                  ),
+                ),
               ],
             ),
           ),
@@ -407,7 +418,7 @@ class _StepScroll extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return SingleChildScrollView(
-      padding: const EdgeInsets.only(top: 32, bottom: 12),
+      padding: const EdgeInsets.fromLTRB(20, 24, 20, 12),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: children,
@@ -438,10 +449,10 @@ class _ChoiceStep extends ConsumerWidget {
       children: [
         Text(heading, style: onboardingHeading()),
         if (sub != null) ...[
-          const SizedBox(height: 10),
+          const SizedBox(height: 6),
           Text(sub!, style: onboardingSub),
         ],
-        const SizedBox(height: 24),
+        const SizedBox(height: 20),
         for (var i = 0; i < options.length; i++) ...[
           OnboardingOption(
             label: options[i],
@@ -455,7 +466,12 @@ class _ChoiceStep extends ConsumerWidget {
               onPicked(i);
             },
           ),
-          const SizedBox(height: 10),
+          const SizedBox(height: 8),
+        ],
+        // The open book under "Hoe goed ken je de Bijbel?".
+        if (stepKey == 'experience') ...[
+          const SizedBox(height: 26),
+          const Center(child: LivingDrawing('bookOpen', size: 120)),
         ],
       ],
     );
@@ -486,48 +502,44 @@ class _NameStepState extends ConsumerState<_NameStep> {
     ref.listen(setupNameDraftProvider, (_, next) {
       if (_controller.text.isEmpty && next.isNotEmpty) _controller.text = next;
     });
-    final border = OutlineInputBorder(
-      borderRadius: BorderRadius.circular(10),
-      borderSide: BorderSide(color: AppTheme.rule),
-    );
+    OutlineInputBorder border(Color color, [double width = 1]) =>
+        OutlineInputBorder(
+          borderRadius: BorderRadius.circular(12),
+          borderSide: BorderSide(color: color, width: width),
+        );
     return _StepScroll(
       children: [
         Text('Hoe mogen we je noemen?', style: onboardingHeading()),
-        const SizedBox(height: 10),
+        const SizedBox(height: 6),
         Text('Dan maken we je plan persoonlijk.', style: onboardingSub),
-        const SizedBox(height: 28),
+        const SizedBox(height: 26),
+        const Center(child: LivingDrawing('letter', size: 128)),
+        const SizedBox(height: 18),
         Text(
           'Voornaam',
-          style: TextStyle(
-            fontFamily: AppTheme.sansFontName,
-            fontSize: 14,
+          style: AppTheme.meta.copyWith(
             fontWeight: FontWeight.w600,
             color: AppTheme.inkSoft,
           ),
         ),
-        const SizedBox(height: 8),
+        const SizedBox(height: 6),
         TextField(
           controller: _controller,
           textCapitalization: TextCapitalization.words,
           autofillHints: const [AutofillHints.givenName],
           textInputAction: TextInputAction.done,
-          style: TextStyle(
-            fontFamily: AppTheme.sansFontName,
-            fontSize: 17,
-            color: AppTheme.ink,
-          ),
+          style: AppTheme.body.copyWith(color: AppTheme.ink),
           decoration: InputDecoration(
+            isDense: true,
             filled: true,
-            fillColor: AppTheme.paperRaised,
+            fillColor: AppTheme.surface,
             contentPadding: const EdgeInsets.symmetric(
-              horizontal: 16,
-              vertical: 17,
+              horizontal: 14,
+              vertical: 12,
             ),
-            enabledBorder: border,
-            border: border,
-            focusedBorder: border.copyWith(
-              borderSide: BorderSide(color: AppTheme.teal, width: 1.5),
-            ),
+            enabledBorder: border(AppTheme.ruleStrong),
+            border: border(AppTheme.ruleStrong),
+            focusedBorder: border(AppTheme.lightTeal, 1.5),
           ),
           onChanged: (value) =>
               ref.read(setupNameDraftProvider.notifier).set(value),
@@ -537,6 +549,7 @@ class _NameStepState extends ConsumerState<_NameStep> {
   }
 }
 
+/// The translations.
 class _TranslationStep extends ConsumerWidget {
   const _TranslationStep();
 
@@ -590,9 +603,9 @@ class _TranslationStep extends ConsumerWidget {
     return _StepScroll(
       children: [
         Text('Welke vertaling lees je het liefst?', style: onboardingHeading()),
-        const SizedBox(height: 10),
+        const SizedBox(height: 6),
         Text('Je kunt later altijd wisselen.', style: onboardingSub),
-        const SizedBox(height: 24),
+        const SizedBox(height: 20),
         for (final choice in choices) ...[
           OnboardingOption(
             label: choice.$3,
@@ -615,7 +628,7 @@ class _TranslationStep extends ConsumerWidget {
               }
             },
           ),
-          const SizedBox(height: 10),
+          const SizedBox(height: 8),
         ],
       ],
     );
@@ -658,50 +671,67 @@ class _ReminderStepState extends ConsumerState<_ReminderStep> {
   @override
   Widget build(BuildContext context) {
     final later = ref.watch(setupReminderProvider) == null;
-    final initial = DateTime(2000, 1, 1, _wheelMinutes ~/ 60, _wheelMinutes % 60);
+    void set(int minutes) {
+      _wheelMinutes = minutes;
+      // Turning a wheel is a choice for a time, so it also switches "Ik kies
+      // later" off again.
+      ref.read(setupReminderProvider.notifier).set(minutes);
+    }
+
     return _StepScroll(
       children: [
         Text('Wanneer wil je lezen?', style: onboardingHeading()),
-        const SizedBox(height: 10),
+        const SizedBox(height: 6),
         Text(
           'We sturen je dan een korte herinnering. Je kunt dit altijd wijzigen bij Instellingen.',
           style: onboardingSub,
         ),
-        const SizedBox(height: 24),
+        const SizedBox(height: 20),
         AnimatedOpacity(
           duration: const Duration(milliseconds: 160),
           opacity: later ? 0.45 : 1,
           child: Container(
-            height: 200,
+            height: 202,
             decoration: BoxDecoration(
-              color: AppTheme.paperRaised,
-              borderRadius: BorderRadius.circular(10),
+              color: AppTheme.surface,
+              borderRadius: BorderRadius.circular(16),
               border: Border.all(color: AppTheme.rule),
             ),
-            clipBehavior: Clip.antiAlias,
-            child: CupertinoTheme(
-              data: CupertinoThemeData(
-                brightness: Theme.of(context).brightness,
-                textTheme: CupertinoTextThemeData(
-                  dateTimePickerTextStyle: TextStyle(
-                    fontFamily: AppTheme.sansFontName,
-                    fontSize: 24,
-                    fontWeight: FontWeight.w600,
-                    color: AppTheme.ink,
+            child: Stack(
+              children: [
+                Positioned(
+                  left: 14,
+                  right: 14,
+                  top: 80,
+                  height: 40,
+                  child: DecoratedBox(
+                    decoration: BoxDecoration(
+                      color: AppTheme.tealTint,
+                      borderRadius: BorderRadius.circular(10),
+                    ),
                   ),
                 ),
-              ),
-              child: CupertinoDatePicker(
-                mode: CupertinoDatePickerMode.time,
-                use24hFormat: true,
-                initialDateTime: initial,
-                onDateTimeChanged: (t) {
-                  _wheelMinutes = t.hour * 60 + t.minute;
-                  // Scrolling the wheel is a choice for a time, so it also
-                  // switches "Ik kies later" off again.
-                  ref.read(setupReminderProvider.notifier).set(_wheelMinutes);
-                },
-              ),
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    _Wheel(
+                      label: 'Uur',
+                      count: 24,
+                      value: _wheelMinutes ~/ 60,
+                      onChanged: (h) => set(h * 60 + _wheelMinutes % 60),
+                    ),
+                    const SizedBox(width: 6),
+                    Text(':', style: onboardingHeading()),
+                    const SizedBox(width: 6),
+                    _Wheel(
+                      label: 'Minuten',
+                      count: 60,
+                      value: _wheelMinutes % 60,
+                      onChanged: (m) => set(_wheelMinutes ~/ 60 * 60 + m),
+                    ),
+                  ],
+                ),
+              ],
             ),
           ),
         ),
@@ -713,7 +743,80 @@ class _ReminderStepState extends ConsumerState<_ReminderStep> {
               .read(setupReminderProvider.notifier)
               .set(later ? _wheelMinutes : null),
         ),
+        const SizedBox(height: 26),
+        const Center(child: LivingDrawing('lamp', size: 112)),
       ],
+    );
+  }
+}
+
+/// Five rows of numbers with the chosen one in the middle.
+class _Wheel extends StatefulWidget {
+  const _Wheel({
+    required this.label,
+    required this.count,
+    required this.value,
+    required this.onChanged,
+  });
+
+  final String label;
+  final int count;
+  final int value;
+  final ValueChanged<int> onChanged;
+
+  @override
+  State<_Wheel> createState() => _WheelState();
+}
+
+class _WheelState extends State<_Wheel> {
+  late final _controller = FixedExtentScrollController(initialItem: widget.value);
+
+  @override
+  void dispose() {
+    _controller.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    return Semantics(
+      label: widget.label,
+      value: '${widget.value}',
+      child: SizedBox(
+        width: 84,
+        height: 200,
+        child: ListWheelScrollView.useDelegate(
+          controller: _controller,
+          itemExtent: 40,
+          diameterRatio: 100,
+          physics: const FixedExtentScrollPhysics(),
+          onSelectedItemChanged: widget.onChanged,
+          childDelegate: ListWheelChildBuilderDelegate(
+            childCount: widget.count,
+            builder: (context, i) {
+              final off = (i - widget.value).abs();
+              return Center(
+                child: AnimatedScale(
+                  scale: off == 0 ? 1 : (off == 1 ? 0.86 : 0.72),
+                  duration: const Duration(milliseconds: 220),
+                  child: AnimatedOpacity(
+                    opacity: off == 0 ? 1 : (off == 1 ? 0.55 : 0.28),
+                    duration: const Duration(milliseconds: 220),
+                    child: Text(
+                      '$i'.padLeft(2, '0'),
+                      style: onboardingHeading().copyWith(
+                        letterSpacing: 0,
+                        fontFeatures: const [FontFeature.tabularFigures()],
+                      ),
+                    ),
+                  ),
+                ),
+              );
+            },
+          ),
+        ),
+      ),
     );
   }
 }
@@ -726,22 +829,22 @@ class _WidgetStep extends StatelessWidget {
     return LayoutBuilder(
       builder: (context, constraints) => Column(
         children: [
-          const SizedBox(height: 32),
+          const SizedBox(height: 24),
           Text(
             'Elke dag een vers op je beginscherm',
             textAlign: TextAlign.center,
             style: onboardingHeading(),
           ),
-          const SizedBox(height: 10),
+          const SizedBox(height: 6),
           Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 8),
+            padding: const EdgeInsets.symmetric(horizontal: 20),
             child: Text(
               'Zie de tekst van de dag zonder de app te openen. Tik erop voor de uitleg.',
               textAlign: TextAlign.center,
               style: onboardingSub,
             ),
           ),
-          const SizedBox(height: 24),
+          const SizedBox(height: 18),
           const Expanded(child: WidgetPhonePreview()),
         ],
       ),
@@ -749,137 +852,122 @@ class _WidgetStep extends StatelessWidget {
   }
 }
 
-class _TrialStep extends StatelessWidget {
+/// The last step. Price and trial length come from the store; without them
+/// nothing about "gratis" or an amount is claimed.
+class _TrialStep extends ConsumerWidget {
   const _TrialStep();
 
   @override
-  Widget build(BuildContext context) {
-    final muted = TextStyle(
-      fontFamily: AppTheme.sansFontName,
-      fontSize: 14,
-      height: 1.45,
-      color: AppTheme.inkMuted,
-    );
+  Widget build(BuildContext context, WidgetRef ref) {
+    AppTheme.dependOn(context);
+    final premium = ref.watch(premiumControllerProvider);
+    final trial = premium.weeklyTrial;
+    final price = premium.weeklyProduct?.priceString;
+    final heading = onboardingHeading();
     return SingleChildScrollView(
-      padding: const EdgeInsets.only(top: 28, bottom: 12),
+      padding: const EdgeInsets.fromLTRB(20, 24, 20, 4),
       child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          SizedBox(
-            width: 64 + 14,
-            height: 64 + 8,
-            child: Stack(
-              clipBehavior: Clip.none,
-              children: [
-                Container(
-                  width: 64,
-                  height: 64,
-                  decoration: BoxDecoration(
-                    borderRadius: BorderRadius.circular(15),
-                    boxShadow: const [
-                      BoxShadow(
-                        color: Color(0x40111827),
-                        blurRadius: 24,
-                        spreadRadius: -10,
-                        offset: Offset(0, 10),
+          Center(
+            child: SizedBox(
+              width: 92,
+              height: 72,
+              child: Stack(
+                clipBehavior: Clip.none,
+                children: [
+                  Positioned(
+                    left: 14,
+                    child: ClipRRect(
+                      borderRadius: BorderRadius.circular(15),
+                      child: Image.asset(
+                        'assets/images/app_icon.png',
+                        width: 64,
+                        height: 64,
+                        fit: BoxFit.cover,
                       ),
+                    ),
+                  ),
+                  Positioned(
+                    left: 50,
+                    top: 50,
+                    child: Container(
+                      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+                      decoration: BoxDecoration(
+                        color: AppTheme.lightTealStrong,
+                        borderRadius: BorderRadius.circular(7),
+                        border: Border.all(color: AppTheme.paper, width: 2),
+                      ),
+                      child: Text(
+                        'PRO',
+                        style: AppTheme.meta.copyWith(
+                          fontSize: 11.5,
+                          height: 1.3,
+                          fontWeight: FontWeight.w700,
+                          color: Colors.white,
+                        ),
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+          const SizedBox(height: 26),
+          Text.rich(
+            trial == null
+                ? const TextSpan(text: 'Je plan is klaar. Ontgrendel alles met Pro.')
+                : TextSpan(
+                    children: [
+                      const TextSpan(text: 'Je plan is klaar. Ontgrendel het '),
+                      TextSpan(
+                        text: '${trial.label} gratis',
+                        style: TextStyle(color: AppTheme.logoGreen),
+                      ),
+                      const TextSpan(text: ', omdat je eerst moet zien dat het werkt.'),
                     ],
                   ),
-                  child: ClipRRect(
-                    borderRadius: BorderRadius.circular(15),
-                    child: Image.asset(
-                      'assets/images/app_icon.png',
-                      fit: BoxFit.cover,
-                    ),
-                  ),
-                ),
-                Positioned(
-                  left: 64 - 30,
-                  top: 64 - 14,
-                  child: Container(
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: 8,
-                      vertical: 3,
-                    ),
-                    decoration: BoxDecoration(
-                      color: AppTheme.tealStrong,
-                      borderRadius: BorderRadius.circular(999),
-                      border: Border.all(color: AppTheme.paper, width: 2),
-                    ),
-                    child: const Text(
-                      'PRO',
-                      style: TextStyle(
-                        fontFamily: 'Inter',
-                        fontSize: 11,
-                        fontWeight: FontWeight.w800,
-                        letterSpacing: 0.8,
-                        color: Colors.white,
-                      ),
-                    ),
-                  ),
-                ),
-              ],
-            ),
-          ),
-          const SizedBox(height: 24),
-          Text.rich(
-            TextSpan(
-              children: [
-                const TextSpan(text: 'Je plan is klaar.\nOntgrendel het '),
-                TextSpan(
-                  text: '7 dagen gratis',
-                  style: TextStyle(
-                    color: AppTheme.logoGreen,
-                    fontWeight: FontWeight.w600,
-                  ),
-                ),
-                const TextSpan(
-                  text: ', omdat je eerst moet zien dat het werkt.',
-                ),
-              ],
-            ),
             textAlign: TextAlign.center,
-            style: TextStyle(
-              fontFamily: AppTheme.serifFontName,
-              fontSize: 25,
-              height: 1.4,
-              color: AppTheme.ink,
-            ),
+            style: heading,
           ),
-          const SizedBox(height: 28),
+          const SizedBox(height: 22),
           Container(
-            padding: const EdgeInsets.fromLTRB(18, 20, 20, 20),
+            padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 16),
             decoration: BoxDecoration(
-              color: AppTheme.paperRaised,
+              color: AppTheme.surface,
               borderRadius: BorderRadius.circular(16),
               border: Border.all(color: AppTheme.rule),
             ),
             child: Column(
               children: [
                 _TimelineRow(
-                  icon: Icons.lock_open_rounded,
+                  icon: LucideIcons.lockOpen,
                   title: 'Vandaag',
                   text:
                       'Alles van Pro open: alle commentaren, de grondtekst en meer vragen aan de assistent.',
-                  style: muted,
+                  last: trial == null,
                 ),
-                _TimelineRow(
-                  icon: Icons.notifications_none_rounded,
-                  title: 'Dag 5',
-                  text:
-                      'We sturen je een herinnering dat je proef bijna voorbij is.',
-                  style: muted,
-                ),
-                _TimelineRow(
-                  icon: Icons.event_available_rounded,
-                  title: 'Dag 7',
-                  text:
-                      'Pro start voor € 4,99 per week. Zeg je daarvoor op, dan betaal je niets.',
-                  style: muted,
-                  last: true,
-                ),
+                if (trial != null) ...[
+                  _TimelineRow(
+                    icon: LucideIcons.bell,
+                    title: 'Dag ${trial.reminderDay}',
+                    text:
+                        'We sturen je een herinnering dat je proef bijna voorbij is.',
+                  ),
+                  _TimelineRow(
+                    icon: LucideIcons.calendarCheck,
+                    title: 'Dag ${trial.days}',
+                    text: price == null
+                        ? 'Pro start. Zeg je daarvoor op, dan betaal je niets.'
+                        : 'Pro start voor $price per week. Zeg je daarvoor op, dan betaal je niets.',
+                    last: true,
+                  ),
+                ],
               ],
             ),
           ),
+          const SizedBox(height: 20),
+          const Center(child: LivingDrawing('chestClosed', size: 104)),
         ],
       ),
     );
@@ -891,18 +979,17 @@ class _TimelineRow extends StatelessWidget {
     required this.icon,
     required this.title,
     required this.text,
-    required this.style,
     this.last = false,
   });
 
-  final IconData icon;
+  final String icon;
   final String title;
   final String text;
-  final TextStyle style;
   final bool last;
 
   @override
   Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
     return IntrinsicHeight(
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -912,12 +999,12 @@ class _TimelineRow extends StatelessWidget {
               Container(
                 width: 36,
                 height: 36,
+                alignment: Alignment.center,
                 decoration: BoxDecoration(
-                  color: AppTheme.paper,
+                  color: AppTheme.tealTint,
                   shape: BoxShape.circle,
-                  border: Border.all(color: AppTheme.rule),
                 ),
-                child: Icon(icon, size: 18, color: AppTheme.inkMuted),
+                child: LucideIcon(icon, size: 18, color: AppTheme.tealStrong),
               ),
               if (!last)
                 Expanded(
@@ -935,21 +1022,13 @@ class _TimelineRow extends StatelessWidget {
           const SizedBox(width: 14),
           Expanded(
             child: Padding(
-              padding: EdgeInsets.only(top: 1, bottom: last ? 0 : 20),
+              padding: EdgeInsets.only(top: 1, bottom: last ? 0 : 18),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(
-                    title,
-                    style: TextStyle(
-                      fontFamily: AppTheme.sansFontName,
-                      fontSize: 16,
-                      fontWeight: FontWeight.w700,
-                      color: AppTheme.ink,
-                    ),
-                  ),
-                  const SizedBox(height: 2),
-                  Text(text, style: style),
+                  Text(title, style: AppTheme.h3),
+                  const SizedBox(height: 1),
+                  Text(text, style: AppTheme.meta),
                 ],
               ),
             ),

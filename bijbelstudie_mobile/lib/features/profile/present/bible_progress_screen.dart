@@ -261,7 +261,22 @@ class _BibleProgressScreenState extends ConsumerState<BibleProgressScreen> {
                     : 'Lees ${next.reference}',
                 onRead: () => _openChapter(target),
               ),
-              const SizedBox(height: 16),
+              if (p.books.any((b) => b.started && !b.completed)) ...[
+                const SizedBox(height: 24),
+                Text('Mee bezig', style: AppTheme.h3),
+                const SizedBox(height: 12),
+                RuleGrid(
+                  children: [
+                    for (final book in p.books.where((b) => b.started && !b.completed).take(4))
+                      BookRow(book: book, onTap: () => _showBook(book, next)),
+                  ],
+                ),
+              ],
+              const SizedBox(height: 24),
+              Text('Alle boeken', style: AppTheme.h3),
+              const SizedBox(height: 4),
+              Text('Tik op een boek om de hoofdstukken te zien.', style: AppTheme.meta),
+              const SizedBox(height: 12),
               TestamentSwitch(
                 newTestament: newTestament,
                 onChanged: (value) {

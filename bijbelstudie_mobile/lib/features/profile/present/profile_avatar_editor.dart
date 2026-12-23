@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:image_picker/image_picker.dart';
 
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/lucide_icon.dart';
 import '../../dashboard/present/dashboard_providers.dart';
 import '../../progress_tree/present/level_up_celebration.dart';
 import '../../progress_tree/present/progress_tree_providers.dart';
@@ -12,6 +13,7 @@ import '../data/profile_model.dart';
 import '../data/profile_repository.dart';
 import 'profile_activity_feed.dart';
 import 'profile_provider.dart';
+import 'profile_ui.dart';
 
 /// The server refuses anything over this; we stop it on the device first.
 const int _maxAvatarBytes = 2 * 1024 * 1024;
@@ -48,50 +50,39 @@ class _ProfileAvatarEditorState extends ConsumerState<ProfileAvatarEditor> {
 
   Future<void> _onTap() async {
     if (_busy) return;
-    final action = await showModalBottomSheet<_AvatarAction>(
-      context: context,
-      showDragHandle: true,
-      builder: (sheetContext) => SafeArea(
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
+    final action = await showProfileSheet<_AvatarAction>(
+      context,
+      builder: (sheetContext) {
+        void choose(_AvatarAction action) => Navigator.of(sheetContext).pop(action);
+        return ProfileRowGroup(
           children: _hasPhoto
               ? [
-                  ListTile(
-                    leading: const Icon(Icons.photo_camera_outlined),
-                    title: const Text('Nieuwe foto'),
-                    onTap: () =>
-                        Navigator.of(sheetContext).pop(_AvatarAction.replace),
+                  ProfileRow(
+                    icon: LucideIcons.camera,
+                    label: 'Nieuwe foto',
+                    onTap: () => choose(_AvatarAction.replace),
                   ),
-                  ListTile(
-                    leading: Icon(Icons.delete_outline, color: AppTheme.destructive),
-                    title: Text(
-                      'Foto verwijderen',
-                      style: TextStyle(color: AppTheme.destructive),
-                    ),
-                    onTap: () =>
-                        Navigator.of(sheetContext).pop(_AvatarAction.remove),
-                  ),
-                  ListTile(
-                    title: const Text('Annuleren'),
-                    onTap: () => Navigator.of(sheetContext).pop(),
+                  ProfileRow(
+                    icon: LucideIcons.trash2,
+                    label: 'Foto verwijderen',
+                    danger: true,
+                    onTap: () => choose(_AvatarAction.remove),
                   ),
                 ]
               : [
-                  ListTile(
-                    leading: const Icon(Icons.photo_camera_outlined),
-                    title: const Text('Foto maken'),
-                    onTap: () =>
-                        Navigator.of(sheetContext).pop(_AvatarAction.camera),
+                  ProfileRow(
+                    icon: LucideIcons.camera,
+                    label: 'Foto maken',
+                    onTap: () => choose(_AvatarAction.camera),
                   ),
-                  ListTile(
-                    leading: const Icon(Icons.photo_library_outlined),
-                    title: const Text('Kies uit bibliotheek'),
-                    onTap: () =>
-                        Navigator.of(sheetContext).pop(_AvatarAction.gallery),
+                  ProfileRow(
+                    icon: LucideIcons.images,
+                    label: 'Kies uit bibliotheek',
+                    onTap: () => choose(_AvatarAction.gallery),
                   ),
                 ],
-        ),
-      ),
+        );
+      },
     );
     if (action == null || !mounted) return;
 
@@ -109,25 +100,21 @@ class _ProfileAvatarEditorState extends ConsumerState<ProfileAvatarEditor> {
 
   /// "Nieuwe foto" still needs to know camera or library.
   Future<void> _chooseSourceThenUpload() async {
-    final source = await showModalBottomSheet<ImageSource>(
-      context: context,
-      showDragHandle: true,
-      builder: (sheetContext) => SafeArea(
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            ListTile(
-              leading: const Icon(Icons.photo_camera_outlined),
-              title: const Text('Foto maken'),
-              onTap: () => Navigator.of(sheetContext).pop(ImageSource.camera),
-            ),
-            ListTile(
-              leading: const Icon(Icons.photo_library_outlined),
-              title: const Text('Kies uit bibliotheek'),
-              onTap: () => Navigator.of(sheetContext).pop(ImageSource.gallery),
-            ),
-          ],
-        ),
+    final source = await showProfileSheet<ImageSource>(
+      context,
+      builder: (sheetContext) => ProfileRowGroup(
+        children: [
+          ProfileRow(
+            icon: LucideIcons.camera,
+            label: 'Foto maken',
+            onTap: () => Navigator.of(sheetContext).pop(ImageSource.camera),
+          ),
+          ProfileRow(
+            icon: LucideIcons.images,
+            label: 'Kies uit bibliotheek',
+            onTap: () => Navigator.of(sheetContext).pop(ImageSource.gallery),
+          ),
+        ],
       ),
     );
     if (source == null || !mounted) return;
@@ -183,7 +170,7 @@ class _ProfileAvatarEditorState extends ConsumerState<ProfileAvatarEditor> {
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     final size = widget.size;
-    final badge = size * 0.32;
+    final badge = size * 30 / 96;
 
     return Semantics(
       button: true,
@@ -223,18 +210,22 @@ class _ProfileAvatarEditorState extends ConsumerState<ProfileAvatarEditor> {
                 child: Container(
                   width: badge,
                   height: badge,
+                  alignment: Alignment.center,
                   decoration: BoxDecoration(
-                    color: AppTheme.tealStrong,
+                    color: AppTheme.surface,
                     shape: BoxShape.circle,
-                    border: Border.all(
-                      color: Theme.of(context).scaffoldBackgroundColor,
-                      width: 2,
-                    ),
+                    border: Border.all(color: AppTheme.ruleStrong),
+                    boxShadow: [
+                      BoxShadow(
+                        color: AppTheme.ruleStrong,
+                        offset: const Offset(0, 2),
+                      ),
+                    ],
                   ),
-                  child: Icon(
-                    Icons.photo_camera,
-                    size: badge * 0.5,
-                    color: Colors.white,
+                  child: LucideIcon(
+                    LucideIcons.camera,
+                    size: badge / 2,
+                    color: AppTheme.tealStrong,
                   ),
                 ),
               ),
@@ -252,7 +243,7 @@ enum _AvatarAction { camera, gallery, replace, remove }
 ///
 /// Without a host here a level-up earned on the website since the last open
 /// would not be celebrated on this tab. The
-/// Start tab (`DailyGoalHeaderButton`) and the lesson screen keep their own
+/// Start tab (`DailyGoalMoments`) and the lesson screen keep their own
 /// listeners. Renders nothing.
 class LevelUpCelebrationHost extends ConsumerStatefulWidget {
   const LevelUpCelebrationHost({super.key});
