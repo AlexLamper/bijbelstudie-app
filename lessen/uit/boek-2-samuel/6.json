@@ -1,0 +1,32 @@
+{"title":"De ark komt naar Jeruzalem","chapter":6,"book":"2 Samuël","steps":[
+ {"t":"info","stage":"Context","title":"Wat is de ark?","body":"De ark is een heilige kist. Hij hoort bij Gods verbond met Israël en staat voor Gods aanwezigheid bij zijn volk. David wil de ark naar zijn stad halen.","facts":[
+  {"icon":"star","label":"Cherubs","value":"Engelfiguren boven op de ark"},
+  {"icon":"scroll","label":"Regel","value":"Volgens de wet moest de ark gedragen worden en mocht niemand hem aanraken"},
+  {"icon":"heart","label":"Michal","value":"Vrouw van David en dochter van Saul"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-samuel_6_context","kind":"Meerkeuze","q":"Waar staat de ark voor?","options":["Voor Gods aanwezigheid bij zijn volk","Voor de macht van het leger","Voor de rijkdom van de koning"],"answer":0,"exp":"De ark is heilig. Hij hoort bij het verbond en herinnert eraan dat God bij zijn volk is.","passage":{"chapter":6,"from":2,"to":2}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Samuël 6","scenes":[
+  {"title":"Een feest dat stopt","ref":"2 Samuël 6:1-8","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"David gaat met heel veel mensen de ark ophalen. De ark wordt op een nieuwe wagen gezet. David en het volk maken muziek."},
+   {"k":"text","text":"Onderweg struikelen de runderen. Uzza steekt zijn hand uit en grijpt de ark vast. God is boos om wat hij doet, en Uzza sterft daar."},
+   {"k":"text","text":"David is aangeslagen en kwaad over wat er gebeurd is."}]},
+  {"title":"Drie maanden wachten","ref":"2 Samuël 6:9-11","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"David wordt bang voor de HEER. Hij vraagt zich af hoe de ark ooit bij hem kan komen."},
+   {"k":"text","text":"Hij brengt de ark niet in zijn stad, maar in het huis van Obed-Edom. Daar blijft hij drie maanden. De HEER zegent dat hele gezin."},
+   {"k":"ask","q":"Waarom haalt David de ark niet meteen verder?","options":["De wagen is onderweg kapotgegaan","Hij is bang geworden voor de HEER","Obed-Edom wil de ark niet afstaan"],"answer":1,"reply":"David ziet dat je met Gods heiligheid niet gewoon kunt doen wat je wilt."}]},
+  {"title":"Dansen voor de HEER","ref":"2 Samuël 6:12-19","icon":"crown","place":"Stad van David","visual":"none","beats":[
+   {"k":"text","text":"Als David hoort van de zegen, haalt hij de ark op, nu vol vreugde. Deze keer wordt de ark gedragen. Er worden offers gebracht."},
+   {"k":"text","text":"David danst met al zijn kracht. Hij draagt een eenvoudig linnen kledingstuk. Michal kijkt uit het raam en veracht hem."},
+   {"k":"text","text":"De ark krijgt een plaats in een tent. David zegent het volk en geeft iedereen brood, vlees en wijn."}]},
+  {"title":"Ruzie thuis","ref":"2 Samuël 6:20-23","icon":"family","place":"Stad van David","visual":"none","beats":[
+   {"k":"text","text":"David komt thuis om zijn gezin te zegenen. Michal verwijt hem dat hij zich als koning heeft ontbloot voor de slavinnen."},
+   {"k":"text","text":"David antwoordt dat hij danste voor de HEER, die hem gekozen heeft. Hij wil zich zelfs nog kleiner maken."},
+   {"k":"verse","passage":{"chapter":6,"from":21,"to":22}},
+   {"k":"ask","q":"Voor wie danste David volgens zijn eigen antwoord?","options":["Voor de vrouwen van de stad","Voor de oude familie van Saul","Voor de HEER"],"answer":2,"reply":"Het ging David niet om zijn eigen aanzien. Michal had geen kinderen, tot haar dood."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-2-samuel_6_volgorde","q":"Zet de reis van de ark op volgorde.","items":["De ark gaat op een nieuwe wagen","Uzza grijpt de ark en sterft","De ark staat bij Obed-Edom","David danst terwijl de ark de stad in gaat"],"exp":"Na de schrik wacht David drie maanden en haalt dan de ark met vreugde op.","passage":{"chapter":6,"from":3,"to":16}},
+ {"t":"read","stage":"Lezen","wise":"Let op de gevoelens van David: in het begin, na Uzza en bij het tweede vertrek.","passages":[{"chapter":6,"from":5,"to":15}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_6_q1","kind":"Meerkeuze","q":"Wat gebeurt er met het huis van Obed-Edom?","options":["De HEER zegent het","Er breekt ziekte uit","Het wordt een paleis"],"answer":0,"exp":"Door de ark komt er zegen. Dat geeft David de moed om verder te gaan.","passage":{"chapter":6,"from":11,"to":12}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_6_q2","kind":"Waar of onwaar","q":"Michal is blij en trots als ze David ziet dansen.","options":["Waar","Onwaar"],"answer":1,"exp":"Ze veracht hem en vindt zijn gedrag niet passen bij een koning.","passage":{"chapter":6,"from":16,"to":20}},
+ {"t":"match","stage":"Begrip","id":"boek-2-samuel_6_koppel","pairs":[["Uzza","Raakt de ark aan en sterft"],["Obed-Edom","Heeft de ark drie maanden in huis"],["Michal","Kijkt door het raam naar de koning"]],"exp":"Ieder gaat anders om met de ark en met wat David doet.","passage":{"chapter":6,"from":6,"to":16}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_6_q3","kind":"Denkvraag","q":"Wat leert David in dit hoofdstuk over God?","options":["God is alleen met koningen en leiders bezig","God is heilig en toch een reden tot grote blijdschap","God vraagt vooral stilte en nooit muziek"],"answer":1,"exp":"David schrikt van Gods ernst, maar komt daarna terug met eerbied en vreugde.","passage":{"chapter":6,"from":9,"to":15}},
+ {"t":"info","stage":"Verdieping","title":"Waarom Uzza?","body":"Uzza lijkt iets goeds te doen. Toch mocht niemand de heilige voorwerpen aanraken, en de ark hoorde gedragen te worden, niet gereden. Veel lezers blijven dit een moeilijk verhaal vinden.","passages":[{"book":"Numeri","chapter":4,"from":15,"to":15}]},
+ {"t":"reflect","stage":"Verdieping","q":"David is niet bang om er gewoon uit te zien. Wanneer houdt de mening van anderen jou tegen?"}]}

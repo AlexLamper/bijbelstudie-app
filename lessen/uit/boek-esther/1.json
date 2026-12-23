@@ -1,0 +1,344 @@
+{
+ "title": "De koningin die niet komt",
+ "chapter": 1,
+ "book": "Esther",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Aan het hof van Perzië",
+   "body": "Esther is een spannend verhaal over Joden die ver van hun eigen land wonen, in het grote rijk van de Perzen. Opvallend: het woord God komt in dit boek niet voor.",
+   "facts": [
+    {
+     "icon": "pen",
+     "label": "Schrijver",
+     "value": "Onbekend"
+    },
+    {
+     "icon": "calendar",
+     "label": "Geschreven",
+     "value": "Waarschijnlijk in de 4e of 3e eeuw voor Christus"
+    },
+    {
+     "icon": "people",
+     "label": "Eerste lezers",
+     "value": "Joden, die het feest Purim vieren"
+    },
+    {
+     "icon": "book",
+     "label": "Stijl",
+     "value": "Een verhaal vol verrassende wendingen"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "De weg door het boek",
+   "body": "Je begint bij deel 1. Hier leer je het hof kennen waar alles gebeurt.",
+   "current": 0,
+   "parts": [
+    {
+     "icon": "crown",
+     "title": "Aan het hof",
+     "range": "1-2",
+     "desc": "Koningin Vasthi verdwijnt en Esther wordt koningin."
+    },
+    {
+     "icon": "warning",
+     "title": "Hamans plan",
+     "range": "3-5",
+     "desc": "De Joden komen in groot gevaar."
+    },
+    {
+     "icon": "bed",
+     "title": "De omkering",
+     "range": "6-7",
+     "desc": "Na een slapeloze nacht keert alles."
+    },
+    {
+     "icon": "star",
+     "title": "Redding en Purim",
+     "range": "8-10",
+     "desc": "De Joden worden gered en vieren feest."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-esther_1_context",
+   "kind": "Meerkeuze",
+   "q": "Wat valt op aan het boek Esther?",
+   "options": [
+    "Het bestaat vooral uit liederen",
+    "Het woord God komt er niet in voor",
+    "Het speelt helemaal in Jeruzalem"
+   ],
+   "answer": 1,
+   "exp": "God wordt in Esther niet genoemd. Het verhaal speelt in het rijk van de Perzen.",
+   "passage": {
+    "chapter": 1,
+    "from": 1,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Esther 1",
+   "scenes": [
+    {
+     "title": "Een machtige koning",
+     "ref": "Esther 1:1-4",
+     "icon": "crown",
+     "place": "Susa",
+     "visual": "photo",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Koning Ahasveros regeert over een enorm rijk, van Indië tot Ethiopië. Hij woont in de burcht van de stad Susan."
+      },
+      {
+       "k": "text",
+       "text": "Hij geeft een groot feestmaal voor de leiders van zijn rijk. Maandenlang laat hij zien hoe rijk en groot hij is."
+      },
+      {
+       "k": "ask",
+       "q": "Wat wil de koning met dit lange feest laten zien?",
+       "options": [
+        "Zijn rijkdom en grootheid",
+        "Zijn zorg voor de armen",
+        "Zijn eerbied voor de wet"
+       ],
+       "answer": 0,
+       "reply": "Alles draait om zijn macht en pracht."
+      }
+     ]
+    },
+    {
+     "title": "Feest in de tuin",
+     "ref": "Esther 1:5-9",
+     "icon": "food",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Daarna is er een feest van een week voor alle mensen in de burcht, van klein tot groot. Er is veel wijn in gouden bekers."
+      },
+      {
+       "k": "text",
+       "text": "Niemand is verplicht te drinken. Koningin Vasthi geeft intussen een eigen feestmaal voor de vrouwen."
+      }
+     ]
+    },
+    {
+     "title": "Vasthi weigert",
+     "ref": "Esther 1:10-12",
+     "icon": "warning",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Op de zevende dag is de koning vrolijk van de wijn. Hij wil dat Vasthi komt, met haar koninklijke kroon."
+      },
+      {
+       "k": "text",
+       "text": "De volken en de leiders moeten zien hoe mooi zij is. Zeven dienaren krijgen de opdracht haar te halen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 12,
+        "to": 12
+       }
+      },
+      {
+       "k": "text",
+       "text": "Waarom zij weigert, vertelt het verhaal niet. De koning wordt heel boos."
+      }
+     ]
+    },
+    {
+     "title": "Een wet voor het hele rijk",
+     "ref": "Esther 1:13-22",
+     "icon": "scroll",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De koning vraagt zijn wijze raadgevers wat de wet zegt. Memuchan antwoordt. Hij is bang dat alle vrouwen nu hun man niet meer zullen respecteren."
+      },
+      {
+       "k": "text",
+       "text": "Zijn advies: Vasthi mag nooit meer bij de koning komen en een betere vrouw krijgt haar plaats. Dat moet in de wet staan, zodat niemand het kan veranderen."
+      },
+      {
+       "k": "ask",
+       "q": "Waar is Memuchan vooral bang voor?",
+       "options": [
+        "Dat het feest mislukt",
+        "Dat Vasthi de macht overneemt",
+        "Dat vrouwen hun man niet meer respecteren"
+       ],
+       "answer": 2,
+       "reply": "Een ruzie in het paleis wordt zo een zaak voor het hele rijk."
+      },
+      {
+       "k": "text",
+       "text": "De koning vindt het een goed plan. Hij stuurt brieven naar alle gebieden: elke man moet de baas zijn in zijn huis."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "Hoe groot is dit rijk?",
+   "focus": [
+    "Susa",
+    "Indië",
+    "Ethiopië"
+   ],
+   "notes": {
+    "Susa": "Hier staat de burcht waar de koning zijn feest geeft (1:2,5).",
+    "Indië": "Hier begint het rijk van Ahasveros aan de ene kant (1:1).",
+    "Ethiopië": "Tot hier reikt het rijk aan de andere kant (1:1)."
+   },
+   "tasks": [
+    {
+     "q": "In welke stad zit de koning op zijn troon?",
+     "place": "Susa",
+     "exp": "Zijn troon staat in de burcht van Susan (1:2)."
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-esther_1_volgorde",
+   "q": "Wat gebeurt er na elkaar?",
+   "items": [
+    "De koning geeft een lang feestmaal",
+    "Vasthi wordt geroepen en weigert",
+    "Memuchan geeft zijn advies",
+    "Brieven gaan het hele rijk door"
+   ],
+   "exp": "Eerst het feest, dan de weigering, daarna het advies en tot slot de brieven.",
+   "passage": {
+    "chapter": 1,
+    "from": 3,
+    "to": 22
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let tijdens het lezen op hoe vaak de koning zelf met een plan komt, en wanneer anderen hem vertellen wat hij moet doen.",
+   "passages": [
+    {
+     "chapter": 1,
+     "from": 10,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-esther_1_begrip",
+   "kind": "Meerkeuze",
+   "q": "Waarom wil de koning dat Vasthi komt?",
+   "options": [
+    "Om samen met haar een wet te maken",
+    "Om te laten zien hoe mooi zij is",
+    "Om haar voor de vrouwen te laten spreken"
+   ],
+   "answer": 1,
+   "exp": "Hij wil haar schoonheid aan de volken en de leiders tonen (1:11).",
+   "passage": {
+    "chapter": 1,
+    "from": 11,
+    "to": 11
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-esther_1_waar",
+   "kind": "Waar of onwaar",
+   "q": "Het verhaal legt uit waarom Vasthi niet wil komen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Er staat alleen dat zij weigert. De reden horen we niet.",
+   "passage": {
+    "chapter": 1,
+    "from": 12,
+    "to": 12
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-esther_1_koppel",
+   "pairs": [
+    [
+     "Ahasveros",
+     "geeft een feest om zijn rijkdom te tonen"
+    ],
+    [
+     "Vasthi",
+     "weigert voor de koning te verschijnen"
+    ],
+    [
+     "Memuchan",
+     "raadt een nieuwe wet aan"
+    ]
+   ],
+   "exp": "De koning viert feest, de koningin zegt nee en de raadgever komt met een plan.",
+   "passage": {
+    "chapter": 1,
+    "from": 3,
+    "to": 21
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-esther_1_denk",
+   "kind": "Denkvraag",
+   "q": "Wat laat dit hoofdstuk zien over de koning?",
+   "options": [
+    "Hij is machtig, maar laat zich sterk leiden door raad en boosheid",
+    "Hij neemt rustig de tijd en beslist alles helemaal alleen",
+    "Hij vindt macht en pracht niet belangrijk"
+   ],
+   "answer": 0,
+   "exp": "Hij pronkt met zijn macht, wordt heel boos en volgt daarna het advies van Memuchan (1:12, 21).",
+   "passage": {
+    "chapter": 1,
+    "from": 12,
+    "to": 21
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Grote macht, klein gezag",
+   "body": "Het hoofdstuk heeft iets spottends. De man die over zoveel gebieden regeert, krijgt zijn eigen vrouw niet aan zijn feest. Zijn wet moet dat rechtzetten. Zo ontstaat ook een lege plaats: die van de koningin."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "De koning beslist iets groots terwijl hij boos is. Wat helpt jou om niet te handelen in je eerste boosheid?"
+  }
+ ]
+}

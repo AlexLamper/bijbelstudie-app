@@ -1,0 +1,33 @@
+{"title":"Een lange lijst namen","chapter":2,"book":"Ezra","steps":[
+{"t":"info","stage":"Context","title":"Waarom zo'n lijst","body":"Dit hoofdstuk noemt wie er terugkomen. Zo'n lijst laat zien dat het volk niet verdwenen is: families hebben weer een plek en een taak.","facts":[
+{"icon":"people","label":"Familie","value":"Wie bij welke familie hoort, is belangrijk"},
+{"icon":"road","label":"Terugkeer","value":"De mensen gaan van Babel naar Jeruzalem en Juda"}]},
+{"t":"mc","stage":"Context","id":"boek-ezra_2_context","kind":"Meerkeuze","q":"Wat laat zo'n lijst met namen vooral zien?","options":["Dat het volk nog bestaat en ieder erbij hoort","Dat de koning nieuwe soldaten zoekt","Dat er in Babel niemand achterblijft"],"answer":0,"exp":"De lijst laat zien wie er bij het volk horen en teruggaan.","passage":{"chapter":2,"from":1,"to":2}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Ezra 2","scenes":[
+{"title":"Wie voorop gaan","ref":"Ezra 2:1-35","icon":"road","place":"Babylonië","visual":"map","mapPlaces":["Babylonië","Jeruzalem"],"beats":[
+{"k":"text","text":"Hun families zijn door Nebukadnezar naar Babel weggevoerd. Nu keren zij terug, ieder naar zijn eigen stad."},
+{"k":"text","text":"Zij reizen met leiders, onder wie Zerubbabel en Jesua."},
+{"k":"text","text":"Daarna volgt de telling, per familie en per plaats. Je leest bijvoorbeeld over mensen uit Bethlehem en Jericho."},
+{"k":"ask","q":"Waar gaan de mensen na de reis heen?","options":["Allemaal naar het paleis van de koning","Ieder naar zijn eigen stad","Weer terug naar Babel"],"answer":1,"reply":"Zij krijgen weer een thuis in het land."}]},
+{"title":"Dienaren van de tempel","ref":"Ezra 2:36-58","icon":"house","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"Ook priesters en Levieten staan op de lijst. Zij doen het werk in de dienst aan God."},
+{"k":"text","text":"Verder zijn er zangers, poortwachters en tempelhelpers. Zelfs de nakomelingen van knechten van Salomo worden genoemd."},
+{"k":"ask","q":"Waarom is het goed dat deze groepen meegaan?","options":["Zij zijn nodig voor de dienst in de tempel","Zij moeten het land voor de koning bewaken","Zij gaan in Jeruzalem handel drijven"],"answer":0,"reply":"Een tempel heeft mensen nodig die offeren, zingen, bewaken en helpen."}]},
+{"title":"Een pijnlijke twijfel","ref":"Ezra 2:59-63","icon":"question","place":null,"visual":"none","beats":[
+{"k":"text","text":"Sommige mensen kunnen niet aantonen dat hun familie bij Israël hoort."},
+{"k":"text","text":"Ook enkele priesterfamilies vinden hun naam niet in het register. Zij mogen voorlopig niet als priester meedoen en niet van het heiligste voedsel eten."},
+{"k":"text","text":"Dat blijft zo totdat er een priester is met de urim en de tummim. Daarmee vroeg men God om een beslissing."}]},
+{"title":"Aankomen en geven","ref":"Ezra 2:64-70","icon":"heart","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"Samen is het een grote groep, met knechten, zangers en lastdieren."},
+{"k":"text","text":"Als zij bij het huis van de HEER komen, geven sommige familiehoofden vrijwillig voor de herbouw, ieder naar wat hij kan."},
+{"k":"verse","passage":{"chapter":2,"from":68,"to":68}},
+{"k":"text","text":"Daarna gaan priesters, Levieten en het volk in hun steden wonen."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-ezra_2_volgorde","q":"Hoe is dit hoofdstuk opgebouwd?","items":["Leiders en families van het volk","Priesters en andere tempeldienaren","Mensen zonder bewijs van afkomst","Gaven voor de tempel en het wonen"],"exp":"De lijst gaat van het volk naar de dienaren en eindigt met de aankomst.","passage":{"chapter":2,"from":1,"to":70}},
+{"t":"read","stage":"Lezen","wise":"Je hoeft niet elke naam te onthouden. Let op de opschriften van de groepen en op het slot.","passages":[{"chapter":2,"from":1,"to":2},{"chapter":2,"from":59,"to":70}]},
+{"t":"mc","stage":"Begrip","id":"boek-ezra_2_register","kind":"Meerkeuze","q":"Wat gebeurt met priesters die niet in het register staan?","options":["Zij worden teruggestuurd naar Babel","Zij mogen voorlopig niet als priester dienen","Zij krijgen de leiding over de zangers"],"answer":1,"exp":"Zij moeten wachten tot er duidelijkheid komt (2:62-63).","passage":{"chapter":2,"from":62,"to":63}},
+{"t":"mc","stage":"Begrip","id":"boek-ezra_2_gaven","kind":"Waar of onwaar","q":"De familiehoofden worden gedwongen om voor de tempel te betalen.","options":["Waar","Onwaar"],"answer":1,"exp":"Zij geven vrijwillig, ieder naar wat hij kan (2:68-69).","passage":{"chapter":2,"from":68,"to":69}},
+{"t":"mc","stage":"Begrip","id":"boek-ezra_2_denk","kind":"Denkvraag","q":"Waarom zou afkomst voor deze teruggekeerden zo zwaar wegen?","options":["Na de ballingschap willen zij weten wie bij het volk en zijn dienst hoort","De grootste familie mag de nieuwe koning van Perzië kiezen","Alleen oude families mogen in een stad wonen"],"answer":0,"exp":"Zeker voor priesters moest duidelijk zijn wie mocht dienen (2:59-63).","passage":{"chapter":2,"from":59,"to":59}},
+{"t":"match","stage":"Begrip","id":"boek-ezra_2_koppel","pairs":[["Zerubbabel","een van de leiders"],["Familiehoofden","geven vrijwillig"],["Zangers","horen bij de tempeldienst"]],"exp":"Ieder heeft een eigen plaats in de terugkeer (2:2, 41, 68).","passage":{"chapter":2,"from":68,"to":70}},
+{"t":"info","stage":"Verdieping","title":"Urim en tummim","body":"Dit waren voorwerpen die bij de hogepriester hoorden. Hoe ze werkten, weten we niet precies. Men gebruikte ze om God te raadplegen.","passages":[{"book":"Numeri","chapter":27,"from":21,"to":21}]},
+{"t":"reflect","stage":"Verdieping","q":"Bij welke groep of familie voel jij dat je hoort? Wat maakt dat je erbij hoort?"}
+]}

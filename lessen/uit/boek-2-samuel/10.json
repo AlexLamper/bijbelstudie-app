@@ -1,0 +1,35 @@
+{"title":"Vriendschap wordt oorlog","chapter":10,"book":"2 Samuël","steps":[
+ {"t":"info","stage":"Context","title":"Een nieuwe koning bij de buren","body":"Ten oosten van Israël ligt het land van de Ammonieten. Hun koning sterft, en zijn zoon Hanun volgt hem op. David kende de vader als een man die goed voor hem was geweest.","facts":[{"icon":"crown","label":"Hanun","value":"De nieuwe koning van de Ammonieten"},{"icon":"people","label":"Joab","value":"De legeraanvoerder van David"},{"icon":"road","label":"Syriërs","value":"Een volk in het noorden dat soldaten verhuurt"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-samuel_10_context","kind":"Meerkeuze","q":"Wie is Hanun?","options":["De legeraanvoerder van David","De zoon die koning van Ammon wordt","Een profeet in Jeruzalem"],"answer":1,"exp":"Na de dood van zijn vader wordt Hanun koning van de Ammonieten (10:1).","passage":{"chapter":10,"from":1,"to":2}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Samuël 10","scenes":[
+  {"title":"Troost verkeerd begrepen","ref":"2 Samuël 10:1-5","icon":"hand","place":"Ammon","visual":"none","beats":[
+   {"k":"text","text":"David wil vriendelijk zijn voor Hanun, omdat diens vader dat ook voor hem was. Hij stuurt knechten om de nieuwe koning te troosten."},
+   {"k":"text","text":"De leiders van Ammon vertrouwen het niet. Ze zeggen tegen Hanun dat het spionnen zijn, die de stad komen bekijken om haar te veroveren."},
+   {"k":"text","text":"Hanun gelooft hen. Hij laat de baarden van de mannen half afscheren en hun kleren half afsnijden. Zo stuurt hij ze weg."},
+   {"k":"ask","q":"Waarom behandelt Hanun de knechten zo?","options":["Hij denkt dat ze komen spioneren","Ze hebben geen geschenk meegebracht","Ze beledigen zijn vader"],"answer":0,"reply":"Zijn raadgevers maken hem wantrouwig. Wat als troost bedoeld is, ziet hij als een gevaar."},
+   {"k":"text","text":"De mannen schamen zich diep. David zorgt voor hen: ze mogen in Jericho blijven tot hun baard weer is aangegroeid."}
+  ]},
+  {"title":"Twee fronten","ref":"2 Samuël 10:6-14","icon":"warning","place":"Ammon","visual":"none","beats":[
+   {"k":"text","text":"De Ammonieten merken dat David hen nu als vijand ziet. Ze huren duizenden soldaten in, onder andere bij de Syriërs."},
+   {"k":"text","text":"Joab ziet dat hij van voren en van achteren vijanden heeft. Hij verdeelt het leger: hij gaat zelf tegen de Syriërs, zijn broer Abisai tegen de Ammonieten."},
+   {"k":"text","text":"De broers spreken af elkaar te helpen als het nodig is. Joab roept op om sterk te zijn voor het volk en de steden van God."},
+   {"k":"verse","passage":{"chapter":10,"from":12,"to":12}},
+   {"k":"ask","q":"Aan wie laat Joab de uitkomst over?","options":["Aan de soldaten die hij uitkoos","Aan de HEER","Aan koning David"],"answer":1,"reply":"Joab doet wat hij kan, en laat de afloop aan God over."},
+   {"k":"text","text":"Dan valt Joab aan. De Syriërs vluchten. Als de Ammonieten dat zien, vluchten ze ook, hun stad in."}
+  ]},
+  {"title":"De Syriërs geven op","ref":"2 Samuël 10:15-19","icon":"crown","place":"Helam","visual":"map","beats":[
+   {"k":"text","text":"De Syriërs geven niet meteen op. Ze komen weer bij elkaar, en koning Hadadezer haalt hulp van over de rivier."},
+   {"k":"text","text":"Nu trekt David zelf met heel Israël over de Jordaan. Bij Helam wint hij, en de aanvoerder Sobach sterft."},
+   {"k":"text","text":"De koningen die bij Hadadezer hoorden, sluiten vrede met Israël. De Syriërs durven Ammon niet meer te helpen."}
+  ]}
+ ]},
+ {"t":"map","stage":"Verhaallijn","title":"Waar speelt dit?","focus":["Jericho","Helam"],"notes":{"Jericho":"Hier wachten de knechten tot hun baard weer is aangegroeid (10:5).","Helam":"Hier verslaat David het leger van de Syriërs (10:16-18)."},"tasks":[{"q":"Waar mochten de beschaamde mannen blijven?","place":"Jericho","exp":"David liet hen in Jericho wachten (10:5)."}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-2-samuel_10_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["David stuurt troosters naar Hanun","Hanun vernedert de knechten","Joab verslaat de vijand bij de stad","David wint bij Helam"],"exp":"Een goed bedoeld gebaar loopt uit op twee veldslagen (10:2-18).","passage":{"chapter":10,"from":1,"to":19}},
+ {"t":"read","stage":"Lezen","wise":"Kijk naar wie de ander wel of niet vertrouwt. Welke woorden van de raadgevers zetten alles in gang?","passages":[{"chapter":10,"from":1,"to":5},{"chapter":10,"from":9,"to":14}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_10_david","kind":"Meerkeuze","q":"Hoe gaat David om met zijn vernederde knechten?","options":["Hij stuurt ze meteen terug naar Ammon","Hij geeft hun de schuld","Hij laat ze wachten tot de schaamte voorbij is"],"answer":2,"exp":"Ze hoeven zo niet terug te komen. Ze blijven in Jericho tot hun baard weer is aangegroeid (10:5).","passage":{"chapter":10,"from":5,"to":5}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_10_oorlog","kind":"Denkvraag","q":"Wat maakt dat het conflict zo groot wordt?","options":["Wantrouwen: een goede bedoeling wordt als aanval gezien","Een ruzie over de grens bij de Jordaan","Een belofte die David niet nakomt"],"answer":0,"exp":"De leiders zien in de troosters spionnen. Hanun handelt daarnaar, en dan volgt de oorlog (10:3-6).","passage":{"chapter":10,"from":3,"to":6}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_10_broers","kind":"Waar of onwaar","q":"Joab en Abisai spreken af elkaar te helpen als een van hen het te zwaar krijgt.","options":["Waar","Onwaar"],"answer":0,"exp":"Dat is precies hun afspraak voor de strijd (10:11).","passage":{"chapter":10,"from":11,"to":11}},
+ {"t":"match","stage":"Begrip","id":"boek-2-samuel_10_koppel","pairs":[["Hanun","vertrouwt David niet"],["Abisai","staat tegenover de Ammonieten"],["Sobach","voert de Syriërs aan"]],"exp":"Zo liggen de rollen in dit hoofdstuk (10:4, 10:10 en 10:16).","passage":{"chapter":10,"from":1,"to":19}},
+ {"t":"info","stage":"Verdieping","title":"Waarom zijn die baarden zo erg?","body":"Voor een man in Israël hoorde een baard bij zijn waardigheid. Half geschoren en met afgesneden kleren was hij voor iedereen belachelijk. En wie de gezanten van een koning zo behandelt, beledigt de koning zelf."},
+ {"t":"reflect","stage":"Verdieping","q":"Heb je wel eens iets vriendelijk bedoelds gewantrouwd, of werd jouw goede bedoeling verkeerd begrepen? Wat gebeurde er toen?"}
+]}

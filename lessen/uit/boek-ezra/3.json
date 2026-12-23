@@ -1,0 +1,36 @@
+{"title":"Juichen en huilen tegelijk","chapter":3,"book":"Ezra","steps":[
+{"t":"info","stage":"Context","title":"Eerst het altaar","body":"De teruggekeerden wonen weer in hun steden. De tempel ligt nog in puin. Toch beginnen ze al met de dienst aan God.","facts":[
+{"icon":"house","label":"Altaar","value":"De plek waar offers aan God worden gebracht"},
+{"icon":"house","label":"Loofhuttenfeest","value":"Feest waarbij Israël denkt aan de reis door de woestijn"}]},
+{"t":"outline","stage":"Context","title":"Een nieuw deel","body":"Na de terugkeer gaat het nu over de tempel.","current":1,"parts":[
+{"icon":"road","title":"De terugkeer","range":"1-2","desc":"Het bevel van Kores en de lijst van wie teruggaan."},
+{"icon":"house","title":"De tempel","range":"3-6","desc":"Altaar, fundament, tegenstand en inwijding."},
+{"icon":"scroll","title":"Ezra komt","range":"7-8","desc":"Zijn opdracht van de koning en de reis."},
+{"icon":"pray","title":"De hervorming","range":"9-10","desc":"Gemengde huwelijken, gebed en maatregelen."}]},
+{"t":"mc","stage":"Context","id":"boek-ezra_3_context","kind":"Meerkeuze","q":"Waarvoor dient een altaar?","options":["Om er offers aan God op te brengen","Om er de boeken van de koning te bewaren","Om er de stad vanaf te bewaken"],"answer":0,"exp":"Op het altaar worden offers gebracht.","passage":{"chapter":3,"from":2,"to":2}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Ezra 3","scenes":[
+{"title":"Een altaar op de oude plek","ref":"Ezra 3:1-6","icon":"house","place":"Jeruzalem","visual":"photo","beats":[
+{"k":"text","text":"In de zevende maand komt het volk eensgezind in Jeruzalem bij elkaar."},
+{"k":"text","text":"Jesua, Zerubbabel en hun helpers bouwen het altaar, zoals in de wet van Mozes staat. Ze zijn bang voor de volken om hen heen."},
+{"k":"text","text":"Elke ochtend en avond brengen ze offers. Ook vieren ze het Loofhuttenfeest. Het fundament van de tempel is er dan nog niet."},
+{"k":"ask","q":"Wat doen ze ondanks hun angst?","options":["Ze wachten tot de buren vertrokken zijn","Ze bouwen het altaar en brengen offers","Ze gaan terug naar hun eigen steden"],"answer":1,"reply":"De angst houdt hen niet tegen. De dienst aan God krijgt voorrang."}]},
+{"title":"Hout van de Libanon","ref":"Ezra 3:7","icon":"road","place":"Libanon","visual":"map","mapPlaces":["Libanon","Joppe","Jeruzalem"],"beats":[
+{"k":"text","text":"Nu worden de vaklieden betaald. Zij moeten steen bewerken en bouwen."},
+{"k":"text","text":"Mensen uit Sidon en Tyrus krijgen eten, drinken en olie. Daarvoor brengen zij cederhout van de Libanon over zee naar Jafo. Kores heeft dat toegestaan."}]},
+{"title":"Het fundament","ref":"Ezra 3:8-11","icon":"crowd","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"In het tweede jaar na de aankomst begint het werk. Levieten houden toezicht."},
+{"k":"text","text":"Als het fundament wordt gelegd, blazen priesters op trompetten en spelen de zonen van Asaf op cimbalen. Men zingt om de beurt dat de HEER goed is en dat zijn trouw voor Israël altijd blijft."},
+{"k":"text","text":"Het hele volk juicht luid."},
+{"k":"ask","q":"Waarom loven zij de HEER?","options":["Omdat de koning op bezoek komt","Omdat Hij goed is en trouw blijft","Omdat de buren hen nu helpen"],"answer":1,"reply":"Ze zien het fundament en zingen over Gods blijvende trouw."}]},
+{"title":"Tranen bij de ouderen","ref":"Ezra 3:12-13","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"Veel ouderen hebben de eerste tempel nog gezien. Bij dit nieuwe fundament huilen zij luid, terwijl anderen juichen van blijdschap."},
+{"k":"verse","passage":{"chapter":3,"from":13,"to":13}}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-ezra_3_volgorde","q":"Wat komt na wat?","items":["Het altaar wordt gebouwd","Er wordt cederhout geregeld","Het fundament wordt gelegd","Gejuich en gehuil klinken door elkaar"],"exp":"Eerst de offers, dan de voorbereiding, dan het fundament.","passage":{"chapter":3,"from":1,"to":13}},
+{"t":"read","stage":"Lezen","wise":"Stel je het geluid voor. Wie juicht er, wie huilt er, en wat kun je van ver horen?","passages":[{"chapter":3,"from":10,"to":13}]},
+{"t":"mc","stage":"Begrip","id":"boek-ezra_3_huilen","kind":"Meerkeuze","q":"Wie huilen er bij het fundament?","options":["Ouderen die de eerste tempel hebben gezien","Vaklieden die hun loon niet krijgen","Kinderen die schrikken van de trompetten"],"answer":0,"exp":"Zij kennen de vorige tempel nog (3:12).","passage":{"chapter":3,"from":12,"to":12}},
+{"t":"mc","stage":"Begrip","id":"boek-ezra_3_eerst","kind":"Waar of onwaar","q":"De offers beginnen pas als de hele tempel klaar is.","options":["Waar","Onwaar"],"answer":1,"exp":"Ze offeren al voordat het fundament er ligt (3:6).","passage":{"chapter":3,"from":6,"to":6}},
+{"t":"mc","stage":"Begrip","id":"boek-ezra_3_denk","kind":"Denkvraag","q":"Wat zegt het dat ze met het altaar beginnen?","options":["Dat de dienst aan God niet kan wachten","Dat een tempel eigenlijk niet nodig is","Dat ze geen hout of steen willen gebruiken"],"answer":0,"exp":"Nog zonder tempel pakken ze de offers weer op (3:3-6).","passage":{"chapter":3,"from":3,"to":3}},
+{"t":"match","stage":"Begrip","id":"boek-ezra_3_koppel","pairs":[["Priesters","blazen op trompetten"],["Zonen van Asaf","spelen op cimbalen"],["Mensen uit Tyrus","helpen aan cederhout"]],"exp":"Ieder doet mee op zijn eigen manier (3:7, 10).","passage":{"chapter":3,"from":7,"to":10}},
+{"t":"info","stage":"Verdieping","title":"Haggai over dit huis","body":"De profeet Haggai spreekt later mensen aan die de vroegere tempel hebben gezien. Het nieuwe huis lijkt in hun ogen niets. God zegt dan: wees sterk en werk, want Ik ben met jullie.","passages":[{"book":"Haggaï","chapter":2,"from":3,"to":4}]},
+{"t":"reflect","stage":"Verdieping","q":"Herken je dat blijdschap en verdriet samen kunnen komen? Wanneer heb je dat meegemaakt of gezien?"}
+]}

@@ -1,0 +1,32 @@
+{"title":"Een gevaarlijke reis","chapter":8,"book":"Ezra","steps":[
+{"t":"info","stage":"Context","title":"Op weg met een schat","body":"Ezra vertrekt met veel mensen, kinderen en kostbaarheden. De weg van Babel naar Jeruzalem is lang en niet veilig.","facts":[
+{"icon":"pray","label":"Vasten","value":"Een tijd niet eten, om je op God te richten"},
+{"icon":"people","label":"Levieten","value":"Helpers die nodig zijn voor de dienst in de tempel"}]},
+{"t":"mc","stage":"Context","id":"boek-ezra_8_context","kind":"Meerkeuze","q":"Wat is vasten?","options":["Een tijd niet reizen","Een tijd niet spreken","Een tijd niet eten"],"answer":2,"exp":"In dit hoofdstuk vast de groep voor de reis.","passage":{"chapter":8,"from":21,"to":21}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Ezra 8","scenes":[
+{"title":"Er ontbreekt iemand","ref":"Ezra 8:1-20","icon":"search","place":"Ahava","visual":"none","beats":[
+{"k":"text","text":"Eerst volgt een lijst van familiehoofden die meegaan. Dan komt de groep samen bij de rivier Ahava."},
+{"k":"text","text":"Ezra kijkt rond en vindt geen Levieten. Hij stuurt mannen naar Iddo in Casiphia om helpers voor Gods huis te vragen."},
+{"k":"text","text":"Doordat God hen helpt, komen er Levieten en tempelhelpers, onder wie de verstandige Serebja."},
+{"k":"ask","q":"Wie mist Ezra in de groep?","options":["Soldaten","Levieten","Familiehoofden"],"answer":1,"reply":"Zonder Levieten is de dienst in de tempel niet compleet."}]},
+{"title":"Vasten bij de rivier","ref":"Ezra 8:21-23","icon":"pray","place":"Ahava","visual":"none","beats":[
+{"k":"text","text":"Ezra roept op tot vasten. Zo buigen zij zich voor God en vragen om een veilige weg voor zichzelf, hun kinderen en hun bezit."},
+{"k":"text","text":"Hij schaamt zich om de koning om soldaten te vragen. Hij had immers gezegd dat God goed is voor wie Hem zoeken."},
+{"k":"verse","passage":{"chapter":8,"from":23,"to":23}},
+{"k":"ask","q":"Waarom vraagt Ezra de koning niet om soldaten?","options":["Hij had gezegd dat God helpt wie Hem zoeken","De koning had geen soldaten meer","De weg was volkomen veilig"],"answer":0,"reply":"Hij wil laten zien dat zijn woorden gemeend zijn."}]},
+{"title":"Zorg voor de gaven","ref":"Ezra 8:24-30","icon":"scroll","place":null,"visual":"none","beats":[
+{"k":"text","text":"Ezra kiest twaalf leidende mannen en weegt het zilver, goud en de voorwerpen aan hen toe."},
+{"k":"text","text":"Zij en de spullen zijn heilig: ze horen bij de HEER. Ze moeten alles goed bewaken tot het in Jeruzalem opnieuw gewogen wordt."}]},
+{"title":"Veilig aangekomen","ref":"Ezra 8:31-36","icon":"road","place":"Jeruzalem","visual":"map","mapPlaces":["Ahava","Jeruzalem"],"beats":[
+{"k":"text","text":"Ze vertrekken. God beschermt hen tegen vijanden en hinderlagen."},
+{"k":"text","text":"In Jeruzalem wordt alles in de tempel nagewogen en opgeschreven. Daarna brengen de teruggekeerden offers."},
+{"k":"text","text":"De bevelen van de koning worden aan de bestuurders gegeven, en die steunen het volk en Gods huis."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-ezra_8_volgorde","q":"Wat doet de groep na elkaar?","items":["Levieten erbij zoeken","Vasten en bidden","Het zilver en goud toewegen","Reizen naar Jeruzalem"],"exp":"Eerst de groep compleet, dan bidden, dan vertrekken.","passage":{"chapter":8,"from":15,"to":31}},
+{"t":"read","stage":"Lezen","wise":"Hier vertelt Ezra zelf. Merk op hoe eerlijk hij is over waarom hij iets niet durft te vragen.","passages":[{"chapter":8,"from":21,"to":23},{"chapter":8,"from":31,"to":32}]},
+{"t":"mc","stage":"Begrip","id":"boek-ezra_8_gebed","kind":"Meerkeuze","q":"Waar bidt de groep om?","options":["Om een veilige weg","Om meer goud voor de tempel","Om een nieuwe koning"],"answer":0,"exp":"Ze vragen God om een rechte weg voor mensen en bezit (8:21).","passage":{"chapter":8,"from":21,"to":21}},
+{"t":"mc","stage":"Begrip","id":"boek-ezra_8_wegen","kind":"Denkvraag","q":"Waarom wordt alles bij vertrek en aankomst gewogen?","options":["Zo weten de vijanden wat ze kunnen krijgen","Zo is te controleren dat er niets verdwenen is","Zo betaalt iedere reiziger evenveel belasting"],"answer":1,"exp":"De gaven zijn van de HEER en worden zorgvuldig bewaard (8:29, 34).","passage":{"chapter":8,"from":29,"to":29}},
+{"t":"mc","stage":"Begrip","id":"boek-ezra_8_veilig","kind":"Waar of onwaar","q":"De groep reist onder bewaking van de ruiters van de koning.","options":["Waar","Onwaar"],"answer":1,"exp":"Ezra vroeg die niet. God beschermde hen (8:22, 31).","passage":{"chapter":8,"from":22,"to":22}},
+{"t":"match","stage":"Begrip","id":"boek-ezra_8_koppel","pairs":[["Rivier Ahava","plaats van het vasten"],["Casiphia","hier worden helpers gevraagd"],["Jeruzalem","hier wordt nagewogen"]],"exp":"Drie plekken op de reis (8:17, 21, 33).","passage":{"chapter":8,"from":17,"to":33}},
+{"t":"info","stage":"Verdieping","title":"Geen vaste regel","body":"Nehemia, die later reist, krijgt wel soldaten mee van de koning. De Bijbel maakt van Ezra's keuze geen regel voor iedereen. Ezra laat zien wat vertrouwen voor hem hier betekent.","passages":[{"book":"Nehemia","chapter":2,"from":9,"to":9}]},
+{"t":"reflect","stage":"Verdieping","q":"Voor welke onzekere weg zou jij om hulp willen vragen?"}
+]}

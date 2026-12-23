@@ -1,0 +1,31 @@
+{"title":"Weer aan de slag","chapter":5,"book":"Ezra","steps":[
+{"t":"info","stage":"Context","title":"Een stilgelegde bouw","body":"Het werk aan de tempel ligt stil. Dan klinken er stemmen van profeten. Een profeet is iemand die namens God spreekt.","facts":[
+{"icon":"people","label":"Profeten","value":"Haggai en Zacharia, die ook eigen bijbelboeken hebben"},
+{"icon":"crown","label":"Darius","value":"De koning van Perzië in deze tijd"}]},
+{"t":"mc","stage":"Context","id":"boek-ezra_5_context","kind":"Wie is het?","q":"Hoe noem je iemand die namens God tot mensen spreekt?","options":["Landvoogd","Profeet","Schatmeester"],"answer":1,"exp":"Haggai en Zacharia zijn zulke profeten.","passage":{"chapter":5,"from":1,"to":1}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Ezra 5","scenes":[
+{"title":"Profeten geven moed","ref":"Ezra 5:1-2","icon":"book","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"Haggai en Zacharia spreken in Gods naam tot de Joden in Juda en Jeruzalem."},
+{"k":"text","text":"Zerubbabel en Jesua staan op en beginnen weer te bouwen. De profeten steunen hen."}]},
+{"title":"Wie heeft dit toegestaan?","ref":"Ezra 5:3-5","icon":"question","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"Tattenai, de landvoogd van het gebied, komt met zijn mensen kijken. Hij vraagt wie toestemming gaf om te bouwen, en wil namen horen."},
+{"k":"text","text":"Maar God let op de leiders van de Joden. Zij hoeven niet te stoppen zolang de zaak bij koning Darius ligt."},
+{"k":"ask","q":"Waarom kan het werk doorgaan?","options":["God houdt zijn oog op de leiders","De landvoogd helpt zelf met bouwen","De Joden bouwen alleen in het geheim"],"answer":0,"reply":"Er komt een onderzoek, maar God zorgt dat het werk niet stilvalt."}]},
+{"title":"Het antwoord van de bouwers","ref":"Ezra 5:6-12","icon":"scroll","place":"Babel","visual":"none","beats":[
+{"k":"text","text":"Tattenai schrijft Darius dat het werk snel en goed vordert. Hij stuurt ook het antwoord van de Joden mee."},
+{"k":"text","text":"Zij zeggen: wij dienen de God van hemel en aarde. Wij herbouwen het huis dat een grote koning van Israël lang geleden bouwde."},
+{"k":"text","text":"Onze voorouders maakten God boos. Daarom gaf Hij hen in de macht van Nebukadnezar, die het huis verwoestte en het volk wegvoerde."},
+{"k":"ask","q":"Hoe verklaren de Joden de verwoesting?","options":["Babel had een sterkere god","Hun voorouders hadden God boos gemaakt","De tempel was slecht gebouwd"],"answer":1,"reply":"Ze geven eerlijk toe dat de schuld bij hun eigen volk ligt."}]},
+{"title":"Zoek het maar na","ref":"Ezra 5:13-17","icon":"search","place":"Babylonië","visual":"none","beats":[
+{"k":"text","text":"De Joden vertellen verder: koning Kores gaf bevel om het huis te herbouwen en gaf de tempelvoorwerpen terug aan Sesbazar."},
+{"k":"text","text":"Sesbazar legde het fundament. Sindsdien is er gebouwd, maar het is nog niet af."},
+{"k":"text","text":"Tattenai vraagt de koning om in Babel te laten zoeken of Kores dit echt heeft bevolen."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-ezra_5_volgorde","q":"Wat gebeurt na elkaar?","items":["De profeten spreken","Het bouwen begint opnieuw","De landvoogd stelt vragen","Er gaat een brief naar Darius"],"exp":"Eerst het woord van de profeten, dan het werk en de controle.","passage":{"chapter":5,"from":1,"to":7}},
+{"t":"read","stage":"Lezen","wise":"Let op hoe de bouwers zichzelf noemen als ze ondervraagd worden.","passages":[{"chapter":5,"from":11,"to":16}]},
+{"t":"mc","stage":"Begrip","id":"boek-ezra_5_start","kind":"Meerkeuze","q":"Wat zet het bouwen weer in gang?","options":["Een geschenk van de landvoogd","Het spreken van Haggai en Zacharia","Een leger uit Babel dat hen beschermt"],"answer":1,"exp":"Na de woorden van de profeten beginnen de leiders weer (5:1-2).","passage":{"chapter":5,"from":1,"to":2}},
+{"t":"mc","stage":"Begrip","id":"boek-ezra_5_zoek","kind":"Meerkeuze","q":"Wat vraagt Tattenai aan de koning?","options":["Of hij de tempel mag afbreken","Of nagezocht kan worden wat Kores beval","Of de Joden terug moeten naar Babel"],"answer":1,"exp":"Hij wil weten of het verhaal klopt (5:17).","passage":{"chapter":5,"from":17,"to":17}},
+{"t":"mc","stage":"Begrip","id":"boek-ezra_5_denk","kind":"Denkvraag","q":"Waarom is het antwoord van de Joden sterk?","options":["Ze zeggen eerlijk wie ze dienen en op welk bevel ze bouwen","Ze dreigen de landvoogd met hun profeten","Ze ontkennen dat er iets gebouwd wordt"],"answer":0,"exp":"Ze noemen hun God en het bevel van Kores (5:11-13).","passage":{"chapter":5,"from":11,"to":13}},
+{"t":"match","stage":"Begrip","id":"boek-ezra_5_koppel","pairs":[["Haggai","een profeet"],["Tattenai","onderzoekt de bouw"],["Sesbazar","legde het fundament"]],"exp":"Drie mensen uit dit hoofdstuk (5:1, 3, 16).","passage":{"chapter":5,"from":1,"to":16}},
+{"t":"info","stage":"Verdieping","title":"Wat Haggai zei","body":"In het boek Haggai lees je hoe de profeet het volk aanspreekt: zij wonen in mooie huizen, terwijl Gods huis in puin ligt. Hij roept hen op hout te halen en te bouwen.","passages":[{"book":"Haggaï","chapter":1,"from":4,"to":4},{"book":"Haggaï","chapter":1,"from":8,"to":8}]},
+{"t":"reflect","stage":"Verdieping","q":"Iemands woorden kunnen je weer in beweging brengen. Wie heeft dat bij jou gedaan?"}
+]}

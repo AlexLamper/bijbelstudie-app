@@ -1,0 +1,29 @@
+{"title":"Een plaats aan de tafel","chapter":9,"book":"2 Samuël","steps":[
+ {"t":"info","stage":"Context","title":"Een oude belofte","body":"Jonathan, de zoon van Saul, was Davids beste vriend. David had hem beloofd goed te zijn voor zijn familie. Jonathan is nu al lang dood.","facts":[
+  {"icon":"family","label":"Mefiboseth","value":"Zoon van Jonathan, verlamd aan beide voeten"},
+  {"icon":"people","label":"Ziba","value":"Een knecht van de familie van Saul"},
+  {"icon":"warning","label":"Gevaar","value":"Een nieuwe koning zag de oude koningsfamilie vaak als bedreiging"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-samuel_9_context","kind":"Wie is het?","q":"Wie was Davids vriend aan wie hij trouw beloofde?","options":["Jonathan","Ziba","Machir"],"answer":0,"exp":"David en Jonathan sloten een verbond. Daarin vroeg Jonathan om trouw voor zijn familie.","passage":{"chapter":9,"from":1,"to":1}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Samuël 9","scenes":[
+  {"title":"David zoekt","ref":"2 Samuël 9:1-5","icon":"search","place":"Lo-debar","visual":"none","beats":[
+   {"k":"text","text":"David vraagt of er nog iemand over is van Sauls familie. Hij wil hem goed doen, om Jonathan."},
+   {"k":"text","text":"Ziba weet van een zoon van Jonathan die niet goed kan lopen. Hij woont in Lo-debar, in het huis van een man die Machir heet."},
+   {"k":"text","text":"David laat hem ophalen."},
+   {"k":"ask","q":"Waarom zoekt David iemand uit de familie van Saul?","options":["Om de laatste tegenstander uit te schakelen","Om goed te doen ter wille van Jonathan","Om een nieuwe legerleider te vinden"],"answer":1,"reply":"David zoekt zelf, zonder dat iemand erom vraagt."}]},
+  {"title":"Wees niet bang","ref":"2 Samuël 9:6-8","icon":"heart","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Mefiboseth komt bij David en buigt diep. David noemt zijn naam en zegt dat hij niet bang hoeft te zijn."},
+   {"k":"verse","passage":{"chapter":9,"from":7,"to":7}},
+   {"k":"text","text":"Mefiboseth begrijpt het niet. Hij noemt zichzelf een dode hond: iemand die niets waard is."},
+   {"k":"ask","q":"Hoe kijkt Mefiboseth naar zichzelf?","options":["Als de rechtmatige nieuwe koning","Als een oude vriend van David","Als iemand die niets waard is"],"answer":2,"reply":"Juist daarom is wat hij krijgt zo verrassend."}]},
+  {"title":"Aan tafel bij de koning","ref":"2 Samuël 9:9-13","icon":"food","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"David geeft alles wat van Saul was aan Mefiboseth. Ziba en zijn zonen en knechten moeten het land voor hem bewerken."},
+   {"k":"text","text":"Ziba zegt dat hij het zal doen."},
+   {"k":"text","text":"Mefiboseth woont in Jeruzalem. Hij eet altijd aan de tafel van de koning, als een van zijn zonen. Zijn voeten blijven verlamd, maar zijn plaats is vast."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-2-samuel_9_volgorde","q":"Zet het verhaal van Mefiboseth op volgorde.","items":["David vraagt naar de familie van Saul","Ziba vertelt over een zoon van Jonathan","Mefiboseth buigt voor David","Hij eet aan de tafel van de koning"],"exp":"David neemt zelf het initiatief en eindigt met een blijvende plaats voor Mefiboseth.","passage":{"chapter":9,"from":1,"to":13}},
+ {"t":"read","stage":"Lezen","wise":"Kijk hoe vaak de tafel van de koning genoemd wordt. Waarom zou de schrijver dat herhalen?","passages":[{"chapter":9,"from":6,"to":13}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_9_q1","kind":"Meerkeuze","q":"Wat krijgt Mefiboseth van David?","options":["Het land van Saul en een plaats aan tafel","Het bevel over het leger van de koning","Een huis in Lo-debar, ver van het hof"],"answer":0,"exp":"Hij krijgt de akkers van zijn familie terug en eet voortaan bij de koning.","passage":{"chapter":9,"from":7,"to":7}},
+ {"t":"match","stage":"Begrip","id":"boek-2-samuel_9_koppel","pairs":[["Ziba","Moet het land gaan bewerken"],["Machir","Had Mefiboseth bij zich in huis"],["Micha","De jonge zoon van Mefiboseth"]],"exp":"Rondom Mefiboseth staan mensen die voor hem zorgden, voor hem werken en na hem komen.","passage":{"chapter":9,"from":4,"to":12}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_9_q2","kind":"Waar of onwaar","q":"Mefiboseth moet eerst iets voor David doen om goed behandeld te worden.","options":["Waar","Onwaar"],"answer":1,"exp":"David doet hem goed om Jonathan, niet om iets wat Mefiboseth zelf presteert.","passage":{"chapter":9,"from":7,"to":7}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_9_q3","kind":"Denkvraag","q":"Wat maakt Davids daad bijzonder?","options":["Hij beloont een sterke soldaat die hem in de strijd heeft geholpen","Hij helpt iemand die niets terug kan geven, uit de oude koningsfamilie","Hij ruilt land met Ziba om zelf rijker te worden"],"answer":1,"exp":"Mefiboseth is kwetsbaar en komt uit Sauls familie. Toch zoekt David hem op.","passage":{"chapter":9,"from":1,"to":8}},
+ {"t":"info","stage":"Verdieping","title":"Trouw aan een vriend","body":"Lang geleden vroeg Jonathan of David zijn familie niet in de steek wilde laten. David zwoer dat met hem. In dit hoofdstuk komt hij die belofte na.","passages":[{"book":"1 Samuël","chapter":20,"from":15,"to":15},{"book":"1 Samuël","chapter":20,"from":42,"to":42}]},
+ {"t":"reflect","stage":"Verdieping","q":"Mefiboseth krijgt iets wat hij niet verdiend heeft. Vind jij het makkelijk om zoiets aan te nemen?"}]}

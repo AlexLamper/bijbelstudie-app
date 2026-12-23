@@ -1,0 +1,281 @@
+{
+ "title": "Esther noemt de vijand",
+ "chapter": 7,
+ "book": "Esther",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "De tweede maaltijd",
+   "body": "Haman heeft Mordechai moeten eren. Nu zit hij met de koning aan de tafel van Esther. Zij heeft beloofd haar wens te noemen.",
+   "facts": [
+    {
+     "icon": "food",
+     "label": "Aan tafel",
+     "value": "De koning, Haman en Esther"
+    },
+    {
+     "icon": "question",
+     "label": "Nog geheim",
+     "value": "Dat Esther bij de Joden hoort"
+    },
+    {
+     "icon": "warning",
+     "label": "Het bevel",
+     "value": "Haar volk mag gedood worden"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-esther_7_context",
+   "kind": "Meerkeuze",
+   "q": "Wat weet de koning nog niet over Esther?",
+   "options": [
+    "Dat zij een maaltijd kan bereiden",
+    "Bij welk volk zij hoort",
+    "Dat zij zijn koningin is"
+   ],
+   "answer": 1,
+   "exp": "Esther heeft haar afkomst al die tijd niet verteld.",
+   "passage": {
+    "chapter": 7,
+    "from": 3,
+    "to": 4
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Esther 7",
+   "scenes": [
+    {
+     "title": "Esther spreekt",
+     "ref": "Esther 7:1-4",
+     "icon": "heart",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Voor de tweede keer vraagt de koning aan tafel wat Esther wil. Weer biedt hij haar tot de helft van zijn rijk."
+      },
+      {
+       "k": "text",
+       "text": "Nu vraagt ze om haar eigen leven en om dat van haar volk. Want zij en haar volk zijn verkocht om gedood te worden."
+      },
+      {
+       "k": "text",
+       "text": "Als ze alleen als slaven waren verkocht, had ze gezwegen, zegt ze."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom vraagt Esther om haar eigen leven?",
+       "options": [
+        "Zij hoort bij het volk dat gedood mag worden",
+        "Zij is ziek geworden door het vasten",
+        "Zij kwam eerder ongevraagd bij de koning"
+       ],
+       "answer": 0,
+       "reply": "Daarmee vertelt ze de koning aan welke kant ze staat."
+      }
+     ]
+    },
+    {
+     "title": "De naam valt",
+     "ref": "Esther 7:5-7",
+     "icon": "warning",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De koning wil weten wie zoiets durft te doen en waar die man is."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 7,
+        "from": 6,
+        "to": 6
+       }
+      },
+      {
+       "k": "text",
+       "text": "De koning staat boos op en gaat de tuin van het paleis in. Haman blijft achter. Hij smeekt Esther om zijn leven, want hij ziet dat de koning iets ergs met hem van plan is."
+      }
+     ]
+    },
+    {
+     "title": "Een misverstand",
+     "ref": "Esther 7:8",
+     "icon": "question",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Als de koning terugkomt, ligt Haman neergevallen op de rustbank van Esther."
+      },
+      {
+       "k": "text",
+       "text": "De koning denkt dat Haman de koningin geweld wil aandoen, nog wel in zijn eigen huis. Meteen wordt het gezicht van Haman bedekt."
+      },
+      {
+       "k": "ask",
+       "q": "Wat denkt de koning als hij Haman zo ziet?",
+       "options": [
+        "Dat Haman ziek is geworden",
+        "Dat Haman de koningin aanvalt",
+        "Dat Haman de koning wil eren"
+       ],
+       "answer": 1,
+       "reply": "Haman smeekt om genade, maar het maakt zijn zaak alleen erger."
+      }
+     ]
+    },
+    {
+     "title": "De galg",
+     "ref": "Esther 7:9-10",
+     "icon": "scroll",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een dienaar, Charbona, vertelt dat bij Hamans huis een hoge galg staat. Haman had die gemaakt voor Mordechai, die de koning had geholpen."
+      },
+      {
+       "k": "text",
+       "text": "De koning beveelt Haman daaraan te hangen. Zo gebeurt het, en de woede van de koning wordt rustig."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-esther_7_volgorde",
+   "q": "Wat gebeurt er aan en na de tafel?",
+   "items": [
+    "Esther vraagt om haar leven",
+    "Esther wijst Haman aan",
+    "De koning gaat de tuin in",
+    "Charbona wijst op de galg"
+   ],
+   "exp": "Eerst de vraag, dan de naam, daarna de woede van de koning en tot slot de galg.",
+   "passage": {
+    "chapter": 7,
+    "from": 3,
+    "to": 9
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Hoor hoe voorzichtig Esther haar zin begint en hoe kort en scherp ze daarna de naam noemt.",
+   "passages": [
+    {
+     "chapter": 7,
+     "from": 2,
+     "to": 7
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-esther_7_begrip",
+   "kind": "Meerkeuze",
+   "q": "Hoe noemt Esther Haman?",
+   "options": [
+    "Een trouwe raadgever",
+    "Een vijand en onderdrukker",
+    "Een man die zich vergist"
+   ],
+   "answer": 1,
+   "exp": "Zij zegt openlijk dat hij de vijand is (7:6).",
+   "passage": {
+    "chapter": 7,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-esther_7_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom is wat Esther doet zo moedig?",
+   "options": [
+    "Ze gaat in haar eentje de stad uit",
+    "Ze beschuldigt de machtige Haman recht in zijn gezicht",
+    "Ze weigert nog met de koning te eten"
+   ],
+   "answer": 1,
+   "exp": "Haman zit zelf aan tafel als zij hem de vijand noemt (7:6).",
+   "passage": {
+    "chapter": 7,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-esther_7_koppel",
+   "pairs": [
+    [
+     "Esther",
+     "noemt Haman de vijand"
+    ],
+    [
+     "De koning",
+     "loopt boos de tuin in"
+    ],
+    [
+     "Charbona",
+     "vertelt over de galg"
+    ]
+   ],
+   "exp": "Ieder heeft een eigen rol in de val van Haman.",
+   "passage": {
+    "chapter": 7,
+    "from": 6,
+    "to": 9
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-esther_7_galg",
+   "kind": "Meerkeuze",
+   "q": "Wat is er zo omgekeerd aan het einde?",
+   "options": [
+    "Haman sterft aan de galg die hij voor een ander maakte",
+    "Mordechai moet nu voor Haman buigen",
+    "Esther verliest haar kroon aan Zeres"
+   ],
+   "answer": 0,
+   "exp": "De galg was voor Mordechai bedoeld, maar Haman komt er zelf aan (7:10).",
+   "passage": {
+    "chapter": 7,
+    "from": 10,
+    "to": 10
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Klaar, maar niet veilig",
+   "body": "Haman is dood, maar het gevaar is nog niet weg. Zijn bevel is met de ring van de koning verzegeld en de brieven zijn al verstuurd. Het verhaal heeft dus nog een probleem op te lossen."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Esther spreekt op voor mensen die zelf niet aan tafel zitten. Voor wie zou jij je stem kunnen gebruiken?"
+  }
+ ]
+}

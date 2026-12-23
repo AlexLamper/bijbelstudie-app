@@ -1,0 +1,36 @@
+{"title":"Ezra's gebed","chapter":9,"book":"Ezra","steps":[
+{"t":"info","stage":"Context","title":"Een klein volk","body":"De teruggekeerden zijn met weinig. De wet waarschuwde tegen huwelijken met volken die andere goden dienen, omdat die het volk bij God weg konden trekken.","facts":[
+{"icon":"book","label":"De zorg","value":"Trouw blijven aan de HEER, niet opgaan in andere godsdiensten"},
+{"icon":"warning","label":"Gevoelig","value":"Deze hoofdstukken raken gezinnen en zijn moeilijk"}]},
+{"t":"outline","stage":"Context","title":"Het laatste deel","body":"Na de reis komt een crisis onder het volk.","current":3,"parts":[
+{"icon":"road","title":"De terugkeer","range":"1-2","desc":"Het bevel van Kores en de lijst van wie teruggaan."},
+{"icon":"house","title":"De tempel","range":"3-6","desc":"Altaar, fundament, tegenstand en inwijding."},
+{"icon":"scroll","title":"Ezra komt","range":"7-8","desc":"Zijn opdracht van de koning en de reis."},
+{"icon":"pray","title":"De hervorming","range":"9-10","desc":"Gemengde huwelijken, gebed en maatregelen."}]},
+{"t":"mc","stage":"Context","id":"boek-ezra_9_context","kind":"Meerkeuze","q":"Waarom waarschuwde de wet tegen zulke huwelijken?","options":["Ze kostten te veel geld","Ze konden het volk naar andere goden trekken","Ze mochten alleen in Babel gesloten worden"],"answer":1,"exp":"Het gaat om trouw aan God, zoals de inleiding vertelt.","passage":{"chapter":9,"from":1,"to":2}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Ezra 9","scenes":[
+{"title":"Slecht nieuws","ref":"Ezra 9:1-2","icon":"warning","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"Leiders komen bij Ezra. Het volk, ook priesters en Levieten, doet mee met de kwalijke gewoonten van de volken rondom."},
+{"k":"text","text":"Zij hebben vrouwen uit die volken genomen, voor zichzelf en hun zonen. De leiders zelf gingen voorop."}]},
+{"title":"Ezra is verslagen","ref":"Ezra 9:3-5","icon":"heart","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"Ezra scheurt zijn kleren en trekt haren uit. Zo toonde men diep verdriet. Verbijsterd blijft hij zitten."},
+{"k":"text","text":"Mensen die ontzag hebben voor Gods woorden komen bij hem. Bij het avondoffer knielt hij en strekt zijn handen uit naar de HEER."},
+{"k":"ask","q":"Hoe reageert Ezra op het nieuws?","options":["Hij straft meteen de leiders","Hij rouwt en gaat bidden","Hij reist terug naar de koning"],"answer":1,"reply":"Voor hij iets regelt, gaat hij naar God."}]},
+{"title":"Onze schuld","ref":"Ezra 9:6-9","icon":"pray","place":null,"visual":"none","beats":[
+{"k":"text","text":"Ezra zegt dat hij zich schaamt. Hij spreekt over 'wij', alsof de schuld ook van hem is. Al van vroeger uit is de schuld groot."},
+{"k":"text","text":"Daarom kwam het volk in vreemde macht. Toch gaf God nu even genade: er is een groep overgebleven."},
+{"k":"text","text":"Zij zijn nog dienaren van vreemde koningen, maar God heeft hen niet verlaten. Ze mochten zijn huis herbouwen."},
+{"k":"ask","q":"Wat heeft God volgens Ezra niet gedaan?","options":["Zijn volk verlaten","Een huis laten herbouwen","Een groep laten overblijven"],"answer":0,"reply":"Ondanks alles bleef God hen trouw."}]},
+{"title":"Niets te verdedigen","ref":"Ezra 9:10-15","icon":"question","place":null,"visual":"none","beats":[
+{"k":"text","text":"Wat kunnen ze nu nog zeggen? Ze hebben Gods geboden verlaten, die Hij door de profeten gaf."},
+{"k":"text","text":"Na alles wat God gespaard heeft, zou het vreselijk zijn om weer ongehoorzaam te worden."},
+{"k":"verse","passage":{"chapter":9,"from":15,"to":15}}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-ezra_9_volgorde","q":"Hoe verloopt Ezra's gebed?","items":["Hij belijdt schaamte en schuld","Hij denkt aan het verleden","Hij noemt Gods genade van nu","Hij erkent dat God rechtvaardig is"],"exp":"Van schuld naar genade en weer naar het erkennen van Gods recht.","passage":{"chapter":9,"from":6,"to":15}},
+{"t":"read","stage":"Lezen","wise":"Tel niet, maar luister: waar staat 'wij' en wat zegt Ezra daar over God?","passages":[{"chapter":9,"from":6,"to":9},{"chapter":9,"from":13,"to":15}]},
+{"t":"mc","stage":"Begrip","id":"boek-ezra_9_wij","kind":"Meerkeuze","q":"Wat valt op aan Ezra's gebed?","options":["Hij legt uit dat hij zelf goed is","Hij vraagt God de anderen weg te doen","Hij rekent zichzelf bij de schuldigen"],"answer":2,"exp":"Hij zegt steeds 'wij' en 'onze schuld' (9:6-7).","passage":{"chapter":9,"from":6,"to":7}},
+{"t":"mc","stage":"Begrip","id":"boek-ezra_9_leiders","kind":"Waar of onwaar","q":"De leiders van het volk hebben zich er helemaal buiten gehouden.","options":["Waar","Onwaar"],"answer":1,"exp":"Zij gingen juist voorop (9:2).","passage":{"chapter":9,"from":2,"to":2}},
+{"t":"mc","stage":"Begrip","id":"boek-ezra_9_denk","kind":"Denkvraag","q":"Waarom maakt Gods genade de fout voor Ezra extra zwaar?","options":["God had hen net gespaard en een nieuw begin gegeven","Door de genade gelden de geboden niet meer","God had beloofd dat niemand fouten zou maken"],"answer":0,"exp":"Na zoveel goedheid weer weggaan, is ernstig (9:13-14).","passage":{"chapter":9,"from":13,"to":14}},
+{"t":"match","stage":"Begrip","id":"boek-ezra_9_koppel","pairs":[["Gescheurde kleren","teken van verdriet"],["Uitgestrekte handen","houding van gebed"],["Overblijfsel","de groep die gespaard is"]],"exp":"Wat je ziet en hoort bij Ezra (9:3, 5, 8).","passage":{"chapter":9,"from":3,"to":8}},
+{"t":"info","stage":"Verdieping","title":"En Ruth dan?","body":"Het boek Ruth vertelt over een vrouw uit Moab die voor Naomi's God kiest. Zij wordt de overgrootmoeder van David. Veel uitleggers zien: het ging niet om afkomst alleen. Christenen lezen Ezra 9-10 verschillend.","passages":[{"book":"Ruth","chapter":1,"from":16,"to":16},{"book":"Ruth","chapter":4,"from":17,"to":17}]},
+{"t":"reflect","stage":"Verdieping","q":"Ezra zegt 'wij', ook over fouten van anderen. Wat vind je daarvan?"}
+]}

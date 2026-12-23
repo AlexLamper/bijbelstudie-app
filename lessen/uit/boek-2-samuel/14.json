@@ -1,0 +1,32 @@
+{"title":"Absalom mag terug","chapter":14,"book":"2 Samuël","steps":[
+ {"t":"info","stage":"Context","title":"Een zoon ver van huis","body":"Absalom heeft zijn halfbroer Amnon laten doden en is naar Gesur gevlucht. David mist hem, maar haalt hem niet terug. Legeraanvoerder Joab merkt dat.","facts":[{"icon":"people","label":"Joab","value":"Wil dat de koning zijn zoon terughaalt"},{"icon":"house","label":"Tekoa","value":"Het dorp van een wijze vrouw die Joab laat komen"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-samuel_14_context","kind":"Meerkeuze","q":"Waarom is Absalom niet in Jeruzalem?","options":["Hij vecht tegen de Ammonieten","Hij is gevlucht na de dood van Amnon","Hij woont in Tekoa bij familie"],"answer":1,"exp":"Na de moord op Amnon vluchtte Absalom naar Gesur. Joab haalt hem daar later op (14:23).","passage":{"chapter":14,"from":23,"to":23}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Samuël 14","scenes":[
+  {"title":"Een verzonnen verhaal","ref":"2 Samuël 14:1-11","icon":"question","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Joab laat een wijze vrouw rouwkleren aantrekken en geeft haar de woorden die ze tegen de koning moet zeggen."},
+   {"k":"text","text":"Ze vertelt dat ze weduwe is. Haar ene zoon heeft de andere doodgeslagen. Nu wil de familie de overgebleven zoon ook doden."},
+   {"k":"text","text":"Dan heeft ze niemand meer die de naam van haar man kan voortzetten. David belooft dat haar zoon niets zal overkomen."},
+   {"k":"ask","q":"Wat belooft David aan de vrouw?","options":["Dat haar zoon beschermd wordt","Dat haar man eer krijgt","Dat de familie land krijgt"],"answer":0,"reply":"De koning zweert dat haar zoon geen haar gekrenkt zal worden."}
+  ]},
+  {"title":"Het masker af","ref":"2 Samuël 14:12-22","icon":"search","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Dan draait de vrouw het verhaal naar David zelf. Hij redt haar zoon, maar laat zijn eigen verstoten zoon niet terugkomen."},
+   {"k":"text","text":"Ze zegt dat we allemaal sterven, als water dat op de grond is uitgegoten. God zoekt een weg om een weggestoten mens niet verstoten te laten."},
+   {"k":"text","text":"David vermoedt dat Joab erachter zit, en de vrouw geeft het toe. Dan zegt David dat Joab Absalom mag gaan halen."},
+   {"k":"ask","q":"Wat wil de vrouw de koning laten inzien?","options":["Dat Joab een betere koning zou zijn","Dat hij zijn eigen zoon niet weg moet houden","Dat de familie van de vrouw gelijk heeft"],"answer":1,"reply":"Ze gebruikt zijn eigen uitspraak. Wat hij haar zoon gunt, kan hij zijn zoon moeilijk weigeren."}
+  ]},
+  {"title":"Terug, maar niet verzoend","ref":"2 Samuël 14:23-33","icon":"house","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Absalom komt terug, maar David wil hem niet zien. Zo woont hij twee jaar in Jeruzalem zonder zijn vader te ontmoeten."},
+   {"k":"text","text":"Ondertussen hoor je dat Absalom heel knap is, met opvallend dik haar. Niemand in Israël wordt zo geprezen om zijn uiterlijk."},
+   {"k":"text","text":"Absalom wil dat Joab hem bij de koning brengt, maar Joab komt niet. Dan laat Absalom een akker van Joab in brand steken."},
+   {"k":"text","text":"Nu komt Joab wel en gaat naar de koning. Absalom buigt voor zijn vader, en David kust hem."}
+  ]}
+ ]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-2-samuel_14_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["De vrouw komt in rouwkleren bij David","Joab haalt Absalom uit Gesur","Absalom laat een akker branden","David kust zijn zoon"],"exp":"De weg terug gaat in stappen en duurt jaren (14:2-33).","passage":{"chapter":14,"from":1,"to":33}},
+ {"t":"read","stage":"Lezen","wise":"Kijk hoe de vrouw stap voor stap van haar eigen verhaal naar dat van de koning gaat.","passages":[{"chapter":14,"from":4,"to":17}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_14_joab","kind":"Meerkeuze","q":"Wie zit er achter het verhaal van de vrouw?","options":["Absalom","Nathan","Joab"],"answer":2,"exp":"De vrouw geeft toe dat Joab haar de woorden heeft gegeven (14:19).","passage":{"chapter":14,"from":19,"to":20}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_14_half","kind":"Denkvraag","q":"Waarom is de terugkeer van Absalom eerst maar half?","options":["Hij mag in de stad wonen, maar zijn vader niet zien","Hij mag zijn vader zien, maar niet in de stad wonen","Hij komt terug, maar gaat meteen weer naar Gesur"],"answer":0,"exp":"David stuurt hem naar zijn eigen huis en wil hem niet ontvangen (14:24 en 14:28).","passage":{"chapter":14,"from":24,"to":24}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_14_akker","kind":"Waar of onwaar","q":"Joab komt meteen de eerste keer als Absalom hem roept.","options":["Waar","Onwaar"],"answer":1,"exp":"Joab weigert twee keer. Pas na de brand op zijn akker komt hij (14:29-31).","passage":{"chapter":14,"from":29,"to":31}},
+ {"t":"match","stage":"Begrip","id":"boek-2-samuel_14_koppel","pairs":[["De vrouw uit Tekoa","speelt een weduwe in rouw"],["Joab","bedenkt wat er gezegd moet worden"],["Absalom","wil eindelijk zijn vader zien"]],"exp":"Ieder speelt een eigen rol in de weg terug (14:2-3 en 14:32).","passage":{"chapter":14,"from":1,"to":33}},
+ {"t":"info","stage":"Verdieping","title":"Vergeving die niet uitgesproken wordt","body":"Het hoofdstuk eindigt met een kus. Er staat niet dat vader en zoon over de moord of over Tamar praten. Wat er daarna gebeurt, laat zien dat er onder de oppervlakte veel niet is opgelost."},
+ {"t":"reflect","stage":"Verdieping","q":"Het goedmaken tussen David en Absalom gaat met omwegen. Wat helpt jou om na een breuk weer echt met iemand te praten?"}
+]}

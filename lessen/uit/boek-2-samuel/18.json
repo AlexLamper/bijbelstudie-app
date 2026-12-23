@@ -1,0 +1,32 @@
+{"title":"Mijn zoon Absalom","chapter":18,"book":"2 Samuël","steps":[
+{"t":"info","stage":"Context","title":"Vader tegen zoon","body":"Absalom, de zoon van David, wil zelf koning zijn. David is voor hem gevlucht uit Jeruzalem. Nu komt het tot een veldslag tussen de twee partijen.","facts":[{"icon":"crown","label":"Absalom","value":"Davids zoon, die tegen hem in opstand is gekomen"},{"icon":"people","label":"Joab","value":"De legeraanvoerder van David"}]},
+{"t":"mc","stage":"Context","id":"boek-2-samuel_18_context","kind":"Meerkeuze","q":"Waarom is deze strijd voor David zo pijnlijk?","options":["Hij moet vechten tegen zijn eigen zoon","Hij moet vechten tegen zijn oude vriend Jonathan","Hij moet vechten zonder een leger"],"answer":0,"exp":"De opstand wordt geleid door Absalom, Davids eigen zoon.","passage":{"chapter":18,"from":5,"to":5}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Samuël 18","scenes":[
+{"title":"Voorzichtig met hem","ref":"2 Samuël 18:1-5","icon":"people","place":"Mahanaim","visual":"map","mapPlaces":[],"beats":[
+{"k":"text","text":"David verdeelt zijn leger in drie groepen, onder Joab, Abisai en Ittai. Hij wil zelf mee, maar zijn mannen houden hem tegen. Hij is voor hen veel te belangrijk."},
+{"k":"text","text":"David blijft bij de poort staan als het leger uittrekt. Iedereen hoort wat hij de drie aanvoerders opdraagt: wees voorzichtig met de jonge Absalom, om mij."},
+{"k":"ask","q":"Wat vraagt David aan zijn aanvoerders?","options":["Absalom zo snel mogelijk uit te schakelen","Voorzichtig te zijn met Absalom","De strijd een dag uit te stellen"],"answer":1,"reply":"Absalom is zijn tegenstander, maar David blijft ook zijn vader."}]},
+{"title":"In de eik","ref":"2 Samuël 18:6-15","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"De strijd is in het woud van Efraïm. Davids mannen winnen. Het woud zelf kost zelfs meer levens dan het zwaard."},
+{"k":"text","text":"Absalom rijdt op een muildier onder een grote eik door. Zijn hoofd raakt vast in de takken. Het dier loopt door en hij blijft hangen."},
+{"k":"text","text":"Een soldaat ziet het, maar doet niets. Hij heeft gehoord wat de koning vroeg."},
+{"k":"text","text":"Joab luistert niet. Hij steekt Absalom met drie pijlen, en zijn wapendragers doden hem."},
+{"k":"ask","q":"Waarom raakt de soldaat Absalom niet aan?","options":["Hij is bang voor het muildier","Hij herkent Absalom niet","Hij houdt zich aan de opdracht van de koning"],"answer":2,"reply":"Zelfs voor veel zilver wil hij de zoon van de koning niet aanraken. Joab gaat tegen het bevel in."}]},
+{"title":"Een steenhoop","ref":"2 Samuël 18:16-18","icon":"mountain","place":"King’s Valley","visual":"none","beats":[
+{"k":"text","text":"Joab blaast op de bazuin, een hoorn, en de strijd stopt. Absalom wordt in een kuil in het woud gegooid, onder een grote hoop stenen."},
+{"k":"text","text":"Tijdens zijn leven had Absalom een gedenkteken voor zichzelf neergezet, omdat hij geen zoon had om zijn naam te bewaren."},
+{"k":"verse","passage":{"chapter":18,"from":17,"to":18}}]},
+{"title":"Twee boodschappers","ref":"2 Samuël 18:19-33","icon":"road","place":"Mahanaim","visual":"none","beats":[
+{"k":"text","text":"Twee mannen rennen met het nieuws naar David: Ahimaäz en een man uit Cusj. David wacht bij de poort."},
+{"k":"text","text":"Ahimaäz meldt de overwinning, maar David heeft één vraag: gaat het goed met Absalom? Daarop geeft Ahimaäz geen duidelijk antwoord."},
+{"k":"text","text":"De tweede man maakt het wel duidelijk: Absalom is dood. David gaat huilend naar boven. Hij had liever zelf in zijn plaats willen sterven."},
+{"k":"verse","passage":{"chapter":18,"from":33,"to":33}}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-2-samuel_18_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["David vraagt om voorzichtig te zijn met Absalom","Absalom blijft in een eik hangen","Joab laat de strijd stoppen","David hoort dat zijn zoon dood is"],"exp":"Eerst de opdracht (vers 5), dan de eik (9), het einde van de strijd (16) en het bericht (32).","passage":{"chapter":18,"from":1,"to":33}},
+{"t":"read","stage":"Lezen","wise":"Kijk hoe vaak David naar zijn zoon vraagt, en hoe verschillend de boodschappers daarmee omgaan.","passages":[{"chapter":18,"from":24,"to":33}]},
+{"t":"mc","stage":"Begrip","id":"boek-2-samuel_18_boodschap","kind":"Denkvraag","q":"Waarom is de overwinning voor David geen feest?","options":["Zijn leger heeft de strijd eigenlijk verloren","Voor hem telt vooral dat zijn zoon dood is","Hij had de boodschappers niet verwacht"],"answer":1,"exp":"David vraagt niet naar de strijd, maar naar Absalom. Als hij het hoort, is er alleen verdriet.","passage":{"chapter":18,"from":32,"to":33}},
+{"t":"mc","stage":"Begrip","id":"boek-2-samuel_18_waar","kind":"Waar of onwaar","q":"Joab houdt zich aan de opdracht van David over Absalom.","options":["Waar","Onwaar"],"answer":1,"exp":"Joab heeft de opdracht gekregen, maar doet toch het tegenovergestelde (18:14).","passage":{"chapter":18,"from":14,"to":14}},
+{"t":"mc","stage":"Begrip","id":"boek-2-samuel_18_leger","kind":"Meerkeuze","q":"Waarom willen de mannen dat David niet mee uittrekt?","options":["Zij vinden dat hij niet goed kan vechten","Zij denken dat hij naar Absalom zal overlopen","Het verlies van de koning zou veel zwaarder wegen dan dat van hen"],"answer":2,"exp":"De vijand zou het vooral op David gemunt hebben. Vanuit de stad kan hij hen helpen (18:3).","passage":{"chapter":18,"from":3,"to":3}},
+{"t":"match","stage":"Begrip","id":"boek-2-samuel_18_koppel","pairs":[["De soldaat","wil de zoon van de koning niet aanraken"],["Joab","steekt Absalom met pijlen"],["David","huilt om zijn zoon"]],"exp":"Drie mensen, drie heel verschillende reacties op Absalom.","passage":{"chapter":18,"from":12,"to":33}},
+{"t":"info","stage":"Verdieping","title":"Een straf die was aangekondigd","body":"Na Davids zonde met Bathseba had de profeet Nathan gezegd dat er onheil uit zijn eigen huis zou komen. Veel lezers zien dat hier terug. Toch is Absaloms dood voor David geen les, maar een groot verlies.","passages":[{"book":"2 Samuël","chapter":12,"from":10,"to":11}]},
+{"t":"reflect","stage":"Verdieping","q":"David houdt van een zoon die hem veel kwaad heeft gedaan. Wat roept dat bij jou op?"}
+]}

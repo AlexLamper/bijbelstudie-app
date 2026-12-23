@@ -1,0 +1,36 @@
+{"title":"Ezra krijgt een opdracht","chapter":7,"book":"Ezra","steps":[
+{"t":"info","stage":"Context","title":"Een sprong in de tijd","body":"De tempel staat er al lang. Ongeveer zestig jaar later komt Ezra in beeld, onder koning Artachsasta.","facts":[
+{"icon":"pen","label":"Schriftgeleerde","value":"Iemand die de wet van God goed kent en uitlegt"},
+{"icon":"people","label":"Priester","value":"Ezra stamt af van Aäron, de eerste hogepriester"}]},
+{"t":"outline","stage":"Context","title":"Ezra komt","body":"Nu begint het derde deel van het boek.","current":2,"parts":[
+{"icon":"road","title":"De terugkeer","range":"1-2","desc":"Het bevel van Kores en de lijst van wie teruggaan."},
+{"icon":"house","title":"De tempel","range":"3-6","desc":"Altaar, fundament, tegenstand en inwijding."},
+{"icon":"scroll","title":"Ezra komt","range":"7-8","desc":"Zijn opdracht van de koning en de reis."},
+{"icon":"pray","title":"De hervorming","range":"9-10","desc":"Gemengde huwelijken, gebed en maatregelen."}]},
+{"t":"mc","stage":"Context","id":"boek-ezra_7_context","kind":"Meerkeuze","q":"Wat doet een schriftgeleerde?","options":["Hij telt het geld van de koning","Hij kent Gods wet goed en legt die uit","Hij bouwt muren rond de stad"],"answer":1,"exp":"Zo'n man is Ezra.","passage":{"chapter":7,"from":6,"to":6}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Ezra 7","scenes":[
+{"title":"Wie is Ezra?","ref":"Ezra 7:1-10","icon":"book","place":"Babel","visual":"map","mapPlaces":["Babel","Jeruzalem"],"beats":[
+{"k":"text","text":"Ezra woont in Babel. Hij is heel bedreven in de wet van Mozes. De koning geeft hem alles wat hij vraagt, omdat God met hem is."},
+{"k":"text","text":"Met priesters, Levieten en anderen reist hij naar Jeruzalem. Na maanden komt hij aan."},
+{"k":"verse","passage":{"chapter":7,"from":10,"to":10}},
+{"k":"ask","q":"Wat wil Ezra met de wet van de HEER?","options":["Haar onderzoeken, doen en aan Israël leren","Haar veilig bewaren in Babel","Haar aanpassen aan de Perzische wet"],"answer":0,"reply":"Eerst zelf zoeken en doen, daarna anderen leren."}]},
+{"title":"De brief van de koning","ref":"Ezra 7:11-20","icon":"scroll","place":"Perzië","visual":"none","beats":[
+{"k":"text","text":"Artachsasta geeft Ezra een brief. Wie van Israël mee wil naar Jeruzalem, mag gaan."},
+{"k":"text","text":"Ezra moet onderzoeken hoe het in Juda gaat, met Gods wet als maatstaf."},
+{"k":"text","text":"Hij neemt zilver en goud mee van de koning en anderen, om offers te kopen. Wat nog nodig is voor Gods huis, betaalt de schatkist."}]},
+{"title":"Ruime steun","ref":"Ezra 7:21-26","icon":"crown","place":null,"visual":"none","beats":[
+{"k":"text","text":"De schatmeesters moeten Ezra snel geven wat hij vraagt, tot een flinke grens. Tempeldienaren hoeven geen belasting te betalen."},
+{"k":"text","text":"Ezra moet rechters aanstellen en mensen de wetten van zijn God leren. Wie niet gehoorzaamt, kan gestraft worden."},
+{"k":"ask","q":"Wat moet Ezra doen voor mensen die Gods wetten niet kennen?","options":["Hen naar Babel sturen","Hun de wetten bekendmaken","Hun extra belasting opleggen"],"answer":1,"reply":"Zijn taak is ook onderwijs, niet alleen rechtspraak."}]},
+{"title":"Ezra dankt God","ref":"Ezra 7:27-28","icon":"pray","place":null,"visual":"none","beats":[
+{"k":"text","text":"Nu spreekt Ezra zelf. Hij prijst de HEER, die dit in het hart van de koning heeft gelegd."},
+{"k":"text","text":"Omdat God met hem is, vat hij moed en verzamelt hij leiders om met hem mee te gaan."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-ezra_7_volgorde","q":"Hoe is het hoofdstuk opgebouwd?","items":["Ezra's afkomst en bedoeling","De brief met toestemming","Geld en taken voor Ezra","Ezra looft de HEER"],"exp":"Eerst wie hij is, dan de brief, dan zijn dank.","passage":{"chapter":7,"from":1,"to":28}},
+{"t":"read","stage":"Lezen","wise":"Let op de overgang van 'hij' naar 'ik'. Aan wie geeft Ezra de eer?","passages":[{"chapter":7,"from":6,"to":10},{"chapter":7,"from":27,"to":28}]},
+{"t":"mc","stage":"Begrip","id":"boek-ezra_7_hand","kind":"Meerkeuze","q":"Waarom krijgt Ezra zoveel van de koning gedaan?","options":["Omdat hij de koning betaalt","Omdat hij familie van de koning is","Omdat God hem helpt"],"answer":2,"exp":"De tekst wijst naar Gods hand over Ezra (7:6, 28).","passage":{"chapter":7,"from":6,"to":6}},
+{"t":"mc","stage":"Begrip","id":"boek-ezra_7_vrij","kind":"Waar of onwaar","q":"De koning dwingt alle Joden in zijn rijk om met Ezra mee te gaan.","options":["Waar","Onwaar"],"answer":1,"exp":"Alleen wie vrijwillig wil, gaat mee (7:13).","passage":{"chapter":7,"from":13,"to":13}},
+{"t":"mc","stage":"Begrip","id":"boek-ezra_7_denk","kind":"Denkvraag","q":"Waarom is de volgorde in vers 10 belangrijk?","options":["Wie anderen leert, begint met zelf zoeken en doen","Leren is alleen nodig voor rechters","Doen is minder belangrijk dan weten"],"answer":0,"exp":"Zoeken, doen en leren horen bij elkaar (7:10).","passage":{"chapter":7,"from":10,"to":10}},
+{"t":"match","stage":"Begrip","id":"boek-ezra_7_koppel","pairs":[["Aäron","voorvader van Ezra"],["Artachsasta","schrijft de brief"],["Schatmeesters","moeten Ezra voorzien"]],"exp":"Namen en rollen uit het hoofdstuk (7:5, 11, 21).","passage":{"chapter":7,"from":5,"to":21}},
+{"t":"info","stage":"Verdieping","title":"Ezra leest voor","body":"Later, in het boek Nehemia, brengt Ezra het wetboek voor het volk. Mannen en vrouwen luisteren. Zo zie je wat hij van plan was: de wet leren.","passages":[{"book":"Nehemia","chapter":8,"from":2,"to":3}]},
+{"t":"reflect","stage":"Verdieping","q":"Waar zou jij je hart op willen richten om het echt te begrijpen en te doen?"}
+]}

@@ -1,0 +1,280 @@
+{
+ "title": "Het feest Purim",
+ "chapter": 9,
+ "book": "Esther",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "De dag breekt aan",
+   "body": "Er liggen twee bevelen: de Joden mogen aangevallen worden en ze mogen zich verdedigen. Nu komt de dag zelf. Dit hoofdstuk vertelt ook over strijd en doden.",
+   "facts": [
+    {
+     "icon": "calendar",
+     "label": "Adar",
+     "value": "De twaalfde maand"
+    },
+    {
+     "icon": "question",
+     "label": "Pur",
+     "value": "Het lot dat Haman liet werpen"
+    },
+    {
+     "icon": "people",
+     "label": "Vijanden",
+     "value": "Mensen die de Joden kwaad willen doen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-esther_9_context",
+   "kind": "Meerkeuze",
+   "q": "Wat was het Pur?",
+   "options": [
+    "Het lot dat Haman liet werpen",
+    "De zegelring van de koning",
+    "Een maaltijd in het paleis"
+   ],
+   "answer": 0,
+   "exp": "Pur betekent lot. Haman liet het werpen in zijn plan tegen de Joden (9:24).",
+   "passage": {
+    "chapter": 9,
+    "from": 24,
+    "to": 24
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Esther 9",
+   "scenes": [
+    {
+     "title": "Alles omgekeerd",
+     "ref": "Esther 9:1-10",
+     "icon": "warning",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Op de dag dat hun vijanden hoopten te winnen, gebeurt het omgekeerde. De Joden verzamelen zich en krijgen de overhand."
+      },
+      {
+       "k": "text",
+       "text": "De leiders in het rijk steunen hen, uit ontzag voor Mordechai, die steeds machtiger wordt."
+      },
+      {
+       "k": "text",
+       "text": "Er vallen veel doden, ook de tien zonen van Haman. Maar de Joden nemen geen buit."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doen de Joden niet, al mochten ze het wel?",
+       "options": [
+        "Zich in hun steden verzamelen",
+        "Bezittingen van hun vijanden roven",
+        "Zich tegen hun haters verdedigen"
+       ],
+       "answer": 1,
+       "reply": "Het verhaal herhaalt dit meer dan eens."
+      }
+     ]
+    },
+    {
+     "title": "Nog een dag in Susan",
+     "ref": "Esther 9:11-19",
+     "icon": "crown",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De koning vraagt Esther wat ze nog wil. Ze vraagt een extra dag voor de Joden in Susan. Ook wil ze dat de zonen van Haman aan de galg worden gehangen."
+      },
+      {
+       "k": "text",
+       "text": "Zo gebeurt het. Ook in de andere gebieden verdedigen de Joden hun leven, met veel doden. Weer nemen ze geen buit."
+      },
+      {
+       "k": "text",
+       "text": "Daarna komt er rust. Buiten Susan vieren ze de volgende dag feest, in Susan een dag later."
+      }
+     ]
+    },
+    {
+     "title": "Een feest voor elk jaar",
+     "ref": "Esther 9:20-28",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mordechai schrijft alles op en stuurt brieven naar alle Joden. Elk jaar moeten zij deze twee dagen vieren."
+      },
+      {
+       "k": "text",
+       "text": "Het zijn dagen van feestmaaltijden. Mensen sturen elkaar lekker eten en geven geschenken aan de armen."
+      },
+      {
+       "k": "text",
+       "text": "Het feest heet Purim, naar het woord Pur. De Joden beloven het aan hun kinderen en kleinkinderen door te geven."
+      },
+      {
+       "k": "ask",
+       "q": "Aan wie denken de Joden met geschenken bij Purim?",
+       "options": [
+        "Aan de arme mensen",
+        "Aan de koning en zijn hof",
+        "Aan de zonen van Haman"
+       ],
+       "answer": 0,
+       "reply": "De blijdschap blijft niet in eigen huis."
+      }
+     ]
+    },
+    {
+     "title": "Bevestigd door Esther",
+     "ref": "Esther 9:29-32",
+     "icon": "pen",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ook koningin Esther schrijft, samen met Mordechai, een brief die het feest bevestigt."
+      },
+      {
+       "k": "text",
+       "text": "De brieven spreken van vrede en trouw. Zo wordt vastgelegd dat de redding niet vergeten mag worden."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-esther_9_volgorde",
+   "q": "Van strijd naar gedenken",
+   "items": [
+    "De Joden verzamelen zich",
+    "Esther vraagt een extra dag",
+    "Mordechai stuurt brieven over het feest",
+    "Esther bevestigt Purim met een brief"
+   ],
+   "exp": "Eerst de strijd, dan de extra dag, daarna de brieven van Mordechai en die van Esther.",
+   "passage": {
+    "chapter": 9,
+    "from": 2,
+    "to": 29
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek in dit stuk welke dingen er bij het vieren horen, en wat er veranderd is voor de Joden.",
+   "passages": [
+    {
+     "chapter": 9,
+     "from": 20,
+     "to": 28
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-esther_9_begrip",
+   "kind": "Meerkeuze",
+   "q": "Hoe loopt de gevreesde dag voor de Joden af?",
+   "options": [
+    "Ze moeten het land verlaten",
+    "De koning stelt de dag uit",
+    "Ze winnen van hun vijanden"
+   ],
+   "answer": 2,
+   "exp": "Het gebeurt omgekeerd: de Joden krijgen de overhand (9:1).",
+   "passage": {
+    "chapter": 9,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-esther_9_reden",
+   "kind": "Meerkeuze",
+   "q": "Wat herdenkt het feest Purim vooral?",
+   "options": [
+    "De dag waarop Esther koningin werd",
+    "Het feestmaal van koning Ahasveros",
+    "De rust en redding na de bedreiging"
+   ],
+   "answer": 2,
+   "exp": "Het gaat om de dagen waarop de Joden rust kregen en verdriet in blijdschap veranderde (9:22).",
+   "passage": {
+    "chapter": 9,
+    "from": 22,
+    "to": 22
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-esther_9_koppel",
+   "pairs": [
+    [
+     "Maaltijden",
+     "samen blij zijn"
+    ],
+    [
+     "Eten sturen",
+     "delen met elkaar"
+    ],
+    [
+     "Gaven",
+     "helpen van de armen"
+    ]
+   ],
+   "exp": "Zo wordt Purim gevierd volgens 9:22.",
+   "passage": {
+    "chapter": 9,
+    "from": 22,
+    "to": 22
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-esther_9_waar",
+   "kind": "Waar of onwaar",
+   "q": "Purim is bedoeld om maar een keer gevierd te worden.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Het moet elk jaar en door elk nieuw geslacht gehouden worden (9:27-28).",
+   "passage": {
+    "chapter": 9,
+    "from": 27,
+    "to": 28
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Purim vandaag",
+   "body": "Joden vieren Purim nog steeds. In de synagoge wordt het verhaal van Esther voorgelezen. Als de naam Haman klinkt, maken veel mensen lawaai. Kinderen verkleden zich vaak, en er worden gaven uitgedeeld."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "De Joden leggen vast wat ze niet willen vergeten. Welke goede gebeurtenis zou jij elk jaar willen gedenken?"
+  }
+ ]
+}

@@ -1,0 +1,321 @@
+{
+ "title": "Haman wil wraak",
+ "chapter": 3,
+ "book": "Esther",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een nieuwe machtige man",
+   "body": "Esther is koningin en niemand aan het hof weet dat zij Joods is. Nu krijgt Haman de hoogste plaats onder de leiders van het rijk.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Haman",
+     "value": "Staat boven alle andere leiders"
+    },
+    {
+     "icon": "people",
+     "label": "Zijn bijnaam",
+     "value": "De Agagiet"
+    },
+    {
+     "icon": "scroll",
+     "label": "Zegelring",
+     "value": "Daarmee krijgt een bevel het gezag van de koning"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Het gevaar begint",
+   "body": "Hier start deel 2. De rust aan het hof is voorbij.",
+   "current": 1,
+   "parts": [
+    {
+     "icon": "crown",
+     "title": "Aan het hof",
+     "range": "1-2",
+     "desc": "Esther wordt koningin."
+    },
+    {
+     "icon": "warning",
+     "title": "Hamans plan",
+     "range": "3-5",
+     "desc": "Een bevel tegen alle Joden."
+    },
+    {
+     "icon": "bed",
+     "title": "De omkering",
+     "range": "6-7",
+     "desc": "Haman komt ten val."
+    },
+    {
+     "icon": "star",
+     "title": "Redding en Purim",
+     "range": "8-10",
+     "desc": "Redding en een nieuw feest."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-esther_3_context",
+   "kind": "Wie is het?",
+   "q": "Wie krijgt een plaats boven alle andere leiders?",
+   "options": [
+    "Haman",
+    "Mordechai",
+    "Hegai"
+   ],
+   "answer": 0,
+   "exp": "De koning maakt Haman groot (3:1).",
+   "passage": {
+    "chapter": 3,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Esther 3",
+   "scenes": [
+    {
+     "title": "Een man buigt niet",
+     "ref": "Esther 3:1-4",
+     "icon": "question",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De koning beveelt dat de dienaren voor Haman moeten knielen en buigen. Iedereen in de poort doet het, behalve Mordechai."
+      },
+      {
+       "k": "text",
+       "text": "De andere dienaren vragen hem elke dag waarom hij niet gehoorzaamt. Hij heeft hun verteld dat hij een Jood is. Ze melden het aan Haman."
+      }
+     ]
+    },
+    {
+     "title": "Van boosheid naar een plan",
+     "ref": "Esther 3:5-7",
+     "icon": "warning",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Haman ziet dat Mordechai niet buigt en wordt woedend. Alleen Mordechai straffen vindt hij te weinig."
+      },
+      {
+       "k": "text",
+       "text": "Hij wil het hele volk van Mordechai uitroeien: alle Joden in het rijk. Er wordt geloot om een tijd te kiezen. Dat lot heet Pur. Het komt uit bij de maand Adar."
+      },
+      {
+       "k": "ask",
+       "q": "Wat wil Haman?",
+       "options": [
+        "Alleen Mordechai uit de poort sturen",
+        "Alle Joden in het rijk ombrengen",
+        "De Joden terugsturen naar Jeruzalem"
+       ],
+       "answer": 1,
+       "reply": "Zijn woede tegen een man richt zich op een heel volk."
+      }
+     ]
+    },
+    {
+     "title": "Wat de koning te horen krijgt",
+     "ref": "Esther 3:8-11",
+     "icon": "crown",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Haman spreekt over een volk dat verspreid door het rijk woont, met eigen wetten. Volgens hem houden zij zich niet aan de wetten van de koning. Hun naam noemt hij niet."
+      },
+      {
+       "k": "text",
+       "text": "Hij stelt voor hen te vernietigen en belooft heel veel zilver voor de schatkist."
+      },
+      {
+       "k": "text",
+       "text": "De koning geeft Haman zijn ring en zegt dat hij met dat volk mag doen wat hij goed vindt."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe reageert de koning op Haman?",
+       "options": [
+        "Hij laat eerst onderzoeken of het klopt",
+        "Hij vraagt Esther wat zij ervan vindt",
+        "Hij geeft Haman de vrije hand"
+       ],
+       "answer": 2,
+       "reply": "Er komt geen onderzoek. Met de ring kan Haman namens de koning bevelen geven."
+      }
+     ]
+    },
+    {
+     "title": "De brieven gaan uit",
+     "ref": "Esther 3:12-15",
+     "icon": "scroll",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Schrijvers maken brieven in alle talen van het rijk, op naam van de koning en met zijn zegel. Op een vaste dag in de maand Adar moeten alle Joden gedood worden, jong en oud."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 3,
+        "from": 15,
+        "to": 15
+       }
+      },
+      {
+       "k": "text",
+       "text": "Twee mannen zitten rustig te drinken, terwijl de stad in verwarring is."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-esther_3_volgorde",
+   "q": "Hoe groeit het gevaar?",
+   "items": [
+    "Mordechai weigert te buigen",
+    "Haman wordt woedend",
+    "De koning geeft zijn ring aan Haman",
+    "Brieven gaan naar alle gebieden"
+   ],
+   "exp": "Van een weigering in de poort komt het tot een bevel voor het hele rijk.",
+   "passage": {
+    "chapter": 3,
+    "from": 2,
+    "to": 13
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees wat Haman tegen de koning zegt en let op wat hij weglaat.",
+   "passages": [
+    {
+     "chapter": 3,
+     "from": 5,
+     "to": 11
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-esther_3_begrip",
+   "kind": "Meerkeuze",
+   "q": "Waarom komt Haman in actie tegen de Joden?",
+   "options": [
+    "Mordechai wil niet voor hem buigen",
+    "De Joden weigeren zilver te betalen",
+    "Esther heeft hem niet uitgenodigd"
+   ],
+   "answer": 0,
+   "exp": "Zijn woede over Mordechai richt zich daarna op heel diens volk (3:5-6).",
+   "passage": {
+    "chapter": 3,
+    "from": 5,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-esther_3_waar",
+   "kind": "Waar of onwaar",
+   "q": "Haman vertelt de koning dat het om het volk van Mordechai gaat, uit boosheid op hem.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij spreekt alleen over een volk met andere wetten. Zijn echte reden zegt hij niet (3:8).",
+   "passage": {
+    "chapter": 3,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-esther_3_koppel",
+   "pairs": [
+    [
+     "De ring",
+     "geeft Haman het gezag van de koning"
+    ],
+    [
+     "Het Pur",
+     "is het lot dat geworpen wordt"
+    ],
+    [
+     "De brieven",
+     "brengen het bevel naar alle gebieden"
+    ]
+   ],
+   "exp": "Ring, lot en brieven zijn de drie middelen van Hamans plan.",
+   "passage": {
+    "chapter": 3,
+    "from": 7,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-esther_3_denk",
+   "kind": "Denkvraag",
+   "q": "Wat maakt dit hoofdstuk zo dreigend?",
+   "options": [
+    "Het bevel staat vast en treft een heel volk",
+    "De Joden mogen niet meer in de poort komen",
+    "Esther is uit het paleis weggestuurd"
+   ],
+   "answer": 0,
+   "exp": "Het bevel is verzegeld met de ring van de koning en geldt voor alle Joden (3:12-13).",
+   "passage": {
+    "chapter": 3,
+    "from": 12,
+    "to": 13
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Oude vijandschap?",
+   "body": "Haman heet de Agagiet. Veel uitleggers denken aan Agag, een koning van Amalek die tegenover koning Saul stond. Mordechai komt uit de stam van Saul. Zo zou hier een oude strijd weer oplaaien.",
+   "passages": [
+    {
+     "book": "1 Samuël",
+     "chapter": 15,
+     "from": 7,
+     "to": 9
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Haman praat over een hele groep alsof iedereen hetzelfde is. Waar hoor jij mensen zo over anderen spreken?"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{"title":"David overwint zijn vijanden","chapter":8,"book":"2 Samuël","steps":[
+ {"t":"info","stage":"Context","title":"Een overzicht van oorlogen","body":"Na de belofte uit hoofdstuk 7 volgt een kort overzicht. Het noemt de volken die David verslaat. Het is geen uitgebreid verhaal, maar een opsomming.","facts":[
+  {"icon":"road","label":"Rondom Israël","value":"David strijdt in het westen, oosten, noorden en zuiden"},
+  {"icon":"warning","label":"Harde tijd","value":"Oorlog was in die wereld vaak meedogenloos"},
+  {"icon":"hand","label":"Geschenken","value":"Verslagen volken moesten aan de overwinnaar betalen"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-samuel_8_context","kind":"Meerkeuze","q":"Wat voor soort hoofdstuk is dit?","options":["Een lang lied over een verloren vriend","Een reeks wetten voor de priesters","Een kort overzicht van Davids oorlogen"],"answer":2,"exp":"Het hoofdstuk zet op een rij welke volken David versloeg en wie hem hielpen regeren.","passage":{"chapter":8,"from":1,"to":14}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Samuël 8","scenes":[
+  {"title":"West en oost","ref":"2 Samuël 8:1-2","icon":"road","place":"Moab","visual":"none","beats":[
+   {"k":"text","text":"Eerst verslaat David de Filistijnen, de oude vijanden in het westen."},
+   {"k":"text","text":"Daarna verslaat hij Moab. Veel gevangenen worden gedood, een deel mag blijven leven. Moab moet voortaan aan David betalen."}]},
+  {"title":"Het noorden","ref":"2 Samuël 8:3-8","icon":"warning","place":"Damascus","visual":"none","beats":[
+   {"k":"text","text":"David verslaat ook Hadadezer, de koning van Zoba. De Syriërs uit Damascus komen Hadadezer helpen, maar zij verliezen ook."},
+   {"k":"text","text":"David neemt gouden schilden en veel koper mee. Het hoofdstuk zegt dat de HEER David helpt, overal waar hij gaat."},
+   {"k":"ask","q":"Aan wie dankt David zijn overwinningen volgens dit hoofdstuk?","options":["Aan de HEER, die hem bewaart","Aan de Syriërs, die hem helpen","Aan zijn vele gouden schilden"],"answer":0,"reply":"Die zin komt in dit hoofdstuk twee keer terug."}]},
+  {"title":"Een geschenk","ref":"2 Samuël 8:9-12","icon":"hand","place":"Hamath","visual":"none","beats":[
+   {"k":"text","text":"Toi, de koning van Hamath, hoort van de overwinning. Hadadezer was ook zijn vijand. Hij stuurt zijn zoon met voorwerpen van zilver, goud en koper."},
+   {"k":"text","text":"David houdt die rijkdom niet voor zichzelf. Hij wijdt alles aan de HEER, samen met de buit van andere volken. Wijden is: apart zetten voor God."},
+   {"k":"ask","q":"Wat doet David met de geschenken?","options":["Hij verdeelt ze onder zijn zonen","Hij wijdt ze aan de HEER","Hij stuurt ze terug naar Toi"],"answer":1,"reply":"Ook wat hij wint, ziet David als iets dat God toekomt."}]},
+  {"title":"Recht voor het volk","ref":"2 Samuël 8:13-18","icon":"crown","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"David krijgt ook Edom onder zijn gezag. Zo groeit zijn naam."},
+   {"k":"text","text":"Dan staat er hoe hij regeert: hij doet recht aan heel zijn volk. Eerlijk besturen hoort bij zijn taak."},
+   {"k":"verse","passage":{"chapter":8,"from":15,"to":15}},
+   {"k":"text","text":"David doet dat niet alleen. Joab leidt het leger en Zadok is een van de priesters. Ook is er een schrijver bij het bestuur."}]}]},
+ {"t":"map","stage":"Verhaallijn","title":"Vijanden rondom","focus":["Moab","Damascus","Edom"],"notes":{"Moab":"Land ten oosten van de Dode Zee.","Damascus":"Stad van de Syriërs in het noorden.","Edom":"Land in het zuiden."},"tasks":[{"q":"Vanwaar komen de Syriërs die Hadadezer helpen?","place":"Damascus","exp":"De Syriërs van Damascus komen Hadadezer te hulp en worden verslagen."}]},
+ {"t":"read","stage":"Lezen","wise":"Zoek de zin die twee keer terugkomt over de HEER. Waar staat hij en na welke gebeurtenis?","passages":[{"chapter":8,"from":6,"to":15}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_8_q1","kind":"Meerkeuze","q":"Waarom is koning Toi blij met Davids overwinning?","options":["Toi was een broer van David","David had Toi eerder uit de gevangenis gehaald","Hadadezer had steeds oorlog met Toi gevoerd"],"answer":2,"exp":"Davids vijand was ook de vijand van Toi. Daarom stuurt hij geschenken.","passage":{"chapter":8,"from":10,"to":10}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_8_q2","kind":"Waar of onwaar","q":"Het hoofdstuk zegt alleen iets over oorlog, niet over hoe David zijn volk bestuurt.","options":["Waar","Onwaar"],"answer":1,"exp":"Het zegt ook dat David recht en gerechtigheid deed aan heel zijn volk.","passage":{"chapter":8,"from":15,"to":15}},
+ {"t":"match","stage":"Begrip","id":"boek-2-samuel_8_koppel","pairs":[["Hadadezer","De koning van Zoba"],["Toi","De koning van Hamath"],["Joab","De leider van Davids leger"]],"exp":"Een verslagen koning, een dankbare koning en Davids eigen legerleider.","passage":{"chapter":8,"from":3,"to":16}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_8_q3","kind":"Denkvraag","q":"Waarom past dit overzicht goed na Gods belofte in hoofdstuk 7?","options":["Het laat zien dat God David rust en een sterk rijk geeft","Het laat zien dat de belofte al meteen is ingetrokken","Het laat zien dat David nu een huis voor God bouwt"],"answer":0,"exp":"God had gezegd dat Hij met David was. Hier staat dat Hij hem overal bewaart.","passage":{"chapter":8,"from":14,"to":14}},
+ {"t":"info","stage":"Verdieping","title":"Een moeilijk gedeelte","body":"De behandeling van Moab is voor lezers nu schokkend. De tekst vertelt het kort en geeft geen uitleg. Het boek laat David zien in de harde wereld van zijn tijd, waarin oorlog veel levens kostte."},
+ {"t":"reflect","stage":"Verdieping","q":"David krijgt veel en wijdt het aan God. Wat betekent het voor jou om iets niet alleen voor jezelf te houden?"}]}

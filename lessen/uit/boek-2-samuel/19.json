@@ -1,0 +1,329 @@
+{
+ "title": "De koning keert terug",
+ "chapter": 19,
+ "book": "2 Samuël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Na de overwinning",
+   "body": "Davids leger heeft gewonnen, maar Absalom is dood. David is nog niet terug in Jeruzalem. Wie staat er nu aan zijn kant?",
+   "facts": [
+    {
+     "icon": "heart",
+     "label": "David",
+     "value": "Rouwt diep om zijn zoon Absalom"
+    },
+    {
+     "icon": "people",
+     "label": "Juda en Israël",
+     "value": "Juda is Davids eigen stam; Israël zijn hier de andere stammen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-2-samuel_19_context",
+   "kind": "Meerkeuze",
+   "q": "Hoe staat David er aan het begin van dit hoofdstuk voor?",
+   "options": [
+    "Hij viert feest in Jeruzalem",
+    "Hij zit gevangen bij de Filistijnen",
+    "Hij heeft gewonnen, maar rouwt om zijn zoon"
+   ],
+   "answer": 2,
+   "exp": "De opstand is voorbij, maar de prijs was voor David heel hoog.",
+   "passage": {
+    "chapter": 19,
+    "from": 1,
+    "to": 4
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 2 Samuël 19",
+   "scenes": [
+    {
+     "title": "Harde woorden van Joab",
+     "ref": "2 Samuël 19:1-8",
+     "icon": "warning",
+     "place": "Mahanaim",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het leger hoort dat de koning rouwt. De overwinning voelt nu als een nederlaag: de mannen sluipen de stad in, alsof ze zich schamen."
+      },
+      {
+       "k": "text",
+       "text": "Joab gaat naar David en spreekt scherp. Je mannen hebben jou en je gezin gered, zegt hij, en nu beschaam je hen."
+      },
+      {
+       "k": "text",
+       "text": "Ga naar buiten en spreek hen moed in, anders loopt iedereen weg. David staat op en gaat in de poort zitten. Daar komt het volk bij hem."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom wil Joab dat David naar buiten komt?",
+       "options": [
+        "Zijn mannen moeten merken dat hij hen waardeert",
+        "De vijand staat opnieuw voor de poort",
+        "Het volk wil een nieuwe koning kiezen"
+       ],
+       "answer": 0,
+       "reply": "Joab is bang dat David zijn trouwe mensen kwijtraakt als hij alleen aan Absalom denkt."
+      }
+     ]
+    },
+    {
+     "title": "Wie haalt de koning?",
+     "ref": "2 Samuël 19:9-15",
+     "icon": "crown",
+     "place": "Gilgal",
+     "visual": "map",
+     "mapPlaces": [
+      "Jordaan"
+     ],
+     "beats": [
+      {
+       "k": "text",
+       "text": "In de stammen van Israël is ruzie. David heeft ons gered, zeggen mensen, en Absalom is dood. Waarom halen we de koning niet terug?"
+      },
+      {
+       "k": "text",
+       "text": "David stuurt de priesters naar de leiders van Juda, zijn eigen familie. Hij belooft ook dat Amasa legeraanvoerder wordt in plaats van Joab."
+      },
+      {
+       "k": "text",
+       "text": "Zo wint hij het hart van Juda. Ze komen hem tegemoet bij de rivier de Jordaan."
+      }
+     ]
+    },
+    {
+     "title": "Bij de rivier",
+     "ref": "2 Samuël 19:16-30",
+     "icon": "water",
+     "place": "Jordaan",
+     "visual": "photo",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Simeï had David vervloekt toen die moest vluchten. Nu valt hij voor hem neer en zegt: ik heb gezondigd."
+      },
+      {
+       "k": "text",
+       "text": "Abisai vindt dat Simeï moet sterven. David wil dat niet: op deze dag hoeft niemand gedood te worden. Hij zweert Simeï dat hij blijft leven."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet David met Simeï?",
+       "options": [
+        "Hij laat hem meteen straffen",
+        "Hij spaart zijn leven",
+        "Hij stuurt hem naar een ander land"
+       ],
+       "answer": 1,
+       "reply": "David is weer koning en begint niet met wraak."
+      },
+      {
+       "k": "text",
+       "text": "Ook Mefiboseth, de kleinzoon van Saul, komt. Hij heeft zich al die tijd niet verzorgd. Hij zegt dat zijn knecht Ziba hem heeft bedrogen. David verdeelt het land tussen hen."
+      }
+     ]
+    },
+    {
+     "title": "De oude Barzillai",
+     "ref": "2 Samuël 19:31-43",
+     "icon": "bed",
+     "place": "Jordaan",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Barzillai had voor David gezorgd in Mahanaïm. David nodigt hem uit om in Jeruzalem te komen wonen."
+      },
+      {
+       "k": "text",
+       "text": "Barzillai bedankt. Hij is heel oud en wil in zijn eigen stad sterven. Kimham mag in zijn plaats mee. David kust Barzillai en zegent hem."
+      },
+      {
+       "k": "text",
+       "text": "Dan komt er ruzie. De andere stammen vinden dat Juda de koning heeft ingepikt. Juda antwoordt nog harder."
+      },
+      {
+       "k": "ask",
+       "q": "Waar gaat de ruzie aan het slot over?",
+       "options": [
+        "Over de verdeling van de buit",
+        "Over de vraag wie Absalom mag begraven",
+        "Over wie het meeste recht heeft op de koning"
+       ],
+       "answer": 2,
+       "reply": "De opstand is voorbij, maar de eenheid is nog niet terug."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "De weg terug",
+   "focus": [
+    "Mahanaim",
+    "Jordaan",
+    "Jeruzalem"
+   ],
+   "notes": {
+    "Mahanaim": "Hier verbleef David tijdens de opstand",
+    "Jordaan": "De rivier die hij moet oversteken",
+    "Jeruzalem": "De stad van de koning"
+   },
+   "tasks": [
+    {
+     "q": "Waar heeft Barzillai voor David gezorgd?",
+     "place": "Mahanaim",
+     "exp": "Barzillai onderhield de koning toen die in Mahanaïm was (19:32)."
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-2-samuel_19_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Joab spreekt David scherp toe",
+    "Juda nodigt de koning uit terug te komen",
+    "Simeï vraagt om vergeving",
+    "De stammen krijgen ruzie met Juda"
+   ],
+   "exp": "Eerst Joab (5-7), dan de uitnodiging (14), Simeï (18-20) en de ruzie (41-43).",
+   "passage": {
+    "chapter": 19,
+    "from": 1,
+    "to": 43
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vergelijk de drie mensen bij de rivier: wat wil ieder van de koning, en wat wil een van hen juist niet?",
+   "passages": [
+    {
+     "chapter": 19,
+     "from": 18,
+     "to": 23
+    },
+    {
+     "chapter": 19,
+     "from": 31,
+     "to": 39
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-samuel_19_barzillai",
+   "kind": "Meerkeuze",
+   "q": "Waarom gaat Barzillai niet mee naar Jeruzalem?",
+   "options": [
+    "Hij is boos op David",
+    "Hij is oud en wil in zijn eigen stad sterven",
+    "Hij moet Absalom gaan begraven"
+   ],
+   "answer": 1,
+   "exp": "Hij wil de koning niet tot last zijn en graag terug naar huis (19:35-37).",
+   "passage": {
+    "chapter": 19,
+    "from": 35,
+    "to": 37
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-samuel_19_waar",
+   "kind": "Waar of onwaar",
+   "q": "Mefiboseth zegt dat hij met opzet in Jeruzalem bleef om koning te worden.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij zegt dat hij mee wilde, maar dat zijn knecht hem bedroog. Hij is kreupel (19:26).",
+   "passage": {
+    "chapter": 19,
+    "from": 26,
+    "to": 27
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-samuel_19_juda",
+   "kind": "Meerkeuze",
+   "q": "Hoe krijgt David Juda weer aan zijn kant?",
+   "options": [
+    "Hij dreigt met zijn leger",
+    "Hij deelt geld uit aan alle stammen",
+    "Hij spreekt hen aan als zijn eigen familie"
+   ],
+   "answer": 2,
+   "exp": "Via de priesters herinnert hij de leiders eraan dat zij familie zijn (19:12).",
+   "passage": {
+    "chapter": 19,
+    "from": 11,
+    "to": 14
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-2-samuel_19_koppel",
+   "pairs": [
+    [
+     "Joab",
+     "zegt dat David zijn mannen beschaamt"
+    ],
+    [
+     "Simeï",
+     "geeft toe dat hij gezondigd heeft"
+    ],
+    [
+     "Abisai",
+     "vindt dat Simeï moet sterven"
+    ]
+   ],
+   "exp": "Ieder reageert anders op de terugkeer van de koning.",
+   "passage": {
+    "chapter": 19,
+    "from": 5,
+    "to": 21
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Waarom was Simeï bang?",
+   "body": "Toen David moest vluchten, gooide Simeï stenen en schold hij hem uit. David liet dat toen gebeuren. Nu de koning terug is, kan Simeï daarvoor gestraft worden.",
+   "passages": [
+    {
+     "book": "2 Samuël",
+     "chapter": 16,
+     "from": 5,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Joab zegt iets hards dat David nodig heeft om te horen. Van wie kun jij zo iets aannemen?"
+  }
+ ]
+}

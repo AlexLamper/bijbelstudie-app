@@ -1,0 +1,34 @@
+{"title":"Twee koningen, één volk","chapter":2,"book":"2 Samuël","steps":[
+ {"t":"info","stage":"Context","title":"Wie volgt Saul op?","body":"Saul is dood. God had David al veel eerder laten zalven als koning. Toch is niet iedereen direct bereid hem te volgen. Het volk raakt verdeeld.","facts":[
+  {"icon":"people","label":"Juda","value":"De stam van David, in het zuiden"},
+  {"icon":"crown","label":"Isboseth","value":"Een zoon van Saul"},
+  {"icon":"hand","label":"Abner","value":"De legerleider van Saul"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-samuel_2_context","kind":"Wie is het?","q":"Wie was de legerleider van Saul?","options":["Joab","Isboseth","Abner"],"answer":2,"exp":"Abner leidde het leger van Saul. Na Sauls dood speelt hij een grote rol.","passage":{"chapter":2,"from":8,"to":8}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Samuël 2","scenes":[
+  {"title":"David gaat naar Hebron","ref":"2 Samuël 2:1-7","icon":"pray","place":"Hebron","visual":"map","mapPlaces":[],"beats":[
+   {"k":"text","text":"David neemt niet zomaar zelf een besluit. Hij vraagt eerst aan de HEER of hij naar een stad in Juda moet gaan. Het antwoord is: ga naar Hebron."},
+   {"k":"text","text":"David verhuist met zijn gezin en zijn mannen. In Hebron zalven de mannen van Juda hem tot koning over Juda."},
+   {"k":"ask","q":"Wat doet David voordat hij vertrekt?","options":["Hij vraagt de HEER om raad","Hij verzamelt een groot leger","Hij overlegt met de familie van Saul"],"answer":0,"reply":"David laat de HEER de weg wijzen, ook nu zijn kans lijkt te komen."},
+   {"k":"text","text":"David hoort dat de mannen van Jabes Saul hebben begraven. Hij stuurt boden om hen te zegenen voor die trouwe daad. Hij vertelt ook dat hij nu koning van Juda is."}]},
+  {"title":"Een tweede koning","ref":"2 Samuël 2:8-17","icon":"crown","place":"Gibeon","visual":"none","beats":[
+   {"k":"text","text":"Abner heeft een ander plan. Hij maakt Sauls zoon Isboseth koning over de rest van Israël. Nu zijn er twee koningen."},
+   {"k":"text","text":"Bij een vijver in Gibeon komen de twee legers elkaar tegen. Abner leidt de ene kant, Joab de mannen van David."},
+   {"k":"text","text":"Eerst vechten twaalf jonge mannen van elke kant tegen elkaar. Ze sterven samen. Daarna volgt een zware strijd, en Abner verliest."}]},
+  {"title":"Asahel achter Abner aan","ref":"2 Samuël 2:18-24","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Joab heeft een broer, Asahel, die heel snel kan rennen. Hij achtervolgt Abner en wijkt niet opzij."},
+   {"k":"text","text":"Abner waarschuwt hem tot twee keer toe. Hij wil hem niet doden, want hoe kan hij Joab dan nog aankijken?"},
+   {"k":"ask","q":"Waarom wil Abner Asahel liever niet doden?","options":["Hij is te moe om verder te vechten","Hij denkt aan Asahels broer Joab","Asahel is een zoon van koning Saul"],"answer":1,"reply":"Abner ziet al aankomen dat dit kwaad bloed geeft."},
+   {"k":"text","text":"Asahel houdt niet op. Dan doodt Abner hem met zijn speer."}]},
+  {"title":"Genoeg","ref":"2 Samuël 2:24-32","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Joab en zijn andere broer Abisai gaan door met de achtervolging tot de zon ondergaat. Dan roept Abner vanaf een heuvel."},
+   {"k":"verse","passage":{"chapter":2,"from":26,"to":26}},
+   {"k":"text","text":"Joab blaast op de hoorn en de strijd stopt. Beide legers gaan naar huis. Asahel wordt begraven in Bethlehem."}]}]},
+ {"t":"map","stage":"Verhaallijn","title":"Twee hoofdsteden","focus":["Hebron","Mahanaim"],"notes":{"Hebron":"Hier is David koning over Juda.","Mahanaim":"Hierheen brengt Abner Isboseth."},"tasks":[{"q":"Waar wordt David tot koning gezalfd?","place":"Hebron","exp":"De mannen van Juda zalven David in Hebron."}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-2-samuel_2_volgorde","q":"Wat gebeurt er eerst, en wat daarna?","items":["David wordt koning van Juda","Isboseth wordt koning gemaakt","De twee legers vechten bij Gibeon","Joab laat de achtervolging stoppen"],"exp":"Na de twee kroningen komt het tot een gevecht, dat pas stopt als Abner roept en Joab blaast.","passage":{"chapter":2,"from":4,"to":28}},
+ {"t":"read","stage":"Lezen","wise":"Let op de vraag die Abner vanaf de heuvel roept. Wat ziet hij ineens in?","passages":[{"chapter":2,"from":18,"to":28}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_2_q1","kind":"Meerkeuze","q":"Waarom stuurt David boden naar de mannen van Jabes?","options":["Om hen te straffen voor hun steun aan Saul","Om soldaten te vragen voor de strijd tegen Abner","Om hen te zegenen omdat ze Saul begraven hebben"],"answer":2,"exp":"David waardeert hun trouw aan Saul en belooft hun goed te doen.","passage":{"chapter":2,"from":5,"to":6}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_2_q2","kind":"Waar of onwaar","q":"Na de dood van Saul volgt heel Israël meteen David als koning.","options":["Waar","Onwaar"],"answer":1,"exp":"Alleen Juda volgt David. De rest krijgt Isboseth als koning.","passage":{"chapter":2,"from":8,"to":10}},
+ {"t":"match","stage":"Begrip","id":"boek-2-samuel_2_koppel","pairs":[["Abner","Maakt Isboseth koning"],["Joab","Blaast op de hoorn om te stoppen"],["Asahel","Rent achter Abner aan"]],"exp":"Abner en Joab staan tegenover elkaar. Asahel, de broer van Joab, sterft in de strijd.","passage":{"chapter":2,"from":8,"to":28}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_2_q3","kind":"Denkvraag","q":"Wat maakt deze strijd extra pijnlijk?","options":["Mensen van hetzelfde volk vechten tegen elkaar","De Filistijnen winnen door deze strijd het land","David verliest zijn eigen zoon in het gevecht"],"answer":0,"exp":"Abner noemt de anderen hun broeders. Het is een strijd binnen Israël.","passage":{"chapter":2,"from":26,"to":27}},
+ {"t":"info","stage":"Verdieping","title":"Wachten op het hele koningschap","body":"David was al als jongen gezalfd door Samuël. Toch is hij nu eerst alleen koning over Juda, zeven en een half jaar lang. Wat God belooft, komt hier stap voor stap.","passages":[{"book":"1 Samuël","chapter":16,"from":13,"to":13}]},
+ {"t":"reflect","stage":"Verdieping","q":"Abner vraagt hoe lang het vechten nog moet duren. Waar zie jij dat doorgaan alleen meer schade geeft?"}]}

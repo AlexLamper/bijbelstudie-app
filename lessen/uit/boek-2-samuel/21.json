@@ -1,0 +1,333 @@
+{
+ "title": "Een gebroken eed",
+ "chapter": 21,
+ "book": "2 Samuël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een aanhangsel",
+   "body": "Met hoofdstuk 21 begint het slot van het boek. Het bevat losse verhalen, liederen en lijsten over David, niet per se op volgorde van tijd.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Gibeonieten",
+     "value": "Een volk in Israël, dat niet bij de Israëlieten hoorde"
+    },
+    {
+     "icon": "hand",
+     "label": "De oude eed",
+     "value": "Israël had hun gezworen hen te laten leven"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Waar ben je in het boek?",
+   "body": "Je komt nu in het laatste deel van 2 Samuël.",
+   "current": 3,
+   "parts": [
+    {
+     "icon": "crown",
+     "title": "Opkomst",
+     "range": "1-10",
+     "desc": "David wordt koning en krijgt Gods belofte."
+    },
+    {
+     "icon": "warning",
+     "title": "Bathseba",
+     "range": "11-12",
+     "desc": "Davids zonde en zijn belijdenis."
+    },
+    {
+     "icon": "road",
+     "title": "Gevolgen",
+     "range": "13-20",
+     "desc": "Geweld in het gezin, opstand en terugkeer."
+    },
+    {
+     "icon": "scroll",
+     "title": "Aanhangsel",
+     "range": "21-24",
+     "desc": "Verhalen, liederen en lijsten."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-2-samuel_21_context",
+   "kind": "Meerkeuze",
+   "q": "Wat had Israël aan de Gibeonieten beloofd?",
+   "options": [
+    "Dat zij koning mochten worden",
+    "Dat zij mochten blijven leven",
+    "Dat zij nooit hoefden te werken"
+   ],
+   "answer": 1,
+   "exp": "Er was een eed: de Israëlieten zouden de Gibeonieten niet doden.",
+   "passage": {
+    "chapter": 21,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 2 Samuël 21",
+   "scenes": [
+    {
+     "title": "Drie jaar honger",
+     "ref": "2 Samuël 21:1-6",
+     "icon": "grain",
+     "place": "Gibeon",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Er is drie jaar achter elkaar hongersnood. David zoekt de HEER. Het antwoord: het komt door Saul, die Gibeonieten heeft gedood."
+      },
+      {
+       "k": "text",
+       "text": "Saul brak daarmee de oude eed. David vraagt de Gibeonieten hoe hij dit kan goedmaken."
+      },
+      {
+       "k": "text",
+       "text": "Zij willen geen zilver of goud. Zij vragen om zeven mannen uit de familie van Saul, om hen op te hangen. David stemt toe."
+      },
+      {
+       "k": "ask",
+       "q": "Waardoor is er volgens dit hoofdstuk hongersnood?",
+       "options": [
+        "Door Sauls geweld tegen de Gibeonieten",
+        "Door de opstand van Seba",
+        "Door een oorlog met de Filistijnen"
+       ],
+       "answer": 0,
+       "reply": "De daad van een vroegere koning drukt nog op het land."
+      }
+     ]
+    },
+    {
+     "title": "Rizpa houdt de wacht",
+     "ref": "2 Samuël 21:7-11",
+     "icon": "heart",
+     "place": "Gibea",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David spaart Mefiboseth, de zoon van Jonathan, vanwege de eed die hij met Jonathan had gezworen. Zeven andere nakomelingen van Saul worden ter dood gebracht."
+      },
+      {
+       "k": "text",
+       "text": "Twee van hen zijn zonen van Rizpa. Zij spreidt een rouwkleed uit op de rots en blijft bij de lichamen."
+      },
+      {
+       "k": "text",
+       "text": "Lange tijd jaagt ze de vogels en de wilde dieren weg, tot er regen valt. David hoort wat zij doet."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet Rizpa bij de lichamen?",
+       "options": [
+        "Zij vraagt de koning om geld",
+        "Zij beschermt ze tegen vogels en dieren",
+        "Zij vlucht naar een andere stad"
+       ],
+       "answer": 1,
+       "reply": "Meer kan ze niet doen. Zo bewaakt ze hun waardigheid."
+      }
+     ]
+    },
+    {
+     "title": "Een graf voor Saul",
+     "ref": "2 Samuël 21:12-14",
+     "icon": "mountain",
+     "place": "Zela",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David haalt de beenderen van Saul en Jonathan op uit Jabes. Ook de beenderen van de zeven worden verzameld."
+      },
+      {
+       "k": "text",
+       "text": "Saul en Jonathan krijgen een plek in het familiegraf in Benjamin. Daarna verhoort God de gebeden voor het land."
+      }
+     ]
+    },
+    {
+     "title": "De lamp van Israël",
+     "ref": "2 Samuël 21:15-22",
+     "icon": "star",
+     "place": "Gob",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Er is weer oorlog met de Filistijnen. David raakt uitgeput, en een sterke strijder wil hem doden. Abisai komt op tijd te hulp."
+      },
+      {
+       "k": "text",
+       "text": "Davids mannen zweren dat hij niet meer mee mag vechten. Zij willen niet dat de lamp van Israël uitgaat."
+      },
+      {
+       "k": "text",
+       "text": "Daarna verslaan Davids mannen nog meer reusachtige strijders."
+      },
+      {
+       "k": "ask",
+       "q": "Wat bedoelen de mannen met de lamp van Israël?",
+       "options": [
+        "Het licht in de tent van de ark",
+        "Een vuur dat de weg wijst in de nacht",
+        "David zelf, die voor het volk onmisbaar is"
+       ],
+       "answer": 2,
+       "reply": "Als David valt, gaat voor Israël het licht uit, zo zien zij het."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-2-samuel_21_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Er komt hongersnood in het land",
+    "De Gibeonieten zeggen wat zij willen",
+    "Rizpa waakt bij haar zonen",
+    "David begraaft Saul en Jonathan"
+   ],
+   "exp": "De honger (vers 1), het verzoek (6), de wake (10) en het graf (14).",
+   "passage": {
+    "chapter": 21,
+    "from": 1,
+    "to": 14
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Volg Rizpa. Er staat geen woord van haar bij; let op wat haar daden bij David in gang zetten.",
+   "passages": [
+    {
+     "chapter": 21,
+     "from": 7,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-samuel_21_mefiboseth",
+   "kind": "Meerkeuze",
+   "q": "Waarom spaart David Mefiboseth, de zoon van Jonathan?",
+   "options": [
+    "Omdat Mefiboseth koning wil worden",
+    "Omdat David en Jonathan elkaar iets gezworen hadden",
+    "Omdat de Gibeonieten hem niet kennen"
+   ],
+   "answer": 1,
+   "exp": "David houdt zich aan zijn eed, juist in een verhaal over een gebroken eed.",
+   "passage": {
+    "chapter": 21,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-samuel_21_waar",
+   "kind": "Waar of onwaar",
+   "q": "De Gibeonieten willen vooral zilver en goud als vergoeding.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Zij zeggen dat het hun niet om zilver en goud gaat (21:4).",
+   "passage": {
+    "chapter": 21,
+    "from": 4,
+    "to": 4
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-samuel_21_lamp",
+   "kind": "Meerkeuze",
+   "q": "Waarom mag David niet meer mee ten strijde?",
+   "options": [
+    "Zijn mannen willen hem niet verliezen",
+    "De HEER is boos op hem",
+    "Hij wil liever in Jeruzalem blijven"
+   ],
+   "answer": 0,
+   "exp": "Na het gevaar zweren zijn mannen dat hij thuis moet blijven (21:17).",
+   "passage": {
+    "chapter": 21,
+    "from": 15,
+    "to": 17
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-2-samuel_21_koppel",
+   "pairs": [
+    [
+     "Saul",
+     "doodde Gibeonieten"
+    ],
+    [
+     "Rizpa",
+     "waakt bij de doden"
+    ],
+    [
+     "Abisai",
+     "redt David in de strijd"
+    ]
+   ],
+   "exp": "Drie mensen uit dit hoofdstuk en hun daden.",
+   "passage": {
+    "chapter": 21,
+    "from": 1,
+    "to": 17
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een moeilijk verhaal",
+   "body": "Dat zonen sterven om wat Saul deed, is voor veel lezers zwaar. De tekst zegt dat de honger door Sauls daad komt; het verzoek om de zeven mannen komt van de Gibeonieten. Uitleggers denken hier verschillend over."
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Waar de eed vandaan komt",
+   "body": "In de tijd van Jozua sloot Israël vrede met de Gibeonieten, nadat die een list hadden gebruikt. Toch hield Israël zich aan het gezworen woord.",
+   "passages": [
+    {
+     "book": "Jozua",
+     "chapter": 9,
+     "from": 18,
+     "to": 20
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Een oude belofte blijkt nog altijd te tellen. Hoe ga jij om met je woord als het al lang geleden gegeven is?"
+  }
+ ]
+}

@@ -1,0 +1,317 @@
+{
+ "title": "Een weesmeisje krijgt een kroon",
+ "chapter": 2,
+ "book": "Esther",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "De plaats is leeg",
+   "body": "Vasthi mag niet meer bij de koning komen. Nu leer je twee mensen kennen die heel belangrijk worden. Zij horen bij de Joden die in het Perzische rijk wonen.",
+   "facts": [
+    {
+     "icon": "road",
+     "label": "Weggevoerd",
+     "value": "Veel Joden moesten ooit van Jeruzalem naar Babel"
+    },
+    {
+     "icon": "people",
+     "label": "Ver van huis",
+     "value": "Ook later wonen er nog Joden in vreemde landen"
+    },
+    {
+     "icon": "crown",
+     "label": "Lege plaats",
+     "value": "Er is nog geen nieuwe koningin"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-esther_2_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom wonen er Joden ver van Jeruzalem?",
+   "options": [
+    "Zij zochten werk aan het hof",
+    "Hun voorouders zijn weggevoerd",
+    "De koning had hen uitgenodigd"
+   ],
+   "answer": 1,
+   "exp": "Veel Joden zijn ooit door de koning van Babel weggevoerd (2:6).",
+   "passage": {
+    "chapter": 2,
+    "from": 5,
+    "to": 6
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Esther 2",
+   "scenes": [
+    {
+     "title": "Een nieuwe koningin gezocht",
+     "ref": "Esther 2:1-4",
+     "icon": "search",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Als zijn boosheid over is, denkt de koning weer aan Vasthi en aan wat over haar besloten is."
+      },
+      {
+       "k": "text",
+       "text": "Zijn dienaren hebben een plan. Uit het hele rijk moeten mooie jonge vrouwen naar Susan komen. Wie de koning het beste bevalt, wordt koningin. De dienaar Hegai zorgt voor hen."
+      }
+     ]
+    },
+    {
+     "title": "Mordechai en Esther",
+     "ref": "Esther 2:5-11",
+     "icon": "family",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "In Susan woont Mordechai, een Jood. Zijn familie is uit Jeruzalem weggevoerd."
+      },
+      {
+       "k": "text",
+       "text": "Hij zorgt voor Esther, de dochter van zijn oom. Zij heet ook Hadassa. Haar ouders zijn gestorven en Mordechai heeft haar als dochter aangenomen."
+      },
+      {
+       "k": "ask",
+       "q": "Wie is Mordechai voor Esther?",
+       "options": [
+        "Haar neef, die haar als dochter opvoedt",
+        "Haar vader, die bij het paleis werkt",
+        "Haar man, die uit Jeruzalem komt"
+       ],
+       "answer": 0,
+       "reply": "Hij is familie en neemt de plaats van haar ouders in."
+      },
+      {
+       "k": "text",
+       "text": "Ook Esther wordt naar het paleis gebracht. Zij vertelt niet bij welk volk ze hoort, omdat Mordechai dat gezegd heeft. Elke dag loopt hij langs om te horen hoe het met haar gaat."
+      }
+     ]
+    },
+    {
+     "title": "Esther wordt koningin",
+     "ref": "Esther 2:12-18",
+     "icon": "crown",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De vrouwen worden een jaar lang verzorgd met olie en geurige kruiden. Daarna gaat ieder op haar beurt naar de koning."
+      },
+      {
+       "k": "text",
+       "text": "Als Esther aan de beurt is, vraagt ze alleen mee wat Hegai haar aanraadt. Iedereen die haar ziet, mag haar graag."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 17,
+        "to": 17
+       }
+      },
+      {
+       "k": "text",
+       "text": "De koning viert dit met een groot feest voor Esther en deelt geschenken uit."
+      }
+     ]
+    },
+    {
+     "title": "Een complot ontdekt",
+     "ref": "Esther 2:19-23",
+     "icon": "warning",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mordechai zit in de poort van de koning. Daar merkt hij dat twee dienaren, Bigthan en Theres, de koning kwaad willen doen."
+      },
+      {
+       "k": "text",
+       "text": "Hij laat het Esther weten. Zij vertelt het de koning en noemt Mordechai als degene die het ontdekte."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet Esther met het bericht van Mordechai?",
+       "options": [
+        "Ze houdt het geheim",
+        "Ze waarschuwt de twee dienaren",
+        "Ze vertelt het de koning in zijn naam"
+       ],
+       "answer": 2,
+       "reply": "De zaak blijkt waar. De twee worden gestraft en alles wordt in het boek van de koning geschreven."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "De lange weg van een familie",
+   "focus": [
+    "Jeruzalem",
+    "Babel",
+    "Susa"
+   ],
+   "notes": {
+    "Jeruzalem": "Van hier werd de familie van Mordechai weggevoerd (2:6).",
+    "Babel": "De koning van Babel voerde de mensen weg (2:6).",
+    "Susa": "Hier wonen Mordechai en Esther nu (2:5-8)."
+   },
+   "tasks": [
+    {
+     "q": "Uit welke stad werd de familie weggevoerd?",
+     "place": "Jeruzalem",
+     "exp": "Nebukadnezar voerde mensen weg uit Jeruzalem (2:6)."
+    },
+    {
+     "q": "In welke stad staat het paleis waar Esther komt?",
+     "place": "Susa",
+     "exp": "De vrouwen worden naar de burcht van Susan gebracht (2:8)."
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-esther_2_volgorde",
+   "q": "Zet het verhaal van Esther op volgorde",
+   "items": [
+    "De dienaren bedenken een zoektocht",
+    "Esther wordt naar het paleis gebracht",
+    "De koning zet haar de kroon op",
+    "Mordechai ontdekt een complot"
+   ],
+   "exp": "Eerst het plan, dan Esther in het paleis, daarna de kroon en tot slot het complot.",
+   "passage": {
+    "chapter": 2,
+    "from": 2,
+    "to": 23
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk naar wat Esther doet omdat Mordechai het haar gezegd heeft. Dat komt meer dan eens terug.",
+   "passages": [
+    {
+     "chapter": 2,
+     "from": 5,
+     "to": 11
+    },
+    {
+     "chapter": 2,
+     "from": 19,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-esther_2_begrip",
+   "kind": "Meerkeuze",
+   "q": "Wie zorgt voor Esther sinds haar ouders gestorven zijn?",
+   "options": [
+    "Hegai",
+    "De koning",
+    "Mordechai"
+   ],
+   "answer": 2,
+   "exp": "Mordechai nam haar aan als zijn dochter (2:7).",
+   "passage": {
+    "chapter": 2,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-esther_2_geheim",
+   "kind": "Meerkeuze",
+   "q": "Wat houdt Esther in het paleis voor zich?",
+   "options": [
+    "Dat ze Hegai niet vertrouwt",
+    "Bij welk volk en welke familie ze hoort",
+    "Dat ze liever weer naar huis wil"
+   ],
+   "answer": 1,
+   "exp": "Mordechai heeft haar gezegd niet te vertellen wie haar volk is (2:10, 20).",
+   "passage": {
+    "chapter": 2,
+    "from": 10,
+    "to": 10
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-esther_2_koppel",
+   "pairs": [
+    [
+     "Hegai",
+     "zorgt voor de jonge vrouwen"
+    ],
+    [
+     "Mordechai",
+     "voedde Esther op"
+    ],
+    [
+     "Bigthan en Theres",
+     "willen de koning kwaad doen"
+    ]
+   ],
+   "exp": "Hegai is de opzichter, Mordechai de pleegvader en de twee dienaren beramen een aanslag.",
+   "passage": {
+    "chapter": 2,
+    "from": 3,
+    "to": 21
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-esther_2_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom is het verhaal over het complot belangrijk om te onthouden?",
+   "options": [
+    "Mordechai krijgt meteen een hoge baan als beloning",
+    "Esther verliest daardoor haar plaats als koningin",
+    "Mordechai redt de koning en dat wordt opgeschreven"
+   ],
+   "answer": 2,
+   "exp": "Van een beloning lezen we hier niets. Wel staat de daad in het boek van de koning (2:23).",
+   "passage": {
+    "chapter": 2,
+    "from": 22,
+    "to": 23
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Twee namen",
+   "body": "Esther heeft een Joodse naam, Hadassa, en de naam Esther. Zo leeft zij in twee werelden: die van haar eigen volk en die van het Perzische hof. In het paleis kent men alleen de ene kant. Later in het boek wordt dat heel belangrijk."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Esther komt in een situatie die zij niet zelf koos. Waar in jouw leven ben jij ergens terechtgekomen zonder dat te plannen?"
+  }
+ ]
+}

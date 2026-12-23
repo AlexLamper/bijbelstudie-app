@@ -1,0 +1,312 @@
+{
+ "title": "De wijze vrouw van Abel",
+ "chapter": 20,
+ "book": "2 Samuël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Meteen weer onrust",
+   "body": "David is op weg terug, maar de stammen van Israël en Juda hebben ruzie om hem. Iemand maakt daar gebruik van.",
+   "facts": [
+    {
+     "icon": "warning",
+     "label": "Seba",
+     "value": "Een man uit de stam Benjamin die een opstand begint"
+    },
+    {
+     "icon": "people",
+     "label": "Amasa",
+     "value": "De nieuwe legeraanvoerder, die David boven Joab heeft gekozen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-2-samuel_20_context",
+   "kind": "Meerkeuze",
+   "q": "In welke situatie begint Seba zijn opstand?",
+   "options": [
+    "Terwijl de stammen ruzie hebben om de koning",
+    "Terwijl David oorlog voert in Egypte",
+    "Terwijl het hele volk feestviert"
+   ],
+   "answer": 0,
+   "exp": "De verdeeldheid tussen Israël en Juda geeft Seba zijn kans.",
+   "passage": {
+    "chapter": 20,
+    "from": 1,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 2 Samuël 20",
+   "scenes": [
+    {
+     "title": "Een hoorn en een leus",
+     "ref": "2 Samuël 20:1-3",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Seba blaast op een hoorn en roept dat Israël niets met David te maken heeft. Iedereen moet naar huis gaan."
+      },
+      {
+       "k": "text",
+       "text": "De mannen van Israël lopen achter Seba aan. De mannen van Juda blijven bij David en brengen hem naar Jeruzalem."
+      },
+      {
+       "k": "ask",
+       "q": "Wie blijven David trouw?",
+       "options": [
+        "De mannen van Benjamin",
+        "De mannen van Juda",
+        "Alle stammen samen"
+       ],
+       "answer": 1,
+       "reply": "Juda is Davids eigen stam. De andere stammen haken af."
+      }
+     ]
+    },
+    {
+     "title": "Amasa komt te laat",
+     "ref": "2 Samuël 20:4-13",
+     "icon": "road",
+     "place": "Gibeon",
+     "visual": "map",
+     "mapPlaces": [
+      "Jeruzalem"
+     ],
+     "beats": [
+      {
+       "k": "text",
+       "text": "David geeft Amasa drie dagen om het leger van Juda te verzamelen. Amasa haalt dat niet. Daarom stuurt David Abisai achter Seba aan, en Joabs mannen gaan mee."
+      },
+      {
+       "k": "text",
+       "text": "Bij Gibeon komt Amasa hen tegemoet. Joab groet hem als een broeder en doet alsof hij hem wil kussen."
+      },
+      {
+       "k": "text",
+       "text": "Amasa let niet op het zwaard in Joabs hand. Joab doodt hem, en de achtervolging gaat door."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe kan Joab Amasa zo verrassen?",
+       "options": [
+        "Hij valt hem 's nachts aan in zijn tent",
+        "Hij laat anderen het werk doen",
+        "Hij doet alsof hij hem vriendelijk begroet"
+       ],
+       "answer": 2,
+       "reply": "Het is verraad: de groet is vals. Amasa had Joabs plaats gekregen."
+      }
+     ]
+    },
+    {
+     "title": "Een stad belegerd",
+     "ref": "2 Samuël 20:14-19",
+     "icon": "house",
+     "place": "Abel-beth-maacah",
+     "visual": "map",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Seba zit in de stad Abel-Beth-Maächa, ver in het noorden. Joabs leger omsingelt de stad en begint de muur af te breken."
+      },
+      {
+       "k": "text",
+       "text": "Dan roept een wijze vrouw vanaf de stad. Ze wil met Joab praten."
+      },
+      {
+       "k": "text",
+       "text": "Ze zegt dat haar stad vreedzaam en trouw is, en een moeder in Israël. Waarom wil hij verwoesten wat van de HEER is?"
+      }
+     ]
+    },
+    {
+     "title": "Eén man in plaats van een stad",
+     "ref": "2 Samuël 20:20-26",
+     "icon": "people",
+     "place": "Abel-beth-maacah",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Joab zegt dat hij de stad niet wil vernielen. Hij zoekt alleen Seba, die tegen de koning is opgestaan."
+      },
+      {
+       "k": "text",
+       "text": "De vrouw overlegt met het volk. Seba wordt gedood en zijn hoofd gaat over de muur. Joab trekt weg. Zo blijft de stad gespaard."
+      },
+      {
+       "k": "text",
+       "text": "Het hoofdstuk eindigt met een lijst van Davids bestuurders. Joab staat weer aan het hoofd van het leger."
+      },
+      {
+       "k": "ask",
+       "q": "Wat bereikt de wijze vrouw?",
+       "options": [
+        "Seba mag vrij vertrekken",
+        "De stad wordt niet verwoest",
+        "Amasa krijgt zijn ambt terug"
+       ],
+       "answer": 1,
+       "reply": "Door te praten voorkomt zij dat een hele stad moet boeten voor één man."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "De achtervolging",
+   "focus": [
+    "Jeruzalem",
+    "Gibeon",
+    "Abel-beth-maacah"
+   ],
+   "notes": {
+    "Jeruzalem": "Hier komt David weer thuis",
+    "Gibeon": "Hier ontmoeten Joab en Amasa elkaar",
+    "Abel-beth-maacah": "Hier zoekt Seba bescherming"
+   },
+   "tasks": [
+    {
+     "q": "Waar praat de wijze vrouw met Joab?",
+     "place": "Abel-beth-maacah",
+     "exp": "Joab belegert Seba in die stad, en de vrouw roept hem vanaf de stad (20:15-16)."
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-2-samuel_20_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Seba roept op om David te verlaten",
+    "Joab doodt Amasa",
+    "Het leger belegert Abel",
+    "Joab keert terug naar Jeruzalem"
+   ],
+   "exp": "De oproep (vers 1), de dood van Amasa (10), het beleg (15) en de terugkeer (22).",
+   "passage": {
+    "chapter": 20,
+    "from": 1,
+    "to": 22
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Luister naar het gesprek bij de muur. Met welke woorden brengt de vrouw Joab tot nadenken?",
+   "passages": [
+    {
+     "chapter": 20,
+     "from": 15,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-samuel_20_vrouw",
+   "kind": "Denkvraag",
+   "q": "Waarom is het optreden van de vrouw wijs?",
+   "options": [
+    "Zij praat eerst en redt zo veel levens",
+    "Zij verstopt Seba tot het leger weg is",
+    "Zij stuurt de mannen van de stad de strijd in"
+   ],
+   "answer": 0,
+   "exp": "Zij zoekt het gesprek, hoort wat Joab wil en overlegt met haar stad (20:22).",
+   "passage": {
+    "chapter": 20,
+    "from": 16,
+    "to": 22
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-samuel_20_waar",
+   "kind": "Waar of onwaar",
+   "q": "Joab wil de hele stad verwoesten, ook als Seba wordt uitgeleverd.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Joab zegt dat hij zal vertrekken als alleen Seba wordt overgegeven (20:21).",
+   "passage": {
+    "chapter": 20,
+    "from": 20,
+    "to": 21
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-samuel_20_amasa",
+   "kind": "Meerkeuze",
+   "q": "Wat gaat er mis met de opdracht van Amasa?",
+   "options": [
+    "Hij sluit zich aan bij Seba",
+    "Hij is niet binnen de gestelde tijd terug",
+    "Hij weigert David te gehoorzamen"
+   ],
+   "answer": 1,
+   "exp": "David had hem drie dagen gegeven, maar Amasa haalt dat niet (20:4-5).",
+   "passage": {
+    "chapter": 20,
+    "from": 4,
+    "to": 5
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-2-samuel_20_koppel",
+   "pairs": [
+    [
+     "Seba",
+     "begint een opstand"
+    ],
+    [
+     "Amasa",
+     "is niet op tijd terug"
+    ],
+    [
+     "De wijze vrouw",
+     "spreekt voor haar stad"
+    ]
+   ],
+   "exp": "Drie hoofdpersonen uit dit hoofdstuk.",
+   "passage": {
+    "chapter": 20,
+    "from": 1,
+    "to": 19
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Joab: trouw en gevaarlijk",
+   "body": "Joab vecht voor David, maar gaat ook zijn eigen weg. Hij doodde Absalom tegen de wens van de koning, en nu Amasa, die zijn plaats had gekregen. Toch staat hij aan het slot weer boven het leger. De tekst vertelt het zonder het goed te praten."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "De vrouw gaat het gesprek aan terwijl de muur al wordt afgebroken. Waar zou jij eerst kunnen praten voordat iets uit de hand loopt?"
+  }
+ ]
+}

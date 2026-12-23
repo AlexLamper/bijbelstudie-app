@@ -1,0 +1,268 @@
+{
+ "title": "Mordechai, de tweede man",
+ "chapter": 10,
+ "book": "Esther",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een kort slot",
+   "body": "Het laatste hoofdstuk heeft maar drie verzen. Het kijkt naar de koning en vooral naar Mordechai. Eerder zat hij in de poort en kwam hij daar in rouwkleding. Nu staat hij hoog.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Koning",
+     "value": "Ahasveros"
+    },
+    {
+     "icon": "people",
+     "label": "Hoofdpersoon van het slot",
+     "value": "Mordechai"
+    },
+    {
+     "icon": "book",
+     "label": "Verwijzing",
+     "value": "De kronieken van Medië en Perzië"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-esther_10_context",
+   "kind": "Meerkeuze",
+   "q": "Op wie richt het slot van Esther vooral de aandacht?",
+   "options": [
+    "Op Haman",
+    "Op Vasthi",
+    "Op Mordechai"
+   ],
+   "answer": 2,
+   "exp": "Twee van de drie verzen spreken over de grootheid van Mordechai.",
+   "passage": {
+    "chapter": 10,
+    "from": 2,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Esther 10",
+   "scenes": [
+    {
+     "title": "Het rijk gaat door",
+     "ref": "Esther 10:1",
+     "icon": "crown",
+     "place": "Perzië",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Koning Ahasveros legt een belasting op aan het land en aan de eilanden in de zee."
+      },
+      {
+       "k": "text",
+       "text": "Zijn rijk is dus nog altijd groot en machtig. Voor de Joden blijft het een leven onder een vreemde koning."
+      }
+     ]
+    },
+    {
+     "title": "Opgeschreven",
+     "ref": "Esther 10:2",
+     "icon": "book",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De grote daden van de koning staan in de kronieken van de koningen van Medië en Perzië."
+      },
+      {
+       "k": "text",
+       "text": "Daar staat ook hoe groot de koning Mordechai heeft gemaakt."
+      },
+      {
+       "k": "ask",
+       "q": "Wat staat er volgens dit vers in de kronieken?",
+       "options": [
+        "De daden van de koning en de grootheid van Mordechai",
+        "De namen van alle jonge vrouwen uit het rijk",
+        "De regels voor het vieren van een feest"
+       ],
+       "answer": 0,
+       "reply": "De verteller wijst naar een bron waar zijn lezers meer konden vinden."
+      }
+     ]
+    },
+    {
+     "title": "Goed voor zijn volk",
+     "ref": "Esther 10:3",
+     "icon": "heart",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mordechai is de tweede man na de koning. Bij de Joden is hij groot en de meesten van hen houden van hem."
+      },
+      {
+       "k": "text",
+       "text": "Hij gebruikt zijn plaats niet voor zichzelf alleen. Hij zoekt het goede voor zijn volk en komt op voor hun welzijn."
+      },
+      {
+       "k": "ask",
+       "q": "Waarvoor gebruikt Mordechai zijn hoge plaats?",
+       "options": [
+        "Om zelf koning te worden",
+        "Om het goede voor zijn volk te zoeken",
+        "Om de belasting af te schaffen"
+       ],
+       "answer": 1,
+       "reply": "Zo eindigt het boek: met iemand die macht gebruikt om anderen te dienen."
+      }
+     ]
+    },
+    {
+     "title": "Terugblik",
+     "ref": "Esther 10:3",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Denk even terug. Eerst werd Esther koningin. Toen maakte Haman een plan tegen de Joden."
+      },
+      {
+       "k": "text",
+       "text": "Daarna waagde Esther haar leven. Ze noemde Haman de vijand en hij viel. Ten slotte werden de Joden gered en staat Mordechai naast de koning."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-esther_10_volgorde",
+   "q": "Zet het hele verhaal op volgorde",
+   "items": [
+    "Esther wordt koningin",
+    "Haman maakt een plan tegen de Joden",
+    "Esther noemt Haman de vijand",
+    "Mordechai is de tweede na de koning"
+   ],
+   "exp": "Zo loopt de lijn van het boek, van het paleis tot het slot.",
+   "passage": {
+    "chapter": 10,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Het zijn maar drie verzen. Lees het laatste twee keer en tel wat er over Mordechai wordt gezegd.",
+   "passages": [
+    {
+     "chapter": 10,
+     "from": 1,
+     "to": 3
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-esther_10_begrip",
+   "kind": "Meerkeuze",
+   "q": "Hoe kijken de meeste Joden naar Mordechai?",
+   "options": [
+    "Ze wantrouwen zijn macht",
+    "Ze houden van hem",
+    "Ze kennen hem nauwelijks"
+   ],
+   "answer": 1,
+   "exp": "Hij is groot bij de Joden en geliefd bij de meesten van hen (10:3).",
+   "passage": {
+    "chapter": 10,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-esther_10_waar",
+   "kind": "Waar of onwaar",
+   "q": "Aan het eind van het boek is Mordechai koning van Perzië.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij is de tweede man, na koning Ahasveros (10:3).",
+   "passage": {
+    "chapter": 10,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-esther_10_koppel",
+   "pairs": [
+    [
+     "Ahasveros",
+     "legt belasting op"
+    ],
+    [
+     "De kronieken",
+     "bewaren wat er gebeurd is"
+    ],
+    [
+     "Mordechai",
+     "komt op voor zijn volk"
+    ]
+   ],
+   "exp": "Elk vers van het slot heeft zijn eigen onderwerp.",
+   "passage": {
+    "chapter": 10,
+    "from": 1,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-esther_10_denk",
+   "kind": "Denkvraag",
+   "q": "Welk verschil met Haman valt op?",
+   "options": [
+    "Mordechai wil geen hoge plaats hebben",
+    "Mordechai zoekt met zijn macht het goede voor anderen",
+    "Mordechai krijgt minder aanzien bij zijn volk"
+   ],
+   "answer": 1,
+   "exp": "Haman gebruikte zijn plaats tegen een volk. Mordechai zet zich in voor zijn volk (10:3).",
+   "passage": {
+    "chapter": 10,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Gered in den vreemde",
+   "body": "Het boek eindigt niet met een terugkeer naar Jeruzalem. De Joden blijven in het Perzische rijk. Toch zijn ze bewaard. Veel lezers zien daarin dat God zijn volk ook ver van huis niet loslaat, al noemt het boek zijn naam niet."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Nu je het hele boek kent: welk moment blijft je het meest bij, en waarom?"
+  }
+ ]
+}

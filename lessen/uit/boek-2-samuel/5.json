@@ -1,0 +1,30 @@
+{"title":"Koning over heel Israël","chapter":5,"book":"2 Samuël","steps":[
+ {"t":"info","stage":"Context","title":"Het wachten is voorbij","body":"Isboseth is dood. David is al jaren koning over Juda, vanuit Hebron. Nu komen de andere stammen van Israël naar hem toe.","facts":[
+  {"icon":"people","label":"Stammen","value":"De familiegroepen waaruit het volk Israël bestaat"},
+  {"icon":"house","label":"Jebusieten","value":"Het volk dat dan nog in Jeruzalem woont"},
+  {"icon":"warning","label":"Filistijnen","value":"Oude vijanden van Israël"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-samuel_5_context","kind":"Meerkeuze","q":"Over wie was David tot nu toe koning?","options":["Over de Filistijnen","Alleen over Juda","Over alle stammen"],"answer":1,"exp":"David regeerde vanuit Hebron over Juda. Nu pas komen de andere stammen erbij.","passage":{"chapter":5,"from":5,"to":5}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Samuël 5","scenes":[
+  {"title":"De stammen komen","ref":"2 Samuël 5:1-5","icon":"crown","place":"Hebron","visual":"none","beats":[
+   {"k":"text","text":"Alle stammen komen naar Hebron. Ze zeggen dat ze familie van David zijn. Ook toen Saul koning was, ging David al voor hen uit."},
+   {"k":"text","text":"Ze weten ook wat de HEER tegen David zei: hij zal voor het volk zorgen als een herder en hun leider zijn."},
+   {"k":"verse","passage":{"chapter":5,"from":2,"to":2}},
+   {"k":"text","text":"David sluit een verbond met de leiders, en ze zalven hem tot koning over heel Israël."},
+   {"k":"ask","q":"Met welk beeld wordt Davids taak beschreven?","options":["Een herder die voor zijn volk zorgt","Een rechter die alleen maar straft","Een koopman die rijkdom verzamelt"],"answer":0,"reply":"David was als jongen herder. Nu moet hij zo voor mensen zorgen."}]},
+  {"title":"Jeruzalem","ref":"2 Samuël 5:6-12","icon":"house","place":"Jeruzalem","visual":"photo","mapPlaces":[],"beats":[
+   {"k":"text","text":"David trekt naar Jeruzalem. De Jebusieten spotten: hij komt er nooit in. Toch neemt David de burcht Sion in. Een burcht is een sterke vesting."},
+   {"k":"text","text":"Hij gaat er wonen en het heet voortaan de stad van David. Koning Hiram van Tyrus stuurt hout en vakmensen om een paleis te bouwen."},
+   {"k":"text","text":"David wordt steeds machtiger, want de HEER is met hem. David beseft dat de HEER hem koning heeft gemaakt ter wille van zijn volk Israël."},
+   {"k":"ask","q":"Voor wie maakt de HEER Davids koningschap groot?","options":["Voor zijn volk Israël","Voor koning Hiram","Voor David alleen"],"answer":0,"reply":"David krijgt zijn macht niet voor zichzelf. Het gaat om het volk."}]},
+  {"title":"De Filistijnen komen","ref":"2 Samuël 5:17-25","icon":"pray","place":"Dal van Refaïm","visual":"none","beats":[
+   {"k":"text","text":"De Filistijnen horen dat David koning is en trekken op. David vraagt de HEER of hij moet gaan. Het antwoord is ja, en David wint."},
+   {"k":"text","text":"De vijanden komen terug. David vraagt het opnieuw. Nu zegt de HEER: ga niet recht op hen af, maar trek om hen heen."},
+   {"k":"text","text":"David moet wachten op een geluid als van voetstappen in de boomtoppen. Dan gaat de HEER voor hem uit. David doet precies wat Hij zegt en wint weer."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-2-samuel_5_volgorde","q":"Zet deze gebeurtenissen op volgorde.","items":["De stammen zalven David","David neemt de burcht Sion in","Hiram stuurt hout en vakmensen","David vraagt de HEER om raad voor de strijd"],"exp":"Zo vertelt het hoofdstuk het: eerst het koningschap, dan de stad en het paleis, daarna de oorlog.","passage":{"chapter":5,"from":3,"to":19}},
+ {"t":"read","stage":"Lezen","wise":"Vergelijk de twee gevechten. David vraagt twee keer om raad. Is het antwoord hetzelfde?","passages":[{"chapter":5,"from":17,"to":25}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_5_q1","kind":"Meerkeuze","q":"Waarom wordt David steeds groter?","options":["Omdat hij het grootste leger heeft","Omdat de HEER met hem is","Omdat koning Hiram hem beschermt"],"answer":1,"exp":"Het hoofdstuk noemt één reden: de HEER is met David.","passage":{"chapter":5,"from":10,"to":10}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_5_q2","kind":"Waar of onwaar","q":"Na de eerste overwinning vraagt David niet meer om raad.","options":["Waar","Onwaar"],"answer":1,"exp":"Ook de tweede keer vraagt hij het de HEER, en hij krijgt een ander plan.","passage":{"chapter":5,"from":23,"to":23}},
+ {"t":"match","stage":"Begrip","id":"boek-2-samuel_5_koppel","pairs":[["Hebron","Hier zalven de stammen David"],["Jeruzalem","Wordt de stad van David"],["Tyrus","Vandaar komt hout voor het paleis"]],"exp":"Met Jeruzalem krijgt David een nieuwe hoofdstad, met hulp uit Tyrus voor zijn huis.","passage":{"chapter":5,"from":1,"to":11}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_5_q3","kind":"Denkvraag","q":"Wat valt op aan David bij de strijd tegen de Filistijnen?","options":["Hij vraagt eerst de HEER en doet dan wat Hij zegt","Hij gebruikt steeds hetzelfde slimme plan","Hij wacht tot de vijand vanzelf vertrekt"],"answer":0,"exp":"David gaat niet af op zijn eerste succes. Hij luistert opnieuw.","passage":{"chapter":5,"from":19,"to":25}},
+ {"t":"info","stage":"Verdieping","title":"Waarom juist Jeruzalem","body":"Jeruzalem ligt tussen Juda en de andere stammen en was nog van geen van beide. Veel uitleggers denken dat David daarom deze stad koos. Later staat hier de tempel."},
+ {"t":"reflect","stage":"Verdieping","q":"David vraagt opnieuw om raad, ook als iets eerder al goed ging. Waar ga jij snel op de automaat?"}]}

@@ -1,0 +1,37 @@
+{"title":"Rouw om Saul en Jonathan","chapter":1,"book":"2 Samuël","steps":[
+ {"t":"info","stage":"Context","title":"Een nieuw boek begint","body":"2 Samuël vertelt over David als koning. Het gaat verder waar 1 Samuël stopt: koning Saul is in een strijd tegen de Filistijnen gestorven. Saul had David jarenlang achtervolgd.","facts":[
+  {"icon":"pen","label":"Schrijver","value":"Onbekend. Het boek noemt geen naam."},
+  {"icon":"calendar","label":"Tijd","value":"De definitieve vorm is waarschijnlijk uit de 7e of 6e eeuw voor Christus"},
+  {"icon":"people","label":"Eerste lezers","value":"Het volk Israël, lang na de tijd van David"},
+  {"icon":"scroll","label":"Stijl","value":"Geschiedenis in verhalen, met ook liederen en gebeden"}]},
+ {"t":"outline","stage":"Context","title":"Waar ben je in het boek?","body":"Je begint in deel 1. David moet nog koning worden.","current":0,"parts":[
+  {"icon":"crown","title":"Opkomst","range":"1-10","desc":"David wordt koning, en God doet hem een grote belofte."},
+  {"icon":"warning","title":"Bathseba","range":"11-12","desc":"David gaat zwaar in de fout en wordt daarop aangesproken."},
+  {"icon":"road","title":"Gevolgen","range":"13-20","desc":"Grote problemen in Davids gezin en een opstand."},
+  {"icon":"book","title":"Aanhangsel","range":"21-24","desc":"Verhalen, liederen en de helden van David."}]},
+ {"t":"mc","stage":"Context","id":"boek-2-samuel_1_context","kind":"Meerkeuze","q":"Wat is er vlak voor dit boek gebeurd?","options":["David is koning geworden over heel Israël","Saul is in een strijd gestorven","De Filistijnen zijn voorgoed verslagen"],"answer":1,"exp":"2 Samuël begint na de dood van Saul. David is op dat moment nog geen koning.","passage":{"chapter":1,"from":1,"to":1}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Samuël 1","scenes":[
+  {"title":"Een bode met nieuws","ref":"2 Samuël 1:1-10","icon":"road","place":"Ziklag","visual":"map","mapPlaces":[],"beats":[
+   {"k":"text","text":"David is in de stad Ziklag. Er komt een man aan uit het leger van Saul. Zijn kleren zijn gescheurd en hij heeft aarde op zijn hoofd. Dat zijn tekenen van rouw."},
+   {"k":"text","text":"De man vertelt dat het leger is gevlucht. Veel mensen zijn gestorven, ook Saul en zijn zoon Jonathan."},
+   {"k":"text","text":"David vraagt hoe hij dat weet. De man zegt dat hij Saul zelf heeft gedood, omdat Saul dat vroeg. Hij brengt Sauls kroon en armband mee voor David."},
+   {"k":"ask","q":"Wat beweert de man dat hij gedaan heeft?","options":["Hij heeft Saul gedood","Hij heeft Saul verzorgd","Hij heeft Saul begraven"],"answer":0,"reply":"Dat zegt de man zelf. Hij brengt de kroon mee en lijkt te denken dat David blij zal zijn."}]},
+  {"title":"David rouwt","ref":"2 Samuël 1:11-16","icon":"heart","place":"Ziklag","visual":"none","beats":[
+   {"k":"text","text":"David is niet blij. Hij scheurt zijn kleren, en zijn mannen doen dat ook. Tot de avond huilen ze en eten ze niet."},
+   {"k":"text","text":"Daarna spreekt David de man weer aan. Saul was de gezalfde van de HEER: met olie aangewezen als koning. Hoe durfde de man hem te doden?"},
+   {"k":"verse","passage":{"chapter":1,"from":14,"to":14}},
+   {"k":"text","text":"David laat de man doden. Volgens David heeft de man zichzelf veroordeeld met zijn eigen woorden."}]},
+  {"title":"Een lied van verdriet","ref":"2 Samuël 1:17-27","icon":"scroll","place":"Berg Gilboa","visual":"none","beats":[
+   {"k":"text","text":"David maakt een klaaglied: een lied om te rouwen. Hij wil niet dat de vijanden het nieuws horen en feestvieren."},
+   {"k":"text","text":"Over Saul zegt David alleen goede dingen. Saul en Jonathan waren dapper en sterk. Samen leefden ze, en ook in de dood zijn ze niet gescheiden."},
+   {"k":"ask","q":"Hoe spreekt David in zijn lied over Saul?","options":["Met eer, zonder over het verleden te klagen","Met boosheid over de jaren van achtervolging","Met opluchting dat het gevaar voorbij is"],"answer":0,"reply":"Saul had hem opgejaagd, maar daar zegt David niets over."},
+   {"k":"text","text":"Aan het eind rouwt David om Jonathan. Hij noemt hem zijn broeder. Hun vriendschap was heel bijzonder voor hem."},
+   {"k":"verse","passage":{"chapter":1,"from":26,"to":26}}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-2-samuel_1_volgorde","q":"Zet de gebeurtenissen in de goede volgorde.","items":["Een man brengt nieuws uit het leger","David en zijn mannen rouwen","David laat de man doden","David maakt een klaaglied"],"exp":"Eerst komt het bericht, dan de rouw, dan het oordeel over de bode en daarna het lied.","passage":{"chapter":1,"from":1,"to":27}},
+ {"t":"read","stage":"Lezen","wise":"Kijk welke zin in dit lied een paar keer terugkomt. Wat zegt die herhaling over Davids gevoel?","passages":[{"chapter":1,"from":17,"to":27}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_1_q1","kind":"Meerkeuze","q":"Waarom laat David de bode doden?","options":["De man was uit de strijd weggevlucht","De man had de kroon willen houden","De man zegt dat hij de gezalfde koning heeft gedood"],"answer":2,"exp":"Saul was door God aangewezen als koning. David vindt dat niemand zijn hand tegen hem mag uitsteken.","passage":{"chapter":1,"from":14,"to":16}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_1_q2","kind":"Waar of onwaar","q":"David is blij met de dood van Saul, omdat hij nu veilig is.","options":["Waar","Onwaar"],"answer":1,"exp":"David scheurt zijn kleren, vast en zingt een lied van verdriet.","passage":{"chapter":1,"from":11,"to":12}},
+ {"t":"match","stage":"Begrip","id":"boek-2-samuel_1_koppel","pairs":[["De bode","Brengt de kroon van Saul"],["Jonathan","Davids vriend, die hij broeder noemt"],["Ziklag","De stad waar David het nieuws hoort"]],"exp":"David hoort in Ziklag dat Saul en zijn vriend Jonathan dood zijn.","passage":{"chapter":1,"from":1,"to":26}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_1_q3","kind":"Denkvraag","q":"Wat laat dit hoofdstuk vooral zien over David?","options":["Hij grijpt de macht zodra het kan","Hij heeft eerbied voor de koning die God had aangewezen","Hij is vergeten wat Jonathan voor hem deed"],"answer":1,"exp":"Ook nu Saul dood is, spreekt David met respect over hem en rouwt hij echt.","passage":{"chapter":1,"from":14,"to":24}},
+ {"t":"info","stage":"Verdieping","title":"Sprak de bode de waarheid?","body":"Aan het eind van 1 Samuël staat dat Saul zich in zijn eigen zwaard liet vallen. De man vertelt het anders. Veel uitleggers denken daarom dat hij loog om een beloning te krijgen.","passages":[{"book":"1 Samuël","chapter":31,"from":4,"to":4}]},
+ {"t":"reflect","stage":"Verdieping","q":"David zegt goede dingen over iemand die hem veel pijn deed. Lijkt dat je moeilijk, of herken je het?"}]}

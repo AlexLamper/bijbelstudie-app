@@ -1,0 +1,310 @@
+{
+ "title": "Een tweede brief",
+ "chapter": 8,
+ "book": "Esther",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het bevel loopt nog",
+   "body": "Haman is gestorven. Maar zijn brieven liggen in het hele rijk. De dag waarop de Joden aangevallen mogen worden, komt nog.",
+   "facts": [
+    {
+     "icon": "scroll",
+     "label": "Koninklijk bevel",
+     "value": "Met de ring verzegeld, niet terug te draaien"
+    },
+    {
+     "icon": "calendar",
+     "label": "Adar",
+     "value": "De maand van de gevreesde dag"
+    },
+    {
+     "icon": "crown",
+     "label": "Zegelring",
+     "value": "Wie die draagt, kan namens de koning schrijven"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Het laatste deel",
+   "body": "Nu begint deel 4: hoe de Joden gered worden en waarom ze sindsdien feestvieren.",
+   "current": 3,
+   "parts": [
+    {
+     "icon": "crown",
+     "title": "Aan het hof",
+     "range": "1-2",
+     "desc": "Esther wordt koningin."
+    },
+    {
+     "icon": "warning",
+     "title": "Hamans plan",
+     "range": "3-5",
+     "desc": "Gevaar voor de Joden."
+    },
+    {
+     "icon": "bed",
+     "title": "De omkering",
+     "range": "6-7",
+     "desc": "De val van Haman."
+    },
+    {
+     "icon": "star",
+     "title": "Redding en Purim",
+     "range": "8-10",
+     "desc": "Een nieuw bevel en een feest."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-esther_8_context",
+   "kind": "Waar of onwaar",
+   "q": "Met de dood van Haman is zijn bevel vanzelf vervallen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Een bevel met de ring van de koning kan niet worden teruggedraaid (8:8).",
+   "passage": {
+    "chapter": 8,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Esther 8",
+   "scenes": [
+    {
+     "title": "Een huis en een ring",
+     "ref": "Esther 8:1-2",
+     "icon": "house",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Esther krijgt van de koning het huis van Haman. Ze vertelt nu ook wat Mordechai voor haar is."
+      },
+      {
+       "k": "text",
+       "text": "De koning geeft Mordechai de ring die eerst Haman droeg. Esther stelt hem aan over het huis van Haman."
+      }
+     ]
+    },
+    {
+     "title": "Esther smeekt",
+     "ref": "Esther 8:3-8",
+     "icon": "pray",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Esther valt voor de voeten van de koning. Huilend smeekt ze hem het plan tegen de Joden weg te nemen. Weer steekt hij de gouden staf uit."
+      },
+      {
+       "k": "text",
+       "text": "Ze vraagt om de brieven van Haman in te trekken. Ze kan niet aanzien dat haar volk te gronde gaat."
+      },
+      {
+       "k": "text",
+       "text": "Intrekken kan niet. Maar de koning laat Esther en Mordechai zelf een nieuw bevel schrijven, met zijn zegel."
+      },
+      {
+       "k": "ask",
+       "q": "Wat mogen Esther en Mordechai doen?",
+       "options": [
+        "De oude brieven verbranden",
+        "Een nieuw bevel schrijven",
+        "Het hele volk naar huis sturen"
+       ],
+       "answer": 1,
+       "reply": "Het oude blijft staan, maar er komt iets naast dat de Joden beschermt."
+      }
+     ]
+    },
+    {
+     "title": "Snelle boden",
+     "ref": "Esther 8:9-14",
+     "icon": "road",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mordechai laat brieven schrijven in alle talen van het rijk, ook in die van de Joden. Boden op snelle rijdieren brengen ze weg."
+      },
+      {
+       "k": "text",
+       "text": "Het nieuwe bevel zegt dat de Joden zich mogen verzamelen en voor hun leven mogen vechten. Ze mogen doden wie hen aanvalt."
+      },
+      {
+       "k": "ask",
+       "q": "Wat geeft het nieuwe bevel aan de Joden?",
+       "options": [
+        "Het recht om zich te verdedigen",
+        "Vrijstelling van alle wetten",
+        "Toestemming om niet meer te werken"
+       ],
+       "answer": 0,
+       "reply": "Ze hoeven de aanval niet weerloos af te wachten."
+      }
+     ]
+    },
+    {
+     "title": "Van rouw naar vreugde",
+     "ref": "Esther 8:15-17",
+     "icon": "star",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mordechai gaat weg van de koning in koninklijke kleding en met een grote gouden kroon. De stad Susan juicht."
+      },
+      {
+       "k": "text",
+       "text": "Voor de Joden is er licht en blijdschap, met feestmaaltijden overal waar het bericht aankomt. Veel mensen uit andere volken worden Jood, uit ontzag voor hen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-esther_8_volgorde",
+   "q": "Van smeekbede tot feest",
+   "items": [
+    "Mordechai krijgt de ring",
+    "Esther smeekt de koning opnieuw",
+    "Boden brengen nieuwe brieven rond",
+    "De Joden zijn blij en vieren feest"
+   ],
+   "exp": "Eerst de ring, dan de smeekbede, daarna de brieven en tot slot de vreugde.",
+   "passage": {
+    "chapter": 8,
+    "from": 2,
+    "to": 17
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zet de sfeer aan het eind naast de rouw van hoofdstuk 4. Welke woorden laten het verschil zien?",
+   "passages": [
+    {
+     "chapter": 8,
+     "from": 3,
+     "to": 8
+    },
+    {
+     "chapter": 8,
+     "from": 15,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-esther_8_begrip",
+   "kind": "Meerkeuze",
+   "q": "Wie krijgt de ring van de koning na Haman?",
+   "options": [
+    "Mordechai",
+    "Hatach",
+    "Charbona"
+   ],
+   "answer": 0,
+   "exp": "De koning geeft de ring aan Mordechai (8:2).",
+   "passage": {
+    "chapter": 8,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-esther_8_waarom",
+   "kind": "Meerkeuze",
+   "q": "Waarom is er een tweede bevel nodig?",
+   "options": [
+    "De eerste brieven zijn onderweg verdwenen",
+    "Het eerste bevel kan niet worden ingetrokken",
+    "Mordechai kon het eerste niet lezen"
+   ],
+   "answer": 1,
+   "exp": "Wat in naam van de koning is verzegeld, blijft gelden. Daarom komt er een bevel naast (8:8).",
+   "passage": {
+    "chapter": 8,
+    "from": 8,
+    "to": 11
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-esther_8_koppel",
+   "pairs": [
+    [
+     "Esther",
+     "valt de koning te voet"
+    ],
+    [
+     "Mordechai",
+     "laat nieuwe brieven schrijven"
+    ],
+    [
+     "De boden",
+     "rijden snel door het rijk"
+    ]
+   ],
+   "exp": "Esther pleit, Mordechai regelt en de boden brengen het nieuws.",
+   "passage": {
+    "chapter": 8,
+    "from": 3,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-esther_8_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom doet Esther nog zo haar best nu haar vijand dood is?",
+   "options": [
+    "Ze wil een nog groter huis krijgen",
+    "Haar volk loopt nog altijd gevaar",
+    "Ze is bang haar kroon te verliezen"
+   ],
+   "answer": 1,
+   "exp": "Ze kan niet aanzien dat haar volk onheil treft (8:6).",
+   "passage": {
+    "chapter": 8,
+    "from": 5,
+    "to": 6
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een harde wereld",
+   "body": "Het nieuwe bevel lijkt in zijn woorden sterk op dat van Haman en gaat ver. Lezers vinden dat moeilijk. Het verhaal vertelt het in een tijd waarin een koninklijk bevel vaststond en de Joden met de dood bedreigd werden."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Esther denkt niet alleen aan haar eigen veiligheid. Wat verandert er als jij verder kijkt dan je eigen probleem?"
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "title": "Laatste woorden en helden",
+ "chapter": 23,
+ "book": "2 Samuël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een gedicht en een lijst",
+   "body": "Dit hoofdstuk heeft twee delen. Eerst klinkt een kort gedicht: de laatste woorden van David. Daarna komt een lijst van zijn beste strijders.",
+   "facts": [
+    {
+     "icon": "pen",
+     "label": "Laatste woorden",
+     "value": "Over wat een goede heerser is"
+    },
+    {
+     "icon": "people",
+     "label": "De helden",
+     "value": "Mannen die veel voor David en Israël deden"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-2-samuel_23_context",
+   "kind": "Meerkeuze",
+   "q": "Waarover gaat het eerste deel van dit hoofdstuk?",
+   "options": [
+    "Over de bouw van de tempel",
+    "Over de laatste woorden van David",
+    "Over een nieuwe oorlog met Absalom"
+   ],
+   "answer": 1,
+   "exp": "Het hoofdstuk opent met een gedicht dat Davids laatste woorden heet.",
+   "passage": {
+    "chapter": 23,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door 2 Samuël 23",
+   "scenes": [
+    {
+     "title": "Licht van de morgen",
+     "ref": "2 Samuël 23:1-4",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David zegt dat de Geest van de HEER door hem gesproken heeft. Wat volgt, ziet hij dus niet als zomaar een eigen idee."
+      },
+      {
+       "k": "text",
+       "text": "Een goede heerser is rechtvaardig en heeft ontzag voor God."
+      },
+      {
+       "k": "text",
+       "text": "Zo iemand is als de zon op een heldere morgen, en als het licht na de regen dat jong gras laat groeien."
+      },
+      {
+       "k": "ask",
+       "q": "Wat voor heerser doet goed aan mensen?",
+       "options": [
+        "Een die rijk is en veel paarden heeft",
+        "Een die door iedereen gevreesd wordt",
+        "Een die rechtvaardig is en God eert"
+       ],
+       "answer": 2,
+       "reply": "Zo'n heerser werkt als licht na regen: onder hem kan alles opbloeien."
+      }
+     ]
+    },
+    {
+     "title": "Verbond en doornen",
+     "ref": "2 Samuël 23:5-7",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David denkt aan het verbond, de vaste belofte die God met zijn huis heeft gesloten. Daar vertrouwt hij op."
+      },
+      {
+       "k": "text",
+       "text": "Slechte mensen vergelijkt hij met doornen. Je pakt ze niet met je hand vast, en ze eindigen in het vuur."
+      }
+     ]
+    },
+    {
+     "title": "Water uit Bethlehem",
+     "ref": "2 Samuël 23:8-17",
+     "icon": "water",
+     "place": "Bethlehem",
+     "visual": "photo",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Drie helden staan vooraan in de lijst. Zij hielden stand toen anderen vluchtten, en de HEER gaf de overwinning."
+      },
+      {
+       "k": "text",
+       "text": "Op een keer verlangt David naar water uit de put van Bethlehem, waar de Filistijnen zitten. Drie mannen breken door het vijandelijke leger en halen het."
+      },
+      {
+       "k": "text",
+       "text": "David drinkt het niet op. Hij giet het uit voor de HEER. Het voelt voor hem als hun bloed, omdat zij hun leven hebben gewaagd."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom drinkt David het water niet?",
+       "options": [
+        "De mannen hebben er hun leven voor gewaagd",
+        "Het water is onderweg vuil geworden",
+        "Hij is boos dat de mannen weggingen"
+       ],
+       "answer": 0,
+       "reply": "Hij vindt het te kostbaar voor zichzelf en geeft het aan God."
+      }
+     ]
+    },
+    {
+     "title": "Meer namen",
+     "ref": "2 Samuël 23:18-39",
+     "icon": "scroll",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ook Abisai en Benaja worden genoemd om hun moed. Benaja versloeg zelfs een leeuw in een kuil."
+      },
+      {
+       "k": "text",
+       "text": "Dan volgt een lange rij namen. Zo worden deze mensen niet vergeten: David stond er niet alleen voor."
+      },
+      {
+       "k": "text",
+       "text": "De laatste naam valt op: Uria, de Hethiet. Hij is de man van Bathseba, die David liet omkomen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-2-samuel_23_volgorde",
+   "q": "Zet de stukken van het hoofdstuk in de goede volgorde",
+   "items": [
+    "Een goede heerser is als morgenlicht",
+    "God sloot een verbond met Davids huis",
+    "Drie helden halen water uit Bethlehem",
+    "De lijst eindigt met Uria"
+   ],
+   "exp": "Eerst het gedicht (1-7), dan de daden van de helden (8-23) en de namen (24-39).",
+   "passage": {
+    "chapter": 23,
+    "from": 1,
+    "to": 39
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Stel je de tocht naar de put voor, en kijk dan wat David met het geschenk doet.",
+   "passages": [
+    {
+     "chapter": 23,
+     "from": 13,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-samuel_23_doornen",
+   "kind": "Meerkeuze",
+   "q": "Met welk beeld beschrijft David slechte mensen?",
+   "options": [
+    "Met jong gras na de regen",
+    "Met doornen die je niet met de hand pakt",
+    "Met water uit een diepe put"
+   ],
+   "answer": 1,
+   "exp": "Doornen doen pijn en worden verbrand. Dat staat tegenover het beeld van het jonge gras.",
+   "passage": {
+    "chapter": 23,
+    "from": 6,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-samuel_23_waar",
+   "kind": "Waar of onwaar",
+   "q": "David vertelt dat de Geest van de HEER door hem heeft gesproken.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Zo leidt hij zijn laatste woorden in (23:2).",
+   "passage": {
+    "chapter": 23,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-samuel_23_verbond",
+   "kind": "Meerkeuze",
+   "q": "Waar vertrouwt David op als hij aan zijn huis denkt?",
+   "options": [
+    "Op de kracht van zijn helden",
+    "Op het verbond dat God met hem sloot",
+    "Op de hoge muren van Jeruzalem"
+   ],
+   "answer": 1,
+   "exp": "Hij spreekt over een eeuwig verbond dat vaststaat (23:5).",
+   "passage": {
+    "chapter": 23,
+    "from": 5,
+    "to": 5
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-2-samuel_23_koppel",
+   "pairs": [
+    [
+     "De goede heerser",
+     "is als de zon in de morgen"
+    ],
+    [
+     "Benaja",
+     "verslaat een leeuw in een kuil"
+    ],
+    [
+     "Uria",
+     "staat als laatste in de lijst"
+    ]
+   ],
+   "exp": "Van het gedicht tot het einde van de lijst.",
+   "passage": {
+    "chapter": 23,
+    "from": 3,
+    "to": 39
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een naam die blijft staan",
+   "body": "Uria was een van Davids trouwe strijders. Juist dat maakt Davids daad zo ernstig. Ook het evangelie van Mattheüs noemt Uria, in de stamboom van Jezus.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 1,
+     "from": 6,
+     "to": 6
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "David had mensen om zich heen die veel voor hem deden. Wie zou op jouw lijst van helpers staan?"
+  }
+ ]
+}

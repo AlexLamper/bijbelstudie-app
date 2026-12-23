@@ -1,0 +1,34 @@
+{"title":"Twee raadgevers","chapter":17,"book":"2 Samuël","steps":[
+ {"t":"info","stage":"Context","title":"Wie krijgt gehoor?","body":"Absalom zit in Jeruzalem en David is op de vlucht. Nu moet Absalom beslissen hoe hij zijn vader aanpakt. Achitofel helpt hem echt, Husai is in het geheim Davids man.","facts":[{"icon":"scroll","label":"Raadgever","value":"Iemand die de koning zegt wat hij het beste kan doen"},{"icon":"water","label":"Jordaan","value":"De rivier die David over moet om veiliger te zijn"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-samuel_17_context","kind":"Meerkeuze","q":"Voor wie werkt Husai in het geheim?","options":["Voor Achitofel","Voor David","Voor Absalom"],"answer":1,"exp":"Husai lijkt Absalom te helpen, maar stuurt nieuws naar David (17:15-16).","passage":{"chapter":17,"from":15,"to":16}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Samuël 17","scenes":[
+  {"title":"Snel of groots","ref":"2 Samuël 17:1-14","icon":"question","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Achitofel wil dezelfde nacht nog achter David aan, nu die moe is. Hij wil alleen de koning doden, dan komt het volk vanzelf terug."},
+   {"k":"text","text":"Husai noemt dat slecht advies. David en zijn mannen zijn ervaren en fel, als een berin die haar jongen kwijt is."},
+   {"k":"text","text":"Verzamel liever heel Israël, zegt hij, en ga zelf voorop. Dat klinkt prachtig voor Absalom, maar het kost tijd."},
+   {"k":"ask","q":"Waarom helpt het advies van Husai David?","options":["David krijgt zo tijd om weg te komen","Het leger van Absalom wordt kleiner","Absalom mag niet mee in de strijd"],"answer":0,"reply":"Een groot leger verzamelen duurt. Die tijd heeft David nodig."},
+   {"k":"text","text":"Absalom en de mannen van Israël kiezen voor Husai. De verteller zegt waarom het zo loopt."},
+   {"k":"verse","passage":{"chapter":17,"from":14,"to":14}}
+  ]},
+  {"title":"Een boodschap in gevaar","ref":"2 Samuël 17:15-22","icon":"road","place":"Bahurim","visual":"none","beats":[
+   {"k":"text","text":"Husai laat via de priesters David waarschuwen. Een dienstmeisje brengt het bericht aan Jonathan en Ahimaäz, die buiten de stad wachten."},
+   {"k":"text","text":"Een jongen ziet hen en vertelt het Absalom. In Bahurim verstoppen ze zich in een put. Een vrouw legt er een kleed over en strooit er graan op."},
+   {"k":"text","text":"De zoekers vinden niets. Daarna waarschuwen de twee David, en nog voor het ochtendlicht is iedereen de Jordaan over."},
+   {"k":"ask","q":"Hoe ontsnappen de twee boodschappers?","options":["Ze vechten zich een weg naar buiten","Een vrouw verbergt hen in een put","Absaloms knechten laten hen gaan"],"answer":1,"reply":"Een vrouw in Bahurim neemt een risico, en zo komt het bericht aan."}
+  ]},
+  {"title":"Hulp in de woestijn","ref":"2 Samuël 17:23-29","icon":"food","place":"Mahanaim","visual":"none","beats":[
+   {"k":"text","text":"Achitofel ziet dat zijn raad niet wordt gevolgd. Hij gaat naar huis, regelt zijn zaken en maakt een einde aan zijn leven."},
+   {"k":"text","text":"David komt in Mahanaim. Absalom steekt met zijn leger ook de Jordaan over."},
+   {"k":"text","text":"Sobi, Machir en Barzillai brengen David bedden, schalen en veel eten. Ze begrijpen dat zijn mensen moe en hongerig zijn."}
+  ]}
+ ]},
+ {"t":"map","stage":"Verhaallijn","title":"De weg naar veiligheid","focus":["Bahurim","Mahanaim"],"notes":{"Bahurim":"Hier verbergen de boodschappers zich in een put (17:18).","Mahanaim":"Aan de overkant van de Jordaan krijgt David hulp (17:24-29)."},"tasks":[{"q":"Waar krijgt David bedden en eten?","place":"Mahanaim","exp":"In Mahanaim brengen drie mannen hem wat hij nodig heeft (17:27-29)."}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-2-samuel_17_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Achitofel stelt een snelle aanval voor","Absalom kiest het plan van Husai","De boodschappers schuilen in een put","David krijgt hulp in Mahanaim"],"exp":"Het uitstel redt David, en aan de overkant wordt hij verzorgd (17:1-29).","passage":{"chapter":17,"from":1,"to":29}},
+ {"t":"read","stage":"Lezen","wise":"Vergelijk de twee plannen. Welke beelden gebruikt Husai om indruk te maken op Absalom?","passages":[{"chapter":17,"from":1,"to":14}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_17_achter","kind":"Denkvraag","q":"Wie zit er volgens de verteller achter de keuze van Absalom?","options":["De HEER","De priesters","De oudsten alleen"],"answer":0,"exp":"De mensen kiezen zelf, en de verteller zegt dat de HEER zo de goede raad van Achitofel ongedaan maakte (17:14).","passage":{"chapter":17,"from":14,"to":14}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_17_plan","kind":"Waar of onwaar","q":"Achitofel wil wachten tot heel Israël bij elkaar is.","options":["Waar","Onwaar"],"answer":1,"exp":"Achitofel wil juist meteen aanvallen. Het wachten op heel Israël is het plan van Husai (17:1 en 17:11).","passage":{"chapter":17,"from":1,"to":11}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_17_hulp","kind":"Meerkeuze","q":"Waarom brengen Sobi, Machir en Barzillai eten?","options":["Omdat Absalom het hun beveelt","Omdat David het met zilver betaalt","Omdat Davids mensen moe en hongerig zijn"],"answer":2,"exp":"Ze zien de nood van de mensen in de woestijn en helpen (17:29).","passage":{"chapter":17,"from":27,"to":29}},
+ {"t":"match","stage":"Begrip","id":"boek-2-samuel_17_koppel","pairs":[["Husai","raadt een groot leger aan"],["Ahimaäz","brengt de waarschuwing over"],["Barzillai","zorgt voor de vluchtelingen"]],"exp":"Verschillende mensen dragen bij aan Davids redding (17:11, 17:21 en 17:27-29).","passage":{"chapter":17,"from":11,"to":29}},
+ {"t":"info","stage":"Verdieping","title":"Gebed en gewone mensen","body":"In hoofdstuk 15 bad David dat de raad van Achitofel dwaas zou blijken. Hier gebeurt dat, via Husai, een dienstmeisje en een vrouw met een put. God wordt maar kort genoemd, terwijl mensen volop handelen.","passages":[{"book":"2 Samuël","chapter":15,"from":31,"to":31}]},
+ {"t":"reflect","stage":"Verdieping","q":"David krijgt hulp op het moment dat hij niets meer heeft. Wanneer heeft iemand jou geholpen toen je het nodig had?"}
+]}

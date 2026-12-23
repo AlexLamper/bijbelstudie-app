@@ -1,0 +1,34 @@
+{"title":"David en Bathseba","chapter":11,"book":"2 Samuël","steps":[
+ {"t":"info","stage":"Context","title":"Het keerpunt in het boek","body":"Tot nu toe ging het David vooral goed. Nu volgt een van de donkerste hoofdstukken over hem. Het gaat over overspel (vreemdgaan) en over een opzettelijk veroorzaakte dood.","facts":[{"icon":"house","label":"Bathseba","value":"Een getrouwde vrouw in Jeruzalem"},{"icon":"people","label":"Uria","value":"Haar man, een Hethiet die in Davids leger dient"},{"icon":"warning","label":"Rabba","value":"De stad van de Ammonieten die Israël belegert"}]},
+ {"t":"outline","stage":"Context","title":"Waar ben je in het boek?","body":"Je begint aan deel 2. Wat David hier doet, heeft gevolgen voor de rest van het boek.","current":1,"parts":[{"icon":"crown","title":"Opkomst","range":"1-10","desc":"David wordt koning en krijgt een belofte van God."},{"icon":"warning","title":"Bathseba","range":"11-12","desc":"David doet groot kwaad en wordt erop aangesproken."},{"icon":"family","title":"Gevolgen","range":"13-20","desc":"Ellende in het gezin van David en een opstand."},{"icon":"scroll","title":"Aanhangsel","range":"21-24","desc":"Verhalen, liederen en lijsten uit Davids tijd."}]},
+ {"t":"mc","stage":"Context","id":"boek-2-samuel_11_context","kind":"Wie is het?","q":"Wie is Uria?","options":["De profeet van David","De man van Bathseba, soldaat in Davids leger","De koning van de Ammonieten"],"answer":1,"exp":"Uria is de man van Bathseba. Hij vecht mee voor David (11:3 en 11:6).","passage":{"chapter":11,"from":3,"to":3}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Samuël 11","scenes":[
+  {"title":"David blijft thuis","ref":"2 Samuël 11:1-5","icon":"house","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Het is de tijd dat koningen ten strijde trekken. David stuurt Joab en het leger naar Rabba, maar blijft zelf in Jeruzalem."},
+   {"k":"text","text":"Tegen de avond loopt hij op het dak van zijn paleis. Hij ziet een mooie vrouw die zich wast, en vraagt wie zij is."},
+   {"k":"text","text":"Hij hoort dat ze Bathseba is, de vrouw van Uria. Toch laat hij haar halen en slaapt met haar. Later laat ze hem weten dat ze zwanger is."},
+   {"k":"ask","q":"Wat weet David als hij Bathseba laat halen?","options":["Dat zij getrouwd is","Dat zij weduwe is","Niets over haar"],"answer":0,"reply":"Hem is verteld dat zij de vrouw van Uria is. Hij weet dus wat hij doet."}
+  ]},
+  {"title":"Een plan om het te verbergen","ref":"2 Samuël 11:6-13","icon":"question","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"David laat Uria uit het leger halen. Hij hoopt dat Uria naar huis gaat, zodat het lijkt alsof het kind van hem is."},
+   {"k":"text","text":"Maar Uria slaapt bij de deur van het paleis. Hij wil niet genieten van zijn huis terwijl de ark en zijn kameraden in tenten en in het veld zijn."},
+   {"k":"ask","q":"Waarom gaat Uria niet naar huis?","options":["Hij heeft ruzie met Bathseba","Hij is trouw aan de mannen die nog strijden","Hij vertrouwt de koning niet"],"answer":1,"reply":"Uria denkt aan de ark, aan Israël en aan zijn kameraden. Zijn trouw staat scherp tegenover wat David deed."},
+   {"k":"text","text":"David probeert het nog eens en voert hem dronken. Ook dan gaat Uria niet naar huis."}
+  ]},
+  {"title":"De brief","ref":"2 Samuël 11:14-27","icon":"scroll","place":"Rabbah","visual":"none","beats":[
+   {"k":"text","text":"David schrijft Joab een brief en geeft die aan Uria zelf mee. Uria moet vooraan in het zwaarste gevecht staan, en daar alleen worden gelaten."},
+   {"k":"text","text":"Joab doet het. Uria sterft, samen met andere soldaten. David laat zeggen dat in een oorlog nu eenmaal doden vallen."},
+   {"k":"text","text":"Bathseba rouwt om haar man. Daarna neemt David haar als vrouw, en ze krijgt een zoon."},
+   {"k":"text","text":"Het verhaal lijkt afgelopen, maar de laatste zin zegt hoe de HEER ernaar kijkt."},
+   {"k":"verse","passage":{"chapter":11,"from":27,"to":27}}
+  ]}
+ ]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-2-samuel_11_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["David blijft in Jeruzalem","Bathseba meldt dat ze zwanger is","Uria weigert naar huis te gaan","Uria sterft in de strijd"],"exp":"Elke stap van David om het te verbergen maakt het kwaad groter (11:1-17).","passage":{"chapter":11,"from":1,"to":27}},
+ {"t":"read","stage":"Lezen","wise":"Tel hoe vaak David iemand laat halen of iets stuurt. Vergelijk dat met wat Uria zegt over zijn kameraden.","passages":[{"chapter":11,"from":1,"to":15}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_11_brief","kind":"Meerkeuze","q":"Wie brengt de brief met het doodvonnis naar Joab?","options":["Een bode van het paleis","Bathseba","Uria zelf"],"answer":2,"exp":"Uria draagt zonder het te weten het bevel voor zijn eigen dood mee (11:14-15).","passage":{"chapter":11,"from":14,"to":15}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_11_doel","kind":"Meerkeuze","q":"Waarom wil David zo graag dat Uria naar huis gaat?","options":["Zodat niemand merkt wie de vader van het kind is","Zodat Uria kan uitrusten voor een nieuwe aanval","Zodat Uria een beloning krijgt voor zijn moed"],"answer":0,"exp":"David wil zijn daad verbergen. Als Uria thuis is geweest, lijkt het kind van hem (11:5-8).","passage":{"chapter":11,"from":5,"to":8}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_11_denk","kind":"Denkvraag","q":"Wat laat de laatste zin van het hoofdstuk zien?","options":["Dat de zaak met het huwelijk is opgelost","Dat God het kwaad ziet, ook al lijkt het verborgen","Dat Joab de enige schuldige is"],"answer":1,"exp":"Wat David deed, was kwaad in de ogen van de HEER (11:27).","passage":{"chapter":11,"from":27,"to":27}},
+ {"t":"match","stage":"Begrip","id":"boek-2-samuel_11_koppel","pairs":[["David","blijft thuis terwijl het leger vecht"],["Uria","slaapt bij de deur van het paleis"],["Joab","voert het bevel uit de brief uit"]],"exp":"Drie mannen met heel verschillende keuzes (11:1, 11:9 en 11:16).","passage":{"chapter":11,"from":1,"to":17}},
+ {"t":"info","stage":"Verdieping","title":"Niet verzwegen","body":"Het boek maakt zijn grote koning niet mooier dan hij is. Ook het Nieuwe Testament herinnert eraan: in de stamboom van Jezus wordt bij Salomo genoemd dat zijn moeder de vrouw van Uria was geweest.","passages":[{"book":"Mattheüs","chapter":1,"from":6,"to":6}]},
+ {"t":"reflect","stage":"Verdieping","q":"David probeert zijn fout te verbergen en raakt steeds verder verstrikt. Wat maakt het zo moeilijk om eerlijk te zijn na een fout?"}
+]}

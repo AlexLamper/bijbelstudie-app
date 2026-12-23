@@ -1,0 +1,31 @@
+{"title":"Moord op Isboseth","chapter":4,"book":"2 Samuël","steps":[
+ {"t":"info","stage":"Context","title":"Zonder Abner","body":"Abner was de sterke man achter koning Isboseth, de zoon van Saul. Nu Abner dood is, staat Isboseth zwak. Heel Israël is geschrokken.","facts":[
+  {"icon":"crown","label":"Isboseth","value":"Zoon van Saul en koning over een groot deel van Israël"},
+  {"icon":"people","label":"Rechab en Baëna","value":"Twee leiders van troepen in Isboseths leger"},
+  {"icon":"question","label":"De vraag","value":"Is David blij als zijn tegenstander wegvalt?"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-samuel_4_context","kind":"Meerkeuze","q":"Waarom staat Isboseth er nu zwak voor?","options":["Zijn leger is naar de Filistijnen gegaan","Zijn steun Abner is gestorven","David heeft zijn stad veroverd"],"answer":1,"exp":"Toen Isboseth hoorde dat Abner dood was, verloor hij de moed.","passage":{"chapter":4,"from":1,"to":1}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Samuël 4","scenes":[
+  {"title":"Angst in het land","ref":"2 Samuël 4:1-4","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Als Isboseth hoort dat Abner dood is, zakt de moed hem in de schoenen. Ook het volk is in de war."},
+   {"k":"text","text":"Er is nog een kleinzoon van Saul: Mefiboseth, de zoon van Jonathan. Toen hij vijf was, vluchtte zijn verzorgster met hem. Hij viel en kon daarna niet goed meer lopen."},
+   {"k":"ask","q":"Hoe is Mefiboseth kreupel geworden?","options":["Door een wond uit de oorlog","Door een ziekte vanaf zijn geboorte","Door een val tijdens een vlucht"],"answer":2,"reply":"Onthoud deze jongen. Later in het boek komt hij terug."}]},
+  {"title":"Een laffe daad","ref":"2 Samuël 4:5-7","icon":"bed","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Rechab en zijn broer Baëna gaan naar het huis van Isboseth. Het is midden op een warme dag. De koning ligt te rusten."},
+   {"k":"text","text":"De twee broers doden hem in zijn slaapkamer en nemen zijn hoofd mee. Ze reizen de hele nacht door."}]},
+  {"title":"Een verkeerde verwachting","ref":"2 Samuël 4:8","icon":"road","place":"Hebron","visual":"map","mapPlaces":[],"beats":[
+   {"k":"text","text":"De broers brengen het hoofd naar David in Hebron. Ze zeggen dat de HEER hem zo wraak heeft gegeven op Saul en zijn familie."},
+   {"k":"text","text":"Ze verwachten dat David blij is en hen zal belonen."},
+   {"k":"verse","passage":{"chapter":4,"from":8,"to":8}}]},
+  {"title":"Davids antwoord","ref":"2 Samuël 4:9-12","icon":"crown","place":"Hebron","visual":"none","beats":[
+   {"k":"text","text":"David zegt dat de HEER hem uit alle nood heeft gered. Daar heeft hij geen moord voor nodig."},
+   {"k":"text","text":"Hij herinnert aan de man die kwam vertellen dat Saul dood was. Die dacht goed nieuws te brengen, maar David liet hem doden."},
+   {"k":"text","text":"Isboseth was volgens David een onschuldig man, gedood op zijn eigen bed. David laat de broers doden. Het hoofd van Isboseth krijgt een graf."},
+   {"k":"ask","q":"Wat vindt David van de daad van de broers?","options":["Het is moord op een onschuldige man","Het is een redding die God zelf stuurde","Het is een gewone daad in een oorlog"],"answer":0,"reply":"De broers gebruiken Gods naam, maar David gaat daar niet in mee."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-2-samuel_4_volgorde","q":"In welke volgorde gebeurt dit?","items":["Isboseth hoort dat Abner dood is","De broers doden Isboseth","Ze brengen zijn hoofd naar David","David laat de broers doden"],"exp":"De broers maken gebruik van de zwakte van Isboseth, maar hun plan loopt anders af dan ze dachten.","passage":{"chapter":4,"from":1,"to":12}},
+ {"t":"read","stage":"Lezen","wise":"Zet naast elkaar wat de broers over de HEER zeggen en wat David over de HEER zegt.","passages":[{"chapter":4,"from":8,"to":11}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_4_q1","kind":"Meerkeuze","q":"Wat hopen Rechab en Baëna te bereiken?","options":["Dat zij zelf koning van Israël worden","Dat David blij is met wat zij deden","Dat Mefiboseth op de troon komt"],"answer":1,"exp":"Ze brengen het hoofd als een soort geschenk en noemen Isboseth Davids vijand.","passage":{"chapter":4,"from":8,"to":8}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_4_q2","kind":"Waar of onwaar","q":"David noemt Isboseth een rechtvaardige, onschuldige man.","options":["Waar","Onwaar"],"answer":0,"exp":"Ook al was Isboseth zijn tegenstander, David vindt de moord een groot kwaad.","passage":{"chapter":4,"from":11,"to":11}},
+ {"t":"match","stage":"Begrip","id":"boek-2-samuel_4_koppel","pairs":[["Mefiboseth","Zoon van Jonathan, kan slecht lopen"],["Rechab en Baëna","Doden de koning tijdens zijn rust"],["David","Wijst de moordenaars af"]],"exp":"Het hoofdstuk zet de daad van de broers tegenover het antwoord van David.","passage":{"chapter":4,"from":4,"to":12}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_4_q3","kind":"Denkvraag","q":"Waarom hoeft David niet blij te zijn met deze hulp?","options":["Hij wil eigenlijk geen koning meer worden","Hij had zelf al andere mannen gestuurd","Hij vertrouwt erop dat de HEER hem redt, zonder moord"],"answer":2,"exp":"David begint zijn antwoord met de HEER die hem uit alle nood heeft verlost.","passage":{"chapter":4,"from":9,"to":11}},
+ {"t":"info","stage":"Verdieping","title":"Gods naam gebruiken","body":"De broers zeggen dat God door hen werkt. Maar een vroom woord maakt een verkeerde daad niet goed. David kijkt naar wat ze werkelijk deden."},
+ {"t":"reflect","stage":"Verdieping","q":"Wanneer is het verleidelijk om te denken dat een goed doel ook een verkeerde weg goedmaakt?"}]}

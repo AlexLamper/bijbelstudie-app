@@ -1,0 +1,33 @@
+{"title":"Abner kiest voor David","chapter":3,"book":"2 Samuël","steps":[
+ {"t":"info","stage":"Context","title":"Een lange oorlog","body":"De strijd tussen het huis van Saul en het huis van David duurt lang. Met huis wordt een familie met haar aanhang bedoeld. David wordt steeds sterker, de familie van Saul steeds zwakker.","facts":[
+  {"icon":"hand","label":"Abner","value":"De sterke man achter koning Isboseth"},
+  {"icon":"heart","label":"Michal","value":"Dochter van Saul en eerder de vrouw van David"},
+  {"icon":"warning","label":"Oud zeer","value":"Abner had Joabs broer Asahel gedood"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-samuel_3_context","kind":"Meerkeuze","q":"Hoe gaat het in de lange oorlog?","options":["Beide families blijven even sterk","David wint terrein, Sauls familie verzwakt","Sauls familie verslaat David keer op keer"],"answer":1,"exp":"Het hoofdstuk begint ermee dat David sterker wordt en het huis van Saul zwakker.","passage":{"chapter":3,"from":1,"to":1}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Samuël 3","scenes":[
+  {"title":"Ruzie aan het hof","ref":"2 Samuël 3:6-11","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Isboseth beschuldigt Abner: hij zou geslapen hebben met een bijvrouw van Saul. Een bijvrouw is een vrouw met een lagere plaats dan een echtgenote."},
+   {"k":"text","text":"Abner wordt woedend. Hij zegt dat hij altijd trouw was aan Sauls familie. Nu zal hij het koningschap aan David geven, zoals de HEER gezworen had."},
+   {"k":"ask","q":"Hoe reageert Isboseth daarop?","options":["Hij durft niets terug te zeggen","Hij laat Abner meteen opsluiten","Hij biedt zijn excuses aan David aan"],"answer":0,"reply":"Isboseth is bang voor Abner. Dat laat zien wie hier werkelijk de macht heeft."}]},
+  {"title":"Een verbond in Hebron","ref":"2 Samuël 3:12-21","icon":"food","place":"Hebron","visual":"map","mapPlaces":[],"beats":[
+   {"k":"text","text":"Abner stuurt boden naar David. David wil een verbond sluiten, maar stelt één eis: eerst moet hij zijn vrouw Michal terugkrijgen."},
+   {"k":"text","text":"Isboseth laat Michal ophalen bij haar man Paltiel. Paltiel loopt huilend achter haar aan, tot Abner hem terugstuurt."},
+   {"k":"text","text":"Abner praat met de leiders van Israël. Hij herinnert hen eraan dat de HEER door David het volk wil redden van zijn vijanden."},
+   {"k":"text","text":"Daarna komt Abner in Hebron. David geeft een maaltijd voor hem. Abner belooft heel Israël bij David te brengen en gaat in vrede weg."},
+   {"k":"ask","q":"Wat belooft Abner aan David?","options":["Dat hij heel Israël aan Davids kant zal brengen","Dat hij nooit meer in Hebron zal komen","Dat hij zelf koning naast David zal worden"],"answer":0,"reply":"De lange oorlog lijkt nu bijna voorbij."}]},
+  {"title":"Joab slaat toe","ref":"2 Samuël 3:22-30","icon":"warning","place":"Hebron","visual":"none","beats":[
+   {"k":"text","text":"Joab komt terug en hoort dat Abner is geweest. Hij verwijt David dat hij hem liet gaan. Volgens Joab kwam Abner om te spioneren."},
+   {"k":"text","text":"Zonder dat David het weet, laat Joab Abner terughalen. In de poort neemt hij hem apart en doodt hem. Het is wraak voor zijn broer Asahel."},
+   {"k":"text","text":"David zegt dat hij hier onschuldig aan is. De schuld ligt bij Joab en zijn familie."}]},
+  {"title":"David rouwt om Abner","ref":"2 Samuël 3:31-39","icon":"heart","place":"Hebron","visual":"none","beats":[
+   {"k":"text","text":"David laat iedereen rouwen, ook Joab. Zelf loopt hij achter de baar aan. Bij het graf huilt hij, en hij eet de hele dag niet."},
+   {"k":"text","text":"Het volk ziet dat en begrijpt dat de koning deze moord niet wilde."},
+   {"k":"verse","passage":{"chapter":3,"from":38,"to":38}}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-2-samuel_3_volgorde","q":"Zet het verhaal van Abner op volgorde.","items":["Abner krijgt ruzie met Isboseth","Abner eet bij David in Hebron","Joab doodt Abner","David loopt achter de baar"],"exp":"De ruzie brengt Abner bij David. Daarna slaat Joab toe en rouwt David.","passage":{"chapter":3,"from":7,"to":31}},
+ {"t":"read","stage":"Lezen","wise":"Volg wat Joab wel weet en David niet. Waar merk je dat Joab op eigen houtje handelt?","passages":[{"chapter":3,"from":22,"to":30}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_3_q1","kind":"Meerkeuze","q":"Waarom doodt Joab Abner vooral?","options":["Omdat David hem die opdracht gaf","Omdat Abner zijn broer Asahel had gedood","Omdat Abner geen vrede wilde sluiten"],"answer":1,"exp":"De tekst noemt het bloed van Asahel als reden. David wist van niets.","passage":{"chapter":3,"from":27,"to":30}},
+ {"t":"match","stage":"Begrip","id":"boek-2-samuel_3_koppel","pairs":[["Isboseth","Durft Abner niet tegen te spreken"],["Michal","Wordt teruggebracht naar David"],["Paltiel","Loopt huilend achter zijn vrouw aan"]],"exp":"De politiek van de grote mannen raakt ook het leven van gewone mensen om hen heen.","passage":{"chapter":3,"from":11,"to":16}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_3_q2","kind":"Waar of onwaar","q":"Het volk denkt na de begrafenis dat David achter de moord zat.","options":["Waar","Onwaar"],"answer":1,"exp":"Door Davids rouw begrijpt heel Israël dat de moord niet van de koning kwam.","passage":{"chapter":3,"from":36,"to":37}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_3_q3","kind":"Denkvraag","q":"David noemt zich nog zwak tegenover Joab en Abisai. Van wie verwacht hij dat het kwaad vergolden wordt?","options":["Van de HEER","Van de leiders van Israël","Van de familie van Abner"],"answer":0,"exp":"David zegt dat de HEER de dader zal vergelden naar zijn kwaad.","passage":{"chapter":3,"from":39,"to":39}},
+ {"t":"info","stage":"Verdieping","title":"Een rommelige weg","body":"Gods belofte aan David komt dichterbij, maar de weg is vol ruzie, eigenbelang en wraak. Het boek verzwijgt dat niet. Abner wisselt van kant na een beschuldiging, en Joab neemt het recht in eigen hand."},
+ {"t":"reflect","stage":"Verdieping","q":"Joab draagt zijn wraak lang met zich mee. Wat kan helpen om een oude pijn niet zelf te vergelden?"}]}

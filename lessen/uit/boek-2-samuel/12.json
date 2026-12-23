@@ -1,0 +1,36 @@
+{"title":"Jij bent die man","chapter":12,"book":"2 Samuël","steps":[
+ {"t":"info","stage":"Context","title":"God zwijgt niet","body":"David heeft met Bathseba geslapen en haar man Uria laten sterven. Nu stuurt de HEER de profeet Nathan naar hem toe. Een profeet is iemand die namens God spreekt.","facts":[{"icon":"scroll","label":"Nathan","value":"De profeet die David eerder Gods belofte bracht"},{"icon":"heart","label":"Gelijkenis","value":"Een kort verhaal dat iets duidelijk maakt"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-samuel_12_context","kind":"Meerkeuze","q":"Wat is een profeet?","options":["Iemand die namens God spreekt","Iemand die het leger aanvoert","Iemand die offers brengt voor de koning"],"answer":0,"exp":"Nathan komt niet uit zichzelf: de HEER stuurt hem naar David (12:1).","passage":{"chapter":12,"from":1,"to":1}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Samuël 12","scenes":[
+  {"title":"Het lammetje","ref":"2 Samuël 12:1-6","icon":"heart","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Nathan vertelt over een rijke man met veel vee en een arme man met maar een klein lammetje. Dat lammetje was voor hem als een dochter."},
+   {"k":"text","text":"Er komt een gast bij de rijke man. Die wil geen eigen dier slachten. Hij pakt het lammetje van de arme en zet dat zijn gast voor."},
+   {"k":"text","text":"David wordt woedend. Hij vindt dat die man de dood verdient en het lam viervoudig moet terugbetalen."},
+   {"k":"ask","q":"Waarom wordt David zo boos?","options":["De gast is zonder uitnodiging gekomen","De arme man heeft zijn dier slecht verzorgd","De rijke nam het enige dat de arme had"],"answer":2,"reply":"David ziet het onrecht scherp. Hij weet nog niet dat het verhaal over hemzelf gaat."}
+  ]},
+  {"title":"Het oordeel en de vergeving","ref":"2 Samuël 12:7-15","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan zegt Nathan dat David zelf die man is. God had David koning gemaakt, hem gered en hem veel gegeven. Toch nam hij de vrouw van een ander."},
+   {"k":"text","text":"Daarom komt er ellende in Davids eigen huis. Het geweld zal daar blijven, en wat hij in het geheim deed, zal hem openlijk overkomen."},
+   {"k":"verse","passage":{"chapter":12,"from":13,"to":13}},
+   {"k":"text","text":"David erkent zijn schuld tegenover de HEER. Nathan zegt dat de HEER zijn zonde wegneemt en dat David niet zal sterven. Maar het kind dat geboren is, zal wel sterven."},
+   {"k":"ask","q":"Wat doet David als Nathan hem aanwijst?","options":["Hij zegt dat het de schuld van Joab is","Hij erkent zijn zonde tegen de HEER","Hij stuurt Nathan boos het paleis uit"],"answer":1,"reply":"David zoekt geen uitvlucht. Hij noemt het zonde, en hij noemt tegen wie."}
+  ]},
+  {"title":"Vasten en opstaan","ref":"2 Samuël 12:15-23","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het kind wordt ernstig ziek. David bidt voor hem, eet niet en ligt 's nachts op de grond. Na zeven dagen sterft het kind."},
+   {"k":"text","text":"Dan staat David op, wast zich, gaat naar het huis van de HEER om te aanbidden en eet weer. Zijn knechten begrijpen het niet."},
+   {"k":"text","text":"David legt uit: zolang het kind leefde, hoopte hij dat God genadig zou zijn. Nu kan hij het niet terughalen. Zelf zal hij eens naar het kind gaan."}
+  ]},
+  {"title":"Salomo en Rabba","ref":"2 Samuël 12:24-31","icon":"crown","place":"Rabbah","visual":"none","beats":[
+   {"k":"text","text":"David troost Bathseba. Ze krijgen weer een zoon, Salomo. De HEER heeft hem lief, en Nathan geeft hem ook de naam Jedidja, wat 'geliefd door de HEER' betekent."},
+   {"k":"text","text":"Ondertussen is de oorlog bijna gewonnen. Joab roept David erbij, zodat de koning de stad Rabba zelf kan innemen."}
+  ]}
+ ]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-2-samuel_12_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Nathan vertelt over het lammetje","David erkent zijn zonde","David vast en bidt voor het kind","Salomo wordt geboren"],"exp":"Na het verhaal volgt de schuld, dan het verdriet en daarna nieuw leven (12:1-24).","passage":{"chapter":12,"from":1,"to":25}},
+ {"t":"read","stage":"Lezen","wise":"Let op het moment waarop David zichzelf in het verhaal herkent. Hoe lang is zijn antwoord aan Nathan?","passages":[{"chapter":12,"from":1,"to":14}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_12_verhaal","kind":"Denkvraag","q":"Waarom begint Nathan met een verhaal?","options":["David kan zo eerst eerlijk oordelen, voor hij weet dat het om hem gaat","Nathan weet niet zeker wat David heeft gedaan","David wil graag verhalen over herders horen"],"answer":0,"exp":"David spreekt zelf het oordeel uit. Dan hoeft Nathan alleen nog te zeggen wie de man is (12:5-7).","passage":{"chapter":12,"from":5,"to":7}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_12_vergeving","kind":"Waar of onwaar","q":"Omdat de HEER David vergeeft, heeft zijn daad geen gevolgen meer.","options":["Waar","Onwaar"],"answer":1,"exp":"David hoeft niet te sterven, maar Nathan kondigt wel zware gevolgen aan (12:10-14).","passage":{"chapter":12,"from":13,"to":14}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_12_vasten","kind":"Meerkeuze","q":"Waarom vastte David zolang het kind nog leefde?","options":["Omdat Nathan hem dat had bevolen","Omdat hij hoopte dat de HEER genadig zou zijn","Omdat het leger nog niet terug was"],"answer":1,"exp":"David zegt zelf: wie weet zou de HEER het kind laten leven (12:22).","passage":{"chapter":12,"from":22,"to":23}},
+ {"t":"match","stage":"Begrip","id":"boek-2-samuel_12_koppel","pairs":[["De rijke man","een beeld van David"],["Het lammetje","een beeld van Bathseba"],["De arme man","een beeld van Uria"]],"exp":"Nathan past het verhaal toe op wat David Uria heeft aangedaan (12:7-9).","passage":{"chapter":12,"from":1,"to":9}},
+ {"t":"info","stage":"Verdieping","title":"Een psalm bij dit moment","body":"Boven Psalm 51 staat dat David die maakte nadat Nathan bij hem was geweest. Daarin vraagt hij om genade en om reiniging van zijn schuld. Zo kun je horen wat achter zijn korte antwoord kan liggen.","passages":[{"book":"Psalmen","chapter":51,"from":1,"to":6}]},
+ {"t":"reflect","stage":"Verdieping","q":"Nathan durft de koning de waarheid te zeggen. Wie mag jou eerlijk aanspreken, en hoe reageer je dan meestal?"}
+]}

@@ -1,0 +1,276 @@
+{
+ "title": "De gouden staf",
+ "chapter": 5,
+ "book": "Esther",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Na drie dagen vasten",
+   "body": "Esther heeft besloten naar de koning te gaan, ook al is zij niet geroepen. Dit is het spannende moment.",
+   "facts": [
+    {
+     "icon": "warning",
+     "label": "Het risico",
+     "value": "Ongevraagd komen kan de dood betekenen"
+    },
+    {
+     "icon": "crown",
+     "label": "De uitweg",
+     "value": "De koning steekt zijn gouden staf uit"
+    },
+    {
+     "icon": "food",
+     "label": "Maaltijd",
+     "value": "Aan tafel worden grote zaken besproken"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-esther_5_context",
+   "kind": "Meerkeuze",
+   "q": "Wat kan Esther redden als ze ongevraagd komt?",
+   "options": [
+    "Dat zij haar kroon draagt",
+    "Dat de koning zijn gouden staf uitsteekt",
+    "Dat Haman voor haar spreekt"
+   ],
+   "answer": 1,
+   "exp": "Alleen de uitgestoken staf maakt dat zij blijft leven.",
+   "passage": {
+    "chapter": 5,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Esther 5",
+   "scenes": [
+    {
+     "title": "Voor de troon",
+     "ref": "Esther 5:1-3",
+     "icon": "crown",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Op de derde dag trekt Esther haar koninklijke kleding aan. Ze gaat in de binnenste hof staan, waar de koning haar vanaf zijn troon kan zien."
+      },
+      {
+       "k": "text",
+       "text": "De koning is blij met haar en steekt de gouden staf uit. Esther komt dichterbij en raakt de punt aan."
+      },
+      {
+       "k": "text",
+       "text": "Hij vraagt wat ze wil. Hij biedt haar zelfs de helft van zijn rijk aan."
+      }
+     ]
+    },
+    {
+     "title": "Een uitnodiging",
+     "ref": "Esther 5:4-8",
+     "icon": "food",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Esther noemt haar zorg nog niet. Ze vraagt of de koning en Haman die dag bij haar komen eten."
+      },
+      {
+       "k": "text",
+       "text": "Aan tafel vraagt de koning opnieuw wat zij wil. Esther nodigt hen uit voor nog een maaltijd, de volgende dag. Dan zal zij antwoorden."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet Esther tijdens de eerste maaltijd?",
+       "options": [
+        "Ze klaagt Haman meteen aan",
+        "Ze vraagt de helft van het rijk",
+        "Ze nodigt hen nog een keer uit"
+       ],
+       "answer": 2,
+       "reply": "Ze wacht met haar echte vraag. Waarom, vertelt het verhaal niet."
+      }
+     ]
+    },
+    {
+     "title": "Blij en toch boos",
+     "ref": "Esther 5:9-13",
+     "icon": "warning",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Haman gaat vrolijk weg. Maar in de poort ziet hij Mordechai, die niet voor hem opstaat. Haman wordt woedend, maar houdt zich in."
+      },
+      {
+       "k": "text",
+       "text": "Thuis roept hij zijn vrienden en zijn vrouw Zeres. Hij schept op over zijn rijkdom, zijn zonen en zijn hoge plaats. Zelfs de koningin nodigt alleen hem uit met de koning."
+      },
+      {
+       "k": "text",
+       "text": "Toch zegt hij dat dit alles hem niets waard is zolang Mordechai in de poort zit."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom is Haman niet tevreden?",
+       "options": [
+        "Mordechai toont hem nog steeds geen eer",
+        "De koning heeft hem niet uitgenodigd",
+        "Zijn vrienden geloven hem niet"
+       ],
+       "answer": 0,
+       "reply": "Een man die niet buigt, bederft voor hem al het andere."
+      }
+     ]
+    },
+    {
+     "title": "Een hoge galg",
+     "ref": "Esther 5:14",
+     "icon": "scroll",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Zeres en de vrienden geven raad: maak een heel hoge galg, een paal om iemand aan op te hangen."
+      },
+      {
+       "k": "text",
+       "text": "Haman kan de volgende morgen de koning vragen Mordechai daaraan te hangen. Dat lijkt Haman een goed plan, en hij laat de galg maken."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-esther_5_volgorde",
+   "q": "Zet deze dag op volgorde",
+   "items": [
+    "De koning steekt zijn staf uit",
+    "De koning en Haman eten bij Esther",
+    "Haman ziet Mordechai in de poort",
+    "Haman laat een galg maken"
+   ],
+   "exp": "Eerst het paleis, dan de maaltijd, daarna de poort en tot slot het plan thuis.",
+   "passage": {
+    "chapter": 5,
+    "from": 2,
+    "to": 14
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vergelijk de stemming van Haman als hij het paleis verlaat met zijn woorden thuis.",
+   "passages": [
+    {
+     "chapter": 5,
+     "from": 9,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-esther_5_begrip",
+   "kind": "Meerkeuze",
+   "q": "Hoe ontvangt de koning Esther als zij in de hof staat?",
+   "options": [
+    "Hij is blij met haar en steekt zijn staf uit",
+    "Hij stuurt Haman om haar weg te sturen",
+    "Hij doet of hij haar niet ziet"
+   ],
+   "answer": 0,
+   "exp": "Zij vindt gunst bij hem en mag naderen (5:2).",
+   "passage": {
+    "chapter": 5,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-esther_5_waar",
+   "kind": "Waar of onwaar",
+   "q": "Esther vertelt de koning op deze dag dat haar volk in gevaar is.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Ze nodigt de koning en Haman alleen uit voor een volgende maaltijd (5:8).",
+   "passage": {
+    "chapter": 5,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-esther_5_koppel",
+   "pairs": [
+    [
+     "Esther",
+     "bereidt een maaltijd"
+    ],
+    [
+     "Zeres",
+     "raadt aan een galg te maken"
+    ],
+    [
+     "De koning",
+     "biedt de helft van zijn rijk aan"
+    ]
+   ],
+   "exp": "Esther nodigt uit, de koning is royaal en Zeres geeft met de vrienden een wrede raad.",
+   "passage": {
+    "chapter": 5,
+    "from": 3,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-esther_5_denk",
+   "kind": "Denkvraag",
+   "q": "Wat maakt het einde van dit hoofdstuk zo spannend?",
+   "options": [
+    "Esther is uit het paleis weggestuurd",
+    "De koning weigert nog eens te komen eten",
+    "Mordechai dreigt al de volgende morgen te sterven"
+   ],
+   "answer": 2,
+   "exp": "De galg is klaar en Haman wil het de koning de volgende morgen vragen (5:14).",
+   "passage": {
+    "chapter": 5,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Alles hebben en niets genieten",
+   "body": "Haman noemt zelf wat hij allemaal heeft. Toch wint zijn ergernis over een man het van al dat goede. Het verhaal laat zo zien hoe gekrenkte trots iemand kan beheersen, en hoe die tot wrede plannen leidt."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Kan een kleine ergernis bij jou veel goede dingen overschaduwen? Waar merk je dat?"
+  }
+ ]
+}

@@ -1,0 +1,289 @@
+{
+ "title": "Om een tijd als deze",
+ "chapter": 4,
+ "book": "Esther",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het bevel is bekend",
+   "body": "Overal in het rijk horen mensen dat de Joden op een vaste dag gedood mogen worden. Nu moet er iets gebeuren.",
+   "facts": [
+    {
+     "icon": "warning",
+     "label": "Rouw",
+     "value": "Kleren scheuren, ruwe stof dragen en as gebruiken"
+    },
+    {
+     "icon": "food",
+     "label": "Vasten",
+     "value": "Een tijd niet eten"
+    },
+    {
+     "icon": "crown",
+     "label": "Regel aan het hof",
+     "value": "Je komt niet zomaar bij de koning"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-esther_4_context",
+   "kind": "Meerkeuze",
+   "q": "Wat betekent vasten?",
+   "options": [
+    "Een lange reis maken",
+    "Een tijd niet eten",
+    "Een feest voorbereiden"
+   ],
+   "answer": 1,
+   "exp": "Vasten is een tijd niet eten. In dit hoofdstuk hoort het bij verdriet en nood.",
+   "passage": {
+    "chapter": 4,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Esther 4",
+   "scenes": [
+    {
+     "title": "Rouw in de straten",
+     "ref": "Esther 4:1-3",
+     "icon": "people",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mordechai hoort wat er besloten is. Hij scheurt zijn kleren, trekt ruwe rouwkleding aan, gebruikt as en roept luid en bitter door de stad."
+      },
+      {
+       "k": "text",
+       "text": "Hij komt tot de poort van de koning, maar in rouwkleding mag je daar niet binnen. In het hele rijk rouwen en vasten de Joden."
+      }
+     ]
+    },
+    {
+     "title": "Berichten heen en weer",
+     "ref": "Esther 4:4-9",
+     "icon": "scroll",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Esther schrikt als ze over Mordechai hoort. Ze stuurt hem andere kleren, maar hij neemt ze niet aan."
+      },
+      {
+       "k": "text",
+       "text": "Dan stuurt ze haar dienaar Hatach om te vragen wat er is. Mordechai geeft hem een kopie van het bevel mee."
+      },
+      {
+       "k": "text",
+       "text": "Zijn boodschap: Esther moet naar de koning gaan en smeken voor haar volk."
+      },
+      {
+       "k": "ask",
+       "q": "Wat vraagt Mordechai aan Esther?",
+       "options": [
+        "Dat ze bij de koning voor haar volk pleit",
+        "Dat ze met hem uit de stad vlucht",
+        "Dat ze hem andere kleren stuurt"
+       ],
+       "answer": 0,
+       "reply": "Zij woont dicht bij de man die hier iets kan doen."
+      }
+     ]
+    },
+    {
+     "title": "Een gevaarlijke stap",
+     "ref": "Esther 4:10-12",
+     "icon": "warning",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Esther legt uit waarom dat niet eenvoudig is. Wie zonder uitnodiging in de binnenste hof komt, wordt gedood."
+      },
+      {
+       "k": "text",
+       "text": "Alleen als de koning zijn gouden staf uitsteekt, blijft die persoon leven. En Esther is al een maand niet geroepen."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom is Esther bang om te gaan?",
+       "options": [
+        "Ze weet de weg naar de koning niet",
+        "Haman staat altijd voor de deur",
+        "Ongevraagd bij de koning komen kan haar leven kosten"
+       ],
+       "answer": 2,
+       "reply": "Haar kroon beschermt haar niet tegen deze regel."
+      }
+     ]
+    },
+    {
+     "title": "Esther kiest",
+     "ref": "Esther 4:13-17",
+     "icon": "heart",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mordechai antwoordt dat ook zij in het paleis niet veilig is. Als zij zwijgt, komt er van een andere kant redding, maar zij en haar familie gaan dan verloren."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 4,
+        "from": 14,
+        "to": 14
+       }
+      },
+      {
+       "k": "text",
+       "text": "Esther vraagt alle Joden in Susan om drie dagen voor haar te vasten. Zij en haar dienaressen doen mee."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 4,
+        "from": 16,
+        "to": 16
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-esther_4_volgorde",
+   "q": "Hoe komt Esther tot haar besluit?",
+   "items": [
+    "Mordechai rouwt in de stad",
+    "Hatach brengt de vraag om hulp",
+    "Esther wijst op het gevaar",
+    "Esther vraagt de Joden te vasten"
+   ],
+   "exp": "Eerst de rouw, dan de vraag, daarna de aarzeling en tot slot het besluit.",
+   "passage": {
+    "chapter": 4,
+    "from": 1,
+    "to": 16
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Volg het gesprek dat via een boodschapper gaat. Waar verandert de houding van Esther?",
+   "passages": [
+    {
+     "chapter": 4,
+     "from": 10,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-esther_4_begrip",
+   "kind": "Meerkeuze",
+   "q": "Wat doet Esther voordat ze naar de koning gaat?",
+   "options": [
+    "Ze vraagt Haman om hulp",
+    "Ze laat de Joden voor haar vasten",
+    "Ze wacht tot de koning haar roept"
+   ],
+   "answer": 1,
+   "exp": "Ze vraagt om drie dagen vasten en doet zelf mee (4:16).",
+   "passage": {
+    "chapter": 4,
+    "from": 16,
+    "to": 16
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-esther_4_redding",
+   "kind": "Meerkeuze",
+   "q": "Wat verwacht Mordechai als Esther niets doet?",
+   "options": [
+    "Dat het bevel vanzelf vergeten wordt",
+    "Dat er op een andere manier redding komt voor de Joden",
+    "Dat alle Joden zonder uitzondering omkomen"
+   ],
+   "answer": 1,
+   "exp": "Hij vertrouwt erop dat er redding komt uit een andere plaats (4:14).",
+   "passage": {
+    "chapter": 4,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-esther_4_koppel",
+   "pairs": [
+    [
+     "Hatach",
+     "brengt de berichten over"
+    ],
+    [
+     "Mordechai",
+     "dringt aan op actie"
+    ],
+    [
+     "De gouden staf",
+     "het teken dat iemand mag blijven leven"
+    ]
+   ],
+   "exp": "Hatach is de boodschapper, Mordechai spoort aan en de staf redt wie ongevraagd komt.",
+   "passage": {
+    "chapter": 4,
+    "from": 5,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-esther_4_denk",
+   "kind": "Denkvraag",
+   "q": "Wat bedoelt Mordechai met zijn vraag over een tijd als deze?",
+   "options": [
+    "Misschien is Esther juist nu koningin om te helpen",
+    "Esther moet wachten tot de koning haar roept",
+    "Een koningin heeft niets met haar volk te maken"
+   ],
+   "answer": 0,
+   "exp": "Hij vraagt zich af of haar plaats aan het hof juist voor dit moment is (4:14).",
+   "passage": {
+    "chapter": 4,
+    "from": 13,
+    "to": 14
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "God niet genoemd",
+   "body": "Ook hier valt de naam van God niet. Toch horen we van vasten en van redding uit een andere plaats. Veel lezers zien daarin dat er op God wordt vertrouwd. De tekst zegt het niet hardop en laat de lezer zelf nadenken."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Esther vraagt anderen om met haar mee te doen voordat ze gaat. Wie vraag jij om steun als iets moeilijk is?"
+  }
+ ]
+}

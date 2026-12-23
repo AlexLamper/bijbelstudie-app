@@ -1,0 +1,313 @@
+{
+ "title": "De telling en het altaar",
+ "chapter": 24,
+ "book": "2 Samuël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het laatste verhaal",
+   "body": "Het boek eindigt met een volkstelling. David wil weten hoeveel mannen hij heeft die kunnen vechten. Dat loopt ernstig uit de hand.",
+   "facts": [
+    {
+     "icon": "search",
+     "label": "Volkstelling",
+     "value": "Hier vooral het tellen van mannen voor het leger"
+    },
+    {
+     "icon": "people",
+     "label": "Gad",
+     "value": "Een profeet, die Gods woorden aan David brengt"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-2-samuel_24_context",
+   "kind": "Meerkeuze",
+   "q": "Wie wil David in dit hoofdstuk vooral laten tellen?",
+   "options": [
+    "Mannen die kunnen vechten",
+    "Kinderen die kunnen leren",
+    "Priesters die offers brengen"
+   ],
+   "answer": 0,
+   "exp": "Het gaat om de strijdbare mannen: wie met het zwaard kan vechten.",
+   "passage": {
+    "chapter": 24,
+    "from": 9,
+    "to": 9
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 2 Samuël 24",
+   "scenes": [
+    {
+     "title": "Tel het volk",
+     "ref": "2 Samuël 24:1-9",
+     "icon": "search",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De HEER is boos op Israël, en David wordt ertoe gebracht het volk te tellen."
+      },
+      {
+       "k": "text",
+       "text": "Joab vindt het geen goed plan en vraagt waarom de koning dit wil. Maar David zet door."
+      },
+      {
+       "k": "text",
+       "text": "Joab en de legerleiders trekken maandenlang door het hele land. Dan brengen zij de uitslag."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe reageert Joab op het plan van David?",
+       "options": [
+        "Hij is meteen enthousiast",
+        "Hij vraagt waarom de koning dit wil",
+        "Hij weigert en blijft thuis"
+       ],
+       "answer": 1,
+       "reply": "Joab heeft bezwaar, maar het woord van de koning gaat voor."
+      }
+     ]
+    },
+    {
+     "title": "Ik heb gezondigd",
+     "ref": "2 Samuël 24:10-14",
+     "icon": "pray",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Na de telling krijgt David last van zijn geweten. Hij bidt: ik heb zwaar gezondigd, neem mijn schuld weg."
+      },
+      {
+       "k": "text",
+       "text": "De profeet Gad brengt drie mogelijke straffen: honger, vluchten voor vijanden of een dodelijke ziekte in het land."
+      },
+      {
+       "k": "text",
+       "text": "David valt liever in de hand van de HEER dan in die van mensen, want Gods barmhartigheid is groot. Barmhartigheid is medelijden en goedheid."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom wil David liever in Gods hand vallen?",
+       "options": [
+        "Omdat hij denkt dat God niets zal doen",
+        "Omdat zijn leger te klein is",
+        "Omdat God veel barmhartiger is dan mensen"
+       ],
+       "answer": 2,
+       "reply": "Ook nu hij straf verwacht, vertrouwt hij op Gods goedheid."
+      }
+     ]
+    },
+    {
+     "title": "Het is genoeg",
+     "ref": "2 Samuël 24:15-17",
+     "icon": "hand",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Er komt een dodelijke ziekte en er sterven heel veel mensen. Als de engel ook Jeruzalem wil treffen, zegt de HEER: het is genoeg."
+      },
+      {
+       "k": "text",
+       "text": "De engel is dan bij de dorsvloer van Arauna. Een dorsvloer is een vlakke plek waar graan wordt uitgeslagen."
+      },
+      {
+       "k": "text",
+       "text": "David zegt tegen de HEER: ik heb gezondigd, maar wat hebben deze schapen gedaan? Straf liever mij en mijn familie."
+      }
+     ]
+    },
+    {
+     "title": "Niet voor niets",
+     "ref": "2 Samuël 24:18-25",
+     "icon": "grain",
+     "place": "Jeruzalem",
+     "visual": "photo",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Gad zegt dat David op die dorsvloer een altaar moet bouwen. Arauna wil alles gratis geven: de plek, de runderen en het hout."
+      },
+      {
+       "k": "text",
+       "text": "David wil betalen. Hij wil de HEER geen offers brengen die hem niets kosten."
+      },
+      {
+       "k": "text",
+       "text": "Hij koopt, bouwt het altaar en offert. De HEER verhoort de gebeden en de ziekte houdt op."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom neemt David de dorsvloer niet gratis aan?",
+       "options": [
+        "Hij wil God niet iets geven dat hem niets kost",
+        "Hij vertrouwt Arauna niet",
+        "De wet verbiedt elk geschenk aan een koning"
+       ],
+       "answer": 0,
+       "reply": "Voor David hoort bij een offer dat hij er zelf iets voor over heeft."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-2-samuel_24_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Joab telt het volk",
+    "David belijdt zijn zonde",
+    "Er komt een ziekte over het land",
+    "David bouwt een altaar"
+   ],
+   "exp": "De telling (8-9), de belijdenis (10), de ziekte (15) en het altaar (25).",
+   "passage": {
+    "chapter": 24,
+    "from": 1,
+    "to": 25
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Twee keer zegt David dat hij gezondigd heeft. Kijk voor wie hij de tweede keer opkomt.",
+   "passages": [
+    {
+     "chapter": 24,
+     "from": 10,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-samuel_24_schapen",
+   "kind": "Denkvraag",
+   "q": "Wie bedoelt David met de schapen?",
+   "options": [
+    "De dieren die geofferd worden",
+    "Het volk dat door de ziekte wordt getroffen",
+    "De soldaten van de vijand"
+   ],
+   "answer": 1,
+   "exp": "David ziet het volk als een kudde en zichzelf als verantwoordelijke (24:17).",
+   "passage": {
+    "chapter": 24,
+    "from": 17,
+    "to": 17
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-samuel_24_waar",
+   "kind": "Waar of onwaar",
+   "q": "David merkt pas door Gad dat de telling verkeerd was.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Zijn eigen hart klaagt hem al aan. Daarna pas komt Gad (24:10-11).",
+   "passage": {
+    "chapter": 24,
+    "from": 10,
+    "to": 11
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-samuel_24_barmhartig",
+   "kind": "Meerkeuze",
+   "q": "Wat zegt de HEER als de engel Jeruzalem wil treffen?",
+   "options": [
+    "Dat het genoeg is",
+    "Dat David moet vluchten",
+    "Dat de telling opnieuw moet"
+   ],
+   "answer": 0,
+   "exp": "De HEER houdt de engel tegen: het is genoeg (24:16).",
+   "passage": {
+    "chapter": 24,
+    "from": 16,
+    "to": 16
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-2-samuel_24_koppel",
+   "pairs": [
+    [
+     "Joab",
+     "voert de telling uit"
+    ],
+    [
+     "Gad",
+     "brengt het woord van de HEER"
+    ],
+    [
+     "Arauna",
+     "wil alles cadeau geven"
+    ]
+   ],
+   "exp": "Drie mensen die met David te maken hebben in dit hoofdstuk.",
+   "passage": {
+    "chapter": 24,
+    "from": 4,
+    "to": 23
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Waarom was tellen verkeerd?",
+   "body": "Het hoofdstuk zegt niet precies waarom. Veel uitleggers denken dat David op de grootte van zijn leger ging vertrouwen. Het boek Kronieken vertelt hetzelfde verhaal en noemt de satan als degene die David aanzet.",
+   "passages": [
+    {
+     "book": "1 Kronieken",
+     "chapter": 21,
+     "from": 1,
+     "to": 1
+    }
+   ]
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een plek met een toekomst",
+   "body": "Volgens Kronieken bouwt Salomo later de tempel op de dorsvloer die David hier koopt. Zo eindigt het boek op de plek waar Israël God zal dienen.",
+   "passages": [
+    {
+     "book": "2 Kronieken",
+     "chapter": 3,
+     "from": 1,
+     "to": 1
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "David zegt eerlijk dat hij fout zat. Wat helpt jou om een fout toe te geven?"
+  }
+ ]
+}

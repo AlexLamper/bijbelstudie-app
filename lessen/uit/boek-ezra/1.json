@@ -1,0 +1,38 @@
+{"title":"Een koning geeft toestemming","chapter":1,"book":"Ezra","steps":[
+{"t":"info","stage":"Context","title":"Terug naar huis","body":"Babel heeft Jeruzalem verwoest en veel mensen uit Juda meegenomen. Die gedwongen tijd ver van huis heet de ballingschap. Ezra vertelt hoe mensen terugkeren.","facts":[
+{"icon":"pen","label":"Schrijver","value":"Onbekend; sommige delen spreken in de ik-vorm van Ezra"},
+{"icon":"calendar","label":"Geschreven","value":"Waarschijnlijk in de 4e eeuw voor Christus"},
+{"icon":"crown","label":"Kores","value":"De koning van Perzië, dat nu de macht heeft"},
+{"icon":"book","label":"Stijl","value":"Geschiedenis, met brieven, bevelen en lijsten"}]},
+{"t":"outline","stage":"Context","title":"De weg door Ezra","body":"Het boek heeft vier delen. Je begint bij de terugkeer.","current":0,"parts":[
+{"icon":"road","title":"De terugkeer","range":"1-2","desc":"Het bevel van Kores en de lijst van wie teruggaan."},
+{"icon":"house","title":"De tempel","range":"3-6","desc":"Altaar, fundament, tegenstand en inwijding."},
+{"icon":"scroll","title":"Ezra komt","range":"7-8","desc":"Zijn opdracht van de koning en de reis."},
+{"icon":"pray","title":"De hervorming","range":"9-10","desc":"Gemengde huwelijken, gebed en maatregelen."}]},
+{"t":"mc","stage":"Context","id":"boek-ezra_1_context","kind":"Meerkeuze","q":"Wat is de ballingschap?","options":["Een lange reis om handel te drijven","Een gedwongen verblijf ver van het eigen land","Een feest rond de tempel in Jeruzalem"],"answer":1,"exp":"Mensen uit Juda zijn door Babel weggevoerd. Ze wonen ver van huis.","passage":{"chapter":1,"from":11,"to":11}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Ezra 1","scenes":[
+{"title":"God zet een koning in beweging","ref":"Ezra 1:1","icon":"crown","place":"Perzië","visual":"map","mapPlaces":["Perzië","Jeruzalem"],"beats":[
+{"k":"text","text":"Het is het eerste jaar van koning Kores. God heeft eerder door de profeet Jeremia een belofte gegeven. Die gaat nu in vervulling."},
+{"k":"text","text":"De HEER zet de koning ertoe aan om in zijn hele rijk een boodschap te laten rondgaan, ook op schrift."},
+{"k":"ask","q":"Wie zet Kores aan tot dit bericht?","options":["De leiders van Juda","De HEER","De profeet Jeremia zelf"],"answer":1,"reply":"Kores neemt het besluit bekend, maar Ezra laat zien dat God erachter zit."}]},
+{"title":"Het bevel","ref":"Ezra 1:2-4","icon":"scroll","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"Kores zegt dat de God van de hemel hem de opdracht geeft een huis voor Hem te bouwen in Jeruzalem. Dat huis is de tempel."},
+{"k":"verse","passage":{"chapter":1,"from":3,"to":3}},
+{"k":"text","text":"Wie achterblijft, mag ook helpen. De mensen in hun woonplaats moeten hen steunen met zilver, goud, spullen en dieren, naast vrijwillige gaven."}]},
+{"title":"Mensen staan op","ref":"Ezra 1:5-6","icon":"people","place":null,"visual":"none","beats":[
+{"k":"text","text":"Familiehoofden van Juda en Benjamin, priesters en Levieten maken zich klaar. Levieten zijn helpers bij de dienst aan God."},
+{"k":"text","text":"Zij gaan, samen met ieder die door God in beweging wordt gezet. De mensen om hen heen helpen met kostbare spullen en dieren."},
+{"k":"ask","q":"Wie gaan er op weg om de tempel te bouwen?","options":["Alleen de koning en zijn soldaten","Ieder die God daartoe in beweging zet","Alleen de rijkste mensen"],"answer":1,"reply":"Weer is het God die mensen in beweging zet, net als bij de koning."}]},
+{"title":"De voorwerpen keren terug","ref":"Ezra 1:7-11","icon":"house","place":"Babylonië","visual":"none","beats":[
+{"k":"text","text":"Koning Nebukadnezar had de voorwerpen uit de tempel meegenomen en in het huis van zijn god gezet."},
+{"k":"text","text":"Kores haalt ze weer tevoorschijn. Zijn schatmeester telt ze een voor een uit aan Sesbazar, de leider van Juda."},
+{"k":"text","text":"Sesbazar neemt ze mee van Babel naar Jeruzalem."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-ezra_1_volgorde","q":"Wat gebeurt na elkaar?","items":["God zet koning Kores aan","Kores laat zijn bevel rondgaan","Mensen maken zich klaar om te gaan","De voorwerpen gaan mee naar Jeruzalem"],"exp":"Het begint bij God, dan volgt het bevel, dan de reis.","passage":{"chapter":1,"from":1,"to":11}},
+{"t":"read","stage":"Lezen","wise":"Kijk hoe vaak het in deze verzen over het huis van God gaat.","passages":[{"chapter":1,"from":1,"to":7}]},
+{"t":"mc","stage":"Begrip","id":"boek-ezra_1_achterblijven","kind":"Meerkeuze","q":"Wat kunnen mensen doen die niet meereizen?","options":["Met gaven en spullen helpen","Een eigen tempel bouwen","Soldaten meesturen voor onderweg"],"answer":0,"exp":"Het bevel vraagt om steun met zilver, goud, spullen en dieren (1:4).","passage":{"chapter":1,"from":4,"to":4}},
+{"t":"mc","stage":"Begrip","id":"boek-ezra_1_vaten","kind":"Denkvraag","q":"Waarom is het bijzonder dat de voorwerpen teruggaan?","options":["Ze waren uit de tempel geroofd en horen nu weer bij Gods huis","Ze zijn een betaling van Juda aan de koning","Kores heeft ze zelf voor Juda laten maken"],"answer":0,"exp":"Nebukadnezar nam ze mee. Nu keren ze terug naar Jeruzalem (1:7-11).","passage":{"chapter":1,"from":7,"to":8}},
+{"t":"mc","stage":"Begrip","id":"boek-ezra_1_belofte","kind":"Waar of onwaar","q":"Kores neemt dit besluit zonder dat God er iets mee te maken heeft.","options":["Waar","Onwaar"],"answer":1,"exp":"De HEER zet de koning ertoe aan (1:1).","passage":{"chapter":1,"from":1,"to":1}},
+{"t":"match","stage":"Begrip","id":"boek-ezra_1_koppel","pairs":[["Kores","geeft het bevel"],["Nebukadnezar","nam de voorwerpen mee"],["Sesbazar","brengt ze naar Jeruzalem"]],"exp":"Drie namen rond de tempelvoorwerpen (1:2, 7-11).","passage":{"chapter":1,"from":7,"to":11}},
+{"t":"info","stage":"Verdieping","title":"Een belofte uit Jeremia","body":"Jeremia had gezegd dat God zijn volk na zeventig jaar in Babel zou opzoeken en terugbrengen. Ezra begint zijn boek bij die belofte: God vergeet zijn woord niet.","passages":[{"book":"Jeremia","chapter":29,"from":10,"to":10}]},
+{"t":"reflect","stage":"Verdieping","q":"Teruggaan betekent ook iets achterlaten. Wat zou het voor jou moeilijk maken om te vertrekken, en wat zou je toch in beweging brengen?"}
+]}

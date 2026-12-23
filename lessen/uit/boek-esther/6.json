@@ -1,0 +1,310 @@
+{
+ "title": "Een nacht zonder slaap",
+ "chapter": 6,
+ "book": "Esther",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Wat er op het spel staat",
+   "body": "Haman heeft een galg klaar en wil Mordechai daaraan hangen. Mordechai weet niet wat hem boven het hoofd hangt. En lang geleden redde hij de koning.",
+   "facts": [
+    {
+     "icon": "book",
+     "label": "Kronieken",
+     "value": "Boeken waarin de daden aan het hof staan"
+    },
+    {
+     "icon": "warning",
+     "label": "Het complot",
+     "value": "Mordechai ontdekte het"
+    },
+    {
+     "icon": "question",
+     "label": "Zijn beloning",
+     "value": "Daar is nog niets over verteld"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Het keerpunt",
+   "body": "Deel 3 begint. Vanaf hier loopt alles anders dan Haman denkt.",
+   "current": 2,
+   "parts": [
+    {
+     "icon": "crown",
+     "title": "Aan het hof",
+     "range": "1-2",
+     "desc": "Esther wordt koningin."
+    },
+    {
+     "icon": "warning",
+     "title": "Hamans plan",
+     "range": "3-5",
+     "desc": "Gevaar voor de Joden."
+    },
+    {
+     "icon": "bed",
+     "title": "De omkering",
+     "range": "6-7",
+     "desc": "De koning slaapt niet en Haman valt."
+    },
+    {
+     "icon": "star",
+     "title": "Redding en Purim",
+     "range": "8-10",
+     "desc": "Redding en feest."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-esther_6_context",
+   "kind": "Meerkeuze",
+   "q": "Wat had Mordechai eerder voor de koning gedaan?",
+   "options": [
+    "Hij had een aanslag op hem ontdekt",
+    "Hij had een oorlog voor hem gewonnen",
+    "Hij had zijn paleis gebouwd"
+   ],
+   "answer": 0,
+   "exp": "Mordechai maakte bekend dat twee dienaren de koning kwaad wilden doen (6:2).",
+   "passage": {
+    "chapter": 6,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Esther 6",
+   "scenes": [
+    {
+     "title": "Voorlezen in de nacht",
+     "ref": "Esther 6:1-3",
+     "icon": "bed",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Die nacht kan de koning niet slapen. Hij laat uit de kronieken voorlezen."
+      },
+      {
+       "k": "text",
+       "text": "Zo hoort hij hoe Mordechai de aanslag op hem bekendmaakte. Hij vraagt welke eer Mordechai daarvoor kreeg. Zijn dienaren zeggen: niets."
+      }
+     ]
+    },
+    {
+     "title": "Wie is er in de hof?",
+     "ref": "Esther 6:4-9",
+     "icon": "question",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Juist dan is Haman in de buitenste hof. Hij komt vragen of Mordechai aan de galg mag. De koning laat hem binnenkomen."
+      },
+      {
+       "k": "text",
+       "text": "Nog voor Haman iets vraagt, wil de koning weten wat je moet doen voor iemand die de koning wil eren. Een naam noemt hij niet."
+      },
+      {
+       "k": "ask",
+       "q": "Aan wie denkt Haman bij die vraag?",
+       "options": [
+        "Aan Mordechai",
+        "Aan zichzelf",
+        "Aan de koningin"
+       ],
+       "answer": 1,
+       "reply": "Hij kan zich niet voorstellen dat de koning iemand anders wil eren."
+      },
+      {
+       "k": "text",
+       "text": "Daarom bedenkt hij iets groots: de man krijgt een koninklijk kleed en een paard van de koning. Een hoge leider moet hem door de stad leiden en luid zeggen dat de koning hem eert."
+      }
+     ]
+    },
+    {
+     "title": "De bittere opdracht",
+     "ref": "Esther 6:10-11",
+     "icon": "road",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De koning vindt het prima en zegt dat Haman dit allemaal snel moet doen voor Mordechai, de Jood."
+      },
+      {
+       "k": "text",
+       "text": "Haman moet het zelf uitvoeren. Hij kleedt Mordechai aan, laat hem door de straten rijden en roept de eer uit."
+      },
+      {
+       "k": "ask",
+       "q": "Wat moet Haman nu doen?",
+       "options": [
+        "Mordechai naar de galg brengen",
+        "Mordechai uit de stad sturen",
+        "Mordechai in het openbaar eren"
+       ],
+       "answer": 2,
+       "reply": "De eer die hij voor zichzelf bedacht, geeft hij aan de man die hij haat."
+      }
+     ]
+    },
+    {
+     "title": "Met bedekt hoofd",
+     "ref": "Esther 6:12-14",
+     "icon": "house",
+     "place": "Susa",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mordechai gaat terug naar de poort. Haman haast zich naar huis, verdrietig en met zijn hoofd bedekt."
+      },
+      {
+       "k": "text",
+       "text": "Zijn vrouw en zijn wijze vrienden voorspellen weinig goeds: als Mordechai een Jood is, zal Haman niet van hem winnen."
+      },
+      {
+       "k": "text",
+       "text": "Terwijl ze nog praten, komen dienaren om hem snel naar de maaltijd van Esther te brengen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-esther_6_volgorde",
+   "q": "Hoe draait het verhaal om?",
+   "items": [
+    "De koning kan niet slapen",
+    "Haman bedenkt een grote eer",
+    "Haman moet Mordechai eren",
+    "Haman gaat bedroefd naar huis"
+   ],
+   "exp": "Een slapeloze nacht leidt tot de eer voor Mordechai en de schande van Haman.",
+   "passage": {
+    "chapter": 6,
+    "from": 1,
+    "to": 12
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees het gesprek tussen de koning en Haman. Wie van de twee weet wat de ander in zijn hoofd heeft?",
+   "passages": [
+    {
+     "chapter": 6,
+     "from": 4,
+     "to": 11
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-esther_6_begrip",
+   "kind": "Meerkeuze",
+   "q": "Wat ontdekt de koning tijdens het voorlezen?",
+   "options": [
+    "Dat Haman een galg heeft gemaakt",
+    "Dat Esther een Jodin is",
+    "Dat Mordechai nog niet beloond is"
+   ],
+   "answer": 2,
+   "exp": "Zijn dienaren zeggen dat er niets voor Mordechai is gedaan (6:3).",
+   "passage": {
+    "chapter": 6,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-esther_6_eer",
+   "kind": "Meerkeuze",
+   "q": "Waarom stelt Haman zo'n grote eer voor?",
+   "options": [
+    "Hij wil Mordechai een plezier doen",
+    "Hij denkt dat hij die zelf zal krijgen",
+    "De koningin heeft hem dat gevraagd"
+   ],
+   "answer": 1,
+   "exp": "Haman meent dat de koning hem bedoelt (6:6).",
+   "passage": {
+    "chapter": 6,
+    "from": 6,
+    "to": 9
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-esther_6_koppel",
+   "pairs": [
+    [
+     "De koning",
+     "laat uit de kronieken voorlezen"
+    ],
+    [
+     "Haman",
+     "leidt het paard door de stad"
+    ],
+    [
+     "Zeres",
+     "ziet de val van haar man aankomen"
+    ]
+   ],
+   "exp": "De koning ontdekt de vergeten daad, Haman moet eren en Zeres waarschuwt hem.",
+   "passage": {
+    "chapter": 6,
+    "from": 1,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-esther_6_denk",
+   "kind": "Denkvraag",
+   "q": "Wat valt op aan het moment waarop alles gebeurt?",
+   "options": [
+    "Het komt precies op tijd, zonder dat iemand het plant",
+    "Esther had de koning gevraagd wakker te blijven",
+    "Mordechai had die avond om zijn beloning gevraagd"
+   ],
+   "answer": 0,
+   "exp": "De slapeloze nacht valt net voor Haman om de dood van Mordechai komt vragen (6:1, 4).",
+   "passage": {
+    "chapter": 6,
+    "from": 1,
+    "to": 4
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Toeval of leiding?",
+   "body": "Het boek noemt God niet, maar de gebeurtenissen passen opvallend in elkaar. Veel lezers zien hierin Gods leiding achter de schermen, ook al grijpt er geen wonder in. Het verhaal zelf laat die conclusie aan de lezer."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Mordechai moest lang wachten voordat zijn goede daad werd gezien. Hoe ga jij om met goed werk dat niemand opmerkt?"
+  }
+ ]
+}

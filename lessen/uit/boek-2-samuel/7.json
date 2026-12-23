@@ -1,0 +1,32 @@
+{"title":"Gods belofte aan David","chapter":7,"book":"2 Samuël","steps":[
+ {"t":"info","stage":"Context","title":"Een kernhoofdstuk","body":"David woont in een mooi paleis en heeft rust van zijn vijanden. De ark van God staat nog in een tent. Dat zit hem dwars.","facts":[
+  {"icon":"book","label":"Profeet","value":"Iemand die namens God spreekt. Hier is dat Nathan."},
+  {"icon":"house","label":"Huis","value":"Kan een gebouw zijn, maar ook een familie van koningen"},
+  {"icon":"star","label":"Belang","value":"Deze belofte komt later in de Bijbel vaak terug"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-samuel_7_context","kind":"Meerkeuze","q":"Welke twee dingen kan het woord huis hier betekenen?","options":["Een tent en een legerkamp","Een gebouw en een koningsfamilie","Een stad en een heel land"],"answer":1,"exp":"In dit hoofdstuk wil David een huis bouwen, en God belooft David een huis: een familie van koningen.","passage":{"chapter":7,"from":11,"to":13}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Samuël 7","scenes":[
+  {"title":"Davids plan","ref":"2 Samuël 7:1-3","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"David zegt tegen Nathan: ik woon in een huis van cederhout, maar de ark staat in een tent."},
+   {"k":"text","text":"Nathan vindt het plan goed. Ga je gang, zegt hij, want de HEER is met je."}]},
+  {"title":"God denkt anders","ref":"2 Samuël 7:4-11","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Die nacht spreekt de HEER tot Nathan. Moet David een huis voor Hem bouwen? God heeft daar nooit om gevraagd. Hij trok in een tent met zijn volk mee."},
+   {"k":"text","text":"God herinnert David aan wat Hij deed. Hij haalde hem bij de schapen weg, maakte hem leider en was overal bij hem."},
+   {"k":"text","text":"Dan draait God het om: niet David bouwt een huis voor God, de HEER zal een huis maken voor David."},
+   {"k":"ask","q":"Wie gaat volgens God voor wie een huis maken?","options":["David voor de HEER","Nathan voor David","De HEER voor David"],"answer":2,"reply":"Dat is de verrassing van dit hoofdstuk. David wilde geven, maar hij krijgt."}]},
+  {"title":"Voor altijd","ref":"2 Samuël 7:12-17","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Na Davids dood zal een zoon van hem koning zijn. Die zal een huis bouwen voor Gods naam. God zal als een vader voor hem zijn."},
+   {"k":"text","text":"Doet die zoon verkeerd, dan straft God hem. Maar Gods trouw neemt Hij niet van hem weg, zoals bij Saul."},
+   {"k":"verse","passage":{"chapter":7,"from":16,"to":16}},
+   {"k":"ask","q":"Wat gebeurt er als Davids zoon iets verkeerds doet?","options":["Hij wordt gestraft, maar Gods trouw blijft","Hij verliest alles, net als koning Saul","Er gebeurt niets, omdat hij koning is"],"answer":0,"reply":"De belofte betekent niet dat alles mag. Wel dat God niet loslaat."}]},
+  {"title":"Davids gebed","ref":"2 Samuël 7:18-29","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"David gaat voor de HEER zitten. Hij vraagt: wie ben ik dat U mij zo ver gebracht hebt?"},
+   {"k":"text","text":"Hij prijst God: niemand is zoals Hij. God heeft Israël verlost uit Egypte en tot zijn eigen volk gemaakt."},
+   {"k":"text","text":"Ten slotte vraagt David of God wil doen wat Hij gezegd heeft. Hij bouwt op Gods woord."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-2-samuel_7_volgorde","q":"Zet dit hoofdstuk in de goede volgorde.","items":["David wil een huis voor de ark","Nathan zegt eerst dat het goed is","God spreekt in de nacht tot Nathan","David dankt God in een gebed"],"exp":"Het plan van David krijgt door Gods woord een heel andere wending.","passage":{"chapter":7,"from":1,"to":29}},
+ {"t":"read","stage":"Lezen","wise":"Tel eens hoe vaak God zegt wat Hij zelf gedaan heeft of gaat doen. Wat valt je op?","passages":[{"chapter":7,"from":8,"to":16}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_7_q1","kind":"Meerkeuze","q":"Wie zal volgens de belofte het huis voor Gods naam bouwen?","options":["David zelf, na de oorlog","Een zoon van David","De profeet Nathan"],"answer":1,"exp":"God zegt dat een nakomeling van David na zijn dood dat huis zal bouwen.","passage":{"chapter":7,"from":12,"to":13}},
+ {"t":"match","stage":"Begrip","id":"boek-2-samuel_7_koppel","pairs":[["David","Woont in een huis van cederhout"],["Nathan","Brengt Gods woorden over"],["Saul","Van hem werd Gods trouw weggenomen"]],"exp":"God vergelijkt de toekomst van Davids zoon met wat er bij Saul gebeurde.","passage":{"chapter":7,"from":2,"to":17}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_7_q2","kind":"Waar of onwaar","q":"God had al vaak gevraagd om een huis van cederhout voor zich.","options":["Waar","Onwaar"],"answer":1,"exp":"God zegt juist dat Hij daar nooit om gevraagd heeft.","passage":{"chapter":7,"from":6,"to":7}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_7_q3","kind":"Denkvraag","q":"Hoe reageert David op het nee over zijn bouwplan?","options":["Hij is beledigd en zwijgt","Hij gaat toch aan het bouwen","Hij is verwonderd en dankbaar"],"answer":2,"exp":"David kijkt niet naar wat hij niet mag, maar naar wat God hem belooft.","passage":{"chapter":7,"from":18,"to":22}},
+ {"t":"info","stage":"Verdieping","title":"Een lijn naar Jezus","body":"Het Nieuwe Testament haalt deze belofte aan. De brief aan de Hebreeën past de woorden over vader en zoon toe op Jezus. Bij Lukas hoort Maria dat haar zoon de troon van David krijgt.","passages":[{"book":"Hebreeën","chapter":1,"from":5,"to":5},{"book":"Lukas","chapter":1,"from":32,"to":33}]},
+ {"t":"reflect","stage":"Verdieping","q":"Davids goede plan gaat niet door, maar er komt iets anders. Hoe ga jij om met een nee op iets moois?"}]}

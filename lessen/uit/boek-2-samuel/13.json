@@ -1,0 +1,37 @@
+{"title":"Tamar en haar broers","chapter":13,"book":"2 Samuël","steps":[
+ {"t":"info","stage":"Context","title":"Kwaad in Davids eigen huis","body":"Nathan had gezegd dat er ellende zou komen uit Davids eigen gezin. Dit hoofdstuk gaat over verkrachting en moord. Het is zwaar om te lezen.","facts":[{"icon":"family","label":"Amnon","value":"Een zoon van David"},{"icon":"family","label":"Absalom en Tamar","value":"Zoon en dochter van David; Tamar is de zus van Absalom"},{"icon":"people","label":"Jonadab","value":"Een neef en vriend van Amnon"}]},
+ {"t":"outline","stage":"Context","title":"Waar ben je in het boek?","body":"Deel 3 begint. De gevolgen van het kwaad worden zichtbaar in Davids familie en in zijn land.","current":2,"parts":[{"icon":"crown","title":"Opkomst","range":"1-10","desc":"David wordt koning en krijgt een belofte van God."},{"icon":"warning","title":"Bathseba","range":"11-12","desc":"David doet groot kwaad en wordt erop aangesproken."},{"icon":"family","title":"Gevolgen","range":"13-20","desc":"Ellende in het gezin van David en een opstand."},{"icon":"scroll","title":"Aanhangsel","range":"21-24","desc":"Verhalen, liederen en lijsten uit Davids tijd."}]},
+ {"t":"mc","stage":"Context","id":"boek-2-samuel_13_context","kind":"Meerkeuze","q":"Van wie is Tamar de zus?","options":["Van Jonadab","Van Absalom","Van Joab"],"answer":1,"exp":"Tamar is de zus van Absalom, en Amnon is haar halfbroer (13:1 en 13:4).","passage":{"chapter":13,"from":1,"to":4}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Samuël 13","scenes":[
+  {"title":"Een gemene list","ref":"2 Samuël 13:1-9","icon":"warning","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Amnon wil zijn halfzus Tamar voor zichzelf. Zijn vriend Jonadab bedenkt een list: doe alsof je ziek bent en vraag of Tamar eten komt maken."},
+   {"k":"text","text":"Amnon doet het. David stuurt Tamar naar zijn huis. Zij bakt koeken voor haar broer."},
+   {"k":"text","text":"Dan stuurt Amnon iedereen weg en vraagt haar het eten in zijn kamer te brengen."}
+  ]},
+  {"title":"Tamar zegt nee","ref":"2 Samuël 13:10-19","icon":"hand","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Amnon grijpt haar. Tamar weigert duidelijk. Ze zegt dat dit in Israël niet mag en dat het schande brengt over hen beiden."},
+   {"k":"text","text":"Hij luistert niet en verkracht haar. Meteen daarna slaat zijn verlangen om in haat, en hij laat haar de deur uit zetten."},
+   {"k":"text","text":"Tamar strooit as op haar hoofd, scheurt haar mooie kleed en gaat huilend weg. Zo laat ze zien hoe groot haar verdriet is."},
+   {"k":"ask","q":"Hoe reageert Tamar als Amnon haar grijpt?","options":["Ze weigert en zegt dat dit niet mag","Ze gaat zwijgend mee","Ze roept Jonadab om hulp"],"answer":0,"reply":"Tamar verzet zich en spreekt helder. De schuld ligt bij Amnon, niet bij haar."}
+  ]},
+  {"title":"Zwijgen en haten","ref":"2 Samuël 13:20-27","icon":"question","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Absalom neemt Tamar in zijn huis op en zegt dat ze moet zwijgen. Zij blijft daar eenzaam achter."},
+   {"k":"text","text":"David hoort alles en wordt heel boos. Toch staat er niet dat hij Amnon straft."},
+   {"k":"text","text":"Absalom zegt niets tegen Amnon, maar haat hem. Twee jaar later nodigt hij de zonen van de koning uit op een feest bij het scheren van de schapen."},
+   {"k":"ask","q":"Wat speelt er bij Absalom terwijl hij zwijgt?","options":["Hij is de zaak vergeten","Hij haat Amnon om wat die Tamar aandeed","Hij wacht tot Amnon sorry zegt"],"answer":1,"reply":"Zijn stilte is geen vrede. De haat blijft, en hij wacht op zijn kans."}
+  ]},
+  {"title":"Wraak en vlucht","ref":"2 Samuël 13:28-39","icon":"road","place":"Geshur","visual":"none","beats":[
+   {"k":"text","text":"Op het feest laat Absalom zijn knechten Amnon doden, als die vrolijk is van de wijn. De andere zonen vluchten."},
+   {"k":"text","text":"Eerst hoort David dat al zijn zonen dood zijn. Jonadab zegt dat alleen Amnon gedood is."},
+   {"k":"text","text":"Absalom vlucht naar Gesur en blijft daar drie jaar. Na een tijd begint David naar hem te verlangen."}
+  ]}
+ ]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-2-samuel_13_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Amnon doet alsof hij ziek is","Tamar wordt weggestuurd","Absalom laat Amnon doden","Absalom vlucht naar Gesur"],"exp":"Het ene kwaad roept het volgende op (13:6-38).","passage":{"chapter":13,"from":1,"to":39}},
+ {"t":"read","stage":"Lezen","wise":"Luister naar wat Tamar zegt. Zoek daarna wat David en Absalom wel en niet doen.","passages":[{"chapter":13,"from":10,"to":22}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_13_david","kind":"Waar of onwaar","q":"David wordt boos, maar er staat niet dat hij Amnon straft.","options":["Waar","Onwaar"],"answer":0,"exp":"Het hoofdstuk noemt zijn woede en verder niets (13:21).","passage":{"chapter":13,"from":21,"to":21}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_13_jonadab","kind":"Wie is het?","q":"Wie bedenkt de list waarmee Tamar naar Amnon wordt gelokt?","options":["Absalom","Jonadab","David"],"answer":1,"exp":"Jonadab raadt Amnon aan om ziekte te spelen (13:5).","passage":{"chapter":13,"from":3,"to":5}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_13_haat","kind":"Denkvraag","q":"Wat blijkt uit de haat van Amnon na zijn daad?","options":["Dat hij spijt heeft en het goed wil maken","Dat Tamar hem slecht behandeld heeft","Dat wat hij liefde noemde, alleen om hemzelf ging"],"answer":2,"exp":"Zodra hij zijn zin heeft gehad, stuurt hij haar hard weg. Hij denkt niet aan haar (13:15-17).","passage":{"chapter":13,"from":15,"to":17}},
+ {"t":"match","stage":"Begrip","id":"boek-2-samuel_13_koppel","pairs":[["Tamar","blijft eenzaam bij haar broer"],["Absalom","wacht twee jaar op zijn wraak"],["Amnon","wordt op het feest gedood"]],"exp":"Alle drie raakt dit kwaad het hele verdere leven (13:20-29).","passage":{"chapter":13,"from":20,"to":29}},
+ {"t":"info","stage":"Verdieping","title":"Een verhaal dat niet wegkijkt","body":"De Bijbel vertelt hier het onrecht tegen Tamar zonder het goed te praten. Haar woorden staan er uitgebreid in. Wie zoiets zelf heeft meegemaakt, hoeft niet alleen te blijven zwijgen: praat met iemand die je vertrouwt."},
+ {"t":"reflect","stage":"Verdieping","q":"Tamar krijgt te horen dat ze moet zwijgen. Wat heeft iemand die onrecht is aangedaan volgens jou nodig van de mensen om zich heen?"}
+]}

@@ -1,0 +1,32 @@
+{"title":"Het werk valt stil","chapter":4,"book":"Ezra","steps":[
+{"t":"info","stage":"Context","title":"Koningen en brieven","body":"Juda hoort bij het Perzische rijk. Wie iets wil tegenhouden, kan een brief aan de koning schrijven. Dit hoofdstuk noemt verschillende koningen.","facts":[
+{"icon":"scroll","label":"Door elkaar","value":"Veel uitleggers denken dat vers 6-23 over later verzet gaan"},
+{"icon":"warning","label":"Verzet","value":"Buren proberen het bouwen te stoppen"}]},
+{"t":"mc","stage":"Context","id":"boek-ezra_4_context","kind":"Meerkeuze","q":"Hoe kunnen tegenstanders in dit rijk iets tegenhouden?","options":["Door een brief aan de koning te schrijven","Door zelf een nieuwe koning te kiezen","Door de profeten om hulp te vragen"],"answer":0,"exp":"De koning beslist. Daarom schrijven ze hem.","passage":{"chapter":4,"from":7,"to":8}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Ezra 4","scenes":[
+{"title":"Een aanbod","ref":"Ezra 4:1-3","icon":"people","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"Tegenstanders van Juda en Benjamin horen dat de tempel wordt gebouwd. Zij vragen of ze mee mogen bouwen."},
+{"k":"text","text":"Ze zeggen dat zij dezelfde God zoeken en Hem al offers brengen sinds een koning van Assyrië hen daar bracht."},
+{"k":"text","text":"Zerubbabel, Jesua en de familiehoofden zeggen nee. Zij zullen zelf voor de HEER bouwen, zoals Kores heeft bevolen."},
+{"k":"ask","q":"Wat antwoorden de leiders op het aanbod?","options":["Kom morgen beginnen","Wij bouwen dit huis zelf","Vraag het eerst aan de profeten"],"answer":1,"reply":"Zij wijzen de hulp af en noemen het bevel van Kores."}]},
+{"title":"Tegenwerken","ref":"Ezra 4:4-7","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Nu maken de mensen in het land de bouwers moedeloos en storen hen."},
+{"k":"text","text":"Zij huren raadgevers in om de plannen te laten mislukken. Dat duurt van de tijd van Kores tot die van koning Darius."},
+{"k":"text","text":"Ook onder latere koningen worden aanklachten geschreven tegen Juda en Jeruzalem."}]},
+{"title":"De aanklacht","ref":"Ezra 4:8-16","icon":"scroll","place":"Samaria","visual":"map","mapPlaces":["Samaria","Jeruzalem"],"beats":[
+{"k":"text","text":"Rehum en Simsai, twee bestuurders, schrijven koning Artachsasta. Zij zeggen dat de Joden de opstandige stad en haar muren herbouwen."},
+{"k":"text","text":"Volgens hen zal de stad dan geen belasting meer betalen. De koning moet maar in de oude verslagen kijken: Jeruzalem kwam vaker in opstand."},
+{"k":"ask","q":"Waarmee proberen ze de koning bang te maken?","options":["Hij zal geld en gezag verliezen","De tempel wordt groter dan zijn paleis","De Joden willen naar Babel trekken"],"answer":0,"reply":"Ze raken de koning waar het hem om gaat: inkomsten en macht."}]},
+{"title":"Stoppen","ref":"Ezra 4:17-24","icon":"crown","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"De koning laat zoeken en antwoordt dat de stad inderdaad vaker opstandig was. Het bouwen moet stoppen tot hij anders beslist."},
+{"k":"text","text":"De schrijvers gaan snel naar Jeruzalem en dwingen de Joden met geweld te stoppen."},
+{"k":"verse","passage":{"chapter":4,"from":24,"to":24}}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-ezra_4_volgorde","q":"Zet de stappen van de brief op volgorde","items":["Bestuurders schrijven een aanklacht","De koning laat oude verslagen nazoeken","De koning beveelt te stoppen","Het bouwen wordt met geweld gestopt"],"exp":"Van aanklacht naar bevel en dan naar dwang.","passage":{"chapter":4,"from":8,"to":23}},
+{"t":"read","stage":"Lezen","wise":"Vergelijk de vriendelijke vraag aan het begin met wat daarna gebeurt.","passages":[{"chapter":4,"from":1,"to":5}]},
+{"t":"mc","stage":"Begrip","id":"boek-ezra_4_slap","kind":"Meerkeuze","q":"Wat doen de mensen in het land na het nee?","options":["Zij bouwen ergens anders een huis mee","Zij ontmoedigen de bouwers en werken tegen","Zij vertrekken naar een ander land"],"answer":1,"exp":"Zij maken de bouwers moedeloos en huren raadgevers in (4:4-5).","passage":{"chapter":4,"from":4,"to":5}},
+{"t":"mc","stage":"Begrip","id":"boek-ezra_4_geweld","kind":"Waar of onwaar","q":"De bouwers stoppen omdat ze zelf geen zin meer hebben in de tempel.","options":["Waar","Onwaar"],"answer":1,"exp":"Zij worden tegengewerkt (4:4). In het verhaal van de brief worden ze met geweld gestopt (4:23).","passage":{"chapter":4,"from":23,"to":23}},
+{"t":"mc","stage":"Begrip","id":"boek-ezra_4_denk","kind":"Denkvraag","q":"Waarom is de brief van de bestuurders zo slim?","options":["Hij praat over wat de koning zelf kan verliezen","Hij belooft de koning een deel van de tempel","Hij vraagt de koning om mee te komen bouwen"],"answer":0,"exp":"Ze noemen belasting en gezag (4:13, 16).","passage":{"chapter":4,"from":13,"to":13}},
+{"t":"match","stage":"Begrip","id":"boek-ezra_4_koppel","pairs":[["Zerubbabel","wijst de hulp af"],["Rehum","schrijft de koning een brief"],["Artachsasta","beveelt het werk te staken"]],"exp":"Drie rollen in het conflict (4:3, 8, 21).","passage":{"chapter":4,"from":3,"to":21}},
+{"t":"info","stage":"Verdieping","title":"Waarom nee tegen hulp","body":"De tekst noemt de vragers vanaf het begin tegenstanders. De leiders willen de dienst aan de HEER niet vermengen met die van anderen. Uitleggers wegen verschillend hoe streng dit nee was."},
+{"t":"reflect","stage":"Verdieping","q":"Wat doet tegenwerking met jou als je aan iets goeds bezig bent? Wat helpt je dan?"}
+]}

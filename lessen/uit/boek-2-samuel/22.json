@@ -1,0 +1,320 @@
+{
+ "title": "God is mijn rots",
+ "chapter": 22,
+ "book": "2 Samuël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een lied van David",
+   "body": "Midden in het slot van het boek staat een lang lied. David zingt het als dank, omdat de HEER hem heeft gered van zijn vijanden en van Saul.",
+   "facts": [
+    {
+     "icon": "book",
+     "label": "Ook elders",
+     "value": "Bijna hetzelfde lied is Psalm 18"
+    },
+    {
+     "icon": "pen",
+     "label": "Poëzie",
+     "value": "Vol beelden: rots, schild, storm en lamp"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-2-samuel_22_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom zingt David dit lied?",
+   "options": [
+    "Omdat hij een nieuw paleis heeft",
+    "Omdat Absalom is geboren",
+    "Omdat de HEER hem van vijanden heeft gered"
+   ],
+   "answer": 2,
+   "exp": "Het eerste vers noemt de aanleiding: redding van al zijn vijanden en van Saul.",
+   "passage": {
+    "chapter": 22,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door 2 Samuël 22",
+   "scenes": [
+    {
+     "title": "Een veilige plek",
+     "ref": "2 Samuël 22:1-7",
+     "icon": "mountain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David begint met beelden voor God: een rots, een burcht, een schild. Het zijn plaatsen en dingen waar je veilig bent."
+      },
+      {
+       "k": "text",
+       "text": "Dan vertelt hij over zijn nood. Het was alsof de dood hem insloot, als water en als strikken."
+      },
+      {
+       "k": "text",
+       "text": "Hij riep tot de HEER, en de HEER hoorde zijn stem."
+      },
+      {
+       "k": "ask",
+       "q": "Wat wil David zeggen met het woord rots?",
+       "options": [
+        "Bij God is hij veilig en staat hij vast",
+        "God is hard en ver weg",
+        "David woont het liefst in de bergen"
+       ],
+       "answer": 0,
+       "reply": "Een rots wijkt niet. Daar kun je schuilen als alles om je heen beweegt."
+      }
+     ]
+    },
+    {
+     "title": "God komt in de storm",
+     "ref": "2 Samuël 22:8-20",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu volgt een groot beeld. De aarde beeft, er zijn rook, vuur, donkere wolken, donder en bliksem. Zo dichterlijk beschrijft David dat God ingrijpt."
+      },
+      {
+       "k": "text",
+       "text": "God trekt hem uit diep water. Zijn vijanden waren sterker dan hij, maar de HEER was zijn steun."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 22,
+        "from": 17,
+        "to": 20
+       }
+      }
+     ]
+    },
+    {
+     "title": "Trouw en eerlijk",
+     "ref": "2 Samuël 22:21-28",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David zegt dat hij de wegen van de HEER heeft gehouden en niet bij God is weggegaan."
+      },
+      {
+       "k": "text",
+       "text": "Dat klinkt vreemd na zijn zonde met Bathseba. Veel uitleggers denken dat hij vooral bedoelt dat hij God trouw bleef en niet andere goden zocht."
+      },
+      {
+       "k": "text",
+       "text": "Hij zegt ook dat God mensen redt die onderdrukt zijn, maar trotse mensen vernedert."
+      },
+      {
+       "k": "ask",
+       "q": "Voor wie komt God op, volgens David?",
+       "options": [
+        "Voor wie zichzelf het beste vindt",
+        "Voor mensen die onderdrukt worden",
+        "Voor wie de meeste soldaten heeft"
+       ],
+       "answer": 1,
+       "reply": "Tegenover hen staan de trotsen: zij worden juist klein gemaakt."
+      }
+     ]
+    },
+    {
+     "title": "Kracht van God",
+     "ref": "2 Samuël 22:29-46",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God is Davids lamp: Hij maakt het donker licht. Met God durft David zelfs over een muur te springen."
+      },
+      {
+       "k": "text",
+       "text": "Hij krijgt vaste voeten, kracht en bescherming. Zo wint hij van zijn vijanden en wordt hij ook het hoofd van andere volken."
+      }
+     ]
+    },
+    {
+     "title": "De HEER leeft",
+     "ref": "2 Samuël 22:47-51",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het lied eindigt met lof. De HEER leeft, zegt David. Hij wil Gods naam bezingen onder de volken."
+      },
+      {
+       "k": "text",
+       "text": "God blijft goed voor zijn koning, voor David en voor zijn nageslacht, voor altijd."
+      },
+      {
+       "k": "ask",
+       "q": "Aan wie dankt David zijn overwinningen?",
+       "options": [
+        "Aan zijn sterke legeraanvoerders",
+        "Aan zijn eigen slimme plannen",
+        "Aan de HEER, die hem kracht gaf"
+       ],
+       "answer": 2,
+       "reply": "Door het hele lied heen is God degene die redt, leert en sterk maakt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-2-samuel_22_volgorde",
+   "q": "Zet de stappen van het lied in de goede volgorde",
+   "items": [
+    "David noemt God zijn rots",
+    "God komt in een storm te hulp",
+    "David spreekt over trouw leven",
+    "David looft de levende HEER"
+   ],
+   "exp": "Het lied gaat van vertrouwen en redding naar trouw en eindigt in lof.",
+   "passage": {
+    "chapter": 22,
+    "from": 1,
+    "to": 51
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Tel in gedachten de namen die David aan God geeft, en kies er een die jij het sterkst vindt.",
+   "passages": [
+    {
+     "chapter": 22,
+     "from": 2,
+     "to": 7
+    },
+    {
+     "chapter": 22,
+     "from": 47,
+     "to": 51
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-samuel_22_storm",
+   "kind": "Denkvraag",
+   "q": "Waarom gebruikt David beelden als aardbeving en bliksem?",
+   "options": [
+    "Om te laten voelen hoe machtig God ingrijpt",
+    "Om het weer van die dag te beschrijven",
+    "Om te zeggen dat God David straft"
+   ],
+   "answer": 0,
+   "exp": "Het is poëzie: de storm staat voor Gods macht om David te redden.",
+   "passage": {
+    "chapter": 22,
+    "from": 14,
+    "to": 18
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-samuel_22_waar",
+   "kind": "Waar of onwaar",
+   "q": "Volgens David waren zijn vijanden zwakker dan hij.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Zij waren juist machtiger dan hij. Daarom had hij redding nodig (22:18).",
+   "passage": {
+    "chapter": 22,
+    "from": 18,
+    "to": 18
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-2-samuel_22_nood",
+   "kind": "Meerkeuze",
+   "q": "Wat doet David als hij in grote nood is?",
+   "options": [
+    "Hij vlucht naar een ander volk",
+    "Hij wacht tot het vanzelf overgaat",
+    "Hij roept tot de HEER"
+   ],
+   "answer": 2,
+   "exp": "In zijn angst roept hij God aan, en God hoort hem (22:7).",
+   "passage": {
+    "chapter": 22,
+    "from": 5,
+    "to": 7
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-2-samuel_22_koppel",
+   "pairs": [
+    [
+     "Rots",
+     "een vaste, veilige plek"
+    ],
+    [
+     "Lamp",
+     "licht in het donker"
+    ],
+    [
+     "Schild",
+     "bescherming bij gevaar"
+    ]
+   ],
+   "exp": "Elk beeld zegt iets over wie God voor David is.",
+   "passage": {
+    "chapter": 22,
+    "from": 2,
+    "to": 31
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een lied dat verder klinkt",
+   "body": "Paulus haalt een regel uit het slot van dit lied aan. Hij laat ermee zien dat ook niet-Joden God zullen eren om zijn goedheid, door wat Christus deed.",
+   "passages": [
+    {
+     "book": "Romeinen",
+     "chapter": 15,
+     "from": 8,
+     "to": 9
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "David kijkt terug en ziet hoe hij geholpen is. Waar zou jij, achteraf gezien, dankbaar voor zijn?"
+  }
+ ]
+}

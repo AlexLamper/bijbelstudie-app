@@ -1,0 +1,32 @@
+{"title":"De tempel is af","chapter":6,"book":"Ezra","steps":[
+{"t":"info","stage":"Context","title":"Wachten op de koning","body":"De landvoogd heeft koning Darius gevraagd of Kores echt toestemming gaf. Nu komt het antwoord.","facts":[
+{"icon":"scroll","label":"Archief","value":"Koningen bewaarden hun bevelen op rollen"},
+{"icon":"food","label":"Pascha","value":"Feest ter herinnering aan de uittocht uit Egypte"}]},
+{"t":"mc","stage":"Context","id":"boek-ezra_6_context","kind":"Meerkeuze","q":"Wat moet er eerst uitgezocht worden?","options":["Of koning Kores de bouw heeft toegestaan","Of de tempelstenen sterk genoeg zijn","Of Darius zelf wil verhuizen"],"answer":0,"exp":"Daar had de landvoogd om gevraagd.","passage":{"chapter":6,"from":1,"to":1}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Ezra 6","scenes":[
+{"title":"Een rol in Medië","ref":"Ezra 6:1-5","icon":"search","place":"Ecbatana","visual":"map","mapPlaces":["Babel","Ecbatana"],"beats":[
+{"k":"text","text":"Darius laat zoeken. In de burcht Achmetha, ook Ecbatana genoemd, ligt een rol."},
+{"k":"text","text":"Daarin staat dat Kores bevolen heeft het huis van God te herbouwen. De kosten komen uit het paleis en de gouden en zilveren voorwerpen gaan terug."},
+{"k":"ask","q":"Wat blijkt uit de gevonden rol?","options":["Kores heeft de bouw echt bevolen","Kores heeft de bouw verboden","De voorwerpen blijven in Babel"],"answer":0,"reply":"De bouwers hadden de waarheid gesproken."}]},
+{"title":"Darius helpt","ref":"Ezra 6:6-13","icon":"crown","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"Darius zegt tegen de landvoogd: blijf ervan af en laat hen werken. Betaal de kosten uit de belasting van het gebied."},
+{"k":"text","text":"De priesters moeten elke dag krijgen wat nodig is voor de offers. Zo kunnen zij ook bidden voor de koning en zijn zonen."},
+{"k":"text","text":"Wie het bevel verandert, wacht een zware straf. Tattenai doet precies wat de koning zegt."}]},
+{"title":"Klaar en ingewijd","ref":"Ezra 6:14-18","icon":"house","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"De leiders bouwen met succes, geholpen door wat Haggai en Zacharia zeggen. Het werk komt af op bevel van de God van Israël en van de Perzische koningen."},
+{"k":"text","text":"Met blijdschap wijden zij de tempel in: ze nemen hem plechtig in gebruik. Er zijn offers, ook om vergeving te vragen voor heel Israël."},
+{"k":"text","text":"Priesters en Levieten krijgen hun taken, zoals in het boek van Mozes staat."},
+{"k":"ask","q":"Op wiens bevel wordt de tempel voltooid, als eerste genoemd?","options":["Van de landvoogd","Van de God van Israël","Van de familiehoofden"],"answer":1,"reply":"Koningen geven bevelen, maar eerst noemt de tekst God."}]},
+{"title":"Pascha","ref":"Ezra 6:19-22","icon":"food","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"De teruggekeerden vieren het Pascha. De priesters en Levieten hebben zich daarvoor gereinigd."},
+{"k":"text","text":"Ook mensen die zich hebben losgemaakt van de onreine gewoonten van het land, om de HEER te zoeken, eten mee."},
+{"k":"verse","passage":{"chapter":6,"from":22,"to":22}}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-ezra_6_volgorde","q":"Zet op de goede volgorde","items":["De rol van Kores wordt gevonden","Darius beveelt te helpen","De tempel komt af","Het volk viert het Pascha"],"exp":"Van onderzoek naar feest.","passage":{"chapter":6,"from":1,"to":22}},
+{"t":"read","stage":"Lezen","wise":"Zoek de woorden van blijdschap. Wat maakt dit feest zo vrolijk?","passages":[{"chapter":6,"from":14,"to":22}]},
+{"t":"mc","stage":"Begrip","id":"boek-ezra_6_darius","kind":"Meerkeuze","q":"Wat doet Darius na het lezen van de rol?","options":["Hij laat het werk opnieuw stoppen","Hij laat de bouw betalen en beschermen","Hij stuurt de Joden terug naar Babel"],"answer":1,"exp":"Darius zegt dat de bouw door mag gaan en dat de kosten betaald moeten worden (6:6-12).","passage":{"chapter":6,"from":7,"to":8}},
+{"t":"mc","stage":"Begrip","id":"boek-ezra_6_meeeten","kind":"Waar of onwaar","q":"Alleen wie in Babel is geweest, mag het Pascha meevieren.","options":["Waar","Onwaar"],"answer":1,"exp":"Ook anderen die zich afzonderden om de HEER te zoeken, aten mee (6:21).","passage":{"chapter":6,"from":21,"to":21}},
+{"t":"mc","stage":"Begrip","id":"boek-ezra_6_denk","kind":"Denkvraag","q":"Waarom is het volk zo blij?","options":["Omdat de HEER het hart van de koning naar hen heeft gekeerd","Omdat zij nu zelf over Perzië regeren","Omdat er geen offers meer nodig zijn"],"answer":0,"exp":"Vers 22 wijst de HEER aan als reden.","passage":{"chapter":6,"from":22,"to":22}},
+{"t":"match","stage":"Begrip","id":"boek-ezra_6_koppel","pairs":[["Ecbatana","hier ligt de rol"],["Tattenai","voert het bevel uit"],["Haggai","moedigt als profeet aan"]],"exp":"Plaats en personen uit dit hoofdstuk (6:2, 13-14).","passage":{"chapter":6,"from":2,"to":14}},
+{"t":"info","stage":"Verdieping","title":"Twee inwijdingen","body":"Ook de eerste tempel, die van Salomo, werd met veel offers ingewijd. Toen waren het er veel meer. Deze tweede inwijding is kleiner, maar de blijdschap is echt.","passages":[{"book":"1 Koningen","chapter":8,"from":63,"to":63}]},
+{"t":"reflect","stage":"Verdieping","q":"Welk langdurig werk zou jij graag voltooid zien? En hoe zou je dat vieren?"}
+]}

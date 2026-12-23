@@ -1,0 +1,36 @@
+{"title":"David moet vluchten","chapter":15,"book":"2 Samuël","steps":[
+ {"t":"info","stage":"Context","title":"De zoon keert zich tegen de vader","body":"Absalom is weer welkom bij David. Maar nu wil hij zelf koning worden. Hij pakt dat langzaam en slim aan.","facts":[{"icon":"crown","label":"Hebron","value":"De stad waar David vroeger tot koning werd gezalfd"},{"icon":"scroll","label":"De ark","value":"De kist van Gods verbond, teken dat God bij zijn volk is"},{"icon":"people","label":"Achitofel","value":"Een raadgever van David met veel gezag"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-samuel_15_context","kind":"Meerkeuze","q":"Waar is de ark een teken van?","options":["Dat God bij zijn volk is","Dat Absalom de oudste zoon is","Dat Israël een groot leger heeft"],"answer":0,"exp":"In dit hoofdstuk dragen priesters en Levieten de ark van Gods verbond (15:24).","passage":{"chapter":15,"from":24,"to":24}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Samuël 15","scenes":[
+  {"title":"Harten stelen","ref":"2 Samuël 15:1-6","icon":"people","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Absalom zorgt voor wagens, paarden en mannen die voor hem uit lopen. 's Morgens vroeg staat hij bij de weg naar de poort."},
+   {"k":"text","text":"Wie met een ruzie of rechtszaak naar de koning gaat, hoort van Absalom dat hij gelijk heeft, maar dat niemand van de koning naar hem luistert."},
+   {"k":"text","text":"Was ik maar rechter, zegt hij, dan kreeg ieder recht. Als mensen voor hem buigen, pakt hij hun hand en kust hen."},
+   {"k":"ask","q":"Wat wil Absalom met dit gedrag bereiken?","options":["Dat de mensen van hem gaan houden in plaats van David","Dat David minder werk hoeft te doen","Dat de rechtszaken eerlijker worden voor iedereen"],"answer":0,"reply":"Het verhaal zegt dat hij zo het hart van de mannen van Israël steelt."}
+  ]},
+  {"title":"De opstand begint","ref":"2 Samuël 15:7-18","icon":"warning","place":"Hebron","visual":"map","beats":[
+   {"k":"text","text":"Absalom vraagt of hij naar Hebron mag om een belofte aan de HEER na te komen. David laat hem in vrede gaan."},
+   {"k":"text","text":"Maar Absalom heeft boodschappers door het land gestuurd om hem tot koning uit te roepen. Ook Achitofel komt bij hem. De groep groeit."},
+   {"k":"text","text":"Als David dat hoort, vlucht hij te voet uit Jeruzalem. Hij wil niet dat de stad door het zwaard getroffen wordt."}
+  ]},
+  {"title":"Trouw onderweg","ref":"2 Samuël 15:19-29","icon":"road","place":"Kidron","visual":"none","beats":[
+   {"k":"text","text":"Ittai, een vreemdeling uit Gath, gaat mee. David zegt dat hij beter kan teruggaan, maar Ittai blijft bij de koning, in leven of dood."},
+   {"k":"text","text":"Priester Zadok brengt de ark mee. David stuurt hem ermee terug. Als God hem goed gezind is, zal Hij David laten terugkeren."},
+   {"k":"text","text":"En als God dat niet wil, mag Hij met David doen wat goed is in zijn ogen."},
+   {"k":"ask","q":"Hoe kijkt David naar zijn toekomst?","options":["Hij is zeker dat zijn leger snel wint","Hij legt die in Gods hand","Hij denkt dat de ark hem zal redden"],"answer":1,"reply":"David wil de ark niet als beschermmiddel meeslepen. Hij wacht af wat God doet."}
+  ]},
+  {"title":"Tranen en een gebed","ref":"2 Samuël 15:30-37","icon":"pray","place":"Olijfberg","visual":"photo","beats":[
+   {"k":"text","text":"David klimt huilend de Olijfberg op, op blote voeten en met bedekt hoofd. Het volk huilt mee."},
+   {"k":"text","text":"Als hij hoort dat Achitofel meedoet, bidt hij dat diens raad dwaas mag blijken."},
+   {"k":"text","text":"Boven op de berg komt zijn vriend Husai. David stuurt hem terug naar de stad om Achitofels raad tegen te werken en nieuws door te geven."}
+  ]}
+ ]},
+ {"t":"map","stage":"Verhaallijn","title":"De weg van de vlucht","focus":["Hebron","Jeruzalem"],"notes":{"Hebron":"Hier laat Absalom zich tot koning uitroepen (15:10).","Jeruzalem":"Uit deze stad vlucht David met zijn mensen (15:14)."},"tasks":[{"q":"In welke stad begint de opstand openlijk?","place":"Hebron","exp":"Absalom gaat naar Hebron en laat zich daar koning noemen (15:9-10)."}]},
+ {"t":"read","stage":"Lezen","wise":"Wie gaan er met David mee en wie stuurt hij terug? Let op de woorden van Ittai en van David over de ark.","passages":[{"chapter":15,"from":19,"to":31}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_15_ittai","kind":"Wie is het?","q":"Wie blijft David trouw, al is hij een vreemdeling?","options":["Achitofel","Ittai","Absalom"],"answer":1,"exp":"Ittai uit Gath wil met de koning mee, wat er ook gebeurt (15:21).","passage":{"chapter":15,"from":19,"to":22}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_15_husai","kind":"Meerkeuze","q":"Waarom stuurt David Husai terug naar Jeruzalem?","options":["Om de ark te bewaken","Om Absalom te doden","Om de raad van Achitofel tegen te werken"],"answer":2,"exp":"Husai moet doen alsof hij Absalom dient, en nieuws doorgeven (15:34-36).","passage":{"chapter":15,"from":34,"to":36}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-samuel_15_vlucht","kind":"Denkvraag","q":"Waarom wil David snel uit Jeruzalem weg?","options":["Hij wil in Hebron opnieuw gezalfd worden","Hij wil de ark ergens anders neerzetten","Hij vreest dat Absalom hen en de stad aanvalt"],"answer":2,"exp":"David wil niet worden ingehaald en wil niet dat de stad door het zwaard getroffen wordt (15:14).","passage":{"chapter":15,"from":14,"to":14}},
+ {"t":"match","stage":"Begrip","id":"boek-2-samuel_15_koppel","pairs":[["Zadok","brengt de ark terug de stad in"],["Achitofel","kiest de kant van Absalom"],["Husai","wordt Davids oog en oor in de stad"]],"exp":"In de crisis wordt zichtbaar wie aan wiens kant staat (15:12-37).","passage":{"chapter":15,"from":12,"to":37}},
+ {"t":"info","stage":"Verdieping","title":"Een psalm op de vlucht","body":"Boven Psalm 3 staat dat David die maakte toen hij vluchtte voor zijn zoon Absalom. Hij noemt de vele tegenstanders, en noemt de HEER zijn schild.","passages":[{"book":"Psalmen","chapter":3,"from":1,"to":6}]},
+ {"t":"reflect","stage":"Verdieping","q":"David doet wat hij kan, en laat de rest aan God over. Waar vind jij het lastig om iets niet zelf in de hand te hebben?"}
+]}
