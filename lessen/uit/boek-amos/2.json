@@ -1,0 +1,31 @@
+{"title":"Nu is Israël aan de beurt","chapter":2,"book":"Amos","steps":[
+ {"t":"info","stage":"Context","title":"De kring wordt kleiner","body":"Amos sprak eerst over buurvolken. Zijn hoorders in Israël kunnen het daar goed mee eens zijn. Maar nu komt hij steeds dichterbij.","facts":[{"icon":"road","label":"Volgorde","value":"Eerst Moab, dan Juda, en als laatste Israël zelf"},{"icon":"house","label":"Juda","value":"Het zuidelijke rijk, met Jeruzalem; Amos komt er vandaan"},{"icon":"crowd","label":"Israël","value":"Het noordelijke rijk, waar Amos nu spreekt"}]},
+ {"t":"mc","stage":"Context","id":"boek-amos_2_context","kind":"Meerkeuze","q":"Welk volk komt in dit hoofdstuk als laatste aan de beurt?","options":["Moab","Juda","Israël"],"answer":2,"exp":"De kring wordt steeds kleiner, tot de hoorders zelf in het midden staan.","passage":{"chapter":2,"from":6,"to":6}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Amos 2","scenes":[
+  {"title":"Moab en Juda","ref":"Amos 2:1-5","icon":"warning","place":"Moab","visual":"none","beats":[
+   {"k":"text","text":"Moab heeft de botten van de koning van Edom tot kalk verbrand. Zelfs een dode vijand krijgt geen eerbied."},
+   {"k":"text","text":"Dan Juda. Daar is het verwijt anders: ze hebben de wet van de HEER weggeduwd en zich door leugens laten misleiden, net als hun voorouders."},
+   {"k":"ask","q":"Wat is het verwijt aan Juda?","options":["Ze verwerpen de wet van de HEER","Ze voeren oorlog tegen Moab","Ze weigeren een tempel te bouwen"],"answer":0,"reply":"Juda kent Gods wet. Juist daarom is het verwerpen ervan zo ernstig."}]},
+  {"title":"Mensen als koopwaar","ref":"Amos 2:6-8","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu klinkt de aanklacht tegen Israël. Rechtvaardige mensen worden voor geld verkocht, en arme mensen voor zoiets kleins als een paar schoenen."},
+   {"k":"text","text":"Zwakke mensen worden vertrapt en opzij geduwd. Ook gaan een vader en zijn zoon naar hetzelfde meisje. Zo wordt Gods heilige naam te schande gemaakt."},
+   {"k":"text","text":"Een arme gaf soms zijn mantel als pand: als zekerheid voor een schuld. Die mantels liggen nu als ligkleed naast de altaren, en men drinkt wijn van opgelegde boetes."},
+   {"k":"ask","q":"Waarom is het liggen op die mantels zo erg?","options":["De mantels zijn van de priesters","Men geniet bij het altaar van wat armen is afgenomen","Liggen was bij een maaltijd verboden"],"answer":1,"reply":"De godsdienst gaat gewoon door, maar met spullen die van arme mensen zijn afgepakt."}]},
+  {"title":"Wat God voor hen deed","ref":"Amos 2:9-12","icon":"desert","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God herinnert hen aan hun geschiedenis. Hij haalde hen uit Egypte, leidde hen veertig jaar door de woestijn en versloeg de sterke Amorieten voor hen."},
+   {"k":"text","text":"Hij gaf hun ook profeten en nazireeërs. Een nazireeër belooft zich aan God te wijden en drinkt daarom geen wijn."},
+   {"k":"text","text":"Maar Israël gaf de nazireeërs wijn te drinken en verbood de profeten te spreken."},
+   {"k":"ask","q":"Hoe ging Israël met de profeten om?","options":["Het vroeg hun elke dag om raad","Het maakte hen tot koning","Het verbood hun te profeteren"],"answer":2,"reply":"Wie God niet wil horen, legt zijn boodschappers het zwijgen op."}]},
+  {"title":"Geen uitweg","ref":"Amos 2:13-16","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu komt het gevolg. God gebruikt het beeld van een zwaar beladen oogstwagen die alles platdrukt."},
+   {"k":"text","text":"Snelle lopers, sterke helden, boogschutters en ruiters: niemand kan zichzelf redden. Zelfs de dapperste vlucht weg en laat alles achter."}]}
+ ]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-amos_2_volgorde","q":"Zet de redenering van Amos 2 in de goede volgorde","items":["Moab en Juda worden aangeklaagd","Israël verkoopt en vertrapt armen","God herinnert aan wat Hij deed","Niemand zal kunnen ontkomen"],"exp":"Eerst de anderen, dan Israël, daarna Gods zorg van vroeger en als slot het gevolg.","passage":{"chapter":2,"from":1,"to":16}},
+ {"t":"read","stage":"Lezen","wise":"Let op de verzen 9 tot 11: daar somt God op wat Hij zelf gedaan heeft. Leg dat naast wat Israël doet.","passages":[{"chapter":2,"from":6,"to":12}]},
+ {"t":"mc","stage":"Begrip","id":"boek-amos_2_armen","kind":"Meerkeuze","q":"Wat bedoelt Amos met een mens verkopen om een paar schoenen?","options":["Armen worden voor bijna niets opgeofferd","Schoenmakers vragen te hoge prijzen","Reizigers krijgen geen schoenen mee"],"answer":0,"exp":"Een mensenleven telt minder dan geld of een kleine schuld.","passage":{"chapter":2,"from":6,"to":7}},
+ {"t":"mc","stage":"Begrip","id":"boek-amos_2_gevolg","kind":"Waar of onwaar","q":"Volgens dit hoofdstuk kunnen de snelste en sterkste mensen nog wel ontkomen.","options":["Waar","Onwaar"],"answer":1,"exp":"Ook lopers, helden en ruiters kunnen zichzelf niet redden.","passage":{"chapter":2,"from":14,"to":16}},
+ {"t":"match","stage":"Begrip","id":"boek-amos_2_koppel","pairs":[["Moab","verbrandt de botten van een koning"],["Juda","verwerpt de wet"],["Israël","verbiedt profeten te spreken"]],"exp":"Drie volken, drie verwijten.","passage":{"chapter":2,"from":1,"to":12}},
+ {"t":"mc","stage":"Begrip","id":"boek-amos_2_denk","kind":"Denkvraag","q":"Waarom noemt God de uittocht uit Egypte, midden in de aanklacht?","options":["Om te zeggen dat Israël terug moet naar Egypte","Om te laten zien hoe scherp hun gedrag afsteekt bij Zijn zorg","Om Juda de schuld van alles te geven"],"answer":1,"exp":"Een volk dat zelf is bevrijd, onderdrukt nu zijn eigen zwakken.","passage":{"chapter":2,"from":9,"to":10}},
+ {"t":"info","stage":"Verdieping","title":"Een regel over de mantel","body":"In de wet van Mozes staat dat een mantel die als pand is gegeven, voor de avond terug moet. De arme heeft hem nodig om onder te slapen. Dat maakt de aanklacht van Amos extra scherp.","passages":[{"book":"Exodus","chapter":22,"from":26,"to":27}]},
+ {"t":"reflect","stage":"Verdieping","q":"Israël vergat wat het zelf had ontvangen. Wat heb jij gekregen dat invloed kan hebben op hoe je met anderen omgaat?"}
+]}

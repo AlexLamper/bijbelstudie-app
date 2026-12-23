@@ -1,0 +1,330 @@
+{
+ "title": "Wie is een God als U?",
+ "chapter": 7,
+ "book": "Micha",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het slot van Micha",
+   "body": "Het laatste hoofdstuk begint in het donker en eindigt in verwondering. Micha spreekt hier in de ik-vorm, soms als iemand die namens het hele volk praat.",
+   "facts": [
+    {
+     "icon": "warning",
+     "label": "Begin",
+     "value": "Klagen over een land waar niemand te vertrouwen is"
+    },
+    {
+     "icon": "heart",
+     "label": "Midden",
+     "value": "Toch uitzien naar de HEER"
+    },
+    {
+     "icon": "pray",
+     "label": "Einde",
+     "value": "Bidden en God prijzen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-micha_7_context",
+   "kind": "Meerkeuze",
+   "q": "Welke beweging zit er in dit hoofdstuk?",
+   "options": [
+    "Van blijdschap naar teleurstelling",
+    "Van klacht naar verwondering over God",
+    "Van vrede naar een oproep tot oorlog"
+   ],
+   "answer": 1,
+   "exp": "Het begint met een klacht (7:1) en eindigt met lof over Gods vergeving (7:18-20).",
+   "passage": {
+    "chapter": 7,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Micha 7",
+   "scenes": [
+    {
+     "title": "Niets te plukken",
+     "ref": "Micha 7:1-6",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Micha voelt zich als iemand die na de oogst komt: geen druif meer te eten. Zo zoekt hij tevergeefs naar trouwe, eerlijke mensen."
+      },
+      {
+       "k": "text",
+       "text": "Leiders en rechters willen betaald worden. Zelfs de beste is als een doornstruik."
+      },
+      {
+       "k": "text",
+       "text": "Je kunt een vriend niet vertrouwen. In één huis staan kinderen tegen hun ouders op."
+      },
+      {
+       "k": "ask",
+       "q": "Waar zoekt Micha tevergeefs naar?",
+       "options": [
+        "Naar eerlijke en trouwe mensen",
+        "Naar een stuk land om te kopen",
+        "Naar werk in de wijngaard"
+       ],
+       "answer": 0,
+       "reply": "De lege wijngaard is een beeld voor een land zonder trouw."
+      }
+     ]
+    },
+    {
+     "title": "Ik blijf uitzien",
+     "ref": "Micha 7:7-10",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan komt de draai. Wat anderen ook doen, Micha kijkt uit naar de HEER en vertrouwt dat God hem hoort."
+      },
+      {
+       "k": "text",
+       "text": "Een vijandin, een beeld voor een vijandig volk, moet niet te vroeg juichen. Wie gevallen is, zal weer opstaan. In het donker is de HEER een licht."
+      },
+      {
+       "k": "text",
+       "text": "Er klinkt ook schuldbelijdenis: ik heb tegen Hem gezondigd en draag zijn toorn, totdat Hij voor mij opkomt."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 7,
+        "from": 8,
+        "to": 8
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat zegt de spreker over zijn eigen schuld?",
+       "options": [
+        "Dat alleen de vijand schuldig is",
+        "Dat hij tegen God gezondigd heeft",
+        "Dat God zich in hem vergist"
+       ],
+       "answer": 1,
+       "reply": "Hij praat zijn schuld niet goed, en blijft toch op God hopen."
+      }
+     ]
+    },
+    {
+     "title": "Herder, zorg weer",
+     "ref": "Micha 7:11-17",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Er komt een dag dat de muren worden herbouwd. Mensen komen van ver. Maar de aarde wordt woest om wat haar bewoners deden."
+      },
+      {
+       "k": "text",
+       "text": "Micha bidt: weid uw volk met uw staf, als een kudde. En God belooft wonderen, zoals bij de uittocht uit Egypte."
+      },
+      {
+       "k": "text",
+       "text": "Volken zien het en schamen zich, hoe machtig ze ook zijn. Ze worden stil en komen met ontzag naar de HEER."
+      }
+     ]
+    },
+    {
+     "title": "Zonden in de zee",
+     "ref": "Micha 7:18-20",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Aan het eind vraagt Micha: wie is een God als U? Hij vergeeft en blijft niet voor altijd boos, want Hij houdt van trouwe goedheid."
+      },
+      {
+       "k": "text",
+       "text": "Hij zal zich weer ontfermen en de zonden in de diepte van de zee gooien."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 7,
+        "from": 19,
+        "to": 19
+       }
+      },
+      {
+       "k": "text",
+       "text": "Hij houdt ook zijn belofte aan Abraham en Jakob, die Hij lang geleden aan de voorouders heeft gezworen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-micha_7_volgorde",
+   "q": "Zet Micha 7 in de goede volgorde",
+   "items": [
+    "Micha klaagt over een land zonder trouw",
+    "Hij zegt dat hij naar de HEER blijft uitzien",
+    "Hij bidt of God zijn volk wil weiden",
+    "Hij prijst God die vergeeft"
+   ],
+   "exp": "Klacht (1-6), vertrouwen (7-10), gebed (14) en lof (18-20).",
+   "passage": {
+    "chapter": 7,
+    "from": 1,
+    "to": 20
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek het vers waar de klacht omslaat in vertrouwen. Wat verandert er, en wat blijft nog moeilijk?",
+   "passages": [
+    {
+     "chapter": 7,
+     "from": 5,
+     "to": 9
+    },
+    {
+     "chapter": 7,
+     "from": 18,
+     "to": 20
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-micha_7_waar",
+   "kind": "Waar of onwaar",
+   "q": "Volgens het slot blijft God voor altijd boos over de zonde.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij houdt zijn toorn niet voor altijd vast (7:18).",
+   "passage": {
+    "chapter": 7,
+    "from": 18,
+    "to": 18
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-micha_7_zee",
+   "kind": "Meerkeuze",
+   "q": "Wat betekent het beeld van zonden in de diepte van de zee?",
+   "options": [
+    "De zonden zijn echt weg en komen niet terug",
+    "De zonden worden bewaard voor later",
+    "De zonden spoelen elk jaar weer aan"
+   ],
+   "answer": 0,
+   "exp": "Wat in de diepe zee verdwijnt, haal je niet meer op. Zo volledig vergeeft God.",
+   "passage": {
+    "chapter": 7,
+    "from": 19,
+    "to": 19
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-micha_7_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom kan Micha hopen, terwijl het land er zo slecht aan toe is?",
+   "options": [
+    "Omdat de rechters binnenkort beter worden",
+    "Omdat zijn vrienden hem blijven steunen",
+    "Omdat zijn hoop op God rust en niet op mensen"
+   ],
+   "answer": 2,
+   "exp": "Na de klacht over mensen zegt hij dat hij naar de HEER uitziet (7:5-7).",
+   "passage": {
+    "chapter": 7,
+    "from": 5,
+    "to": 7
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-micha_7_koppel",
+   "pairs": [
+    [
+     "De vijandin",
+     "moet niet te vroeg juichen"
+    ],
+    [
+     "De kudde",
+     "wordt geweid met een staf"
+    ],
+    [
+     "Abraham",
+     "ontving een belofte die God houdt"
+    ]
+   ],
+   "exp": "Zie vers 8, vers 14 en vers 20.",
+   "passage": {
+    "chapter": 7,
+    "from": 8,
+    "to": 20
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een naam in een vraag",
+   "body": "De naam Micha betekent: wie is als de HEER. Aan het eind van zijn boek komt die vraag terug. Het antwoord ligt vooral in wat God doet: Hij vergeeft.",
+   "passages": [
+    {
+     "chapter": 7,
+     "from": 18,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Jezus gebruikt Micha",
+   "body": "Als Jezus zijn leerlingen uitzendt, waarschuwt Hij dat geloven in Hem zelfs een gezin kan verdelen. Hij gebruikt daarvoor de woorden van Micha over huisgenoten die tegenover elkaar staan.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 10,
+     "from": 34,
+     "to": 36
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Micha eindigt met een vraag vol verbazing. Wat zou jij in zijn zin willen invullen over wie God voor je is of zou kunnen zijn?"
+  }
+ ]
+}

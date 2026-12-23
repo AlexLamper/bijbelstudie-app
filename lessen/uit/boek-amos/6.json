@@ -1,0 +1,30 @@
+{"title":"Te gerust op de bank","chapter":6,"book":"Amos","steps":[
+ {"t":"info","stage":"Context","title":"Goede jaren","body":"Onder koning Jerobeam gaat het Israël voor de wind. Het land is groter geworden en de bovenlaag leeft in luxe. Juist dan klinkt dit hoofdstuk.","facts":[{"icon":"crown","label":"Sion en Samaria","value":"De plaatsen waar de leiders van Juda en Israël wonen"},{"icon":"house","label":"Ivoren bedden","value":"Rustbanken met dure versiering van ivoor"},{"icon":"people","label":"Jozef","value":"Hier een andere naam voor het volk van het noordrijk"}]},
+ {"t":"mc","stage":"Context","id":"boek-amos_6_context","kind":"Meerkeuze","q":"Wie wordt in dit hoofdstuk met de naam Jozef bedoeld?","options":["Het volk van het noordrijk","De zoon van Jakob die in Egypte woonde","De priester van Bethel"],"answer":0,"exp":"Jozef was een voorvader van grote stammen in het noorden. Zijn naam staat hier voor dat volk.","passage":{"chapter":6,"from":6,"to":6}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Amos 6","scenes":[
+  {"title":"Zeker van zichzelf","ref":"Amos 6:1-3","icon":"warning","place":"Samaria","visual":"none","beats":[
+   {"k":"text","text":"Amos waarschuwt de mensen die zich zorgeloos en veilig voelen. Zij zien zichzelf als de eersten onder de volken."},
+   {"k":"text","text":"Kijk eens naar steden als Kalne, Hamat en Gat, zegt hij. Is jullie land beter dan die? Ze schuiven de kwade dag ver weg, maar halen het geweld dichtbij."},
+   {"k":"ask","q":"Hoe denken deze leiders over slechte tijden?","options":["Ze zijn er elke dag bang voor","Ze denken dat die nog ver weg zijn","Ze bidden dat die snel komen"],"answer":1,"reply":"Ze voelen zich veilig en merken niet dat hun eigen gedrag het onheil dichterbij haalt."}]},
+  {"title":"Een feest zonder verdriet","ref":"Amos 6:4-7","icon":"food","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Ze liggen op ivoren bedden en eten het beste vlees. Ze maken muziek, drinken wijn uit grote schalen en smeren zich in met de fijnste olie."},
+   {"k":"text","text":"Maar dat het volk kapotgaat, doet hun geen pijn."},
+   {"k":"ask","q":"Wat is volgens Amos het ergste aan dit feest?","options":["Dat er muziek bij gemaakt wordt","Dat het vlees niet goed is klaargemaakt","Dat ze niet treuren om de ondergang van hun volk"],"answer":2,"reply":"Genieten op zich is niet het punt. Ze zijn blind voor de nood om hen heen."},
+   {"k":"text","text":"Daarom gaan juist zij voorop als het volk wordt weggevoerd. Dan is het feest voorbij."}]},
+  {"title":"Trots die omslaat","ref":"Amos 6:8-11","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God zweert bij zichzelf: Hij verafschuwt de trots van Jakob en haat zijn paleizen. De stad wordt overgegeven."},
+   {"k":"text","text":"Grote en kleine huizen raken in puin. Er sterven veel mensen. Wie overblijft, zegt tegen de ander dat hij stil moet zijn."}]},
+  {"title":"De wereld op zijn kop","ref":"Amos 6:12-14","icon":"question","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Laat je paarden over rotsen rennen? Natuurlijk niet. Toch doet Israël iets wat even dwaas is: het maakt van recht iets giftigs en bitters."},
+   {"k":"text","text":"Ze zijn trots dat ze uit eigen kracht gewonnen hebben. God zegt dat er een volk komt dat hen over het hele land onderdrukt."},
+   {"k":"ask","q":"Waar lijkt het verdraaien van het recht op?","options":["Op iets wat tegen alle gezond verstand ingaat","Op een boer die vroeg begint met zaaien","Op een herder die zijn schapen telt"],"answer":0,"reply":"Paarden over rotsen is onzin. Zo onbegrijpelijk is een rechtspraak die kwaad doet."}]}
+ ]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-amos_6_volgorde","q":"Zet de redenering van Amos 6 in de goede volgorde","items":["De leiders voelen zich veilig","Ze genieten en treuren niet","God verafschuwt hun trots","Een vreemd volk zal hen onderdrukken"],"exp":"Van valse rust, via luxe en trots, naar de komst van de vijand.","passage":{"chapter":6,"from":1,"to":14}},
+ {"t":"read","stage":"Lezen","wise":"Lees vers 4 tot 6 en stel je de kamer voor. Let dan op de laatste zin: wat ontbreekt er bij al die dingen?","passages":[{"chapter":6,"from":1,"to":7}]},
+ {"t":"mc","stage":"Begrip","id":"boek-amos_6_luxe","kind":"Meerkeuze","q":"Waartegen keert Amos zich in dit hoofdstuk vooral?","options":["Tegen muziek en lekker eten op zich","Tegen zorgeloze luxe terwijl het volk te gronde gaat","Tegen reizen naar andere steden"],"answer":1,"exp":"De leiders genieten en raken niet geraakt door de ellende van hun volk.","passage":{"chapter":6,"from":4,"to":6}},
+ {"t":"mc","stage":"Begrip","id":"boek-amos_6_jozef","kind":"Waar of onwaar","q":"De leiders in dit hoofdstuk treuren diep om wat er met hun volk gebeurt.","options":["Waar","Onwaar"],"answer":1,"exp":"Ze feesten en raken niet geraakt door de ondergang van het volk.","passage":{"chapter":6,"from":6,"to":6}},
+ {"t":"match","stage":"Begrip","id":"boek-amos_6_koppel","pairs":[["Ivoren bedden","de luxe van de leiders"],["Paarden op rotsen","iets onzinnigs"],["Een vreemd volk","zal Israël onderdrukken"]],"exp":"Drie beelden uit het hoofdstuk.","passage":{"chapter":6,"from":4,"to":14}},
+ {"t":"mc","stage":"Begrip","id":"boek-amos_6_denk","kind":"Denkvraag","q":"Waarom is gerustheid hier gevaarlijk?","options":["Omdat rust altijd verkeerd is","Omdat de vijand dan vriend wordt","Omdat wie zich veilig waant, niet meer ziet wat er misgaat"],"answer":2,"exp":"De leiders denken dat hun niets kan gebeuren. Daardoor veranderen ze niets.","passage":{"chapter":6,"from":1,"to":3}},
+ {"t":"info","stage":"Verdieping","title":"Een woordspel met plaatsnamen","body":"Veel vertalingen lezen in vers 13 de plaatsnamen Lodebar en Karnaïm, plaatsen die Israël volgens veel uitleggers had veroverd. Lodebar klinkt als niets en Karnaïm als hoorns, een beeld van kracht. Zo prikt Amos door hun trots heen."},
+ {"t":"reflect","stage":"Verdieping","q":"Van welke nood in je omgeving merk je weinig omdat je het zelf goed hebt?"}
+]}

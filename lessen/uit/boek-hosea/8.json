@@ -1,0 +1,301 @@
+{
+ "title": "Wind zaaien, storm oogsten",
+ "chapter": 8,
+ "book": "Hosea",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Alarm",
+   "body": "Het hoofdstuk begint met een bazuin, een hoorn die alarm slaat. Een vijand komt snel, als een arend.",
+   "facts": [
+    {
+     "icon": "warning",
+     "label": "Verbond",
+     "value": "De band tussen God en Israël, met zijn wet"
+    },
+    {
+     "icon": "crown",
+     "label": "Koningen",
+     "value": "Het noordrijk stelde ze vaak zelf aan"
+    },
+    {
+     "icon": "search",
+     "label": "Het kalf",
+     "value": "Een beeld dat men vereerde"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-hosea_8_context",
+   "kind": "Meerkeuze",
+   "q": "Waarvoor blaast men hier de bazuin?",
+   "options": [
+    "Om een feest te openen",
+    "Om de oogst te tellen",
+    "Om te waarschuwen voor gevaar"
+   ],
+   "answer": 2,
+   "exp": "De vijand komt eraan, omdat het verbond is gebroken (8:1).",
+   "passage": {
+    "chapter": 8,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Hosea 8",
+   "scenes": [
+    {
+     "title": "Wij kennen U",
+     "ref": "Hosea 8:1-3",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het volk roept: mijn God, wij kennen U. Maar het heeft het verbond overtreden."
+      },
+      {
+       "k": "text",
+       "text": "Het heeft het goede weggeduwd. Daarom zal de vijand het achtervolgen."
+      }
+     ]
+    },
+    {
+     "title": "Zelfgemaakt",
+     "ref": "Hosea 8:4-6",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Israël heeft koningen aangesteld zonder God. Van zilver en goud maakte het afgoden."
+      },
+      {
+       "k": "text",
+       "text": "Het kalf van Samaria is door een vakman gemaakt. Het is geen God en zal in stukken breken."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 8,
+        "from": 6,
+        "to": 6
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waarom is het kalf geen God?",
+       "options": [
+        "Het is niet groot genoeg",
+        "Een mens heeft het zelf gemaakt",
+        "Het staat in het verkeerde land"
+       ],
+       "answer": 1,
+       "reply": "Wat je zelf maakt, kan je niet redden."
+      }
+     ]
+    },
+    {
+     "title": "Wind en storm",
+     "ref": "Hosea 8:7-10",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ze zaaien wind en oogsten een storm. Wie iets leegs zaait, krijgt iets dat alles omver blaast."
+      },
+      {
+       "k": "text",
+       "text": "Israël zocht vrienden bij Assur en betaalde daarvoor. Nu is het als een pot waar niemand waarde aan hecht."
+      },
+      {
+       "k": "ask",
+       "q": "Wat betekent: wind zaaien en een wervelwind oogsten?",
+       "options": [
+        "Kleine dwaasheid krijgt grote gevolgen",
+        "Boeren kunnen beter niet zaaien",
+        "Het weer in Israël is onrustig"
+       ],
+       "answer": 0,
+       "reply": "De oogst is veel heftiger dan wat er gezaaid werd."
+      }
+     ]
+    },
+    {
+     "title": "Veel altaren",
+     "ref": "Hosea 8:11-14",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Er zijn veel altaren, maar die brengen het volk tot zonde. Gods wet voelt voor hen als iets vreemds."
+      },
+      {
+       "k": "text",
+       "text": "God heeft geen plezier in hun offers. Israël is zijn Maker vergeten en bouwt paleizen. Juda bouwt sterke steden. Er komt vuur."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 8,
+        "from": 14,
+        "to": 14
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-hosea_8_volgorde",
+   "q": "Zet de gedachtegang in de goede volgorde",
+   "items": [
+    "De bazuin slaat alarm",
+    "Het kalf wordt afgekeurd",
+    "Wind zaaien, storm oogsten",
+    "Het volk vergeet zijn Maker"
+   ],
+   "exp": "Het hoofdstuk loopt van alarm via afgoden en gevolgen naar het slot.",
+   "passage": {
+    "chapter": 8,
+    "from": 1,
+    "to": 14
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op wat mensen allemaal zelf maken of bouwen. Zet daar het woord Maker naast.",
+   "passages": [
+    {
+     "chapter": 8,
+     "from": 4,
+     "to": 7
+    },
+    {
+     "chapter": 8,
+     "from": 11,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_8_mond",
+   "kind": "Meerkeuze",
+   "q": "Wat klopt er niet aan de roep: wij kennen U?",
+   "options": [
+    "Het volk heeft intussen het verbond gebroken",
+    "Het volk heeft nog nooit van God gehoord",
+    "Het volk woont niet meer in Israël"
+   ],
+   "answer": 0,
+   "exp": "De woorden en de daden passen niet bij elkaar (8:1-2).",
+   "passage": {
+    "chapter": 8,
+    "from": 1,
+    "to": 2
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-hosea_8_koppel",
+   "pairs": [
+    [
+     "De arend",
+     "een vijand die snel komt"
+    ],
+    [
+     "Het kalf van Samaria",
+     "zal in stukken breken"
+    ],
+    [
+     "De wervelwind",
+     "wat het volk zal oogsten"
+    ]
+   ],
+   "exp": "Zo tekent het hoofdstuk zijn waarschuwing (8:1, 6, 7).",
+   "passage": {
+    "chapter": 8,
+    "from": 1,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_8_waar",
+   "kind": "Waar of onwaar",
+   "q": "Hoe meer altaren het volk bouwt, hoe blijer God ermee is.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "De altaren leiden juist tot zonde (8:11).",
+   "passage": {
+    "chapter": 8,
+    "from": 11,
+    "to": 11
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_8_maker",
+   "kind": "Denkvraag",
+   "q": "Wat hoort volgens het slot bij het vergeten van de Maker?",
+   "options": [
+    "Zorgen voor de armen",
+    "Vertrouwen op eigen gebouwen",
+    "Stil zijn in de tempel"
+   ],
+   "answer": 1,
+   "exp": "Israël en Juda bouwen paleizen en sterke steden (8:14).",
+   "passage": {
+    "chapter": 8,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Het gouden kalf",
+   "body": "Na de splitsing van het rijk zette koning Jerobeam gouden kalveren in Bethel en Dan. Veel uitleggers denken dat Hosea met het kalf van Samaria op deze eredienst doelt.",
+   "passages": [
+    {
+     "book": "1 Koningen",
+     "chapter": 12,
+     "from": 28,
+     "to": 29
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Mensen kunnen iets zelf maken en er dan op gaan leunen. Waar zie jij dat vandaag gebeuren?"
+  }
+ ]
+}

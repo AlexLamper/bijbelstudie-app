@@ -1,0 +1,296 @@
+{
+ "title": "God als mot en leeuw",
+ "chapter": 5,
+ "book": "Hosea",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Aan wie gericht",
+   "body": "Dit hoofdstuk spreekt drie groepen aan: de priesters, het volk Israël en het koningshuis. Juist de leiders krijgen de beurt.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Efraïm",
+     "value": "Hier een naam voor het noordrijk"
+    },
+    {
+     "icon": "house",
+     "label": "Juda",
+     "value": "Het zuidelijke rijk, met Jeruzalem"
+    },
+    {
+     "icon": "crown",
+     "label": "Assur",
+     "value": "Assyrië, een machtig rijk in die tijd"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-hosea_5_context",
+   "kind": "Meerkeuze",
+   "q": "Wie worden aan het begin aangesproken?",
+   "options": [
+    "Alleen de kinderen van Hosea",
+    "De koning van Egypte",
+    "Priesters, volk en koningshuis"
+   ],
+   "answer": 2,
+   "exp": "Het oordeel gaat hen allemaal aan (5:1).",
+   "passage": {
+    "chapter": 5,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Hosea 5",
+   "scenes": [
+    {
+     "title": "Een valstrik",
+     "ref": "Hosea 5:1-7",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De leiders zijn een valstrik voor het volk geworden. Een strik en een net vangen dieren. Zo trekken zij anderen mee in het kwaad."
+      },
+      {
+       "k": "text",
+       "text": "Het volk keert niet terug naar God. Met schapen en runderen gaat het Hem zoeken, maar het vindt Hem niet: Hij heeft zich teruggetrokken."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom helpen de dieren voor het offer niet?",
+       "options": [
+        "De dieren zijn te klein",
+        "Er is geen echte omkeer",
+        "De priesters zijn op reis"
+       ],
+       "answer": 1,
+       "reply": "Het volk brengt offers, maar keert niet om (5:4, 6)."
+      }
+     ]
+    },
+    {
+     "title": "Alarm",
+     "ref": "Hosea 5:8-10",
+     "icon": "crowd",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De profeet laat de ramshoorn blazen, als alarm. Er komt gevaar over de steden."
+      },
+      {
+       "k": "text",
+       "text": "Ook de leiders van Juda gaan de fout in. Ze zijn als mensen die grenspalen verzetten: ze nemen wat niet van hen is."
+      }
+     ]
+    },
+    {
+     "title": "Mot en rot",
+     "ref": "Hosea 5:11-13",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt dat Hij voor Efraïm als een mot zal zijn en voor Juda als bederf. Een mot vreet langzaam, haast ongemerkt."
+      },
+      {
+       "k": "text",
+       "text": "Als Efraïm ziet dat het ziek is, zoekt het hulp bij Assur. Maar die koning kan niet genezen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 5,
+        "from": 13,
+        "to": 13
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waar zoekt Efraïm hulp voor zijn ziekte?",
+       "options": [
+        "Bij de koning van Assur",
+        "Bij de HEER",
+        "Bij de profeet Hosea"
+       ],
+       "answer": 0,
+       "reply": "De ziekte is een beeld voor de ellende van het land. Macht van buiten helpt niet."
+      }
+     ]
+    },
+    {
+     "title": "Als een leeuw",
+     "ref": "Hosea 5:14-15",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het beeld wordt sterker: God is als een leeuw die wegsleept, en niemand kan redden."
+      },
+      {
+       "k": "text",
+       "text": "Toch is er een doel. Hij trekt zich terug totdat zij hun schuld erkennen en Hem weer zoeken."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 5,
+        "from": 15,
+        "to": 15
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-hosea_5_volgorde",
+   "q": "Zet de gedachtegang in de goede volgorde",
+   "items": [
+    "De leiders worden aangeklaagd",
+    "Er klinkt alarm",
+    "Efraïm zoekt hulp bij Assur",
+    "God wacht tot zij Hem zoeken"
+   ],
+   "exp": "Zo loopt het hoofdstuk: aanklacht, alarm, verkeerde hulp en wachten.",
+   "passage": {
+    "chapter": 5,
+    "from": 1,
+    "to": 15
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op de dieren waarmee God zich vergelijkt. Kijk ook waarmee het hoofdstuk eindigt.",
+   "passages": [
+    {
+     "chapter": 5,
+     "from": 11,
+     "to": 15
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_5_doel",
+   "kind": "Meerkeuze",
+   "q": "Waarom trekt God zich volgens het slot terug?",
+   "options": [
+    "Zodat zij hun schuld erkennen en Hem zoeken",
+    "Omdat Hij het volk vergeten is",
+    "Omdat Assur sterker is dan Hij"
+   ],
+   "answer": 0,
+   "exp": "Het wachten heeft een doel: omkeer (5:15).",
+   "passage": {
+    "chapter": 5,
+    "from": 15,
+    "to": 15
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-hosea_5_koppel",
+   "pairs": [
+    [
+     "Een strik en een net",
+     "de leiders vangen het volk"
+    ],
+    [
+     "Een mot",
+     "langzaam bederf"
+    ],
+    [
+     "De koning van Assur",
+     "kan niet genezen"
+    ]
+   ],
+   "exp": "Elk beeld zegt iets over de toestand (5:1, 12-13).",
+   "passage": {
+    "chapter": 5,
+    "from": 1,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_5_wie",
+   "kind": "Wie is het?",
+   "q": "Wie is het die als een leeuw optreedt?",
+   "options": [
+    "De koning van Assur",
+    "God",
+    "De priester"
+   ],
+   "answer": 1,
+   "exp": "God zegt het van zichzelf, met nadruk (5:14).",
+   "passage": {
+    "chapter": 5,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_5_waar",
+   "kind": "Waar of onwaar",
+   "q": "Juda blijft in dit hoofdstuk buiten schot.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Ook Juda valt mee en krijgt een verwijt (5:5, 10, 12).",
+   "passage": {
+    "chapter": 5,
+    "from": 5,
+    "to": 5
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Hulp bij een grootmacht",
+   "body": "Israël was een klein land tussen grote rijken. Koningen probeerden veiligheid te kopen. Het boek Koningen vertelt dat koning Menahem geld gaf aan de koning van Assyrië.",
+   "passages": [
+    {
+     "book": "2 Koningen",
+     "chapter": 15,
+     "from": 19,
+     "to": 20
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Efraïm zocht hulp op de verkeerde plek. Waar zoek jij het eerst hulp als iets misgaat?"
+  }
+ ]
+}

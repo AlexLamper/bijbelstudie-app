@@ -1,0 +1,279 @@
+{
+ "title": "Vergeten door verzadiging",
+ "chapter": 13,
+ "book": "Hosea",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Van hoog naar laag",
+   "body": "Efraïm was ooit een stam met veel aanzien. In dit hoofdstuk klinkt hoe dat verloren gaat. Het is ernstige taal, vlak voor het slot van het boek.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Aanzien",
+     "value": "Als Efraïm sprak, had men ontzag"
+    },
+    {
+     "icon": "desert",
+     "label": "Woestijn",
+     "value": "Daar zorgde God voor het volk"
+    },
+    {
+     "icon": "warning",
+     "label": "Baäl",
+     "value": "De afgod waardoor het misging"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-hosea_13_context",
+   "kind": "Meerkeuze",
+   "q": "Waar had God voor het volk gezorgd, lang voor de tijd van Hosea?",
+   "options": [
+    "In Assyrië",
+    "In de woestijn",
+    "In Samaria"
+   ],
+   "answer": 1,
+   "exp": "Na de uittocht trok het volk door de woestijn (13:5).",
+   "passage": {
+    "chapter": 13,
+    "from": 5,
+    "to": 5
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Hosea 13",
+   "scenes": [
+    {
+     "title": "Kalveren kussen",
+     "ref": "Hosea 13:1-3",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Efraïm had aanzien, maar werd schuldig door Baäl. Nu maakt men beelden van zilver, werk van smeden, en kust men kalveren."
+      },
+      {
+       "k": "text",
+       "text": "Daarom zullen zij verdwijnen als ochtendnevel, als kaf dat wegwaait en als rook."
+      }
+     ]
+    },
+    {
+     "title": "Verzadigd en vergeten",
+     "ref": "Hosea 13:4-6",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt: Ik ben je God sinds Egypte, en buiten Mij is er geen redder."
+      },
+      {
+       "k": "text",
+       "text": "In het droge land kende Hij hen. Toen zij genoeg te eten hadden, werden zij trots en vergaten zij Hem."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 13,
+        "from": 6,
+        "to": 6
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wanneer vergat het volk God?",
+       "options": [
+        "Toen het verzadigd en trots was",
+        "Toen het honger had in de woestijn",
+        "Toen het uit Egypte vertrok"
+       ],
+       "answer": 0,
+       "reply": "Juist voorspoed maakte hen vergeetachtig."
+      }
+     ]
+    },
+    {
+     "title": "Waar is je koning",
+     "ref": "Hosea 13:7-11",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God vergelijkt zich met een leeuw, een luipaard en een beer die haar jongen kwijt is. Zo ernstig is het."
+      },
+      {
+       "k": "text",
+       "text": "Hij zegt ook: je hulp is bij Mij. Waar is nu de koning om wie je vroeg?"
+      },
+      {
+       "k": "ask",
+       "q": "Waarop wijst de vraag: waar is je koning?",
+       "options": [
+        "De koning is op reis",
+        "God wil zelf geen volk meer",
+        "Een koning kan hen niet redden"
+       ],
+       "answer": 2,
+       "reply": "Het volk vertrouwde op een koning, maar de echte hulp is bij God."
+      }
+     ]
+    },
+    {
+     "title": "Dood en hoop",
+     "ref": "Hosea 13:12-15",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De schuld is bewaard. Efraïm is als een kind dat bij de geboorte niet verder wil, zo dwaas."
+      },
+      {
+       "k": "text",
+       "text": "Dan klinken woorden over de dood en het dodenrijk. Vertalingen lezen ze verschillend: als belofte van redding, of als vraag met een nee als antwoord."
+      },
+      {
+       "k": "text",
+       "text": "Daarna komt een hete oostenwind uit de woestijn die de bron laat opdrogen. Samaria gaat een zware tijd tegemoet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op de reeks: God zorgt, het volk krijgt genoeg, het volk vergeet. Zoek die drie stappen.",
+   "passages": [
+    {
+     "chapter": 13,
+     "from": 4,
+     "to": 6
+    },
+    {
+     "chapter": 13,
+     "from": 9,
+     "to": 11
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_13_nevel",
+   "kind": "Meerkeuze",
+   "q": "Wat zegt het beeld van nevel, kaf en rook?",
+   "options": [
+    "Het volk zal erg groot worden",
+    "Het volk krijgt een goede oogst",
+    "Het volk zal snel verdwijnen"
+   ],
+   "answer": 2,
+   "exp": "Het zijn dingen die niet blijven (13:3).",
+   "passage": {
+    "chapter": 13,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-hosea_13_koppel",
+   "pairs": [
+    [
+     "Kalveren",
+     "door smeden gemaakt"
+    ],
+    [
+     "De oostenwind",
+     "droogt de bron uit"
+    ],
+    [
+     "Een beer",
+     "beroofd van haar jongen"
+    ]
+   ],
+   "exp": "Beelden uit dit hoofdstuk (13:2, 8, 15).",
+   "passage": {
+    "chapter": 13,
+    "from": 2,
+    "to": 15
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_13_waar",
+   "kind": "Waar of onwaar",
+   "q": "Volgens dit hoofdstuk is er naast de HEER nog een andere redder.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "God zegt dat er geen redder is dan Hij (13:4).",
+   "passage": {
+    "chapter": 13,
+    "from": 4,
+    "to": 4
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_13_gevaar",
+   "kind": "Denkvraag",
+   "q": "Welke waarschuwing past bij vers 6?",
+   "options": [
+    "Voorspoed kan je doen vergeten wie gaf",
+    "Honger is altijd een straf",
+    "Eten is verkeerd voor wie gelooft"
+   ],
+   "answer": 0,
+   "exp": "Het volk werd verzadigd, trots en vergat God (13:6).",
+   "passage": {
+    "chapter": 13,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Dood, waar ben je",
+   "body": "Paulus gebruikt woorden uit vers 14 als hij over de opstanding schrijft. Bij hem klinken ze als een juichkreet: de dood heeft niet het laatste woord.",
+   "passages": [
+    {
+     "book": "1 Korinthe",
+     "chapter": 15,
+     "from": 54,
+     "to": 55
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Het is makkelijker om te bidden in nood dan te danken in voorspoed. Hoe is dat bij jou?"
+  }
+ ]
+}

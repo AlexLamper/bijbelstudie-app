@@ -1,0 +1,358 @@
+{
+ "title": "De HEER komt naar beneden",
+ "chapter": 1,
+ "book": "Micha",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een profeet van het platteland",
+   "body": "Micha is een profeet: iemand die namens God spreekt. Hij komt uit Moreset, in het land Juda. Zijn boodschap gaat over twee hoofdsteden.",
+   "facts": [
+    {
+     "icon": "pen",
+     "label": "Schrijver",
+     "value": "Micha van Moreset"
+    },
+    {
+     "icon": "calendar",
+     "label": "Tijd",
+     "value": "Late 8e eeuw voor Christus, in dezelfde tijd als de profeet Jesaja"
+    },
+    {
+     "icon": "people",
+     "label": "Eerste lezers",
+     "value": "Het volk van God, verdeeld over het noordelijke rijk Israël en het zuidelijke Juda"
+    },
+    {
+     "icon": "book",
+     "label": "Stijl",
+     "value": "Vooral dichterlijke toespraken, met veel beelden"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Waar ben je in Micha?",
+   "body": "Je begint aan deel 1. Micha zegt wat er mis is en wat daarvan de gevolgen zijn.",
+   "current": 0,
+   "parts": [
+    {
+     "icon": "warning",
+     "title": "Aanklacht",
+     "range": "1-3",
+     "desc": "Oordeel over Samaria en Jeruzalem, en over hun leiders."
+    },
+    {
+     "icon": "mountain",
+     "title": "Belofte",
+     "range": "4-5",
+     "desc": "Vrede rond Gods berg en een heerser uit Bethlehem."
+    },
+    {
+     "icon": "scroll",
+     "title": "Rechtszaak en hoop",
+     "range": "6-7",
+     "desc": "God klaagt zijn volk aan, en toch is er vertrouwen."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-micha_1_context",
+   "kind": "Meerkeuze",
+   "q": "Over welke twee steden gaat de boodschap van Micha?",
+   "options": [
+    "Samaria en Jeruzalem",
+    "Babel en Jeruzalem",
+    "Samaria en Bethlehem"
+   ],
+   "answer": 0,
+   "exp": "Het eerste vers noemt Samaria, de hoofdstad van Israël, en Jeruzalem, de hoofdstad van Juda (1:1).",
+   "passage": {
+    "chapter": 1,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Micha 1",
+   "scenes": [
+    {
+     "title": "Iedereen moet luisteren",
+     "ref": "Micha 1:1-4",
+     "icon": "mountain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Micha roept alle volken en de hele aarde op om te luisteren. God zelf treedt op als getuige, vanuit zijn heilige tempel."
+      },
+      {
+       "k": "text",
+       "text": "Dan beschrijft Micha hoe de HEER van zijn plaats komt en over de hoogten van de aarde loopt. Bergen smelten onder Hem, zoals was bij vuur."
+      },
+      {
+       "k": "text",
+       "text": "Het is beeldtaal: als God komt, blijft niets stevig staan."
+      },
+      {
+       "k": "ask",
+       "q": "Wat wil Micha met de smeltende bergen laten zien?",
+       "options": [
+        "Dat het in Juda die zomer erg heet is",
+        "Dat niets standhoudt als God komt",
+        "Dat de bergen vol vuurspuwende kraters zijn"
+       ],
+       "answer": 1,
+       "reply": "Zelfs het stevigste wat mensen kennen, wijkt voor Hem."
+      }
+     ]
+    },
+    {
+     "title": "Het begint in de hoofdsteden",
+     "ref": "Micha 1:5-7",
+     "icon": "warning",
+     "place": "Samaria",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Waarom komt God? Om het kwaad van zijn volk. Micha wijst naar de hoofdsteden: daar, in Samaria en Jeruzalem, gaat het voor."
+      },
+      {
+       "k": "text",
+       "text": "Samaria zal een puinhoop worden, een plek waar je wijnstokken kunt planten. De stenen rollen het dal in."
+      },
+      {
+       "k": "text",
+       "text": "Ook de afgodsbeelden gaan kapot. Een afgod is iets dat de plaats van God krijgt. Micha vergelijkt het dienen van afgoden met ontrouw in een huwelijk."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 6,
+        "to": 6
+       }
+      }
+     ]
+    },
+    {
+     "title": "Micha huilt mee",
+     "ref": "Micha 1:8-9",
+     "icon": "heart",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Micha staat niet koud aan de kant. Hij huilt en jammert, en gaat rond zonder zijn gewone kleren, als teken van rouw."
+      },
+      {
+       "k": "text",
+       "text": "De reden: de wond van Samaria is niet te genezen, en het onheil komt ook bij Juda. Het reikt tot aan de poort van Jeruzalem."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom rouwt Micha zo?",
+       "options": [
+        "Omdat hij zelf uit Samaria moet vluchten",
+        "Omdat niemand naar hem wil luisteren",
+        "Omdat het onheil ook zijn eigen volk bereikt"
+       ],
+       "answer": 2,
+       "reply": "Het oordeel raakt Juda, zijn eigen land. Dat doet hem pijn."
+      }
+     ]
+    },
+    {
+     "title": "Dorp na dorp",
+     "ref": "Micha 1:10-16",
+     "icon": "road",
+     "place": "Lachis",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan noemt Micha een rij plaatsen in Juda. In het Hebreeuws speelt hij met de klank van de namen. Zo krijgt elk dorp zijn eigen slechte bericht."
+      },
+      {
+       "k": "text",
+       "text": "Eén stad krijgt extra aandacht: Lachis. Daar moeten ze de paarden voor de wagens spannen. Micha noemt die stad een begin van de zonde voor Jeruzalem."
+      },
+      {
+       "k": "text",
+       "text": "Het slot is verdrietig: ouders scheren hun hoofd kaal uit rouw, omdat hun geliefde kinderen als gevangenen worden weggevoerd."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Gedachtegang",
+   "title": "Van Samaria tot Lachis",
+   "focus": [
+    "Samaria",
+    "Jeruzalem",
+    "Lachis"
+   ],
+   "notes": {
+    "Samaria": "Hoofdstad van het noordelijke rijk. Zij wordt een puinhoop (1:6).",
+    "Jeruzalem": "Hoofdstad van Juda. Het onheil komt tot aan de poort (1:9).",
+    "Lachis": "Een stad in Juda die in de rij dorpen en steden apart wordt aangesproken (1:13)."
+   },
+   "tasks": [
+    {
+     "q": "Welke stad zal een plek voor wijnstokken worden?",
+     "place": "Samaria",
+     "exp": "Van Samaria blijft alleen een puinhoop over (1:6)."
+    },
+    {
+     "q": "In welke stad moeten ze de paarden voor de wagens spannen?",
+     "place": "Lachis",
+     "exp": "Dat zegt Micha tegen de inwoners van Lachis (1:13)."
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-micha_1_volgorde",
+   "q": "Zet de stappen van Micha 1 in de goede volgorde",
+   "items": [
+    "God komt van zijn plaats",
+    "Samaria wordt een puinhoop genoemd",
+    "Micha rouwt om wat komt",
+    "Dorpen en steden in Juda horen slecht nieuws"
+   ],
+   "exp": "Eerst Gods komst (3-4), dan Samaria (6), de rouw van Micha (8-9) en de rij plaatsen (10-16).",
+   "passage": {
+    "chapter": 1,
+    "from": 3,
+    "to": 16
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Hoor je hoe groot het beeld aan het begin is? Kijk daarna bij wie het onheil volgens Micha begint.",
+   "passages": [
+    {
+     "chapter": 1,
+     "from": 2,
+     "to": 9
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-micha_1_waar",
+   "kind": "Waar of onwaar",
+   "q": "Volgens Micha heeft alleen Samaria iets verkeerd gedaan en gaat Juda vrijuit.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij noemt ook Jeruzalem, en het onheil reikt tot aan de poort van die stad (1:5, 9).",
+   "passage": {
+    "chapter": 1,
+    "from": 5,
+    "to": 5
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-micha_1_waarom",
+   "kind": "Meerkeuze",
+   "q": "Waarom komt God volgens dit hoofdstuk?",
+   "options": [
+    "Om Juda te belonen voor zijn offers",
+    "Om de zonden van zijn volk",
+    "Om de bergen een andere plek te geven"
+   ],
+   "answer": 1,
+   "exp": "Micha zegt dat dit alles gebeurt om de overtreding van Jakob en de zonden van Israël (1:5).",
+   "passage": {
+    "chapter": 1,
+    "from": 5,
+    "to": 5
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-micha_1_denk",
+   "kind": "Denkvraag",
+   "q": "Wat zegt de rouw van Micha over hem als boodschapper?",
+   "options": [
+    "Hij brengt slecht nieuws, maar het doet hem zelf pijn",
+    "Hij is blij dat de steden eindelijk straf krijgen",
+    "Hij twijfelt of zijn boodschap wel van God komt"
+   ],
+   "answer": 0,
+   "exp": "Hij huilt en jammert om wat zijn volk treft (1:8-9).",
+   "passage": {
+    "chapter": 1,
+    "from": 8,
+    "to": 9
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-micha_1_koppel",
+   "pairs": [
+    [
+     "Samaria",
+     "wordt een puinhoop"
+    ],
+    [
+     "Micha",
+     "huilt en rouwt"
+    ],
+    [
+     "Lachis",
+     "moet de wagens inspannen"
+    ]
+   ],
+   "exp": "Samaria (6), Micha (8) en Lachis (13).",
+   "passage": {
+    "chapter": 1,
+    "from": 6,
+    "to": 13
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Spelen met namen",
+   "body": "Een naam als Beth-le-Afra klinkt in het Hebreeuws als huis van stof. Juist daar moeten de mensen zich in het stof rollen. Zo onthoud je de boodschap: elke plaats draagt haar verdriet in haar naam.",
+   "passages": [
+    {
+     "chapter": 1,
+     "from": 10,
+     "to": 11
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Micha brengt hard nieuws, maar huilt erbij. Wat maakt voor jou uit hoe iemand je een moeilijke waarheid vertelt?"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{"title":"Valse weegschalen","chapter":8,"book":"Amos","steps":[
+ {"t":"info","stage":"Context","title":"Handel en rustdagen","body":"Op de nieuwe maan, het begin van de maand, en op de sabbat lag de handel stil. Dit hoofdstuk laat horen wat sommige kooplieden daarvan vinden.","facts":[{"icon":"calendar","label":"Sabbat","value":"De wekelijkse rustdag"},{"icon":"grain","label":"Efa","value":"Een maat om graan mee af te meten"},{"icon":"search","label":"Sikkel","value":"Een gewicht, gebruikt om zilver af te wegen"}]},
+ {"t":"mc","stage":"Context","id":"boek-amos_8_context","kind":"Meerkeuze","q":"Wat is een efa?","options":["Een maat voor graan","Een feestdag bij nieuwe maan","Een munt uit Egypte"],"answer":0,"exp":"Met een efa werd graan afgemeten. Wie de maat kleiner maakt, geeft de koper te weinig.","passage":{"chapter":8,"from":5,"to":5}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Amos 8","scenes":[
+  {"title":"Een mand zomerfruit","ref":"Amos 8:1-3","icon":"food","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God laat Amos een mand met rijp zomerfruit zien. Fruit dat rijp is, is aan het eind van zijn seizoen."},
+   {"k":"text","text":"Dan zegt God: zo is het einde gekomen voor Mijn volk Israël. In het Hebreeuws klinken de woorden voor zomerfruit en einde bijna gelijk."},
+   {"k":"ask","q":"Wat betekent de mand met zomervruchten?","options":["Er komt een rijke oogst voor Israël","Het einde is voor Israël gekomen","Het volk moet meer fruit offeren"],"answer":1,"reply":"Het ziet er mooi uit, maar het is een boodschap van einde. De liederen worden gehuil."}]},
+  {"title":"Wanneer is de rustdag voorbij","ref":"Amos 8:4-6","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Kooplieden kunnen niet wachten tot de feestdag en de sabbat voorbij zijn. Dan kunnen ze weer graan verkopen."},
+   {"k":"text","text":"Ze maken de graanmaat kleiner, het gewicht voor het geld groter en knoeien met de weegschaal. Zelfs het kaf, het afval van het graan, verkopen ze mee."},
+   {"k":"text","text":"Zo willen ze arme mensen in hun macht krijgen: ze kopen hen voor geld, of om een paar schoenen."},
+   {"k":"ask","q":"Hoe bedriegen de kooplieden de klanten?","options":["Ze verkopen op de sabbat in het geheim","Ze vragen de priester om de prijzen","Ze knoeien met maten, gewichten en weegschalen"],"answer":2,"reply":"Aan de buitenkant houden ze de rustdag. In hun hart denken ze alleen aan winst."}]},
+  {"title":"God vergeet het niet","ref":"Amos 8:7-10","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De HEER zweert dat Hij hun daden nooit zal vergeten. Het land zal beven, rijzen en zakken zoals de rivier van Egypte."},
+   {"k":"text","text":"De zon gaat onder midden op de dag. Feesten worden rouw, zo diep als bij het verlies van een enige zoon."},
+   {"k":"ask","q":"Wat gebeurt er met de feesten?","options":["Ze veranderen in rouw","Ze worden nog uitbundiger","Ze verhuizen naar Juda"],"answer":0,"reply":"Waar gezongen werd, klinkt geklaag. De vreugde slaat helemaal om."}]},
+  {"title":"Honger naar een woord","ref":"Amos 8:11-14","icon":"book","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Er komt een honger, maar niet naar brood of water. Mensen zullen hongeren naar de woorden van de HEER."},
+   {"k":"text","text":"Zij zwerven van zee tot zee om Gods woord te zoeken en vinden het niet. Zelfs jonge, sterke mensen raken uitgeput."}]}
+ ]},
+ {"t":"read","stage":"Lezen","wise":"Let op de gedachten van de kooplieden in vers 5 en 6. Wat willen ze, en ten koste van wie?","passages":[{"chapter":8,"from":4,"to":7},{"chapter":8,"from":11,"to":12}]},
+ {"t":"mc","stage":"Begrip","id":"boek-amos_8_waar","kind":"Waar of onwaar","q":"De honger aan het eind van het hoofdstuk is een honger om Gods woorden te horen.","options":["Waar","Onwaar"],"answer":0,"exp":"Amos zegt nadrukkelijk dat het niet om brood of water gaat.","passage":{"chapter":8,"from":11,"to":11}},
+ {"t":"mc","stage":"Begrip","id":"boek-amos_8_armen","kind":"Meerkeuze","q":"Wie lijdt onder het bedrog van de kooplieden?","options":["Vooral de arme mensen","Vooral de rijke paleisbewoners","Vooral de handelaars uit Egypte"],"answer":0,"exp":"Amos richt zijn verwijt tot mensen die de armen opslokken.","passage":{"chapter":8,"from":4,"to":6}},
+ {"t":"match","stage":"Begrip","id":"boek-amos_8_koppel","pairs":[["Zomerfruit","het einde is gekomen"],["Kleine maat","de koper krijgt te weinig"],["Zon onder op de middag","donkerheid en rouw"]],"exp":"Drie beelden uit dit hoofdstuk.","passage":{"chapter":8,"from":1,"to":10}},
+ {"t":"mc","stage":"Begrip","id":"boek-amos_8_denk","kind":"Denkvraag","q":"Wat is er mis met de manier waarop de kooplieden de sabbat houden?","options":["Ze werken die dag gewoon door","Ze stoppen wel, maar denken alleen aan bedrog en winst","Ze nodigen arme mensen uit om mee te vieren"],"answer":1,"exp":"Hun rust is alleen buitenkant. Zodra de dag voorbij is, gaat het onrecht verder.","passage":{"chapter":8,"from":5,"to":5}},
+ {"t":"info","stage":"Verdieping","title":"Eerlijke gewichten in de wet","body":"De wet van Mozes verbiedt twee soorten gewichten of maten: een om mee te kopen en een om mee te verkopen. Wat de kooplieden doen, gaat daar recht tegenin.","passages":[{"book":"Deuteronomium","chapter":25,"from":13,"to":15}]},
+ {"t":"reflect","stage":"Verdieping","q":"Amos spreekt over een honger naar Gods woorden. Waar heb jij op dit moment honger naar?"}
+]}

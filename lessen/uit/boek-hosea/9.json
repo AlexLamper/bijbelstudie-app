@@ -1,0 +1,295 @@
+{
+ "title": "Geen feest meer",
+ "chapter": 9,
+ "book": "Hosea",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Oogsttijd",
+   "body": "Dit hoofdstuk lijkt te klinken in een tijd van oogst en feest. De mensen vieren, maar de profeet tempert de vreugde.",
+   "facts": [
+    {
+     "icon": "grain",
+     "label": "Dorsvloer",
+     "value": "De plek waar men het graan uit de aren slaat"
+    },
+    {
+     "icon": "food",
+     "label": "Wijnkuip",
+     "value": "Een bak om druiven tot wijn te persen"
+    },
+    {
+     "icon": "warning",
+     "label": "Ballingschap",
+     "value": "Gedwongen wonen in een vreemd land"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-hosea_9_context",
+   "kind": "Meerkeuze",
+   "q": "Wat doet men op een dorsvloer?",
+   "options": [
+    "Graan uit de aren halen",
+    "Druiven plukken",
+    "Offers slachten"
+   ],
+   "answer": 0,
+   "exp": "Bij de oogst was het daar druk en vrolijk.",
+   "passage": {
+    "chapter": 9,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Hosea 9",
+   "scenes": [
+    {
+     "title": "Niet juichen",
+     "ref": "Hosea 9:1-6",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Juich niet zoals de andere volken, zegt de profeet. Je bent je God ontrouw."
+      },
+      {
+       "k": "text",
+       "text": "De oogst zal hen niet voeden. Zij blijven niet in het land van de HEER. Zij gaan terug naar Egypte en eten in Assyrië onrein voedsel."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom is er geen reden om te juichen?",
+       "options": [
+        "De oogst is al verkocht",
+        "De priesters vieren liever alleen",
+        "Het volk moet het land verlaten"
+       ],
+       "answer": 2,
+       "reply": "Feesten voor de HEER zijn dan niet meer mogelijk."
+      }
+     ]
+    },
+    {
+     "title": "De profeet bespot",
+     "ref": "Hosea 9:7-9",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De tijd van afrekening is gekomen. Men noemt de profeet een dwaas en een man die niet goed wijs is."
+      },
+      {
+       "k": "text",
+       "text": "Zelfs in het huis van God ontmoet hij haat. Zo diep is het bederf, als in de dagen van Gibea."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe wordt de profeet behandeld?",
+       "options": [
+        "Men maakt hem koning",
+        "Men noemt hem een dwaas",
+        "Men geeft hem veel geschenken"
+       ],
+       "answer": 1,
+       "reply": "Wie een onwelkome boodschap brengt, wordt vaak weggezet."
+      }
+     ]
+    },
+    {
+     "title": "Als druiven in de woestijn",
+     "ref": "Hosea 9:10-14",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God denkt terug aan het begin. Israël was voor Hem als druiven in de woestijn: een heerlijke verrassing."
+      },
+      {
+       "k": "text",
+       "text": "Maar bij Baäl-Peor gaven zij zich aan een afgod. Nu verdwijnt de eer van Efraïm als een vogel, en het verlies treft ook de kinderen."
+      }
+     ]
+    },
+    {
+     "title": "Zwerven",
+     "ref": "Hosea 9:15-17",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "In Gilgal is veel kwaad. God zegt dat Hij hen uit zijn huis verdrijft."
+      },
+      {
+       "k": "text",
+       "text": "Efraïm is als een plant met een verdorde wortel. Omdat zij niet luisteren, zullen zij rondzwerven onder de volken."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 9,
+        "from": 17,
+        "to": 17
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Gedachtegang",
+   "title": "Waar komt het volk terecht",
+   "focus": [
+    "Egypte",
+    "Assyrië"
+   ],
+   "notes": {
+    "Egypte": "Efraïm keert terug naar Egypte (9:3, 6).",
+    "Assyrië": "In Assyrië zullen zij onrein voedsel eten (9:3)."
+   },
+   "tasks": [
+    {
+     "q": "Waar zal Efraïm volgens de profeet onrein voedsel eten?",
+     "place": "Assyrië",
+     "exp": "In Assyrië (9:3)."
+    },
+    {
+     "q": "Naar welk land keren zij terug, het land waaruit hun voorouders waren bevrijd?",
+     "place": "Egypte",
+     "exp": "Efraïm keert terug naar Egypte (9:3)."
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk hoe God over het begin praat in vers 10. Lees dan hoe het verderging.",
+   "passages": [
+    {
+     "chapter": 9,
+     "from": 7,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_9_begin",
+   "kind": "Denkvraag",
+   "q": "Wat zegt het beeld van druiven in de woestijn?",
+   "options": [
+    "Israël had nooit genoeg te drinken",
+    "God was eerst blij met Israël",
+    "De woestijn was vol wijngaarden"
+   ],
+   "answer": 1,
+   "exp": "Zoals druiven een reiziger verrassen, zo vond God vreugde in het volk (9:10).",
+   "passage": {
+    "chapter": 9,
+    "from": 10,
+    "to": 10
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-hosea_9_koppel",
+   "pairs": [
+    [
+     "Gibea",
+     "dagen van diep bederf"
+    ],
+    [
+     "Baäl-Peor",
+     "daar koos het volk een afgod"
+    ],
+    [
+     "Gilgal",
+     "daar is veel kwaad"
+    ]
+   ],
+   "exp": "Plaatsnamen die aan kwaad herinneren (9:9, 10, 15).",
+   "passage": {
+    "chapter": 9,
+    "from": 9,
+    "to": 15
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_9_waar",
+   "kind": "Waar of onwaar",
+   "q": "Het volk zal veilig in het land blijven wonen en daar feestvieren.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Zij blijven niet in het land van de HEER (9:3).",
+   "passage": {
+    "chapter": 9,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_9_eind",
+   "kind": "Meerkeuze",
+   "q": "Waarom zullen zij rondzwerven onder de volken?",
+   "options": [
+    "Omdat zij graag reizen",
+    "Omdat het land te vol is",
+    "Omdat zij niet naar God luisteren"
+   ],
+   "answer": 2,
+   "exp": "Zo staat het aan het slot (9:17).",
+   "passage": {
+    "chapter": 9,
+    "from": 17,
+    "to": 17
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Terug in het verleden",
+   "body": "Baäl-Peor en Gibea zijn oude verhalen. Bij Peor deden Israëlieten mee aan de dienst van een andere god. Hosea zegt: wat toen misging, gaat nu weer mis.",
+   "passages": [
+    {
+     "book": "Numeri",
+     "chapter": 25,
+     "from": 1,
+     "to": 3
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "God kijkt met warmte terug op het begin. Aan welk goed begin denk jij zelf graag terug?"
+  }
+ ]
+}

@@ -1,0 +1,270 @@
+{
+ "title": "Lessen van vader Jakob",
+ "chapter": 12,
+ "book": "Hosea",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een oud verhaal",
+   "body": "Hosea herinnert het volk aan zijn voorvader Jakob. Die kreeg later de naam Israël. Zijn leven wordt een spiegel.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Jakob",
+     "value": "Een van de aartsvaders, ook Israël genoemd"
+    },
+    {
+     "icon": "house",
+     "label": "Bethel",
+     "value": "Plaats waar God met Jakob sprak"
+    },
+    {
+     "icon": "crown",
+     "label": "Verdragen",
+     "value": "Israël sloot ze met grote rijken"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-hosea_12_context",
+   "kind": "Meerkeuze",
+   "q": "Wie was Jakob voor Israël?",
+   "options": [
+    "Een voorvader van het volk",
+    "Een koning van Assyrië",
+    "Een priester uit de tijd van Hosea"
+   ],
+   "answer": 0,
+   "exp": "Het volk is naar zijn nieuwe naam Israël genoemd.",
+   "passage": {
+    "chapter": 12,
+    "from": 4,
+    "to": 4
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Hosea 12",
+   "scenes": [
+    {
+     "title": "Jagen op wind",
+     "ref": "Hosea 12:1-3",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Efraïm omringt God met leugen en bedrog. Het jaagt de wind na: veel moeite voor niets."
+      },
+      {
+       "k": "text",
+       "text": "Het sluit een verbond met Assur en stuurt olie naar Egypte. Ook Juda moet zich verantwoorden."
+      },
+      {
+       "k": "ask",
+       "q": "Wat betekent: de wind najagen?",
+       "options": [
+        "Snel reizen om anderen te helpen",
+        "Schepen bouwen voor de handel",
+        "Moeite doen voor iets dat niets oplevert"
+       ],
+       "answer": 2,
+       "reply": "Vriendschap kopen bij grote rijken geeft geen echte zekerheid."
+      }
+     ]
+    },
+    {
+     "title": "Jakob worstelt",
+     "ref": "Hosea 12:4-7",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jakob hield als ongeboren kind de hiel van zijn broer vast. Later streed hij met God, huilde en smeekte."
+      },
+      {
+       "k": "text",
+       "text": "In Bethel vond hij God. Daarom klinkt de oproep: keer terug naar je God, doe wat goed en recht is, en blijf op Hem wachten."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 12,
+        "from": 7,
+        "to": 7
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat moet het volk doen, net als Jakob?",
+       "options": [
+        "Zijn broer opzoeken in een ander land",
+        "Terugkeren tot God en op Hem wachten",
+        "Meer handel drijven om rijk te worden"
+       ],
+       "answer": 1,
+       "reply": "Het verhaal eindigt niet in bewondering, maar in een oproep."
+      }
+     ]
+    },
+    {
+     "title": "Valse weegschaal",
+     "ref": "Hosea 12:8-12",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een handelaar met een valse weegschaal bedriegt graag. Efraïm zegt trots dat hij rijk is en dat niemand schuld bij hem vindt."
+      },
+      {
+       "k": "text",
+       "text": "Maar God is zijn God sinds Egypte. Hij kan het volk weer in tenten laten wonen en spreekt steeds door profeten."
+      }
+     ]
+    },
+    {
+     "title": "Door een profeet",
+     "ref": "Hosea 12:13-15",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jakob vluchtte naar Aram en werkte als herder om een vrouw."
+      },
+      {
+       "k": "text",
+       "text": "Later haalde de HEER Israël door een profeet uit Egypte en bewaakte het door een profeet. Toch maakt Efraïm God diep boos."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zet Jakob en Efraïm naast elkaar. Wat zoekt de een, en wat zoekt de ander?",
+   "passages": [
+    {
+     "chapter": 12,
+     "from": 4,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_12_rijk",
+   "kind": "Denkvraag",
+   "q": "Wat is er mis met de trots van Efraïm?",
+   "options": [
+    "Hij wil zijn bezit niet tellen",
+    "Hij denkt dat rijkdom bewijst dat er niets mis is",
+    "Hij schaamt zich voor zijn geld"
+   ],
+   "answer": 1,
+   "exp": "Hij zegt dat men geen schuld bij hem zal vinden, terwijl hij bedriegt (12:8-9).",
+   "passage": {
+    "chapter": 12,
+    "from": 8,
+    "to": 9
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-hosea_12_koppel",
+   "pairs": [
+    [
+     "Valse weegschaal",
+     "bedrog in de handel"
+    ],
+    [
+     "Bethel",
+     "daar vond Jakob God"
+    ],
+    [
+     "Een profeet",
+     "zo leidde God uit Egypte"
+    ]
+   ],
+   "exp": "Zo verbindt het hoofdstuk heden en verleden (12:5, 8, 14).",
+   "passage": {
+    "chapter": 12,
+    "from": 5,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_12_waar",
+   "kind": "Waar of onwaar",
+   "q": "Hosea vertelt over Jakob om het volk tot terugkeer te bewegen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Na het verhaal volgt: bekeer u tot uw God (12:7).",
+   "passage": {
+    "chapter": 12,
+    "from": 4,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_12_herder",
+   "kind": "Meerkeuze",
+   "q": "Wat deed Jakob in Aram?",
+   "options": [
+    "Hij werd er koning",
+    "Hij bouwde er een tempel",
+    "Hij hoedde vee om een vrouw"
+   ],
+   "answer": 2,
+   "exp": "Hij diende en hoedde om een vrouw (12:13).",
+   "passage": {
+    "chapter": 12,
+    "from": 13,
+    "to": 13
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Jakob bij de beek",
+   "body": "Genesis vertelt hoe Jakob 's nachts worstelt en een nieuwe naam krijgt. Hosea noemt de tegenstander een engel en zegt ook dat Jakob met God streed.",
+   "passages": [
+    {
+     "book": "Genesis",
+     "chapter": 32,
+     "from": 24,
+     "to": 28
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Jakob wordt herinnerd om wat hij deed bij God. Is er een familieverhaal dat jou iets leert?"
+  }
+ ]
+}

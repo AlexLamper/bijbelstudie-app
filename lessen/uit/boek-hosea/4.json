@@ -1,0 +1,289 @@
+{
+ "title": "Geen kennis van God",
+ "chapter": 4,
+ "book": "Hosea",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een rechtszaak",
+   "body": "Na het huwelijk begint de aanklacht. God heeft een geschil met de mensen in het land, als in een rechtszaak.",
+   "facts": [
+    {
+     "icon": "scroll",
+     "label": "Kennis van God",
+     "value": "Niet alleen weten dat Hij er is, maar Hem kennen en naar Hem luisteren"
+    },
+    {
+     "icon": "pray",
+     "label": "Priesters",
+     "value": "Zij moesten het volk Gods wet leren"
+    },
+    {
+     "icon": "mountain",
+     "label": "Hoogten",
+     "value": "Plaatsen op heuvels waar men aan goden offerde"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Waar ben je in het boek?",
+   "body": "Deel 2 begint. Zeven hoofdstukken lang zegt de profeet wat er mis is.",
+   "current": 1,
+   "parts": [
+    {
+     "icon": "house",
+     "title": "Het huwelijk",
+     "range": "1-3",
+     "desc": "Hosea, Gomer en hun kinderen als beeld van God en Israël."
+    },
+    {
+     "icon": "warning",
+     "title": "De aanklacht",
+     "range": "4-10",
+     "desc": "God zegt wat er mis is in het land."
+    },
+    {
+     "icon": "heart",
+     "title": "Liefde die niet loslaat",
+     "range": "11-14",
+     "desc": "God houdt van zijn volk en roept het terug."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-hosea_4_context",
+   "kind": "Meerkeuze",
+   "q": "Wat was een taak van de priesters?",
+   "options": [
+    "De grenzen van het land bewaken",
+    "Het volk Gods wet leren",
+    "Belasting innen voor de koning"
+   ],
+   "answer": 1,
+   "exp": "Priesters brachten offers en gaven onderwijs in de wet.",
+   "passage": {
+    "chapter": 4,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Hosea 4",
+   "scenes": [
+    {
+     "title": "Wat ontbreekt",
+     "ref": "Hosea 4:1-3",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God noemt eerst wat er niet is: trouw, goedheid en kennis van God."
+      },
+      {
+       "k": "text",
+       "text": "Wat er wel is: vloeken, liegen, moorden, stelen en overspel. Zelfs het land treurt, en de dieren lijden mee."
+      },
+      {
+       "k": "ask",
+       "q": "Wat noemt God eerst als probleem?",
+       "options": [
+        "Trouw en kennis van God ontbreken",
+        "Er is te weinig regen",
+        "Het leger is te klein"
+       ],
+       "answer": 0,
+       "reply": "De daden die volgen, komen uit dat gemis voort."
+      }
+     ]
+    },
+    {
+     "title": "De priesters",
+     "ref": "Hosea 4:4-10",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De priester krijgt een zwaar verwijt. Gods volk gaat ten onder omdat het geen kennis heeft."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 4,
+        "from": 6,
+        "to": 6
+       }
+      },
+      {
+       "k": "text",
+       "text": "De priester heeft die kennis verworpen en de wet vergeten. Zoals het volk is, zo is ook de priester."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom is de schuld van de priesters zo groot?",
+       "options": [
+        "Zij woonden te ver van de tempel",
+        "Zij hadden te weinig vee",
+        "Zij moesten het volk leren wie God is"
+       ],
+       "answer": 2,
+       "reply": "Als de leraar God loslaat, raakt het volk de weg kwijt."
+      }
+     ]
+    },
+    {
+     "title": "Hout en heuvels",
+     "ref": "Hosea 4:11-14",
+     "icon": "mountain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het volk vraagt raad aan een stuk hout en een stok. Op de bergen offert het onder de bomen, omdat de schaduw daar fijn is."
+      },
+      {
+       "k": "text",
+       "text": "Het gevolg is ontrouw, ook in de gezinnen. God wijst niet alleen de vrouwen aan: de mannen doen zelf net zo goed mee."
+      }
+     ]
+    },
+    {
+     "title": "Een waarschuwing aan Juda",
+     "ref": "Hosea 4:15-19",
+     "icon": "road",
+     "place": "Gilgal",
+     "visual": "map",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Juda, het zuidelijke rijk, moet niet meedoen. Ga niet naar Gilgal en Beth-Aven, klinkt het."
+      },
+      {
+       "k": "text",
+       "text": "Israël is koppig als een onwillige koe. Efraïm, een andere naam voor het noordrijk, zit vast aan de afgoden."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek de woorden kennis en hart op. Vraag je bij elk vers af wie er wordt aangesproken.",
+   "passages": [
+    {
+     "chapter": 4,
+     "from": 1,
+     "to": 11
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_4_land",
+   "kind": "Meerkeuze",
+   "q": "Wat gebeurt er met het land door het kwaad van de mensen?",
+   "options": [
+    "Het geeft een dubbele oogst",
+    "Het wordt aan Juda gegeven",
+    "Het treurt en de dieren lijden mee"
+   ],
+   "answer": 2,
+   "exp": "De schuld van mensen raakt ook land en dieren (4:3).",
+   "passage": {
+    "chapter": 4,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-hosea_4_koppel",
+   "pairs": [
+    [
+     "De priester",
+     "heeft de kennis verworpen"
+    ],
+    [
+     "Juda",
+     "wordt gewaarschuwd niet mee te doen"
+    ],
+    [
+     "Het volk",
+     "vraagt raad aan een stuk hout"
+    ]
+   ],
+   "exp": "Zo verdeelt het hoofdstuk zijn verwijten (4:6, 12, 15).",
+   "passage": {
+    "chapter": 4,
+    "from": 6,
+    "to": 15
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_4_waar",
+   "kind": "Waar of onwaar",
+   "q": "De profeet zegt dat alleen de dochters schuld hebben aan de ontrouw.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "De mannen doen hetzelfde, dus de vrouwen krijgen niet alleen de schuld (4:14).",
+   "passage": {
+    "chapter": 4,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_4_kennis",
+   "kind": "Denkvraag",
+   "q": "Wat bedoelt dit hoofdstuk vooral met gebrek aan kennis?",
+   "options": [
+    "God niet kennen en zijn wet vergeten",
+    "Niet kunnen lezen en schrijven",
+    "Niet weten hoe je moet zaaien"
+   ],
+   "answer": 0,
+   "exp": "De kennis staat naast de wet van God (4:1, 6).",
+   "passage": {
+    "chapter": 4,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Efraïm",
+   "body": "Hosea noemt het noordrijk vaak Efraïm. Zo heette de belangrijkste stam daar. Kom je die naam tegen in dit boek, denk dan meestal aan heel Israël in het noorden."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "De priesters gaven niet door wat ze wisten. Van wie heb jij iets belangrijks over geloof of leven geleerd?"
+  }
+ ]
+}

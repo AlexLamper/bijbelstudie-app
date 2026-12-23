@@ -1,0 +1,336 @@
+{
+ "title": "Wat vraagt God van je?",
+ "chapter": 6,
+ "book": "Micha",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een rechtszaak",
+   "body": "Dit hoofdstuk is opgebouwd als een rechtszaak. God heeft een klacht tegen zijn volk, en de bergen en heuvels moeten meeluisteren.",
+   "facts": [
+    {
+     "icon": "scroll",
+     "label": "Aanklager",
+     "value": "De HEER"
+    },
+    {
+     "icon": "people",
+     "label": "Aangeklaagde",
+     "value": "Zijn eigen volk Israël"
+    },
+    {
+     "icon": "mountain",
+     "label": "Getuigen",
+     "value": "Bergen, die alles al heel lang gezien hebben"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Waar ben je in Micha?",
+   "body": "Je komt in het laatste deel: een rechtszaak, en daarna hoop.",
+   "current": 2,
+   "parts": [
+    {
+     "icon": "warning",
+     "title": "Aanklacht",
+     "range": "1-3",
+     "desc": "Oordeel over Samaria en Jeruzalem, en over hun leiders."
+    },
+    {
+     "icon": "mountain",
+     "title": "Belofte",
+     "range": "4-5",
+     "desc": "Vrede rond Gods berg en een heerser uit Bethlehem."
+    },
+    {
+     "icon": "scroll",
+     "title": "Rechtszaak en hoop",
+     "range": "6-7",
+     "desc": "God klaagt zijn volk aan, en toch is er vertrouwen."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-micha_6_context",
+   "kind": "Meerkeuze",
+   "q": "Wie heeft in deze rechtszaak een klacht?",
+   "options": [
+    "Het volk tegen zijn koning",
+    "De bergen tegen de mensen",
+    "De HEER tegen zijn volk"
+   ],
+   "answer": 2,
+   "exp": "De HEER begint een zaak met Israël, en de bergen horen toe (6:2).",
+   "passage": {
+    "chapter": 6,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Micha 6",
+   "scenes": [
+    {
+     "title": "Wat heb Ik je gedaan?",
+     "ref": "Micha 6:1-5",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God vraagt: mijn volk, wat heb Ik u aangedaan? Waarmee heb Ik u moe gemaakt? Zeg het maar."
+      },
+      {
+       "k": "text",
+       "text": "Dan herinnert Hij aan wat Hij deed. Hij bevrijdde hen uit de slavernij in Egypte en gaf hun Mozes, Aäron en Mirjam."
+      },
+      {
+       "k": "text",
+       "text": "Koning Balak van Moab had kwade plannen, maar Bileam gaf hem een ander antwoord. God bracht zijn volk verder, van Sittim tot Gilgal."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom noemt God deze gebeurtenissen?",
+       "options": [
+        "Om te laten zien dat Hij altijd goed voor hen was",
+        "Om het volk terug te sturen naar Egypte",
+        "Om Balak en Bileam alsnog te straffen"
+       ],
+       "answer": 0,
+       "reply": "Zijn daden laten zien dat de fout niet bij Hem ligt."
+      }
+     ]
+    },
+    {
+     "title": "Hoeveel moet ik geven?",
+     "ref": "Micha 6:6-8",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu vraagt iemand: waarmee kan ik bij God komen? Met kalveren? Duizenden rammen, stromen olie? Moet ik zelfs mijn oudste kind geven?"
+      },
+      {
+       "k": "text",
+       "text": "Het aanbod wordt steeds groter. Maar het antwoord is: God heeft al bekendgemaakt wat goed is."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 6,
+        "from": 8,
+        "to": 8
+       }
+      },
+      {
+       "k": "text",
+       "text": "Drie dingen dus: eerlijk handelen, trouw en goed zijn voor anderen, en bescheiden met God leven."
+      },
+      {
+       "k": "ask",
+       "q": "Wat vraagt God volgens dit antwoord vooral?",
+       "options": [
+        "Zo groot mogelijke offers",
+        "Een leven dat bij Hem past",
+        "Een lange reis naar de tempel"
+       ],
+       "answer": 1,
+       "reply": "Het gaat om hoe je leeft, met mensen en met God."
+      }
+     ]
+    },
+    {
+     "title": "Valse weegschalen",
+     "ref": "Micha 6:9-12",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God roept tot de stad. Daar liggen schatten die oneerlijk verdiend zijn. Handelaars gebruiken een te kleine maat en valse gewichten."
+      },
+      {
+       "k": "text",
+       "text": "De rijken gebruiken geweld en de mensen liegen. God vraagt: kan Ik dat goed vinden?"
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 6,
+        "from": 11,
+        "to": 11
+       }
+      }
+     ]
+    },
+    {
+     "title": "Zaaien zonder oogst",
+     "ref": "Micha 6:13-16",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Daarom volgt straf. Ze zullen eten en niet vol raken, zaaien en niet oogsten, druiven persen en geen wijn drinken."
+      },
+      {
+       "k": "text",
+       "text": "De reden: ze volgen de gewoonten van Omri en Achab. Dat waren koningen van het noorden die hun volk ver van God brachten."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-micha_6_volgorde",
+   "q": "Zet de rechtszaak van Micha 6 in de goede volgorde",
+   "items": [
+    "De bergen worden opgeroepen als toehoorders",
+    "God herinnert aan de uittocht uit Egypte",
+    "Iemand vraagt welk offer genoeg is",
+    "God noemt de valse gewichten in de stad"
+   ],
+   "exp": "De oproep (1-2), de herinnering (3-5), de vraag en het antwoord (6-8) en de aanklacht tegen de stad (9-12).",
+   "passage": {
+    "chapter": 6,
+    "from": 1,
+    "to": 12
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees de vragen in vers 6 en 7 hardop. Hoor je hoe het bod steeds hoger wordt? Kijk dan naar het antwoord.",
+   "passages": [
+    {
+     "chapter": 6,
+     "from": 3,
+     "to": 8
+    },
+    {
+     "chapter": 6,
+     "from": 10,
+     "to": 12
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-micha_6_waar",
+   "kind": "Waar of onwaar",
+   "q": "Met genoeg offers kun je oneerlijk handelen volgens Micha goedmaken.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "God vraagt recht doen, en Hij keurt valse gewichten af (6:8, 11).",
+   "passage": {
+    "chapter": 6,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-micha_6_maat",
+   "kind": "Meerkeuze",
+   "q": "Wat is het probleem met de maat en de gewichten in de stad?",
+   "options": [
+    "Ze zijn te zwaar om te gebruiken",
+    "Ze komen uit een vreemd land",
+    "Ze worden gebruikt om klanten te bedriegen"
+   ],
+   "answer": 2,
+   "exp": "Met een te kleine maat en valse gewichten krijgt de koper te weinig (6:10-11).",
+   "passage": {
+    "chapter": 6,
+    "from": 10,
+    "to": 11
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-micha_6_denk",
+   "kind": "Denkvraag",
+   "q": "Wat heeft het weegschaaltje op de markt met God te maken?",
+   "options": [
+    "Niets, want handel staat los van geloof",
+    "Leven met God zie je ook in hoe je zaken doet",
+    "Alleen priesters moeten eerlijk wegen"
+   ],
+   "answer": 1,
+   "exp": "Meteen na de vraag om recht te doen wijst God op oneerlijke handel (6:8-11).",
+   "passage": {
+    "chapter": 6,
+    "from": 8,
+    "to": 11
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-micha_6_koppel",
+   "pairs": [
+    [
+     "Mirjam",
+     "samen met Mozes en Aäron voorop gezonden"
+    ],
+    [
+     "Bileam",
+     "gaf antwoord aan koning Balak"
+    ],
+    [
+     "Omri en Achab",
+     "slecht voorbeeld dat gevolgd wordt"
+    ]
+   ],
+   "exp": "Zie vers 4, vers 5 en vers 16.",
+   "passage": {
+    "chapter": 6,
+    "from": 4,
+    "to": 16
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Jezus over wat zwaar weegt",
+   "body": "Jezus zegt tegen godsdienstige leiders dat zij kleine kruiden precies afdragen, maar het belangrijkste overslaan: recht, barmhartigheid en geloof. Veel lezers horen daarin de klank van Micha 6.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 23,
+     "from": 23,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Recht doen, goed zijn voor anderen, bescheiden leven met God. Welke van de drie vraagt deze week je aandacht?"
+  }
+ ]
+}

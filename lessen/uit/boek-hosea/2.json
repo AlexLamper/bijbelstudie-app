@@ -1,0 +1,296 @@
+{
+ "title": "Terug de woestijn in",
+ "chapter": 2,
+ "book": "Hosea",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Van gezin naar volk",
+   "body": "In hoofdstuk 1 kregen de kinderen namen. Nu spreekt God over Israël als over een ontrouwe vrouw. Het is beeldtaal voor een heel volk.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "De moeder",
+     "value": "Een beeld voor het volk Israël"
+    },
+    {
+     "icon": "warning",
+     "label": "Baäl",
+     "value": "Een afgod van wie men regen en oogst verwachtte"
+    },
+    {
+     "icon": "grain",
+     "label": "Waar het om gaat",
+     "value": "Wie geeft het eten en drinken echt"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-hosea_2_context",
+   "kind": "Meerkeuze",
+   "q": "Over wie gaat het beeld van de ontrouwe vrouw?",
+   "options": [
+    "Over alle getrouwde vrouwen",
+    "Over de vijanden van Israël",
+    "Over het volk Israël"
+   ],
+   "answer": 2,
+   "exp": "Het is een beeld voor het volk dat bij God wegloopt.",
+   "passage": {
+    "chapter": 2,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Hosea 2",
+   "scenes": [
+    {
+     "title": "De aanklacht",
+     "ref": "Hosea 2:1-4",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God roept de kinderen op om hun moeder aan te klagen. Zij moet stoppen met haar ontrouw."
+      },
+      {
+       "k": "text",
+       "text": "Zij zegt dat ze haar minnaars achterna gaat. Van hen krijgt ze brood, water, wol en olie, denkt ze."
+      },
+      {
+       "k": "ask",
+       "q": "Van wie denkt zij haar eten en kleding te krijgen?",
+       "options": [
+        "Van haar kinderen",
+        "Van haar minnaars",
+        "Van de koning"
+       ],
+       "answer": 1,
+       "reply": "De minnaars staan voor de afgoden. Het volk dankt hen voor wat het heeft."
+      }
+     ]
+    },
+    {
+     "title": "Een vergissing",
+     "ref": "Hosea 2:5-12",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zet als het ware doornen en een muur op haar weg. Ze zoekt haar minnaars, maar vindt ze niet. Dan denkt ze aan teruggaan naar haar man."
+      },
+      {
+       "k": "text",
+       "text": "Zij weet niet dat God zelf haar koren, wijn en olie gaf. Ook haar zilver en goud kwam van Hem, en dat gebruikte ze voor Baäl."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 7,
+        "to": 7
+       }
+      },
+      {
+       "k": "text",
+       "text": "Daarom neemt God die gaven terug. De feesten houden op en de wijnstokken worden verwoest."
+      }
+     ]
+    },
+    {
+     "title": "Een deur van hoop",
+     "ref": "Hosea 2:13-16",
+     "icon": "desert",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan komt een verrassing. God wil haar niet wegsturen. Hij lokt haar naar de woestijn en spreekt tot haar hart."
+      },
+      {
+       "k": "text",
+       "text": "Het dal Achor wordt een deur van hoop. Achor betekent onheil. Juist die plek krijgt een nieuw begin."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 13,
+        "to": 14
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat wil God in de woestijn doen?",
+       "options": [
+        "Tot haar hart spreken",
+        "Haar daar achterlaten",
+        "Haar een leger geven"
+       ],
+       "answer": 0,
+       "reply": "De woestijn herinnert aan de tocht uit Egypte, toen het volk dicht bij God leefde."
+      }
+     ]
+    },
+    {
+     "title": "Opnieuw verbonden",
+     "ref": "Hosea 2:17-23",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het volk zal God mijn Man noemen. De namen van de Baäls verdwijnen uit haar mond."
+      },
+      {
+       "k": "text",
+       "text": "God belooft een nieuw begin, als bij een verloving: voor altijd, met recht, goedheid, medelijden en trouw."
+      },
+      {
+       "k": "text",
+       "text": "De namen uit hoofdstuk 1 keren om. Wie geen ontferming vond, vindt die. Niet mijn volk wordt: jij bent mijn volk."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-hosea_2_volgorde",
+   "q": "Zet de gedachtegang in de goede volgorde",
+   "items": [
+    "Het volk wordt aangeklaagd",
+    "God neemt zijn gaven terug",
+    "God spreekt tot haar hart",
+    "Niet mijn volk wordt weer Gods volk"
+   ],
+   "exp": "Het hoofdstuk gaat van aanklacht via straf naar een nieuw begin.",
+   "passage": {
+    "chapter": 2,
+    "from": 1,
+    "to": 22
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op hoe vaak God zegt wat Hij zelf zal doen. Kijk wanneer de toon omslaat.",
+   "passages": [
+    {
+     "chapter": 2,
+     "from": 13,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_2_gaven",
+   "kind": "Meerkeuze",
+   "q": "Wat begrijpt het volk niet?",
+   "options": [
+    "Dat de oogst van God komt",
+    "Dat de woestijn gevaarlijk is",
+    "Dat feesten veel geld kosten"
+   ],
+   "answer": 0,
+   "exp": "God gaf koren, wijn en olie, maar het volk dankte Baäl (2:7).",
+   "passage": {
+    "chapter": 2,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_2_omslag",
+   "kind": "Denkvraag",
+   "q": "Wat valt op aan het tweede deel van het hoofdstuk?",
+   "options": [
+    "Het volk verdient zelf zijn herstel",
+    "God neemt zelf het initiatief tot herstel",
+    "De minnaars brengen het volk terug"
+   ],
+   "answer": 1,
+   "exp": "Steeds zegt God: Ik zal. Het nieuwe begin komt van Hem (2:13-19).",
+   "passage": {
+    "chapter": 2,
+    "from": 13,
+    "to": 19
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-hosea_2_koppel",
+   "pairs": [
+    [
+     "De minnaars",
+     "een beeld voor de afgoden"
+    ],
+    [
+     "Het dal Achor",
+     "een deur van hoop"
+    ],
+    [
+     "De woestijn",
+     "daar spreekt God tot haar hart"
+    ]
+   ],
+   "exp": "Zo gebruikt het hoofdstuk zijn beelden (2:4, 13-14).",
+   "passage": {
+    "chapter": 2,
+    "from": 4,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_2_waar",
+   "kind": "Waar of onwaar",
+   "q": "Aan het eind wil God niets meer met het volk te maken hebben.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij belooft juist een band voor altijd (2:18).",
+   "passage": {
+    "chapter": 2,
+    "from": 18,
+    "to": 18
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Harde beelden",
+   "body": "De straf wordt in scherpe woorden beschreven. Het is profetentaal over een volk, niet een regel voor een huwelijk. Geen mens mag hiermee vernedering goedpraten. Het doel van God is herstel."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Het volk vergat wie de goede dingen gaf. Waarvoor zou jij vandaag dankbaar kunnen zijn?"
+  }
+ ]
+}

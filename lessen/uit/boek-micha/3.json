@@ -1,0 +1,304 @@
+{
+ "title": "Leiders die hun volk opeten",
+ "chapter": 3,
+ "book": "Micha",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Wie zorgt er voor het recht?",
+   "body": "Micha richt zich nu tot mensen met gezag. Zij horen te zorgen dat het eerlijk gaat, zeker voor wie zwak staat.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Hoofden",
+     "value": "Leiders die ook rechtspreken"
+    },
+    {
+     "icon": "pray",
+     "label": "Priesters",
+     "value": "Zij dienen in de tempel en geven onderwijs"
+    },
+    {
+     "icon": "people",
+     "label": "Profeten",
+     "value": "Zij zeggen namens God te spreken"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-micha_3_context",
+   "kind": "Meerkeuze",
+   "q": "Wat hoorden de hoofden van Israël te doen?",
+   "options": [
+    "Het land tegen vijanden verkopen",
+    "Zorgen dat er eerlijk recht is",
+    "Elke dag offers brengen in de tempel"
+   ],
+   "answer": 1,
+   "exp": "Micha vraagt of juist zij niet horen te weten wat recht is (3:1).",
+   "passage": {
+    "chapter": 3,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Micha 3",
+   "scenes": [
+    {
+     "title": "Een schokkend beeld",
+     "ref": "Micha 3:1-4",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Micha vraagt de leiders: horen jullie niet te weten wat recht is? Maar ze haten het goede en houden van het kwade."
+      },
+      {
+       "k": "text",
+       "text": "Hij gebruikt een hard beeld: ze villen het volk en hakken het in stukken als vlees voor de pot. Zo erg buiten ze de mensen uit."
+      },
+      {
+       "k": "text",
+       "text": "Later zullen deze leiders tot de HEER roepen. Maar Hij zal niet antwoorden, omdat zij zo slecht hebben gehandeld."
+      },
+      {
+       "k": "ask",
+       "q": "Wat bedoelt Micha met het beeld van vlees in de pot?",
+       "options": [
+        "De leiders houden te grote feesten",
+        "De leiders brengen verkeerde offers",
+        "De leiders maken het volk kapot voor eigen gewin"
+       ],
+       "answer": 2,
+       "reply": "Het is beeldtaal voor zware uitbuiting."
+      }
+     ]
+    },
+    {
+     "title": "Vrede voor wie betaalt",
+     "ref": "Micha 3:5-7",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan de profeten. Wie hun te eten geeft, krijgt te horen dat het vrede wordt. Wie niets geeft, krijgt ruzie."
+      },
+      {
+       "k": "text",
+       "text": "Daarom wordt het voor hen donker: ze krijgen geen boodschap meer. Ze staan beschaamd en houden hun mond bedekt, want God antwoordt niet."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 3,
+        "from": 5,
+        "to": 5
+       }
+      }
+     ]
+    },
+    {
+     "title": "Micha is anders",
+     "ref": "Micha 3:8",
+     "icon": "dove",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Tegenover hen zet Micha zichzelf. Hij is vol kracht door de Geest van de HEER, en vol recht en moed."
+      },
+      {
+       "k": "text",
+       "text": "Die kracht gebruikt hij om Israël eerlijk te zeggen wat verkeerd is, zonder te kijken wat het hem oplevert."
+      },
+      {
+       "k": "ask",
+       "q": "Waarvoor gebruikt Micha zijn kracht en moed?",
+       "options": [
+        "Om het volk zijn zonde te vertellen",
+        "Om zelf leider van het land te worden",
+        "Om de vijanden van Juda te verslaan"
+       ],
+       "answer": 0,
+       "reply": "Hij zegt wat mensen liever niet horen."
+      }
+     ]
+    },
+    {
+     "title": "Alles heeft een prijs",
+     "ref": "Micha 3:9-12",
+     "icon": "house",
+     "place": "Jeruzalem",
+     "visual": "photo",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Micha vat samen: Jeruzalem wordt gebouwd met bloed en onrecht. Rechters willen geschenken, priesters loon en profeten geld."
+      },
+      {
+       "k": "text",
+       "text": "Toch zeggen ze gerust: de HEER is bij ons, ons overkomt niets."
+      },
+      {
+       "k": "text",
+       "text": "Micha zegt het tegendeel. De berg Sion wordt omgeploegd als een akker, Jeruzalem wordt een puinhoop en op de tempelberg komt struikgewas."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 3,
+        "from": 11,
+        "to": 11
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-micha_3_volgorde",
+   "q": "Zet Micha 3 in de goede volgorde",
+   "items": [
+    "De leiders worden beschuldigd van uitbuiting",
+    "De profeten spreken naar wie hun eten geeft",
+    "Micha zegt waar zijn kracht vandaan komt",
+    "Jeruzalem wordt een puinhoop genoemd"
+   ],
+   "exp": "Leiders (1-4), profeten (5-7), Micha zelf (8) en het slot over de stad (9-12).",
+   "passage": {
+    "chapter": 3,
+    "from": 1,
+    "to": 12
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op wat de leiders aan het eind over God zeggen. Vergelijk dat met wat ze doen.",
+   "passages": [
+    {
+     "chapter": 3,
+     "from": 5,
+     "to": 12
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-micha_3_waar",
+   "kind": "Waar of onwaar",
+   "q": "De leiders denken dat hun niets kan gebeuren, omdat de HEER bij hen is.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Ze leunen op de HEER terwijl ze onrecht doen (3:11).",
+   "passage": {
+    "chapter": 3,
+    "from": 11,
+    "to": 11
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-micha_3_profeet",
+   "kind": "Meerkeuze",
+   "q": "Wat was er mis met de boodschap van de profeten?",
+   "options": [
+    "Die hing af van wat zij zelf kregen",
+    "Die was te moeilijk voor gewone mensen",
+    "Die werd alleen aan de koning verteld"
+   ],
+   "answer": 0,
+   "exp": "Wie eten gaf, hoorde over vrede; wie niets gaf, kreeg ruzie (3:5).",
+   "passage": {
+    "chapter": 3,
+    "from": 5,
+    "to": 5
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-micha_3_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom helpt de tempel de leiders volgens Micha niet?",
+   "options": [
+    "Omdat de tempel te klein is voor al het volk",
+    "Omdat vertrouwen op God niet past bij doorgaan met onrecht",
+    "Omdat de priesters daar nooit komen"
+   ],
+   "answer": 1,
+   "exp": "Ze zeggen dat God bij hen is, maar handelen tegen Hem in. Daarom wordt ook de tempelberg verlaten (3:11-12).",
+   "passage": {
+    "chapter": 3,
+    "from": 11,
+    "to": 12
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-micha_3_koppel",
+   "pairs": [
+    [
+     "De leiders",
+     "haten het goede"
+    ],
+    [
+     "De profeten",
+     "verliezen hun boodschap"
+    ],
+    [
+     "Micha",
+     "is vol van de Geest van de HEER"
+    ]
+   ],
+   "exp": "Zie vers 2, vers 6-7 en vers 8.",
+   "passage": {
+    "chapter": 3,
+    "from": 2,
+    "to": 8
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een eeuw later nog bekend",
+   "body": "Ongeveer honderd jaar later wil men de profeet Jeremia doden om zijn harde woorden. Dan herinneren oudsten aan Micha. Koning Hizkia doodde hem niet, maar had ontzag voor de HEER en smeekte Hem. Toen zag God van het onheil af.",
+   "passages": [
+    {
+     "book": "Jeremia",
+     "chapter": 26,
+     "from": 17,
+     "to": 19
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "De leiders voelen zich veilig en merken niet dat er iets scheef zit. Wie durft jou eerlijk te zeggen wat je liever niet hoort?"
+  }
+ ]
+}

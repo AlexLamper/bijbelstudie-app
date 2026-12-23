@@ -1,0 +1,31 @@
+{"title":"Zoek Mij en leef","chapter":5,"book":"Amos","steps":[
+ {"t":"info","stage":"Context","title":"Een lied bij een dode","body":"Amos begint met een klaaglied: een lied dat je zingt als iemand gestorven is. Hij zingt het over Israël, terwijl het volk nog leeft.","facts":[{"icon":"house","label":"De poort","value":"De plek in een stad waar recht werd gesproken"},{"icon":"calendar","label":"Dag van de HEER","value":"De dag waarop God ingrijpt; veel mensen zagen ernaar uit"},{"icon":"pray","label":"Feesten","value":"Godsdienstige dagen met offers en liederen"}]},
+ {"t":"mc","stage":"Context","id":"boek-amos_5_context","kind":"Meerkeuze","q":"Wat gebeurde er vroeger in de poort van een stad?","options":["Daar werden geschillen en rechtszaken behandeld","Daar brachten de priesters alle offers","Daar woonde de koning met zijn familie"],"answer":0,"exp":"Als Amos over de poort spreekt, gaat het om eerlijke rechtspraak.","passage":{"chapter":5,"from":15,"to":15}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Amos 5","scenes":[
+  {"title":"Zoek de HEER","ref":"Amos 5:1-9","icon":"search","place":"Bethel","visual":"map","mapPlaces":["Gilgal","Berseba"],"beats":[
+   {"k":"text","text":"Het klaaglied noemt Israël een jonge vrouw die gevallen is en niet meer opstaat. Van een leger blijft maar een klein deel over."},
+   {"k":"text","text":"Toch klinkt er een uitnodiging: zoek Mij, dan zul je leven. Zoek het niet in Bethel, Gilgal of Berseba."},
+   {"k":"ask","q":"Waar moet het volk het leven zoeken?","options":["Bij de heiligdommen in Bethel en Gilgal","Bij de HEER zelf","Bij de sterke legers van het land"],"answer":1,"reply":"Een bezoek aan een heilige plaats is iets anders dan God zelf zoeken."},
+   {"k":"text","text":"Die God maakte de sterrenbeelden aan de hemel en giet het water van de zee uit over de aarde. Ook een sterke vesting houdt Hem niet tegen."}]},
+  {"title":"Onrecht in de poort","ref":"Amos 5:10-17","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Wie in de poort eerlijk spreekt, wordt gehaat. Rechters nemen zwijggeld aan en arme mensen worden weggestuurd."},
+   {"k":"text","text":"De rijken nemen graan van de armen. Ze bouwen mooie stenen huizen, maar zullen er niet in wonen."},
+   {"k":"verse","passage":{"chapter":5,"from":14,"to":15}},
+   {"k":"ask","q":"Wat vraagt Amos hier van het volk?","options":["Grotere huizen van steen bouwen","Zwijgen over alles wat verkeerd gaat","Het goede liefhebben en eerlijk rechtspreken"],"answer":2,"reply":"God zoeken en goed doen horen bij elkaar. Dan is er misschien nog genade voor wie overblijft."}]},
+  {"title":"Een donkere dag","ref":"Amos 5:18-20","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Veel mensen verlangen naar de dag van de HEER. Zij denken dat God dan voor hen opkomt. Amos zegt: die dag is voor jullie donker en niet licht."},
+   {"k":"text","text":"Het is als iemand die voor een leeuw vlucht en een beer tegenkomt. Of die thuis tegen de muur leunt en door een slang wordt gebeten."},
+   {"k":"ask","q":"Wat maakt Amos duidelijk met de leeuw en de beer?","options":["Je denkt veilig te zijn, maar ontkomt niet","Wilde dieren zijn het grootste gevaar van het land","Wie thuisblijft, overkomt niets"],"answer":0,"reply":"Valse zekerheid helpt niet. Ook waar je je veilig waant, haalt die dag je in."}]},
+  {"title":"Recht als water","ref":"Amos 5:21-27","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God zegt iets schokkends: Hij haat hun feesten. Hij wil hun offers niet zien en hun liederen en muziek niet horen."},
+   {"k":"verse","passage":{"chapter":5,"from":24,"to":24}},
+   {"k":"text","text":"Recht moet blijven stromen, als een beek die nooit droogvalt. Het volk dient ook zelfgemaakte beelden. Daarom zal het ver weggevoerd worden, voorbij Damascus."}]}
+ ]},
+ {"t":"read","stage":"Lezen","wise":"Let op het woord zoeken in vers 4, 6 en 14. Wat moet je volgens die verzen zoeken, en wat niet?","passages":[{"chapter":5,"from":4,"to":6},{"chapter":5,"from":14,"to":15},{"chapter":5,"from":21,"to":24}]},
+ {"t":"mc","stage":"Begrip","id":"boek-amos_5_feesten","kind":"Meerkeuze","q":"Waarom wil God hun feesten en liederen niet?","options":["De muziek wordt niet goed gespeeld","Ze vieren godsdienst terwijl er onrecht gebeurt","God wil dat er nooit meer gezongen wordt"],"answer":1,"exp":"Het gaat God niet om de klank, maar om het leven dat erbij hoort: recht en eerlijkheid.","passage":{"chapter":5,"from":21,"to":24}},
+ {"t":"mc","stage":"Begrip","id":"boek-amos_5_poort","kind":"Meerkeuze","q":"Wat gebeurt er volgens Amos met arme mensen in de poort?","options":["Ze krijgen daar elke dag brood","Ze worden daar weggestuurd en krijgen geen recht","Ze worden daar tot rechter benoemd"],"answer":1,"exp":"Waar recht moet worden gesproken, worden de armen opzij geschoven.","passage":{"chapter":5,"from":10,"to":12}},
+ {"t":"match","stage":"Begrip","id":"boek-amos_5_koppel","pairs":[["Zoek de HEER","dan zul je leven"],["De dag van de HEER","duisternis en geen licht"],["Recht","moet stromen als water"]],"exp":"Drie kernzinnen uit dit hoofdstuk, in eigen woorden.","passage":{"chapter":5,"from":6,"to":24}},
+ {"t":"mc","stage":"Begrip","id":"boek-amos_5_denk","kind":"Denkvraag","q":"Waarom is een klaaglied over een volk dat nog leeft zo indringend?","options":["Omdat Israël dan al lang vergeten is","Omdat het een vrolijk lied voor een feest is","Omdat het laat zien waar het op uitloopt, terwijl omkeren nog kan"],"answer":2,"exp":"Na het klaaglied komt meteen de oproep om God te zoeken en te leven.","passage":{"chapter":5,"from":1,"to":4}},
+ {"t":"info","stage":"Verdieping","title":"Stefanus haalt Amos aan","body":"Eeuwen later houdt Stefanus een toespraak voor de Joodse raad. Hij haalt de verzen over de woestijn en de beelden uit dit hoofdstuk aan, om te laten zien dat het volk God vaker de rug toekeerde.","passages":[{"book":"Handelingen","chapter":7,"from":42,"to":43}]},
+ {"t":"reflect","stage":"Verdieping","q":"Amos koppelt geloof aan eerlijk omgaan met mensen. Waar raken die twee elkaar in jouw week?"}
+]}

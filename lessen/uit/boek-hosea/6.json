@@ -1,0 +1,290 @@
+{
+ "title": "Als een morgenwolk",
+ "chapter": 6,
+ "book": "Hosea",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Terugkeren, maar hoe",
+   "body": "Het vorige hoofdstuk eindigde met wachten tot het volk God zoekt. Nu klinken woorden van terugkeer. De vraag is hoe diep die gaan.",
+   "facts": [
+    {
+     "icon": "water",
+     "label": "Dauw",
+     "value": "Vocht in de ochtend dat snel verdwijnt"
+    },
+    {
+     "icon": "pray",
+     "label": "Offer",
+     "value": "Een gave aan God, vaak een dier op het altaar"
+    },
+    {
+     "icon": "book",
+     "label": "Verbond",
+     "value": "Een vaste band met beloften en plichten"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-hosea_6_context",
+   "kind": "Meerkeuze",
+   "q": "Wat gebeurt er met dauw als de dag warm wordt?",
+   "options": [
+    "Hij verdwijnt snel",
+    "Hij blijft de hele dag liggen",
+    "Hij verandert in regen"
+   ],
+   "answer": 0,
+   "exp": "Daarom is dauw een beeld voor iets dat niet blijft.",
+   "passage": {
+    "chapter": 6,
+    "from": 4,
+    "to": 4
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Hosea 6",
+   "scenes": [
+    {
+     "title": "Kom, we gaan terug",
+     "ref": "Hosea 6:1-3",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mensen zeggen tegen elkaar: kom, we keren terug naar de HEER. Hij heeft ons verscheurd en Hij zal ons genezen."
+      },
+      {
+       "k": "text",
+       "text": "Zij verwachten dat Hij hen snel weer laat leven. Zijn komst is zo zeker als de dageraad en zo verfrissend als regen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 6,
+        "from": 3,
+        "to": 3
+       }
+      },
+      {
+       "k": "text",
+       "text": "Uitleggers verschillen: is dit oprecht berouw, of te gemakkelijk gezegd? Gods antwoord daarna is in elk geval kritisch."
+      }
+     ]
+    },
+    {
+     "title": "Gods zucht",
+     "ref": "Hosea 6:4-5",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God vraagt: wat moet Ik met je doen? Hun trouw is als een morgenwolk en als vroege dauw: snel weg."
+      },
+      {
+       "k": "text",
+       "text": "Daarom heeft Hij streng gesproken door de profeten."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is het probleem met de trouw van het volk?",
+       "options": [
+        "Ze kost te veel geld",
+        "Ze is alleen voor priesters",
+        "Ze duurt maar heel kort"
+       ],
+       "answer": 2,
+       "reply": "Vandaag mooie woorden, morgen weer weg."
+      }
+     ]
+    },
+    {
+     "title": "Wat God wil",
+     "ref": "Hosea 6:6",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dit is de kern van het hoofdstuk. God wil trouwe liefde en niet alleen offers. Hij wil dat mensen Hem kennen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 6,
+        "from": 6,
+        "to": 6
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat vindt God belangrijker dan offers?",
+       "options": [
+        "Grote feesten",
+        "Trouwe liefde en Hem kennen",
+        "Sterke muren"
+       ],
+       "answer": 1,
+       "reply": "Een offer zonder een trouw hart mist waar het om gaat."
+      }
+     ]
+    },
+    {
+     "title": "Gebroken verbond",
+     "ref": "Hosea 6:7-11",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het volk heeft het verbond gebroken. Er is geweld in Gilead. Zelfs priesters doen op de weg naar Sichem als een bende rovers."
+      },
+      {
+       "k": "text",
+       "text": "Ook voor Juda is er een oogst bepaald, een tijd dat de gevolgen komen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vergelijk wat de mensen zeggen met wat God antwoordt. Waar zit het verschil?",
+   "passages": [
+    {
+     "chapter": 6,
+     "from": 1,
+     "to": 6
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_6_beeld",
+   "kind": "Meerkeuze",
+   "q": "Waarom noemt God de morgenwolk?",
+   "options": [
+    "Het volk brengt veel zegen",
+    "De trouw van het volk is snel verdwenen",
+    "Er komt een grote storm aan"
+   ],
+   "answer": 1,
+   "exp": "Een morgenwolk lijkt iets, maar lost op (6:4).",
+   "passage": {
+    "chapter": 6,
+    "from": 4,
+    "to": 4
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_6_waar",
+   "kind": "Waar of onwaar",
+   "q": "God zegt in dit hoofdstuk dat offers belangrijker zijn dan Hem kennen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Het is andersom: Hij wil liefde en kennis van God (6:6).",
+   "passage": {
+    "chapter": 6,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-hosea_6_koppel",
+   "pairs": [
+    [
+     "Dageraad en regen",
+     "zo komt de HEER, zeggen de mensen"
+    ],
+    [
+     "Morgenwolk",
+     "de trouw van het volk"
+    ],
+    [
+     "Weg naar Sichem",
+     "priesters doen als rovers"
+    ]
+   ],
+   "exp": "Zo gebruikt het hoofdstuk zijn beelden (6:3, 4, 9).",
+   "passage": {
+    "chapter": 6,
+    "from": 3,
+    "to": 9
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_6_offer",
+   "kind": "Denkvraag",
+   "q": "Wat past het best bij wat God hier vraagt?",
+   "options": [
+    "Meer dieren op het altaar",
+    "Mooiere woorden in het gebed",
+    "Trouw die blijft, ook na de dienst"
+   ],
+   "answer": 2,
+   "exp": "God zoekt een blijvende trouw, geen losse gebaren (6:4, 6).",
+   "passage": {
+    "chapter": 6,
+    "from": 4,
+    "to": 6
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Jezus haalt dit aan",
+   "body": "Jezus gebruikt vers 6 wanneer farizeeën kritiek hebben. Hij eet met zondaars en verdedigt zijn hongerige leerlingen. Barmhartigheid gaat voor een strenge buitenkant.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 9,
+     "from": 13,
+     "to": 13
+    },
+    {
+     "book": "Mattheüs",
+     "chapter": 12,
+     "from": 7,
+     "to": 7
+    }
+   ]
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "De derde dag",
+   "body": "Vers 2 spreekt over opstaan op de derde dag. In zijn eigen tijd gaat het over herstel van het volk. Sommige christenen zien er ook een vooruitwijzing naar de opstanding van Jezus in."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Goede voornemens kunnen snel verdampen. Wat helpt jou om iets vol te houden dat je echt wilt?"
+  }
+ ]
+}

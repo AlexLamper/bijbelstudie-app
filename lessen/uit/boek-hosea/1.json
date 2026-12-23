@@ -1,0 +1,338 @@
+{
+ "title": "Een gezin als boodschap",
+ "chapter": 1,
+ "book": "Hosea",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het boek Hosea",
+   "body": "Hosea is een profeet: iemand die namens God spreekt. Zijn eigen gezin wordt een beeld van hoe het gaat tussen God en Israël.",
+   "facts": [
+    {
+     "icon": "pen",
+     "label": "Schrijver",
+     "value": "Hosea, de zoon van Beëri"
+    },
+    {
+     "icon": "people",
+     "label": "Eerste lezers",
+     "value": "Vooral het noordrijk Israël, met Samaria als hoofdstad"
+    },
+    {
+     "icon": "calendar",
+     "label": "Tijd",
+     "value": "8e eeuw voor Christus, vóór de val van Samaria"
+    },
+    {
+     "icon": "book",
+     "label": "Stijl",
+     "value": "Scherpe en ontroerende beelden"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Waar ben je in het boek?",
+   "body": "Je begint aan deel 1. Het huwelijk van Hosea is de sleutel voor de rest van het boek.",
+   "current": 0,
+   "parts": [
+    {
+     "icon": "house",
+     "title": "Het huwelijk",
+     "range": "1-3",
+     "desc": "Hosea, Gomer en hun kinderen als beeld van God en Israël."
+    },
+    {
+     "icon": "warning",
+     "title": "De aanklacht",
+     "range": "4-10",
+     "desc": "God zegt wat er mis is in het land."
+    },
+    {
+     "icon": "heart",
+     "title": "Liefde die niet loslaat",
+     "range": "11-14",
+     "desc": "God houdt van zijn volk en roept het terug."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-hosea_1_context",
+   "kind": "Meerkeuze",
+   "q": "Wat doet een profeet in de Bijbel?",
+   "options": [
+    "Hij brengt offers in de tempel",
+    "Hij spreekt namens God",
+    "Hij voert het leger aan"
+   ],
+   "answer": 1,
+   "exp": "Een profeet geeft door wat God zegt. Zo begint het boek ook: het woord van de HEER komt tot Hosea.",
+   "passage": {
+    "chapter": 1,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Hosea 1",
+   "scenes": [
+    {
+     "title": "Een vreemde opdracht",
+     "ref": "Hosea 1:1-3",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De HEER geeft Hosea een opdracht die niemand verwacht. Hij moet trouwen met een vrouw die ontrouw is."
+      },
+      {
+       "k": "text",
+       "text": "De reden staat erbij: het land is ontrouw aan de HEER. Het huwelijk is een beeld. Hosea's gezin laat zien wat er tussen God en Israël gebeurt."
+      },
+      {
+       "k": "ask",
+       "q": "Waarvan is het huwelijk van Hosea een beeld?",
+       "options": [
+        "Van de band tussen God en Israël",
+        "Van de vrede tussen twee koningen",
+        "Van het werk van de priesters"
+       ],
+       "answer": 0,
+       "reply": "Zoals een huwelijk op trouw rust, zo hoort het ook tussen God en zijn volk te zijn."
+      },
+      {
+       "k": "text",
+       "text": "Hosea gaat en trouwt met Gomer. Zij krijgt een zoon."
+      }
+     ]
+    },
+    {
+     "title": "Jizreël",
+     "ref": "Hosea 1:4-5",
+     "icon": "warning",
+     "place": "Vlakte van Jizreël",
+     "visual": "map",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God kiest de naam van het kind: Jizreël. Dat is de naam van een dal. Daar is bloed vergoten door het koningshuis van Jehu."
+      },
+      {
+       "k": "text",
+       "text": "God zegt dat Hij dat gaat straffen. Het koninkrijk Israël zal ophouden."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 4,
+        "to": 4
+       }
+      }
+     ]
+    },
+    {
+     "title": "Twee harde namen",
+     "ref": "Hosea 1:6-9",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan komt er een dochter. Zij heet Lo-Ruchama. Dat betekent: zij vindt geen ontferming, geen medelijden."
+      },
+      {
+       "k": "text",
+       "text": "Daarna komt weer een zoon: Lo-Ammi. Dat betekent: niet mijn volk."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 9,
+        "to": 9
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat maakt de naam Lo-Ammi duidelijk?",
+       "options": [
+        "Dat het volk heel groot wordt",
+        "Dat het kind een koning wordt",
+        "Dat de band tussen God en het volk verbroken is"
+       ],
+       "answer": 2,
+       "reply": "Elke keer als iemand het kind roept, klinkt die boodschap."
+      }
+     ]
+    },
+    {
+     "title": "Toch niet het einde",
+     "ref": "Hosea 1:10-12",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Na deze harde woorden verandert de toon. Het volk zal weer talrijk worden, als zand aan de zee."
+      },
+      {
+       "k": "text",
+       "text": "Waar nu klinkt dat zij niet Gods volk zijn, zullen zij kinderen van de levende God heten. Juda en Israël komen weer bij elkaar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-hosea_1_volgorde",
+   "q": "Zet wat er gebeurt in de goede volgorde",
+   "items": [
+    "Hosea trouwt met Gomer",
+    "De zoon Jizreël wordt geboren",
+    "De dochter Lo-Ruchama wordt geboren",
+    "De zoon Lo-Ammi wordt geboren"
+   ],
+   "exp": "Na het huwelijk komen de drie kinderen, elk met een naam die een boodschap draagt (1:3-9).",
+   "passage": {
+    "chapter": 1,
+    "from": 3,
+    "to": 9
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op de namen van de drie kinderen. Kijk bij elke naam welke uitleg God erbij geeft.",
+   "passages": [
+    {
+     "chapter": 1,
+     "from": 2,
+     "to": 9
+    }
+   ]
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-hosea_1_koppel",
+   "pairs": [
+    [
+     "Jizreël",
+     "het koningshuis van Jehu wordt gestraft"
+    ],
+    [
+     "Lo-Ruchama",
+     "geen ontferming"
+    ],
+    [
+     "Lo-Ammi",
+     "niet mijn volk"
+    ]
+   ],
+   "exp": "Elk kind draagt een deel van de boodschap (1:4-9).",
+   "passage": {
+    "chapter": 1,
+    "from": 4,
+    "to": 9
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_1_waarom",
+   "kind": "Meerkeuze",
+   "q": "Waarom moet Hosea met zo'n vrouw trouwen?",
+   "options": [
+    "Om een rijke familie te helpen",
+    "Om zelf koning te kunnen worden",
+    "Om te laten zien dat het land de HEER ontrouw is"
+   ],
+   "answer": 2,
+   "exp": "De opdracht hoort bij de boodschap: het volk loopt weg bij God (1:2).",
+   "passage": {
+    "chapter": 1,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_1_waar",
+   "kind": "Waar of onwaar",
+   "q": "Na de drie namen is er volgens dit hoofdstuk geen enkele hoop meer.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Er volgt juist een belofte: zij zullen kinderen van de levende God heten (1:10).",
+   "passage": {
+    "chapter": 1,
+    "from": 10,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_1_naam",
+   "kind": "Denkvraag",
+   "q": "Waarom zijn de namen van de kinderen belangrijk?",
+   "options": [
+    "Ze zijn een boodschap die iedereen kan horen",
+    "Ze laten zien wie de oudste is",
+    "Ze komen uit de familie van Gomer"
+   ],
+   "answer": 0,
+   "exp": "God zelf geeft de namen en legt ze uit. Zo wordt het gezin een preek.",
+   "passage": {
+    "chapter": 1,
+    "from": 4,
+    "to": 9
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een beeld, geen voorbeeld",
+   "body": "Dit huwelijk is een uniek teken voor die tijd. Het beeld gaat over Gods verdriet en trouw. Het is geen voorbeeld van hoe een man met zijn vrouw mag omgaan."
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Paulus leest Hosea",
+   "body": "Paulus haalt de belofte uit dit boek aan in Romeinen 9. Hij past haar toe op mensen die God roept, uit de Joden en ook uit de andere volken.",
+   "passages": [
+    {
+     "book": "Romeinen",
+     "chapter": 9,
+     "from": 25,
+     "to": 26
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Een naam kan veel zeggen. Welk woord zou jij graag horen als iemand zegt wie jij voor hem bent?"
+  }
+ ]
+}

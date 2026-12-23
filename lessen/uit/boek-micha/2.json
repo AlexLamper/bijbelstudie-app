@@ -1,0 +1,301 @@
+{
+ "title": "Wie pakt wiens land?",
+ "chapter": 2,
+ "book": "Micha",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Land is meer dan grond",
+   "body": "In hoofdstuk 1 klonk het oordeel over steden. Nu wordt Micha heel concreet. Een familie in Israël leeft van haar eigen stuk land en geeft het door aan de kinderen.",
+   "facts": [
+    {
+     "icon": "grain",
+     "label": "Land",
+     "value": "Zonder akker heb je geen eten en geen toekomst"
+    },
+    {
+     "icon": "family",
+     "label": "Erfdeel",
+     "value": "Het stuk dat in de familie hoort te blijven"
+    },
+    {
+     "icon": "warning",
+     "label": "Probleem",
+     "value": "Machtige mensen nemen het gewoon af"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-micha_2_context",
+   "kind": "Meerkeuze",
+   "q": "Wat betekent erfdeel in deze les?",
+   "options": [
+    "Een belasting die je aan de koning betaalt",
+    "Een beloning voor soldaten na de strijd",
+    "Grond die in een familie hoort te blijven"
+   ],
+   "answer": 2,
+   "exp": "Het erfdeel is het bezit dat een familie doorgeeft. Wie het afpakt, neemt ook hun toekomst (2:2).",
+   "passage": {
+    "chapter": 2,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Micha 2",
+   "scenes": [
+    {
+     "title": "Plannen in bed",
+     "ref": "Micha 2:1-2",
+     "icon": "bed",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Micha begint met een wee: een uitroep dat het slecht afloopt. Sommige mensen liggen in bed kwade plannen te maken. Zodra het licht wordt, voeren ze die uit."
+      },
+      {
+       "k": "text",
+       "text": "Waarom lukt dat? Omdat ze de macht ervoor hebben. Ze willen akkers en huizen hebben, en ze pakken die af."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom kunnen deze mensen hun plannen uitvoeren?",
+       "options": [
+        "Ze hebben er de macht voor",
+        "Niemand weet waar de akkers liggen",
+        "De eigenaars geven hun land graag weg"
+       ],
+       "answer": 0,
+       "reply": "Wie sterk is, kan veel doen. Micha zegt dat dat nog niet betekent dat het mag."
+      }
+     ]
+    },
+    {
+     "title": "God maakt ook een plan",
+     "ref": "Micha 2:3-5",
+     "icon": "scroll",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan zegt de HEER: Ik bedenk ook iets. Zij maakten plannen tegen anderen, nu komt er onheil over hen. Ze zullen niet meer trots rechtop lopen."
+      },
+      {
+       "k": "text",
+       "text": "Hun eigen velden worden verdeeld en ze raken die kwijt. Mensen zingen er een klaaglied over."
+      },
+      {
+       "k": "text",
+       "text": "Als het land later opnieuw wordt uitgedeeld, heeft niemand van hen nog iemand die een stuk voor hem afmeet."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 4,
+        "to": 4
+       }
+      }
+     ]
+    },
+    {
+     "title": "Liever geen slecht nieuws",
+     "ref": "Micha 2:6-11",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De aangesprokenen willen dat Micha zijn mond houdt. God vraagt terug: zijn mijn woorden niet goed voor wie eerlijk leeft?"
+      },
+      {
+       "k": "text",
+       "text": "Intussen trekken ze rustige voorbijgangers hun mantel uit, jagen ze vrouwen uit hun huis en treffen ze ook de kinderen."
+      },
+      {
+       "k": "text",
+       "text": "Micha zegt spottend welke profeet zij wel willen: een die leugens vertelt en praat over wijn en sterke drank."
+      },
+      {
+       "k": "ask",
+       "q": "Wat voor profeet willen deze mensen het liefst horen?",
+       "options": [
+        "Een die streng is voor de rijken",
+        "Een die vertelt wat zij prettig vinden",
+        "Een die alleen in de tempel spreekt"
+       ],
+       "answer": 1,
+       "reply": "Ze kiezen voor een aangename leugen boven een lastige waarheid."
+      }
+     ]
+    },
+    {
+     "title": "Toch bij elkaar gebracht",
+     "ref": "Micha 2:12-13",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan verandert de toon. Veel uitleggers lezen hier een belofte: God zal wat van Israël overblijft bij elkaar brengen, als schapen in een kooi."
+      },
+      {
+       "k": "text",
+       "text": "Iemand breekt voor hen de weg open. Ze trekken door de poort naar buiten. Hun koning gaat voorop, en de HEER leidt hen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-micha_2_volgorde",
+   "q": "Zet de redenering van Micha 2 in de goede volgorde",
+   "items": [
+    "Machtigen pakken akkers en huizen af",
+    "God kondigt aan dat zij zelf alles kwijtraken",
+    "Zij willen de profeet het zwijgen opleggen",
+    "God belooft een rest bijeen te brengen"
+   ],
+   "exp": "Eerst het onrecht (1-2), dan het antwoord van God (3-5), het verzet (6-11) en de belofte (12-13).",
+   "passage": {
+    "chapter": 2,
+    "from": 1,
+    "to": 13
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees het als een rechtszaak: wat hebben de daders gedaan, en hoe past het antwoord van God daarbij?",
+   "passages": [
+    {
+     "chapter": 2,
+     "from": 1,
+     "to": 5
+    },
+    {
+     "chapter": 2,
+     "from": 12,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-micha_2_waar",
+   "kind": "Waar of onwaar",
+   "q": "De mensen die Micha aanklaagt, doen het kwaad per ongeluk.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Ze bedenken het vooraf, in bed, en voeren het 's morgens uit (2:1).",
+   "passage": {
+    "chapter": 2,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-micha_2_straf",
+   "kind": "Meerkeuze",
+   "q": "Wat past bij de straf die Micha aankondigt?",
+   "options": [
+    "Wie land afpakt, raakt zelf zijn land kwijt",
+    "Wie land afpakt, krijgt een slechte oogst",
+    "Wie land afpakt, moet in de tempel werken"
+   ],
+   "answer": 0,
+   "exp": "Hun eigen akkers worden verdeeld (2:4). De straf lijkt op wat ze zelf deden.",
+   "passage": {
+    "chapter": 2,
+    "from": 4,
+    "to": 4
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-micha_2_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom vergelijkt God de rest van Israël met schapen in een kooi?",
+   "options": [
+    "Omdat zij nooit meer naar buiten mogen",
+    "Omdat zij weer veilig bij elkaar worden gebracht",
+    "Omdat zij allemaal herder moeten worden"
+   ],
+   "answer": 1,
+   "exp": "Het gaat om verzamelen en beschermen. Daarna gaan ze achter hun koning aan naar buiten (2:12-13).",
+   "passage": {
+    "chapter": 2,
+    "from": 12,
+    "to": 13
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-micha_2_koppel",
+   "pairs": [
+    [
+     "De machtigen",
+     "nemen huizen weg"
+    ],
+    [
+     "De leugenprofeet",
+     "praat over sterke drank"
+    ],
+    [
+     "De koning",
+     "gaat voorop door de poort"
+    ]
+   ],
+   "exp": "Zie vers 2, vers 11 en vers 13.",
+   "passage": {
+    "chapter": 2,
+    "from": 2,
+    "to": 13
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Het verbod op afpakken",
+   "body": "In de wet van Mozes staat dat je niet mag begeren wat van een ander is. Micha gebruikt dat woord begeren ook: het kwaad begint al bij het verlangen, voordat de hand iets pakt.",
+   "passages": [
+    {
+     "book": "Exodus",
+     "chapter": 20,
+     "from": 17,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Micha zegt dat macht hebben niet hetzelfde is als iets mogen. Waar heb jij invloed, en hoe ga je daarmee om?"
+  }
+ ]
+}

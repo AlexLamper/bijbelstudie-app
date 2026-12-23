@@ -1,0 +1,296 @@
+{
+ "title": "Kom terug",
+ "chapter": 14,
+ "book": "Hosea",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het laatste woord",
+   "body": "Na veel aanklachten eindigt het boek met een uitnodiging. Vlak voor de uitnodiging klinkt nog een somber woord: Samaria wacht oorlog en veel leed.",
+   "facts": [
+    {
+     "icon": "house",
+     "label": "Samaria",
+     "value": "De hoofdstad van het noordrijk"
+    },
+    {
+     "icon": "road",
+     "label": "Bekeren",
+     "value": "Omkeren en terugkomen bij God"
+    },
+    {
+     "icon": "water",
+     "label": "Dauw",
+     "value": "In een droog land een grote zegen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-hosea_14_context",
+   "kind": "Meerkeuze",
+   "q": "Wat betekent bekeren?",
+   "options": [
+    "Verhuizen naar een andere stad",
+    "Een hoger ambt krijgen",
+    "Omkeren en teruggaan naar God"
+   ],
+   "answer": 2,
+   "exp": "Het gaat om een andere richting kiezen.",
+   "passage": {
+    "chapter": 14,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Hosea 14",
+   "scenes": [
+    {
+     "title": "Ernstig begin",
+     "ref": "Hosea 14:1-2",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Samaria heeft zich tegen God verzet. Er komt oorlog, en die treft ook kinderen en zwangere vrouwen. De tekst is hard en eerlijk."
+      },
+      {
+       "k": "text",
+       "text": "Direct daarna klinkt de roep: keer terug naar de HEER. Je bent gevallen door je eigen schuld."
+      }
+     ]
+    },
+    {
+     "title": "Woorden om mee te nemen",
+     "ref": "Hosea 14:3-4",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De profeet geeft zelfs de woorden om te bidden. Vraag God de schuld weg te nemen en het goede aan te nemen."
+      },
+      {
+       "k": "text",
+       "text": "Het volk belijdt: Assur redt ons niet, paarden ook niet. Wat wij zelf maakten, noemen wij niet meer onze God."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 14,
+        "from": 4,
+        "to": 4
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat zegt het volk in dit gebed niet meer te willen doen?",
+       "options": [
+        "Graan zaaien op de akkers",
+        "Zelfgemaakte beelden hun God noemen",
+        "In huizen blijven wonen"
+       ],
+       "answer": 1,
+       "reply": "Het laat de valse zekerheden los."
+      }
+     ]
+    },
+    {
+     "title": "Gods antwoord",
+     "ref": "Hosea 14:5-8",
+     "icon": "water",
+     "place": "Libanon",
+     "visual": "photo",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God belooft hun afdwalen te genezen en hen van harte lief te hebben. Zijn toorn is weg."
+      },
+      {
+       "k": "text",
+       "text": "Hij zal als dauw zijn. Israël bloeit als een lelie, wortelt als de bomen van de Libanon en geurt als een olijfboom en een wijngaard."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 14,
+        "from": 5,
+        "to": 5
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waar komt de genezing vandaan?",
+       "options": [
+        "Van God zelf",
+        "Van de koning van Assur",
+        "Van de sterke paarden"
+       ],
+       "answer": 0,
+       "reply": "God zegt: Ik zal genezen en liefhebben."
+      }
+     ]
+    },
+    {
+     "title": "Wie is wijs",
+     "ref": "Hosea 14:9-10",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt nog eens dat Efraïm niets meer met afgoden nodig heeft. Zijn vrucht komt van God, die is als een groene boom."
+      },
+      {
+       "k": "text",
+       "text": "Het boek sluit met een vraag: wie is wijs en begrijpt dit? De wegen van de HEER zijn recht."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-hosea_14_volgorde",
+   "q": "Zet het slot van het boek in de goede volgorde",
+   "items": [
+    "De roep om terug te keren",
+    "Het gebed van het volk",
+    "Gods belofte te genezen",
+    "De vraag wie wijs is"
+   ],
+   "exp": "Roep, gebed, antwoord en een slotvraag (14:2-10).",
+   "passage": {
+    "chapter": 14,
+    "from": 2,
+    "to": 10
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees dit als een gesprek: wie roept, wie bidt, wie antwoordt. Geniet van de beelden uit de natuur.",
+   "passages": [
+    {
+     "chapter": 14,
+     "from": 2,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-hosea_14_koppel",
+   "pairs": [
+    [
+     "Dauw",
+     "zo zal God voor Israël zijn"
+    ],
+    [
+     "Lelie",
+     "zo zal Israël bloeien"
+    ],
+    [
+     "Paarden",
+     "geven geen redding"
+    ]
+   ],
+   "exp": "Zo vat het slot de omkeer samen (14:4, 6).",
+   "passage": {
+    "chapter": 14,
+    "from": 4,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_14_liefde",
+   "kind": "Meerkeuze",
+   "q": "Hoe zal God zijn volk liefhebben?",
+   "options": [
+    "Van harte en uit vrije wil",
+    "Alleen na veel offers",
+    "Voor een korte tijd"
+   ],
+   "answer": 0,
+   "exp": "Zijn liefde is een gave, en zijn toorn is weg (14:5).",
+   "passage": {
+    "chapter": 14,
+    "from": 5,
+    "to": 5
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_14_waar",
+   "kind": "Waar of onwaar",
+   "q": "Het boek Hosea eindigt met een dreiging en zonder uitzicht.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Het eindigt met genezing, bloei en een uitnodiging tot wijsheid (14:5-10).",
+   "passage": {
+    "chapter": 14,
+    "from": 5,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_14_gebed",
+   "kind": "Denkvraag",
+   "q": "Waarom hoort het loslaten van Assur en de afgoden bij het terugkeren?",
+   "options": [
+    "God wil dat het volk geen buurlanden kent",
+    "Wie terugkeert, vertrouwt niet meer op andere redders",
+    "Paarden en beelden waren te duur geworden"
+   ],
+   "answer": 1,
+   "exp": "Terugkeren betekent je vertrouwen weer op God zetten (14:4).",
+   "passage": {
+    "chapter": 14,
+    "from": 3,
+    "to": 4
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Van namen naar bloei",
+   "body": "Het boek begon met kinderen die geen ontferming en niet mijn volk heetten. Het eindigt met liefde en bloei. Petrus gebruikt die oude namen voor christenen die nu bij Gods volk horen.",
+   "passages": [
+    {
+     "book": "1 Petrus",
+     "chapter": 2,
+     "from": 10,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Je hebt heel Hosea gelezen. Welk beeld van God blijft jou het meest bij, en waarom?"
+  }
+ ]
+}

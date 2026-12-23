@@ -1,0 +1,278 @@
+{
+ "title": "De wijnstok en de akker",
+ "chapter": 10,
+ "book": "Hosea",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Welvaart",
+   "body": "Het ging Israël een tijd voorspoedig. Dit hoofdstuk laat zien wat het met die voorspoed deed.",
+   "facts": [
+    {
+     "icon": "grain",
+     "label": "Wijnstok",
+     "value": "Vaak een beeld voor Israël"
+    },
+    {
+     "icon": "house",
+     "label": "Altaar",
+     "value": "Een plek om offers te brengen"
+    },
+    {
+     "icon": "grain",
+     "label": "Braakland",
+     "value": "Grond die nog niet is omgeploegd"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-hosea_10_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is braakland?",
+   "options": [
+    "Een akker vol rijp graan",
+    "Grond die nog omgeploegd moet worden",
+    "Een wijngaard met een muur"
+   ],
+   "answer": 1,
+   "exp": "Pas na het ploegen kan er goed gezaaid worden.",
+   "passage": {
+    "chapter": 10,
+    "from": 12,
+    "to": 12
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Hosea 10",
+   "scenes": [
+    {
+     "title": "Hoe meer, hoe erger",
+     "ref": "Hosea 10:1-4",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Israël is een wijnstok die vrucht draagt. Maar hoe meer het bezit, hoe meer altaren en heilige stenen het maakt."
+      },
+      {
+       "k": "text",
+       "text": "Hun hart is verdeeld. God zal die altaren afbreken. Ze zweren valse eden en hebben geen ontzag voor Hem."
+      },
+      {
+       "k": "ask",
+       "q": "Wat deed het volk met zijn voorspoed?",
+       "options": [
+        "Het bouwde meer altaren voor afgoden",
+        "Het gaf alles aan de armen",
+        "Het verliet de steden"
+       ],
+       "answer": 0,
+       "reply": "De zegen werd gebruikt voor wat God niet wil."
+      }
+     ]
+    },
+    {
+     "title": "Het kalf gaat weg",
+     "ref": "Hosea 10:5-8",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De mensen van Samaria zijn bang om het kalf. Het wordt als geschenk naar Assur gebracht."
+      },
+      {
+       "k": "text",
+       "text": "De koning van Samaria verdwijnt als een schuimvlok op het water. Op de altaren groeien distels. Men wil dat de bergen hen bedekken."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 10,
+        "from": 8,
+        "to": 8
+       }
+      }
+     ]
+    },
+    {
+     "title": "Zaai gerechtigheid",
+     "ref": "Hosea 10:9-12",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het kwaad is oud, al sinds de dagen van Gibea. Efraïm was als een jonge koe die graag graan dorst. Nu komt er een zwaar juk."
+      },
+      {
+       "k": "text",
+       "text": "Dan klinkt een oproep: zaai wat recht is, oogst trouwe liefde en ploeg de braakliggende grond. Het is tijd om de HEER te zoeken."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 10,
+        "from": 12,
+        "to": 12
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waartoe roept de profeet op?",
+       "options": [
+        "Meer soldaten te werven",
+        "Een nieuw kalf te maken",
+        "De HEER te zoeken en recht te doen"
+       ],
+       "answer": 2,
+       "reply": "Midden in de aanklacht klinkt een uitweg."
+      }
+     ]
+    },
+    {
+     "title": "De verkeerde oogst",
+     "ref": "Hosea 10:13-15",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "In plaats daarvan ploegden zij kwaad en aten zij de vrucht van leugen. Zij vertrouwden op hun eigen weg en hun vele soldaten."
+      },
+      {
+       "k": "text",
+       "text": "Daarom komt er oorlog. Vestingen worden verwoest en de koning van Israël gaat ten onder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek de woorden van de akker: zaaien, ploegen, maaien. Wat is het verschil tussen vers 12 en 13?",
+   "passages": [
+    {
+     "chapter": 10,
+     "from": 11,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_10_vertrouwen",
+   "kind": "Meerkeuze",
+   "q": "Waarop vertrouwde Israël volgens vers 13?",
+   "options": [
+    "Op de woorden van Hosea",
+    "Op de regen die God geeft",
+    "Op eigen plannen en veel soldaten"
+   ],
+   "answer": 2,
+   "exp": "Het vertrouwde op zijn weg en op zijn helden (10:13).",
+   "passage": {
+    "chapter": 10,
+    "from": 13,
+    "to": 13
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-hosea_10_koppel",
+   "pairs": [
+    [
+     "De wijnstok",
+     "een beeld voor Israël"
+    ],
+    [
+     "Het kalf",
+     "wordt naar Assur gebracht"
+    ],
+    [
+     "Schuim op water",
+     "zo verdwijnt de koning"
+    ]
+   ],
+   "exp": "Zo tekent het hoofdstuk wat er gebeurt (10:1, 6, 7).",
+   "passage": {
+    "chapter": 10,
+    "from": 1,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_10_waar",
+   "kind": "Waar of onwaar",
+   "q": "In dit hoofdstuk klinkt alleen straf en nergens een oproep om te veranderen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Vers 12 roept op om de HEER te zoeken.",
+   "passage": {
+    "chapter": 10,
+    "from": 12,
+    "to": 12
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_10_hart",
+   "kind": "Denkvraag",
+   "q": "Wat is er mis met een verdeeld hart?",
+   "options": [
+    "Het kiest niet echt voor God",
+    "Het is te bang om te werken",
+    "Het heeft te weinig kennis van landbouw"
+   ],
+   "answer": 0,
+   "exp": "Het volk houdt God niet als enige aan (10:1-3).",
+   "passage": {
+    "chapter": 10,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Woorden die terugkomen",
+   "body": "Jezus gebruikt de roep tot de bergen en de heuvels wanneer Hij op weg is naar het kruis. Hij spreekt dan tot vrouwen uit Jeruzalem die om Hem huilen.",
+   "passages": [
+    {
+     "book": "Lukas",
+     "chapter": 23,
+     "from": 28,
+     "to": 30
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wat je zaait, oogst je vaak later. Wat zou jij in deze tijd willen zaaien?"
+  }
+ ]
+}

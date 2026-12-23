@@ -1,0 +1,286 @@
+{
+ "title": "Liefde die terughaalt",
+ "chapter": 3,
+ "book": "Hosea",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het kortste hoofdstuk",
+   "body": "Hoofdstuk 3 is maar vijf verzen lang. Hosea vertelt nu zelf. Hij moet een vrouw liefhebben die ontrouw is. Veel uitleggers denken dat het om Gomer gaat.",
+   "facts": [
+    {
+     "icon": "pen",
+     "label": "Wie vertelt",
+     "value": "Hosea zelf, met het woordje ik"
+    },
+    {
+     "icon": "heart",
+     "label": "Kern",
+     "value": "Liefhebben, ook na ontrouw"
+    },
+    {
+     "icon": "question",
+     "label": "Haar naam",
+     "value": "Die staat niet in dit hoofdstuk"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-hosea_3_context",
+   "kind": "Meerkeuze",
+   "q": "Wat valt op aan de manier van vertellen?",
+   "options": [
+    "Hosea vertelt zelf, met ik",
+    "Gomer vertelt haar eigen verhaal",
+    "Een koning leest een brief voor"
+   ],
+   "answer": 0,
+   "exp": "Het hoofdstuk begint met: de HEER zei tegen mij.",
+   "passage": {
+    "chapter": 3,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Hosea 3",
+   "scenes": [
+    {
+     "title": "Ga weer",
+     "ref": "Hosea 3:1",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt: ga weer, en heb een vrouw lief die overspel pleegt. Overspel is ontrouw in een huwelijk."
+      },
+      {
+       "k": "text",
+       "text": "Zo heeft de HEER de Israëlieten lief, terwijl zij naar andere goden kijken."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 3,
+        "from": 1,
+        "to": 1
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waarom moet Hosea deze vrouw liefhebben?",
+       "options": [
+        "Omdat zij veel bezit heeft",
+        "Omdat de koning dat beveelt",
+        "Omdat God zijn volk zo liefheeft"
+       ],
+       "answer": 2,
+       "reply": "Hosea's liefde is een beeld van Gods liefde."
+      }
+     ]
+    },
+    {
+     "title": "De prijs",
+     "ref": "Hosea 3:2",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Hosea betaalt om haar bij zich te krijgen: vijftien zilverstukken en een hoeveelheid gerst."
+      },
+      {
+       "k": "text",
+       "text": "Waarom hij moet betalen, staat er niet. Sommigen denken dat zij slavin was geworden. Wel is duidelijk dat het hem iets kost."
+      }
+     ]
+    },
+    {
+     "title": "Een tijd van wachten",
+     "ref": "Hosea 3:3-4",
+     "icon": "calendar",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Hosea vraagt haar lange tijd bij hem te blijven, zonder andere mannen. Ook hij houdt zich aan haar."
+      },
+      {
+       "k": "text",
+       "text": "Ook dit is een beeld. Israël zal lange tijd zonder koning, zonder leider en zonder offers zijn. Ook de beelden en middelen om raad te vragen vallen weg."
+      },
+      {
+       "k": "ask",
+       "q": "Wat raakt Israël in die lange tijd kwijt?",
+       "options": [
+        "De zon en de regen",
+        "Zijn koning en zijn offers",
+        "Zijn taal en zijn kleding"
+       ],
+       "answer": 1,
+       "reply": "Alles waarop het volk leunde, valt een tijd weg."
+      }
+     ]
+    },
+    {
+     "title": "Daarna",
+     "ref": "Hosea 3:5",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wachten is niet het einde. Daarna keert Israël terug en zoekt de HEER, zijn God, en David, hun koning."
+      },
+      {
+       "k": "text",
+       "text": "Zij komen met ontzag naar de HEER en naar zijn goedheid."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-hosea_3_volgorde",
+   "q": "Zet het hoofdstuk in de goede volgorde",
+   "items": [
+    "God vraagt Hosea opnieuw lief te hebben",
+    "Hosea betaalt een prijs",
+    "Er komt een lange tijd van wachten",
+    "Het volk zoekt de HEER weer"
+   ],
+   "exp": "Van opdracht via prijs en wachten naar terugkeer (3:1-5).",
+   "passage": {
+    "chapter": 3,
+    "from": 1,
+    "to": 5
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees het hele hoofdstuk twee keer. Let de tweede keer op het woord daarna.",
+   "passages": [
+    {
+     "chapter": 3,
+     "from": 1,
+     "to": 5
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_3_wachten",
+   "kind": "Meerkeuze",
+   "q": "Wat is de bedoeling van de lange tijd van wachten?",
+   "options": [
+    "Dat alles voorgoed voorbij is",
+    "Dat er daarna een terugkeer komt",
+    "Dat Israël rijk kan worden"
+   ],
+   "answer": 1,
+   "exp": "Na de lange tijd zoeken zij de HEER weer (3:5).",
+   "passage": {
+    "chapter": 3,
+    "from": 4,
+    "to": 5
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-hosea_3_koppel",
+   "pairs": [
+    [
+     "Vijftien zilverstukken",
+     "een deel van de prijs"
+    ],
+    [
+     "Zonder koning",
+     "de tijd van wachten"
+    ],
+    [
+     "David, hun koning",
+     "gezocht na de terugkeer"
+    ]
+   ],
+   "exp": "Zo loopt de lijn van het hoofdstuk (3:2-5).",
+   "passage": {
+    "chapter": 3,
+    "from": 2,
+    "to": 5
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_3_waar",
+   "kind": "Waar of onwaar",
+   "q": "God houdt pas van Israël als het volk geen andere goden meer zoekt.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "De HEER heeft hen lief terwijl zij naar andere goden kijken (3:1).",
+   "passage": {
+    "chapter": 3,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_3_beeld",
+   "kind": "Denkvraag",
+   "q": "Wat zegt de prijs die Hosea betaalt over zijn liefde?",
+   "options": [
+    "Zij is alleen bedoeld om winst te maken",
+    "Zij stopt zodra er betaald moet worden",
+    "Zij kost hem iets en toch doet hij het"
+   ],
+   "answer": 2,
+   "exp": "Hosea geeft zilver en gerst om haar bij zich te krijgen (3:2).",
+   "passage": {
+    "chapter": 3,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "David, hun koning",
+   "body": "David leefde al lang niet meer toen Hosea sprak. Veel christenen lezen hier een belofte van een latere koning uit zijn familie, en denken aan Jezus. Anderen leggen de nadruk op de terugkeer naar het huis van David."
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Liefde zonder dwang",
+   "body": "De les van dit beeld is trouw die blijft zoeken. Het is geen toestemming om iemand te kopen of te beheersen. Het gaat over God, die zijn volk terug wil."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Trouw blijven als het moeilijk is, vraagt veel. Waar heb jij zulke trouw gezien?"
+  }
+ ]
+}

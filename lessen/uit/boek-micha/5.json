@@ -1,0 +1,315 @@
+{
+ "title": "Een herder uit Bethlehem",
+ "chapter": 5,
+ "book": "Micha",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een klein dorp, een grote belofte",
+   "body": "Jeruzalem wordt bedreigd en de grootste vijand in Micha's tijd is Assyrië. Juist dan wijst de profeet niet naar een machtige stad, maar naar een kleine plaats.",
+   "facts": [
+    {
+     "icon": "house",
+     "label": "Bethlehem",
+     "value": "Een plaats in Juda, ook Efratha genoemd"
+    },
+    {
+     "icon": "crown",
+     "label": "David",
+     "value": "De grote koning van Israël kwam daar vandaan"
+    },
+    {
+     "icon": "warning",
+     "label": "Assyrië",
+     "value": "Het sterke rijk dat de landen rondom bedreigt"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-micha_5_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom is Bethlehem in die tijd een bijzondere plaats om te noemen?",
+   "options": [
+    "Het is de hoofdstad van het noorden",
+    "Koning David kwam uit die plaats",
+    "Daar staat de tempel van Israël"
+   ],
+   "answer": 1,
+   "exp": "Bethlehem is klein, maar het is de plaats van David. Wie het hoort, denkt aan een koning uit zijn huis.",
+   "passage": {
+    "chapter": 5,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Micha 5",
+   "scenes": [
+    {
+     "title": "Uit het kleine komt de heerser",
+     "ref": "Micha 5:1-2",
+     "icon": "star",
+     "place": "Bethlehem",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God spreekt Bethlehem aan: je bent klein onder de families van Juda, maar uit jou komt een heerser over Israël. Zijn oorsprong gaat ver terug."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 5,
+        "from": 1,
+        "to": 1
+       }
+      },
+      {
+       "k": "text",
+       "text": "Eerst geeft God zijn volk een tijd prijs, tot een vrouw haar kind heeft gekregen. Dan keren de anderen terug bij hun volk."
+      },
+      {
+       "k": "ask",
+       "q": "Waar komt de beloofde heerser vandaan?",
+       "options": [
+        "Uit een klein plaatsje in Juda",
+        "Uit het paleis van Assyrië",
+        "Uit de grootste stad van het noorden"
+       ],
+       "answer": 0,
+       "reply": "God kiest niet het grootste, maar begint klein."
+      }
+     ]
+    },
+    {
+     "title": "Als een herder",
+     "ref": "Micha 5:3-4",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Deze heerser zal zijn volk weiden, zoals een herder zijn schapen verzorgt. Hij doet dat niet op eigen kracht, maar in de kracht van de HEER."
+      },
+      {
+       "k": "text",
+       "text": "Het volk kan dan veilig wonen. Zijn grootheid reikt tot de einden van de aarde, en Hij brengt vrede."
+      },
+      {
+       "k": "ask",
+       "q": "Waar haalt deze heerser zijn kracht vandaan?",
+       "options": [
+        "Uit een groot leger van ruiters",
+        "Uit de rijkdom van Jeruzalem",
+        "Uit de HEER, zijn God"
+       ],
+       "answer": 2,
+       "reply": "Daarom kan het volk onder zijn zorg veilig wonen."
+      }
+     ]
+    },
+    {
+     "title": "Dauw en leeuw",
+     "ref": "Micha 5:4-8",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Als Assyrië het land binnenvalt, zullen er genoeg leiders zijn om het te verdedigen. Zo redt de heerser zijn volk."
+      },
+      {
+       "k": "text",
+       "text": "Wat van Jakob overblijft, komt tussen veel volken te wonen. Het is als dauw, die van de HEER komt en niet op mensen wacht."
+      },
+      {
+       "k": "text",
+       "text": "Het is ook als een leeuw tussen schapen: niemand kan het tegenhouden."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 5,
+        "from": 6,
+        "to": 6
+       }
+      }
+     ]
+    },
+    {
+     "title": "Weg met wat je vasthoudt",
+     "ref": "Micha 5:9-14",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan neemt God dingen weg bij zijn eigen volk: paarden, wagens en vestingen. Dat zijn de middelen voor oorlog."
+      },
+      {
+       "k": "text",
+       "text": "Ook toverij, waarzeggers en zelfgemaakte beelden verdwijnen. Het volk buigt dan niet meer voor wat zijn eigen handen maakten."
+      },
+      {
+       "k": "text",
+       "text": "Veel uitleggers zien het zo: het volk moet niet meer op zulke dingen vertrouwen. Ten slotte straft God de volken die niet luisteren."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-micha_5_volgorde",
+   "q": "Zet Micha 5 in de goede volgorde",
+   "items": [
+    "Uit Bethlehem komt een heerser",
+    "Hij weidt zijn volk in de kracht van de HEER",
+    "De rest van Jakob is als dauw en als een leeuw",
+    "God neemt paarden en afgodsbeelden weg"
+   ],
+   "exp": "De belofte (1), de herder (3), de rest van Jakob (6-7) en het opruimen (9-13).",
+   "passage": {
+    "chapter": 5,
+    "from": 1,
+    "to": 14
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk welke woorden bij een herder passen en welke bij een leger. Wat valt je op aan de heerser?",
+   "passages": [
+    {
+     "chapter": 5,
+     "from": 1,
+     "to": 4
+    },
+    {
+     "chapter": 5,
+     "from": 9,
+     "to": 12
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-micha_5_waar",
+   "kind": "Waar of onwaar",
+   "q": "God neemt alleen bij de vijanden de wapens en beelden weg.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Ook zijn eigen volk raakt paarden, vestingen en beelden kwijt (5:9-13).",
+   "passage": {
+    "chapter": 5,
+    "from": 9,
+    "to": 12
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-micha_5_weg",
+   "kind": "Meerkeuze",
+   "q": "Waarom haalt God de paarden, vestingen en beelden weg?",
+   "options": [
+    "Omdat het volk die niet meer kan betalen",
+    "Omdat het volk niet op zulke dingen moet vertrouwen",
+    "Omdat Assyrië erom heeft gevraagd"
+   ],
+   "answer": 1,
+   "exp": "Wapens en beelden gaan samen weg. Het volk moet niet meer op eigen middelen en maaksels leunen.",
+   "passage": {
+    "chapter": 5,
+    "from": 9,
+    "to": 12
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-micha_5_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom past het beeld van een herder bij deze heerser?",
+   "options": [
+    "Een herder zorgt voor zijn kudde en beschermt haar",
+    "Een herder verkoopt zijn dieren voor veel geld",
+    "Een herder woont ver van alle mensen"
+   ],
+   "answer": 0,
+   "exp": "De heerser weidt, en daardoor kan het volk wonen (5:3).",
+   "passage": {
+    "chapter": 5,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-micha_5_koppel",
+   "pairs": [
+    [
+     "Bethlehem",
+     "klein in Juda"
+    ],
+    [
+     "Het overblijfsel",
+     "als dauw van de HEER"
+    ],
+    [
+     "Het volk",
+     "buigt niet meer voor beelden"
+    ]
+   ],
+   "exp": "Zie vers 1, vers 6 en vers 12.",
+   "passage": {
+    "chapter": 5,
+    "from": 1,
+    "to": 12
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Mattheüs en Micha",
+   "body": "Wijzen uit het oosten vragen waar de koning van de Joden is geboren. De priesters en schriftgeleerden antwoorden Herodes met deze woorden van Micha: in Bethlehem. Mattheüs vertelt dat Jezus daar geboren is. Christenen zien in Hem de beloofde Herder.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 2,
+     "from": 1,
+     "to": 6
+    }
+   ]
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Niet overal hetzelfde nummer",
+   "body": "In sommige Bijbels begint hoofdstuk 5 een vers eerder. Dan is de tekst over Bethlehem niet 5:1 maar 5:2. De woorden zijn dezelfde, alleen de telling verschilt."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "God begint hier bij een plaats die weinig meetelt. Waar verwacht jij weinig van, en zou je nog eens beter kunnen kijken?"
+  }
+ ]
+}

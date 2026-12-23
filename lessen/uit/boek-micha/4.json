@@ -1,0 +1,356 @@
+{
+ "title": "Niemand jaagt je meer op",
+ "chapter": 4,
+ "book": "Micha",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Na de puinhoop",
+   "body": "Hoofdstuk 3 eindigde met een verwoest Jeruzalem. Meteen daarna klinkt het omgekeerde: een toekomst waarin juist die berg het middelpunt is.",
+   "facts": [
+    {
+     "icon": "mountain",
+     "label": "De berg",
+     "value": "Sion, de berg in Jeruzalem waar de tempel staat"
+    },
+    {
+     "icon": "calendar",
+     "label": "Later",
+     "value": "Micha kijkt naar een tijd die nog moet komen"
+    },
+    {
+     "icon": "question",
+     "label": "Uitleg",
+     "value": "Christenen denken verschillend over hoe en wanneer dit uitkomt"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Waar ben je in Micha?",
+   "body": "Je komt in deel 2. Na de aanklacht volgt de belofte.",
+   "current": 1,
+   "parts": [
+    {
+     "icon": "warning",
+     "title": "Aanklacht",
+     "range": "1-3",
+     "desc": "Oordeel over Samaria en Jeruzalem, en over hun leiders."
+    },
+    {
+     "icon": "mountain",
+     "title": "Belofte",
+     "range": "4-5",
+     "desc": "Vrede rond Gods berg en een heerser uit Bethlehem."
+    },
+    {
+     "icon": "scroll",
+     "title": "Rechtszaak en hoop",
+     "range": "6-7",
+     "desc": "God klaagt zijn volk aan, en toch is er vertrouwen."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-micha_4_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is opvallend aan het begin van hoofdstuk 4?",
+   "options": [
+    "De verwoeste berg krijgt een grote toekomst",
+    "De leiders van hoofdstuk 3 krijgen een beloning",
+    "Micha trekt zijn woorden over de stad terug"
+   ],
+   "answer": 0,
+   "exp": "Na het puin van 3:12 ziet Micha de berg van Gods huis boven alles uitsteken (4:1).",
+   "passage": {
+    "chapter": 4,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Micha 4",
+   "scenes": [
+    {
+     "title": "Ieder onder zijn eigen boom",
+     "ref": "Micha 4:1-5",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Veel volken gaan naar de berg van God om te leren. Hij spreekt recht tussen hen, en wapens worden gereedschap voor het land."
+      },
+      {
+       "k": "text",
+       "text": "Dan komt iets heel gewoons: ieder zit onder zijn eigen wijnstok en vijgenboom. Niemand maakt hem bang."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 4,
+        "from": 4,
+        "to": 4
+       }
+      },
+      {
+       "k": "text",
+       "text": "Micha voegt toe: andere volken volgen nu nog elk hun eigen god. Wij kiezen ervoor de weg van de HEER te gaan, altijd."
+      },
+      {
+       "k": "ask",
+       "q": "Wat hoort volgens dit stuk bij Gods vrede?",
+       "options": [
+        "Dat iedereen in een paleis woont",
+        "Dat niemand meer op het land hoeft te werken",
+        "Dat mensen zonder angst van het hunne genieten"
+       ],
+       "answer": 2,
+       "reply": "Vrede is hier heel dichtbij: thuis zitten zonder dat iemand je bedreigt."
+      }
+     ]
+    },
+    {
+     "title": "De manke voorop",
+     "ref": "Micha 4:6-8",
+     "icon": "heal",
+     "place": "Berg Sion",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt wie Hij gaat verzamelen: wie mank loopt, wie weggejaagd is en wie het zwaar heeft gehad."
+      },
+      {
+       "k": "text",
+       "text": "Juist van hen maakt Hij een sterk volk. De HEER zelf zal voor altijd hun Koning zijn, op de berg Sion."
+      },
+      {
+       "k": "ask",
+       "q": "Met wie begint God zijn nieuwe volk?",
+       "options": [
+        "Met de sterkste soldaten",
+        "Met wie kreupel en verjaagd is",
+        "Met de rijkste families van de stad"
+       ],
+       "answer": 1,
+       "reply": "Niet de winnaars staan vooraan, maar de gekwetsten."
+      }
+     ]
+    },
+    {
+     "title": "Eerst door de pijn",
+     "ref": "Micha 4:9-10",
+     "icon": "road",
+     "place": "Babel",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De weg daarheen is niet makkelijk. Micha ziet de stad kermen als een vrouw die een kind krijgt."
+      },
+      {
+       "k": "text",
+       "text": "De mensen moeten de stad uit, op het veld wonen en tot in Babel gaan. Maar daar zal de HEER hen redden uit de hand van hun vijanden."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 4,
+        "from": 10,
+        "to": 10
+       }
+      }
+     ]
+    },
+    {
+     "title": "Gods plan tegen de vijand",
+     "ref": "Micha 4:11-13",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu staan veel volken klaar tegen Sion. Ze willen de stad te schande zien."
+      },
+      {
+       "k": "text",
+       "text": "Maar ze kennen Gods plan niet. Hij heeft hen bijeengebracht als bundels graan op de dorsvloer, de plek waar graan wordt geslagen."
+      },
+      {
+       "k": "text",
+       "text": "Sion zal sterk zijn en hen verslaan. Wat zij buitmaakten, is dan voor de HEER."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Gedachtegang",
+   "title": "Van Sion naar Babel",
+   "focus": [
+    "Jeruzalem",
+    "Babel"
+   ],
+   "notes": {
+    "Jeruzalem": "Hier staat de berg van Gods huis. Van hier gaat zijn woord uit (4:2).",
+    "Babel": "Ver weg van huis. Juist daar belooft God redding (4:10)."
+   },
+   "tasks": [
+    {
+     "q": "Vanwaar gaat het woord van de HEER uit?",
+     "place": "Jeruzalem",
+     "exp": "Uit Sion komt het onderwijs en uit Jeruzalem zijn woord (4:2)."
+    },
+    {
+     "q": "Waar zullen de weggevoerden gered worden?",
+     "place": "Babel",
+     "exp": "Daar zal de HEER hen verlossen (4:10)."
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-micha_4_volgorde",
+   "q": "Zet Micha 4 in de goede volgorde",
+   "items": [
+    "Volken komen naar Gods berg",
+    "God verzamelt wie mank en verjaagd is",
+    "Het volk moet de stad uit, naar Babel",
+    "Vijandige volken blijken Gods plan niet te kennen"
+   ],
+   "exp": "De vrede (1-5), het verzamelen (6-8), de weg door Babel (9-10) en de vijanden (11-13).",
+   "passage": {
+    "chapter": 4,
+    "from": 1,
+    "to": 13
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek de mensen die het moeilijk hebben. Wat belooft God hun, en wat moeten ze eerst nog doormaken?",
+   "passages": [
+    {
+     "chapter": 4,
+     "from": 4,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-micha_4_waar",
+   "kind": "Waar of onwaar",
+   "q": "Volgens Micha blijft het volk alle ellende bespaard.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Ze moeten de stad uit en tot in Babel gaan. Daar worden ze gered (4:10).",
+   "passage": {
+    "chapter": 4,
+    "from": 10,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-micha_4_vrouw",
+   "kind": "Meerkeuze",
+   "q": "Waarom gebruikt Micha het beeld van een vrouw die een kind krijgt?",
+   "options": [
+    "Omdat er in Jeruzalem weinig kinderen zijn",
+    "Omdat er zware pijn is, waarna iets nieuws kan komen",
+    "Omdat alleen vrouwen uit de stad mogen vertrekken"
+   ],
+   "answer": 1,
+   "exp": "Het volk lijdt pijn, maar het verhaal eindigt niet daar: de HEER zal hen verlossen (4:9-10).",
+   "passage": {
+    "chapter": 4,
+    "from": 9,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-micha_4_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom is zitten onder je eigen vijgenboom zo'n sterk beeld na hoofdstuk 2?",
+   "options": [
+    "Daar werd land afgepakt, hier zit ieder veilig op zijn plek",
+    "Daar was geen regen, hier groeit alles vanzelf",
+    "Daar werd te hard gewerkt, hier niet meer"
+   ],
+   "answer": 0,
+   "exp": "In hoofdstuk 2 verloren mensen akkers en huizen. Nu kan niemand hen meer opjagen (4:4).",
+   "passage": {
+    "chapter": 4,
+    "from": 4,
+    "to": 4
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-micha_4_koppel",
+   "pairs": [
+    [
+     "Veel volken",
+     "willen Gods wegen leren"
+    ],
+    [
+     "De manke en verjaagde",
+     "worden een sterk volk"
+    ],
+    [
+     "De vijanden",
+     "zijn als graan op de dorsvloer"
+    ]
+   ],
+   "exp": "Zie vers 2, vers 6-7 en vers 12.",
+   "passage": {
+    "chapter": 4,
+    "from": 2,
+    "to": 12
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Twee profeten, dezelfde woorden",
+   "body": "Het begin van dit hoofdstuk staat bijna gelijk ook bij Jesaja. Micha heeft er iets bij: de wijnstok en de vijgenboom. Bij hem krijgt de grote vrede tussen volken ook het gezicht van één gezin dat niet bang hoeft te zijn.",
+   "passages": [
+    {
+     "book": "Jesaja",
+     "chapter": 2,
+     "from": 2,
+     "to": 4
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Stel je voor dat niemand je meer bang kan maken. Wat zou je dan het eerst anders doen?"
+  }
+ ]
+}

@@ -1,0 +1,287 @@
+{
+ "title": "Een koek die niet is omgedraaid",
+ "chapter": 7,
+ "book": "Hosea",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Onrust aan het hof",
+   "body": "Hosea leefde in een onrustige tijd. In het noordrijk werden koningen vaak afgezet of vermoord. Dit hoofdstuk kijkt naar dat hof.",
+   "facts": [
+    {
+     "icon": "house",
+     "label": "Samaria",
+     "value": "De hoofdstad van het noordrijk"
+    },
+    {
+     "icon": "crown",
+     "label": "Vorsten",
+     "value": "Leiders rond de koning"
+    },
+    {
+     "icon": "food",
+     "label": "Bakoven",
+     "value": "Een oven die heel heet kan blijven"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-hosea_7_context",
+   "kind": "Meerkeuze",
+   "q": "Wat was Samaria?",
+   "options": [
+    "Een rivier in Egypte",
+    "De hoofdstad van het noordrijk",
+    "De tempel van Jeruzalem"
+   ],
+   "answer": 1,
+   "exp": "Daar zaten de koning en zijn leiders.",
+   "passage": {
+    "chapter": 7,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Hosea 7",
+   "scenes": [
+    {
+     "title": "Niets blijft verborgen",
+     "ref": "Hosea 7:1-2",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God wil genezen, maar juist dan komt het kwaad naar boven: bedrog, diefstal en rovers op straat."
+      },
+      {
+       "k": "text",
+       "text": "De mensen denken er niet aan dat God alles onthoudt. Hun daden staan om hen heen, vlak voor Hem."
+      }
+     ]
+    },
+    {
+     "title": "Heet als een oven",
+     "ref": "Hosea 7:3-7",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Koning en leiders genieten van het kwaad. Er is wijn, spot en een geheim plan."
+      },
+      {
+       "k": "text",
+       "text": "Hun hart is als een bakoven. 's Nachts smeult het vuur, 's morgens slaat het uit. Koningen vallen, en niemand roept tot God."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 7,
+        "from": 7,
+        "to": 7
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet het beeld van de oven begrijpen?",
+       "options": [
+        "Hun kwade plannen smeulen en barsten dan los",
+        "Er is genoeg brood voor iedereen",
+        "De nachten in Samaria zijn koud"
+       ],
+       "answer": 0,
+       "reply": "Onder de rust broeit geweld."
+      }
+     ]
+    },
+    {
+     "title": "Half gebakken",
+     "ref": "Hosea 7:8-10",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Efraïm mengt zich met andere volken. Hij is als een koek die niet is omgedraaid: aan een kant verbrand, aan de andere kant rauw."
+      },
+      {
+       "k": "text",
+       "text": "Vreemden eten zijn kracht op en hij merkt het niet. Grijze haren komen en hij ziet ze niet."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is het erge van die grijze haren?",
+       "options": [
+        "Efraïm mag geen koning meer kiezen",
+        "Efraïm wil niet meer eten",
+        "Efraïm merkt zijn verval niet"
+       ],
+       "answer": 2,
+       "reply": "Hij gaat achteruit en denkt dat alles goed gaat."
+      }
+     ]
+    },
+    {
+     "title": "Een domme duif",
+     "ref": "Hosea 7:11-16",
+     "icon": "dove",
+     "place": "Egypte",
+     "visual": "map",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Efraïm fladdert als een duif zonder verstand: dan naar Egypte, dan naar Assur."
+      },
+      {
+       "k": "text",
+       "text": "God spant een net over hen. Hij wilde hen wel redden, maar zij keren zich tegen Hem. Ze zijn als een boog die niet goed schiet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Gedachtegang",
+   "title": "Heen en weer",
+   "focus": [
+    "Egypte",
+    "Assyrië"
+   ],
+   "notes": {
+    "Egypte": "Efraïm roept Egypte aan voor hulp (7:11).",
+    "Assyrië": "Ook naar Assur gaat Efraïm (7:11)."
+   },
+   "tasks": [
+    {
+     "q": "Tik op een van de landen waar Efraïm als een duif heen vliegt, het rijk Assur.",
+     "place": "Assyrië",
+     "exp": "Assur is Assyrië, in het noordoosten (7:11)."
+    },
+    {
+     "q": "Tik op het andere land waar Efraïm hulp zoekt, in het zuiden.",
+     "place": "Egypte",
+     "exp": "Efraïm roept Egypte aan (7:11)."
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Tel de beelden uit de keuken en de lucht. Vraag je bij elk af wat het over Israël zegt.",
+   "passages": [
+    {
+     "chapter": 7,
+     "from": 8,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_7_koek",
+   "kind": "Meerkeuze",
+   "q": "Wat betekent de koek die niet is omgedraaid?",
+   "options": [
+    "Het volk is rijk en goed verzorgd",
+    "Het volk vast om God te zoeken",
+    "Het volk is eenzijdig en mislukt"
+   ],
+   "answer": 2,
+   "exp": "Zoals zo'n koek nergens voor deugt, zo gaat het met Efraïm (7:8).",
+   "passage": {
+    "chapter": 7,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-hosea_7_koppel",
+   "pairs": [
+    [
+     "De bakoven",
+     "plannen die heet smeulen"
+    ],
+    [
+     "De duif",
+     "heen en weer zonder verstand"
+    ],
+    [
+     "De boog",
+     "mist zijn doel"
+    ]
+   ],
+   "exp": "Drie beelden voor hetzelfde volk (7:4, 11, 16).",
+   "passage": {
+    "chapter": 7,
+    "from": 4,
+    "to": 16
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_7_waar",
+   "kind": "Waar of onwaar",
+   "q": "Volgens dit hoofdstuk wil God het volk helemaal niet redden.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij zou hen wel verlossen, maar zij spreken leugens tegen Hem (7:13).",
+   "passage": {
+    "chapter": 7,
+    "from": 13,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-hosea_7_hulp",
+   "kind": "Meerkeuze",
+   "q": "Wat doet Efraïm in plaats van God te zoeken?",
+   "options": [
+    "Hulp vragen bij grote landen",
+    "De priesters wegsturen",
+    "Een nieuwe tempel bouwen"
+   ],
+   "answer": 0,
+   "exp": "Het volk roept Egypte aan en gaat naar Assur (7:10-11).",
+   "passage": {
+    "chapter": 7,
+    "from": 10,
+    "to": 11
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Huilen zonder hart",
+   "body": "In vers 14 huilen mensen wel, maar zij roepen niet met hun hart tot God. Het gaat hun om koren en wijn. Verdriet over wat je mist is nog niet hetzelfde als omkeren."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Efraïm merkte niet dat hij achteruitging. Wie mag jou eerlijk zeggen wat je zelf niet ziet?"
+  }
+ ]
+}
