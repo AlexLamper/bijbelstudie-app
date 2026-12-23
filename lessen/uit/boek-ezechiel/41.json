@@ -1,0 +1,297 @@
+{
+ "title": "Palmen en engelen op de muur",
+ "chapter": 41,
+ "book": "Ezechiël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Verder naar binnen",
+   "body": "Ezechiël ziet in een visioen een nieuwe tempel. Een man met een meetlat leidt hem rond. Eerst zag hij poorten en pleinen. Nu komt hij bij het gebouw zelf.",
+   "facts": [
+    {
+     "icon": "house",
+     "label": "Tempel",
+     "value": "Het huis waar God bij zijn volk woont"
+    },
+    {
+     "icon": "crown",
+     "label": "Cherubs",
+     "value": "Hemelse wezens die bij Gods troon horen"
+    },
+    {
+     "icon": "people",
+     "label": "Ballingen",
+     "value": "Mensen uit Juda die in Babel wonen, zonder tempel"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-ezechiel_41_context",
+   "kind": "Meerkeuze",
+   "q": "Waar komt Ezechiël in dit hoofdstuk bij?",
+   "options": [
+    "Bij het tempelgebouw zelf",
+    "Bij het paleis van de koning van Babel",
+    "Bij de muren van een vreemde stad"
+   ],
+   "answer": 0,
+   "exp": "Na de poorten en pleinen brengt de man hem naar de tempel zelf.",
+   "passage": {
+    "chapter": 41,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Ezechiël 41",
+   "scenes": [
+    {
+     "title": "Door de deuren",
+     "ref": "Ezechiël 41:1-4",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De man brengt Ezechiël bij de tempel. Hij meet de palen en de deur. Alles krijgt een vaste maat."
+      },
+      {
+       "k": "text",
+       "text": "Dan gaat de man verder naar binnen. Daar meet hij een vierkante ruimte en noemt die de heiligste plek van allemaal."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 41,
+        "from": 4,
+        "to": 4
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat zegt de man over de binnenste ruimte?",
+       "options": [
+        "Het is de opslagplaats van de tempel",
+        "Het is de allerheiligste plek",
+        "Het is de eetzaal van de priesters"
+       ],
+       "answer": 1,
+       "reply": "Vroeger stond daar de ark. Alleen de hogepriester kwam er, een keer per jaar."
+      }
+     ]
+    },
+    {
+     "title": "Een gebouw om het gebouw",
+     "ref": "Ezechiël 41:5-15",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Rond de tempel liggen zijkamers, in drie lagen boven elkaar. Hoe hoger je komt, hoe breder ze worden."
+      },
+      {
+       "k": "text",
+       "text": "Daaromheen is open ruimte, en aan de westkant staat nog een gebouw. De man meet alles. Niets is zomaar neergezet."
+      }
+     ]
+    },
+    {
+     "title": "Een tuin van hout",
+     "ref": "Ezechiël 41:16-21",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Binnen zijn de wanden bekleed met hout. Overal zijn figuren gemaakt: cherubs en palmbomen, om en om."
+      },
+      {
+       "k": "text",
+       "text": "Elke cherub heeft twee gezichten. Het ene is van een mens, het andere van een jonge leeuw. Elk gezicht kijkt naar een palmboom."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 41,
+        "from": 18,
+        "to": 19
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat staat er afwisselend op de wanden?",
+       "options": [
+        "Cherubs en palmbomen",
+        "Koningen en hun wapens",
+        "Stieren en druiventrossen"
+       ],
+       "answer": 0,
+       "reply": "Wie binnenkomt, ziet zich omringd door hemelse wezens en groene bomen, in hout."
+      }
+     ]
+    },
+    {
+     "title": "De tafel en de deuren",
+     "ref": "Ezechiël 41:22-26",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Er staat iets van hout dat op een altaar lijkt. De man noemt het de tafel die voor de HEER staat."
+      },
+      {
+       "k": "text",
+       "text": "De tempel en het allerheiligste hebben elk dubbele deuren. Ook daarop staan cherubs en palmbomen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-ezechiel_41_volgorde",
+   "q": "Zet de rondleiding in de goede volgorde.",
+   "items": [
+    "De man meet de ingang van de tempel",
+    "Hij meet de allerheiligste ruimte",
+    "De zijkamers rondom komen aan bod",
+    "Ezechiël ziet de tafel en de deuren"
+   ],
+   "exp": "De tekst gaat van de ingang naar binnen, dan rondom, en eindigt bij de inrichting.",
+   "passage": {
+    "chapter": 41,
+    "from": 1,
+    "to": 26
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees alsof je zelf meeloopt. Let op de twee gezichten van de cherubs en op wat er naast hen staat.",
+   "passages": [
+    {
+     "chapter": 41,
+     "from": 1,
+     "to": 4
+    },
+    {
+     "chapter": 41,
+     "from": 18,
+     "to": 26
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_41_maat",
+   "kind": "Denkvraag",
+   "q": "Waarom zou de man alles zo precies meten, denk je?",
+   "options": [
+    "De tempel is bedoeld als woning voor de ballingen",
+    "Het laat zien dat God dit huis tot in het klein ordent",
+    "De koning van Babel wil weten wat het kost"
+   ],
+   "answer": 1,
+   "exp": "De tekst geeft geen uitleg, maar de nauwkeurige maten tekenen een huis waarin alles zijn plaats heeft.",
+   "passage": {
+    "chapter": 41,
+    "from": 13,
+    "to": 17
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_41_waar",
+   "kind": "Waar of onwaar",
+   "q": "De man zegt bij de binnenste ruimte dat dit de allerheiligste plek is.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Hij zegt dat uitdrukkelijk tegen Ezechiël.",
+   "passage": {
+    "chapter": 41,
+    "from": 4,
+    "to": 4
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_41_tafel",
+   "kind": "Meerkeuze",
+   "q": "Wat is bijzonder aan de tafel in de tempel?",
+   "options": [
+    "De priesters slapen ernaast",
+    "Zij hoort bij de koning",
+    "Zij staat voor het aangezicht van de HEER"
+   ],
+   "answer": 2,
+   "exp": "De man zegt: dit is de tafel die voor de HEER staat.",
+   "passage": {
+    "chapter": 41,
+    "from": 22,
+    "to": 22
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_41_koppel",
+   "pairs": [
+    [
+     "Binnenste ruimte",
+     "Allerheiligste"
+    ],
+    [
+     "Wanden",
+     "Cherubs en palmbomen"
+    ],
+    [
+     "Rondom het huis",
+     "Zijkamers in drie lagen"
+    ]
+   ],
+   "exp": "Zo is de tempel opgebouwd: een heilige kern, met kamers eromheen en versiering binnen.",
+   "passage": {
+    "chapter": 41,
+    "from": 4,
+    "to": 20
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Herinnering en belofte",
+   "body": "Ook de tempel van Salomo had cherubs en palmbomen op de wanden. Voor de ballingen is dit herkenbaar. Christenen lezen dit visioen verschillend: als een tempel die echt gebouwd wordt, of als beeld van Gods wonen bij mensen.",
+   "passages": [
+    {
+     "chapter": 6,
+     "from": 29,
+     "to": 29,
+     "book": "1 Koningen"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Welke plek doet jou denken aan rust of aan God? Wat maakt die plek zo?"
+  }
+ ]
+}

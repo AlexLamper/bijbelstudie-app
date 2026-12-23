@@ -1,0 +1,35 @@
+{"title":"Een nieuw hart","chapter":36,"book":"Ezechiël","steps":[
+ {"t":"info","stage":"Context","title":"Bergen die leeg zijn","body":"Het land van Israël ligt verwoest en de buurvolken spotten erover. Nu spreekt God tegen de bergen zelf, en daarna over het volk.","facts":[
+  {"icon":"mountain","label":"Bergen","value":"Hier een beeld voor het hele land van Israël"},
+  {"icon":"road","label":"Ballingschap","value":"Veel mensen zijn weggevoerd en wonen ver van huis"},
+  {"icon":"star","label":"Gods naam","value":"Hoe mensen over Hem denken en spreken"}]},
+ {"t":"mc","stage":"Context","id":"boek-ezechiel_36_context","kind":"Meerkeuze","q":"Tegen wie of wat moet Ezechiël eerst spreken?","options":["Tegen de bergen van Israël","Tegen de koning van Babel","Tegen de priesters van de tempel"],"answer":0,"exp":"Het hoofdstuk begint met woorden aan de bergen van Israël, een beeld voor het land.","passage":{"chapter":36,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Ezechiël 36","scenes":[
+  {"title":"Hoop voor het land","ref":"Ezechiël 36:1-15","icon":"mountain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De vijanden zeggen dat de bergen van Israël nu van hen zijn. God neemt het voor zijn land op. De volken zullen zelf hun schande dragen."},
+   {"k":"text","text":"Tegen de bergen zegt Hij dat er weer takken en vruchten komen, omdat zijn volk bijna terugkomt."},
+   {"k":"text","text":"De steden worden weer bewoond. Mensen en dieren worden talrijk, en het wordt er beter dan vroeger."}]},
+  {"title":"Waarom het misging","ref":"Ezechiël 36:16-21","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God kijkt terug. Het volk maakte het land onrein door bloed te vergieten en afgoden te dienen. Daarom werd het verspreid onder andere volken."},
+   {"k":"text","text":"Daar zeiden mensen: dit is het volk van de HEER, en toch moesten ze zijn land uit. Zo kwam zijn naam in een kwaad daglicht."},
+   {"k":"ask","q":"Waardoor leed Gods naam schade bij de andere volken?","options":["Het volk vergat daar zijn eigen taal","Men zag zijn volk verjaagd uit zijn land","De ballingen bouwden huizen in Babel"],"answer":1,"reply":"Het leek alsof Hij niet voor zijn volk kon zorgen. Daar wil Hij iets aan doen."}]},
+  {"title":"Niet om jullie","ref":"Ezechiël 36:22-24","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God zegt eerlijk: wat Ik ga doen, doe Ik niet omdat jullie het verdienen. Ik doe het om mijn heilige naam."},
+   {"k":"text","text":"Hij haalt het volk uit de landen en brengt het terug. Zo zullen de volken zien wie Hij is."}]},
+  {"title":"Rein water en een nieuw hart","ref":"Ezechiël 36:25-30","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God belooft meer dan een terugreis. Hij maakt de mensen schoon, als met rein water, van hun afgoden en al hun onreinheid."},
+   {"k":"verse","passage":{"chapter":36,"from":26,"to":27}},
+   {"k":"text","text":"Een hart van steen is hard en voelt niet. Een hart van vlees leeft en luistert. God geeft zijn eigen Geest, zodat zij doen wat Hij vraagt."},
+   {"k":"ask","q":"Wie zorgt voor die verandering van binnen?","options":["Het volk door harder zijn best te doen","De priesters met nieuwe regels","God zelf, door zijn Geest te geven"],"answer":2,"reply":"Het begint bij Hem: Hij reinigt, Hij geeft, Hij maakt dat zij zijn weg gaan."}]},
+  {"title":"Als een tuin","ref":"Ezechiël 36:31-38","icon":"grain","place":"Eden","visual":"none","beats":[
+   {"k":"text","text":"Dan zal het volk terugdenken aan zijn verkeerde daden en zich ervoor schamen."},
+   {"k":"text","text":"Voorbijgangers zullen zeggen dat het verwoeste land op de tuin van Eden lijkt. De lege steden worden vol mensen."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-ezechiel_36_volgorde","q":"Zet de stappen uit het hoofdstuk in de goede volgorde","items":["God belooft de bergen weer vrucht","Hij legt uit waarom het volk is verspreid","Hij belooft rein water en een nieuw hart","Het land wordt als de tuin van Eden"],"exp":"Na de hoop voor het land volgt de terugblik, dan de vernieuwing van binnen en het herstelde land.","passage":{"chapter":36,"from":8,"to":35}},
+ {"t":"read","stage":"Lezen","wise":"Streep in gedachten elke keer aan dat God 'Ik zal' zegt. Wat doet Hij allemaal?","passages":[{"chapter":36,"from":22,"to":32}]},
+ {"t":"mc","stage":"Begrip","id":"boek-ezechiel_36_naam","kind":"Meerkeuze","q":"Waarom gaat God het volk herstellen, volgens dit hoofdstuk?","options":["Omdat het volk zichzelf al heeft verbeterd","Omwille van zijn heilige naam","Omdat de buurvolken erom vragen"],"answer":1,"exp":"God zegt nadrukkelijk dat Hij het niet om hen doet, maar om zijn naam.","passage":{"chapter":36,"from":22,"to":22}},
+ {"t":"mc","stage":"Begrip","id":"boek-ezechiel_36_hart","kind":"Denkvraag","q":"Wat bedoelt God met een hart van vlees in plaats van steen?","options":["Een hart dat weer openstaat voor Hem","Een gezonder lichaam met meer kracht","Een hart dat nooit meer verdriet voelt"],"answer":0,"exp":"Steen is hard en zonder leven. Met het nieuwe hart en de Geest gaan zij leven zoals Hij vraagt.","passage":{"chapter":36,"from":26,"to":27}},
+ {"t":"mc","stage":"Begrip","id":"boek-ezechiel_36_schaamte","kind":"Waar of onwaar","q":"Na het herstel denkt het volk niet meer aan wat het verkeerd deed.","options":["Waar","Onwaar"],"answer":1,"exp":"Het volk zal juist terugdenken aan zijn verkeerde wegen en zich schamen.","passage":{"chapter":36,"from":31,"to":31}},
+ {"t":"match","stage":"Begrip","id":"boek-ezechiel_36_koppel","pairs":[["Rein water","schoon worden"],["Hart van steen","hard en gesloten"],["Tuin van Eden","het herstelde land"]],"exp":"Drie beelden voor wat er mis was en wat God nieuw maakt.","passage":{"chapter":36,"from":25,"to":35}},
+ {"t":"info","stage":"Verdieping","title":"Gevraagd en gegeven","body":"Eerder in het boek zegt God: maak je een nieuw hart en een nieuwe geest (18:31). Hier en in 11:19 belooft Hij zelf zo'n hart te geven. Het boek zet de oproep en de gave naast elkaar.","passages":[{"book":"Ezechiël","chapter":18,"from":31,"to":31},{"book":"Ezechiël","chapter":11,"from":19,"to":20}]},
+ {"t":"reflect","stage":"Verdieping","q":"Bij welke dingen merk je dat alleen je best doen niet genoeg is om van binnen te veranderen?"}
+]}

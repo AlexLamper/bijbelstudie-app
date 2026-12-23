@@ -7,12 +7,12 @@
    "t": "info",
    "stage": "Context",
    "title": "Het visioen gaat verder",
-   "body": "Ezechiël heeft gezien wat er in de tempel gebeurt. Nu volgt in hetzelfde visioen het oordeel over de stad. Het is een zwaar stuk.",
+   "body": "Ezechiël heeft gezien dat in de tempel afgoden worden vereerd, op meerdere plekken. Nu volgt in hetzelfde visioen het oordeel over de stad. Het is een zwaar stuk.",
    "facts": [
     {
      "icon": "pen",
-     "label": "Linnen man",
-     "value": "Iemand in linnen met schrijfgerei"
+     "label": "Man in linnen",
+     "value": "Hij heeft schrijfgerei bij zich"
     },
     {
      "icon": "warning",

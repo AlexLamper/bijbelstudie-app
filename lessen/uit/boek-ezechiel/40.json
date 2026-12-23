@@ -1,0 +1,34 @@
+{"title":"De man met de meetlat","chapter":40,"book":"Ezechiël","steps":[
+ {"t":"info","stage":"Context","title":"Een tempel in een visioen","body":"De oude tempel is al jaren verwoest. Dan laat God Ezechiël een nieuw gebouw zien. Het wordt heel precies opgemeten.","facts":[
+  {"icon":"calendar","label":"Wanneer","value":"Lang na de wegvoering, ook jaren na de val van de stad"},
+  {"icon":"house","label":"Tempel","value":"Het huis waar God bij zijn volk woont"},
+  {"icon":"question","label":"Uitleg","value":"Sommigen verwachten een echte tempel, anderen lezen het als beeld"}]},
+ {"t":"outline","stage":"Context","title":"Het laatste deel","body":"Na de belofte van herstel begint het slot van het boek: het visioen van de nieuwe tempel.","current":4,"parts":[{"icon":"star","title":"Roeping","range":"1-3","desc":"Een visioen en een opdracht."},{"icon":"warning","title":"Oordeel over Jeruzalem","range":"4-24","desc":"Tekenen en aanklachten."},{"icon":"people","title":"Over de volken","range":"25-32","desc":"Woorden tegen buurvolken en Egypte."},{"icon":"heart","title":"Herstel","range":"33-39","desc":"Nieuwe hoop voor Israël."},{"icon":"house","title":"De nieuwe tempel","range":"40-48","desc":"Een visioen van een nieuw begin."}]},
+ {"t":"mc","stage":"Context","id":"boek-ezechiel_40_context","kind":"Meerkeuze","q":"Wat is er met de oude tempel gebeurd voor Ezechiël dit ziet?","options":["Hij is pas vergroot","Hij is al jaren verwoest","Hij wordt door Ezechiël bestuurd"],"answer":1,"exp":"De stad is jaren eerder ingenomen en de tempel verwoest. Daarom is dit visioen zo hoopvol.","passage":{"chapter":40,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Ezechiël 40","scenes":[
+  {"title":"Op een hoge berg","ref":"Ezechiël 40:1-4","icon":"mountain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"In een visioen brengt God Ezechiël naar het land Israël en zet hem op een heel hoge berg. Daar staat iets wat op een stad lijkt."},
+   {"k":"text","text":"Bij de poort staat een man die glanst als koper. Hij heeft een linnen koord en een meetlat."},
+   {"k":"text","text":"De man zegt: kijk goed, luister en let op. Vertel daarna alles aan het volk Israël."},
+   {"k":"ask","q":"Waarom moet Ezechiël zo goed opletten?","options":["Omdat hij zelf de bouw moet betalen","Omdat hij alles aan Israël moet doorgeven","Omdat hij de man moet controleren"],"answer":1,"reply":"Het visioen is niet alleen voor hem. Het is bedoeld voor het hele volk."}]},
+  {"title":"Muur en poorten","ref":"Ezechiël 40:5-27","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Rondom staat een muur. De man meet hem, en daarna de poort aan de oostkant, met trappen, drempels en kleine kamers."},
+   {"k":"text","text":"Binnen ligt een buitenste voorhof, een open plein met vloer en kamers. Ook de poorten aan noord en zuid worden gemeten. Palmbomen versieren ze."},
+   {"k":"text","text":"Alles is regelmatig: de poorten hebben dezelfde maten. Dat geeft een beeld van orde."}]},
+  {"title":"Het binnenste plein","ref":"Ezechiël 40:28-43","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu gaat het verder naar binnen. Ook het binnenste voorhof heeft poorten, en de trappen zijn daar hoger."},
+   {"k":"text","text":"Bij een poort staan tafels voor de offers. Een offer is een gave aan God, onder andere om vergeving te vragen."}]},
+  {"title":"Priesters en het altaar","ref":"Ezechiël 40:44-49","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Er zijn kamers voor de zangers en voor de priesters. De priesters uit de familie van Zadok mogen dicht bij de HEER komen om Hem te dienen."},
+   {"k":"text","text":"Voor het tempelhuis staat het altaar. Tot slot meet de man de voorhal van het huis, met trappen en pilaren."},
+   {"k":"ask","q":"Waarvoor dienen de tafels bij de poort?","options":["Voor de maaltijd van bezoekers","Voor het geld van handelaars","Voor het klaarmaken van offers"],"answer":2,"reply":"De tempel is er voor de dienst aan God. Daar hoort het offer bij."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-ezechiel_40_volgorde","q":"Zet de rondleiding in de goede volgorde","items":["Ezechiël komt op een hoge berg","De man meet de muur en de oostpoort","Ze gaan naar het binnenste voorhof","De man meet de voorhal van het huis"],"exp":"De rondleiding gaat van buiten naar binnen, steeds dichter bij het huis.","passage":{"chapter":40,"from":2,"to":49}},
+ {"t":"read","stage":"Lezen","wise":"Je hoeft de maten niet te onthouden. Kijk wat de man van Ezechiël vraagt en welke richting de rondleiding op gaat.","passages":[{"chapter":40,"from":1,"to":6},{"chapter":40,"from":44,"to":49}]},
+ {"t":"mc","stage":"Begrip","id":"boek-ezechiel_40_meten","kind":"Meerkeuze","q":"Wat doet de man die Ezechiël rondleidt vooral?","options":["Hij meet het gebouw op","Hij breekt oude muren af","Hij verzamelt soldaten"],"answer":0,"exp":"Met zijn koord en meetlat meet hij muur, poorten en pleinen.","passage":{"chapter":40,"from":3,"to":5}},
+ {"t":"mc","stage":"Begrip","id":"boek-ezechiel_40_denk","kind":"Denkvraag","q":"Waarom is dit visioen hoopvol voor de ballingen?","options":["Het belooft dat ze nooit meer hoeven te offeren","Het zegt dat Babel de tempel voor hen zal bouwen","Het laat weer een huis voor God zien, na de verwoesting"],"answer":2,"exp":"Wat verloren leek, komt in beeld terug: een plaats waar God gediend wordt.","passage":{"chapter":40,"from":2,"to":4}},
+ {"t":"mc","stage":"Begrip","id":"boek-ezechiel_40_zadok","kind":"Waar of onwaar","q":"De priesters uit de familie van Zadok mogen dicht bij de HEER komen.","options":["Waar","Onwaar"],"answer":0,"exp":"Zij worden genoemd als de priesters die naderen om Hem te dienen.","passage":{"chapter":40,"from":46,"to":46}},
+ {"t":"match","stage":"Begrip","id":"boek-ezechiel_40_koppel","pairs":[["De meetlat","de man meet alles op"],["De tafels","offers klaarmaken"],["Palmbomen","versiering bij de poorten"]],"exp":"Drie dingen die Ezechiël tijdens de rondleiding tegenkomt.","passage":{"chapter":40,"from":3,"to":43}},
+ {"t":"info","stage":"Verdieping","title":"Weg en weer terug","body":"In hoofdstuk 10 en 11 ziet Ezechiël hoe de heerlijkheid van God de tempel en de stad verlaat. In hoofdstuk 43 komt die terug. Het opmeten in hoofdstuk 40 bereidt dat voor.","passages":[{"book":"Ezechiël","chapter":43,"from":4,"to":5}]},
+ {"t":"info","stage":"Verdieping","title":"Nog een meetlat","body":"In Openbaring 21 wordt Johannes naar een hoge berg gebracht en wordt de nieuwe stad gemeten. De gelijkenis met Ezechiël valt veel lezers op.","passages":[{"book":"Openbaring","chapter":21,"from":10,"to":10},{"book":"Openbaring","chapter":21,"from":15,"to":15}]},
+ {"t":"reflect","stage":"Verdieping","q":"Welke plek helpt jou om stil te worden of aan God te denken? Wat maakt die plek bijzonder?"}
+]}

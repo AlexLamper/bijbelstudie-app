@@ -1,0 +1,304 @@
+{
+ "title": "De heerlijkheid komt terug",
+ "chapter": 43,
+ "book": "Ezechiël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het moment waar het om draait",
+   "body": "Eerder zag Ezechiël hoe Gods heerlijkheid de tempel en de stad verliet. Nu staat hij in een visioen bij de nieuwe tempel, aan de oostkant.",
+   "facts": [
+    {
+     "icon": "star",
+     "label": "Heerlijkheid",
+     "value": "Gods zichtbare glans, teken dat Hij er is"
+    },
+    {
+     "icon": "road",
+     "label": "Oostpoort",
+     "value": "De kant waarheen de heerlijkheid vertrok"
+    },
+    {
+     "icon": "water",
+     "label": "Kebar",
+     "value": "De rivier in Babel waar Ezechiël God zag"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-ezechiel_43_context",
+   "kind": "Meerkeuze",
+   "q": "Wat zag Ezechiël eerder gebeuren met Gods heerlijkheid?",
+   "options": [
+    "Zij verliet de tempel en de stad",
+    "Zij bleef altijd in de tempel",
+    "Zij verhuisde naar het paleis"
+   ],
+   "answer": 0,
+   "exp": "Dat staat in hoofdstuk 10 en 11. Nu volgt de terugkeer.",
+   "passage": {
+    "chapter": 43,
+    "from": 2,
+    "to": 4
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Ezechiël 43",
+   "scenes": [
+    {
+     "title": "Uit het oosten",
+     "ref": "Ezechiël 43:1-5",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De man brengt Ezechiël naar de oostpoort. Dan komt de heerlijkheid van de God van Israël uit het oosten."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 43,
+        "from": 2,
+        "to": 2
+       }
+      },
+      {
+       "k": "text",
+       "text": "Het doet Ezechiël denken aan wat hij bij de rivier Kebar zag. Hij valt neer met zijn gezicht op de grond."
+      },
+      {
+       "k": "text",
+       "text": "De heerlijkheid gaat door de poort het huis binnen. De Geest brengt Ezechiël naar het binnenste plein: het huis is vol van Gods glans."
+      },
+      {
+       "k": "ask",
+       "q": "Wat ziet Ezechiël op het binnenste plein?",
+       "options": [
+        "Dat de tempel nog leeg is",
+        "Dat de heerlijkheid van de HEER het huis vult",
+        "Dat de man de tempel afbreekt"
+       ],
+       "answer": 1,
+       "reply": "Wat eerder wegging, is terug."
+      }
+     ]
+    },
+    {
+     "title": "Hier wil Ik wonen",
+     "ref": "Ezechiël 43:6-9",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Vanuit het huis spreekt God. Dit is de plaats van zijn troon. Hier wil Hij voor altijd bij de Israëlieten wonen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 43,
+        "from": 7,
+        "to": 7
+       }
+      },
+      {
+       "k": "text",
+       "text": "God noemt ook wat fout ging. Het volk en zijn koningen maakten zijn heilige naam onrein, vlak naast zijn huis. Dat moet voorbij zijn."
+      }
+     ]
+    },
+    {
+     "title": "Laat het hun zien",
+     "ref": "Ezechiël 43:10-12",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ezechiël moet het volk over dit huis vertellen. Dan zullen ze zich schamen voor het kwaad dat ze deden."
+      },
+      {
+       "k": "text",
+       "text": "Als ze zich schamen, moet hij hun alles bekendmaken: de vorm, de in- en uitgangen en de regels. Hij schrijft het op, zodat ze het doen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat hoopt God dat het volk voelt als het dit huis ziet?",
+       "options": [
+        "Schaamte over wat het deed",
+        "Trots op zijn eigen bouwkunst",
+        "Jaloezie op de volken rondom"
+       ],
+       "answer": 0,
+       "reply": "De schaamte is geen eindpunt: daarna mag het volk de hele opzet leren kennen."
+      }
+     ]
+    },
+    {
+     "title": "Een altaar wordt klaargemaakt",
+     "ref": "Ezechiël 43:13-27",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan volgen de maten van het altaar, de plek voor offers. Het moet eerst gereinigd worden, zeven dagen lang."
+      },
+      {
+       "k": "text",
+       "text": "Priesters uit de familie van Zadok doen dat. Vanaf de achtste dag kunnen de gewone offers beginnen. God zegt dat Hij het volk dan welgezind zal zijn."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 43,
+        "from": 27,
+        "to": 27
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-ezechiel_43_volgorde",
+   "q": "Zet het verloop in de goede volgorde.",
+   "items": [
+    "De heerlijkheid komt uit het oosten",
+    "Zij vult het huis",
+    "God zegt dat Hij hier wil wonen",
+    "Het altaar wordt gereinigd"
+   ],
+   "exp": "Eerst komt God, dan spreekt Hij, daarna volgen de regels voor het altaar.",
+   "passage": {
+    "chapter": 43,
+    "from": 1,
+    "to": 27
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vergelijk wat Ezechiël ziet en hoort. Welke woorden gebruikt hij om het licht en het geluid te beschrijven?",
+   "passages": [
+    {
+     "chapter": 43,
+     "from": 1,
+     "to": 9
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_43_oost",
+   "kind": "Meerkeuze",
+   "q": "Waarom is het bijzonder dat de heerlijkheid door de oostpoort komt?",
+   "options": [
+    "Daar woont de koning van Babel",
+    "Langs de oostkant was zij eerder vertrokken",
+    "Daar stonden de huizen van de ballingen"
+   ],
+   "answer": 1,
+   "exp": "De terugweg volgt de kant van het vertrek.",
+   "passage": {
+    "chapter": 43,
+    "from": 1,
+    "to": 4
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_43_altaar",
+   "kind": "Meerkeuze",
+   "q": "Wat moet er met het altaar gebeuren voor de gewone offers beginnen?",
+   "options": [
+    "Het moet naar Babel gebracht worden",
+    "Het moet met goud bedekt worden",
+    "Het moet eerst gereinigd worden"
+   ],
+   "answer": 2,
+   "exp": "Zeven dagen lang wordt het altaar gereinigd en verzoend.",
+   "passage": {
+    "chapter": 43,
+    "from": 26,
+    "to": 27
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_43_woon",
+   "kind": "Meerkeuze",
+   "q": "Wat zegt God vanuit het huis?",
+   "options": [
+    "Dat Hij hier voor altijd bij zijn volk wil wonen",
+    "Dat het volk naar Babel terug moet",
+    "Dat de tempel weer moet verdwijnen"
+   ],
+   "answer": 0,
+   "exp": "Hij noemt het de plaats van zijn troon, waar Hij bij de Israëlieten wil wonen.",
+   "passage": {
+    "chapter": 43,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_43_koppel",
+   "pairs": [
+    [
+     "Oostpoort",
+     "Gods glans komt binnen"
+    ],
+    [
+     "Het huis",
+     "Plaats van Gods troon"
+    ],
+    [
+     "Zeven dagen",
+     "Het altaar reinigen"
+    ]
+   ],
+   "exp": "Zo keert God terug en wordt de dienst opnieuw ingericht.",
+   "passage": {
+    "chapter": 43,
+    "from": 1,
+    "to": 26
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "De weg terug",
+   "body": "In hoofdstuk 11 rijst de heerlijkheid op uit de stad en staat op de berg aan de oostkant. Nu komt zij terug. Over de offers lezen christenen verschillend: letterlijk voor later, of als beeld van een herstelde omgang met God.",
+   "passages": [
+    {
+     "chapter": 11,
+     "from": 22,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "God wil bij zijn volk wonen, ook na alles wat misging. Wat doet die gedachte met jou?"
+  }
+ ]
+}

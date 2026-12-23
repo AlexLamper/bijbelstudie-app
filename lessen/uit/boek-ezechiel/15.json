@@ -63,7 +63,7 @@
       },
       {
        "k": "text",
-       "text": "Je kunt er geen meubel of werkstuk van maken. Zelfs een pin om iets aan op te hangen lukt niet. Het hout is te zwak en te krom."
+       "text": "Je maakt er geen werkstuk van. Zelfs een pin om iets aan op te hangen haal je er niet uit."
       },
       {
        "k": "ask",
@@ -112,7 +112,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "God zegt: zoals Ik wijnhout aan het vuur geef, zo geef Ik de inwoners van Jeruzalem over."
+       "text": "God zegt: zoals Ik wijnhout aan het vuur geef, zo geef Ik de inwoners van Jeruzalem over. Zij zijn dus niet vanzelf veilig omdat zij zijn volk zijn."
       },
       {
        "k": "text",
@@ -172,14 +172,14 @@
    "stage": "Begrip",
    "id": "boek-ezechiel_15_beeld",
    "kind": "Denkvraag",
-   "q": "Wat zegt dit beeld tegen mensen die denken dat zij bijzonder zijn?",
+   "q": "Wat maakt dit beeld duidelijk over de inwoners van Jeruzalem?",
    "options": [
     "Dat zij vanzelf beter zijn dan andere volken",
     "Dat hun stad nooit kan vallen",
-    "Dat zij zonder vrucht niets hebben om zich op te beroemen"
+    "Dat zij niet vanzelf veilig zijn omdat zij Gods volk zijn"
    ],
    "answer": 2,
-   "exp": "Het hout zelf is niet beter dan ander hout. De waarde van een wijnstok ligt in de vrucht.",
+   "exp": "Zoals wijnhout niet beter is dan ander hout, zo beschermt hun naam hen niet. God past het vuur op hen toe.",
    "passage": {
     "chapter": 15,
     "from": 2,

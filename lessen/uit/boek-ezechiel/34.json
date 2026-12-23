@@ -1,0 +1,36 @@
+{"title":"Slechte herders en een goede","chapter":34,"book":"Ezechiël","steps":[
+ {"t":"info","stage":"Context","title":"Herders als beeld voor leiders","body":"Jeruzalem is gevallen. Nu spreekt God over de leiders van Israël. Hij noemt ze herders, en het volk is de kudde.","facts":[
+  {"icon":"people","label":"Herders","value":"Hier: de leiders die voor het volk moeten zorgen"},
+  {"icon":"heart","label":"Schapen","value":"Het volk, door God steeds 'mijn schapen' genoemd"},
+  {"icon":"scroll","label":"Waar","value":"Ezechiël is in Babel, bij de ballingen (weggevoerde mensen)"}]},
+ {"t":"mc","stage":"Context","id":"boek-ezechiel_34_context","kind":"Meerkeuze","q":"Wie worden in dit hoofdstuk met de herders bedoeld?","options":["De mensen die in het veld op vee passen","De leiders van Israël","De soldaten uit Babel"],"answer":1,"exp":"Herder is hier een beeld voor wie het volk leidt. De schapen zijn de mensen van Israël.","passage":{"chapter":34,"from":2,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Ezechiël 34","scenes":[
+  {"title":"Herders voor zichzelf","ref":"Ezechiël 34:1-6","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God laat Ezechiël spreken tegen de herders van Israël. Ze zorgen voor zichzelf: ze eten van de dieren en gebruiken de wol, maar de schapen weiden ze niet."},
+   {"k":"text","text":"Zwakke en zieke dieren helpen ze niet. Wat verdwaalt, zoeken ze niet. Ze zijn streng en hard."},
+   {"k":"ask","q":"Wat verwijt God de herders?","options":["Ze denken aan zichzelf en niet aan de kudde","Ze hebben te weinig verstand van vee","Ze laten de kudde te dicht bij de stad lopen"],"answer":0,"reply":"Hun taak is zorgen. Zij gebruiken de kudde juist voor hun eigen voordeel."},
+   {"k":"text","text":"Zo raakt de kudde verstrooid. De schapen dwalen over bergen en heuvels en niemand vraagt naar ze."}]},
+  {"title":"God grijpt in","ref":"Ezechiël 34:7-10","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God zegt dat Hij tegen de herders is. Hij eist zijn schapen van hen terug."},
+   {"k":"text","text":"Ze mogen niet langer herder zijn. God haalt de schapen als het ware uit hun mond weg."}]},
+  {"title":"God zoekt zelf","ref":"Ezechiël 34:11-16","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan zegt God: Ik ga zelf mijn schapen zoeken. Hij haalt ze terug uit de landen waar ze zijn en brengt ze in hun eigen land."},
+   {"k":"verse","passage":{"chapter":34,"from":16,"to":16}},
+   {"k":"text","text":"Wat de herders lieten liggen, doet God wel: zoeken, terugbrengen, verbinden en sterk maken."}]},
+  {"title":"Ook binnen de kudde","ref":"Ezechiël 34:17-22","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Er is ook onrecht onder de schapen zelf. Sterke dieren eten de goede wei op en vertrappen de rest. Het water maken ze troebel."},
+   {"k":"text","text":"Ze duwen en stoten de zwakke dieren weg. God zegt dat Hij hierover zal rechtspreken en de zwakken zal redden."},
+   {"k":"ask","q":"Waarover spreekt God recht binnen de kudde?","options":["Over schapen die bij een andere herder horen","Over sterke dieren die de zwakke wegduwen","Over dieren die te weinig wol geven"],"answer":1,"reply":"Niet alleen de leiders doen kwaad. Ook wie sterk is, kan een ander wegdrukken."}]},
+  {"title":"Een herder en vrede","ref":"Ezechiël 34:23-31","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God belooft een herder over hen te zetten: zijn knecht David. Koning David leefde al eeuwen eerder. Hier gaat het om een komende vorst uit zijn lijn."},
+   {"k":"text","text":"God sluit een verbond van vrede, een vaste afspraak. Er komt regen op tijd, bomen dragen vrucht en de mensen wonen veilig."},
+   {"k":"verse","passage":{"chapter":34,"from":31,"to":31}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-ezechiel_34_volgorde","q":"Zet de lijn van het hoofdstuk in de goede volgorde","items":["De herders zorgen alleen voor zichzelf","God eist zijn schapen terug","God gaat zelf de schapen zoeken","God belooft een herder en vrede"],"exp":"Eerst de aanklacht, dan het ingrijpen, daarna Gods eigen zorg en de belofte voor later.","passage":{"chapter":34,"from":1,"to":31}},
+ {"t":"read","stage":"Lezen","wise":"Vergelijk vers 4 met vers 16. Zet naast elkaar wat de herders nalaten en wat God belooft te doen.","passages":[{"chapter":34,"from":1,"to":6},{"chapter":34,"from":11,"to":16}]},
+ {"t":"mc","stage":"Begrip","id":"boek-ezechiel_34_zoeken","kind":"Waar of onwaar","q":"God zegt dat Hij zelf de verstrooide schapen gaat zoeken.","options":["Waar","Onwaar"],"answer":0,"exp":"Hij laat het niet aan de slechte herders over. Hij zoekt, redt en brengt terug.","passage":{"chapter":34,"from":11,"to":12}},
+ {"t":"mc","stage":"Begrip","id":"boek-ezechiel_34_david","kind":"Meerkeuze","q":"Wat belooft God over zijn knecht David?","options":["Hij keert terug om de oude herders te helpen","Hij bouwt een muur om de weide","Hij zal de herder en vorst van het volk zijn"],"answer":2,"exp":"God blijft hun God, en zijn knecht David wordt vorst in hun midden.","passage":{"chapter":34,"from":23,"to":24}},
+ {"t":"mc","stage":"Begrip","id":"boek-ezechiel_34_denk","kind":"Denkvraag","q":"Wat zegt dit hoofdstuk over leiding geven?","options":["Wie leidt, mag eerst aan zichzelf denken","Wie leidt, moet juist zorgen voor wie zwak is","Wie leidt, moet vooral streng optreden"],"answer":1,"exp":"De herders krijgen verwijten omdat ze de zwakken laten liggen en hard heersen.","passage":{"chapter":34,"from":4,"to":4}},
+ {"t":"match","stage":"Begrip","id":"boek-ezechiel_34_koppel","pairs":[["De slechte herders","zorgen voor zichzelf"],["De sterke dieren","duwen de zwakke weg"],["God","zoekt wat verdwaald is"]],"exp":"Leiders en sterken doen kwaad. God neemt het op voor de schapen die dat treft.","passage":{"chapter":34,"from":16,"to":21}},
+ {"t":"info","stage":"Verdieping","title":"De goede herder","body":"Jezus noemt zichzelf de goede herder en spreekt over een kudde met een herder. Veel christenen horen daarin de belofte van Ezechiël. Joodse lezers verwachten de herder uit Davids lijn nog.","passages":[{"book":"Johannes","chapter":10,"from":11,"to":11},{"book":"Johannes","chapter":10,"from":16,"to":16}]},
+ {"t":"reflect","stage":"Verdieping","q":"Op wie pas jij, thuis, op school of op het werk? Wat zou zoeken en verbinden daar kunnen betekenen?"}
+]}

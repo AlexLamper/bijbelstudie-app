@@ -1,0 +1,367 @@
+{
+ "title": "De stad met een nieuwe naam",
+ "chapter": 48,
+ "book": "Ezechiël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het laatste hoofdstuk",
+   "body": "Ezechiël begon bij ballingen in Babel. Het boek eindigt met een verdeeld land en een stad met een nieuwe naam.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Twaalf stammen",
+     "value": "De families van het volk Israël"
+    },
+    {
+     "icon": "house",
+     "label": "Heiligdom",
+     "value": "Het huis van God, midden in het land"
+    },
+    {
+     "icon": "road",
+     "label": "Poorten",
+     "value": "Twaalf toegangen tot de stad"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Aan het einde van het boek",
+   "body": "Je bent bij het slot van het laatste deel: de nieuwe tempel.",
+   "current": 4,
+   "parts": [
+    {
+     "icon": "star",
+     "title": "Roeping",
+     "range": "1-3",
+     "desc": "Een visioen en een opdracht."
+    },
+    {
+     "icon": "warning",
+     "title": "Oordeel over Jeruzalem",
+     "range": "4-24",
+     "desc": "Tekenen en aanklachten."
+    },
+    {
+     "icon": "people",
+     "title": "Over de volken",
+     "range": "25-32",
+     "desc": "Woorden tegen buurvolken en Egypte."
+    },
+    {
+     "icon": "heart",
+     "title": "Herstel",
+     "range": "33-39",
+     "desc": "Nieuwe hoop voor Israël."
+    },
+    {
+     "icon": "house",
+     "title": "De nieuwe tempel",
+     "range": "40-48",
+     "desc": "Tempel, rivier en verdeeld land."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-ezechiel_48_context",
+   "kind": "Meerkeuze",
+   "q": "Hoe eindigt het boek Ezechiël?",
+   "options": [
+    "Met een verdeeld land en een stad met een nieuwe naam",
+    "Met de verwoesting van Jeruzalem",
+    "Met de dood van Ezechiël in Babel"
+   ],
+   "answer": 0,
+   "exp": "Het slot gaat over herstel: ieder een plek, en God in het midden.",
+   "passage": {
+    "chapter": 48,
+    "from": 29,
+    "to": 35
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Ezechiël 48",
+   "scenes": [
+    {
+     "title": "Stroken van oost naar west",
+     "ref": "Ezechiël 48:1-7",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het land wordt in stroken verdeeld, van de oostkant tot de westkant. In het noorden begint het bij Dan."
+      },
+      {
+       "k": "text",
+       "text": "Na Dan komen Aser, Naftali, Manasse, Efraïm, Ruben en Juda. Elke stam krijgt een deel. Niemand wordt vergeten."
+      }
+     ]
+    },
+    {
+     "title": "Het hart van het land",
+     "ref": "Ezechiël 48:8-22",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Daarna volgt een apart stuk voor de HEER, met het heiligdom in het midden. De priesters van Zadok en de Levieten wonen daar."
+      },
+      {
+       "k": "text",
+       "text": "Dat land mag niet verkocht of geruild worden. Het is heilig."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 48,
+        "from": 14,
+        "to": 14
+       }
+      },
+      {
+       "k": "text",
+       "text": "Er is ook een stad. Mensen uit alle stammen werken er. De vorst krijgt land aan beide kanten."
+      },
+      {
+       "k": "ask",
+       "q": "Wat ligt er in het midden van het apart gezette land?",
+       "options": [
+        "Het heiligdom van de HEER",
+        "Het paleis van de vorst",
+        "De grootste markt van het land"
+       ],
+       "answer": 0,
+       "reply": "Het hele land is om Gods huis heen geordend."
+      }
+     ]
+    },
+    {
+     "title": "De andere stammen",
+     "ref": "Ezechiël 48:23-29",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ten zuiden daarvan komen Benjamin, Simeon, Issaschar, Zebulon en Gad. Ook zij krijgen elk een strook."
+      },
+      {
+       "k": "text",
+       "text": "Zo krijgen alle twaalf hun plek."
+      }
+     ]
+    },
+    {
+     "title": "Twaalf poorten",
+     "ref": "Ezechiël 48:30-34",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De stad is vierkant, met drie poorten aan elke kant. Elke poort draagt de naam van een stam."
+      },
+      {
+       "k": "text",
+       "text": "Ook Levi en Jozef hebben een poort. Van welke kant je ook komt, er is een naam van het volk."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 48,
+        "from": 31,
+        "to": 31
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waarnaar zijn de poorten genoemd?",
+       "options": [
+        "Naar de stammen van Israël",
+        "Naar de koningen van Juda",
+        "Naar de maanden van het jaar"
+       ],
+       "answer": 0,
+       "reply": "De stad is van het hele volk samen."
+      }
+     ]
+    },
+    {
+     "title": "Zo heet de stad",
+     "ref": "Ezechiël 48:35",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het allerlaatste vers geeft de stad een naam. Die naam zegt dat de HEER daar is."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 48,
+        "from": 35,
+        "to": 35
+       }
+      },
+      {
+       "k": "text",
+       "text": "Eerder verliet Gods heerlijkheid de stad. Nu is zijn aanwezigheid haar naam."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-ezechiel_48_volgorde",
+   "q": "Zet de onderdelen in de volgorde van het hoofdstuk.",
+   "items": [
+    "Stammen aan de noordkant",
+    "Het apart gezette land",
+    "Stammen aan de zuidkant",
+    "De poorten en de naam van de stad"
+   ],
+   "exp": "Van noord naar zuid door het land, en dan de stad.",
+   "passage": {
+    "chapter": 48,
+    "from": 1,
+    "to": 35
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk welke namen op de poorten staan. Lees dan het laatste vers en denk aan het begin van het boek.",
+   "passages": [
+    {
+     "chapter": 48,
+     "from": 30,
+     "to": 35
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_48_verkoop",
+   "kind": "Meerkeuze",
+   "q": "Wat mag er niet met het heilige land gebeuren?",
+   "options": [
+    "Er mag niet op gewoond worden",
+    "Er mag geen priester komen",
+    "Het mag niet verkocht of geruild worden"
+   ],
+   "answer": 2,
+   "exp": "Het is van de HEER en blijft dat.",
+   "passage": {
+    "chapter": 48,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_48_naam",
+   "kind": "Denkvraag",
+   "q": "Waarom past de naam van de stad bij het hele boek, denk je?",
+   "options": [
+    "Omdat de stad groter is dan Babel",
+    "Omdat God eerst wegging en nu bij zijn volk blijft",
+    "Omdat Ezechiël er zelf koning wordt"
+   ],
+   "answer": 1,
+   "exp": "Het thema van vertrek en terugkeer komt uit bij deze naam.",
+   "passage": {
+    "chapter": 48,
+    "from": 35,
+    "to": 35
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_48_stad",
+   "kind": "Meerkeuze",
+   "q": "Wie werken er in de stad van dit visioen?",
+   "options": [
+    "Alleen mensen uit Juda",
+    "Alleen de zonen van Zadok",
+    "Mensen uit alle stammen van Israël"
+   ],
+   "answer": 2,
+   "exp": "De stad is niet van een enkele stam.",
+   "passage": {
+    "chapter": 48,
+    "from": 19,
+    "to": 19
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_48_koppel",
+   "pairs": [
+    [
+     "Dan",
+     "Strook in het noorden"
+    ],
+    [
+     "Zadok",
+     "Familie van de priesters"
+    ],
+    [
+     "Twaalf poorten",
+     "Namen van de stammen"
+    ]
+   ],
+   "exp": "Land, dienst en stad: ieder krijgt een plaats rond de HEER.",
+   "passage": {
+    "chapter": 48,
+    "from": 1,
+    "to": 31
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Twaalf poorten opnieuw",
+   "body": "Johannes ziet in Openbaring een stad met twaalf poorten, met de namen van de stammen. Daar staat geen tempel: God en het Lam zijn zelf de tempel. Christenen lezen verschillend hoe dat visioen en dat van Ezechiël samenhangen.",
+   "passages": [
+    {
+     "chapter": 21,
+     "from": 12,
+     "to": 13,
+     "book": "Openbaring"
+    },
+    {
+     "chapter": 21,
+     "from": 22,
+     "to": 22,
+     "book": "Openbaring"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "De laatste woorden gaan over Gods aanwezigheid. Welke indruk neem jij mee uit dit boek?"
+  }
+ ]
+}

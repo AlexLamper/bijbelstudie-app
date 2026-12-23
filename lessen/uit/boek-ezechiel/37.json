@@ -1,0 +1,36 @@
+{"title":"Het dal vol beenderen","chapter":37,"book":"Ezechiël","steps":[
+ {"t":"info","stage":"Context","title":"Een volk zonder hoop","body":"De ballingen zijn moedeloos: de stad is gevallen en ze wonen ver van huis. God geeft Ezechiël een visioen (iets wat God hem laat zien) en daarna een opdracht met twee stukken hout.","facts":[
+  {"icon":"scroll","label":"Twee delen","value":"Eerst de beenderen, dan de twee stukken hout"},
+  {"icon":"people","label":"Twee rijken","value":"Israël was vroeger gesplitst in Israël en Juda"},
+  {"icon":"dove","label":"Geest","value":"Het Hebreeuwse woord kan ook adem of wind betekenen"}]},
+ {"t":"mc","stage":"Context","id":"boek-ezechiel_37_context","kind":"Meerkeuze","q":"Hoe was Israël vroeger verdeeld geraakt?","options":["In twee rijken, Israël en Juda","In priesters en soldaten","In een stad en een woestijn"],"answer":0,"exp":"Het volk was in twee koninkrijken uiteengevallen. Daar gaat het tweede deel van dit hoofdstuk over.","passage":{"chapter":37,"from":22,"to":22}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Ezechiël 37","scenes":[
+  {"title":"Dorre beenderen","ref":"Ezechiël 37:1-6","icon":"desert","place":null,"visual":"none","beats":[
+   {"k":"text","text":"In een visioen zet de HEER Ezechiël midden in een dal vol beenderen. Het zijn er heel veel en ze zijn helemaal verdroogd."},
+   {"k":"text","text":"God vraagt of deze beenderen weer kunnen leven. Ezechiël antwoordt niet met ja of nee. Hij zegt dat God het weet."},
+   {"k":"ask","q":"Hoe antwoordt Ezechiël op Gods vraag?","options":["Hij zegt dat het zeker niet kan","Hij laat het antwoord bij God","Hij zegt dat hij het zelf zal regelen"],"answer":1,"reply":"Mensen zien hier geen uitweg. Ezechiël sluit niets uit en kijkt naar God."},
+   {"k":"text","text":"Dan moet Ezechiël tegen de beenderen spreken: God zal er adem in brengen, zodat ze leven."}]},
+  {"title":"Van botten naar mensen","ref":"Ezechiël 37:7-10","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Terwijl Ezechiël spreekt, klinkt er geluid. De botten schuiven naar elkaar toe. Er komen pezen, vlees en huid op. Maar er is nog geen adem."},
+   {"k":"text","text":"Ezechiël moet nu de geest roepen, uit de vier windstreken. Dan komt het leven. Ze gaan staan: een heel groot leger."}]},
+  {"title":"De uitleg","ref":"Ezechiël 37:11-14","icon":"question","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God legt het beeld zelf uit: de beenderen zijn het huis van Israël. De mensen zeggen dat hun hoop weg is en dat ze afgesneden zijn."},
+   {"k":"text","text":"God belooft dat Hij hun graven opent, hun zijn Geest geeft en hen in hun land brengt."},
+   {"k":"ask","q":"Wie stellen de beenderen voor?","options":["De soldaten van Babel","De volken rondom Israël","Het volk Israël zonder hoop"],"answer":2,"reply":"Het volk voelt zich zo goed als dood. God zegt dat Hij het weer leven geeft."}]},
+  {"title":"Twee houten worden een","ref":"Ezechiël 37:15-22","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Ezechiël moet op een stuk hout de naam van Juda schrijven, en op een ander die van Jozef. Jozef staat hier voor het andere rijk."},
+   {"k":"text","text":"Hij houdt ze tegen elkaar, zodat ze in zijn hand een worden. Als mensen vragen wat dat betekent, moet hij het uitleggen."},
+   {"k":"text","text":"God maakt van hen weer een volk met een koning. Ze zullen niet meer in twee rijken verdeeld zijn."}]},
+  {"title":"God woont bij hen","ref":"Ezechiël 37:23-28","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God zal hen reinigen. Zijn knecht David zal koning en herder zijn, en het volk zal leven zoals God vraagt."},
+   {"k":"text","text":"Hij sluit een verbond van vrede dat blijft. Zijn heiligdom, de plek waar Hij woont, komt voorgoed in hun midden."},
+   {"k":"verse","passage":{"chapter":37,"from":27,"to":27}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-ezechiel_37_volgorde","q":"Wat gebeurt er in het dal? Zet het op volgorde","items":["De beenderen liggen dor in het dal","De botten schuiven naar elkaar toe","Er groeit vlees en huid over","De adem komt en ze staan op"],"exp":"Eerst wordt het lichaam hersteld. Pas met de geest komt het leven.","passage":{"chapter":37,"from":1,"to":10}},
+ {"t":"read","stage":"Lezen","wise":"Let op het woord 'geest' in vers 5 tot 14. Waar lijkt het op adem, en waar op Gods eigen Geest?","passages":[{"chapter":37,"from":1,"to":14}]},
+ {"t":"mc","stage":"Begrip","id":"boek-ezechiel_37_leven","kind":"Waar of onwaar","q":"Zodra er vlees en huid op de botten zit, leven de mensen.","options":["Waar","Onwaar"],"answer":1,"exp":"Er is dan nog geen geest in hen. Die komt pas na de tweede opdracht.","passage":{"chapter":37,"from":8,"to":10}},
+ {"t":"mc","stage":"Begrip","id":"boek-ezechiel_37_hout","kind":"Meerkeuze","q":"Wat laten de twee stukken hout zien?","options":["Twee verdeelde rijken worden weer een volk","Er komen twee koningen die samen regeren","De tempel krijgt twee nieuwe deuren"],"answer":0,"exp":"Zoals de houten in de hand een worden, voegt God Juda en Israël samen onder een koning.","passage":{"chapter":37,"from":19,"to":22}},
+ {"t":"mc","stage":"Begrip","id":"boek-ezechiel_37_denk","kind":"Denkvraag","q":"Wat zegt het dal met beenderen tegen mensen die denken dat alles voorbij is?","options":["Dat ze hun verlies het beste kunnen vergeten","Dat God nieuw leven kan geven waar mensen geen uitweg zien","Dat ze zelf sterk genoeg zijn om op te staan"],"answer":1,"exp":"Het volk zegt dat zijn hoop weg is. God antwoordt met de belofte dat Hij leven geeft.","passage":{"chapter":37,"from":11,"to":14}},
+ {"t":"match","stage":"Begrip","id":"boek-ezechiel_37_koppel","pairs":[["De dorre beenderen","het volk zonder hoop"],["De geest","brengt het leven"],["De twee houten","Juda en Israël samen"]],"exp":"De beelden van het hoofdstuk, elk met hun betekenis.","passage":{"chapter":37,"from":10,"to":19}},
+ {"t":"info","stage":"Verdieping","title":"Adem van God","body":"Ook bij de schepping van de mens is er eerst een lichaam en daarna de adem die leven geeft. Het dal van Ezechiël doet daaraan denken. Over de vraag of dit visioen ook op de opstanding van de doden wijst, denken christenen verschillend.","passages":[{"book":"Genesis","chapter":2,"from":7,"to":7}]},
+ {"t":"reflect","stage":"Verdieping","q":"Is er iets waarvan jij denkt: dat komt nooit meer goed? Wat doet de vraag van God in dit dal met je?"}
+]}

@@ -1,0 +1,306 @@
+{
+ "title": "Eerlijke weegschalen",
+ "chapter": 45,
+ "book": "Ezechiël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Van tempel naar land",
+   "body": "Het visioen kijkt nu verder dan de muren. Het land krijgt een indeling, en de leiders krijgen een opdracht.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Vorst",
+     "value": "De leider van het volk in dit visioen"
+    },
+    {
+     "icon": "grain",
+     "label": "Efa en bath",
+     "value": "Oude maten voor graan en voor vocht"
+    },
+    {
+     "icon": "calendar",
+     "label": "Pascha",
+     "value": "Feest dat herinnert aan de uittocht uit Egypte"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-ezechiel_45_context",
+   "kind": "Meerkeuze",
+   "q": "Wat komt in dit hoofdstuk naast de tempel in beeld?",
+   "options": [
+    "Het land, de leiders en de feesten",
+    "Een oorlog tegen Babel",
+    "De reis terug door de woestijn"
+   ],
+   "answer": 0,
+   "exp": "Het gaat om de verdeling van land, eerlijk bestuur en vaste feesten.",
+   "passage": {
+    "chapter": 45,
+    "from": 1,
+    "to": 9
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Ezechiël 45",
+   "scenes": [
+    {
+     "title": "Eerst een deel voor God",
+     "ref": "Ezechiël 45:1-6",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Als het land verdeeld wordt, gaat er eerst een stuk apart voor de HEER. In dat stuk staat het heiligdom."
+      },
+      {
+       "k": "text",
+       "text": "De priesters wonen daar. De Levieten krijgen ook een deel, en er is een stuk voor de stad, voor heel Israël."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 45,
+        "from": 1,
+        "to": 1
+       }
+      }
+     ]
+    },
+    {
+     "title": "Genoeg geweld",
+     "ref": "Ezechiël 45:7-9",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Aan beide kanten krijgt de vorst zijn eigen land. Zo hoeft hij niets van anderen te pakken."
+      },
+      {
+       "k": "text",
+       "text": "God spreekt de vorsten streng toe: stop met geweld en onderdrukking, doe wat recht is, jaag mijn volk niet van zijn grond."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 45,
+        "from": 9,
+        "to": 9
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waarom krijgt de vorst een eigen stuk land?",
+       "options": [
+        "Zodat hij het volk niet meer onderdrukt",
+        "Zodat hij geen offers meer hoeft te geven",
+        "Zodat de priesters kunnen verhuizen"
+       ],
+       "answer": 0,
+       "reply": "Met een vast deel heeft een leider geen reden om land van gewone mensen af te nemen."
+      }
+     ]
+    },
+    {
+     "title": "Eerlijk meten",
+     "ref": "Ezechiël 45:10-12",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan gaat het over de markt. De weegschaal en de maten moeten kloppen. Wie graan of olie koopt, mag niet bedrogen worden."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 45,
+        "from": 10,
+        "to": 10
+       }
+      },
+      {
+       "k": "text",
+       "text": "Ook het geld krijgt een vaste waarde. Zo weet iedereen wat iets echt waard is."
+      },
+      {
+       "k": "ask",
+       "q": "Wat vraagt God bij het kopen en verkopen?",
+       "options": [
+        "Dat alleen priesters handelen",
+        "Dat de weegschaal en de maten eerlijk zijn",
+        "Dat niemand op de markt geld gebruikt"
+       ],
+       "answer": 1,
+       "reply": "Geloof raakt hier heel gewone dingen: wat je weegt en wat je betaalt."
+      }
+     ]
+    },
+    {
+     "title": "Gaven en feesten",
+     "ref": "Ezechiël 45:13-25",
+     "icon": "calendar",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het volk geeft een deel van zijn tarwe, gerst, olie en schapen aan de vorst. Hij zorgt daarmee voor de offers op de feesten en de rustdagen."
+      },
+      {
+       "k": "text",
+       "text": "Aan het begin van het jaar wordt het heiligdom gereinigd. Daarna volgt het Pascha, met zeven dagen brood zonder gist. In de zevende maand is er weer een feest."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-ezechiel_45_volgorde",
+   "q": "In welke volgorde komen deze punten in het hoofdstuk?",
+   "items": [
+    "Land apart voor de HEER",
+    "De vorsten moeten stoppen met onrecht",
+    "Maten en gewichten moeten kloppen",
+    "Regels voor offers en feesten"
+   ],
+   "exp": "Eerst het land, dan recht en eerlijkheid, dan de eredienst.",
+   "passage": {
+    "chapter": 45,
+    "from": 1,
+    "to": 25
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op de toon als God de vorsten aanspreekt. Wat moeten ze weghalen en wat moeten ze doen?",
+   "passages": [
+    {
+     "chapter": 45,
+     "from": 8,
+     "to": 12
+    },
+    {
+     "chapter": 45,
+     "from": 16,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_45_eerst",
+   "kind": "Meerkeuze",
+   "q": "Welk stuk land wordt als eerste genoemd?",
+   "options": [
+    "Het stuk voor de vorst",
+    "Het stuk dat apart is voor de HEER",
+    "Het stuk voor de handel"
+   ],
+   "answer": 1,
+   "exp": "Voor alle anderen komt het deel van de HEER.",
+   "passage": {
+    "chapter": 45,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_45_recht",
+   "kind": "Denkvraag",
+   "q": "Waarom staan eerlijke maten midden in een tekst over de tempel, denk je?",
+   "options": [
+    "Omdat eredienst en eerlijk leven bij elkaar horen",
+    "Omdat de tempel een marktplaats moet worden",
+    "Omdat de vorst van beroep koopman is"
+   ],
+   "answer": 0,
+   "exp": "God kijkt niet alleen naar offers, maar ook naar hoe mensen met elkaar omgaan.",
+   "passage": {
+    "chapter": 45,
+    "from": 9,
+    "to": 12
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_45_vorst",
+   "kind": "Meerkeuze",
+   "q": "Wie zorgt namens het volk voor de offers op de feesten?",
+   "options": [
+    "De koning van Babel",
+    "De oudste van elke stam",
+    "De vorst"
+   ],
+   "answer": 2,
+   "exp": "Het volk draagt bij, en de vorst brengt de offers.",
+   "passage": {
+    "chapter": 45,
+    "from": 16,
+    "to": 17
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_45_koppel",
+   "pairs": [
+    [
+     "Priesters",
+     "Wonen bij het heiligdom"
+    ],
+    [
+     "Vorsten",
+     "Moeten recht doen"
+    ],
+    [
+     "Pascha",
+     "Brood zonder gist"
+    ]
+   ],
+   "exp": "Iedere groep en ieder feest krijgt een eigen plaats.",
+   "passage": {
+    "chapter": 45,
+    "from": 4,
+    "to": 21
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een oude opdracht",
+   "body": "Eerlijke gewichten vroeg God al in de wet van Mozes, met de herinnering dat Hij zijn volk uit Egypte haalde. Ezechiël neemt die opdracht mee naar de nieuwe toekomst.",
+   "passages": [
+    {
+     "chapter": 19,
+     "from": 35,
+     "to": 36,
+     "book": "Leviticus"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Waar komt eerlijkheid voor jou op de proef, bij geld, werk of spullen?"
+  }
+ ]
+}

@@ -1,0 +1,333 @@
+{
+ "title": "Een rivier die steeds dieper wordt",
+ "chapter": 47,
+ "book": "Ezechiël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Water uit het huis van God",
+   "body": "De rondleiding neemt een verrassende wending. Vanuit de tempel begint water te stromen, het droge oosten in.",
+   "facts": [
+    {
+     "icon": "water",
+     "label": "Beek",
+     "value": "Water dat begint bij de drempel van de tempel"
+    },
+    {
+     "icon": "desert",
+     "label": "Vlakte",
+     "value": "Droog, laag land in het oosten"
+    },
+    {
+     "icon": "fish",
+     "label": "Zee",
+     "value": "Zout water waar weinig kan leven"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-ezechiel_47_context",
+   "kind": "Meerkeuze",
+   "q": "Waar begint het water?",
+   "options": [
+    "Onder de drempel van de tempel",
+    "Op een berg in Babel",
+    "In een put op het buitenste plein"
+   ],
+   "answer": 0,
+   "exp": "Het komt van onder de drempel van het huis en stroomt naar het oosten.",
+   "passage": {
+    "chapter": 47,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Ezechiël 47",
+   "scenes": [
+    {
+     "title": "Een straaltje bij de drempel",
+     "ref": "Ezechiël 47:1-2",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ezechiël ziet water onder de drempel van de tempel vandaan komen. Het stroomt naar het oosten."
+      },
+      {
+       "k": "text",
+       "text": "De man neemt hem mee naar buiten, via de noordpoort. Daar komt het water aan de zuidkant tevoorschijn."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 47,
+        "from": 1,
+        "to": 1
+       }
+      }
+     ]
+    },
+    {
+     "title": "Enkels, knieën, zwemmen",
+     "ref": "Ezechiël 47:3-6",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De man meet een stuk af en laat Ezechiël door het water lopen. Het komt tot zijn enkels."
+      },
+      {
+       "k": "text",
+       "text": "Een stuk verder tot zijn knieën, dan tot zijn middel. Ten slotte is het een beek waar hij alleen zwemmend door kan."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 47,
+        "from": 5,
+        "to": 5
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat gebeurt er met het water verder van de tempel?",
+       "options": [
+        "Het droogt langzaam op",
+        "Het wordt steeds dieper",
+        "Het stroomt terug naar de tempel"
+       ],
+       "answer": 1,
+       "reply": "Wat klein begint, wordt een rivier. De man vraagt Ezechiël of hij het goed gezien heeft."
+      }
+     ]
+    },
+    {
+     "title": "Leven waar het komt",
+     "ref": "Ezechiël 47:7-12",
+     "icon": "fish",
+     "place": "Engedi",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Langs de oevers staan heel veel bomen. Het water loopt naar de vlakte en komt in de zee. Het zoute water wordt gezond."
+      },
+      {
+       "k": "text",
+       "text": "Er komt veel vis. Vissers staan te werken vanaf Engedi. Alleen de moerassen blijven zout."
+      },
+      {
+       "k": "text",
+       "text": "De bomen geven elke maand nieuwe vrucht. Hun bladeren genezen. Dat komt omdat het water uit het heiligdom komt."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 47,
+        "from": 12,
+        "to": 12
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waarom zijn de bomen zo bijzonder?",
+       "options": [
+        "Hun water komt uit het heiligdom",
+        "De priesters planten ze elke maand",
+        "Ze groeien op de beste akkers van Babel"
+       ],
+       "answer": 0,
+       "reply": "Het vers noemt zelf de bron: het heiligdom."
+      }
+     ]
+    },
+    {
+     "title": "Land voor allemaal",
+     "ref": "Ezechiël 47:13-23",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan noemt God de grenzen van het land. De twaalf stammen delen het, en Jozef krijgt twee delen."
+      },
+      {
+       "k": "text",
+       "text": "Ook vreemdelingen die bij het volk wonen en daar kinderen kregen, krijgen een erfdeel. Ze tellen als geboren Israëlieten."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 47,
+        "from": 22,
+        "to": 22
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Gedachtegang",
+   "title": "Water naar de zoute zee",
+   "focus": [
+    "Engedi",
+    "Zoutzee"
+   ],
+   "notes": {
+    "Engedi": "Hier staan in het visioen vissers",
+    "Zoutzee": "Veel uitleggers denken dat dit de zee is"
+   },
+   "tasks": [
+    {
+     "q": "Tik op de plaats waar Ezechiël vissers noemt.",
+     "place": "Engedi",
+     "exp": "Engedi ligt aan de oever van de Zoutzee, ook wel de Dode Zee."
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-ezechiel_47_volgorde",
+   "q": "Hoe diep wordt het water? Zet in volgorde.",
+   "items": [
+    "Tot de enkels",
+    "Tot de knieën",
+    "Tot het middel",
+    "Te diep om te lopen"
+   ],
+   "exp": "De man meet vier keer, en het water stijgt steeds.",
+   "passage": {
+    "chapter": 47,
+    "from": 3,
+    "to": 5
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees langzaam en stel je het landschap voor. Zoek alles wat door het water gaat leven.",
+   "passages": [
+    {
+     "chapter": 47,
+     "from": 1,
+     "to": 12
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_47_moeras",
+   "kind": "Meerkeuze",
+   "q": "Wat gebeurt er met de moerassen?",
+   "options": [
+    "Ze worden vruchtbare akkers",
+    "Ze blijven zout",
+    "Ze verdwijnen in de rivier"
+   ],
+   "answer": 1,
+   "exp": "Niet alles verandert: de moerassen blijven zout.",
+   "passage": {
+    "chapter": 47,
+    "from": 11,
+    "to": 11
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_47_vreemd",
+   "kind": "Meerkeuze",
+   "q": "Wat krijgen vreemdelingen die bij Israël wonen en kinderen kregen?",
+   "options": [
+    "Een erfdeel, net als geboren Israëlieten",
+    "Alleen een tijdelijk verblijf in de stad",
+    "Een taak als wachter bij de poort"
+   ],
+   "answer": 0,
+   "exp": "Zij delen mee in het land, in de stam waar zij wonen.",
+   "passage": {
+    "chapter": 47,
+    "from": 22,
+    "to": 23
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_47_gezond",
+   "kind": "Meerkeuze",
+   "q": "Wat doet het water met de zee?",
+   "options": [
+    "Het maakt de zee nog zouter",
+    "Het maakt het zoute water gezond, vol leven",
+    "Het laat de zee helemaal opdrogen"
+   ],
+   "answer": 1,
+   "exp": "Waar de beek komt, komt leven en veel vis.",
+   "passage": {
+    "chapter": 47,
+    "from": 8,
+    "to": 9
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_47_koppel",
+   "pairs": [
+    [
+     "Bladeren",
+     "Geven genezing"
+    ],
+    [
+     "Zoute zee",
+     "Wordt gezond"
+    ],
+    [
+     "Jozef",
+     "Krijgt twee delen"
+    ]
+   ],
+   "exp": "Het visioen laat herstel zien voor water, land en mensen.",
+   "passage": {
+    "chapter": 47,
+    "from": 8,
+    "to": 13
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "De rivier in Openbaring",
+   "body": "Johannes ziet ook een rivier met levend water, die uit de troon van God en het Lam komt, met een boom die genezing geeft. Christenen lezen Ezechiëls rivier verschillend: als echt water in de toekomst, of als beeld van Gods leven voor de wereld.",
+   "passages": [
+    {
+     "chapter": 22,
+     "from": 1,
+     "to": 2,
+     "book": "Openbaring"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Het water begint klein en wordt een rivier. Waar zou jij op zo'n groei hopen?"
+  }
+ ]
+}

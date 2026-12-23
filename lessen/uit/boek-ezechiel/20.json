@@ -1,0 +1,31 @@
+{"title":"Om de eer van zijn naam","chapter":20,"book":"Ezechiël","steps":[
+{"t":"info","stage":"Context","title":"Oudsten met een vraag","body":"Een paar oudsten, leiders van het volk, komen bij Ezechiël zitten. Ze willen de HEER iets vragen. God antwoordt met een terugblik op hun geschiedenis.","facts":[{"icon":"people","label":"Bezoekers","value":"Oudsten van Israël, in ballingschap"},{"icon":"calendar","label":"Moment","value":"Het zevende jaar van de ballingschap"},{"icon":"road","label":"Terugblik","value":"Van Egypte, door de woestijn, tot in het land"}]},
+{"t":"mc","stage":"Context","id":"boek-ezechiel_20_context","kind":"Meerkeuze","q":"Waarvoor komen de oudsten bij Ezechiël?","options":["Om hem weg te sturen","Om de HEER iets te vragen","Om hem eten te brengen"],"answer":1,"exp":"De oudsten komen de HEER raadplegen en gaan voor de profeet zitten (20:1).","passage":{"chapter":20,"from":1,"to":1}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Ezechiël 20","scenes":[
+{"title":"Geen antwoord op hun vraag","ref":"Ezechiël 20:1-9","icon":"people","place":"Egypte","visual":"map","mapPlaces":[],"beats":[
+{"k":"text","text":"God zegt dat Hij zich door hen niet laat raadplegen. Ezechiël moet eerst vertellen wat hun voorouders gedaan hebben."},
+{"k":"text","text":"In Egypte koos God Israël en beloofde Hij hen naar een goed land te brengen. Hij vroeg hun de afgoden van Egypte weg te doen."},
+{"k":"text","text":"Zij luisterden niet. Toch bracht God hen uit Egypte. Hij deed het om zijn naam, zodat de volken die niet zouden minachten."},
+{"k":"ask","q":"Waarom bevrijdde God hen toch?","options":["Omdat zij alle afgoden hadden weggedaan","Omdat de farao erom vroeg","Om zijn eigen naam, voor de ogen van de volken"],"answer":2,"reply":"Niet hun gedrag geeft de doorslag. God denkt aan wat de volken over Hem zullen zeggen."}]},
+{"title":"Twee keer in de woestijn","ref":"Ezechiël 20:10-26","icon":"desert","place":null,"visual":"none","beats":[
+{"k":"text","text":"In de woestijn geeft God zijn regels, waardoor een mens kan leven. Ook geeft Hij de sabbat, de rustdag, als teken tussen Hem en hen."},
+{"k":"text","text":"Het volk verwerpt de regels. God spaart hen toch, maar die eerste groep komt het beloofde land niet in."},
+{"k":"text","text":"Hun kinderen krijgen dezelfde oproep: doe niet zoals je vaders. Maar ook zij zijn opstandig. Weer houdt God zijn hand tegen om zijn naam."}]},
+{"title":"Ook in het land","ref":"Ezechiël 20:27-32","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"In het beloofde land gaat het door. Op hoge heuvels en onder dichte bomen brengen ze offers aan afgoden."},
+{"k":"text","text":"Ook de mensen van nu doen mee. Ze willen zijn zoals de andere volken en beelden van hout en steen dienen. God zegt dat dit niet zal gebeuren."},
+{"k":"ask","q":"Wat willen de mensen volgens God?","options":["Zijn zoals de andere volken","Terug naar de woestijn","Een nieuwe sabbat"],"answer":0,"reply":"Ze willen opgaan in de volken om hen heen. God laat hen niet los."}]},
+{"title":"God blijft hun koning","ref":"Ezechiël 20:33-44","icon":"mountain","place":null,"visual":"none","beats":[
+{"k":"text","text":"God zegt dat Hij over hen zal regeren. Hij haalt hen uit de landen en brengt hen in een woestijn, om daar recht te spreken."},
+{"k":"text","text":"Als een herder laat Hij hen onder zijn staf doorgaan. De opstandigen haalt Hij ertussenuit."},
+{"k":"text","text":"Daarna dient heel Israël Hem op zijn heilige berg. Dan denken ze met schaamte aan hun daden en weten ze dat Hij de HEER is."},
+{"k":"verse","passage":{"chapter":20,"from":44,"to":44}}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-ezechiel_20_volgorde","q":"Zet de terugblik in de goede volgorde","items":["God kiest Israël in Egypte","God geeft regels in de woestijn","Het volk offert op de heuvels","God belooft het volk terug te brengen"],"exp":"Het hoofdstuk loopt van Egypte (20:5) naar de woestijn (20:10), het land (20:28) en de toekomst (20:41).","passage":{"chapter":20,"from":1,"to":44}},
+{"t":"read","stage":"Lezen","wise":"Er komt een nieuwe tocht door de woestijn. Kijk wat God daar doet en waar de reis eindigt.","passages":[{"chapter":20,"from":33,"to":44}]},
+{"t":"mc","stage":"Begrip","id":"boek-ezechiel_20_naam","kind":"Meerkeuze","q":"Welke reden komt steeds terug als God zijn volk spaart?","options":["Het volk is beter dan de andere volken","Hij doet het om zijn naam","De oudsten brengen grote offers"],"answer":1,"exp":"Bij Egypte, bij de woestijn en aan het slot klinkt dat God handelt om zijn naam (20:9, 14, 22, 44).","passage":{"chapter":20,"from":44,"to":44}},
+{"t":"mc","stage":"Begrip","id":"boek-ezechiel_20_waar","kind":"Waar of onwaar","q":"De kinderen in de woestijn leren van hun vaders en blijven God gehoorzaam.","options":["Waar","Onwaar"],"answer":1,"exp":"Ook de kinderen zijn opstandig en houden zich niet aan Gods regels (20:21).","passage":{"chapter":20,"from":21,"to":21}},
+{"t":"match","stage":"Begrip","id":"boek-ezechiel_20_koppel","pairs":[["Egypte","God kiest Israël"],["Woestijn","God geeft de sabbat"],["Hoge heuvels","offers aan afgoden"]],"exp":"Elke plek hoort bij een deel van de terugblik.","passage":{"chapter":20,"from":5,"to":28}},
+{"t":"mc","stage":"Begrip","id":"boek-ezechiel_20_denk","kind":"Denkvraag","q":"Waarom vertelt God deze lange geschiedenis aan de oudsten?","options":["Om te laten zien dat zij op hun voorouders lijken","Om te laten zien dat vroeger alles beter was","Om hen te leren hoe ze een leger opbouwen"],"answer":0,"exp":"Dezelfde ontrouw keert steeds terug, tot bij de mensen van nu (20:30-31).","passage":{"chapter":20,"from":30,"to":31}},
+{"t":"info","stage":"Verdieping","title":"Een moeilijk vers","body":"Vers 25 zegt dat God hun regels gaf die niet goed waren. Uitleggers lezen dit verschillend. Veel van hen denken dat God het volk overgaf aan zijn eigen verkeerde keuzes. Anderen lezen het anders.","passages":[{"book":"Ezechiël","chapter":20,"from":24,"to":26}]},
+{"t":"reflect","stage":"Verdieping","q":"Het volk wilde graag zijn zoals iedereen. Waar merk jij die wens bij mensen, of bij jezelf?"}
+]}

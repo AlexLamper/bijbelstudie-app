@@ -1,0 +1,304 @@
+{
+ "title": "Door de ene poort in, de andere uit",
+ "chapter": 46,
+ "book": "Ezechiël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een dag in de nieuwe tempel",
+   "body": "Na de regels over land en feesten volgt nu hoe het volk samen aanbidt: wanneer, waar en hoe.",
+   "facts": [
+    {
+     "icon": "calendar",
+     "label": "Sabbat",
+     "value": "De wekelijkse rustdag"
+    },
+    {
+     "icon": "calendar",
+     "label": "Nieuwe maan",
+     "value": "Het begin van een maand, met een kleine feestdag"
+    },
+    {
+     "icon": "road",
+     "label": "Poorten",
+     "value": "Toegangen naar de pleinen van de tempel"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-ezechiel_46_context",
+   "kind": "Meerkeuze",
+   "q": "Waar gaat dit hoofdstuk over?",
+   "options": [
+    "Over hoe vorst en volk aanbidden",
+    "Over de bouw van een nieuw paleis",
+    "Over een reis van Ezechiël naar Egypte"
+   ],
+   "answer": 0,
+   "exp": "Het beschrijft de dagen en de gewoonten van de aanbidding.",
+   "passage": {
+    "chapter": 46,
+    "from": 1,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Ezechiël 46",
+   "scenes": [
+    {
+     "title": "Een poort die opengaat",
+     "ref": "Ezechiël 46:1-3",
+     "icon": "calendar",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De oostpoort van het binnenste plein is zes werkdagen dicht. Op de sabbat en bij nieuwe maan gaat ze open."
+      },
+      {
+       "k": "text",
+       "text": "De vorst staat bij de paal van de poort en buigt op de drempel. De priesters brengen zijn offers."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 46,
+        "from": 3,
+        "to": 3
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wanneer gaat deze poort open?",
+       "options": [
+        "Elke morgen en elke avond",
+        "Op de sabbat en bij nieuwe maan",
+        "Alleen als de vorst jarig is"
+       ],
+       "answer": 1,
+       "reply": "De rustdag en de nieuwe maand zijn bijzondere momenten voor aanbidding."
+      }
+     ]
+    },
+    {
+     "title": "Niet terug langs dezelfde weg",
+     "ref": "Ezechiël 46:8-10",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Op de grote feesten komt het volk. Wie door de noordpoort binnenkomt, gaat door de zuidpoort weg, en andersom."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 46,
+        "from": 9,
+        "to": 9
+       }
+      },
+      {
+       "k": "text",
+       "text": "De vorst loopt gewoon tussen hen in. Als zij binnengaan, gaat hij mee. Als zij weggaan, gaat hij ook."
+      },
+      {
+       "k": "ask",
+       "q": "Waar loopt de vorst op de feesten?",
+       "options": [
+        "Midden tussen het volk",
+        "Alleen, door een geheime deur",
+        "Op een troon boven het plein"
+       ],
+       "answer": 0,
+       "reply": "De leider staat niet los van de anderen: hij komt en gaat met hen."
+      }
+     ]
+    },
+    {
+     "title": "Elke morgen",
+     "ref": "Ezechiël 46:13-15",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ook zonder feest gaat de dienst door. Iedere ochtend is er een lam als offer, met meel en olie."
+      },
+      {
+       "k": "text",
+       "text": "Dat blijft altijd zo. Elke nieuwe dag begint met een gave aan de HEER."
+      }
+     ]
+    },
+    {
+     "title": "Ieder zijn eigen grond",
+     "ref": "Ezechiël 46:16-18",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Geeft de vorst land aan zijn zonen, dan blijft het van hen. Geeft hij het aan een dienaar, dan komt het later terug, in het jaar van vrijlating."
+      },
+      {
+       "k": "text",
+       "text": "De vorst mag niets afpakken van wat van het volk is. Niemand hoort van zijn grond verjaagd te worden."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 46,
+        "from": 18,
+        "to": 18
+       }
+      }
+     ]
+    },
+    {
+     "title": "Keukens in de hoeken",
+     "ref": "Ezechiël 46:19-24",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Tot slot ziet Ezechiël kookplaatsen. De priesters koken in hun eigen ruimte."
+      },
+      {
+       "k": "text",
+       "text": "In de vier hoeken van het buitenste plein staan keukens voor de offers van het volk."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Volg met je vinger wie waar binnenkomt en weer weggaat. Kijk ook wat de vorst niet mag.",
+   "passages": [
+    {
+     "chapter": 46,
+     "from": 8,
+     "to": 10
+    },
+    {
+     "chapter": 46,
+     "from": 16,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_46_poort",
+   "kind": "Meerkeuze",
+   "q": "Wat geldt voor iemand die door de noordpoort binnenkomt?",
+   "options": [
+    "Hij gaat door de zuidpoort weer weg",
+    "Hij moet tot de avond blijven",
+    "Hij verlaat het plein door dezelfde poort"
+   ],
+   "answer": 0,
+   "exp": "Niemand keert om; iedereen loopt recht door.",
+   "passage": {
+    "chapter": 46,
+    "from": 9,
+    "to": 9
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_46_lam",
+   "kind": "Waar of onwaar",
+   "q": "Het dagelijkse offer wordt alleen op feestdagen gebracht.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Het wordt elke morgen gebracht.",
+   "passage": {
+    "chapter": 46,
+    "from": 13,
+    "to": 15
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_46_grond",
+   "kind": "Meerkeuze",
+   "q": "Waarom mag de vorst geen land van het volk nemen?",
+   "options": [
+    "Omdat het land niet vruchtbaar is",
+    "Omdat mensen anders van hun eigen bezit verdreven worden",
+    "Omdat de priesters al het land bezitten"
+   ],
+   "answer": 1,
+   "exp": "Het vers noemt als doel dat het volk niet verstrooid raakt.",
+   "passage": {
+    "chapter": 46,
+    "from": 18,
+    "to": 18
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_46_koppel",
+   "pairs": [
+    [
+     "Sabbat",
+     "Oostpoort gaat open"
+    ],
+    [
+     "Elke morgen",
+     "Een lam als offer"
+    ],
+    [
+     "Hoeken van het plein",
+     "Keukens"
+    ]
+   ],
+   "exp": "Tijd en plaats van de dienst zijn vast geregeld.",
+   "passage": {
+    "chapter": 46,
+    "from": 1,
+    "to": 23
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Het jaar van vrijlating",
+   "body": "De wet van Mozes kende een jubeljaar: eens in de vijftig jaar kreeg ieder zijn familiegrond terug. Veel uitleggers denken dat Ezechiël daarop doelt. Zo kan niemand voorgoed alles kwijtraken.",
+   "passages": [
+    {
+     "chapter": 25,
+     "from": 10,
+     "to": 10,
+     "book": "Leviticus"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Elke morgen begint in dit visioen met een gave aan God. Hoe zou jij een dag goed willen beginnen?"
+  }
+ ]
+}

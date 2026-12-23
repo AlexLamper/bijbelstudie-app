@@ -1,0 +1,30 @@
+{"title":"De dag van het beleg","chapter":24,"book":"Ezechiël","steps":[
+{"t":"info","stage":"Context","title":"Een dag om op te schrijven","body":"Ver van Jeruzalem hoort Ezechiël van God dat vandaag het beleg begint. Een beleg betekent dat een leger een stad omsingelt. Dit hoofdstuk bevat ook een groot persoonlijk verlies.","facts":[{"icon":"calendar","label":"Datum","value":"Negende jaar, tiende maand, tiende dag"},{"icon":"crown","label":"Belegeraar","value":"Nebukadnezar, de koning van Babel"},{"icon":"heart","label":"Verlies","value":"De vrouw van Ezechiël sterft"}]},
+{"t":"mc","stage":"Context","id":"boek-ezechiel_24_context","kind":"Meerkeuze","q":"Wat gebeurt er op de dag die Ezechiël moet opschrijven?","options":["De tempel wordt ingewijd","Het beleg van Jeruzalem begint","De ballingen mogen naar huis"],"answer":1,"exp":"De koning van Babel legt zich die dag voor Jeruzalem (24:2).","passage":{"chapter":24,"from":2,"to":2}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Ezechiël 24","scenes":[
+{"title":"De pot op het vuur","ref":"Ezechiël 24:1-14","icon":"food","place":"Jeruzalem","visual":"map","mapPlaces":[],"beats":[
+{"k":"text","text":"Ezechiël vertelt een gelijkenis. Zet een pot met water op het vuur en doe er de beste stukken vlees in. De pot staat voor Jeruzalem."},
+{"k":"text","text":"Aan de pot zit roest of vuil dat er niet af gaat. Daarom wordt hij leeg op de kolen gezet, tot het vuil verbrandt."},
+{"k":"text","text":"God zegt dat Hij de stad wilde reinigen, maar zij werd niet schoon. Nu komt het oordeel echt, en Hij stelt het niet meer uit."},
+{"k":"ask","q":"Waarom moet de lege pot nog op het vuur?","options":["Omdat het vuil er nog aan zit","Omdat het eten nog koud is","Omdat de pot verkocht wordt"],"answer":0,"reply":"Het vuil is hardnekkig. Het staat voor het kwaad in de stad."}]},
+{"title":"Een verlies zonder rouw","ref":"Ezechiël 24:15-18","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"God zegt dat Hij van Ezechiël zal wegnemen wat zijn ogen liefhebben. Dat zal plotseling gebeuren. Hij mag niet openlijk rouwen en niet huilen."},
+{"k":"text","text":"Rouwen deed men zichtbaar, bijvoorbeeld zonder hoofddoek en zonder schoenen. Ezechiël moet zich juist gewoon blijven kleden."},
+{"k":"text","text":"In de ochtend spreekt hij tot het volk. In de avond sterft zijn vrouw. De volgende ochtend doet hij wat hem gezegd is."}]},
+{"title":"Wat betekent dit voor ons?","ref":"Ezechiël 24:19-24","icon":"question","place":null,"visual":"none","beats":[
+{"k":"text","text":"De mensen merken dat Ezechiël anders doet dan verwacht. Ze vragen wat dit voor hen betekent."},
+{"k":"text","text":"Hij antwoordt: de tempel, waar jullie zo aan hechten, wordt ontheiligd. Jullie kinderen die in Jeruzalem bleven, zullen omkomen."},
+{"k":"text","text":"Dan zullen ook jullie niet op de gewone manier rouwen. Ezechiël is voor hen een teken."},
+{"k":"ask","q":"Waar wijst het verlies van Ezechiël volgens hem op?","options":["Op een reis die hij moet maken","Op het verlies dat de ballingen zullen lijden","Op een feest dat niet doorgaat"],"answer":1,"reply":"Wat hem overkomt, is een teken. Ook zij verliezen wat hun het liefst is."}]},
+{"title":"Weer spreken","ref":"Ezechiël 24:25-27","icon":"people","place":null,"visual":"none","beats":[
+{"k":"text","text":"Er zal iemand ontkomen uit de stad en het nieuws komen brengen."},
+{"k":"text","text":"Op die dag gaat de mond van Ezechiël open. Hij zal kunnen spreken en niet meer stom zijn."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-ezechiel_24_volgorde","q":"Zet het hoofdstuk in de goede volgorde","items":["Ezechiël schrijft de datum op","Hij vertelt over de pot","Zijn vrouw sterft","Het volk vraagt wat dit betekent"],"exp":"Eerst de datum en de pot, daarna het sterven van zijn vrouw en de vraag van het volk.","passage":{"chapter":24,"from":1,"to":19}},
+{"t":"read","stage":"Lezen","wise":"Lees dit stil. Let op hoe weinig woorden Ezechiël over zijn eigen verdriet gebruikt, en op de vraag van de mensen.","passages":[{"chapter":24,"from":15,"to":24}]},
+{"t":"mc","stage":"Begrip","id":"boek-ezechiel_24_pot","kind":"Meerkeuze","q":"Waar staat de pot uit de gelijkenis voor?","options":["Voor de stad Jeruzalem","Voor het leger van Babel","Voor het huis van Ezechiël"],"answer":0,"exp":"God noemt de stad en de pot in één adem: wee de bloedstad (24:6).","passage":{"chapter":24,"from":6,"to":6}},
+{"t":"mc","stage":"Begrip","id":"boek-ezechiel_24_waar","kind":"Waar of onwaar","q":"Ezechiël rouwt niet openlijk omdat zijn vrouw hem niets doet.","options":["Waar","Onwaar"],"answer":1,"exp":"Zij is de lust van zijn ogen (24:16). Hij rouwt niet openlijk omdat God hem dat zegt.","passage":{"chapter":24,"from":16,"to":17}},
+{"t":"match","stage":"Begrip","id":"boek-ezechiel_24_koppel","pairs":[["De pot","Jeruzalem"],["Ezechiël","een teken voor het volk"],["De ontkomene","brengt het nieuws"]],"exp":"Elk heeft een eigen rol in dit hoofdstuk.","passage":{"chapter":24,"from":6,"to":27}},
+{"t":"mc","stage":"Begrip","id":"boek-ezechiel_24_denk","kind":"Denkvraag","q":"Wat gebeurt er met Ezechiël als het nieuws over de stad komt?","options":["Hij keert terug naar Jeruzalem","Hij houdt op profeet te zijn","Hij kan weer spreken"],"answer":2,"exp":"Zijn mond gaat open en hij is niet meer stom (24:27). In hoofdstuk 33 gebeurt dat.","passage":{"chapter":24,"from":26,"to":27}},
+{"t":"info","stage":"Verdieping","title":"Van stom naar spreken","body":"Aan het begin van het boek hoorde Ezechiël dat hij stom zou zijn, behalve als God hem liet spreken. In hoofdstuk 33 komt een ontkomene aan, en dan is hij niet meer stom.","passages":[{"book":"Ezechiël","chapter":3,"from":26,"to":27},{"book":"Ezechiël","chapter":33,"from":21,"to":22}]},
+{"t":"reflect","stage":"Verdieping","q":"Dit hoofdstuk roept bij veel lezers vragen op. Welke vraag zou jij hierover aan God willen stellen?"}
+]}

@@ -1,0 +1,296 @@
+{
+ "title": "Een muur tussen heilig en gewoon",
+ "chapter": 42,
+ "book": "Ezechiël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Kamers voor de priesters",
+   "body": "De rondleiding door de nieuwe tempel gaat verder. Ezechiël is zelf priester. Nu ziet hij de kamers waar priesters eten en zich omkleden.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Priesters",
+     "value": "Mensen die dienst doen bij het altaar"
+    },
+    {
+     "icon": "food",
+     "label": "Offer",
+     "value": "Een gave aan God; priesters eten soms een deel"
+    },
+    {
+     "icon": "warning",
+     "label": "Heilig",
+     "value": "Apart gezet voor God, niet voor gewoon gebruik"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-ezechiel_42_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is het beroep van Ezechiël zelf?",
+   "options": [
+    "Timmerman",
+    "Herder",
+    "Priester"
+   ],
+   "answer": 2,
+   "exp": "Ezechiël is priester. Regels over heilig en gewoon horen bij zijn werk.",
+   "passage": {
+    "chapter": 42,
+    "from": 13,
+    "to": 13
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Ezechiël 42",
+   "scenes": [
+    {
+     "title": "Terug naar buiten",
+     "ref": "Ezechiël 42:1-12",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De man brengt Ezechiël naar het buitenste plein. Daar staan rijen kamers, aan de noordkant en aan de zuidkant."
+      },
+      {
+       "k": "text",
+       "text": "Ze zijn drie lagen hoog. De bovenste kamers zijn smaller dan die eronder. Weer worden lengte en breedte nauwkeurig genoemd."
+      }
+     ]
+    },
+    {
+     "title": "Eten op een heilige plek",
+     "ref": "Ezechiël 42:13",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan legt de man uit waar de kamers voor zijn. Priesters die bij God komen, eten daar van de allerheiligste offers."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 42,
+        "from": 13,
+        "to": 13
+       }
+      },
+      {
+       "k": "text",
+       "text": "Ze leggen er ook die offers neer. De reden is kort: de plaats is heilig."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom eten de priesters juist in deze kamers?",
+       "options": [
+        "Omdat het er koeler is dan buiten",
+        "Omdat de plaats heilig is",
+        "Omdat het volk daar graag meekijkt"
+       ],
+       "answer": 1,
+       "reply": "Wat aan God is gegeven, wordt niet zomaar overal gegeten."
+      }
+     ]
+    },
+    {
+     "title": "Andere kleren",
+     "ref": "Ezechiël 42:14",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Na hun dienst lopen de priesters niet zo het buitenste plein op. Eerst leggen ze hun dienstkleren in de kamers."
+      },
+      {
+       "k": "text",
+       "text": "Die kleren zijn heilig. Ze trekken andere kleren aan voordat ze naar de plek van het volk gaan."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 42,
+        "from": 14,
+        "to": 14
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat doen de priesters voor ze naar het volk gaan?",
+       "options": [
+        "Ze trekken andere kleren aan",
+        "Ze brengen nog een offer",
+        "Ze sluiten de buitenpoort"
+       ],
+       "answer": 0,
+       "reply": "Het wisselen van kleren maakt het verschil tussen heilige dienst en gewoon leven zichtbaar."
+      }
+     ]
+    },
+    {
+     "title": "Het hele terrein",
+     "ref": "Ezechiël 42:15-20",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Als de maten van binnen klaar zijn, gaat de man door de oostpoort naar buiten. Hij meet alle vier de kanten."
+      },
+      {
+       "k": "text",
+       "text": "Elke kant is even lang: een groot vierkant met een muur eromheen. Die muur scheidt wat heilig is van wat gewoon is."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-ezechiel_42_volgorde",
+   "q": "Wat gebeurt er na elkaar?",
+   "items": [
+    "Ezechiël ziet rijen kamers",
+    "De man vertelt waar ze voor zijn",
+    "Ze gaan door de oostpoort naar buiten",
+    "De man meet de vier zijden"
+   ],
+   "exp": "Eerst de kamers en hun doel, daarna het terrein als geheel.",
+   "passage": {
+    "chapter": 42,
+    "from": 1,
+    "to": 20
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek in het eerste stuk wat de priesters in de kamers doen en laten liggen. Kijk daarna waarom de muur er staat.",
+   "passages": [
+    {
+     "chapter": 42,
+     "from": 13,
+     "to": 14
+    },
+    {
+     "chapter": 42,
+     "from": 15,
+     "to": 20
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_42_muur",
+   "kind": "Meerkeuze",
+   "q": "Waar dient de muur rond het terrein voor?",
+   "options": [
+    "Om het heilige van het gewone te scheiden",
+    "Om vijanden van ver te zien aankomen",
+    "Om het vee van de priesters binnen te houden"
+   ],
+   "answer": 0,
+   "exp": "Het laatste vers zegt het zelf: de muur maakt onderscheid.",
+   "passage": {
+    "chapter": 42,
+    "from": 20,
+    "to": 20
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_42_kleren",
+   "kind": "Denkvraag",
+   "q": "Wat zegt het omkleden over de dienst van de priesters?",
+   "options": [
+    "Dat priesters rijker zijn dan het volk",
+    "Dat de dienst bij God iets bijzonders is, apart van het gewone",
+    "Dat de priesters zich voor het volk willen verstoppen"
+   ],
+   "answer": 1,
+   "exp": "De dienstkleren zijn heilig en blijven in het heiligdom.",
+   "passage": {
+    "chapter": 42,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_42_vorm",
+   "kind": "Waar of onwaar",
+   "q": "Het terrein dat de man meet, is aan alle kanten even lang.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Oost, noord, zuid en west krijgen dezelfde maat.",
+   "passage": {
+    "chapter": 42,
+    "from": 16,
+    "to": 20
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_42_koppel",
+   "pairs": [
+    [
+     "Heilige kamers",
+     "Priesters eten er"
+    ],
+    [
+     "Dienstkleren",
+     "Blijven in het heiligdom"
+    ],
+    [
+     "Muur rondom",
+     "Scheidt heilig en gewoon"
+    ]
+   ],
+   "exp": "Alle drie draaien om hetzelfde: zorg voor wat van God is.",
+   "passage": {
+    "chapter": 42,
+    "from": 13,
+    "to": 20
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Waarom zoveel grenzen",
+   "body": "Eerder in het boek klaagt God over gruwelen in de tempel, waardoor Hij zijn heiligdom verlaat. In het nieuwe visioen krijgt het heilige weer een duidelijke plaats. Het volk leert: God is nabij, maar niet gewoon.",
+   "passages": [
+    {
+     "chapter": 8,
+     "from": 6,
+     "to": 6
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Zijn er momenten of dingen die jij apart houdt van het gewone? Waarom doe je dat?"
+  }
+ ]
+}

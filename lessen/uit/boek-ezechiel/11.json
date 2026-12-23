@@ -87,7 +87,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "God weet wat er in hen omgaat. Door hun schuld zijn veel mensen in de stad gedood. God zegt: zij zijn het vlees in de pot, maar jullie haal Ik eruit."
+       "text": "God weet wat er in hen omgaat. Door hun schuld zijn veel mensen in de stad gedood. God zegt tegen de leiders: die doden zijn het vlees in de pot, maar jullie haal Ik eruit."
       },
       {
        "k": "text",
@@ -136,6 +136,10 @@
         "from": 19,
         "to": 20
        }
+      },
+      {
+       "k": "text",
+       "text": "Een stenen hart is hard en wil niet luisteren. Met het nieuwe hart gaan de mensen wel naar God luisteren en leven zij naar zijn regels."
       }
      ]
     },

@@ -1,0 +1,30 @@
+{"title":"Het prachtige schip vergaat","chapter":27,"book":"Ezechiël","steps":[
+{"t":"info","stage":"Context","title":"Een lied over een schip","body":"God vraagt Ezechiël een klaaglied te zingen over Tyrus, nog voor de ondergang. Het lied stelt de handelsstad voor als een groot en prachtig schip.","facts":[{"icon":"scroll","label":"Klaaglied","value":"Een lied dat je zingt bij een sterfgeval of een ramp"},{"icon":"water","label":"Handelsstad","value":"Tyrus koopt en verkoopt over zee met verre landen"}]},
+{"t":"mc","stage":"Context","id":"boek-ezechiel_27_context","kind":"Meerkeuze","q":"Met welk beeld wordt Tyrus in dit lied voorgesteld?","options":["Een groot schip","Een hoge boom","Een jonge leeuw"],"answer":0,"exp":"Tyrus leeft van de zee. Daarom past het beeld van een schip goed bij de stad.","passage":{"chapter":27,"from":3,"to":5}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Ezechiël 27","scenes":[
+{"title":"Volmaakt, zegt ze zelf","ref":"Ezechiël 27:1-7","icon":"star","place":"Tyrus","visual":"map","mapPlaces":["Tyrus","Libanon"],"beats":[
+{"k":"text","text":"Het lied begint met wat Tyrus van zichzelf zegt: ik ben volmaakt mooi."},
+{"k":"text","text":"Het schip is van het beste gemaakt. Het hout voor de masten komt van de Libanon, de riemen van eiken uit Basan. Het zeil is van fijn linnen uit Egypte."}]},
+{"title":"Een bemanning van overal","ref":"Ezechiël 27:8-11","icon":"people","place":null,"visual":"none","beats":[
+{"k":"text","text":"Mensen uit andere steden roeien het schip. De wijzen van Tyrus staan zelf aan het roer. Vaklieden uit Gebal dichten de lekken."},
+{"k":"text","text":"Ook soldaten uit verre landen dienen de stad. Hun schilden en helmen hangen als versiering aan de muren."},
+{"k":"ask","q":"Wat zie je aan die bemanning?","options":["Tyrus doet alles alleen met eigen mensen","Veel volken werken mee aan de glans van Tyrus","Niemand wil voor Tyrus werken"],"answer":1,"reply":"Roeiers, vaklieden en soldaten komen van ver. De stad is een knooppunt van de wereld."}]},
+{"title":"De hele wereld op de markt","ref":"Ezechiël 27:12-25","icon":"bed","place":null,"visual":"none","beats":[
+{"k":"text","text":"Dan volgt een lange lijst van handelspartners. Uit Tarsis komen zilver en andere metalen. Juda en Israël leveren tarwe, honing en olie. Uit Damascus komt wijn en wol."},
+{"k":"text","text":"Er staat ook iets pijnlijks tussen: sommige kooplieden betalen met mensen. Mensen worden als koopwaar verhandeld."},
+{"k":"text","text":"Zo raakt het schip vol en zwaar beladen, midden op zee. Het lijkt op het hoogtepunt van zijn roem."}]},
+{"title":"De oostenwind","ref":"Ezechiël 27:26-27","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Dan slaat het lied om. De roeiers brengen het schip op diep water, en de oostenwind breekt het."},
+{"k":"verse","passage":{"chapter":27,"from":27,"to":27}},
+{"k":"ask","q":"Wat gaat er bij de schipbreuk verloren?","options":["Alleen een deel van de lading","Alles: goederen, bemanning en soldaten","Alleen de zeilen en de masten"],"answer":1,"reply":"Alles wat de stad groot maakte, zinkt in een keer mee."}]},
+{"title":"Rouw aan de kust","ref":"Ezechiël 27:28-36","icon":"water","place":null,"visual":"none","beats":[
+{"k":"text","text":"Zeelieden gaan aan land, gooien stof op hun hoofd en huilen bitter. Zo rouwen mensen in die tijd."},
+{"k":"text","text":"Ze denken terug: door haar handel werden koningen rijk. Nu is zij in de diepte verdwenen. Handelaars van de volken staan verbijsterd."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-ezechiel_27_volgorde","q":"Zet het verhaal van het schip in de goede volgorde.","items":["Het schip wordt prachtig gebouwd","Het raakt vol met koopwaar","De oostenwind breekt het","Zeelieden rouwen aan land"],"exp":"Bouwen, laden, vergaan en rouwen: zo loopt het lied.","passage":{"chapter":27,"from":1,"to":36}},
+{"t":"read","stage":"Lezen","wise":"Lees het begin als een reclametekst en het slot als een nieuwsbericht. Welke woorden over rijkdom komen aan het eind terug?","passages":[{"chapter":27,"from":3,"to":9},{"chapter":27,"from":26,"to":36}]},
+{"t":"mc","stage":"Begrip","id":"boek-ezechiel_27_wind","kind":"Meerkeuze","q":"Wat breekt het schip in het lied?","options":["Een brand aan boord","Een aanval van zeerovers","De wind uit het oosten"],"answer":2,"exp":"De oostenwind breekt het schip midden op zee, juist als het vol beladen is.","passage":{"chapter":27,"from":26,"to":26}},
+{"t":"mc","stage":"Begrip","id":"boek-ezechiel_27_denk","kind":"Denkvraag","q":"Waarom beschrijft het lied eerst zo uitvoerig alle rijkdom?","options":["Zo voel je hoe groot het verlies daarna is","Om de lezer te leren handel te drijven","Om te tonen dat Tyrus niet kan zinken"],"answer":0,"exp":"Hoe mooier en voller het schip, hoe harder de schipbreuk aankomt.","passage":{"chapter":27,"from":25,"to":27}},
+{"t":"mc","stage":"Begrip","id":"boek-ezechiel_27_mensen","kind":"Meerkeuze","q":"Welk pijnlijk punt staat er tussen de handelswaar van Tyrus?","options":["Ook mensen worden verhandeld","De kooplieden weigeren te betalen","Israël mag niet meedoen aan de handel"],"answer":0,"exp":"Tussen metalen en koopwaar staan ook mensen. De rijkdom van de stad heeft een donkere kant.","passage":{"chapter":27,"from":13,"to":13}},
+{"t":"match","stage":"Begrip","id":"boek-ezechiel_27_koppel","pairs":[["Libanon","Hout voor de masten"],["Egypte","Linnen voor het zeil"],["Juda en Israël","Tarwe, honing en olie"]],"exp":"Van alle kanten komt iets naar Tyrus. Ook Gods eigen volk handelt mee.","passage":{"chapter":27,"from":5,"to":17}},
+{"t":"info","stage":"Verdieping","title":"Een lied dat terugklinkt","body":"In Openbaring klinkt een vergelijkbare klacht over de stad Babylon. Ook daar huilen kooplieden en zeelieden en gooien zij stof op hun hoofd. Veel uitleggers zien dat dit hoofdstuk daar doorklinkt.","passages":[{"book":"Openbaring","chapter":18,"from":17,"to":19}]},
+{"t":"reflect","stage":"Verdieping","q":"Tyrus zei over zichzelf dat ze volmaakt was. Waar ben jij trots op, en wat blijft er van je over als dat wegvalt?"}]}

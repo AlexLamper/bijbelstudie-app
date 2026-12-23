@@ -1,0 +1,292 @@
+{
+ "title": "Wie mag er dichtbij komen",
+ "chapter": 44,
+ "book": "Ezechiël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Regels voor de dienst",
+   "body": "Gods heerlijkheid vult de nieuwe tempel. Nu gaat het om de mensen: wie mag binnenkomen en wie doet welk werk.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Levieten",
+     "value": "De stam die helpt bij de tempeldienst"
+    },
+    {
+     "icon": "crown",
+     "label": "Zadok",
+     "value": "Priester uit de tijd van David en Salomo"
+    },
+    {
+     "icon": "crown",
+     "label": "Vorst",
+     "value": "De leider van het volk in dit visioen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-ezechiel_44_context",
+   "kind": "Meerkeuze",
+   "q": "Waar gaat dit hoofdstuk vooral over?",
+   "options": [
+    "Wie mag binnenkomen en wie welk werk doet",
+    "Hoe hoog de muren van de stad worden",
+    "Welke volken Israël nog moet verslaan"
+   ],
+   "answer": 0,
+   "exp": "Het gaat om toegang en taken in het heiligdom.",
+   "passage": {
+    "chapter": 44,
+    "from": 5,
+    "to": 9
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Ezechiël 44",
+   "scenes": [
+    {
+     "title": "De poort die dicht blijft",
+     "ref": "Ezechiël 44:1-3",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De man brengt Ezechiël weer naar de buitenste oostpoort. Die is dicht. De HEER legt uit waarom."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 44,
+        "from": 2,
+        "to": 2
+       }
+      },
+      {
+       "k": "text",
+       "text": "Alleen de vorst mag in het poortgebouw zitten om daar te eten voor de HEER. Hij komt en gaat via het voorportaal van de poort."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom blijft de poort gesloten?",
+       "options": [
+        "Omdat ze kapot is",
+        "Omdat de HEER erdoor naar binnen is gegaan",
+        "Omdat er vijanden in het oosten wonen"
+       ],
+       "answer": 1,
+       "reply": "De weg die God ging, is geen gewone doorgang meer."
+      }
+     ]
+    },
+    {
+     "title": "Het is genoeg",
+     "ref": "Ezechiël 44:4-9",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ezechiël ziet het huis vol van Gods glans en valt neer. God zegt: let goed op. Hij spreekt het volk streng toe."
+      },
+      {
+       "k": "text",
+       "text": "Zij lieten vreemden in het heiligdom die God niet gehoorzaamden, en lieten hen de wacht houden. Dat mag niet meer."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 44,
+        "from": 9,
+        "to": 9
+       }
+      }
+     ]
+    },
+    {
+     "title": "Twee soorten dienst",
+     "ref": "Ezechiël 44:10-16",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Veel Levieten volgden vroeger afgoden. Zij mogen nog werken: bij de poorten, bij het slachten en voor het volk. Maar niet als priester vlak bij God."
+      },
+      {
+       "k": "text",
+       "text": "De zonen van Zadok bleven trouw toen Israël afdwaalde. Zij mogen wel dichtbij komen en offers brengen."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom krijgen de zonen van Zadok de priestertaak?",
+       "options": [
+        "Ze zijn de oudste familie van het land",
+        "Ze hebben het meeste geld gegeven",
+        "Ze bleven trouw toen Israël afdwaalde"
+       ],
+       "answer": 2,
+       "reply": "Trouw in een moeilijke tijd telt hier mee."
+      }
+     ]
+    },
+    {
+     "title": "Leven als priester",
+     "ref": "Ezechiël 44:17-31",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De priesters dragen linnen, geen wol, zodat ze niet gaan zweten. Er zijn regels voor hun haar, wijn, huwelijk en rouw."
+      },
+      {
+       "k": "text",
+       "text": "Ze moeten het volk het verschil leren tussen heilig en gewoon, en eerlijk rechtspreken."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 44,
+        "from": 23,
+        "to": 23
+       }
+      },
+      {
+       "k": "text",
+       "text": "Ze krijgen geen eigen land. God zelf is hun bezit, en ze leven van wat het volk geeft."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk wat de priesters het volk moeten leren. Zoek ook wat zij in plaats van land krijgen.",
+   "passages": [
+    {
+     "chapter": 44,
+     "from": 23,
+     "to": 24
+    },
+    {
+     "chapter": 44,
+     "from": 28,
+     "to": 30
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_44_levieten",
+   "kind": "Meerkeuze",
+   "q": "Wat gebeurt er met de Levieten die afgoden volgden?",
+   "options": [
+    "Ze worden uit het land gestuurd",
+    "Ze werken nog, maar niet vlak bij God",
+    "Ze worden de nieuwe leiders van het volk"
+   ],
+   "answer": 1,
+   "exp": "Ze dragen de gevolgen, maar hun werk in het huis houdt niet op.",
+   "passage": {
+    "chapter": 44,
+    "from": 10,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_44_erfenis",
+   "kind": "Meerkeuze",
+   "q": "Wat is het bezit van de priesters?",
+   "options": [
+    "God zelf",
+    "De beste akkers",
+    "De gesloten poort"
+   ],
+   "answer": 0,
+   "exp": "Zij krijgen geen land; de HEER zegt dat Hij hun erfenis is.",
+   "passage": {
+    "chapter": 44,
+    "from": 28,
+    "to": 28
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_44_leren",
+   "kind": "Denkvraag",
+   "q": "Waarom horen leren en rechtspreken bij een priester, denk je?",
+   "options": [
+    "Omdat dienst aan God ook het gewone leven van mensen raakt",
+    "Omdat priesters anders niets te doen hebben",
+    "Omdat de vorst zelf niet mag praten"
+   ],
+   "answer": 0,
+   "exp": "De priesters dienen niet alleen bij het altaar, ze helpen het volk ook goed te leven.",
+   "passage": {
+    "chapter": 44,
+    "from": 23,
+    "to": 24
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_44_koppel",
+   "pairs": [
+    [
+     "Oostpoort",
+     "Blijft gesloten"
+    ],
+    [
+     "Zonen van Zadok",
+     "Mogen dichtbij komen"
+    ],
+    [
+     "Linnen",
+     "Kleding voor de dienst"
+    ]
+   ],
+   "exp": "Poort, priesters en kleding: alles is geordend rond Gods aanwezigheid.",
+   "passage": {
+    "chapter": 44,
+    "from": 2,
+    "to": 18
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "God als erfdeel",
+   "body": "Dat priesters geen land krijgen, is niet nieuw. God zei al tegen Aäron dat Hij zelf zijn deel is. Ezechiël herhaalt dat voor de priesters na de ballingschap: ze staan niet met lege handen.",
+   "passages": [
+    {
+     "chapter": 18,
+     "from": 20,
+     "to": 20,
+     "book": "Numeri"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "De priesters krijgen geen land, maar God als deel. Wat zie jij als je belangrijkste bezit?"
+  }
+ ]
+}
