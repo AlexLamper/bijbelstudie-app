@@ -1,0 +1,32 @@
+{"title":"IJver met een schaduwkant","chapter":10,"book":"2 Koningen","steps":[
+ {"t":"info","stage":"Context","title":"Een nieuwe koning ruimt op","body":"In hoofdstuk 9 is Jehu tot koning van Israël gezalfd. Hij krijgt de opdracht om het koningshuis van Achab te straffen. Dit hoofdstuk is hard: er sterven veel mensen.","facts":[
+  {"icon":"crown","label":"Achab","value":"Een vorige koning van Israël, wiens familie nog macht heeft"},
+  {"icon":"warning","label":"Baäl","value":"Een afgod die veel mensen in Israël dienen"},
+  {"icon":"scroll","label":"Elia","value":"De profeet door wie God dit oordeel had aangekondigd"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-koningen_10_context","kind":"Meerkeuze","q":"Wie is Baäl?","options":["Een profeet die met Elia meereisde","Een zoon van koning Achab","Een afgod die veel mensen in Israël dienen"],"answer":2,"exp":"Baäl is een afgod. De dienst aan hem speelt in dit hoofdstuk een grote rol.","passage":{"chapter":10,"from":18,"to":19}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Koningen 10","scenes":[
+  {"title":"Twee brieven","ref":"2 Koningen 10:1-11","icon":"scroll","place":"Samaria","visual":"none","beats":[
+   {"k":"text","text":"In Samaria wonen zeventig zonen van Achabs huis. Jehu stuurt een brief naar de leiders van de stad: kies de beste van hen als koning en vecht voor hem."},
+   {"k":"text","text":"De leiders zijn doodsbang. Twee koningen konden Jehu al niet tegenhouden. Ze antwoorden dat ze zijn dienaren zijn en niemand koning maken."},
+   {"k":"text","text":"Dan eist Jehu in een tweede brief het leven van de zonen. De leiders doen wat hij vraagt. Ook de rest van Achabs huis in Jizreël wordt gedood."},
+   {"k":"ask","q":"Waarom verzetten de leiders van Samaria zich niet?","options":["Ze zijn erg bang voor Jehu","Ze houden niet van de koning van Juda","Ze hebben geen muren om hun stad"],"answer":0,"reply":"Ze zeggen zelf: twee koningen hielden al geen stand, hoe zouden wij dat dan kunnen?"}]},
+  {"title":"Onderweg naar Samaria","ref":"2 Koningen 10:12-17","icon":"road","place":"Samaria","visual":"none","beats":[
+   {"k":"text","text":"Onderweg komt Jehu familieleden van Ahazia tegen, de koning van Juda. Ook zij worden gedood."},
+   {"k":"text","text":"Daarna ontmoet hij Jonadab. Die staat aan zijn kant. Jehu laat hem op zijn wagen klimmen en wil dat hij zijn ijver voor de HEER ziet."},
+   {"k":"verse","passage":{"chapter":10,"from":16,"to":17}}]},
+  {"title":"De val van Baäl","ref":"2 Koningen 10:18-28","icon":"warning","place":"Samaria","visual":"none","beats":[
+   {"k":"text","text":"Jehu doet alsof hij Baäl nog meer wil dienen dan Achab. Hij roept alle dienaren van Baäl bij elkaar voor een groot offerfeest."},
+   {"k":"text","text":"Het is een list. Als het huis van Baäl vol is, laat Jehu hen doden. De beelden worden verbrand en het gebouw wordt afgebroken."},
+   {"k":"ask","q":"Waarom nodigt Jehu de dienaren van Baäl uit?","options":["Hij wil zelf Baäl gaan dienen","Hij wil ze samenbrengen om ze te doden","Hij wil met hen over hun geloof praten"],"answer":1,"reply":"De tekst zegt dat het een list is. Het feest is een val."}]},
+  {"title":"Toch niet met heel zijn hart","ref":"2 Koningen 10:29-36","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Baäl verdwijnt uit Israël. Maar Jehu laat de gouden kalveren in Bethel en Dan staan. Die had koning Jerobeam daar ooit neergezet."},
+   {"k":"text","text":"God prijst wat Jehu aan Achabs huis heeft gedaan: zijn nakomelingen mogen tot in het vierde geslacht koning zijn."},
+   {"k":"text","text":"Toch volgt Jehu Gods wet niet met heel zijn hart. In zijn tijd verliest Israël veel land aan Hazaël, de koning van Syrië."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-2-koningen_10_volgorde","q":"Zet de gebeurtenissen in de goede volgorde.","items":["Jehu schrijft aan de leiders van Samaria","Jehu ontmoet Jonadab","De dienaren van Baäl komen bij elkaar","Het huis van Baäl wordt afgebroken"],"exp":"Eerst rekent Jehu af met Achabs huis, daarna met de dienst aan Baäl.","passage":{"chapter":10,"from":1,"to":27}},
+ {"t":"read","stage":"Lezen","wise":"Lees wat Jehu wel doet en wat hij laat staan. Vergelijk daarna wat er in vers 30 en in vers 31 over hem staat.","passages":[{"chapter":10,"from":28,"to":36}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-koningen_10_kalveren","kind":"Meerkeuze","q":"Wat doet Jehu niet weg?","options":["Het huis van Baäl","De gouden kalveren in Bethel en Dan","De beelden van Baäl"],"answer":1,"exp":"Baäl verdwijnt, maar de gouden kalveren blijven staan.","passage":{"chapter":10,"from":28,"to":29}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-koningen_10_woord","kind":"Meerkeuze","q":"Hoe legt het hoofdstuk het einde van Achabs huis uit?","options":["God doet wat Hij door Elia had gezegd","De leiders van Samaria wilden al lang een andere koning","Syrië dwingt Jehu om dit te doen"],"answer":0,"exp":"Jehu en de verteller verwijzen allebei naar het woord dat God door Elia sprak.","passage":{"chapter":10,"from":10,"to":10}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-koningen_10_denk","kind":"Denkvraag","q":"Wat past het best bij het oordeel over Jehu?","options":["Hij doet alles verkeerd en krijgt geen enkele lof","Hij is in alles trouw, net als koning David","Hij voert een opdracht uit, maar is niet met heel zijn hart trouw"],"answer":2,"exp":"God prijst zijn daad aan Achabs huis, en toch blijft Jehu bij de zonden van Jerobeam.","passage":{"chapter":10,"from":30,"to":31}},
+ {"t":"match","stage":"Begrip","id":"boek-2-koningen_10_koppel","pairs":[["Jonadab","Rijdt mee op de wagen van Jehu"],["Hazaël","Verovert land van Israël"],["Joahaz","Wordt koning na Jehu"]],"exp":"Drie namen die laten zien wie er naast en na Jehu komt.","passage":{"chapter":10,"from":15,"to":35}},
+ {"t":"info","stage":"Verdieping","title":"Later klinkt er kritiek","body":"Ongeveer een eeuw later spreekt de profeet Hosea over het bloed dat in Jizreël vloeide. God zal het huis van Jehu daarvoor ter verantwoording roepen. Uitleggers denken verschillend over hoe dit samengaat met de lof in vers 30.","passages":[{"book":"Hosea","chapter":1,"from":4,"to":4}]},
+ {"t":"reflect","stage":"Verdieping","q":"Jehu is fel tegen het kwaad van anderen, maar laat iets eigens staan. Herken je dat verschil, en waarom is het tweede vaak lastiger?"}]}

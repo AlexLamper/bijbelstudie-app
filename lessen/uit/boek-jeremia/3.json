@@ -1,0 +1,302 @@
+{
+ "title": "Kom terug",
+ "chapter": 3,
+ "book": "Jeremia",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Twee zussen",
+   "body": "Jeremia 3 gaat verder met het beeld van een huwelijk. Ontrouw staat voor het dienen van andere goden. Het noordrijk en het zuidrijk worden voorgesteld als twee zussen.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Israël",
+     "value": "Het noordrijk; het was in deze tijd al weggevoerd door Assyrië"
+    },
+    {
+     "icon": "house",
+     "label": "Juda",
+     "value": "Het zuidrijk, met Jeruzalem, waar Jeremia spreekt"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jeremia_3_context",
+   "kind": "Wie is het?",
+   "q": "Welk rijk heeft Jeruzalem als hoofdstad?",
+   "options": [
+    "Israël",
+    "Assyrië",
+    "Juda"
+   ],
+   "answer": 2,
+   "exp": "Juda is het zuidrijk. Daar ligt Jeruzalem.",
+   "passage": {
+    "chapter": 3,
+    "from": 7,
+    "to": 8
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jeremia 3",
+   "scenes": [
+    {
+     "title": "Kan dit nog goed komen?",
+     "ref": "Jeremia 3:1-5",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Als een huwelijk stuk is en de ander al bij iemand anders is, komt het normaal niet meer goed. Zo ernstig is de ontrouw van het volk."
+      },
+      {
+       "k": "text",
+       "text": "Toch zegt God verrassend: keer naar Mij terug."
+      },
+      {
+       "k": "text",
+       "text": "Het volk noemt God wel zijn Vader, maar gaat intussen gewoon door met kwaad doen. Ook blijft de regen uit."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is er mis met het roepen van het volk tot God?",
+       "options": [
+        "Ze gaan intussen door met kwaad doen",
+        "Ze gebruiken niet de juiste woorden",
+        "Ze roepen alleen als het regent"
+       ],
+       "answer": 0,
+       "reply": "Mooie woorden zijn niet hetzelfde als echt terugkomen."
+      }
+     ]
+    },
+    {
+     "title": "Juda keek toe",
+     "ref": "Jeremia 3:6-11",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Onder koning Josia spreekt God over Israël. Dat rijk diende overal andere goden en kwam niet terug. God stuurde het weg."
+      },
+      {
+       "k": "text",
+       "text": "Juda zag dat gebeuren, maar leerde er niets van. Het deed hetzelfde."
+      },
+      {
+       "k": "text",
+       "text": "Juda kwam wel terug, maar niet met zijn hele hart: het was schijn. Daarom noemt God Juda nog schuldiger dan Israël."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom is Juda schuldiger dan Israël?",
+       "options": [
+        "Juda is groter en rijker geworden",
+        "Juda zag de gevolgen en deed toch hetzelfde",
+        "Juda heeft nooit over God gehoord"
+       ],
+       "answer": 1,
+       "reply": "Juda was gewaarschuwd door wat er met zijn zus gebeurde."
+      }
+     ]
+    },
+    {
+     "title": "Een uitnodiging naar het noorden",
+     "ref": "Jeremia 3:12-18",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jeremia moet naar het noorden roepen: kom terug. God is goed en blijft niet altijd boos."
+      },
+      {
+       "k": "text",
+       "text": "Wat God vraagt, is dat ze eerlijk hun schuld erkennen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 3,
+        "from": 15,
+        "to": 15
+       }
+      },
+      {
+       "k": "text",
+       "text": "God belooft een toekomst: goede leiders, andere volken die naar Jeruzalem komen, en Juda en Israël weer samen in hun land. Zelfs de ark zal niet gemist worden."
+      }
+     ]
+    },
+    {
+     "title": "Het antwoord",
+     "ref": "Jeremia 3:19-25",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God wilde zijn volk behandelen als zijn kinderen en hun een prachtig land geven. Maar ze waren Hem ontrouw."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 3,
+        "from": 22,
+        "to": 22
+       }
+      },
+      {
+       "k": "text",
+       "text": "Dan klinkt hoe een eerlijk antwoord eruitziet: hulp van de heuvels was nutteloos, wij en onze vaders hebben gezondigd."
+      },
+      {
+       "k": "ask",
+       "q": "Wat hoort bij het eerlijke antwoord aan het slot?",
+       "options": [
+        "De schuld bij de buurvolken leggen",
+        "Beloven dat alles al goed is",
+        "Erkennen dat zij zelf gezondigd hebben"
+       ],
+       "answer": 2,
+       "reply": "Terugkeren begint met eerlijk zijn over jezelf."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-jeremia_3_volgorde",
+   "q": "Zet de stappen van het hoofdstuk in de goede volgorde",
+   "items": [
+    "De vraag of het nog goed kan komen",
+    "Juda leert niets van Israël",
+    "God roept Israël om terug te komen",
+    "Het volk erkent zijn zonde"
+   ],
+   "exp": "Eerst de vraag (1-5), dan de twee zussen (6-11), de uitnodiging (12-18) en het antwoord (22-25).",
+   "passage": {
+    "chapter": 3,
+    "from": 1,
+    "to": 25
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Tel hoe vaak de oproep klinkt om terug te komen, en kijk wat God erbij belooft.",
+   "passages": [
+    {
+     "chapter": 3,
+     "from": 12,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_3_vraag",
+   "kind": "Meerkeuze",
+   "q": "Wat vraagt God van wie terugkomt?",
+   "options": [
+    "Eerlijk zijn over de eigen schuld",
+    "Eerst een lange reis maken",
+    "Een nieuwe ark bouwen"
+   ],
+   "answer": 0,
+   "exp": "God vraagt om erkenning van de schuld (vers 13).",
+   "passage": {
+    "chapter": 3,
+    "from": 13,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_3_waar",
+   "kind": "Waar of onwaar",
+   "q": "God zegt dat Hij voor altijd boos zal blijven.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "God zegt juist dat Hij goed is en niet altijd boos blijft (vers 12).",
+   "passage": {
+    "chapter": 3,
+    "from": 12,
+    "to": 12
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_3_toekomst2",
+   "kind": "Meerkeuze",
+   "q": "Wat belooft God aan wie terugkomt?",
+   "options": [
+    "Een nieuw land ver in het noorden",
+    "Een leven zonder ooit nog regen",
+    "Leiders die goed voor hen zorgen"
+   ],
+   "answer": 2,
+   "exp": "God belooft herders naar zijn hart, die met verstand leiden (vers 15).",
+   "passage": {
+    "chapter": 3,
+    "from": 15,
+    "to": 15
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jeremia_3_koppel",
+   "pairs": [
+    [
+     "Israël",
+     "ging weg en kwam niet terug"
+    ],
+    [
+     "Juda",
+     "kwam alleen voor de schijn terug"
+    ],
+    [
+     "God",
+     "nodigt uit om terug te keren"
+    ]
+   ],
+   "exp": "Zo tekent het hoofdstuk de twee rijken en God.",
+   "passage": {
+    "chapter": 3,
+    "from": 6,
+    "to": 14
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Geen ark meer nodig",
+   "body": "De ark was de kist van het verbond, een teken dat God bij zijn volk woonde. Jeremia zegt dat er een tijd komt waarin niemand haar mist. Dan heet heel Jeruzalem de troon van de HEER, en komen ook andere volken daarheen."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wat maakt het voor jou moeilijk of juist makkelijker om ergens op terug te komen?"
+  }
+ ]
+}

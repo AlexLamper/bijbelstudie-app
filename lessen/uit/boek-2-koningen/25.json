@@ -1,0 +1,32 @@
+{"title":"Val van Jeruzalem, en een sprankje","chapter":25,"book":"2 Koningen","steps":[
+ {"t":"info","stage":"Context","title":"Het laatste hoofdstuk","body":"Koning Zedekia is in opstand gekomen tegen Babel. Nu komt Nebukadnezar met zijn hele leger. Waar de profeten voor waarschuwden, gebeurt.","facts":[{"icon":"crown","label":"Zedekia","value":"De laatste koning van Juda in Jeruzalem"},{"icon":"people","label":"Nebuzaradan","value":"Een hoge legerleider van de koning van Babel"},{"icon":"house","label":"Gedalia","value":"Man die namens Babel over de achterblijvers gaat"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-koningen_25_context","kind":"Meerkeuze","q":"Tegen welk rijk is Zedekia in opstand gekomen?","options":["Tegen Assyrië","Tegen Egypte","Tegen Babel"],"answer":2,"exp":"Zedekia was door Babel koning gemaakt en kwam toch in opstand.","passage":{"chapter":24,"from":20,"to":20}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Koningen 25","scenes":[
+  {"title":"Honger en vlucht","ref":"2 Koningen 25:1-7","icon":"warning","place":"Jericho","visual":"map","beats":[
+   {"k":"text","text":"Babel belegert Jeruzalem lange tijd. In de stad wordt de honger zo erg dat er geen brood meer is."},
+   {"k":"text","text":"Er komt een bres in de stad. De koning vlucht, maar bij Jericho wordt hij ingehaald."},
+   {"k":"text","text":"Zedekia moet zien hoe zijn zonen worden gedood. Daarna wordt hij blind gemaakt en geboeid naar Babel gebracht."},
+   {"k":"ask","q":"Lukt het Zedekia om te ontkomen?","options":["Nee, hij wordt ingehaald en gevangen","Ja, hij bereikt veilig Egypte","Ja, hij verbergt zich in de tempel"],"answer":0,"reply":"Zijn vlucht mislukt en hij wordt als gevangene weggevoerd."}]},
+  {"title":"De tempel brandt","ref":"2 Koningen 25:8-21","icon":"house","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Nebuzaradan steekt de tempel, het paleis en de huizen in brand. De muren van Jeruzalem worden afgebroken."},
+   {"k":"text","text":"Het koper, zilver en goud van de tempel gaat mee. Grote zuilen die Salomo liet maken, worden in stukken gebroken."},
+   {"k":"text","text":"Veel mensen worden weggevoerd. Alleen wat arme mensen blijven om wijngaarden en akkers te verzorgen."},
+   {"k":"ask","q":"Waarom mogen sommige arme mensen blijven?","options":["Zij moeten de muren herstellen","Zij moeten op het land werken","Zij moeten de tempel bewaken"],"answer":1,"reply":"Het land moet bewerkt blijven. Daarom laat Babel wijnboeren en landbouwers achter."}]},
+  {"title":"Nog meer onrust","ref":"2 Koningen 25:22-26","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Gedalia komt over de achterblijvers te staan. Hij zegt: wees niet bang, blijf in het land en dien de koning van Babel."},
+   {"k":"text","text":"Maar Ismaël, iemand van koninklijke afkomst, komt met tien mannen en doodt Gedalia."},
+   {"k":"text","text":"Uit angst voor de Babyloniërs vlucht het volk daarna naar Egypte."},
+   {"k":"ask","q":"Waarom vlucht het volk naar Egypte?","options":["Gedalia heeft hen daarheen gestuurd","Er is in Egypte een nieuwe tempel","Zij zijn bang voor de Babyloniërs"],"answer":2,"reply":"Na de moord op Gedalia vrezen zij de reactie van Babel."}]},
+  {"title":"Aan de tafel van de koning","ref":"2 Koningen 25:27-30","icon":"food","place":"Babel","visual":"map","beats":[
+   {"k":"text","text":"Vele jaren later haalt een nieuwe koning van Babel Jojachin uit de gevangenis."},
+   {"k":"text","text":"Hij spreekt vriendelijk met hem en geeft hem een ereplaats. Jojachin krijgt andere kleren en mag voortaan aan de tafel van de koning eten."},
+   {"k":"verse","passage":{"chapter":25,"from":30,"to":30}}]}]},
+ {"t":"map","stage":"Verhaallijn","title":"De weg van Zedekia","focus":["Jeruzalem","Jericho","Riblah","Babel"],"notes":{"Jeruzalem":"De belegerde stad","Jericho":"Hier wordt de koning ingehaald","Riblah":"Hier spreekt Babel het vonnis uit","Babel":"Eindpunt van de wegvoering"},"tasks":[{"q":"Bij welke plaats wordt Zedekia ingehaald?","place":"Jericho","exp":"In de vlakte bij Jericho grijpt het leger van Babel hem."}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-2-koningen_25_volgorde","q":"Zet het slot van het boek op volgorde.","items":["De stad lijdt honger","De tempel wordt verbrand","Gedalia wordt gedood","Jojachin komt uit de gevangenis"],"exp":"Beleg, verwoesting, onrust en veel later een teken van hoop.","passage":{"chapter":25,"from":3,"to":27}},
+ {"t":"read","stage":"Lezen","wise":"Na al het verlies klinken deze vier verzen anders van toon. Kijk welke gebaren laten zien dat Jojachin weer in ere is.","passages":[{"chapter":25,"from":27,"to":30}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-koningen_25_tempel","kind":"Waar of onwaar","q":"Het leger van Babel laat de tempel ongemoeid.","options":["Waar","Onwaar"],"answer":1,"exp":"Onwaar. De tempel wordt verbrand en leeggehaald.","passage":{"chapter":25,"from":9,"to":15}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-koningen_25_gedalia","kind":"Meerkeuze","q":"Welke raad geeft Gedalia aan de achterblijvers?","options":["Blijf in het land en dien de koning van Babel","Ga zo snel mogelijk naar Egypte","Val de Babyloniërs in de nacht aan"],"answer":0,"exp":"Gedalia wil dat er rust komt en dat het volk in eigen land blijft.","passage":{"chapter":25,"from":24,"to":24}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-koningen_25_denk","kind":"Denkvraag","q":"Waarom zou het boek eindigen met Jojachin aan tafel?","options":["Om te laten zien dat de tempel weer is opgebouwd","Om te laten zien dat het koningshuis van David nog bestaat","Om te vertellen dat Jojachin koning van Babel wordt"],"answer":1,"exp":"Veel uitleggers zien hierin een klein teken van hoop: de lijn van David is niet afgebroken.","passage":{"chapter":25,"from":27,"to":30}},
+ {"t":"match","stage":"Begrip","id":"boek-2-koningen_25_koppel","pairs":[["Zedekia","gevangen en blind gemaakt"],["Gedalia","door Ismaël gedood"],["Jojachin","eet bij de koning van Babel"]],"exp":"Drie mannen uit Juda, elk met een ander lot.","passage":{"chapter":25,"from":7,"to":30}},
+ {"t":"info","stage":"Verdieping","title":"De lijn gaat door","body":"Mattheüs noemt Jojachin, onder de naam Jechonia, in de stamboom van Jezus. Ook na de wegvoering naar Babel loopt die lijn verder.","passages":[{"book":"Mattheüs","chapter":1,"from":11,"to":12}]},
+ {"t":"reflect","stage":"Verdieping","q":"Het boek eindigt niet met alles opgelost, maar met een klein gebaar. Welk klein teken heeft jou weleens hoop gegeven?"}]}

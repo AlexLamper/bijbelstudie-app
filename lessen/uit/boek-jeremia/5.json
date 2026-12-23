@@ -1,0 +1,294 @@
+{
+ "title": "Gezocht: een eerlijk mens",
+ "chapter": 5,
+ "book": "Jeremia",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een zoektocht door de stad",
+   "body": "Is het oordeel echt verdiend? Hoofdstuk 5 begint met een speurtocht door Jeruzalem. God belooft de stad te vergeven als er iemand wordt gevonden die eerlijk leeft.",
+   "facts": [
+    {
+     "icon": "search",
+     "label": "De opdracht",
+     "value": "Kijk in de straten en op de pleinen"
+    },
+    {
+     "icon": "heart",
+     "label": "Gezocht",
+     "value": "Iemand die recht doet en de waarheid zoekt"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jeremia_5_context",
+   "kind": "Meerkeuze",
+   "q": "Wat gebeurt er als er een eerlijk mens wordt gevonden?",
+   "options": [
+    "God zal de stad genadig zijn",
+    "De stad krijgt een nieuwe koning",
+    "Jeremia mag ophouden met spreken"
+   ],
+   "answer": 0,
+   "exp": "God belooft genade voor de stad (vers 1).",
+   "passage": {
+    "chapter": 5,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jeremia 5",
+   "scenes": [
+    {
+     "title": "Arm en aanzienlijk",
+     "ref": "Jeremia 5:1-9",
+     "icon": "search",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mensen zweren wel bij de levende God, maar ze liegen erbij. Ze zijn gestraft, maar willen niet leren."
+      },
+      {
+       "k": "text",
+       "text": "Jeremia denkt: dit zijn gewone, arme mensen, ze weten niet beter. Ik ga naar de leiders, die kennen Gods weg."
+      },
+      {
+       "k": "text",
+       "text": "Maar juist zij hebben zich ook losgerukt van God. Niemand is trouw."
+      },
+      {
+       "k": "ask",
+       "q": "Wat ontdekt Jeremia bij de leiders?",
+       "options": [
+        "Zij zijn de enigen die eerlijk leven",
+        "Zij willen ook niet naar God luisteren",
+        "Zij hebben de stad al verlaten"
+       ],
+       "answer": 1,
+       "reply": "Kennis hebben van Gods weg is nog niet die weg gaan."
+      }
+     ]
+    },
+    {
+     "title": "Het zal wel meevallen",
+     "ref": "Jeremia 5:10-19",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het volk zegt: God doet niets, ons overkomt geen kwaad. De profeten die waarschuwen, praten in de wind."
+      },
+      {
+       "k": "text",
+       "text": "God antwoordt dat zijn woorden in de mond van Jeremia als vuur worden. Een sterk volk van ver, met een onbekende taal, zal komen."
+      },
+      {
+       "k": "text",
+       "text": "Toch komt er geen volledig einde. En wie vraagt waarom, moet horen: jullie dienden vreemde goden, nu zul je vreemden dienen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat denkt het volk over de waarschuwingen?",
+       "options": [
+        "Ze moeten meteen vluchten",
+        "Alleen de koning loopt gevaar",
+        "Er zal hun niets overkomen"
+       ],
+       "answer": 2,
+       "reply": "Ze voelen zich veilig en nemen God niet serieus."
+      }
+     ]
+    },
+    {
+     "title": "Ogen die niet zien",
+     "ref": "Jeremia 5:20-25",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het volk heeft ogen en oren, maar ziet en hoort niet echt."
+      },
+      {
+       "k": "text",
+       "text": "God legde het zand als grens voor de zee. De golven bruisen, maar komen er niet overheen. Het volk gaat wel over zijn grenzen."
+      },
+      {
+       "k": "text",
+       "text": "God geeft ook op tijd regen en oogst. Toch heeft niemand ontzag voor Hem."
+      }
+     ]
+    },
+    {
+     "title": "Vol bedrog",
+     "ref": "Jeremia 5:26-31",
+     "icon": "crowd",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Sommigen zetten vallen voor mensen, zoals een vogelvanger. Hun huizen zijn vol bedrog en zo worden ze rijk."
+      },
+      {
+       "k": "text",
+       "text": "Wezen en armen krijgen geen recht. Profeten liegen, priesters heersen, en het volk vindt het best zo."
+      },
+      {
+       "k": "ask",
+       "q": "Wie krijgen er geen recht?",
+       "options": [
+        "Wezen en arme mensen",
+        "Profeten en priesters",
+        "Vreemde soldaten"
+       ],
+       "answer": 0,
+       "reply": "Juist de zwaksten, die zichzelf niet kunnen verdedigen, zijn de dupe."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-jeremia_5_volgorde",
+   "q": "Zet de stappen van het hoofdstuk in de goede volgorde",
+   "items": [
+    "Zoeken naar een eerlijk mens",
+    "Het volk zegt dat er niets gebeurt",
+    "De zee blijft binnen haar grens",
+    "Armen en wezen krijgen geen recht"
+   ],
+   "exp": "Eerst de zoektocht (1-9), dan de ontkenning (12), de zee (22) en het onrecht (28).",
+   "passage": {
+    "chapter": 5,
+    "from": 1,
+    "to": 31
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vergelijk de zee met het volk: wie van de twee houdt zich aan de grens?",
+   "passages": [
+    {
+     "chapter": 5,
+     "from": 20,
+     "to": 31
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_5_zee",
+   "kind": "Denkvraag",
+   "q": "Waarom noemt God de grens van de zee?",
+   "options": [
+    "Om te zeggen dat het volk moet gaan varen",
+    "De zee houdt zich aan Gods grens, het volk niet",
+    "Om te laten zien dat er een vloed komt"
+   ],
+   "answer": 1,
+   "exp": "Het beeld zet de wilde zee tegenover een volk dat afwijkt (vers 22-23).",
+   "passage": {
+    "chapter": 5,
+    "from": 22,
+    "to": 23
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_5_vuur2",
+   "kind": "Wie is het?",
+   "q": "In wiens mond maakt God zijn woorden tot vuur?",
+   "options": [
+    "In de mond van de vreemde soldaten",
+    "In de mond van Jeremia",
+    "In de mond van de rijke bedriegers"
+   ],
+   "answer": 1,
+   "exp": "God spreekt tot de profeet die zijn woorden moet doorgeven (vers 14).",
+   "passage": {
+    "chapter": 5,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jeremia_5_koppel",
+   "pairs": [
+    [
+     "De profeten",
+     "spreken leugens"
+    ],
+    [
+     "De rijke bedriegers",
+     "zetten vallen voor mensen"
+    ],
+    [
+     "Het verre volk",
+     "spreekt een onbekende taal"
+    ]
+   ],
+   "exp": "Zo komen de schuld van binnen en het gevaar van buiten in beeld.",
+   "passage": {
+    "chapter": 5,
+    "from": 15,
+    "to": 31
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_5_waar",
+   "kind": "Waar of onwaar",
+   "q": "Het volk protesteert fel tegen de leugens van de profeten.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Het volk heeft het juist graag zo (vers 31).",
+   "passage": {
+    "chapter": 5,
+    "from": 31,
+    "to": 31
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Denk aan Sodom",
+   "body": "In Genesis 18 vraagt Abraham of God de stad Sodom wil sparen om een paar rechtvaardigen. God zegt dat Hij dat zelfs om tien mensen zou doen. Bij Jeruzalem is de lat nog lager: een enkele is genoeg.",
+   "passages": [
+    {
+     "book": "Genesis",
+     "chapter": 18,
+     "from": 32,
+     "to": 32
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Als iemand vandaag door jouw stad zocht naar eerlijkheid, waar zou die die vinden?"
+  }
+ ]
+}

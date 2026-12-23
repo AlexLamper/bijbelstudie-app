@@ -1,0 +1,38 @@
+{"title":"Elia en de weduwe","chapter":17,"book":"1 Koningen","steps":[
+ {"t":"info","stage":"Context","title":"Daar is Elia","body":"Koning Achab dient de afgod Baäl. Veel mensen dachten dat Baäl voor regen zorgde. Juist dan komt de profeet Elia met een boodschap over regen.","facts":[
+  {"icon":"people","label":"Elia","value":"Een profeet uit Tisbe, in het gebied Gilead"},
+  {"icon":"crown","label":"Achab","value":"Koning van Israël, getrouwd met Izebel"},
+  {"icon":"water","label":"Droogte","value":"Zonder regen groeit er niets en komt er honger"}]},
+ {"t":"outline","stage":"Context","title":"Een nieuw deel: Elia","body":"Vanaf hoofdstuk 17 volg je de profeet Elia.","current":2,"parts":[
+  {"icon":"crown","title":"Salomo","range":"1-11","desc":"Koning worden, wijsheid, de tempel en later afgoden."},
+  {"icon":"road","title":"De scheuring","range":"12-16","desc":"Het rijk valt in tweeën."},
+  {"icon":"dove","title":"Elia","range":"17-19","desc":"Droogte en de profeet Elia."},
+  {"icon":"warning","title":"Achab","range":"20-22","desc":"Oorlogen, een wijngaard en het einde van Achab."}]},
+ {"t":"mc","stage":"Context","id":"boek-1-koningen_17_context","kind":"Meerkeuze","q":"Waarom is een boodschap over regen juist nu zo opvallend?","options":["Omdat veel mensen dachten dat Baäl voor regen zorgde","Omdat het in Israël nooit eerder had geregend","Omdat Achab zelf om een droogte had gevraagd"],"answer":0,"exp":"Achab dient Baäl. Elia zegt dat de HEER beslist over dauw en regen (17:1).","passage":{"chapter":17,"from":1,"to":1}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 1 Koningen 17","scenes":[
+  {"title":"Geen dauw, geen regen","ref":"1 Koningen 17:1-7","icon":"water","place":"Cherith","visual":"none","beats":[
+   {"k":"text","text":"Elia zegt tegen Achab: in de komende jaren komt er geen dauw en geen regen, totdat ik het zeg. Hij spreekt namens de HEER, de God van Israël."},
+   {"k":"text","text":"Daarna stuurt God Elia naar de beek Krith, bij de Jordaan. Daar kan hij zich verbergen en uit de beek drinken."},
+   {"k":"text","text":"Raven brengen hem 's morgens en 's avonds brood en vlees. Maar omdat het niet regent, droogt de beek na een tijd op."},
+   {"k":"ask","q":"Hoe komt Elia bij de beek aan eten?","options":["Hij koopt het in een dorp","Raven brengen het hem","Achab stuurt het hem"],"answer":1,"reply":"God had de raven opgedragen voor hem te zorgen."}]},
+  {"title":"Een arme weduwe","ref":"1 Koningen 17:8-16","icon":"bed","place":"Zarephath","visual":"map","mapPlaces":["Sidon"],"beats":[
+   {"k":"text","text":"Nu moet Elia naar Zarfath, bij Sidon, buiten Israël. Bij de poort ziet hij een weduwe hout zoeken. Hij vraagt haar om water en brood."},
+   {"k":"text","text":"Ze heeft alleen nog een handvol meel en een beetje olie. Ze wil er een laatste maaltijd van maken voor haar zoon en zichzelf."},
+   {"k":"text","text":"Elia zegt dat ze niet bang hoeft te zijn. Ze mag eerst iets voor hem bakken. De HEER belooft dat het meel en de olie niet opraken tot het weer regent."},
+   {"k":"text","text":"De vrouw doet wat Elia zegt. Lange tijd hebben zij allemaal te eten."},
+   {"k":"ask","q":"Wat gebeurt er met het meel en de olie?","options":["Ze zijn na een dag op","Ze worden door buren gebracht","Ze raken niet op"],"answer":2,"reply":"Het gaat precies zoals de HEER door Elia had gezegd."}]},
+  {"title":"De zoon wordt ziek","ref":"1 Koningen 17:17-24","icon":"pray","place":"Zarephath","visual":"none","beats":[
+   {"k":"text","text":"Dan wordt de zoon van de vrouw heel ziek, tot hij niet meer ademt. Ze denkt dat Elia gekomen is om haar aan haar schuld te herinneren."},
+   {"k":"text","text":"Elia draagt de jongen naar boven en roept tot de HEER. Hij vraagt of het leven in het kind mag terugkomen."},
+   {"k":"verse","passage":{"chapter":17,"from":22,"to":23}},
+   {"k":"text","text":"Nu weet de vrouw zeker dat Elia een man van God is en dat wat hij namens de HEER zegt waar is."}]}]},
+ {"t":"map","stage":"Verhaallijn","title":"De weg van Elia","focus":["Cherith","Zarephath"],"notes":{"Cherith":"De beek waar raven Elia eten brengen (17:3-6).","Zarephath":"Zarfath, waar Elia bij de weduwe woont (17:9-10)."},"tasks":[{"q":"Waar ontmoet Elia de weduwe?","place":"Zarephath","exp":"Hij ziet haar bij de poort van Zarfath (17:10)."}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-1-koningen_17_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Elia spreekt tot Achab","Raven brengen Elia eten","Elia ontmoet de weduwe","De zoon van de weduwe leeft weer"],"exp":"Eerst de boodschap over de droogte, dan de beek, daarna Zarfath en tenslotte de genezing.","passage":{"chapter":17,"from":1,"to":24}},
+ {"t":"read","stage":"Lezen","wise":"Let op het gesprek bij de poort. Wat vraagt Elia, en wat heeft de vrouw nog in huis?","passages":[{"chapter":17,"from":8,"to":16}]},
+ {"t":"mc","stage":"Begrip","id":"boek-1-koningen_17_beek","kind":"Meerkeuze","q":"Waarom droogt de beek op?","options":["Achab laat het water wegleiden","Er valt geen regen in het land","Elia heeft alles opgedronken"],"answer":1,"exp":"De droogte die Elia aankondigde, treft ook zijn eigen schuilplaats (17:7).","passage":{"chapter":17,"from":7,"to":7}},
+ {"t":"match","stage":"Begrip","id":"boek-1-koningen_17_koppel","pairs":[["De raven","brengen brood en vlees"],["De weduwe","zoekt hout bij de poort"],["Elia","bidt voor het kind"]],"exp":"De raven bij de beek (17:6), de weduwe in Zarfath (17:10) en Elia boven in huis (17:20-21).","passage":{"chapter":17,"from":6,"to":21}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-koningen_17_denk","kind":"Denkvraag","q":"Wat laat dit hoofdstuk zien over de HEER?","options":["Hij zorgt alleen voor koningen en rijke mensen","Hij heeft buiten Israël niets te zeggen","Hij heeft macht over regen, voedsel en leven"],"answer":2,"exp":"Hij houdt de regen tegen, voedt Elia en de weduwe en geeft het kind het leven terug.","passage":{"chapter":17,"from":1,"to":24}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-koningen_17_eerst","kind":"Waar of onwaar","q":"De weduwe heeft genoeg voorraad als Elia haar om brood vraagt.","options":["Waar","Onwaar"],"answer":1,"exp":"Ze heeft alleen nog een handvol meel en een beetje olie (17:12).","passage":{"chapter":17,"from":12,"to":12}},
+ {"t":"info","stage":"Verdieping","title":"Jezus noemt deze weduwe","body":"Zarfath ligt buiten Israël. Jezus wijst daarop: er waren veel weduwen in Israël, maar Elia werd naar deze vrouw gestuurd.","passages":[{"book":"Lukas","chapter":4,"from":25,"to":26}]},
+ {"t":"reflect","stage":"Verdieping","q":"De weduwe deelt terwijl ze bijna niets heeft. Wat maakt delen voor jou moeilijk of juist makkelijk?"}
+]}

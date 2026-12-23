@@ -1,0 +1,35 @@
+{"title":"God zorgt voor Elia","chapter":19,"book":"1 Koningen","steps":[
+ {"t":"info","stage":"Context","title":"Na de Karmel","body":"Op de Karmel liet de HEER zien dat Hij God is. Maar koningin Izebel is woedend als zij hoort wat er met de profeten van Baäl is gebeurd.","facts":[
+  {"icon":"warning","label":"Dreiging","value":"Izebel laat Elia weten dat zij hem wil doden"},
+  {"icon":"mountain","label":"Horeb","value":"De berg van God, ver in het zuiden"},
+  {"icon":"people","label":"Elisa","value":"De man die Elia later gaat opvolgen"}]},
+ {"t":"mc","stage":"Context","id":"boek-1-koningen_19_context","kind":"Meerkeuze","q":"Waarom is Elia in gevaar?","options":["Achab wil hem in het leger hebben","Izebel wil hem doden","Het volk geeft hem de schuld van de honger"],"answer":1,"exp":"Izebel stuurt een boodschapper met een dreigement (19:2).","passage":{"chapter":19,"from":1,"to":2}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 1 Koningen 19","scenes":[
+  {"title":"Op de vlucht","ref":"1 Koningen 19:1-4","icon":"road","place":"Berseba","visual":"none","beats":[
+   {"k":"text","text":"Elia vlucht om zijn leven te redden. In Berseba laat hij zijn knecht achter en hij trekt alleen de woestijn in."},
+   {"k":"text","text":"Daar gaat hij onder een struik zitten. Hij is uitgeput en moedeloos en zegt tegen God dat hij niet meer verder wil."}]},
+  {"title":"Brood en water","ref":"1 Koningen 19:5-8","icon":"food","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Elia valt in slaap. Dan raakt een engel hem aan en zegt dat hij moet eten. Naast zijn hoofd liggen brood en water."},
+   {"k":"text","text":"Na een tweede keer slapen komt de engel terug. Hij zegt dat de reis anders te zwaar is. God geeft hem eerst eten en rust."},
+   {"k":"ask","q":"Wat krijgt Elia eerst, als hij moe en moedeloos is?","options":["Een nieuwe opdracht","Eten, drinken en slaap","Een leger om hem te helpen"],"answer":1,"reply":"De zorg begint heel gewoon, met wat zijn lichaam nodig heeft."}]},
+  {"title":"Op de berg","ref":"1 Koningen 19:9-14","icon":"mountain","place":"Berg Horeb","visual":"none","beats":[
+   {"k":"text","text":"Met die kracht loopt Elia veertig dagen, tot de berg Horeb. In een grot vraagt God wat hij daar doet. Elia zegt dat hij alleen is overgebleven."},
+   {"k":"text","text":"Er komt een harde storm, een aardbeving en een vuur. Maar de HEER is daar niet in."},
+   {"k":"verse","passage":{"chapter":19,"from":12,"to":13}},
+   {"k":"ask","q":"Waarna hoort Elia dat God hem aanspreekt?","options":["Na een zacht, stil geluid","Midden in de storm","Uit het midden van het vuur"],"answer":0,"reply":"Na al het geweld komt de stilte. Dan gaat Elia naar de ingang van de grot."}]},
+  {"title":"Je bent niet alleen","ref":"1 Koningen 19:15-18","icon":"crowd","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God stuurt Elia terug met werk. Hij moet Hazaël en Jehu zalven als koningen, en Elisa als profeet na hem. Zalven is olie op iemand gieten als teken."},
+   {"k":"text","text":"God vertelt ook dat er in Israël nog zevenduizend mensen zijn die niet voor Baäl hebben geknield. Elia is niet de enige."}]},
+  {"title":"Elisa volgt","ref":"1 Koningen 19:19-21","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Elia vindt Elisa terwijl die aan het ploegen is. Hij gooit zijn mantel over hem heen."},
+   {"k":"text","text":"Elisa neemt afscheid met een maaltijd en gaat met Elia mee als zijn helper."}]}]},
+ {"t":"map","stage":"Verhaallijn","title":"Een lange tocht","focus":["Berseba","Berg Horeb"],"notes":{"Berseba":"Hier laat Elia zijn knecht achter (19:3).","Berg Horeb":"De berg van God, waar de HEER met Elia spreekt (19:8-9)."},"tasks":[{"q":"Waar spreekt God met Elia in een grot?","place":"Berg Horeb","exp":"Elia komt na veertig dagen bij de Horeb (19:8-9)."}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-1-koningen_19_volgorde","q":"Zet de stappen van Elia's weg in de goede volgorde","items":["Elia vlucht voor Izebel","Een engel geeft hem eten","God spreekt met hem op de Horeb","Elia roept Elisa"],"exp":"Van de vlucht gaat het naar de zorg in de woestijn, dan de berg en tenslotte Elisa.","passage":{"chapter":19,"from":1,"to":21}},
+ {"t":"read","stage":"Lezen","wise":"Let op hoe geduldig God met Elia omgaat: wat doet de engel, en welke vraag stelt God op de berg?","passages":[{"chapter":19,"from":5,"to":13}]},
+ {"t":"mc","stage":"Begrip","id":"boek-1-koningen_19_alleen","kind":"Waar of onwaar","q":"Elia is echt de enige in Israël die niet voor Baäl knielt.","options":["Waar","Onwaar"],"answer":1,"exp":"God zegt dat er nog zevenduizend mensen zijn die dat niet deden (19:18).","passage":{"chapter":19,"from":18,"to":18}},
+ {"t":"match","stage":"Begrip","id":"boek-1-koningen_19_koppel","pairs":[["De engel","brengt Elia tot eten"],["Izebel","stuurt een boodschapper"],["Elisa","is aan het ploegen"]],"exp":"Izebel dreigt (19:2), de engel zorgt (19:5) en Elisa werkt op het land (19:19).","passage":{"chapter":19,"from":2,"to":19}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-koningen_19_denk","kind":"Denkvraag","q":"Hoe helpt God Elia in dit hoofdstuk?","options":["Hij geeft rust, voedsel, nieuw werk en mensen om hem heen","Hij laat Izebel meteen verdwijnen, zodat Elia niets meer hoeft","Hij zegt dat Elia voortaan in de woestijn mag blijven wonen"],"answer":0,"exp":"Eerst zorg voor zijn lichaam, dan een gesprek, een opdracht en een helper (19:5-21).","passage":{"chapter":19,"from":5,"to":21}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-koningen_19_stil","kind":"Meerkeuze","q":"Waarin was de HEER niet, toen Elia op de berg stond?","options":["In de zachte stilte en in wat Hij daarna zei","In de storm, de aardbeving en het vuur","In de opdracht om Elisa te roepen"],"answer":1,"exp":"Storm, aardbeving en vuur gaan voorbij, maar de HEER is daar niet in (19:11-12).","passage":{"chapter":19,"from":11,"to":12}},
+ {"t":"info","stage":"Verdieping","title":"Paulus denkt aan Elia","body":"Paulus haalt dit verhaal aan in de brief aan de Romeinen. Zoals er toen mensen overbleven die God trouw waren, zo is dat volgens hem ook in zijn tijd.","passages":[{"book":"Romeinen","chapter":11,"from":2,"to":5}]},
+ {"t":"reflect","stage":"Verdieping","q":"God begint bij Elia met slapen en eten. Wat helpt jou om weer op krachten te komen na een zware tijd?"}
+]}

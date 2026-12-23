@@ -1,0 +1,41 @@
+{"title":"Oorlog met Syrië","chapter":20,"book":"1 Koningen","steps":[
+ {"t":"info","stage":"Context","title":"Een machtige vijand","body":"Benhadad, de koning van Syrië, omsingelt Samaria, de hoofdstad van Israël. Hij heeft een groot leger en veel koningen bij zich.","facts":[
+  {"icon":"crown","label":"Benhadad","value":"Koning van Syrië, het land ten noordoosten van Israël"},
+  {"icon":"crown","label":"Achab","value":"Koning van Israël, die eerder Baäl ging dienen"},
+  {"icon":"scroll","label":"Profeten","value":"Zij komen Achab namens de HEER toespreken"}]},
+ {"t":"outline","stage":"Context","title":"Het laatste deel: Achab","body":"De laatste drie hoofdstukken draaien om koning Achab.","current":3,"parts":[
+  {"icon":"crown","title":"Salomo","range":"1-11","desc":"Koning worden, wijsheid, de tempel en later afgoden."},
+  {"icon":"road","title":"De scheuring","range":"12-16","desc":"Het rijk valt in tweeën."},
+  {"icon":"dove","title":"Elia","range":"17-19","desc":"Droogte en de profeet Elia."},
+  {"icon":"warning","title":"Achab","range":"20-22","desc":"Oorlogen, een wijngaard en het einde van Achab."}]},
+ {"t":"mc","stage":"Context","id":"boek-1-koningen_20_context","kind":"Meerkeuze","q":"Wat is de situatie aan het begin?","options":["Syrië omsingelt de stad Samaria","Israël valt het land Syrië binnen","Juda en Israël vechten met elkaar"],"answer":0,"exp":"Benhadad trekt met zijn leger op en belegert Samaria (20:1).","passage":{"chapter":20,"from":1,"to":1}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 1 Koningen 20","scenes":[
+  {"title":"Steeds hogere eisen","ref":"1 Koningen 20:1-12","icon":"warning","place":"Samaria","visual":"none","beats":[
+   {"k":"text","text":"Benhadad eist het zilver, het goud, de vrouwen en de kinderen van Achab op. Achab stemt toe."},
+   {"k":"text","text":"Dan wil Benhadad nog meer: zijn mannen mogen de huizen doorzoeken en meenemen wat ze willen. De oudsten raden Achab aan om te weigeren."},
+   {"k":"text","text":"Benhadad dreigt. Achab antwoordt met een spreuk: juich niet voordat de strijd voorbij is."},
+   {"k":"ask","q":"Wat raden de oudsten en het volk aan?","options":["Niet toegeven aan de nieuwe eis","Snel uit de stad vluchten","Hulp vragen aan koning Benhadad"],"answer":0,"reply":"Daarom zegt Achab tegen de boodschappers dat hij dit niet kan doen."}]},
+  {"title":"Onverwachte overwinning","ref":"1 Koningen 20:13-21","icon":"crowd","place":"Samaria","visual":"none","beats":[
+   {"k":"text","text":"Een profeet komt bij Achab. De HEER zal het grote leger in zijn hand geven, zodat Achab zal weten wie de HEER is."},
+   {"k":"text","text":"Een kleine groep jonge mannen gaat voorop. Benhadad zit dronken in zijn tent. De Syriërs vluchten en Benhadad ontsnapt op een paard."}]},
+  {"title":"Een God van de bergen?","ref":"1 Koningen 20:22-30","icon":"mountain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dienaren van Benhadad zeggen dat de God van Israël alleen in de bergen sterk is. Daarom willen zij de volgende keer op vlak land vechten."},
+   {"k":"text","text":"Een jaar later komt het leger terug. Israël lijkt klein, als twee kuddetjes geiten. Toch wint Israël, zoals de man van God had gezegd. Zo moet Israël weten dat Hij de HEER is, ook op vlak land."},
+   {"k":"ask","q":"Waarom geeft de HEER Israël ook op het vlakke land de overwinning?","options":["Omdat Israël nu het grootste leger heeft","Om te laten zien dat Hij de HEER is, overal","Omdat Achab alle afgoden heeft weggedaan"],"answer":1,"reply":"De Syriërs dachten dat zijn macht een grens had. Dat is niet zo."}]},
+  {"title":"Achab laat hem gaan","ref":"1 Koningen 20:31-34","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dienaren van Benhadad komen in rouwkleding smeken om zijn leven. Achab noemt hem zijn broeder."},
+   {"k":"text","text":"Benhadad belooft steden terug te geven. De twee koningen sluiten een verbond en Achab laat hem vrij."}]},
+  {"title":"Achab velt zijn eigen oordeel","ref":"1 Koningen 20:35-43","icon":"scroll","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Een profeet laat zich verwonden en vermomt zich. Hij vertelt de koning dat hij een gevangene moest bewaken, maar dat die ontsnapt is."},
+   {"k":"text","text":"Achab zegt dat de straf terecht is. Dan doet de profeet de vermomming af."},
+   {"k":"verse","passage":{"chapter":20,"from":42,"to":42}},
+   {"k":"text","text":"Achab gaat somber en boos naar huis."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-1-koningen_20_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Benhadad stelt zijn eisen","Israël wint bij Samaria","De Syriërs komen een jaar later terug","Achab laat Benhadad vrij"],"exp":"Na de eisen volgt de eerste overwinning, dan de tweede strijd en het verbond.","passage":{"chapter":20,"from":1,"to":34}},
+ {"t":"read","stage":"Lezen","wise":"Volg het verhaal van de vermomde profeet. Op welk moment merkt Achab dat het over hemzelf gaat?","passages":[{"chapter":20,"from":38,"to":43}]},
+ {"t":"mc","stage":"Begrip","id":"boek-1-koningen_20_berg","kind":"Meerkeuze","q":"Wat denken de dienaren van Benhadad over de God van Israël?","options":["Dat Hij helemaal niet bestaat","Dat Hij alleen in de bergen sterk is","Dat Hij aan de kant van Syrië staat"],"answer":1,"exp":"Daarom stellen zij voor om op het vlakke land te vechten (20:23).","passage":{"chapter":20,"from":23,"to":23}},
+ {"t":"match","stage":"Begrip","id":"boek-1-koningen_20_koppel","pairs":[["De oudsten","raden Achab aan te weigeren"],["Benhadad","ontsnapt op een paard"],["De vermomde man","blijkt een profeet te zijn"]],"exp":"Je ziet de oudsten in vers 8, de vlucht in vers 20 en de profeet in vers 41.","passage":{"chapter":20,"from":8,"to":41}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-koningen_20_denk","kind":"Denkvraag","q":"Waarom vertelt de profeet eerst een verhaal aan de koning?","options":["Zo geeft Achab zelf het oordeel over zijn daad","Zo hoopt de profeet geld van hem te krijgen","Zo wil de profeet Benhadad opnieuw gevangennemen"],"answer":0,"exp":"Achab zegt dat de bewaker schuldig is. Daarna blijkt dat het over hem gaat (20:40-42).","passage":{"chapter":20,"from":40,"to":42}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-koningen_20_spot","kind":"Meerkeuze","q":"Wat bedoelt Achab met zijn antwoord op het dreigement van Benhadad?","options":["Geef alles maar op voordat het te laat is","Een koning moet altijd het eerst aanvallen","Schep niet op voordat de strijd gestreden is"],"answer":2,"exp":"Wie zich klaarmaakt voor de strijd heeft nog niet gewonnen (20:11).","passage":{"chapter":20,"from":11,"to":11}},
+ {"t":"info","stage":"Verdieping","title":"Een verhaal als spiegel","body":"Ook koning David kreeg van een profeet een verhaal te horen. Hij sprak een oordeel uit en ontdekte toen dat hij zelf die man was.","passages":[{"book":"2 Samuël","chapter":12,"from":1,"to":7}]},
+ {"t":"reflect","stage":"Verdieping","q":"Achab ziet de fout bij een ander sneller dan bij zichzelf. Herken je dat? Wanneer merkte jij dat?"}
+]}

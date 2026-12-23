@@ -1,0 +1,32 @@
+{"title":"Pijlen bij een sterfbed","chapter":13,"book":"2 Koningen","steps":[
+ {"t":"info","stage":"Context","title":"Een volk onder druk","body":"We zijn weer in Israël, het noordelijke rijk. Syrië is veel sterker en onderdrukt het volk. De profeet Elisa, die lang geleden Elia opvolgde, is nu ziek.","facts":[
+  {"icon":"crown","label":"Joahaz","value":"Zoon van Jehu en koning van Israël"},
+  {"icon":"crown","label":"Joas","value":"Zoon van Joahaz. In Juda was er ook een koning Joas"},
+  {"icon":"scroll","label":"Elisa","value":"Profeet, iemand die namens God spreekt"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-koningen_13_context","kind":"Meerkeuze","q":"Welk volk onderdrukt Israël in deze tijd?","options":["Syrië","Egypte","Juda"],"answer":0,"exp":"De koning van Syrië maakt Israël het leven zwaar.","passage":{"chapter":13,"from":3,"to":3}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Koningen 13","scenes":[
+  {"title":"Een gebed dat gehoord wordt","ref":"2 Koningen 13:1-9","icon":"pray","place":"Samaria","visual":"none","beats":[
+   {"k":"text","text":"Koning Joahaz doet wat slecht is in de ogen van de HEER. God geeft Israël daarom in de macht van Syrië."},
+   {"k":"text","text":"Dan bidt Joahaz tot de HEER. God ziet hoe zwaar Israël het heeft, verhoort hem en geeft een redder."},
+   {"k":"text","text":"Toch laat het volk de oude zonden niet los. Van het leger blijft maar weinig over."},
+   {"k":"ask","q":"Waarom verhoort de HEER het gebed van Joahaz?","options":["Joahaz heeft alle afgoden weggedaan","Hij ziet de onderdrukking van Israël","Joahaz heeft een groot offer gebracht"],"answer":1,"reply":"De tekst noemt als reden dat God ziet hoe Israël onderdrukt wordt."}]},
+  {"title":"De pijl van redding","ref":"2 Koningen 13:10-17","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Koning Joas bezoekt de zieke Elisa en huilt. Hij noemt hem zijn vader, de wagen en de ruiters van Israël. Hij ziet in de profeet de echte kracht van het land."},
+   {"k":"text","text":"Elisa laat de koning een pijl door het raam naar het oosten schieten. Zijn eigen handen liggen op die van de koning."},
+   {"k":"verse","passage":{"chapter":13,"from":17,"to":17}}]},
+  {"title":"Drie keer slaan","ref":"2 Koningen 13:18-19","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan moet de koning met de pijlen op de grond slaan. Hij slaat drie keer en houdt op."},
+   {"k":"text","text":"Elisa is boos. Bij vijf of zes keer zou Joas Syrië helemaal hebben verslagen. Nu zal hij maar drie keer winnen."},
+   {"k":"ask","q":"Wat betekent het dat Joas na drie keer stopt?","options":["Hij zal Syrië helemaal verslaan","Hij zal nooit meer tegen Syrië vechten","Zijn overwinning op Syrië blijft beperkt"],"answer":2,"reply":"Drie slagen, drie overwinningen. Het had volledig kunnen zijn."}]},
+  {"title":"Leven en trouw","ref":"2 Koningen 13:20-25","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Elisa sterft. Later wordt een dode man haastig in zijn graf gelegd. Als hij Elisa's beenderen raakt, wordt hij levend en staat op."},
+   {"k":"text","text":"God blijft Israël genadig, om zijn verbond met Abraham, Izak en Jakob. Een verbond is een vaste belofte."},
+   {"k":"text","text":"Joas verslaat de Syriërs drie keer en krijgt steden van Israël terug."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-2-koningen_13_volgorde","q":"In welke volgorde gebeurt dit?","items":["Joas huilt bij de zieke Elisa","De koning schiet een pijl door het raam","De koning slaat drie keer op de grond","Een dode wordt levend in Elisa's graf"],"exp":"Ook na zijn dood blijkt dat de God van Elisa leven geeft.","passage":{"chapter":13,"from":14,"to":21}},
+ {"t":"read","stage":"Lezen","wise":"Zoek in deze verzen de woorden die iets over Gods houding zeggen. Wat noemt de schrijver als reden voor zijn geduld?","passages":[{"chapter":13,"from":22,"to":25}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-koningen_13_genade","kind":"Meerkeuze","q":"Waarom verwerpt God Israël nog niet?","options":["Vanwege zijn verbond met Abraham, Izak en Jakob","Omdat de koningen van Israël nu trouw zijn","Omdat het leger van Israël zo sterk is"],"answer":0,"exp":"Gods trouw aan zijn belofte draagt het volk, niet het gedrag van de koningen.","passage":{"chapter":13,"from":23,"to":23}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-koningen_13_wagen","kind":"Denkvraag","q":"Wat bedoelt Joas als hij Elisa de wagen en ruiters van Israël noemt?","options":["Elisa was vroeger bevelhebber in het leger","Zonder de profeet voelt het land zich weerloos","Elisa bezit veel paarden en wagens"],"answer":1,"exp":"Wagens en ruiters staan voor militaire kracht. De koning ziet die kracht in de man van God.","passage":{"chapter":13,"from":14,"to":14}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-koningen_13_waar","kind":"Waar of onwaar","q":"Na de redding laat Israël de oude zonden helemaal achter zich.","options":["Waar","Onwaar"],"answer":1,"exp":"God redt, maar het volk blijft in de zonden van Jerobeam doorgaan.","passage":{"chapter":13,"from":5,"to":6}},
+ {"t":"match","stage":"Begrip","id":"boek-2-koningen_13_koppel","pairs":[["Joahaz","Bidt in grote nood"],["Joas","Schiet met de boog"],["Benhadad","Zoon van Hazaël"]],"exp":"Twee koningen van Israël en een koning van Syrië.","passage":{"chapter":13,"from":4,"to":24}},
+ {"t":"info","stage":"Verdieping","title":"Een patroon uit Richteren","body":"Zonde, onderdrukking, gebed en een redder: dat patroon keert in het boek Richteren steeds terug. Ook hier redt God een volk dat het niet verdiend heeft. De schrijver noemt de redder niet bij naam. De aandacht gaat naar wie hem geeft."},
+ {"t":"reflect","stage":"Verdieping","q":"Joas hield op toen hij dacht dat het genoeg was. Waar stop jij soms te vroeg, en waar juist niet?"}]}

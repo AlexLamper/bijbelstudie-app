@@ -1,0 +1,32 @@
+{"title":"Tranen, een teken en bezoek","chapter":20,"book":"2 Koningen","steps":[
+ {"t":"info","stage":"Context","title":"De koning zelf in nood","body":"Na het verhaal over het beleg volgen twee gebeurtenissen uit het leven van Hizkia: een dodelijke ziekte en bezoek uit een ver land.","facts":[{"icon":"heal","label":"Zweer","value":"Een ontstoken plek op het lichaam"},{"icon":"road","label":"Babel","value":"Een land ver weg, later de grote vijand van Juda"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-koningen_20_context","kind":"Meerkeuze","q":"Over wie gaan de twee gebeurtenissen in dit hoofdstuk?","options":["Over koning Sanherib","Over de profeet Elisa","Over koning Hizkia"],"answer":2,"exp":"Het gaat om Hizkia: zijn ziekte en zijn gasten uit Babel.","passage":{"chapter":20,"from":1,"to":12}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Koningen 20","scenes":[
+  {"title":"Met het gezicht naar de muur","ref":"2 Koningen 20:1-7","icon":"bed","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Hizkia is doodziek. Jesaja zegt namens de HEER dat hij zaken moet regelen, want hij zal sterven."},
+   {"k":"text","text":"Hizkia draait zich naar de muur, bidt en huilt heel erg. Hij vraagt de HEER te denken aan zijn trouwe leven."},
+   {"k":"text","text":"Jesaja is nog niet weg als de HEER hem terugstuurt. De boodschap: Ik heb je gebed gehoord en je tranen gezien."},
+   {"k":"ask","q":"Wat verandert er na het gebed van Hizkia?","options":["Hij hoort dat hij toch zal genezen","Hij krijgt een andere profeet","Zijn zoon wordt meteen koning"],"answer":0,"reply":"Hij krijgt vijftien jaar erbij, en de stad wordt beschermd."},
+   {"k":"text","text":"Jesaja laat een klomp vijgen op de zweer leggen, en Hizkia geneest."}]},
+  {"title":"De schaduw keert om","ref":"2 Koningen 20:8-11","icon":"calendar","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Hizkia vraagt om een teken. Hij mag kiezen: de schaduw op de zonnewijzer of trap van Achaz gaat tien treden vooruit of terug."},
+   {"k":"text","text":"Vooruit lijkt Hizkia gemakkelijk, want die kant gaat een schaduw altijd op. Hij kiest daarom voor terug."},
+   {"k":"ask","q":"Waarom kiest Hizkia voor een schaduw die teruggaat?","options":["Dan is het weer koeler in de stad","Vooruitgaan doet een schaduw vanzelf al","Jesaja zegt dat hij dat moet kiezen"],"answer":1,"reply":"Een schaduw die terugloopt, kan niet gewoon de loop van de dag zijn."},
+   {"k":"text","text":"Jesaja bidt, en de HEER laat de schaduw teruggaan."}]},
+  {"title":"Alles laten zien","ref":"2 Koningen 20:12-19","icon":"house","place":"Babel","visual":"map","beats":[
+   {"k":"text","text":"De koning van Babel heeft van de ziekte gehoord en stuurt brieven en een geschenk. Hizkia toont zijn gasten al zijn schatten en wapens."},
+   {"k":"text","text":"Jesaja vraagt door: wie waren dat, en wat hebben ze gezien? Dan zegt hij dat al die schatten ooit naar Babel gaan."},
+   {"k":"text","text":"Ook nakomelingen van Hizkia zullen daar als dienaren in het paleis komen."},
+   {"k":"ask","q":"Wat voorspelt Jesaja na het bezoek?","options":["Babel zal Juda helpen tegen Assyrië","Hizkia zal opnieuw ziek worden","De schatten en nakomelingen gaan naar Babel"],"answer":2,"reply":"De gasten van nu horen bij het land dat later alles zal meenemen."},
+   {"k":"text","text":"Hizkia noemt het woord van de HEER goed. Hij denkt erbij dat er in zijn eigen tijd vrede zal zijn."}]},
+  {"title":"Water in de stad","ref":"2 Koningen 20:20-21","icon":"water","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"De schrijver noemt nog een groot werk: Hizkia liet een vijver en een waterleiding maken om water in de stad te brengen."},
+   {"k":"text","text":"Daarna sterft Hizkia. Zijn zoon Manasse wordt koning."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-2-koningen_20_volgorde","q":"In welke volgorde gebeurt dit?","items":["Hizkia huilt en bidt","De schaduw gaat terug","Gasten uit Babel zien de schatten","Manasse volgt zijn vader op"],"exp":"Ziekte en gebed, het teken, het bezoek en dan de opvolging.","passage":{"chapter":20,"from":2,"to":21}},
+ {"t":"read","stage":"Lezen","wise":"Lees het gesprek tussen Jesaja en de koning. Kijk hoe vragen en antwoorden elkaar opvolgen voordat het zware woord komt.","passages":[{"chapter":20,"from":14,"to":19}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-koningen_20_gezien","kind":"Meerkeuze","q":"Wat zegt de HEER dat Hij bij Hizkia heeft gehoord en gezien?","options":["Zijn gebed en zijn tranen","Zijn schatten en zijn wapens","Zijn brieven en zijn geschenken"],"answer":0,"exp":"De HEER reageert op het gebed en het verdriet van de koning.","passage":{"chapter":20,"from":5,"to":5}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-koningen_20_vijgen","kind":"Waar of onwaar","q":"Bij de genezing van Hizkia wordt ook een middel gebruikt.","options":["Waar","Onwaar"],"answer":0,"exp":"Waar. De klomp vijgen op de zweer hoort bij zijn genezing.","passage":{"chapter":20,"from":7,"to":7}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-koningen_20_denk","kind":"Denkvraag","q":"Waarom is het bezoek uit Babel belangrijk voor de rest van het boek?","options":["Het maakt een einde aan de macht van Babel","Het wijst vooruit naar de wegvoering naar Babel","Het bewijst dat Assyrië verslagen is door Babel"],"answer":1,"exp":"Jesaja zegt dat de schatten en nakomelingen van Hizkia later naar Babel gaan.","passage":{"chapter":20,"from":17,"to":18}},
+ {"t":"match","stage":"Begrip","id":"boek-2-koningen_20_koppel","pairs":[["Vijgen","op de zweer gelegd"],["Schaduw","gaat terug als teken"],["Waterleiding","bouwwerk van Hizkia"]],"exp":"Drie dingen die bij het slot van Hizkia's leven horen.","passage":{"chapter":20,"from":7,"to":20}},
+ {"t":"info","stage":"Verdieping","title":"Een tunnel voor water","body":"Kronieken vertelt dat Hizkia het water van de bron Gihon naar de westkant van de stad van David leidde. Zo'n voorziening was van levensbelang als een vijand de stad omsingelde.","passages":[{"book":"2 Kronieken","chapter":32,"from":30,"to":30}]},
+ {"t":"reflect","stage":"Verdieping","q":"Hizkia lijkt tevreden met vrede in zijn eigen tijd. Hoeveel denk jij na over wat er na jou komt?"}]}

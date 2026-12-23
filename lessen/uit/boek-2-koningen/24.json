@@ -1,0 +1,29 @@
+{"title":"Babel neemt mee","chapter":24,"book":"2 Koningen","steps":[
+ {"t":"info","stage":"Context","title":"Een nieuwe grootmacht","body":"Na Assyrië en Egypte is nu Babel de baas. Juda is een klein land dat tussen grote rijken in zit.","facts":[{"icon":"crown","label":"Nebukadnezar","value":"Koning van Babel"},{"icon":"warning","label":"Belegeren","value":"Een stad met een leger insluiten tot zij zich overgeeft"},{"icon":"road","label":"Wegvoeren","value":"Mensen dwingen in een vreemd land te gaan wonen"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-koningen_24_context","kind":"Meerkeuze","q":"Wat betekent het als een stad wordt belegerd?","options":["De stad krijgt een nieuwe muur","Een leger sluit de stad in","De inwoners vieren een feest"],"answer":1,"exp":"Bij een beleg omsingelt een leger de stad tot zij zich overgeeft.","passage":{"chapter":24,"from":10,"to":11}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Koningen 24","scenes":[
+  {"title":"Jojakim komt in opstand","ref":"2 Koningen 24:1-7","icon":"warning","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Koning Jojakim dient eerst Nebukadnezar, maar na drie jaar komt hij in opstand. Dan trekken benden uit verschillende volken tegen Juda op."},
+   {"k":"text","text":"De schrijver zegt dat de HEER hen stuurt, zoals de profeten hadden aangekondigd."},
+   {"k":"text","text":"Als reden noemt hij de zonden van Manasse, vooral het vergieten van onschuldig bloed."},
+   {"k":"ask","q":"Wie zit er volgens de schrijver achter deze aanvallen?","options":["De HEER, die ze had aangekondigd","Alleen de koning van Egypte","De zoon van Jojakim"],"answer":0,"reply":"De schrijver ziet meer dan politiek. Wat de profeten zeiden, gebeurt nu."},
+   {"k":"text","text":"Jojakim sterft en zijn zoon Jojachin volgt hem op. De koning van Egypte komt niet meer uit zijn land, want Babel heeft veel van zijn gebied ingenomen."}]},
+  {"title":"Drie maanden koning","ref":"2 Koningen 24:8-12","icon":"crown","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Jojachin is achttien en regeert maar drie maanden. Ook hij doet wat slecht is in de ogen van de HEER."},
+   {"k":"text","text":"Het leger van Babel belegert Jeruzalem. Jojachin gaat de stad uit, samen met zijn moeder en zijn hof, en wordt gevangen genomen."},
+   {"k":"ask","q":"Hoe eindigt het beleg voor Jojachin?","options":["Hij vlucht in de nacht naar Egypte","Hij verslaat het leger bij de poort","Hij gaat naar buiten en wordt gevangen"],"answer":2,"reply":"Hij geeft zich over aan de koning van Babel."}]},
+  {"title":"De eerste grote leegloop","ref":"2 Koningen 24:13-16","icon":"road","place":"Babel","visual":"map","beats":[
+   {"k":"text","text":"Nebukadnezar haalt de schatten uit de tempel en het paleis weg en hakt de gouden voorwerpen van Salomo stuk."},
+   {"k":"text","text":"Leiders, soldaten en vakmensen zoals smeden moeten mee naar Babel. De armste mensen blijven achter."},
+   {"k":"ask","q":"Wie mogen er in het land blijven?","options":["De dapperste soldaten","De armsten van het volk","De timmerlieden en smeden"],"answer":1,"reply":"Wie kon vechten, leiden of bouwen, moet mee."}]},
+  {"title":"Zedekia","ref":"2 Koningen 24:17-20","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Babel maakt Mattanja, een oom van Jojachin, koning en geeft hem de naam Zedekia."},
+   {"k":"text","text":"Zedekia doet ook wat slecht is. Later komt hij in opstand tegen Babel."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-2-koningen_24_volgorde","q":"Wat volgt op wat?","items":["Jojakim komt in opstand","Jojachin geeft zich over","Schatten en mensen gaan naar Babel","Zedekia wordt koning"],"exp":"Opstand, overgave, wegvoering en een koning die Babel zelf kiest.","passage":{"chapter":24,"from":1,"to":17}},
+ {"t":"read","stage":"Lezen","wise":"Maak bij het lezen een lijstje van wie en wat de stad verlaat. Bedenk daarna wat er overblijft.","passages":[{"chapter":24,"from":10,"to":17}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-koningen_24_reden","kind":"Meerkeuze","q":"Welke reden geeft de schrijver voor de ramp over Juda?","options":["De zonden van Manasse en het onschuldige bloed","Te weinig paarden en wagens in het leger","Een ruzie tussen Egypte en Assyrië"],"answer":0,"exp":"Vers 3 en 4 wijzen terug naar Manasse.","passage":{"chapter":24,"from":3,"to":4}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-koningen_24_zedekia","kind":"Wie is het?","q":"Wie geeft de nieuwe koning de naam Zedekia?","options":["De profeet van de tempel","Zijn neef Jojachin","De koning van Babel"],"answer":2,"exp":"Babel kiest de koning en geeft hem een nieuwe naam. Zo blijkt wie de macht heeft.","passage":{"chapter":24,"from":17,"to":17}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-koningen_24_waar","kind":"Waar of onwaar","q":"De koning van Egypte komt Juda helpen en jaagt Babel weg.","options":["Waar","Onwaar"],"answer":1,"exp":"Onwaar. De koning van Egypte komt niet meer uit zijn land.","passage":{"chapter":24,"from":7,"to":7}},
+ {"t":"match","stage":"Begrip","id":"boek-2-koningen_24_koppel","pairs":[["Jojakim","eerst dienaar, dan opstandig"],["Jojachin","weggevoerd naar Babel"],["Zedekia","oom die koning wordt"]],"exp":"Drie koningen kort na elkaar.","passage":{"chapter":24,"from":1,"to":17}},
+ {"t":"info","stage":"Verdieping","title":"Een brief aan de ballingen","body":"De profeet Jeremia schrijft later aan de weggevoerde mensen. Zij mogen in Babel huizen bouwen, tuinen planten en bidden voor de vrede van de stad. Hun verhaal is daar niet afgelopen.","passages":[{"book":"Jeremia","chapter":29,"from":4,"to":7}]},
+ {"t":"reflect","stage":"Verdieping","q":"Stel je voor dat je in een paar dagen je huis en land moet verlaten. Wat zou jij het meest missen?"}]}

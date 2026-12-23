@@ -1,0 +1,31 @@
+{"title":"De verborgen prins","chapter":11,"book":"2 Koningen","steps":[
+ {"t":"info","stage":"Context","title":"Het koningshuis in gevaar","body":"Dit verhaal speelt in Juda, het zuidelijke rijk. Daar regeren de nakomelingen van David. God had beloofd dat die lijn zou blijven. Nu lijkt ze te verdwijnen.","facts":[
+  {"icon":"crown","label":"Athalia","value":"De moeder van de gestorven koning Ahazia"},
+  {"icon":"family","label":"Joas","value":"Een kleine zoon van Ahazia"},
+  {"icon":"pray","label":"Jojada","value":"Een priester in het huis van de HEER"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-koningen_11_context","kind":"Wie is het?","q":"Ik ben priester in het huis van de HEER. Wie ben ik?","options":["Jojada","Joas","Ahazia"],"answer":0,"exp":"Jojada is de priester die in dit hoofdstuk het plan leidt.","passage":{"chapter":11,"from":4,"to":4}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Koningen 11","scenes":[
+  {"title":"Een kind wordt gered","ref":"2 Koningen 11:1-3","icon":"family","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Athalia ziet dat haar zoon, de koning, dood is. Dan laat ze de hele koninklijke familie ombrengen. Zelf gaat ze regeren."},
+   {"k":"text","text":"Joseba, de zus van koning Ahazia, haalt de kleine Joas stiekem weg. Ze verbergt hem met zijn verzorgster."},
+   {"k":"text","text":"Zes jaar lang blijft het kind verborgen in het huis van de HEER. Intussen regeert Athalia over het land."},
+   {"k":"ask","q":"Waarom is Joseba's daad zo belangrijk?","options":["Zij wordt daardoor zelf koningin","Zonder haar was er geen zoon van de koning meer over","Zij zorgt dat Athalia uit het land vlucht"],"answer":1,"reply":"Athalia wilde de hele familie uitroeien. Door Joseba blijft er één kind in leven."}]},
+  {"title":"Het plan van Jojada","ref":"2 Koningen 11:4-11","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"In het zevende jaar roept Jojada de bevelhebbers van de wacht. Hij laat hen trouw zweren en toont hun de zoon van de koning."},
+   {"k":"text","text":"Hij verdeelt de wachten op de sabbat, de rustdag. Gewapende mannen staan rond het kind. Ze krijgen speren en schilden die nog van koning David waren."}]},
+  {"title":"Leve de koning","ref":"2 Koningen 11:12-16","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Jojada brengt Joas naar buiten. Hij zet hem de kroon op en geeft hem het getuigenis. Veel uitleggers denken dat dit een tekst met Gods regels is."},
+   {"k":"verse","passage":{"chapter":11,"from":12,"to":12}},
+   {"k":"text","text":"Athalia hoort het lawaai en komt kijken. Ze scheurt haar kleren en roept dat het verraad is. Ze wordt buiten de tempel gebracht en gedood."},
+   {"k":"ask","q":"Waarom brengt men Athalia eerst naar buiten?","options":["Ze mag niet in het huis van de HEER gedood worden","Het volk wil haar de stad uit dragen","Jojada wil haar laten ontsnappen"],"answer":0,"reply":"De priester wil niet dat er in het huis van de HEER bloed vloeit."}]},
+  {"title":"Opnieuw beginnen","ref":"2 Koningen 11:17-21","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Jojada sluit een verbond, een plechtige afspraak: tussen de HEER, de koning en het volk, zodat het volk weer van de HEER zal zijn."},
+   {"k":"text","text":"Het volk breekt het huis van de afgod Baäl af. Daarna komt Joas op de troon. De stad wordt rustig. De nieuwe koning is zeven jaar oud."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-2-koningen_11_volgorde","q":"Wat gebeurt er eerst en wat daarna?","items":["Joseba verbergt Joas","Jojada laat de wachten trouw zweren","Joas krijgt de kroon","Het huis van Baäl wordt afgebroken"],"exp":"Van een verborgen kind naar een gekroonde koning en een vernieuwd volk.","passage":{"chapter":11,"from":1,"to":18}},
+ {"t":"read","stage":"Lezen","wise":"Stel je voor dat je in de menigte staat. Wie zijn er blij, wie is er geschokt, en wat wordt er na de kroning beloofd?","passages":[{"chapter":11,"from":12,"to":18}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-koningen_11_verbond","kind":"Meerkeuze","q":"Wat is het doel van het verbond dat Jojada sluit?","options":["Dat Juda zich aansluit bij Israël","Dat de wachten voortaan regeren","Dat het volk weer van de HEER zal zijn"],"answer":2,"exp":"Het gaat om meer dan een nieuwe koning: het volk keert terug naar de HEER.","passage":{"chapter":11,"from":17,"to":17}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-koningen_11_waar","kind":"Waar of onwaar","q":"Athalia weet al die jaren dat Joas in de tempel verborgen is.","options":["Waar","Onwaar"],"answer":1,"exp":"Het kind werd juist voor haar verborgen, zodat het niet gedood zou worden.","passage":{"chapter":11,"from":2,"to":3}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-koningen_11_denk","kind":"Denkvraag","q":"Waarom is dit verhaal meer dan een wisseling van de macht?","options":["De lijn van David blijft door dit ene kind bestaan","De priester wordt voortaan de koning van Juda","Het noorden en het zuiden worden weer één rijk"],"answer":0,"exp":"God had David beloofd dat zijn huis zou blijven. Dat hing hier aan een klein kind.","passage":{"chapter":11,"from":1,"to":3}},
+ {"t":"match","stage":"Begrip","id":"boek-2-koningen_11_koppel","pairs":[["Athalia","Grijpt de macht"],["Joseba","Verbergt de prins"],["Mattan","Priester van Baäl"]],"exp":"Drie mensen met elk een eigen rol in dit verhaal.","passage":{"chapter":11,"from":1,"to":18}},
+ {"t":"info","stage":"Verdieping","title":"Een lamp voor David","body":"Eerder in dit boek staat dat God Juda niet wilde vernietigen omwille van David: Hij had hem een lamp beloofd voor zijn nakomelingen. Die belofte gaat terug op wat God tegen David zei. In hoofdstuk 11 brandt dat lampje heel klein.","passages":[{"book":"2 Koningen","chapter":8,"from":19,"to":19},{"book":"2 Samuël","chapter":7,"from":16,"to":16}]},
+ {"t":"reflect","stage":"Verdieping","q":"Zes jaar lang lijkt er niets te veranderen, terwijl er iets verborgen groeit. Hoe ga jij om met een tijd van wachten?"}]}

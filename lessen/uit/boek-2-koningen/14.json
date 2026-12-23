@@ -1,0 +1,30 @@
+{"title":"De distel en de ceder","chapter":14,"book":"2 Koningen","steps":[
+ {"t":"info","stage":"Context","title":"Twee rijken naast elkaar","body":"Juda in het zuiden en Israël in het noorden hebben elk een eigen koning. Dit hoofdstuk vertelt over Amazia van Juda en later over Jerobeam de tweede van Israël.","facts":[
+  {"icon":"crown","label":"Amazia","value":"Koning van Juda"},
+  {"icon":"crown","label":"Joas","value":"Koning van Israël"},
+  {"icon":"book","label":"Wetboek van Mozes","value":"De wet die een koning hoort te volgen"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-koningen_14_context","kind":"Meerkeuze","q":"Over welk rijk regeert Amazia?","options":["Israël","Juda","Syrië"],"answer":1,"exp":"Amazia is koning van Juda, met Jeruzalem als hoofdstad.","passage":{"chapter":14,"from":1,"to":2}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Koningen 14","scenes":[
+  {"title":"Een begrensde straf","ref":"2 Koningen 14:1-6","icon":"scroll","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Amazia doet wat goed is, maar niet zoals David. De offerplaatsen op de heuvels blijven bestaan."},
+   {"k":"text","text":"Hij straft de dienaren die zijn vader hebben gedood. Hun kinderen laat hij leven, omdat de wet zegt dat ieder om zijn eigen zonde sterft."},
+   {"k":"ask","q":"Waarom spaart Amazia de kinderen van de daders?","options":["Ze waren al naar een ander land gevlucht","Hij was bang voor wraak van hun familie","De wet verbiedt straf voor de daden van een vader"],"answer":2,"reply":"Hier houdt de koning zich aan wat in het wetboek van Mozes staat."}]},
+  {"title":"Overmoed","ref":"2 Koningen 14:7-14","icon":"warning","place":"Beth-shemesh","visual":"map","mapPlaces":["Jeruzalem"],"beats":[
+   {"k":"text","text":"Amazia verslaat de Edomieten. Daarna daagt hij koning Joas van Israël uit."},
+   {"k":"text","text":"Joas antwoordt met een verhaaltje. Een distel vraagt de dochter van een grote ceder voor zijn zoon. Dan loopt een wild dier de distel plat."},
+   {"k":"text","text":"De boodschap: je overwinning heeft je trots gemaakt, blijf thuis. Amazia luistert niet. Bij Beth-Semes verliest Juda. Joas breekt een stuk van de muur van Jeruzalem af en neemt schatten mee."},
+   {"k":"ask","q":"Wie is in het verhaaltje van Joas als de distel?","options":["Amazia, die zich groter voelt dan hij is","Joas, die bang is voor Juda","De Edomieten, die verslagen zijn"],"answer":0,"reply":"Een distel is klein en prikkerig. Zo waarschuwt Joas dat Amazia zichzelf overschat."}]},
+  {"title":"Het einde van Amazia","ref":"2 Koningen 14:15-22","icon":"crown","place":"Lachis","visual":"none","beats":[
+   {"k":"text","text":"Joas sterft en zijn zoon Jerobeam volgt hem op. Amazia leeft nog jaren verder."},
+   {"k":"text","text":"Dan komt er in Jeruzalem een samenzwering. Amazia vlucht naar Lachis, maar wordt daar gedood. Het volk maakt zijn zoon Azaria koning."}]},
+  {"title":"Hulp voor Israël","ref":"2 Koningen 14:23-29","icon":"heart","place":"Samaria","visual":"none","beats":[
+   {"k":"text","text":"Jerobeam doet wat slecht is. Toch krijgt Israël onder hem weer land terug, zoals God door de profeet Jona had gezegd."},
+   {"k":"text","text":"De reden: God ziet dat Israël het bitter zwaar heeft en geen helper heeft. Hij redt het volk door Jerobeam."}]}]},
+ {"t":"map","stage":"Verhaallijn","title":"Waar de strijd plaatsvindt","focus":["Jeruzalem","Beth-shemesh","Samaria"],"notes":{"Jeruzalem":"Hoofdstad van Juda, waar de muur wordt beschadigd","Beth-shemesh":"Beth-Semes in Juda, hier verliest Amazia","Samaria":"Hoofdstad van Israël, waar Joas heen terugkeert"},"tasks":[{"q":"Tik op de plaats waar Amazia en Joas tegenover elkaar staan.","place":"Beth-shemesh","exp":"De strijd is bij Beth-Semes, op het gebied van Juda zelf."}]},
+ {"t":"read","stage":"Lezen","wise":"Lees het antwoord van Joas langzaam. Welk deel is beeldspraak en waar zegt hij het rechtstreeks?","passages":[{"chapter":14,"from":8,"to":14}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-koningen_14_trots","kind":"Meerkeuze","q":"Wat maakte Amazia volgens Joas overmoedig?","options":["De rijkdom van de tempel","Zijn overwinning op de Edomieten","De steun van de profeet Jona"],"answer":1,"exp":"Na zijn succes tegen Edom wil hij meer.","passage":{"chapter":14,"from":10,"to":10}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-koningen_14_helper","kind":"Meerkeuze","q":"Waarom helpt God Israël onder Jerobeam?","options":["Hij ziet hun bittere ellende en dat niemand helpt","Jerobeam heeft de afgoden afgebroken","Juda heeft om hulp voor Israël gevraagd"],"answer":0,"exp":"De hulp komt niet door de goedheid van de koning, want die doet wat slecht is.","passage":{"chapter":14,"from":26,"to":27}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-koningen_14_denk","kind":"Denkvraag","q":"Wat kun je leren uit het verlies van Amazia?","options":["Wie de wet kent, kan niet meer fout gaan","Een sterke muur is genoeg bescherming","Succes kan iemand blind maken voor een waarschuwing"],"answer":2,"exp":"Amazia wordt gewaarschuwd, maar hij luistert niet.","passage":{"chapter":14,"from":10,"to":12}},
+ {"t":"match","stage":"Begrip","id":"boek-2-koningen_14_koppel","pairs":[["Azaria","Nieuwe koning van Juda"],["Jona","Profeet, zoon van Amitthai"],["Lachis","Plaats waar Amazia sterft"]],"exp":"Een koning, een profeet en een plaats uit het slot van het hoofdstuk.","passage":{"chapter":14,"from":19,"to":25}},
+ {"t":"info","stage":"Verdieping","title":"Ieder om zijn eigen zonde","body":"De regel die Amazia volgt, staat in Deuteronomium: ouders en kinderen worden niet om elkaars daden gedood. Het is een grens aan wraak. De schrijver van Koningen noemt hem met nadruk.","passages":[{"book":"Deuteronomium","chapter":24,"from":16,"to":16}]},
+ {"t":"reflect","stage":"Verdieping","q":"Joas waarschuwt Amazia, maar die wil niet horen. Wanneer is het voor jou moeilijk om een waarschuwing serieus te nemen?"}]}

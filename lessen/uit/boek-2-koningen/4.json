@@ -1,0 +1,30 @@
+{"title":"Zorg in gewone huizen","chapter":4,"book":"2 Koningen","steps":[
+{"t":"info","stage":"Context","title":"Vier verhalen over nood","body":"Na de oorlog gaat het nu over gewone mensen: een weduwe, een moeder en hongerige profeten. Steeds helpt God door Elisa.","facts":[{"icon":"house","label":"Schuld","value":"Wie niet kon betalen, kon zijn kinderen als knechten kwijtraken"},{"icon":"family","label":"Geen zoon","value":"Zonder zoon had een vrouw later weinig zekerheid"},{"icon":"road","label":"Gehazi","value":"De knecht van Elisa"}]},
+{"t":"mc","stage":"Context","id":"boek-2-koningen_4_context","kind":"Meerkeuze","q":"Wat kon er gebeuren als een gezin een schuld niet betaalde?","options":["De kinderen moesten als knechten werken","Het gezin moest het land uit","De koning betaalde de schuld"],"answer":0,"exp":"De schuldeiser kon de kinderen meenemen als knechten (4:1).","passage":{"chapter":4,"from":1,"to":1}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Koningen 4","scenes":[
+{"title":"Een kruik olie","ref":"2 Koningen 4:1-7","icon":"house","place":null,"visual":"none","beats":[
+{"k":"text","text":"Een weduwe van een profeet roept Elisa om hulp. Een schuldeiser wil haar twee zonen meenemen. Ze heeft alleen nog een kruik olie."},
+{"k":"text","text":"Elisa zegt: leen lege vaten bij de buren, veel. Doe de deur dicht en giet. Ze giet tot alle vaten vol zijn."},
+{"k":"text","text":"Ze verkoopt de olie, betaalt de schuld en kan met haar zonen van de rest leven."},
+{"k":"ask","q":"Wat brengt de olie voor het gezin?","options":["De schuld is betaald en er blijft geld om te leven","De buren krijgen hun vaten vol terug"],"answer":0,"reply":"Haar zonen hoeven niet mee met de schuldeiser."}]},
+{"title":"Een kamer op het dak","ref":"2 Koningen 4:8-17","icon":"bed","place":"Shunem","visual":"none","beats":[
+{"k":"text","text":"In Sunem nodigt een rijke vrouw Elisa vaak uit om te eten. Met haar man maakt ze een kamertje voor hem, met een bed, tafel, stoel en lamp."},
+{"k":"text","text":"Elisa wil iets terugdoen. Ze vraagt niets. Gehazi merkt op dat ze geen zoon heeft en dat haar man oud is."},
+{"k":"text","text":"Elisa belooft haar een zoon. Ze durft het bijna niet te geloven. Toch wordt de zoon geboren, op de tijd die Elisa noemde."}]},
+{"title":"Het kind sterft","ref":"2 Koningen 4:18-37","icon":"heart","place":"Berg Karmel","visual":"map","beats":[
+{"k":"text","text":"Jaren later krijgt de jongen op het veld hoofdpijn. Op de schoot van zijn moeder sterft hij. Ze legt hem op het bed van Elisa."},
+{"k":"text","text":"Ze rijdt naar de berg Karmel en grijpt Elisa's voeten. Ze herinnert hem eraan dat ze niet om een zoon had gevraagd."},
+{"k":"text","text":"Gehazi gaat vooruit met de staf van Elisa, maar de jongen wordt niet wakker. Elisa gaat zelf de kamer in en bidt tot de HEER."},
+{"k":"text","text":"Hij gaat over het kind liggen. Het lichaam wordt warm, de jongen niest en opent zijn ogen. Elisa geeft hem terug aan zijn moeder."},
+{"k":"ask","q":"Wat doet Elisa als hij bij het dode kind komt?","options":["Hij stuurt opnieuw Gehazi met de staf","Hij sluit de deur en bidt tot de HEER"],"answer":1,"reply":"De staf alleen hielp niet. Elisa zoekt de HEER."}]},
+{"title":"Eten genoeg","ref":"2 Koningen 4:38-44","icon":"food","place":null,"visual":"none","beats":[
+{"k":"text","text":"In een tijd van honger komt er giftig kruid in de soep van de profeten. Elisa doet er meel in, en de soep kan gegeten worden."},
+{"k":"text","text":"Een man brengt twintig broden en wat graan. Zijn dat niet veel te weinig voor honderd mannen? De HEER zegt dat er zal overblijven, en zo gebeurt het."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-2-koningen_4_volgorde","q":"Zet de verhalen in de goede volgorde","items":["De weduwe giet de olie uit","De vrouw uit Sunem krijgt een zoon","De jongen wordt weer levend","Honderd mannen eten brood"],"exp":"Eerst de weduwe, dan de geboorte, daarna het herstel van de jongen en ten slotte het brood.","passage":{"chapter":4,"from":1,"to":44}},
+{"t":"read","stage":"Lezen","wise":"Volg de moeder. Wat zegt ze onderweg, en aan wie vertelt ze pas wat er werkelijk aan de hand is?","passages":[{"chapter":4,"from":18,"to":37}]},
+{"t":"mc","stage":"Begrip","id":"boek-2-koningen_4_olie","kind":"Waar of onwaar","q":"De olie houdt op als er geen lege vaten meer zijn.","options":["Waar","Onwaar"],"answer":0,"exp":"Als het laatste vat vol is, stopt de olie (4:6).","passage":{"chapter":4,"from":6,"to":6}},
+{"t":"mc","stage":"Begrip","id":"boek-2-koningen_4_kamer","kind":"Wie is het?","q":"Zij zorgt ervoor dat Elisa onderweg een eigen kamer heeft.","options":["De weduwe van de profeet","De vrouw uit Sunem","De vrouw van Gehazi"],"answer":1,"exp":"De rijke vrouw uit Sunem richt met haar man een kamer in (4:8-10).","passage":{"chapter":4,"from":8,"to":10}},
+{"t":"mc","stage":"Begrip","id":"boek-2-koningen_4_denk","kind":"Denkvraag","q":"Wat hebben de vier verhalen gemeen?","options":["Elisa wordt er zelf rijk van","De koning krijgt er eer door","God helpt mensen in concrete nood"],"answer":2,"exp":"Schuld, verdriet om een kind en honger: steeds komt er uitkomst.","passage":{"chapter":4,"from":1,"to":44}},
+{"t":"match","stage":"Begrip","id":"boek-2-koningen_4_koppel","pairs":[["De weduwe","heeft nog een kruik olie"],["Gehazi","gaat vooruit met de staf"],["De man met brood","komt in de hongertijd"]],"exp":"De weduwe (vers 2), Gehazi (31) en de man met de broden (42).","passage":{"chapter":4,"from":2,"to":42}},
+{"t":"info","stage":"Verdieping","title":"Doden die terugkeren","body":"De brief aan de Hebreeën noemt vrouwen die door geloof hun doden terugkregen. Veel lezers denken daarbij ook aan de vrouw uit Sunem.","passages":[{"book":"Hebreeën","chapter":11,"from":35,"to":35}]},
+{"t":"reflect","stage":"Verdieping","q":"De vrouw uit Sunem gaf ruimte in haar huis zonder iets terug te vragen. Wat kun jij met weinig moeite voor een ander openstellen?"}]}

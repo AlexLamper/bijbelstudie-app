@@ -1,0 +1,29 @@
+{"title":"Elisa huilt","chapter":8,"book":"2 Koningen","steps":[
+{"t":"info","stage":"Context","title":"Terugblik en vooruitblik","body":"De vrouw uit Sunem komt terug in het verhaal. Daarna gaat het over een nieuwe koning in Syrië en twee koningen van Juda.","facts":[{"icon":"people","label":"Hazaël","value":"Een dienaar van de koning van Syrië"},{"icon":"crown","label":"Juda","value":"Het zuidelijke rijk, waar nakomelingen van David regeren"},{"icon":"family","label":"Huis van Achab","value":"De familie van Achab, ook door huwelijk verbonden met Juda"}]},
+{"t":"mc","stage":"Context","id":"boek-2-koningen_8_context","kind":"Meerkeuze","q":"Welke koningen regeren in Juda?","options":["Nakomelingen van David","Nakomelingen van Jerobeam","Koningen uit Syrië"],"answer":0,"exp":"In Juda zit het koningshuis van David op de troon.","passage":{"chapter":8,"from":19,"to":19}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Koningen 8","scenes":[
+{"title":"Precies op het goede moment","ref":"2 Koningen 8:1-6","icon":"house","place":null,"visual":"none","beats":[
+{"k":"text","text":"Elisa had de vrouw gewaarschuwd voor zeven jaar honger. Ze woonde al die tijd bij de Filistijnen. Nu vraagt ze de koning om haar huis en land terug."},
+{"k":"text","text":"Op dat moment vertelt Gehazi de koning hoe Elisa een dode weer levend maakte. Daar staat de vrouw met haar zoon."},
+{"k":"text","text":"De koning laat haar alles teruggeven, ook de opbrengst van het land."},
+{"k":"ask","q":"Wat krijgt de vrouw van de koning?","options":["Een nieuwe woning in Samaria","Haar bezit met de opbrengst terug"],"answer":1,"reply":"Ze was alles kwijt door haar vertrek, en krijgt het terug."}]},
+{"title":"De tranen van de profeet","ref":"2 Koningen 8:7-15","icon":"heart","place":"Damascus","visual":"none","beats":[
+{"k":"text","text":"Koning Benhadad is ziek. Hij stuurt Hazaël met geschenken naar Elisa met de vraag of hij zal genezen."},
+{"k":"text","text":"Elisa ziet dat de koning zal sterven. Hij kijkt Hazaël lang aan en huilt. Hij weet welk geweld Hazaël Israël zal aandoen."},
+{"k":"text","text":"Elisa zegt dat Hazaël koning van Syrië wordt. Hazaël zegt tegen Benhadad dat hij zal genezen. De volgende dag legt hij een natte deken over het gezicht van de koning. Die sterft."},
+{"k":"ask","q":"Waarom huilt Elisa?","options":["Hij ziet het leed dat Hazaël Israël zal aandoen","Hij is zelf ernstig ziek geworden"],"answer":0,"reply":"Wat Elisa moet zeggen, doet hem zelf pijn."}]},
+{"title":"Juda volgt Achab","ref":"2 Koningen 8:16-24","icon":"crown","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"In Juda wordt Joram, de zoon van Josafat, koning. Hij is getrouwd met een dochter van Achab en doet wat slecht is in de ogen van de HEER."},
+{"k":"text","text":"Toch vernietigt de HEER Juda niet, omwille van David. Hij had beloofd dat David altijd een lamp zou houden: een nakomeling die regeert."},
+{"k":"text","text":"Edom en de stad Libna maken zich van Juda los."}]},
+{"title":"Een bezoek aan een gewonde","ref":"2 Koningen 8:25-29","icon":"road","place":"Ramoth-gilead","visual":"none","beats":[
+{"k":"text","text":"Jorams zoon Ahazia volgt hem op en gaat dezelfde weg. Met de koning van Israël, die ook Joram heet, vecht hij tegen Hazaël."},
+{"k":"text","text":"Joram van Israël raakt gewond en herstelt in Jizreël. Ahazia gaat hem daar opzoeken."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-2-koningen_8_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["De vrouw krijgt haar land terug","Elisa huilt om wat komt","Hazaël wordt koning","Ahazia bezoekt de gewonde Joram"],"exp":"Eerst de vrouw, dan Elisa en Hazaël, daarna de koningswisseling en het bezoek.","passage":{"chapter":8,"from":1,"to":29}},
+{"t":"read","stage":"Lezen","wise":"Vergelijk wat Elisa tegen Hazaël zegt met wat Hazaël thuis vertelt. Wat laat hij weg of verandert hij?","passages":[{"chapter":8,"from":7,"to":15}]},
+{"t":"mc","stage":"Begrip","id":"boek-2-koningen_8_genade","kind":"Meerkeuze","q":"Waarom vernietigt de HEER Juda niet?","options":["Omdat koning Joram zo trouw is","Omwille van David en de belofte aan hem","Omdat Juda een sterk leger heeft"],"answer":1,"exp":"God houdt vast aan wat Hij David beloofd heeft (8:19).","passage":{"chapter":8,"from":19,"to":19}},
+{"t":"mc","stage":"Begrip","id":"boek-2-koningen_8_hazael","kind":"Waar of onwaar","q":"Hazaël vertelt de zieke koning eerlijk dat Elisa zijn dood verwacht.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij zegt alleen dat de koning zal genezen (8:14).","passage":{"chapter":8,"from":14,"to":15}},
+{"t":"mc","stage":"Begrip","id":"boek-2-koningen_8_denk","kind":"Denkvraag","q":"Wat maakt het verhaal van de vrouw duidelijk?","options":["Ook de tijd van haar terugkeer wordt tot zegen","Wie in het buitenland woont, verliest alles voorgoed","Een koning luistert nooit naar gewone mensen"],"answer":0,"exp":"Ze komt juist als Gehazi over haar vertelt, en de koning helpt haar.","passage":{"chapter":8,"from":4,"to":6}},
+{"t":"match","stage":"Begrip","id":"boek-2-koningen_8_koppel","pairs":[["Gehazi","vertelt over Elisa's daden"],["Benhadad","vraagt of hij zal genezen"],["Ahazia","bezoekt de koning in Jizreël"]],"exp":"Gehazi vertelt (vers 4), Benhadad vraagt (8) en Ahazia gaat op bezoek (29).","passage":{"chapter":8,"from":4,"to":29}},
+{"t":"info","stage":"Verdieping","title":"Een eerder woord","body":"In 1 Koningen kreeg Elia de opdracht om Hazaël tot koning van Syrië te zalven. Nu hoort Hazaël het van Elisa. Dat God dit aankondigt, maakt de moord van Hazaël niet goed.","passages":[{"book":"1 Koningen","chapter":19,"from":15,"to":17}]},
+{"t":"reflect","stage":"Verdieping","q":"Elisa brengt een boodschap die hem zelf verdriet doet. Heb jij weleens iets moeten zeggen dat je liever niet had gezegd?"}]}

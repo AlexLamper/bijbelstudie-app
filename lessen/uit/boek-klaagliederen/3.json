@@ -1,0 +1,41 @@
+{"title":"Elke morgen nieuw","chapter":3,"book":"Klaagliederen","steps":[
+ {"t":"info","stage":"Context","title":"Het midden van het boek","body":"In dit gedicht zegt iemand steeds ik. Hij vertelt wat hij zelf heeft meegemaakt. Later spreekt hij ook namens het hele volk.","facts":[
+  {"icon":"book","label":"Plaats in het boek","value":"Het derde van vijf gedichten, dus het middelste"},
+  {"icon":"pen","label":"Vorm","value":"Telkens drie verzen met dezelfde Hebreeuwse beginletter"}]},
+ {"t":"outline","stage":"Context","title":"Het middelste gedicht","body":"Je staat nu in het hart van het boek.","current":2,"parts":[
+  {"icon":"house","title":"De verlaten stad","range":"1","desc":"Jeruzalem is als een weduwe."},
+  {"icon":"warning","title":"De dag van Gods toorn","range":"2","desc":"Wat er met de stad en de tempel gebeurt."},
+  {"icon":"heart","title":"Ik ben de man","range":"3","desc":"Een persoonlijke klacht, met hoop in het midden."},
+  {"icon":"crown","title":"Toen en nu","range":"4","desc":"De glans van vroeger en de honger van nu."},
+  {"icon":"pray","title":"Gebed","range":"5","desc":"Een gebed met een open einde."}]},
+ {"t":"mc","stage":"Context","id":"boek-klaagliederen_3_context","kind":"Meerkeuze","q":"Wie hoor je aan het begin van dit gedicht?","options":["Een man die zelf ellende heeft meegemaakt","Een vijand die de stad heeft ingenomen","Een koning die een overwinning viert"],"answer":0,"exp":"Het gedicht begint met iemand die zegt dat hij de ellende heeft gezien.","passage":{"chapter":3,"from":1,"to":3}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Klaagliederen 3","scenes":[
+  {"title":"In het donker","ref":"Klaagliederen 3:1-18","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De man voelt zich door God zelf geslagen. Hij zit in het donker, als in een gevangenis met een muur eromheen. Als hij roept, lijkt God niet te luisteren."},
+   {"k":"text","text":"Hij vergelijkt God met een beer en een leeuw die op de loer liggen. Mensen lachen hem uit. Hij weet niet meer wat vrede en goed zijn."},
+   {"k":"text","text":"Zo diep zit hij, dat hij zegt: mijn kracht is weg, en ook mijn hoop op de HEER."},
+   {"k":"ask","q":"Hoe is de man er op dit moment aan toe?","options":["Hij is rustig en tevreden","Hij ziet geen hoop meer","Hij is vooral boos op zijn vrienden"],"answer":1,"reply":"Hij verbergt zijn wanhoop niet. Ook dat staat in de Bijbel."}]},
+  {"title":"Toch is er hoop","ref":"Klaagliederen 3:19-33","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De man vraagt God om aan zijn ellende te denken. Dan neemt hij zich iets ter harte, en daardoor krijgt hij weer hoop."},
+   {"k":"text","text":"Hij denkt aan Gods goedheid. Die houdt niet op. Daarom is het volk niet helemaal verdwenen. Gods ontferming, zijn medelijden, is elke morgen nieuw."},
+   {"k":"verse","passage":{"chapter":3,"from":22,"to":24}},
+   {"k":"text","text":"Daarom wil hij stil op de HEER wachten. God verstoot niet voor altijd. Hij doet mensen niet graag pijn, en na verdriet ontfermt Hij Zich weer."},
+   {"k":"ask","q":"Waar haalt de man nieuwe hoop uit?","options":["Uit het herstel van de muren","Uit hulp van een vreemd leger","Uit de trouw en goedheid van de HEER"],"answer":2,"reply":"Om hem heen is nog niets veranderd. Zijn hoop rust op wie God is."}]},
+  {"title":"Terug naar de HEER","ref":"Klaagliederen 3:40-51","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu spreekt hij over wij. Laten wij onze eigen wegen onderzoeken en teruggaan naar de HEER. Wij hebben gezondigd, zegt hij."},
+   {"k":"text","text":"De klacht is niet voorbij. Het voelt alsof God Zich achter een wolk verbergt, zodat het gebed niet doorkomt."},
+   {"k":"text","text":"De man blijft huilen om zijn volk, tot de HEER vanuit de hemel omziet."}]},
+  {"title":"Uit de diepe kuil","ref":"Klaagliederen 3:52-66","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Vijanden jagen op hem als op een vogel. Hij zit in een kuil en het water komt tot boven zijn hoofd. Vanuit die diepte roept hij de naam van de HEER."},
+   {"k":"text","text":"God hoort hem en komt dichtbij. Hij zegt tegen hem dat hij niet bang hoeft te zijn."},
+   {"k":"verse","passage":{"chapter":3,"from":57,"to":57}},
+   {"k":"text","text":"Daarna vraagt de man God om recht te doen. Hij neemt geen wraak in eigen hand, maar legt de straf voor zijn vijanden bij God neer."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-klaagliederen_3_volgorde","q":"Zet de weg van de man in de goede volgorde","items":["Hij zit in het donker zonder hoop","Hij denkt aan Gods goedheid en hoopt weer","Hij roept op om terug te gaan naar de HEER","Hij roept uit de kuil en God hoort hem"],"exp":"Het gedicht gaat van wanhoop naar hoop, en daarna klinken opnieuw klacht en gebed.","passage":{"chapter":3,"from":1,"to":66}},
+ {"t":"read","stage":"Lezen","wise":"Let op het omslagpunt. Welke woorden gaan over de man zelf, en welke over hoe God is?","passages":[{"chapter":3,"from":17,"to":33}]},
+ {"t":"mc","stage":"Begrip","id":"boek-klaagliederen_3_omslag","kind":"Denkvraag","q":"Wat verandert er bij de man als hij weer gaat hopen?","options":["Zijn omstandigheden zijn opeens goed","Hij denkt niet meer aan wat er is gebeurd","Hij richt zijn gedachten op wie God is"],"answer":2,"exp":"De ellende is er nog. Hij houdt zich vast aan Gods goedheid en trouw.","passage":{"chapter":3,"from":21,"to":23}},
+ {"t":"mc","stage":"Begrip","id":"boek-klaagliederen_3_pijn","kind":"Waar of onwaar","q":"Volgens dit gedicht doet God mensen graag verdriet.","options":["Waar","Onwaar"],"answer":1,"exp":"God bedroeft mensen niet van harte en ontfermt Zich weer (3:32-33).","passage":{"chapter":3,"from":32,"to":33}},
+ {"t":"mc","stage":"Begrip","id":"boek-klaagliederen_3_wij","kind":"Meerkeuze","q":"Wat stelt de man aan zijn volk voor?","options":["Hun eigen wegen onderzoeken en teruggaan naar de HEER","De vijand in een grote veldslag verslaan","Een nieuwe stad bouwen in een ander land"],"answer":0,"exp":"Hij zoekt de weg terug naar God, met een eerlijke blik op het eigen leven (3:40).","passage":{"chapter":3,"from":40,"to":42}},
+ {"t":"match","stage":"Begrip","id":"boek-klaagliederen_3_koppel","pairs":[["Een beer en een leeuw","beeld voor het gevoel dat God aanvalt"],["Elke morgen","dan is Gods ontferming weer nieuw"],["De kuil","de diepte waaruit hij roept"]],"exp":"Met zulke beelden laat het gedicht zowel de angst als de hoop zien.","passage":{"chapter":3,"from":10,"to":55}},
+ {"t":"info","stage":"Verdieping","title":"Oude woorden over God","body":"De man houdt zich vast aan Gods goedheid en trouw. Zo maakte de HEER Zich ook aan Mozes bekend, nadat het volk zwaar gezondigd had: als een God vol genade.","passages":[{"book":"Exodus","chapter":34,"from":6,"to":6}]},
+ {"t":"reflect","stage":"Verdieping","q":"Midden in zijn ellende kiest de man waar hij aan denkt. Waar gaan jouw gedachten heen als het tegenzit?"}
+]}

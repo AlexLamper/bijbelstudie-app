@@ -1,0 +1,39 @@
+{"title":"Goud dat dof is geworden","chapter":4,"book":"Klaagliederen","steps":[
+ {"t":"info","stage":"Context","title":"Vroeger en nu","body":"Het vierde gedicht zet twee tijden naast elkaar. Vroeger had Jeruzalem glans en rijkdom. Tijdens en na de belegering, toen vijanden de stad insloten, is daar niets van over.","facts":[
+  {"icon":"crown","label":"Vroeger","value":"Aanzien, mooi eten en dure kleren"},
+  {"icon":"grain","label":"Nu","value":"Honger en dorst op straat"}]},
+ {"t":"outline","stage":"Context","title":"Het vierde gedicht","body":"Na de hoop van hoofdstuk 3 kijkt de dichter opnieuw naar de stad.","current":3,"parts":[
+  {"icon":"house","title":"De verlaten stad","range":"1","desc":"Jeruzalem is als een weduwe."},
+  {"icon":"warning","title":"De dag van Gods toorn","range":"2","desc":"Wat er met de stad en de tempel gebeurt."},
+  {"icon":"heart","title":"Ik ben de man","range":"3","desc":"Een persoonlijke klacht, met hoop in het midden."},
+  {"icon":"crown","title":"Toen en nu","range":"4","desc":"De glans van vroeger en de honger van nu."},
+  {"icon":"pray","title":"Gebed","range":"5","desc":"Een gebed met een open einde."}]},
+ {"t":"mc","stage":"Context","id":"boek-klaagliederen_4_context","kind":"Meerkeuze","q":"Hoe is dit gedicht opgezet?","options":["Als een lied over een nieuwe koning","Als een vergelijking tussen vroeger en nu","Als een brief aan de koning van de vijand"],"answer":1,"exp":"De dichter zet de glans van vroeger naast de ellende van nu.","passage":{"chapter":4,"from":1,"to":2}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Klaagliederen 4","scenes":[
+  {"title":"Kostbaar als goud","ref":"Klaagliederen 4:1-10","icon":"crown","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Goud is dof geworden. Daarmee bedoelt de dichter de mensen van Sion. Zij waren zo kostbaar als goud, en worden nu behandeld als goedkope kruiken van klei."},
+   {"k":"text","text":"Kleine kinderen hebben dorst en vragen om brood, maar niemand geeft het. Mensen die eerst het beste aten, zwerven uitgehongerd over straat."},
+   {"k":"ask","q":"Wat bedoelt de dichter met het doffe goud?","options":["De munten die de vijand meeneemt","De versiering op de poorten van de stad","De mensen van Sion die hun waarde lijken te verliezen"],"answer":2,"reply":"Vers 2 legt het beeld uit: het gaat over de kinderen van Sion."},
+   {"k":"text","text":"De honger wordt zo erg dat zelfs liefdevolle moeders hun eigen kinderen eten. De dichter noemt het kort. Sneuvelen door het zwaard noemt hij minder erg dan verhongeren."}]},
+  {"title":"Hoe kon dit gebeuren?","ref":"Klaagliederen 4:11-16","icon":"question","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De dichter zegt dat de HEER zijn toorn heeft uitgestort. Niemand op aarde had gedacht dat een vijand ooit de poorten van Jeruzalem zou binnenkomen."},
+   {"k":"text","text":"Hij wijst op de zonden van profeten en priesters. Zij hebben midden in de stad onschuldig bloed vergoten."},
+   {"k":"ask","q":"Wie krijgen hier in het bijzonder de schuld?","options":["De profeten en priesters","De kinderen van de stad","De boeren op het land"],"answer":0,"reply":"Juist de geestelijke leiders hadden het goede voorbeeld moeten geven."},
+   {"k":"text","text":"Nu zwerven zij rond als blinden. Mensen roepen dat ze uit de buurt moeten blijven, omdat ze onrein zijn."}]},
+  {"title":"Opgejaagd","ref":"Klaagliederen 4:17-20","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu zegt de dichter wij. Wij keken uit naar hulp van een ander volk, maar dat volk kon ons niet redden."},
+   {"k":"text","text":"De vervolgers waren sneller dan arenden. Zelfs de gezalfde van de HEER, de koning, werd gevangen. Van hem hadden zij bescherming verwacht."}]},
+  {"title":"Edom en Sion","ref":"Klaagliederen 4:21-22","icon":"warning","place":"Edom","visual":"map","mapPlaces":["Jeruzalem"],"beats":[
+   {"k":"text","text":"Aan het slot spreekt de dichter tegen Edom, een buurvolk. Edom kan nu nog blij zijn, maar de beker komt ook daar. Die beker is een beeld voor straf."},
+   {"k":"text","text":"Voor Sion klinkt iets anders: de straf komt tot een einde. Zij zal niet opnieuw worden weggevoerd."},
+   {"k":"verse","passage":{"chapter":4,"from":22,"to":22}}]}]},
+ {"t":"map","stage":"Gedachtegang","title":"Sion en Edom","focus":["Jeruzalem","Edom"],"notes":{"Jeruzalem":"De stad waar de dichter om rouwt (4:12).","Edom":"Het buurvolk dat nu nog blij is, maar ook gestraft zal worden (4:21-22)."},"tasks":[{"q":"Welk gebied krijgt te horen dat de beker ook daar komt?","place":"Edom","exp":"De dichter spreekt Edom aan in vers 21."}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-klaagliederen_4_volgorde","q":"Zet de stukken van het gedicht in de goede volgorde","items":["Het goud is dof geworden","De schuld van profeten en priesters","De vlucht voor snelle vervolgers","Een woord tegen Edom"],"exp":"Van de ellende gaat het naar de oorzaak, de vlucht en het slotwoord.","passage":{"chapter":4,"from":1,"to":22}},
+ {"t":"read","stage":"Lezen","wise":"Zoek de paren van vroeger en nu: eten, kleding en hoe mensen eruitzien.","passages":[{"chapter":4,"from":1,"to":8}]},
+ {"t":"mc","stage":"Begrip","id":"boek-klaagliederen_4_hulp","kind":"Meerkeuze","q":"Wat gebeurde er met de hulp waarop het volk wachtte?","options":["Die kwam net op tijd","Die kwam niet: dat volk kon hen niet redden","Die werd door het volk zelf geweigerd"],"answer":1,"exp":"Zij keken uit tot hun ogen moe waren, maar redding kwam er niet (4:17).","passage":{"chapter":4,"from":17,"to":17}},
+ {"t":"mc","stage":"Begrip","id":"boek-klaagliederen_4_slot","kind":"Denkvraag","q":"Waarom is vers 22 een lichtpunt voor Sion?","options":["Haar straf heeft een einde","Haar oude rijkdom is al terug","Edom komt haar helpen bij de opbouw"],"answer":0,"exp":"De ellende is niet voor altijd. De stad is nog niet hersteld, maar er komt een grens.","passage":{"chapter":4,"from":22,"to":22}},
+ {"t":"mc","stage":"Begrip","id":"boek-klaagliederen_4_stad","kind":"Waar of onwaar","q":"Volgens de dichter had iedereen verwacht dat Jeruzalem zou vallen.","options":["Waar","Onwaar"],"answer":1,"exp":"Koningen en volken hadden niet geloofd dat een vijand de poorten binnen zou komen (4:12).","passage":{"chapter":4,"from":12,"to":12}},
+ {"t":"match","stage":"Begrip","id":"boek-klaagliederen_4_koppel","pairs":[["Goud","de mensen van Sion"],["Arenden","de vervolgers zijn nog sneller"],["De beker","straf die ook Edom treft"]],"exp":"Deze beelden dragen de gedachtegang van het gedicht.","passage":{"chapter":4,"from":1,"to":21}},
+ {"t":"info","stage":"Verdieping","title":"De gevangen koning","body":"Veel uitleggers denken dat vers 20 over koning Zedekia gaat. Het boek Koningen vertelt hoe hij bij de val van de stad vlucht en toch wordt gegrepen.","passages":[{"book":"2 Koningen","chapter":25,"from":4,"to":7}]},
+ {"t":"reflect","stage":"Verdieping","q":"Het volk rekende op hulp die niet kon redden. Waar reken jij op als het moeilijk wordt?"}
+]}

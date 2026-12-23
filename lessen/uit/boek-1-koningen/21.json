@@ -1,0 +1,33 @@
+{"title":"De wijngaard van Naboth","chapter":21,"book":"1 Koningen","steps":[
+ {"t":"info","stage":"Context","title":"Land van de familie","body":"Grond was in Israël meer dan bezit. Het was een erfdeel: land dat in de familie bleef en van ouders naar kinderen ging.","facts":[
+  {"icon":"people","label":"Naboth","value":"Een man uit Jizreël met een wijngaard"},
+  {"icon":"house","label":"De ligging","value":"Vlak bij het paleis van koning Achab"},
+  {"icon":"grain","label":"Wijngaard","value":"Een tuin waar druiven groeien"}]},
+ {"t":"mc","stage":"Context","id":"boek-1-koningen_21_context","kind":"Meerkeuze","q":"Wat is een erfdeel?","options":["Land dat in de familie hoort te blijven","Land dat ieder jaar van eigenaar wisselt","Land dat altijd van de koning is"],"answer":0,"exp":"Naboth noemt zijn wijngaard het erfdeel van zijn voorouders (21:3).","passage":{"chapter":21,"from":3,"to":3}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 1 Koningen 21","scenes":[
+  {"title":"Een nee voor de koning","ref":"1 Koningen 21:1-6","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Achab wil de wijngaard van Naboth als groentetuin. Hij biedt een betere wijngaard of geld."},
+   {"k":"text","text":"Naboth weigert. Hij wil het land van zijn voorouders niet weggeven. Achab gaat boos en somber op bed liggen en eet niet."},
+   {"k":"ask","q":"Waarom zegt Naboth nee?","options":["Het aanbod van Achab is te laag","Het is het erfdeel van zijn voorouders","Hij wil zelf groente gaan verbouwen"],"answer":1,"reply":"Voor Naboth is dit land niet te koop. Hij noemt daarbij de HEER."}]},
+  {"title":"Het plan van Izebel","ref":"1 Koningen 21:7-14","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Izebel zegt dat zij de wijngaard wel zal regelen. Ze schrijft brieven op naam van Achab en sluit ze met zijn zegel."},
+   {"k":"text","text":"De leiders van de stad moeten twee mannen laten liegen: Naboth zou God en de koning hebben gevloekt."},
+   {"k":"text","text":"De leiders doen wat zij vraagt. Naboth wordt onschuldig ter dood gebracht."},
+   {"k":"ask","q":"Hoe krijgt Izebel Naboth uit de weg?","options":["Met een hoger bod op het land","Met een oorlog tegen Jizreël","Met een valse beschuldiging"],"answer":2,"reply":"Het lijkt op een rechtszaak, maar alles is van tevoren bedacht."}]},
+  {"title":"Elia in de wijngaard","ref":"1 Koningen 21:15-24","icon":"scroll","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Achab gaat de wijngaard in bezit nemen. Maar de HEER stuurt Elia naar hem toe."},
+   {"k":"verse","passage":{"chapter":21,"from":19,"to":19}},
+   {"k":"text","text":"Achab noemt Elia zijn vijand. Elia zegt dat het huis van Achab zal verdwijnen, en dat ook Izebel zwaar gestraft wordt."}]},
+  {"title":"Achab buigt","ref":"1 Koningen 21:25-29","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Als Achab dit hoort, scheurt hij zijn kleren, draagt rouwkleding en vast. Vasten is een tijd niet eten."},
+   {"k":"text","text":"God ziet dat Achab zich klein maakt. Het onheil komt niet in zijn tijd, maar in de tijd van zijn zoon."},
+   {"k":"verse","passage":{"chapter":21,"from":29,"to":29}}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-1-koningen_21_volgorde","q":"Zet de gebeurtenissen op een rij","items":["Naboth weigert zijn land","Izebel schrijft brieven","Elia zoekt Achab op","Achab gaat rouwen"],"exp":"De weigering leidt tot het bedrog, daarna komt Elia en ten slotte Achabs rouw.","passage":{"chapter":21,"from":1,"to":27}},
+ {"t":"read","stage":"Lezen","wise":"Kijk wie wat doet in dit plan: wat doet Izebel, wat doen de leiders en wat laat Achab gebeuren?","passages":[{"chapter":21,"from":5,"to":16}]},
+ {"t":"mc","stage":"Begrip","id":"boek-1-koningen_21_brief","kind":"Waar of onwaar","q":"Izebel verstuurt de brieven op naam van Achab.","options":["Waar","Onwaar"],"answer":0,"exp":"Ze gebruikt zijn naam en zijn zegel, zodat het een bevel van de koning lijkt (21:8).","passage":{"chapter":21,"from":8,"to":8}},
+ {"t":"match","stage":"Begrip","id":"boek-1-koningen_21_koppel","pairs":[["Naboth","houdt vast aan zijn erfdeel"],["Izebel","bedenkt het bedrog"],["Elia","brengt Gods oordeel"]],"exp":"Naboth weigert (21:3), Izebel schrijft de brieven (21:8-10) en Elia spreekt Achab aan (21:19).","passage":{"chapter":21,"from":3,"to":19}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-koningen_21_schuld","kind":"Denkvraag","q":"Waarom spreekt God ook Achab aan, terwijl Izebel het plan maakte?","options":["Achab neemt het land in bezit dat door onrecht vrijkwam","Achab heeft alle brieven zelf met de hand geschreven","Achab was een van de twee mannen die tegen Naboth logen"],"answer":0,"exp":"Achab profiteert van het onrecht en gaat de wijngaard in bezit nemen (21:16-19).","passage":{"chapter":21,"from":16,"to":19}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-koningen_21_genade","kind":"Meerkeuze","q":"Hoe reageert God als Achab zich vernedert?","options":["Hij trekt het hele oordeel voorgoed in","Hij stelt het onheil uit tot na Achabs tijd","Hij let er niet op en straft meteen"],"answer":1,"exp":"God ziet zijn houding en brengt het onheil pas in de tijd van zijn zoon (21:29).","passage":{"chapter":21,"from":29,"to":29}},
+ {"t":"info","stage":"Verdieping","title":"Van wie is het land?","body":"In de wet van Mozes zegt God dat het land van Hem is. Daarom mocht grond niet voorgoed verkocht worden. Dat helpt om de weigering van Naboth te begrijpen.","passages":[{"book":"Leviticus","chapter":25,"from":23,"to":23}]},
+ {"t":"reflect","stage":"Verdieping","q":"De leiders van de stad doen mee met iets wat niet klopt. Wat heb je nodig om nee te zeggen als anderen meedoen?"}
+]}

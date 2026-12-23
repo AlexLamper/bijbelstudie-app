@@ -1,0 +1,285 @@
+{
+ "title": "Alarm uit het noorden",
+ "chapter": 4,
+ "book": "Jeremia",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Voor het te laat is",
+   "body": "In hoofdstuk 3 klonk de uitnodiging om terug te komen. Hier wordt de toon dringender. Jeremia hoort en ziet een vijand komen, en het doet hem zelf pijn.",
+   "facts": [
+    {
+     "icon": "warning",
+     "label": "Bazuin",
+     "value": "Een hoorn om alarm te slaan als er gevaar komt"
+    },
+    {
+     "icon": "road",
+     "label": "Het noorden",
+     "value": "De kant waar volgens hoofdstuk 1 het onheil vandaan komt"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jeremia_4_context",
+   "kind": "Meerkeuze",
+   "q": "Waarvoor dient de bazuin in dit hoofdstuk?",
+   "options": [
+    "Om alarm te slaan bij gevaar",
+    "Om een bruiloft aan te kondigen",
+    "Om de oogst te vieren"
+   ],
+   "answer": 0,
+   "exp": "De bazuin waarschuwt de mensen dat ze moeten vluchten.",
+   "passage": {
+    "chapter": 4,
+    "from": 5,
+    "to": 5
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jeremia 4",
+   "scenes": [
+    {
+     "title": "Van binnen anders",
+     "ref": "Jeremia 4:1-4",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt: als je terugkomt, kom dan echt terug. Doe de afgoden weg. Dan zullen ook andere volken gezegend worden."
+      },
+      {
+       "k": "text",
+       "text": "Hij vergelijkt het met een akker. Ploeg eerst het harde land om en zaai niet tussen de doornen."
+      },
+      {
+       "k": "text",
+       "text": "Besnijdenis was een teken aan het lichaam dat je bij Gods volk hoorde. God vraagt nu om een besnijdenis van het hart: een verandering van binnen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat bedoelt God met de besnijdenis van het hart?",
+       "options": [
+        "Een nieuw teken op het lichaam",
+        "Een echte verandering van binnen",
+        "Een reis naar de tempel"
+       ],
+       "answer": 1,
+       "reply": "Een uiterlijk teken is niet genoeg als het hart hetzelfde blijft."
+      }
+     ]
+    },
+    {
+     "title": "Vlucht",
+     "ref": "Jeremia 4:5-18",
+     "icon": "warning",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jeremia moet alarm laten slaan: ga naar de versterkte steden. Een verwoester komt eraan, als een leeuw uit het struikgewas."
+      },
+      {
+       "k": "text",
+       "text": "Zijn wagens zijn als een stormwind, zijn paarden sneller dan arenden. Koning, leiders, priesters en profeten weten het niet meer."
+      },
+      {
+       "k": "text",
+       "text": "Ook Jeremia heeft moeite: hij zegt tegen God dat het volk vrede verwachtte en nu het zwaard krijgt."
+      },
+      {
+       "k": "text",
+       "text": "Toch is er nog een oproep aan Jeruzalem: was het kwaad uit je hart, dan kun je gered worden. Je eigen daden hebben dit veroorzaakt."
+      },
+      {
+       "k": "ask",
+       "q": "Wat kan Jeruzalem volgens deze woorden nog redden?",
+       "options": [
+        "Snellere paarden aanschaffen",
+        "Hogere muren bouwen",
+        "Het kwaad uit het hart wegdoen"
+       ],
+       "answer": 2,
+       "reply": "Het probleem zit dieper dan de vijand buiten de poort."
+      }
+     ]
+    },
+    {
+     "title": "Pijn bij de profeet",
+     "ref": "Jeremia 4:19-22",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jeremia kan niet zwijgen. Zijn hart bonst bij het geluid van de oorlog. Ramp volgt op ramp."
+      },
+      {
+       "k": "text",
+       "text": "God zegt waarom: mijn volk kent Mij niet. Ze zijn slim in kwaad doen, maar weten niet hoe ze goed moeten doen."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe reageert Jeremia op het naderende gevaar?",
+       "options": [
+        "Het doet hem diep pijn",
+        "Hij is blij dat hij gelijk krijgt",
+        "Hij haalt zijn schouders op"
+       ],
+       "answer": 0,
+       "reply": "Jeremia brengt harde woorden, maar hij staat er niet koud bij."
+      }
+     ]
+    },
+    {
+     "title": "Alles leeg",
+     "ref": "Jeremia 4:23-31",
+     "icon": "desert",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jeremia ziet een land dat woest en leeg is. Geen licht, bevende bergen, geen mensen, geen vogels. Vruchtbaar land is woestijn."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 4,
+        "from": 27,
+        "to": 27
+       }
+      },
+      {
+       "k": "text",
+       "text": "Het oordeel is zwaar, maar God maakt er niet helemaal een eind aan. Aan het slot roept Sion het uit als een vrouw bij een zware bevalling."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op de vier keer dat Jeremia rondkijkt. Wat mist hij telkens in het land dat hij ziet?",
+   "passages": [
+    {
+     "chapter": 4,
+     "from": 19,
+     "to": 27
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_4_volk",
+   "kind": "Meerkeuze",
+   "q": "Wat is volgens God het probleem van zijn volk?",
+   "options": [
+    "Het heeft te weinig soldaten",
+    "Het kent Hem niet",
+    "Het woont te dicht bij het noorden"
+   ],
+   "answer": 1,
+   "exp": "God zegt dat zijn volk Hem niet kent (vers 22).",
+   "passage": {
+    "chapter": 4,
+    "from": 22,
+    "to": 22
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_4_akker2",
+   "kind": "Meerkeuze",
+   "q": "Waarmee vergelijkt God de verandering die Hij vraagt?",
+   "options": [
+    "Met een akker eerst omploegen",
+    "Met een schip te water laten",
+    "Met een huis op een berg bouwen"
+   ],
+   "answer": 0,
+   "exp": "Het harde land moet eerst worden omgeploegd voordat je zaait (vers 3).",
+   "passage": {
+    "chapter": 4,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jeremia_4_koppel",
+   "pairs": [
+    [
+     "De akker omploegen",
+     "het hart klaarmaken"
+    ],
+    [
+     "De leeuw",
+     "de verwoester die komt"
+    ],
+    [
+     "Het lege land",
+     "de gevolgen van het oordeel"
+    ]
+   ],
+   "exp": "De beelden roepen op tot verandering en waarschuwen voor wat komt.",
+   "passage": {
+    "chapter": 4,
+    "from": 3,
+    "to": 26
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_4_denk",
+   "kind": "Denkvraag",
+   "q": "Welk sprankje hoop zit er in het beeld van het lege land?",
+   "options": [
+    "De vijand keert vlak voor de stad om",
+    "De vogels komen dezelfde dag terug",
+    "God maakt er niet volledig een einde aan"
+   ],
+   "answer": 2,
+   "exp": "Vers 27 zegt dat er geen volledig einde komt, ook al is het oordeel zwaar.",
+   "passage": {
+    "chapter": 4,
+    "from": 27,
+    "to": 27
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Terug naar voor de schepping",
+   "body": "De woorden woest en leeg staan ook in Genesis 1, over de aarde voordat God haar ordende. Jeremia schildert het oordeel zo alsof de schepping wordt teruggedraaid.",
+   "passages": [
+    {
+     "book": "Genesis",
+     "chapter": 1,
+     "from": 2,
+     "to": 2
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Jeremia kan niet zwijgen en heeft er zelf pijn van. Hoe zeg jij iets moeilijks tegen iemand om wie je geeft?"
+  }
+ ]
+}
