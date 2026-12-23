@@ -1,0 +1,330 @@
+{
+ "title": "Achaz en het teken Immanuël",
+ "chapter": 7,
+ "book": "Jesaja",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Oorlog voor de poort",
+   "body": "Achaz is koning van Juda. Het grote Assyrië bedreigt de hele streek. Twee buurkoningen, Rezin van Syrië en Pekah van Israël, trekken samen op tegen Jeruzalem.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Achaz",
+     "value": "Koning van Juda, uit de familie van David"
+    },
+    {
+     "icon": "warning",
+     "label": "Aanvallers",
+     "value": "Syrië en Israël, het noordelijke rijk"
+    },
+    {
+     "icon": "people",
+     "label": "Efraïm",
+     "value": "Andere naam voor het rijk Israël"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jesaja_7_context",
+   "kind": "Meerkeuze",
+   "q": "Wie bedreigen Jeruzalem aan het begin van dit hoofdstuk?",
+   "options": [
+    "De koningen van Egypte en Babel",
+    "De koningen van Syrië en Israël",
+    "De koningen van Moab en Edom"
+   ],
+   "answer": 1,
+   "exp": "Rezin van Syrië en Pekah van Israël trekken op tegen de stad (7:1).",
+   "passage": {
+    "chapter": 7,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jesaja 7",
+   "scenes": [
+    {
+     "title": "Wees rustig",
+     "ref": "Jesaja 7:1-9",
+     "icon": "road",
+     "place": "Jeruzalem",
+     "visual": "map",
+     "mapPlaces": [
+      "Damascus",
+      "Samaria"
+     ],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Als Achaz hoort van het bondgenootschap, beeft hij met zijn volk, als bomen in de wind. God stuurt Jesaja en diens zoon Sear-Jasub naar hem toe. Die naam betekent: een rest keert terug."
+      },
+      {
+       "k": "text",
+       "text": "Jesaja zegt: wees niet bang. De twee koningen zijn als rokende stukjes brandhout die bijna uit zijn. Hun plan om een andere koning op de troon te zetten, mislukt."
+      },
+      {
+       "k": "text",
+       "text": "Er hoort wel een waarschuwing bij: als jullie niet op God vertrouwen, houden jullie geen stand."
+      },
+      {
+       "k": "ask",
+       "q": "Wat vraagt God van Achaz?",
+       "options": [
+        "Dat hij snel een groter leger verzamelt",
+        "Dat hij de stad verlaat en vlucht",
+        "Dat hij rustig blijft en op God vertrouwt"
+       ],
+       "answer": 2,
+       "reply": "De dreiging lijkt groot, maar God zegt dat het plan niet lukt."
+      }
+     ]
+    },
+    {
+     "title": "Liever geen teken",
+     "ref": "Jesaja 7:10-13",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God biedt Achaz een teken aan, iets waaraan hij kan zien dat het waar is. Hij mag zelf kiezen, hoe groot ook."
+      },
+      {
+       "k": "text",
+       "text": "Achaz weigert. Hij zegt dat hij God niet op de proef wil stellen. Dat klinkt vroom, maar Jesaja is er niet blij mee: nu put Achaz ook Gods geduld uit."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe reageert Jesaja op de weigering van Achaz?",
+       "options": [
+        "Hij verwijt hem dat hij Gods geduld uitput",
+        "Hij prijst hem omdat hij zo bescheiden is",
+        "Hij gaat zwijgend naar huis terug"
+       ],
+       "answer": 0,
+       "reply": "God bood zelf het teken aan. Weigeren is dan geen vertrouwen."
+      }
+     ]
+    },
+    {
+     "title": "Immanuël",
+     "ref": "Jesaja 7:14-16",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan geeft de Heer zelf een teken. Een maagd, in sommige vertalingen een jonge vrouw, zal een zoon krijgen. Zijn naam is Immanuël: God is met ons."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 7,
+        "from": 14,
+        "to": 14
+       }
+      },
+      {
+       "k": "text",
+       "text": "Voordat het kind goed van kwaad kan onderscheiden, is het land van de twee koningen verlaten. Over de vraag wie dit kind in die tijd is, denken uitleggers verschillend."
+      },
+      {
+       "k": "ask",
+       "q": "Wat moet het teken aan Achaz laten zien?",
+       "options": [
+        "Dat de twee vijanden gauw geen gevaar meer zijn",
+        "Dat Achaz zelf de sterkste koning wordt",
+        "Dat Juda nooit meer een vijand zal hebben"
+       ],
+       "answer": 0,
+       "reply": "Nog voor het kind groot is, is het met die twee gedaan."
+      }
+     ]
+    },
+    {
+     "title": "Assyrië komt",
+     "ref": "Jesaja 7:17-25",
+     "icon": "warning",
+     "place": "Assyrië",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Toch is het geen goed nieuws alleen. Over Achaz en zijn volk komt de koning van Assyrië. Legers zijn als zwermen vliegen en bijen."
+      },
+      {
+       "k": "text",
+       "text": "Jesaja vergelijkt Assyrië met een scheermes dat alles kaal scheert. Waar eens dure wijnstokken stonden, groeien straks dorens en distels."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Gedachtegang",
+   "title": "Wie staat tegenover wie?",
+   "focus": [
+    "Jeruzalem",
+    "Damascus",
+    "Samaria"
+   ],
+   "notes": {
+    "Jeruzalem": "Hier regeert Achaz, koning van Juda (7:1).",
+    "Damascus": "De hoofdstad van Syrië, waar Rezin koning is (7:8).",
+    "Samaria": "De hoofdstad van Efraïm, het rijk van Pekah (7:9)."
+   },
+   "tasks": [
+    {
+     "q": "Welke stad wordt aangevallen?",
+     "place": "Jeruzalem",
+     "exp": "Rezin en Pekah trekken op tegen Jeruzalem (7:1)."
+    },
+    {
+     "q": "Waar is de hoofdstad van Syrië?",
+     "place": "Damascus",
+     "exp": "Damascus is het hoofd van Syrië (7:8)."
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vergelijk wat Achaz zegt met wat Jesaja daarop antwoordt. Waarom is een vroom klinkende zin hier niet genoeg?",
+   "passages": [
+    {
+     "chapter": 7,
+     "from": 1,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jesaja_7_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom noemt Jesaja de twee koningen smeulende stukjes hout?",
+   "options": [
+    "Ze hebben hun steden zelf in brand gestoken",
+    "Ze lijken gevaarlijk, maar hun kracht is bijna op",
+    "Ze brengen offers aan de God van Juda"
+   ],
+   "answer": 1,
+   "exp": "Ze roken nog, maar branden niet lang meer. Daarom hoeft Achaz niet bang te zijn (7:4).",
+   "passage": {
+    "chapter": 7,
+    "from": 4,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jesaja_7_naam",
+   "kind": "Meerkeuze",
+   "q": "Wat zegt de naam Immanuël?",
+   "options": [
+    "God is met ons",
+    "Een rest keert terug",
+    "De oorlog is voorbij"
+   ],
+   "answer": 0,
+   "exp": "Immanuël betekent: God met ons (7:14). Sear-Jasub betekent: een rest keert terug.",
+   "passage": {
+    "chapter": 7,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jesaja_7_angst",
+   "kind": "Meerkeuze",
+   "q": "Hoe reageren Achaz en zijn volk op het nieuws over de twee koningen?",
+   "options": [
+    "Ze lachen om het gevaar",
+    "Ze beven van angst",
+    "Ze vieren een feest"
+   ],
+   "answer": 1,
+   "exp": "Hun hart beeft, zoals bomen bewegen in de wind (7:2).",
+   "passage": {
+    "chapter": 7,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jesaja_7_koppel",
+   "pairs": [
+    [
+     "Achaz",
+     "wil geen teken vragen"
+    ],
+    [
+     "Sear-Jasub",
+     "gaat met zijn vader mee"
+    ],
+    [
+     "De koning van Assyrië",
+     "is als een scheermes"
+    ]
+   ],
+   "exp": "Achaz weigert (12), de zoon gaat mee (3) en Assyrië scheert het land kaal (20).",
+   "passage": {
+    "chapter": 7,
+    "from": 3,
+    "to": 20
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Achaz kiest Assyrië",
+   "body": "Het boek 2 Koningen vertelt wat Achaz doet. Hij vraagt de koning van Assyrië om hulp en stuurt hem zilver en goud. Juist van dat rijk zegt Jesaja dat het ook Juda zal treffen.",
+   "passages": [
+    {
+     "book": "2 Koningen",
+     "chapter": 16,
+     "from": 7,
+     "to": 9
+    }
+   ]
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Mattheüs en Immanuël",
+   "body": "Als Mattheüs de geboorte van Jezus vertelt, haalt hij dit vers aan. Hij zegt dat de woorden van de profeet daarin vervuld worden: in Jezus is God met ons.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 1,
+     "from": 22,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Achaz zoekt veiligheid bij een machtige bondgenoot. Waar grijp jij als eerste naar als je bang bent?"
+  }
+ ]
+}

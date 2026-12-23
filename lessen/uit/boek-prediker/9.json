@@ -1,0 +1,276 @@
+{
+ "title": "Eet je brood met vreugde",
+ "chapter": 9,
+ "book": "Prediker",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een lot voor iedereen",
+   "body": "De Prediker denkt weer na over de dood, die iedereen treft. Juist daarom klinkt hier een van de warmste oproepen van het boek om het leven te ontvangen.",
+   "facts": [
+    {
+     "icon": "family",
+     "label": "Voor allen",
+     "value": "Goede en slechte mensen sterven allebei"
+    },
+    {
+     "icon": "search",
+     "label": "Blik",
+     "value": "Hij beschrijft wat je onder de zon, op aarde, kunt zien"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-prediker_9_context",
+   "kind": "Meerkeuze",
+   "q": "Wat treft volgens de Prediker alle mensen, goed of slecht?",
+   "options": [
+    "De dood",
+    "Armoede",
+    "Gevangenschap"
+   ],
+   "answer": 0,
+   "exp": "In dit opzicht is er geen verschil tussen mensen.",
+   "passage": {
+    "chapter": 9,
+    "from": 2,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Prediker 9",
+   "scenes": [
+    {
+     "title": "In Gods hand",
+     "ref": "Prediker 9:1-6",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De rechtvaardigen en wijzen zijn met hun daden in Gods hand. Wat hun te wachten staat, weten zij zelf niet."
+      },
+      {
+       "k": "text",
+       "text": "Zolang iemand leeft, is er hoop. Een levende hond is beter af dan een dode leeuw. De doden doen niet meer mee met wat op aarde gebeurt."
+      },
+      {
+       "k": "ask",
+       "q": "Wat bedoelt de Prediker met de levende hond en de dode leeuw?",
+       "options": [
+        "Wie nog leeft, heeft nog hoop",
+        "Honden zijn nuttiger dan leeuwen",
+        "Kleine mensen zijn altijd wijzer"
+       ],
+       "answer": 0,
+       "reply": "De hond stond laag in aanzien, de leeuw hoog. Toch wint het leven."
+      }
+     ]
+    },
+    {
+     "title": "Ontvang het leven",
+     "ref": "Prediker 9:7-10",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 9,
+        "from": 7,
+        "to": 7
+       }
+      },
+      {
+       "k": "text",
+       "text": "Draag witte kleren en verzorg je met olie: tekenen van feest. Geniet van het leven met de vrouw die je liefhebt."
+      },
+      {
+       "k": "text",
+       "text": "Doe met volle kracht wat je hand te doen vindt. In het graf kun je niet meer werken of plannen."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom moet je nu met volle inzet doen wat voor je ligt?",
+       "options": [
+        "Omdat je dan vast en zeker rijk wordt",
+        "Omdat het in het graf niet meer kan",
+        "Omdat de koning het controleert"
+       ],
+       "answer": 1,
+       "reply": "De tijd om te werken en lief te hebben is nu."
+      }
+     ]
+    },
+    {
+     "title": "Niet altijd wint de snelste",
+     "ref": "Prediker 9:11-12",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De snelste wint niet altijd de wedloop en de sterkste niet altijd de strijd. Tijd en toeval treffen iedereen."
+      },
+      {
+       "k": "text",
+       "text": "Zoals een vis in het net raakt, zo kan een mens plotseling door een kwade tijd overvallen worden."
+      }
+     ]
+    },
+    {
+     "title": "De vergeten wijze",
+     "ref": "Prediker 9:13-18",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een grote koning belegert een kleine stad. Een arme, wijze man redt haar met zijn wijsheid."
+      },
+      {
+       "k": "text",
+       "text": "Daarna denkt niemand meer aan hem. Toch blijft de Prediker zeggen dat wijsheid beter is dan kracht."
+      },
+      {
+       "k": "text",
+       "text": "Rustige woorden van een wijze zijn meer waard dan geschreeuw. Maar een enkele zondaar kan veel goeds kapotmaken."
+      },
+      {
+       "k": "ask",
+       "q": "Wat gebeurt er met de arme man die de stad redt?",
+       "options": [
+        "Hij wordt tot koning gekroond",
+        "Niemand denkt meer aan hem",
+        "Hij moet de stad verlaten"
+       ],
+       "answer": 1,
+       "reply": "Wijsheid heeft grote waarde, ook als niemand ervoor bedankt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Welke heel gewone dingen noemt de Prediker hier? Kijk of je ze vandaag ook tegenkomt.",
+   "passages": [
+    {
+     "chapter": 9,
+     "from": 7,
+     "to": 12
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-prediker_9_snel",
+   "kind": "Meerkeuze",
+   "q": "Wat wil de Prediker zeggen met de wedloop en de strijd?",
+   "options": [
+    "Aanleg geeft geen zekerheid over de uitkomst",
+    "Alleen sterke mensen hoeven te oefenen",
+    "Wie snel is, verliest altijd"
+   ],
+   "answer": 0,
+   "exp": "Tijd en toeval treffen ook wie sterk, snel of wijs is (9:11).",
+   "passage": {
+    "chapter": 9,
+    "from": 11,
+    "to": 11
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-prediker_9_stad",
+   "kind": "Wie is het?",
+   "q": "Hij omsingelt een kleine stad en bouwt er grote werken tegen. Wie is dit?",
+   "options": [
+    "Een arme wijze man",
+    "Een grote koning",
+    "Een enkele zondaar"
+   ],
+   "answer": 1,
+   "exp": "De grote koning bedreigt de stad (9:14).",
+   "passage": {
+    "chapter": 9,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-prediker_9_hoop",
+   "kind": "Waar of onwaar",
+   "q": "Volgens de Prediker is er hoop voor wie nog bij de levenden hoort.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Voor wie leeft is er hoop (9:4).",
+   "passage": {
+    "chapter": 9,
+    "from": 4,
+    "to": 4
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-prediker_9_koppel",
+   "pairs": [
+    [
+     "Brood",
+     "eten met vreugde"
+    ],
+    [
+     "Werk",
+     "doen met al je kracht"
+    ],
+    [
+     "Woorden van wijzen",
+     "in stilte aanhoren"
+    ]
+   ],
+   "exp": "Zo geeft de Prediker raad voor het gewone leven en het luisteren.",
+   "passage": {
+    "chapter": 9,
+    "from": 7,
+    "to": 17
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Twee kanten samen",
+   "body": "De Prediker praat de dood niet weg. Juist omdat het leven kort is, noemt hij eten, liefde en werk kostbaar. Wat er na de dood is, werkt hij hier niet uit. Later in de Bijbel komt daar meer over.",
+   "passages": [
+    {
+     "book": "Prediker",
+     "chapter": 9,
+     "from": 9,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Welk gewoon moment van vandaag zou je bewuster kunnen ontvangen?"
+  }
+ ]
+}

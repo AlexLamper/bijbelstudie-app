@@ -1,0 +1,332 @@
+{
+ "title": "De ondergang van Babel",
+ "chapter": 13,
+ "book": "Jesaja",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Nu komen de volken",
+   "body": "Vanaf hier spreekt Jesaja over andere volken. God is niet alleen de God van Israël: ook zij staan onder zijn gezag. Eerst komt Babel.",
+   "facts": [
+    {
+     "icon": "house",
+     "label": "Babel",
+     "value": "Een grote stad in het land van de Chaldeeën, in het huidige Irak"
+    },
+    {
+     "icon": "scroll",
+     "label": "Last",
+     "value": "Een zware boodschap van God die een profeet moet brengen"
+    },
+    {
+     "icon": "calendar",
+     "label": "Later",
+     "value": "Babel wordt pas na de tijd van Jesaja het grootste rijk"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Een nieuw deel",
+   "body": "Met hoofdstuk 13 begint een reeks uitspraken over volken rondom Israël.",
+   "current": 1,
+   "parts": [
+    {
+     "icon": "warning",
+     "title": "Oordeel over Juda",
+     "range": "1-12",
+     "desc": "Aanklacht tegen het volk en hoop op een nieuwe Koning."
+    },
+    {
+     "icon": "people",
+     "title": "Over de volken",
+     "range": "13-27",
+     "desc": "God spreekt over Babel, Moab, Egypte en andere volken."
+    },
+    {
+     "icon": "house",
+     "title": "Wee en vertrouwen",
+     "range": "28-39",
+     "desc": "Waarschuwingen en de belegering onder koning Hizkia."
+    },
+    {
+     "icon": "heart",
+     "title": "Troost",
+     "range": "40-55",
+     "desc": "Hoop op terugkeer uit Babel en de liederen over de Knecht."
+    },
+    {
+     "icon": "star",
+     "title": "Herstel",
+     "range": "56-66",
+     "desc": "Recht en een nieuwe hemel en aarde."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Wat is een last in dit hoofdstuk?",
+   "options": [
+    "Een zware boodschap van God",
+    "Een belasting aan de koning",
+    "Een zak die een reiziger draagt"
+   ],
+   "answer": 0,
+   "exp": "Hier is de last een ernstige boodschap die Jesaja heeft gezien (13:1).",
+   "passage": {
+    "chapter": 13,
+    "from": 1,
+    "to": 1
+   },
+   "id": "boek-jesaja_13_vraag1"
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jesaja 13",
+   "scenes": [
+    {
+     "title": "Een leger wordt geroepen",
+     "ref": "Jesaja 13:1-5",
+     "icon": "crowd",
+     "place": "Babel",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Er gaat een vlag omhoog op een kale berg. Stemmen roepen. Van ver komt een groot leger samen, met het lawaai van veel volken."
+      },
+      {
+       "k": "text",
+       "text": "Jesaja laat zien wie erachter zit: de HEER zelf monstert het leger. Monsteren is de troepen nakijken voor de strijd."
+      },
+      {
+       "k": "ask",
+       "q": "Wie verzamelt dit leger volgens Jesaja?",
+       "options": [
+        "De koning van Babel",
+        "De HEER",
+        "De leiders van Juda"
+       ],
+       "answer": 1,
+       "reply": "Het leger bestaat uit mensen, maar God is het die het oproept."
+      }
+     ]
+    },
+    {
+     "title": "De dag van de HEER",
+     "ref": "Jesaja 13:6-13",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan klinkt: de dag van de HEER is dichtbij. Dat is de dag waarop God ingrijpt en kwaad straft. Mensen verliezen de moed en zijn doodsbang."
+      },
+      {
+       "k": "text",
+       "text": "Ook de hemel doet mee in dit beeld: zon, maan en sterren geven geen licht meer. Het is alsof de hele wereld schudt."
+      },
+      {
+       "k": "text",
+       "text": "God noemt de reden: Hij straft de boosheid en maakt een einde aan de trots van geweldige heersers."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 13,
+        "from": 11,
+        "to": 11
+       }
+      }
+     ]
+    },
+    {
+     "title": "De Meden komen",
+     "ref": "Jesaja 13:14-18",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Vreemdelingen die in Babel wonen, vluchten naar hun eigen land, als schapen die niemand bijeenhoudt. De oorlog treft ook vrouwen en kinderen hard."
+      },
+      {
+       "k": "text",
+       "text": "God noemt de aanvallers: de Meden, een volk uit het oosten. Zij laten zich niet afkopen, want zilver en goud doen hun niets."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom helpt het niet om de Meden geld te bieden?",
+       "options": [
+        "Babel heeft geen geld meer",
+        "De Meden zijn al rijker dan Babel",
+        "Zij geven niet om zilver en goud"
+       ],
+       "answer": 2,
+       "reply": "Met rijkdom kan Babel zich deze keer niet redden."
+      }
+     ]
+    },
+    {
+     "title": "Leeg en verlaten",
+     "ref": "Jesaja 13:19-22",
+     "icon": "desert",
+     "place": "Babel",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Babel is nu nog het sieraad van de rijken. Maar het zal worden als Sodom en Gomorra, steden die God omkeerde."
+      },
+      {
+       "k": "text",
+       "text": "Niemand woont er dan meer. Een herder laat er zijn kudde niet rusten. Alleen wilde dieren zijn er nog, in de huizen en paleizen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "q": "Zet de beelden van Jesaja 13 in de goede volgorde",
+   "items": [
+    "Een leger wordt verzameld",
+    "De dag van de HEER brengt angst",
+    "De Meden vallen aan",
+    "Wilde dieren wonen in de ruïnes"
+   ],
+   "exp": "Eerst het leger (2-5), dan de dag van de HEER (6-13), de Meden (17-18) en de lege stad (19-22).",
+   "passage": {
+    "chapter": 13,
+    "from": 2,
+    "to": 22
+   },
+   "id": "boek-jesaja_13_volgorde1"
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op de redenen die God zelf noemt voor zijn oordeel.",
+   "passages": [
+    {
+     "chapter": 13,
+     "from": 9,
+     "to": 13
+    },
+    {
+     "chapter": 13,
+     "from": 19,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wat wil God volgens vers 11 tot zwijgen brengen?",
+   "options": [
+    "De trots van geweldige heersers",
+    "De liederen van de priesters",
+    "Het werk van de herders"
+   ],
+   "answer": 0,
+   "exp": "God straft boosheid en vernedert de hoogmoed van tirannen (13:11).",
+   "passage": {
+    "chapter": 13,
+    "from": 11,
+    "to": 11
+   },
+   "id": "boek-jesaja_13_vraag2"
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Waar of onwaar",
+   "q": "Jesaja zegt dat Babel na het oordeel snel weer wordt opgebouwd en vol mensen is.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij zegt dat er niet meer gewoond zal worden, van geslacht tot geslacht (13:20).",
+   "passage": {
+    "chapter": 13,
+    "from": 20,
+    "to": 20
+   },
+   "id": "boek-jesaja_13_vraag3"
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Denkvraag",
+   "q": "Waarom zou deze boodschap voor Juda van belang zijn?",
+   "options": [
+    "Juda moet Babel gaan veroveren",
+    "Zelfs het sterkste rijk staat onder Gods gezag",
+    "Juda krijgt de schatten van Babel"
+   ],
+   "answer": 1,
+   "exp": "Wie groot en onaantastbaar lijkt, is dat niet tegenover God.",
+   "passage": {
+    "chapter": 13,
+    "from": 19,
+    "to": 19
+   },
+   "id": "boek-jesaja_13_vraag4"
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "De vlag op de berg",
+     "roept een leger op"
+    ],
+    [
+     "Zon en maan",
+     "geven geen licht meer"
+    ],
+    [
+     "De Meden",
+     "geven niet om goud"
+    ]
+   ],
+   "exp": "Zie vers 2, 10 en 17.",
+   "passage": {
+    "chapter": 13,
+    "from": 2,
+    "to": 17
+   },
+   "id": "boek-jesaja_13_koppel1"
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Verduisterde zon en maan",
+   "body": "Profeten gebruiken deze grote beelden als God ingrijpt in de geschiedenis. Jezus gebruikt vergelijkbare woorden als Hij over de toekomst spreekt. Christenen leggen dat verschillend uit.",
+   "passages": [
+    {
+     "chapter": 24,
+     "from": 29,
+     "to": 29,
+     "book": "Mattheüs"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Welke dingen lijken in onze tijd onaantastbaar? Wat doet dit hoofdstuk met dat idee?"
+  }
+ ]
+}

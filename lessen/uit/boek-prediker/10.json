@@ -1,0 +1,284 @@
+{
+ "title": "Een vlieg in de zalf",
+ "chapter": 10,
+ "book": "Prediker",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Spreuken over dwaasheid",
+   "body": "Dit hoofdstuk is een verzameling korte spreuken. Ze laten zien hoe wijs en dwaas zich gedragen: in werk, in woorden en in het bestuur van een land.",
+   "facts": [
+    {
+     "icon": "warning",
+     "label": "Dwaas",
+     "value": "Niet dom op school, maar onverstandig in hoe je leeft"
+    },
+    {
+     "icon": "scroll",
+     "label": "Zalf",
+     "value": "Geurige olie die met zorg gemaakt werd"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-prediker_10_context",
+   "kind": "Meerkeuze",
+   "q": "Wat bedoelt de Bijbel hier met een dwaas?",
+   "options": [
+    "Iemand die niet kan lezen",
+    "Iemand die onverstandig leeft",
+    "Iemand die grappen vertelt op een feest"
+   ],
+   "answer": 1,
+   "exp": "Dwaasheid gaat over keuzes en gedrag, niet over schoolkennis.",
+   "passage": {
+    "chapter": 10,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Prediker 10",
+   "scenes": [
+    {
+     "title": "Een klein beetje is genoeg",
+     "ref": "Prediker 10:1-3",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een dode vlieg kan een hele pot geurige zalf bederven. Zo kan een beetje dwaasheid de goede naam van een wijze schaden."
+      },
+      {
+       "k": "text",
+       "text": "Een dwaas laat al bij het lopen over straat merken dat het hem aan verstand ontbreekt."
+      },
+      {
+       "k": "ask",
+       "q": "Wat wil het beeld van de vlieg leren?",
+       "options": [
+        "Een kleine dwaasheid kan veel bederven",
+        "Zalf moet je nooit bewaren",
+        "Een wijze maakt nooit iets verkeerd"
+       ],
+       "answer": 0,
+       "reply": "Jaren van vertrouwen kunnen door een onverstandige daad beschadigd raken."
+      }
+     ]
+    },
+    {
+     "title": "De wereld op zijn kop",
+     "ref": "Prediker 10:4-7",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wordt de heerser boos op je, loop dan niet meteen weg. Kalmte kan grote fouten voorkomen."
+      },
+      {
+       "k": "text",
+       "text": "Soms gaat het bij het bestuur mis: dwazen krijgen hoge posten en knechten rijden te paard, terwijl vorsten lopen."
+      }
+     ]
+    },
+    {
+     "title": "Werk met beleid",
+     "ref": "Prediker 10:8-11",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Werk kent risico's. Wie een kuil graaft, kan erin vallen. Wie hout hakt, loopt gevaar."
+      },
+      {
+       "k": "text",
+       "text": "Met een botte bijl moet je veel harder slaan. Eerst slijpen is slimmer: wijsheid helpt om het goed te doen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat leert het voorbeeld van het botte ijzer?",
+       "options": [
+        "Nadenken vooraf bespaart moeite",
+        "Hout hakken kun je beter overlaten",
+        "Sterke mensen hebben geen wijsheid nodig"
+       ],
+       "answer": 0,
+       "reply": "Even slijpen lijkt tijdverlies, maar maakt het werk lichter."
+      }
+     ]
+    },
+    {
+     "title": "Veel woorden",
+     "ref": "Prediker 10:12-15",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De woorden van een wijze zijn aangenaam. Een dwaas brengt zichzelf met zijn mond in moeilijkheden."
+      },
+      {
+       "k": "text",
+       "text": "Hij praat maar door, terwijl niemand weet wat er komen gaat. Van zijn gezwoeg wordt hij zo moe dat hij de weg naar de stad niet weet."
+      }
+     ]
+    },
+    {
+     "title": "Een land goed besturen",
+     "ref": "Prediker 10:16-20",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het gaat slecht met een land als de leiders al vroeg zitten te feesten. Het gaat goed als zij eten om sterk te worden."
+      },
+      {
+       "k": "text",
+       "text": "Door luiheid zakt een dak door en gaat een huis lekken."
+      },
+      {
+       "k": "text",
+       "text": "Spreek zelfs stilletjes niet kwaad over de koning. Het kan altijd uitlekken."
+      },
+      {
+       "k": "ask",
+       "q": "Wat gebeurt er met een huis als men lui is?",
+       "options": [
+        "Het dak verzakt en gaat lekken",
+        "Het wordt door de koning afgepakt",
+        "Het vult zich vanzelf met voorraad"
+       ],
+       "answer": 0,
+       "reply": "Verwaarlozing gaat langzaam, maar de schade komt. Dat geldt ook voor een land."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kies het beeld dat je het meest aanspreekt en zoek er een voorbeeld uit je eigen leven bij.",
+   "passages": [
+    {
+     "chapter": 10,
+     "from": 8,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-prediker_10_land",
+   "kind": "Meerkeuze",
+   "q": "Wanneer is een land volgens dit hoofdstuk goed af?",
+   "options": [
+    "Als de leiders elke ochtend groot feest houden",
+    "Als een dwaas de hoogste post krijgt",
+    "Als de leiders op tijd eten en niet zwelgen"
+   ],
+   "answer": 2,
+   "exp": "Goede leiders eten tot versterking, niet om dronken te worden (10:17).",
+   "passage": {
+    "chapter": 10,
+    "from": 16,
+    "to": 17
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-prediker_10_mond",
+   "kind": "Waar of onwaar",
+   "q": "Volgens de Prediker schaadt een dwaas zichzelf met zijn woorden.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Zijn eigen lippen brengen hem ten val (10:12).",
+   "passage": {
+    "chapter": 10,
+    "from": 12,
+    "to": 12
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-prediker_10_boos",
+   "kind": "Meerkeuze",
+   "q": "Wat raadt de Prediker aan als een heerser boos op je wordt?",
+   "options": [
+    "Meteen je post verlaten",
+    "Kalm op je plaats blijven",
+    "Hem in gedachten vervloeken"
+   ],
+   "answer": 1,
+   "exp": "Blijf op je plaats: rust kan grote fouten voorkomen (10:4).",
+   "passage": {
+    "chapter": 10,
+    "from": 4,
+    "to": 4
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-prediker_10_koppel",
+   "pairs": [
+    [
+     "Dode vlieg",
+     "bederft de zalf"
+    ],
+    [
+     "Botte bijl",
+     "vraagt meer kracht"
+    ],
+    [
+     "Luie handen",
+     "laten het huis lekken"
+    ]
+   ],
+   "exp": "Drie beelden voor kleine oorzaken met grote gevolgen.",
+   "passage": {
+    "chapter": 10,
+    "from": 1,
+    "to": 18
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Waarom zulke losse spreuken?",
+   "body": "Wijsheid in Israël leert vaak met korte beelden. Je onthoudt ze makkelijk en past ze zelf toe. Niet elke spreuk is een belofte; het zijn waarnemingen over hoe het meestal gaat.",
+   "facts": [
+    {
+     "icon": "book",
+     "label": "Ook zo",
+     "value": "Het boek Spreuken gebruikt dezelfde vorm"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Waar ga jij soms met een botte bijl aan het werk, omdat je niet eerst de tijd neemt?"
+  }
+ ]
+}

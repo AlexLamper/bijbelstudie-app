@@ -1,0 +1,32 @@
+{"title":"Weinig woorden, en genoeg","chapter":5,"book":"Prediker","steps":[
+{"t":"info","stage":"Context","title":"In Gods huis en met geld","body":"Vlak voor dit hoofdstuk begint de Prediker over naar Gods huis gaan: luisteren is belangrijk. Nu gaat het verder over praten tot God, beloften en geld.","facts":[
+{"icon":"pray","label":"Gelofte","value":"Iets wat je uit jezelf aan God belooft te doen of te geven"},
+{"icon":"warning","label":"Toon","value":"Hier geeft de Prediker vooral raad en waarschuwingen"}]},
+{"t":"mc","stage":"Context","id":"boek-prediker_5_context","kind":"Meerkeuze","q":"Wat is een gelofte?","options":["Een lied dat in de tempel klinkt","Een belofte aan God om iets te doen of te geven","Een straf die de koning oplegt"],"answer":1,"exp":"Een gelofte doe je vrijwillig. Maar als je haar doet, is ze ernstig bedoeld.","passage":{"chapter":5,"from":3,"to":4}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Prediker 5","scenes":[
+{"title":"Voorzichtig met woorden","ref":"Prediker 5:1-2","icon":"pray","place":null,"visual":"none","beats":[
+{"k":"text","text":"Wees niet haastig met je woorden voor God. God is in de hemel en jij bent op aarde."},
+{"k":"text","text":"Veel praten past bij de dwaas, zoals veel drukte dromen geeft."},
+{"k":"ask","q":"Waarom zegt de Prediker dat je weinig woorden moet gebruiken?","options":["Omdat God toch niet luistert","Omdat God in de hemel is en de mens op aarde","Omdat alleen priesters mogen spreken"],"answer":1,"reply":"Het gaat om eerbied. God is veel groter dan de mens die tot Hem spreekt."}]},
+{"title":"Doe wat je belooft","ref":"Prediker 5:3-6","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"Heb je God iets beloofd, stel het dan niet uit. Niet beloven is beter dan beloven en niet doen."},
+{"k":"text","text":"Zeg ook niet achteraf dat het een vergissing was. Veel woorden en dromen blijven leeg. Heb ontzag voor God."},
+{"k":"ask","q":"Wat is volgens de Prediker beter dan een belofte niet nakomen?","options":["Niet beloven","Een grotere belofte doen","Zeggen dat het een vergissing was"],"answer":0,"reply":"Je bent niet verplicht te beloven. Maar wat je belooft, moet je menen."}]},
+{"title":"Onrecht en de akker","ref":"Prediker 5:7-8","icon":"grain","place":null,"visual":"none","beats":[
+{"k":"text","text":"Zie je dat armen onderdrukt worden, wees dan niet verbaasd. Boven elke machthebber staat weer een hogere die toekijkt."},
+{"k":"text","text":"Ook de koning leeft van wat het land opbrengt. Niemand kan zonder de akker."}]},
+{"title":"Nooit genoeg geld","ref":"Prediker 5:9-16","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Wie van geld houdt, heeft er nooit genoeg van. Met meer bezit komen er ook meer mensen die ervan eten."},
+{"k":"verse","passage":{"chapter":5,"from":11,"to":11}},
+{"k":"text","text":"Rijkdom kan ook zo weer verloren gaan. En een mens neemt niets mee: hij gaat zoals hij geboren werd, met lege handen."},
+{"k":"ask","q":"Waarom slaapt de arbeider beter dan de rijke?","options":["Hij heeft een mooier huis","De volheid van de rijke houdt hem wakker","Hij hoeft niet te eten"],"answer":1,"reply":"Meer hebben betekent niet meer rust."}]},
+{"title":"Genieten als gave","ref":"Prediker 5:17-19","icon":"food","place":null,"visual":"none","beats":[
+{"k":"text","text":"Toch is er iets goeds: eten, drinken en genieten van je werk in de dagen die God geeft."},
+{"k":"text","text":"Wie van God bezit krijgt én ervan mag genieten, heeft een gave van God. Zo iemand piekert niet veel over zijn korte leven."}]}]},
+{"t":"read","stage":"Lezen","wise":"Zoek in dit stuk alles wat de Prediker over de mond en over woorden zegt.","passages":[{"chapter":5,"from":1,"to":6}]},
+{"t":"mc","stage":"Begrip","id":"boek-prediker_5_geld","kind":"Meerkeuze","q":"Wat gebeurt er met iemand die van geld houdt?","options":["Hij krijgt er nooit genoeg van","Hij deelt het vanzelf met anderen","Hij hoeft zich nergens zorgen over te maken"],"answer":0,"exp":"De liefde voor geld wordt niet verzadigd (5:9).","passage":{"chapter":5,"from":9,"to":9}},
+{"t":"mc","stage":"Begrip","id":"boek-prediker_5_mee","kind":"Waar of onwaar","q":"Een mens kan bij zijn dood iets van zijn verdiensten meenemen.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij gaat met lege handen heen, zoals hij gekomen is (5:14).","passage":{"chapter":5,"from":14,"to":14}},
+{"t":"match","stage":"Begrip","id":"boek-prediker_5_koppel","pairs":[["Voor God","niet haastig spreken"],["Na een gelofte","niet uitstellen"],["Na het werk","genieten van eten en drinken"]],"exp":"Drie soorten raad uit dit hoofdstuk.","passage":{"chapter":5,"from":1,"to":17}},
+{"t":"mc","stage":"Begrip","id":"boek-prediker_5_denk","kind":"Denkvraag","q":"Wat maakt volgens dit hoofdstuk het verschil tussen bezitten en genieten?","options":["Hoeveel goud iemand heeft opgespaard","Dat God het geeft om ervan te genieten","Hoe hoog iemand in aanzien staat"],"answer":1,"exp":"Ook het kunnen genieten noemt de Prediker een gave van God (5:18).","passage":{"chapter":5,"from":18,"to":18}},
+{"t":"info","stage":"Verdieping","title":"Jezus over veel woorden","body":"Ook Jezus leert dat bidden niet beter wordt door veel woorden. Hij voegt eraan toe dat de Vader al weet wat je nodig hebt.","passages":[{"book":"Mattheüs","chapter":6,"from":7,"to":8}]},
+{"t":"reflect","stage":"Verdieping","q":"Wanneer is iets voor jou genoeg? Waaraan merk je dat?"}]}

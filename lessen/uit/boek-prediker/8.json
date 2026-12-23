@@ -1,0 +1,298 @@
+{
+ "title": "De koning en het onrecht",
+ "chapter": 8,
+ "book": "Prediker",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Leven onder een machthebber",
+   "body": "In de tijd van de Bijbel had een koning veel macht. Zijn woord kon over iemands leven beslissen. Een wijs mens moest weten hoe daarmee om te gaan.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "De koning",
+     "value": "Hij kan doen wat hij wil"
+    },
+    {
+     "icon": "warning",
+     "label": "De vraag",
+     "value": "Waarom gaat het slechte mensen soms zo goed?"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-prediker_8_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom is voorzichtigheid bij een koning nodig?",
+   "options": [
+    "Omdat hij nooit iets zegt",
+    "Omdat hij door het volk gekozen wordt",
+    "Omdat zijn woord veel macht heeft"
+   ],
+   "answer": 2,
+   "exp": "Tegen een koning kan een gewone man weinig beginnen.",
+   "passage": {
+    "chapter": 8,
+    "from": 4,
+    "to": 4
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Prediker 8",
+   "scenes": [
+    {
+     "title": "Wijs aan het hof",
+     "ref": "Prediker 8:1-5",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wijsheid doet iemands gezicht stralen en maakt de strenge trekken zachter."
+      },
+      {
+       "k": "text",
+       "text": "Gehoorzaam de koning, ook omwille van een eed bij God. Loop niet haastig weg en doe niet mee aan iets kwaads."
+      },
+      {
+       "k": "text",
+       "text": "Een wijs hart weet wat het juiste moment en de juiste manier is."
+      },
+      {
+       "k": "ask",
+       "q": "Wat weet een wijs mens volgens dit stuk?",
+       "options": [
+        "De juiste tijd en manier om te handelen",
+        "Hoe hij zelf koning kan worden",
+        "Wat de koning 's nachts droomt"
+       ],
+       "answer": 0,
+       "reply": "Wijsheid is hier heel praktisch: niet alleen wat je doet, ook wanneer en hoe."
+      }
+     ]
+    },
+    {
+     "title": "Geen macht over de dood",
+     "ref": "Prediker 8:6-9",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een mens weet niet wat er gaat gebeuren. Niemand kan het hem precies vertellen."
+      },
+      {
+       "k": "text",
+       "text": "Niemand kan zijn levensadem vasthouden of de dag van zijn dood tegenhouden. Ook kwaad doen redt niet."
+      },
+      {
+       "k": "ask",
+       "q": "Waar heeft zelfs de machtigste mens geen macht over?",
+       "options": [
+        "Over zijn knechten",
+        "Over de dag van zijn dood",
+        "Over zijn eigen woorden"
+       ],
+       "answer": 1,
+       "reply": "Dat zet alle menselijke macht in een ander licht."
+      }
+     ]
+    },
+    {
+     "title": "Uitgestelde straf",
+     "ref": "Prediker 8:10-13",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 8,
+        "from": 11,
+        "to": 11
+       }
+      },
+      {
+       "k": "text",
+       "text": "Als kwaad niet snel gestraft wordt, durven mensen meer. De Prediker ziet een zondaar die vaak kwaad doet en toch lang leeft."
+      },
+      {
+       "k": "text",
+       "text": "Toch houdt hij vast: met wie God vreest, zal het goed gaan. De goddeloze heeft dat niet."
+      },
+      {
+       "k": "ask",
+       "q": "Wat blijft de Prediker geloven, ook al ziet hij het kwaad doorgaan?",
+       "options": [
+        "Dat het goed zal gaan met wie God vreest",
+        "Dat slechte mensen nooit lang leven",
+        "Dat straf altijd dezelfde dag komt"
+       ],
+       "answer": 0,
+       "reply": "Hij kijkt eerlijk naar wat hij ziet, en laat toch zijn vertrouwen niet los."
+      }
+     ]
+    },
+    {
+     "title": "Blij zijn en niet alles weten",
+     "ref": "Prediker 8:14-17",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Soms krijgen goede mensen wat bij slechte lijkt te horen, en andersom. Ook dat is niet te vatten."
+      },
+      {
+       "k": "text",
+       "text": "Daarom prijst de Prediker de blijdschap: eten, drinken en blij zijn bij je werk, in de dagen die God geeft."
+      },
+      {
+       "k": "text",
+       "text": "Hoe hard iemand ook zoekt, zelfs zonder slaap, Gods werk doorgronden lukt niet. Ook een wijze niet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-prediker_8_volgorde",
+   "q": "Zet de gedachten van dit hoofdstuk op volgorde",
+   "items": [
+    "Wijs omgaan met de koning",
+    "Niemand beheerst zijn sterfdag",
+    "Uitgestelde straf maakt mensen brutaler",
+    "Gods werk is niet te doorgronden"
+   ],
+   "exp": "Verzen 2-5, dan 8, dan 11 en aan het slot 17.",
+   "passage": {
+    "chapter": 8,
+    "from": 2,
+    "to": 17
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op het verschil tussen wat de Prediker ziet en wat hij zegt te weten.",
+   "passages": [
+    {
+     "chapter": 8,
+     "from": 11,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-prediker_8_straf",
+   "kind": "Meerkeuze",
+   "q": "Wat is het gevolg als een kwade daad niet snel veroordeeld wordt?",
+   "options": [
+    "Mensen krijgen meer moed om kwaad te doen",
+    "Mensen vergeten hoe ze kwaad moeten doen",
+    "De koning verliest meteen zijn macht"
+   ],
+   "answer": 0,
+   "exp": "Uitstel van het oordeel maakt het hart vol om kwaad te doen (8:11).",
+   "passage": {
+    "chapter": 8,
+    "from": 11,
+    "to": 11
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-prediker_8_wijze",
+   "kind": "Waar of onwaar",
+   "q": "Wie wijs genoeg is, kan het hele werk van God begrijpen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Ook een wijze die zegt dat hij het weet, vindt het niet (8:17).",
+   "passage": {
+    "chapter": 8,
+    "from": 17,
+    "to": 17
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-prediker_8_blij",
+   "kind": "Meerkeuze",
+   "q": "Wat prijst de Prediker, terwijl hij veel niet begrijpt?",
+   "options": [
+    "Nachten doorwerken tot alles duidelijk is",
+    "Weglopen van de koning",
+    "Blij zijn met eten en drinken bij je werk"
+   ],
+   "answer": 2,
+   "exp": "In de dagen die God geeft, mag een mens blij zijn bij zijn arbeid (8:15).",
+   "passage": {
+    "chapter": 8,
+    "from": 15,
+    "to": 15
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-prediker_8_koppel",
+   "pairs": [
+    [
+     "Wijsheid",
+     "verlicht iemands gezicht"
+    ],
+    [
+     "De koning",
+     "zijn woord heeft macht"
+    ],
+    [
+     "Blijdschap",
+     "gaat met je mee in je werk"
+    ]
+   ],
+   "exp": "Drie onderwerpen uit dit hoofdstuk.",
+   "passage": {
+    "chapter": 8,
+    "from": 1,
+    "to": 15
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Ondoorgrondelijk",
+   "body": "Ook Paulus verwondert zich erover dat Gods wegen niet na te speuren zijn. Bij hem wordt die grens een reden om God te prijzen.",
+   "passages": [
+    {
+     "book": "Romeinen",
+     "chapter": 11,
+     "from": 33,
+     "to": 34
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Welk onrecht vind jij moeilijk te begrijpen? Wat doe je met die vraag?"
+  }
+ ]
+}

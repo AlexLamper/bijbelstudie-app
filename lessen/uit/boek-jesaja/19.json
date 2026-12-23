@@ -1,0 +1,334 @@
+{
+ "title": "Egypte, ook Gods volk",
+ "chapter": 19,
+ "book": "Jesaja",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het oude grote land",
+   "body": "Egypte is een oud en trots rijk aan de Nijl. Israël was er ooit slaaf. In de tijd van Jesaja hopen sommigen in Juda op Egyptische hulp tegen Assyrië.",
+   "facts": [
+    {
+     "icon": "water",
+     "label": "De Nijl",
+     "value": "De rivier waarvan heel Egypte leeft"
+    },
+    {
+     "icon": "crown",
+     "label": "Farao",
+     "value": "De titel van de koning van Egypte"
+    },
+    {
+     "icon": "scroll",
+     "label": "Waarom spreekt God",
+     "value": "Ook Egypte met zijn goden en wijzen staat onder Hem, en Hij wil gekend worden"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Waarom is de Nijl zo belangrijk voor Egypte?",
+   "options": [
+    "Het land leeft van het water van deze rivier",
+    "De rivier is de grens met Babel",
+    "Er ligt goud op de bodem"
+   ],
+   "answer": 0,
+   "exp": "Zonder de Nijl zijn er geen gewassen en vis (19:5-8).",
+   "passage": {
+    "chapter": 19,
+    "from": 5,
+    "to": 8
+   },
+   "id": "boek-jesaja_19_vraag1"
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jesaja 19",
+   "scenes": [
+    {
+     "title": "De HEER komt",
+     "ref": "Jesaja 19:1-4",
+     "icon": "warning",
+     "place": "Egypte",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jesaja ziet de HEER op een snelle wolk naar Egypte komen. De afgoden beven en de Egyptenaren verliezen de moed."
+      },
+      {
+       "k": "text",
+       "text": "Ze gaan onderling vechten, stad tegen stad. Ze zoeken raad bij afgoden en waarzeggers, en komen onder een harde heerser."
+      },
+      {
+       "k": "ask",
+       "q": "Bij wie zoeken de Egyptenaren raad?",
+       "options": [
+        "Bij de profeet Jesaja",
+        "Bij afgoden en waarzeggers",
+        "Bij de koning van Juda"
+       ],
+       "answer": 1,
+       "reply": "Wat hun houvast was, blijkt hen niet te kunnen helpen."
+      }
+     ]
+    },
+    {
+     "title": "Een droge rivier",
+     "ref": "Jesaja 19:5-10",
+     "icon": "water",
+     "place": "Nijl",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het water van de Nijl droogt op. Het riet verwelkt en het gezaaide verdort."
+      },
+      {
+       "k": "text",
+       "text": "Vissers treuren, en wie van vlas stof maakt, zit zonder werk. Als de rivier stilvalt, valt het hele leven stil."
+      }
+     ]
+    },
+    {
+     "title": "Wijzen zonder antwoord",
+     "ref": "Jesaja 19:11-17",
+     "icon": "question",
+     "place": "Zoan",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De raadgevers van de farao staan bekend als wijs, maar ze blijken dwaas. Ze weten niet wat de HEER van plan is."
+      },
+      {
+       "k": "text",
+       "text": "Ze brengen Egypte aan het dwalen, als een dronken man die wankelt. Het land wordt bang als het denkt aan wat God besloten heeft."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is er mis met de wijzen van Egypte?",
+       "options": [
+        "Ze willen de farao niet langer raad geven",
+        "Ze zijn met hun gezinnen naar Assyrië gevlucht",
+        "Ze begrijpen Gods plan niet en leiden verkeerd"
+       ],
+       "answer": 2,
+       "reply": "Hun beroemde wijsheid helpt niet als het erop aankomt."
+      }
+     ]
+    },
+    {
+     "title": "Slaan en genezen",
+     "ref": "Jesaja 19:18-22",
+     "icon": "heal",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan draait het om. Er komt in Egypte een altaar voor de HEER. Als de Egyptenaren om hulp roepen, stuurt Hij een redder."
+      },
+      {
+       "k": "text",
+       "text": "God laat zich kennen aan Egypte. Hij slaat, maar Hij geneest ook. Zij keren naar Hem terug en Hij luistert naar hun gebed."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 19,
+        "from": 22,
+        "to": 22
+       }
+      }
+     ]
+    },
+    {
+     "title": "Drie volken samen",
+     "ref": "Jesaja 19:23-25",
+     "icon": "road",
+     "place": "Assyrië",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Er komt een weg van Egypte naar Assyrië. De twee grote rijken dienen samen de HEER, en Israël staat als derde naast hen."
+      },
+      {
+       "k": "text",
+       "text": "God zegent alle drie. Egypte noemt Hij mijn volk, Assyrië het werk van zijn handen en Israël zijn erfdeel, zijn eigen bezit."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 19,
+        "from": 25,
+        "to": 25
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Gedachtegang",
+   "title": "Een weg tussen vijanden",
+   "focus": [
+    "Egypte",
+    "Assyrië"
+   ],
+   "notes": {
+    "Egypte": "Het land aan de Nijl, waar de HEER gekend zal worden (19:21).",
+    "Assyrië": "Het grote rijk in het noordoosten, aan het andere eind van de weg (19:23)."
+   },
+   "tasks": [
+    {
+     "q": "Welk land leeft van de Nijl?",
+     "place": "Egypte",
+     "exp": "Het drogen van de rivier treft Egypte (19:5-6)."
+    },
+    {
+     "q": "Welk rijk ligt aan het andere eind van de weg?",
+     "place": "Assyrië",
+     "exp": "De weg loopt van Egypte naar Assyrië (19:23)."
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "q": "Zet de lijn van Jesaja 19 in de goede volgorde",
+   "items": [
+    "Verwarring en strijd in Egypte",
+    "De Nijl droogt op",
+    "De Egyptenaren leren de HEER kennen",
+    "Egypte, Assyrië en Israël zijn gezegend"
+   ],
+   "exp": "Strijd (2), droogte (5), de HEER kennen (21) en de zegen voor drie (24-25).",
+   "passage": {
+    "chapter": 19,
+    "from": 2,
+    "to": 25
+   },
+   "id": "boek-jesaja_19_volgorde1"
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op de omslag in de tweede helft. Welke namen geeft God aan de drie volken?",
+   "passages": [
+    {
+     "chapter": 19,
+     "from": 19,
+     "to": 25
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Waar of onwaar",
+   "q": "Volgens Jesaja 19 zal God de Egyptenaren slaan, maar ook genezen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Vers 22 noemt beide: Hij slaat en Hij geneest.",
+   "passage": {
+    "chapter": 19,
+    "from": 22,
+    "to": 22
+   },
+   "id": "boek-jesaja_19_vraag2"
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Welke naam krijgt Egypte in het laatste vers?",
+   "options": [
+    "Mijn volk",
+    "Mijn vijand",
+    "Vreemd land"
+   ],
+   "answer": 0,
+   "exp": "God noemt Egypte zijn volk, Assyrië het werk van zijn handen en Israël zijn erfdeel (19:25).",
+   "passage": {
+    "chapter": 19,
+    "from": 25,
+    "to": 25
+   },
+   "id": "boek-jesaja_19_vraag3"
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Denkvraag",
+   "q": "Wat is het verrassende van het einde?",
+   "options": [
+    "Egypte verdwijnt voorgoed van de aarde",
+    "Oude vijanden worden samen door God gezegend",
+    "Israël gaat over Assyrië regeren"
+   ],
+   "answer": 1,
+   "exp": "Het oordeel is niet het laatste woord. Volken die vijanden waren, dienen samen God.",
+   "passage": {
+    "chapter": 19,
+    "from": 23,
+    "to": 25
+   },
+   "id": "boek-jesaja_19_vraag4"
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "Egypte",
+     "door God Mijn volk genoemd"
+    ],
+    [
+     "Assyrië",
+     "het werk van Gods handen"
+    ],
+    [
+     "Israël",
+     "Gods erfdeel"
+    ]
+   ],
+   "exp": "Alle drie de namen staan in vers 25.",
+   "passage": {
+    "chapter": 19,
+    "from": 25,
+    "to": 25
+   },
+   "id": "boek-jesaja_19_koppel1"
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een zegen voor de wereld",
+   "body": "Aan Abraham beloofde God dat in hem alle families van de aarde gezegend worden. Jesaja 19 laat iets van die ruimte zien: zelfs Egypte en Assyrië delen in de zegen.",
+   "passages": [
+    {
+     "chapter": 12,
+     "from": 3,
+     "to": 3,
+     "book": "Genesis"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Aan welke mensen zou jij niet snel denken bij het woord zegen? Wat doet dit slot met dat idee?"
+  }
+ ]
+}

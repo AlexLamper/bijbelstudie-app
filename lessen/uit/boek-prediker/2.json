@@ -1,0 +1,320 @@
+{
+ "title": "De proef met plezier en werk",
+ "chapter": 2,
+ "book": "Prediker",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het experiment gaat door",
+   "body": "In hoofdstuk 1 nam de Prediker zich voor alles te onderzoeken. Nu test hij op zijn eigen leven wat een mens gelukkig kan maken. Hij heeft er alle middelen voor.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "De onderzoeker",
+     "value": "Een koning die zich alles kan veroorloven"
+    },
+    {
+     "icon": "search",
+     "label": "De vraag",
+     "value": "Wat is goed voor mensen om te doen in hun korte leven?"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-prediker_2_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom kan juist deze man zo'n grote proef doen?",
+   "options": [
+    "Hij is een rijke koning die veel kan proberen",
+    "Hij is een arme man die niets te verliezen heeft",
+    "Hij is een priester die in de tempel woont"
+   ],
+   "answer": 0,
+   "exp": "De Prediker is koning in Jeruzalem. Wat hij wil hebben, kan hij krijgen.",
+   "passage": {
+    "chapter": 2,
+    "from": 9,
+    "to": 10
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Prediker 2",
+   "scenes": [
+    {
+     "title": "Lachen en wijn",
+     "ref": "Prediker 2:1-3",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De Prediker begint bij plezier. Hij probeert vreugde, lachen en wijn. Zijn verstand houdt hij erbij, want hij wil zien wat het oplevert."
+      },
+      {
+       "k": "text",
+       "text": "Het antwoord komt snel: ook dit is vluchtig. Van het lachen vraagt hij zich af wat het eigenlijk doet."
+      }
+     ]
+    },
+    {
+     "title": "Bouwen en verzamelen",
+     "ref": "Prediker 2:4-11",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan pakt hij het groot aan. Hij bouwt huizen, plant wijngaarden en tuinen en legt vijvers aan."
+      },
+      {
+       "k": "text",
+       "text": "Hij krijgt personeel, vee, zilver, goud en muziek. Alles wat zijn ogen willen, gunt hij zichzelf. Hij geniet ook echt van zijn werk."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 11,
+        "to": 11
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat ziet de Prediker als hij terugkijkt op al zijn werk?",
+       "options": [
+        "Dat hij nog niet genoeg gebouwd heeft",
+        "Dat het vluchtig is en geen blijvende winst geeft",
+        "Dat hij er nooit plezier aan beleefd heeft"
+       ],
+       "answer": 1,
+       "reply": "Hij had er wel vreugde van. Maar het geeft hem niets dat blijft."
+      }
+     ]
+    },
+    {
+     "title": "Wijs of dwaas",
+     "ref": "Prediker 2:12-17",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Is wijsheid dan beter? Ja, zegt hij: zo veel beter als licht is dan donker. De wijze ziet waar hij loopt."
+      },
+      {
+       "k": "text",
+       "text": "Maar de wijze en de dwaas sterven allebei, en beiden worden vergeten. Dat maakt de Prediker zo somber dat hij een afkeer van het leven krijgt."
+      },
+      {
+       "k": "ask",
+       "q": "Wat hebben de wijze en de dwaas volgens de Prediker gemeen?",
+       "options": [
+        "Allebei sterven ze en raken vergeten",
+        "Allebei leven ze in het donker",
+        "Allebei worden ze even rijk"
+       ],
+       "answer": 0,
+       "reply": "Wijsheid helpt onderweg echt, maar ze houdt de dood niet tegen."
+      }
+     ]
+    },
+    {
+     "title": "Wie krijgt het na mij?",
+     "ref": "Prediker 2:18-23",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Er is nog iets. Wat hij opbouwt, moet hij achterlaten aan iemand na hem. Niemand weet of die wijs of dwaas zal zijn."
+      },
+      {
+       "k": "text",
+       "text": "Zo krijgt iemand die er niets voor deed alles in handen. Intussen heeft de werker dagen vol zorg en zelfs 's nachts geen rust."
+      }
+     ]
+    },
+    {
+     "title": "Een gave van God",
+     "ref": "Prediker 2:24-26",
+     "icon": "bed",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan verandert de toon. Het is goed als een mens eet, drinkt en geniet van zijn werk. De Prediker ziet dat dit uit Gods hand komt."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 24,
+        "to": 24
+       }
+      },
+      {
+       "k": "text",
+       "text": "God geeft wijsheid, kennis en vreugde aan wie Hem goed doet. Vreugde kun je dus niet zelf afdwingen."
+      },
+      {
+       "k": "ask",
+       "q": "Waar komt het genieten van eten en werk volgens de Prediker vandaan?",
+       "options": [
+        "Van het bezit dat je zelf verzamelt",
+        "Uit de hand van God",
+        "Van de mensen die na je komen"
+       ],
+       "answer": 1,
+       "reply": "Wat de grote proef niet opleverde, kan een mens wel ontvangen als gave."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-prediker_2_volgorde",
+   "q": "In welke volgorde denkt de Prediker hier na?",
+   "items": [
+    "Hij probeert lachen en wijn",
+    "Hij bouwt en verzamelt",
+    "Hij vergelijkt wijsheid en dwaasheid",
+    "Hij noemt genieten een gave van God"
+   ],
+   "exp": "Eerst plezier (1-3), dan bezit (4-11), dan wijsheid (12-17) en aan het eind Gods gave (24-26).",
+   "passage": {
+    "chapter": 2,
+    "from": 1,
+    "to": 26
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Tel hoe vaak de Prediker iets voor zichzelf doet in vers 4 tot 8. Vergelijk dat met vers 24.",
+   "passages": [
+    {
+     "chapter": 2,
+     "from": 4,
+     "to": 11
+    },
+    {
+     "chapter": 2,
+     "from": 24,
+     "to": 26
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-prediker_2_wijs",
+   "kind": "Waar of onwaar",
+   "q": "De Prediker vindt dat wijsheid niets beter is dan dwaasheid.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Wijsheid is beter, zoals licht beter is dan donker (2:13). Alleen redt ze niet van de dood.",
+   "passage": {
+    "chapter": 2,
+    "from": 13,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-prediker_2_erven",
+   "kind": "Meerkeuze",
+   "q": "Waarom zit het de Prediker dwars dat hij zijn werk moet achterlaten?",
+   "options": [
+    "Zijn opvolger kan dwaas zijn en heeft er niet voor gewerkt",
+    "Zijn werk is nog niet af en niemand wil het afmaken",
+    "Hij mag zelf niet kiezen waar hij begraven wordt"
+   ],
+   "answer": 0,
+   "exp": "Hij heeft geen greep op wat er met zijn werk gebeurt (2:18-21).",
+   "passage": {
+    "chapter": 2,
+    "from": 18,
+    "to": 21
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-prediker_2_gave",
+   "kind": "Denkvraag",
+   "q": "Wat leert de grote proef over vreugde?",
+   "options": [
+    "Wie genoeg bezit, kan haar zelf maken",
+    "Zij is eerder iets dat je ontvangt dan iets dat je afdwingt",
+    "Een wijze hoort nergens van te genieten"
+   ],
+   "answer": 1,
+   "exp": "Bezit gaf geen blijvende winst. Genieten noemt de Prediker iets uit Gods hand (2:24-26).",
+   "passage": {
+    "chapter": 2,
+    "from": 24,
+    "to": 26
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-prediker_2_koppel",
+   "pairs": [
+    [
+     "Plezier",
+     "de Prediker vraagt wat het doet"
+    ],
+    [
+     "Groot bezit",
+     "geeft geen blijvende winst"
+    ],
+    [
+     "Eten en drinken",
+     "komt uit Gods hand"
+    ]
+   ],
+   "exp": "Drie stappen uit het onderzoek van dit hoofdstuk.",
+   "passage": {
+    "chapter": 2,
+    "from": 2,
+    "to": 24
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een rijke man met plannen",
+   "body": "Jezus vertelt over een rijke man die grotere schuren wil bouwen om te genieten. Maar hij sterft die nacht. Dat doet denken aan de vraag van de Prediker: voor wie is het dan?",
+   "passages": [
+    {
+     "book": "Lukas",
+     "chapter": 12,
+     "from": 16,
+     "to": 21
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wat heb jij deze week ontvangen dat je niet zelf kon maken of afdwingen?"
+  }
+ ]
+}

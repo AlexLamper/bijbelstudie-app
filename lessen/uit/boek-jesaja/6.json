@@ -1,0 +1,321 @@
+{
+ "title": "Hier ben ik, zend mij",
+ "chapter": 6,
+ "book": "Jesaja",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een koning sterft",
+   "body": "Koning Uzzia heeft lang over Juda geregeerd. In het jaar dat hij sterft, krijgt Jesaja een visioen: hij ziet iets wat God hem laat zien. Daarin wordt hij geroepen om profeet te zijn.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Uzzia",
+     "value": "Koning van Juda"
+    },
+    {
+     "icon": "house",
+     "label": "Tempel",
+     "value": "Het huis van God in Jeruzalem"
+    },
+    {
+     "icon": "star",
+     "label": "Serafs",
+     "value": "Hemelse wezens rond Gods troon"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jesaja_6_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is een visioen?",
+   "options": [
+    "Iets wat God aan iemand laat zien",
+    "Een brief van de koning aan het volk",
+    "Een lied dat bij een offer hoort"
+   ],
+   "answer": 0,
+   "exp": "Jesaja vertelt wat hij zag: de Heer op een hoge troon (6:1).",
+   "passage": {
+    "chapter": 6,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jesaja 6",
+   "scenes": [
+    {
+     "title": "De troon",
+     "ref": "Jesaja 6:1-4",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jesaja ziet de Heer op een hoge troon. Alleen de zoom van zijn mantel vult al de tempel. Serafs met zes vleugels bedekken hun gezicht en voeten, en vliegen."
+      },
+      {
+       "k": "text",
+       "text": "Ze roepen elkaar toe dat God heilig is, drie keer achter elkaar. Heilig betekent: volmaakt zuiver en heel anders dan wij."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 6,
+        "from": 3,
+        "to": 3
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat roepen de serafs over God?",
+       "options": [
+        "Dat Hij moe is van zijn volk",
+        "Dat Hij heilig is",
+        "Dat Hij ver van de aarde blijft"
+       ],
+       "answer": 1,
+       "reply": "En ze voegen eraan toe dat de hele aarde vol is van zijn heerlijkheid."
+      }
+     ]
+    },
+    {
+     "title": "Wee mij",
+     "ref": "Jesaja 6:5-7",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De drempels trillen en de tempel vult zich met rook. Jesaja schrikt. Hij zegt dat hij verloren is: zijn lippen zijn onrein, net als die van zijn volk. En hij heeft de Koning gezien."
+      },
+      {
+       "k": "text",
+       "text": "Een seraf haalt met een tang een gloeiende kool van het altaar en raakt zijn mond aan. Zijn schuld is weg en zijn zonde is verzoend: het is weer goed met God."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom is Jesaja zo bang?",
+       "options": [
+        "Hij denkt dat de tempel gaat instorten door een vijand",
+        "Hij ziet de heilige God en kent zijn eigen onreinheid",
+        "Hij vreest dat de nieuwe koning hem zal straffen"
+       ],
+       "answer": 1,
+       "reply": "Naast God ziet hij hoe het met hemzelf gesteld is. God neemt de schuld weg."
+      }
+     ]
+    },
+    {
+     "title": "Wie zal gaan?",
+     "ref": "Jesaja 6:8",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu hoort Jesaja de stem van de Heer. God vraagt wie Hij zal sturen."
+      },
+      {
+       "k": "text",
+       "text": "Jesaja, die net nog dacht dat hij verloren was, biedt zichzelf aan."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 6,
+        "from": 8,
+        "to": 8
+       }
+      }
+     ]
+    },
+    {
+     "title": "Een zware boodschap",
+     "ref": "Jesaja 6:9-13",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De opdracht is moeilijk. Het volk zal horen maar niet begrijpen, en zien maar niet inzien. Door Jesaja's woorden wordt hun hart nog harder. Over hoe dat samengaat met Gods liefde denken lezers na."
+      },
+      {
+       "k": "text",
+       "text": "Jesaja vraagt hoe lang. Tot de steden en huizen leeg zijn, zegt God. Toch blijft er iets over, als de stronk van een gekapte eik: heilig zaad."
+      },
+      {
+       "k": "ask",
+       "q": "Waarvan is de stronk van de boom een beeld?",
+       "options": [
+        "Van hoop: er blijft iets over na de ramp",
+        "Van de troon waarop God zit",
+        "Van het altaar met de kolen"
+       ],
+       "answer": 0,
+       "reply": "Een gekapte boom kan weer uitlopen. Het oordeel is niet het einde."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-jesaja_6_volgorde",
+   "q": "Zet het visioen van Jesaja in de goede volgorde",
+   "items": [
+    "Jesaja ziet de Heer op de troon",
+    "Hij erkent dat zijn lippen onrein zijn",
+    "Een kool raakt zijn mond aan",
+    "Hij biedt aan om te gaan"
+   ],
+   "exp": "Eerst zien (1-4), dan schrik (5), reiniging (6-7) en zending (8).",
+   "passage": {
+    "chapter": 6,
+    "from": 1,
+    "to": 8
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Volg wat er met Jesaja zelf gebeurt. Wat zegt hij aan het begin over zichzelf, en wat aan het eind?",
+   "passages": [
+    {
+     "chapter": 6,
+     "from": 1,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jesaja_6_denk",
+   "kind": "Denkvraag",
+   "q": "Wat gebeurt er voordat Jesaja op pad gaat?",
+   "options": [
+    "Hij bewijst eerst dat hij goed kan spreken",
+    "Zijn schuld wordt door God weggenomen",
+    "Hij vraagt de koning om toestemming"
+   ],
+   "answer": 1,
+   "exp": "Eerst wordt zijn zonde verzoend (6:7), daarna klinkt de vraag wie zal gaan (6:8).",
+   "passage": {
+    "chapter": 6,
+    "from": 7,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jesaja_6_waar",
+   "kind": "Waar of onwaar",
+   "q": "God belooft Jesaja dat het volk meteen naar hem zal luisteren.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Het volk zal horen zonder te begrijpen (6:9-10).",
+   "passage": {
+    "chapter": 6,
+    "from": 9,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jesaja_6_mond",
+   "kind": "Meerkeuze",
+   "q": "Waarmee wordt de mond van Jesaja aangeraakt?",
+   "options": [
+    "Met olie uit de tempel",
+    "Met water uit een bron",
+    "Met een gloeiende kool van het altaar"
+   ],
+   "answer": 2,
+   "exp": "Een seraf neemt de kool met een tang van het altaar (6:6-7).",
+   "passage": {
+    "chapter": 6,
+    "from": 6,
+    "to": 7
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jesaja_6_koppel",
+   "pairs": [
+    [
+     "De serafs",
+     "roepen dat God heilig is"
+    ],
+    [
+     "Jesaja",
+     "zegt dat hij gezonden wil worden"
+    ],
+    [
+     "De kool",
+     "komt van het altaar"
+    ]
+   ],
+   "exp": "De serafs roepen (3), de kool komt van het altaar (6) en Jesaja biedt zich aan (8).",
+   "passage": {
+    "chapter": 6,
+    "from": 3,
+    "to": 8
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Horen en toch niet begrijpen",
+   "body": "Jezus haalt de woorden over horen en niet verstaan aan als Hij uitlegt waarom Hij in gelijkenissen spreekt. Een gelijkenis is een verhaal met een diepere les.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 13,
+     "from": 13,
+     "to": 15
+    }
+   ]
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Wie zag Jesaja?",
+   "body": "Johannes schrijft over mensen die niet in Jezus geloven. Hij haalt dan Jesaja aan en zegt dat de profeet Zijn heerlijkheid zag en over Hem sprak.",
+   "passages": [
+    {
+     "book": "Johannes",
+     "chapter": 12,
+     "from": 39,
+     "to": 41
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Jesaja voelt zich eerst ongeschikt en zegt later toch ja. Herken je dat, je te klein voelen voor iets wat op je weg komt?"
+  }
+ ]
+}

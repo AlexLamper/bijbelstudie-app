@@ -1,0 +1,276 @@
+{
+ "title": "Kun jij de wereld besturen?",
+ "chapter": 40,
+ "book": "Job",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "God spreekt opnieuw",
+   "body": "Job heeft gezegd dat hij zwijgt. Toch gaat God verder, weer uit de storm. Nu draait het om recht en macht. Daarna komen twee indrukwekkende wezens.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Wie spreekt",
+     "value": "God, tegen Job"
+    },
+    {
+     "icon": "search",
+     "label": "Twee wezens",
+     "value": "Behemoth en Leviathan"
+    },
+    {
+     "icon": "book",
+     "label": "Let op",
+     "value": "Vertalingen nummeren de verzen hier verschillend"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-job_40_context",
+   "kind": "Wie is het?",
+   "q": "Wie spreekt Job hier aan vanuit een onweer?",
+   "options": [
+    "Elihu",
+    "De HEER",
+    "Zofar"
+   ],
+   "answer": 1,
+   "exp": "Net als in hoofdstuk 38 antwoordt de HEER uit de storm (40:1).",
+   "passage": {
+    "chapter": 40,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Job 40",
+   "scenes": [
+    {
+     "title": "Een scherpe vraag",
+     "ref": "Job 40:1-4",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God vraagt Job zich weer klaar te maken voor vragen."
+      },
+      {
+       "k": "text",
+       "text": "Dan raakt God de kern. Wil Job Hem schuldig verklaren om zelf gelijk te hebben?"
+      },
+      {
+       "k": "text",
+       "text": "En heeft Job een arm zoals God? Kan hij met een stem donderen zoals Hij?"
+      },
+      {
+       "k": "ask",
+       "q": "Wat verwijt God Job hier?",
+       "options": [
+        "Dat hij God ongelijk geeft om zelf gelijk te krijgen",
+        "Dat hij nooit over zijn verdriet heeft gesproken",
+        "Dat hij zijn vrienden niet heeft geloofd"
+       ],
+       "answer": 0,
+       "reply": "God zegt niet dat Job door een zonde lijdt. Het gaat om de manier waarop Job over Gods recht sprak."
+      }
+     ]
+    },
+    {
+     "title": "Neem de troon maar over",
+     "ref": "Job 40:5-9",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God daagt Job uit: kleed je met majesteit, en breng alle trotse en slechte mensen ten onder."
+      },
+      {
+       "k": "text",
+       "text": "Als Job dat kan, zal God hem prijzen, omdat hij dan zichzelf kan redden."
+      },
+      {
+       "k": "ask",
+       "q": "Wat wil God met deze uitdaging laten zien?",
+       "options": [
+        "Dat Job koning moet worden",
+        "Dat het kwaad niet echt bestaat",
+        "Dat Job het kwaad niet zelf kan overwinnen"
+       ],
+       "answer": 2,
+       "reply": "De wereld rechtvaardig besturen is meer dan een mens kan."
+      }
+     ]
+    },
+    {
+     "title": "Behemoth",
+     "ref": "Job 40:10-19",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God wijst op Behemoth. Hij heeft dit dier gemaakt, net als Job. Het eet gras als een rund en is enorm sterk."
+      },
+      {
+       "k": "text",
+       "text": "Het ligt rustig onder schaduwbomen en in het riet. Een wilde rivier maakt het niet bang."
+      },
+      {
+       "k": "text",
+       "text": "Uitleggers verschillen over wat Behemoth is. Sommigen denken aan een nijlpaard, anderen aan een machtig oerwezen als beeld van kracht."
+      }
+     ]
+    },
+    {
+     "title": "Leviathan",
+     "ref": "Job 40:20-28",
+     "icon": "fish",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan volgt Leviathan. Kan Job hem vangen met een haak of een touw door zijn neus steken?"
+      },
+      {
+       "k": "text",
+       "text": "Zal dit wezen smeken, een verbond sluiten of Jobs knecht worden? Wie het aanraakt, doet dat geen tweede keer."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-job_40_volgorde",
+   "q": "Hoe loopt Gods toespraak in dit hoofdstuk?",
+   "items": [
+    "Een vraag over Gods recht",
+    "Een uitdaging om zelf te heersen",
+    "De kracht van Behemoth",
+    "Vragen over Leviathan"
+   ],
+   "exp": "Van recht (3) naar macht (5-9) en dan de twee wezens (10-28).",
+   "passage": {
+    "chapter": 40,
+    "from": 1,
+    "to": 28
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vergelijk de twee helften: eerst wat Job zou moeten kunnen, daarna wat God over Behemoth vertelt.",
+   "passages": [
+    {
+     "chapter": 40,
+     "from": 3,
+     "to": 19
+    }
+   ]
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-job_40_koppel",
+   "pairs": [
+    [
+     "Job",
+     "wordt uitgedaagd om trots te vernederen"
+    ],
+    [
+     "Behemoth",
+     "eet gras zoals een rund"
+    ],
+    [
+     "Leviathan",
+     "laat zich niet tot knecht maken"
+    ]
+   ],
+   "exp": "Drie onderdelen van Gods tweede toespraak (40:6, 10 en 23).",
+   "passage": {
+    "chapter": 40,
+    "from": 6,
+    "to": 23
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_40_tf",
+   "kind": "Waar of onwaar",
+   "q": "God vraagt Job of hij Leviathan tot zijn knecht kan maken.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Zal dit wezen een verbond sluiten en voorgoed voor Job werken? Dat is Gods vraag (40:23).",
+   "passage": {
+    "chapter": 40,
+    "from": 22,
+    "to": 23
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_40_maker",
+   "kind": "Meerkeuze",
+   "q": "Wat zegt God over de oorsprong van Behemoth?",
+   "options": [
+    "God heeft hem gemaakt, net als Job",
+    "Hij is ontstaan zonder dat iemand hem maakte",
+    "Job heeft hem gevangen en getemd"
+   ],
+   "answer": 0,
+   "exp": "Behemoth is een schepsel van God, naast Job gemaakt (40:10).",
+   "passage": {
+    "chapter": 40,
+    "from": 10,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_40_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom noemt God zulke sterke wezens?",
+   "options": [
+    "Om Job te leren jagen",
+    "Om te tonen dat wat Job niet aankan, wel onder God valt",
+    "Om te zeggen dat dieren belangrijker zijn dan mensen"
+   ],
+   "answer": 1,
+   "exp": "Job kan ze niet beheersen, maar God heeft ze gemaakt en kent ze.",
+   "passage": {
+    "chapter": 40,
+    "from": 20,
+    "to": 24
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Dier of beeld?",
+   "body": "Bij Behemoth en Leviathan lezen christenen verschillend. Zijn het echte dieren, dichterlijk beschreven, of beelden van chaos en kwaad? In beide lezingen is de boodschap dat ze niet boven God staan."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Is er onrecht dat jij graag zelf zou rechtzetten? Wat doet het met je dat je niet alles in de hand hebt?"
+  }
+ ]
+}

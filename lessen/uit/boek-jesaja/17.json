@@ -1,0 +1,297 @@
+{
+ "title": "Vergeten waar je steun is",
+ "chapter": 17,
+ "book": "Jesaja",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Twee bondgenoten",
+   "body": "Damaskus is de hoofdstad van Syrië. In de tijd van Jesaja sluit Syrië een verbond met het noordelijke rijk Israël, ook Efraïm genoemd. Samen trekken ze op tegen Jeruzalem.",
+   "facts": [
+    {
+     "icon": "house",
+     "label": "Damaskus",
+     "value": "Hoofdstad van de Syriërs, ten noorden van Israël"
+    },
+    {
+     "icon": "people",
+     "label": "Efraïm",
+     "value": "Het noordelijke rijk van de Israëlieten"
+    },
+    {
+     "icon": "scroll",
+     "label": "Waarom spreekt God",
+     "value": "Beide bondgenoten worden aangesproken; Israël is God vergeten"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Welk rijk heeft een verbond met Damaskus?",
+   "options": [
+    "Het noordelijke rijk Israël",
+    "Het rijk van Egypte",
+    "Het rijk Juda"
+   ],
+   "answer": 0,
+   "exp": "Syrië en Efraïm, het noordelijke Israël, horen hier bij elkaar (17:3).",
+   "passage": {
+    "chapter": 17,
+    "from": 3,
+    "to": 3
+   },
+   "id": "boek-jesaja_17_vraag1"
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jesaja 17",
+   "scenes": [
+    {
+     "title": "Een stad wordt een puinhoop",
+     "ref": "Jesaja 17:1-3",
+     "icon": "house",
+     "place": "Damascus",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De boodschap gaat over Damaskus. De stad houdt op een stad te zijn en wordt een hoop puin. Er worden steden verlaten, waar daarna alleen kudden liggen."
+      },
+      {
+       "k": "text",
+       "text": "Ook Efraïm verliest zijn vesting. Wie samen optrekt, wordt hier samen getroffen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat gebeurt er met Damaskus?",
+       "options": [
+        "Het wordt de hoofdstad van Juda",
+        "Het wordt een puinhoop",
+        "Het krijgt hogere muren"
+       ],
+       "answer": 1,
+       "reply": "Van een levendige stad blijft alleen puin over."
+      }
+     ]
+    },
+    {
+     "title": "Wat overblijft na de oogst",
+     "ref": "Jesaja 17:4-6",
+     "icon": "grain",
+     "place": "Dal van Refaïm",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan gaat het over Jakob, hier het noordelijke volk. Zijn rijkdom wordt mager. Het is alsof een maaier het koren heeft weggehaald."
+      },
+      {
+       "k": "text",
+       "text": "Toch blijft er iets over, zoals na het schudden van een olijfboom nog een paar olijven hoog in de takken hangen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat wil het beeld van de laatste olijven zeggen?",
+       "options": [
+        "Er blijft niemand over",
+        "De oogst is groter dan ooit",
+        "Er blijft een kleine rest over"
+       ],
+       "answer": 2,
+       "reply": "Het oordeel is zwaar, maar niet alles en iedereen verdwijnt."
+      }
+     ]
+    },
+    {
+     "title": "Opkijken naar de Maker",
+     "ref": "Jesaja 17:7-8",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Op die dag kijkt de mens weer naar zijn Maker, naar de Heilige van Israël."
+      },
+      {
+       "k": "text",
+       "text": "De altaren en beelden die hij met eigen handen maakte, krijgen geen aandacht meer."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 17,
+        "from": 7,
+        "to": 8
+       }
+      }
+     ]
+    },
+    {
+     "title": "De tuin zonder oogst",
+     "ref": "Jesaja 17:9-11",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jesaja noemt de kern: jullie zijn de God vergeten die jullie redt, de rots die jullie kracht geeft."
+      },
+      {
+       "k": "text",
+       "text": "Daarna volgt een beeld van een tuin met mooie, vreemde planten. Ze groeien en bloeien al snel, maar als de oogst moet komen is er alleen verdriet."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 17,
+        "from": 10,
+        "to": 10
+       }
+      }
+     ]
+    },
+    {
+     "title": "Als kaf voor de wind",
+     "ref": "Jesaja 17:12-14",
+     "icon": "crowd",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Vele volken razen als een wilde zee tegen Gods volk. Maar God roept ze tot de orde en ze vluchten, als kaf dat door de wind wordt weggeblazen."
+      },
+      {
+       "k": "text",
+       "text": "In de avond is er angst, en voor de morgen is de vijand al verdwenen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op het woord vergeten en op wat de mens in vers 7 weer doet.",
+   "passages": [
+    {
+     "chapter": 17,
+     "from": 7,
+     "to": 11
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wat is volgens Jesaja de diepe oorzaak van de ellende?",
+   "options": [
+    "Het volk is de God die redt vergeten",
+    "Het volk heeft te weinig geplant",
+    "Het volk heeft geen stad om in te wonen"
+   ],
+   "answer": 0,
+   "exp": "Vers 10 noemt dat het volk zijn God en rots is vergeten.",
+   "passage": {
+    "chapter": 17,
+    "from": 10,
+    "to": 10
+   },
+   "id": "boek-jesaja_17_vraag2"
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Waarom helpen de mooie planten niet?",
+   "options": [
+    "Ze worden nooit geplant",
+    "Ze groeien snel maar leveren geen goede oogst",
+    "Ze staan in een ander land"
+   ],
+   "answer": 1,
+   "exp": "Ze bloeien vroeg, maar op de dag van de oogst is er alleen leed (17:11).",
+   "passage": {
+    "chapter": 17,
+    "from": 10,
+    "to": 11
+   },
+   "id": "boek-jesaja_17_vraag3"
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Waar of onwaar",
+   "q": "De volken die als een zee razen, blijven uiteindelijk heer en meester.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Voor de morgen is de vijand er niet meer (17:14).",
+   "passage": {
+    "chapter": 17,
+    "from": 13,
+    "to": 14
+   },
+   "id": "boek-jesaja_17_vraag4"
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "Damaskus",
+     "wordt een hoop puin"
+    ],
+    [
+     "Een paar olijven",
+     "een rest die overblijft"
+    ],
+    [
+     "Kaf in de wind",
+     "de vluchtende vijanden"
+    ]
+   ],
+   "exp": "Zie vers 1, 6 en 13.",
+   "passage": {
+    "chapter": 17,
+    "from": 1,
+    "to": 13
+   },
+   "id": "boek-jesaja_17_koppel1"
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Wat er later gebeurt",
+   "body": "Het tweede boek Koningen vertelt dat de koning van Assyrië Damaskus inneemt. Koning Achaz van Juda had hem om hulp gevraagd tegen Syrië en Israël.",
+   "passages": [
+    {
+     "chapter": 16,
+     "from": 7,
+     "to": 9,
+     "book": "2 Koningen"
+    }
+   ]
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Snelle bloei",
+   "body": "Een plant die snel opkomt, geeft een goed gevoel. Jesaja waarschuwt dat iets wat vlug resultaat geeft, niet vanzelf houvast biedt. Een rots is juist iets wat blijft."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wat is voor jou een rots, iets waar je op terugvalt als het tegenzit?"
+  }
+ ]
+}

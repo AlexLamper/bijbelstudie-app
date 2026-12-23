@@ -1,0 +1,27 @@
+{"title":"Leviathan, koning van de trotsen","chapter":41,"book":"Job","steps":[
+{"t":"info","stage":"Context","title":"Een heel hoofdstuk over een wezen","body":"God is nog aan het woord. In hoofdstuk 40 begon Hij over Leviathan. Nu beschrijft Hij hem van dichtbij: zijn huid, zijn tanden, zijn adem en zijn kracht.","facts":[{"icon":"crown","label":"Wie spreekt","value":"God, tegen Job"},{"icon":"question","label":"Leviathan","value":"Uitleggers verschillen: krokodil, zeemonster of beeld van chaos"}]},
+{"t":"mc","stage":"Context","id":"boek-job_41_context","kind":"Meerkeuze","q":"Wat weten we over de vraag wat Leviathan precies is?","options":["Het is zeker een walvis","Het is zeker alleen een verzonnen verhaal","Uitleggers denken daar verschillend over"],"answer":2,"exp":"Sommigen denken aan een krokodil, anderen aan een monster als beeld van chaos.","passage":{"chapter":41,"from":1,"to":3}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Job 41","scenes":[
+{"title":"Wie durft voor Mij te staan?","ref":"Job 41:1-3","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Niemand durft Leviathan wakker te maken. God trekt daaruit een conclusie: wie zou dan tegenover Hem, de Maker, kunnen staan?"},
+{"k":"text","text":"God hoeft niemand iets terug te betalen. Alles onder de hemel is van Hem."},
+{"k":"ask","q":"Welke les trekt God uit de angst voor Leviathan?","options":["Wie dit schepsel niet aandurft, kan zeker niet tegen God op","Mensen moeten dit schepsel leren vangen","God is zelf ook bang voor dit schepsel"],"answer":0,"reply":"De beschrijving is dus niet alleen natuurkennis. Ze zegt iets over de afstand tussen Job en God."}]},
+{"title":"Een pantser zonder kier","ref":"Job 41:4-8","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"Niemand trekt zijn buitenkant los of opent zijn bek. Rond zijn tanden hangt schrik."},
+{"k":"text","text":"Zijn schubben zijn als schilden, zo dicht op elkaar dat er geen wind tussen kan."}]},
+{"title":"Vuur en rook","ref":"Job 41:9-15","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Uit zijn mond komen vonken en vlammen, uit zijn neus rook. Zijn ogen glanzen als het eerste morgenlicht."},
+{"k":"text","text":"Zijn hals is sterk en zijn hart is hard als een steen."},
+{"k":"ask","q":"Welk beeld ontstaat van Leviathan?","options":["Een schuw dier dat zich snel verstopt","Een ontzagwekkend wezen vol kracht","Een mak dier dat mensen helpt"],"answer":1,"reply":"De dichter gebruikt grote beelden om te laten voelen hoe overweldigend dit is."}]},
+{"title":"Geen wapen helpt","ref":"Job 41:16-25","icon":"water","place":null,"visual":"none","beats":[
+{"k":"text","text":"Zwaard, speer en pijl doen hem niets. IJzer is voor hem als stro."},
+{"k":"text","text":"Waar hij zwemt, kolkt het water als in een kookpot, met een licht spoor erachter."},
+{"k":"verse","passage":{"chapter":41,"from":24,"to":25}}]}]},
+{"t":"read","stage":"Lezen","wise":"Een dichter schildert met woorden. Lees hardop en merk op welke vergelijkingen je het sterkst voor je ziet.","passages":[{"chapter":41,"from":9,"to":25}]},
+{"t":"mc","stage":"Begrip","id":"boek-job_41_wapen","kind":"Meerkeuze","q":"Wat gebeurt er als mensen Leviathan met wapens aanvallen?","options":["Hij trekt zich er niets van aan","Hij vlucht meteen de diepte in","Hij geeft zich over"],"answer":0,"exp":"Zwaard, speer en pijl halen niets uit (41:17-20).","passage":{"chapter":41,"from":17,"to":20}},
+{"t":"match","stage":"Begrip","id":"boek-job_41_koppel","pairs":[["Zijn schubben","sluiten aan als schilden"],["Zijn hart","is hard als steen"],["Het ijzer","is voor hem als stro"]],"exp":"Drie vergelijkingen uit het hoofdstuk (41:6, 15 en 18).","passage":{"chapter":41,"from":6,"to":18}},
+{"t":"mc","stage":"Begrip","id":"boek-job_41_tf","kind":"Waar of onwaar","q":"God zegt dat Hij bij Job in de schuld staat.","options":["Waar","Onwaar"],"answer":1,"exp":"Alles onder de hemel is van God; niemand heeft Hem eerst iets gegeven dat Hij moet vergoeden (41:2).","passage":{"chapter":41,"from":2,"to":2}},
+{"t":"mc","stage":"Begrip","id":"boek-job_41_denk","kind":"Denkvraag","q":"Waarom is dit voor een lijdende man als Job van belang?","options":["Het leert hem hoe hij op zee kan overleven","Ook wat angstig en ontembaar is, staat niet boven God","Het laat zien dat Leviathan zijn ziekte maakte"],"answer":1,"exp":"God spreekt over dit wezen als over iets dat Hij kent en dat onder zijn hemel leeft (41:1-3).","passage":{"chapter":41,"from":1,"to":3}},
+{"t":"info","stage":"Verdieping","title":"Leviathan op andere plaatsen","body":"De naam komt vaker voor. In Psalm 104 speelt Leviathan in de zee. In Jesaja 27 is hij een vijand die God verslaat. Daarom lezen sommigen hem als dier, anderen als beeld.","passages":[{"book":"Psalmen","chapter":104,"from":26,"to":26},{"book":"Jesaja","chapter":27,"from":1,"to":1}]},
+{"t":"reflect","stage":"Verdieping","q":"Wat is voor jou zo groot of dreigend dat je het niet de baas kunt? Kun je daar woorden aan geven?"}
+]}

@@ -1,0 +1,311 @@
+{
+ "title": "Licht in het donker",
+ "chapter": 9,
+ "book": "Jesaja",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Na de duisternis",
+   "body": "Hoofdstuk 8 eindigt donker. Het noorden van Israël heeft zwaar te lijden onder Assyrië. Daar klinkt nu een belofte. Niet elke Bijbel telt de verzen hier hetzelfde: het kan een vers verschillen.",
+   "facts": [
+    {
+     "icon": "road",
+     "label": "Galilea",
+     "value": "Streek in het noorden"
+    },
+    {
+     "icon": "crown",
+     "label": "David",
+     "value": "Koning aan wiens familie God een troon beloofde"
+    },
+    {
+     "icon": "people",
+     "label": "Efraïm",
+     "value": "Andere naam voor het noordelijke rijk Israël"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jesaja_9_context",
+   "kind": "Meerkeuze",
+   "q": "Welk rijk brengt in deze tijd zoveel ellende over het noorden?",
+   "options": [
+    "Perzië",
+    "Assyrië",
+    "Rome"
+   ],
+   "answer": 1,
+   "exp": "Jesaja spreekt in deze hoofdstukken over de koning van Assyrië (8:7).",
+   "passage": {
+    "chapter": 8,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jesaja 9",
+   "scenes": [
+    {
+     "title": "Een groot licht",
+     "ref": "Jesaja 9:1-4",
+     "icon": "star",
+     "place": "Galilea",
+     "visual": "map",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jesaja ziet mensen in het donker die opeens een groot licht zien. Ze zijn blij, zoals bij de oogst of bij het verdelen van buit."
+      },
+      {
+       "k": "text",
+       "text": "De reden: God breekt het juk, de zware last van de onderdrukker. Dat gaat zoals in de tijd dat Midian werd verslagen. De kleren van de strijd, vol bloed, worden verbrand."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom zijn de mensen zo blij?",
+       "options": [
+        "God bevrijdt hen van hun onderdrukker",
+        "De oogst is dit jaar extra groot",
+        "Ze mogen naar een ander land verhuizen"
+       ],
+       "answer": 0,
+       "reply": "De oogst is hier alleen een vergelijking. Het echte nieuws is vrijheid."
+      }
+     ]
+    },
+    {
+     "title": "Een kind is geboren",
+     "ref": "Jesaja 9:5-6",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Er is een Kind geboren. Op zijn schouder ligt de heerschappij: Hij zal regeren. Hij krijgt bijzondere namen, die wijsheid, kracht, zorg en vrede uitdrukken."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 9,
+        "from": 5,
+        "to": 5
+       }
+      },
+      {
+       "k": "text",
+       "text": "Zijn rijk op de troon van David houdt niet op. Het steunt op recht en rechtvaardigheid. God zelf zet zich daar vol vuur voor in."
+      },
+      {
+       "k": "ask",
+       "q": "Waar rust de regering van dit Kind op?",
+       "options": [
+        "Op een groot leger en veel geld",
+        "Op recht en rechtvaardigheid",
+        "Op verdragen met Assyrië"
+       ],
+       "answer": 1,
+       "reply": "Dat is het tegenovergestelde van de leiders die Jesaja eerder aanklaagt."
+      }
+     ]
+    },
+    {
+     "title": "Trots herbouwen",
+     "ref": "Jesaja 9:7-11",
+     "icon": "house",
+     "place": "Samaria",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan keert Jesaja terug naar het heden. Efraïm en Samaria zijn getroffen, maar blijven hoogmoedig."
+      },
+      {
+       "k": "text",
+       "text": "Ze zeggen: zijn de bakstenen gevallen, dan bouwen we met gehouwen steen. God laat daarop vijanden van twee kanten komen."
+      },
+      {
+       "k": "text",
+       "text": "Er volgt een refrein: Gods boosheid is niet voorbij, zijn hand blijft uitgestrekt."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe reageert het volk op de eerste klappen?",
+       "options": [
+        "Het zoekt God en vraagt om vergeving",
+        "Het vlucht in grotten en wacht af",
+        "Het wil groter bouwen en leert niets"
+       ],
+       "answer": 2,
+       "reply": "Herbouwen op zich is niet erg. De trots zonder naar God te vragen wel."
+      }
+     ]
+    },
+    {
+     "title": "Een volk dat zichzelf opeet",
+     "ref": "Jesaja 9:12-20",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het volk keert niet terug naar God. De leiders en valse profeten brengen de mensen op een dwaalweg."
+      },
+      {
+       "k": "text",
+       "text": "Kwaad werkt als een bosbrand. Niemand spaart de ander. Zelfs de stammen Manasse en Efraïm, familie van elkaar, vliegen elkaar aan en keren zich samen tegen Juda."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 9,
+        "from": 17,
+        "to": 17
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-jesaja_9_volgorde",
+   "q": "Zet Jesaja 9 in de goede volgorde",
+   "items": [
+    "Een volk in het donker ziet licht",
+    "Een Kind krijgt de heerschappij",
+    "Efraïm wil trots herbouwen",
+    "Stammen keren zich tegen elkaar"
+   ],
+   "exp": "Eerst het licht (1), dan het Kind (5-6), de trots (8-9) en de onderlinge strijd (20).",
+   "passage": {
+    "chapter": 9,
+    "from": 1,
+    "to": 20
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Schrijf de namen van het Kind voor jezelf op. Welke zegt iets over kracht, en welke over vrede?",
+   "passages": [
+    {
+     "chapter": 9,
+     "from": 1,
+     "to": 6
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jesaja_9_denk",
+   "kind": "Denkvraag",
+   "q": "Wat is het verschil tussen het beloofde Kind en de leiders van Efraïm?",
+   "options": [
+    "Het Kind regeert met recht, de leiders misleiden",
+    "Het Kind wil herbouwen, de leiders niet",
+    "Het Kind kiest voor oorlog, de leiders voor rust"
+   ],
+   "answer": 0,
+   "exp": "Het rijk van het Kind steunt op recht (9:6). De leiders van het volk verleiden het (9:15).",
+   "passage": {
+    "chapter": 9,
+    "from": 6,
+    "to": 15
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jesaja_9_waar",
+   "kind": "Waar of onwaar",
+   "q": "Jesaja zegt dat de mensen zelf het juk breken door harder te vechten.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Het is God die het juk verbreekt (9:3).",
+   "passage": {
+    "chapter": 9,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jesaja_9_naam",
+   "kind": "Meerkeuze",
+   "q": "Welke van deze namen krijgt het Kind?",
+   "options": [
+    "Vorst van het noorden",
+    "Heer van de oogst",
+    "Vredevorst"
+   ],
+   "answer": 2,
+   "exp": "Een van de namen is Vredevorst (9:5).",
+   "passage": {
+    "chapter": 9,
+    "from": 5,
+    "to": 5
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jesaja_9_koppel",
+   "pairs": [
+    [
+     "Wie in het donker leeft",
+     "ziet een groot licht"
+    ],
+    [
+     "Het beloofde Kind",
+     "zit op de troon van David"
+    ],
+    [
+     "Het kwaad",
+     "brandt als een vuur"
+    ]
+   ],
+   "exp": "Het licht (1), de troon van David (6) en het vuur (17).",
+   "passage": {
+    "chapter": 9,
+    "from": 1,
+    "to": 17
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Mattheüs ziet het licht opgaan",
+   "body": "Jezus gaat in Kapernaüm wonen, in het gebied van Zebulon en Naftali. Mattheüs haalt dan de woorden van Jesaja over het grote licht aan. Daarna begint Jezus te preken.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 4,
+     "from": 13,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Een van de namen is Vredevorst. Waar verlang jij naar vrede, in de wereld of dichtbij?"
+  }
+ ]
+}

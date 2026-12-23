@@ -1,0 +1,326 @@
+{
+ "title": "Wat is beter?",
+ "chapter": 7,
+ "book": "Prediker",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een reeks vergelijkingen",
+   "body": "Hoofdstuk 6 vroeg wie weet wat goed is voor een mens. Nu volgt een reeks spreuken die steeds zeggen: dit is beter dan dat.",
+   "facts": [
+    {
+     "icon": "scroll",
+     "label": "Vorm",
+     "value": "Korte spreuken die je aan het denken zetten"
+    },
+    {
+     "icon": "house",
+     "label": "Klaaghuis",
+     "value": "Een huis waar mensen rouwen om iemand die gestorven is"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Het derde deel begint",
+   "body": "De Prediker onderzoekt wat wijsheid kan en waar ze ophoudt.",
+   "current": 2,
+   "parts": [
+    {
+     "icon": "search",
+     "title": "Het grote experiment",
+     "range": "1-2",
+     "desc": "Alles getest."
+    },
+    {
+     "icon": "calendar",
+     "title": "Tijd en onrecht",
+     "range": "3-6",
+     "desc": "Tijden, onrecht en rijkdom."
+    },
+    {
+     "icon": "question",
+     "title": "Wijsheid onder de zon",
+     "range": "7-10",
+     "desc": "Kracht en grenzen van wijsheid."
+    },
+    {
+     "icon": "crown",
+     "title": "Slotsom",
+     "range": "11-12",
+     "desc": "Ontzag voor God."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-prediker_7_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is een klaaghuis?",
+   "options": [
+    "Een huis waar rechtszaken worden gehouden",
+    "Een huis waar mensen rouwen om een dode",
+    "Een huis waar feest wordt gevierd"
+   ],
+   "answer": 1,
+   "exp": "De Prediker zet het klaaghuis tegenover het huis van de feestmaaltijd.",
+   "passage": {
+    "chapter": 7,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Prediker 7",
+   "scenes": [
+    {
+     "title": "Leren van verdriet",
+     "ref": "Prediker 7:1-6",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een goede naam is veel waard. De Prediker noemt zelfs de sterfdag beter dan de geboortedag: aan het eind zie je wat een leven was."
+      },
+      {
+       "k": "text",
+       "text": "Bij rouw denkt een mens na over zijn eigen einde. Daar leert zijn hart meer dan bij oppervlakkig gelach."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom kan een huis vol rouw volgens de Prediker leerzaam zijn?",
+       "options": [
+        "Je denkt daar na over het einde van elk mens",
+        "Je krijgt daar het beste eten",
+        "Je hoort daar de vrolijkste liederen"
+       ],
+       "answer": 0,
+       "reply": "Hij is niet tegen blijdschap, dat zie je elders in het boek. Maar ernst maakt wijzer."
+      }
+     ]
+    },
+    {
+     "title": "Geduld",
+     "ref": "Prediker 7:7-12",
+     "icon": "calendar",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Word niet snel kwaad. Geduld is beter dan hoogmoed."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 7,
+        "from": 10,
+        "to": 10
+       }
+      },
+      {
+       "k": "text",
+       "text": "Verlangen naar vroeger is dus niet wijs. Wijsheid geeft beschutting, net als geld, maar wijsheid doet meer: ze geeft leven."
+      }
+     ]
+    },
+    {
+     "title": "Goede en kwade dagen",
+     "ref": "Prediker 7:13-18",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Kijk naar wat God doet. Geniet op een goede dag. En op een slechte dag: bedenk dat God ook die gegeven heeft. Zo weet niemand wat er komt."
+      },
+      {
+       "k": "text",
+       "text": "Soms gaat een goed mens te gronde en leeft een slechte lang. Speel daarom niet de overwijze, en leef ook niet goddeloos. Wie God vreest, ontkomt aan beide uitersten."
+      },
+      {
+       "k": "ask",
+       "q": "Wat helpt een mens om niet in een van de uitersten te vervallen?",
+       "options": [
+        "Alles zelf kunnen verklaren",
+        "Ontzag hebben voor God",
+        "Zich nergens iets van aantrekken"
+       ],
+       "answer": 1,
+       "reply": "Godvrezen betekent God eerbiedig serieus nemen."
+      }
+     ]
+    },
+    {
+     "title": "Niemand zonder fout",
+     "ref": "Prediker 7:19-22",
+     "icon": "family",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wijsheid maakt sterk. Toch is er geen mens op aarde die alleen goed doet en nooit zondigt."
+      },
+      {
+       "k": "text",
+       "text": "Luister daarom niet naar alles wat mensen zeggen. Je hebt zelf ook wel eens lelijk over een ander gesproken."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom hoef je niet elk hard woord over jou zwaar op te nemen?",
+       "options": [
+        "Je weet dat je zelf ook zo gesproken hebt",
+        "Andere mensen menen nooit wat ze zeggen",
+        "Een wijze wordt door niemand bekritiseerd"
+       ],
+       "answer": 0,
+       "reply": "Wie zijn eigen fouten kent, wordt milder voor anderen."
+      }
+     ]
+    },
+    {
+     "title": "Wijsheid blijft ver",
+     "ref": "Prediker 7:23-29",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De Prediker wilde wijs worden, maar merkt dat de diepte ver weg blijft."
+      },
+      {
+       "k": "text",
+       "text": "Hij waarschuwt voor een verleiding die je vangt als een net. Zijn harde woorden over mannen en vrouwen worden verschillend uitgelegd."
+      },
+      {
+       "k": "text",
+       "text": "Zijn slotsom: God heeft de mens recht gemaakt, maar mensen zoeken zelf allerlei omwegen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kies uit deze spreuken er een waar je het moeilijk mee hebt. Vraag je af wat ze wil leren.",
+   "passages": [
+    {
+     "chapter": 7,
+     "from": 8,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-prediker_7_vroeger",
+   "kind": "Meerkeuze",
+   "q": "Wat zegt de Prediker over de gedachte dat vroeger alles beter was?",
+   "options": [
+    "Het is de eerste les van elke wijze",
+    "Het is geen wijze vraag",
+    "Het is waar voor wie oud is"
+   ],
+   "answer": 1,
+   "exp": "Hij raadt af zo te vragen (7:10).",
+   "passage": {
+    "chapter": 7,
+    "from": 10,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-prediker_7_recht",
+   "kind": "Waar of onwaar",
+   "q": "Volgens de Prediker zijn er mensen die nooit zondigen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Geen mens op aarde doet alleen goed (7:20).",
+   "passage": {
+    "chapter": 7,
+    "from": 20,
+    "to": 20
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-prediker_7_geduld",
+   "kind": "Meerkeuze",
+   "q": "Wat noemt de Prediker beter dan hoogmoed?",
+   "options": [
+    "Snel kwaad worden",
+    "Geduld",
+    "Veel gelach"
+   ],
+   "answer": 1,
+   "exp": "Een geduldig mens is beter dan een hoogmoedige (7:8).",
+   "passage": {
+    "chapter": 7,
+    "from": 8,
+    "to": 9
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-prediker_7_koppel",
+   "pairs": [
+    [
+     "Op een goede dag",
+     "geniet van het goede"
+    ],
+    [
+     "Op een slechte dag",
+     "bedenk dat God ook die gaf"
+    ],
+    [
+     "Als je kwaad wordt",
+     "wees niet haastig"
+    ]
+   ],
+   "exp": "Raad voor verschillende momenten.",
+   "passage": {
+    "chapter": 7,
+    "from": 9,
+    "to": 14
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Allen hebben gezondigd",
+   "body": "Dat niemand zonder zonde is, klinkt ook bij Paulus. Hij schrijft dat allen gezondigd hebben, en meteen daarna dat God uit genade redt door Christus.",
+   "passages": [
+    {
+     "book": "Romeinen",
+     "chapter": 3,
+     "from": 23,
+     "to": 24
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Heeft een moeilijke tijd jou iets geleerd wat een makkelijke tijd niet deed?"
+  }
+ ]
+}

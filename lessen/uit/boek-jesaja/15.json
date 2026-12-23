@@ -1,0 +1,289 @@
+{
+ "title": "Moab huilt",
+ "chapter": 15,
+ "book": "Jesaja",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een buurvolk in rouw",
+   "body": "Moab woont ten oosten van de Dode Zee. Volgens Genesis stamt het af van Lot, de neef van Abraham. Het is familie van Israël, maar vaak ook vijand.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Moab",
+     "value": "Een buurvolk van Israël, aan de overkant van de Dode Zee"
+    },
+    {
+     "icon": "scroll",
+     "label": "Waarom spreekt God",
+     "value": "Ook buurvolken vallen onder zijn gezag; hoofdstuk 16 noemt Moabs trots"
+    },
+    {
+     "icon": "warning",
+     "label": "Rouwgebruiken",
+     "value": "Kaal hoofd, afgeschoren baard en ruwe kleding tonen groot verdriet"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Waarmee laten mensen in dit hoofdstuk zien dat ze rouwen?",
+   "options": [
+    "Met feestkleding en muziek",
+    "Met een kaal hoofd en ruwe kleding",
+    "Met geschenken voor de koning"
+   ],
+   "answer": 1,
+   "exp": "Kale hoofden, geschoren baarden en zakken als kleding zijn tekens van rouw (15:2-3).",
+   "passage": {
+    "chapter": 15,
+    "from": 2,
+    "to": 3
+   },
+   "id": "boek-jesaja_15_vraag1"
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jesaja 15",
+   "scenes": [
+    {
+     "title": "In een nacht",
+     "ref": "Jesaja 15:1",
+     "icon": "warning",
+     "place": "Ar",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De boodschap begint met een schok. Twee belangrijke plaatsen van Moab, Ar en Kir, worden in de nacht verwoest."
+      },
+      {
+       "k": "text",
+       "text": "Jesaja beschrijft het alsof het al gebeurd is. Zo zeker is de ramp. Van de ene op de andere dag is de veiligheid van een volk weg."
+      }
+     ]
+    },
+    {
+     "title": "Huilen op daken en straten",
+     "ref": "Jesaja 15:2-4",
+     "icon": "crowd",
+     "place": "Heshbon",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mensen klimmen naar hun heiligdom om te huilen. Ze scheren hun hoofd en baard. Op daken en pleinen klinkt overal geweeklaag."
+      },
+      {
+       "k": "text",
+       "text": "Het geschreeuw van de ene stad is in de andere te horen. Zelfs de soldaten verliezen de moed."
+      },
+      {
+       "k": "ask",
+       "q": "Wat gebeurt er met de soldaten van Moab?",
+       "options": [
+        "Ze jagen de vijand weg",
+        "Ze vieren de overwinning",
+        "Ook zij schreeuwen en zijn bang"
+       ],
+       "answer": 2,
+       "reply": "Juist wie het volk moest beschermen, heeft geen moed meer."
+      }
+     ]
+    },
+    {
+     "title": "Het hart dat meeleeft",
+     "ref": "Jesaja 15:5",
+     "icon": "heart",
+     "place": "Zoar",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan verandert de toon. De spreker zegt: mijn hart schreeuwt het uit om Moab. Hij ziet de vluchtelingen huilend hun weg gaan."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 15,
+        "from": 5,
+        "to": 5
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Hoe klinkt de stem die over Moab spreekt?",
+       "options": [
+        "Vol medelijden",
+        "Vol leedvermaak",
+        "Onverschillig"
+       ],
+       "answer": 0,
+       "reply": "De ramp wordt niet toegejuicht. Het verdriet van een ander volk raakt diep."
+      }
+     ]
+    },
+    {
+     "title": "Alles kwijt",
+     "ref": "Jesaja 15:6-9",
+     "icon": "desert",
+     "place": "Moab",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ook het land lijdt. Het water geeft geen leven meer, het gras verdort en niets is nog groen. Mensen dragen wat ze hebben gespaard met zich mee."
+      },
+      {
+       "k": "text",
+       "text": "Het gehuil gaat tot aan de grenzen. En het is nog niet voorbij: ook wie ontkomen is, staat nieuw gevaar te wachten."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Gedachtegang",
+   "title": "Verdriet door heel Moab",
+   "focus": [
+    "Moab",
+    "Heshbon",
+    "Zoar"
+   ],
+   "notes": {
+    "Moab": "Het hele land ten oosten van de Dode Zee is in rouw (15:8).",
+    "Heshbon": "Het geschreeuw uit deze stad is ver te horen (15:4).",
+    "Zoar": "Vluchtelingen trekken in de richting van deze plaats (15:5)."
+   },
+   "tasks": [
+    {
+     "q": "Naar welke plaats trekken de vluchtelingen?",
+     "place": "Zoar",
+     "exp": "Vers 5 noemt Zoar bij de vluchtenden."
+    },
+    {
+     "q": "Uit welke stad klinkt geschreeuw tot ver weg?",
+     "place": "Heshbon",
+     "exp": "Het geschreeuw uit Hesbon is tot in Jahaz te horen (15:4)."
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Tel niet de plaatsnamen, maar luister naar de gevoelens. Waar komt de spreker zelf in beeld?",
+   "passages": [
+    {
+     "chapter": 15,
+     "from": 1,
+     "to": 5
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wat gebeurt er met het land zelf?",
+   "options": [
+    "Het wordt vruchtbaarder dan ooit",
+    "Het gras verdort en het groen verdwijnt",
+    "Het verandert in een meer"
+   ],
+   "answer": 1,
+   "exp": "Vers 6 zegt dat het gras vergaat en er niets groens overblijft.",
+   "passage": {
+    "chapter": 15,
+    "from": 6,
+    "to": 6
+   },
+   "id": "boek-jesaja_15_vraag2"
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Waar of onwaar",
+   "q": "De spreker is blij met de ondergang van Moab, omdat het een vijand is.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Zijn hart schreeuwt het uit over Moab (15:5).",
+   "passage": {
+    "chapter": 15,
+    "from": 5,
+    "to": 5
+   },
+   "id": "boek-jesaja_15_vraag3"
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Denkvraag",
+   "q": "Wat kun je van deze houding leren zien?",
+   "options": [
+    "Oordeel aankondigen en toch meevoelen kan samengaan",
+    "Verdriet van vijanden telt niet",
+    "Wie rouwt, heeft zelf geen geloof"
+   ],
+   "answer": 0,
+   "exp": "De boodschap is streng, maar de stem die haar brengt is niet koud.",
+   "passage": {
+    "chapter": 15,
+    "from": 5,
+    "to": 5
+   },
+   "id": "boek-jesaja_15_vraag4"
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "Ar en Kir",
+     "verwoest in de nacht"
+    ],
+    [
+     "Daken en straten",
+     "vol gehuil"
+    ],
+    [
+     "Het gras",
+     "is verdord"
+    ]
+   ],
+   "exp": "Zie vers 1, 3 en 6.",
+   "passage": {
+    "chapter": 15,
+    "from": 1,
+    "to": 6
+   },
+   "id": "boek-jesaja_15_koppel1"
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Moab in de familieverhalen",
+   "body": "Moab is geen onbekende voor Israël. Ruth kwam uit Moab en werd een voorouder van David. David bracht zijn ouders in gevaarlijke tijden bij de koning van Moab onder.",
+   "passages": [
+    {
+     "chapter": 22,
+     "from": 3,
+     "to": 4,
+     "book": "1 Samuël"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wanneer iemand met wie je het moeilijk hebt iets ergs meemaakt, wat voel je dan als eerste?"
+  }
+ ]
+}

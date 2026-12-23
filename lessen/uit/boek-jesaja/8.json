@@ -1,0 +1,303 @@
+{
+ "title": "Wees niet bang zoals zij",
+ "chapter": 8,
+ "book": "Jesaja",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Dezelfde crisis",
+   "body": "Nog steeds dreigen Syrië en Israël, en achter hen groeit de macht van Assyrië. Jesaja geeft nu een boodschap die iedereen kan zien: een naam op een grote rol en later een kind met die naam.",
+   "facts": [
+    {
+     "icon": "scroll",
+     "label": "Rol",
+     "value": "Opgerold vel om op te schrijven"
+    },
+    {
+     "icon": "family",
+     "label": "Profetes",
+     "value": "De moeder van Jesaja's zoon in dit hoofdstuk"
+    },
+    {
+     "icon": "water",
+     "label": "Siloa",
+     "value": "Rustig stromend water bij Jeruzalem"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jesaja_8_context",
+   "kind": "Meerkeuze",
+   "q": "Welk groot rijk wordt steeds machtiger in deze tijd?",
+   "options": [
+    "Rome",
+    "Assyrië",
+    "Griekenland"
+   ],
+   "answer": 1,
+   "exp": "De koning van Assyrië speelt in dit hoofdstuk een grote rol (8:4 en 8:7).",
+   "passage": {
+    "chapter": 8,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jesaja 8",
+   "scenes": [
+    {
+     "title": "Een naam als bericht",
+     "ref": "Jesaja 8:1-4",
+     "icon": "scroll",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jesaja schrijft op een grote rol: Maher-Sjalal Chaz-Baz. Dat betekent zoiets als: snel buit, vlug roof. Twee getuigen kijken mee."
+      },
+      {
+       "k": "text",
+       "text": "Daarna krijgt Jesaja met zijn vrouw, de profetes, een zoon. God zegt hem die naam te geven. Voor het kind vader of moeder kan zeggen, voert Assyrië de schatten van Damascus en Samaria weg."
+      },
+      {
+       "k": "ask",
+       "q": "Wat kondigt de naam van het kind aan?",
+       "options": [
+        "Dat de vijanden van Juda snel geplunderd worden",
+        "Dat het kind later een snelle loper wordt",
+        "Dat Jeruzalem al zijn schatten zal verdubbelen"
+       ],
+       "answer": 0,
+       "reply": "De twee koningen die Juda bedreigen, raken hun rijkdom kwijt."
+      }
+     ]
+    },
+    {
+     "title": "Stil water en een vloed",
+     "ref": "Jesaja 8:5-10",
+     "icon": "water",
+     "place": "Shiloah",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het volk minacht het zachte water van Siloa. Veel uitleggers zien daarin een beeld van Gods stille zorg."
+      },
+      {
+       "k": "text",
+       "text": "Daarom komt er iets heel anders: een wilde rivier, de koning van Assyrië. Het water overstroomt ook Juda en komt tot de hals."
+      },
+      {
+       "k": "text",
+       "text": "Toch mislukken de plannen van de volken tegen Gods volk, want God is met ons. Daarin klinkt de naam Immanuël weer."
+      },
+      {
+       "k": "ask",
+       "q": "Waarvan is de wilde rivier een beeld?",
+       "options": [
+        "Van een zware regentijd in Juda",
+        "Van het leger van Assyrië",
+        "Van de zorg van God voor de stad"
+       ],
+       "answer": 1,
+       "reply": "Jesaja noemt het zelf: de koning van Assyrië."
+      }
+     ]
+    },
+    {
+     "title": "Wie vrees je echt?",
+     "ref": "Jesaja 8:11-18",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God waarschuwt Jesaja: ga niet mee met het volk. Noem niet alles een samenzwering en wees niet bang voor wat zij vrezen. Heb ontzag voor de HEER."
+      },
+      {
+       "k": "text",
+       "text": "Voor wie dat doet, is God een veilige plek. Voor anderen is Hij als een steen waarover ze struikelen."
+      },
+      {
+       "k": "text",
+       "text": "Jesaja bewaart zijn boodschap bij zijn leerlingen. Hij wacht op God, al lijkt God zich te verbergen. Hij en zijn kinderen zijn zelf tekenen voor Israël."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet Jesaja terwijl God zich verborgen lijkt te houden?",
+       "options": [
+        "Hij zoekt een andere god",
+        "Hij stopt als profeet",
+        "Hij blijft op God wachten"
+       ],
+       "answer": 2,
+       "reply": "Vertrouwen is bij Jesaja ook wachten."
+      }
+     ]
+    },
+    {
+     "title": "Niet bij de doden vragen",
+     "ref": "Jesaja 8:19-22",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "In nood gaan mensen naar waarzeggers, die zeggen contact met doden te hebben. Jesaja vraagt: moet een volk niet bij zijn God zijn?"
+      },
+      {
+       "k": "text",
+       "text": "Wie dat niet doet, dwaalt hongerig en boos rond. Hij vloekt op koning en God en ziet alleen duisternis."
+      },
+      {
+       "k": "text",
+       "text": "Maar het donker houdt niet aan. In sommige Bijbels staat die belofte aan het slot van hoofdstuk 8, in andere aan het begin van hoofdstuk 9."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-jesaja_8_volgorde",
+   "q": "Zet Jesaja 8 in de goede volgorde",
+   "items": [
+    "Jesaja schrijft een naam op een rol",
+    "Assyrië komt als een wilde rivier",
+    "God zegt: vrees niet wat zij vrezen",
+    "Jesaja waarschuwt voor waarzeggers"
+   ],
+   "exp": "Eerst de naam (1-4), dan de rivier (5-8), de waarschuwing tegen angst (11-13) en de waarzeggers (19).",
+   "passage": {
+    "chapter": 8,
+    "from": 1,
+    "to": 22
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek de woorden over bang zijn en ontzag. Voor wie of wat is het volk bang, en wat moet Jesaja anders doen?",
+   "passages": [
+    {
+     "chapter": 8,
+     "from": 11,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jesaja_8_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom helpt ontzag voor God tegen angst voor mensen?",
+   "options": [
+    "Wie God het grootst acht, hoeft minder bang te zijn",
+    "Wie God vreest, krijgt nooit meer vijanden",
+    "Wie God vreest, mag het gevaar ontkennen"
+   ],
+   "answer": 0,
+   "exp": "God zegt niet dat er geen gevaar is. Hij vraagt om Hem boven de dreiging te stellen (8:12-13).",
+   "passage": {
+    "chapter": 8,
+    "from": 12,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jesaja_8_waar",
+   "kind": "Waar of onwaar",
+   "q": "Jesaja raadt aan bij waarzeggers raad te zoeken.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij zegt dat een volk bij zijn God moet vragen, niet bij de doden (8:19).",
+   "passage": {
+    "chapter": 8,
+    "from": 19,
+    "to": 20
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jesaja_8_heiligdom",
+   "kind": "Meerkeuze",
+   "q": "Wat is God voor wie ontzag voor Hem heeft?",
+   "options": [
+    "Een heiligdom, een veilige plek",
+    "Een verre vreemde",
+    "Een strenge legeraanvoerder"
+   ],
+   "answer": 0,
+   "exp": "Voor hen is Hij een heiligdom; anderen struikelen (8:13-15).",
+   "passage": {
+    "chapter": 8,
+    "from": 13,
+    "to": 15
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jesaja_8_koppel",
+   "pairs": [
+    [
+     "Maher-Sjalal Chaz-Baz",
+     "de zoon van Jesaja"
+    ],
+    [
+     "Uria en Zacharia",
+     "de getuigen"
+    ],
+    [
+     "Siloa",
+     "water dat zacht stroomt"
+    ]
+   ],
+   "exp": "De zoon (3), de getuigen (2) en het zachte water (6).",
+   "passage": {
+    "chapter": 8,
+    "from": 2,
+    "to": 6
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Petrus gebruikt deze woorden",
+   "body": "Petrus schrijft aan christenen die lijden. Zijn oproep om niet bang te zijn voor wat mensen doen, maar God in het hart te eren, sluit aan bij wat God hier tegen Jesaja zegt.",
+   "passages": [
+    {
+     "book": "1 Petrus",
+     "chapter": 3,
+     "from": 14,
+     "to": 15
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Angst kan aanstekelijk zijn. Wanneer ging jij mee in de zorgen van een groep, en wat hielp je om rustig te worden?"
+  }
+ ]
+}

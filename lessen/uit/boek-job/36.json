@@ -1,0 +1,292 @@
+{
+ "title": "God als leraar",
+ "chapter": 36,
+ "book": "Job",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Elihu is nog niet klaar",
+   "body": "In dit hoofdstuk spreekt Elihu, niet God. Hij vraagt Job om nog even geduld, want hij wil het opnemen voor zijn Schepper.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Wie spreekt",
+     "value": "Elihu, tegen Job"
+    },
+    {
+     "icon": "book",
+     "label": "Onderwerp",
+     "value": "God is machtig en onderwijst mensen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-job_36_context",
+   "kind": "Wie is het?",
+   "q": "Wie is in Job 36 aan het woord?",
+   "options": [
+    "God vanuit de storm",
+    "Bildad, een van de drie vrienden",
+    "Elihu, de jongste spreker"
+   ],
+   "answer": 2,
+   "exp": "Het hoofdstuk begint ermee dat Elihu verdergaat (36:1).",
+   "passage": {
+    "chapter": 36,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Job 36",
+   "scenes": [
+    {
+     "title": "Groot, maar niet hooghartig",
+     "ref": "Job 36:1-7",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Elihu begint met wat hij over God wil zeggen. God is sterk, maar Hij kijkt niet op mensen neer."
+      },
+      {
+       "k": "text",
+       "text": "Volgens Elihu geeft God recht aan wie in ellende zit. Hij houdt zijn ogen op de rechtvaardige, iemand die goed leeft met God."
+      },
+      {
+       "k": "ask",
+       "q": "Wat zegt Elihu over Gods grote kracht?",
+       "options": [
+        "God is sterk en kijkt toch niet op mensen neer",
+        "God is zo hoog dat mensen Hem niet boeien",
+        "God gebruikt zijn kracht alleen voor koningen"
+       ],
+       "answer": 0,
+       "reply": "Macht en aandacht horen bij God samen, zegt Elihu."
+      }
+     ]
+    },
+    {
+     "title": "Ellende als les",
+     "ref": "Job 36:8-15",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Soms zitten mensen vast, als in boeien van ellende. Dan laat God hun zien wat zij verkeerd deden, en dat zij te trots waren."
+      },
+      {
+       "k": "text",
+       "text": "Er zijn twee reacties. Wie luistert en God dient, krijgt het goed. Wie niet luistert, gaat ten onder."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 36,
+        "from": 15,
+        "to": 15
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat kan ellende volgens Elihu doen?",
+       "options": [
+        "Bewijzen dat God iemand vergeten is",
+        "Iemand wakker maken, zodat hij kan luisteren",
+        "Iemand vanzelf rijk en sterk maken"
+       ],
+       "answer": 1,
+       "reply": "Elihu ziet moeite niet alleen als straf, maar ook als een manier waarop God onderwijst."
+      }
+     ]
+    },
+    {
+     "title": "Pas op, Job",
+     "ref": "Job 36:16-21",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu richt Elihu zich direct tot Job. God wil ook hem uit de benauwdheid naar de ruimte leiden, denkt hij."
+      },
+      {
+       "k": "text",
+       "text": "Maar Elihu vindt dat Job het oordeel over slechte mensen op zich laadt. Hij waarschuwt: rijkdom redt je niet, en kies niet voor onrecht."
+      },
+      {
+       "k": "text",
+       "text": "Let op: dit is de mening van Elihu. De lezer weet uit het begin van het boek dat Job niet om een zonde lijdt."
+      }
+     ]
+    },
+    {
+     "title": "Kijk naar de regen",
+     "ref": "Job 36:22-33",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Elihu gaat over op lofprijzing. Wie is een leraar zoals God? Niemand kan Hem zeggen dat Hij iets fout doet."
+      },
+      {
+       "k": "text",
+       "text": "God trekt waterdruppels omhoog, en uit de wolken valt de regen op de mensen. Ook donder en licht komen van Hem."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 36,
+        "from": 26,
+        "to": 28
+       }
+      },
+      {
+       "k": "text",
+       "text": "Met dat alles regeert God de volken en geeft Hij volop te eten."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-job_36_volgorde",
+   "q": "Hoe bouwt Elihu zijn betoog op?",
+   "items": [
+    "God is sterk en doet recht",
+    "Ellende kan een les zijn",
+    "Job moet oppassen",
+    "Regen en wolken tonen Gods grootheid"
+   ],
+   "exp": "Van Gods recht (5-7) via de les (8-15) en de waarschuwing (16-21) naar de schepping (26-33).",
+   "passage": {
+    "chapter": 36,
+    "from": 1,
+    "to": 33
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek eerst welke twee wegen Elihu tekent voor iemand in ellende. Kijk daarna wat er volgens hem uit de wolken komt.",
+   "passages": [
+    {
+     "chapter": 36,
+     "from": 8,
+     "to": 15
+    },
+    {
+     "chapter": 36,
+     "from": 24,
+     "to": 31
+    }
+   ]
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-job_36_koppel",
+   "pairs": [
+    [
+     "Wie luistert",
+     "krijgt het goed"
+    ],
+    [
+     "Wie niet luistert",
+     "gaat ten onder"
+    ],
+    [
+     "De wolken",
+     "laten regen op mensen vallen"
+    ]
+   ],
+   "exp": "Elihu zet twee reacties naast elkaar en wijst daarna naar de regen (11-12 en 28).",
+   "passage": {
+    "chapter": 36,
+    "from": 11,
+    "to": 28
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_36_leraar",
+   "kind": "Waar of onwaar",
+   "q": "Volgens Elihu kan niemand tegen God zeggen dat Hij onrecht heeft gedaan.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Niemand schrijft God zijn weg voor of kan Hem onrecht verwijten (36:23).",
+   "passage": {
+    "chapter": 36,
+    "from": 22,
+    "to": 23
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_36_weten",
+   "kind": "Meerkeuze",
+   "q": "Wat zegt Elihu over hoe goed mensen God kennen?",
+   "options": [
+    "Wijze mensen begrijpen Hem helemaal",
+    "God is groter dan wij kunnen begrijpen",
+    "Alleen oude mensen begrijpen Hem"
+   ],
+   "answer": 1,
+   "exp": "God is groot en mensen kunnen dat niet doorgronden (36:26).",
+   "passage": {
+    "chapter": 36,
+    "from": 26,
+    "to": 26
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_36_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom past Elihu's waarschuwing niet goed bij Job?",
+   "options": [
+    "Job is te oud om nog iets te leren",
+    "Job heeft nooit over God willen praten",
+    "Job lijdt niet omdat hij iets kwaads deed"
+   ],
+   "answer": 2,
+   "exp": "In het begin van het boek heet Job oprecht (1:8). Elihu weet niet wat de lezer weet.",
+   "passage": {
+    "chapter": 36,
+    "from": 17,
+    "to": 18
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een opstap naar de storm",
+   "body": "Aan het eind kijkt Elihu naar wolken en donder. In het volgende hoofdstuk gaat hij daarmee door, en daarna spreekt God zelf uit een storm. Veel lezers zien hierin een overgang."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Elihu zegt dat moeite iemand iets kan leren. Wanneer helpt zo'n gedachte, en wanneer doet ze juist pijn?"
+  }
+ ]
+}

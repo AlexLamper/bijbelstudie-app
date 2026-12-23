@@ -1,0 +1,363 @@
+{
+ "title": "Offers zonder recht",
+ "chapter": 1,
+ "book": "Jesaja",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Wie is Jesaja?",
+   "body": "Jesaja is een profeet: iemand die namens God spreekt. Hij leeft in Juda, het zuidelijke rijk, in de achtste eeuw voor Christus. Het grote rijk Assyrië wordt dan steeds machtiger.",
+   "facts": [
+    {
+     "icon": "pen",
+     "label": "Schrijver",
+     "value": "Jesaja, zoon van Amoz; over de eenheid van het boek is discussie"
+    },
+    {
+     "icon": "people",
+     "label": "Eerste lezers",
+     "value": "Het volk van Juda en Jeruzalem"
+    },
+    {
+     "icon": "calendar",
+     "label": "Tijd",
+     "value": "8e eeuw v.Chr. en later; eindvorm na de ballingschap"
+    },
+    {
+     "icon": "book",
+     "label": "Stijl",
+     "value": "Vooral gedichten met sterke beelden"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "De opbouw van Jesaja",
+   "body": "Het boek is lang. Zo is het grofweg ingedeeld.",
+   "current": 0,
+   "parts": [
+    {
+     "icon": "warning",
+     "title": "Oordeel over Juda",
+     "range": "1-12",
+     "desc": "Aanklacht, roeping en beloften"
+    },
+    {
+     "icon": "crowd",
+     "title": "Over de volken",
+     "range": "13-27",
+     "desc": "Woorden over andere landen"
+    },
+    {
+     "icon": "house",
+     "title": "Wee en vertrouwen",
+     "range": "28-39",
+     "desc": "Op wie vertrouwt Juda?"
+    },
+    {
+     "icon": "heart",
+     "title": "Troost",
+     "range": "40-55",
+     "desc": "Hoop voor de ballingen"
+    },
+    {
+     "icon": "star",
+     "title": "Herstel",
+     "range": "56-66",
+     "desc": "Recht en een nieuwe toekomst"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jesaja_1_context",
+   "kind": "Meerkeuze",
+   "q": "Wat doet een profeet als Jesaja?",
+   "options": [
+    "Hij brengt de offers in de tempel",
+    "Hij spreekt namens God tot mensen",
+    "Hij regeert als koning over Juda"
+   ],
+   "answer": 1,
+   "exp": "Een profeet geeft door wat God zegt. Hoofdstuk 1 begint met wat Jesaja zag over Juda en Jeruzalem (1:1).",
+   "passage": {
+    "chapter": 1,
+    "from": 1,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jesaja 1",
+   "scenes": [
+    {
+     "title": "Kinderen die niet luisteren",
+     "ref": "Jesaja 1:1-9",
+     "icon": "family",
+     "place": "Jeruzalem",
+     "visual": "map",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God roept hemel en aarde als getuigen. Zijn klacht: Hij heeft kinderen grootgebracht, maar zij keren zich tegen Hem. Zelfs een os en een ezel weten bij wie ze horen. Zijn eigen volk begrijpt dat niet."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 2,
+        "to": 3
+       }
+      },
+      {
+       "k": "text",
+       "text": "Het volk lijkt op een lichaam vol wonden. Het land is verwoest door vreemden. Alleen Jeruzalem staat nog, klein als een hutje in een wijngaard. Zonder wat mensen die God overliet, was het net zo gegaan als met Sodom."
+      },
+      {
+       "k": "ask",
+       "q": "Waarmee vergelijkt Jesaja de toestand van het volk?",
+       "options": [
+        "Met een lichaam dat vol wonden zit",
+        "Met een schip dat in een storm vaart",
+        "Met een boom die vol vruchten hangt"
+       ],
+       "answer": 0,
+       "reply": "Van voet tot hoofd is er niets gezonds. Zo ernstig is het."
+      }
+     ]
+    },
+    {
+     "title": "God wil deze offers niet",
+     "ref": "Jesaja 1:10-15",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het volk is juist heel godsdienstig. Het brengt offers, viert feesten en bidt veel. Toch zegt God dat Hij er genoeg van heeft."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 15,
+        "to": 15
+       }
+      },
+      {
+       "k": "text",
+       "text": "De reden: hun handen zijn vol bloed. De mensen doen anderen kwaad en komen daarna gewoon bij God alsof er niets is."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom wijst God hun offers en gebeden af?",
+       "options": [
+        "Ze offeren de verkeerde dieren",
+        "Ze komen te weinig naar de tempel",
+        "Ze doen kwaad en gaan daar gewoon mee door"
+       ],
+       "answer": 2,
+       "reply": "Godsdienst zonder recht doen is voor God niet goed genoeg."
+      }
+     ]
+    },
+    {
+     "title": "Een uitnodiging",
+     "ref": "Jesaja 1:16-20",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt ook wat Hij wel wil: was je, stop met kwaad, leer goed doen. Help wie onderdrukt wordt en kom op voor de wees en de weduwe."
+      },
+      {
+       "k": "text",
+       "text": "Dan nodigt God het volk uit om het samen uit te praten. Hun zonden zijn felrood, maar ze kunnen wit worden als sneeuw."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 18,
+        "to": 18
+       }
+      },
+      {
+       "k": "text",
+       "text": "Er ligt een keuze. Luisteren brengt het goede van het land. Weigeren brengt het zwaard."
+      }
+     ]
+    },
+    {
+     "title": "De stad wordt gezuiverd",
+     "ref": "Jesaja 1:21-31",
+     "icon": "star",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jeruzalem was eens een trouwe stad vol recht. Nu zijn de leiders omkoopbaar: ze nemen geschenken aan en helpen wezen en weduwen niet."
+      },
+      {
+       "k": "text",
+       "text": "God gaat de stad zuiveren, zoals een smid vuil uit zilver haalt. Hij geeft weer goede rechters. Dan heet ze opnieuw een trouwe stad. Wie God blijft verlaten, gaat ten onder."
+      },
+      {
+       "k": "ask",
+       "q": "Wat wil God met het zuiveren van Jeruzalem bereiken?",
+       "options": [
+        "Dat de stad weer trouw en rechtvaardig wordt",
+        "Dat de stad voor altijd leeg blijft",
+        "Dat de leiders nog rijker worden"
+       ],
+       "answer": 0,
+       "reply": "Het oordeel heeft een doel: een stad waar weer recht wordt gedaan."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-jesaja_1_volgorde",
+   "q": "Zet de gedachtegang van Jesaja 1 in de goede volgorde",
+   "items": [
+    "God klaagt over zijn opstandige kinderen",
+    "God wijst hun offers af",
+    "God nodigt uit om te veranderen",
+    "God belooft de stad te zuiveren"
+   ],
+   "exp": "Eerst de aanklacht (2-9), dan de offers (10-15), de uitnodiging (16-20) en het zuiveren van de stad (21-31).",
+   "passage": {
+    "chapter": 1,
+    "from": 1,
+    "to": 31
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk bij het eerste stuk naar de dingen die God het volk vraagt te doen. Wie worden daarbij genoemd?",
+   "passages": [
+    {
+     "chapter": 1,
+     "from": 11,
+     "to": 20
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jesaja_1_waar",
+   "kind": "Waar of onwaar",
+   "q": "God zegt dat er voor het volk geen weg terug meer is.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "God nodigt hen juist uit: hun zonden kunnen wit worden als sneeuw (1:18).",
+   "passage": {
+    "chapter": 1,
+    "from": 18,
+    "to": 19
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jesaja_1_denk",
+   "kind": "Denkvraag",
+   "q": "Wat leert dit hoofdstuk over godsdienst?",
+   "options": [
+    "Feesten en offers zijn genoeg om God te eren",
+    "Bidden en recht doen horen bij elkaar",
+    "Hoe meer offers, hoe minder de daden tellen"
+   ],
+   "answer": 1,
+   "exp": "God hoort hun gebed niet omdat hun handen vol bloed zijn (1:15). Hij vraagt om recht (1:17).",
+   "passage": {
+    "chapter": 1,
+    "from": 15,
+    "to": 17
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jesaja_1_hulp",
+   "kind": "Meerkeuze",
+   "q": "Voor wie moet het volk volgens God opkomen?",
+   "options": [
+    "Voor de rijke vorsten",
+    "Voor de wees en de weduwe",
+    "Voor wie geschenken brengt"
+   ],
+   "answer": 1,
+   "exp": "God vraagt om recht voor de verdrukte, de wees en de weduwe (1:17).",
+   "passage": {
+    "chapter": 1,
+    "from": 17,
+    "to": 17
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jesaja_1_koppel",
+   "pairs": [
+    [
+     "De os",
+     "kent zijn eigenaar"
+    ],
+    [
+     "De leiders",
+     "nemen graag geschenken aan"
+    ],
+    [
+     "De zonden",
+     "kunnen wit worden als sneeuw"
+    ]
+   ],
+   "exp": "De os kent zijn baas (3), de leiders zijn omkoopbaar (23) en de zonden kunnen wit worden (18).",
+   "passage": {
+    "chapter": 1,
+    "from": 3,
+    "to": 23
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een rest die blijft",
+   "body": "God laat een klein deel van het volk over. Die gedachte van een rest komt vaker terug bij Jesaja. Eeuwen later haalt Paulus juist dit vers aan in zijn brief aan de Romeinen.",
+   "passages": [
+    {
+     "book": "Romeinen",
+     "chapter": 9,
+     "from": 29,
+     "to": 29
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "God noemt recht doen en zorgen voor kwetsbare mensen. Waar zie jij dat in je eigen omgeving nodig is?"
+  }
+ ]
+}

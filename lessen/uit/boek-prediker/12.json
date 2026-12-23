@@ -1,0 +1,307 @@
+{
+ "title": "Denk aan je Schepper",
+ "chapter": 12,
+ "book": "Prediker",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het laatste hoofdstuk",
+   "body": "De Prediker sluit aan bij zijn woorden tot jonge mensen. Hij tekent het ouder worden in beelden en komt daarna bij de slotsom van het boek.",
+   "facts": [
+    {
+     "icon": "house",
+     "label": "Beelden",
+     "value": "Veel uitleggers zien in het oude huis een ouder wordend lichaam"
+    },
+    {
+     "icon": "pen",
+     "label": "Slot",
+     "value": "Vanaf vers 9 wordt over de Prediker gesproken als 'hij'"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-prediker_12_context",
+   "kind": "Meerkeuze",
+   "q": "Waarvoor zijn de beelden over het huis volgens veel uitleggers bedoeld?",
+   "options": [
+    "Voor het ouder worden van een mens",
+    "Voor de bouw van een nieuwe tempel",
+    "Voor de verhuizing van een koning"
+   ],
+   "answer": 0,
+   "exp": "Trillende wachters en donkere vensters doen denken aan zwakke ledematen en slechte ogen.",
+   "passage": {
+    "chapter": 12,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Prediker 12",
+   "scenes": [
+    {
+     "title": "Op tijd denken aan God",
+     "ref": "Prediker 12:1-2",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Denk aan je Schepper als je jong bent. Wacht niet tot de moeilijke jaren komen waarin je weinig vreugde meer voelt."
+      },
+      {
+       "k": "text",
+       "text": "Dan lijkt het of het licht van zon, maan en sterren dooft en de wolken steeds terugkomen."
+      },
+      {
+       "k": "ask",
+       "q": "Wanneer moet een mens volgens de Prediker aan zijn Schepper gaan denken?",
+       "options": [
+        "Al in zijn jeugd",
+        "Pas als hij oud en ziek is",
+        "Alleen op dagen van feest"
+       ],
+       "answer": 0,
+       "reply": "Het geloof is niet alleen iets voor later."
+      }
+     ]
+    },
+    {
+     "title": "Het huis wordt stil",
+     "ref": "Prediker 12:3-7",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wachters beven, sterke mannen gaan krom, deuren naar de straat gaan dicht. Men schrikt van hoogten en van gevaar op de weg."
+      },
+      {
+       "k": "text",
+       "text": "Dan breken het zilveren koord en de kruik bij de bron. Het zijn beelden voor het einde van het leven."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 12,
+        "from": 7,
+        "to": 7
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat gebeurt er volgens vers 7 als een mens sterft?",
+       "options": [
+        "Alles verdwijnt en niets gaat naar God",
+        "Het stof keert naar de aarde en de geest naar God",
+        "De mens blijft in zijn oude huis wonen"
+       ],
+       "answer": 1,
+       "reply": "Hier klinkt meer zekerheid dan bij de open vraag in hoofdstuk 3."
+      }
+     ]
+    },
+    {
+     "title": "Het werk van de Prediker",
+     "ref": "Prediker 12:8-12",
+     "icon": "pen",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nog een keer klinkt het: alles is vluchtig. Daarmee is het boek rond."
+      },
+      {
+       "k": "text",
+       "text": "De Prediker onderwees het volk. Hij zocht mooie woorden, die ook eerlijk en waar zijn."
+      },
+      {
+       "k": "text",
+       "text": "Woorden van wijzen zijn als prikstokken waarmee een herder zijn dieren aanzet. Aan boeken en studie komt geen einde."
+      },
+      {
+       "k": "ask",
+       "q": "Wat voor woorden zocht de Prediker?",
+       "options": [
+        "Woorden die vooral vleien en geruststellen",
+        "Woorden die prettig klinken en waar zijn",
+        "Woorden die alleen geleerden begrijpen"
+       ],
+       "answer": 1,
+       "reply": "Mooi gezegd en toch eerlijk: dat was zijn doel."
+      }
+     ]
+    },
+    {
+     "title": "De slotsom",
+     "ref": "Prediker 12:13-14",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 12,
+        "from": 13,
+        "to": 13
+       }
+      },
+      {
+       "k": "text",
+       "text": "God vrezen is leven met diep ontzag voor Hem. Dat en zijn geboden houden is waar het voor ieder mens om gaat."
+      },
+      {
+       "k": "text",
+       "text": "God zal elke daad beoordelen, ook wat verborgen is, goed of kwaad. Wat vluchtig leek, doet er dus toch toe."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-prediker_12_volgorde",
+   "q": "Zet het slothoofdstuk op volgorde",
+   "items": [
+    "Denk aan je Schepper in je jeugd",
+    "Beelden van ouderdom en dood",
+    "Het werk van de Prediker",
+    "Vrees God en houd zijn geboden"
+   ],
+   "exp": "Vers 1, dan 3-7, daarna 9-12 en als slot 13-14.",
+   "passage": {
+    "chapter": 12,
+    "from": 1,
+    "to": 14
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees vers 13 en 14 als antwoord op de vraag uit het begin van het boek: wat doet er uiteindelijk toe?",
+   "passages": [
+    {
+     "chapter": 12,
+     "from": 1,
+     "to": 7
+    },
+    {
+     "chapter": 12,
+     "from": 13,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-prediker_12_slot",
+   "kind": "Meerkeuze",
+   "q": "Wat is de slotsom van het hele boek?",
+   "options": [
+    "God vrezen en zijn geboden houden",
+    "Zoveel mogelijk boeken bestuderen",
+    "Niets meer doen, want alles is vluchtig"
+   ],
+   "answer": 0,
+   "exp": "Na al het zoeken komt de Prediker hierbij uit (12:13).",
+   "passage": {
+    "chapter": 12,
+    "from": 13,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-prediker_12_verborgen",
+   "kind": "Waar of onwaar",
+   "q": "Ook wat verborgen is, komt in Gods oordeel.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "God brengt ieder werk in het gericht, ook het verborgene (12:14).",
+   "passage": {
+    "chapter": 12,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-prediker_12_herder",
+   "kind": "Meerkeuze",
+   "q": "Waarmee vergelijkt de Prediker de woorden van wijzen?",
+   "options": [
+    "Met water uit een bron",
+    "Met prikkels die een mens in beweging zetten",
+    "Met een zacht kussen om op te rusten"
+   ],
+   "answer": 1,
+   "exp": "Zulke woorden sporen aan en zitten vast als spijkers (12:11).",
+   "passage": {
+    "chapter": 12,
+    "from": 11,
+    "to": 11
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-prediker_12_koppel",
+   "pairs": [
+    [
+     "Wachters van het huis",
+     "beven"
+    ],
+    [
+     "De deuren naar de straat",
+     "worden gesloten"
+    ],
+    [
+     "De kruik bij de bron",
+     "breekt"
+    ]
+   ],
+   "exp": "Beelden voor het afnemen van de krachten en het einde van het leven.",
+   "passage": {
+    "chapter": 12,
+    "from": 3,
+    "to": 6
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "De ene Herder",
+   "body": "Vers 11 zegt dat de wijze woorden van een Herder komen. Veel uitleggers denken daarbij aan God zelf. Dan zijn zelfs de prikkelende woorden van dit boek bedoeld als zorg voor de kudde.",
+   "passages": [
+    {
+     "book": "Prediker",
+     "chapter": 12,
+     "from": 11,
+     "to": 11
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Je hebt Prediker nu uit. Welke gedachte wil je meenemen?"
+  }
+ ]
+}

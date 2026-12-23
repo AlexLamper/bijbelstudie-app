@@ -1,0 +1,313 @@
+{
+ "title": "De val van een trotse koning",
+ "chapter": 14,
+ "book": "Jesaja",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een spotlied",
+   "body": "Na de boodschap over Babel volgt een lied over de koning van die stad. Het klinkt als een klaaglied, maar het is bedoeld als spot over een onderdrukker die valt.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Koning van Babel",
+     "value": "De heerser die volken met geweld onderdrukt"
+    },
+    {
+     "icon": "scroll",
+     "label": "Spotlied",
+     "value": "Een lied dat de trots van een machtige belachelijk maakt"
+    },
+    {
+     "icon": "people",
+     "label": "Jakob",
+     "value": "Hier een naam voor het volk Israël"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Over wie gaat het spotlied?",
+   "options": [
+    "Over een priester in Jeruzalem",
+    "Over de koning van Babel",
+    "Over de vader van Jesaja"
+   ],
+   "answer": 1,
+   "exp": "Vers 4 zegt zelf dat het lied tegen de koning van Babel gericht is.",
+   "passage": {
+    "chapter": 14,
+    "from": 4,
+    "to": 4
+   },
+   "id": "boek-jesaja_14_vraag1"
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jesaja 14",
+   "scenes": [
+    {
+     "title": "Eerst troost",
+     "ref": "Jesaja 14:1-4",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het begint met goed nieuws. De HEER ontfermt zich over Jakob. Hij brengt het volk terug in zijn land, en ook vreemdelingen sluiten zich bij hen aan."
+      },
+      {
+       "k": "text",
+       "text": "Als God rust geeft van het zware slavenwerk, mag het volk dit lied zingen over de koning van Babel: hoe is het met de onderdrukker afgelopen?"
+      }
+     ]
+    },
+    {
+     "title": "De aarde haalt adem",
+     "ref": "Jesaja 14:5-8",
+     "icon": "dove",
+     "place": "Libanon",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De HEER heeft de stok van de boze heersers gebroken. De koning die volken sloeg zonder ophouden, is gestopt. De aarde rust en mensen juichen."
+      },
+      {
+       "k": "text",
+       "text": "Zelfs de bomen op de Libanon zijn blij: nu komt niemand ons meer omhakken."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom is de aarde blij?",
+       "options": [
+        "De onderdrukker kan niemand meer kwaad doen",
+        "De koning heeft een groot feest gegeven",
+        "Er is eindelijk regen gekomen"
+       ],
+       "answer": 0,
+       "reply": "Met zijn val komt er rust voor de volken, en in het beeld zelfs voor de bomen."
+      }
+     ]
+    },
+    {
+     "title": "Aankomst bij de doden",
+     "ref": "Jesaja 14:9-11",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "In het lied komt de koning aan in het dodenrijk. Dode koningen staan op van hun tronen om hem te begroeten."
+      },
+      {
+       "k": "text",
+       "text": "Ze zeggen: ook jij bent nu zwak, net als wij. Zijn pracht en zijn muziek zijn verdwenen. Wat overblijft, zijn wormen."
+      }
+     ]
+    },
+    {
+     "title": "Van hoog naar laag",
+     "ref": "Jesaja 14:12-21",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De koning wordt de morgenster genoemd, die uit de hemel is gevallen. Sommige lezers zien hierin ook de satan; het lied zelf spreekt over de koning van Babel."
+      },
+      {
+       "k": "text",
+       "text": "In zijn hart dacht hij: ik klim naar de hemel, ik zet mijn troon boven Gods sterren en word gelijk aan de Allerhoogste."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 14,
+        "from": 15,
+        "to": 15
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat wilde de koning volgens dit lied?",
+       "options": [
+        "Net zo hoog worden als God",
+        "Een tempel bouwen voor de HEER",
+        "Vrede sluiten met alle volken"
+       ],
+       "answer": 0,
+       "reply": "Hij wilde de hoogste plaats, maar komt juist op de laagste terecht."
+      },
+      {
+       "k": "text",
+       "text": "Andere koningen krijgen een eervol graf, maar hij niet. Hij heeft zijn eigen land en volk te gronde gericht."
+      }
+     ]
+    },
+    {
+     "title": "Ook anderen",
+     "ref": "Jesaja 14:22-32",
+     "icon": "scroll",
+     "place": "Filistea",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt dat Hij de naam van Babel zal uitwissen. Ook Assyrië wordt gebroken. Wat God besluit, kan niemand tegenhouden."
+      },
+      {
+       "k": "text",
+       "text": "Dan volgt een woord aan de Filistijnen: juich niet te vroeg. Voor de armen van Gods volk is er veiligheid, want de HEER heeft Sion gegrondvest."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 14,
+        "from": 32,
+        "to": 32
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "q": "Zet de gang van de koning in de goede volgorde",
+   "items": [
+    "Hij onderdrukt de volken",
+    "De aarde krijgt rust",
+    "Dode koningen begroeten hem",
+    "Hij krijgt geen eervol graf"
+   ],
+   "exp": "Zijn geweld (6), de rust (7), het dodenrijk (9-10) en het graf dat hij mist (19-20).",
+   "passage": {
+    "chapter": 14,
+    "from": 6,
+    "to": 20
+   },
+   "id": "boek-jesaja_14_volgorde1"
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zet naast elkaar wat de koning van plan was en waar hij uitkomt.",
+   "passages": [
+    {
+     "chapter": 14,
+     "from": 12,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Waar of onwaar",
+   "q": "De dode koningen buigen voor de koning van Babel omdat hij nog steeds de sterkste is.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Ze zeggen juist dat hij net zo zwak is geworden als zij (14:10).",
+   "passage": {
+    "chapter": 14,
+    "from": 10,
+    "to": 10
+   },
+   "id": "boek-jesaja_14_vraag2"
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wat zegt God over zijn besluit in dit hoofdstuk?",
+   "options": [
+    "Niemand kan het tegenhouden",
+    "Het kan nog veranderen door geschenken",
+    "Alleen de koning van Babel mag het horen"
+   ],
+   "answer": 0,
+   "exp": "De HEER heeft het besloten en niemand kan zijn hand terugduwen (14:27).",
+   "passage": {
+    "chapter": 14,
+    "from": 24,
+    "to": 27
+   },
+   "id": "boek-jesaja_14_vraag3"
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Denkvraag",
+   "q": "Wat is de diepste fout van de koning in het lied?",
+   "options": [
+    "Hij bouwt te weinig steden",
+    "Hij houdt niet van muziek",
+    "Hij wil zelf op de plaats van God staan"
+   ],
+   "answer": 2,
+   "exp": "Zijn woorden in vers 13 en 14 laten die hoogmoed zien.",
+   "passage": {
+    "chapter": 14,
+    "from": 13,
+    "to": 14
+   },
+   "id": "boek-jesaja_14_vraag4"
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "De bomen van de Libanon",
+     "zijn blij dat niemand hen omhakt"
+    ],
+    [
+     "De dode koningen",
+     "begroeten de gevallen vorst"
+    ],
+    [
+     "De HEER",
+     "heeft Sion gegrondvest"
+    ]
+   ],
+   "exp": "Zie vers 8, 9 en 32.",
+   "passage": {
+    "chapter": 14,
+    "from": 8,
+    "to": 32
+   },
+   "id": "boek-jesaja_14_koppel1"
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een toren en een troon",
+   "body": "Babel komt eerder in de Bijbel voor. Daar willen mensen een toren bouwen tot in de hemel om naam te maken. In Jesaja 14 wil de koning van die stad zelf tot in de hemel klimmen.",
+   "passages": [
+    {
+     "chapter": 11,
+     "from": 4,
+     "to": 9,
+     "book": "Genesis"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "De koning wilde steeds hoger. Waar merk jij dat het verlangen om de beste te zijn iets kapot kan maken?"
+  }
+ ]
+}

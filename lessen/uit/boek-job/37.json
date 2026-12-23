@@ -1,0 +1,30 @@
+{"title":"Donder, sneeuw en ontzag","chapter":37,"book":"Job","steps":[
+{"t":"info","stage":"Context","title":"Het slot van Elihu","body":"Elihu heeft nog steeds het woord. Hij praat over het weer: onweer, sneeuw, kou en een heldere hemel. Zo wil hij Job iets over God laten zien.","facts":[{"icon":"people","label":"Wie spreekt","value":"Elihu"},{"icon":"water","label":"Beelden","value":"Donder, regen, sneeuw, wind en wolken"}]},
+{"t":"mc","stage":"Context","id":"boek-job_37_context","kind":"Meerkeuze","q":"Waarover praat Elihu om Gods grootheid te laten zien?","options":["Over het weer","Over de tempel","Over Jobs vroegere rijkdom"],"answer":0,"exp":"Elihu wijst op donder, sneeuw, regen en wind (37:2-10).","passage":{"chapter":37,"from":5,"to":6}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Job 37","scenes":[
+{"title":"Een stem in het onweer","ref":"Job 37:1-5","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Het onweer raakt Elihu diep. Zijn hart beeft ervan."},
+{"k":"text","text":"Hij noemt de donder de stem van God. Het licht gaat tot aan de einden van de aarde. God doet grote dingen die wij niet begrijpen."},
+{"k":"ask","q":"Hoe hoort Elihu de donder?","options":["Als een teken dat God ver weg is","Als de stem van God","Als toeval van de natuur"],"answer":1,"reply":"Voor hem is onweer niet zomaar lawaai. Het vertelt iets over de macht van God."}]},
+{"title":"Als alles stilvalt","ref":"Job 37:6-13","icon":"house","place":null,"visual":"none","beats":[
+{"k":"text","text":"God zegt tegen de sneeuw en de regen dat ze moeten vallen. Mensen kunnen dan niet aan het werk, en dieren kruipen in hun hol."},
+{"k":"text","text":"Door Gods adem bevriest het water. De wolken gaan waar Hij ze heen stuurt."},
+{"k":"text","text":"Die wolken kunnen verschillende doelen hebben: straf, het goed van het land of een teken van Gods goedheid."},
+{"k":"ask","q":"Waarvoor gebruikt God de wolken volgens Elihu?","options":["Alleen om mensen bang te maken","Alleen om de velden water te geven","Soms als straf, soms om goed te doen"],"answer":2,"reply":"Hetzelfde weer kan dus meer dan een bedoeling hebben, zegt Elihu."}]},
+{"title":"Sta eens stil, Job","ref":"Job 37:14-20","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"Elihu vraagt Job om stil te staan en goed naar Gods wonderen te kijken."},
+{"k":"text","text":"Dan stelt hij vragen. Weet jij hoe God de wolken stuurt? Heb jij samen met Hem de hemel uitgespannen?"},
+{"k":"text","text":"Elihu geeft toe dat mensen niet weten wat zij tegen zo'n God moeten zeggen."}]},
+{"title":"Te groot om te vatten","ref":"Job 37:21-24","icon":"star","place":null,"visual":"none","beats":[
+{"k":"text","text":"Na de wind wordt de hemel helder. Het licht is dan zo fel dat je er niet in kunt kijken. Bij God is een majesteit die ontzag wekt."},
+{"k":"text","text":"Elihu besluit: wij kunnen de Almachtige niet doorgronden. Hij is sterk en rechtvaardig, en onderdrukt niemand."},
+{"k":"verse","passage":{"chapter":37,"from":23,"to":24}}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-job_37_volgorde","q":"Wat komt na elkaar in Elihu's woorden?","items":["De donder als Gods stem","Sneeuw, regen en vorst","Vragen aan Job","Het felle licht en het slot"],"exp":"Eerst het onweer (2-5), dan de winter (6-10), dan de vragen (14-18) en het slot (21-24).","passage":{"chapter":37,"from":1,"to":24}},
+{"t":"read","stage":"Lezen","wise":"Lees dit alsof je buiten staat tijdens een storm. Welke dingen kun je horen, voelen of zien?","passages":[{"chapter":37,"from":2,"to":13}]},
+{"t":"mc","stage":"Begrip","id":"boek-job_37_vragen","kind":"Denkvraag","q":"Waarom stelt Elihu Job vragen over de wolken en de hemel?","options":["Om te horen wat Job over het weer weet","Om te laten zien hoe klein een mens is tegenover God","Om Job te vragen als helper bij de oogst"],"answer":1,"exp":"Job kan niet uitleggen of nadoen wat God doet (37:15-19).","passage":{"chapter":37,"from":15,"to":19}},
+{"t":"match","stage":"Begrip","id":"boek-job_37_koppel","pairs":[["De donder","de stem van God"],["De dieren","blijven in hun hol"],["Job","moet stilstaan en opletten"]],"exp":"Onweer (4-5), dieren in de winter (8) en de oproep aan Job (14).","passage":{"chapter":37,"from":4,"to":14}},
+{"t":"mc","stage":"Begrip","id":"boek-job_37_tf","kind":"Waar of onwaar","q":"Elihu zegt dat mensen God helemaal kunnen doorgronden.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij zegt juist dat wij de Almachtige niet kunnen doorgronden (37:23).","passage":{"chapter":37,"from":23,"to":23}},
+{"t":"mc","stage":"Begrip","id":"boek-job_37_slot","kind":"Meerkeuze","q":"Wat hoort volgens Elihu bij Gods grote kracht?","options":["Hij is ook rechtvaardig en onderdrukt niemand","Hij trekt zich van mensen niets meer aan","Hij geeft alleen wijze mensen gelijk"],"answer":0,"exp":"Kracht en recht gaan bij God samen (37:23). Daarom past ontzag (37:24).","passage":{"chapter":37,"from":23,"to":24}},
+{"t":"info","stage":"Verdieping","title":"Ontzag, geen angst alleen","body":"Elihu sluit af met het vrezen van God. In de Bijbel betekent dat vaak: diep respect hebben en Hem serieus nemen. Direct hierna komt er een onweer, en dan spreekt de HEER zelf."},
+{"t":"reflect","stage":"Verdieping","q":"Is er iets in de natuur waar jij stil van wordt? Wat doet dat met hoe je over God denkt?"}
+]}

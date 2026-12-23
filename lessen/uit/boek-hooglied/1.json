@@ -1,0 +1,37 @@
+{"title":"Het mooiste lied begint","chapter":1,"book":"Hooglied","steps":[
+{"t":"info","stage":"Context","title":"Een liefdeslied in de Bijbel","body":"Hooglied betekent: het hoogste, mooiste lied. Een vrouw en een man zingen over hun liefde. Soms klinken ook de dochters van Jeruzalem, als een koor. Het is poëzie, vol beelden uit de natuur.","facts":[
+ {"icon":"pen","label":"Schrijver","value":"Toegeschreven aan Salomo"},
+ {"icon":"calendar","label":"Tijd","value":"Onzeker wanneer het geschreven is"},
+ {"icon":"heart","label":"Onderwerp","value":"Liefde, verlangen, bewondering en gemis"},
+ {"icon":"book","label":"Stijl","value":"Liederen waarin de stemmen elkaar afwisselen"}]},
+{"t":"outline","stage":"Context","title":"De weg door Hooglied","body":"Het boek is geen verhaal met een duidelijke lijn. Toch zie je dat verlangen, zoeken en vinden steeds terugkomen.","current":0,"parts":[
+ {"icon":"heart","title":"Verlangen","range":"1-2","desc":"De vrouw en de man spreken hun liefde uit."},
+ {"icon":"search","title":"Zoeken en vinden","range":"3-5","desc":"Zij mist hem, er is een bruiloftsstoet en veel lof."},
+ {"icon":"people","title":"Terugvinden","range":"6-7","desc":"Ze zijn weer samen en bewonderen elkaar."},
+ {"icon":"star","title":"De kracht van liefde","range":"8","desc":"Liefde is sterk en niet te koop."}]},
+{"t":"mc","stage":"Context","id":"boek-hooglied_1_context","kind":"Meerkeuze","q":"Wat voor soort boek is Hooglied?","options":["Een verslag over de regels voor de tempel","Een bundel liederen over liefde","Een brief van een profeet aan het volk"],"answer":1,"exp":"Hooglied bestaat uit liederen waarin vooral een vrouw en een man over hun liefde spreken.","passage":{"chapter":1,"from":1,"to":4}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Hooglied 1","scenes":[
+ {"title":"Verlangen naar hem","ref":"Hooglied 1:1-4","icon":"heart","place":null,"visual":"none","beats":[
+  {"k":"text","text":"Het opschrift noemt dit het lied der liederen, van Salomo. Dan begint meteen een vrouw te spreken. Zij verlangt naar de kus van de man van wie zij houdt."},
+  {"k":"text","text":"Zijn liefde vindt zij beter dan wijn. Zijn naam is voor haar als een heerlijke geur. Ze wil dat hij haar meeneemt."},
+  {"k":"ask","q":"Waarmee vergelijkt de vrouw de naam van de man?","options":["Met een geurige olie","Met een sterke toren","Met een heldere ster"],"answer":0,"reply":"Een goede geur vult de hele ruimte. Zo doet zijn naam haar aan iets heerlijks denken."}]},
+ {"title":"Verbrand door de zon","ref":"Hooglied 1:5-6","icon":"people","place":null,"visual":"none","beats":[
+  {"k":"text","text":"Nu spreekt zij tot de dochters van Jeruzalem. Ze zegt dat ze donker is, en toch mooi."},
+  {"k":"text","text":"Dat komt door de zon. Haar broers waren boos op haar en lieten haar in de wijngaarden werken. Voor haar eigen wijngaard kon ze niet zorgen. Veel uitleggers denken dat ze daarmee zichzelf bedoelt."},
+  {"k":"ask","q":"Waarom is haar huid zo donker geworden?","options":["Zij is lang ziek geweest","Zij rouwt om haar familie","Zij moest buiten werken in de zon"],"answer":2,"reply":"Ze moest de wijngaarden bewaken. Daardoor had de zon haar verbrand."}]},
+ {"title":"Waar ben je?","ref":"Hooglied 1:7-8","icon":"search","place":null,"visual":"none","beats":[
+  {"k":"text","text":"De vrouw wil weten waar haar geliefde zijn kudde laat rusten als het middag is. Ze wil niet zoekend rondlopen bij de kudden van andere herders."},
+  {"k":"text","text":"Het antwoord: volg de sporen van de schapen, en laat je geiten weiden bij de tenten van de herders. Het is niet zeker wie dit antwoordt."},
+  {"k":"verse","passage":{"chapter":1,"from":7,"to":7}}]},
+ {"title":"Jij bent mooi","ref":"Hooglied 1:9-17","icon":"star","place":"Engedi","visual":"photo","beats":[
+  {"k":"text","text":"De man bewondert haar. Haar ogen doen hem aan duiven denken. Zij noemt hem een tros bloemen uit de wijngaarden van Engedi, een groene plek in een droge streek."},
+  {"k":"verse","passage":{"chapter":1,"from":15,"to":16}},
+  {"k":"text","text":"Zij geeft zijn woorden terug: ook hij is mooi. Samen zien ze de natuur als hun huis, met bomen als balken boven hen."}]}]},
+{"t":"read","stage":"Lezen","wise":"Let op de laatste drie verzen. Hoor je hoe de een iets zegt en de ander het bijna op dezelfde manier teruggeeft?","passages":[{"chapter":1,"from":2,"to":8},{"chapter":1,"from":15,"to":17}]},
+{"t":"mc","stage":"Begrip","id":"boek-hooglied_1_broers","kind":"Meerkeuze","q":"Wat bedoelt de vrouw als ze zegt dat ze mooi is, ook al is ze donker?","options":["Haar werk in de zon maakt haar niet minder mooi","Zij wil liever nooit meer buiten komen","Zij vindt dat alleen rijke vrouwen mooi zijn"],"answer":0,"exp":"Ze legt uit hoe het komt en houdt vast dat ze mooi is (1:5-6).","passage":{"chapter":1,"from":5,"to":6}},
+{"t":"mc","stage":"Begrip","id":"boek-hooglied_1_lof","kind":"Waar of onwaar","q":"In dit hoofdstuk spreekt alleen de man zijn bewondering uit.","options":["Waar","Onwaar"],"answer":1,"exp":"De bewondering gaat over en weer. Ook de vrouw noemt haar geliefde mooi (1:16).","passage":{"chapter":1,"from":15,"to":16}},
+{"t":"mc","stage":"Begrip","id":"boek-hooglied_1_zoeken","kind":"Denkvraag","q":"Wat laat haar vraag over de kudde vooral zien?","options":["Zij wil zelf de baas over de herders worden","Zij wil graag bij hem zijn en hem kunnen vinden","Zij is bang dat haar geiten te weinig eten"],"answer":1,"exp":"Ze vraagt waar hij is omdat ze naar hem verlangt (1:7).","passage":{"chapter":1,"from":7,"to":8}},
+{"t":"match","stage":"Begrip","id":"boek-hooglied_1_koppel","pairs":[["De naam van de man","een uitgegoten olie"],["De ogen van de vrouw","duiven"],["De balken van hun huizen","ceders"]],"exp":"Hooglied praat in beelden: geur (vers 3), duiven (vers 15) en bomen (vers 17).","passage":{"chapter":1,"from":3,"to":17}},
+{"t":"info","stage":"Verdieping","title":"Twee manieren van lezen","body":"Joden en christenen lezen Hooglied als een lied over liefde tussen man en vrouw, en ook als beeld: van God en zijn volk, of van Christus en de kerk. Elders gebruikt de Bijbel het huwelijk ook zo. Lezers leggen hierin verschillende nadruk.","passages":[{"book":"Jesaja","chapter":62,"from":5,"to":5},{"book":"Efeziërs","chapter":5,"from":31,"to":32}]},
+{"t":"info","stage":"Verdieping","title":"Geuren uit die tijd","body":"Nardus en mirre waren kostbare geurstoffen. Wie zo over een geliefde spreekt, zegt eigenlijk: jij bent mij heel veel waard. In de Statenvertaling krijgt de man een hoofdletter. Dat past bij de uitleg als beeld."},
+{"t":"reflect","stage":"Verdieping","q":"Welke woorden van waardering zou jij vaker willen zeggen tegen iemand die je dierbaar is?"}]}

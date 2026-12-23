@@ -1,0 +1,38 @@
+{"title":"Alles is als damp","chapter":1,"book":"Prediker","steps":[
+{"t":"info","stage":"Context","title":"Een boek met lastige vragen","body":"Prediker is een boek vol eerlijke vragen. Wat levert al ons harde werken op? Wat blijft er over? De schrijver kijkt goed om zich heen en zegt wat hij ziet.","facts":[
+{"icon":"pen","label":"Schrijver","value":"De Prediker, zoon van David. Volgens de traditie is dat Salomo"},
+{"icon":"calendar","label":"Tijd","value":"Onzeker. Veel uitleggers denken door de taal aan een late tijd"},
+{"icon":"water","label":"IJdelheid","value":"Het Hebreeuwse woord betekent damp of adem: vluchtig, niet te grijpen"},
+{"icon":"book","label":"Stijl","value":"Wijsheid en poëzie: nadenken in korte zinnen en beelden"}]},
+{"t":"outline","stage":"Context","title":"De weg door Prediker","body":"Het boek zoekt stap voor stap. Aan het eind volgt de slotsom.","current":0,"parts":[
+{"icon":"search","title":"Het grote experiment","range":"1-2","desc":"Wijsheid, plezier, werk en bezit worden getest."},
+{"icon":"calendar","title":"Tijd en onrecht","range":"3-6","desc":"Over tijden, onrecht, eenzaamheid en rijkdom."},
+{"icon":"question","title":"Wijsheid onder de zon","range":"7-10","desc":"Wat wijsheid wel en niet kan."},
+{"icon":"crown","title":"Slotsom","range":"11-12","desc":"Denk aan je Schepper en heb ontzag voor God."}]},
+{"t":"mc","stage":"Context","id":"boek-prediker_1_context","kind":"Meerkeuze","q":"Waar is het woord voor 'ijdelheid' in het Hebreeuws een beeld van?","options":["Van damp of adem die je niet kunt vastpakken","Van trots op hoe je er zelf uitziet","Van een zware steen die je moet dragen"],"answer":0,"exp":"Het gaat hier niet om ijdel zijn voor de spiegel. Het gaat om iets vluchtigs: je ziet het even en dan is het weg.","passage":{"chapter":1,"from":2,"to":2}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Prediker 1","scenes":[
+{"title":"De grote vraag","ref":"Prediker 1:1-3","icon":"question","place":"Jeruzalem","visual":"photo","beats":[
+{"k":"text","text":"De Prediker stelt zich voor als zoon van David en koning in Jeruzalem. Meteen zegt hij zijn hoofdgedachte: alles is vluchtig, als damp."},
+{"k":"text","text":"Dan komt zijn vraag. Een mens werkt hard 'onder de zon', dat is: hier op aarde. Wat houdt hij daar uiteindelijk aan over?"},
+{"k":"ask","q":"Wat bedoelt de Prediker met 'onder de zon'?","options":["Het leven hier op aarde","Werken op het heetst van de dag","Het leven in de tempel"],"answer":0,"reply":"Deze woorden komen steeds terug. De Prediker kijkt naar wat een mens op aarde kan zien en ervaren."}]},
+{"title":"Altijd dezelfde rondjes","ref":"Prediker 1:4-8","icon":"water","place":null,"visual":"none","beats":[
+{"k":"text","text":"Mensen komen en gaan, maar de aarde blijft. De zon komt op, gaat onder en begint opnieuw. De wind draait steeds weer rond."},
+{"k":"verse","passage":{"chapter":1,"from":7,"to":7}},
+{"k":"text","text":"Alles beweegt, maar het komt niet af. Zo is het ook met de mens: zijn ogen en oren krijgen nooit genoeg."},
+{"k":"ask","q":"Wat wil de Prediker laten zien met de zon, de wind en de beken?","options":["Dat de natuur elke dag iets nieuws brengt","Dat alles doorgaat zonder ooit klaar te zijn","Dat de mens de natuur kan besturen"],"answer":1,"reply":"Het is een eindeloze kringloop. Veel beweging, maar geen eindpunt."}]},
+{"title":"Niets nieuws","ref":"Prediker 1:9-11","icon":"calendar","place":null,"visual":"none","beats":[
+{"k":"text","text":"Volgens de Prediker gebeurt steeds weer wat al eens gebeurd is. Wat nieuw lijkt, was er vroeger ook al."},
+{"k":"text","text":"Ook herinneringen houden niet stand. Wie vroeger leefde, wordt vergeten. En wie later komt, zal ook weer vergeten worden."}]},
+{"title":"Het onderzoek begint","ref":"Prediker 1:12-18","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"Nu vertelt de Prediker over zichzelf. Als koning neemt hij zich voor om met wijsheid alles te onderzoeken wat mensen doen."},
+{"k":"text","text":"Zijn uitkomst: het is vluchtig, zoals de wind najagen. Wat krom is, krijgt een mens niet recht."},
+{"k":"text","text":"Hij wordt wijzer dan wie voor hem in Jeruzalem waren. Toch merkt hij: wie meer weet, ziet ook meer dat pijn doet."},
+{"k":"ask","q":"Waarom maakt wijsheid de Prediker niet zomaar gelukkig?","options":["Niemand wil naar zijn lessen luisteren","Hij vergeet steeds wat hij geleerd heeft","Wie meer begrijpt, ziet ook meer verdriet"],"answer":2,"reply":"Weten is niet hetzelfde als oplossen. Hij ziet veel wat hij niet kan veranderen."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-prediker_1_volgorde","q":"Zet de stappen van hoofdstuk 1 in de goede volgorde","items":["De vraag wat hard werken oplevert","De kringloop van zon, wind en beken","Er is niets echt nieuws","Meer wijsheid geeft ook meer verdriet"],"exp":"Eerst de vraag (3), dan de kringloop (4-8), dan niets nieuws (9-11) en het onderzoek (12-18).","passage":{"chapter":1,"from":3,"to":18}},
+{"t":"read","stage":"Lezen","wise":"Let op de woorden die iets steeds herhalen: gaan, komen, keren. Zo hoor je de kringloop.","passages":[{"chapter":1,"from":1,"to":11}]},
+{"t":"mc","stage":"Begrip","id":"boek-prediker_1_nieuw","kind":"Waar of onwaar","q":"Volgens de Prediker blijft wat mensen doen altijd in herinnering.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij zegt juist dat vroegere en latere dingen vergeten worden (1:11).","passage":{"chapter":1,"from":11,"to":11}},
+{"t":"mc","stage":"Begrip","id":"boek-prediker_1_onderzoek","kind":"Meerkeuze","q":"Hoe onderzoekt de Prediker het leven?","options":["Door te wachten op een droom","Met zijn wijsheid, en door goed te kijken","Door het aan andere koningen te vragen"],"answer":1,"exp":"Hij zet zich ertoe om met wijsheid alles na te gaan wat er gebeurt (1:13-14).","passage":{"chapter":1,"from":13,"to":14}},
+{"t":"match","stage":"Begrip","id":"boek-prediker_1_koppel","pairs":[["De zon","komt op en gaat weer onder"],["De zee","raakt niet vol"],["Het oog","heeft nooit genoeg gezien"]],"exp":"Drie beelden voor iets dat doorgaat en niet afkomt.","passage":{"chapter":1,"from":5,"to":8}},
+{"t":"mc","stage":"Begrip","id":"boek-prediker_1_denk","kind":"Denkvraag","q":"Welke houding past bij het begin van dit boek?","options":["Doen alsof er geen problemen zijn","Eerlijk kijken naar wat moeilijk is","Ophouden met nadenken over het leven"],"answer":1,"exp":"De Prediker praat de moeite niet weg. Hij onderzoekt haar.","passage":{"chapter":1,"from":13,"to":13}},
+{"t":"info","stage":"Verdieping","title":"Paulus over vluchtigheid","body":"Paulus schrijft dat de schepping onder de vergeefsheid gebukt gaat, maar met hoop op bevrijding. Veel uitleggers horen daarin een echo van het woord van Prediker.","passages":[{"book":"Romeinen","chapter":8,"from":20,"to":21}]},
+{"t":"reflect","stage":"Verdieping","q":"Welk werk in jouw leven lijkt steeds opnieuw te beginnen? Hoe kijk je daarnaar?"}]}

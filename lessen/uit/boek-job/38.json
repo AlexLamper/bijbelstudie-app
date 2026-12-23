@@ -1,0 +1,341 @@
+{
+ "title": "God antwoordt uit de storm",
+ "chapter": 38,
+ "book": "Job",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Nu spreekt de HEER",
+   "body": "Job heeft lang om een antwoord gevraagd. Elihu en de vrienden hebben gepraat. Nu neemt God zelf het woord, vanuit een onweer.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Wie spreekt",
+     "value": "God, de HEER, tegen Job"
+    },
+    {
+     "icon": "question",
+     "label": "Vorm",
+     "value": "Vooral vragen"
+    },
+    {
+     "icon": "water",
+     "label": "Onderwerp",
+     "value": "Aarde, zee, licht, weer en sterren"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Een nieuw deel",
+   "body": "De gesprekken tussen mensen zijn voorbij. Nu begint het deel waarin God spreekt.",
+   "current": 3,
+   "parts": [
+    {
+     "icon": "house",
+     "title": "Het begin",
+     "range": "1-2",
+     "desc": "Job verliest bijna alles."
+    },
+    {
+     "icon": "people",
+     "title": "De gesprekken",
+     "range": "3-31",
+     "desc": "Job en drie vrienden."
+    },
+    {
+     "icon": "question",
+     "title": "Elihu",
+     "range": "32-37",
+     "desc": "Een vierde stem."
+    },
+    {
+     "icon": "water",
+     "title": "God spreekt",
+     "range": "38-41",
+     "desc": "Vragen uit de storm."
+    },
+    {
+     "icon": "star",
+     "title": "Het slot",
+     "range": "42",
+     "desc": "Antwoord en herstel."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-job_38_context",
+   "kind": "Wie is het?",
+   "q": "Wie antwoordt Job in dit hoofdstuk?",
+   "options": [
+    "Elihu, die nog een keer begint",
+    "De HEER zelf",
+    "Elifaz, de oudste vriend"
+   ],
+   "answer": 1,
+   "exp": "De HEER antwoordt Job uit een onweer (38:1).",
+   "passage": {
+    "chapter": 38,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Job 38",
+   "scenes": [
+    {
+     "title": "Nu vraag Ik jou",
+     "ref": "Job 38:1-3",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God begint met een vraag: wie maakt zijn plan duister met woorden zonder kennis?"
+      },
+      {
+       "k": "text",
+       "text": "Job mag zich klaarmaken als een sterke man. God zal vragen stellen en Job mag antwoorden."
+      },
+      {
+       "k": "text",
+       "text": "De rollen draaien dus om. Job wilde God ondervragen, maar nu krijgt hij zelf de vragen."
+      }
+     ]
+    },
+    {
+     "title": "Toen de aarde begon",
+     "ref": "Job 38:4-11",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Waar was Job toen God de aarde maakte? God tekent de schepping als een bouwwerk, met maten, een meetlijn en een hoeksteen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 38,
+        "from": 7,
+        "to": 7
+       }
+      },
+      {
+       "k": "text",
+       "text": "Ook de zee komt voorbij. Zij breekt naar buiten als een pasgeboren kind. God sluit haar op met deuren en geeft haar een grens."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet God met de woeste zee?",
+       "options": [
+        "Hij geeft haar een grens",
+        "Hij laat haar verdwijnen",
+        "Hij geeft Job de leiding erover"
+       ],
+       "answer": 0,
+       "reply": "De zee is sterk, maar zij kan niet verder dan God toestaat."
+      }
+     ]
+    },
+    {
+     "title": "Licht en donker",
+     "ref": "Job 38:12-21",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Heeft Job ooit de morgen bevolen om te komen? Als het licht wordt, kunnen kwaaddoeners niet meer verborgen blijven."
+      },
+      {
+       "k": "text",
+       "text": "Kent Job de diepte van de zee, de poorten van de dood en het huis van het licht? Het antwoord is steeds nee."
+      }
+     ]
+    },
+    {
+     "title": "Regen waar niemand woont",
+     "ref": "Job 38:22-30",
+     "icon": "desert",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God vraagt naar sneeuw, hagel, wind en ijs. Niet Job, maar God regelt dat."
+      },
+      {
+       "k": "text",
+       "text": "Hij laat het zelfs regenen in de woestijn, waar geen mens is. Zo gaat daar gras groeien."
+      },
+      {
+       "k": "ask",
+       "q": "Wat valt op aan de regen in de woestijn?",
+       "options": [
+        "Die komt alleen als mensen erom vragen",
+        "Die valt ook op een plek waar geen mens woont",
+        "Die maakt het land daar nog droger"
+       ],
+       "answer": 1,
+       "reply": "Gods zorg gaat verder dan de wereld van de mensen."
+      }
+     ]
+    },
+    {
+     "title": "Sterren en wolken",
+     "ref": "Job 38:31-38",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu wijst God omhoog, naar sterrenbeelden zoals Orion. Kan Job ze vastbinden, losmaken of leiden?"
+      },
+      {
+       "k": "text",
+       "text": "Kan hij de wolken roepen of de bliksem op pad sturen? Deze macht heeft alleen God."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-job_38_volgorde",
+   "q": "In welke volgorde komen Gods vragen?",
+   "items": [
+    "Het bouwen van de aarde",
+    "De zee achter deuren",
+    "Het komen van de morgen",
+    "De sterren aan de hemel"
+   ],
+   "exp": "Aarde (4-7), zee (8-11), morgen (12-15) en later de sterren (31-33).",
+   "passage": {
+    "chapter": 38,
+    "from": 4,
+    "to": 33
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Tel niet de vragen, maar kijk naar de beelden: een bouwplaats, een baby en een deur. Wat vertellen die over God?",
+   "passages": [
+    {
+     "chapter": 38,
+     "from": 1,
+     "to": 11
+    },
+    {
+     "chapter": 38,
+     "from": 25,
+     "to": 28
+    }
+   ]
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-job_38_koppel",
+   "pairs": [
+    [
+     "De aarde",
+     "heeft een hoeksteen gekregen"
+    ],
+    [
+     "De zee",
+     "heeft deuren en een grens"
+    ],
+    [
+     "De woestijn",
+     "krijgt regen en gras"
+    ]
+   ],
+   "exp": "Drie beelden uit Gods vragen (38:6, 8-11 en 26-27).",
+   "passage": {
+    "chapter": 38,
+    "from": 6,
+    "to": 27
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_38_zee",
+   "kind": "Meerkeuze",
+   "q": "Met wat vergelijkt God de zee bij haar begin?",
+   "options": [
+    "Met een leger dat ten strijde trekt",
+    "Met een vogel die uit haar nest vliegt",
+    "Met een kind dat net geboren wordt"
+   ],
+   "answer": 2,
+   "exp": "De zee komt naar buiten als bij een geboorte en krijgt wolken als kleding (38:8-9).",
+   "passage": {
+    "chapter": 38,
+    "from": 8,
+    "to": 9
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_38_waarom",
+   "kind": "Denkvraag",
+   "q": "Wat leert Job van al deze vragen?",
+   "options": [
+    "Dat God de wereld kent en draagt, veel verder dan Job",
+    "Dat Job de wereld beter kan besturen",
+    "Dat de schepping zonder God verder gaat"
+   ],
+   "answer": 0,
+   "exp": "Job was er niet bij en heeft niet de macht; God wel (38:4 en 33-35).",
+   "passage": {
+    "chapter": 38,
+    "from": 33,
+    "to": 35
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_38_tf",
+   "kind": "Waar of onwaar",
+   "q": "In dit hoofdstuk legt God uit waarom Job moet lijden.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "God noemt geen reden. Hij stelt vragen over de schepping.",
+   "passage": {
+    "chapter": 38,
+    "from": 1,
+    "to": 38
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Geen uitleg, wel een antwoord",
+   "body": "Job hoort niet wat de lezer in hoofdstuk 1 en 2 zag. Toch zwijgt God niet meer. Voor veel lezers is dat de kern: Job krijgt geen verklaring, maar God spreekt wel met hem."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wat zou voor jou meer betekenen in een moeilijke tijd: een uitleg, of merken dat er iemand bij je is?"
+  }
+ ]
+}

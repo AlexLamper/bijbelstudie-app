@@ -1,0 +1,35 @@
+{"title":"Voor alles een tijd","chapter":3,"book":"Prediker","steps":[
+{"t":"info","stage":"Context","title":"Een bekend gedicht","body":"Dit hoofdstuk begint met een van de bekendste gedichten uit de Bijbel. Het noemt steeds twee tegenpolen, zoals huilen en lachen.","facts":[
+{"icon":"calendar","label":"Vorm","value":"Een lange reeks paren over verschillende tijden"},
+{"icon":"question","label":"Daarna","value":"De Prediker vraagt wat dit zegt over God en mens"}]},
+{"t":"outline","stage":"Context","title":"Een nieuw deel","body":"Na de grote proef kijkt de Prediker naar tijd, onrecht en samenleven.","current":1,"parts":[
+{"icon":"search","title":"Het grote experiment","range":"1-2","desc":"Plezier, werk en wijsheid getest."},
+{"icon":"calendar","title":"Tijd en onrecht","range":"3-6","desc":"Tijden, onrecht, eenzaamheid en rijkdom."},
+{"icon":"question","title":"Wijsheid onder de zon","range":"7-10","desc":"De grenzen van wat je kunt weten."},
+{"icon":"crown","title":"Slotsom","range":"11-12","desc":"Leven met ontzag voor God."}]},
+{"t":"mc","stage":"Context","id":"boek-prediker_3_context","kind":"Meerkeuze","q":"Hoe is het gedicht aan het begin opgebouwd?","options":["Als een verhaal over één dag","Als paren van tegengestelde momenten","Als een lijst met geboden voor feesten"],"answer":1,"exp":"Steeds staan twee tegenpolen naast elkaar, zoals planten en uittrekken.","passage":{"chapter":3,"from":2,"to":4}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Prediker 3","scenes":[
+{"title":"Tijden van het leven","ref":"Prediker 3:1-8","icon":"calendar","place":null,"visual":"none","beats":[
+{"k":"text","text":"Alles heeft zijn eigen tijd. Geboren worden en sterven, planten en weghalen, afbreken en opbouwen."},
+{"k":"verse","passage":{"chapter":3,"from":4,"to":4}},
+{"k":"text","text":"Ook zwijgen en spreken, oorlog en vrede horen in de reeks. Het gedicht beschrijft hoe het leven is. Het zegt niet dat alles wat gebeurt goed is."},
+{"k":"ask","q":"Wat beschrijft dit gedicht vooral?","options":["Dat het leven uit wisselende tijden bestaat","Dat een mens altijd vrolijk kan blijven","Dat je elk moment zelf kunt uitkiezen"],"answer":0,"reply":"Vreugde en verdriet wisselen elkaar af. Een mens heeft dat niet in de hand."}]},
+{"title":"Eeuwigheid in het hart","ref":"Prediker 3:9-15","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"Weer vraagt de Prediker wat het werk oplevert. Dan zegt hij iets hoopvols: God maakt alles mooi op zijn tijd."},
+{"k":"text","text":"God heeft ook besef van eeuwigheid in het mensenhart gelegd. Toch kan een mens Gods werk niet van begin tot eind overzien."},
+{"k":"ask","q":"Wat kan een mens volgens de Prediker niet?","options":["Genieten van eten en drinken","Gods werk helemaal overzien","Goed doen in zijn leven"],"answer":1,"reply":"Wij verlangen verder te zien dan vandaag, maar we zien maar een deel."},
+{"k":"text","text":"Daarom is het goed om blij te zijn en goed te doen. Eten, drinken en genieten van je werk zijn een gave van God. Wat God doet, houdt stand, zodat mensen ontzag voor Hem hebben."}]},
+{"title":"Onrecht bij de rechter","ref":"Prediker 3:16-17","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"De Prediker ziet iets schrijnends. Juist op de plek waar recht gedaan moet worden, gebeurt kwaad."},
+{"k":"text","text":"Hij houdt eraan vast dat God zal oordelen over goede en slechte mensen. Ook daar komt een tijd voor."}]},
+{"title":"Mens en dier","ref":"Prediker 3:18-22","icon":"dove","place":null,"visual":"none","beats":[
+{"k":"text","text":"Mens en dier hebben iets gemeen: ze ademen en ze sterven. Allebei komen ze uit stof en keren ze terug tot stof."},
+{"k":"text","text":"Wie kan zien wat er daarna met de adem gebeurt? De Prediker stelt de vraag en laat haar hier open. Zijn raad: wees blij met wat je doet."},
+{"k":"ask","q":"Waarom vergelijkt de Prediker de mens hier met het dier?","options":["Omdat beide sterven en tot stof terugkeren","Omdat beide even wijs zijn","Omdat beide voor een loon werken"],"answer":0,"reply":"Het maakt de mens klein: ook hij heeft de dood niet in de hand."}]}]},
+{"t":"read","stage":"Lezen","wise":"Lees het gedicht hardop en zet bij elk vers in gedachten een moment uit een mensenleven.","passages":[{"chapter":3,"from":1,"to":14}]},
+{"t":"mc","stage":"Begrip","id":"boek-prediker_3_recht","kind":"Meerkeuze","q":"Wat troost de Prediker als hij onrecht ziet?","options":["God zal eens oordelen","Rechters maken nooit fouten","Onrecht gaat vanzelf voorbij"],"answer":0,"exp":"Hij zegt dat God de rechtvaardige en de goddeloze zal oordelen (3:17).","passage":{"chapter":3,"from":16,"to":17}},
+{"t":"mc","stage":"Begrip","id":"boek-prediker_3_gave","kind":"Waar of onwaar","q":"Genieten van je werk noemt de Prediker een gave van God.","options":["Waar","Onwaar"],"answer":0,"exp":"Eten, drinken en het goede zien van je werk zijn door God gegeven (3:13).","passage":{"chapter":3,"from":13,"to":13}},
+{"t":"match","stage":"Begrip","id":"boek-prediker_3_koppel","pairs":[["Planten","het geplante weghalen"],["Afbreken","opbouwen"],["Zwijgen","spreken"]],"exp":"In het gedicht staan deze woorden als tegenpolen bij elkaar.","passage":{"chapter":3,"from":2,"to":7}},
+{"t":"mc","stage":"Begrip","id":"boek-prediker_3_denk","kind":"Denkvraag","q":"Iemand wil precies weten waarom alles gebeurt. Wat zou de Prediker zeggen?","options":["Studeer lang genoeg, dan zie je alles","Je ziet maar een deel van wat God doet","Er valt nergens iets goeds te vinden"],"answer":1,"exp":"God geeft een besef van eeuwigheid, maar niet het hele overzicht (3:11).","passage":{"chapter":3,"from":11,"to":11}},
+{"t":"info","stage":"Verdieping","title":"Verlangen en grens","body":"Vers 11 zet twee dingen naast elkaar. Een mens denkt verder dan vandaag, en toch loopt zijn begrip vast. In die spanning wijst de Prediker op ontzag voor God.","passages":[{"book":"Prediker","chapter":3,"from":11,"to":14}]},
+{"t":"reflect","stage":"Verdieping","q":"In wat voor tijd zit jij nu: meer van bouwen, wachten, lachen of huilen?"}]}

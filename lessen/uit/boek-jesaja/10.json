@@ -1,0 +1,335 @@
+{
+ "title": "De bijl en de houthakker",
+ "chapter": 10,
+ "book": "Jesaja",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een grootmacht in de buurt",
+   "body": "In de tijd van Jesaja is Assyrië het machtigste rijk. Het verovert het ene volk na het andere. Ook Juda, met de hoofdstad Jeruzalem, voelt de dreiging.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Assyrië",
+     "value": "Een groot en gewelddadig rijk ten noordoosten van Israël"
+    },
+    {
+     "icon": "warning",
+     "label": "Wee",
+     "value": "Een woord waarmee een profeet aankondigt dat het slecht zal aflopen"
+    },
+    {
+     "icon": "people",
+     "label": "Overblijfsel",
+     "value": "De mensen die overblijven na een ramp"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Wat betekent het woord overblijfsel in dit hoofdstuk?",
+   "options": [
+    "De mensen die overblijven na een ramp",
+    "De buit die een leger meeneemt",
+    "De oude wetten van het volk"
+   ],
+   "answer": 0,
+   "exp": "Het overblijfsel is de groep die na de ramp nog over is (10:20-22).",
+   "passage": {
+    "chapter": 10,
+    "from": 20,
+    "to": 22
+   },
+   "id": "boek-jesaja_10_vraag1"
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jesaja 10",
+   "scenes": [
+    {
+     "title": "Onrecht bij de leiders",
+     "ref": "Jesaja 10:1-4",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jesaja begint dicht bij huis. Er zijn mensen die oneerlijke regels maken en opschrijven. Zo nemen ze arme mensen hun recht af."
+      },
+      {
+       "k": "text",
+       "text": "Weduwen en wezen worden hun buit. Jesaja vraagt: wat doen jullie als de dag komt waarop God rekenschap vraagt? Bij wie zoek je dan hulp?"
+      },
+      {
+       "k": "ask",
+       "q": "Wat doen deze leiders verkeerd?",
+       "options": [
+        "Ze bidden te weinig in de tempel",
+        "Ze gebruiken regels om zwakke mensen te benadelen",
+        "Ze weigeren soldaten te sturen"
+       ],
+       "answer": 1,
+       "reply": "Hun regels beschermen de zwakken niet, maar maken hen tot buit."
+      }
+     ]
+    },
+    {
+     "title": "Assyrië als stok",
+     "ref": "Jesaja 10:5-11",
+     "icon": "warning",
+     "place": "Assyrië",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan spreekt God over Assyrië. Hij gebruikt dit rijk als een stok om zijn eigen volk te straffen. Hij noemt Assyrië de roede van zijn toorn. Toorn is boosheid."
+      },
+      {
+       "k": "text",
+       "text": "Maar de koning van Assyrië ziet dat niet zo. Hij wil zelf veel volken vernietigen. Hij somt steden op die al zijn gevallen en denkt: met Jeruzalem gaat het net zo."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 10,
+        "from": 7,
+        "to": 7
+       }
+      }
+     ]
+    },
+    {
+     "title": "De trotse koning",
+     "ref": "Jesaja 10:12-19",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt dat Hij ook de koning van Assyrië ter verantwoording roept. Die koning schept op: door mijn eigen kracht en wijsheid heb ik dit gedaan."
+      },
+      {
+       "k": "text",
+       "text": "Jesaja antwoordt met een beeld. Kan een bijl opscheppen tegen de man die ermee hakt? Kan een zaag zich groter maken dan wie haar trekt?"
+      },
+      {
+       "k": "ask",
+       "q": "Wat wil het beeld van de bijl zeggen?",
+       "options": [
+        "Assyrië is sterker dan alle andere wapens",
+        "Juda moet zelf bijlen maken",
+        "De koning is maar gereedschap en kan niet boven God staan"
+       ],
+       "answer": 2,
+       "reply": "Een bijl doet niets uit zichzelf. Zo heeft de koning geen reden om zichzelf de eer te geven."
+      },
+      {
+       "k": "text",
+       "text": "Daarom gaat het vuur van God door Assyrië, als door een bos. Er blijven zo weinig bomen over dat een kind ze kan tellen en opschrijven."
+      }
+     ]
+    },
+    {
+     "title": "Een rest keert terug",
+     "ref": "Jesaja 10:20-27",
+     "icon": "heart",
+     "place": "Zion",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het volk is zo groot als het zand bij de zee. Toch keert maar een rest terug. Die rest steunt niet meer op de macht die hen sloeg, maar op God."
+      },
+      {
+       "k": "text",
+       "text": "God zegt tegen de mensen in Sion, dat is Jeruzalem: wees niet bang voor Assyrië. Nog even, dan neemt Hij de last van jullie schouders."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 10,
+        "from": 24,
+        "to": 25
+       }
+      }
+     ]
+    },
+    {
+     "title": "Het leger komt dichterbij",
+     "ref": "Jesaja 10:28-34",
+     "icon": "road",
+     "place": "Nob",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jesaja schildert hoe een leger oprukt, plaats na plaats. Mensen vluchten. Het komt tot Nob, vlak bij Jeruzalem, en daar heft de vijand zijn hand op tegen de stad."
+      },
+      {
+       "k": "text",
+       "text": "Dan grijpt God in. Zoals een houthakker hoge bomen velt, zo vernedert Hij wie hoog en trots is."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Gedachtegang",
+   "title": "De weg van het leger",
+   "focus": [
+    "Michmash",
+    "Nob",
+    "Jeruzalem"
+   ],
+   "notes": {
+    "Michmash": "Hier laat het leger zijn bagage achter (10:28).",
+    "Nob": "Vlak bij Jeruzalem blijft de vijand staan (10:32).",
+    "Jeruzalem": "De stad die bedreigd wordt, maar die God niet uit het oog verliest (10:24, 32)."
+   },
+   "tasks": [
+    {
+     "q": "Waar staat de vijand vlak voordat God ingrijpt?",
+     "place": "Nob",
+     "exp": "Bij Nob heft de vijand zijn hand op tegen Jeruzalem (10:32)."
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "q": "Zet de gedachten van Jesaja 10 in de goede volgorde",
+   "items": [
+    "Jesaja klaagt over onrechtvaardige regels",
+    "God gebruikt Assyrië om te straffen",
+    "De trotse koning wordt zelf aangepakt",
+    "Een rest van het volk krijgt hoop"
+   ],
+   "exp": "Eerst het onrecht (1-4), dan Assyrië als stok (5-11), dan zijn trots (12-19) en daarna de rest die terugkeert (20-27).",
+   "passage": {
+    "chapter": 10,
+    "from": 1,
+    "to": 27
+   },
+   "id": "boek-jesaja_10_volgorde1"
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op het verschil tussen wat God met Assyrië wil en wat de koning zelf van plan is.",
+   "passages": [
+    {
+     "chapter": 10,
+     "from": 5,
+     "to": 15
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Waar of onwaar",
+   "q": "De koning van Assyrië weet dat hij door God gebruikt wordt en dankt Hem daarvoor.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij denkt dat hij alles door eigen kracht en wijsheid heeft gedaan (10:13).",
+   "passage": {
+    "chapter": 10,
+    "from": 7,
+    "to": 13
+   },
+   "id": "boek-jesaja_10_vraag2"
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Waarop steunt de rest die terugkeert?",
+   "options": [
+    "Op een nieuw en groter leger",
+    "Op de HEER, de Heilige van Israël",
+    "Op een verdrag met Assyrië"
+   ],
+   "answer": 1,
+   "exp": "Ze steunen niet meer op wie hen sloeg, maar op God (10:20).",
+   "passage": {
+    "chapter": 10,
+    "from": 20,
+    "to": 20
+   },
+   "id": "boek-jesaja_10_vraag3"
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Denkvraag",
+   "q": "Wat laat dit hoofdstuk zien over macht?",
+   "options": [
+    "Wie wint, heeft altijd gelijk",
+    "God trekt zich niets aan van wat rijken doen",
+    "Ook een machtig rijk moet zich tegenover God verantwoorden"
+   ],
+   "answer": 2,
+   "exp": "Assyrië wordt gebruikt, maar ook ter verantwoording geroepen (10:12).",
+   "passage": {
+    "chapter": 10,
+    "from": 12,
+    "to": 15
+   },
+   "id": "boek-jesaja_10_vraag4"
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "De roede van Gods toorn",
+     "Assyrië"
+    ],
+    [
+     "Buit van oneerlijke leiders",
+     "weduwen en wezen"
+    ],
+    [
+     "Wat terugkeert",
+     "een rest van het volk"
+    ]
+   ],
+   "exp": "Zie vers 5 over Assyrië, vers 2 over weduwen en wezen en vers 21 over de rest.",
+   "passage": {
+    "chapter": 10,
+    "from": 2,
+    "to": 21
+   },
+   "id": "boek-jesaja_10_koppel1"
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Paulus haalt deze woorden aan",
+   "body": "Paulus gebruikt de woorden over de rest in zijn brief aan de Romeinen. Hij schrijft daar over Israël. Hoe dat precies past in Gods plan, leggen christenen verschillend uit.",
+   "passages": [
+    {
+     "chapter": 9,
+     "from": 27,
+     "to": 28,
+     "book": "Romeinen"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "De koning geeft zichzelf alle eer voor wat hij kan. Waar ben jij goed in, en aan wie of wat heb je dat te danken?"
+  }
+ ]
+}

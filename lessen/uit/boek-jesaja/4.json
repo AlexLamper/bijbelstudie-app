@@ -1,0 +1,29 @@
+{"title":"Schoongewassen en beschermd","chapter":4,"book":"Jesaja","steps":[
+{"t":"info","stage":"Context","title":"Na de klap","body":"Hoofdstuk 3 eindigt met oorlog en rouw in Jeruzalem. Hoofdstuk 4 is kort en begint nog in die ellende. Daarna volgt een belofte voor wie overblijft.","facts":[{"icon":"people","label":"De overblijvers","value":"Mensen die de ramp overleven"},{"icon":"house","label":"Sion","value":"Een naam voor de berg en de stad Jeruzalem"},{"icon":"water","label":"Heilig","value":"Apart gezet voor God"}]},
+{"t":"mc","stage":"Context","id":"boek-jesaja_4_context","kind":"Meerkeuze","q":"Waar denk je aan bij het woord Sion in dit boek?","options":["Aan een rivier in Assyrië","Aan een naam voor Jeruzalem en zijn berg","Aan de vader van Jesaja"],"answer":1,"exp":"Sion en Jeruzalem staan in dit hoofdstuk naast elkaar (4:3).","passage":{"chapter":4,"from":3,"to":3}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jesaja 4","scenes":[
+{"title":"Zeven vrouwen, een man","ref":"Jesaja 4:1","icon":"crowd","place":"Jeruzalem","visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Door de oorlog zijn veel mannen gesneuveld. Zeven vrouwen klampen zich vast aan een man."},
+{"k":"text","text":"Ze willen zelf voor eten en kleding zorgen. Ze vragen alleen zijn naam te mogen dragen. Ongetrouwd en zonder kinderen zijn geldt dan als een schande."},
+{"k":"verse","passage":{"chapter":4,"from":1,"to":1}}]},
+{"title":"Iets nieuws groeit","ref":"Jesaja 4:2-3","icon":"grain","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Dan verandert de toon. Wat God laat opkomen, wordt mooi en eervol. Ook de opbrengst van het land is een sieraad voor wie ontkomen zijn."},
+{"k":"text","text":"Wie in Jeruzalem overblijft, wordt heilig genoemd. Hun namen staan opgeschreven om te leven."},
+{"k":"ask","q":"Voor wie is deze mooie toekomst bedoeld?","options":["Voor de vijanden die de stad innemen","Voor de leiders die de armen beroofden","Voor de mensen die overblijven"],"answer":2,"reply":"Na het oordeel is er een rest, en God heeft plannen met hen."}]},
+{"title":"Eerst schoonmaken","ref":"Jesaja 4:4","icon":"water","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Dat gaat niet vanzelf. God wast eerst het vuil van Jeruzalem af. Ook het bloed dat er vergoten is, spoelt Hij weg."},
+{"k":"text","text":"Hij doet dat door zijn Geest, die oordeelt en als vuur zuivert."},
+{"k":"ask","q":"Wat moet er eerst gebeuren met de stad?","options":["Ze moet schoongemaakt worden van haar kwaad","Ze moet grotere muren krijgen","Ze moet een leger van vreemden huren"],"answer":0,"reply":"God pakt het kwaad aan voordat Hij de stad opnieuw laat bloeien."}]},
+{"title":"Een dak van God","ref":"Jesaja 4:5-6","icon":"house","place":"Berg Sion","visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Boven de berg Sion zorgt God voor een wolk overdag en een schijnsel van vuur in de nacht."},
+{"k":"text","text":"Het is als een hut: schaduw tegen de hitte en een schuilplaats tegen storm en regen."},
+{"k":"verse","passage":{"chapter":4,"from":6,"to":6}},
+{"k":"ask","q":"Waar staat de hut aan het eind voor?","options":["Voor straf die het volk moet uitzitten","Voor bescherming die God zelf geeft","Voor een nieuwe woning van de koning"],"answer":1,"reply":"Het volk mag schuilen bij God."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-jesaja_4_volgorde","q":"Zet Jesaja 4 in de goede volgorde","items":["Zeven vrouwen grijpen een man vast","Wie overblijft, wordt heilig genoemd","God wast het vuil van de stad af","God geeft schaduw en schuilplaats"],"exp":"Eerst de nood (1), dan de overblijvers (2-3), het schoonwassen (4) en de bescherming (5-6).","passage":{"chapter":4,"from":1,"to":6}},
+{"t":"read","stage":"Lezen","wise":"Dit hoofdstuk heeft maar zes verzen. Lees het in een keer en merk op bij welk vers het van donker naar licht gaat.","passages":[{"chapter":4,"from":1,"to":6}]},
+{"t":"mc","stage":"Begrip","id":"boek-jesaja_4_denk","kind":"Denkvraag","q":"Wat zegt de volgorde van wassen en beschermen?","options":["God vergeet het kwaad en doet alsof het er niet was","God herstelt, maar neemt het kwaad wel serieus","God beschermt alleen wie zichzelf kan redden"],"answer":1,"exp":"Het vuil en het bloed worden weggenomen (4:4) en daarna komt de beschutting (4:5-6).","passage":{"chapter":4,"from":4,"to":6}},
+{"t":"mc","stage":"Begrip","id":"boek-jesaja_4_waar","kind":"Waar of onwaar","q":"Volgens dit hoofdstuk blijft er niemand in Jeruzalem over.","options":["Waar","Onwaar"],"answer":1,"exp":"Er zijn mensen die ontkomen en in Sion overblijven (4:2-3).","passage":{"chapter":4,"from":2,"to":3}},
+{"t":"mc","stage":"Begrip","id":"boek-jesaja_4_vrouwen","kind":"Meerkeuze","q":"Wat willen de zeven vrouwen van de man?","options":["Dat hij hun eten en kleding betaalt","Dat hij met hen de stad verlaat","Dat zij zijn naam mogen dragen"],"answer":2,"exp":"Voor eten en kleding zorgen ze zelf. Ze willen van hun schande af (4:1).","passage":{"chapter":4,"from":1,"to":1}},
+{"t":"match","stage":"Begrip","id":"boek-jesaja_4_koppel","pairs":[["Overdag","een wolk boven Sion"],["In de nacht","een schijnsel van vuur"],["Bij hitte","schaduw onder een hut"]],"exp":"God zorgt voor een wolk, vuur en een hut met schaduw (4:5-6).","passage":{"chapter":4,"from":5,"to":6}},
+{"t":"info","stage":"Verdieping","title":"Wolk en vuur","body":"Een wolk overdag en vuur in de nacht doen denken aan de woestijnreis. Toen ging God zo met het volk mee na de uittocht uit Egypte. Jesaja zegt: zo dichtbij zal God weer zijn.","passages":[{"book":"Exodus","chapter":13,"from":21,"to":22}]},
+{"t":"reflect","stage":"Verdieping","q":"Jesaja gebruikt het beeld van een schuilplaats. Wat is voor jou een plek of een persoon waar je tot rust komt, en waarom?"}]}

@@ -1,0 +1,277 @@
+{
+ "title": "Een twijg uit een oude stronk",
+ "chapter": 11,
+ "book": "Jesaja",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Hoop na de omgehakte bomen",
+   "body": "Het vorige hoofdstuk eindigt met bomen die worden geveld. Nu kijkt Jesaja naar een stronk waaruit nieuw leven komt.",
+   "facts": [
+    {
+     "icon": "family",
+     "label": "Isaï",
+     "value": "De vader van koning David"
+    },
+    {
+     "icon": "crown",
+     "label": "Huis van David",
+     "value": "De familie van de koningen van Juda"
+    },
+    {
+     "icon": "search",
+     "label": "Stronk",
+     "value": "Wat overblijft als een boom is omgehakt"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Wie was Isaï?",
+   "options": [
+    "De vader van koning David",
+    "Een koning van Assyrië",
+    "De zoon van Jesaja"
+   ],
+   "answer": 0,
+   "exp": "Isaï is de vader van David. Uit zijn familie komen de koningen van Juda.",
+   "passage": {
+    "chapter": 11,
+    "from": 1,
+    "to": 1
+   },
+   "id": "boek-jesaja_11_vraag1"
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jesaja 11",
+   "scenes": [
+    {
+     "title": "Nieuw leven",
+     "ref": "Jesaja 11:1-2",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Uit de stronk van Isaï komt een jonge twijg. De koningsfamilie lijkt op een omgehakte boom, maar het verhaal is niet afgelopen."
+      },
+      {
+       "k": "text",
+       "text": "Op deze nieuwe Koning rust de Geest van de HEER. Die geeft Hem wijsheid en inzicht, raad en kracht, kennis en eerbied voor God."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 11,
+        "from": 2,
+        "to": 2
+       }
+      }
+     ]
+    },
+    {
+     "title": "Een eerlijke rechter",
+     "ref": "Jesaja 11:3-5",
+     "icon": "scroll",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Deze Koning oordeelt niet op het eerste gezicht. Wat Hij toevallig ziet of hoort, is voor Hem niet genoeg."
+      },
+      {
+       "k": "text",
+       "text": "Hij komt op voor arme en zachtmoedige mensen. Wie kwaad doet, wordt door zijn woord geveld. Gerechtigheid en trouw horen bij Hem als een gordel om zijn middel."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe oordeelt deze Koning?",
+       "options": [
+        "Hij kiest voor wie het meeste geld heeft",
+        "Hij kijkt verder dan de buitenkant en is eerlijk",
+        "Hij laat iedereen zelf beslissen"
+       ],
+       "answer": 1,
+       "reply": "Hij gaat niet af op uiterlijk of geruchten en beschermt juist de zwakken."
+      }
+     ]
+    },
+    {
+     "title": "Vrede tussen dieren",
+     "ref": "Jesaja 11:6-9",
+     "icon": "dove",
+     "place": "Berg Sion",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu volgt een bijzonder beeld. De wolf woont bij het lam, de leeuw eet stro en een klein kind kan de dieren leiden. Niemand doet nog kwaad."
+      },
+      {
+       "k": "text",
+       "text": "De reden is dat de aarde vol is van de kennis van de HEER, zoals water de zee bedekt. Sommigen lezen de dieren letterlijk, anderen als een beeld van vrede."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom is er dan geen kwaad meer?",
+       "options": [
+        "De wilde dieren zijn opgesloten",
+        "Er zijn geen mensen meer",
+        "De aarde is vol van de kennis van God"
+       ],
+       "answer": 2,
+       "reply": "Jesaja noemt zelf de reden: overal kent men de HEER."
+      }
+     ]
+    },
+    {
+     "title": "Een vlag voor de volken",
+     "ref": "Jesaja 11:10-16",
+     "icon": "people",
+     "place": "Assyrië",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De Wortel van Isaï staat als een banier, een soort vlag, waar de volken op afkomen. Niet alleen Israël zoekt Hem."
+      },
+      {
+       "k": "text",
+       "text": "God haalt de verstrooiden van zijn volk terug uit allerlei landen. Ook de jaloersheid tussen Efraïm in het noorden en Juda in het zuiden houdt op."
+      },
+      {
+       "k": "text",
+       "text": "Er komt een weg voor wie overgebleven is, zoals God eerder een weg gaf toen Israël uit Egypte trok."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk bij elk vers wat deze Koning anders doet dan gewone machthebbers.",
+   "passages": [
+    {
+     "chapter": 11,
+     "from": 1,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wat gebeurt er met de oude ruzie tussen Efraïm en Juda?",
+   "options": [
+    "Juda verslaat Efraïm",
+    "De jaloersheid en vijandschap houden op",
+    "Ze verhuizen naar twee verre landen"
+   ],
+   "answer": 1,
+   "exp": "Efraïm zal niet meer jaloers zijn en Juda zal Efraïm niet meer in het nauw brengen (11:13).",
+   "passage": {
+    "chapter": 11,
+    "from": 13,
+    "to": 13
+   },
+   "id": "boek-jesaja_11_vraag2"
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Met welke gebeurtenis uit het verleden vergelijkt Jesaja de weg terug?",
+   "options": [
+    "De uittocht uit Egypte",
+    "De bouw van de tempel",
+    "De zondvloed"
+   ],
+   "answer": 0,
+   "exp": "Zoals Israël uit Egypte trok, komt er weer een weg (11:16).",
+   "passage": {
+    "chapter": 11,
+    "from": 16,
+    "to": 16
+   },
+   "id": "boek-jesaja_11_vraag3"
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Denkvraag",
+   "q": "Waarom past het beeld van een twijg goed bij dit hoofdstuk?",
+   "options": [
+    "Het laat zien dat bomen belangrijker zijn dan koningen",
+    "Het laat zien dat Assyrië blijft heersen",
+    "Iets wat voorbij lijkt, blijkt toch nieuw leven te hebben"
+   ],
+   "answer": 2,
+   "exp": "Uit een afgehakte stronk komt een scheut: er is weer toekomst (11:1).",
+   "passage": {
+    "chapter": 11,
+    "from": 1,
+    "to": 1
+   },
+   "id": "boek-jesaja_11_vraag4"
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "De wolf",
+     "woont bij het lam"
+    ],
+    [
+     "De leeuw",
+     "eet stro zoals een rund"
+    ],
+    [
+     "Een klein kind",
+     "leidt de dieren"
+    ]
+   ],
+   "exp": "Zie vers 6 en 7.",
+   "passage": {
+    "chapter": 11,
+    "from": 6,
+    "to": 7
+   },
+   "id": "boek-jesaja_11_koppel1"
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "De volken hopen op Hem",
+   "body": "Paulus haalt vers 10 aan in de brief aan de Romeinen. Hij past het toe op Jezus, op wie ook mensen uit andere volken hopen.",
+   "passages": [
+    {
+     "chapter": 15,
+     "from": 12,
+     "to": 12,
+     "book": "Romeinen"
+    }
+   ]
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Niet afgaan op de buitenkant",
+   "body": "Mensen oordelen vaak snel: op kleding, een gerucht of een eerste indruk. Jesaja beschrijft een Koning die verder kijkt. Daarom kunnen juist mensen zonder invloed op Hem rekenen."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Welk stukje van het vrederijk dat Jesaja tekent, zou jij het liefst al zien in jouw omgeving?"
+  }
+ ]
+}

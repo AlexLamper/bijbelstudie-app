@@ -1,0 +1,303 @@
+{
+ "title": "Twee zijn beter dan een",
+ "chapter": 4,
+ "book": "Prediker",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Kijken naar de samenleving",
+   "body": "In dit hoofdstuk kijkt de Prediker naar hoe mensen met elkaar omgaan. Hij ziet macht, jaloezie, eenzaamheid en ook de kracht van samen zijn.",
+   "facts": [
+    {
+     "icon": "crowd",
+     "label": "Onderwerp",
+     "value": "Leven met en naast andere mensen"
+    },
+    {
+     "icon": "book",
+     "label": "Vorm",
+     "value": "Waarnemingen, afgewisseld met korte spreuken"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-prediker_4_context",
+   "kind": "Meerkeuze",
+   "q": "Waar let de Prediker in dit hoofdstuk vooral op?",
+   "options": [
+    "Op de bouw van huizen en tuinen",
+    "Op hoe mensen met elkaar omgaan",
+    "Op de loop van de zon en de wind"
+   ],
+   "answer": 1,
+   "exp": "Het gaat over verdrukking, jaloezie, alleen zijn en samen zijn.",
+   "passage": {
+    "chapter": 4,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Prediker 4",
+   "scenes": [
+    {
+     "title": "Tranen zonder trooster",
+     "ref": "Prediker 4:1-3",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De Prediker ziet mensen die onderdrukt worden. Ze huilen en niemand troost hen. De macht ligt bij wie hen kwaad doen."
+      },
+      {
+       "k": "text",
+       "text": "Dat grijpt hem zo aan dat de doden, of wie nooit geboren is, beter af lijken. Het is een uitroep van verdriet. Het boek blijft daar niet bij staan."
+      },
+      {
+       "k": "ask",
+       "q": "Wat ontbreekt er bij de onderdrukte mensen?",
+       "options": [
+        "Iemand die hen troost",
+        "Werk voor hun handen",
+        "Kennis van de wet"
+       ],
+       "answer": 0,
+       "reply": "De Prediker kijkt niet weg. Hij noemt hun tranen en hun eenzaamheid."
+      }
+     ]
+    },
+    {
+     "title": "Jaloezie, luiheid en rust",
+     "ref": "Prediker 4:4-6",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Veel goed werk wekt jaloezie tussen mensen. Maar niets doen is ook geen oplossing: de dwaas vouwt zijn handen en teert zichzelf op."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 4,
+        "from": 6,
+        "to": 6
+       }
+      },
+      {
+       "k": "text",
+       "text": "Er is dus een weg tussen luiheid en jachten: een beetje hebben met rust erbij."
+      },
+      {
+       "k": "ask",
+       "q": "Wat raadt de Prediker hier aan?",
+       "options": [
+        "Zoveel mogelijk werken om anderen voor te blijven",
+        "Liever minder hebben, met rust erbij",
+        "Stoppen met werken om jaloezie te vermijden"
+       ],
+       "answer": 1,
+       "reply": "Volle vuisten vol zorg zijn minder waard dan een hand vol rust."
+      }
+     ]
+    },
+    {
+     "title": "De eenzame werker",
+     "ref": "Prediker 4:7-12",
+     "icon": "family",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Iemand is helemaal alleen, zonder kind of broer. Toch werkt hij eindeloos door en heeft nooit genoeg. Voor wie doet hij het eigenlijk?"
+      },
+      {
+       "k": "text",
+       "text": "Met zijn tweeën is het beter. Wie valt, wordt overeind geholpen. Samen heb je het warm en sta je sterk."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 4,
+        "from": 12,
+        "to": 12
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waarom is samen volgens de Prediker beter dan alleen?",
+       "options": [
+        "Samen kun je elkaar helpen en beschermen",
+        "Samen word je sneller rijk dan de buren",
+        "Samen hoef je nooit meer te werken"
+       ],
+       "answer": 0,
+       "reply": "Bij vallen, kou en aanval maakt een ander het verschil."
+      }
+     ]
+    },
+    {
+     "title": "Een koning en zijn opvolger",
+     "ref": "Prediker 4:13-16",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een arme, wijze jongen is beter dan een oude, dwaze koning die niet meer naar raad luistert."
+      },
+      {
+       "k": "text",
+       "text": "Zo'n jongere kan zelfs uit de gevangenis op de troon komen. Veel mensen volgen hem. Maar later zijn er ook weer mensen die niet blij met hem zijn. Roem is vluchtig."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-prediker_4_volgorde",
+   "q": "Zet de onderwerpen in de volgorde van het hoofdstuk",
+   "items": [
+    "Verdrukte mensen zonder trooster",
+    "Jaloezie en rust",
+    "Alleen of met zijn tweeën",
+    "De oude koning en de jongere"
+   ],
+   "exp": "Verzen 1-3, dan 4-6, dan 7-12 en daarna 13-16.",
+   "passage": {
+    "chapter": 4,
+    "from": 1,
+    "to": 16
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let in vers 9 tot 12 op de voorbeelden: vallen, kou en aanval. Wie in jouw omgeving heeft nu zo iemand nodig?",
+   "passages": [
+    {
+     "chapter": 4,
+     "from": 4,
+     "to": 12
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-prediker_4_koning",
+   "kind": "Meerkeuze",
+   "q": "Wat is er mis met de oude koning in dit hoofdstuk?",
+   "options": [
+    "Hij is te arm om te regeren",
+    "Hij wil niet meer naar raad luisteren",
+    "Hij zit nog in de gevangenis"
+   ],
+   "answer": 1,
+   "exp": "Hij is dwaas omdat hij geen waarschuwing meer aanneemt (4:13).",
+   "passage": {
+    "chapter": 4,
+    "from": 13,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-prediker_4_alleen",
+   "kind": "Wie is het?",
+   "q": "Hij heeft geen kind of broer, werkt zonder eind en heeft nooit genoeg. Wie is dit?",
+   "options": [
+    "De eenzame werker",
+    "De arme wijze jongen",
+    "De onderdrukte zonder trooster"
+   ],
+   "answer": 0,
+   "exp": "In vers 8 beschrijft de Prediker iemand die alleen is en toch blijft zwoegen.",
+   "passage": {
+    "chapter": 4,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-prediker_4_rust",
+   "kind": "Denkvraag",
+   "q": "Iemand werkt dag en nacht om meer te hebben dan zijn buurman. Wat past daarbij?",
+   "options": [
+    "Nijd levert op den duur vaste rust op",
+    "Niets doen is dan de beste oplossing",
+    "Minder met rust is meer waard dan veel met zorgen"
+   ],
+   "answer": 2,
+   "exp": "De Prediker noemt jaloezie vluchtig en kiest voor een hand vol rust (4:4-6).",
+   "passage": {
+    "chapter": 4,
+    "from": 4,
+    "to": 6
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-prediker_4_koppel",
+   "pairs": [
+    [
+     "Als iemand valt",
+     "helpt de ander hem overeind"
+    ],
+    [
+     "Als het koud is",
+     "geven twee elkaar warmte"
+    ],
+    [
+     "Als er een aanval komt",
+     "houden twee samen stand"
+    ]
+   ],
+   "exp": "Drie voorbeelden van wat een metgezel betekent.",
+   "passage": {
+    "chapter": 4,
+    "from": 10,
+    "to": 12
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Het drievoudige koord",
+   "body": "Eerst gaat het over twee mensen, dan ineens over een koord van drie strengen. Zo'n koord breekt niet snel. De tekst bedoelt: samen sta je veel sterker.",
+   "facts": [
+    {
+     "icon": "hand",
+     "label": "Bekend gebruik",
+     "value": "De zin klinkt vaak bij bruiloften"
+    },
+    {
+     "icon": "search",
+     "label": "In de tekst zelf",
+     "value": "Het gaat om steun van metgezellen in het algemeen"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wie helpt jou overeind als je valt? En voor wie ben jij zo iemand?"
+  }
+ ]
+}

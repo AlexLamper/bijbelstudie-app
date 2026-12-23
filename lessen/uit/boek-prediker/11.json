@@ -1,0 +1,301 @@
+{
+ "title": "Zaai, ook als je niet alles weet",
+ "chapter": 11,
+ "book": "Prediker",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Naar het slot",
+   "body": "De Prediker heeft vaak gezegd dat een mens niet weet wat komt. Wat doe je dan? Niet stil blijven zitten, zegt hij nu, maar durven en genieten, met God voor ogen.",
+   "facts": [
+    {
+     "icon": "grain",
+     "label": "Beeld",
+     "value": "De boer die zaait zonder het weer te beheersen"
+    },
+    {
+     "icon": "star",
+     "label": "Voor wie",
+     "value": "Aan het eind spreekt hij vooral jonge mensen aan"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Het laatste deel",
+   "body": "Na alle vragen komt nu de slotsom.",
+   "current": 3,
+   "parts": [
+    {
+     "icon": "search",
+     "title": "Het grote experiment",
+     "range": "1-2",
+     "desc": "Wat maakt gelukkig?"
+    },
+    {
+     "icon": "calendar",
+     "title": "Tijd en onrecht",
+     "range": "3-6",
+     "desc": "Kijken naar het leven."
+    },
+    {
+     "icon": "question",
+     "title": "Wijsheid onder de zon",
+     "range": "7-10",
+     "desc": "Kracht en grens van wijsheid."
+    },
+    {
+     "icon": "crown",
+     "title": "Slotsom",
+     "range": "11-12",
+     "desc": "Durven leven en God vrezen."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-prediker_11_context",
+   "kind": "Meerkeuze",
+   "q": "Welke vraag hoort bij het begin van dit slotdeel?",
+   "options": [
+    "Hoe leef je als je niet weet wat komt?",
+    "Hoe word je zo snel mogelijk koning?",
+    "Hoe voorspel je het weer precies?"
+   ],
+   "answer": 0,
+   "exp": "De onzekerheid is geen reden om niets te doen.",
+   "passage": {
+    "chapter": 11,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Prediker 11",
+   "scenes": [
+    {
+     "title": "Deel uit",
+     "ref": "Prediker 11:1-2",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Werp je brood uit op het water, zegt de Prediker: na lange tijd vind je het terug. Geef ook een deel aan velen."
+      },
+      {
+       "k": "text",
+       "text": "Sommigen denken hier aan vrijgevigheid, anderen aan handel over zee. In beide gevallen: durf iets uit handen te geven, want je weet niet welk kwaad komt."
+      }
+     ]
+    },
+    {
+     "title": "Wachten op het perfecte weer",
+     "ref": "Prediker 11:3-6",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Volle wolken geven regen en een gevallen boom blijft liggen. Sommige dingen heb je niet in de hand."
+      },
+      {
+       "k": "text",
+       "text": "Wie alleen op de wind let, zaait nooit. Wie naar de wolken blijft kijken, oogst niet."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is het probleem van iemand die steeds op wind en wolken let?",
+       "options": [
+        "Hij komt nooit aan zaaien en oogsten toe",
+        "Hij zaait veel te vroeg in het jaar",
+        "Hij verkoopt zijn oogst te goedkoop"
+       ],
+       "answer": 0,
+       "reply": "Wie wacht tot alles zeker is, begint nooit."
+      },
+      {
+       "k": "text",
+       "text": "Je begrijpt de weg van de wind niet, en ook niet hoe een kind groeit in de buik. Zo ken je Gods werk niet. Zaai daarom 's morgens en 's avonds."
+      }
+     ]
+    },
+    {
+     "title": "Het licht is zoet",
+     "ref": "Prediker 11:7-8",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het is goed om de zon te zien. Wie veel jaren krijgt, mag van al die jaren genieten."
+      },
+      {
+       "k": "text",
+       "text": "Maar hij moet ook denken aan de donkere dagen die komen. Alles wat komt, is vluchtig."
+      },
+      {
+       "k": "ask",
+       "q": "Welke twee dingen houdt de Prediker hier samen?",
+       "options": [
+        "Genieten van het licht en denken aan donkere dagen",
+        "Rijk worden en niets meer doen",
+        "Zwijgen en alle vreugde vermijden"
+       ],
+       "answer": 0,
+       "reply": "Vreugde en ernst horen bij hem bij elkaar."
+      }
+     ]
+    },
+    {
+     "title": "Voor wie jong is",
+     "ref": "Prediker 11:9-10",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wees blij in je jeugd en ga de wegen die je hart en ogen je wijzen. Weet wel dat God je over alles zal oordelen."
+      },
+      {
+       "k": "text",
+       "text": "Laat ergernis uit je hart gaan en houd het kwade ver van je. De jeugd duurt maar kort."
+      },
+      {
+       "k": "ask",
+       "q": "Welke grens geeft de Prediker aan bij de vreugde van de jeugd?",
+       "options": [
+        "Jongeren mogen nog niet echt blij zijn",
+        "God zal over alles oordelen",
+        "Vreugde is pas goed op oudere leeftijd"
+       ],
+       "answer": 1,
+       "reply": "De vrijheid is echt, maar niet zonder verantwoordelijkheid."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek de zinnen met 'je weet niet'. Kijk wat de Prediker er telkens tegenover zet.",
+   "passages": [
+    {
+     "chapter": 11,
+     "from": 1,
+     "to": 6
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-prediker_11_zaai",
+   "kind": "Meerkeuze",
+   "q": "Waarom zaai je volgens de Prediker zowel 's morgens als 's avonds?",
+   "options": [
+    "'s Middags groeit er nooit iets",
+    "De wet schrijft twee vaste tijden voor",
+    "Je weet niet welk zaaien zal slagen"
+   ],
+   "answer": 2,
+   "exp": "Misschien lukt het een, misschien het ander, misschien allebei (11:6).",
+   "passage": {
+    "chapter": 11,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-prediker_11_oordeel",
+   "kind": "Waar of onwaar",
+   "q": "De Prediker zegt jonge mensen dat God niet let op wat zij doen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij zegt juist dat God hen voor het gericht zal laten komen (11:9).",
+   "passage": {
+    "chapter": 11,
+    "from": 9,
+    "to": 9
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-prediker_11_jeugd",
+   "kind": "Denkvraag",
+   "q": "Hoe zou de Prediker een jong mens raad geven?",
+   "options": [
+    "Stel alle vreugde uit tot later",
+    "Doe wat je wilt, niemand vraagt ernaar",
+    "Wees blij en leef met het besef dat God meekijkt en oordeelt"
+   ],
+   "answer": 2,
+   "exp": "Vreugde en verantwoordelijkheid staan naast elkaar (11:9).",
+   "passage": {
+    "chapter": 11,
+    "from": 9,
+    "to": 10
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-prediker_11_koppel",
+   "pairs": [
+    [
+     "Brood op het water",
+     "later terugvinden"
+    ],
+    [
+     "Volle wolken",
+     "geven regen"
+    ],
+    [
+     "Het licht",
+     "is goed voor de ogen"
+    ]
+   ],
+   "exp": "Beelden uit de natuur die bij de raad van de Prediker horen.",
+   "passage": {
+    "chapter": 11,
+    "from": 1,
+    "to": 7
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "De weg van de wind",
+   "body": "Ook Jezus gebruikt de wind als beeld voor iets dat je niet kunt beheersen of volgen. Bij Hem gaat het over geboren worden uit de Geest.",
+   "passages": [
+    {
+     "book": "Johannes",
+     "chapter": 3,
+     "from": 8,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wat stel je uit omdat je wacht op het perfecte moment?"
+  }
+ ]
+}

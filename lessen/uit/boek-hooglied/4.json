@@ -1,0 +1,30 @@
+{"title":"Een gesloten tuin","chapter":4,"book":"Hooglied","steps":[
+{"t":"info","stage":"Context","title":"Een lofzang op de bruid","body":"Na de bruiloftsstoet van hoofdstuk 3 is hier vooral de man aan het woord. Hij noemt haar bruid en prijst haar met beelden uit het land. Die klinken voor ons vreemd, maar zijn bedoeld als grote complimenten.","facts":[
+ {"icon":"people","label":"Bruid","value":"Een vrouw die trouwt of net getrouwd is"},
+ {"icon":"mountain","label":"Gilead en Libanon","value":"Bergstreken, bekend om weiden, bomen en geuren"},
+ {"icon":"house","label":"Besloten hof","value":"Een tuin met een muur eromheen, niet voor iedereen open"}]},
+{"t":"mc","stage":"Context","id":"boek-hooglied_4_context","kind":"Meerkeuze","q":"Wat is een besloten hof?","options":["Een veld waar iedereen mag plukken","Een afgesloten tuin, niet voor iedereen open","Een plein waar de koning recht spreekt"],"answer":1,"exp":"Een besloten hof is een tuin die afgeschermd is. Hij gebruikt dat als beeld voor zijn bruid.","passage":{"chapter":4,"from":12,"to":12}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Hooglied 4","scenes":[
+ {"title":"Jij bent mooi","ref":"Hooglied 4:1-7","icon":"star","place":null,"visual":"none","beats":[
+  {"k":"text","text":"De man begint te zeggen hoe mooi zij is. Haar ogen lijken op duiven, haar haar golft als een kudde geiten op de helling van Gilead, haar lippen zijn als een rode draad."},
+  {"k":"text","text":"Haar hals vergelijkt hij met de toren van David: sterk en waardig. Hij sluit af met de woorden dat alles aan haar mooi is en dat zij geen gebrek heeft."},
+  {"k":"ask","q":"Hoe kijkt de man naar zijn bruid?","options":["Hij ziet vooral wat zij nog moet leren","Hij vergelijkt haar met anderen die mooier zijn","Hij bewondert haar en ziet geen gebrek"],"answer":2,"reply":"Liefde kijkt hier met bewondering. Hij zoekt niet naar fouten."}]},
+ {"title":"Kom met mij mee","ref":"Hooglied 4:8-11","icon":"mountain","place":"Libanon","visual":"map","mapPlaces":["Libanon","Berg Hermon"],"beats":[
+  {"k":"text","text":"Hij vraagt haar met hem mee te komen, weg van de hoge toppen van de Libanon en de Hermon, waar leeuwen en luipaarden wonen."},
+  {"k":"text","text":"Met een enkele blik heeft zij zijn hart veroverd. Haar liefde vindt hij beter dan wijn. Hij noemt haar ook zijn zuster: in liefdesliederen uit die tijd is dat een woord van tederheid."},
+  {"k":"verse","passage":{"chapter":4,"from":9,"to":10}}]},
+ {"title":"Tuin en bron","ref":"Hooglied 4:12-15","icon":"dove","place":null,"visual":"none","beats":[
+  {"k":"text","text":"Nu noemt hij haar een gesloten tuin en een verzegelde bron. In die tuin groeien vruchten en kostbare kruiden, met water dat leven geeft."},
+  {"k":"text","text":"Het beeld zegt: zij is kostbaar, en haar liefde ligt niet voor iedereen open. Ze is bewaard voor wie haar trouw is."},
+  {"k":"ask","q":"Wat drukt het beeld van de gesloten tuin uit?","options":["Zij is kostbaar en niet voor iedereen","Zij is eenzaam en wil niemand zien","Zij moet in de tuin van de koning werken"],"answer":0,"reply":"Een muur en een zegel beschermen iets waardevols. Zo spreekt hij met eerbied over haar."}]},
+ {"title":"Zij antwoordt","ref":"Hooglied 4:16","icon":"heart","place":null,"visual":"none","beats":[
+  {"k":"text","text":"Dan klinkt een oproep aan de noordenwind en de zuidenwind: waai door mijn tuin, zodat de geuren zich verspreiden."},
+  {"k":"text","text":"De vrouw nodigt haar geliefde uit in zijn tuin te komen en van de vruchten te genieten. De tuin die gesloten was, gaat nu uit vrije wil open voor hem."}]}]},
+{"t":"map","stage":"Gedachtegang","title":"Bergen in het lied","focus":["Gilead","Libanon","Berg Hermon"],"notes":{"Gilead":"Streek ten oosten van de Jordaan. Haar haar doet hem denken aan de kudden daar (4:1).","Libanon":"Gebergte in het noorden. Van daar roept hij haar (4:8).","Berg Hermon":"Hoge berg in het noorden, ook genoemd in zijn uitnodiging (4:8)."},"tasks":[{"q":"Waar weiden de geiten waaraan haar haar hem doet denken?","place":"Gilead","exp":"Hij noemt de berg Gilead (4:1)."}]},
+{"t":"read","stage":"Lezen","wise":"Let op de wisseling in het laatste vers. Eerst spreekt de man over een tuin die dicht is; wie zet hem open?","passages":[{"chapter":4,"from":7,"to":16}]},
+{"t":"mc","stage":"Begrip","id":"boek-hooglied_4_beelden","kind":"Denkvraag","q":"Waarom gebruikt de man zoveel beelden uit de natuur?","options":["Om te zeggen hoeveel schoonheid en waarde hij in haar ziet","Om te laten zien hoeveel vee en land hij zelf bezit","Om haar te leren welke dieren in het land leven"],"answer":0,"exp":"De beelden zijn complimenten: het mooiste uit zijn omgeving is nog net genoeg (4:1-7).","passage":{"chapter":4,"from":1,"to":7}},
+{"t":"mc","stage":"Begrip","id":"boek-hooglied_4_hart","kind":"Meerkeuze","q":"Wat heeft volgens de man zijn hart veroverd?","options":["Een lied dat zij voor hem zong","Een geschenk uit haar tuin","Een blik van haar ogen"],"answer":2,"exp":"Een enkele blik was genoeg (4:9).","passage":{"chapter":4,"from":9,"to":9}},
+{"t":"mc","stage":"Begrip","id":"boek-hooglied_4_open","kind":"Waar of onwaar","q":"Aan het einde wordt de geliefde uitgenodigd om in de tuin te komen.","options":["Waar","Onwaar"],"answer":0,"exp":"Haar verlangen is dat hij in zijn tuin komt (4:16).","passage":{"chapter":4,"from":16,"to":16}},
+{"t":"match","stage":"Begrip","id":"boek-hooglied_4_koppel","pairs":[["De ogen","duiven"],["De hals","de toren van David"],["De bruid zelf","een besloten tuin"]],"exp":"Elk beeld zegt iets moois: zacht (vers 1), waardig (4) en kostbaar (12).","passage":{"chapter":4,"from":1,"to":12}},
+{"t":"info","stage":"Verdieping","title":"Liefde en eerbied","body":"Hooglied is niet verlegen over de schoonheid van het lichaam. Toch klinkt steeds eerbied: de man neemt niet, hij bewondert en nodigt uit. En de vrouw geeft zelf antwoord. Zo gaan verlangen en respect samen."},
+{"t":"reflect","stage":"Verdieping","q":"Deze man noemt wat hij mooi vindt. Wat zie jij in een ander dat je nog nooit hardop hebt gezegd?"}]}

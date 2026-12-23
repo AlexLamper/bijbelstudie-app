@@ -1,0 +1,28 @@
+{"title":"Alles hebben, niet genieten","chapter":6,"book":"Prediker","steps":[
+{"t":"info","stage":"Context","title":"De andere kant","body":"Hoofdstuk 5 eindigde met genieten als gave van God. Nu kijkt de Prediker naar het tegenovergestelde: iemand die alles heeft en er toch niet van kan genieten.","facts":[
+{"icon":"search","label":"Kernvraag","value":"Wat heb je aan veel als het je niet voedt?"},
+{"icon":"water","label":"Vluchtig","value":"Ook hier klinkt het beeld van damp: niets om vast te houden"}]},
+{"t":"mc","stage":"Context","id":"boek-prediker_6_context","kind":"Meerkeuze","q":"Waarmee eindigde het vorige hoofdstuk, waar dit hoofdstuk op aansluit?","options":["Dat genieten van je werk een gave van God is","Dat werken altijd verkeerd is","Dat een koning geen akker nodig heeft"],"answer":0,"exp":"Nu kijkt de Prediker naar iemand die die gave mist.","passage":{"chapter":5,"from":18,"to":18}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Prediker 6","scenes":[
+{"title":"Rijk maar leeg","ref":"Prediker 6:1-2","icon":"crown","place":null,"visual":"none","beats":[
+{"k":"text","text":"Een man heeft van God rijkdom, bezit en eer gekregen. Hij komt niets tekort van wat hij wenst."},
+{"k":"text","text":"Maar hij krijgt niet de mogelijkheid ervan te genieten. Een vreemde maakt het op. De Prediker noemt dat een ernstig kwaad."},
+{"k":"ask","q":"Wat is het probleem van deze man?","options":["Hij heeft te weinig om van te leven","Hij kan niet genieten van wat hij heeft","Hij heeft zijn eer verloren door diefstal"],"answer":1,"reply":"Hebben en genieten zijn twee verschillende dingen."}]},
+{"title":"Een lang leven zonder goeds","ref":"Prediker 6:3-6","icon":"calendar","place":null,"visual":"none","beats":[
+{"k":"text","text":"Stel dat iemand heel veel kinderen heeft en heel lang leeft, maar nooit vervuld raakt van het goede."},
+{"k":"text","text":"De Prediker zegt scherp dat zelfs een kind dat nooit geleefd heeft dan meer rust heeft. Zo laat hij zien: lengte en aantal maken een leven niet vanzelf goed."}]},
+{"title":"De honger blijft","ref":"Prediker 6:7-9","icon":"food","place":null,"visual":"none","beats":[
+{"k":"text","text":"Een mens werkt om te eten, en toch is zijn verlangen niet gestild. Dat geldt voor wijzen en dwazen."},
+{"k":"text","text":"Beter is genieten van wat je voor ogen hebt dan steeds verder verlangen. Dat najagen is als grijpen naar wind."},
+{"k":"ask","q":"Wat raadt de Prediker aan tegenover het eindeloze verlangen?","options":["Kijken naar wat je nu voor ogen hebt","Harder werken tot het verlangen stopt","Nooit meer iets eten of drinken"],"answer":0,"reply":"Wat er is, is meer waard dan wat je alleen maar begeert."}]},
+{"title":"Wie weet wat goed is?","ref":"Prediker 6:10-12","icon":"question","place":null,"visual":"none","beats":[
+{"k":"text","text":"Een mens is maar een mens. Hij kan niet winnen van Iemand die sterker is dan hij. Veel woorden helpen daarbij niet."},
+{"k":"text","text":"Zijn leven gaat voorbij als een schaduw. Wie weet wat goed voor hem is, en wie kan hem zeggen wat er na hem komt?"},
+{"k":"ask","q":"Waarmee vergelijkt de Prediker het korte mensenleven?","options":["Met een rots","Met een schaduw","Met een volle zee"],"answer":1,"reply":"Een schaduw schuift voorbij en is niet vast te pakken."}]}]},
+{"t":"read","stage":"Lezen","wise":"Lees de vragen in vers 11 en 12 langzaam. De Prediker geeft hier expres nog geen antwoord.","passages":[{"chapter":6,"from":7,"to":12}]},
+{"t":"mc","stage":"Begrip","id":"boek-prediker_6_vreemde","kind":"Meerkeuze","q":"Wie maakt het bezit van de rijke man op?","options":["Zijn oudste zoon","Een vreemde","De koning van het land"],"answer":1,"exp":"Niet hijzelf, maar een vreemde geniet ervan (6:2).","passage":{"chapter":6,"from":2,"to":2}},
+{"t":"match","stage":"Begrip","id":"boek-prediker_6_koppel","pairs":[["Werken","om je mond te voeden"],["Verlangen","raakt niet vervuld"],["Het leven","gaat voorbij als een schaduw"]],"exp":"Zo tekent dit hoofdstuk de grens van wat een mens kan bereiken.","passage":{"chapter":6,"from":7,"to":12}},
+{"t":"mc","stage":"Begrip","id":"boek-prediker_6_weet","kind":"Waar of onwaar","q":"Volgens dit hoofdstuk weet een mens precies wat er na hem zal gebeuren.","options":["Waar","Onwaar"],"answer":1,"exp":"Niemand kan hem dat vertellen (6:12).","passage":{"chapter":6,"from":12,"to":12}},
+{"t":"mc","stage":"Begrip","id":"boek-prediker_6_denk","kind":"Denkvraag","q":"Welke les past het best bij dit hoofdstuk?","options":["Veel bezit is de zekerste weg naar rust","Vervulling hangt niet af van hoeveel je hebt","Een lang leven is altijd een gelukkig leven"],"answer":1,"exp":"Rijkdom, veel kinderen en veel jaren blijken niet genoeg.","passage":{"chapter":6,"from":2,"to":6}},
+{"t":"info","stage":"Verdieping","title":"Een vraag die verder wijst","body":"Het hoofdstuk eindigt met twee open vragen. Het volgende deel van het boek gaat erop in: wat kan wijsheid ons wel vertellen over wat goed is?","passages":[{"book":"Prediker","chapter":6,"from":12,"to":12}]},
+{"t":"reflect","stage":"Verdieping","q":"Is er iets waar je lang naar verlangde en dat bij het krijgen toch anders voelde?"}]}

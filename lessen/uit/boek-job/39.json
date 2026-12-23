@@ -1,0 +1,298 @@
+{
+ "title": "Wie zorgt voor de wilde dieren?",
+ "chapter": 39,
+ "book": "Job",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een rondgang langs dieren",
+   "body": "God spreekt verder tegen Job. Nu gaat het over dieren: hun eten, hun jongen, hun vrijheid en kracht. Aan het eind geeft Job voor het eerst antwoord. Sommige vertalingen tellen de verzen anders.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Wie spreekt",
+     "value": "God; aan het eind ook Job"
+    },
+    {
+     "icon": "search",
+     "label": "Dieren",
+     "value": "Leeuw, raaf, wilde ezel, struisvogel, paard, arend"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-job_39_context",
+   "kind": "Meerkeuze",
+   "q": "Over wat voor dieren stelt God hier vooral vragen?",
+   "options": [
+    "Dieren die geschikt zijn voor een offer",
+    "Dieren die bij Job thuis in de stal staan",
+    "Dieren die Job niet verzorgt of beheerst"
+   ],
+   "answer": 2,
+   "exp": "God wijst op dieren die Job niet verzorgt en niet in de hand heeft.",
+   "passage": {
+    "chapter": 39,
+    "from": 8,
+    "to": 11
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Job 39",
+   "scenes": [
+    {
+     "title": "Eten en geboorte",
+     "ref": "Job 39:1-7",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wie zorgt voor eten voor de jonge leeuwen? En voor jonge raven die van honger tot God roepen?"
+      },
+      {
+       "k": "text",
+       "text": "God vraagt ook of Job weet wanneer berggeiten en herten hun jongen krijgen. Dat gebeurt buiten het zicht van mensen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat wil de vraag over de jonge raven zeggen?",
+       "options": [
+        "God hoort ook het roepen van dieren",
+        "Job moet voortaan vogels voeren",
+        "Raven hebben geen hulp nodig"
+       ],
+       "answer": 0,
+       "reply": "Zelfs hongerige vogels vallen niet buiten Gods zorg."
+      }
+     ]
+    },
+    {
+     "title": "Vrij en niet te temmen",
+     "ref": "Job 39:8-15",
+     "icon": "desert",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De wilde ezel woont in de wildernis. God heeft hem vrij gelaten. Hij lacht om de drukte van de stad en hoort geen drijver."
+      },
+      {
+       "k": "text",
+       "text": "Dan komt een sterk wild dier, in veel vertalingen een wilde os. Zal het voor Job ploegen of zijn oogst binnenhalen?"
+      }
+     ]
+    },
+    {
+     "title": "Een vreemde vogel en een dapper paard",
+     "ref": "Job 39:16-28",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De struisvogel legt haar eieren op de grond en denkt niet aan gevaar. God gaf haar weinig verstand, maar rennen kan zij."
+      },
+      {
+       "k": "text",
+       "text": "Het oorlogspaard trilt van kracht. Het is niet bang voor zwaard of speer en stormt op de strijd af."
+      },
+      {
+       "k": "ask",
+       "q": "Wat vraagt God bij het paard?",
+       "options": [
+        "Of Job sneller is dan het paard",
+        "Of Job het zijn kracht heeft gegeven",
+        "Of Job ooit in een leger heeft gediend"
+       ],
+       "answer": 1,
+       "reply": "De kracht van het paard komt niet van Job. God is de Maker ervan."
+      }
+     ]
+    },
+    {
+     "title": "Hoog in de rotsen",
+     "ref": "Job 39:29-33",
+     "icon": "mountain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Tot slot kijkt God naar roofvogels. Vliegen zij omdat Job zo slim is?"
+      },
+      {
+       "k": "text",
+       "text": "De arend maakt zijn nest hoog in de rotsen. Van ver ziet hij waar eten is."
+      }
+     ]
+    },
+    {
+     "title": "Job wordt stil",
+     "ref": "Job 39:34-38",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De HEER vraagt: wil degene die met de Almachtige twist, Hem nog iets leren? Laat hij antwoorden."
+      },
+      {
+       "k": "text",
+       "text": "Job zegt dat hij te gering is. Hij legt zijn hand op zijn mond en wil niet verder spreken."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 39,
+        "from": 37,
+        "to": 38
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-job_39_volgorde",
+   "q": "Welke volgorde volgt God in dit hoofdstuk?",
+   "items": [
+    "Leeuwen en raven",
+    "De wilde ezel",
+    "Het oorlogspaard",
+    "De arend"
+   ],
+   "exp": "Van het eten (1-3) naar de ezel (8-11), het paard (22-28) en de arend (30-33).",
+   "passage": {
+    "chapter": 39,
+    "from": 1,
+    "to": 33
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kies bij het lezen een dier dat je het meest verrast. Wat doet het dat geen mens kan regelen?",
+   "passages": [
+    {
+     "chapter": 39,
+     "from": 8,
+     "to": 11
+    },
+    {
+     "chapter": 39,
+     "from": 22,
+     "to": 28
+    },
+    {
+     "chapter": 39,
+     "from": 34,
+     "to": 38
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_39_ezel",
+   "kind": "Meerkeuze",
+   "q": "Hoe tekent God de wilde ezel?",
+   "options": [
+    "Als een dier dat vrij leeft, ver van de drukte",
+    "Als een dier dat in de stad om eten bedelt",
+    "Als een trouwe helper bij het ploegen"
+   ],
+   "answer": 0,
+   "exp": "De wildernis is zijn huis en hij hoort geen drijver (39:8-11).",
+   "passage": {
+    "chapter": 39,
+    "from": 8,
+    "to": 11
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-job_39_koppel",
+   "pairs": [
+    [
+     "De struisvogel",
+     "laat haar eieren op de grond liggen"
+    ],
+    [
+     "Het paard",
+     "schrikt niet voor het zwaard"
+    ],
+    [
+     "De arend",
+     "woont hoog op de rotsen"
+    ]
+   ],
+   "exp": "Elk dier heeft zijn eigen aard, die God kent (39:17, 25 en 31).",
+   "passage": {
+    "chapter": 39,
+    "from": 17,
+    "to": 31
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_39_tf",
+   "kind": "Waar of onwaar",
+   "q": "Het oorlogspaard vlucht zodra het een zwaard ziet.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Het paard lacht om angst en keert niet om voor het zwaard (39:25).",
+   "passage": {
+    "chapter": 39,
+    "from": 24,
+    "to": 25
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_39_stil",
+   "kind": "Denkvraag",
+   "q": "Waarom legt Job zijn hand op zijn mond?",
+   "options": [
+    "Hij is boos en weigert naar God te luisteren",
+    "Hij beseft hoe klein hij is tegenover God",
+    "Hij wacht tot de vrienden voor hem spreken"
+   ],
+   "answer": 1,
+   "exp": "Job zegt dat hij te gering is om te antwoorden (39:37).",
+   "passage": {
+    "chapter": 39,
+    "from": 37,
+    "to": 37
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een wereld die niet om ons draait",
+   "body": "Veel dieren in dit hoofdstuk hebben geen nut voor mensen. Toch kent God ze en zorgt Hij voor ze. Zo krijgt Job een wijdere blik dan alleen zijn eigen verdriet, zonder dat dat verdriet wordt weggewuifd."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Job kiest hier voor stilte. Wanneer is niets zeggen voor jou een teken van opgeven, en wanneer van ontzag?"
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "title": "Nu heb ik U gezien",
+ "chapter": 42,
+ "book": "Job",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het slot van het boek",
+   "body": "God is uitgesproken. Eerst antwoordt Job. Daarna spreekt de HEER de vrienden aan. Het boek eindigt weer als een verhaal, net als het begon.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Wie spreekt",
+     "value": "Job, en daarna de HEER tegen Elifaz"
+    },
+    {
+     "icon": "book",
+     "label": "Vorm",
+     "value": "Eerst gedicht, dan verhaal"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Het laatste deel",
+   "body": "Je bent bij de afsluiting van Job.",
+   "current": 4,
+   "parts": [
+    {
+     "icon": "house",
+     "title": "Het begin",
+     "range": "1-2",
+     "desc": "Job verliest bijna alles."
+    },
+    {
+     "icon": "people",
+     "title": "De gesprekken",
+     "range": "3-31",
+     "desc": "Job en drie vrienden."
+    },
+    {
+     "icon": "question",
+     "title": "Elihu",
+     "range": "32-37",
+     "desc": "Een vierde stem."
+    },
+    {
+     "icon": "water",
+     "title": "God spreekt",
+     "range": "38-41",
+     "desc": "Vragen uit de storm."
+    },
+    {
+     "icon": "star",
+     "title": "Het slot",
+     "range": "42",
+     "desc": "Antwoord en herstel."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-job_42_context",
+   "kind": "Meerkeuze",
+   "q": "Wat komt er na Gods toespraken?",
+   "options": [
+    "Een nieuwe ronde van de drie vrienden",
+    "Jobs antwoord en het slot van zijn verhaal",
+    "Een lange toespraak van Elihu"
+   ],
+   "answer": 1,
+   "exp": "Job antwoordt de HEER, en daarna volgt de afloop (42:1 en 7).",
+   "passage": {
+    "chapter": 42,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door Job 42",
+   "scenes": [
+    {
+     "title": "Jobs antwoord",
+     "ref": "Job 42:1-6",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Job erkent dat God alles kan. Hij heeft gesproken over dingen die hij niet begreep en die te wonderlijk voor hem waren."
+      },
+      {
+       "k": "text",
+       "text": "Eerst kende hij God van horen zeggen. Nu zegt hij dat zijn oog God ziet. Hij komt tot inkeer, in stof en as."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 42,
+        "from": 5,
+        "to": 5
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat is er voor Job veranderd?",
+       "options": [
+        "Hij weet nu precies waarom hij moest lijden",
+        "Hij kent God nu van veel dichterbij",
+        "Hij gelooft nu dat zijn vrienden gelijk hadden"
+       ],
+       "answer": 1,
+       "reply": "Een reden heeft hij niet gehoord. Wel heeft hij God ontmoet."
+      }
+     ]
+    },
+    {
+     "title": "De vrienden terechtgewezen",
+     "ref": "Job 42:7-9",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De HEER zegt tegen Elifaz dat Hij boos is op hem en zijn twee vrienden. Zij spraken niet juist over Hem, zoals Job dat wel deed."
+      },
+      {
+       "k": "text",
+       "text": "Zij moeten offers brengen, en Job zal voor hen bidden. Ze doen wat God zegt, en God verhoort Job."
+      },
+      {
+       "k": "ask",
+       "q": "Wat moet Job voor zijn vrienden doen?",
+       "options": [
+        "Hun schuld bij de mensen bekendmaken",
+        "Hen uit zijn huis wegsturen",
+        "Voor hen bidden"
+       ],
+       "answer": 2,
+       "reply": "Juist de man die zij beschuldigden, bidt nu voor hen."
+      }
+     ]
+    },
+    {
+     "title": "Herstel",
+     "ref": "Job 42:10-11",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Als Job voor zijn vrienden bidt, keert de HEER zijn lot. Hij krijgt twee keer zoveel als vroeger."
+      },
+      {
+       "k": "text",
+       "text": "Zijn broers, zussen en bekenden komen weer. Ze eten bij hem, leven met hem mee en troosten hem. Ieder brengt een geschenk."
+      }
+     ]
+    },
+    {
+     "title": "Een nieuw gezin, een lang leven",
+     "ref": "Job 42:12-17",
+     "icon": "family",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Job krijgt weer veel vee, en zeven zonen en drie dochters. De dochters worden bij naam genoemd."
+      },
+      {
+       "k": "text",
+       "text": "Ook de dochters krijgen een erfdeel, net als hun broers. Dat valt op."
+      },
+      {
+       "k": "text",
+       "text": "Job ziet zijn kleinkinderen en de kinderen daarna. Hij sterft oud, na een vol leven."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-job_42_volgorde",
+   "q": "Wat gebeurt er in Job 42, in volgorde?",
+   "items": [
+    "Job antwoordt de HEER",
+    "God wijst de vrienden terecht",
+    "Job bidt en zijn lot keert",
+    "Job sterft na een lang leven"
+   ],
+   "exp": "Antwoord (1-6), de vrienden (7-9), herstel (10-15) en het einde (16-17).",
+   "passage": {
+    "chapter": 42,
+    "from": 1,
+    "to": 17
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op hoe God Job noemt als Hij tegen de vrienden spreekt. Had jij dat na al Jobs klachten verwacht?",
+   "passages": [
+    {
+     "chapter": 42,
+     "from": 1,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-job_42_koppel",
+   "pairs": [
+    [
+     "Job",
+     "bidt voor zijn vrienden"
+    ],
+    [
+     "Elifaz",
+     "hoort dat God boos is"
+    ],
+    [
+     "De familie",
+     "komt eten en troosten"
+    ]
+   ],
+   "exp": "De drie groepen in het slot (42:7, 10 en 11).",
+   "passage": {
+    "chapter": 42,
+    "from": 7,
+    "to": 11
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_42_tf",
+   "kind": "Waar of onwaar",
+   "q": "Job krijgt na zijn gebed minder terug dan hij eerst had.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "De HEER geeft hem het dubbele van wat hij had (42:10).",
+   "passage": {
+    "chapter": 42,
+    "from": 10,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_42_gezien",
+   "kind": "Meerkeuze",
+   "q": "Wat geeft Job toe over zijn eerdere woorden?",
+   "options": [
+    "Hij sprak over dingen die hij niet begreep",
+    "Hij had beter helemaal niet tot God kunnen bidden",
+    "Hij had zijn vrienden eerder gelijk moeten geven"
+   ],
+   "answer": 0,
+   "exp": "Het ging om dingen die te wonderlijk voor hem waren (42:3).",
+   "passage": {
+    "chapter": 42,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-job_42_denk",
+   "kind": "Denkvraag",
+   "q": "Wat zegt Gods oordeel over de theorie dat lijden altijd straf is?",
+   "options": [
+    "De vrienden hadden niet goed over God gesproken",
+    "De vrienden hadden gelijk, maar spraken te hard",
+    "God laat die vraag aan de familie over"
+   ],
+   "answer": 0,
+   "exp": "God zegt dat de vrienden niet juist over Hem spraken, anders dan Job (42:7).",
+   "passage": {
+    "chapter": 42,
+    "from": 7,
+    "to": 8
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Geen rekensom",
+   "body": "Job wordt hersteld, maar het boek belooft niet dat elk lijden zo afloopt. De tien kinderen die stierven, worden niet vergeten door nieuwe kinderen. Het slot laat vooral zien dat God Job niet loslaat."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Nu je Job uit hebt: welke vraag blijft bij jou over? Je mag die gewoon open laten staan."
+  }
+ ]
+}

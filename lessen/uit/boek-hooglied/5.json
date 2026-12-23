@@ -1,0 +1,31 @@
+{"title":"Te laat bij de deur","chapter":5,"book":"Hooglied","steps":[
+{"t":"info","stage":"Context","title":"Van feest naar gemis","body":"Het eerste vers hoort bij het slot van hoofdstuk 4: de man komt in de tuin. Dan verandert de stemming. De vrouw vertelt over een nacht waarin zij hem misloopt.","facts":[
+ {"icon":"house","label":"Deur en slot","value":"Zij ligt binnen, hij staat buiten en klopt"},
+ {"icon":"water","label":"Dauw","value":"Vocht dat 's nachts neerslaat; zijn haar is er nat van"},
+ {"icon":"people","label":"Dochters van Jeruzalem","value":"Zij stellen vragen, als een koor"}]},
+{"t":"mc","stage":"Context","id":"boek-hooglied_5_context","kind":"Meerkeuze","q":"Wie stellen in dit lied vragen aan de vrouw, als een koor?","options":["De dochters van Jeruzalem","De herders van Gilead","De dienaren van de tempel"],"answer":0,"exp":"De dochters van Jeruzalem luisteren en reageren. Zo komt het gesprek verder.","passage":{"chapter":5,"from":8,"to":9}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Hooglied 5","scenes":[
+ {"title":"Een klop op de deur","ref":"Hooglied 5:1-3","icon":"house","place":null,"visual":"none","beats":[
+  {"k":"text","text":"Eerst geniet de man van de tuin en klinkt er een uitnodiging aan vrienden om mee te vieren. Dan vertelt de vrouw: ik sliep, maar mijn hart was wakker."},
+  {"k":"text","text":"Haar geliefde klopt en vraagt of ze opendoet. Maar ze heeft haar kleed al uit en haar voeten gewassen. Moet ze nu weer opstaan?"},
+  {"k":"ask","q":"Waarom doet de vrouw niet meteen open?","options":["Ze is bang dat er een dief staat","Ze lag al klaar voor de nacht en aarzelt","Ze is boos op hem om iets van vroeger"],"answer":1,"reply":"Het is de moeite van even opstaan. Die korte aarzeling heeft gevolgen."}]},
+ {"title":"Hij is weg","ref":"Hooglied 5:4-6","icon":"search","place":null,"visual":"none","beats":[
+  {"k":"text","text":"Als zij zijn hand bij de deur merkt, raakt haar hart ontroerd. Ze staat op om open te doen, met geurige mirre aan haar handen."},
+  {"k":"text","text":"Maar als de deur opengaat, is hij vertrokken. Ze zoekt en roept, en krijgt geen antwoord."},
+  {"k":"verse","passage":{"chapter":5,"from":6,"to":6}}]},
+ {"title":"Alleen door de stad","ref":"Hooglied 5:7-9","icon":"warning","place":null,"visual":"none","beats":[
+  {"k":"text","text":"Weer komt zij de wachters tegen, maar nu loopt het slecht af. Zij slaan haar, verwonden haar en nemen haar sluier af."},
+  {"k":"text","text":"Toch geeft ze niet op. Ze vraagt de dochters van Jeruzalem: als je hem vindt, zeg hem dat ik ziek ben van liefde. Zij vragen: wat is er zo bijzonder aan hem?"},
+  {"k":"ask","q":"Welke boodschap geeft de vrouw mee voor haar geliefde?","options":["Dat hij niet meer terug hoeft te komen","Dat de wachters hem zoeken","Dat ze ziek is van liefde"],"answer":2,"reply":"Ondanks pijn en teleurstelling draait alles voor haar om hem."}]},
+ {"title":"Zo is mijn geliefde","ref":"Hooglied 5:10-16","icon":"star","place":null,"visual":"none","beats":[
+  {"k":"text","text":"Nu beschrijft zij hem van hoofd tot voeten, met goud, duiven, lelies, marmer en ceders. Hij steekt boven duizenden uit."},
+  {"k":"text","text":"Ze eindigt met: alles aan hem is begeerlijk. En ze noemt hem niet alleen haar geliefde, maar ook haar vriend."},
+  {"k":"verse","passage":{"chapter":5,"from":16,"to":16}}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-hooglied_5_volgorde","q":"Zet de nacht uit Hooglied 5 in de goede volgorde","items":["Hij klopt aan","Zij aarzelt om op te staan","Zij doet open en hij is weg","De wachters doen haar kwaad"],"exp":"Eerst het kloppen (vers 2), dan de aarzeling (3), de lege deur (6) en de wachters (7).","passage":{"chapter":5,"from":2,"to":7}},
+{"t":"read","stage":"Lezen","wise":"Vergelijk haar woorden bij de deur met haar woorden in het laatste vers. Wat is er in haar veranderd?","passages":[{"chapter":5,"from":2,"to":8},{"chapter":5,"from":16,"to":16}]},
+{"t":"mc","stage":"Begrip","id":"boek-hooglied_5_uitstel","kind":"Denkvraag","q":"Wat kun je van de nacht bij de deur leren over liefde?","options":["Door uitstel kun je een kostbaar moment missen","Wie liefheeft, hoeft nooit moeite te doen","Een deur kun je beter altijd dicht houden"],"answer":0,"exp":"Ze aarzelt, en als ze opendoet is hij al weg (5:3-6).","passage":{"chapter":5,"from":3,"to":6}},
+{"t":"mc","stage":"Begrip","id":"boek-hooglied_5_vriend","kind":"Meerkeuze","q":"Hoe noemt de vrouw de man aan het slot, naast haar geliefde?","options":["Haar meester","Haar vriend","Haar redder"],"answer":1,"exp":"Liefde en vriendschap horen hier bij elkaar (5:16).","passage":{"chapter":5,"from":16,"to":16}},
+{"t":"mc","stage":"Begrip","id":"boek-hooglied_5_wachters","kind":"Waar of onwaar","q":"De wachters helpen de vrouw vriendelijk bij het zoeken.","options":["Waar","Onwaar"],"answer":1,"exp":"Ze slaan haar en nemen haar sluier af (5:7).","passage":{"chapter":5,"from":7,"to":7}},
+{"t":"match","stage":"Begrip","id":"boek-hooglied_5_koppel","pairs":[["De man bij de deur","vraagt haar om open te doen"],["De wachters","nemen haar sluier af"],["De dochters van Jeruzalem","vragen wat hem bijzonder maakt"]],"exp":"Ieder heeft een eigen rol: de geliefde (vers 2), de wachters (7) en het koor (9).","passage":{"chapter":5,"from":2,"to":9}},
+{"t":"info","stage":"Verdieping","title":"Een vraag die helpt","body":"Door de vraag van het koor gaat de vrouw vertellen wat zij in hem ziet. Juist als zij hem kwijt is, spreekt zij haar bewondering uit. Gemis kan duidelijk maken hoe veel iemand voor je betekent."},
+{"t":"reflect","stage":"Verdieping","q":"Is er iets goeds dat je steeds uitstelt voor iemand, omdat het nu even niet uitkomt?"}]}

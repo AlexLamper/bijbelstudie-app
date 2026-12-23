@@ -1,0 +1,316 @@
+{
+ "title": "Het lied van de wijngaard",
+ "chapter": 5,
+ "book": "Jesaja",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een lied met een verrassing",
+   "body": "Jesaja begint alsof hij een liefdeslied zingt over een wijngaard van een vriend. Wie luistert, merkt pas later dat het over hemzelf gaat. Een wijngaard vraagt veel werk en geduld.",
+   "facts": [
+    {
+     "icon": "grain",
+     "label": "Wijngaard",
+     "value": "Een tuin met druivenstruiken"
+    },
+    {
+     "icon": "house",
+     "label": "Toren",
+     "value": "Uitkijkpost om de oogst te bewaken"
+    },
+    {
+     "icon": "warning",
+     "label": "Wee",
+     "value": "Een klaagroep die onheil aankondigt"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jesaja_5_context",
+   "kind": "Meerkeuze",
+   "q": "Wat betekent het als een profeet 'wee' roept?",
+   "options": [
+    "Dat er een feest begint",
+    "Dat er onheil op komst is",
+    "Dat de oogst gelukt is"
+   ],
+   "answer": 1,
+   "exp": "Jesaja roept wee over mensen die kwaad doen (5:8).",
+   "passage": {
+    "chapter": 5,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jesaja 5",
+   "scenes": [
+    {
+     "title": "Alle zorg, zure oogst",
+     "ref": "Jesaja 5:1-6",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De eigenaar doet alles goed. Hij maakt de grond steenvrij, plant de beste stokken, zet een toren neer en hakt een bak uit om druiven te persen. Maar de druiven zijn slecht."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 5,
+        "from": 4,
+        "to": 4
+       }
+      },
+      {
+       "k": "text",
+       "text": "De luisteraars in Jeruzalem en Juda mogen oordelen. Dan zegt de eigenaar wat hij doet: hij haalt de omheining weg, snoeit niet meer en laat het niet meer regenen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat verwachtte de eigenaar van zijn wijngaard?",
+       "options": [
+        "Goede druiven na al zijn zorg",
+        "Schaduw om in uit te rusten",
+        "Stenen om een muur te bouwen"
+       ],
+       "answer": 0,
+       "reply": "Hij had alles gegeven wat nodig was, en mocht iets goeds verwachten."
+      }
+     ]
+    },
+    {
+     "title": "Jij bent de wijngaard",
+     "ref": "Jesaja 5:7-17",
+     "icon": "search",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu komt de uitleg. De wijngaard is Israël, de mannen van Juda zijn de planten. God verwachtte recht, maar zag bloed en hoorde hulpgeroep."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 5,
+        "from": 7,
+        "to": 7
+       }
+      },
+      {
+       "k": "text",
+       "text": "Dan volgen voorbeelden. Rijken kopen huis na huis en akker na akker, tot er voor anderen geen plek is. Anderen drinken van vroeg tot laat en letten niet op wat God doet. Daarom komt er wegvoering en honger."
+      },
+      {
+       "k": "ask",
+       "q": "Wat zijn de slechte druiven in het echte leven?",
+       "options": [
+        "Een mislukte oogst door droogte",
+        "Onrecht tegenover andere mensen",
+        "Een tempel die te klein is geworden"
+       ],
+       "answer": 1,
+       "reply": "God zocht recht en vond onderdrukking."
+      }
+     ]
+    },
+    {
+     "title": "De wereld op zijn kop",
+     "ref": "Jesaja 5:18-24",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Weer klinkt het wee. Sommigen slepen hun zonde mee en dagen God uit: laat Hem maar opschieten, dan zien we het."
+      },
+      {
+       "k": "text",
+       "text": "Anderen noemen kwaad goed en goed kwaad, of vinden zichzelf heel wijs. Rechters spreken voor geld de schuldige vrij."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 5,
+        "from": 20,
+        "to": 20
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat doen de rechters die omgekocht zijn?",
+       "options": [
+        "Ze straffen iedereen even zwaar",
+        "Ze weigeren nog recht te spreken",
+        "Ze laten schuldigen vrijuit gaan"
+       ],
+       "answer": 2,
+       "reply": "Wie gelijk heeft, krijgt het niet. Wie betaalt, wint."
+      }
+     ]
+    },
+    {
+     "title": "Een leger van ver",
+     "ref": "Jesaja 5:25-30",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God is boos op zijn volk en zijn hand blijft uitgestrekt om te slaan. Hij geeft een teken aan een volk van ver."
+      },
+      {
+       "k": "text",
+       "text": "Dat leger komt snel, wordt niet moe en brult als een leeuw. Het sleept zijn prooi mee en niemand kan redden. Het land wordt donker. Veel uitleggers denken hier aan Assyrië."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-jesaja_5_volgorde",
+   "q": "Zet Jesaja 5 in de goede volgorde",
+   "items": [
+    "Een eigenaar verzorgt zijn wijngaard",
+    "De wijngaard blijkt Gods volk te zijn",
+    "Jesaja roept wee over allerlei kwaad",
+    "Een snel leger komt van ver"
+   ],
+   "exp": "Eerst het lied (1-6), dan de uitleg (7), de weeroepen (8-23) en het leger (26-30).",
+   "passage": {
+    "chapter": 5,
+    "from": 1,
+    "to": 30
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Luister alsof je het voor het eerst hoort. Bij welk vers snap je over wie het lied gaat?",
+   "passages": [
+    {
+     "chapter": 5,
+     "from": 1,
+     "to": 7
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jesaja_5_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom begint Jesaja met een lied in plaats van meteen te beschuldigen?",
+   "options": [
+    "Hij wil niet dat iemand de uitleg begrijpt",
+    "Zo oordelen de hoorders eerst zelf, en raakt het hen",
+    "Hij verkoopt liedjes op het oogstfeest"
+   ],
+   "answer": 1,
+   "exp": "De hoorders mogen oordelen over de wijngaard (5:3) en blijken dan zelf de wijngaard te zijn (5:7).",
+   "passage": {
+    "chapter": 5,
+    "from": 3,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jesaja_5_land",
+   "kind": "Meerkeuze",
+   "q": "Wat is er mis met huis na huis en akker na akker kopen?",
+   "options": [
+    "Er blijft voor anderen geen plaats over",
+    "De huizen worden te mooi om in te wonen",
+    "De akkers liggen te ver van de tempel"
+   ],
+   "answer": 0,
+   "exp": "De rijken pakken alles, tot zij alleen nog in het land wonen (5:8).",
+   "passage": {
+    "chapter": 5,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jesaja_5_eigenaar",
+   "kind": "Meerkeuze",
+   "q": "Wat doet de eigenaar uiteindelijk met zijn wijngaard?",
+   "options": [
+    "Hij haalt de omheining weg en laat hem verwilderen",
+    "Hij plant er meteen nieuwe stokken in",
+    "Hij geeft hem aan zijn vriend cadeau"
+   ],
+   "answer": 0,
+   "exp": "De omheining gaat weg en dorens en distels groeien op (5:5-6).",
+   "passage": {
+    "chapter": 5,
+    "from": 5,
+    "to": 6
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jesaja_5_koppel",
+   "pairs": [
+    [
+     "De wijngaard",
+     "het huis van Israël"
+    ],
+    [
+     "De planten",
+     "de mannen van Juda"
+    ],
+    [
+     "De goede vrucht",
+     "recht en rechtvaardigheid"
+    ]
+   ],
+   "exp": "Vers 7 legt het beeld uit.",
+   "passage": {
+    "chapter": 5,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Jezus en de wijngaard",
+   "body": "Jezus vertelt later een verhaal dat begint als dit lied: een man plant een wijngaard, zet er een muur om en bouwt een toren. Bij Hem gaat het vooral om de pachters die de vruchten niet willen geven.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 21,
+     "from": 33,
+     "to": 41
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Jesaja waarschuwt voor kwaad goed noemen. Hoe merk je bij jezelf dat je iets verkeerds mooier maakt dan het is?"
+  }
+ ]
+}

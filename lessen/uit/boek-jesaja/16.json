@@ -1,0 +1,300 @@
+{
+ "title": "Schuilen en trots",
+ "chapter": 16,
+ "book": "Jesaja",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Moab, deel twee",
+   "body": "Dit hoofdstuk gaat verder over Moab, het buurvolk aan de overkant van de Dode Zee. Moab is in nood. Nu wordt ook duidelijk wat God dit volk verwijt.",
+   "facts": [
+    {
+     "icon": "house",
+     "label": "Sion",
+     "value": "Jeruzalem, waar de koning uit de familie van David woont"
+    },
+    {
+     "icon": "grain",
+     "label": "Wijngaarden",
+     "value": "Moab staat bekend om zijn vruchtbare velden en wijn"
+    },
+    {
+     "icon": "warning",
+     "label": "Trots",
+     "value": "Denken dat je niemand nodig hebt en boven anderen staat"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Waar staat Moab om bekend?",
+   "options": [
+    "Om zijn vruchtbare velden en wijn",
+    "Om zijn grote schepen",
+    "Om zijn goudmijnen"
+   ],
+   "answer": 0,
+   "exp": "De wijngaarden van Moab komen in dit hoofdstuk uitgebreid voor (16:8-10).",
+   "passage": {
+    "chapter": 16,
+    "from": 8,
+    "to": 10
+   },
+   "id": "boek-jesaja_16_vraag1"
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jesaja 16",
+   "scenes": [
+    {
+     "title": "Een schuilplaats gezocht",
+     "ref": "Jesaja 16:1-4",
+     "icon": "bed",
+     "place": "Zion",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Er klinkt een oproep om lammeren naar de berg Sion te sturen. De vrouwen van Moab zijn als jonge vogels die uit het nest zijn gejaagd."
+      },
+      {
+       "k": "text",
+       "text": "Er wordt gevraagd om bescherming: geef schaduw als op het heetst van de dag, verberg de vluchtelingen en verraad hen niet."
+      },
+      {
+       "k": "ask",
+       "q": "Met wat worden de vrouwen van Moab vergeleken?",
+       "options": [
+        "Met sterke leeuwen",
+        "Met opgejaagde vogels zonder nest",
+        "Met vissen in een net"
+       ],
+       "answer": 1,
+       "reply": "Ze hebben geen veilige plek meer en zwerven rond."
+      }
+     ]
+    },
+    {
+     "title": "Een betrouwbare troon",
+     "ref": "Jesaja 16:5",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Midden in de nood klinkt hoop. Er komt een troon die stevig staat door trouwe goedheid."
+      },
+      {
+       "k": "text",
+       "text": "Daarop zit iemand uit het huis van David. Hij spreekt eerlijk recht, zoekt wat rechtvaardig is en doet dat zonder uitstel."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 16,
+        "from": 5,
+        "to": 5
+       }
+      }
+     ]
+    },
+    {
+     "title": "De trots van Moab",
+     "ref": "Jesaja 16:6-7",
+     "icon": "warning",
+     "place": "Moab",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan klinkt het verwijt: we hebben gehoord van de trots van Moab. Het volk is zeer hoogmoedig en vol grote praat, maar die praat stelt niets voor."
+      },
+      {
+       "k": "text",
+       "text": "Daarom zal Moab huilen over wat het kwijtraakt."
+      },
+      {
+       "k": "ask",
+       "q": "Wat verwijt Jesaja aan Moab?",
+       "options": [
+        "Dat het te weinig wijn maakt",
+        "Dat het geen leger heeft",
+        "Dat het hoogmoedig is"
+       ],
+       "answer": 2,
+       "reply": "De trots wordt met veel woorden benoemd: Moab voelt zich groot."
+      }
+     ]
+    },
+    {
+     "title": "Geen oogstlied meer",
+     "ref": "Jesaja 16:8-11",
+     "icon": "grain",
+     "place": "Heshbon",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De velden verdorren en de beroemde wijnstokken zijn vertrapt. Bij de oogst hoort gezang, maar nu klinkt er geen gejuich meer in de wijngaarden."
+      },
+      {
+       "k": "text",
+       "text": "Weer huilt de spreker mee. Zijn binnenste trilt om Moab als de snaren van een harp."
+      }
+     ]
+    },
+    {
+     "title": "Bidden zonder resultaat",
+     "ref": "Jesaja 16:12-14",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Moab zal zich moe maken op zijn offerplaatsen en naar zijn heiligdom gaan om te bidden, maar het bereikt niets."
+      },
+      {
+       "k": "text",
+       "text": "Jesaja voegt er een nieuw woord van God aan toe: binnen drie jaar is de glorie van Moab voorbij en blijft er maar een kleine, zwakke groep over."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "q": "Zet de gedachten in de goede volgorde",
+   "items": [
+    "Vluchtelingen zoeken bescherming",
+    "Er wordt een troon van trouw beloofd",
+    "De trots van Moab wordt genoemd",
+    "Het oogstgejuich verstomt"
+   ],
+   "exp": "Eerst de vlucht (1-4), dan de troon (5), de trots (6) en het stille veld (8-10).",
+   "passage": {
+    "chapter": 16,
+    "from": 1,
+    "to": 10
+   },
+   "id": "boek-jesaja_16_volgorde1"
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zet de trouw van de troon in vers 5 naast de houding van Moab in vers 6.",
+   "passages": [
+    {
+     "chapter": 16,
+     "from": 3,
+     "to": 7
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Hoe regeert degene op de troon uit het huis van David?",
+   "options": [
+    "Hij zoekt recht en is snel om eerlijk te handelen",
+    "Hij let vooral op zijn eigen rijkdom",
+    "Hij stuurt iedere vreemdeling weg"
+   ],
+   "answer": 0,
+   "exp": "Vers 5 noemt trouw, waarheid en recht.",
+   "passage": {
+    "chapter": 16,
+    "from": 5,
+    "to": 5
+   },
+   "id": "boek-jesaja_16_vraag2"
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Wat klinkt er niet meer in de wijngaarden?",
+   "options": [
+    "Het geblaat van schapen",
+    "Het vrolijke gejuich van de oogst",
+    "Het geluid van de bazuin"
+   ],
+   "answer": 1,
+   "exp": "De blijdschap is weg en er wordt niet meer gezongen (16:10).",
+   "passage": {
+    "chapter": 16,
+    "from": 10,
+    "to": 10
+   },
+   "id": "boek-jesaja_16_vraag3"
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Waar of onwaar",
+   "q": "Moab vindt in zijn eigen heiligdom de hulp die het zoekt.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Moab gaat bidden, maar het bereikt niets (16:12).",
+   "passage": {
+    "chapter": 16,
+    "from": 12,
+    "to": 12
+   },
+   "id": "boek-jesaja_16_vraag4"
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "Lammeren",
+     "worden naar Sion gestuurd"
+    ],
+    [
+     "De troon",
+     "staat vast door trouw"
+    ],
+    [
+     "De wijnstokken",
+     "zijn vertrapt"
+    ]
+   ],
+   "exp": "Zie vers 1, 5 en 8.",
+   "passage": {
+    "chapter": 16,
+    "from": 1,
+    "to": 8
+   },
+   "id": "boek-jesaja_16_koppel1"
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Waarom trots zo zwaar weegt",
+   "body": "Trots komt bij de profeten vaak terug, ook bij Assyrië en Babel. Wie vol is van zichzelf, verwacht geen hulp van God. In dit hoofdstuk staan die trots en de vraag om een schuilplaats dicht bij elkaar.",
+   "facts": [
+    {
+     "icon": "search",
+     "label": "Vergelijk",
+     "value": "Jesaja 10, 14 en 16 laten elk een volk of koning zien die zich groot voelt"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Vind jij het moeilijk om hulp te vragen als je die nodig hebt? Wat maakt dat lastig of juist makkelijk?"
+  }
+ ]
+}

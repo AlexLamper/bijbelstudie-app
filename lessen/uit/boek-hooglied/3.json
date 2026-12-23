@@ -1,0 +1,36 @@
+{"title":"Zoeken in de nacht","chapter":3,"book":"Hooglied","steps":[
+{"t":"info","stage":"Context","title":"Gemis en feest","body":"Hier begint een nieuw deel. Eerst zoekt de vrouw haar geliefde in de nacht. Daarna komt er een plechtige stoet aan, die met koning Salomo te maken heeft.","facts":[
+ {"icon":"search","label":"Wachters","value":"Mannen die 's nachts in de stad de wacht houden"},
+ {"icon":"crown","label":"Salomo","value":"Zoon van David, bekend om zijn rijkdom en wijsheid"},
+ {"icon":"question","label":"Droom?","value":"Sommige uitleggers denken dat ze het zoeken droomt"}]},
+{"t":"outline","stage":"Context","title":"Een nieuw deel","body":"Na het verlangen van hoofdstuk 1 en 2 komt het zoeken. Wie iemand liefheeft, voelt ook het gemis.","current":1,"parts":[
+ {"icon":"heart","title":"Verlangen","range":"1-2","desc":"De vrouw en de man spreken hun liefde uit."},
+ {"icon":"search","title":"Zoeken en vinden","range":"3-5","desc":"Zij mist hem, er is een bruiloftsstoet en veel lof."},
+ {"icon":"people","title":"Terugvinden","range":"6-7","desc":"Ze zijn weer samen en bewonderen elkaar."},
+ {"icon":"star","title":"De kracht van liefde","range":"8","desc":"Liefde is sterk en niet te koop."}]},
+{"t":"mc","stage":"Context","id":"boek-hooglied_3_context","kind":"Meerkeuze","q":"Wat doen de wachters in de stad?","options":["Zij verkopen specerijen op de markt","Zij houden 's nachts de wacht","Zij verzorgen de tuinen van de koning"],"answer":1,"exp":"Wachters lopen rond om de stad te bewaken. Daarom komt de vrouw hen 's nachts tegen.","passage":{"chapter":3,"from":3,"to":3}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Hooglied 3","scenes":[
+ {"title":"Hij is er niet","ref":"Hooglied 3:1-3","icon":"search","place":null,"visual":"none","beats":[
+  {"k":"text","text":"'s Nachts op haar bed zoekt de vrouw de man die zij liefheeft, maar ze vindt hem niet. Ze staat op en gaat door de straten en pleinen van de stad."},
+  {"k":"text","text":"De wachters komen haar tegen. Ze vraagt hun meteen of zij hem hebben gezien."},
+  {"k":"ask","q":"Wat doet de vrouw als ze haar geliefde mist?","options":["Ze gaat hem zelf zoeken in de stad","Ze wacht rustig tot het ochtend is","Ze stuurt haar broers eropuit"],"answer":0,"reply":"Ze blijft niet liggen. Het gemis zet haar in beweging."}]},
+ {"title":"Gevonden","ref":"Hooglied 3:4-5","icon":"heart","place":null,"visual":"none","beats":[
+  {"k":"text","text":"Vlak nadat ze de wachters voorbij is, vindt ze hem. Ze houdt hem vast en laat hem niet gaan. Ze brengt hem naar het huis van haar moeder."},
+  {"k":"text","text":"Dan klinkt weer het refrein voor de dochters van Jeruzalem: maak de liefde niet wakker voordat zij zelf wil."},
+  {"k":"ask","q":"Waar brengt de vrouw haar geliefde naartoe?","options":["Naar het paleis van de koning","Naar het huis van haar moeder","Naar een tent van de herders"],"answer":1,"reply":"Het huis van haar moeder is een veilige en vertrouwde plek. Hij mag bij haar leven horen."}]},
+ {"title":"Wie komt daar?","ref":"Hooglied 3:6-8","icon":"desert","place":null,"visual":"none","beats":[
+  {"k":"text","text":"Nu verandert het beeld. Uit de woestijn komt iets omhoog, als zuilen van rook, met de geur van mirre en wierook."},
+  {"k":"text","text":"Het is het draagbed van Salomo. Eromheen lopen sterke mannen van Israël, met hun zwaard bij zich tegen de gevaren van de nacht."},
+  {"k":"verse","passage":{"chapter":3,"from":6,"to":6}}]},
+ {"title":"De dag van de bruiloft","ref":"Hooglied 3:9-11","icon":"crown","place":"Zion","visual":"none","beats":[
+  {"k":"text","text":"De koning heeft een prachtige draagstoel laten maken van hout uit de Libanon, met zilver, goud en purper. Purper is een dure paarsrode stof."},
+  {"k":"text","text":"De vrouwen van Sion worden geroepen om te komen kijken. Salomo draagt een kroon die zijn moeder hem gaf op zijn trouwdag, een dag van grote vreugde."},
+  {"k":"verse","passage":{"chapter":3,"from":11,"to":11}}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-hooglied_3_volgorde","q":"Zet de nacht van het zoeken in de goede volgorde","items":["Zij mist hem op haar bed","Zij gaat de stad in","Zij spreekt de wachters aan","Zij vindt hem en houdt hem vast"],"exp":"Eerst het gemis (vers 1), dan de tocht door de stad (2), de wachters (3) en ten slotte het weerzien (4).","passage":{"chapter":3,"from":1,"to":4}},
+{"t":"read","stage":"Lezen","wise":"In de eerste vier verzen keert een omschrijving van de geliefde steeds terug. Kijk wat die over haar hart zegt.","passages":[{"chapter":3,"from":1,"to":5},{"chapter":3,"from":11,"to":11}]},
+{"t":"mc","stage":"Begrip","id":"boek-hooglied_3_vast","kind":"Denkvraag","q":"Waarom houdt ze hem zo stevig vast als ze hem vindt?","options":["Omdat ze hem na het gemis niet weer kwijt wil","Omdat de wachters hem willen meenemen","Omdat hij boos op haar is geworden"],"answer":0,"exp":"Ze heeft lang gezocht en wil nu bij hem blijven (3:4).","passage":{"chapter":3,"from":4,"to":4}},
+{"t":"mc","stage":"Begrip","id":"boek-hooglied_3_stoet","kind":"Wie is het?","q":"Wie heeft zich de kostbare draagstoel laten maken?","options":["De wachter van de stad","De moeder van de vrouw","Koning Salomo"],"answer":2,"exp":"Het is koning Salomo, die de draagstoel van hout uit de Libanon maakte (3:9).","passage":{"chapter":3,"from":9,"to":10}},
+{"t":"mc","stage":"Begrip","id":"boek-hooglied_3_feest","kind":"Waar of onwaar","q":"Het slot van het hoofdstuk spreekt over een dag van rouw.","options":["Waar","Onwaar"],"answer":1,"exp":"Het gaat over de dag van de bruiloft, een dag van vreugde (3:11).","passage":{"chapter":3,"from":11,"to":11}},
+{"t":"match","stage":"Begrip","id":"boek-hooglied_3_koppel","pairs":[["De wachters","lopen 's nachts door de stad"],["De sterke mannen","bewaken het draagbed"],["De moeder van Salomo","gaf hem een kroon"]],"exp":"Wachters (vers 3), bewakers bij het draagbed (7-8) en de moeder met de kroon (11).","passage":{"chapter":3,"from":3,"to":11}},
+{"t":"info","stage":"Verdieping","title":"Zoeken als beeld","body":"Wie Hooglied ook leest als beeld van God en zijn volk, herkent in deze nacht het zoeken naar God als Hij ver weg lijkt. In de eerste plaats klinkt hier het gemis van iemand die liefheeft."},
+{"t":"reflect","stage":"Verdieping","q":"Heb je weleens iemand zo gemist dat je niet stil kon blijven zitten? Wat deed je toen?"}]}

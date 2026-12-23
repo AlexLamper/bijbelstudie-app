@@ -1,0 +1,297 @@
+{
+ "title": "God kijkt rustig toe",
+ "chapter": 18,
+ "book": "Jesaja",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Gezanten uit het verre zuiden",
+   "body": "Kus is het land ten zuiden van Egypte, ongeveer waar nu Soedan ligt. Het stuurt boden. Veel uitleggers denken dat het om samenwerking tegen Assyrië gaat.",
+   "facts": [
+    {
+     "icon": "water",
+     "label": "Kus",
+     "value": "Land aan de bovenloop van de Nijl, ook Morenland genoemd"
+    },
+    {
+     "icon": "road",
+     "label": "Gezanten",
+     "value": "Boden die namens een koning naar een ander land reizen"
+    },
+    {
+     "icon": "scroll",
+     "label": "Waarom spreekt God",
+     "value": "Hij laat zien dat Hij zelf de tijd bepaalt, ook voor verre volken"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "kind": "Meerkeuze",
+   "q": "Wat doen gezanten?",
+   "options": [
+    "Ze brengen een boodschap van een koning",
+    "Ze bewaken de poorten van een stad",
+    "Ze halen de oogst van het land binnen"
+   ],
+   "answer": 0,
+   "exp": "Gezanten zijn boden die van het ene land naar het andere reizen (18:2).",
+   "passage": {
+    "chapter": 18,
+    "from": 2,
+    "to": 2
+   },
+   "id": "boek-jesaja_18_vraag1"
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jesaja 18",
+   "scenes": [
+    {
+     "title": "Boden over het water",
+     "ref": "Jesaja 18:1-2",
+     "icon": "water",
+     "place": "Nijl",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jesaja spreekt over een land ver weg, met veel rivieren. Dat land stuurt boden die varen in lichte boten van riet."
+      },
+      {
+       "k": "text",
+       "text": "De snelle boden worden op weg gestuurd naar een volk dat tot ver weg gevreesd wordt, in een land vol rivieren."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe reizen de boden van dit land?",
+       "options": [
+        "Op kamelen door de woestijn",
+        "In boten van riet over het water",
+        "Te voet over de bergen"
+       ],
+       "answer": 1,
+       "reply": "Bij een land vol rivieren passen lichte rieten boten."
+      }
+     ]
+    },
+    {
+     "title": "Heel de wereld let op",
+     "ref": "Jesaja 18:3",
+     "icon": "crowd",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan klinkt een oproep aan alle bewoners van de aarde. Als er een vlag op de bergen komt, zullen jullie het zien."
+      },
+      {
+       "k": "text",
+       "text": "Als de bazuin, een soort hoorn, wordt geblazen, zullen jullie het horen. God handelt niet in het geheim."
+      }
+     ]
+    },
+    {
+     "title": "Stil als warmte op het veld",
+     "ref": "Jesaja 18:4",
+     "icon": "calendar",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De HEER zegt tegen Jesaja: Ik blijf rustig en kijk toe vanuit mijn woning. Hij vergelijkt dat met trillende hitte en een wolk van dauw in de oogsttijd."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 18,
+        "from": 4,
+        "to": 4
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet God terwijl de volken druk bezig zijn?",
+       "options": [
+        "Hij slaapt en merkt niets",
+        "Hij haast zich om mee te doen",
+        "Hij kijkt rustig toe"
+       ],
+       "answer": 2,
+       "reply": "Rustig betekent niet afwezig. Hij ziet alles en wacht zijn moment af."
+      }
+     ]
+    },
+    {
+     "title": "Snoeien voor de oogst",
+     "ref": "Jesaja 18:5-6",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Vlak voor de oogst, als de druiven bijna rijp zijn, snijdt de snoeier de ranken af. Zo grijpt God in voordat een plan vrucht kan dragen."
+      },
+      {
+       "k": "text",
+       "text": "Wat is afgesneden, blijft liggen voor roofvogels en wilde dieren, zomer en winter."
+      }
+     ]
+    },
+    {
+     "title": "Een geschenk op Sion",
+     "ref": "Jesaja 18:7",
+     "icon": "house",
+     "place": "Berg Sion",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het einde is verrassend. Hetzelfde verre volk brengt later een geschenk aan de HEER van de legermachten."
+      },
+      {
+       "k": "text",
+       "text": "Ze brengen het naar de berg Sion, de plaats waar zijn naam woont."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "q": "Zet het verloop van Jesaja 18 in de goede volgorde",
+   "items": [
+    "Boden uit Kus varen over het water",
+    "God kijkt rustig toe",
+    "De ranken worden afgesneden",
+    "Het verre volk brengt een geschenk"
+   ],
+   "exp": "De boden (2), Gods rust (4), het snoeien (5) en het geschenk (7).",
+   "passage": {
+    "chapter": 18,
+    "from": 2,
+    "to": 7
+   },
+   "id": "boek-jesaja_18_volgorde1"
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Het hoofdstuk is kort, lees het helemaal. Vergelijk de haast van de boden met de rust van God.",
+   "passages": [
+    {
+     "chapter": 18,
+     "from": 1,
+     "to": 7
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Waar of onwaar",
+   "q": "Aan het slot brengt het verre volk een geschenk naar de berg Sion.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Vers 7 zegt dat het volk een geschenk aan de HEER brengt op de berg Sion.",
+   "passage": {
+    "chapter": 18,
+    "from": 7,
+    "to": 7
+   },
+   "id": "boek-jesaja_18_vraag2"
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Meerkeuze",
+   "q": "Met wie kun je God in het beeld van vers 5 vergelijken?",
+   "options": [
+    "Met een snoeier die op het juiste moment ingrijpt",
+    "Met een bode die snel moet reizen",
+    "Met een roofvogel die blijft wachten"
+   ],
+   "answer": 0,
+   "exp": "De ranken worden vlak voor de oogst gesnoeid.",
+   "passage": {
+    "chapter": 18,
+    "from": 5,
+    "to": 5
+   },
+   "id": "boek-jesaja_18_vraag3"
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "kind": "Denkvraag",
+   "q": "Wat leert de rust van God in dit hoofdstuk?",
+   "options": [
+    "Grote plannen van landen hebben Hem verrast",
+    "Dat Hij wacht, betekent niet dat Hij de controle kwijt is",
+    "Hij geeft niet om verre volken"
+   ],
+   "answer": 1,
+   "exp": "God kijkt toe en grijpt op zijn tijd in. Aan het slot komt het verre volk zelfs bij Hem.",
+   "passage": {
+    "chapter": 18,
+    "from": 4,
+    "to": 7
+   },
+   "id": "boek-jesaja_18_vraag4"
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "pairs": [
+    [
+     "De boden",
+     "varen in boten van riet"
+    ],
+    [
+     "De bazuin",
+     "is over de hele aarde te horen"
+    ],
+    [
+     "De ranken",
+     "worden met messen afgesneden"
+    ]
+   ],
+   "exp": "Zie vers 2, 3 en 5.",
+   "passage": {
+    "chapter": 18,
+    "from": 2,
+    "to": 5
+   },
+   "id": "boek-jesaja_18_koppel1"
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Volken die naar God komen",
+   "body": "Vaker in het Oude Testament klinkt de hoop dat verre volken de God van Israël zullen eren. Psalm 68 noemt daarbij ook Morenland, dat zijn handen naar God uitstrekt.",
+   "passages": [
+    {
+     "chapter": 68,
+     "from": 32,
+     "to": 33,
+     "book": "Psalmen"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Jij wilt misschien dat iets snel gebeurt. Waar valt wachten je op dit moment zwaar?"
+  }
+ ]
+}
