@@ -1,0 +1,268 @@
+{
+ "title": "Wat je aan God belooft",
+ "chapter": 27,
+ "book": "Leviticus",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Over geloften",
+   "body": "Een gelofte is een belofte aan God, bijvoorbeeld: ik geef U iets. Dit laatste hoofdstuk zegt hoe je zo'n belofte nakomt, ook als je het gegevene wilt terugkopen.",
+   "facts": [
+    {
+     "icon": "hand",
+     "label": "Gelofte",
+     "value": "Iets dat je vrijwillig aan God belooft"
+    },
+    {
+     "icon": "search",
+     "label": "Schatting",
+     "value": "De waarde die wordt vastgesteld"
+    },
+    {
+     "icon": "grain",
+     "label": "Tienden",
+     "value": "Het tiende deel van oogst en vee"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-leviticus_27_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is een gelofte?",
+   "options": [
+    "Een boete voor een overtreding",
+    "Een belofte aan God",
+    "Een lening aan de priester"
+   ],
+   "answer": 1,
+   "exp": "Iemand belooft uit zichzelf iets aan de HEER (27:2).",
+   "passage": {
+    "chapter": 27,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Leviticus 27",
+   "scenes": [
+    {
+     "title": "Een mens toewijden",
+     "ref": "Leviticus 27:1-8",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Iemand kan een mens aan de HEER beloven. Dan wordt in plaats daarvan een bedrag in zilver betaald. Het verschilt naar leeftijd en tussen man en vrouw."
+      },
+      {
+       "k": "text",
+       "text": "Het is een vast bedrag voor een gelofte. Veel uitleggers denken dat het past bij het werk dat iemand toen kon doen."
+      },
+      {
+       "k": "text",
+       "text": "Wie te arm is, gaat naar de priester. Die stelt een bedrag vast dat de persoon kan betalen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat gebeurt er als iemand het bedrag niet kan betalen?",
+       "options": [
+        "Zijn familie moet het land verlaten",
+        "Hij wordt slaaf van de priester",
+        "De priester past het aan wat hij kan missen"
+       ],
+       "answer": 2,
+       "reply": "Armoede sluit niemand uit van een gelofte."
+      }
+     ]
+    },
+    {
+     "title": "Dieren, huis en akker",
+     "ref": "Leviticus 27:9-25",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een dier dat geschikt is als offer en beloofd is, is heilig. Ruilen voor een beter of slechter dier mag niet."
+      },
+      {
+       "k": "text",
+       "text": "Een huis, een akker of een onrein dier kun je terugkopen. Dan betaal je de waarde en nog een vijfde extra. Bij akkers telt het jubeljaar mee."
+      },
+      {
+       "k": "ask",
+       "q": "Wat kost het om iets terug te kopen?",
+       "options": [
+        "De waarde met iets extra erbovenop",
+        "Niets, als je het snel doet",
+        "Alleen een offer van graan"
+       ],
+       "answer": 0,
+       "reply": "Een belofte terugdraaien is niet gratis."
+      }
+     ]
+    },
+    {
+     "title": "Wat al van God is",
+     "ref": "Leviticus 27:26-34",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een eerstgeboren dier hoort al bij de HEER. Dat kun je dus niet nog eens beloven."
+      },
+      {
+       "k": "text",
+       "text": "Iets wat met de ban aan God is gegeven, komt nooit meer terug. Dat heet verbannen. Voor een mens onder de ban betekende dat de dood. Dit is een zwaar vers."
+      },
+      {
+       "k": "text",
+       "text": "Ook de tienden van oogst en vee zijn van de HEER. Daarmee sluit het boek af: dit zijn de geboden die bij de berg Sinaï aan Mozes zijn gegeven."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom kun je een eerstgeboren dier niet aan God beloven?",
+       "options": [
+        "Het is te jong om mee te tellen",
+        "Het is al van de HEER",
+        "Het is onrein voor de priesters"
+       ],
+       "answer": 1,
+       "reply": "Wat al van Hem is, kun je niet opnieuw cadeau geven."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op wat mag worden teruggekocht en wat niet.",
+   "passages": [
+    {
+     "chapter": 27,
+     "from": 9,
+     "to": 15
+    },
+    {
+     "chapter": 27,
+     "from": 30,
+     "to": 31
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-leviticus_27_ruil",
+   "kind": "Meerkeuze",
+   "q": "Iemand heeft een goed offerdier beloofd. Mag hij er later een mager dier voor in de plaats geven?",
+   "options": [
+    "Ja, als de priester het dier goedkeurt",
+    "Nee, ruilen is niet toegestaan",
+    "Ja, als hij een vijfde extra telt"
+   ],
+   "answer": 1,
+   "exp": "Wat beloofd is, blijft beloofd (27:10).",
+   "passage": {
+    "chapter": 27,
+    "from": 9,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-leviticus_27_huis",
+   "kind": "Waar of onwaar",
+   "q": "Wie zijn huis aan God heeft gegeven, kan het met een extra bedrag terugkopen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Hij betaalt de geschatte waarde en een vijfde erbij (27:15).",
+   "passage": {
+    "chapter": 27,
+    "from": 14,
+    "to": 15
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-leviticus_27_koppel",
+   "pairs": [
+    [
+     "Arme die iets beloofde",
+     "de priester stelt het bedrag vast"
+    ],
+    [
+     "Eerstgeboren dier",
+     "is al van de HEER"
+    ],
+    [
+     "Tienden",
+     "een deel van oogst en vee"
+    ]
+   ],
+   "exp": "Elk heeft in dit slot een eigen regel.",
+   "passage": {
+    "chapter": 27,
+    "from": 8,
+    "to": 32
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-leviticus_27_denk",
+   "kind": "Denkvraag",
+   "q": "Wat maakt dit hoofdstuk duidelijk over beloven aan God?",
+   "options": [
+    "Een belofte is serieus en niet vrijblijvend",
+    "Alleen rijke mensen mogen iets beloven",
+    "Een belofte vervalt na een poosje vanzelf"
+   ],
+   "answer": 0,
+   "exp": "Er zijn vaste regels om haar na te komen of terug te kopen, met ruimte voor wie arm is.",
+   "passage": {
+    "chapter": 27,
+    "from": 8,
+    "to": 13
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Tienden en wat zwaarder weegt",
+   "body": "Jezus spreekt over mensen die precies tienden geven van kleine kruiden, maar recht, barmhartigheid en trouw vergeten. Hij zegt dat het ene moet en het andere niet mag ontbreken.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 23,
+     "from": 23,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Iets beloven is snel gedaan. Welke belofte vond jij lastig om vol te houden, en wat hielp?"
+  }
+ ]
+}

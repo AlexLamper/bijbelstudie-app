@@ -18,7 +18,7 @@
 {"k":"ask","q":"Welk dier mag iemand als offer brengen?","options":["Een dier dat toch al ziek is","Een gaaf dier","Een dier dat niemand wil kopen"],"answer":1,"reply":"Aan God geef je niet wat je liever kwijt bent."}]},
 {"title":"Zorg tot in het klein","ref":"Leviticus 22:26-33","icon":"heart","place":null,"visual":"none","mapPlaces":[],"beats":[
 {"k":"text","text":"Een pasgeboren dier blijft eerst zeven dagen bij zijn moeder. Een dier en zijn jong worden niet op dezelfde dag geslacht."},
-{"k":"text","text":"Een dankoffer wordt dezelfde dag gegeten. Het slot herinnert eraan dat de HEER het volk uit Egypte heeft gehaald om hun God te zijn."},
+{"k":"text","text":"Een lofoffer, een offer om God te danken en te prijzen, wordt dezelfde dag gegeten. Het slot herinnert eraan dat de HEER het volk uit Egypte heeft gehaald om hun God te zijn."},
 {"k":"ask","q":"Wat heeft de HEER volgens het slot gedaan?","options":["Hij heeft het volk uit Egypte gehaald","Hij heeft een koning aangesteld","Hij heeft een tempel van steen gebouwd"],"answer":0,"reply":"Eerst heeft Hij hen bevrijd. Daarom vraagt Hij hen nu te luisteren."}]}]},
 {"t":"read","stage":"Lezen","wise":"Let bij het slot op de laatste zinnen: wat deed God, en met welk doel?","passages":[{"chapter":22,"from":20,"to":22},{"chapter":22,"from":31,"to":33}]},
 {"t":"mc","stage":"Begrip","id":"boek-leviticus_22_gaaf","kind":"Meerkeuze","q":"Waarom is een ziek dier niet goed als offer?","options":["Voor God is alleen een gaaf dier geschikt","Een ziek dier kan de tent niet bereiken","De priesters mogen geen dieren zien"],"answer":0,"exp":"Een dier met een gebrek wordt niet aangenomen (22:20).","passage":{"chapter":22,"from":20,"to":21}},

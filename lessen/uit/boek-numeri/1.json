@@ -1,0 +1,35 @@
+{"title":"Wie telt er mee?","chapter":1,"book":"Numeri","steps":[
+{"t":"info","stage":"Context","title":"Voor je begint","body":"Numeri is het vierde boek van de Bijbel. Het volk Israël is uit Egypte bevrijd en kampeert bij de berg Sinaï. Het boek begint met een grote telling.","facts":[
+{"icon":"pen","label":"Schrijver","value":"Het boek noemt geen schrijver; van oudsher wordt het aan Mozes toegeschreven"},
+{"icon":"calendar","label":"Tijd","value":"De vorm die we nu hebben, is waarschijnlijk tussen de 7e en 5e eeuw v.Chr. ontstaan"},
+{"icon":"book","label":"Naam","value":"Numeri betekent getallen, naar de twee tellingen in het boek"},
+{"icon":"desert","label":"Inhoud","value":"Wet en verhaal over de jaren in de woestijn"}]},
+{"t":"outline","stage":"Context","title":"Zo is Numeri opgebouwd","body":"Het boek loopt van de Sinaï tot vlak voor het beloofde land.","current":0,"parts":[
+{"icon":"mountain","title":"Bij de Sinaï","range":"1-10","desc":"Telling, de opstelling van het kamp en het vertrek."},
+{"icon":"warning","title":"Opstand in de woestijn","range":"11-19","desc":"Klagen, verzet en veertig jaar rondtrekken."},
+{"icon":"road","title":"Naar de vlakten van Moab","range":"20-25","desc":"De reis gaat verder en Bileam zegent Israël."},
+{"icon":"people","title":"De nieuwe generatie","range":"26-36","desc":"Een nieuwe telling en het land wordt verdeeld."}]},
+{"t":"mc","stage":"Context","id":"boek-numeri_1_context","kind":"Meerkeuze","q":"Waar is het volk als Numeri begint?","options":["In de woestijn van Sinaï","In het beloofde land","Nog als slaven in Egypte"],"answer":0,"exp":"God spreekt met Mozes in de woestijn van Sinaï, na de uittocht uit Egypte (1:1).","passage":{"chapter":1,"from":1,"to":1}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Numeri 1","scenes":[
+{"title":"Een opdracht in de tent","ref":"Numeri 1:1-4","icon":"desert","place":"Woestijn Sinaï","visual":"map","mapPlaces":["Egypte"],"beats":[
+{"k":"text","text":"Het is ruim een jaar na de uittocht uit Egypte. De HEER spreekt met Mozes in de tent der samenkomst. Dat is de tent waar God zijn volk ontmoet."},
+{"k":"text","text":"Mozes en Aäron moeten de mannen tellen van twintig jaar en ouder die mee kunnen uittrekken in het leger. Uit elke stam helpt een leider mee."},
+{"k":"ask","q":"Wie worden er geteld?","options":["Mannen die met het leger mee kunnen","Alle mensen, ook de kinderen","Alleen de priesters"],"answer":0,"reply":"Het gaat om mannen van twintig jaar en ouder die kunnen uittrekken. Het volk maakt zich klaar voor de weg naar het land."}]},
+{"title":"Stam voor stam","ref":"Numeri 1:5-46","icon":"people","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"De leiders worden met naam genoemd, zoals Nahesson voor de stam Juda. Iedereen geeft op bij welke familie en stam hij hoort."},
+{"k":"text","text":"Daarna volgt stam na stam. De lijst laat zien dat dit geen losse massa is: het is een volk van families, en elke stam doet mee."},
+{"k":"text","text":"Samen zijn het ruim zeshonderdduizend mannen. Over hoe je zulke grote aantallen moet lezen, denken uitleggers verschillend."}]},
+{"title":"Een stam apart","ref":"Numeri 1:47-54","icon":"house","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Eén stam telt Mozes niet mee: Levi. De Levieten krijgen een andere taak. Zij zorgen voor de tabernakel, de heilige tent van God."},
+{"k":"text","text":"Zij dragen de tent als het volk verder trekt, en zetten hem weer op. Hun eigen tenten staan eromheen, zodat Gods toorn het volk niet treft."},
+{"k":"ask","q":"Waarom worden de Levieten niet meegeteld?","options":["Zij zijn te oud om te vechten","Zij krijgen de zorg voor de heilige tent","Zij blijven achter in Egypte"],"answer":1,"reply":"Levi is niet minder. Deze stam heeft een eigen opdracht: dienen bij de tabernakel en eromheen waken."},
+{"k":"text","text":"Het hoofdstuk eindigt rustig: de Israëlieten doen alles zoals de HEER het Mozes heeft gezegd."}]}]},
+{"t":"map","stage":"Gedachtegang","title":"Van Egypte naar de Sinaï","focus":["Egypte","Woestijn Sinaï"],"notes":{"Egypte":"Hier was Israël slaaf","Woestijn Sinaï":"Hier wordt het volk geteld"},"tasks":[{"q":"Waar spreekt de HEER met Mozes over de telling?","place":"Woestijn Sinaï","exp":"De telling gebeurt in de woestijn van Sinaï (1:1 en 1:19)."}]},
+{"t":"read","stage":"Lezen","wise":"De lange rij getallen mag je overslaan. Let op het verschil tussen de opdracht aan het begin en die voor Levi aan het eind.","passages":[{"chapter":1,"from":1,"to":4},{"chapter":1,"from":47,"to":54}]},
+{"t":"mc","stage":"Begrip","id":"boek-numeri_1_leiders","kind":"Meerkeuze","q":"Hoe pakken Mozes en Aäron de telling aan?","options":["Zij schatten het aantal vanaf een berg","Uit elke stam helpt een leider mee","Elke vader telt alleen zijn eigen huis"],"answer":1,"exp":"Bij elke stam staat een hoofdman die Mozes en Aäron helpt (1:4).","passage":{"chapter":1,"from":4,"to":4}},
+{"t":"match","stage":"Begrip","id":"boek-numeri_1_koppel","pairs":[["Mozes en Aäron","tellen de mannen"],["Nahesson","is de leider van Juda"],["De Levieten","zorgen voor de tabernakel"]],"exp":"Mozes en Aäron leiden de telling (3), Nahesson staat voor Juda (7) en Levi dient bij de tent (50).","passage":{"chapter":1,"from":3,"to":7}},
+{"t":"mc","stage":"Begrip","id":"boek-numeri_1_levi","kind":"Waar of onwaar","q":"De Levieten zetten hun tenten ver weg van de tabernakel.","options":["Waar","Onwaar"],"answer":1,"exp":"Zij kamperen juist rondom de tabernakel en houden daar de wacht (1:53).","passage":{"chapter":1,"from":53,"to":53}},
+{"t":"mc","stage":"Begrip","id":"boek-numeri_1_denk","kind":"Denkvraag","q":"Waarom staat deze telling aan het begin van het boek?","options":["Het volk maakt zich klaar en krijgt orde voor de reis","God weet niet hoeveel mensen er zijn","Mozes wil zien welke stam hij kan wegsturen"],"answer":0,"exp":"Geteld worden wie kunnen uittrekken, en ieder krijgt zijn plek. Zo wordt het volk op weg voorbereid.","passage":{"chapter":1,"from":2,"to":3}},
+{"t":"info","stage":"Verdieping","title":"Een lijst met namen","body":"Voor lezers van nu is dit hoofdstuk taai. Toch zegt de vorm iets: geen stam wordt overgeslagen zonder reden, en bij elke stam hoort een naam. Het volk dat als slaven uit Egypte kwam, krijgt nu orde en mensen die verantwoordelijk zijn."},
+{"t":"reflect","stage":"Verdieping","q":"De Levieten hadden een andere taak dan de rest. Welke taak past bij jou, ook als die minder opvalt?"}
+]}

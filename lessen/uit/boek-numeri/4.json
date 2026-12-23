@@ -1,0 +1,276 @@
+{
+ "title": "Ieder draagt zijn deel",
+ "chapter": 4,
+ "book": "Numeri",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Voor je begint",
+   "body": "Israël woont in tenten en trekt verder. Ook Gods tent moet dus mee. Dit hoofdstuk regelt wie wat draagt en hoe dat veilig gebeurt.",
+   "facts": [
+    {
+     "icon": "house",
+     "label": "Tabernakel",
+     "value": "De heilige tent, die je kunt afbreken en weer opzetten"
+    },
+    {
+     "icon": "people",
+     "label": "Drie families",
+     "value": "Kahath, Gerson en Merari, alle drie uit de stam Levi"
+    },
+    {
+     "icon": "calendar",
+     "label": "Werktijd",
+     "value": "Het dragen is werk voor mannen in de kracht van hun leven"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-numeri_4_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom moet de heilige tent gedragen kunnen worden?",
+   "options": [
+    "Het volk is onderweg en neemt haar mee",
+    "De tent moet elk jaar verkocht worden",
+    "Alleen Mozes mag weten waar zij staat"
+   ],
+   "answer": 0,
+   "exp": "Als het kamp optrekt, wordt de tent afgebroken en meegenomen (4:5 en 4:15).",
+   "passage": {
+    "chapter": 4,
+    "from": 15,
+    "to": 15
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Numeri 4",
+   "scenes": [
+    {
+     "title": "Eerst bedekken",
+     "ref": "Numeri 4:1-14",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De familie Kahath krijgt de allerheiligste dingen te dragen. Maar eerst doen Aäron en zijn zonen iets."
+      },
+      {
+       "k": "text",
+       "text": "Zij pakken de ark, de tafel, de kandelaar en de altaren zorgvuldig in met kleden en dekkleden. Ook de draagstokken worden klaargemaakt."
+      }
+     ]
+    },
+    {
+     "title": "Niet aanraken",
+     "ref": "Numeri 4:15-20",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Pas als alles bedekt is, mogen de mannen van Kahath het optillen. Zij mogen de heilige dingen niet aanraken en niet gaan kijken terwijl die worden ingepakt."
+      },
+      {
+       "k": "text",
+       "text": "Doen zij dat wel, dan sterven zij. Daarom zegt God: zorg dat deze familie niet uitsterft. Aäron moet ieder zijn taak aanwijzen."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom wijst Aäron ieder zijn taak aan?",
+       "options": [
+        "Om de familie Kahath te straffen",
+        "Zodat zij in leven blijven bij het heilige",
+        "Zodat zij zelf priester worden"
+       ],
+       "answer": 1,
+       "reply": "De strenge regels zijn ook bescherming. God wil niet dat deze mannen omkomen bij hun werk."
+      }
+     ]
+    },
+    {
+     "title": "Kleden en palen",
+     "ref": "Numeri 4:21-33",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De familie Gerson draagt de gordijnen, de dekkleden en de touwen. Dat is het zachte deel van de tent."
+      },
+      {
+       "k": "text",
+       "text": "De familie Merari draagt de planken, balken, pilaren en voetstukken. Zelfs de pennen tellen mee: ieder krijgt bij naam wat hij moet dragen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat valt op aan de taak van Merari?",
+       "options": [
+        "Zij mogen zelf kiezen wat zij dragen",
+        "Zij dragen alleen de ark",
+        "Alles wat zij dragen, wordt precies aangewezen"
+       ],
+       "answer": 2,
+       "reply": "Geen onderdeel blijft liggen omdat iemand denkt dat een ander het wel meeneemt."
+      }
+     ]
+    },
+    {
+     "title": "Iedereen op zijn plek",
+     "ref": "Numeri 4:34-49",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mozes, Aäron en de leiders tellen de mannen van de drie families die dit werk kunnen doen."
+      },
+      {
+       "k": "text",
+       "text": "Het slot vat het samen: ieder wordt geteld met zijn eigen dienst en zijn eigen last, zoals de HEER het Mozes had gezegd."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-numeri_4_volgorde",
+   "q": "Hoe gaat het bij de heilige voorwerpen als het volk vertrekt?",
+   "items": [
+    "Het kamp maakt zich klaar om te vertrekken",
+    "Aäron en zijn zonen bedekken de voorwerpen",
+    "De mannen van Kahath komen om te dragen"
+   ],
+   "exp": "Eerst vertrek, dan inpakken door de priesters, dan pas dragen door Kahath (4:5 en 4:15).",
+   "passage": {
+    "chapter": 4,
+    "from": 5,
+    "to": 15
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk hoe vaak er iets over de heilige dingen heen gaat voordat iemand ze mag optillen.",
+   "passages": [
+    {
+     "chapter": 4,
+     "from": 4,
+     "to": 8
+    },
+    {
+     "chapter": 4,
+     "from": 15,
+     "to": 20
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_4_wie",
+   "kind": "Wie is het?",
+   "q": "Wie pakken de allerheiligste voorwerpen in?",
+   "options": [
+    "De mannen van Merari",
+    "Aäron en zijn zonen",
+    "De leiders van de stammen"
+   ],
+   "answer": 1,
+   "exp": "Aäron en zijn zonen bedekken alles voordat Kahath het draagt (4:5 en 4:15).",
+   "passage": {
+    "chapter": 4,
+    "from": 5,
+    "to": 5
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-numeri_4_koppel",
+   "pairs": [
+    [
+     "Kahath",
+     "draagt de ingepakte heilige dingen"
+    ],
+    [
+     "Gerson",
+     "draagt gordijnen en dekkleden"
+    ],
+    [
+     "Merari",
+     "draagt planken en pilaren"
+    ]
+   ],
+   "exp": "Drie families, drie soorten lasten (4:15, 25 en 31).",
+   "passage": {
+    "chapter": 4,
+    "from": 24,
+    "to": 32
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_4_aanraken",
+   "kind": "Waar of onwaar",
+   "q": "De mannen van Kahath mogen de heilige dingen aanraken als zij voorzichtig zijn.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Zij dragen de ingepakte voorwerpen, maar mogen het heilige niet aanraken (4:15).",
+   "passage": {
+    "chapter": 4,
+    "from": 15,
+    "to": 15
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_4_denk",
+   "kind": "Denkvraag",
+   "q": "Wat leert dit hoofdstuk over omgaan met het heilige?",
+   "options": [
+    "Je doet het met eerbied, op de manier die God aangeeft",
+    "Het maakt niet uit hoe je het doet, als het maar snel gaat",
+    "Alleen wie het sterkst is, mag erbij komen"
+   ],
+   "answer": 0,
+   "exp": "God geeft precieze regels, zodat de dragers Hem met ontzag dienen en in leven blijven (4:19).",
+   "passage": {
+    "chapter": 4,
+    "from": 17,
+    "to": 20
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Dichtbij en toch voorzichtig",
+   "body": "In Numeri woont God midden in het kamp. Dat is bijzonder, maar niet gewoon. De regels van dit hoofdstuk houden die twee dingen bij elkaar: het volk mag God meenemen op reis, en niemand gaat achteloos met Hem om."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Hier heeft iedereen een eigen last die bij naam genoemd wordt. Welke last draag jij nu, en kan iemand je daarbij helpen?"
+  }
+ ]
+}

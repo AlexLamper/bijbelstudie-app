@@ -8,7 +8,7 @@
 {"icon":"family","title":"Priesters en huwelijk","range":"2","desc":"De priesters en trouw in het huwelijk."},
 {"icon":"house","title":"De bode en de tienden","range":"3","desc":"De komst van de Heer en de oproep om terug te keren."},
 {"icon":"star","title":"De dag die komt","range":"4","desc":"Oordeel, genezing en de belofte van Elia."}]},
-{"t":"mc","stage":"Context","id":"boek-maleachi_4_context","kind":"Wie is het?","q":"Welke berg is verbonden met de wet van Mozes?","options":["De berg Karmel","De berg Horeb","De Olijfberg"],"answer":1,"exp":"Op Horeb gaf God zijn wet aan Mozes voor heel Israël.","passage":{"chapter":4,"from":4,"to":4}},
+{"t":"mc","stage":"Context","id":"boek-maleachi_4_context","kind":"Meerkeuze","q":"Welke berg is verbonden met de wet van Mozes?","options":["De berg Karmel","De berg Horeb","De Olijfberg"],"answer":1,"exp":"Op Horeb gaf God zijn wet aan Mozes voor heel Israël.","passage":{"chapter":4,"from":4,"to":4}},
 {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Maleachi 4","scenes":[
 {"title":"Vuur en zon","ref":"Maleachi 4:1-3","icon":"warning","place":null,"visual":"none","beats":[
 {"k":"text","text":"Er komt een dag die brandt als een oven. Trotse mensen en kwaaddoeners zijn dan als droge stoppels. Er blijft niets van hen over."},
@@ -31,5 +31,5 @@
 {"t":"mc","stage":"Begrip","id":"boek-maleachi_4_denk","kind":"Denkvraag","q":"Waarom wil God Elia eerst sturen?","options":["Om mensen de kans te geven om te veranderen","Om het volk te vertellen dat alles al goed is","Om de priesters meer offers te laten brengen"],"answer":0,"exp":"Elia brengt harten bij elkaar, zodat God het land niet hoeft te slaan. Daarin zit een kans.","passage":{"chapter":4,"from":5,"to":6}},
 {"t":"match","stage":"Begrip","id":"boek-maleachi_4_koppel","pairs":[["De oven","De dag die het kwaad verbrandt"],["De zon","Gerechtigheid die genezing brengt"],["Elia","Brengt ouders en kinderen bij elkaar"]],"exp":"Vuur en zon zijn twee kanten van dezelfde dag (1-2). Elia komt ervoor (5-6).","passage":{"chapter":4,"from":1,"to":6}},
 {"t":"info","stage":"Verdieping","title":"Jezus over Elia","body":"In het Nieuwe Testament zegt Jezus over Johannes de Doper dat hij de Elia is die komen zou. Johannes riep mensen op om terug te keren naar God.","passages":[{"book":"Mattheüs","chapter":11,"from":13,"to":15}]},
-{"t":"info","stage":"Verdieping","title":"De engel en Zacharias","body":"Voor de geboorte van Johannes hoort zijn vader dat zijn zoon zal optreden in de geest en kracht van Elia. Daarbij klinken de woorden over vaders en kinderen opnieuw.","passages":[{"book":"Lukas","chapter":1,"from":16,"to":17}]},
+{"t":"info","stage":"Verdieping","title":"De engel en Zacharias","body":"Voor de geboorte van Johannes hoort zijn vader Zacharias van een engel dat zijn zoon zal optreden in de geest en kracht van Elia. Daarbij klinken de woorden over vaders en kinderen opnieuw.","passages":[{"book":"Lukas","chapter":1,"from":16,"to":17}]},
 {"t":"reflect","stage":"Verdieping","q":"Het Oude Testament in onze Bijbel eindigt met uitzien naar herstel. Waar hoop jij op herstel tussen mensen?"}]}

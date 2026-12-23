@@ -13,7 +13,7 @@
 {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Leviticus 17","scenes":[
 {"title":"Eén plek om te offeren","ref":"Leviticus 17:1-7","icon":"house","place":null,"visual":"none","mapPlaces":[],"beats":[
 {"k":"text","text":"De HEER geeft Mozes woorden voor Aäron, zijn zonen en het hele volk. Wie een rund, lam of geit slacht, moet het dier naar de tent brengen als offer voor de HEER."},
-{"k":"text","text":"Het volk mag niet meer in het open veld offeren aan andere geesten. De priester brengt het bloed en het vet op het altaar."},
+{"k":"text","text":"Het volk mag niet meer in het open veld offeren aan demonen, dat zijn kwade geesten. De priester brengt het bloed en het vet op het altaar."},
 {"k":"ask","q":"Waar moet het dier naartoe worden gebracht?","options":["Naar de ingang van de tent","Naar een open veld","Naar het huis van de oudste"],"answer":0,"reply":"Zo gaat het offer naar de HEER en niet naar iets anders."}]},
 {"title":"Voor iedereen","ref":"Leviticus 17:8-9","icon":"people","place":null,"visual":"none","mapPlaces":[],"beats":[
 {"k":"text","text":"Deze regel geldt niet alleen voor Israëlieten. Ook vreemdelingen die bij hen wonen en een offer brengen, doen dat bij de tent."},

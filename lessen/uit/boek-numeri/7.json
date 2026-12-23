@@ -1,0 +1,280 @@
+{
+ "title": "Twaalf keer dezelfde gave",
+ "chapter": 7,
+ "book": "Numeri",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Voor je begint",
+   "body": "Dit is een van de langste hoofdstukken van de Bijbel. De tabernakel staat klaar. De leiders van de stammen komen met geschenken, en bijna alles wordt steeds opnieuw opgeschreven.",
+   "facts": [
+    {
+     "icon": "house",
+     "label": "Wijden",
+     "value": "Iets speciaal bestemmen voor de dienst aan God"
+    },
+    {
+     "icon": "people",
+     "label": "Oversten",
+     "value": "De leiders van de twaalf stammen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-numeri_7_context",
+   "kind": "Meerkeuze",
+   "q": "Wat betekent het dat het altaar gewijd wordt?",
+   "options": [
+    "Het wordt bestemd voor de dienst aan God",
+    "Het wordt afgebroken en opgeborgen",
+    "Het wordt aan een leider verkocht"
+   ],
+   "answer": 0,
+   "exp": "De leiders brengen geschenken bij de inwijding van het altaar (7:10).",
+   "passage": {
+    "chapter": 7,
+    "from": 10,
+    "to": 10
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Numeri 7",
+   "scenes": [
+    {
+     "title": "Wagens voor de dragers",
+     "ref": "Numeri 7:1-9",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Als Mozes de tabernakel heeft opgericht, brengen de leiders wagens en runderen. God zegt: neem ze aan en geef ze aan de Levieten."
+      },
+      {
+       "k": "text",
+       "text": "Gerson en Merari krijgen wagens voor hun zware vracht. Kahath krijgt er geen: de heilige dingen draag je op je schouders."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom krijgt de familie Kahath geen wagen?",
+       "options": [
+        "Zij hebben niets te dragen",
+        "Zij moeten de heilige dingen op de schouders dragen",
+        "Zij hebben zelf al genoeg wagens"
+       ],
+       "answer": 1,
+       "reply": "Hulp is goed, maar het heilige wordt niet op een kar gezet. Kahath draagt het zelf."
+      }
+     ]
+    },
+    {
+     "title": "Elke dag een leider",
+     "ref": "Numeri 7:10-17",
+     "icon": "calendar",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Voor de inwijding van het altaar krijgt elke leider een eigen dag. Nahesson van de stam Juda is de eerste."
+      },
+      {
+       "k": "text",
+       "text": "Hij brengt een zilveren schotel en een zilveren bekken vol meel met olie, een gouden schaal met reukwerk, en dieren voor de offers."
+      }
+     ]
+    },
+    {
+     "title": "Nog een keer, en nog een keer",
+     "ref": "Numeri 7:18-83",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Op de tweede dag komt Nethaneël van Issaschar met precies hetzelfde. Daarna Eliab van Zebulon, en zo verder, twaalf dagen lang."
+      },
+      {
+       "k": "text",
+       "text": "De schrijver had ook kunnen zeggen: de anderen deden hetzelfde. Hij schrijft alles uit. Veel uitleggers denken: zo telt ieders gave even zwaar."
+      },
+      {
+       "k": "ask",
+       "q": "Wat valt op aan de geschenken van de twaalf leiders?",
+       "options": [
+        "Elke leider brengt hetzelfde",
+        "Elke leider geeft meer dan de vorige",
+        "Alleen Juda brengt iets kostbaars"
+       ],
+       "answer": 0,
+       "reply": "Niemand overtreft de ander. Grote en kleine stammen komen met een gelijke gave."
+      }
+     ]
+    },
+    {
+     "title": "Een stem",
+     "ref": "Numeri 7:84-89",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Aan het eind wordt alles bij elkaar opgeteld. Zo wordt zichtbaar wat het hele volk samen heeft gegeven."
+      },
+      {
+       "k": "text",
+       "text": "Dan gaat Mozes de tent in om met God te spreken. Hij hoort een stem van boven het verzoendeksel, het deksel op de ark."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 7,
+        "from": 89,
+        "to": 89
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-numeri_7_volgorde",
+   "q": "Zet de stappen van het hoofdstuk in de goede volgorde",
+   "items": [
+    "De leiders brengen wagens voor de Levieten",
+    "Elke leider offert op zijn eigen dag",
+    "De gaven worden samen opgeteld",
+    "Mozes hoort de stem in de tent"
+   ],
+   "exp": "Eerst de wagens (1-9), dan de twaalf dagen (10-83), de optelling (84-88) en de stem (89).",
+   "passage": {
+    "chapter": 7,
+    "from": 1,
+    "to": 89
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vergelijk de gave van de eerste en de tweede dag. Zoek of er ook maar iets verschilt.",
+   "passages": [
+    {
+     "chapter": 7,
+     "from": 12,
+     "to": 23
+    },
+    {
+     "chapter": 7,
+     "from": 89,
+     "to": 89
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_7_wie",
+   "kind": "Wie is het?",
+   "q": "Welke leider komt op de eerste dag met zijn geschenk?",
+   "options": [
+    "Eliab van Zebulon",
+    "Nethaneël van Issaschar",
+    "Nahesson van Juda"
+   ],
+   "answer": 2,
+   "exp": "Nahesson, voor de stam Juda, is de eerste (7:12).",
+   "passage": {
+    "chapter": 7,
+    "from": 12,
+    "to": 12
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-numeri_7_koppel",
+   "pairs": [
+    [
+     "De leiders",
+     "brengen geschenken"
+    ],
+    [
+     "De Levieten",
+     "krijgen de wagens en runderen"
+    ],
+    [
+     "Mozes",
+     "hoort de stem in de tent"
+    ]
+   ],
+   "exp": "De leiders geven (2-3), de Levieten ontvangen de wagens (6) en Mozes hoort God spreken (89).",
+   "passage": {
+    "chapter": 7,
+    "from": 3,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_7_kahath",
+   "kind": "Waar of onwaar",
+   "q": "Alle drie de families van Levi krijgen wagens van Mozes.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Gerson en Merari krijgen wagens, Kahath niet (7:7-9).",
+   "passage": {
+    "chapter": 7,
+    "from": 7,
+    "to": 9
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_7_denk",
+   "kind": "Denkvraag",
+   "q": "Wat laat de lange herhaling het duidelijkst zien?",
+   "options": [
+    "Dat geen enkele stam vergeten of minder geacht wordt",
+    "Dat de schrijver niet weet wat er gegeven is",
+    "Dat de stammen met elkaar wedijveren om de grootste gave"
+   ],
+   "answer": 0,
+   "exp": "Elke leider wordt bij naam genoemd met zijn volledige gave, en die is steeds gelijk.",
+   "passage": {
+    "chapter": 7,
+    "from": 10,
+    "to": 11
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Na het geven, het spreken",
+   "body": "Het hoofdstuk eindigt niet bij het zilver en goud, maar bij een stem. De tent is er niet om schatten te bewaren. Het is de plek waar God met Mozes spreekt, midden tussen zijn volk."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Hier mag iedereen op een eigen dag geven, zonder te vergelijken. Wat zou jij geven als je niet hoefde te letten op wat anderen doen?"
+  }
+ ]
+}

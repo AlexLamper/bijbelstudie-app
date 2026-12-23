@@ -16,16 +16,16 @@
 {"title":"Zo was het bedoeld","ref":"Maleachi 2:5-9","icon":"scroll","place":null,"visual":"none","beats":[
 {"k":"text","text":"God beschrijft hoe een goede priester is. Levi had eerbied voor God, sprak de waarheid, leefde eerlijk en hielp velen om met kwaad te stoppen."},
 {"k":"verse","passage":{"chapter":2,"from":7,"to":7}},
-{"k":"text","text":"De priesters van nu doen het anderen niet voor. Door hun onderwijs struikelen veel mensen. Ook behandelen ze niet iedereen gelijk als ze de wet toepassen."},
+{"k":"text","text":"De priesters van nu geven niet het goede voorbeeld. Door hun onderwijs struikelen veel mensen. Ook behandelen ze niet iedereen gelijk als ze de wet toepassen."},
 {"k":"ask","q":"Wat hoort een priester te doen?","options":["Het volk eerlijk leren wat God vraagt","Het volk aanvoeren in de oorlog"],"answer":0,"reply":"Mensen kwamen bij de priester om de wet te horen. Daarom is het zo erg als hij zelf afwijkt."}]},
 {"title":"Een andere god in huis","ref":"Maleachi 2:10-12","icon":"family","place":"Jeruzalem","visual":"none","beats":[
-{"k":"text","text":"Nu klinkt een vraag: het volk heeft toch samen een Vader, een God die hen maakte? Waarom zijn ze dan ontrouw aan elkaar?"},
+{"k":"text","text":"Nu klinkt een vraag: zij hebben toch allemaal dezelfde Vader, dezelfde God die hen maakte? Waarom zijn ze dan ontrouw aan elkaar?"},
 {"k":"text","text":"Mannen in Juda trouwen met vrouwen die een andere god dienen. God noemt dat heel ernstig. Het gaat hier om het geloof: een andere god komt zo in huis."}]},
 {"title":"De vrouw van je jeugd","ref":"Maleachi 2:13-16","icon":"heart","place":null,"visual":"none","beats":[
 {"k":"text","text":"De mannen huilen bij het altaar, omdat God hun offers niet aanneemt. Zij vragen waarom."},
 {"k":"text","text":"God antwoordt dat Hij getuige was bij hun huwelijk. Toch zijn zij ontrouw geworden aan de vrouw met wie zij jong getrouwd zijn, hun metgezel."},
 {"k":"verse","passage":{"chapter":2,"from":14,"to":14}},
-{"k":"text","text":"God spreekt hier mannen aan die hun vrouw trouweloos wegdoen. Niet elke scheiding van nu is zo. Heb je er zelf mee te maken, dan kan dit gedeelte gevoelig zijn."},
+{"k":"text","text":"Het gaat hier om mannen die hun vrouw trouweloos in de steek laten. Dit zegt niet alles over elke scheiding van nu. Vers 16 is moeilijk te vertalen, en vertalingen verschillen daar."},
 {"k":"ask","q":"Waarom neemt God de offers van deze mannen niet aan?","options":["Zij komen te weinig naar de tempel","Zij zijn ontrouw aan hun eigen vrouw"],"answer":1,"reply":"Hoe iemand thuis met de ander omgaat, telt voor God mee. Offeren en ontrouw gaan niet samen."}]},
 {"title":"Waar is de rechter?","ref":"Maleachi 2:17","icon":"question","place":null,"visual":"none","beats":[
 {"k":"text","text":"Aan het slot zegt Maleachi dat de mensen God moe maken met hun woorden. Ze beweren dat God blij is met wie kwaad doet. Ook vragen ze waar de God is die rechtspreekt."},

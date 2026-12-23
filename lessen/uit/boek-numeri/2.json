@@ -1,0 +1,297 @@
+{
+ "title": "Een kamp met God in het midden",
+ "chapter": 2,
+ "book": "Numeri",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Voor je begint",
+   "body": "In hoofdstuk 1 zijn de mannen van Israël geteld. Nu krijgt elke stam een vaste plek in het kamp. Een banier is een vlag of veldteken waar een groep zich bij verzamelt.",
+   "facts": [
+    {
+     "icon": "house",
+     "label": "Tent der samenkomst",
+     "value": "De heilige tent waar God zijn volk ontmoet"
+    },
+    {
+     "icon": "people",
+     "label": "Stammen",
+     "value": "Grote familiegroepen die afstammen van de zonen van Jakob"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-numeri_2_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is een banier?",
+   "options": [
+    "Een offer op het altaar",
+    "Een vlag of teken waar een groep bij hoort",
+    "Een lijst met alle namen"
+   ],
+   "answer": 1,
+   "exp": "Elke groep kampeert bij zijn eigen banier (2:2).",
+   "passage": {
+    "chapter": 2,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Numeri 2",
+   "scenes": [
+    {
+     "title": "Rondom de tent",
+     "ref": "Numeri 2:1-2",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "De HEER spreekt tot Mozes en Aäron. Iedere Israëliet moet kamperen bij de banier van zijn eigen groep."
+      },
+      {
+       "k": "text",
+       "text": "Alle tenten staan rondom de tent der samenkomst. Het midden van het kamp is niet voor een koning of een leider, maar voor de ontmoeting met God."
+      },
+      {
+       "k": "ask",
+       "q": "Wat staat in het midden van het kamp?",
+       "options": [
+        "De tent van Mozes",
+        "De wagens met voorraad",
+        "De tent der samenkomst"
+       ],
+       "answer": 2,
+       "reply": "Waar je ook kampeert, de heilige tent is het middelpunt. Het hele volk is eromheen geordend."
+      }
+     ]
+    },
+    {
+     "title": "Vier kanten",
+     "ref": "Numeri 2:3-31",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Aan de oostkant kampeert het leger van Juda, samen met Issaschar en Zebulon. Deze groep gaat bij het vertrek voorop."
+      },
+      {
+       "k": "text",
+       "text": "In het zuiden staat Ruben met Simeon en Gad. Zij trekken als tweede op."
+      },
+      {
+       "k": "text",
+       "text": "In het westen staat Efraïm met Manasse en Benjamin. In het noorden staat Dan met Aser en Naftali. Dan sluit de rij."
+      },
+      {
+       "k": "ask",
+       "q": "Welke groep loopt voorop als het volk vertrekt?",
+       "options": [
+        "De groep van Juda",
+        "De groep van Dan",
+        "De groep van Efraïm"
+       ],
+       "answer": 0,
+       "reply": "Juda gaat voorop. Ook onderweg heeft elke groep dus een vaste plaats."
+      }
+     ]
+    },
+    {
+     "title": "Ook onderweg",
+     "ref": "Numeri 2:17",
+     "icon": "desert",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "En de tent zelf? Als het volk reist, gaan de Levieten ermee in het midden van de stoet."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 17,
+        "to": 17
+       }
+      },
+      {
+       "k": "text",
+       "text": "Zoals het volk kampeert, zo trekt het ook verder. God blijft in het midden, bij stilstand en onderweg."
+      }
+     ]
+    },
+    {
+     "title": "Zoals gezegd",
+     "ref": "Numeri 2:32-34",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Aan het eind worden de aantallen opgeteld. De Levieten zitten daar niet bij, zoals de HEER had geboden."
+      },
+      {
+       "k": "text",
+       "text": "De Israëlieten doen precies wat Mozes heeft gehoord. Elke familie kampeert en vertrekt bij haar banier."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-numeri_2_volgorde",
+   "q": "In welke volgorde vertrekken de groepen?",
+   "items": [
+    "De groep van Juda",
+    "De groep van Ruben",
+    "De groep van Efraïm",
+    "De groep van Dan"
+   ],
+   "exp": "Juda gaat vooraan, Ruben als tweede, Efraïm als derde en Dan achteraan. De tent reist in het midden mee.",
+   "passage": {
+    "chapter": 2,
+    "from": 9,
+    "to": 31
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek de woorden voor de windrichtingen. Zo zie je het kamp als een plattegrond voor je.",
+   "passages": [
+    {
+     "chapter": 2,
+     "from": 1,
+     "to": 3
+    },
+    {
+     "chapter": 2,
+     "from": 10,
+     "to": 18
+    },
+    {
+     "chapter": 2,
+     "from": 25,
+     "to": 25
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_2_reis",
+   "kind": "Meerkeuze",
+   "q": "Waar is de tent der samenkomst als het volk reist?",
+   "options": [
+    "Zij blijft op de oude plek staan",
+    "Zij gaat in het midden van de stoet mee",
+    "Zij wordt helemaal achteraan gedragen"
+   ],
+   "answer": 1,
+   "exp": "De tent trekt op met de Levieten, midden tussen de groepen (2:17).",
+   "passage": {
+    "chapter": 2,
+    "from": 17,
+    "to": 17
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-numeri_2_koppel",
+   "pairs": [
+    [
+     "Juda",
+     "kampeert aan de oostkant"
+    ],
+    [
+     "Ruben",
+     "kampeert aan de zuidkant"
+    ],
+    [
+     "Dan",
+     "kampeert aan de noordkant"
+    ]
+   ],
+   "exp": "Juda ligt in het oosten (3), Ruben in het zuiden (10) en Dan in het noorden (25).",
+   "passage": {
+    "chapter": 2,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_2_allen",
+   "kind": "Waar of onwaar",
+   "q": "Alleen de grootste stammen krijgen een vaste plek in het kamp.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Elke Israëliet kampeert bij de banier van zijn groep, rondom de tent (2:2 en 2:34).",
+   "passage": {
+    "chapter": 2,
+    "from": 34,
+    "to": 34
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_2_denk",
+   "kind": "Denkvraag",
+   "q": "Wat laat de opstelling van het kamp zien?",
+   "options": [
+    "Dat de sterkste stam de baas is over God",
+    "Dat elke stam zelf een plek mag uitzoeken",
+    "Dat God het middelpunt van zijn volk is"
+   ],
+   "answer": 2,
+   "exp": "Alle stammen staan rondom de tent. Hun plek wordt bepaald door waar God bij hen woont.",
+   "passage": {
+    "chapter": 2,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Waarom Juda voorop?",
+   "body": "Juda is niet de oudste zoon van Jakob. Toch krijgt deze stam de eerste plaats in de stoet. Al eerder, in de zegen van Jakob, klinkt dat Juda een leidende rol zal krijgen. Later komt koning David uit deze stam.",
+   "passages": [
+    {
+     "book": "Genesis",
+     "chapter": 49,
+     "from": 8,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "In dit kamp bepaalt het midden de plaats van al het andere. Wat staat in jouw week in het midden?"
+  }
+ ]
+}

@@ -1,0 +1,312 @@
+{
+ "title": "Zegen, straf en trouw",
+ "chapter": 26,
+ "book": "Leviticus",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een keuze voor het volk",
+   "body": "Aan het eind van de wetten zegt God wat er volgt op luisteren en op niet luisteren. Zulke zegen en vloek kwamen in die tijd vaker voor bij een verbond. Een verbond is een vaste afspraak.",
+   "facts": [
+    {
+     "icon": "heart",
+     "label": "Zegen",
+     "value": "Het goede dat God geeft"
+    },
+    {
+     "icon": "warning",
+     "label": "Vloek",
+     "value": "Onheil als straf bij ontrouw"
+    },
+    {
+     "icon": "scroll",
+     "label": "Verbond",
+     "value": "De band tussen God en Israël"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-leviticus_26_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is een verbond?",
+   "options": [
+    "Een offer dat elke dag terugkomt",
+    "Een vaste afspraak die twee partijen bindt",
+    "Een stad met een muur eromheen"
+   ],
+   "answer": 1,
+   "exp": "God spreekt over Zijn verbond met Israël (26:9).",
+   "passage": {
+    "chapter": 26,
+    "from": 9,
+    "to": 9
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Leviticus 26",
+   "scenes": [
+    {
+     "title": "Als jullie luisteren",
+     "ref": "Leviticus 26:1-13",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Eerst klinkt kort: maak geen afgoden en houd de sabbatten. Luistert het volk, dan komt er regen op tijd, genoeg eten en vrede."
+      },
+      {
+       "k": "text",
+       "text": "Het mooiste komt aan het eind: God wil midden onder hen wonen. Hij herinnert eraan dat Hij hen uit de slavernij van Egypte heeft bevrijd."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 26,
+        "from": 12,
+        "to": 12
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat is volgens dit stuk de grootste zegen?",
+       "options": [
+        "Dat God bij zijn volk wil zijn",
+        "Dat ieder een groot huis krijgt",
+        "Dat er nooit meer gewerkt hoeft te worden"
+       ],
+       "answer": 0,
+       "reply": "Eten en vrede zijn goed, maar God zelf is het hart ervan."
+      }
+     ]
+    },
+    {
+     "title": "Als jullie niet luisteren",
+     "ref": "Leviticus 26:14-33",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan volgt een zware waarschuwing. Ziekte, mislukte oogst en nederlaag komen over een volk dat Gods verbond breekt."
+      },
+      {
+       "k": "text",
+       "text": "Het gaat in stappen. Blijft het volk weigeren, dan wordt de straf zwaarder: droogte, wilde dieren, oorlog en grote honger."
+      },
+      {
+       "k": "text",
+       "text": "Aan het einde worden de steden verwoest en wordt het volk verstrooid onder andere volken."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom komt de straf in stappen?",
+       "options": [
+        "Omdat het volk steeds niet wil luisteren",
+        "Omdat de priesters te weinig offeren",
+        "Omdat de vijanden nog niet sterk genoeg zijn"
+       ],
+       "answer": 0,
+       "reply": "Telkens is er de vraag of het volk nu wel terugkomt."
+      }
+     ]
+    },
+    {
+     "title": "Rust voor een leeg land",
+     "ref": "Leviticus 26:34-39",
+     "icon": "desert",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Als het volk weg is, krijgt het land eindelijk de rustjaren die het niet kreeg. Wie overblijft in een vreemd land, leeft in angst."
+      },
+      {
+       "k": "text",
+       "text": "Zelfs het geritsel van een blad jaagt hen op. Ze vluchten, terwijl niemand hen achtervolgt."
+      }
+     ]
+    },
+    {
+     "title": "Niet het einde",
+     "ref": "Leviticus 26:40-46",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Toch is er een weg terug. Als het volk zijn schuld erkent en zich buigt, denkt God aan zijn verbond met Abraham, Izak en Jakob."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 26,
+        "from": 44,
+        "to": 44
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet God als het volk in het land van de vijand is?",
+       "options": [
+        "Hij vergeet zijn verbond",
+        "Hij verwerpt hen niet volledig",
+        "Hij kiest meteen een ander volk"
+       ],
+       "answer": 1,
+       "reply": "De straf is zwaar, maar Gods trouw houdt niet op."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-leviticus_26_volgorde",
+   "q": "Zet de lijn van het hoofdstuk in volgorde",
+   "items": [
+    "Zegen als het volk luistert",
+    "Straf als het volk weigert",
+    "Verstrooiing onder de volken",
+    "God denkt aan zijn verbond"
+   ],
+   "exp": "Zo loopt de gedachte van vers 3 tot vers 45.",
+   "passage": {
+    "chapter": 26,
+    "from": 3,
+    "to": 45
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zet deze twee stukken naast elkaar. Wat blijft er over van de belofte als alles is misgegaan?",
+   "passages": [
+    {
+     "chapter": 26,
+     "from": 9,
+     "to": 13
+    },
+    {
+     "chapter": 26,
+     "from": 40,
+     "to": 45
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-leviticus_26_zegen",
+   "kind": "Meerkeuze",
+   "q": "Wat hoort bij de zegen?",
+   "options": [
+    "Regen op tijd en vrede in het land",
+    "Een koning die over andere volken heerst",
+    "Een leven zonder sabbat"
+   ],
+   "answer": 0,
+   "exp": "Het land geeft vrucht en niemand jaagt angst aan (26:4-6).",
+   "passage": {
+    "chapter": 26,
+    "from": 4,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-leviticus_26_einde",
+   "kind": "Waar of onwaar",
+   "q": "Volgens dit hoofdstuk is het na de verstrooiing voorgoed voorbij tussen God en Israël.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "God zegt dat Hij hen niet verwerpt en zijn verbond niet vernietigt (26:44).",
+   "passage": {
+    "chapter": 26,
+    "from": 44,
+    "to": 45
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-leviticus_26_koppel",
+   "pairs": [
+    [
+     "Luisteren",
+     "regen, eten en vrede"
+    ],
+    [
+     "Blijven weigeren",
+     "zwaardere straf"
+    ],
+    [
+     "Schuld erkennen",
+     "God denkt aan zijn verbond"
+    ]
+   ],
+   "exp": "Zo hangen de delen van het hoofdstuk samen.",
+   "passage": {
+    "chapter": 26,
+    "from": 3,
+    "to": 42
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-leviticus_26_denk",
+   "kind": "Denkvraag",
+   "q": "Wat willen de waarschuwingen vooral bereiken?",
+   "options": [
+    "Dat het volk zich omkeert naar God",
+    "Dat het volk zich verstopt voor God",
+    "Dat de vijanden het land krijgen"
+   ],
+   "answer": 0,
+   "exp": "Steeds klinkt: als jullie nu nog niet luisteren. De deur terug staat open (26:40-42).",
+   "passage": {
+    "chapter": 26,
+    "from": 23,
+    "to": 27
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Wonen onder mensen",
+   "body": "Paulus haalt woorden aan uit dit deel van de Bijbel: God wil onder mensen wonen en hun God zijn. Hij past ze toe op de gelovigen, die hij de tempel van God noemt.",
+   "passages": [
+    {
+     "book": "2 Korinthe",
+     "chapter": 6,
+     "from": 16,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Na harde woorden volgt hier toch hoop. Wat doet het met jou dat beide in één hoofdstuk staan?"
+  }
+ ]
+}

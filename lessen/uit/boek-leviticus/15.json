@@ -9,7 +9,7 @@
 {"k":"text","text":"De HEER spreekt tegen Mozes en Aäron. Het gaat eerst over een man die iets aan zijn lichaam heeft waardoor hij onrein is."},
 {"k":"text","text":"Ook wie zijn bed of zijn stoel aanraakt, wordt onrein. Die wast zijn kleren, baadt zich en wacht tot de avond."},
 {"k":"ask","q":"Wat doet iemand die het bed van een onreine man aanraakt?","options":["Zich wassen en wachten tot de avond","Het kamp voorgoed verlaten","Meteen een stier offeren"],"answer":0,"reply":"Water en wachten. Daarna is het voorbij."}]},
-{"title":"Gewoon leven","ref":"Leviticus 15:16-27","icon":"water","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"title":"Gewoon leven","ref":"Leviticus 15:16-24","icon":"water","place":null,"visual":"none","mapPlaces":[],"beats":[
 {"k":"text","text":"Daarna noemt het hoofdstuk ook dingen die bij het gewone leven van mannen en vrouwen horen. Ook dan is iemand een tijd onrein."},
 {"k":"text","text":"Steeds is er een weg terug. Vaak is wassen en wachten tot de avond genoeg."}]},
 {"title":"Weer welkom","ref":"Leviticus 15:13-15, 28-30","icon":"dove","place":null,"visual":"none","mapPlaces":[],"beats":[

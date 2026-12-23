@@ -1,0 +1,308 @@
+{
+ "title": "Licht, brood en de Naam",
+ "chapter": 24,
+ "book": "Leviticus",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Zorg binnen, een ruzie buiten",
+   "body": "Eerst gaat het over de lamp en het brood in de tent van God. Daarna vertelt het hoofdstuk over een man die Gods naam lastert. Lasteren is slecht en beledigend over iemand spreken.",
+   "facts": [
+    {
+     "icon": "house",
+     "label": "Tent",
+     "value": "De tent van samenkomst, waar God bij zijn volk woont"
+    },
+    {
+     "icon": "search",
+     "label": "Luchter",
+     "value": "Een grote standaard met lampen"
+    },
+    {
+     "icon": "warning",
+     "label": "De Naam",
+     "value": "De naam van God, die heilig is"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-leviticus_24_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is een luchter?",
+   "options": [
+    "Een tafel voor de offerdieren",
+    "Een standaard met lampen",
+    "Een gordijn voor de ingang"
+   ],
+   "answer": 1,
+   "exp": "Aäron zorgt dat de lampen op de luchter blijven branden (24:4).",
+   "passage": {
+    "chapter": 24,
+    "from": 4,
+    "to": 4
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Leviticus 24",
+   "scenes": [
+    {
+     "title": "Het licht blijft branden",
+     "ref": "Leviticus 24:1-4",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het volk brengt zuivere olie van olijven. Daarmee zorgt Aäron dat de lampen voor de HEER steeds branden, van de avond tot de morgen."
+      },
+      {
+       "k": "text",
+       "text": "De lampen staan in de tent van samenkomst, buiten het gordijn. Deze taak blijft gelden voor alle latere generaties."
+      },
+      {
+       "k": "ask",
+       "q": "Wie brengt de olie voor de lampen?",
+       "options": [
+        "De Israëlieten",
+        "Alleen Mozes",
+        "Vreemde kooplieden"
+       ],
+       "answer": 0,
+       "reply": "Het hele volk draagt zo bij aan het licht in de tent."
+      }
+     ]
+    },
+    {
+     "title": "Brood op de tafel",
+     "ref": "Leviticus 24:5-9",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Op een tafel liggen twaalf broden in twee rijen, met wierook erbij. Elke sabbat komen ze daar voor de HEER te liggen."
+      },
+      {
+       "k": "text",
+       "text": "Aäron en zijn zonen eten dat brood op een heilige plaats. Veel uitleggers zien in de twaalf broden de twaalf stammen van Israël."
+      }
+     ]
+    },
+    {
+     "title": "Een ruzie in het kamp",
+     "ref": "Leviticus 24:10-16",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een man met een Israëlitische moeder en een Egyptische vader krijgt ruzie. Daarbij lastert hij de Naam en vloekt."
+      },
+      {
+       "k": "text",
+       "text": "Men zet hem gevangen en wacht tot de HEER zegt wat er moet gebeuren. God geeft de doodstraf: stenigen, buiten het kamp."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet men voordat de straf wordt bepaald?",
+       "options": [
+        "Men stuurt hem terug naar Egypte",
+        "Men wacht op wat de HEER zegt",
+        "Men laat de ruziënde man beslissen"
+       ],
+       "answer": 1,
+       "reply": "Niemand handelt op eigen houtje. Men vraagt eerst wat God wil."
+      }
+     ]
+    },
+    {
+     "title": "Eén recht voor iedereen",
+     "ref": "Leviticus 24:17-23",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Er volgen regels over schade. Wie een mens doodt, krijgt de doodstraf. Wie een dier van een ander doodt, vergoedt het."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 24,
+        "from": 20,
+        "to": 20
+       }
+      },
+      {
+       "k": "text",
+       "text": "Veel uitleggers zien hierin een grens: de straf mag niet zwaarder zijn dan de schade. En het geldt gelijk voor vreemdeling en Israëliet."
+      },
+      {
+       "k": "text",
+       "text": "Daarna doet het volk met de lasteraar wat de HEER geboden heeft."
+      },
+      {
+       "k": "ask",
+       "q": "Voor wie geldt dit recht?",
+       "options": [
+        "Alleen voor wie in Israël geboren is",
+        "Alleen voor de priesters",
+        "Voor de vreemdeling net zo als voor de Israëliet"
+       ],
+       "answer": 2,
+       "reply": "Er zijn geen twee soorten recht (24:22)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-leviticus_24_volgorde",
+   "q": "Zet het verhaal van de ruzie in volgorde",
+   "items": [
+    "Twee mannen krijgen ruzie",
+    "Een van hen lastert de Naam",
+    "Men wacht op het woord van de HEER",
+    "Het vonnis wordt uitgevoerd"
+   ],
+   "exp": "Zo vertellen de verzen 10-14 en 23 het.",
+   "passage": {
+    "chapter": 24,
+    "from": 10,
+    "to": 23
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk in het tweede stuk voor wie de regels gelden en hoe vaak dat gezegd wordt.",
+   "passages": [
+    {
+     "chapter": 24,
+     "from": 1,
+     "to": 4
+    },
+    {
+     "chapter": 24,
+     "from": 17,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-leviticus_24_brood",
+   "kind": "Meerkeuze",
+   "q": "Wat gebeurt er met het brood van de tafel?",
+   "options": [
+    "Het is voor Aäron en zijn zonen",
+    "Het wordt onder de armen verdeeld",
+    "Het gaat terug naar de bakkers"
+   ],
+   "answer": 0,
+   "exp": "Zij eten het op een heilige plaats (24:9).",
+   "passage": {
+    "chapter": 24,
+    "from": 8,
+    "to": 9
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-leviticus_24_vee",
+   "kind": "Waar of onwaar",
+   "q": "Wie het dier van een ander doodt, moet het vergoeden.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "De schade wordt goedgemaakt: een dier voor een dier (24:18).",
+   "passage": {
+    "chapter": 24,
+    "from": 18,
+    "to": 18
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-leviticus_24_koppel",
+   "pairs": [
+    [
+     "De luchter",
+     "lampen die blijven branden"
+    ],
+    [
+     "De tafel",
+     "brood in twee rijen"
+    ],
+    [
+     "De vreemdeling",
+     "hetzelfde recht als ieder ander"
+    ]
+   ],
+   "exp": "Binnen de tent en in het kamp gelden vaste regels.",
+   "passage": {
+    "chapter": 24,
+    "from": 2,
+    "to": 22
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-leviticus_24_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom is lasteren in dit hoofdstuk zo ernstig?",
+   "options": [
+    "Het verstoort de rust van de buren",
+    "Gods naam is heilig en hoort bij Hem zelf",
+    "Het is verboden om in het kamp ruzie te maken"
+   ],
+   "answer": 1,
+   "exp": "Wie de Naam lastert, keert zich tegen God zelf (24:15-16).",
+   "passage": {
+    "chapter": 24,
+    "from": 15,
+    "to": 16
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Jezus en oog om oog",
+   "body": "Jezus haalt de regel over oog en tand aan. Hij vraagt zijn leerlingen om nog verder te gaan en geen wraak te zoeken. De straffen in Leviticus horen bij het recht van het oude Israël.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 5,
+     "from": 38,
+     "to": 39
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Woorden kunnen veel schade doen. Wanneer merk jij dat het goed is om eerst even te wachten voor je iets zegt of doet?"
+  }
+ ]
+}

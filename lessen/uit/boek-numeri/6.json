@@ -1,0 +1,292 @@
+{
+ "title": "Een belofte en een zegen",
+ "chapter": 6,
+ "book": "Numeri",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Voor je begint",
+   "body": "Niet iedereen kan priester zijn. Toch kan een gewone man of vrouw een tijd heel bewust voor God leven. Dat heet het nazireeërschap. Daarna volgt een bekende zegen.",
+   "facts": [
+    {
+     "icon": "heart",
+     "label": "Nazireeër",
+     "value": "Iemand die zich met een belofte voor de HEER apart zet"
+    },
+    {
+     "icon": "hand",
+     "label": "Zegen",
+     "value": "Woorden waarmee om Gods goedheid voor iemand wordt gevraagd"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-numeri_6_context",
+   "kind": "Meerkeuze",
+   "q": "Wie kan volgens dit hoofdstuk nazireeër worden?",
+   "options": [
+    "Alleen de zonen van Aäron",
+    "Een man of een vrouw die die belofte doet",
+    "Alleen de oudste zoon van een gezin"
+   ],
+   "answer": 1,
+   "exp": "De regel geldt voor mannen en vrouwen die deze gelofte doen (6:2).",
+   "passage": {
+    "chapter": 6,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Numeri 6",
+   "scenes": [
+    {
+     "title": "Drie dingen niet",
+     "ref": "Numeri 6:1-8",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een nazireeër drinkt geen wijn of sterke drank. Ook druiven, vers of gedroogd, laat hij staan."
+      },
+      {
+       "k": "text",
+       "text": "Hij knipt zijn haar niet. Aan zijn lange haar kun je zien dat hij voor God apart staat."
+      },
+      {
+       "k": "text",
+       "text": "En hij komt niet bij een dode, zelfs niet als het zijn vader of moeder is. Al die tijd is hij heilig voor de HEER."
+      },
+      {
+       "k": "ask",
+       "q": "Waar zijn deze drie regels voor?",
+       "options": [
+        "Om een tijd helemaal voor God apart te leven",
+        "Om gestraft te worden voor een zonde",
+        "Om later rijk te kunnen worden"
+       ],
+       "answer": 0,
+       "reply": "Het is een vrijwillige belofte. Wat hij laat, hoort bij zijn toewijding aan God."
+      }
+     ]
+    },
+    {
+     "title": "Als het misgaat",
+     "ref": "Numeri 6:9-12",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Soms sterft iemand plotseling vlak naast hem. Dan is hij onrein geworden, ook al kon hij er niets aan doen."
+      },
+      {
+       "k": "text",
+       "text": "Hij scheert zijn hoofd, brengt offers en begint opnieuw. De dagen van ervoor tellen niet meer mee."
+      }
+     ]
+    },
+    {
+     "title": "De tijd is om",
+     "ref": "Numeri 6:13-21",
+     "icon": "calendar",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Is de afgesproken tijd voorbij, dan komt hij met offers bij de tent der samenkomst."
+      },
+      {
+       "k": "text",
+       "text": "Daar scheert hij zijn haar af en legt het op het vuur onder het offer. Daarna mag hij weer wijn drinken."
+      },
+      {
+       "k": "ask",
+       "q": "Wat laat het weer wijn drinken zien?",
+       "options": [
+        "Dat hij zijn belofte heeft gebroken",
+        "Dat zijn bijzondere tijd is afgerond",
+        "Dat hij nu priester is geworden"
+       ],
+       "answer": 1,
+       "reply": "De gelofte had een begin en een eind. Aan het eind geeft hij ook zijn haar aan God."
+      }
+     ]
+    },
+    {
+     "title": "De zegen",
+     "ref": "Numeri 6:22-27",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan geeft God aan Aäron en zijn zonen woorden om het hele volk te zegenen. Niet alleen de nazireeërs, maar iedereen."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 6,
+        "from": 24,
+        "to": 26
+       }
+      },
+      {
+       "k": "text",
+       "text": "De zegen vraagt om bescherming, genade en vrede. God voegt eraan toe dat Hij zelf het volk zal zegenen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-numeri_6_volgorde",
+   "q": "Hoe verloopt de tijd van een nazireeër?",
+   "items": [
+    "Hij doet de belofte",
+    "Hij leeft een tijd zonder wijn en schaar",
+    "Hij brengt offers en scheert zijn haar",
+    "Hij drinkt weer wijn"
+   ],
+   "exp": "Belofte, afgezonderde tijd, afsluiting met offers en daarna weer het gewone leven.",
+   "passage": {
+    "chapter": 6,
+    "from": 2,
+    "to": 21
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees de zegen hardop. Kijk welke naam er drie keer in terugkomt, en wat er steeds voor mensen wordt gevraagd.",
+   "passages": [
+    {
+     "chapter": 6,
+     "from": 1,
+     "to": 8
+    },
+    {
+     "chapter": 6,
+     "from": 22,
+     "to": 27
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_6_zegen",
+   "kind": "Meerkeuze",
+   "q": "Wie is volgens het slot degene die echt zegent?",
+   "options": [
+    "Aäron, omdat hij de woorden bedacht",
+    "De nazireeër, omdat hij heilig leeft",
+    "God zelf, terwijl de priesters de woorden uitspreken"
+   ],
+   "answer": 2,
+   "exp": "De priesters spreken de zegen uit, en God zegt: Ik zal hen zegenen (6:27).",
+   "passage": {
+    "chapter": 6,
+    "from": 27,
+    "to": 27
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-numeri_6_koppel",
+   "pairs": [
+    [
+     "Druiven",
+     "eet de nazireeër niet"
+    ],
+    [
+     "Zijn haar",
+     "laat hij groeien"
+    ],
+    [
+     "Een dode",
+     "daar gaat hij niet bij"
+    ]
+   ],
+   "exp": "Dit zijn de drie regels voor de tijd van de gelofte (6:3-7).",
+   "passage": {
+    "chapter": 6,
+    "from": 3,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_6_dode",
+   "kind": "Denkvraag",
+   "q": "Waarom mag een nazireeër zelfs niet bij zijn dode vader of moeder komen?",
+   "options": [
+    "Omdat familie voor God niet telt",
+    "Omdat zijn belofte aan de HEER in die tijd voorgaat",
+    "Omdat hij met zijn familie ruzie heeft"
+   ],
+   "answer": 1,
+   "exp": "De reden staat erbij: zijn toewijding aan God rust op hem, en hij is heilig voor de HEER (6:7-8).",
+   "passage": {
+    "chapter": 6,
+    "from": 7,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_6_opnieuw",
+   "kind": "Waar of onwaar",
+   "q": "Sterft er onverwacht iemand naast hem, dan moet de nazireeër opnieuw beginnen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Hij reinigt zich, brengt offers en de eerdere dagen vervallen (6:9-12).",
+   "passage": {
+    "chapter": 6,
+    "from": 9,
+    "to": 12
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Simson",
+   "body": "De bekendste nazireeër is Simson. Bij hem is het geen gelofte voor een korte tijd: al voor zijn geboorte hoort zijn moeder dat hij zijn leven lang voor God apart zal zijn.",
+   "passages": [
+    {
+     "book": "Richteren",
+     "chapter": 13,
+     "from": 5,
+     "to": 7
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "De zegen noemt bescherming, genade en vrede. Voor wie zou jij een van die drie willen wensen?"
+  }
+ ]
+}

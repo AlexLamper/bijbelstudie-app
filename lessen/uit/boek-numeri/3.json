@@ -1,0 +1,32 @@
+{"title":"De Levieten horen bij God","chapter":3,"book":"Numeri","steps":[
+{"t":"info","stage":"Context","title":"Voor je begint","body":"De stam Levi is niet meegeteld bij het leger. Nu lees je waarom. Aäron, de broer van Mozes, is priester; zijn zonen zijn dat ook. De andere Levieten gaan hen helpen.","facts":[
+{"icon":"people","label":"Eerstgeborene","value":"Het eerste kind; hier gaat het om de jongens"},
+{"icon":"hand","label":"Lossen","value":"Vrijkopen door een prijs te betalen"}]},
+{"t":"mc","stage":"Context","id":"boek-numeri_3_context","kind":"Meerkeuze","q":"Wat betekent iemand lossen?","options":["Hem vrijkopen met een prijs","Hem wegsturen uit het kamp","Hem als priester aanstellen"],"answer":0,"exp":"In dit hoofdstuk wordt geld betaald om eerstgeborenen te lossen (3:46-48).","passage":{"chapter":3,"from":46,"to":48}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Numeri 3","scenes":[
+{"title":"De zonen van Aäron","ref":"Numeri 3:1-4","icon":"warning","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Aäron had vier zonen die tot priester waren gezalfd. Twee van hen, Nadab en Abihu, zijn gestorven toen zij vreemd vuur voor de HEER brachten."},
+{"k":"text","text":"Vreemd vuur is vuur dat niet mocht, een offer op een manier die God niet had gevraagd. Eleazar en Ithamar doen nu het werk van priester."}]},
+{"title":"Helpers voor de priester","ref":"Numeri 3:5-10","icon":"hand","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"De HEER zegt: breng de stam Levi bij Aäron. De Levieten moeten hem helpen en zorgen voor de tent en alles wat daarbij hoort."},
+{"k":"text","text":"Het priesterwerk zelf blijft bij Aäron en zijn zonen. Een ander die zomaar dichterbij komt, wordt met de dood gestraft."},
+{"k":"ask","q":"Wat is de taak van de Levieten?","options":["Zelf alle offers als priester brengen","Aäron helpen bij de zorg voor de tent","Vooraan meevechten in het leger"],"answer":1,"reply":"Zij staan naast de priesters als helpers. Het werk bij de heilige tent is verdeeld."}]},
+{"title":"In plaats van","ref":"Numeri 3:11-13","icon":"heart","place":"Egypte","visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"God zegt dat elke eerstgeborene van Hem is. Dat gaat terug op Egypte: toen stierven de eerstgeborenen daar, maar die van Israël werden voor God apart gezet."},
+{"k":"text","text":"Nu neemt God de Levieten in hun plaats. Eén hele stam dient Hem, in plaats van de eerste zoon uit elk gezin."},
+{"k":"ask","q":"In wiens plaats komen de Levieten?","options":["In plaats van de priesters","In plaats van de oudste leiders","In plaats van de eerstgeborenen"],"answer":2,"reply":"Het is een ruil: de Levieten zijn van God, zoals de eerstgeborenen van Hem waren."}]},
+{"title":"Drie families, drie taken","ref":"Numeri 3:14-39","icon":"house","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Mozes telt de Levieten vanaf een maand oud. Zij vormen drie families: Gerson, Kahath en Merari."},
+{"k":"text","text":"Gerson zorgt voor de kleden van de tent. Kahath voor de heilige voorwerpen, zoals de ark en de tafel. Merari voor het houtwerk en de pilaren."},
+{"k":"text","text":"Elke familie krijgt een eigen kant van de tent om te kamperen. Mozes, Aäron en diens zonen staan aan de oostkant, voor de ingang."}]},
+{"title":"De rekening klopt","ref":"Numeri 3:40-51","icon":"scroll","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Dan telt Mozes de eerstgeborenen van Israël. Het zijn er iets meer dan er Levieten zijn."},
+{"k":"text","text":"Voor wie overblijft, wordt een bedrag in zilver betaald aan Aäron en zijn zonen. Zo wordt niemand vergeten."}]}]},
+{"t":"read","stage":"Lezen","wise":"Twee keer hoor je dat iets in de plaats van iets anders komt. Lees wie voor wie in de plaats komt.","passages":[{"chapter":3,"from":5,"to":13},{"chapter":3,"from":44,"to":51}]},
+{"t":"mc","stage":"Begrip","id":"boek-numeri_3_over","kind":"Meerkeuze","q":"Er zijn meer eerstgeborenen dan Levieten. Wat gebeurt er met dat verschil?","options":["Voor hen wordt geld betaald","Zij worden alsnog Leviet","Zij moeten het kamp verlaten"],"answer":0,"exp":"De overschietende eerstgeborenen worden gelost met zilver (3:46-48).","passage":{"chapter":3,"from":46,"to":48}},
+{"t":"match","stage":"Begrip","id":"boek-numeri_3_koppel","pairs":[["De familie Gerson","de kleden van de tent"],["De familie Kahath","de ark en de tafel"],["De familie Merari","het houtwerk en de pilaren"]],"exp":"Elke familie van Levi heeft een eigen deel van de heilige tent (3:25-26, 31, 36-37).","passage":{"chapter":3,"from":25,"to":37}},
+{"t":"mc","stage":"Begrip","id":"boek-numeri_3_waar","kind":"Waar of onwaar","q":"Ieder mag zelf het priesterwerk doen als hij dat wil.","options":["Waar","Onwaar"],"answer":1,"exp":"Alleen Aäron en zijn zonen mogen priester zijn (3:10).","passage":{"chapter":3,"from":10,"to":10}},
+{"t":"mc","stage":"Begrip","id":"boek-numeri_3_denk","kind":"Denkvraag","q":"Waarom zegt God dat de Levieten van Hem zijn?","options":["Omdat Levi de grootste stam is","Omdat zij de plaats van de eerstgeborenen innemen","Omdat Mozes hen zelf heeft uitgekozen"],"answer":1,"exp":"God maakt aanspraak op de eerstgeborenen en neemt de Levieten in hun plaats (3:12-13).","passage":{"chapter":3,"from":12,"to":13}},
+{"t":"info","stage":"Verdieping","title":"De nacht in Egypte","body":"Bij de uittocht zei God al dat de eerstgeborenen van Israël voor Hem apart gezet moesten worden. Numeri 3 pakt die draad op: de redding uit Egypte heeft gevolgen voor hoe het volk nu leeft en dient.","passages":[{"book":"Exodus","chapter":13,"from":2,"to":2}]},
+{"t":"reflect","stage":"Verdieping","q":"De Levieten deden werk ten behoeve van alle anderen. Wie doet er voor jou werk dat je bijna vanzelf vindt?"}
+]}

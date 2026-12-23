@@ -1,0 +1,314 @@
+{
+ "title": "Het jaar met zijn feesten",
+ "chapter": 23,
+ "book": "Leviticus",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "De feestkalender van Israël",
+   "body": "Dit hoofdstuk noemt vaste tijden waarop Israël samenkomt voor de HEER. Ze volgen het jaar, van het voorjaar tot na de oogst. Joden vieren deze feesten nog steeds.",
+   "facts": [
+    {
+     "icon": "calendar",
+     "label": "Vaste tijden",
+     "value": "Dagen en feesten die God aanwijst"
+    },
+    {
+     "icon": "people",
+     "label": "Samenkomst",
+     "value": "Een heilig moment waarop het volk bijeenkomt"
+    },
+    {
+     "icon": "grain",
+     "label": "Oogst",
+     "value": "Veel feesten hangen samen met het land en zijn opbrengst"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-leviticus_23_context",
+   "kind": "Meerkeuze",
+   "q": "Van wie zijn de feesten in dit hoofdstuk volgens de tekst?",
+   "options": [
+    "Van de priesters",
+    "Van de HEER",
+    "Van de oudste van elke familie"
+   ],
+   "answer": 1,
+   "exp": "God noemt ze Zijn vaste feesttijden (23:2).",
+   "passage": {
+    "chapter": 23,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Leviticus 23",
+   "scenes": [
+    {
+     "title": "Rust en bevrijding",
+     "ref": "Leviticus 23:1-8",
+     "icon": "calendar",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het begint met de sabbat. Zes dagen wordt er gewerkt, de zevende dag is voor rust. Dat geldt in elk huis."
+      },
+      {
+       "k": "text",
+       "text": "In het voorjaar komt Pascha, met daarna het feest van de ongezuurde broden. Ongezuurd brood is brood zonder zuurdesem, dat niet rijst."
+      },
+      {
+       "k": "ask",
+       "q": "Wat gebeurt er op de sabbat?",
+       "options": [
+        "Er wordt geoogst voor de priesters",
+        "Er wordt geen werk gedaan",
+        "Het volk trekt naar een ander land"
+       ],
+       "answer": 1,
+       "reply": "De rust is er voor iedereen, thuis in alle woonplaatsen."
+      }
+     ]
+    },
+    {
+     "title": "Van eerste schoof tot brood",
+     "ref": "Leviticus 23:9-22",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "In het beloofde land brengt Israël de eerste schoof van de oogst naar de priester. Een schoof is een bundel halmen. Eerder eet niemand van het nieuwe graan."
+      },
+      {
+       "k": "text",
+       "text": "Daarna telt het volk zeven weken. Dan volgt weer een feest, met twee broden van het nieuwe graan. Dit heet het Wekenfeest of Pinksterfeest."
+      },
+      {
+       "k": "text",
+       "text": "Midden in deze regels staat iets over armen en vreemdelingen. Wie oogst, laat de hoeken van het veld staan."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 23,
+        "from": 22,
+        "to": 22
+       }
+      }
+     ]
+    },
+    {
+     "title": "Klank en verzoening",
+     "ref": "Leviticus 23:23-32",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "In de zevende maand komt eerst een rustdag met luide klank. Joden kennen die dag nu als Rosj Hasjana, het nieuwjaar."
+      },
+      {
+       "k": "text",
+       "text": "Kort daarna is de Grote Verzoendag. Het volk werkt niet en verootmoedigt zich: het buigt zich klein voor God, vaak door te vasten. Er wordt verzoening gedaan."
+      },
+      {
+       "k": "ask",
+       "q": "Waar draait de Grote Verzoendag om?",
+       "options": [
+        "Om het vieren van de oogst",
+        "Om het kiezen van nieuwe priesters",
+        "Om verzoening voor het volk bij God"
+       ],
+       "answer": 2,
+       "reply": "Het is een ernstige dag. Wat tussen God en het volk staat, wordt weggedaan."
+      }
+     ]
+    },
+    {
+     "title": "Wonen in hutten",
+     "ref": "Leviticus 23:33-44",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Na de oogst volgt het Loofhuttenfeest. Zeven dagen wonen de Israëlieten in hutten en zijn ze blij voor God, met takken van mooie bomen."
+      },
+      {
+       "k": "text",
+       "text": "Zo weten latere generaties dat God het volk in hutten liet wonen toen Hij het uit Egypte haalde."
+      },
+      {
+       "k": "ask",
+       "q": "Waaraan herinneren de hutten?",
+       "options": [
+        "Aan de tijd na de uittocht uit Egypte",
+        "Aan het bouwen van het heiligdom",
+        "Aan een oorlog in het beloofde land"
+       ],
+       "answer": 0,
+       "reply": "Ook wie later in een stevig huis woont, beleeft het zo opnieuw."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-leviticus_23_volgorde",
+   "q": "Zet de feesten in de volgorde van het hoofdstuk",
+   "items": [
+    "Pascha",
+    "Het Wekenfeest",
+    "De Grote Verzoendag",
+    "Het Loofhuttenfeest"
+   ],
+   "exp": "Van het voorjaar (23:5) tot na de oogst in de zevende maand (23:34).",
+   "passage": {
+    "chapter": 23,
+    "from": 4,
+    "to": 36
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek bij het Loofhuttenfeest wat het volk doet en waarom. Let ook op de vreugde.",
+   "passages": [
+    {
+     "chapter": 23,
+     "from": 39,
+     "to": 43
+    },
+    {
+     "chapter": 23,
+     "from": 22,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-leviticus_23_akker",
+   "kind": "Meerkeuze",
+   "q": "Waarom maait een boer zijn veld niet helemaal af?",
+   "options": [
+    "De rest is voor de arme en de vreemdeling",
+    "De rest wordt op het altaar verbrand",
+    "De rest moet in de grond verrotten"
+   ],
+   "answer": 0,
+   "exp": "Wie weinig heeft, kan zo ook eten van de oogst (23:22).",
+   "passage": {
+    "chapter": 23,
+    "from": 22,
+    "to": 22
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-leviticus_23_eerst",
+   "kind": "Waar of onwaar",
+   "q": "Israël mag eerst gewoon van het nieuwe graan eten en daarna pas de eerste schoof brengen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Eerst gaat de gave naar God, dan eet het volk (23:14).",
+   "passage": {
+    "chapter": 23,
+    "from": 10,
+    "to": 14
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-leviticus_23_koppel",
+   "pairs": [
+    [
+     "Sabbat",
+     "de vaste rustdag"
+    ],
+    [
+     "Grote Verzoendag",
+     "verzoening en jezelf klein maken"
+    ],
+    [
+     "Loofhuttenfeest",
+     "wonen in hutten"
+    ]
+   ],
+   "exp": "Elk moment heeft een eigen betekenis.",
+   "passage": {
+    "chapter": 23,
+    "from": 3,
+    "to": 43
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-leviticus_23_denk",
+   "kind": "Denkvraag",
+   "q": "Wat leert deze feestkalender over het leven van Israël?",
+   "options": [
+    "God hoort alleen bij het heiligdom",
+    "Werk, oogst en geschiedenis hebben allemaal met God te maken",
+    "Feesten zijn er vooral om te handelen"
+   ],
+   "answer": 1,
+   "exp": "Rust, oogst en bevrijding komen allemaal terug in de vaste tijden.",
+   "passage": {
+    "chapter": 23,
+    "from": 37,
+    "to": 43
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Pascha en Pinksteren later",
+   "body": "Paulus noemt Christus ons Pascha. En op de dag van het Pinksterfeest zijn de leerlingen van Jezus bij elkaar, wanneer de Heilige Geest komt. Zo krijgen deze dagen voor christenen een extra betekenis.",
+   "passages": [
+    {
+     "book": "1 Korinthe",
+     "chapter": 5,
+     "from": 7,
+     "to": 7
+    },
+    {
+     "book": "Handelingen",
+     "chapter": 2,
+     "from": 1,
+     "to": 4
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Israël had vaste momenten om te rusten en te gedenken. Welk moment in jouw jaar helpt je om stil te staan?"
+  }
+ ]
+}

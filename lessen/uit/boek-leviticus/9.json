@@ -16,7 +16,7 @@
 {"k":"ask","q":"In welke volgorde brengt Aäron de offers?","options":["Eerst voor het volk, dan voor zichzelf","Alles tegelijk, zonder verschil","Eerst voor zichzelf, dan voor het volk"],"answer":2,"reply":"Wie namens anderen bij God komt, moet eerst zelf verzoend zijn."}]},
 {"title":"Zegen en vuur","ref":"Leviticus 9:22-24","icon":"hand","place":null,"visual":"none","mapPlaces":[],"beats":[
 {"k":"text","text":"Aäron heft zijn handen op en zegent het volk. Zegenen is: Gods goede gaven over mensen uitspreken. Daarna gaan Mozes en Aäron de tent in."},
-{"k":"text","text":"Als zij naar buiten komen, zegenen zij het volk. Dan verschijnt de heerlijkheid van de HEER aan iedereen. Zijn grootheid wordt zichtbaar."},
+{"k":"text","text":"Als zij naar buiten komen, zegenen zij het volk. Dan verschijnt de heerlijkheid van de HEER aan iedereen. Zijn grootheid wordt zichtbaar. Er komt vuur van de HEER, en het volk juicht en buigt diep neer."},
 {"k":"verse","passage":{"chapter":9,"from":24,"to":24}}]}]},
 {"t":"order","stage":"Gedachtegang","id":"boek-leviticus_9_volgorde","q":"Zet deze dag in de goede volgorde","items":["Aäron offert voor zichzelf","Aäron offert voor het volk","Aäron zegent het volk","Vuur komt van de HEER"],"exp":"Eerst de offers voor Aäron (8-14), dan die voor het volk (15-21), dan de zegen (22-23) en het vuur (24).","passage":{"chapter":9,"from":8,"to":24}},
 {"t":"read","stage":"Lezen","wise":"Let op het slot: wat doet Aäron met zijn handen, en hoe reageert het volk op wat het ziet?","passages":[{"chapter":9,"from":1,"to":7},{"chapter":9,"from":22,"to":24}]},

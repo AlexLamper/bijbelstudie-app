@@ -1,0 +1,318 @@
+{
+ "title": "Rust voor het land, vrijheid",
+ "chapter": 25,
+ "book": "Leviticus",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Van wie is het land?",
+   "body": "God spreekt bij de berg Sinaï over het leven in het land dat Israël krijgt. Het gaat over rust voor de akkers, over armoede en over mensen die zichzelf moeten verkopen.",
+   "facts": [
+    {
+     "icon": "calendar",
+     "label": "Sabbatsjaar",
+     "value": "Elk zevende jaar rust voor het land"
+    },
+    {
+     "icon": "crown",
+     "label": "Jubeljaar",
+     "value": "Het vijftigste jaar, met herstel en vrijheid"
+    },
+    {
+     "icon": "hand",
+     "label": "Losser",
+     "value": "Een familielid dat iets of iemand terugkoopt"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-leviticus_25_context",
+   "kind": "Meerkeuze",
+   "q": "Wat doet een losser?",
+   "options": [
+    "Hij verkoopt land voor de hoogste prijs",
+    "Hij koopt voor familie terug wat verloren ging",
+    "Hij leidt de dienst bij het altaar"
+   ],
+   "answer": 1,
+   "exp": "Een losser komt op voor een verarmd familielid (25:25).",
+   "passage": {
+    "chapter": 25,
+    "from": 25,
+    "to": 25
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Leviticus 25",
+   "scenes": [
+    {
+     "title": "Een jaar rust",
+     "ref": "Leviticus 25:1-7",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Zes jaar zaait en oogst Israël. In het zevende jaar rust het land: niet zaaien en geen wijngaard snoeien."
+      },
+      {
+       "k": "text",
+       "text": "Wat vanzelf groeit, is eten voor de eigenaar, zijn knechten, de vreemdeling en ook de dieren."
+      }
+     ]
+    },
+    {
+     "title": "Het jubeljaar",
+     "ref": "Leviticus 25:8-22",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Na zeven keer zeven jaar klinkt op de Grote Verzoendag de bazuin, een hoorn. Dan begint het jubeljaar. Er wordt vrijheid uitgeroepen en families krijgen hun grond terug."
+      },
+      {
+       "k": "text",
+       "text": "Wie grond koopt, betaalt daarom voor het aantal oogsten tot het jubeljaar. Niemand mag de ander uitbuiten."
+      },
+      {
+       "k": "text",
+       "text": "En wat moet je eten zonder te zaaien? God belooft dat Hij van tevoren genoeg oogst geeft."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom wordt land goedkoper vlak voor het jubeljaar?",
+       "options": [
+        "De koper krijgt dan nog maar weinig oogsten",
+        "De grond is dan niet meer vruchtbaar",
+        "De priesters verbieden hoge prijzen voor alles"
+       ],
+       "answer": 0,
+       "reply": "Je koopt eigenlijk de oogsten, niet de grond voor altijd."
+      }
+     ]
+    },
+    {
+     "title": "Helpen wie arm wordt",
+     "ref": "Leviticus 25:23-38",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 25,
+        "from": 23,
+        "to": 23
+       }
+      },
+      {
+       "k": "text",
+       "text": "Verkoopt iemand uit armoede grond, dan kan een familielid die terugkopen. Voor huizen in een stad met een muur gelden andere regels, en voor de Levieten ook."
+      },
+      {
+       "k": "text",
+       "text": "Een arme help je om te blijven leven. Je vraagt hem geen rente en maakt geen winst op zijn eten."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom mag land niet voor altijd verkocht worden?",
+       "options": [
+        "Omdat het van de koning is",
+        "Omdat het van God is",
+        "Omdat niemand geld genoeg heeft"
+       ],
+       "answer": 1,
+       "reply": "De Israëlieten wonen er als gasten bij Hem."
+      }
+     ]
+    },
+    {
+     "title": "Dienen en slavernij",
+     "ref": "Leviticus 25:39-55",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een arme Israëliet kan zichzelf verkopen. Hij mag niet als slaaf behandeld worden, maar werkt als een knecht. In het jubeljaar gaat hij met zijn kinderen vrij."
+      },
+      {
+       "k": "text",
+       "text": "Voor mensen uit andere volken is het anders. Zij mochten wel als slaaf gekocht worden. Zij waren bezit, gingen over op de kinderen en kregen in het jubeljaar geen vrijheid."
+      },
+      {
+       "k": "ask",
+       "q": "Voor wie brengt het jubeljaar volgens deze regels vrijheid?",
+       "options": [
+        "Voor alle slaven in het land",
+        "Voor de Israëliet die zich verkocht heeft",
+        "Voor niemand die in dienst is"
+       ],
+       "answer": 1,
+       "reply": "De slaven uit andere volken vallen erbuiten. Dat staat er zonder omweg."
+      },
+      {
+       "k": "text",
+       "text": "Ook bij een rijke vreemdeling kan een Israëliet terechtkomen. Dan mag familie hem vrijkopen. God zegt: de Israëlieten zijn Mijn dienaren."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-leviticus_25_volgorde",
+   "q": "Zet de jaren in de goede volgorde",
+   "items": [
+    "Zes jaar zaaien en oogsten",
+    "Een jaar rust voor het land",
+    "Dit zeven keer herhalen",
+    "Het jubeljaar met vrijheid"
+   ],
+   "exp": "Zo bouwt het hoofdstuk het op (25:3-10).",
+   "passage": {
+    "chapter": 25,
+    "from": 3,
+    "to": 10
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees wat er voor de ene groep wel geldt en voor de andere niet. Het is geen makkelijk stuk.",
+   "passages": [
+    {
+     "chapter": 25,
+     "from": 8,
+     "to": 10
+    },
+    {
+     "chapter": 25,
+     "from": 39,
+     "to": 46
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-leviticus_25_arme",
+   "kind": "Meerkeuze",
+   "q": "Hoe moet je omgaan met een familielid of volksgenoot die arm wordt?",
+   "options": [
+    "Hem steunen zonder rente te vragen",
+    "Hem geld lenen en er winst op maken",
+    "Hem wegsturen uit het land"
+   ],
+   "answer": 0,
+   "exp": "Het doel is dat hij bij jou kan blijven leven (25:35-37).",
+   "passage": {
+    "chapter": 25,
+    "from": 35,
+    "to": 37
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-leviticus_25_slaaf",
+   "kind": "Waar of onwaar",
+   "q": "Volgens dit hoofdstuk mocht Israël niemand als slaaf bezitten.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Mensen uit andere volken mochten wel als slaaf gekocht en geërfd worden (25:44-46).",
+   "passage": {
+    "chapter": 25,
+    "from": 44,
+    "to": 46
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-leviticus_25_koppel",
+   "pairs": [
+    [
+     "Sabbatsjaar",
+     "de akker rust"
+    ],
+    [
+     "Jubeljaar",
+     "grond gaat terug naar de familie"
+    ],
+    [
+     "Losser",
+     "koopt terug voor een familielid"
+    ]
+   ],
+   "exp": "Zo kan een familie opnieuw beginnen.",
+   "passage": {
+    "chapter": 25,
+    "from": 4,
+    "to": 28
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-leviticus_25_denk",
+   "kind": "Denkvraag",
+   "q": "Welke gedachte zit achter het jubeljaar?",
+   "options": [
+    "Wie rijk is, mag altijd rijker worden",
+    "Armoede hoeft niet voor altijd te duren",
+    "Grond is alleen iets voor priesters"
+   ],
+   "answer": 1,
+   "exp": "Wie zijn grond kwijtraakt, krijgt die uiteindelijk terug (25:28).",
+   "passage": {
+    "chapter": 25,
+    "from": 23,
+    "to": 28
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een moeilijke grens",
+   "body": "Vrijheid voor de een en blijvende slavernij voor de ander: dat schuurt, en terecht. Latere slavenhouders hebben zich op teksten als deze beroepen. Anderen streden juist met de Bijbel in de hand tegen slavernij."
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een jaar van de Heer",
+   "body": "In Nazareth leest Jezus uit Jesaja over vrijheid en een jaar van de Heer. Hij zegt dat dit woord nu vervuld is. Veel uitleggers horen daarin een echo van het jubeljaar.",
+   "passages": [
+    {
+     "book": "Lukas",
+     "chapter": 4,
+     "from": 17,
+     "to": 21
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Het jubeljaar geeft mensen een nieuw begin. Waar gun jij iemand een nieuwe kans?"
+  }
+ ]
+}

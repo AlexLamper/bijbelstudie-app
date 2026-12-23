@@ -1,0 +1,243 @@
+{
+ "title": "Ruimte maken voor God",
+ "chapter": 5,
+ "book": "Numeri",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Voor je begint",
+   "body": "God woont midden in het kamp. Dit hoofdstuk gaat over drie dingen die daarbij niet passen of onduidelijk zijn: onreinheid, schade aan een ander en wantrouwen in een huwelijk.",
+   "facts": [
+    {
+     "icon": "water",
+     "label": "Onrein",
+     "value": "Tijdelijk niet geschikt om dicht bij het heilige te komen; dat is niet hetzelfde als slecht"
+    },
+    {
+     "icon": "warning",
+     "label": "Vooraf",
+     "value": "Het laatste deel is voor lezers van nu moeilijk"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-numeri_5_context",
+   "kind": "Waar of onwaar",
+   "q": "Wie onrein is, heeft in de Bijbel altijd iets slechts gedaan.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Onreinheid kan ook komen door ziekte of door een dode aan te raken. Het gaat om geschiktheid voor het heiligdom (5:2).",
+   "passage": {
+    "chapter": 5,
+    "from": 2,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Numeri 5",
+   "scenes": [
+    {
+     "title": "Buiten het kamp",
+     "ref": "Numeri 5:1-4",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Mensen met een ernstige huidziekte of een andere lichamelijke onreinheid moeten een tijd buiten het kamp blijven. Ook wie door een dode onrein is."
+      },
+      {
+       "k": "text",
+       "text": "De reden staat erbij: God woont midden in het kamp. De regel geldt voor mannen en vrouwen, en het volk voert hem uit."
+      },
+      {
+       "k": "ask",
+       "q": "Welke reden geeft de tekst voor deze regel?",
+       "options": [
+        "God woont midden in het kamp",
+        "Het kamp is te vol geworden",
+        "Mozes wil alleen soldaten houden"
+       ],
+       "answer": 0,
+       "reply": "Het draait om Gods aanwezigheid. Daar hoort zorg en eerbied bij."
+      }
+     ]
+    },
+    {
+     "title": "Weer goedmaken",
+     "ref": "Numeri 5:5-10",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Als een man of vrouw iemand tekortdoet, is dat ook ontrouw aan de HEER. De eerste stap is eerlijk zeggen wat je deed. Dat heet belijden."
+      },
+      {
+       "k": "text",
+       "text": "Daarna geef je alles terug, met een vijfde deel extra. Is de benadeelde er niet meer en ook geen familielid, dan gaat het naar de priester."
+      },
+      {
+       "k": "ask",
+       "q": "Wat hoort er volgens dit stuk bij schuld belijden?",
+       "options": [
+        "Er daarna nooit meer over praten",
+        "De schade vergoeden, met iets extra",
+        "Het kamp voor altijd verlaten"
+       ],
+       "answer": 1,
+       "reply": "Woorden alleen zijn niet genoeg. De ander moet terugkrijgen wat hem toekomt, en nog wat meer."
+      }
+     ]
+    },
+    {
+     "title": "Wantrouwen in een huwelijk",
+     "ref": "Numeri 5:11-31",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "mapPlaces": [],
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een man verdenkt zijn vrouw van ontrouw, maar er is geen getuige. Hij brengt haar bij de priester. Zij zweert een eed en drinkt water, en God beslist."
+      },
+      {
+       "k": "text",
+       "text": "Is zij onschuldig, dan gaat zij vrijuit en kan zij kinderen krijgen. Is zij schuldig, dan draagt zij de gevolgen."
+      },
+      {
+       "k": "text",
+       "text": "Voor lezers van nu is dit moeilijk: alleen de vrouw wordt zo getest. Veel uitleggers wijzen erop dat de man niet zelf mag straffen. De vraag blijft schuren."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Er komen twee verschillende problemen langs. Let bij het tweede op de volgorde: wat moet iemand eerst zeggen, en wat daarna doen?",
+   "passages": [
+    {
+     "chapter": 5,
+     "from": 1,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_5_extra",
+   "kind": "Meerkeuze",
+   "q": "Iemand heeft een ander benadeeld. Wat geeft hij terug?",
+   "options": [
+    "Alleen de helft van de schade",
+    "De schade, en daarbovenop nog een deel",
+    "Niets, als hij een offer brengt"
+   ],
+   "answer": 1,
+   "exp": "Hij geeft het volle bedrag terug en doet er een vijfde bij (5:7).",
+   "passage": {
+    "chapter": 5,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-numeri_5_koppel",
+   "pairs": [
+    [
+     "Wie door een dode onrein is",
+     "blijft buiten het kamp"
+    ],
+    [
+     "Wie een ander benadeelde",
+     "belijdt en vergoedt"
+    ],
+    [
+     "Een man die zijn vrouw verdenkt",
+     "brengt haar bij de priester"
+    ]
+   ],
+   "exp": "Drie situaties uit dit hoofdstuk, elk met een eigen weg (5:2, 7 en 15).",
+   "passage": {
+    "chapter": 5,
+    "from": 2,
+    "to": 15
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_5_priester",
+   "kind": "Meerkeuze",
+   "q": "De benadeelde is er niet meer en heeft geen familie. Waar gaat de vergoeding heen?",
+   "options": [
+    "Naar de priester",
+    "Terug naar wie de schade deed",
+    "Naar de leider van de stam"
+   ],
+   "answer": 0,
+   "exp": "Dan is het voor de HEER en komt het bij de priester (5:8).",
+   "passage": {
+    "chapter": 5,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-numeri_5_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom noemt de tekst schade aan een mens ook zonde tegen de HEER?",
+   "options": [
+    "Omdat God niets geeft om de ander",
+    "Omdat alleen de priester schade kan lijden",
+    "Omdat God zich aantrekt hoe mensen elkaar behandelen"
+   ],
+   "answer": 2,
+   "exp": "Wie een mens tekortdoet, is ontrouw aan de HEER. Daarom horen belijden en teruggeven bij elkaar (5:6-7).",
+   "passage": {
+    "chapter": 5,
+    "from": 6,
+    "to": 7
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Teruggeven in de praktijk",
+   "body": "Eeuwen later belooft de tollenaar Zacheüs aan Jezus dat hij vier keer zoveel teruggeeft aan wie hij heeft bedrogen. Ook daar is spijt iets wat je kunt zien.",
+   "passages": [
+    {
+     "book": "Lukas",
+     "chapter": 19,
+     "from": 8,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Is er iets wat je niet alleen met woorden, maar ook met een daad zou kunnen rechtzetten?"
+  }
+ ]
+}

@@ -13,15 +13,15 @@
 {"title":"Eerst een bode","ref":"Maleachi 3:1-5","icon":"road","place":"Jeruzalem","visual":"none","beats":[
 {"k":"text","text":"God kondigt aan dat Hij een bode stuurt om de weg klaar te maken. Daarna komt de Heer die zij zoeken naar zijn tempel."},
 {"k":"text","text":"Die komst is niet alleen prettig. Hij is als het vuur waarmee een smid zilver zuiver maakt, en als zeep die kleren schoon wast."},
-{"k":"text","text":"Eerst worden de priesters gezuiverd, zodat hun offers weer goed zijn. God treedt ook op tegen bedrog en overspel, en tegen mensen die arbeiders, weduwen, wezen en vreemdelingen onrecht doen."},
+{"k":"text","text":"Eerst worden de priesters gezuiverd, zodat hun offers weer goed zijn. God treedt ook op tegen toverij, overspel en valse eden, en tegen mensen die arbeiders, weduwen, wezen en vreemdelingen onrecht doen."},
 {"k":"ask","q":"Waarom wordt God vergeleken met het vuur van een smid?","options":["Hij wil het slechte verwijderen, zodat het zuivere overblijft","Hij wil de tempel van Jeruzalem in brand steken"],"answer":0,"reply":"Een smid verhit zilver om het vuil eruit te halen. Zo wil God de dienaren van de tempel reinigen."}]},
 {"title":"God verandert niet","ref":"Maleachi 3:6-9","icon":"heart","place":null,"visual":"none","beats":[
-{"k":"text","text":"God zegt dat Hij niet verandert. Daarom is het volk van Jakob niet ten onder gegaan, al luistert het al heel lang niet."},
+{"k":"text","text":"God zegt dat Hij niet verandert. Daarom is het volk van Jakob niet ten onder gegaan, hoewel het al heel lang niet luistert."},
 {"k":"verse","passage":{"chapter":3,"from":7,"to":7}},
 {"k":"text","text":"Het volk vraagt hoe het moet terugkeren. God noemt iets concreets: zij beroven Hem, want ze houden de tienden en gaven achter."}]},
 {"title":"Stel Mij op de proef","ref":"Maleachi 3:10-12","icon":"grain","place":null,"visual":"none","beats":[
 {"k":"text","text":"God vraagt om alle tienden naar de tempel te brengen, zodat daar eten is. Israël mag Hem hierin op de proef stellen."},
-{"k":"text","text":"Hij belooft regen en overvloed, en bescherming van de oogst. Dit is gezegd tegen Israël, een volk van boeren met een eigen land. Over geven vandaag denken christenen verschillend."}]},
+{"k":"text","text":"Hij belooft grote overvloed en bescherming van de oogst. Dit is gezegd tegen Israël, een volk van boeren met een eigen land. Over geven vandaag denken christenen verschillend."}]},
 {"title":"Heeft het zin?","ref":"Maleachi 3:13-18","icon":"book","place":null,"visual":"none","beats":[
 {"k":"text","text":"Sommigen zeggen dat God dienen niets oplevert. Ze zien dat trotse mensen en kwaaddoeners het goed hebben."},
 {"k":"text","text":"Er zijn ook mensen die eerbied voor God hebben. Zij praten met elkaar. God luistert, en hun namen komen in een gedenkboek."},
@@ -29,7 +29,7 @@
 {"k":"text","text":"Op Gods dag zal weer te zien zijn wie Hem dient en wie niet."},
 {"k":"ask","q":"Wat doet God als de mensen met eerbied met elkaar praten?","options":["Hij zwijgt en kijkt niet naar hen om","Hij luistert en onthoudt wie zij zijn"],"answer":1,"reply":"Het gedenkboek is een beeld: God vergeet hen niet."}]}]},
 {"t":"order","stage":"Gedachtegang","id":"boek-maleachi_3_volgorde","q":"Zet de gedachten van Maleachi 3 in de goede volgorde","items":["Een bode maakt de weg klaar","God roept het volk om terug te keren","Het volk moet de tienden brengen","God onthoudt wie eerbied voor Hem heeft"],"exp":"Eerst de bode (1), dan de oproep (7), de tienden (8-10) en het gedenkboek (16).","passage":{"chapter":3,"from":1,"to":18}},
-{"t":"read","stage":"Lezen","wise":"Lees eerst wat sommige mensen over God zeggen, en daarna wat anderen doen. Vergelijk die twee houdingen.","passages":[{"chapter":3,"from":1,"to":7},{"chapter":3,"from":13,"to":18}]},
+{"t":"read","stage":"Lezen","wise":"Let in het tweede stuk op wat sommige mensen over God zeggen, en op wat anderen doen. Vergelijk die twee houdingen.","passages":[{"chapter":3,"from":1,"to":7},{"chapter":3,"from":13,"to":18}]},
 {"t":"mc","stage":"Begrip","id":"boek-maleachi_3_bode","kind":"Meerkeuze","q":"Wat is de taak van de bode?","options":["De tienden ophalen bij het volk","De weg klaarmaken voordat God komt","De priesters uit de tempel wegsturen"],"answer":1,"exp":"De bode gaat vooruit, zoals iemand die een hoge gast aankondigt (3:1).","passage":{"chapter":3,"from":1,"to":1}},
 {"t":"mc","stage":"Begrip","id":"boek-maleachi_3_klacht","kind":"Meerkeuze","q":"Waarom vinden sommigen dat God dienen geen zin heeft?","options":["Zij zien dat kwaaddoeners het goed hebben","De tempel is voor hen gesloten","Zij hebben nooit van God gehoord"],"answer":0,"exp":"Trotse en slechte mensen lijken ermee weg te komen. Daarom vragen zij wat trouw oplevert.","passage":{"chapter":3,"from":14,"to":15}},
 {"t":"mc","stage":"Begrip","id":"boek-maleachi_3_denk","kind":"Denkvraag","q":"Waarom is het volk niet ten onder gegaan?","options":["Omdat het altijd trouw is gebleven","Omdat de vijanden te zwak waren","Omdat God niet verandert"],"answer":2,"exp":"Het volk is al lang afgedwaald. Dat het er nog is, komt door wie God is (3:6).","passage":{"chapter":3,"from":6,"to":7}},
