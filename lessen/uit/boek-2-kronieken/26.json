@@ -111,7 +111,7 @@
       },
       {
        "k": "text",
-       "text": "Uzzia wordt kwaad. Op dat moment komt er een huidziekte, melaatsheid, op zijn voorhoofd. Hij moet de tempel uit."
+       "text": "Uzzia wordt kwaad. Op dat moment komt er een huidziekte, melaatsheid, op zijn voorhoofd. De schrijver zegt dat de HEER hem treft. Hij moet de tempel uit."
       },
       {
        "k": "text",
@@ -153,7 +153,7 @@
   {
    "t": "read",
    "stage": "Lezen",
-   "wise": "Kijk naar het woordje maar aan het begin. Wat verandert er vanaf dat punt?",
+   "wise": "Zoek het punt waar het verhaal omslaat. Wat doet Uzzia dan, en wat volgt daarop?",
    "passages": [
     {
      "chapter": 26,
@@ -226,7 +226,7 @@
    "pairs": [
     [
      "Zacharia",
-     "Leeft als Uzzia God zoekt"
+     "Leeft in de tijd dat Uzzia God zoekt"
     ],
     [
      "Azaria",
@@ -248,7 +248,7 @@
    "t": "info",
    "stage": "Verdieping",
    "title": "Het jaar dat Uzzia stierf",
-   "body": "De profeet Jesaja ziet God op een hoge troon in het jaar waarin Uzzia sterft. Een aardse koning gaat heen, de HEER regeert. In dit hoofdstuk hoort ziekte bij deze ene daad. Het zegt niets over iedere zieke.",
+   "body": "De profeet Jesaja ziet God op een hoge troon in het jaar waarin Uzzia sterft. Een aardse koning gaat heen, de HEER regeert. Zijn ziekte hoort hier bij die ene daad. Dat zegt niet dat ziekte altijd een straf is.",
    "passages": [
     {
      "book": "Jesaja",

@@ -153,7 +153,7 @@
   {
    "t": "read",
    "stage": "Lezen",
-   "wise": "Let op de verschillende soorten hulp rond David. Wie werkt met zijn handen, en wie met zijn hoofd?",
+   "wise": "Vergelijk het werk op het land met dat van de mensen dicht bij de koning. Wat heeft David aan elk van hen?",
    "passages": [
     {
      "chapter": 27,
@@ -205,22 +205,22 @@
    "id": "boek-1-kronieken_27_koppel",
    "pairs": [
     [
-     "Jonathan",
-     "Oom, raadgever en schrijver"
+     "De legerafdelingen",
+     "Doen om de beurt een maand dienst"
     ],
     [
-     "Joab",
-     "Aanvoerder van het leger"
+     "Het bezit van de koning",
+     "Elk onderdeel heeft een beheerder"
     ],
     [
-     "Jehiel",
-     "Zorgt voor de zonen van de koning"
+     "De raadgevers",
+     "Helpen de koning bij keuzes"
     ]
    ],
    "exp": "Ook een koning staat er niet alleen voor.",
    "passage": {
     "chapter": 27,
-    "from": 32,
+    "from": 1,
     "to": 34
    }
   },
@@ -228,18 +228,18 @@
    "t": "mc",
    "stage": "Begrip",
    "id": "boek-1-kronieken_27_begrip3",
-   "kind": "Wie is het?",
-   "q": "Wie wordt de vriend van de koning genoemd?",
+   "kind": "Denkvraag",
+   "q": "Wat voor beeld geeft dit hoofdstuk van Davids koninkrijk?",
    "options": [
-    "Husai",
-    "Joab",
-    "Jonathan"
+    "Het werk is verdeeld over veel mensen met een eigen taak",
+    "David regelt elk onderdeel van het werk zelf",
+    "Alleen het leger is geregeld, de rest gaat vanzelf"
    ],
    "answer": 0,
-   "exp": "Achitofel is raadgever, Joab legeroverste en Husai de vriend van de koning.",
+   "exp": "Het leger, de stammen, het bezit en de raad hebben elk hun eigen mensen.",
    "passage": {
     "chapter": 27,
-    "from": 33,
+    "from": 25,
     "to": 34
    }
   },

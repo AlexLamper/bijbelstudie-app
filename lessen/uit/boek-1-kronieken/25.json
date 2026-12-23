@@ -108,7 +108,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Ook de muzikanten loten om hun beurten. Daarbij telt niet wie belangrijk is."
+       "text": "Ook de muzikanten loten om hun beurten. Klein en groot doen mee, en ook de meester en de leerling."
       },
       {
        "k": "verse",
@@ -153,7 +153,7 @@
   {
    "t": "read",
    "stage": "Lezen",
-   "wise": "Let op de woorden bij het spelen en zingen. Wat moet de muziek volgens dit stuk doen?",
+   "wise": "Wie geeft er leiding aan wie? En waar moet het spelen en zingen voor dienen?",
    "passages": [
     {
      "chapter": 25,

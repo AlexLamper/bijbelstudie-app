@@ -63,7 +63,7 @@
       },
       {
        "k": "text",
-       "text": "David verdeelt hun nakomelingen, samen met Zadok en Abimelech, die uit die twee families komen."
+       "text": "David verdeelt hun nakomelingen, samen met Zadok en Achimelech, die uit die twee families komen."
       },
       {
        "k": "text",
@@ -95,7 +95,7 @@
         "Het gebeurt open, met getuigen en op schrift"
        ],
        "answer": 2,
-       "reply": "Zo kan later niemand zeggen dat de volgorde stiekem is veranderd."
+       "reply": "De koning, de leiders en de priesters zien het, en het staat op papier."
       }
      ]
     },
@@ -140,7 +140,7 @@
       },
       {
        "k": "text",
-       "text": "Ook zij werpen het lot, net als de priesters, voor koning David en de anderen. Een familiehoofd loot daarbij op dezelfde manier als zijn jongste broer."
+       "text": "Ook zij werpen het lot, net als de priesters, voor koning David en de anderen."
       },
       {
        "k": "verse",
@@ -175,7 +175,7 @@
   {
    "t": "read",
    "stage": "Lezen",
-   "wise": "Let op wie er allemaal bij het loten aanwezig zijn. Waarom zou dat zo precies worden verteld?",
+   "wise": "Zoek op wie er allemaal bij het loten zijn. Waarom zou dat zo precies worden verteld?",
    "passages": [
     {
      "chapter": 24,
@@ -250,15 +250,15 @@
    "t": "mc",
    "stage": "Begrip",
    "id": "boek-1-kronieken_24_begrip3",
-   "kind": "Denkvraag",
-   "q": "Wat leert het slot over oudere en jongere broers bij het loten?",
+   "kind": "Meerkeuze",
+   "q": "Wat hebben de priesters en de andere Levieten in dit hoofdstuk gemeen?",
    "options": [
-    "De oudste krijgt altijd de eerste beurt",
-    "De jongste hoeft niet mee te doen",
-    "Het familiehoofd loot net als zijn jongste broer"
+    "Beide groepen brengen zelf de offers",
+    "Beide groepen stammen van Eleazar af",
+    "Beide groepen werpen het lot"
    ],
    "answer": 2,
-   "exp": "Rang of leeftijd geeft bij het lot geen voorrang.",
+   "exp": "Ook de andere Levieten loten, net als de zonen van Aaron, voor het oog van koning David.",
    "passage": {
     "chapter": 24,
     "from": 31,

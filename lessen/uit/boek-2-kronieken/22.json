@@ -34,7 +34,7 @@
    "q": "Ik ben de moeder van koning Ahazia. Wie ben ik?",
    "options": [
     "Athalia",
-    "Josabat",
+    "Joseba",
     "Zibja"
    ],
    "answer": 0,
@@ -122,11 +122,11 @@
       },
       {
        "k": "text",
-       "text": "Josabat, een zus van Ahazia, redt zijn zoontje Joas. Ze verbergt hem met zijn verzorgster. Zij is de vrouw van de priester Jojada."
+       "text": "Joseba, een zus van Ahazia, redt zijn zoontje Joas en verbergt hem met zijn verzorgster. Kronieken noemt haar Josabat. Zij is de vrouw van de priester Jojada."
       },
       {
        "k": "text",
-       "text": "Zes jaar blijft Joas verborgen in het huis van God. Ondertussen regeert Athalia over het land."
+       "text": "Zo kan Joas bij hen zes jaar verborgen blijven in het huis van God. Ondertussen regeert Athalia over het land."
       }
      ]
     }
@@ -186,14 +186,14 @@
    "stage": "Begrip",
    "id": "boek-2-kronieken_22_josabat",
    "kind": "Denkvraag",
-   "q": "Waarom is het belangrijk dat Josabat met een priester getrouwd is?",
+   "q": "Wat betekent het voor Joas dat Joseba met een priester getrouwd is?",
    "options": [
-    "Zo mag zij zelf over Juda regeren als koningin",
-    "Zo kan het kind in het huis van God verborgen blijven",
-    "Zo hoeft Athalia geen belasting te betalen"
+    "Hij mag meteen als koning over Juda regeren",
+    "Hij kan bij hen in het huis van God verborgen blijven",
+    "Hij wordt door Athalia in haar paleis opgevoed"
    ],
    "answer": 1,
-   "exp": "Kronieken noemt haar man Jojada. In Gods huis is Joas zes jaar veilig.",
+   "exp": "Haar man is de priester Jojada. In Gods huis is Joas zes jaar veilig.",
    "passage": {
     "chapter": 22,
     "from": 11,
@@ -230,7 +230,7 @@
     ],
     [
      "Jojada",
-     "Priester, man van Josabat"
+     "Priester, man van Joseba"
     ],
     [
      "Joram",

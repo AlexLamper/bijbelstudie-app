@@ -6,17 +6,17 @@
 {"k":"text","text":"Voor de strijd gaat Abia op de berg Zemaraïm staan. Hij spreekt Jerobeam en zijn leger toe."},
 {"k":"text","text":"Hij zegt: de HEER heeft het koningschap voor altijd aan David en zijn zonen gegeven, met een zoutverbond. Dat is een afspraak die blijft gelden."},
 {"k":"text","text":"Ook zegt hij: jullie hebben gouden kalveren bij je en hebben de priesters van de HEER weggejaagd."},
-{"k":"ask","q":"Waarop beroept Abia zich voor zijn koningschap?","options":["Op de grootte van zijn leger","Op wat de HEER aan David heeft gegeven","Op een afspraak met Jerobeam zelf"],"answer":1,"reply":"Voor Abia komt het koningschap van God. Daarom vindt hij verzet ertegen verzet tegen God."}]},
+{"k":"ask","q":"Waarop beroept Abia zich voor zijn koningschap?","options":["Op de grootte van zijn leger","Op wat de HEER aan David heeft gegeven","Op een afspraak met Jerobeam zelf"],"answer":1,"reply":"Voor Abia komt het koningschap van God. Wie zich ertegen verzet, verzet zich dus tegen God."}]},
 {"title":"Wij hebben Hem niet verlaten","ref":"2 Kronieken 13:10-12","icon":"pray","place":"Berg Zemaraïm","visual":"none","beats":[
 {"k":"text","text":"Abia vertelt dat in Jeruzalem de priesters nog elke morgen en avond offeren, zoals het hoort. Ook het brood op tafel en de lampen worden verzorgd."},
-{"k":"text","text":"Hij eindigt met een waarschuwing: God gaat met ons voorop. Vecht niet tegen de HEER, want het zal jullie niet lukken."}]},
+{"k":"text","text":"Hij eindigt met een waarschuwing: God gaat ons voor. Vecht niet tegen de HEER, want het zal jullie niet lukken."}]},
 {"title":"Ingesloten","ref":"2 Kronieken 13:13-18","icon":"warning","place":null,"visual":"none","beats":[
 {"k":"text","text":"Jerobeam stuurt soldaten achter Juda om. Ineens moet Juda aan de voorkant en de achterkant vechten."},
 {"k":"text","text":"De mannen roepen tot de HEER en de priesters blazen op de trompetten. God geeft Juda de overwinning. Het noorden verliest heel veel mannen."},
 {"k":"text","text":"De schrijver zegt waarom Juda sterk blijkt: zij steunden op de HEER, de God van hun voorouders."},
 {"k":"ask","q":"Wat doet Juda als het van twee kanten wordt aangevallen?","options":["Zij geven zich over aan Jerobeam","Zij vluchten naar Jeruzalem","Zij roepen tot de HEER"],"answer":2,"reply":"In de nood zoeken zij hun hulp bij God."}]},
 {"title":"Na de strijd","ref":"2 Kronieken 13:19-22","icon":"road","place":"Bethel","visual":"none","beats":[
-{"k":"text","text":"Abia neemt Jerobeam steden af, waaronder Bethel. Jerobeam komt niet meer op krachten en sterft later. Abia wordt machtiger."},
+{"k":"text","text":"Abia neemt Jerobeam steden af, waaronder Bethel. Jerobeam komt niet meer op krachten. De HEER treft hem en hij sterft. Abia wordt machtiger."},
 {"k":"text","text":"Hij krijgt een groot gezin. De rest over hem staat in een geschrift van de profeet Iddo."}]}]},
 {"t":"map","stage":"Verhaallijn","title":"In het bergland","focus":["Bethel","Jeruzalem","Berg Zemaraïm"],"notes":{"Berg Zemaraïm":"Hier spreekt Abia het noorden toe (13:4).","Bethel":"Deze stad neemt Abia van Jerobeam af (13:19).","Jeruzalem":"Hier dienen de priesters in de tempel (13:2, 10-11)."},"tasks":[{"q":"Welke stad neemt Abia van Jerobeam af?","place":"Bethel","exp":"Na de strijd neemt Abia Bethel in, met de plaatsen eromheen (13:19)."}]},
 {"t":"order","stage":"Verhaallijn","id":"boek-2-kronieken_13_volgorde","q":"Zet het verhaal op volgorde","items":["Abia spreekt het noorden toe","Soldaten sluiten Juda in","Juda roept tot de HEER","Abia neemt steden in"],"exp":"Eerst woorden, dan nood, gebed en de afloop.","passage":{"chapter":13,"from":4,"to":19}},

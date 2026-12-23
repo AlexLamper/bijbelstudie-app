@@ -1,0 +1,29 @@
+{"title":"Hopen vol gaven","chapter":31,"book":"2 Kronieken","steps":[
+ {"t":"info","stage":"Context","title":"Na het feest","body":"Het feest is voorbij, maar de dienst in de tempel moet elke dag doorgaan. Priesters en Levieten hebben daarvoor eten en inkomen nodig.","facts":[{"icon":"grain","label":"Eerstelingen","value":"Het eerste deel van de oogst, voor God"},{"icon":"hand","label":"Tienden","value":"Een tiende deel van wat iemand ontvangt"},{"icon":"people","label":"Afdelingen","value":"Groepen priesters en Levieten met eigen diensten"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-kronieken_31_context","kind":"Meerkeuze","q":"Wat zijn tienden?","options":["Tien dagen waarop niemand werkt","Een tiende deel dat iemand afstaat","Tien offers die de koning brengt"],"answer":1,"exp":"Het volk geeft een tiende van oogst en vee. Daar leven de dienaren van de tempel van.","passage":{"chapter":31,"from":5,"to":6}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Kronieken 31","scenes":[
+  {"title":"Weg met de afgoden","ref":"2 Kronieken 31:1","icon":"warning","place":null,"visual":"none","mapPlaces":[],"beats":[
+   {"k":"text","text":"Na het feest trekken de mensen de steden van Juda in. Zij breken de gewijde stenen en palen van de afgoden af, en ook de offerplaatsen op de heuvels."},
+   {"k":"text","text":"Ze doen dat ook in Benjamin, Efraïm en Manasse. Pas als alles weg is, gaat ieder naar huis."}]},
+  {"title":"Orde in de dienst","ref":"2 Kronieken 31:2-4","icon":"calendar","place":"Jeruzalem","visual":"none","mapPlaces":[],"beats":[
+   {"k":"text","text":"Hizkia deelt de priesters en Levieten weer in groepen in, elk met een eigen taak: offeren, danken en zingen."},
+   {"k":"text","text":"De koning geeft zelf een deel van zijn bezit voor de vaste offers. Het volk in Jeruzalem vraagt hij het deel te geven dat de priesters en Levieten toekomt."},
+   {"k":"ask","q":"Welk voorbeeld geeft Hizkia zelf bij de gaven?","options":["Hij geeft zelf een deel van zijn bezit","Hij laat de tempel opnieuw bouwen","Hij verhoogt de belasting in het noorden"],"answer":0,"reply":"De koning geeft het voorbeeld met wat van hemzelf is."}]},
+  {"title":"Stapels en stapels","ref":"2 Kronieken 31:5-10","icon":"grain","place":"Jeruzalem","visual":"none","mapPlaces":[],"beats":[
+   {"k":"text","text":"Zodra het bevel bekend is, brengt het volk volop koren, wijn, olie, honing en vee. Maandenlang groeien de hopen."},
+   {"k":"text","text":"Als Hizkia en de leiders de hopen zien, danken zij de HEER en zegenen zij zijn volk. De koning vraagt de priesters en Levieten ernaar."},
+   {"k":"text","text":"De hoofdpriester Azaria antwoordt: sinds de gaven komen, is er genoeg te eten en blijft er veel over, want de HEER heeft zijn volk gezegend."},
+   {"k":"ask","q":"Waarom ligt er zoveel over, volgens Azaria?","options":["De priesters durven er niet van te eten","De HEER heeft zijn volk gezegend","De oogst moet bewaard worden voor Assyrië"],"answer":1,"reply":"Hij ziet de overvloed niet alleen als vlijt van mensen, maar als zegen van God."}]},
+  {"title":"Eerlijk verdelen","ref":"2 Kronieken 31:11-21","icon":"hand","place":null,"visual":"none","mapPlaces":[],"beats":[
+   {"k":"text","text":"Bij de tempel komen voorraadkamers. Betrouwbare Levieten houden toezicht en delen uit aan groot en klein, ook in de steden van de priesters."},
+   {"k":"text","text":"Het slot vat het samen: Hizkia doet wat goed en trouw is voor zijn God. Hij zoekt Hem met heel zijn hart, en het gaat hem goed."}]}
+ ]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-2-kronieken_31_volgorde","q":"Zet de stappen van het herstel op een rij.","items":["De afgodsplaatsen gaan weg","De diensten worden ingedeeld","Het volk brengt volop gaven","Er komen voorraadkamers"],"exp":"Opruimen, ordenen, geven en goed bewaren.","passage":{"chapter":31,"from":1,"to":11}},
+ {"t":"read","stage":"Lezen","wise":"Stel je de vraag van de koning en het antwoord van de hoofdpriester voor bij die grote stapels.","passages":[{"chapter":31,"from":5,"to":10}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-kronieken_31_doel","kind":"Meerkeuze","q":"Waarom moeten de priesters en Levieten hun deel krijgen?","options":["Zodat ze rijker worden dan de leiders","Zodat ze zich aan de wet van de HEER kunnen wijden","Zodat ze een eigen leger kunnen onderhouden"],"answer":1,"exp":"Met het dagelijks brood geregeld kunnen zij hun werk voor God goed doen.","passage":{"chapter":31,"from":4,"to":4}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-kronieken_31_verdelen","kind":"Waar of onwaar","q":"De gaven zijn alleen voor de priesters in Jeruzalem.","options":["Waar","Onwaar"],"answer":1,"exp":"Onwaar. Er wordt ook uitgedeeld in de steden van de priesters.","passage":{"chapter":31,"from":15,"to":19}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-kronieken_31_hart","kind":"Denkvraag","q":"Wat prijst het slot van het hoofdstuk het meest in Hizkia?","options":["Dat hij God zoekt met heel zijn hart","Dat hij de grootste oogst ooit binnenhaalt","Dat hij alle vijanden van Juda verslaat"],"answer":0,"exp":"Zijn goede werk komt voort uit een hart dat God zoekt.","passage":{"chapter":31,"from":20,"to":21}},
+ {"t":"match","stage":"Begrip","id":"boek-2-kronieken_31_koppel","pairs":[["Hizkia","geeft een deel van zijn bezit"],["Azaria","zegt dat er genoeg is"],["Levieten","houden toezicht en delen uit"]],"exp":"Geven, verklaren en zorgvuldig verdelen.","passage":{"chapter":31,"from":3,"to":14}},
+ {"t":"info","stage":"Verdieping","title":"Als de gaven stoppen","body":"Na de ballingschap ziet Nehemia het omgekeerde: de Levieten krijgen hun deel niet en gaan weg om op het land te werken. Voor de eerste lezers van Kronieken was dit dus een herkenbaar onderwerp.","passages":[{"book":"Nehemia","chapter":13,"from":10,"to":11}]},
+ {"t":"reflect","stage":"Verdieping","q":"Het volk geeft ruim zodra het weet waarvoor. Waar geef jij met plezier tijd of geld aan, en waarom?"}
+]}

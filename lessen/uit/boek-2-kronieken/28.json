@@ -60,7 +60,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Achaz maakt beelden voor de Baäls. Hij offert zelfs zijn kinderen in het vuur, een gruwel van andere volken."
+       "text": "Achaz maakt beelden voor de Baäls. Hij offert zelfs eigen zonen in het vuur, een verschrikkelijk gebruik van andere volken."
       },
       {
        "k": "text",
@@ -85,6 +85,10 @@
        "text": "Enkele leiders zijn het met hem eens: wij hebben zelf al genoeg schuld. De soldaten laten de gevangenen en de buit los."
       },
       {
+       "k": "text",
+       "text": "Mannen geven de gevangenen uit de buit kleren en schoenen, eten en drinken. Ze verzorgen hen en zetten wie zwak is op een ezel. Zo brengen ze hen naar Jericho."
+      },
+      {
        "k": "verse",
        "passage": {
         "chapter": 28,
@@ -101,7 +105,7 @@
         "Ze worden tegen losgeld vrijgelaten"
        ],
        "answer": 0,
-       "reply": "De zwakken rijden op ezels en worden naar Jericho gebracht."
+       "reply": "Mensen die net nog vijanden waren, worden met zorg teruggebracht."
       }
      ]
     },
@@ -144,11 +148,11 @@
      "beats": [
       {
        "k": "text",
-       "text": "Achaz hakt de voorwerpen van de tempel kapot en sluit de deuren. Overal zet hij altaren neer. Na zijn dood wordt Hizkia koning."
+       "text": "Achaz hakt de voorwerpen van de tempel kapot en sluit de deuren. Overal in Jeruzalem zet hij altaren neer."
       },
       {
        "k": "text",
-       "text": "Hij krijgt geen plek in de graven van de koningen."
+       "text": "Als hij sterft, krijgt hij geen plek in de graven van de koningen. Zijn zoon Hizkia volgt hem op."
       }
      ]
     }
@@ -229,7 +233,7 @@
    "kind": "Denkvraag",
    "q": "Wat is verrassend aan dit hoofdstuk?",
    "options": [
-    "In Samaria luistert men, in Jeruzalem niet",
+    "In Samaria luistert men, de koning van Juda dwaalt af",
     "Achaz wordt beter dan alle koningen",
     "Israël en Juda worden weer één rijk"
    ],
@@ -275,8 +279,8 @@
     {
      "book": "2 Koningen",
      "chapter": 16,
-     "from": 1,
-     "to": 4
+     "from": 10,
+     "to": 12
     }
    ]
   },

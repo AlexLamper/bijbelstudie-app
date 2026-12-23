@@ -1,0 +1,30 @@
+{"title":"Groot feest, droevig einde","chapter":35,"book":"2 Kronieken","steps":[
+ {"t":"info","stage":"Context","title":"Het paasfeest van Josia","body":"Het volk heeft beloofd de HEER te volgen. Nu viert Josia het paasfeest. Koningen noemt dat kort, Kronieken vertelt uitvoerig wie wat doet.","facts":[{"icon":"food","label":"Paaslam","value":"Het dier dat bij het paasfeest gegeten wordt"},{"icon":"house","label":"De ark","value":"De heilige kist die in de tempel hoort"},{"icon":"crown","label":"Necho","value":"Koning van Egypte"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-kronieken_35_context","kind":"Meerkeuze","q":"Waar hoort de ark thuis?","options":["In de tempel van de HEER","In het kamp van het leger","In het paleis van de koning"],"answer":0,"exp":"De ark is de heilige kist die in de tempel hoort, het huis dat Salomo bouwde.","passage":{"chapter":35,"from":3,"to":3}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Kronieken 35","scenes":[
+  {"title":"Ieder op zijn plek","ref":"2 Kronieken 35:1-9","icon":"people","place":"Jeruzalem","visual":"none","mapPlaces":[],"beats":[
+   {"k":"text","text":"Josia geeft de priesters en Levieten hun taken en moedigt hen aan. De ark moet in de tempel staan. De Levieten hoeven haar niet te dragen en kunnen God en zijn volk dienen."},
+   {"k":"text","text":"De koning geeft heel veel dieren aan het volk voor het feest. De leiders geven ook, voor de priesters en Levieten."}]},
+  {"title":"Een dag vol werk","ref":"2 Kronieken 35:10-19","icon":"food","place":"Jeruzalem","visual":"none","mapPlaces":[],"beats":[
+   {"k":"text","text":"Het paaslam wordt geslacht en bereid volgens de wet. De priesters zijn tot de nacht bezig met offeren."},
+   {"k":"text","text":"Daarom maken de Levieten ook voor de priesters het eten klaar. Zo doen zij dat ook voor de zangers en de poortwachters, die op hun post kunnen blijven."},
+   {"k":"text","text":"Sinds de profeet Samuël was er niet zo een paasfeest geweest."},
+   {"k":"ask","q":"Waarom hoeven de zangers hun plaats niet te verlaten?","options":["Zij mogen die dag niets eten","Levieten maken het eten voor hen klaar","De koning brengt hun zelf het eten"],"answer":1,"reply":"Door voor elkaar te zorgen kan ieder zijn eigen taak blijven doen."}]},
+  {"title":"Een waarschuwing","ref":"2 Kronieken 35:20-22","icon":"warning","place":"Megiddo","visual":"none","mapPlaces":[],"beats":[
+   {"k":"text","text":"Later trekt koning Necho van Egypte op om ergens anders oorlog te voeren. Josia gaat hem tegemoet."},
+   {"k":"text","text":"Necho laat zeggen: ik kom niet tegen jou. God heeft gezegd dat ik haast moet maken. Verzet je niet tegen God."},
+   {"k":"text","text":"Josia keert niet om. Hij luistert niet naar deze woorden, die volgens de schrijver van God komen."},
+   {"k":"ask","q":"Wat zegt de schrijver over de woorden van Necho?","options":["Het was een list om Juda te veroveren","Ze waren bedoeld voor de koning van Babel","Ze kwamen uit de mond van God"],"answer":2,"reply":"Dat maakt het verrassend: God waarschuwt hier door een vreemde koning."}]},
+  {"title":"Rouw om Josia","ref":"2 Kronieken 35:23-27","icon":"heart","place":"Jeruzalem","visual":"none","mapPlaces":[],"beats":[
+   {"k":"text","text":"Boogschutters raken Josia. Zijn dienaren brengen hem naar Jeruzalem, waar hij sterft."},
+   {"k":"text","text":"Heel Juda en Jeruzalem rouwen. De profeet Jeremia maakt een klaaglied, een lied van verdriet, en zangers blijven Josia gedenken."}]}
+ ]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-2-kronieken_35_volgorde","q":"Zet het verhaal in de goede volgorde.","items":["Het paasfeest wordt gevierd","Necho stuurt een waarschuwing","Josia wordt gewond","Jeremia maakt een klaaglied"],"exp":"Van feest naar strijd en rouw.","passage":{"chapter":35,"from":1,"to":25}},
+ {"t":"read","stage":"Lezen","wise":"Lees het als een gesprek dat niet gehoord wordt. Welke reden geeft Necho om weg te blijven?","passages":[{"chapter":35,"from":20,"to":24}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-kronieken_35_dienen","kind":"Meerkeuze","q":"Wat valt op in de manier waarop het feest wordt gevierd?","options":["Ieder heeft een taak en zij helpen elkaar","De koning doet al het werk in zijn eentje","Alleen de priesters mogen van het lam eten"],"answer":0,"exp":"Priesters, Levieten, zangers en poortwachters vullen elkaar aan.","passage":{"chapter":35,"from":10,"to":15}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-kronieken_35_megiddo","kind":"Denkvraag","q":"Waarom loopt het slecht af voor Josia, volgens de schrijver?","options":["Hij heeft het paasfeest verkeerd gevierd","Hij luistert niet naar de waarschuwing van God","Hij heeft weer afgoden in de tempel gezet"],"answer":1,"exp":"Ook een trouwe koning kan een waarschuwing naast zich neerleggen.","passage":{"chapter":35,"from":22,"to":22}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-kronieken_35_rouw","kind":"Waar of onwaar","q":"Na zijn dood wordt Josia snel vergeten.","options":["Waar","Onwaar"],"answer":1,"exp":"Onwaar. Het volk rouwt en de zangers blijven over hem zingen.","passage":{"chapter":35,"from":24,"to":25}},
+ {"t":"match","stage":"Begrip","id":"boek-2-kronieken_35_koppel","pairs":[["Necho","waarschuwt Josia"],["Jeremia","maakt een klaaglied"],["Boogschutters","raken de koning"]],"exp":"Drie momenten uit het slot van Josia's leven.","passage":{"chapter":35,"from":21,"to":25}},
+ {"t":"info","stage":"Verdieping","title":"Zoals in het begin","body":"Het paasfeest gaat terug op de nacht voor de uittocht uit Egypte. Toen kreeg Israël de opdracht het elk geslacht te blijven gedenken. Josia sluit daar weer bij aan.","passages":[{"book":"Exodus","chapter":12,"from":14,"to":14}]},
+ {"t":"reflect","stage":"Verdieping","q":"Josia krijgt raad uit een onverwachte hoek. Van wie zou jij moeilijk een waarschuwing aannemen, en waarom?"}
+]}

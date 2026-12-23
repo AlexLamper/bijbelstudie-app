@@ -80,6 +80,10 @@
       },
       {
        "k": "text",
+       "text": "Ze noemt de mannen en dienaren van Salomo gelukkig, omdat zij steeds bij hem zijn en zijn wijsheid horen."
+      },
+      {
+       "k": "text",
        "text": "Dan prijst ze de HEER. God heeft Salomo op zijn troon gezet als koning voor de HEER, omdat Hij Israël liefheeft, om recht te doen."
       },
       {
@@ -158,14 +162,14 @@
    "t": "order",
    "stage": "Verhaallijn",
    "id": "boek-2-kronieken_9_volgorde",
-   "q": "Hoe verloopt het bezoek en het slot?",
+   "q": "In welke volgorde vertelt dit hoofdstuk?",
    "items": [
-    "De koningin stelt haar vragen",
-    "Zij prijst de HEER",
-    "Zij reist terug naar huis",
+    "De koningin komt op bezoek",
+    "Salomo's rijkdom wordt beschreven",
+    "De schrijver verwijst naar profeten",
     "Salomo sterft"
    ],
-   "exp": "Het bezoek eindigt met haar vertrek. Aan het slot volgt de dood van Salomo.",
+   "exp": "Eerst het bezoek, dan de rijkdom en aan het eind het slot van Salomo.",
    "passage": {
     "chapter": 9,
     "from": 1,
@@ -187,20 +191,20 @@
   {
    "t": "mc",
    "stage": "Begrip",
-   "id": "boek-2-kronieken_9_helft",
+   "id": "boek-2-kronieken_9_gelukkig",
    "kind": "Meerkeuze",
-   "q": "Wat merkt de koningin als zij Salomo zelf ontmoet?",
+   "q": "Waarom noemt de koningin de dienaren van Salomo gelukkig?",
    "options": [
-    "Dat de verhalen overdreven waren",
-    "Dat de werkelijkheid groter is dan de verhalen",
-    "Dat zij zelf wijzer is dan hij"
+    "Omdat zij het meeste goud mogen houden",
+    "Omdat zij steeds zijn wijsheid horen",
+    "Omdat zij met haar mee mogen reizen"
    ],
    "answer": 1,
-   "exp": "Nog niet de helft was haar verteld.",
+   "exp": "Wie steeds bij Salomo is, hoort steeds zijn wijsheid.",
    "passage": {
     "chapter": 9,
-    "from": 5,
-    "to": 6
+    "from": 7,
+    "to": 7
    }
   },
   {
@@ -268,14 +272,14 @@
   {
    "t": "info",
    "stage": "Verdieping",
-   "title": "Meer dan Salomo",
-   "body": "Jezus noemt deze koningin later. Zij kwam van ver om de wijsheid van Salomo te horen. Daarna zegt Hij dat er bij Hem meer is dan Salomo.",
+   "title": "Koning voor de HEER",
+   "body": "Ook 1 Koningen vertelt wat de koningin zegt. Daar zet God Salomo op de troon van Israël. Kronieken zegt: op Gods troon, als koning voor de HEER. Zo legt deze schrijver nadruk op wie de echte Koning is.",
    "passages": [
     {
-     "book": "Mattheüs",
-     "chapter": 12,
-     "from": 42,
-     "to": 42
+     "book": "1 Koningen",
+     "chapter": 10,
+     "from": 9,
+     "to": 9
     }
    ]
   },

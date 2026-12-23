@@ -216,9 +216,9 @@
    "kind": "Meerkeuze",
    "q": "Welke koningen noemt de brief als goed voorbeeld voor Joram?",
    "options": [
-    "Met Josafat en Asa",
-    "Met Saul en Salomo",
-    "Met Achab en zijn zonen"
+    "Josafat en Asa",
+    "Saul en Salomo",
+    "Achab en zijn zonen"
    ],
    "answer": 0,
    "exp": "Zijn vader en opa hadden hem een andere weg laten zien.",
@@ -254,9 +254,9 @@
    "kind": "Meerkeuze",
    "q": "Hoe reageert het volk op de dood van Joram?",
    "options": [
-    "Het rouwt diep om hem",
-    "Het legt hem bij de beste koningen",
-    "Hij wordt niet gemist"
+    "Het volk rouwt diep om hem",
+    "Het volk legt hem bij de beste koningen",
+    "Het volk mist hem niet"
    ],
    "answer": 2,
    "exp": "Hij gaat weg zonder gemist te worden en krijgt geen plek in de koningsgraven.",

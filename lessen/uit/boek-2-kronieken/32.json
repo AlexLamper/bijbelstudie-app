@@ -1,0 +1,30 @@
+{"title":"Moed, redding en trots","chapter":32,"book":"2 Kronieken","steps":[
+ {"t":"info","stage":"Context","title":"Trouw en toch in gevaar","body":"Hizkia heeft de dienst aan God hersteld. Juist daarna komt Sanherib, de koning van het machtige Assyrië, met een leger naar Juda.","facts":[{"icon":"crown","label":"Sanherib","value":"Koning van Assyrië"},{"icon":"pen","label":"Jesaja","value":"Profeet: hij geeft door wat God zegt"},{"icon":"water","label":"Gihon","value":"Een bron die Jeruzalem van water voorziet"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-kronieken_32_context","kind":"Wie is het?","q":"Wie valt Juda aan in de tijd van Hizkia?","options":["De koning van Egypte","De koning van Assyrië","De koning van Israël"],"answer":1,"exp":"Sanherib, de koning van Assyrië, trekt tegen de versterkte steden van Juda op.","passage":{"chapter":32,"from":1,"to":1}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Kronieken 32","scenes":[
+  {"title":"Werken en moed houden","ref":"2 Kronieken 32:1-8","icon":"water","place":"Jeruzalem","visual":"none","mapPlaces":[],"beats":[
+   {"k":"text","text":"Hizkia laat de bronnen buiten de stad dichtmaken, zodat de vijand geen water vindt. Hij herstelt de muur en laat wapens maken."},
+   {"k":"text","text":"Dan spreekt hij het volk moed in: wees niet bang, met ons is er meer dan met hem. Sanherib heeft alleen mensenkracht, wij hebben de HEER."},
+   {"k":"ask","q":"Waarom hoeft het volk volgens Hizkia niet bang te zijn?","options":["De HEER staat aan hun kant","Het leger van Juda is groter","Egypte is al onderweg om te helpen"],"answer":0,"reply":"Hij bouwt muren en vertrouwt tegelijk op God. Het volk vindt steun in zijn woorden."}]},
+  {"title":"Spot en gebed","ref":"2 Kronieken 32:9-23","icon":"pray","place":"Jeruzalem","visual":"none","mapPlaces":[],"beats":[
+   {"k":"text","text":"Boden van Sanherib roepen dat geen enkele god zijn volk uit zijn hand kon redden. Ook schrijft hij brieven die de HEER beledigen."},
+   {"k":"text","text":"Zij praten over de God van Jeruzalem alsof Hij door mensen gemaakt is. Koning Hizkia en de profeet Jesaja bidden en roepen naar de hemel."},
+   {"k":"text","text":"De HEER stuurt een engel die het leger treft. Sanherib gaat beschaamd naar huis. Daar wordt hij later door eigen zonen gedood."},
+   {"k":"ask","q":"Welke fout maken de boden over de God van Jeruzalem?","options":["Zij denken dat Hij in Assyrië woont","Zij zien Hem als een door mensen gemaakte god","Zij denken dat Hij aan hun kant staat"],"answer":1,"reply":"Zij zetten de HEER op één lijn met beelden van andere volken."}]},
+  {"title":"Ziek en hoogmoedig","ref":"2 Kronieken 32:24-30","icon":"heal","place":"Jeruzalem","visual":"none","mapPlaces":[],"beats":[
+   {"k":"text","text":"Hizkia wordt doodziek. Hij bidt, en de HEER antwoordt en geeft hem een teken."},
+   {"k":"text","text":"Toch dankt Hizkia niet zoals het past: zijn hart wordt trots en God wordt toornig. Dan buigt Hizkia zich weer, samen met de inwoners. De toorn treft hen niet in zijn tijd."},
+   {"k":"text","text":"God geeft hem veel rijkdom. Ook leidt hij het water van de bron Gihon naar de stad van David."}]},
+  {"title":"Gezanten uit Babel","ref":"2 Kronieken 32:31-33","icon":"search","place":"Jeruzalem","visual":"none","mapPlaces":[],"beats":[
+   {"k":"text","text":"Uit Babel komen gezanten die vragen naar het wonderteken. God laat Hizkia dan alleen, om hem op de proef te stellen en te laten blijken wat in zijn hart leeft."},
+   {"k":"text","text":"Als Hizkia sterft, eren Juda en Jeruzalem hem. Zijn zoon Manasse wordt koning."}]}
+ ]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-2-kronieken_32_volgorde","q":"In welke volgorde gebeurt dit?","items":["De bronnen worden dichtgemaakt","De boden spotten met God","Sanherib keert beschaamd terug","Hizkia wordt trots en buigt weer"],"exp":"Voorbereiding, bedreiging, redding en daarna een gevaar van binnen.","passage":{"chapter":32,"from":3,"to":26}},
+ {"t":"read","stage":"Lezen","wise":"Vergelijk wat Hizkia met zijn handen doet en wat hij met zijn mond zegt tegen het volk.","passages":[{"chapter":32,"from":2,"to":8}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-kronieken_32_moed","kind":"Meerkeuze","q":"Hoe bereidt Hizkia zich op de aanval voor?","options":["Hij wacht af en laat alles zoals het is","Hij werkt aan de verdediging en vertrouwt op God","Hij geeft de stad zonder strijd aan Sanherib"],"answer":1,"exp":"Bij Kronieken gaan handelen en vertrouwen samen.","passage":{"chapter":32,"from":5,"to":8}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-kronieken_32_trots","kind":"Denkvraag","q":"Wat leert het tweede deel van het hoofdstuk over Hizkia?","options":["Ook een trouwe koning kan trots worden en moet weer buigen","Na een redding kan een koning niets meer fout doen","Rijkdom is voor hem een bewijs dat God boos is"],"answer":0,"exp":"Kronieken verzwijgt zijn zwakte niet, maar laat ook zijn terugkeer zien.","passage":{"chapter":32,"from":25,"to":26}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-kronieken_32_alleen","kind":"Waar of onwaar","q":"Alleen Hizkia bidt als de stad wordt bedreigd.","options":["Waar","Onwaar"],"answer":1,"exp":"Onwaar. De profeet Jesaja bidt met hem mee.","passage":{"chapter":32,"from":20,"to":20}},
+ {"t":"match","stage":"Begrip","id":"boek-2-kronieken_32_koppel","pairs":[["Gihon","bron waarvan het water wordt geleid"],["Babel","daar komen de gezanten vandaan"],["Manasse","zoon die Hizkia opvolgt"]],"exp":"Water, bezoek en opvolging.","passage":{"chapter":32,"from":30,"to":33}},
+ {"t":"info","stage":"Verdieping","title":"Een verhaal, drie keer verteld","body":"Ook 2 Koningen en het boek Jesaja vertellen over Sanherib. Daar lees je uitvoerig hoe Hizkia zijn nood voor God brengt. Kronieken vertelt het korter en legt nadruk op de moed die de koning geeft.","passages":[{"book":"Jesaja","chapter":37,"from":14,"to":20}]},
+ {"t":"reflect","stage":"Verdieping","q":"Na de redding komt de trots. Wanneer vergeet jij het makkelijkst om dankbaar te zijn?"}
+]}

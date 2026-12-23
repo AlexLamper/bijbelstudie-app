@@ -119,7 +119,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Salomo noemt ruzie met een eed, een nederlaag, droogte, honger en ziekte. Steeds vraagt hij of God wil horen als mensen zich tot Hem keren."
+       "text": "Salomo noemt een ruzie waarbij iemand moet zweren, een nederlaag, droogte, honger en ziekte. Steeds vraagt hij of God vanuit de hemel wil horen."
       },
       {
        "k": "text",
@@ -140,7 +140,11 @@
       },
       {
        "k": "text",
-       "text": "Aan het eind roept hij God op om met de ark naar zijn rustplaats te komen. Hij vraagt om heil voor de priesters en om Gods trouw aan David."
+       "text": "Daarbij zegt Salomo eerlijk dat er geen mens is die niet zondigt. Hij houdt er dus rekening mee dat het misgaat."
+      },
+      {
+       "k": "text",
+       "text": "Aan het eind roept hij God op om met de ark naar zijn rustplaats te komen. Hij vraagt om redding voor de priesters en dat God aan David blijft denken."
       }
      ]
     }
@@ -181,7 +185,7 @@
    "stage": "Begrip",
    "id": "boek-2-kronieken_6_hart",
    "kind": "Meerkeuze",
-   "q": "Waarom kan juist God ieder geven wat past bij zijn wegen?",
+   "q": "Waarom kan juist God ieder geven wat hij verdient?",
    "options": [
     "Omdat de priesters Hem alles vertellen",
     "Omdat de koning een lijst bijhoudt",
@@ -217,19 +221,19 @@
   {
    "t": "mc",
    "stage": "Begrip",
-   "id": "boek-2-kronieken_6_vreemd",
+   "id": "boek-2-kronieken_6_zonde",
    "kind": "Waar of onwaar",
-   "q": "Salomo vraagt dat God ook een vreemdeling verhoort.",
+   "q": "Salomo rekent erop dat het volk nooit zal zondigen.",
    "options": [
     "Waar",
     "Onwaar"
    ],
-   "answer": 0,
-   "exp": "Zo kunnen alle volken Gods Naam leren kennen.",
+   "answer": 1,
+   "exp": "Hij zegt zelf dat er geen mens is die niet zondigt. Daarom bidt hij om vergeving.",
    "passage": {
     "chapter": 6,
-    "from": 32,
-    "to": 33
+    "from": 36,
+    "to": 36
    }
   },
   {
@@ -247,7 +251,7 @@
     ],
     [
      "Gevangenschap",
-     "Terugkeren in een ander land"
+     "Vanuit een ver land terugkeren tot God"
     ]
    ],
    "exp": "Situaties uit het gebed van Salomo.",
@@ -261,7 +265,7 @@
    "t": "info",
    "stage": "Verdieping",
    "title": "Woorden uit een psalm",
-   "body": "Het slot van het gebed lijkt sterk op Psalm 132, een lied over David en de ark. Kronieken eindigt het gebed zo met de vraag dat God bij zijn volk komt rusten en David niet vergeet. In 1 Koningen 8 eindigt het gebed anders.",
+   "body": "Het slot van het gebed lijkt sterk op Psalm 132, een lied over David en de ark. Kronieken eindigt het gebed zo met de vraag of God naar zijn rustplaats komt en aan David denkt. In 1 Koningen 8 eindigt het gebed anders.",
    "passages": [
     {
      "book": "Psalmen",

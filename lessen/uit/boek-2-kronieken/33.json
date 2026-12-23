@@ -1,0 +1,31 @@
+{"title":"Manasse keert zich om","chapter":33,"book":"2 Kronieken","steps":[
+ {"t":"info","stage":"Context","title":"De verrassing van Kronieken","body":"Koningen vertelt over Manasse vooral het kwaad. Kronieken vertelt ook dat kwaad, maar voegt iets groots toe: deze koning verandert.","facts":[{"icon":"crown","label":"Manasse","value":"Zoon van Hizkia, lang koning van Juda"},{"icon":"heart","label":"Zich vernederen","value":"Je klein maken voor God en je schuld erkennen"},{"icon":"road","label":"Babel","value":"Stad ver van Jeruzalem"}]},
+ {"t":"mc","stage":"Context","id":"boek-2-kronieken_33_context","kind":"Meerkeuze","q":"Wat betekent het dat iemand zich vernedert voor God?","options":["Hij erkent zijn schuld en maakt zich klein","Hij laat anderen voor hem bidden en offeren","Hij doet zijn koningschap voorgoed weg"],"answer":0,"exp":"Het gaat om een houding van het hart: niet langer koppig zijn.","passage":{"chapter":33,"from":12,"to":12}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Kronieken 33","scenes":[
+  {"title":"Diep gevallen","ref":"2 Kronieken 33:1-10","icon":"warning","place":"Jeruzalem","visual":"none","mapPlaces":[],"beats":[
+   {"k":"text","text":"Manasse bouwt weer op wat zijn vader Hizkia afbrak. Hij maakt altaren voor afgoden en voor de sterren, zelfs bij de tempel."},
+   {"k":"text","text":"Ook offert hij zijn zonen in het vuur en zoekt raad bij waarzeggers. Hij zet een afgodsbeeld in Gods huis."},
+   {"k":"text","text":"De HEER spreekt tot Manasse en zijn volk, maar zij luisteren niet."}]},
+  {"title":"In ketenen","ref":"2 Kronieken 33:11-13","icon":"pray","place":"Babel","visual":"none","mapPlaces":[],"beats":[
+   {"k":"text","text":"Dan komen de legerleiders van de koning van Assyrië. Zij nemen Manasse gevangen, binden hem met ketenen en brengen hem naar Babel."},
+   {"k":"text","text":"In zijn nood bidt hij tot de HEER, zijn God, en maakt zich heel klein voor de God van zijn voorouders."},
+   {"k":"text","text":"God laat zich door hem verbidden. Hij brengt hem terug in Jeruzalem, als koning. Nu weet Manasse dat de HEER God is."},
+   {"k":"ask","q":"Wat brengt de ommekeer bij Manasse op gang?","options":["Een overwinning op zijn vijanden","De nood van zijn gevangenschap","Een vondst van een boek in de tempel"],"answer":1,"reply":"Waar hij eerst niet luisterde, begint hij in de benauwdheid te bidden."}]},
+  {"title":"Opruimen wat hij neerzette","ref":"2 Kronieken 33:14-20","icon":"house","place":"Jeruzalem","visual":"none","mapPlaces":[],"beats":[
+   {"k":"text","text":"Terug in de stad bouwt Manasse aan de muur. Hij haalt de vreemde goden en het beeld uit de tempel en gooit zijn altaren buiten de stad."},
+   {"k":"text","text":"Hij herstelt het altaar van de HEER, brengt dankoffers en roept Juda op de HEER te dienen. Toch offert het volk nog op de heuvels, al is het aan de HEER."},
+   {"k":"ask","q":"Hoe blijkt dat de verandering van Manasse echt is?","options":["Hij verhuist voorgoed naar Babel","Hij bouwt een groter paleis voor zichzelf","Hij haalt zijn eigen afgoden weer weg"],"answer":2,"reply":"Zijn gebed krijgt handen en voeten: wat hij neerzette, haalt hij weg."}]},
+  {"title":"Amon buigt niet","ref":"2 Kronieken 33:21-25","icon":"crown","place":"Jeruzalem","visual":"none","mapPlaces":[],"beats":[
+   {"k":"text","text":"Zijn zoon Amon dient de beelden die Manasse had gemaakt. Anders dan zijn vader vernedert hij zich niet, en zijn schuld wordt steeds groter."},
+   {"k":"text","text":"Zijn eigen dienaren doden hem. Het volk straft hen en maakt Josia koning."}]}
+ ]},
+ {"t":"map","stage":"Verhaallijn","title":"Heen en terug","focus":["Jeruzalem","Babel"],"notes":{"Jeruzalem":"Hier regeert Manasse en staat de tempel","Babel":"Hier bidt hij als gevangene"},"tasks":[{"q":"Waar leert Manasse zich klein maken voor God?","place":"Babel","exp":"In de gevangenschap, ver van huis, roept hij de HEER aan."}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-2-kronieken_33_volgorde","q":"Zet het leven van Manasse op volgorde.","items":["Hij dient de afgoden","Hij wordt weggevoerd","Hij bidt en mag terug","Hij ruimt de afgoden op"],"exp":"Van kwaad via nood en gebed naar herstel.","passage":{"chapter":33,"from":1,"to":16}},
+ {"t":"read","stage":"Lezen","wise":"Twee verzen dragen het hele hoofdstuk. Let op wat Manasse doet en wat God daarna doet.","passages":[{"chapter":33,"from":12,"to":13}]},
+ {"t":"mc","stage":"Begrip","id":"boek-2-kronieken_33_hoort","kind":"Denkvraag","q":"Wat laat dit hoofdstuk over God zien?","options":["Hij hoort ook iemand die heel ver is afgedwaald","Hij luistert alleen naar koningen die altijd trouw waren","Hij vergeet wat er gebeurt buiten Jeruzalem"],"answer":0,"exp":"Zelfs na zoveel kwaad verhoort God het gebed van Manasse.","passage":{"chapter":33,"from":13,"to":13}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-kronieken_33_amon","kind":"Meerkeuze","q":"Wat is het grote verschil tussen Amon en zijn vader?","options":["Amon bouwt de muur van de stad hoger","Amon maakt zich niet klein voor de HEER","Amon wil niets met de beelden te maken hebben"],"answer":1,"exp":"Amon doet het kwaad van zijn vader na, maar niet zijn ommekeer.","passage":{"chapter":33,"from":22,"to":23}},
+ {"t":"mc","stage":"Begrip","id":"boek-2-kronieken_33_heuvels","kind":"Waar of onwaar","q":"Na de terugkeer van Manasse is in Juda alles helemaal hersteld.","options":["Waar","Onwaar"],"answer":1,"exp":"Onwaar. Het volk offert nog op de heuvels.","passage":{"chapter":33,"from":17,"to":17}},
+ {"t":"match","stage":"Begrip","id":"boek-2-kronieken_33_koppel","pairs":[["Babel","waar Manasse gevangen zit"],["Amon","vernedert zich niet"],["Josia","door het volk koning gemaakt"]],"exp":"Manasse, zijn zoon en zijn kleinzoon.","passage":{"chapter":33,"from":11,"to":25}},
+ {"t":"info","stage":"Verdieping","title":"De belofte in werking","body":"Bij de inwijding van de tempel beloofde de HEER te horen als zijn volk zich klein maakt, bidt en zich bekeert. Bij Manasse zie je dat in één mensenleven gebeuren. Voor lezers na de ballingschap gaf dat hoop.","passages":[{"book":"2 Kronieken","chapter":7,"from":14,"to":14}]},
+ {"t":"reflect","stage":"Verdieping","q":"Geloof jij dat iemand echt kan veranderen? Wat heeft je daarover aan het denken gezet?"}
+]}

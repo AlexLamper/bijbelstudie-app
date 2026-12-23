@@ -1,5 +1,5 @@
 {
- "title": "Wees sterk en doe het",
+ "title": "Moed voor een groot werk",
  "chapter": 28,
  "book": "1 Kronieken",
  "steps": [
@@ -284,7 +284,7 @@
     "Omdat Salomo niets van bouwen mag weten"
    ],
    "answer": 1,
-   "exp": "Een mooi huis is niet genoeg. God verstaat wat er in mensen omgaat.",
+   "exp": "Een mooi huis is niet genoeg. God weet wat er in mensen omgaat.",
    "passage": {
     "chapter": 28,
     "from": 9,
@@ -308,7 +308,7 @@
   {
    "t": "reflect",
    "stage": "Verdieping",
-   "q": "Wees sterk en doe het, zegt David. Welke taak stel jij uit omdat die te groot lijkt?"
+   "q": "David spoort Salomo aan om moedig te beginnen. Welke taak stel jij uit omdat die te groot lijkt?"
   }
  ]
 }

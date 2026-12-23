@@ -64,11 +64,11 @@
       },
       {
        "k": "text",
-       "text": "Zij zeggen dat de zoon van de koning moet regeren, zoals de HEER over de zonen van David gesproken heeft."
+       "text": "Jojada zegt dat de zoon van de koning moet regeren, zoals de HEER over de zonen van David gesproken heeft."
       },
       {
        "k": "text",
-       "text": "Alleen priesters en Levieten die dienst hebben, mogen het tempelhuis in. Gewapende Levieten beschermen de jonge koning."
+       "text": "Alleen priesters en Levieten die dienst hebben, mogen het tempelhuis in: zij zijn heilig, apart gezet voor God. Gewapende Levieten beschermen de jonge koning."
       },
       {
        "k": "ask",
@@ -115,7 +115,7 @@
       },
       {
        "k": "text",
-       "text": "Jojada herstelt de dienst in de tempel: offers zoals in de wet van Mozes, met blijdschap en zang zoals David het regelde. Wie onrein is, mag niet binnen."
+       "text": "Jojada herstelt de dienst in de tempel: offers zoals in de wet van Mozes, met blijdschap en zang zoals David het regelde. Poortiers houden wie onrein is buiten."
       },
       {
        "k": "text",
@@ -192,7 +192,7 @@
    "kind": "Denkvraag",
    "q": "Waarom mag niet iedereen het tempelhuis binnen, ook niet op deze dag?",
    "options": [
-    "Het huis is heilig, alleen dienaren gaan er in",
+    "Alleen wie heilig is, apart gezet voor God, mag erin",
     "Er is te weinig plaats voor al het volk",
     "Athalia heeft de deuren op slot gedaan"
    ],

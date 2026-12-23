@@ -155,7 +155,7 @@
        "k": "ask",
        "q": "Wat bedoelt de schrijver met de wending van God?",
        "options": [
-        "Rehabeam kon zelf niets kiezen",
+        "Jerobeam bepaalt wat de koning zegt",
         "Gods eerder gesproken woord komt uit",
         "Het volk had God gevraagd om een nieuwe koning"
        ],
@@ -253,7 +253,7 @@
     "Ahia"
    ],
    "answer": 0,
-   "exp": "Juist deze man sturen was geen manier om het volk terug te winnen.",
+   "exp": "Rehabeam stuurt hem, maar het volk doodt hem. Dan vlucht de koning.",
    "passage": {
     "chapter": 10,
     "from": 18,
