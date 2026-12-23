@@ -59,7 +59,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "David voelt dat hij gaat sterven. Hij zegt tegen Salomo dat hij sterk moet zijn."
+       "text": "David voelt dat hij gaat sterven. Hij zegt tegen Salomo dat hij sterk moet zijn en vooral God moet volgen."
       },
       {
        "k": "verse",
@@ -71,7 +71,11 @@
       },
       {
        "k": "text",
-       "text": "Daarna noemt David namen. Joab heeft in vredestijd twee legerleiders gedood. Simeï heeft David vervloekt. De zonen van Barzillai hebben hem juist geholpen en verdienen goedheid."
+       "text": "David herinnert ook aan Gods belofte: als zijn zonen met hun hele hart trouw voor God leven, blijft er iemand uit zijn familie op de troon."
+      },
+      {
+       "k": "text",
+       "text": "Daarna noemt David namen. Joab heeft in vredestijd twee legerleiders gedood. Simeï heeft David vervloekt. De zonen van Barzillai hielpen hem juist toen hij op de vlucht was. Zij verdienen goedheid."
       },
       {
        "k": "ask",

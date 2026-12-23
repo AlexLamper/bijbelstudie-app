@@ -18,7 +18,9 @@
 {"title":"Twee gouden kalveren","ref":"1 Koningen 12:25-33","icon":"warning","place":"Bethel","visual":"map","mapPlaces":["Dan"],"beats":[
 {"k":"text","text":"Jerobeam is bang. Als het volk in Jeruzalem blijft offeren, gaat het misschien weer naar Rehabeam."},
 {"k":"text","text":"Hij maakt twee gouden kalveren en zet ze in Bethel en Dan. Ook stelt hij eigen priesters en een eigen feest in. Dit wordt tot zonde."},
-{"k":"ask","q":"Waarom maakt Jerobeam de kalveren?","options":["Omdat God hem dat opdroeg","Omdat hij bang is zijn volk te verliezen","Omdat er in Jeruzalem geen tempel meer is"],"answer":1,"reply":"Hij wil zijn macht veilig stellen en vertrouwt niet op Gods belofte."}]}]},
+{"k":"text","text":"Bij de kalveren zegt hij tegen het volk dat dit de goden zijn die hen uit Egypte hebben geleid."},
+{"k":"verse","passage":{"chapter":12,"from":28,"to":28}},
+{"k":"ask","q":"Waarom maakt Jerobeam de kalveren?","options":["Omdat God hem dat opdroeg","Omdat hij bang is zijn volk te verliezen","Omdat er in Jeruzalem geen tempel meer is"],"answer":1,"reply":"Hij wil zijn macht veiligstellen en zoekt daarvoor zijn eigen weg."}]}]},
 {"t":"map","stage":"Verhaallijn","title":"Twee heiligdommen","focus":["Jeruzalem","Sichem","Bethel","Dan"],"notes":{"Jeruzalem":"Hier staat de tempel","Sichem":"Hier komt het volk bijeen","Bethel":"Een kalf in het zuiden van Israël","Dan":"Een kalf in het verre noorden"},"tasks":[{"q":"Tik op de plaats van de tempel","place":"Jeruzalem","exp":"Jerobeam wil juist niet dat het volk hierheen gaat."}]},
 {"t":"order","stage":"Verhaallijn","id":"boek-1-koningen_12_volgorde","q":"Zet het verhaal op volgorde","items":["Het volk vraagt om lichtere lasten","Rehabeam geeft een hard antwoord","Israël maakt Jerobeam koning","Jerobeam zet twee kalveren neer"],"exp":"Een harde keuze leidt tot een breuk, en daarna tot nieuwe afgoderij.","passage":{"chapter":12,"from":1,"to":33}},
 {"t":"read","stage":"Lezen","wise":"Leg de twee adviezen naast elkaar. Wat willen de oudsten bereiken, en wat de jonge mannen?","passages":[{"chapter":12,"from":6,"to":15}]},

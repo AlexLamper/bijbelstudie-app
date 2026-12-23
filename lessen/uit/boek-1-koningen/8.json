@@ -124,7 +124,7 @@
       },
       {
        "k": "text",
-       "text": "Hij noemt veel situaties: nederlaag, droogte, honger, ziekte. Ook een vreemdeling van ver mag er bidden. En wie als gevangene ver weg is en zich tot God keert."
+       "text": "Hij noemt veel situaties: nederlaag, droogte, honger, ziekte. Ook een vreemdeling van ver mag er bidden. En wie als gevangene ver weg is en zich tot God keert. Steeds vraagt hij: hoor en vergeef."
       },
       {
        "k": "ask",
@@ -135,7 +135,7 @@
         "Om een nieuwe koning"
        ],
        "answer": 1,
-       "reply": "Steeds weer klinkt: hoor in de hemel en vergeef. Salomo weet dat ieder mens zondigt."
+       "reply": "Salomo weet dat ieder mens zondigt. Daarom is vergeving zo belangrijk in zijn gebed."
       }
      ]
     },
@@ -203,7 +203,7 @@
   {
    "t": "read",
    "stage": "Lezen",
-   "wise": "Salomo begint zijn gebed met wie God is, en pas later met wat hij nodig heeft. Volg die beweging en zie welk woord vaak terugkomt.",
+   "wise": "Salomo begint zijn gebed met wie God is en vraagt daarna pas iets. Welk woord komt steeds terug?",
    "passages": [
     {
      "chapter": 8,
@@ -259,7 +259,7 @@
    "stage": "Begrip",
    "id": "boek-1-koningen_8_wie",
    "kind": "Meerkeuze",
-   "q": "Wie wilde volgens Salomo als eerste dit huis voor de HEER bouwen?",
+   "q": "Wie had volgens Salomo het plan om een huis voor de HEER te bouwen?",
    "options": [
     "Mozes",
     "Hiram",
@@ -302,7 +302,7 @@
    "t": "info",
    "stage": "Verdieping",
    "title": "Een huis van gebed voor alle volken",
-   "body": "Salomo's gebed voor de vreemdeling klinkt later door bij de profeet Jesaja: Gods huis is er voor alle volken. Jezus haalt die woorden aan in de tempel.",
+   "body": "Salomo bidt voor de vreemdeling. Later zegt God bij de profeet Jesaja dat Zijn huis een huis van gebed is voor alle volken. Jezus haalt die woorden aan in de tempel.",
    "passages": [
     {
      "book": "Jesaja",
@@ -310,12 +310,7 @@
      "from": 6,
      "to": 7
     },
-    {
-     "book": "Mattheüs",
-     "chapter": 21,
-     "from": 13,
-     "to": 13
-    }
+    {"book":"Markus","chapter":11,"from":17,"to":17}
    ]
   },
   {

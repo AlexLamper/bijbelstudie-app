@@ -9,6 +9,7 @@
 {"title":"Asa ruimt op","ref":"1 Koningen 15:9-15","icon":"heart","place":null,"visual":"none","mapPlaces":[],"beats":[
 {"k":"text","text":"Asa, de zoon van Abiam, regeert lang en doet wat goed is bij God. Hij verwijdert afgodsbeelden en mensen die bij de afgodendienst ontucht plegen."},
 {"k":"text","text":"Ook ontneemt hij Maacha haar hoge positie, omdat zij een afschuwelijk afgodsbeeld had gemaakt. Niet alle offerplaatsen verdwijnen, maar zijn hart is bij de HEER."},
+{"k":"text","text":"De tekst noemt Maacha de moeder van Asa. Omdat zij ook de moeder van Abiam heet, is zij waarschijnlijk zijn grootmoeder."},
 {"k":"ask","q":"Wat doet Asa met Maacha?","options":["Hij geeft haar meer macht","Hij neemt haar de positie van koningin af","Hij stuurt haar naar Egypte"],"answer":1,"reply":"Zelfs iemand uit zijn eigen familie spaart hij niet als het om afgoden gaat."}]},
 {"title":"Oorlog met Baësa","ref":"1 Koningen 15:16-24","icon":"road","place":"Rama","visual":"map","mapPlaces":["Damascus"],"beats":[
 {"k":"text","text":"Baësa van Israël versterkt de stad Rama, zodat niemand naar Juda heen of weer kan."},

@@ -3,8 +3,8 @@
  {"t":"mc","stage":"Context","id":"boek-jesaja_44_context","kind":"Meerkeuze","q":"Wat zagen mensen in Babel om zich heen?","options":["Veel beelden van goden","Alleen de tempel van Jeruzalem","Een land zonder enige godsdienst"],"answer":0,"exp":"Beelden van goden waren daar heel gewoon. Daartegen richt zich de spot van dit hoofdstuk.","passage":{"chapter":44,"from":9,"to":10}},
  {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jesaja 44","scenes":[
   {"title":"Water op droge grond","ref":"Jesaja 44:1-5","icon":"dove","place":null,"visual":"none","beats":[
-   {"k":"text","text":"God spreekt zijn knecht Jakob aan. Zoals water op droge grond zal Hij zijn Geest en zijn zegen geven aan de kinderen van dit volk."},
-   {"k":"text","text":"Ze groeien als wilgen aan het water. Mensen zeggen dan met trots: ik ben van de HEER. Sommigen schrijven het op hun hand."},
+   {"k":"text","text":"God, die Jakob gemaakt heeft, noemt hem zijn knecht. Zoals water op droge grond zal Hij zijn Geest en zijn zegen geven aan de kinderen van dit volk."},
+   {"k":"text","text":"Ze groeien als wilgen aan het water. Mensen zeggen dan met trots: ik ben van de HEER. Sommigen schrijven het zelfs op."},
    {"k":"ask","q":"Wat gebeurt er als God zijn Geest geeft?","options":["Het volk verhuist naar een nieuw land","Mensen willen openlijk bij de HEER horen","De droge grond blijft zoals die was"],"answer":1,"reply":"Het volk bloeit op en schaamt zich niet voor zijn God."}]},
   {"title":"De enige rots","ref":"Jesaja 44:6-8","icon":"mountain","place":null,"visual":"none","beats":[
    {"k":"text","text":"De HEER noemt zich Koning en Verlosser, de Eerste en de Laatste. Hij alleen kondigt aan wat komt."},

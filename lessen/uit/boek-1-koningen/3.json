@@ -69,6 +69,10 @@
        }
       },
       {
+       "k": "text",
+       "text": "Salomo wil dus goed en kwaad kunnen onderscheiden. Zo kan hij eerlijk recht spreken over het volk."
+      },
+      {
        "k": "ask",
        "q": "Waarvoor wil Salomo een verstandig hart?",
        "options": [
@@ -222,13 +226,13 @@
    "stage": "Begrip",
    "id": "boek-1-koningen_3_waar",
    "kind": "Waar of onwaar",
-   "q": "Salomo wil het kind echt in tweeën laten delen.",
+   "q": "Het kind wordt op bevel van Salomo in tweeën gedeeld.",
    "options": [
     "Waar",
     "Onwaar"
    ],
    "answer": 1,
-   "exp": "Het kind gaat levend naar zijn moeder. Het bevel maakte zichtbaar wie om het kind gaf.",
+   "exp": "Het kind blijft leven en gaat naar zijn moeder. Het bevel maakte zichtbaar wie om het kind gaf.",
    "passage": {
     "chapter": 3,
     "from": 24,

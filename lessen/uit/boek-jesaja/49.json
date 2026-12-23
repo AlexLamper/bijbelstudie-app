@@ -4,7 +4,7 @@
 {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jesaja 49","scenes":[
 {"title":"Geroepen voor zijn geboorte","ref":"Jesaja 49:1-4","icon":"hand","place":null,"visual":"none","beats":[
 {"k":"text","text":"De Knecht roept de verre volken om te luisteren. God riep hem al voor zijn geboorte."},
-{"k":"text","text":"Zijn mond is als een scherp zwaard: zijn woorden raken. Hij is als een pijl die God bewaart tot het juiste moment. God noemt hem Israël."},
+{"k":"text","text":"Zijn mond is als een scherp zwaard: zijn woorden raken. Hij is als een scherpe pijl die God in zijn pijlkoker bewaart. God noemt hem Israël."},
 {"k":"text","text":"Toch zegt de Knecht: ik heb voor niets gewerkt. Maar hij legt zijn zaak bij God neer."},
 {"k":"ask","q":"Hoe voelt de Knecht zich over zijn werk?","options":["Alsof het niets heeft opgeleverd","Alsof hij alles al heeft bereikt","Alsof een ander het beter kan"],"answer":0,"reply":"Hij is eerlijk over zijn teleurstelling en vertrouwt toch dat God hem beloont."}]},
 {"title":"Een grotere opdracht","ref":"Jesaja 49:5-13","icon":"star","place":null,"visual":"none","beats":[
@@ -25,5 +25,5 @@
 {"t":"mc","stage":"Begrip","id":"boek-jesaja_49_hand","kind":"Denkvraag","q":"Wat betekent het dat God Sion in zijn handpalmen heeft gegraveerd?","options":["Hij kan haar niet vergeten, Hij heeft haar altijd voor ogen","Hij wil haar muren eigenhandig afbreken","Hij schrijft op wat zij verkeerd heeft gedaan"],"answer":0,"exp":"Wat in je hand gegrift staat, zie je steeds. God vergeet haar niet (vers 15-16).","passage":{"chapter":49,"from":15,"to":16}},
 {"t":"match","stage":"Begrip","id":"boek-jesaja_49_koppel","pairs":[["Mond van de Knecht","als een scherp zwaard"],["De Knecht zelf","als een pijl in de koker"],["Licht","voor de volken"]],"exp":"Het lied werkt met beelden: zwaard en pijl (vers 2) en licht (vers 6).","passage":{"chapter":49,"from":2,"to":6}},
 {"t":"mc","stage":"Begrip","id":"boek-jesaja_49_wie","kind":"Wie is het?","q":"Ik zeg dat de HEER mij verlaten en vergeten heeft. Wie ben ik?","options":["De Knecht","Jakob","Sion"],"answer":2,"exp":"Sion klaagt zo in vers 14.","passage":{"chapter":49,"from":14,"to":14}},
-{"t":"info","stage":"Verdieping","title":"Een licht voor de volken","body":"Wie de Knecht is, wordt verschillend gelezen. Vers 3 noemt hem Israël, terwijl hij ook een opdracht voor Israël heeft. In Handelingen halen Paulus en Barnabas vers 6 aan als zij met hun boodschap naar niet-Joden gaan.","passages":[{"book":"Handelingen","chapter":13,"from":46,"to":47}]},
+{"t":"info","stage":"Verdieping","title":"Een licht voor de volken","body":"Wie de Knecht is, wordt verschillend gelezen: als het volk Israël of als een persoon, en christenen zien er Jezus in. Vers 3 noemt hem Israël, maar hij heeft ook een opdracht voor Israël. In Handelingen halen Paulus en Barnabas vers 6 aan als zij met hun boodschap naar niet-Joden gaan.","passages":[{"book":"Handelingen","chapter":13,"from":46,"to":47}]},
 {"t":"reflect","stage":"Verdieping","q":"De Knecht dacht dat zijn moeite voor niets was. Herken je dat gevoel, en wat helpt dan om toch door te gaan?"}]}

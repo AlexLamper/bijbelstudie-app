@@ -95,7 +95,7 @@
       },
       {
        "k": "text",
-       "text": "Die namen worden vaak uitgelegd als: Hij maakt vast, en: in Hem is kracht."
+       "text": "Die namen worden vaak uitgelegd als: Hij maakt stevig, en: in Hem is kracht."
       }
      ]
     },
@@ -118,7 +118,7 @@
        "k": "ask",
        "q": "Wat is de zee in de tempel?",
        "options": [
-        "Een schilderij van de Middellandse Zee",
+        "Een koperen vloer die glanst als water",
         "Een heel groot bekken voor water",
         "Een vijver in de tuin van het paleis"
        ],
@@ -150,7 +150,7 @@
        "k": "ask",
        "q": "Waarom wordt het koper niet gewogen?",
        "options": [
-        "De weegschaal is nog niet gemaakt",
+        "Hiram heeft het in Tyrus al gewogen",
         "Salomo wil het geheimhouden",
         "Er is veel te veel van"
        ],
@@ -164,7 +164,7 @@
   {
    "t": "read",
    "stage": "Lezen",
-   "wise": "Probeer de pilaren voor je te zien terwijl je leest. Welke versiering komt uit de tuin en niet uit de werkplaats?",
+   "wise": "Probeer de pilaren voor je te zien terwijl je leest. Welke versieringen doen denken aan een tuin?",
    "passages": [
     {
      "chapter": 7,
@@ -258,7 +258,7 @@
    "t": "info",
    "stage": "Verdieping",
    "title": "Wat er later mee gebeurt",
-   "body": "De eerste lezers wisten hoe het afliep. De Babyloniërs braken later de pilaren en de zee in stukken en namen het koper mee. Zo lezen zij dit verslag als herinnering aan wat verloren ging.",
+   "body": "De eerste lezers wisten hoe het afliep. De Babyloniërs braken later de pilaren en de zee in stukken en namen het koper mee. Voor hen was dit verslag ook een herinnering aan wat verloren ging.",
    "passages": [
     {
      "book": "2 Koningen",
