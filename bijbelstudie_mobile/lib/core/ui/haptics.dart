@@ -4,9 +4,9 @@ import 'package:flutter/services.dart';
 /// Every vibration in the app goes through here; the names match
 /// [HapticFeedback].
 ///
-/// On iOS Flutter's own calls make a throwaway feedback generator per tick,
-/// which was not felt on a reader's iPhone. The app keeps its own prepared
-/// generators in `AppDelegate.swift` instead and asks them over a channel.
+/// On iOS nothing was felt from Flutter's own calls on a reader's iPhone, so
+/// the app plays its ticks itself with Core Haptics (`AppHapticsPlayer` in
+/// `AppDelegate.swift`) and falls back to the system's feedback there.
 /// Android, and an iOS host without the channel, use [HapticFeedback].
 abstract final class Haptics {
   static const _channel = MethodChannel('nl.bijbelstudie/haptics');
@@ -29,6 +29,22 @@ abstract final class Haptics {
       await _channel.invokeMethod<void>(kind);
     } catch (_) {
       await fallback();
+    }
+  }
+
+  /// The admin test: runs one route ('testCore', 'testSystem', 'testVibrate')
+  /// and returns what the phone says about it. iOS only.
+  static Future<String> test(String route) async {
+    try {
+      final answer = await _channel.invokeMethod<String>(route);
+      final status = await _channel.invokeMapMethod<String, String>('status');
+      final lines = [
+        for (final e in (status ?? const <String, String>{}).entries)
+          '${e.key}: ${e.value}',
+      ]..sort();
+      return ['Resultaat: $answer', ...lines].join('\n');
+    } catch (e) {
+      return 'Geen verbinding met de iPhone-kant: $e';
     }
   }
 }

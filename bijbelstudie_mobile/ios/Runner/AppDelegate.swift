@@ -1,3 +1,5 @@
+import AudioToolbox
+import CoreHaptics
 import Flutter
 import UIKit
 import UserNotifications
@@ -23,11 +25,9 @@ import flutter_local_notifications
   /// handler to the callback, so it is held here and read back with `getToken`.
   private var lastDeviceToken: String?
 
-  /// Vibrations for Dart's `lib/core/ui/haptics.dart`. The generators are kept
-  /// and prepared: one that is made and dropped per tick can stay silent.
+  /// Vibrations for Dart's `lib/core/ui/haptics.dart`; see `AppHapticsPlayer`.
   private var hapticsChannel: FlutterMethodChannel?
-  private var impactGenerators: [UIImpactFeedbackGenerator.FeedbackStyle: UIImpactFeedbackGenerator] = [:]
-  private var selectionGenerator: UISelectionFeedbackGenerator?
+  private let haptics = AppHapticsPlayer()
 
   override func application(
     _ application: UIApplication,
@@ -50,53 +50,41 @@ import flutter_local_notifications
   }
 
   private func openHapticsChannel() {
-    guard let controller = window?.rootViewController as? FlutterViewController else {
-      return
-    }
+    // Through a registrar rather than the window: this does not depend on when
+    // the view controller is put on screen.
+    guard let registrar = self.registrar(forPlugin: "BijbelStudieHaptics") else { return }
     let channel = FlutterMethodChannel(
       name: "nl.bijbelstudie/haptics",
-      binaryMessenger: controller.binaryMessenger
+      binaryMessenger: registrar.messenger()
     )
     channel.setMethodCallHandler { [weak self] call, result in
-      switch call.method {
-      case "selection":
-        self?.selectionTick()
-      case "light":
-        self?.impact(.light)
-      case "medium":
-        self?.impact(.medium)
-      case "heavy":
-        self?.impact(.heavy)
-      default:
+      guard let haptics = self?.haptics else {
         result(FlutterMethodNotImplemented)
         return
       }
-      result(nil)
+      switch call.method {
+      case "selection":
+        result(haptics.play(.selection))
+      case "light":
+        result(haptics.play(.light))
+      case "medium":
+        result(haptics.play(.medium))
+      case "heavy":
+        result(haptics.play(.heavy))
+      case "testCore":
+        result(haptics.testCore())
+      case "testSystem":
+        result(haptics.testSystem())
+      case "testVibrate":
+        result(haptics.testVibrate())
+      case "status":
+        result(haptics.status())
+      default:
+        result(FlutterMethodNotImplemented)
+      }
     }
     hapticsChannel = channel
-  }
-
-  private func impact(_ style: UIImpactFeedbackGenerator.FeedbackStyle) {
-    let generator: UIImpactFeedbackGenerator
-    if let existing = impactGenerators[style] {
-      generator = existing
-    } else {
-      if #available(iOS 17.5, *), let view = window?.rootViewController?.view {
-        generator = UIImpactFeedbackGenerator(style: style, view: view)
-      } else {
-        generator = UIImpactFeedbackGenerator(style: style)
-      }
-      impactGenerators[style] = generator
-    }
-    generator.impactOccurred()
-    generator.prepare()
-  }
-
-  private func selectionTick() {
-    let generator = selectionGenerator ?? UISelectionFeedbackGenerator()
-    selectionGenerator = generator
-    generator.selectionChanged()
-    generator.prepare()
+    haptics.warmUp()
   }
 
   /// The channel, created on the Flutter view controller the storyboard already
@@ -186,5 +174,163 @@ import flutter_local_notifications
       didReceiveRemoteNotification: userInfo,
       fetchCompletionHandler: completionHandler
     )
+  }
+}
+
+/// Plays the app's short ticks.
+///
+/// Core Haptics first. UIKit's feedback generators, which Flutter uses too, only
+/// tell iOS that something happened and leave it to iOS whether to play it; on
+/// a reader's iPhone nothing was felt from either. They stay as the fallback
+/// for a device or a moment where the engine does not run.
+///
+/// Everything runs on the main thread, where the channel calls come in.
+final class AppHapticsPlayer {
+  enum Tick {
+    case selection, light, medium, heavy
+
+    var intensity: Float {
+      switch self {
+      case .selection: return 0.5
+      case .light: return 0.65
+      case .medium: return 0.85
+      case .heavy: return 1.0
+      }
+    }
+
+    var sharpness: Float {
+      switch self {
+      case .selection: return 0.7
+      case .light: return 0.6
+      case .medium: return 0.5
+      case .heavy: return 0.4
+      }
+    }
+  }
+
+  private var engine: CHHapticEngine?
+  private var lastError: String?
+  private var lastStop: String?
+
+  /// The generators are kept: one that is made and dropped per tick can stay
+  /// silent.
+  private var impacts: [UIImpactFeedbackGenerator.FeedbackStyle: UIImpactFeedbackGenerator] = [:]
+  private lazy var selection = UISelectionFeedbackGenerator()
+
+  private var supported: Bool {
+    CHHapticEngine.capabilitiesForHardware().supportsHaptics
+  }
+
+  /// Starts the engine ahead of the first tap, off the launch path.
+  func warmUp() {
+    DispatchQueue.main.async { [weak self] in
+      guard let self = self, let engine = self.readyEngine() else { return }
+      engine.start(completionHandler: nil)
+    }
+  }
+
+  /// Returns the route that played it: "core" or "system".
+  func play(_ tick: Tick) -> String {
+    if playCore(tick) { return "core" }
+    playSystem(tick)
+    return "system"
+  }
+
+  // MARK: Core Haptics
+
+  private func readyEngine() -> CHHapticEngine? {
+    if let engine = engine { return engine }
+    guard supported else { return nil }
+    do {
+      let made = try CHHapticEngine()
+      // No sound of its own, so it stays out of the music's audio session.
+      made.playsHapticsOnly = true
+      made.isAutoShutdownEnabled = true
+      made.stoppedHandler = { [weak self] reason in
+        DispatchQueue.main.async { self?.lastStop = "\(reason.rawValue)" }
+      }
+      // The haptic server restarted: this engine is done, the next tick makes
+      // a new one.
+      made.resetHandler = { [weak self] in
+        DispatchQueue.main.async { self?.engine = nil }
+      }
+      engine = made
+      return made
+    } catch {
+      lastError = "maken: \(error.localizedDescription)"
+      return nil
+    }
+  }
+
+  private func playCore(_ tick: Tick) -> Bool {
+    // Twice: an engine that went stale in the background is replaced once.
+    for _ in 0..<2 {
+      guard let engine = readyEngine() else { return false }
+      do {
+        try engine.start()
+        let event = CHHapticEvent(
+          eventType: .hapticTransient,
+          parameters: [
+            CHHapticEventParameter(parameterID: .hapticIntensity, value: tick.intensity),
+            CHHapticEventParameter(parameterID: .hapticSharpness, value: tick.sharpness),
+          ],
+          relativeTime: 0
+        )
+        let pattern = try CHHapticPattern(events: [event], parameters: [])
+        try engine.makePlayer(with: pattern).start(atTime: CHHapticTimeImmediate)
+        lastError = nil
+        return true
+      } catch {
+        lastError = "spelen: \(error.localizedDescription)"
+        self.engine = nil
+      }
+    }
+    return false
+  }
+
+  // MARK: UIKit
+
+  private func playSystem(_ tick: Tick) {
+    let style: UIImpactFeedbackGenerator.FeedbackStyle
+    switch tick {
+    case .selection:
+      selection.selectionChanged()
+      selection.prepare()
+      return
+    case .light: style = .light
+    case .medium: style = .medium
+    case .heavy: style = .heavy
+    }
+    let generator = impacts[style] ?? UIImpactFeedbackGenerator(style: style)
+    impacts[style] = generator
+    generator.impactOccurred()
+    generator.prepare()
+  }
+
+  // MARK: The test in the admin screen
+
+  func testCore() -> String {
+    playCore(.heavy) ? "afgespeeld" : "niet gelukt"
+  }
+
+  func testSystem() -> String {
+    playSystem(.heavy)
+    return "gevraagd"
+  }
+
+  /// The long buzz of a phone call, to tell a silent motor from a silent app.
+  func testVibrate() -> String {
+    AudioServicesPlaySystemSound(kSystemSoundID_Vibrate)
+    return "gevraagd"
+  }
+
+  func status() -> [String: String] {
+    [
+      "Core Haptics": supported ? "ja" : "nee",
+      "Energiebesparing": ProcessInfo.processInfo.isLowPowerModeEnabled ? "aan" : "uit",
+      "Laatste fout": lastError ?? "geen",
+      "Laatste stop": lastStop ?? "geen",
+      "iOS": UIDevice.current.systemVersion,
+    ]
   }
 }

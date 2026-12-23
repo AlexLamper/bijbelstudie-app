@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -6,6 +7,7 @@ import '../../../core/ui/app_widgets.dart';
 import '../../../core/ui/skeleton.dart';
 import '../domain/admin_entities.dart';
 import 'admin_common.dart';
+import 'admin_haptics_card.dart';
 import 'admin_providers.dart';
 import 'admin_subscribers.dart';
 import 'admin_user_sheet.dart';
@@ -75,6 +77,13 @@ class _Overview extends ConsumerWidget {
         if (stats.degraded.isNotEmpty) ...[
           _DegradedBanner(labels: stats.degraded),
           const SizedBox(height: 16),
+        ],
+
+        if (defaultTargetPlatform == TargetPlatform.iOS) ...[
+          const SectionHeader(title: 'Trilling testen', icon: Icons.vibration),
+          const SizedBox(height: 12),
+          const AdminHapticsCard(),
+          const SizedBox(height: 20),
         ],
 
         // Headline figures.
