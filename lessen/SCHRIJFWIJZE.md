@@ -43,6 +43,7 @@ hoofdstuk **begrijpen**, niet uit het hoofd leren. De les legt eerst uit en vraa
 - Een foute optie die half waar is, of een kijktip (`wise`) over iets wat niet in het gekozen leesstuk staat.
 - Dezelfde verwijzing in elke les (Job 42:7, Jakobus 5:11). Kies per les iets wat bij dit hoofdstuk hoort.
 - Een vraag over een regel die vertalingen verschillend lezen. Zoek een regel die overal hetzelfde betekent.
+- Een naam of beeld in `match` of `order` die in de verhaallijn nooit genoemd is. Elk paar moet al verteld zijn.
 - Een detail dat niet in de tekst staat ("met gebogen hoofd", "die nacht"). Schrap het.
 - Flauwe foute opties ("Hij wil boer worden"). Een foute optie is iets wat een beginner echt zou kunnen denken.
 - Lessen die op elkaar lijken: steeds dezelfde leestip ("Lees rustig. Let op"), dezelfde slotvraag, dezelfde facts.
