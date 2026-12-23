@@ -1,0 +1,319 @@
+{
+ "title": "Een god die je moet dragen",
+ "chapter": 10,
+ "book": "Jeremia",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Beelden tegenover God",
+   "body": "Veel volken om Israël heen vereerden beelden en lazen tekenen in de lucht. Dit hoofdstuk zet die beelden naast de HEER.",
+   "facts": [
+    {
+     "icon": "house",
+     "label": "Afgodsbeeld",
+     "value": "Een gemaakt beeld dat als god vereerd werd"
+    },
+    {
+     "icon": "star",
+     "label": "Hemeltekens",
+     "value": "Verschijnselen aan de lucht waar mensen bang van werden"
+    },
+    {
+     "icon": "search",
+     "label": "Spot",
+     "value": "De profeet laat zien hoe machteloos zo'n beeld is"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jeremia_10_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom werden mensen bang van tekenen aan de hemel?",
+   "options": [
+    "Ze zagen er een boodschap van hogere machten in",
+    "Ze konden zonder licht niet reizen",
+    "De priesters verboden om omhoog te kijken"
+   ],
+   "answer": 0,
+   "exp": "Volken zagen in de lucht tekenen die onheil konden aankondigen. Vers 2 zegt: wees daar niet bang voor.",
+   "passage": {
+    "chapter": 10,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jeremia 10",
+   "scenes": [
+    {
+     "title": "Hout uit het bos",
+     "ref": "Jeremia 10:1-5",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt tegen Israël: neem de gewoonten van de andere volken niet over."
+      },
+      {
+       "k": "text",
+       "text": "Een beeld begint als een boom in het bos. Een vakman hakt het, versiert het met zilver en goud en timmert het vast, zodat het niet omvalt."
+      },
+      {
+       "k": "text",
+       "text": "Het kan niet praten en niet lopen. Je moet het dragen. Het kan geen kwaad doen en ook niets goeds."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom hoef je voor zo'n beeld niet bang te zijn?",
+       "options": [
+        "Het staat ver weg in een ander land",
+        "Het kan geen kwaad doen en ook niets goeds",
+        "Het is alleen op feestdagen machtig"
+       ],
+       "answer": 1,
+       "reply": "Het beeld kan niets. Daarom is angst niet nodig (vers 5)."
+      }
+     ]
+    },
+    {
+     "title": "Niemand als U",
+     "ref": "Jeremia 10:6-10",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan spreekt de profeet God aan: niemand is zoals U. U bent groot, de Koning van de volken."
+      },
+      {
+       "k": "text",
+       "text": "De beelden krijgen dure kleren en goud van ver, maar het blijft mensenwerk. De HEER is de ware en levende God, een Koning voor altijd."
+      }
+     ]
+    },
+    {
+     "title": "De Maker van alles",
+     "ref": "Jeremia 10:11-16",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De goden die hemel en aarde niet gemaakt hebben, zullen verdwijnen."
+      },
+      {
+       "k": "text",
+       "text": "De HEER heeft de aarde gemaakt door zijn kracht en wijsheid. Wolken, bliksem, regen en wind gehoorzamen Hem."
+      },
+      {
+       "k": "text",
+       "text": "Een beeld heeft geen adem. De goudsmid staat beschaamd met zijn werk."
+      },
+      {
+       "k": "ask",
+       "q": "Wat onderscheidt de HEER van de goden in dit stuk?",
+       "options": [
+        "Hij heeft hemel en aarde gemaakt",
+        "Hij is van zuiverder goud",
+        "Hij woont in een groter huis"
+       ],
+       "answer": 0,
+       "reply": "De andere goden maakten niets en zullen verdwijnen."
+      }
+     ]
+    },
+    {
+     "title": "Pak je spullen",
+     "ref": "Jeremia 10:17-22",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu verandert de toon. Het volk moet zijn bundel pakken, want God gaat de inwoners uit het land wegslingeren."
+      },
+      {
+       "k": "text",
+       "text": "Jeruzalem klaagt als iemand wiens tent is vernield en wiens kinderen weg zijn. De herders, dat zijn de leiders, hebben de HEER niet gezocht."
+      },
+      {
+       "k": "text",
+       "text": "Uit het noorden komt een groot lawaai."
+      }
+     ]
+    },
+    {
+     "title": "Een gebed",
+     "ref": "Jeremia 10:23-25",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het hoofdstuk eindigt met bidden. Een mens heeft zijn weg niet zelf in de hand. De bidder wil wel gecorrigeerd worden, maar met mate en niet in toorn."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 10,
+        "from": 24,
+        "to": 24
+       }
+      },
+      {
+       "k": "text",
+       "text": "Daarna volgt een bede over de volken die God niet kennen en Jakob hebben verwoest."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-jeremia_10_volgorde",
+   "q": "Zet de stukken in de goede volgorde",
+   "items": [
+    "Een beeld van hout wordt versierd",
+    "De HEER is de levende God",
+    "Het volk moet zijn spullen pakken",
+    "Een gebed om straf met mate"
+   ],
+   "exp": "Verzen 1-5, dan 6-16, dan 17-22 en als slot 23-25.",
+   "passage": {
+    "chapter": 10,
+    "from": 1,
+    "to": 25
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vergelijk wat het beeld niet kan (vers 5) met wat God wel doet (vers 12 en 13).",
+   "passages": [
+    {
+     "chapter": 10,
+     "from": 3,
+     "to": 5
+    },
+    {
+     "chapter": 10,
+     "from": 10,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_10_verschil",
+   "kind": "Meerkeuze",
+   "q": "Wat is het grote verschil tussen de HEER en de beelden?",
+   "options": [
+    "De beelden zijn ouder dan Israël",
+    "De HEER leeft en heeft alles gemaakt",
+    "De beelden zijn van goedkoop materiaal"
+   ],
+   "answer": 1,
+   "exp": "De beelden zijn gemaakt, de HEER is de Maker (vers 10-12).",
+   "passage": {
+    "chapter": 10,
+    "from": 10,
+    "to": 12
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_10_gebed",
+   "kind": "Denkvraag",
+   "q": "Wat vraagt de bidder in vers 24?",
+   "options": [
+    "Dat God helemaal nooit iets zegt over zijn fouten",
+    "Dat God hem corrigeert met mate, niet in toorn",
+    "Dat God hem sterker maakt dan de vijand"
+   ],
+   "answer": 1,
+   "exp": "Hij wijst correctie niet af, maar vraagt dat die hem niet vernietigt.",
+   "passage": {
+    "chapter": 10,
+    "from": 24,
+    "to": 24
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_10_herders",
+   "kind": "Wie is het?",
+   "q": "Wie hebben als herders de HEER niet gezocht, zodat de kudde verstrooid is?",
+   "options": [
+    "De goudsmeden die de beelden maken",
+    "De boeren in de bergen",
+    "De leiders van het volk"
+   ],
+   "answer": 2,
+   "exp": "Herder is hier een beeld voor wie het volk moet leiden (vers 21).",
+   "passage": {
+    "chapter": 10,
+    "from": 21,
+    "to": 21
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jeremia_10_koppel",
+   "pairs": [
+    [
+     "De vakman",
+     "hakt en versiert het hout"
+    ],
+    [
+     "De HEER",
+     "maakte de aarde door zijn kracht"
+    ],
+    [
+     "De goudsmid",
+     "staat beschaamd met zijn beeld"
+    ]
+   ],
+   "exp": "Zie vers 3-4, 12 en 14.",
+   "passage": {
+    "chapter": 10,
+    "from": 3,
+    "to": 14
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Koning van de volken",
+   "body": "In het laatste bijbelboek zingen mensen die overwonnen hebben een lied. Daarin klinkt bijna dezelfde vraag als in vers 7: wie zou U niet vrezen. En alle volken zullen komen om te aanbidden.",
+   "passages": [
+    {
+     "book": "Openbaring",
+     "chapter": 15,
+     "from": 3,
+     "to": 4
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Waaraan geven mensen vandaag veel eer, terwijl het zelf niets kan teruggeven?"
+  }
+ ]
+}

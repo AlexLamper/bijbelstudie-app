@@ -1,0 +1,26 @@
+{"title":"Een woord voor Baruch","chapter":45,"book":"Jeremia","steps":[
+ {"t":"info","stage":"Context","title":"Even terug in de tijd","body":"Dit korte hoofdstuk gaat terug naar de tijd van koning Jojakim. Baruch schrijft dan de woorden van Jeremia op. Die woorden kondigen veel onheil aan.","facts":[{"icon":"pen","label":"Baruch","value":"Schrijft op wat Jeremia hem zegt"},{"icon":"book","label":"De boekrol","value":"Een lange strook om op te schrijven"},{"icon":"crown","label":"Jojakim","value":"Koning van Juda, jaren voor de val"}]},
+ {"t":"mc","stage":"Context","id":"boek-jeremia_45_context","kind":"Meerkeuze","q":"Wat is het werk van Baruch in dit hoofdstuk?","options":["Hij bewaakt de poort van de stad","Hij schrijft de woorden van Jeremia op","Hij brengt offers in de tempel"],"answer":1,"exp":"Jeremia spreekt en Baruch schrijft het in een boek.","passage":{"chapter":45,"from":1,"to":1}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Jeremia 45","scenes":[
+  {"title":"De klacht","ref":"Jeremia 45:1-3","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Baruch is aan het schrijven, maar hij heeft het zwaar. Jeremia krijgt een woord van God dat speciaal voor hem is."},
+   {"k":"text","text":"God weet wat Baruch zegt: hij heeft pijn en verdriet, hij is moe van het zuchten en vindt geen rust."},
+   {"k":"ask","q":"Hoe voelt Baruch zich?","options":["Trots op zijn belangrijke werk","Boos op de koning van Babel","Moe en zonder rust"],"answer":2,"reply":"Zijn verdriet wordt niet weggewuifd. God noemt het zelf."}]},
+  {"title":"Gods eigen verdriet","ref":"Jeremia 45:4","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God antwoordt eerst met wat er met het hele land gebeurt."},
+   {"k":"verse","passage":{"chapter":45,"from":4,"to":4}},
+   {"k":"text","text":"Wat Hij zelf heeft gebouwd en geplant, breekt Hij af. Veel uitleggers lezen hierin dat dit God niet koud laat."},
+   {"k":"ask","q":"Wat gebeurt er met wat God heeft opgebouwd?","options":["Hij breekt het af","Hij geeft het aan Baruch","Hij laat het onaangeraakt"],"answer":0,"reply":"Het oordeel treft Gods eigen werk, het hele land."}]},
+  {"title":"Zoek niet iets groots","ref":"Jeremia 45:5","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan vraagt God: zoek je grote dingen voor jezelf? Zoek die niet, want er komt onheil over alle mensen."},
+   {"k":"text","text":"Toch krijgt Baruch een belofte. Waar hij ook heen gaat, hij zal zijn leven behouden."},
+   {"k":"text","text":"Dat leven is als een buit: iets wat je uit een strijd redt en meeneemt."},
+   {"k":"ask","q":"Wat belooft God aan Baruch?","options":["Een hoge plaats aan het hof","Dat hij zijn leven behoudt","Dat het land gespaard wordt"],"answer":1,"reply":"Geen eer of rijkdom, wel zijn leven."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-jeremia_45_volgorde","q":"Hoe is dit woord opgebouwd?","items":["Baruch klaagt over zijn verdriet","God breekt af wat Hij bouwde","Zoek geen grote dingen","Je zult je leven behouden"],"exp":"Eerst de klacht, dan het grote geheel, een vermaning en een belofte.","passage":{"chapter":45,"from":3,"to":5}},
+ {"t":"read","stage":"Lezen","wise":"Vijf verzen, zo gelezen. Lees ze twee keer: eerst als Baruch die moe is, daarna let je op de laatste zin.","passages":[{"chapter":45,"from":1,"to":5}]},
+ {"t":"mc","stage":"Begrip","id":"boek-jeremia_45_groot","kind":"Meerkeuze","q":"Wat zegt God over grote dingen voor jezelf?","options":["Zoek ze niet","Bid er elke dag om","Vraag ze aan de koning"],"answer":0,"exp":"In een tijd van ondergang is eer voor jezelf niet het doel.","passage":{"chapter":45,"from":5,"to":5}},
+ {"t":"mc","stage":"Begrip","id":"boek-jeremia_45_waar","kind":"Waar of onwaar","q":"God belooft Baruch dat hij nooit meer hoeft te reizen.","options":["Waar","Onwaar"],"answer":1,"exp":"Onwaar. God belooft hem zijn leven, waar hij ook heen gaat.","passage":{"chapter":45,"from":5,"to":5}},
+ {"t":"match","stage":"Begrip","id":"boek-jeremia_45_koppel","pairs":[["De klacht","moe van het zuchten"],["Het oordeel","afbreken en uitrukken"],["De belofte","het leven als buit"]],"exp":"De drie kernen van dit korte hoofdstuk.","passage":{"chapter":45,"from":3,"to":5}},
+ {"t":"mc","stage":"Begrip","id":"boek-jeremia_45_denk","kind":"Denkvraag","q":"Waarom is dit woord bemoedigend, al is het ook streng?","options":["Het onheil gaat helemaal niet door","God kent Baruch en zorgt voor zijn leven","Baruch mag stoppen en wordt beroemd"],"answer":1,"exp":"God ziet één vermoeide helper persoonlijk, midden in grote gebeurtenissen.","passage":{"chapter":45,"from":2,"to":5}},
+ {"t":"info","stage":"Verdieping","title":"Werk dat opnieuw moest","body":"Koning Jojakim wilde niet luisteren en verbrandde de boekrol. Baruch schreef daarna alles opnieuw, met nog meer woorden erbij.","passages":[{"book":"Jeremia","chapter":36,"from":32,"to":32}]},
+ {"t":"reflect","stage":"Verdieping","q":"Baruch doet werk op de achtergrond en raakt moe. Wie ken jij die zo dient, en hoe zou je die persoon kunnen steunen?"}]}

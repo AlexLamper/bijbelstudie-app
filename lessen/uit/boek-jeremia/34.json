@@ -1,0 +1,38 @@
+{"title":"Vrijgelaten en weer gevangen","chapter":34,"book":"Jeremia","steps":[
+{"t":"info","stage":"Context","title":"De laatste sterke steden","body":"Hier begint een nieuw deel van het boek. Het leger van Babel vecht tegen Jeruzalem. Van de andere versterkte steden van Juda houden alleen Lachis en Azeka nog stand.","facts":[
+{"icon":"warning","label":"De toestand","value":"Oorlog rond Jeruzalem"},
+{"icon":"people","label":"Slaaf of slavin","value":"Iemand die moet werken en niet vrij is om te gaan"},
+{"icon":"book","label":"De wet","value":"Een Hebreeuwse slaaf moest na een vaste tijd vrij worden"}]},
+{"t":"outline","stage":"Context","title":"Waar ben je in het boek?","body":"Je begint aan het deel over de belegering en de val van Jeruzalem.","current":3,"parts":[
+{"icon":"warning","title":"Roeping en aanklacht","range":"1-10","desc":"God roept Jeremia en klaagt het volk aan."},
+{"icon":"heart","title":"De klachten","range":"11-20","desc":"Jeremia klaagt bij God over zijn zware taak."},
+{"icon":"crown","title":"Koningen en herstel","range":"21-33","desc":"Oordeel over koningen en beloften van herstel."},
+{"icon":"road","title":"Belegering en val","range":"34-45","desc":"De laatste dagen van Jeruzalem en daarna."},
+{"icon":"mountain","title":"Over de volken","range":"46-52","desc":"Woorden over andere volken en de val van de stad."}]},
+{"t":"mc","stage":"Context","id":"boek-jeremia_34_context","kind":"Meerkeuze","q":"Hoe staat Juda ervoor als dit hoofdstuk begint?","options":["Het land is net bevrijd van Babel","Babel valt Jeruzalem aan en weinig steden houden stand","Juda en Babel vieren samen een verbond"],"answer":1,"exp":"Babel strijdt tegen Jeruzalem. Alleen Lachis en Azeka zijn als versterkte steden nog over (34:7).","passage":{"chapter":34,"from":6,"to":7}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Jeremia 34","scenes":[
+{"title":"Een woord voor de koning","ref":"Jeremia 34:1-7","icon":"crown","place":"Jeruzalem","visual":"map","mapPlaces":["Lachis","Azekah"],"beats":[
+{"k":"text","text":"God stuurt Jeremia naar koning Zedekia. De stad komt in handen van de koning van Babel en zal verbranden."},
+{"k":"text","text":"Zedekia zal niet ontkomen. Hij zal de koning van Babel zelf zien en naar Babel gaan."},
+{"k":"text","text":"Toch zal hij niet door het zwaard sterven. Hij zal in vrede sterven, en de mensen zullen om hem rouwen."},
+{"k":"ask","q":"Wat hoort Zedekia over zijn eigen einde?","options":["Hij valt in de strijd om de stad","Hij blijft koning in Jeruzalem","Hij wordt gevangen, maar sterft niet door het zwaard"],"answer":2,"reply":"Slecht en mild nieuws komen samen: gevangenschap, maar geen gewelddadige dood."}]},
+{"title":"Een mooi besluit","ref":"Jeremia 34:8-10","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"Zedekia sluit met het volk een verbond, een plechtige afspraak. Iedereen zal zijn Hebreeuwse slaven en slavinnen vrijlaten."},
+{"k":"text","text":"Niemand mag een volksgenoot nog als slaaf houden. De leiders en het volk doen het ook echt."}]},
+{"title":"Toch weer terug","ref":"Jeremia 34:11-16","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Maar daarna keren ze om. Ze halen de vrijgelaten mensen terug en dwingen hen weer slaaf te zijn."},
+{"k":"text","text":"God herinnert hen eraan dat Hij hun voorouders zelf uit de slavernij in Egypte haalde. Toen gaf Hij de regel: na zes jaar dienst moet een Hebreeër vrij."},
+{"k":"text","text":"Hun voorouders luisterden niet. Deze mensen deden het eindelijk goed, en draaiden het toen terug. Zo maakten ze Gods naam te schande."},
+{"k":"ask","q":"Waarom is dit volgens God zo ernstig?","options":["Ze braken een belofte die ze voor Hem hadden gedaan","Ze lieten te veel mensen tegelijk gaan","Ze vroegen eerst geen geld voor de slaven"],"answer":0,"reply":"De afspraak was gemaakt in het huis van God. Haar breken raakt ook Hem."}]},
+{"title":"Een harde vrijheid","ref":"Jeremia 34:17-22","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Omdat zij geen vrijheid gaven, krijgen zij een bittere 'vrijheid': oorlog, ziekte en honger mogen hun gang gaan."},
+{"k":"text","text":"Bij hun verbond hadden ze een kalf in tweeën gehakt en waren ze tussen de stukken door gelopen. Veel uitleggers denken: zo zeg je dat het jou ook zo mag gaan als je de afspraak breekt."},
+{"k":"text","text":"Het leger van Babel was even weggetrokken. God zegt dat het terugkomt, de stad inneemt en haar verbrandt."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-jeremia_34_volgorde","q":"Wat gebeurt er eerst en wat daarna?","items":["Het volk belooft de slaven vrij te laten","De vrijgelaten mensen gaan weg","Ze worden teruggehaald","God kondigt de straf aan"],"exp":"Eerst het verbond (8-9), dan de vrijlating (10), het terughalen (11) en Gods woord daarover (17-22).","passage":{"chapter":34,"from":8,"to":22}},
+{"t":"read","stage":"Lezen","wise":"Kijk hoe vaak het over vrij worden gaat, en let in vers 17 op de wending met het woord vrijheid.","passages":[{"chapter":34,"from":8,"to":17}]},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_34_egypte","kind":"Denkvraag","q":"Waarom noemt God de uittocht uit Egypte?","options":["Om te zeggen dat Egypte nu zal helpen","Omdat zij zelf uit slavernij bevrijd zijn en dus anderen vrij moeten laten","Om te laten zien dat slaven in Egypte thuishoren"],"answer":1,"exp":"God bevrijdde hun voorouders uit het slavenhuis en gaf toen de regel over vrijlating (34:13-14).","passage":{"chapter":34,"from":13,"to":14}},
+{"t":"match","stage":"Begrip","id":"boek-jeremia_34_koppel","pairs":[["Zedekia","sluit een verbond met het volk"],["Lachis en Azeka","versterkte steden die nog over zijn"],["Het kalf","in tweeën gehakt bij de afspraak"]],"exp":"Zie vers 8 voor Zedekia, vers 7 voor de steden en vers 18 voor het kalf.","passage":{"chapter":34,"from":7,"to":8}},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_34_waar","kind":"Waar of onwaar","q":"Het volk heeft de slaven nooit echt laten gaan.","options":["Waar","Onwaar"],"answer":1,"exp":"Ze lieten hen eerst wel gaan. Pas daarna haalden ze hen terug (34:10-11).","passage":{"chapter":34,"from":10,"to":11}},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_34_straf","kind":"Meerkeuze","q":"Wat zegt God dat er met de stad gaat gebeuren?","options":["Het leger van Babel blijft voorgoed weg","Het leger van Babel komt terug en neemt haar in","Een ander leger komt haar beschermen"],"answer":1,"exp":"God zal het leger terugbrengen. Het zal de stad innemen en verbranden (34:22).","passage":{"chapter":34,"from":21,"to":22}},
+{"t":"info","stage":"Verdieping","title":"Niet met lege handen","body":"In de wet van Mozes gaat de regel nog verder. Wie een slaaf liet gaan, moest hem ook rijk meegeven van zijn vee, graan en wijn. De reden: je was zelf slaaf in Egypte en God heeft je bevrijd.","passages":[{"book":"Deuteronomium","chapter":15,"from":12,"to":15}]},
+{"t":"reflect","stage":"Verdieping","q":"Het volk deed iets goeds en draaide het daarna terug. Wat helpt jou om vol te houden als een goed besluit later lastig blijkt?"}]}

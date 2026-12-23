@@ -1,0 +1,299 @@
+{
+ "title": "Zeventig jaar en een beker",
+ "chapter": 25,
+ "book": "Jeremia",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een terugblik",
+   "body": "Dit hoofdstuk speelt in het vierde jaar van koning Jojakim. In Babel is Nebukadnezar net koning. Jeremia kijkt terug: hij preekt dan al drieëntwintig jaar.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Profeet",
+     "value": "Iemand die namens God spreekt"
+    },
+    {
+     "icon": "crown",
+     "label": "Babel",
+     "value": "Het rijk in het oosten dat steeds machtiger wordt"
+    },
+    {
+     "icon": "warning",
+     "label": "Beker",
+     "value": "Een beeld voor Gods boosheid die iemand moet ondergaan"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jeremia_25_context",
+   "kind": "Meerkeuze",
+   "q": "Wat betekent de beker in dit hoofdstuk?",
+   "options": [
+    "Een beeld voor Gods boosheid die volken moeten ondergaan",
+    "Een geschenk voor een nieuwe koning",
+    "Een gouden voorwerp uit de tempel"
+   ],
+   "answer": 0,
+   "exp": "Jeremia krijgt een beker vol wijn van Gods boosheid. De volken moeten ervan drinken (25:15).",
+   "passage": {
+    "chapter": 25,
+    "from": 15,
+    "to": 15
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jeremia 25",
+   "scenes": [
+    {
+     "title": "Jullie luisterden niet",
+     "ref": "Jeremia 25:1-7",
+     "icon": "people",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jeremia spreekt tot het hele volk. Al die jaren heeft hij Gods woord doorgegeven, steeds opnieuw. Ook andere profeten zijn gestuurd."
+      },
+      {
+       "k": "text",
+       "text": "Hun oproep was: ga terug van je verkeerde weg en dien geen andere goden. Dan mag je in het land blijven. Maar het volk heeft niet geluisterd."
+      },
+      {
+       "k": "ask",
+       "q": "Waartoe riepen de profeten het volk op?",
+       "options": [
+        "Een groter leger te maken",
+        "De verkeerde weg te verlaten en geen andere goden te dienen",
+        "Naar een ander land te verhuizen"
+       ],
+       "answer": 1,
+       "reply": "God heeft lang gewaarschuwd voordat Hij ingrijpt."
+      }
+     ]
+    },
+    {
+     "title": "Zeventig jaar",
+     "ref": "Jeremia 25:8-14",
+     "icon": "calendar",
+     "place": "Babel",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu komt het oordeel. God laat volken uit het noorden komen, onder leiding van Nebukadnezar. Hij noemt die koning zijn knecht: God gebruikt hem."
+      },
+      {
+       "k": "text",
+       "text": "Het land wordt leeg en stil. Er klinkt geen feest meer van bruid en bruidegom. Er brandt geen lamp."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 25,
+        "from": 11,
+        "to": 11
+       }
+      },
+      {
+       "k": "text",
+       "text": "Aan die tijd komt een einde. Na zeventig jaar krijgt ook Babel straf voor wat het verkeerd deed."
+      },
+      {
+       "k": "ask",
+       "q": "Wat gebeurt er met Babel na de zeventig jaar?",
+       "options": [
+        "Babel blijft voor altijd de baas",
+        "Babel wordt ook zelf gestraft",
+        "Babel gaat in Juda wonen"
+       ],
+       "answer": 1,
+       "reply": "Dat God Babel gebruikt, maakt Babel niet onschuldig."
+      }
+     ]
+    },
+    {
+     "title": "De beker",
+     "ref": "Jeremia 25:15-29",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan krijgt Jeremia een beker uit Gods hand. Hij moet de volken eruit laten drinken: eerst Jeruzalem en Juda, dan Egypte en veel andere volken."
+      },
+      {
+       "k": "text",
+       "text": "Weigeren kan niet. God begint bij de stad die zijn Naam draagt. Dan blijven de andere volken zeker niet vrij."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom kunnen de andere volken niet denken dat ze vrij blijven?",
+       "options": [
+        "God begint zelfs bij de stad die zijn Naam draagt",
+        "Jeremia is zelf een vreemdeling",
+        "De beker is nog lang niet vol"
+       ],
+       "answer": 0,
+       "reply": "Als God zijn eigen stad niet spaart, staat Hij ook boven de rest."
+      }
+     ]
+    },
+    {
+     "title": "Als een leeuw",
+     "ref": "Jeremia 25:30-38",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jeremia beschrijft hoe God als een leeuw brult. Zijn oordeel gaat over de hele aarde."
+      },
+      {
+       "k": "text",
+       "text": "De herders zijn hier de leiders van de volken. Zij moeten huilen, want zij kunnen niet vluchten."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-jeremia_25_volgorde",
+   "q": "Zet de stappen van Jeremia 25 in de goede volgorde",
+   "items": [
+    "Het volk heeft niet geluisterd",
+    "Juda zal Babel zeventig jaar dienen",
+    "Jeremia geeft de volken een beker",
+    "God brult als een leeuw"
+   ],
+   "exp": "De lijn loopt van de aanklacht (1-7) naar de zeventig jaar (8-14), de beker (15-29) en de leeuw (30-38).",
+   "passage": {
+    "chapter": 25,
+    "from": 1,
+    "to": 38
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Luister in vers 10 naar de geluiden die verdwijnen. Welk beeld van het gewone leven raakt jou het meest?",
+   "passages": [
+    {
+     "chapter": 25,
+     "from": 3,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_25_waar",
+   "kind": "Waar of onwaar",
+   "q": "Jeremia heeft het volk maar een enkele keer gewaarschuwd.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij spreekt al drieëntwintig jaar, steeds opnieuw (25:3).",
+   "passage": {
+    "chapter": 25,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_25_denk",
+   "kind": "Denkvraag",
+   "q": "Wat laat dit hoofdstuk zien over God en de volken?",
+   "options": [
+    "Hij is de God van Juda en heeft met andere volken niets te maken",
+    "Hij staat boven alle volken, ook boven Babel",
+    "Hij is bang voor de macht van Babel"
+   ],
+   "answer": 1,
+   "exp": "God gebruikt Babel, straft het later en oordeelt over alle volken (25:12, 25:31).",
+   "passage": {
+    "chapter": 25,
+    "from": 12,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_25_knecht",
+   "kind": "Meerkeuze",
+   "q": "Waarom noemt God Nebukadnezar zijn knecht?",
+   "options": [
+    "God gebruikt hem om zijn oordeel uit te voeren",
+    "Nebukadnezar is priester in de tempel",
+    "Nebukadnezar is in Juda geboren"
+   ],
+   "answer": 0,
+   "exp": "God laat hem over Juda en de volken komen. Later straft Hij ook Babel (25:9, 25:12).",
+   "passage": {
+    "chapter": 25,
+    "from": 9,
+    "to": 9
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jeremia_25_koppel",
+   "pairs": [
+    [
+     "Nebukadnezar",
+     "wordt gebruikt voor Gods oordeel"
+    ],
+    [
+     "De beker",
+     "moet door de volken gedronken worden"
+    ],
+    [
+     "Zeventig jaar",
+     "daarna wordt Babel gestraft"
+    ]
+   ],
+   "exp": "Dit zijn de drie grote beelden en punten van het hoofdstuk (25:9, 25:12, 25:15).",
+   "passage": {
+    "chapter": 25,
+    "from": 9,
+    "to": 15
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Daniël telt mee",
+   "body": "Jaren later woont Daniël in Babel. Hij leest wat Jeremia over de zeventig jaar heeft gezegd. Dan gaat hij bidden. Zo blijft dit woord mensen hoop en richting geven.",
+   "passages": [
+    {
+     "book": "Daniël",
+     "chapter": 9,
+     "from": 2,
+     "to": 3
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Jeremia blijft jarenlang spreken, ook als niemand luistert. Waar vind jij het moeilijk om vol te houden?"
+  }
+ ]
+}

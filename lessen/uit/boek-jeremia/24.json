@@ -1,0 +1,272 @@
+{
+ "title": "Twee manden vijgen",
+ "chapter": 24,
+ "book": "Jeremia",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Na de eerste wegvoering",
+   "body": "De koning van Babel heeft een deel van het volk meegenomen naar zijn land. Koning Jechonia is weg, met de leiders en de vakmensen. Anderen zijn in Juda gebleven. Zedekia is nu koning.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Nebukadnezar",
+     "value": "De koning van Babel"
+    },
+    {
+     "icon": "road",
+     "label": "Wegvoering",
+     "value": "Mensen worden gedwongen in een ander land te wonen"
+    },
+    {
+     "icon": "question",
+     "label": "De vraag",
+     "value": "Voor wie is er nog toekomst?"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jeremia_24_context",
+   "kind": "Meerkeuze",
+   "q": "Wie heeft Babel al meegenomen als Jeremia deze boodschap krijgt?",
+   "options": [
+    "Koning Jechonia, met de leiders en de vakmensen",
+    "Alle inwoners van Juda, tot de laatste toe",
+    "Alleen de priesters van de tempel"
+   ],
+   "answer": 0,
+   "exp": "Jechonia, de vorsten en de vakmensen zijn naar Babel gebracht. Anderen zijn achtergebleven (24:1, 24:8).",
+   "passage": {
+    "chapter": 24,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jeremia 24",
+   "scenes": [
+    {
+     "title": "Wat zie je?",
+     "ref": "Jeremia 24:1-3",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De HEER laat Jeremia twee manden met vijgen zien. Ze staan voor de tempel."
+      },
+      {
+       "k": "text",
+       "text": "In de ene mand liggen heel goede vijgen, zoals de eerste rijpe van het jaar. In de andere liggen heel slechte vijgen. Die zijn niet te eten."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is het verschil tussen de twee manden?",
+       "options": [
+        "De ene bevat goede vijgen, de andere vijgen die niet te eten zijn",
+        "De ene is vol, de andere is helemaal leeg",
+        "De ene staat in de tempel, de andere in het paleis"
+       ],
+       "answer": 0,
+       "reply": "God vraagt Jeremia wat hij ziet. Daarna legt Hij uit wat de manden betekenen."
+      }
+     ]
+    },
+    {
+     "title": "De goede vijgen",
+     "ref": "Jeremia 24:4-7",
+     "icon": "heart",
+     "place": "Babel",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De uitleg is verrassend. De goede vijgen zijn de mensen die naar Babel zijn weggevoerd. Juist zij lijken alles kwijt te zijn."
+      },
+      {
+       "k": "text",
+       "text": "God zegt dat Hij goed op hen zal letten en hen terugbrengt. Hij zal hen bouwen en planten, en niet meer afbreken."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 24,
+        "from": 7,
+        "to": 7
+       }
+      },
+      {
+       "k": "text",
+       "text": "God belooft dus meer dan een terugreis. Hij geeft hun een hart om Hem te kennen. Dan horen ze weer bij elkaar: zij zijn zijn volk en Hij is hun God."
+      },
+      {
+       "k": "ask",
+       "q": "Wat belooft God aan de weggevoerden?",
+       "options": [
+        "Dat zij in Babel de baas worden",
+        "Dat Hij hen terugbrengt en hun een hart geeft om Hem te kennen",
+        "Dat zij nooit meer hoeven te werken"
+       ],
+       "answer": 1,
+       "reply": "De belofte gaat over hun land en over hun hart."
+      }
+     ]
+    },
+    {
+     "title": "De slechte vijgen",
+     "ref": "Jeremia 24:8-10",
+     "icon": "warning",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De slechte vijgen zijn koning Zedekia, zijn leiders en de mensen die in Jeruzalem zijn overgebleven. Ook wie in Egypte woont, hoort erbij."
+      },
+      {
+       "k": "text",
+       "text": "Zij denken misschien dat zij de gelukkigen zijn, maar God kondigt hun zwaar oordeel aan: oorlog, honger en ziekte. Ze raken het land kwijt dat God hun gaf."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-jeremia_24_volgorde",
+   "q": "Zet de stappen van Jeremia 24 in de goede volgorde",
+   "items": [
+    "Jeremia ziet twee manden vijgen",
+    "God vraagt wat hij ziet",
+    "De goede vijgen: hoop voor de weggevoerden",
+    "De slechte vijgen: oordeel voor Zedekia"
+   ],
+   "exp": "Eerst het beeld (1-2), dan de vraag (3), de goede vijgen (4-7) en de slechte (8-10).",
+   "passage": {
+    "chapter": 24,
+    "from": 1,
+    "to": 10
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op alles wat God zegt te zullen doen voor de goede vijgen. Hoe vaak begint Hij met 'Ik'?",
+   "passages": [
+    {
+     "chapter": 24,
+     "from": 1,
+     "to": 10
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_24_wie",
+   "kind": "Wie is het?",
+   "q": "Wie worden vergeleken met de slechte vijgen?",
+   "options": [
+    "De weggevoerden in Babel",
+    "De priesters die offers brengen",
+    "Zedekia en de mensen die met hem zijn overgebleven"
+   ],
+   "answer": 2,
+   "exp": "Zedekia, zijn vorsten en het overblijfsel van Jeruzalem zijn de slechte vijgen (24:8).",
+   "passage": {
+    "chapter": 24,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_24_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom is de uitleg van de manden verrassend?",
+   "options": [
+    "Wie weg is, krijgt hoop, en wie bleef, krijgt oordeel",
+    "Vijgen groeien helemaal niet in Juda",
+    "Jeremia had zelf de manden gevuld"
+   ],
+   "answer": 0,
+   "exp": "Je zou denken dat de achterblijvers het beste af zijn. God zegt het omgekeerde (24:5, 24:8).",
+   "passage": {
+    "chapter": 24,
+    "from": 5,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_24_hart",
+   "kind": "Meerkeuze",
+   "q": "Waarvoor wil God de weggevoerden een hart geven?",
+   "options": [
+    "Om Hem te kennen",
+    "Om Babel te veroveren",
+    "Om rijk te worden"
+   ],
+   "answer": 0,
+   "exp": "God geeft hun een hart om Hem te kennen, en zij keren met heel hun hart naar Hem terug (24:7).",
+   "passage": {
+    "chapter": 24,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jeremia_24_koppel",
+   "pairs": [
+    [
+     "Goede vijgen",
+     "de weggevoerden in Babel"
+    ],
+    [
+     "Slechte vijgen",
+     "koning Zedekia en de achterblijvers"
+    ],
+    [
+     "Een nieuw hart",
+     "om God te kennen"
+    ]
+   ],
+   "exp": "God legt beide manden uit en belooft de weggevoerden een hart om Hem te kennen (24:5-8).",
+   "passage": {
+    "chapter": 24,
+    "from": 5,
+    "to": 8
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een hart om God te kennen",
+   "body": "De belofte van een nieuw hart komt later in dit boek terug. In hoofdstuk 31 zegt God dat Hij zijn wet in het hart van mensen schrijft.",
+   "passages": [
+    {
+     "book": "Jeremia",
+     "chapter": 31,
+     "from": 33,
+     "to": 33
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Heb je weleens gemerkt dat iets wat eerst verlies leek, later anders uitpakte?"
+  }
+ ]
+}

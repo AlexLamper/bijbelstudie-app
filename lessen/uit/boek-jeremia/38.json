@@ -1,0 +1,32 @@
+{"title":"Gered uit de modderput","chapter":38,"book":"Jeremia","steps":[
+{"t":"info","stage":"Context","title":"De spanning loopt op","body":"Jeremia zit op de binnenplaats van de wacht. Toch blijft hij tegen het volk zeggen dat Babel de stad zal innemen. Dat maakt de leiders woedend.","facts":[
+{"icon":"crown","label":"Zedekia","value":"Koning van Juda, die zijn leiders niet durft tegen te houden"},
+{"icon":"water","label":"Put","value":"Een diepe kuil, gemaakt om water in te bewaren"},
+{"icon":"people","label":"Ebed-Melech","value":"Een man uit Afrika die aan het hof dient"}]},
+{"t":"mc","stage":"Context","id":"boek-jeremia_38_context","kind":"Meerkeuze","q":"Wat blijft Jeremia tegen het volk zeggen?","options":["Dat Egypte de stad zal redden","Dat de stad in handen van Babel zal komen","Dat de oorlog al voorbij is"],"answer":1,"exp":"Jeremia zegt dat de stad zeker door het leger van Babel ingenomen wordt (38:3).","passage":{"chapter":38,"from":2,"to":3}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Jeremia 38","scenes":[
+{"title":"In de put","ref":"Jeremia 38:1-6","icon":"warning","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"Jeremia zegt: wie in de stad blijft, sterft door oorlog, honger of ziekte. Wie naar de Babyloniërs gaat, blijft leven."},
+{"k":"text","text":"De leiders zeggen tegen de koning: deze man moet dood, hij maakt de soldaten en het volk moedeloos."},
+{"k":"text","text":"Zedekia geeft toe: hij is in jullie handen. Ze laten Jeremia met touwen in een put zakken. Er staat geen water in, alleen modder. Jeremia zakt erin weg."}]},
+{"title":"Een dienaar komt op voor hem","ref":"Jeremia 38:7-13","icon":"hand","place":"Benjaminpoort","visual":"none","beats":[
+{"k":"text","text":"Ebed-Melech hoort ervan. Hij gaat naar de koning, die in de poort van Benjamin zit, en zegt dat de mannen verkeerd gehandeld hebben."},
+{"k":"text","text":"De koning geeft hem dertig mannen om Jeremia eruit te halen voor hij sterft."},
+{"k":"text","text":"Ebed-Melech neemt oude lappen mee. Jeremia legt ze onder zijn oksels, zodat de touwen hem geen pijn doen. Dan trekken ze hem omhoog."},
+{"k":"ask","q":"Waaraan merk je dat Ebed-Melech zorgzaam is?","options":["Hij geeft Jeremia lappen tegen de touwen","Hij geeft Jeremia een huis in de stad","Hij stuurt de leiders naar de put"],"answer":0,"reply":"Hij redt hem niet alleen, hij denkt ook aan zijn pijn."}]},
+{"title":"Weer een geheim gesprek","ref":"Jeremia 38:14-23","icon":"question","place":null,"visual":"none","beats":[
+{"k":"text","text":"Zedekia laat Jeremia halen en zweert dat hij hem niet zal doden. Jeremia geeft raad: geef u over aan Babel. Dan blijft u leven en wordt de stad niet verbrand."},
+{"k":"text","text":"De koning is bang voor de Joden die al zijn overgelopen: zij zouden hem kunnen uitlachen en mishandelen."},
+{"k":"text","text":"Jeremia zegt: dat gebeurt niet, luister toch naar de HEER. Weigert u, dan worden vrouwen en kinderen weggevoerd en brandt de stad."},
+{"k":"ask","q":"Waarom durft Zedekia zich niet over te geven?","options":["Hij verwacht dat het leger van Babel vertrekt","Hij is bang voor de Joden die al bij de vijand zijn","Hij heeft gezworen de stad nooit te verlaten"],"answer":1,"reply":"Zijn angst voor mensen weegt zwaar, ook al belooft Jeremia dat het goed afloopt."}]},
+{"title":"Zwijgen over het gesprek","ref":"Jeremia 38:24-28","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"De koning wil dat niemand van dit gesprek weet. Als de leiders vragen stellen, moet Jeremia zeggen dat hij de koning smeekte hem niet terug te sturen naar het huis van Jonatan."},
+{"k":"text","text":"De leiders komen inderdaad vragen. Jeremia antwoordt wat de koning zei, en ze laten hem met rust. Hij blijft op de binnenplaats tot Jeruzalem valt."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-jeremia_38_volgorde","q":"Wat overkomt Jeremia achtereenvolgens?","items":["De leiders gooien hem in de put","Ebed-Melech gaat naar de koning","Hij wordt omhooggetrokken","De koning vraagt hem in het geheim om raad"],"exp":"Eerst de put (6), dan Ebed-Melech bij de koning (8-9), de redding (13) en het gesprek (14).","passage":{"chapter":38,"from":6,"to":14}},
+{"t":"read","stage":"Lezen","wise":"Kijk in vers 7 tot 13 wat Ebed-Melech allemaal doet: horen, gaan, spreken en handelen.","passages":[{"chapter":38,"from":6,"to":13}]},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_38_koning","kind":"Denkvraag","q":"Wat valt op aan koning Zedekia in dit hoofdstuk?","options":["Hij kiest vanaf het begin vast de kant van Jeremia","Hij laat zich leiden door anderen en door angst","Hij trekt zich van niemand iets aan"],"answer":1,"exp":"Hij geeft de leiders hun zin, helpt daarna toch Jeremia en durft zijn raad niet te volgen.","passage":{"chapter":38,"from":5,"to":19}},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_38_wie","kind":"Wie is het?","q":"Ik ga naar de koning en haal Jeremia met touwen uit de modder. Wie ben ik?","options":["Jonatan","Baruch","Ebed-Melech"],"answer":2,"exp":"Ebed-Melech, een dienaar van de koning, redt Jeremia (38:7-13).","passage":{"chapter":38,"from":7,"to":13}},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_38_raad","kind":"Meerkeuze","q":"Welke raad geeft Jeremia aan de koning?","options":["Geef u over aan Babel, dan blijft u leven","Vlucht vannacht met uw gezin naar Egypte","Houd vol, want de stad zal niet vallen"],"answer":0,"exp":"Als Zedekia naar de leiders van Babel gaat, blijft hij leven en wordt de stad niet verbrand (38:17).","passage":{"chapter":38,"from":17,"to":18}},
+{"t":"match","stage":"Begrip","id":"boek-jeremia_38_koppel","pairs":[["De leiders","willen dat Jeremia sterft"],["Oude lappen","beschermen tegen de touwen"],["Jeremia","raadt de koning aan zich over te geven"]],"exp":"Zie vers 4 voor de leiders, vers 12 voor de lappen en vers 17 voor de raad.","passage":{"chapter":38,"from":4,"to":17}},
+{"t":"info","stage":"Verdieping","title":"God vergeet hem niet","body":"In het volgende hoofdstuk krijgt Ebed-Melech een eigen boodschap van God. Als de stad valt, zal God hem redden, omdat hij op God vertrouwde.","passages":[{"book":"Jeremia","chapter":39,"from":15,"to":18}]},
+{"t":"reflect","stage":"Verdieping","q":"Ebed-Melech neemt het op voor iemand die alleen staat. Voor wie zou jij deze week iets kunnen zeggen of doen?"}]}

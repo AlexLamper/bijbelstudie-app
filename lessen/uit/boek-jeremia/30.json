@@ -1,0 +1,291 @@
+{
+ "title": "Een wond die God geneest",
+ "chapter": 30,
+ "book": "Jeremia",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Woorden van herstel",
+   "body": "Na veel waarschuwingen verandert de toon. Jeremia moet Gods woorden in een boek schrijven. Ze gaan over herstel voor Israël en Juda, de twee delen van het volk.",
+   "facts": [
+    {
+     "icon": "scroll",
+     "label": "Een boek",
+     "value": "De belofte wordt bewaard voor later"
+    },
+    {
+     "icon": "people",
+     "label": "Jakob",
+     "value": "Een andere naam voor het volk Israël"
+    },
+    {
+     "icon": "mountain",
+     "label": "Sion",
+     "value": "Een naam voor Jeruzalem"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jeremia_30_context",
+   "kind": "Meerkeuze",
+   "q": "Wat moet Jeremia met Gods woorden doen?",
+   "options": [
+    "Ze geheim houden voor iedereen",
+    "Ze in een boek schrijven",
+    "Ze alleen aan de koning van Babel vertellen"
+   ],
+   "answer": 1,
+   "exp": "God zegt: schrijf alle woorden in een boek, want er komt herstel (30:2-3).",
+   "passage": {
+    "chapter": 30,
+    "from": 2,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jeremia 30",
+   "scenes": [
+    {
+     "title": "Eerst de angst",
+     "ref": "Jeremia 30:4-7",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het herstel begint niet met gejuich. Er klinkt een stem vol schrik: er is angst en geen vrede."
+      },
+      {
+       "k": "text",
+       "text": "Sterke mannen grijpen naar hun lichaam als een vrouw die een kind krijgt. Het is een heel zware tijd voor Jakob. Toch zal hij eruit gered worden."
+      }
+     ]
+    },
+    {
+     "title": "Het juk breekt",
+     "ref": "Jeremia 30:8-11",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt dat Hij het juk van hun nek breekt. Vreemden zullen niet meer over hen heersen."
+      },
+      {
+       "k": "text",
+       "text": "Ze zullen de HEER dienen en hun koning David. David is al lang dood. Het gaat om een koning die God voor hen zal aanstellen."
+      },
+      {
+       "k": "text",
+       "text": "Daarom hoeft Jakob niet bang te zijn. God straft met mate, maar maakt geen einde aan zijn volk."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom hoeft Jakob niet bang te zijn?",
+       "options": [
+        "God is met hem en maakt geen einde aan hem",
+        "Het volk heeft een sterker leger gekregen",
+        "Niemand heeft ooit iets verkeerd gedaan"
+       ],
+       "answer": 0,
+       "reply": "Straf is er wel, maar niet het einde."
+      }
+     ]
+    },
+    {
+     "title": "Ongeneeslijk, toch genezen",
+     "ref": "Jeremia 30:12-17",
+     "icon": "heal",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het volk wordt vergeleken met iemand met een dodelijke wond. Er is geen medicijn. Vrienden kijken niet meer om."
+      },
+      {
+       "k": "text",
+       "text": "God zegt eerlijk dat dit komt door de vele zonden. Maar wie het volk heeft beroofd, krijgt zelf straf."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 30,
+        "from": 17,
+        "to": 17
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wie kan de wond van het volk genezen?",
+       "options": [
+        "De vrienden van vroeger",
+        "De HEER zelf",
+        "De koning van Babel"
+       ],
+       "answer": 1,
+       "reply": "Waar niemand kan helpen, belooft God te genezen."
+      }
+     ]
+    },
+    {
+     "title": "De stad herbouwd",
+     "ref": "Jeremia 30:18-24",
+     "icon": "house",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zal zich ontfermen. De stad wordt weer opgebouwd. Er klinkt dank en vrolijkheid, en het volk wordt weer groot."
+      },
+      {
+       "k": "text",
+       "text": "Hun leider komt uit hun eigen midden. Hij mag dicht bij God komen. En God zegt: jullie zijn mijn volk en Ik ben jullie God."
+      },
+      {
+       "k": "ask",
+       "q": "Waar komt de nieuwe leider van het volk vandaan?",
+       "options": [
+        "Uit Babel",
+        "Uit Egypte",
+        "Uit het eigen volk"
+       ],
+       "answer": 2,
+       "reply": "Geen vreemde heerser meer, maar een van henzelf."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-jeremia_30_volgorde",
+   "q": "Zet de stappen van Jeremia 30 in de goede volgorde",
+   "items": [
+    "Een tijd van angst",
+    "Het juk wordt gebroken",
+    "De wond wordt genezen",
+    "De stad wordt herbouwd"
+   ],
+   "exp": "Het hoofdstuk gaat van angst (5-7) naar bevrijding (8-11), genezing (12-17) en herbouw (18-22).",
+   "passage": {
+    "chapter": 30,
+    "from": 5,
+    "to": 22
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zet de woorden over de ziekte naast vers 17. Wat kan geen mens, en wat doet God?",
+   "passages": [
+    {
+     "chapter": 30,
+     "from": 8,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_30_denk",
+   "kind": "Denkvraag",
+   "q": "Hoe spreekt dit hoofdstuk over straf en herstel?",
+   "options": [
+    "Er is geen straf geweest, alleen pech",
+    "De straf is echt, maar God wil het volk daarna herstellen",
+    "Na de straf laat God het volk los"
+   ],
+   "answer": 1,
+   "exp": "God noemt de zonden en belooft tegelijk genezing en terugkeer (30:15, 30:17).",
+   "passage": {
+    "chapter": 30,
+    "from": 15,
+    "to": 17
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_30_waar",
+   "kind": "Waar of onwaar",
+   "q": "Volgens dit hoofdstuk mogen de weggevoerden terugkomen in het land van hun voorouders.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "God brengt Israël en Juda terug in het land dat Hij hun vaderen gaf (30:3).",
+   "passage": {
+    "chapter": 30,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_30_wie",
+   "kind": "Meerkeuze",
+   "q": "Wie zullen de mensen dienen nadat het juk gebroken is?",
+   "options": [
+    "De HEER, hun God, en de koning die Hij geeft",
+    "De vreemde volken die hen wegvoerden",
+    "De leiders van Egypte"
+   ],
+   "answer": 0,
+   "exp": "Ze dienen de HEER en hun koning David, en geen vreemden meer (30:8-9).",
+   "passage": {
+    "chapter": 30,
+    "from": 8,
+    "to": 9
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jeremia_30_koppel",
+   "pairs": [
+    [
+     "Het juk",
+     "wordt gebroken"
+    ],
+    [
+     "De wond",
+     "wordt genezen"
+    ],
+    [
+     "De stad",
+     "wordt opnieuw gebouwd"
+    ]
+   ],
+   "exp": "Drie beelden van herstel die God belooft (30:8, 30:17, 30:18).",
+   "passage": {
+    "chapter": 30,
+    "from": 8,
+    "to": 18
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Mijn volk, jullie God",
+   "body": "De zin 'jullie mijn volk, Ik jullie God' is de kern van Gods verbond. Een verbond is een vaste band met beloften. Het volk brak die band, maar God zoekt haar te herstellen."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Is er iets in jouw leven of om je heen wat niet meer te genezen lijkt? Wat doet deze belofte aan het volk met je?"
+  }
+ ]
+}

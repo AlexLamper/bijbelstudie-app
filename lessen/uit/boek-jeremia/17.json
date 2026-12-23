@@ -1,0 +1,29 @@
+{"title":"Struik of boom","chapter":17,"book":"Jeremia","steps":[
+{"t":"info","stage":"Context","title":"Waar vertrouw je op?","body":"Juda was een klein land tussen grote machten. De verleiding was groot om hulp te zoeken bij mensen en bij andere goden. Dit hoofdstuk gaat over het hart, waar dat vertrouwen begint.","facts":[{"icon":"heart","label":"Hart","value":"In de Bijbel de plek waar je denkt, wilt en kiest"},{"icon":"calendar","label":"Sabbat","value":"De wekelijkse rustdag, voor God apart gezet"},{"icon":"desert","label":"Droogte","value":"In dit land een echt gevaar: zonder water sterft een plant"}]},
+{"t":"mc","stage":"Context","id":"boek-jeremia_17_context","kind":"Meerkeuze","q":"Wat bedoelt de Bijbel meestal met het hart van een mens?","options":["Alleen zijn gevoelens","Zijn binnenste, waar hij denkt en kiest","Alleen zijn lichamelijke kracht"],"answer":1,"exp":"Het hart is de kern van een mens: daar vallen de keuzes.","passage":{"chapter":17,"from":1,"to":1}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jeremia 17","scenes":[
+{"title":"In het hart gekrast","ref":"Jeremia 17:1-4","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"De zonde van Juda staat als met een ijzeren pen geschreven, diep in hun hart en op hun altaren. Het gaat er niet zomaar af."},
+{"k":"text","text":"Daarom zal het volk zijn bezit en zijn land kwijtraken en vijanden moeten dienen in een onbekend land."}]},
+{"title":"Twee planten","ref":"Jeremia 17:5-8","icon":"water","place":null,"visual":"none","beats":[
+{"k":"text","text":"Wie op mensen vertrouwt en zijn hart van God afkeert, lijkt op een kale struik in de woestijn. Zelfs als er iets goeds komt, merkt hij het niet."},
+{"k":"text","text":"Wie op de HEER vertrouwt, is als een boom aan het water. Zijn wortels reiken naar de rivier. Bij hitte en droogte blijft hij groen en draagt hij vrucht."},
+{"k":"ask","q":"Waarom blijft de boom groen als het droog is?","options":["Het regent bij hem vaker","Zijn wortels reiken naar het water","Hij staat in de schaduw"],"answer":1,"reply":"De droogte komt wel, maar de boom heeft een bron die blijft."},
+{"k":"verse","passage":{"chapter":17,"from":7,"to":8}}]},
+{"title":"Wie kent het hart?","ref":"Jeremia 17:9-13","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"Het hart is bedrieglijk, meer dan wat ook. Een mens doorziet het zelf niet. God wel: Hij onderzoekt het en geeft ieder wat bij zijn daden past."},
+{"k":"text","text":"Ook oneerlijk verzamelde rijkdom houdt geen stand. God verlaten is de bron van levend water verlaten."},
+{"k":"ask","q":"Wie kan het hart van een mens echt doorzien?","options":["De priester","De mens zelf","God"],"answer":2,"reply":"Jezelf voor de gek houden kan. God voor de gek houden niet."}]},
+{"title":"Genees mij","ref":"Jeremia 17:14-18","icon":"pray","place":null,"visual":"none","beats":[
+{"k":"text","text":"Nu bidt Jeremia zelf. Hij vraagt God om genezing en redding."},
+{"k":"text","text":"Mensen spotten: waar blijft dat woord van God nou? Jeremia zegt dat hij niet op de ramp heeft gehoopt. Hij vraagt of God zijn schuilplaats wil zijn en zijn vervolgers wil straffen."}]},
+{"title":"Bij de poorten","ref":"Jeremia 17:19-27","icon":"house","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"God stuurt Jeremia naar de poorten van Jeruzalem. Koningen en inwoners moeten horen: draag op de sabbat geen lasten en doe geen werk."},
+{"k":"text","text":"Als zij luisteren, blijft de stad bewoond. Luisteren zij niet, dan zal vuur de poorten en paleizen verbranden."}]}]},
+{"t":"read","stage":"Lezen","wise":"Leg de struik en de boom naast elkaar. Wat krijgt elk van water, hitte en vrucht?","passages":[{"chapter":17,"from":5,"to":14}]},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_17_struik","kind":"Meerkeuze","q":"Met wie vergelijkt Jeremia de kale struik in de woestijn?","options":["Met wie op mensen vertrouwt en van God afdwaalt","Met wie arm is en weinig bezit","Met wie alleen in de woestijn woont"],"answer":0,"exp":"Het gaat niet om armoede of woonplaats, maar om waar iemand op vertrouwt.","passage":{"chapter":17,"from":5,"to":6}},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_17_waar","kind":"Waar of onwaar","q":"Wie op God vertrouwt, krijgt volgens dit beeld nooit met droogte te maken.","options":["Waar","Onwaar"],"answer":1,"exp":"De hitte en droogte komen wel. De boom overleeft ze door zijn wortels bij het water.","passage":{"chapter":17,"from":8,"to":8}},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_17_sabbat","kind":"Meerkeuze","q":"Wat vraagt God bij de poorten van Jeruzalem?","options":["Een nieuwe muur bouwen","De sabbat als rustdag heiligen","Meer soldaten bij de poorten zetten"],"answer":1,"exp":"Op de sabbat geen lasten dragen en niet werken: zo geven zij God zijn dag.","passage":{"chapter":17,"from":21,"to":22}},
+{"t":"match","stage":"Begrip","id":"boek-jeremia_17_koppel","pairs":[["Kale struik","vertrouwt op mensen"],["Boom aan het water","vertrouwt op de HEER"],["Bron van levend water","de HEER zelf"]],"exp":"Met beelden uit de natuur laat Jeremia zien waar leven vandaan komt.","passage":{"chapter":17,"from":5,"to":13}},
+{"t":"info","stage":"Verdieping","title":"Dezelfde boom in Psalm 1","body":"Ook het eerste lied van het boek Psalmen tekent een mens als een boom aan het water. Daar gaat het om iemand die graag met Gods wet bezig is. Jeremia legt de nadruk op vertrouwen.","passages":[{"book":"Psalmen","chapter":1,"from":1,"to":3}]},
+{"t":"reflect","stage":"Verdieping","q":"Stel je de wortels van die boom voor. Waar haal jij kracht vandaan in een droge periode?"}]}

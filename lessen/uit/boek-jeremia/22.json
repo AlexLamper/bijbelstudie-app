@@ -1,0 +1,29 @@
+{"title":"Wat maakt een goede koning?","chapter":22,"book":"Jeremia","steps":[
+{"t":"info","stage":"Context","title":"Vader en zonen","body":"Koning Josia was een goede koning. Na hem kwamen zonen en een kleinzoon op de troon. Over hen gaat dit hoofdstuk.","facts":[{"icon":"crown","label":"Sallum","value":"Zoon van Josia, ook Joahaz genoemd"},{"icon":"crown","label":"Jojakim","value":"Ook een zoon van Josia"},{"icon":"family","label":"Chonia","value":"Zoon van Jojakim, ook Jojachin genoemd"}]},
+{"t":"mc","stage":"Context","id":"boek-jeremia_22_context","kind":"Meerkeuze","q":"Wie was de vader van Sallum en Jojakim?","options":["David","Josia","Zedekia"],"answer":1,"exp":"Beiden zijn zonen van koning Josia.","passage":{"chapter":22,"from":11,"to":11}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jeremia 22","scenes":[
+{"title":"In het paleis","ref":"Jeremia 22:1-9","icon":"house","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"Jeremia moet naar het paleis gaan. De koning, zijn dienaren en het volk moeten horen wat God vraagt."},
+{"k":"verse","passage":{"chapter":22,"from":3,"to":3}},
+{"k":"text","text":"Doen zij dat, dan blijven er koningen op Davids troon. Doen zij het niet, dan wordt het paleis een puinhoop. Vreemde volken zullen vragen waarom."},
+{"k":"ask","q":"Voor welke mensen moet de koning vooral opkomen?","options":["Voor vreemdelingen, wezen en weduwen","Voor rijke handelaars","Voor de soldaten van Babel"],"answer":0,"reply":"Het zijn mensen die zich moeilijk zelf kunnen verdedigen."}]},
+{"title":"Sallum komt niet terug","ref":"Jeremia 22:10-12","icon":"road","place":null,"visual":"none","beats":[
+{"k":"text","text":"Huil niet om de gestorven koning, zegt de profeet. Huil om wie is weggevoerd."},
+{"k":"text","text":"Sallum zal zijn geboorteland nooit meer zien. Hij sterft in het land waar ze hem heen brachten."}]},
+{"title":"Een paleis van onrecht","ref":"Jeremia 22:13-23","icon":"warning","place":"Libanon","visual":"none","beats":[
+{"k":"text","text":"Dan volgt een scherp woord over een koning die een groot huis bouwt, met ruime bovenzalen en cederhout, maar zijn arbeiders geen loon geeft."},
+{"k":"text","text":"Zijn vader Josia deed recht aan arme mensen, en het ging hem goed. God zegt: dat is Mij kennen. Jojakim is alleen uit op winst en geweld."},
+{"k":"verse","passage":{"chapter":22,"from":16,"to":16}},
+{"k":"text","text":"Niemand zal om Jojakim rouwen. Hij krijgt de begrafenis van een ezel: weggesleept, buiten de stad."},
+{"k":"ask","q":"Wat noemt God hier: Mij kennen?","options":["Een mooi huis voor jezelf bouwen","Recht doen aan arme en zwakke mensen","Veel weten over cederhout"],"answer":1,"reply":"God kennen blijkt uit hoe je met kwetsbare mensen omgaat."}]},
+{"title":"De zegelring","ref":"Jeremia 22:24-30","icon":"crown","place":"Babel","visual":"none","beats":[
+{"k":"text","text":"Ten slotte Chonia. Al was hij een zegelring aan Gods hand, iets heel kostbaars, God zou hem toch wegtrekken."},
+{"k":"text","text":"Hij en zijn moeder gaan naar Babel en komen niet terug. Geen van zijn nakomelingen zal als koning op Davids troon zitten."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-jeremia_22_volgorde","q":"Zet de delen van het hoofdstuk in volgorde","items":["De opdracht om recht te doen","Sallum komt niet terug","Het paleis dat met onrecht gebouwd is","Chonia wordt weggevoerd"],"exp":"Eerst de maatstaf, daarna drie koningen.","passage":{"chapter":22,"from":1,"to":30}},
+{"t":"read","stage":"Lezen","wise":"Zet de vader uit vers 15-16 naast de zoon uit vers 17. Waar kijkt ieder naar?","passages":[{"chapter":22,"from":13,"to":19}]},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_22_loon","kind":"Meerkeuze","q":"Wat is er mis met het grote huis dat de koning bouwt?","options":["Het staat te ver van de tempel","De arbeiders krijgen hun loon niet","Het is van het verkeerde hout gemaakt"],"answer":1,"exp":"Niet het bouwen zelf, maar het onrecht waarmee het gebeurt wordt aangeklaagd.","passage":{"chapter":22,"from":13,"to":13}},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_22_denk","kind":"Denkvraag","q":"Waarom noemt de profeet Josia in zijn woord tegen Jojakim?","options":["Als voorbeeld van een koning die wel recht deed","Omdat Josia het paleis van cederhout bouwde","Omdat Josia met zijn zoon mee naar Babel ging"],"answer":0,"exp":"De vader laat zien hoe het had moeten gaan.","passage":{"chapter":22,"from":15,"to":16}},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_22_waar","kind":"Waar of onwaar","q":"Volgens Jeremia 22 hangt de toekomst van het paleis ook af van recht doen.","options":["Waar","Onwaar"],"answer":0,"exp":"Doen zij recht, dan blijven er koningen; luisteren zij niet, dan wordt het een puinhoop.","passage":{"chapter":22,"from":4,"to":5}},
+{"t":"match","stage":"Begrip","id":"boek-jeremia_22_koppel","pairs":[["Sallum","sterft ver van huis"],["Jojakim","wordt niet betreurd"],["Chonia","gaat naar Babel"]],"exp":"Elke koning krijgt een eigen woord.","passage":{"chapter":22,"from":11,"to":26}},
+{"t":"info","stage":"Verdieping","title":"De zegelring komt terug","body":"Later zegt de profeet Haggaï tegen Zerubbabel, een kleinzoon van Chonia, dat God hem als een zegelring zal stellen. Mattheüs noemt Chonia, als Jechonias, in de stamboom van Jezus.","passages":[{"book":"Haggaï","chapter":2,"from":23,"to":23},{"book":"Mattheüs","chapter":1,"from":12,"to":12}]},
+{"t":"reflect","stage":"Verdieping","q":"Deze koning bouwde mooi, maar betaalde niet. Waar kun jij in werk of geld eerlijk omgaan met een ander?"}]}

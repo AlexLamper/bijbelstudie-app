@@ -1,0 +1,34 @@
+{"title":"Een akker kopen midden in de oorlog","chapter":32,"book":"Jeremia","steps":[
+{"t":"info","stage":"Context","title":"Een stad die omsingeld is","body":"Het leger van Babel ligt rond Jeruzalem. Jeremia zit vast op een binnenplaats bij het paleis, omdat koning Zedekia zijn boodschap niet wil horen.","facts":[
+{"icon":"crown","label":"Zedekia","value":"De koning van Juda, die Jeremia laat opsluiten"},
+{"icon":"warning","label":"De boodschap","value":"Babel zal de stad innemen"},
+{"icon":"hand","label":"Lossen","value":"Als familielid grond kopen, zodat die in de familie blijft"}]},
+{"t":"mc","stage":"Context","id":"boek-jeremia_32_context","kind":"Meerkeuze","q":"Waarom zit Jeremia opgesloten?","options":["Hij heeft zijn belasting niet betaald","Hij zegt dat de stad in handen van Babel komt","Hij wilde de stad uit vluchten"],"answer":1,"exp":"Zedekia neemt het Jeremia kwalijk dat hij zegt dat Babel de stad zal innemen (32:3-5).","passage":{"chapter":32,"from":3,"to":5}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Jeremia 32","scenes":[
+{"title":"Een neef op bezoek","ref":"Jeremia 32:6-8","icon":"people","place":"Anathoth","visual":"map","mapPlaces":["Jeruzalem"],"beats":[
+{"k":"text","text":"God vertelt Jeremia dat zijn neef Chanameël zal komen. Die zal vragen: koop mijn akker in Anatot. Jeremia heeft als familie het recht om die te kopen."},
+{"k":"text","text":"Zo gebeurt het ook. Chanameël komt naar de binnenplaats en stelt precies die vraag. Daardoor weet Jeremia dat dit van de HEER komt."},
+{"k":"ask","q":"Hoe weet Jeremia dat deze vraag van God komt?","options":["God had het bezoek vooraf aangekondigd","Chanameël is zelf een profeet","De koning geeft er toestemming voor"],"answer":0,"reply":"Wat God zei, gebeurt. De neef komt en vraagt wat God had genoemd."}]},
+{"title":"Koopakte in een pot","ref":"Jeremia 32:9-15","icon":"scroll","place":null,"visual":"none","beats":[
+{"k":"text","text":"Jeremia betaalt de akker. Er wordt een koopakte getekend en verzegeld, met getuigen erbij. Alles gaat volgens de regels."},
+{"k":"text","text":"Hij geeft de papieren aan zijn schrijver Baruch. Die moet ze in een pot van klei doen, zodat ze heel lang goed blijven."},
+{"k":"verse","passage":{"chapter":32,"from":15,"to":15}},
+{"k":"text","text":"De akte is een teken: het land is niet voor altijd verloren."}]},
+{"title":"Jeremia begrijpt het niet","ref":"Jeremia 32:16-25","icon":"pray","place":null,"visual":"none","beats":[
+{"k":"text","text":"Daarna bidt Jeremia. Hij zegt dat God hemel en aarde gemaakt heeft en dat voor Hem niets te moeilijk is. God haalde zijn volk uit Egypte en gaf het dit land."},
+{"k":"text","text":"Maar het volk luisterde niet. Nu staan de vijanden met wallen tegen de stad. En juist nu moest Jeremia van God een akker kopen."},
+{"k":"ask","q":"Wat maakt de opdracht voor Jeremia zo vreemd?","options":["De akker kost veel meer dan hij kan betalen","Hij heeft al meer dan genoeg eigen land","De stad en het land vallen in vijandelijke handen"],"answer":2,"reply":"Waarom grond kopen als de vijand alles inneemt? Die vraag legt Jeremia bij God neer."}]},
+{"title":"Gods antwoord","ref":"Jeremia 32:26-44","icon":"heart","place":"Jeruzalem","visual":"none","beats":[
+{"k":"verse","passage":{"chapter":32,"from":27,"to":27}},
+{"k":"text","text":"God zegt eerst dat de stad echt zal branden. Het volk heeft andere goden gediend en niet willen leren."},
+{"k":"text","text":"Maar daar stopt het niet. God zal de mensen terugbrengen uit de landen waarheen ze verdreven zijn. Ze zullen weer veilig wonen."},
+{"k":"text","text":"Hij belooft een verbond, een vaste afspraak, dat altijd blijft. En er zullen weer akkers gekocht worden in dit land."}]}]},
+{"t":"map","stage":"Verhaallijn","title":"De akker en de stad","focus":["Jeruzalem","Anathoth"],"notes":{"Jeruzalem":"De stad wordt belegerd. Jeremia zit er vast (32:2).","Anathoth":"Hier ligt de akker die Jeremia koopt, in het land van Benjamin (32:8)."},"tasks":[{"q":"Waar ligt de akker die Jeremia koopt?","place":"Anathoth","exp":"Chanameël verkoopt zijn akker bij Anatot (32:8-9)."}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-jeremia_32_volgorde","q":"Zet Jeremia 32 in de goede volgorde","items":["Chanameël vraagt Jeremia de akker te kopen","Baruch krijgt de koopakte","Jeremia bidt en stelt zijn vraag","God belooft het volk terug te brengen"],"exp":"Eerst de koop (6-12), dan de akte voor Baruch (13-15), het gebed (16-25) en Gods antwoord (26-44).","passage":{"chapter":32,"from":6,"to":44}},
+{"t":"read","stage":"Lezen","wise":"Vergelijk vers 17 met vers 27. Wat zegt Jeremia, en hoe komt dat in Gods antwoord terug?","passages":[{"chapter":32,"from":16,"to":17},{"chapter":32,"from":24,"to":27},{"chapter":32,"from":37,"to":44}]},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_32_teken","kind":"Denkvraag","q":"Wat laat Jeremia zien door de akker te kopen?","options":["Dat hij rijk wil worden van de oorlog","Dat hij gelooft dat er weer een toekomst komt","Dat Babel de stad niet zal innemen"],"answer":1,"exp":"God zegt dat er weer huizen en akkers gekocht zullen worden. De stad valt wel, maar dat is niet het einde (32:15).","passage":{"chapter":32,"from":14,"to":15}},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_32_waar","kind":"Waar of onwaar","q":"God zegt tegen Jeremia dat Jeruzalem gespaard zal blijven.","options":["Waar","Onwaar"],"answer":1,"exp":"God zegt juist dat de stad in handen van Babel komt en verbrand wordt. De hoop komt daarna.","passage":{"chapter":32,"from":28,"to":29}},
+{"t":"match","stage":"Begrip","id":"boek-jeremia_32_koppel","pairs":[["Chanameël","verkoopt zijn akker"],["Baruch","moet de akte in een pot bewaren"],["Zedekia","houdt Jeremia gevangen"]],"exp":"Chanameël is de neef (8), Baruch de schrijver (12-14) en Zedekia de koning (3).","passage":{"chapter":32,"from":8,"to":14}},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_32_verbond","kind":"Meerkeuze","q":"Wat belooft God over zijn nieuwe afspraak met het volk?","options":["Zij duurt tot de volgende koning","Zij geldt alleen voor de priesters","Zij blijft altijd en God zal hun goed doen"],"answer":2,"exp":"God noemt het een eeuwig verbond. Hij zal niet ophouden hun goed te doen (32:40).","passage":{"chapter":32,"from":38,"to":40}},
+{"t":"info","stage":"Verdieping","title":"Niets te moeilijk","body":"De vraag of iets voor de HEER te moeilijk is, klinkt al veel eerder. Abraham en Sara zijn oud als God hun een zoon belooft. Ook daar lijkt de belofte onmogelijk.","passages":[{"book":"Genesis","chapter":18,"from":14,"to":14}]},
+{"t":"reflect","stage":"Verdieping","q":"Jeremia doet wat God vraagt en legt daarna eerlijk zijn vraag neer. Welke vraag zou jij eerlijk willen stellen?"}]}

@@ -1,0 +1,30 @@
+{"title":"Babel valt, Israël mag naar huis","chapter":50,"book":"Jeremia","steps":[
+ {"t":"info","stage":"Context","title":"Nu is Babel aan de beurt","body":"Lang heeft Jeremia gezegd dat Juda zich aan Babel moet overgeven. Nu klinkt een boodschap tegen Babel zelf. Voor de ballingen, de weggevoerde mensen, is dat goed nieuws.","facts":[{"icon":"crown","label":"Babel","value":"Het machtige rijk dat Juda onderwerpt"},{"icon":"people","label":"Chaldeeën","value":"Een andere naam voor de mensen van Babel"},{"icon":"question","label":"Bel en Merodach","value":"Namen voor de afgod van Babel"}]},
+ {"t":"mc","stage":"Context","id":"boek-jeremia_50_context","kind":"Meerkeuze","q":"Tegen welk rijk is de boodschap van dit hoofdstuk gericht?","options":["Tegen Egypte","Tegen Babel","Tegen Assyrië"],"answer":1,"exp":"Dit hoofdstuk spreekt tegen Babel, het land van de Chaldeeën.","passage":{"chapter":50,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jeremia 50","scenes":[
+  {"title":"Het nieuws mag rondgaan","ref":"Jeremia 50:1-3","icon":"warning","place":"Babel","visual":"map","beats":[
+   {"k":"text","text":"Vertel het aan de volken: Babel is ingenomen. Zijn afgoden staan beschaamd."},
+   {"k":"text","text":"Uit het noorden komt een volk dat het land van Babel verwoest."}]},
+  {"title":"Huilend op weg naar Sion","ref":"Jeremia 50:4-7","icon":"road","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"In die tijd komen Israël en Juda samen terug. Zij huilen onderweg en zoeken de HEER. Ze vragen de weg naar Sion, de berg van Jeruzalem."},
+   {"k":"text","text":"Ze willen zich aan de HEER binden met een verbond dat blijft. Een verbond is een vaste afspraak. Eerst waren zij als verdwaalde schapen, misleid door hun herders."},
+   {"k":"ask","q":"Waarmee wordt het volk van God vergeleken?","options":["Met verdwaalde schapen","Met sterke leeuwen","Met een leeg vat"],"answer":0,"reply":"De leiders, de herders, hebben het volk de verkeerde kant op gebracht."}]},
+  {"title":"De hamer breekt","ref":"Jeremia 50:21-32","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Babel was als een hamer die de hele aarde sloeg. Nu is die hamer zelf stuk. Babel zit in een val die het niet zag aankomen."},
+   {"k":"text","text":"De reden: Babel heeft trots gehandeld tegen de HEER, de Heilige van Israël. Het krijgt terug wat het anderen heeft aangedaan."},
+   {"k":"ask","q":"Waarom komt dit oordeel over Babel?","options":["Het heeft te weinig soldaten","Het heeft trots gehandeld tegen de HEER","Het heeft geen hulp gevraagd aan Egypte"],"answer":1,"reply":"Macht maakt Babel niet onaantastbaar. Het moet zich verantwoorden tegenover God."}]},
+  {"title":"Een sterke Verlosser","ref":"Jeremia 50:33-34","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De veroveraars houden Israël en Juda vast en willen hen niet loslaten. Maar hun Verlosser is sterk. Een verlosser is iemand die je vrijmaakt."},
+   {"k":"verse","passage":{"chapter":50,"from":34,"to":34}},
+   {"k":"text","text":"Hij neemt het voor hen op, als iemand die je rechtszaak voert."}]},
+  {"title":"Het laatste van Babel","ref":"Jeremia 50:35-46","icon":"desert","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Oorlog en droogte treffen het land vol beelden. Waar de grote stad stond, wonen straks wilde dieren."},
+   {"k":"text","text":"Het geluid van de val doet de aarde beven. Alle volken horen ervan."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-jeremia_50_volgorde","q":"Zet de gedachtegang op volgorde.","items":["Het nieuws: Babel is ingenomen","Israël en Juda zoeken de weg naar Sion","De hamer van de aarde is stuk","De sterke Verlosser neemt het voor hen op"],"exp":"Val van Babel en terugkeer van het volk worden steeds afgewisseld.","passage":{"chapter":50,"from":2,"to":34}},
+ {"t":"read","stage":"Lezen","wise":"Twee verhalen lopen door elkaar. Let in dit stuk op het lam, de leeuwen en de weide waar Israël weer mag zijn.","passages":[{"chapter":50,"from":17,"to":20}]},
+ {"t":"mc","stage":"Begrip","id":"boek-jeremia_50_hamer","kind":"Meerkeuze","q":"Wat betekent het dat de hamer van de aarde is gebroken?","options":["De smeden hebben geen werk meer","De muren van Jeruzalem zijn gevallen","De macht die anderen sloeg, is zelf gebroken"],"answer":2,"exp":"Babel sloeg andere volken als een hamer. Nu wordt het zelf getroffen.","passage":{"chapter":50,"from":23,"to":23}},
+ {"t":"mc","stage":"Begrip","id":"boek-jeremia_50_weg","kind":"Waar of onwaar","q":"Israël en Juda komen juichend en zonder verdriet terug.","options":["Waar","Onwaar"],"answer":1,"exp":"Onwaar. Ze komen huilend en zoeken de HEER, hun God.","passage":{"chapter":50,"from":4,"to":4}},
+ {"t":"mc","stage":"Begrip","id":"boek-jeremia_50_verlosser","kind":"Wie is het?","q":"Wie is de sterke Verlosser die de zaak van het volk op zich neemt?","options":["De HEER","Jeremia","De koning van Babel"],"answer":0,"exp":"De veroveraars laten het volk niet gaan, maar de HEER is sterker.","passage":{"chapter":50,"from":34,"to":34}},
+ {"t":"match","stage":"Begrip","id":"boek-jeremia_50_koppel","pairs":[["Verdwaalde schapen","het volk van God"],["Gebroken hamer","het rijk Babel"],["Sterke Verlosser","de HEER van de legermachten"]],"exp":"Drie beelden vertellen wie wie is in dit hoofdstuk.","passage":{"chapter":50,"from":6,"to":34}},
+ {"t":"info","stage":"Verdieping","title":"Gezocht, maar niet gevonden","body":"Midden in het oordeel over Babel staat een opvallende belofte. Men zal zoeken naar de schuld van Israël en Juda, maar niets vinden, omdat de HEER vergeeft. Dat sluit aan bij het nieuwe verbond in hoofdstuk 31.","passages":[{"book":"Jeremia","chapter":50,"from":20,"to":20},{"book":"Jeremia","chapter":31,"from":34,"to":34}]},
+ {"t":"reflect","stage":"Verdieping","q":"Het volk gaat huilend op weg en zoekt opnieuw. Wat zou voor jou een eerste stap zijn om opnieuw te beginnen?"}]}

@@ -1,0 +1,30 @@
+{"title":"Vijf volken, vijf zekerheden","chapter":49,"book":"Jeremia","steps":[
+ {"t":"info","stage":"Context","title":"Een rondgang langs de buren","body":"Na Moab volgen nog meer volken. Let bij elk volk op waar het zich veilig mee voelt. Juist dat houdt geen stand.","facts":[{"icon":"people","label":"Ammon","value":"Buurvolk ten oosten van de Jordaan"},{"icon":"mountain","label":"Edom","value":"Volk dat van Ezau afstamt"},{"icon":"house","label":"Damascus","value":"Een beroemde stad in het noorden"},{"icon":"desert","label":"Kedar en Elam","value":"Volken verder naar het oosten"}]},
+ {"t":"mc","stage":"Context","id":"boek-jeremia_49_context","kind":"Meerkeuze","q":"Van wie stamt het volk van Edom af?","options":["Van Ezau","Van Mozes","Van David"],"answer":0,"exp":"Edom wordt in dit hoofdstuk ook Ezau genoemd, naar de stamvader.","passage":{"chapter":49,"from":8,"to":10}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jeremia 49","scenes":[
+  {"title":"Ammon en zijn schatten","ref":"Jeremia 49:1-6","icon":"grain","place":"Ammon","visual":"map","beats":[
+   {"k":"text","text":"Ammon woont in steden van Gad, een stam van Israël. De HEER vraagt of Israël dan geen erfgenamen heeft."},
+   {"k":"text","text":"Ammon pocht op zijn dalen en vertrouwt op zijn schatten. Het denkt dat niemand durft te komen. Toch wordt het verdreven, en later keert de HEER zijn lot."}]},
+  {"title":"Edom en zijn rotsen","ref":"Jeremia 49:7-22","icon":"mountain","place":"Edom","visual":"map","beats":[
+   {"k":"text","text":"Edom staat bekend om wijsheid, maar die helpt nu niet. Het woont hoog tussen de rotsen en voelt zich onbereikbaar."},
+   {"k":"text","text":"De HEER zegt: al maak je je nest zo hoog als een arend, Ik haal je naar beneden. Je trots heeft je bedrogen."},
+   {"k":"verse","passage":{"chapter":49,"from":16,"to":16}},
+   {"k":"ask","q":"Waarom voelt Edom zich zo veilig?","options":["Het heeft een verbond met Juda","Het woont hoog en moeilijk bereikbaar","Het ligt ver weg op een eiland"],"answer":1,"reply":"De hoogte geeft een veilig gevoel, maar beschermt niet tegen de HEER."}]},
+  {"title":"Damascus verliest de moed","ref":"Jeremia 49:23-27","icon":"warning","place":"Damascus","visual":"map","beats":[
+   {"k":"text","text":"Damascus hoort slecht nieuws. De stad wordt slap van angst en wil vluchten."},
+   {"k":"text","text":"Haar jonge mannen en soldaten vallen. Een vuur verteert de paleizen van de koning."}]},
+  {"title":"Kedar zonder poorten","ref":"Jeremia 49:28-33","icon":"desert","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Kedar en Hazor leven met tenten en kamelen. Ze wonen rustig en afgelegen, zonder deuren of grendels."},
+   {"k":"text","text":"Koning Nebukadnezar van Babel heeft een plan tegen hen. Zij worden verstrooid en hun kudden worden buit."}]},
+  {"title":"Elam en zijn boog","ref":"Jeremia 49:34-39","icon":"road","place":"Elam","visual":"map","beats":[
+   {"k":"text","text":"De boog is de grote kracht van Elam. De HEER zegt dat Hij die boog breekt en het volk naar alle kanten verstrooit."},
+   {"k":"text","text":"Hij zet zijn troon in Elam: ook daar regeert Hij. En later zal Hij het lot van Elam weer ten goede keren."},
+   {"k":"ask","q":"Wat bedoelt de HEER met zijn troon in Elam?","options":["Jeremia gaat in Elam wonen","Elam wordt koning over alle volken","Ook over Elam heeft Hij het gezag"],"answer":2,"reply":"Een troon is de zetel van een koning. De HEER regeert ook ver van Juda."}]}]},
+ {"t":"map","stage":"Gedachtegang","title":"Ver om Juda heen","focus":["Ammon","Edom","Damascus","Elam"],"notes":{"Ammon":"Vertrouwt op schatten","Edom":"Woont hoog in de rotsen","Damascus":"Wordt bang en wil vluchten","Elam":"Vertrouwt op de boog"},"tasks":[{"q":"Welk volk vertrouwt vooral op zijn boog?","place":"Elam","exp":"De boog is de grote kracht van Elam, ver in het oosten."}]},
+ {"t":"read","stage":"Lezen","wise":"Lees over Edom als over iemand die hoog op een toren staat. Zoek de woorden die hoogte en trots tekenen.","passages":[{"chapter":49,"from":14,"to":18}]},
+ {"t":"mc","stage":"Begrip","id":"boek-jeremia_49_ammon","kind":"Meerkeuze","q":"Waarop vertrouwt Ammon?","options":["Op de wijsheid van oude mannen","Op de schatten die het heeft","Op de hulp van Damascus"],"answer":1,"exp":"Ammon rekent op zijn rijkdom en denkt dat niemand het aanvalt.","passage":{"chapter":49,"from":4,"to":4}},
+ {"t":"mc","stage":"Begrip","id":"boek-jeremia_49_herstel","kind":"Waar of onwaar","q":"Voor Ammon en Elam klinkt er ook een belofte van herstel.","options":["Waar","Onwaar"],"answer":0,"exp":"Waar. Bij beide volken zegt de HEER dat Hij later hun lot zal keren.","passage":{"chapter":49,"from":39,"to":39}},
+ {"t":"mc","stage":"Begrip","id":"boek-jeremia_49_denk","kind":"Denkvraag","q":"Wat hebben de schatten van Ammon en de rotsen van Edom gemeen?","options":["Het zijn geschenken die zij aan Juda geven","Het zijn dingen die zij van Babel kopen","Het zijn zekerheden die hen niet kunnen redden"],"answer":2,"exp":"Elk volk heeft iets waarop het rekent, en dat blijkt niet genoeg.","passage":{"chapter":49,"from":4,"to":16}},
+ {"t":"match","stage":"Begrip","id":"boek-jeremia_49_koppel","pairs":[["Damascus","wordt slap van angst"],["Kedar","leeft in tenten zonder grendels"],["Elam","ziet zijn boog gebroken"]],"exp":"Elk volk wordt op zijn eigen manier geraakt.","passage":{"chapter":49,"from":23,"to":35}},
+ {"t":"info","stage":"Verdieping","title":"Obadja zegt bijna hetzelfde","body":"Het kleine bijbelboek Obadja gaat helemaal over Edom. Daar staan woorden die erg lijken op die van Jeremia, ook het beeld van het hoge nest.","passages":[{"book":"Obadja","chapter":1,"from":1,"to":4}]},
+ {"t":"reflect","stage":"Verdieping","q":"Elk volk had iets waar het trots op was. Wat geeft jou het gevoel dat je niet geraakt kunt worden?"}]}

@@ -1,0 +1,318 @@
+{
+ "title": "De gordel die niet meer deugt",
+ "chapter": 13,
+ "book": "Jeremia",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een les die je kunt zien",
+   "body": "Soms moet een profeet iets doen, niet alleen zeggen. Het voorwerp en de handeling maken de boodschap zichtbaar. Hier gaat het om een gordel.",
+   "facts": [
+    {
+     "icon": "hand",
+     "label": "Zinnebeeldige daad",
+     "value": "Een handeling die een boodschap uitbeeldt"
+    },
+    {
+     "icon": "heart",
+     "label": "Linnen gordel",
+     "value": "Een doek die strak om het middel zat"
+    },
+    {
+     "icon": "warning",
+     "label": "Hoogmoed",
+     "value": "Te groot van jezelf denken"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jeremia_13_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom doet een profeet soms iets opvallends?",
+   "options": [
+    "Om met zijn handen geld te verdienen",
+    "Om de boodschap zichtbaar te maken",
+    "Om de priesters te vervangen"
+   ],
+   "answer": 1,
+   "exp": "De daad is een boodschap die je kunt zien. In vers 9 tot en met 11 legt God die uit.",
+   "passage": {
+    "chapter": 13,
+    "from": 9,
+    "to": 11
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jeremia 13",
+   "scenes": [
+    {
+     "title": "De gordel",
+     "ref": "Jeremia 13:1-7",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jeremia moet een linnen gordel kopen en omdoen. Hij mag hem niet nat maken."
+      },
+      {
+       "k": "text",
+       "text": "Daarna moet hij ermee naar de Frath, zoals de Statenvertaling de Eufraat noemt, en hem verstoppen in een spleet in de rots."
+      },
+      {
+       "k": "text",
+       "text": "Veel later haalt hij hem op. De gordel is vergaan en deugt nergens meer voor."
+      }
+     ]
+    },
+    {
+     "title": "Wat het betekent",
+     "ref": "Jeremia 13:8-11",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God legt het uit. Zo zal Hij de hoogmoed van Juda en Jeruzalem breken. Het volk wil niet luisteren en dient andere goden."
+      },
+      {
+       "k": "text",
+       "text": "Een gordel zit dicht om iemand heen. Zo dicht wilde God zijn volk bij zich hebben, tot zijn eer. Maar ze luisterden niet."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom kiest God juist een gordel als beeld?",
+       "options": [
+        "Een gordel zit heel dicht bij wie hem draagt",
+        "Een gordel is het duurste kledingstuk",
+        "Een gordel dragen alleen koningen"
+       ],
+       "answer": 0,
+       "reply": "God wilde zijn volk dicht bij zich (vers 11)."
+      }
+     ]
+    },
+    {
+     "title": "Kruiken vol wijn",
+     "ref": "Jeremia 13:12-14",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jeremia zegt: alle kruiken worden met wijn gevuld. De mensen vinden dat vanzelfsprekend."
+      },
+      {
+       "k": "text",
+       "text": "Dan volgt de bedoeling: koningen, priesters, profeten en inwoners raken als dronken en botsen op elkaar. Het oordeel is zwaar."
+      }
+     ]
+    },
+    {
+     "title": "Luister voor het donker",
+     "ref": "Jeremia 13:15-19",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jeremia roept: wees niet hoogmoedig en geef God eer, voordat het donker wordt en je struikelt in de schemering."
+      },
+      {
+       "k": "text",
+       "text": "Als ze niet luisteren, zal hij in het verborgen huilen, omdat de kudde van de HEER wordt weggevoerd."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe kan het volk het donker nog voorkomen volgens Jeremia?",
+       "options": [
+        "Door God eer te geven en niet hoogmoedig te zijn",
+        "Door naar het noorden te trekken",
+        "Door meer kruiken wijn te vullen"
+       ],
+       "answer": 0,
+       "reply": "Hij roept hen om te luisteren zolang het nog kan."
+      },
+      {
+       "k": "text",
+       "text": "Ook de koning en de koningin moeten zich vernederen. Hun kroon valt."
+      }
+     ]
+    },
+    {
+     "title": "Kun je nog veranderen?",
+     "ref": "Jeremia 13:20-27",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Uit het noorden komt de vijand. Jeruzalem zal vragen waarom dit gebeurt. Het antwoord: om de vele zonden en de ontrouw. De stad wordt te schande gezet."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 13,
+        "from": 23,
+        "to": 23
+       }
+      },
+      {
+       "k": "text",
+       "text": "Zo diep zit het kwaad doen erin. Toch eindigt het hoofdstuk met een vraag: hoelang nog voor je rein wordt?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-jeremia_13_volgorde",
+   "q": "Wat doet Jeremia met de gordel?",
+   "items": [
+    "Hij koopt de gordel en doet hem om",
+    "Hij verstopt hem in een rotsspleet",
+    "Hij haalt hem later weer op",
+    "Hij ziet dat hij vergaan is"
+   ],
+   "exp": "Zo verloopt het verhaal in vers 1 tot en met 7.",
+   "passage": {
+    "chapter": 13,
+    "from": 1,
+    "to": 7
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek in vers 11 waarvoor God zijn volk dicht bij zich wilde. Let in vers 16 op het beeld van licht en donker.",
+   "passages": [
+    {
+     "chapter": 13,
+     "from": 1,
+     "to": 11
+    },
+    {
+     "chapter": 13,
+     "from": 15,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_13_daad",
+   "kind": "Meerkeuze",
+   "q": "Wat laat de vergane gordel zien?",
+   "options": [
+    "Dat linnen niet uit Juda komt",
+    "Dat het volk door zijn hoogmoed en ontrouw bederft",
+    "Dat Jeremia slecht op zijn spullen past"
+   ],
+   "answer": 1,
+   "exp": "God past het beeld toe op de trots van Juda en Jeruzalem (vers 9-10).",
+   "passage": {
+    "chapter": 13,
+    "from": 9,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_13_tranen",
+   "kind": "Waar of onwaar",
+   "q": "Jeremia is blij als het volk niet luistert.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij zegt dat hij dan in het verborgen zal huilen (vers 17).",
+   "passage": {
+    "chapter": 13,
+    "from": 17,
+    "to": 17
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_13_luipaard",
+   "kind": "Denkvraag",
+   "q": "Wat zegt het beeld van de luipaard en zijn vlekken?",
+   "options": [
+    "Het kwaad is een gewoonte die ze zelf niet afschudden",
+    "Wilde dieren zijn gevaarlijk in de bergen",
+    "Mensen moeten hun uiterlijk niet veranderen"
+   ],
+   "answer": 0,
+   "exp": "Ze zijn gewend kwaad te doen (vers 23).",
+   "passage": {
+    "chapter": 13,
+    "from": 23,
+    "to": 23
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jeremia_13_koppel",
+   "pairs": [
+    [
+     "De gordel",
+     "zit dicht om het middel"
+    ],
+    [
+     "De kruiken",
+     "worden met wijn gevuld"
+    ],
+    [
+     "De kroon",
+     "valt van het hoofd"
+    ]
+   ],
+   "exp": "Zie vers 11, 12 en 18.",
+   "passage": {
+    "chapter": 13,
+    "from": 11,
+    "to": 18
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Ver weg of dichtbij?",
+   "body": "De Eufraat ligt ver van Jeruzalem. Sommige uitleggers denken dat Jeremia die lange reis echt maakte. Anderen denken aan een plek dichter bij huis met een bijna gelijke naam, of aan een visioen. De boodschap is in elk geval dezelfde.",
+   "facts": [
+    {
+     "icon": "road",
+     "label": "De afstand",
+     "value": "Honderden kilometers, als het om de grote rivier gaat"
+    },
+    {
+     "icon": "warning",
+     "label": "De richting",
+     "value": "In het gebied van de Eufraat lag ook Babel"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Welke gewoonte zou jij graag afleren, en bij wie zoek je daarvoor hulp?"
+  }
+ ]
+}

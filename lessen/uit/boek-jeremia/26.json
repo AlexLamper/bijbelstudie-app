@@ -1,0 +1,291 @@
+{
+ "title": "Jeremia staat terecht",
+ "chapter": 26,
+ "book": "Jeremia",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een gevaarlijke preek",
+   "body": "Het is het begin van de regering van koning Jojakim. Mensen uit heel Juda komen naar de tempel. Daar moet Jeremia spreken. Hij mag geen woord weglaten.",
+   "facts": [
+    {
+     "icon": "house",
+     "label": "Tempel",
+     "value": "Het huis van God in Jeruzalem"
+    },
+    {
+     "icon": "road",
+     "label": "Silo",
+     "value": "Een vroegere plaats van Gods heiligdom, die verwoest is"
+    },
+    {
+     "icon": "people",
+     "label": "Oudsten",
+     "value": "Oudere, ervaren mannen met gezag"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jeremia_26_context",
+   "kind": "Meerkeuze",
+   "q": "Waar moet Jeremia spreken?",
+   "options": [
+    "In het voorhof van de tempel",
+    "In het paleis van de koning van Babel",
+    "Op een akker buiten het land"
+   ],
+   "answer": 0,
+   "exp": "Jeremia staat in het voorhof, waar de mensen komen om te aanbidden (26:2).",
+   "passage": {
+    "chapter": 26,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jeremia 26",
+   "scenes": [
+    {
+     "title": "Misschien horen ze",
+     "ref": "Jeremia 26:1-6",
+     "icon": "house",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God stuurt Jeremia naar de tempel. Hij hoopt dat de mensen luisteren en hun verkeerde weg verlaten. Dan zal Hij het onheil niet laten komen."
+      },
+      {
+       "k": "text",
+       "text": "Luisteren ze niet, dan wordt de tempel als Silo. Dat betekent: ook dit heilige huis kan verwoest worden."
+      },
+      {
+       "k": "ask",
+       "q": "Wat wil God met deze boodschap bereiken?",
+       "options": [
+        "Dat de mensen omkeren, zodat het onheil niet komt",
+        "Dat de mensen nooit meer in de tempel komen",
+        "Dat Jeremia zelf beroemd wordt"
+       ],
+       "answer": 0,
+       "reply": "De waarschuwing houdt de deur nog open."
+      }
+     ]
+    },
+    {
+     "title": "Hij moet sterven",
+     "ref": "Jeremia 26:7-11",
+     "icon": "warning",
+     "place": "Nieuwe Poort",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Priesters, profeten en het volk horen het. Als Jeremia klaar is, grijpen ze hem. Ze roepen dat hij moet sterven."
+      },
+      {
+       "k": "text",
+       "text": "De leiders van Juda komen uit het paleis en gaan bij de poort van de tempel zitten om recht te spreken. De priesters en profeten eisen de doodstraf."
+      }
+     ]
+    },
+    {
+     "title": "Jeremia antwoordt",
+     "ref": "Jeremia 26:12-16",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jeremia neemt niets terug. Hij zegt dat de HEER hem gestuurd heeft. Hij herhaalt zijn oproep: verbeter je leven en luister naar God."
+      },
+      {
+       "k": "text",
+       "text": "Over zichzelf zegt hij: doe met mij wat jullie goed vinden. Maar weet dat jullie een onschuldige doden als jullie mij doden."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe reageert Jeremia op de aanklacht?",
+       "options": [
+        "Hij zegt dat hij zich vergist heeft",
+        "Hij blijft bij zijn boodschap en laat zijn lot aan hen over",
+        "Hij vlucht snel de stad uit"
+       ],
+       "answer": 1,
+       "reply": "Daarna zeggen de leiders en het volk dat hij de doodstraf niet verdient."
+      }
+     ]
+    },
+    {
+     "title": "Twee voorbeelden",
+     "ref": "Jeremia 26:17-24",
+     "icon": "scroll",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Enkele oudsten herinneren aan de profeet Micha. Die zei ook dat Jeruzalem verwoest zou worden. Koning Hizkia doodde hem niet, maar zocht God."
+      },
+      {
+       "k": "text",
+       "text": "Er is ook een ander verhaal. De profeet Uria sprak net als Jeremia. Koning Jojakim wilde hem doden. Uria vluchtte naar Egypte, werd teruggehaald en gedood."
+      },
+      {
+       "k": "text",
+       "text": "Jeremia wordt wel beschermd. Een man met invloed, Ahikam, helpt hem, zodat hij niet aan het volk wordt overgegeven."
+      },
+      {
+       "k": "ask",
+       "q": "Wat deed koning Hizkia toen Micha het onheil aankondigde?",
+       "options": [
+        "Hij liet Micha doden",
+        "Hij stuurde Micha naar Egypte",
+        "Hij had ontzag voor God en bad tot Hem"
+       ],
+       "answer": 2,
+       "reply": "De oudsten zeggen: laten wij dus niet een groot kwaad doen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-jeremia_26_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Jeremia spreekt bij de tempel",
+    "Men grijpt hem en eist zijn dood",
+    "Jeremia verdedigt zich",
+    "Oudsten herinneren aan Micha"
+   ],
+   "exp": "Eerst de preek (1-6), dan de arrestatie (7-11), het antwoord (12-15) en de oudsten (17-19).",
+   "passage": {
+    "chapter": 26,
+    "from": 1,
+    "to": 19
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees het als een rechtszaak. Wie klaagt aan, wie verdedigt, en wie verandert van mening?",
+   "passages": [
+    {
+     "chapter": 26,
+     "from": 8,
+     "to": 19
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_26_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom noemen de oudsten het voorbeeld van Micha?",
+   "options": [
+    "Om te laten zien dat een strenge profeet niet gedood hoeft te worden",
+    "Om te bewijzen dat Jeremia nooit iets nieuws zegt",
+    "Om Jeremia naar een andere stad te sturen"
+   ],
+   "answer": 0,
+   "exp": "Hizkia spaarde Micha en zocht God. Zo pleiten de oudsten ervoor ook nu te luisteren (26:19).",
+   "passage": {
+    "chapter": 26,
+    "from": 18,
+    "to": 19
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_26_wie",
+   "kind": "Wie is het?",
+   "q": "Wie vluchtte naar Egypte, maar werd teruggehaald en gedood?",
+   "options": [
+    "Ahikam",
+    "Micha",
+    "Uria"
+   ],
+   "answer": 2,
+   "exp": "Uria profeteerde net als Jeremia. Koning Jojakim liet hem uit Egypte halen (26:21-23).",
+   "passage": {
+    "chapter": 26,
+    "from": 20,
+    "to": 23
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_26_waar",
+   "kind": "Waar of onwaar",
+   "q": "Jeremia trekt zijn woorden in als men hem wil doden.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij blijft erbij dat de HEER hem gestuurd heeft (26:12-15).",
+   "passage": {
+    "chapter": 26,
+    "from": 12,
+    "to": 15
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jeremia_26_koppel",
+   "pairs": [
+    [
+     "Micha",
+     "sprak in de tijd van koning Hizkia"
+    ],
+    [
+     "Uria",
+     "werd door Jojakim gedood"
+    ],
+    [
+     "Ahikam",
+     "beschermde Jeremia"
+    ]
+   ],
+   "exp": "Drie namen die laten zien hoe gevaarlijk Jeremia's taak was (26:18, 26:23, 26:24).",
+   "passage": {
+    "chapter": 26,
+    "from": 18,
+    "to": 24
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een oud woord weer gehoord",
+   "body": "Wat de oudsten aanhalen, staat in het boek Micha. Woorden van een profeet werden dus bewaard en konden later een leven redden.",
+   "passages": [
+    {
+     "book": "Micha",
+     "chapter": 3,
+     "from": 12,
+     "to": 12
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wanneer heb jij voor iemand opgekomen die iets zei wat niemand wilde horen, of had je dat willen doen?"
+  }
+ ]
+}

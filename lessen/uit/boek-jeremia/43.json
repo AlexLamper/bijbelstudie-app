@@ -1,0 +1,28 @@
+{"title":"Toch naar Egypte","chapter":43,"book":"Jeremia","steps":[
+ {"t":"info","stage":"Context","title":"Het antwoord was duidelijk","body":"Het volk vroeg Jeremia om Gods wil en beloofde te luisteren. Het antwoord was: blijf in het land en ga niet naar Egypte. Nu moet blijken wat zij doen.","facts":[{"icon":"pen","label":"Baruch","value":"De schrijver en helper van Jeremia"},{"icon":"crown","label":"De farao","value":"De koning van Egypte"},{"icon":"house","label":"Tachpanhes","value":"Een stad in Egypte met een huis van de farao"}]},
+ {"t":"mc","stage":"Context","id":"boek-jeremia_43_context","kind":"Meerkeuze","q":"Wat was Gods antwoord aan het volk?","options":["Trek snel naar Egypte","Ga zelf naar Babel","Blijf in het land"],"answer":2,"exp":"God zei dat zij moesten blijven en niet naar Egypte mochten gaan.","passage":{"chapter":42,"from":10,"to":19}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Jeremia 43","scenes":[
+  {"title":"U liegt","ref":"Jeremia 43:1-3","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Jeremia is uitgesproken. Dan zeggen Azaria, Johanan en andere trotse mannen dat hij liegt. God zou hem niet gestuurd hebben."},
+   {"k":"text","text":"Zij geven Baruch de schuld. Hij zou Jeremia tegen hen opzetten, zodat zij in handen van Babel vallen."},
+   {"k":"ask","q":"Wie krijgt volgens de mannen de schuld?","options":["Baruch","Gedalia","De farao"],"answer":0,"reply":"Zij doen alsof Jeremia's boodschap een plan van Baruch is."}]},
+  {"title":"Iedereen mee","ref":"Jeremia 43:4-7","icon":"road","place":"Tahpanhes","visual":"map","beats":[
+   {"k":"text","text":"Johanan en de legerleiders luisteren niet. Zij nemen de hele groep mee: mannen, vrouwen, kinderen en de dochters van de koning."},
+   {"k":"text","text":"Ook Jeremia en Baruch gaan mee. Zo komen zij in Egypte, in de stad Tachpanhes."},
+   {"k":"ask","q":"Wat gebeurt er met Jeremia?","options":["Hij blijft alleen achter in Juda","Hij moet mee naar Egypte","Hij wordt teruggestuurd naar Babel"],"answer":1,"reply":"De man die zei niet te gaan, komt zelf ook in Egypte terecht."}]},
+  {"title":"Stenen bij de ingang","ref":"Jeremia 43:8-10","icon":"mountain","place":"Tahpanhes","visual":"none","beats":[
+   {"k":"text","text":"Ook in Egypte spreekt God. Jeremia moet grote stenen nemen en ze in de grond verstoppen bij de ingang van het huis van de farao."},
+   {"k":"text","text":"Mannen uit Juda moeten het zien. De boodschap: de koning van Babel zal komen en zijn troon op deze stenen zetten."},
+   {"k":"text","text":"God noemt Nebukadnezar zijn knecht. Dat betekent: God gebruikt deze vreemde koning voor zijn plan."},
+   {"k":"ask","q":"Wat beelden de stenen uit?","options":["De fundering van een nieuwe tempel","Het graf van de farao","De plek voor de troon van Babel"],"answer":2,"reply":"Waar zij veilig dachten te zijn, zal Babel ook de baas worden."}]},
+  {"title":"Egypte valt","ref":"Jeremia 43:11-13","icon":"crown","place":"Egypte","visual":"none","beats":[
+   {"k":"text","text":"Nebukadnezar zal Egypte aanvallen. Er komt dood en gevangenschap."},
+   {"k":"text","text":"De tempels van de Egyptische goden gaan in vlammen op en de beelden in Beth-Semes worden gebroken. De goden van Egypte kunnen niemand beschermen."}]}]},
+ {"t":"map","stage":"Verhaallijn","title":"Waar het gevaar heen volgt","focus":["Jeruzalem","Tahpanhes","Heliopolis"],"notes":{"Jeruzalem":"De verwoeste stad die zij achterlaten","Tahpanhes":"Hier verstopt Jeremia de stenen","Heliopolis":"In de tekst Beth-Semes, met beelden"},"tasks":[{"q":"In welke stad verstopt Jeremia de stenen?","place":"Tahpanhes","exp":"Bij de ingang van het huis van de farao."}]},
+ {"t":"read","stage":"Lezen","wise":"Jeremia doet iets wat iedereen kan zien. Vraag je bij elke handeling af wat de kijkers eruit moeten begrijpen.","passages":[{"chapter":43,"from":8,"to":13}]},
+ {"t":"mc","stage":"Begrip","id":"boek-jeremia_43_verwijt","kind":"Meerkeuze","q":"Hoe reageren de leiders op Jeremia's boodschap?","options":["Zij zeggen dat God hem niet gestuurd heeft","Zij vragen om nog tien dagen bedenktijd","Zij blijven toch in Juda wonen"],"answer":0,"exp":"Nu het antwoord niet bevalt, noemen zij het een leugen.","passage":{"chapter":43,"from":2,"to":2}},
+ {"t":"mc","stage":"Begrip","id":"boek-jeremia_43_knecht","kind":"Denkvraag","q":"Wat betekent het dat God Nebukadnezar zijn knecht noemt?","options":["De koning is een profeet geworden","God kan ook hem gebruiken voor zijn plan","De koning werkt als slaaf in Juda"],"answer":1,"exp":"Ook een machtige vreemde vorst staat niet buiten Gods bestuur.","passage":{"chapter":43,"from":10,"to":10}},
+ {"t":"match","stage":"Begrip","id":"boek-jeremia_43_koppel","pairs":[["Johanan","neemt het volk mee"],["Baruch","krijgt de schuld"],["Nebukadnezar","zal zijn troon op de stenen zetten"]],"exp":"Drie namen uit dit hoofdstuk.","passage":{"chapter":43,"from":3,"to":10}},
+ {"t":"mc","stage":"Begrip","id":"boek-jeremia_43_waar","kind":"Waar of onwaar","q":"In Egypte zijn de vluchtelingen voorgoed veilig voor Babel.","options":["Waar","Onwaar"],"answer":1,"exp":"Onwaar. De koning van Babel zal ook Egypte aanvallen.","passage":{"chapter":43,"from":11,"to":11}},
+ {"t":"info","stage":"Verdieping","title":"Een preek zonder veel woorden","body":"Profeten laten hun boodschap soms zien met een daad. Jeremia droeg eerder een juk, een houten balk voor trekdieren, als beeld van de macht van Babel.","passages":[{"book":"Jeremia","chapter":27,"from":2,"to":2}]},
+ {"t":"reflect","stage":"Verdieping","q":"Jeremia gaat tegen zijn advies in toch mee en blijft spreken. Wat vind je van die trouw aan mensen die niet luisteren?"}]}

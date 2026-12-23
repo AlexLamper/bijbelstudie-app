@@ -1,0 +1,29 @@
+{"title":"Jeremia kiest om te blijven","chapter":40,"book":"Jeremia","steps":[
+ {"t":"info","stage":"Context","title":"Na de val","body":"Jeruzalem is verwoest. Veel mensen uit Juda moeten als gevangenen naar Babel. Wie mag blijven, moet opnieuw beginnen onder het gezag van Babel.","facts":[{"icon":"people","label":"Nebuzaradan","value":"Een hoge legerleider van Babel"},{"icon":"house","label":"Gedalia","value":"Bestuurt namens Babel de achterblijvers"},{"icon":"road","label":"Mizpa","value":"De plaats waar Gedalia woont"}]},
+ {"t":"mc","stage":"Context","id":"boek-jeremia_40_context","kind":"Meerkeuze","q":"Namens wie bestuurt Gedalia het land?","options":["Namens de farao","Namens de koning van Babel","Namens koning Zedekia"],"answer":1,"exp":"De koning van Babel heeft Gedalia aangesteld.","passage":{"chapter":40,"from":5,"to":5}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Jeremia 40","scenes":[
+  {"title":"Losgemaakt in Rama","ref":"Jeremia 40:1-3","icon":"hand","place":"Rama","visual":"map","beats":[
+   {"k":"text","text":"Jeremia staat geboeid tussen de gevangenen in Rama. Nebuzaradan laat hem uit de rij halen."},
+   {"k":"text","text":"Deze man uit Babel zegt iets verrassends: de God van Juda had dit onheil aangekondigd, omdat het volk niet naar Hem luisterde."},
+   {"k":"ask","q":"Wie legt hier uit waarom de ramp is gekomen?","options":["Een koning van Juda","Een priester uit de tempel","Een legerleider uit Babel"],"answer":2,"reply":"Juist een man van de vijand zegt wat Jeremia steeds heeft verteld."}]},
+  {"title":"Vrij om te kiezen","ref":"Jeremia 40:4-6","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Jeremia mag zelf kiezen. Gaat hij mee naar Babel, dan zorgt Nebuzaradan voor hem. Hij mag ook ergens anders heen."},
+   {"k":"text","text":"Hij krijgt eten voor onderweg en een geschenk. Jeremia gaat naar Gedalia in Mizpa en woont bij het volk dat in het land is gebleven."},
+   {"k":"ask","q":"Wat kiest Jeremia?","options":["Hij blijft bij de achterblijvers","Hij reist mee naar Babel","Hij vertrekt naar Egypte"],"answer":0,"reply":"Hij had een verzorgd leven in Babel kunnen krijgen, maar gaat naar zijn eigen mensen."}]},
+  {"title":"Een nieuw begin","ref":"Jeremia 40:7-12","icon":"grain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Legerleiders die nog in het veld zijn, komen met hun mannen naar Gedalia. Een van hen is Ismaël, een ander Johanan."},
+   {"k":"text","text":"Gedalia belooft hun dat het goed zal gaan als zij in het land blijven en de koning van Babel dienen."},
+   {"k":"verse","passage":{"chapter":40,"from":10,"to":10}},
+   {"k":"text","text":"Ook mensen die naar Moab, Ammon en Edom waren gevlucht, komen terug. Er wordt veel wijn en fruit geoogst."}]},
+  {"title":"Een waarschuwing","ref":"Jeremia 40:13-16","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Johanan komt met slecht nieuws. De koning van Ammon heeft Ismaël gestuurd om Gedalia te doden."},
+   {"k":"text","text":"Gedalia gelooft het niet. Johanan biedt in het geheim aan om Ismaël uit te schakelen. Gedalia verbiedt dat en zegt dat het niet waar is."},
+   {"k":"ask","q":"Hoe reageert Gedalia op de waarschuwing?","options":["Hij vlucht snel uit Mizpa","Hij gelooft er niets van","Hij laat Ismaël gevangennemen"],"answer":1,"reply":"Gedalia vertrouwt Ismaël en wil niet dat iemand hem kwaad doet."}]}]},
+ {"t":"map","stage":"Verhaallijn","title":"Terug naar huis","focus":["Rama","Moab","Ammon","Edom"],"notes":{"Rama":"Hier wordt Jeremia losgemaakt","Moab":"Vanuit hier komen gevluchte mensen terug","Ammon":"Ook het land van de koning die Ismaël stuurt","Edom":"Ten zuiden van Juda, ook hier zaten vluchtelingen"},"tasks":[{"q":"Waar staat Jeremia tussen de gevangenen?","place":"Rama","exp":"In Rama laat Nebuzaradan hem vrij."},{"q":"Uit welk land komt het gevaar voor Gedalia?","place":"Ammon","exp":"De koning van Ammon zit achter het plan."}]},
+ {"t":"read","stage":"Lezen","wise":"Luister naar twee stemmen: wat stelt Gedalia aan het volk voor, en wat zegt Johanan later tegen hem?","passages":[{"chapter":40,"from":7,"to":16}]},
+ {"t":"mc","stage":"Begrip","id":"boek-jeremia_40_raad","kind":"Meerkeuze","q":"Wat raadt Gedalia de mensen aan?","options":["Vecht door tot Babel weg is","Vlucht naar een ander land","Blijf in het land en dien Babel"],"answer":2,"exp":"Zo zal het hun goed gaan, zegt Gedalia.","passage":{"chapter":40,"from":9,"to":9}},
+ {"t":"mc","stage":"Begrip","id":"boek-jeremia_40_keuze","kind":"Waar of onwaar","q":"Jeremia wordt gedwongen mee te gaan naar Babel.","options":["Waar","Onwaar"],"answer":1,"exp":"Onwaar. Hij mag zelf kiezen waar hij heen gaat.","passage":{"chapter":40,"from":4,"to":4}},
+ {"t":"match","stage":"Begrip","id":"boek-jeremia_40_koppel","pairs":[["Nebuzaradan","maakt Jeremia los"],["Johanan","waarschuwt Gedalia"],["Ismaël","gestuurd door de koning van Ammon"]],"exp":"Drie mannen die in dit hoofdstuk een rol spelen.","passage":{"chapter":40,"from":2,"to":15}},
+ {"t":"mc","stage":"Begrip","id":"boek-jeremia_40_denk","kind":"Denkvraag","q":"Wat vreest Johanan als Gedalia sterft?","options":["Dat wie overgebleven is, verstrooid raakt","Dat de oogst van dat jaar mislukt","Dat Jeremia weer in een put belandt"],"answer":0,"exp":"Gedalia houdt de kleine groep bij elkaar. Zonder hem kan alles uiteenvallen.","passage":{"chapter":40,"from":15,"to":15}},
+ {"t":"info","stage":"Verdieping","title":"Rama, plaats van tranen","body":"In Rama staan de gevangenen klaar voor vertrek. Eerder in het boek klinkt juist daar het huilen van Rachel om haar kinderen, met daarbij een belofte dat er hoop is.","passages":[{"book":"Jeremia","chapter":31,"from":15,"to":17}]},
+ {"t":"reflect","stage":"Verdieping","q":"Jeremia kiest niet de gemakkelijkste weg. Welke keuze was voor jou moeilijk, maar voelde toch als de goede?"}]}

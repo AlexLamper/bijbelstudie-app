@@ -1,0 +1,34 @@
+{"title":"Weer vreugde in de lege straten","chapter":33,"book":"Jeremia","steps":[
+{"t":"info","stage":"Context","title":"Nog steeds opgesloten","body":"Jeremia zit nog vast op de binnenplaats. Huizen in de stad zijn al afgebroken door de oorlog. Juist dan spreekt God opnieuw, en nu vooral over herstel.","facts":[
+{"icon":"house","label":"De stad","value":"Huizen en paleizen zijn kapot"},
+{"icon":"crown","label":"David","value":"De grote koning van vroeger, aan wie God een koningshuis beloofde"},
+{"icon":"people","label":"Levieten","value":"De stam die dienst doet bij de tempel"}]},
+{"t":"mc","stage":"Context","id":"boek-jeremia_33_context","kind":"Meerkeuze","q":"In welke tijd klinken deze woorden?","options":["Als Jeremia vastzit en de stad zwaar beschadigd is","Als de tempel net feestelijk gebouwd is","Als het volk rustig in zijn land woont"],"answer":0,"exp":"Jeremia is nog opgesloten, en huizen zijn afgebroken in de strijd (33:1, 4).","passage":{"chapter":33,"from":1,"to":5}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jeremia 33","scenes":[
+{"title":"Roep tot Mij","ref":"Jeremia 33:1-5","icon":"pray","place":null,"visual":"none","beats":[
+{"k":"text","text":"God nodigt Jeremia uit om tot Hem te roepen. Hij wil hem grote dingen laten zien die Jeremia nog niet kent."},
+{"k":"verse","passage":{"chapter":33,"from":3,"to":3}},
+{"k":"text","text":"Eerst is God eerlijk. De huizen van de stad zullen vol doden komen te liggen. Hij is boos om het kwaad en heeft zich van de stad afgewend."}]},
+{"title":"Genezen en schoon","ref":"Jeremia 33:6-9","icon":"heal","place":null,"visual":"none","beats":[
+{"k":"text","text":"Dan verandert de toon. God zal de stad genezen, zoals een wond weer dichtgaat. Juda en Israël komen terug en worden weer opgebouwd."},
+{"k":"text","text":"Hij zal hen schoonmaken van hun schuld en alles vergeven wat ze tegen Hem deden."},
+{"k":"ask","q":"Wat doet God met wat het volk verkeerd deed?","options":["Hij vergeet de stad voorgoed","Hij vergeeft het en maakt hen schoon","Hij laat hun kinderen ervoor betalen"],"answer":1,"reply":"Herstel is meer dan nieuwe muren. God neemt ook de schuld weg."}]},
+{"title":"Stemmen op straat","ref":"Jeremia 33:10-13","icon":"people","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"De mensen zeggen: het is hier leeg, zonder mens en dier. God belooft dat er weer blijde stemmen klinken, ook van een bruid en bruidegom."},
+{"k":"text","text":"Mensen zullen de HEER weer danken in zijn huis. En herders laten hun kudden weer rusten in het land en tellen hun schapen."},
+{"k":"ask","q":"Waarom noemt God bruiloften en herders, denk je?","options":["Om te laten zien dat het gewone leven terugkomt","Om te zeggen dat iedereen herder moet worden","Om de mensen te waarschuwen voor feesten"],"answer":0,"reply":"Trouwen, zingen en vee hoeden horen bij vrede. Dat komt allemaal terug."}]},
+{"title":"Een nieuwe tak","ref":"Jeremia 33:14-18","icon":"crown","place":null,"visual":"none","beats":[
+{"k":"text","text":"God zal zijn goede woord waarmaken. Uit het huis van David komt een Spruit, een nieuwe tak. Hij zal recht doen op aarde."},
+{"k":"verse","passage":{"chapter":33,"from":15,"to":16}},
+{"k":"text","text":"God zegt ook dat er voor David een opvolger blijft, en dat er priesters blijven die bij Hem dienen."}]},
+{"title":"Zo vast als dag en nacht","ref":"Jeremia 33:19-26","icon":"star","place":null,"visual":"none","beats":[
+{"k":"text","text":"Sommigen zeggen: God heeft zijn volk weggedaan. God antwoordt met een beeld. Niemand kan ervoor zorgen dat dag en nacht niet meer komen."},
+{"k":"text","text":"Zo vast is ook zijn belofte aan David en de Levieten. Hij zal zich over zijn volk ontfermen, dat betekent: medelijden hebben en helpen."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-jeremia_33_volgorde","q":"Zet de stappen van Jeremia 33 in volgorde","items":["God nodigt Jeremia uit om te roepen","God belooft genezing en vergeving","Er klinkt weer vreugde in het land","God belooft een Spruit uit David"],"exp":"Eerst de uitnodiging (1-3), dan genezing (6-8), de vreugde (10-13) en de Spruit (14-16).","passage":{"chapter":33,"from":1,"to":16}},
+{"t":"read","stage":"Lezen","wise":"Zet een streepje in gedachten bij alles wat God zelf belooft te doen.","passages":[{"chapter":33,"from":6,"to":11},{"chapter":33,"from":14,"to":16}]},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_33_dagnacht","kind":"Denkvraag","q":"Waarom vergelijkt God zijn belofte met dag en nacht?","options":["Omdat de belofte elke nacht even stopt","Omdat alleen wie de sterren kent haar begrijpt","Omdat niemand die vaste orde kan breken"],"answer":2,"exp":"Zoals dag en nacht blijven komen, zo blijft Gods belofte staan (33:20-21).","passage":{"chapter":33,"from":20,"to":21}},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_33_wie","kind":"Wie is het?","q":"Uit wiens huis komt de Spruit die recht zal doen?","options":["Uit het huis van Mozes","Uit het huis van David","Uit het huis van Zedekia"],"answer":1,"exp":"God belooft David een Spruit, een nieuwe tak (33:15).","passage":{"chapter":33,"from":15,"to":15}},
+{"t":"match","stage":"Begrip","id":"boek-jeremia_33_koppel","pairs":[["Herders","laten weer hun kudden rusten"],["De Spruit","doet recht op aarde"],["Dag en nacht","beeld van een vaste belofte"]],"exp":"Zie vers 12 voor de herders, vers 15 voor de Spruit en vers 20 voor dag en nacht.","passage":{"chapter":33,"from":12,"to":15}},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_33_waar","kind":"Waar of onwaar","q":"God zegt dat Hij zijn volk voorgoed heeft afgeschreven.","options":["Waar","Onwaar"],"answer":1,"exp":"Dat zeggen sommige mensen. God spreekt het tegen en belooft zich over hen te ontfermen (33:24-26).","passage":{"chapter":33,"from":24,"to":26}},
+{"t":"info","stage":"Verdieping","title":"De Zoon van David","body":"Als de engel aan Maria vertelt over haar zoon, zegt hij dat God Hem de troon van David geeft. Christenen zien daarom in Jezus de beloofde koning uit het huis van David.","passages":[{"book":"Lukas","chapter":1,"from":32,"to":33}]},
+{"t":"reflect","stage":"Verdieping","q":"God belooft dat er weer gezongen wordt waar het stil en leeg was. Waar zou jij graag weer vreugde zien?"}]}

@@ -1,0 +1,289 @@
+{
+ "title": "Waarom gaat het hun goed?",
+ "chapter": 12,
+ "book": "Jeremia",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een vraag aan God",
+   "body": "Jeremia heeft net gehoord dat mensen uit zijn eigen plaats hem willen doden. Nu stelt hij God een moeilijke vraag.",
+   "facts": [
+    {
+     "icon": "question",
+     "label": "De vraag",
+     "value": "Waarom gaat het slechte mensen vaak goed"
+    },
+    {
+     "icon": "scroll",
+     "label": "Rechtszaak",
+     "value": "Jeremia praat met God alsof hij een zaak voorlegt"
+    },
+    {
+     "icon": "people",
+     "label": "Buurvolken",
+     "value": "Volken rond Israël die ook in dit hoofdstuk voorkomen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jeremia_12_context",
+   "kind": "Denkvraag",
+   "q": "Welk probleem ligt er achter de vraag van dit hoofdstuk?",
+   "options": [
+    "Slechte mensen lijken goed te leven",
+    "Niemand weet waar de tempel staat",
+    "De priesters willen niet meer offeren"
+   ],
+   "answer": 0,
+   "exp": "Jeremia vraagt waarom de weg van goddelozen voorspoedig is (vers 1).",
+   "passage": {
+    "chapter": 12,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jeremia 12",
+   "scenes": [
+    {
+     "title": "Waarom gaat het hun goed?",
+     "ref": "Jeremia 12:1-4",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jeremia begint met: U hebt gelijk, HEER. Toch wil ik met U over uw recht spreken."
+      },
+      {
+       "k": "text",
+       "text": "Waarom gaat het bedriegers goed? Ze groeien als planten die wortel schieten. Ze noemen God met hun mond, maar hun binnenste is ver van Hem."
+      },
+      {
+       "k": "text",
+       "text": "Hij vraagt God hen weg te halen. En hij vraagt hoelang het land nog moet treuren, met verdorde planten en stervende dieren."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is volgens Jeremia mis met die mensen?",
+       "options": [
+        "Ze bidden nooit en noemen God niet",
+        "Hun mond is dicht bij God, hun binnenste niet",
+        "Ze wonen buiten het land"
+       ],
+       "answer": 1,
+       "reply": "Vers 2: God is dicht in hun mond, maar ver van hun binnenste."
+      }
+     ]
+    },
+    {
+     "title": "Een verrassend antwoord",
+     "ref": "Jeremia 12:5-6",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God lost de vraag niet op. Hij zegt: als lopers je al moe maken, hoe wil je dan paarden bijhouden?"
+      },
+      {
+       "k": "text",
+       "text": "Met andere woorden: het wordt nog zwaarder. Zelfs Jeremia's broers en familie zijn niet te vertrouwen, ook als ze vriendelijk praten."
+      }
+     ]
+    },
+    {
+     "title": "Gods eigen verdriet",
+     "ref": "Jeremia 12:7-13",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan spreekt God over zichzelf. Hij heeft zijn huis verlaten. Wie Hij liefhad, heeft Hij aan vijanden overgegeven."
+      },
+      {
+       "k": "text",
+       "text": "Zijn volk, zijn eigendom, brulde tegen Hem als een leeuw in het bos."
+      },
+      {
+       "k": "text",
+       "text": "Veel herders hebben zijn wijngaard vernield. Het mooie land is een wildernis. Wie tarwe zaaide, oogst doornen."
+      }
+     ]
+    },
+    {
+     "title": "En de buren?",
+     "ref": "Jeremia 12:14-17",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ook de buurvolken die Israëls land aantasten, worden weggerukt."
+      },
+      {
+       "k": "text",
+       "text": "Maar daarna wil God zich over hen ontfermen en hen terugbrengen. Als zij leren leven zoals zijn volk en bij zijn naam zweren, krijgen ze een plek. Zo niet, dan verdwijnen ze."
+      },
+      {
+       "k": "ask",
+       "q": "Wat kunnen de buurvolken doen om een plek te krijgen?",
+       "options": [
+        "Veel zilver aan Juda betalen",
+        "Leren leven zoals Gods volk",
+        "Een eigen tempel bouwen"
+       ],
+       "answer": 1,
+       "reply": "Als ze de wegen van zijn volk leren, mogen ze erbij wonen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-jeremia_12_volgorde",
+   "q": "Zet de stukken in de goede volgorde",
+   "items": [
+    "Jeremia vraagt waarom slechten het goed hebben",
+    "God zegt dat het zwaarder wordt",
+    "God spreekt over zijn verlaten huis",
+    "God spreekt over de buurvolken"
+   ],
+   "exp": "Verzen 1-4, dan 5-6, dan 7-13 en 14-17.",
+   "passage": {
+    "chapter": 12,
+    "from": 1,
+    "to": 17
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Luister naar het verschil: eerst vraagt Jeremia, daarna antwoordt God. Krijgt hij wat hij vroeg?",
+   "passages": [
+    {
+     "chapter": 12,
+     "from": 1,
+     "to": 6
+    },
+    {
+     "chapter": 12,
+     "from": 14,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_12_paarden",
+   "kind": "Meerkeuze",
+   "q": "Wat bedoelt God met het beeld van lopers en paarden?",
+   "options": [
+    "Jeremia moet sneller naar Jeruzalem reizen",
+    "De vijand heeft geen paarden",
+    "Er wacht Jeremia iets dat nog zwaarder is"
+   ],
+   "answer": 2,
+   "exp": "Als dit al moeilijk is, hoe dan straks (vers 5).",
+   "passage": {
+    "chapter": 12,
+    "from": 5,
+    "to": 5
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_12_huis",
+   "kind": "Waar of onwaar",
+   "q": "God spreekt in dit hoofdstuk over zijn volk zonder enige liefde.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij noemt het de beminde van zijn ziel, ook al geeft Hij het over (vers 7).",
+   "passage": {
+    "chapter": 12,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_12_buren",
+   "kind": "Meerkeuze",
+   "q": "Wat kunnen de buurvolken na het oordeel nog ontvangen?",
+   "options": [
+    "Ontferming en terugkeer naar hun land",
+    "Niets, hun einde staat al vast",
+    "De tempel als eigen bezit"
+   ],
+   "answer": 0,
+   "exp": "God wil zich weer over hen ontfermen (vers 15).",
+   "passage": {
+    "chapter": 12,
+    "from": 15,
+    "to": 16
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jeremia_12_koppel",
+   "pairs": [
+    [
+     "Bedriegers",
+     "lijken op planten met wortels"
+    ],
+    [
+     "Gods volk",
+     "brult als een leeuw"
+    ],
+    [
+     "Zaaiers van tarwe",
+     "oogsten doornen"
+    ]
+   ],
+   "exp": "Zie vers 2, 8 en 13.",
+   "passage": {
+    "chapter": 12,
+    "from": 2,
+    "to": 13
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Dezelfde vraag in een psalm",
+   "body": "De dichter van Psalm 73 worstelt ook met de voorspoed van slechte mensen. Hij zegt dat hij bijna uitgleed. Pas bij God in het heiligdom ging hij anders kijken: hij zag hoe het met hen afloopt.",
+   "passages": [
+    {
+     "book": "Psalmen",
+     "chapter": 73,
+     "from": 16,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Welke vraag over onrecht zou jij eerlijk aan God willen voorleggen?"
+  }
+ ]
+}

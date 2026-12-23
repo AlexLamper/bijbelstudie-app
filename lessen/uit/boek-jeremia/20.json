@@ -1,0 +1,29 @@
+{"title":"Een vuur dat niet te doven is","chapter":20,"book":"Jeremia","steps":[
+{"t":"info","stage":"Context","title":"De boodschap krijgt gevolgen","body":"In hoofdstuk 19 sprak Jeremia in de voorhof van de tempel. Nu grijpt een priester in. Daarna horen we Jeremia openhartig tegen God spreken.","facts":[{"icon":"people","label":"Pashur","value":"Priester en hoofdopzichter in de tempel"},{"icon":"pray","label":"Klacht","value":"Een gebed waarin je eerlijk zegt wat pijn doet"},{"icon":"book","label":"Confessies","value":"Zo noemt men de persoonlijke klachten van Jeremia"}]},
+{"t":"mc","stage":"Context","id":"boek-jeremia_20_context","kind":"Wie is het?","q":"Hij is priester en hoofdopzichter in de tempel. Wie is dat?","options":["Baruch","Pashur","Josia"],"answer":1,"exp":"Pashur, de zoon van Immer, hield toezicht in het huis van de HEER.","passage":{"chapter":20,"from":1,"to":1}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jeremia 20","scenes":[
+{"title":"Geslagen en vastgezet","ref":"Jeremia 20:1-6","icon":"warning","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"Pashur hoort wat Jeremia zegt. Hij slaat de profeet en zet hem vast bij een poort van de tempel. De volgende dag laat hij hem los."},
+{"k":"text","text":"Jeremia zegt dat God Pashur een andere naam geeft, die betekent: schrik van alle kanten."},
+{"k":"text","text":"Juda zal in de macht van de koning van Babel komen. Pashur en zijn huis gaan in gevangenschap en sterven daar. Hij had leugens geprofeteerd."},
+{"k":"ask","q":"Verandert Jeremia zijn boodschap nadat hij is vrijgelaten?","options":["Ja, hij trekt zijn woorden in","Nee, hij spreekt even duidelijk","Ja, hij zwijgt voortaan over Babel"],"answer":1,"reply":"Slaan en opsluiten maken hem niet stil."}]},
+{"title":"U hebt mij overgehaald","ref":"Jeremia 20:7-10","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"Dan keert Jeremia zich tot God. Hij zegt dat God hem heeft overgehaald en te sterk voor hem was. De hele dag lachen mensen hem uit."},
+{"k":"text","text":"Hij wilde stoppen met spreken namens God. Maar het werd als een brandend vuur binnenin hem. Hij kon het niet inhouden."},
+{"k":"verse","passage":{"chapter":20,"from":9,"to":9}},
+{"k":"text","text":"Zelfs bekenden wachten tot hij struikelt, om wraak te nemen."},
+{"k":"ask","q":"Waarom houdt Jeremia niet op met spreken?","options":["De mensen vragen hem door te gaan","Gods woord brandt in hem en hij kan het niet inhouden","Pashur dwingt hem om te spreken"],"answer":1,"reply":"Zwijgen lukt hem niet, ook al kost spreken hem veel."}]},
+{"title":"De HEER is bij mij","ref":"Jeremia 20:11-13","icon":"pray","place":null,"visual":"none","beats":[
+{"k":"text","text":"De toon verandert. De HEER staat naast Jeremia als een geweldige strijder. Zijn vervolgers zullen niet winnen."},
+{"k":"text","text":"Jeremia legt zijn zaak bij God neer. Hij roept op om te zingen, omdat de HEER een mens in nood redt uit de macht van kwaaddoeners."}]},
+{"title":"Diep in het donker","ref":"Jeremia 20:14-18","icon":"cross","place":null,"visual":"none","beats":[
+{"k":"text","text":"Direct daarna klinkt een heel donkere klacht. Jeremia vervloekt de dag van zijn geboorte. Zijn leven lijkt hem alleen moeite en verdriet."},
+{"k":"text","text":"Het boek verzwijgt dit niet. Deze woorden staan in de Bijbel als klacht van een mens die het bijna niet meer kan dragen."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-jeremia_20_volgorde","q":"Zet de delen van het hoofdstuk in volgorde","items":["Pashur slaat Jeremia","Jeremia klaagt dat men hem uitlacht","Hij zegt dat de HEER bij hem is","Hij vervloekt zijn geboortedag"],"exp":"Het gaat van de vervolging naar klacht, vertrouwen en opnieuw diep verdriet.","passage":{"chapter":20,"from":1,"to":18}},
+{"t":"read","stage":"Lezen","wise":"Lees dit als een gebed. Merk op hoe snel klacht en vertrouwen elkaar afwisselen.","passages":[{"chapter":20,"from":7,"to":13}]},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_20_vuur","kind":"Meerkeuze","q":"Waar vergelijkt Jeremia Gods woord in hem mee?","options":["Met een brandend vuur","Met een zware steen","Met een koude wind"],"answer":0,"exp":"Het brandt in hem, zodat hij niet kan blijven zwijgen.","passage":{"chapter":20,"from":9,"to":9}},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_20_denk","kind":"Denkvraag","q":"Wat laat dit hoofdstuk zien over bidden?","options":["Je mag God eerlijk zeggen wat je zwaar valt","Je mag alleen bidden als je blij bent","Een profeet heeft nooit moeite met zijn taak"],"answer":0,"exp":"Jeremia spreekt zijn pijn en zijn vertrouwen allebei uit tegenover God.","passage":{"chapter":20,"from":7,"to":13}},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_20_waar","kind":"Waar of onwaar","q":"Na zijn woorden van vertrouwen heeft Jeremia geen verdriet meer.","options":["Waar","Onwaar"],"answer":1,"exp":"Direct na het loflied volgt een heel donkere klacht.","passage":{"chapter":20,"from":13,"to":18}},
+{"t":"match","stage":"Begrip","id":"boek-jeremia_20_koppel","pairs":[["Pashur","slaat de profeet"],["De HEER","staat naast Jeremia"],["Babel","neemt Juda gevangen"]],"exp":"Tegenover de macht van Pashur en Babel staat Jeremia niet alleen.","passage":{"chapter":20,"from":2,"to":11}},
+{"t":"info","stage":"Verdieping","title":"Niet de enige","body":"Ook Job vervloekt in zijn grote ellende de dag waarop hij geboren is. De Bijbel laat mensen aan het woord die het heel moeilijk hebben. Wie zelf zulke donkere gedachten heeft, hoeft ze niet alleen te dragen. Praat erover met iemand.","passages":[{"book":"Job","chapter":3,"from":1,"to":4}]},
+{"t":"reflect","stage":"Verdieping","q":"Bij wie kun jij terecht als het zwaar is? Of wie zou jij deze week steun kunnen geven?"}]}

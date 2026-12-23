@@ -1,0 +1,305 @@
+{
+ "title": "Een profeet die alleen staat",
+ "chapter": 15,
+ "book": "Jeremia",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Alleen staan",
+   "body": "Na het gebed om genade komt een streng antwoord. Daarna klaagt Jeremia over zijn eigen leven als profeet.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Mozes en Samuël",
+     "value": "Twee mannen die bekend waren om hun gebed voor het volk"
+    },
+    {
+     "icon": "crown",
+     "label": "Manasse",
+     "value": "Een vroegere koning van Juda die veel kwaad deed"
+    },
+    {
+     "icon": "pray",
+     "label": "Confessie",
+     "value": "Een eerlijke klacht van Jeremia bij God"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jeremia_15_context",
+   "kind": "Meerkeuze",
+   "q": "Waar stonden Mozes en Samuël om bekend?",
+   "options": [
+    "Om hun gebed voor het volk",
+    "Om het bouwen van de tempel",
+    "Om hun rijkdom"
+   ],
+   "answer": 0,
+   "exp": "Daarom noemt God juist hen in vers 1: zelfs hun gebed zou nu niet helpen.",
+   "passage": {
+    "chapter": 15,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jeremia 15",
+   "scenes": [
+    {
+     "title": "Zelfs zij niet",
+     "ref": "Jeremia 15:1-4",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De HEER zegt: al stonden Mozes en Samuël voor Mij, Ik zou dit volk niet aannemen."
+      },
+      {
+       "k": "text",
+       "text": "Er wacht dood, oorlog, honger en ballingschap. Ballingschap is gedwongen wegvoering naar een ander land. God noemt ook wat koning Manasse in Jeruzalem deed."
+      }
+     ]
+    },
+    {
+     "title": "Niemand die vraagt",
+     "ref": "Jeremia 15:5-9",
+     "icon": "crowd",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wie heeft nog medelijden met Jeruzalem? Wie komt vragen hoe het gaat?"
+      },
+      {
+       "k": "text",
+       "text": "De HEER zegt: jij hebt Mij verlaten. Er komen veel weduwen en moeders verliezen hun kinderen."
+      }
+     ]
+    },
+    {
+     "title": "Had ik maar niet geleefd",
+     "ref": "Jeremia 15:10-14",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jeremia zucht tegen zijn moeder: waarom heb je mij gebaard? Iedereen heeft ruzie met mij."
+      },
+      {
+       "k": "text",
+       "text": "Hij heeft niemand geld geleend en niets van anderen geleend, en toch vervloekt iedereen hem. God geeft antwoord en spreekt over de vijand die komt."
+      }
+     ]
+    },
+    {
+     "title": "Woorden als eten",
+     "ref": "Jeremia 15:15-18",
+     "icon": "book",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jeremia vraagt: denk aan mij. Om U word ik gehoond. Toen hij Gods woorden kreeg, waren die zijn vreugde."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 15,
+        "from": 16,
+        "to": 16
+       }
+      },
+      {
+       "k": "text",
+       "text": "Hij zat niet bij de spotters te feesten, maar bleef alleen, omdat Gods hand op hem was. Zijn pijn houdt niet op. Hij vraagt zelfs of God voor hem is als een beek waar je niet op kunt rekenen."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom zit Jeremia alleen?",
+       "options": [
+        "Hij wil liever niet met zijn familie eten",
+        "Gods opdracht zet hem apart van de anderen",
+        "Hij is door ziekte aan huis gebonden"
+       ],
+       "answer": 1,
+       "reply": "Door Gods hand zat hij alleen (vers 17)."
+      }
+     ]
+    },
+    {
+     "title": "Kom terug",
+     "ref": "Jeremia 15:19-21",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God is eerlijk tegen hem: als jij terugkomt, mag je weer in mijn dienst staan. Spreek wat waardevol is, niet wat waardeloos is."
+      },
+      {
+       "k": "text",
+       "text": "Ga niet met het volk mee; laat hen naar jou toekomen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat moet Jeremia doen om weer in Gods dienst te staan?",
+       "options": [
+        "Terugkomen en spreken wat waardevol is",
+        "Met het volk meegaan om vrede te sluiten",
+        "Zwijgen tot de vijand weg is"
+       ],
+       "answer": 0,
+       "reply": "God vraagt ook van de profeet zelf om terug te keren."
+      },
+      {
+       "k": "text",
+       "text": "Dan klinkt opnieuw de belofte uit zijn roeping: Ik maak je tot een bronzen muur, want Ik ben bij je. Ze zullen tegen je strijden, maar niet winnen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-jeremia_15_volgorde",
+   "q": "Zet de stukken in de goede volgorde",
+   "items": [
+    "God noemt Mozes en Samuël",
+    "Jeremia zucht tegen zijn moeder",
+    "Gods woorden waren zijn blijdschap",
+    "God belooft bij hem te zijn"
+   ],
+   "exp": "Verzen 1, dan 10, dan 16 en als slot 20.",
+   "passage": {
+    "chapter": 15,
+    "from": 1,
+    "to": 21
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Volg de stemming van Jeremia van vers 15 tot 18. Wat zegt God terug in vers 19 tot 21?",
+   "passages": [
+    {
+     "chapter": 15,
+     "from": 15,
+     "to": 21
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_15_woorden",
+   "kind": "Meerkeuze",
+   "q": "Wat waren Gods woorden voor Jeremia toen hij ze ontving?",
+   "options": [
+    "Een last die hij meteen weggaf",
+    "Vreugde en blijdschap voor zijn hart",
+    "Een geheim dat hij moest verbergen"
+   ],
+   "answer": 1,
+   "exp": "Hij at ze als het ware op (vers 16).",
+   "passage": {
+    "chapter": 15,
+    "from": 16,
+    "to": 16
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_15_eerlijk",
+   "kind": "Waar of onwaar",
+   "q": "Jeremia durft zijn twijfel en pijn tegen God uit te spreken.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "In vers 18 vraagt hij waarom zijn pijn blijft.",
+   "passage": {
+    "chapter": 15,
+    "from": 18,
+    "to": 18
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_15_belofte",
+   "kind": "Denkvraag",
+   "q": "Wat belooft God in vers 20?",
+   "options": [
+    "Dat niemand meer tegen Jeremia strijdt",
+    "Dat ze strijden, maar niet van hem winnen",
+    "Dat Jeremia uit het land mag vertrekken"
+   ],
+   "answer": 1,
+   "exp": "De strijd blijft, maar God is bij hem.",
+   "passage": {
+    "chapter": 15,
+    "from": 20,
+    "to": 20
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jeremia_15_koppel",
+   "pairs": [
+    [
+     "Mozes en Samuël",
+     "genoemd als voorbidders"
+    ],
+    [
+     "Manasse",
+     "koning die kwaad deed"
+    ],
+    [
+     "Koperen muur",
+     "beeld voor Jeremia"
+    ]
+   ],
+   "exp": "Zie vers 1, 4 en 20. Koper wordt ook vaak vertaald als brons.",
+   "passage": {
+    "chapter": 15,
+    "from": 1,
+    "to": 20
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Dezelfde belofte als eerst",
+   "body": "Bij zijn roeping hoorde Jeremia al dat God hem sterk zou maken als een koperen muur en bij hem zou zijn. Nu hij moedeloos is, herhaalt God dat. Er komt geen makkelijker taak, wel dezelfde steun.",
+   "passages": [
+    {
+     "book": "Jeremia",
+     "chapter": 1,
+     "from": 18,
+     "to": 19
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wat houdt jou overeind als je je alleen voelt staan?"
+  }
+ ]
+}

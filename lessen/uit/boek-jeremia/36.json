@@ -1,0 +1,32 @@
+{"title":"De boekrol in het vuur","chapter":36,"book":"Jeremia","steps":[
+{"t":"info","stage":"Context","title":"Woorden op papier","body":"Jeremia spreekt al vele jaren namens God. Nu moet alles worden opgeschreven, in de tijd van koning Jojakim. God hoopt dat het volk dan toch nog omkeert.","facts":[
+{"icon":"scroll","label":"Boekrol","value":"Een lange strook om op te schrijven, die je oprolt"},
+{"icon":"pen","label":"Baruch","value":"De schrijver van Jeremia"},
+{"icon":"food","label":"Vasten","value":"Een tijd niet eten, om ernstig tot God te bidden"}]},
+{"t":"mc","stage":"Context","id":"boek-jeremia_36_context","kind":"Meerkeuze","q":"Wat is een boekrol?","options":["Een strook met tekst die je oprolt","Een stenen bord bij de stadspoort","Een lijst met namen van koningen"],"answer":0,"exp":"Een boekrol is een lange strook waarop je schrijft en die je daarna oprolt.","passage":{"chapter":36,"from":2,"to":2}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Jeremia 36","scenes":[
+{"title":"Schrijf alles op","ref":"Jeremia 36:1-8","icon":"pen","place":null,"visual":"none","beats":[
+{"k":"text","text":"God zegt: schrijf al mijn woorden op een rol. Misschien horen de mensen dan wat er dreigt, keren ze om en kan Ik hen vergeven."},
+{"k":"text","text":"Jeremia dicteert en Baruch schrijft. Jeremia kan zelf niet naar de tempel gaan. Daarom moet Baruch de rol daar voorlezen."},
+{"k":"ask","q":"Waarom wil God dat de woorden voorgelezen worden?","options":["Zodat Jeremia beroemd wordt","Zodat het volk omkeert en vergeving krijgt","Zodat de koning een nieuwe wet kan maken"],"answer":1,"reply":"Ook een strenge boodschap heeft hier een goed doel: terugkeer en vergeving."}]},
+{"title":"Voorlezen","ref":"Jeremia 36:9-19","icon":"people","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"Er komt een dag van vasten, met veel mensen in de stad. Baruch leest de rol voor in de tempel."},
+{"k":"text","text":"Michaja hoort het en vertelt het aan de hoge ambtenaren. Zij laten Baruch komen en hij leest alles nog eens."},
+{"k":"text","text":"De mannen schrikken. De koning moet dit weten. Maar eerst zeggen ze tegen Baruch: verberg je, jij en Jeremia."}]},
+{"title":"Stuk voor stuk verbrand","ref":"Jeremia 36:20-26","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Het is winter. De koning zit bij een vuur en een zekere Jehudi leest hem de rol voor."},
+{"k":"text","text":"Na elk paar stukken snijdt de koning ze met een mes af en gooit ze in het vuur, tot de hele rol weg is."},
+{"k":"text","text":"Drie ambtenaren vragen hem dat niet te doen, maar hij luistert niet. Niemand van zijn dienaren schrikt of scheurt zijn kleren."},
+{"k":"text","text":"Hij wil Baruch en Jeremia laten oppakken. Maar de HEER heeft hen verborgen."},
+{"k":"ask","q":"Wat laat de koning zien door de rol te verbranden?","options":["Dat hij de woorden goed wil bewaren","Dat hij bang is en meteen wil omkeren","Dat hij de boodschap niet wil aannemen"],"answer":2,"reply":"Hij schrikt niet en luistert niet. Hij wil van de woorden af."}]},
+{"title":"Een nieuwe rol","ref":"Jeremia 36:27-32","icon":"scroll","place":null,"visual":"none","beats":[
+{"k":"text","text":"God zegt: neem een andere rol en schrijf alles opnieuw. Voor Jojakim is er een zwaar oordeel: zijn koningshuis zal niet doorgaan op de troon van David."},
+{"k":"text","text":"Jeremia dicteert, Baruch schrijft weer. Alle woorden staan er opnieuw, en er komen er nog veel bij."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-jeremia_36_volgorde","q":"Welke weg gaat de boekrol?","items":["Baruch schrijft wat Jeremia zegt","Baruch leest voor in de tempel","De koning verbrandt de rol","Er wordt een nieuwe rol geschreven"],"exp":"Eerst schrijven (4), dan voorlezen (10), verbranden (23) en opnieuw schrijven (32).","passage":{"chapter":36,"from":4,"to":32}},
+{"t":"read","stage":"Lezen","wise":"Lees het als een spannend verhaal. Vergelijk de schrik van de ambtenaren in vers 16 met de koning in vers 24.","passages":[{"chapter":36,"from":14,"to":26}]},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_36_nieuw","kind":"Denkvraag","q":"Wat leert de nieuwe rol over Gods woorden?","options":["Vuur maakt er niet voorgoed een einde aan","Ze gelden alleen als de koning ze goedkeurt","Ze worden na verloop van tijd milder"],"answer":0,"exp":"De rol is verbrand, maar de woorden worden opnieuw geschreven, met nog meer erbij (36:28, 32).","passage":{"chapter":36,"from":28,"to":32}},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_36_wie","kind":"Wie is het?","q":"Ik schrijf met inkt op wat Jeremia mij zegt. Wie ben ik?","options":["Michaja","Jehudi","Baruch"],"answer":2,"exp":"Baruch vertelt dat Jeremia de woorden uitsprak en dat hij ze met inkt opschreef (36:18).","passage":{"chapter":36,"from":17,"to":18}},
+{"t":"match","stage":"Begrip","id":"boek-jeremia_36_koppel","pairs":[["Michaja","vertelt de ambtenaren wat hij hoorde"],["Jehudi","leest de koning voor"],["Jojakim","snijdt en verbrandt de rol"]],"exp":"Zie vers 11-13 voor Michaja, vers 21 voor Jehudi en vers 23 voor de koning.","passage":{"chapter":36,"from":11,"to":23}},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_36_waar","kind":"Waar of onwaar","q":"Niemand probeert de koning tegen te houden als hij de rol verbrandt.","options":["Waar","Onwaar"],"answer":1,"exp":"Elnatan, Delaja en Gemarja vragen hem de rol niet te verbranden, maar hij luistert niet (36:25).","passage":{"chapter":36,"from":25,"to":25}},
+{"t":"info","stage":"Verdieping","title":"Vader en zoon","body":"Jojakims vader was koning Josia. Toen Josia hoorde wat er in het gevonden wetboek stond, scheurde hij van schrik zijn kleren en zocht hij God. Zijn zoon doet bij de boekrol het tegenovergestelde.","passages":[{"book":"2 Koningen","chapter":22,"from":11,"to":13}]},
+{"t":"reflect","stage":"Verdieping","q":"Soms wil je iets liever niet horen. Hoe reageer jij als een tekst of een mens je iets zegt dat schuurt?"}]}

@@ -1,0 +1,335 @@
+{
+ "title": "Een nieuw verbond",
+ "chapter": 31,
+ "book": "Jeremia",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Troost voor een verstrooid volk",
+   "body": "Veel mensen van Israël en Juda wonen ver van huis. Jeremia mag hun troost brengen. God belooft terugkeer, vreugde en een nieuw begin met Hem.",
+   "facts": [
+    {
+     "icon": "hand",
+     "label": "Verbond",
+     "value": "Een vaste band met beloften, tussen God en zijn volk"
+    },
+    {
+     "icon": "people",
+     "label": "Efraïm",
+     "value": "Een naam voor het noordelijke deel van het volk, Israël"
+    },
+    {
+     "icon": "scroll",
+     "label": "Het oude verbond",
+     "value": "Gesloten na de uittocht uit Egypte"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jeremia_31_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is een verbond?",
+   "options": [
+    "Een belasting die aan een vreemde koning betaald wordt",
+    "Een feest aan het begin van de oogst",
+    "Een vaste band met beloften tussen God en zijn volk"
+   ],
+   "answer": 2,
+   "exp": "God sloot een verbond met het volk en belooft in dit hoofdstuk een nieuw (31:31-32).",
+   "passage": {
+    "chapter": 31,
+    "from": 31,
+    "to": 32
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jeremia 31",
+   "scenes": [
+    {
+     "title": "Met eeuwige liefde",
+     "ref": "Jeremia 31:1-9",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt dat Hij zijn volk liefheeft met een liefde die niet ophoudt. Hij zal het weer opbouwen. Er komen weer wijngaarden en muziek."
+      },
+      {
+       "k": "text",
+       "text": "Hij brengt de mensen terug uit het noorden. Ook blinden, kreupelen en zwangere vrouwen gaan mee. God leidt hen als een vader."
+      },
+      {
+       "k": "ask",
+       "q": "Wat laat het meegaan van blinden en zwangeren zien?",
+       "options": [
+        "God neemt ook kwetsbare mensen mee terug",
+        "De reis is alleen voor sterke soldaten",
+        "Niemand hoeft het land te verlaten"
+       ],
+       "answer": 0,
+       "reply": "Niemand is te zwak om mee te mogen."
+      }
+     ]
+    },
+    {
+     "title": "Rachel huilt",
+     "ref": "Jeremia 31:15-22",
+     "icon": "family",
+     "place": "Rama",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "In Rama klinkt bitter huilen. Rachel, een stammoeder van het volk, huilt om haar kinderen die er niet meer zijn."
+      },
+      {
+       "k": "text",
+       "text": "God zegt: droog je tranen, want je kinderen komen terug uit het land van de vijand."
+      },
+      {
+       "k": "text",
+       "text": "Ook Efraïm heeft spijt en vraagt om terug te mogen komen. God noemt hem een geliefde zoon en ontfermt zich over hem."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe denkt God over Efraïm, die spijt heeft?",
+       "options": [
+        "Hij wil niets meer van hem horen",
+        "Hij ziet hem als een geliefde zoon",
+        "Hij stuurt hem naar een ander volk"
+       ],
+       "answer": 1,
+       "reply": "Gods hart gaat naar hem uit, ook na alles wat er gebeurd is."
+      }
+     ]
+    },
+    {
+     "title": "Bouwen en planten",
+     "ref": "Jeremia 31:23-30",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God heeft over het volk gewaakt bij het afbreken. Zo zal Hij nu waken bij het bouwen en planten."
+      },
+      {
+       "k": "text",
+       "text": "Er was een gezegde: ouders aten zure druiven en de kinderen voelen het aan hun tanden. Dat zal niet meer klinken. Ieder is verantwoordelijk voor zijn eigen kwaad."
+      }
+     ]
+    },
+    {
+     "title": "In het hart",
+     "ref": "Jeremia 31:31-34",
+     "icon": "scroll",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan klinkt de grootste belofte: God maakt een nieuw verbond. Het oude, na de uittocht uit Egypte, heeft het volk verbroken."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 31,
+        "from": 33,
+        "to": 33
+       }
+      },
+      {
+       "k": "text",
+       "text": "Gods wet komt dus niet alleen van buiten. Ze komt in het hart. Van klein tot groot zullen mensen Hem kennen, en Hij vergeeft wat ze verkeerd deden."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is nieuw aan dit verbond?",
+       "options": [
+        "God schrijft zijn wet in het hart van mensen",
+        "God heeft geen wet en geen volk meer nodig",
+        "Alleen de priesters mogen God nog kennen"
+       ],
+       "answer": 0,
+       "reply": "Daar hoort ook vergeving bij: God denkt niet meer aan hun zonden."
+      }
+     ]
+    },
+    {
+     "title": "Zo vast als zon en maan",
+     "ref": "Jeremia 31:35-40",
+     "icon": "star",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God wijst op de zon, de maan, de sterren en de zee. Zo vast als die orde is, zo vast is zijn trouw aan Israël."
+      },
+      {
+       "k": "text",
+       "text": "Ook de stad wordt herbouwd. Zelfs het dal vol as en doden wordt aan de HEER gewijd."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-jeremia_31_volgorde",
+   "q": "Zet de stappen van Jeremia 31 in de goede volgorde",
+   "items": [
+    "God brengt zijn volk terug",
+    "Rachel wordt getroost",
+    "God belooft een nieuw verbond",
+    "Zijn trouw is zo vast als zon en maan"
+   ],
+   "exp": "Eerst de terugkeer (1-14), dan de troost (15-22), het verbond (31-34) en Gods trouw (35-37).",
+   "passage": {
+    "chapter": 31,
+    "from": 1,
+    "to": 37
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Tel in vers 31 tot en met 34 wat God zelf zegt te zullen doen. Wat blijft er voor Hem over om te vergeven?",
+   "passages": [
+    {
+     "chapter": 31,
+     "from": 1,
+     "to": 4
+    },
+    {
+     "chapter": 31,
+     "from": 31,
+     "to": 34
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_31_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom is er volgens dit hoofdstuk een nieuw verbond nodig?",
+   "options": [
+    "Het volk heeft het vorige verbond verbroken",
+    "God was vergeten wat Hij eerder beloofd had",
+    "De wet was zoekgeraakt in Babel"
+   ],
+   "answer": 0,
+   "exp": "Het volk heeft het verbond na de uittocht niet gehouden. God begint opnieuw en werkt in het hart (31:32-33).",
+   "passage": {
+    "chapter": 31,
+    "from": 32,
+    "to": 33
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_31_waar",
+   "kind": "Waar of onwaar",
+   "q": "In het nieuwe verbond vergeeft God wat mensen verkeerd deden.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "God zegt dat Hij vergeeft en niet meer aan hun zonden denkt (31:34).",
+   "passage": {
+    "chapter": 31,
+    "from": 34,
+    "to": 34
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_31_wie",
+   "kind": "Wie is het?",
+   "q": "Wie huilt in Rama om haar kinderen?",
+   "options": [
+    "Mirjam",
+    "Hanna",
+    "Rachel"
+   ],
+   "answer": 2,
+   "exp": "Rachel weigert zich te laten troosten, maar God geeft haar hoop (31:15-17).",
+   "passage": {
+    "chapter": 31,
+    "from": 15,
+    "to": 17
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jeremia_31_koppel",
+   "pairs": [
+    [
+     "Rachel",
+     "huilt om haar kinderen"
+    ],
+    [
+     "Efraïm",
+     "heeft spijt en wil terug"
+    ],
+    [
+     "Zon en maan",
+     "beeld van Gods vaste trouw"
+    ]
+   ],
+   "exp": "Drie beelden uit het hoofdstuk (31:15, 31:18, 31:35-36).",
+   "passage": {
+    "chapter": 31,
+    "from": 15,
+    "to": 18
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Het nieuwe verbond en Jezus",
+   "body": "De brief aan de Hebreeën haalt deze belofte uitvoerig aan. De schrijver zegt dat Jezus de Middelaar is van een beter verbond. Een middelaar brengt twee partijen bij elkaar.",
+   "passages": [
+    {
+     "book": "Hebreeën",
+     "chapter": 8,
+     "from": 6,
+     "to": 12
+    }
+   ]
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Rachel in het evangelie",
+   "body": "Mattheüs haalt de woorden over Rachel aan als hij vertelt over de kinderen van Bethlehem die Herodes laat doden.",
+   "passages": [
+    {
+     "book": "Mattheüs",
+     "chapter": 2,
+     "from": 16,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "God belooft dat Hij niet meer aan de zonden denkt. Wat vind jij makkelijk of moeilijk aan vergeven en vergeten?"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{"title":"De stad valt, Jeremia komt vrij","chapter":39,"book":"Jeremia","steps":[
+ {"t":"info","stage":"Context","title":"Wat Jeremia al zei","body":"Jeremia waarschuwt al lang dat Jeruzalem in handen van Babel zal vallen. Daarom zien leiders hem als een verrader en zit hij vast. Nu gebeurt wat hij zei.","facts":[{"icon":"crown","label":"Zedekia","value":"De koning van Juda in deze dagen"},{"icon":"house","label":"Voorhof van de bewaring","value":"Een binnenplaats waar Jeremia gevangen zit"},{"icon":"people","label":"Ebed-melech","value":"Een man aan het hof, uit een land ten zuiden van Egypte"}]},
+ {"t":"mc","stage":"Context","id":"boek-jeremia_39_context","kind":"Meerkeuze","q":"Waar zit Jeremia als de stad wordt aangevallen?","options":["Hij zit gevangen op een binnenplaats","Hij woont veilig in Babel","Hij leidt het leger van de koning"],"answer":0,"exp":"Jeremia zit vast in het voorhof van de bewaring.","passage":{"chapter":39,"from":14,"to":15}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Jeremia 39","scenes":[
+  {"title":"Door de muur","ref":"Jeremia 39:1-7","icon":"warning","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"Het leger van Babel ligt lang rond Jeruzalem. Dan breken de soldaten de stad binnen. De legerleiders van Babel nemen plaats bij een poort."},
+   {"k":"text","text":"Zedekia ziet hen en vlucht in de nacht. Bij Jericho wordt hij ingehaald en naar de koning van Babel gebracht."},
+   {"k":"text","text":"Daar volgt een hard vonnis. Zijn zonen en de edelen van Juda worden gedood. Zedekia zelf wordt blind gemaakt en geboeid."},
+   {"k":"ask","q":"Hoe probeert Zedekia aan het leger te ontkomen?","options":["Hij geeft zich meteen over","Hij vlucht in de nacht","Hij verstopt zich bij Jeremia"],"answer":1,"reply":"Hij gaat in de nacht de stad uit, maar het helpt hem niet."}]},
+  {"title":"Wie gaat en wie blijft","ref":"Jeremia 39:8-10","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het paleis en de huizen gaan in vlammen op. De muren worden afgebroken. Veel mensen worden weggevoerd naar Babel."},
+   {"k":"text","text":"Arme mensen die niets hebben, mogen blijven. Zij krijgen wijngaarden en akkers."},
+   {"k":"ask","q":"Wat krijgen de armen die achterblijven?","options":["Een plek in het leger","Een huis in Babel","Wijngaarden en akkers"],"answer":2,"reply":"Wie eerst niets had, krijgt nu grond om van te leven."}]},
+  {"title":"Een bevel voor Jeremia","ref":"Jeremia 39:11-14","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De koning van Babel geeft een opvallend bevel over Jeremia."},
+   {"k":"verse","passage":{"chapter":39,"from":12,"to":12}},
+   {"k":"text","text":"Jeremia wordt uit zijn gevangenschap gehaald en aan Gedalia toevertrouwd. Zo blijft hij wonen bij zijn eigen volk."}]},
+  {"title":"Een woord voor Ebed-melech","ref":"Jeremia 39:15-18","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Eerder haalde Ebed-melech Jeremia uit een put vol modder. Toen Jeremia nog vastzat, kreeg hij een boodschap voor hem."},
+   {"k":"text","text":"God zegt: het onheil over de stad komt echt. Maar Ebed-melech zal gered worden. Hij valt niet door het zwaard."},
+   {"k":"text","text":"God noemt ook de reden."},
+   {"k":"verse","passage":{"chapter":39,"from":18,"to":18}},
+   {"k":"ask","q":"Waarom wordt Ebed-melech gered?","options":["Hij heeft op God vertrouwd","Hij is rijk en machtig","Hij heeft voor Babel gevochten"],"answer":0,"reply":"God noemt zijn vertrouwen als reden."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-jeremia_39_volgorde","q":"Wat gebeurt na elkaar?","items":["Babel breekt de stad binnen","De koning vlucht en wordt gegrepen","Huizen en muren worden verwoest","Jeremia wordt vrijgelaten"],"exp":"Eerst valt de stad, dan de koning. Daarna volgt de verwoesting, en Jeremia komt vrij.","passage":{"chapter":39,"from":2,"to":14}},
+ {"t":"read","stage":"Lezen","wise":"Twee mensen worden in dit stuk gespaard. Vergelijk wie er voor Jeremia zorgt en wie voor Ebed-melech.","passages":[{"chapter":39,"from":11,"to":18}]},
+ {"t":"mc","stage":"Begrip","id":"boek-jeremia_39_bevel","kind":"Meerkeuze","q":"Wat beveelt Nebukadnezar over Jeremia?","options":["Breng hem in boeien naar mijn paleis","Zorg voor hem en doe hem geen kwaad","Zet hem opnieuw in de put"],"answer":1,"exp":"De vijandige koning laat Jeremia goed behandelen.","passage":{"chapter":39,"from":11,"to":12}},
+ {"t":"mc","stage":"Begrip","id":"boek-jeremia_39_waar","kind":"Waar of onwaar","q":"God zegt tegen Ebed-melech dat de stad toch gespaard blijft.","options":["Waar","Onwaar"],"answer":1,"exp":"Onwaar. Het onheil over de stad komt, maar Ebed-melech zelf wordt gered.","passage":{"chapter":39,"from":16,"to":17}},
+ {"t":"match","stage":"Begrip","id":"boek-jeremia_39_koppel","pairs":[["Zedekia","vlucht maar wordt gegrepen"],["Gedalia","neemt Jeremia onder zijn hoede"],["Ebed-melech","krijgt een belofte van redding"]],"exp":"Drie mensen, elk met een eigen afloop.","passage":{"chapter":39,"from":4,"to":18}},
+ {"t":"mc","stage":"Begrip","id":"boek-jeremia_39_denk","kind":"Denkvraag","q":"Wat laat het slot over Ebed-melech zien?","options":["God kijkt alleen naar koningen","Wie goed doet, wordt altijd rijk","God vergeet in de ondergang één mens niet"],"answer":2,"exp":"Midden in de val van een hele stad is er een persoonlijk woord voor één man.","passage":{"chapter":39,"from":15,"to":18}},
+ {"t":"info","stage":"Verdieping","title":"Uit de put geholpen","body":"Ebed-melech kwam op voor Jeremia toen anderen hem wilden laten sterven. Hij liet hem met touwen uit de modder trekken, met oude lappen onder zijn armen.","passages":[{"book":"Jeremia","chapter":38,"from":7,"to":13}]},
+ {"t":"reflect","stage":"Verdieping","q":"Ebed-melech kwam op voor iemand die weinig vrienden had. Wanneer heb jij iemand zo zien opkomen voor een ander?"}]}

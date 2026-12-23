@@ -1,0 +1,314 @@
+{
+ "title": "Waar ben je trots op?",
+ "chapter": 9,
+ "book": "Jeremia",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Tranen en bedrog",
+   "body": "Na de klacht over de wond van het volk gaat het verdriet verder. Het hoofdstuk eindigt met de vraag waar een mens trots op mag zijn.",
+   "facts": [
+    {
+     "icon": "water",
+     "label": "Rouw",
+     "value": "Mensen huilden hardop en zongen klaagliederen"
+    },
+    {
+     "icon": "people",
+     "label": "Klaagvrouwen",
+     "value": "Vrouwen die bij een sterfgeval de rouwzang leidden"
+    },
+    {
+     "icon": "heart",
+     "label": "Roemen",
+     "value": "Ergens trots op zijn en daarmee pronken"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jeremia_9_context",
+   "kind": "Meerkeuze",
+   "q": "Wat deden klaagvrouwen?",
+   "options": [
+    "Ze verzorgden zieken in de tempel",
+    "Ze leidden de rouwzang als er iemand gestorven was",
+    "Ze verkochten kleren voor feesten"
+   ],
+   "answer": 1,
+   "exp": "Klaagvrouwen hielpen mensen om hardop te rouwen. In vers 17 worden ze geroepen.",
+   "passage": {
+    "chapter": 9,
+    "from": 17,
+    "to": 18
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jeremia 9",
+   "scenes": [
+    {
+     "title": "Ogen vol tranen",
+     "ref": "Jeremia 9:1-2",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De spreker wilde dat zijn hoofd vol water was, om dag en nacht te kunnen huilen om de doden van zijn volk."
+      },
+      {
+       "k": "text",
+       "text": "Tegelijk wil hij ver weg, naar een plek voor reizigers in de woestijn. Hij houdt het bij hen niet uit, omdat ze ontrouw zijn."
+      }
+     ]
+    },
+    {
+     "title": "Niemand te vertrouwen",
+     "ref": "Jeremia 9:3-9",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Hun tong is als een boog of een pijl: hij schiet leugens af. Vrienden en broers bedriegen elkaar."
+      },
+      {
+       "k": "text",
+       "text": "Met de mond spreken ze van vrede, maar van binnen leggen ze een val voor de ander. En God kennen willen ze niet."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is volgens dit stuk het probleem tussen de mensen?",
+       "options": [
+        "Ze spreken vriendelijk, maar bedoelen kwaad",
+        "Ze praten te weinig met elkaar",
+        "Ze wonen te dicht op elkaar"
+       ],
+       "answer": 0,
+       "reply": "Buiten klinkt vrede, binnen zit bedrog (vers 8)."
+      },
+      {
+       "k": "text",
+       "text": "God zegt dat Hij hen zal beproeven, zoals je metaal in het vuur smelt."
+      }
+     ]
+    },
+    {
+     "title": "Waarom is het land leeg?",
+     "ref": "Jeremia 9:10-16",
+     "icon": "desert",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Er klinkt een klaaglied over verbrande weiden. Er is geen vee en zelfs de vogels zijn weg. Jeruzalem wordt een puinhoop."
+      },
+      {
+       "k": "text",
+       "text": "Wie begrijpt waarom? De HEER geeft zelf het antwoord: ze hebben zijn wet verlaten, hun eigen hart gevolgd en de Baäls gediend. Baäl was een afgod."
+      },
+      {
+       "k": "text",
+       "text": "Daarom wacht hun iets bitters: ze worden verstrooid onder vreemde volken."
+      }
+     ]
+    },
+    {
+     "title": "Roep de klaagvrouwen",
+     "ref": "Jeremia 9:17-22",
+     "icon": "crowd",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De klaagvrouwen moeten snel komen. De vrouwen moeten ook hun dochters leren rouwen."
+      },
+      {
+       "k": "text",
+       "text": "De dood wordt voorgesteld als een inbreker die door de ramen klimt en ook kinderen en jonge mensen niet spaart."
+      }
+     ]
+    },
+    {
+     "title": "Waarop ben je trots?",
+     "ref": "Jeremia 9:23-26",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan klinkt een ander woord. Een wijze hoeft niet te pronken met wijsheid, een sterke niet met kracht, een rijke niet met geld. Wel mag je er trots op zijn dat je God kent en begrijpt."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 9,
+        "from": 24,
+        "to": 24
+       }
+      },
+      {
+       "k": "text",
+       "text": "Ten slotte zegt God dat een uiterlijk teken niet genoeg is. De besnijdenis was het teken van het verbond. Maar Israël is onbesneden van hart: van binnen niet van God."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom is het uiterlijke teken niet genoeg?",
+       "options": [
+        "Het teken geldt alleen voor priesters",
+        "God wil dat ook het hart bij Hem hoort",
+        "Het teken is in Juda afgeschaft"
+       ],
+       "answer": 1,
+       "reply": "Israël heeft het teken, maar is van binnen niet van God."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-jeremia_9_volgorde",
+   "q": "Zet de stukken in de goede volgorde",
+   "items": [
+    "Huilen om het volk",
+    "Bedrog tussen vrienden",
+    "Klaagvrouwen worden geroepen",
+    "Waar je wel op mag roemen"
+   ],
+   "exp": "Verzen 1-2, dan 3-9, dan 17-22 en als slot 23-26.",
+   "passage": {
+    "chapter": 9,
+    "from": 1,
+    "to": 26
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zet in vers 23 de drie dingen op een rij en kijk wat vers 24 daar tegenover zet.",
+   "passages": [
+    {
+     "chapter": 9,
+     "from": 1,
+     "to": 6
+    },
+    {
+     "chapter": 9,
+     "from": 23,
+     "to": 24
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_9_roem",
+   "kind": "Meerkeuze",
+   "q": "Waarop mag een mens volgens vers 24 wel trots zijn?",
+   "options": [
+    "Dat hij meer weet dan anderen",
+    "Dat hij God kent en begrijpt",
+    "Dat hij eerlijk zijn geld verdient"
+   ],
+   "answer": 1,
+   "exp": "Wie roemt, mag roemen dat hij de HEER kent, die trouw en recht doet op aarde.",
+   "passage": {
+    "chapter": 9,
+    "from": 23,
+    "to": 24
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_9_land",
+   "kind": "Meerkeuze",
+   "q": "Welke reden geeft de HEER voor de verwoesting van het land?",
+   "options": [
+    "Ze hebben zijn wet verlaten en afgoden gevolgd",
+    "Ze hebben het land te weinig bewerkt",
+    "Ze hebben ruzie met Egypte gezocht"
+   ],
+   "answer": 0,
+   "exp": "Vers 13 en 14 geven het antwoord op de vraag van vers 12.",
+   "passage": {
+    "chapter": 9,
+    "from": 12,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_9_hart",
+   "kind": "Waar of onwaar",
+   "q": "Volgens dit hoofdstuk is het uiterlijke teken van besnijdenis genoeg.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "God kijkt ook naar het hart. Israël is volgens vers 26 onbesneden van hart.",
+   "passage": {
+    "chapter": 9,
+    "from": 25,
+    "to": 26
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jeremia_9_koppel",
+   "pairs": [
+    [
+     "De tong",
+     "is als een moordende pijl"
+    ],
+    [
+     "De dood",
+     "klimt door de vensters"
+    ],
+    [
+     "De rijke",
+     "moet niet pronken met geld"
+    ]
+   ],
+   "exp": "Dat staat in vers 8, 21 en 23.",
+   "passage": {
+    "chapter": 9,
+    "from": 8,
+    "to": 23
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Roemen in de Heer",
+   "body": "Paulus haalt de gedachte uit dit hoofdstuk aan in zijn brief aan de christenen in Korinthe. Hij schrijft dat niemand reden heeft om voor God met zichzelf te pronken, en dat wie roemt, in de Heer moet roemen.",
+   "passages": [
+    {
+     "book": "1 Korinthe",
+     "chapter": 1,
+     "from": 29,
+     "to": 31
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Waar ben jij stiekem trots op, en wat verandert er als je vers 24 daarnaast legt?"
+  }
+ ]
+}

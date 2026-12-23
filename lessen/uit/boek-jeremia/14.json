@@ -1,0 +1,310 @@
+{
+ "title": "Wachten op regen",
+ "chapter": 14,
+ "book": "Jeremia",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Geen regen",
+   "body": "In Israël hing bijna alles van de regen af. Bleef die weg, dan was er te weinig water en eten. Dit hoofdstuk speelt in zo'n tijd.",
+   "facts": [
+    {
+     "icon": "water",
+     "label": "Droogte",
+     "value": "Lange tijd zonder regen"
+    },
+    {
+     "icon": "food",
+     "label": "Vasten",
+     "value": "Een tijd niet eten, om je op God te richten"
+    },
+    {
+     "icon": "people",
+     "label": "Valse profeten",
+     "value": "Mensen die zeggen namens God te spreken, maar niet gestuurd zijn"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jeremia_14_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom was een droogte zo erg voor het volk?",
+   "options": [
+    "Zonder regen kwam er te weinig water en eten",
+    "De tempel kon alleen bij regen open",
+    "Reizen was verboden bij droog weer"
+   ],
+   "answer": 0,
+   "exp": "In vers 3 tot en met 6 zie je wat de droogte doet met mensen en dieren.",
+   "passage": {
+    "chapter": 14,
+    "from": 3,
+    "to": 6
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jeremia 14",
+   "scenes": [
+    {
+     "title": "Lege kruiken",
+     "ref": "Jeremia 14:1-6",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Juda treurt. Aanzienlijke mensen sturen hun knechten om water, maar die komen terug met lege kruiken."
+      },
+      {
+       "k": "text",
+       "text": "De grond is gescheurd en de boeren weten niet wat ze moeten doen. Een hinde laat haar jong achter, omdat er geen gras is. Wilde ezels snakken naar lucht."
+      }
+     ]
+    },
+    {
+     "title": "Een gebed met een vraag",
+     "ref": "Jeremia 14:7-9",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan bidt iemand namens het volk. Onze zonden klagen ons aan. Help toch, om uw naam."
+      },
+      {
+       "k": "text",
+       "text": "Waarom doet U als een vreemdeling in het land, als een reiziger die alleen een nacht blijft? U bent toch bij ons. Verlaat ons niet."
+      }
+     ]
+    },
+    {
+     "title": "Het antwoord",
+     "ref": "Jeremia 14:10-12",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De HEER zegt dat het volk graag bij Hem wegzwierf. Hij zal hun zonden niet vergeten."
+      },
+      {
+       "k": "text",
+       "text": "Jeremia mag niet om het goede voor hen bidden. Vasten en offers helpen nu niet."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe reageert de HEER op vasten en offers van dit volk?",
+       "options": [
+        "Hij stuurt meteen regen",
+        "Hij heeft er nu geen welgevallen aan",
+        "Hij vraagt om nog meer offers"
+       ],
+       "answer": 1,
+       "reply": "Na al dat wegzwerven helpen ze nu niet."
+      }
+     ]
+    },
+    {
+     "title": "Wie spreekt de waarheid?",
+     "ref": "Jeremia 14:13-16",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jeremia werpt iets tegen: andere profeten zeggen dat er geen oorlog en honger komt, maar vrede."
+      },
+      {
+       "k": "text",
+       "text": "God antwoordt dat Hij hen niet heeft gestuurd. Zij vertellen bedrog uit hun eigen hart."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom zijn die profeten niet te vertrouwen?",
+       "options": [
+        "Ze spreken te zacht in de tempel",
+        "Ze zijn te jong om te profeteren",
+        "God heeft hen niet gezonden"
+       ],
+       "answer": 2,
+       "reply": "Ze gebruiken Gods naam, maar Hij heeft niet tot hen gesproken (vers 14)."
+      }
+     ]
+    },
+    {
+     "title": "Tranen en hoop",
+     "ref": "Jeremia 14:17-22",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Er moet dag en nacht gehuild worden om de grote wond van het volk."
+      },
+      {
+       "k": "text",
+       "text": "Opnieuw klinkt een gebed: wij kennen onze schuld. Denk aan uw verbond. Geen afgod kan regen geven. Daarom blijven ze op de HEER wachten."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 14,
+        "from": 22,
+        "to": 22
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-jeremia_14_volgorde",
+   "q": "Zet de stukken in de goede volgorde",
+   "items": [
+    "Er is geen water te vinden",
+    "Gebed: verlaat ons niet",
+    "Jeremia noemt de profeten van vrede",
+    "Wij wachten op U"
+   ],
+   "exp": "Verzen 1-6, dan 7-9, dan 13-16 en als slot 22.",
+   "passage": {
+    "chapter": 14,
+    "from": 1,
+    "to": 22
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk welke namen en beelden het gebed voor God gebruikt, en wat het volk over zichzelf toegeeft.",
+   "passages": [
+    {
+     "chapter": 14,
+     "from": 7,
+     "to": 9
+    },
+    {
+     "chapter": 14,
+     "from": 19,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_14_profeten",
+   "kind": "Meerkeuze",
+   "q": "Wat beloven de andere profeten?",
+   "options": [
+    "Dat er vrede komt, zonder oorlog en honger",
+    "Dat er snel een nieuwe koning komt",
+    "Dat de tempel groter wordt"
+   ],
+   "answer": 0,
+   "exp": "Dat vertelt Jeremia in vers 13. God zegt dat zij vals profeteren.",
+   "passage": {
+    "chapter": 14,
+    "from": 13,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_14_gebed",
+   "kind": "Waar of onwaar",
+   "q": "Het gebed in dit hoofdstuk geeft toe dat het volk gezondigd heeft.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Dat staat in vers 7 en opnieuw in vers 20.",
+   "passage": {
+    "chapter": 14,
+    "from": 20,
+    "to": 20
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_14_regen",
+   "kind": "Denkvraag",
+   "q": "Waarom wil de bidder toch op God wachten?",
+   "options": [
+    "De afgoden hebben al regen beloofd",
+    "Alleen God kan de regen geven",
+    "De droogte is bijna voorbij"
+   ],
+   "answer": 1,
+   "exp": "Geen afgod kan regen geven, daarom wachten ze op de HEER (vers 22).",
+   "passage": {
+    "chapter": 14,
+    "from": 22,
+    "to": 22
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jeremia_14_koppel",
+   "pairs": [
+    [
+     "De hinde",
+     "laat haar jong achter"
+    ],
+    [
+     "De akkerlieden",
+     "zien de grond scheuren"
+    ],
+    [
+     "De knechten",
+     "komen met lege kruiken"
+    ]
+   ],
+   "exp": "Zie vers 3, 4 en 5.",
+   "passage": {
+    "chapter": 14,
+    "from": 3,
+    "to": 5
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Bidden als het antwoord nee is",
+   "body": "God zegt dat Jeremia niet voor het volk mag bidden om het goede. Toch klinkt daarna weer een smeekbede. Het hoofdstuk laat zo de spanning zien: het oordeel is ernstig, en het verlangen naar genade houdt niet op.",
+   "facts": [
+    {
+     "icon": "pray",
+     "label": "Voorbede",
+     "value": "Bidden voor iemand anders"
+    },
+    {
+     "icon": "scroll",
+     "label": "Om uw naam",
+     "value": "Een beroep op wie God is, niet op eigen verdienste"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Luister jij liever naar wie geruststelt, of naar wie eerlijk is? Waaraan merk je het verschil?"
+  }
+ ]
+}

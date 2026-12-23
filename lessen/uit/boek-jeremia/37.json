@@ -1,0 +1,32 @@
+{"title":"Valse hoop en een geheim gesprek","chapter":37,"book":"Jeremia","steps":[
+{"t":"info","stage":"Context","title":"Een koning die twijfelt","body":"Zedekia is koning geworden doordat de koning van Babel hem aanstelde. Hij en zijn volk luisteren niet naar wat God door Jeremia zegt. Toch vraagt hij om gebed.","facts":[
+{"icon":"crown","label":"Zedekia","value":"Zoon van Josia, koning van Juda"},
+{"icon":"road","label":"De farao","value":"De koning van Egypte, op wie Juda hoopt"},
+{"icon":"warning","label":"Babel","value":"Het leger dat Jeruzalem belegert"}]},
+{"t":"mc","stage":"Context","id":"boek-jeremia_37_context","kind":"Meerkeuze","q":"Wie heeft Zedekia koning gemaakt?","options":["De farao van Egypte","De koning van Babel","De profeet Jeremia"],"answer":1,"exp":"Nebukadnessar, de koning van Babel, maakte hem koning over Juda (37:1).","passage":{"chapter":37,"from":1,"to":2}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Jeremia 37","scenes":[
+{"title":"Bid voor ons","ref":"Jeremia 37:1-10","icon":"pray","place":"Jeruzalem","visual":"map","mapPlaces":["Egypte"],"beats":[
+{"k":"text","text":"Zedekia stuurt twee mannen naar Jeremia: bid voor ons tot de HEER. Jeremia is dan nog vrij."},
+{"k":"text","text":"Het leger van de farao is uit Egypte opgetrokken. De Babyloniërs horen dat en trekken weg van Jeruzalem."},
+{"k":"text","text":"God zegt: dat is geen redding. Egypte gaat terug naar huis. Babel komt terug, neemt de stad in en verbrandt haar. Houd jezelf niet voor de gek."},
+{"k":"ask","q":"Waarom is de opluchting in de stad niet terecht?","options":["De Babyloniërs komen terug","De Egyptenaren vallen Jeruzalem aan","Het voedsel is al helemaal op"],"answer":0,"reply":"Het weggaan van Babel is maar tijdelijk, hoe hoopvol het ook lijkt."}]},
+{"title":"Gegrepen bij de poort","ref":"Jeremia 37:11-16","icon":"warning","place":"Benjaminpoort","visual":"none","beats":[
+{"k":"text","text":"Nu het leger weg is, wil Jeremia de stad uit, naar het gebied van Benjamin."},
+{"k":"text","text":"Bij de poort grijpt een wachtofficier hem: jij loopt over naar de Babyloniërs. Jeremia zegt dat het niet waar is, maar de man luistert niet."},
+{"k":"text","text":"De leiders zijn woedend. Ze slaan hem en zetten hem vast in het huis van de schrijver Jonatan, in een kerker. Daar blijft hij lang."},
+{"k":"ask","q":"Waarvan wordt Jeremia beschuldigd?","options":["Dat hij brood heeft gestolen","Dat hij de koning wil doden","Dat hij naar de vijand wil overlopen"],"answer":2,"reply":"Hij ontkent het. Toch wordt hij geslagen en opgesloten."}]},
+{"title":"In het geheim","ref":"Jeremia 37:17-19","icon":"question","place":null,"visual":"none","beats":[
+{"k":"text","text":"Koning Zedekia laat hem heimelijk halen en vraagt: is er een woord van de HEER?"},
+{"k":"text","text":"Jeremia zegt: ja. U zult in de macht van de koning van Babel komen. Hij maakt het niet mooier."},
+{"k":"text","text":"Dan vraagt hij wat hij misdaan heeft. En waar zijn nu de profeten die zeiden dat Babel niet zou komen?"}]},
+{"title":"Een vraag om genade","ref":"Jeremia 37:20-21","icon":"bed","place":null,"visual":"none","beats":[
+{"k":"text","text":"Jeremia smeekt de koning: stuur mij niet terug naar dat huis, want daar ga ik dood."},
+{"k":"text","text":"Zedekia laat hem naar de binnenplaats van de wacht brengen. Daar krijgt hij elke dag een brood, zolang er nog brood is in de stad."}]}]},
+{"t":"map","stage":"Verhaallijn","title":"Hulp uit het zuidwesten","focus":["Jeruzalem","Egypte"],"notes":{"Jeruzalem":"De stad wordt belegerd door de Babyloniërs (37:5).","Egypte":"Van hier trekt het leger van de farao op, maar het zal terugkeren (37:5-7)."},"tasks":[{"q":"Uit welk land komt het leger dat Juda zou helpen?","place":"Egypte","exp":"Het leger van de farao komt uit Egypte (37:5)."}]},
+{"t":"read","stage":"Lezen","wise":"Luister naar Jeremia in vers 17 tot 20: hij durft de koning zowel de waarheid te zeggen als om hulp te vragen.","passages":[{"chapter":37,"from":6,"to":10},{"chapter":37,"from":17,"to":21}]},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_37_hoop","kind":"Denkvraag","q":"Wat laat het gesprek in het geheim zien over Zedekia?","options":["Hij wil graag horen wat God zegt, maar doet het niet openlijk","Hij gelooft niet dat Jeremia namens God kan spreken","Hij wil Jeremia zelf naar Babel sturen"],"answer":0,"exp":"Hij vraagt naar een woord van de HEER, maar doet dat verborgen. Eerder stond al dat hij niet luisterde (37:2, 17).","passage":{"chapter":37,"from":17,"to":17}},
+{"t":"match","stage":"Begrip","id":"boek-jeremia_37_koppel","pairs":[["De wachtofficier","grijpt Jeremia bij de poort"],["De leiders","slaan hem en sluiten hem op"],["De koning","laat hem dagelijks brood geven"]],"exp":"Zie vers 13 voor de officier, vers 15 voor de leiders en vers 21 voor de koning.","passage":{"chapter":37,"from":13,"to":21}},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_37_waar","kind":"Waar of onwaar","q":"Jeremia past zijn boodschap aan om de koning gunstig te stemmen.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij zegt eerlijk dat de koning in de macht van Babel zal komen, ook al vraagt hij daarna om hulp.","passage":{"chapter":37,"from":17,"to":20}},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_37_profeten","kind":"Meerkeuze","q":"Waarom vraagt Jeremia waar de andere profeten nu zijn?","options":["Hij wil dat zij hem brood brengen","Hun belofte dat Babel niet zou komen, klopt niet","Hij wil samen met hen de stad uit"],"answer":1,"exp":"Zij zeiden dat de koning van Babel niet zou komen. De werkelijkheid laat iets anders zien (37:19).","passage":{"chapter":37,"from":19,"to":19}},
+{"t":"info","stage":"Verdieping","title":"Een oude belofte","body":"Toen God Jeremia riep, zei Hij al dat mensen tegen hem zouden strijden, maar hem niet zouden overwinnen. In dit hoofdstuk wordt hij geslagen en opgesloten, en toch blijft hij in leven en blijft hij spreken.","passages":[{"book":"Jeremia","chapter":1,"from":18,"to":19}]},
+{"t":"reflect","stage":"Verdieping","q":"De stad haalt opgelucht adem, maar te vroeg. Wanneer heb jij gehoopt dat een probleem vanzelf voorbij was?"}]}

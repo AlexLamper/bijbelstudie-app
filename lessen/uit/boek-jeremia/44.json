@@ -1,0 +1,30 @@
+{"title":"De koningin van de hemel","chapter":44,"book":"Jeremia","steps":[
+ {"t":"info","stage":"Context","title":"Judeeërs in Egypte","body":"Tegen Gods woord in is een groep naar Egypte gegaan. Daar en in andere streken van Egypte wonen nu mensen uit Juda. Jeremia spreekt hen toe.","facts":[{"icon":"star","label":"Koningin van de hemel","value":"Een godin die mensen vereerden"},{"icon":"grain","label":"Wierook en offers","value":"Manieren om een god eer te geven"},{"icon":"crown","label":"Hofra","value":"De farao, koning van Egypte"}]},
+ {"t":"mc","stage":"Context","id":"boek-jeremia_44_context","kind":"Meerkeuze","q":"Tot wie spreekt Jeremia nu?","options":["Tot mensen uit Juda die in Egypte wonen","Tot de soldaten van Babel","Tot de priesters in Jeruzalem"],"answer":0,"exp":"Het woord is bestemd voor de Judeeërs in Egypte.","passage":{"chapter":44,"from":1,"to":1}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Jeremia 44","scenes":[
+  {"title":"Kijk naar Jeruzalem","ref":"Jeremia 44:1-10","icon":"house","place":"Jeruzalem","visual":"none","beats":[
+   {"k":"text","text":"God herinnert hen aan de puinhopen van Jeruzalem. Die kwamen doordat het volk andere goden diende."},
+   {"k":"text","text":"Telkens stuurde God profeten om te waarschuwen, maar niemand luisterde."},
+   {"k":"text","text":"En nu doen zij in Egypte opnieuw hetzelfde. God vraagt waarom zij zichzelf zo veel kwaad doen."},
+   {"k":"ask","q":"Waarom noemt God de ramp van Jeruzalem?","options":["Om te laten zien dat Babel zwak is","Om te waarschuwen niet dezelfde fout te maken","Om te vragen de stad meteen te herbouwen"],"answer":1,"reply":"Zij hebben zelf gezien waar het dienen van andere goden toe leidde."}]},
+  {"title":"Wij luisteren niet","ref":"Jeremia 44:15-19","icon":"people","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Een grote groep mannen en vrouwen antwoordt. Zij zeggen openlijk dat zij niet naar Jeremia zullen luisteren."},
+   {"k":"text","text":"Zij willen blijven offeren aan de koningin van de hemel. Toen zij dat deden, zeggen zij, hadden zij genoeg brood en ging het goed."},
+   {"k":"text","text":"Sinds zij stopten, hebben zij gebrek en oorlog. De vrouwen zeggen dat hun mannen ervan wisten."},
+   {"k":"ask","q":"Hoe verklaren zij hun ellende?","options":["Zij hebben te weinig naar de profeten geluisterd","Zij zijn te laat naar Egypte vertrokken","Zij zijn gestopt met offers aan de godin"],"answer":2,"reply":"Zij trekken precies de omgekeerde les uit wat er is gebeurd."}]},
+  {"title":"Jeremia's antwoord","ref":"Jeremia 44:20-23","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Jeremia draait hun uitleg om. God heeft die offers aan andere goden wel degelijk gezien."},
+   {"k":"text","text":"Hij kon het kwaad niet langer verdragen. Daarom ligt het land nu verlaten: niet omdat zij stopten, maar omdat zij het deden."}]},
+  {"title":"Een teken","ref":"Jeremia 44:24-30","icon":"warning","place":"Egypte","visual":"none","beats":[
+   {"k":"text","text":"God zegt: jullie houden je beloften aan de godin. Het zal blijken wiens woord standhoudt, dat van God of dat van hen."},
+   {"k":"text","text":"Velen zullen in Egypte omkomen. Slechts een kleine groep ontkomt en keert terug naar Juda."},
+   {"k":"text","text":"Als teken zal God de farao Hofra in de macht van zijn vijanden geven, zoals eerder Zedekia."},
+   {"k":"ask","q":"Wat is het teken dat God geeft?","options":["De farao valt in handen van zijn vijanden","De tempel in Jeruzalem wordt herbouwd","Het gaat regenen in heel Egypte"],"answer":0,"reply":"Ook de koning van het land waar zij schuilen, is niet veilig."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-jeremia_44_volgorde","q":"Hoe verloopt dit gesprek?","items":["God herinnert aan Jeruzalem","Het volk weigert te luisteren","Jeremia legt de ramp anders uit","God geeft een teken"],"exp":"Waarschuwing, weigering, weerlegging en een teken.","passage":{"chapter":44,"from":2,"to":30}},
+ {"t":"read","stage":"Lezen","wise":"Hier botsen twee verklaringen van dezelfde ramp. Leg het antwoord van het volk naast dat van Jeremia.","passages":[{"chapter":44,"from":15,"to":23}]},
+ {"t":"mc","stage":"Begrip","id":"boek-jeremia_44_profeten","kind":"Waar of onwaar","q":"God had het volk vooraf door profeten gewaarschuwd.","options":["Waar","Onwaar"],"answer":0,"exp":"Waar. Telkens stuurde Hij profeten, maar het volk luisterde niet.","passage":{"chapter":44,"from":4,"to":5}},
+ {"t":"mc","stage":"Begrip","id":"boek-jeremia_44_denk","kind":"Denkvraag","q":"Waar gaat de redenering van het volk mis?","options":["Zij denken dat Egypte kleiner is dan Juda","Zij zien voorspoed als bewijs dat de godin hielp","Zij denken dat Jeremia zelf de godin dient"],"answer":1,"exp":"Dat het eerst goed ging, zegt volgens Jeremia niet dat de offers goed waren.","passage":{"chapter":44,"from":17,"to":23}},
+ {"t":"mc","stage":"Begrip","id":"boek-jeremia_44_vrouwen","kind":"Meerkeuze","q":"Wat zegt het volk te willen blijven doen?","options":["Teruggaan om Jeruzalem te bouwen","Offeren aan de koningin van de hemel","Luisteren naar de woorden van Jeremia"],"answer":1,"exp":"Zij weigeren te luisteren en houden vast aan hun offers.","passage":{"chapter":44,"from":16,"to":17}},
+ {"t":"match","stage":"Begrip","id":"boek-jeremia_44_koppel","pairs":[["Jeruzalem","voorbeeld van wat misging"],["De koningin van de hemel","krijgt offers van het volk"],["Hofra","valt in handen van vijanden"]],"exp":"Een stad, een godin en een koning.","passage":{"chapter":44,"from":2,"to":30}},
+ {"t":"info","stage":"Verdieping","title":"Geen nieuw probleem","body":"Al in de tempelrede, veel eerder, noemt Jeremia deze godin. Toen bakten hele gezinnen in Juda koeken voor haar. In Egypte gaat dat gewoon door.","passages":[{"book":"Jeremia","chapter":7,"from":17,"to":19}]},
+ {"t":"reflect","stage":"Verdieping","q":"Twee mensen kunnen dezelfde tegenslag heel verschillend uitleggen. Wat helpt jou om eerlijk naar oorzaken te kijken?"}]}

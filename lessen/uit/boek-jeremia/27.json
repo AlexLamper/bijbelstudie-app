@@ -1,0 +1,291 @@
+{
+ "title": "Het juk van Babel",
+ "chapter": 27,
+ "book": "Jeremia",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Boden in Jeruzalem",
+   "body": "Gezanten van buurlanden zijn bij koning Zedekia. In Jeruzalem zeggen profeten dat niemand de koning van Babel hoeft te dienen. Jeremia moet iets opvallends doen.",
+   "facts": [
+    {
+     "icon": "road",
+     "label": "Juk",
+     "value": "Een houten balk op de nek van trekdieren"
+    },
+    {
+     "icon": "crown",
+     "label": "Beeld",
+     "value": "Onder een juk gaan betekent: gehoorzamen aan een heerser"
+    },
+    {
+     "icon": "people",
+     "label": "Gezanten",
+     "value": "Boden die namens hun koning komen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jeremia_27_context",
+   "kind": "Meerkeuze",
+   "q": "Wat betekent het als een volk onder het juk van een koning gaat?",
+   "options": [
+    "Het volk verklaart hem de oorlog",
+    "Het volk onderwerpt zich aan hem en dient hem",
+    "Het volk kiest hem als priester"
+   ],
+   "answer": 1,
+   "exp": "Een juk ligt op de nek van een dier dat werkt. Zo is het een beeld voor dienen (27:8).",
+   "passage": {
+    "chapter": 27,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jeremia 27",
+   "scenes": [
+    {
+     "title": "Een juk om de nek",
+     "ref": "Jeremia 27:1-4",
+     "icon": "road",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt tegen Jeremia: maak banden en jukken en doe die om je nek. De profeet wordt zelf een levend beeld."
+      },
+      {
+       "k": "text",
+       "text": "Via de gezanten gaat de boodschap naar de koningen van Edom, Moab, Ammon, Tyrus en Sidon. Het gaat dus niet alleen om Juda."
+      }
+     ]
+    },
+    {
+     "title": "Wie de macht geeft",
+     "ref": "Jeremia 27:5-11",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt dat Hij de aarde, de mensen en de dieren gemaakt heeft. Daarom mag Hij de macht geven aan wie Hij wil."
+      },
+      {
+       "k": "text",
+       "text": "Nu geeft Hij de landen aan Nebukadnezar. Wie het juk aanneemt, mag in zijn land blijven wonen en het bewerken. Wie weigert, gaat ten onder."
+      },
+      {
+       "k": "text",
+       "text": "Voor altijd is dat niet. Er komt een tijd dat ook Babel door anderen overheerst wordt."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom mag God de landen aan Nebukadnezar geven?",
+       "options": [
+        "Omdat Hij alles gemaakt heeft",
+        "Omdat Nebukadnezar Hem trouw dient als priester",
+        "Omdat de koningen daarom gevraagd hebben"
+       ],
+       "answer": 0,
+       "reply": "De macht van Babel is geleend. God blijft de eigenaar."
+      }
+     ]
+    },
+    {
+     "title": "Aan Zedekia",
+     "ref": "Jeremia 27:12-15",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jeremia zegt tegen koning Zedekia hetzelfde: buig je nek onder het juk, dan blijf je leven."
+      },
+      {
+       "k": "text",
+       "text": "De profeten die het tegendeel zeggen, spreken niet de waarheid. God heeft hen niet gestuurd."
+      },
+      {
+       "k": "ask",
+       "q": "Wat raadt Jeremia de koning aan?",
+       "options": [
+        "Vechten tot het einde",
+        "Babel dienen, zodat hij en zijn volk blijven leven",
+        "De stad verlaten en in Egypte wonen"
+       ],
+       "answer": 1,
+       "reply": "Dat klinkt als verraad, maar het is bedoeld om levens te redden."
+      }
+     ]
+    },
+    {
+     "title": "De spullen van de tempel",
+     "ref": "Jeremia 27:16-22",
+     "icon": "house",
+     "place": "Babel",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Babel heeft al voorwerpen uit de tempel meegenomen. Profeten zeggen dat die nu snel terugkomen. Jeremia zegt: geloof dat niet."
+      },
+      {
+       "k": "text",
+       "text": "Ook de voorwerpen die er nog zijn, gaan naar Babel. Daar blijven ze tot God er weer naar omziet. Dan brengt Hij ze terug."
+      },
+      {
+       "k": "ask",
+       "q": "Wat zegt God over de tempelvoorwerpen?",
+       "options": [
+        "Ze komen binnen enkele dagen allemaal terug",
+        "Ze zijn voor altijd verloren",
+        "Ook de rest gaat naar Babel, en later brengt Hij ze terug"
+       ],
+       "answer": 2,
+       "reply": "Er is slecht nieuws voor nu en hoop voor later."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-jeremia_27_volgorde",
+   "q": "Zet de stappen van Jeremia 27 in de goede volgorde",
+   "items": [
+    "Jeremia doet een juk om",
+    "Boodschap voor de buurvolken",
+    "Raad aan koning Zedekia",
+    "Woord over de tempelvoorwerpen"
+   ],
+   "exp": "Eerst het teken (1-2), dan de volken (3-11), de koning (12-15) en de priesters en het volk (16-22).",
+   "passage": {
+    "chapter": 27,
+    "from": 1,
+    "to": 22
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk hoe vaak Jeremia waarschuwt om niet te luisteren. Naar wie dan niet, en waarom?",
+   "passages": [
+    {
+     "chapter": 27,
+     "from": 8,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_27_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom is het woord van de andere profeten zo gevaarlijk?",
+   "options": [
+    "Het wekt valse hoop, waardoor mensen omkomen",
+    "Het is te lang om te onthouden",
+    "Het wordt alleen in Edom gehoord"
+   ],
+   "answer": 0,
+   "exp": "Wie hen gelooft, komt in opstand en verliest zijn land en leven (27:10, 27:15).",
+   "passage": {
+    "chapter": 27,
+    "from": 14,
+    "to": 15
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_27_waar",
+   "kind": "Waar of onwaar",
+   "q": "Volgens Jeremia blijft Babel voor altijd de baas.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Er komt een tijd dat ook Babel door anderen overheerst wordt (27:7).",
+   "passage": {
+    "chapter": 27,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_27_wie",
+   "kind": "Wie is het?",
+   "q": "Aan wie geeft God in deze tijd de macht over de landen?",
+   "options": [
+    "Aan de koning van Moab",
+    "Aan Nebukadnezar, de koning van Babel",
+    "Aan de profeten in Jeruzalem"
+   ],
+   "answer": 1,
+   "exp": "God zegt dat Hij de landen aan Nebukadnezar geeft (27:6).",
+   "passage": {
+    "chapter": 27,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jeremia_27_koppel",
+   "pairs": [
+    [
+     "Het juk",
+     "Babel dienen"
+    ],
+    [
+     "De gezanten",
+     "nemen de boodschap mee naar hun koning"
+    ],
+    [
+     "De andere profeten",
+     "zeggen: dien Babel niet"
+    ]
+   ],
+   "exp": "Het juk, de boden en de profeten vormen samen de situatie van dit hoofdstuk (27:2-9).",
+   "passage": {
+    "chapter": 27,
+    "from": 2,
+    "to": 9
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "De voorwerpen komen thuis",
+   "body": "Het boek Ezra vertelt hoe de Perzische koning Kores later de tempelvoorwerpen teruggeeft. Ze gaan met de ballingen mee naar Jeruzalem.",
+   "passages": [
+    {
+     "book": "Ezra",
+     "chapter": 1,
+     "from": 7,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Soms is meebuigen wijzer dan vechten. Bij welke situatie in jouw leven zou dat kunnen spelen?"
+  }
+ ]
+}

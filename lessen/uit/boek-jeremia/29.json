@@ -1,0 +1,318 @@
+{
+ "title": "Een brief aan de ballingen",
+ "chapter": 29,
+ "book": "Jeremia",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Post naar Babel",
+   "body": "Een deel van het volk woont gedwongen in Babel. Daar zeggen profeten dat het niet lang zal duren. Jeremia is in Jeruzalem en schrijft de ballingen een brief.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Ballingen",
+     "value": "Mensen die uit hun land zijn weggevoerd"
+    },
+    {
+     "icon": "scroll",
+     "label": "De brief",
+     "value": "Gaat naar de oudsten, priesters, profeten en het volk"
+    },
+    {
+     "icon": "road",
+     "label": "Bezorgers",
+     "value": "Elasa en Gemarja, gestuurd door koning Zedekia"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jeremia_29_context",
+   "kind": "Meerkeuze",
+   "q": "Voor wie is de brief van Jeremia bedoeld?",
+   "options": [
+    "Voor de mensen die naar Babel zijn weggevoerd",
+    "Voor de koning van Egypte",
+    "Voor de priesters die in Jeruzalem dienen"
+   ],
+   "answer": 0,
+   "exp": "De brief gaat naar iedereen die uit Jeruzalem naar Babel is weggevoerd (29:1).",
+   "passage": {
+    "chapter": 29,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jeremia 29",
+   "scenes": [
+    {
+     "title": "Ga er wonen",
+     "ref": "Jeremia 29:1-9",
+     "icon": "house",
+     "place": "Babel",
+     "visual": "map",
+     "mapPlaces": [
+      "Jeruzalem"
+     ],
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt tegen de ballingen: bouw huizen, plant tuinen en eet ervan. Trouw, krijg kinderen en word talrijker. Jullie blijven dus lang."
+      },
+      {
+       "k": "text",
+       "text": "Zoek ook het goede voor de stad waar jullie nu wonen. Bid voor haar. Gaat het de stad goed, dan gaat het ook jullie goed."
+      },
+      {
+       "k": "text",
+       "text": "Laat je niet bedriegen door profeten die iets anders beweren. God heeft hen niet gestuurd."
+      },
+      {
+       "k": "ask",
+       "q": "Wat moeten de ballingen voor de stad Babel doen?",
+       "options": [
+        "Er zo snel mogelijk uit vluchten",
+        "Het goede voor haar zoeken en voor haar bidden",
+        "Een opstand tegen haar beginnen"
+       ],
+       "answer": 1,
+       "reply": "Zelfs voor de stad van de vijand mogen ze bidden."
+      }
+     ]
+    },
+    {
+     "title": "Na zeventig jaar",
+     "ref": "Jeremia 29:10-14",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Pas na zeventig jaar brengt God het volk terug. Dat is een heel lange tijd, langer dan de meeste mensen kunnen wachten."
+      },
+      {
+       "k": "text",
+       "text": "Toch heeft God hen niet opgegeven. Zijn plannen met dit volk in ballingschap zijn gericht op vrede, niet op onheil. Hij geeft hun toekomst en hoop."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 29,
+        "from": 11,
+        "to": 11
+       }
+      },
+      {
+       "k": "text",
+       "text": "Ze mogen Hem aanroepen en bidden, en Hij zal luisteren. Wie Hem met heel zijn hart zoekt, zal Hem vinden, ook ver van de tempel."
+      },
+      {
+       "k": "ask",
+       "q": "Tegen wie spreekt God over plannen van vrede en hoop?",
+       "options": [
+        "Tegen de koning van Babel",
+        "Tegen de profeten die snel herstel beloven",
+        "Tegen het volk dat in ballingschap leeft"
+       ],
+       "answer": 2,
+       "reply": "Het is eerst een woord voor mensen die lang moeten wachten."
+      }
+     ]
+    },
+    {
+     "title": "Wie in Jeruzalem bleef",
+     "ref": "Jeremia 29:15-23",
+     "icon": "warning",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Voor de koning en de mensen in Jeruzalem klinkt oordeel. Zij zijn als de slechte vijgen, omdat ze niet wilden luisteren."
+      },
+      {
+       "k": "text",
+       "text": "In Babel noemt God twee profeten, Achab en Zedekia. Zij spreken leugens in zijn naam en plegen overspel. De koning van Babel zal hen doden."
+      }
+     ]
+    },
+    {
+     "title": "Een boze brief terug",
+     "ref": "Jeremia 29:24-32",
+     "icon": "scroll",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Semaja, een man in Babel, schrijft naar Jeruzalem. Hij wil dat de priester Zefanja Jeremia opsluit, omdat Jeremia zegt dat het lang zal duren."
+      },
+      {
+       "k": "text",
+       "text": "Zefanja leest de brief aan Jeremia voor. God zegt dat Semaja niet door Hem gestuurd is en het herstel niet zal meemaken."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom is Semaja boos op Jeremia?",
+       "options": [
+        "Jeremia heeft geschreven dat de ballingschap lang zal duren",
+        "Jeremia is zonder afscheid naar Babel verhuisd",
+        "Jeremia wil zelf priester in de tempel worden"
+       ],
+       "answer": 0,
+       "reply": "Semaja wil een andere boodschap horen dan God geeft."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Gedachtegang",
+   "title": "De weg van de brief",
+   "focus": [
+    "Jeruzalem",
+    "Babel"
+   ],
+   "notes": {
+    "Jeruzalem": "Hier schrijft Jeremia zijn brief (29:1).",
+    "Babel": "Hier wonen de ballingen die de brief krijgen (29:4)."
+   },
+   "tasks": [
+    {
+     "q": "Waar moeten de lezers huizen bouwen en tuinen planten?",
+     "place": "Babel",
+     "exp": "Ze blijven lang in Babel, dus mogen ze er echt gaan wonen (29:4-5)."
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-jeremia_29_volgorde",
+   "q": "Zet de stappen van Jeremia 29 in de goede volgorde",
+   "items": [
+    "Bouw huizen en bid voor de stad",
+    "Na zeventig jaar komt de terugkeer",
+    "Oordeel over wie in Jeruzalem bleef",
+    "Semaja klaagt over Jeremia"
+   ],
+   "exp": "Eerst de opdracht (4-9), dan de belofte (10-14), het oordeel (15-23) en Semaja (24-32).",
+   "passage": {
+    "chapter": 29,
+    "from": 4,
+    "to": 32
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees vers 11 samen met vers 10. Wie krijgt de belofte, en hoe lang moet die persoon wachten?",
+   "passages": [
+    {
+     "chapter": 29,
+     "from": 4,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_29_denk",
+   "kind": "Denkvraag",
+   "q": "Wat betekent de belofte van hoop voor de eerste lezers?",
+   "options": [
+    "Alles komt morgen al goed",
+    "God heeft een toekomst voor zijn volk, ook al duurt het lang",
+    "Iedere balling wordt rijk en machtig"
+   ],
+   "answer": 1,
+   "exp": "De belofte staat naast de zeventig jaar. Het is hoop op lange termijn voor het volk (29:10-11).",
+   "passage": {
+    "chapter": 29,
+    "from": 10,
+    "to": 11
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_29_waar",
+   "kind": "Waar of onwaar",
+   "q": "De ballingen moeten in Babel niets opbouwen, omdat ze snel weer weggaan.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Ze moeten juist huizen bouwen en tuinen planten (29:5).",
+   "passage": {
+    "chapter": 29,
+    "from": 5,
+    "to": 5
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_29_bid",
+   "kind": "Meerkeuze",
+   "q": "Waarom is bidden voor de stad ook goed voor de ballingen?",
+   "options": [
+    "Dan hoeven zij niet meer te werken",
+    "Dan mogen zij de volgende dag naar huis",
+    "Als het de stad goed gaat, gaat het hun ook goed"
+   ],
+   "answer": 2,
+   "exp": "De vrede van de stad is ook hun vrede (29:7).",
+   "passage": {
+    "chapter": 29,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jeremia_29_koppel",
+   "pairs": [
+    [
+     "Huizen bouwen",
+     "opdracht aan de ballingen"
+    ],
+    [
+     "Zeventig jaar",
+     "daarna volgt de terugkeer"
+    ],
+    [
+     "Semaja",
+     "klaagt over Jeremia"
+    ]
+   ],
+   "exp": "Drie punten uit de brief en de reactie erop (29:5, 29:10, 29:27).",
+   "passage": {
+    "chapter": 29,
+    "from": 5,
+    "to": 10
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Vers 11 in zijn verband",
+   "body": "Vers 11 wordt vaak los aangehaald. Het is eerst gezegd tegen ballingen in Babel, die nog jaren moesten wachten. Wie het vandaag leest, ziet hoe trouw God voor zijn volk zorgt."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Voor welke plek, waar je misschien niet zelf voor koos, zou jij het goede kunnen zoeken?"
+  }
+ ]
+}

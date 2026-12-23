@@ -1,0 +1,31 @@
+{"title":"Een familie die woord houdt","chapter":35,"book":"Jeremia","steps":[
+{"t":"info","stage":"Context","title":"Terug in de tijd","body":"Dit verhaal speelt eerder dan het vorige: in de dagen van koning Jojakim. God gebruikt een familie als voorbeeld voor heel Juda.","facts":[
+{"icon":"family","label":"Rechabieten","value":"Een familie die leefde naar de regels van haar voorvader Jonadab"},
+{"icon":"house","label":"Hun leven","value":"Zij woonden in tenten"},
+{"icon":"crown","label":"Jojakim","value":"Koning van Juda, zoon van Josia"}]},
+{"t":"mc","stage":"Context","id":"boek-jeremia_35_context","kind":"Meerkeuze","q":"Wie zijn de Rechabieten?","options":["De priesters die de tempel bewaken","Een familie met regels van haar voorvader","Soldaten uit het leger van Babel"],"answer":1,"exp":"Zij houden zich aan wat hun voorvader Jonadab hun heeft opgedragen (35:6).","passage":{"chapter":35,"from":6,"to":7}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Jeremia 35","scenes":[
+{"title":"Wijn in de tempel","ref":"Jeremia 35:1-5","icon":"food","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"God geeft Jeremia een opvallende opdracht. Hij moet de Rechabieten in een kamer van de tempel brengen en hun wijn aanbieden."},
+{"k":"text","text":"Jeremia haalt de hele familie op. Hij zet kannen vol wijn en bekers voor hen neer en zegt: drink."}]},
+{"title":"Een duidelijk nee","ref":"Jeremia 35:6-11","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"De Rechabieten weigeren. Hun voorvader Jonadab heeft gezegd: drink nooit wijn, ook je kinderen niet."},
+{"k":"text","text":"Ze mochten ook geen huizen bouwen, niets zaaien en geen wijngaard hebben. Ze moesten in tenten wonen. Daar hebben ze zich altijd aan gehouden."},
+{"k":"text","text":"Nu zijn ze wel in Jeruzalem, omdat ze gevlucht zijn voor de legers die het land binnenkwamen."},
+{"k":"ask","q":"Waarom drinken de Rechabieten de wijn niet?","options":["Zij houden zich aan wat hun voorvader vroeg","Zij denken dat de wijn bedorven is","De koning heeft wijn verboden"],"answer":0,"reply":"Zelfs als een profeet de wijn in de tempel aanbiedt, blijven ze bij hun regel."}]},
+{"title":"De les voor Juda","ref":"Jeremia 35:12-17","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Nu krijgt Jeremia een boodschap voor de mensen van Juda. Kijk naar deze familie: zij luisteren naar hun voorvader."},
+{"k":"text","text":"Maar God zelf heeft steeds weer gesproken en profeten gestuurd. Zij riepen: stop met het kwaad en dien geen andere goden. Het volk luisterde niet."},
+{"k":"verse","passage":{"chapter":35,"from":16,"to":16}},
+{"k":"ask","q":"Waar draait de vergelijking om?","options":["Iedereen moet voortaan in tenten wonen","De familie luistert naar een mens, het volk niet naar God","Wijn drinken is de grootste fout van Juda"],"answer":1,"reply":"Het gaat niet om de wijn zelf. Het gaat om trouw en luisteren."}]},
+{"title":"Een belofte voor de familie","ref":"Jeremia 35:18-19","icon":"family","place":null,"visual":"none","beats":[
+{"k":"text","text":"Over Juda zegt God dat het aangekondigde onheil komt. Voor de Rechabieten heeft Hij een ander woord."},
+{"k":"text","text":"Omdat zij hun voorvader gehoorzaam waren, zal er altijd iemand uit de familie van Jonadab zijn die voor God staat, dat wil zeggen: Hem dient."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-jeremia_35_volgorde","q":"Zet het verhaal van de Rechabieten in volgorde","items":["Jeremia brengt de familie naar de tempel","De familie weigert de wijn","God spreekt over de mensen van Juda","De familie krijgt een belofte"],"exp":"Eerst de uitnodiging (3-5), dan de weigering (6), de les voor Juda (12-17) en de belofte (18-19).","passage":{"chapter":35,"from":3,"to":19}},
+{"t":"read","stage":"Lezen","wise":"Let in vers 14 en 15 op het verschil: wat doet de familie, en wat doet het volk met Gods woorden?","passages":[{"chapter":35,"from":5,"to":8},{"chapter":35,"from":13,"to":19}]},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_35_profeten","kind":"Meerkeuze","q":"Wat vroegen de profeten die God stuurde aan het volk?","options":["Om in tenten te gaan wonen","Om een sterker leger te vormen","Om te stoppen met kwaad en andere goden"],"answer":2,"exp":"Zij riepen op om terug te komen van de slechte weg en geen andere goden te dienen (35:15).","passage":{"chapter":35,"from":15,"to":15}},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_35_waar","kind":"Waar of onwaar","q":"God vraagt in dit hoofdstuk aan alle mensen om geen wijn meer te drinken.","options":["Waar","Onwaar"],"answer":1,"exp":"De wijnregel was van Jonadab voor zijn eigen familie. God prijst vooral hun trouw.","passage":{"chapter":35,"from":14,"to":14}},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_35_denk","kind":"Denkvraag","q":"Waarom laat God Jeremia juist deze proef doen?","options":["Om met een zichtbaar voorbeeld te laten zien wat trouw is","Om te ontdekken of de wijn in de tempel goed is","Om de familie de stad uit te jagen"],"answer":0,"exp":"Het voorbeeld maakt de boodschap duidelijk: trouw kan wel, maar Juda luistert niet (35:13-16).","passage":{"chapter":35,"from":13,"to":16}},
+{"t":"match","stage":"Begrip","id":"boek-jeremia_35_koppel","pairs":[["Jonadab","gaf de regels aan zijn nakomelingen"],["De Rechabieten","zeggen nee tegen de wijn"],["De mensen van Juda","luisteren niet naar God"]],"exp":"Zie vers 6 voor Jonadab en de weigering, en vers 16 voor het volk.","passage":{"chapter":35,"from":6,"to":8}},
+{"t":"info","stage":"Verdieping","title":"Jonadab komt vaker voor","body":"Jonadab, de zoon van Rechab, staat ook in een ouder verhaal. Hij rijdt mee op de wagen van koning Jehu, die optreedt tegen de dienst aan de god Baäl.","passages":[{"book":"2 Koningen","chapter":10,"from":15,"to":16},{"book":"2 Koningen","chapter":10,"from":23,"to":23}]},
+{"t":"reflect","stage":"Verdieping","q":"De Rechabieten kregen hun regels van een voorvader. Welke goede gewoonte heb jij van iemand meegekregen?"}]}

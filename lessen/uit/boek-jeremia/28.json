@@ -1,0 +1,291 @@
+{
+ "title": "Profeet tegen profeet",
+ "chapter": 28,
+ "book": "Jeremia",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Twee boodschappen",
+   "body": "Jeremia draagt een juk om zijn nek. Daarmee zegt hij: dien de koning van Babel. In de tempel staat dan een andere profeet op, Hananja uit Gibeon.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Hananja",
+     "value": "Een profeet die snel herstel belooft"
+    },
+    {
+     "icon": "road",
+     "label": "Het juk",
+     "value": "Teken dat de volken Babel moeten dienen"
+    },
+    {
+     "icon": "question",
+     "label": "De vraag",
+     "value": "Wie spreekt echt namens God?"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jeremia_28_context",
+   "kind": "Meerkeuze",
+   "q": "Wat wil Jeremia zeggen met het juk om zijn nek?",
+   "options": [
+    "Dat de volken de koning van Babel moeten dienen",
+    "Dat hij als boer op het land gaat werken",
+    "Dat de tempel nieuwe dieren nodig heeft"
+   ],
+   "answer": 0,
+   "exp": "Het juk is een teken van onderwerping aan Babel (28:14).",
+   "passage": {
+    "chapter": 28,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jeremia 28",
+   "scenes": [
+    {
+     "title": "Goed nieuws",
+     "ref": "Jeremia 28:1-4",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Hananja spreekt in de tempel, waar de priesters en het volk bij zijn. Hij zegt dat God het juk van Babel heeft gebroken."
+      },
+      {
+       "k": "text",
+       "text": "Binnen twee jaar komen volgens hem de tempelvoorwerpen terug. Ook koning Jechonia en de weggevoerden keren dan terug."
+      },
+      {
+       "k": "ask",
+       "q": "Wat belooft Hananja?",
+       "options": [
+        "Een lang verblijf in Babel",
+        "Een snelle terugkeer binnen twee jaar",
+        "Een nieuwe tempel in Gibeon"
+       ],
+       "answer": 1,
+       "reply": "Dit is wat iedereen graag wil horen."
+      }
+     ]
+    },
+    {
+     "title": "Amen, maar",
+     "ref": "Jeremia 28:5-9",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jeremia antwoordt verrassend: amen, moge God dat doen. Hij zou zelf ook blij zijn als het gebeurde."
+      },
+      {
+       "k": "text",
+       "text": "Toch waarschuwt hij. Profeten van vroeger spraken vaak over oorlog en onheil. Wie vrede belooft, blijkt pas echt gestuurd als zijn woord uitkomt."
+      },
+      {
+       "k": "ask",
+       "q": "Wanneer blijkt volgens Jeremia dat een vredesprofeet echt gestuurd is?",
+       "options": [
+        "Als hij luid genoeg spreekt",
+        "Als het volk hem gelooft",
+        "Als zijn woord ook echt uitkomt"
+       ],
+       "answer": 2,
+       "reply": "Jeremia laat de tijd beslissen."
+      }
+     ]
+    },
+    {
+     "title": "Het juk gebroken",
+     "ref": "Jeremia 28:10-11",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Hananja neemt het juk van Jeremia's nek en breekt het. Zo zal God binnen twee jaar het juk van Babel breken, zegt hij."
+      },
+      {
+       "k": "text",
+       "text": "Jeremia gaat niet met hem vechten. Hij gaat zijn weg."
+      }
+     ]
+    },
+    {
+     "title": "Een ijzeren juk",
+     "ref": "Jeremia 28:12-17",
+     "icon": "scroll",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Later krijgt Jeremia een woord van God voor Hananja. Het houten juk is gebroken, maar nu komt er een ijzeren juk."
+      },
+      {
+       "k": "text",
+       "text": "God heeft Hananja niet gestuurd. Daardoor vertrouwt het volk op een leugen. Jeremia kondigt aan dat Hananja dat jaar zal sterven."
+      },
+      {
+       "k": "text",
+       "text": "Zo gebeurt het: Hananja sterft nog datzelfde jaar."
+      },
+      {
+       "k": "ask",
+       "q": "Wat betekent het ijzeren juk?",
+       "options": [
+        "De macht van Babel is niet te breken door Hananja's woord",
+        "Jeremia gaat werken als smid",
+        "De weggevoerden komen nu meteen thuis"
+       ],
+       "answer": 0,
+       "reply": "Wie het houten teken breekt, verandert Gods plan niet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-jeremia_28_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "Hananja belooft snel herstel",
+    "Jeremia zegt: moge het zo zijn",
+    "Hananja breekt het juk",
+    "Jeremia spreekt over een ijzeren juk"
+   ],
+   "exp": "De belofte (1-4), het antwoord (5-9), het gebroken juk (10-11) en Gods antwoord (12-14).",
+   "passage": {
+    "chapter": 28,
+    "from": 1,
+    "to": 14
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vergelijk de twee profeten. Wie handelt meteen, en wie wacht op een woord van God?",
+   "passages": [
+    {
+     "chapter": 28,
+     "from": 5,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_28_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom is Hananja's boodschap zo schadelijk?",
+   "options": [
+    "Ze brengt het volk ertoe op een leugen te vertrouwen",
+    "Ze is moeilijk te verstaan voor gewone mensen",
+    "Ze gaat alleen over de priesters"
+   ],
+   "answer": 0,
+   "exp": "Jeremia zegt dat Hananja het volk op een leugen heeft laten vertrouwen (28:15).",
+   "passage": {
+    "chapter": 28,
+    "from": 15,
+    "to": 15
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_28_waar",
+   "kind": "Waar of onwaar",
+   "q": "Jeremia hoopt dat de weggevoerden nooit terugkomen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij zegt amen op de wens dat ze terugkomen. Hij twijfelt alleen of God dit nu belooft (28:6).",
+   "passage": {
+    "chapter": 28,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_28_wie",
+   "kind": "Wie is het?",
+   "q": "Wie breekt het juk van Jeremia's nek?",
+   "options": [
+    "De priester Zefanja",
+    "Koning Zedekia",
+    "De profeet Hananja"
+   ],
+   "answer": 2,
+   "exp": "Hananja breekt het juk als teken van zijn eigen belofte (28:10).",
+   "passage": {
+    "chapter": 28,
+    "from": 10,
+    "to": 10
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jeremia_28_koppel",
+   "pairs": [
+    [
+     "Houten juk",
+     "door Hananja gebroken"
+    ],
+    [
+     "IJzeren juk",
+     "Gods antwoord aan Hananja"
+    ],
+    [
+     "Twee jaar",
+     "de termijn die Hananja noemt"
+    ]
+   ],
+   "exp": "Het juk en de termijn staan centraal in de botsing tussen de twee profeten (28:10-14).",
+   "passage": {
+    "chapter": 28,
+    "from": 10,
+    "to": 14
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Hoe herken je een profeet?",
+   "body": "In de wet van Mozes staat al een toets: komt een woord dat in Gods naam is gezegd niet uit, dan komt het niet van de HEER. Jeremia's antwoord sluit daarbij aan.",
+   "passages": [
+    {
+     "book": "Deuteronomium",
+     "chapter": 18,
+     "from": 21,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Hoe ga jij om met een boodschap die heel goed klinkt? Wat helpt je om te toetsen of ze klopt?"
+  }
+ ]
+}

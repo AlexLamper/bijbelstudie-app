@@ -1,0 +1,30 @@
+{"title":"Slechte herders, valse profeten","chapter":23,"book":"Jeremia","steps":[
+{"t":"info","stage":"Context","title":"Wie leidt het volk?","body":"Na de koningen uit hoofdstuk 22 komt nu de vraag naar alle leiders. Jeremia spreekt over herders en over profeten.","facts":[{"icon":"people","label":"Herders","value":"Een beeld voor koningen en leiders die voor het volk zorgen"},{"icon":"warning","label":"Valse profeet","value":"Iemand die zegt namens God te spreken, maar niet gezonden is"},{"icon":"crown","label":"Spruit","value":"Een nieuwe scheut, hier een nakomeling van koning David"}]},
+{"t":"mc","stage":"Context","id":"boek-jeremia_23_context","kind":"Meerkeuze","q":"Wie worden met herders bedoeld?","options":["Alleen mensen die echte schapen houden","De leiders die voor het volk moeten zorgen","De vijanden uit het noorden"],"answer":1,"exp":"Het volk is als een kudde, de leiders zijn als herders.","passage":{"chapter":23,"from":2,"to":2}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jeremia 23","scenes":[
+{"title":"Herders die verstrooien","ref":"Jeremia 23:1-4","icon":"people","place":null,"visual":"none","beats":[
+{"k":"text","text":"De leiders hebben Gods schapen verjaagd en niet voor hen gezorgd. God roept hen ter verantwoording."},
+{"k":"text","text":"Zelf zal Hij de overgebleven schapen verzamelen en terugbrengen. Hij geeft hun herders die wel goed zorgen."}]},
+{"title":"Een rechtvaardige koning","ref":"Jeremia 23:5-8","icon":"crown","place":null,"visual":"none","beats":[
+{"k":"text","text":"God belooft een nakomeling van David, een rechtvaardige Spruit. Hij zal als koning wijs regeren en recht doen."},
+{"k":"verse","passage":{"chapter":23,"from":6,"to":6}},
+{"k":"ask","q":"Wat voor koning belooft God?","options":["Een koning die recht en gerechtigheid doet","Een koning die vooral rijk wordt","Een koning uit Babel"],"answer":0,"reply":"Dat is het tegenbeeld van de koningen uit het vorige hoofdstuk."}]},
+{"title":"Vrede die er niet is","ref":"Jeremia 23:9-22","icon":"warning","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"Over de profeten is Jeremia diep geschokt. Profeten en priesters zijn huichelaars. De profeten van Jeruzalem plegen overspel, liegen en steunen wie kwaad doen."},
+{"k":"text","text":"Zij beloven vrede aan mensen die God verachten: jullie zal niets overkomen. God zegt: Ik heb hen niet gezonden."},
+{"k":"text","text":"Waren zij echt bij Hem te rade gegaan, dan hadden zij het volk opgeroepen om van het kwaad terug te keren."},
+{"k":"ask","q":"Waaraan zou je een echte profeet hier herkennen?","options":["Hij belooft altijd vrede","Hij roept mensen weg van het kwaad","Hij vertelt de mooiste dromen"],"answer":1,"reply":"Gods woord laat mensen niet rustig doorgaan met wat verkeerd is."}]},
+{"title":"Stro en graan","ref":"Jeremia 23:23-32","icon":"grain","place":null,"visual":"none","beats":[
+{"k":"text","text":"God is niet alleen dichtbij, maar ook ver: niemand kan zich voor Hem verbergen. Hij vult hemel en aarde."},
+{"k":"text","text":"Sommigen roepen: ik heb gedroomd. Wat heeft stro met graan te maken, vraagt God. Zijn woord is als vuur en als een hamer die rots breekt."},
+{"k":"verse","passage":{"chapter":23,"from":29,"to":29}}]},
+{"title":"De last van de HEER","ref":"Jeremia 23:33-40","icon":"book","place":null,"visual":"none","beats":[
+{"k":"text","text":"Mensen vragen spottend of uit gewoonte naar de last van de HEER. Dat woord betekent ook een boodschap van een profeet."},
+{"k":"text","text":"God verbiedt die uitdrukking, omdat zij zijn woorden verdraaien. Ze moeten gewoon vragen wat de HEER heeft gezegd."}]}]},
+{"t":"read","stage":"Lezen","wise":"Onderstreep in gedachten wat de valse profeten zeggen en wat God over hen zegt.","passages":[{"chapter":23,"from":16,"to":29}]},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_23_herders","kind":"Meerkeuze","q":"Wat doet God omdat de herders hun werk niet doen?","options":["Hij verzamelt zelf zijn schapen en geeft betere herders","Hij laat de kudde voorgoed aan haar lot over","Hij maakt van de profeten de nieuwe koningen"],"answer":0,"exp":"God neemt het zelf op zich en zorgt voor nieuwe herders.","passage":{"chapter":23,"from":3,"to":4}},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_23_waar","kind":"Waar of onwaar","q":"De profeten die vrede beloven, zijn volgens dit hoofdstuk door God gestuurd.","options":["Waar","Onwaar"],"answer":1,"exp":"God zegt dat Hij hen niet heeft gezonden en niet tot hen heeft gesproken.","passage":{"chapter":23,"from":21,"to":21}},
+{"t":"mc","stage":"Begrip","id":"boek-jeremia_23_denk","kind":"Denkvraag","q":"Waarom is een mooie boodschap die niet waar is zo gevaarlijk?","options":["Mensen gaan rustig door met kwaad en keren niet om","Mensen worden er verdrietig van en doen niets meer","Niemand wil naar een mooie boodschap luisteren"],"answer":0,"exp":"De valse profeten sterken kwaaddoeners, zodat zij zich niet bekeren.","passage":{"chapter":23,"from":14,"to":17}},
+{"t":"match","stage":"Begrip","id":"boek-jeremia_23_koppel","pairs":[["Stro en graan","droom tegenover Gods woord"],["Vuur en hamer","de kracht van Gods woord"],["Spruit","koning uit het huis van David"]],"exp":"Drie beelden die de kern van het hoofdstuk dragen.","passage":{"chapter":23,"from":5,"to":29}},
+{"t":"info","stage":"Verdieping","title":"De goede herder","body":"Jezus noemt zichzelf later de goede herder, die zijn leven geeft voor de schapen. Veel christenen zien in de beloofde koning uit Davids huis ook Jezus.","passages":[{"book":"Johannes","chapter":10,"from":11,"to":11}]},
+{"t":"reflect","stage":"Verdieping","q":"Niet alles wat prettig klinkt is waar. Hoe toets jij wat je hoort over God of over het leven?"}]}

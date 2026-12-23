@@ -1,0 +1,351 @@
+{
+ "title": "Een verbond en een complot",
+ "chapter": 11,
+ "book": "Jeremia",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het verbond",
+   "body": "God sloot met Israël een verbond: een vaste band met beloften en plichten. In dit hoofdstuk moet Jeremia het volk daaraan herinneren. Hier beginnen ook zijn persoonlijke klachten.",
+   "facts": [
+    {
+     "icon": "scroll",
+     "label": "Verbond",
+     "value": "Een plechtige afspraak tussen God en zijn volk"
+    },
+    {
+     "icon": "road",
+     "label": "IJzeroven",
+     "value": "Beeld voor de zware tijd in Egypte"
+    },
+    {
+     "icon": "house",
+     "label": "Anathoth",
+     "value": "De plaats waar Jeremia vandaan komt"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Een nieuw deel",
+   "body": "Je begint aan deel 2. Jeremia spreekt niet alleen tot het volk, maar ook openlijk met God over zijn eigen nood.",
+   "current": 1,
+   "parts": [
+    {
+     "icon": "warning",
+     "title": "Roeping en aanklacht",
+     "range": "1-10",
+     "desc": "Jeremia wordt geroepen en klaagt het volk aan."
+    },
+    {
+     "icon": "pray",
+     "title": "De confessies",
+     "range": "11-20",
+     "desc": "Jeremia's klachten, de gordel en de pottenbakker."
+    },
+    {
+     "icon": "crown",
+     "title": "Koningen en herstel",
+     "range": "21-33",
+     "desc": "Woorden over de koningen en een nieuw verbond."
+    },
+    {
+     "icon": "scroll",
+     "title": "Belegering en val",
+     "range": "34-45",
+     "desc": "De boekrol, de put en de vlucht naar Egypte."
+    },
+    {
+     "icon": "people",
+     "title": "Over de volken",
+     "range": "46-52",
+     "desc": "Woorden tegen de volken en de val van Jeruzalem."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jeremia_11_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is een verbond in de Bijbel?",
+   "options": [
+    "Een lied dat in de tempel klinkt",
+    "Een vaste band met beloften en plichten",
+    "Een belasting voor de koning"
+   ],
+   "answer": 1,
+   "exp": "In dit verbond belooft God iets en vraagt Hij gehoorzaamheid (vers 4).",
+   "passage": {
+    "chapter": 11,
+    "from": 4,
+    "to": 4
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jeremia 11",
+   "scenes": [
+    {
+     "title": "Herinner je de afspraak",
+     "ref": "Jeremia 11:1-8",
+     "icon": "scroll",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jeremia moet in Juda en Jeruzalem de woorden van het verbond laten horen."
+      },
+      {
+       "k": "text",
+       "text": "Bij de uittocht uit Egypte zei God: luister naar Mij, dan zijn jullie mijn volk en ben Ik jullie God. Zo krijgen jullie een land vol melk en honing."
+      },
+      {
+       "k": "text",
+       "text": "Jeremia antwoordt: Amen. Dat betekent: zo is het, dat mag gebeuren."
+      },
+      {
+       "k": "text",
+       "text": "Maar de voorouders luisterden niet. Ieder volgde zijn eigen hart."
+      }
+     ]
+    },
+    {
+     "title": "Het verbond gebroken",
+     "ref": "Jeremia 11:9-17",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu doen de mensen hetzelfde. Ze lopen achter andere goden aan. Juda heeft evenveel goden als steden, en in Jeruzalem staan overal altaren voor Baäl, een afgod."
+      },
+      {
+       "k": "text",
+       "text": "Als het misgaat, zullen ze tot die goden roepen, maar die kunnen niet redden. Jeremia mag niet voor het volk bidden."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom kunnen die andere goden niet helpen in de nood?",
+       "options": [
+        "Ze wonen te ver van Jeruzalem",
+        "Ze luisteren alleen naar priesters",
+        "Ze zijn niet in staat om te verlossen"
+       ],
+       "answer": 2,
+       "reply": "Vers 12 zegt dat zij op het moment van de ramp niet kunnen redden."
+      },
+      {
+       "k": "text",
+       "text": "Het volk was als een groene olijfboom met mooie vruchten. Nu gaat het vuur erin en breken de takken."
+      }
+     ]
+    },
+    {
+     "title": "Een plan tegen Jeremia",
+     "ref": "Jeremia 11:18-20",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan wordt het persoonlijk. God laat Jeremia zien dat mensen iets tegen hem beramen."
+      },
+      {
+       "k": "text",
+       "text": "Hij had niets gemerkt. Hij was als een lam dat naar de slacht wordt geleid. Ze willen dat zijn naam vergeten wordt."
+      },
+      {
+       "k": "text",
+       "text": "Jeremia legt zijn zaak bij God neer, de rechtvaardige Rechter die het hart test."
+      },
+      {
+       "k": "ask",
+       "q": "Wat had Jeremia zelf van het plan gemerkt?",
+       "options": [
+        "Hij had het al lang zien aankomen",
+        "Niets, God moest het hem laten zien",
+        "Hij hoorde het van de koning"
+       ],
+       "answer": 1,
+       "reply": "Hij was zo argeloos als een lam."
+      }
+     ]
+    },
+    {
+     "title": "De mannen van Anathoth",
+     "ref": "Jeremia 11:21-23",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De mensen die dit willen, komen uit Anathoth, zijn eigen woonplaats."
+      },
+      {
+       "k": "text",
+       "text": "Ze zeggen: stop met profeteren in de naam van de HEER, anders sterf je door onze hand."
+      },
+      {
+       "k": "text",
+       "text": "God antwoordt dat Hij hen ter verantwoording zal roepen. Er komt zware straf over hen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Gedachtegang",
+   "title": "Dichtbij huis",
+   "focus": [
+    "Anathoth",
+    "Jeruzalem"
+   ],
+   "notes": {
+    "Anathoth": "Jeremia komt hiervandaan (1:1). Mannen uit deze plaats willen hem het zwijgen opleggen (11:21).",
+    "Jeruzalem": "Hier en in de steden van Juda moet Jeremia de woorden van het verbond uitroepen (11:6)."
+   },
+   "tasks": [
+    {
+     "q": "Uit welke plaats komen de mannen die Jeremia bedreigen?",
+     "place": "Anathoth",
+     "exp": "Vers 21 noemt de mannen van Anathoth."
+    },
+    {
+     "q": "In de straten van welke stad moet Jeremia roepen?",
+     "place": "Jeruzalem",
+     "exp": "Vers 6 noemt de straten van Jeruzalem."
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk in vers 4 wat God vraagt en wat Hij belooft. Lees daarna wat Jeremia in vers 18 tot en met 20 overkomt.",
+   "passages": [
+    {
+     "chapter": 11,
+     "from": 3,
+     "to": 5
+    },
+    {
+     "chapter": 11,
+     "from": 18,
+     "to": 20
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_11_lam",
+   "kind": "Waar of onwaar",
+   "q": "Jeremia wist vanaf het begin van het plan tegen hem.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij was argeloos als een lam. God maakte het hem bekend (vers 18-19).",
+   "passage": {
+    "chapter": 11,
+    "from": 18,
+    "to": 19
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_11_reden",
+   "kind": "Meerkeuze",
+   "q": "Wat willen de mannen van Anathoth van Jeremia?",
+   "options": [
+    "Dat hij ophoudt te profeteren",
+    "Dat hij hun priester wordt",
+    "Dat hij naar Egypte gaat"
+   ],
+   "answer": 0,
+   "exp": "Ze dreigen hem te doden als hij doorgaat (vers 21).",
+   "passage": {
+    "chapter": 11,
+    "from": 21,
+    "to": 21
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jeremia_11_zaak",
+   "kind": "Denkvraag",
+   "q": "Wat doet Jeremia met het onrecht tegen hem?",
+   "options": [
+    "Hij verzamelt mannen om terug te vechten",
+    "Hij legt zijn zaak bij God neer",
+    "Hij vraagt de koning om bewakers"
+   ],
+   "answer": 1,
+   "exp": "Hij vertrouwt zijn zaak toe aan God als rechter (vers 20).",
+   "passage": {
+    "chapter": 11,
+    "from": 20,
+    "to": 20
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jeremia_11_koppel",
+   "pairs": [
+    [
+     "De olijfboom",
+     "beeld voor het volk"
+    ],
+    [
+     "Het lam",
+     "beeld voor Jeremia"
+    ],
+    [
+     "De ijzeroven",
+     "beeld voor Egypte"
+    ]
+   ],
+   "exp": "Zie vers 16, 19 en 4.",
+   "passage": {
+    "chapter": 11,
+    "from": 4,
+    "to": 19
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Klagen bij God",
+   "body": "Jeremia vraagt om wraak. Dat klinkt scherp. Toch neemt hij het recht niet in eigen hand: hij legt het bij God. In de hoofdstukken hierna spreekt hij vaker zo openhartig. Die gedeelten heten de confessies.",
+   "facts": [
+    {
+     "icon": "pray",
+     "label": "Confessies",
+     "value": "Eerlijke klachten van Jeremia tegenover God"
+    },
+    {
+     "icon": "heart",
+     "label": "Nieren en hart",
+     "value": "Beeld voor het binnenste van een mens"
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wat doe jij met onrecht dat je niet zelf kunt oplossen?"
+  }
+ ]
+}
