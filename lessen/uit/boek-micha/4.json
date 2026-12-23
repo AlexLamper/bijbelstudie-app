@@ -103,7 +103,7 @@
       },
       {
        "k": "text",
-       "text": "Micha voegt toe: andere volken volgen nu nog elk hun eigen god. Wij kiezen ervoor de weg van de HEER te gaan, altijd."
+       "text": "Micha voegt toe: andere volken volgen elk hun eigen god. Wij gaan de weg van de HEER, voor altijd."
       },
       {
        "k": "ask",
@@ -136,11 +136,11 @@
       },
       {
        "k": "ask",
-       "q": "Met wie begint God zijn nieuwe volk?",
+       "q": "Van wie maakt God een sterk volk?",
        "options": [
-        "Met de sterkste soldaten",
-        "Met wie kreupel en verjaagd is",
-        "Met de rijkste families van de stad"
+        "Van de sterkste soldaten",
+        "Van wie kreupel en verjaagd is",
+        "Van de rijkste families van de stad"
        ],
        "answer": 1,
        "reply": "Niet de winnaars staan vooraan, maar de gekwetsten."
@@ -301,7 +301,7 @@
     "Daar werd te hard gewerkt, hier niet meer"
    ],
    "answer": 0,
-   "exp": "In hoofdstuk 2 verloren mensen akkers en huizen. Nu kan niemand hen meer opjagen (4:4).",
+   "exp": "In hoofdstuk 2 verloren mensen akkers en huizen. Dan jaagt niemand hen meer op (4:4).",
    "passage": {
     "chapter": 4,
     "from": 4,
@@ -337,7 +337,7 @@
    "t": "info",
    "stage": "Verdieping",
    "title": "Twee profeten, dezelfde woorden",
-   "body": "Het begin van dit hoofdstuk staat bijna gelijk ook bij Jesaja. Micha heeft er iets bij: de wijnstok en de vijgenboom. Bij hem krijgt de grote vrede tussen volken ook het gezicht van één gezin dat niet bang hoeft te zijn.",
+   "body": "Het begin van dit hoofdstuk staat bijna gelijk ook bij Jesaja. Micha heeft er iets bij: de wijnstok en de vijgenboom. Bij hem krijgt de grote vrede tussen volken ook het gezicht van gewone mensen die thuis niet bang hoeven te zijn.",
    "passages": [
     {
      "book": "Jesaja",

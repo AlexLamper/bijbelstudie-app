@@ -1,0 +1,271 @@
+{
+ "title": "Hout van de wijnstok",
+ "chapter": 15,
+ "book": "Ezechiël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een plant die vrucht moet geven",
+   "body": "Een wijnstok is de plant waar druiven aan groeien. Israël wordt in de Bijbel vaker met een wijnstok vergeleken. Ezechiël 15 kijkt niet naar de druiven, maar naar het hout.",
+   "facts": [
+    {
+     "icon": "grain",
+     "label": "Wijnstok",
+     "value": "De plant waar druiven aan groeien"
+    },
+    {
+     "icon": "search",
+     "label": "Gelijkenis",
+     "value": "Een beeld uit het gewone leven dat iets duidelijk maakt"
+    },
+    {
+     "icon": "house",
+     "label": "Voor wie",
+     "value": "Het beeld gaat over de inwoners van Jeruzalem"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-ezechiel_15_context",
+   "kind": "Meerkeuze",
+   "q": "Waar gaat het beeld van de wijnstok in dit hoofdstuk over?",
+   "options": [
+    "Over de koning van Babel",
+    "Over de inwoners van Jeruzalem",
+    "Over de priesters in Babel"
+   ],
+   "answer": 1,
+   "exp": "God past het beeld toe op de mensen van Jeruzalem.",
+   "passage": {
+    "chapter": 15,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Ezechiël 15",
+   "scenes": [
+    {
+     "title": "Wat kun je ermee?",
+     "ref": "Ezechiël 15:1-3",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God stelt Ezechiël een vraag: is het hout van een wijnstok beter dan ander hout uit het bos?"
+      },
+      {
+       "k": "text",
+       "text": "Je kunt er geen meubel of werkstuk van maken. Zelfs een pin om iets aan op te hangen lukt niet. Het hout is te zwak en te krom."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is het punt van deze vragen?",
+       "options": [
+        "Wijnhout is duur en bijzonder",
+        "Wijnhout is als hout bijna nergens voor te gebruiken",
+        "Wijnhout is geschikt om huizen mee te bouwen"
+       ],
+       "answer": 1,
+       "reply": "Een wijnstok is er om druiven te geven. Als hout heb je er weinig aan."
+      }
+     ]
+    },
+    {
+     "title": "In het vuur",
+     "ref": "Ezechiël 15:4-5",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Daarom gaat zulk hout in het vuur. Beide uiteinden verbranden en het midden raakt verschroeid."
+      },
+      {
+       "k": "text",
+       "text": "Gaaf was het al niet bruikbaar. Aangebrand is het dat nog veel minder."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 15,
+        "from": 5,
+        "to": 5
+       }
+      }
+     ]
+    },
+    {
+     "title": "Zo is het met de stad",
+     "ref": "Ezechiël 15:6-8",
+     "icon": "house",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt: zoals Ik wijnhout aan het vuur geef, zo geef Ik de inwoners van Jeruzalem over."
+      },
+      {
+       "k": "text",
+       "text": "Wie aan het ene vuur ontkomt, wordt door een ander vuur getroffen. Het land wordt woest, omdat het volk God ernstig ontrouw is geweest."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom zegt God dat dit gebeurt?",
+       "options": [
+        "Omdat het volk ernstig ontrouw is geweest",
+        "Omdat de oogst mislukt is",
+        "Omdat de stad te klein is geworden"
+       ],
+       "answer": 0,
+       "reply": "God noemt de ontrouw van het volk zelf als reden."
+      },
+      {
+       "k": "text",
+       "text": "En zo zullen zij weten dat Hij de HEER is."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-ezechiel_15_volgorde",
+   "q": "Zet de redenering van Ezechiël 15 in volgorde",
+   "items": [
+    "Van wijnhout kun je niets maken",
+    "Het wordt in het vuur gegooid",
+    "Aangebrand is het nog minder waard",
+    "Zo gaat het met de inwoners van Jeruzalem"
+   ],
+   "exp": "Eerst de vraag (2-3), dan het vuur (4), de conclusie (5) en de toepassing (6-8).",
+   "passage": {
+    "chapter": 15,
+    "from": 1,
+    "to": 8
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Het hoofdstuk is kort. Kijk waar het beeld ophoudt en de uitleg begint.",
+   "passages": [
+    {
+     "chapter": 15,
+     "from": 1,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_15_beeld",
+   "kind": "Denkvraag",
+   "q": "Wat zegt dit beeld tegen mensen die denken dat zij bijzonder zijn?",
+   "options": [
+    "Dat zij vanzelf beter zijn dan andere volken",
+    "Dat hun stad nooit kan vallen",
+    "Dat zij zonder vrucht niets hebben om zich op te beroemen"
+   ],
+   "answer": 2,
+   "exp": "Het hout zelf is niet beter dan ander hout. De waarde van een wijnstok ligt in de vrucht.",
+   "passage": {
+    "chapter": 15,
+    "from": 2,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_15_waar",
+   "kind": "Waar of onwaar",
+   "q": "Volgens dit hoofdstuk kun je van wijnhout goed gereedschap maken.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Je kunt er zelfs geen ophangpin van maken.",
+   "passage": {
+    "chapter": 15,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_15_vuur",
+   "kind": "Meerkeuze",
+   "q": "Wat gebeurt er met het hout nadat het in het vuur heeft gelegen?",
+   "options": [
+    "Het wordt harder en sterker",
+    "Het is nog minder bruikbaar dan eerst",
+    "Het gaat opnieuw uitlopen"
+   ],
+   "answer": 1,
+   "exp": "Wat gaaf al niet te gebruiken was, is verbrand nog minder waard.",
+   "passage": {
+    "chapter": 15,
+    "from": 4,
+    "to": 5
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_15_koppel",
+   "pairs": [
+    [
+     "Wijnhout",
+     "beeld van de inwoners"
+    ],
+    [
+     "Het vuur",
+     "beeld van het oordeel"
+    ],
+    [
+     "Een pin",
+     "zelfs die kun je er niet van maken"
+    ]
+   ],
+   "exp": "De pin staat in vers 3, het vuur in vers 4 en de toepassing in vers 6.",
+   "passage": {
+    "chapter": 15,
+    "from": 3,
+    "to": 6
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Het lied van de wijngaard",
+   "body": "Ook Jesaja vergelijkt Gods volk met een wijngaard. God zorgt er goed voor en verwacht goede druiven, maar die komen niet. Hij verwacht recht en ziet onrecht.",
+   "passages": [
+    {
+     "book": "Jesaja",
+     "chapter": 5,
+     "from": 1,
+     "to": 7
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Een wijnstok is er om vrucht te geven. Wat zou voor jou 'goede vrucht' zijn in je gewone week?"
+  }
+ ]
+}

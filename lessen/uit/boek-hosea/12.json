@@ -93,7 +93,7 @@
       },
       {
        "k": "text",
-       "text": "In Bethel vond hij God. Daarom klinkt de oproep: keer terug naar je God, doe wat goed en recht is, en blijf op Hem wachten."
+       "text": "In Bethel ontmoetten Jakob en God elkaar. Daarom klinkt de oproep: keer terug naar je God, doe wat goed en recht is, en blijf op Hem wachten."
       },
       {
        "k": "verse",
@@ -130,7 +130,7 @@
       },
       {
        "k": "text",
-       "text": "Maar God is zijn God sinds Egypte. Hij kan het volk weer in tenten laten wonen en spreekt steeds door profeten."
+       "text": "Maar God is zijn God sinds Egypte. Hij kan het volk weer in tenten laten wonen en spreekt door profeten."
       }
      ]
     },
@@ -178,7 +178,7 @@
     "Hij schaamt zich voor zijn geld"
    ],
    "answer": 1,
-   "exp": "Hij zegt dat men geen schuld bij hem zal vinden, terwijl hij bedriegt (12:8-9).",
+   "exp": "Hij zegt dat men geen schuld bij hem zal vinden, terwijl hij bedriegt.",
    "passage": {
     "chapter": 12,
     "from": 8,
@@ -196,14 +196,14 @@
     ],
     [
      "Bethel",
-     "daar vond Jakob God"
+     "de plek van een ontmoeting met God"
     ],
     [
      "Een profeet",
      "zo leidde God uit Egypte"
     ]
    ],
-   "exp": "Zo verbindt het hoofdstuk heden en verleden (12:5, 8, 14).",
+   "exp": "Zo verbindt het hoofdstuk heden en verleden.",
    "passage": {
     "chapter": 12,
     "from": 5,
@@ -221,7 +221,7 @@
     "Onwaar"
    ],
    "answer": 0,
-   "exp": "Na het verhaal volgt: bekeer u tot uw God (12:7).",
+   "exp": "Na het verhaal volgt de oproep om terug te keren naar God.",
    "passage": {
     "chapter": 12,
     "from": 4,
@@ -240,7 +240,7 @@
     "Hij hoedde vee om een vrouw"
    ],
    "answer": 2,
-   "exp": "Hij diende en hoedde om een vrouw (12:13).",
+   "exp": "Hij werkte als herder om een vrouw.",
    "passage": {
     "chapter": 12,
     "from": 13,
@@ -264,7 +264,7 @@
   {
    "t": "reflect",
    "stage": "Verdieping",
-   "q": "Jakob wordt herinnerd om wat hij deed bij God. Is er een familieverhaal dat jou iets leert?"
+   "q": "Hosea haalt een oud familieverhaal op om zijn volk wakker te schudden. Welk familieverhaal leert jou iets?"
   }
  ]
 }

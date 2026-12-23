@@ -89,7 +89,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "De mensen van Samaria zijn bang om het kalf. Het wordt als geschenk naar Assur gebracht."
+       "text": "De mensen van Samaria zijn bang om het kalf. Het zal als geschenk naar Assur worden gebracht."
       },
       {
        "k": "text",
@@ -204,7 +204,7 @@
     ],
     [
      "Het kalf",
-     "wordt naar Assur gebracht"
+     "gaat als geschenk naar Assur"
     ],
     [
      "Schuim op water",
@@ -248,7 +248,7 @@
     "Het heeft te weinig kennis van landbouw"
    ],
    "answer": 0,
-   "exp": "Het volk houdt God niet als enige aan (10:1-3).",
+   "exp": "Het volk geeft God niet als enige een plek.",
    "passage": {
     "chapter": 10,
     "from": 2,

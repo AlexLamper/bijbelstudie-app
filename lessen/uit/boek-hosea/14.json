@@ -78,7 +78,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "De profeet geeft zelfs de woorden om te bidden. Vraag God de schuld weg te nemen en het goede aan te nemen."
+       "text": "De profeet geeft zelfs de woorden om te bidden. Vraag God de schuld weg te nemen en je goed te ontvangen."
       },
       {
        "k": "text",
@@ -115,11 +115,11 @@
      "beats": [
       {
        "k": "text",
-       "text": "God belooft hun afdwalen te genezen en hen van harte lief te hebben. Zijn toorn is weg."
+       "text": "God belooft hun afdwalen te genezen. Hij zal hen van harte liefhebben, uit vrije wil. Zijn toorn is weg."
       },
       {
        "k": "text",
-       "text": "Hij zal als dauw zijn. Israël bloeit als een lelie, wortelt als de bomen van de Libanon en geurt als een olijfboom en een wijngaard."
+       "text": "Hij zal als dauw zijn. Israël bloeit als een lelie, krijgt wortels als de Libanon, is mooi als een olijfboom en bloeit als een wijnstok."
       },
       {
        "k": "verse",
@@ -152,7 +152,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "God zegt nog eens dat Efraïm niets meer met afgoden nodig heeft. Zijn vrucht komt van God, die is als een groene boom."
+       "text": "Dan klinkt het: wat heeft Efraïm nog met afgoden te maken? God zal voor hem zijn als een groene boom. Van Hem komt de vrucht."
       },
       {
        "k": "text",
@@ -173,7 +173,7 @@
     "Gods belofte te genezen",
     "De vraag wie wijs is"
    ],
-   "exp": "Roep, gebed, antwoord en een slotvraag (14:2-10).",
+   "exp": "Roep, gebed, antwoord en een slotvraag.",
    "passage": {
     "chapter": 14,
     "from": 2,
@@ -210,7 +210,7 @@
      "geven geen redding"
     ]
    ],
-   "exp": "Zo vat het slot de omkeer samen (14:4, 6).",
+   "exp": "Zo vat het slot de omkeer samen.",
    "passage": {
     "chapter": 14,
     "from": 4,
@@ -229,7 +229,7 @@
     "Voor een korte tijd"
    ],
    "answer": 0,
-   "exp": "Zijn liefde is een gave, en zijn toorn is weg (14:5).",
+   "exp": "Zijn liefde is een gave, en zijn toorn is weg.",
    "passage": {
     "chapter": 14,
     "from": 5,
@@ -247,7 +247,7 @@
     "Onwaar"
    ],
    "answer": 1,
-   "exp": "Het eindigt met genezing, bloei en een uitnodiging tot wijsheid (14:5-10).",
+   "exp": "Het eindigt met genezing, bloei en een uitnodiging tot wijsheid.",
    "passage": {
     "chapter": 14,
     "from": 5,
@@ -266,7 +266,7 @@
     "Paarden en beelden waren te duur geworden"
    ],
    "answer": 1,
-   "exp": "Terugkeren betekent je vertrouwen weer op God zetten (14:4).",
+   "exp": "Terugkeren betekent je vertrouwen weer op God zetten.",
    "passage": {
     "chapter": 14,
     "from": 3,

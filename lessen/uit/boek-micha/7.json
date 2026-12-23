@@ -134,7 +134,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "Er komt een dag dat de muren worden herbouwd. Mensen komen van ver. Maar de aarde wordt woest om wat haar bewoners deden."
+       "text": "Er komt een dag dat de muren worden herbouwd. Mensen komen van ver. Maar het land wordt woest om wat zijn bewoners deden."
       },
       {
        "k": "text",
@@ -324,7 +324,7 @@
   {
    "t": "reflect",
    "stage": "Verdieping",
-   "q": "Micha eindigt met een vraag vol verbazing. Wat zou jij in zijn zin willen invullen over wie God voor je is of zou kunnen zijn?"
+   "q": "Micha vraagt vol verbazing wie er is als God. Wat raakt jou in wat hij daarna over God zegt?"
   }
  ]
 }

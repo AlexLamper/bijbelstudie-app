@@ -80,7 +80,7 @@
      ]
     },
     {
-     "title": "De profeet bespot",
+     "title": "Harde woorden",
      "ref": "Hosea 9:7-9",
      "icon": "people",
      "place": null,
@@ -89,22 +89,22 @@
      "beats": [
       {
        "k": "text",
-       "text": "De tijd van afrekening is gekomen. Men noemt de profeet een dwaas en een man die niet goed wijs is."
+       "text": "De tijd van afrekening is gekomen. Over de profeet klinkt: hij is een dwaas, hij is niet goed wijs. Veel uitleggers denken dat het volk dit over Hosea zegt."
       },
       {
        "k": "text",
-       "text": "Zelfs in het huis van God ontmoet hij haat. Zo diep is het bederf, als in de dagen van Gibea."
+       "text": "Zelfs in het huis van God is er vijandschap. Zo diep is het bederf, als in de dagen van Gibea."
       },
       {
        "k": "ask",
-       "q": "Hoe wordt de profeet behandeld?",
+       "q": "Wat wordt er in dit stuk over de profeet gezegd?",
        "options": [
-        "Men maakt hem koning",
-        "Men noemt hem een dwaas",
-        "Men geeft hem veel geschenken"
+        "Dat hij koning moet worden",
+        "Dat hij een dwaas is",
+        "Dat hij veel geschenken krijgt"
        ],
        "answer": 1,
-       "reply": "Wie een onwelkome boodschap brengt, wordt vaak weggezet."
+       "reply": "Het zijn harde woorden. Ze laten zien hoe gespannen het is."
       }
      ]
     },

@@ -1,0 +1,293 @@
+{
+ "title": "Niet ver van God",
+ "chapter": 11,
+ "book": "Ezechiël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Twee groepen, ver uit elkaar",
+   "body": "Een deel van het volk is al weggevoerd naar Babel. Ook Ezechiël woont daar. Anderen wonen nog in Jeruzalem. In een visioen, een beeld dat God hem laat zien, is Ezechiël in die stad.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Ballingen",
+     "value": "Mensen die gedwongen in een vreemd land wonen"
+    },
+    {
+     "icon": "house",
+     "label": "Jeruzalem",
+     "value": "De stad waar de tempel van God staat"
+    },
+    {
+     "icon": "question",
+     "label": "De vraag",
+     "value": "Bij wie hoort God nu: bij de blijvers of bij de weggevoerden?"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-ezechiel_11_context",
+   "kind": "Meerkeuze",
+   "q": "Wat zijn ballingen?",
+   "options": [
+    "Priesters die in de tempel werken",
+    "Soldaten die de stad bewaken",
+    "Mensen die gedwongen in een vreemd land wonen"
+   ],
+   "answer": 2,
+   "exp": "Ballingen zijn weggevoerd uit hun eigen land. Ezechiël is een van hen.",
+   "passage": {
+    "chapter": 11,
+    "from": 24,
+    "to": 25
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Ezechiël 11",
+   "scenes": [
+    {
+     "title": "Mannen bij de poort",
+     "ref": "Ezechiël 11:1-4",
+     "icon": "warning",
+     "place": "Oostpoort",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De Geest brengt Ezechiël naar de oostelijke poort van de tempel. Daar staan vijfentwintig mannen. Onder hen zijn leiders van het volk."
+      },
+      {
+       "k": "text",
+       "text": "God zegt dat zij slechte plannen maken. Ze vergelijken de stad met een kookpot en zichzelf met het vlees erin. Ze denken: binnen de muren zijn wij veilig."
+      },
+      {
+       "k": "ask",
+       "q": "Wat bedoelen de leiders met het beeld van de pot?",
+       "options": [
+        "Dat zij veilig zijn binnen de stad",
+        "Dat er te weinig eten is",
+        "Dat de stad snel verlaten moet worden"
+       ],
+       "answer": 0,
+       "reply": "Zoals een pot het vlees beschermt tegen het vuur, zo denken zij dat de muren hen beschermen."
+      }
+     ]
+    },
+    {
+     "title": "God keert het beeld om",
+     "ref": "Ezechiël 11:5-13",
+     "icon": "search",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God weet wat er in hen omgaat. Door hun schuld zijn veel mensen in de stad gedood. God zegt: zij zijn het vlees in de pot, maar jullie haal Ik eruit."
+      },
+      {
+       "k": "text",
+       "text": "De stad zal de leiders niet beschermen. Ze hebben niet naar Gods regels geleefd, maar gedaan zoals de volken om hen heen."
+      },
+      {
+       "k": "text",
+       "text": "Terwijl Ezechiël spreekt, sterft een van de leiders, Pelatja. Ezechiël valt neer en roept: maakt U dan een einde aan alles wat van Israël over is?"
+      }
+     ]
+    },
+    {
+     "title": "Een heiligdom in de verte",
+     "ref": "Ezechiël 11:14-21",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De mensen in Jeruzalem zeggen over de ballingen: zij zijn ver van de HEER, het land is nu van ons."
+      },
+      {
+       "k": "text",
+       "text": "God denkt daar anders over. Hij heeft de ballingen zelf ver weg gebracht, maar daar wil Hij voor hen een heiligdom zijn: een plek waar zij bij Hem mogen komen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat belooft God aan de ballingen?",
+       "options": [
+        "Dat zij in Babel een grote tempel bouwen",
+        "Dat Hij ook daar bij hen wil zijn",
+        "Dat zij hun oude land moeten vergeten"
+       ],
+       "answer": 1,
+       "reply": "Ze hebben geen tempel, maar God is niet aan een gebouw gebonden."
+      },
+      {
+       "k": "text",
+       "text": "Hij zal hen weer verzamelen en hun het land geven. Ook hun binnenste wordt anders."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 11,
+        "from": 19,
+        "to": 20
+       }
+      }
+     ]
+    },
+    {
+     "title": "De heerlijkheid vertrekt",
+     "ref": "Ezechiël 11:22-25",
+     "icon": "mountain",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan stijgt de heerlijkheid van de HEER, zijn stralende aanwezigheid, op uit de stad. Ze blijft staan op de berg aan de oostkant."
+      },
+      {
+       "k": "text",
+       "text": "In het visioen brengt de Geest Ezechiël terug naar de ballingen. Hij vertelt hun alles wat God hem liet zien."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-ezechiel_11_volgorde",
+   "q": "Zet Ezechiël 11 in de goede volgorde",
+   "items": [
+    "De leiders voelen zich veilig in de stad",
+    "Pelatja sterft en Ezechiël roept tot God",
+    "God belooft een nieuw hart",
+    "De heerlijkheid van God verlaat de stad"
+   ],
+   "exp": "Eerst de leiders (1-12), dan Pelatja (13), de belofte (14-21) en het vertrek (22-23).",
+   "passage": {
+    "chapter": 11,
+    "from": 1,
+    "to": 25
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vergelijk wat de mensen in Jeruzalem over de ballingen zeggen met wat God over hen zegt.",
+   "passages": [
+    {
+     "chapter": 11,
+     "from": 14,
+     "to": 23
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_11_pot",
+   "kind": "Meerkeuze",
+   "q": "Waarom zal de stad de leiders niet beschermen?",
+   "options": [
+    "Omdat de muren te laag zijn",
+    "Omdat zij niet naar Gods regels hebben geleefd",
+    "Omdat zij te weinig soldaten hebben"
+   ],
+   "answer": 1,
+   "exp": "God noemt hun ongehoorzaamheid als reden. Muren helpen daar niet tegen.",
+   "passage": {
+    "chapter": 11,
+    "from": 11,
+    "to": 12
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_11_hart",
+   "kind": "Denkvraag",
+   "q": "Wat betekent het dat God een stenen hart vervangt?",
+   "options": [
+    "Mensen worden gezonder en sterker",
+    "Mensen vergeten wat er vroeger gebeurd is",
+    "Mensen die hard en onwillig waren, gaan naar God luisteren"
+   ],
+   "answer": 2,
+   "exp": "Met het nieuwe hart gaan zij leven naar Gods regels.",
+   "passage": {
+    "chapter": 11,
+    "from": 19,
+    "to": 20
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_11_ver",
+   "kind": "Meerkeuze",
+   "q": "Hoe denken de mensen in Jeruzalem over de ballingen?",
+   "options": [
+    "Zij zijn ver van de HEER en het land is niet meer van hen",
+    "Zij zijn de enigen die God nog trouw zijn",
+    "Zij moeten zo snel mogelijk terugkomen"
+   ],
+   "answer": 0,
+   "exp": "De blijvers zien het land nu als hun bezit. God spreekt dat tegen.",
+   "passage": {
+    "chapter": 11,
+    "from": 15,
+    "to": 16
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_11_koppel",
+   "pairs": [
+    [
+     "De pot",
+     "het beeld van de veilige stad"
+    ],
+    [
+     "Pelatja",
+     "een leider die sterft"
+    ],
+    [
+     "De berg in het oosten",
+     "waar de heerlijkheid gaat staan"
+    ]
+   ],
+   "exp": "De pot staat in vers 3, Pelatja in vers 13 en de berg in vers 23.",
+   "passage": {
+    "chapter": 11,
+    "from": 1,
+    "to": 23
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Vertrek is niet het einde",
+   "body": "In dit boek gaat Gods heerlijkheid weg uit de stad. Veel later ziet Ezechiël in een ander visioen dat zij uit het oosten terugkomt en de nieuwe tempel vult.",
+   "passages": [
+    {
+     "book": "Ezechiël",
+     "chapter": 43,
+     "from": 2,
+     "to": 5
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Op welke plek of in welke tijd lijkt God ver weg? Wat zegt het jou dat Hij bij de ballingen wil zijn?"
+  }
+ ]
+}

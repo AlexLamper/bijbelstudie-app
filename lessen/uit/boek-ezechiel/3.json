@@ -1,0 +1,305 @@
+{
+ "title": "Wachter over Israël",
+ "chapter": 3,
+ "book": "Ezechiël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Wat doet een wachter?",
+   "body": "Een oude stad had wachters op de muur. Zag een wachter gevaar, dan sloeg hij alarm. Zweeg hij, dan werden de mensen verrast. Dat beeld krijgt Ezechiël.",
+   "facts": [
+    {
+     "icon": "warning",
+     "label": "Taak",
+     "value": "Op tijd waarschuwen"
+    },
+    {
+     "icon": "book",
+     "label": "Vooraf",
+     "value": "Ezechiël zag een boekrol vol klachten"
+    },
+    {
+     "icon": "people",
+     "label": "Publiek",
+     "value": "De ballingen aan de rivier Kebar"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-ezechiel_3_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is de taak van een wachter op de muur?",
+   "options": [
+    "Waarschuwen als er gevaar komt",
+    "Belasting ophalen bij de poort",
+    "Recht spreken bij ruzies"
+   ],
+   "answer": 0,
+   "exp": "Een wachter kijkt uit en slaat op tijd alarm.",
+   "passage": {
+    "chapter": 3,
+    "from": 17,
+    "to": 17
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Ezechiël 3",
+   "scenes": [
+    {
+     "title": "Zoet als honing",
+     "ref": "Ezechiël 3:1-3",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt: eet deze rol en ga dan spreken tot Israël. Ezechiël doet zijn mond open en eet."
+      },
+      {
+       "k": "text",
+       "text": "De rol smaakt zoet als honing. De woorden zijn zwaar, maar ze komen van God. Ezechiël moet ze eerst zelf opnemen, dan pas doorgeven."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 3,
+        "from": 3,
+        "to": 3
+       }
+      }
+     ]
+    },
+    {
+     "title": "Een hard voorhoofd",
+     "ref": "Ezechiël 3:4-11",
+     "icon": "mountain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ezechiël hoeft niet naar een volk met een vreemde taal. Hij gaat naar zijn eigen volk. Toch willen zij niet luisteren, omdat ze niet naar God willen luisteren."
+      },
+      {
+       "k": "text",
+       "text": "Daarom maakt God Ezechiël sterk: zijn voorhoofd wordt harder dan hun voorhoofd, hard als diamant. Hij kan tegen hun weerstand."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom luisteren de Israëlieten niet?",
+       "options": [
+        "Ze verstaan de taal van Ezechiël niet",
+        "Ze willen niet naar God luisteren",
+        "Ze hebben nog nooit van God gehoord"
+       ],
+       "answer": 1,
+       "reply": "Het probleem zit niet in de taal, maar in hun hart."
+      }
+     ]
+    },
+    {
+     "title": "Zeven dagen stil",
+     "ref": "Ezechiël 3:12-15",
+     "icon": "calendar",
+     "place": "Tel-abib",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De Geest tilt Ezechiël op en neemt hem mee. Hij hoort het lawaai van de vleugels en de wielen."
+      },
+      {
+       "k": "text",
+       "text": "Hij is bitter en van binnen onrustig, maar Gods hand houdt hem stevig vast. In Tel-Abib zit hij zeven dagen verbijsterd tussen de ballingen."
+      }
+     ]
+    },
+    {
+     "title": "Op wacht",
+     "ref": "Ezechiël 3:16-21",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Na die week noemt God hem wachter over Israël. Hij moet doorgeven wat God zegt en de mensen waarschuwen."
+      },
+      {
+       "k": "text",
+       "text": "Zwijgt Ezechiël, dan sterft de schuldige in zijn kwaad, en God rekent het Ezechiël aan. Waarschuwt hij, dan blijft de ander zelf verantwoordelijk."
+      },
+      {
+       "k": "text",
+       "text": "Ook iemand die eerst goed leefde en dan verkeerd gaat, heeft een waarschuwing nodig."
+      },
+      {
+       "k": "ask",
+       "q": "Ezechiël waarschuwt, maar iemand keert niet om. Wie draagt dan de schuld?",
+       "options": [
+        "Die persoon zelf",
+        "Ezechiël, omdat het niet gelukt is"
+       ],
+       "answer": 0,
+       "reply": "Ezechiël is niet verantwoordelijk voor de uitkomst, wel voor de waarschuwing."
+      }
+     ]
+    },
+    {
+     "title": "Thuis en stom",
+     "ref": "Ezechiël 3:22-27",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "In de vallei ziet Ezechiël weer Gods heerlijkheid. Hij moet zich in zijn huis opsluiten. Er is ook sprake van touwen waarmee men hem bindt."
+      },
+      {
+       "k": "text",
+       "text": "God maakt hem stom. Alleen als God spreekt, gaat zijn mond open. Zo weet ieder dat zijn woorden niet van hemzelf komen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-ezechiel_3_volgorde",
+   "q": "Wat gebeurt na elkaar?",
+   "items": [
+    "Ezechiël eet de boekrol",
+    "Hij zit zeven dagen verbijsterd",
+    "God stelt hem aan als wachter",
+    "Hij moet in zijn huis blijven"
+   ],
+   "exp": "De rol (1-3), de zeven dagen (15), de aanstelling (16-17) en het huis (24).",
+   "passage": {
+    "chapter": 3,
+    "from": 1,
+    "to": 24
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Er komen vier gevallen voorbij. Kijk bij elk geval: wordt er gewaarschuwd, en wat volgt daaruit?",
+   "passages": [
+    {
+     "chapter": 3,
+     "from": 17,
+     "to": 21
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_3_honing",
+   "kind": "Meerkeuze",
+   "q": "Hoe smaakt de boekrol in de mond van Ezechiël?",
+   "options": [
+    "Bitter als gal",
+    "Zoet als honing",
+    "Zout als tranen"
+   ],
+   "answer": 1,
+   "exp": "Ondanks de zware inhoud smaakt de rol zoet (3:3).",
+   "passage": {
+    "chapter": 3,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_3_stom",
+   "kind": "Denkvraag",
+   "q": "Wat laat het zien dat Ezechiël alleen spreekt als God zijn mond opent?",
+   "options": [
+    "Dat hij niet goed uit zijn woorden komt",
+    "Dat de ballingen hem het spreken verbieden",
+    "Dat wat hij zegt van God komt"
+   ],
+   "answer": 2,
+   "exp": "Zwijgt hij meestal, dan valt des te meer op dat hij namens God spreekt als hij het wel doet (3:27).",
+   "passage": {
+    "chapter": 3,
+    "from": 26,
+    "to": 27
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_3_telabib",
+   "kind": "Meerkeuze",
+   "q": "Hoe zit Ezechiël de eerste week bij de ballingen?",
+   "options": [
+    "Verbijsterd",
+    "Vrolijk",
+    "Druk aan het preken"
+   ],
+   "answer": 0,
+   "exp": "Zeven dagen zit hij verbijsterd tussen hen. Daarna komt het woord van de HEER (3:15-16).",
+   "passage": {
+    "chapter": 3,
+    "from": 15,
+    "to": 16
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_3_koppel",
+   "pairs": [
+    [
+     "De boekrol",
+     "moet Ezechiël opeten"
+    ],
+    [
+     "Het harde voorhoofd",
+     "kracht tegen weerstand"
+    ],
+    [
+     "De wachter",
+     "waarschuwt op tijd"
+    ]
+   ],
+   "exp": "Zie vers 1-3, vers 8-9 en vers 17.",
+   "passage": {
+    "chapter": 3,
+    "from": 1,
+    "to": 17
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Paulus en de wachter",
+   "body": "Paulus zegt bij zijn afscheid dat hij vrij is van het bloed van zijn hoorders, omdat hij niets heeft achtergehouden. Dat klinkt als de taal van de wachter.",
+   "passages": [
+    {
+     "book": "Handelingen",
+     "chapter": 20,
+     "from": 26,
+     "to": 27
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wie heeft jou ooit op tijd gewaarschuwd? Wat maakte dat je wel of niet luisterde?"
+  }
+ ]
+}

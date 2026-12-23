@@ -1,0 +1,288 @@
+{
+ "title": "Inpakken en wegwezen",
+ "chapter": 12,
+ "book": "Ezechiël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een preek zonder woorden",
+   "body": "Ezechiël woont bij de ballingen in Babel. Vaak moet hij iets doen wat een boodschap uitbeeldt. Zoiets heet een tekenhandeling: je kijkt, en daarna komt de uitleg.",
+   "facts": [
+    {
+     "icon": "hand",
+     "label": "Tekenhandeling",
+     "value": "Een daad die een boodschap van God laat zien"
+    },
+    {
+     "icon": "warning",
+     "label": "Weerspannig",
+     "value": "Koppig: niet willen luisteren"
+    },
+    {
+     "icon": "crown",
+     "label": "De vorst",
+     "value": "De koning die dan in Jeruzalem regeert"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-ezechiel_12_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is een tekenhandeling?",
+   "options": [
+    "Een lied dat in de tempel gezongen wordt",
+    "Een daad die een boodschap van God uitbeeldt",
+    "Een brief van de koning aan het volk"
+   ],
+   "answer": 1,
+   "exp": "Ezechiël laat met zijn daden zien wat God wil zeggen.",
+   "passage": {
+    "chapter": 12,
+    "from": 6,
+    "to": 7
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Ezechiël 12",
+   "scenes": [
+    {
+     "title": "Ogen die niet zien",
+     "ref": "Ezechiël 12:1-6",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt dat Ezechiël tussen koppige mensen woont. Ze hebben ogen en oren, maar ze willen niet zien of horen."
+      },
+      {
+       "k": "text",
+       "text": "Daarom moet hij spullen inpakken, zoals iemand die weggevoerd wordt. Overdag zet hij ze buiten. 's Avonds gaat hij op weg, terwijl iedereen kijkt."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom moet Ezechiël dit doen waar anderen bij zijn?",
+       "options": [
+        "Zodat zij het misschien gaan begrijpen",
+        "Zodat zij hem helpen dragen",
+        "Zodat zij zijn spullen kunnen kopen"
+       ],
+       "answer": 0,
+       "reply": "God zegt: misschien zullen zij het merken. Luisteren wilden ze niet, nu krijgen ze iets te zien."
+      }
+     ]
+    },
+    {
+     "title": "Door de muur",
+     "ref": "Ezechiël 12:7-16",
+     "icon": "road",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ezechiël doet het precies zo. In het donker maakt hij een gat in de muur en draagt zijn bagage weg. Zijn gezicht is bedekt."
+      },
+      {
+       "k": "text",
+       "text": "De volgende morgen legt God het uit. Zo zal het gaan met de vorst in Jeruzalem en met de mensen daar: zij worden weggevoerd."
+      },
+      {
+       "k": "text",
+       "text": "De vorst probeert weg te komen, maar God vangt hem als in een net. Hij komt in Babel, toch zal hij dat land niet zien."
+      },
+      {
+       "k": "text",
+       "text": "Zijn troepen worden verstrooid. Een kleine groep overleeft, en die zal onder andere volken vertellen over wat Israël verkeerd deed."
+      }
+     ]
+    },
+    {
+     "title": "Eten met angst",
+     "ref": "Ezechiël 12:17-20",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Er volgt nog een teken. Ezechiël moet trillend brood eten en onrustig water drinken."
+      },
+      {
+       "k": "text",
+       "text": "Zo bang zullen de inwoners van Jeruzalem eten en drinken. Hun land wordt leeg en woest door al het geweld dat er is."
+      }
+     ]
+    },
+    {
+     "title": "Het duurt nog wel even",
+     "ref": "Ezechiël 12:21-28",
+     "icon": "calendar",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Daarna gaat het over een gezegde dat in Israël rondgaat: de tijd verstrijkt en er komt niets van al die visioenen."
+      },
+      {
+       "k": "text",
+       "text": "Anderen zeggen: die profeet heeft het over een verre toekomst."
+      },
+      {
+       "k": "ask",
+       "q": "Wat denken deze mensen?",
+       "options": [
+        "Dat de profeet te zacht spreekt",
+        "Dat zij het zelf beter kunnen voorspellen",
+        "Dat het hen niet zal treffen"
+       ],
+       "answer": 2,
+       "reply": "Ze schuiven de waarschuwing voor zich uit."
+      },
+      {
+       "k": "text",
+       "text": "God antwoordt dat er geen uitstel meer komt. Wat Hij zegt, gebeurt, en nog in hun eigen tijd."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-ezechiel_12_volgorde",
+   "q": "Zet Ezechiël 12 in de goede volgorde",
+   "items": [
+    "Ezechiël zet zijn bagage buiten",
+    "God legt uit dat de vorst zal worden weggevoerd",
+    "Ezechiël eet en drinkt met angst",
+    "God zegt dat er geen uitstel meer is"
+   ],
+   "exp": "Eerst het inpakken (1-7), dan de uitleg (8-16), het bange eten (17-20) en het slot over uitstel (21-28).",
+   "passage": {
+    "chapter": 12,
+    "from": 1,
+    "to": 28
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk welke handelingen van Ezechiël terugkomen in de uitleg over de vorst.",
+   "passages": [
+    {
+     "chapter": 12,
+     "from": 3,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_12_bagage",
+   "kind": "Meerkeuze",
+   "q": "Wat beeldt Ezechiël met zijn bagage uit?",
+   "options": [
+    "Dat de inwoners van Jeruzalem worden weggevoerd",
+    "Dat de ballingen snel naar huis mogen",
+    "Dat hij zelf naar een andere stad verhuist"
+   ],
+   "answer": 0,
+   "exp": "God zegt: zoals Ezechiël deed, zo zal het hun vergaan.",
+   "passage": {
+    "chapter": 12,
+    "from": 11,
+    "to": 11
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_12_uitstel",
+   "kind": "Waar of onwaar",
+   "q": "God zegt dat zijn woorden pas over heel lange tijd uitkomen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Dat zeggen sommige mensen. God zegt juist dat er geen uitstel meer is.",
+   "passage": {
+    "chapter": 12,
+    "from": 27,
+    "to": 28
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_12_horen",
+   "kind": "Denkvraag",
+   "q": "Waarom krijgt het volk iets te zien, en niet alleen te horen?",
+   "options": [
+    "Omdat Ezechiël niet meer mag praten",
+    "Omdat ze niet willen luisteren en zo misschien toch iets merken",
+    "Omdat de ballingen zijn taal niet verstaan"
+   ],
+   "answer": 1,
+   "exp": "God noemt hen koppig. Toch probeert Hij hen te bereiken.",
+   "passage": {
+    "chapter": 12,
+    "from": 2,
+    "to": 3
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_12_koppel",
+   "pairs": [
+    [
+     "Gat in de muur",
+     "zo wil de vorst wegkomen"
+    ],
+    [
+     "Trillend eten",
+     "de angst in Jeruzalem"
+    ],
+    [
+     "Het net",
+     "God vangt de vorst"
+    ]
+   ],
+   "exp": "Het gat staat in vers 12, het net in vers 13 en het bange eten in vers 18-19.",
+   "passage": {
+    "chapter": 12,
+    "from": 12,
+    "to": 19
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Zo is het gegaan",
+   "body": "Het boek 2 Koningen vertelt hoe koning Zedekia 's nachts vlucht als de stad valt. Hij wordt gepakt, blind gemaakt en naar Babel gebracht. Veel lezers zien hierin wat Ezechiël 12 aankondigt.",
+   "passages": [
+    {
+     "book": "2 Koningen",
+     "chapter": 25,
+     "from": 4,
+     "to": 7
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Welke boodschap schuif je makkelijk voor je uit omdat het 'nog wel even duurt'?"
+  }
+ ]
+}

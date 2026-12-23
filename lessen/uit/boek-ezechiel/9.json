@@ -1,0 +1,267 @@
+{
+ "title": "Een teken voor wie treurt",
+ "chapter": 9,
+ "book": "Ezechiël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het visioen gaat verder",
+   "body": "Ezechiël heeft gezien wat er in de tempel gebeurt. Nu volgt in hetzelfde visioen het oordeel over de stad. Het is een zwaar stuk.",
+   "facts": [
+    {
+     "icon": "pen",
+     "label": "Linnen man",
+     "value": "Iemand in linnen met schrijfgerei"
+    },
+    {
+     "icon": "warning",
+     "label": "Zes mannen",
+     "value": "Zij voeren het oordeel uit"
+    },
+    {
+     "icon": "star",
+     "label": "Visioen",
+     "value": "Ezechiël ziet dit, hij is zelf in Babel"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-ezechiel_9_context",
+   "kind": "Meerkeuze",
+   "q": "Wat had Ezechiël hiervoor in de tempel gezien?",
+   "options": [
+    "Afgoderij op meerdere plekken",
+    "Een groot feest voor de HEER",
+    "Soldaten uit Babel die de tempel bewaken"
+   ],
+   "answer": 0,
+   "exp": "Het vorige deel van het visioen liet afgoderij zien (8:5-16). Nu volgt het gevolg.",
+   "passage": {
+    "chapter": 8,
+    "from": 5,
+    "to": 6
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Ezechiël 9",
+   "scenes": [
+    {
+     "title": "Eerst een schrijver",
+     "ref": "Ezechiël 9:1-4",
+     "icon": "pen",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Zes mannen met wapens komen naar voren. Bij hen is een man in linnen, met schrijfgerei bij zich. Gods heerlijkheid gaat naar de drempel van de tempel."
+      },
+      {
+       "k": "text",
+       "text": "De man in linnen moet door de stad gaan. Hij zet een teken op het voorhoofd van iedereen die zucht en klaagt over het kwaad in de stad."
+      },
+      {
+       "k": "ask",
+       "q": "Wie krijgen het teken?",
+       "options": [
+        "De rijkste inwoners van de stad",
+        "Mensen die verdriet hebben om het kwaad",
+        "Iedereen die in de tempel dient"
+       ],
+       "answer": 1,
+       "reply": "Niet rang of afkomst telt, maar een hart dat niet met het kwaad meegaat."
+      }
+     ]
+    },
+    {
+     "title": "Het oordeel",
+     "ref": "Ezechiël 9:5-7",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De andere mannen krijgen de opdracht het oordeel uit te voeren. Velen in de stad sterven."
+      },
+      {
+       "k": "text",
+       "text": "Wie het teken draagt, mogen zij niet aanraken. Ze moeten beginnen bij Gods eigen heiligdom."
+      },
+      {
+       "k": "ask",
+       "q": "Waar begint het oordeel?",
+       "options": [
+        "Bij Gods heiligdom",
+        "Bij de vijanden buiten de stad"
+       ],
+       "answer": 0,
+       "reply": "Juist de plek die het dichtst bij God hoorde, komt eerst aan de beurt."
+      }
+     ]
+    },
+    {
+     "title": "Ezechiël pleit",
+     "ref": "Ezechiël 9:8-11",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ezechiël valt op zijn gezicht en roept: gaat U alles wat van Israël over is vernietigen?"
+      },
+      {
+       "k": "text",
+       "text": "God antwoordt dat de schuld heel groot is: het land is vol bloed en onrecht, en men zegt dat de HEER niets ziet."
+      },
+      {
+       "k": "text",
+       "text": "Dan komt de man in linnen terug. Hij meldt dat hij gedaan heeft wat hem was gezegd: de mensen zijn getekend."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-ezechiel_9_volgorde",
+   "q": "Wat gebeurt na elkaar?",
+   "items": [
+    "De man in linnen moet mensen tekenen",
+    "De anderen krijgen hun opdracht",
+    "Ezechiël pleit voor het volk",
+    "De man in linnen brengt verslag uit"
+   ],
+   "exp": "Tekenen (4), de opdracht (5-6), het gebed (8) en het verslag (11).",
+   "passage": {
+    "chapter": 9,
+    "from": 4,
+    "to": 11
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk naar Ezechiël zelf. Hij is profeet van het oordeel, maar hoe reageert hij als het zover is?",
+   "passages": [
+    {
+     "chapter": 9,
+     "from": 3,
+     "to": 4
+    },
+    {
+     "chapter": 9,
+     "from": 8,
+     "to": 11
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_9_pleit",
+   "kind": "Meerkeuze",
+   "q": "Wat doet Ezechiël als hij het oordeel ziet?",
+   "options": [
+    "Hij juicht omdat hij gelijk krijgt",
+    "Hij vlucht terug naar zijn huis",
+    "Hij roept tot God voor wie er overblijft"
+   ],
+   "answer": 2,
+   "exp": "Ezechiël staat niet onverschillig toe te kijken. Hij pleit (9:8).",
+   "passage": {
+    "chapter": 9,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_9_teken",
+   "kind": "Waar of onwaar",
+   "q": "Ook wie het teken draagt, wordt door het oordeel getroffen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "God zegt dat zij niet aangeraakt mogen worden (9:6).",
+   "passage": {
+    "chapter": 9,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_9_schuld",
+   "kind": "Meerkeuze",
+   "q": "Wat antwoordt God als Ezechiël voor het overblijfsel pleit?",
+   "options": [
+    "Dat Ezechiël zich vergist heeft in de stad",
+    "Dat de schuld van het volk heel groot is",
+    "Dat het oordeel alleen Babel zal treffen"
+   ],
+   "answer": 1,
+   "exp": "God wijst op het bloed en onrecht in land en stad (9:9).",
+   "passage": {
+    "chapter": 9,
+    "from": 9,
+    "to": 9
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_9_koppel",
+   "pairs": [
+    [
+     "De man in linnen",
+     "zet het teken"
+    ],
+    [
+     "De zes mannen",
+     "dragen wapens"
+    ],
+    [
+     "Ezechiël",
+     "pleit bij God"
+    ]
+   ],
+   "exp": "Zie vers 2, vers 4 en vers 8.",
+   "passage": {
+    "chapter": 9,
+    "from": 2,
+    "to": 8
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een teken op het voorhoofd",
+   "body": "In Openbaring krijgen dienaren van God een zegel op hun voorhoofd voordat er rampen losbreken. Veel lezers horen daarin een echo van dit visioen: God kent wie bij Hem horen.",
+   "passages": [
+    {
+     "book": "Openbaring",
+     "chapter": 7,
+     "from": 3,
+     "to": 3
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Over welk onrecht kun jij niet je schouders ophalen? Wat doe je met dat verdriet?"
+  }
+ ]
+}

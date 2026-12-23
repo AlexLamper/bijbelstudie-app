@@ -1,0 +1,262 @@
+{
+ "title": "Wat er achter de muur gebeurt",
+ "chapter": 8,
+ "book": "Ezechiël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een rondleiding in een visioen",
+   "body": "Ezechiël zit thuis in Babel, met de oudsten van Juda bij zich. In een visioen wordt hij naar de tempel in Jeruzalem gebracht.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Oudsten",
+     "value": "Leiders van het volk"
+    },
+    {
+     "icon": "house",
+     "label": "Voorhof",
+     "value": "Een plein rond de tempel"
+    },
+    {
+     "icon": "warning",
+     "label": "Gruwelen",
+     "value": "Dingen die God afschuwelijk vindt"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-ezechiel_8_context",
+   "kind": "Meerkeuze",
+   "q": "Hoe komt Ezechiël in dit hoofdstuk in Jeruzalem?",
+   "options": [
+    "Hij reist er te voet heen",
+    "In een visioen van God",
+    "Nebukadnezar stuurt hem terug"
+   ],
+   "answer": 1,
+   "exp": "Zelf zit hij in Babel. De Geest brengt hem in gezichten van God naar Jeruzalem (8:3).",
+   "passage": {
+    "chapter": 8,
+    "from": 1,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Ezechiël 8",
+   "scenes": [
+    {
+     "title": "Een beeld bij de poort",
+     "ref": "Ezechiël 8:1-6",
+     "icon": "house",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ezechiël ziet weer de stralende gestalte. Bij een poort van de tempel staat een afgodsbeeld dat Gods jaloezie wekt: Hij deelt zijn volk niet met andere goden."
+      },
+      {
+       "k": "text",
+       "text": "Ook Gods heerlijkheid is daar. God zegt dat zulke dingen Hem ver van zijn heiligdom drijven. En Ezechiël zal nog ergere dingen zien."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is het gevolg van de afgoden in de tempel?",
+       "options": [
+        "God gaat ver weg van zijn heiligdom",
+        "De tempel wordt nog heiliger dan eerst"
+       ],
+       "answer": 0,
+       "reply": "Dit is een draad door het boek: Gods heerlijkheid gaat de tempel verlaten."
+      }
+     ]
+    },
+    {
+     "title": "Door het gat in de muur",
+     "ref": "Ezechiël 8:7-13",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ezechiël ziet een gat in de muur. Hij moet verder graven en vindt een deur. Binnen zijn op de wanden dieren en afgoden afgebeeld."
+      },
+      {
+       "k": "text",
+       "text": "Zeventig oudsten staan daar met wierook. Ze denken dat de HEER hen niet ziet en het land heeft verlaten."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 8,
+        "from": 12,
+        "to": 12
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waarom doen de oudsten dit in het donker?",
+       "options": [
+        "Het is daar koeler dan op het plein",
+        "God had hun die kamer aangewezen",
+        "Ze denken dat de HEER hen niet ziet"
+       ],
+       "answer": 2,
+       "reply": "Het visioen laat zien dat God het wel degelijk ziet."
+      }
+     ]
+    },
+    {
+     "title": "Tranen en zonaanbidding",
+     "ref": "Ezechiël 8:14-18",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Bij een andere poort huilen vrouwen om Tammuz. Dat was een god uit Mesopotamië, om wie men rouwde."
+      },
+      {
+       "k": "text",
+       "text": "Vlak bij de ingang van de tempel buigen ongeveer vijfentwintig mannen voor de zon. Ze staan met hun rug naar het huis van de HEER."
+      },
+      {
+       "k": "text",
+       "text": "Ook is het land vol geweld. God zegt dat Hij niet zal sparen, ook niet als ze luid tot Hem roepen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-ezechiel_8_volgorde",
+   "q": "Wat ziet Ezechiël achtereenvolgens?",
+   "items": [
+    "Een afgodsbeeld bij de poort",
+    "Oudsten met wierook",
+    "Vrouwen die om Tammuz huilen",
+    "Mannen die voor de zon buigen"
+   ],
+   "exp": "Het beeld (5), de oudsten (11), de vrouwen (14) en de mannen (16).",
+   "passage": {
+    "chapter": 8,
+    "from": 5,
+    "to": 16
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "God vraagt steeds: heb je dat gezien? Kijk wat er telkens na die vraag komt.",
+   "passages": [
+    {
+     "chapter": 8,
+     "from": 6,
+     "to": 16
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_8_rug",
+   "kind": "Denkvraag",
+   "q": "Wat zegt de houding van de mannen die voor de zon buigen?",
+   "options": [
+    "Ze keren God letterlijk de rug toe",
+    "Ze bidden voor het herstel van de tempel",
+    "Ze wachten op de terugkeer van de ballingen"
+   ],
+   "answer": 0,
+   "exp": "Met hun rug naar de tempel eren zij iets wat God zelf gemaakt heeft (8:16).",
+   "passage": {
+    "chapter": 8,
+    "from": 16,
+    "to": 16
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_8_verlaten",
+   "kind": "Waar of onwaar",
+   "q": "De oudsten zeggen dat de HEER het land verlaten heeft.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Zo praten zij hun gedrag goed: de HEER ziet ons niet, Hij is weg (8:12).",
+   "passage": {
+    "chapter": 8,
+    "from": 12,
+    "to": 12
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_8_beeld",
+   "kind": "Meerkeuze",
+   "q": "Waar komt Gods jaloezie hier op neer?",
+   "options": [
+    "Hij wil de rijkdom van het volk hebben",
+    "Hij gunt andere volken geen tempel",
+    "Hij deelt zijn volk niet met andere goden"
+   ],
+   "answer": 2,
+   "exp": "Het beeld bij de poort wekt die jaloezie, omdat het een plaats inneemt die van God is (8:3-5).",
+   "passage": {
+    "chapter": 8,
+    "from": 3,
+    "to": 5
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_8_koppel",
+   "pairs": [
+    [
+     "De oudsten",
+     "branden wierook in het geheim"
+    ],
+    [
+     "De vrouwen",
+     "huilen om Tammuz"
+    ],
+    [
+     "De mannen bij de ingang",
+     "buigen voor de zon"
+    ]
+   ],
+   "exp": "Zie vers 11, vers 14 en vers 16.",
+   "passage": {
+    "chapter": 8,
+    "from": 11,
+    "to": 16
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Waarom laat God dit zien?",
+   "body": "De ballingen konden denken: Jeruzalem heeft de tempel, dus de stad is veilig. Dit visioen laat zien wat daar speelt. Zo wordt duidelijk waarom er oordeel komt, ook over de plek die heilig was."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "De oudsten dachten dat niemand keek. Is jouw gedrag anders als je alleen bent? Waarom?"
+  }
+ ]
+}

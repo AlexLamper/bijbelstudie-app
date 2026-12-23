@@ -8,8 +8,9 @@
    {"k":"ask","q":"Waar moet het volk het leven zoeken?","options":["Bij de heiligdommen in Bethel en Gilgal","Bij de HEER zelf","Bij de sterke legers van het land"],"answer":1,"reply":"Een bezoek aan een heilige plaats is iets anders dan God zelf zoeken."},
    {"k":"text","text":"Die God maakte de sterrenbeelden aan de hemel en giet het water van de zee uit over de aarde. Ook een sterke vesting houdt Hem niet tegen."}]},
   {"title":"Onrecht in de poort","ref":"Amos 5:10-17","icon":"warning","place":null,"visual":"none","beats":[
-   {"k":"text","text":"Wie in de poort eerlijk spreekt, wordt gehaat. Rechters nemen zwijggeld aan en arme mensen worden weggestuurd."},
+   {"k":"text","text":"Wie in de poort eerlijk spreekt, wordt gehaat. Er wordt omkoopgeld aangenomen en arme mensen worden weggestuurd."},
    {"k":"text","text":"De rijken nemen graan van de armen. Ze bouwen mooie stenen huizen, maar zullen er niet in wonen."},
+   {"k":"text","text":"Toch is er nog een weg. Zoek het goede, haat het kwade en zorg in de poort voor eerlijke rechtspraak."},
    {"k":"verse","passage":{"chapter":5,"from":14,"to":15}},
    {"k":"ask","q":"Wat vraagt Amos hier van het volk?","options":["Grotere huizen van steen bouwen","Zwijgen over alles wat verkeerd gaat","Het goede liefhebben en eerlijk rechtspreken"],"answer":2,"reply":"God zoeken en goed doen horen bij elkaar. Dan is er misschien nog genade voor wie overblijft."}]},
   {"title":"Een donkere dag","ref":"Amos 5:18-20","icon":"warning","place":null,"visual":"none","beats":[
@@ -19,7 +20,8 @@
   {"title":"Recht als water","ref":"Amos 5:21-27","icon":"water","place":null,"visual":"none","beats":[
    {"k":"text","text":"God zegt iets schokkends: Hij haat hun feesten. Hij wil hun offers niet zien en hun liederen en muziek niet horen."},
    {"k":"verse","passage":{"chapter":5,"from":24,"to":24}},
-   {"k":"text","text":"Recht moet blijven stromen, als een beek die nooit droogvalt. Het volk dient ook zelfgemaakte beelden. Daarom zal het ver weggevoerd worden, voorbij Damascus."}]}
+   {"k":"text","text":"Recht moet blijven stromen, als een beek die nooit droogvalt."},
+   {"k":"text","text":"Dan volgen een vraag over offers in de woestijn en woorden over zelfgemaakte afgodsbeelden. Uitleggers lezen die verschillend. De uitkomst is duidelijk: het volk wordt ver weggevoerd, voorbij Damascus."}]}
  ]},
  {"t":"read","stage":"Lezen","wise":"Let op het woord zoeken in vers 4, 6 en 14. Wat moet je volgens die verzen zoeken, en wat niet?","passages":[{"chapter":5,"from":4,"to":6},{"chapter":5,"from":14,"to":15},{"chapter":5,"from":21,"to":24}]},
  {"t":"mc","stage":"Begrip","id":"boek-amos_5_feesten","kind":"Meerkeuze","q":"Waarom wil God hun feesten en liederen niet?","options":["De muziek wordt niet goed gespeeld","Ze vieren godsdienst terwijl er onrecht gebeurt","God wil dat er nooit meer gezongen wordt"],"answer":1,"exp":"Het gaat God niet om de klank, maar om het leven dat erbij hoort: recht en eerlijkheid.","passage":{"chapter":5,"from":21,"to":24}},

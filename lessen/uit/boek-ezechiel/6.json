@@ -1,0 +1,244 @@
+{
+ "title": "Een woord tegen de bergen",
+ "chapter": 6,
+ "book": "Ezechiël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Altaren op de heuvels",
+   "body": "In Israël stonden op heuvels en onder grote bomen plekken om te offeren. Daar werden vaak afgoden vereerd. Daarom richt Ezechiël zich nu tot de bergen.",
+   "facts": [
+    {
+     "icon": "mountain",
+     "label": "Hoogten",
+     "value": "Offerplaatsen, vaak op een heuvel"
+    },
+    {
+     "icon": "warning",
+     "label": "Afgoden",
+     "value": "Goden die mensen in plaats van God vereren"
+    },
+    {
+     "icon": "people",
+     "label": "Toehoorders",
+     "value": "Ballingen, ver van die bergen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-ezechiel_6_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom spreekt Ezechiël juist de bergen aan?",
+   "options": [
+    "Daar stonden veel altaren voor afgoden",
+    "Daar wilden de ballingen gaan wonen",
+    "Daar stond het paleis van Nebukadnezar"
+   ],
+   "answer": 0,
+   "exp": "De bergen staan voor de offerplaatsen en voor het volk dat daar kwam.",
+   "passage": {
+    "chapter": 6,
+    "from": 2,
+    "to": 4
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Ezechiël 6",
+   "scenes": [
+    {
+     "title": "Weg met de altaren",
+     "ref": "Ezechiël 6:1-7",
+     "icon": "mountain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ezechiël moet zijn gezicht naar de bergen van Israël richten. God zegt tegen bergen, heuvels en dalen dat er oorlog komt."
+      },
+      {
+       "k": "text",
+       "text": "De altaren worden vernield en de afgodsbeelden gebroken. Bij die beelden zullen doden liggen. De afgoden kunnen niemand redden."
+      },
+      {
+       "k": "ask",
+       "q": "Wat blijkt over de afgoden?",
+       "options": [
+        "Ze beschermen de mensen die bij hen offeren",
+        "Ze kunnen hun vereerders niet redden"
+       ],
+       "answer": 1,
+       "reply": "Waar mensen hulp zochten, is geen hulp te vinden."
+      }
+     ]
+    },
+    {
+     "title": "Een rest blijft over",
+     "ref": "Ezechiël 6:8-10",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Toch zegt God: Ik laat een rest over. Sommigen ontkomen en komen in vreemde landen terecht."
+      },
+      {
+       "k": "text",
+       "text": "Daar zullen zij aan God denken. Ze zien dat hun hart van Hem is weggelopen. Ze krijgen afkeer van wat ze gedaan hebben."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 6,
+        "from": 9,
+        "to": 9
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat gebeurt er met de rest in het vreemde land?",
+       "options": [
+        "Ze denken weer aan God en zien hun fouten in",
+        "Ze vergeten Israël en zijn God voorgoed",
+        "Ze bouwen daar nieuwe altaren voor afgoden"
+       ],
+       "answer": 0,
+       "reply": "Midden in het oordeel is er ruimte voor inkeer."
+      }
+     ]
+    },
+    {
+     "title": "Ach en wee",
+     "ref": "Ezechiël 6:11-14",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ezechiël moet in zijn handen slaan, met zijn voet stampen en ach roepen. Zo laat hij zien hoe erg het is."
+      },
+      {
+       "k": "text",
+       "text": "Oorlog, honger en ziekte treffen mensen ver weg en dichtbij. Het land wordt woest."
+      },
+      {
+       "k": "text",
+       "text": "Steeds klinkt dezelfde zin: dan zullen jullie weten dat Ik de HEER ben. Daar is het God om te doen: dat Hij gekend wordt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Eén zin komt in dit hoofdstuk steeds terug. Tel mee en bedenk waarom God hem herhaalt.",
+   "passages": [
+    {
+     "chapter": 6,
+     "from": 7,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_6_gebaar",
+   "kind": "Meerkeuze",
+   "q": "Wat moet Ezechiël doen terwijl hij spreekt?",
+   "options": [
+    "Offers brengen op een heuvel",
+    "Zijn haar afscheren",
+    "In zijn handen slaan en met zijn voet stampen"
+   ],
+   "answer": 2,
+   "exp": "Met dat gebaar en zijn roep laat hij zien hoe ernstig het kwaad en de gevolgen zijn (6:11).",
+   "passage": {
+    "chapter": 6,
+    "from": 11,
+    "to": 11
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_6_zin",
+   "kind": "Meerkeuze",
+   "q": "Welk doel klinkt steeds terug in dit hoofdstuk?",
+   "options": [
+    "Dat zij zullen weten wie de HEER is",
+    "Dat Israël groter wordt dan Babel",
+    "Dat de bergen weer vruchtbaar worden"
+   ],
+   "answer": 0,
+   "exp": "Het herhaalde doel is dat zij de HEER leren kennen (6:7, 10, 13, 14).",
+   "passage": {
+    "chapter": 6,
+    "from": 13,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_6_hoop",
+   "kind": "Waar of onwaar",
+   "q": "Volgens dit hoofdstuk blijft er niemand van het volk over.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "God zegt juist dat Hij een rest overlaat (6:8).",
+   "passage": {
+    "chapter": 6,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_6_koppel",
+   "pairs": [
+    [
+     "De altaren",
+     "worden vernield"
+    ],
+    [
+     "De ontkomen mensen",
+     "denken in de vreemde aan God"
+    ],
+    [
+     "Het land",
+     "wordt woest"
+    ]
+   ],
+   "exp": "Zie vers 4, vers 9 en vers 14.",
+   "passage": {
+    "chapter": 6,
+    "from": 4,
+    "to": 14
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Waarom zo'n groot woord over trouw?",
+   "body": "De profeten vergelijken het vereren van afgoden vaak met ontrouw in een huwelijk. Daarom gaat het hier over een hart dat wegloopt. Het is meer dan een regel overtreden: het is een relatie die stuk gaat."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Sommigen denken pas ver van huis weer aan God. Herken je dat iets pas helder wordt als je het kwijt bent?"
+  }
+ ]
+}

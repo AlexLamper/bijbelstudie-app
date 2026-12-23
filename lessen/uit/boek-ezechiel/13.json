@@ -1,0 +1,268 @@
+{
+ "title": "Een muur vol kalk",
+ "chapter": 13,
+ "book": "Ezechiël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Wie spreekt namens God?",
+   "body": "Ezechiël is niet de enige die zich profeet noemt. Er zijn ook anderen die zeggen dat God door hen spreekt. In dit hoofdstuk spreekt God zich tegen hen uit.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Profeet",
+     "value": "Iemand die namens God spreekt"
+    },
+    {
+     "icon": "warning",
+     "label": "Valse profeet",
+     "value": "Iemand die dat beweert, maar niet door God gezonden is"
+    },
+    {
+     "icon": "house",
+     "label": "Pleisteren",
+     "value": "Een laag over een muur smeren zodat hij er netjes uitziet"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-ezechiel_13_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is een valse profeet?",
+   "options": [
+    "Een profeet die in een vreemd land woont",
+    "Iemand die zegt namens God te spreken, maar niet door Hem gezonden is",
+    "Een priester die niet meer in de tempel werkt"
+   ],
+   "answer": 1,
+   "exp": "Het gaat erom of God die persoon echt gezonden heeft.",
+   "passage": {
+    "chapter": 13,
+    "from": 6,
+    "to": 7
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Ezechiël 13",
+   "scenes": [
+    {
+     "title": "Uit eigen hart",
+     "ref": "Ezechiël 13:1-9",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Deze profeten halen hun boodschap uit zichzelf. Ze zeggen: de HEER heeft gesproken, maar Hij heeft hen niet gestuurd."
+      },
+      {
+       "k": "text",
+       "text": "God vergelijkt hen met vossen tussen puinhopen. Ze repareren de gaten in de muur niet, terwijl het volk juist bescherming nodig heeft."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is het grote verwijt aan deze profeten?",
+       "options": [
+        "Ze spreken te weinig over de tempel",
+        "Ze wonen te ver van het volk",
+        "Ze zeggen namens God wat Hij niet gezegd heeft"
+       ],
+       "answer": 2,
+       "reply": "Ze gebruiken Gods naam voor hun eigen ideeën."
+      },
+      {
+       "k": "text",
+       "text": "God keert zich tegen hen. Ze zullen niet meer bij zijn volk horen en niet in het land Israël komen."
+      }
+     ]
+    },
+    {
+     "title": "De wankele wand",
+     "ref": "Ezechiël 13:10-16",
+     "icon": "house",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De profeten roepen vrede, terwijl er geen vrede is. Het is alsof iemand een zwakke wand bouwt en anderen er kalk overheen smeren."
+      },
+      {
+       "k": "text",
+       "text": "Dan komen stortregen, hagel en storm. De wand valt om en het fundament komt bloot te liggen. Zo zal ook de stad vallen."
+      },
+      {
+       "k": "ask",
+       "q": "Waar staat de laag kalk voor?",
+       "options": [
+        "Voor mooie woorden die het gevaar verbergen",
+        "Voor de offers in de tempel",
+        "Voor de huizen van de ballingen"
+       ],
+       "answer": 0,
+       "reply": "De buitenkant lijkt stevig, maar de wand blijft zwak."
+      }
+     ]
+    },
+    {
+     "title": "Vrouwen die jagen",
+     "ref": "Ezechiël 13:17-23",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ook sommige vrouwen profeteren uit zichzelf. Ze maken banden en hoofddoeken om mensen in hun macht te krijgen. Dat lijkt op toverij."
+      },
+      {
+       "k": "text",
+       "text": "Voor een beetje gerst en brood misleiden ze Gods volk. Goede mensen maken ze verdrietig, en slechte mensen moedigen ze aan om zo door te gaan."
+      },
+      {
+       "k": "text",
+       "text": "God zal de banden en doeken stukscheuren en zijn volk uit hun hand redden."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-ezechiel_13_volgorde",
+   "q": "Zet de redenering van Ezechiël 13 in volgorde",
+   "items": [
+    "Profeten spreken uit zichzelf",
+    "De gepleisterde wand stort in",
+    "Ook vrouwen misleiden het volk",
+    "God redt zijn volk uit hun hand"
+   ],
+   "exp": "Eerst de profeten (1-9), dan de wand (10-16), de vrouwen (17-19) en de redding (20-23).",
+   "passage": {
+    "chapter": 13,
+    "from": 1,
+    "to": 23
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Stel je de wand voor. Wat gebeurt ermee als het weer omslaat, en wat blijft er van de kalk over?",
+   "passages": [
+    {
+     "chapter": 13,
+     "from": 8,
+     "to": 15
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_13_vrede",
+   "kind": "Meerkeuze",
+   "q": "Waarom is de boodschap 'vrede' hier gevaarlijk?",
+   "options": [
+    "Omdat vrede nooit van God komt",
+    "Omdat mensen dan denken dat er niets hoeft te veranderen",
+    "Omdat de vijand haar kan horen"
+   ],
+   "answer": 1,
+   "exp": "Er is geen vrede. Wie dat toch belooft, houdt mensen af van de waarheid.",
+   "passage": {
+    "chapter": 13,
+    "from": 10,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_13_gevolg",
+   "kind": "Denkvraag",
+   "q": "Wat doen de vrouwen met slechte mensen?",
+   "options": [
+    "Ze sturen hen de stad uit",
+    "Ze waarschuwen hen streng",
+    "Ze moedigen hen aan om niet te veranderen"
+   ],
+   "answer": 2,
+   "exp": "Daardoor keren die mensen niet terug van hun verkeerde weg.",
+   "passage": {
+    "chapter": 13,
+    "from": 22,
+    "to": 22
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_13_eigen",
+   "kind": "Meerkeuze",
+   "q": "Waar halen deze profeten hun boodschap vandaan?",
+   "options": [
+    "Uit de boeken van de priesters",
+    "Van de koning van Babel",
+    "Uit zichzelf"
+   ],
+   "answer": 2,
+   "exp": "Ze volgen hun eigen geest en hebben niets van God gezien.",
+   "passage": {
+    "chapter": 13,
+    "from": 2,
+    "to": 3
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_13_koppel",
+   "pairs": [
+    [
+     "Vossen",
+     "profeten die gaten niet repareren"
+    ],
+    [
+     "Kalk",
+     "woorden die het gevaar bedekken"
+    ],
+    [
+     "Banden en doeken",
+     "middelen om mensen te vangen"
+    ]
+   ],
+   "exp": "De vossen staan in vers 4, de kalk in vers 10 en de banden en doeken in vers 18.",
+   "passage": {
+    "chapter": 13,
+    "from": 4,
+    "to": 18
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Jeremia hoort het ook",
+   "body": "De profeet Jeremia leeft in dezelfde tijd, maar in Jeruzalem. Ook hij klaagt over leiders die 'vrede' roepen terwijl er geen vrede is.",
+   "passages": [
+    {
+     "book": "Jeremia",
+     "chapter": 6,
+     "from": 13,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wanneer hoor je liever een geruststelling dan de waarheid? Wie durft jou eerlijk te zeggen hoe het zit?"
+  }
+ ]
+}

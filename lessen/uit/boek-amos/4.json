@@ -3,26 +3,26 @@
  {"t":"mc","stage":"Context","id":"boek-amos_4_context","kind":"Meerkeuze","q":"Wat betekent het woord bekeren?","options":["Een offer brengen in een tempel","Verhuizen naar een ander land","Omkeren en bij God terugkomen"],"answer":2,"exp":"Dit woord keert in het hoofdstuk steeds terug.","passage":{"chapter":4,"from":6,"to":6}},
  {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Amos 4","scenes":[
   {"title":"Drinken ten koste van armen","ref":"Amos 4:1-3","icon":"food","place":"Samaria","visual":"none","beats":[
-   {"k":"text","text":"Amos noemt zijn hoorsters koeien van Basan. Zij onderdrukken arme mensen en zeggen tegen hun mannen: breng nog iets te drinken."},
+   {"k":"text","text":"Amos spreekt de koeien van Basan aan, waarschijnlijk rijke vrouwen in Samaria. Zij onderdrukken arme mensen en zeggen tegen hun heren, vermoedelijk hun mannen: breng ons te drinken."},
    {"k":"text","text":"God zweert bij Zijn heiligheid dat er een dag komt waarop zij worden weggesleept, door gaten in de muren heen."},
    {"k":"ask","q":"Wat verwijt Amos deze mensen?","options":["Ze leven er goed van terwijl ze armen verdrukken","Ze verzorgen hun vee niet goed","Ze weigeren wijn te drinken"],"answer":0,"reply":"Het gemak van de een wordt betaald door de nood van de ander."}]},
   {"title":"Kom maar offeren","ref":"Amos 4:4-5","icon":"pray","place":"Gilgal","visual":"map","mapPlaces":["Bethel"],"beats":[
    {"k":"text","text":"Dan volgt een spottende uitnodiging: ga naar Bethel en Gilgal en doe daar nog meer kwaad. Breng maar offers en tienden, een tiende deel van wat je hebt."},
    {"k":"text","text":"Ze laten graag horen hoeveel ze vrijwillig geven. Dat vinden ze zelf mooi."},
-   {"k":"ask","q":"Hoe is deze uitnodiging bedoeld?","options":["Als een vriendelijk verzoek om vaker te komen","Als spot: hun offers lossen hun onrecht niet op","Als een nieuwe regel voor de priesters"],"answer":1,"reply":"Amos zegt het tegendeel van wat hij meent. Vroom doen met onrecht erbij maakt het alleen erger."}]},
+   {"k":"ask","q":"Hoe is deze uitnodiging bedoeld?","options":["Als een vriendelijk verzoek om vaker te komen","Als spot: hun offers lossen hun onrecht niet op","Als een nieuwe regel voor de priesters"],"answer":1,"reply":"De uitnodiging bedoelt het tegendeel. Vroom doen met onrecht erbij maakt het alleen erger."}]},
   {"title":"Vijf keer een waarschuwing","ref":"Amos 4:6-11","icon":"warning","place":null,"visual":"none","beats":[
    {"k":"text","text":"God noemt wat er al gebeurd is. Er was honger. De regen bleef uit, zodat mensen van stad tot stad liepen om water."},
-   {"k":"text","text":"Ziekte in het gewas en rupsen vraten de tuinen en wijngaarden kaal. Daarna kwamen pest, oorlog en verwoesting."},
+   {"k":"text","text":"Het gewas werd ziek en rupsen vraten de tuinen en wijngaarden kaal. Daarna kwamen pest, oorlog en verwoesting."},
    {"k":"text","text":"Na elke ramp klinkt dezelfde zin: toch zijn jullie niet bij Mij teruggekomen."},
    {"k":"ask","q":"Wat had God met deze rampen voor ogen, zoals Amos het vertelt?","options":["Dat het volk naar een ander land zou trekken","Dat het volk meer voorraad zou opslaan","Dat het volk bij Hem terug zou komen"],"answer":2,"reply":"De herhaalde zin laat zien wat God zocht: hun terugkeer."}]},
   {"title":"Maak je klaar","ref":"Amos 4:12-13","icon":"mountain","place":null,"visual":"none","beats":[
    {"k":"text","text":"Omdat zij niet omkeren, moet Israël zich nu klaarmaken om zijn God te ontmoeten."},
-   {"k":"text","text":"Wie is die God? Hij vormt de bergen, schept de wind en maakt de morgen donker. Hij is de HEER van de hemelse legers."}]}
+   {"k":"text","text":"Wie is die God? Hij vormt de bergen, schept de wind en gaat over de hoogten van de aarde. Hij is de HEER van de hemelse legers."}]}
  ]},
  {"t":"read","stage":"Lezen","wise":"Tel mee hoe vaak de zin over niet terugkomen klinkt. Merk op hoe de toon verandert bij vers 12.","passages":[{"chapter":4,"from":6,"to":13}]},
  {"t":"mc","stage":"Begrip","id":"boek-amos_4_waar","kind":"Waar of onwaar","q":"Volgens Amos is er niets mis, omdat de mensen trouw offers brengen.","options":["Waar","Onwaar"],"answer":1,"exp":"De offers worden met spot genoemd. Intussen worden armen verdrukt.","passage":{"chapter":4,"from":4,"to":5}},
  {"t":"match","stage":"Begrip","id":"boek-amos_4_koppel","pairs":[["De regen blijft uit","mensen zoeken water"],["Rupsen komen","tuinen worden kaalgevreten"],["Bethel en Gilgal","mensen brengen offers"]],"exp":"Wat bij elkaar hoort in dit hoofdstuk.","passage":{"chapter":4,"from":4,"to":9}},
- {"t":"mc","stage":"Begrip","id":"boek-amos_4_god","kind":"Wie is het?","q":"Hij vormt de bergen, schept de wind en maakt de morgen donker. Wie is Hij?","options":["De HEER, die Israël zal ontmoeten","De koning die in Samaria woont","Een priester uit Gilgal"],"answer":0,"exp":"Het slot van het hoofdstuk beschrijft wie God is.","passage":{"chapter":4,"from":13,"to":13}},
+ {"t":"mc","stage":"Begrip","id":"boek-amos_4_god","kind":"Wie is het?","q":"Hij vormt de bergen, schept de wind en gaat over de hoogten van de aarde. Wie is Hij?","options":["De HEER, die Israël zal ontmoeten","De koning die in Samaria woont","Een priester uit Gilgal"],"answer":0,"exp":"Het slot van het hoofdstuk beschrijft wie God is.","passage":{"chapter":4,"from":13,"to":13}},
  {"t":"mc","stage":"Begrip","id":"boek-amos_4_denk","kind":"Denkvraag","q":"Waarom eindigt het hoofdstuk met een beschrijving van Gods macht?","options":["Om te zeggen dat God ver weg blijft","Om te laten voelen met Wie Israël te maken krijgt","Om uit te leggen hoe je water vindt"],"answer":1,"exp":"Wie zijn God gaat ontmoeten, ontmoet de Maker van alles. Dat maakt de oproep ernstig.","passage":{"chapter":4,"from":12,"to":13}},
  {"t":"info","stage":"Verdieping","title":"Als Sodom en Gomorra","body":"In vers 11 vergelijkt God de verwoesting met wat met Sodom en Gomorra gebeurde, een verhaal dat de hoorders kenden. Toch werd Israël gered, als een stuk brandhout dat net uit het vuur is gehaald.","passages":[{"book":"Genesis","chapter":19,"from":24,"to":25}]},
  {"t":"reflect","stage":"Verdieping","q":"Soms doe je iets goeds terwijl er ergens anders iets scheef blijft. Herken je dat, en wat zou je daaraan willen veranderen?"}

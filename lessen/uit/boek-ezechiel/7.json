@@ -1,0 +1,284 @@
+{
+ "title": "Als geld niet meer helpt",
+ "chapter": 7,
+ "book": "Ezechiël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het klinkt als een alarm",
+   "body": "Dit hoofdstuk is kort van adem. Zinnen worden herhaald, als een sirene. Het onderwerp: voor het land Israël is het einde dichtbij.",
+   "facts": [
+    {
+     "icon": "warning",
+     "label": "De dag",
+     "value": "Het moment waarop God oordeelt"
+    },
+    {
+     "icon": "house",
+     "label": "Het land",
+     "value": "Israël, met Jeruzalem"
+    },
+    {
+     "icon": "pen",
+     "label": "Stijl",
+     "value": "Korte, herhaalde uitroepen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-ezechiel_7_context",
+   "kind": "Meerkeuze",
+   "q": "Waar gaat de uitdrukking 'de dag' hier over?",
+   "options": [
+    "Een jaarlijks feest in de tempel",
+    "Het moment waarop God oordeelt",
+    "De eerste dag van de ballingschap van Ezechiël"
+   ],
+   "answer": 1,
+   "exp": "Ezechiël kondigt aan dat Gods oordeel nu echt komt.",
+   "passage": {
+    "chapter": 7,
+    "from": 2,
+    "to": 7
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Ezechiël 7",
+   "scenes": [
+    {
+     "title": "Het einde is er",
+     "ref": "Ezechiël 7:1-9",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt: het einde komt over het hele land, tot in alle hoeken."
+      },
+      {
+       "k": "text",
+       "text": "Het oordeel is niet willekeurig. God oordeelt de mensen naar hun eigen wegen: wat zij deden, komt op hen terug."
+      },
+      {
+       "k": "ask",
+       "q": "Waarnaar oordeelt God het volk?",
+       "options": [
+        "Naar hun eigen daden",
+        "Naar de daden van Babel",
+        "Naar de rijkdom die zij bezitten"
+       ],
+       "answer": 0,
+       "reply": "Het volk krijgt de gevolgen van zijn eigen weg."
+      }
+     ]
+    },
+    {
+     "title": "Kopen en verkopen heeft geen zin",
+     "ref": "Ezechiël 7:10-18",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Trots en geweld zijn opgeschoten als een plant. Nu komt de dag."
+      },
+      {
+       "k": "text",
+       "text": "Wie koopt, hoeft niet blij te zijn. Wie verkoopt, niet te treuren. Alles raakt ontwricht, gewone zaken tellen niet meer."
+      },
+      {
+       "k": "text",
+       "text": "Men blaast wel op de trompet, maar niemand trekt ten strijde. Buiten is er het zwaard, binnen honger en ziekte. De handen worden slap."
+      }
+     ]
+    },
+    {
+     "title": "Zilver op straat",
+     "ref": "Ezechiël 7:19-22",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De mensen gooien hun zilver op straat. Hun goud kan hen niet redden en het stilt geen honger."
+      },
+      {
+       "k": "text",
+       "text": "Van kostbare dingen hadden zij afgodsbeelden gemaakt. Dat bezit wordt nu buit voor vreemden."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom gooien zij hun zilver weg?",
+       "options": [
+        "Ze willen het aan de armen geven",
+        "Het kan hen niet redden en hun honger niet stillen"
+       ],
+       "answer": 1,
+       "reply": "Waar zij op vertrouwden, blijkt waardeloos op de dag van het oordeel."
+      }
+     ]
+    },
+    {
+     "title": "Niemand weet raad",
+     "ref": "Ezechiël 7:23-27",
+     "icon": "question",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het land is vol bloed en geweld. De ene ramp volgt op de andere. Men zoekt vrede, maar vindt die niet."
+      },
+      {
+       "k": "text",
+       "text": "Ze zoeken een visioen bij een profeet, maar de priester heeft geen onderwijs meer en de oudsten geen raad. Ook de koning rouwt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-ezechiel_7_volgorde",
+   "q": "Hoe loopt de boodschap?",
+   "items": [
+    "Het einde wordt aangekondigd",
+    "Handel en strijd vallen stil",
+    "Zilver en goud helpen niet",
+    "Niemand kan nog raad geven"
+   ],
+   "exp": "Aankondiging (2-9), stilvallen (12-14), geld (19) en geen raad (26).",
+   "passage": {
+    "chapter": 7,
+    "from": 2,
+    "to": 26
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees hardop. Hoor hoe de herhaling je dwingt om stil te staan bij wat er komt.",
+   "passages": [
+    {
+     "chapter": 7,
+     "from": 2,
+     "to": 9
+    },
+    {
+     "chapter": 7,
+     "from": 19,
+     "to": 19
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_7_raad",
+   "kind": "Waar of onwaar",
+   "q": "Als de rampen komen, weten de leiders precies wat er moet gebeuren.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Priester, oudsten en koning staan met lege handen (7:26-27).",
+   "passage": {
+    "chapter": 7,
+    "from": 26,
+    "to": 27
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_7_geweld",
+   "kind": "Meerkeuze",
+   "q": "Waarvan is het land en de stad vol, volgens God?",
+   "options": [
+    "Van bloed en geweld",
+    "Van vreemde handelaars",
+    "Van lege huizen"
+   ],
+   "answer": 0,
+   "exp": "God noemt bloedschuld en geweld als reden voor wat komt (7:23).",
+   "passage": {
+    "chapter": 7,
+    "from": 23,
+    "to": 23
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_7_weg",
+   "kind": "Denkvraag",
+   "q": "Wat bedoelt God als Hij de mensen oordeelt naar hun wegen?",
+   "options": [
+    "Hij let op de routes die zij reizen",
+    "Wat zij zelf deden, komt op hen terug",
+    "Hij volgt wat de buurvolken willen"
+   ],
+   "answer": 1,
+   "exp": "Met 'wegen' is hun manier van leven bedoeld (7:3-4).",
+   "passage": {
+    "chapter": 7,
+    "from": 3,
+    "to": 4
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_7_koppel",
+   "pairs": [
+    [
+     "De trompet",
+     "niemand trekt ten strijde"
+    ],
+    [
+     "Zilver en goud",
+     "kunnen niet redden"
+    ],
+    [
+     "De koning",
+     "bedrijft rouw"
+    ]
+   ],
+   "exp": "Zie vers 14, vers 19 en vers 27.",
+   "passage": {
+    "chapter": 7,
+    "from": 14,
+    "to": 27
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een bekend geluid bij de profeten",
+   "body": "Ook de profeet Zefanja zegt dat zilver en goud niet redden op de dag van Gods toorn. De profeten waarschuwen zo tegen een veiligheid die alleen op bezit rust.",
+   "passages": [
+    {
+     "book": "Zefanja",
+     "chapter": 1,
+     "from": 18,
+     "to": 18
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Op welke zekerheid leun jij het meest? Wat zou die waard zijn als alles om je heen wankelt?"
+  }
+ ]
+}

@@ -4,7 +4,7 @@
  {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Amos 6","scenes":[
   {"title":"Zeker van zichzelf","ref":"Amos 6:1-3","icon":"warning","place":"Samaria","visual":"none","beats":[
    {"k":"text","text":"Amos waarschuwt de mensen die zich zorgeloos en veilig voelen. Zij zien zichzelf als de eersten onder de volken."},
-   {"k":"text","text":"Kijk eens naar steden als Kalne, Hamat en Gat, zegt hij. Is jullie land beter dan die? Ze schuiven de kwade dag ver weg, maar halen het geweld dichtbij."},
+   {"k":"text","text":"Kijk eens naar steden als Kalne, Hamat en Gat, zegt hij, en vergelijk die met je eigen land. De leiders schuiven de kwade dag ver weg, maar halen het geweld dichtbij."},
    {"k":"ask","q":"Hoe denken deze leiders over slechte tijden?","options":["Ze zijn er elke dag bang voor","Ze denken dat die nog ver weg zijn","Ze bidden dat die snel komen"],"answer":1,"reply":"Ze voelen zich veilig en merken niet dat hun eigen gedrag het onheil dichterbij haalt."}]},
   {"title":"Een feest zonder verdriet","ref":"Amos 6:4-7","icon":"food","place":null,"visual":"none","beats":[
    {"k":"text","text":"Ze liggen op ivoren bedden en eten het beste vlees. Ze maken muziek, drinken wijn uit grote schalen en smeren zich in met de fijnste olie."},
@@ -25,6 +25,6 @@
  {"t":"mc","stage":"Begrip","id":"boek-amos_6_jozef","kind":"Waar of onwaar","q":"De leiders in dit hoofdstuk treuren diep om wat er met hun volk gebeurt.","options":["Waar","Onwaar"],"answer":1,"exp":"Ze feesten en raken niet geraakt door de ondergang van het volk.","passage":{"chapter":6,"from":6,"to":6}},
  {"t":"match","stage":"Begrip","id":"boek-amos_6_koppel","pairs":[["Ivoren bedden","de luxe van de leiders"],["Paarden op rotsen","iets onzinnigs"],["Een vreemd volk","zal Israël onderdrukken"]],"exp":"Drie beelden uit het hoofdstuk.","passage":{"chapter":6,"from":4,"to":14}},
  {"t":"mc","stage":"Begrip","id":"boek-amos_6_denk","kind":"Denkvraag","q":"Waarom is gerustheid hier gevaarlijk?","options":["Omdat rust altijd verkeerd is","Omdat de vijand dan vriend wordt","Omdat wie zich veilig waant, niet meer ziet wat er misgaat"],"answer":2,"exp":"De leiders denken dat hun niets kan gebeuren. Daardoor veranderen ze niets.","passage":{"chapter":6,"from":1,"to":3}},
- {"t":"info","stage":"Verdieping","title":"Een woordspel met plaatsnamen","body":"Veel vertalingen lezen in vers 13 de plaatsnamen Lodebar en Karnaïm, plaatsen die Israël volgens veel uitleggers had veroverd. Lodebar klinkt als niets en Karnaïm als hoorns, een beeld van kracht. Zo prikt Amos door hun trots heen."},
+ {"t":"info","stage":"Verdieping","title":"Een woordspel met plaatsnamen","body":"Veel vertalingen lezen in vers 13 de plaatsen Lodebar en Karnaïm, die Israël volgens veel uitleggers had veroverd. Lodebar klinkt als niets, Karnaïm betekent hoorns, een beeld van kracht. Andere vertalingen, zoals de Statenvertaling, geven die betekenis weer. Zo prikt Amos door de trots heen."},
  {"t":"reflect","stage":"Verdieping","q":"Van welke nood in je omgeving merk je weinig omdat je het zelf goed hebt?"}
 ]}

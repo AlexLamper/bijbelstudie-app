@@ -92,7 +92,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "De HEER geeft Hosea een opdracht die niemand verwacht. Hij moet trouwen met een vrouw die ontrouw is."
+       "text": "De HEER geeft Hosea een opdracht die niemand verwacht. Hij moet trouwen met een vrouw bij wie ontrouw hoort. Of zij dat al was of later werd, lezen uitleggers verschillend."
       },
       {
        "k": "text",
@@ -277,13 +277,13 @@
    "stage": "Begrip",
    "id": "boek-hosea_1_waar",
    "kind": "Waar of onwaar",
-   "q": "Na de drie namen is er volgens dit hoofdstuk geen enkele hoop meer.",
+   "q": "Na de drie harde namen klinkt er geen enkele hoop meer.",
    "options": [
     "Waar",
     "Onwaar"
    ],
    "answer": 1,
-   "exp": "Er volgt juist een belofte: zij zullen kinderen van de levende God heten (1:10).",
+   "exp": "Er volgt juist een belofte: zij zullen kinderen van de levende God heten.",
    "passage": {
     "chapter": 1,
     "from": 10,

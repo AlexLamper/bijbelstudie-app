@@ -72,7 +72,7 @@
       },
       {
        "k": "text",
-       "text": "Eerst geeft God zijn volk een tijd prijs, tot een vrouw haar kind heeft gekregen. Dan keren de anderen terug bij hun volk."
+       "text": "Eerst geeft God zijn volk een tijd prijs, tot een vrouw haar kind heeft gekregen. Dan keert de rest van zijn broeders terug bij het volk Israël."
       },
       {
        "k": "ask",
@@ -228,11 +228,11 @@
    "stage": "Begrip",
    "id": "boek-micha_5_weg",
    "kind": "Meerkeuze",
-   "q": "Waarom haalt God de paarden, vestingen en beelden weg?",
+   "q": "Hoe leggen veel uitleggers het weghalen van paarden en beelden uit?",
    "options": [
-    "Omdat het volk die niet meer kan betalen",
-    "Omdat het volk niet op zulke dingen moet vertrouwen",
-    "Omdat Assyrië erom heeft gevraagd"
+    "Het volk kan die niet meer betalen",
+    "Het volk moet niet op zulke dingen vertrouwen",
+    "Assyrië eist ze op als belasting"
    ],
    "answer": 1,
    "exp": "Wapens en beelden gaan samen weg. Het volk moet niet meer op eigen middelen en maaksels leunen.",

@@ -1,0 +1,275 @@
+{
+ "title": "Spreken, ook als niemand luistert",
+ "chapter": 2,
+ "book": "Ezechiël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Na het visioen de opdracht",
+   "body": "Ezechiël ligt op de grond na het zien van Gods heerlijkheid. Nu hoort hij wat God van hem wil.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Mensenkind",
+     "value": "Zo spreekt God Ezechiël aan: een gewoon, sterfelijk mens"
+    },
+    {
+     "icon": "warning",
+     "label": "Opstandig",
+     "value": "Niet willen luisteren en tegen God ingaan"
+    },
+    {
+     "icon": "book",
+     "label": "Boekrol",
+     "value": "Een lang opgerold blad, het boek van toen"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-ezechiel_2_context",
+   "kind": "Meerkeuze",
+   "q": "Wat bedoelt God met 'mensenkind'?",
+   "options": [
+    "Een kind dat nog moet opgroeien",
+    "Een engel in de gedaante van een mens",
+    "Een gewoon, sterfelijk mens"
+   ],
+   "answer": 2,
+   "exp": "Het is de aanspraak voor Ezechiël zelf: een mens tegenover de grote God (2:1).",
+   "passage": {
+    "chapter": 2,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Ezechiël 2",
+   "scenes": [
+    {
+     "title": "Sta op",
+     "ref": "Ezechiël 2:1-2",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt tegen Ezechiël dat hij op zijn voeten moet gaan staan, want Hij wil met hem spreken."
+      },
+      {
+       "k": "text",
+       "text": "Terwijl God spreekt, komt de Geest in Ezechiël. De Geest zet hem rechtop. Zo kan hij luisteren."
+      },
+      {
+       "k": "ask",
+       "q": "Wie helpt Ezechiël overeind?",
+       "options": [
+        "De ballingen om hem heen",
+        "De Geest",
+        "Hij doet het op eigen kracht"
+       ],
+       "answer": 1,
+       "reply": "God geeft een opdracht en geeft ook de kracht om te gaan staan."
+      }
+     ]
+    },
+    {
+     "title": "Naar een opstandig volk",
+     "ref": "Ezechiël 2:3-5",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God stuurt hem naar de Israëlieten. Zij en hun voorouders zijn steeds tegen God ingegaan. Ze zijn koppig en hard van hart."
+      },
+      {
+       "k": "text",
+       "text": "Ezechiël moet namens God spreken. Of ze luisteren of niet: ze zullen weten dat er een profeet onder hen is geweest."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 5,
+        "to": 5
+       }
+      }
+     ]
+    },
+    {
+     "title": "Niet bang zijn",
+     "ref": "Ezechiël 2:6-7",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het zal niet makkelijk zijn. God vergelijkt het met leven tussen distels en doornen, en wonen bij schorpioenen."
+      },
+      {
+       "k": "text",
+       "text": "Toch hoeft Ezechiël niet bang te zijn voor hun woorden of hun blikken. Zijn taak is: Gods woorden doorgeven."
+      },
+      {
+       "k": "ask",
+       "q": "Wanneer heeft Ezechiël zijn taak gedaan?",
+       "options": [
+        "Als hij Gods woorden heeft gezegd, met of zonder gehoor",
+        "Pas als het hele volk zich heeft veranderd"
+       ],
+       "answer": 0,
+       "reply": "Spreken is zijn deel. Wat de hoorders ermee doen, ligt bij hen."
+      }
+     ]
+    },
+    {
+     "title": "Doe jij niet mee",
+     "ref": "Ezechiël 2:8-10",
+     "icon": "book",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God waarschuwt Ezechiël: word zelf niet opstandig, zoals het volk. Doe je mond open en eet wat Ik je geef."
+      },
+      {
+       "k": "text",
+       "text": "Dan ziet Ezechiël een uitgestoken hand met een boekrol. De rol is aan beide kanten beschreven, met klachten, zuchten en ellende."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-ezechiel_2_volgorde",
+   "q": "Hoe verloopt dit hoofdstuk?",
+   "items": [
+    "De Geest zet Ezechiël overeind",
+    "God stuurt hem naar een opstandig volk",
+    "God zegt dat hij niet bang hoeft te zijn",
+    "Een hand houdt een boekrol voor hem"
+   ],
+   "exp": "Opstaan (1-2), zending (3-5), bemoediging (6-7) en de boekrol (9-10).",
+   "passage": {
+    "chapter": 2,
+    "from": 1,
+    "to": 10
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek de zinnen die met 'jij' tot Ezechiël gericht zijn. Wat moet hij wel doen, en wat niet?",
+   "passages": [
+    {
+     "chapter": 2,
+     "from": 3,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_2_bang",
+   "kind": "Waar of onwaar",
+   "q": "God belooft Ezechiël dat de mensen graag naar hem zullen luisteren.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "God houdt er rekening mee dat ze niet luisteren. Toch moet Ezechiël spreken (2:5 en 2:7).",
+   "passage": {
+    "chapter": 2,
+    "from": 5,
+    "to": 7
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_2_rol",
+   "kind": "Meerkeuze",
+   "q": "Wat voor boodschap staat er op de boekrol?",
+   "options": [
+    "Een lied over de overwinning",
+    "Klachten en ellende",
+    "De namen van alle ballingen"
+   ],
+   "answer": 1,
+   "exp": "De rol staat vol klachten, zuchten en wee. Zo zwaar is wat Ezechiël moet brengen (2:10).",
+   "passage": {
+    "chapter": 2,
+    "from": 9,
+    "to": 10
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_2_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom zegt God ook tegen Ezechiël dat hij niet opstandig mag zijn?",
+   "options": [
+    "Ook de boodschapper moet zelf naar God luisteren",
+    "Ezechiël heeft al geweigerd om te gaan",
+    "Het volk heeft over hem geklaagd"
+   ],
+   "answer": 0,
+   "exp": "Ezechiël hoort bij dat volk. Hij moet eerst zelf aannemen wat God geeft (2:8).",
+   "passage": {
+    "chapter": 2,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_2_koppel",
+   "pairs": [
+    [
+     "De Geest",
+     "zet Ezechiël op zijn voeten"
+    ],
+    [
+     "Distels en schorpioenen",
+     "beeld voor een moeilijke omgeving"
+    ],
+    [
+     "De uitgestoken hand",
+     "houdt de boekrol"
+    ]
+   ],
+   "exp": "Zie vers 2, vers 6 en vers 9.",
+   "passage": {
+    "chapter": 2,
+    "from": 2,
+    "to": 9
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een profeet is geen verkoper",
+   "body": "God meet Ezechiël niet af aan succes. Ook als niemand verandert, is er gesproken. Niemand kan later zeggen dat God zweeg: er was een profeet in hun midden."
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wanneer vind jij het moeilijk om iets eerlijks te zeggen omdat je niet weet hoe de ander reageert?"
+  }
+ ]
+}

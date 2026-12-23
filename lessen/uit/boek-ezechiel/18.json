@@ -1,0 +1,293 @@
+{
+ "title": "Ieder zijn eigen weg",
+ "chapter": 18,
+ "book": "Ezechiël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een spreekwoord onder vuur",
+   "body": "Onder het volk gaat een gezegde rond: de vaders aten onrijpe druiven en de kinderen krijgen er stroeve tanden van. Daarmee bedoelen ze: wij boeten voor wat onze ouders deden.",
+   "facts": [
+    {
+     "icon": "food",
+     "label": "Onrijpe druiven",
+     "value": "Zuur: ze geven een naar gevoel aan je tanden"
+    },
+    {
+     "icon": "family",
+     "label": "Het gezegde",
+     "value": "Kinderen dragen de gevolgen van de schuld van hun ouders"
+    },
+    {
+     "icon": "heart",
+     "label": "Bekeren",
+     "value": "Omkeren van een verkeerde weg, terug naar God"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-ezechiel_18_context",
+   "kind": "Meerkeuze",
+   "q": "Wat bedoelen de mensen met het spreekwoord?",
+   "options": [
+    "Dat kinderen beter moeten leren eten",
+    "Dat zij lijden door wat hun ouders deden",
+    "Dat de wijnoogst dit jaar mislukt is"
+   ],
+   "answer": 1,
+   "exp": "Ze leggen de schuld bij de generatie voor hen.",
+   "passage": {
+    "chapter": 18,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Ezechiël 18",
+   "scenes": [
+    {
+     "title": "Alle levens zijn van God",
+     "ref": "Ezechiël 18:1-4",
+     "icon": "family",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God wil dat dit spreekwoord verdwijnt. Vader en zoon zijn allebei van Hem."
+      },
+      {
+       "k": "text",
+       "text": "Wie zondigt, die zal zelf sterven."
+      }
+     ]
+    },
+    {
+     "title": "Vader, zoon en kleinzoon",
+     "ref": "Ezechiël 18:5-20",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God geeft een voorbeeld. Een man leeft rechtvaardig: hij dient geen afgoden, is trouw, onderdrukt niemand en geeft eten aan wie honger heeft. Hij zal leven."
+      },
+      {
+       "k": "text",
+       "text": "Zijn zoon is gewelddadig en doet het omgekeerde. Het goede van zijn vader redt hem niet."
+      },
+      {
+       "k": "text",
+       "text": "Maar diens zoon ziet dat alles en doet het anders. Hij sterft niet om de schuld van zijn vader."
+      },
+      {
+       "k": "ask",
+       "q": "Wat gebeurt er met de kleinzoon, die het anders doet?",
+       "options": [
+        "Hij draagt toch de schuld van zijn vader",
+        "Hij zal leven",
+        "Hij leeft alleen als zijn vader verandert"
+       ],
+       "answer": 1,
+       "reply": "Een slechte vader bepaalt niet hoe God over de zoon oordeelt."
+      }
+     ]
+    },
+    {
+     "title": "Een mens kan veranderen",
+     "ref": "Ezechiël 18:21-24",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Als een slechte mens omkeert en doet wat goed is, zal hij leven. Wat hij verkeerd deed, wordt hem niet meer aangerekend."
+      },
+      {
+       "k": "text",
+       "text": "Het kan ook andersom: wie goed leefde en het kwaad kiest, kan niet teren op vroeger."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 18,
+        "from": 23,
+        "to": 23
+       }
+      }
+     ]
+    },
+    {
+     "title": "Is God wel eerlijk?",
+     "ref": "Ezechiël 18:25-32",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Het volk zegt: de weg van de Heer is niet eerlijk. God draait de vraag om: zijn het niet jullie wegen die niet deugen?"
+      },
+      {
+       "k": "text",
+       "text": "Hij roept: keer om, gooi het kwaad van je weg en zorg voor een nieuw hart en een nieuwe geest. Want Hij wil niet dat iemand sterft."
+      },
+      {
+       "k": "ask",
+       "q": "Wat wil God volgens het slot?",
+       "options": [
+        "Dat mensen omkeren en leven",
+        "Dat iedereen gestraft wordt",
+        "Dat het volk het spreekwoord blijft zeggen"
+       ],
+       "answer": 0,
+       "reply": "Het hoofdstuk eindigt met een uitnodiging."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-ezechiel_18_volgorde",
+   "q": "Zet de redenering van Ezechiël 18 in volgorde",
+   "items": [
+    "God wijst het spreekwoord af",
+    "Voorbeeld van vader, zoon en kleinzoon",
+    "Wie omkeert, zal leven",
+    "God roept: keer om en leef"
+   ],
+   "exp": "Eerst het spreekwoord (1-4), dan het voorbeeld (5-20), het omkeren (21-28) en de oproep (30-32).",
+   "passage": {
+    "chapter": 18,
+    "from": 1,
+    "to": 32
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek wat God met het verleden doet van iemand die omkeert.",
+   "passages": [
+    {
+     "chapter": 18,
+     "from": 21,
+     "to": 23
+    },
+    {
+     "chapter": 18,
+     "from": 30,
+     "to": 32
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_18_omkeren",
+   "kind": "Meerkeuze",
+   "q": "Wat gebeurt er met de fouten van iemand die omkeert?",
+   "options": [
+    "Zijn kinderen moeten ze goedmaken",
+    "Ze blijven altijd tegen hem meetellen",
+    "Ze worden hem niet meer aangerekend"
+   ],
+   "answer": 2,
+   "exp": "God zegt dat zijn overtredingen niet meer herdacht worden.",
+   "passage": {
+    "chapter": 18,
+    "from": 22,
+    "to": 22
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_18_waar",
+   "kind": "Waar of onwaar",
+   "q": "Volgens dit hoofdstuk heeft God er plezier in als een slechte mens sterft.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "God wil juist dat hij omkeert en leeft.",
+   "passage": {
+    "chapter": 18,
+    "from": 32,
+    "to": 32
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_18_eerlijk",
+   "kind": "Denkvraag",
+   "q": "Het volk noemt Gods weg niet eerlijk. Wat antwoordt God?",
+   "options": [
+    "Dat Hij niets hoeft uit te leggen",
+    "Dat juist hun eigen wegen niet deugen",
+    "Dat hun ouders de schuld hebben"
+   ],
+   "answer": 1,
+   "exp": "God draait de vraag om en roept hen op om te keren.",
+   "passage": {
+    "chapter": 18,
+    "from": 29,
+    "to": 30
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_18_koppel",
+   "pairs": [
+    [
+     "De rechtvaardige man",
+     "zal leven"
+    ],
+    [
+     "De gewelddadige zoon",
+     "wordt niet gered door zijn vader"
+    ],
+    [
+     "De kleinzoon",
+     "doet het anders dan zijn vader"
+    ]
+   ],
+   "exp": "Het voorbeeld staat in vers 5-17.",
+   "passage": {
+    "chapter": 18,
+    "from": 5,
+    "to": 17
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een nieuw hart: opdracht en gave",
+   "body": "Hier zegt God: maak je een nieuw hart. Elders in dit boek belooft Hij dat Hij het zelf geeft. Ezechiël zet de oproep en de belofte beide in zijn boek.",
+   "passages": [
+    {
+     "book": "Ezechiël",
+     "chapter": 36,
+     "from": 26,
+     "to": 27
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Heb je weleens gedacht: zo ben ik nu eenmaal, door mijn verleden? Wat doet dit hoofdstuk met die gedachte?"
+  }
+ ]
+}

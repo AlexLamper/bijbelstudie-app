@@ -10,11 +10,11 @@
   {"title":"Geen vrijbrief","ref":"Amos 9:7-10","icon":"grain","place":null,"visual":"none","beats":[
    {"k":"text","text":"God zegt: Ik leidde Israël uit Egypte, maar Ik bracht ook de Filistijnen en de Syriërs waar ze nu zijn. Israël kan zich daar niet op beroemen."},
    {"k":"text","text":"Het zondige koninkrijk wordt van de aarde weggedaan. Toch zal God het huis van Jakob niet helemaal vernietigen."},
-   {"k":"text","text":"Hij schudt het volk als in een zeef. Wie denkt dat het kwaad hem nooit zal bereiken, vergist zich."},
+   {"k":"text","text":"Hij schudt het volk onder alle volken, als in een zeef. Wie denkt dat het kwaad hem nooit zal bereiken, vergist zich."},
    {"k":"ask","q":"Wat belooft God midden in dit oordeel?","options":["Dat niemand iets zal overkomen","Dat de Filistijnen Israël zullen redden","Dat Hij Jakob niet helemaal vernietigt"],"answer":2,"reply":"Er blijft iets over. Dat is de opening naar de belofte die volgt."}]},
   {"title":"Weer opgebouwd","ref":"Amos 9:11-12","icon":"house","place":null,"visual":"none","beats":[
    {"k":"text","text":"Er komt een dag waarop God de vervallen hut van David weer opbouwt. De gaten worden gedicht, het wordt weer zoals vroeger."},
-   {"k":"text","text":"Het herstel reikt ver: ook wat van Edom overblijft en andere volken die bij Gods naam horen, komen erbij."},
+   {"k":"text","text":"Het herstel reikt ver: het volk krijgt wat van Edom overblijft in bezit, en ook de andere volken die Gods naam dragen."},
    {"k":"ask","q":"Wat zal God weer opbouwen?","options":["De vervallen hut van David","Het altaar uit het begin van dit hoofdstuk","De ivoren huizen van Samaria"],"answer":0,"reply":"Het koningshuis van David krijgt weer toekomst."}]},
   {"title":"Overvloed en thuis","ref":"Amos 9:13-15","icon":"grain","place":null,"visual":"none","beats":[
    {"k":"text","text":"De oogst is zo groot dat het ploegen begint terwijl het maaien nog bezig is. De heuvels druipen van zoete wijn."},
@@ -26,6 +26,6 @@
  {"t":"mc","stage":"Begrip","id":"boek-amos_9_ontkomen","kind":"Waar of onwaar","q":"Volgens het visioen kun je aan God ontkomen door je op de Karmel te verstoppen.","options":["Waar","Onwaar"],"answer":1,"exp":"Ook op de top van de Karmel zoekt en vindt God hen.","passage":{"chapter":9,"from":2,"to":3}},
  {"t":"match","stage":"Begrip","id":"boek-amos_9_koppel","pairs":[["De zeef","het volk wordt geschud"],["De hut van David","wordt weer opgebouwd"],["De heuvels","druipen van wijn"]],"exp":"Drie beelden uit het slot van Amos.","passage":{"chapter":9,"from":9,"to":13}},
  {"t":"mc","stage":"Begrip","id":"boek-amos_9_denk","kind":"Denkvraag","q":"Waarom herinnert God aan de reizen van andere volken?","options":["Israël moet bij de Filistijnen gaan wonen","De uittocht alleen is geen vrijbrief om te doen wat je wilt","God heeft Israël nooit uit Egypte geleid"],"answer":1,"exp":"God leidt de geschiedenis van alle volken. Israël kan zich niet achter de eigen geschiedenis verschuilen.","passage":{"chapter":9,"from":7,"to":8}},
- {"t":"info","stage":"Verdieping","title":"Jakobus haalt dit slot aan","body":"In Handelingen vraagt de gemeente of niet-Joden erbij mogen horen. Jakobus haalt dan de woorden over de hut van David aan. Hij ziet daarin dat God ook andere volken bij zich roept.","passages":[{"book":"Handelingen","chapter":15,"from":15,"to":17}]},
+ {"t":"info","stage":"Verdieping","title":"Jakobus haalt dit slot aan","body":"In Handelingen vraagt de gemeente of niet-Joden erbij mogen horen. Jakobus haalt dan de woorden over de hut van David aan, in een iets andere vorm: andere mensen gaan de Heer zoeken. Hij ziet daarin dat God ook andere volken bij zich roept.","passages":[{"book":"Handelingen","chapter":15,"from":15,"to":17}]},
  {"t":"reflect","stage":"Verdieping","q":"Amos begint met een brullende leeuw en eindigt met wijngaarden. Welk beeld uit dit boek blijft jou het meest bij, en waarom?"}
 ]}

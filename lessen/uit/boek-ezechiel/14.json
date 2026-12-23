@@ -1,0 +1,280 @@
+{
+ "title": "Afgoden in het hart",
+ "chapter": 14,
+ "book": "Ezechiël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Bezoek van de oudsten",
+   "body": "Een paar leiders van Israël komen bij Ezechiël zitten. Ze willen door hem iets van God horen. Maar God kijkt verder dan hun bezoek.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Oudsten",
+     "value": "Leiders van het volk"
+    },
+    {
+     "icon": "warning",
+     "label": "Afgod",
+     "value": "Iets of iemand die je dient in plaats van God"
+    },
+    {
+     "icon": "heart",
+     "label": "Bekeren",
+     "value": "Omkeren: het verkeerde loslaten en teruggaan naar God"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-ezechiel_14_context",
+   "kind": "Meerkeuze",
+   "q": "Wat betekent bekeren?",
+   "options": [
+    "Omkeren en teruggaan naar God",
+    "Vaker op bezoek gaan bij een profeet",
+    "Verhuizen naar een ander land"
+   ],
+   "answer": 0,
+   "exp": "Het is een verandering van richting: weg van het verkeerde, terug naar God.",
+   "passage": {
+    "chapter": 14,
+    "from": 6,
+    "to": 6
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Ezechiël 14",
+   "scenes": [
+    {
+     "title": "Een dubbele vraag",
+     "ref": "Ezechiël 14:1-5",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt tegen Ezechiël: deze mannen hebben afgoden in hun hart. Van buiten vragen ze naar God, van binnen hangen ze aan iets anders."
+      },
+      {
+       "k": "text",
+       "text": "Wie zo komt, krijgt antwoord van God zelf, een antwoord dat past bij die afgoden. God wil hun hart weer raken, want ze zijn van Hem vervreemd."
+      },
+      {
+       "k": "ask",
+       "q": "Wat ziet God bij deze oudsten?",
+       "options": [
+        "Dat ze niet weten waar Ezechiël woont",
+        "Dat ze van binnen aan afgoden hangen",
+        "Dat ze te weinig offers brengen"
+       ],
+       "answer": 1,
+       "reply": "Het probleem zit dieper dan wat je aan de buitenkant ziet."
+      }
+     ]
+    },
+    {
+     "title": "Keer om",
+     "ref": "Ezechiël 14:6-11",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God roept: bekeer je en laat de afgoden los. Dat geldt voor Israëlieten en ook voor vreemdelingen die bij hen wonen."
+      },
+      {
+       "k": "text",
+       "text": "Ook een profeet die zich laat meeslepen om toch een boodschap te geven, is schuldig. Hij en de vrager dragen allebei hun schuld."
+      },
+      {
+       "k": "text",
+       "text": "God doet dit met een doel: dat Israël niet meer van Hem wegdwaalt, dat zij zijn volk zijn en Hij hun God."
+      }
+     ]
+    },
+    {
+     "title": "Noach, Daniël en Job",
+     "ref": "Ezechiël 14:12-20",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Stel dat een land God ontrouw is en er komt honger, wilde dieren, oorlog of ziekte."
+      },
+      {
+       "k": "text",
+       "text": "Zelfs als Noach, Daniël en Job daar woonden, drie mensen die bekendstaan als rechtvaardig, dan redden zij alleen zichzelf. Hun eigen kinderen kunnen zij niet redden."
+      },
+      {
+       "k": "ask",
+       "q": "Wat wil God met deze drie namen duidelijk maken?",
+       "options": [
+        "Dat goede mensen nooit iets ergs meemaken",
+        "Dat alleen oude mensen wijs zijn",
+        "Dat niemand kan leunen op het geloof van een ander"
+       ],
+       "answer": 2,
+       "reply": "Zelfs de beste voorbeelden kunnen niet in de plaats van anderen gaan staan."
+      }
+     ]
+    },
+    {
+     "title": "Jeruzalem",
+     "ref": "Ezechiël 14:21-23",
+     "icon": "house",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Voor Jeruzalem komen alle vier de rampen. Toch blijven er mensen over, die naar de ballingen komen."
+      },
+      {
+       "k": "text",
+       "text": "Als de ballingen zien hoe zij leven, zullen ze begrijpen dat God dit niet zonder reden heeft gedaan. Dat geeft hun troost."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-ezechiel_14_volgorde",
+   "q": "Zet de stappen van Ezechiël 14 in volgorde",
+   "items": [
+    "Oudsten komen bij Ezechiël zitten",
+    "God roept op om de afgoden los te laten",
+    "Zelfs Noach, Daniël en Job kunnen anderen niet redden",
+    "Overlevenden uit Jeruzalem komen bij de ballingen"
+   ],
+   "exp": "Eerst het bezoek (1), dan de oproep (6), de drie mannen (14-20) en de overlevenden (22-23).",
+   "passage": {
+    "chapter": 14,
+    "from": 1,
+    "to": 23
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op de zin die steeds terugkomt over wat de drie mannen wel en niet kunnen redden.",
+   "passages": [
+    {
+     "chapter": 14,
+     "from": 12,
+     "to": 20
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_14_doel",
+   "kind": "Meerkeuze",
+   "q": "Wat wil God uiteindelijk bereiken?",
+   "options": [
+    "Dat Israël weer zijn volk is en niet meer wegdwaalt",
+    "Dat de profeten beroemd worden in Babel",
+    "Dat de ballingen nooit meer iets vragen"
+   ],
+   "answer": 0,
+   "exp": "God wil hun God zijn en dat zij zijn volk zijn.",
+   "passage": {
+    "chapter": 14,
+    "from": 11,
+    "to": 11
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_14_waar",
+   "kind": "Waar of onwaar",
+   "q": "Als er rechtvaardige mensen in een land wonen, is de rest vanzelf veilig.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "God zegt dat Noach, Daniël en Job alleen zichzelf zouden redden.",
+   "passage": {
+    "chapter": 14,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_14_hart",
+   "kind": "Denkvraag",
+   "q": "Waarom is alleen een vraag stellen aan de profeet niet genoeg?",
+   "options": [
+    "God kijkt ook naar waar het hart aan hangt",
+    "De profeet mag maar een vraag per dag horen",
+    "Alleen priesters mogen iets vragen"
+   ],
+   "answer": 0,
+   "exp": "De oudsten komen vragen, maar hun hart is bij de afgoden.",
+   "passage": {
+    "chapter": 14,
+    "from": 3,
+    "to": 3
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_14_koppel",
+   "pairs": [
+    [
+     "De oudsten",
+     "komen iets vragen"
+    ],
+    [
+     "Drie rechtvaardigen",
+     "redden alleen zichzelf"
+    ],
+    [
+     "De overlevenden",
+     "maken Gods handelen begrijpelijk"
+    ]
+   ],
+   "exp": "De oudsten staan in vers 1, de drie mannen in vers 14 en de overlevenden in vers 22-23.",
+   "passage": {
+    "chapter": 14,
+    "from": 1,
+    "to": 23
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Abraham vroeg het ook",
+   "body": "In Genesis 18 pleit Abraham voor Sodom. God wil de stad sparen als er tien rechtvaardigen zijn. In Ezechiël 14 zegt God dat zelfs drie voorbeeldige mensen het land nu niet kunnen redden.",
+   "passages": [
+    {
+     "book": "Genesis",
+     "chapter": 18,
+     "from": 32,
+     "to": 32
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wat neemt bij jou soms stilletjes de plaats van God in, ook als niemand dat aan de buitenkant ziet?"
+  }
+ ]
+}

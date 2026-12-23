@@ -1,0 +1,318 @@
+{
+ "title": "Een preek zonder woorden",
+ "chapter": 4,
+ "book": "Ezechiël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Jeruzalem staat er nog",
+   "body": "Ezechiël zit in Babel. Jeruzalem is nog niet verwoest, en veel mensen hopen dat de stad veilig blijft. Later belegert koning Nebukadnezar haar.",
+   "facts": [
+    {
+     "icon": "hand",
+     "label": "Tekenhandeling",
+     "value": "Een daad die zelf de boodschap is"
+    },
+    {
+     "icon": "warning",
+     "label": "Belegering",
+     "value": "Een leger sluit een stad in"
+    },
+    {
+     "icon": "house",
+     "label": "Twee namen",
+     "value": "Israël en Juda: hier noord en zuid"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "Een nieuw deel begint",
+   "body": "Na de roeping volgt een lang deel over het oordeel over Jeruzalem.",
+   "current": 1,
+   "parts": [
+    {
+     "icon": "star",
+     "title": "Roeping",
+     "range": "1-3",
+     "desc": "Een visioen en een opdracht."
+    },
+    {
+     "icon": "warning",
+     "title": "Oordeel over Jeruzalem",
+     "range": "4-24",
+     "desc": "Tekenen en aanklachten."
+    },
+    {
+     "icon": "people",
+     "title": "Over de volken",
+     "range": "25-32",
+     "desc": "Woorden tegen buurvolken en Egypte."
+    },
+    {
+     "icon": "heart",
+     "title": "Herstel",
+     "range": "33-39",
+     "desc": "Nieuwe hoop voor Israël."
+    },
+    {
+     "icon": "house",
+     "title": "De nieuwe tempel",
+     "range": "40-48",
+     "desc": "Een visioen van een nieuw begin."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-ezechiel_4_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is een tekenhandeling?",
+   "options": [
+    "Een daad waarmee een profeet zijn boodschap laat zien",
+    "Een handtekening onder een verdrag",
+    "Een offer dat een priester in de tempel brengt"
+   ],
+   "answer": 0,
+   "exp": "De profeet zegt niet alleen iets, hij beeldt het uit.",
+   "passage": {
+    "chapter": 4,
+    "from": 1,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Ezechiël 4",
+   "scenes": [
+    {
+     "title": "Een stad op een steen",
+     "ref": "Ezechiël 4:1-3",
+     "icon": "house",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ezechiël moet Jeruzalem tekenen op een tegel van klei. Daaromheen bouwt hij een belegering na: een wal, legerkampen en stormrammen."
+      },
+      {
+       "k": "text",
+       "text": "Tussen zichzelf en de stad zet hij een ijzeren plaat, als een muur. Het is een teken voor Israël: dit gaat met Jeruzalem gebeuren."
+      },
+      {
+       "k": "ask",
+       "q": "Wat beeldt Ezechiël met de tegel en de wal uit?",
+       "options": [
+        "De bouw van een nieuwe tempel in Babel",
+        "De belegering van Jeruzalem",
+        "De terugreis van de ballingen"
+       ],
+       "answer": 1,
+       "reply": "De mensen kunnen het voor hun ogen zien gebeuren."
+      }
+     ]
+    },
+    {
+     "title": "Liggen met een last",
+     "ref": "Ezechiël 4:4-8",
+     "icon": "bed",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Daarna moet hij lang op zijn linkerzij liggen, voor de schuld van Israël. Dan een kortere tijd op zijn rechterzij, voor de schuld van Juda."
+      },
+      {
+       "k": "text",
+       "text": "Elke dag staat voor een jaar. Zo draagt hij zichtbaar hoe lang het volk tegen God is ingegaan."
+      },
+      {
+       "k": "ask",
+       "q": "Waar staat het lange liggen voor?",
+       "options": [
+        "De vele jaren van schuld van het volk",
+        "De rust die God aan Ezechiël geeft"
+       ],
+       "answer": 0,
+       "reply": "Het is geen rust, maar een last: de schuld van jaren."
+      }
+     ]
+    },
+    {
+     "title": "Brood met mate",
+     "ref": "Ezechiël 4:9-11",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "In die dagen bakt hij brood van wat er maar is: tarwe, gerst, bonen, linzen en nog meer, door elkaar."
+      },
+      {
+       "k": "text",
+       "text": "Hij mag maar een klein, afgewogen deel eten en weinig water drinken. Zo gaat het in een ingesloten stad, waar het voedsel opraakt."
+      }
+     ]
+    },
+    {
+     "title": "Onrein brood",
+     "ref": "Ezechiël 4:12-17",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Hij moet het brood bakken op een vuur van menselijke uitwerpselen. Dat maakt het onrein: ongeschikt voor wie bij God hoort."
+      },
+      {
+       "k": "text",
+       "text": "Ezechiël protesteert: hij heeft nog nooit iets onreins gegeten. God komt hem tegemoet en laat hem koeienmest gebruiken."
+      },
+      {
+       "k": "text",
+       "text": "God legt uit: in Jeruzalem wordt brood schaars. De mensen zullen met zorg eten en drinken, en wegkwijnen door hun schuld."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-ezechiel_4_volgorde",
+   "q": "In welke volgorde krijgt Ezechiël zijn opdrachten?",
+   "items": [
+    "De stad op een tegel tekenen",
+    "Op zijn zij liggen",
+    "Brood met mate eten",
+    "Het brood op mest bakken"
+   ],
+   "exp": "De tegel (1-3), het liggen (4-8), het rantsoen (9-11) en het bakken (12-15).",
+   "passage": {
+    "chapter": 4,
+    "from": 1,
+    "to": 15
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Ezechiël spreekt hier maar één keer. Let op waar hij bezwaar tegen heeft en hoe God reageert.",
+   "passages": [
+    {
+     "chapter": 4,
+     "from": 9,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_4_protest",
+   "kind": "Meerkeuze",
+   "q": "Waarom protesteert Ezechiël?",
+   "options": [
+    "Hij wil niet zo lang op zijn zij liggen",
+    "Hij wil niet tegen Jeruzalem spreken",
+    "Hij wil niets onreins eten"
+   ],
+   "answer": 2,
+   "exp": "Als priester heeft hij altijd op reinheid gelet. God laat hem andere brandstof gebruiken (4:14-15).",
+   "passage": {
+    "chapter": 4,
+    "from": 14,
+    "to": 15
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_4_honger",
+   "kind": "Waar of onwaar",
+   "q": "Het afgemeten brood en water wijzen op gebrek in Jeruzalem.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "God zegt zelf dat brood en water in de stad schaars worden (4:16-17).",
+   "passage": {
+    "chapter": 4,
+    "from": 16,
+    "to": 17
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_4_dagen",
+   "kind": "Meerkeuze",
+   "q": "Waar staat elke dag van het liggen voor?",
+   "options": [
+    "Een stad",
+    "Een jaar",
+    "Een koning"
+   ],
+   "answer": 1,
+   "exp": "God zegt dat Hij voor elk jaar een dag geeft (4:6).",
+   "passage": {
+    "chapter": 4,
+    "from": 5,
+    "to": 6
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_4_koppel",
+   "pairs": [
+    [
+     "De tegel",
+     "stelt Jeruzalem voor"
+    ],
+    [
+     "De ijzeren plaat",
+     "staat als een muur ertussen"
+    ],
+    [
+     "Het rantsoen",
+     "wijst op honger"
+    ]
+   ],
+   "exp": "Zie vers 1, vers 3 en vers 16.",
+   "passage": {
+    "chapter": 4,
+    "from": 1,
+    "to": 17
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een oude waarschuwing",
+   "body": "God had al eerder gezegd dat het brood afgewogen zou worden als het volk niet wilde luisteren. Ezechiëls maaltijd laat zien dat die ernst nu dichtbij komt.",
+   "passages": [
+    {
+     "book": "Leviticus",
+     "chapter": 26,
+     "from": 26,
+     "to": 26
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Ezechiël laat zien wat mensen liever niet horen. Wat raakt jou sterker: iets horen of iets zien gebeuren?"
+  }
+ ]
+}

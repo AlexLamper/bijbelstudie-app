@@ -1,0 +1,310 @@
+{
+ "title": "Gods trouw aan Jeruzalem",
+ "chapter": 16,
+ "book": "Ezechiël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een stad als een persoon",
+   "body": "God spreekt de stad Jeruzalem aan alsof zij een mens is. Het is een lang en scherp beeld over ontrouw: de stad heeft God verlaten. Het slot gaat over Gods trouw.",
+   "facts": [
+    {
+     "icon": "house",
+     "label": "Jeruzalem",
+     "value": "Staat hier voor de stad en haar inwoners"
+    },
+    {
+     "icon": "hand",
+     "label": "Verbond",
+     "value": "Een plechtige afspraak die twee aan elkaar verbindt"
+    },
+    {
+     "icon": "warning",
+     "label": "Ontrouw",
+     "value": "Andere goden dienen in plaats van de HEER"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-ezechiel_16_context",
+   "kind": "Meerkeuze",
+   "q": "Wie spreekt God in dit hoofdstuk aan?",
+   "options": [
+    "De koning van Egypte",
+    "De stad Jeruzalem",
+    "De ballingen uit Samaria"
+   ],
+   "answer": 1,
+   "exp": "Jeruzalem wordt als een persoon toegesproken.",
+   "passage": {
+    "chapter": 16,
+    "from": 2,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Ezechiël 16",
+   "scenes": [
+    {
+     "title": "Een vergeten kind",
+     "ref": "Ezechiël 16:1-7",
+     "icon": "heart",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De stad wordt eerst getekend als een pasgeboren kind dat in het veld is achtergelaten. Niemand zorgt ervoor."
+      },
+      {
+       "k": "text",
+       "text": "God komt voorbij, ziet het kind en zegt: leef. Door Hem groeit het op."
+      },
+      {
+       "k": "ask",
+       "q": "Wat wil dit begin over Jeruzalem zeggen?",
+       "options": [
+        "De stad is groot geworden door eigen kracht",
+        "De stad heeft alles aan Gods zorg te danken",
+        "De stad is altijd machtig geweest"
+       ],
+       "answer": 1,
+       "reply": "Zonder God was er niets van haar geworden."
+      }
+     ]
+    },
+    {
+     "title": "Zorg en verbond",
+     "ref": "Ezechiël 16:8-14",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God blijft voor de stad zorgen en sluit een verbond met haar: zij hoort bij Hem."
+      },
+      {
+       "k": "text",
+       "text": "Hij geeft haar mooie kleren, sieraden en goed eten. Onder de volken wordt zij bekend om haar schoonheid. Die komt van wat God haar gaf."
+      }
+     ]
+    },
+    {
+     "title": "Ontrouw",
+     "ref": "Ezechiël 16:15-43",
+     "icon": "warning",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan gaat de stad vertrouwen op haar eigen schoonheid. Met wat zij van God kreeg, dient ze afgoden. Zelfs kinderen worden aan hen geofferd."
+      },
+      {
+       "k": "text",
+       "text": "Ze zoekt haar steun ook bij Egypte, Assyrië en Babel. En ze denkt niet meer aan het begin, toen zij niets had."
+      },
+      {
+       "k": "text",
+       "text": "God kondigt straf aan. Juist de volken bij wie zij steun zocht, zullen zich tegen haar keren en haar verwoesten."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is de stad vergeten?",
+       "options": [
+        "Hoe hulpeloos zij was toen God voor haar zorgde",
+        "Waar de grens met Egypte ligt",
+        "Hoe je een stad verdedigt"
+       ],
+       "answer": 0,
+       "reply": "Wie vergeet wat hij gekregen heeft, gaat ermee om alsof het van hemzelf is."
+      }
+     ]
+    },
+    {
+     "title": "Niet beter dan haar zussen",
+     "ref": "Ezechiël 16:44-58",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God noemt Samaria en Sodom de zussen van Jeruzalem. Sodom was trots, had overvloed en hielp de armen niet."
+      },
+      {
+       "k": "text",
+       "text": "Toch heeft Jeruzalem het nog erger gemaakt. Zij hoeft dus niet op die twee neer te kijken. God spreekt ook over herstel voor alle drie."
+      }
+     ]
+    },
+    {
+     "title": "Een eeuwig verbond",
+     "ref": "Ezechiël 16:59-63",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De stad heeft het verbond gebroken. Toch zegt God dat Hij aan zijn verbond zal denken."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 16,
+        "from": 60,
+        "to": 60
+       }
+      },
+      {
+       "k": "text",
+       "text": "Hij zal zelf verzoening doen: Hij neemt de schuld weg, zodat het weer goed komt. Dan zal de stad zich schamen voor wat zij deed."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-ezechiel_16_volgorde",
+   "q": "Zet de lijn van Ezechiël 16 in volgorde",
+   "items": [
+    "God redt het achtergelaten kind",
+    "God sluit een verbond met de stad",
+    "De stad wordt God ontrouw",
+    "God belooft een eeuwig verbond"
+   ],
+   "exp": "Eerst de redding (4-7), dan het verbond (8), de ontrouw (15-34) en de belofte (60-63).",
+   "passage": {
+    "chapter": 16,
+    "from": 59,
+    "to": 63
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees het begin en het slot naast elkaar. Wie neemt beide keren het initiatief?",
+   "passages": [
+    {
+     "chapter": 16,
+     "from": 4,
+     "to": 6
+    },
+    {
+     "chapter": 16,
+     "from": 59,
+     "to": 63
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_16_sodom",
+   "kind": "Meerkeuze",
+   "q": "Wat verwijt God aan Sodom in dit hoofdstuk?",
+   "options": [
+    "Trots en overvloed, zonder de armen te helpen",
+    "Dat de stad geen muren had",
+    "Dat de inwoners te veel reisden"
+   ],
+   "answer": 0,
+   "exp": "Sodom had genoeg, maar stak de arme geen hand toe.",
+   "passage": {
+    "chapter": 16,
+    "from": 49,
+    "to": 49
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_16_slot",
+   "kind": "Denkvraag",
+   "q": "Waarom is er toch hoop voor Jeruzalem?",
+   "options": [
+    "Omdat de stad haar fouten zelf goedmaakt",
+    "Omdat God aan zijn verbond blijft denken",
+    "Omdat Egypte haar komt helpen"
+   ],
+   "answer": 1,
+   "exp": "De hoop begint bij God: Hij denkt aan zijn verbond en doet verzoening.",
+   "passage": {
+    "chapter": 16,
+    "from": 60,
+    "to": 63
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_16_gaven",
+   "kind": "Waar of onwaar",
+   "q": "De schoonheid van de stad kwam volgens God van wat Hij haar gaf.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "God zegt dat haar schoonheid volmaakt was door wat Hij op haar legde.",
+   "passage": {
+    "chapter": 16,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_16_koppel",
+   "pairs": [
+    [
+     "Het kind in het veld",
+     "de stad zonder hulp"
+    ],
+    [
+     "Samaria en Sodom",
+     "de zussen van Jeruzalem"
+    ],
+    [
+     "Verzoening",
+     "God neemt de schuld weg"
+    ]
+   ],
+   "exp": "Het kind staat in vers 4-5, de zussen in vers 46 en de verzoening in vers 63.",
+   "passage": {
+    "chapter": 16,
+    "from": 59,
+    "to": 63
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een nieuw verbond",
+   "body": "Jeremia, een profeet uit dezelfde tijd, spreekt ook over een verbond na de ontrouw. God belooft een nieuw verbond, waarbij Hij zijn wet in het hart van zijn volk schrijft.",
+   "passages": [
+    {
+     "book": "Jeremia",
+     "chapter": 31,
+     "from": 31,
+     "to": 33
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Wat heb je gekregen dat je intussen heel gewoon bent gaan vinden?"
+  }
+ ]
+}

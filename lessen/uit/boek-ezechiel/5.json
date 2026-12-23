@@ -1,0 +1,266 @@
+{
+ "title": "Haren op de weegschaal",
+ "chapter": 5,
+ "book": "Ezechiël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Weer een teken",
+   "body": "Ezechiël heeft de belegering van Jeruzalem uitgebeeld. Nu volgt een teken over wat er met de inwoners gebeurt. Het is een ernstig hoofdstuk.",
+   "facts": [
+    {
+     "icon": "hand",
+     "label": "Kaal scheren",
+     "value": "Toen een teken van rouw en schande"
+    },
+    {
+     "icon": "search",
+     "label": "Weegschaal",
+     "value": "Om precies te verdelen"
+    },
+    {
+     "icon": "house",
+     "label": "Heiligdom",
+     "value": "De tempel, de plek van God"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-ezechiel_5_context",
+   "kind": "Meerkeuze",
+   "q": "Wat kon kaalscheren in die tijd betekenen?",
+   "options": [
+    "Feest en vreugde",
+    "Rouw en schande",
+    "Een hoge functie"
+   ],
+   "answer": 1,
+   "exp": "Een geschoren hoofd hoorde bij verdriet en vernedering.",
+   "passage": {
+    "chapter": 5,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Ezechiël 5",
+   "scenes": [
+    {
+     "title": "Drie delen",
+     "ref": "Ezechiël 5:1-4",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ezechiël scheert met een scherp mes zijn haar en baard af. Hij verdeelt het haar met een weegschaal in drie delen."
+      },
+      {
+       "k": "text",
+       "text": "Een deel verbrandt hij in de stad, een deel slaat hij met een zwaard, en een deel strooit hij in de wind."
+      },
+      {
+       "k": "text",
+       "text": "Een paar haren bindt hij in de slip van zijn kleed. Zelfs daarvan gaan er nog enkele in het vuur."
+      },
+      {
+       "k": "ask",
+       "q": "Waar staan de haren van Ezechiël voor?",
+       "options": [
+        "De inwoners van Jeruzalem",
+        "De soldaten van Babel",
+        "De stenen van de tempel"
+       ],
+       "answer": 0,
+       "reply": "Wat met het haar gebeurt, zal met de mensen van de stad gebeuren."
+      }
+     ]
+    },
+    {
+     "title": "Een stad in het midden",
+     "ref": "Ezechiël 5:5-8",
+     "icon": "people",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God legt uit: dit is Jeruzalem. Hij heeft de stad midden tussen de volken gezet. Iedereen kon haar zien."
+      },
+      {
+       "k": "text",
+       "text": "Maar de stad heeft Gods regels verworpen. Ze leefde nog slechter dan de volken eromheen. Daarom keert God zich tegen haar."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom is het gedrag van Jeruzalem zo ernstig?",
+       "options": [
+        "De stad was kleiner dan haar buren",
+        "De stad kende Gods regels en deed het toch slechter dan anderen"
+       ],
+       "answer": 1,
+       "reply": "Wie veel heeft ontvangen, kan het ook niet op onwetendheid schuiven."
+      }
+     ]
+    },
+    {
+     "title": "Het oordeel",
+     "ref": "Ezechiël 5:9-17",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God noemt de reden: de stad heeft zijn heiligdom onrein gemaakt met afschuwelijke dingen, zoals afgoden."
+      },
+      {
+       "k": "text",
+       "text": "Er komen honger, ziekte en oorlog. De honger zal zo erg zijn dat ook gezinnen eraan kapotgaan. Wie overblijft, wordt verstrooid."
+      },
+      {
+       "k": "text",
+       "text": "De volken zullen het zien en ervan schrikken. God zegt nadrukkelijk dat Hij, de HEER, dit heeft gesproken."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-ezechiel_5_volgorde",
+   "q": "Hoe is de boodschap opgebouwd?",
+   "items": [
+    "Ezechiël scheert en verdeelt zijn haar",
+    "God zegt: dit is Jeruzalem",
+    "God noemt wat de stad verkeerd deed",
+    "God zegt wat er gaat komen"
+   ],
+   "exp": "Eerst het teken (1-4), dan de uitleg (5), de aanklacht (6-7) en het oordeel (8-17).",
+   "passage": {
+    "chapter": 5,
+    "from": 1,
+    "to": 17
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek het woord 'daarom'. Elke keer volgt er iets op wat de stad eerst zelf heeft gedaan.",
+   "passages": [
+    {
+     "chapter": 5,
+     "from": 5,
+     "to": 12
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_5_rest",
+   "kind": "Waar of onwaar",
+   "q": "Ezechiël bewaart een klein beetje haar apart in zijn kleed.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Er blijft een kleine rest over, al wordt ook die nog getroffen (5:3-4).",
+   "passage": {
+    "chapter": 5,
+    "from": 3,
+    "to": 4
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_5_midden",
+   "kind": "Meerkeuze",
+   "q": "Waar had God Jeruzalem neergezet?",
+   "options": [
+    "Ver weg van alle andere volken",
+    "Midden tussen de volken",
+    "Hoog boven de rivier Kebar"
+   ],
+   "answer": 1,
+   "exp": "De stad stond in het midden van de volken, zichtbaar voor allemaal (5:5).",
+   "passage": {
+    "chapter": 5,
+    "from": 5,
+    "to": 5
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_5_heiligdom",
+   "kind": "Denkvraag",
+   "q": "Waarom treft het God zo dat juist het heiligdom onrein is gemaakt?",
+   "options": [
+    "Het was het duurste gebouw van het land",
+    "Daar woonde de koning met zijn gezin",
+    "Het was de plek waar Hij bij zijn volk wilde zijn"
+   ],
+   "answer": 2,
+   "exp": "Afgoden in Gods eigen huis raken de band tussen Hem en zijn volk in het hart (5:11).",
+   "passage": {
+    "chapter": 5,
+    "from": 11,
+    "to": 11
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_5_koppel",
+   "pairs": [
+    [
+     "Het scherpe mes",
+     "scheert haar en baard"
+    ],
+    [
+     "De weegschaal",
+     "verdeelt in drie delen"
+    ],
+    [
+     "De wind",
+     "beeld van verstrooiing"
+    ]
+   ],
+   "exp": "Zie vers 1 en 2, en de uitleg in vers 12.",
+   "passage": {
+    "chapter": 5,
+    "from": 1,
+    "to": 12
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een keus met gevolgen",
+   "body": "In de wet van Mozes stond al wat er kon gebeuren als Israël zijn verbond met God losliet: oorlog, honger en verstrooiing. Ezechiël gebruikt die oude woorden opnieuw.",
+   "passages": [
+    {
+     "book": "Leviticus",
+     "chapter": 26,
+     "from": 33,
+     "to": 33
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Jeruzalem stond in het zicht van andere volken. Wie kijkt er mee naar hoe jij leeft, en wat zien zij?"
+  }
+ ]
+}

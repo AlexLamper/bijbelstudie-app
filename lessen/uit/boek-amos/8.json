@@ -5,7 +5,7 @@
   {"title":"Een mand zomerfruit","ref":"Amos 8:1-3","icon":"food","place":null,"visual":"none","beats":[
    {"k":"text","text":"God laat Amos een mand met rijp zomerfruit zien. Fruit dat rijp is, is aan het eind van zijn seizoen."},
    {"k":"text","text":"Dan zegt God: zo is het einde gekomen voor Mijn volk Israël. In het Hebreeuws klinken de woorden voor zomerfruit en einde bijna gelijk."},
-   {"k":"ask","q":"Wat betekent de mand met zomervruchten?","options":["Er komt een rijke oogst voor Israël","Het einde is voor Israël gekomen","Het volk moet meer fruit offeren"],"answer":1,"reply":"Het ziet er mooi uit, maar het is een boodschap van einde. De liederen worden gehuil."}]},
+   {"k":"ask","q":"Wat betekent de mand met zomervruchten?","options":["Er komt een rijke oogst voor Israël","Het einde is voor Israël gekomen","Het volk moet meer fruit offeren"],"answer":1,"reply":"Het ziet er mooi uit, maar het is een boodschap van einde. Waar gezongen werd, zal gehuil klinken."}]},
   {"title":"Wanneer is de rustdag voorbij","ref":"Amos 8:4-6","icon":"search","place":null,"visual":"none","beats":[
    {"k":"text","text":"Kooplieden kunnen niet wachten tot de feestdag en de sabbat voorbij zijn. Dan kunnen ze weer graan verkopen."},
    {"k":"text","text":"Ze maken de graanmaat kleiner, het gewicht voor het geld groter en knoeien met de weegschaal. Zelfs het kaf, het afval van het graan, verkopen ze mee."},
@@ -14,7 +14,7 @@
   {"title":"God vergeet het niet","ref":"Amos 8:7-10","icon":"warning","place":null,"visual":"none","beats":[
    {"k":"text","text":"De HEER zweert dat Hij hun daden nooit zal vergeten. Het land zal beven, rijzen en zakken zoals de rivier van Egypte."},
    {"k":"text","text":"De zon gaat onder midden op de dag. Feesten worden rouw, zo diep als bij het verlies van een enige zoon."},
-   {"k":"ask","q":"Wat gebeurt er met de feesten?","options":["Ze veranderen in rouw","Ze worden nog uitbundiger","Ze verhuizen naar Juda"],"answer":0,"reply":"Waar gezongen werd, klinkt geklaag. De vreugde slaat helemaal om."}]},
+   {"k":"ask","q":"Wat gebeurt er met de feesten?","options":["Ze veranderen in rouw","Ze worden nog uitbundiger","Ze verhuizen naar Juda"],"answer":0,"reply":"Liederen worden klaagzangen. De vreugde slaat helemaal om."}]},
   {"title":"Honger naar een woord","ref":"Amos 8:11-14","icon":"book","place":null,"visual":"none","beats":[
    {"k":"text","text":"Er komt een honger, maar niet naar brood of water. Mensen zullen hongeren naar de woorden van de HEER."},
    {"k":"text","text":"Zij zwerven van zee tot zee om Gods woord te zoeken en vinden het niet. Zelfs jonge, sterke mensen raken uitgeput."}]}

@@ -3,7 +3,7 @@
 {"icon":"crown","label":"Zedekia","value":"Zoon van Josia, koning van Juda"},
 {"icon":"road","label":"De farao","value":"De koning van Egypte, op wie Juda hoopt"},
 {"icon":"warning","label":"Babel","value":"Het leger dat Jeruzalem belegert"}]},
-{"t":"mc","stage":"Context","id":"boek-jeremia_37_context","kind":"Meerkeuze","q":"Wie heeft Zedekia koning gemaakt?","options":["De farao van Egypte","De koning van Babel","De profeet Jeremia"],"answer":1,"exp":"Nebukadnessar, de koning van Babel, maakte hem koning over Juda (37:1).","passage":{"chapter":37,"from":1,"to":2}},
+{"t":"mc","stage":"Context","id":"boek-jeremia_37_context","kind":"Meerkeuze","q":"Wie heeft Zedekia koning gemaakt?","options":["De farao van Egypte","De koning van Babel","De profeet Jeremia"],"answer":1,"exp":"Nebukadnezar, de koning van Babel, maakte hem koning over Juda (37:1).","passage":{"chapter":37,"from":1,"to":2}},
 {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Jeremia 37","scenes":[
 {"title":"Bid voor ons","ref":"Jeremia 37:1-10","icon":"pray","place":"Jeruzalem","visual":"map","mapPlaces":["Egypte"],"beats":[
 {"k":"text","text":"Zedekia stuurt twee mannen naar Jeremia: bid voor ons tot de HEER. Jeremia is dan nog vrij."},

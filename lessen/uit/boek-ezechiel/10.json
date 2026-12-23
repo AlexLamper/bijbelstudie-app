@@ -1,0 +1,280 @@
+{
+ "title": "De heerlijkheid gaat op weg",
+ "chapter": 10,
+ "book": "Ezechiël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een afscheid begint",
+   "body": "Voor Israël was de tempel de plek waar God bij zijn volk woonde. In dit visioen ziet Ezechiël zijn heerlijkheid daar vertrekken, stap voor stap.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Heerlijkheid",
+     "value": "Gods stralende aanwezigheid"
+    },
+    {
+     "icon": "star",
+     "label": "Cherubs",
+     "value": "Hemelse wezens bij Gods troon"
+    },
+    {
+     "icon": "house",
+     "label": "Drempel",
+     "value": "De ingang van het tempelhuis"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-ezechiel_10_context",
+   "kind": "Meerkeuze",
+   "q": "Wat betekende de tempel voor Israël?",
+   "options": [
+    "De woning van de koning",
+    "De plek waar God bij zijn volk was",
+    "Een markt voor offerdieren en graan"
+   ],
+   "answer": 1,
+   "exp": "Daarom is het zo ingrijpend als Gods heerlijkheid de tempel verlaat.",
+   "passage": {
+    "chapter": 10,
+    "from": 4,
+    "to": 4
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Ezechiël 10",
+   "scenes": [
+    {
+     "title": "Vuur voor de stad",
+     "ref": "Ezechiël 10:1-8",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ezechiël ziet de troon boven de cherubs. De man in linnen krijgt een nieuwe opdracht: neem vurige kolen en strooi ze over de stad."
+      },
+      {
+       "k": "text",
+       "text": "Een cherub geeft hem het vuur. De man, die eerst mensen tekende, gaat nu met de kolen op weg. Het vuur is een beeld van oordeel over Jeruzalem."
+      },
+      {
+       "k": "ask",
+       "q": "Waar moet het vuur terechtkomen?",
+       "options": [
+        "Over de stad",
+        "Over het leger van Babel",
+        "Op het altaar als offer"
+       ],
+       "answer": 0,
+       "reply": "Het is geen offervuur, maar een teken van oordeel."
+      }
+     ]
+    },
+    {
+     "title": "Naar de drempel",
+     "ref": "Ezechiël 10:3-5",
+     "icon": "house",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De heerlijkheid van de HEER gaat van de cherub naar de drempel van de tempel."
+      },
+      {
+       "k": "text",
+       "text": "Het huis vult zich met een wolk en het voorplein met glans. De vleugels klinken als de stem van de almachtige God."
+      }
+     ]
+    },
+    {
+     "title": "Dezelfde wezens",
+     "ref": "Ezechiël 10:9-17",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ezechiël ziet weer de wielen, de ogen en de vier gezichten. Wielen en wezens bewegen samen."
+      },
+      {
+       "k": "text",
+       "text": "Nu begrijpt hij het: wat hij bij de rivier Kebar zag, waren cherubs. De troon die in Babel verscheen, hoort bij de God van de tempel."
+      },
+      {
+       "k": "ask",
+       "q": "Wat herkent Ezechiël?",
+       "options": [
+        "De soldaten die hem hebben weggevoerd",
+        "De oudsten die bij hem in huis zaten",
+        "De wezens die hij bij de rivier Kebar zag"
+       ],
+       "answer": 2,
+       "reply": "Het is dezelfde God, in Jeruzalem en in Babel."
+      }
+     ]
+    },
+    {
+     "title": "Tot de oostpoort",
+     "ref": "Ezechiël 10:18-22",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De heerlijkheid gaat van de drempel weg en komt boven de cherubs. Die stijgen op."
+      },
+      {
+       "k": "text",
+       "text": "Ze houden stil bij de oostpoort van de tempel, met Gods heerlijkheid boven zich. Het vertrek is begonnen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-ezechiel_10_volgorde",
+   "q": "Welke weg gaat het in dit hoofdstuk?",
+   "items": [
+    "Vuur wordt uit het midden van de cherubs genomen",
+    "De cherubs stijgen op met de heerlijkheid",
+    "Zij staan stil bij de oostpoort"
+   ],
+   "exp": "Eerst het vuur (6-7), dan het opstijgen (18-19) en de oostpoort (19).",
+   "passage": {
+    "chapter": 10,
+    "from": 6,
+    "to": 19
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Volg alleen de heerlijkheid van de HEER. Waar is zij aan het begin en waar aan het eind?",
+   "passages": [
+    {
+     "chapter": 10,
+     "from": 3,
+     "to": 5
+    },
+    {
+     "chapter": 10,
+     "from": 18,
+     "to": 19
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_10_kebar",
+   "kind": "Meerkeuze",
+   "q": "Hoe noemt Ezechiël de levende wezens nu?",
+   "options": [
+    "Cherubs",
+    "Wachters",
+    "Profeten"
+   ],
+   "answer": 0,
+   "exp": "Hij merkt dat de wezens van de rivier Kebar cherubs waren (10:20).",
+   "passage": {
+    "chapter": 10,
+    "from": 20,
+    "to": 20
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_10_denk",
+   "kind": "Denkvraag",
+   "q": "Waarom is dit vertrek slecht nieuws voor wie op de tempel vertrouwde?",
+   "options": [
+    "De tempel wordt verplaatst naar Babel",
+    "Het gebouw beschermt niet als God weggaat",
+    "De priesters krijgen voortaan een ander beroep"
+   ],
+   "answer": 1,
+   "exp": "De veiligheid zat niet in de stenen, maar in Gods aanwezigheid (10:18-19).",
+   "passage": {
+    "chapter": 10,
+    "from": 18,
+    "to": 19
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_10_wielen",
+   "kind": "Waar of onwaar",
+   "q": "De wielen bewegen samen met de cherubs.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Gaan de cherubs, dan gaan de wielen mee (10:16-17).",
+   "passage": {
+    "chapter": 10,
+    "from": 16,
+    "to": 17
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_10_koppel",
+   "pairs": [
+    [
+     "De man in linnen",
+     "neemt vurige kolen mee"
+    ],
+    [
+     "De drempel",
+     "de heerlijkheid gaat erheen"
+    ],
+    [
+     "De oostpoort",
+     "de cherubs houden er stil"
+    ]
+   ],
+   "exp": "Zie vers 7, vers 4 en vers 19.",
+   "passage": {
+    "chapter": 10,
+    "from": 4,
+    "to": 19
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Niet het laatste woord",
+   "body": "Aan het eind van het boek ziet Ezechiël de heerlijkheid van God terugkomen, en wel vanuit het oosten. Wie dit afscheid leest, mag weten dat er een terugkeer volgt.",
+   "passages": [
+    {
+     "book": "Ezechiël",
+     "chapter": 43,
+     "from": 4,
+     "to": 5
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Mensen kunnen vertrouwen op een gebouw of gewoonte. Wat is voor jou het verschil tussen de vorm en waar het echt om gaat?"
+  }
+ ]
+}

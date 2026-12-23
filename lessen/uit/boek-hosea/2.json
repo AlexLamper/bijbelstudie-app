@@ -111,7 +111,7 @@
     },
     {
      "title": "Een deur van hoop",
-     "ref": "Hosea 2:13-16",
+     "ref": "Hosea 2:13-14",
      "icon": "desert",
      "place": null,
      "visual": "none",
@@ -148,7 +148,7 @@
     },
     {
      "title": "Opnieuw verbonden",
-     "ref": "Hosea 2:17-23",
+     "ref": "Hosea 2:15-22",
      "icon": "heart",
      "place": null,
      "visual": "none",
@@ -212,7 +212,7 @@
     "Dat feesten veel geld kosten"
    ],
    "answer": 0,
-   "exp": "God gaf koren, wijn en olie, maar het volk dankte Baäl (2:7).",
+   "exp": "God gaf koren, wijn en olie, maar het volk gebruikte zijn gaven voor Baäl.",
    "passage": {
     "chapter": 2,
     "from": 7,
@@ -224,14 +224,14 @@
    "stage": "Begrip",
    "id": "boek-hosea_2_omslag",
    "kind": "Denkvraag",
-   "q": "Wat valt op aan het tweede deel van het hoofdstuk?",
+   "q": "Wie begint in dit hoofdstuk met het herstel?",
    "options": [
-    "Het volk verdient zelf zijn herstel",
-    "God neemt zelf het initiatief tot herstel",
-    "De minnaars brengen het volk terug"
+    "Het volk, door eerst alles goed te maken",
+    "God, die zelf de eerste stap zet",
+    "De minnaars, die het volk terugbrengen"
    ],
    "answer": 1,
-   "exp": "Steeds zegt God: Ik zal. Het nieuwe begin komt van Hem (2:13-19).",
+   "exp": "Steeds zegt God: Ik zal. Het nieuwe begin komt van Hem.",
    "passage": {
     "chapter": 2,
     "from": 13,
@@ -256,7 +256,7 @@
      "daar spreekt God tot haar hart"
     ]
    ],
-   "exp": "Zo gebruikt het hoofdstuk zijn beelden (2:4, 13-14).",
+   "exp": "Zo gebruikt het hoofdstuk zijn beelden.",
    "passage": {
     "chapter": 2,
     "from": 4,
@@ -274,7 +274,7 @@
     "Onwaar"
    ],
    "answer": 1,
-   "exp": "Hij belooft juist een band voor altijd (2:18).",
+   "exp": "Hij belooft juist een band voor altijd.",
    "passage": {
     "chapter": 2,
     "from": 18,

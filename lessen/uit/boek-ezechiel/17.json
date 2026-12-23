@@ -1,0 +1,312 @@
+{
+ "title": "Twee arenden en een wijnstok",
+ "chapter": 17,
+ "book": "Ezechiël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een raadsel over politiek",
+   "body": "Ezechiël moet het volk een raadsel vertellen over vogels en planten. Daarna volgt de uitleg. Het gaat over koningen: die van Jeruzalem, van Babel en van Egypte.",
+   "facts": [
+    {
+     "icon": "question",
+     "label": "Raadsel",
+     "value": "Een verhaal in beelden waar je achter moet komen"
+    },
+    {
+     "icon": "crown",
+     "label": "Koning van Babel",
+     "value": "De machtigste heerser in die tijd, Nebukadnezar"
+    },
+    {
+     "icon": "hand",
+     "label": "Eed",
+     "value": "Een plechtige belofte met God als getuige"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-ezechiel_17_context",
+   "kind": "Meerkeuze",
+   "q": "Wat is een eed?",
+   "options": [
+    "Een belasting die aan een koning betaald wordt",
+    "Een plechtige belofte met God als getuige",
+    "Een raadsel dat een profeet vertelt"
+   ],
+   "answer": 1,
+   "exp": "Wie een eed zweert, belooft iets heel ernstig.",
+   "passage": {
+    "chapter": 17,
+    "from": 18,
+    "to": 19
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Ezechiël 17",
+   "scenes": [
+    {
+     "title": "Het raadsel",
+     "ref": "Ezechiël 17:1-10",
+     "icon": "question",
+     "place": "Libanon",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een grote arend komt naar de Libanon, breekt de top van een ceder af en brengt die naar een handelsstad."
+      },
+      {
+       "k": "text",
+       "text": "Hij plant ook zaad uit het land in goede grond bij veel water. Het wordt een lage wijnstok, die zijn takken naar de arend richt."
+      },
+      {
+       "k": "text",
+       "text": "Dan komt er een tweede grote arend. De wijnstok buigt zijn wortels en takken nu naar hem toe. Kan zo'n plant goed blijven gaan? Nee, hij verdroogt."
+      }
+     ]
+    },
+    {
+     "title": "De uitleg",
+     "ref": "Ezechiël 17:11-21",
+     "icon": "crown",
+     "place": "Babel",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De eerste arend is de koning van Babel. Hij nam de koning van Jeruzalem mee en zette iemand anders uit de koninklijke familie op de troon."
+      },
+      {
+       "k": "text",
+       "text": "Die nieuwe koning moest met een eed beloven trouw te zijn. Zijn rijk bleef bescheiden, maar kon zo blijven bestaan."
+      },
+      {
+       "k": "text",
+       "text": "Toch kwam hij in opstand. Hij vroeg in Egypte om paarden en een groot leger."
+      },
+      {
+       "k": "ask",
+       "q": "Wie stelt de tweede arend voor?",
+       "options": [
+        "Egypte, waar de koning hulp zoekt",
+        "De priesters in de tempel",
+        "De ballingen bij Ezechiël"
+       ],
+       "answer": 0,
+       "reply": "De wijnstok die zich naar de tweede arend buigt, is de koning die hulp zoekt in Egypte."
+      },
+      {
+       "k": "text",
+       "text": "Egypte zal hem niet redden. God neemt het breken van de eed hoog op: de koning zal gevangen worden en in Babel sterven."
+      }
+     ]
+    },
+    {
+     "title": "God plant zelf",
+     "ref": "Ezechiël 17:22-24",
+     "icon": "mountain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan zegt God: Ik neem zelf een teer takje van de top van de ceder en plant het op een hoge berg in Israël."
+      },
+      {
+       "k": "text",
+       "text": "Het wordt een prachtige ceder. Allerlei vogels vinden er een plek in de schaduw."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 17,
+        "from": 24,
+        "to": 24
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Wat is het verschil met de arenden?",
+       "options": [
+        "Nu gebeurt het door Egypte",
+        "Nu plant God zelf, en het gaat bloeien",
+        "Nu blijft het takje klein en droog"
+       ],
+       "answer": 1,
+       "reply": "Koningen plannen en breken beloften, maar God kan iets kleins groot maken."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Gedachtegang",
+   "title": "De landen uit het raadsel",
+   "focus": [
+    "Jeruzalem",
+    "Babel",
+    "Egypte"
+   ],
+   "notes": {
+    "Jeruzalem": "Hier regeert de koning die zijn eed breekt.",
+    "Babel": "Het land van de eerste arend (17:12).",
+    "Egypte": "Hier zoekt de koning paarden en soldaten (17:15)."
+   },
+   "tasks": [
+    {
+     "q": "Waar zocht de koning van Jeruzalem hulp?",
+     "place": "Egypte",
+     "exp": "Hij stuurde boden naar Egypte (17:15)."
+    },
+    {
+     "q": "Waar zou hij sterven?",
+     "place": "Babel",
+     "exp": "God zegt dat hij in Babel zal sterven (17:16)."
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-ezechiel_17_volgorde",
+   "q": "Zet de uitleg van het raadsel in volgorde",
+   "items": [
+    "De koning van Babel neemt de koning mee",
+    "Een nieuwe koning zweert trouw",
+    "Hij zoekt hulp in Egypte",
+    "God kondigt aan dat hij gevangen wordt"
+   ],
+   "exp": "Eerst de wegvoering (12), dan de eed (13), de opstand (15) en het oordeel (19-20).",
+   "passage": {
+    "chapter": 17,
+    "from": 12,
+    "to": 20
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Houd het raadsel en de uitleg naast elkaar. Welke zinnen over de wijnstok herken je in de koning?",
+   "passages": [
+    {
+     "chapter": 17,
+     "from": 5,
+     "to": 8
+    },
+    {
+     "chapter": 17,
+     "from": 12,
+     "to": 15
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_17_eed",
+   "kind": "Meerkeuze",
+   "q": "Waarom is de opstand zo ernstig?",
+   "options": [
+    "Omdat Egypte daarmee te machtig wordt",
+    "Omdat de koning daarmee zijn eed en verbond breekt",
+    "Omdat de ceder daardoor beschadigd raakt"
+   ],
+   "answer": 1,
+   "exp": "God noemt de eed die de koning verachtte zelfs zijn eigen eed.",
+   "passage": {
+    "chapter": 17,
+    "from": 18,
+    "to": 19
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_17_arend",
+   "kind": "Meerkeuze",
+   "q": "Wie is de eerste arend in het raadsel?",
+   "options": [
+    "De koning van Babel",
+    "De koning van Egypte",
+    "De profeet Ezechiël"
+   ],
+   "answer": 0,
+   "exp": "In de uitleg is het de koning van Babel die naar Jeruzalem komt.",
+   "passage": {
+    "chapter": 17,
+    "from": 12,
+    "to": 12
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_17_slot",
+   "kind": "Denkvraag",
+   "q": "Wat laat het slot over God zien?",
+   "options": [
+    "Hij laat alles aan de koningen over",
+    "Hij kan het hoge klein maken en het kleine laten bloeien",
+    "Hij kiest altijd de sterkste boom"
+   ],
+   "answer": 1,
+   "exp": "De HEER vernedert de hoge boom en laat de droge boom bloeien.",
+   "passage": {
+    "chapter": 17,
+    "from": 24,
+    "to": 24
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_17_koppel",
+   "pairs": [
+    [
+     "Eerste arend",
+     "de koning van Babel"
+    ],
+    [
+     "Lage wijnstok",
+     "de koning die moet dienen"
+    ],
+    [
+     "Teer takje",
+     "wat God zelf plant"
+    ]
+   ],
+   "exp": "De uitleg staat in vers 12-14, het takje in vers 22.",
+   "passage": {
+    "chapter": 17,
+    "from": 12,
+    "to": 22
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een naam erbij",
+   "body": "2 Koningen vertelt dat de koning van Babel Mattanja koning maakte en hem Zedekia noemde. Die kwam later in opstand. Veel uitleggers zien in vers 22 een belofte van een nieuwe koning uit het huis van David.",
+   "passages": [
+    {
+     "book": "2 Koningen",
+     "chapter": 24,
+     "from": 17,
+     "to": 20
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Een belofte houden kan moeilijk worden als er een makkelijker weg lijkt te zijn. Wanneer merk je dat?"
+  }
+ ]
+}

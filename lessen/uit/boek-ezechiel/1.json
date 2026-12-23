@@ -1,0 +1,341 @@
+{
+ "title": "God is ook in Babel",
+ "chapter": 1,
+ "book": "Ezechiël",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een priester ver van huis",
+   "body": "Ezechiël is priester, maar hij woont in Babel, ver van de tempel. Koning Nebukadnezar heeft hem en veel anderen uit Juda weggevoerd. Die weggevoerde mensen heten ballingen.",
+   "facts": [
+    {
+     "icon": "pen",
+     "label": "Schrijver",
+     "value": "Ezechiël, priester en profeet"
+    },
+    {
+     "icon": "people",
+     "label": "Eerste lezers",
+     "value": "Mensen uit Juda in ballingschap"
+    },
+    {
+     "icon": "calendar",
+     "label": "Tijd",
+     "value": "Eerste helft van de 6e eeuw v.Chr."
+    },
+    {
+     "icon": "star",
+     "label": "Stijl",
+     "value": "Visioenen, beelden en opvallende daden"
+    }
+   ]
+  },
+  {
+   "t": "outline",
+   "stage": "Context",
+   "title": "De weg door Ezechiël",
+   "body": "Je begint bij het eerste deel: hoe God Ezechiël roept.",
+   "current": 0,
+   "parts": [
+    {
+     "icon": "star",
+     "title": "Roeping",
+     "range": "1-3",
+     "desc": "Een visioen en een opdracht."
+    },
+    {
+     "icon": "warning",
+     "title": "Oordeel over Jeruzalem",
+     "range": "4-24",
+     "desc": "Tekenen en aanklachten."
+    },
+    {
+     "icon": "people",
+     "title": "Over de volken",
+     "range": "25-32",
+     "desc": "Woorden tegen buurvolken en Egypte."
+    },
+    {
+     "icon": "heart",
+     "title": "Herstel",
+     "range": "33-39",
+     "desc": "Nieuwe hoop voor Israël."
+    },
+    {
+     "icon": "house",
+     "title": "De nieuwe tempel",
+     "range": "40-48",
+     "desc": "Een visioen van een nieuw begin."
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-ezechiel_1_context",
+   "kind": "Meerkeuze",
+   "q": "Waar is Ezechiël als zijn boek begint?",
+   "options": [
+    "In de tempel in Jeruzalem",
+    "Op een berg in Juda",
+    "Bij de ballingen in Babel"
+   ],
+   "answer": 2,
+   "exp": "Ezechiël is zelf een van de weggevoerden. Hij woont in Babel, bij de rivier Kebar (1:1-3).",
+   "passage": {
+    "chapter": 1,
+    "from": 1,
+    "to": 3
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Ezechiël 1",
+   "scenes": [
+    {
+     "title": "De hemel gaat open",
+     "ref": "Ezechiël 1:1-3",
+     "icon": "water",
+     "place": "Chebar",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Ezechiël is bij de ballingen aan de rivier Kebar. Dat is in Babel. De tempel, waar Israël God ontmoette, is heel ver weg."
+      },
+      {
+       "k": "text",
+       "text": "Juist daar gaat de hemel open. Ezechiël krijgt een visioen: God laat hem iets zien. God spreekt tot hem, en Gods hand is op hem."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom is de plaats van dit visioen bijzonder?",
+       "options": [
+        "God laat zich zien ver van de tempel, in een vreemd land",
+        "Ezechiël staat op de heiligste plek van de tempel",
+        "De rivier Kebar stroomt dwars door Jeruzalem"
+       ],
+       "answer": 0,
+       "reply": "Voor de ballingen is dat groot nieuws: God zit niet vast aan Jeruzalem."
+      }
+     ]
+    },
+    {
+     "title": "Storm, vuur en vier wezens",
+     "ref": "Ezechiël 1:4-14",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Uit het noorden komt een stormwind met een grote wolk, vol vuur en glans. Midden daarin ziet Ezechiël vier levende wezens."
+      },
+      {
+       "k": "text",
+       "text": "Ze lijken op mensen, maar ieder heeft vier gezichten en vier vleugels. De gezichten zijn van een mens, een leeuw, een rund en een arend."
+      },
+      {
+       "k": "text",
+       "text": "Ze gaan recht vooruit en hoeven zich niet om te draaien. Ze gaan waar de geest heen wil."
+      }
+     ]
+    },
+    {
+     "title": "Wielen die alle kanten op kunnen",
+     "ref": "Ezechiël 1:15-21",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Bij de wezens zijn wielen. Ze zijn hoog en ontzagwekkend, en hun randen zitten vol ogen."
+      },
+      {
+       "k": "text",
+       "text": "Gaan de wezens, dan gaan de wielen mee. Stijgen de wezens op, dan stijgen de wielen ook. Het is een troon die overal kan komen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat past bij die bewegende wielen?",
+       "options": [
+        "God moet op één vaste plek blijven",
+        "God is niet gebonden aan één plaats"
+       ],
+       "answer": 1,
+       "reply": "Veel uitleggers zien het zo: Gods troon kan overal heen, ook naar Babel."
+      }
+     ]
+    },
+    {
+     "title": "Boven de wezens: een troon",
+     "ref": "Ezechiël 1:22-28",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Boven de wezens is een soort koepel, helder als kristal. Daarboven staat een troon, en daarop is iemand die eruitziet als een mens, vol vuur en licht."
+      },
+      {
+       "k": "text",
+       "text": "De glans eromheen lijkt op een regenboog. Ezechiël beschrijft het voorzichtig: het is de gelijkenis van de heerlijkheid van de HEER. Heerlijkheid is zijn stralende grootheid."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 1,
+        "from": 28,
+        "to": 28
+       }
+      },
+      {
+       "k": "text",
+       "text": "Ezechiël valt met zijn gezicht op de grond. Dan hoort hij iemand spreken."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-ezechiel_1_volgorde",
+   "q": "In welke volgorde ziet Ezechiël het?",
+   "items": [
+    "Een stormwind met een wolk vol vuur",
+    "Vier levende wezens",
+    "Wielen bij de wezens",
+    "Een troon boven de koepel"
+   ],
+   "exp": "Eerst de storm (4), dan de wezens (5-14), de wielen (15-21) en als laatste de troon (26).",
+   "passage": {
+    "chapter": 1,
+    "from": 4,
+    "to": 26
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Tel hoe vaak Ezechiël zegt dat iets lijkt op iets anders. Zo merk je dat hij woorden tekortkomt.",
+   "passages": [
+    {
+     "chapter": 1,
+     "from": 4,
+     "to": 10
+    },
+    {
+     "chapter": 1,
+     "from": 26,
+     "to": 28
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_1_reactie",
+   "kind": "Meerkeuze",
+   "q": "Wat doet Ezechiël als hij de heerlijkheid van de HEER ziet?",
+   "options": [
+    "Hij rent terug naar de ballingen",
+    "Hij valt met zijn gezicht op de grond",
+    "Hij begint meteen te spreken"
+   ],
+   "answer": 1,
+   "exp": "Hij valt neer, vol ontzag. Daarna hoort hij een stem (1:28).",
+   "passage": {
+    "chapter": 1,
+    "from": 28,
+    "to": 28
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_1_denk",
+   "kind": "Denkvraag",
+   "q": "Wat kan dit visioen voor de ballingen betekenen?",
+   "options": [
+    "God is hen niet kwijt, ook al zijn ze ver van de tempel",
+    "Ze mogen morgen al naar huis terug",
+    "Ze moeten in Babel een nieuwe tempel bouwen"
+   ],
+   "answer": 0,
+   "exp": "De HEER verschijnt in Babel. Over teruggaan of bouwen zegt dit hoofdstuk niets.",
+   "passage": {
+    "chapter": 1,
+    "from": 1,
+    "to": 3
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_1_wielen",
+   "kind": "Meerkeuze",
+   "q": "Wat gebeurt er met de wielen als de wezens opstijgen?",
+   "options": [
+    "De wielen blijven op de aarde staan",
+    "De wielen breken in stukken",
+    "De wielen gaan mee omhoog"
+   ],
+   "answer": 2,
+   "exp": "Wezens en wielen bewegen altijd samen (1:19-21).",
+   "passage": {
+    "chapter": 1,
+    "from": 19,
+    "to": 21
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-ezechiel_1_koppel",
+   "pairs": [
+    [
+     "De wezens",
+     "hebben elk vier gezichten"
+    ],
+    [
+     "De wielen",
+     "zitten vol ogen"
+    ],
+    [
+     "De troon",
+     "staat boven de koepel"
+    ]
+   ],
+   "exp": "De gezichten staan in vers 6 en 10, de ogen in vers 18 en de troon in vers 26.",
+   "passage": {
+    "chapter": 1,
+    "from": 5,
+    "to": 26
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Vier wezens keren terug",
+   "body": "In Openbaring ziet Johannes ook vier wezens bij Gods troon, met trekken van een leeuw, een rund, een mens en een arend. Daar roepen ze dat God heilig is.",
+   "passages": [
+    {
+     "book": "Openbaring",
+     "chapter": 4,
+     "from": 6,
+     "to": 8
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Is er een plek of periode waar je God niet zou verwachten? Wat doet het met je dat Ezechiël Hem juist in Babel ziet?"
+  }
+ ]
+}
