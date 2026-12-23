@@ -17,7 +17,7 @@
 {"k":"ask","q":"Waarom gaat de priester graag mee?","options":["Hij wordt bang voor Micha","Hij kan priester van een hele stam worden","Hij wil terug naar Bethlehem"],"answer":1,"reply":"Hij krijgt een hogere positie. Zijn trouw aan Micha blijkt niet groot."}]},
 {"title":"Micha komt achterna","ref":"Richteren 18:21-26","icon":"road","place":null,"visual":"none","beats":[
 {"k":"text","text":"Micha roept zijn buren bijeen en haalt de Danieten in. Hij zegt dat ze de goden die hij gemaakt had en zijn priester hebben meegenomen. Wat heeft hij nu nog?"},
-{"k":"text","text":"De Danieten dreigen hem. Micha ziet dat ze sterker zijn en keert naar huis terug."}]},
+{"k":"text","text":"De Danieten dreigen hem. Micha ziet dat ze sterker zijn en keert naar huis terug. Zijn eigen goden doen niets."}]},
 {"title":"Een stad met een nieuwe naam","ref":"Richteren 18:27-31","icon":"house","place":"Dan","visual":"map","mapPlaces":["Silo"],"beats":[
 {"k":"text","text":"De stam Dan overvalt Laïs, doodt de inwoners en verbrandt de stad. Daarna bouwen ze haar weer op en noemen haar Dan."},
 {"k":"text","text":"Ze zetten het beeld van Micha daar neer en stellen priesters aan. Dat gebeurt terwijl het huis van God in Silo staat."}]}]},

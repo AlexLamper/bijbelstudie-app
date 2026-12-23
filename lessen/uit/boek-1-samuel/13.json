@@ -1,5 +1,5 @@
 {"title":"Saul kan niet wachten","chapter":13,"book":"1 Samuël","steps":[
-{"t":"info","stage":"Context","title":"Oorlog met de Filistijnen","body":"De Filistijnen zijn een sterk volk aan de kust. Ze hebben ook posten in het land van Israël. Saul en zijn zoon Jonathan komen nu tegen hen in actie.","facts":[{"icon":"warning","label":"Filistijnen","value":"De machtige vijand van Israël in deze tijd"},{"icon":"people","label":"Jonathan","value":"De zoon van Saul"},{"icon":"fish","label":"Offer","value":"Een dier of gave voor God, hier vlak voor een strijd"}]},
+{"t":"info","stage":"Context","title":"Oorlog met de Filistijnen","body":"De Filistijnen zijn een sterk volk aan de kust. Ze hebben ook posten in het land van Israël. Saul en zijn zoon Jonathan komen nu tegen hen in actie.","facts":[{"icon":"warning","label":"Filistijnen","value":"De machtige vijand van Israël in deze tijd"},{"icon":"people","label":"Jonathan","value":"De zoon van Saul"},{"icon":"pray","label":"Offer","value":"Een dier of gave voor God, hier vlak voor een strijd"}]},
 {"t":"mc","stage":"Context","id":"boek-1-samuel_13_context","kind":"Meerkeuze","q":"Wie is Jonathan?","options":["De zoon van Saul","De zoon van Samuël","De koning van de Filistijnen"],"answer":0,"exp":"Jonathan is de zoon van koning Saul en vecht met hem mee.","passage":{"chapter":13,"from":2,"to":3}},
 {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 1 Samuël 13","scenes":[
 {"title":"Het begin van de strijd","ref":"1 Samuël 13:2-7","icon":"warning","place":"Michmash","visual":"none","beats":[
@@ -14,7 +14,7 @@
 {"title":"Een harde boodschap","ref":"1 Samuël 13:11-15","icon":"crown","place":"Gilgal","visual":"none","beats":[
 {"k":"verse","passage":{"chapter":13,"from":11,"to":12}},
 {"k":"text","text":"Samuël zegt dat Saul dom heeft gedaan: hij heeft het gebod van de HEER niet gehouden."},
-{"k":"text","text":"Zijn koningshuis zal daarom niet blijven bestaan. De HEER zoekt een man naar zijn hart om het volk te leiden."},
+{"k":"text","text":"Zijn koningshuis zal daarom niet blijven bestaan. De HEER heeft al een man naar zijn hart gezocht om het volk te leiden."},
 {"k":"ask","q":"Wat verliest Saul door wat hij doet?","options":["Dat zijn familie koning blijft","Zijn zoon Jonathan","Zijn huis in Gibea"],"answer":0,"reply":"Saul is nog koning, maar na hem zal het koningschap niet in zijn familie blijven."}]},
 {"title":"Zonder wapens","ref":"1 Samuël 13:15-23","icon":"hand","place":"Gibea","visual":"none","beats":[
 {"k":"text","text":"Saul heeft nog ongeveer zeshonderd man over. Roversbendes van de Filistijnen trekken het land door."},

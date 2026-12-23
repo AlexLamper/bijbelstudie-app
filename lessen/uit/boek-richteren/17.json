@@ -5,12 +5,13 @@
 {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Richteren 17","scenes":[
 {"title":"Gestolen geld","ref":"Richteren 17:1-2","icon":"search","place":null,"visual":"none","beats":[
 {"k":"text","text":"Micha's moeder is veel zilver kwijt. Ze heeft de dief vervloekt, en Micha heeft dat gehoord."},
-{"k":"text","text":"Dan bekent Micha dat hij het geld zelf heeft genomen. Zijn moeder wordt niet boos. Ze zegt dat de HEER haar zoon moet zegenen."}]},
+{"k":"text","text":"Dan bekent Micha dat hij het geld zelf heeft genomen. Dan wenst zijn moeder dat de HEER haar zoon zal zegenen."}]},
 {"title":"Een beeld voor de HEER","ref":"Richteren 17:3-6","icon":"house","place":null,"visual":"none","beats":[
 {"k":"text","text":"Micha geeft het zilver terug. Zijn moeder zegt dat ze het aan de HEER wijdt. Maar ze wil er een godenbeeld van laten maken."},
 {"k":"text","text":"Een zilversmid maakt het beeld, en het komt in Micha's huis. Micha heeft een eigen heiligdom. Hij maakt een priesterkleed en huisgoden, en maakt een van zijn zonen priester."},
+{"k":"text","text":"Dat wringt: God had zijn volk juist verboden om godenbeelden te maken."},
 {"k":"verse","passage":{"chapter":17,"from":6,"to":6}},
-{"k":"ask","q":"Wat is er vreemd aan het plan van de moeder?","options":["Ze wil de HEER eren met iets wat Hij verbiedt","Ze wil het zilver aan de armen geven","Ze wil het zilver voor zichzelf houden"],"answer":0,"reply":"Ze noemt de naam van de HEER, maar laat een beeld maken. God had zijn volk juist verboden beelden te maken."}]},
+{"k":"ask","q":"Wat is er vreemd aan het plan van de moeder?","options":["Ze wil de HEER eren met iets wat Hij verbiedt","Ze wil het zilver aan de armen geven","Ze wil het zilver voor zichzelf houden"],"answer":0,"reply":"Ze noemt de naam van de HEER, maar doet wat Hij niet wil."}]},
 {"title":"Een Leviet op reis","ref":"Richteren 17:7-9","icon":"road","place":"Bethlehem","visual":"none","beats":[
 {"k":"text","text":"Een jonge Leviet uit Bethlehem in Juda gaat op weg. Hij zoekt een plek om te wonen."},
 {"k":"text","text":"Zo komt hij bij het huis van Micha. Micha vraagt waar hij vandaan komt, en de jongeman vertelt dat hij een Leviet is die een plek zoekt."}]},

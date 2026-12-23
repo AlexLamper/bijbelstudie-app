@@ -1,5 +1,5 @@
 {"title":"Debora en Barak","chapter":4,"book":"Richteren","steps":[
-{"t":"info","stage":"Context","title":"Een sterke vijand","body":"Na Ehud gaat het weer mis. Nu onderdrukt Jabin, een koning in Kanaän, het volk. Zijn leger is veel moderner dan dat van Israël.","facts":[
+{"t":"info","stage":"Context","title":"Een sterke vijand","body":"Na Ehud gaat het weer mis. Nu onderdrukt Jabin, een koning in Kanaän, het volk. Zijn leger is veel sterker bewapend dan dat van Israël.","facts":[
 {"icon":"warning","label":"IJzeren wagens","value":"Strijdwagens die in open land heel gevaarlijk waren"},
 {"icon":"people","label":"Profetes","value":"Een vrouw die namens God spreekt"},
 {"icon":"crown","label":"Sisera","value":"De legerleider van koning Jabin"}]},
@@ -7,7 +7,7 @@
 {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Richteren 4","scenes":[
 {"title":"Onder de palmboom","ref":"Richteren 4:1-7","icon":"people","place":"Rama","visual":"none","beats":[
 {"k":"text","text":"Israël wordt hard onderdrukt en roept tot de HEER. In die tijd leidt Debora het volk. Zij is profetes en zit onder een palmboom, waar mensen komen voor rechtspraak."},
-{"k":"text","text":"Zij laat Barak roepen. De HEER geeft hem de opdracht om met een leger naar de berg Tabor te gaan."},
+{"k":"text","text":"Zij laat Barak roepen. Namens de HEER geeft zij hem de opdracht om met een leger naar de berg Tabor te gaan."},
 {"k":"text","text":"God belooft dat Hij Sisera naar de beek Kison zal laten komen en hem aan Barak zal overgeven."}]},
 {"title":"Ga je mee?","ref":"Richteren 4:8-10","icon":"question","place":"Kedesh","visual":"none","beats":[
 {"k":"text","text":"Barak wil alleen gaan als Debora meegaat. Anders gaat hij niet."},
@@ -21,9 +21,9 @@
 {"title":"De tent van Jaël","ref":"Richteren 4:17-24","icon":"house","place":null,"visual":"none","beats":[
 {"k":"text","text":"Sisera vlucht naar de tent van Jaël. Haar man Heber leeft in vrede met koning Jabin, dus Sisera denkt dat hij veilig is."},
 {"k":"text","text":"Jaël nodigt hem binnen, geeft hem melk en dekt hem toe. Als hij vast slaapt, doodt zij hem met een tentpin."},
-{"k":"text","text":"Barak komt achter Sisera aan. Jaël laat hem zien dat zijn vijand al dood is. Zo begint de val van koning Jabin."}]}]},
-{"t":"map","stage":"Verhaallijn","title":"Waar werd gevochten?","focus":["Berg Tabor","Kishon"],"notes":{"Berg Tabor":"Hier verzamelt Barak zijn leger (4:6, 12).","Kishon":"Bij deze beek komt Sisera met zijn wagens (4:7, 13)."},"tasks":[
-{"q":"Waar verzamelde Barak zijn leger?","place":"Berg Tabor","exp":"God stuurde hem naar de berg Tabor (4:6)."},
+{"k":"text","text":"Barak komt achter Sisera aan. Jaël laat hem zien dat zijn vijand al dood is. Zo vernedert God die dag koning Jabin, en later wordt hij helemaal verslagen."}]}]},
+{"t":"map","stage":"Verhaallijn","title":"Waar werd gevochten?","focus":["Berg Tabor","Kishon"],"notes":{"Berg Tabor":"Hierheen gaat Barak met zijn leger (4:6, 12).","Kishon":"Bij deze beek komt Sisera met zijn wagens (4:7, 13)."},"tasks":[
+{"q":"Naar welke berg ging Barak met zijn leger?","place":"Berg Tabor","exp":"God stuurde hem naar de berg Tabor (4:6)."},
 {"q":"Waar stonden de wagens van Sisera?","place":"Kishon","exp":"Sisera trok met zijn wagens naar de beek Kison (4:13)."}]},
 {"t":"order","stage":"Verhaallijn","id":"boek-richteren_4_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Debora laat Barak roepen","Barak vraagt haar mee te gaan","Sisera vlucht van zijn wagen","Jaël laat Barak de dode zien"],"exp":"Eerst de roeping, dan de voorwaarde, daarna de vlucht en tot slot de komst van Barak bij Jaël.","passage":{"chapter":4,"from":6,"to":22}},
 {"t":"read","stage":"Lezen","wise":"Let op het woord van Debora over de eer. Door wie komt het aan het eind uit?","passages":[{"chapter":4,"from":4,"to":9},{"chapter":4,"from":17,"to":22}]},

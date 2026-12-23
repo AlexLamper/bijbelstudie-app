@@ -7,7 +7,7 @@
 {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Richteren 2","scenes":[
 {"title":"Huilen in Bochim","ref":"Richteren 2:1-5","icon":"water","place":"Bochim","visual":"none","beats":[
 {"k":"text","text":"De Engel van de HEER komt van Gilgal naar een plaats die Bochim gaat heten. Hij herinnert het volk eraan dat God hen uit Egypte heeft gehaald."},
-{"k":"text","text":"God verbreekt zijn verbond niet. Maar Israël moest de altaren van de andere goden afbreken, en dat heeft het niet gedaan."},
+{"k":"text","text":"God verbreekt zijn verbond niet. Maar Israël heeft niet naar Hem geluisterd. Het mocht geen verbond sluiten met de bewoners en moest hun altaren afbreken."},
 {"k":"text","text":"Daarom zal God die volken niet meer wegjagen. Hun goden worden een valstrik voor Israël. Het volk huilt hardop en brengt offers."},
 {"k":"ask","q":"Wat verwijt de Engel aan het volk?","options":["Dat het niet naar Gods stem heeft geluisterd","Dat het geen offers meer wil brengen","Dat het terug wil naar Egypte"],"answer":0,"reply":"Ze mochten geen verbond sluiten met de bewoners en moesten hun altaren afbreken."}]},
 {"title":"Een nieuwe generatie","ref":"Richteren 2:6-13","icon":"people","place":null,"visual":"none","beats":[
@@ -20,7 +20,7 @@
 {"k":"text","text":"Als de richter sterft, doet het volk het weer. En het wordt zelfs erger dan bij hun ouders."},
 {"k":"ask","q":"Waarom helpt God hen telkens opnieuw?","options":["Omdat ze hun fouten helemaal hersteld hebben","Omdat de vijanden Hem offers brengen","Omdat Hij medelijden heeft met hun ellende"],"answer":2,"reply":"De tekst noemt hun kreunen onder de onderdrukkers. God ziet dat en laat hen niet los."}]},
 {"title":"Een proef","ref":"Richteren 2:20-23","icon":"search","place":null,"visual":"none","beats":[
-{"k":"text","text":"God zegt dat het volk zijn verbond heeft overtreden. Daarom blijven de volken die na Jozua over zijn."},
+{"k":"text","text":"God zegt dat het volk zijn verbond heeft overtreden. Daarom blijven de volken wonen die bij de dood van Jozua nog over waren."},
 {"k":"text","text":"Door hen wordt Israël op de proef gesteld: gaat het de weg van de HEER, zoals de voorouders, of niet?"}]}]},
 {"t":"order","stage":"Verhaallijn","id":"boek-richteren_2_volgorde","q":"Zet het patroon in de goede volgorde","items":["Israël dient andere goden","Vijanden onderdrukken het volk","God laat een richter opstaan","Na zijn dood gaat het weer mis"],"exp":"Dit rondje van afval, nood, redding en opnieuw afval keert in het boek steeds terug.","passage":{"chapter":2,"from":11,"to":19}},
 {"t":"read","stage":"Lezen","wise":"Kijk bij elk vers wie er iets doet: het volk of de HEER. Zo zie je het patroon vanzelf.","passages":[{"chapter":2,"from":10,"to":19}]},

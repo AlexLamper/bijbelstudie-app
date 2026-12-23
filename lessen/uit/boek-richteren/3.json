@@ -21,10 +21,10 @@
 {"title":"Ehud bij Eglon","ref":"Richteren 3:12-23","icon":"crown","place":"Palmstad","visual":"none","beats":[
 {"k":"text","text":"Na Othniël doet Israël weer wat verkeerd is. Eglon, de koning van Moab, krijgt de macht en neemt de Palmstad in."},
 {"k":"text","text":"Ehud moet namens Israël een geschenk aan Eglon brengen. Hij heeft een zwaard gemaakt en draagt het verborgen onder zijn kleren, aan de rechterkant."},
-{"k":"text","text":"Ehud zegt dat hij een boodschap van God heeft. Alleen met de koning, in een koele bovenkamer, trekt hij met zijn linkerhand het zwaard en doodt hem."},
+{"k":"text","text":"Ehud zegt dat hij een geheime boodschap heeft, een boodschap van God. Alleen met de koning, in een koele bovenkamer, trekt hij met zijn linkerhand het zwaard en doodt hem."},
 {"k":"ask","q":"Hoe komt Ehud zo dicht bij de koning?","options":["Hij verkleedt zich als een dienaar","Hij zegt een geheime boodschap voor hem te hebben","Hij klimt in de nacht door een raam"],"answer":1,"reply":"De koning stuurt zijn mensen weg om de boodschap te horen. Zo blijft Ehud alleen met hem."}]},
 {"title":"Weg uit de zaal","ref":"Richteren 3:24-31","icon":"road","place":"Jordaan","visual":"photo","beats":[
-{"k":"text","text":"Ehud doet de deuren op slot en gaat weg. De dienaren wachten lang, omdat ze denken dat de koning niet gestoord wil worden."},
+{"k":"text","text":"Ehud doet de deuren op slot en gaat weg. De dienaren wachten lang, omdat ze denken dat de koning op het toilet zit."},
 {"k":"text","text":"Ehud ontkomt en blaast op de hoorn. De Israëlieten volgen hem en houden de oversteekplaatsen van de Jordaan bezet. Moab wordt verslagen en het land krijgt lang rust."},
 {"k":"text","text":"Daarna is er Samgar. Hij verslaat Filistijnen met een stok om ossen op te drijven, en ook hij redt Israël."}]}]},
 {"t":"order","stage":"Verhaallijn","id":"boek-richteren_3_volgorde","q":"Zet het verhaal van Ehud in de goede volgorde","items":["Ehud brengt een geschenk","Hij is alleen met de koning","De dienaren wachten voor de deur","Israël verslaat Moab"],"exp":"Eerst het geschenk, dan het gesprek alleen, daarna het wachten en ten slotte de strijd.","passage":{"chapter":3,"from":17,"to":30}},

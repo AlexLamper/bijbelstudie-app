@@ -25,7 +25,7 @@
 {"k":"text","text":"De familie van Jozef trekt naar de stad Bethel. Ook met hen is de HEER."},
 {"k":"text","text":"Verkenners zien een man de stad uit komen. Als hij de ingang wijst, zullen ze goed voor hem zijn. De stad valt, maar de man en zijn familie mogen gaan."}]},
 {"title":"Zij blijven wonen","ref":"Richteren 1:21-36","icon":"house","place":"Jeruzalem","visual":"photo","beats":[
-{"k":"text","text":"Dan verandert de toon. Benjamin verdrijft de Jebusieten niet uit Jeruzalem. Zij blijven er naast de Israëlieten wonen."},
+{"k":"text","text":"Nu verandert de toon. Benjamin verdrijft de Jebusieten niet uit Jeruzalem. Zij blijven er naast de Israëlieten wonen."},
 {"k":"text","text":"Zo gaat het ook bij Manasse, Efraïm, Zebulon, Aser en Naftali. De Kanaänieten blijven. Soms moeten ze wel zwaar werk voor Israël doen."},
 {"k":"text","text":"De stam Dan lukt het niet eens om in het dal te komen. De Amorieten houden hen in de bergen."},
 {"k":"ask","q":"Wat valt op in het laatste deel van het hoofdstuk?","options":["Stam na stam laat de oude bewoners in het land wonen","Alle stammen winnen nu sneller dan in het begin","De Kanaänieten vertrekken uit eigen keus"],"answer":0,"reply":"Steeds klinkt hetzelfde: zij verdrijven hen niet. Hier begint het probleem van het boek."}]}]},
@@ -35,5 +35,5 @@
 {"t":"mc","stage":"Begrip","id":"boek-richteren_1_achsa","kind":"Wie is het?","q":"Wie vraagt om waterbronnen bij het droge land?","options":["Othniël","Achsa","Kaleb"],"answer":1,"exp":"Achsa vraagt haar vader Kaleb om bronnen, en hij geeft ze haar.","passage":{"chapter":1,"from":14,"to":15}},
 {"t":"mc","stage":"Begrip","id":"boek-richteren_1_waar","kind":"Waar of onwaar","q":"Aan het eind van het hoofdstuk heeft Israël het hele land voor zichzelf.","options":["Waar","Onwaar"],"answer":1,"exp":"Veel stammen laten de oude bewoners wonen. Het werk is niet af.","passage":{"chapter":1,"from":27,"to":33}},
 {"t":"match","stage":"Begrip","id":"boek-richteren_1_koppel","pairs":[["Juda","gaat als eerste op weg"],["Benjamin","laat de Jebusieten wonen"],["Dan","moet in de bergen blijven"]],"exp":"Juda is aangewezen door de HEER (vers 2), Benjamin woont naast de Jebusieten (21) en Dan komt het dal niet in (34).","passage":{"chapter":1,"from":1,"to":36}},
-{"t":"info","stage":"Verdieping","title":"Waarom is dit erg?","body":"Een lijst met plaatsen lijkt saai. Maar in Deuteronomium had God gezegd dat de andere volken Israël tot andere goden zouden verleiden. In Richteren 2 zie je dat die zorg terecht is.","passages":[{"book":"Deuteronomium","chapter":7,"from":1,"to":4}]},
+{"t":"info","stage":"Verdieping","title":"Waarom is dit erg?","body":"Een lijst met plaatsen lijkt saai. Maar in Deuteronomium waarschuwt Mozes dat huwelijken met die volken Israël tot andere goden zullen brengen. In Richteren 2 en 3 zie je dat gebeuren.","passages":[{"book":"Deuteronomium","chapter":7,"from":1,"to":4}]},
 {"t":"reflect","stage":"Verdieping","q":"Israël begint met een vraag aan God en eindigt met half werk. Waar herken jij dat een goed begin moeilijk vol te houden is?"}]}

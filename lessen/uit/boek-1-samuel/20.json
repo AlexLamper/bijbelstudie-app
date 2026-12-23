@@ -11,7 +11,7 @@
    {"k":"text","text":"In het veld belooft Jonathan eerlijk te vertellen wat hij hoort."},
    {"k":"text","text":"Hij vraagt ook iets: wees later goed voor mij en mijn familie, ook als God al jouw vijanden heeft weggedaan."},
    {"k":"text","text":"Ze kiezen een teken. Jonathan zal pijlen schieten en iets tegen een jongen roepen. Zo weet David in zijn schuilplaats hoe het staat."},
-   {"k":"ask","q":"Wat vraagt Jonathan aan David?","options":["Dat David hem later tot koning maakt","Dat David trouw blijft aan hem en zijn familie","Dat David nooit meer aan het hof komt"],"answer":1,"reply":"Jonathan lijkt te verwachten dat David de toekomst heeft. Hij denkt aan zijn kinderen en kleinkinderen."}]},
+   {"k":"ask","q":"Wat vraagt Jonathan aan David?","options":["Dat David hem later tot koning maakt","Dat David trouw blijft aan hem en zijn familie","Dat David nooit meer aan het hof komt"],"answer":1,"reply":"Jonathan lijkt te verwachten dat David de toekomst heeft. Hij denkt ook aan zijn familie na hem."}]},
   {"title":"Een lege stoel","ref":"1 Samuël 20:24-34","icon":"food","place":null,"visual":"none","beats":[
    {"k":"text","text":"De eerste dag zegt Saul niets. Hij denkt dat David onrein is en daarom niet mee kan eten."},
    {"k":"text","text":"De tweede dag vraagt hij waar David blijft. Jonathan vertelt het afgesproken verhaal."},

@@ -10,10 +10,10 @@
 {"k":"text","text":"Nu kijkt Samuël naar de geschiedenis. De HEER zond Mozes en Aäron en bracht het volk uit Egypte."},
 {"k":"text","text":"Daarna vergat het volk zijn God en kwam het in de macht van vijanden. Als zij om hulp riepen, stuurde de HEER redders."},
 {"k":"text","text":"Maar toen koning Nahas hen bedreigde, wilden zij een mens als koning. Terwijl de HEER hun Koning was."},
-{"k":"ask","q":"Wat liet de HEER vroeger zien als het volk om hulp riep?","options":["Hij liet hen zelf een oplossing zoeken","Hij redde hen van hun vijanden","Hij gaf hun meteen een koning"],"answer":1,"reply":"Telkens stuurde Hij iemand om te redden. Daarom was een koning niet nodig om veilig te zijn."}]},
+{"k":"ask","q":"Wat deed de HEER vroeger als het volk om hulp riep?","options":["Hij liet hen zelf een oplossing zoeken","Hij redde hen van hun vijanden","Hij gaf hun meteen een koning"],"answer":1,"reply":"Telkens stuurde Hij iemand om te redden. Daarom was een koning niet nodig om veilig te zijn."}]},
 {"title":"Twee wegen","ref":"1 Samuël 12:13-18","icon":"road","place":null,"visual":"none","beats":[
 {"k":"text","text":"De koning is er nu. Luisteren volk en koning naar de HEER, dan gaat het goed. Doen ze dat niet, dan keert zijn hand zich tegen hen."},
-{"k":"text","text":"Het is de tijd van de tarweoogst. Samuël bidt, en de HEER geeft donder en regen. Zo ziet het volk hoe ernstig hun kwaad is."},
+{"k":"text","text":"Het is de tijd van de tarweoogst, als het bijna nooit regent. Samuël bidt, en de HEER geeft donder en regen. Zo ziet het volk hoe ernstig hun kwaad is."},
 {"k":"text","text":"Het volk krijgt diep ontzag voor de HEER en voor Samuël."}]},
 {"title":"Niet bang zijn","ref":"1 Samuël 12:19-25","icon":"heart","place":null,"visual":"none","beats":[
 {"k":"text","text":"Het volk vraagt: bid voor ons, anders sterven wij. Ze geven toe dat de vraag om een koning verkeerd was."},

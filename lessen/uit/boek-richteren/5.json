@@ -1,7 +1,7 @@
 {"title":"Het lied van Debora","chapter":5,"book":"Richteren","steps":[
 {"t":"info","stage":"Context","title":"Een overwinningslied","body":"Hoofdstuk 4 vertelde wat er gebeurde. Hoofdstuk 5 zingt erover. Debora en Barak kijken terug en danken God.","facts":[
 {"icon":"pen","label":"Vorm","value":"Een gedicht, met beelden en herhalingen"},
-{"icon":"calendar","label":"Oud","value":"Veel uitleggers zien dit als een van de oudste delen van de Bijbel"},
+{"icon":"calendar","label":"Oud","value":"Veel uitleggers denken dat dit een heel oud lied is"},
 {"icon":"question","label":"Lastig","value":"Sommige regels zijn moeilijk te vertalen, dus vertalingen verschillen"}]},
 {"t":"mc","stage":"Context","id":"boek-richteren_5_context","kind":"Meerkeuze","q":"Wat voor soort tekst is Richteren 5?","options":["Een lijst met wetten","Een lied na een overwinning","Een brief aan koning Jabin"],"answer":1,"exp":"Debora en Barak zingen op de dag van de overwinning.","passage":{"chapter":5,"from":1,"to":1}},
 {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Richteren 5","scenes":[
@@ -11,14 +11,14 @@
 {"title":"Een bange tijd","ref":"Richteren 5:6-11","icon":"road","place":null,"visual":"none","beats":[
 {"k":"text","text":"Vóór de redding was het onveilig. Reizigers meden de grote wegen en namen kronkelpaden. Het leven in de dorpen lag stil."},
 {"k":"text","text":"Dan staat Debora op. Zij noemt zichzelf een moeder in Israël: iemand die voor het volk zorgt."},
-{"k":"ask","q":"Hoe was het leven voordat Debora opstond?","options":["Onveilig, zelfs op weg gaan was gevaarlijk","Rustig, want niemand had vijanden","Vrolijk, met elke dag een feest"],"answer":0,"reply":"De wegen waren verlaten. Mensen zochten omwegen om niet op te vallen."}]},
+{"k":"ask","q":"Hoe was het leven voordat Debora opstond?","options":["Onveilig, zelfs op weg gaan was gevaarlijk","Rustig, omdat Samgar alle vijanden had verjaagd","Welvarend, met drukke wegen en volle dorpen"],"answer":0,"reply":"De grote wegen waren verlaten. Reizigers namen kronkelpaden."}]},
 {"title":"Wie kwam helpen?","ref":"Richteren 5:12-18, 23","icon":"people","place":null,"visual":"none","beats":[
 {"k":"text","text":"Debora en Barak worden opgeroepen: word wakker. Dan volgt een overzicht van de stammen."},
 {"k":"text","text":"Onder meer Efraïm, Benjamin, Zebulon, Issaschar en Naftali doen mee. Zebulon en Naftali wagen hun leven."},
 {"k":"text","text":"Ruben, Gilead, Dan en Aser blijven weg. Ook de plaats Meroz krijgt een vloek, omdat zij niet kwam helpen."},
 {"k":"ask","q":"Wat vindt het lied van wie thuisbleef?","options":["Dat zij verstandig waren","Dat zij tekortschoten","Dat zij te ver weg woonden om te horen"],"answer":1,"reply":"Het lied vraagt verwijtend waarom zij bleven zitten, en Meroz wordt zelfs vervloekt."}]},
 {"title":"De strijd en Jaël","ref":"Richteren 5:19-27","icon":"water","place":"Kishon","visual":"none","beats":[
-{"k":"text","text":"De koningen van Kanaän vechten, maar krijgen geen buit. Het lied zegt dat zelfs de sterren tegen Sisera strijden. De beek Kison sleurt de vijanden mee."},
+{"k":"text","text":"De koningen van Kanaän vechten, maar krijgen geen buit. Het lied zegt dat zelfs de sterren tegen Sisera strijden: de hemel staat aan Israëls kant. De beek Kison sleurt de vijanden mee."},
 {"k":"text","text":"Daartegenover staat Jaël. Zij wordt gezegend. Sisera vroeg water, zij gaf melk, en daarna doodde zij hem."}]},
 {"title":"Een moeder wacht","ref":"Richteren 5:28-31","icon":"question","place":null,"visual":"none","beats":[
 {"k":"text","text":"Nu verspringt het beeld. De moeder van Sisera kijkt uit het raam. Waarom komt zijn wagen niet?"},

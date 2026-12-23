@@ -13,7 +13,7 @@
    {"k":"text","text":"Het komt tot een gevecht en Gilead verslaat Efraïm. Daarna bewaken de mannen van Gilead de plekken waar je de Jordaan kunt oversteken."},
    {"k":"text","text":"Wie over wil en zegt niet uit Efraïm te komen, moet het woord Sjibbolet zeggen. Mannen uit Efraïm spreken dat anders uit: Sibbolet. Zo vallen ze door de mand."},
    {"k":"ask","q":"Waarvoor dient het woord Sjibbolet?","options":["Als wachtwoord dat Efraïm zelf had bedacht","Om aan de uitspraak te horen waar iemand vandaan komt","Als gebed voordat iemand het water ingaat"],"answer":1,"reply":"De klank verraadt iemands streek. Wie het verkeerd zegt, wordt gedood. Er vallen heel veel doden."}]},
-  {"title":"Vier richters kort","ref":"Richteren 12:7-15","icon":"people","place":"Bethlehem","visual":"none","beats":[
+  {"title":"Na Jefta","ref":"Richteren 12:7-15","icon":"people","place":"Bethlehem","visual":"none","beats":[
    {"k":"text","text":"Jefta leidt Israël zes jaar en sterft. Daarna komt Ibsan uit Betlehem, met dertig zonen en dertig dochters, die allemaal trouwen met iemand van buiten de familie."},
    {"k":"text","text":"Dan volgen Elon uit de stam Zebulon, en Abdon. Abdon heeft een groot gezin met veel zonen en kleinzonen, die op ezels rijden."}]}]},
  {"t":"order","stage":"Verhaallijn","id":"boek-richteren_12_volgorde","q":"Wat gebeurt na elkaar?","items":["Efraïm dreigt Jefta","Gilead verslaat Efraïm","Vluchtelingen moeten Sjibbolet zeggen","Ibsan wordt richter"],"exp":"Eerst het verwijt, dan de strijd en de test. Daarna komen nieuwe richters.","passage":{"chapter":12,"from":1,"to":8}},

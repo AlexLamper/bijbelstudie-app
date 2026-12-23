@@ -12,7 +12,7 @@
 {"k":"verse","passage":{"chapter":11,"from":6,"to":6}},
 {"k":"text","text":"Saul slacht een paar runderen en stuurt de stukken door het land, met een dreigende boodschap: wie niet meetrekt, zal het met zijn runderen zo gaan."},
 {"k":"text","text":"Het volk krijgt ontzag voor de HEER en komt als een man. Saul telt hen in Bezek."},
-{"k":"ask","q":"Waarom wordt Saul zo boos?","options":["Omdat de boden hem in zijn werk storen","Door de Geest van God, als hij hoort wat Jabes overkomt","Omdat het volk hem niet als koning wil"],"answer":1,"reply":"Gods Geest komt over Saul. Zijn boosheid gaat over het onrecht dat de mensen in Jabes wordt aangedaan."}]},
+{"k":"ask","q":"Waarom wordt Saul zo boos?","options":["Omdat de boden hem in zijn werk storen","Omdat Gods Geest hem raakt als hij het nieuws hoort","Omdat het volk hem niet als koning wil"],"answer":1,"reply":"Gods Geest komt over Saul. Zijn boosheid gaat over het onrecht dat de mensen in Jabes wordt aangedaan."}]},
 {"title":"De stad is gered","ref":"1 Samuël 11:9-11","icon":"road","place":"Jabesh-gilead","visual":"none","beats":[
 {"k":"text","text":"De boden brengen goed nieuws naar Jabes: morgen komt de redding. De mensen zijn blij."},
 {"k":"text","text":"Heel vroeg in de ochtend valt Saul met drie groepen het kamp van de Ammonieten binnen. Zij worden verslagen en uit elkaar gejaagd."}]},

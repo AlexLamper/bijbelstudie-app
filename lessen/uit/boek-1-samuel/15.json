@@ -3,7 +3,7 @@
 {"t":"mc","stage":"Context","id":"boek-1-samuel_15_context","kind":"Meerkeuze","q":"Wat houdt de ban in bij deze opdracht?","options":["Niets mag als buit gehouden worden","De buit wordt eerlijk onder de soldaten verdeeld","Het beste vee gaat naar de koning"],"answer":0,"exp":"De strijd is een oordeel, geen tocht om er rijker van te worden.","passage":{"chapter":15,"from":3,"to":3}},
 {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 1 Samuël 15","scenes":[
 {"title":"Half gedaan","ref":"1 Samuël 15:1-9","icon":"warning","place":null,"visual":"none","beats":[
-{"k":"text","text":"Samuël geeft Saul de opdracht van de HEER. Saul verzamelt het leger. De Kenieten, die goed waren voor Israël, waarschuwt hij om weg te gaan."},
+{"k":"text","text":"Samuël geeft Saul de opdracht van de HEER. Saul verzamelt het leger. De Kenieten, die goed waren voor Israël, waarschuwt hij om weg te gaan, en dat doen zij."},
 {"k":"text","text":"Saul verslaat de Amalekieten. Maar koning Agag laat hij leven. Ook de beste schapen en runderen spaart hij met het volk."},
 {"k":"text","text":"Alleen wat weinig waard is, wordt vernietigd."}]},
 {"title":"Het geblaat verraadt hem","ref":"1 Samuël 15:10-21","icon":"question","place":"Gilgal","visual":"none","beats":[
@@ -13,8 +13,8 @@
 {"k":"ask","q":"Waaraan merkt Samuël dat Saul niet alles heeft gedaan?","options":["Aan de klachten van het volk","Aan het geluid van de schapen en runderen","Aan een brief van koning Agag"],"answer":1,"reply":"Saul zegt dat hij gehoorzaam is geweest, maar de dieren zijn duidelijk te horen."}]},
 {"title":"Beter dan offers","ref":"1 Samuël 15:22-31","icon":"heart","place":"Gilgal","visual":"none","beats":[
 {"k":"verse","passage":{"chapter":15,"from":22,"to":22}},
-{"k":"text","text":"Saul heeft het woord van de HEER verworpen. Daarom verwerpt de HEER hem als koning."},
-{"k":"text","text":"Saul bekent dat hij gezondigd heeft: hij was bang voor het volk. Als Samuël wil gaan, scheurt een slip van de mantel. Zo is het koningschap van Saul afgescheurd."},
+{"k":"text","text":"Samuël zegt: Saul heeft het woord van de HEER verworpen. Daarom verwerpt de HEER hem als koning."},
+{"k":"text","text":"Saul bekent dat hij gezondigd heeft: hij was bang voor het volk. Als Samuël wil gaan, grijpt Saul zijn mantel en scheurt er een punt af. Samuël zegt: zo is het koningschap van je afgescheurd."},
 {"k":"text","text":"Saul vraagt Samuël hem te eren voor de oudsten. Samuël gaat met hem terug, en Saul buigt zich voor de HEER."},
 {"k":"ask","q":"Wat vindt de HEER belangrijker dan offers?","options":["Een groot leger","Mooie woorden","Luisteren naar wat Hij zegt"],"answer":2,"reply":"Een offer kan niet goedmaken dat je niet wilt gehoorzamen."}]},
 {"title":"Uit elkaar","ref":"1 Samuël 15:32-35","icon":"road","place":"Rama","visual":"none","beats":[
@@ -26,6 +26,6 @@
 {"t":"mc","stage":"Begrip","id":"boek-1-samuel_15_treur","kind":"Waar of onwaar","q":"Samuël is blij dat Saul als koning verworpen is.","options":["Waar","Onwaar"],"answer":1,"exp":"Samuël roept de hele nacht tot de HEER en treurt later om Saul (15:11 en 35).","passage":{"chapter":15,"from":35,"to":35}},
 {"t":"match","stage":"Begrip","id":"boek-1-samuel_15_koppel","pairs":[["De Kenieten","gaan op tijd weg"],["Agag","wordt eerst gespaard"],["Saul","zegt dat hij bang was voor het volk"]],"exp":"De Kenieten (vers 6), Agag (8-9) en Saul die zijn angst noemt (24).","passage":{"chapter":15,"from":6,"to":24}},
 {"t":"mc","stage":"Begrip","id":"boek-1-samuel_15_denk","kind":"Denkvraag","q":"Waarom is half gehoorzamen hier zo ernstig?","options":["Omdat Saul te weinig offers overhoudt","Omdat Saul zelf kiest wat hij van Gods woord uitvoert","Omdat de Kenieten daardoor boos worden"],"answer":1,"exp":"Samuël noemt dit het verwerpen van het woord van de HEER (15:23).","passage":{"chapter":15,"from":22,"to":23}},
-{"t":"info","stage":"Verdieping","title":"Berouw bij God","body":"Het hoofdstuk zegt dat het de HEER berouwt, en ook dat Hij niet is als een mens die spijt krijgt. Veel uitleggers lezen dit zo: God is bedroefd over wat Saul doet, maar Hij is niet wispelturig en vergist zich niet.","passages":[{"book":"1 Samuël","chapter":15,"from":29,"to":29}]},
+{"t":"info","stage":"Verdieping","title":"Berouw bij God","body":"Het hoofdstuk zegt dat het de HEER berouwt, en ook dat Hij niet is als een mens die spijt krijgt. Veel uitleggers lezen dit zo: God is bedroefd over wat Saul doet, maar Hij is niet wispelturig en vergist zich niet.","passages":[{"book":"1 Samuël","chapter":15,"from":11,"to":11},{"book":"1 Samuël","chapter":15,"from":29,"to":29}]},
 {"t":"reflect","stage":"Verdieping","q":"Saul heeft meteen een uitleg klaar. Wanneer merk jij dat je iets goed probeert te praten?"}
 ]}

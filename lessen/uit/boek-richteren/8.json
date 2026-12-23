@@ -1,6 +1,6 @@
 {"title":"Gideon na de overwinning","chapter":8,"book":"Richteren","steps":[
  {"t":"info","stage":"Context","title":"De strijd is nog niet klaar","body":"Gideon heeft met driehonderd man het leger van Midian verjaagd. Nu jaagt hij de twee koningen na. Maar niet iedereen in Israël helpt hem graag.","facts":[
-  {"icon":"crowd","label":"Efraïm","value":"Een grote en trotse stam van Israël"},
+  {"icon":"crowd","label":"Efraïm","value":"Een stam van Israël die zich gepasseerd voelt"},
   {"icon":"crown","label":"Zebach en Salmunna","value":"De twee koningen van Midian die nog op de vlucht zijn"},
   {"icon":"question","label":"Let op","value":"Hoe gaat Gideon om met ruzie, met macht en met goud?"}]},
  {"t":"mc","stage":"Context","id":"boek-richteren_8_context","kind":"Meerkeuze","q":"Wat is Gideon aan het begin van dit hoofdstuk nog aan het doen?","options":["De koningen van Midian achtervolgen","Een nieuw leger verzamelen in Efraïm","Zijn huis in Ofra opbouwen"],"answer":0,"exp":"Zebach en Salmunna zijn nog op de vlucht. Gideon gaat achter hen aan.","passage":{"chapter":8,"from":4,"to":5}},
@@ -30,5 +30,5 @@
  {"t":"match","stage":"Begrip","id":"boek-richteren_8_koppel","pairs":[["Efraïm","Is boos omdat het niet geroepen is"],["Sukkot","Wil geen brood geven"],["Ofra","De stad waar de efod komt te staan"]],"exp":"Elke plaats of groep speelt een eigen rol in het hoofdstuk.","passage":{"chapter":8,"from":1,"to":27}},
  {"t":"mc","stage":"Begrip","id":"boek-richteren_8_denk","kind":"Denkvraag","q":"Wat laat het einde van Gideons leven zien?","options":["Wie eenmaal wint, kan niet meer fout gaan","Rijkdom is altijd een teken van trouw","Ook na een grote redding kan het misgaan"],"answer":2,"exp":"God redt door Gideon, maar de efod en het vergeten van God laten zien hoe snel het weer wegzakt.","passage":{"chapter":8,"from":27,"to":35}},
  {"t":"info","stage":"Verdieping","title":"Een zoon om te onthouden","body":"Gideon zegt nee tegen het koningschap. Toch heet een van zijn zonen Abimelech. Die naam betekent: mijn vader is koning. In hoofdstuk 9 wil juist deze zoon koning worden."},
- {"t":"reflect","stage":"Verdieping","q":"Gideon zegt iets goeds en doet daarna iets waar anderen door vallen. Herken je dat woorden en daden soms uit elkaar lopen?"}
+ {"t":"reflect","stage":"Verdieping","q":"Gideon zegt iets goeds en doet daarna iets waardoor anderen de fout in gaan. Herken je dat woorden en daden soms uit elkaar lopen?"}
 ]}

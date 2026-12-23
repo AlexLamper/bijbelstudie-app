@@ -37,6 +37,10 @@ hoofdstuk **begrijpen**, niet uit het hoofd leren. De les legt eerst uit en vraa
 
 - Een vraag waarvan het antwoord nog niet verteld was. Loop aan het eind elke `ask`, `mc`, `order` en `match` na en wijs
   voor jezelf de zin aan waar het antwoord al stond.
+- Een `ask` in een scene waarvan het antwoord pas in de beat erna, in `reply` of in een `verse`-beat staat. Vertel het in een
+  `text`-beat ervoor.
+- Een verwijzing naar een ander bijbelboek uit het hoofd. Lees die verzen eerst na (`lessen/statenvertaling.json.gz`, via `BIJBEL` in `tekst.py`).
+- Een foute optie die half waar is, of een kijktip (`wise`) over iets wat niet in het gekozen leesstuk staat.
 - Een detail dat niet in de tekst staat ("met gebogen hoofd", "die nacht"). Schrap het.
 - Flauwe foute opties ("Hij wil boer worden"). Een foute optie is iets wat een beginner echt zou kunnen denken.
 - Lessen die op elkaar lijken: steeds dezelfde leestip ("Lees rustig. Let op"), dezelfde slotvraag, dezelfde facts.

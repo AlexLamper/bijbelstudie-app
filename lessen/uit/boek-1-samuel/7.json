@@ -5,7 +5,7 @@
 {"t":"mc","stage":"Context","id":"boek-1-samuel_7_context","kind":"Meerkeuze","q":"Wat betekent het als iemand zich bekeert?","options":["Hij verhuist naar een andere stad","Hij keert om en richt zijn leven weer op God","Hij wordt aanvoerder van een leger"],"answer":1,"exp":"Bekeren is omkeren: het verkeerde loslaten en terugkomen bij God.","passage":{"chapter":7,"from":3,"to":3}},
 {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 1 Samuël 7","scenes":[
 {"title":"Weg met de andere goden","ref":"1 Samuël 7:1-4","icon":"heart","place":"Kiriath-jearim","visual":"none","beats":[
-{"k":"text","text":"De mannen van Kirjat-Jearim halen de ark op. Eleazar krijgt de taak om haar te bewaken. Er gaan twintig jaar voorbij en Israël verlangt weer naar de HEER."},
+{"k":"text","text":"De mannen van Kirjat-Jearim halen de ark op. Eleazar, de zoon van Abinadab, krijgt de taak om haar te bewaken. Er gaan twintig jaar voorbij en Israël verlangt weer naar de HEER."},
 {"k":"text","text":"Samuël zegt: als jullie echt terugkomen, doe dan de vreemde goden weg en dien de HEER alleen. Dan zal Hij jullie redden van de Filistijnen."},
 {"k":"text","text":"Het volk doet de Baäls en de Astarten weg."},
 {"k":"ask","q":"Wat vraagt Samuël van het volk?","options":["Een groter leger verzamelen","De ark terugbrengen naar Silo","De andere goden wegdoen en alleen de HEER dienen"],"answer":2,"reply":"Terugkomen bij God is voor Samuël meer dan woorden: het is te zien aan wat ze doen."}]},

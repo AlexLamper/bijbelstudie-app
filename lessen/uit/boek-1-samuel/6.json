@@ -10,10 +10,10 @@
 {"k":"text","text":"Ze waarschuwen ook: maak je hart niet hard zoals de farao en de Egyptenaren deden."},
 {"k":"ask","q":"Waaraan denken de priesters als ze waarschuwen?","options":["Aan de val van het beeld van Dagon","Aan de farao, die eerst niet wilde toegeven","Aan de dood van Eli in Silo"],"answer":1,"reply":"Zelfs de vijanden kennen dat verhaal. Koppig blijven maakte het voor Egypte alleen erger."}]},
 {"title":"De proef met de koeien","ref":"1 Samuël 6:7-12","icon":"road","place":"Ekron","visual":"map","mapPlaces":["Beth-shemesh"],"beats":[
-{"k":"text","text":"Ze maken een nieuwe wagen met twee koeien die nog nooit een juk droegen en die kalveren hebben. De kalveren gaan naar de stal."},
+{"k":"text","text":"Ze spannen voor een nieuwe wagen twee koeien die nog nooit een juk droegen en die kalveren hebben. De kalveren blijven thuis."},
 {"k":"text","text":"Een koe loopt van nature naar haar kalf. Gaan deze koeien toch richting Bet-Semes in Israël, dan weten ze dat de HEER hen getroffen heeft. Anders was het toeval."},
 {"k":"text","text":"De koeien gaan loeiend rechtdoor naar Bet-Semes. Ze wijken niet naar rechts of links."},
-{"k":"ask","q":"Wat maken de Filistijnen op uit de weg die de koeien nemen?","options":["Dat alles toch toeval was","Dat de koeien de weg al vaak gelopen hadden","Dat het echt de God van Israël was die hen trof"],"answer":2,"reply":"De koeien lopen weg van hun eigen kalveren. Dat was juist niet te verwachten."}]},
+{"k":"ask","q":"Wat betekent het volgens de proef dat de koeien naar Bet-Semes lopen?","options":["Dat alles toch toeval was","Dat de koeien de weg al vaak gelopen hadden","Dat het echt de God van Israël was die hen trof"],"answer":2,"reply":"De koeien lopen weg van hun eigen kalveren. Dat was juist niet te verwachten."}]},
 {"title":"Blijdschap in Bet-Semes","ref":"1 Samuël 6:13-18","icon":"grain","place":"Beth-shemesh","visual":"none","beats":[
 {"k":"text","text":"De mensen van Bet-Semes zijn bezig met de tarweoogst. Als ze de ark zien, zijn ze blij."},
 {"k":"text","text":"De wagen stopt op een akker bij een grote steen. De koeien worden aan de HEER geofferd, met het hout van de wagen."},

@@ -11,11 +11,11 @@
 {"k":"ask","q":"Waarom wil God een kleiner leger?","options":["Zodat Israël niet opschept over eigen kracht","Omdat er te weinig eten is voor iedereen","Omdat de vijand zelf ook maar klein is"],"answer":0,"reply":"Het moet duidelijk zijn dat de redding van God komt."}]},
 {"title":"Bij het water","ref":"Richteren 7:4-8","icon":"water","place":"Harod","visual":"photo","beats":[
 {"k":"text","text":"Nog steeds zijn het er te veel. God laat de mannen naar het water gaan. De manier waarop ze drinken, verdeelt hen in twee groepen."},
-{"k":"text","text":"Maar een kleine groep van driehonderd mag blijven. De anderen gaan weg. Met deze weinigen zal God Israël redden."}]},
+{"k":"text","text":"Alleen een kleine groep van driehonderd mag blijven. De anderen gaan weg. Met deze weinigen zal God Israël redden."}]},
 {"title":"Een droom in de nacht","ref":"Richteren 7:9-15","icon":"search","place":"Moreh","visual":"none","beats":[
 {"k":"text","text":"God weet dat Gideon bang kan zijn. Hij mag met zijn knecht Pura naar de rand van het vijandelijke kamp gaan om te luisteren."},
-{"k":"text","text":"Een man vertelt een droom: een rond gerstebrood rolt het kamp in en gooit een tent omver. Zijn vriend zegt: dat is Gideon, God geeft ons in zijn macht."},
-{"k":"text","text":"Als Gideon dit hoort, knielt hij om God te aanbidden. Daarna wekt hij zijn mannen."},
+{"k":"text","text":"Een man vertelt een droom: een rond gerstebrood rolt het kamp in en gooit een tent omver. Zijn vriend zegt: dat is het zwaard van Gideon, God geeft ons in zijn macht."},
+{"k":"text","text":"Als Gideon dit hoort, aanbidt hij God. Daarna roept hij zijn mannen op."},
 {"k":"ask","q":"Wat doet de droom met Gideon?","options":["Hij besluit om te vluchten","Hij krijgt moed en aanbidt God","Hij wacht op meer soldaten"],"answer":1,"reply":"Uit de mond van een vijand hoort hij dat God de overwinning geeft."}]},
 {"title":"Licht en lawaai","ref":"Richteren 7:16-22","icon":"star","place":null,"visual":"none","beats":[
 {"k":"text","text":"Gideon maakt drie groepen. Ieder krijgt een bazuin en een lege kruik met een fakkel erin. 's Nachts gaan ze om het kamp heen staan."},
@@ -23,7 +23,7 @@
 {"title":"De achtervolging","ref":"Richteren 7:23-25","icon":"road","place":"Jordaan","visual":"none","beats":[
 {"k":"text","text":"Nu worden meer stammen opgeroepen om te helpen. Gideon vraagt ook de stam Efraïm mee te doen."},{"k":"text","text":"Efraïm bezet de oversteekplaatsen. Twee leiders van Midian, Oreb en Zeëb, worden gevangen en gedood."}]}]},
 {"t":"order","stage":"Verhaallijn","id":"boek-richteren_7_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Bange mannen gaan naar huis","De mannen drinken bij het water","Gideon hoort een droom","De bazuinen klinken rond het kamp"],"exp":"Eerst wordt het leger twee keer kleiner, dan hoort Gideon de droom en daarna begint de aanval.","passage":{"chapter":7,"from":3,"to":20}},
-{"t":"read","stage":"Lezen","wise":"Zoek in dit stuk de zinnen waarin de HEER zegt of iemand hoort wie de overwinning geeft.","passages":[{"chapter":7,"from":1,"to":7},{"chapter":7,"from":13,"to":22}]},
+{"t":"read","stage":"Lezen","wise":"Zoek in dit stuk de zinnen waarin gezegd wordt wie de overwinning geeft.","passages":[{"chapter":7,"from":1,"to":7},{"chapter":7,"from":13,"to":22}]},
 {"t":"mc","stage":"Begrip","id":"boek-richteren_7_droom","kind":"Wie is het?","q":"Wie vertelt in het kamp de droom over het gerstebrood?","options":["Een man uit het leger van de vijand","Gideon tegen zijn knecht Pura","Een profeet uit Israël"],"answer":0,"exp":"Gideon luistert stil mee terwijl een vijandelijke soldaat zijn droom vertelt.","passage":{"chapter":7,"from":13,"to":13}},
 {"t":"mc","stage":"Begrip","id":"boek-richteren_7_waar","kind":"Waar of onwaar","q":"Gideon valt het kamp aan met zijn hele eerste leger.","options":["Waar","Onwaar"],"answer":1,"exp":"Alleen de driehonderd blijven over voor de aanval.","passage":{"chapter":7,"from":7,"to":8}},
 {"t":"mc","stage":"Begrip","id":"boek-richteren_7_denk","kind":"Denkvraag","q":"Wat is de kern van dit hoofdstuk?","options":["Wie de beste wapens heeft, wint altijd","God redt, ook met weinig mensen","Een slim leger heeft God niet nodig"],"answer":1,"exp":"God maakt het leger bewust klein, zodat duidelijk is dat Hij redt.","passage":{"chapter":7,"from":2,"to":7}},

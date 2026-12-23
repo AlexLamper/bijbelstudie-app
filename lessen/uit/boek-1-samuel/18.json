@@ -11,6 +11,7 @@
    {"k":"verse","passage":{"chapter":18,"from":7,"to":7}},
    {"k":"text","text":"Saul wordt woedend. David krijgt meer eer dan hij, en hij is bang dat David ook het koningschap zal krijgen. Vanaf die dag houdt hij David in de gaten."},
    {"k":"text","text":"De volgende dag speelt David muziek voor hem. Een kwade geest komt over Saul en hij gooit zijn speer. David weet te ontwijken, tot twee keer toe."},
+   {"k":"text","text":"Saul wordt bang voor David, want de HEER is met David en is van Saul weggegaan."},
    {"k":"ask","q":"Waarom is Saul zo boos over het lied?","options":["David krijgt daarin meer eer dan de koning zelf","De vrouwen zingen terwijl de oorlog nog bezig is","Zijn zoon Jonathan wordt in het lied vergeten"],"answer":0,"reply":"Saul vergelijkt zichzelf met David. Die vergelijking maakt hem jaloers en bang."}]},
   {"title":"Een bruiloft als valstrik","ref":"1 Samuël 18:17-30","icon":"crown","place":null,"visual":"none","beats":[
    {"k":"text","text":"Saul biedt David zijn dochter Merab aan, als hij dapper blijft vechten. Stiekem hoopt hij dat de Filistijnen David zullen doden. Merab trouwt uiteindelijk met een ander."},

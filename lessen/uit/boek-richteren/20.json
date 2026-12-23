@@ -3,7 +3,7 @@
 {"t":"mc","stage":"Context","id":"boek-richteren_20_context","kind":"Meerkeuze","q":"Bij welke stam hoort de stad Gibea?","options":["Juda","Benjamin","Dan"],"answer":1,"exp":"Gibea is een stad van Benjamin (20:4). Daarom raakt de zaak die hele stam.","passage":{"chapter":20,"from":4,"to":4}},
 {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Richteren 20","scenes":[
 {"title":"De aanklacht","ref":"Richteren 20:1-11","icon":"crowd","place":"Mizpa","visual":"none","beats":[
-{"k":"text","text":"Uit het hele land komen de Israëlieten samen in Mizpa, als een man. De Leviet vertelt wat er in Gibea is gebeurd."},
+{"k":"text","text":"Uit het hele land komen de Israëlieten samen in Mizpa, als één man. De Leviet vertelt wat er in Gibea is gebeurd."},
 {"k":"text","text":"Hij zegt dat de mannen van Gibea hem wilden doden en zijn bijvrouw hebben misbruikt. Dat hij haar zelf naar buiten bracht, vertelt hij er niet bij."},
 {"k":"text","text":"Het volk besluit: niemand gaat naar huis voordat Gibea gestraft is."}]},
 {"title":"Benjamin weigert","ref":"Richteren 20:12-17","icon":"warning","place":"Gibea","visual":"none","beats":[
@@ -11,13 +11,13 @@
 {"k":"text","text":"Benjamin wil niet luisteren. De stam kiest voor de daders en maakt zich klaar voor oorlog tegen de andere Israëlieten."},
 {"k":"ask","q":"Hoe ontstaat de oorlog tussen de stammen?","options":["Benjamin wil de daders niet uitleveren","Benjamin valt Mizpa onverwacht aan","Juda wil het land van Benjamin hebben"],"answer":0,"reply":"Eerst wordt gevraagd om de daders. Pas als Benjamin weigert, komt het tot strijd."}]},
 {"title":"Twee nederlagen","ref":"Richteren 20:18-28","icon":"pray","place":"Bethel","visual":"none","beats":[
-{"k":"text","text":"Israël vraagt God wie het eerst moet gaan. Het antwoord is Juda. Toch verliest Israël die dag heel veel mannen."},
+{"k":"text","text":"In Bethel, dat 'huis van God' betekent, vraagt Israël aan God wie het eerst moet gaan. Het antwoord is Juda. Toch verliest Israël die dag heel veel mannen."},
 {"k":"text","text":"Ze huilen voor de HEER en vragen of ze weer moeten strijden. Ja, is het antwoord. De tweede dag verliezen ze opnieuw."},
-{"k":"text","text":"Nu gaat het hele volk naar het huis van God. Ze huilen, vasten en brengen offers. Dan zegt de HEER dat Hij Benjamin de volgende dag in hun macht zal geven."}]},
+{"k":"text","text":"Nu gaat het hele volk weer daarheen, waar de ark staat. Ze huilen, vasten en brengen offers. Dan zegt de HEER dat Hij Benjamin de volgende dag in hun macht zal geven."}]},
 {"title":"De hinderlaag","ref":"Richteren 20:29-44","icon":"road","place":"Gibea","visual":"map","mapPlaces":["Mizpa"],"beats":[
 {"k":"text","text":"Israël legt mannen in een hinderlaag rond Gibea. Het leger doet alsof het vlucht. Zo lokt het Benjamin weg van de stad."},
 {"k":"text","text":"Dan overvallen de verborgen mannen Gibea en steken het in brand. Als Benjamin de rook ziet, is het te laat. De tekst zegt dat de HEER Benjamin verslaat."},
-{"k":"ask","q":"Waarom doet het leger van Israël alsof het vlucht?","options":["Om de soldaten van Benjamin van de stad weg te lokken","Omdat ze de strijd willen opgeven","Om naar het huis van God te gaan"],"answer":0,"reply":"Terwijl Benjamin hen achtervolgt, ligt de stad open voor de mannen in de hinderlaag."}]},
+{"k":"ask","q":"Waarom doet het leger van Israël alsof het vlucht?","options":["Om de soldaten van Benjamin van de stad weg te lokken","Omdat ze de strijd willen opgeven","Om in Mizpa opnieuw te vergaderen"],"answer":0,"reply":"Terwijl Benjamin hen achtervolgt, ligt de stad open voor de mannen in de hinderlaag."}]},
 {"title":"Bijna een stam verloren","ref":"Richteren 20:45-48","icon":"mountain","place":"Rimmon","visual":"none","beats":[
 {"k":"text","text":"Zeshonderd mannen van Benjamin ontkomen naar de rots Rimmon. Daar blijven ze vier maanden."},
 {"k":"text","text":"Israël gaat verder dan het straffen van de daders. In de steden van Benjamin wordt alles gedood en verbrand."}]}]},
