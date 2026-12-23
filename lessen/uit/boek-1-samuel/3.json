@@ -1,0 +1,32 @@
+{"title":"Een stem in de nacht","chapter":3,"book":"1 Samuël","steps":[
+{"t":"info","stage":"Context","title":"Een stille tijd","body":"Samuël helpt de oude priester Eli in Silo. In die tijd spreekt de HEER maar zelden tot mensen. Daar komt nu verandering in.","facts":[
+{"icon":"question","label":"Profeet","value":"Iemand die woorden van God aan mensen doorgeeft"},
+{"icon":"crown","label":"De ark","value":"De heilige kist die bij Gods verbond met Israël hoort"}]},
+{"t":"mc","stage":"Context","id":"boek-1-samuel_3_context","kind":"Meerkeuze","q":"Wat doet een profeet?","options":["Hij geeft woorden van God door","Hij bewaakt de poort van de stad","Hij schrijft de wetten van de koning"],"answer":0,"exp":"Een profeet spreekt namens God tot mensen.","passage":{"chapter":3,"from":1,"to":1}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door 1 Samuël 3","scenes":[
+{"title":"Drie keer geroepen","ref":"1 Samuël 3:1-7","icon":"bed","place":"Silo","visual":"none","beats":[
+{"k":"text","text":"Het is nacht. Eli, die bijna niet meer kan zien, ligt op zijn plaats. Samuël slaapt in het heiligdom, waar de ark van God staat. De lamp van God brandt nog."},
+{"k":"text","text":"De HEER roept Samuël. De jongen denkt dat Eli hem roept en loopt snel naar hem toe. Maar Eli zegt: ik heb niet geroepen, ga weer slapen."},
+{"k":"text","text":"Het gebeurt nog een keer. Samuël kent de HEER nog niet op deze manier: God heeft nog nooit zo tot hem gesproken."},
+{"k":"ask","q":"Waarom gaat Samuël steeds naar Eli?","options":["Hij is bang om alleen te slapen","Hij denkt dat Eli hem roept","Eli heeft gevraagd om hem wakker te houden"],"answer":1,"reply":"Samuël herkent de stem nog niet. Hij staat wel steeds klaar om te komen."}]},
+{"title":"Spreek, HEER","ref":"1 Samuël 3:8-10","icon":"pray","place":"Silo","visual":"none","beats":[
+{"k":"text","text":"Bij de derde keer begrijpt Eli dat de HEER de jongen roept. Hij legt uit wat Samuël kan antwoorden."},
+{"k":"verse","passage":{"chapter":3,"from":9,"to":9}},
+{"k":"text","text":"De HEER komt en roept weer: Samuël, Samuël. En Samuël zegt dat hij luistert."}]},
+{"title":"Een zware boodschap","ref":"1 Samuël 3:11-18","icon":"warning","place":"Silo","visual":"none","beats":[
+{"k":"text","text":"De HEER zegt dat Hij het huis van Eli zal straffen. Eli wist van het kwaad van zijn zonen, maar hield hen niet echt tegen."},
+{"k":"text","text":"De volgende morgen doet Samuël de deuren open. Hij durft Eli niet te vertellen wat hij gehoord heeft."},
+{"k":"ask","q":"Waarom is Samuël bang om te vertellen wat hij hoorde?","options":["Hij is de woorden bijna vergeten","God heeft hem verboden erover te praten","Het is slecht nieuws voor Eli en zijn familie"],"answer":2,"reply":"Voor een jongen is dit moeilijk. Toch vertelt hij alles als Eli erom vraagt."},
+{"k":"verse","passage":{"chapter":3,"from":18,"to":18}}]},
+{"title":"Heel Israël weet het","ref":"1 Samuël 3:19-21","icon":"people","place":"Silo","visual":"map","mapPlaces":["Dan","Berseba"],"beats":[
+{"k":"text","text":"Samuël wordt groot en de HEER is met hem. Wat Samuël namens God zegt, komt uit."},
+{"k":"text","text":"Van Dan in het noorden tot Berseba in het zuiden weet heel Israël het: Samuël is een profeet van de HEER. En de HEER blijft in Silo tot hem spreken."},
+{"k":"ask","q":"Wat betekent: van Dan tot Berseba?","options":["In het hele land, van noord tot zuid","Alleen in de twee grootste steden","Alleen in de streek rond Silo"],"answer":0,"reply":"Dan ligt helemaal in het noorden en Berseba in het zuiden. Samen staat dat voor heel Israël."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-1-samuel_3_volgorde","q":"Zet de nacht en wat daarna komt in de goede volgorde","items":["Samuël loopt naar Eli","Eli begrijpt dat de HEER roept","De HEER vertelt wat er met Eli's huis gebeurt","Samuël vertelt alles aan Eli"],"exp":"Eerst loopt Samuël naar Eli (5), dan begrijpt Eli het (8), volgt de boodschap (11-14) en vertelt Samuël het (18).","passage":{"chapter":3,"from":4,"to":18}},
+{"t":"read","stage":"Lezen","wise":"Kijk hoe Eli zich gedraagt: eerst als helper van Samuël, daarna als iemand die zelf hard nieuws hoort.","passages":[{"chapter":3,"from":4,"to":18}]},
+{"t":"mc","stage":"Begrip","id":"boek-1-samuel_3_eli","kind":"Meerkeuze","q":"Hoe reageert Eli op de boodschap?","options":["Hij wordt boos en stuurt Samuël weg","Hij zegt dat Samuël zich vergist heeft","Hij aanvaardt het: de HEER mag doen wat goed is in zijn ogen"],"answer":2,"exp":"Eli erkent dat het de HEER is die spreekt (3:18).","passage":{"chapter":3,"from":18,"to":18}},
+{"t":"mc","stage":"Begrip","id":"boek-1-samuel_3_waar","kind":"Waar of onwaar","q":"Samuël begrijpt meteen de eerste keer dat de HEER hem roept.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij denkt tot drie keer toe dat Eli roept (3:5-8).","passage":{"chapter":3,"from":4,"to":8}},
+{"t":"mc","stage":"Begrip","id":"boek-1-samuel_3_denk","kind":"Denkvraag","q":"Waaraan kan Israël merken dat Samuël echt namens God spreekt?","options":["De HEER laat zijn woorden uitkomen","Hij woont bij de priester in Silo","Hij kan harder spreken dan anderen"],"answer":0,"exp":"God laat geen van de woorden verloren gaan. Daardoor weet het volk dat Samuël een profeet is (3:19-20).","passage":{"chapter":3,"from":19,"to":20}},
+{"t":"match","stage":"Begrip","id":"boek-1-samuel_3_koppel","pairs":[["De HEER","roept in de nacht"],["Eli","leert de jongen hoe hij kan antwoorden"],["Samuël","doet 's morgens de deuren open"]],"exp":"Zie vers 4, vers 9 en vers 15.","passage":{"chapter":3,"from":4,"to":15}},
+{"t":"info","stage":"Verdieping","title":"Van helper tot profeet","body":"Aan het begin van dit hoofdstuk is Samuël de hulp van Eli en klinkt Gods stem zelden. Aan het eind spreekt de HEER steeds weer tot hem en luistert heel Israël. Zo begint een nieuwe tijd voor het volk."},
+{"t":"reflect","stage":"Verdieping","q":"Samuël zegt dat hij luistert. Wat helpt jou om echt te luisteren, naar God of naar een mens?"}]}

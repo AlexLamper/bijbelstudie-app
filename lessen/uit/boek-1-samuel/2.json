@@ -1,0 +1,32 @@
+{"title":"Hanna zingt, Eli's zonen vallen","chapter":2,"book":"1 Samuël","steps":[
+{"t":"info","stage":"Context","title":"Twee soorten kinderen","body":"Hanna heeft haar zoon Samuël naar Silo gebracht. Daar werkt de priester Eli met zijn zonen. Dit hoofdstuk zet die zonen en Samuël naast elkaar.","facts":[
+{"icon":"people","label":"Priester","value":"Iemand die namens het volk bij God dienst doet"},
+{"icon":"food","label":"Offer","value":"Een gave aan God; de priester kreeg een deel"}]},
+{"t":"mc","stage":"Context","id":"boek-1-samuel_2_context","kind":"Meerkeuze","q":"Wat deed een priester in Israël?","options":["Hij voerde het leger aan","Hij deed namens het volk dienst bij God","Hij inde de belasting"],"answer":1,"exp":"De priesters zorgden voor de offers en de dienst in het huis van de HEER.","passage":{"chapter":2,"from":28,"to":28}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door 1 Samuël 2","scenes":[
+{"title":"Het lied van Hanna","ref":"1 Samuël 2:1-11","icon":"heart","place":"Silo","visual":"none","beats":[
+{"k":"text","text":"Hanna bidt met een lied vol blijdschap. Niemand is heilig zoals de HEER. Hij is als een rots waarop je kunt bouwen."},
+{"k":"text","text":"Ze zingt dat de HEER de dingen omkeert. Sterken verliezen hun kracht en zwakken worden sterk. Wie honger had, heeft genoeg."},
+{"k":"verse","passage":{"chapter":2,"from":8,"to":8}},
+{"k":"ask","q":"Wat zingt Hanna over wat de HEER doet?","options":["Hij helpt vooral wie al sterk en rijk is","Hij laat alles precies zoals het is","Hij tilt kleine en arme mensen op en vernedert trotse"],"answer":2,"reply":"Hanna heeft het zelf meegemaakt: van verdriet naar vreugde. Nu ziet ze dat God vaker zo werkt."}]},
+{"title":"De zonen van Eli","ref":"1 Samuël 2:12-17","icon":"warning","place":"Silo","visual":"none","beats":[
+{"k":"text","text":"Hofni en Pinehas zijn priesters, maar ze trekken zich niets van de HEER aan."},
+{"k":"text","text":"Als iemand offert, laten zij hun knecht vlees voor zichzelf weghalen. Ze willen het zelfs al voordat het deel voor God verbrand is. Wie weigert, wordt met geweld bedreigd."},
+{"k":"ask","q":"Wat is er mis met wat de zonen van Eli doen?","options":["Ze nemen wat hun niet toekomt en gaan vóór op God","Ze brengen te weinig offers voor zichzelf","Ze laten de mensen te lang wachten"],"answer":0,"reply":"De HEER rekent dit zwaar: zij behandelen het offer aan Hem met minachting."}]},
+{"title":"Samuël groeit op","ref":"1 Samuël 2:18-26","icon":"family","place":"Silo","visual":"none","beats":[
+{"k":"text","text":"Samuël is nog jong en dient de HEER. Ieder jaar brengt zijn moeder hem een nieuw manteltje. Hanna krijgt daarna nog drie zonen en twee dochters."},
+{"k":"text","text":"Eli is heel oud. Hij hoort wat zijn zonen doen, ook dat zij slapen met vrouwen die bij de tent van God dienen. Hij spreekt hen erop aan, maar ze luisteren niet."},
+{"k":"verse","passage":{"chapter":2,"from":26,"to":26}}]},
+{"title":"Een boodschap voor Eli","ref":"1 Samuël 2:27-36","icon":"scroll","place":"Silo","visual":"none","beats":[
+{"k":"text","text":"Een man van God komt bij Eli. Hij herinnert eraan dat de HEER Eli's familie heeft uitgekozen om priester te zijn."},
+{"k":"text","text":"Maar Eli eert zijn zonen meer dan God. Daarom zal zijn familie haar macht verliezen. Hofni en Pinehas zullen op één dag sterven."},
+{"k":"verse","passage":{"chapter":2,"from":35,"to":35}},
+{"k":"ask","q":"Wat belooft de HEER naast het oordeel?","options":["Dat Eli's zonen een tweede kans krijgen","Dat Hij een trouwe priester zal laten komen","Dat er voortaan geen priesters meer nodig zijn"],"answer":1,"reply":"God laat de dienst aan Hem niet vallen. Hij zorgt voor iemand die wel trouw is."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-1-samuel_2_volgorde","q":"Zet de stukken van dit hoofdstuk in de goede volgorde","items":["Hanna zingt haar lied","De zonen van Eli misbruiken de offers","Eli spreekt zijn zonen aan","Een man van God komt bij Eli"],"exp":"Eerst het lied (1-10), dan de offers (12-17), de vermaning van Eli (22-25) en de boodschap (27-36).","passage":{"chapter":2,"from":1,"to":36}},
+{"t":"read","stage":"Lezen","wise":"Let in het lied op de tegenstellingen: steeds gaat iemand omhoog en iemand anders omlaag.","passages":[{"chapter":2,"from":1,"to":10},{"chapter":2,"from":26,"to":26}]},
+{"t":"mc","stage":"Begrip","id":"boek-1-samuel_2_zonen","kind":"Waar of onwaar","q":"De zonen van Eli luisteren naar hun vader en veranderen hun gedrag.","options":["Waar","Onwaar"],"answer":1,"exp":"Eli spreekt hen aan, maar ze luisteren niet (2:25).","passage":{"chapter":2,"from":23,"to":25}},
+{"t":"mc","stage":"Begrip","id":"boek-1-samuel_2_verwijt","kind":"Meerkeuze","q":"Wat verwijt de man van God aan Eli zelf?","options":["Dat hij zijn zonen meer eert dan God","Dat hij Samuël in huis heeft genomen","Dat hij nooit een offer heeft gebracht"],"answer":0,"exp":"Eli heeft wel gewaarschuwd, maar toch gaan zijn zonen voor (2:29).","passage":{"chapter":2,"from":29,"to":30}},
+{"t":"mc","stage":"Begrip","id":"boek-1-samuel_2_denk","kind":"Denkvraag","q":"Waarom vertelt het hoofdstuk steeds tussendoor over Samuël?","options":["Om te laten zien hoe Hanna haar zoon mist","Om hem te laten zien als tegenbeeld van Eli's zonen","Om uit te leggen hoe een manteltje gemaakt werd"],"answer":1,"exp":"Terwijl de zonen van Eli de HEER minachten, dient Samuël Hem en groeit hij op (12, 18, 26).","passage":{"chapter":2,"from":18,"to":21}},
+{"t":"match","stage":"Begrip","id":"boek-1-samuel_2_koppel","pairs":[["Hanna","zingt over God die alles kan omkeren"],["Hofni en Pinehas","nemen vlees van de offers"],["Samuël","dient de HEER als jonge jongen"]],"exp":"Zie vers 1 tot 10, vers 12 tot 17 en vers 18.","passage":{"chapter":2,"from":12,"to":18}},
+{"t":"info","stage":"Verdieping","title":"Een lied dat terugklinkt","body":"Als Maria hoort dat zij de moeder van de Messias zal worden, zingt zij ook een lied. Daarin klinken dezelfde gedachten: God tilt kleine mensen op en zet machtigen van hun plaats. Veel lezers horen daarin het lied van Hanna.","passages":[{"book":"Lukas","chapter":1,"from":51,"to":53}]},
+{"t":"reflect","stage":"Verdieping","q":"Hanna zingt over een God die de verhoudingen omdraait. Welk beeld uit haar lied blijft jou het meest bij, en waarom?"}]}

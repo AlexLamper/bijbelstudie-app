@@ -1,0 +1,31 @@
+{"title":"Saul zoekt ezels","chapter":9,"book":"1 Samuël","steps":[
+{"t":"info","stage":"Context","title":"Wie wordt de koning?","body":"De HEER heeft gezegd dat Israël een koning krijgt. Maar wie? Het antwoord begint bij iets heel gewoons: een paar ezels die zijn weggelopen.","facts":[
+{"icon":"family","label":"Benjamin","value":"Een van de stammen van Israël, hier klein genoemd"},
+{"icon":"search","label":"Ziener","value":"Oudere naam voor een profeet"}]},
+{"t":"mc","stage":"Context","id":"boek-1-samuel_9_context","kind":"Meerkeuze","q":"Wat is een ziener in dit hoofdstuk?","options":["Een wachter op de stadsmuur","Een andere naam voor een profeet","Een knecht die op de ezels past"],"answer":1,"exp":"De tekst legt uit dat een profeet vroeger ziener genoemd werd (9:9).","passage":{"chapter":9,"from":9,"to":9}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door 1 Samuël 9","scenes":[
+{"title":"Zoek de ezels","ref":"1 Samuël 9:1-5","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"Saul is de zoon van Kis, uit de stam Benjamin. Hij is knap en steekt met kop en schouders boven het volk uit."},
+{"k":"text","text":"De ezelinnen van zijn vader zijn zoek. Saul gaat met een knecht op pad en doorzoekt verschillende streken, zonder succes."},
+{"k":"text","text":"Saul wil teruggaan. Hij denkt dat zijn vader zich nu meer zorgen maakt om hen dan om de dieren."}]},
+{"title":"Een idee van de knecht","ref":"1 Samuël 9:6-14","icon":"road","place":null,"visual":"none","beats":[
+{"k":"text","text":"De knecht weet dat in de stad vlakbij een man van God is. Alles wat hij zegt, komt uit. Misschien kan hij de weg wijzen."},
+{"k":"text","text":"Saul heeft niets om mee te geven, maar de knecht heeft nog een klein beetje zilver. Meisjes bij de stad vertellen waar de ziener is."},
+{"k":"ask","q":"Wie bedenkt dat ze naar de man van God kunnen gaan?","options":["De knecht","Saul zelf","De vader van Saul"],"answer":0,"reply":"Door het idee van een knecht komt Saul precies bij Samuël terecht."}]},
+{"title":"God had het al gezegd","ref":"1 Samuël 9:15-21","icon":"crown","place":null,"visual":"none","beats":[
+{"k":"text","text":"Een dag eerder had de HEER tegen Samuël gezegd: morgen stuur Ik een man uit Benjamin. Zalf hem tot leider van mijn volk."},
+{"k":"text","text":"Zalven is olie op iemands hoofd gieten, als teken dat God hem voor een taak kiest. God wil door hem zijn volk redden van de Filistijnen."},
+{"k":"text","text":"Als Samuël Saul ziet, zegt de HEER dat dit de man is. Samuël nodigt hem uit en zegt dat de ezels al gevonden zijn."},
+{"k":"ask","q":"Waarom is Samuël niet verrast door de komst van Saul?","options":["De vader van Saul had een bode gestuurd","De HEER had hem een dag eerder verteld dat er iemand zou komen","De meisjes waren vooruit gerend om het te zeggen"],"answer":1,"reply":"Voor Saul is het een zoektocht naar ezels. Ondertussen leidt God hem naar Samuël."},
+{"k":"verse","passage":{"chapter":9,"from":21,"to":21}}]},
+{"title":"De ereplaats","ref":"1 Samuël 9:22-27","icon":"food","place":null,"visual":"none","beats":[
+{"k":"text","text":"Saul krijgt bij de maaltijd de beste plaats, voor alle genodigden. De kok zet een stuk vlees voor hem neer dat speciaal bewaard is."},
+{"k":"text","text":"De volgende morgen loopt Samuël met hem de stad uit. De knecht moet vooruit gaan. Samuël wil Saul een woord van God laten horen."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-1-samuel_9_volgorde","q":"Zet de tocht van Saul in de goede volgorde","items":["De ezelinnen zijn weg","De knecht noemt de man van God","Saul ontmoet Samuël in de poort","Saul eet met Samuël op de ereplaats"],"exp":"Eerst de ezels (3), dan het idee (6), de ontmoeting (18) en de maaltijd (22-24).","passage":{"chapter":9,"from":3,"to":24}},
+{"t":"read","stage":"Lezen","wise":"Lees de verzen als een toeschouwer die meer weet dan Saul. Welke gewone dingen blijken toch een doel te hebben?","passages":[{"chapter":9,"from":14,"to":24}]},
+{"t":"mc","stage":"Begrip","id":"boek-1-samuel_9_saul","kind":"Meerkeuze","q":"Hoe reageert Saul op de grote woorden van Samuël?","options":["Hij zegt dat hij hier al op gewacht had","Hij vraagt meteen om een kroon","Hij zegt dat zijn stam en familie maar klein zijn"],"answer":2,"exp":"Saul begrijpt niet waarom juist hij zo aangesproken wordt (9:21).","passage":{"chapter":9,"from":21,"to":21}},
+{"t":"mc","stage":"Begrip","id":"boek-1-samuel_9_denk","kind":"Denkvraag","q":"Wat laat het verhaal over de ezels zien?","options":["God kan ook gewone gebeurtenissen gebruiken voor zijn plan","Wie goed zoekt, vindt altijd zelf wat hij kwijt is","Een knecht moet altijd zwijgen tegen zijn heer"],"answer":0,"exp":"Saul zoekt dieren, maar de HEER zegt dat Hij deze man naar Samuël stuurt (9:16).","passage":{"chapter":9,"from":15,"to":17}},
+{"t":"mc","stage":"Begrip","id":"boek-1-samuel_9_taak","kind":"Meerkeuze","q":"Waarvoor wil de HEER deze man gebruiken?","options":["Om een huis voor de ark te bouwen","Om zijn volk te redden van de Filistijnen","Om de zonen van Samuël op te voeden"],"answer":1,"exp":"God heeft gezien hoe zijn volk het heeft en wil het door deze leider helpen (9:16).","passage":{"chapter":9,"from":16,"to":16}},
+{"t":"match","stage":"Begrip","id":"boek-1-samuel_9_koppel","pairs":[["Kis","mist zijn ezelinnen"],["De knecht","heeft nog wat zilver bij zich"],["De kok","zet het bewaarde vlees voor Saul neer"]],"exp":"Zie vers 3, vers 8 en vers 24.","passage":{"chapter":9,"from":3,"to":24}},
+{"t":"info","stage":"Verdieping","title":"Een koning, en toch zijn volk","body":"Het volk vroeg om een koning en wees daarmee de HEER af. Toch laat God hen niet los. Hij blijft Israël mijn volk noemen, hoort hun geroep en kiest zelf de man die hen moet helpen.","passages":[{"book":"1 Samuël","chapter":9,"from":16,"to":16}]},
+{"t":"reflect","stage":"Verdieping","q":"Saul ging op pad voor iets kleins en kwam iets groots tegen. Is jou ooit zoiets overkomen? Hoe kijk je daar nu op terug?"}]}

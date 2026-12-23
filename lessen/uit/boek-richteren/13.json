@@ -1,0 +1,39 @@
+{"title":"Simson wordt aangekondigd","chapter":13,"book":"Richteren","steps":[
+ {"t":"info","stage":"Context","title":"Een nieuw deel begint","body":"Israël doet weer wat slecht is en de Filistijnen zijn lange tijd de baas. Dit keer lezen we niet dat het volk om hulp roept. Toch begint God met redding.","facts":[
+  {"icon":"warning","label":"Filistijnen","value":"Een volk aan de kust dat over Israël heerst"},
+  {"icon":"grain","label":"Nazireeër","value":"Iemand die speciaal aan God is gewijd en daarom bepaalde regels volgt"},
+  {"icon":"house","label":"Manoach","value":"Een man uit Sora, van de stam Dan"}]},
+ {"t":"outline","stage":"Context","title":"Waar ben je in het boek?","body":"Na Gideon en Jefta begint het verhaal van Simson.","current":3,"parts":[
+  {"icon":"road","title":"Niet af","range":"1-2","desc":"Het land is niet helemaal ingenomen."},
+  {"icon":"people","title":"Eerste richters","range":"3-5","desc":"Otniël, Ehud en Debora."},
+  {"icon":"crown","title":"Gideon tot Jefta","range":"6-12","desc":"Redding en steeds meer ruzie."},
+  {"icon":"star","title":"Simson","range":"13-16","desc":"Een sterke man die aan God is gewijd."},
+  {"icon":"warning","title":"Donkere tijd","range":"17-21","desc":"Twee verhalen over diep verval."}]},
+ {"t":"mc","stage":"Context","id":"boek-richteren_13_context","kind":"Meerkeuze","q":"Wat is een nazireeër?","options":["Iemand die speciaal aan God is gewijd","Een soldaat in dienst van de Filistijnen","Een inwoner van de stad Sora"],"answer":0,"exp":"Een nazireeër hoort op een bijzondere manier bij God en volgt daarom eigen regels.","passage":{"chapter":13,"from":5,"to":5}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Richteren 13","scenes":[
+  {"title":"Onverwacht bezoek","ref":"Richteren 13:1-7","icon":"family","place":"Zorah","visual":"map","beats":[
+   {"k":"text","text":"Manoach en zijn vrouw hebben geen kinderen: zij kan niet zwanger worden. Dan verschijnt een engel van de HEER aan haar."},
+   {"k":"text","text":"Ze zal een zoon krijgen. Zij mag geen wijn of sterke drank drinken en niets onreins eten. Op het hoofd van het kind mag geen scheermes komen."},
+   {"k":"verse","passage":{"chapter":13,"from":5,"to":5}},
+   {"k":"ask","q":"Wat gaat dit kind later doen?","options":["Als priester offers brengen","Israël beginnen te bevrijden van de Filistijnen","Als koning over heel het land regeren"],"answer":1,"reply":"Er staat dat hij zal beginnen. De bevrijding is met hem dus nog niet klaar."}]},
+  {"title":"Een gebed verhoord","ref":"Richteren 13:8-14","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De vrouw vertelt alles aan haar man. Manoach bidt of de man van God terug mag komen, om te leren hoe zij het kind moeten opvoeden."},
+   {"k":"text","text":"God luistert. De engel komt weer bij de vrouw in het veld, en zij haalt snel haar man. De engel herhaalt de regels."},
+   {"k":"ask","q":"Waarom wil Manoach dat de boodschapper terugkomt?","options":["Hij wil weten wat ze met het kind moeten doen","Hij gelooft zijn vrouw niet en wil bewijs","Hij wil vragen om meer land en vee"],"answer":0,"reply":"Hij bidt om onderwijs over de jongen die geboren zal worden."}]},
+  {"title":"In de vlam omhoog","ref":"Richteren 13:15-23","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Manoach wil eten klaarmaken. De engel zegt dat een offer voor de HEER bestemd is. Zijn naam noemt hij niet: die is wonderlijk."},
+   {"k":"text","text":"Als de vlam van het altaar omhoog gaat, stijgt de engel daarin op. Nu begrijpt Manoach wie het was. Hij denkt dat ze zullen sterven, omdat ze God hebben gezien."},
+   {"k":"text","text":"Zijn vrouw blijft rustig. Als de HEER hen wilde doden, had Hij hun offer niet aangenomen en hun dit alles niet verteld."},
+   {"k":"ask","q":"Hoe stelt de vrouw haar man gerust?","options":["Ze zegt dat de engel niet echt was","Ze wijst op wat de HEER voor hen heeft gedaan","Ze stelt voor om snel te verhuizen"],"answer":1,"reply":"Hij nam hun offer aan en liet hun dingen horen. Zoiets doet Hij niet als Hij hen wil doden."}]},
+  {"title":"De jongen groeit op","ref":"Richteren 13:24-25","icon":"calendar","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De vrouw krijgt een zoon en noemt hem Simson. De jongen groeit op en de HEER zegent hem."},
+   {"k":"text","text":"Daarna begint de Geest van de HEER hem in beweging te brengen."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-richteren_13_volgorde","q":"Zet het verhaal op volgorde.","items":["De engel verschijnt aan de vrouw","Manoach bidt om een nieuw bezoek","De engel stijgt op in de vlam","Simson wordt geboren"],"exp":"Aankondiging, gebed, offer en geboorte volgen op elkaar.","passage":{"chapter":13,"from":3,"to":24}},
+ {"t":"read","stage":"Lezen","wise":"Vergelijk Manoach met zijn vrouw. Wie van de twee begrijpt het snelst wat er gebeurt?","passages":[{"chapter":13,"from":15,"to":23}]},
+ {"t":"mc","stage":"Begrip","id":"boek-richteren_13_begin","kind":"Denkvraag","q":"Van wie gaat de redding in dit hoofdstuk uit?","options":["Van het volk, dat een plan maakt","Van God, die zelf het initiatief neemt","Van de Filistijnen, die weg willen gaan"],"answer":1,"exp":"Er staat niet dat het volk om hulp roept. God kondigt uit zichzelf een redder aan.","passage":{"chapter":13,"from":1,"to":5}},
+ {"t":"mc","stage":"Begrip","id":"boek-richteren_13_regels","kind":"Meerkeuze","q":"Wat hoort bij de regels rond dit kind?","options":["Hij mag nooit buiten Sora komen","Hij moet in een tent blijven wonen","Zijn haar mag niet worden afgeschoren"],"answer":2,"exp":"Geen scheermes op zijn hoofd: dat is een teken dat hij aan God is gewijd.","passage":{"chapter":13,"from":5,"to":5}},
+ {"t":"mc","stage":"Begrip","id":"boek-richteren_13_offer","kind":"Meerkeuze","q":"Wanneer begrijpt Manoach dat hij met een engel heeft gesproken?","options":["Als zijn vrouw voor het eerst over het bezoek vertelt","Als de engel in de vlam van het altaar opstijgt","Als Simson wordt geboren en opgroeit"],"answer":1,"exp":"Eerst wist hij het niet. Pas bij het offer wordt het hem duidelijk.","passage":{"chapter":13,"from":19,"to":21}},
+ {"t":"match","stage":"Begrip","id":"boek-richteren_13_koppel","pairs":[["De engel","Kondigt de geboorte aan"],["Manoach","Is bang dat ze zullen sterven"],["De vrouw","Blijft rustig en denkt helder na"]],"exp":"Man en vrouw reageren verschillend op hetzelfde bezoek.","passage":{"chapter":13,"from":3,"to":23}},
+ {"t":"info","stage":"Verdieping","title":"De regels voor een nazireeër","body":"In Numeri 6 staat dat iemand zelf kan beloven een tijd nazireeër te zijn: geen wijn en het haar niet knippen. Bij Simson is het anders. God kiest hem al voor zijn geboorte, en voor zijn hele leven.","passages":[{"book":"Numeri","chapter":6,"from":2,"to":5}]},
+ {"t":"reflect","stage":"Verdieping","q":"God begint hier iets nog voordat iemand erom vraagt. Wat roept dat bij je op?"}
+]}

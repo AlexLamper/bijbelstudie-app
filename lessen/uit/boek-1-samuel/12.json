@@ -1,0 +1,32 @@
+{"title":"Samuël spreekt het volk toe","chapter":12,"book":"1 Samuël","steps":[
+{"t":"info","stage":"Context","title":"Een toespraak bij een wissel","body":"Saul is koning. Samuël, die het volk lang heeft geleid, is oud. Nu houdt hij een grote toespraak. Hij kijkt terug en waarschuwt voor wat komt.","facts":[{"icon":"people","label":"Spreker","value":"Samuël, oud en grijs geworden"},{"icon":"crown","label":"Nieuw","value":"Israël heeft nu een koning"},{"icon":"scroll","label":"Vorm","value":"Een soort rechtszaak: de HEER is getuige"}]},
+{"t":"mc","stage":"Context","id":"boek-1-samuel_12_context","kind":"Meerkeuze","q":"Op welk moment houdt Samuël deze toespraak?","options":["Als Israël een koning heeft gekregen","Als Israël nog slaaf is in Egypte","Als Saul gestorven is"],"answer":0,"exp":"Saul is net koning geworden. Samuël is oud en blikt terug.","passage":{"chapter":12,"from":1,"to":2}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door 1 Samuël 12","scenes":[
+{"title":"Eerlijk geleid","ref":"1 Samuël 12:1-5","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"Samuël zegt: ik heb naar jullie geluisterd en een koning aangesteld. Ik heb jullie geleid van mijn jeugd af."},
+{"k":"text","text":"Hij vraagt of hij ooit iemands os of ezel heeft afgenomen, iemand heeft onderdrukt of zich heeft laten omkopen. Dan wil hij het teruggeven."},
+{"k":"text","text":"Het volk zegt: nee, je hebt niemand onrecht gedaan. De HEER en de koning zijn daar getuige van."}]},
+{"title":"Terugkijken","ref":"1 Samuël 12:6-12","icon":"scroll","place":null,"visual":"none","beats":[
+{"k":"text","text":"Nu kijkt Samuël naar de geschiedenis. De HEER zond Mozes en Aäron en bracht het volk uit Egypte."},
+{"k":"text","text":"Daarna vergat het volk zijn God en kwam het in de macht van vijanden. Als zij om hulp riepen, stuurde de HEER redders."},
+{"k":"text","text":"Maar toen koning Nahas hen bedreigde, wilden zij een mens als koning. Terwijl de HEER hun Koning was."},
+{"k":"ask","q":"Wat liet de HEER vroeger zien als het volk om hulp riep?","options":["Hij liet hen zelf een oplossing zoeken","Hij redde hen van hun vijanden","Hij gaf hun meteen een koning"],"answer":1,"reply":"Telkens stuurde Hij iemand om te redden. Daarom was een koning niet nodig om veilig te zijn."}]},
+{"title":"Twee wegen","ref":"1 Samuël 12:13-18","icon":"road","place":null,"visual":"none","beats":[
+{"k":"text","text":"De koning is er nu. Luisteren volk en koning naar de HEER, dan gaat het goed. Doen ze dat niet, dan keert zijn hand zich tegen hen."},
+{"k":"text","text":"Het is de tijd van de tarweoogst. Samuël bidt, en de HEER geeft donder en regen. Zo ziet het volk hoe ernstig hun kwaad is."},
+{"k":"text","text":"Het volk krijgt diep ontzag voor de HEER en voor Samuël."}]},
+{"title":"Niet bang zijn","ref":"1 Samuël 12:19-25","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"Het volk vraagt: bid voor ons, anders sterven wij. Ze geven toe dat de vraag om een koning verkeerd was."},
+{"k":"verse","passage":{"chapter":12,"from":20,"to":20}},
+{"k":"text","text":"De HEER zal zijn volk niet in de steek laten. Samuël zal voor hen blijven bidden en hun de goede weg leren."},
+{"k":"ask","q":"Wat belooft Samuël te blijven doen?","options":["Het leger aanvoeren","Voor het volk bidden","De plaats van de koning innemen"],"answer":1,"reply":"Samuël is niet meer de enige leider, maar hij blijft bidden en onderwijzen."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-1-samuel_12_volgorde","q":"Zet de stappen van de toespraak in de goede volgorde","items":["Samuël vraagt of hij eerlijk is geweest","Hij herinnert aan Gods redding vroeger","Donder en regen komen in de oogsttijd","Samuël zegt dat ze niet bang hoeven te zijn"],"exp":"Eerst zijn eigen leven (3), dan de geschiedenis (6-12), het teken (18) en de troost (20).","passage":{"chapter":12,"from":1,"to":25}},
+{"t":"read","stage":"Lezen","wise":"Het slot bevat ernst en troost. Probeer bij elk vers te ontdekken welk van de twee je hoort.","passages":[{"chapter":12,"from":13,"to":25}]},
+{"t":"mc","stage":"Begrip","id":"boek-1-samuel_12_eerlijk","kind":"Meerkeuze","q":"Wat zegt het volk over de manier waarop Samuël hen leidde?","options":["Hij was streng en nam veel van hen af","Hij heeft niemand onrecht gedaan","Hij dacht vooral aan zijn zonen"],"answer":1,"exp":"Het volk erkent dat Samuël niets van hen heeft afgenomen (12:4).","passage":{"chapter":12,"from":3,"to":4}},
+{"t":"mc","stage":"Begrip","id":"boek-1-samuel_12_regen","kind":"Meerkeuze","q":"Waarvoor dienen de donder en regen?","options":["Om de akkers beter te laten groeien","Om de vijanden weg te jagen","Om te laten zien dat het volk verkeerd deed"],"answer":2,"exp":"Regen in de oogsttijd is heel ongewoon. Het teken onderstreept wat Samuël zegt (12:17).","passage":{"chapter":12,"from":16,"to":18}},
+{"t":"mc","stage":"Begrip","id":"boek-1-samuel_12_waar","kind":"Waar of onwaar","q":"Na deze toespraak wil de HEER niets meer met zijn volk te maken hebben.","options":["Waar","Onwaar"],"answer":1,"exp":"De HEER zal zijn volk niet verlaten, omwille van zijn grote naam (12:22).","passage":{"chapter":12,"from":22,"to":22}},
+{"t":"match","stage":"Begrip","id":"boek-1-samuel_12_koppel","pairs":[["Mozes en Aäron","leidden het volk uit Egypte"],["Nahas","bedreigde Israël"],["Samuël","bidt om een teken"]],"exp":"Mozes en Aäron (vers 8), Nahas (12) en Samuël die de HEER aanroept (18).","passage":{"chapter":12,"from":8,"to":18}},
+{"t":"mc","stage":"Begrip","id":"boek-1-samuel_12_denk","kind":"Denkvraag","q":"Wat is volgens Samuël nu het belangrijkste, met of zonder koning?","options":["De HEER dienen met heel je hart","Een sterk leger opbouwen","De koning in alles gelijk geven"],"answer":0,"exp":"Ook met een koning blijft de HEER degene om te volgen (12:14 en 24).","passage":{"chapter":12,"from":24,"to":24}},
+{"t":"info","stage":"Verdieping","title":"Regen in de oogsttijd","body":"In Israël valt de regen vooral in de herfst, winter en lente. Tijdens de tarweoogst, aan het begin van de zomer, is het bijna altijd droog. Een onweer is dan opvallend en kan de oogst schaden.","facts":[{"icon":"grain","label":"Tarweoogst","value":"De tijd dat het graan rijp is en wordt binnengehaald"},{"icon":"water","label":"Regen","value":"Komt in dit jaargetijde bijna niet voor"}]},
+{"t":"reflect","stage":"Verdieping","q":"Samuël durft te vragen of hij iemand tekort heeft gedaan. Aan wie zou jij die vraag kunnen stellen?"}
+]}

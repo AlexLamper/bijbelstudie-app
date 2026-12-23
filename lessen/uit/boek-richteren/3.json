@@ -1,0 +1,37 @@
+{"title":"Othniël, Ehud en Samgar","chapter":3,"book":"Richteren","steps":[
+{"t":"info","stage":"Context","title":"De eerste redders","body":"In hoofdstuk 2 las je het patroon. Nu zie je het voor het eerst echt gebeuren, met drie mannen die Israël redden.","facts":[
+{"icon":"crown","label":"Vijanden","value":"Eerst een koning uit Mesopotamië, daarna Eglon van Moab"},
+{"icon":"hand","label":"Linkshandig","value":"Zo wordt Ehud beschreven, en dat speelt een rol"},
+{"icon":"warning","label":"Let op","value":"Dit hoofdstuk bevat een gewelddadige dood"}]},
+{"t":"outline","stage":"Context","title":"Een nieuw deel","body":"Hier begint deel 2 van het boek, met de eerste richters.","current":1,"parts":[
+{"icon":"road","title":"Niet af","range":"1-2","desc":"Volken blijven in het land, en er ontstaat een vast patroon."},
+{"icon":"people","title":"Eerste richters","range":"3-5","desc":"Othniël, Ehud, Samgar, Debora en Barak."},
+{"icon":"warning","title":"Gideon tot Jefta","range":"6-12","desc":"Gideon, Abimelech en Jefta."},
+{"icon":"hand","title":"Simson","range":"13-16","desc":"Een sterke man die vaak de verkeerde kant op gaat."},
+{"icon":"house","title":"Diep gezonken","range":"17-21","desc":"Twee donkere verhalen over een volk zonder koning."}]},
+{"t":"mc","stage":"Context","id":"boek-richteren_3_context","kind":"Meerkeuze","q":"Wie is in dit hoofdstuk de koning van Moab?","options":["Ehud","Eglon","Samgar"],"answer":1,"exp":"Eglon is de koning van Moab die Israël onderdrukt. Ehud en Samgar zijn redders.","passage":{"chapter":3,"from":12,"to":14}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Richteren 3","scenes":[
+{"title":"Wonen tussen de volken","ref":"Richteren 3:1-7","icon":"house","place":null,"visual":"none","beats":[
+{"k":"text","text":"God laat enkele volken in het land, om Israël op de proef te stellen. Ook moet de nieuwe generatie leren wat oorlog is."},
+{"k":"text","text":"Israël woont tussen die volken. Ze trouwen met elkaar, en Israël gaat hun goden dienen. Zo vergeten ze de HEER."}]},
+{"title":"Othniël","ref":"Richteren 3:8-11","icon":"people","place":null,"visual":"none","beats":[
+{"k":"text","text":"God geeft hen in de macht van koning Kusan Risataïm. Als ze tot de HEER roepen, stuurt Hij een redder: Othniël, familie van Kaleb."},
+{"k":"text","text":"De Geest van de HEER komt op Othniël. Hij overwint de koning en daarna is er lange tijd rust."},
+{"k":"ask","q":"Wat doet Israël voordat God een redder stuurt?","options":["Het roept tot de HEER","Het verzamelt een groot leger","Het sluit een verbond met de koning"],"answer":0,"reply":"Eerst roepen ze om hulp. Daarna laat God een redder opstaan."}]},
+{"title":"Ehud bij Eglon","ref":"Richteren 3:12-23","icon":"crown","place":"Palmstad","visual":"none","beats":[
+{"k":"text","text":"Na Othniël doet Israël weer wat verkeerd is. Eglon, de koning van Moab, krijgt de macht en neemt de Palmstad in."},
+{"k":"text","text":"Ehud moet namens Israël een geschenk aan Eglon brengen. Hij heeft een zwaard gemaakt en draagt het verborgen onder zijn kleren, aan de rechterkant."},
+{"k":"text","text":"Ehud zegt dat hij een boodschap van God heeft. Alleen met de koning, in een koele bovenkamer, trekt hij met zijn linkerhand het zwaard en doodt hem."},
+{"k":"ask","q":"Hoe komt Ehud zo dicht bij de koning?","options":["Hij verkleedt zich als een dienaar","Hij zegt een geheime boodschap voor hem te hebben","Hij klimt in de nacht door een raam"],"answer":1,"reply":"De koning stuurt zijn mensen weg om de boodschap te horen. Zo blijft Ehud alleen met hem."}]},
+{"title":"Weg uit de zaal","ref":"Richteren 3:24-31","icon":"road","place":"Jordaan","visual":"photo","beats":[
+{"k":"text","text":"Ehud doet de deuren op slot en gaat weg. De dienaren wachten lang, omdat ze denken dat de koning niet gestoord wil worden."},
+{"k":"text","text":"Ehud ontkomt en blaast op de hoorn. De Israëlieten volgen hem en houden de oversteekplaatsen van de Jordaan bezet. Moab wordt verslagen en het land krijgt lang rust."},
+{"k":"text","text":"Daarna is er Samgar. Hij verslaat Filistijnen met een stok om ossen op te drijven, en ook hij redt Israël."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-richteren_3_volgorde","q":"Zet het verhaal van Ehud in de goede volgorde","items":["Ehud brengt een geschenk","Hij is alleen met de koning","De dienaren wachten voor de deur","Israël verslaat Moab"],"exp":"Eerst het geschenk, dan het gesprek alleen, daarna het wachten en ten slotte de strijd.","passage":{"chapter":3,"from":17,"to":30}},
+{"t":"read","stage":"Lezen","wise":"Vergelijk hoe kort Othniël verteld wordt en hoe uitgebreid Ehud. Welke dingen in het begin komen in beide verhalen voor?","passages":[{"chapter":3,"from":7,"to":15},{"chapter":3,"from":27,"to":31}]},
+{"t":"mc","stage":"Begrip","id":"boek-richteren_3_geest","kind":"Wie is het?","q":"Over wie zegt dit hoofdstuk dat de Geest van de HEER op hem komt?","options":["Samgar","Eglon","Othniël"],"answer":2,"exp":"De Geest van de HEER komt op Othniël, en zo leidt hij Israël in de strijd.","passage":{"chapter":3,"from":10,"to":10}},
+{"t":"mc","stage":"Begrip","id":"boek-richteren_3_waar","kind":"Waar of onwaar","q":"Na de redding door Othniël dient Israël de HEER voor altijd.","options":["Waar","Onwaar"],"answer":1,"exp":"Na zijn dood doet Israël opnieuw wat verkeerd is. Dan komt Eglon.","passage":{"chapter":3,"from":11,"to":12}},
+{"t":"mc","stage":"Begrip","id":"boek-richteren_3_denk","kind":"Denkvraag","q":"Wat zegt Ehud zelf over wie de overwinning geeft?","options":["De HEER geeft de vijand in hun macht","Zijn eigen slimme plan is genoeg","Het grote leger maakt het verschil"],"answer":0,"exp":"Ehud roept het volk hem te volgen, omdat de HEER de Moabieten in hun hand heeft gegeven.","passage":{"chapter":3,"from":28,"to":28}},
+{"t":"match","stage":"Begrip","id":"boek-richteren_3_koppel","pairs":[["Othniël","verslaat koning Kusan Risataïm"],["Ehud","doodt de koning van Moab"],["Samgar","vecht met een ossenstok"]],"exp":"Othniël staat in vers 9-10, Ehud in vers 15-23 en Samgar in vers 31.","passage":{"chapter":3,"from":9,"to":31}},
+{"t":"info","stage":"Verdieping","title":"Een hard verhaal","body":"Het verhaal van Ehud is rauw. De tekst vertelt wat er gebeurt, in een tijd van oorlog en onderdrukking. Niet alles wat een richter doet, is bedoeld als voorbeeld voor nu. De nadruk ligt op God die zijn volk bevrijdt."},
+{"t":"reflect","stage":"Verdieping","q":"Israël roept pas tot God als het lang moeilijk is. Wanneer is het voor jou het makkelijkst of het moeilijkst om hulp te vragen?"}]}

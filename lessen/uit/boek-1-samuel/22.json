@@ -1,0 +1,31 @@
+{"title":"De grot en de priesters","chapter":22,"book":"1 Samuël","steps":[
+ {"t":"info","stage":"Context","title":"Twee leiders naast elkaar","body":"In Nob heeft de priester David geholpen, en Doëg heeft het gezien. Nu krijgt David een eigen groep mannen. Saul denkt intussen dat iedereen tegen hem is. Dit hoofdstuk heeft een heel donker einde.","facts":[{"icon":"mountain","label":"Adullam","value":"Een grot waar David zich verbergt"},{"icon":"pen","label":"Gad","value":"Een profeet die David raad geeft"},{"icon":"warning","label":"Doëg","value":"Een dienaar van Saul uit het volk Edom"}]},
+ {"t":"mc","stage":"Context","id":"boek-1-samuel_22_context","kind":"Wie is het?","q":"Wie zag dat de priester David in Nob hielp?","options":["Doëg, een dienaar van Saul","Jonathan, de zoon van Saul","Achis, de koning van Gath"],"answer":0,"exp":"Doëg was die dag in Nob. Dat speelt in dit hoofdstuk een grote rol.","passage":{"chapter":22,"from":9,"to":10}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 1 Samuël 22","scenes":[
+  {"title":"Mensen zonder uitzicht","ref":"1 Samuël 22:1-5","icon":"crowd","place":"Adullam","visual":"none","beats":[
+   {"k":"text","text":"David schuilt in de grot van Adullam. Zijn broers en de rest van zijn familie komen naar hem toe."},
+   {"k":"text","text":"Ook anderen sluiten zich aan: mensen in nood, met schulden of met groot verdriet. David wordt hun leider."},
+   {"k":"text","text":"Zijn vader en moeder brengt hij in veiligheid bij de koning van Moab. De profeet Gad zegt dat David naar het land van Juda moet gaan, en dat doet hij."},
+   {"k":"ask","q":"Wat voor mensen komen er bij David?","options":["De beste soldaten uit het leger van Saul","Mensen die in nood en in moeilijkheden zitten","Rijke leiders uit de steden van Juda"],"answer":1,"reply":"David begint niet met een keurleger, maar met mensen die vastgelopen zijn."}]},
+  {"title":"Saul ziet overal verraad","ref":"1 Samuël 22:6-15","icon":"question","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Saul zit met zijn speer in de hand tussen zijn dienaren. Hij verwijt hun dat niemand hem iets vertelt over David en Jonathan."},
+   {"k":"text","text":"Dan vertelt Doëg wat hij in Nob heeft gezien: de priester gaf David eten en het zwaard van Goliath."},
+   {"k":"text","text":"Saul laat Achimelech en zijn familie komen. Achimelech zegt dat David de trouwste dienaar van de koning is, de schoonzoon van de koning. Van een opstand weet hij niets."}]},
+  {"title":"Het bevel","ref":"1 Samuël 22:16-19","icon":"warning","place":"Nob","visual":"none","beats":[
+   {"k":"text","text":"Saul luistert niet en beveelt zijn dienaren de priesters te doden."},
+   {"k":"text","text":"De dienaren weigeren. Zij willen de priesters van de HEER niet aanraken."},
+   {"k":"text","text":"Dan doet Doëg het. Hij doodt de priesters, en ook de mensen en dieren in de stad Nob."},
+   {"k":"ask","q":"Waarom weigeren de dienaren van Saul het bevel?","options":["Zij zijn bang voor de mannen van David","Zij hebben geen wapens bij zich","Het zijn priesters van de HEER"],"answer":2,"reply":"Zij gehoorzamen de koning hierin niet. Voor priesters van de HEER hebben ze ontzag."}]},
+  {"title":"Een ontkomen zoon","ref":"1 Samuël 22:20-23","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Een zoon van Achimelech, Abjathar, ontkomt en vlucht naar David."},
+   {"k":"text","text":"David erkent zijn eigen aandeel: hij zag Doëg in Nob en wist al dat die het aan Saul zou vertellen."},
+   {"k":"verse","passage":{"chapter":22,"from":23,"to":23}}]}]},
+ {"t":"map","stage":"Verhaallijn","title":"Schuilplaatsen en een verwoeste stad","focus":["Adullam","Moab","Nob"],"notes":{"Adullam":"In de grot hier verzamelen zich de mannen van David (22:1-2).","Moab":"Daar laat David zijn ouders achter (22:3-4).","Nob":"De stad van de priesters wordt op bevel van Saul uitgemoord (22:19)."},"tasks":[{"q":"Waar brengt David zijn ouders in veiligheid?","place":"Moab","exp":"Hij vraagt de koning van Moab of zij daar mogen blijven (22:3-4)."}]},
+ {"t":"read","stage":"Lezen","wise":"Vergelijk hoe Saul over mensen om hem heen praat met hoe David aan het slot tegen Abjathar spreekt.","passages":[{"chapter":22,"from":6,"to":8},{"chapter":22,"from":20,"to":23}]},
+ {"t":"mc","stage":"Begrip","id":"boek-1-samuel_22_verweer","kind":"Meerkeuze","q":"Hoe verdedigt Achimelech zich tegenover Saul?","options":["Hij kent David als trouwe dienaar en weet van geen opstand","Hij zegt dat David hem met het zwaard heeft bedreigd","Hij ontkent dat David ooit in Nob is geweest"],"answer":0,"exp":"Achimelech spreekt eerlijk: David is trouw, en van een complot wist hij niets (22:14-15).","passage":{"chapter":22,"from":14,"to":15}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-samuel_22_david","kind":"Denkvraag","q":"Wat zie je aan de reactie van David op het nieuws?","options":["Hij geeft Abjathar de schuld van wat er gebeurd is","Hij neemt zijn deel van de schuld en biedt bescherming","Hij wil met de ramp niets te maken hebben"],"answer":1,"exp":"David zegt dat hij er zelf aanleiding toe gaf en laat Abjathar bij zich blijven (22:22-23).","passage":{"chapter":22,"from":22,"to":23}},
+ {"t":"match","stage":"Begrip","id":"boek-1-samuel_22_koppel","pairs":[["Gad","zegt David naar Juda te gaan"],["Doëg","vertelt Saul wat er in Nob gebeurde"],["Abjathar","ontkomt en vlucht naar David"]],"exp":"Gad geeft raad (5), Doëg verklikt de priester (9-10) en Abjathar ontsnapt (20).","passage":{"chapter":22,"from":5,"to":20}},
+ {"t":"mc","stage":"Begrip","id":"boek-1-samuel_22_doeg","kind":"Waar of onwaar","q":"De dienaren van Saul doen wat de koning zegt en doden de priesters.","options":["Waar","Onwaar"],"answer":1,"exp":"Zijn dienaren weigeren. Het is Doëg die het bevel uitvoert (22:17-18).","passage":{"chapter":22,"from":17,"to":18}},
+ {"t":"info","stage":"Verdieping","title":"Een lied uit de grot","body":"Boven Psalm 142 staat dat het een gebed van David is toen hij in een grot was. De dichter zegt daar dat niemand naar hem omkijkt en dat de HEER zijn schuilplaats is.","passages":[{"book":"Psalmen","chapter":142,"from":5,"to":6}]},
+ {"t":"reflect","stage":"Verdieping","q":"David zegt eerlijk dat hij zelf een aandeel had. Wat maakt het moeilijk om zoiets toe te geven?"}
+]}

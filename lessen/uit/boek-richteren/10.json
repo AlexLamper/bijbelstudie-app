@@ -1,0 +1,32 @@
+{"title":"Roepen om hulp, weer","chapter":10,"book":"Richteren","steps":[
+ {"t":"info","stage":"Context","title":"Het patroon keert terug","body":"Na Abimelech komen twee richters over wie weinig wordt verteld. Daarna begint het bekende rondje opnieuw: andere goden, onderdrukking, roepen om hulp.","facts":[
+  {"icon":"people","label":"Richter","value":"Een leider die God gebruikt om Israël te redden of te besturen"},
+  {"icon":"warning","label":"Ammonieten","value":"Een volk aan de andere kant van de Jordaan"},
+  {"icon":"question","label":"Nieuw dit keer","value":"God geeft een scherp antwoord als het volk roept"}]},
+ {"t":"mc","stage":"Context","id":"boek-richteren_10_context","kind":"Meerkeuze","q":"Wat is een richter in dit boek?","options":["Een priester die offers brengt","Een leider die Israël redt of bestuurt","Een koning die zijn zoon opvolgt"],"answer":1,"exp":"Een richter is geen koning. God gebruikt hem om het volk te redden of te leiden.","passage":{"chapter":10,"from":1,"to":3}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Richteren 10","scenes":[
+  {"title":"Twee rustige richters","ref":"Richteren 10:1-5","icon":"calendar","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Na Abimelech staat Tola op om Israël te redden. Hij woont in de bergen van Efraïm en leidt het volk vele jaren."},
+   {"k":"text","text":"Dan komt Jaïr uit Gilead. Hij heeft dertig zonen, die op ezels rijden en dertig steden hebben. Dat wijst op een voornaam gezin."}]},
+  {"title":"Een rij vreemde goden","ref":"Richteren 10:6-9","icon":"warning","place":"Gilead","visual":"map","beats":[
+   {"k":"text","text":"Weer doen de Israëlieten wat slecht is. Ze dienen goden van allerlei buurvolken en laten de HEER los."},
+   {"k":"text","text":"De HEER wordt boos en geeft hen in de macht van de Filistijnen en de Ammonieten. Jarenlang worden ze onderdrukt, en Israël komt zwaar in het nauw."},
+   {"k":"ask","q":"Waarom komt Israël in de macht van vijanden?","options":["Het leger was te klein geworden","Jaïr had de buurvolken aangevallen","Ze hadden de HEER verlaten voor andere goden"],"answer":2,"reply":"Het hoofdstuk legt zelf het verband: ze dienden andere goden en niet meer de HEER."}]},
+  {"title":"Een scherp antwoord","ref":"Richteren 10:10-14","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het volk roept tot de HEER en geeft toe: wij hebben gezondigd, wij hebben U verlaten en de Baäls gediend."},
+   {"k":"text","text":"De HEER noemt de vele keren dat Hij hen al redde. Toch lieten ze Hem telkens vallen. Daarom zegt Hij dat Hij niet meer zal redden."},
+   {"k":"verse","passage":{"chapter":10,"from":14,"to":14}},
+   {"k":"ask","q":"Waar verwijst de HEER hen naartoe?","options":["Naar de goden die ze zelf kozen","Naar de richter Jaïr en zijn zonen","Naar het leger van de Filistijnen"],"answer":0,"reply":"Laat die goden maar helpen. Zo merkt het volk dat ze niets kunnen."}]},
+  {"title":"Niet alleen woorden","ref":"Richteren 10:15-18","icon":"heart","place":"Mizpa","visual":"none","beats":[
+   {"k":"text","text":"Het volk houdt aan: doe met ons wat U goed vindt, maar red ons toch. En ze doen de vreemde goden weg en dienen de HEER."},
+   {"k":"text","text":"Dan kan de HEER de ellende van Israël niet langer aanzien. Hij is met hun lijden bewogen."},
+   {"k":"text","text":"Intussen staan de legers klaar: de Ammonieten in Gilead, Israël in Mizpa. De leiders vragen zich af wie de strijd durft te beginnen."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-richteren_10_volgorde","q":"Zet het verloop in de goede volgorde.","items":["Israël dient andere goden","Vijanden onderdrukken het volk","Het volk roept en belijdt schuld","De vreemde goden gaan weg"],"exp":"Ontrouw, nood, roepen en dan omkeren. Dat is de lijn van het hoofdstuk.","passage":{"chapter":10,"from":6,"to":16}},
+ {"t":"read","stage":"Lezen","wise":"Let op het verschil tussen wat het volk eerst zegt in vers 10 en wat het daarna ook doet in vers 16.","passages":[{"chapter":10,"from":10,"to":16}]},
+ {"t":"mc","stage":"Begrip","id":"boek-richteren_10_doen","kind":"Meerkeuze","q":"Wat doet het volk, naast zeggen dat het gezondigd heeft?","options":["Het bouwt een grote muur om Mizpa","Het doet de vreemde goden weg","Het kiest de zonen van Jaïr tot koning"],"answer":1,"exp":"De woorden krijgen een daad: de andere goden verdwijnen en ze dienen de HEER.","passage":{"chapter":10,"from":15,"to":16}},
+ {"t":"mc","stage":"Begrip","id":"boek-richteren_10_denk","kind":"Denkvraag","q":"Wat zien we over de HEER in vers 16?","options":["Hij vergeet wat er is gebeurd omdat Hij het niet zag","Hij helpt alleen volken die sterk genoeg zijn","De ellende van zijn volk laat Hem niet koud"],"answer":2,"exp":"Na zijn scherpe woorden blijkt dat Hij hun nood niet langer kan aanzien.","passage":{"chapter":10,"from":16,"to":16}},
+ {"t":"mc","stage":"Begrip","id":"boek-richteren_10_antwoord","kind":"Meerkeuze","q":"Wat brengt de HEER in herinnering als het volk om hulp roept?","options":["Dat Jaïr veel zonen had","Dat Mizpa een veilige plaats is","Dat Hij hen al vaker heeft gered"],"answer":2,"exp":"Hij redde hen al van meerdere volken, en toch verlieten ze Hem weer.","passage":{"chapter":10,"from":11,"to":13}},
+ {"t":"match","stage":"Begrip","id":"boek-richteren_10_koppel","pairs":[["Tola","Richter in de bergen van Efraïm"],["Jaïr","Heeft dertig zonen met dertig steden"],["Mizpa","Hier legert Israël zich"]],"exp":"Zo begint en eindigt het hoofdstuk: met richters en met een wachtend leger.","passage":{"chapter":10,"from":1,"to":17}},
+ {"t":"info","stage":"Verdieping","title":"Een open einde","body":"Het hoofdstuk stopt met een vraag: wie gaat voorop in de strijd? Het volk heeft een leider nodig. In het volgende hoofdstuk komt men uit bij Jefta, een man die eerder is weggejaagd."},
+ {"t":"reflect","stage":"Verdieping","q":"Het volk zegt sorry en verandert daarna ook iets. Wat maakt voor jou dat spijt echt is?"}
+]}

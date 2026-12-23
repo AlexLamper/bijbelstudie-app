@@ -1,0 +1,33 @@
+{"title":"De ark komt terug","chapter":6,"book":"1 Samuël","steps":[
+{"t":"info","stage":"Context","title":"Hoe kom je van de ark af?","body":"De ark is al zeven maanden bij de Filistijnen en brengt hun alleen ellende. Ze willen haar terugsturen, maar weten niet goed hoe dat moet.","facts":[
+{"icon":"people","label":"Waarzeggers","value":"Mensen die zeggen verborgen dingen te kunnen weten"},
+{"icon":"hand","label":"Schuldoffer","value":"Een gave om goed te maken wat je verkeerd deed"}]},
+{"t":"mc","stage":"Context","id":"boek-1-samuel_6_context","kind":"Meerkeuze","q":"Waarom geef je een schuldoffer?","options":["Om goed te maken wat je verkeerd hebt gedaan","Om een overwinning te vieren","Om een nieuwe priester aan te stellen"],"answer":0,"exp":"Met een schuldoffer erken je dat je iets goed te maken hebt.","passage":{"chapter":6,"from":3,"to":3}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door 1 Samuël 6","scenes":[
+{"title":"Niet met lege handen","ref":"1 Samuël 6:1-6","icon":"question","place":"Ekron","visual":"none","beats":[
+{"k":"text","text":"De Filistijnen vragen hun priesters en waarzeggers om raad. Die zeggen: stuur de ark niet leeg terug, maar geef een schuldoffer mee."},
+{"k":"text","text":"Het worden gouden beelden van gezwellen en van muizen. Zo geven ze de God van Israël de eer."},
+{"k":"text","text":"Ze waarschuwen ook: maak je hart niet hard zoals de farao en de Egyptenaren deden."},
+{"k":"ask","q":"Waaraan denken de priesters als ze waarschuwen?","options":["Aan de val van het beeld van Dagon","Aan de farao, die eerst niet wilde toegeven","Aan de dood van Eli in Silo"],"answer":1,"reply":"Zelfs de vijanden kennen dat verhaal. Koppig blijven maakte het voor Egypte alleen erger."}]},
+{"title":"De proef met de koeien","ref":"1 Samuël 6:7-12","icon":"road","place":"Ekron","visual":"map","mapPlaces":["Beth-shemesh"],"beats":[
+{"k":"text","text":"Ze maken een nieuwe wagen met twee koeien die nog nooit een juk droegen en die kalveren hebben. De kalveren gaan naar de stal."},
+{"k":"text","text":"Een koe loopt van nature naar haar kalf. Gaan deze koeien toch richting Bet-Semes in Israël, dan weten ze dat de HEER hen getroffen heeft. Anders was het toeval."},
+{"k":"text","text":"De koeien gaan loeiend rechtdoor naar Bet-Semes. Ze wijken niet naar rechts of links."},
+{"k":"ask","q":"Wat maken de Filistijnen op uit de weg die de koeien nemen?","options":["Dat alles toch toeval was","Dat de koeien de weg al vaak gelopen hadden","Dat het echt de God van Israël was die hen trof"],"answer":2,"reply":"De koeien lopen weg van hun eigen kalveren. Dat was juist niet te verwachten."}]},
+{"title":"Blijdschap in Bet-Semes","ref":"1 Samuël 6:13-18","icon":"grain","place":"Beth-shemesh","visual":"none","beats":[
+{"k":"text","text":"De mensen van Bet-Semes zijn bezig met de tarweoogst. Als ze de ark zien, zijn ze blij."},
+{"k":"text","text":"De wagen stopt op een akker bij een grote steen. De koeien worden aan de HEER geofferd, met het hout van de wagen."},
+{"k":"text","text":"De Levieten, die bij de dienst aan God horen, tillen de ark van de wagen. De leiders van de Filistijnen zien het en gaan terug."}]},
+{"title":"Wie kan voor God staan?","ref":"1 Samuël 6:19-21","icon":"warning","place":"Beth-shemesh","visual":"map","mapPlaces":["Kiriath-jearim"],"beats":[
+{"k":"text","text":"Mannen uit Bet-Semes kijken in de ark. Dat was niet toegestaan. De HEER straft hen en veel mensen sterven. Het volk rouwt."},
+{"k":"verse","passage":{"chapter":6,"from":20,"to":20}},
+{"k":"text","text":"Ze sturen boden naar Kirjat-Jearim met de vraag of de mensen daar de ark willen komen halen."}]}]},
+{"t":"map","stage":"Verhaallijn","title":"De weg terug","focus":["Ekron","Beth-shemesh","Kiriath-jearim"],"notes":{"Ekron":"De laatste stad van de Filistijnen waar de ark was; de leiders keren er terug (6:16).","Beth-shemesh":"Hier komt de ark weer in Israël aan (6:12-13).","Kiriath-jearim":"De inwoners krijgen de vraag om de ark op te halen (6:21)."},"tasks":[{"q":"Waar waren de mensen tarwe aan het oogsten?","place":"Beth-shemesh","exp":"In Bet-Semes zagen de maaiers de ark aankomen (6:13)."}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-1-samuel_6_volgorde","q":"Zet de terugkeer van de ark in de goede volgorde","items":["De priesters geven raad","De koeien trekken de wagen weg","Bet-Semes offert aan de HEER","Boden gaan naar Kirjat-Jearim"],"exp":"Eerst de raad (3-9), dan de tocht (12), de offers (14-15) en de boodschap (21).","passage":{"chapter":6,"from":3,"to":21}},
+{"t":"read","stage":"Lezen","wise":"Lees hoe de proef is bedacht. Waarom maken de Filistijnen het de koeien zo moeilijk?","passages":[{"chapter":6,"from":7,"to":16}]},
+{"t":"mc","stage":"Begrip","id":"boek-1-samuel_6_nieuw","kind":"Meerkeuze","q":"Wat gebeurt er met de kalveren van de twee koeien?","options":["Ze lopen achter de wagen aan","Ze worden bij huis gehouden","Ze gaan als offer mee naar Israël"],"answer":1,"exp":"De kalveren blijven thuis (6:10). Daardoor zou je verwachten dat de koeien omkeren.","passage":{"chapter":6,"from":10,"to":12}},
+{"t":"mc","stage":"Begrip","id":"boek-1-samuel_6_denk","kind":"Denkvraag","q":"Wat laat het slot bij Bet-Semes zien?","options":["Ook voor Israël is God heilig; je gaat niet achteloos met Hem om","Alleen vijanden van Israël hoeven eerbied voor God te hebben","Een feest na de oogst vindt God niet goed"],"answer":0,"exp":"De ark terugkrijgen is reden tot blijdschap, maar God blijft heilig (6:19-20).","passage":{"chapter":6,"from":19,"to":20}},
+{"t":"mc","stage":"Begrip","id":"boek-1-samuel_6_waar","kind":"Waar of onwaar","q":"De Filistijnen sturen de ark terug zonder iets mee te geven.","options":["Waar","Onwaar"],"answer":1,"exp":"Ze geven gouden voorwerpen mee als schuldoffer (6:8).","passage":{"chapter":6,"from":8,"to":11}},
+{"t":"match","stage":"Begrip","id":"boek-1-samuel_6_koppel","pairs":[["De waarzeggers","adviseren een schuldoffer"],["De mensen van Bet-Semes","zien de ark tijdens de oogst"],["De Levieten","tillen de ark van de wagen"]],"exp":"Zie vers 2 en 3, vers 13 en vers 15.","passage":{"chapter":6,"from":2,"to":15}},
+{"t":"info","stage":"Verdieping","title":"Waarom was kijken zo ernstig?","body":"De wet van Mozes zegt dat zelfs de Levieten die de heilige dingen droegen, ze niet mochten aanraken of zomaar bekijken. De ark hoorde bij Gods aanwezigheid. Daar ging je met grote eerbied mee om.","passages":[{"book":"Numeri","chapter":4,"from":20,"to":20}]},
+{"t":"reflect","stage":"Verdieping","q":"In Bet-Semes liggen blijdschap en ontzag dicht bij elkaar. Hoe zie jij die twee samengaan als het om God gaat?"}]}

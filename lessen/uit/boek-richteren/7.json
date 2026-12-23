@@ -1,0 +1,32 @@
+{"title":"Een klein leger wint","chapter":7,"book":"Richteren","steps":[
+{"t":"info","stage":"Context","title":"Vlak voor de strijd","body":"Gideon is geroepen en heeft een leger verzameld. Tegenover hem in het dal ligt een vijand met ontelbaar veel kamelen.","facts":[
+{"icon":"people","label":"Jerubbaäl","value":"De andere naam van Gideon"},
+{"icon":"road","label":"Bazuin","value":"Een hoorn om signalen mee te geven"},
+{"icon":"star","label":"Fakkel","value":"Een brandende stok als licht in het donker"}]},
+{"t":"mc","stage":"Context","id":"boek-richteren_7_context","kind":"Meerkeuze","q":"Wie is Jerubbaäl?","options":["De koning van Midian","De vader van Gideon","Gideon zelf"],"answer":2,"exp":"Jerubbaäl is de naam die Gideon kreeg nadat hij het altaar van Baäl had afgebroken.","passage":{"chapter":7,"from":1,"to":1}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Richteren 7","scenes":[
+{"title":"Te veel mensen","ref":"Richteren 7:1-3","icon":"crowd","place":"Harod","visual":"none","beats":[
+{"k":"text","text":"Gideon en zijn mannen kamperen bij de bron Harod. Dan zegt de HEER iets vreemds: het leger is te groot."},
+{"k":"text","text":"Anders zou Israël kunnen denken dat het zichzelf heeft gered. Wie bang is, mag naar huis. De meeste mannen vertrekken."},
+{"k":"ask","q":"Waarom wil God een kleiner leger?","options":["Zodat Israël niet opschept over eigen kracht","Omdat er te weinig eten is voor iedereen","Omdat de vijand zelf ook maar klein is"],"answer":0,"reply":"Het moet duidelijk zijn dat de redding van God komt."}]},
+{"title":"Bij het water","ref":"Richteren 7:4-8","icon":"water","place":"Harod","visual":"photo","beats":[
+{"k":"text","text":"Nog steeds zijn het er te veel. God laat de mannen naar het water gaan. De manier waarop ze drinken, verdeelt hen in twee groepen."},
+{"k":"text","text":"Maar een kleine groep van driehonderd mag blijven. De anderen gaan weg. Met deze weinigen zal God Israël redden."}]},
+{"title":"Een droom in de nacht","ref":"Richteren 7:9-15","icon":"search","place":"Moreh","visual":"none","beats":[
+{"k":"text","text":"God weet dat Gideon bang kan zijn. Hij mag met zijn knecht Pura naar de rand van het vijandelijke kamp gaan om te luisteren."},
+{"k":"text","text":"Een man vertelt een droom: een rond gerstebrood rolt het kamp in en gooit een tent omver. Zijn vriend zegt: dat is Gideon, God geeft ons in zijn macht."},
+{"k":"text","text":"Als Gideon dit hoort, knielt hij om God te aanbidden. Daarna wekt hij zijn mannen."},
+{"k":"ask","q":"Wat doet de droom met Gideon?","options":["Hij besluit om te vluchten","Hij krijgt moed en aanbidt God","Hij wacht op meer soldaten"],"answer":1,"reply":"Uit de mond van een vijand hoort hij dat God de overwinning geeft."}]},
+{"title":"Licht en lawaai","ref":"Richteren 7:16-22","icon":"star","place":null,"visual":"none","beats":[
+{"k":"text","text":"Gideon maakt drie groepen. Ieder krijgt een bazuin en een lege kruik met een fakkel erin. 's Nachts gaan ze om het kamp heen staan."},
+{"k":"text","text":"Ze blazen, breken de kruiken en roepen. In de paniek keert de HEER de zwaarden van de vijanden tegen elkaar, en het leger slaat op de vlucht."}]},
+{"title":"De achtervolging","ref":"Richteren 7:23-25","icon":"road","place":"Jordaan","visual":"none","beats":[
+{"k":"text","text":"Nu worden meer stammen opgeroepen om te helpen. Gideon vraagt ook de stam Efraïm mee te doen."},{"k":"text","text":"Efraïm bezet de oversteekplaatsen. Twee leiders van Midian, Oreb en Zeëb, worden gevangen en gedood."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-richteren_7_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Bange mannen gaan naar huis","De mannen drinken bij het water","Gideon hoort een droom","De bazuinen klinken rond het kamp"],"exp":"Eerst wordt het leger twee keer kleiner, dan hoort Gideon de droom en daarna begint de aanval.","passage":{"chapter":7,"from":3,"to":20}},
+{"t":"read","stage":"Lezen","wise":"Zoek in dit stuk de zinnen waarin de HEER zegt of iemand hoort wie de overwinning geeft.","passages":[{"chapter":7,"from":1,"to":7},{"chapter":7,"from":13,"to":22}]},
+{"t":"mc","stage":"Begrip","id":"boek-richteren_7_droom","kind":"Wie is het?","q":"Wie vertelt in het kamp de droom over het gerstebrood?","options":["Een man uit het leger van de vijand","Gideon tegen zijn knecht Pura","Een profeet uit Israël"],"answer":0,"exp":"Gideon luistert stil mee terwijl een vijandelijke soldaat zijn droom vertelt.","passage":{"chapter":7,"from":13,"to":13}},
+{"t":"mc","stage":"Begrip","id":"boek-richteren_7_waar","kind":"Waar of onwaar","q":"Gideon valt het kamp aan met zijn hele eerste leger.","options":["Waar","Onwaar"],"answer":1,"exp":"Alleen de driehonderd blijven over voor de aanval.","passage":{"chapter":7,"from":7,"to":8}},
+{"t":"mc","stage":"Begrip","id":"boek-richteren_7_denk","kind":"Denkvraag","q":"Wat is de kern van dit hoofdstuk?","options":["Wie de beste wapens heeft, wint altijd","God redt, ook met weinig mensen","Een slim leger heeft God niet nodig"],"answer":1,"exp":"God maakt het leger bewust klein, zodat duidelijk is dat Hij redt.","passage":{"chapter":7,"from":2,"to":7}},
+{"t":"match","stage":"Begrip","id":"boek-richteren_7_koppel","pairs":[["Pura","gaat mee naar het vijandelijke kamp"],["De kruiken","verbergen eerst de fakkels"],["Efraïm","bezet de oversteekplaatsen"]],"exp":"Pura staat in vers 10-11, de kruiken in vers 16 en Efraïm in vers 24.","passage":{"chapter":7,"from":10,"to":24}},
+{"t":"info","stage":"Verdieping","title":"Niet door eigen kracht","body":"Dat God redt, met veel of met weinig, komt vaker terug. Jonatan, de zoon van koning Saul, zegt dat later ook als hij met alleen zijn wapendrager op de vijand afgaat.","passages":[{"book":"1 Samuël","chapter":14,"from":6,"to":6}]},
+{"t":"reflect","stage":"Verdieping","q":"God houdt rekening met de angst van Gideon en geeft hem moed. Wat heeft jou eens moed gegeven toen je ergens tegenop zag?"}]}

@@ -1,0 +1,41 @@
+{"title":"Het gebed van Hanna","chapter":1,"book":"1 Samuël","steps":[
+{"t":"info","stage":"Context","title":"Een nieuw boek begint","body":"1 Samuël vertelt hoe Israël verandert van een volk met richters in een volk met een koning. Het begint klein, bij het verdriet van één vrouw.","facts":[
+{"icon":"pen","label":"Schrijver","value":"Onbekend; het boek noemt geen schrijver"},
+{"icon":"calendar","label":"Geschreven","value":"Eindvorm waarschijnlijk in de 7e of 6e eeuw voor Christus"},
+{"icon":"people","label":"Eerste lezers","value":"Israëlieten die terugkeken op het begin van hun koningen"},
+{"icon":"book","label":"Stijl","value":"Verhalen over mensen, met gebeden en toespraken"}]},
+{"t":"outline","stage":"Context","title":"Het boek in vier delen","body":"Je begint bij deel 1. Daarin draait het om Samuël, het kind dat in dit hoofdstuk geboren wordt.","current":0,"parts":[
+{"icon":"pray","title":"Samuël","range":"1-7","desc":"Het gebed van Hanna en het werk van haar zoon Samuël."},
+{"icon":"crown","title":"Saul","range":"8-15","desc":"Israël krijgt een koning, maar het gaat mis."},
+{"icon":"star","title":"David gezalfd","range":"16-20","desc":"David wordt gezalfd en verslaat Goliath."},
+{"icon":"road","title":"David op de vlucht","range":"21-31","desc":"Saul jaagt op David. Het boek eindigt met Sauls dood."}]},
+{"t":"mc","stage":"Context","id":"boek-1-samuel_1_context","kind":"Meerkeuze","q":"Welke grote verandering beschrijft 1 Samuël?","options":["Israël trekt weg uit Egypte","Israël gaat van richters naar een koning","Israël bouwt de tempel in Jeruzalem"],"answer":1,"exp":"Het boek staat tussen de tijd van de richters en de tijd van de koningen.","passage":{"chapter":1,"from":1,"to":3}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door 1 Samuël 1","scenes":[
+{"title":"Een gezin met verdriet","ref":"1 Samuël 1:1-8","icon":"house","place":"Silo","visual":"map","mapPlaces":["Rama"],"beats":[
+{"k":"text","text":"Elkana heeft twee vrouwen, Hanna en Peninna. Peninna heeft kinderen, Hanna niet. Er staat dat de HEER haar moederschoot gesloten heeft."},
+{"k":"text","text":"Ieder jaar gaat Elkana naar Silo om de HEER te aanbidden en te offeren. Daar doen de twee zonen van de priester Eli dienst: Hofni en Pinehas."},
+{"k":"text","text":"Juist dan treitert Peninna Hanna omdat zij geen kinderen heeft. Hanna huilt en wil niet eten. Elkana houdt van haar en probeert haar te troosten."},
+{"k":"ask","q":"Waarom is Hanna zo verdrietig?","options":["Elkana wil haar niet meenemen naar Silo","Elkana houdt niet meer van haar","Zij heeft geen kinderen en wordt getreiterd"],"answer":2,"reply":"Ja. Het gemis is al zwaar, en Peninna maakt het jaar na jaar nog zwaarder."}]},
+{"title":"Bidden zonder geluid","ref":"1 Samuël 1:9-18","icon":"pray","place":"Silo","visual":"none","beats":[
+{"k":"text","text":"Na de maaltijd staat Hanna op. Heel bedroefd bidt zij tot de HEER. Zij doet een gelofte, een plechtige belofte aan God."},
+{"k":"verse","passage":{"chapter":1,"from":11,"to":11}},
+{"k":"text","text":"Zij bidt in haar hart. Haar lippen bewegen, maar je hoort niets. De priester Eli denkt daarom dat ze dronken is en spreekt haar streng aan."},
+{"k":"ask","q":"Waarom denkt Eli dat Hanna dronken is?","options":["Haar lippen bewegen, maar er komt geen geluid","Zij zingt hard in het huis van de HEER","Zij heeft een kruik wijn bij zich"],"answer":0,"reply":"Eli ziet alleen de buitenkant. Hanna legt uit dat ze haar hart bij de HEER uitstort."},
+{"k":"text","text":"Dan wenst Eli haar vrede en zegt dat de God van Israël haar zal geven wat ze vraagt. Hanna gaat weg, eet weer en ziet er niet meer zo somber uit."}]},
+{"title":"Samuël wordt geboren","ref":"1 Samuël 1:19-23","icon":"family","place":"Rama","visual":"none","beats":[
+{"k":"text","text":"Het gezin gaat terug naar huis in Rama. De HEER denkt aan Hanna. Ze wordt zwanger en krijgt een zoon."},
+{"k":"text","text":"Ze noemt hem Samuël, omdat zij hem van de HEER gebeden heeft."},
+{"k":"text","text":"Als Elkana weer naar Silo gaat, blijft Hanna thuis. Ze wacht tot het kind niet meer aan de borst drinkt. Dan zal ze hem brengen."}]},
+{"title":"Terug naar Silo","ref":"1 Samuël 1:24-28","icon":"road","place":"Silo","visual":"none","beats":[
+{"k":"text","text":"Als Samuël groot genoeg is, brengt Hanna hem naar het huis van de HEER. Hij is nog heel jong. Ze neemt ook offergaven mee."},
+{"k":"text","text":"Ze gaat naar Eli en vertelt dat zij de vrouw is die hier stond te bidden."},
+{"k":"verse","passage":{"chapter":1,"from":27,"to":28}}]}]},
+{"t":"map","stage":"Verhaallijn","title":"Van huis naar Silo","focus":["Rama","Silo"],"notes":{"Rama":"Hier staat het huis van Elkana en Hanna (1:19).","Silo":"Hier is het huis van de HEER, waar Hanna bidt en later Samuël brengt (1:3, 24)."},"tasks":[{"q":"Waar brengt Hanna haar zoon naartoe?","place":"Silo","exp":"Hanna brengt Samuël naar het huis van de HEER in Silo (1:24)."}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-1-samuel_1_volgorde","q":"Zet het verhaal van Hanna in de goede volgorde","items":["Peninna treitert Hanna","Hanna doet een gelofte","Samuël wordt geboren","Hanna brengt Samuël naar Eli"],"exp":"Eerst het verdriet (6), dan het gebed (11), de geboorte (20) en als laatste de tocht naar Silo (24-28).","passage":{"chapter":1,"from":6,"to":28}},
+{"t":"read","stage":"Lezen","wise":"Vergelijk Hanna aan het begin en aan het eind van dit stuk. Wat is er anders, terwijl ze nog geen kind heeft?","passages":[{"chapter":1,"from":9,"to":20}]},
+{"t":"mc","stage":"Begrip","id":"boek-1-samuel_1_belofte","kind":"Meerkeuze","q":"Wat belooft Hanna als de HEER haar een zoon geeft?","options":["Dat ze hem aan de HEER zal geven, zijn hele leven","Dat ze ieder jaar een groter offer zal brengen","Dat ze hem zelf tot priester zal opleiden in Rama"],"answer":0,"exp":"Hanna belooft haar zoon aan de HEER te geven (1:11). Later doet ze dat ook (1:28).","passage":{"chapter":1,"from":11,"to":11}},
+{"t":"mc","stage":"Begrip","id":"boek-1-samuel_1_naam","kind":"Denkvraag","q":"Wat laat de naam die Hanna haar zoon geeft zien?","options":["Dat hij op zijn vader lijkt","Dat zij Peninna heeft verslagen","Dat zij weet dat hij een antwoord op haar gebed is"],"answer":2,"exp":"Bij de naam Samuël zegt ze dat ze hem van de HEER gebeden heeft (1:20).","passage":{"chapter":1,"from":20,"to":20}},
+{"t":"mc","stage":"Begrip","id":"boek-1-samuel_1_waar","kind":"Waar of onwaar","q":"Na het gesprek met Eli wil Hanna nog steeds niet eten.","options":["Waar","Onwaar"],"answer":1,"exp":"Hanna gaat weg, eet weer en kijkt niet meer zo somber (1:18).","passage":{"chapter":1,"from":17,"to":18}},
+{"t":"match","stage":"Begrip","id":"boek-1-samuel_1_koppel","pairs":[["Elkana","de man die van Hanna houdt"],["Peninna","treitert Hanna"],["Eli","de priester die Hanna eerst verkeerd begrijpt"]],"exp":"Elkana troost (5, 8), Peninna treitert (6) en Eli denkt dat Hanna dronken is (13).","passage":{"chapter":1,"from":5,"to":14}},
+{"t":"info","stage":"Verdieping","title":"Wat is Hanna's gelofte?","body":"Hanna zegt dat er geen scheermes op het hoofd van haar zoon zal komen. In Israël was lang haar een teken dat iemand op een bijzondere manier aan God was toegewijd. Numeri 6 beschrijft zo'n gelofte.","passages":[{"book":"Numeri","chapter":6,"from":5,"to":5}]},
+{"t":"reflect","stage":"Verdieping","q":"Hanna zegt eerlijk tegen God hoe verdrietig ze is. Wat vind jij makkelijk of juist moeilijk om zo open uit te spreken?"}]}

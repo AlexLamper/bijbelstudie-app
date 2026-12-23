@@ -1,0 +1,32 @@
+{"title":"De ark gaat verloren","chapter":4,"book":"1 Samuël","steps":[
+{"t":"info","stage":"Context","title":"Oorlog met de Filistijnen","body":"De Filistijnen wonen aan de kust en zijn in deze tijd een machtige vijand van Israël. In dit hoofdstuk komt het tot een gevecht, met grote gevolgen voor Eli en zijn familie.","facts":[
+{"icon":"crown","label":"De ark","value":"Heilige kist; teken dat God bij zijn volk woont"},
+{"icon":"warning","label":"Eerder gezegd","value":"Hofni en Pinehas zouden op één dag sterven"}]},
+{"t":"mc","stage":"Context","id":"boek-1-samuel_4_context","kind":"Meerkeuze","q":"Wie zijn in dit hoofdstuk de vijanden van Israël?","options":["De Egyptenaren","De Filistijnen","De Babyloniërs"],"answer":1,"exp":"Israël vecht tegen de Filistijnen (4:1).","passage":{"chapter":4,"from":1,"to":1}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door 1 Samuël 4","scenes":[
+{"title":"De ark mee","ref":"1 Samuël 4:1-5","icon":"road","place":"Ebenezer","visual":"map","mapPlaces":["Aphek","Silo"],"beats":[
+{"k":"text","text":"Israël kampeert bij Eben-Haëzer, de Filistijnen bij Afek. Israël verliest de eerste slag."},
+{"k":"text","text":"De oudsten vragen waarom de HEER dit heeft laten gebeuren. Ze laten de ark uit Silo halen en hopen dat die hen zal redden. Hofni en Pinehas komen mee."},
+{"k":"text","text":"Als de ark aankomt, juicht het hele leger zo hard dat de grond dreunt."},
+{"k":"ask","q":"Waarom halen de oudsten de ark naar het leger?","options":["Ze denken dat de ark hen van de vijand zal redden","Ze willen de ark ergens veiliger bewaren","Samuël heeft hun gezegd dat te doen"],"answer":0,"reply":"Er staat niet dat ze eerst de HEER raadplegen. Ze rekenen op de kist zelf."}]},
+{"title":"De tweede slag","ref":"1 Samuël 4:6-11","icon":"warning","place":"Ebenezer","visual":"none","beats":[
+{"k":"text","text":"De Filistijnen schrikken. Ze hebben gehoord wat de God van Israël in Egypte deed. Toch spreken ze elkaar moed in: vecht als mannen."},
+{"k":"text","text":"Israël wordt zwaar verslagen en de soldaten vluchten. De ark van God wordt meegenomen. Hofni en Pinehas sterven."},
+{"k":"ask","q":"Wat gebeurt er, terwijl de ark in het leger is?","options":["De Filistijnen vluchten voor de ark","De twee legers sluiten vrede","Israël verliest en de ark wordt buitgemaakt"],"answer":2,"reply":"De ark is geen voorwerp waarmee je God kunt dwingen."}]},
+{"title":"Slecht nieuws in Silo","ref":"1 Samuël 4:12-18","icon":"people","place":"Silo","visual":"none","beats":[
+{"k":"text","text":"Een man uit de stam Benjamin rent naar Silo, met gescheurde kleren en aarde op zijn hoofd. Dat zijn tekens van rouw. De hele stad schreeuwt het uit."},
+{"k":"text","text":"Eli zit langs de weg, vol zorg om de ark. Hij hoort dat het leger gevlucht is, dat zijn zonen dood zijn en dat de ark is weggenomen."},
+{"k":"text","text":"Bij het nieuws over de ark valt Eli achterover van zijn stoel. Hij breekt zijn nek en sterft. Hij was oud en zwaar."}]},
+{"title":"De eer is weg","ref":"1 Samuël 4:19-22","icon":"heart","place":"Silo","visual":"none","beats":[
+{"k":"text","text":"De vrouw van Pinehas is zwanger. Als zij het nieuws hoort, begint de bevalling. Ze krijgt een zoon, maar zelf sterft ze."},
+{"k":"text","text":"Ze noemt het kind Ikabod. Die naam heeft te maken met eer die verdwenen is."},
+{"k":"verse","passage":{"chapter":4,"from":22,"to":22}}]}]},
+{"t":"map","stage":"Verhaallijn","title":"Van Silo naar het slagveld","focus":["Ebenezer","Aphek","Silo"],"notes":{"Ebenezer":"Hier ligt het leger van Israël (4:1).","Aphek":"Hier ligt het leger van de Filistijnen (4:1).","Silo":"Hier wordt de ark gehaald en hier sterft Eli (4:3-4, 18)."},"tasks":[{"q":"Waar stond de ark voordat zij naar het leger ging?","place":"Silo","exp":"Het volk liet de ark uit Silo halen (4:4)."},{"q":"Waar kampeerden de Filistijnen?","place":"Aphek","exp":"De Filistijnen lagen bij Afek (4:1)."}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-1-samuel_4_volgorde","q":"Wat gebeurt eerst? Zet op volgorde","items":["Israël verliest de eerste slag","De ark komt in het leger","De ark wordt meegenomen","Eli valt van zijn stoel"],"exp":"Eerste nederlaag (2), komst van de ark (5), verlies van de ark (11) en de dood van Eli (18).","passage":{"chapter":4,"from":2,"to":18}},
+{"t":"read","stage":"Lezen","wise":"Tel niet de doden, maar let op wat Eli en zijn schoondochter het ergste nieuws vinden.","passages":[{"chapter":4,"from":10,"to":22}]},
+{"t":"mc","stage":"Begrip","id":"boek-1-samuel_4_eli","kind":"Meerkeuze","q":"Bij welk bericht valt Eli van zijn stoel?","options":["Dat het leger gevlucht is","Dat de ark van God is weggenomen","Dat er een kleinzoon geboren is"],"answer":1,"exp":"Juist als de ark genoemd wordt, valt Eli (4:18).","passage":{"chapter":4,"from":17,"to":18}},
+{"t":"mc","stage":"Begrip","id":"boek-1-samuel_4_waar","kind":"Waar of onwaar","q":"De komst van de ark zorgt ervoor dat Israël de Filistijnen verslaat.","options":["Waar","Onwaar"],"answer":1,"exp":"Israël verliest opnieuw, nog zwaarder dan de eerste keer (4:10-11).","passage":{"chapter":4,"from":10,"to":11}},
+{"t":"mc","stage":"Begrip","id":"boek-1-samuel_4_denk","kind":"Denkvraag","q":"Wat kun je uit dit hoofdstuk leren over de ark?","options":["God laat zich niet dwingen doordat mensen een heilig voorwerp meenemen","De ark wint altijd, als er maar hard genoeg gejuicht wordt","De ark had voor Israël eigenlijk geen enkele betekenis"],"answer":0,"exp":"De ark was heilig en belangrijk, maar geen wapen dat overwinning garandeert.","passage":{"chapter":4,"from":3,"to":11}},
+{"t":"match","stage":"Begrip","id":"boek-1-samuel_4_koppel","pairs":[["De oudsten","willen de ark bij het leger hebben"],["De man uit Benjamin","brengt het nieuws naar Silo"],["De vrouw van Pinehas","noemt haar zoon Ikabod"]],"exp":"Zie vers 3, vers 12 en vers 21.","passage":{"chapter":4,"from":3,"to":21}},
+{"t":"info","stage":"Verdieping","title":"Het woord komt uit","body":"In hoofdstuk 2 en 3 kondigde de HEER aan wat er met het huis van Eli zou gebeuren. Ook het teken van de twee zonen die op één dag sterven, komt nu uit.","passages":[{"book":"1 Samuël","chapter":2,"from":34,"to":34}]},
+{"t":"reflect","stage":"Verdieping","q":"Israël zocht houvast in een voorwerp. Waar zoeken mensen nu houvast in als het spannend wordt, en jij zelf?"}]}

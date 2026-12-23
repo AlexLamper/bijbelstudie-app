@@ -1,0 +1,34 @@
+{"title":"Gideon na de overwinning","chapter":8,"book":"Richteren","steps":[
+ {"t":"info","stage":"Context","title":"De strijd is nog niet klaar","body":"Gideon heeft met driehonderd man het leger van Midian verjaagd. Nu jaagt hij de twee koningen na. Maar niet iedereen in Israël helpt hem graag.","facts":[
+  {"icon":"crowd","label":"Efraïm","value":"Een grote en trotse stam van Israël"},
+  {"icon":"crown","label":"Zebach en Salmunna","value":"De twee koningen van Midian die nog op de vlucht zijn"},
+  {"icon":"question","label":"Let op","value":"Hoe gaat Gideon om met ruzie, met macht en met goud?"}]},
+ {"t":"mc","stage":"Context","id":"boek-richteren_8_context","kind":"Meerkeuze","q":"Wat is Gideon aan het begin van dit hoofdstuk nog aan het doen?","options":["De koningen van Midian achtervolgen","Een nieuw leger verzamelen in Efraïm","Zijn huis in Ofra opbouwen"],"answer":0,"exp":"Zebach en Salmunna zijn nog op de vlucht. Gideon gaat achter hen aan.","passage":{"chapter":8,"from":4,"to":5}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Richteren 8","scenes":[
+  {"title":"Een boze stam","ref":"Richteren 8:1-3","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De mannen van Efraïm zijn boos. Gideon heeft hen niet geroepen toen de strijd begon. Ze maken fel ruzie met hem."},
+   {"k":"text","text":"Gideon maakt zichzelf klein. Hij zegt dat hun aandeel groter is dan het zijne: God gaf de twee legerleiders van Midian in hun handen."},
+   {"k":"ask","q":"Hoe krijgt Gideon de ruzie voorbij?","options":["Hij dreigt met zijn eigen leger","Hij prijst wat Efraïm heeft gedaan","Hij belooft hun een deel van het land"],"answer":1,"reply":"Hij geeft hun de eer. Daarna zakt hun boosheid."}]},
+  {"title":"Geen brood voor moede mannen","ref":"Richteren 8:4-17","icon":"food","place":"Succoth","visual":"none","beats":[
+   {"k":"text","text":"Gideon steekt de Jordaan over. Zijn mannen zijn moe, maar ze gaan door. In Sukkot vraagt hij brood voor hen."},
+   {"k":"text","text":"De leiders van Sukkot weigeren: Gideon heeft de koningen nog niet gevangen. In de stad Pniël krijgt hij hetzelfde antwoord."},
+   {"k":"ask","q":"Waarom geven de leiders geen brood?","options":["Er is in de stad zelf hongersnood","Ze dienen de koningen als soldaten","Ze weten nog niet of Gideon zal winnen"],"answer":2,"reply":"Ze vragen of hij de koningen al in zijn macht heeft. Zolang dat niet zo is, willen ze hem niet helpen."},
+   {"k":"text","text":"Gideon vangt de koningen. Op de terugweg straft hij beide steden hard. In Pniël breekt hij de toren af en doodt hij de mannen van de stad."}]},
+  {"title":"Nee tegen de kroon","ref":"Richteren 8:18-23","icon":"crown","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De koningen blijken Gideons eigen broers te hebben gedood. Daarom doodt Gideon hen."},
+   {"k":"text","text":"Dan vragen de mannen van Israël of Gideon over hen wil heersen, en na hem zijn zoon en kleinzoon."},
+   {"k":"verse","passage":{"chapter":8,"from":23,"to":23}}]},
+  {"title":"Het goud wordt een valstrik","ref":"Richteren 8:24-35","icon":"warning","place":"Ophrah","visual":"none","beats":[
+   {"k":"text","text":"Gideon vraagt wel iets anders: een gouden sieraad uit ieders buit. Van dat goud maakt hij een efod en zet die in zijn stad Ofra."},
+   {"k":"text","text":"Een efod is een kledingstuk van de priester. Heel Israël gaat dit ding vereren en is God zo ontrouw. Voor Gideon en zijn familie wordt het een valstrik."},
+   {"k":"ask","q":"Wat gaat er mis met de efod?","options":["De mensen gaan hem vereren","De vijand komt hem roven","Gideon verkoopt hem aan Midian"],"answer":0,"reply":"Iets wat van de overwinning is gemaakt, trekt het volk weg bij God."},
+   {"k":"text","text":"Zolang Gideon leeft, is er rust. Na zijn dood dient het volk de Baäls en vergeet het de HEER. Ook voor Gideons familie is er geen dank."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-richteren_8_volgorde","q":"Zet de gebeurtenissen in de goede volgorde.","items":["Efraïm maakt ruzie met Gideon","Sukkot weigert brood te geven","Israël vraagt Gideon om te heersen","Gideon maakt een efod van goud"],"exp":"Na de ruzie en de achtervolging komt de vraag om te heersen. Daarna volgt de efod.","passage":{"chapter":8,"from":1,"to":27}},
+ {"t":"read","stage":"Lezen","wise":"Vergelijk wat Gideon zegt in vers 23 met wat hij daarna doet. Past dat bij elkaar?","passages":[{"chapter":8,"from":22,"to":35}]},
+ {"t":"mc","stage":"Begrip","id":"boek-richteren_8_wie","kind":"Meerkeuze","q":"Wie moet volgens Gideon over Israël heersen?","options":["Zijn oudste zoon","De HEER","De leiders van Efraïm"],"answer":1,"exp":"Gideon weigert voor zichzelf en voor zijn zoon. De HEER zelf zal over hen heersen.","passage":{"chapter":8,"from":22,"to":23}},
+ {"t":"mc","stage":"Begrip","id":"boek-richteren_8_waar","kind":"Waar of onwaar","q":"Na Gideons dood blijft het volk de HEER trouw.","options":["Waar","Onwaar"],"answer":1,"exp":"Het volk gaat de Baäls dienen en denkt niet meer aan de HEER die hen redde.","passage":{"chapter":8,"from":33,"to":34}},
+ {"t":"match","stage":"Begrip","id":"boek-richteren_8_koppel","pairs":[["Efraïm","Is boos omdat het niet geroepen is"],["Sukkot","Wil geen brood geven"],["Ofra","De stad waar de efod komt te staan"]],"exp":"Elke plaats of groep speelt een eigen rol in het hoofdstuk.","passage":{"chapter":8,"from":1,"to":27}},
+ {"t":"mc","stage":"Begrip","id":"boek-richteren_8_denk","kind":"Denkvraag","q":"Wat laat het einde van Gideons leven zien?","options":["Wie eenmaal wint, kan niet meer fout gaan","Rijkdom is altijd een teken van trouw","Ook na een grote redding kan het misgaan"],"answer":2,"exp":"God redt door Gideon, maar de efod en het vergeten van God laten zien hoe snel het weer wegzakt.","passage":{"chapter":8,"from":27,"to":35}},
+ {"t":"info","stage":"Verdieping","title":"Een zoon om te onthouden","body":"Gideon zegt nee tegen het koningschap. Toch heet een van zijn zonen Abimelech. Die naam betekent: mijn vader is koning. In hoofdstuk 9 wil juist deze zoon koning worden."},
+ {"t":"reflect","stage":"Verdieping","q":"Gideon zegt iets goeds en doet daarna iets waar anderen door vallen. Herken je dat woorden en daden soms uit elkaar lopen?"}
+]}

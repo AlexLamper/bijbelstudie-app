@@ -1,0 +1,35 @@
+{"title":"Geef ons een koning","chapter":8,"book":"1 Samuël","steps":[
+{"t":"info","stage":"Context","title":"Een keerpunt","body":"Tot nu toe had Israël geen koning. Richters leidden het volk, en de HEER was zelf de Koning. Nu Samuël oud is, wil het volk iets anders.","facts":[
+{"icon":"people","label":"Richter","value":"Leider die rechtspreekt en het volk helpt"},
+{"icon":"crown","label":"Koning","value":"Vaste heerser, vaak opgevolgd door zijn zoon"}]},
+{"t":"outline","stage":"Context","title":"Deel 2: Saul","body":"Het eerste deel ging over Samuël. Nu begint het verhaal van Israëls eerste koning.","current":1,"parts":[
+{"icon":"pray","title":"Samuël","range":"1-7","desc":"Van Hanna's gebed tot Samuël als richter."},
+{"icon":"crown","title":"Saul","range":"8-15","desc":"De vraag om een koning, Sauls begin en zijn val."},
+{"icon":"star","title":"David gezalfd","range":"16-20","desc":"David komt in beeld."},
+{"icon":"road","title":"David op de vlucht","range":"21-31","desc":"David vlucht voor Saul."}]},
+{"t":"mc","stage":"Context","id":"boek-1-samuel_8_context","kind":"Meerkeuze","q":"Wie leidde Israël in de tijd vóór de koningen?","options":["Richters","Keizers","Filistijnse vorsten"],"answer":0,"exp":"Richters spraken recht en hielpen het volk in nood.","passage":{"chapter":8,"from":1,"to":1}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door 1 Samuël 8","scenes":[
+{"title":"De vraag","ref":"1 Samuël 8:1-5","icon":"people","place":"Rama","visual":"none","beats":[
+{"k":"text","text":"Samuël is oud en maakt zijn zonen richter. Maar zij zijn niet zoals hij. Ze zijn uit op geld, nemen geschenken aan en spreken oneerlijk recht."},
+{"k":"text","text":"De oudsten van Israël gaan naar Samuël in Rama. Ze vragen om een koning, zoals alle volken die hebben."},
+{"k":"ask","q":"Wat is een reden die de oudsten noemen?","options":["De ark is weer weggenomen","Samuël wil zelf koning worden","Samuël is oud en zijn zonen doen het niet goed"],"answer":2,"reply":"Hun zorg is begrijpelijk. Toch vragen ze iets wat verder gaat dan betere richters."}]},
+{"title":"Wie wordt er afgewezen?","ref":"1 Samuël 8:6-9","icon":"pray","place":"Rama","visual":"none","beats":[
+{"k":"text","text":"Samuël vindt de vraag verkeerd en bidt tot de HEER."},
+{"k":"text","text":"De HEER zegt dat hij naar het volk moet luisteren, maar hen ook moet waarschuwen."},
+{"k":"verse","passage":{"chapter":8,"from":7,"to":7}},
+{"k":"ask","q":"Wie verwerpt het volk volgens de HEER eigenlijk?","options":["Alleen Samuël en zijn zonen","De HEER zelf als hun Koning","De oudsten die de vraag stellen"],"answer":1,"reply":"Samuël kan zich afgewezen voelen, maar de HEER zegt dat het dieper gaat."}]},
+{"title":"Wat een koning kost","ref":"1 Samuël 8:10-18","icon":"warning","place":"Rama","visual":"none","beats":[
+{"k":"text","text":"Samuël vertelt wat een koning zal doen. Hij zal hun zonen nemen voor zijn leger en zijn akkers, en hun dochters voor zijn keuken."},
+{"k":"text","text":"Hij zal de beste velden en wijngaarden nemen, een deel van de oogst en het vee opeisen en de mensen voor zich laten werken."},
+{"k":"text","text":"Later zullen ze klagen over hun koning, maar dan zal de HEER niet antwoorden."}]},
+{"title":"Toch een koning","ref":"1 Samuël 8:19-22","icon":"crown","place":"Rama","visual":"none","beats":[
+{"k":"text","text":"Het volk wil niet luisteren. Ze willen zijn als de andere volken, met een koning die voorop gaat in hun oorlogen."},
+{"k":"text","text":"Samuël legt alles aan de HEER voor. De HEER zegt: geef hun een koning. Samuël stuurt iedereen naar huis."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-1-samuel_8_volgorde","q":"Zet het gesprek in de goede volgorde","items":["De oudsten vragen om een koning","Samuël bidt tot de HEER","Samuël waarschuwt het volk","Het volk houdt vol"],"exp":"Vraag (5), gebed (6), waarschuwing (10-18) en weigering om te luisteren (19).","passage":{"chapter":8,"from":4,"to":20}},
+{"t":"read","stage":"Lezen","wise":"Let op het woord nemen in de waarschuwing van Samuël. Hoe vaak geeft de koning iets, en hoe vaak pakt hij?","passages":[{"chapter":8,"from":4,"to":20}]},
+{"t":"mc","stage":"Begrip","id":"boek-1-samuel_8_waarschuwing","kind":"Meerkeuze","q":"Waar gaat de waarschuwing van Samuël vooral over?","options":["Een koning zal veel van hen nemen","Een koning zal de ark verkopen","Een koning zal nooit oorlog durven voeren"],"answer":0,"exp":"Kinderen, velden, oogst, vee en arbeid: de koning eist het op (8:11-17).","passage":{"chapter":8,"from":11,"to":17}},
+{"t":"mc","stage":"Begrip","id":"boek-1-samuel_8_waar","kind":"Waar of onwaar","q":"Na de waarschuwing trekt het volk zijn vraag weer in.","options":["Waar","Onwaar"],"answer":1,"exp":"Het volk weigert te luisteren en wil toch een koning (8:19).","passage":{"chapter":8,"from":19,"to":20}},
+{"t":"mc","stage":"Begrip","id":"boek-1-samuel_8_denk","kind":"Denkvraag","q":"Waarom is het zo zwaar dat Israël wil zijn als de andere volken?","options":["Andere volken hadden nooit genoeg te eten","Israël had de HEER zelf als Koning","Een koning was in die tijd iets onbekends"],"answer":1,"exp":"Het volk zoekt zekerheid bij een mens, terwijl de HEER zegt dat zij Hem afwijzen (8:7).","passage":{"chapter":8,"from":7,"to":8}},
+{"t":"match","stage":"Begrip","id":"boek-1-samuel_8_koppel","pairs":[["De zonen van Samuël","buigen het recht"],["De oudsten","vragen om een koning"],["De HEER","zegt: luister naar het volk"]],"exp":"Zie vers 3, vers 4 en 5, en vers 7.","passage":{"chapter":8,"from":3,"to":7}},
+{"t":"info","stage":"Verdieping","title":"Mocht Israël dan geen koning hebben?","body":"De wet van Mozes houdt al rekening met een koning, en stelt daar regels voor: hij mag niet te veel voor zichzelf verzamelen. In dit hoofdstuk zit het probleem vooral in de reden: zijn als de volken en de HEER als Koning opzij zetten.","passages":[{"book":"Deuteronomium","chapter":17,"from":14,"to":17}]},
+{"t":"reflect","stage":"Verdieping","q":"Het volk wil graag zijn zoals de anderen. Wanneer merk jij dat verlangen bij jezelf, en wat levert het op of kost het?"}]}

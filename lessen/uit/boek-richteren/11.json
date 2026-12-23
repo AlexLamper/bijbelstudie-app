@@ -1,0 +1,32 @@
+{"title":"Jefta en zijn gelofte","chapter":11,"book":"Richteren","steps":[
+ {"t":"info","stage":"Context","title":"Een verstoten man","body":"Israël zoekt een leider tegen de Ammonieten. De keus valt op Jefta, een man met een moeilijk verleden. Het hoofdstuk eindigt heel verdrietig.","facts":[
+  {"icon":"people","label":"Jefta","value":"Een dappere strijder uit Gilead"},
+  {"icon":"hand","label":"Gelofte","value":"Een plechtige belofte aan God"},
+  {"icon":"warning","label":"Ammonieten","value":"Het volk dat Israël aanvalt"}]},
+ {"t":"mc","stage":"Context","id":"boek-richteren_11_context","kind":"Meerkeuze","q":"Wat is een gelofte?","options":["Een brief aan een vijandige koning","Een plechtige belofte aan God","Een lied dat na de strijd klinkt"],"answer":1,"exp":"Bij een gelofte belooft iemand God plechtig iets. Dat speelt in dit hoofdstuk een grote rol.","passage":{"chapter":11,"from":30,"to":31}},
+ {"t":"journey","stage":"Verhaallijn","title":"Loop mee door Richteren 11","scenes":[
+  {"title":"Weggejaagd en teruggehaald","ref":"Richteren 11:1-11","icon":"road","place":"Tob","visual":"none","beats":[
+   {"k":"text","text":"Jefta's moeder is een prostituee. Zijn halfbroers jagen hem weg: hij mag niet mee erven. In het land Tob verzamelt hij ruige mannen om zich heen."},
+   {"k":"text","text":"Als de Ammonieten aanvallen, komen de oudsten van Gilead hem halen. Jefta herinnert hen eraan hoe hij is behandeld."},
+   {"k":"ask","q":"Waarom zoeken de oudsten Jefta nu wel op?","options":["Ze zijn in nood en hebben een aanvoerder nodig","Zijn broers willen de erfenis alsnog delen","De koning van Ammon vraagt naar hem"],"answer":0,"reply":"Ze willen dat hij voor hen strijdt. Als de HEER de overwinning geeft, wordt hij hun leider."}]},
+  {"title":"Eerst praten","ref":"Richteren 11:12-28","icon":"scroll","place":"Arnon","visual":"map","beats":[
+   {"k":"text","text":"Jefta stuurt boden naar de koning van Ammon. Die zegt: Israël heeft mijn land afgepakt, geef het terug."},
+   {"k":"text","text":"Jefta vertelt de geschiedenis. Israël vroeg om doortocht, maar koning Sihon van de Amorieten viel aan. De HEER gaf Israël de overwinning en zo kreeg het dat land."},
+   {"k":"ask","q":"Wat wil Jefta met dit verhaal duidelijk maken?","options":["Dat Israël het land aan Ammon wil verkopen","Dat Israël het land niet van Ammon heeft afgepakt","Dat Ammon nooit een eigen koning heeft gehad"],"answer":1,"reply":"Het land kwam van de Amorieten, en de HEER gaf het aan Israël. De koning van Ammon luistert niet."}]},
+  {"title":"Een belofte voor de strijd","ref":"Richteren 11:29-33","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De Geest van de HEER komt op Jefta. Dan doet hij een gelofte: als hij wint, is wat hem thuis als eerste uit zijn deur tegemoet komt voor de HEER, als brandoffer."},
+   {"k":"text","text":"De HEER geeft de Ammonieten in zijn hand. Jefta verslaat hen zwaar."}]},
+  {"title":"Zijn enige kind","ref":"Richteren 11:34-40","icon":"heart","place":"Mizpa","visual":"none","beats":[
+   {"k":"text","text":"Bij zijn huis in Mizpa komt zijn dochter hem blij tegemoet, met een tamboerijn. Ze is zijn enige kind. Jefta scheurt zijn kleren van verdriet."},
+   {"k":"text","text":"Zij zegt dat hij zijn woord moet houden. Ze vraagt twee maanden om met haar vriendinnen in de bergen te treuren dat ze nooit zal trouwen."},
+   {"k":"text","text":"Daarna voert Jefta zijn gelofte uit. Sommigen lezen dat zij geofferd wordt, anderen dat zij haar leven lang ongehuwd aan God wordt gewijd."},
+   {"k":"ask","q":"Waarom is Jefta zo geschokt als hij haar ziet?","options":["Zij heeft de stad zonder hem verlaten","Zij brengt slecht nieuws over de strijd","Zijn gelofte treft nu zijn eigen enige kind"],"answer":2,"reply":"Hij heeft de HEER beloofd wat hem het eerst tegemoet komt, en dat is zij."}]}]},
+ {"t":"order","stage":"Verhaallijn","id":"boek-richteren_11_volgorde","q":"Zet Jefta's verhaal in de goede volgorde.","items":["Zijn broers jagen hem weg","De oudsten halen hem terug","Hij doet een gelofte","Zijn dochter komt hem tegemoet"],"exp":"Van verstoten zoon tot leider, en van overwinning naar groot verdriet.","passage":{"chapter":11,"from":2,"to":34}},
+ {"t":"read","stage":"Lezen","wise":"Lees dit langzaam. Kijk wat Jefta belooft, en of God daarom heeft gevraagd.","passages":[{"chapter":11,"from":29,"to":40}]},
+ {"t":"mc","stage":"Begrip","id":"boek-richteren_11_eerst","kind":"Meerkeuze","q":"Wat doet Jefta voordat hij tegen Ammon vecht?","options":["Hij probeert het eerst met boodschappen op te lossen","Hij vlucht terug naar het land Tob","Hij vraagt de Filistijnen om hulp"],"answer":0,"exp":"Jefta stuurt boden en legt uit waarom het land van Israël is.","passage":{"chapter":11,"from":12,"to":28}},
+ {"t":"mc","stage":"Begrip","id":"boek-richteren_11_waar","kind":"Waar of onwaar","q":"In het verhaal vraagt God aan Jefta om deze gelofte te doen.","options":["Waar","Onwaar"],"answer":1,"exp":"Jefta doet de gelofte uit zichzelf. Nergens staat dat God erom vraagt.","passage":{"chapter":11,"from":29,"to":31}},
+ {"t":"mc","stage":"Begrip","id":"boek-richteren_11_dochter","kind":"Meerkeuze","q":"Hoe reageert de dochter van Jefta?","options":["Ze vlucht naar een ander land","Ze vindt dat hij zijn woord aan de HEER moet houden","Ze vraagt de oudsten om de gelofte te verbieden"],"answer":1,"exp":"Ze wil dat hij doet wat hij beloofd heeft, en vraagt eerst twee maanden tijd.","passage":{"chapter":11,"from":36,"to":37}},
+ {"t":"match","stage":"Begrip","id":"boek-richteren_11_koppel","pairs":[["Oudsten van Gilead","Halen Jefta terug"],["Koning van Ammon","Eist land op van Israël"],["Jefta's dochter","Treurt twee maanden in de bergen"]],"exp":"Zo zie je wie wat doet in het verhaal.","passage":{"chapter":11,"from":5,"to":38}},
+ {"t":"info","stage":"Verdieping","title":"Een moeilijk einde","body":"Het verhaal keurt de gelofte niet goed en geeft ook geen uitleg. De wet van Mozes wijst het offeren van kinderen scherp af. Richteren laat zien hoe ver het volk soms van Gods weg af raakt.","passages":[{"book":"Deuteronomium","chapter":12,"from":31,"to":31}]},
+ {"t":"reflect","stage":"Verdieping","q":"Jefta belooft iets groots zonder te weten wat het hem zal kosten. Wat zou je willen bedenken voordat je iets plechtig belooft?"}
+]}

@@ -1,0 +1,32 @@
+{"title":"De stam Dan zoekt land","chapter":18,"book":"Richteren","steps":[
+{"t":"info","stage":"Context","title":"Een stam zonder genoeg land","body":"In het vorige hoofdstuk kreeg Micha een eigen heiligdom en een priester. Nu komt een hele stam van Israël bij zijn huis langs. Die zoekt een plek om te wonen.","facts":[{"icon":"people","label":"Dan","value":"Een van de stammen van Israël"},{"icon":"house","label":"Micha","value":"Heeft een godenbeeld en een Leviet als priester"},{"icon":"search","label":"Verspieders","value":"Mannen die vooraf een gebied gaan bekijken"}]},
+{"t":"mc","stage":"Context","id":"boek-richteren_18_context","kind":"Meerkeuze","q":"Wat zoekt de stam Dan in dit hoofdstuk?","options":["Een koning om hen te leiden","Een gebied om in te wonen","Een verloren kudde"],"answer":1,"exp":"De stam heeft nog niet genoeg eigen land (18:1).","passage":{"chapter":18,"from":1,"to":1}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Richteren 18","scenes":[
+{"title":"Verspieders bij Micha","ref":"Richteren 18:1-6","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"De stam Dan stuurt vijf sterke mannen op pad om land te zoeken. Onderweg overnachten ze bij het huis van Micha."},
+{"k":"text","text":"Daar herkennen ze de stem van de Leviet. Hij vertelt dat Micha hem heeft ingehuurd als priester."},
+{"k":"text","text":"Ze vragen hem om God te raadplegen: zal hun reis goed aflopen? De priester zegt dat ze in vrede kunnen gaan."}]},
+{"title":"Een rustige stad","ref":"Richteren 18:7-10","icon":"mountain","place":"Dan","visual":"none","beats":[
+{"k":"text","text":"De vijf mannen komen bij de stad Laïs. De mensen daar leven rustig en verwachten geen gevaar. Ze wonen ver van anderen die hen zouden kunnen helpen."},
+{"k":"text","text":"Terug bij hun stam zeggen ze dat het land heel goed is. Ze sporen de anderen aan om niet te wachten."},
+{"k":"ask","q":"Waarom lijkt Laïs een makkelijk doel?","options":["De mensen verwachten niets en hebben geen helpers dichtbij","De stad is al verlaten","De mensen hebben de stam Dan uitgenodigd"],"answer":0,"reply":"De stad is rustig en ligt ver van mogelijke helpers. Daar maakt de stam Dan gebruik van."}]},
+{"title":"Het beeld meegenomen","ref":"Richteren 18:11-20","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Zeshonderd gewapende mannen gaan op weg. Als ze bij Micha's huis komen, vertellen de verspieders wat daar binnen staat."},
+{"k":"text","text":"Ze nemen het beeld, het priesterkleed en de huisgoden mee. De priester vraagt wat ze doen. Ze zeggen dat hij moet zwijgen en mee moet gaan."},
+{"k":"text","text":"Ze vragen wat beter is: priester zijn voor een man, of voor een hele stam. De priester is blij en gaat met hen mee."},
+{"k":"ask","q":"Waarom gaat de priester graag mee?","options":["Hij wordt bang voor Micha","Hij kan priester van een hele stam worden","Hij wil terug naar Bethlehem"],"answer":1,"reply":"Hij krijgt een hogere positie. Zijn trouw aan Micha blijkt niet groot."}]},
+{"title":"Micha komt achterna","ref":"Richteren 18:21-26","icon":"road","place":null,"visual":"none","beats":[
+{"k":"text","text":"Micha roept zijn buren bijeen en haalt de Danieten in. Hij zegt dat ze de goden die hij gemaakt had en zijn priester hebben meegenomen. Wat heeft hij nu nog?"},
+{"k":"text","text":"De Danieten dreigen hem. Micha ziet dat ze sterker zijn en keert naar huis terug."}]},
+{"title":"Een stad met een nieuwe naam","ref":"Richteren 18:27-31","icon":"house","place":"Dan","visual":"map","mapPlaces":["Silo"],"beats":[
+{"k":"text","text":"De stam Dan overvalt Laïs, doodt de inwoners en verbrandt de stad. Daarna bouwen ze haar weer op en noemen haar Dan."},
+{"k":"text","text":"Ze zetten het beeld van Micha daar neer en stellen priesters aan. Dat gebeurt terwijl het huis van God in Silo staat."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-richteren_18_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Vijf mannen overnachten bij Micha","Ze bekijken de stad Laïs","De Danieten nemen het beeld mee","De stad krijgt de naam Dan"],"exp":"Eerst verkennen, dan optrekken, en tot slot de nieuwe stad met het beeld.","passage":{"chapter":18,"from":2,"to":29}},
+{"t":"read","stage":"Lezen","wise":"Luister naar de klacht van Micha in vers 24. Wat zegt die over de goden waar hij op vertrouwde?","passages":[{"chapter":18,"from":14,"to":26}]},
+{"t":"mc","stage":"Begrip","id":"boek-richteren_18_goden","kind":"Denkvraag","q":"Wat blijkt uit het feit dat Micha's goden zomaar meegenomen worden?","options":["Ze konden zichzelf en Micha niet beschermen","Ze kozen zelf voor een grotere stam","Ze waren te zwaar om lang te dragen"],"answer":0,"exp":"Het zijn goden die Micha zelf had gemaakt. Ze kunnen niets doen als anderen ze meenemen (18:24).","passage":{"chapter":18,"from":24,"to":24}},
+{"t":"mc","stage":"Begrip","id":"boek-richteren_18_waar","kind":"Waar of onwaar","q":"Micha vecht met de Danieten en krijgt zijn beeld terug.","options":["Waar","Onwaar"],"answer":1,"exp":"Ze zijn te sterk voor hem. Hij keert met lege handen naar huis (18:26).","passage":{"chapter":18,"from":26,"to":26}},
+{"t":"mc","stage":"Begrip","id":"boek-richteren_18_silo","kind":"Meerkeuze","q":"Waarom is het noemen van Silo aan het eind belangrijk?","options":["Daar woonde Micha met zijn moeder","Daar stond het huis van God, terwijl Dan een eigen beeld had","Daar kwam de stam Dan vandaan"],"answer":1,"exp":"Israël had een plaats om God te dienen. Toch richtte Dan een eigen beeld op (18:31).","passage":{"chapter":18,"from":31,"to":31}},
+{"t":"match","stage":"Begrip","id":"boek-richteren_18_koppel","pairs":[["De vijf mannen","verkennen het land"],["De priester","gaat mee met de stam"],["De mensen van Laïs","verwachten geen gevaar"]],"exp":"Zie vers 2, 7 en 20.","passage":{"chapter":18,"from":2,"to":7}},
+{"t":"info","stage":"Verdieping","title":"Wat in één huis begon","body":"In hoofdstuk 17 ging het om het beeld van één gezin. Nu neemt een hele stam het over. Zo laat het boek zien hoe iets verkeerds zich kan uitbreiden. Ook het geweld tegen de rustige stad wordt zonder lof verteld."},
+{"t":"reflect","stage":"Verdieping","q":"De priester koos de plek waar hij meer aanzien kreeg. Wat weegt voor jou mee als iemand je iets beters aanbiedt?"}
+]}

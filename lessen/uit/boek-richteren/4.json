@@ -1,0 +1,35 @@
+{"title":"Debora en Barak","chapter":4,"book":"Richteren","steps":[
+{"t":"info","stage":"Context","title":"Een sterke vijand","body":"Na Ehud gaat het weer mis. Nu onderdrukt Jabin, een koning in Kanaän, het volk. Zijn leger is veel moderner dan dat van Israël.","facts":[
+{"icon":"warning","label":"IJzeren wagens","value":"Strijdwagens die in open land heel gevaarlijk waren"},
+{"icon":"people","label":"Profetes","value":"Een vrouw die namens God spreekt"},
+{"icon":"crown","label":"Sisera","value":"De legerleider van koning Jabin"}]},
+{"t":"mc","stage":"Context","id":"boek-richteren_4_context","kind":"Meerkeuze","q":"Wie is Sisera?","options":["De man van Debora","Een priester uit Bethel","De legerleider van koning Jabin"],"answer":2,"exp":"Jabin is de koning, Sisera voert zijn leger aan.","passage":{"chapter":4,"from":2,"to":2}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Richteren 4","scenes":[
+{"title":"Onder de palmboom","ref":"Richteren 4:1-7","icon":"people","place":"Rama","visual":"none","beats":[
+{"k":"text","text":"Israël wordt hard onderdrukt en roept tot de HEER. In die tijd leidt Debora het volk. Zij is profetes en zit onder een palmboom, waar mensen komen voor rechtspraak."},
+{"k":"text","text":"Zij laat Barak roepen. De HEER geeft hem de opdracht om met een leger naar de berg Tabor te gaan."},
+{"k":"text","text":"God belooft dat Hij Sisera naar de beek Kison zal laten komen en hem aan Barak zal overgeven."}]},
+{"title":"Ga je mee?","ref":"Richteren 4:8-10","icon":"question","place":"Kedesh","visual":"none","beats":[
+{"k":"text","text":"Barak wil alleen gaan als Debora meegaat. Anders gaat hij niet."},
+{"k":"text","text":"Debora gaat mee. Maar ze zegt dat de eer niet voor Barak zal zijn: de HEER zal Sisera overgeven aan een vrouw."},
+{"k":"ask","q":"Wat is het gevolg van Baraks voorwaarde?","options":["Niet hij, maar een vrouw krijgt de eer","Debora weigert om met hem mee te gaan","Een ander wordt leider van het leger"],"answer":0,"reply":"Debora gaat wel mee, maar de eer gaat aan Barak voorbij."}]},
+{"title":"De veldslag","ref":"Richteren 4:11-16","icon":"mountain","place":"Berg Tabor","visual":"photo","beats":[
+{"k":"text","text":"Sisera hoort dat Barak op de Tabor is. Hij brengt al zijn ijzeren wagens naar de beek Kison."},
+{"k":"verse","passage":{"chapter":4,"from":14,"to":14}},
+{"k":"text","text":"Barak gaat de berg af. De HEER brengt Sisera en zijn leger in verwarring en verslaat hen. Sisera springt van zijn wagen en vlucht te voet."},
+{"k":"ask","q":"Wie verslaat volgens het verhaal het leger van Sisera?","options":["De mannen van Moab","De HEER, voor de ogen van Barak","Debora met haar eigen zwaard"],"answer":1,"reply":"Barak vecht mee, maar de tekst zegt dat de HEER het leger verslaat."}]},
+{"title":"De tent van Jaël","ref":"Richteren 4:17-24","icon":"house","place":null,"visual":"none","beats":[
+{"k":"text","text":"Sisera vlucht naar de tent van Jaël. Haar man Heber leeft in vrede met koning Jabin, dus Sisera denkt dat hij veilig is."},
+{"k":"text","text":"Jaël nodigt hem binnen, geeft hem melk en dekt hem toe. Als hij vast slaapt, doodt zij hem met een tentpin."},
+{"k":"text","text":"Barak komt achter Sisera aan. Jaël laat hem zien dat zijn vijand al dood is. Zo begint de val van koning Jabin."}]}]},
+{"t":"map","stage":"Verhaallijn","title":"Waar werd gevochten?","focus":["Berg Tabor","Kishon"],"notes":{"Berg Tabor":"Hier verzamelt Barak zijn leger (4:6, 12).","Kishon":"Bij deze beek komt Sisera met zijn wagens (4:7, 13)."},"tasks":[
+{"q":"Waar verzamelde Barak zijn leger?","place":"Berg Tabor","exp":"God stuurde hem naar de berg Tabor (4:6)."},
+{"q":"Waar stonden de wagens van Sisera?","place":"Kishon","exp":"Sisera trok met zijn wagens naar de beek Kison (4:13)."}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-richteren_4_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Debora laat Barak roepen","Barak vraagt haar mee te gaan","Sisera vlucht van zijn wagen","Jaël laat Barak de dode zien"],"exp":"Eerst de roeping, dan de voorwaarde, daarna de vlucht en tot slot de komst van Barak bij Jaël.","passage":{"chapter":4,"from":6,"to":22}},
+{"t":"read","stage":"Lezen","wise":"Let op het woord van Debora over de eer. Door wie komt het aan het eind uit?","passages":[{"chapter":4,"from":4,"to":9},{"chapter":4,"from":17,"to":22}]},
+{"t":"mc","stage":"Begrip","id":"boek-richteren_4_jael","kind":"Meerkeuze","q":"Waarom denkt Sisera dat hij bij Jaël veilig is?","options":["Jaël is zijn zus","De tent staat in zijn eigen stad","Haar familie heeft vrede met zijn koning"],"answer":2,"exp":"Er was vrede tussen Jabin en het huis van Heber, de man van Jaël.","passage":{"chapter":4,"from":17,"to":17}},
+{"t":"mc","stage":"Begrip","id":"boek-richteren_4_waar","kind":"Waar of onwaar","q":"Barak gaat direct op weg, zonder een voorwaarde te stellen.","options":["Waar","Onwaar"],"answer":1,"exp":"Barak wil alleen gaan als Debora met hem meegaat.","passage":{"chapter":4,"from":8,"to":8}},
+{"t":"mc","stage":"Begrip","id":"boek-richteren_4_denk","kind":"Denkvraag","q":"Wat maakt Debora duidelijk vlak voor de strijd?","options":["De HEER gaat zelf voor Barak uit","Israël heeft meer wagens dan Sisera","Barak moet wachten tot Sisera weggaat"],"answer":0,"exp":"Zij zegt dat dit de dag is en dat de HEER voor hem uit is gegaan.","passage":{"chapter":4,"from":14,"to":14}},
+{"t":"match","stage":"Begrip","id":"boek-richteren_4_koppel","pairs":[["Debora","spreekt namens God"],["Barak","voert het leger van Israël aan"],["Jaël","ontvangt Sisera in haar tent"]],"exp":"Debora is profetes (vers 4), Barak trekt op met het leger (10) en Jaël nodigt Sisera binnen (18).","passage":{"chapter":4,"from":4,"to":18}},
+{"t":"info","stage":"Verdieping","title":"Een verrassende hoofdrol","body":"In een verhaal over oorlog verwacht je mannen voorop. Hier spreekt een vrouw namens God, en een andere vrouw brengt het einde van de vijand. In hoofdstuk 5 wordt dit nog eens bezongen."},
+{"t":"reflect","stage":"Verdieping","q":"Barak durft niet zonder Debora. Wie helpt jou om iets te doen wat je alleen niet zou durven?"}]}

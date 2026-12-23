@@ -1,0 +1,32 @@
+{"title":"Steeds hetzelfde rondje","chapter":2,"book":"Richteren","steps":[
+{"t":"info","stage":"Context","title":"De sleutel van het boek","body":"Dit hoofdstuk legt uit hoe de rest van Richteren werkt. Het vertelt vooraf wat je daarna telkens ziet gebeuren.","facts":[
+{"icon":"hand","label":"Verbond","value":"Een vaste afspraak tussen God en zijn volk"},
+{"icon":"warning","label":"Baäl en Astarte","value":"Goden die de volken in Kanaän dienden"},
+{"icon":"people","label":"Richter","value":"Een leider die het volk redt, meer dan iemand in een rechtbank"}]},
+{"t":"mc","stage":"Context","id":"boek-richteren_2_context","kind":"Meerkeuze","q":"Wat is een richter in dit boek vooral?","options":["Een priester die de offers brengt","Een leider die het volk redt van vijanden","Een koning die zijn zoon opvolger maakt"],"answer":1,"exp":"God laat richters opstaan om Israël te verlossen van wie het beroven.","passage":{"chapter":2,"from":16,"to":16}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door Richteren 2","scenes":[
+{"title":"Huilen in Bochim","ref":"Richteren 2:1-5","icon":"water","place":"Bochim","visual":"none","beats":[
+{"k":"text","text":"De Engel van de HEER komt van Gilgal naar een plaats die Bochim gaat heten. Hij herinnert het volk eraan dat God hen uit Egypte heeft gehaald."},
+{"k":"text","text":"God verbreekt zijn verbond niet. Maar Israël moest de altaren van de andere goden afbreken, en dat heeft het niet gedaan."},
+{"k":"text","text":"Daarom zal God die volken niet meer wegjagen. Hun goden worden een valstrik voor Israël. Het volk huilt hardop en brengt offers."},
+{"k":"ask","q":"Wat verwijt de Engel aan het volk?","options":["Dat het niet naar Gods stem heeft geluisterd","Dat het geen offers meer wil brengen","Dat het terug wil naar Egypte"],"answer":0,"reply":"Ze mochten geen verbond sluiten met de bewoners en moesten hun altaren afbreken."}]},
+{"title":"Een nieuwe generatie","ref":"Richteren 2:6-13","icon":"people","place":null,"visual":"none","beats":[
+{"k":"text","text":"Het verhaal kijkt even terug. Zolang Jozua leeft, en ook de oudsten die Gods grote daden hebben gezien, dient het volk de HEER."},
+{"k":"text","text":"Dan sterven ze. Er groeit een generatie op die de HEER niet kent en niet weet wat Hij voor Israël heeft gedaan."},
+{"k":"verse","passage":{"chapter":2,"from":12,"to":12}}]},
+{"title":"Het patroon","ref":"Richteren 2:14-19","icon":"road","place":null,"visual":"none","beats":[
+{"k":"text","text":"God wordt boos en geeft Israël in de macht van rovers en vijanden. Het volk komt zwaar in het nauw."},
+{"k":"text","text":"Toch laat God richters opstaan. Hij is met de richter en redt het volk, omdat Hij medelijden krijgt als ze kreunen onder de onderdrukking."},
+{"k":"text","text":"Als de richter sterft, doet het volk het weer. En het wordt zelfs erger dan bij hun ouders."},
+{"k":"ask","q":"Waarom helpt God hen telkens opnieuw?","options":["Omdat ze hun fouten helemaal hersteld hebben","Omdat de vijanden Hem offers brengen","Omdat Hij medelijden heeft met hun ellende"],"answer":2,"reply":"De tekst noemt hun kreunen onder de onderdrukkers. God ziet dat en laat hen niet los."}]},
+{"title":"Een proef","ref":"Richteren 2:20-23","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"God zegt dat het volk zijn verbond heeft overtreden. Daarom blijven de volken die na Jozua over zijn."},
+{"k":"text","text":"Door hen wordt Israël op de proef gesteld: gaat het de weg van de HEER, zoals de voorouders, of niet?"}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-richteren_2_volgorde","q":"Zet het patroon in de goede volgorde","items":["Israël dient andere goden","Vijanden onderdrukken het volk","God laat een richter opstaan","Na zijn dood gaat het weer mis"],"exp":"Dit rondje van afval, nood, redding en opnieuw afval keert in het boek steeds terug.","passage":{"chapter":2,"from":11,"to":19}},
+{"t":"read","stage":"Lezen","wise":"Kijk bij elk vers wie er iets doet: het volk of de HEER. Zo zie je het patroon vanzelf.","passages":[{"chapter":2,"from":10,"to":19}]},
+{"t":"mc","stage":"Begrip","id":"boek-richteren_2_generatie","kind":"Meerkeuze","q":"Wat is er met de nieuwe generatie aan de hand?","options":["Zij kent de HEER en zijn daden niet","Zij is te klein om het land te bewerken","Zij wil Jozua niet als leider hebben"],"answer":0,"exp":"Na Jozua en zijn tijdgenoten komt een generatie die niet weet wat God gedaan heeft.","passage":{"chapter":2,"from":10,"to":10}},
+{"t":"mc","stage":"Begrip","id":"boek-richteren_2_waar","kind":"Waar of onwaar","q":"Zodra er een richter is, blijft Israël voorgoed trouw aan God.","options":["Waar","Onwaar"],"answer":1,"exp":"Zelfs naar de richters luisteren ze slecht, en na hun dood gaat het nog verder mis.","passage":{"chapter":2,"from":17,"to":19}},
+{"t":"mc","stage":"Begrip","id":"boek-richteren_2_denk","kind":"Denkvraag","q":"Wat laat dit hoofdstuk over God zien?","options":["Hij vindt het niet belangrijk wie Israël dient","Hij neemt ontrouw ernstig en heeft toch medelijden","Hij helpt alleen mensen die nooit fouten maken"],"answer":1,"exp":"God is boos om de andere goden, maar stuurt ook redders als het volk in nood is.","passage":{"chapter":2,"from":14,"to":18}},
+{"t":"match","stage":"Begrip","id":"boek-richteren_2_koppel","pairs":[["De Engel van de HEER","spreekt het volk aan in Bochim"],["De oudsten","hadden Gods grote werk gezien"],["De richters","verlossen Israël van rovers"]],"exp":"De Engel spreekt in vers 1, de oudsten staan in vers 7 en de richters in vers 16.","passage":{"chapter":2,"from":1,"to":16}},
+{"t":"info","stage":"Verdieping","title":"Geloof gaat niet vanzelf door","body":"De ouders hadden veel gezien, maar de kinderen kennen het niet. In Deuteronomium krijgt Israël de opdracht om over God te vertellen aan de kinderen: thuis, onderweg, bij het slapen en opstaan.","passages":[{"book":"Deuteronomium","chapter":6,"from":6,"to":7}]},
+{"t":"reflect","stage":"Verdieping","q":"Wat heb jij van anderen gehoord over God of geloof, en wat zou je zelf willen doorgeven?"}]}

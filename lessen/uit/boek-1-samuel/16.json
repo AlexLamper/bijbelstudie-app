@@ -1,0 +1,32 @@
+{"title":"De HEER ziet het hart","chapter":16,"book":"1 Samuël","steps":[
+{"t":"info","stage":"Context","title":"Een nieuw begin","body":"Saul is als koning verworpen, en Samuël treurt daarover. Nu begint een nieuw deel van het boek: de HEER wijst een andere koning aan, in Bethlehem.","facts":[{"icon":"house","label":"Bethlehem","value":"Een kleine stad in het gebied van Juda"},{"icon":"people","label":"Isaï","value":"Een man uit Bethlehem met meerdere zonen"},{"icon":"water","label":"Hoorn met olie","value":"Een dierenhoorn waaruit olie gegoten wordt om te zalven"}]},
+{"t":"outline","stage":"Context","title":"Waar ben je in het boek?","body":"Je begint aan deel 3. De aandacht verschuift van Saul naar David.","current":2,"parts":[{"icon":"pray","title":"Samuël","range":"1-7","desc":"Hanna bidt om een zoon, en God roept Samuël."},{"icon":"crown","title":"Saul","range":"8-15","desc":"Israël krijgt een koning, die later verworpen wordt."},{"icon":"water","title":"David gezalfd","range":"16-20","desc":"David wordt gezalfd, verslaat Goliath en wordt vriend van Jonathan."},{"icon":"road","title":"David op de vlucht","range":"21-31","desc":"Saul jaagt op David, en het boek eindigt met Sauls dood."}]},
+{"t":"mc","stage":"Context","id":"boek-1-samuel_16_context","kind":"Meerkeuze","q":"Waarom gaat de HEER een andere koning aanwijzen?","options":["Saul is als koning verworpen","Saul is al gestorven","Samuël wil zelf met pensioen"],"answer":0,"exp":"Saul leeft nog, maar de HEER heeft hem als koning verworpen (16:1).","passage":{"chapter":16,"from":1,"to":1}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door 1 Samuël 16","scenes":[
+{"title":"Een gevaarlijke reis","ref":"1 Samuël 16:1-5","icon":"road","place":"Bethlehem","visual":"none","beats":[
+{"k":"text","text":"De HEER stuurt Samuël naar Isaï. Een van zijn zonen zal koning worden."},
+{"k":"text","text":"Samuël is bang: als Saul dit hoort, zal hij hem doden. De HEER zegt dat hij een kalf moet meenemen om te offeren."},
+{"k":"text","text":"In Bethlehem komen de oudsten hem bevend tegemoet. Samuël zegt dat hij in vrede komt en nodigt Isaï en zijn zonen uit bij het offer."}]},
+{"title":"Niet de buitenkant","ref":"1 Samuël 16:6-10","icon":"search","place":"Bethlehem","visual":"none","beats":[
+{"k":"text","text":"Als Samuël de zoon Eliab ziet, denkt hij: dit moet hem zijn."},
+{"k":"verse","passage":{"chapter":16,"from":7,"to":7}},
+{"k":"text","text":"Zoon na zoon komt voorbij. Het zijn er zeven, maar geen van hen heeft de HEER gekozen."},
+{"k":"ask","q":"Waar kijkt de HEER naar, anders dan mensen?","options":["Naar de lengte van iemand","Naar het hart","Naar de leeftijd"],"answer":1,"reply":"Mensen zien de buitenkant. De HEER ziet hoe iemand van binnen is."}]},
+{"title":"De jongste","ref":"1 Samuël 16:11-13","icon":"water","place":"Bethlehem","visual":"none","beats":[
+{"k":"text","text":"Samuël vraagt of dit alle zonen zijn. De jongste ontbreekt: hij past op de schapen. Ze laten hem halen."},
+{"k":"text","text":"Het is een knappe jongen met mooie ogen. De HEER zegt: zalf hem, hij is het."},
+{"k":"text","text":"Samuël zalft hem midden tussen zijn broers. Vanaf die dag is de Geest van de HEER met David."}]},
+{"title":"Muziek voor de koning","ref":"1 Samuël 16:14-23","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"De Geest van de HEER gaat van Saul weg. Een kwade geest, die de HEER toelaat of stuurt, maakt hem bang."},
+{"k":"text","text":"Zijn dienaren zoeken iemand die op de harp kan spelen. Een van hen kent een zoon van Isaï: hij speelt goed, is dapper, en de HEER is met hem."},
+{"k":"text","text":"Zo komt David aan het hof. Saul houdt veel van hem en maakt hem wapendrager. Als David speelt, komt Saul tot rust."},
+{"k":"ask","q":"Hoe komt David bij koning Saul terecht?","options":["Om voor hem op de harp te spelen","Om hem te vertellen dat hij gezalfd is","Om zijn schapen te verzorgen"],"answer":0,"reply":"David wordt gehaald als harpspeler. Zo dient de nieuwe gezalfde eerst de oude koning."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-1-samuel_16_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["De HEER stuurt Samuël naar Isaï","De oudere zonen komen voorbij","Samuël zalft David","David speelt harp voor Saul"],"exp":"Eerst de opdracht (1), dan de broers (6-10), de zalving (13) en het harpspel (23).","passage":{"chapter":16,"from":1,"to":23}},
+{"t":"read","stage":"Lezen","wise":"Twee keer gaat het over de Geest van de HEER. Kijk bij wie die komt en van wie die weggaat.","passages":[{"chapter":16,"from":6,"to":14}]},
+{"t":"mc","stage":"Begrip","id":"boek-1-samuel_16_david","kind":"Wie is het?","q":"Ik ben de jongste en pas op de schapen als de profeet op bezoek komt. Wie ben ik?","options":["Eliab","Jonathan","David"],"answer":2,"exp":"David is er eerst niet bij. Toch is hij degene die de HEER kiest (16:11-12).","passage":{"chapter":16,"from":11,"to":13}},
+{"t":"mc","stage":"Begrip","id":"boek-1-samuel_16_bang","kind":"Meerkeuze","q":"Waarom ziet Samuël eerst op tegen de reis?","options":["Hij kent de weg naar Bethlehem niet","Hij is bang dat Saul hem zal doden","Hij heeft ruzie met Isaï"],"answer":1,"exp":"Een nieuwe koning zalven terwijl Saul regeert, is gevaarlijk (16:2).","passage":{"chapter":16,"from":2,"to":2}},
+{"t":"match","stage":"Begrip","id":"boek-1-samuel_16_koppel","pairs":[["Eliab","maakt indruk op Samuël"],["Isaï","laat zijn zonen voorbijgaan"],["Saul","komt tot rust door muziek"]],"exp":"Eliab (vers 6), Isaï (10) en Saul (23).","passage":{"chapter":16,"from":6,"to":23}},
+{"t":"mc","stage":"Begrip","id":"boek-1-samuel_16_denk","kind":"Denkvraag","q":"Wat leert de keuze voor David?","options":["God kiest anders dan mensen verwachten","De oudste zoon krijgt altijd de taak","Alleen wie sterk is kan God dienen"],"answer":0,"exp":"Niet de eerste die indruk maakt, maar de jongste die er niet bij is, wordt gezalfd.","passage":{"chapter":16,"from":7,"to":12}},
+{"t":"info","stage":"Verdieping","title":"Van David naar Jezus","body":"Het Nieuwe Testament begint met de familielijn van Jezus. Daarin staan Isaï en zijn zoon, koning David. Ook Jezus wordt in Bethlehem geboren.","passages":[{"book":"Mattheüs","chapter":1,"from":6,"to":6}]},
+{"t":"reflect","stage":"Verdieping","q":"Mensen letten vaak eerst op de buitenkant. Wie zou je beter willen leren kennen dan je eerste indruk?"}
+]}

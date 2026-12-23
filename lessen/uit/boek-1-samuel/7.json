@@ -1,0 +1,33 @@
+{"title":"Tot hier heeft de HEER geholpen","chapter":7,"book":"1 Samuël","steps":[
+{"t":"info","stage":"Context","title":"Twintig jaar later","body":"De ark is terug en staat in Kirjat-Jearim. Toch is niet alles goed: de Filistijnen blijven een gevaar en veel Israëlieten dienen ook andere goden. Nu treedt Samuël naar voren.","facts":[
+{"icon":"question","label":"Baäls en Astarten","value":"Goden en godinnen van volken in de omgeving"},
+{"icon":"heart","label":"Bekeren","value":"Omkeren en weer op God gericht gaan leven"}]},
+{"t":"mc","stage":"Context","id":"boek-1-samuel_7_context","kind":"Meerkeuze","q":"Wat betekent het als iemand zich bekeert?","options":["Hij verhuist naar een andere stad","Hij keert om en richt zijn leven weer op God","Hij wordt aanvoerder van een leger"],"answer":1,"exp":"Bekeren is omkeren: het verkeerde loslaten en terugkomen bij God.","passage":{"chapter":7,"from":3,"to":3}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door 1 Samuël 7","scenes":[
+{"title":"Weg met de andere goden","ref":"1 Samuël 7:1-4","icon":"heart","place":"Kiriath-jearim","visual":"none","beats":[
+{"k":"text","text":"De mannen van Kirjat-Jearim halen de ark op. Eleazar krijgt de taak om haar te bewaken. Er gaan twintig jaar voorbij en Israël verlangt weer naar de HEER."},
+{"k":"text","text":"Samuël zegt: als jullie echt terugkomen, doe dan de vreemde goden weg en dien de HEER alleen. Dan zal Hij jullie redden van de Filistijnen."},
+{"k":"text","text":"Het volk doet de Baäls en de Astarten weg."},
+{"k":"ask","q":"Wat vraagt Samuël van het volk?","options":["Een groter leger verzamelen","De ark terugbrengen naar Silo","De andere goden wegdoen en alleen de HEER dienen"],"answer":2,"reply":"Terugkomen bij God is voor Samuël meer dan woorden: het is te zien aan wat ze doen."}]},
+{"title":"Samen in Mispa","ref":"1 Samuël 7:5-9","icon":"water","place":"Mizpa","visual":"none","beats":[
+{"k":"text","text":"Samuël roept heel Israël naar Mispa. Ze gieten water uit voor de HEER, ze vasten en zeggen: wij hebben tegen de HEER gezondigd."},
+{"k":"text","text":"De Filistijnen horen van de bijeenkomst en komen op hen af. De Israëlieten worden bang. Ze vragen Samuël om te blijven bidden."},
+{"k":"text","text":"Samuël offert een jong lam en roept tot de HEER. De HEER verhoort hem."},
+{"k":"ask","q":"Wat doet het volk als de Filistijnen komen?","options":["Het vraagt Samuël om voor hen tot God te blijven roepen","Het laat de ark naar het slagveld halen","Het vlucht meteen naar de bergen"],"answer":0,"reply":"In hoofdstuk 4 rekenden ze op de ark. Nu vragen ze om gebed tot de HEER zelf."}]},
+{"title":"De donder","ref":"1 Samuël 7:10-14","icon":"mountain","place":"Mizpa","visual":"none","beats":[
+{"k":"text","text":"Terwijl Samuël offert, vallen de Filistijnen aan. De HEER laat een zware donder klinken. De vijand raakt in paniek en Israël jaagt hen na."},
+{"k":"text","text":"Samuël zet een steen neer en noemt die Eben-Haëzer. Daarmee herinnert hij eraan wie geholpen heeft."},
+{"k":"verse","passage":{"chapter":7,"from":12,"to":12}},
+{"k":"text","text":"Zolang Samuël leeft, is de hand van de HEER tegen de Filistijnen. Israël krijgt steden terug."}]},
+{"title":"Samuël als richter","ref":"1 Samuël 7:15-17","icon":"road","place":"Rama","visual":"map","mapPlaces":["Bethel","Gilgal","Mizpa"],"beats":[
+{"k":"text","text":"Samuël is zijn hele leven richter. Dat is een leider die rechtspreekt."},
+{"k":"text","text":"Elk jaar reist hij langs Betel, Gilgal en Mispa. Daarna keert hij terug naar Rama, waar zijn huis is. Daar bouwt hij een altaar voor de HEER."}]}]},
+{"t":"map","stage":"Verhaallijn","title":"De plaatsen van Samuël","focus":["Kiriath-jearim","Mizpa","Rama"],"notes":{"Kiriath-jearim":"Hier blijft de ark (7:1-2).","Mizpa":"Hier belijdt het volk schuld en helpt de HEER tegen de vijand (7:5-11).","Rama":"Hier woont Samuël en bouwt hij een altaar (7:17)."},"tasks":[{"q":"Waar roept Samuël het volk bij elkaar?","place":"Mizpa","exp":"Heel Israël komt naar Mispa (7:5-6)."},{"q":"Waar staat het huis van Samuël?","place":"Rama","exp":"Na zijn rondreis keert Samuël terug naar Rama (7:17)."}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-1-samuel_7_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Het volk doet de vreemde goden weg","Het volk komt samen in Mispa","De HEER laat het donderen","Samuël zet een steen neer"],"exp":"Eerst de goden weg (4), dan Mispa (6), de donder (10) en de steen (12).","passage":{"chapter":7,"from":4,"to":12}},
+{"t":"read","stage":"Lezen","wise":"Zet dit stuk naast de nederlaag van hoofdstuk 4. Wat doet Israël nu anders voordat de strijd begint?","passages":[{"chapter":7,"from":3,"to":13}]},
+{"t":"mc","stage":"Begrip","id":"boek-1-samuel_7_steen","kind":"Meerkeuze","q":"Waarvoor zet Samuël de steen neer?","options":["Om de grens met de Filistijnen te bewaken","Om te onthouden dat de HEER geholpen heeft","Om de plek van zijn huis aan te wijzen"],"answer":1,"exp":"De steen is een herinnering: tot hier heeft de HEER geholpen (7:12).","passage":{"chapter":7,"from":12,"to":12}},
+{"t":"mc","stage":"Begrip","id":"boek-1-samuel_7_denk","kind":"Denkvraag","q":"Wie zorgt volgens dit hoofdstuk voor de overwinning?","options":["De HEER, die de vijand in paniek brengt","De mannen van Israël, door hun goede wapens","Eleazar, die de ark bewaakt"],"answer":0,"exp":"De HEER donderde over de Filistijnen; daarna pas jaagt Israël hen na (7:10-11).","passage":{"chapter":7,"from":10,"to":11}},
+{"t":"mc","stage":"Begrip","id":"boek-1-samuel_7_waar","kind":"Waar of onwaar","q":"Samuël blijft altijd in Rama en reist niet door het land.","options":["Waar","Onwaar"],"answer":1,"exp":"Ieder jaar reist hij langs Betel, Gilgal en Mispa, en daarna gaat hij terug naar Rama (7:16-17).","passage":{"chapter":7,"from":16,"to":17}},
+{"t":"match","stage":"Begrip","id":"boek-1-samuel_7_koppel","pairs":[["Kirjat-Jearim","hier blijft de ark"],["Mispa","hier zegt het volk dat het gezondigd heeft"],["Rama","hier heeft Samuël zijn huis"]],"exp":"Zie vers 1, vers 6 en vers 17.","passage":{"chapter":7,"from":1,"to":17}},
+{"t":"info","stage":"Verdieping","title":"Steen van de hulp","body":"Eben-Haëzer betekent: steen van de hulp. In hoofdstuk 4 verloor Israël bij een plaats die zo genoemd wordt. Nu klinkt die naam bij een teken van Gods hulp. Sommige uitleggers denken aan dezelfde plek, anderen aan een andere.","passages":[{"book":"1 Samuël","chapter":4,"from":1,"to":1}]},
+{"t":"reflect","stage":"Verdieping","q":"Samuël zette een steen neer om niet te vergeten. Aan welk moment van hulp in jouw leven zou jij zo'n teken geven?"}]}
