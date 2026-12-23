@@ -1,0 +1,312 @@
+{
+ "title": "Davids laatste raad",
+ "chapter": 2,
+ "book": "1 Koningen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een troon die nog wankelt",
+   "body": "Salomo is koning, maar oude ruzies zijn niet voorbij. Dit hoofdstuk is hard: er vallen doden. De schrijver vertelt het sober en laat zien hoe Salomo's macht vast komt te staan.",
+   "facts": [
+    {
+     "icon": "people",
+     "label": "Joab",
+     "value": "Davids legerleider, die Adonia steunde"
+    },
+    {
+     "icon": "house",
+     "label": "Abjathar",
+     "value": "Priester, ook aan de kant van Adonia"
+    },
+    {
+     "icon": "warning",
+     "label": "Simeï",
+     "value": "Een man die David ooit zwaar vervloekte"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-koningen_2_context",
+   "kind": "Meerkeuze",
+   "q": "Aan wiens kant stonden Joab en Abjathar in hoofdstuk 1?",
+   "options": [
+    "Aan de kant van Salomo",
+    "Aan de kant van niemand",
+    "Aan de kant van Adonia"
+   ],
+   "answer": 2,
+   "exp": "Zij hielpen Adonia toen hij koning wilde worden.",
+   "passage": {
+    "chapter": 1,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 1 Koningen 2",
+   "scenes": [
+    {
+     "title": "Een vader neemt afscheid",
+     "ref": "1 Koningen 2:1-12",
+     "icon": "heart",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "David voelt dat hij gaat sterven. Hij zegt tegen Salomo dat hij sterk moet zijn."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 2,
+        "from": 3,
+        "to": 3
+       }
+      },
+      {
+       "k": "text",
+       "text": "Daarna noemt David namen. Joab heeft in vredestijd twee legerleiders gedood. Simeï heeft David vervloekt. De zonen van Barzillai hebben hem juist geholpen en verdienen goedheid."
+      },
+      {
+       "k": "ask",
+       "q": "Wat noemt David als eerste, vóór alle namen?",
+       "options": [
+        "Leven zoals God het vraagt",
+        "Het leger groter maken",
+        "Een nieuw paleis bouwen"
+       ],
+       "answer": 0,
+       "reply": "David begint bij God: Salomo moet Zijn wegen gaan en Zijn geboden houden. Dan sterft David, na veertig jaar regeren."
+      }
+     ]
+    },
+    {
+     "title": "Een gevaarlijk verzoek",
+     "ref": "1 Koningen 2:13-25",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Adonia komt bij Bathseba. Hij zegt dat het koningschap eigenlijk voor hem was, maar dat de HEER het aan Salomo gaf."
+      },
+      {
+       "k": "text",
+       "text": "Hij vraagt of hij Abisag tot vrouw mag krijgen, de verzorgster van David. Bathseba brengt de vraag naar Salomo."
+      },
+      {
+       "k": "text",
+       "text": "Salomo ziet er een nieuwe greep naar de macht in. Hij zegt: vraag dan ook meteen het koningschap voor hem. Nog die dag wordt Adonia gedood."
+      },
+      {
+       "k": "ask",
+       "q": "Hoe begrijpt Salomo de vraag om Abisag?",
+       "options": [
+        "Als een teken van vrede tussen broers",
+        "Als een nieuwe poging om koning te worden",
+        "Als een manier om David te eren"
+       ],
+       "answer": 1,
+       "reply": "Salomo verbindt de vraag direct met het koningschap. Adonia was bovendien zijn oudere broer."
+      }
+     ]
+    },
+    {
+     "title": "Afrekening met het verleden",
+     "ref": "1 Koningen 2:26-35",
+     "icon": "warning",
+     "place": "Anathoth",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Abjathar mag blijven leven omdat hij de ark heeft gedragen en met David heeft geleden. Wel moet hij weg naar zijn akkers in Anathoth. Hij is geen priester meer van de HEER."
+      },
+      {
+       "k": "text",
+       "text": "Joab hoort dit en vlucht naar de tent van de HEER. Hij grijpt de hoornen van het altaar."
+      },
+      {
+       "k": "text",
+       "text": "Joab wil niet naar buiten komen en wordt daar gedood. Benaja neemt zijn plaats in bij het leger, Zadok die van Abjathar."
+      }
+     ]
+    },
+    {
+     "title": "Een grens voor Simeï",
+     "ref": "1 Koningen 2:36-46",
+     "icon": "road",
+     "place": "Gath",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Simeï moet in Jeruzalem blijven. Gaat hij de beek Kidron over, dan zal hij sterven. Simeï vindt dat goed."
+      },
+      {
+       "k": "text",
+       "text": "Na drie jaar lopen twee van zijn knechten weg naar Gath. Simeï haalt ze zelf terug."
+      },
+      {
+       "k": "text",
+       "text": "Salomo herinnert hem aan zijn eed en aan het kwaad tegen David. Simeï wordt gedood. Zo komt het koningschap stevig in Salomo's hand."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom gaat het mis met Simeï?",
+       "options": [
+        "Hij vervloekt Salomo opnieuw",
+        "Hij steunt een andere koning",
+        "Hij verlaat de stad en houdt zich niet aan zijn eed"
+       ],
+       "answer": 2,
+       "reply": "Hij had zelf ingestemd met de grens. Toen hij naar Gath ging, brak hij die."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-1-koningen_2_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "David geeft Salomo raad",
+    "Adonia vraagt om Abisag",
+    "Joab vlucht naar het altaar",
+    "Simeï reist naar Gath"
+   ],
+   "exp": "Eerst Davids woorden (verzen 1-9), dan Adonia (13-25), Joab (28-34) en jaren later Simeï (39-40).",
+   "passage": {
+    "chapter": 2,
+    "from": 1,
+    "to": 46
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "In het eerste stuk spreekt een stervende vader. Merk op wat hij zegt over trouw aan God en over de toekomst van zijn familie.",
+   "passages": [
+    {
+     "chapter": 2,
+     "from": 1,
+     "to": 4
+    },
+    {
+     "chapter": 2,
+     "from": 10,
+     "to": 12
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-koningen_2_belofte",
+   "kind": "Meerkeuze",
+   "q": "Wat hoort volgens David bij Gods belofte over de troon?",
+   "options": [
+    "Dat zijn zonen met hun hele hart voor God leven",
+    "Dat zijn zonen het grootste leger hebben",
+    "Dat zijn zonen elk jaar een feest houden"
+   ],
+   "answer": 0,
+   "exp": "David herhaalt Gods woord: zijn zonen moeten trouw voor Hem leven.",
+   "passage": {
+    "chapter": 2,
+    "from": 4,
+    "to": 4
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-koningen_2_waar",
+   "kind": "Waar of onwaar",
+   "q": "Salomo laat Abjathar op dezelfde manier doden als Joab.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Abjathar wordt weggestuurd naar Anathoth. Zijn leven wordt gespaard.",
+   "passage": {
+    "chapter": 2,
+    "from": 26,
+    "to": 27
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-koningen_2_barzillai",
+   "kind": "Meerkeuze",
+   "q": "Waarom moet Salomo goed zijn voor de zonen van Barzillai?",
+   "options": [
+    "Zij hielpen David toen hij op de vlucht was",
+    "Zij stonden aan de kant van Adonia",
+    "Zij bewaakten de ark in Anathoth"
+   ],
+   "answer": 0,
+   "exp": "David vergeet niet dat zij hem bijstonden toen hij vluchtte voor Absalom.",
+   "passage": {
+    "chapter": 2,
+    "from": 7,
+    "to": 7
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-koningen_2_koppel",
+   "pairs": [
+    [
+     "Bathseba",
+     "brengt een vraag bij de koning"
+    ],
+    [
+     "Benaja",
+     "wordt de nieuwe legerleider"
+    ],
+    [
+     "Zadok",
+     "komt in de plaats van Abjathar"
+    ]
+   ],
+   "exp": "Bathseba spreekt voor Adonia (vers 19). Benaja en Zadok krijgen nieuwe posten (35).",
+   "passage": {
+    "chapter": 2,
+    "from": 19,
+    "to": 35
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een oud woord over een priesterfamilie",
+   "body": "Bij het wegsturen van Abjathar verwijst de schrijver naar iets van veel vroeger. God had gezegd dat het huis van de priester Eli zijn plaats zou verliezen en dat Hij een trouwe priester zou geven.",
+   "passages": [
+    {
+     "book": "1 Samuël",
+     "chapter": 2,
+     "from": 31,
+     "to": 35
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Dit hoofdstuk kan vragen oproepen over recht, wraak en macht. Welke vraag blijft bij jou hangen?"
+  }
+ ]
+}

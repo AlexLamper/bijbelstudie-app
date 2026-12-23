@@ -1,0 +1,302 @@
+{
+ "title": "Een wijs hart",
+ "chapter": 3,
+ "book": "1 Koningen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Voor er een tempel is",
+   "body": "Er staat nog geen huis voor de HEER. Daarom offeren mensen op hoogten: offerplaatsen op heuvels. Salomo houdt van de HEER, maar offert daar ook.",
+   "facts": [
+    {
+     "icon": "mountain",
+     "label": "Gibeon",
+     "value": "Een plaats met een grote offerhoogte"
+    },
+    {
+     "icon": "family",
+     "label": "Huwelijk",
+     "value": "Salomo trouwt met de dochter van de farao, de koning van Egypte"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-koningen_3_context",
+   "kind": "Meerkeuze",
+   "q": "Waarom offert het volk nog op hoogten?",
+   "options": [
+    "De tempel is door vijanden afgebroken",
+    "Er is nog geen huis voor de HEER gebouwd",
+    "De koning heeft Jeruzalem verlaten"
+   ],
+   "answer": 1,
+   "exp": "De tempel moet nog gebouwd worden. Tot die tijd offert het volk op de hoogten.",
+   "passage": {
+    "chapter": 3,
+    "from": 2,
+    "to": 2
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 1 Koningen 3",
+   "scenes": [
+    {
+     "title": "Vraag maar",
+     "ref": "1 Koningen 3:1-9",
+     "icon": "star",
+     "place": "Gibeon",
+     "visual": "map",
+     "beats": [
+      {
+       "k": "text",
+       "text": "In Gibeon verschijnt de HEER 's nachts aan Salomo in een droom. God zegt dat Salomo mag vragen wat Hij hem zal geven."
+      },
+      {
+       "k": "text",
+       "text": "Salomo begint met dank: God is trouw geweest aan David. Zelf voelt hij zich als een jonge man die niet weet hoe hij het moet aanpakken, met een heel groot volk voor zich."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 3,
+        "from": 9,
+        "to": 9
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waarvoor wil Salomo een verstandig hart?",
+       "options": [
+        "Om goed recht te spreken over het volk",
+        "Om meer schatten te verzamelen",
+        "Om zijn vijanden te verslaan"
+       ],
+       "answer": 0,
+       "reply": "Hij wil goed en kwaad kunnen onderscheiden, zodat hij het volk rechtvaardig kan leiden."
+      }
+     ]
+    },
+    {
+     "title": "Meer dan gevraagd",
+     "ref": "1 Koningen 3:10-15",
+     "icon": "crown",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De vraag is goed in de ogen van de HEER. Salomo vroeg niet om een lang leven, rijkdom of de dood van vijanden."
+      },
+      {
+       "k": "text",
+       "text": "God geeft hem een wijs hart, en ook rijkdom en eer. Over een lang leven zegt God iets met een voorwaarde: als Salomo Zijn geboden houdt, zoals David deed."
+      },
+      {
+       "k": "text",
+       "text": "Salomo wordt wakker. In Jeruzalem gaat hij voor de ark staan, de kist van het verbond. Hij offert en geeft een maaltijd."
+      },
+      {
+       "k": "ask",
+       "q": "Wat geeft God waar Salomo niet om vroeg?",
+       "options": [
+        "Een nieuw leger",
+        "Een tweede troon",
+        "Rijkdom en eer"
+       ],
+       "answer": 2,
+       "reply": "Salomo krijgt wat hij vroeg en daarbovenop nog rijkdom en eer."
+      }
+     ]
+    },
+    {
+     "title": "Twee moeders, een kind",
+     "ref": "1 Koningen 3:16-22",
+     "icon": "family",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Twee vrouwen komen bij de koning. Ze zijn prostituees en wonen samen in een huis. Kort na elkaar kregen ze allebei een zoon."
+      },
+      {
+       "k": "text",
+       "text": "De eerste vertelt: het kind van de ander stierf in de nacht. Die ander verwisselde de kinderen terwijl ik sliep."
+      },
+      {
+       "k": "text",
+       "text": "De tweede zegt dat het niet waar is. Beiden beweren dat het levende kind van haar is. Getuigen zijn er niet."
+      }
+     ]
+    },
+    {
+     "title": "Het oordeel",
+     "ref": "1 Koningen 3:23-28",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Salomo laat een zwaard brengen en zegt dat het levende kind in tweeën gedeeld moet worden."
+      },
+      {
+       "k": "text",
+       "text": "De echte moeder kan dat niet aanzien. Ze wil het kind liever aan de ander geven dan het laten doden. De andere vrouw vindt delen goed."
+      },
+      {
+       "k": "text",
+       "text": "Nu weet de koning genoeg: het kind gaat naar de vrouw die het wil redden. Zij is de moeder. Heel Israël hoort ervan en ziet Gods wijsheid in hem."
+      },
+      {
+       "k": "ask",
+       "q": "Waaraan herkent Salomo de echte moeder?",
+       "options": [
+        "Aan haar liefde: zij geeft het kind liever weg dan dat het sterft",
+        "Aan haar verhaal: zij vertelt het langer dan de ander",
+        "Aan het kind: het lijkt het meest op haar"
+       ],
+       "answer": 0,
+       "reply": "Het zwaard was bedoeld om te zien wat er in hun hart leefde."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Verhaallijn",
+   "id": "boek-1-koningen_3_volgorde",
+   "q": "Zet de gebeurtenissen in de goede volgorde",
+   "items": [
+    "God spreekt Salomo aan in een droom",
+    "Salomo offert in Jeruzalem",
+    "Twee vrouwen komen met hun ruzie",
+    "Israël hoort van het oordeel"
+   ],
+   "exp": "De droom (vers 5), de offers (15), de rechtszaak (16) en daarna de reactie van het volk (28).",
+   "passage": {
+    "chapter": 3,
+    "from": 5,
+    "to": 28
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Kijk hoe Salomo over zichzelf praat voordat hij iets vraagt. Wat zegt dat over de vraag die daarna komt?",
+   "passages": [
+    {
+     "chapter": 3,
+     "from": 5,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-koningen_3_beeld",
+   "kind": "Meerkeuze",
+   "q": "Hoe ziet Salomo zichzelf als hij met God praat?",
+   "options": [
+    "Als een ervaren man die alles al weet",
+    "Als een jonge man die zijn taak niet goed aankan",
+    "Als een koning die geen hulp nodig heeft"
+   ],
+   "answer": 1,
+   "exp": "Hij voelt zich klein tegenover het grote volk dat hij moet leiden.",
+   "passage": {
+    "chapter": 3,
+    "from": 7,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-koningen_3_waar",
+   "kind": "Waar of onwaar",
+   "q": "Salomo wil het kind echt in tweeën laten delen.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Het kind gaat levend naar zijn moeder. Het bevel maakte zichtbaar wie om het kind gaf.",
+   "passage": {
+    "chapter": 3,
+    "from": 24,
+    "to": 27
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-koningen_3_lang",
+   "kind": "Meerkeuze",
+   "q": "Wat verbindt God aan de belofte van een lang leven?",
+   "options": [
+    "Dat Salomo elke dag in Gibeon offert",
+    "Dat Salomo Gods geboden houdt, zoals David",
+    "Dat Salomo zijn vijanden verslaat"
+   ],
+   "answer": 1,
+   "exp": "God zegt: als jij in Mijn wegen wandelt, zal Ik je dagen verlengen.",
+   "passage": {
+    "chapter": 3,
+    "from": 14,
+    "to": 14
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-koningen_3_koppel",
+   "pairs": [
+    [
+     "Gibeon",
+     "de droom van Salomo"
+    ],
+    [
+     "De ark",
+     "offers na het wakker worden"
+    ],
+    [
+     "Het zwaard",
+     "de proef bij de rechtszaak"
+    ]
+   ],
+   "exp": "Gibeon (vers 5), de ark (15) en het zwaard (24).",
+   "passage": {
+    "chapter": 3,
+    "from": 5,
+    "to": 24
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Recht voor mensen zonder aanzien",
+   "body": "De twee vrouwen staan laag in aanzien, toch luistert de koning zelf naar hen. Dat past bij de wet van Mozes: een rechter moet de kleine net zo goed horen als de grote, want het recht is van God.",
+   "passages": [
+    {
+     "book": "Deuteronomium",
+     "chapter": 1,
+     "from": 16,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Stel dat jou gezegd werd: vraag wat je wilt. Wat zou je kiezen, en waarom?"
+  }
+ ]
+}

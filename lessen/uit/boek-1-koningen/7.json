@@ -1,0 +1,277 @@
+{
+ "title": "De vakman uit Tyrus",
+ "chapter": 7,
+ "book": "1 Koningen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Twee bouwprojecten en een vakman",
+   "body": "Dit hoofdstuk gaat eerst over Salomo's eigen paleis. Daarna krijgt een kopergieter de hoofdrol. Hij heet Hiram, net als de koning van Tyrus, maar het is een ander.",
+   "facts": [
+    {
+     "icon": "crown",
+     "label": "Paleis",
+     "value": "Zalen en huizen voor de koning, met dertien jaar bouwtijd"
+    },
+    {
+     "icon": "family",
+     "label": "Hiram",
+     "value": "Zoon van een weduwe uit Naftali en een vader uit Tyrus"
+    },
+    {
+     "icon": "star",
+     "label": "Koper",
+     "value": "Sommige vertalingen zeggen brons"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-koningen_7_context",
+   "kind": "Wie is het?",
+   "q": "Hij is de zoon van een weduwe en kan heel goed met koper werken. Wie is het?",
+   "options": [
+    "Adoniram, het hoofd van de werkers",
+    "Hiram, de vakman uit Tyrus",
+    "Hiram, de koning van Tyrus"
+   ],
+   "answer": 1,
+   "exp": "Salomo laat deze vakman halen. De naam is dezelfde als die van de koning, maar de persoon niet.",
+   "passage": {
+    "chapter": 7,
+    "from": 13,
+    "to": 14
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 1 Koningen 7",
+   "scenes": [
+    {
+     "title": "Het paleis",
+     "ref": "1 Koningen 7:1-12",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Salomo bouwt dertien jaar aan zijn eigen huis. Het hoofdstuk hiervoor noemde zeven jaar voor de tempel."
+      },
+      {
+       "k": "text",
+       "text": "Er komt een groot Huis van het Woud van Libanon, vol pilaren van ceder. Ook een troonzaal waar Salomo rechtspreekt, en een huis voor de dochter van de farao."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet Salomo in de troonzaal?",
+       "options": [
+        "Hij spreekt er recht",
+        "Hij brengt er offers",
+        "Hij bewaart er de ark"
+       ],
+       "answer": 0,
+       "reply": "De zaal van de troon is ook de zaal van het recht. Over het lange bouwen geeft de schrijver geen oordeel."
+      }
+     ]
+    },
+    {
+     "title": "Twee pilaren met een naam",
+     "ref": "1 Koningen 7:13-22",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Hiram giet twee hoge koperen pilaren. Bovenop komen kapitelen, versierde koppen, met vlechtwerk, lelies en granaatappels."
+      },
+      {
+       "k": "text",
+       "text": "Ze komen bij de ingang van de tempel. De rechter heet Jachin, de linker Boaz."
+      },
+      {
+       "k": "text",
+       "text": "Die namen worden vaak uitgelegd als: Hij maakt vast, en: in Hem is kracht."
+      }
+     ]
+    },
+    {
+     "title": "Water en wagens",
+     "ref": "1 Koningen 7:23-39",
+     "icon": "water",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Dan komt de zee: een heel groot rond waterbekken van koper. Het rust op twaalf runderen die naar alle kanten kijken."
+      },
+      {
+       "k": "text",
+       "text": "Er komen ook tien onderstellen op wielen, versierd met leeuwen, runderen en cherubs. Op elk onderstel staat een wasbekken."
+      },
+      {
+       "k": "ask",
+       "q": "Wat is de zee in de tempel?",
+       "options": [
+        "Een schilderij van de Middellandse Zee",
+        "Een heel groot bekken voor water",
+        "Een vijver in de tuin van het paleis"
+       ],
+       "answer": 1,
+       "reply": "De naam klinkt groot, en dat is het bekken ook. Het staat bij het huis van de HEER."
+      }
+     ]
+    },
+    {
+     "title": "Alles afgemaakt",
+     "ref": "1 Koningen 7:40-51",
+     "icon": "star",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Hiram maakt ook potten, scheppen en schalen. Het koper wordt gegoten in de vlakte van de Jordaan. Het is zoveel dat niemand het weegt."
+      },
+      {
+       "k": "text",
+       "text": "Voor binnen komen voorwerpen van goud: het altaar, de tafel voor de toonbroden en de kandelaren."
+      },
+      {
+       "k": "text",
+       "text": "Toonbroden zijn broden die voor God klaarliggen. Ten slotte brengt Salomo het zilver en goud dat David heiligde in de schatkamers."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom wordt het koper niet gewogen?",
+       "options": [
+        "De weegschaal is nog niet gemaakt",
+        "Salomo wil het geheimhouden",
+        "Er is veel te veel van"
+       ],
+       "answer": 2,
+       "reply": "De enorme hoeveelheid laat zien hoe rijk alles is uitgevoerd."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Probeer de pilaren voor je te zien terwijl je leest. Welke versiering komt uit de tuin en niet uit de werkplaats?",
+   "passages": [
+    {
+     "chapter": 7,
+     "from": 13,
+     "to": 22
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-koningen_7_pilaren",
+   "kind": "Meerkeuze",
+   "q": "Waar zet Hiram de pilaren Jachin en Boaz neer?",
+   "options": [
+    "Bij de ingang van de tempel",
+    "In de troonzaal van het paleis",
+    "Langs de weg naar de Jordaan"
+   ],
+   "answer": 0,
+   "exp": "Ze staan in de voorhal van de tempel, een rechts en een links.",
+   "passage": {
+    "chapter": 7,
+    "from": 21,
+    "to": 21
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-koningen_7_waar",
+   "kind": "Waar of onwaar",
+   "q": "De bouw van Salomo's eigen huis duurt langer dan die van de tempel.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 0,
+   "exp": "Het paleis kost dertien jaar, de tempel zeven. De tekst noemt beide, zonder er iets over te zeggen.",
+   "passage": {
+    "chapter": 7,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-koningen_7_goud",
+   "kind": "Meerkeuze",
+   "q": "Waarvan zijn de voorwerpen voor binnen in de tempel, zoals het altaar en de tafel?",
+   "options": [
+    "Van cederhout zonder versiering",
+    "Van steen uit de Libanon",
+    "Van goud"
+   ],
+   "answer": 2,
+   "exp": "Het koperwerk komt van Hiram. Voor binnen noemt de tekst voorwerpen van goud.",
+   "passage": {
+    "chapter": 7,
+    "from": 48,
+    "to": 50
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-koningen_7_koppel",
+   "pairs": [
+    [
+     "De zee",
+     "rust op twaalf runderen"
+    ],
+    [
+     "De onderstellen",
+     "hebben wielen"
+    ],
+    [
+     "De tafel",
+     "is voor de toonbroden"
+    ]
+   ],
+   "exp": "De zee (vers 25), de onderstellen (30) en de tafel (48).",
+   "passage": {
+    "chapter": 7,
+    "from": 25,
+    "to": 48
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Wat er later mee gebeurt",
+   "body": "De eerste lezers wisten hoe het afliep. De Babyloniërs braken later de pilaren en de zee in stukken en namen het koper mee. Zo lezen zij dit verslag als herinnering aan wat verloren ging.",
+   "passages": [
+    {
+     "book": "2 Koningen",
+     "chapter": 25,
+     "from": 13,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Hiram gebruikt zijn vakmanschap voor het huis van God. Welke vaardigheid van jou zou je voor iets goeds willen inzetten?"
+  }
+ ]
+}

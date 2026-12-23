@@ -1,0 +1,26 @@
+{"title":"De zachte knecht","chapter":42,"book":"Jesaja","steps":[
+ {"t":"info","stage":"Context","title":"Een knecht met een taak","body":"Dit hoofdstuk begint met het eerste van vier liederen over de knecht van de HEER. Wie die knecht is, lezen mensen verschillend: het volk Israël, een profeet of de Messias, de beloofde redder.","facts":[{"icon":"people","label":"Knecht","value":"Iemand die in dienst staat van een heer en zijn werk doet"},{"icon":"scroll","label":"Recht","value":"Dat alles gaat zoals God het goed en eerlijk vindt"}]},
+ {"t":"mc","stage":"Context","id":"boek-jesaja_42_context","kind":"Waar of onwaar","q":"Alle lezers zijn het erover eens wie de knecht in dit hoofdstuk is.","options":["Waar","Onwaar"],"answer":1,"exp":"Daarover wordt verschillend gedacht. Het helpt om eerst te kijken wat de knecht doet.","passage":{"chapter":42,"from":1,"to":4}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jesaja 42","scenes":[
+  {"title":"Stil en trouw","ref":"Jesaja 42:1-4","icon":"dove","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God wijst zijn knecht aan. Hij is blij met hem en geeft hem zijn Geest. De knecht brengt recht aan de volken."},
+   {"k":"text","text":"Hij schreeuwt niet op straat. Een geknakte rietstengel breekt hij niet, een smeulende lont dooft hij niet. Toch geeft hij niet op."},
+   {"k":"ask","q":"Hoe gaat de knecht om met wat zwak en bijna kapot is?","options":["Hij ruimt het snel op","Hij gaat er voorzichtig mee om","Hij laat het aan anderen over"],"answer":1,"reply":"Het geknakte riet en de zwakke vlam zijn bij hem veilig."}]},
+  {"title":"Licht voor de volken","ref":"Jesaja 42:5-9","icon":"star","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De Maker van hemel en aarde spreekt zelf. Hij roept de knecht, houdt zijn hand vast en maakt hem een licht voor de volken."},
+   {"k":"text","text":"Blinde ogen gaan open en gevangenen komen vrij uit het donker. God deelt zijn eer niet met godenbeelden."}]},
+  {"title":"Een nieuw lied","ref":"Jesaja 42:10-17","icon":"crowd","place":"Kedar","visual":"none","beats":[
+   {"k":"text","text":"De hele wereld mag zingen: zeevaarders, verre kusten, de dorpen van Kedar en mensen in de bergen."},
+   {"k":"text","text":"God heeft lang gezwegen, maar nu komt Hij in actie als een held. Blinden leidt Hij op wegen die ze niet kennen. Wie op beelden vertrouwt, komt beschaamd uit."},
+   {"k":"ask","q":"Waarom klinkt er een nieuw lied?","options":["Omdat God in actie komt en mensen leidt","Omdat de knecht koning van Kedar wordt","Omdat de godenbeelden hebben geholpen"],"answer":0,"reply":"Na lang zwijgen grijpt God in, en Hij laat de blinden niet in de steek."}]},
+  {"title":"Een blinde knecht","ref":"Jesaja 42:18-25","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu klinkt het anders. Ook hier is sprake van een knecht, maar die is blind en doof: hij ziet veel en let er niet op."},
+   {"k":"text","text":"Het gaat over een volk dat is beroofd en opgesloten. Het lied zegt eerlijk waarom: ze zondigden tegen de HEER en luisterden niet naar zijn wet."},
+   {"k":"verse","passage":{"chapter":42,"from":24,"to":24}}]}]},
+ {"t":"read","stage":"Lezen","wise":"Lees de twee stukken na elkaar. Vergelijk de knecht uit het begin met de knecht die later blind en doof heet.","passages":[{"chapter":42,"from":1,"to":9},{"chapter":42,"from":18,"to":22}]},
+ {"t":"mc","stage":"Begrip","id":"boek-jesaja_42_licht","kind":"Meerkeuze","q":"Voor wie is de taak van de knecht bedoeld?","options":["Alleen voor de priesters","Ook voor de andere volken","Alleen voor rijke mensen"],"answer":1,"exp":"Hij brengt recht aan de volken en is een licht voor hen.","passage":{"chapter":42,"from":6,"to":7}},
+ {"t":"mc","stage":"Begrip","id":"boek-jesaja_42_blind","kind":"Meerkeuze","q":"Wat bedoelt het lied als het een knecht blind en doof noemt?","options":["Hij kan door ouderdom niet meer werken","Hij weigert goed te kijken en te luisteren","Hij woont te ver weg om het nieuws te horen"],"answer":1,"exp":"Hij ziet veel en hoort wel, maar neemt het niet ter harte.","passage":{"chapter":42,"from":19,"to":20}},
+ {"t":"mc","stage":"Begrip","id":"boek-jesaja_42_denk","kind":"Denkvraag","q":"Waarom past bij de eerste knecht het woord zacht, en toch ook sterk?","options":["Hij spaart het zwakke en houdt vol tot er recht is","Hij schreeuwt hard en breekt alles wat krom is","Hij zwijgt altijd en doet verder niets"],"answer":0,"exp":"Hij verheft zijn stem niet op straat, maar geeft ook niet op.","passage":{"chapter":42,"from":2,"to":4}},
+ {"t":"match","stage":"Begrip","id":"boek-jesaja_42_koppel","pairs":[["Geknakt riet","Wordt niet gebroken"],["Gevangenen","Komen uit het donker"],["Zeevaarders","Zingen een nieuw lied"]],"exp":"Zo gaat het in dit hoofdstuk met deze drie.","passage":{"chapter":42,"from":3,"to":10}},
+ {"t":"info","stage":"Verdieping","title":"Mattheüs leest dit lied","body":"Jezus geneest veel mensen en wil niet dat ze rondvertellen wie Hij is. Mattheüs ziet daarin de woorden over de stille knecht uitkomen en haalt ze aan.","passages":[{"book":"Mattheüs","chapter":12,"from":15,"to":21}]},
+ {"t":"reflect","stage":"Verdieping","q":"Misschien voel jij je weleens als een geknakte rietstengel, of ken je iemand die zo is. Wat zegt dit lied jou dan?"}]}

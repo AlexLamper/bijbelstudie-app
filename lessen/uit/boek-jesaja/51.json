@@ -1,0 +1,28 @@
+{"title":"Kijk naar de rots","chapter":51,"book":"Jesaja","steps":[
+{"t":"info","stage":"Context","title":"Troost voor wie klein is geworden","body":"Sion ligt in puin en het volk voelt zich klein en bang. God wijst eerst terug, dan vooruit. Steeds klinkt een oproep: luister, kijk, word wakker.","facts":[{"icon":"family","label":"Abraham en Sara","value":"De eerste vader en moeder van het volk"},{"icon":"house","label":"Sion","value":"Jeruzalem, dat verwoest is"},{"icon":"water","label":"Beker","value":"Hier een beeld voor Gods boosheid die je moet ondergaan"}]},
+{"t":"mc","stage":"Context","id":"boek-jesaja_51_context","kind":"Meerkeuze","q":"Wie zijn Abraham en Sara voor het volk?","options":["De laatste koning en koningin","De eerste vader en moeder","Twee priesters uit Babel"],"answer":1,"exp":"Met hen begint het verhaal van het volk. Daarom wijst God naar hen.","passage":{"chapter":51,"from":2,"to":2}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jesaja 51","scenes":[
+{"title":"Kijk waar je vandaan komt","ref":"Jesaja 51:1-3","icon":"mountain","place":null,"visual":"none","beats":[
+{"k":"text","text":"God spreekt mensen aan die Hem zoeken. Kijk naar de rots waaruit jullie zijn gehakt, zegt Hij: Abraham en Sara."},
+{"k":"text","text":"Abraham was maar alleen toen God hem riep. Toch maakte God hem tot veel mensen."},
+{"k":"text","text":"Zo zal God ook Sion troosten. Haar woestijn wordt als Eden, de tuin van God, met blijdschap en zang."},
+{"k":"ask","q":"Waarom noemt God dat Abraham alleen was?","options":["Om te laten zien dat God uit weinig veel kan maken","Om te zeggen dat alleen zijn het beste is","Om het volk te verwijten dat het te groot is"],"answer":0,"reply":"Wie nu met weinigen is, hoeft daarom de hoop niet op te geven."}]},
+{"title":"Wat blijft","ref":"Jesaja 51:4-8","icon":"star","place":null,"visual":"none","beats":[
+{"k":"text","text":"Gods recht wordt een licht voor de volken. Zijn redding is dichtbij."},
+{"k":"text","text":"De hemel verdwijnt als rook en de aarde slijt als een kleed. Maar Gods redding blijft voor altijd."},
+{"k":"text","text":"Wees daarom niet bang voor de spot van mensen. Zij vergaan als kleren die door motten worden opgegeten."}]},
+{"title":"Word wakker","ref":"Jesaja 51:9-16","icon":"water","place":null,"visual":"none","beats":[
+{"k":"text","text":"Nu roept het volk tot God: word wakker, zoals vroeger. U maakte de zee droog, zodat de bevrijden erdoor konden gaan. Rahab is een beeld voor een grote vijand."},
+{"k":"text","text":"God antwoordt: Ik ben het die jullie troost. Waarom ben je bang voor een mens die sterft, en vergeet je je Maker?"},
+{"k":"ask","q":"Wat is volgens God het probleem met die angst?","options":["Het volk bidt te vaak om hulp","Het volk kent de vijand niet goed","Het volk vergeet Wie hen gemaakt heeft"],"answer":2,"reply":"De verdrukker lijkt groot, maar de Maker van hemel en aarde is groter."}]},
+{"title":"De beker afgenomen","ref":"Jesaja 51:17-23","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"Ook Jeruzalem moet wakker worden. De stad heeft een beker van boosheid leeggedronken en is als dronken. Niemand van haar kinderen kan haar leiden."},
+{"k":"text","text":"Dan komt de troost: God neemt de beker uit haar hand. Ze hoeft er niet meer uit te drinken."},
+{"k":"text","text":"De beker gaat naar hen die haar vertrapten."}]}]},
+{"t":"read","stage":"Lezen","wise":"Tel hoe vaak iemand hier wordt opgeroepen om wakker te worden, te luisteren of te kijken. Wie roept, en wie wordt geroepen?","passages":[{"chapter":51,"from":1,"to":6},{"chapter":51,"from":9,"to":16}]},
+{"t":"mc","stage":"Begrip","id":"boek-jesaja_51_blijft","kind":"Meerkeuze","q":"Wat blijft bestaan, ook als hemel en aarde vergaan?","options":["De macht van de verdrukker","Gods redding en gerechtigheid","De muren van de oude stad"],"answer":1,"exp":"Vers 6 stelt de vergankelijke wereld tegenover Gods blijvende redding.","passage":{"chapter":51,"from":6,"to":6}},
+{"t":"mc","stage":"Begrip","id":"boek-jesaja_51_zee","kind":"Denkvraag","q":"Waarom herinnert het volk God aan het droogmaken van de zee?","options":["Ze hopen dat Hij opnieuw redt zoals toen","Ze willen weten hoe diep de zee was","Ze vragen Hem om nooit meer in te grijpen"],"answer":0,"exp":"Ze bidden dat Gods arm ontwaakt zoals in vroeger dagen (vers 9-11).","passage":{"chapter":51,"from":9,"to":11}},
+{"t":"match","stage":"Begrip","id":"boek-jesaja_51_koppel","pairs":[["Woestijn van Sion","wordt als Eden"],["Hemel","verdwijnt als rook"],["Spotters","vergaan als door motten"]],"exp":"Eden (vers 3), rook (vers 6) en motten (vers 8).","passage":{"chapter":51,"from":3,"to":8}},
+{"t":"mc","stage":"Begrip","id":"boek-jesaja_51_beker","kind":"Waar of onwaar","q":"Aan het einde neemt God de beker uit de hand van Jeruzalem.","options":["Waar","Onwaar"],"answer":0,"exp":"Zij hoeft er niet meer uit te drinken (vers 22).","passage":{"chapter":51,"from":22,"to":23}},
+{"t":"info","stage":"Verdieping","title":"Door de zee","body":"Vers 10 denkt aan de uittocht uit Egypte. De zee week en het volk liep over droog land. Dat oude verhaal wordt hier een reden om opnieuw te hopen.","passages":[{"book":"Exodus","chapter":14,"from":21,"to":22}]},
+{"t":"reflect","stage":"Verdieping","q":"God laat het volk terugkijken om weer vooruit te durven. Welke herinnering geeft jou moed als iets moeilijk is?"}]}

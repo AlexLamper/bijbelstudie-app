@@ -1,0 +1,315 @@
+{
+ "title": "Troost en ernst tot slot",
+ "chapter": 66,
+ "book": "Jesaja",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Het laatste hoofdstuk",
+   "body": "Hier eindigt het boek Jesaja. De grote lijnen komen nog eens samen: wie God zoekt, troost voor Jeruzalem, de volken en een ernstig oordeel.",
+   "facts": [
+    {
+     "icon": "house",
+     "label": "Tempel",
+     "value": "Het huis in Jeruzalem waar God werd geëerd"
+    },
+    {
+     "icon": "heart",
+     "label": "Troost",
+     "value": "God vergelijkt zich met een moeder"
+    },
+    {
+     "icon": "people",
+     "label": "De volken",
+     "value": "Ook zij zullen Gods glorie zien"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jesaja_66_context",
+   "kind": "Meerkeuze",
+   "q": "Wat gebeurt er in dit laatste hoofdstuk?",
+   "options": [
+    "Er volgt een lijst met koningen van Juda",
+    "Grote lijnen van het boek komen samen",
+    "Er wordt een nieuw paleis beschreven"
+   ],
+   "answer": 1,
+   "exp": "Onder meer troost voor Jeruzalem, de volken en het oordeel komen nog eens terug.",
+   "passage": {
+    "chapter": 66,
+    "from": 1,
+    "to": 24
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jesaja 66",
+   "scenes": [
+    {
+     "title": "Te groot voor een huis",
+     "ref": "Jesaja 66:1-4",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt: de hemel is mijn troon en de aarde mijn voetbank. Wat voor huis zou je voor Mij kunnen bouwen? Hij heeft alles zelf gemaakt."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 66,
+        "from": 2,
+        "to": 2
+       }
+      },
+      {
+       "k": "text",
+       "text": "Offers zonder gehoorzaam hart wijst Hij af. Wie zo offert en zijn eigen weg kiest, doet iets wat God verafschuwt."
+      },
+      {
+       "k": "ask",
+       "q": "Naar wie kijkt God met aandacht?",
+       "options": [
+        "Naar wie het grootste offer brengt",
+        "Naar wie nederig is en ontzag heeft voor zijn woord",
+        "Naar wie het mooiste huis bouwt"
+       ],
+       "answer": 1,
+       "reply": "Niet het gebouw of het offer staat voorop, maar een hart dat luistert."
+      }
+     ]
+    },
+    {
+     "title": "Getroost als een kind",
+     "ref": "Jesaja 66:5-14",
+     "icon": "family",
+     "place": "Jeruzalem",
+     "visual": "photo",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Wie voor Gods woord beeft, wordt door eigen volksgenoten gehaat. God zegt dat zij vreugde zullen zien."
+      },
+      {
+       "k": "text",
+       "text": "Sion krijgt ineens kinderen, alsof een heel volk op een dag geboren wordt. Wie om Jeruzalem treurde, mag nu blij zijn."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 66,
+        "from": 13,
+        "to": 13
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Met wie vergelijkt God zichzelf als Hij over troost spreekt?",
+       "options": [
+        "Met een moeder die haar kind troost",
+        "Met een rechter die een straf oplegt",
+        "Met een koopman die goud brengt"
+       ],
+       "answer": 0,
+       "reply": "Het is een heel tedere vergelijking. God wil troosten van dichtbij."
+      }
+     ]
+    },
+    {
+     "title": "Vuur en oordeel",
+     "ref": "Jesaja 66:15-17",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De HEER komt met vuur om recht te doen over alle mensen. Wie zich tegen Hem keert met verboden praktijken, gaat ten onder."
+      },
+      {
+       "k": "text",
+       "text": "Zo eindigt het boek niet alleen zacht. Dezelfde God die troost, neemt het kwaad ernstig."
+      }
+     ]
+    },
+    {
+     "title": "Alle volken komen",
+     "ref": "Jesaja 66:18-24",
+     "icon": "road",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God verzamelt alle volken. Boden gaan naar verre landen om over zijn glorie te vertellen."
+      },
+      {
+       "k": "text",
+       "text": "God kiest priesters en Levieten, helpers in de tempel. Veel uitleggers denken: ook uit de volken. Alle mensen komen Hem aanbidden."
+      },
+      {
+       "k": "text",
+       "text": "Het slotvers is heel ernstig: men ziet het lot van wie tegen God in opstand kwamen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-jesaja_66_volgorde",
+   "q": "Zet de stappen van het hoofdstuk in de goede volgorde",
+   "items": [
+    "De hemel is Gods troon",
+    "Jeruzalem wordt getroost",
+    "De HEER komt met vuur",
+    "Boden gaan naar verre volken"
+   ],
+   "exp": "Eerst Gods grootheid (1-4), dan de troost (5-14), het oordeel (15-17) en de volken (18-24).",
+   "passage": {
+    "chapter": 66,
+    "from": 1,
+    "to": 24
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Lees de twee stukken na elkaar. Het eerste gaat over Gods grootheid, het tweede over zijn tederheid.",
+   "passages": [
+    {
+     "chapter": 66,
+     "from": 1,
+     "to": 2
+    },
+    {
+     "chapter": 66,
+     "from": 10,
+     "to": 14
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jesaja_66_troon",
+   "kind": "Meerkeuze",
+   "q": "Wat bedoelt God met de hemel als troon en de aarde als voetbank?",
+   "options": [
+    "Hij is te groot om in een gebouw te passen",
+    "Hij wil alleen nog in de hemel gediend worden",
+    "Hij heeft een groter paleis op aarde nodig"
+   ],
+   "answer": 0,
+   "exp": "Alles is door Hem gemaakt. Geen huis kan Hem omvatten.",
+   "passage": {
+    "chapter": 66,
+    "from": 1,
+    "to": 2
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jesaja_66_koppel",
+   "pairs": [
+    [
+     "De hemel",
+     "Gods troon"
+    ],
+    [
+     "De aarde",
+     "Gods voetbank"
+    ],
+    [
+     "Een moeder",
+     "beeld van Gods troost"
+    ]
+   ],
+   "exp": "De eerste twee tonen Gods grootheid (1), de moeder zijn tederheid (13).",
+   "passage": {
+    "chapter": 66,
+    "from": 1,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jesaja_66_waar",
+   "kind": "Waar of onwaar",
+   "q": "Volgens dit hoofdstuk is Gods glorie alleen voor Israël te zien.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "God verzamelt alle volken en stuurt boden naar verre landen.",
+   "passage": {
+    "chapter": 66,
+    "from": 18,
+    "to": 19
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jesaja_66_moeder",
+   "kind": "Meerkeuze",
+   "q": "Wat mogen de mensen doen die om Jeruzalem treurden?",
+   "options": [
+    "Een tweede stad gaan bouwen",
+    "Blij zijn met haar en troost vinden",
+    "Voorgoed uit de stad vertrekken"
+   ],
+   "answer": 1,
+   "exp": "Wie met de stad meeleefde, mag nu ook delen in haar vreugde.",
+   "passage": {
+    "chapter": 66,
+    "from": 10,
+    "to": 11
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Niet in een huis van mensen",
+   "body": "Stefanus haalt het begin van dit hoofdstuk aan voor de Joodse raad. Hij wil zeggen dat de Allerhoogste niet vastzit aan een gebouw dat mensen maken.",
+   "passages": [
+    {
+     "book": "Handelingen",
+     "chapter": 7,
+     "from": 48,
+     "to": 50
+    }
+   ]
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een ernstig slot",
+   "body": "Jezus gebruikt woorden uit het laatste vers als Hij waarschuwt voor het oordeel. Over wat dit precies inhoudt, denken christenen verschillend.",
+   "passages": [
+    {
+     "book": "Markus",
+     "chapter": 9,
+     "from": 47,
+     "to": 48
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Jesaja eindigt met troost en met ernst. Welke van de twee blijft bij jou het meest hangen, en waarom?"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{"title":"Slecht nieuws voor twee koningen","chapter":14,"book":"1 Koningen","steps":[
+{"t":"info","stage":"Context","title":"Noord en zuid","body":"Het rijk is verdeeld. Jerobeam regeert in het noorden, dat Israël heet. Rehabeam regeert in het zuiden, dat Juda heet. In dit hoofdstuk gaat het met beiden niet goed.","facts":[{"icon":"people","label":"Ahia","value":"De profeet die Jerobeam het koningschap aankondigde"},{"icon":"heal","label":"Abia","value":"De zieke zoon van Jerobeam"}]},
+{"t":"mc","stage":"Context","id":"boek-1-koningen_14_context","kind":"Meerkeuze","q":"Over welk deel regeert Rehabeam?","options":["Over Israël in het noorden","Over Juda in het zuiden","Over Egypte"],"answer":1,"exp":"Rehabeam, de zoon van Salomo, is koning van Juda.","passage":{"chapter":14,"from":21,"to":21}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door 1 Koningen 14","scenes":[
+{"title":"Een vermomming","ref":"1 Koningen 14:1-6","icon":"search","place":"Silo","visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Jerobeams zoon is ziek. Hij stuurt zijn vrouw vermomd naar de profeet Ahia, om te horen hoe het met het kind zal gaan."},
+{"k":"text","text":"Ahia is oud en kan niet meer zien. Maar de HEER heeft hem al verteld wie er komt. Hij herkent haar nog voor zij iets zegt."},
+{"k":"ask","q":"Helpt de vermomming?","options":["Nee, God had Ahia al verteld wie zij is","Ja, Ahia denkt dat zij een vreemde is"],"answer":0,"reply":"Voor God kun je je niet verbergen achter andere kleren."}]},
+{"title":"Een harde boodschap","ref":"1 Koningen 14:7-20","icon":"warning","place":null,"visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"God had Jerobeam koning gemaakt. Maar hij was niet zoals David. Hij maakte andere goden en beelden en keerde God de rug toe."},
+{"k":"text","text":"Zijn koningshuis zal verdwijnen. Ook Israël zal ooit uit het land worden weggevoerd."},
+{"k":"text","text":"Het kind zal sterven. Alleen hij van Jerobeams huis komt in een graf, omdat God iets goeds in hem zag. Zo gebeurt het als de moeder thuiskomt."},
+{"k":"text","text":"Jerobeam sterft later. Zijn zoon Nadab volgt hem op."},
+{"k":"ask","q":"Wat wordt er over het zieke kind gezegd?","options":["Dat God iets goeds in hem vond","Dat hij later koning wordt","Dat hij schuld heeft aan de kalveren"],"answer":0,"reply":"Midden in het oordeel ziet God wat goed is in deze jongen."}]},
+{"title":"Juda doet ook kwaad","ref":"1 Koningen 14:21-24","icon":"mountain","place":"Jeruzalem","visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Ook in het zuiden gaat het mis. Juda maakt offerplaatsen en heilige zuilen op heuvels en onder bomen."},
+{"k":"text","text":"Zij nemen de slechte gewoonten over van de volken die voor hen in het land woonden."}]},
+{"title":"Goud wordt koper","ref":"1 Koningen 14:25-31","icon":"crown","place":"Jeruzalem","visual":"none","mapPlaces":[],"beats":[
+{"k":"text","text":"Koning Sisak van Egypte valt Jeruzalem aan. Hij neemt de schatten uit de tempel en het paleis mee, ook Salomo's gouden schilden."},
+{"k":"text","text":"Rehabeam laat er koperen schilden voor in de plaats maken. Later sterft hij, en zijn zoon Abiam volgt hem op."},
+{"k":"ask","q":"Wat komt er in plaats van de gouden schilden?","options":["Nieuwe gouden schilden","Schilden van koper","Helemaal niets"],"answer":1,"reply":"Het lijkt nog wat, maar de glans van Salomo is verdwenen."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-1-koningen_14_volgorde","q":"Zet op volgorde","items":["Jerobeams vrouw gaat naar Ahia","Ahia spreekt de boodschap uit","Het kind sterft","Sisak neemt de schatten mee"],"exp":"Eerst het verhaal over Israël, daarna over Juda.","passage":{"chapter":14,"from":1,"to":28}},
+{"t":"read","stage":"Lezen","wise":"Let op het begin van Gods woorden: wat heeft Hij voor Jerobeam gedaan, en wat deed Jerobeam ermee?","passages":[{"chapter":14,"from":6,"to":13}]},
+{"t":"mc","stage":"Begrip","id":"boek-1-koningen_14_verwijt","kind":"Meerkeuze","q":"Wat verwijt God Jerobeam?","options":["Dat hij te weinig steden bouwde","Dat hij andere goden maakte en God de rug toekeerde","Dat hij zijn zoon niet liet genezen"],"answer":1,"exp":"Jerobeam kreeg veel van God, maar liet Hem los.","passage":{"chapter":14,"from":9,"to":9}},
+{"t":"mc","stage":"Begrip","id":"boek-1-koningen_14_waar","kind":"Waar of onwaar","q":"In dit hoofdstuk blijft Juda trouw aan de HEER, anders dan Israël.","options":["Waar","Onwaar"],"answer":1,"exp":"Ook Juda doet wat kwaad is in de ogen van de HEER.","passage":{"chapter":14,"from":22,"to":23}},
+{"t":"match","stage":"Begrip","id":"boek-1-koningen_14_koppel","pairs":[["Ahia","Profeet die niet meer kan zien"],["Sisak","Koning die de schatten wegneemt"],["Nadab","Volgt Jerobeam op"]],"exp":"Een profeet, een vijandige koning en een troonopvolger.","passage":{"chapter":14,"from":4,"to":26}},
+{"t":"mc","stage":"Begrip","id":"boek-1-koningen_14_denk","kind":"Denkvraag","q":"Wat laten de koperen schilden vooral zien?","options":["Dat koper toen meer waard was dan goud","Dat het rijk veel van zijn glans heeft verloren","Dat Rehabeam sterker werd dan Salomo"],"answer":1,"exp":"Goud maakt plaats voor iets goedkopers. De bloeitijd is voorbij.","passage":{"chapter":14,"from":26,"to":27}},
+{"t":"info","stage":"Verdieping","title":"Het andere verslag","body":"2 Kronieken vertelt ook over Sisak. Daar zegt een profeet dat Juda God verlaten heeft. Als de leiders en de koning zich klein maken voor God, wordt Jeruzalem niet verwoest.","passages":[{"book":"2 Kronieken","chapter":12,"from":5,"to":8}]},
+{"t":"reflect","stage":"Verdieping","q":"Jerobeams vrouw kwam vermomd. Wat maakt dat mensen zich soms anders voordoen als het moeilijk wordt?"}]}

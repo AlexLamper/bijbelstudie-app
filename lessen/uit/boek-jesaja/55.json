@@ -1,0 +1,29 @@
+{"title":"Kom, ook zonder geld","chapter":55,"book":"Jesaja","steps":[
+{"t":"info","stage":"Context","title":"Een uitnodiging als op de markt","body":"Het hoofdstuk begint als een verkoper die roept op een plein. Alleen is hier alles gratis. Het is de afsluiting van het troostgedeelte, hoofdstuk 40-55.","facts":[{"icon":"water","label":"Dorst","value":"Beeld voor een diep verlangen dat niet vanzelf overgaat"},{"icon":"crown","label":"David","value":"De koning aan wie God blijvende trouw beloofde"},{"icon":"heart","label":"Bekeren","value":"Omkeren van je verkeerde weg, terug naar God"}]},
+{"t":"mc","stage":"Context","id":"boek-jesaja_55_context","kind":"Meerkeuze","q":"Wat betekent bekeren?","options":["Verhuizen naar een ander land","Omkeren van je verkeerde weg, terug naar God","Geld geven aan de armen in de stad"],"answer":1,"exp":"Het woord komt terug in de oproep van vers 7.","passage":{"chapter":55,"from":7,"to":7}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jesaja 55","scenes":[
+{"title":"Gratis eten en drinken","ref":"Jesaja 55:1-3","icon":"food","place":null,"visual":"none","beats":[
+{"k":"text","text":"Wie dorst heeft, mag komen. Wie geen geld heeft, mag toch kopen: water, wijn en melk, zonder prijs."},
+{"k":"text","text":"God vraagt: waarom betaal je voor iets wat geen brood is, en werk je hard voor wat niet vult?"},
+{"k":"verse","passage":{"chapter":55,"from":2,"to":3}},
+{"k":"ask","q":"Waar gaat het bij dit eten eigenlijk om?","options":["Om luisteren naar God, zodat je ziel leeft","Om het beste recept voor een feestmaal","Om sparen voor magere jaren"],"answer":0,"reply":"Vers 2 en 3 verbinden eten met horen: wie luistert, zal leven."}]},
+{"title":"Ook voor andere volken","ref":"Jesaja 55:4-5","icon":"people","place":null,"visual":"none","beats":[
+{"k":"text","text":"God wil een eeuwig verbond sluiten, met de trouw die Hij David beloofde. Een verbond is een vaste afspraak."},
+{"k":"text","text":"Volken die het volk niet kende, zullen aan komen lopen, om de HEER."}]},
+{"title":"Zoek Hem nu","ref":"Jesaja 55:6-9","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"Zoek de HEER nu Hij te vinden is. Wie verkeerd leeft, mag omkeren. God vergeeft ruimhartig."},
+{"k":"text","text":"Zijn gedachten en wegen zijn anders dan die van mensen, zoveel hoger als de hemel boven de aarde is."},
+{"k":"ask","q":"Waarom past die uitspraak bij het vergeven?","options":["Omdat niemand God ooit kan zoeken","Omdat God veel ruimer vergeeft dan mensen verwachten","Omdat God vergeving liever uitstelt"],"answer":1,"reply":"Vers 8 volgt direct op de belofte dat Hij veel vergeeft."}]},
+{"title":"Regen die iets doet","ref":"Jesaja 55:10-13","icon":"grain","place":null,"visual":"none","beats":[
+{"k":"text","text":"Regen en sneeuw vallen en maken de grond vruchtbaar. Zo komt er zaad en brood."},
+{"k":"text","text":"Zo is ook Gods woord: het komt niet leeg terug, maar doet waarvoor Hij het zendt."},
+{"k":"text","text":"Het volk trekt blij uit. De bergen zingen, de bomen klappen en waar doorns stonden, groeien mooie bomen."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-jesaja_55_volgorde","q":"Zet de stappen van de uitnodiging in de goede volgorde","items":["Kom en eet zonder geld","God sluit een blijvend verbond","Zoek Hem en keer om","Zijn woord doet wat Hij wil"],"exp":"Eerst de uitnodiging, dan de belofte, de oproep en ten slotte de zekerheid van Gods woord.","passage":{"chapter":55,"from":1,"to":13}},
+{"t":"read","stage":"Lezen","wise":"Streep in gedachten alle werkwoorden aan die een uitnodiging zijn, zoals komen. Welke zou jij het moeilijkst vinden?","passages":[{"chapter":55,"from":1,"to":13}]},
+{"t":"mc","stage":"Begrip","id":"boek-jesaja_55_regen","kind":"Denkvraag","q":"Wat wil het beeld van de regen zeggen over Gods woord?","options":["Het valt soms wel en soms niet","Het bereikt zijn doel en brengt iets voort","Het verdwijnt voordat iemand het merkt"],"answer":1,"exp":"Zoals regen de aarde laat uitspruiten, doet het woord wat God wil (vers 10-11).","passage":{"chapter":55,"from":10,"to":11}},
+{"t":"mc","stage":"Begrip","id":"boek-jesaja_55_zoek","kind":"Meerkeuze","q":"Wanneer moet je de HEER zoeken, volgens dit hoofdstuk?","options":["Als je eerst alles op orde hebt","Pas als er niets anders meer helpt","Nu Hij nog te vinden en nabij is"],"answer":2,"exp":"De oproep heeft haast: zoek Hem terwijl Hij nabij is (vers 6).","passage":{"chapter":55,"from":6,"to":7}},
+{"t":"match","stage":"Begrip","id":"boek-jesaja_55_koppel","pairs":[["Dorstige","mag naar het water komen"],["Goddeloze","moet zijn weg verlaten"],["Bomen","klappen in de handen"]],"exp":"De dorstige (vers 1), de goddeloze (vers 7) en de bomen (vers 12).","passage":{"chapter":55,"from":1,"to":12}},
+{"t":"mc","stage":"Begrip","id":"boek-jesaja_55_prijs","kind":"Waar of onwaar","q":"Alleen wie genoeg geld heeft, mag op de uitnodiging ingaan.","options":["Waar","Onwaar"],"answer":1,"exp":"Juist wie geen geld heeft, wordt geroepen (vers 1).","passage":{"chapter":55,"from":1,"to":1}},
+{"t":"info","stage":"Verdieping","title":"Wie dorst heeft","body":"Aan het slot van het laatste bijbelboek klinkt weer zo'n uitnodiging: wie dorst heeft, mag komen en het water van het leven gratis ontvangen.","passages":[{"book":"Openbaring","chapter":22,"from":17,"to":17}]},
+{"t":"info","stage":"Verdieping","title":"De trouw aan David","body":"In Handelingen 13 haalt Paulus vers 3 aan. Hij verbindt de beloofde trouw aan David met de opstanding van Jezus.","passages":[{"book":"Handelingen","chapter":13,"from":34,"to":34}]},
+{"t":"reflect","stage":"Verdieping","q":"God vraagt waarom mensen moeite doen voor wat niet vult. Waar steek jij veel energie in, en maakt het je tevreden?"}]}

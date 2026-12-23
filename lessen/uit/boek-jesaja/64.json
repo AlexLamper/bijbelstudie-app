@@ -1,0 +1,32 @@
+{"title":"Wij zijn de klei","chapter":64,"book":"Jesaja","steps":[
+ {"t":"info","stage":"Context","title":"Het gebed gaat verder","body":"Dit hoofdstuk hoort bij het gebed uit hoofdstuk 63. Jeruzalem ligt in puin en de tempel is verbrand. Bijbelvertalingen tellen de verzen hier niet allemaal hetzelfde.","facts":[
+  {"icon":"warning","label":"Situatie","value":"Verwoeste steden en een verbrande tempel"},
+  {"icon":"pray","label":"Vorm","value":"Een gebed van het volk, met wij en ons"},
+  {"icon":"hand","label":"Pottenbakker","value":"Iemand die met zijn handen potten vormt uit klei"}]},
+ {"t":"mc","stage":"Context","id":"boek-jesaja_64_context","kind":"Meerkeuze","q":"Hoe is het met Jeruzalem gesteld in dit gebed?","options":["De stad is rijk en vol feest","De stad ligt in puin","De stad wordt net voor het eerst gebouwd"],"answer":1,"exp":"Het gebed komt uit een tijd van verwoesting.","passage":{"chapter":64,"from":8,"to":11}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jesaja 64","scenes":[
+  {"title":"Scheur de hemel open","ref":"Jesaja 64:1-4","icon":"mountain","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het gebed roept: scheurde U de hemel maar open en kwam U naar beneden. De bergen zouden beven."},
+   {"k":"text","text":"Vroeger deed God indrukwekkende dingen die niemand verwachtte. Geen oor of oog kent een God als Hij, die handelt voor wie op Hem wacht."},
+   {"k":"ask","q":"Wat verlangt de bidder?","options":["Dat God zichtbaar komt ingrijpen","Dat God ver weg in de hemel blijft","Dat de bergen hoger worden"],"answer":0,"reply":"Het is een dringend verlangen: kom zelf, zoals U vroeger deed."}]},
+  {"title":"Eerlijk over zichzelf","ref":"Jesaja 64:5-7","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Het volk geeft toe: wij hebben gezondigd. Zelfs onze goede daden zijn als een vies kledingstuk dat je weggooit."},
+   {"k":"text","text":"Ze zijn als verdorde bladeren die de wind meeneemt. Hun zonden voeren hen weg."},
+   {"k":"text","text":"Niemand roept God nog echt aan. Het lijkt of Hij zijn gezicht verbergt."}]},
+  {"title":"Toch onze Vader","ref":"Jesaja 64:8-9","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan komt de omslag, met de woorden toch en nu. De HEER is hun Vader. Zij zijn de klei en Hij is de pottenbakker."},
+   {"k":"verse","passage":{"chapter":64,"from":7,"to":8}},
+   {"k":"text","text":"Ze vragen: wees niet te boos, denk niet voor altijd aan onze schuld. Wij zijn immers uw volk."},
+   {"k":"ask","q":"Wat zegt het beeld van klei en pottenbakker?","options":["Het volk heeft God niet nodig","God heeft het volk gemaakt en kan het vormen","Het volk moet potten gaan verkopen"],"answer":1,"reply":"Klei maakt zichzelf niet. Het volk legt zich in Gods handen."}]},
+  {"title":"Blijft U zwijgen?","ref":"Jesaja 64:10-12","icon":"question","place":"Zion","visual":"none","beats":[
+   {"k":"text","text":"De bidder wijst op de ramp. Sion is een woestijn. Het prachtige huis waar de voorouders God loofden, is verbrand."},
+   {"k":"text","text":"Het gebed eindigt met een vraag, zonder antwoord: blijft U zich inhouden en blijft U zwijgen?"}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-jesaja_64_volgorde","q":"Zet de stappen van het gebed in de goede volgorde","items":["Een verlangen dat God neerdaalt","Een eerlijke belijdenis van zonde","Een beroep op God als Vader","Een vraag over zijn zwijgen"],"exp":"Eerst het verlangen, dan de schuld, daarna het beroep op de Vader en als laatste de open vraag.","passage":{"chapter":64,"from":1,"to":11}},
+ {"t":"read","stage":"Lezen","wise":"Lees het als een gebed, langzaam en hardop als je dat wilt. Let op de beelden: blad, wind en klei.","passages":[{"chapter":64,"from":5,"to":11}]},
+ {"t":"mc","stage":"Begrip","id":"boek-jesaja_64_blad","kind":"Meerkeuze","q":"Wat wil het beeld van het verdorde blad zeggen?","options":["Het volk is zwak en wordt door eigen zonden meegesleept","Het volk groeit sneller dan ooit","Het wordt herfst in Jeruzalem"],"answer":0,"exp":"Een dor blad kan niets tegen de wind. Zo staat het volk er door zijn schuld voor.","passage":{"chapter":64,"from":5,"to":6}},
+ {"t":"mc","stage":"Begrip","id":"boek-jesaja_64_waar","kind":"Waar of onwaar","q":"Aan het eind van dit hoofdstuk heeft God al geantwoord.","options":["Waar","Onwaar"],"answer":1,"exp":"Het eindigt met een vraag. Een antwoord volgt pas in het volgende hoofdstuk.","passage":{"chapter":64,"from":11,"to":11}},
+ {"t":"match","stage":"Begrip","id":"boek-jesaja_64_koppel","pairs":[["God","de pottenbakker"],["Het volk","de klei"],["De zonden","als een wind"]],"exp":"Met deze beelden vertelt het gebed wie God is en hoe het volk eraan toe is.","passage":{"chapter":64,"from":6,"to":8}},
+ {"t":"mc","stage":"Begrip","id":"boek-jesaja_64_denk","kind":"Denkvraag","q":"Waarop durft het volk zich te beroepen?","options":["Op zijn eigen goede daden","Op het feit dat God hun Vader en Maker is","Op de kracht van zijn leger"],"answer":1,"exp":"Eigen goedheid biedt geen houvast. Het volk kijkt naar wie God voor hen is.","passage":{"chapter":64,"from":8,"to":9}},
+ {"t":"info","stage":"Verdieping","title":"Wat geen oog gezien heeft","body":"Paulus haalt woorden aan die lijken op dit gebed: geen oog zag en geen oor hoorde wat God klaar heeft. Hij zegt erbij dat God het door zijn Geest bekendmaakt.","passages":[{"book":"1 Korinthe","chapter":2,"from":9,"to":10}]},
+ {"t":"reflect","stage":"Verdieping","q":"Dit gebed durft te eindigen met een open vraag. Welke vraag zou jij aan God willen stellen, als je erover nadenkt?"}
+]}

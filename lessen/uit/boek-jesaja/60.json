@@ -1,0 +1,315 @@
+{
+ "title": "Licht over Jeruzalem",
+ "chapter": 60,
+ "book": "Jesaja",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Een stad die mag opstaan",
+   "body": "Het hoofdstuk spreekt Jeruzalem aan als een vrouw die moet opstaan. De stad heeft verwoesting en verlatenheid gekend. Nu hoort ze over een heel andere toekomst.",
+   "facts": [
+    {
+     "icon": "house",
+     "label": "Aangesproken",
+     "value": "Jeruzalem, ook Sion genoemd"
+    },
+    {
+     "icon": "warning",
+     "label": "Verleden",
+     "value": "Geslagen, onderdrukt en verlaten"
+    },
+    {
+     "icon": "star",
+     "label": "Beeld",
+     "value": "Licht dat over de stad opgaat"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jesaja_60_context",
+   "kind": "Meerkeuze",
+   "q": "Tot wie spreekt dit hoofdstuk?",
+   "options": [
+    "Tot de stad Jeruzalem",
+    "Tot de koning van Babel",
+    "Tot de stad Tarsis"
+   ],
+   "answer": 0,
+   "exp": "Jeruzalem wordt aangesproken als een persoon die mag opstaan.",
+   "passage": {
+    "chapter": 60,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jesaja 60",
+   "scenes": [
+    {
+     "title": "Sta op",
+     "ref": "Jesaja 60:1-3",
+     "icon": "star",
+     "place": "Jeruzalem",
+     "visual": "photo",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Jeruzalem moet opstaan en licht geven, want haar Licht komt. Dat licht is de glans van de HEER."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 60,
+        "from": 2,
+        "to": 2
+       }
+      },
+      {
+       "k": "text",
+       "text": "Het donker ligt over de volken. Maar juist zij komen naar het licht van de stad, ook koningen."
+      },
+      {
+       "k": "ask",
+       "q": "Waar komt het licht van Jeruzalem vandaan?",
+       "options": [
+        "Van de vele lampen in de tempel",
+        "Van de HEER, die over de stad opgaat",
+        "Van de koningen die op bezoek komen"
+       ],
+       "answer": 1,
+       "reply": "De stad straalt niet uit zichzelf. Ze krijgt haar glans van God."
+      }
+     ]
+    },
+    {
+     "title": "Een lange stoet",
+     "ref": "Jesaja 60:4-9",
+     "icon": "desert",
+     "place": "Sheba",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De stad mag om zich heen kijken. Haar zonen en dochters komen van ver terug naar huis."
+      },
+      {
+       "k": "text",
+       "text": "Kamelen brengen goud en wierook uit Scheba. Uit Midian en Kedar komen dieren. Schepen uit Tarsis brengen kinderen, zilver en goud."
+      },
+      {
+       "k": "text",
+       "text": "Het is allemaal bedoeld om de HEER te eren en zijn huis mooi te maken."
+      }
+     ]
+    },
+    {
+     "title": "Open poorten",
+     "ref": "Jesaja 60:10-14",
+     "icon": "house",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Vreemdelingen bouwen de muren weer op en de Libanon levert mooie bomen. God zegt: in mijn toorn sloeg Ik je, nu ontferm Ik Mij over je."
+      },
+      {
+       "k": "text",
+       "text": "De poorten blijven dag en nacht open, zodat de rijkdom van de volken binnen kan komen."
+      },
+      {
+       "k": "text",
+       "text": "Wie de stad onderdrukte, buigt nu voor haar. Ze noemen haar de stad van de HEER."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom hoeven de poorten niet meer dicht?",
+       "options": [
+        "Omdat de poorten kapot zijn",
+        "Omdat niemand de stad meer wil bezoeken",
+        "Omdat volken hun gaven blijven brengen"
+       ],
+       "answer": 2,
+       "reply": "Een stad sluit haar poorten uit angst. Hier staan ze juist open om te ontvangen."
+      }
+     ]
+    },
+    {
+     "title": "Geen zon meer nodig",
+     "ref": "Jesaja 60:15-22",
+     "icon": "crown",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De verlaten stad wordt een vreugde. Er is geen geweld meer. De muren heten Redding en de poorten Lof."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 60,
+        "from": 19,
+        "to": 19
+       }
+      },
+      {
+       "k": "text",
+       "text": "Het verdriet houdt op. Het kleine volk wordt groot. De HEER doet dit, op zijn tijd."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Gedachtegang",
+   "title": "Van ver naar Jeruzalem",
+   "focus": [
+    "Jeruzalem",
+    "Sheba",
+    "Tarsis"
+   ],
+   "notes": {
+    "Jeruzalem": "De stad waar het licht opgaat en waar de volken heen komen (60:1-3).",
+    "Sheba": "Een ver land in het zuiden. Vandaar komen goud en wierook (60:6).",
+    "Tarsis": "Een verre plaats aan zee. Haar schepen brengen kinderen van ver terug (60:9)."
+   },
+   "tasks": [
+    {
+     "q": "Vanwaar brengen de kamelen goud en wierook?",
+     "place": "Sheba",
+     "exp": "Uit Scheba komen goud en wierook (60:6)."
+    },
+    {
+     "q": "Van welke plaats komen de schepen?",
+     "place": "Tarsis",
+     "exp": "De schepen van Tarsis brengen de kinderen van ver (60:9)."
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Zoek de woorden voor licht en donker. Kijk ook wie er allemaal onderweg zijn en wat ze meebrengen.",
+   "passages": [
+    {
+     "chapter": 60,
+     "from": 1,
+     "to": 6
+    },
+    {
+     "chapter": 60,
+     "from": 18,
+     "to": 20
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jesaja_60_toorn",
+   "kind": "Meerkeuze",
+   "q": "Wat zegt God over de moeilijke tijd van de stad?",
+   "options": [
+    "Die was toeval en had niets met Hem te maken",
+    "Hij sloeg haar in zijn toorn, maar ontfermt zich nu",
+    "De volken waren sterker dan Hij"
+   ],
+   "answer": 1,
+   "exp": "God noemt beide: zijn boosheid van toen en zijn ontferming nu.",
+   "passage": {
+    "chapter": 60,
+    "from": 10,
+    "to": 10
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jesaja_60_koppel",
+   "pairs": [
+    [
+     "Scheba",
+     "goud en wierook"
+    ],
+    [
+     "Tarsis",
+     "schepen over zee"
+    ],
+    [
+     "Libanon",
+     "hout van mooie bomen"
+    ]
+   ],
+   "exp": "Elke streek brengt iets: Scheba goud en wierook (6), Tarsis schepen (9), Libanon bomen (13).",
+   "passage": {
+    "chapter": 60,
+    "from": 6,
+    "to": 13
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jesaja_60_denk",
+   "kind": "Denkvraag",
+   "q": "Wat is de grootste rijkdom van de stad in dit hoofdstuk?",
+   "options": [
+    "Dat de HEER zelf haar blijvende licht is",
+    "Dat ze meer goud heeft dan andere steden",
+    "Dat haar muren hoger zijn dan ooit"
+   ],
+   "answer": 0,
+   "exp": "Goud en hout komen erbij, maar het hoofdstuk eindigt bij God als het eeuwige licht.",
+   "passage": {
+    "chapter": 60,
+    "from": 19,
+    "to": 20
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jesaja_60_poorten",
+   "kind": "Meerkeuze",
+   "q": "Hoe heten de muren en poorten van de stad?",
+   "options": [
+    "Macht en Rijkdom",
+    "Stilte en Rust",
+    "Redding en Lof"
+   ],
+   "answer": 2,
+   "exp": "Geweld is voorbij. De namen van muren en poorten laten dat horen.",
+   "passage": {
+    "chapter": 60,
+    "from": 18,
+    "to": 18
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een stad in Openbaring",
+   "body": "In het laatste bijbelboek ziet Johannes een stad zonder zon en maan, met open poorten. De beelden lijken sterk op dit hoofdstuk. Christenen lezen verschillend hoe en wanneer dit uitkomt.",
+   "passages": [
+    {
+     "book": "Openbaring",
+     "chapter": 21,
+     "from": 23,
+     "to": 26
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Deze belofte klinkt veel groter dan wat mensen om zich heen zien. Wat helpt jou om hoop te houden als de werkelijkheid tegenvalt?"
+  }
+ ]
+}

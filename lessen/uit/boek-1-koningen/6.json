@@ -1,0 +1,32 @@
+{"title":"Een huis waar God wil wonen","chapter":6,"book":"1 Koningen","steps":[
+{"t":"info","stage":"Context","title":"Lees het als een rondleiding","body":"Dit hoofdstuk staat vol maten. Je hoeft die niet te onthouden. Loop in gedachten van buiten naar binnen: hoe dichter bij de kern, hoe meer goud. Midden in de bouw spreekt God.","facts":[
+{"icon":"calendar","label":"Begin","value":"Lang na de uittocht uit Egypte, in Salomo's vierde regeringsjaar"},
+{"icon":"house","label":"Grootte","value":"Ongeveer dertig meter lang en tien meter breed"},
+{"icon":"star","label":"Cherubs","value":"Hemelse wezens met vleugels"}]},
+{"t":"mc","stage":"Context","id":"boek-1-koningen_6_context","kind":"Meerkeuze","q":"Wat zijn cherubs?","options":["Priesters die de deuren bewaken","Hemelse wezens met vleugels","Grote lampen van goud"],"answer":1,"exp":"In de tempel staan twee grote beelden van cherubs met uitgespreide vleugels.","passage":{"chapter":6,"from":23,"to":27}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door 1 Koningen 6","scenes":[
+{"title":"De buitenkant","ref":"1 Koningen 6:1-10","icon":"house","place":null,"visual":"none","beats":[
+{"k":"text","text":"Salomo begint te bouwen. Het huis krijgt een voorportaal, ramen en rondom zijkamers in drie verdiepingen."},
+{"k":"text","text":"De stenen zijn al klaar als ze aankomen. Op de bouwplaats hoor je geen hamer, bijl of ander ijzeren gereedschap."},
+{"k":"verse","passage":{"chapter":6,"from":7,"to":7}}]},
+{"title":"God onderbreekt","ref":"1 Koningen 6:11-14","icon":"scroll","place":null,"visual":"none","beats":[
+{"k":"text","text":"Tijdens de bouw komt het woord van de HEER tot Salomo. Het gaat niet over hout of steen, maar over hoe Salomo leeft."},
+{"k":"text","text":"Als Salomo Gods geboden volgt, zal God Zijn belofte aan David waarmaken. Hij zal midden onder de Israëlieten wonen en Zijn volk niet verlaten."},
+{"k":"ask","q":"Waar legt God de nadruk op?","options":["Op gehoorzaam leven van de koning","Op de hoogte van de muren","Op de prijs van het goud"],"answer":0,"reply":"Een mooi gebouw is niet genoeg. God vraagt een koning die Zijn weg gaat."}]},
+{"title":"Van hout tot goud","ref":"1 Koningen 6:15-22","icon":"star","place":null,"visual":"none","beats":[
+{"k":"text","text":"Binnen komt overal cederhout, met uitgesneden knoppen en bloemen. Van steen zie je niets meer."},
+{"k":"text","text":"Achterin komt een aparte ruimte: het heilige der heiligen. Daar zal de ark van het verbond staan."},
+{"k":"text","text":"Die ruimte is even lang als breed en hoog. Salomo bekleedt haar met goud, en ook de rest van het huis."},
+{"k":"ask","q":"Waarvoor is de achterste ruimte bedoeld?","options":["Voor de schatten van de koning","Voor de slaapplaats van de priesters","Voor de ark van het verbond"],"answer":2,"reply":"Het is de binnenste en heiligste plek van het huis."}]},
+{"title":"Vleugels en deuren","ref":"1 Koningen 6:23-38","icon":"dove","place":null,"visual":"none","beats":[
+{"k":"text","text":"In de achterste ruimte staan twee cherubs van olijfhout, bekleed met goud. Hun vleugels reiken van wand tot wand."},
+{"k":"text","text":"Op wanden en deuren staan cherubs, palmbomen en open bloemen. Daarbuiten komt een voorhof, een ommuurd plein."},
+{"k":"text","text":"Na zeven jaar is het huis klaar, precies zoals het bedoeld was."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-1-koningen_6_volgorde","q":"Zet de beschrijving in de volgorde van het hoofdstuk","items":["De muren en zijkamers","Gods woord tot Salomo","Het hout en goud binnen","De twee grote cherubs"],"exp":"Eerst de buitenbouw (2-10), dan Gods woord (11-13), de binnenkant (15-22) en de cherubs (23-28).","passage":{"chapter":6,"from":1,"to":28}},
+{"t":"read","stage":"Lezen","wise":"Sla de maten niet over, maar lees ze rustig door tot de toon verandert. Bij welk vers begint iemand anders te spreken?","passages":[{"chapter":6,"from":7,"to":14}]},
+{"t":"mc","stage":"Begrip","id":"boek-1-koningen_6_stil","kind":"Meerkeuze","q":"Wat is bijzonder aan de bouwplaats?","options":["Er wordt alleen 's nachts gewerkt","Er klinkt geen ijzeren gereedschap","Er mag niemand bij het gebouw komen"],"answer":1,"exp":"De stenen worden elders pasklaar gemaakt, zodat het bij de bouw stil is van hamer en bijl.","passage":{"chapter":6,"from":7,"to":7}},
+{"t":"mc","stage":"Begrip","id":"boek-1-koningen_6_waar","kind":"Waar of onwaar","q":"Binnen in de tempel zie je kale stenen muren.","options":["Waar","Onwaar"],"answer":1,"exp":"Alles is met ceder bedekt, en dat weer met goud. Er is geen steen te zien.","passage":{"chapter":6,"from":18,"to":22}},
+{"t":"match","stage":"Begrip","id":"boek-1-koningen_6_koppel","pairs":[["Cederhout","bedekt de wanden"],["Cherubs","spreiden hun vleugels uit"],["Voorhof","het plein bij het huis"]],"exp":"Ceder (vers 15), cherubs (27) en voorhof (36).","passage":{"chapter":6,"from":15,"to":36}},
+{"t":"mc","stage":"Begrip","id":"boek-1-koningen_6_denk","kind":"Denkvraag","q":"Waarom staat Gods woord juist midden in het bouwverslag?","options":["Om te zeggen dat de tempel te klein is","Om te zeggen dat Hiram de bouw moet overnemen","Om te laten zien dat trouw aan God belangrijker is dan pracht"],"answer":2,"exp":"Gods wonen bij Zijn volk wordt verbonden met het volgen van Zijn geboden.","passage":{"chapter":6,"from":11,"to":13}},
+{"t":"info","stage":"Verdieping","title":"Al eerder wilde God wonen bij Zijn volk","body":"Bij Mozes vroeg God om een heiligdom, een tent die meeging op reis, zodat Hij midden onder hen kon wonen. Nu komt er een vast huis, en hetzelfde verlangen klinkt opnieuw.","passages":[{"book":"Exodus","chapter":25,"from":8,"to":9}]},
+{"t":"reflect","stage":"Verdieping","q":"Mensen bouwen mooie plekken voor wat ze belangrijk vinden. Welke plek maakt jou stil of eerbiedig?"}]}

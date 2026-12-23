@@ -1,0 +1,40 @@
+{"title":"Wie wordt de nieuwe koning?","chapter":1,"book":"1 Koningen","steps":[
+{"t":"info","stage":"Context","title":"Een boek over koningen","body":"1 Koningen vertelt hoe het na koning David verdergaat met Israël. David is in dit eerste hoofdstuk heel oud, en de grote vraag is wie hem opvolgt.","facts":[
+{"icon":"pen","label":"Schrijver","value":"Onbekend, het boek noemt geen naam"},
+{"icon":"calendar","label":"Afgerond","value":"Tijdens of kort na de ballingschap, de 6e eeuw voor Christus"},
+{"icon":"people","label":"Eerste lezers","value":"Een volk dat terugkijkt: hoe is het met ons koninkrijk gegaan?"},
+{"icon":"scroll","label":"Stijl","value":"Geschiedenis in verhalen, met veel gesprekken"}]},
+{"t":"outline","stage":"Context","title":"De route door het boek","body":"Het boek begint bij Davids opvolger en eindigt bij koning Achab. Je staat nu aan het begin.","current":0,"parts":[
+{"icon":"crown","title":"Salomo","range":"1-11","desc":"Koning worden, wijsheid, de tempel en later afgoden."},
+{"icon":"road","title":"De scheuring","range":"12-16","desc":"Het rijk valt in tweeën."},
+{"icon":"dove","title":"Elia","range":"17-19","desc":"Droogte en de profeet Elia."},
+{"icon":"warning","title":"Achab","range":"20-22","desc":"Oorlogen, een wijngaard en het einde van Achab."}]},
+{"t":"mc","stage":"Context","id":"boek-1-koningen_1_context","kind":"Meerkeuze","q":"Welke vraag speelt aan het begin van 1 Koningen?","options":["Waar het volk moet gaan wonen","Wie na David koning wordt","Wie de wet aan het volk geeft"],"answer":1,"exp":"David is oud. Daarom is het belangrijk wie na hem op de troon komt.","passage":{"chapter":1,"from":1,"to":1}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door 1 Koningen 1","scenes":[
+{"title":"Een zoon grijpt zijn kans","ref":"1 Koningen 1:1-10","icon":"crown","place":"En-rogel","visual":"none","beats":[
+{"k":"text","text":"David is zo oud dat hij niet meer warm wordt. Een jonge vrouw, Abisag, komt hem verzorgen."},
+{"k":"text","text":"Ondertussen zegt zijn zoon Adonia: ik word koning. Hij regelt wagens, ruiters en vijftig mannen die voor hem uit lopen. Zijn vader had hem nooit tegengesproken."},
+{"k":"text","text":"Adonia houdt bij En-Rogel een groot feestmaal. Legerleider Joab en priester Abjathar steunen hem. Maar de profeet Nathan en zijn broer Salomo nodigt hij niet uit."},
+{"k":"ask","q":"Wat laat de gastenlijst van Adonia zien?","options":["Hij nodigt alleen mensen uit die bij hem horen","Hij wil zich met iedereen verzoenen","Hij wil David in het geheim eren"],"answer":0,"reply":"Salomo en zijn mogelijke helpers blijven buiten. Adonia weet wie er niet aan zijn kant staat."}]},
+{"title":"Twee bezoekers bij de koning","ref":"1 Koningen 1:11-27","icon":"people","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"Nathan waarschuwt Bathseba, de moeder van Salomo. Haar leven en dat van haar zoon lopen gevaar."},
+{"k":"text","text":"Bathseba gaat naar David. Zij herinnert hem aan zijn belofte onder ede: Salomo zou na hem koning zijn. Een eed is een plechtige belofte voor God."},
+{"k":"text","text":"Terwijl zij nog praat, komt Nathan binnen. Hij vraagt of David dit zelf zo heeft geregeld, zonder het hem te vertellen."},
+{"k":"ask","q":"Waarom gaat Bathseba naar de koning?","options":["Om een huis voor zichzelf te vragen","Om David te herinneren aan zijn belofte over Salomo","Om Adonia als koning aan te bevelen"],"answer":1,"reply":"David had gezworen dat Salomo koning zou worden. Nu moet hij kiezen of hij daarbij blijft."}]},
+{"title":"Salomo wordt gezalfd","ref":"1 Koningen 1:28-40","icon":"dove","place":null,"visual":"none","beats":[
+{"k":"text","text":"David is oud, maar nu handelt hij snel. Hij zweert dat hij zijn belofte nog dezelfde dag uitvoert."},
+{"k":"verse","passage":{"chapter":1,"from":33,"to":34}},
+{"k":"text","text":"Zalven is olie op iemands hoofd gieten, als teken dat hij voor zijn taak is aangewezen. Priester Zadok doet dat bij Gihon. Het volk juicht zo hard dat de aarde lijkt te splijten."}]},
+{"title":"Het feest valt stil","ref":"1 Koningen 1:41-53","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Adonia's gasten horen het lawaai. Jonathan, de zoon van Abjathar, brengt het nieuws: Salomo zit al op de troon."},
+{"k":"text","text":"De gasten schrikken en gaan uit elkaar. Adonia is bang. Hij grijpt de hoornen van het altaar vast, de punten op de hoeken. Daar zoekt hij bescherming."},
+{"k":"text","text":"Salomo belooft: als Adonia zich goed gedraagt, gebeurt hem niets. Doet hij kwaad, dan zal hij sterven. Adonia buigt en mag naar huis."},
+{"k":"ask","q":"Hoe reageert Salomo op de angst van Adonia?","options":["Hij laat hem meteen doden","Hij maakt hem mede-koning","Hij spaart hem, met een voorwaarde"],"answer":2,"reply":"Salomo geeft zijn broer een kans. Wat er verder gebeurt, hangt af van Adonia's gedrag."}]}]},
+{"t":"order","stage":"Verhaallijn","id":"boek-1-koningen_1_volgorde","q":"Zet de gebeurtenissen in de goede volgorde","items":["Adonia houdt een feestmaal","Bathseba gaat naar David","Salomo wordt bij Gihon gezalfd","Adonia zoekt bescherming bij het altaar"],"exp":"Eerst het feest (vers 9), dan het bezoek (15), dan de zalving (39) en daarna de vlucht naar het altaar (50).","passage":{"chapter":1,"from":5,"to":53}},
+{"t":"read","stage":"Lezen","wise":"Luister naar Bathseba en daarna naar Nathan. Ze brengen hetzelfde nieuws, maar ieder op een eigen manier.","passages":[{"chapter":1,"from":15,"to":27}]},
+{"t":"mc","stage":"Begrip","id":"boek-1-koningen_1_wie","kind":"Wie is het?","q":"Hij is profeet en neemt het initiatief om David te laten ingrijpen. Wie is het?","options":["Joab","Nathan","Abjathar"],"answer":1,"exp":"Nathan spreekt eerst met Bathseba en gaat daarna zelf naar de koning.","passage":{"chapter":1,"from":11,"to":14}},
+{"t":"mc","stage":"Begrip","id":"boek-1-koningen_1_waar","kind":"Waar of onwaar","q":"David wist van tevoren dat Adonia zichzelf koning liet noemen.","options":["Waar","Onwaar"],"answer":1,"exp":"Bathseba zegt tegen David dat hij het niet weet. Zij moet het hem vertellen.","passage":{"chapter":1,"from":18,"to":18}},
+{"t":"match","stage":"Begrip","id":"boek-1-koningen_1_koppel","pairs":[["Adonia","roept zichzelf uit tot koning"],["Zadok","zalft Salomo met olie"],["Jonathan","brengt het nieuws op het feest"]],"exp":"Adonia (vers 5), Zadok (39) en Jonathan (43) spelen ieder een eigen rol.","passage":{"chapter":1,"from":39,"to":43}},
+{"t":"mc","stage":"Begrip","id":"boek-1-koningen_1_denk","kind":"Denkvraag","q":"Waarom is de zalving bij Gihon zo belangrijk in dit verhaal?","options":["Nu is openlijk duidelijk dat David Salomo als koning kiest","Nu mag Adonia zijn feest voortzetten","Nu hoeft Israël geen koning meer te hebben"],"answer":0,"exp":"David geeft zelf de opdracht, priester en profeet voeren die uit en het volk juicht.","passage":{"chapter":1,"from":32,"to":40}},
+{"t":"info","stage":"Verdieping","title":"Een kind dat al een naam kreeg","body":"Salomo's komst op de troon heeft een voorgeschiedenis. Bij zijn geboorte staat al dat de HEER hem liefhad, en de profeet Nathan was daar ook bij betrokken.","passages":[{"book":"2 Samuël","chapter":12,"from":24,"to":25}]},
+{"t":"reflect","stage":"Verdieping","q":"David moest op hoge leeftijd nog een belofte nakomen. Welke belofte vind jij het waard om te houden, ook als het moeite kost?"}]}

@@ -1,0 +1,27 @@
+{"title":"Wie draagt wie","chapter":46,"book":"Jesaja","steps":[
+ {"t":"info","stage":"Context","title":"Goden op de rug van dieren","body":"Bel en Nebo waren belangrijke goden van Babel. Het lied tekent hoe hun beelden worden weggesleept, als zware bagage.","facts":[{"icon":"crown","label":"Bel en Nebo","value":"Goden die in Babel werden vereerd"},{"icon":"road","label":"Lastdieren","value":"Dieren die vracht op hun rug dragen"}]},
+ {"t":"mc","stage":"Context","id":"boek-jesaja_46_context","kind":"Wie is het?","q":"Wie zijn Bel en Nebo?","options":["Twee koningen van Juda","Goden van Babel","Twee zonen van Jakob"],"answer":1,"exp":"Het waren goden die in Babel werden vereerd.","passage":{"chapter":46,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jesaja 46","scenes":[
+  {"title":"Zware vracht","ref":"Jesaja 46:1-2","icon":"warning","place":"Babel","visual":"none","beats":[
+   {"k":"text","text":"Bel en Nebo buigen door. Hun beelden liggen op dieren die er moe van worden."},
+   {"k":"text","text":"Deze goden kunnen de vracht niet redden. Ze gaan zelf mee in gevangenschap."}]},
+  {"title":"Van de geboorte tot grijs haar","ref":"Jesaja 46:3-4","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan spreekt God tot wat er over is van Israël. Hij heeft hen gedragen vanaf de moederschoot."},
+   {"k":"text","text":"Ook als ze oud en grijs zijn, blijft Hij dezelfde. Hij zal dragen en redden."},
+   {"k":"ask","q":"Wat is het verschil met Bel en Nebo?","options":["Zij moeten gedragen worden, God draagt zelf","Zij dragen kinderen, God draagt ouderen","Zij zijn lichter om te dragen dan God"],"answer":0,"reply":"Dat is de kern van het hoofdstuk: een god die last is, of een God die draagt."}]},
+  {"title":"Een god van goud","ref":"Jesaja 46:5-7","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Mensen wegen goud en zilver af en huren een goudsmid. Voor wat hij maakt, knielen ze neer."},
+   {"k":"text","text":"Ze tillen het op hun schouder en zetten het neer. Daar blijft het staan. Wie roept, krijgt geen antwoord en geen hulp."},
+   {"k":"ask","q":"Wat kan het gouden beeld doen voor iemand in nood?","options":["Het geeft antwoord in een droom","Niets, het blijft staan en zwijgt","Het loopt voor hem uit"],"answer":1,"reply":"Het beeld kan niet eens zelf van zijn plaats komen."}]},
+  {"title":"Denk eraan","ref":"Jesaja 46:8-13","icon":"scroll","place":"Zion","visual":"none","beats":[
+   {"k":"text","text":"God vraagt om terug te denken. Hij zegt vanaf het begin hoe het afloopt, en zijn plan gaat door. Hij roept een man uit het oosten, als een roofvogel."},
+   {"k":"text","text":"Tot koppige mensen zegt Hij: mijn redding is niet ver. Hij brengt heil naar Sion, een andere naam voor Jeruzalem."},
+   {"k":"verse","passage":{"chapter":46,"from":13,"to":13}}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-jesaja_46_volgorde","q":"Zet de gedachten uit het hoofdstuk in de goede volgorde","items":["De goden van Babel worden weggesleept","God draagt zijn volk zijn leven lang","Een goudsmid maakt een god","God zegt dat zijn redding dichtbij is"],"exp":"Van gedragen goden naar de God die draagt, en aan het eind de belofte.","passage":{"chapter":46,"from":1,"to":13}},
+ {"t":"read","stage":"Lezen","wise":"Zet een streepje bij elke vorm van het woord dragen. Wie draagt er steeds, en wie wordt gedragen?","passages":[{"chapter":46,"from":1,"to":7}]},
+ {"t":"mc","stage":"Begrip","id":"boek-jesaja_46_oud","kind":"Meerkeuze","q":"Hoelang wil God zijn volk dragen?","options":["Alleen zolang het jong is","Van het begin tot in de ouderdom","Alleen tijdens de reis uit Babel"],"answer":1,"exp":"Zijn zorg begint bij de geboorte en houdt niet op bij grijs haar.","passage":{"chapter":46,"from":3,"to":4}},
+ {"t":"mc","stage":"Begrip","id":"boek-jesaja_46_denk","kind":"Denkvraag","q":"Waarom kan God zeggen hoe het zal aflopen?","options":["Zijn plan houdt stand en Hij voert het zelf uit","Hij hoort het van de goden van Babel","Hij wacht eerst af wat de mensen kiezen"],"answer":0,"exp":"Wat Hij zegt, doet Hij ook. Daarin is niemand aan Hem gelijk.","passage":{"chapter":46,"from":10,"to":11}},
+ {"t":"mc","stage":"Begrip","id":"boek-jesaja_46_beeld","kind":"Waar of onwaar","q":"Het gouden beeld antwoordt als iemand in nood ernaar roept.","options":["Waar","Onwaar"],"answer":1,"exp":"Het beeld geeft geen antwoord en kan niet helpen.","passage":{"chapter":46,"from":7,"to":7}},
+ {"t":"match","stage":"Begrip","id":"boek-jesaja_46_koppel","pairs":[["Lastdieren","Worden moe van de beelden"],["Goudsmid","Maakt een god voor geld"],["Sion","Krijgt redding van God"]],"exp":"Zo komen ze in dit hoofdstuk voor.","passage":{"chapter":46,"from":1,"to":13}},
+ {"t":"info","stage":"Verdieping","title":"Gedragen als een kind","body":"Het beeld van God die draagt komt eerder voor. Mozes herinnert het volk eraan dat God hen in de woestijn droeg, zoals een man zijn zoon draagt.","passages":[{"book":"Deuteronomium","chapter":1,"from":31,"to":31}]},
+ {"t":"reflect","stage":"Verdieping","q":"Kijk eens terug op je leven tot nu toe. Zijn er momenten waarvan je zegt: toen ben ik gedragen?"}]}

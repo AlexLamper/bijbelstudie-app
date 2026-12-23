@@ -1,0 +1,36 @@
+{"title":"Vasten dat God wil","chapter":58,"book":"Jesaja","steps":[
+ {"t":"info","stage":"Context","title":"Een klacht over stilte","body":"Vasten is een tijd niet eten, om je op God te richten. In dit hoofdstuk vasten mensen, maar ze merken niets van God. Ze vragen waarom.","facts":[
+  {"icon":"food","label":"Vasten","value":"Een teken van verdriet, berouw of ernstig bidden"},
+  {"icon":"question","label":"De klacht","value":"Wij vasten, waarom ziet God het niet?"},
+  {"icon":"calendar","label":"Sabbat","value":"De wekelijkse rustdag van Israël"}]},
+ {"t":"mc","stage":"Context","id":"boek-jesaja_58_context","kind":"Meerkeuze","q":"Wat is vasten?","options":["Een feest vieren met veel eten","Een tijd niet eten, om je op God te richten","Een dier als offer naar de tempel brengen"],"answer":1,"exp":"Bij vasten eet je een tijd niet. Zo laat je zien dat je God zoekt.","passage":{"chapter":58,"from":3,"to":3}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jesaja 58","scenes":[
+  {"title":"Roep het luid","ref":"Jesaja 58:1-3","icon":"warning","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De profeet moet hard roepen, als een bazuin, een soort trompet. Hij moet Gods volk vertellen wat er mis is."},
+   {"k":"text","text":"Van buiten ziet het er goed uit. De mensen zoeken God elke dag en willen zijn wegen kennen. Toch klagen ze dat Hij hun vasten niet ziet."},
+   {"k":"ask","q":"Waarover klagen de mensen?","options":["Dat er geen eten meer is","Dat de profeet te hard roept","Dat God hun vasten niet lijkt te zien"],"answer":2,"reply":"Ze doen iets vrooms en verwachten antwoord. Nu dat uitblijft, zijn ze teleurgesteld."}]},
+  {"title":"Wat er op een vastendag gebeurt","ref":"Jesaja 58:3-5","icon":"crowd","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God geeft antwoord. Op hun vastendag doen de mensen gewoon waar ze zin in hebben. Hun arbeiders moeten hard doorwerken."},
+   {"k":"text","text":"Er is ruzie, er wordt zelfs geslagen. Het hoofd buigen en op een ruwe zak liggen is dan niet genoeg."},
+   {"k":"verse","passage":{"chapter":58,"from":5,"to":5}}]},
+  {"title":"Het vasten dat God kiest","ref":"Jesaja 58:6-9","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu zegt God wat Hij wel wil: onrecht stoppen en mensen die onderdrukt worden vrij laten gaan."},
+   {"k":"text","text":"Deel je brood met wie honger heeft. Geef wie geen huis heeft onderdak. Geef kleren aan wie ze niet heeft. Kijk niet weg van je eigen mensen."},
+   {"k":"verse","passage":{"chapter":58,"from":8,"to":9}},
+   {"k":"ask","q":"Waar draait het vasten dat God kiest om?","options":["Om recht doen en zorgen voor wie tekort komt","Om langer vasten dan anderen","Om stil en alleen blijven"],"answer":0,"reply":"God kijkt naar wat iemand voor een ander doet. Dan belooft Hij te antwoorden."}]},
+  {"title":"Een tuin die water krijgt","ref":"Jesaja 58:10-12","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Wie zijn hart opent voor de hongerige, krijgt licht in het donker. De HEER zal hem leiden, ook in een droge tijd."},
+   {"k":"text","text":"Zo iemand is als een tuin met genoeg water, als een bron die niet opdroogt."},
+   {"k":"text","text":"Ook oude puinhopen worden weer opgebouwd. Het volk krijgt een nieuwe naam: mensen die de gaten in de muur herstellen."}]},
+  {"title":"De dag van de HEER","ref":"Jesaja 58:13-14","icon":"calendar","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Tot slot gaat het over de sabbat. Het is Gods heilige dag. Het volk moet die dag niet vullen met eigen zaken."},
+   {"k":"text","text":"De sabbat mag een vreugde zijn. Dan zal het volk blij zijn in de HEER. God zelf heeft dit beloofd."}]}]},
+ {"t":"order","stage":"Gedachtegang","id":"boek-jesaja_58_volgorde","q":"Zet de stappen van het hoofdstuk in de goede volgorde","items":["De mensen klagen dat God niet antwoordt","God noemt wat er op hun vastendag misgaat","God zegt welk vasten Hij wil","God spreekt over de sabbat"],"exp":"Eerst de klacht (vers 3), dan het antwoord over ruzie en hard werk (3-5), daarna het goede vasten (6-12) en de sabbat (13-14).","passage":{"chapter":58,"from":1,"to":14}},
+ {"t":"read","stage":"Lezen","wise":"Tel bij het lezen de dingen die je met je handen kunt doen, zoals delen en kleden. Let ook op wat God daarna belooft.","passages":[{"chapter":58,"from":5,"to":12}]},
+ {"t":"mc","stage":"Begrip","id":"boek-jesaja_58_waar","kind":"Waar of onwaar","q":"Volgens dit hoofdstuk vasten de mensen helemaal niet meer.","options":["Waar","Onwaar"],"answer":1,"exp":"Ze vasten juist wel. Het probleem is wat ze ondertussen doen.","passage":{"chapter":58,"from":3,"to":4}},
+ {"t":"match","stage":"Begrip","id":"boek-jesaja_58_koppel","pairs":[["Wie honger heeft","krijgt brood van jou"],["Wie geen huis heeft","krijgt onderdak"],["Wie geen kleren heeft","wordt door jou gekleed"]],"exp":"Dit zijn voorbeelden van het vasten dat God kiest (vers 7).","passage":{"chapter":58,"from":7,"to":7}},
+ {"t":"mc","stage":"Begrip","id":"boek-jesaja_58_tuin","kind":"Meerkeuze","q":"Wat betekent het beeld van de tuin met genoeg water?","options":["God zorgt blijvend voor wie goed doet","Het volk moet boer worden","Het gaat voortaan altijd regenen"],"answer":0,"exp":"Ook in droge tijden blijft zo'n tuin leven. Zo zorgt de HEER voor wie zijn hart voor anderen opent.","passage":{"chapter":58,"from":10,"to":11}},
+ {"t":"mc","stage":"Begrip","id":"boek-jesaja_58_denk","kind":"Denkvraag","q":"Wat is de kern van Gods antwoord op de klacht?","options":["Jullie vasten te kort en te weinig","Geloof en hoe je met mensen omgaat horen bij elkaar","Vasten is altijd verkeerd"],"answer":1,"exp":"God wijst vasten niet af. Hij wijst vroomheid af die samengaat met ruzie en onderdrukking.","passage":{"chapter":58,"from":6,"to":7}},
+ {"t":"info","stage":"Verdieping","title":"Vrijheid voor de onderdrukten","body":"Jezus leest in de synagoge van Nazareth uit Jesaja 61. In wat Hij leest, klinkt ook iets uit dit hoofdstuk mee: onderdrukte mensen in vrijheid laten gaan.","passages":[{"book":"Lukas","chapter":4,"from":17,"to":21}]},
+ {"t":"reflect","stage":"Verdieping","q":"Iemand kan trouw zijn in godsdienstige gewoonten en toch een ander over het hoofd zien. Waar zou dat bij jou kunnen spelen?"}
+]}

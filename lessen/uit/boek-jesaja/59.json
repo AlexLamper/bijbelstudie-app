@@ -1,0 +1,315 @@
+{
+ "title": "Waar blijft de redding?",
+ "chapter": 59,
+ "book": "Jesaja",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Grote hoop, weinig licht",
+   "body": "Het volk verwacht redding, maar die blijft uit. Ligt dat aan God? Is Hij te zwak of hoort Hij niet? Dit hoofdstuk geeft daarop antwoord.",
+   "facts": [
+    {
+     "icon": "question",
+     "label": "De twijfel",
+     "value": "Kan God ons niet meer helpen?"
+    },
+    {
+     "icon": "scroll",
+     "label": "Vorm",
+     "value": "Aanklacht, schuld bekennen en een belofte"
+    },
+    {
+     "icon": "road",
+     "label": "Sion",
+     "value": "Een andere naam voor Jeruzalem en zijn inwoners"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jesaja_59_context",
+   "kind": "Meerkeuze",
+   "q": "Welke twijfel speelt er bij dit hoofdstuk?",
+   "options": [
+    "Of de tempel wel mooi genoeg is",
+    "Of God nog wel kan en wil helpen",
+    "Of het volk een koning moet kiezen"
+   ],
+   "answer": 1,
+   "exp": "De redding blijft uit. Daardoor komt de vraag op of God nog helpt.",
+   "passage": {
+    "chapter": 59,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jesaja 59",
+   "scenes": [
+    {
+     "title": "Het ligt niet aan God",
+     "ref": "Jesaja 59:1-2",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De profeet begint duidelijk: Gods hand is niet te kort om te redden. Zijn oor is niet doof."
+      },
+      {
+       "k": "text",
+       "text": "Er is iets anders aan de hand. De zonden van het volk staan als een scheiding tussen hen en God."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 59,
+        "from": 2,
+        "to": 2
+       }
+      },
+      {
+       "k": "ask",
+       "q": "Waardoor is er afstand tussen God en het volk?",
+       "options": [
+        "Door de zonden van het volk",
+        "Doordat God te zwak is geworden",
+        "Doordat het volk te ver weg woont"
+       ],
+       "answer": 0,
+       "reply": "God kan nog steeds redden. Wat in de weg staat, is het kwaad van de mensen zelf."
+      }
+     ]
+    },
+    {
+     "title": "Een eerlijke lijst",
+     "ref": "Jesaja 59:3-8",
+     "icon": "warning",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De profeet noemt het kwaad: geweld, onrecht en leugens. Niemand komt op voor de waarheid als er recht wordt gesproken."
+      },
+      {
+       "k": "text",
+       "text": "Twee beelden maken het scherp. Hun plannen zijn als eieren van giftige slangen. Hun werk is als spinrag: je kunt je er niet mee kleden."
+      },
+      {
+       "k": "text",
+       "text": "Zulke mensen kennen de weg van de vrede niet."
+      }
+     ]
+    },
+    {
+     "title": "Wij tasten in het donker",
+     "ref": "Jesaja 59:9-15",
+     "icon": "search",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Nu verandert de stem. Niet langer 'zij', maar 'wij'. Het volk zegt: we wachten op licht, maar het blijft donker."
+      },
+      {
+       "k": "text",
+       "text": "Ze tasten als blinden langs de muur. Dan geven ze toe: onze zonden zijn veel en wij kennen ze."
+      },
+      {
+       "k": "ask",
+       "q": "Wat doet het volk in dit deel?",
+       "options": [
+        "Het geeft God de schuld",
+        "Het zegt dat het niets verkeerd deed",
+        "Het geeft de eigen schuld toe"
+       ],
+       "answer": 2,
+       "reply": "Het volk praat niet meer om het kwaad heen. Het zegt: dit is van ons."
+      }
+     ]
+    },
+    {
+     "title": "God komt zelf",
+     "ref": "Jesaja 59:15-21",
+     "icon": "crown",
+     "place": "Zion",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De HEER ziet dat er geen recht is. Er is niemand die tussenbeide komt. Daarom grijpt Hij zelf in."
+      },
+      {
+       "k": "text",
+       "text": "Hij wordt getekend als een soldaat: gerechtigheid als pantser en redding als helm. Hij straft zijn vijanden."
+      },
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 59,
+        "from": 20,
+        "to": 20
+       }
+      },
+      {
+       "k": "text",
+       "text": "Aan het slot belooft God een verbond, een vaste afspraak. Zijn Geest en zijn woorden blijven bij hen, ook bij hun kinderen en kleinkinderen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "order",
+   "stage": "Gedachtegang",
+   "id": "boek-jesaja_59_volgorde",
+   "q": "Zet de stappen van het hoofdstuk in de goede volgorde",
+   "items": [
+    "God kan wel redden, maar zonden scheiden",
+    "Het kwaad van het volk wordt genoemd",
+    "Het volk geeft zijn schuld toe",
+    "God komt zelf om te redden"
+   ],
+   "exp": "Eerst de scheiding (1-2), dan de aanklacht (3-8), de schuldbelijdenis (9-15) en Gods eigen ingrijpen (15-21).",
+   "passage": {
+    "chapter": 59,
+    "from": 1,
+    "to": 21
+   }
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Let op het moment waarop 'zij' verandert in 'wij'. Kijk daarna wie er uiteindelijk in actie komt.",
+   "passages": [
+    {
+     "chapter": 59,
+     "from": 9,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jesaja_59_licht",
+   "kind": "Meerkeuze",
+   "q": "Wat bedoelt het volk met wachten op licht en in het donker lopen?",
+   "options": [
+    "Ze hopen op redding, maar merken er niets van",
+    "Ze hebben geen lampen in hun huizen",
+    "Ze reizen liever in de nacht"
+   ],
+   "answer": 0,
+   "exp": "Licht is hier een beeld van redding en recht. Dat blijft voorlopig uit.",
+   "passage": {
+    "chapter": 59,
+    "from": 9,
+    "to": 11
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jesaja_59_wie",
+   "kind": "Wie is het?",
+   "q": "Wie trekt gerechtigheid aan als een pantser?",
+   "options": [
+    "De profeet",
+    "De HEER zelf",
+    "Een koning van Juda"
+   ],
+   "answer": 1,
+   "exp": "Omdat niemand anders ingrijpt, doet God het zelf.",
+   "passage": {
+    "chapter": 59,
+    "from": 16,
+    "to": 17
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jesaja_59_koppel",
+   "pairs": [
+    [
+     "Eieren van slangen",
+     "plannen die schade doen"
+    ],
+    [
+     "Spinrag",
+     "werk waarin je je niet kunt kleden"
+    ],
+    [
+     "Helm",
+     "redding die God brengt"
+    ]
+   ],
+   "exp": "De eieren en het spinrag horen bij het kwaad van mensen (5-6). De helm hoort bij God (17).",
+   "passage": {
+    "chapter": 59,
+    "from": 5,
+    "to": 6
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jesaja_59_belofte",
+   "kind": "Meerkeuze",
+   "q": "Wat belooft God aan het slot van het hoofdstuk?",
+   "options": [
+    "Zijn Geest en woorden blijven bij hen en hun nageslacht",
+    "Er komt nooit meer een nacht over het land",
+    "Het volk hoeft niet meer om te keren"
+   ],
+   "answer": 0,
+   "exp": "God noemt het een verbond dat ook voor kinderen en kleinkinderen geldt.",
+   "passage": {
+    "chapter": 59,
+    "from": 21,
+    "to": 21
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Paulus over de Verlosser uit Sion",
+   "body": "Paulus haalt de belofte van de Verlosser aan als hij schrijft over de toekomst van Israël. Christenen lezen verschillend wat dit precies betekent.",
+   "passages": [
+    {
+     "book": "Romeinen",
+     "chapter": 11,
+     "from": 26,
+     "to": 27
+    }
+   ]
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "De wapenrusting",
+   "body": "Het pantser en de helm van God komen terug in een brief aan de gemeente in Efeze. Daar krijgen gelovigen zulke wapens om stand te houden.",
+   "passages": [
+    {
+     "book": "Efeziërs",
+     "chapter": 6,
+     "from": 14,
+     "to": 17
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Het volk gaat van klagen naar eerlijk toegeven. Wat maakt het moeilijk om zelf te zeggen: dit ligt aan mij?"
+  }
+ ]
+}

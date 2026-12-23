@@ -1,0 +1,34 @@
+{"title":"Goed nieuws voor wie treurt","chapter":61,"book":"Jesaja","steps":[
+ {"t":"info","stage":"Context","title":"Iemand met een opdracht","body":"Het hoofdstuk begint met iemand die zegt dat God hem gestuurd heeft. Zijn naam valt niet. Wel horen we wat hij komt doen.","facts":[
+  {"icon":"dove","label":"Gezalfd","value":"Met olie aangewezen voor een taak van God"},
+  {"icon":"heart","label":"Voor wie","value":"Mensen die arm, gebroken, gevangen of verdrietig zijn"},
+  {"icon":"calendar","label":"Genadejaar","value":"Een tijd waarin God goed wil zijn voor zijn volk"}]},
+ {"t":"mc","stage":"Context","id":"boek-jesaja_61_context","kind":"Meerkeuze","q":"Wat betekent gezalfd zijn?","options":["Genezen zijn van een wond","Door God aangewezen zijn voor een taak","Rijk geworden zijn door handel"],"answer":1,"exp":"Met zalven, olie uitgieten, werd iemand aangewezen voor een taak.","passage":{"chapter":61,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jesaja 61","scenes":[
+  {"title":"De opdracht","ref":"Jesaja 61:1-2","icon":"dove","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De spreker zegt dat de Geest van God op hem is. Hij brengt goed nieuws aan wie het moeilijk hebben."},
+   {"k":"verse","passage":{"chapter":61,"from":1,"to":1}},
+   {"k":"text","text":"Hij mag gebroken harten verbinden en gevangenen vrijheid aankondigen. Hij kondigt Gods genadejaar aan en ook de dag dat God het kwaad vergeldt."},
+   {"k":"ask","q":"Wat komt de spreker vooral doen?","options":["Goed nieuws en vrijheid aankondigen","Een nieuw leger bij elkaar brengen","Belasting innen voor de tempel"],"answer":0,"reply":"Zijn werk is troosten en bevrijden. Ook noemt hij dat God recht zal doen."}]},
+  {"title":"De grote ruil","ref":"Jesaja 61:2-3","icon":"heart","place":"Zion","visual":"none","beats":[
+   {"k":"text","text":"Wie treurt om Sion, krijgt iets nieuws. As op het hoofd was een teken van rouw. Daarvoor in de plaats komt een sieraad."},
+   {"k":"text","text":"Verdriet wordt vreugde en moedeloosheid wordt een lied. De mensen worden als sterke eiken die God zelf plant."},
+   {"k":"ask","q":"Wat gebeurt er met de treurige mensen?","options":["Ze moeten hun verdriet verbergen","Ze krijgen vreugde in plaats van rouw","Ze worden naar een ander land gestuurd"],"answer":1,"reply":"God ruilt de tekens van rouw om voor tekens van feest."}]},
+  {"title":"Opbouwen en dienen","ref":"Jesaja 61:4-7","icon":"house","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Zij gaan de oude puinhopen herstellen, steden die lang verwoest waren."},
+   {"k":"text","text":"Vreemdelingen helpen met de kudden en de akkers. Het volk zelf zal priesters van de HEER heten."},
+   {"k":"text","text":"Ze kregen veel schande. Nu krijgen ze dubbel terug, met een blijdschap die niet ophoudt."}]},
+  {"title":"Een feestkleed","ref":"Jesaja 61:8-11","icon":"family","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God zegt dat Hij van recht houdt. Hij sluit een verbond met zijn volk dat altijd blijft."},
+   {"k":"text","text":"Dan klinkt een lied van vreugde. God heeft de zanger gekleed in redding, zo mooi als een bruidegom of een bruid."},
+   {"k":"verse","passage":{"chapter":61,"from":11,"to":11}},
+   {"k":"text","text":"Zo zeker als zaad in een tuin opkomt, zo laat God recht en lof groeien voor alle volken."}]}]},
+ {"t":"match","stage":"Begrip","id":"boek-jesaja_61_koppel","pairs":[["As van rouw","wordt een sieraad"],["Verdriet","wordt vreugde"],["Oude puinhopen","worden opgebouwd"]],"exp":"God verandert wat kapot en verdrietig is (verzen 3 en 4).","passage":{"chapter":61,"from":3,"to":4}},
+ {"t":"read","stage":"Lezen","wise":"Onderstreep in gedachten alle groepen mensen voor wie het goede nieuws is. Kijk wat ieder krijgt.","passages":[{"chapter":61,"from":1,"to":4},{"chapter":61,"from":10,"to":11}]},
+ {"t":"mc","stage":"Begrip","id":"boek-jesaja_61_priesters","kind":"Meerkeuze","q":"Hoe zal het volk genoemd worden?","options":["Soldaten van de koning","Priesters van de HEER","Knechten van de vreemdelingen"],"answer":1,"exp":"Priesters dienen God. Die eretitel krijgt het hele volk.","passage":{"chapter":61,"from":6,"to":6}},
+ {"t":"mc","stage":"Begrip","id":"boek-jesaja_61_hof","kind":"Denkvraag","q":"Wat wil het beeld van de tuin aan het slot zeggen?","options":["Zo zeker als zaad opkomt, laat God recht en lof groeien","Het volk moet vooral meer tuinen aanleggen","God werkt alleen in het voorjaar"],"answer":0,"exp":"Wat gezaaid is, komt op. Zo laat God voor de ogen van alle volken gerechtigheid groeien.","passage":{"chapter":61,"from":11,"to":11}},
+ {"t":"mc","stage":"Begrip","id":"boek-jesaja_61_waar","kind":"Waar of onwaar","q":"Het goede nieuws in dit hoofdstuk is vooral bedoeld voor mensen die niets nodig hebben.","options":["Waar","Onwaar"],"answer":1,"exp":"Het is juist voor wie arm, gebroken, gevangen of treurig is.","passage":{"chapter":61,"from":1,"to":3}},
+ {"t":"info","stage":"Verdieping","title":"Vandaag vervuld","body":"Jezus leest in de synagoge van Nazareth het begin van dit hoofdstuk voor. Daarna zegt Hij dat deze woorden die dag in vervulling gaan. Zo past Hij ze op zichzelf toe.","passages":[{"book":"Lukas","chapter":4,"from":17,"to":21}]},
+ {"t":"info","stage":"Verdieping","title":"Waar Jezus stopt","body":"In Lukas eindigt Jezus bij het genadejaar. De woorden over de dag van vergelding leest Hij daar niet voor. Veel uitleggers vinden dat opvallend.","passages":[{"book":"Lukas","chapter":4,"from":18,"to":19}]},
+ {"t":"reflect","stage":"Verdieping","q":"Dit hoofdstuk noemt mensen met een gebroken hart als eerste. Wie om jou heen zou zulk goed nieuws kunnen gebruiken?"}
+]}

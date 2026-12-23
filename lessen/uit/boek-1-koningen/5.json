@@ -1,0 +1,30 @@
+{"title":"Samenwerken met Tyrus","chapter":5,"book":"1 Koningen","steps":[
+{"t":"info","stage":"Context","title":"Een buurman met bomen","body":"Salomo wil gaan bouwen. Daarvoor heeft hij goed hout nodig en vakmensen. Die vindt hij bij Hiram, de koning van de havenstad Tyrus, die altijd een vriend van David was.","facts":[
+{"icon":"mountain","label":"Libanon","value":"Bergland in het noorden, bekend om zijn ceders"},
+{"icon":"water","label":"Tyrus","value":"Een stad aan de zee"},
+{"icon":"house","label":"Het plan","value":"Een huis voor de Naam van de HEER"}]},
+{"t":"mc","stage":"Context","id":"boek-1-koningen_5_context","kind":"Meerkeuze","q":"Wie is Hiram, de man met wie Salomo gaat samenwerken?","options":["De koning van Tyrus","Een priester uit Jeruzalem","De legerleider van Israël"],"answer":0,"exp":"Hiram is koning van Tyrus en was altijd bevriend met David.","passage":{"chapter":5,"from":1,"to":1}},
+{"t":"journey","stage":"Verhaallijn","title":"Loop mee door 1 Koningen 5","scenes":[
+{"title":"Waarom nu wel","ref":"1 Koningen 5:1-5","icon":"scroll","place":"Tyrus","visual":"map","beats":[
+{"k":"text","text":"Hiram hoort dat Salomo koning is en stuurt mannen naar hem toe. Salomo stuurt een boodschap terug."},
+{"k":"text","text":"David kon de tempel niet bouwen door de oorlogen om hem heen. Nu heeft de HEER rust gegeven. Er is geen tegenstander meer."},
+{"k":"verse","passage":{"chapter":5,"from":5,"to":5}},
+{"k":"ask","q":"Waarom kan Salomo nu wel bouwen?","options":["Omdat Hiram hem dat beveelt","Omdat er rust is in plaats van oorlog","Omdat David het gebouw al half af had"],"answer":1,"reply":"De rust komt van de HEER. Salomo ziet het als het moment om Gods woord aan David uit te voeren."}]},
+{"title":"Een afspraak","ref":"1 Koningen 5:6-12","icon":"hand","place":"Libanon","visual":"none","beats":[
+{"k":"text","text":"Salomo vraagt om ceders. Zijn knechten werken mee en hij betaalt het loon. De mensen uit Sidon kunnen hout hakken zoals niemand in Israël dat kan."},
+{"k":"text","text":"Hiram is blij en prijst de HEER. Zijn mannen brengen de stammen naar zee en vervoeren ze als vlotten naar de plek die Salomo kiest."},
+{"k":"text","text":"Salomo levert op zijn beurt elk jaar tarwe en olie voor het huis van Hiram. Er is vrede en ze sluiten een verbond."},
+{"k":"ask","q":"Wat krijgt Hiram voor zijn hout?","options":["Een stuk land bij Jeruzalem","Paarden en wagens","Voedsel voor zijn huis"],"answer":2,"reply":"Het is een ruil: hout uit de bergen tegen tarwe en olie uit Israël."}]},
+{"title":"Veel handen","ref":"1 Koningen 5:13-18","icon":"people","place":null,"visual":"none","beats":[
+{"k":"text","text":"Salomo laat mannen uit heel Israël verplicht werken. Zij gaan in ploegen naar de Libanon: een maand daar, twee maanden thuis."},
+{"k":"text","text":"Anderen dragen lasten of hakken steen in de bergen. Er zijn opzichters die de leiding hebben."},
+{"k":"text","text":"Grote, mooi bewerkte stenen worden het fundament. Bouwers van Salomo en van Hiram werken samen, met mannen uit Gebal."},
+{"k":"ask","q":"Wat valt op aan het werk in de Libanon?","options":["De mannen werken om de beurt en zijn daarna weer thuis","De mannen mogen nooit meer terug naar huis","Alleen de mannen van Hiram doen het zware werk"],"answer":0,"reply":"Een maand weg, twee maanden thuis. Het blijft wel verplicht werk, en dat komt later in het boek terug als een last."}]}]},
+{"t":"map","stage":"Verhaallijn","title":"Waar komt het hout vandaan?","focus":["Libanon","Tyrus","Gebal"],"notes":{"Libanon":"Hier worden de ceders gehakt (5:6).","Tyrus":"De stad van koning Hiram (5:1).","Gebal":"Ook mannen uit Gebal helpen bij het bewerken (5:18)."},"tasks":[{"q":"Waar groeien de ceders voor de tempel?","place":"Libanon","exp":"Salomo vraagt om ceders uit de Libanon (5:6)."},{"q":"Over welke stad regeert Hiram?","place":"Tyrus","exp":"Hiram is de koning van Tyrus (5:1)."}]},
+{"t":"read","stage":"Lezen","wise":"Het zijn twee berichten heen en weer tussen koningen. Welke plaats geeft elk van hen aan God in zijn woorden?","passages":[{"chapter":5,"from":2,"to":9}]},
+{"t":"mc","stage":"Begrip","id":"boek-1-koningen_5_hiram","kind":"Meerkeuze","q":"Hoe reageert Hiram op de boodschap van Salomo?","options":["Hij wijst het verzoek af","Hij is blij en looft de HEER","Hij vraagt om eerst oorlog te voeren"],"answer":1,"exp":"Hiram dankt de HEER dat David een wijze zoon heeft gekregen.","passage":{"chapter":5,"from":7,"to":7}},
+{"t":"mc","stage":"Begrip","id":"boek-1-koningen_5_waar","kind":"Waar of onwaar","q":"Het werk aan de tempel wordt alleen door Israëlieten gedaan.","options":["Waar","Onwaar"],"answer":1,"exp":"Ook de bouwers van Hiram en de mannen uit Gebal werken mee.","passage":{"chapter":5,"from":18,"to":18}},
+{"t":"match","stage":"Begrip","id":"boek-1-koningen_5_koppel","pairs":[["Ceders","komen van Hiram"],["Tarwe en olie","komen van Salomo"],["Adoniram","gaat over de verplichte werkers"]],"exp":"Hout (vers 10), voedsel (11) en Adoniram (14).","passage":{"chapter":5,"from":10,"to":14}},
+{"t":"mc","stage":"Begrip","id":"boek-1-koningen_5_denk","kind":"Denkvraag","q":"Wat laat de samenwerking tussen Salomo en Hiram zien?","options":["Dat ook iemand van buiten Israël kan bijdragen aan Gods huis","Dat Israël zonder buren niets mocht bouwen","Dat Tyrus voortaan over Jeruzalem regeert"],"answer":0,"exp":"Een buitenlandse koning levert hout en vakmensen voor het huis van de HEER.","passage":{"chapter":5,"from":8,"to":12}},
+{"t":"info","stage":"Verdieping","title":"Een woord aan David","body":"Salomo beroept zich op wat God tegen zijn vader zei. David wilde zelf een huis bouwen, maar God beloofde dat zijn zoon dat zou doen.","passages":[{"book":"2 Samuël","chapter":7,"from":12,"to":13}]},
+{"t":"reflect","stage":"Verdieping","q":"David begon iets te dromen, Salomo mocht het uitvoeren. Heb jij wel eens verder gebouwd aan iets van een ander?"}]}

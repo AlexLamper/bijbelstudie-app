@@ -1,0 +1,31 @@
+{"title":"Nieuwe dingen voor een koppig volk","chapter":48,"book":"Jesaja","steps":[
+{"t":"info","stage":"Context","title":"Tegen wie praat God hier?","body":"Dit stuk richt zich tot het volk van Jakob, met het oog op de ballingschap in Babel. Ballingschap is gedwongen wonen ver van je eigen land. God spreekt heel eerlijk tegen hen, en belooft toch bevrijding.","facts":[{"icon":"people","label":"Huis van Jakob","value":"Een andere naam voor het volk Israël"},{"icon":"house","label":"Babel","value":"Het rijk waar het volk als ballingen woont"},{"icon":"warning","label":"Afgod","value":"Een beeld dat mensen als god vereren"}]},
+{"t":"mc","stage":"Context","id":"boek-jesaja_48_context","kind":"Meerkeuze","q":"Wat is een ballingschap?","options":["Een lange reis om handel te drijven","Gedwongen wonen ver van je eigen land","Een feest ter ere van een koning"],"answer":1,"exp":"Ballingen zijn weggevoerd en wonen niet waar ze thuishoren. Voor het volk is dat in Babel.","passage":{"chapter":48,"from":20,"to":20}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jesaja 48","scenes":[
+{"title":"Mooie woorden, geen daden","ref":"Jesaja 48:1-2","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Het volk noemt de naam van de God van Israël en zweert bij Hem. Maar het is niet eerlijk en niet oprecht."},
+{"k":"text","text":"Ze noemen zich naar de heilige stad en zeggen dat ze op God steunen. Van buiten klinkt het goed, van binnen klopt het niet."}]},
+{"title":"Van tevoren gezegd","ref":"Jesaja 48:3-8","icon":"scroll","place":null,"visual":"none","beats":[
+{"k":"text","text":"God zegt: vroegere gebeurtenissen heb Ik lang van tevoren aangekondigd. Daarna deed Ik ze, en ze gebeurden."},
+{"k":"text","text":"Hij weet hoe koppig het volk is: een nek als van ijzer. Door het vooraf te zeggen, kunnen ze niet beweren dat een afgodsbeeld het deed."},
+{"k":"ask","q":"Waarom vertelde God de dingen van tevoren?","options":["Zodat het volk zich kon verstoppen","Zodat niemand de eer aan een afgod kon geven","Zodat de volken bang zouden worden"],"answer":1,"reply":"Wie het vooraf hoort, weet daarna wie het gedaan heeft. Dat staat in vers 5."},
+{"k":"text","text":"Nu kondigt God nieuwe dingen aan, die ze nog niet eerder hoorden."}]},
+{"title":"Gespaard om zijn naam","ref":"Jesaja 48:9-16","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"Het volk verdient boosheid. Toch houdt God zich in, om zijn eigen naam en eer. Hij vaagt hen niet weg."},
+{"k":"text","text":"Hij heeft hen wel beproefd in de ellende, zoals metaal in een smeltoven wordt getest."},
+{"k":"verse","passage":{"chapter":48,"from":12,"to":13}},
+{"k":"text","text":"Dezelfde God die aarde en hemel maakte, zegt dat Hij iemand roept die tegen Babel zal optreden. Veel uitleggers denken aan de Perzische koning Kores."}]},
+{"title":"Als een rivier","ref":"Jesaja 48:17-22","icon":"water","place":null,"visual":"none","beats":[
+{"k":"text","text":"God noemt zich de Verlosser, Degene die bevrijdt. Hij leert het volk wat goed voor hen is."},
+{"k":"text","text":"Had het volk maar geluisterd, zegt Hij. Dan was hun vrede als een rivier geweest, altijd vol en stromend."},
+{"k":"text","text":"Dan klinkt de oproep: ga weg uit Babel en vertel juichend dat de HEER zijn volk heeft bevrijd. In de woestijn gaf Hij water uit een rots."},
+{"k":"ask","q":"Wat moet het volk doen als het uit Babel vertrekt?","options":["Stil wegsluipen in het donker","Juichend vertellen dat God hen heeft bevrijd","Eerst afscheid nemen van de koning"],"answer":1,"reply":"Het nieuws mag tot aan het einde van de aarde gaan."},
+{"k":"text","text":"Het hoofdstuk eindigt ernstig: wie zich niets van God aantrekt, vindt geen vrede."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-jesaja_48_volgorde","q":"Zet de stappen van het hoofdstuk in de goede volgorde","items":["Het volk praat mooi maar is niet oprecht","God herinnert aan wat Hij voorzegde","God houdt zijn boosheid in","Het volk mag weg uit Babel"],"exp":"Eerst de aanklacht, dan het bewijs uit vroeger, dan Gods geduld en ten slotte de oproep om te vertrekken.","passage":{"chapter":48,"from":1,"to":22}},
+{"t":"read","stage":"Lezen","wise":"Let op hoe vaak God zegt dat het volk moet horen. Wat krijgen ze te horen, en wat doen ze ermee?","passages":[{"chapter":48,"from":1,"to":11},{"chapter":48,"from":17,"to":21}]},
+{"t":"mc","stage":"Begrip","id":"boek-jesaja_48_oprecht","kind":"Meerkeuze","q":"Wat is er mis met hoe het volk over God praat?","options":["Ze noemen zijn naam, maar menen het niet oprecht","Ze durven zijn naam nooit hardop te noemen","Ze praten alleen in een vreemde taal over Hem"],"answer":0,"exp":"Ze zweren bij God, maar niet in waarheid (vers 1).","passage":{"chapter":48,"from":1,"to":2}},
+{"t":"mc","stage":"Begrip","id":"boek-jesaja_48_naam","kind":"Denkvraag","q":"Waarom maakt God geen einde aan het volk?","options":["Omdat het volk het zelf heeft goedgemaakt","Omdat Babel Hem daarom heeft gevraagd","Omdat Hij denkt aan zijn eigen naam en eer"],"answer":2,"exp":"De reden ligt bij God zelf, niet bij de prestaties van het volk (vers 9-11).","passage":{"chapter":48,"from":9,"to":11}},
+{"t":"mc","stage":"Begrip","id":"boek-jesaja_48_rivier","kind":"Waar of onwaar","q":"God zegt dat het volk door te luisteren vrede had kunnen hebben.","options":["Waar","Onwaar"],"answer":0,"exp":"Hun vrede was dan als een rivier geweest (vers 18).","passage":{"chapter":48,"from":18,"to":19}},
+{"t":"match","stage":"Begrip","id":"boek-jesaja_48_koppel","pairs":[["Koppig volk","een nek als van ijzer"],["Ellende","als een smeltoven"],["Vrede","als een rivier"]],"exp":"Jesaja 48 gebruikt sterke beelden: ijzer (4), de smeltoven (10) en de rivier (18).","passage":{"chapter":48,"from":4,"to":18}},
+{"t":"info","stage":"Verdieping","title":"Water uit de rots","body":"Vers 21 kijkt terug naar de tocht door de woestijn. Toen het volk dorst had, sloeg Mozes op een rots en kwam er water. Wie uit Babel vertrekt, mag weten dat God onderweg zorgt.","passages":[{"book":"Exodus","chapter":17,"from":6,"to":6}]},
+{"t":"reflect","stage":"Verdieping","q":"Het volk zei mooie dingen over God zonder ze te menen. Waar zie jij verschil tussen wat mensen zeggen en wat ze doen?"}]}

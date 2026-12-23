@@ -1,0 +1,327 @@
+{
+ "title": "Het gebed van Salomo",
+ "chapter": 8,
+ "book": "1 Koningen",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "De grote dag",
+   "body": "Het huis is klaar, maar de ark staat er nog niet. Salomo roept de leiders van Israël bij elkaar. Dit lange hoofdstuk draait om één groot gebed.",
+   "facts": [
+    {
+     "icon": "scroll",
+     "label": "De ark",
+     "value": "Een kist met de twee stenen platen van het verbond"
+    },
+    {
+     "icon": "calendar",
+     "label": "Wanneer",
+     "value": "Tijdens het feest in de zevende maand"
+    },
+    {
+     "icon": "crowd",
+     "label": "Wie",
+     "value": "De koning, de priesters en heel Israël"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-1-koningen_8_context",
+   "kind": "Meerkeuze",
+   "q": "Wat zit er in de ark?",
+   "options": [
+    "De kroon van David",
+    "Het goud van de tempel",
+    "De twee stenen platen"
+   ],
+   "answer": 2,
+   "exp": "In de ark liggen alleen de twee stenen platen die Mozes erin legde.",
+   "passage": {
+    "chapter": 8,
+    "from": 9,
+    "to": 9
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Verhaallijn",
+   "title": "Loop mee door 1 Koningen 8",
+   "scenes": [
+    {
+     "title": "De ark komt thuis",
+     "ref": "1 Koningen 8:1-13",
+     "icon": "crowd",
+     "place": "Jeruzalem",
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "De priesters dragen de ark uit de stad van David naar de tempel. Onderweg worden heel veel dieren geofferd."
+      },
+      {
+       "k": "text",
+       "text": "Ze zetten de ark in het heilige der heiligen, onder de vleugels van de cherubs."
+      },
+      {
+       "k": "text",
+       "text": "Dan vult een wolk het huis. De heerlijkheid van de HEER is zo groot dat de priesters hun werk niet kunnen doen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat laat de wolk zien?",
+       "options": [
+        "Dat God met Zijn heerlijkheid in het huis komt",
+        "Dat er brand is uitgebroken in de tempel",
+        "Dat het feest moet worden afgebroken"
+       ],
+       "answer": 0,
+       "reply": "De HEER neemt het huis in. Daar moeten zelfs de priesters voor wijken."
+      }
+     ]
+    },
+    {
+     "title": "Terugkijken en danken",
+     "ref": "1 Koningen 8:14-26",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Salomo zegent het volk en vertelt: David wilde dit huis bouwen. God vond dat goed, maar zijn zoon zou het doen."
+      },
+      {
+       "k": "text",
+       "text": "Voor het altaar strekt Salomo zijn handen uit naar de hemel. Er is geen God als de HEER, zegt hij: Hij houdt Zijn verbond en doet wat Hij belooft."
+      },
+      {
+       "k": "text",
+       "text": "Daarna vraagt hij of God ook Zijn verdere belofte aan David wil waarmaken."
+      }
+     ]
+    },
+    {
+     "title": "Kan God hier wonen?",
+     "ref": "1 Koningen 8:27-53",
+     "icon": "pray",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 8,
+        "from": 27,
+        "to": 27
+       }
+      },
+      {
+       "k": "text",
+       "text": "Toch vraagt Salomo of God wil letten op dit huis. Wie hier bidt, of naar deze plek toe bidt, wil hij door God gehoord zien, vanuit de hemel."
+      },
+      {
+       "k": "text",
+       "text": "Hij noemt veel situaties: nederlaag, droogte, honger, ziekte. Ook een vreemdeling van ver mag er bidden. En wie als gevangene ver weg is en zich tot God keert."
+      },
+      {
+       "k": "ask",
+       "q": "Waar vraagt Salomo steeds om als mensen gezondigd hebben en terugkomen?",
+       "options": [
+        "Om strengere straf",
+        "Om vergeving",
+        "Om een nieuwe koning"
+       ],
+       "answer": 1,
+       "reply": "Steeds weer klinkt: hoor in de hemel en vergeef. Salomo weet dat ieder mens zondigt."
+      }
+     ]
+    },
+    {
+     "title": "Zegen en feest",
+     "ref": "1 Koningen 8:54-66",
+     "icon": "food",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Salomo staat op van zijn knieën en zegent het volk. Van al Gods goede beloften door Mozes is er niet een uitgebleven."
+      },
+      {
+       "k": "text",
+       "text": "Hij wenst dat God hun hart naar Zich toe trekt, en dat alle volken weten dat de HEER God is."
+      },
+      {
+       "k": "text",
+       "text": "Dan volgen offers en een groot feest van veertien dagen. Het volk gaat blij naar huis."
+      },
+      {
+       "k": "ask",
+       "q": "Wat hoopt Salomo voor de andere volken?",
+       "options": [
+        "Dat ze weten dat de HEER God is",
+        "Dat ze niet in de buurt komen",
+        "Dat ze de tempel gaan nabouwen"
+       ],
+       "answer": 0,
+       "reply": "Het huis staat in Jeruzalem, maar de hoop reikt verder dan Israël."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "map",
+   "stage": "Verhaallijn",
+   "title": "Van ver gekomen",
+   "focus": [
+    "Lebo-hamath",
+    "Jeruzalem",
+    "Beek van Egypte"
+   ],
+   "notes": {
+    "Lebo-hamath": "De noordkant: de ingang van Hamath (8:65).",
+    "Jeruzalem": "Hier staat de tempel en hier is het feest (8:1).",
+    "Beek van Egypte": "De zuidkant van het gebied (8:65)."
+   },
+   "tasks": [
+    {
+     "q": "Waar wordt het feest gevierd?",
+     "place": "Jeruzalem",
+     "exp": "Salomo verzamelt Israël in Jeruzalem (8:1)."
+    },
+    {
+     "q": "Welke grens ligt in het zuiden?",
+     "place": "Beek van Egypte",
+     "exp": "De mensen komen van Hamath tot aan de beek van Egypte (8:65)."
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Salomo begint zijn gebed met wie God is, en pas later met wat hij nodig heeft. Volg die beweging en zie welk woord vaak terugkomt.",
+   "passages": [
+    {
+     "chapter": 8,
+     "from": 22,
+     "to": 30
+    },
+    {
+     "chapter": 8,
+     "from": 41,
+     "to": 43
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-koningen_8_wonen",
+   "kind": "Denkvraag",
+   "q": "Wat bedoelt Salomo als hij zegt dat de hemel God niet kan bevatten?",
+   "options": [
+    "Dat God niet bij de tempel wil zijn",
+    "Dat God groter is dan elk huis dat mensen bouwen",
+    "Dat de tempel nog niet groot genoeg is"
+   ],
+   "answer": 1,
+   "exp": "De tempel is de plek van Gods Naam, maar God zit er niet in opgesloten.",
+   "passage": {
+    "chapter": 8,
+    "from": 27,
+    "to": 29
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-koningen_8_waar",
+   "kind": "Waar of onwaar",
+   "q": "Salomo bidt alleen voor mensen uit Israël.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "Hij bidt ook voor de vreemdeling die van ver komt vanwege Gods Naam.",
+   "passage": {
+    "chapter": 8,
+    "from": 41,
+    "to": 43
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-1-koningen_8_wie",
+   "kind": "Meerkeuze",
+   "q": "Wie wilde volgens Salomo als eerste dit huis voor de HEER bouwen?",
+   "options": [
+    "Mozes",
+    "Hiram",
+    "David"
+   ],
+   "answer": 2,
+   "exp": "David had het in zijn hart. God vond dat goed, maar zijn zoon mocht bouwen.",
+   "passage": {
+    "chapter": 8,
+    "from": 17,
+    "to": 19
+   }
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-1-koningen_8_koppel",
+   "pairs": [
+    [
+     "Geen regen",
+     "bidden en zich van zonde afkeren"
+    ],
+    [
+     "De vreemdeling",
+     "komt vanwege Gods Naam"
+    ],
+    [
+     "De priesters",
+     "moeten wijken voor de wolk"
+    ]
+   ],
+   "exp": "Droogte (verzen 35-36), de vreemdeling (41) en de priesters (11).",
+   "passage": {
+    "chapter": 8,
+    "from": 35,
+    "to": 41
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een huis van gebed voor alle volken",
+   "body": "Salomo's gebed voor de vreemdeling klinkt later door bij de profeet Jesaja: Gods huis is er voor alle volken. Jezus haalt die woorden aan in de tempel.",
+   "passages": [
+    {
+     "book": "Jesaja",
+     "chapter": 56,
+     "from": 6,
+     "to": 7
+    },
+    {
+     "book": "Mattheüs",
+     "chapter": 21,
+     "from": 13,
+     "to": 13
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "Salomo noemt heel verschillende situaties waarin mensen bidden. In welke situatie zou jij woorden zoeken?"
+  }
+ ]
+}

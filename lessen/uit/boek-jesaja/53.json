@@ -1,0 +1,29 @@
+{"title":"De Knecht die draagt","chapter":53,"book":"Jesaja","steps":[
+{"t":"info","stage":"Context","title":"Een lied over de Knecht","body":"Dit hoofdstuk hoort bij het vierde lied over Gods Knecht, dat in 52:13 begint. Sprekers die wij zeggen, kijken terug: ze hebben zich in hem vergist.","facts":[{"icon":"book","label":"Wie is de Knecht?","value":"Veel Joden lezen: het volk Israël. Christenen zien er Jezus in"},{"icon":"people","label":"Wij","value":"Mensen die eerst op hem neerkeken en het nu anders zien"},{"icon":"scroll","label":"Schuldoffer","value":"Een offer om schuld tegenover God goed te maken"}]},
+{"t":"mc","stage":"Context","id":"boek-jesaja_53_context","kind":"Meerkeuze","q":"Wat is een schuldoffer?","options":["Geld dat je aan een koning leent","Een offer om schuld tegenover God goed te maken","Een feestmaal na een goede oogst"],"answer":1,"exp":"Het woord komt in dit lied terug bij wat de Knecht doet (vers 10).","passage":{"chapter":53,"from":10,"to":10}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jesaja 53","scenes":[
+{"title":"Niemand zag iets in hem","ref":"Jesaja 53:1-3","icon":"question","place":null,"visual":"none","beats":[
+{"k":"text","text":"Het lied begint met verbazing: wie heeft dit geloofd?"},
+{"k":"text","text":"De Knecht groeit op als een jonge scheut uit droge grond. Hij heeft niets indrukwekkends waardoor mensen naar hem toe getrokken worden."},
+{"k":"text","text":"Hij wordt veracht en kent veel pijn en ziekte. Mensen wenden hun gezicht van hem af."}]},
+{"title":"Het was om ons","ref":"Jesaja 53:4-6","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"De sprekers dachten dat God hem strafte om hemzelf. Nu zien ze dat hij hun ziekten en verdriet droeg."},
+{"k":"verse","passage":{"chapter":53,"from":5,"to":6}},
+{"k":"text","text":"Zij waren als verdwaalde schapen, ieder op zijn eigen weg. God legde de schuld van allen op de Knecht. Zijn lijden brengt hun vrede en genezing."},
+{"k":"ask","q":"Wat ontdekken de sprekers over zijn lijden?","options":["Dat het door een ongeluk kwam","Dat hij het om hun verkeerde daden droeg","Dat hij het zelf had verdiend"],"answer":1,"reply":"Dat is de omslag in het lied: niet zijn schuld, maar de hunne."}]},
+{"title":"Stil als een lam","ref":"Jesaja 53:7-9","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"Hij wordt verdrukt, maar doet zijn mond niet open. Hij is als een lam op weg naar de slacht, als een schaap bij de scheerders."},
+{"k":"text","text":"Hij wordt weggenomen uit het land van de levenden en krijgt een graf. Toch deed hij geen onrecht en sprak hij geen bedrog."}]},
+{"title":"Na het lijden","ref":"Jesaja 53:10-12","icon":"crown","place":null,"visual":"none","beats":[
+{"k":"text","text":"Het is niet het einde. God had hier een bedoeling mee. Na het offer van zijn leven ziet de Knecht nakomelingen en krijgt hij lange dagen."},
+{"k":"text","text":"Hij maakt velen rechtvaardig: ze komen weer goed te staan voor God. Hij draagt hun zonden en bidt voor de overtreders."},
+{"k":"ask","q":"Wat doet de Knecht aan het slot voor de overtreders?","options":["Hij bidt voor hen","Hij klaagt hen aan","Hij stuurt hen weg"],"answer":0,"reply":"Juist voor wie verkeerd deden, komt hij op."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-jesaja_53_volgorde","q":"Zet de lijn van het lied in de goede volgorde","items":["Mensen kijken op de Knecht neer","Ze zien dat hij hun schuld draagt","Hij zwijgt, sterft en wordt begraven","God geeft hem een toekomst"],"exp":"Van verachting naar inzicht, dan dood en graf, en daarna eer.","passage":{"chapter":53,"from":1,"to":12}},
+{"t":"read","stage":"Lezen","wise":"Lees het lied langzaam en let op de woorden hij en wij. Wat doet hij, en wat deden zij?","passages":[{"chapter":53,"from":1,"to":12}]},
+{"t":"mc","stage":"Begrip","id":"boek-jesaja_53_schapen","kind":"Meerkeuze","q":"Waarom vergelijken de sprekers zich met schapen?","options":["Ze waren gehoorzaam en rustig","Ze waren afgedwaald, ieder zijn eigen weg op","Ze waren kostbaar voor hun eigenaar"],"answer":1,"exp":"Vers 6 gebruikt het beeld voor verdwalen.","passage":{"chapter":53,"from":6,"to":6}},
+{"t":"mc","stage":"Begrip","id":"boek-jesaja_53_onschuld","kind":"Waar of onwaar","q":"Volgens het lied had de Knecht geen onrecht gedaan.","options":["Waar","Onwaar"],"answer":0,"exp":"Hij deed geen onrecht en er was geen bedrog in zijn mond (vers 9).","passage":{"chapter":53,"from":9,"to":9}},
+{"t":"mc","stage":"Begrip","id":"boek-jesaja_53_omslag","kind":"Denkvraag","q":"Wat verandert er bij de sprekers in dit lied?","options":["Ze gaan hem nog meer verachten","Ze vergeten dat hij ooit bestond","Ze begrijpen dat hij voor hen leed"],"answer":2,"exp":"Eerst zagen ze iemand die door God geslagen was, daarna iemand die hun schuld droeg (vers 4-5).","passage":{"chapter":53,"from":4,"to":5}},
+{"t":"match","stage":"Begrip","id":"boek-jesaja_53_koppel","pairs":[["Jonge scheut","uit droge grond"],["Stil lam","op weg naar de slacht"],["Verdwaalde schapen","de sprekers zelf"]],"exp":"De scheut (vers 2), het lam (vers 7) en de schapen (vers 6).","passage":{"chapter":53,"from":2,"to":7}},
+{"t":"info","stage":"Verdieping","title":"Van wie zegt de profeet dit?","body":"Die vraag stelt een man uit Ethiopië in zijn wagen, terwijl hij vers 7 en 8 leest. Filippus begint bij die woorden en vertelt hem over Jezus.","passages":[{"book":"Handelingen","chapter":8,"from":32,"to":35}]},
+{"t":"info","stage":"Verdieping","title":"Door zijn striemen","body":"Ook Petrus gebruikt woorden uit dit lied. Hij schrijft over Christus, die geen zonde deed, niet terugschold en onze zonden droeg.","passages":[{"book":"1 Petrus","chapter":2,"from":22,"to":25}]},
+{"t":"reflect","stage":"Verdieping","q":"De sprekers moesten hun oordeel over iemand helemaal herzien. Wanneer keek jij eerst verkeerd naar iemand?"}]}

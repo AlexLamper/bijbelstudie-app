@@ -1,0 +1,284 @@
+{
+ "title": "God geeft antwoord",
+ "chapter": 65,
+ "book": "Jesaja",
+ "steps": [
+  {
+   "t": "info",
+   "stage": "Context",
+   "title": "Na het gebed",
+   "body": "Het gebed van hoofdstuk 64 eindigt met de vraag of God blijft zwijgen. Nu spreekt Hij. Hij maakt onderscheid tussen mensen die Hem verlaten en mensen die Hem dienen.",
+   "facts": [
+    {
+     "icon": "question",
+     "label": "De vraag",
+     "value": "Blijft God stil?"
+    },
+    {
+     "icon": "road",
+     "label": "Twee wegen",
+     "value": "God verlaten of zijn knecht zijn"
+    },
+    {
+     "icon": "star",
+     "label": "Vooruitblik",
+     "value": "Een nieuwe hemel en een nieuwe aarde"
+    }
+   ]
+  },
+  {
+   "t": "mc",
+   "stage": "Context",
+   "id": "boek-jesaja_65_context",
+   "kind": "Meerkeuze",
+   "q": "Op welke vraag geeft dit hoofdstuk antwoord?",
+   "options": [
+    "Of God blijft zwijgen",
+    "Wie de nieuwe koning wordt",
+    "Hoe groot de tempel moet zijn"
+   ],
+   "answer": 0,
+   "exp": "Hoofdstuk 64 eindigt met die vraag. Hier neemt God het woord.",
+   "passage": {
+    "chapter": 65,
+    "from": 1,
+    "to": 1
+   }
+  },
+  {
+   "t": "journey",
+   "stage": "Gedachtegang",
+   "title": "Stap voor stap door Jesaja 65",
+   "scenes": [
+    {
+     "title": "Hier ben Ik",
+     "ref": "Jesaja 65:1-7",
+     "icon": "hand",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zegt dat Hij niet ver weg was. Hij riep: hier ben Ik. De hele dag stak Hij zijn handen uit naar een volk dat niet wilde."
+      },
+      {
+       "k": "text",
+       "text": "Dat volk offerde in tuinen, bleef bij graven en at wat verboden was. Toch vonden sommigen zichzelf heiliger dan anderen. God zal dit niet laten liggen."
+      },
+      {
+       "k": "ask",
+       "q": "Wat zegt God over zijn eigen houding?",
+       "options": [
+        "Hij wilde het volk niet meer zien",
+        "Hij bood zich steeds aan, maar zij wilden niet",
+        "Hij wist niet waar het volk was"
+       ],
+       "answer": 1,
+       "reply": "Het beeld is dat van uitgestoken handen. De afstand kwam niet door onwil van God."
+      }
+     ]
+    },
+    {
+     "title": "Niet alles gaat verloren",
+     "ref": "Jesaja 65:8-12",
+     "icon": "grain",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "Een tros druiven met nog goed sap gooi je niet weg. Zo zal God niet iedereen vernietigen, omwille van zijn knechten."
+      },
+      {
+       "k": "text",
+       "text": "Zij krijgen een toekomst in het land. Maar wie de HEER verlaat en andere machten eert, wacht een oordeel. God riep, en zij antwoordden niet."
+      }
+     ]
+    },
+    {
+     "title": "Twee kanten",
+     "ref": "Jesaja 65:13-16",
+     "icon": "people",
+     "place": null,
+     "visual": "none",
+     "beats": [
+      {
+       "k": "text",
+       "text": "God zet de twee groepen naast elkaar. Zijn knechten eten, drinken en juichen. De anderen hebben honger, dorst en verdriet."
+      },
+      {
+       "k": "text",
+       "text": "De knechten krijgen een andere naam. De oude ellende wordt vergeten."
+      },
+      {
+       "k": "ask",
+       "q": "Waarom zet God de twee groepen naast elkaar?",
+       "options": [
+        "Om te laten zien dat de keuze voor of tegen Hem ertoe doet",
+        "Om te zeggen dat iedereen precies hetzelfde krijgt",
+        "Om het volk te verdelen over twee steden"
+       ],
+       "answer": 0,
+       "reply": "God maakt verschil tussen wie Hem dient en wie niet naar Hem luistert."
+      }
+     ]
+    },
+    {
+     "title": "Iets helemaal nieuws",
+     "ref": "Jesaja 65:17-25",
+     "icon": "star",
+     "place": "Jeruzalem",
+     "visual": "photo",
+     "beats": [
+      {
+       "k": "verse",
+       "passage": {
+        "chapter": 65,
+        "from": 17,
+        "to": 17
+       }
+      },
+      {
+       "k": "text",
+       "text": "God schept Jeruzalem tot vreugde. Er klinkt geen huilen meer. Mensen leven lang."
+      },
+      {
+       "k": "text",
+       "text": "Ze bouwen huizen en wonen er zelf in. Ze planten wijngaarden en eten zelf de vruchten. God antwoordt al voor ze roepen."
+      },
+      {
+       "k": "text",
+       "text": "Wolf en lam eten samen. Op Gods heilige berg doet niemand meer kwaad."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "read",
+   "stage": "Lezen",
+   "wise": "Vergelijk dit stuk met het gewone leven: wat is er niet meer, en wat mag juist wel blijven?",
+   "passages": [
+    {
+     "chapter": 65,
+     "from": 17,
+     "to": 25
+    }
+   ]
+  },
+  {
+   "t": "match",
+   "stage": "Begrip",
+   "id": "boek-jesaja_65_koppel",
+   "pairs": [
+    [
+     "Huizen bouwen",
+     "er zelf in wonen"
+    ],
+    [
+     "Wijngaarden planten",
+     "zelf de vruchten eten"
+    ],
+    [
+     "Roepen tot God",
+     "al antwoord krijgen"
+    ]
+   ],
+   "exp": "Werk is niet meer voor niets en God is dichtbij (21-24).",
+   "passage": {
+    "chapter": 65,
+    "from": 21,
+    "to": 24
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jesaja_65_wolf",
+   "kind": "Meerkeuze",
+   "q": "Waar staat het beeld van de wolf en het lam voor?",
+   "options": [
+    "Een wereld waarin geen kwaad meer wordt gedaan",
+    "Een tijd waarin er veel jacht is",
+    "Een nieuwe regel voor herders"
+   ],
+   "answer": 0,
+   "exp": "Dieren die vijanden zijn, leven vreedzaam samen. Er wordt geen schade meer gedaan.",
+   "passage": {
+    "chapter": 65,
+    "from": 25,
+    "to": 25
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jesaja_65_tros",
+   "kind": "Denkvraag",
+   "q": "Wat leert het voorbeeld van de druiventros?",
+   "options": [
+    "God spaart zijn volk niet, hoe dan ook",
+    "God gooit niet alles weg, omwille van zijn knechten",
+    "God houdt alleen van wijnboeren"
+   ],
+   "answer": 1,
+   "exp": "Zoals een goede tros bewaard wordt, zo bewaart God een deel dat Hem dient.",
+   "passage": {
+    "chapter": 65,
+    "from": 8,
+    "to": 8
+   }
+  },
+  {
+   "t": "mc",
+   "stage": "Begrip",
+   "id": "boek-jesaja_65_waar",
+   "kind": "Waar of onwaar",
+   "q": "Volgens dit hoofdstuk hoorde het volk God steeds graag en gaf het antwoord.",
+   "options": [
+    "Waar",
+    "Onwaar"
+   ],
+   "answer": 1,
+   "exp": "God riep en sprak, maar zij antwoordden niet.",
+   "passage": {
+    "chapter": 65,
+    "from": 12,
+    "to": 12
+   }
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Een nieuwe hemel en aarde",
+   "body": "Het laatste bijbelboek neemt deze belofte over en zegt erbij dat ook de dood er niet meer is. Over de vraag hoe je de lange levens hier moet lezen, denken christenen verschillend.",
+   "passages": [
+    {
+     "book": "Openbaring",
+     "chapter": 21,
+     "from": 1,
+     "to": 5
+    }
+   ]
+  },
+  {
+   "t": "info",
+   "stage": "Verdieping",
+   "title": "Gevonden door wie niet zocht",
+   "body": "Paulus leest het begin van dit hoofdstuk zo: God laat zich ook vinden door volken die niet naar Hem vroegen. De uitgestoken handen past hij toe op Israël.",
+   "passages": [
+    {
+     "book": "Romeinen",
+     "chapter": 10,
+     "from": 20,
+     "to": 21
+    }
+   ]
+  },
+  {
+   "t": "reflect",
+   "stage": "Verdieping",
+   "q": "God zegt: hier ben Ik, nog voordat iemand goed luistert. Wat doet dat beeld van uitgestoken handen met jou?"
+  }
+ ]
+}

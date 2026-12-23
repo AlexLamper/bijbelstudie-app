@@ -1,0 +1,28 @@
+{"title":"Goed nieuws over de bergen","chapter":52,"book":"Jesaja","steps":[
+{"t":"info","stage":"Context","title":"Een stad die mag opstaan","body":"Jeruzalem wordt voorgesteld als een gevangen vrouw die in het stof zit. Ze krijgt te horen dat het voorbij is. Aan het eind begint een nieuw lied over Gods Knecht.","facts":[{"icon":"house","label":"Sion","value":"Een andere naam voor Jeruzalem"},{"icon":"people","label":"Wachters","value":"Mensen die op de muur uitkijken wie eraan komt"},{"icon":"book","label":"Vierde lied","value":"Het begint in vers 13 en loopt door in hoofdstuk 53"}]},
+{"t":"mc","stage":"Context","id":"boek-jesaja_52_context","kind":"Meerkeuze","q":"Wat is de taak van wachters op een stadsmuur?","options":["De stenen van de muur maken","Uitkijken wie of wat eraan komt","Het geld van de stad bewaren"],"answer":1,"exp":"In dit hoofdstuk zien zij als eersten dat God terugkomt en juichen zij (vers 8).","passage":{"chapter":52,"from":8,"to":8}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jesaja 52","scenes":[
+{"title":"Uit het stof","ref":"Jesaja 52:1-6","icon":"crown","place":"Jeruzalem","visual":"none","beats":[
+{"k":"text","text":"Word wakker, klinkt het tegen Jeruzalem. Trek mooie kleren aan, schud het stof af en maak de banden om je hals los."},
+{"k":"text","text":"Het volk is voor niets verkocht, en wordt zonder geld teruggekocht. God noemt de tijd in Egypte en de onderdrukking door Assur."},
+{"k":"text","text":"Nu lastert men voortdurend zijn naam. Daarom zal zijn volk ervaren dat Hij het is die spreekt."}]},
+{"title":"De boodschapper","ref":"Jesaja 52:7-10","icon":"mountain","place":null,"visual":"none","beats":[
+{"k":"text","text":"Over de bergen komt iemand aanlopen met goed nieuws: vrede, redding en de boodschap dat God Koning is."},
+{"k":"verse","passage":{"chapter":52,"from":7,"to":7}},
+{"k":"text","text":"De wachters juichen samen. Zelfs de puinhopen van Jeruzalem mogen meezingen, want God troost zijn volk. Alle volken zullen zijn redding zien."},
+{"k":"ask","q":"Wat is de kern van het goede nieuws?","options":["Dat de oogst dit jaar groot is","Dat er een nieuwe muur gebouwd is","Dat God Koning is en zijn volk redt"],"answer":2,"reply":"De boodschap aan Sion is kort: uw God is Koning."}]},
+{"title":"Vertrek, maar zonder haast","ref":"Jesaja 52:11-12","icon":"road","place":null,"visual":"none","beats":[
+{"k":"text","text":"Ga weg, raak niets onreins aan. Onrein is wat niet past bij de omgang met God."},
+{"k":"text","text":"Ze hoeven niet te vluchten. God gaat voor hen uit en sluit ook de rij achteraan."},
+{"k":"ask","q":"Waarom hoeft het volk niet te vluchten?","options":["God gaat voor hen uit en beschermt hen van achteren","De vijand is in slaap gevallen","Ze vertrekken pas over heel veel jaren"],"answer":0,"reply":"Voor en achter is God bij hen."}]},
+{"title":"Mijn Knecht","ref":"Jesaja 52:13-15","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"Dan zegt God: mijn Knecht zal slagen en heel hoog worden."},
+{"k":"text","text":"Eerst schrikken velen van hem, zo geschonden ziet hij eruit. Later staan koningen sprakeloos, want ze zien iets wat hun nooit verteld was."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-jesaja_52_volgorde","q":"Zet de stappen van het hoofdstuk in de goede volgorde","items":["Jeruzalem moet opstaan uit het stof","Een boodschapper brengt goed nieuws","Het volk mag vertrekken","God stelt zijn Knecht voor"],"exp":"Van wakker worden naar goed nieuws, vertrek en ten slotte de Knecht.","passage":{"chapter":52,"from":1,"to":15}},
+{"t":"read","stage":"Lezen","wise":"Luister naar de geluiden in vers 7-10: wie roept, wie juicht en wie ziet er iets? Lees daarna vers 13-15 rustiger.","passages":[{"chapter":52,"from":7,"to":15}]},
+{"t":"mc","stage":"Begrip","id":"boek-jesaja_52_voeten","kind":"Denkvraag","q":"Waarom worden de voeten van de boodschapper mooi genoemd?","options":["Omdat hij dure schoenen draagt","Omdat hij goed nieuws komt brengen","Omdat hij sneller loopt dan een paard"],"answer":1,"exp":"Het gaat om wat hij brengt: vrede en redding (vers 7).","passage":{"chapter":52,"from":7,"to":7}},
+{"t":"match","stage":"Begrip","id":"boek-jesaja_52_koppel","pairs":[["Jeruzalem","moet het stof afschudden"],["Wachters","juichen samen"],["Koningen","worden stil"]],"exp":"Jeruzalem (vers 2), de wachters (vers 8) en de koningen (vers 15).","passage":{"chapter":52,"from":2,"to":15}},
+{"t":"mc","stage":"Begrip","id":"boek-jesaja_52_knecht","kind":"Meerkeuze","q":"Wat zegt God over de weg van zijn Knecht?","options":["Hij blijft altijd onopgemerkt","Velen schrikken van hem, toch wordt hij zeer hoog","Hij wordt meteen door iedereen bewonderd"],"answer":1,"exp":"Vernedering en verhoging staan hier naast elkaar (vers 13-14).","passage":{"chapter":52,"from":13,"to":14}},
+{"t":"mc","stage":"Begrip","id":"boek-jesaja_52_geld","kind":"Waar of onwaar","q":"Volgens God moet er veel geld betaald worden om het volk terug te krijgen.","options":["Waar","Onwaar"],"answer":1,"exp":"Het volk wordt zonder geld verlost (vers 3).","passage":{"chapter":52,"from":3,"to":3}},
+{"t":"info","stage":"Verdieping","title":"Mooie voeten","body":"Paulus haalt vers 7 aan in Romeinen 10. Hij heeft het daar over mensen die worden uitgezonden om het goede nieuws over Jezus te vertellen.","passages":[{"book":"Romeinen","chapter":10,"from":15,"to":15}]},
+{"t":"reflect","stage":"Verdieping","q":"Een boodschapper bracht nieuws waar mensen op wachtten. Van welk bericht werd jij echt blij, en wie bracht het?"}]}

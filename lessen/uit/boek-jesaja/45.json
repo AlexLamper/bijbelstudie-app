@@ -1,0 +1,26 @@
+{"title":"Klei en pottenbakker","chapter":45,"book":"Jesaja","steps":[
+ {"t":"info","stage":"Context","title":"Redding uit onverwachte hoek","body":"God gaat een vreemde koning gebruiken om zijn volk te bevrijden: Kores, de Perzische heerser. Dat kon vragen oproepen. Mag God het zo doen?","facts":[{"icon":"crown","label":"Gezalfde","value":"Iemand die God voor een bijzondere taak aanwijst"},{"icon":"hand","label":"Pottenbakker","value":"Iemand die van klei potten vormt"}]},
+ {"t":"mc","stage":"Context","id":"boek-jesaja_45_context","kind":"Meerkeuze","q":"Wat is opvallend aan de man die God wil gebruiken?","options":["Hij is een priester uit Jeruzalem","Hij is een koning van een ander volk","Hij is een kind uit het huis van Jakob"],"answer":1,"exp":"Kores hoort niet bij Israël. Toch heet hij hier Gods gezalfde.","passage":{"chapter":45,"from":1,"to":1}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jesaja 45","scenes":[
+  {"title":"Deuren gaan open","ref":"Jesaja 45:1-8","icon":"road","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God spreekt tot Kores. Hij gaat voor hem uit, breekt zware deuren en grendels en geeft hem verborgen schatten."},
+   {"k":"text","text":"Hij roept Kores bij zijn naam, al kent Kores Hem niet. Het is om Israël, en opdat overal bekend wordt dat alleen de HEER God is."},
+   {"k":"ask","q":"Waarom geeft God Kores zoveel succes?","options":["Omdat Kores de HEER al lang dient","Omdat Kores de sterkste god heeft","Ter wille van Israël, en om bekend te worden"],"answer":2,"reply":"Kores heeft een taak in Gods plan, ook al weet hij dat zelf niet."}]},
+  {"title":"Vragen aan de Maker","ref":"Jesaja 45:9-13","icon":"question","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Kan klei tegen de pottenbakker zeggen: wat maak je nu? Zo wijst God mensen terecht die met Hem twisten over zijn werk."},
+   {"k":"text","text":"Hij maakte de aarde en de mens. Hij zet deze man in beweging: die zal zijn stad herbouwen en de ballingen vrijlaten, zonder betaling."},
+   {"k":"verse","passage":{"chapter":45,"from":9,"to":9}}]},
+  {"title":"Verborgen en toch gesproken","ref":"Jesaja 45:14-19","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Volken als Egypte zullen komen en erkennen dat God bij Israël is. Dan klinkt de zin dat God zich verborgen houdt."},
+   {"k":"text","text":"God antwoordt dat Hij niet in het geheim heeft gesproken. Hij maakte de aarde om er te wonen, niet om leeg te blijven."},
+   {"k":"ask","q":"Waarvoor heeft God volgens dit stuk de aarde gemaakt?","options":["Om er te wonen","Om haar leeg te laten","Om er beelden op te zetten"],"answer":0,"reply":"De aarde is bedoeld als woonplaats. Zo is haar Maker: Hij heeft een doel."}]},
+  {"title":"Een uitnodiging","ref":"Jesaja 45:20-25","icon":"crowd","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Wie houten beelden meedraagt, aanbidt iets dat niet kan redden. Alle einden van de aarde mogen zich tot God wenden en gered worden."},
+   {"k":"text","text":"God zweert dat iedere knie voor Hem zal buigen. In Hem vindt men recht en kracht."}]}]},
+ {"t":"read","stage":"Lezen","wise":"Kijk tot wie God achtereenvolgens spreekt: eerst een koning, aan het eind een veel grotere groep.","passages":[{"chapter":45,"from":1,"to":6},{"chapter":45,"from":20,"to":25}]},
+ {"t":"mc","stage":"Begrip","id":"boek-jesaja_45_klei","kind":"Meerkeuze","q":"Wat wil het beeld van de klei en de pottenbakker zeggen?","options":["Mensen kunnen God voorschrijven wat Hij maakt","De Maker hoeft zich door zijn werk niet te laten bevelen","God kan alleen met goed materiaal werken"],"answer":1,"exp":"Een pot schrijft de pottenbakker niets voor. Zo staat de mens tegenover zijn Maker.","passage":{"chapter":45,"from":9,"to":11}},
+ {"t":"mc","stage":"Begrip","id":"boek-jesaja_45_wie","kind":"Waar of onwaar","q":"De uitnodiging aan het eind is alleen voor Israël bedoeld.","options":["Waar","Onwaar"],"answer":1,"exp":"God roept alle einden van de aarde om zich tot Hem te wenden.","passage":{"chapter":45,"from":22,"to":22}},
+ {"t":"mc","stage":"Begrip","id":"boek-jesaja_45_denk","kind":"Denkvraag","q":"Wat leert het voorbeeld van Kores over God?","options":["Hij kan ook iemand gebruiken die Hem niet kent","Hij werkt alleen door mensen die in Hem geloven","Hij laat de geschiedenis aan koningen over"],"answer":0,"exp":"Twee keer klinkt het dat Kores de HEER niet kent, en toch roept God hem.","passage":{"chapter":45,"from":4,"to":5}},
+ {"t":"match","stage":"Begrip","id":"boek-jesaja_45_koppel","pairs":[["Kores","Laat de gevangenen vrij"],["Klei","Kan de vormer niets bevelen"],["Houten beelden","Kunnen niet redden"]],"exp":"Drie beelden en personen uit het hoofdstuk.","passage":{"chapter":45,"from":9,"to":20}},
+ {"t":"info","stage":"Verdieping","title":"Elke knie","body":"Paulus gebruikt de woorden over de knie die buigt in zijn brief aan de Romeinen. In Filippenzen klinken ze bij de eer die Jezus krijgt.","passages":[{"book":"Romeinen","chapter":14,"from":11,"to":11},{"book":"Filippenzen","chapter":2,"from":9,"to":11}]},
+ {"t":"reflect","stage":"Verdieping","q":"Soms komt hulp via iemand van wie je het niet verwacht. Heb je dat weleens meegemaakt, en wat dacht je toen?"}]}

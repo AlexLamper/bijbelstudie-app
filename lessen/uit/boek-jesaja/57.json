@@ -1,0 +1,29 @@
+{"title":"Hoog verheven en toch dichtbij","chapter":57,"book":"Jesaja","steps":[
+{"t":"info","stage":"Context","title":"Fel en zacht in een hoofdstuk","body":"Eerst klinkt een scherpe aanklacht tegen het dienen van afgoden. Daarna volgt troost voor wie klein en gebroken is. God laat beide kanten horen.","facts":[{"icon":"warning","label":"Afgodendienst","value":"Andere goden vereren in plaats van de HEER"},{"icon":"question","label":"Overspel","value":"Hier een beeld voor ontrouw aan God"},{"icon":"heart","label":"Verbrijzeld","value":"Van binnen gebroken, door verdriet of schuld"}]},
+{"t":"mc","stage":"Context","id":"boek-jesaja_57_context","kind":"Meerkeuze","q":"Wat betekent verbrijzeld van geest?","options":["Heel zeker van je eigen gelijk","Van binnen gebroken door verdriet of schuld","Erg vermoeid van een lange reis"],"answer":1,"exp":"Juist bij zulke mensen wil God wonen (vers 15).","passage":{"chapter":57,"from":15,"to":15}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jesaja 57","scenes":[
+{"title":"Niemand let erop","ref":"Jesaja 57:1-2","icon":"question","place":null,"visual":"none","beats":[
+{"k":"text","text":"Goede mensen sterven en niemand denkt erbij na."},
+{"k":"text","text":"Toch zegt de profeet: wie oprecht leefde, gaat in vrede en mag rusten."}]},
+{"title":"Ontrouw onder de bomen","ref":"Jesaja 57:3-13","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Dan klinkt een harde aanklacht. Mensen spotten en dienen afgoden onder bomen, bij beken en op bergen. Er worden zelfs kinderen geofferd."},
+{"k":"text","text":"God noemt het ontrouw, als overspel. Ze doen veel moeite voor andere goden, maar aan Hem denken ze niet."},
+{"k":"text","text":"Als ze in nood roepen, mogen hun beelden hen redden. De wind blaast die zo weg. Maar wie op God vertrouwt, erft het land."},
+{"k":"ask","q":"Hoe sterk zijn de afgoden als het erop aankomt?","options":["Sterk genoeg om het land te bewaren","De wind blaast ze zo weg","Alleen op de bergen hebben ze kracht"],"answer":1,"reply":"Ze kunnen niemand redden. Vertrouwen op God wel."}]},
+{"title":"Hoog en dichtbij","ref":"Jesaja 57:14-19","icon":"mountain","place":null,"visual":"none","beats":[
+{"k":"text","text":"Nu klinkt: maak de weg vrij voor mijn volk, haal weg waar ze over struikelen."},
+{"k":"verse","passage":{"chapter":57,"from":15,"to":15}},
+{"k":"text","text":"God woont hoog en heilig, en ook bij wie nederig en gebroken is. Hij wil niet voor altijd boos blijven."},
+{"k":"text","text":"Het volk ging zijn eigen weg. God ziet dat, en zegt toch: Ik zal hen genezen. Vrede voor wie ver is en voor wie dichtbij is."},
+{"k":"ask","q":"Bij wie wil de hoge God wonen?","options":["Bij mensen die nederig en gebroken zijn","Bij mensen die de meeste offers brengen","Bij mensen die nooit fouten maken"],"answer":0,"reply":"Zo geeft Hij hun nieuw leven."}]},
+{"title":"Een zee zonder rust","ref":"Jesaja 57:20-21","icon":"water","place":null,"visual":"none","beats":[
+{"k":"text","text":"Wie zich van God niets aantrekt, lijkt op een woelige zee die modder opwerpt."},
+{"k":"text","text":"Zo eindigt het: voor hen is er geen vrede."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-jesaja_57_volgorde","q":"Zet de stappen van het hoofdstuk in de goede volgorde","items":["De dood van goede mensen","De aanklacht tegen afgodendienst","God belooft te genezen","De zee die niet kan rusten"],"exp":"Van stil verdriet via een scherpe aanklacht naar troost, met een waarschuwing aan het slot.","passage":{"chapter":57,"from":1,"to":21}},
+{"t":"read","stage":"Lezen","wise":"Vergelijk vers 15 met vers 20. Het ene gaat over waar God woont, het andere over een zee. Waar vind je rust, en waar niet?","passages":[{"chapter":57,"from":1,"to":2},{"chapter":57,"from":14,"to":21}]},
+{"t":"mc","stage":"Begrip","id":"boek-jesaja_57_genezen","kind":"Denkvraag","q":"Wat is verrassend aan Gods reactie op een volk dat zijn eigen weg gaat?","options":["Hij ziet het en wil hen toch genezen","Hij doet alsof Hij niets gezien heeft","Hij laat hen voorgoed aan hun lot over"],"answer":0,"exp":"God kent hun wegen en belooft genezing en troost (vers 17-18).","passage":{"chapter":57,"from":17,"to":18}},
+{"t":"mc","stage":"Begrip","id":"boek-jesaja_57_weg","kind":"Meerkeuze","q":"Wat moet er met de weg van Gods volk gebeuren?","options":["Hij moet worden afgesloten voor iedereen","Hij moet met gladde stenen worden versierd","Wat hen laat struikelen moet worden weggehaald"],"answer":2,"exp":"De weg wordt vrijgemaakt, zonder hindernissen (vers 14).","passage":{"chapter":57,"from":14,"to":14}},
+{"t":"match","stage":"Begrip","id":"boek-jesaja_57_koppel","pairs":[["De rechtvaardige","gaat in tot vrede"],["Wie op God vertrouwt","erft het land"],["De goddeloze","is als een woelige zee"]],"exp":"Vers 2, vers 13 en vers 20 tekenen drie mensen.","passage":{"chapter":57,"from":2,"to":20}},
+{"t":"mc","stage":"Begrip","id":"boek-jesaja_57_boos","kind":"Waar of onwaar","q":"God zegt dat Hij voor altijd boos zal blijven.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij zal niet eeuwig twisten (vers 16).","passage":{"chapter":57,"from":16,"to":16}},
+{"t":"info","stage":"Verdieping","title":"Ver en dichtbij","body":"Paulus gebruikt de woorden van vers 19 in zijn brief aan de Efeziërs. Hij schrijft dat Christus vrede kwam verkondigen aan wie ver waren en aan wie dichtbij waren.","passages":[{"book":"Efeziërs","chapter":2,"from":17,"to":17}]},
+{"t":"reflect","stage":"Verdieping","q":"Dit hoofdstuk noemt God hoog verheven en toch nabij. Welke van die twee vind jij het moeilijkst te geloven, en waarom?"}]}

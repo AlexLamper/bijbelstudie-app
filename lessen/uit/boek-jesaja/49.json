@@ -1,0 +1,29 @@
+{"title":"Niet vergeten","chapter":49,"book":"Jesaja","steps":[
+{"t":"info","stage":"Context","title":"Twee stemmen die moe zijn","body":"In dit hoofdstuk hoor je twee klachten. Een dienaar van God denkt dat zijn werk niets oplevert. En de stad Sion denkt dat God haar vergeten is. Beiden krijgen antwoord.","facts":[{"icon":"hand","label":"Knecht","value":"Iemand die God dient en een opdracht van Hem krijgt"},{"icon":"house","label":"Sion","value":"Een naam voor Jeruzalem, hier voorgesteld als een moeder"},{"icon":"book","label":"Knechtslied","value":"Dit is het tweede van vier liederen over de Knecht"}]},
+{"t":"mc","stage":"Context","id":"boek-jesaja_49_context","kind":"Meerkeuze","q":"Wie of wat wordt in dit hoofdstuk Sion genoemd?","options":["Een rivier in Babel","De vader van de Knecht","De stad Jeruzalem"],"answer":2,"exp":"Sion is een andere naam voor Jeruzalem. De stad spreekt als een verdrietige moeder.","passage":{"chapter":49,"from":14,"to":14}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jesaja 49","scenes":[
+{"title":"Geroepen voor zijn geboorte","ref":"Jesaja 49:1-4","icon":"hand","place":null,"visual":"none","beats":[
+{"k":"text","text":"De Knecht roept de verre volken om te luisteren. God riep hem al voor zijn geboorte."},
+{"k":"text","text":"Zijn mond is als een scherp zwaard: zijn woorden raken. Hij is als een pijl die God bewaart tot het juiste moment. God noemt hem Israël."},
+{"k":"text","text":"Toch zegt de Knecht: ik heb voor niets gewerkt. Maar hij legt zijn zaak bij God neer."},
+{"k":"ask","q":"Hoe voelt de Knecht zich over zijn werk?","options":["Alsof het niets heeft opgeleverd","Alsof hij alles al heeft bereikt","Alsof een ander het beter kan"],"answer":0,"reply":"Hij is eerlijk over zijn teleurstelling en vertrouwt toch dat God hem beloont."}]},
+{"title":"Een grotere opdracht","ref":"Jesaja 49:5-13","icon":"star","place":null,"visual":"none","beats":[
+{"k":"text","text":"De Knecht moest het volk van Jakob bij God terugbrengen. Nu zegt God: dat alleen is te weinig."},
+{"k":"verse","passage":{"chapter":49,"from":6,"to":6}},
+{"k":"text","text":"Gevangenen horen: kom eruit. God leidt hen als een herder, zonder honger en dorst. Hemel en aarde mogen juichen."}]},
+{"title":"In zijn handpalmen","ref":"Jesaja 49:14-18","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"Sion klaagt: de HEER heeft mij verlaten en vergeten."},
+{"k":"text","text":"God antwoordt met een vraag. Kan een moeder haar baby vergeten? Zelfs als dat zou gebeuren, God vergeet haar niet."},
+{"k":"verse","passage":{"chapter":49,"from":15,"to":16}},
+{"k":"ask","q":"Met wie vergelijkt God zijn liefde voor Sion?","options":["Met een koning en zijn soldaten","Met een moeder en haar baby","Met een koopman en zijn geld"],"answer":1,"reply":"En Gods trouw gaat nog verder dan die van een moeder."}]},
+{"title":"Te weinig ruimte","ref":"Jesaja 49:19-26","icon":"crowd","place":null,"visual":"none","beats":[
+{"k":"text","text":"De lege, verwoeste stad wordt weer vol. Er komen zoveel kinderen dat ze om meer ruimte vragen. Sion vraagt verbaasd waar ze vandaan komen."},
+{"k":"text","text":"God zegt dat volken en koningen zullen helpen om ze thuis te brengen."},
+{"k":"text","text":"Kun je een sterke vijand zijn buit afnemen? Ja, zegt God. Hij zelf redt de gevangenen, en iedereen zal weten dat Hij de Verlosser is."}]}]},
+{"t":"read","stage":"Lezen","wise":"Lees eerst de klacht van Sion in vers 14. Zoek daarna in het antwoord elk beeld dat laat zien dat God haar niet loslaat.","passages":[{"chapter":49,"from":1,"to":6},{"chapter":49,"from":13,"to":21}]},
+{"t":"mc","stage":"Begrip","id":"boek-jesaja_49_volken","kind":"Meerkeuze","q":"Voor wie is de Knecht ook bedoeld, naast het volk van Jakob?","options":["Alleen voor de koning van Babel","Voor de andere volken, tot het einde van de aarde","Alleen voor de priesters in Jeruzalem"],"answer":1,"exp":"God maakt hem tot een licht voor de volken (vers 6).","passage":{"chapter":49,"from":6,"to":6}},
+{"t":"mc","stage":"Begrip","id":"boek-jesaja_49_hand","kind":"Denkvraag","q":"Wat betekent het dat God Sion in zijn handpalmen heeft gegraveerd?","options":["Hij kan haar niet vergeten, Hij heeft haar altijd voor ogen","Hij wil haar muren eigenhandig afbreken","Hij schrijft op wat zij verkeerd heeft gedaan"],"answer":0,"exp":"Wat in je hand gegrift staat, zie je steeds. God vergeet haar niet (vers 15-16).","passage":{"chapter":49,"from":15,"to":16}},
+{"t":"match","stage":"Begrip","id":"boek-jesaja_49_koppel","pairs":[["Mond van de Knecht","als een scherp zwaard"],["De Knecht zelf","als een pijl in de koker"],["Licht","voor de volken"]],"exp":"Het lied werkt met beelden: zwaard en pijl (vers 2) en licht (vers 6).","passage":{"chapter":49,"from":2,"to":6}},
+{"t":"mc","stage":"Begrip","id":"boek-jesaja_49_wie","kind":"Wie is het?","q":"Ik zeg dat de HEER mij verlaten en vergeten heeft. Wie ben ik?","options":["De Knecht","Jakob","Sion"],"answer":2,"exp":"Sion klaagt zo in vers 14.","passage":{"chapter":49,"from":14,"to":14}},
+{"t":"info","stage":"Verdieping","title":"Een licht voor de volken","body":"Wie de Knecht is, wordt verschillend gelezen. Vers 3 noemt hem Israël, terwijl hij ook een opdracht voor Israël heeft. In Handelingen halen Paulus en Barnabas vers 6 aan als zij met hun boodschap naar niet-Joden gaan.","passages":[{"book":"Handelingen","chapter":13,"from":46,"to":47}]},
+{"t":"reflect","stage":"Verdieping","q":"De Knecht dacht dat zijn moeite voor niets was. Herken je dat gevoel, en wat helpt dan om toch door te gaan?"}]}

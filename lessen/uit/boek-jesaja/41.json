@@ -1,0 +1,27 @@
+{"title":"God daagt de goden uit","chapter":41,"book":"Jesaja","steps":[
+ {"t":"info","stage":"Context","title":"Een rechtszaak","body":"Dit hoofdstuk klinkt als een rechtszaak. God roept de volken en hun goden op om hun bewijs te geven. De grote vraag is: wie leidt de geschiedenis?","facts":[{"icon":"search","label":"Eilanden","value":"Hier: verre landen en volken aan de kusten"},{"icon":"people","label":"Jakob","value":"Een andere naam voor het volk Israël"},{"icon":"grain","label":"Dorsslede","value":"Een plank met scherpe punten om graan los te maken"}]},
+ {"t":"mc","stage":"Context","id":"boek-jesaja_41_context","kind":"Meerkeuze","q":"Wat wordt bedoeld met Jakob in dit hoofdstuk?","options":["Een profeet die naast Jesaja werkt","Een koning van Babel","Het volk Israël"],"answer":2,"exp":"Jakob en Israël zijn hier twee namen voor hetzelfde volk.","passage":{"chapter":41,"from":8,"to":8}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jesaja 41","scenes":[
+  {"title":"Wie doet dit?","ref":"Jesaja 41:1-7","icon":"search","place":null,"visual":"none","beats":[
+   {"k":"text","text":"God vraagt: wie heeft een man uit het oosten geroepen, die volken en koningen verslaat? Hij geeft zelf het antwoord: Ik, de HEER, de Eerste en de Laatste."},
+   {"k":"text","text":"De man krijgt hier geen naam. Veel uitleggers denken aan de Perzische koning Kores, sommigen aan Abraham."},
+   {"k":"text","text":"De volken worden bang. Ze spreken elkaar moed in en maken samen een godenbeeld, dat ze vastspijkeren zodat het niet wankelt."},
+   {"k":"ask","q":"Waar zoeken de volken houvast als ze bang zijn?","options":["Bij een beeld dat ze zelf maken","Bij de God van Israël","Bij een profeet uit Jeruzalem"],"answer":0,"reply":"Ze moeten hun eigen steun nog vastzetten, anders valt die om."}]},
+  {"title":"Wees niet bang","ref":"Jesaja 41:8-16","icon":"hand","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Dan wendt God zich tot Israël. Hij noemt het zijn knecht, uitgekozen en niet weggegooid, nakomelingen van zijn vriend Abraham."},
+   {"k":"verse","passage":{"chapter":41,"from":10,"to":10}},
+   {"k":"text","text":"Het volk is klein als een wormpje. Toch zal God het sterk maken als een scherpe dorsslede, die zelfs bergen fijnmaakt."},
+   {"k":"ask","q":"Waarom hoeft het kleine volk niet bang te zijn?","options":["Het heeft een groot leger verzameld","God is erbij en helpt hen","De volken willen vrede sluiten"],"answer":1,"reply":"De kracht komt niet uit het volk zelf. God pakt hun hand."}]},
+  {"title":"Water in de woestijn","ref":"Jesaja 41:17-20","icon":"desert","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Arme mensen zoeken water en vinden niets. God belooft dat Hij ze hoort: er komen rivieren en bronnen, en in de woestijn groeien bomen."},
+   {"k":"text","text":"Het doel is dat mensen zien en begrijpen dat de HEER dit heeft gedaan."}]},
+  {"title":"Laat maar horen","ref":"Jesaja 41:21-29","icon":"question","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu daagt God de afgoden uit. Vertel wat er gaat komen, of doe iets, goed of kwaad. Er komt geen antwoord."},
+   {"k":"text","text":"God zelf kondigt wel aan wat komt, en Hij stuurt Jeruzalem iemand met goed nieuws. De beelden blijken leeg als wind."}]}]},
+ {"t":"read","stage":"Lezen","wise":"Tel hoe vaak God in dit stuk zegt wat Hij zelf zal doen. Let ook op de woorden over zijn hand.","passages":[{"chapter":41,"from":8,"to":20}]},
+ {"t":"mc","stage":"Begrip","id":"boek-jesaja_41_uitdaging","kind":"Meerkeuze","q":"Wat vraagt God de afgoden om te bewijzen dat ze goden zijn?","options":["Dat ze een grotere tempel krijgen","Dat ze zeggen wat er gaat gebeuren","Dat ze van goud gemaakt zijn"],"answer":1,"exp":"Wie god is, kan vertellen wat komt. De beelden blijven stil.","passage":{"chapter":41,"from":22,"to":23}},
+ {"t":"mc","stage":"Begrip","id":"boek-jesaja_41_waar","kind":"Waar of onwaar","q":"God zegt tegen Israël dat Hij het volk heeft afgewezen.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij zegt juist dat Hij het heeft uitgekozen en niet heeft verworpen.","passage":{"chapter":41,"from":9,"to":9}},
+ {"t":"mc","stage":"Begrip","id":"boek-jesaja_41_denk","kind":"Denkvraag","q":"Wat is het verschil tussen het beeld van de volken en de God van Israël?","options":["Het beeld moet vastgezet worden, God houdt zelf mensen vast","Het beeld is ouder dan God en dus wijzer","Het beeld helpt armen, God helpt alleen koningen"],"answer":0,"exp":"De volken spijkeren hun beeld vast. De HEER pakt juist de hand van zijn volk.","passage":{"chapter":41,"from":7,"to":13}},
+ {"t":"match","stage":"Begrip","id":"boek-jesaja_41_koppel","pairs":[["Israël","Knecht die God uitkoos"],["Abraham","Vriend van God"],["Afgoden","Leeg als wind"]],"exp":"Zo noemt het hoofdstuk deze drie.","passage":{"chapter":41,"from":8,"to":29}},
+ {"t":"info","stage":"Verdieping","title":"Vriend van God","body":"God noemt Abraham hier zijn vriend. In het Nieuwe Testament gebruikt Jakobus die naam ook, als hij over het geloof van Abraham schrijft.","passages":[{"book":"Jakobus","chapter":2,"from":23,"to":23}]},
+ {"t":"reflect","stage":"Verdieping","q":"De volken zetten hun beeld stevig vast om zich veilig te voelen. Waaraan klamp jij je vast als de wereld onrustig is?"}]}

@@ -1,0 +1,32 @@
+{"title":"Waar is God van vroeger?","chapter":63,"book":"Jesaja","steps":[
+ {"t":"info","stage":"Context","title":"Twee heel verschillende delen","body":"Eerst zie je een strenge scène over Gods oordeel. Daarna volgt een terugblik en een gebed. Dat gebed loopt door in hoofdstuk 64.","facts":[
+  {"icon":"road","label":"Edom","value":"Buurvolk van Israël, vaak zijn vijand"},
+  {"icon":"grain","label":"Wijnpers","value":"Een bak waarin je druiven met je voeten uitperst"},
+  {"icon":"pray","label":"Gebed","value":"Herinneren wat God deed en vragen of Hij weer kijkt"}]},
+ {"t":"mc","stage":"Context","id":"boek-jesaja_63_context","kind":"Meerkeuze","q":"Wat is een wijnpers?","options":["Een kruik om wijn in te bewaren","Een bak waarin druiven worden uitgetrapt","Een mes om druiven te snijden"],"answer":1,"exp":"In een wijnpers trapte men het sap uit de druiven. Kleren werden daar rood van.","passage":{"chapter":63,"from":2,"to":3}},
+ {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jesaja 63","scenes":[
+  {"title":"Wie komt daar?","ref":"Jesaja 63:1-6","icon":"question","place":"Edom","visual":"none","beats":[
+   {"k":"text","text":"Iemand komt uit Edom, met rode kleren. Er wordt gevraagd wie Hij is. Het antwoord: Ik, die recht spreek en kan redden."},
+   {"k":"text","text":"Waarom zijn zijn kleren rood? Hij vergelijkt zijn oordeel over de volken met het treden van druiven. Niemand hielp Hem."},
+   {"k":"verse","passage":{"chapter":63,"from":4,"to":4}},
+   {"k":"ask","q":"Waar staat de wijnpers hier voor?","options":["Voor Gods oordeel over de volken","Voor een feest na de oogst","Voor het werk van arme boeren"],"answer":0,"reply":"Het is een hard beeld. God straft het kwaad, en dat is tegelijk bevrijding voor zijn volk."}]},
+  {"title":"Denken aan zijn goedheid","ref":"Jesaja 63:7-10","icon":"heart","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Nu klinkt een andere toon. Iemand wil vertellen over alle goede dingen die de HEER voor Israël deed."},
+   {"k":"text","text":"God noemde hen zijn volk en redde hen. In zijn liefde droeg Hij hen, vroeger, al die tijd."},
+   {"k":"text","text":"Maar zij kwamen in opstand en bedroefden zijn Heilige Geest. Toen kwam God tegenover hen te staan."},
+   {"k":"ask","q":"Wat ging er mis na Gods goede zorg?","options":["God vergat zijn volk zomaar","Het volk kwam in opstand tegen Hem","Een vreemde koning verbood het bidden"],"answer":1,"reply":"De breuk begon bij het volk. Het keerde zich tegen wie hen droeg."}]},
+  {"title":"Waar is Hij nu?","ref":"Jesaja 63:11-14","icon":"water","place":null,"visual":"none","beats":[
+   {"k":"text","text":"Er wordt teruggedacht aan Mozes. God spleet het water voor het volk en leidde hen door de diepte, zonder dat ze struikelden."},
+   {"k":"text","text":"Zijn Geest gaf hun rust, zoals vee rust vindt in een dal. Nu klinkt de vraag: waar is Hij die dat deed?"}]},
+  {"title":"Kijk toch naar ons","ref":"Jesaja 63:15-19","icon":"pray","place":null,"visual":"none","beats":[
+   {"k":"text","text":"De bidder vraagt God om vanuit de hemel te kijken. Waar is zijn ontferming gebleven?"},
+   {"k":"verse","passage":{"chapter":63,"from":16,"to":16}},
+   {"k":"text","text":"Toch noemt de bidder God zijn Vader en Verlosser. Het heiligdom is door vijanden vertrapt. De bidder vraagt God om terug te komen, voor zijn eigen volk."}]}]},
+ {"t":"read","stage":"Lezen","wise":"Luister naar de vragen in dit gebed. Kijk welke herinneringen de bidder aan God voorlegt.","passages":[{"chapter":63,"from":7,"to":16}]},
+ {"t":"mc","stage":"Begrip","id":"boek-jesaja_63_vader","kind":"Meerkeuze","q":"Hoe noemt de bidder God?","options":["Onze vreemde","Onze Vader en Verlosser","Onze strenge buurman"],"answer":1,"exp":"Juist in de nood doet de bidder een beroep op God als Vader.","passage":{"chapter":63,"from":16,"to":16}},
+ {"t":"mc","stage":"Begrip","id":"boek-jesaja_63_denk","kind":"Denkvraag","q":"Waarom denkt de bidder terug aan de tijd van Mozes?","options":["Om God te vragen weer zo te helpen als toen","Om te zeggen dat God toen niets deed","Om het volk terug naar Egypte te sturen"],"answer":0,"exp":"Wat God vroeger deed, geeft moed om nu opnieuw om hulp te vragen.","passage":{"chapter":63,"from":11,"to":15}},
+ {"t":"mc","stage":"Begrip","id":"boek-jesaja_63_waar","kind":"Waar of onwaar","q":"In dit hoofdstuk vertelt de bidder alleen over de trouw van het volk.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij zegt eerlijk dat het volk in opstand kwam.","passage":{"chapter":63,"from":10,"to":10}},
+ {"t":"match","stage":"Begrip","id":"boek-jesaja_63_koppel","pairs":[["Rode kleren","het oordeel"],["Het gespleten water","de redding van vroeger"],["Het heiligdom","door vijanden vertrapt"]],"exp":"Oordeel (1-3), redding van toen (12) en de ellende van nu (18) staan in dit ene hoofdstuk.","passage":{"chapter":63,"from":12,"to":18}},
+ {"t":"info","stage":"Verdieping","title":"De Geest bedroeven","body":"Dit hoofdstuk zegt dat het volk Gods Geest verdriet deed. Paulus gebruikt dezelfde gedachte als hij christenen waarschuwt. God is dus niet onverschillig voor hoe mensen leven.","passages":[{"book":"Efeziërs","chapter":4,"from":30,"to":30}]},
+ {"t":"reflect","stage":"Verdieping","q":"De bidder haalt goede herinneringen op in een slechte tijd. Welke goede herinnering zou jou kunnen helpen als het tegenzit?"}
+]}

@@ -1,0 +1,29 @@
+{"title":"Elke morgen leren luisteren","chapter":50,"book":"Jesaja","steps":[
+{"t":"info","stage":"Context","title":"Heeft God zijn volk weggestuurd?","body":"Het volk voelt zich door God afgedankt, als een vrouw die is weggestuurd. God gaat daarop in. Daarna spreekt een dienaar die wel luistert, ook als dat pijn kost.","facts":[{"icon":"scroll","label":"Scheidbrief","value":"Een brief waarmee een man officieel van zijn vrouw scheidde"},{"icon":"people","label":"Moeder","value":"Beeld voor Sion, de moeder van het volk"},{"icon":"book","label":"Knechtslied","value":"Vers 4-9 geldt als het derde lied over de Knecht"}]},
+{"t":"mc","stage":"Context","id":"boek-jesaja_50_context","kind":"Meerkeuze","q":"Waarvoor diende een scheidbrief?","options":["Om officieel een huwelijk te beëindigen","Om een huis aan een ander te verkopen","Om een dienaar in dienst te nemen"],"answer":0,"exp":"God vraagt waar zo'n brief is. Hij gebruikt het huwelijk als beeld voor zijn band met het volk.","passage":{"chapter":50,"from":1,"to":1}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Jesaja 50","scenes":[
+{"title":"Niet afgedankt","ref":"Jesaja 50:1-3","icon":"question","place":null,"visual":"none","beats":[
+{"k":"text","text":"God vraagt: waar is die scheidbrief dan? En heb Ik jullie soms aan een schuldeiser verkocht? Zo is het niet gegaan."},
+{"k":"text","text":"Het volk is weg door zijn eigen verkeerde daden, niet doordat God te zwak is."},
+{"k":"text","text":"God kwam en riep, maar niemand antwoordde. Toch kan Hij redden: Hij kan de zee droogmaken en de hemel donker maken."},
+{"k":"ask","q":"Waarom is het volk volgens God weggestuurd?","options":["Omdat God niet sterk genoeg was","Omdat God schulden moest betalen","Door hun eigen verkeerde daden"],"answer":2,"reply":"God wijst niet naar zwakheid bij zichzelf, maar naar de ongerechtigheid van het volk."}]},
+{"title":"Een open oor","ref":"Jesaja 50:4-5","icon":"pray","place":null,"visual":"none","beats":[
+{"k":"text","text":"Nu spreekt de dienaar. God gaf hem de tong van een leerling, zodat hij een moe mens met een goed woord kan helpen."},
+{"k":"verse","passage":{"chapter":50,"from":4,"to":5}},
+{"k":"text","text":"Elke morgen maakt God zijn oor wakker. Eerst luistert hij, dan spreekt hij. En hij loopt niet weg."}]},
+{"title":"Niet wegduiken","ref":"Jesaja 50:6-9","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Luisteren kost hem veel. Mensen slaan hem, trekken aan zijn baard en spugen. Hij verbergt zijn gezicht niet."},
+{"k":"text","text":"Hij houdt vol omdat God hem helpt. Zijn gezicht is als steen: vastbesloten."},
+{"k":"text","text":"Als in een rechtszaak daagt hij zijn aanklagers uit. God geeft hem gelijk, wie kan hem dan veroordelen?"},
+{"k":"ask","q":"Waar haalt de dienaar zijn moed vandaan?","options":["Uit het vertrouwen dat God hem helpt","Uit de steun van een groot leger","Uit de hoop dat niemand hem ziet"],"answer":0,"reply":"Twee keer zegt hij dat de Heere HEERE hem helpt."}]},
+{"title":"Welk licht kies je?","ref":"Jesaja 50:10-11","icon":"star","place":null,"visual":"none","beats":[
+{"k":"text","text":"Wie ontzag heeft voor God en in het donker loopt, mag op de naam van de HEER vertrouwen en op Hem steunen."},
+{"k":"text","text":"Maar wie zijn eigen vuur aansteekt en daarop loopt, komt uit in verdriet."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-jesaja_50_volgorde","q":"Zet de lijn van het hoofdstuk in de goede volgorde","items":["God vraagt naar de scheidbrief","De dienaar leert elke morgen luisteren","Hij houdt stand bij slaan en spot","Een keuze tussen vertrouwen en eigen vuur"],"exp":"Van de klacht van het volk gaat het naar de dienaar, en dan naar de lezers zelf.","passage":{"chapter":50,"from":1,"to":11}},
+{"t":"read","stage":"Lezen","wise":"Lees vers 4-9 alsof de dienaar naast je zit. Welke zinnen gaan over zijn oor, en welke over zijn gezicht?","passages":[{"chapter":50,"from":4,"to":11}]},
+{"t":"mc","stage":"Begrip","id":"boek-jesaja_50_tong","kind":"Meerkeuze","q":"Waarvoor krijgt de dienaar de tong van een leerling?","options":["Om ruzies te winnen van geleerde mensen","Om de moede mens met een woord te helpen","Om vreemde talen te kunnen spreken"],"answer":1,"exp":"Zijn woorden zijn bedoeld voor wie moe is (vers 4).","passage":{"chapter":50,"from":4,"to":4}},
+{"t":"mc","stage":"Begrip","id":"boek-jesaja_50_donker","kind":"Denkvraag","q":"Wat raadt vers 10 aan iemand die in het donker loopt?","options":["Zelf zo snel mogelijk een vuur maken","Wachten tot anderen de weg wijzen","Vertrouwen op de HEER en op Hem steunen"],"answer":2,"exp":"Vers 10 noemt vertrouwen. Vers 11 waarschuwt juist voor het eigen vuur.","passage":{"chapter":50,"from":10,"to":11}},
+{"t":"mc","stage":"Begrip","id":"boek-jesaja_50_weg","kind":"Waar of onwaar","q":"De dienaar verbergt zijn gezicht als mensen hem bespugen.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij verbergt zijn gezicht juist niet (vers 6).","passage":{"chapter":50,"from":6,"to":6}},
+{"t":"match","stage":"Begrip","id":"boek-jesaja_50_koppel","pairs":[["Oor","wordt elke morgen gewekt"],["Rug","krijgt slagen"],["Gezicht","hard als steen"]],"exp":"Het oor (vers 4), de rug (vers 6) en het gezicht (vers 7).","passage":{"chapter":50,"from":4,"to":7}},
+{"t":"info","stage":"Verdieping","title":"Wie zal veroordelen?","body":"De vraag van vers 8 en 9 klinkt later terug. Paulus vraagt in Romeinen 8 wie Gods mensen kan aanklagen of veroordelen, en wijst dan op Christus.","passages":[{"book":"Romeinen","chapter":8,"from":33,"to":34}]},
+{"t":"reflect","stage":"Verdieping","q":"De dienaar luistert eerst en spreekt daarna. Wie ken jij die moe is, en wat zou een goed woord kunnen zijn?"}]}
