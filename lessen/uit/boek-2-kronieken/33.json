@@ -4,7 +4,7 @@
  {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Kronieken 33","scenes":[
   {"title":"Diep gevallen","ref":"2 Kronieken 33:1-10","icon":"warning","place":"Jeruzalem","visual":"none","mapPlaces":[],"beats":[
    {"k":"text","text":"Manasse bouwt weer op wat zijn vader Hizkia afbrak. Hij maakt altaren voor afgoden en voor de sterren, zelfs bij de tempel."},
-   {"k":"text","text":"Ook offert hij zijn zonen in het vuur en zoekt raad bij waarzeggers. Hij zet een afgodsbeeld in Gods huis."},
+   {"k":"text","text":"Ook laat hij zijn zonen door het vuur gaan, een gruwelijk afgodisch gebruik, en hij zoekt raad bij waarzeggers. Hij zet een afgodsbeeld in Gods huis."},
    {"k":"text","text":"De HEER spreekt tot Manasse en zijn volk, maar zij luisteren niet."}]},
   {"title":"In ketenen","ref":"2 Kronieken 33:11-13","icon":"pray","place":"Babel","visual":"none","mapPlaces":[],"beats":[
    {"k":"text","text":"Dan komen de legerleiders van de koning van Assyrië. Zij nemen Manasse gevangen, binden hem met ketenen en brengen hem naar Babel."},

@@ -4,7 +4,7 @@
  {"t":"journey","stage":"Verhaallijn","title":"Loop mee door 2 Kronieken 36","scenes":[
   {"title":"Koningen komen en gaan","ref":"2 Kronieken 36:1-10","icon":"crown","place":"Jeruzalem","visual":"none","mapPlaces":[],"beats":[
    {"k":"text","text":"Joahaz wordt koning, maar de koning van Egypte zet hem al snel af en neemt hem mee. Diens broer Jojakim krijgt de troon."},
-   {"k":"text","text":"Jojakim doet wat slecht is. Nebukadnezar komt en neemt voorwerpen uit de tempel mee. Ook de volgende koning, Jojachin, gaat naar Babel. Dan wordt Zedekia koning."}]},
+   {"k":"text","text":"Jojakim doet wat slecht is. Nebukadnezar komt, bindt hem met ketenen om hem naar Babel te brengen en neemt voorwerpen uit de tempel mee. Ook de volgende koning, Jojachin, gaat naar Babel. Dan wordt Zedekia koning."}]},
   {"title":"Niet willen luisteren","ref":"2 Kronieken 36:11-16","icon":"warning","place":"Jeruzalem","visual":"none","mapPlaces":[],"beats":[
    {"k":"text","text":"Zedekia maakt zich niet klein voor wat de profeet Jeremia namens de HEER zegt. Hij komt ook in opstand tegen Babel. Leiders en volk zijn steeds ontrouwer."},
    {"k":"text","text":"De HEER stuurt keer op keer boden, omdat Hij medelijden heeft met zijn volk en zijn huis."},
@@ -14,7 +14,7 @@
    {"k":"text","text":"De koning van de Chaldeeën, zo heten de Babyloniërs, komt. Veel mensen worden gedood. De tempel en de paleizen branden en de muur wordt afgebroken."},
    {"k":"text","text":"Wie overblijft, gaat als dienaar naar Babel, tot Perzië de macht krijgt. Zo komt uit wat Jeremia zei. Het land krijgt rust, als een lange sabbat."}]},
   {"title":"Een nieuw begin","ref":"2 Kronieken 36:22-23","icon":"road","place":"Perzië","visual":"none","mapPlaces":[],"beats":[
-   {"k":"text","text":"Dan raakt de HEER het hart van Kores, de koning van Perzië. Die laat overal bekendmaken dat de God van de hemel hem opdraagt een huis voor Hem te bouwen in Jeruzalem."},
+   {"k":"text","text":"Dan gebeurt weer wat de HEER door Jeremia had gezegd. Hij raakt het hart van Kores, de koning van Perzië. Die laat overal bekendmaken dat de God van de hemel hem opdraagt een huis voor Hem te bouwen in Jeruzalem."},
    {"k":"text","text":"Ieder van Gods volk mag terugkeren. Met die uitnodiging sluit het boek."},
    {"k":"ask","q":"Wie zet Kores ertoe aan zijn bericht te laten rondgaan?","options":["Zedekia, vanuit zijn gevangenschap","De HEER, die zijn hart in beweging brengt","De leiders van Babel, na een opstand"],"answer":1,"reply":"Zelfs de koning van een wereldrijk wordt gebruikt om Gods woord te vervullen."}]}
  ]},

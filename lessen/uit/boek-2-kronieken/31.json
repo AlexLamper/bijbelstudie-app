@@ -7,7 +7,7 @@
    {"k":"text","text":"Ze doen dat ook in Benjamin, Efraïm en Manasse. Pas als alles weg is, gaat ieder naar huis."}]},
   {"title":"Orde in de dienst","ref":"2 Kronieken 31:2-4","icon":"calendar","place":"Jeruzalem","visual":"none","mapPlaces":[],"beats":[
    {"k":"text","text":"Hizkia deelt de priesters en Levieten weer in groepen in, elk met een eigen taak: offeren, danken en zingen."},
-   {"k":"text","text":"De koning geeft zelf een deel van zijn bezit voor de vaste offers. Het volk in Jeruzalem vraagt hij het deel te geven dat de priesters en Levieten toekomt."},
+   {"k":"text","text":"De koning geeft zelf een deel van zijn bezit voor de vaste offers. Het volk in Jeruzalem vraagt hij het deel te geven dat de priesters en Levieten toekomt. Dan kunnen zij zich helemaal aan de wet van de HEER wijden."},
    {"k":"ask","q":"Welk voorbeeld geeft Hizkia zelf bij de gaven?","options":["Hij geeft zelf een deel van zijn bezit","Hij laat de tempel opnieuw bouwen","Hij verhoogt de belasting in het noorden"],"answer":0,"reply":"De koning geeft het voorbeeld met wat van hemzelf is."}]},
   {"title":"Stapels en stapels","ref":"2 Kronieken 31:5-10","icon":"grain","place":"Jeruzalem","visual":"none","mapPlaces":[],"beats":[
    {"k":"text","text":"Zodra het bevel bekend is, brengt het volk volop koren, wijn, olie, honing en vee. Maandenlang groeien de hopen."},

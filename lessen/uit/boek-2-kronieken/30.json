@@ -13,7 +13,7 @@
    {"k":"ask","q":"Hoe reageert het noorden op de lopers?","options":["Iedereen gaat direct met hen mee","Zij nemen de lopers gevangen","Velen spotten, maar sommigen komen"],"answer":2,"reply":"Dezelfde boodschap wordt heel verschillend ontvangen."}]},
   {"title":"Een gebed voor wie niet klaar is","ref":"2 Kronieken 30:15-20","icon":"pray","place":"Jeruzalem","visual":"none","mapPlaces":[],"beats":[
    {"k":"text","text":"Veel mensen uit het noorden hebben zich niet gereinigd volgens de regels. Toch eten zij mee van het paaslam."},
-   {"k":"text","text":"Hizkia stuurt hen niet weg. Hij bidt: laat de goede HEER vergeven aan wie met heel zijn hart God zoekt, ook al is hij niet rein volgens de regels."},
+   {"k":"text","text":"Dan bidt Hizkia voor hen: laat de goede HEER vergeven aan wie met heel zijn hart God zoekt, ook al is hij niet rein volgens de regels."},
    {"k":"verse","passage":{"chapter":30,"from":20,"to":20}}]},
   {"title":"Nog een week erbij","ref":"2 Kronieken 30:21-27","icon":"food","place":"Jeruzalem","visual":"none","mapPlaces":[],"beats":[
    {"k":"text","text":"Het feest duurt zeven dagen vol blijdschap. Dan besluit iedereen er nog zeven dagen bij te doen. De koning en de leiders geven er veel dieren voor."},
@@ -25,7 +25,7 @@
  {"t":"mc","stage":"Begrip","id":"boek-2-kronieken_30_gebed","kind":"Denkvraag","q":"Wat blijkt uit het gebed van Hizkia en de verhoring?","options":["De regels van het feest zijn afgeschaft","God let op het hart dat Hem zoekt","Alleen wie uit Juda komt, hoort erbij"],"answer":1,"exp":"De regels doen ertoe, daarom is vergeving nodig. En de HEER verhoort het gebed voor wie Hem oprecht zoekt.","passage":{"chapter":30,"from":18,"to":20}},
  {"t":"mc","stage":"Begrip","id":"boek-2-kronieken_30_maand","kind":"Meerkeuze","q":"Waarom wordt het feest een maand later gehouden?","options":["De priesters en het volk waren nog niet klaar","De tempel was nog in handen van de vijand","De koning was ziek en kon niet komen"],"answer":0,"exp":"Er waren nog niet genoeg priesters gereinigd en het volk was niet verzameld.","passage":{"chapter":30,"from":2,"to":3}},
  {"t":"mc","stage":"Begrip","id":"boek-2-kronieken_30_eind","kind":"Waar of onwaar","q":"Na de eerste week wil men zo snel mogelijk naar huis.","options":["Waar","Onwaar"],"answer":1,"exp":"Onwaar. Zij vieren nog zeven dagen met blijdschap.","passage":{"chapter":30,"from":23,"to":23}},
- {"t":"match","stage":"Begrip","id":"boek-2-kronieken_30_koppel","pairs":[["Lopers","brengen de brieven rond"],["Priesters","zegenen het volk"],["Vreemdelingen","vieren ook mee"]],"exp":"Het feest brengt heel verschillende mensen samen.","passage":{"chapter":30,"from":25,"to":27}},
+ {"t":"match","stage":"Begrip","id":"boek-2-kronieken_30_koppel","pairs":[["Lopers","brengen de brieven rond"],["Priesters","zegenen het volk"],["Vreemdelingen","vieren ook mee"]],"exp":"Het feest brengt heel verschillende mensen samen.","passage":{"chapter":30,"from":6,"to":27}},
  {"t":"info","stage":"Verdieping","title":"Later vieren mag","body":"In de wet van Mozes staat dat iemand die onrein is of ver op reis is, het paasfeest een maand later mag vieren. Hizkia doet dat nu met het hele volk.","passages":[{"book":"Numeri","chapter":9,"from":10,"to":11}]},
  {"t":"reflect","stage":"Verdieping","q":"Sommigen lachen om de uitnodiging, anderen gaan op weg. Wanneer heb jij een uitnodiging eerst weggewuifd die toch de moeite waard bleek?"}
 ]}
