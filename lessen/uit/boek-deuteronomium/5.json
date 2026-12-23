@@ -1,0 +1,37 @@
+{"title":"De tien woorden opnieuw","chapter":5,"book":"Deuteronomium","steps":[
+{"t":"info","stage":"Context","title":"Ook voor jullie","body":"De Tien Geboden staan al in Exodus 20. Toch zegt Mozes ze opnieuw. Voor de nieuwe generatie mag het geen oud verhaal van de ouders zijn: het verbond geldt voor wie nu leeft.","facts":[
+{"icon":"mountain","label":"Toen","value":"God sprak bij de berg Horeb"},
+{"icon":"people","label":"Nu","value":"Heel Israël wordt bij elkaar geroepen"},
+{"icon":"scroll","label":"Tellen","value":"Christenen en Joden tellen de geboden niet allemaal gelijk"}]},
+{"t":"outline","stage":"Context","title":"Een nieuw deel","body":"De terugblik is klaar. Nu komt het hart van de boodschap.","current":1,"parts":[
+{"icon":"road","title":"Terugblik","range":"1-4","desc":"De reis sinds Horeb en de lessen daaruit."},
+{"icon":"heart","title":"Het grote gebod","range":"5-11","desc":"De Tien Geboden, God liefhebben en niet vergeten."},
+{"icon":"scroll","title":"De wetten","range":"12-26","desc":"Regels voor het leven in het land."},
+{"icon":"crown","title":"Keuze en afscheid","range":"27-34","desc":"Zegen, vloek en de dood van Mozes."}]},
+{"t":"mc","stage":"Context","id":"boek-deuteronomium_5_context","kind":"Denkvraag","q":"Waarom zegt Mozes de geboden nog een keer?","options":["De oude geboden zijn afgeschaft","Ook de nieuwe generatie hoort bij het verbond","Het volk heeft ze nog nooit van God ontvangen"],"answer":1,"exp":"Mozes zegt dat God het verbond met hen sloot die nu levend voor hem staan (vers 2-3).","passage":{"chapter":5,"from":2,"to":3}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Deuteronomium 5","scenes":[
+{"title":"Met ons","ref":"Deuteronomium 5:1-6","icon":"people","place":"Berg Horeb","visual":"none","beats":[
+{"k":"text","text":"Mozes roept heel Israël: luister, leer en doe. De HEER sloot bij Horeb een verbond, zegt hij, niet alleen met de voorouders maar met ons."},
+{"k":"text","text":"Het volk was bang voor het vuur. Daarom stond Mozes tussen God en het volk om de woorden door te geven. Die beginnen met de bevrijding uit Egypte."},
+{"k":"verse","passage":{"chapter":5,"from":6,"to":6}}]},
+{"title":"God en de rustdag","ref":"Deuteronomium 5:7-15","icon":"calendar","place":null,"visual":"none","beats":[
+{"k":"text","text":"Israël mag geen andere goden hebben, geen beelden maken en de naam van God niet misbruiken."},
+{"k":"text","text":"Dan de sabbat, de rustdag. Ook knechten, dieren en vreemdelingen moeten rusten. Mozes noemt als reden: jullie waren zelf slaven in Egypte en God haalde jullie eruit."},
+{"k":"verse","passage":{"chapter":5,"from":15,"to":15}},
+{"k":"ask","q":"Waar moet Israël aan denken bij de rustdag?","options":["Aan de eigen tijd als slaven in Egypte","Aan de verkenners die vruchten meebrachten","Aan de overwinning op koning Og"],"answer":0,"reply":"Wie zelf nooit vrij had, gunt nu ook zijn knecht rust. In Exodus 20 wordt de schepping als reden genoemd."}]},
+{"title":"Leven met elkaar","ref":"Deuteronomium 5:16-21","icon":"family","place":null,"visual":"none","beats":[
+{"k":"text","text":"Daarna komt de omgang met mensen: eer je vader en moeder. Niet doden, geen overspel (ontrouw in het huwelijk), niet stelen en niet liegen tegen een ander."},
+{"k":"text","text":"Het slot gaat over begeren: verlangen naar de vrouw, het huis of het bezit van een ander."}]},
+{"title":"Een hart dat luistert","ref":"Deuteronomium 5:22-33","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"God schreef de woorden op twee stenen platen. De leiders waren bang om te sterven en vroegen Mozes om verder voor hen te luisteren."},
+{"k":"text","text":"De HEER vond dat goed gezegd. Hij wenste dat zij altijd zo'n hart zouden houden, zodat het hun en hun kinderen goed zou gaan."},
+{"k":"verse","passage":{"chapter":5,"from":29,"to":29}},
+{"k":"ask","q":"Wat wenst God voor zijn volk?","options":["Dat het nooit meer iets aan Mozes vraagt","Dat het ontzag voor Hem houdt en het goed heeft","Dat het bij de berg blijft wonen"],"answer":1,"reply":"De geboden zijn gegeven met het oog op leven en welzijn."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-deuteronomium_5_volgorde","q":"Zet op volgorde hoe Mozes het vertelt","items":["God heeft met ons een verbond gesloten","Mozes geeft de geboden door","De leiders zijn bang te sterven","Blijf op de weg die God wijst"],"exp":"Verbond (2-3), geboden (6-21), angst (23-27) en de oproep (32-33).","passage":{"chapter":5,"from":2,"to":33}},
+{"t":"read","stage":"Lezen","wise":"Leg de reden voor de rustdag naast Exodus 20 vers 11. Wat klinkt hier anders?","passages":[{"chapter":5,"from":12,"to":15},{"chapter":5,"from":23,"to":29}]},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_5_tussen","kind":"Meerkeuze","q":"Waarom stond Mozes tussen God en het volk?","options":["Het volk was bang voor het vuur","God wilde alleen met de oudsten spreken","Het volk kon de taal niet verstaan"],"answer":0,"exp":"Ze durfden de berg niet op, dus gaf Mozes de woorden door (vers 5).","passage":{"chapter":5,"from":5,"to":5}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_5_rust","kind":"Meerkeuze","q":"Voor wie brengt de sabbat hier ook rust?","options":["Alleen voor wie land bezit","Voor knechten, vreemdelingen en dieren","Alleen voor de mannen van Israël"],"answer":1,"exp":"Iedereen in huis en erf mag rusten, ook wie weinig te zeggen heeft (vers 14).","passage":{"chapter":5,"from":14,"to":14}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_5_tf","kind":"Waar of onwaar","q":"De HEER wijst de vraag van de leiders om Mozes te laten luisteren af.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij zegt juist dat zij goed gesproken hebben (vers 28).","passage":{"chapter":5,"from":28,"to":31}},
+{"t":"match","stage":"Begrip","id":"boek-deuteronomium_5_koppel","pairs":[["Twee stenen platen","daarop schreef God de woorden"],["Egypte","daar was Israël slaaf"],["Rechts of links","daarheen niet afwijken"]],"exp":"De platen (22), Egypte (15) en de rechte weg (32).","passage":{"chapter":5,"from":15,"to":32}},
+{"t":"info","stage":"Verdieping","title":"Samengevat in liefde","body":"Paulus noemt een aantal van deze geboden en zegt dat ze worden samengevat in één zin: je naaste liefhebben als jezelf. Liefde doet de ander geen kwaad.","passages":[{"book":"Romeinen","chapter":13,"from":9,"to":10}]},
+{"t":"reflect","stage":"Verdieping","q":"Bij de sabbat denkt God ook aan wie voor een ander werkt. Wie om jou heen krijgt door jou wel of juist geen rust?"}]}

@@ -1,0 +1,35 @@
+{"title":"Eén plek om feest te vieren","chapter":12,"book":"Deuteronomium","steps":[
+{"t":"info","stage":"Context","title":"De wetten beginnen","body":"Hier begint een lang deel met regels voor het leven in het land. De eerste regels gaan over de eredienst: waar en hoe Israël God mag dienen.","facts":[
+{"icon":"crown","label":"Offer","value":"Iets wat je aan God geeft, vaak een dier of een deel van de oogst"},
+{"icon":"grain","label":"Tienden","value":"Een tiende deel van de opbrengst, apart gehouden voor God"},
+{"icon":"people","label":"Leviet","value":"Iemand van de stam Levi, zonder eigen stuk land"}]},
+{"t":"outline","stage":"Context","title":"Waar ben je in het boek?","body":"Na de terugblik en het grote gebod komt nu het deel met de wetten.","current":2,"parts":[
+{"icon":"road","title":"Terugblik","range":"1-4","desc":"Wat er sinds de Horeb gebeurd is."},
+{"icon":"heart","title":"Het grote gebod","range":"5-11","desc":"God liefhebben en Hem niet vergeten."},
+{"icon":"scroll","title":"De wetten","range":"12-26","desc":"Regels voor eredienst, recht en samenleven."},
+{"icon":"mountain","title":"Zegen, vloek en afscheid","range":"27-34","desc":"De keuze, het lied en de dood van Mozes."}]},
+{"t":"mc","stage":"Context","id":"boek-deuteronomium_12_context","kind":"Meerkeuze","q":"Wat zijn tienden?","options":["Een tiende deel van de opbrengst, apart gehouden voor God","De tien woorden die op de stenen tafelen staan","Tien dagen waarop niemand mag werken"],"answer":0,"exp":"Bij de offers en gaven die Israël naar Gods plek brengt, horen de tienden (12:6).","passage":{"chapter":12,"from":6,"to":6}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Deuteronomium 12","scenes":[
+{"title":"Niet zoals de volken","ref":"Deuteronomium 12:1-4","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"De volken in het land dienden hun goden op bergen, heuvels en onder groene bomen. Israël moet die plaatsen, altaren en beelden weghalen."},
+{"k":"text","text":"En Israël mag de HEER niet op die manier dienen."}]},
+{"title":"De plek die God kiest","ref":"Deuteronomium 12:5-14","icon":"house","place":null,"visual":"none","beats":[
+{"k":"text","text":"God zal één plek kiezen voor zijn naam. Daar brengt Israël zijn offers en tienden, niet op elke plek die iemand zelf mooi vindt."},
+{"k":"text","text":"Nu doet ieder nog wat hij zelf goed vindt. In het land, als er rust is, wordt dat anders."},
+{"k":"verse","passage":{"chapter":12,"from":12,"to":12}},
+{"k":"text","text":"Op die plek is het feest voor God: met zonen, dochters, knechten, dienaressen en de Leviet, die geen eigen land heeft."},
+{"k":"ask","q":"Wie mag er allemaal meevieren op die plek?","options":["Alleen de vaders van elk gezin","Het hele huis, ook de knechten en de Leviet"],"answer":1,"reply":"De vreugde is niet voor een kleine groep. Niemand in huis blijft buiten (12:12)."}]},
+{"title":"Vlees thuis","ref":"Deuteronomium 12:15-28","icon":"food","place":null,"visual":"none","beats":[
+{"k":"text","text":"Gewoon vlees eten mag ook thuis, ver van de gekozen plek. Offers en beloofde gaven horen wel op die plek."},
+{"k":"text","text":"Eén ding mag nooit: het bloed eten. Het bloed staat voor het leven, en daarom giet je het uit op de grond."},
+{"k":"ask","q":"Waarom mag het bloed niet gegeten worden?","options":["Omdat in het bloed het leven is","Omdat bloed te duur is om te gebruiken"],"answer":0,"reply":"Het leven van een dier moet met eerbied behandeld worden (12:23)."}]},
+{"title":"Niet nieuwsgierig afkijken","ref":"Deuteronomium 12:29-32","icon":"search","place":null,"visual":"none","beats":[
+{"k":"text","text":"Mozes waarschuwt: ga niet vragen hoe die volken hun goden dienden, om het zelf ook zo te doen. Zij deden dingen die God haat, zelfs kinderen verbranden."},
+{"k":"text","text":"Houd je aan wat God zegt. Doe er niets bij en laat er niets van weg."}]}]},
+{"t":"read","stage":"Lezen","wise":"Tel niet de regels, maar zoek de blijdschap. Waar is er sprake van samen eten en vrolijk zijn?","passages":[{"chapter":12,"from":4,"to":14}]},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_12_plek","kind":"Meerkeuze","q":"Waar moet Israël zijn offers brengen?","options":["Op elke heuvel in de buurt","Op de plek die God zelf kiest","Bij de altaren van de oude bewoners"],"answer":1,"exp":"God kiest de plek voor zijn naam, en daarheen brengt het volk zijn offers (12:11, 12:14).","passage":{"chapter":12,"from":13,"to":14}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_12_vlees","kind":"Waar of onwaar","q":"Wie ver van de gekozen plek woont, mag nooit vlees eten.","options":["Waar","Onwaar"],"answer":1,"exp":"Gewoon vlees mag thuis geslacht en gegeten worden, zonder het bloed (12:21-23).","passage":{"chapter":12,"from":21,"to":23}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_12_denk","kind":"Denkvraag","q":"Waarom mag Israël niet afkijken hoe de volken hun goden dienden?","options":["Omdat daar dingen gebeurden die God haat","Omdat die volken veel armer waren dan Israël","Omdat hun feesten te kort duurden"],"answer":0,"exp":"Mozes noemt zelfs het verbranden van kinderen. Zo mag de HEER niet gediend worden (12:31).","passage":{"chapter":12,"from":30,"to":31}},
+{"t":"match","stage":"Begrip","id":"boek-deuteronomium_12_koppel","pairs":[["De gekozen plek","daar komen de offers"],["Thuis in de stad","gewoon vlees eten"],["Het bloed","uitgieten op de grond"]],"exp":"Zie de verzen 11, 15 en 16.","passage":{"chapter":12,"from":11,"to":16}},
+{"t":"info","stage":"Verdieping","title":"Welke plek?","body":"Het hoofdstuk noemt geen naam. Later bouwt koning Salomo de tempel in Jeruzalem en noemt die de plaats waar Gods naam is. Ook hij zegt dat de hemel God niet kan bevatten.","passages":[{"book":"1 Koningen","chapter":8,"from":27,"to":29}]},
+{"t":"reflect","stage":"Verdieping","q":"Met wie zou jij een dankbaar moment willen delen, ook iemand die er niet vanzelf bij hoort?"}]}

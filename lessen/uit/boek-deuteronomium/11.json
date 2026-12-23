@@ -1,0 +1,32 @@
+{"title":"Een land dat van de regen leeft","chapter":11,"book":"Deuteronomium","steps":[
+{"t":"info","stage":"Context","title":"Wie het zelf gezien heeft","body":"Mozes richt zich tot mensen die Gods daden zelf hebben gezien: de redding uit Egypte en de jaren in de woestijn. Hij sluit hier het deel over het grote gebod af.","facts":[
+{"icon":"water","label":"Schelfzee","value":"Het water waarin het leger van Egypte omkwam"},
+{"icon":"warning","label":"Dathan en Abiram","value":"Twee mannen die de aarde verslond, met hun gezinnen en tenten"},
+{"icon":"grain","label":"Vroege en late regen","value":"De regen aan het begin en aan het eind van het groeiseizoen"}]},
+{"t":"mc","stage":"Context","id":"boek-deuteronomium_11_context","kind":"Meerkeuze","q":"Tot wie spreekt Mozes hier vooral?","options":["Tot mensen die Gods grote daden zelf zagen","Tot de volken die al in Kanaän wonen","Tot de koning van Egypte en zijn leger"],"answer":0,"exp":"Mozes zegt dat hun eigen ogen het grote werk van de HEER hebben gezien (11:7).","passage":{"chapter":11,"from":2,"to":7}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Deuteronomium 11","scenes":[
+{"title":"Met eigen ogen","ref":"Deuteronomium 11:1-9","icon":"search","place":"Rode Zee","visual":"none","beats":[
+{"k":"text","text":"Mozes begint met liefde: houd van de HEER en doe wat Hij zegt. Daarna herinnert hij aan Egypte, aan de zee en aan Dathan en Abiram."},
+{"k":"text","text":"Wie dat gezien heeft, weet hoe groot God is. Daarom: houd zijn geboden, dan worden jullie sterk en mogen jullie lang in het land wonen."}]},
+{"title":"Anders dan Egypte","ref":"Deuteronomium 11:10-17","icon":"water","place":"Egypte","visual":"none","beats":[
+{"k":"text","text":"In Egypte moest je na het zaaien zelf voor water zorgen, als in een groentetuin. Het nieuwe land heeft bergen en dalen en drinkt het water van de regen."},
+{"k":"text","text":"God zorgt voor dat land, het hele jaar door. Als Israël Hem liefheeft en dient, geeft Hij regen op tijd. Gaat het andere goden dienen, dan blijft de regen uit."},
+{"k":"ask","q":"Waar komt het water in het nieuwe land vandaan?","options":["Uit kanalen die het volk zelf graaft","Uit de regen die God geeft"],"answer":1,"reply":"Het volk blijft dus elk jaar afhankelijk van God (11:11-14)."}]},
+{"title":"Woorden dicht bij je","ref":"Deuteronomium 11:18-25","icon":"house","place":null,"visual":"none","beats":[
+{"k":"text","text":"Bewaar deze woorden in je hart. Bind ze op je hand en voorhoofd, schrijf ze op je deurposten en poorten."},
+{"k":"text","text":"Leer ze aan je kinderen: thuis en onderweg, bij het slapengaan en bij het opstaan. Dan zal God ook de sterkere volken verdrijven."},
+{"k":"ask","q":"Wanneer moet er over Gods woorden gesproken worden?","options":["Midden in het gewone leven van elke dag","Alleen op grote feestdagen"],"answer":0,"reply":"Thuis, op weg, bij het liggen en opstaan: het hoort bij de hele dag (11:19)."}]},
+{"title":"Kiezen op twee bergen","ref":"Deuteronomium 11:26-32","icon":"mountain","place":"Berg Gerizim","visual":"none","beats":[
+{"k":"text","text":"Mozes legt twee dingen voor het volk neer: zegen als zij luisteren, vloek als zij niet luisteren en andere goden volgen."},
+{"k":"verse","passage":{"chapter":11,"from":29,"to":29}},
+{"k":"text","text":"Als zij in het land zijn, moet de zegen klinken op de berg Gerizim en de vloek op de berg Ebal."}]}]},
+{"t":"map","stage":"Gedachtegang","title":"Twee bergen","focus":["Berg Gerizim","Berg Ebal"],"notes":{"Berg Gerizim":"Op deze berg moet de zegen worden uitgesproken (11:29).","Berg Ebal":"Op deze berg moet de vloek worden uitgesproken (11:29)."},"tasks":[{"q":"Op welke berg hoort de zegen?","place":"Berg Gerizim","exp":"De zegen klinkt op de Gerizim, de vloek op de Ebal (11:29)."}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-deuteronomium_11_volgorde","q":"Zet de stappen van Mozes in de goede volgorde","items":["Herinneren wat God gedaan heeft","Uitleggen dat het land van regen leeft","De woorden leren aan de kinderen","Kiezen tussen zegen en vloek"],"exp":"Eerst de herinnering (2-7), dan het land (10-17), het doorgeven (18-21) en de keuze (26-28).","passage":{"chapter":11,"from":2,"to":28}},
+{"t":"read","stage":"Lezen","wise":"Vergelijk Egypte met het nieuwe land. Wat moet de boer daar zelf doen, en wat kan hij niet zelf?","passages":[{"chapter":11,"from":10,"to":17}]},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_11_regen","kind":"Denkvraag","q":"Waarom past de regen bij de boodschap van Mozes?","options":["Regen kun je niet zelf maken, dus je blijft op God aangewezen","Regen maakt het land minder vruchtbaar dan Egypte","Regen zorgt dat het volk niet meer hoeft te zaaien"],"answer":0,"exp":"Het land leeft van de regen die God op tijd geeft (11:11, 11:14).","passage":{"chapter":11,"from":11,"to":14}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_11_kind","kind":"Waar of onwaar","q":"Alleen de priesters hoeven deze woorden te leren.","options":["Waar","Onwaar"],"answer":1,"exp":"Het volk moet ze in het hart bewaren en aan de kinderen leren (11:18-19).","passage":{"chapter":11,"from":18,"to":19}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_11_keuze","kind":"Meerkeuze","q":"Waarvan hangt het af of het volk zegen of vloek krijgt?","options":["Van de sterkte van zijn leger","Van het luisteren naar Gods geboden","Van de berg waarop het gaat wonen"],"answer":1,"exp":"Zegen hoort bij luisteren, vloek bij niet luisteren en andere goden volgen (11:27-28).","passage":{"chapter":11,"from":26,"to":28}},
+{"t":"match","stage":"Begrip","id":"boek-deuteronomium_11_koppel","pairs":[["Egypte","zelf zorgen voor water"],["Het nieuwe land","drinkt water van de regen"],["Deurposten","daarop komen de woorden"]],"exp":"Zie de verzen 10, 11 en 20.","passage":{"chapter":11,"from":10,"to":20}},
+{"t":"info","stage":"Verdieping","title":"Teksten aan de deur","body":"Veel Joden doen deze woorden ook letterlijk. Zij hebben een kokertje met bijbeltekst aan de deurpost, de mezoeza, en dragen bij het gebed doosjes met tekst op arm en hoofd."},
+{"t":"info","stage":"Verdieping","title":"Later bij de twee bergen","body":"In het boek Jozua doet het volk wat Mozes hier vraagt. Israël staat bij de Gerizim en de Ebal, en Jozua leest zegen en vloek voor.","passages":[{"book":"Jozua","chapter":8,"from":33,"to":34}]},
+{"t":"reflect","stage":"Verdieping","q":"Welke woorden of gedachten wil jij op een plek zetten waar je ze elke dag ziet?"}]}

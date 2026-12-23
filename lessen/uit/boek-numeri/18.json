@@ -5,6 +5,7 @@
 {"title":"Wie houdt de wacht","ref":"Numeri 18:1-7","icon":"warning","place":null,"visual":"none","beats":[
 {"k":"text","text":"God spreekt tot Aäron. Hij en zijn zonen dragen de verantwoordelijkheid voor de heilige plek. Gaat daar iets mis, dan is het hun zaak."},
 {"k":"text","text":"De Levieten helpen hen, maar komen niet bij het altaar en de heilige voorwerpen. Zo komt er geen toorn meer over het volk."},
+{"k":"text","text":"God zegt ook dat Hij het priesterschap aan hen geeft, als een geschenk."},
 {"k":"verse","passage":{"chapter":18,"from":7,"to":7}},
 {"k":"ask","q":"Hoe noemt God het priesterschap van Aäron?","options":["Een straf die hij moet dragen","Een geschenk dat God geeft","Een recht dat hij zelf heeft verdiend"],"answer":1,"reply":"Het is een zware verantwoordelijkheid, en toch noemt God het een gave."}]},
 {"title":"Eten van het altaar","ref":"Numeri 18:8-19","icon":"food","place":null,"visual":"none","beats":[

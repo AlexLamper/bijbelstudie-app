@@ -115,7 +115,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "In de eerste maand is het Pascha. Daarna volgt een week waarin men brood zonder gist eet."
+       "text": "In de eerste maand is het Pascha. Daarna volgt een week met brood zonder gist en extra offers. Het dagelijkse offer gaat gewoon door."
       },
       {
        "k": "text",
@@ -243,8 +243,8 @@
    "exp": "Elk moment heeft zijn eigen offer.",
    "passage": {
     "chapter": 28,
-    "from": 16,
-    "to": 17
+    "from": 9,
+    "to": 26
    }
   },
   {

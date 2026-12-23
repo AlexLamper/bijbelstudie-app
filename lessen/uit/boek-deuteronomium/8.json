@@ -1,0 +1,32 @@
+{"title":"Honger en overvloed","chapter":8,"book":"Deuteronomium","steps":[
+{"t":"info","stage":"Context","title":"Terugkijken en vooruitkijken","body":"Israël heeft veertig jaar door de woestijn getrokken. Nu ligt een vruchtbaar land voor hen. Mozes vraagt hen te onthouden wat zij onderweg geleerd hebben.","facts":[
+{"icon":"desert","label":"Woestijn","value":"Een droog en gevaarlijk gebied waar weinig eten en water is"},
+{"icon":"grain","label":"Manna","value":"Het eten dat God in de woestijn gaf"},
+{"icon":"search","label":"Verootmoedigen","value":"Klein maken: laten merken dat je niet alles zelf kunt"}]},
+{"t":"mc","stage":"Context","id":"boek-deuteronomium_8_context","kind":"Meerkeuze","q":"Wat is manna?","options":["Een bron in de woestijn","Eten dat God onderweg aan het volk gaf","Een feest na de oogst"],"answer":1,"exp":"God voedde Israël in de woestijn met manna, iets wat zij niet kenden (8:3).","passage":{"chapter":8,"from":3,"to":3}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Deuteronomium 8","scenes":[
+{"title":"De les van de honger","ref":"Deuteronomium 8:1-6","icon":"desert","place":null,"visual":"none","beats":[
+{"k":"text","text":"Mozes zegt: denk aan de hele weg van veertig jaar. God liet jullie merken dat jullie Hem nodig hadden. Hij stelde jullie op de proef om te zien wat er in jullie hart was."},
+{"k":"text","text":"Zij hadden honger, en toen gaf God manna. Zo leerden zij: een mens leeft niet alleen van brood, maar van alles wat God spreekt."},
+{"k":"verse","passage":{"chapter":8,"from":5,"to":5}},
+{"k":"text","text":"God voedt hen op zoals een vader zijn zoon. Ook hun kleren versleten niet en hun voeten zwollen niet op."},
+{"k":"ask","q":"Met wie vergelijkt Mozes God in de woestijn?","options":["Met een vader die zijn zoon opvoedt","Met een koopman die zijn winst telt"],"answer":0,"reply":"De moeilijke tijd was niet zinloos. Mozes noemt het opvoeding (8:5)."}]},
+{"title":"Een goed land","ref":"Deuteronomium 8:7-10","icon":"mountain","place":null,"visual":"none","beats":[
+{"k":"text","text":"Nu komt een heel ander beeld. Het land heeft beken en bronnen, graan, druiven, vijgen, olijven en honing. In de bergen zit ijzer en koper."},
+{"k":"text","text":"Niemand hoeft er tekort te komen. Als het volk gegeten heeft en vol is, moet het God danken voor het goede land."}]},
+{"title":"Het gevaar van een volle maag","ref":"Deuteronomium 8:11-18","icon":"warning","place":"Egypte","visual":"none","beats":[
+{"k":"text","text":"Mozes waarschuwt: als je goede huizen hebt, veel vee en veel zilver, kun je trots worden. Dan vergeet je God, Die je uit de slavernij in Egypte haalde."},
+{"k":"verse","passage":{"chapter":8,"from":17,"to":18}},
+{"k":"text","text":"Wie denkt dat hij alles zelf heeft verdiend, moet bedenken: God geeft de kracht om iets te bereiken."},
+{"k":"ask","q":"Wanneer is het gevaar om God te vergeten groot?","options":["Als het volk honger heeft","Als het volk het goed heeft en veel bezit"],"answer":1,"reply":"Juist voorspoed kan het geheugen zwak maken. Daarom klinkt de waarschuwing nu al."}]},
+{"title":"Wat er op het spel staat","ref":"Deuteronomium 8:19-20","icon":"road","place":null,"visual":"none","beats":[
+{"k":"text","text":"Het slot is ernstig. Als Israël God vergeet en andere goden dient, zal het ondergaan, net als de volken vóór hen."},
+{"k":"text","text":"De reden die Mozes noemt: dan heeft het volk niet naar de stem van de HEER geluisterd."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-deuteronomium_8_volgorde","q":"Zet de stappen uit dit hoofdstuk in de goede volgorde","items":["Terugdenken aan de woestijn","Het goede land wordt beschreven","Waarschuwing om in voorspoed niet te vergeten","Wat er gebeurt als zij andere goden dienen"],"exp":"De tekst gaat van de woestijn (2-6) naar het land (7-10), de waarschuwing (11-18) en het slot (19-20).","passage":{"chapter":8,"from":2,"to":20}},
+{"t":"read","stage":"Lezen","wise":"Let op de woorden die bij eten horen. Wat gebeurt er eerst bij honger, en wat later bij genoeg?","passages":[{"chapter":8,"from":2,"to":3},{"chapter":8,"from":10,"to":18}]},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_8_brood","kind":"Meerkeuze","q":"Wat moest Israël door de honger en het manna leren?","options":["Een mens heeft meer nodig dan brood: ook Gods woord","Wie hard werkt, krijgt altijd genoeg","Eten is niet belangrijk voor een mens"],"answer":0,"exp":"Het volk leeft niet van brood alleen, maar van wat God spreekt (8:3).","passage":{"chapter":8,"from":3,"to":3}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_8_kracht","kind":"Waar of onwaar","q":"Volgens Mozes geeft God de kracht waarmee mensen bezit krijgen.","options":["Waar","Onwaar"],"answer":0,"exp":"Het volk mag niet zeggen dat de eigen hand alles deed (8:17-18).","passage":{"chapter":8,"from":17,"to":18}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_8_denk","kind":"Denkvraag","q":"Waarom noemt Mozes de woestijn juist voordat het volk rijk wordt?","options":["Om hen bang te maken voor het nieuwe land","Zodat zij onthouden dat zij van God afhankelijk zijn","Omdat hij liever in de woestijn wil blijven wonen"],"answer":1,"exp":"De herinnering aan de weg beschermt tegen trots en vergeten (8:2, 8:14).","passage":{"chapter":8,"from":11,"to":14}},
+{"t":"match","stage":"Begrip","id":"boek-deuteronomium_8_koppel","pairs":[["Honger","het manna als eten"],["Voorspoed","gevaar om God te vergeten"],["Verzadigd zijn","God danken voor het land"]],"exp":"Zie de verzen 3, 10 en 12-14.","passage":{"chapter":8,"from":3,"to":14}},
+{"t":"info","stage":"Verdieping","title":"Jezus in de woestijn","body":"Als Jezus lang niets gegeten heeft, wordt Hij verzocht om van stenen brood te maken. Hij antwoordt met de regel uit dit hoofdstuk: een mens leeft niet van brood alleen.","passages":[{"book":"Mattheüs","chapter":4,"from":3,"to":4}]},
+{"t":"reflect","stage":"Verdieping","q":"Wat heb je in een moeilijke tijd geleerd dat je niet wilt vergeten nu het beter gaat?"}]}

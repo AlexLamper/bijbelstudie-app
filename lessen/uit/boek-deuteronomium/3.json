@@ -1,0 +1,30 @@
+{"title":"Og verslagen, Mozes bidt","chapter":3,"book":"Deuteronomium","steps":[
+{"t":"info","stage":"Context","title":"Moed voor wat komt","body":"Mozes vertelt over een tweede koning, Og van Basan. Hij wil dat het volk onthoudt wie er toen hielp, want aan de overkant van de Jordaan wachten nieuwe gevechten.","facts":[
+{"icon":"crown","label":"Og","value":"Koning van Basan, bekend om zijn grootte"},
+{"icon":"mountain","label":"Hermon","value":"Hoge berg in het noorden"},
+{"icon":"people","label":"Jozua","value":"De man die Mozes gaat opvolgen"}]},
+{"t":"mc","stage":"Context","id":"boek-deuteronomium_3_context","kind":"Meerkeuze","q":"Waarom haalt Mozes oude gevechten terug?","options":["Om het volk moed te geven voor wat nog komt","Om de buit van toen opnieuw te verdelen","Om te zeggen dat er nooit meer gevochten wordt"],"answer":0,"exp":"Wat God eerder deed, is een reden om niet bang te zijn (vers 21-22).","passage":{"chapter":3,"from":21,"to":22}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Deuteronomium 3","scenes":[
+{"title":"Koning Og","ref":"Deuteronomium 3:1-11","icon":"crown","place":"Edrei","visual":"none","beats":[
+{"k":"text","text":"Og trekt met zijn leger tegen Israël op. De HEER zegt: wees niet bang voor hem, Ik geef hem in jullie hand. Israël wint en neemt zijn steden in."},
+{"k":"text","text":"Ook steden met hoge muren vallen. De tekst zegt dat mannen, vrouwen en kinderen gedood worden. Dat is hard. Uitleggers denken verschillend over hoe we dit moeten begrijpen."},
+{"k":"text","text":"Og was een reus. Zijn grote bed van ijzer was nog bekend. Juist zo'n tegenstander kon het volk niet tegenhouden."},
+{"k":"ask","q":"Wat had de HEER vooraf tegen Mozes gezegd?","options":["Sluit vrede met Og","Wees niet bang voor hem","Ga met een grote boog om Basan heen"],"answer":1,"reply":"De belofte komt vóór de strijd: God geeft Og in hun hand."}]},
+{"title":"Land aan deze kant","ref":"Deuteronomium 3:12-20","icon":"house","place":"Gilead","visual":"none","beats":[
+{"k":"text","text":"Het veroverde land ten oosten van de Jordaan gaat naar de stammen Ruben en Gad en de helft van de stam Manasse."},
+{"k":"text","text":"Maar hun strijdbare mannen mogen niet achterblijven. Zij trekken mee over de Jordaan, tot de andere stammen ook rust hebben. Vrouwen, kinderen en vee blijven achter."},
+{"k":"ask","q":"Waarom moeten deze mannen toch mee de rivier over?","options":["Om daar een beter stuk land te zoeken","Omdat hun eigen land te klein is","Om de andere stammen te helpen"],"answer":2,"reply":"Wie zelf al een plek heeft, laat de anderen niet in de steek."}]},
+{"title":"Kijken, niet gaan","ref":"Deuteronomium 3:21-29","icon":"mountain","place":"Pisgah","visual":"none","beats":[
+{"k":"text","text":"Mozes zegt tegen Jozua: je hebt gezien wat God met twee koningen deed. Zo zal Hij het weer doen. Wees niet bang, Hij strijdt voor jullie."},
+{"k":"text","text":"Daarna vraagt Mozes de HEER om zelf te mogen oversteken en het goede land te zien. De HEER zegt nee en wil er niet meer over horen."},
+{"k":"verse","passage":{"chapter":3,"from":26,"to":26}},
+{"k":"text","text":"Mozes mag wel van de top van de Pisga naar alle kanten kijken. En hij moet Jozua moed geven, want die zal het volk naar de overkant leiden."}]}]},
+{"t":"map","stage":"Gedachtegang","title":"Het land van Og","focus":["Edrei","Berg Hermon","Pisgah"],"notes":{"Edrei":"Hier trekt Og ten strijde","Berg Hermon":"Grens in het noorden","Pisgah":"Uitkijkpunt voor Mozes"},"tasks":[{"q":"Vanaf welke plek mag Mozes het land bekijken?","place":"Pisgah","exp":"Van de top van de Pisga kijkt hij naar alle kanten (vers 27)."}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-deuteronomium_3_volgorde","q":"Zet dit hoofdstuk in de goede volgorde","items":["Israël verslaat Og","Het land wordt aan stammen gegeven","Mozes vraagt of hij mag oversteken","Mozes moet Jozua moed geven"],"exp":"Strijd (1-7), verdeling (12-17), gebed (23-25) en de opdracht rond Jozua (28).","passage":{"chapter":3,"from":1,"to":28}},
+{"t":"read","stage":"Lezen","wise":"Kijk hoe Mozes zijn vraag begint. Wat zegt hij eerst over God?","passages":[{"chapter":3,"from":21,"to":28}]},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_3_gebed","kind":"Meerkeuze","q":"Hoe antwoordt de HEER op de vraag van Mozes?","options":["Hij stelt de beslissing uit","Hij laat hem het land zien, maar niet ingaan","Hij laat hem toch met Jozua meegaan"],"answer":1,"exp":"Mozes mag kijken vanaf de Pisga, maar de Jordaan niet over (vers 27).","passage":{"chapter":3,"from":26,"to":27}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_3_waarom","kind":"Denkvraag","q":"Waarom vertelt Mozes het volk over zijn afgewezen gebed?","options":["Zo horen ze dat niet hij, maar Jozua hen verder leidt","Zo kunnen ze God vragen Jozua ook tegen te houden","Zo weten ze dat bidden bij de grens verboden is"],"answer":0,"exp":"Het volk moet straks zonder Mozes verder. God heeft al voor een opvolger gezorgd.","passage":{"chapter":3,"from":27,"to":28}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_3_tf","kind":"Waar of onwaar","q":"Volgens Mozes wint het volk straks vooral door de eigen kracht.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij zegt dat de HEER zelf voor hen strijdt (vers 22).","passage":{"chapter":3,"from":22,"to":22}},
+{"t":"match","stage":"Begrip","id":"boek-deuteronomium_3_koppel","pairs":[["Og","reus en koning van Basan"],["Ruben en Gad","krijgen land, maar helpen nog mee"],["Jozua","zal het volk verder leiden"]],"exp":"Og (11), de stammen (16-20) en Jozua (28).","passage":{"chapter":3,"from":11,"to":28}},
+{"t":"info","stage":"Verdieping","title":"Zo loopt het af","body":"Aan het slot van het boek gebeurt wat hier gezegd wordt. Mozes klimt de berg op, de HEER laat hem het land zien, en daar in Moab sterft hij zonder de Jordaan over te gaan.","passages":[{"book":"Deuteronomium","chapter":34,"from":4,"to":5}]},
+{"t":"reflect","stage":"Verdieping","q":"Mozes krijgt niet wat hij vraagt, maar wel een taak voor een ander. Hoe ga jij om met een 'nee' op iets waar je naar verlangt?"}]}

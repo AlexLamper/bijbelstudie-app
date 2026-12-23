@@ -200,7 +200,7 @@
    "stage": "Begrip",
    "id": "boek-numeri_24_geest",
    "kind": "Meerkeuze",
-   "q": "Wat gebeurt er als Bileam het volk ziet liggen?",
+   "q": "Wat gebeurt er als Bileam het volk ziet?",
    "options": [
     "Hij gaat weer tekens zoeken",
     "De Geest van God komt op hem",
@@ -247,15 +247,15 @@
      "komt uit Jakob"
     ],
     [
-     "De woede",
-     "van koning Balak"
+     "Een leeuw",
+     "zo sterk is het volk"
     ]
    ],
    "exp": "Bileam spreekt in beelden. Balak begrijpt maar al te goed dat ze in het voordeel van Israël zijn.",
    "passage": {
     "chapter": 24,
     "from": 5,
-    "to": 10
+    "to": 17
    }
   },
   {
@@ -280,13 +280,19 @@
    "t": "info",
    "stage": "Verdieping",
    "title": "Wie is de ster?",
-   "body": "Uitleggers lezen dit op meer dan een manier. Sommigen denken aan koning David, die later Moab en Edom onderwerpt. Veel Joden en christenen hebben er ook de Messias in gezien, de beloofde koning.",
+   "body": "Het hoofdstuk noemt geen naam, en uitleggers lezen dit verschillend. Sommigen denken aan koning David, die later Moab en Edom onderwerpt. Veel Joden en christenen zien er ook de Messias in, de beloofde koning.",
    "passages": [
     {
      "book": "2 Samuël",
      "chapter": 8,
      "from": 2,
      "to": 2
+    },
+    {
+     "book": "2 Samuël",
+     "chapter": 8,
+     "from": 14,
+     "to": 14
     }
    ]
   },

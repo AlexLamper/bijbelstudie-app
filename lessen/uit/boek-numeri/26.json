@@ -25,7 +25,7 @@
    "t": "outline",
    "stage": "Context",
    "title": "Een nieuw deel begint",
-   "body": "Hier start het laatste deel van Numeri. Het draait om de kinderen van wie uit Egypte trokken.",
+   "body": "Hier start het laatste deel van Numeri. Het draait om de kinderen van de mensen die uit Egypte trokken.",
    "current": 3,
    "parts": [
     {
@@ -110,7 +110,7 @@
       },
       {
        "k": "text",
-       "text": "Er staat ook dat de zonen van Korach niet stierven. Een opstand van een vader is niet het einde van een familie."
+       "text": "Er staat ook dat de zonen van Korach niet stierven. Zijn familie bestaat dus nog."
       },
       {
        "k": "text",
@@ -272,7 +272,7 @@
    "passage": {
     "chapter": 26,
     "from": 9,
-    "to": 10
+    "to": 62
    }
   },
   {

@@ -1,0 +1,29 @@
+{"title":"Wie loop je achterna?","chapter":13,"book":"Deuteronomium","steps":[
+{"t":"info","stage":"Context","title":"Trouw op de proef","body":"Israël is een verbond met de HEER aangegaan. Dit hoofdstuk bespreekt drie gevallen waarin iemand het volk naar andere goden wil trekken. De straffen zijn zwaar.","facts":[
+{"icon":"question","label":"Profeet","value":"Iemand die zegt namens God of een god te spreken"},
+{"icon":"star","label":"Teken of wonder","value":"Iets bijzonders dat moet laten zien dat iemand gelijk heeft"},
+{"icon":"warning","label":"Moeilijk","value":"De doodstraf hier hoort bij Israël in die tijd; het is geen opdracht aan lezers"}]},
+{"t":"mc","stage":"Context","id":"boek-deuteronomium_13_context","kind":"Meerkeuze","q":"Waar gaan de drie gevallen in dit hoofdstuk over?","options":["Over ruzie om grond en water","Over verleiding om andere goden te dienen","Over regels voor het slachten van dieren"],"answer":1,"exp":"Een profeet, iemand die dichtbij staat of mannen in een stad roepen op om andere goden te dienen (13:2, 13:6, 13:13).","passage":{"chapter":13,"from":1,"to":2}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Deuteronomium 13","scenes":[
+{"title":"Een wonder is niet genoeg","ref":"Deuteronomium 13:1-5","icon":"star","place":null,"visual":"none","beats":[
+{"k":"text","text":"Stel: een profeet of iemand met dromen kondigt een wonder aan, en het gebeurt echt. Daarna zegt hij: laten we andere goden dienen."},
+{"k":"text","text":"Dan mag Israël niet luisteren. God stelt het volk zo op de proef: houdt het van Hem met heel zijn hart en ziel?"},
+{"k":"verse","passage":{"chapter":13,"from":3,"to":4}},
+{"k":"text","text":"Volgens de wet van toen kreeg zo'n profeet de doodstraf, omdat hij het volk van God wilde aftrekken."},
+{"k":"ask","q":"Waaraan moet Israël zo'n profeet toetsen?","options":["Aan de vraag waarheen hij het volk wil leiden","Aan de vraag hoe groot zijn wonder is"],"answer":0,"reply":"Ook een uitgekomen teken maakt de oproep niet goed. Het gaat om trouw aan de HEER."}]},
+{"title":"Iemand van dichtbij","ref":"Deuteronomium 13:6-11","icon":"family","place":null,"visual":"none","beats":[
+{"k":"text","text":"Het kan ook een broer, zoon, dochter, echtgenote of beste vriend zijn die stiekem zegt: laten we andere goden dienen."},
+{"k":"text","text":"Ook dan mag men niet meegaan. De tekst schrijft zelfs hier de doodstraf voor. Dat is voor lezers van nu heel moeilijk. Het hoort bij Israël in die tijd en is geen opdracht aan ons."},
+{"k":"text","text":"De tekst laat zien hoe zwaar trouw aan God weegt: zelfs de liefste band gaat niet boven Hem."}]},
+{"title":"Een hele stad","ref":"Deuteronomium 13:12-18","icon":"house","place":null,"visual":"none","beats":[
+{"k":"text","text":"Stel dat men hoort dat een hele stad andere goden dient. Dan moet er eerst goed onderzocht en nagevraagd worden of het echt waar is."},
+{"k":"text","text":"Blijkt het waar, dan komt de stad onder de ban: zij wordt vernietigd en niet meer opgebouwd. Niemand mag er iets van houden."},
+{"k":"text","text":"Het hoofdstuk eindigt met Gods ontferming, voor het volk dat naar Hem luistert en doet wat goed is in zijn ogen."},
+{"k":"ask","q":"Wat moet er eerst gebeuren bij een gerucht over een stad?","options":["Het gerucht meteen geloven","Grondig onderzoeken of het waar is"],"answer":1,"reply":"Een verhaal van horen zeggen is niet genoeg (13:14)."}]}]},
+{"t":"read","stage":"Lezen","wise":"Let op de woorden die bij trouw horen: volgen, vrezen, houden, gehoorzamen, dienen. Wat vraagt elk woord?","passages":[{"chapter":13,"from":1,"to":4}]},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_13_wonder","kind":"Waar of onwaar","q":"Als een wonder uitkomt, moet Israël de profeet in alles volgen.","options":["Waar","Onwaar"],"answer":1,"exp":"Roept hij op tot andere goden, dan mag men niet luisteren, ook na een teken (13:2-3).","passage":{"chapter":13,"from":2,"to":3}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_13_proef","kind":"Meerkeuze","q":"Wat wil God volgens Mozes met zo'n proef te weten komen?","options":["Of het volk Hem met heel zijn hart liefheeft","Of het volk slim genoeg is om wonderen te verklaren","Of het volk veel dromen kan onthouden"],"answer":0,"exp":"Het gaat om de liefde tot God met hart en ziel (13:3).","passage":{"chapter":13,"from":3,"to":3}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_13_denk","kind":"Denkvraag","q":"Waarom noemt de tekst juist familie en een goede vriend?","options":["Omdat naasten het meest invloed op je kunnen hebben","Omdat vreemden nooit over goden praten","Omdat alleen familie dromen mag uitleggen"],"answer":0,"exp":"De verleiding kan komen van wie je heel dierbaar is, en dan is nee zeggen het moeilijkst (13:6).","passage":{"chapter":13,"from":6,"to":6}},
+{"t":"match","stage":"Begrip","id":"boek-deuteronomium_13_koppel","pairs":[["De profeet","komt met een teken of wonder"],["De goede vriend","stelt het in het geheim voor"],["De stad","moet eerst onderzocht worden"]],"exp":"Zie de verzen 1, 6 en 14.","passage":{"chapter":13,"from":1,"to":14}},
+{"t":"info","stage":"Verdieping","title":"Paulus en deze regel","body":"Paulus gebruikt een zin over het kwaad wegdoen uit uw midden voor een christelijke gemeente. Hij bedoelt daar niet doden: iemand wordt uit de gemeenschap gezet.","passages":[{"book":"1 Korinthe","chapter":5,"from":12,"to":13}]},
+{"t":"reflect","stage":"Verdieping","q":"Hoe ga jij ermee om als iemand van wie je houdt anders gelooft of kiest dan jij?"}]}

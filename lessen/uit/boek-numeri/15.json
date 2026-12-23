@@ -4,7 +4,7 @@
 {"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Numeri 15","scenes":[
 {"title":"Meel, olie en wijn","ref":"Numeri 15:1-12","icon":"grain","place":null,"visual":"none","beats":[
 {"k":"text","text":"God spreekt tot Mozes over offers in het beloofde land. Bij een offer van een dier komt ook meel met olie, en wijn."},
-{"k":"text","text":"Hoe groter het dier, hoe meer meel, olie en wijn erbij horen. Een offer is zo als een complete maaltijd voor God."}]},
+{"k":"text","text":"Hoe groter het dier, hoe meer meel, olie en wijn erbij horen."}]},
 {"title":"Een wet voor iedereen","ref":"Numeri 15:13-21","icon":"people","place":null,"visual":"none","beats":[
 {"k":"text","text":"Er wonen ook vreemdelingen bij Israël. Dat zijn mensen van een ander volk. Als zij een offer brengen, doen zij dat op dezelfde manier."},
 {"k":"verse","passage":{"chapter":15,"from":15,"to":16}},

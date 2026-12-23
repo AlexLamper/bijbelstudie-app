@@ -1,0 +1,32 @@
+{"title":"Vergeet niet wat je zag","chapter":4,"book":"Deuteronomium","steps":[
+{"t":"info","stage":"Context","title":"Van terugblik naar les","body":"Na het verhaal van de reis trekt Mozes de conclusie. Het volk moet luisteren naar Gods regels en niet vergeten wat er bij de berg Horeb gebeurde. Vooral beelden van goden zijn een gevaar.","facts":[
+{"icon":"mountain","label":"Horeb","value":"De berg waar God sprak; ook Sinaï genoemd"},
+{"icon":"scroll","label":"Verbond","value":"Een vaste afspraak tussen God en zijn volk"},
+{"icon":"warning","label":"Afgod","value":"Iets dat je als god dient, maar geen God is"}]},
+{"t":"mc","stage":"Context","id":"boek-deuteronomium_4_context","kind":"Meerkeuze","q":"Wat doet Mozes nu, na zijn terugblik?","options":["Hij verdeelt het land onder alle stammen","Hij zegt wat het volk van het verleden moet leren","Hij neemt afscheid en gaat de berg op"],"answer":1,"exp":"Het hoofdstuk begint met een oproep om te luisteren en te doen.","passage":{"chapter":4,"from":1,"to":2}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Deuteronomium 4","scenes":[
+{"title":"Luister en leef","ref":"Deuteronomium 4:1-8","icon":"book","place":null,"visual":"none","beats":[
+{"k":"text","text":"Mozes vraagt Israël om Gods regels te doen, om te leven. Ze mogen er niets bij doen en niets afhalen."},
+{"k":"text","text":"Andere volken zullen dan zeggen: wat een wijs volk. Want welk volk heeft een God die zo dichtbij is als je Hem roept?"},
+{"k":"verse","passage":{"chapter":4,"from":7,"to":7}}]},
+{"title":"Een stem, geen beeld","ref":"Deuteronomium 4:9-24","icon":"warning","place":"Berg Horeb","visual":"none","beats":[
+{"k":"text","text":"Vergeet niet wat je ogen gezien hebben, zegt Mozes, en vertel het aan je kinderen en kleinkinderen. De berg brandde en God sprak uit het vuur."},
+{"k":"text","text":"Het volk hoorde een stem, maar zag geen gestalte. Daarom mag niemand een beeld maken: niet van een mens of dier, en ook niet buigen voor zon, maan of sterren."},
+{"k":"ask","q":"Waarom mag Israël geen beeld van God maken?","options":["Bij de berg zagen zij geen gestalte","Er was in de woestijn geen hout of steen","Alleen de priesters mochten beelden maken"],"answer":0,"reply":"Zij hoorden God spreken. Hij laat zich niet vastleggen in iets wat mensen maken."},
+{"k":"verse","passage":{"chapter":4,"from":24,"to":24}}]},
+{"title":"Ver weg en toch terug","ref":"Deuteronomium 4:25-31","icon":"road","place":null,"visual":"none","beats":[
+{"k":"text","text":"Mozes kijkt ook vooruit. Als latere generaties toch beelden maken, zal het volk het land kwijtraken en verspreid worden onder andere volken."},
+{"k":"text","text":"Maar dat is niet het einde. Wie daar de HEER zoekt met heel zijn hart en ziel, zal Hem vinden. Want Hij is barmhartig: Hij heeft medelijden en vergeet zijn verbond niet."},
+{"k":"ask","q":"Wat zegt Mozes over het volk dat ver weg God zoekt?","options":["Het is dan te laat","Het zal Hem vinden","Het moet eerst een beeld maken"],"answer":1,"reply":"Ook na grote ontrouw staat de weg terug open."}]},
+{"title":"Niemand anders","ref":"Deuteronomium 4:32-49","icon":"star","place":null,"visual":"none","beats":[
+{"k":"text","text":"Mozes vraagt: is zoiets ooit eerder gebeurd? God sprak uit het vuur en haalde een volk uit Egypte, omdat Hij hun voorouders liefhad."},
+{"k":"verse","passage":{"chapter":4,"from":39,"to":39}},
+{"k":"text","text":"Daarna wijst Mozes drie vluchtsteden aan. Wie per ongeluk iemand gedood had, kon daarheen vluchten en in leven blijven."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-deuteronomium_4_volgorde","q":"Zet de redenering van Mozes in de goede volgorde","items":["Doe de regels, dan leef je","Denk aan de stem bij de berg","Wie God vergeet, raakt het land kwijt","Wie Hem weer zoekt, vindt Hem"],"exp":"De oproep (1-8), de herinnering (9-24), de waarschuwing (25-28) en de hoop (29-31).","passage":{"chapter":4,"from":1,"to":31}},
+{"t":"read","stage":"Lezen","wise":"Let op de ommekeer: waar gaat de waarschuwing over in troost?","passages":[{"chapter":4,"from":25,"to":31}]},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_4_herinner","kind":"Denkvraag","q":"Waarom hamert Mozes zo op niet vergeten?","options":["Wie vergeet wat God deed, gaat gemakkelijk andere goden dienen","Wie vergeet, mag nooit meer een vraag aan God stellen","De volken rondom willen de verhalen van Israël afpakken"],"answer":0,"exp":"De herinnering aan de stem uit het vuur beschermt tegen het maken van beelden.","passage":{"chapter":4,"from":9,"to":23}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_4_kinderen","kind":"Meerkeuze","q":"Wat moeten de ouders met hun herinneringen doen?","options":["Ze voor zichzelf houden","Ze doorgeven aan kinderen en kleinkinderen","Ze alleen aan de leiders vertellen"],"answer":1,"exp":"Zo leren ook zij die er niet bij waren van deze God (vers 9-10).","passage":{"chapter":4,"from":9,"to":10}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_4_tf","kind":"Waar of onwaar","q":"Als Israël ontrouw is, zal God zijn verbond voorgoed vergeten.","options":["Waar","Onwaar"],"answer":1,"exp":"Hij is barmhartig en vergeet het verbond met de voorouders niet (vers 31).","passage":{"chapter":4,"from":31,"to":31}},
+{"t":"match","stage":"Begrip","id":"boek-deuteronomium_4_koppel","pairs":[["De berg Horeb","een stem uit het vuur"],["De vluchtsteden","voor wie per ongeluk doodde"],["Andere volken","zien hoe wijs Israël is"]],"exp":"Horeb (10-12), de steden (41-43) en de volken (6).","passage":{"chapter":4,"from":6,"to":43}},
+{"t":"info","stage":"Verdieping","title":"Een verterend vuur","body":"De schrijver van Hebreeën haalt dit beeld aan. Hij verbindt het met eerbied: God dienen is niet iets om licht over te denken. In Deuteronomium 4 staat daar direct naast dat Hij barmhartig is.","passages":[{"book":"Hebreeën","chapter":12,"from":28,"to":29}]},
+{"t":"reflect","stage":"Verdieping","q":"Mozes wil dat herinneringen worden doorverteld. Welk verhaal van vroeger is jou bijgebleven, en wie gaf het door?"}]}

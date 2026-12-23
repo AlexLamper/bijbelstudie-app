@@ -125,7 +125,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "God zegt Mozes de berg Abarim op te klimmen om het land te zien. Daarna zal hij sterven, net als Aäron."
+       "text": "God zegt Mozes het gebergte Abarim op te klimmen om het land te zien. Daarna zal hij sterven, net als Aäron."
       },
       {
        "k": "text",
@@ -240,7 +240,7 @@
     ],
     [
      "Mozes",
-     "mag het land alleen zien"
+     "mag het land zien, niet ingaan"
     ],
     [
      "Eleazar",
@@ -250,7 +250,7 @@
    "exp": "Ieder heeft een eigen plek in dit hoofdstuk.",
    "passage": {
     "chapter": 27,
-    "from": 21,
+    "from": 4,
     "to": 21
    }
   },

@@ -88,7 +88,7 @@
      "beats": [
       {
        "k": "text",
-       "text": "God beveelt een zware straf voor de leiders. Mozes zegt tegen de rechters dat zij de schuldigen moeten doden."
+       "text": "God beveelt een zware, openbare straf en noemt daarbij de leiders van het volk. Mozes zegt tegen de rechters dat zij de schuldigen moeten doden."
       },
       {
        "k": "text",
@@ -151,7 +151,7 @@
       },
       {
        "k": "text",
-       "text": "God zegt dat Israël de Midianieten als vijand moet behandelen. Zij hebben Israël met listen verleid bij Peor."
+       "text": "God zegt dat Israël de Midianieten als vijand moet behandelen. Want zij hebben Israël met listen kwaad gedaan bij Peor."
       }
      ]
     }
@@ -213,12 +213,12 @@
    "kind": "Denkvraag",
    "q": "Waarom is dit voor God zo ernstig?",
    "options": [
-    "Zijn volk eet te veel vlees",
+    "Zijn volk weigert verder te reizen",
     "Zijn volk verbindt zich aan een andere god",
-    "Zijn volk woont te lang op dezelfde plek"
+    "Zijn volk klaagt opnieuw over het eten"
    ],
    "answer": 1,
-   "exp": "Met het buigen en meeoffert verbreekt het volk de trouw aan de HEER (25:2-3).",
+   "exp": "Door mee te eten bij de offers en te buigen verbreekt het volk de trouw aan de HEER (25:2-3).",
    "passage": {
     "chapter": 25,
     "from": 2,
@@ -273,7 +273,7 @@
    "t": "info",
    "stage": "Verdieping",
    "title": "Bileam op de achtergrond",
-   "body": "Dit hoofdstuk noemt Bileam niet. Later in Numeri staat dat de vrouwen op zijn raad handelden. Wat met een vloek niet lukte, ging zo op een andere weg.",
+   "body": "Dit hoofdstuk noemt Bileam niet. Later in Numeri staat dat de vrouwen op zijn raad handelden. Toch blijft het volk zelf verantwoordelijk: het ging mee en boog voor die goden.",
    "passages": [
     {
      "book": "Numeri",

@@ -1,0 +1,31 @@
+{"title":"Hoor, Israël","chapter":6,"book":"Deuteronomium","steps":[
+{"t":"info","stage":"Context","title":"Het hart van het boek","body":"In dit hoofdstuk staat een zin die voor Joden heel kostbaar is: het Sjema. Sjema betekent 'hoor'. Zij zeggen het tot vandaag, 's morgens en 's avonds.","facts":[
+{"icon":"heart","label":"Kern","value":"Eén HEER, en Hem liefhebben met alles"},
+{"icon":"family","label":"Doorgeven","value":"Thuis en onderweg, aan de kinderen"},
+{"icon":"warning","label":"Gevaar","value":"God vergeten als het goed gaat"}]},
+{"t":"mc","stage":"Context","id":"boek-deuteronomium_6_context","kind":"Meerkeuze","q":"Wat betekent het woord Sjema?","options":["Rust","Hoor","Zegen"],"answer":1,"exp":"Het gebed heet naar het eerste woord van vers 4: hoor.","passage":{"chapter":6,"from":4,"to":4}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Deuteronomium 6","scenes":[
+{"title":"Met heel je hart","ref":"Deuteronomium 6:1-5","icon":"heart","place":null,"visual":"none","beats":[
+{"k":"text","text":"Mozes zegt waarom hij de regels leert: zodat het volk in het land ontzag houdt voor God, ook de kinderen en kleinkinderen, en het goed heeft."},
+{"k":"verse","passage":{"chapter":6,"from":4,"to":5}},
+{"k":"text","text":"Er is één HEER voor Israël. Hem liefhebben is niet iets van even: het raakt je hart, je ziel en al je kracht."},
+{"k":"ask","q":"Hoeveel van een mens vraagt deze liefde?","options":["Alleen wat er op de rustdag gebeurt","De hele mens, met hart en kracht","Alleen wat je hardop uitspreekt"],"answer":1,"reply":"Het gaat om het hele leven, van binnen en van buiten."}]},
+{"title":"Thuis en onderweg","ref":"Deuteronomium 6:6-9","icon":"house","place":null,"visual":"none","beats":[
+{"k":"text","text":"Deze woorden horen in het hart. Ouders spreken erover met hun kinderen: thuis, onderweg, bij het slapen gaan en bij het opstaan."},
+{"k":"text","text":"Ze moeten ook zichtbaar zijn: op de hand, op het voorhoofd, op de deurposten en de poorten. Veel Joden doen dit letterlijk, met gebedsriemen en een kokertje aan de deur."}]},
+{"title":"Als het goed gaat","ref":"Deuteronomium 6:10-19","icon":"grain","place":null,"visual":"none","beats":[
+{"k":"text","text":"Straks krijgt het volk steden, huizen, putten en wijngaarden die het niet zelf heeft gemaakt. Juist als je genoeg te eten hebt, moet je oppassen dat je de HEER niet vergeet."},
+{"k":"text","text":"Volg geen andere goden en daag God niet uit, zoals in Massa. Daar had het volk geklaagd om water en gevraagd of God er wel was."},
+{"k":"ask","q":"Wanneer is het gevaar van vergeten hier groot?","options":["Als het volk alles in overvloed heeft","Als de oogst een keer mislukt","Als het volk weer door de woestijn trekt"],"answer":0,"reply":"Wie genoeg heeft, kan gaan denken dat alles vanzelf komt."}]},
+{"title":"Als je kind vraagt","ref":"Deuteronomium 6:20-25","icon":"question","place":"Egypte","visual":"none","beats":[
+{"k":"text","text":"Later zal een kind vragen waarom al die regels er zijn. Het antwoord begint niet met een regel, maar met een verhaal: wij waren slaven van de farao, en de HEER heeft ons bevrijd."},
+{"k":"verse","passage":{"chapter":6,"from":21,"to":21}},
+{"k":"text","text":"Hij bracht ons naar het beloofde land en gaf de regels, tot ons welzijn."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-deuteronomium_6_volgorde","q":"Zet de gedachten van dit hoofdstuk op volgorde","items":["Heb de HEER lief met heel je hart","Spreek erover met je kinderen","Vergeet Hem niet als je genoeg hebt","Vertel je kind over de bevrijding"],"exp":"Liefde (5), doorgeven (7), niet vergeten (10-12) en de vraag van het kind (20-23).","passage":{"chapter":6,"from":5,"to":23}},
+{"t":"read","stage":"Lezen","wise":"Zoek de momenten van de dag die in vers 7 genoemd worden. Welke horen bij jouw dag?","passages":[{"chapter":6,"from":4,"to":12},{"chapter":6,"from":20,"to":25}]},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_6_antwoord","kind":"Denkvraag","q":"Waarom begint het antwoord aan het kind met Egypte?","options":["De regels komen van een God die eerst bevrijd heeft","Het kind moet weten hoe het daar weer kan wonen","De farao had deze regels aan Israël gegeven"],"answer":0,"exp":"Eerst de redding, dan de geboden. Zo begrijpt een kind waar gehoorzaamheid vandaan komt.","passage":{"chapter":6,"from":20,"to":24}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_6_doorgeven","kind":"Meerkeuze","q":"Waar en wanneer spreken ouders over deze woorden?","options":["Alleen op de grote feesten","In het gewone leven, de hele dag door","Alleen wanneer een priester erbij is"],"answer":1,"exp":"Thuis, onderweg, bij het slapen en opstaan (vers 7).","passage":{"chapter":6,"from":7,"to":7}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_6_tf","kind":"Waar of onwaar","q":"De steden en wijngaarden in het land heeft Israël eerst zelf opgebouwd.","options":["Waar","Onwaar"],"answer":1,"exp":"Het volk krijgt wat het niet zelf gebouwd en geplant heeft (vers 10-11).","passage":{"chapter":6,"from":10,"to":11}},
+{"t":"match","stage":"Begrip","id":"boek-deuteronomium_6_koppel","pairs":[["De deurposten","daar komen de woorden op"],["Massa","daar daagde het volk God uit"],["De farao","bij hem waren zij slaven"]],"exp":"Deurposten (9), Massa (16) en de farao (21).","passage":{"chapter":6,"from":9,"to":21}},
+{"t":"info","stage":"Verdieping","title":"Jezus en het Sjema","body":"Een schriftgeleerde vraagt Jezus welk gebod het eerste is. Jezus antwoordt met deze woorden uit Deuteronomium 6 en noemt er de liefde voor de naaste bij.","passages":[{"book":"Markus","chapter":12,"from":29,"to":31}]},
+{"t":"reflect","stage":"Verdieping","q":"Stel dat een kind je vraagt waarom jij leeft zoals je leeft. Met welk verhaal zou je beginnen?"}]}

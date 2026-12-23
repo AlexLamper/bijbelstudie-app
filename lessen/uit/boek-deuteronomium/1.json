@@ -1,0 +1,37 @@
+{"title":"Mozes kijkt terug","chapter":1,"book":"Deuteronomium","steps":[
+{"t":"info","stage":"Context","title":"Een toespraak aan de grens","body":"Israël staat bij de Jordaan, vlak voor het beloofde land. Mozes houdt zijn afscheidstoespraken. De meeste volwassenen van toen de reis begon, zijn gestorven. Nu luistert een nieuwe generatie.","facts":[
+{"icon":"pen","label":"Schrijver","value":"Onbekend; het zijn grotendeels toespraken van Mozes"},
+{"icon":"calendar","label":"Opgeschreven","value":"De kern vermoedelijk in de 7e eeuw v.Chr., met oudere stof"},
+{"icon":"people","label":"Voor wie","value":"Israël, dat moet onthouden wat God gedaan heeft"},
+{"icon":"book","label":"De naam","value":"Betekent 'tweede wet', maar het is vooral uitleg"}]},
+{"t":"outline","stage":"Context","title":"Zo is het boek opgebouwd","body":"Je begint bij de terugblik.","current":0,"parts":[
+{"icon":"road","title":"Terugblik","range":"1-4","desc":"Wat er gebeurde sinds de berg Horeb, en wat je ervan leert."},
+{"icon":"heart","title":"Het grote gebod","range":"5-11","desc":"De Tien Geboden, God liefhebben en niet vergeten."},
+{"icon":"scroll","title":"De wetten","range":"12-26","desc":"Regels voor eredienst, rechtspraak en zorg voor armen."},
+{"icon":"crown","title":"Keuze en afscheid","range":"27-34","desc":"Zegen en vloek, het lied van Mozes en zijn dood."}]},
+{"t":"mc","stage":"Context","id":"boek-deuteronomium_1_context","kind":"Meerkeuze","q":"Tegen wie spreekt Mozes vooral?","options":["Tegen de koningen van de volken rondom","Tegen een nieuwe generatie vlak voor het land","Tegen de priesters in de tempel van Jeruzalem"],"answer":1,"exp":"Het volk staat aan de Jordaan. Mozes legt de wet uit aan wie nu het land in gaat.","passage":{"chapter":1,"from":1,"to":5}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Deuteronomium 1","scenes":[
+{"title":"Tijd om te vertrekken","ref":"Deuteronomium 1:6-18","icon":"road","place":"Berg Horeb","visual":"none","beats":[
+{"k":"text","text":"Mozes begint bij de berg Horeb. Daar zei de HEER dat het volk lang genoeg gebleven was. Het moest op weg naar het land dat aan Abraham, Izak en Jakob beloofd is."},
+{"k":"text","text":"Het volk was zo groot geworden dat Mozes het niet alleen kon dragen. Daarom kwamen er wijze leiders. Zij moesten eerlijk rechtspreken, ook over een vreemdeling."},
+{"k":"ask","q":"Waarom mochten rechters niet letten op iemands aanzien?","options":["Omdat het recht van God is","Omdat de leiders anders te veel werk kregen","Omdat alleen Mozes mocht rechtspreken"],"answer":0,"reply":"Klein en groot moeten allebei gehoord worden, want het oordeel hoort bij God."},
+{"k":"verse","passage":{"chapter":1,"from":17,"to":17}}]},
+{"title":"Het land is goed","ref":"Deuteronomium 1:19-28","icon":"mountain","place":"Kadesh-barnea","visual":"none","beats":[
+{"k":"text","text":"Het volk kwam in Kades-Barnea. Mozes zei: het land ligt voor je, ga en wees niet bang. Het volk wilde eerst verkenners sturen, en Mozes vond dat goed."},
+{"k":"text","text":"De verkenners namen vruchten mee en zeiden dat het land goed is. Toch weigerde het volk. Ze klaagden in hun tenten dat de HEER hen haatte en dat de mensen daar te groot en te sterk waren."}]},
+{"title":"Gedragen als een kind","ref":"Deuteronomium 1:29-40","icon":"family","place":null,"visual":"none","beats":[
+{"k":"text","text":"Mozes zei dat ze niet bang hoefden te zijn. God zou voor hen strijden, zoals in Egypte. In de woestijn had Hij hen gedragen, zoals een vader zijn zoon draagt."},
+{"k":"verse","passage":{"chapter":1,"from":31,"to":31}},
+{"k":"text","text":"Toch vertrouwden ze Hem niet. Daarom zou die generatie het land niet zien, behalve Kaleb. Hun kinderen zouden er wel komen, met Jozua. Ook Mozes zelf mocht er niet in."},
+{"k":"ask","q":"Wie zouden het land wel binnengaan?","options":["De volwassenen die geklaagd hadden","Alleen de leiders van de stammen","De kinderen van het volk"],"answer":2,"reply":"De kinderen over wie de ouders zich zorgen maakten, krijgen het land."}]},
+{"title":"Te laat","ref":"Deuteronomium 1:41-46","icon":"warning","place":null,"visual":"none","beats":[
+{"k":"text","text":"Toen zei het volk dat het gezondigd had en toch ging vechten. De HEER waarschuwde: ga niet, want Ik ben niet bij jullie."},
+{"k":"text","text":"Ze gingen toch. De Amorieten joegen hen weg. Daarna huilden ze, maar de HEER luisterde niet, en ze bleven lang in Kades."}]}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-deuteronomium_1_volgorde","q":"Zet de terugblik van Mozes in de goede volgorde","items":["Er komen leiders om Mozes te helpen","De verkenners brengen vruchten mee","Het volk weigert op te trekken","Het volk gaat toch en wordt verslagen"],"exp":"Eerst de leiders, dan de verkenners, de weigering en de mislukte aanval.","passage":{"chapter":1,"from":9,"to":44}},
+{"t":"read","stage":"Lezen","wise":"Mozes zegt steeds 'jullie', terwijl veel luisteraars toen kind waren of nog niet geboren. Wat doet dat?","passages":[{"chapter":1,"from":26,"to":40}]},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_1_waarom","kind":"Denkvraag","q":"Waarom vertelt Mozes de mislukking van toen opnieuw?","options":["Om te laten zien dat het land toch niet goed is","Zodat de nieuwe generatie niet dezelfde fout maakt","Om de verkenners alsnog te laten straffen"],"answer":1,"exp":"Het volk staat weer voor dezelfde grens. Wie weet wat er misging, kan nu anders kiezen.","passage":{"chapter":1,"from":26,"to":35}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_1_weigering","kind":"Meerkeuze","q":"Wat dacht het volk toen het weigerde?","options":["Dat de HEER hen haatte en wilde laten omkomen","Dat het land droog was en niets opleverde","Dat Mozes het land voor zichzelf wilde houden"],"answer":0,"exp":"Ze zeiden in hun tenten dat God hen uit haat uit Egypte had gehaald (vers 27).","passage":{"chapter":1,"from":27,"to":28}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_1_tf","kind":"Waar of onwaar","q":"Toen het volk alsnog ging vechten, deed het wat de HEER op dat moment vroeg.","options":["Waar","Onwaar"],"answer":1,"exp":"De HEER had juist gezegd niet te gaan, omdat Hij niet bij hen was (vers 42).","passage":{"chapter":1,"from":41,"to":43}},
+{"t":"match","stage":"Begrip","id":"boek-deuteronomium_1_koppel","pairs":[["Kaleb","mag het land wel zien"],["Jozua","zal Israël het land in brengen"],["De rechters","moeten klein en groot horen"]],"exp":"Kaleb (36), Jozua (38) en de rechters (16-17).","passage":{"chapter":1,"from":16,"to":38}},
+{"t":"info","stage":"Verdieping","title":"Niet ingaan","body":"Het Nieuwe Testament kijkt terug op deze generatie. De schrijver van Hebreeën zegt dat zij door ongeloof niet konden binnengaan, en houdt dat zijn lezers voor als waarschuwing.","passages":[{"book":"Hebreeën","chapter":3,"from":16,"to":19}]},
+{"t":"reflect","stage":"Verdieping","q":"Mozes noemt het beeld van een vader die zijn zoon draagt. Waar zie jij achteraf dat je ergens doorheen geholpen bent?"}]}

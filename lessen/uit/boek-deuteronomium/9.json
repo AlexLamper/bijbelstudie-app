@@ -1,0 +1,31 @@
+{"title":"Niet omdat jullie zo goed zijn","chapter":9,"book":"Deuteronomium","steps":[
+{"t":"info","stage":"Context","title":"Een eerlijke spiegel","body":"Israël gaat bijna de Jordaan over. Mozes wil niet dat het volk denkt dat het het land verdiend heeft. Daarom haalt hij een pijnlijke herinnering op.","facts":[
+{"icon":"mountain","label":"Horeb","value":"De berg waar God zijn verbond met Israël sloot"},
+{"icon":"scroll","label":"Stenen tafelen","value":"Twee platen van steen met de woorden van het verbond"},
+{"icon":"people","label":"Hardnekkig","value":"Koppig: niet willen buigen of luisteren"}]},
+{"t":"mc","stage":"Context","id":"boek-deuteronomium_9_context","kind":"Meerkeuze","q":"Wat betekent hardnekkig?","options":["Heel sterk in de strijd","Koppig en niet willen luisteren","Zuinig met eten en water"],"answer":1,"exp":"Mozes noemt Israël een hardnekkig, koppig volk (9:6).","passage":{"chapter":9,"from":6,"to":6}},
+{"t":"journey","stage":"Gedachtegang","title":"Stap voor stap door Deuteronomium 9","scenes":[
+{"title":"Wie gaat voorop","ref":"Deuteronomium 9:1-6","icon":"road","place":"Jordaan","visual":"map","beats":[
+{"k":"text","text":"Aan de overkant van de Jordaan wonen sterke volken met grote steden. Mozes zegt: God gaat voor jullie uit, als een vuur dat alles verteert."},
+{"k":"text","text":"Zeg straks niet: wij krijgen dit land omdat wij zo goed leven. God verdrijft die volken om hun slechtheid en omdat Hij zijn belofte aan Abraham, Izak en Jakob houdt."},
+{"k":"ask","q":"Wat mag Israël straks niet denken?","options":["Dat het land een beloning voor zijn goedheid is","Dat God een belofte aan de voorouders deed"],"answer":0,"reply":"Mozes zegt het meer dan eens: niet om jullie goedheid (9:4-6)."}]},
+{"title":"Het gouden kalf","ref":"Deuteronomium 9:7-17","icon":"warning","place":"Berg Horeb","visual":"none","beats":[
+{"k":"text","text":"Mozes was op de berg om de stenen tafelen te ontvangen. Beneden maakte het volk een beeld van een kalf."},
+{"k":"text","text":"God zei dat Hij het volk wilde vernietigen en van Mozes een nieuw, groot volk wilde maken."},
+{"k":"text","text":"Mozes kwam van de berg, zag het kalf en gooide de twee tafelen stuk voor de ogen van het volk."},
+{"k":"ask","q":"Wat zag Mozes toen hij beneden kwam?","options":["Dat het volk klaarstond om te vertrekken","Dat het volk een kalf als beeld had gemaakt"],"answer":1,"reply":"Het verbond was net gesloten, en het ging al mis. De gebroken tafelen laten dat zien."}]},
+{"title":"Mozes bidt","ref":"Deuteronomium 9:18-29","icon":"pray","place":"Berg Horeb","visual":"none","beats":[
+{"k":"text","text":"Mozes lag voor God neer, veertig dagen en nachten, zonder eten en drinken. Hij bad voor het volk en ook voor zijn broer Aäron. Het kalf maakte hij tot stof."},
+{"k":"text","text":"Ook later was het volk opstandig. Mozes noemt nog meer plaatsen waar het misging."},
+{"k":"verse","passage":{"chapter":9,"from":26,"to":27}},
+{"k":"text","text":"Mozes pleit niet met de goedheid van het volk. Hij wijst op wat God zelf deed, op de aartsvaders en op wat Egypte anders zou zeggen: God kon hen niet in het land brengen."},
+{"k":"ask","q":"Waarop beroept Mozes zich in zijn gebed?","options":["Op Gods eigen werk en zijn knechten Abraham, Izak en Jakob","Op de goede daden die het volk onderweg deed"],"answer":0,"reply":"Het volk heeft zelf niets om te laten zien. Mozes houdt zich vast aan God."}]}]},
+{"t":"map","stage":"Gedachtegang","title":"Toen en nu","focus":["Berg Horeb","Jordaan"],"notes":{"Berg Horeb":"Hier sloot God zijn verbond en maakte het volk het kalf (9:8-16).","Jordaan":"Deze rivier gaat Israël nu oversteken (9:1)."},"tasks":[{"q":"Waar gebeurde het met het gouden kalf?","place":"Berg Horeb","exp":"Mozes noemt Horeb als de plek waar het volk God zeer boos maakte (9:8)."}]},
+{"t":"order","stage":"Gedachtegang","id":"boek-deuteronomium_9_volgorde","q":"Zet het verhaal van Mozes in de goede volgorde","items":["Mozes klimt de berg op","Het volk maakt een gegoten kalf","Mozes breekt de stenen tafelen","Mozes verbrandt het kalf tot stof"],"exp":"Eerst de berg (9), dan het kalf (12), de gebroken tafelen (17) en het verbranden van het kalf (21).","passage":{"chapter":9,"from":9,"to":21}},
+{"t":"read","stage":"Lezen","wise":"Lees het gebed aan het eind. Schrijf voor jezelf op welke argumenten Mozes gebruikt.","passages":[{"chapter":9,"from":4,"to":6},{"chapter":9,"from":25,"to":29}]},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_9_waarom","kind":"Meerkeuze","q":"Waarom vertelt Mozes over het kalf?","options":["Om te laten zien dat het volk het land niet verdiend heeft","Om uit te leggen hoe je een beeld van goud maakt","Om te bewijzen dat Aäron een betere leider was"],"answer":0,"exp":"De herinnering onderstreept dat Israël niet om eigen goedheid het land krijgt (9:6-7).","passage":{"chapter":9,"from":6,"to":7}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_9_aaron","kind":"Waar of onwaar","q":"Mozes bad ook voor Aäron.","options":["Waar","Onwaar"],"answer":0,"exp":"God was ook boos op Aäron, en Mozes bad voor hem (9:20).","passage":{"chapter":9,"from":20,"to":20}},
+{"t":"mc","stage":"Begrip","id":"boek-deuteronomium_9_denk","kind":"Denkvraag","q":"Wat laat Mozes zien door zo lang voor het volk te bidden?","options":["Hij wil zelf een nieuw en groot volk krijgen","Hij kiest voor het volk, ook al heeft het ernstig gezondigd","Hij vindt dat het volk niets verkeerds deed"],"answer":1,"exp":"Mozes noemt de zonde eerlijk en bidt toch dat God het volk spaart (9:18, 9:26).","passage":{"chapter":9,"from":18,"to":19}},
+{"t":"match","stage":"Begrip","id":"boek-deuteronomium_9_koppel","pairs":[["God","gaat voorop als een verterend vuur"],["Mozes","ligt biddend voor God neer"],["Het volk","maakt een kalf van gegoten metaal"]],"exp":"Zie de verzen 3, 16 en 18.","passage":{"chapter":9,"from":3,"to":18}},
+{"t":"info","stage":"Verdieping","title":"Hetzelfde gebed in Exodus","body":"Exodus 32 vertelt dit gebed in het verhaal zelf. Ook daar noemt Mozes Egypte en de aartsvaders, en daar staat dat God het aangekondigde kwaad niet deed.","passages":[{"book":"Exodus","chapter":32,"from":11,"to":14}]},
+{"t":"reflect","stage":"Verdieping","q":"Voor wie zou jij het opnemen, ook als die persoon zelf een fout heeft gemaakt?"}]}

@@ -119,11 +119,11 @@
       },
       {
        "k": "ask",
-       "q": "Hoe is de eerste feestweek vergeleken met de andere momenten?",
+       "q": "Wat valt op aan de offers in de feestweek?",
        "options": [
-        "Er wordt veel meer geofferd",
-        "Er wordt niets geofferd",
-        "Er wordt alleen meel gebracht"
+        "Er wordt veel meer geofferd dan anders",
+        "Er wordt juist minder geofferd dan anders",
+        "Er wordt dan alleen meel gebracht"
        ],
        "answer": 0,
        "reply": "Dit is een uitbundig feest, aan het eind van het landbouwjaar."
@@ -199,7 +199,7 @@
    "exp": "Bij beide dagen hoort een heilige samenkomst zonder werk (29:1, 7).",
    "passage": {
     "chapter": 29,
-    "from": 7,
+    "from": 1,
     "to": 7
    }
   },
@@ -229,7 +229,7 @@
    "pairs": [
     [
      "Eerste dag",
-     "er klinkt geschal"
+     "er wordt geblazen"
     ],
     [
      "Tiende dag",
@@ -243,7 +243,7 @@
    "exp": "Drie momenten, drie stemmingen.",
    "passage": {
     "chapter": 29,
-    "from": 12,
+    "from": 1,
     "to": 12
    }
   },
