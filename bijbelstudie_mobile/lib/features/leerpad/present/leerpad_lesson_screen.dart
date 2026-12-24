@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -12,6 +14,7 @@ import '../../learn/present/answer_feedback.dart';
 import '../../learn/present/learn_ui.dart';
 import '../../learn/present/path_art/art_for.dart';
 import '../../learn/present/path_art/path_art_view.dart';
+import '../../progress_tree/present/progress_tree_providers.dart';
 import '../../studies/data/enrollment_models.dart';
 import '../../study/data/lesson_repository.dart';
 import '../../study/domain/lesson_models.dart';
@@ -182,6 +185,9 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
             completeStep: widget.lastStep,
             reflectionText: text.isEmpty ? null : text,
           );
+      // The first lesson of the day also pays the reeks, which this answer does
+      // not carry; so the total is read from the server.
+      unawaited(ref.read(treeStateProvider.notifier).refresh());
       // The path behind this screen: re-read now, so the next lesson is open
       // the moment the reader is back.
       int? streak;

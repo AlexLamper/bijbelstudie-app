@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -13,6 +15,7 @@ import '../../bible/present/read_screen.dart';
 import '../data/learn_models.dart';
 import '../data/learn_repository.dart';
 import '../../feedback/present/question_report.dart';
+import '../../progress_tree/present/progress_tree_providers.dart';
 import 'answer_feedback.dart';
 import 'energy_screen.dart';
 import 'learn_ui.dart';
@@ -162,6 +165,8 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
     if (!mounted) return;
     AppSound.play(AppSfx.complete);
     ref.invalidate(learnStateProvider);
+    // A round pays XP and may move the reeks: level, badges and ranking follow.
+    unawaited(ref.read(treeStateProvider.notifier).refresh());
     if (result.kind == 'lesson') {
       widget.onDone?.call(result.score, result.total);
     }

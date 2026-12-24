@@ -269,6 +269,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
           );
 
       // The catalogue, the detail screen and the dashboard all read these.
+      unawaited(ref.read(treeStateProvider.notifier).refresh());
       ref.invalidate(serverStudyLessonsProvider);
       ref.invalidate(studyEnrollmentsProvider);
       // Moves the path on, also when it is waiting underneath this screen.

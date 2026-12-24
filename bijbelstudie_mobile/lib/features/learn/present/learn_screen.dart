@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -8,6 +10,7 @@ import '../../../core/ui/app_widgets.dart';
 import '../../../core/ui/lucide_icon.dart';
 import '../../daily_goal/present/daily_goal_moments.dart';
 import '../../dashboard/present/dashboard_providers.dart';
+import '../../progress_tree/present/progress_tree_providers.dart';
 import '../data/learn_models.dart';
 import '../data/learn_repository.dart';
 import 'choose_study_view.dart';
@@ -91,7 +94,10 @@ class _LearnScreenState extends ConsumerState<LearnScreen> {
         node: node,
         studyId: study.id,
       );
-      if (claimed && mounted) await _refresh();
+      if (claimed && mounted) {
+        unawaited(ref.read(treeStateProvider.notifier).refresh());
+        await _refresh();
+      }
       return;
     }
     // Something new needs energy; a finished lesson can always be reread.

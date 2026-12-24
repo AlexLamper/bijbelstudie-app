@@ -16,12 +16,12 @@ class RankingCard extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     AppTheme.dependOn(context);
-    final data = ref.watch(rankingProvider(RankingPeriod.month)).value;
+    final data = ref.watch(rankingProvider(RankingPeriod.all)).value;
     if (data == null) return const SizedBox.shrink();
     final me = data.me;
     final line = me == null
-        ? 'Bekijk wie deze maand bovenaan staat'
-        : 'Je staat ${me.rank}e met ${rankingPoints(me.xp)} XP deze maand';
+        ? 'Bekijk wie bovenaan staat'
+        : 'Je staat ${me.rank}e met ${rankingPoints(me.xp)} XP';
     return AppTile(
       onTap: () => context.push('/ranglijst'),
       child: Row(

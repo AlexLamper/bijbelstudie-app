@@ -2,12 +2,18 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../auth/present/auth_controller.dart';
+import '../../progress_tree/present/progress_tree_providers.dart';
 import '../data/ranking_repository.dart';
 import '../domain/ranking.dart';
 
 final rankingProvider =
     FutureProvider.autoDispose.family<Ranking?, RankingPeriod>((ref, period) {
   ref.watch(sessionAccountProvider);
+  // XP earned anywhere moves the reader's place, also in the card on Start
+  // that waits underneath a lesson.
+  ref.listen(treeStateProvider.select((tree) => tree.value?.xp), (before, now) {
+    if (before != null && now != null && before != now) ref.invalidateSelf();
+  });
   return ref.watch(rankingRepositoryProvider).get(period);
 });
 
@@ -34,7 +40,7 @@ class RankingChoice extends Notifier<bool?> {
     }
     ref.invalidate(rankingProvider);
     try {
-      await ref.read(rankingProvider(RankingPeriod.month).future);
+      await ref.read(rankingProvider(RankingPeriod.all).future);
     } catch (_) {
       // Saved; the list comes with the next load.
     }

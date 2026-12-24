@@ -12,7 +12,7 @@ class RankingSwitchRow extends ConsumerWidget implements SettingsRowLike {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final data = ref.watch(rankingProvider(RankingPeriod.month)).value;
+    final data = ref.watch(rankingProvider(RankingPeriod.all)).value;
     final pending = ref.watch(rankingChoiceProvider);
     if (data == null) return const SizedBox.shrink();
     return SettingsRow(

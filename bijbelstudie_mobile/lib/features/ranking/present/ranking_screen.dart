@@ -20,12 +20,12 @@ class RankingScreen extends ConsumerStatefulWidget {
 }
 
 class _RankingScreenState extends ConsumerState<RankingScreen> {
-  RankingPeriod _period = RankingPeriod.month;
+  static final _ranking = rankingProvider(RankingPeriod.all);
 
   @override
   void initState() {
     super.initState();
-    // The card on Start keeps the month alive; opening the list reads it anew.
+    // The card on Start keeps the list alive; opening the list reads it anew.
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (mounted) ref.invalidate(rankingProvider);
     });
@@ -34,7 +34,7 @@ class _RankingScreenState extends ConsumerState<RankingScreen> {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final ranking = ref.watch(rankingProvider(_period));
+    final ranking = ref.watch(_ranking);
     return Scaffold(
       backgroundColor: AppTheme.surface,
       body: SafeArea(
@@ -42,10 +42,7 @@ class _RankingScreenState extends ConsumerState<RankingScreen> {
         child: Column(
           children: [
             _header(context),
-            _Tabs(
-              selected: _period.index,
-              onChanged: (i) => setState(() => _period = RankingPeriod.values[i]),
-            ),
+            Container(height: 1, color: AppTheme.rule),
             Expanded(
               child: Material(
                 color: AppTheme.paper,
@@ -54,16 +51,13 @@ class _RankingScreenState extends ConsumerState<RankingScreen> {
                   loading: () => const Center(child: CircularProgressIndicator()),
                   error: (_, _) => _Message(
                     'De ranglijst kon niet worden geladen.',
-                    onRetry: () => ref.invalidate(rankingProvider(_period)),
+                    onRetry: () => ref.invalidate(_ranking),
                   ),
                   data: (data) => data == null
                       ? const _Message('De ranglijst is nog niet beschikbaar.')
                       : _Board(
-                          key: ValueKey(_period),
                           ranking: data,
-                          period: _period,
-                          onRefresh: () =>
-                              ref.refresh(rankingProvider(_period).future),
+                          onRefresh: () => ref.refresh(_ranking.future),
                         ),
                 ),
               ),
@@ -138,80 +132,6 @@ class _IconButton extends StatelessWidget {
       );
 }
 
-/// "Deze maand" and "Altijd", each half the width, with a sliding line.
-class _Tabs extends StatelessWidget {
-  const _Tabs({required this.selected, required this.onChanged});
-
-  final int selected;
-  final ValueChanged<int> onChanged;
-
-  @override
-  Widget build(BuildContext context) {
-    final still = MediaQuery.disableAnimationsOf(context);
-    return Container(
-      height: 49,
-      decoration: BoxDecoration(
-        border: Border(bottom: BorderSide(color: AppTheme.rule)),
-      ),
-      child: Stack(
-        clipBehavior: Clip.none,
-        children: [
-          Row(
-            children: [
-              for (final (i, name) in const ['Deze maand', 'Altijd'].indexed)
-                Expanded(
-                  child: Semantics(
-                    button: true,
-                    selected: i == selected,
-                    child: InkWell(
-                      onTap: () => onChanged(i),
-                      child: SizedBox(
-                        height: 48,
-                        child: Center(
-                          child: Text(
-                            name,
-                            style: TextStyle(
-                              fontFamily: AppTheme.sansFontName,
-                              fontSize: 14.5,
-                              fontWeight: i == selected
-                                  ? FontWeight.w700
-                                  : FontWeight.w600,
-                              color: i == selected
-                                  ? AppTheme.tealStrong
-                                  : AppTheme.inkMuted,
-                            ),
-                          ),
-                        ),
-                      ),
-                    ),
-                  ),
-                ),
-            ],
-          ),
-          Positioned(
-            left: 0,
-            right: 0,
-            bottom: -1,
-            height: 3,
-            child: IgnorePointer(
-              child: AnimatedAlign(
-                duration: still ? Duration.zero : const Duration(milliseconds: 260),
-                curve: const Cubic(.33, 1, .68, 1),
-                alignment: Alignment(selected == 0 ? -1 : 1, 0),
-                child: FractionallySizedBox(
-                  widthFactor: .5,
-                  heightFactor: 1,
-                  child: ColoredBox(color: AppTheme.teal),
-                ),
-              ),
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-}
-
 class _Message extends StatelessWidget {
   const _Message(this.text, {this.onRetry});
 
@@ -245,14 +165,11 @@ class _Message extends StatelessWidget {
 /// place in the list is still below the screen.
 class _Board extends StatefulWidget {
   const _Board({
-    super.key,
     required this.ranking,
-    required this.period,
     required this.onRefresh,
   });
 
   final Ranking ranking;
-  final RankingPeriod period;
   final Future<void> Function() onRefresh;
 
   @override
@@ -306,9 +223,7 @@ class _BoardState extends State<_Board> {
                     Padding(
                       padding: const EdgeInsets.all(32),
                       child: Text(
-                        widget.period == RankingPeriod.month
-                            ? 'Deze maand heeft nog niemand XP verdiend.'
-                            : 'Nog niemand heeft XP verdiend.',
+                        'Nog niemand heeft XP verdiend.',
                         textAlign: TextAlign.center,
                         style: AppTheme.body,
                       ),

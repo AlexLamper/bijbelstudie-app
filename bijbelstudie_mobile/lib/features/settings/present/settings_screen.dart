@@ -604,7 +604,7 @@ class _ProgressSection extends ConsumerWidget {
               : (value) => notifier.setPrefs(reducedMotion: value),
         ),
         // Left out when it has nothing to show, so no double hairline.
-        if (ref.watch(rankingProvider(RankingPeriod.month)).value != null)
+        if (ref.watch(rankingProvider(RankingPeriod.all)).value != null)
           const RankingSwitchRow(),
         SettingsRow(
           label: 'Openbaar profiel',

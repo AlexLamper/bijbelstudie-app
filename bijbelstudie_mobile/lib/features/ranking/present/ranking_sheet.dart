@@ -25,7 +25,7 @@ class RankingSheet extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     AppTheme.dependOn(context);
-    final data = ref.watch(rankingProvider(RankingPeriod.month)).value;
+    final data = ref.watch(rankingProvider(RankingPeriod.all)).value;
     final pending = ref.watch(rankingChoiceProvider);
     return SingleChildScrollView(
       padding: EdgeInsets.fromLTRB(

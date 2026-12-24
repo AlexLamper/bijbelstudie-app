@@ -1,3 +1,4 @@
+/// The app shows [all] only (Dec 2026): too few readers for a list per month.
 enum RankingPeriod {
   month('month'),
   all('all');
