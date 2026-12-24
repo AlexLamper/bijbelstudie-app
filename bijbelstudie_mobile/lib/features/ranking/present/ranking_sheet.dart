@@ -58,8 +58,7 @@ class RankingSheet extends ConsumerWidget {
             ),
           const SizedBox(height: 16),
           Text(
-            'Elke les, oefening en behaald dagdoel geeft XP. Op de eerste dag '
-            'van de maand begint iedereen opnieuw.',
+            'Elke les, oefening en behaald dagdoel geeft XP.',
             style: AppTheme.body,
           ),
           const SizedBox(height: 18),
@@ -74,6 +73,7 @@ class RankingSheet extends ConsumerWidget {
   }
 }
 
+/// Everyone takes part: a button to step out, and one to come back.
 class _Choice extends StatelessWidget {
   const _Choice({required this.value, required this.onChanged});
 
@@ -82,58 +82,40 @@ class _Choice extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final still = MediaQuery.disableAnimationsOf(context);
-    final move = still ? Duration.zero : const Duration(milliseconds: 150);
-    return MergeSemantics(
-      child: Semantics(
-        toggled: value,
-        child: InkWell(
-          onTap: () => onChanged(!value),
-          child: Row(
-            children: [
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      'Meedoen aan de ranglijst',
-                      style: AppTheme.body.copyWith(
-                        color: AppTheme.ink,
-                        fontWeight: FontWeight.w700,
-                      ),
-                    ),
-                    const SizedBox(height: 1),
-                    Text('Anderen zien je naam en je XP.', style: AppTheme.meta),
-                  ],
-                ),
-              ),
-              const SizedBox(width: 12),
-              AnimatedContainer(
-                duration: move,
-                width: 46,
-                height: 28,
-                padding: const EdgeInsets.all(3),
-                alignment: value ? Alignment.centerRight : Alignment.centerLeft,
-                decoration: BoxDecoration(
-                  color: value ? AppTheme.teal : AppTheme.ruleStrong,
-                  borderRadius: BorderRadius.circular(99),
-                ),
-                child: Container(
-                  width: 22,
-                  height: 22,
-                  decoration: const BoxDecoration(
-                    color: Colors.white,
-                    shape: BoxShape.circle,
-                    boxShadow: [
-                      BoxShadow(color: Color(0x33000000), blurRadius: 3, offset: Offset(0, 1)),
-                    ],
-                  ),
-                ),
-              ),
-            ],
-          ),
+    return Row(
+      children: [
+        Expanded(
+          child: Text(rankingChoiceText(value), style: AppTheme.body),
         ),
-      ),
+        const SizedBox(width: 12),
+        RankingChoiceButton(value: value, onChanged: onChanged),
+      ],
     );
   }
+}
+
+String rankingChoiceText(bool participating) =>
+    participating ? 'Anderen zien je naam en je XP.' : 'Je doet niet mee.';
+
+class RankingChoiceButton extends StatelessWidget {
+  const RankingChoiceButton({
+    super.key,
+    required this.value,
+    required this.onChanged,
+  });
+
+  final bool value;
+  final ValueChanged<bool> onChanged;
+
+  @override
+  Widget build(BuildContext context) => Padding(
+        padding: const EdgeInsets.only(bottom: 3),
+        child: AppButton(
+          label: value ? 'Niet meer meedoen' : 'Weer meedoen',
+          kind: AppButtonKind.secondary,
+          size: AppButtonSize.small,
+          expand: false,
+          onPressed: () => onChanged(!value),
+        ),
+      );
 }
