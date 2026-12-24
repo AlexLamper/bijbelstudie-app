@@ -1,23 +1,23 @@
 import 'package:flutter/widgets.dart';
 
-/// The living drawing of each work; the same map as the website's
-/// (`components/bronnen/parts.tsx`). A work the app does not know yet gets the
-/// open book.
+/// Every work as a book or a scroll (`art_volumes.dart`); the same map as the
+/// website's (`components/bronnen/parts.tsx`). A work the app does not know yet
+/// gets a plain book.
 const _art = {
-  'drie-algemene-belijdenissen': 'bronBelijdenissen',
-  'nederlandse-geloofsbelijdenis': 'bronNgb',
-  'heidelbergse-catechismus': 'bronHeidelberg',
-  'dordtse-leerregels': 'bronDordt',
-  'kort-begrip': 'bronKortBegrip',
-  'hellenbroek': 'bronHellenbroek',
-  'ledeboer': 'bronLedeboer',
-  'liturgische-formulieren': 'bronFormulieren',
-  'christelijke-gebeden': 'bronGebeden',
-  'kerkorde-dordrecht': 'bronKerkorde',
-  'ziekentroost': 'bronZiekentroost',
+  'drie-algemene-belijdenissen': 'rolBelijdenissen',
+  'nederlandse-geloofsbelijdenis': 'rolNgb',
+  'heidelbergse-catechismus': 'boekHeidelberg',
+  'dordtse-leerregels': 'boekDordt',
+  'kort-begrip': 'boekKortBegrip',
+  'hellenbroek': 'boekHellenbroek',
+  'ledeboer': 'boekLedeboer',
+  'liturgische-formulieren': 'boekFormulieren',
+  'christelijke-gebeden': 'rolGebeden',
+  'kerkorde-dordrecht': 'boekKerkorde',
+  'ziekentroost': 'boekZiekentroost',
 };
 
-String artForWork(String slug) => _art[slug] ?? 'bookOpen';
+String artForWork(String slug) => _art[slug] ?? 'boek';
 
 /// `.a-rise`: fades in while it comes up ten points.
 class BronRise extends StatelessWidget {

@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -513,7 +515,7 @@ class _WorkGrid extends StatelessWidget {
   }
 }
 
-/// One work: its drawing, title, author and size, and how far the reader is.
+/// One work: its book or scroll, title, author and size, and how far the reader is.
 class _WorkTile extends ConsumerWidget {
   const _WorkTile({required this.work, required this.width, this.wide = false});
 
@@ -524,6 +526,7 @@ class _WorkTile extends ConsumerWidget {
   final bool wide;
 
   static const _art = 112.0;
+  static const _artAbove = 128.0;
   static const _padding = EdgeInsets.symmetric(horizontal: 14, vertical: 12);
 
   @override
@@ -592,7 +595,10 @@ class _WorkTile extends ConsumerWidget {
         SiteProgressBar(value: progress),
       ],
     ];
-    final art = ArtPicture(artForWork(work.slug), size: _art);
+    final art = ArtPicture(
+      artForWork(work.slug),
+      size: wide ? _art : math.min(_artAbove, textWidth),
+    );
 
     return Semantics(
       button: true,
@@ -641,8 +647,10 @@ class _WorkTile extends ConsumerWidget {
       maxLines: 1,
     );
     var size = style.fontSize!;
+    // Large text may shrink to the same size on screen, not only to 11 before scaling.
+    final least = 11 * 11 / scaler.scale(11);
     for (final word in text.split(RegExp(r'\s+'))) {
-      for (; size > 11; size -= .5) {
+      for (; size > least; size -= .5) {
         painter
           ..text = TextSpan(
             text: word,

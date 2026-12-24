@@ -9,6 +9,7 @@ import 'art_kings.dart';
 import 'art_kit.dart';
 import 'art_library.dart';
 import 'art_reading_sill.dart';
+import 'art_volumes.dart';
 import 'art_welkom.dart';
 
 /// The soft patch every drawing stands on.
@@ -24,5 +25,6 @@ const Map<String, ArtPainter> artPainters = {
   ...churchArt,
   ...goalsArt,
   ...libraryArt,
+  ...volumesArt,
   ...welkomArt,
 };
