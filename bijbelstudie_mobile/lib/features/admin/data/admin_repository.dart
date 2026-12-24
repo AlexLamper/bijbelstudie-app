@@ -117,17 +117,18 @@ class AdminRepository {
     }
   }
 
-  /// Gives [months] whole months of Pro - the app's half of "1 maand Pro
-  /// cadeau" on the website. The server writes `subscribed: true` plus an end
+  /// Gives one month of Pro, or one [week] - the app's half of "1 maand Pro
+  /// cadeau" and "1 week Pro cadeau" on the website. A week comes on top of a
+  /// gift that is still running; a month counts from today. The server writes `subscribed: true` plus an end
   /// date and expires it with a daily sweep, so there is nothing to undo here
   /// and the account never becomes a paying customer.
   ///
   /// Returns the end date the server stored, or null when it sent none back.
-  Future<DateTime?> grantFreePro(String id, {int months = 1}) async {
+  Future<DateTime?> grantFreePro(String id, {bool week = false}) async {
     try {
       final response = await _apiClient.dio.patch(
         '/admin/users/$id',
-        data: {'compMonths': months},
+        data: week ? {'compWeeks': 1} : {'compMonths': 1},
       );
       final data = response.data;
       final user = data is Map<String, dynamic> ? data['user'] : null;

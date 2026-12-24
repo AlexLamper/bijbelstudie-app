@@ -9,9 +9,12 @@ import '../../auth/present/auth_controller.dart';
 import '../../onboarding/present/tour_controller.dart';
 import '../../profile/present/profile_provider.dart';
 import '../../../core/analytics/analytics.dart';
+import '../data/pro_gift_repository.dart';
 import '../data/pro_promo_schedule.dart';
+import '../domain/pro_gift.dart';
 import 'paywall_route.dart';
 import 'premium_controller.dart';
+import 'pro_gift_screen.dart';
 import 'pro_access_provider.dart';
 import 'promo_moments.dart';
 import 'trial_announcement_sheet.dart';
@@ -67,6 +70,10 @@ class _ProPromoTriggerState extends ConsumerState<ProPromoTrigger> {
   /// "Je hebt 3 dagen Pro gekregen" was put on screen this process.
   static bool _announced = false;
 
+  /// The gift that was put on screen this process, by its end date: the profile
+  /// can be read again before the server has heard it was opened.
+  static DateTime? _giftShown;
+
   Timer? _timer;
 
   @override
@@ -114,13 +121,22 @@ class _ProPromoTriggerState extends ConsumerState<ProPromoTrigger> {
     // so it does not wait for the promo's "not Pro" eligibility.
     final armed = !touring &&
         _path() == ProPromoRules.triggerRoute &&
-        (_announceDue() || (eligible && (pending || !_doneThisProcess)));
+        (_giftDue() != null ||
+            _announceDue() ||
+            (eligible && (pending || !_doneThisProcess)));
     if (!armed) {
       _timer?.cancel();
       _timer = null;
       return;
     }
     _timer ??= Timer(ProPromoRules.showDelay, _fire);
+  }
+
+  /// Pro that was given (admin screen, invite link) and not opened yet. It goes
+  /// before everything else here: it is a present, not an offer.
+  ProGift? _giftDue() {
+    final gift = ref.read(profileProvider).value?.proGift;
+    return gift == null || gift.until == _giftShown ? null : gift;
   }
 
   /// The reverse trial ended and its recap has not been shown yet. It leads:
@@ -155,6 +171,10 @@ class _ProPromoTriggerState extends ConsumerState<ProPromoTrigger> {
   Future<void> _fire() async {
     _timer = null;
     if (!mounted) return;
+    if (_giftDue() case final gift?) {
+      await _fireGift(gift);
+      return;
+    }
     if (_announceDue()) {
       await _fireAnnouncement();
       return;
@@ -200,6 +220,24 @@ class _ProPromoTriggerState extends ConsumerState<ProPromoTrigger> {
     // five screens to a reader who did not ask for any of them. One pitch, and
     // it ends by replacing itself with `/premium`.
     openPaywall(context, source: ProPromoRules.paywallSource);
+  }
+
+  Future<void> _fireGift(ProGift gift) async {
+    if (_path() != ProPromoRules.triggerRoute) return;
+    if (ref.read(tourControllerProvider).active) return;
+    if (ModalRoute.of(context)?.isCurrent == false) return;
+    final profile = ref.read(profileProvider).value;
+    final repository = ref.read(proGiftRepositoryProvider);
+    _giftShown = gift.until;
+    // Nothing else opens over Start right after a present.
+    _doneThisProcess = true;
+    await showProGift(
+      context,
+      gift: gift,
+      myName: profile?.name,
+      myImage: profile?.image,
+      onSeen: () => unawaited(repository.markSeen()),
+    );
   }
 
   Future<void> _fireAnnouncement() async {
@@ -260,6 +298,7 @@ class _ProPromoTriggerState extends ConsumerState<ProPromoTrigger> {
     ref.watch(reverseTrialProvider.select((trial) => trial?.recapPending ?? false));
     ref.watch(reverseTrialProvider.select((trial) => trial?.announce ?? false));
     ref.watch(tourControllerProvider.select((tour) => tour.active));
+    ref.watch(profileProvider.select((profile) => profile.value?.proGift?.until));
     // Route and eligibility both arrive through rebuilds (the shell rebuilds
     // on every navigation); the timer is (re)armed or cancelled after layout.
     WidgetsBinding.instance.addPostFrameCallback((_) {

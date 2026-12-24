@@ -1,4 +1,5 @@
 import '../../premium/domain/personal_plan.dart';
+import '../../premium/domain/pro_gift.dart';
 
 /// Reading preferences, mirroring `User.preferences` on the backend.
 ///
@@ -96,6 +97,9 @@ class ProfileModel {
   /// What this account may do right now; null from a server that predates it.
   final AccountLimits? limits;
 
+  /// Pro that was given and not opened yet; null almost always.
+  final ProGift? proGift;
+
   /// The response this was parsed from, kept so the Profiel tab can be cached
   /// to disk and rendered on the first frame of a cold start
   /// (`core/data/payload_cache.dart`). Null for anything built by hand.
@@ -114,6 +118,7 @@ class ProfileModel {
     this.raw,
     this.trial,
     this.limits,
+    this.proGift,
   });
 
   /// Pro only because of the reverse trial: nothing was bought, so the app may
@@ -141,6 +146,7 @@ class ProfileModel {
       ),
       trial: ReverseTrial.fromJson(json['trial']),
       limits: AccountLimits.fromJson(json['limits']),
+      proGift: ProGift.fromJson(json['proGift']),
     );
   }
 }

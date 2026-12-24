@@ -28,7 +28,13 @@ class ProfileNotifier extends AsyncNotifier<ProfileModel> {
     }
 
     final profile = await repo.getProfile();
-    unawaited(PayloadCache.write(_cacheKey, profile.raw));
+    final raw = profile.raw;
+    // Without the gift: it may have been opened on the website by the time this
+    // copy is read, and a gift is only offered on the server's own word.
+    unawaited(PayloadCache.write(
+      _cacheKey,
+      raw == null ? null : ({...raw}..remove('proGift')),
+    ));
     return profile;
   }
 }

@@ -177,17 +177,25 @@ class _AdminUserSheetState extends ConsumerState<_AdminUserSheet> {
     }
   }
 
-  /// "1 maand Pro cadeau": one month of Pro that ends by itself. Confirmed
+  /// "1 maand Pro cadeau", or with [week] "1 week Pro cadeau": Pro that ends by
+  /// itself, which the reader unpacks on the next visit. Confirmed
   /// first because this hands a real person paid access from a list of rows.
-  Future<void> _confirmGift() async {
+  Future<void> _confirmGift({bool week = false}) async {
     final again = _account.compedProUntil != null;
+    final span = week ? 'week' : 'maand';
     final confirmed = await showDialog<bool>(
       context: context,
       builder: (context) => AlertDialog(
-        title: Text(again ? '1 maand Pro opnieuw geven?' : '1 maand Pro cadeau?'),
+        title: Text(
+          !again
+              ? '1 $span Pro cadeau?'
+              : week
+              ? '1 week Pro erbij geven?'
+              : '1 maand Pro opnieuw geven?',
+        ),
         content: Text(
-          '${_account.displayName} (${_account.email}) krijgt een maand Pro, '
-          'vanaf vandaag. Het stopt daarna vanzelf en er wordt nooit iets '
+          '${_account.displayName} (${_account.email}) krijgt een $span Pro, '
+          '${again && week ? 'bovenop het lopende cadeau' : 'vanaf vandaag'}. Het stopt daarna vanzelf en er wordt nooit iets '
           'afgeschreven.',
         ),
         actions: [
@@ -207,7 +215,7 @@ class _AdminUserSheetState extends ConsumerState<_AdminUserSheet> {
       () async {
         final until = await ref
             .read(adminRepositoryProvider)
-            .grantFreePro(_account.id);
+            .grantFreePro(_account.id, week: week);
         // The server owns the date, so take the one it answered with rather
         // than compute a second one here.
         if (mounted) {
@@ -221,8 +229,10 @@ class _AdminUserSheetState extends ConsumerState<_AdminUserSheet> {
         }
       },
       describe: again
-          ? 'Pro cadeau opnieuw gegeven, een maand vanaf vandaag'
-          : 'Pro cadeau gegeven, een maand vanaf vandaag',
+          ? (week
+                ? 'Een week Pro erbij gegeven'
+                : 'Pro cadeau opnieuw gegeven, een maand vanaf vandaag')
+          : 'Pro cadeau gegeven, een $span vanaf vandaag',
     );
   }
 
@@ -518,15 +528,25 @@ class _AdminUserSheetState extends ConsumerState<_AdminUserSheet> {
                   account.compedProUntil == null
                       ? 'Een cadeau stopt vanzelf. Daarna valt het account terug '
                             'naar gratis en wordt er nooit iets afgeschreven. De '
-                            'gebruiker krijgt hier geen bericht van.'
-                      : 'Opnieuw geven zet de einddatum op een maand vanaf '
-                            'vandaag; het komt niet bij de huidige periode op.',
+                            'gebruiker pakt het uit zodra die de app of website '
+                            'opent.'
+                      : 'Een week komt bij de huidige periode op. Een maand '
+                            'opnieuw geven zet de einddatum op een maand vanaf '
+                            'vandaag.',
                   style: AppTheme.caption,
                 ),
                 const SizedBox(height: 8),
                 // A month on top of a permanent grant would put an end date
                 // on Pro that is meant to last, so it is not offered then.
-                if (!account.hasPermanentComp)
+                if (!account.hasPermanentComp) ...[
+                  AppButton(
+                    kind: AppButtonKind.secondary,
+                    label: account.compedProUntil == null
+                        ? '1 week Pro cadeau'
+                        : '1 week Pro erbij geven',
+                    onPressed: _busy ? null : () => _confirmGift(week: true),
+                  ),
+                  const SizedBox(height: 10),
                   AppButton(
                     kind: AppButtonKind.secondary,
                     label: account.compedProUntil == null
@@ -534,6 +554,7 @@ class _AdminUserSheetState extends ConsumerState<_AdminUserSheet> {
                         : '1 maand Pro opnieuw geven',
                     onPressed: _busy ? null : _confirmGift,
                   ),
+                ],
                 if (!account.hasPermanentComp) ...[
                   const SizedBox(height: 10),
                   AppButton(
