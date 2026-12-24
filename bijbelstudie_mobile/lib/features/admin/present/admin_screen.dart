@@ -54,7 +54,7 @@ class AdminScreen extends ConsumerWidget {
     return DefaultTabController(
       length: 4,
       child: Scaffold(
-        backgroundColor: AppTheme.paper,
+        backgroundColor: AppTheme.surface,
         body: SafeArea(
           bottom: false,
           child: Column(
@@ -84,14 +84,17 @@ class AdminScreen extends ConsumerWidget {
                   ],
                 ),
               ),
-              const Expanded(
-                child: TabBarView(
-                  children: [
-                    AdminOverviewTab(),
-                    AdminPaymentsTab(),
-                    AdminInsightsTab(),
-                    AdminUsersTab(),
-                  ],
+              Expanded(
+                child: Material(
+                  color: AppTheme.paper,
+                  child: const TabBarView(
+                    children: [
+                      AdminOverviewTab(),
+                      AdminPaymentsTab(),
+                      AdminInsightsTab(),
+                      AdminUsersTab(),
+                    ],
+                  ),
                 ),
               ),
             ],

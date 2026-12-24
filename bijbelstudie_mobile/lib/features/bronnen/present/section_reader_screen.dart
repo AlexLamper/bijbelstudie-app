@@ -67,7 +67,7 @@ class _Waiting extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-    backgroundColor: AppTheme.canvas,
+    backgroundColor: AppTheme.surface,
     body: Column(
       children: [
         PageHeader(

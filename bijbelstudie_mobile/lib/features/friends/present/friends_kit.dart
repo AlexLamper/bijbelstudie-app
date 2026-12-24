@@ -29,7 +29,7 @@ class FriendsHeader extends StatelessWidget implements PreferredSizeWidget {
     AppTheme.dependOn(context);
     final canPop = Navigator.of(context).canPop();
     return Material(
-      color: Theme.of(context).scaffoldBackgroundColor,
+      color: AppTheme.surface,
       child: SafeArea(
         bottom: false,
         child: Column(

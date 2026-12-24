@@ -20,7 +20,7 @@ import 'tour_controller.dart';
 ///
 /// The route is kept rather than removed because its call sites depend on it:
 /// [resolvePostAuthRoute] and the end of setup send a fresh account here, and
-/// Profiel's "Rondleiding opnieuw bekijken" pushes it.
+/// Profiel's "Rondleiding opnieuw bekijken" (admins only) pushes it.
 class TourScreen extends ConsumerStatefulWidget {
   const TourScreen({super.key});
 

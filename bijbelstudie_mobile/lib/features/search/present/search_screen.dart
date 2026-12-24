@@ -118,7 +118,7 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
     final location = ref.watch(readerLocationProvider);
 
     return Scaffold(
-      backgroundColor: Theme.of(context).scaffoldBackgroundColor,
+      backgroundColor: AppTheme.surface,
       body: SafeArea(
         bottom: false,
         child: Column(
@@ -183,7 +183,7 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
                 ],
               ),
             ),
-            Expanded(child: _body(location)),
+            Expanded(child: Material(color: AppTheme.paper, child: _body(location))),
           ],
         ),
       ),

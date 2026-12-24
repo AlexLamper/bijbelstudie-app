@@ -101,7 +101,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
 
     AppTheme.dependOn(context);
     return Scaffold(
-      backgroundColor: AppTheme.paper,
+      backgroundColor: AppTheme.surface,
       body: SafeArea(
         bottom: false,
         child: Column(
@@ -109,9 +109,15 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
           children: [
             PageHeader(
               title: 'Instellingen',
+              hairline: true,
               onBack: () => Navigator.of(context).maybePop(),
             ),
-            Expanded(child: _list(settings, controller)),
+            Expanded(
+              child: Material(
+                color: AppTheme.paper,
+                child: _list(settings, controller),
+              ),
+            ),
           ],
         ),
       ),

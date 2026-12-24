@@ -70,11 +70,6 @@ Future<void> showProfileMenuSheet(
               ProfileRowGroup(
                 children: [
                   _row(
-                    LucideIcons.graduationCap,
-                    'Bijbelstudies',
-                    () => go(() => context.go('/studies')),
-                  ),
-                  _row(
                     LucideIcons.notebookPen,
                     'Notities en markeringen',
                     () => go(() => context.go('/notes')),
@@ -101,7 +96,7 @@ Future<void> showProfileMenuSheet(
                   if (isPro)
                     _row(
                       LucideIcons.award,
-                      'BijbelStudie Pro actief',
+                      'Abonnement',
                       () => go(() => context.push('/premium')),
                     )
                   else
@@ -128,11 +123,13 @@ Future<void> showProfileMenuSheet(
                     'Lezen en meldingen',
                     () => go(() => context.push('/settings')),
                   ),
-                  _row(
-                    LucideIcons.compass,
-                    'Rondleiding opnieuw bekijken',
-                    () => go(() => context.push('/tour')),
-                  ),
+                  // Only for checking the tour; readers get it once, at the start.
+                  if (isAdmin)
+                    _row(
+                      LucideIcons.compass,
+                      'Rondleiding opnieuw bekijken',
+                      () => go(() => context.push('/tour')),
+                    ),
                   _row(
                     LucideIcons.messageSquare,
                     'Feedback geven',

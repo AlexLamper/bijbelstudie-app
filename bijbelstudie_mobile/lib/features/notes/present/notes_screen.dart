@@ -82,7 +82,7 @@ class _NotesScreenState extends ConsumerState<NotesScreen>
     listenForSyncRejections(context, ref);
 
     return Scaffold(
-      backgroundColor: Theme.of(context).scaffoldBackgroundColor,
+      backgroundColor: AppTheme.surface,
       floatingActionButton: _NewNoteButton(onTap: _addLooseNote),
       body: SafeArea(
         bottom: false,
@@ -90,8 +90,8 @@ class _NotesScreenState extends ConsumerState<NotesScreen>
           children: [
             _Header(controller: _tabController),
             Expanded(
-              child: ColoredBox(
-                color: AppTheme.surface,
+              child: Material(
+                color: AppTheme.paper,
                 child: TabBarView(
                   controller: _tabController,
                   children: const [

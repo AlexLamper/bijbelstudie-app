@@ -36,7 +36,7 @@ class _RankingScreenState extends ConsumerState<RankingScreen> {
     AppTheme.dependOn(context);
     final ranking = ref.watch(rankingProvider(_period));
     return Scaffold(
-      backgroundColor: AppTheme.paper,
+      backgroundColor: AppTheme.surface,
       body: SafeArea(
         bottom: false,
         child: Column(
@@ -47,22 +47,25 @@ class _RankingScreenState extends ConsumerState<RankingScreen> {
               onChanged: (i) => setState(() => _period = RankingPeriod.values[i]),
             ),
             Expanded(
-              child: ranking.when(
-                skipError: true,
-                loading: () => const Center(child: CircularProgressIndicator()),
-                error: (_, _) => _Message(
-                  'De ranglijst kon niet worden geladen.',
-                  onRetry: () => ref.invalidate(rankingProvider(_period)),
+              child: Material(
+                color: AppTheme.paper,
+                child: ranking.when(
+                  skipError: true,
+                  loading: () => const Center(child: CircularProgressIndicator()),
+                  error: (_, _) => _Message(
+                    'De ranglijst kon niet worden geladen.',
+                    onRetry: () => ref.invalidate(rankingProvider(_period)),
+                  ),
+                  data: (data) => data == null
+                      ? const _Message('De ranglijst is nog niet beschikbaar.')
+                      : _Board(
+                          key: ValueKey(_period),
+                          ranking: data,
+                          period: _period,
+                          onRefresh: () =>
+                              ref.refresh(rankingProvider(_period).future),
+                        ),
                 ),
-                data: (data) => data == null
-                    ? const _Message('De ranglijst is nog niet beschikbaar.')
-                    : _Board(
-                        key: ValueKey(_period),
-                        ranking: data,
-                        period: _period,
-                        onRefresh: () =>
-                            ref.refresh(rankingProvider(_period).future),
-                      ),
               ),
             ),
           ],

@@ -194,6 +194,8 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
         PageHeader(
           title: widget.onBack == null ? 'Studie' : 'Kies een bijbelboek',
           onBack: widget.onBack,
+          surface: true,
+          hairline: true,
           topInset: MediaQuery.paddingOf(context).top,
         ),
         Expanded(

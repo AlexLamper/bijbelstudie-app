@@ -31,6 +31,8 @@ class BronnenScreen extends ConsumerWidget {
         children: [
           PageHeader(
             title: 'Bibliotheek',
+            surface: true,
+            hairline: true,
             topInset: MediaQuery.paddingOf(context).top,
             onBack: () =>
                 context.canPop() ? context.pop() : context.go('/dashboard'),

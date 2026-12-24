@@ -37,6 +37,8 @@ class BronWorkScreen extends ConsumerWidget {
         children: [
           PageHeader(
             title: work.value?.shortTitle ?? 'Bibliotheek',
+            surface: true,
+            hairline: true,
             topInset: MediaQuery.paddingOf(context).top,
             onBack: () => context.canPop() ? context.pop() : context.go('/bronnen'),
           ),

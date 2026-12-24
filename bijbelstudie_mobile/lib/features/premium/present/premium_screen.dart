@@ -249,46 +249,52 @@ class _PremiumScreenState extends ConsumerState<PremiumScreen> {
 
     AppTheme.dependOn(context);
     return Scaffold(
-      backgroundColor: AppTheme.paper,
+      backgroundColor: AppTheme.surface,
       body: SafeArea(
         bottom: false,
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            PageHeader(title: 'BijbelStudie Pro', onBack: _close),
+            PageHeader(title: 'BijbelStudie Pro', hairline: true, onBack: _close),
             Expanded(
-              child: ListView(
-                // An explicit padding replaces ListView's own safe-area
-                // padding, so the system navigation bar is added back by hand.
-                padding: EdgeInsets.fromLTRB(
-                  20,
-                  8,
-                  20,
-                  24 + MediaQuery.viewPaddingOf(context).bottom,
+              child: Material(
+                color: AppTheme.paper,
+                child: ListView(
+                  // An explicit padding replaces ListView's own safe-area
+                  // padding, so the system navigation bar is added back by hand.
+                  padding: EdgeInsets.fromLTRB(
+                    20,
+                    8,
+                    20,
+                    24 + MediaQuery.viewPaddingOf(context).bottom,
+                  ),
+                  children: [
+                    const Center(child: LivingDrawing('chestOpen', size: 128)),
+                    const SizedBox(height: 8),
+                    _ActiveCard(
+                      // A store subscription always stays manageable here, also for an
+                      // account that has Pro through the website as well.
+                      fromWeb: (profile?.isProFromWeb ?? false) && !premiumState.isPro,
+                      proSource: profile?.proSource,
+                      serverConfirmed: profile?.isPro ?? false,
+                      managementUrl: premiumState.customerInfo?.managementURL,
+                      onRestore: () => ref.read(premiumControllerProvider.notifier).restorePurchases(),
+                    ),
+                    const SizedBox(height: 14),
+                    Row(
+                      children: [
+                        TextButton(
+                          onPressed: () => _open(AppConfig.termsOfUseUrl),
+                          child: Text('Voorwaarden', style: AppTheme.link),
+                        ),
+                        TextButton(
+                          onPressed: () => _open(AppConfig.privacyPolicyUrl),
+                          child: Text('Privacy', style: AppTheme.link),
+                        ),
+                      ],
+                    ),
+                  ],
                 ),
-                children: [
-                  const Center(child: LivingDrawing('chestOpen', size: 128)),
-                  const SizedBox(height: 8),
-                  _ActiveCard(
-                    fromWeb: profile?.isProFromWeb ?? false,
-                    serverConfirmed: profile?.isPro ?? false,
-                    managementUrl: premiumState.customerInfo?.managementURL,
-                    onRestore: () => ref.read(premiumControllerProvider.notifier).restorePurchases(),
-                  ),
-                  const SizedBox(height: 14),
-                  Row(
-                    children: [
-                      TextButton(
-                        onPressed: () => _open(AppConfig.termsOfUseUrl),
-                        child: Text('Voorwaarden', style: AppTheme.link),
-                      ),
-                      TextButton(
-                        onPressed: () => _open(AppConfig.privacyPolicyUrl),
-                        child: Text('Privacy', style: AppTheme.link),
-                      ),
-                    ],
-                  ),
-                ],
               ),
             ),
           ],
@@ -455,6 +461,7 @@ class _ActiveCard extends StatelessWidget {
   const _ActiveCard({
     required this.fromWeb,
     required this.serverConfirmed,
+    required this.proSource,
     required this.managementUrl,
     required this.onRestore,
   });
@@ -467,20 +474,29 @@ class _ActiveCard extends StatelessWidget {
   /// which is exactly when "Aankopen herstellen" is still worth offering.
   final bool serverConfirmed;
 
+  /// Which store the server says sold it (`apple` / `google`): a reader who
+  /// subscribed on an iPhone manages that in Apple's settings, on Android too.
+  final String? proSource;
+
   /// RevenueCat's subscription management URL, when the store supplied one.
   final String? managementUrl;
 
   final VoidCallback onRestore;
 
   static const _appleSubscriptions = 'https://apps.apple.com/account/subscriptions';
-  static const _playSubscriptions = 'https://play.google.com/store/account/subscriptions';
+  static const _playSubscriptions =
+      'https://play.google.com/store/account/subscriptions?package=com.bijbelstudie.app';
 
   /// The store's own subscription settings - managing or cancelling, never
   /// buying, so this is not an external purchase link.
   Future<void> _manage() async {
-    final fallback = defaultTargetPlatform == TargetPlatform.android
-        ? _playSubscriptions
-        : _appleSubscriptions;
+    final fallback = switch (proSource) {
+      'google' => _playSubscriptions,
+      'apple' => _appleSubscriptions,
+      _ => defaultTargetPlatform == TargetPlatform.android
+          ? _playSubscriptions
+          : _appleSubscriptions,
+    };
     final uri = Uri.tryParse(managementUrl ?? fallback);
     if (uri != null) await launchUrl(uri, mode: LaunchMode.externalApplication);
   }

@@ -949,7 +949,7 @@ class OriginalTextPane extends ConsumerWidget {
 }
 
 /// One verse, word by word, right to left for Hebrew and left to right for
-/// Greek: three to a line, each centred over its sound, meaning and number.
+/// Greek: four to a line, each centred over its sound, meaning and number.
 class OriginalVerseBlock extends StatelessWidget {
   const OriginalVerseBlock({super.key, required this.verse, this.heading = true});
 
@@ -981,8 +981,10 @@ class OriginalVerseBlock extends StatelessWidget {
           ],
           LayoutBuilder(
             builder: (context, box) {
-              const gap = 8.0;
-              final width = (box.maxWidth - 2 * gap) / 3 - 0.01;
+              const gap = 6.0;
+              // Four no longer fit once the reader has set large system text.
+              final columns = MediaQuery.textScalerOf(context).scale(10) > 13 ? 3 : 4;
+              final width = (box.maxWidth - (columns - 1) * gap) / columns - 0.01;
               return Wrap(
                 textDirection: direction,
                 spacing: gap,
@@ -1012,25 +1014,30 @@ class _OriginalWord extends StatelessWidget {
       child: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
-          Text(
-            word.original,
-            textAlign: TextAlign.center,
-            textDirection: OriginalVerseBlock._hebrew.hasMatch(word.original)
-                ? TextDirection.rtl
-                : TextDirection.ltr,
-            style: TextStyle(fontSize: 21, height: 1.4, color: AppTheme.ink),
+          // A long word shrinks to its column instead of breaking in two.
+          FittedBox(
+            fit: BoxFit.scaleDown,
+            child: Text(
+              word.original,
+              textDirection: OriginalVerseBlock._hebrew.hasMatch(word.original)
+                  ? TextDirection.rtl
+                  : TextDirection.ltr,
+              style: TextStyle(fontSize: 18, height: 1.4, color: AppTheme.ink),
+            ),
           ),
-          Text(
-            word.transliteration,
-            textAlign: TextAlign.center,
-            style: AppTheme.small.copyWith(fontSize: 11.5, fontStyle: FontStyle.italic),
+          FittedBox(
+            fit: BoxFit.scaleDown,
+            child: Text(
+              word.transliteration,
+              style: AppTheme.small.copyWith(fontSize: 10.5, fontStyle: FontStyle.italic),
+            ),
           ),
           if (word.gloss.isNotEmpty) ...[
             const SizedBox(height: 2),
             Text(
               word.gloss,
               textAlign: TextAlign.center,
-              style: AppTheme.meta.copyWith(fontSize: 12.5, color: AppTheme.inkSoft),
+              style: AppTheme.meta.copyWith(fontSize: 11.5, color: AppTheme.inkSoft),
             ),
           ],
           if (word.strongs.isNotEmpty) ...[
