@@ -23,6 +23,7 @@ import '../../ranking/present/ranking_card.dart';
 import 'friends_section.dart';
 import 'resume_providers.dart';
 import 'widgets/home_header_actions.dart';
+import 'widgets/home_streak_button.dart';
 
 /// `/dashboard`, folded into one column: header, one main card, the tekst van
 /// de dag, then "Je Bijbel", de Bibliotheek en "Bij je vrienden".
@@ -155,6 +156,8 @@ class _DashboardBody extends ConsumerWidget {
                 ),
               ),
               const SizedBox(width: 8),
+              const HomeStreakButton(),
+              const SizedBox(width: 4),
               const FriendsCircleButton(),
             ],
           ),
