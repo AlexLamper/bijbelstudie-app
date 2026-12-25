@@ -103,7 +103,9 @@ class _ReadScreenState extends ConsumerState<ReadScreen> {
     return _verseKeys.putIfAbsent(number, () => GlobalKey());
   }
 
-  final ChromeScrollTracker _chromeScroll = ChromeScrollTracker();
+  /// Drags only: opening the Bijbel tab jumps back to where the reader stopped,
+  /// and that jump used to slide the bars away before anyone had scrolled.
+  final ChromeScrollTracker _chromeScroll = ChromeScrollTracker(dragsOnly: true);
 
   @override
   void initState() {

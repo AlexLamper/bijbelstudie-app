@@ -417,8 +417,8 @@ class _EmailLoginScreenState extends ConsumerState<_EmailLoginScreen> {
         buildUserDataInfoLink(context),
       ],
       children: [
-        const Center(child: LivingDrawing('house', size: 128)),
-        const SizedBox(height: 14),
+        const Center(child: LivingDrawing('house', size: 84)),
+        const SizedBox(height: 8),
         AuthField(
           label: 'E-mail',
           hint: 'jij@voorbeeld.nl',

@@ -8,6 +8,7 @@ import 'package:go_router/go_router.dart';
 import '../../../core/router/app_router.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../ai/present/ai_disclaimer.dart';
 import '../../study/present/study_pane_controller.dart';
 import 'guide_cues.dart';
 import 'guide_hand.dart';
@@ -154,18 +155,27 @@ mixin _Following<T extends ConsumerStatefulWidget> on ConsumerState<T> {
 Offset _aimFor(String id, Rect rect, GuideGesture gesture) {
   switch (id) {
     case TourAnchorIds.firstVerse:
-      return Offset(rect.left + rect.width * 0.38, rect.top + math.min(rect.height / 2, 28));
+      return Offset(
+        rect.left + rect.width * 0.38,
+        rect.top + math.min(rect.height / 2, 28),
+      );
     case TourAnchorIds.readerText:
       return gesture == GuideGesture.swipeLeft
           ? Offset(rect.center.dx, rect.top + math.min(rect.height * 0.35, 220))
           : Offset(rect.left + rect.width * 0.38, rect.top + 40);
     case TourAnchorIds.sheetColours:
       // The first colour: "kies een kleur" reads better with one to pick.
-      return Offset(rect.left + math.min(rect.width * 0.08, 40), rect.center.dy);
+      return Offset(
+        rect.left + math.min(rect.width * 0.08, 40),
+        rect.center.dy,
+      );
     case TourAnchorIds.sheetNote:
     case TourAnchorIds.sheetCommentary:
     case TourAnchorIds.aiSuggestion:
-      return Offset(rect.left + math.min(rect.width * 0.3, 120), rect.center.dy);
+      return Offset(
+        rect.left + math.min(rect.width * 0.3, 120),
+        rect.center.dy,
+      );
     case TourAnchorIds.aiComposer:
       return Offset(rect.left + rect.width * 0.4, rect.center.dy);
     case TourAnchorIds.studyMaterialsTabs:
@@ -218,7 +228,9 @@ class _GuideOverlayState extends ConsumerState<_GuideOverlay> with _Following {
     if (router.state.uri.path != '/study') router.go('/study');
     final pane = ref.read(studyPaneProvider);
     if (pane.showMaterials != step.onStudyPane) {
-      ref.read(studyPaneProvider.notifier).apply(showMaterials: step.onStudyPane);
+      ref
+          .read(studyPaneProvider.notifier)
+          .apply(showMaterials: step.onStudyPane);
     }
     _scrolledTo = null;
     _settle?.cancel();
@@ -275,7 +287,11 @@ class _GuideOverlayState extends ConsumerState<_GuideOverlay> with _Following {
       // Say what the step will ask once the screen is there.
       cue = cueFor(
         guide,
-        GuideView(onStudy: true, showMaterials: step.onStudyPane, materialsTab: pane.materialsTab),
+        GuideView(
+          onStudy: true,
+          showMaterials: step.onStudyPane,
+          materialsTab: pane.materialsTab,
+        ),
       );
     }
     if (!_sameAnchors(cue.anchors, _cueAnchors)) {
@@ -288,15 +304,20 @@ class _GuideOverlayState extends ConsumerState<_GuideOverlay> with _Following {
         if (mounted) _ensureVisible(TourAnchorIds.firstVerse);
       });
     }
-    final target = cue.gesture == GuideGesture.none ? null : firstOnScreen(cue.anchors, media.size);
-    final aimed = target == null ? null : _aimFor(target.$1, target.$2, cue.gesture);
+    final target = cue.gesture == GuideGesture.none
+        ? null
+        : firstOnScreen(cue.anchors, media.size);
+    final aimed = target == null
+        ? null
+        : _aimFor(target.$1, target.$2, cue.gesture);
     final point = aimed != null && aimed.isFinite ? aimed : null;
 
     // The card sits at the bottom, above the tab bar, unless something has
     // taken the bottom of the screen: a sheet, the keyboard, or the very
     // spot the hand is pointing at.
     final keyboard = media.viewInsets.bottom > 0;
-    final atTop = keyboard ||
+    final atTop =
+        keyboard ||
         guide.surface != GuideSurface.none ||
         (point != null && point.dy > media.size.height * 0.58);
 
@@ -311,22 +332,31 @@ class _GuideOverlayState extends ConsumerState<_GuideOverlay> with _Following {
       onReturn: () => _syncToStep(step),
     );
 
-    return Material(
-      type: MaterialType.transparency,
-      child: Stack(
-        children: [
-          if (point != null)
-            Positioned.fill(
-              child: GuideHand(gesture: cue.gesture, point: point, reducedMotion: reduced),
+    return ValueListenableBuilder<bool>(
+      valueListenable: aiDisclaimerShowing,
+      builder: (context, covered, guideLayer) =>
+          covered ? const SizedBox.shrink() : guideLayer!,
+      child: Material(
+        type: MaterialType.transparency,
+        child: Stack(
+          children: [
+            if (point != null)
+              Positioned.fill(
+                child: GuideHand(
+                  gesture: cue.gesture,
+                  point: point,
+                  reducedMotion: reduced,
+                ),
+              ),
+            Positioned(
+              left: _screenMargin,
+              right: _screenMargin,
+              top: atTop ? media.padding.top + 8 : null,
+              bottom: atTop ? null : media.padding.bottom + _navBarReserve + 10,
+              child: card,
             ),
-          Positioned(
-            left: _screenMargin,
-            right: _screenMargin,
-            top: atTop ? media.padding.top + 8 : null,
-            bottom: atTop ? null : media.padding.bottom + _navBarReserve + 10,
-            child: card,
-          ),
-        ],
+          ],
+        ),
       ),
     );
   }
@@ -395,7 +425,11 @@ class _GuideCard extends StatelessWidget {
                   borderRadius: BorderRadius.circular(AppTheme.radiusSm),
                   child: Padding(
                     padding: const EdgeInsets.all(6),
-                    child: Icon(Icons.close, size: 16, color: AppTheme.inkMuted),
+                    child: Icon(
+                      Icons.close,
+                      size: 16,
+                      color: AppTheme.inkMuted,
+                    ),
                   ),
                 ),
               ),
@@ -405,14 +439,20 @@ class _GuideCard extends StatelessWidget {
             const SizedBox(height: 4),
             Padding(
               padding: const EdgeInsets.only(right: 6),
-              child: Text(GuideCopy.title(step.id), style: AppTheme.displaySmall),
+              child: Text(
+                GuideCopy.title(step.id),
+                style: AppTheme.displaySmall,
+              ),
             ),
             // Once the step is done the "gelukt" line says it all, and the
             // card gives back the room - the assistant's answer is under it.
             if (step.tasks.length > 1 && !guide.stepDone) ...[
               const SizedBox(height: 8),
               for (final task in step.tasks)
-                _TaskLine(label: GuideCopy.task(task), done: guide.done.contains(task)),
+                _TaskLine(
+                  label: GuideCopy.task(task),
+                  done: guide.done.contains(task),
+                ),
             ],
           ],
           const SizedBox(height: 8),
@@ -431,8 +471,11 @@ class _GuideCard extends StatelessWidget {
                   Expanded(
                     child: Text(
                       cue.text,
-                      style: (guide.stepDone ? AppTheme.bodyStrong : AppTheme.bodyMuted)
-                          .copyWith(height: 1.45),
+                      style:
+                          (guide.stepDone
+                                  ? AppTheme.bodyStrong
+                                  : AppTheme.bodyMuted)
+                              .copyWith(height: 1.45),
                     ),
                   ),
                 ],
@@ -496,7 +539,8 @@ class _TaskLine extends StatelessWidget {
         children: [
           AnimatedSwitcher(
             duration: const Duration(milliseconds: 220),
-            transitionBuilder: (child, animation) => ScaleTransition(scale: animation, child: child),
+            transitionBuilder: (child, animation) =>
+                ScaleTransition(scale: animation, child: child),
             child: Icon(
               done ? Icons.check_circle : Icons.radio_button_unchecked,
               key: ValueKey(done),
@@ -529,7 +573,8 @@ class _GuideTipLayer extends ConsumerStatefulWidget {
   ConsumerState<_GuideTipLayer> createState() => _GuideTipLayerState();
 }
 
-class _GuideTipLayerState extends ConsumerState<_GuideTipLayer> with _Following {
+class _GuideTipLayerState extends ConsumerState<_GuideTipLayer>
+    with _Following {
   /// Whether the last measure found the reader on a screen some pending tip
   /// belongs to. A tip is offered on arriving there, not while staying.
   final Map<GuideStepId, bool> _wasOn = {};
@@ -600,12 +645,14 @@ class _GuideTipLayerState extends ConsumerState<_GuideTipLayer> with _Following 
     // A tip goes the moment the reader does what it suggests.
     ref.listen(tourControllerProvider.select((g) => g.sheetOpen), (_, open) {
       final showing = ref.read(guideTipsProvider).showing;
-      if (open && (showing == GuideStepId.mark || showing == GuideStepId.study)) {
+      if (open &&
+          (showing == GuideStepId.mark || showing == GuideStepId.study)) {
         ref.read(guideTipsProvider.notifier).dismiss();
       }
     });
     if (tips.showing == GuideStepId.swipe && pane.showMaterials ||
-        tips.showing == GuideStepId.ask && pane.materialsTab == StudyPaneTabs.assistant) {
+        tips.showing == GuideStepId.ask &&
+            pane.materialsTab == StudyPaneTabs.assistant) {
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (mounted) ref.read(guideTipsProvider.notifier).dismiss();
       });
@@ -617,7 +664,9 @@ class _GuideTipLayerState extends ConsumerState<_GuideTipLayer> with _Following 
     final media = MediaQuery.of(context);
     final cue = tipFor(showing);
     final target = firstOnScreen(cue.anchors, media.size);
-    final aimed = target == null ? null : _aimFor(target.$1, target.$2, cue.gesture);
+    final aimed = target == null
+        ? null
+        : _aimFor(target.$1, target.$2, cue.gesture);
     final point = aimed != null && aimed.isFinite ? aimed : null;
     final atTop = point != null && point.dy > media.size.height * 0.58;
 
@@ -649,7 +698,11 @@ class _GuideTipLayerState extends ConsumerState<_GuideTipLayer> with _Following 
                     children: [
                       Padding(
                         padding: const EdgeInsets.only(top: 2),
-                        child: Icon(Icons.lightbulb_outline, size: 18, color: AppTheme.teal),
+                        child: Icon(
+                          Icons.lightbulb_outline,
+                          size: 18,
+                          color: AppTheme.teal,
+                        ),
                       ),
                       const SizedBox(width: 10),
                       Expanded(
@@ -663,7 +716,8 @@ class _GuideTipLayerState extends ConsumerState<_GuideTipLayer> with _Following 
                   Align(
                     alignment: Alignment.centerRight,
                     child: TextButton(
-                      onPressed: () => ref.read(guideTipsProvider.notifier).dismiss(),
+                      onPressed: () =>
+                          ref.read(guideTipsProvider.notifier).dismiss(),
                       child: const Text('Begrepen'),
                     ),
                   ),

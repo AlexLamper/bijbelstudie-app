@@ -12,6 +12,10 @@ const String kAiDisclaimerKey = 'ai_disclaimer_accepted_v1';
 
 Future<bool>? _open;
 
+/// True while the popup is up. The guide's card is painted over every route and
+/// would cover its button, so it steps aside for as long as this is set.
+final ValueNotifier<bool> aiDisclaimerShowing = ValueNotifier(false);
+
 /// Shows the "AI kan fouten maken" popup the first time the assistant is used,
 /// and resolves true once the reader has acknowledged it. It cannot be swiped
 /// or tapped away; only the button closes it.
@@ -30,6 +34,7 @@ Future<bool> _ask(BuildContext context) async {
   }
   if (!context.mounted) return false;
 
+  aiDisclaimerShowing.value = true;
   final accepted = await showDialog<bool>(
     context: context,
     barrierDismissible: false,
@@ -60,7 +65,7 @@ Future<bool> _ask(BuildContext context) async {
         ],
       ),
     ),
-  );
+  ).whenComplete(() => aiDisclaimerShowing.value = false);
   if (accepted != true) return false;
   try {
     await prefs?.setBool(kAiDisclaimerKey, true);
