@@ -12,12 +12,15 @@ import '../../../core/ui/lucide_icon.dart';
 import '../../onboarding/data/onboarding_gate.dart';
 import '../../onboarding/present/onboarding_ui.dart';
 import 'auth_controller.dart';
+import 'forgot_password_screen.dart';
 import 'register_screen.dart';
 import 'splash_screen.dart' show BijbelStudieWordmark;
 import 'widgets/apple_sign_in_button.dart' show isAppleSignInAvailable;
+import 'widgets/auth_providers.dart';
 import 'widgets/auth_ui.dart';
 import 'widgets/google_logo_icon.dart';
 import 'widgets/google_sign_in_button.dart';
+import 'widgets/user_data_info_link.dart';
 
 /// Where a signed-out reader starts: the logo, a living drawing and the ways
 /// in. Apple and Google create an account or log in; "Doorgaan met e-mail"
@@ -60,11 +63,13 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
 
   Future<void> _openEmailLogin() async {
     setState(() => _emailOpen = true);
-    await openAuthPage<void>(
+    final toRegister = await openAuthPage<bool>(
       context,
       _EmailLoginScreen(sessionExpired: _expired),
     );
-    if (mounted) setState(() => _emailOpen = false);
+    if (!mounted) return;
+    setState(() => _emailOpen = false);
+    if (toRegister == true) await _openRegister();
   }
 
   /// That screen navigates on its own, so [_emailOpen] stays false here: two
@@ -383,6 +388,11 @@ class _EmailLoginScreenState extends ConsumerState<_EmailLoginScreen> {
         .login(_email.text, _password.text);
   }
 
+  Future<void> _provider(Future<void> Function(AuthController) signIn) {
+    setState(() => _error = null);
+    return signIn(ref.read(authControllerProvider.notifier));
+  }
+
   @override
   Widget build(BuildContext context) {
     ref.listen(authControllerProvider, (_, next) {
@@ -396,9 +406,19 @@ class _EmailLoginScreenState extends ConsumerState<_EmailLoginScreen> {
       title: 'Inloggen',
       sub: widget.sessionExpired
           ? 'Je sessie is verlopen. Log opnieuw in.'
-          : null,
+          : 'Welkom terug. Ga verder waar je gebleven was.',
       onBack: () => Navigator.of(context).maybePop(),
+      footer: [
+        AuthSwitch(
+          question: 'Nog geen account?',
+          action: 'Registreren',
+          onTap: () => Navigator.of(context).pop(true),
+        ),
+        buildUserDataInfoLink(context),
+      ],
       children: [
+        const Center(child: LivingDrawing('house', size: 128)),
+        const SizedBox(height: 14),
         AuthField(
           label: 'E-mail',
           hint: 'jij@voorbeeld.nl',
@@ -415,16 +435,40 @@ class _EmailLoginScreenState extends ConsumerState<_EmailLoginScreen> {
           autofill: AutofillHints.password,
           action: TextInputAction.done,
         ),
+        Align(
+          alignment: Alignment.centerRight,
+          child: TextButton(
+            style: TextButton.styleFrom(padding: const EdgeInsets.only(left: 12)),
+            onPressed: isLoading
+                ? null
+                : () => openAuthPage<void>(
+                    context,
+                    ForgotPasswordScreen(email: _email.text.trim()),
+                  ),
+            child: Text(
+              'Wachtwoord vergeten?',
+              style: AppTheme.meta.copyWith(
+                fontSize: 13.5,
+                fontWeight: FontWeight.w700,
+                color: AppTheme.tealStrong,
+              ),
+            ),
+          ),
+        ),
         if (_error != null) ...[
-          const SizedBox(height: 10),
+          const SizedBox(height: 2),
           Text(_error!, style: AppTheme.meta.copyWith(color: AppTheme.danger)),
         ],
-        const SizedBox(height: 20),
+        SizedBox(height: _error == null ? 4 : 14),
         AppButton(
           label: 'Inloggen',
           size: AppButtonSize.large,
           loading: isLoading,
           onPressed: isLoading ? null : _login,
+        ),
+        AuthProviders(
+          onGoogle: isLoading ? null : () => _provider((c) => c.signInWithGoogle()),
+          onApple: isLoading ? null : () => _provider((c) => c.signInWithApple()),
         ),
       ],
     );

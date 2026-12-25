@@ -101,6 +101,46 @@ class AuthPage extends StatelessWidget {
   }
 }
 
+/// "Heb je al een account? Inloggen": the way to the other form.
+class AuthSwitch extends StatelessWidget {
+  const AuthSwitch({
+    super.key,
+    required this.question,
+    required this.action,
+    required this.onTap,
+  });
+
+  final String question;
+  final String action;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    return TextButton(
+      onPressed: onTap,
+      child: Text.rich(
+        TextSpan(
+          style: AppTheme.meta.copyWith(
+            fontSize: 13.5,
+            color: AppTheme.inkSoft,
+          ),
+          children: [
+            TextSpan(text: '$question '),
+            TextSpan(
+              text: action,
+              style: TextStyle(
+                color: AppTheme.tealStrong,
+                fontWeight: FontWeight.w700,
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
 /// A label over a 44 high field; [password] adds the eye.
 class AuthField extends StatefulWidget {
   const AuthField({

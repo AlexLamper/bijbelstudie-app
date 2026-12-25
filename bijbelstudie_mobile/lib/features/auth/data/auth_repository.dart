@@ -4,6 +4,7 @@ import 'package:dio/dio.dart';
 import 'package:flutter/foundation.dart';
 import '../domain/user.dart';
 import 'auth_local_storage.dart';
+import '../../../core/config/app_config.dart';
 import '../../../core/api/api_client.dart';
 
 class AuthRepository {
@@ -146,6 +147,24 @@ class AuthRepository {
         return fallbackMessage;
       default:
         return fallbackMessage;
+    }
+  }
+
+  /// Asks for a password reset mail and returns what to tell the reader. The
+  /// server gives the same answer whether or not the address has an account.
+  /// This route sits outside `/api/v1`: the website's own page uses it too.
+  Future<String> requestPasswordReset(String email) async {
+    try {
+      final response = await _apiClient.dio.post(
+        '${AppConfig.baseUrl}/api/auth/forgot-password',
+        data: {'email': email.trim()},
+      );
+      final body = response.data;
+      final message = body is Map ? body['message'] : null;
+      if (message is String && message.isNotEmpty) return message;
+      return 'Als er een account bij dit e-mailadres hoort, is er een link verstuurd.';
+    } on DioException {
+      throw Exception('Versturen is niet gelukt. Controleer je verbinding en probeer het opnieuw.');
     }
   }
 
