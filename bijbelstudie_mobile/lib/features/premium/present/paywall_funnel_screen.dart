@@ -4,7 +4,8 @@ import 'package:go_router/go_router.dart';
 
 import '../../../core/analytics/analytics.dart';
 import '../../../core/theme/app_theme.dart';
-import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/lucide_icon.dart';
+import '../../onboarding/present/onboarding_ui.dart';
 import '../data/paywall_goal.dart';
 import 'pro_access_provider.dart';
 import '../domain/store_copy.dart';
@@ -138,10 +139,9 @@ class _PaywallFunnelScreenState extends ConsumerState<PaywallFunnelScreen> {
             // its own - one would just sit there disabled.
             if (_step > 0)
               Padding(
-                padding: const EdgeInsets.fromLTRB(20, 0, 20, 16),
-                child: SiteButton(
-                  label: _step == _steps - 1 ? 'Bekijk BijbelStudie Pro' : 'Verder',
-                  trailingIcon: Icons.arrow_forward,
+                padding: const EdgeInsets.fromLTRB(20, 12, 20, 16),
+                child: OnboardingCta(
+                  label: _step == _steps - 1 ? 'Bekijk BijbelStudie Pro' : 'Doorgaan',
                   onPressed: _next,
                 ),
               ),
@@ -152,6 +152,7 @@ class _PaywallFunnelScreenState extends ConsumerState<PaywallFunnelScreen> {
   }
 }
 
+/// The questions' progress bar, with the way out beside it.
 class _TopBar extends StatelessWidget {
   const _TopBar({required this.step, required this.steps, required this.onClose});
 
@@ -163,35 +164,62 @@ class _TopBar extends StatelessWidget {
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     return Padding(
-      padding: const EdgeInsets.fromLTRB(8, 8, 8, 4),
+      padding: const EdgeInsets.fromLTRB(20, 14, 8, 0),
       child: Row(
         children: [
-          Expanded(
-            child: Row(
-              children: [
-                for (var i = 0; i < steps; i++) ...[
-                  Expanded(
-                    child: Container(
-                      height: 3,
-                      decoration: BoxDecoration(
-                        color: i <= step ? AppTheme.teal : AppTheme.rule,
-                        borderRadius: BorderRadius.circular(2),
-                      ),
-                    ),
-                  ),
-                  if (i < steps - 1) const SizedBox(width: 6),
-                ],
-              ],
-            ),
-          ),
+          Expanded(child: OnboardingProgress(value: (step + 1) / steps)),
+          const SizedBox(width: 4),
           IconButton(
             onPressed: onClose,
-            icon: const Icon(Icons.close),
+            icon: LucideIcon(LucideIcons.x, size: 24, color: AppTheme.inkMuted),
             tooltip: 'Sluiten',
-            color: AppTheme.inkMuted,
           ),
         ],
       ),
+    );
+  }
+}
+
+/// A step in the layout of the setup questions: heading, line, content.
+class _Step extends StatelessWidget {
+  const _Step({required this.heading, required this.sub, required this.children});
+
+  final String heading;
+  final String sub;
+  final List<Widget> children;
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    return ListView(
+      padding: const EdgeInsets.fromLTRB(20, 18, 20, 12),
+      children: [
+        Text(heading, style: onboardingHeading()),
+        const SizedBox(height: 6),
+        Text(sub, style: onboardingSub),
+        const SizedBox(height: 20),
+        ...children,
+      ],
+    );
+  }
+}
+
+/// The white card of the setup's last step.
+class _Card extends StatelessWidget {
+  const _Card({required this.child});
+
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 16),
+      decoration: BoxDecoration(
+        color: AppTheme.surface,
+        borderRadius: BorderRadius.circular(AppTheme.radiusLg),
+        border: Border.all(color: AppTheme.rule),
+      ),
+      child: child,
     );
   }
 }
@@ -205,69 +233,21 @@ class _GoalStep extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    AppTheme.dependOn(context);
-    return ListView(
-      padding: const EdgeInsets.fromLTRB(20, 20, 20, 20),
+    return _Step(
+      heading: 'Wat wil je uit bijbelstudie halen?',
+      sub: 'Zo stemmen we de rest hierop af.',
       children: [
-        const Eyebrow('Even kort'),
-        const SizedBox(height: 10),
-        Text('Wat wil je uit bijbelstudie halen?', style: AppTheme.displayMedium),
-        const SizedBox(height: 8),
-        Text(
-          'Zo stemmen we de rest hierop af.',
-          style: AppTheme.bodyLead,
-        ),
-        const SizedBox(height: 22),
-        for (final goal in StudyGoal.values)
-          Padding(
-            padding: const EdgeInsets.only(bottom: 10),
-            child: _GoalTile(
-              goal: goal,
-              selected: goal == selected,
-              onTap: () => onSelect(goal),
-            ),
+        for (final goal in StudyGoal.values) ...[
+          OnboardingOption(
+            label: goal.label,
+            selected: goal == selected,
+            onTap: () => onSelect(goal),
           ),
+          const SizedBox(height: 8),
+        ],
+        const SizedBox(height: 12),
+        const Center(child: LivingDrawing('welkomPad', size: 200)),
       ],
-    );
-  }
-}
-
-class _GoalTile extends StatelessWidget {
-  const _GoalTile({required this.goal, required this.selected, required this.onTap});
-
-  final StudyGoal goal;
-  final bool selected;
-  final VoidCallback onTap;
-
-  @override
-  Widget build(BuildContext context) {
-    AppTheme.dependOn(context);
-    return Material(
-      color: selected ? AppTheme.tealTint : AppTheme.paperRaised,
-      borderRadius: BorderRadius.circular(AppTheme.radiusMd),
-      child: InkWell(
-        borderRadius: BorderRadius.circular(AppTheme.radiusMd),
-        onTap: onTap,
-        child: Container(
-          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 16),
-          decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(AppTheme.radiusMd),
-            border: Border.all(color: selected ? AppTheme.teal : AppTheme.rule),
-          ),
-          child: Row(
-            children: [
-              Icon(goal.icon, size: 18, color: AppTheme.teal),
-              const SizedBox(width: 14),
-              Expanded(child: Text(goal.label, style: AppTheme.bodyStrong)),
-              Icon(
-                selected ? Icons.check_circle : Icons.chevron_right,
-                size: 18,
-                color: selected ? AppTheme.teal : AppTheme.inkFaint,
-              ),
-            ],
-          ),
-        ),
-      ),
     );
   }
 }
@@ -285,92 +265,79 @@ class _DemoStep extends StatelessWidget {
   ];
 
   static const _layers = [
-    ('Commentaar', Icons.chat_bubble_outline),
-    ('Context', Icons.history_edu_outlined),
-    ('Verwante teksten', Icons.link),
-    ('Studievragen', Icons.help_outline),
-    ('Uitleg', Icons.lightbulb_outline),
+    ('Commentaar', LucideIcons.messageSquareText),
+    ('Context', LucideIcons.history),
+    ('Verwante teksten', LucideIcons.link),
+    ('Studievragen', LucideIcons.messageCircle),
+    ('Uitleg', LucideIcons.bookOpen),
   ];
 
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    return ListView(
-      padding: const EdgeInsets.fromLTRB(20, 20, 20, 20),
+    return _Step(
+      heading: 'Bijbelstudie kan lastig zijn',
+      sub: 'De Schrift begrijpen betekent meestal vragen stellen. Je hoeft het niet alleen uit te zoeken.',
       children: [
-        const Eyebrow('Je hoeft het niet alleen uit te zoeken'),
-        const SizedBox(height: 10),
-        Text('Bijbelstudie kan lastig zijn', style: AppTheme.displayMedium),
-        const SizedBox(height: 12),
-        Text(
-          'De Schrift begrijpen betekent meestal vragen stellen:',
-          style: AppTheme.bodyLead,
-        ),
-        const SizedBox(height: 12),
         for (final question in _questions)
           Padding(
-            padding: const EdgeInsets.only(bottom: 6),
+            padding: const EdgeInsets.only(bottom: 8),
             child: Row(
-              crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Padding(
-                  padding: const EdgeInsets.only(top: 7),
-                  child: Icon(Icons.circle, size: 5, color: AppTheme.teal),
+                Container(
+                  width: 6,
+                  height: 6,
+                  margin: const EdgeInsets.symmetric(horizontal: 6),
+                  decoration: BoxDecoration(color: AppTheme.teal, shape: BoxShape.circle),
                 ),
-                const SizedBox(width: 10),
-                Expanded(child: Text(question, style: AppTheme.bodyMuted)),
+                const SizedBox(width: 8),
+                Expanded(child: Text(question, style: AppTheme.body.copyWith(color: AppTheme.ink))),
               ],
             ),
           ),
-        const SizedBox(height: 20),
+        const SizedBox(height: 12),
 
         // The demonstration: one verse, and everything that opens around it.
-        AppCard(
-          padding: EdgeInsets.zero,
-          clip: true,
+        _Card(
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Container(
-                padding: const EdgeInsets.all(16),
-                color: AppTheme.tealTint,
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
+              Text('Romeinen 8:28', style: AppTheme.h3.copyWith(color: AppTheme.tealStrong)),
+              const SizedBox(height: 4),
+              Text(
+                'En wij weten, dat dengenen, die God liefhebben, alle '
+                'dingen medewerken ten goede.',
+                style: TextStyle(
+                  fontFamily: AppTheme.serifFontName,
+                  fontSize: 16,
+                  height: 1.55,
+                  color: AppTheme.ink,
+                ),
+              ),
+              const SizedBox(height: 14),
+              Divider(height: 1, thickness: 1, color: AppTheme.rule),
+              const SizedBox(height: 14),
+              for (var i = 0; i < _layers.length; i++) ...[
+                if (i > 0) const SizedBox(height: 10),
+                Row(
                   children: [
-                    Text(
-                      'Romeinen 8:28',
-                      style: AppTheme.metaLabel.copyWith(color: AppTheme.tealStrong),
+                    Container(
+                      width: 32,
+                      height: 32,
+                      alignment: Alignment.center,
+                      decoration: BoxDecoration(color: AppTheme.paper, shape: BoxShape.circle),
+                      child: LucideIcon(_layers[i].$2, size: 16, color: AppTheme.inkMuted),
                     ),
-                    const SizedBox(height: 6),
-                    Text(
-                      'En wij weten, dat dengenen, die God liefhebben, alle '
-                      'dingen medewerken ten goede.',
-                      style: TextStyle(
-                        fontFamily: AppTheme.serifFontName,
-                        fontSize: 16,
-                        height: 1.5,
-                        color: AppTheme.ink,
+                    const SizedBox(width: 12),
+                    Expanded(
+                      child: Text(
+                        _layers[i].$1,
+                        style: AppTheme.body.copyWith(fontWeight: FontWeight.w600, color: AppTheme.ink),
                       ),
                     ),
                   ],
                 ),
-              ),
-              for (final layer in _layers)
-                Container(
-                  padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 13),
-                  decoration: BoxDecoration(
-                    border: Border(bottom: BorderSide(color: AppTheme.rule)),
-                  ),
-                  child: Row(
-                    children: [
-                      Icon(Icons.subdirectory_arrow_right, size: 14, color: AppTheme.inkFaint),
-                      const SizedBox(width: 10),
-                      Icon(layer.$2, size: 15, color: AppTheme.teal),
-                      const SizedBox(width: 10),
-                      Expanded(child: Text(layer.$1, style: AppTheme.bodyStrong)),
-                    ],
-                  ),
-                ),
+              ],
             ],
           ),
         ),
@@ -386,36 +353,46 @@ class _BenefitsStep extends StatelessWidget {
 
   final StudyGoal? goal;
 
+  static String _drawing(StudyGoal goal) => switch (goal) {
+    StudyGoal.understandBible => 'readingSill',
+    StudyGoal.difficultPassages => 'lamp',
+    StudyGoal.dailyHabit => 'hourglass',
+    StudyGoal.learnAboutJesus => 'manger',
+    StudyGoal.theology => 'boek',
+  };
+
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     // A reader who skipped the question still gets a coherent screen.
     final resolved = goal ?? StudyGoal.understandBible;
 
-    return ListView(
-      padding: const EdgeInsets.fromLTRB(20, 20, 20, 20),
+    return _Step(
+      heading: resolved.restated,
+      sub: 'BijbelStudie helpt je daarbij:',
       children: [
-        const Eyebrow('Afgestemd op jou'),
-        const SizedBox(height: 10),
-        Text(resolved.restated, style: AppTheme.displayMedium),
-        const SizedBox(height: 16),
-        Text('BijbelStudie helpt je:', style: AppTheme.bodyLead),
-        const SizedBox(height: 14),
-        AppCard(
+        _Card(
           child: Column(
             children: [
-              for (final benefit in resolved.benefits)
-                Padding(
-                  padding: const EdgeInsets.symmetric(vertical: 8),
-                  child: Row(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Icon(Icons.check, size: 16, color: AppTheme.positive),
-                      const SizedBox(width: 12),
-                      Expanded(child: Text(benefit, style: AppTheme.bodyStrong)),
-                    ],
-                  ),
+              for (var i = 0; i < resolved.benefits.length; i++) ...[
+                if (i > 0) const SizedBox(height: 12),
+                Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Padding(
+                      padding: const EdgeInsets.only(top: 3),
+                      child: LucideIcon(LucideIcons.check, size: 17, strokeWidth: 2.8, color: AppTheme.tealStrong),
+                    ),
+                    const SizedBox(width: 10),
+                    Expanded(
+                      child: Text(
+                        resolved.benefits[i],
+                        style: AppTheme.body.copyWith(fontWeight: FontWeight.w600, color: AppTheme.ink),
+                      ),
+                    ),
+                  ],
                 ),
+              ],
             ],
           ),
         ),
@@ -425,27 +402,16 @@ class _BenefitsStep extends StatelessWidget {
         // or rating it can honestly quote yet, and an invented one is both a
         // lie to the customer and a store-listing problem - so this says what
         // is verifiably true instead.
-        AppCard(
-          color: AppTheme.paperSunken,
-          child: Column(
-            children: [
-              _Assurance(
-                icon: Icons.lock_open_outlined,
-                text: 'De gratis versie blijft gewoon beschikbaar',
-              ),
-              const SizedBox(height: 10),
-              _Assurance(
-                icon: Icons.cancel_outlined,
-                text: 'Opzeggen wanneer je wilt, in je ${StoreCopy.storeName}-account',
-              ),
-              const SizedBox(height: 10),
-              _Assurance(
-                icon: Icons.bookmark_border,
-                text: 'Je notities en voortgang blijven van jou',
-              ),
-            ],
-          ),
+        const _Assurance(icon: LucideIcons.lockOpen, text: 'De gratis versie blijft gewoon beschikbaar'),
+        const SizedBox(height: 8),
+        _Assurance(
+          icon: LucideIcons.shieldCheck,
+          text: 'Opzeggen wanneer je wilt, in je ${StoreCopy.storeName}-account',
         ),
+        const SizedBox(height: 8),
+        const _Assurance(icon: LucideIcons.bookmark, text: 'Je notities en voortgang blijven van jou'),
+        const SizedBox(height: 26),
+        Center(child: LivingDrawing(_drawing(resolved), size: 120)),
       ],
     );
   }
@@ -454,7 +420,7 @@ class _BenefitsStep extends StatelessWidget {
 class _Assurance extends StatelessWidget {
   const _Assurance({required this.icon, required this.text});
 
-  final IconData icon;
+  final String icon;
   final String text;
 
   @override
@@ -462,9 +428,10 @@ class _Assurance extends StatelessWidget {
     AppTheme.dependOn(context);
     return Row(
       children: [
-        Icon(icon, size: 15, color: AppTheme.inkMuted),
-        const SizedBox(width: 12),
-        Expanded(child: Text(text, style: AppTheme.caption)),
+        const SizedBox(width: 4),
+        LucideIcon(icon, size: 16, color: AppTheme.inkMuted),
+        const SizedBox(width: 10),
+        Expanded(child: Text(text, style: AppTheme.meta)),
       ],
     );
   }
