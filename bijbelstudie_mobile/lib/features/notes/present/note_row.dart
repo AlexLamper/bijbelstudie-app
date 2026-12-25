@@ -22,7 +22,7 @@ import 'verse_action_sheet.dart' show SheetGrab, showEditNoteDialog;
 import '../../../core/ui/haptics.dart';
 
 /// One note: where it is from and when, the note itself, then the verse it
-/// hangs off at a light rule.
+/// hangs off, told apart by the serif face and the muted ink alone.
 class NoteRow extends ConsumerWidget {
   const NoteRow({super.key, required this.note, this.tapOpensReader = true});
 
@@ -85,13 +85,8 @@ class NoteRow extends ConsumerWidget {
           ],
           if (!note.isStudyReflection && note.verseText.trim().isNotEmpty) ...[
             const SizedBox(height: 10),
-            Container(
-              padding: const EdgeInsets.fromLTRB(13, 2, 0, 2),
-              decoration: BoxDecoration(
-                border: Border(
-                  left: BorderSide(color: AppTheme.tealSoft, width: 3),
-                ),
-              ),
+            Padding(
+              padding: const EdgeInsets.symmetric(vertical: 2),
               child: Text(
                 note.verseText,
                 style: TextStyle(

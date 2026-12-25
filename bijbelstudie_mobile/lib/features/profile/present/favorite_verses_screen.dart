@@ -139,18 +139,7 @@ class _FavoriteVerseRow extends ConsumerWidget {
           ),
           if (like.text.trim().isNotEmpty) ...[
             const SizedBox(height: 9),
-            IntrinsicHeight(
-              child: Row(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  Container(width: 2, color: AppTheme.tealSoft),
-                  const SizedBox(width: 10),
-                  Expanded(
-                    child: Text(like.text, style: AppTheme.verseFragment),
-                  ),
-                ],
-              ),
-            ),
+            Text(like.text, style: AppTheme.verseFragment),
             // Licensed text (NBG51) carries its notice, verbatim.
             if (attributionForVersionLabel(like.version) case final notice?) ...[
               const SizedBox(height: 6),

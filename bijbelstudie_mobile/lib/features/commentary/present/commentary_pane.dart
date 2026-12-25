@@ -750,12 +750,8 @@ class _CommentaryEntry extends StatelessWidget {
           ),
           const SizedBox(height: 12),
           if (quote != null && quote.isNotEmpty)
-            Container(
-              margin: const EdgeInsets.only(bottom: 12),
-              padding: const EdgeInsets.only(left: 12),
-              decoration: BoxDecoration(
-                border: Border(left: BorderSide(color: AppTheme.tealSoft, width: 3)),
-              ),
+            Padding(
+              padding: const EdgeInsets.only(bottom: 12),
               child: Text(
                 quote,
                 style: TextStyle(
