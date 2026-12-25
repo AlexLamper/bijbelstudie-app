@@ -89,9 +89,9 @@ class _Overview extends ConsumerWidget {
             AdminMetricTile(
               label: 'Betalende abonnees',
               value: adminNumber(users.paying),
-              // The one percentage on this screen: everyone paying today
-              // over every account ever made.
-              delta: '${adminPercent(users.premiumPercent)} van alle accounts',
+              // Who signed up since 1 December 2026 and paid: the server
+              // counts from there (lib/adminCohorts.ts on the website).
+              delta: '${adminPercent(users.premiumPercent)} conversie sinds 1 dec',
             ),
             AdminMetricTile(
               label: revenue.store.configured

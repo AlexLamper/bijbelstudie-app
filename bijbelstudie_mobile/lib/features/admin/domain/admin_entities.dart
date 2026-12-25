@@ -802,8 +802,8 @@ class AdminCohortWeek {
 }
 
 /// Signup-to-paid by signup week. [recentD35Percent] is the conversion figure
-/// to steer on: the all-time `premiumPercent` barely moves when new users
-/// convert better.
+/// to steer on: `premiumPercent` covers everyone since 1 December 2026 at once,
+/// so it moves slowly when new users convert better.
 class AdminCohortStats {
   const AdminCohortStats({
     this.weeks = const [],

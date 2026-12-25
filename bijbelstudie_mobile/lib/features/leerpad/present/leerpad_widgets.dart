@@ -8,13 +8,12 @@ import '../../../core/ui/pressable.dart';
 import '../../../core/ui/skeleton.dart';
 import '../../bible/present/bible_providers.dart';
 import '../../bible/present/read_screen.dart';
-import '../../bible/present/reader_settings_sheet.dart';
-import '../../bible/present/source_picker_sheet.dart';
 import '../../learn/present/learn_ui.dart';
 import '../../settings/data/reading_settings.dart';
 import '../../study/data/context_repository.dart';
 import '../../study/present/geo_image_view.dart';
 import '../domain/leerpad_models.dart';
+import 'leerpad_reader_panel.dart';
 
 /// The icon names the lesson content may use, as Lucide paths: the same faces
 /// the website gives them (components/leerpad/ui.tsx).
@@ -348,12 +347,13 @@ String _labelFor(WidgetRef ref, LeerpadPassage passage) {
       : passage.label;
 }
 
-/// A passage with its reference on top, in a card or straight on a sheet.
+/// A passage with its reference on top and the reading settings beside it, in a
+/// card or straight on a sheet.
 class PassageCard extends ConsumerWidget {
   const PassageCard({
     super.key,
     required this.passage,
-    this.padding = const EdgeInsets.fromLTRB(16, 12, 16, 14),
+    this.padding = const EdgeInsets.fromLTRB(16, 5, 16, 14),
     this.bare = false,
   });
 
@@ -370,8 +370,17 @@ class PassageCard extends ConsumerWidget {
     final content = Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        LesEyebrow(label),
-        const SizedBox(height: 4),
+        // The button's padding hangs over the edge, so its face lines up.
+        Row(
+          children: [
+            Expanded(child: LesEyebrow(label)),
+            const SizedBox(width: 8),
+            Transform.translate(
+              offset: const Offset(6, 0),
+              child: const ReaderPanelButton(),
+            ),
+          ],
+        ),
         PassageText(passage: passage),
         if (label != passage.label) ...[
           const SizedBox(height: 8),
@@ -383,66 +392,24 @@ class PassageCard extends ConsumerWidget {
         ],
       ],
     );
-    return bare ? content : LearnCard(padding: padding, child: content);
-  }
-}
-
-/// Translation and type, the same two controls the Bijbel tab has.
-class ReaderControls extends ConsumerWidget {
-  const ReaderControls({super.key});
-
-  @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    AppTheme.dependOn(context);
-    final id = ref.watch(readerLocationProvider.select((l) => l.versionId));
-    final name = ref
-        .watch(bibleVersionsProvider)
-        .value
-        ?.where((s) => s.id == id)
-        .firstOrNull
-        ?.name;
-    return Row(
-      children: [
-        Expanded(
-          child: _SmallButton(
-            icon: LucideIcons.bookOpen,
-            iconSize: 17,
-            label: name ?? 'Vertaling',
-            semantics: 'Vertaling kiezen',
-            picker: true,
-            onTap: () => showVersionPickerSheet(context, ref),
-          ),
-        ),
-        const SizedBox(width: 8),
-        _SmallButton(
-          icon: LucideIcons.aLargeSmall,
-          iconSize: 18,
-          label: 'Weergave',
-          semantics: 'Lettertype en grootte',
-          onTap: () => showReaderSettingsSheet(context, ref),
-        ),
-      ],
+    return ReaderPanelCard(
+      child: bare ? content : LearnCard(padding: padding, child: content),
     );
   }
 }
 
-/// `.btn-s.btn-sm` with a Lucide icon; as a [picker] it fills its row, with the
-/// label on the left and a chevron on the right.
+/// `.btn-s.btn-sm` with a Lucide icon.
 class _SmallButton extends StatelessWidget {
   const _SmallButton({
     required this.icon,
     required this.iconSize,
     required this.label,
     required this.onTap,
-    this.semantics,
-    this.picker = false,
   });
 
   final String icon;
   final double iconSize;
   final String label;
-  final String? semantics;
-  final bool picker;
   final VoidCallback onTap;
 
   @override
@@ -451,7 +418,6 @@ class _SmallButton extends StatelessWidget {
     final radius = BorderRadius.circular(10);
     return Semantics(
       button: true,
-      label: semantics,
       child: PressDown(
         depth: 3,
         radius: radius,
@@ -466,12 +432,11 @@ class _SmallButton extends StatelessWidget {
             border: Border.all(color: AppTheme.ruleStrong),
           ),
           child: Row(
-            mainAxisSize: picker ? MainAxisSize.max : MainAxisSize.min,
+            mainAxisSize: MainAxisSize.min,
             children: [
               LucideIcon(icon, size: iconSize, color: AppTheme.ink),
               const SizedBox(width: 8),
               Flexible(
-                fit: picker ? FlexFit.tight : FlexFit.loose,
                 child: Text(
                   label,
                   maxLines: 1,
@@ -483,14 +448,6 @@ class _SmallButton extends StatelessWidget {
                   ),
                 ),
               ),
-              if (picker) ...[
-                const SizedBox(width: 8),
-                LucideIcon(
-                  LucideIcons.chevronDown,
-                  size: 17,
-                  color: AppTheme.ink,
-                ),
-              ],
             ],
           ),
         ),
@@ -534,8 +491,6 @@ void showPassageSheet(BuildContext context, LeerpadPassage passage) {
               mainAxisSize: MainAxisSize.min,
               children: [
                 const LesGrab(),
-                const ReaderControls(),
-                const SizedBox(height: 9),
                 Flexible(
                   child: SingleChildScrollView(
                     child: PassageCard(passage: passage, bare: true),

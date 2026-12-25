@@ -2,12 +2,12 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 
 import '../../../core/sound/app_sound.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
 import '../../../core/ui/lucide_icon.dart';
-import '../../bible/present/reader_settings_sheet.dart';
 import '../../learn/data/learn_repository.dart';
 import '../../feedback/present/question_report.dart';
 import '../../learn/present/answer_feedback.dart';
@@ -26,6 +26,7 @@ import 'leerpad_finish.dart';
 import 'leerpad_journey.dart';
 import 'leerpad_map.dart';
 import 'leerpad_questions.dart';
+import 'leerpad_reader_panel.dart';
 import 'leerpad_widgets.dart';
 import 'stop_lesson_sheet.dart';
 
@@ -221,9 +222,20 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
     }
   }
 
+  /// Back to where the lesson was opened. A tapped notification or a link
+  /// opens it as the only page: popping that one leaves a black screen, so
+  /// then it is the path.
+  void _leave() {
+    if (context.canPop()) {
+      context.pop();
+    } else {
+      context.go('/studies');
+    }
+  }
+
   Future<void> _close() async {
     if (_index == 0) {
-      Navigator.of(context).pop();
+      _leave();
       return;
     }
     final leave = await showStopLessonSheet(
@@ -231,7 +243,7 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
       title: 'Les stoppen?',
       body: 'Je begint de volgende keer weer vooraan.',
     );
-    if (leave && mounted) Navigator.of(context).pop();
+    if (leave && mounted) _leave();
   }
 
   @override
@@ -246,13 +258,13 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
         total: _questions,
         streak: _streak,
         nextLabel: 'Verder op je pad',
-        onDone: () => Navigator.of(context).pop(),
+        onDone: _leave,
       );
     }
 
     final step = _step;
     return PopScope(
-      canPop: _index == 0,
+      canPop: _index == 0 && context.canPop(),
       onPopInvokedWithResult: (didPop, _) {
         if (!didPop) _close();
       },
@@ -307,8 +319,8 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
           LesIconButton(
             icon: LucideIcons.aLargeSmall,
             size: 23,
-            tooltip: 'Lettertype en grootte',
-            onPressed: () => showReaderSettingsSheet(context, ref),
+            tooltip: 'Leesinstellingen',
+            onPressed: () => showLessonReaderPanel(context),
           ),
         ],
       ),
@@ -402,6 +414,7 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
                   wrong: _result == false,
                   child: CheckSlot(action: _check, child: _body(step)),
                 ),
+                const LessonPanelRoom(),
               ],
             ),
           ),
@@ -857,10 +870,8 @@ class _Read extends StatelessWidget {
         Text('Lees zelf', style: LesText.title),
         const SizedBox(height: 6),
         Text(step.wise, style: LesText.p),
-        const SizedBox(height: 12),
-        const ReaderControls(),
         for (final (i, p) in step.passages.indexed) ...[
-          SizedBox(height: i == 0 ? 10 : 14),
+          SizedBox(height: i == 0 ? 12 : 14),
           PassageCard(passage: p),
         ],
       ],

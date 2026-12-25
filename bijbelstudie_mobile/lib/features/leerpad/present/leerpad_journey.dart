@@ -9,6 +9,7 @@ import '../../learn/present/learn_ui.dart';
 import '../domain/leerpad_models.dart';
 import 'leerpad_map.dart';
 import 'leerpad_questions.dart';
+import 'leerpad_reader_panel.dart';
 import 'leerpad_widgets.dart';
 
 /// The chapter as a walk. The map on top travels along; below it the scene
@@ -127,6 +128,7 @@ class _JourneyViewState extends State<JourneyView> {
                       child: _beat(_now.beats[i], '$_scene.$i'),
                     ),
                   ),
+                const LessonPanelRoom(),
               ],
             ),
           ),
@@ -220,7 +222,7 @@ class _JourneyViewState extends State<JourneyView> {
     TextBeat b => Text(b.text, style: LesText.p.copyWith(color: AppTheme.ink)),
     VerseBeat b => PassageCard(
       passage: b.passage,
-      padding: const EdgeInsets.fromLTRB(15, 11, 15, 13),
+      padding: const EdgeInsets.fromLTRB(15, 4, 15, 13),
     ),
     AskBeat b => _Ask(
       beat: b,
