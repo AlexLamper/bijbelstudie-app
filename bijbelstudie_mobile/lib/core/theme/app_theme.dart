@@ -687,9 +687,10 @@ class AppTheme {
     color: readerInk,
   );
 
-  /// The verse a note hangs off, quoted under it on the Notities screen.
+  /// The verse on the Favoriete teksten screen: the app's own face, like the
+  /// Markeringen list.
   static TextStyle get verseFragment => TextStyle(
-    fontFamily: serifFontName,
+    fontFamily: sansFontName,
     fontSize: 13,
     height: 1.6,
     color: inkMuted,

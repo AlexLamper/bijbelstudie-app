@@ -22,7 +22,8 @@ import 'verse_action_sheet.dart' show SheetGrab, showEditNoteDialog;
 import '../../../core/ui/haptics.dart';
 
 /// One note: where it is from and when, the note itself, then the verse it
-/// hangs off, told apart by the serif face and the muted ink alone.
+/// hangs off, told apart by the serif face and the muted ink alone. A highlight
+/// has no note to tell apart, so its verse is in the app's own face.
 class NoteRow extends ConsumerWidget {
   const NoteRow({super.key, required this.note, this.tapOpensReader = true});
 
@@ -89,12 +90,14 @@ class NoteRow extends ConsumerWidget {
               padding: const EdgeInsets.symmetric(vertical: 2),
               child: Text(
                 note.verseText,
-                style: TextStyle(
-                  fontFamily: AppTheme.serifFontName,
-                  fontSize: 14.5,
-                  height: 1.6,
-                  color: AppTheme.inkMuted,
-                ),
+                style: note.isHighlight
+                    ? AppTheme.body.copyWith(color: AppTheme.inkMuted)
+                    : TextStyle(
+                        fontFamily: AppTheme.serifFontName,
+                        fontSize: 14.5,
+                        height: 1.6,
+                        color: AppTheme.inkMuted,
+                      ),
               ),
             ),
           ],
