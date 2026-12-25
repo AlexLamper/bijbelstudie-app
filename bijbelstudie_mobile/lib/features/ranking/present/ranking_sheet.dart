@@ -95,7 +95,7 @@ class _Choice extends StatelessWidget {
 }
 
 String rankingChoiceText(bool participating) =>
-    participating ? 'Anderen zien je naam en je XP.' : 'Je doet niet mee.';
+    participating ? 'Anderen zien je naam, je XP en of je Pro hebt.' : 'Je doet niet mee.';
 
 class RankingChoiceButton extends StatelessWidget {
   const RankingChoiceButton({

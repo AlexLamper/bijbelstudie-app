@@ -6,6 +6,7 @@ import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_button.dart';
 import '../../../core/ui/lucide_icon.dart';
 import '../domain/ranking.dart';
+import 'pro_mark.dart';
 import 'ranking_podium.dart';
 import 'ranking_providers.dart';
 import 'ranking_sheet.dart';
@@ -288,11 +289,21 @@ class _RankingRow extends StatelessWidget {
           RankingAvatar(name: entry.name, image: entry.image, size: 38),
           const SizedBox(width: 14),
           Expanded(
-            child: Text(
-              entry.name,
-              maxLines: 1,
-              overflow: TextOverflow.ellipsis,
-              style: strong.copyWith(fontSize: 15, fontWeight: FontWeight.w600),
+            child: Row(
+              children: [
+                Flexible(
+                  child: Text(
+                    entry.name,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: strong.copyWith(fontSize: 15, fontWeight: FontWeight.w600),
+                  ),
+                ),
+                if (entry.pro) ...[
+                  const SizedBox(width: 4),
+                  ProMark(mine: entry.isMe),
+                ],
+              ],
             ),
           ),
           const SizedBox(width: 14),

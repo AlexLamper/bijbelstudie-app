@@ -17,6 +17,7 @@ class RankingEntry {
     required this.xp,
     this.image,
     this.isMe = false,
+    this.pro = false,
     this.xpToNext,
   });
 
@@ -26,6 +27,9 @@ class RankingEntry {
   final String? image;
   final int xp;
   final bool isMe;
+
+  /// Pro from any source; the server does not say which.
+  final bool pro;
 
   /// Only on `me`.
   final int? xpToNext;
@@ -38,6 +42,7 @@ class RankingEntry {
         image: json['image']?.toString(),
         xp: (json['xp'] as num?)?.toInt() ?? 0,
         isMe: me || json['isMe'] == true,
+        pro: json['pro'] == true,
         xpToNext: (json['xpToNext'] as num?)?.toInt(),
       );
 }

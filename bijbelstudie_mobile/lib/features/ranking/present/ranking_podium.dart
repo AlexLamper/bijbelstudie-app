@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/user_avatar.dart';
 import '../domain/ranking.dart';
+import 'pro_mark.dart';
 
 /// A plain circle: the photo, or the initials on the colour of the name.
 class RankingAvatar extends StatelessWidget {
@@ -126,7 +127,7 @@ class _RankingPodiumState extends State<RankingPodium>
     final side = BorderSide(color: AppTheme.rule);
     return Semantics(
       container: true,
-      label: 'Plaats ${i + 1}: ${entry.name}, ${rankingPoints(entry.xp)} XP',
+      label: 'Plaats ${i + 1}: ${entry.name}, ${rankingPoints(entry.xp)} XP${entry.pro ? ', heeft Pro' : ''}',
       child: ExcludeSemantics(
         child: Column(
           mainAxisSize: MainAxisSize.min,
@@ -153,10 +154,24 @@ class _RankingPodiumState extends State<RankingPodium>
                 color: AppTheme.ink,
               ),
             ),
-            Text(
-              '${rankingPoints(entry.xp)} XP',
-              maxLines: 1,
-              style: AppTheme.meta.copyWith(fontWeight: FontWeight.w600),
+            // The mark is not behind the name: a long one would be cut off in
+            // this column.
+            FittedBox(
+              fit: BoxFit.scaleDown,
+              child: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Text(
+                    '${rankingPoints(entry.xp)} XP',
+                    maxLines: 1,
+                    style: AppTheme.meta.copyWith(fontWeight: FontWeight.w600),
+                  ),
+                  if (entry.pro) ...[
+                    const SizedBox(width: 4),
+                    const ProMark(raise: 3),
+                  ],
+                ],
+              ),
             ),
             const SizedBox(height: 12),
             Transform(
