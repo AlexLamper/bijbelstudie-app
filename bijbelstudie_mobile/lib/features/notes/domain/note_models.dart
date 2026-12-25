@@ -98,12 +98,13 @@ class StudyNote {
   /// A note the server wrote from a study lesson's reflection step
   /// (`promoteReflectionToNote` in the website repo), rather than one the
   /// reader made themselves. Those are always tagged `studie` plus the study's
-  /// id; the id, a Mongo ObjectId, is what sets them apart from a note the
-  /// reader happened to tag `studie` on their own.
+  /// id; the id, a Mongo ObjectId or `boek-<name>` for a book on "Mijn pad", is
+  /// what sets them apart from a note the reader happened to tag `studie` on
+  /// their own.
   bool get isStudyReflection =>
-      !isHighlight && tags.contains('studie') && tags.any(_objectId.hasMatch);
+      !isHighlight && tags.contains('studie') && tags.any(_studyId.hasMatch);
 
-  static final _objectId = RegExp(r'^[0-9a-f]{24}$');
+  static final _studyId = RegExp(r'^([0-9a-f]{24}|boek-.+)$');
 
   /// A reflection note split into the lesson's question and what the reader
   /// wrote and ticked under it.

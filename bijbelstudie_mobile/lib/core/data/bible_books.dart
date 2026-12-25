@@ -168,6 +168,82 @@ class BibleBooks {
     '2 Tessalonicenzen': '2 Thessalonicenzen',
   };
 
+  /// How a quiz or study shortens each book ("Matt. 1:21", "1 Kor. 13"),
+  /// lowercase and without dots or spaces. Mirrors `ABBREVIATIONS` in
+  /// `lib/book-mapping.ts` on the website.
+  static const Map<String, String> _abbreviations = {
+    'Genesis': 'gen gn',
+    'Exodus': 'ex exod',
+    'Leviticus': 'lev lv',
+    'Numeri': 'num nu',
+    'Deuteronomium': 'deut dt',
+    'Jozua': 'joz',
+    'Richteren': 'richt recht ri re rechters',
+    'Ruth': 'rut',
+    '1 Samuël': '1sam 1sa 1s',
+    '2 Samuël': '2sam 2sa 2s',
+    '1 Koningen': '1kon 1ko',
+    '2 Koningen': '2kon 2ko',
+    '1 Kronieken': '1kron 1kr',
+    '2 Kronieken': '2kron 2kr',
+    'Ezra': 'ezr',
+    'Nehemia': 'neh',
+    'Esther': 'est esth ester',
+    'Psalmen': 'ps psa',
+    'Spreuken': 'spr',
+    'Prediker': 'pred pr',
+    'Hooglied': 'hoogl hgl hl',
+    'Jesaja': 'jes js',
+    'Jeremia': 'jer jr',
+    'Klaagliederen': 'klaagl klaag klgl kl',
+    'Ezechiël': 'ez ezech eze',
+    'Daniël': 'dan dn',
+    'Hosea': 'hos',
+    'Joël': 'joe jl',
+    'Amos': 'am',
+    'Obadja': 'ob obad',
+    'Jona': 'jon',
+    'Micha': 'mi mich',
+    'Nahum': 'nah na',
+    'Habakuk': 'hab',
+    'Zefanja': 'zef sef sefanja',
+    'Haggaï': 'hag',
+    'Zacharia': 'zach zac',
+    'Maleachi': 'mal',
+    'Mattheüs': 'mat matt matth mt',
+    'Markus': 'mar mark marc mk mc',
+    'Lukas': 'luk luc lk lc',
+    'Johannes': 'joh jh',
+    'Handelingen': 'hand hnd',
+    'Romeinen': 'rom',
+    '1 Korinthe': '1kor 1cor',
+    '2 Korinthe': '2kor 2cor',
+    'Galaten': 'gal',
+    'Efeziërs': 'ef efe efez',
+    'Filippenzen': 'fil filip filipp flp',
+    'Kolossenzen': 'kol col',
+    '1 Thessalonicenzen': '1thess 1tess 1thes 1tes',
+    '2 Thessalonicenzen': '2thess 2tess 2thes 2tes',
+    '1 Timotheüs': '1tim 1timoteus',
+    '2 Timotheüs': '2tim 2timoteus',
+    'Titus': 'tit',
+    'Filémon': 'filem flm',
+    'Hebreeën': 'hebr heb hb',
+    'Jakobus': 'jak jac',
+    '1 Petrus': '1petr 1pet 1pt',
+    '2 Petrus': '2petr 2pet 2pt',
+    '1 Johannes': '1joh 1jh',
+    '2 Johannes': '2joh 2jh',
+    '3 Johannes': '3joh 3jh',
+    'Judas': 'jud',
+    'Openbaring': 'openb opb op apok openbaringen',
+  };
+
+  static final Map<String, String> _bookByAbbreviation = {
+    for (final entry in _abbreviations.entries)
+      for (final short in entry.value.split(' ')) short: entry.key,
+  };
+
   static final Set<String> _canonical = {...oldTestament, ...newTestament};
 
   /// The canonical Dutch book name for [name], whatever a translation called it
@@ -204,6 +280,8 @@ class BibleBooks {
     for (final entry in [..._spellingAliases.entries, ..._englishToDutch.entries]) {
       if (fold(entry.key) == folded) return fold(entry.value);
     }
+    final short = _bookByAbbreviation[folded];
+    if (short != null) return fold(short);
     return folded;
   }
 }

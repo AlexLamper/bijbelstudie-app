@@ -1,3 +1,4 @@
+import 'package:dio/dio.dart';
 import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -69,31 +70,39 @@ class ChapterRef {
   int get hashCode => Object.hash(sourceId, book, chapter);
 }
 
+/// One quick second try for a dropped connection, none for an answer. Riverpod's
+/// own default tries ten times and shows the skeleton all the while, so a
+/// chapter that could not load looked like one that was still loading.
+Duration? retryContentOnce(int retryCount, Object error) {
+  if (retryCount > 0 || error is! DioException || error.response != null) return null;
+  return const Duration(milliseconds: 500);
+}
+
 final bibleChaptersProvider =
     FutureProvider.autoDispose.family<List<int>, BookRef>((ref, bookRef) {
       return ref.watch(bibleRepositoryProvider).getChapters(bookRef.sourceId, bookRef.book);
-    });
+    }, retry: retryContentOnce);
 
 final chapterContentProvider =
     FutureProvider.autoDispose.family<ChapterContent, ChapterRef>((ref, chapterRef) {
       return ref
           .watch(bibleRepositoryProvider)
           .getChapter(chapterRef.sourceId, chapterRef.book, chapterRef.chapter);
-    });
+    }, retry: retryContentOnce);
 
 final commentaryChapterProvider =
     FutureProvider.autoDispose.family<ChapterContent, ChapterRef>((ref, chapterRef) {
       return ref
           .watch(commentaryRepositoryProvider)
           .getChapter(chapterRef.sourceId, chapterRef.book, chapterRef.chapter);
-    });
+    }, retry: retryContentOnce);
 
 final originalChapterProvider =
     FutureProvider.autoDispose.family<OriginalChapter, ChapterRef>((ref, chapterRef) {
       return ref
           .watch(bibleRepositoryProvider)
           .getOriginal(chapterRef.book, chapterRef.chapter);
-    });
+    }, retry: retryContentOnce);
 
 /// Books with chapters stored on this device, newest first.
 ///

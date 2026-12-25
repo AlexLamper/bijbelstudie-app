@@ -418,7 +418,10 @@ class _ReadScreenState extends ConsumerState<ReadScreen> {
                         id: TourAnchorIds.readerText,
                         child: chapterAsync.when(
                           loading: () => const ReaderSkeleton(),
-                          error: (error, _) => ReaderChapterError(error: error),
+                          error: (error, _) => ReaderChapterError(
+                            error: error,
+                            onRetry: () => ref.invalidate(chapterContentProvider(location.ref)),
+                          ),
                           data: (chapter) {
                             _recordChapterOpen(location);
                             // Watched, not read: the chapter-marks sheet sets this
@@ -1034,9 +1037,10 @@ class _OfflineNotice extends StatelessWidget {
 }
 
 class ReaderChapterError extends StatelessWidget {
-  const ReaderChapterError({super.key, required this.error});
+  const ReaderChapterError({super.key, required this.error, required this.onRetry});
 
   final Object error;
+  final VoidCallback onRetry;
 
   @override
   Widget build(BuildContext context) {
@@ -1052,9 +1056,10 @@ class ReaderChapterError extends StatelessWidget {
     // Reaching this means the chapter is not on the device either - the
     // repository hands back cached text before it ever throws. So it points at
     // the fix rather than claiming the reader already has something offline.
-    return const ReaderEmptyState(
+    return ReaderEmptyState(
       size: 128,
       title: 'Hoofdstuk niet geladen',
+      action: TextButton(onPressed: onRetry, child: const Text('Opnieuw')),
       description:
           'Dit hoofdstuk staat niet op je apparaat. Controleer je verbinding, of '
           'bewaar boeken vooraf via het menu bovenaan.',

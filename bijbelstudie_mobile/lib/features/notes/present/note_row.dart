@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart' show RenderParagraph;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:share_plus/share_plus.dart';
@@ -24,7 +25,11 @@ import '../../../core/ui/haptics.dart';
 /// One note: where it is from and when, the note itself, then the verse it
 /// hangs off, told apart by the serif face and the muted ink alone. A highlight
 /// has no note to tell apart, so its verse is in the app's own face.
-class NoteRow extends ConsumerWidget {
+///
+/// Kept short: the note stops after four lines, the verse after four too (two
+/// under a study's reflection, which can carry a whole chapter). A row that is
+/// cut off opens up on a tap and folds again on the next.
+class NoteRow extends ConsumerStatefulWidget {
   const NoteRow({super.key, required this.note, this.tapOpensReader = true});
 
   final StudyNote note;
@@ -37,6 +42,42 @@ class NoteRow extends ConsumerWidget {
   /// throw the reader out of the study they are in.
   final bool tapOpensReader;
 
+  @override
+  ConsumerState<NoteRow> createState() => _NoteRowState();
+}
+
+class _NoteRowState extends ConsumerState<NoteRow> {
+  final _noteKey = GlobalKey();
+  final _verseKey = GlobalKey();
+  bool _open = false;
+
+  StudyNote get note => widget.note;
+
+  bool _isCut(GlobalKey key) {
+    final text = key.currentContext?.findRenderObject();
+    return text is RenderParagraph && text.didExceedMaxLines;
+  }
+
+  void _tap() {
+    if (_open || _isCut(_noteKey) || _isCut(_verseKey)) {
+      setState(() => _open = !_open);
+    } else if (widget.tapOpensReader) {
+      _openPassage();
+    }
+  }
+
+  void _openPassage() {
+    final anchor = _anchor;
+    if (anchor != null) {
+      _openCommentary(context, ref, anchor);
+      return;
+    }
+    ref
+        .read(readerLocationProvider.notifier)
+        .openChapter(book: note.book, chapter: note.chapter);
+    context.go('/read');
+  }
+
   /// The commentary section this note hangs off, or null for a note on a bible
   /// verse. Read out of the note's own tags - see `CommentaryNoteAnchor`.
   CommentaryNoteAnchor? get _anchor => CommentaryNoteAnchor.fromTags(
@@ -46,24 +87,13 @@ class NoteRow extends ConsumerWidget {
   );
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
+  Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     final anchor = _anchor;
 
     return NoteListRow(
       onMenu: () => _menu(context, ref),
-      onTap: tapOpensReader
-          ? () {
-              if (anchor != null) {
-                _openCommentary(context, ref, anchor);
-                return;
-              }
-              ref
-                  .read(readerLocationProvider.notifier)
-                  .openChapter(book: note.book, chapter: note.chapter);
-              context.go('/read');
-            }
-          : null,
+      onTap: _tap,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
@@ -73,23 +103,41 @@ class NoteRow extends ConsumerWidget {
             swatch: note.isHighlight
                 ? AppTheme.highlightDot(note.color.name)
                 : null,
+            onReference: widget.tapOpensReader ? _openPassage : null,
           ),
           if (anchor != null) CommentaryNoteLine(anchor: anchor),
           if (note.isStudyReflection)
-            ReflectionNoteBody(note: note)
+            ReflectionNoteBody(
+              note: note,
+              answerKey: _noteKey,
+              maxLines: _open ? null : 4,
+            )
           else if (note.noteText.trim().isNotEmpty) ...[
             const SizedBox(height: 6),
             Text(
               note.noteText,
+              key: _noteKey,
+              maxLines: _open ? null : 4,
+              overflow: _open ? null : TextOverflow.ellipsis,
               style: AppTheme.body.copyWith(color: AppTheme.ink),
             ),
           ],
-          if (!note.isStudyReflection && note.verseText.trim().isNotEmpty) ...[
+          if (note.verseText.trim().isNotEmpty &&
+              note.verseText.trim() != note.reference) ...[
             const SizedBox(height: 10),
             Padding(
               padding: const EdgeInsets.symmetric(vertical: 2),
               child: Text(
                 note.verseText,
+                key: _verseKey,
+                maxLines: _open || note.isHighlight
+                    ? null
+                    : note.isStudyReflection
+                    ? 2
+                    : 4,
+                overflow: _open || note.isHighlight
+                    ? null
+                    : TextOverflow.ellipsis,
                 style: note.isHighlight
                     ? AppTheme.body.copyWith(color: AppTheme.inkMuted)
                     : TextStyle(
@@ -166,7 +214,7 @@ class NoteRow extends ConsumerWidget {
       context,
       canShare: true,
       canShareToKring: true,
-      canEdit: !note.isHighlight && !note.isStudyReflection,
+      canEdit: !note.isHighlight,
     );
     if (picked == null || !context.mounted) return;
 
@@ -255,14 +303,22 @@ class NoteRow extends ConsumerWidget {
 /// A note from a study lesson's reflection step: a small mark that says where
 /// it came from, the lesson's question, and the reader's answer right under it.
 ///
-/// No scripture. The server copies the whole lesson passage into these - for
-/// a chapter study, the entire chapter - which buried a two-line answer under
-/// a wall of text. The reference on the meta line above is all the row needs,
-/// and a tap on the Notities screen opens that chapter anyway.
+/// No scripture here. The server copies the whole lesson passage into these -
+/// for a chapter study, the entire chapter - which buried a two-line answer
+/// under a wall of text. [NoteRow] adds two lines of it, to open with a tap.
 class ReflectionNoteBody extends StatelessWidget {
-  const ReflectionNoteBody({super.key, required this.note});
+  const ReflectionNoteBody({
+    super.key,
+    required this.note,
+    this.answerKey,
+    this.maxLines,
+  });
 
   final StudyNote note;
+  final Key? answerKey;
+
+  /// Where the answer is cut off; null shows all of it.
+  final int? maxLines;
 
   @override
   Widget build(BuildContext context) {
@@ -292,7 +348,13 @@ class ReflectionNoteBody extends StatelessWidget {
         ],
         if (answer.isNotEmpty) ...[
           const SizedBox(height: 4),
-          Text(answer, style: AppTheme.body.copyWith(color: AppTheme.ink)),
+          Text(
+            answer,
+            key: answerKey,
+            maxLines: maxLines,
+            overflow: maxLines == null ? null : TextOverflow.ellipsis,
+            style: AppTheme.body.copyWith(color: AppTheme.ink),
+          ),
         ],
       ],
     );
@@ -520,6 +582,7 @@ class NoteMetaLine extends StatelessWidget {
     required this.reference,
     required this.date,
     this.swatch,
+    this.onReference,
   });
 
   final String reference;
@@ -527,6 +590,9 @@ class NoteMetaLine extends StatelessWidget {
 
   /// The highlight's colour, on the Markeringen tab.
   final Color? swatch;
+
+  /// Opens the passage, on rows whose own tap may do something else.
+  final VoidCallback? onReference;
 
   @override
   Widget build(BuildContext context) {
@@ -543,14 +609,18 @@ class NoteMetaLine extends StatelessWidget {
           const SizedBox(width: 8),
         ],
         Flexible(
-          child: Text(
-            reference,
-            style: AppTheme.body.copyWith(
-              fontWeight: FontWeight.w700,
-              color: AppTheme.tealStrong,
+          child: GestureDetector(
+            behavior: HitTestBehavior.opaque,
+            onTap: onReference,
+            child: Text(
+              reference,
+              style: AppTheme.body.copyWith(
+                fontWeight: FontWeight.w700,
+                color: AppTheme.tealStrong,
+              ),
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
             ),
-            maxLines: 1,
-            overflow: TextOverflow.ellipsis,
           ),
         ),
         const SizedBox(width: 8),
