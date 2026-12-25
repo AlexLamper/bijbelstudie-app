@@ -4,61 +4,99 @@ import '../../../../core/theme/app_theme.dart';
 import '../../../../core/ui/lucide_icon.dart';
 import '../../../../core/ui/press_down.dart';
 import '../../../../core/ui/pressable.dart';
+import '../../../onboarding/present/onboarding_ui.dart';
 
-/// Opens one of the sign-in sheets: white, 24 round at the top, with a grab.
-Future<T?> showAuthSheet<T>(BuildContext context, Widget child) {
-  return showModalBottomSheet<T>(
-    context: context,
-    isScrollControlled: true,
-    useSafeArea: true,
-    backgroundColor: AppTheme.surface,
-    barrierColor: const Color(0x80000000),
-    shape: const RoundedRectangleBorder(
-      borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
-    ),
-    builder: (context) => SingleChildScrollView(
-      padding: EdgeInsets.fromLTRB(
-        20,
-        12,
-        20,
-        16 +
-            MediaQuery.viewInsetsOf(context).bottom +
-            MediaQuery.viewPaddingOf(context).bottom,
-      ),
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Center(
-            child: Container(
-              width: 38,
-              height: 5,
-              margin: const EdgeInsets.only(bottom: 14),
-              decoration: BoxDecoration(
-                color: AppTheme.ruleStrong,
-                borderRadius: BorderRadius.circular(9),
-              ),
-            ),
-          ),
-          child,
-        ],
-      ),
-    ),
-  );
-}
+/// Opens a sign-in form as a page of its own.
+Future<T?> openAuthPage<T>(BuildContext context, Widget page) =>
+    Navigator.of(context).push<T>(MaterialPageRoute(builder: (_) => page));
 
-/// The close cross of a sheet.
-class SheetClose extends StatelessWidget {
-  const SheetClose({super.key});
+/// A whole screen for one sign-in form, in the look of the setup questions:
+/// the back chevron, a heading, the form, and [footer] at the bottom.
+class AuthPage extends StatelessWidget {
+  const AuthPage({
+    super.key,
+    required this.title,
+    this.sub,
+    required this.onBack,
+    required this.children,
+    this.footer = const [],
+  });
+
+  final String title;
+  final String? sub;
+  final VoidCallback onBack;
+  final List<Widget> children;
+  final List<Widget> footer;
 
   @override
   Widget build(BuildContext context) {
-    return IconButton(
-      tooltip: 'Sluiten',
-      padding: EdgeInsets.zero,
-      constraints: const BoxConstraints.tightFor(width: 40, height: 40),
-      onPressed: () => Navigator.of(context).pop(),
-      icon: LucideIcon(LucideIcons.x, size: 22, color: AppTheme.inkMuted),
+    AppTheme.dependOn(context);
+    return Scaffold(
+      backgroundColor: AppTheme.paper,
+      body: SafeArea(
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Padding(
+              padding: const EdgeInsets.fromLTRB(10, 8, 20, 0),
+              child: Align(
+                alignment: Alignment.centerLeft,
+                child: IconButton(
+                  tooltip: 'Terug',
+                  padding: EdgeInsets.zero,
+                  constraints: const BoxConstraints.tightFor(
+                    width: 44,
+                    height: 44,
+                  ),
+                  onPressed: onBack,
+                  icon: LucideIcon(
+                    LucideIcons.chevronLeft,
+                    size: 25,
+                    color: AppTheme.inkMuted,
+                  ),
+                ),
+              ),
+            ),
+            Expanded(
+              child: LayoutBuilder(
+                builder: (context, box) => SingleChildScrollView(
+                  keyboardDismissBehavior:
+                      ScrollViewKeyboardDismissBehavior.onDrag,
+                  child: ConstrainedBox(
+                    constraints: BoxConstraints(minHeight: box.maxHeight),
+                    child: Padding(
+                      padding: const EdgeInsets.fromLTRB(20, 14, 20, 12),
+                      child: Column(
+                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
+                          Column(
+                            crossAxisAlignment: CrossAxisAlignment.stretch,
+                            children: [
+                              Text(title, style: onboardingHeading()),
+                              if (sub != null) ...[
+                                const SizedBox(height: 6),
+                                Text(sub!, style: onboardingSub),
+                              ],
+                              const SizedBox(height: 22),
+                              ...children,
+                            ],
+                          ),
+                          if (footer.isNotEmpty)
+                            Padding(
+                              padding: const EdgeInsets.only(top: 16),
+                              child: Column(children: footer),
+                            ),
+                        ],
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ),
+      ),
     );
   }
 }

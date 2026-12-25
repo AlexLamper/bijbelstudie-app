@@ -5,7 +5,6 @@ import 'package:go_router/go_router.dart';
 import '../../../core/config/google_sign_in_config.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_button.dart';
-import '../../../core/ui/lucide_icon.dart';
 import '../../onboarding/data/onboarding_gate.dart';
 import 'auth_controller.dart';
 import 'widgets/apple_sign_in_button.dart' show isAppleSignInAvailable;
@@ -14,47 +13,19 @@ import 'widgets/google_logo_icon.dart';
 import 'widgets/google_sign_in_button.dart';
 import 'widgets/user_data_info_link.dart';
 
-/// `/register`: the same form as the sheet on Inloggen, as a page.
-class RegisterScreen extends StatelessWidget {
-  const RegisterScreen({super.key});
+/// "Account aanmaken": name, e-mail and password, or Google or Apple. A whole
+/// screen, opened from Inloggen (and at `/register`).
+class RegisterScreen extends ConsumerStatefulWidget {
+  const RegisterScreen({super.key, this.onLogin});
 
-  @override
-  Widget build(BuildContext context) {
-    AppTheme.dependOn(context);
-    return Scaffold(
-      backgroundColor: AppTheme.surface,
-      body: SafeArea(
-        child: SingleChildScrollView(
-          padding: const EdgeInsets.fromLTRB(20, 16, 20, 24),
-          child: RegisterForm(onClose: () => context.pop()),
-        ),
-      ),
-    );
-  }
-}
-
-/// "Account aanmaken": name, e-mail and password, or Google or Apple.
-class RegisterForm extends ConsumerStatefulWidget {
-  const RegisterForm({
-    super.key,
-    required this.onClose,
-    this.onLogin,
-    this.inSheet = false,
-  });
-
-  final VoidCallback onClose;
-
-  /// "Inloggen" under the form; closes when not given.
+  /// "Inloggen" under the form; goes back when not given.
   final VoidCallback? onLogin;
 
-  /// A sheet shows its errors itself: a SnackBar would sit behind it.
-  final bool inSheet;
-
   @override
-  ConsumerState<RegisterForm> createState() => _RegisterFormState();
+  ConsumerState<RegisterScreen> createState() => _RegisterScreenState();
 }
 
-class _RegisterFormState extends ConsumerState<RegisterForm> {
+class _RegisterScreenState extends ConsumerState<RegisterScreen> {
   final _nameController = TextEditingController();
   final _emailController = TextEditingController();
   final _passwordController = TextEditingController();
@@ -114,13 +85,9 @@ class _RegisterFormState extends ConsumerState<RegisterForm> {
               if (context.mounted) context.go('/dashboard');
             });
       } else if (next.hasError) {
-        final msg = next.error.toString().replaceAll('Exception: ', '');
-        if (widget.inSheet) {
-          setState(() => _error = msg);
-        } else {
-          ScaffoldMessenger.of(context)
-              .showSnackBar(SnackBar(content: Text(msg)));
-        }
+        setState(
+          () => _error = next.error.toString().replaceAll('Exception: ', ''),
+        );
       }
     });
     AppTheme.dependOn(context);
@@ -134,45 +101,46 @@ class _RegisterFormState extends ConsumerState<RegisterForm> {
     final showGoogle = GoogleSignInConfig.isAvailable && !googleInit.hasError;
     final googleBusy = isLoading || !googleInit.hasValue;
 
-    return Column(
-      mainAxisSize: MainAxisSize.min,
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        Row(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text('REGISTREREN', style: AppTheme.eyebrow),
-                  Text('Account aanmaken', style: AppTheme.h1),
-                ],
-              ),
-            ),
-            IconButton(
-              tooltip: 'Sluiten',
-              padding: EdgeInsets.zero,
-              constraints: const BoxConstraints.tightFor(width: 40, height: 40),
-              onPressed: widget.onClose,
-              icon: LucideIcon(LucideIcons.x, size: 22, color: AppTheme.inkMuted),
-            ),
-          ],
-        ),
-        const SizedBox(height: 6),
-        Text(
+    void back() => Navigator.of(context).maybePop();
+
+    return AuthPage(
+      title: 'Account aanmaken',
+      sub:
           'Maak een account aan om je leesvoortgang, notities en '
           'markeringen op te slaan en te synchroniseren met de website.',
-          style: AppTheme.meta,
+      onBack: back,
+      footer: [
+        TextButton(
+          onPressed: widget.onLogin ?? back,
+          child: Text.rich(
+            TextSpan(
+              style: AppTheme.meta.copyWith(
+                fontSize: 13.5,
+                color: AppTheme.inkSoft,
+              ),
+              children: [
+                const TextSpan(text: 'Heb je al een account? '),
+                TextSpan(
+                  text: 'Inloggen',
+                  style: TextStyle(
+                    color: AppTheme.tealStrong,
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
+              ],
+            ),
+          ),
         ),
-        const SizedBox(height: 16),
+        buildUserDataInfoLink(context),
+      ],
+      children: [
         AuthField(
           label: 'Naam',
           hint: 'Je naam',
           controller: _nameController,
           autofill: AutofillHints.name,
         ),
-        const SizedBox(height: 12),
+        const SizedBox(height: 14),
         AuthField(
           label: 'E-mail',
           hint: 'jij@voorbeeld.nl',
@@ -180,7 +148,7 @@ class _RegisterFormState extends ConsumerState<RegisterForm> {
           keyboardType: TextInputType.emailAddress,
           autofill: AutofillHints.email,
         ),
-        const SizedBox(height: 12),
+        const SizedBox(height: 14),
         AuthField(
           label: 'Wachtwoord',
           hint: '••••••••',
@@ -250,31 +218,6 @@ class _RegisterFormState extends ConsumerState<RegisterForm> {
             ],
           ),
         ],
-        const SizedBox(height: 12),
-        Center(
-          child: TextButton(
-            onPressed: widget.onLogin ?? widget.onClose,
-            child: Text.rich(
-              TextSpan(
-                style: AppTheme.meta.copyWith(
-                  fontSize: 13.5,
-                  color: AppTheme.inkSoft,
-                ),
-                children: [
-                  const TextSpan(text: 'Heb je al een account? '),
-                  TextSpan(
-                    text: 'Inloggen',
-                    style: TextStyle(
-                      color: AppTheme.tealStrong,
-                      fontWeight: FontWeight.w700,
-                    ),
-                  ),
-                ],
-              ),
-            ),
-          ),
-        ),
-        Center(child: buildUserDataInfoLink(context)),
       ],
     );
   }

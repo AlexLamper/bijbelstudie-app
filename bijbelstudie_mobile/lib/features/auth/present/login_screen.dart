@@ -34,10 +34,10 @@ class LoginScreen extends ConsumerStatefulWidget {
 }
 
 class _LoginScreenState extends ConsumerState<LoginScreen> {
-  /// True while the email login sheet is open. The sheet is its own route, so
+  /// True while the email login screen is open. It is its own route, so
   /// without this the listener below would think another screen is on top
-  /// (see the `/register` note) and never navigate after a sheet login.
-  bool _sheetOpen = false;
+  /// (see the register note) and never navigate after an email login.
+  bool _emailOpen = false;
 
   /// "Je sessie is verlopen", until it is closed.
   late bool _expired = widget.sessionExpired;
@@ -59,21 +59,22 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
       ref.read(authControllerProvider.notifier).signInWithApple();
 
   Future<void> _openEmailLogin() async {
-    setState(() => _sheetOpen = true);
-    await showAuthSheet<void>(context, const _EmailLoginSheet());
-    if (mounted) setState(() => _sheetOpen = false);
+    setState(() => _emailOpen = true);
+    await openAuthPage<void>(
+      context,
+      _EmailLoginScreen(sessionExpired: _expired),
+    );
+    if (mounted) setState(() => _emailOpen = false);
   }
 
-  /// The sheet navigates on its own, so [_sheetOpen] stays false here: two
+  /// That screen navigates on its own, so [_emailOpen] stays false here: two
   /// listeners would race between the setup wizard and the dashboard.
   Future<void> _openRegister() async {
-    final toLogin = await showAuthSheet<bool>(
+    final toLogin = await openAuthPage<bool>(
       context,
       Builder(
-        builder: (sheet) => RegisterForm(
-          inSheet: true,
-          onClose: () => Navigator.of(sheet).pop(),
-          onLogin: () => Navigator.of(sheet).pop(true),
+        builder: (page) => RegisterScreen(
+          onLogin: () => Navigator.of(page).pop(true),
         ),
       ),
     );
@@ -88,11 +89,11 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
   @override
   Widget build(BuildContext context) {
     ref.listen(authControllerProvider, (previous, next) {
-      // `/register` is *pushed* on top of this screen, so this State stays
+      // Registering is *pushed* on top of this screen, so this State stays
       // mounted and keeps listening while the user registers. Only the screen
-      // actually on top may act - or this one, while its own sheet is open.
+      // actually on top may act - or this one, while its own email login is open.
       final onTop = ModalRoute.of(context)?.isCurrent ?? true;
-      if (!onTop && !_sheetOpen) return;
+      if (!onTop && !_emailOpen) return;
 
       if (next.hasValue && next.value != null) {
         // `onError` is not optional: the user is authenticated the moment this
@@ -104,7 +105,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
             .catchError((_) {
               if (context.mounted) context.go('/dashboard');
             });
-      } else if (next.hasError && !_sheetOpen) {
+      } else if (next.hasError && !_emailOpen) {
         final msg = next.error.toString();
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(content: Text(msg.replaceAll('Exception: ', ''))),
@@ -143,7 +144,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
             LayoutBuilder(
               builder: (context, constraints) {
                 // The drawing gives way on a short phone, the buttons do not.
-                final art = (constraints.maxHeight - 500).clamp(120.0, 272.0);
+                final art = (constraints.maxHeight - 500).clamp(120.0, 216.0);
                 return SingleChildScrollView(
                   child: ConstrainedBox(
                     constraints: BoxConstraints(minHeight: constraints.maxHeight),
@@ -157,7 +158,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                           ),
                           Expanded(
                             child: Center(
-                              child: LivingDrawing('welkomPad', size: art),
+                              child: LivingDrawing('christenreis', size: art),
                             ),
                           ),
                           Padding(
@@ -352,15 +353,18 @@ class _ExpiredNotice extends StatelessWidget {
   }
 }
 
-/// Email + password for people who already have an account.
-class _EmailLoginSheet extends ConsumerStatefulWidget {
-  const _EmailLoginSheet();
+/// Email + password for people who already have an account. The screen under
+/// it does the navigating (see `_emailOpen`).
+class _EmailLoginScreen extends ConsumerStatefulWidget {
+  const _EmailLoginScreen({this.sessionExpired = false});
+
+  final bool sessionExpired;
 
   @override
-  ConsumerState<_EmailLoginSheet> createState() => _EmailLoginSheetState();
+  ConsumerState<_EmailLoginScreen> createState() => _EmailLoginScreenState();
 }
 
-class _EmailLoginSheetState extends ConsumerState<_EmailLoginSheet> {
+class _EmailLoginScreenState extends ConsumerState<_EmailLoginScreen> {
   final _email = TextEditingController();
   final _password = TextEditingController();
   String? _error;
@@ -388,17 +392,13 @@ class _EmailLoginSheetState extends ConsumerState<_EmailLoginSheet> {
     });
     AppTheme.dependOn(context);
     final isLoading = ref.watch(authControllerProvider).isLoading;
-    return Column(
-      mainAxisSize: MainAxisSize.min,
-      crossAxisAlignment: CrossAxisAlignment.stretch,
+    return AuthPage(
+      title: 'Inloggen',
+      sub: widget.sessionExpired
+          ? 'Je sessie is verlopen. Log opnieuw in.'
+          : null,
+      onBack: () => Navigator.of(context).maybePop(),
       children: [
-        Row(
-          children: [
-            Expanded(child: Text('Inloggen', style: AppTheme.h1)),
-            const SheetClose(),
-          ],
-        ),
-        const SizedBox(height: 14),
         AuthField(
           label: 'E-mail',
           hint: 'jij@voorbeeld.nl',

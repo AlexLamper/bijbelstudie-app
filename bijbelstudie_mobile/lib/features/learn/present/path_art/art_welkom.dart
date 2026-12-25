@@ -1,4 +1,5 @@
-// Two larger scenes: setting out (sign-in) and the lit Bible (welcome to Pro).
+// Larger scenes: Christian on his way (sign-in), setting out (before the price)
+// and the lit Bible (welcome to Pro).
 // Same board, palette and calm motion as the drawings along the path.
 import 'dart:math' as math;
 import 'dart:ui';
@@ -8,6 +9,7 @@ import 'art_library.dart';
 
 const Map<String, ArtPainter> welkomArt = {
   'welkomPad': paintWelkomPad,
+  'christenreis': paintChristenreis,
   'proLamp': paintProLamp,
 };
 
@@ -35,55 +37,7 @@ void paintWelkomPad(Canvas c, double t) {
     });
   });
 
-  // The book, lying open; the land grows out of its pages.
-  c.shape(
-    Ink.tealDark,
-    (p) => p
-      ..moveTo(12, 132)
-      ..lineTo(188, 132)
-      ..lineTo(198, 170)
-      ..quadraticBezierTo(199, 175, 193, 175)
-      ..lineTo(108, 175)
-      ..quadraticBezierTo(100, 181, 92, 175)
-      ..lineTo(7, 175)
-      ..quadraticBezierTo(1, 175, 2, 170)
-      ..close(),
-  );
-  void page(Path p) => p
-    ..moveTo(100, 136)
-    ..cubicTo(80, 124, 40, 124, 18, 129)
-    ..lineTo(9, 163)
-    ..cubicTo(38, 158, 80, 160, 100, 172)
-    ..close();
-  c.moved(0, 4, () {
-    c.shape(Ink.sandDark, page);
-    mirror(c, 100, () => c.shape(Ink.sandDark, page));
-  });
-  c.shape(Ink.cream, page);
-  mirror(c, 100, () => c.shape(Ink.creamDark, page));
-  for (final (x0, x1, y) in const [(22.0, 60.0, 150.0), (20.0, 50.0, 157.0)]) {
-    c.bend(
-      Offset(x0, y),
-      Offset((x0 + x1) / 2, y - 2),
-      Offset(x1, y),
-      3,
-      Ink.sandDark,
-    );
-  }
-  mirror(c, 100, () {
-    for (final (x0, x1, y) in const [
-      (22.0, 62.0, 150.0),
-      (20.0, 66.0, 157.0),
-    ]) {
-      c.bend(
-        Offset(x0, y),
-        Offset((x0 + x1) / 2, y - 2),
-        Offset(x1, y),
-        3,
-        Ink.sandDark,
-      );
-    }
-  });
+  _openBook(c);
 
   // The flag at the far end.
   final s = wave(t, 2.8) * 2;
@@ -101,26 +55,7 @@ void paintWelkomPad(Canvas c, double t) {
       ..close(),
   );
 
-  // Far hill, near hill.
-  c.shape(
-    Ink.leafDark,
-    (p) => p
-      ..moveTo(86, 140)
-      ..cubicTo(110, 108, 136, 82, 164, 82)
-      ..cubicTo(184, 82, 189, 108, 187, 132)
-      ..close(),
-  );
-  c.shape(
-    Ink.sand,
-    (p) => p
-      ..moveTo(162, 82)
-      ..cubicTo(166, 94, 138, 94, 134, 104)
-      ..cubicTo(132, 110, 142, 112, 144, 120)
-      ..lineTo(160, 120)
-      ..cubicTo(158, 110, 146, 108, 150, 103)
-      ..cubicTo(156, 97, 174, 94, 169, 82)
-      ..close(),
-  );
+  _farHill(c);
   // Tree on the left.
   c.stroke(const [Offset(28, 128), Offset(28, 100)], 6, Ink.woodDark);
   c.turned(28, 118, wave(t, 5.2) * 0.035, () {
@@ -132,50 +67,7 @@ void paintWelkomPad(Canvas c, double t) {
       c.oval(x, y, 5.5, 5.5, Ink.coral);
     }
   });
-  final near = Path()
-    ..moveTo(12, 136)
-    ..cubicTo(18, 112, 56, 104, 92, 110)
-    ..cubicTo(130, 114, 168, 112, 188, 138)
-    ..cubicTo(160, 134, 124, 134, 100, 144)
-    ..cubicTo(76, 134, 42, 132, 12, 136)
-    ..close();
-  c.drawPath(near, fill(Ink.leaf));
-  // The path: over the hill, down onto the page and out of the book.
-  c.shape(
-    Ink.sandDark,
-    (p) => p
-      ..moveTo(142, 113)
-      ..cubicTo(140, 126, 88, 122, 84, 136)
-      ..cubicTo(80, 150, 108, 152, 104, 173)
-      ..lineTo(148, 164)
-      ..cubicTo(150, 146, 118, 146, 122, 137)
-      ..cubicTo(126, 128, 160, 128, 162, 116)
-      ..close(),
-  );
-  c.moved(
-    -3,
-    -1,
-    () => c.shape(
-      Ink.sand,
-      (p) => p
-        ..moveTo(144, 114)
-        ..cubicTo(140, 126, 88, 122, 84, 136)
-        ..cubicTo(80, 150, 108, 152, 104, 172)
-        ..lineTo(147, 163)
-        ..cubicTo(148, 146, 118, 146, 122, 137)
-        ..cubicTo(126, 128, 160, 128, 162, 116)
-        ..close(),
-    ),
-  );
-  // Flowers and grass.
-  for (final (x, y, color) in const [
-    (46.0, 122.0, Ink.straw),
-    (168.0, 126.0, Ink.coral),
-    (60.0, 130.0, Ink.coral),
-  ]) {
-    c.stroke([Offset(x, y + 6), Offset(x, y)], 2, Ink.leafDark);
-    c.oval(x, y - 1, 6.5, 6.5, color);
-  }
+  _nearHill(c);
 
   // The traveller, foot after foot.
   final a = (t / 2.6 + 0.25) * 2 * math.pi;
@@ -283,6 +175,398 @@ void paintWelkomPad(Canvas c, double t) {
         smile(c, x, y);
       }),
     );
+  });
+}
+
+/// The open book the land of both walkers grows out of.
+void _openBook(Canvas c) {
+  // The book, lying open; the land grows out of its pages.
+  c.shape(
+    Ink.tealDark,
+    (p) => p
+      ..moveTo(12, 132)
+      ..lineTo(188, 132)
+      ..lineTo(198, 170)
+      ..quadraticBezierTo(199, 175, 193, 175)
+      ..lineTo(108, 175)
+      ..quadraticBezierTo(100, 181, 92, 175)
+      ..lineTo(7, 175)
+      ..quadraticBezierTo(1, 175, 2, 170)
+      ..close(),
+  );
+  void page(Path p) => p
+    ..moveTo(100, 136)
+    ..cubicTo(80, 124, 40, 124, 18, 129)
+    ..lineTo(9, 163)
+    ..cubicTo(38, 158, 80, 160, 100, 172)
+    ..close();
+  c.moved(0, 4, () {
+    c.shape(Ink.sandDark, page);
+    mirror(c, 100, () => c.shape(Ink.sandDark, page));
+  });
+  c.shape(Ink.cream, page);
+  mirror(c, 100, () => c.shape(Ink.creamDark, page));
+  for (final (x0, x1, y) in const [(22.0, 60.0, 150.0), (20.0, 50.0, 157.0)]) {
+    c.bend(
+      Offset(x0, y),
+      Offset((x0 + x1) / 2, y - 2),
+      Offset(x1, y),
+      3,
+      Ink.sandDark,
+    );
+  }
+  mirror(c, 100, () {
+    for (final (x0, x1, y) in const [
+      (22.0, 62.0, 150.0),
+      (20.0, 66.0, 157.0),
+    ]) {
+      c.bend(
+        Offset(x0, y),
+        Offset((x0 + x1) / 2, y - 2),
+        Offset(x1, y),
+        3,
+        Ink.sandDark,
+      );
+    }
+  });
+}
+
+/// The far hill, with the path running up to its top.
+void _farHill(Canvas c) {
+  c.shape(
+    Ink.leafDark,
+    (p) => p
+      ..moveTo(86, 140)
+      ..cubicTo(110, 108, 136, 82, 164, 82)
+      ..cubicTo(184, 82, 189, 108, 187, 132)
+      ..close(),
+  );
+  c.shape(
+    Ink.sand,
+    (p) => p
+      ..moveTo(162, 82)
+      ..cubicTo(166, 94, 138, 94, 134, 104)
+      ..cubicTo(132, 110, 142, 112, 144, 120)
+      ..lineTo(160, 120)
+      ..cubicTo(158, 110, 146, 108, 150, 103)
+      ..cubicTo(156, 97, 174, 94, 169, 82)
+      ..close(),
+  );
+}
+
+/// The near hill, with the path running down onto the page, and flowers.
+void _nearHill(Canvas c) {
+  final near = Path()
+    ..moveTo(12, 136)
+    ..cubicTo(18, 112, 56, 104, 92, 110)
+    ..cubicTo(130, 114, 168, 112, 188, 138)
+    ..cubicTo(160, 134, 124, 134, 100, 144)
+    ..cubicTo(76, 134, 42, 132, 12, 136)
+    ..close();
+  c.drawPath(near, fill(Ink.leaf));
+  // The path: over the hill, down onto the page and out of the book.
+  c.shape(
+    Ink.sandDark,
+    (p) => p
+      ..moveTo(142, 113)
+      ..cubicTo(140, 126, 88, 122, 84, 136)
+      ..cubicTo(80, 150, 108, 152, 104, 173)
+      ..lineTo(148, 164)
+      ..cubicTo(150, 146, 118, 146, 122, 137)
+      ..cubicTo(126, 128, 160, 128, 162, 116)
+      ..close(),
+  );
+  c.moved(
+    -3,
+    -1,
+    () => c.shape(
+      Ink.sand,
+      (p) => p
+        ..moveTo(144, 114)
+        ..cubicTo(140, 126, 88, 122, 84, 136)
+        ..cubicTo(80, 150, 108, 152, 104, 172)
+        ..lineTo(147, 163)
+        ..cubicTo(148, 146, 118, 146, 122, 137)
+        ..cubicTo(126, 128, 160, 128, 162, 116)
+        ..close(),
+    ),
+  );
+  // Flowers and grass.
+  for (final (x, y, color) in const [
+    (46.0, 122.0, Ink.straw),
+    (168.0, 126.0, Ink.coral),
+    (60.0, 130.0, Ink.coral),
+  ]) {
+    c.stroke([Offset(x, y + 6), Offset(x, y)], 2, Ink.leafDark);
+    c.oval(x, y - 1, 6.5, 6.5, color);
+  }
+}
+
+/// Christian from The Pilgrim's Progress: in patched clothes, the burden roped
+/// to his back and the book in his hand, on his way to the narrow gate.
+void paintChristenreis(Canvas c, double t) {
+  // The light he was told to keep his eye on, behind the gate.
+  final glow = 1 + wave(t, 5) * 0.04;
+  c.oval(165, 52, 66 * glow, 66 * glow, Ink.strawLight.withValues(alpha: 0.42));
+  for (var i = -2; i <= 2; i++) {
+    final near = 38 + wave(t, 3.6, i * 0.14) * 1.5,
+        far = near + (i % 2 == 0 ? 8 : 5);
+    final sin = math.sin(i * 0.5 - 0.3), cos = math.cos(i * 0.5 - 0.3);
+    c.stroke(
+      [
+        Offset(165 + sin * near, 54 - cos * near),
+        Offset(165 + sin * far, 54 - cos * far),
+      ],
+      4.4,
+      Ink.straw,
+    );
+  }
+  c.moved(wave(t, 16) * 7, 0, () {
+    c.oval(28, 47, 20, 15, Ink.blueLight);
+    c.oval(41, 42, 25, 23, Ink.blueLight);
+    c.oval(54, 48, 18, 14, Ink.blueLight);
+    c.box(18, 45, 46, 10, 5, Ink.blueLight);
+  });
+
+  _openBook(c);
+
+  // The narrow gate on the far hill, standing ajar.
+  c.shape(
+    Ink.stone,
+    (p) => p
+      ..moveTo(148, 102)
+      ..lineTo(148, 52)
+      ..cubicTo(148, 28, 183, 28, 183, 52)
+      ..lineTo(183, 102)
+      ..close(),
+  );
+  c.shape(
+    Ink.stoneDark,
+    (p) => p
+      ..moveTo(176, 102)
+      ..lineTo(176, 52)
+      ..cubicTo(176, 42, 171, 35, 164, 34)
+      ..cubicTo(175, 33, 183, 40, 183, 52)
+      ..lineTo(183, 102)
+      ..close(),
+  );
+  c.shape(
+    Ink.strawLight,
+    (p) => p
+      ..moveTo(155, 102)
+      ..lineTo(155, 54)
+      ..cubicTo(155, 40, 176, 40, 176, 54)
+      ..lineTo(176, 102)
+      ..close(),
+  );
+  c.shape(
+    Ink.woodDark,
+    (p) => p
+      ..moveTo(176, 102)
+      ..lineTo(176, 54)
+      ..quadraticBezierTo(175, 47, 169, 45)
+      ..lineTo(169, 102)
+      ..close(),
+  );
+  for (final (x, y, w) in const [(149.0, 60.0, 5.0), (150.0, 74.0, 4.0)]) {
+    c.stroke([Offset(x, y), Offset(x + w, y)], 2, Ink.stoneDark);
+  }
+
+  _farHill(c);
+  _nearHill(c);
+
+  // Christian, foot after foot, bent under what he carries.
+  final a = (t / 3 + 0.25) * 2 * math.pi;
+  final bob = math.cos(a * 2) * 1.1;
+  c.moved(4, bob, () {
+    Offset swing(Offset from, double angle, double length) => Offset(
+      from.dx + math.sin(angle) * length,
+      from.dy + math.cos(angle) * length,
+    );
+    void leg(double phase, Color cloth) {
+      final thigh = 0.05 + 0.4 * math.sin(phase);
+      final shin = thigh - (0.22 + 0.22 * math.cos(phase));
+      final knee = swing(const Offset(82, 118), thigh, 13),
+          ankle = swing(knee, shin, 12);
+      c.stroke([const Offset(82, 118), knee, ankle], 9, cloth);
+      c.turned(
+        ankle.dx,
+        ankle.dy,
+        -shin * 0.6,
+        () => c.box(ankle.dx - 5, ankle.dy - 1, 15, 7, 3.5, Ink.woodDark),
+      );
+    }
+
+    leg(a + math.pi, Ink.stoneDark);
+    // Staff in the far hand.
+    c.turned(114, 96, 0.08 + math.sin(a) * 0.08, () {
+      c.stroke(const [Offset(116, 54), Offset(116, 143)], 4.6, Ink.wood);
+      c.bend(
+        const Offset(88, 86),
+        const Offset(100, 92),
+        const Offset(114, 84),
+        9,
+        Ink.blueDark,
+      );
+      c.oval(116, 83, 10, 10, Ink.skinDark);
+    });
+    leg(a, Ink.stone);
+
+    // The burden, a full sack that rocks along.
+    c.turned(72, 100, math.sin(a) * 0.03, () {
+      c.shape(
+        Ink.wood,
+        (p) => p
+          ..moveTo(74, 66)
+          ..cubicTo(60, 52, 32, 58, 29, 82)
+          ..cubicTo(26, 104, 40, 117, 58, 115)
+          ..cubicTo(74, 114, 80, 104, 80, 90)
+          ..close(),
+      );
+      c.shape(
+        Ink.woodDark,
+        (p) => p
+          ..moveTo(29, 86)
+          ..cubicTo(27, 105, 40, 117, 58, 115)
+          ..cubicTo(74, 114, 80, 104, 80, 90)
+          ..cubicTo(72, 106, 44, 110, 29, 86)
+          ..close(),
+      );
+      // Its tied neck.
+      c.shape(
+        Ink.wood,
+        (p) => p
+          ..moveTo(50, 62)
+          ..lineTo(43, 49)
+          ..quadraticBezierTo(52, 52, 60, 47)
+          ..lineTo(58, 61)
+          ..close(),
+      );
+      c.stroke(const [Offset(48, 59), Offset(60, 58)], 4, Ink.creamDark);
+      // The ropes around it.
+      c.bend(
+        const Offset(46, 60),
+        const Offset(36, 86),
+        const Offset(47, 114),
+        3.4,
+        Ink.creamDark,
+      );
+      c.bend(
+        const Offset(29, 86),
+        const Offset(52, 92),
+        const Offset(80, 82),
+        3.4,
+        Ink.creamDark,
+      );
+    });
+
+    // The coat, frayed at the hem and patched.
+    c.shape(
+      Ink.blue,
+      (p) => p
+        ..moveTo(82, 74)
+        ..cubicTo(97, 74, 100, 84, 100, 96)
+        ..lineTo(103, 121)
+        ..lineTo(97, 126)
+        ..lineTo(92, 121)
+        ..lineTo(85, 127)
+        ..lineTo(79, 122)
+        ..lineTo(72, 126)
+        ..lineTo(65, 120)
+        ..lineTo(66, 92)
+        ..cubicTo(66, 80, 71, 74, 82, 74)
+        ..close(),
+    );
+    c.stroke(const [Offset(67, 107), Offset(101, 107)], 4, Ink.woodDark);
+    c.turned(91, 115, -0.12, () => c.box(87, 111, 9, 9, 1.5, Ink.straw));
+    // The strap that holds the burden.
+    c.bend(
+      const Offset(76, 75),
+      const Offset(95, 82),
+      const Offset(84, 104),
+      3.6,
+      Ink.creamDark,
+    );
+
+    // Head, eyes on the light.
+    c.turned(
+      86,
+      76,
+      wave(t, 5.2) * 0.03,
+      () => c.scaled(86, 76, 0.78, 0.78, () {
+        const x = 89.0, y = 50.0;
+        skull(c, x, y, Ink.skin, Ink.skinDark);
+        // Hair at the back and a full beard.
+        c.shape(
+          Ink.hair,
+          (p) => p
+            ..moveTo(x - 9, y - 18)
+            ..cubicTo(x - 27, y - 18, x - 27, y + 10, x - 18, y + 20)
+            ..lineTo(x - 4, y + 24)
+            ..lineTo(x - 9, y + 2)
+            ..close(),
+        );
+        c.shape(
+          Ink.hair,
+          (p) => p
+            ..moveTo(x - 15, y + 2)
+            ..cubicTo(x - 18, y + 22, x - 4, y + 32, x + 6, y + 32)
+            ..cubicTo(x + 18, y + 32, x + 23, y + 18, x + 20, y + 7)
+            ..quadraticBezierTo(x + 10, y + 12, x + 1, y + 9)
+            ..quadraticBezierTo(x - 6, y + 7, x - 8, y)
+            ..close(),
+        );
+        c.oval(x - 13, y + 3, 9, 12, Ink.skinDark);
+        face(
+          c,
+          x,
+          y,
+          blink(t),
+          Ink.skinDark,
+          Ink.hair,
+          lookX: 0.9,
+          lookY: -0.4,
+          lift: 1,
+          browWidth: 3.6,
+        );
+        // Hat with a worn brim.
+        c.shape(
+          Ink.woodDark,
+          (p) => p
+            ..moveTo(x - 18, y - 15)
+            ..cubicTo(x - 19, y - 42, x + 18, y - 44, x + 18, y - 17)
+            ..close(),
+        );
+        c.stroke(const [Offset(x - 17, y - 18), Offset(x + 17, y - 19)], 5, Ink.coralDark);
+        c.bend(
+          const Offset(x - 27, y - 11),
+          const Offset(x, y - 17),
+          const Offset(x + 28, y - 15),
+          6.5,
+          Ink.woodDark,
+        );
+      }),
+    );
+
+    // Near arm with the book.
+    c.turned(80, 86, -math.sin(a + math.pi) * 0.06, () {
+      c.turned(104, 98, -0.16, () {
+        c.box(97, 87, 19, 23, 2.5, Ink.coralDark);
+        c.box(99, 88.5, 16, 20, 1.5, Ink.cream);
+        c.box(96, 86, 16.5, 23, 2.5, Ink.coral);
+        c.stroke(const [Offset(104.5, 91), Offset(104.5, 101)], 2.2, Ink.strawLight);
+        c.stroke(const [Offset(101.5, 94), Offset(107.5, 94)], 2.2, Ink.strawLight);
+      });
+      c.bend(
+        const Offset(78, 86),
+        const Offset(74, 104),
+        const Offset(95, 105),
+        9.5,
+        Ink.blueDark,
+      );
+      c.oval(98, 105, 10, 9.5, Ink.skin);
+      c.turned(79, 95, 0.2, () => c.box(75, 91, 8, 8, 1.5, Ink.leaf));
+    });
   });
 }
 
