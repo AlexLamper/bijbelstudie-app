@@ -5,6 +5,7 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../../core/notifications/notification_scheduler.dart';
 import '../../../core/router/app_router.dart';
 import '../present/daily_goal_providers.dart';
 
@@ -124,6 +125,10 @@ class ReadingClock with WidgetsBindingObserver {
   void _flush() {
     try {
       unawaited(_ref.read(dailyGoalProvider.notifier).flush());
+      // Tonight's reminder is about these minutes.
+      _ref
+          .read(notificationReschedulerProvider)
+          .requestReschedule(contentChanged: false);
     } catch (_) {}
   }
 }

@@ -9,6 +9,7 @@ import '../../../core/router/app_router.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
 import '../../ai/present/ai_disclaimer.dart';
+import '../../learn/data/learn_repository.dart';
 import '../../study/present/study_pane_controller.dart';
 import 'guide_cues.dart';
 import 'guide_hand.dart';
@@ -136,10 +137,14 @@ mixin _Following<T extends ConsumerStatefulWidget> on ConsumerState<T> {
     WidgetsBinding.instance.addPostFrameCallback((_) => _measure());
   }
 
-  GuideView viewOf(StudyPaneState pane) => GuideView(
+  GuideView viewOf(StudyPaneState pane, {String? following}) => GuideView(
     onStudy: _path == '/study',
     showMaterials: pane.showMaterials,
     materialsTab: pane.materialsTab,
+    onLearn: _path == '/studies',
+    learnPath: _rects[TourAnchorIds.learnBanner] != null,
+    learnChoice: _rects[TourAnchorIds.learnChoice] != null,
+    following: following,
   );
 
   @override
@@ -213,6 +218,9 @@ class _GuideOverlayState extends ConsumerState<_GuideOverlay> with _Following {
   @override
   List<String> get followedAnchors => _cueAnchors;
 
+  /// What the Studie tab shows is read from which of these is there.
+  static const _learnAnchors = [TourAnchorIds.learnBanner, TourAnchorIds.learnChoice];
+
   @override
   void initState() {
     super.initState();
@@ -221,21 +229,33 @@ class _GuideOverlayState extends ConsumerState<_GuideOverlay> with _Following {
   }
 
   /// Puts the app where the step starts: on the Bijbel tab, on the side of
-  /// `/study` the step is about. Called from a post-frame callback - it
+  /// `/study` the step is about, or on the Studie tab's path or choice. Called from a post-frame callback - it
   /// navigates and writes to providers, neither of which may happen in build.
   void _syncToStep(GuideStep step) {
     final router = ref.read(routerProvider);
-    if (router.state.uri.path != '/study') router.go('/study');
-    final pane = ref.read(studyPaneProvider);
-    if (pane.showMaterials != step.onStudyPane) {
-      ref
-          .read(studyPaneProvider.notifier)
-          .apply(showMaterials: step.onStudyPane);
+    if (step.onLearn) {
+      // A chapter's card that is already open is where the next step happens.
+      final covered =
+          ref.read(tourControllerProvider).surface != GuideSurface.none;
+      if (!covered && router.state.uri.path != '/studies') {
+        router.go('/studies');
+      }
+      ref.read(guideLearnRequestProvider.notifier).ask(step.id);
+    } else {
+      if (router.state.uri.path != '/study') router.go('/study');
+      final pane = ref.read(studyPaneProvider);
+      if (pane.showMaterials != step.onStudyPane) {
+        ref
+            .read(studyPaneProvider.notifier)
+            .apply(showMaterials: step.onStudyPane);
+      }
     }
     _scrolledTo = null;
     _settle?.cancel();
     setState(() => _settling = true);
-    _settle = Timer(const Duration(milliseconds: 700), () {
+    // The Studie tab may still have to load its path.
+    final wait = Duration(milliseconds: step.onLearn ? 2500 : 700);
+    _settle = Timer(wait, () {
       if (mounted) setState(() => _settling = false);
     });
   }
@@ -252,7 +272,10 @@ class _GuideOverlayState extends ConsumerState<_GuideOverlay> with _Following {
       try {
         await Scrollable.ensureVisible(
           context,
-          alignmentPolicy: ScrollPositionAlignmentPolicy.keepVisibleAtStart,
+          // The button of a card is below the fold, a verse above it.
+          alignmentPolicy: id == TourAnchorIds.learnStart
+              ? ScrollPositionAlignmentPolicy.keepVisibleAtEnd
+              : ScrollPositionAlignmentPolicy.keepVisibleAtStart,
           duration: const Duration(milliseconds: 220),
           curve: Curves.easeOutCubic,
         );
@@ -282,7 +305,13 @@ class _GuideOverlayState extends ConsumerState<_GuideOverlay> with _Following {
     }
 
     final pane = ref.watch(studyPaneProvider);
-    var cue = cueFor(guide, viewOf(pane));
+    final view = viewOf(
+      pane,
+      following: step.id == GuideStepId.chapter
+          ? ref.watch(learnStateProvider).value?.study?.shortName
+          : null,
+    );
+    var cue = cueFor(guide, view);
     if (cue.needsReturn && _settling) {
       // Say what the step will ask once the screen is there.
       cue = cueFor(
@@ -291,17 +320,26 @@ class _GuideOverlayState extends ConsumerState<_GuideOverlay> with _Following {
           onStudy: true,
           showMaterials: step.onStudyPane,
           materialsTab: pane.materialsTab,
+          onLearn: true,
         ),
       );
     }
-    if (!_sameAnchors(cue.anchors, _cueAnchors)) {
-      _cueAnchors = cue.anchors;
+    final follow = step.onLearn
+        ? [
+            ...cue.anchors,
+            for (final id in _learnAnchors)
+              if (!cue.anchors.contains(id)) id,
+          ]
+        : cue.anchors;
+    if (!_sameAnchors(follow, _cueAnchors)) {
+      _cueAnchors = follow;
       _scrolledTo = null;
       measureSoon();
     }
-    if (cue.anchors.contains(TourAnchorIds.firstVerse) && _scrolledTo == null) {
+    for (final id in const [TourAnchorIds.firstVerse, TourAnchorIds.learnStart]) {
+      if (!cue.anchors.contains(id) || _scrolledTo != null) continue;
       WidgetsBinding.instance.addPostFrameCallback((_) {
-        if (mounted) _ensureVisible(TourAnchorIds.firstVerse);
+        if (mounted) _ensureVisible(id);
       });
     }
     final target = cue.gesture == GuideGesture.none
@@ -320,6 +358,18 @@ class _GuideOverlayState extends ConsumerState<_GuideOverlay> with _Following {
         keyboard ||
         guide.surface != GuideSurface.none ||
         (point != null && point.dy > media.size.height * 0.58);
+
+    if (step.onLearn && guide.surface == GuideSurface.none) {
+      // Until the tab shows something, there is nothing to say about it - and
+      // a reader without a study gets the choice screen at once, which takes
+      // the guide past the step about the path.
+      final arriving =
+          !view.onLearn ||
+          !(view.learnPath || view.learnChoice) ||
+          step.id == GuideStepId.choose && view.learnChoice;
+      // Someone typing a book needs the room for what is found.
+      if (_settling && arriving || keyboard) return const SizedBox.shrink();
+    }
 
     final card = _GuideCard(
       guide: guide,
@@ -643,6 +693,14 @@ class _GuideTipLayerState extends ConsumerState<_GuideTipLayer>
     }
 
     // A tip goes the moment the reader does what it suggests.
+    ref.listen(
+      tourControllerProvider.select((g) => g.learnSheets.isNotEmpty),
+      (_, open) {
+        if (open && ref.read(guideTipsProvider).showing == GuideStepId.chapter) {
+          ref.read(guideTipsProvider.notifier).dismiss();
+        }
+      },
+    );
     ref.listen(tourControllerProvider.select((g) => g.sheetOpen), (_, open) {
       final showing = ref.read(guideTipsProvider).showing;
       if (open &&

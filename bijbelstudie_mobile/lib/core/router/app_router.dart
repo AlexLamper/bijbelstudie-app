@@ -559,10 +559,13 @@ final routerProvider = Provider<GoRouter>((ref) {
           // classic one.
           return state.uri.queryParameters['uitleg'] == '1'
               ? ChapterLessonScreen(chapterKey: key, initialStep: step)
-              : LeerpadChapterScreen(
+              : GuideSignalOnOpen(
                   key: ValueKey('leerpad:$key'),
-                  chapterKey: key,
-                  initialStep: step,
+                  signal: GuideSignal.chapterLessonOpened,
+                  child: LeerpadChapterScreen(
+                    chapterKey: key,
+                    initialStep: step,
+                  ),
                 );
         },
       ),

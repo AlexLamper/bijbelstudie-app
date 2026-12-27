@@ -1,6 +1,5 @@
 import 'dart:async';
 import 'dart:convert';
-import 'dart:io' show File;
 import 'dart:ui' show Color, DartPluginRegistrant;
 
 import 'package:flutter/foundation.dart';
@@ -63,11 +62,10 @@ enum NotifType {
   /// and no toggle of its own: it is a win-back nudge and rides the ones
   /// `dormant` already has. The name is a stored id and stays.
   treeWilting,
-  /// The morning slot (DAILY_HABIT_PLAN.md §1): today's task as the title, the
-  /// day's verse as the body. One one-shot per date, 14 days ahead.
+  /// The day's text, once a day at the time the reader chose. One one-shot per
+  /// date, 14 days ahead. (The name is from when it was the morning slot.)
   morning,
-  /// The evening slot: only on a day the app was not opened. Today's is
-  /// cancelled the moment the app opens; tomorrow's and later stay armed.
+  /// The evening: the daily goal or the streak, never both (`EveningFacts`).
   evening,
 
   // ── Vriendenkring (SOCIAL_NOTIFICATIONS) ─────────────────────────────────
@@ -158,6 +156,9 @@ extension NotifTypeX on NotifType {
     NotifType.postComment => false,
     _ => true,
   };
+
+  /// The ones with "Later vandaag" and "Openen" under them.
+  bool get hasActions => isCapped || this == NotifType.evening;
 
   /// Higher wins when two candidates want the same day (§4.4).
   ///
@@ -625,8 +626,8 @@ class NotificationService {
   static final _channels = <AndroidNotificationChannel>[
     AndroidNotificationChannel(
       'daily',
-      'Ochtend en avond',
-      description: 'Je taak van vandaag en de tekst van de dag',
+      'Dagtekst en dagdoel',
+      description: 'De tekst van de dag, en je dagdoel of je reeks',
       importance: Importance.defaultImportance,
     ),
     AndroidNotificationChannel(
@@ -769,17 +770,11 @@ class NotificationService {
     return midnight.add(Duration(days: 1, minutes: quiet.endMinutes));
   }
 
-  /// [imagePath], when given, is a picture on disk (the day's photo, see
-  /// `notification_art.dart`), shown as Android's big picture; iOS gets it
-  /// through [iosAttachmentPath].
-  ///
-  /// [iosAttachmentPath] must be a file used by this one notification only:
-  /// iOS moves an attachment into its own store when it is scheduled.
+  /// [body] is what Android folds out when the text is longer than a line.
   static NotificationDetails detailsFor(
     NotifType type, {
     bool withActions = true,
-    String? imagePath,
-    String? iosAttachmentPath,
+    String? body,
   }) {
     final android = AndroidNotificationDetails(
       type.channelId,
@@ -792,13 +787,8 @@ class NotificationService {
           type == NotifType.milestone ? Importance.high : Importance.defaultImportance,
       priority:
           type == NotifType.milestone ? Priority.high : Priority.defaultPriority,
-      styleInformation: imagePath == null
-          ? null
-          : BigPictureStyleInformation(
-              FilePathAndroidBitmap(imagePath),
-              hideExpandedLargeIcon: true,
-            ),
-      actions: withActions && type.isCapped
+      styleInformation: body == null ? null : BigTextStyleInformation(body),
+      actions: withActions && type.hasActions
           ? const [
               AndroidNotificationAction(kActionLater, 'Later vandaag'),
               // Without showsUserInterface the tap goes to a background
@@ -809,33 +799,9 @@ class NotificationService {
           : null,
     );
     final ios = DarwinNotificationDetails(
-      categoryIdentifier: withActions && type.isCapped ? _engagementCategory : null,
-      attachments: iosAttachmentPath == null
-          ? null
-          : [DarwinNotificationAttachment(iosAttachmentPath)],
+      categoryIdentifier: withActions && type.hasActions ? _engagementCategory : null,
     );
     return NotificationDetails(android: android, iOS: ios);
-  }
-
-  /// A private copy of [imagePath] for one iOS notification, or null (not
-  /// iOS, no image, or the copy failed - the notification then goes without).
-  String? _iosAttachmentCopy(String? imagePath, int id) {
-    if (imagePath == null || defaultTargetPlatform != TargetPlatform.iOS) return null;
-    try {
-      final src = File(imagePath);
-      if (!src.existsSync()) return null;
-      final name = src.uri.pathSegments.last;
-      final dot = name.lastIndexOf('.');
-      final ext = dot > 0 ? name.substring(dot) : '.jpg';
-      // Same folder as the art, so `NotificationArt.sweep` clears leftovers.
-      final dest =
-          '${src.parent.path}/att-$id-${DateTime.now().microsecondsSinceEpoch}$ext';
-      src.copySync(dest);
-      return dest;
-    } catch (e) {
-      debugPrint('[Notifications] attachment copy failed: $e');
-      return null;
-    }
   }
 
   String _payload(NotifType type, RenderedVariant variant, String deepLink) =>
@@ -855,7 +821,6 @@ class NotificationService {
     RenderedVariant variant, {
     required String deepLink,
     int slot = 0,
-    String? imagePath,
   }) async {
     await initialise();
     if (kIsWeb) return;
@@ -866,9 +831,7 @@ class NotificationService {
       variant.title,
       variant.body,
       when,
-      detailsFor(type,
-          imagePath: imagePath,
-          iosAttachmentPath: _iosAttachmentCopy(imagePath, id)),
+      detailsFor(type, body: variant.body),
       androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
       uiLocalNotificationDateInterpretation:
           UILocalNotificationDateInterpretation.absoluteTime,
@@ -906,7 +869,6 @@ class NotificationService {
     RenderedVariant variant, {
     required String deepLink,
     int slot = 0,
-    String? imagePath,
   }) async {
     await initialise();
     if (kIsWeb) return;
@@ -916,24 +878,9 @@ class NotificationService {
       id,
       variant.title,
       variant.body,
-      detailsFor(type,
-          withActions: false,
-          imagePath: imagePath,
-          iosAttachmentPath: _iosAttachmentCopy(imagePath, id)),
+      detailsFor(type, withActions: false, body: variant.body),
       payload: _payload(type, variant, deepLink),
     );
-  }
-
-  /// Drops one date's evening slot (the app was opened that day). Cheap and
-  /// independent of the scheduler, so it runs the moment the app comes up.
-  Future<void> cancelEveningOn(DateTime localDate) async {
-    await initialise();
-    if (kIsWeb) return;
-    final ids = NotifType.evening.idRange;
-    final epochDay = DateTime.utc(localDate.year, localDate.month, localDate.day)
-            .millisecondsSinceEpoch ~/
-        Duration.millisecondsPerDay;
-    await _plugin.cancel(ids[epochDay % ids.length]);
   }
 
   Future<void> cancelType(NotifType type) async {

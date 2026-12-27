@@ -34,12 +34,27 @@ class GuideView {
     required this.onStudy,
     required this.showMaterials,
     required this.materialsTab,
+    this.onLearn = false,
+    this.learnPath = false,
+    this.learnChoice = false,
+    this.following,
   });
 
   /// `/study` - the Bijbel tab - is the current route.
   final bool onStudy;
   final bool showMaterials;
   final int materialsTab;
+
+  /// `/studies` - the Studie tab - is the current route.
+  final bool onLearn;
+
+  /// What that tab shows: the path with its banner, or the choice screen.
+  /// Neither while it is still loading.
+  final bool learnPath;
+  final bool learnChoice;
+
+  /// The book on the reader's path.
+  final String? following;
 }
 
 class GuideCopy {
@@ -52,6 +67,10 @@ class GuideCopy {
     GuideStepId.swipe => 'Veeg naar de studie',
     GuideStepId.ask => 'Vraag het de assistent',
     GuideStepId.study => 'Open de uitleg bij een vers',
+    GuideStepId.choose => 'Dit is je pad',
+    GuideStepId.single => 'Kies wat je wilt studeren',
+    GuideStepId.chapter => 'Kies een hoofdstuk',
+    GuideStepId.lesson => 'Start je les',
   };
 
   static String task(GuideTask task) => switch (task) {
@@ -64,7 +83,7 @@ class GuideCopy {
     GuideTask.openStudy => 'Kies Commentaar, Grondtekst of Kruisverwijzingen',
   };
 
-  static String success(GuideStepId step, {required bool fallback}) {
+  static String success(GuideStepId step, {required bool fallback, String? following}) {
     if (fallback) {
       return switch (step) {
         GuideStepId.ask =>
@@ -86,6 +105,11 @@ class GuideCopy {
             'antwoord rustig en tik dan op Volgende.',
       GuideStepId.study =>
         'Gelukt! Zo open je bij elk vers de uitleg die erbij hoort.',
+      GuideStepId.chapter =>
+        'Gelukt! Zo begin je aan één hoofdstuk.'
+            '${following == null ? '' : ' Je pad in $following blijft staan waar het was.'}',
+      // These go on by themselves and never say so.
+      GuideStepId.choose || GuideStepId.single || GuideStepId.lesson => '',
     };
   }
 
@@ -104,13 +128,20 @@ GuideCue cueFor(GuideState state, GuideView view) {
   final step = state.step;
   if (step == null) return const GuideCue(text: '');
   if (state.stepDone) {
-    return GuideCue(text: GuideCopy.success(step.id, fallback: state.fallback));
+    return GuideCue(
+      text: GuideCopy.success(
+        step.id,
+        fallback: state.fallback,
+        following: view.following,
+      ),
+    );
   }
 
   final surface = state.surface;
   if (surface == GuideSurface.noteEditor) {
     return const GuideCue(text: 'Typ een paar woorden en tik op Opslaan.');
   }
+  if (step.onLearn) return _learnCue(step.id, surface, view);
   final away = !view.onStudy || view.showMaterials != step.onStudyPane;
   // A sheet can be up over any screen; what is in it decides the cue below.
   if (away && surface == GuideSurface.none) {
@@ -204,7 +235,74 @@ GuideCue cueFor(GuideState state, GuideView view) {
         gesture: GuideGesture.longPress,
         anchors: [TourAnchorIds.firstVerse, TourAnchorIds.readerText],
       );
+
+    case GuideStepId.choose:
+    case GuideStepId.single:
+    case GuideStepId.chapter:
+    case GuideStepId.lesson:
+      return _learnCue(step.id, surface, view);
   }
+}
+
+/// The steps on the Studie tab. What is open decides more than the step does,
+/// so a step that was skipped leaves the next one something to do.
+GuideCue _learnCue(GuideStepId step, GuideSurface surface, GuideView view) {
+  switch (surface) {
+    case GuideSurface.chapterCard:
+      return const GuideCue(
+        text: 'Tik op Start. In de les vind je bovenin het notitieboekje, en '
+            'soms een onderstreept woord of bolletje met extra uitleg.',
+        gesture: GuideGesture.tap,
+        anchors: [TourAnchorIds.learnStart],
+      );
+    case GuideSurface.chapters:
+      return const GuideCue(text: 'Tik op het nummer van het hoofdstuk.');
+    case GuideSurface.book:
+      return const GuideCue(
+        text: 'Tik op Kies een hoofdstuk.',
+        gesture: GuideGesture.tap,
+        anchors: [TourAnchorIds.learnBookChapters],
+      );
+    case GuideSurface.none:
+    case GuideSurface.sheet:
+    case GuideSurface.noteEditor:
+      break;
+  }
+  if (!view.onLearn) {
+    return const GuideCue(
+      text: 'Ga terug naar Studie om verder te oefenen.',
+      needsReturn: true,
+    );
+  }
+  if (step == GuideStepId.choose) {
+    return const GuideCue(
+      text: 'Elke knop is een les over één hoofdstuk. De groene balk laat zien '
+          'waar je bent. Tik erop om iets anders te kiezen.',
+      gesture: GuideGesture.tap,
+      anchors: [TourAnchorIds.learnBanner],
+    );
+  }
+  if (view.learnPath && !view.learnChoice) {
+    // Went back to the path, or put a whole book on it.
+    return const GuideCue(
+      text: 'Tik op de groene balk om verder te oefenen.',
+      gesture: GuideGesture.tap,
+      anchors: [TourAnchorIds.learnBanner],
+    );
+  }
+  if (step == GuideStepId.single) {
+    return const GuideCue(
+      text: 'Een heel boek, les voor les. Of één hoofdstuk, gewoon tussendoor. '
+          'Tik op Eén hoofdstuk.',
+      gesture: GuideGesture.tap,
+      anchors: [TourAnchorIds.learnSingle],
+    );
+  }
+  return const GuideCue(
+    text: 'Tik op een boek, bijvoorbeeld Genesis. Dan zie je alle hoofdstukken.',
+    gesture: GuideGesture.tap,
+    anchors: [TourAnchorIds.learnGenesis],
+  );
 }
 
 /// The one-time tip for a step the reader skipped, shown the next time they
@@ -234,10 +332,21 @@ GuideCue tipFor(GuideStepId step) => switch (step) {
     gesture: GuideGesture.longPress,
     anchors: [TourAnchorIds.firstVerse, TourAnchorIds.readerText],
   ),
+  // One tip for the whole part on the Studie tab: see [GuideStep.tip].
+  GuideStepId.choose ||
+  GuideStepId.single ||
+  GuideStepId.chapter ||
+  GuideStepId.lesson => const GuideCue(
+    text: 'Tip: hier kun je ook één los hoofdstuk bestuderen. Je pad blijft '
+        'gewoon staan.',
+    gesture: GuideGesture.tap,
+    anchors: [TourAnchorIds.learnBanner],
+  ),
 };
 
 /// Whether [step]'s tip belongs on what is showing now.
 bool tipFits(GuideStepId step, GuideView view) {
+  if (kGuideSteps.any((s) => s.id == step && s.onLearn)) return view.onLearn;
   if (!view.onStudy) return false;
   return switch (step) {
     GuideStepId.ask => view.showMaterials,

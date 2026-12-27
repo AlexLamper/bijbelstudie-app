@@ -4,22 +4,20 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../features/premium/present/pro_access_provider.dart';
 import '../../features/premium/present/promo_moments.dart';
-import 'package:flutter_riverpod/misc.dart' show ProviderListenable;
 import 'package:timezone/timezone.dart' as tz;
 
 import '../../features/auth/domain/display_name.dart';
 import '../../features/auth/present/auth_controller.dart' show authStorageProvider;
+import '../../features/daily_goal/data/daily_goal_repository.dart';
+import '../../features/daily_goal/domain/daily_goal.dart';
+import '../../features/daily_goal/present/daily_goal_providers.dart';
 import '../../features/dashboard/data/daily_verse_store.dart';
 import '../../features/dashboard/data/dashboard_models.dart';
 import '../../features/dashboard/present/dashboard_providers.dart';
 import '../../features/feedback/data/review_prompt.dart';
-import '../../features/progress_tree/present/progress_tree_providers.dart';
 import '../../features/settings/data/notification_prefs.dart';
 import '../../features/studies/data/enrollment_models.dart';
-import '../../features/studies/data/enrollment_repository.dart';
-import '../../features/studies/data/study_models.dart';
 import '../../features/studies/data/study_plan_store.dart';
-import '../../features/studies/present/studies_providers.dart';
 import '../analytics/analytics.dart';
 import '../config/preview_config.dart';
 import 'daily_slots.dart';
@@ -167,7 +165,6 @@ class Candidate {
     required this.variant,
     required this.deepLink,
     this.slot = 0,
-    this.immediate = false,
   });
 
   final NotifType type;
@@ -175,19 +172,6 @@ class Candidate {
   final RenderedVariant variant;
   final String deepLink;
   final int slot;
-
-  /// `showNow` instead of `zonedSchedule` (weeklyGoal "met").
-  final bool immediate;
-}
-
-/// Whole hours from [when] to the end of its own calendar day, or null when
-/// the deadline is too far off to be worth a number.
-int? hoursToMidnight(DateTime when) {
-  final midnight =
-      DateTime(when.year, when.month, when.day).add(const Duration(days: 1));
-  final left = midnight.difference(when);
-  if (left.inMinutes <= 0 || left.inHours >= 12) return null;
-  return left.inHours;
 }
 
 /// The one place the daily total is enforced (DAILY_HABIT_PLAN.md §1): per
@@ -303,35 +287,14 @@ class NotificationRescheduler {
   }
 }
 
-/// What the scheduler reads from the network-backed providers, resolved (not
-/// peeked at) before anything is cancelled.
-class SchedulerInputs {
-  const SchedulerInputs({
-    required this.enrollments,
-    required this.plans,
-    required this.curated,
-    required this.dashboard,
-  });
-
-  final Map<String, StudyEnrollment> enrollments;
-  final Map<String, StudyPlan> plans;
-  final List<CuratedStudy> curated;
-  final DashboardData? dashboard;
-}
-
-/// The single brain (§4.1). A pure function of cached enrollments + study plans
-/// + [RetentionStore] + [NotificationPrefs] + last [DashboardData]; produces a
-/// candidate list, applies the ladder, then cancel-then-schedules per type.
+/// Writes the reader's notifications: the day's text once a day at the time
+/// they chose, and in the evening at most one reminder - the daily goal or the
+/// streak (`EveningFacts`). Everything is cancelled and written again on every
+/// run, so a goal that was reached in the meantime takes its reminder away.
 class NotificationScheduler {
   static bool _running = false;
   static Ref? _queued;
   static bool _queuedRefresh = false;
-
-  /// When an empty enrollment list was last confirmed with the server; see
-  /// [loadInputs].
-  static DateTime? _emptyConfirmedAt;
-
-  static const _loadBudget = Duration(seconds: 10);
 
   /// Runs one recompute at a time. Launch, resume, the dashboard and every
   /// completion all ask for one, often together; overlapping runs would
@@ -373,169 +336,80 @@ class NotificationScheduler {
     _running = false;
     _queued = null;
     _queuedRefresh = false;
-    _emptyConfirmedAt = null;
   }
 
-  /// Cancels today's evening slot: the app is open, so the "not opened today"
-  /// nudge is moot. Called on launch and resume, before (and independent of)
-  /// the recompute, which then leaves today's evening out. Never throws.
-  static Future<void> cancelTodayEvening(Ref ref) async {
-    if (kIsWeb) return;
-    final now = DateTime.now();
-    try {
-      await ref.read(notificationServiceProvider).cancelEveningOn(now);
-    } catch (e) {
-      debugPrint('[Notifications] cancelling the evening slot failed: $e');
-    }
-    try {
-      await ref
-          .read(retentionStoreProvider.notifier)
-          .dropArmed(NotifType.evening, retentionDayKey(now), now: now);
-    } catch (_) {}
-  }
-
-  /// The two daily slots for the next 14 local days (DAILY_HABIT_PLAN.md §1):
-  /// the morning at [NotificationPrefs.morningMinutes], the evening at
-  /// [NotificationPrefs.eveningMinutes] from tomorrow on (today the app is
-  /// open, which is exactly when the evening is not wanted). Both are kept out
-  /// of quiet hours on their own date, and an evening that would not come
-  /// after the morning is left out. Pure: no plugin, no network.
+  /// The day's text for the next 14 local days, and the evening of today and
+  /// tomorrow (a streak does not outlive that without the app being opened,
+  /// which runs this again). Pure: no plugin, no network.
   @visibleForTesting
   static List<Candidate> dailyCandidates({
     required NotificationPrefs prefs,
     required NotificationSchedule? schedule,
-    required LocalDailyFallback fallback,
+    required EveningFacts facts,
     Map<String, ScheduleVerse> localVerses = const {},
     required tz.TZDateTime now,
   }) {
     if (!prefs.masterEnabled) return const [];
-    final (:morningMin, :eveningMin) = slotMinutes(prefs, schedule?.habitMinutes);
+    final times = dailyTimes(
+      textMinutes: prefs.morningMinutes,
+      eveningMinutes: prefs.eveningMinutes,
+      quiet: prefs.quietHours,
+    );
     final snoozedUntil = prefs.snoozedUntilEpochMs;
-    bool open(tz.TZDateTime t) =>
-        t.isAfter(now) &&
-        (snoozedUntil == null || t.millisecondsSinceEpoch >= snoozedUntil);
-
     final out = <Candidate>[];
+    void add(NotifType type, DateTime date, int minutes, RenderedVariant line, String route) {
+      final when = tz.TZDateTime(
+          now.location, date.year, date.month, date.day, minutes ~/ 60, minutes % 60);
+      if (!when.isAfter(now)) return;
+      if (snoozedUntil != null && when.millisecondsSinceEpoch < snoozedUntil) return;
+      out.add(Candidate(
+        type: type,
+        when: when,
+        slot: dailySlotFor(date),
+        variant: line,
+        deepLink: route,
+      ));
+    }
+
     for (var offset = 0; offset < 14; offset++) {
       final date = DateTime(now.year, now.month, now.day + offset);
       final key = retentionDayKey(date);
-      final lines = dailyLinesFor(
-        day: schedule?.dayFor(key),
-        content: prefs.content,
-        fallback: fallback,
-        fallbackVerse: localVerses[key],
-        rotation: epochDayOf(date),
-      );
-      final slot = dailySlotFor(date);
-      tz.TZDateTime at(int minutes) => tz.TZDateTime(
-          now.location, date.year, date.month, date.day, minutes ~/ 60, minutes % 60);
-
-      final morning = at(morningMin);
-      if (open(morning)) {
-        out.add(Candidate(
-          type: NotifType.morning,
-          when: morning,
-          slot: slot,
-          variant: lines.morning.variant,
-          deepLink: lines.morning.route,
-        ));
+      if (prefs.verseEnabled) {
+        add(NotifType.morning, date, times.text,
+            dayTextLine(schedule?.dayFor(key)?.verse ?? localVerses[key]), '/dashboard');
       }
-      if (offset > 0 && prefs.eveningEnabled && eveningMin > morningMin) {
-        final evening = at(eveningMin);
-        if (open(evening)) {
-          out.add(Candidate(
-            type: NotifType.evening,
-            when: evening,
-            slot: slot,
-            variant: lines.evening.variant,
-            deepLink: lines.evening.route,
-          ));
-        }
+      final evening = switch (offset) {
+        0 => facts.tonight,
+        1 => facts.tomorrow,
+        _ => null,
+      };
+      if (evening != null && prefs.eveningEnabled) {
+        add(NotifType.evening, date, times.evening, evening, '/read');
       }
     }
     return out;
   }
 
-  /// The two slot times, with "Op je eigen leestijd" applied: when the server
-  /// knows when this reader usually reads ([habitMinutes], already a little
-  /// before that time), the slot on that side of noon moves there - the
-  /// morning for a morning reader, the evening (if it is on) for everyone
-  /// else. Without a habit, or with the switch off, the reader's own times.
-  /// Both stay out of quiet hours.
-  @visibleForTesting
-  static ({int morningMin, int eveningMin}) slotMinutes(
-    NotificationPrefs prefs,
-    int? habitMinutes,
-  ) {
-    final quiet = prefs.quietHours;
-    var morningMin = clampDailyMinutes(prefs.morningMinutes, quiet);
-    var eveningMin = clampDailyMinutes(prefs.eveningMinutes, quiet);
-    final habit = prefs.smartTiming ? habitMinutes : null;
-    if (habit != null) {
-      final at = clampDailyMinutes(habit, quiet);
-      if (at < 12 * 60) {
-        morningMin = at;
-      } else if (prefs.eveningEnabled) {
-        eveningMin = at;
-      }
+  /// Today's minutes and the streak, from what this device holds.
+  static Future<EveningFacts> _eveningFacts(Ref ref) async {
+    final today = goalDayKey();
+    var progress = ref.read(dailyGoalProvider).progress;
+    if (!ref.read(dailyGoalProvider).loaded) {
+      final cached = await ref.read(dailyGoalRepositoryProvider).cached();
+      if (cached != null) progress = DailyGoalProgress(goal: cached);
     }
-    return (morningMin: morningMin, eveningMin: eveningMin);
-  }
-
-  /// The evening slot after a few quiet days. On every future day that is two
-  /// or more days after the last completion, if the reader does not come back,
-  /// that day's evening slot invites them back instead of naming the task, and
-  /// keeps the task's link. The morning keeps the verse. Pure.
-  @visibleForTesting
-  static List<Candidate> withComeBackEvenings(
-    List<Candidate> candidates, {
-    required String lastCompletionDay,
-    Map<String, String?> tokens = const {},
-  }) {
-    return [
-      for (final c in candidates)
-        if (c.type == NotifType.evening &&
-            retentionDayGap(lastCompletionDay, retentionDayKey(c.when)) >= 2)
-          Candidate(
-            type: c.type,
-            when: c.when,
-            slot: c.slot,
-            deepLink: c.deepLink,
-            variant: comeBackVariant(
-              retentionDayGap(lastCompletionDay, retentionDayKey(c.when)),
-              study: tokens['study'],
-            ),
-          )
-        else
-          c,
-    ];
-  }
-
-  /// The evening's words for a day [daysAway] after the last read. No
-  /// reproach, and never a growing count of days.
-  @visibleForTesting
-  static RenderedVariant comeBackVariant(int daysAway, {String? study}) {
-    if (daysAway <= 2) {
-      return const RenderedVariant(
-        variantId: 'tt1',
-        title: 'Even tijd voor de Bijbel?',
-        body: 'Twee dagen zonder lezen. Een paar verzen is genoeg om weer te beginnen.',
-      );
-    }
-    if (daysAway <= 4) {
-      final s = study?.trim();
-      return RenderedVariant(
-        variantId: 'tt2',
-        title: 'Even verder lezen?',
-        body: s != null && s.isNotEmpty
-            ? 'Verder met $s? Een paar minuten is genoeg.'
-            : 'Een paar minuten lezen is genoeg.',
-      );
-    }
-    return const RenderedVariant(
-      variantId: 'tt3',
-      title: 'Gods Woord ligt klaar',
-      body: 'Eén hoofdstuk is genoeg om de draad weer op te pakken.',
+    final goal = progress.goal.forDay(today);
+    final retention = ref.read(retentionStoreProvider);
+    final last = retention.lastCompletionDay;
+    final gap = last == null || last.isEmpty
+        ? null
+        : retentionDayGap(last, retentionDayKey());
+    return EveningFacts(
+      goalMinutes: goal.minutes,
+      secondsRead: goal.day == progress.goal.day ? progress.seconds : 0,
+      studiedToday: gap == 0,
+      streak: retention.localStreak,
+      daysSinceStudied: gap,
     );
   }
 
@@ -573,126 +447,14 @@ class NotificationScheduler {
     Ref ref,
     String? zone, {
     required bool force,
-    required String exclude,
   }) async {
     try {
       return await ref
           .read(notificationScheduleRepositoryProvider)
-          .load(timeZone: zone, force: force, exclude: exclude)
+          .load(timeZone: zone, force: force)
           .timeout(const Duration(seconds: 15));
     } catch (e) {
       debugPrint('[Notifications] schedule unavailable: $e');
-      return null;
-    }
-  }
-
-  static const _dailyTypes = {
-    NotifType.morning,
-    NotifType.evening,
-    // Retired; cancelled alongside so an upgrade never leaves one armed.
-    NotifType.studyReminder,
-    NotifType.dailyVerse,
-  };
-
-  /// Offline (enrollments unknown) but with a cached schedule: rewrites only
-  /// the daily slots and leaves every other one-shot as it is. Those still
-  /// count towards each day's total, so the cap holds. Only ever reached with
-  /// a session ([_recomputeOnce] checks first): signed out, the cached words
-  /// are someone else's.
-  static Future<void> _rewriteDailyOnly(
-    Ref ref,
-    NotificationService service,
-    NotificationPrefs prefs,
-    NotificationSchedule schedule,
-    tz.TZDateTime now, {
-    ReminderPolicy policy = ReminderPolicy.normal,
-  }) async {
-    final store = ref.read(retentionStoreProvider.notifier);
-    final candidates = dailyCandidates(
-      prefs: prefs,
-      schedule: schedule,
-      fallback: LocalDailyFallback.none,
-      localVerses: _localVerses(ref),
-      now: now,
-    );
-    final others = NotifType.values.toSet().difference(_dailyTypes);
-    final kept = applyRunBudget<Candidate>(
-      applyDailyCap(candidates,
-          used: await _withSnooze(store.usedByDay(now, stillArmed: others)),
-          maxPerDay: policy.dailyCap),
-      policy: policy,
-      now: now,
-      when: (c) => c.when,
-      counts: (c) => kReminderTypes.contains(c.type),
-    );
-    for (final type in _dailyTypes) {
-      await service.cancelType(type);
-    }
-    final armed = <({NotifType type, DateTime firesAt})>[];
-    for (final c in kept) {
-      if (await _write(service, c)) armed.add((type: c.type, firesAt: c.when));
-    }
-    await store.replaceArmed(armed, now: now, onlyTypes: _dailyTypes);
-  }
-
-  /// Awaits [future] with a subscription held open, so an auto-dispose
-  /// provider nobody is watching is not torn down mid-load.
-  static Future<T> _hold<T>(Ref ref, ProviderListenable<Future<T>> future) async {
-    final sub = ref.listen<Future<T>>(future, (_, _) {});
-    try {
-      return await sub.read().timeout(_loadBudget);
-    } finally {
-      sub.close();
-    }
-  }
-
-  /// Resolves everything the ladder needs, or null when it cannot be known.
-  ///
-  /// Null means "keep what is scheduled": the previous batch was built from
-  /// real data and stays right for up to two weeks, while cancelling on a
-  /// failed or slow load is what used to wipe every study reminder on a
-  /// launch without network.
-  @visibleForTesting
-  static Future<SchedulerInputs?> loadInputs(Ref ref) async {
-    try {
-      final plansCtl = ref.read(studyPlansProvider.notifier);
-      await plansCtl.loaded.timeout(_loadBudget);
-      final plans = ref.read(studyPlansProvider);
-
-      var enrollments = await _hold(ref, studyEnrollmentsProvider.future);
-      if (enrollments.isEmpty) {
-        // The provider maps a failed request to an empty map, which would read
-        // as "no study". Confirm with the repository, which throws instead;
-        // once per few minutes is plenty.
-        final confirmed = _emptyConfirmedAt;
-        if (confirmed == null ||
-            DateTime.now().difference(confirmed) > const Duration(minutes: 5)) {
-          final list = await ref
-              .read(enrollmentRepositoryProvider)
-              .list()
-              .timeout(_loadBudget);
-          enrollments = {for (final e in list) e.studyId: e};
-          if (list.isEmpty) _emptyConfirmedAt = DateTime.now();
-        }
-      } else {
-        _emptyConfirmedAt = null;
-      }
-
-      final curated = await _hold(ref, curatedStudiesProvider.future);
-
-      // Only the reader's first name comes from here: read it if a screen has
-      // it loaded, never start a request for it.
-      final dashboard =
-          ref.exists(dashboardProvider) ? ref.read(dashboardProvider).value : null;
-
-      return SchedulerInputs(
-        enrollments: enrollments,
-        plans: plans,
-        curated: curated,
-        dashboard: dashboard,
-      );
-    } catch (e) {
-      debugPrint('[Notifications] inputs unavailable, keeping schedule: $e');
       return null;
     }
   }
@@ -756,25 +518,12 @@ class NotificationScheduler {
     _reportEngagement(ref, engagement);
     final policy = engagement.policy;
 
-    final inputs = await loadInputs(ref);
     final schedule = await _loadSchedule(
       ref,
       service.localZoneName,
-      force: refreshContent && inputs != null,
-      exclude: prefs.content.excludeParam,
+      force: refreshContent,
     );
     await _verseLoaded(ref);
-    if (inputs == null) {
-      // Nothing known about the reader's studies: keep what is scheduled -
-      // unless the cached schedule lets the daily slots be rewritten (a
-      // settings change made offline, say).
-      if (schedule != null) {
-        await _rewriteDailyOnly(
-            ref, service, prefs, schedule, tz.TZDateTime.now(tz.local),
-            policy: policy);
-      }
-      return;
-    }
 
     // Timezone change -> wipe and re-derive everything against the new zone.
     final zone = service.localZoneName ?? DateTime.now().timeZoneName;
@@ -784,303 +533,13 @@ class NotificationScheduler {
     }
 
     final now = tz.TZDateTime.now(tz.local);
-
-    // ── Resolve the study we nudge for: most recently active enrollment ──
-    final enrollments = inputs.enrollments;
-    final plans = inputs.plans;
-    final curated = inputs.curated;
-    final dashboard = inputs.dashboard;
-
-    StudyEnrollment? enrollment;
-    for (final e in enrollments.values) {
-      if (e.isCompleted || !e.isActive) continue;
-      if (enrollment == null) {
-        enrollment = e;
-        continue;
-      }
-      final a = e.lastActivityAt ?? DateTime.fromMillisecondsSinceEpoch(0);
-      final b = enrollment.lastActivityAt ?? DateTime.fromMillisecondsSinceEpoch(0);
-      if (a.isAfter(b)) enrollment = e;
-    }
-
-    StudyPlan? plan;
-    for (final p in plans.values) {
-      if (!p.started) continue;
-      if (plan == null || (p.startedAt?.isAfter(plan.startedAt ?? DateTime(0)) ?? false)) {
-        plan = p;
-      }
-    }
-
-    final studyId = enrollment?.studyId ?? plan?.studyId;
-    CuratedStudy? study;
-    for (final s in curated) {
-      if (s.id == studyId) {
-        study = s;
-        break;
-      }
-    }
-
-    // No study running: the daily reminder is a reading reminder instead of
-    // nothing, on a plain daily cadence.
-    final reading = studyId == null;
-    final cadence = reading
-        ? const CadenceInfo(model: RetentionModel.dailyStreak)
-        : cadenceFrom(
-            rhythm: enrollment?.rhythm,
-            reminderDays: enrollment?.reminderDays ?? const [],
-            localCadence: plan?.cadence,
-            startedAt: enrollment?.startedAt ?? plan?.startedAt,
-          );
-
-    final resumeDay = enrollment?.currentLessonDay ??
-        _firstUndoneDay(study, plan) ??
-        1;
-    final deepLink = studyId == null
-        ? '/read'
-        : studyDeepLink(studyId, resumeDay, enrollment?.resumeStep);
-
-    final lessonTitle = study?.lessonForDay(resumeDay)?.title ??
-        (study != null ? 'les $resumeDay' : null);
-    final streak = ref.read(retentionStoreProvider).localStreak;
-    final tokens = <String, String?>{
-      'study': study?.title,
-      'lesson': lessonTitle,
-      'streak': streak > 0 ? '$streak' : null,
-      'name': dashboard == null
-          ? null
-          : displayFirstName(dashboard.name, dashboard.email),
-    };
-
-    final quiet = prefs.quietHours;
-    final candidates = <Candidate>[];
-    String? weekGoalCelebration;
-
-    // ── morning + evening (the two daily slots) ─────────────────────────
-    candidates.addAll(dailyCandidates(
+    final candidates = dailyCandidates(
       prefs: prefs,
       schedule: schedule,
-      fallback: studyId == null
-          ? LocalDailyFallback.none
-          : LocalDailyFallback(
-              studyTitle: study?.title,
-              lessonLabel: lessonTitle,
-              studyRoute: deepLink,
-            ),
+      facts: await _eveningFacts(ref),
       localVerses: _localVerses(ref),
       now: now,
-    ));
-
-    // ── the evening slot after a few quiet days ──────────────────────────
-    {
-      final progress = ref.exists(treeStateProvider)
-          ? ref.read(treeStateProvider).value
-          : null;
-      final lastDone = ref.read(retentionStoreProvider).lastCompletionDay;
-      if (prefs.enabledFor('treeWilting') &&
-          !(progress?.disabled ?? false) &&
-          lastDone != null &&
-          lastDone.isNotEmpty) {
-        final quieter = withComeBackEvenings(
-          candidates,
-          lastCompletionDay: lastDone,
-          tokens: tokens,
-        );
-        candidates
-          ..clear()
-          ..addAll(quieter);
-      }
-    }
-
-    final todayIsCadence = cadence.isCadenceDay(now);
-    final completionsThisWeek = store.completionsThisWeek;
-    final behindBy = cadence.weekGoalTarget - completionsThisWeek;
-
-    // ── streakAtRisk ─────────────────────────────────────────────────────
-    if (prefs.enabledFor('streakAtRisk') &&
-        !prefs.snoozedNow &&
-        todayIsCadence &&
-        !store.studiedToday) {
-      final atRisk = cadence.model == RetentionModel.dailyStreak
-          ? streak >= 2
-          : behindBy > 0 &&
-              cadence.cadenceDaysLeftThisWeek(now) <= behindBy;
-      if (atRisk) {
-        final target = (quiet.startMinutes - 30).clamp(0, 20 * 60 + 30);
-        final eveningMinutes = target < 20 * 60 + 30 ? target : 20 * 60 + 30;
-        final fire = tz.TZDateTime(
-            tz.local, now.year, now.month, now.day, eveningMinutes ~/ 60,
-            eveningMinutes % 60);
-        if (fire.isAfter(now)) {
-          candidates.add(Candidate(
-            type: NotifType.streakAtRisk,
-            when: fire,
-            deepLink: deepLink,
-            // A template that wants the hours and cannot have them falls
-            // through to the next in the pool.
-            variant: pickVariant(NotifType.streakAtRisk,
-                rotation: now.day,
-                tokens: {
-                  ...tokens,
-                  'hours': hoursToMidnight(fire)?.toString(),
-                }),
-          ));
-        }
-      }
-    }
-
-    // ── streakLost ───────────────────────────────────────────────────────
-    if (prefs.enabledFor('streakLost') &&
-        cadence.model == RetentionModel.dailyStreak) {
-      final last = ref.read(retentionStoreProvider).lastCompletionDay;
-      final prevStreak = ref.read(retentionStoreProvider).serverStreakSeen;
-      const graceDays = 1;
-      if (last != null &&
-          retentionDayGap(last, retentionDayKey(now)) > 1 + graceDays &&
-          (prevStreak >= 3 || streak >= 3) &&
-          !store.sentTypeOn(NotifType.streakLost, now)) {
-        final fire = service.clampToWaking(
-          service.nextInstanceOf(9, 0),
-          quiet,
-          NotifType.streakLost,
-        );
-        candidates.add(Candidate(
-          type: NotifType.streakLost,
-          when: fire,
-          deepLink: '/dashboard',
-          variant: pickVariant(NotifType.streakLost, rotation: now.day, tokens: tokens),
-        ));
-      }
-    }
-
-    // ── lessonHalfway ────────────────────────────────────────────────────
-    if (prefs.enabledFor('lessonHalfway') && enrollment != null && !store.studiedToday) {
-      final step = enrollment.currentStep;
-      final last = enrollment.lastActivityAt;
-      final ageHours = last == null ? null : now.difference(last).inHours;
-      final midLesson = step != StudyStep.intro && step != StudyStep.done;
-      if (midLesson && ageHours != null && ageHours >= 24 && ageHours <= 24 * 7) {
-        final fire = service.clampToWaking(
-          now.add(const Duration(hours: 26)),
-          quiet,
-          NotifType.lessonHalfway,
-        );
-        candidates.add(Candidate(
-          type: NotifType.lessonHalfway,
-          when: fire,
-          deepLink: deepLink,
-          variant: pickVariant(NotifType.lessonHalfway, rotation: now.day, tokens: tokens),
-        ));
-      }
-    }
-
-    // ── weeklyGoal ───────────────────────────────────────────────────────
-    if (prefs.enabledFor('weeklyGoal') && cadence.model == RetentionModel.weekGoal) {
-      if (completionsThisWeek >= cadence.weekGoalTarget) {
-        final celebrateId = 'weekgoal-${retentionWeekKey(now)}';
-        if (!store.hasMilestone(celebrateId)) {
-          weekGoalCelebration = celebrateId;
-          candidates.add(Candidate(
-            type: NotifType.weeklyGoal,
-            when: now,
-            immediate: true,
-            deepLink: '/dashboard',
-            variant: pickVariant(NotifType.weeklyGoal,
-                rotation: now.day,
-                weeklyGoalMet: true,
-                tokens: {
-                  ...tokens,
-                  'target': '${cadence.weekGoalTarget}',
-                  'done': '$completionsThisWeek',
-                }),
-          ));
-        }
-      } else if (!prefs.snoozedNow && !store.studiedToday) {
-        // "Behind": the coming Thursday 18:30.
-        final daysToThursday = (4 - now.weekday) % 7;
-        if (daysToThursday >= 0 && behindBy > 0) {
-          final thursday = now.add(Duration(days: daysToThursday));
-          final fire = service.clampToWaking(
-            tz.TZDateTime(tz.local, thursday.year, thursday.month, thursday.day, 18, 30),
-            quiet,
-            NotifType.weeklyGoal,
-          );
-          if (fire.isAfter(now)) {
-            candidates.add(Candidate(
-              type: NotifType.weeklyGoal,
-              when: fire,
-              deepLink: deepLink,
-              variant: pickVariant(NotifType.weeklyGoal,
-                  rotation: now.day,
-                  tokens: {
-                    ...tokens,
-                    'target': '${cadence.weekGoalTarget}',
-                    'done': '$completionsThisWeek',
-                    'n': '$behindBy',
-                  }),
-            ));
-          }
-        }
-      }
-    }
-
-    // ── dormant (3 / 7 / 14 / 30 days after the last open) ──────────────
-    //
-    // The next unreached threshold is armed; inside the 14-day daily-slot
-    // window it only survives the cap on a day with a slot switched off. So
-    // every threshold beyond that window is armed as well: a reader who stops
-    // opening the app runs out of daily slots after day 13, and these are the
-    // win-back that is left. All of it still goes through [applyDailyCap].
-    if (prefs.enabledFor('dormant')) {
-      final lastOpen = ref.read(retentionStoreProvider).lastOpenDay;
-      if (lastOpen != null && lastOpen.isNotEmpty) {
-        candidates.addAll(dormantCandidates(
-          lastOpenDay: lastOpen,
-          sinceOpen: retentionDayGap(lastOpen, retentionDayKey(now)),
-          now: now,
-          fireAt: (base) => service.clampToWaking(
-            tz.TZDateTime(tz.local, base.year, base.month, base.day, 10, 0),
-            quiet,
-            NotifType.dormant,
-          ),
-          deepLink: enrollment != null ? deepLink : '/dashboard',
-          tokens: tokens,
-        ));
-      }
-    }
-
-    // ── treeWilting: two days away ───────────────────────────────────────
-    //
-    // Exactly two days away, and only then. The server's own
-    // `daysSinceActive` is used when the level state happens to be loaded; otherwise
-    // the local completion log stands in, so the nudge still works offline and
-    // without waking a provider nobody is watching.
-    if (prefs.enabledFor('treeWilting') && !prefs.snoozedNow) {
-      final progress = ref.exists(treeStateProvider)
-          ? ref.read(treeStateProvider).value
-          : null;
-      final lastDone = ref.read(retentionStoreProvider).lastCompletionDay;
-      final daysAway = progress?.daysSinceActive ??
-          (lastDone == null
-              ? null
-              : retentionDayGap(lastDone, retentionDayKey(now)));
-
-      if (daysAway == 2 &&
-          !(progress?.disabled ?? false) &&
-          !store.sentTypeOn(NotifType.treeWilting, now)) {
-        final fire = service.clampToWaking(
-          service.nextInstanceOf(10, 30),
-          quiet,
-          NotifType.treeWilting,
-        );
-        candidates.add(Candidate(
-          type: NotifType.treeWilting,
-          when: fire,
-          deepLink: '/dashboard',
-          variant: pickVariant(NotifType.treeWilting,
-              rotation: now.day, tokens: tokens),
-        ));
-      }
-    }
+    );
 
     // ── Daily total + write ─────────────────────────────────────────────
     // A "Later vandaag" re-post is moot once the day's study is done; one
@@ -1091,19 +550,15 @@ class NotificationScheduler {
       used: await _withSnooze(store.usedByDay(now)),
       maxPerDay: policy.dailyCap,
     );
-    // At most `runBudget` reminders until the reader opens the app again,
-    // tapering to one a day from the third day: unanswered reminders stop.
+    // At most `runBudget` texts until the reader opens the app again: texts
+    // nobody looks at stop. The evening ends by itself, after tomorrow.
     final kept = applyRunBudget<Candidate>(
       capped,
       policy: policy,
       now: now,
       when: (c) => c.when,
-      counts: (c) => !c.immediate && kReminderTypes.contains(c.type),
+      counts: (c) => c.type == NotifType.morning,
     );
-    if (weekGoalCelebration != null &&
-        kept.any((c) => c.type == NotifType.weeklyGoal && c.immediate)) {
-      await store.markMilestone(weekGoalCelebration);
-    }
 
     for (final type in NotifType.values) {
       if (type == NotifType.milestone) continue;
@@ -1115,16 +570,13 @@ class NotificationScheduler {
       await service.cancelType(type);
     }
 
-    // Before the writes, so a photo is never swept after it was checked.
-    await NotificationArt.sweep(now: now);
+    // Earlier builds put a photo on the day's text; its copies go.
+    await NotificationArt.sweep();
 
     final armed = <({NotifType type, DateTime firesAt})>[];
     for (final c in kept) {
-      // One failed write (a missing attachment, a plugin error) must not cost
-      // the rest of the batch; it is retried once without its picture.
-      final ok = await _write(service, c);
-      if (!ok) continue;
-      armed.add((type: c.type, firesAt: c.immediate ? now : c.when));
+      // One failed write must not cost the rest of the batch.
+      if (await _write(service, c)) armed.add((type: c.type, firesAt: c.when));
     }
     // The ledger records the instant each one-shot fires; it only counts as
     // "sent" once that instant has passed, so re-running before then keeps it
@@ -1140,85 +592,22 @@ class NotificationScheduler {
     return {...used, key: (used[key] ?? 0) + 1};
   }
 
-  /// The win-back thresholds, in days after the last open.
-  static const dormantThresholds = [3, 7, 14, 30];
-
-  /// The dormant candidates for a reader last seen on [lastOpenDay]: the next
-  /// unreached threshold, plus every later one that falls after the daily
-  /// slots' 14-day window (whose last slot is on `now + 13 days`).
-  @visibleForTesting
-  static List<Candidate> dormantCandidates({
-    required String lastOpenDay,
-    required int sinceOpen,
-    required DateTime now,
-    required DateTime Function(DateTime base) fireAt,
-    required String deepLink,
-    Map<String, String?> tokens = const {},
-  }) {
-    final horizon = retentionDayKey(DateTime(now.year, now.month, now.day + 13));
-    final lastOpen = DateTime.parse(lastOpenDay);
-    final out = <Candidate>[];
-    for (var i = 0; i < dormantThresholds.length; i++) {
-      final t = dormantThresholds[i];
-      if (t <= sinceOpen) continue; // already passed without opening
-      final fire = fireAt(DateTime(lastOpen.year, lastOpen.month, lastOpen.day + t));
-      final beyond = retentionDayKey(fire).compareTo(horizon) > 0;
-      if (out.isNotEmpty && !beyond) continue;
-      out.add(Candidate(
-        type: NotifType.dormant,
-        when: fire,
-        slot: i,
-        deepLink: deepLink,
-        variant: pickVariant(NotifType.dormant, rotation: t, tokens: tokens),
-      ));
-    }
-    return out;
-  }
-
   /// Writes [c]; true when the OS accepted it.
-  static Future<bool> _write(
-    NotificationService service,
-    Candidate c,
-  ) async {
-    final photo = await NotificationArt.photoFor(c.type, c.when);
-    for (final withPhoto in [if (photo != null) true, false]) {
-      try {
-        final pic = withPhoto ? photo : null;
-        if (c.immediate) {
-          await service.showNow(c.type, c.variant,
-              deepLink: c.deepLink, slot: c.slot, imagePath: pic);
-        } else {
-          final tzWhen = c.when is tz.TZDateTime
-              ? c.when as tz.TZDateTime
-              : tz.TZDateTime.from(c.when, tz.local);
-          await service.scheduleOneShot(c.type, tzWhen, c.variant,
-              deepLink: c.deepLink, slot: c.slot, imagePath: pic);
-        }
-        return true;
-      } catch (e, st) {
-        debugPrint('[Notifications] ${c.type.id} slot ${c.slot} '
-            '${withPhoto ? 'with' : 'without'} photo failed: $e\n$st');
-      }
+  static Future<bool> _write(NotificationService service, Candidate c) async {
+    try {
+      final when = c.when;
+      await service.scheduleOneShot(
+        c.type,
+        when is tz.TZDateTime ? when : tz.TZDateTime.from(when, tz.local),
+        c.variant,
+        deepLink: c.deepLink,
+        slot: c.slot,
+      );
+      return true;
+    } catch (e, st) {
+      debugPrint('[Notifications] ${c.type.id} slot ${c.slot} failed: $e\n$st');
+      return false;
     }
-    return false;
-  }
-
-  /// The lesson a study notification opens: the resume day, on the step the
-  /// reader left off on when the server knows it.
-  static String studyDeepLink(String studyId, int day, StudyStep? step) {
-    final query = step == null || step == StudyStep.done ? '' : '?stap=${step.id}';
-    // Encoded: the router decodes path parameters and the tap whitelist
-    // accepts the escapes.
-    return '/studie/${Uri.encodeComponent(studyId)}/$day$query';
-  }
-
-  static int? _firstUndoneDay(CuratedStudy? study, StudyPlan? plan) {
-    if (study == null) return null;
-    final done = plan?.completedDays ?? const <int>{};
-    for (final lesson in study.lessons) {
-      if (!done.contains(lesson.day)) return lesson.day;
-    }
-    return study.firstLesson?.day;
   }
 
   /// Un-celebrated streak milestones from the latest [DashboardData]. Called
@@ -1313,7 +702,7 @@ class NotificationScheduler {
       );
     }
 
-    if (!foregrounded) {
+    if (!foregrounded && ref.read(notificationPrefsProvider).milestonesEnabled) {
       // Counts towards the daily total like everything else: every
       // notification today, fired or still to come.
       final now = DateTime.now();

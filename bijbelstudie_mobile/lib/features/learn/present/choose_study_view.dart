@@ -8,6 +8,7 @@ import '../../../core/ui/app_widgets.dart';
 import '../../../core/ui/lucide_icon.dart';
 import '../../../core/ui/page_header.dart';
 import '../../leerpad/data/leerpad_data.dart';
+import '../../onboarding/present/tour_controller.dart';
 import '../../studies/present/studies_providers.dart';
 import '../data/chapter_query.dart';
 import '../data/learn_models.dart';
@@ -113,6 +114,27 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
   /// One chapter instead of a whole book.
   late bool _single = widget.single;
 
+  /// The last place the guide asked for, once it has been followed.
+  GuideLearnRequest? _guided;
+
+  @override
+  void initState() {
+    super.initState();
+    _tellGuide();
+  }
+
+  /// This screen is what Studie shows.
+  void _tellGuide() => WidgetsBinding.instance.addPostFrameCallback((_) {
+    if (!mounted) return;
+    ref.read(tourControllerProvider.notifier).signal(GuideSignal.choiceOpened);
+  });
+
+  void _setSingle(bool single) {
+    setState(() => _single = single);
+    if (!single) return;
+    ref.read(tourControllerProvider.notifier).signal(GuideSignal.singleChosen);
+  }
+
   @override
   void dispose() {
     _search.dispose();
@@ -146,19 +168,24 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
     return books..sort((a, b) => a.position.compareTo(b.position));
   }
 
-  Future<void> _open(_Book book) => showLearnSheet<void>(
+  Future<void> _open(_Book book) => showForGuide<void>(
     context,
-    label: book.title,
-    builder: (_) => _BookSheet(
-      book: book,
-      following: widget.following,
-      onBegin: () async {
-        if (book.study.id == widget.following?.id && widget.onBack != null) {
-          widget.onBack!();
-          return true;
-        }
-        return widget.onBegin(book.study.id);
-      },
+    opened: GuideSignal.bookSheetOpened,
+    closed: GuideSignal.bookSheetClosed,
+    show: () => showLearnSheet<void>(
+      context,
+      label: book.title,
+      builder: (_) => _BookSheet(
+        book: book,
+        following: widget.following,
+        onBegin: () async {
+          if (book.study.id == widget.following?.id && widget.onBack != null) {
+            widget.onBack!();
+            return true;
+          }
+          return widget.onBegin(book.study.id);
+        },
+      ),
     ),
   );
 
@@ -169,6 +196,13 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
+    final asked = ref.watch(guideLearnRequestProvider);
+    if (asked != null && !identical(asked, _guided)) {
+      _guided = asked;
+      _single = asked.single;
+      // Asked for the path and still here: there is no path yet.
+      _tellGuide();
+    }
     final loaded = ref.watch(learnStudiesProvider);
     final books = _all(loaded.value ?? widget.suggestions);
     final now = widget.following == null
@@ -225,7 +259,7 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
                     ],
                     _KindSwitch(
                       single: _single,
-                      onChanged: (single) => setState(() => _single = single),
+                      onChanged: _setSingle,
                     ),
                     if (!_single && now != null && widget.onBack != null) ...[
                       const SizedBox(height: 14),
@@ -386,11 +420,14 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
                   children: [
                     for (final b in books)
                       if (b.position >= from && b.position <= to)
-                        BookTile(
-                          book: _single
-                              ? b.asChapters
-                              : b.asStudy(now: b == now),
-                          onTap: () => _tap(b),
+                        _anchored(
+                          b.position == 0 ? TourAnchorIds.learnGenesis : null,
+                          BookTile(
+                            book: _single
+                                ? b.asChapters
+                                : b.asStudy(now: b == now),
+                            onTap: () => _tap(b),
+                          ),
                         ),
                   ],
                 ),
@@ -399,6 +436,10 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
         ),
       );
 }
+
+/// Something the guide can point at, when it has an [id].
+Widget _anchored(String? id, Widget child) =>
+    id == null ? child : TourAnchor(id: id, child: child);
 
 /// "Heel boek" or "Eén hoofdstuk".
 class _KindSwitch extends StatelessWidget {
@@ -422,29 +463,32 @@ class _KindSwitch extends StatelessWidget {
             'Los, je pad blijft staan',
           ),
         ])
-          AppTile(
-            selected: single == value,
-            padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 12),
-            onTap: () => onChanged(value),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Row(
-                  children: [
-                    LucideIcon(icon, size: 20, color: AppTheme.tealStrong),
-                    const SizedBox(width: 8),
-                    Expanded(
-                      child: FittedBox(
-                        fit: BoxFit.scaleDown,
-                        alignment: Alignment.centerLeft,
-                        child: Text(title, style: AppTheme.h3),
+          _anchored(
+            value ? TourAnchorIds.learnSingle : null,
+            AppTile(
+              selected: single == value,
+              padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 12),
+              onTap: () => onChanged(value),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Row(
+                    children: [
+                      LucideIcon(icon, size: 20, color: AppTheme.tealStrong),
+                      const SizedBox(width: 8),
+                      Expanded(
+                        child: FittedBox(
+                          fit: BoxFit.scaleDown,
+                          alignment: Alignment.centerLeft,
+                          child: Text(title, style: AppTheme.h3),
+                        ),
                       ),
-                    ),
-                  ],
-                ),
-                const SizedBox(height: 4),
-                Text(text, style: AppTheme.small),
-              ],
+                    ],
+                  ),
+                  const SizedBox(height: 4),
+                  Text(text, style: AppTheme.small),
+                ],
+              ),
             ),
           ),
       ],
@@ -745,16 +789,19 @@ class _BookSheetState extends State<_BookSheet> {
           onPressed: _busy ? null : _begin,
         ),
         const SizedBox(height: 4),
-        LearnButton(
-          label: 'Kies een hoofdstuk',
-          kind: LearnBtnKind.text,
-          size: AppButtonSize.medium,
-          onPressed: () {
-            final navigator = Navigator.of(context);
-            final outside = navigator.context;
-            navigator.pop();
-            showChapterSheet(outside, position: book.position);
-          },
+        TourAnchor(
+          id: TourAnchorIds.learnBookChapters,
+          child: LearnButton(
+            label: 'Kies een hoofdstuk',
+            kind: LearnBtnKind.text,
+            size: AppButtonSize.medium,
+            onPressed: () {
+              final navigator = Navigator.of(context);
+              final outside = navigator.context;
+              navigator.pop();
+              showChapterSheet(outside, position: book.position);
+            },
+          ),
         ),
         const SizedBox(height: 2),
         Text(

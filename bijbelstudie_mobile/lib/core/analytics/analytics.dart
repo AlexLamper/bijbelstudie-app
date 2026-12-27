@@ -62,7 +62,8 @@ class AnalyticsEvents {
   static const levelUpSeen = 'tree_levelup_seen';
 
   /// The hands-on onboarding guide (`tour_controller.dart`). `step` is a
-  /// [GuideStepId] id (mark/swipe/ask/study).
+  /// [GuideStepId] id (mark/swipe/ask/study, then
+  /// choose/single/chapter/lesson on the Studie tab).
   ///
   /// `replay` ('true'/'false'): started again from Profiel.
   static const guideStarted = 'guide_started';

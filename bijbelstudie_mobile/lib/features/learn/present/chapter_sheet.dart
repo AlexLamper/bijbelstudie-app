@@ -13,6 +13,7 @@ import '../../dashboard/present/dashboard_providers.dart';
 import '../../leerpad/data/leerpad_data.dart';
 import '../../leerpad/data/lesson_place_store.dart';
 import '../../leerpad/domain/leerpad_models.dart';
+import '../../onboarding/present/tour_controller.dart';
 import '../../studies/data/study_models.dart';
 import '../../studies/present/chapter_picker_sheet.dart'
     show studiedChaptersByBook;
@@ -29,11 +30,16 @@ import 'path_art/path_art_view.dart';
 /// The chapters of one book. What is read has a green edge, what is studied is
 /// green. A tap tells about the chapter first: [showChapterCard].
 Future<void> showChapterSheet(BuildContext context, {required int position}) =>
-    showLearnSheet<void>(
+    showForGuide<void>(
       context,
-      label: 'Kies een hoofdstuk',
-      scroll: false,
-      builder: (_) => _ChapterSheet(position: position, outside: context),
+      opened: GuideSignal.chapterSheetOpened,
+      closed: GuideSignal.chapterSheetClosed,
+      show: () => showLearnSheet<void>(
+        context,
+        label: 'Kies een hoofdstuk',
+        scroll: false,
+        builder: (_) => _ChapterSheet(position: position, outside: context),
+      ),
     );
 
 /// One chapter before its lesson starts: what it is called and what it goes
@@ -42,11 +48,16 @@ Future<void> showChapterCard(
   BuildContext context,
   StudyChapter chapter, {
   bool fromGrid = false,
-}) => showLearnSheet<void>(
+}) => showForGuide<void>(
   context,
-  label: chapter.reference,
-  builder: (_) =>
-      _ChapterCard(chapter: chapter, outside: context, fromGrid: fromGrid),
+  opened: GuideSignal.chapterCardOpened,
+  closed: GuideSignal.chapterCardClosed,
+  show: () => showLearnSheet<void>(
+    context,
+    label: chapter.reference,
+    builder: (_) =>
+        _ChapterCard(chapter: chapter, outside: context, fromGrid: fromGrid),
+  ),
 );
 
 /// The chapters already studied, by the canonical name of their book.
@@ -220,14 +231,17 @@ class _ChapterCard extends ConsumerWidget {
           ]),
         ],
         const SizedBox(height: 16),
-        LearnButton(
-          label: '${begun ? 'Verder met' : 'Start'} ${chapter.reference}',
-          leadingWidget: const LearnPlay(),
-          onPressed: () {
-            final router = GoRouter.of(context);
-            Navigator.of(context).pop();
-            router.push(chapterStudyRoute(chapter.book, chapter.chapter));
-          },
+        TourAnchor(
+          id: TourAnchorIds.learnStart,
+          child: LearnButton(
+            label: '${begun ? 'Verder met' : 'Start'} ${chapter.reference}',
+            leadingWidget: const LearnPlay(),
+            onPressed: () {
+              final router = GoRouter.of(context);
+              Navigator.of(context).pop();
+              router.push(chapterStudyRoute(chapter.book, chapter.chapter));
+            },
+          ),
         ),
         const SizedBox(height: 4),
         LearnButton(

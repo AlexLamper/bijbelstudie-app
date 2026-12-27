@@ -5,6 +5,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../core/sound/app_sound.dart';
+import '../../../core/notifications/notification_scheduler.dart';
+import '../../../core/notifications/retention_store.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
 import '../../../core/ui/lucide_icon.dart';
@@ -379,6 +381,11 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
       } catch (_) {
         // Only the flame on the closing screen depends on it.
       }
+      // Tonight's reminder knows that today is done.
+      final retention = ref.read(retentionStoreProvider.notifier);
+      await retention.markCompleted();
+      if (streak != null) await retention.reconcileServerStreak(streak);
+      ref.read(notificationReschedulerProvider).requestReschedule();
       if (!mounted) return;
       setState(() {
         _saving = false;

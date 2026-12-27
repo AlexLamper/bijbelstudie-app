@@ -15,12 +15,12 @@ import 'tour_controller.dart';
 /// a paragraph. Then it was a spotlight tour over the real app. Now it starts
 /// the hands-on guide (`tour_controller.dart`), which has the reader mark a
 /// verse, swipe to Studie, ask the assistant and open the commentary on the
-/// Bijbel tab itself - so this route's whole job is to turn it on and get out
+/// Bijbel tab itself, and then study one chapter on the Studie tab - so this route's whole job is to turn it on and get out
 /// of the way ([TourHost] paints the guide above every route).
 ///
 /// The route is kept rather than removed because its call sites depend on it:
 /// [resolvePostAuthRoute] and the end of setup send a fresh account here, and
-/// Profiel's "Rondleiding opnieuw bekijken" (admins only) pushes it.
+/// Profiel's "Rondleiding opnieuw bekijken" pushes it.
 class TourScreen extends ConsumerStatefulWidget {
   const TourScreen({super.key});
 

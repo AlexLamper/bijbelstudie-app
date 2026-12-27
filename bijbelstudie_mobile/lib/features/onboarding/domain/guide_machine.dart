@@ -3,14 +3,24 @@
 /// The guide replaced a spotlight tour that *described* the app: seven cards,
 /// each pointing at a widget with a paragraph beside it. People skimmed it and
 /// still did not know what the app could do. The guide has the reader *do* the
-/// four things that matter most, on the real screens, right after setup:
+/// things that matter most, on the real screens, right after setup:
 ///
 /// 1. [GuideStepId.mark]  - long-press a verse, pick a colour, write a note;
 /// 2. [GuideStepId.swipe] - swipe from the Bible text to Studie, the one
 ///    swipe the app has between screens (the main tabs do not swipe);
 /// 3. [GuideStepId.ask]   - ask the assistant about the chapter;
 /// 4. [GuideStepId.study] - open the commentary, grondtekst or
-///    cross-references for a verse.
+///    cross-references for a verse;
+///
+/// and then, on the Studie tab, how to study one chapter on its own:
+///
+/// 5. [GuideStepId.choose]  - open the choice screen from the green banner;
+/// 6. [GuideStepId.single]  - switch it to "Eén hoofdstuk";
+/// 7. [GuideStepId.chapter] - pick a chapter;
+/// 8. [GuideStepId.lesson]  - start its lesson, which ends the guide.
+///
+/// These four follow the reader: whoever is already further (no study chosen
+/// yet, so the choice screen is all there is) has the steps before it done.
 ///
 /// A step only advances on the real action, reported as a [GuideSignal] by the
 /// widget where it happened. Nothing here touches Flutter, storage or the
@@ -27,7 +37,11 @@ enum GuideStepId {
   mark('mark'),
   swipe('swipe'),
   ask('ask'),
-  study('study');
+  study('study'),
+  choose('choose'),
+  single('single'),
+  chapter('chapter'),
+  lesson('lesson');
 
   const GuideStepId(this.id);
 
@@ -85,11 +99,32 @@ enum GuideSignal {
   commentaryOpened,
   originalOpened,
   crossRefsOpened,
+
+  /// "Wat wil je studeren?" is on screen on the Studie tab.
+  choiceOpened,
+
+  /// The choice screen was switched to "Eén hoofdstuk".
+  singleChosen,
+
+  /// The sheet that tells about a whole book.
+  bookSheetOpened,
+  bookSheetClosed,
+
+  /// The sheet with the chapters of one book.
+  chapterSheetOpened,
+  chapterSheetClosed,
+
+  /// The card of one chapter: a chapter was picked.
+  chapterCardOpened,
+  chapterCardClosed,
+
+  /// The lesson of one chapter on its own opened.
+  chapterLessonOpened,
 }
 
 /// What is covering the bottom of the screen right now, so the guide can keep
 /// its card out of the way.
-enum GuideSurface { none, sheet, noteEditor }
+enum GuideSurface { none, sheet, noteEditor, book, chapters, chapterCard }
 
 enum GuideOutcome { done, fallback, skipped }
 
@@ -97,20 +132,36 @@ class GuideStep {
   const GuideStep({
     required this.id,
     required this.tasks,
-    required this.onStudyPane,
+    this.onStudyPane = false,
+    this.onLearn = false,
+    this.auto = false,
+    this.tip = true,
   });
 
   final GuideStepId id;
+
+  /// Empty for the steps on the Studie tab, which are one action each.
   final List<GuideTask> tasks;
 
   /// Which side of `/study` the step starts on: false for the Bible text,
   /// true for the materials (Commentaar ... Assistent).
   final bool onStudyPane;
+
+  /// The step happens on the Studie tab instead of the Bijbel tab.
+  final bool onLearn;
+
+  /// Goes on by itself once done, without Volgende: the action already took
+  /// the reader to where the next step is.
+  final bool auto;
+
+  /// Comes back as a tip when it was not done.
+  final bool tip;
 }
 
-/// The guide, in order. Four steps: Alex asked for three to five, the Pro
-/// features first and used for real, plus the basic navigation gesture. The
-/// swipe sits second because it is how the reader gets to the assistant.
+/// The guide, in order. First the four on the Bijbel tab: the Pro features,
+/// used for real, plus the basic navigation gesture. The swipe sits second
+/// because it is how the reader gets to the assistant. Then the four on the
+/// Studie tab, which together are one lesson: so only one of them has a tip.
 const List<GuideStep> kGuideSteps = [
   GuideStep(
     id: GuideStepId.mark,
@@ -132,6 +183,10 @@ const List<GuideStep> kGuideSteps = [
     tasks: [GuideTask.longPress, GuideTask.openStudy],
     onStudyPane: false,
   ),
+  GuideStep(id: GuideStepId.choose, tasks: [], onLearn: true, auto: true, tip: false),
+  GuideStep(id: GuideStepId.single, tasks: [], onLearn: true, auto: true, tip: false),
+  GuideStep(id: GuideStepId.chapter, tasks: [], onLearn: true),
+  GuideStep(id: GuideStepId.lesson, tasks: [], onLearn: true, auto: true, tip: false),
 ];
 
 class GuideState {
@@ -147,6 +202,7 @@ class GuideState {
     this.finishing = false,
     this.sheetOpen = false,
     this.editorOpen = false,
+    this.learnSheets = const {},
     this.verse,
   });
 
@@ -184,6 +240,11 @@ class GuideState {
   final bool sheetOpen;
   final bool editorOpen;
 
+  /// The sheets of the Studie tab that are open: [GuideSurface.book],
+  /// [GuideSurface.chapters] or [GuideSurface.chapterCard]. A set, because one
+  /// makes way for the next and the first closes after the second opened.
+  final Set<GuideSurface> learnSheets;
+
   /// The verse last long-pressed, so the assistant step can offer a question
   /// about that verse.
   final int? verse;
@@ -194,6 +255,13 @@ class GuideState {
   GuideSurface get surface {
     if (editorOpen) return GuideSurface.noteEditor;
     if (sheetOpen) return GuideSurface.sheet;
+    for (final sheet in const [
+      GuideSurface.chapterCard,
+      GuideSurface.chapters,
+      GuideSurface.book,
+    ]) {
+      if (learnSheets.contains(sheet)) return sheet;
+    }
     return GuideSurface.none;
   }
 
@@ -207,7 +275,9 @@ class GuideState {
   /// a tip, the first time the reader is on their screen again.
   List<GuideStepId> get unfinished => [
     for (final step in kGuideSteps)
-      if (outcomes[step.id] == null || outcomes[step.id] == GuideOutcome.skipped) step.id,
+      if (step.tip &&
+          (outcomes[step.id] == null || outcomes[step.id] == GuideOutcome.skipped))
+        step.id,
   ];
 
   GuideState copyWith({
@@ -221,6 +291,7 @@ class GuideState {
     bool? finishing,
     bool? sheetOpen,
     bool? editorOpen,
+    Set<GuideSurface>? learnSheets,
     int? verse,
   }) {
     return GuideState(
@@ -235,6 +306,7 @@ class GuideState {
       finishing: finishing ?? this.finishing,
       sheetOpen: sheetOpen ?? this.sheetOpen,
       editorOpen: editorOpen ?? this.editorOpen,
+      learnSheets: learnSheets ?? this.learnSheets,
       verse: verse ?? this.verse,
     );
   }
@@ -251,7 +323,9 @@ class GuideMachine {
   static GuideState signal(GuideState state, GuideSignal signal, {int? verse}) {
     var next = _surface(state, signal, verse: verse);
     final step = next.step;
-    if (step == null || next.stepDone) return next;
+    if (step == null) return next;
+    if (step.onLearn) return _walk(next, _reachedBy(signal));
+    if (next.stepDone) return next;
 
     final tasks = _tasksFor(signal);
     if (signal == GuideSignal.aiAsked) next = next.copyWith(asking: true);
@@ -293,7 +367,34 @@ class GuideMachine {
   static GuideState end(GuideState state) => GuideState(
     sheetOpen: state.sheetOpen,
     editorOpen: state.editorOpen,
+    learnSheets: state.learnSheets,
   );
+
+  /// The step on the Studie tab that [signal] completes.
+  static GuideStepId? _reachedBy(GuideSignal signal) => switch (signal) {
+    GuideSignal.choiceOpened => GuideStepId.choose,
+    GuideSignal.singleChosen => GuideStepId.single,
+    GuideSignal.chapterCardOpened => GuideStepId.chapter,
+    GuideSignal.chapterLessonOpened => GuideStepId.lesson,
+    _ => null,
+  };
+
+  /// Completes the steps up to and including [reached]. A chapter found
+  /// without the switch, or a lesson started before Volgende, is the same
+  /// thing learnt.
+  static GuideState _walk(GuideState state, GuideStepId? reached) {
+    if (reached == null) return state;
+    final target = kGuideSteps.indexWhere((step) => step.id == reached);
+    var next = state;
+    while (next.step != null && next.index <= target) {
+      final step = next.step!;
+      if (next.index == target && !step.auto) {
+        return next.stepDone ? next : next.copyWith(stepDone: true);
+      }
+      next = _advance(next, step.id, GuideOutcome.done);
+    }
+    return next;
+  }
 
   static GuideState _advance(GuideState state, GuideStepId id, GuideOutcome outcome) {
     final outcomes = {...state.outcomes, id: outcome};
@@ -305,6 +406,7 @@ class GuideMachine {
       outcomes: outcomes,
       sheetOpen: state.sheetOpen,
       editorOpen: state.editorOpen,
+      learnSheets: state.learnSheets,
       verse: state.verse,
     );
     if (index < kGuideSteps.length) return reset;
@@ -325,10 +427,29 @@ class GuideMachine {
         return state.copyWith(editorOpen: true);
       case GuideSignal.noteEditorClosed:
         return state.copyWith(editorOpen: false);
+      case GuideSignal.bookSheetOpened:
+        return _learnSheet(state, GuideSurface.book, open: true);
+      case GuideSignal.bookSheetClosed:
+        return _learnSheet(state, GuideSurface.book, open: false);
+      case GuideSignal.chapterSheetOpened:
+        return _learnSheet(state, GuideSurface.chapters, open: true);
+      case GuideSignal.chapterSheetClosed:
+        return _learnSheet(state, GuideSurface.chapters, open: false);
+      case GuideSignal.chapterCardOpened:
+        return _learnSheet(state, GuideSurface.chapterCard, open: true);
+      case GuideSignal.chapterCardClosed:
+        return _learnSheet(state, GuideSurface.chapterCard, open: false);
       default:
         return state;
     }
   }
+
+  static GuideState _learnSheet(GuideState state, GuideSurface sheet, {required bool open}) =>
+      state.copyWith(
+        learnSheets: open
+            ? {...state.learnSheets, sheet}
+            : state.learnSheets.difference({sheet}),
+      );
 
   static List<GuideTask> _tasksFor(GuideSignal signal) {
     switch (signal) {
@@ -355,6 +476,16 @@ class GuideMachine {
       case GuideSignal.noteEditorOpened:
       case GuideSignal.noteEditorClosed:
       case GuideSignal.aiAsked:
+      // The Studie tab's steps have no tasks: see [_walk].
+      case GuideSignal.choiceOpened:
+      case GuideSignal.singleChosen:
+      case GuideSignal.bookSheetOpened:
+      case GuideSignal.bookSheetClosed:
+      case GuideSignal.chapterSheetOpened:
+      case GuideSignal.chapterSheetClosed:
+      case GuideSignal.chapterCardOpened:
+      case GuideSignal.chapterCardClosed:
+      case GuideSignal.chapterLessonOpened:
         return const [];
     }
   }

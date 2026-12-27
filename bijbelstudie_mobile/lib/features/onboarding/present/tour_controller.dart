@@ -15,7 +15,7 @@ import 'guide_cues.dart';
 
 export '../domain/guide_machine.dart';
 
-/// The onboarding guide: four things the reader does for real, right after
+/// The onboarding guide: eight things the reader does for real, right after
 /// setup, with a hand showing how - see [GuideMachine] for the steps and why
 /// they replaced the spotlight tour.
 ///
@@ -58,6 +58,94 @@ class TourAnchorIds {
   /// The first suggested question in the assistant's empty state.
   static const aiSuggestion = 'ai-suggestion';
   static const aiComposer = 'ai-composer';
+
+  /// The part of the green banner above the path that opens the choice.
+  static const learnBanner = 'learn-banner';
+
+  /// The whole choice screen; tells the guide that it is what Studie shows.
+  static const learnChoice = 'learn-choice';
+
+  /// "Eén hoofdstuk" on the choice screen, and the tile of Genesis below it.
+  static const learnSingle = 'learn-single';
+  static const learnGenesis = 'learn-genesis';
+
+  /// "Kies een hoofdstuk" in the sheet of a whole book.
+  static const learnBookChapters = 'learn-book-chapters';
+
+  /// The button on a chapter's card that starts its lesson.
+  static const learnStart = 'learn-start';
+}
+
+/// Where the guide wants the Studie tab: on the path, or on the choice screen
+/// with "Heel boek" or "Eén hoofdstuk" chosen. Every request is a new object,
+/// so a screen can tell one it has already followed from the next.
+class GuideLearnRequest {
+  // Not const: two requests for the same place must not be identical.
+  // ignore: prefer_const_constructors_in_immutables
+  GuideLearnRequest({required this.choosing, required this.single});
+
+  final bool choosing;
+  final bool single;
+}
+
+/// Null outside the guide.
+final guideLearnRequestProvider =
+    NotifierProvider<GuideLearnRequests, GuideLearnRequest?>(GuideLearnRequests.new);
+
+class GuideLearnRequests extends Notifier<GuideLearnRequest?> {
+  @override
+  GuideLearnRequest? build() => null;
+
+  void ask(GuideStepId step) => state = GuideLearnRequest(
+    choosing: step != GuideStepId.choose,
+    single: step == GuideStepId.chapter || step == GuideStepId.lesson,
+  );
+
+  void clear() => state = null;
+}
+
+/// Shows a sheet while telling the guide that it is open.
+Future<T?> showForGuide<T>(
+  BuildContext context, {
+  required GuideSignal opened,
+  required GuideSignal closed,
+  required Future<T?> Function() show,
+}) async {
+  // Captured up front: the notifier outlives this call's context.
+  final guide = ProviderScope.containerOf(
+    context,
+    listen: false,
+  ).read(tourControllerProvider.notifier);
+  guide.signal(opened);
+  try {
+    return await show();
+  } finally {
+    guide.signal(closed);
+  }
+}
+
+/// Tells the guide, once, that the screen in it opened.
+class GuideSignalOnOpen extends ConsumerStatefulWidget {
+  const GuideSignalOnOpen({super.key, required this.signal, required this.child});
+
+  final GuideSignal signal;
+  final Widget child;
+
+  @override
+  ConsumerState<GuideSignalOnOpen> createState() => _GuideSignalOnOpenState();
+}
+
+class _GuideSignalOnOpenState extends ConsumerState<GuideSignalOnOpen> {
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) ref.read(tourControllerProvider.notifier).signal(widget.signal);
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) => widget.child;
 }
 
 /// Sends one guide event to the funnel. A provider so tests can listen in
@@ -116,12 +204,23 @@ class TourController extends Notifier<GuideState> {
     final after = GuideMachine.signal(before, signal, verse: verse);
     if (identical(after, before)) return;
     state = after;
-    final step = before.step;
-    if (step != null && !before.stepDone && after.stepDone) {
+    // The steps this went past by itself (see [GuideStep.auto]), and the one
+    // that now waits for Volgende.
+    final alreadyDone = before.stepDone ? before.step?.id : null;
+    for (final step in after.outcomes.keys) {
+      if (before.outcomes.containsKey(step) || step == alreadyDone) continue;
+      _track(AnalyticsEvents.guideStepCompleted, {'step': step.id, 'how': 'done'});
+    }
+    final step = after.step;
+    if (step != null && after.stepDone && step.id != alreadyDone) {
       _track(AnalyticsEvents.guideStepCompleted, {
         'step': step.id.id,
         'how': after.fallback ? 'fallback' : 'done',
       });
+    }
+    if (before.active && after.index != before.index) {
+      _afterAdvance(before, after);
+      return;
     }
     if (after.verse != before.verse) _syncSuggestion();
   }
@@ -195,6 +294,7 @@ class TourController extends Notifier<GuideState> {
   /// it may keep the guide on screen.
   void _ended(List<GuideStepId> unfinished) {
     final accountId = _accountId;
+    ref.read(guideLearnRequestProvider.notifier).clear();
     ref.read(guideTipsProvider.notifier).guideEnded(unfinished);
     unawaited(() async {
       try {

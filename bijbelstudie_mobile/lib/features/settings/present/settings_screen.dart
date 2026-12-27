@@ -31,7 +31,6 @@ import '../../music/data/music_tracks.dart';
 import '../../friends/domain/public_profile_url.dart';
 import '../../progress_tree/present/progress_tree_providers.dart';
 import '../../notes/data/notes_repository.dart';
-import '../../studies/present/studies_providers.dart';
 import '../data/notification_prefs.dart';
 import '../data/reading_settings.dart';
 import 'settings_controls.dart';
@@ -337,9 +336,9 @@ String _fmtMinutes(int minutes) =>
     '${(minutes ~/ 60).toString().padLeft(2, '0')}:'
     '${(minutes % 60).toString().padLeft(2, '0')}';
 
-/// The notifications block (DAILY_HABIT_PLAN.md §1): a master switch, the two
-/// daily slots (Ochtend, Avond herinnering), what the morning may be about,
-/// the other nudges, quiet hours, and a one-tap "sla vandaag over". Full
+/// The notifications block: a master switch, the day's text and the evening
+/// reminder, each with its own time, the milestones, quiet hours, and a one-tap
+/// "sla vandaag over". Full
 /// opt-out is a single tap on the master row - no confirmation nag.
 class _NotificationsSection extends ConsumerWidget {
   const _NotificationsSection();
@@ -359,14 +358,6 @@ class _NotificationsSection extends ConsumerWidget {
         if (!status.available) return const SizedBox.shrink();
         final master = prefs.masterEnabled && status.permitted;
 
-        final enrollments =
-            ref.watch(studyEnrollmentsProvider).value ?? const {};
-        final hasWeekGoal = enrollments.values.any((e) =>
-            e.isActive &&
-            !e.isCompleted &&
-            cadenceFrom(rhythm: e.rhythm, reminderDays: e.reminderDays).model ==
-                RetentionModel.weekGoal);
-
         // A settings change never changes the words, only when and which:
         // the cached schedule is reused.
         void bump() => ref
@@ -379,7 +370,7 @@ class _NotificationsSection extends ConsumerWidget {
             SettingsRow(
               label: 'Herinneringen',
               subtitle: status.permitted
-                  ? 'Hooguit twee per dag, minder als je ze laat liggen.'
+                  ? 'De tekst van de dag, en \'s avonds hooguit één herinnering.'
                   : 'Zet meldingen aan in de systeeminstellingen.',
               switchValue: master,
               onSwitchChanged: (on) async {
@@ -408,20 +399,24 @@ class _NotificationsSection extends ConsumerWidget {
               },
             ),
             if (master) ...[
-              SettingsRow(
-                label: 'Ochtend',
-                subtitle: 'Je taak van vandaag, met de tekst van de dag',
-                trailing: _TimeButton(
-                  minutes: prefs.morningMinutes,
-                  onPicked: (m) async {
-                    await prefsCtl.setMorningMinutes(m);
-                    bump();
-                  },
-                ),
+              _NotifTimeRow(
+                title: 'Tekst van de dag',
+                subtitle: 'Eén keer per dag, op de tijd die jij kiest',
+                enabled: prefs.verseEnabled,
+                minutes: prefs.morningMinutes,
+                onToggle: (v) async {
+                  await prefsCtl.setDayText(enabled: v);
+                  bump();
+                },
+                onPickTime: (m) async {
+                  await prefsCtl.setDayText(minutes: m, enabled: true);
+                  bump();
+                },
               ),
               _NotifTimeRow(
-                title: 'Avond herinnering',
-                subtitle: 'Alleen als je die dag de app nog niet hebt geopend',
+                title: 'Dagdoel en reeks',
+                subtitle:
+                    'Alleen als je doel nog niet gehaald is of je reeks afloopt',
                 enabled: prefs.eveningEnabled,
                 minutes: prefs.eveningMinutes,
                 onToggle: (v) async {
@@ -434,84 +429,11 @@ class _NotificationsSection extends ConsumerWidget {
                 },
               ),
               SettingsRow(
-                label: 'Op je eigen leestijd',
-                subtitle: prefs.smartTiming
-                    ? 'Schuift mee naar wanneer je meestal leest, zodra we dat weten.'
-                    : 'Altijd op de tijden hierboven.',
-                switchValue: prefs.smartTiming,
-                onSwitchChanged: (v) async {
-                  await prefsCtl.setSmartTiming(v);
-                  bump();
-                },
-              ),
-              if (prefs.eveningEnabled && prefs.eveningMinutes <= prefs.morningMinutes)
-                Padding(
-                  padding: const EdgeInsets.fromLTRB(16, 4, 16, 8),
-                  child: Text(
-                    'De avond valt voor de ochtend en wordt daarom overgeslagen.',
-                    style: AppTheme.caption,
-                  ),
-                ),
-              const _SubHeading('Inhoud'),
-              SettingsRow(
-                label: 'Tekst van de dag',
-                switchValue: prefs.verseEnabled,
-                onSwitchChanged: (v) async {
-                  await prefsCtl.setContent(DailyContentKind.verse, v);
-                  bump();
-                },
-              ),
-              SettingsRow(
-                label: 'Studie',
-                subtitle: 'De les waar je gebleven was',
-                switchValue: prefs.studyEnabled,
-                onSwitchChanged: (v) async {
-                  await prefsCtl.setContent(DailyContentKind.study, v);
-                  bump();
-                },
-              ),
-              const _SubHeading(
-                'Overige meldingen',
-                caption: 'Alleen op een dag waarop er nog ruimte is.',
-              ),
-              SettingsRow(
-                label: 'Reeks bijna kwijt',
-                switchValue: prefs.streakAtRiskEnabled,
-                onSwitchChanged: (v) async {
-                  await prefsCtl.setType('streakAtRisk', v);
-                  bump();
-                },
-              ),
-              SettingsRow(
-                label: 'Onafgemaakte les',
-                switchValue: prefs.lessonHalfwayEnabled,
-                onSwitchChanged: (v) async {
-                  await prefsCtl.setType('lessonHalfway', v);
-                  bump();
-                },
-              ),
-              if (hasWeekGoal)
-                SettingsRow(
-                  label: 'Weekdoel',
-                  switchValue: prefs.weeklyGoalEnabled,
-                  onSwitchChanged: (v) async {
-                    await prefsCtl.setType('weeklyGoal', v);
-                    bump();
-                  },
-                ),
-              SettingsRow(
                 label: 'Mijlpalen',
+                subtitle: 'Als je bijvoorbeeld 30 dagen op rij leest',
                 switchValue: prefs.milestonesEnabled,
                 onSwitchChanged: (v) async {
-                  await prefsCtl.setType('milestone', v);
-                  bump();
-                },
-              ),
-              SettingsRow(
-                label: 'Weer welkom (afwezigheid)',
-                switchValue: prefs.dormantEnabled,
-                onSwitchChanged: (v) async {
-                  await prefsCtl.setType('dormant', v);
+                  await prefsCtl.setMilestones(v);
                   bump();
                 },
               ),
@@ -555,10 +477,9 @@ class _NotificationsSection extends ConsumerWidget {
 
 /// A small heading inside a group, splitting one block into parts.
 class _SubHeading extends StatelessWidget {
-  const _SubHeading(this.title, {this.caption});
+  const _SubHeading(this.title);
 
   final String title;
-  final String? caption;
 
   @override
   Widget build(BuildContext context) {
@@ -569,10 +490,6 @@ class _SubHeading extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Text(title, style: AppTheme.h3),
-          if (caption != null) ...[
-            const SizedBox(height: 1),
-            Text(caption!, style: AppTheme.meta),
-          ],
         ],
       ),
     );

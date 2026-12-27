@@ -88,6 +88,9 @@ class DailyGoalProgress {
   int get seconds => goal.seconds + pendingSeconds;
   int get minutes => goal.minutes;
   int get minutesRead => seconds ~/ 60;
+
+  /// What the arc says: it stops at the goal, however long the reading goes on.
+  int get minutesShown => minutesRead > minutes ? minutes : minutesRead;
   double get progress =>
       goal.goalSeconds <= 0 ? 0 : (seconds / goal.goalSeconds).clamp(0.0, 1.0);
   bool get reached => seconds >= goal.goalSeconds;

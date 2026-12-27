@@ -95,10 +95,9 @@ void _refreshSession(Ref ref) {
 bool isForegroundState(AppLifecycleState? state) =>
     state == AppLifecycleState.resumed;
 
-/// An open: mark it, drop today's evening, and do a recompute.
+/// An open: mark it and do a recompute.
 void _onForeground(Ref ref) {
   ref.read(retentionStoreProvider.notifier).markOpened();
-  _cancelTodayEvening(ref);
   ref
       .read(notificationReschedulerProvider)
       .requestReschedule(contentChanged: false);
@@ -113,9 +112,4 @@ void _onForeground(Ref ref) {
   // there); on iOS it only reconciles the badge and the cursor with what APNs
   // already delivered.
   ref.read(socialSyncProvider).requestSync();
-}
-
-void _cancelTodayEvening(Ref ref) {
-  Future(() => NotificationScheduler.cancelTodayEvening(ref)).catchError(
-      (Object e) => debugPrint('[Notifications] evening cancel failed: $e'));
 }

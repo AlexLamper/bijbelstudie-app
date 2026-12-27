@@ -4,63 +4,60 @@ import 'package:flutter/material.dart';
 
 import '../../../core/theme/app_theme.dart';
 
-/// Today's goal as a ring: a hairline track, a teal arc from twelve o'clock
-/// that fills clockwise, and a check in the middle once the goal is in. The
-/// website draws the same ring (`components/dailyGoal/GoalRing.tsx`).
+/// Today's goal as an arc that is open at the bottom, with the minutes inside.
+/// It fills from the left, and a full arc is a reached goal.
 ///
-/// The arc animates to its new value, so the ring visibly moves when the
-/// reader comes back from reading.
-class DailyGoalRing extends StatelessWidget {
-  const DailyGoalRing({
+/// The arc animates to its new value, so it visibly moves when the reader
+/// comes back from reading. [size] is the full circle; the arc leaves the
+/// bottom quarter empty, so the widget is as high as [heightFor] says.
+class DailyGoalArc extends StatelessWidget {
+  const DailyGoalArc({
     super.key,
     required this.progress,
-    this.size = 44,
-    this.stroke = 5,
-    this.child,
+    required this.size,
+    required this.stroke,
+    required this.child,
   });
 
   /// 0..1
   final double progress;
   final double size;
   final double stroke;
+  final Widget child;
 
-  /// Drawn in the middle; a check is drawn instead once [progress] is 1.
-  final Widget? child;
+  static double heightFor(double size, double stroke) =>
+      // The ends lie 30 degrees under the middle.
+      size / 2 + (size - stroke) / 4 + stroke / 2;
 
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final scheme = Theme.of(context).colorScheme;
-    final target = progress.clamp(0.0, 1.0);
-    final done = target >= 1;
-    return SizedBox.square(
-      dimension: size,
+    return SizedBox(
+      width: size,
+      height: heightFor(size, stroke),
       child: TweenAnimationBuilder<double>(
-        tween: Tween(end: target),
+        tween: Tween(end: progress.clamp(0.0, 1.0)),
         duration: MediaQuery.disableAnimationsOf(context)
             ? Duration.zero
             : const Duration(milliseconds: 700),
         curve: const Cubic(.33, 1, .68, 1),
-        builder: (context, value, _) => CustomPaint(
-          painter: _RingPainter(
+        builder: (context, value, child) => CustomPaint(
+          painter: _ArcPainter(
             value: value,
             stroke: stroke,
-            track: scheme.outline,
+            track: AppTheme.ruleStrong,
             arc: AppTheme.lightTeal,
           ),
-          child: Center(
-            child: done
-                ? Icon(Icons.check_rounded, size: size * 0.5, color: AppTheme.positive)
-                : child,
-          ),
+          child: child,
         ),
+        child: child,
       ),
     );
   }
 }
 
-class _RingPainter extends CustomPainter {
-  _RingPainter({
+class _ArcPainter extends CustomPainter {
+  _ArcPainter({
     required this.value,
     required this.stroke,
     required this.track,
@@ -72,40 +69,31 @@ class _RingPainter extends CustomPainter {
   final Color track;
   final Color arc;
 
+  static const _start = math.pi * 5 / 6;
+  static const _sweep = math.pi * 4 / 3;
+
   @override
   void paint(Canvas canvas, Size size) {
-    final rect = Offset.zero & size;
-    final ring = rect.deflate(stroke / 2);
-    canvas.drawArc(
-      ring,
-      0,
-      math.pi * 2,
-      false,
-      Paint()
-        ..style = PaintingStyle.stroke
-        ..strokeWidth = stroke
-        ..color = track,
-    );
+    final rect = (Offset.zero & Size.square(size.width)).deflate(stroke / 2);
+    final paint = Paint()
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = stroke
+      ..strokeCap = StrokeCap.round
+      ..color = track;
+    canvas.drawArc(rect, _start, _sweep, false, paint);
     if (value <= 0) return;
-    canvas.drawArc(
-      ring,
-      -math.pi / 2,
-      math.pi * 2 * value,
-      false,
-      Paint()
-        ..style = PaintingStyle.stroke
-        ..strokeWidth = stroke
-        ..strokeCap = StrokeCap.round
-        ..color = arc,
-    );
+    canvas.drawArc(rect, _start, _sweep * value, false, paint..color = arc);
   }
 
   @override
-  bool shouldRepaint(_RingPainter old) =>
-      old.value != value || old.stroke != stroke || old.track != track || old.arc != arc;
+  bool shouldRepaint(_ArcPainter old) =>
+      old.value != value ||
+      old.stroke != stroke ||
+      old.track != track ||
+      old.arc != arc;
 }
 
-/// A short burst of dots out of the ring: the goal's celebration. Plays once
+/// A short burst of dots out of the arc: the goal's celebration. Plays once
 /// when built with [play] true; draws nothing otherwise or after it ends.
 class GoalBurst extends StatefulWidget {
   const GoalBurst({super.key, required this.size, required this.play});

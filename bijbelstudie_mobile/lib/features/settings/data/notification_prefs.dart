@@ -3,7 +3,6 @@ import 'dart:async';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-import '../../../core/notifications/daily_slots.dart' show DailyContentPrefs;
 import '../../../core/notifications/notification_service.dart' show QuietHours;
 import 'reading_settings.dart' show kDailyReminderMinutesKey;
 
@@ -16,10 +15,8 @@ const int kDefaultEveningMinutes = 20 * 60;
 /// Every notification switch, time and quiet-hours bound. Stored under the
 /// `notif.` prefix.
 ///
-/// The daily rhythm (DAILY_HABIT_PLAN.md §1): a morning slot (today's task +
-/// the verse) and an evening slot (only if the app was not opened that day),
-/// at most two notifications a day in total. The per-type switches for the
-/// other nudges stay; those only ever fill a day with room left.
+/// The rhythm: the day's text once a day at a time of the reader's choosing,
+/// and in the evening at most one reminder about the daily goal or the streak.
 ///
 /// Kept apart from `RetentionStore` on purpose: this is what the *reader*
 /// chose; that is what the app *observed*.
@@ -31,26 +28,14 @@ class NotificationPrefs {
     this.eveningEnabled = true,
     this.eveningMinutes = kDefaultEveningMinutes,
     this.verseEnabled = true,
-    this.studyEnabled = true,
-    this.streakAtRiskEnabled = true,
-    this.lessonHalfwayEnabled = true,
-    this.weeklyGoalEnabled = true,
     this.milestonesEnabled = true,
-    this.dormantEnabled = true,
     this.quietStartMinutes = 21 * 60 + 30,
     this.quietEndMinutes = 7 * 60 + 30,
     this.snoozedUntilEpochMs,
     this.pendingPermissionRequest = false,
-    this.smartTiming = true,
   });
 
   final bool loaded;
-
-  /// "Op je eigen leestijd": the slot nearest to when this reader usually
-  /// reads moves to that time, as learned by the server (`habitMinutes` on the
-  /// schedule). On by default; the morning and evening times still apply
-  /// until there is a habit to go on, and always when this is off.
-  final bool smartTiming;
 
   /// On by default: nothing is scheduled without OS permission anyway, so the
   /// default only decides what happens the moment permission is granted. A
@@ -59,22 +44,17 @@ class NotificationPrefs {
   /// own.
   final bool masterEnabled;
 
-  /// "Ochtend": minutes past local midnight.
+  /// "Tekst van de dag": minutes past local midnight.
   final int morningMinutes;
 
-  /// "Avond herinnering".
+  /// "Dagdoel en reeks", in the evening.
   final bool eveningEnabled;
   final int eveningMinutes;
 
-  /// Content switches: "Tekst van de dag", "Studie".
+  /// "Tekst van de dag" on or off.
   final bool verseEnabled;
-  final bool studyEnabled;
 
-  final bool streakAtRiskEnabled;
-  final bool lessonHalfwayEnabled;
-  final bool weeklyGoalEnabled;
   final bool milestonesEnabled;
-  final bool dormantEnabled;
   final int quietStartMinutes;
   final int quietEndMinutes;
 
@@ -91,34 +71,12 @@ class NotificationPrefs {
   int get studyReminderMinutes => morningMinutes;
   bool get studyReminderEnabled => masterEnabled;
 
-  DailyContentPrefs get content =>
-      DailyContentPrefs(verse: verseEnabled, study: studyEnabled);
-
   QuietHours get quietHours =>
       QuietHours(startMinutes: quietStartMinutes, endMinutes: quietEndMinutes);
 
   bool get snoozedNow {
     final until = snoozedUntilEpochMs;
     return until != null && DateTime.now().millisecondsSinceEpoch < until;
-  }
-
-  bool enabledFor(String typeId) {
-    if (!masterEnabled) return false;
-    return switch (typeId) {
-      'morning' => true,
-      'evening' => eveningEnabled,
-      'streakAtRisk' => streakAtRiskEnabled,
-      'streakLost' => streakAtRiskEnabled,
-      'lessonHalfway' => lessonHalfwayEnabled,
-      'weeklyGoal' => weeklyGoalEnabled,
-      'milestone' => milestonesEnabled,
-      // The two-days-away nudge is a win-back message with a friendlier subject,
-      // so it rides the "we hebben je gemist" toggle rather than adding a
-      // switch nobody would know to look for.
-      'dormant' || 'treeWilting' => dormantEnabled,
-      // Retired types (the old study reminder and separate verse): never.
-      _ => false,
-    };
   }
 
   NotificationPrefs copyWith({
@@ -128,18 +86,12 @@ class NotificationPrefs {
     bool? eveningEnabled,
     int? eveningMinutes,
     bool? verseEnabled,
-    bool? studyEnabled,
-    bool? streakAtRiskEnabled,
-    bool? lessonHalfwayEnabled,
-    bool? weeklyGoalEnabled,
     bool? milestonesEnabled,
-    bool? dormantEnabled,
     int? quietStartMinutes,
     int? quietEndMinutes,
     int? snoozedUntilEpochMs,
     bool clearSnooze = false,
     bool? pendingPermissionRequest,
-    bool? smartTiming,
   }) {
     return NotificationPrefs(
       loaded: loaded ?? this.loaded,
@@ -148,27 +100,18 @@ class NotificationPrefs {
       eveningEnabled: eveningEnabled ?? this.eveningEnabled,
       eveningMinutes: eveningMinutes ?? this.eveningMinutes,
       verseEnabled: verseEnabled ?? this.verseEnabled,
-      studyEnabled: studyEnabled ?? this.studyEnabled,
-      streakAtRiskEnabled: streakAtRiskEnabled ?? this.streakAtRiskEnabled,
-      lessonHalfwayEnabled: lessonHalfwayEnabled ?? this.lessonHalfwayEnabled,
-      weeklyGoalEnabled: weeklyGoalEnabled ?? this.weeklyGoalEnabled,
       milestonesEnabled: milestonesEnabled ?? this.milestonesEnabled,
-      dormantEnabled: dormantEnabled ?? this.dormantEnabled,
       quietStartMinutes: quietStartMinutes ?? this.quietStartMinutes,
       quietEndMinutes: quietEndMinutes ?? this.quietEndMinutes,
       snoozedUntilEpochMs:
           clearSnooze ? null : (snoozedUntilEpochMs ?? this.snoozedUntilEpochMs),
       pendingPermissionRequest:
           pendingPermissionRequest ?? this.pendingPermissionRequest,
-      smartTiming: smartTiming ?? this.smartTiming,
     );
   }
 }
 
 const _p = 'notif.';
-
-/// The content switches under Instellingen > Meldingen.
-enum DailyContentKind { verse, study }
 
 final notificationPrefsProvider =
     NotifierProvider<NotificationPrefsController, NotificationPrefs>(
@@ -245,18 +188,12 @@ class NotificationPrefsController extends Notifier<NotificationPrefs> {
         eveningEnabled: prefs.getBool('${_p}eveningEnabled') ?? true,
         eveningMinutes: prefs.getInt('${_p}eveningMinutes') ?? kDefaultEveningMinutes,
         verseEnabled: prefs.getBool('${_p}verseEnabled') ?? true,
-        studyEnabled: prefs.getBool('${_p}studyEnabled') ?? true,
-        streakAtRiskEnabled: prefs.getBool('${_p}streakAtRiskEnabled') ?? true,
-        lessonHalfwayEnabled: prefs.getBool('${_p}lessonHalfwayEnabled') ?? true,
-        weeklyGoalEnabled: prefs.getBool('${_p}weeklyGoalEnabled') ?? true,
         milestonesEnabled: prefs.getBool('${_p}milestonesEnabled') ?? true,
-        dormantEnabled: prefs.getBool('${_p}dormantEnabled') ?? true,
         quietStartMinutes: prefs.getInt('${_p}quietStartMinutes') ?? 21 * 60 + 30,
         quietEndMinutes: prefs.getInt('${_p}quietEndMinutes') ?? 7 * 60 + 30,
         snoozedUntilEpochMs: prefs.getInt('${_p}snoozedUntilEpochMs'),
         pendingPermissionRequest:
             prefs.getBool('${_p}pendingPermissionRequest') ?? false,
-        smartTiming: prefs.getBool('${_p}smartTiming') ?? true,
       );
     } catch (_) {
       if (ref.mounted) state = const NotificationPrefs(loaded: true);
@@ -291,28 +228,24 @@ class NotificationPrefsController extends Notifier<NotificationPrefs> {
     await setMasterEnabled(true);
   }
 
-  /// "Ochtend".
-  Future<void> setMorningMinutes(int minutes) => _write(
-        (p) => p.setInt('${_p}morningMinutes', minutes),
-        state.copyWith(morningMinutes: minutes),
+  /// "Tekst van de dag".
+  Future<void> setDayText({bool? enabled, int? minutes}) => _write(
+        (p) {
+          if (enabled != null) p.setBool('${_p}verseEnabled', enabled);
+          if (minutes != null) p.setInt('${_p}morningMinutes', minutes);
+        },
+        state.copyWith(verseEnabled: enabled, morningMinutes: minutes),
       );
 
-  /// "Avond herinnering".
+  Future<void> setMorningMinutes(int minutes) => setDayText(minutes: minutes);
+
+  /// "Dagdoel en reeks".
   Future<void> setEvening({bool? enabled, int? minutes}) async {
     final next = state.copyWith(eveningEnabled: enabled, eveningMinutes: minutes);
     await _write((p) {
       if (enabled != null) p.setBool('${_p}eveningEnabled', enabled);
       if (minutes != null) p.setInt('${_p}eveningMinutes', minutes);
     }, next);
-  }
-
-  /// "Tekst van de dag" / "Studie".
-  Future<void> setContent(DailyContentKind kind, bool value) {
-    final (key, next) = switch (kind) {
-      DailyContentKind.verse => ('${_p}verseEnabled', state.copyWith(verseEnabled: value)),
-      DailyContentKind.study => ('${_p}studyEnabled', state.copyWith(studyEnabled: value)),
-    };
-    return _write((p) => p.setBool(key, value), next);
   }
 
   /// Compatibility for callers from before the two daily slots (onboarding,
@@ -325,26 +258,10 @@ class NotificationPrefsController extends Notifier<NotificationPrefs> {
     if (enabled == false) await setMasterEnabled(false);
   }
 
-  Future<void> setType(String typeId, bool value) async {
-    final next = switch (typeId) {
-      'streakAtRisk' => state.copyWith(streakAtRiskEnabled: value),
-      'lessonHalfway' => state.copyWith(lessonHalfwayEnabled: value),
-      'weeklyGoal' => state.copyWith(weeklyGoalEnabled: value),
-      'milestone' => state.copyWith(milestonesEnabled: value),
-      'dormant' => state.copyWith(dormantEnabled: value),
-      _ => state,
-    };
-    final key = switch (typeId) {
-      'streakAtRisk' => '${_p}streakAtRiskEnabled',
-      'lessonHalfway' => '${_p}lessonHalfwayEnabled',
-      'weeklyGoal' => '${_p}weeklyGoalEnabled',
-      'milestone' => '${_p}milestonesEnabled',
-      'dormant' => '${_p}dormantEnabled',
-      _ => null,
-    };
-    if (key == null) return;
-    await _write((p) => p.setBool(key, value), next);
-  }
+  Future<void> setMilestones(bool value) => _write(
+        (p) => p.setBool('${_p}milestonesEnabled', value),
+        state.copyWith(milestonesEnabled: value),
+      );
 
   Future<void> setQuietHours({int? startMinutes, int? endMinutes}) async {
     final next = state.copyWith(
@@ -379,12 +296,6 @@ class NotificationPrefsController extends Notifier<NotificationPrefs> {
   Future<void> clearSnooze() => _write(
         (p) => p.remove('${_p}snoozedUntilEpochMs'),
         state.copyWith(clearSnooze: true),
-      );
-
-  /// "Op je eigen leestijd".
-  Future<void> setSmartTiming(bool value) => _write(
-        (p) => p.setBool('${_p}smartTiming', value),
-        state.copyWith(smartTiming: value),
       );
 
   Future<void> setPendingPermissionRequest(bool value) => _write(

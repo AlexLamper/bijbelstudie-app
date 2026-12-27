@@ -123,13 +123,11 @@ Future<void> showProfileMenuSheet(
                     'Lezen en meldingen',
                     () => go(() => context.push('/settings')),
                   ),
-                  // Only for checking the tour; readers get it once, at the start.
-                  if (isAdmin)
-                    _row(
-                      LucideIcons.compass,
-                      'Rondleiding opnieuw bekijken',
-                      () => go(() => context.push('/tour')),
-                    ),
+                  _row(
+                    LucideIcons.compass,
+                    'Rondleiding opnieuw bekijken',
+                    () => go(() => context.push('/tour')),
+                  ),
                   _row(
                     LucideIcons.messageSquare,
                     'Feedback geven',

@@ -1,20 +1,21 @@
-import 'dart:math' as math;
-
 import 'package:flutter/material.dart';
 
 import '../../../core/theme/app_theme.dart';
+import '../../../core/ui/lucide_icon.dart';
 import '../../../core/ui/pressable.dart';
+import '../../daily_goal/domain/daily_goal.dart';
 import '../../daily_goal/present/daily_goal_ring.dart';
 import '../data/learn_models.dart';
 import 'path_art/path_art_view.dart';
 import 'streak_flame.dart';
 
-/// The white bar over Studie: today's XP, the reading streak and the energy
+/// The white bar over Studie: today's minutes, the reading streak and the energy
 /// that is left, each a button to what is behind it.
 class LearnStatBar extends StatelessWidget {
   const LearnStatBar({
     super.key,
     required this.state,
+    required this.goal,
     required this.onGoal,
     required this.onStreak,
     required this.onEnergy,
@@ -22,6 +23,7 @@ class LearnStatBar extends StatelessWidget {
   });
 
   final LearnState state;
+  final DailyGoalProgress goal;
 
   /// The day's reading goal was just seen reached.
   final bool burst;
@@ -32,10 +34,7 @@ class LearnStatBar extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final goal = state.xpGoal;
-    final share = goal <= 0 ? 0.0 : (state.xpToday / goal).clamp(0.0, 1.0);
     final energy = state.energy;
-    final still = MediaQuery.disableAnimationsOf(context);
     final line = Container(
       width: 1,
       height: 30,
@@ -57,33 +56,54 @@ class LearnStatBar extends StatelessWidget {
         children: [
           Expanded(
             child: _Stat(
-              label: share >= 1
-                  ? 'Dagdoel gehaald: ${state.xpToday} XP'
-                  : 'Dagdoel: ${state.xpToday} van $goal XP',
+              label: goal.reached
+                  ? 'Dagdoel van ${goal.minutes} minuten gehaald'
+                  : 'Dagdoel: ${goal.minutesShown} van ${goal.minutes} minuten',
               onTap: onGoal,
-              number: '${state.xpToday}',
-              unit: 'van $goal XP',
-              icon: TweenAnimationBuilder<double>(
-                tween: Tween(end: share),
-                duration: still
-                    ? Duration.zero
-                    : const Duration(milliseconds: 500),
-                curve: const Cubic(.33, 1, .68, 1),
-                builder: (_, value, _) => Stack(
-                  clipBehavior: Clip.none,
-                  alignment: Alignment.center,
-                  children: [
-                    CustomPaint(
-                      size: const Size.square(24),
-                      painter: _GoalRing(value, AppTheme.ruleStrong),
+              number: goal.reached ? 'Gehaald' : 'Vandaag',
+              numberSize: 14,
+              unit: 'doel ${goal.minutes} min',
+              iconWidth: 40,
+              icon: Stack(
+                clipBehavior: Clip.none,
+                alignment: Alignment.center,
+                children: [
+                  DailyGoalArc(
+                    progress: goal.progress,
+                    size: 40,
+                    stroke: 4.6,
+                    child: Center(
+                      child: Padding(
+                        padding: const EdgeInsets.only(top: 5),
+                        child: goal.reached
+                            ? LucideIcon(
+                                LucideIcons.check,
+                                size: 17,
+                                strokeWidth: 3.4,
+                                color: AppTheme.positive,
+                              )
+                            : Text(
+                                '${goal.minutesShown}',
+                                style: AppTheme.h3.copyWith(
+                                  fontSize: 15,
+                                  height: 1.2,
+                                  fontWeight: FontWeight.w700,
+                                  fontFeatures: const [
+                                    FontFeature.tabularFigures(),
+                                  ],
+                                ),
+                              ),
+                      ),
                     ),
-                    Positioned(
-                      left: -9,
-                      top: -9,
-                      child: GoalBurst(size: 42, play: burst),
+                  ),
+                  Positioned.fill(
+                    child: OverflowBox(
+                      maxWidth: 62,
+                      maxHeight: 62,
+                      child: GoalBurst(size: 62, play: burst),
                     ),
-                  ],
-                ),
+                  ),
+                ],
               ),
             ),
           ),
@@ -129,11 +149,15 @@ class _Stat extends StatefulWidget {
     required this.number,
     required this.unit,
     required this.onTap,
+    this.numberSize = 17,
+    this.iconWidth = 28,
   });
 
   final String label;
   final Widget icon;
+  final double iconWidth;
   final String number;
+  final double numberSize;
   final String unit;
   final VoidCallback? onTap;
 
@@ -175,7 +199,10 @@ class _StatState extends State<_Stat> {
             child: Row(
               mainAxisSize: MainAxisSize.min,
               children: [
-                SizedBox.square(dimension: 28, child: Center(child: widget.icon)),
+                SizedBox(
+                  width: widget.iconWidth,
+                  child: Center(child: widget.icon),
+                ),
                 const SizedBox(width: 8),
                 Column(
                   mainAxisSize: MainAxisSize.min,
@@ -184,7 +211,7 @@ class _StatState extends State<_Stat> {
                     Text(
                       widget.number,
                       style: AppTheme.h3.copyWith(
-                        fontSize: 17,
+                        fontSize: widget.numberSize,
                         height: 1.2,
                         fontWeight: FontWeight.w700,
                         fontFeatures: const [FontFeature.tabularFigures()],
@@ -207,36 +234,4 @@ class _StatState extends State<_Stat> {
       ),
     );
   }
-}
-
-class _GoalRing extends CustomPainter {
-  const _GoalRing(this.share, this.track);
-
-  final double share;
-  final Color track;
-
-  @override
-  void paint(Canvas canvas, Size size) {
-    canvas.scale(size.width / 36);
-    final paint = Paint()
-      ..style = PaintingStyle.stroke
-      ..strokeWidth = 6
-      ..color = track;
-    const centre = Offset(18, 18);
-    canvas.drawCircle(centre, 14, paint);
-    if (share <= 0) return;
-    canvas.drawArc(
-      Rect.fromCircle(center: centre, radius: 14),
-      -math.pi / 2,
-      2 * math.pi * share,
-      false,
-      paint
-        ..color = AppTheme.lightTeal
-        ..strokeCap = StrokeCap.round,
-    );
-  }
-
-  @override
-  bool shouldRepaint(_GoalRing old) =>
-      old.share != share || old.track != track;
 }

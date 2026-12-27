@@ -9,8 +9,11 @@ import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
 import '../../../core/ui/lucide_icon.dart';
 import '../../daily_goal/present/daily_goal_moments.dart';
+import '../../daily_goal/present/daily_goal_providers.dart';
+import '../../daily_goal/present/daily_goal_sheet.dart';
 import '../../dashboard/present/dashboard_providers.dart';
 import '../../leerpad/data/lesson_place_store.dart';
+import '../../onboarding/present/tour_controller.dart';
 import '../../progress_tree/present/progress_tree_providers.dart';
 import '../data/learn_models.dart';
 import '../data/learn_repository.dart';
@@ -39,6 +42,9 @@ class _LearnScreenState extends ConsumerState<LearnScreen> {
   bool _showPath = false;
   bool _busy = false;
   String? _scrolledTo;
+
+  /// The last place the guide asked for, once it has been followed.
+  GuideLearnRequest? _guided;
 
   @override
   void dispose() {
@@ -120,6 +126,13 @@ class _LearnScreenState extends ConsumerState<LearnScreen> {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
+    final asked = ref.watch(guideLearnRequestProvider);
+    if (asked != null && !identical(asked, _guided)) {
+      _guided = asked;
+      _choosing = asked.choosing;
+      // The banner the guide points at is not on the page of a finished book.
+      _showPath = true;
+    }
     final async = ref.watch(learnStateProvider);
     final studyId = async.value?.study?.id;
     final state = async.value?.withBegun({
@@ -140,13 +153,18 @@ class _LearnScreenState extends ConsumerState<LearnScreen> {
   Widget _body(LearnState state) {
     final study = state.study;
     if (study == null || _choosing) {
-      return ChooseStudyView(
-        suggestions: state.suggestions,
-        following: study,
-        followingDone: state.lessonsDone,
-        // The sheet of the book says it when this fails.
-        onBegin: (id) => _choose(id, quiet: true),
-        onBack: study == null ? null : () => setState(() => _choosing = false),
+      return TourAnchor(
+        id: TourAnchorIds.learnChoice,
+        child: ChooseStudyView(
+          suggestions: state.suggestions,
+          following: study,
+          followingDone: state.lessonsDone,
+          // The sheet of the book says it when this fails.
+          onBegin: (id) => _choose(id, quiet: true),
+          onBack: study == null
+              ? null
+              : () => setState(() => _choosing = false),
+        ),
       );
     }
     if (state.finished && !_showPath) return _finished(state, study);
@@ -162,8 +180,9 @@ class _LearnScreenState extends ConsumerState<LearnScreen> {
         DailyGoalMoments(
           builder: (context, burst) => LearnStatBar(
             state: state,
+            goal: ref.watch(dailyGoalProvider.select((s) => s.progress)),
             burst: burst,
-            onGoal: () => showHowSheet(context, state),
+            onGoal: () => showDailyGoalSheet(context),
             onStreak: () => showReeksSheet(context, ref),
             onEnergy: () => showEnergyScreen(context),
           ),
@@ -401,63 +420,66 @@ class _TopCard extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 Expanded(
-                  child: Semantics(
-                    button: true,
-                    label: '$study, $title. Ander bijbelboek kiezen',
-                    excludeSemantics: true,
-                    child: InkWell(
-                      onTap: AppHaptics.tap(onChoose),
-                      child: Padding(
-                        padding: const EdgeInsets.fromLTRB(16, 8, 12, 8),
-                        child: Row(
-                          children: [
-                            Expanded(
-                              child: Column(
-                                crossAxisAlignment: CrossAxisAlignment.start,
-                                mainAxisAlignment: MainAxisAlignment.center,
-                                children: [
-                                  Text(
-                                    eyebrow.toUpperCase(),
-                                    maxLines: 1,
-                                    overflow: TextOverflow.ellipsis,
-                                    style: AppTheme.eyebrow.copyWith(
-                                      fontSize: 10.5,
-                                      height: 1.4,
-                                      color: const Color(0xEBFFFFFF),
+                  child: TourAnchor(
+                    id: TourAnchorIds.learnBanner,
+                    child: Semantics(
+                      button: true,
+                      label: '$study, $title. Ander bijbelboek kiezen',
+                      excludeSemantics: true,
+                      child: InkWell(
+                        onTap: AppHaptics.tap(onChoose),
+                        child: Padding(
+                          padding: const EdgeInsets.fromLTRB(16, 8, 12, 8),
+                          child: Row(
+                            children: [
+                              Expanded(
+                                child: Column(
+                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                  mainAxisAlignment: MainAxisAlignment.center,
+                                  children: [
+                                    Text(
+                                      eyebrow.toUpperCase(),
+                                      maxLines: 1,
+                                      overflow: TextOverflow.ellipsis,
+                                      style: AppTheme.eyebrow.copyWith(
+                                        fontSize: 10.5,
+                                        height: 1.4,
+                                        color: const Color(0xEBFFFFFF),
+                                      ),
                                     ),
-                                  ),
-                                  const SizedBox(height: 3),
-                                  Text(
-                                    title,
-                                    maxLines: 1,
-                                    overflow: TextOverflow.ellipsis,
-                                    style: AppTheme.h2.copyWith(
-                                      fontSize: 17,
-                                      letterSpacing: -.2,
-                                      height: 1.3,
-                                      color: Colors.white,
+                                    const SizedBox(height: 3),
+                                    Text(
+                                      title,
+                                      maxLines: 1,
+                                      overflow: TextOverflow.ellipsis,
+                                      style: AppTheme.h2.copyWith(
+                                        fontSize: 17,
+                                        letterSpacing: -.2,
+                                        height: 1.3,
+                                        color: Colors.white,
+                                      ),
                                     ),
-                                  ),
-                                ],
+                                  ],
+                                ),
                               ),
-                            ),
-                            const SizedBox(width: 10),
-                            Container(
-                              width: 30,
-                              height: 30,
-                              alignment: Alignment.center,
-                              decoration: const BoxDecoration(
-                                color: Color(0x33FFFFFF),
-                                shape: BoxShape.circle,
+                              const SizedBox(width: 10),
+                              Container(
+                                width: 30,
+                                height: 30,
+                                alignment: Alignment.center,
+                                decoration: const BoxDecoration(
+                                  color: Color(0x33FFFFFF),
+                                  shape: BoxShape.circle,
+                                ),
+                                child: const LucideIcon(
+                                  LucideIcons.chevronDown,
+                                  size: 17,
+                                  color: Colors.white,
+                                  strokeWidth: 2.6,
+                                ),
                               ),
-                              child: const LucideIcon(
-                                LucideIcons.chevronDown,
-                                size: 17,
-                                color: Colors.white,
-                                strokeWidth: 2.6,
-                              ),
-                            ),
-                          ],
+                            ],
+                          ),
                         ),
                       ),
                     ),
