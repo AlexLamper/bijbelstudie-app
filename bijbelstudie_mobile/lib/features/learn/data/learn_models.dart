@@ -1,6 +1,8 @@
 /// "Mijn pad" as `/api/v1/learn` answers it (the website's lib/learn/state.ts).
 library;
 
+import '../../leerpad/data/leerpad_titles.g.dart';
+
 int _int(Object? v) => v is num ? v.round() : 0;
 String _str(Object? v) => v is String ? v : '';
 Map<String, dynamic>? _map(Object? v) =>
@@ -99,6 +101,17 @@ class LearnNode {
   final String subtitle;
   final String button;
 
+  LearnNode copyWith({String? title, String? button}) => LearnNode(
+    id: id,
+    kind: kind,
+    state: state,
+    day: day,
+    part: part,
+    title: title ?? this.title,
+    subtitle: subtitle,
+    button: button ?? this.button,
+  );
+
   bool get done => state == 'done';
   bool get locked => state == 'locked';
 
@@ -182,6 +195,36 @@ class LearnState {
   final LearnStudyCard? nextStudy;
   final int? percentCorrect;
 
+  /// The path with "Verder met les" on the lessons that were left halfway.
+  LearnState withBegun(Set<int> days) => days.isEmpty
+      ? this
+      : LearnState(
+          suggestions: suggestions,
+          study: study,
+          totalMinutes: totalMinutes,
+          nodes: [
+            for (final node in nodes)
+              node.kind == 'lesson' && !node.done && days.contains(node.day)
+                  ? node.copyWith(button: 'Verder met les')
+                  : node,
+          ],
+          currentId: currentId,
+          topEyebrow: topEyebrow,
+          topTitle: topTitle,
+          topDay: topDay,
+          lessonsDone: lessonsDone,
+          reviewCount: reviewCount,
+          reviewCost: reviewCost,
+          energy: energy,
+          streak: streak,
+          xp: xp,
+          xpToday: xpToday,
+          xpGoal: xpGoal,
+          finished: finished,
+          nextStudy: nextStudy,
+          percentCorrect: percentCorrect,
+        );
+
   factory LearnState.fromJson(Map<String, dynamic> j) {
     final study = isBookStudy(_str(_map(j['study'])?['id']))
         ? _map(j['study'])
@@ -190,17 +233,33 @@ class LearnState {
     final finished = _map(j['finished']);
     final next = _map(finished?['next']);
     final review = _map(j['review']);
+    // The server names a lesson after the part of the book it is in, so several
+    // in a row are called the same. The lesson itself has a title of its own.
+    final titles = leerpadTitles[_str(study?['id'])] ?? const <int, String>{};
+    final serverTitle = _str(top?['title']);
+    final topDay = top?['day'] is num ? _int(top?['day']) : null;
+    final topIsLesson = _list(j['nodes'])
+        .map(LearnNode.fromJson)
+        .any(
+          (n) =>
+              n.kind == 'lesson' && n.day == topDay && n.title == serverTitle,
+        );
     return LearnState(
       suggestions: _list(
         j['suggestions'],
       ).map(LearnStudyCard.fromJson).where((s) => isBookStudy(s.id)).toList(),
       study: study == null ? null : LearnStudyCard.fromJson(study),
       totalMinutes: _int(study?['totalMinutes']),
-      nodes: _list(j['nodes']).map(LearnNode.fromJson).toList(),
+      nodes: [
+        for (final node in _list(j['nodes']).map(LearnNode.fromJson))
+          node.kind == 'lesson' && titles.containsKey(node.day)
+              ? node.copyWith(title: titles[node.day])
+              : node,
+      ],
       currentId: j['currentId'] as String?,
       topEyebrow: _str(top?['eyebrow']),
-      topTitle: testName(_str(top?['title'])),
-      topDay: top?['day'] is num ? _int(top?['day']) : null,
+      topTitle: (topIsLesson ? titles[topDay] : null) ?? testName(serverTitle),
+      topDay: topDay,
       lessonsDone: _int(j['lessonsDone']),
       reviewCount: _int(review?['count']),
       reviewCost: _int(review?['cost']),

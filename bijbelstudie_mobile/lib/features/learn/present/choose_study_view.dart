@@ -9,52 +9,20 @@ import '../../../core/ui/lucide_icon.dart';
 import '../../../core/ui/page_header.dart';
 import '../../leerpad/data/leerpad_data.dart';
 import '../../studies/present/studies_providers.dart';
+import '../data/chapter_query.dart';
 import '../data/learn_models.dart';
 import '../data/learn_repository.dart';
+import 'book_tiles.dart';
 import 'chapter_sheet.dart';
 import 'learn_ui.dart';
 import 'path_art/path_art_view.dart';
 import 'study_banner_surface.dart';
 
-/// The books by kind, with the place of the first and the last of them in
-/// [BibleBooks.all].
-const _groups = <(String, int, int)>[
-  ('De Wet', 0, 4),
-  ('Geschiedenis', 5, 16),
-  ('Poëzie en wijsheid', 17, 21),
-  ('Grote profeten', 22, 26),
-  ('Kleine profeten', 27, 38),
-  ('Evangeliën en Handelingen', 39, 43),
-  ('Brieven van Paulus', 44, 56),
-  ('Andere brieven en Openbaring', 57, 65),
-];
-
-/// The drawing that stands for each book, in the order of [BibleBooks.all].
-/// The website has the same list (`components/learn/BookGrid.tsx`).
-const _bookArt = <String>[
-  'creation', 'sea', 'temple', 'tent', 'tablets', //
-  'trumpet', 'jug', 'bread', 'lamp', 'harp', 'king', 'prophet', 'harp', //
-  'temple', 'wisdom', 'city', 'king', //
-  'camel', 'harp', 'wisdom', 'hourglass', 'vine', //
-  'prophet', 'letter', 'prayer', 'temple', 'lion', //
-  'house', 'flames', 'shepherd', 'city', 'whale', 'manger', 'lion', //
-  'prayer', 'trumpet', 'temple', 'lamp', 'prophet', //
-  'manger', 'baptist', 'sower', 'lamp', 'ship', //
-  'letter', 'runner', 'jug', 'vine', 'armour', 'prayer', 'creation', //
-  'trumpet', 'letter', 'house', 'runner', 'wisdom', 'letter', //
-  'tablets', 'sower', 'shepherd', 'lamp', 'house', 'letter', 'letter', //
-  'flames', 'city',
-];
-
-String _plain(String s) => s
-    .toLowerCase()
-    .replaceAll(RegExp('[ëéèê]'), 'e')
-    .replaceAll(RegExp('[ïí]'), 'i')
-    .replaceAll(RegExp('[üú]'), 'u')
-    .replaceAll(RegExp('[öó]'), 'o');
-
 String _lessons(int n) => n == 1 ? '1 les' : '$n lessen';
-String _books(int n) => n == 1 ? '1 boek' : '$n boeken';
+String _chapters(_Book b) {
+  final n = BibleBooks.chaptersIn(BibleBooks.all[b.position]);
+  return '$n ${n == 1 ? 'hoofdstuk' : 'hoofdstukken'}';
+}
 
 /// A bible book as a study, with how far the reader is in it.
 class _Book {
@@ -68,20 +36,43 @@ class _Book {
   final int done;
 
   String get title => study.shortName;
-  String get art => _bookArt[position];
+  String get art => bookArt[position];
   bool get old => position < 39;
   String get group =>
-      _groups.firstWhere((g) => position >= g.$2 && position <= g.$3).$1;
+      bookGroups.firstWhere((g) => position >= g.$2 && position <= g.$3).$1;
   bool get complete => study.lessonCount > 0 && done == study.lessonCount;
   bool get busy => done > 0 && !complete;
   double get share => study.lessonCount == 0 ? 0 : done / study.lessonCount;
   String get lessons => _lessons(study.lessonCount);
   String get ready => '$done van ${study.lessonCount} klaar';
   String get line => complete ? '$lessons klaar' : (busy ? ready : lessons);
+
+  /// As a book to follow, lesson by lesson.
+  BookTileData asStudy({required bool now}) => BookTileData(
+    title: title,
+    art: art,
+    line: line,
+    share: share,
+    complete: complete,
+    spoken:
+        '$title, ${done > 0 ? ready : lessons}'
+        '${now ? ', dit boek volg je nu' : ''}',
+  );
+
+  /// As a book to pick one chapter from.
+  BookTileData get asChapters => BookTileData(
+    title: title,
+    art: art,
+    line: _chapters(this),
+    spoken: '$title, ${_chapters(this)}',
+  );
 }
 
-/// "Kies een bijbelboek": the book being followed, four to begin with, and all
-/// sixty-six. A tap on one tells about it first.
+/// "Wat wil je studeren?": a whole book for the path, or one chapter on its own.
+///
+/// For a book: the one being followed, four to begin with, and all sixty-six. A
+/// tap on one tells about it first. For a chapter: the same books, and a tap
+/// opens its chapters. The path stays where it is.
 class ChooseStudyView extends ConsumerStatefulWidget {
   const ChooseStudyView({
     super.key,
@@ -90,7 +81,11 @@ class ChooseStudyView extends ConsumerStatefulWidget {
     required this.followingDone,
     required this.onBegin,
     this.onBack,
+    this.single = false,
   });
+
+  /// Opens on "Eén hoofdstuk".
+  final bool single;
 
   /// What the server would start with; stands in for the list while that loads.
   final List<LearnStudyCard> suggestions;
@@ -114,6 +109,9 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
 
   /// 0 all, 1 the Old Testament, 2 the New.
   int _testament = 0;
+
+  /// One chapter instead of a whole book.
+  late bool _single = widget.single;
 
   @override
   void dispose() {
@@ -164,6 +162,10 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
     ),
   );
 
+  void _tap(_Book book) => _single
+      ? showChapterSheet(context, position: book.position)
+      : _open(book);
+
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
@@ -173,16 +175,27 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
         ? null
         : books.where((b) => b.study.id == widget.following!.id).firstOrNull;
 
-    final q = _plain(_search.text.trim());
+    // "openbaring 7" is a chapter in both modes, and its book below it.
+    final exact = chaptersFor(_search.text);
+    final typed = plainText(_search.text.trim());
+    final q = exact.isEmpty
+        ? typed
+        : typed.replaceFirst(RegExp(r'\.?\s*\d+$'), '');
     // A book by its name first; without one, what it is about counts.
-    var hits = books.where((b) => _plain(b.study.title).contains(q)).toList();
+    var hits = books
+        .where((b) => plainText(b.study.title).contains(q))
+        .toList();
     if (q.isNotEmpty && hits.isEmpty) {
-      hits = books.where((b) => _plain(b.study.search).contains(q)).toList();
+      hits = books.where((b) => plainText(b.study.search).contains(q)).toList();
     }
     hits = [
       for (final b in hits)
         if (_testament == 0 || b.old == (_testament == 1)) b,
     ];
+    if (exact.isNotEmpty) {
+      final found = {for (final c in exact) c.position};
+      hits = books.where((b) => found.contains(b.position)).toList();
+    }
     final lead = [
       for (final id in leerpadLeading)
         ?books.where((b) => b.study.id == id).firstOrNull,
@@ -192,7 +205,7 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
     return Column(
       children: [
         PageHeader(
-          title: widget.onBack == null ? 'Studie' : 'Kies een bijbelboek',
+          title: widget.onBack == null ? 'Studie' : 'Wat wil je studeren?',
           onBack: widget.onBack,
           surface: true,
           hairline: true,
@@ -203,22 +216,19 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
             keyboardDismissBehavior: ScrollViewKeyboardDismissBehavior.onDrag,
             slivers: [
               SliverPadding(
-                padding: const EdgeInsets.fromLTRB(20, 4, 20, 0),
+                padding: const EdgeInsets.fromLTRB(20, 14, 20, 0),
                 sliver: SliverList.list(
                   children: [
                     if (widget.onBack == null) ...[
-                      Text(
-                        'Met welk bijbelboek wil je beginnen?',
-                        style: AppTheme.h1,
-                      ),
-                      const SizedBox(height: 4),
-                    ],
-                    Text(
-                      'Wisselen kan altijd. Je voortgang blijft bewaard.',
-                      style: AppTheme.body,
-                    ),
-                    if (now != null && widget.onBack != null) ...[
+                      Text('Wat wil je studeren?', style: AppTheme.h1),
                       const SizedBox(height: 12),
+                    ],
+                    _KindSwitch(
+                      single: _single,
+                      onChanged: (single) => setState(() => _single = single),
+                    ),
+                    if (!_single && now != null && widget.onBack != null) ...[
+                      const SizedBox(height: 14),
                       _Following(book: now, onTap: widget.onBack!),
                       const SizedBox(height: StudyBannerSurface.edge),
                     ],
@@ -227,20 +237,34 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
                 ),
               ),
               PinnedHeaderSliver(child: _filters(hits)),
-              if (lead.isNotEmpty && q.isEmpty && _testament == 0)
+              if (exact.isNotEmpty)
+                SliverPadding(
+                  padding: const EdgeInsets.fromLTRB(20, 4, 20, 0),
+                  sliver: SliverList.list(
+                    children: [
+                      for (final (i, chapter) in exact.indexed) ...[
+                        if (i > 0) const SizedBox(height: 8),
+                        _ChapterHit(
+                          chapter: chapter,
+                          onTap: () => showChapterCard(context, chapter),
+                        ),
+                      ],
+                    ],
+                  ),
+                ),
+              if (!_single && lead.isNotEmpty && q.isEmpty && _testament == 0)
                 SliverPadding(
                   padding: const EdgeInsets.fromLTRB(20, 8, 20, 0),
                   sliver: SliverList.list(
                     children: [
                       Text('Goed om mee te beginnen', style: AppTheme.h2),
                       const SizedBox(height: 10),
-                      _Pairs(
+                      BookPairs(
                         gap: 10,
                         children: [
                           for (final b in lead)
-                            _LeadTile(
-                              book: b,
-                              now: b == now,
+                            BookLeadTile(
+                              book: b.asStudy(now: b == now),
                               onTap: () => _open(b),
                             ),
                         ],
@@ -274,7 +298,7 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
                         : const AppLoader(),
                   ),
                 )
-              else if (hits.isEmpty)
+              else if (hits.isEmpty && exact.isEmpty)
                 SliverToBoxAdapter(
                   child: Padding(
                     padding: const EdgeInsets.fromLTRB(20, 32, 20, 32),
@@ -323,26 +347,21 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
     padding: const EdgeInsets.fromLTRB(20, 10, 20, 10),
     child: Column(
       children: [
-        Row(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Expanded(
-              child: _SearchField(
-                controller: _search,
-                onChanged: () => setState(() {}),
-                onSubmit: () {
-                  if (_search.text.trim().isNotEmpty && hits.isNotEmpty) {
-                    _open(hits.first);
-                  }
-                },
-              ),
-            ),
-            const SizedBox(width: 8),
-            _ChapterButton(onTap: () => showChapterSheet(context)),
-          ],
+        BookSearchField(
+          controller: _search,
+          hint: _single ? 'Bijvoorbeeld Openbaring 7' : 'Zoek een bijbelboek',
+          onChanged: () => setState(() {}),
+          onSubmit: () {
+            final chapter = chaptersFor(_search.text).firstOrNull;
+            if (chapter != null) {
+              showChapterCard(context, chapter);
+            } else if (_search.text.trim().isNotEmpty && hits.isNotEmpty) {
+              _tap(hits.first);
+            }
+          },
         ),
         const SizedBox(height: 6),
-        _Segments(
+        BookSegments(
           labels: const ['Alle', 'Oude Testament', 'Nieuwe Testament'],
           selected: _testament,
           onChanged: (i) => setState(() => _testament = i),
@@ -356,42 +375,22 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
         padding: const EdgeInsets.fromLTRB(20, 22, 20, 0),
         sliver: SliverList.list(
           children: [
-            Row(
-              crossAxisAlignment: CrossAxisAlignment.baseline,
-              textBaseline: TextBaseline.alphabetic,
-              children: [
-                Text(name, style: AppTheme.h2),
-                const SizedBox(width: 8),
-                Text(_books(books.length), style: AppTheme.meta),
-              ],
-            ),
-            for (final (group, from, to) in _groups)
+            TestamentHeading(name: name, count: books.length),
+            for (final (group, from, to) in bookGroups)
               if (books.any((b) => b.position >= from && b.position <= to)) ...[
                 const SizedBox(height: 12),
-                Row(
-                  children: [
-                    Flexible(
-                      child: Text(
-                        group,
-                        style: AppTheme.meta.copyWith(
-                          fontWeight: FontWeight.w700,
-                        ),
-                      ),
-                    ),
-                    const SizedBox(width: 12),
-                    Expanded(child: Container(height: 2, color: AppTheme.rule)),
-                  ],
-                ),
+                BookGroupLine(group),
                 const SizedBox(height: 8),
-                _Pairs(
+                BookPairs(
                   gap: 7,
                   children: [
                     for (final b in books)
                       if (b.position >= from && b.position <= to)
-                        _BookTile(
-                          book: b,
-                          now: b == now,
-                          onTap: () => _open(b),
+                        BookTile(
+                          book: _single
+                              ? b.asChapters
+                              : b.asStudy(now: b == now),
+                          onTap: () => _tap(b),
                         ),
                   ],
                 ),
@@ -401,162 +400,96 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
       );
 }
 
-/// Two columns of tiles; those next to each other are equally high.
-class _Pairs extends StatelessWidget {
-  const _Pairs({required this.children, required this.gap});
+/// "Heel boek" or "Eén hoofdstuk".
+class _KindSwitch extends StatelessWidget {
+  const _KindSwitch({required this.single, required this.onChanged});
 
-  final List<Widget> children;
-  final double gap;
-
-  @override
-  Widget build(BuildContext context) => Column(
-    children: [
-      for (var i = 0; i < children.length; i += 2) ...[
-        if (i > 0) SizedBox(height: gap),
-        IntrinsicHeight(
-          child: Row(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              Expanded(child: children[i]),
-              const SizedBox(width: 10),
-              Expanded(
-                child: i + 1 < children.length
-                    ? children[i + 1]
-                    : const SizedBox.shrink(),
-              ),
-            ],
-          ),
-        ),
-      ],
-    ],
-  );
-}
-
-String _spoken(_Book b, bool now) =>
-    '${b.title}, ${b.done > 0 ? b.ready : b.lessons}'
-    '${now ? ', dit boek volg je nu' : ''}';
-
-class _LeadTile extends StatelessWidget {
-  const _LeadTile({required this.book, required this.now, required this.onTap});
-
-  final _Book book;
-  final bool now;
-  final VoidCallback onTap;
+  final bool single;
+  final ValueChanged<bool> onChanged;
 
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    return Semantics(
-      button: true,
-      label: _spoken(book, now),
-      excludeSemantics: true,
-      child: AppTile(
-        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
-        onTap: onTap,
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Center(child: ArtPicture(book.art, size: 92)),
-            const SizedBox(height: 6),
-            Text(book.title, style: AppTheme.h3),
-            Text(book.line, style: AppTheme.small),
-            if (book.busy) ...[
-              const SizedBox(height: 6),
-              SiteProgressBar(value: book.share, height: 6),
-            ],
-          ],
-        ),
-      ),
+    return BookPairs(
+      gap: 10,
+      children: [
+        for (final (value, icon, title, text) in const [
+          (false, LucideIcons.library, 'Heel boek', 'Les voor les, op je pad'),
+          (
+            true,
+            LucideIcons.fileText,
+            'Eén hoofdstuk',
+            'Los, je pad blijft staan',
+          ),
+        ])
+          AppTile(
+            selected: single == value,
+            padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 12),
+            onTap: () => onChanged(value),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Row(
+                  children: [
+                    LucideIcon(icon, size: 20, color: AppTheme.tealStrong),
+                    const SizedBox(width: 8),
+                    Expanded(
+                      child: FittedBox(
+                        fit: BoxFit.scaleDown,
+                        alignment: Alignment.centerLeft,
+                        child: Text(title, style: AppTheme.h3),
+                      ),
+                    ),
+                  ],
+                ),
+                const SizedBox(height: 4),
+                Text(text, style: AppTheme.small),
+              ],
+            ),
+          ),
+      ],
     );
   }
 }
 
-class _BookTile extends StatelessWidget {
-  const _BookTile({required this.book, required this.now, required this.onTap});
+/// A chapter found by its number.
+class _ChapterHit extends StatelessWidget {
+  const _ChapterHit({required this.chapter, required this.onTap});
 
-  final _Book book;
-  final bool now;
+  final StudyChapter chapter;
   final VoidCallback onTap;
 
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    // A long name leaves less room for the drawing.
-    final size = book.title.length > 14 ? 28.0 : 40.0;
-    return Semantics(
-      button: true,
-      label: _spoken(book, now),
-      excludeSemantics: true,
-      child: AppTile(
-        padding: EdgeInsets.zero,
-        onTap: onTap,
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(minHeight: 66),
-          child: Stack(
-            children: [
-              Positioned(
-                right: 6,
-                bottom: 3,
-                child: ArtPicture(
-                  book.art,
-                  size: size,
-                  ground: false,
-                  still: true,
-                ),
-              ),
-              Padding(
-                padding: const EdgeInsets.fromLTRB(10, 8, 10, 8),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    FittedBox(
-                      fit: BoxFit.scaleDown,
-                      child: Text(
-                        book.title,
-                        maxLines: 1,
-                        style: AppTheme.body.copyWith(
-                          fontWeight: FontWeight.w700,
-                          letterSpacing: -.1,
-                          height: 1.35,
-                          color: AppTheme.ink,
-                        ),
-                      ),
-                    ),
-                    const SizedBox(height: 1),
-                    Text(book.line, style: AppTheme.small),
-                    if (book.busy) ...[
-                      const SizedBox(height: 4),
-                      SizedBox(
-                        width: 92,
-                        child: SiteProgressBar(value: book.share, height: 5),
-                      ),
-                    ],
-                  ],
-                ),
-              ),
-              if (book.complete)
-                Positioned(
-                  right: 7,
-                  top: 7,
-                  child: Container(
-                    width: 18,
-                    height: 18,
-                    alignment: Alignment.center,
-                    decoration: const BoxDecoration(
-                      color: AppTheme.lightTeal,
-                      shape: BoxShape.circle,
-                    ),
-                    child: const LucideIcon(
-                      LucideIcons.check,
-                      size: 12,
-                      color: Colors.white,
-                      strokeWidth: 3.4,
-                    ),
-                  ),
-                ),
-            ],
+    return AppTile(
+      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
+      onTap: onTap,
+      child: Row(
+        children: [
+          ArtPicture(
+            bookArt[chapter.position],
+            size: 48,
+            ground: false,
+            still: true,
           ),
-        ),
+          const SizedBox(width: 12),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(chapter.reference, style: AppTheme.h3),
+                if (chapter.title.isNotEmpty)
+                  Text(chapter.title, style: AppTheme.meta),
+              ],
+            ),
+          ),
+          LucideIcon(
+            LucideIcons.chevronRight,
+            size: 18,
+            color: AppTheme.inkFaint,
+          ),
+        ],
       ),
     );
   }
@@ -659,182 +592,6 @@ class _Following extends StatelessWidget {
       ),
     );
   }
-}
-
-class _SearchField extends StatelessWidget {
-  const _SearchField({
-    required this.controller,
-    required this.onChanged,
-    required this.onSubmit,
-  });
-
-  final TextEditingController controller;
-  final VoidCallback onChanged;
-  final VoidCallback onSubmit;
-
-  @override
-  Widget build(BuildContext context) {
-    OutlineInputBorder edge(Color color, double width) => OutlineInputBorder(
-      borderRadius: BorderRadius.circular(12),
-      borderSide: BorderSide(color: color, width: width),
-    );
-    return TextField(
-      controller: controller,
-      onChanged: (_) => onChanged(),
-      onSubmitted: (_) => onSubmit(),
-      textInputAction: TextInputAction.search,
-      style: AppTheme.body.copyWith(fontSize: 15, color: AppTheme.ink),
-      decoration: InputDecoration(
-        isDense: true,
-        filled: true,
-        fillColor: AppTheme.surface,
-        hintText: 'Zoek een bijbelboek',
-        hintStyle: AppTheme.body.copyWith(
-          fontSize: 15,
-          color: AppTheme.inkFaint,
-        ),
-        contentPadding: const EdgeInsets.symmetric(vertical: 12),
-        prefixIconConstraints: const BoxConstraints(minHeight: 44, minWidth: 40),
-        prefixIcon: Center(
-          widthFactor: 1,
-          heightFactor: 1,
-          child: Padding(
-            padding: const EdgeInsets.only(left: 12, right: 10),
-            child: LucideIcon(
-              LucideIcons.search,
-              size: 18,
-              color: AppTheme.inkMuted,
-            ),
-          ),
-        ),
-        suffixIconConstraints: const BoxConstraints(minHeight: 44, minWidth: 0),
-        suffixIcon: controller.text.isEmpty
-            ? null
-            : IconButton(
-                tooltip: 'Zoekveld leegmaken',
-                visualDensity: VisualDensity.compact,
-                onPressed: () {
-                  controller.clear();
-                  onChanged();
-                },
-                icon: LucideIcon(
-                  LucideIcons.x,
-                  size: 18,
-                  color: AppTheme.inkMuted,
-                ),
-              ),
-        border: edge(AppTheme.ruleStrong, 1),
-        enabledBorder: edge(AppTheme.ruleStrong, 1),
-        focusedBorder: edge(AppTheme.lightTeal, 2),
-      ),
-    );
-  }
-}
-
-class _ChapterButton extends StatelessWidget {
-  const _ChapterButton({required this.onTap});
-
-  final VoidCallback onTap;
-
-  @override
-  Widget build(BuildContext context) => Semantics(
-    button: true,
-    label: 'Kies een hoofdstuk',
-    excludeSemantics: true,
-    child: PressDown(
-      edge: AppTheme.ruleStrong,
-      radius: BorderRadius.circular(12),
-      depth: 3,
-      onTap: AppHaptics.tap(onTap),
-      child: Container(
-        constraints: const BoxConstraints(minHeight: 44),
-        padding: const EdgeInsets.symmetric(horizontal: 12),
-        decoration: BoxDecoration(
-          color: AppTheme.surface,
-          borderRadius: BorderRadius.circular(12),
-          border: Border.all(color: AppTheme.ruleStrong),
-        ),
-        child: Row(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            LucideIcon(LucideIcons.bookOpen, size: 18, color: AppTheme.ink),
-            const SizedBox(width: 8),
-            Text('Hoofdstuk', style: AppTheme.buttonLabel.copyWith(color: AppTheme.ink)),
-          ],
-        ),
-      ),
-    ),
-  );
-}
-
-/// `.seg.smal`: the width of the screen, shared by the length of the labels.
-class _Segments extends StatelessWidget {
-  const _Segments({
-    required this.labels,
-    required this.selected,
-    required this.onChanged,
-  });
-
-  final List<String> labels;
-  final int selected;
-  final ValueChanged<int> onChanged;
-
-  @override
-  Widget build(BuildContext context) => Container(
-    padding: const EdgeInsets.all(3),
-    decoration: BoxDecoration(
-      color: AppTheme.paperSunken,
-      borderRadius: BorderRadius.circular(12),
-      border: Border.all(color: AppTheme.rule),
-    ),
-    child: Row(
-      children: [
-        for (final (i, label) in labels.indexed) ...[
-          if (i > 0) const SizedBox(width: 2),
-          Expanded(
-            flex: label.length + 6,
-            child: Semantics(
-              button: true,
-              selected: i == selected,
-              child: GestureDetector(
-                behavior: HitTestBehavior.opaque,
-                onTap: AppHaptics.select(() => onChanged(i)),
-                child: Container(
-                  constraints: const BoxConstraints(minHeight: 32),
-                  alignment: Alignment.center,
-                  padding: const EdgeInsets.symmetric(horizontal: 6),
-                  decoration: i == selected
-                      ? BoxDecoration(
-                          color: AppTheme.surface,
-                          borderRadius: BorderRadius.circular(9),
-                          boxShadow: const [
-                            BoxShadow(
-                              color: Color(0x1F111827),
-                              blurRadius: 3,
-                              offset: Offset(0, 1),
-                            ),
-                          ],
-                        )
-                      : null,
-                  child: FittedBox(
-                    fit: BoxFit.scaleDown,
-                    child: Text(
-                      label,
-                      style: AppTheme.meta.copyWith(
-                        fontSize: 13.5,
-                        fontWeight: FontWeight.w600,
-                        color: i == selected ? AppTheme.ink : AppTheme.inkMuted,
-                      ),
-                    ),
-                  ),
-                ),
-              ),
-            ),
-          ),
-        ],
-      ],
-    ),
-  );
 }
 
 /// What a book is about, before it goes on the path.
@@ -996,10 +753,7 @@ class _BookSheetState extends State<_BookSheet> {
             final navigator = Navigator.of(context);
             final outside = navigator.context;
             navigator.pop();
-            showChapterSheet(
-              outside,
-              book: BibleBooks.all[book.position],
-            );
+            showChapterSheet(outside, position: book.position);
           },
         ),
         const SizedBox(height: 2),

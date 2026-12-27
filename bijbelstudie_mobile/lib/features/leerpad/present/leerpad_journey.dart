@@ -25,6 +25,8 @@ class JourneyView extends StatefulWidget {
     this.day,
     this.initialScene = 0,
     this.initialBeats = 1,
+    this.initialPicked = const {},
+    this.onPlace,
   });
 
   final JourneyStep step;
@@ -36,10 +38,15 @@ class JourneyView extends StatefulWidget {
   final String? studyId;
   final int? day;
 
-  @visibleForTesting
+  /// Where the reader left off, when the lesson was begun before.
   final int initialScene;
-  @visibleForTesting
   final int initialBeats;
+
+  /// What was picked then, by "scene.beat".
+  final Map<String, int> initialPicked;
+
+  /// Told after every step, so the lesson can keep the place.
+  final void Function(int scene, int beats, Map<String, int> picked)? onPlace;
 
   @override
   State<JourneyView> createState() => _JourneyViewState();
@@ -47,11 +54,11 @@ class JourneyView extends StatefulWidget {
 
 class _JourneyViewState extends State<JourneyView> {
   final _scroll = ScrollController();
-  late int _scene = widget.initialScene;
-  late int _beats = widget.initialBeats;
+  late int _scene = widget.initialScene.clamp(0, _scenes.length - 1);
+  late int _beats = widget.initialBeats.clamp(1, _now.beats.length);
 
   /// What was picked, by "scene.beat".
-  final _picked = <String, int>{};
+  late final _picked = {...widget.initialPicked};
 
   List<LeerpadScene> get _scenes => widget.step.scenes;
   LeerpadScene get _now => _scenes[_scene];
@@ -60,36 +67,48 @@ class _JourneyViewState extends State<JourneyView> {
       !_picked.containsKey('$_scene.${_beats - 1}');
 
   @override
+  void initState() {
+    super.initState();
+    // Back in the middle of a scene: what was read last is at the bottom.
+    if (_beats > 1) _toEnd(still: true);
+  }
+
+  @override
   void dispose() {
     _scroll.dispose();
     super.dispose();
   }
 
-  void _toEnd() => WidgetsBinding.instance.addPostFrameCallback((_) {
-    if (!_scroll.hasClients) return;
-    final end = _scroll.position.maxScrollExtent;
-    if (MediaQuery.disableAnimationsOf(context)) {
-      _scroll.jumpTo(end);
-    } else {
-      _scroll.animateTo(
-        end,
-        duration: const Duration(milliseconds: 380),
-        curve: Curves.easeOutCubic,
-      );
-    }
-  });
+  void _place() => widget.onPlace?.call(_scene, _beats, {..._picked});
+
+  void _toEnd({bool still = false}) =>
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (!_scroll.hasClients) return;
+        final end = _scroll.position.maxScrollExtent;
+        if (still || MediaQuery.disableAnimationsOf(context)) {
+          _scroll.jumpTo(end);
+        } else {
+          _scroll.animateTo(
+            end,
+            duration: const Duration(milliseconds: 380),
+            curve: Curves.easeOutCubic,
+          );
+        }
+      });
 
   void _advance() {
     if (_waiting) return;
     if (_beats < _now.beats.length) {
       setState(() => _beats++);
       _toEnd();
+      _place();
     } else if (_scene < _scenes.length - 1) {
       setState(() {
         _scene++;
         _beats = 1;
       });
       if (_scroll.hasClients) _scroll.jumpTo(0);
+      _place();
     } else {
       widget.onDone();
     }
@@ -232,6 +251,7 @@ class _JourneyViewState extends State<JourneyView> {
         answerFeel(i == b.answer);
         setState(() => _picked[key] = i);
         _toEnd();
+        _place();
       },
     ),
   };

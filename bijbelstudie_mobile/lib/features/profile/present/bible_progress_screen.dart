@@ -9,19 +9,24 @@ import 'package:go_router/go_router.dart';
 import '../../../core/data/bible_books.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../../core/ui/lucide_icon.dart';
+import '../../../core/ui/page_header.dart';
 import '../../../core/ui/skeleton.dart';
 import '../../auth/present/auth_controller.dart';
 import '../../bible/present/bible_providers.dart';
 import '../../dashboard/data/dashboard_models.dart';
 import '../../dashboard/data/resume_link.dart';
+import '../../dashboard/domain/bible_milestones.dart';
 import '../../dashboard/present/dashboard_providers.dart';
+import '../../learn/data/chapter_query.dart';
+import '../../learn/data/learn_repository.dart';
+import '../../learn/present/book_tiles.dart';
+import '../../learn/present/study_banner_surface.dart';
 import '../../study/present/study_pane_controller.dart';
 import '../data/finished_books_store.dart';
 import '../domain/bible_progress.dart';
 import '../domain/bookcase.dart';
-import 'bible_book_groups.dart';
 import 'bible_book_sheet.dart';
-import 'bible_progress_widgets.dart';
 
 /// Every book with the reader's progress, derived from `/dashboard`.
 final bibleProgressProvider = Provider.autoDispose<AsyncValue<BibleProgress>>((ref) {
@@ -116,12 +121,12 @@ NextChapter? nextUnreadChapter({
   return null;
 }
 
-/// "Je boekenkast" at `/profile/bijbel`, reached from the "Je Bijbel" card on
+/// "Je Bijbel" at `/profile/bijbel`, reached from the card of that name on
 /// Start and the Bijbelboeken tile on Profiel.
 ///
-/// Deliberately bare: how far along the reader is with one button to carry on,
-/// a testament switch and a plain list of books per group. A row opens the
-/// book's sheet with every chapter.
+/// The same tiles as the choice of a study, here with what has been read: how
+/// far along the reader is with the way on, the books underway and all
+/// sixty-six. A tap on a book opens its chapters, to read or to study.
 ///
 /// Read-only: every number comes from `/api/v1/dashboard`. Inside the tab
 /// shell, so the bottom bar stays put.
@@ -133,9 +138,16 @@ class BibleProgressScreen extends ConsumerStatefulWidget {
 }
 
 class _BibleProgressScreenState extends ConsumerState<BibleProgressScreen> {
-  /// Null until the reader picks one: the page opens on the testament the
-  /// leeslint lies in.
-  bool? _newTestament;
+  final _search = TextEditingController();
+
+  /// 0 all, 1 the Old Testament, 2 the New.
+  int _testament = 0;
+
+  @override
+  void dispose() {
+    _search.dispose();
+    super.dispose();
+  }
 
   bool _checkedFinished = false;
 
@@ -202,101 +214,335 @@ class _BibleProgressScreenState extends ConsumerState<BibleProgressScreen> {
     }
 
     return Scaffold(
-      backgroundColor: Theme.of(context).scaffoldBackgroundColor,
-      appBar: AppBar(
-        leading: IconButton(
-          tooltip: 'Terug',
-          onPressed: () => context.canPop() ? context.pop() : context.go('/dashboard'),
-          icon: const Icon(Icons.arrow_back),
-        ),
-        title: const Text('Je boekenkast'),
-      ),
-      body: progress.when(
-        loading: () => const BibleProgressSkeleton(),
-        error: (_, __) => Center(
-          child: SingleChildScrollView(
-            child: AppEmptyState(
-              icon: Icons.wifi_off_outlined,
-              title: 'Leesvoortgang niet geladen',
-              description: 'Controleer je verbinding en probeer het opnieuw.',
-              action: SiteButton(
-                label: 'Opnieuw proberen',
-                expand: false,
-                onPressed: () => ref.invalidate(dashboardProvider),
+      backgroundColor: AppTheme.paper,
+      body: Column(
+        children: [
+          PageHeader(
+            title: 'Je Bijbel',
+            onBack: () => context.canPop() ? context.pop() : context.go('/dashboard'),
+            surface: true,
+            hairline: true,
+            topInset: MediaQuery.paddingOf(context).top,
+          ),
+          Expanded(
+            child: progress.when(
+              loading: () => const BibleProgressSkeleton(),
+              error: (_, __) => Center(
+                child: SingleChildScrollView(
+                  child: AppEmptyState(
+                    icon: Icons.wifi_off_outlined,
+                    title: 'Leesvoortgang niet geladen',
+                    description: 'Controleer je verbinding en probeer het opnieuw.',
+                    action: SiteButton(
+                      label: 'Opnieuw proberen',
+                      expand: false,
+                      onPressed: () => ref.invalidate(dashboardProvider),
+                    ),
+                  ),
+                ),
               ),
+              data: _content,
             ),
           ),
-        ),
-        data: _content,
+        ],
       ),
     );
   }
 
+  BookTileData _tile(BookProgress book) => BookTileData(
+        title: book.name,
+        art: bookArt[canonIndex[book.name]!],
+        line: book.completed
+            ? 'Helemaal gelezen'
+            : book.started
+                ? '${book.readCount} van ${book.chapters} gelezen'
+                : '${book.chapters} ${book.chapters == 1 ? 'hoofdstuk' : 'hoofdstukken'}',
+        share: book.readCount / math.max(1, book.chapters),
+        complete: book.completed,
+        spoken: '${book.name}, ${book.completed ? 'uit, ' : ''}'
+            '${book.readCount} van ${book.chapters} hoofdstukken gelezen',
+      );
+
   Widget _content(BibleProgress p) {
     final next = ref.watch(nextChapterProvider);
-    final byName = {for (final b in p.books) b.name: b};
     final allRead = p.chaptersRead >= p.chaptersTotal;
     final restart = NextChapter(book: BibleBooks.oldTestament.first, chapter: 1);
-    final target = allRead || next == null ? restart : next;
-    final newTestament =
-        _newTestament ?? (allRead || next == null ? false : byName[next.book]!.isNewTestament);
+    final again = allRead || next == null;
+    final target = again ? restart : next;
+
+    final q = plainText(_search.text.trim());
+    final hits = [
+      for (final b in p.books)
+        if (plainText(b.name).contains(q) &&
+            (_testament == 0 || b.isNewTestament == (_testament == 2)))
+          b,
+    ];
+    final busy = [
+      for (final b in p.books)
+        if (b.started && !b.completed) b,
+    ];
 
     return LayoutBuilder(
       builder: (context, constraints) {
         // One column of at most 560, centred on a tablet.
-        final side = math.max(16.0, (constraints.maxWidth - 560) / 2);
-
+        final side = math.max(20.0, (constraints.maxWidth - 560) / 2);
         return RefreshIndicator(
           color: AppTheme.teal,
           onRefresh: _refresh,
-          child: ListView(
+          child: CustomScrollView(
             physics: const AlwaysScrollableScrollPhysics(),
-            padding: EdgeInsets.fromLTRB(side, 14, side, 40),
-            children: [
-              ProgressSummary(
-                progress: p,
-                fresh: _fresh,
-                actionLabel: allRead || next == null
-                    ? 'Begin opnieuw bij ${restart.reference}'
-                    : 'Lees ${next.reference}',
-                onRead: () => _openChapter(target),
-              ),
-              if (p.books.any((b) => b.started && !b.completed)) ...[
-                const SizedBox(height: 24),
-                Text('Mee bezig', style: AppTheme.h3),
-                const SizedBox(height: 12),
-                RuleGrid(
+            keyboardDismissBehavior: ScrollViewKeyboardDismissBehavior.onDrag,
+            slivers: [
+              SliverPadding(
+                padding: EdgeInsets.fromLTRB(side, 14, side, 0),
+                sliver: SliverList.list(
                   children: [
-                    for (final book in p.books.where((b) => b.started && !b.completed).take(4))
-                      BookRow(book: book, onTap: () => _showBook(book, next)),
+                    _ProgressBanner(
+                      progress: p,
+                      image: ref.watch(learnStateProvider).value?.study?.image ?? '',
+                      action: again
+                          ? 'Begin opnieuw bij ${restart.reference}'
+                          : 'Lees ${target.reference}',
+                      onTap: () => _openChapter(target),
+                    ),
+                    const SizedBox(height: StudyBannerSurface.edge),
+                    if (_fresh.isNotEmpty) ...[
+                      const SizedBox(height: 10),
+                      Semantics(
+                        liveRegion: true,
+                        child: Text(
+                          'Nieuw uit: ${joinBookNames(_fresh)}',
+                          style: AppTheme.bodyStrong.copyWith(color: AppTheme.tealStrong),
+                        ),
+                      ),
+                    ],
+                    const SizedBox(height: 4),
                   ],
                 ),
-              ],
-              const SizedBox(height: 24),
-              Text('Alle boeken', style: AppTheme.h3),
-              const SizedBox(height: 4),
-              Text('Tik op een boek om de hoofdstukken te zien.', style: AppTheme.meta),
-              const SizedBox(height: 12),
-              TestamentSwitch(
-                newTestament: newTestament,
-                onChanged: (value) {
-                  AppHaptics.selection();
-                  setState(() => _newTestament = value);
-                },
               ),
-              for (final group in BibleBookGroup.forTestament(newTestament: newTestament)) ...[
-                BookGroupHeading(group.label),
-                RuleGrid(
-                  children: [
-                    for (final name in group.books)
-                      BookRow(book: byName[name]!, onTap: () => _showBook(byName[name]!, next)),
-                  ],
+              PinnedHeaderSliver(
+                child: Container(
+                  color: AppTheme.paper,
+                  padding: EdgeInsets.fromLTRB(side, 10, side, 10),
+                  child: Column(
+                    children: [
+                      BookSearchField(
+                        controller: _search,
+                        onChanged: () => setState(() {}),
+                        onSubmit: () {
+                          if (q.isNotEmpty && hits.isNotEmpty) _showBook(hits.first, next);
+                        },
+                      ),
+                      const SizedBox(height: 6),
+                      BookSegments(
+                        labels: const ['Alle', 'Oude Testament', 'Nieuwe Testament'],
+                        selected: _testament,
+                        onChanged: (i) => setState(() => _testament = i),
+                      ),
+                    ],
+                  ),
                 ),
-              ],
+              ),
+              if (busy.isNotEmpty && q.isEmpty && _testament == 0)
+                SliverPadding(
+                  padding: EdgeInsets.fromLTRB(side, 8, side, 0),
+                  sliver: SliverList.list(
+                    children: [
+                      Text('Mee bezig', style: AppTheme.h2),
+                      const SizedBox(height: 10),
+                      BookPairs(
+                        gap: 10,
+                        children: [
+                          for (final book in busy.take(4))
+                            BookLeadTile(book: _tile(book), onTap: () => _showBook(book, next)),
+                        ],
+                      ),
+                    ],
+                  ),
+                ),
+              if (hits.isEmpty)
+                SliverPadding(
+                  padding: EdgeInsets.fromLTRB(side, 32, side, 32),
+                  sliver: SliverToBoxAdapter(
+                    child: Text(
+                      'Niets gevonden. Probeer de naam van een bijbelboek.',
+                      textAlign: TextAlign.center,
+                      style: AppTheme.body,
+                    ),
+                  ),
+                ),
+              for (final (name, isNew) in const [
+                ('Oude Testament', false),
+                ('Nieuwe Testament', true),
+              ])
+                if (hits.any((b) => b.isNewTestament == isNew))
+                  SliverPadding(
+                    padding: EdgeInsets.fromLTRB(side, 22, side, 0),
+                    sliver: SliverList.list(
+                      children: [
+                        TestamentHeading(
+                          name: name,
+                          count: hits.where((b) => b.isNewTestament == isNew).length,
+                        ),
+                        for (final (group, from, to) in bookGroups)
+                          if (hits.any((b) => b.isNewTestament == isNew && _in(b, from, to))) ...[
+                            const SizedBox(height: 12),
+                            BookGroupLine(group),
+                            const SizedBox(height: 8),
+                            BookPairs(
+                              gap: 7,
+                              children: [
+                                for (final book in hits)
+                                  if (_in(book, from, to))
+                                    BookTile(
+                                      book: _tile(book),
+                                      onTap: () => _showBook(book, next),
+                                    ),
+                              ],
+                            ),
+                          ],
+                      ],
+                    ),
+                  ),
+              const SliverToBoxAdapter(child: SizedBox(height: 24)),
             ],
           ),
         );
       },
+    );
+  }
+
+  static bool _in(BookProgress book, int from, int to) {
+    final at = canonIndex[book.name]!;
+    return at >= from && at <= to;
+  }
+}
+
+/// How far along the whole Bible the reader is; a tap reads on.
+class _ProgressBanner extends StatelessWidget {
+  const _ProgressBanner({
+    required this.progress,
+    required this.image,
+    required this.action,
+    required this.onTap,
+  });
+
+  final BibleProgress progress;
+  final String image;
+  final String action;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final p = progress;
+    final read = '${formatShelfCount(p.chaptersRead)} van '
+        '${formatShelfCount(p.chaptersTotal)} hoofdstukken';
+    final books = '${p.booksCompleted} van ${p.booksTotal} boeken';
+    return Semantics(
+      button: true,
+      label: '${formatBiblePercent(p.percent)} van de Bijbel gelezen, $read, $books uit. $action',
+      excludeSemantics: true,
+      child: StudyBannerSurface(
+        image: image,
+        child: Material(
+          type: MaterialType.transparency,
+          child: InkWell(
+            onTap: AppHaptics.tap(onTap),
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(16, 13, 14, 13),
+              child: Row(
+                children: [
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          read.toUpperCase(),
+                          style: AppTheme.eyebrow.copyWith(height: 1.4, color: Colors.white),
+                        ),
+                        Row(
+                          crossAxisAlignment: CrossAxisAlignment.baseline,
+                          textBaseline: TextBaseline.alphabetic,
+                          children: [
+                            Text(
+                              formatBiblePercent(p.percent),
+                              style: AppTheme.h1.copyWith(
+                                fontSize: 30,
+                                letterSpacing: -.8,
+                                height: 1.3,
+                                color: Colors.white,
+                              ),
+                            ),
+                            const SizedBox(width: 8),
+                            Flexible(
+                              child: Text(
+                                books,
+                                maxLines: 1,
+                                overflow: TextOverflow.ellipsis,
+                                style: AppTheme.meta.copyWith(
+                                  fontWeight: FontWeight.w600,
+                                  color: const Color(0xFFCCFBF1),
+                                ),
+                              ),
+                            ),
+                          ],
+                        ),
+                        const SizedBox(height: 4),
+                        ClipRRect(
+                          borderRadius: BorderRadius.circular(99),
+                          child: LinearProgressIndicator(
+                            value: p.chaptersRead / math.max(1, p.chaptersTotal),
+                            minHeight: 8,
+                            color: Colors.white,
+                            backgroundColor: const Color(0x4DFFFFFF),
+                          ),
+                        ),
+                        const SizedBox(height: 10),
+                        Row(
+                          children: [
+                            const LucideIcon(
+                              LucideIcons.bookOpen,
+                              size: 17,
+                              color: Colors.white,
+                              strokeWidth: 2.2,
+                            ),
+                            const SizedBox(width: 7),
+                            Flexible(
+                              child: Text(
+                                action,
+                                maxLines: 1,
+                                overflow: TextOverflow.ellipsis,
+                                style: AppTheme.body.copyWith(
+                                  fontWeight: FontWeight.w700,
+                                  height: 1.35,
+                                  color: Colors.white,
+                                ),
+                              ),
+                            ),
+                          ],
+                        ),
+                      ],
+                    ),
+                  ),
+                  const SizedBox(width: 14),
+                  Container(
+                    width: 32,
+                    height: 32,
+                    alignment: Alignment.center,
+                    decoration: const BoxDecoration(color: Color(0x33FFFFFF), shape: BoxShape.circle),
+                    child: const LucideIcon(
+                      LucideIcons.chevronRight,
+                      size: 18,
+                      color: Colors.white,
+                      strokeWidth: 2.6,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
     );
   }
 }

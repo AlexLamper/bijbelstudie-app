@@ -23,6 +23,7 @@ class LessonFinishView extends StatefulWidget {
     this.streak,
     required this.nextLabel,
     required this.onDone,
+    this.notes = 0,
   });
 
   final String title;
@@ -32,6 +33,9 @@ class LessonFinishView extends StatefulWidget {
   /// Questions asked; 0 shows a full ring without a score.
   final int total;
   final int? streak;
+
+  /// Written down along the way.
+  final int notes;
   final String nextLabel;
   final VoidCallback onDone;
 
@@ -185,6 +189,19 @@ class _LessonFinishViewState extends State<LessonFinishView>
                                     child: _rewards(),
                                   ),
                                 ),
+                                if (widget.notes > 0) ...[
+                                  const SizedBox(height: 16),
+                                  Opacity(
+                                    opacity: below,
+                                    child: Text(
+                                      widget.notes == 1
+                                          ? 'Je notitie staat bij Notities.'
+                                          : 'Je ${widget.notes} notities staan '
+                                                'bij Notities.',
+                                      style: AppTheme.meta,
+                                    ),
+                                  ),
+                                ],
                               ],
                             ),
                           ),

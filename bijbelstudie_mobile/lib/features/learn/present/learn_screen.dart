@@ -10,6 +10,7 @@ import '../../../core/ui/app_widgets.dart';
 import '../../../core/ui/lucide_icon.dart';
 import '../../daily_goal/present/daily_goal_moments.dart';
 import '../../dashboard/present/dashboard_providers.dart';
+import '../../leerpad/data/lesson_place_store.dart';
 import '../../progress_tree/present/progress_tree_providers.dart';
 import '../data/learn_models.dart';
 import '../data/learn_repository.dart';
@@ -120,7 +121,11 @@ class _LearnScreenState extends ConsumerState<LearnScreen> {
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     final async = ref.watch(learnStateProvider);
-    final state = async.value;
+    final studyId = async.value?.study?.id;
+    final state = async.value?.withBegun({
+      for (final (id, day) in ref.watch(lessonPlacesProvider))
+        if (id == studyId) day,
+    });
 
     return Scaffold(
       backgroundColor: AppTheme.paper,
@@ -315,9 +320,7 @@ class _LearnScreenState extends ConsumerState<LearnScreen> {
               LearnButton(
                 label: 'Kies een ander boek',
                 kind: next == null ? LearnBtnKind.primary : LearnBtnKind.text,
-                size: next == null
-                    ? AppButtonSize.large
-                    : AppButtonSize.medium,
+                size: next == null ? AppButtonSize.large : AppButtonSize.medium,
                 onPressed: () => setState(() => _choosing = true),
               ),
             ]),

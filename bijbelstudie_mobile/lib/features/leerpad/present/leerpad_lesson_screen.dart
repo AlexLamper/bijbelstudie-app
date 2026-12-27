@@ -16,11 +16,15 @@ import '../../learn/present/path_art/art_for.dart';
 import '../../learn/present/path_art/path_art_view.dart';
 import '../../progress_tree/present/progress_tree_providers.dart';
 import '../../studies/data/enrollment_models.dart';
+import '../../studies/present/studies_providers.dart';
+import '../../study/data/chapter_study_repository.dart';
 import '../../study/data/lesson_repository.dart';
+import '../../study/domain/chapter_study_models.dart';
 import '../../study/domain/lesson_models.dart';
 import '../../study/present/lesson/lesson_providers.dart';
 import '../../study/present/lesson/lesson_screen.dart';
 import '../data/leerpad_data.dart';
+import '../data/lesson_place_store.dart';
 import '../domain/leerpad_models.dart';
 import 'leerpad_finish.dart';
 import 'leerpad_journey.dart';
@@ -28,6 +32,7 @@ import 'leerpad_map.dart';
 import 'leerpad_questions.dart';
 import 'leerpad_reader_panel.dart';
 import 'leerpad_widgets.dart';
+import 'lesson_notes.dart';
 import 'stop_lesson_sheet.dart';
 
 /// One interactive lesson of "Mijn pad".
@@ -50,31 +55,113 @@ class LeerpadLessonScreen extends ConsumerWidget {
     AppTheme.dependOn(context);
     // Asks the server to open the lesson; this is where the energy rule lives.
     final opened = ref.watch(lessonProvider(LessonRef(studyId, day)));
-    final course = ref.watch(leerpadCourseProvider(studyId));
-    final lesson = course.value?.lessons[day];
-
     // The classic screen already has the right answer for every refusal (no
     // energy, not started, offline), and for content that will not parse.
-    if (opened.hasError && !opened.hasValue ||
-        course.hasError ||
-        (course.hasValue && lesson == null)) {
-      return LessonScreen(studyId: studyId, day: day);
+    LessonScreen classic() => LessonScreen(studyId: studyId, day: day);
+    if (opened.hasError && !opened.hasValue) return classic();
+    if (!opened.hasValue) return const _Opening();
+    return _Lesson(
+      studyId: studyId,
+      day: day,
+      lastStep: opened.requireValue.steps.lastOrNull ?? StudyStep.reflection,
+      classic: classic,
+    );
+  }
+}
+
+/// One chapter studied on its own, beside the path: the same lesson, opened
+/// without following the book. The path stays where it is; the chapter counts
+/// for the book and never pays XP twice.
+class LeerpadChapterScreen extends ConsumerWidget {
+  const LeerpadChapterScreen({
+    super.key,
+    required this.chapterKey,
+    this.initialStep,
+  });
+
+  /// Null when the route's parameters did not parse.
+  final ChapterStudyKey? chapterKey;
+
+  /// Only for the classic lesson, when this chapter has no other.
+  final String? initialStep;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    AppTheme.dependOn(context);
+    ChapterLessonScreen classic() =>
+        ChapterLessonScreen(chapterKey: chapterKey, initialStep: initialStep);
+    final key = chapterKey;
+    if (key == null) return classic();
+    final opened = ref.watch(chapterStudyProvider(key));
+    if (opened.hasError && !opened.hasValue) return classic();
+    if (!opened.hasValue) return const _Opening();
+    final chapter = opened.requireValue;
+    if (!hasLeerpadLesson(chapter.studyId, chapter.lessonDay)) return classic();
+    return _Lesson(
+      studyId: chapter.studyId,
+      day: chapter.lessonDay,
+      lastStep: chapter.lesson.steps.lastOrNull ?? StudyStep.reflection,
+      single: true,
+      classic: classic,
+    );
+  }
+}
+
+class _Opening extends StatelessWidget {
+  const _Opening();
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+    backgroundColor: AppTheme.paper,
+    body: const Center(child: AppLoader()),
+  );
+}
+
+/// The lesson the server opened, once its content and the place the reader
+/// left it at are there.
+class _Lesson extends ConsumerWidget {
+  const _Lesson({
+    required this.studyId,
+    required this.day,
+    required this.lastStep,
+    required this.classic,
+    this.single = false,
+  });
+
+  final String studyId;
+  final int day;
+  final StudyStep lastStep;
+  final bool single;
+  final Widget Function() classic;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final course = ref.watch(leerpadCourseProvider(studyId));
+    final lesson = course.value?.lessons[day];
+    if (course.hasError || (course.hasValue && lesson == null)) {
+      return classic();
     }
-    if (!opened.hasValue || lesson == null) {
-      return Scaffold(
-        backgroundColor: AppTheme.paper,
-        body: const Center(child: AppLoader()),
-      );
-    }
+    final place = ref.watch(_placeProvider((studyId, day)));
+    if (lesson == null || !place.hasValue) return const _Opening();
+    final left = place.requireValue;
     return LeerpadRunner(
       studyId: studyId,
       day: day,
       book: lesson.book,
       lesson: lesson,
-      lastStep: opened.requireValue.steps.lastOrNull ?? StudyStep.reflection,
+      lastStep: lastStep,
+      single: single,
+      place: left != null && left.fits(lesson) ? left : null,
     );
   }
 }
+
+/// Read once per visit: the runner keeps the place from there.
+final _placeProvider = FutureProvider.autoDispose
+    .family<LessonPlace?, (String, int)>(
+      (ref, lesson) =>
+          ref.read(lessonPlaceStoreProvider).read(lesson.$1, lesson.$2),
+    );
 
 /// Plays the steps of a lesson. A question that was missed comes back once at
 /// the end of its run of questions.
@@ -86,6 +173,8 @@ class LeerpadRunner extends ConsumerStatefulWidget {
     required this.book,
     required this.lesson,
     required this.lastStep,
+    this.single = false,
+    this.place,
     this.initialIndex = 0,
   });
 
@@ -97,6 +186,12 @@ class LeerpadRunner extends ConsumerStatefulWidget {
   /// The server's last step of this lesson, sent with the completing write.
   final StudyStep lastStep;
 
+  /// One chapter on its own, not a step on the path.
+  final bool single;
+
+  /// Where the reader left this lesson; it has been checked to fit.
+  final LessonPlace? place;
+
   @visibleForTesting
   final int initialIndex;
 
@@ -105,14 +200,28 @@ class LeerpadRunner extends ConsumerStatefulWidget {
 }
 
 class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
-  late final List<LeerpadStep> _queue = [...widget.lesson.steps];
+  late final List<LeerpadStep> _queue = [
+    if (widget.place case final place?)
+      for (final i in place.queue) widget.lesson.steps[i]
+    else
+      ...widget.lesson.steps,
+  ];
   late final int _questions = widget.lesson.steps
       .where((s) => s.questionId != null)
       .length;
-  late int _index = widget.initialIndex;
-  final _missed = <String>{};
+  late int _index = widget.place?.index ?? widget.initialIndex;
+  late final _missed = {...?widget.place?.missed};
   final _scroll = ScrollController();
-  final _reflection = TextEditingController();
+  late final _reflection = TextEditingController(
+    text: widget.place?.reflection,
+  );
+  late final _notes = LessonNotes(widget.place?.notes ?? const []);
+
+  /// How far the storyline is, while that is the step.
+  late int _scene = widget.place?.scene ?? 0;
+  late int _beats = widget.place?.beats ?? 1;
+  late Map<String, int> _answers = widget.place?.picked ?? const {};
+  Timer? _typing;
 
   bool? _result;
   String? _picked;
@@ -131,7 +240,62 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
   LeerpadStep get _step => _queue[_index];
 
   @override
+  void initState() {
+    super.initState();
+    _notes.addListener(_keepPlace);
+    _reflection.addListener(() {
+      _typing?.cancel();
+      _typing = Timer(const Duration(milliseconds: 600), _keepPlace);
+    });
+  }
+
+  /// Written after every step, so nothing is lost when the app is closed.
+  void _keepPlace() {
+    if (!mounted || _summary != null) return;
+    final places = ref.read(lessonPlacesProvider.notifier);
+    final begun =
+        _index > 0 ||
+        _result != null ||
+        _scene > 0 ||
+        _beats > 1 ||
+        _notes.value.isNotEmpty ||
+        _reflection.text.trim().isNotEmpty;
+    if (!begun) return;
+    final steps = widget.lesson.steps;
+    // An answered question is behind the reader.
+    final next = _result != null && _index + 1 < _queue.length;
+    unawaited(
+      places.save(
+        widget.studyId,
+        widget.day,
+        LessonPlace(
+          lesson: LessonPlace.fingerprint(widget.lesson),
+          queue: [for (final step in _queue) steps.indexOf(step)],
+          index: next ? _index + 1 : _index,
+          missed: {..._missed},
+          scene: _scene,
+          beats: _beats,
+          picked: _answers,
+          reflection: _reflection.text,
+          notes: _notes.value,
+        ),
+      ),
+    );
+  }
+
+  /// The verses on screen now, for a note.
+  String get _reference => switch (_step) {
+    JourneyStep s => s.scenes[_scene.clamp(0, s.scenes.length - 1)].ref,
+    ReadStep s when s.passages.isNotEmpty => s.passages.first.label,
+    InfoStep s when s.passages.isNotEmpty => s.passages.first.label,
+    final s =>
+      s.answerPassage?.label ?? '${widget.book} ${widget.lesson.chapter}',
+  };
+
+  @override
   void dispose() {
+    _typing?.cancel();
+    _notes.dispose();
     _scroll.dispose();
     _reflection.dispose();
     _check.dispose();
@@ -147,6 +311,7 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
       _result = correct;
       if (!correct && _missed.add(id)) _queue.insert(_returnIndex(), _step);
     });
+    _keepPlace();
   }
 
   /// After the last question of the lesson, so the reader sees the others in
@@ -169,23 +334,35 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
       _result = null;
       _picked = null;
       _stepDone = false;
+      _scene = 0;
+      _beats = 1;
+      _answers = const {};
     });
     if (_scroll.hasClients) _scroll.jumpTo(0);
+    _keepPlace();
   }
 
   Future<void> _finish() async {
     if (_saving) return;
     setState(() => _saving = true);
-    final text = _reflection.text.trim();
+    final lessons = ref.read(lessonRepositoryProvider);
     try {
-      final result = await ref
-          .read(lessonRepositoryProvider)
-          .complete(
-            widget.studyId,
-            widget.day,
-            completeStep: widget.lastStep,
-            reflectionText: text.isEmpty ? null : text,
-          );
+      final text = await _noteText(lessons);
+      final result = await lessons.complete(
+        widget.studyId,
+        widget.day,
+        completeStep: widget.lastStep,
+        reflectionText: text.isEmpty ? null : text,
+        // The server then leaves the path of a followed book alone.
+        entry: widget.single ? 'chapter' : null,
+      );
+      _typing?.cancel();
+      unawaited(
+        ref
+            .read(lessonPlacesProvider.notifier)
+            .forget(widget.studyId, widget.day),
+      );
+      ref.invalidate(serverStudyLessonsProvider);
       // The first lesson of the day also pays the reeks, which this answer does
       // not carry; so the total is read from the server.
       unawaited(ref.read(treeStateProvider.notifier).refresh());
@@ -222,6 +399,30 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
     }
   }
 
+  /// What goes into the note of this lesson. The server keeps one per lesson
+  /// and overwrites it, so what an earlier time left there goes along.
+  Future<String> _noteText(LessonRepository lessons) async {
+    final own = lessonNoteText(
+      reflection: _reflection.text,
+      notes: _notes.value,
+    );
+    if (own.isEmpty) return own;
+    var before = '';
+    try {
+      final state = await lessons
+          .getState(widget.studyId, widget.day)
+          .timeout(const Duration(seconds: 6));
+      if (state.isCompleted) before = state.reflectionText;
+    } catch (_) {
+      // Finishing matters more than an older note.
+    }
+    return lessonNoteText(
+      reflection: _reflection.text,
+      notes: _notes.value,
+      before: before,
+    );
+  }
+
   /// Back to where the lesson was opened. A tapped notification or a link
   /// opens it as the only page: popping that one leaves a black screen, so
   /// then it is the path.
@@ -234,14 +435,15 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
   }
 
   Future<void> _close() async {
-    if (_index == 0) {
+    if (_index == 0 && _scene == 0 && _beats == 1 && _notes.value.isEmpty) {
       _leave();
       return;
     }
+    _keepPlace();
     final leave = await showStopLessonSheet(
       context,
       title: 'Les stoppen?',
-      body: 'Je begint de volgende keer weer vooraan.',
+      body: 'We bewaren je plek. De volgende keer ga je hier verder.',
     );
     if (leave && mounted) _leave();
   }
@@ -257,38 +459,51 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
         correct: _questions - _missed.length,
         total: _questions,
         streak: _streak,
-        nextLabel: 'Verder op je pad',
+        nextLabel: widget.single ? 'Klaar' : 'Verder op je pad',
+        notes: _notes.value.length,
         onDone: _leave,
       );
     }
 
     final step = _step;
     return PopScope(
-      canPop: _index == 0 && context.canPop(),
+      canPop: _index == 0 && _notes.value.isEmpty && context.canPop(),
       onPopInvokedWithResult: (didPop, _) {
         if (!didPop) _close();
       },
       child: Scaffold(
         backgroundColor: AppTheme.paper,
-        body: SafeArea(
-          bottom: _result == null,
-          child: Column(
-            children: [
-              _header(step),
-              Expanded(
-                child: step is JourneyStep
-                    ? JourneyView(
-                        key: ValueKey(_index),
-                        step: step,
-                        book: widget.book,
-                        chapter: widget.lesson.chapter,
-                        studyId: widget.studyId,
-                        day: widget.day,
-                        onDone: _next,
-                      )
-                    : _page(step),
-              ),
-            ],
+        body: LessonNotesScope(
+          notes: _notes,
+          child: SafeArea(
+            bottom: _result == null,
+            child: Column(
+              children: [
+                _header(step),
+                Expanded(
+                  child: step is JourneyStep
+                      ? JourneyView(
+                          key: ValueKey(_index),
+                          step: step,
+                          book: widget.book,
+                          chapter: widget.lesson.chapter,
+                          studyId: widget.studyId,
+                          day: widget.day,
+                          initialScene: _scene,
+                          initialBeats: _beats,
+                          initialPicked: _answers,
+                          onPlace: (scene, beats, picked) {
+                            _scene = scene;
+                            _beats = beats;
+                            _answers = picked;
+                            _keepPlace();
+                          },
+                          onDone: _next,
+                        )
+                      : _page(step),
+                ),
+              ],
+            ),
           ),
         ),
       ),
@@ -316,6 +531,14 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
             ),
           ),
           const SizedBox(width: 4),
+          LessonNotesButton(
+            notes: _notes,
+            onPressed: () => showLessonNoteSheet(
+              context,
+              notes: _notes,
+              reference: _reference,
+            ),
+          ),
           LesIconButton(
             icon: LucideIcons.aLargeSmall,
             size: 23,
@@ -333,9 +556,7 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
     final own =
         artForChapter(widget.book, widget.lesson.chapter)?.names.firstOrNull ??
         'lamp';
-    final other = step.passages
-        .where((p) => p.book != widget.book)
-        .firstOrNull;
+    final other = step.passages.where((p) => p.book != widget.book).firstOrNull;
     if (other == null) return own;
     final names =
         artForChapter(other.book, other.chapter)?.names ?? const <String>[];
@@ -783,10 +1004,7 @@ class _OutlineState extends State<_Outline> {
                     child: Text(
                       '${i + 1}',
                       textScaler: TextScaler.noScaling,
-                      style: LesText.strong.copyWith(
-                        height: 1,
-                        color: _on(i),
-                      ),
+                      style: LesText.strong.copyWith(height: 1, color: _on(i)),
                     ),
                   ),
                   Expanded(

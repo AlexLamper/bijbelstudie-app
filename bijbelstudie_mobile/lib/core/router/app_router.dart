@@ -549,13 +549,22 @@ final routerProvider = Provider<GoRouter>((ref) {
       // `:book` is a slug or a Dutch book name; `?stap=` as below.
       GoRoute(
         path: '/studie/hoofdstuk/:book/:chapter',
-        builder: (context, state) => ChapterLessonScreen(
-          chapterKey: ChapterStudyKey.parse(
+        builder: (context, state) {
+          final key = ChapterStudyKey.parse(
             state.pathParameters['book'],
             state.pathParameters['chapter'],
-          ),
-          initialStep: state.uri.queryParameters['stap'],
-        ),
+          );
+          final step = state.uri.queryParameters['stap'];
+          // The interactive lesson, like on the path; `?uitleg=1` asks for the
+          // classic one.
+          return state.uri.queryParameters['uitleg'] == '1'
+              ? ChapterLessonScreen(chapterKey: key, initialStep: step)
+              : LeerpadChapterScreen(
+                  key: ValueKey('leerpad:$key'),
+                  chapterKey: key,
+                  initialStep: step,
+                );
+        },
       ),
       // A practice round, a part test or the herhaling (features/learn).
       GoRoute(

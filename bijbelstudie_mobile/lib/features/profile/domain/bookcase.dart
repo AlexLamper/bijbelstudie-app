@@ -3,7 +3,7 @@ import '../../dashboard/domain/bible_milestones.dart';
 import 'bible_progress.dart';
 import 'profile_stats.dart';
 
-/// The pure side of the "Je boekenkast" page: short titles, the shelf
+/// The pure side of the "Je Bijbel" page: short titles, the shelf
 /// summary, the books underway and the milestone steps. Everything here is built
 /// from numbers `/api/v1/dashboard` already returns. Mirrors `lib/bookcase.ts`
 /// on the website; keep the two in step.
