@@ -38,6 +38,10 @@ class LessonNotesScope extends InheritedNotifier<LessonNotes> {
     required super.child,
   }) : super(notifier: notes);
 
+  /// Without listening, for a tap.
+  static LessonNotes? read(BuildContext context) =>
+      context.getInheritedWidgetOfExactType<LessonNotesScope>()?.notifier;
+
   static LessonNotes? maybeOf(BuildContext context) =>
       context.dependOnInheritedWidgetOfExactType<LessonNotesScope>()?.notifier;
 }

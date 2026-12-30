@@ -103,6 +103,7 @@ flutter:
     - assets/images/
     - assets/images/daytext/
     - assets/leerpad/
+    - assets/leerpad/inzichten/
     # Background music (Pro): six public-domain / CC0 loops, ~9 MB. Sources
     # and licences in lib/features/music/data/music_tracks.dart.
     - assets/music/

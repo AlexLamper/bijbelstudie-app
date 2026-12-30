@@ -25,6 +25,7 @@ import '../../study/domain/chapter_study_models.dart';
 import '../../study/domain/lesson_models.dart';
 import '../../study/present/lesson/lesson_providers.dart';
 import '../../study/present/lesson/lesson_screen.dart';
+import '../data/insights.dart';
 import '../data/leerpad_data.dart';
 import '../data/lesson_place_store.dart';
 import '../domain/leerpad_models.dart';
@@ -34,6 +35,7 @@ import 'leerpad_map.dart';
 import 'leerpad_questions.dart';
 import 'leerpad_reader_panel.dart';
 import 'leerpad_widgets.dart';
+import 'lesson_insights.dart';
 import 'lesson_notes.dart';
 import 'stop_lesson_sheet.dart';
 
@@ -482,34 +484,42 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
         backgroundColor: AppTheme.paper,
         body: LessonNotesScope(
           notes: _notes,
-          child: SafeArea(
-            bottom: _result == null,
-            child: Column(
-              children: [
-                _header(step),
-                Expanded(
-                  child: step is JourneyStep
-                      ? JourneyView(
-                          key: ValueKey(_index),
-                          step: step,
-                          book: widget.book,
-                          chapter: widget.lesson.chapter,
-                          studyId: widget.studyId,
-                          day: widget.day,
-                          initialScene: _scene,
-                          initialBeats: _beats,
-                          initialPicked: _answers,
-                          onPlace: (scene, beats, picked) {
-                            _scene = scene;
-                            _beats = beats;
-                            _answers = picked;
-                            _keepPlace();
-                          },
-                          onDone: _next,
-                        )
-                      : _page(step),
-                ),
-              ],
+          child: LessonInsightsScope(
+            book: widget.book,
+            insights:
+                ref
+                    .watch(studyInsightsProvider(widget.studyId))
+                    .value?[widget.day] ??
+                const [],
+            child: SafeArea(
+              bottom: _result == null,
+              child: Column(
+                children: [
+                  _header(step),
+                  Expanded(
+                    child: step is JourneyStep
+                        ? JourneyView(
+                            key: ValueKey(_index),
+                            step: step,
+                            book: widget.book,
+                            chapter: widget.lesson.chapter,
+                            studyId: widget.studyId,
+                            day: widget.day,
+                            initialScene: _scene,
+                            initialBeats: _beats,
+                            initialPicked: _answers,
+                            onPlace: (scene, beats, picked) {
+                              _scene = scene;
+                              _beats = beats;
+                              _answers = picked;
+                              _keepPlace();
+                            },
+                            onDone: _next,
+                          )
+                        : _page(step),
+                  ),
+                ],
+              ),
             ),
           ),
         ),

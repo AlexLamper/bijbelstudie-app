@@ -1,3 +1,4 @@
+import 'package:flutter/gestures.dart' show TapGestureRecognizer;
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -12,8 +13,10 @@ import '../../learn/present/learn_ui.dart';
 import '../../settings/data/reading_settings.dart';
 import '../../study/data/context_repository.dart';
 import '../../study/present/geo_image_view.dart';
+import '../data/insights.dart';
 import '../domain/leerpad_models.dart';
 import 'leerpad_reader_panel.dart';
+import 'lesson_insights.dart';
 
 /// The icon names the lesson content may use, as Lucide paths: the same faces
 /// the website gives them (components/leerpad/ui.tsx).
@@ -258,13 +261,65 @@ TextStyle leerpadReaderStyle(ReadingSettings s) => TextStyle(
 /// The verses of one passage as reader text, in the translation and type the
 /// reader has set for the Bijbel tab. Always plain text, never selectable:
 /// licensed translations may be read, not copied.
-class PassageText extends ConsumerWidget {
+class PassageText extends ConsumerStatefulWidget {
   const PassageText({super.key, required this.passage});
 
   final LeerpadPassage passage;
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
+  ConsumerState<PassageText> createState() => _PassageTextState();
+}
+
+class _PassageTextState extends ConsumerState<PassageText> {
+  /// One for every underlined word, by its insight.
+  final _taps = <Insight, TapGestureRecognizer>{};
+
+  @override
+  void dispose() {
+    for (final tap in _taps.values) {
+      tap.dispose();
+    }
+    super.dispose();
+  }
+
+  /// The verse, with the words that have something behind them underlined.
+  List<InlineSpan> _verse(
+    String text,
+    List<(Insight, ({int start, int end}))> found,
+    List<Insight> all,
+  ) {
+    final spans = <InlineSpan>[];
+    var at = 0;
+    for (final (insight, place) in found) {
+      if (place.start < at) continue;
+      if (place.start > at) {
+        spans.add(TextSpan(text: text.substring(at, place.start)));
+      }
+      final tap = _taps.putIfAbsent(insight, TapGestureRecognizer.new)
+        ..onTap = AppHaptics.tap(() => showInsightSheet(context, all, insight));
+      spans.add(
+        TextSpan(
+          text: text.substring(place.start, place.end),
+          recognizer: tap,
+          semanticsLabel:
+              '${text.substring(place.start, place.end)}, grondtekst',
+          style: TextStyle(
+            decoration: TextDecoration.underline,
+            decorationStyle: TextDecorationStyle.dotted,
+            decorationColor: AppTheme.lightTeal,
+            decorationThickness: 2,
+          ),
+        ),
+      );
+      at = place.end;
+    }
+    spans.add(TextSpan(text: '${text.substring(at)} '));
+    return spans;
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final passage = widget.passage;
     AppTheme.dependOn(context);
     final location = ref.watch(readerLocationProvider);
     // Until the stored translation is known, a skeleton: painting the default
@@ -307,6 +362,8 @@ class PassageText extends ConsumerWidget {
               number: pieces.length > 1
                   ? '${p.chapter}:${v.number}'
                   : '${v.number}',
+              chapter: p.chapter,
+              verse: v.number,
               text: v.text.trim(),
             ),
     ];
@@ -316,6 +373,9 @@ class PassageText extends ConsumerWidget {
         style: AppTheme.bodyMuted,
       );
     }
+    final all = settings.showInsights
+        ? LessonInsightsScope.at(context, passage)
+        : const <Insight>[];
     return Text.rich(
       TextSpan(
         children: [
@@ -330,13 +390,92 @@ class PassageText extends ConsumerWidget {
                   color: AppTheme.tealStrong,
                 ),
               ),
-            TextSpan(text: '${v.text} '),
+            ..._verse(
+              v.text,
+              wordsIn(
+                all,
+                location.versionId,
+                passage.book,
+                v.chapter,
+                v.verse,
+                v.text,
+              ),
+              all,
+            ),
           ],
         ],
       ),
       style: leerpadReaderStyle(settings),
     );
   }
+}
+
+/// The insights whose word stands in this verse, in the order of the text.
+List<(Insight, ({int start, int end}))> wordsIn(
+  List<Insight> all,
+  String versionId,
+  String book,
+  int chapter,
+  int verse,
+  String text,
+) {
+  final found = <(Insight, ({int start, int end}))>[];
+  for (final i in all) {
+    if (!i.isWord) continue;
+    final here = i
+        .piecesIn(versionId, book)
+        .any((p) => p.chapter == chapter && verse >= p.from && verse <= p.to);
+    if (!here) continue;
+    final place = i.findIn(text);
+    if (place == null ||
+        found.any((f) => f.$2.start < place.end && place.start < f.$2.end)) {
+      continue;
+    }
+    found.add((i, place));
+  }
+  return found..sort((a, b) => a.$2.start.compareTo(b.$2.start));
+}
+
+/// What gets a badge on the card: the commentators, and a word this
+/// translation writes another way.
+List<Insight> _badgesFor(
+  WidgetRef ref,
+  LeerpadPassage passage,
+  List<Insight> all,
+) {
+  if (all.isEmpty) return const [];
+  final location = ref.watch(readerLocationProvider);
+  if (!location.restored) return const [];
+  final shown = <Insight>{};
+  for (final p in passage.piecesIn(location.versionId)) {
+    final verses = ref
+        .watch(
+          chapterContentProvider(
+            ChapterRef(location.versionId, passage.book, p.chapter),
+          ),
+        )
+        .value
+        ?.verses;
+    // The words are only known once the text is there.
+    if (verses == null) return const [];
+    for (final v in verses) {
+      if (v.number < p.from || v.number > p.to) continue;
+      for (final (i, _) in wordsIn(
+        all,
+        location.versionId,
+        passage.book,
+        p.chapter,
+        v.number,
+        v.text.trim(),
+      )) {
+        shown.add(i);
+      }
+    }
+  }
+  return [
+    for (final i in all)
+      if (!shown.contains(i)) i,
+  ];
 }
 
 /// The reference of a passage as the reader's translation numbers it.
@@ -367,6 +506,9 @@ class PassageCard extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     AppTheme.dependOn(context);
     final label = _labelFor(ref, passage);
+    final all = ref.watch(readingSettingsProvider.select((s) => s.showInsights))
+        ? LessonInsightsScope.at(context, passage)
+        : const <Insight>[];
     final content = Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -375,6 +517,9 @@ class PassageCard extends ConsumerWidget {
           children: [
             Expanded(child: LesEyebrow(label)),
             const SizedBox(width: 8),
+            for (final i in _badgesFor(ref, passage, all))
+              InsightBadge(insight: i, all: all),
+            if (all.isNotEmpty) const SizedBox(width: 4),
             Transform.translate(
               offset: const Offset(6, 0),
               child: const ReaderPanelButton(),

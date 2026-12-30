@@ -151,6 +151,7 @@ class ReadingSettings {
     this.fontFamily = ReaderFontFamily.sans,
     this.letterSpacing = ReaderLetterSpacing.normal,
     this.showVerseNumbers = true,
+    this.showInsights = true,
     this.themeMode = ThemeMode.light,
     this.dailyReminderMinutes,
     this.lastVersionId = 'statenvertaling',
@@ -165,6 +166,9 @@ class ReadingSettings {
   final ReaderFontFamily fontFamily;
   final ReaderLetterSpacing letterSpacing;
   final bool showVerseNumbers;
+
+  /// The underlined words and the badges at the verses of a lesson.
+  final bool showInsights;
   final ThemeMode themeMode;
 
   /// Minutes past midnight for the daily reading reminder, or null when off.
@@ -193,6 +197,7 @@ class ReadingSettings {
     ReaderFontFamily? fontFamily,
     ReaderLetterSpacing? letterSpacing,
     bool? showVerseNumbers,
+    bool? showInsights,
     ThemeMode? themeMode,
     int? dailyReminderMinutes,
     bool clearReminder = false,
@@ -208,6 +213,7 @@ class ReadingSettings {
       fontFamily: fontFamily ?? this.fontFamily,
       letterSpacing: letterSpacing ?? this.letterSpacing,
       showVerseNumbers: showVerseNumbers ?? this.showVerseNumbers,
+      showInsights: showInsights ?? this.showInsights,
       themeMode: themeMode ?? this.themeMode,
       dailyReminderMinutes:
           clearReminder ? null : (dailyReminderMinutes ?? this.dailyReminderMinutes),
@@ -225,6 +231,7 @@ const _kLineHeight = 'reader.lineHeight';
 const _kFontFamily = 'reader.fontFamily';
 const _kLetterSpacing = 'reader.letterSpacing';
 const _kVerseNumbers = 'reader.showVerseNumbers';
+const _kInsights = 'reader.showInsights';
 const _kThemeMode = 'app.themeMode';
 
 /// Public so main.dart can re-apply a stored reminder at startup, before the
@@ -288,6 +295,7 @@ class ReadingSettingsController extends Notifier<ReadingSettings> {
       fontFamily: ReaderFontFamilyX.fromId(prefs.getString(_kFontFamily)),
       letterSpacing: ReaderLetterSpacingX.fromId(prefs.getString(_kLetterSpacing)),
       showVerseNumbers: prefs.getBool(_kVerseNumbers) ?? true,
+      showInsights: prefs.getBool(_kInsights) ?? true,
       themeMode: switch (prefs.getString(_kThemeMode)) {
         'light' => ThemeMode.light,
         'dark' => ThemeMode.dark,
@@ -335,6 +343,12 @@ class ReadingSettingsController extends Notifier<ReadingSettings> {
     _written = true;
     state = state.copyWith(showVerseNumbers: value);
     (await SharedPreferences.getInstance()).setBool(_kVerseNumbers, value);
+  }
+
+  Future<void> setShowInsights(bool value) async {
+    _written = true;
+    state = state.copyWith(showInsights: value);
+    (await SharedPreferences.getInstance()).setBool(_kInsights, value);
   }
 
   Future<void> setThemeMode(ThemeMode value) async {

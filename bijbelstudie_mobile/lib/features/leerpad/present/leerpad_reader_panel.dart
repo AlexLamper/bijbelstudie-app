@@ -12,16 +12,17 @@ import '../../bible/present/source_picker_sheet.dart';
 import '../../settings/data/reading_settings.dart';
 import '../../settings/present/settings_controls.dart';
 
-/// "Leesinstellingen" in a lesson: translation, text size, typeface and verse
-/// numbers in one low panel, so the verses stay in view above it. Opened from
+/// "Leesinstellingen" in a lesson: translation, text size, typeface, verse
+/// numbers and insights in one low panel, so the verses stay in view above it. Opened from
 /// the button on every verse card and from "Aa" in the bar. Line height and
 /// letter spacing stay on the Instellingen screen.
 
 /// Room under the content of the lesson while the panel is open: a card near
 /// the end can be lifted, and stays put while another translation loads.
-final lessonPanelRoomProvider = NotifierProvider<LessonPanelRoomController, double>(
-  LessonPanelRoomController.new,
-);
+final lessonPanelRoomProvider =
+    NotifierProvider<LessonPanelRoomController, double>(
+      LessonPanelRoomController.new,
+    );
 
 class LessonPanelRoomController extends Notifier<double> {
   @override
@@ -41,10 +42,15 @@ class LessonPanelRoom extends ConsumerWidget {
 
 /// Opens the panel. With [card], the context of a verse card, the lesson moves
 /// that card to the top first and puts everything back afterwards.
-Future<void> showLessonReaderPanel(BuildContext context, {BuildContext? card}) async {
+Future<void> showLessonReaderPanel(
+  BuildContext context, {
+  BuildContext? card,
+}) async {
   final still = MediaQuery.maybeDisableAnimationsOf(context) ?? false;
   final time = still ? Duration.zero : const Duration(milliseconds: 280);
-  final room = ProviderScope.containerOf(context).read(lessonPanelRoomProvider.notifier);
+  final room = ProviderScope.containerOf(
+    context,
+  ).read(lessonPanelRoomProvider.notifier);
   final scroll = card == null ? null : Scrollable.maybeOf(card)?.position;
   final before = scroll?.pixels;
 
@@ -52,7 +58,11 @@ Future<void> showLessonReaderPanel(BuildContext context, {BuildContext? card}) a
     room.set(MediaQuery.sizeOf(context).height);
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (card.mounted) {
-        Scrollable.ensureVisible(card, duration: time, curve: Curves.easeOutCubic);
+        Scrollable.ensureVisible(
+          card,
+          duration: time,
+          curve: Curves.easeOutCubic,
+        );
       }
     });
   }
@@ -64,9 +74,14 @@ Future<void> showLessonReaderPanel(BuildContext context, {BuildContext? card}) a
     // Light, so the verses above it can still be read.
     barrierColor: const Color(0x1F000000),
     clipBehavior: Clip.antiAlias,
-    sheetAnimationStyle: AnimationStyle(duration: time, curve: const Cubic(.32, .72, 0, 1)),
+    sheetAnimationStyle: AnimationStyle(
+      duration: time,
+      curve: const Cubic(.32, .72, 0, 1),
+    ),
     shape: const RoundedRectangleBorder(
-      borderRadius: BorderRadius.vertical(top: Radius.circular(AppTheme.radiusSheet)),
+      borderRadius: BorderRadius.vertical(
+        top: Radius.circular(AppTheme.radiusSheet),
+      ),
     ),
     builder: (_) => const _ReaderPanel(),
   );
@@ -76,7 +91,11 @@ Future<void> showLessonReaderPanel(BuildContext context, {BuildContext? card}) a
     if (still) {
       scroll.jumpTo(before);
     } else {
-      await scroll.animateTo(before, duration: time, curve: Curves.easeOutCubic);
+      await scroll.animateTo(
+        before,
+        duration: time,
+        curve: Curves.easeOutCubic,
+      );
     }
   }
   room.set(0);
@@ -100,7 +119,9 @@ class ReaderPanelButton extends ConsumerWidget {
         message: 'Leesinstellingen',
         child: GestureDetector(
           behavior: HitTestBehavior.opaque,
-          onTap: AppHaptics.tap(() => showLessonReaderPanel(context, card: _cardOf(context))),
+          onTap: AppHaptics.tap(
+            () => showLessonReaderPanel(context, card: _cardOf(context)),
+          ),
           child: ConstrainedBox(
             constraints: const BoxConstraints(minHeight: 44, minWidth: 44),
             child: Center(
@@ -108,7 +129,10 @@ class ReaderPanelButton extends ConsumerWidget {
               heightFactor: 1,
               child: Container(
                 constraints: const BoxConstraints(minHeight: 32),
-                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 10,
+                  vertical: 6,
+                ),
                 decoration: BoxDecoration(
                   color: AppTheme.paperSunken,
                   borderRadius: BorderRadius.circular(10),
@@ -220,7 +244,11 @@ class _ReaderPanel extends ConsumerWidget {
                     ),
                   ),
                   const SizedBox(width: 8),
-                  LucideIcon(LucideIcons.chevronRight, size: 18, color: AppTheme.inkMuted),
+                  LucideIcon(
+                    LucideIcons.chevronRight,
+                    size: 18,
+                    color: AppTheme.inkMuted,
+                  ),
                 ],
               ),
             ),
@@ -228,7 +256,8 @@ class _ReaderPanel extends ConsumerWidget {
               label: 'Tekstgrootte',
               child: SegmentedTrack(
                 selectedIndex: settings.fontSize.index,
-                onChanged: (i) => controller.setFontSize(ReaderFontSize.values[i]),
+                onChanged: (i) =>
+                    controller.setFontSize(ReaderFontSize.values[i]),
                 segments: [
                   for (final size in ReaderFontSize.values)
                     SegmentedTrackSegment(
@@ -279,11 +308,25 @@ class _ReaderPanel extends ConsumerWidget {
               toggled: settings.showVerseNumbers,
               child: _Line(
                 label: 'Versnummers',
-                onTap: () => controller.setShowVerseNumbers(!settings.showVerseNumbers),
+                onTap: () =>
+                    controller.setShowVerseNumbers(!settings.showVerseNumbers),
                 child: Align(
                   alignment: Alignment.centerRight,
                   heightFactor: 1,
                   child: SettingsSwitch(value: settings.showVerseNumbers),
+                ),
+              ),
+            ),
+            Semantics(
+              toggled: settings.showInsights,
+              child: _Line(
+                label: 'Inzichten tonen',
+                note: 'Grondtekst en uitleggers',
+                onTap: () => controller.setShowInsights(!settings.showInsights),
+                child: Align(
+                  alignment: Alignment.centerRight,
+                  heightFactor: 1,
+                  child: SettingsSwitch(value: settings.showInsights),
                 ),
               ),
             ),
@@ -296,9 +339,16 @@ class _ReaderPanel extends ConsumerWidget {
 
 /// One setting: its name on the left, its control on the right.
 class _Line extends StatelessWidget {
-  const _Line({required this.label, required this.child, this.onTap, this.first = false});
+  const _Line({
+    required this.label,
+    required this.child,
+    this.note,
+    this.onTap,
+    this.first = false,
+  });
 
   final String label;
+  final String? note;
   final Widget child;
   final VoidCallback? onTap;
   final bool first;
@@ -316,7 +366,14 @@ class _Line extends StatelessWidget {
         ),
         child: Row(
           children: [
-            Text(label, style: settingsLabelStyle),
+            Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(label, style: settingsLabelStyle),
+                if (note != null) Text(note!, style: AppTheme.small),
+              ],
+            ),
             const SizedBox(width: 16),
             Expanded(
               child: Align(
