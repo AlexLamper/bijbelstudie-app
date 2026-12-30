@@ -1,16 +1,16 @@
 {
 "1": [
- {"s":"kt","vers":5,"kort":"Zegenen betekent hier juist het omgekeerde: God vloeken. De schrijver durft dat woord over God bijna niet te zeggen.",
+ {"s":"kt","vers":5,"kort":"Het woord zegenen betekent hier juist het omgekeerde: God vervloeken.",
   "citaat":"Zo is het woord zegenen, hetwelk anders betekent prijzen en loven, hier genomen voor het tegendeel, vloeken, misprijzen, versmaden."},
  {"s":"gr","vers":10,"strong":"H7753","woorden":["betuining","omtuind","beschermd","haag"],"translit":"soech","letterlijk":"een heg om iets heen zetten",
-  "waarom":"Je ziet een tuin met een dichte doornheg eromheen. De satan klaagt dat hij er bij Job niet in komt. Ongewild geeft hij toe hoe goed God voor Job zorgt."},
+  "waarom":"Je ziet een heg die helemaal om iets heen staat. De satan klaagt dat hij er bij Job niet in komt. Ongewild geeft hij toe hoe goed God voor Job zorgt."},
  {"s":"mh","vers":21,"kort":"Job noemt de rovers niet. Achter alles ziet hij God, die hem ook al het goede had gegeven.",
   "citaat":"Zie hoe Job heenziet over de werktuigen, en zijn oog gericht houdt op de eerste oorzaak."}
 ],
 "2": [
  {"s":"gr","vers":3,"strong":"H2600","woorden":["oorzaak","reden","zomaar"],"translit":"chinnam","letterlijk":"voor niets, zonder reden",
-  "waarom":"In Job 1:9 vroeg de satan met dit woord of Job God wel voor niets dient. Nu geeft God het woord terug: Job moest voor niets lijden. Hij had het niet verdiend."},
- {"s":"gr","vers":11,"strong":"H5110","woorden":["beklagen","leven","troosten"],"translit":"noed","letterlijk":"heen en weer bewegen; ook: met iemand meetreuren",
+  "waarom":"In Job 1:9 vroeg de satan met dit woord of Job God wel voor niets dient. Nu gebruikt God het ook: de aanval op Job was zonder reden. Hij had het niet verdiend."},
+ {"s":"gr","vers":11,"strong":"H5110","woorden":["beklagen","medeleven","meeleven","condoleren"],"translit":"noed","letterlijk":"heen en weer bewegen; ook: met iemand meetreuren",
   "waarom":"Het woord past bij iemand die van verdriet zijn hoofd schudt. De vrienden komen niet met een oplossing, maar om mee te treuren. In dit hoofdstuk doen zij dat goed."},
  {"s":"mh","vers":10,"kort":"Job heeft jaren van God het goede gekregen. Dan kan hij niet zeggen dat een slechte tijd oneerlijk is.",
   "citaat":"Als wij ons deel ontvangen van het algemene goed in de zeven jaren van overvloed, zullen wij dan ook niet ons deel ontvangen van het algemene kwaad"}
@@ -18,16 +18,16 @@
 "3": [
  {"s":"gr","vers":26,"strong":"H7267","woorden":["beroering","onrust","woelen"],"translit":"rogez","letterlijk":"onrust, beving, opwinding",
   "waarom":"In Job 3:17 zegt Job dat deze onrust in het graf ophoudt. Hier is het zijn laatste woord: de onrust is gekomen. Daarom lijkt de dood hem een plek om uit te rusten."},
- {"s":"mh","vers":24,"kort":"Bij elke maaltijd is de pijn er ook weer. Job krijgt haar binnen alsof het zijn eten is.",
+ {"s":"mh","vers":24,"kort":"Bij elke maaltijd is de pijn er ook weer. Ze hoort bij Job als zijn dagelijkse eten.",
   "citaat":"Zijn pijnen kwamen even nauwkeurig tot hem als zijn maaltijden, en beproeving was zijn dagelijks brood."},
- {"s":"kt","vers":9,"kort":"De eerste zonnestralen zijn als een oog dat langzaam opengaat. Job wilde dat die ochtend nooit was begonnen.",
+ {"s":"kt","vers":9,"kort":"De eerste zonnestralen zijn als een oog dat langzaam opengaat. Job wilde dat er na die nacht nooit een ochtend was gekomen.",
   "citaat":"gelijk de oogleden zich opendoen eer het oog dat ziet"}
 ],
 "4": [
  {"s":"gr","vers":16,"strong":"H1827","woorden":["stilte","fluistering","fluisterende","zachte"],"translit":"demama","letterlijk":"stilte, zacht gefluister",
-  "waarom":"Bij Elia op de Horeb staat dit woord ook, in 1 Koningen 19:12. Elifaz vertelt zijn droom dus alsof God Zelf sprak. Maar of dat zo is, zegt het verhaal er niet bij."},
+  "waarom":"Bij Elia op de Horeb staat dit woord ook, in 1 Koningen 19:12. Ook Elifaz hoort iets heel zachts. Of het echt God was die sprak, zegt het boek er niet bij."},
  {"s":"gr","vers":5,"strong":"H3811","woorden":["verdrietig","moedeloos","uitgeput","bezwijkt"],"translit":"laa","letterlijk":"moe worden, het niet meer volhouden",
-  "waarom":"Elifaz zegt eigenlijk dat Job het zelf niet volhoudt, terwijl hij anderen altijd kracht gaf. Dat Job kapot is van verdriet, wordt hem als een verwijt voorgehouden."},
+  "waarom":"Elifaz zegt dat Job het zelf niet volhoudt, terwijl hij anderen altijd kracht gaf. Dat Job kapot is van verdriet, wordt hem als een verwijt voorgehouden."},
  {"s":"mh","vers":3,"kort":"Elifaz bedoelt het als steek, maar vertelt iets moois. Job had het druk en maakte toch tijd om mensen te helpen.",
   "citaat":"Hoewel hij een man was van zaken, vond hij daar toch de tijd toe, hij ging tot zijn naburen, sprak met hen over hun ziel, en gaf hun goede raad."}
 ],
@@ -53,6 +53,6 @@
  {"s":"gr","vers":18,"strong":"H6485","woorden":["bezoekt","ziet","acht"],"translit":"pakad","letterlijk":"omzien naar, nagaan, controleren",
   "waarom":"In Psalm 8:5 is het een wonder dat God naar een mens omziet. Job gebruikt bijna dezelfde zin, maar bij hem klinkt het benauwd: God laat hem geen ogenblik met rust."},
  {"s":"mh","vers":20,"kort":"Tegen zijn vrienden houdt Job vol dat hij geen huichelaar is. Tegen God zegt hij wel eerlijk dat hij een zondaar is.",
-  "citaat":"en toch erkent hij voor zijn God dat hij gezondigd heeft"}
+  "citaat":"Tegenover zijn vrienden hield Job vol dat hij geen geveinsde, geen goddeloos man was, en toch erkent hij voor zijn God dat hij gezondigd heeft."}
 ]
 }

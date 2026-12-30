@@ -11,7 +11,7 @@
 ],
 "3": [
  {"s":"gr","vers":6,"strong":"G2097","woorden":["boodschap","bericht","nieuws"],"translit":"euangelizomai","letterlijk":"goed nieuws brengen","waarom":"Dit is het woord voor het Evangelie verkondigen, zoals in Lukas 2:10. Nu brengt Timotheus goed nieuws aan Paulus: zij geloven nog. Zo blij is hij ermee."},
- {"s":"kt","vers":9,"kort":"Paulus dankt voor God. Zijn blijdschap is dus geen show voor mensen, maar echt, omdat God erbij is.","citaat":"oprecht als in Gods tegenwoordigheid, niet alleen voor de mensen"},
+ {"s":"kt","vers":9,"kort":"Paulus is blij voor het oog van God. Zijn blijdschap is dus geen show voor mensen, maar echt.","citaat":"oprecht als in Gods tegenwoordigheid, niet alleen voor de mensen"},
  {"s":"gr","vers":10,"strong":"G2675","woorden":["volmaken","aanvullen"],"translit":"katartizo","letterlijk":"in orde maken, compleet maken","waarom":"In Markus 1:19 herstellen vissers er hun netten mee. Zo wil Paulus aanvullen wat nog ontbreekt. Hun geloof is echt, maar er zitten nog gaten in wat zij weten."}
 ],
 "4": [
@@ -21,7 +21,7 @@
 ],
 "5": [
  {"s":"kt","vers":2,"kort":"Het beeld van de dief zegt niet dat Jezus in het donker komt. Het zegt dat niemand het moment ziet aankomen.","citaat":"daarmede wordt geleerd dat Hij onverhoeds en onverwachts komen zal"},
- {"s":"gr","vers":14,"strong":"G0813","woorden":["ongeregelden","leven","leiden"],"translit":"ataktos","letterlijk":"uit het gelid, zonder orde","waarom":"Het woord past bij een soldaat die niet in de rij blijft. Zo iemand heeft een waarschuwing nodig, een bang mens juist troost. Paulus geeft niet iedereen hetzelfde."},
- {"s":"gr","vers":23,"strong":"G3648","woorden":["oprechte","geheel","volkomen"],"translit":"holokleros","letterlijk":"compleet, zonder dat er iets ontbreekt","waarom":"Paulus vraagt niet alleen om een eerlijk hart. Hij bidt dat de hele mens gaaf bewaard blijft, tot Jezus komt. Ook het lichaam noemt hij erbij."}
+ {"s":"gr","vers":14,"strong":"G0813","woorden":["ongeregelden","ongeregeld","onordelijk"],"translit":"ataktos","letterlijk":"uit het gelid, zonder orde","waarom":"Het woord past bij een soldaat die niet in de rij blijft. Zo iemand heeft een waarschuwing nodig, een bang mens juist troost. Paulus geeft niet iedereen hetzelfde."},
+ {"s":"gr","vers":23,"strong":"G3648","woorden":["oprechte"],"translit":"holokleros","letterlijk":"compleet, zonder dat er iets ontbreekt","waarom":"Paulus vraagt niet alleen om een eerlijk hart. Hij bidt dat de hele mens gaaf bewaard blijft, tot Jezus komt. Ook het lichaam noemt hij erbij."}
 ]
 }

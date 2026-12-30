@@ -231,12 +231,12 @@ class TestamentHeading extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    return Row(
-      crossAxisAlignment: CrossAxisAlignment.baseline,
-      textBaseline: TextBaseline.alphabetic,
+    // A large text size puts the count under the name.
+    return Wrap(
+      spacing: 8,
+      crossAxisAlignment: WrapCrossAlignment.end,
       children: [
         Semantics(header: true, child: Text(name, style: AppTheme.h2)),
-        const SizedBox(width: 8),
         Text(count == 1 ? '1 boek' : '$count boeken', style: AppTheme.meta),
       ],
     );

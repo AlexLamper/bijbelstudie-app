@@ -1,7 +1,6 @@
 {
 "2": [
- {"s":"gr","vers":3,"strong":"G0941","woorden":["verdragen","volharding"],"translit":"bastazo","letterlijk":"dragen, tillen, uithouden",
-  "waarom":"In vers 2 staat hetzelfde woord: de kwaden kan Efeze niet dragen. Moeite om de Naam van Jezus draagt de gemeente wel. Dat ziet Hij, ook al mist Hij hun eerste liefde."},
+ {"s":"gr","vers":3,"strong":"G0941","woorden":["verdragen","gedragen"],"translit":"bastazo","letterlijk":"dragen, tillen, uithouden","waarom":"In vers 2 staat hetzelfde woord: de kwaden kan Efeze niet dragen. Moeite om de Naam van Jezus draagt de gemeente wel. Dat ziet Hij, ook al mist Hij hun eerste liefde."},
  {"s":"kt","vers":9,"kort":"Smyrna is arm aan geld en bezit. Toch is de gemeente rijk, want wat zij van God heeft, kan geen vijand afpakken.",
   "citaat":"naar de geestelijke en hemelse goederen, die geen vervolgers kunnen ontnemen"},
  {"s":"gr","vers":17,"strong":"G5586","woorden":["keursteen","steen","steentje"],"translit":"psephos","letterlijk":"klein, glad steentje, ook gebruikt om mee te stemmen",
@@ -44,8 +43,7 @@
   "waarom":"God spant als het ware Zijn tent over hen uit. In Openbaring 21:3 komt dit woord terug: dan woont Hij bij de mensen. Wie uit de verdrukking komt, vindt onderdak bij God zelf."},
  {"s":"gr","vers":17,"strong":"G4165","woorden":["weiden","hoeden"],"translit":"poimaino","letterlijk":"herder zijn, schapen hoeden",
   "waarom":"Dit is het werk van een herder. Hier doet een Lam dat, en dat verwacht niemand. Hij die zelf geslacht is, zorgt nu voor de kudde en wijst de weg naar het water."},
- {"s":"kt","vers":17,"kort":"God is hier als een moeder die haar huilende kind troost. Na dit afvegen komen er geen nieuwe tranen meer.",
-  "citaat":"Een gelijkenis van een voedster of moeder, die haar kind dat schreit vertroost"}
+ {"s":"kt","vers":17,"kort":"God is hier als een moeder die haar huilende kind troost. Zo teder veegt Hij alle tranen weg.","citaat":"Een gelijkenis van een voedster of moeder, die haar kind dat schreit vertroost"}
 ],
 "8": [
  {"s":"gr","vers":1,"strong":"G4602","woorden":["stilzwijgen","stilte","stil"],"translit":"sige","letterlijk":"stilte, zwijgen",
