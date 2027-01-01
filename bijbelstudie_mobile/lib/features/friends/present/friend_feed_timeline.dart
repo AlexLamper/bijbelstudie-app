@@ -15,14 +15,7 @@ import 'friend_profile_screen.dart' show openFriendProfile;
 import 'friend_report_sheet.dart';
 import 'friend_tap_target.dart';
 import 'friends_providers.dart';
-
-const _weekdays = [
-  'maandag', 'dinsdag', 'woensdag', 'donderdag', 'vrijdag', 'zaterdag', 'zondag',
-];
-const _months = [
-  'januari', 'februari', 'maart', 'april', 'mei', 'juni',
-  'juli', 'augustus', 'september', 'oktober', 'november', 'december',
-];
+import '../../../i18n/format.dart';
 
 /// "Vandaag" / "Gisteren" / weekday, for the heading above one day's card.
 String friendFeedDayTitle(DateTime day, {DateTime? now}) {
@@ -32,13 +25,12 @@ String friendFeedDayTitle(DateTime day, {DateTime? now}) {
       .inDays;
   if (diff == 0) return 'Vandaag';
   if (diff == 1) return 'Gisteren';
-  final name = _weekdays[day.weekday - 1];
+  final name = weekdayName(day.weekday);
   return '${name[0].toUpperCase()}${name.substring(1)}';
 }
 
 /// "zondag 20 december".
-String friendFeedDayDate(DateTime day) =>
-    '${_weekdays[day.weekday - 1]} ${day.day} ${_months[day.month - 1]}';
+String friendFeedDayDate(DateTime day) => weekdayDayMonth(day);
 
 String _clock(DateTime when) =>
     '${when.hour.toString().padLeft(2, '0')}:${when.minute.toString().padLeft(2, '0')}';

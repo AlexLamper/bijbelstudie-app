@@ -9,13 +9,9 @@ import '../../premium/present/pro_access_provider.dart';
 import '../../profile/present/profile_provider.dart';
 import '../../profile/present/profile_screen.dart' show ProfileSectionHeading;
 import '../data/referral_repository.dart';
+import '../../../i18n/format.dart';
 
-const _months = [
-  'januari', 'februari', 'maart', 'april', 'mei', 'juni',
-  'juli', 'augustus', 'september', 'oktober', 'november', 'december',
-];
-
-String _day(DateTime date) => '${date.day} ${_months[date.month - 1]}';
+String _day(DateTime date) => dayMonth(date);
 
 /// "Nodig een vriend uit" on Profiel: the section header and its card, or
 /// nothing at all while the invite data is unavailable - an older server, no

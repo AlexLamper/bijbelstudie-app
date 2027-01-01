@@ -9,6 +9,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../../features/auth/present/auth_controller.dart';
 import '../config/preview_config.dart';
 import 'notification_service.dart' show isAllowedNotificationRoute;
+import '../../i18n/i18n.dart';
 
 /// What a daily notification is about. Mirrors `NotificationKind` in the
 /// website's `lib/notificationScheduleTypes.ts`, in its priority order:
@@ -272,7 +273,7 @@ class NotificationScheduleRepository {
       final info = await FlutterTimezone.getLocalTimezone();
       if (info.identifier.isNotEmpty) return info.identifier;
     } catch (_) {}
-    return 'Europe/Amsterdam';
+    return appLocale.timeZone;
   }
 
   /// The freshest schedule available: the cache while it is fresh (and asked

@@ -21,6 +21,7 @@ import 'features/feedback/present/review_prompt_host.dart';
 import 'features/onboarding/present/tour_overlay.dart';
 import 'features/settings/present/theme_mode_provider.dart';
 import 'core/platform/android_sdk.dart';
+import 'i18n/i18n.dart';
 
 Future<void> _initRevenueCat() async {
   if (kIsWeb) return;
@@ -78,6 +79,8 @@ Future<void> _initNotifications() async {
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  // The language is fixed from here on, before anything reads a text.
+  await initI18n();
   // Draw behind the status bar and the navigation bar. Without this Android
   // reserves both strips and fills them with a colour of its own, which is
   // what put a mismatched band above every header and below every bottom bar.
@@ -188,10 +191,10 @@ class BijbelStudieApp extends ConsumerWidget {
       darkTheme: AppTheme.darkTheme,
       themeMode: themeMode,
       routerConfig: routerConfig,
-      // The app is Dutch-only, so the framework's own strings are too: the
-      // date and time pickers, "Terug", "Annuleren".
-      locale: const Locale('nl', 'NL'),
-      supportedLocales: const [Locale('nl', 'NL')],
+      // The framework's own strings follow the app's language, not the phone's:
+      // the date and time pickers, "Terug", "Annuleren".
+      locale: appLocale.flutter,
+      supportedLocales: [appLocale.flutter],
       localizationsDelegates: GlobalMaterialLocalizations.delegates,
       // The guided tour paints a spotlight over the running app, so it has to
       // sit above the router's Navigator - including the bottom tab bar, which

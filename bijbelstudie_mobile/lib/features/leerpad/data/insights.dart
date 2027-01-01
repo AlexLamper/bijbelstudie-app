@@ -27,12 +27,14 @@ enum InsightSource {
     'calvijn_nl',
   );
 
-  const InsightSource(this.mark, this.name, this.who, this.commentaryId);
+  const InsightSource(this.mark, this.nameKey, this.whoKey, this.commentaryId);
 
   /// The letters on the badge.
   final String mark;
-  final String name;
-  final String who;
+  final String nameKey;
+  final String whoKey;
+  String get name => tr(nameKey);
+  String get who => whoKey.isEmpty ? '' : tr(whoKey);
 
   /// The commentary the app itself carries; null for the original text.
   final String? commentaryId;

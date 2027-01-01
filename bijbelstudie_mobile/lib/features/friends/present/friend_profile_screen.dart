@@ -18,6 +18,7 @@ import 'friend_post_card.dart' show FriendAvatar;
 import 'friend_tap_target.dart';
 import 'friends_kit.dart';
 import 'friends_providers.dart';
+import '../../../i18n/format.dart';
 
 // ---------------------------------------------------------------- the copy
 //
@@ -54,18 +55,13 @@ const String kProfileUnavailable = 'Dit profiel kan nu niet geladen worden.';
 const String kProfileMissingTitle = 'Dit profiel is niet beschikbaar';
 const String kProfileMissingBody = 'Je kunt deze pagina nu niet bekijken.';
 
-const List<String> _months = [
-  'januari', 'februari', 'maart', 'april', 'mei', 'juni',
-  'juli', 'augustus', 'september', 'oktober', 'november', 'december',
-];
-
 /// "12 vrienden". A count is public; the list is not.
 String friendCountLabel(int count) => count == 1 ? '1 vriend' : '$count vrienden';
 
 /// "Vrienden sinds maart 2026", or null when there is no usable date.
 String? friendsSinceLabel(DateTime? when) {
   if (when == null) return null;
-  return 'Vrienden sinds ${_months[when.month - 1]} ${when.year}';
+  return 'Vrienden sinds ${monthName(when.month)} ${when.year}';
 }
 
 /// The tail under a capped mutuals list - the server names twelve and

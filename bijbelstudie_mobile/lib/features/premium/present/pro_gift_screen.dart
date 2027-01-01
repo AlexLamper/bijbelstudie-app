@@ -11,21 +11,7 @@ import '../../../core/ui/user_avatar.dart';
 import '../../learn/present/learn_ui.dart';
 import '../../learn/present/path_art/path_art_view.dart';
 import '../domain/pro_gift.dart';
-
-const _months = [
-  'januari',
-  'februari',
-  'maart',
-  'april',
-  'mei',
-  'juni',
-  'juli',
-  'augustus',
-  'september',
-  'oktober',
-  'november',
-  'december',
-];
+import '../../../i18n/format.dart';
 
 const _unlocked = [
   (LucideIcons.zap, 'Onbeperkte energie'),
@@ -412,7 +398,7 @@ class _ProGiftScreenState extends State<ProGiftScreen>
                 ),
                 const SizedBox(height: 6),
                 Text(
-                  'Tot ${until.day} ${_months[until.month - 1]} staat alles '
+                  'Tot ${dayMonth(until)} staat alles '
                   'voor je open.',
                   textAlign: TextAlign.center,
                   style: AppTheme.body.copyWith(fontSize: 15),

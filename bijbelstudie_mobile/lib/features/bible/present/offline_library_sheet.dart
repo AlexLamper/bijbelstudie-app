@@ -12,6 +12,7 @@ import '../domain/bible_models.dart';
 import 'bible_providers.dart';
 import 'book_download_button.dart';
 import 'reader_kit.dart';
+import '../../../i18n/format.dart';
 
 /// "Offline lezen": what is on this device, and how to add or remove a book.
 ///
@@ -250,5 +251,5 @@ class _OfflineBookTile extends ConsumerWidget {
 String formatCacheBytes(int bytes) {
   if (bytes < 1024) return '$bytes B';
   if (bytes < 1024 * 1024) return '${(bytes / 1024).toStringAsFixed(0)} kB';
-  return '${(bytes / (1024 * 1024)).toStringAsFixed(1)} MB';
+  return '${sizeDecimal((bytes / (1024 * 1024)).toStringAsFixed(1))} MB';
 }

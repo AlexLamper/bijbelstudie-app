@@ -171,6 +171,7 @@ class BibleBooks {
   /// How a quiz or study shortens each book ("Matt. 1:21", "1 Kor. 13"),
   /// lowercase and without dots or spaces. Mirrors `ABBREVIATIONS` in
   /// `lib/book-mapping.ts` on the website.
+  // i18n-off: what readers and servers write, to recognise a book by.
   static const Map<String, String> _abbreviations = {
     'Genesis': 'gen gn',
     'Exodus': 'ex exod',
@@ -237,6 +238,7 @@ class BibleBooks {
     '3 Johannes': '3joh 3jh',
     'Judas': 'jud',
     'Openbaring': 'openb opb op apok openbaringen',
+  // i18n-on
   };
 
   static final Map<String, String> _bookByAbbreviation = {

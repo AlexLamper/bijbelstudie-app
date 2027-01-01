@@ -39,6 +39,7 @@ class QuestionReport {
   /// The server cuts at 4000, so the explanation comes last: it is the one part
   /// that can be looked up again.
   String message(String reason, String note) {
+    // i18n-off: this goes to the team, not to the reader.
     final text = [
       'Melding over een vraag: $reason',
       if (note.trim().isNotEmpty) 'Toelichting: ${note.trim()}',
@@ -53,6 +54,7 @@ class QuestionReport {
       if (explanation?.trim().isNotEmpty ?? false)
         'Uitleg: ${explanation!.trim()}',
     ].join('\n');
+    // i18n-on
     return text.length <= 4000 ? text : text.substring(0, 4000);
   }
 }

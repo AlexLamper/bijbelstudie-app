@@ -143,9 +143,10 @@ enum StudiesFilter {
   mine('Mijn studies'),
   completed('Voltooid');
 
-  const StudiesFilter(this.label);
+  const StudiesFilter(this.labelKey);
 
-  final String label;
+  final String labelKey;
+  String get label => tr(labelKey);
 }
 
 final studiesFilterProvider =

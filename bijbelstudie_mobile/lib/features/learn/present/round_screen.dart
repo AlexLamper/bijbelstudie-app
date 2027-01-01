@@ -956,6 +956,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
     final title = study != null && study.id == widget.studyId
         ? ' (${study.title})'
         : '';
+    // i18n-off: this goes to the team, not to the reader.
     final kind = switch (session.kind) {
       'lesson' => 'Lesquiz',
       'practice' => 'Oefenronde',
@@ -980,6 +981,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
         'Onderdeel: $kind${reference.isEmpty ? '' : ', $reference'}',
         'Vraag: $number van $total${turn.retry ? ' (tweede poging)' : ''}',
         'Vraag-id: ${ex.id}',
+    // i18n-on
       ],
       question: [ex.prompt, ex.statement].where((s) => s.isNotEmpty).join(' - '),
       options: [for (final o in ex.options) o.text],

@@ -114,7 +114,7 @@ bool hasLetters(String s) => RegExp(r'\p{L}{2,}', unicode: true).hasMatch(s);
 final _codeCall = RegExp(
   r'^(debugPrint|print|log|_log|logEvent|track\w*|_track\w*|contains|containsKey|startsWith|endsWith|indexOf|lastIndexOf|split|replaceAll\w*|'
   r'replaceFirst\w*|RegExp|ValueKey|Key|ObjectKey|PageStorageKey|GlobalKey|Uri|parse|tryParse|get|post|put|patch|delete|getString|setString|'
-  r'getBool|setBool|getInt|setInt|getStringList|setStringList|remove|read|write|go|push|goNamed|pushNamed|pushReplacement|fromEnvironment|'
+  r'getBool|setBool|getInt|setInt|getStringList|setStringList|remove|read|go|push|goNamed|pushNamed|pushReplacement|fromEnvironment|'
   r'MethodChannel|EventChannel|invokeMethod|invokeMapMethod|execute|rawQuery|query|insert|update|assert|StateError|ArgumentError|UnsupportedError|'
   r'UnimplementedError|FlutterError|compareTo|timeout|asset|svg|AssetImage|AssetSource|ColorFilter|svgIcon|tr)$',
 );
@@ -133,7 +133,8 @@ final _textParam = RegExp(
 Verdict judge(StringLiteral node, String text) {
   final t = text.trim();
   if (books.contains(t)) return Verdict.code;
-  if (RegExp(r'^(https?:|mailto:|tel:|/|#|@|\.|assets/|package:|\?|&)').hasMatch(t)) return Verdict.code;
+  final sentence = !RegExp(r'^[/#@]\w').hasMatch(t) && t.contains(' ') && _word.hasMatch(t) && !t.contains('://');
+  if (RegExp(r'^(https?:|mailto:|tel:|/|#|@|\.|assets/|package:|\?|&)').hasMatch(t) && !sentence) return Verdict.code;
   if (RegExp(r'^[\w.-]+\.(png|jpg|svg|webp|wav|mp3|json|mp4|ttf|db|com|io|nl|org)$').hasMatch(t)) return Verdict.code;
   if (RegExp(r'^[a-z0-9]+([_.:/-][a-z0-9]*)+$').hasMatch(t)) return Verdict.code;
   if (RegExp(r'^[a-z]+([A-Z][a-z0-9]*)+$').hasMatch(t)) return Verdict.code;
@@ -167,12 +168,15 @@ Verdict judge(StringLiteral node, String text) {
       // {'reason': 'x'} goes to a server or a store more often than to a reader.
       continue;
     }
+    if (n is AssertStatement || n is AssertInitializer) return Verdict.code;
     if (n is IndexExpression || n is ConstantPattern || n is SwitchCase || n is Annotation) return Verdict.code;
     if (n is ArgumentList || n is NamedArgument) {
       final call = n is ArgumentList ? n.parent! : n.parent?.parent ?? n;
       final name = switch (call) {
         MethodInvocation(:final methodName) => methodName.name,
         InstanceCreationExpression(:final constructorName) => constructorName.type.name.lexeme,
+        // `debugPrint` is a variable that holds a function.
+        FunctionExpressionInvocation(:final function) => function.toSource(),
         _ => '',
       };
       if (_codeCall.hasMatch(name)) return Verdict.code;

@@ -218,6 +218,7 @@ class _JourneyViewState extends State<JourneyView> {
   QuestionReport _report(AskBeat beat, int? picked) {
     final number = _now.beats.indexOf(beat) + 1;
     final study = widget.studyId ?? widget.book;
+    // i18n-off: this goes to the team, not to the reader.
     final day = widget.day == null ? '' : 'dag ${widget.day}, ';
     return QuestionReport(
       page:
@@ -228,6 +229,7 @@ class _JourneyViewState extends State<JourneyView> {
         'Les: ${day}hoofdstuk ${widget.chapter}, verhaallijn',
         'Deel ${_scene + 1} van ${_scenes.length}: ${_now.title} (${_now.ref})',
         'Tussenvraag, stap $number van dit deel',
+    // i18n-on
       ],
       question: beat.q,
       options: beat.options,

@@ -100,6 +100,9 @@ dev_dependencies:
 flutter:
   uses-material-design: true
   assets:
+    # The dictionaries. Dutch is compiled in (lib/i18n/nl.g.dart), so only the
+    # other languages travel as files.
+    - assets/i18n/de.json
     - assets/images/
     - assets/images/daytext/
     - assets/leerpad/

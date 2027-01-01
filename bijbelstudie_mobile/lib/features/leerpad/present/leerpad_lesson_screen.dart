@@ -588,6 +588,7 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
     ];
     final number = ids.indexOf(step.questionId!) + 1;
     final retry = _queue.indexOf(step) < _index;
+    // i18n-off: this goes to the team, not to the reader.
     final (question, options, correct) = switch (step) {
       ChoiceStep s => (s.q, s.options, s.options[s.answer]),
       OrderStep s => (s.q, s.items, s.items.join(' > ')),
@@ -608,6 +609,7 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
             '${widget.lesson.title}',
         'Vraag: $number van $_questions${retry ? ' (tweede poging)' : ''}',
         'Vraag-id: ${step.questionId}',
+    // i18n-on
       ],
       question: question,
       options: options,

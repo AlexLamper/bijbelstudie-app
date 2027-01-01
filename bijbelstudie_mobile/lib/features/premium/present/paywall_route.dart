@@ -27,44 +27,44 @@ enum PaywallGate {
   aiLimit(
     id: 'ai',
     source: 'app_ai',
-    reason: 'Je gratis AI-vragen voor vandaag zijn op.',
-    benefit: 'Meer AI-vragen',
+    reasonKey: 'Je gratis AI-vragen voor vandaag zijn op.',
+    benefit: 'Meer AI-vragen', // i18n-ignore
   ),
   commentary(
     id: 'commentary',
     source: 'app_commentary',
-    reason: 'Dit commentaar hoort bij Pro.',
-    benefit: 'Alle commentaren',
+    reasonKey: 'Dit commentaar hoort bij Pro.',
+    benefit: 'Alle commentaren', // i18n-ignore
   ),
   originalText(
     id: 'grondtekst',
     source: 'app_grondtekst',
-    reason: 'De grondtekst hoort bij Pro.',
-    benefit: 'Grondtekst',
+    reasonKey: 'De grondtekst hoort bij Pro.',
+    benefit: 'Grondtekst', // i18n-ignore
   ),
   offline(
     id: 'offline',
     source: 'app_offline',
-    reason: 'Offline lezen hoort bij Pro.',
-    benefit: 'Offline lezen',
+    reasonKey: 'Offline lezen hoort bij Pro.',
+    benefit: 'Offline lezen', // i18n-ignore
   ),
   crossrefs(
     id: 'crossrefs',
     source: 'app_crossrefs',
-    reason: 'Alle verwante bijbelteksten horen bij Pro.',
+    reasonKey: 'Alle verwante bijbelteksten horen bij Pro.',
   ),
   groups(
     id: 'groepen',
     source: 'app_groups',
-    reason: 'Je kunt één groep gratis leiden.',
+    reasonKey: 'Je kunt één groep gratis leiden.',
   ),
   // The reason line says no more than the server's own `NOTE_LIMIT_REACHED`
   // message the reader has just been shown, which names the number itself.
   notes(
     id: 'notities',
     source: 'app_notes',
-    reason: 'Je hebt je gratis notities gebruikt.',
-    benefit: 'Onbeperkt notities',
+    reasonKey: 'Je hebt je gratis notities gebruikt.',
+    benefit: 'Onbeperkt notities', // i18n-ignore
   ),
   // Pressing play in "Kies muziek" without Pro. Its own source since the
   // allowlist grew per-gate values; it used to share the reader's
@@ -72,21 +72,21 @@ enum PaywallGate {
   music(
     id: 'muziek',
     source: 'app_music',
-    reason: 'Achtergrondmuziek hoort bij Pro.',
-    benefit: 'Achtergrondmuziek',
+    reasonKey: 'Achtergrondmuziek hoort bij Pro.',
+    benefit: 'Achtergrondmuziek', // i18n-ignore
   ),
   // Out of energy: a free account cannot start anything new until tomorrow.
   // A lesson already begun always opens.
   lessons(
     id: 'lessen',
     source: 'app_lessons',
-    reason: 'Je energie voor vandaag is op.',
+    reasonKey: 'Je energie voor vandaag is op.',
   );
 
   const PaywallGate({
     required this.id,
     required this.source,
-    required this.reason,
+    required this.reasonKey,
     this.benefit,
   });
 
@@ -104,7 +104,8 @@ enum PaywallGate {
   /// One line, shown above the price, naming what the reader was just trying
   /// to do. This is the whole job the three pitch screens were doing for a
   /// reader who already knew what they wanted.
-  final String reason;
+  final String reasonKey;
+  String get reason => tr(reasonKey);
 
   /// The `kProBenefits` title to lift to the top of the paywall's list, when
   /// this gate matches one. A reader who came for commentaries should not find

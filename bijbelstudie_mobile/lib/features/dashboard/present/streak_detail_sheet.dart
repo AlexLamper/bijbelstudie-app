@@ -9,6 +9,7 @@ import '../../progress_tree/present/progress_tree_providers.dart';
 import '../../studies/present/studies_providers.dart';
 import '../data/dashboard_models.dart';
 import 'dashboard_providers.dart';
+import '../../../i18n/format.dart';
 
 /// The detail panel behind the header streak/week-goal ring
 /// (`HomeStreakIndicator`). Says, in plain Dutch and as briefly as it can,
@@ -78,7 +79,7 @@ Future<void> showStreakPopupSheet(
   );
 }
 
-const _kWeekdayLabels = ['Ma', 'Di', 'Wo', 'Do', 'Vr', 'Za', 'Zo'];
+final _kWeekdayLabels = weekdayInitials;
 
 /// The header mark is 48; the sheet shows the same icon, plain, at this size.
 const double _kMarkSize = 40;

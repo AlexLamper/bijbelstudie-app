@@ -37,6 +37,7 @@ import 'settings_controls.dart';
 import 'theme_mode_provider.dart';
 import 'vriendenkring_copy.dart' as kring;
 import 'vriendenkring_settings_provider.dart';
+import '../../../i18n/format.dart';
 
 /// Settings, as one ruled list: titled groups divided by full-bleed rules, each
 /// a run of [SettingsRow]s - label left, control / switch / chevron right.
@@ -1497,5 +1498,5 @@ class _RightHalfClipper extends CustomClipper<Rect> {
 String _formatBytes(int bytes) {
   if (bytes < 1024) return '$bytes B';
   if (bytes < 1024 * 1024) return '${(bytes / 1024).toStringAsFixed(0)} kB';
-  return '${(bytes / (1024 * 1024)).toStringAsFixed(1)} MB';
+  return '${sizeDecimal((bytes / (1024 * 1024)).toStringAsFixed(1))} MB';
 }

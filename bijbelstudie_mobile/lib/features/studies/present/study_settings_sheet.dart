@@ -13,6 +13,7 @@ import '../data/enrollment_models.dart';
 import '../data/enrollment_repository.dart';
 import '../data/study_models.dart';
 import 'studies_providers.dart';
+import '../../../i18n/format.dart';
 
 /// The three questions asked before a study starts: how often, how deep, and in
 /// which translation.
@@ -300,14 +301,8 @@ class _WeekdayPicker extends StatelessWidget {
   final List<int> days;
   final ValueChanged<List<int>> onChanged;
 
-  static const _labels = <int, String>{
-    1: 'ma',
-    2: 'di',
-    3: 'wo',
-    4: 'do',
-    5: 'vr',
-    6: 'za',
-    0: 'zo',
+  static Map<int, String> get _labels => {
+    for (var day = 1; day <= 7; day++) day % 7: weekdayShort(day),
   };
 
   @override

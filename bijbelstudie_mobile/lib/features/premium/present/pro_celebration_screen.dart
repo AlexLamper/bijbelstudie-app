@@ -56,13 +56,13 @@ class _ProCelebrationScreenState extends State<ProCelebrationScreen>
 
   /// Icons for the benefits the paywall names; anything added to
   /// [kProBenefits] later still gets a check mark.
-  static const Map<String, String> _benefitIcons = {
-    'Offline lezen': LucideIcons.download,
-    'Alle commentaren': LucideIcons.messageSquareText,
-    'Grondtekst': LucideIcons.languages,
-    'Meer AI-vragen': LucideIcons.bot,
-    'Onbeperkt notities': LucideIcons.notebookPen,
-    'Achtergrondmuziek': LucideIcons.music,
+  static const Map<ProBenefitIcon, String> _benefitIcons = {
+    ProBenefitIcon.download: LucideIcons.download,
+    ProBenefitIcon.comments: LucideIcons.messageSquareText,
+    ProBenefitIcon.languages: LucideIcons.languages,
+    ProBenefitIcon.bot: LucideIcons.bot,
+    ProBenefitIcon.notebook: LucideIcons.notebookPen,
+    ProBenefitIcon.music: LucideIcons.music,
   };
 
   @override
@@ -238,7 +238,7 @@ class _ProCelebrationScreenState extends State<ProCelebrationScreen>
                                       begin: 0.42 + i * 0.09,
                                       end: 0.72 + i * 0.056,
                                       child: _BenefitRow(
-                                        icon: _benefitIcons[kProBenefits[i].$1] ??
+                                        icon: _benefitIcons[kProBenefits[i].$3] ??
                                             LucideIcons.check,
                                         title: kProBenefits[i].$1,
                                         body: kProBenefits[i].$2,

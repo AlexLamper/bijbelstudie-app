@@ -9,6 +9,7 @@ import 'profile_stats.dart';
 /// on the website; keep the two in step.
 
 /// The short title on a book tile, as the Dutch Bible abbreviates it.
+// i18n-off: the Dutch ones; other languages come from lib/i18n/books.dart.
 const Map<String, String> spineLabels = {
   'Genesis': 'Gen', 'Exodus': 'Ex', 'Leviticus': 'Lev', 'Numeri': 'Num',
   'Deuteronomium': 'Deut', 'Jozua': 'Joz', 'Richteren': 'Richt', 'Ruth': 'Ruth',
@@ -27,6 +28,7 @@ const Map<String, String> spineLabels = {
   'Titus': 'Tit', 'Filémon': 'Filem', 'Hebreeën': 'Hebr', 'Jakobus': 'Jak',
   '1 Petrus': '1 Petr', '2 Petrus': '2 Petr', '1 Johannes': '1 Joh', '2 Johannes': '2 Joh',
   '3 Johannes': '3 Joh', 'Judas': 'Jud', 'Openbaring': 'Openb',
+// i18n-on
 };
 
 /// The name on a brass plaque under each of the six book groups, in the order
@@ -45,7 +47,7 @@ String formatShelfCount(int n) {
   final digits = (n < 0 ? 0 : n).toString();
   final out = StringBuffer();
   for (var i = 0; i < digits.length; i++) {
-    if (i > 0 && (digits.length - i) % 3 == 0) out.write('.');
+    if (i > 0 && (digits.length - i) % 3 == 0) out.write(appLocale.thousands);
     out.write(digits[i]);
   }
   return out.toString();

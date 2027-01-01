@@ -39,8 +39,9 @@ enum BookFilter {
   completed('Voltooid'),
   notStarted('Nog niet begonnen');
 
-  const BookFilter(this.label);
-  final String label;
+  const BookFilter(this.labelKey);
+  final String labelKey;
+  String get label => tr(labelKey);
 
   /// "Begonnen" means underway: started but not yet finished.
   bool matches(BookProgress book) => switch (this) {

@@ -21,12 +21,13 @@ enum ProFeature {
   study('study', 'studiemateriaal'),
   audio('audio', 'muziek en voorlezen');
 
-  const ProFeature(this.id, this.name);
+  const ProFeature(this.id, this.nameKey);
 
   final String id;
 
   /// In running text: "Omdat je AI-vragen het meest gebruikte".
-  final String name;
+  final String nameKey;
+  String get name => tr(nameKey);
 
   static ProFeature? fromId(Object? id) {
     for (final feature in values) {

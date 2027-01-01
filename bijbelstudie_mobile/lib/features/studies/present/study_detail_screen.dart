@@ -298,8 +298,8 @@ class _Banner extends StatelessWidget {
 
   static String _typeLabel(String type) => switch (type) {
     'Boek' => 'Bijbelboek',
-    'Persoon' => 'Persoon',
-    'Gedeelte' => 'Gedeelte',
+    'Persoon' => 'Persoon', // i18n-text
+    'Gedeelte' => 'Gedeelte', // i18n-text
     _ => 'Onderwerp',
   };
 }

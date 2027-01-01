@@ -83,10 +83,9 @@ class AiUnavailable implements Exception {
 /// gone, so the only thing the user can do is sign in again - and they have to
 /// be told that rather than shown a raw error code.
 class AiAuthRequired implements Exception {
-  const AiAuthRequired([
-    this.message = 'Log opnieuw in om de AI-assistent te gebruiken.',
-  ]);
-  final String message;
+  const AiAuthRequired([this._message]);
+  final String? _message;
+  String get message => _message ?? 'Log opnieuw in om de AI-assistent te gebruiken.';
 
   @override
   String toString() => message;

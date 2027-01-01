@@ -165,7 +165,7 @@ class GroupsRepository {
   Future<GroupMessage> postMessage(
     String groupId,
     String content, {
-    String type = 'bericht',
+    String type = 'bericht', // i18n-ignore
   }) async {
     final response = await _apiClient.dio.post(
       '/groups/$groupId/messages',

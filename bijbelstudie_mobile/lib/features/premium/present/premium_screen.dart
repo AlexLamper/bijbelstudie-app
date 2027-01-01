@@ -384,7 +384,9 @@ class _PriceNotice extends StatelessWidget {
   Future<void> _copy(BuildContext context) async {
     final messenger = ScaffoldMessenger.of(context);
     await Clipboard.setData(
+      // i18n-off: diagnostics, for the developer.
       ClipboardData(text: 'BijbelStudie - prijsdiagnose\n$message\n\n$diagnostics'),
+      // i18n-on
     );
     messenger.showSnackBar(
       const SnackBar(content: Text('Diagnose gekopieerd.')),

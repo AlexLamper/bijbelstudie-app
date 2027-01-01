@@ -43,14 +43,16 @@ enum StudyGoal {
     'Je wilt dieper de theologie in.',
   );
 
-  const StudyGoal(this.id, this.label, this.icon, this.restated);
+  const StudyGoal(this.id, this.labelKey, this.icon, this.restatedKey);
 
   final String id;
-  final String label;
+  final String labelKey;
+  String get label => tr(labelKey);
   final IconData icon;
 
   /// The goal said back to the reader as a sentence, for the benefits screen.
-  final String restated;
+  final String restatedKey;
+  String get restated => tr(restatedKey);
 
   /// What this app does about that goal. Four lines, all of them things the
   /// app genuinely has - an unmet promise here is a refund and a bad review.

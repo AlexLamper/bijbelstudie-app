@@ -44,7 +44,7 @@ class UpgradePrompt extends ConsumerStatefulWidget {
     required this.surface,
     required this.title,
     required this.body,
-    this.cta = 'Bekijk Pro',
+    this.cta,
   });
 
   /// Which gated surface this prompt is standing in for. Reported verbatim on
@@ -54,7 +54,7 @@ class UpgradePrompt extends ConsumerStatefulWidget {
   final String surface;
   final String title;
   final String body;
-  final String cta;
+  final String? cta;
 
   @override
   ConsumerState<UpgradePrompt> createState() => _UpgradePromptState();
@@ -170,7 +170,7 @@ class _UpgradePromptState extends ConsumerState<UpgradePrompt> {
                 const SizedBox(height: 14),
               ],
               SiteButton(
-                label: widget.cta,
+                label: widget.cta ?? 'Bekijk Pro',
                 expand: false,
                 height: 36,
                 onPressed: _handleTap,

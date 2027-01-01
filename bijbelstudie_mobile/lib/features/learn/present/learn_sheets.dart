@@ -19,6 +19,7 @@ import '../data/learn_repository.dart';
 import 'learn_ui.dart';
 import 'path_art/path_art_view.dart';
 import 'streak_flame.dart';
+import '../../../i18n/format.dart';
 
 // ---------------------------------------------------------------- the streak
 
@@ -38,7 +39,7 @@ Future<void> showReeksSheet(BuildContext context, WidgetRef ref) {
   );
 }
 
-const _weekdays = ['Ma', 'Di', 'Wo', 'Do', 'Vr', 'Za', 'Zo'];
+final _weekdays = weekdayInitials;
 
 String _days(int n) => n == 1 ? '1 dag' : '$n dagen';
 

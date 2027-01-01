@@ -714,6 +714,7 @@ class FriendsRepository {
     }
   }
 
+  // i18n-off: sample people for a preview build.
   /// A preview profile of a friend: the numbers are filled, and `friends` is a
   /// list rather than null, because [FriendProfileView.isFriend] is true.
   FriendProfileView _sampleProfile(String userId) => FriendProfileView(

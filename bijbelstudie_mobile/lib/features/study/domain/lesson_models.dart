@@ -1,4 +1,5 @@
 import '../../studies/data/enrollment_models.dart';
+import '../../../i18n/format.dart';
 
 /// Everything one lesson needs, exactly as `GET /studies/:id/lessons/:day`
 /// sends it.
@@ -772,7 +773,7 @@ String formatStudyMinutes(int minutes) {
   final halves = (minutes / 30).round() / 2;
   final text = halves == halves.roundToDouble()
       ? halves.round().toString()
-      : halves.toStringAsFixed(1).replaceAll('.', ',');
+      : localDecimal(halves.toStringAsFixed(1));
   return '$text uur';
 }
 

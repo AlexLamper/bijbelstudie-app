@@ -16,6 +16,7 @@ import '../../learn/present/path_art/path_art.dart';
 import '../domain/profile_stats.dart';
 import 'badges_screen.dart';
 import 'reward_art.dart';
+import '../../../i18n/format.dart';
 
 /// Debug/preview only: `--dart-define=PREVIEW=true --dart-define=PREVIEW_REWARD=true`
 /// plays the celebration once when the tab bar first appears.
@@ -35,7 +36,7 @@ class RewardCelebrationData {
   const RewardCelebrationData({
     required this.headline,
     required this.body,
-    this.title = 'Gefeliciteerd!',
+    this.title,
     this.medalNumber,
     this.medalArt = 'chestOpen',
     this.tone = BadgeTone.ai,
@@ -51,7 +52,7 @@ class RewardCelebrationData {
         tone: badge.tone,
       );
 
-  final String title;
+  final String? title;
 
   /// The name of the reward ("Eerste les").
   final String headline;
@@ -140,7 +141,7 @@ Future<void> showRewardCelebration(
 
 /// The preview hook: a canned 7-day streak.
 Future<void> showRewardCelebrationPreview(BuildContext context) {
-  const labels = ['Ma', 'Di', 'Wo', 'Do', 'Vr', 'Za', 'Zo'];
+  final labels = weekdayInitials;
   return showRewardCelebration(
     context,
     RewardCelebrationData(
@@ -480,7 +481,7 @@ class _RewardCelebrationState extends ConsumerState<RewardCelebration>
             _intro,
             delay: 1450,
             child: Text(
-              data.title,
+              data.title ?? 'Gefeliciteerd!',
               textAlign: TextAlign.center,
               style: AppTheme.h3.copyWith(color: AppTheme.tealStrong),
             ),

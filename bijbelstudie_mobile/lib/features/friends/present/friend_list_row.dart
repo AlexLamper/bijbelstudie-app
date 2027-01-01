@@ -7,6 +7,7 @@ import '../data/friend_models.dart';
 import 'friend_post_card.dart' show FriendAvatar;
 import 'friend_profile_screen.dart' show openFriendProfile;
 import 'friend_tap_target.dart';
+import '../../../i18n/format.dart';
 
 /// One friend in the "Je vrienden" list: avatar, name, a quiet line, the
 /// streak chip (only with a real streak) and a chevron. The whole row opens
@@ -20,16 +21,11 @@ class FriendListRow extends StatelessWidget {
 
   final FriendSummary friend;
 
-  static const _months = [
-    'januari', 'februari', 'maart', 'april', 'mei', 'juni',
-    'juli', 'augustus', 'september', 'oktober', 'november', 'december', //
-  ];
-
   /// "Vrienden sinds mei 2025" when known, else "Leest mee".
   String get subtitle {
     final since = friend.friendsSince;
     if (since == null) return 'Leest mee';
-    return 'Vrienden sinds ${_months[since.month - 1]} ${since.year}';
+    return 'Vrienden sinds ${monthName(since.month)} ${since.year}';
   }
 
   @override

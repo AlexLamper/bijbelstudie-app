@@ -15,6 +15,7 @@ import 'package:timezone/timezone.dart' as tz;
 import 'daily_slots.dart' show kMaxNotificationsPerDay;
 import 'reminder_engagement.dart';
 import 'retention_store.dart' show parseSentTag, retentionDayKey;
+import '../../i18n/i18n.dart';
 
 /// OS-truth state of the local reminders, for the settings master row.
 class ReminderStatus {
@@ -463,6 +464,7 @@ Future<void> notificationBackgroundTap(NotificationResponse response) async {
   if (response.actionId != kActionLater) return;
   WidgetsFlutterBinding.ensureInitialized();
   DartPluginRegistrant.ensureInitialized();
+  await initI18n();
   // "Later vandaag" is an answer too: the reader saw it and chose a time.
   await ReminderEngagement.recordTap(NotificationPayload.parse(response.payload).typeId);
   await snoozeFromResponse(FlutterLocalNotificationsPlugin(), response, reloadPrefs: true);

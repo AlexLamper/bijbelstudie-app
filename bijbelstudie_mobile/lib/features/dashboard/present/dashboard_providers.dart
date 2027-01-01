@@ -9,6 +9,7 @@ import '../../settings/data/reading_settings.dart';
 
 import '../data/dashboard_models.dart';
 import '../data/dashboard_repository.dart';
+import '../../../i18n/format.dart';
 
 /// The whole Start tab hangs off this one request, so on a cold start the
 /// reader used to watch a skeleton for as long as the server took.
@@ -183,37 +184,11 @@ String greetingFor(String fullName, {String email = '', DateTime? now}) {
   return greet('Goedenacht');
 }
 
-const _weekdays = [
-  'maandag',
-  'dinsdag',
-  'woensdag',
-  'donderdag',
-  'vrijdag',
-  'zaterdag',
-  'zondag',
-];
-
-const _months = [
-  'januari',
-  'februari',
-  'maart',
-  'april',
-  'mei',
-  'juni',
-  'juli',
-  'augustus',
-  'september',
-  'oktober',
-  'november',
-  'december',
-];
-
 /// `new Date().toLocaleDateString("nl-NL", { weekday, day, month })` - the
 /// sub-line under the dashboard greeting. Written out rather than pulled from
 /// `intl` so the app ships no extra locale data for one string.
 String dutchLongDate([DateTime? now]) {
-  final d = now ?? DateTime.now();
-  return '${_weekdays[d.weekday - 1]} ${d.day} ${_months[d.month - 1]}';
+  return weekdayDayMonth(now ?? DateTime.now());
 }
 
 /// A date as a note list wants it: the weekday alone for anything inside the
@@ -228,9 +203,9 @@ String dutchRelativeDate(DateTime when, {DateTime? now}) {
 
   if (days == 0) return 'vandaag';
   if (days == 1) return 'gisteren';
-  if (days < 7) return _weekdays[when.weekday - 1];
+  if (days < 7) return weekdayName(when.weekday);
   if (when.year != today.year) {
-    return '${when.day} ${_months[when.month - 1]} ${when.year}';
+    return dayMonthYear(when);
   }
-  return '${when.day} ${_months[when.month - 1]}';
+  return dayMonth(when);
 }

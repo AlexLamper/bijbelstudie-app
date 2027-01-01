@@ -27,13 +27,13 @@ const List<String> kQuizLoadingMessages = [
 class LessonLoadingProgress extends StatefulWidget {
   const LessonLoadingProgress({
     super.key,
-    this.messages = kQuizLoadingMessages,
+    this.messages,
     this.done = false,
     this.onFinished,
     this.messageInterval = const Duration(seconds: 2),
   });
 
-  final List<String> messages;
+  final List<String>? messages;
   final bool done;
   final VoidCallback? onFinished;
   final Duration messageInterval;
@@ -44,6 +44,8 @@ class LessonLoadingProgress extends StatefulWidget {
 
 class _LessonLoadingProgressState extends State<LessonLoadingProgress>
     with TickerProviderStateMixin {
+  List<String> get _messages => widget.messages ?? kQuizLoadingMessages;
+
   /// Seconds the creep is modelled over; the bar is ~90% by the end of it.
   static const _creepSeconds = 60;
 
@@ -70,11 +72,11 @@ class _LessonLoadingProgressState extends State<LessonLoadingProgress>
     super.initState();
     _creep.forward();
     _ticker = Timer.periodic(widget.messageInterval, (_) {
-      if (!mounted || widget.messages.length < 2) return;
+      if (!mounted || _messages.length < 2) return;
       setState(() {
         // Loop over everything but the opener once the list runs out.
         final next = _message + 1;
-        _message = next < widget.messages.length ? next : 1;
+        _message = next < _messages.length ? next : 1;
       });
     });
     if (widget.done) {
@@ -120,7 +122,7 @@ class _LessonLoadingProgressState extends State<LessonLoadingProgress>
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     final reduceMotion = MediaQuery.maybeDisableAnimationsOf(context) ?? false;
-    final messages = widget.messages;
+    final messages = _messages;
     final caption = messages.isEmpty
         ? ''
         : messages[_message.clamp(0, messages.length - 1)];

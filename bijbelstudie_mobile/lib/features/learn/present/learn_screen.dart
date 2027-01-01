@@ -27,6 +27,9 @@ import 'path_art/path_art_view.dart';
 import 'path_view.dart';
 import 'study_banner_surface.dart';
 
+/// What the button of a lesson already begun starts with.
+String get _continueWord => 'Verder';
+
 /// The Studies tab: "Mijn pad" for the chosen study, or the choice of one.
 class LearnScreen extends ConsumerStatefulWidget {
   const LearnScreen({super.key});
@@ -110,7 +113,9 @@ class _LearnScreenState extends ConsumerState<LearnScreen> {
     // Something new needs energy; a finished lesson can always be reread.
     final reread =
         node.kind == 'lesson' &&
-        (node.done || node.button.startsWith('Verder'));
+        (node.done ||
+            node.button.startsWith('Verder') ||
+            node.button.startsWith(_continueWord));
     if (state.energy.empty && !reread) {
       await showEnergyScreen(context);
       return;

@@ -40,11 +40,11 @@ class ProPaywallView extends StatelessWidget {
     this.busy = false,
     this.gateReason,
     this.priceNotice,
-    this.headline = PaywallCopy.defaultHeadline,
-    this.benefits = defaultBenefits,
+    this.headline,
+    this.benefits,
     this.trial,
     this.skipLabel,
-    this.ctaLabelNoTrial = 'Word Pro',
+    this.ctaLabelNoTrial,
     this.closeDelay = kPaywallCloseDelay,
     this.annualDeal,
   });
@@ -58,7 +58,7 @@ class ProPaywallView extends StatelessWidget {
   final String? skipLabel;
 
   /// The button when no trial is selected ("Word Pro", "Begin direct").
-  final String ctaLabelNoTrial;
+  final String? ctaLabelNoTrial;
 
   /// How long the way out (the X, or [skipLabel]) waits before it fades in.
   /// The price gets a moment to be read first (Alex, 29 Oct: "TOO easy for the
@@ -67,10 +67,10 @@ class ProPaywallView extends StatelessWidget {
 
   /// The heading, personalised by the gate or the reader's goal (see
   /// [PaywallCopy.headline]).
-  final String headline;
+  final String? headline;
 
   /// The benefit lines, with the one this reader came for first.
-  final List<String> benefits;
+  final List<String>? benefits;
 
   /// The free trial the weekly plan starts with for this reader, or null. Only
   /// set from what the store returned (`PremiumState.weeklyTrial`), so the
@@ -135,6 +135,7 @@ class ProPaywallView extends StatelessWidget {
           child: LayoutBuilder(
             builder: (context, constraints) {
               // A short phone gets a smaller drawing, not a hidden price.
+              final lines = benefits ?? defaultBenefits;
               final header = (constraints.maxHeight - 590).clamp(120.0, 206.0);
               return Column(
                 children: [
@@ -146,15 +147,15 @@ class ProPaywallView extends StatelessWidget {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.stretch,
                           children: [
-                            Text(headline, style: AppTheme.h1),
+                            Text(headline ?? PaywallCopy.defaultHeadline, style: AppTheme.h1),
                             if (gateReason case final reason?) ...[
                               const SizedBox(height: 14),
                               reason,
                             ],
                             const SizedBox(height: 16),
-                            for (var i = 0; i < benefits.length; i++) ...[
+                            for (var i = 0; i < lines.length; i++) ...[
                               if (i > 0) const SizedBox(height: 10),
-                              _BenefitRow(benefits[i]),
+                              _BenefitRow(lines[i]),
                             ],
                             if (priceNotice case final notice?) ...[
                               const SizedBox(height: 18),
@@ -197,7 +198,7 @@ class ProPaywallView extends StatelessWidget {
                     busy: busy,
                     ctaLabel: _trialSelected
                         ? 'Probeer ${trial!.label} gratis'
-                        : ctaLabelNoTrial,
+                        : ctaLabelNoTrial ?? 'Word Pro',
                     // Price, period and auto-renewal in one line (3.1.2).
                     renewalNotice: _trialSelected
                         ? 'Na ${trial!.days} dagen $weeklyPrice per week, automatisch verlengd. Altijd opzegbaar.'

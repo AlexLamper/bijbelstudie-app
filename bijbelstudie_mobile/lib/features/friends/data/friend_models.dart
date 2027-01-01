@@ -10,6 +10,8 @@
 /// degrades quietly (`FriendsFailure.unavailable`).
 library;
 
+import '../../../i18n/format.dart';
+
 /// What one post in the feed is about.
 enum FriendPostKind {
   /// A tekst van de dag someone hearted or shared.
@@ -980,11 +982,6 @@ class OwnContactIdentifiers {
   }
 }
 
-const _months = [
-  'januari', 'februari', 'maart', 'april', 'mei', 'juni',
-  'juli', 'augustus', 'september', 'oktober', 'november', 'december',
-];
-
 /// How long ago a post landed, as a feed writes it: "nu", "12 min", "3 u",
 /// "gisteren", then the date. Written out rather than pulled from `intl` so
 /// the app still ships no extra locale data.
@@ -1000,7 +997,7 @@ String friendPostWhen(DateTime when, {DateTime? now}) {
       .inDays;
   if (days <= 1) return 'gisteren';
   if (days < 7) return '$days dagen';
-  return '${when.day} ${_months[when.month - 1]}';
+  return dayMonth(when);
 }
 
 /// How a person in [PersonResult] stands to the reader, as the server wrote it

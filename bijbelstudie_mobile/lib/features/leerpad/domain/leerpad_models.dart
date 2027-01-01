@@ -47,11 +47,14 @@ class LeerpadPassage {
 }
 
 sealed class LeerpadStep {
-  const LeerpadStep(this.stage);
+  const LeerpadStep(this.stageKey);
 
   /// Which part of the lesson this belongs to: Context, Verhaallijn, Lezen,
   /// Begrip or Verdieping. Shown as the pill above the step.
-  final String stage;
+  final String stageKey;
+
+  /// The app's own stages are keys; a lesson file brings the words themselves.
+  String get stage => trOrText(stageKey);
 }
 
 class InfoStep extends LeerpadStep {
@@ -186,13 +189,13 @@ class AskBeat extends LeerpadBeat {
 
 class MapStep extends LeerpadStep {
   const MapStep({
-    String stage = 'Verhaallijn',
+    String stageKey = 'Verhaallijn',
     required this.title,
     required this.focus,
     required this.notes,
     required this.also,
     this.tasks = const [],
-  }) : super(stage);
+  }) : super(stageKey);
 
   final String title;
 
@@ -218,13 +221,13 @@ class MapTask {
 
 class OrderStep extends LeerpadStep {
   const OrderStep({
-    String stage = 'Verhaallijn',
+    String stageKey = 'Verhaallijn',
     required this.id,
     required this.q,
     required this.items,
     required this.exp,
     required this.passage,
-  }) : super(stage);
+  }) : super(stageKey);
 
   final String id;
   final String q;
@@ -440,7 +443,7 @@ LeerpadStep _step(Map<String, dynamic> j, String book) {
       );
     case 'map':
       return MapStep(
-        stage: stage.isEmpty ? 'Verhaallijn' : stage,
+        stageKey: stage.isEmpty ? 'Verhaallijn' : stage,
         title: j['title'] as String,
         focus: (j['focus'] as List).cast<String>(),
         notes: (j['notes'] as Map<String, dynamic>).map(
@@ -459,7 +462,7 @@ LeerpadStep _step(Map<String, dynamic> j, String book) {
       );
     case 'order':
       return OrderStep(
-        stage: stage.isEmpty ? 'Verhaallijn' : stage,
+        stageKey: stage.isEmpty ? 'Verhaallijn' : stage,
         id: j['id'] as String,
         q: j['q'] as String,
         items: (j['items'] as List).cast<String>(),

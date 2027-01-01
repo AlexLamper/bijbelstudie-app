@@ -387,6 +387,7 @@ class PremiumController extends Notifier<PremiumState> {
     String? rawError,
     String? extra,
   }) {
+    // i18n-off: diagnostics, for the developer.
     final lines = <String>[
       'Sleutelbron: $keySource',
       'SDK geconfigureerd: ${configured ? 'ja' : 'nee'}',
@@ -420,6 +421,7 @@ class PremiumController extends Notifier<PremiumState> {
     lines.add('Fout: ${rawError ?? 'geen'}');
     if (extra != null) lines.add(extra);
     return lines.join('\n');
+    // i18n-on
   }
 
   Future<void> purchaseWeekly() => _purchase(kRcWeeklyProductId);

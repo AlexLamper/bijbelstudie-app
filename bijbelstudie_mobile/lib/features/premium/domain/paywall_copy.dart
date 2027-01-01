@@ -46,6 +46,7 @@ class PaywallCopy {
   };
 
   /// The benefit a stated goal makes most relevant, lifted to the top.
+  // i18n-off: these are keys of [lines], not words on the screen.
   static String? goalBenefit(StudyGoal goal) => switch (goal) {
     StudyGoal.understandBible => 'Alle commentaren',
     StudyGoal.difficultPassages => 'Alle commentaren',
@@ -53,9 +54,11 @@ class PaywallCopy {
     StudyGoal.learnAboutJesus => 'Meer AI-vragen',
     StudyGoal.theology => 'Grondtekst',
   };
+  // i18n-on
 
   /// The benefit line for a reverse-trial feature, lifted to the top when it
   /// was the reader's most used one.
+  // i18n-off: keys of [lines] again.
   static String? featureBenefit(ProFeature feature) => switch (feature) {
     // Lessons are free for everyone but one reader, so they are no
     // `kProBenefits` entry (the welcome screen would promise every buyer
@@ -66,6 +69,7 @@ class PaywallCopy {
     ProFeature.study => 'Alle commentaren',
     ProFeature.audio => 'Achtergrondmuziek',
   };
+  // i18n-on
 
   static String goalHeadline(StudyGoal goal) => switch (goal) {
     StudyGoal.understandBible => 'Begrijp de Bijbel beter met Pro',

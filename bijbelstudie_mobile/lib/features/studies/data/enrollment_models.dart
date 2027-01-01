@@ -15,12 +15,14 @@ enum StudyRhythm {
   ownDays('eigen', 'Eigen dagen', 'Kies zelf welke dagen'),
   free('vrij', 'Geen ritme', 'Zonder herinneringen');
 
-  const StudyRhythm(this.id, this.label, this.description);
+  const StudyRhythm(this.id, this.labelKey, this.descriptionKey);
 
   /// The wire value the API stores.
   final String id;
-  final String label;
-  final String description;
+  final String labelKey;
+  String get label => tr(labelKey);
+  final String descriptionKey;
+  String get description => tr(descriptionKey);
 
   static StudyRhythm fromId(String? id) {
     for (final rhythm in StudyRhythm.values) {
@@ -35,11 +37,13 @@ enum StudyDepth {
   short('kort', 'Kort & praktisch', 'Toepassing op vandaag'),
   deep('diep', 'Diepgaand historisch', 'Achtergrond en uitleg');
 
-  const StudyDepth(this.id, this.label, this.description);
+  const StudyDepth(this.id, this.labelKey, this.descriptionKey);
 
   final String id;
-  final String label;
-  final String description;
+  final String labelKey;
+  String get label => tr(labelKey);
+  final String descriptionKey;
+  String get description => tr(descriptionKey);
 
   static StudyDepth fromId(String? id) {
     return id == 'diep' ? StudyDepth.deep : StudyDepth.short;
@@ -61,10 +65,11 @@ enum StudyStep {
   reflection('reflection', 'Toepassing'),
   done('done', 'Afgerond');
 
-  const StudyStep(this.id, this.label);
+  const StudyStep(this.id, this.labelKey);
 
   final String id;
-  final String label;
+  final String labelKey;
+  String get label => tr(labelKey);
 
   /// The steps a lesson can actually show, in order. `done` is excluded.
   static const List<StudyStep> renderable = [

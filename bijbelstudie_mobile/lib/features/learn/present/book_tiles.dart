@@ -277,13 +277,13 @@ class BookSearchField extends StatelessWidget {
     required this.controller,
     required this.onChanged,
     required this.onSubmit,
-    this.hint = 'Zoek een bijbelboek',
+    this.hint,
   });
 
   final TextEditingController controller;
   final VoidCallback onChanged;
   final VoidCallback onSubmit;
-  final String hint;
+  final String? hint;
 
   @override
   Widget build(BuildContext context) {
@@ -301,7 +301,7 @@ class BookSearchField extends StatelessWidget {
         isDense: true,
         filled: true,
         fillColor: AppTheme.surface,
-        hintText: hint,
+        hintText: hint ?? 'Zoek een bijbelboek',
         hintStyle: AppTheme.body.copyWith(
           fontSize: 15,
           color: AppTheme.inkFaint,

@@ -1,3 +1,5 @@
+import '../../../i18n/format.dart';
+
 /// The four milestones on the "Je Bijbel" card's bar: a quarter, half,
 /// three quarters and all of the Bible's chapters.
 ///
@@ -10,16 +12,18 @@ enum BibleMilestone {
   threeQuarters(75, 'driekwart', 'Driekwart van de Bijbel gelezen!'),
   whole(100, 'de hele Bijbel', 'Je hebt de hele Bijbel gelezen!');
 
-  const BibleMilestone(this.percent, this.target, this.celebration);
+  const BibleMilestone(this.percent, this.targetKey, this.celebrationKey);
 
   /// 25, 50, 75 or 100.
   final int percent;
 
   /// What the footer counts down to: "Nog 12 hoofdstukken tot [target]".
-  final String target;
+  final String targetKey;
+  String get target => tr(targetKey);
 
   /// The footer line on the day this milestone is crossed.
-  final String celebration;
+  final String celebrationKey;
+  String get celebration => tr(celebrationKey);
 
   double get fraction => percent / 100;
 
@@ -67,9 +71,9 @@ BibleMilestone? crossedBibleMilestone({required double? lastSeen, required doubl
 /// the first chapters visibly move it, and "<0,1%" for a single chapter.
 String formatBiblePercent(double pct) {
   if (pct <= 0) return '0%';
-  if (pct < 0.1) return '<0,1%';
+  if (pct < 0.1) return '<${localDecimal('0.1')}%';
   if (pct >= 10) return '${pct.floor()}%';
   final tenths = (pct * 10).floor();
   if (tenths % 10 == 0) return '${tenths ~/ 10}%';
-  return '${tenths ~/ 10},${tenths % 10}%';
+  return '${localDecimal('${tenths ~/ 10}.${tenths % 10}')}%';
 }

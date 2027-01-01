@@ -210,7 +210,7 @@ class _File {
     final v = _References((id) {
       final element = _variable(id.element);
       if (element == null || !tainted.contains(element)) return;
-      if (!_inConst(id) || hot.contains(id)) return;
+      if (hot.contains(id) || !(_inConst(id) || mustStayConst(id))) return;
       if (mustStayConst(id)) {
         manual.add('${at(id)}  const-plek verwijst naar tekst: ${id.name}');
         return;

@@ -13,10 +13,11 @@ enum MusicCategory {
   organ('Orgel', '<path d="M5 20v-8"/><path d="M9 20V8"/><path d="M12 20V4"/>'
       '<path d="M15 20V8"/><path d="M19 20v-8"/><path d="M3 20h18"/>');
 
-  const MusicCategory(this.label, this.iconPaths);
+  const MusicCategory(this.labelKey, this.iconPaths);
 
   /// The filter chip in the picker and the playlist chip in the menu.
-  final String label;
+  final String labelKey;
+  String get label => tr(labelKey);
 
   /// SVG `<path>` elements on Lucide's 24x24 stroked frame (`LucideIcon`).
   final String iconPaths;

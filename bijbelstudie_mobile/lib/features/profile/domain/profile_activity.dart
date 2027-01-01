@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../notes/domain/note_models.dart';
 import '../../studies/data/study_models.dart';
 import 'profile_stats.dart';
+import '../../../i18n/format.dart';
 
 /// What produced an entry in the activity feed.
 enum ProfileActivityKind { highlight, note, study, badge }
@@ -125,19 +126,5 @@ String formatActivityTimestamp(DateTime when, {DateTime? now}) {
   if (days < 14) return 'vorige week';
   if (days < 60) return '${days ~/ 7} weken geleden';
 
-  const months = [
-    'jan',
-    'feb',
-    'mrt',
-    'apr',
-    'mei',
-    'jun',
-    'jul',
-    'aug',
-    'sep',
-    'okt',
-    'nov',
-    'dec',
-  ];
-  return '${when.day} ${months[when.month - 1]} ${when.year}';
+  return dayMonthShortYear(when);
 }
